@@ -1,2 +1,2 @@
-# Batch D9: Fear & Greed index
-ubatchd9
+# Batch R3: Binance new listings 2023-06..2026-10 hourly
+ubatchr3

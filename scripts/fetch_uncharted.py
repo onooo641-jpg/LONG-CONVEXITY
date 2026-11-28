@@ -4156,6 +4156,74 @@ def job_ubatchd9():
     save("batchd9_fng.parquet", df.sort_values("day"))
 
 
+def job_ubatchr3():
+    """Batch R3: Binance USD-M 1h klines for perps first listed 2023-06..2026-10 (first two monthly files), from the S3 index."""
+    import concurrent.futures as cf
+    import zipfile
+    import io as _io
+    import xml.etree.ElementTree as ET
+    s3, ns = "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision", "{http://s3.amazonaws.com/doc/2006-03-01/}"
+
+    def listing(prefix, delim=True):
+        keys, marker = [], ""
+        for _ in range(200):
+            u = f"{s3}?prefix={prefix}" + ("&delimiter=/" if delim else "") + (f"&marker={marker}" if marker else "")
+            try:
+                with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
+                    root = ET.fromstring(r.read())
+            except Exception as e:  # noqa: BLE001
+                print(f"  list fail {prefix}: {e}", flush=True)
+                break
+            got = [c.find(ns + "Prefix").text for c in root.findall(ns + "CommonPrefixes")] if delim else \
+                  [c.find(ns + "Key").text for c in root.findall(ns + "Contents")]
+            keys += got
+            trunc = (root.find(ns + "IsTruncated").text or "").lower() == "true"
+            if not trunc or not got:
+                break
+            marker = (root.find(ns + "NextMarker").text if root.find(ns + "NextMarker") is not None else got[-1])
+        return keys
+
+    syms = [p.rstrip("/").split("/")[-1] for p in listing("data/futures/um/monthly/klines/")]
+    syms = [s for s in syms if s.endswith("USDT")]
+    print(f"  USDT perps in index: {len(syms)}", flush=True)
+
+    def first_files(sym):
+        ks = sorted(k for k in listing(f"data/futures/um/monthly/klines/{sym}/1h/", delim=False) if k.endswith(".zip"))
+        return sym, ks
+
+    news = []
+    with cf.ThreadPoolExecutor(16) as ex:
+        for sym, ks in ex.map(first_files, syms):
+            if ks and ks[0].split("-1h-")[-1][:7] >= "2023-06":
+                news.append((sym, ks[:2]))
+    print(f"  new listings since 2023-06: {len(news)}", flush=True)
+
+    def one(item):
+        sym, ks = item
+        rows = []
+        for k in ks:
+            try:
+                with urllib.request.urlopen(urllib.request.Request(f"https://data.binance.vision/{k}", headers=UA), timeout=60) as r:
+                    z = zipfile.ZipFile(_io.BytesIO(r.read()))
+                    txt = z.read(z.namelist()[0]).decode()
+            except Exception:  # noqa: BLE001
+                continue
+            for ln in txt.splitlines():
+                f = ln.split(",")
+                if not f or not f[0].strip().isdigit():
+                    continue
+                ts = int(f[0])
+                ts = ts // 1000 if ts > 10**14 else ts
+                rows.append((sym, ts, float(f[1]), float(f[2]), float(f[3]), float(f[4]), float(f[7])))
+        return rows
+
+    out = []
+    with cf.ThreadPoolExecutor(16) as ex:
+        for r in ex.map(one, news):
+            out += r
+    save("batchr3_binance_new_1h.parquet", pd.DataFrame(out, columns=["coin", "t", "o", "h", "l", "c", "v_usd"]))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
