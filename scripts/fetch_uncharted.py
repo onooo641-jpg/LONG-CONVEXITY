@@ -4302,6 +4302,88 @@ def job_ubatchd8w():
     save("batchd8w_titles.json", titles)
 
 
+NF40_NONCRYPTO = {"NVDA", "SPY", "QQQ", "XAU", "XAG", "TSLA", "AAPL", "MSFT", "AMZN", "GOOGL", "META", "MU", "COIN", "HOOD", "MSTR",
+                  "PAXG", "EURUSD", "GBPUSD", "USDJPY", "WTI", "BRENT", "CL", "GOLD", "SILVER", "NDX", "SPX", "CRCL", "AMD", "PLTR", "INTC"}
+
+
+def job_ubatchnf40s2():
+    """Batch NF40 Stage 2: 60-minute trade tapes, crypto markets only, fixed endpoints (Paradex, Lighter, Extended, Pacifica)."""
+    probe, rows, vols = {}, [], []
+    J = {"Accept": "application/json"}
+    session = time.strftime("%Y-%m-%d", time.gmtime())
+
+    def keep(k, st, d):
+        if k not in probe:
+            probe[k] = {"status": st, "head": json.dumps(d)[:1500] if isinstance(d, (dict, list)) else str(d)[:400]}
+
+    def crypto(sym):
+        b = str(sym).upper().split("-")[0].split("_")[0].split("/")[0]
+        return b not in NF40_NONCRYPTO
+
+    mk = {}
+    st, d = req("https://api.prod.paradex.trade/v1/markets/summary?market=ALL", None, 60, J); keep("paradex_summary", st, d)
+    xs = [x for x in (d or {}).get("results", []) if str(x.get("symbol", "")).endswith("-PERP") and crypto(x.get("symbol"))] if isinstance(d, dict) else []
+    xs.sort(key=lambda x: -float(x.get("volume_24h") or 0))
+    mk["paradex"] = [x["symbol"] for x in xs[:10]]
+    vols += [("paradex", x["symbol"], float(x.get("volume_24h") or 0)) for x in xs[:10]]
+    st, d = req("https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails", None, 60, J); keep("lighter_books", st, d)
+    xs = [x for x in ((d or {}).get("order_book_details", []) if isinstance(d, dict) else []) if crypto(x.get("symbol"))]
+    xs.sort(key=lambda x: -float(x.get("daily_quote_token_volume") or 0))
+    mk["lighter"] = [(x.get("market_id"), x.get("symbol")) for x in xs[:10]]
+    vols += [("lighter", str(x.get("symbol")), float(x.get("daily_quote_token_volume") or 0)) for x in xs[:10]]
+    st, d = req("https://api.starknet.extended.exchange/api/v1/info/markets", None, 60, J); keep("extended_markets", st, d)
+    xs = [x for x in ((d or {}).get("data", []) if isinstance(d, dict) else []) if isinstance(x, dict) and crypto(x.get("name"))
+          and str(x.get("category", "Crypto")).lower() in ("crypto", "")]
+    xs.sort(key=lambda x: -float(((x.get("marketStats") or {}).get("dailyVolume")) or 0))
+    mk["extended"] = [x.get("name") for x in xs[:10]]
+    vols += [("extended", str(x.get("name")), float(((x.get("marketStats") or {}).get("dailyVolume")) or 0)) for x in xs[:10]]
+    st, d = req("https://api.pacifica.fi/api/v1/info/prices", None, 60, J); keep("pacifica_prices", st, d)
+    xs = [x for x in ((d or {}).get("data", []) if isinstance(d, dict) else []) if isinstance(x, dict) and crypto(x.get("symbol"))]
+    xs.sort(key=lambda x: -float(x.get("volume_24h") or 0))
+    mk["pacifica"] = [x.get("symbol") for x in xs[:10]]
+    vols += [("pacifica", str(x.get("symbol")), float(x.get("volume_24h") or 0) * float(x.get("mark") or 1)) for x in xs[:10]]
+    print(f"  markets: {mk}", flush=True)
+    t_end = time.time() + 60 * 60
+    while time.time() < t_end:
+        for m in mk["paradex"]:
+            st, d = req(f"https://api.prod.paradex.trade/v1/trades?market={m}&page_size=100", None, 30, J); keep("paradex_trades", st, d)
+            for x in (d or {}).get("results", []) if isinstance(d, dict) else []:
+                rows.append(("paradex", m, str(x.get("id")), int(x.get("created_at") or 0), float(x.get("price") or 0),
+                             float(x.get("size") or 0), str(x.get("side", "")).upper()))
+        for mid, sym in mk["lighter"]:
+            st, d = req(f"https://mainnet.zklighter.elliot.ai/api/v1/recentTrades?market_id={mid}&limit=100", None, 30, J); keep("lighter_trades", st, d)
+            for x in (d or {}).get("trades", []) if isinstance(d, dict) else []:
+                rows.append(("lighter", str(sym), str(x.get("trade_id")), int(x.get("timestamp") or 0), float(x.get("price") or 0),
+                             float(x.get("size") or 0), "BUY" if x.get("is_maker_ask") else "SELL"))
+        for m in mk["extended"]:
+            st, d = req(f"https://api.starknet.extended.exchange/api/v1/info/markets/{m}/trades", None, 30, J); keep("extended_trades", st, d)
+            for x in (d or {}).get("data", []) if isinstance(d, dict) else []:
+                rows.append(("extended", str(m), str(x.get("i")), int(x.get("T") or 0), float(x.get("p") or 0), float(x.get("q") or 0),
+                             str(x.get("S", "")).upper()))
+        for m in mk["pacifica"]:
+            st, d = req(f"https://api.pacifica.fi/api/v1/trades?symbol={m}", None, 30, J); keep("pacifica_trades", st, d)
+            for x in (d or {}).get("data", []) if isinstance(d, dict) else []:
+                if x.get("event_type") != "fulfill_taker":
+                    continue
+                sd = str(x.get("side", "")).lower()
+                buy = sd in ("open_long", "close_short", "bid", "buy")
+                rows.append(("pacifica", str(m), f"{x.get('created_at')}-{x.get('price')}-{x.get('amount')}-{sd}", int(x.get("created_at") or 0),
+                             float(x.get("price") or 0), float(x.get("amount") or 0), "BUY" if buy else "SELL"))
+        time.sleep(10)
+    df = pd.DataFrame(rows, columns=["venue", "market", "id", "t", "price", "size", "taker_side"]).drop_duplicates(["venue", "market", "id"])
+    df["session"] = session
+    print("  trades per venue:", df.groupby("venue").size().to_dict(), flush=True)
+    p = OUT / "batchnf40s2_trades.parquet"
+    old = pd.read_parquet(p) if p.exists() else df.iloc[0:0]
+    save("batchnf40s2_trades.parquet", pd.concat([old[old["session"] != session], df], ignore_index=True))
+    vv = pd.DataFrame(vols, columns=["venue", "market", "vol24h"]).assign(session=session)
+    pv = OUT / "batchnf40s2_vol24h.parquet"
+    oldv = pd.read_parquet(pv) if pv.exists() else vv.iloc[0:0]
+    save("batchnf40s2_vol24h.parquet", pd.concat([oldv[oldv["session"] != session], vv], ignore_index=True))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"batchnf40s2_probe_{session}.json").write_text(json.dumps(probe, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

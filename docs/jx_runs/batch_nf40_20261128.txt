@@ -1,0 +1,29 @@
+trades captured per venue: {'hl': 7746, 'lighter': 20521, 'pacifica': 3496} 
+
+#724 paradex
+   no trades captured -> not testable
+
+#725 lighter
+   trades 20,521 over 0.9 h in 10 markets; with a 60 s markout 20,454
+   maker markout (notional-weighted): 10 s +0.38 bps | 60 s +0.41 bps | 300 s +0.16 bps
+   60 s: BTC/ETH +0.46 bps, other markets -0.03 bps
+   net after fees (maker 0.0 bps + half of taker 0.0 bps): +0.41 bps; 24h volume in these markets $1,042,309,468; capacity at 2% share $309,218/yr
+   VERDICT SURVIVES Stage 1 (upper bound; Stage 2 forward log needed)
+
+#726 extended
+   no trades captured -> not testable
+
+#727 pacifica
+   trades 3,496 over 0.8 h in 10 markets; with a 60 s markout 3,308
+   maker markout (notional-weighted): 10 s -0.00 bps | 60 s -0.00 bps | 300 s -0.02 bps
+   60 s: BTC/ETH -0.00 bps, other markets -0.02 bps
+   net after fees (maker 1.5 bps + half of taker 4.0 bps): -3.50 bps; 24h volume in these markets $319,526,975; capacity at 2% share $-816,931/yr
+   VERDICT KILL (Stage 1)
+
+bench hl
+   trades 7,746 over 0.7 h in 10 markets; with a 60 s markout 7,711
+   maker markout (notional-weighted): 10 s +0.19 bps | 60 s +0.54 bps | 300 s +2.36 bps
+   60 s: BTC/ETH +0.61 bps, other markets +0.44 bps
+   net after fees (maker 1.5 bps + half of taker 4.5 bps): -3.21 bps; 24h volume in these markets $2,734,914,340; capacity at 2% share $-6,402,582/yr
+   (benchmark only)
+

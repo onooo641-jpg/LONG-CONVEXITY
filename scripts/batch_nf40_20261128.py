@@ -62,7 +62,7 @@ def main():
         w = g60["notional"]
         gross = float((g60["mo"] * w).sum() / w.sum())
         net = gross - mk - 0.5 * tk
-        majors = g60["market"].astype(str).str.upper().str.contains(r"^(BTC|ETH)")
+        majors = g60["market"].astype(str).str.upper().str.contains(r"^(?:BTC|ETH)")
         def wm(x):
             return float((x["mo"] * x["notional"]).sum() / x["notional"].sum()) if len(x) else np.nan
         v24 = float(vol.loc[vol["venue"] == v, "vol24h"].sum())

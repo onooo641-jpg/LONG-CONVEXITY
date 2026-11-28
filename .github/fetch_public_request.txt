@@ -1,2 +1,2 @@
-# Batch D8 addendum 1: Wikidata universe pageviews
-ubatchd8w
+# Batch NF40 Stage 2 session 1
+ubatchnf40s2

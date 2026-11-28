@@ -40,3 +40,41 @@
   is therefore an upper bound.
 
 **Script/output:** `scripts/batch_nf40_20261128.py` → `docs/jx_runs/batch_nf40_20261128.txt`, re-run identical.
+
+## Stage 1 result (2026-11-28; `docs/jx_runs/batch_nf40_20261128.txt`, re-run identical)
+
+| # | Venue | Captured | 60 s maker markout | Net after fees | Verdict |
+|---|---|---|---|---|---|
+| 724 | Paradex | 0 (trades endpoint returned 400) | — | — | not testable as fetched |
+| 725 | **Lighter** | 20,521 trades, 0.9 h | **+0.41 bps** (BTC/ETH +0.46; other markets −0.03) | +0.41 bps (zero fees) | **SURVIVES by rule** (capacity upper bound $309K/yr at a 2% share) |
+| 726 | Extended | 0 (trades endpoint returned 404) | — | — | not testable as fetched |
+| 727 | Pacifica | 3,496 rows | ≈ 0.00 bps | −3.50 bps | **invalid capture:** the feed returns both the taker and the maker event of each fill with opposite sides, and the event type was not saved, so markouts cancel. Not a valid kill. |
+| bench | Hyperliquid | 7,746 trades | +0.54 bps (300 s +2.36) | −3.21 bps after fees | benchmark |
+
+**Honest reading of Lighter's survival:**
+- +0.41 bps is about **half of BTC's one-tick spread**, which is what any maker earns *if filled at the front of the queue*. It
+  comes entirely from BTC/ETH. Other markets are −0.03 bps.
+- In BTC/ETH the front of the queue belongs to professional market makers. A retail quoter is filled mostly when price runs through
+  it, which is the adverse selection the pilot does not model.
+- Lighter's standard (zero-fee) accounts are reported to carry an order-latency speed bump. That is third-party and unverified, and
+  it would worsen fills further.
+- **Lighter's top-10 included stock and gold perps** (NVDA, SPY, XAU). Jx excludes stock-anchored markets.
+- The window is 0.9 h.
+
+## Addendum 1 (2026-11-28, after Stage 1): Stage 2 capture and rule
+- **Data (job `ubatchnf40s2`):** 3 sessions on different days (2026-11-28, 11-30, 12-02), 60 minutes each, **crypto markets only**
+  (stock, index and commodity perps dropped).
+- **Fixed endpoints:**
+  - Paradex: recent trades without date parameters;
+  - Extended: `/api/v1/info/markets/{market}/trades`;
+  - Pacifica: only `fulfill_taker` events, event type saved;
+  - Lighter: as before.
+- **Same markout measure.**
+- **Stage 2 PASS (per venue):** all of
+  - net ≥ **+0.5 bps on markets other than BTC/ETH** (where a small quoter can plausibly hold queue position) in **all 3
+    sessions**;
+  - ≥ 1,000 such trades per session;
+  - capacity at a **0.5% share** of those markets' volume ≥ $1,000/yr.
+- **Bias note:** this criterion is stricter than Stage 1 and was written after seeing Lighter's other-market figure (−0.03 bps). It
+  can only kill, never rescue, which the staged-test rule allows.
+- **Output:** `scripts/batch_nf40_20261128.py --s2` → `docs/jx_runs/batch_nf40s2_20261128.txt` after the third session.
