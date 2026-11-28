@@ -42,3 +42,24 @@
 - Same ladder, costs and exits.
 - **The fixed-list PASS is accepted only if the point-in-time version also passes the same bars.**
 - Output: `scripts/batch_d7_pit_20261128.py` → `docs/jx_runs/batch_d7_pit_20261128.txt`.
+
+## Result (2026-11-28; `batch_d7_20261128.txt` and `batch_d7_pit_20261128.txt`, both re-run identical): **FAIL (the fixed-list pass was hindsight bias)**
+
+| Universe | Exit | Stage 1 | Stage 2 | Worst month | Years ≤ 0 |
+|---|---|---|---|---|---|
+| Fixed today-majors (registered) | same close | +1.94% | +1.20% (t 7.3), $13.5K/yr | −$963 | none → printed DURABLE PASS |
+| Fixed today-majors | next close | +3.56% | +1.77%, $15.7K/yr | −$2,938 | none → printed DURABLE PASS |
+| **Point-in-time top-7 (addendum 1)** | same close | +1.64% | **+0.06% (t 0.31)** | **−$7,465** | 2022, 2026 |
+| **Point-in-time top-7** | next close | +2.65% | **+0.09%** | **−$20,420** | 2022, 2025, 2026 |
+| **Point-in-time top-7** | +3 closes | +2.98% | **−0.04%** | **−$39,231** | 2022, 2025, 2026 |
+
+- The point-in-time universe had 88 coins over time, **LUNA/FTT in the top 7 from 2022-01 to 2022-06**.
+
+**Reading:**
+- The fixed list's pass came from **excluding the large caps that collapsed** (LUNA, FTT) and including later winners (SOL, DOGE).
+  Without hindsight, full-size dip ladders on the biggest coins have no edge since 2022, and a single collapse costs far more than
+  a year's gains.
+- **Lesson for #529:** its universe is every coin on the venue at the time, delisted included, so it is point-in-time by
+  construction. Its 1%-of-volume cap limits exposure to any single collapse. That is why it survived 2022 (D1: LUNA included,
+  +0.85%/fill).
+- **Rule for future D batches:** every universe must be point-in-time.

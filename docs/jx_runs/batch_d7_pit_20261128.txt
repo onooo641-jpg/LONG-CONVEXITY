@@ -1,0 +1,26 @@
+/home/user/LONG-CONVEXITY/scripts/batch_d7_pit_20261128.py:38: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  d["m"] = d["day"].dt.to_period("M").dt.to_timestamp().dt.tz_localize("UTC")
+point-in-time members over time: 88 coins, e.g. ['1000PEPEUSDT', '1000SHIBUSDT', 'ADAUSDT', 'APEUSDT', 'APTUSDT', 'ARBUSDT', 'ARPAUSDT', 'ASTERUSDT', 'ATOMUSDT', 'AVAXUSDT', 'AXSUSDT', 'BANDUSDT', 'BCCUSDT', 'BCHABCUSDT', 'BCHSVUSDT', 'BCHUSDT', 'BEATUSDT', 'BLZUSDT', 'BNBUSDT', 'BTCUSDT']
+months with LUNA/FTT in the top 7: ['2022-01', '2022-02', '2022-03', '2022-04', '2022-05', '2022-06']
+
+#710-PIT point-in-time top-7 dip ladder, exit same close
+   Stage 1 2017-08..2021-12: fills 3349 on 587 days | mean +1.64% (t 11.03, win 60%) | $41,295/yr
+   Stage 2 2022-01..2026-10: fills 2578 on 639 days | mean +0.06% (t 0.31, win 55%) | $14,174/yr
+   by year: 2017 n179 +5.3%; 2018 n972 +1.4%; 2019 n417 +0.1%; 2020 n714 +1.5%; 2021 n1067 +1.9%; 2022 n750 -1.4%; 2023 n378 +1.1%; 2024 n683 +1.6%; 2025 n470 +0.2%; 2026 n297 -1.5%
+   worst month $-7,465; stress Stage 2 mean +0.02%
+   VERDICT FAIL (Stage 2 $14,174/yr; target $10,000)
+
+#711-PIT point-in-time top-7 dip ladder, exit next close
+   Stage 1 2017-08..2021-12: fills 3349 on 587 days | mean +2.65% (t 13.69, win 61%) | $49,384/yr
+   Stage 2 2022-01..2026-10: fills 2578 on 639 days | mean +0.09% (t 0.36, win 54%) | $11,862/yr
+   by year: 2017 n179 +7.4%; 2018 n972 +1.8%; 2019 n417 +1.2%; 2020 n714 +2.6%; 2021 n1067 +3.3%; 2022 n750 -1.7%; 2023 n378 +1.8%; 2024 n683 +2.2%; 2025 n470 -0.4%; 2026 n297 -1.6%
+   worst month $-20,420; stress Stage 2 mean +0.06%
+   VERDICT FAIL (Stage 2 $11,862/yr; target $10,000)
+
+#712-PIT point-in-time top-7 dip ladder, exit close 3 days later
+   Stage 1 2017-08..2021-12: fills 3344 on 587 days | mean +2.98% (t 10.59, win 55%) | $54,431/yr
+   Stage 2 2022-01..2026-10: fills 2567 on 637 days | mean -0.04% (t -0.12, win 51%) | $1,585/yr
+   by year: 2017 n179 +13.0%; 2018 n967 +1.1%; 2019 n417 +0.6%; 2020 n714 +2.5%; 2021 n1067 +4.3%; 2022 n744 -3.1%; 2023 n378 +2.2%; 2024 n683 +3.6%; 2025 n470 -0.1%; 2026 n292 -3.5%
+   worst month $-39,231; stress Stage 2 mean -0.07%
+   VERDICT FAIL (Stage 2 $1,585/yr; target $10,000)
+

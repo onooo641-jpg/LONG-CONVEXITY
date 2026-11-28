@@ -540,6 +540,10 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF33 (#674–#677), hourly wick bids: 0 of 4 valid
 - HL hourly wick bids paid until mid-August then ~0 (same decay as NF15); Paradex hourly printed PASS but failed the registered delayed check; thin venues fail. The durable daily #529 does not carry to hourly bars.
 
+## 2026-11-28 — Batch D7: majors dip ladder — hindsight bias caught
+- Today's majors (BTC/ETH/SOL/...) at full size printed a durable pass ($13.5–15.7K/yr), but with the point-in-time top-7 (LUNA/FTT included in 2022) Stage 2 is ≈ 0 and the worst month −$7.5K to −$39K. FAIL. #529 is point-in-time by construction and capped at 1% of volume, which is why it survived LUNA.
+- New rule: every D-batch universe must be point-in-time.
+
 ## 2026-11-28 — Batch NF38 (#706–#709), stop-run reversals: 0 of 4
 - Buying the close after a break of the 20-day low that recovers loses (−0.6% to −1.1%/day, Stage 2). The wick edge is the fill at the wick, not the bounce.
 

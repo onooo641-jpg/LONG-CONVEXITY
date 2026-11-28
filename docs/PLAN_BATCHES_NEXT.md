@@ -1,6 +1,6 @@
 # Batch queue after O–Z (Jx 2026-11-28: "continue batching until I say so"; ≥ 4 ideas per batch; nicher areas)
 
-**Rotation (Jx 2026-11-28): NF (new niche idea) → D (new durable mechanism with ≥ 5 years of free data) → R (robustness re-check of an idea that already passed, on longer/unseen history) → repeat.** Prop recycling does not count for D or R.
+**Rotation (Jx 2026-11-28): NF (new niche idea) → D (new durable mechanism with ≥ 5 years of free data) → R (robustness re-check of an idea that already passed, on longer/unseen history) → repeat.** Prop recycling does not count for D or R. **Every universe must be point-in-time (D7 lesson: today's majors chosen in hindsight faked a pass).**
 
 **Rules for every batch:**
 - **capacity bar (Jx 2026-11-28, revised): target ≥ $10K/yr, floor ≥ $1K/yr on a Malaysia-usable venue at realistic size.** Stage 0 estimates fills/yr × size × typical edge; below ~$1K/yr the idea is dropped before any data work. Stage 2 PASS also needs ≥ $1K/yr; results are ranked by $/yr, with ≥ $10K/yr ideas prioritised;
