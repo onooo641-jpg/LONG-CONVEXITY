@@ -7,7 +7,7 @@ Live accounts
 Live accounts: loss floor, cushion and reserve
 Live accounts: loss floor, cushion and reserve
 How a live account protects capital and pays you.
-Updated today
+Updated yesterday
 Table of contents
 Loss floor
 Every live account starts at $0 with a loss floor below it ($2,000 on a 50K).
