@@ -1,0 +1,72 @@
+{
+ "cr_ico_past": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_sonar": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_echo": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_legion": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_buidlpad": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_metadao": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_kaito": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_coinbase": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "cr_api_crowdsales": {
+  "status": 403,
+  "bytes": 0,
+  "next_data": false
+ },
+ "dropstab_ico": {
+  "status": 404,
+  "bytes": 0,
+  "next_data": false
+ },
+ "coinlaunch_metadao": {
+  "status": 200,
+  "bytes": 125776,
+  "next_data": false
+ },
+ "coinlaunch_sonar": {
+  "status": 200,
+  "bytes": 130521,
+  "next_data": false
+ },
+ "coinlaunch_legion": {
+  "status": 200,
+  "bytes": 135063,
+  "next_data": false
+ },
+ "coinlaunch_buidlpad": {
+  "status": 200,
+  "bytes": 132390,
+  "next_data": false
+ }
+}
