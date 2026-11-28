@@ -294,6 +294,7 @@ risk, 5m signals and 1m fills.
 | 680–681 | Batch D3 (durable track, non-prop): #536 new-listing wick bids and #569 hourly cascades on unseen Binance 2020-01..2023-05 | `docs/PREREG_BATCH_D3_20261128.md` | **#536 DURABLE** (+2.62%/fill, t 4.68; every year and regime positive); #569 NOT durable (2022 −0.30%, flat regime −0.18%; $0.7K/yr without best day) | batch_d3_20261128.txt |
 | 682–685 | Batch NF34 (new perp listings, first 72 hours, hourly: Binance bids +4h / same-hour, HL bids, Binance −10% dump buy) | `docs/PREREG_BATCH_NF34_20261128.md` | **#682 PASS** (Binance first-72h bid −8%, +4h: Stage 2 +2.49%, t 2.89) and **#683 PASS** (same-hour exit +0.84%, t 2.65) → forward radar N17 on Aster/HL listings; #684/#685 too few; small capacity (add-on to #536) | batch_nf34_20261128.txt |
 | 686–687 | Batch D4 (durable track, non-prop): #529 and #536 on Binance SPOT 2018–2019 (crypto winter, pre-perp era) | `docs/PREREG_BATCH_D4_20261128.md` | registered; data `ubatchd4` | — |
+| 688–698 | Batch NF35 (#529 combined rule on 11 other usable venues: Aster, dYdX, Orderly, Apex, Backpack, Bluefin, Extended, Pacifica, GRVT, Hibachi, Paradex) | `docs/PREREG_BATCH_NF35_20261128.md` | registered | — |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.
