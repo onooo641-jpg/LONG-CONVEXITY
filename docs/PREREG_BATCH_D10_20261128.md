@@ -44,3 +44,16 @@
 **Multiple testing:** three tests. Only a pass with t ≥ 2.5 goes to a forward log.
 
 **Script/output:** `scripts/batch_d10_20261128.py` → `docs/jx_runs/batch_d10_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_d10_20261128.txt`, re-run identical): **0 of 3**
+
+| # | Signal | Stage 1 2020–21 | Stage 2 2022–26 | Years 2022 / 23 / 24 / 25 / 26 | Verdict |
+|---|---|---|---|---|---|
+| 738 | high-volume premium, weekly | −0.76% (44 wk) | +0.05% (t 0.26) | −0.09 / −0.10 / +0.08 / +0.53 / −0.17% | KILL |
+| 739 | low volatility, monthly | −0.28% (19 mo) | +0.29% (t 0.22) | +4.51 / −3.49 / +0.22 / +1.35 / −1.40% | KILL |
+| 740 | 52-week-high proximity, monthly | +0.36% (10 mo) | **+1.27% (t 1.08)**, $2.3K/yr | −0.05 / +0.73 / +1.32 / +2.43 / +2.06% | FAIL (t < 2, 2022 < 0) |
+
+**Reading:**
+- The equity anomalies do not carry over to alt perps in a tradeable way.
+- #740 is the closest: positive in 2023–26 and its gain is rising. But t is only 1.1 over 58 months, and it is essentially a momentum
+  variant (#351 family). It is not forward-logged (the rule needs t ≥ 2.5).

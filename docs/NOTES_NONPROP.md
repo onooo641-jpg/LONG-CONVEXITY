@@ -566,6 +566,10 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch D10 (#738–#740): equity-style anomalies in alt perps, 0 of 3
+- High-volume premium and low volatility: killed.
+- 52-week-high proximity: +1.27%/month 2022–26 (2023–26 all positive), but t 1.1. It is a momentum variant; no forward log.
+
 ## 2026-11-28 — Batch NF41 (#734–#737): GPU rental / DePIN host economics (first time measured)
 - Akash A100 80GB clears the snapshot at a +94%/yr upper bound ($1.49/h, 71% allocated). Realistically it is lower: SXM4
   hardware, a host server, and a new provider's lower utilisation.

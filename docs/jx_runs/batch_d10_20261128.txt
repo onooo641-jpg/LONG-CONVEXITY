@@ -1,0 +1,32 @@
+alts 359, days 2020-01-01..2026-11-25
+
+#738 high-volume premium (abnormal 7d volume, |7d ret| <= 10%), long high / short low, weekly
+   Stage 1 2020-21: periods 44, mean net -0.76% of gross (t -0.91)
+   Stage 2 2022-26: periods 184, mean net +0.05% (t 0.26); costs x1.5 +0.00%; without best 3 $-2,615; $283/yr
+   2022: periods 33, mean -0.09%, $-462
+   2023: periods 45, mean -0.10%, $-654
+   2024: periods 37, mean +0.08%, $416
+   2025: periods 36, mean +0.53%, $2,886
+   2026: periods 33, mean -0.17%, $-817
+   VERDICT KILL (Stage 1)
+
+#739 low volatility (60d std), long lowest / short highest, monthly
+   Stage 1 2020-21: periods 19, mean net -0.28% of gross (t -0.09)
+   Stage 2 2022-26: periods 58, mean net +0.29% (t 0.22); costs x1.5 +0.25%; without best 3 $-4,234; $529/yr
+   2022: periods 12, mean +4.51%, $8,120
+   2023: periods 12, mean -3.49%, $-6,289
+   2024: periods 12, mean +0.22%, $397
+   2025: periods 12, mean +1.35%, $2,434
+   2026: periods 10, mean -1.40%, $-2,104
+   VERDICT KILL (Stage 1)
+
+#740 52-week-high proximity, long nearest / short farthest, monthly
+   Stage 1 2020-21: periods 10, mean net +0.36% of gross (t 0.18)
+   Stage 2 2022-26: periods 58, mean net +1.27% (t 1.08); costs x1.5 +1.23%; without best 3 $4,662; $2,287/yr
+   2022: periods 12, mean -0.05%, $-95
+   2023: periods 12, mean +0.73%, $1,316
+   2024: periods 12, mean +1.32%, $2,368
+   2025: periods 12, mean +2.43%, $4,376
+   2026: periods 10, mean +2.06%, $3,086
+   VERDICT FAIL
+
