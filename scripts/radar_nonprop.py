@@ -463,6 +463,67 @@ def n16_dtao_snapshot(fetch, today, rows, health, out: Path):
     health["N16 dTAO snapshots (#627/#626)"] = f"{allr['day'].nunique()} days logged; {len(recs)} subnets today (block {blk})"
 
 
+# ------------------------------------------------------------------ N17: forward log for #682/#683 (docs/PREREG_BATCH_NF34_20261128.md)
+def n17_new_listing_hourly(fetch, today, rows, health, out: Path):
+    """N17: new perp listings on Aster and Hyperliquid, first 72 hours, hourly: resting bid at previous hour's close x 0.92, filled if
+    the low trades 0.2% through; #682 exit = close 4 hours later, #683 exit = the same hour's close. From 2026-12-01."""
+    import json as _j
+    now = pd.Timestamp.utcnow().floor("h")
+    recs = []
+
+    def scan(venue, coin, k, cost):
+        if len(k) < 6:
+            return
+        first = k[0][0]
+        for i in range(1, len(k)):
+            ts, o, hgh, low, c, qv = k[i]
+            if ts >= first + pd.Timedelta(hours=72) or str(ts.date()) < WICK_START or ts + pd.Timedelta(hours=5) > now:
+                continue
+            bid = k[i - 1][4] * 0.92
+            if not (hgh > low and qv >= 20_000 and low <= bid * (1 - 0.002)):
+                continue
+            px = min(bid, o)
+            x4 = next((k[j][4] for j in range(i + 4, min(i + 9, len(k))) if k[j][5] > 0), None)
+            recs.append({"venue": venue, "coin": coin, "ts": ts.isoformat(), "ret683": c / px - 1 - cost,
+                         "ret682": (x4 / px - 1 - cost) if x4 else None, "size": min(1500.0, 0.01 * qv)})
+
+    _, t = fetch(f"{ASTER}/exchangeInfo")
+    for sd in (_j.loads(t) if t else {}).get("symbols", []):
+        if sd.get("contractType") != "PERPETUAL" or not sd.get("onboardDate"):
+            continue
+        first = pd.Timestamp(int(sd["onboardDate"]), unit="ms", tz="UTC")
+        if first < now - pd.Timedelta(days=4) or str(first.date()) < WICK_START:
+            continue
+        _, kt = fetch(f"{ASTER}/klines?symbol={sd['symbol']}&interval=1h&limit=100", tries=2)
+        k = [(pd.Timestamp(int(x[0]), unit="ms", tz="UTC"), float(x[1]), float(x[2]), float(x[3]), float(x[4]), float(x[7]))
+             for x in (_j.loads(kt) if kt else [])]
+        scan("aster", sd["symbol"], k, 0.0007)
+        time.sleep(0.25)
+    _, t = fetch(HL_INFO, post={"type": "meta"})
+    for u in (_j.loads(t) if t else {}).get("universe", []):
+        if u.get("isDelisted"):
+            continue
+        _, kt = fetch(HL_INFO, post={"type": "candleSnapshot", "req": {"coin": u["name"], "interval": "1h",
+                                                                         "startTime": int((now - pd.Timedelta(days=5)).timestamp() * 1000),
+                                                                         "endTime": int(now.timestamp() * 1000)}}, tries=2)
+        c = _j.loads(kt) if kt else []
+        time.sleep(0.2)
+        if not c or len(c) >= 110:  # only coins whose history starts inside the last ~4.5 days are new
+            continue
+        k = [(pd.Timestamp(int(x["t"]), unit="ms", tz="UTC"), float(x["o"]), float(x["h"]), float(x["l"]), float(x["c"]),
+              float(x["v"]) * float(x["c"])) for x in c]
+        scan("hl", u["name"], k, 0.0006)
+    f = out / "new_listing_hourly_paper.parquet"
+    cols = ["venue", "coin", "ts", "ret683", "ret682", "size"]
+    old = pd.read_parquet(f) if f.exists() else pd.DataFrame(columns=cols)
+    new = pd.DataFrame(recs, columns=cols)
+    key = lambda x: x["venue"].astype(str) + "|" + x["coin"].astype(str) + "|" + x["ts"].astype(str)  # noqa: E731
+    allr = pd.concat([old, new[~key(new).isin(key(old))]], ignore_index=True)
+    allr.to_parquet(f, index=False)
+    health["N17 new-listing hourly bids (#682/#683)"] = (f"{len(allr)} fills since {WICK_START}; #682 mean {pd.to_numeric(allr['ret682']).mean():.2%}"
+                                                         if len(allr) else f"0 fills since {WICK_START}")
+
+
 # ------------------------------------------------------------------ N13: forward paper log for #536 (docs/PREREG_BATCH_NF_20261128.md)
 ASTER = "https://fapi.asterdex.com/fapi/v1"
 
@@ -597,6 +658,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N14", lambda: n14_hourly_cascade(fetch, today, rows, health, out)),
                      ("N15", lambda: n15_paradex_wick(fetch, today, rows, health, out)),
                      ("N16", lambda: n16_dtao_snapshot(fetch, today, rows, health, out)),
+                     ("N17", lambda: n17_new_listing_hourly(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()

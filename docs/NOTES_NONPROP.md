@@ -540,6 +540,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF33 (#674–#677), hourly wick bids: 0 of 4 valid
 - HL hourly wick bids paid until mid-August then ~0 (same decay as NF15); Paradex hourly printed PASS but failed the registered delayed check; thin venues fail. The durable daily #529 does not carry to hourly bars.
 
+## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
+- Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
+
 ## 2026-11-28 — Batch D3 (durable track): #536 durable, #569 not
 - On unseen Binance 2020-01..2023-05: #536 new-listing wick bids +2.62%/fill, positive every year (2022 +0.47%) and regime → durable (second non-prop durable edge after #529).
 - #569 hourly cascade: +1.36%/fill pooled but 2022 −0.30% and flat regime −0.18%; depends on crash years → not durable.

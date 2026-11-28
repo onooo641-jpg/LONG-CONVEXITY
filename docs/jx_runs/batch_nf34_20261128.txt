@@ -1,0 +1,26 @@
+Binance hourly 205 symbols; HL hourly 196 coins
+
+#682 Binance new listings, first 72h: bid at prev-hour close x 0.92, exit +4h
+   Stage 1 (listed 2020-2021): fills 193 on 73 listings | mean +1.73% (t 1.89, win 60%) | sum without 3 best $2,332
+   Stage 2 (listed 2022-01..2023-05): fills 67 on 33 listings | mean +2.49% (t 2.89, win 69%) | sum without 3 best $1,683
+   stress Stage 2 mean +2.45%
+   VERDICT PASS (forward log)
+
+#683 Binance new listings, first 72h: same bid, exit same-hour close
+   Stage 1 (listed 2020-2021): fills 287 on 73 listings | mean +1.28% (t 3.81, win 64%) | sum without 3 best $4,412
+   Stage 2 (listed 2022-01..2023-05): fills 82 on 33 listings | mean +0.84% (t 2.65, win 67%) | sum without 3 best $707
+   stress Stage 2 mean +0.81%
+   VERDICT PASS (forward log)
+
+#684 HL new perps (2026), first 72h: #682 rule
+   all (2026): fills 23 on 8 listings | mean +4.32% (t 1.50, win 61%) | sum without 3 best $32
+   stress Stage 2 mean +4.29%
+   VERDICT FAIL (too few)
+
+#685 Binance new listings, first 72h: hour <= -10% -> buy close, exit +4h
+   Stage 1 (listed 2020-2021): fills 45 on 28 listings | mean +3.55% (t 1.06, win 62%) | sum without 3 best $-115
+   Stage 2 (listed 2022-01..2023-05): fills 9 on 8 listings | mean +2.31% (t 0.51, win 67%) | sum without 3 best $-367
+   stress Stage 2 mean +2.26%
+   one-hour-delayed entry Stage 2: n 9, mean +5.66%
+   VERDICT FAIL (too few)
+
