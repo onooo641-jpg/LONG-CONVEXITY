@@ -1,0 +1,3 @@
+=== ubatchnf41
+  got: {'vast_rentable': 64, 'vast_rented': 64, 'akash_gpu_prices': 2, 'akash_gpu': 1, 'akash_dashboard': 7, 'akash_capacity': 2, 'ionet_stats': 2}
+=== ubatchnf41 done in 19s  ok 0 fail 0
