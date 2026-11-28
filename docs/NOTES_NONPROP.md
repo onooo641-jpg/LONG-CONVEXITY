@@ -540,6 +540,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF33 (#674–#677), hourly wick bids: 0 of 4 valid
 - HL hourly wick bids paid until mid-August then ~0 (same decay as NF15); Paradex hourly printed PASS but failed the registered delayed check; thin venues fail. The durable daily #529 does not carry to hourly bars.
 
+## 2026-11-28 — Batch NF36 (#699–#702), crowded-side funding traded directionally: 0 of 4
+- Deeply negative funding pays longs +3.5–4.6% over 3 days, but those coins keep falling by more; no squeeze on average. The crowded-long short loses too.
+
 ## 2026-11-28 — Batch D4 (durable track): #529 durable in the 2018–19 spot era too
 - Binance spot 2018–19 (crypto winter, before perps): #529 +4.52%/fill, positive both years and every regime. #529 has now held on HL 2023–26, Binance perps 2020–23 and Binance spot 2018–19. #536 is not durable in 2018–19 (flat-market loss).
 

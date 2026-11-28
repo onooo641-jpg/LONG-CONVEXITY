@@ -30,29 +30,31 @@ def prices(c, sym_col, t_col, unit, vol):
 
 
 def trades(F, px, vol, thr, direction, cost, lo, rng=None):
-    Fw = F.unstack(0) if isinstance(F.index, pd.MultiIndex) else F
-    Fw = Fw.reindex(px.index)
-    rows, busy = [], {}
-    for d in px.index:
-        if d < lo or d + pd.Timedelta(days=HOLD) > END or d + pd.Timedelta(days=HOLD) not in px.index:
+    """Vectorised over coins per day; same rule as registered. rng: placebo (same count of random eligible coins per day)."""
+    Fw = (F.unstack(0) if isinstance(F.index, pd.MultiIndex) else F).reindex(index=px.index, columns=px.columns)
+    vol = vol.reindex(index=px.index, columns=px.columns)
+    P, V, FF = px.to_numpy(float), vol.to_numpy(float), Fw.to_numpy(float)
+    cols, days = px.columns.to_numpy(), px.index
+    fsum = pd.DataFrame(np.nan_to_num(FF)).rolling(HOLD).sum().shift(-HOLD).to_numpy()  # funding over d+1..d+HOLD
+    busy = np.full(len(cols), -1)
+    rows = []
+    for i, d in enumerate(days):
+        j = i + HOLD
+        if d < lo or j >= len(days) or days[j] > END:
             continue
-        frow = Fw.loc[d] if d in Fw.index else pd.Series(dtype=float)
-        hit = frow[(frow <= thr) if direction > 0 else (frow >= thr)].index
-        if rng is not None:  # placebo: same count, random eligible coins
-            elig = [x for x in px.columns if pd.notna(px.at[d, x]) and pd.notna(px.at[d + pd.Timedelta(days=HOLD), x])
-                    and vol.at[d, x] >= MINVOL] if d in vol.index else []
-            k = len([h for h in hit if h in px.columns])
-            hit = list(rng.choice(elig, size=min(k, len(elig)), replace=False)) if k and elig else []
-        for s in hit:
-            if s not in px.columns or (s in busy and d < busy[s]):
+        ok = np.isfinite(P[i]) & np.isfinite(P[j]) & (P[i] > 0) & (np.nan_to_num(V[i]) >= MINVOL)
+        sig = (FF[i] <= thr) if direction > 0 else (FF[i] >= thr)
+        hit = np.flatnonzero(ok & np.nan_to_num(sig, nan=False).astype(bool))
+        if rng is not None:
+            elig = np.flatnonzero(ok)
+            hit = rng.choice(elig, size=min(len(hit), len(elig)), replace=False) if len(hit) and len(elig) else np.array([], int)
+        for k in hit:
+            if busy[k] > i:
                 continue
-            p0, p1, v = px.at[d, s], px.at[d + pd.Timedelta(days=HOLD), s], vol.at[d, s] if d in vol.index else np.nan
-            if not (pd.notna(p0) and pd.notna(p1) and p0 > 0 and v >= MINVOL):
-                continue
-            fwin = Fw.loc[d + pd.Timedelta(days=1): d + pd.Timedelta(days=HOLD), s].fillna(0).sum() if s in Fw.columns else 0.0
-            ret = direction * (p1 / p0 - 1) - direction * fwin - cost
-            rows.append({"day": d, "coin": s, "ret": ret, "fund": -direction * fwin, "size": min(CAP, SHARE * v)})
-            busy[s] = d + pd.Timedelta(days=HOLD)
+            fw = fsum[i, k]
+            ret = direction * (P[j, k] / P[i, k] - 1) - direction * fw - cost
+            rows.append({"day": d, "coin": cols[k], "ret": ret, "fund": -direction * fw, "size": min(CAP, SHARE * V[i, k])})
+            busy[k] = j
     return pd.DataFrame(rows)
 
 

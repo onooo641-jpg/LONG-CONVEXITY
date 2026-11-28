@@ -48,3 +48,18 @@
 **Multiple testing:** four tests. Only a pass with t ≥ 2.5 goes to the forward log.
 
 **Script/output:** `scripts/batch_nf36_20261128.py` → `docs/jx_runs/batch_nf36_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf36_20261128.txt`, re-run identical): **0 of 4**
+- **Engine fix before the recorded run:** the first run's placebo loop was too slow (~45M cell lookups), so it was stopped and the
+  same rule vectorised. No result had been printed.
+
+| # | Rule | Stage 1 | Stage 2 | Funding received (Stage 2) | Verdict |
+|---|---|---|---|---|---|
+| 699 | Aster long, F ≤ −0.30% | +1.31% (n 251) | −0.60% (n 1,018) | +3.50% | FAIL |
+| 700 | Aster long, F ≤ −0.75% | +0.36% | −0.27% (n 721) | +4.57% | FAIL |
+| 701 | Aster short, F ≥ +0.30% | −0.53% | −0.54% (placebo +0.25%) | +0.70% | KILL (Stage 1) |
+| 702 | HL long, F ≤ −0.30% (2026-H2) | — | −0.30% (n 112) | +2.28% | FAIL |
+
+**Reading:**
+- The crowded side does pay large funding (+3.5–5% over 3 days), but those coins keep falling by more. The crowd is usually right.
+- No squeeze on average. Funding extremes are not a directional edge either.
