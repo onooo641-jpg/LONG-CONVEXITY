@@ -4418,6 +4418,43 @@ def job_ubatchr5():
     (OUT / "batchr5_probe.json").write_text(json.dumps(probe, indent=1))
 
 
+def job_us2dmargin():
+    """S2d addendum: do resting orders reserve margin on Hyperliquid? Public openOrders + clearinghouseState for active addresses."""
+    J = {"Accept": "application/json"}
+    st, d = req(HL, {"type": "metaAndAssetCtxs"}, 60, J)
+    uni = d[0]["universe"] if isinstance(d, list) else []
+    lev = {u["name"]: u.get("maxLeverage") for u in uni}
+    coins = [u["name"] for u in uni if not u.get("isDelisted")][:30]
+    users = {}
+    t_end = time.time() + 10 * 60
+    while time.time() < t_end:
+        for c in coins:
+            st, tr = req(HL, {"type": "recentTrades", "coin": c}, 30, J)
+            for x in tr if isinstance(tr, list) else []:
+                for u in x.get("users") or []:
+                    users[u] = users.get(u, 0) + 1
+        time.sleep(5)
+    top = [u for u, _ in sorted(users.items(), key=lambda z: -z[1])][:400]
+    print(f"  addresses seen {len(users)}, querying {len(top)}", flush=True)
+    rows = []
+    for u in top:
+        st1, oo = req(HL, {"type": "openOrders", "user": u}, 30, J)
+        st2, cs = req(HL, {"type": "clearinghouseState", "user": u}, 30, J)
+        if not isinstance(oo, list) or not isinstance(cs, dict):
+            continue
+        rest = sum(float(o.get("sz", 0)) * float(o.get("limitPx", 0)) for o in oo)
+        rest_lev = sum(float(o.get("sz", 0)) * float(o.get("limitPx", 0)) / max(float(lev.get(o.get("coin"), 1) or 1), 1.0) for o in oo)
+        ms = cs.get("marginSummary") or {}
+        pos = cs.get("assetPositions") or []
+        pos_mu = sum(float((p.get("position") or {}).get("marginUsed", 0)) for p in pos)
+        rows.append({"user": u, "n_orders": len(oo), "resting_notional": rest, "resting_over_maxlev": rest_lev,
+                     "account_value": float(ms.get("accountValue", 0)), "total_margin_used": float(ms.get("totalMarginUsed", 0)),
+                     "pos_margin_used": pos_mu, "withdrawable": float(cs.get("withdrawable", 0) or 0), "n_pos": len(pos),
+                     "cross_mu": float((cs.get("crossMarginSummary") or {}).get("totalMarginUsed", 0))})
+        time.sleep(0.3)
+    save("s2d_margin_accounts.parquet", pd.DataFrame(rows))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

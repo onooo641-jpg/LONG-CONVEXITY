@@ -1,2 +1,2 @@
-# Batch R5: Paradex hourly 2024-01..2026-02
-ubatchr5
+# S2d margin check from public accounts
+us2dmargin

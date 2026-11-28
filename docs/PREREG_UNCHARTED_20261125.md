@@ -187,3 +187,18 @@ period (pre-launch perps only exist from 2023), so tokens overlap with Stage 1 �
   re-run identical): 29 pre-market launches, 17 with a launch date and prices; mean +11.5%, median +18.4%, **t 0.86 < 1.5**, win 65%, 18% lose
   > 50% (CHIP −101%, EDGE −70%, XPL −60%). Mechanical fix before the verdict: entry = first close on/after the launch announcement (LIT and
   PUMP reuse older tickers). #385 is not counted as a surviving family.
+
+## S2d addendum (2026-11-28, before fetching): settle the margin question from public account data, without Jx's account
+- **Question:** does Hyperliquid reserve margin for resting (unfilled) limit orders? The answer decides #389/#529 capacity: about
+  $18.8K/yr if not, about $6.4K/yr if yes.
+- **Data (job `us2dmargin`):**
+  - collect addresses from the `users` field of public `recentTrades` on about 30 perps, polled for 10 minutes;
+  - for each address, read `openOrders` (count, resting notional) and `clearinghouseState` (`marginSummary.totalMarginUsed`, each
+    position's `marginUsed`, `withdrawable`, `accountValue`).
+- **Test:** among accounts with resting notional > 0, compute **excess = totalMarginUsed − Σ position marginUsed**.
+  - If excess ≈ 0 for accounts with large resting orders (median \|excess\| < 1% of resting notional ÷ max leverage), resting orders
+    do **not** reserve margin.
+  - If excess tracks resting notional ÷ leverage, they do.
+  - Also check that `withdrawable` ≈ accountValue − totalMarginUsed.
+- **Verdict wording:** "no reservation", "reservation", or "inconclusive". No strategy rule changes.
+- **Output:** `scripts/s2d_margin_20261128.py` → `docs/jx_runs/s2d_margin_20261128.txt`.
