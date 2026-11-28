@@ -1,0 +1,10 @@
+=== ubatchr3
+  USDT perps in index: 923
+  list fail data/futures/um/monthly/klines/哈基米USDT/1h/: 'ascii' codec can't encode characters in position 63-65: ordinal not in range(128)
+  list fail data/futures/um/monthly/klines/币安人生USDT/1h/: 'ascii' codec can't encode characters in position 63-66: ordinal not in range(128)
+  list fail data/futures/um/monthly/klines/我踏马来了USDT/1h/: 'ascii' codec can't encode characters in position 63-67: ordinal not in range(128)
+  list fail data/futures/um/monthly/klines/牛来USDT/1h/: 'ascii' codec can't encode characters in position 63-64: ordinal not in range(128)
+  list fail data/futures/um/monthly/klines/龙虾USDT/1h/: 'ascii' codec can't encode characters in position 63-64: ordinal not in range(128)
+  new listings since 2023-06: 713
+  wrote batchr3_binance_new_1h.parquet: 764886 rows
+=== ubatchr3 done in 56s  ok 0 fail 0
