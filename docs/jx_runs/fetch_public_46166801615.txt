@@ -1,0 +1,62 @@
+=== ubatchd8
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Bitcoinj/daily/20150701/202
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Bticoin/daily/20150701/2026
+  BTC: Bitcoin (+47 redirects), days 4168
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Ethash/daily/20150701/20261
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Enterprize_Ethereum_Allianc
+  ETH: Ethereum (+41 redirects), days 4168
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Xrapid/daily/20150701/20261
+  XRP: XRP Ledger (+21 redirects), days 4168
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Lightcoin/daily/20150701/20
+  LTC: Litecoin (+8 redirects), days 4168
+  BCH: Bitcoin Cash (+3 redirects), days 3410
+  ADA: Cardano (blockchain platform) (+8 redirects), days 3033
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dogecoin/daily/20150701/202
+  DOGE: Dogecoin (+10 redirects), days 3573
+  DOT: Polkadot (blockchain platform) (+5 redirects), days 2193
+  SOL: Solana (blockchain platform) (+1 redirects), days 1906
+  LINK: Chainlink (blockchain oracle) (+3 redirects), days 2049
+  XLM: Stellar (payment network) (+5 redirects), days 4168
+  TRX: Tron (blockchain) (+4 redirects), days 2710
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/User%3ASameneb%2Fsandbox/da
+  EOS: EOS.IO (+6 redirects), days 3261
+  XMR: Monero (+10 redirects), days 4168
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Zcash_Electric_Coin_Company
+  ZEC: Zcash (+5 redirects), days 3899
+  DASH: Dash (cryptocurrency) (+8 redirects), days 4168
+  ETC: Ethereum Classic (+0 redirects), days 3750
+  NEO: NEO (blockchain) (+3 redirects), days 3258
+  IOTA: IOTA (technology) (+2 redirects), days 3110
+  XTZ: Tezos (+1 redirects), days 3072
+  AVAX: Avalanche (blockchain platform) (+6 redirects), days 2121
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/SHIB/daily/20150701/2026112
+  SHIB: Shiba Inu (cryptocurrency) (+5 redirects), days 2025
+  MATIC: Polygon (blockchain) (+4 redirects), days 1593
+  UNI: Uniswap (+4 redirects), days 2191
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Aave/daily/20150701/2026112
+  AAVE: Aave (+1 redirects), days 547
+  FIL: Filecoin (+1 redirects), days 3396
+  ALGO: Algorand (+3 redirects), days 2064
+  HBAR: Hedera (distributed ledger) (+3 redirects), days 3711
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/TerraUSD/daily/20150701/202
+  LUNA: Terra (blockchain) (+7 redirects), days 1661
+  TON: TON (blockchain) (+6 redirects), days 3099
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Ethash/daily/20150701/20261
+  OP: Ethereum (+41 redirects), days 4168
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Brave_web_browser/daily/201
+  BAT: Brave (web browser) (+18 redirects), days 3964
+  MANA: Decentraland (+1 redirects), days 2706
+  SAND: Sandbox (disambiguation) (+10 redirects), days 4168
+  AXS: Axie Infinity (+3 redirects), days 1969
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World.org/daily/20150701/20
+  WLD: World (blockchain) (+13 redirects), days 1330
+  TRUMP: $Trump (+20 redirects), days 793
+  CHZ: Chiliz (+0 redirects), days 1384
+  INJ: Injective (blockchain) (+2 redirects), days 1157
+  IMX: Immutable (company) (+2 redirects), days 963
+  KAS: Kaspa (+0 redirects), days 2522
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/PEPE/daily/20150701/2026112
+  WIF: Meme coin (+19 redirects), days 1872
+  wrote batchd8_pageviews.parquet: 117804 rows
+  wrote batchd8_titles.json: 5721 bytes
+=== ubatchd8 done in 2586s  ok 0 fail 0
