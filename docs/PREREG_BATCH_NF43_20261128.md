@@ -112,3 +112,28 @@ launch, so the bar is judged with locked tokens valued at **zero**, as the "repo
   - complete KYC on Sonar/Echo, Legion and Buidlpad (one person, one account each);
   - read each sale's jurisdiction list;
   - approve any spending.
+
+## Addendum 1 (2026-11-28): compliance gate — hedging is allowed only where the sale's terms allow it
+**Facts (third-party, consistent across Decrypt, DL News, CoinMarketCap and Yahoo Finance):**
+- MegaETH **revoked a ~$1M allocation** (influencer "IcoBeast", 2025-11-08) after he posted that he needed to hedge it.
+- MegaETH's CSO said participants who chose the one-year lock-up "must refrain from any transfer, resale, or hedging transaction",
+  and that anyone openly planning to OTC or hedge would get "a refund and zero allocation".
+
+**Rule (standing rule: no help evading platform rules):**
+1. **Before any sale, read its terms.** If they prohibit hedging, short sales or transfers before delivery (for the tranche chosen),
+   **only #751 is allowed** (no hedge, sell the unlocked tokens at launch). Choose the **no-lock-up** tranche where one exists.
+2. **The hedge variants (#750/#752) apply only to sales whose terms are silent on, or permit, hedging the purchased tokens.** If
+   unclear, treat it as prohibited.
+3. **No undisclosed workarounds:** no OTC forward sales of allocations, no proxies, no second accounts.
+
+**Effect on Stage 1 (conservative, locked tokens at zero, per $1,000):**
+- #751 alone: median **+$554**, worst −$67 (WLFI $0.05, unlocked-only basis). Positive in 5 of 6 events.
+  - PUMP +$435, XPL +$24,632, MON +$231, MEGA +$672.
+- **Selection signal that needs no hedge:** in every event the HL hyperp was **already above the sale price before or while the sale
+  was open** (PUMP, MON and MEGA hyperps predate the sale close; XPL's appeared after the sale). Public information therefore says
+  whether a sale is underpriced *before committing*.
+- **Stage 2 forward rule:** participate only if the hyperp (or another public pre-market) trades ≥ 1.5 × the sale price at
+  commitment; sell unlocked tokens on launch day. Hedge only if the terms allow it.
+- **Verdict unchanged:** worth pursuing to Stage 2, now with the compliance gate. Malaysia: **Plasma's FAQ listed prohibited
+  jurisdictions as UK, China, Cuba, Iran, Russia, Syria, North Korea and Ukraine — Malaysia was eligible** for XPL (third-party;
+  each sale sets its own list).

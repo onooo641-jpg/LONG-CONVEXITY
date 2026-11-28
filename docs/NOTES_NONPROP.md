@@ -576,6 +576,10 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - Malaysia eligibility per sale (unverified);
   - about 5 events a year;
   - XPL-type outliers carry the dollars.
+- **Compliance gate (addendum 1):** MegaETH revoked a $1M allocation from a buyer who planned to hedge. Hedge only where a sale's
+  terms allow it. Otherwise buy only when the pre-market is ≥ 1.5× the sale price, and sell at launch (median +$554 per $1,000, 5 of 6
+  positive).
+- Malaysia was eligible for Plasma.
 - **Next:** forward paper on new sales flagged by N11, plus Jx's KYC on Sonar/Legion/Buidlpad.
 
 ## 2026-11-28 — Batch D11 (#746–#748): weekend drift, volume-collapse short, breadth thrust, 0 of 3
