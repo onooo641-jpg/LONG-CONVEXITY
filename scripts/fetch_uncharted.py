@@ -4147,6 +4147,15 @@ def job_ubatchnf40():
     (OUT / "batchnf40_probe.json").write_text(json.dumps(probe, indent=1))
 
 
+def job_ubatchd9():
+    """Batch D9: alternative.me Crypto Fear & Greed Index, full daily history."""
+    d = get("https://api.alternative.me/fng/?limit=0&format=json", tries=4) or {}
+    rows = [(int(x["timestamp"]), int(x["value"])) for x in d.get("data") or []]
+    df = pd.DataFrame(rows, columns=["t", "value"])
+    df["day"] = pd.to_datetime(df["t"], unit="s").dt.normalize()
+    save("batchd9_fng.parquet", df.sort_values("day"))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

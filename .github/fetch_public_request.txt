@@ -1,2 +1,2 @@
-# Batch NF40: trade tapes on zero/low-fee perp venues
-ubatchnf40
+# Batch D9: Fear & Greed index
+ubatchd9
