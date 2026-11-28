@@ -78,3 +78,22 @@
 - **Bias note:** this criterion is stricter than Stage 1 and was written after seeing Lighter's other-market figure (−0.03 bps). It
   can only kill, never rescue, which the staged-test rule allows.
 - **Output:** `scripts/batch_nf40_20261128.py --s2` → `docs/jx_runs/batch_nf40s2_20261128.txt` after the third session.
+
+## Stage 2 interim, session 1 of 3 (2026-11-28; `docs/jx_runs/batch_nf40s2_interim1_20261128.txt`; no verdict until 3 sessions)
+
+| Venue | Trades (non-BTC/ETH) | 60 s markout: all / BTC-ETH / other | Other net | Session bar |
+|---|---|---|---|---|
+| Paradex | 434 (339) | −7.98 / −6.06 / −9.28 bps | −9.28 bps | fails |
+| **Lighter** | 25,466 (9,605) | +0.39 / +0.27 / **+1.02 bps** | **+1.02 bps** (zero fees) | **ok**: capacity about $19.8K/yr at a 0.5% share |
+| Extended | 1,365 (945) | −0.49 / −1.55 / +0.49 bps | −0.76 bps after half the taker fee | fails |
+| Pacifica | 2,400 (1,842) | +0.37 / +0.31 / +0.76 bps | −2.74 bps after fees | fails |
+
+**Mechanical notes:**
+- More stock and pre-IPO perps slipped past the session-1 crypto filter: SPCX and ANT on Lighter, SKHYNIX on Pacifica. They are
+  added to the exclusion list. Scoring excludes them for every session, and the job excludes them from session 2 on.
+- Pacifica's `volume_24h` was multiplied by its mark price, so its capacity figure is in wrong units. Its net is negative either
+  way.
+
+**Reading so far:** only Lighter's zero-fee, non-major crypto markets show a positive maker markout (+1 bps) without stock perps.
+The upper-bound caveats of Stage 1 still apply: queue position and adverse selection, plus Lighter's standard-account latency.
+Sessions 2 (2026-11-30) and 3 (2026-12-02) decide.

@@ -4303,7 +4303,8 @@ def job_ubatchd8w():
 
 
 NF40_NONCRYPTO = {"NVDA", "SPY", "QQQ", "XAU", "XAG", "TSLA", "AAPL", "MSFT", "AMZN", "GOOGL", "META", "MU", "COIN", "HOOD", "MSTR",
-                  "PAXG", "EURUSD", "GBPUSD", "USDJPY", "WTI", "BRENT", "CL", "GOLD", "SILVER", "NDX", "SPX", "CRCL", "AMD", "PLTR", "INTC"}
+                  "PAXG", "EURUSD", "GBPUSD", "USDJPY", "WTI", "BRENT", "CL", "GOLD", "SILVER", "NDX", "SPX", "CRCL", "AMD", "PLTR", "INTC",
+                  "SPCX", "ANT", "SKHYNIX", "SAMSUNG", "OPENAI", "ANTHROPIC", "SPACEX", "NFLX", "BABA", "XAUT", "EWY", "EWJ", "KOSPI", "NIKKEI", "DXY"}
 
 
 def job_ubatchnf40s2():

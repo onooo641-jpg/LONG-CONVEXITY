@@ -1,0 +1,18 @@
+Stage 2 sessions: ['2026-11-28'] (verdict needs 3)
+
+#724 paradex
+   2026-11-28: trades 434 (339 non-BTC/ETH) | 60 s markout all -7.98 bps, BTC/ETH -6.06, other -9.28 | other net -9.28 bps | capacity 0.5% share $-111/yr -> fails
+   (interim: fewer than 3 sessions)
+
+#725 lighter
+   2026-11-28: trades 25,466 (9,605 non-BTC/ETH) | 60 s markout all +0.39 bps, BTC/ETH +0.27, other +1.02 | other net +1.02 bps | capacity 0.5% share $19,756/yr -> ok
+   (interim: fewer than 3 sessions)
+
+#726 extended
+   2026-11-28: trades 1,365 (945 non-BTC/ETH) | 60 s markout all -0.49 bps, BTC/ETH -1.55, other +0.49 | other net -0.76 bps | capacity 0.5% share $-1,514/yr -> fails
+   (interim: fewer than 3 sessions)
+
+#727 pacifica
+   2026-11-28: trades 2,400 (1,842 non-BTC/ETH) | 60 s markout all +0.37 bps, BTC/ETH +0.31, other +0.76 | other net -2.74 bps | capacity 0.5% share $-3,296,674/yr -> fails
+   (interim: fewer than 3 sessions)
+

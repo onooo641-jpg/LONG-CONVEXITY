@@ -80,5 +80,48 @@ def main():
         print(f"   VERDICT {'KILL (Stage 1)' if kill else 'SURVIVES Stage 1 (upper bound; Stage 2 forward log needed)'}\n")
 
 
+def main_s2():
+    """Stage 2 (addendum 1): per session, crypto markets only; pass needs non-BTC/ETH net >= +0.5 bps in all 3 sessions."""
+    import sys as _s
+    sys_path = _s.path
+    from scripts.fetch_uncharted import NF40_NONCRYPTO
+    tr = pd.read_parquet(PUB / "batchnf40s2_trades.parquet")
+    vol = pd.read_parquet(PUB / "batchnf40s2_vol24h.parquet")
+    base = lambda m: str(m).upper().split("-")[0].split("_")[0].split("/")[0]  # noqa: E731
+    tr = tr[~tr["market"].map(base).isin(NF40_NONCRYPTO)]
+    vol = vol[~vol["market"].map(base).isin(NF40_NONCRYPTO)]
+    tr = tr[(tr["price"] > 0) & (tr["size"] > 0) & (tr["t"] > 0)].copy()
+    tr["t"] = np.where(tr["t"] < 1e11, tr["t"] * 1000, tr["t"]).astype("int64")
+    tr["notional"] = tr["price"] * tr["size"]
+    sessions = sorted(tr["session"].unique())
+    print(f"Stage 2 sessions: {sessions} (verdict needs 3)\n")
+    for num, v in TESTS[:4]:
+        print(f"{num} {v}")
+        oks = []
+        for ss in sessions:
+            g = tr[(tr["venue"] == v) & (tr["session"] == ss)]
+            if g.empty:
+                print(f"   {ss}: no trades"); oks.append(False); continue
+            m = np.concatenate([markouts(x, 60_000) for _, x in g.groupby("market")])
+            gg = pd.concat([x.sort_values(["t", "id"]) for _, x in g.groupby("market")], ignore_index=True).assign(mo=m).dropna(subset=["mo"])
+            maj = gg["market"].astype(str).str.upper().str.contains(r"^(?:BTC|ETH)")
+            oth = gg[~maj]
+            mk, tk = FEES[v]
+            w = lambda x: float((x["mo"] * x["notional"]).sum() / x["notional"].sum()) if len(x) else np.nan  # noqa: E731
+            net_o = w(oth) - mk - 0.5 * tk
+            vv = vol[(vol["venue"] == v) & (vol["session"] == ss)]
+            v_oth = float(vv.loc[~vv["market"].astype(str).str.upper().str.match(r"^(?:BTC|ETH)"), "vol24h"].sum())
+            cap = net_o * 0.005 * v_oth * 365
+            ok = len(oth) >= 1000 and net_o >= 0.00005 and cap >= 1000
+            oks.append(ok)
+            print(f"   {ss}: trades {len(gg):,} ({len(oth):,} non-BTC/ETH) | 60 s markout all {w(gg) * 1e4:+.2f} bps, BTC/ETH {w(gg[maj]) * 1e4:+.2f}, "
+                  f"other {w(oth) * 1e4:+.2f} | other net {net_o * 1e4:+.2f} bps | capacity 0.5% share ${cap:,.0f}/yr -> {'ok' if ok else 'fails'}")
+        if len(sessions) < 3:
+            print("   (interim: fewer than 3 sessions)\n")
+        else:
+            print(f"   VERDICT {'PASS (forward bot test next; still not money)' if all(oks) else 'FAIL'}\n")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    main_s2() if "--s2" in sys.argv else main()
