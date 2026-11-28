@@ -142,3 +142,20 @@ execute.
 - **Concentration investigation (same file):** for Stage 2 holds of the top-3 profit subnets, report each subnet's tao_in, age since
   registration and model yield at entry, and their month-by-month returns.
 - **Output:** `scripts/batch_nf21_yield_20261128.py` → `docs/jx_runs/batch_nf21_yield_20261128.txt`, re-run identical.
+
+## Addendum 4 result (2026-11-28; `docs/jx_runs/batch_nf21_yield_20261128.txt`, re-run identical)
+**A. Yield model vs on-chain dividends: GATE PASSED.**
+- 60 subnet-dates (12 subnets × now + 4 dates in 2026).
+- The top 8 validators' `AlphaDividendsPerSubnet` × (7,200 / tempo) × (1 − take) / `TotalHotkeyAlpha` was compared with NF20's model
+  yield at the nearest weekly snapshot.
+- **Median model/measured ratio 0.87; 95% within 0.5..2.** The model slightly **understates** the real staker yield for established
+  subnets (SN1 0.78–1.13, SN64 0.86–0.97, SN110 0.79–1.03).
+- **Exception:** very young subnets early in life (SN107 on 2026-03-01: 11.4×; SN80: 2.0×; SN118: 1.7×). The model overstates yield
+  just after launch.
+- **Implication for #627:** its yield component (+3.74%/month in Stage 2) is supported, and probably conservative for established
+  subnets.
+- The remaining weakness is concentration (part B): SN53 +294% in one hold; the other 89 holds +1.0%/month.
+- #627 stays forward-only (N16). Of its pre-money gates, the yield check is now cleared. Still open: G5 (TAO access from Malaysia)
+  and live hedge cost.
+
+**B. Concentration:** as recorded earlier (SN53, SN110 and SN80 drive the Stage 2 profit).

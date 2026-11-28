@@ -1,0 +1,80 @@
+A. Yield model vs on-chain dividends (top-8 validators per subnet)
+   SN1    2026-03-01 model   48.6%/yr  measured   43.0%/yr  ratio  1.13
+   SN1    2026-06-01 model   39.3%/yr  measured   39.0%/yr  ratio  1.01
+   SN1    2026-09-01 model   35.4%/yr  measured   39.5%/yr  ratio  0.90
+   SN1    2026-11-01 model   33.7%/yr  measured   39.2%/yr  ratio  0.86
+   SN1    now        model   33.0%/yr  measured   42.1%/yr  ratio  0.78
+   SN24   2026-03-01 model   29.2%/yr  measured   31.9%/yr  ratio  0.92
+   SN24   2026-06-01 model   23.3%/yr  measured   35.7%/yr  ratio  0.65
+   SN24   2026-09-01 model   24.4%/yr  measured   30.9%/yr  ratio  0.79
+   SN24   2026-11-01 model   17.9%/yr  measured   21.9%/yr  ratio  0.82
+   SN24   now        model   17.5%/yr  measured   27.6%/yr  ratio  0.63
+   SN28   2026-03-01 model   28.5%/yr  measured   42.6%/yr  ratio  0.67
+   SN28   2026-06-01 model   21.8%/yr  measured   33.9%/yr  ratio  0.64
+   SN28   2026-09-01 model   18.1%/yr  measured   23.9%/yr  ratio  0.76
+   SN28   2026-11-01 model   15.8%/yr  measured   20.8%/yr  ratio  0.76
+   SN28   now        model   15.6%/yr  measured   21.6%/yr  ratio  0.72
+   SN53   2026-03-01 model   43.3%/yr  measured   64.2%/yr  ratio  0.67
+   SN53   2026-06-01 model   35.8%/yr  measured   37.9%/yr  ratio  0.94
+   SN53   2026-09-01 model   18.9%/yr  measured   20.8%/yr  ratio  0.91
+   SN53   2026-11-01 model   17.1%/yr  measured   19.8%/yr  ratio  0.86
+   SN53   now        model   16.4%/yr  measured   19.9%/yr  ratio  0.82
+   SN54   2026-03-01 model   30.7%/yr  measured   33.2%/yr  ratio  0.92
+   SN54   2026-06-01 model   26.1%/yr  measured   29.3%/yr  ratio  0.89
+   SN54   2026-09-01 model   23.1%/yr  measured   27.7%/yr  ratio  0.83
+   SN54   2026-11-01 model   20.6%/yr  measured   30.5%/yr  ratio  0.68
+   SN54   now        model   19.9%/yr  measured   29.3%/yr  ratio  0.68
+   SN61   2026-03-01 model   31.4%/yr  measured   35.6%/yr  ratio  0.88
+   SN61   2026-06-01 model   27.3%/yr  measured   34.5%/yr  ratio  0.79
+   SN61   2026-09-01 model   19.0%/yr  measured   26.3%/yr  ratio  0.72
+   SN61   2026-11-01 model   18.6%/yr  measured   35.1%/yr  ratio  0.53
+   SN61   now        model   18.6%/yr  measured   42.6%/yr  ratio  0.44
+   SN64   2026-03-01 model   37.8%/yr  measured   39.1%/yr  ratio  0.97
+   SN64   2026-06-01 model   34.9%/yr  measured   40.7%/yr  ratio  0.86
+   SN64   2026-09-01 model   26.7%/yr  measured   28.6%/yr  ratio  0.93
+   SN64   2026-11-01 model   24.6%/yr  measured   27.9%/yr  ratio  0.88
+   SN64   now        model   24.7%/yr  measured   28.2%/yr  ratio  0.88
+   SN74   2026-03-01 model   30.5%/yr  measured   33.9%/yr  ratio  0.90
+   SN74   2026-06-01 model   28.3%/yr  measured   31.8%/yr  ratio  0.89
+   SN74   2026-09-01 model   26.1%/yr  measured   28.2%/yr  ratio  0.93
+   SN74   2026-11-01 model   25.5%/yr  measured   35.8%/yr  ratio  0.71
+   SN74   now        model   24.2%/yr  measured   32.4%/yr  ratio  0.75
+   SN80   2026-03-01 model  198.1%/yr  measured   97.9%/yr  ratio  2.02
+   SN80   2026-06-01 model   86.3%/yr  measured   66.2%/yr  ratio  1.30
+   SN80   2026-09-01 model   46.3%/yr  measured   46.2%/yr  ratio  1.00
+   SN80   2026-11-01 model   37.5%/yr  measured   50.8%/yr  ratio  0.74
+   SN80   now        model   35.1%/yr  measured   42.2%/yr  ratio  0.83
+   SN107  2026-03-01 model  666.7%/yr  measured   58.7%/yr  ratio 11.36
+   SN107  2026-06-01 model  112.0%/yr  measured   80.8%/yr  ratio  1.39
+   SN107  2026-09-01 model   58.0%/yr  measured   59.1%/yr  ratio  0.98
+   SN107  2026-11-01 model   50.6%/yr  measured   59.8%/yr  ratio  0.85
+   SN107  now        model   46.3%/yr  measured   59.1%/yr  ratio  0.78
+   SN110  2026-03-01 model   67.4%/yr  measured   85.7%/yr  ratio  0.79
+   SN110  2026-06-01 model   45.1%/yr  measured   47.9%/yr  ratio  0.94
+   SN110  2026-09-01 model   31.3%/yr  measured   30.5%/yr  ratio  1.03
+   SN110  2026-11-01 model   25.7%/yr  measured   25.2%/yr  ratio  1.02
+   SN110  now        model   24.6%/yr  measured   24.0%/yr  ratio  1.02
+   SN118  2026-03-01 model  108.5%/yr  measured   62.9%/yr  ratio  1.72
+   SN118  2026-06-01 model   52.1%/yr  measured   40.7%/yr  ratio  1.28
+   SN118  2026-09-01 model   40.6%/yr  measured   34.1%/yr  ratio  1.19
+   SN118  2026-11-01 model   38.9%/yr  measured   34.6%/yr  ratio  1.12
+   SN118  now        model   42.1%/yr  measured   53.8%/yr  ratio  0.78
+   median model/measured ratio 0.87; share within 0.5..2: 95% -> GATE PASSED
+
+B. Concentration of #627 Stage 2 profit
+   SN53: 2 Stage 2 holds, summed +2.83
+      2026-07-04: return +293.6% (model yield +1.8%); tao_in 17,888 TAO; age in data 490 days; model yield 27%/yr
+      2026-08-01: return -10.6% (model yield +1.8%); tao_in 35,404 TAO; age in data 518 days; model yield 20%/yr
+   SN110: 6 Stage 2 holds, summed +1.68
+      2026-02-07: return -18.8% (model yield +5.5%); tao_in 2,542 TAO; age in data 259 days; model yield 75%/yr
+      2026-05-02: return +43.5% (model yield +4.5%); tao_in 3,672 TAO; age in data 343 days; model yield 50%/yr
+      2026-06-06: return +46.8% (model yield +3.1%); tao_in 4,945 TAO; age in data 378 days; model yield 43%/yr
+      2026-07-04: return -14.2% (model yield +2.8%); tao_in 6,162 TAO; age in data 406 days; model yield 37%/yr
+      2026-09-05: return +31.8% (model yield +2.3%); tao_in 7,247 TAO; age in data 469 days; model yield 31%/yr
+      2026-10-03: return +79.0% (model yield +2.6%); tao_in 8,736 TAO; age in data 497 days; model yield 28%/yr
+   SN80: 3 Stage 2 holds, summed +1.53
+      2026-08-01: return +117.4% (model yield +4.7%); tao_in 2,144 TAO; age in data 217 days; model yield 54%/yr
+      2026-09-05: return +82.7% (model yield +3.3%); tao_in 3,105 TAO; age in data 252 days; model yield 45%/yr
+      2026-10-03: return -46.8% (model yield +3.7%); tao_in 5,447 TAO; age in data 280 days; model yield 40%/yr
+   all other subnets: 89 holds, mean +1.00%, mean price-only -2.80%
+
