@@ -32,3 +32,19 @@ Also reported: by half-year.
 **If Paradex's API does not serve pre-2026 history:** not testable, recorded as such.
 
 **Script/output:** `scripts/batch_r5_20261128.py` → `docs/jx_runs/batch_r5_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_r5_20261128.txt`, re-run identical): **HOLDS on unseen history**
+- Paradex hourly klines 2024-01..2026-02 → daily bars for 42 markets.
+- **#636 rule:** 153 fills, mean **+5.74%** (median +3.63%, **t 5.61**, win 68%), **$5,340/yr**; without the best day $3,048/yr.
+- **Stress:** +5.67%.
+- **Half-years:**
+
+| 2024-H1 | 2024-H2 | 2025-H1 | 2025-H2 | 2026-H1 |
+|---|---|---|---|---|
+| +8.77% (12) | +9.06% (24) | +20.28% (26) | **−1.48% (50)** | +2.48% (41) |
+
+**Reading:**
+- The Paradex wick bid is not a 2026 fluke. It held over two unseen years.
+- Like the whole wick family, it loses in crash half-years (2025-H2 contains the 2025-10-10 cascade).
+- **Caveat:** Paradex bars exist only in hours with trades, and its books are thin. The forward log (N15) remains the test of
+  fillable size.

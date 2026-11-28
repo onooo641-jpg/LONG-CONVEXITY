@@ -1,0 +1,11 @@
+Paradex daily from hourly: 42 markets, 2024-01-01..2026-02-28
+
+#749 #636 rule on Paradex 2024-02..2026-02
+   unseen window: fills 153 | mean net +5.74% (median +3.63%, t 5.61, win 68%) | $5,340/yr | without best day $3,048/yr | sum without 3 best days $4,201
+   stress (0.02% + 0.05%) mean +5.67%
+   2024-H1: fills 12, mean +8.77%
+   2024-H2: fills 24, mean +9.06%
+   2025-H1: fills 26, mean +20.28%
+   2025-H2: fills 50, mean -1.48%
+   2026-H1: fills 41, mean +2.48%
+   VERDICT HOLDS on unseen history
