@@ -566,6 +566,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch D11 (#746–#748): weekend drift, volume-collapse short, breadth thrust, 0 of 3
+- Another set of 2018–21 bull-market effects that flip or vanish in 2022–26.
+- One candle-labelling bug was fixed before the verdict. The misaligned window (Sun–Mon alts lag BTC) is kept only as a
+  data-selected observation.
+
 ## 2026-11-28 — Batch R4: #555 (Upbit pump-day short) is not durable
 - On unseen Binance 2020–23 it loses: −5.4%/trade over 84 trades, and 2021 squeezes (−7.2% over 54) dominate.
 - Downgraded to regime-dependent; no longer counted among small passes.
