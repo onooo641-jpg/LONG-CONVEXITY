@@ -537,6 +537,10 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF27 (#651–#654), Aster funding snapshot: 0 of 4
 - Holding the receiving side for minutes across settlement collects +0.34–0.64% funding, but price moves against the receiver by about as much (−0.25% to −0.68%); every window loses after fees. Priced in.
 
+## 2026-11-28 — Batch D1 (durable track): #529 wick rule is durable on unseen 2020–2023
+- On Binance 2020-01..2023-05 (never used by any wick test; LUNA/FTT included), #529 (#389 + #522 on one pot, the rule in the forward test) is positive every year (2022 +0.85%/fill, t 2.56) and every BTC regime (bear +3.34%); pooled +4.87%/fill, t 26.2.
+- The single rules are not durable (2022 or bear regimes negative). Strongest durability evidence for any non-prop edge so far; HL forward test still decides.
+
 ## 2026-11-28 — Batches NF20–NF21 (#623–#630), Bittensor subnet pools: 0 of 8, one strong near-miss
 - #627 (monthly: buy the 10 subnet alphas with the best 4-week price change, TAO hedged) Stage 2 +6.93%/month, t 1.77, 70% of months up, positive without the 3 best months; fails only t ≥ 2 with 10 months. #626 largest pools +4.12%/month (t 1.77).
 - Both forward-only from 2026-12-01 via radar N16 (daily live subnet snapshots); judged 2027-03-31 and 2027-06-30. Before money: yield sanity check, TAO access from Malaysia, live hedge cost. Potential ~$1K/month on ~$15K if it holds (estimate).

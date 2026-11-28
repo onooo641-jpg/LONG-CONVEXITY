@@ -1,0 +1,54 @@
+Binance USD-M daily: 206 symbols, 2020-01-01..2023-06-02 (window 2020-01-01..2023-05-31; symbols with data in window 205)
+
+#670 #389 fixed 15% wick bids
+   pooled 2020-01..2023-05: fills 4728 | mean net +1.52% (t 9.96, win 63%) | $21,206/yr | without best day $19,384/yr
+   costs x1.5 mean +1.49%
+   2020: fills 443, mean +3.10% (t 5.10)
+   2021: fills 2553, mean +2.12% (t 10.54)
+   2022: fills 1553, mean -0.06% (t -0.23)
+   2023-H1: fills 179, mean +2.77% (t 10.01)
+   regime bear: fills 2068, mean -1.13% (t -4.30)
+   regime bull: fills 1813, mean +4.34% (t 22.98)
+   regime flat: fills 767, mean +1.70% (t 7.85)
+   regime n/a: fills 80, mean +4.44% (t 1.55)
+   VERDICT NOT DURABLE (regimes <= 0: ['bear'])
+
+#671 #520 vol-scaled wick bids
+   pooled 2020-01..2023-05: fills 1598 | mean net +4.69% (t 13.90, win 66%) | $11,739/yr | without best day $10,337/yr
+   costs x1.5 mean +4.66%
+   2020: fills 157, mean +4.88% (t 3.75)
+   2021: fills 738, mean +10.18% (t 20.22)
+   2022: fills 609, mean -1.73% (t -4.22)
+   2023-H1: fills 94, mean +2.88% (t 8.32)
+   regime bear: fills 709, mean -0.38% (t -0.78)
+   regime bull: fills 513, mean +11.79% (t 23.50)
+   regime flat: fills 352, mean +5.19% (t 11.20)
+   regime n/a: fills 24, mean -4.47% (t -0.59)
+   VERDICT NOT DURABLE (regimes <= 0: ['bear', 'n/a'])
+
+#672 #522 vol-scaled, hold to next close
+   pooled 2020-01..2023-05: fills 1597 | mean net +6.21% (t 12.79, win 69%) | $13,955/yr | without best day $11,645/yr
+   costs x1.5 mean +6.17%
+   2020: fills 157, mean +9.99% (t 9.52)
+   2021: fills 738, mean +14.10% (t 20.69)
+   2022: fills 608, mean -3.82% (t -5.10)
+   2023-H1: fills 94, mean +2.81% (t 4.27)
+   regime bear: fills 708, mean +3.25% (t 3.42)
+   regime bull: fills 513, mean +11.92% (t 21.25)
+   regime flat: fills 352, mean +3.98% (t 9.03)
+   regime n/a: fills 24, mean +4.12% (t 0.75)
+   VERDICT NOT DURABLE
+
+#673 #529 = #389 + #522 on one pot
+   pooled 2020-01..2023-05: fills 4908 | mean net +4.87% (t 26.23, win 72%) | $31,461/yr | without best day $29,415/yr
+   costs x1.5 mean +4.83%
+   2020: fills 463, mean +6.91% (t 12.62)
+   2021: fills 2565, mean +7.26% (t 28.59)
+   2022: fills 1636, mean +0.85% (t 2.56)
+   2023-H1: fills 244, mean +2.79% (t 8.94)
+   regime bear: fills 2082, mean +3.34% (t 9.35)
+   regime bull: fills 1858, mean +7.30% (t 32.65)
+   regime flat: fills 888, mean +2.87% (t 12.27)
+   regime n/a: fills 80, mean +10.23% (t 4.19)
+   VERDICT DURABLE
+
