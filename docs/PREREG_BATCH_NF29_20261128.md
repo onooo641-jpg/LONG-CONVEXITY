@@ -56,3 +56,15 @@
 - MEV ordering on HyperEVM.
 
 **Script/output:** `scripts/batch_nf29_20261128.py` → `docs/jx_runs/batch_nf29_20261128.txt`, re-run identical.
+
+## Addendum 1 (2026-11-28, after the first fetch, before any swap data existed)
+- **What the first run got:** 10 pools (GeckoTerminal) and block markers. The swap logs never completed: the public HyperEVM RPC
+  refuses wide `eth_getLogs` ranges, and the job's 1,000-block queries were retried until the 3-hour limit.
+- **Pool size (desk fact, not a result):** the 10 largest qualifying pools hold only $22K–$318K each (about $1.1M in total), on
+  Kittenswap, Project X, Ramses, Nest and BrownFi.
+- **Mechanical fix:**
+  - 50-block `eth_getLogs` chunks, about 100 requests a minute, checkpoint saves;
+  - the window is shortened to **the last 2,000 minutes (≈ 33 h)** so it fits the time budget;
+  - HL 1-minute candles for the same window;
+  - the same pools are reused.
+- **No rule or bar changes.** Values are still annualised by × 365 / days covered.

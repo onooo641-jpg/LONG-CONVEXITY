@@ -1,2 +1,2 @@
-# Batch NF31 pull (workstream C)
-ubatchnf31
+# Batch NF29 retry (addendum 1: 50-block log chunks, 2,000-minute window)
+ubatchnf29

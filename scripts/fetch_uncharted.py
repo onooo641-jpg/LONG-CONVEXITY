@@ -3880,8 +3880,8 @@ def job_ubatchnf29():
     hl = {u["name"].upper() for u in meta if not u.get("isDelisted")}
     alias = {"WHYPE": "HYPE", "UBTC": "BTC", "UETH": "ETH", "USOL": "SOL", "UFART": "FARTCOIN", "UPUMP": "PUMP", "UXPL": "XPL"}
     stables = {"USDT0", "USDC", "USDE", "USDH", "USD₮0", "FEUSD", "USDHL"}
-    pools = []
-    for page in range(1, 6):
+    pools = json.loads((OUT / "batchnf29_pools.json").read_text()) if (OUT / "batchnf29_pools.json").exists() else []
+    for page in (range(1, 6) if not pools else []):
         d = get(f"{GT}/networks/hyperevm/pools?page={page}&include=base_token,quote_token,dex", tries=3, headers=GT_H) or {}
         if page == 1:
             probe["gt_pools"] = json.dumps(d)[:800]
@@ -3897,7 +3897,7 @@ def job_ubatchnf29():
                               "dex": ((r.get("dex") or {}).get("data") or {}).get("id"), "base": base, "base_addr": bt.get("address"),
                               "quote": qsym, "quote_addr": qt.get("address"), "base_dec": bt.get("decimals"), "quote_dec": qt.get("decimals")})
         time.sleep(2.5)
-    for p in pools:  # on-chain token0 and fee tier
+    for p in [q for q in pools if q.get("token0") is None]:  # on-chain token0 and fee tier
         t0 = rpc("eth_call", [{"to": p["address"], "data": "0x0dfe1681"}, "latest"], "token0")
         fee = rpc("eth_call", [{"to": p["address"], "data": "0xddca3f43"}, "latest"], "fee")
         p["token0"] = ("0x" + t0[-40:]).lower() if isinstance(t0, str) and len(t0) >= 42 else None
@@ -3915,8 +3915,9 @@ def job_ubatchnf29():
         r = rpc("eth_getBlockByNumber", [hex(b), False], "block")
         return int(r["timestamp"], 16) if isinstance(r, dict) and r.get("timestamp") else None
 
+    # addendum 1: the public RPC refuses wide eth_getLogs ranges; use 50-block chunks, a 2,000-minute window, pacing and checkpoints
     t_head = ts(head)
-    lo_t = t_head - 5000 * 60
+    lo_t = t_head - 2000 * 60
     b, step = head, 5000
     marks = [(head, t_head)]
     while marks[-1][1] and marks[-1][1] > lo_t and b > step:
@@ -3928,24 +3929,35 @@ def job_ubatchnf29():
     lo_b = marks[-1][0]
     save("batchnf29_blocks.json", marks)
     addrs = [p["address"] for p in pools]
-    rows, chunk, b0 = [], 1000, lo_b
-    while b0 <= head:
+    rows, chunk, b0, fails, t_end = [], 50, lo_b, 0, time.time() + 140 * 60
+    cols = ["pool", "block", "log_index", "topic0", "topics", "data", "tx"]
+    while b0 <= head and time.time() < t_end:
         b1 = min(head, b0 + chunk - 1)
-        logs = rpc("eth_getLogs", [{"fromBlock": hex(b0), "toBlock": hex(b1), "address": addrs, "topics": [[V3, SYNC]]}], "getlogs")
-        if logs is None and chunk > 100:
-            chunk //= 2
+        st, d = req(RPC, {"jsonrpc": "2.0", "id": 1, "method": "eth_getLogs",
+                          "params": [{"fromBlock": hex(b0), "toBlock": hex(b1), "address": addrs, "topics": [[V3, SYNC]]}]}, 30,
+                    {"Accept": "application/json"})
+        if "getlogs50" not in probe:
+            probe["getlogs50"] = {"status": st, "head": json.dumps(d)[:600] if d is not None and not isinstance(d, str) else str(d)[:600]}
+        logs = d.get("result") if isinstance(d, dict) else None
+        if logs is None:
+            fails += 1
+            time.sleep(min(30, 2 * fails))
+            if fails > 200:
+                break
             continue
-        for x in logs or []:
+        for x in logs:
             rows.append((x["address"].lower(), int(x["blockNumber"], 16), int(x["logIndex"], 16), x["topics"][0],
                          "|".join(x["topics"][1:]), x["data"], x["transactionHash"]))
         b0 = b1 + 1
-        time.sleep(0.05)
-    print(f"  blocks {lo_b}..{head}, logs {len(rows)}", flush=True)
-    save("batchnf29_swaps.parquet", pd.DataFrame(rows, columns=["pool", "block", "log_index", "topic0", "topics", "data", "tx"]))
+        if (b0 - lo_b) // chunk % 400 == 0:
+            save("batchnf29_swaps.parquet", pd.DataFrame(rows, columns=cols))
+        time.sleep(0.62)  # about 100 requests per minute
+    print(f"  blocks {lo_b}..{head}, reached {b0}, logs {len(rows)}, failed calls {fails}", flush=True)
+    save("batchnf29_swaps.parquet", pd.DataFrame(rows, columns=cols))
     now = int(time.time() * 1000)
     hrows = []
     for base in sorted({p["base"] for p in pools}):
-        c = get(HL, {"type": "candleSnapshot", "req": {"coin": base, "interval": "1m", "startTime": now - 5000 * 60_000, "endTime": now}}) or []
+        c = get(HL, {"type": "candleSnapshot", "req": {"coin": base, "interval": "1m", "startTime": now - 2100 * 60_000, "endTime": now}}) or []
         hrows += [(base, int(x["t"]), float(x["c"]), float(x["v"])) for x in c]
         time.sleep(1.05)
     save("batchnf29_hl_1m.parquet", pd.DataFrame(hrows, columns=["base", "t", "c", "v"]))
