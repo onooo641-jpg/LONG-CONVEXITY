@@ -1,0 +1,9 @@
+#741 #555 Upbit pump-day short, Binance perps 2020-06-01..2023-05-28: 84 trades on 31 coins
+   random alt-short 3 d baseline -0.18%
+   mean -5.37% (t -1.23), median +2.81%, win 56%; sum without 3 best -554.6%
+   2020: trades 5, mean -11.80%
+   2021: trades 54, mean -7.21%
+   2022: trades 13, mean -1.65%
+   2023: trades 12, mean +1.59%
+   at $3,000 per trade: $-4,529/yr
+   VERDICT DOES NOT HOLD

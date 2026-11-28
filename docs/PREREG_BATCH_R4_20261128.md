@@ -25,3 +25,12 @@
 Also reported: by year, and the median.
 
 **Script/output:** `scripts/batch_r4_20261128.py` → `docs/jx_runs/batch_r4_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_r4_20261128.txt`, re-run identical): **DOES NOT HOLD**
+- 84 trades on 31 coins. Mean **−5.37%** (t −1.23), median +2.81%, 56% win. The baseline is −0.18%.
+- **By year:** 2020 −11.8% (5 trades), **2021 −7.2% (54)**, 2022 −1.7% (13), 2023 +1.6% (12).
+- **Reading:** the typical Korean pump does fade (positive median). But in a bull market (2021) pumps keep going and the shorts are
+  squeezed. The repo's repeated lesson: medians win, squeeze tails decide.
+- #555's 2025–26 pass reflects a weak-alt regime, not a durable edge.
+- **Consequence:** #555 is downgraded from "small pass" to "regime-dependent". N12b keeps logging it, but it is not a trading
+  candidate unless a future review shows it works in a rising alt market too.
