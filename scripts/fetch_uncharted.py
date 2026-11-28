@@ -4251,6 +4251,57 @@ def job_ubatchnf41():
     print("  got:", {k: (len(v) if isinstance(v, list) else len(v.get("offers", v)) if isinstance(v, dict) else 0) for k, v in out.items()}, flush=True)
 
 
+def job_ubatchd8w():
+    """Batch D8 addendum 1: universe from Wikidata (P249 ticker + enwiki article, cryptocurrency/token), pageviews canonical+redirects."""
+    import urllib.parse as up
+    H = {"User-Agent": "long-convexity-research/1.0 (public research script)", "Accept": "application/sparql-results+json"}
+    q = """SELECT ?item ?ticker ?article WHERE {
+      ?item wdt:P249 ?ticker .
+      ?item wdt:P31/wdt:P279* ?cls . VALUES ?cls { wd:Q13479982 wd:Q105604035 wd:Q115461224 }
+      ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
+    }"""
+    d = get("https://query.wikidata.org/sparql?format=json&query=" + up.quote(q), tries=3, headers=H, timeout=120) or {}
+    items = [(b["ticker"]["value"].upper().strip(), up.unquote(b["article"]["value"].rsplit("/", 1)[-1]).replace("_", " "))
+             for b in (d.get("results") or {}).get("bindings", [])]
+    print(f"  wikidata items {len(items)}", flush=True)
+    cand = {}
+    for tk, title in items:
+        if tk.isascii() and 1 <= len(tk) <= 10:
+            cand.setdefault(tk, set()).add(title)
+    for tk, title in D8_TITLES.items():
+        cand.setdefault(tk, set()).add(title)
+    W = "https://en.wikipedia.org/w/api.php"
+    PV = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{}/daily/20150701/20261127"
+    HJ = {"User-Agent": H["User-Agent"], "Accept": "application/json"}
+    rows, titles = [], {}
+    for tk, ts in sorted(cand.items()):
+        best = None
+        for title in sorted(ts):
+            dd = get(f"{W}?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles={up.quote(title)}", tries=2, headers=HJ) or {}
+            pages = list(((dd.get("query") or {}).get("pages") or {}).values())
+            if not pages or "missing" in pages[0]:
+                continue
+            canon = pages[0]["title"]
+            reds = [r["title"] for r in pages[0].get("redirects") or []]
+            tot = {}
+            for t in [canon] + reds:
+                j = get(PV.format(up.quote(t.replace(" ", "_"), safe="")), tries=2, headers=HJ, pause=1.0) or {}
+                for it in j.get("items") or []:
+                    tot[it["timestamp"][:8]] = tot.get(it["timestamp"][:8], 0) + int(it["views"])
+                time.sleep(0.03)
+            score = sum(v for k, v in tot.items() if k >= "20200101")
+            if best is None or score > best[0]:
+                best = (score, canon, len(reds), tot)
+        if best:
+            titles[tk] = {"canonical": best[1], "redirects": best[2], "views_2020_26": best[0]}
+            rows += [(tk, k, v) for k, v in best[3].items()]
+    df = pd.DataFrame(rows, columns=["ticker", "day", "views"])
+    df["day"] = pd.to_datetime(df["day"], format="%Y%m%d")
+    print(f"  tickers with pageviews {df['ticker'].nunique()}", flush=True)
+    save("batchd8w_pageviews.parquet", df)
+    save("batchd8w_titles.json", titles)
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

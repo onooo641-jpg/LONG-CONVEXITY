@@ -1,2 +1,2 @@
-# Batch NF41: GPU rental / DePIN snapshots
-ubatchnf41
+# Batch D8 addendum 1: Wikidata universe pageviews
+ubatchd8w

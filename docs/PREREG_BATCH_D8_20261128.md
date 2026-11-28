@@ -56,3 +56,28 @@
 **Multiple testing:** four tests. Only a pass with Stage 2 t ≥ 2.5 goes to a forward log.
 
 **Script/output:** `scripts/batch_d8_20261128.py` → `docs/jx_runs/batch_d8_20261128.txt`, re-run identical.
+
+## First run (2026-11-28; `docs/jx_runs/batch_d8_20261128.txt`, re-run identical) — 0 of 4 by rule, on a broken universe
+- **Mapping failure:** 38 of the 80 hand-chosen article titles do not exist (ATOM, BNB, NEAR, ICP, SUI, ARB, PEPE, HYPE and others),
+  so only 42 tickers had pageviews.
+- **Results on that universe:**
+  - **#718 attention-spike short:** Stage 1 −3.60% (17 trades), Stage 2 **+12.52%/trade (t 3.61, 14 trades, 79% win)**, but $544/yr.
+    FAIL (n < 30, below $1K/yr).
+  - **#719:** 1 trade. FAIL.
+  - **#720:** Stage 1 −2.43%. KILL.
+  - **#721:** Stage 2 +7.47% (5 trades). FAIL.
+
+## Addendum 1 (2026-11-28, after the first run): objective universe from Wikidata; rules and bars unchanged
+- **Why:** the first run tested about half the intended universe because of a mapping error (titles chosen by hand), not a rule
+  choice. #718's Stage 2 looks strong but has too few trades.
+- **Fix:** the universe is rebuilt objectively, with **no hand selection**. Job `ubatchd8w` runs a Wikidata SPARQL query for every
+  item with a **ticker symbol (P249)** and an **English Wikipedia article** that is an instance or subclass of cryptocurrency
+  (Q13479982) or cryptocurrency token. Pageviews are fetched as before (canonical + redirects).
+  - Tickers that collide (several items, one ticker) keep the item whose article has the most views over 2020–2026.
+  - The first run's tickers are kept if Wikidata misses them.
+- **Rules, split, costs and pass bars are exactly as registered.** The verdict for #718–#721 is taken from this expanded run, and
+  the first run is kept on record.
+- **Bias note:** this addendum was written after seeing the first run. Only the universe changes (enlarged objectively); no
+  threshold changes.
+- **Output:** `batchd8w_pageviews.parquet`; script `scripts/batch_d8_20261128.py --wikidata` →
+  `docs/jx_runs/batch_d8w_20261128.txt`.

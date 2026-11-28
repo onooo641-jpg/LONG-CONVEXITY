@@ -86,7 +86,8 @@ def judge(num, label, e):
 
 
 def main():
-    pv = pd.read_parquet(WK.PUB / "batchd8_pageviews.parquet")
+    import sys
+    pv = pd.read_parquet(WK.PUB / ("batchd8w_pageviews.parquet" if "--wikidata" in sys.argv else "batchd8_pageviews.parquet"))
     P = pv.pivot_table(index="day", columns="ticker", values="views", aggfunc="sum").sort_index()
     P = P.reindex(pd.date_range(P.index.min(), P.index.max(), freq="D"))
     C, V, VEN = prices()

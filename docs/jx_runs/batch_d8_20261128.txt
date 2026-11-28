@@ -1,0 +1,40 @@
+pageviews: 42 tickers, 2015-07-01..2026-11-27; tickers with perp prices 41
+
+#718 attention-spike short (BTC-hedged, 14 days)
+   Stage 1 2020-01..2021-12: trades 17 | mean net -3.60% (t -0.77, win 53%) | $-458/yr | sum without 3 best $-1,692
+   Stage 2 2022-01..2026-10: trades 14 | mean net +12.52% (t 3.61, win 79%) | $544/yr | sum without 3 best $1,299
+   costs x1.5 Stage 2 mean +12.43%
+   2022: trades 1, mean +8.46%
+   2023: trades 3, mean +15.84%
+   2024: trades 7, mean +13.66%
+   2025: trades 2, mean +17.61%
+   2026: trades 1, mean -11.45%
+   VERDICT FAIL
+
+#719 crash-attention rebound long (spike + 7-day return <= -25%, BTC-hedged, 14 days)
+   Stage 1 2020-01..2021-12: trades 1 | mean net +7.83% (t nan, win 100%) | $59/yr | sum without 3 best $nan
+   Stage 2 2022-01..2026-10: no trades
+   costs x1.5 Stage 2 mean +nan%
+   VERDICT FAIL
+
+#720 neglect long 5 / attention short 5, monthly
+   Stage 1 2020-01..2021-12: trades 210 | mean net -2.43% (t -0.37, win 50%) | $-3,832/yr | sum without 3 best $-25,815
+   Stage 2 2022-01..2026-10: trades 516 | mean net +1.68% (t 1.07, win 49%) | $2,683/yr | sum without 3 best $453
+   costs x1.5 Stage 2 mean +1.63%
+   2022: trades 120, mean +1.38%
+   2023: trades 57, mean -0.92%
+   2024: trades 120, mean +5.06%
+   2025: trades 120, mean +1.71%
+   2026: trades 99, mean -0.62%
+   VERDICT KILL (Stage 1)
+
+#721 small-cap attention-spike short (BTC-hedged, 14 days)
+   Stage 1 2020-01..2021-12: trades 6 | mean net -9.66% (t -0.92, win 50%) | $-434/yr | sum without 3 best $-1,436
+   Stage 2 2022-01..2026-10: trades 5 | mean net +7.47% (t 1.19, win 60%) | $116/yr | sum without 3 best $-188
+   costs x1.5 Stage 2 mean +7.37%
+   2022: trades 1, mean +8.46%
+   2023: trades 1, mean -1.07%
+   2024: trades 2, mean +20.70%
+   2026: trades 1, mean -11.45%
+   VERDICT FAIL
+
