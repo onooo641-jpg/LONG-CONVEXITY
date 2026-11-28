@@ -1,0 +1,11 @@
+=== ubatchd4
+  spot symbols (USDT/BTC quote): 1265
+  0/1265 symbols, 0 rows, 9s
+  200/1265 symbols, 15070 rows, 79s
+  400/1265 symbols, 39481 rows, 145s
+  600/1265 symbols, 59412 rows, 213s
+  800/1265 symbols, 86259 rows, 280s
+  1000/1265 symbols, 105073 rows, 350s
+  1200/1265 symbols, 124266 rows, 418s
+  wrote batchd4_binance_spot_1d.parquet: 135088 rows
+=== ubatchd4 done in 442s  ok 0 fail 0
