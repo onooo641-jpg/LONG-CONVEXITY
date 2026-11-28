@@ -1,0 +1,5 @@
+=== ubatchr5
+  paradex perps 66
+  rows 442735, markets 42
+  wrote batchr5_paradex_1h.parquet: 442735 rows
+=== ubatchr5 done in 767s  ok 0 fail 0
