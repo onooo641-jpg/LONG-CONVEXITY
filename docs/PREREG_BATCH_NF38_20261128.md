@@ -43,3 +43,17 @@
 **Multiple testing:** four tests. Only a pass with t ≥ 2.5 goes to the forward log.
 
 **Script/output:** `scripts/batch_nf38_20261128.py` → `docs/jx_runs/batch_nf38_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf38_20261128.txt`, re-run identical): **0 of 4**
+
+| # | Rule | Stage 1 | Stage 2 | Verdict |
+|---|---|---|---|---|
+| 706 | Binance stop-run long | −0.73% (n 2,219) | −0.63% (t −9.48, n 11,576) | KILL (Stage 1) |
+| 707 | HL stop-run long | +0.00% | −0.86% (t −6.45) | FAIL |
+| 708 | Binance failed-breakout short | −0.91% | −0.36% (placebo −0.38%) | KILL (Stage 1) |
+| 709 | Binance deep stop-run long | +0.58% | −1.08% (t −7.69) | FAIL |
+
+**Reading:**
+- Buying the close after a coin breaks its 20-day low and recovers **loses**. The decline continues the next day.
+- **Contrast with #529:** the wick edge is the *fill at the wick price* (a resting bid during the forced selling). Entering after the
+  bounce, at the close, captures none of it.

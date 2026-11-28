@@ -540,6 +540,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF33 (#674–#677), hourly wick bids: 0 of 4 valid
 - HL hourly wick bids paid until mid-August then ~0 (same decay as NF15); Paradex hourly printed PASS but failed the registered delayed check; thin venues fail. The durable daily #529 does not carry to hourly bars.
 
+## 2026-11-28 — Batch NF38 (#706–#709), stop-run reversals: 0 of 4
+- Buying the close after a break of the 20-day low that recovers loses (−0.6% to −1.1%/day, Stage 2). The wick edge is the fill at the wick, not the bounce.
+
 ## 2026-11-28 — Batch D6: #529 risk profile on 64 unseen months
 - Binance spot 2018–19 + perps 2020–23: mean $3.0K/month, worst month −$1.5K (Feb 2019), 5% losing months, never two losing months in a row, max drawdown −$1.5K. Capital ~$15K spot or ~$5K at 3× perps. Binance volumes exceed HL (HL OOS ~$2.2K/month).
 
