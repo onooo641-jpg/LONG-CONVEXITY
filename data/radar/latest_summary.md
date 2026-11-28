@@ -11,11 +11,11 @@ Baseline date: 2026-11-21
 - pages total: 1867
 - candidates surviving to ranking: 84
 - of which all five filter parts verified: 16
-- near-miss rows total: 17127
+- near-miss rows total: 17195
 
 ## Near-miss by stage/reason (top)
 
-- first_pass / below threshold: 16160
+- first_pass / below threshold: 16228
 - quality / DefiLlama outlier flag: 285
 - filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 258
 - filter / F4 price exposure, needs hedge: 169
@@ -56,10 +56,10 @@ Baseline date: 2026-11-21
 | curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 268 | 1,363,550 | 7.2 | pass | pass | True | False | unverified-onchain |
 | sky-lending | Ethereum | USDS GROVE Farming Pool reward tokens ['0xb30FE1CF | 16,612 | 85,215,662 | 7.1 | fail | fail | True | False | unverified-onchain |
 | bluefin-spot | Sui | USDSUI-USDC 0.01% reward tokens ['0x00000000000000 | 256 | 1,320,698 | 7.1 | pass | pass | True | False | unverified-onchain |
-| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,247 | 95,146,448 | 7.0 | unverified | unverified | True | False | unverified-onchain |
+| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,248 | 95,149,975 | 7.0 | unverified | unverified | True | False | unverified-onchain |
 | dolomite | Ethereum | USDC nan reward tokens ['0xdA5e1988097297dCdc1f90D | 2,201 | 11,757,284 | 6.8 | pass | pass | True | False | unverified-onchain |
-| dolomite | Ethereum | LEND Lend USDC on Dolomite | 1,178 | 6,353,973 | 6.8 | unverified | pass | True | False | unverified-onchain |
 | morpho-blue | Stable | GPYUSDSE nan reward tokens ['0x28f1f38a9f7db1f769a | 15,860 | 86,928,176 | 6.7 | fail | fail | True | False | unverified-onchain |
+| curve-llamalend | Ethereum | CRVUSD reusdsfrx collateral reward tokens ['0xD533 | 193 | 1,063,585 | 6.6 | fail | fail | True | True | unverified-onchain |
 
 ## Test queue (addendum 3: top 3 venues by 90-day mean of base + 0.9 x reward APR)
 
@@ -95,7 +95,7 @@ Baseline date: 2026-11-21
 - 1inch.eth: [closed] [1IP-107] Aqua LP Incentive Program — Season 2 https://snapshot.org/#/1inch.eth/proposal/0x6910f1e7fafaa4f1dd003503fd025752d0de4fbcc9a46c69cad59941bfd35b4d
 - stakedao.eth: [closed] (REPUSH) SDGP-69: Claim Deadline for sdPENDLE and sdBAL Voting-Power Rewards https://snapshot.org/#/stakedao.eth/proposal/0xe84f20a814602ed82a81a7d9365e4765930774595a69fc7d248f971f72b201a4
 
-## Prop-firm rule/price changes today: 659 pages
+## Prop-firm rule/price changes today: 681 pages
 
 - **Funded Futures Family** https://www.fundedfuturesfamily.com/: On TruTik until Monday at 3 PM PT: 60% off S2F, 55% off Prime and Premier+, Fast Pass at half price, and Velocity buy 1, get 1 free. / Prices shown are on TruTik with code FFONE . The sale ends Monday, November 30 at 3 PM PT. / $131.60 $329 one time for $25K
 - **E8 Markets** https://e8markets.com/: $81M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,601+ traders
@@ -296,8 +296,22 @@ Baseline date: 2026-11-21
 - **MyFundedFutures** https://myfundedfutures.com/coupons: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
 - **MyFundedFutures** http://myfundedfutures.com/plans/signature: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
 - **Goat Funded Trader** https://help.goatfundedtrader.com/trading-rules.html: Evaluation phase. You need the profit target and the minimum profitable days to pass the phase. Each new phase starts the count from zero. / Funded stage. You need the days before each payout. The count starts again after every payout. / On a $100,000 account, 0.5% is $500. A day counts only if your profit for that day is at least $500, after fees and commissions.
+- **Traders Launch** https://traderslaunch.com/: Premium $100K–$300K Static #1 on PropScore TL Drops On Sale Now / Example Account $25,000 / Profit Target $1,500
+- **MyFundedFutures** https://myfundedfutures.com/plans/signature: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: Daily Payouts. Funded EOD Drawdown. / The daily payout plan traders have been asking for. EOD drawdown in funded. No DLL (yes with add-on). / Profit Split 90% 80%
+- **MyFundedFutures** https://myfundedfutures.com/plans/pro: Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
+- **Blue Guardian** https://www.blueguardian.com/payouts: $873.00 / $873.00 / $873.00
+- **E8 Markets** https://e8markets.com/e8-traders-stories: 23h ago $50,000 Classic Markets +$505 / 1d ago $25,000 Classic Markets +$130 / 1d ago $50,000 Classic Markets +$1,249
+- **HyroTrader** https://hyrotrader.com/transparency/: 21 hours ago Solana 4VUrsE…CwScS7 $508.00 Solscan
+- **Traders Launch** https://traderslaunch.com/results: Results & Payouts | Traders Launch
+- **Traders Launch** https://traderslaunch.com/payout-rules: Payout Rules | Traders Launch
+- **MyFundedFutures** http://myfundedfutures.com/plans/signature: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
+- **Goat Funded Futures** https://help.goatfundedfutures.com/1-day-pass.html: Maximum request: 50% of your available profit, capped by account size. Your first payout has one cap, and every payout after it has a higher / 1st $1,000 $1,500 $2,500 / 2nd and later $1,500 $2,000 $3,000
+- **Goat Funded Futures** https://help.goatfundedfutures.com/payouts.html: You may request up to 50% of your available profit, subject to the cap for your account size. Your first payout has one cap, and every payou / 1st $1,000 $1,500 $2,500 / 2nd and later $1,500 $2,000 $3,000
+- **Goat Funded Futures** https://help.goatfundedfutures.com/plans.html: Instant: no winning days. Your first reward opens at 6% profit, then 5% per cycle, within the payout windows.
 
-## Page changes today: 685
+## Page changes today: 709
 
 - Funded Futures Family (firm) https://www.fundedfuturesfamily.com/: +82 / -12 lines
 - The5ers (firm) https://the5ers.com/: +1 / -1 lines
@@ -340,10 +354,11 @@ Baseline date: 2026-11-21
 - FundedNext Futures (firm_sub) https://fundednext.com/privacy-policy: +85 / -45 lines
 - FTMO (firm_sub) https://ftmo.com/cs/faq/: +3 / -3 lines
 
-## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 6
+## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 7
 
-### Extreme funding (1)
-- TRUMP: funding -134%/yr, open interest $7,964,291 https://app.hyperliquid.xyz/trade/TRUMP
+### Extreme funding (2)
+- TRUMP: funding -109%/yr, open interest $7,806,854 https://app.hyperliquid.xyz/trade/TRUMP
+- ICP: funding -104%/yr, open interest $2,079,666 https://app.hyperliquid.xyz/trade/ICP
 
 ### Audit contest prizes (1)
 - Immunefi: page changed; largest amount in added text $500,000 https://immunefi.com/bug-bounty/
@@ -359,12 +374,12 @@ Baseline date: 2026-11-21
 ### Source health
 - N1 stablecoins: 470
 - N2 Hyperliquid perps: 235
-- N3 CoW payouts (21d): 633 transfers, COW price 0.0947, $713,066 to 52 recipients
+- N3 CoW payouts (21d): 633 transfers, COW price 0.0944239275, $710,987 to 52 recipients
 - N5 forums answering: 22/23
 - N4 Cantina item keys: allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,entryFee,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url
 - N4 statuses: {'cantina:complete': 144, 'sherlock:FINISHED': 30, 'cantina:live': 1, 'cantina:escalations_ended': 1}
 - N4 contests listed: 30 Sherlock, 146 Cantina
-- N7 derivatives venues (CoinGecko): 100; BTC $59474.6286409
+- N7 derivatives venues (CoinGecko): 100; BTC $59434.6212735
 - N10 wick paper (#389 S2c): 0 fills since 2026-12-01 (179 live perps checked)
 - N10b wick paper (#520 S2c): 0 fills since 2026-12-01
 - N13 Aster listing paper (#541): 0 trades
@@ -375,4 +390,5 @@ Baseline date: 2026-11-21
 - N16 dTAO snapshots (#627/#626): starts 2026-12-01
 - N17 new-listing hourly bids (#682/#683): 0 fills since 2026-12-01
 - N18 #529 other venues (NF35): starts 2026-12-01
+- N19 #529 on Luno MY (D5): starts 2026-12-01
 - N12 Korea listings (#395): 1 logged since start, 0 on Hyperliquid; new today 0

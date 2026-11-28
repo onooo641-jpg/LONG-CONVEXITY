@@ -210,12 +210,12 @@ Payout 50K 100K 150K
 3rd $2,500 $3,250 $3,750
 4th and later $2,750 $3,750 $4,250
 1-Day-Pass funded accounts
-You may request up to 50% of your available profit, subject to the cap for your account size and payout number. The remaining 50% stays in the account as a buffer for future payout cycles.
+You may request up to 50% of your available profit, subject to the cap for your account size. Your first payout has one cap, and every payout after it has a higher one. The remaining 50% stays in the account as a buffer for future payout cycles.
 Payout 25K 50K 100K
-1st $800 $1,500 $2,500
-2nd $1,000 $1,750 $3,000
-3rd $1,200 $2,000 $3,500
-4th and later $1,500 $2,500 $4,500
+1st $1,000 $1,500 $2,500
+2nd and later $1,500 $2,000 $3,000
+The cap applies to your request before the profit split is deducted.
+These caps apply to every 1-Day-Pass account, including accounts bought before 18 November 2026.
 Instant accounts
 Each Instant reward is capped by the consistency option you chose at checkout:
 Account size 15% option 20% option
@@ -255,7 +255,7 @@ If your eligible payout exceeds the cap, the maximum you may request is the appl
 You must also meet any winning day, consistency, recurring-payout and KYC requirements that apply to your account type. GOAT Daily has no winning day requirement and no consistency rule on the funded account.
 Processing fee for payouts
 A 3% fee is applied to all payouts to cover payment processing and transaction costs. As a result, the final amount that arrives in your account may be slightly lower than the total shown on your payout certificate.
-Updated 25 November 2026
+Updated 28 November 2026
 In this tab
 How are payouts sent and how long do they take?
 How the 24 hour payout cycle works on GOAT Daily

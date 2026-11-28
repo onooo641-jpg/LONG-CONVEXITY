@@ -248,7 +248,7 @@ General Information (All Plans)
 Payout Eligibility
 EOD: 7 days of minimum 0.2% of the starting balance
 1-Day-Pass: 5 days of minimum 0.2% of the starting balance
-Instant: 7 days of minimum 0.2% of the starting balance
+Instant: no winning days. Your first reward opens at 6% profit, then 5% per cycle, within the payout windows.
 Flex: 5 winning days. The minimum profit for a winning day depends on the account size: $250 (0.5%) on 50K, $400 (0.4%) on 100K, and $450 (0.3%) on 150K.
 GOAT Daily: no winning days. Your first request is available 24 hours after your first funded trade, then one request every 24 hours.
 Minimum payout amount: $500
@@ -258,7 +258,7 @@ Funded phase: restricted on all plans. 2 minute buffer before and after high imp
 Platforms
 NinjaTrader, Tradovate, TradingView (via Tradovate), TickBlaze, DeepCharts, ATAS, Quantower, TradeSea.
 TradeSea costs an extra $15 per account on every plan, because the platform costs more to run. It's added to your total at checkout when you select TradeSea.
-Updated 27 November 2026
+Updated 28 November 2026
 What are the profit targets for each plan?
 EOD Challenge
 Account Size Profit Target

@@ -75,12 +75,12 @@ Eligibility: every 5 winning days. A winning day is a net profit of at least 0.2
 Request window: payout requests are submitted through your dashboard between the 5th and 8th, or the 20th and 23rd, of each month.
 Profit split: 80/20 by default. You can add the optional 90/10 Profit Share Add-On at checkout for an extra 20% of the challenge price. The checkout shows the exact amount.
 Minimum request: $500, across all account sizes.
-Maximum request: 50% of your available profit, capped by account size and payout number. The cap rises as you build a track record.
+Maximum request: 50% of your available profit, capped by account size. Your first payout has one cap, and every payout after it has a higher one.
 Payout 25K 50K 100K
-1st $800 $1,500 $2,500
-2nd $1,000 $1,750 $3,000
-3rd $1,200 $2,000 $3,500
-4th and later $1,500 $2,500 $4,500
+1st $1,000 $1,500 $2,500
+2nd and later $1,500 $2,000 $3,000
+The cap applies to your request before the profit split is deducted.
+These caps apply to every 1-Day-Pass account, including accounts bought before 18 November 2026.
 The remaining 50% of your profit stays in the account and supports your equity into the next payout cycle.
 News trading
 Evaluation: no restrictions.
@@ -98,5 +98,5 @@ Tick scalping , meaning opening and closing positions within seconds to capture 
 Inactivity
 Place at least one trade every 14 days. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. If you are going to be away, tell support in advance.
 Please monitor our website and Discord for announcements about trading parameters, updates, or system changes.
-Updated 25 November 2026
+Updated 28 November 2026
 Back to top
