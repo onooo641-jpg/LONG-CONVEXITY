@@ -1,0 +1,13 @@
+=== ubatchd3
+  symbols with data in window: 205; months 41
+  0/205 symbols, 1807 rows, 7s
+  25/205 symbols, 296163 rows, 17s
+  50/205 symbols, 772294 rows, 33s
+  75/205 symbols, 1166898 rows, 45s
+  100/205 symbols, 1540891 rows, 59s
+  125/205 symbols, 1875133 rows, 69s
+  150/205 symbols, 2270867 rows, 85s
+  175/205 symbols, 2679685 rows, 98s
+  200/205 symbols, 3137805 rows, 112s
+  wrote batchd3_binance_1h.parquet: 3240156 rows
+=== ubatchd3 done in 117s  ok 0 fail 0
