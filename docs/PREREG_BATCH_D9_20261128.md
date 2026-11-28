@@ -50,3 +50,17 @@
 weight.
 
 **Script/output:** `scripts/batch_d9_20261128.py` → `docs/jx_runs/batch_d9_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_d9_20261128.txt`, re-run identical): **0 of 4**
+
+| # | Rule | Stage 1 2018–21 | Stage 2 2022–26 (unseen) | Verdict |
+|---|---|---|---|---|
+| 728 | extreme fear → alt basket long 30 d | +6.68% (n 12, t 0.81) | −4.97% (n 11) | FAIL |
+| 729 | extreme greed → alts short vs BTC 30 d | −15.65% (n 4) | −1.21% (n 3) | FAIL |
+| 730 | fear shock → alt basket long 14 d | +3.63% (n 13) | −7.67% (n 8) | FAIL |
+| 731 | extreme fear → BTC long 30 d | **+10.31% (n 14, t 2.02)** | −1.66% (n 11) | FAIL |
+
+**Reading:**
+- "Buy extreme fear" worked in 2018–2021: the March 2020 crash and the 2019 lows.
+- It failed after 2022. In 2022 and in 2025–26 extreme fear kept getting worse (the LUNA/FTX era and the 2025–26 slide).
+- The folklore signal is a regime artifact, not a durable edge. It is another case where Stage 1 alone would have misled (like D7).

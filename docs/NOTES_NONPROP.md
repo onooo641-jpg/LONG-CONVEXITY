@@ -566,6 +566,10 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch D9 (#728–#731): Fear & Greed contrarian timing, 0 of 4
+- "Buy extreme fear" made +10%/trade on BTC in 2018–21, but lost in 2022–26 (−1.7% BTC, −5.0% alt basket). Greed shorts lost too.
+- It is a regime artifact. Details: `docs/PREREG_BATCH_D9_20261128.md`.
+
 ## 2026-11-28 — Batch R2: #529 size is not a constraint; #536 is fragile
 - #529: the volume traded while price was at or below the bid is a median $20M per wick on Binance 2020–23, so a $1,500 order
   always fits.
