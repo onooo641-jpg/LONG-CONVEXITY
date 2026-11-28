@@ -1,0 +1,6 @@
+=== ubatchnf40
+  markets: {'paradex': 10, 'lighter': 10, 'extended': 10, 'pacifica': 10, 'hl': 10}
+  trades per venue: {'hl': 7746, 'lighter': 20521, 'pacifica': 3496}
+  wrote batchnf40_trades.parquet: 31763 rows
+  wrote batchnf40_vol24h.parquet: 50 rows
+=== ubatchnf40 done in 2422s  ok 0 fail 0
