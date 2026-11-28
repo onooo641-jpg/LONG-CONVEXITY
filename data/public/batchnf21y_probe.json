@@ -1,0 +1,64 @@
+{
+ "steps": [
+  {
+   "step": "subnet_done",
+   "netuid": 1,
+   "rows": 40
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 64,
+   "rows": 80
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 110,
+   "rows": 120
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 54,
+   "rows": 160
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 28,
+   "rows": 200
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 61,
+   "rows": 240
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 24,
+   "rows": 280
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 107,
+   "rows": 320
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 118,
+   "rows": 360
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 80,
+   "rows": 400
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 53,
+   "rows": 440
+  },
+  {
+   "step": "subnet_done",
+   "netuid": 74,
+   "rows": 480
+  }
+ ]
+}
