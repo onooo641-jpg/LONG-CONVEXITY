@@ -44,3 +44,19 @@
 **Multiple testing:** four tests in the wick family. Only a pass with Stage 2 t ≥ 2.5 goes to the forward log.
 
 **Script/output:** `scripts/batch_nf33_20261128.py` → `docs/jx_runs/batch_nf33_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf33_20261128.txt`, re-run identical): **0 of 4 valid**
+
+| # | Venue, exit | Stage 1 | Stage 2 | Delayed check (Stage 2) | Verdict |
+|---|---|---|---|---|---|
+| 674 | HL, same-hour close | +0.05% (n 2,138) | −0.23% (t −4.90) | +0.09% | FAIL |
+| 675 | HL, +4h | **+0.60% (t 5.66)** | +0.01% (n 2,817) | −0.04% | FAIL |
+| 676 | Paradex, +4h | +0.38% | **+0.90% (t 2.68)**, $2.6K/yr | **−0.14%** | printed PASS → **not valid** (fails the registered delayed check) |
+| 677 | thin venues pooled, +4h | +0.31% (t 4.34) | −0.09% | +0.11% | FAIL |
+
+**Reading:**
+- Hourly wick bids on HL paid through mid-August, then went to zero: the same Aug–Nov decay as NF15's hourly cascades.
+- The daily #529 rule (durable in D1) does not carry down to hourly bars.
+- **Note on #676:** the registered delayed check is harsh for a resting-bid rule, because the edge *is* the wick fill and delaying the
+  entry removes it. The verdict stands as registered.
+- Paradex wick bids are already forward-logged on daily bars (#636, N15). No hourly line is added.

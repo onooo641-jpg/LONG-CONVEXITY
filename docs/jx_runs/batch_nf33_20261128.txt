@@ -1,0 +1,36 @@
+HL hourly: 196 coins, 2026-04-24 15:00:00+00:00..2026-11-25 15:00:00+00:00
+Paradex hourly: 66 markets
+thin venues hourly: 588 markets
+
+#674 HL hourly wick bids, exit same-hour close
+   Stage 1 2026-04-24..2026-08-15: trades 2138 | mean net +0.05% (t 0.91, win 48%) | $5,827/yr | sum without 3 best $1,103
+   Stage 2 2026-08-16..2026-11-25: trades 3100 | mean net -0.23% (t -4.90, win 50%) | $-31,262/yr | sum without 3 best $-9,251
+   costs x1.5 Stage 2 mean -0.26%
+   VERDICT FAIL
+
+   stale-print check, Stage 2 one hour later: n 3094, mean +0.09% (t 1.32)
+
+#675 HL hourly wick bids, exit +4h
+   Stage 1 2026-04-24..2026-08-15: trades 1950 | mean net +0.60% (t 5.66, win 58%) | $38,766/yr | sum without 3 best $10,696
+   Stage 2 2026-08-16..2026-11-25: trades 2817 | mean net +0.01% (t 0.14, win 56%) | $-7,554/yr | sum without 3 best $-3,186
+   costs x1.5 Stage 2 mean -0.02%
+   VERDICT FAIL
+
+   stale-print check, Stage 2 one hour later: n 2816, mean -0.04% (t -0.54)
+
+#676 Paradex hourly wick bids (zero fees), exit +4h
+   Stage 1 2026-03-01..2026-08-15: trades 179 | mean net +0.38% (t 1.56, win 59%) | $1,814/yr | sum without 3 best $546
+   Stage 2 2026-08-16..2026-11-25: trades 82 | mean net +0.90% (t 2.68, win 61%) | $2,576/yr | sum without 3 best $482
+   costs x1.5 Stage 2 mean +0.83%
+   VERDICT PASS (forward log)
+
+   stale-print check, Stage 2 one hour later: n 75, mean -0.14% (t -0.71)
+
+#677 Backpack + Extended + Pacifica hourly wick bids, exit +4h
+   Stage 1 2026-02-07..2026-08-15: trades 2990 | mean net +0.31% (t 4.34, win 57%) | $12,608/yr | sum without 3 best $5,239
+   Stage 2 2026-08-16..2026-11-25: trades 2696 | mean net -0.09% (t -0.85, win 52%) | $-26,878/yr | sum without 3 best $-9,122
+   costs x1.5 Stage 2 mean -0.12%
+   VERDICT FAIL
+
+   stale-print check, Stage 2 one hour later: n 2631, mean +0.11% (t 1.41)
+

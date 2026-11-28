@@ -537,6 +537,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF27 (#651–#654), Aster funding snapshot: 0 of 4
 - Holding the receiving side for minutes across settlement collects +0.34–0.64% funding, but price moves against the receiver by about as much (−0.25% to −0.68%); every window loses after fees. Priced in.
 
+## 2026-11-28 — Batch NF33 (#674–#677), hourly wick bids: 0 of 4 valid
+- HL hourly wick bids paid until mid-August then ~0 (same decay as NF15); Paradex hourly printed PASS but failed the registered delayed check; thin venues fail. The durable daily #529 does not carry to hourly bars.
+
 ## 2026-11-28 — Batch D1 (durable track): #529 wick rule is durable on unseen 2020–2023
 - On Binance 2020-01..2023-05 (never used by any wick test; LUNA/FTT included), #529 (#389 + #522 on one pot, the rule in the forward test) is positive every year (2022 +0.85%/fill, t 2.56) and every BTC regime (bear +3.34%); pooled +4.87%/fill, t 26.2.
 - The single rules are not durable (2022 or bear regimes negative). Strongest durability evidence for any non-prop edge so far; HL forward test still decides.
