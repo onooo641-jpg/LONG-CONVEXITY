@@ -106,3 +106,24 @@ execute.
   - The profit is concentrated in 3 subnets.
 - It stays **forward-only (N16)**. Before money, the yield must be verified against live on-chain staking (stake a small amount, or
   read a validator's actual dividends), and the forward months must not depend on 1–3 subnets.
+
+## Addendum 3 (2026-11-28, before any forward data exists): forward-only momentum variants on Bittensor (radar N16 snapshots)
+- **Purpose:** find whether a better Bittensor momentum "slot" exists **without data-mining 2026**.
+- All variants are scored only on forward data from 2026-12-01, with the NF20/NF21 engine (yield model, slippage, TAO hedge,
+  deregistration = −100%).
+- #627 stays the primary forward test.
+
+| Variant | Rule |
+|---|---|
+| F1 | #627 with a **6-week** lookback (the strongest in the diagnostics; chosen there, so it must earn its place forward) |
+| F2 | #627 rebalanced **every 2 weeks** (Saturday snapshots) |
+| F3 | **top 5** instead of top 10 (capacity check: $1,500 × 5) |
+| F4 | **momentum timing:** hold #627's top 10 only when the equal-weight 4-week return of all eligible subnets is > 0, otherwise stay in TAO root stake (yield only, no alpha price risk) |
+| F5 | **long-only market-neutral-by-construction:** #627's top 10 minus an equal-weight basket of all eligible subnets (reported as the pure relative edge; not tradeable alone, since alphas cannot be shorted) |
+
+**Multiple testing:**
+- With #627 itself that makes 6 forward lines.
+- At the final review (2027-06-30), a variant replaces #627 only if its forward mean beats #627's by ≥ 1%/month **and** its forward t
+  ≥ 2.5.
+- Otherwise #627 stands.
+- F5 is diagnostic only.
