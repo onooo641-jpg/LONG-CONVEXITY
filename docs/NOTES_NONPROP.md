@@ -566,6 +566,14 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch NF41 (#734–#737): GPU rental / DePIN host economics (first time measured)
+- Akash A100 80GB clears the snapshot at a +94%/yr upper bound ($1.49/h, 71% allocated). Realistically it is lower: SXM4
+  hardware, a host server, and a new provider's lower utilisation.
+- An 8-week forward log (N21) runs to 2027-01-24, with a price-decay check.
+- Vast.ai (+39%, utilisation assumed), io.net (0.5% utilisation) and Akash CPU (+27%) are killed.
+- It would be a hardware business needing Jx's approval to spend. Unregistered observation: RTX PRO 6000 is 90% allocated at
+  $2.21/h (logged as a diagnostic).
+
 ## 2026-11-28 — Batch R3: #683 (new-listing hourly bid, same-hour exit) holds on 713 unseen Binance listings 2023–26
 - +0.46%/fill, t 3.4, positive in every listing year, about $4.2K/yr.
 - #682 (+4 h exit) does not hold (t 1.7; 2026 listings negative).

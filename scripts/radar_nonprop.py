@@ -804,6 +804,38 @@ def n20_hyperevm_gaps(fetch, today, rows, health, out: Path):
     health["N20 HyperEVM gaps (NF29 S2)"] = f"trades logged {len(allr)}, HL minutes {len(hn)} today"
 
 
+def n21_akash_gpu(fetch, today, rows, health, out: Path):
+    """N21 (NF41 Stage 2, addendum 1): daily Akash GPU price + allocation snapshot, 2026-11-29..2027-01-24."""
+    import json as _j
+    if not ("2026-11-29" <= today <= "2027-01-24"):
+        health["N21 Akash GPU (NF41 S2)"] = "outside window 2026-11-29..2027-01-24"
+        return
+    _, tp = fetch("https://console-api.akash.network/v1/gpu-prices", accept="application/json")
+    _, ta = fetch("https://console-api.akash.network/v1/gpu", accept="application/json")
+    jp, ja = (_j.loads(tp) if tp else {}) or {}, (_j.loads(ta) if ta else {}) or {}
+    alloc = {}
+    for vend in ((ja.get("gpus") or {}).get("details") or {}).values():
+        for x in vend:
+            k = (str(x.get("model")).lower(), str(x.get("ram")))
+            a = alloc.setdefault(k, [0, 0])
+            a[0] += x.get("allocatable", 0)
+            a[1] += x.get("allocated", 0)
+    recs = []
+    for x in jp.get("models") or []:
+        k = (str(x.get("model")).lower(), str(x.get("ram")))
+        p = x.get("price") or {}
+        recs.append({"day": today, "model": k[0], "ram": k[1], "units": (x.get("availability") or {}).get("total"),
+                     "providers": (x.get("providerAvailability") or {}).get("total"), "price_med": p.get("med"),
+                     "price_wavg": p.get("weightedAverage"), "allocatable": alloc.get(k, [None, None])[0],
+                     "allocated": alloc.get(k, [None, None])[1]})
+    f = out / "akash_gpu_daily.parquet"
+    new = pd.DataFrame(recs)
+    old = pd.read_parquet(f) if f.exists() else new.iloc[0:0]
+    allr = pd.concat([old[old["day"] != today], new], ignore_index=True)
+    allr.to_parquet(f, index=False)
+    health["N21 Akash GPU (NF41 S2)"] = f"models {len(new)} today, rows {len(allr)}"
+
+
 def run(fetch, jget, today, out: Path, root: Path, changes_today):
     """Returns (leads_all, new_today, health)."""
     rows, health = [], {}
@@ -820,6 +852,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N18", lambda: n18_529_other_venues(fetch, today, rows, health, out)),
                      ("N19", lambda: n19_luno_529(fetch, today, rows, health, out)),
                      ("N20", lambda: n20_hyperevm_gaps(fetch, today, rows, health, out)),
+                     ("N21", lambda: n21_akash_gpu(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()

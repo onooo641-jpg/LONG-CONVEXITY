@@ -1,0 +1,35 @@
+snapshot 2026-11-28 17:20:47 UTC
+
+Vast.ai: 128 distinct offers returned (API capped the reply at 64 per query; the rented filter was not applied)
+#734 Vast.ai GPU hosting (snapshot sample)
+   H100       listed units    2 | $/GPU-h 2.336 | utilisation 50% | net $7,121/GPU-yr | ROI +28%/yr | $15K buys 0 -> $0/yr (< 30 units: not eligible)
+   L40S       listed units    6 | $/GPU-h 0.429 | utilisation 50% | net $1,134/GPU-yr | ROI +14%/yr | $15K buys 1 -> $1,134/yr (< 30 units: not eligible)
+   RTX 3090   listed units    7 | $/GPU-h 0.121 | utilisation 50% | net $122/GPU-yr | ROI +15%/yr | $15K buys 18 -> $2,194/yr (< 30 units: not eligible)
+   RTX 4090   listed units   17 | $/GPU-h 0.381 | utilisation 50% | net $896/GPU-yr | ROI +45%/yr | $15K buys 7 -> $6,272/yr (< 30 units: not eligible)
+   RTX 5090   listed units   33 | $/GPU-h 0.495 | utilisation 50% | net $1,172/GPU-yr | ROI +39%/yr | $15K buys 5 -> $5,861/yr
+   utilisation source: ASSUMED 50% (rented counts not exposed); platform take 25%; power $0.12/kWh x 1.5
+   best eligible: RTX 5090 ROI +39%, $5,861/yr
+   VERDICT KILL (Stage 1)
+
+#735 Akash GPU providers
+   A100 80GB  listed units  120 | $/GPU-h 1.490 | utilisation 71% | net $8,429/GPU-yr | ROI +94%/yr | $15K buys 1 -> $8,429/yr
+   H100       listed units   64 | $/GPU-h 2.560 | utilisation 56% | net $11,489/GPU-yr | ROI +46%/yr | $15K buys 0 -> $0/yr
+   RTX 3090   listed units   11 | $/GPU-h 0.160 | utilisation 36% | net $289/GPU-yr | ROI +36%/yr | $15K buys 18 -> $5,195/yr (< 30 units: not eligible)
+   RTX 4090   listed units    2 | $/GPU-h 0.340 | utilisation 0% | net $0/GPU-yr | ROI +0%/yr | $15K buys 7 -> $0/yr (< 30 units: not eligible)
+   RTX 5090   listed units    2 | $/GPU-h 0.580 | utilisation 50% | net $1,985/GPU-yr | ROI +66%/yr | $15K buys 5 -> $9,927/yr (< 30 units: not eligible)
+   utilisation source: allocated / allocatable (Akash API); platform take 4%; power $0.12/kWh x 1.5
+   best eligible: A100 80GB ROI +94%, $8,429/yr
+   VERDICT SURVIVES snapshot -> 8-week forward log of price and utilisation
+
+#736 io.net workers
+   active GPUs 1620, verified 327085, total 1061267: utilisation 0.50% of verified
+   RTX 4090 even at a generous $1.00/GPU-h: net $40/GPU-yr, ROI +2.0%/yr, $15K -> $279/yr
+   H100 even at a generous $1.00/GPU-h: net $38/GPU-yr, ROI +0.2%/yr, $15K -> $0/yr
+   VERDICT KILL (Stage 1)
+
+#737 Akash CPU providers (non-GPU)
+   network spend $11,122/day; of which all GPU models ~$9,698/day; rest (CPU/other) ~$1,425/day
+   vCPUs active 3,956 of 13,372 (30%); revenue per listed vCPU $38.89/yr
+   a $15K 128-vCPU server: gross $4,779/yr - power $788 = $3,990/yr (ROI +27%)
+   VERDICT KILL (Stage 1)
+

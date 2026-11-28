@@ -41,3 +41,40 @@
   - hosting a GPU at home vs colocation.
 
 **Script/output:** `scripts/batch_nf41_20261128.py` → `docs/jx_runs/batch_nf41_20261128.txt`, re-run identical.
+
+## Result (2026-11-28 snapshot; `docs/jx_runs/batch_nf41_20261128.txt`, re-run identical)
+**Mechanical fix before recording:** #737's first computation subtracted only the six scored GPU models from Akash's network
+spend. Revenue from the other GPUs (B300, RTX PRO 6000, V100 and others) was therefore counted as CPU revenue (an apparent
+125% ROI). The fix subtracts all GPU models; the rule's intent was "non-GPU" revenue.
+
+| # | Mechanism | Best eligible model | ROI/yr (stressed power) | $15K → $/yr | Verdict |
+|---|---|---|---|---|---|
+| 734 | Vast.ai hosting | RTX 5090, $0.495/h, utilisation **assumed** 50% | +39% | $5,861 | KILL (< 50%) |
+| 735 | **Akash GPU** | **A100 80GB**, $1.49/h, 71% allocated (120 units, **3 providers**) | **+94%** | **$8,429** (one GPU) | **SURVIVES snapshot** |
+| 736 | io.net | — (0.50% of verified GPUs active) | ≈ 0% | ≈ $0 | KILL |
+| 737 | Akash CPU | 128-vCPU server, non-GPU spend about $1.4K/day across 13.4K vCPUs (30% active) | +27% | $3,990 | KILL |
+
+**Why #735's 94% is an upper bound:**
+- **Hardware:** $9,000 assumes a PCIe A100 80GB card. Akash's A100s are SXM4, which only exists in 8-GPU HGX servers. A PCIe card
+  also needs a host server and power and cooling. Realistic ROI is lower, about 60–70% if the host costs about $3K.
+- **Utilisation:** 71% belongs to the 3 incumbent providers. A new provider competes for a small market (Akash's total spend is
+  about $11K/day), so its utilisation will be lower.
+- **Price decay:** GPU rental prices fell sharply in 2024–25. One snapshot cannot show the trend, which is why there is a forward log.
+- **Desk items, not scored:**
+  - Akash is permissionless: run a Kubernetes provider and get paid in AKT/USDC.
+  - Malaysia access is not restricted (unverified).
+  - It needs a stable connection, a public IP and 24/7 uptime.
+  - Spending money needs Jx's approval.
+
+**Not pre-registered (observation only, carried to the forward log as a diagnostic):** RTX PRO 6000 (96 GB): 89 units, 90%
+allocated, $2.21/h. It was not in the fixed hardware list, so it is not scored.
+
+## Addendum 1 (2026-11-28, before any forward data): Stage 2 forward log (radar N21), 8 weeks
+- **Data:** radar N21 snapshots Akash `/v1/gpu-prices` and `/v1/gpu` daily, 2026-11-29..2027-01-24.
+- **#735 Stage 2 PASS (still not a purchase decision):** all of
+  - the A100 80GB **8-week mean** price × utilisation gives ROI ≥ 50%/yr under the registered formula, **and** ≥ 35%/yr with
+    hardware at $12,000 (card + host share);
+  - the last-2-week mean price ≥ 80% of the first-2-week mean (decay < 20% over 8 weeks);
+  - ≥ 3 providers still list the model.
+- RTX PRO 6000 is logged as a diagnostic only.
+- **Output:** `scripts/batch_nf41s2_20261128.py` → `docs/jx_runs/batch_nf41s2_20261128.txt` after 2027-01-24.
