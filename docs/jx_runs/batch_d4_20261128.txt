@@ -1,0 +1,22 @@
+Binance spot daily: 196 pairs used (92 USDT, rest BTC-quoted), 2017-08-17..2019-12-31
+
+#686 #529 = #389 + #522 on one pot (spot)
+   pooled 2018-01-01..2019-12-31: fills 2156 | mean net +4.52% (t 19.90, win 69%) | $42,367/yr | without best day $40,327/yr
+   costs x1.5 mean +4.42%
+   2018: trades 1283, mean +5.61% (t 17.05)
+   2019: trades 873, mean +2.93% (t 10.58)
+   regime bear: trades 711, mean +3.68% (t 11.02)
+   regime bull: trades 928, mean +5.72% (t 14.97)
+   regime flat: trades 517, mean +3.53% (t 7.72)
+   VERDICT DURABLE
+
+#687 #536 new pairs, first 30 days, bid at prev close x 0.85 (spot)
+   pooled 2018-01-01..2019-12-31: fills 296 | mean net +2.50% (t 3.08, win 55%) | $5,143/yr | without best day $4,043/yr
+   costs x1.5 mean +2.40%
+   2018: trades 191, mean +3.78% (t 3.25)
+   2019: trades 105, mean +0.19% (t 0.22)
+   regime bear: trades 84, mean +2.06% (t 2.22)
+   regime bull: trades 166, mean +3.47% (t 2.82)
+   regime flat: trades 46, mean -0.18% (t -0.08)
+   VERDICT NOT DURABLE (regimes <= 0: ['flat'])
+

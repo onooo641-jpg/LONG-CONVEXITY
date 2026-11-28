@@ -25,7 +25,7 @@ def durability(num, label, f, f15, reg, delayed=None):
         return
     f = D1.pot(f)
     s = WK.summ(f, WIN)
-    print(WK.fmt("pooled 2020-01..2023-05", s))
+    print(WK.fmt(f"pooled {WIN[0].date()}..{WIN[1].date()}", s))
     f15 = f15[(f15["day"] >= WIN[0]) & (f15["day"] <= WIN[1])]
     print(f"   costs x1.5 mean {f15['ret'].mean():+.2%}")
     yrs_ok = True

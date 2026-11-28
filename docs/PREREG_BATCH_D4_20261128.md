@@ -25,3 +25,24 @@ BTC pairs where no USDT pair existed, converted to USD using BTCUSDT). Delisted 
 **Caveat:** mechanism evidence only (Binance not usable from Malaysia; spot fees were higher then).
 
 **Script/output:** `scripts/batch_d4_20261128.py` → `docs/jx_runs/batch_d4_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_d4_20261128.txt`, re-run identical): **#529 DURABLE in the 2018–19 spot era; #536 not**
+- **Data:**
+  - 1,265 spot pairs listed; 196 used (92 USDT pairs; BTC-quoted pairs where no USDT pair existed).
+  - 2017-08..2019-12; delisted pairs included.
+- **Label fix:** the printed pooled-window label was hard-coded to D3's window. It now prints the window used; D3 was re-run (numbers
+  unchanged) and both outputs re-run identical.
+
+| # | Rule (spot, 0.1%/side) | Pooled 2018–2019 | 2018 | 2019 | Bear / bull / flat | Verdict |
+|---|---|---|---|---|---|---|
+| 686 | **#529** | **+4.52%/fill (t 19.9)**, 2,156 fills | +5.61% | +2.93% | +3.68% / +5.72% / +3.53% | **DURABLE** |
+| 687 | #536 new pairs | +2.50% (t 3.08), 296 fills | +3.78% | +0.19% | +2.06% / +3.47% / **−0.18%** | NOT DURABLE (flat regime) |
+
+**Reading:**
+- **#529 has now held in three independent settings:**
+  - HL 2023–26 (backtest);
+  - Binance perps 2020–23 (D1);
+  - **Binance spot 2018–19, the crypto winter, before perps** (D4).
+- The payer does not depend on one venue's liquidation engine: forced and panic selling wick through resting bids in every era tested.
+- #536 is durable on 2020–23 perps but **not** in 2018–19 spot (flat-market and 2019 weakness). It stays a forward-tested add-on.
+- Mechanism evidence only (Binance spot then had 0.1% fees and is not usable from Malaysia).

@@ -14,6 +14,8 @@
 | NF2 (#537–#542) | Aster/dYdX listing fade, pump short, crash bounce, dying-listing bleed | 0/4; forward-only #541/#542 |
 | NF3 (#543–#546) | Binance events shorted on HL | 0/4 |
 | NF4 (#547–#551) | Korean retail flows (Upbit) on HL | 0/4; forward-only #551 |
+| D4 (#686–#687) | durable: #529 and #536 on Binance spot 2018–19 | done: #529 DURABLE (3rd era); #536 not |
+| NF35 (#688–#698) | #529 on 11 more venues | printed 7 passes ($130K) but mostly venue-only spikes; credible core ~$17K/yr on Aster/Extended/Backpack/Pacifica → forward N18 |
 | NF34 (#682–#685) | new listings first 72h hourly (Binance, HL) | done: #682/#683 PASS (small) → forward N17 |
 | D3 (#680–#681) | durable track: #536 and #569 on unseen Binance 2020–2023 | done: #536 DURABLE; #569 not |
 | D2 (#678–#679) | prop at sale prices (prop workstream; does not count for durable non-prop, Jx) | TTP Prime qualifies at ≥ 50% off |
