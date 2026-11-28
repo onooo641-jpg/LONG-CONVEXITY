@@ -4384,6 +4384,40 @@ def job_ubatchnf40s2():
     (OUT / f"batchnf40s2_probe_{session}.json").write_text(json.dumps(probe, indent=1))
 
 
+def job_ubatchr5():
+    """Batch R5: Paradex hourly klines 2024-01-01..2026-03-01 for every perp (backwards paging, empty windows skipped)."""
+    pb = "https://api.prod.paradex.trade/v1"
+    lo, Z, step = int(pd.Timestamp("2024-01-01", tz="UTC").timestamp()), int(pd.Timestamp("2026-03-01", tz="UTC").timestamp()), 3600
+    st, mm = req(f"{pb}/markets", None, 60, {"Accept": "application/json"})
+    syms = [m["symbol"] for m in ((mm or {}).get("results") or []) if isinstance(m, dict) and str(m.get("asset_kind")) == "PERP"]
+    print(f"  paradex perps {len(syms)}", flush=True)
+    recs, probe = [], {}
+    for s in syms:
+        end = Z
+        for _ in range(25):
+            st0 = max(lo, end - 1000 * step)
+            st, d = req(f"{pb}/markets/klines?symbol={s}&resolution=60&start_at={st0 * 1000}&end_at={end * 1000}", None, 40,
+                        {"Accept": "application/json"})
+            if s == syms[0] and "first" not in probe:
+                probe["first"] = {"status": st, "head": json.dumps(d)[:800] if isinstance(d, (dict, list)) else str(d)[:300]}
+            if st == 429:
+                time.sleep(10)
+                continue
+            items = (d or {}).get("results") or [] if isinstance(d, dict) else []
+            for x in items:
+                if isinstance(x, list) and len(x) >= 6:
+                    recs.append((s.split("-")[0], int(x[0]), float(x[1]), float(x[2]), float(x[3]), float(x[4]), float(x[5]) * float(x[4])))
+            if st0 <= lo:
+                break
+            end = st0 - 1
+            time.sleep(0.15)
+    df = pd.DataFrame(recs, columns=["coin", "t", "o", "h", "l", "c", "v_usd"]).drop_duplicates(["coin", "t"])
+    print(f"  rows {len(df)}, markets {df['coin'].nunique() if len(df) else 0}", flush=True)
+    save("batchr5_paradex_1h.parquet", df)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchr5_probe.json").write_text(json.dumps(probe, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
