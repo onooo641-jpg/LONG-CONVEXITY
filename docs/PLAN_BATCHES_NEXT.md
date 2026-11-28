@@ -1,6 +1,7 @@
 # Batch queue after O–Z (Jx 2026-11-28: "continue batching until I say so"; ≥ 4 ideas per batch; nicher areas)
 
 **Rules for every batch:**
+- **capacity bar (Jx 2026-11-28): only ideas that can plausibly make ≥ $10K/yr on a Malaysia-usable venue at realistic size.** Stage 0 estimates fills/yr × size × typical edge; below ~$10K the idea is dropped before any data work. Stage 2 PASS also needs ≥ $10K/yr. Smaller passes are recorded only as add-ons;
 - **stay in thin, retail, permissionless venues** (where #389/#520/#536 passed); no national equity markets and no stock-anchored perps (Jx 2026-11-28);
 - desk checks G5/G6 (`docs/HANDOFF_NONPROP.md`);
 - pre-register before running; Stage 1 kill-only; Stage 2 unseen;
