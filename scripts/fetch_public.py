@@ -2117,6 +2117,16 @@ def job_us2dmargin():
 
 JOBS["us2dmargin"] = job_us2dmargin
 
+
+def job_ubatchnf44():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ubatchnf44 as _j
+    _j()
+
+
+JOBS["ubatchnf44"] = job_ubatchnf44
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

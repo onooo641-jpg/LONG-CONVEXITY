@@ -1,2 +1,2 @@
-# S2d margin check from public accounts
-us2dmargin
+# Batch NF44: public-sale pages
+ubatchnf44

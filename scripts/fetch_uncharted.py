@@ -4455,6 +4455,47 @@ def job_us2dmargin():
     save("s2d_margin_accounts.parquet", pd.DataFrame(rows))
 
 
+def job_ubatchnf44():
+    """Batch NF44: raw pages with per-sale data (CryptoRank Next.js __NEXT_DATA__ and others) for 2025-26 public token sales."""
+    import re as _re
+    H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+         "Accept": "text/html,application/xhtml+xml,application/json"}
+    urls = {
+        "cr_ico_past": "https://cryptorank.io/ico?status=past",
+        "cr_sonar": "https://cryptorank.io/fundraising-platforms/sonar",
+        "cr_echo": "https://cryptorank.io/fundraising-platforms/echo",
+        "cr_legion": "https://cryptorank.io/fundraising-platforms/legion",
+        "cr_buidlpad": "https://cryptorank.io/fundraising-platforms/buidlpad",
+        "cr_metadao": "https://cryptorank.io/fundraising-platforms/metadao",
+        "cr_kaito": "https://cryptorank.io/fundraising-platforms/kaito-launchpad",
+        "cr_coinbase": "https://cryptorank.io/fundraising-platforms/coinbase-token-sales",
+        "cr_api_crowdsales": "https://api.cryptorank.io/v0/crowdsales?status=past&limit=500",
+        "dropstab_ico": "https://dropstab.com/fundraising/ico",
+        "coinlaunch_metadao": "https://coinlaunch.space/launchpads/metadao/",
+        "coinlaunch_sonar": "https://coinlaunch.space/launchpads/sonar/",
+        "coinlaunch_legion": "https://coinlaunch.space/launchpads/legion/",
+        "coinlaunch_buidlpad": "https://coinlaunch.space/launchpads/buidlpad/",
+    }
+    out, probe = {}, {}
+    for k, u in urls.items():
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60) as r:
+                raw = r.read().decode("utf-8", "replace")
+                st = r.status
+        except urllib.error.HTTPError as e:
+            raw, st = "", e.code
+        except Exception as e:  # noqa: BLE001
+            raw, st = "", type(e).__name__
+        m = _re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', raw, _re.S)
+        probe[k] = {"status": st, "bytes": len(raw), "next_data": bool(m)}
+        out[k] = m.group(1) if m else raw[:400000]
+        time.sleep(3)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf44_pages.json").write_text(json.dumps(out))
+    (OUT / "batchnf44_probe.json").write_text(json.dumps(probe, indent=1))
+    print("  probe:", probe, flush=True)
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
