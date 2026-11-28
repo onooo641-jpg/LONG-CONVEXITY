@@ -4224,6 +4224,33 @@ def job_ubatchr3():
     save("batchr3_binance_new_1h.parquet", pd.DataFrame(out, columns=["coin", "t", "o", "h", "l", "c", "v_usd"]))
 
 
+def job_ubatchnf41():
+    """Batch NF41: GPU-rental / DePIN snapshots (Vast.ai offers, Akash GPU prices + availability + dashboard, io.net explorer)."""
+    import urllib.parse as up
+    probe, out = {}, {}
+    J = {"Accept": "application/json"}
+    urls = {
+        "vast_rentable": "https://console.vast.ai/api/v0/bundles/?q=" + up.quote(json.dumps({"rentable": {"eq": True}, "limit": 5000})),
+        "vast_rented": "https://console.vast.ai/api/v0/bundles/?q=" + up.quote(json.dumps({"rented": {"eq": True}, "rentable": {"eq": False}, "limit": 5000})),
+        "akash_gpu_prices": "https://console-api.akash.network/v1/gpu-prices",
+        "akash_gpu": "https://console-api.akash.network/v1/gpu",
+        "akash_dashboard": "https://console-api.akash.network/v1/dashboard-data",
+        "akash_capacity": "https://console-api.akash.network/v1/network-capacity",
+        "ionet_devices": "https://api.io.solutions/v1/io-explorer/network/devices-summary",
+        "ionet_stats": "https://api.io.solutions/v1/io-explorer/network/info",
+    }
+    for k, u in urls.items():
+        st, d = req(u, None, 90, J)
+        probe[k] = {"status": st, "head": json.dumps(d)[:2000] if isinstance(d, (dict, list)) else str(d)[:400]}
+        if st == 200 and isinstance(d, (dict, list)):
+            out[k] = d
+        time.sleep(2)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf41_snap.json").write_text(json.dumps({"fetched": int(time.time()), "data": out}))
+    (OUT / "batchnf41_probe.json").write_text(json.dumps(probe, indent=1))
+    print("  got:", {k: (len(v) if isinstance(v, list) else len(v.get("offers", v)) if isinstance(v, dict) else 0) for k, v in out.items()}, flush=True)
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

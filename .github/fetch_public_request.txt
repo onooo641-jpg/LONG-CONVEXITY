@@ -1,2 +1,2 @@
-# Batch R3: Binance new listings 2023-06..2026-10 hourly
-ubatchr3
+# Batch NF41: GPU rental / DePIN snapshots
+ubatchnf41
