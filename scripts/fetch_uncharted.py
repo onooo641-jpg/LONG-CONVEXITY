@@ -4238,25 +4238,30 @@ def job_ubatchd5():
     now_ms, t0_ms = int(time.time() * 1000), int(pd.Timestamp("2019-01-01").timestamp() * 1000)
     # Luno
     tk = J("https://api.luno.com/api/1/tickers", "luno_tickers") or {}
+    save("batchd5_luno_tickers.json", tk)  # addendum 2: full tickers (current 24h volume = the only public volume figure)
     pairs = [x.get("pair") for x in (tk.get("tickers") or []) if isinstance(x, dict) and str(x.get("pair", "")).endswith("MYR")]
     rows = []
-    for p in pairs:
-        got = []
-        for u in (f"https://api.luno.com/api/exchange/1/candles?pair={p}&since={t0_ms}&duration=86400",
-                  f"https://ajax.luno.com/ajax/1/charts_candles?pair={p}&since={t0_ms // 1000}&duration=86400"):
-            d = J(u, "luno_candles:" + u.split("?")[0])
-            items = (d or {}).get("candles") or (d or {}).get("data") or [] if isinstance(d, dict) else []
+    for p in pairs:  # addendum 2: page forward from 2019 until the chart endpoint returns nothing new
+        since, last = t0_ms // 1000, None
+        for _ in range(12):
+            d = J(f"https://ajax.luno.com/ajax/1/charts_candles?pair={p}&since={since}&duration=86400", "luno_candles_paged")
+            items = (d or {}).get("candles") or [] if isinstance(d, dict) else []
+            got = []
             for x in items:
-                t = x.get("timestamp") or x.get("time") or x.get("t")
-                o, h, l, c, v = (num(x.get(k)) for k in ("open", "high", "low", "close", "volume"))
+                t = x.get("timestamp")
+                o, h, l, c = (num(x.get(k)) for k in ("open", "high", "low", "close"))
                 if t is not None and None not in (o, h, l, c):
-                    t = int(t) if int(t) > 1e11 else int(t) * 1000
-                    got.append((p, t, o, h, l, c, (v or 0) * c))
-            if got:
+                    got.append((p, int(t) * 1000, o, h, l, c, 0.0))
+            if not got:
                 break
-        rows += got
-        time.sleep(0.5)
+            rows += got
+            mx = max(g[1] for g in got) // 1000
+            if last is not None and mx <= last:
+                break
+            last, since = mx, mx + 86400
+            time.sleep(0.4)
     print(f"  luno MYR pairs {len(pairs)}, candle rows {len(rows)}", flush=True)
+    rows = list({(r[0], r[1]): r for r in rows}.values())
     save("batchd5_luno_1d.parquet", pd.DataFrame(rows, columns=["coin", "t", "o", "h", "l", "c", "v_quote"]))
     # HATA, Tokenize, MX Global, Sinegy: tickers + common kline paths
     for ex, tick, kl in (("hata", "https://api.hata.io/orderbook/api/tickers",

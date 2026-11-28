@@ -38,3 +38,18 @@
 - **HATA** tickers 404; **Tokenize** and **Sinegy** URL errors; **MX Global** 403. These are **not testable** from GitHub's servers;
   no workaround is used.
 - Rules unchanged.
+
+## Addendum 2 (2026-11-28, after the daily re-fetch, before acceptance)
+- **First daily run:** 52 MYR pairs, 49,433 days.
+  - **Volume is "0" on every chart candle:** the public chart endpoint does not report volume.
+  - Histories look truncated (XBTMYR ends 2021-09), apparently a per-request cap.
+  - As registered, the pooled result was +5.32%/fill (t 17.2), positive in every year 2019–2026. But **$0/yr and no fills pass the
+    ≥ $5K-volume stale check, so the registered verdict is FAIL / not measurable.**
+- **Fix:**
+  1. Page each pair forward from 2019 until no new candles arrive.
+  2. Save the full ticker file. Current `rolling_24_hour_volume` is the **only public volume figure**.
+- **Capacity estimate (descriptive, not a PASS route):** size per fill = min($1,500, 1% of the pair's *current* 24h MYR volume ÷ 4.4).
+  Reported as an estimated $/yr ceiling. Historical volume is unknown, so the registered stale-print check **cannot** be done from
+  free data.
+- **If the estimate is ≥ $1K/yr**, the next step is a live paper log on Luno (radar), which records real 24h volume at each fill.
+- Verdict rules unchanged.

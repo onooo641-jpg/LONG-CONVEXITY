@@ -1,2 +1,2 @@
-# Batch NF37 Stage 0 probe
-ubatchnf37
+# Batch D5 retry 2: Luno paged daily candles + full tickers (addendum 2)
+ubatchd5
