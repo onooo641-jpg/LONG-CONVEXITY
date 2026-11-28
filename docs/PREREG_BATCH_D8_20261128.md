@@ -81,3 +81,15 @@
   threshold changes.
 - **Output:** `batchd8w_pageviews.parquet`; script `scripts/batch_d8_20261128.py --wikidata` →
   `docs/jx_runs/batch_d8w_20261128.txt`.
+
+## Addendum 1 result (2026-11-28; `docs/jx_runs/batch_d8w_20261128.txt`, re-run identical): **0 of 4; D8 closed**
+- **The expansion did not work.** The Wikidata query (ticker P249 + English article + cryptocurrency class) returned only **39**
+  tickers with pageviews, fewer than the first run's 42. The class filter is too narrow, since most coin items are not typed as
+  Q13479982 subclasses. No further universe changes will be made; doing so after two looks would be fishing.
+- **#718:** Stage 1 −5.94% (19 trades), Stage 2 +8.38% (t 2.14, 17 trades), $442/yr. FAIL (n < 30, below $1K/yr).
+  - Across both universes it is positive in 2022–26 but negative in 2020–21, with very few trades.
+- **#719:** 1 trade. **#720:** Stage 2 +1.59% (t 0.87). **#721:** 3 trades. All FAIL.
+- **Data note:** #720's Stage 1 sign differs between the two universes (−2.43% vs +2.43%, both 210 trades). It is a fragile signal
+  either way, and the verdict is FAIL in both.
+- **Conclusion:** Wikipedia attention gives no tradeable, durable edge at the registered size. The attention-spike short is a weak
+  2022–26 pattern only.

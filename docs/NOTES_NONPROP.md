@@ -566,6 +566,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch D8 (#718–#721): Wikipedia attention, 0 of 4, closed
+- Shorting after an attention spike is positive in 2022–26 in both universes (+8–13%/trade) but negative in 2020–21, with only 14–17
+  trades and about $500/yr.
+- Not tradeable at size, not durable.
+
 ## 2026-11-28 — Batch R5: #636 (Paradex wick bids) holds on unseen 2024–26 history
 - +5.74%/fill, t 5.6, about $5.3K/yr ($3.0K without the best day). Negative only in the 2025-H2 crash half-year.
 - A genuine add-on to #529 on a zero-fee venue.
