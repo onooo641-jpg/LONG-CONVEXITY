@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 1 min ago
+Data updated 2 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -255,7 +255,7 @@ $400K
 Firm
 Aq
 AquaFunded
-17266
+17268
 4.4
 347
 reviews
@@ -290,7 +290,7 @@ Firm
 5
 E8
 E8 Markets
-39336
+39337
 4.8
 498
 reviews
@@ -341,7 +341,7 @@ Firm
 8
 Ma
 Maven
-48342
+48343
 4.2
 804
 reviews
@@ -377,7 +377,7 @@ Firm
 10
 Cr
 Crypto Fund Trader
-39936
+39939
 4.1
 114
 reviews
