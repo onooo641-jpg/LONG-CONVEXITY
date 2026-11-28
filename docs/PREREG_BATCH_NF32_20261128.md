@@ -49,3 +49,12 @@ also beats the placebo's 90th percentile there.
 - **Bittensor:** staking yield offsets the bleed (placebo ≈ 0), so only there is the same relative edge positive in absolute terms.
 - This strengthens #627's case that the effect is real (two independent universes), and confirms that it depends on the yield.
 - The forward test N16 and the yield verification remain the gate.
+
+**Post-hoc check (2026-11-28; descriptive only, not a test; Jx questioned the reading):**
+- The same #668 rule, **unhedged in USD**, in Stage 2: momentum −3.11%/month against a random 10-token portfolio at −5.11%/month.
+- HYPE itself rose +8.58%/month in that window. Most of the "−14% vs HYPE" bleed was the hedge leg, not the tokens.
+- **Corrected reading:**
+  - HL spot tokens fall about 5%/month in USD after the 1.23%/month cost.
+  - Momentum's relative edge (about +2 points a month) is real, but it is not enough to turn a falling universe positive without
+    shorting.
+  - The conclusion is unchanged.
