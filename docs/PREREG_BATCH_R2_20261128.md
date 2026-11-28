@@ -16,3 +16,25 @@
 - **#723:** in both eras, the stressed mean per fill > 0 and the stressed $/yr ≥ 50% of base.
 
 **Script/output:** `scripts/batch_r2_20261128.py` → `docs/jx_runs/batch_r2_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_r2_20261128.txt`, re-run identical)
+
+**#722, #529 size realism: ROBUST.**
+- All 4,908 Binance fills have hourly data.
+- Median volume in the hours that traded at or below the bid: **$20.4M**. A 10% cap never binds on a $1,500 order.
+- 34% of wicks lasted only one hour; the median is 3 hours below the bid.
+- **Caveat:** "wick volume" counts the whole hour's volume, not only the volume below the bid, so it overstates depth. But even a 1%
+  cap would be about $200K per fill. On Binance-era books, size is not a constraint at $1,500.
+- **Not covered:** HL's thinner books. HL hourly data covers only 2026-04..11; the HL forward test (N10) records real live volume.
+
+**#723, #536 under stress: NOT ROBUST.**
+
+| Era | Base | 2% through + costs × 3 |
+|---|---|---|
+| Binance 2020–23 | +2.62% / $6,234/yr | +1.15% / $2,247/yr (36%) |
+| HL 2023–26 | +2.86% / $3,718/yr | +1.65% / $873/yr (23%) |
+
+- #536's mean stays positive, but most of its dollars come from shallow fills.
+- Under stress it falls below the $1K/yr floor on HL. It stays a small add-on only, and its forward log (N13) decides.
+
+**Overall:** #529 now has robustness checks on fill depth, costs, size, three eras and drawdown. #536 is fragile.

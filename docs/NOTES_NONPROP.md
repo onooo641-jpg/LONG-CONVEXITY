@@ -566,6 +566,12 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch R2: #529 size is not a constraint; #536 is fragile
+- #529: the volume traded while price was at or below the bid is a median $20M per wick on Binance 2020–23, so a $1,500 order
+  always fits.
+- #536: needing a 2% print plus costs × 3 cuts it to $2.2K/yr (Binance) and $0.9K/yr (HL). It stays positive but small. N13
+  forward log decides.
+
 ## 2026-11-28 — NF29 (HyperEVM pools vs HL book): Stage 1 pilot survives, weakly; Stage 2 forward log N20 to 2026-12-20
 - The RPC retry was unusable: 54 minutes, no overlap with HL candles. That was a data failure, not a kill. Switched to GeckoTerminal trades.
 - Pilot: $24.6K/yr annualised, but from only about $33 over about a day. Most of it comes from one pool's 5.5 hours, and comparing

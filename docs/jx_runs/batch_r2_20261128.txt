@@ -1,0 +1,16 @@
+#722 #529 wick-volume size cap, Binance USD-M 2020-01..2023-05
+   fills 4908; with hourly data 4908 (dropped 0); no hourly bar below the bid (daily/hourly mismatch) 0
+   registered size: fills 4908, mean +4.87%, $31,483/yr
+   realistic size (<= 10% of volume while at/below the bid): $31,483/yr (100% of registered)
+   wick lasted one hour only: 34% of fills; median hours below bid 3; median wick volume $20,352,556; cap binds on 0% of fills
+   2020: registered $48,007 vs realistic $48,007 (before pot cap)
+   2021: registered $279,378 vs realistic $279,378 (before pot cap)
+   2022: registered $20,739 vs realistic $20,739 (before pot cap)
+   2023: registered $10,201 vs realistic $10,201 (before pot cap)
+   VERDICT ROBUST (realistic >= 50% of registered and >= $10,000/yr)
+
+#723 #536 new-listing wick bids under 2% through + costs x3
+   Binance USD-M 2020-01..2023-05: base fills 537, mean +2.62%, $6,234/yr | stressed fills 433, mean +1.15%, $2,247/yr (36%) -> fails
+   HL 2023-06..2026-10: base fills 614, mean +2.86%, $3,718/yr | stressed fills 523, mean +1.65%, $873/yr (23%) -> fails
+   VERDICT NOT ROBUST
+
