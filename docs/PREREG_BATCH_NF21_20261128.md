@@ -127,3 +127,18 @@ execute.
   ≥ 2.5.
 - Otherwise #627 stands.
 - F5 is diagnostic only.
+
+## Addendum 4 (2026-11-28, before fetching): yield-model verification against on-chain dividends (NF20's registered sanity gate)
+- **Data (job `ubatchnf21y`):** for 12 subnets (SN1, SN64, and #627's 10 most-held Stage 2 subnets), read the following.
+  - **Current block** (finney, no archive limit): the top 8 validators per subnet by stake.
+  - **At the current block and at 4 historical blocks (2026-03-01, 2026-06-01, 2026-09-01, 2026-11-01; archive):**
+    `SubtensorModule.AlphaDividendsPerSubnet(netuid, hotkey)` (dividends in the last tempo),
+    `TotalHotkeyAlpha(hotkey, netuid)`, `Tempo(netuid)` and each validator's take.
+- **Measured staker yield per day** = Σ dividends over the top validators × (7,200 / tempo) × (1 − take) / Σ stake.
+- **Gate:** the model's daily yield from `batchnf20_subnets_1d.parquet` at the nearest snapshot must be within a **factor of 2** of the
+  measured yield for most subnet-dates (median ratio in 0.5..2).
+  - If not, the model is unreliable, #627's yield half is not trusted, and its price-only result (+3.4%/month, t 0.95) is the honest
+    figure.
+- **Concentration investigation (same file):** for Stage 2 holds of the top-3 profit subnets, report each subnet's tao_in, age since
+  registration and model yield at entry, and their month-by-month returns.
+- **Output:** `scripts/batch_nf21_yield_20261128.py` → `docs/jx_runs/batch_nf21_yield_20261128.txt`, re-run identical.
