@@ -1,0 +1,7 @@
+=== ubatchnf31
+  Clanker tokens 4690 (API https://www.clanker.world/api/tokens)
+  wrote batchnf31_tokens.json: 938938 bytes
+  FAIL 429 https://api.geckoterminal.com/api/v2/networks/base/pools/0xc865DaA86b0c20F89b285cBDA7a8Db01a7ED798a/ohlcv/day?limit=1000
+  time budget reached at 656 of 4690 pools
+  wrote batchnf31_ohlcv.parquet: 38464 rows
+=== ubatchnf31 done in 9292s  ok 0 fail 0
