@@ -1,0 +1,27 @@
+#703 luno
+   pairs 52, 2019-01-01..2026-11-27
+   pooled: fills 1336 | mean net +5.32% (t 17.22, win 71%) | $0/yr | without best day $0/yr
+   costs x1.5 mean +4.82%
+   no fills on days with >= $5,000 volume
+   2019: fills 18, mean +5.07%
+   2020: fills 103, mean +6.02%
+   2021: fills 479, mean +7.62%
+   2022: fills 310, mean +1.55%
+   2023: fills 65, mean +0.75%
+   2024: fills 169, mean +9.94%
+   2025: fills 106, mean +2.20%
+   2026: fills 86, mean +3.58%
+   VERDICT FAIL
+
+#703 hata
+   not testable (no public daily history)
+
+#703 tokenize
+   not testable (no public daily history)
+
+#703 mxglobal
+   not testable (no public daily history)
+
+#703 sinegy
+   not testable (no public daily history)
+
