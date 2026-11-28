@@ -2062,6 +2062,15 @@ def job_ubatchd4():
 
 JOBS["ubatchd4"] = job_ubatchd4
 
+def job_ubatchd5():
+    import sys as _s
+    _s.path.insert(0, str(Path(__file__).resolve().parent))
+    from fetch_uncharted import job_ubatchd5 as _j
+    _j()
+
+
+JOBS["ubatchd5"] = job_ubatchd5
+
 
 
 

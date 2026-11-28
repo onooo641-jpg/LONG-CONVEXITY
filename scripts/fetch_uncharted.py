@@ -4217,3 +4217,89 @@ def job_ubatchd4():
             if i % 200 == 0:
                 print(f"  {i}/{len(syms)} symbols, {len(out)} rows, {time.time() - t0:.0f}s", flush=True)
     save("batchd4_binance_spot_1d.parquet", pd.DataFrame(out, columns=["sym", "t", "o", "h", "l", "c", "qvol"]))
+
+
+def job_ubatchd5():
+    """Batch D5: probe public daily-candle endpoints on Malaysian SC-registered exchanges (no keys, no logins) and save any history."""
+    probe = {}
+
+    def J(url, key):
+        st, d = req(url, None, 40, {"Accept": "application/json"})
+        if key not in probe:
+            probe[key] = {"url": url, "status": st, "head": json.dumps(d)[:900] if isinstance(d, (dict, list)) else str(d)[:300]}
+        return d if st == 200 else None
+
+    def num(x):
+        try:
+            return float(x)
+        except Exception:  # noqa: BLE001
+            return None
+
+    now_ms, t0_ms = int(time.time() * 1000), int(pd.Timestamp("2019-01-01").timestamp() * 1000)
+    # Luno
+    tk = J("https://api.luno.com/api/1/tickers", "luno_tickers") or {}
+    pairs = [x.get("pair") for x in (tk.get("tickers") or []) if isinstance(x, dict) and str(x.get("pair", "")).endswith("MYR")]
+    rows = []
+    for p in pairs:
+        got = []
+        for u in (f"https://api.luno.com/api/exchange/1/candles?pair={p}&since={t0_ms}&duration=86400",
+                  f"https://ajax.luno.com/ajax/1/charts_candles?pair={p}&since={t0_ms // 1000}&interval=86400"):
+            d = J(u, "luno_candles:" + u.split("?")[0])
+            items = (d or {}).get("candles") or (d or {}).get("data") or [] if isinstance(d, dict) else []
+            for x in items:
+                t = x.get("timestamp") or x.get("time") or x.get("t")
+                o, h, l, c, v = (num(x.get(k)) for k in ("open", "high", "low", "close", "volume"))
+                if t is not None and None not in (o, h, l, c):
+                    t = int(t) if int(t) > 1e11 else int(t) * 1000
+                    got.append((p, t, o, h, l, c, (v or 0) * c))
+            if got:
+                break
+        rows += got
+        time.sleep(0.5)
+    print(f"  luno MYR pairs {len(pairs)}, candle rows {len(rows)}", flush=True)
+    save("batchd5_luno_1d.parquet", pd.DataFrame(rows, columns=["coin", "t", "o", "h", "l", "c", "v_quote"]))
+    # HATA, Tokenize, MX Global, Sinegy: tickers + common kline paths
+    for ex, tick, kl in (("hata", "https://api.hata.io/orderbook/api/tickers",
+                          ["https://api.hata.io/orderbook/api/kline?symbol={s}&interval=1d&limit=1000",
+                           "https://api.hata.io/orderbook/api/klines?symbol={s}&interval=1d&limit=1000"]),
+                         ("tokenize", "https://api.tokenize.exchange/public/v1/market/get-summaries",
+                          ["https://api.tokenize.exchange/public/v1/market/get-candles?market={s}&interval=1d",
+                           "https://api.tokenize.exchange/public/v1/market/candles?market={s}&interval=D"]),
+                         ("mxglobal", "https://www.mxglobal.com/api/v1/tickers",
+                          ["https://www.mxglobal.com/api/v1/klines?symbol={s}&interval=1d&limit=1000"]),
+                         ("sinegy", "https://api.sinegy.com/api/v1/tickers",
+                          ["https://api.sinegy.com/api/v1/klines?symbol={s}&interval=1d&limit=1000"])):
+        t = J(tick, f"{ex}_tickers")
+        items = t if isinstance(t, list) else (t or {}).get("data") or (t or {}).get("tickers") or (t or {}).get("result") or [] if isinstance(t, (dict, list)) else []
+        if isinstance(items, dict):
+            items = [{"symbol": k, **(v if isinstance(v, dict) else {})} for k, v in items.items()]
+        syms = [str(x.get("symbol") or x.get("market") or x.get("pair") or x.get("ticker_id") or "") for x in items if isinstance(x, dict)]
+        syms = [s for s in syms if "MYR" in s.upper()][:80]
+        rows, good = [], None
+        for s in syms:
+            for u in ([good] if good else kl):
+                d = J(u.format(s=s), f"{ex}_kline:" + u.split("?")[0])
+                items = d if isinstance(d, list) else (d or {}).get("data") or (d or {}).get("result") or [] if isinstance(d, (dict, list)) else []
+                got = []
+                for x in items or []:
+                    if isinstance(x, list) and len(x) >= 5:
+                        tt, o, h, l, c = x[0], num(x[1]), num(x[2]), num(x[3]), num(x[4])
+                        v = num(x[5]) if len(x) > 5 else 0
+                    elif isinstance(x, dict):
+                        tt = x.get("time") or x.get("t") or x.get("timestamp") or x.get("openTime")
+                        o, h, l, c, v = (num(x.get(k)) for k in ("open", "high", "low", "close", "volume"))
+                    else:
+                        continue
+                    if tt is not None and None not in (o, h, l, c):
+                        tt = int(float(tt))
+                        tt = tt if tt > 1e11 else tt * 1000
+                        got.append((s, tt, o, h, l, c, (v or 0) * c))
+                if got:
+                    good = u
+                    rows += got
+                    break
+            time.sleep(0.4)
+        print(f"  {ex}: MYR symbols {len(syms)}, candle rows {len(rows)} (path {good})", flush=True)
+        save(f"batchd5_{ex}_1d.parquet", pd.DataFrame(rows, columns=["coin", "t", "o", "h", "l", "c", "v_quote"]))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchd5_probe.json").write_text(json.dumps(probe, indent=1))
