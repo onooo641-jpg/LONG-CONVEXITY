@@ -542,3 +542,5 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - Both forward-only from 2026-12-01 via radar N16 (daily live subnet snapshots); judged 2027-03-31 and 2027-06-30. Before money: yield sanity check, TAO access from Malaysia, live hedge cost. Potential ~$1K/month on ~$15K if it holds (estimate).
 - #627 diagnostics: beats a random-subnet placebo (96th pct), positive at every lookback (2–8 weeks), cheap to execute; but price-only is +3.4%/month (t 0.95) and 3 subnets give 87% of profit.
 - NF32: the same rule beats random in HL spot too (96th pct) but that universe bleeds −14%/month vs HYPE; in HL perps it does not beat random. Momentum looks real in thin spot/AMM universes; Bittensor is the only one where yield makes it positive.
+- #627 concentration: one SN53 hold made +294% (July 2026); SN110/SN80 add more. The other 89 holds average +1.0%/month (price-only −2.8%): a right-tail momentum bet, not steady income.
+- NF30 Virtuals agents: too thin to test (0–5 tokens a month above $20K daily volume). Not a momentum slot.

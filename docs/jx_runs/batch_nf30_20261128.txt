@@ -1,0 +1,30 @@
+VIRTUAL-quoted agent pools 647, days 2024-10-01..2026-11-28; VIRTUAL funding days 121 (mean +10.4%/yr used where missing)
+
+#660 4-week momentum (top 10), monthly
+   Stage 1 (before 2025-07): no holds
+   Stage 2 (2025-07..2026-10): n 4, mean +2.46% (t 0.07, win 25%), sum without 3 best -46.49%
+   costs x1.5 Stage 2 mean -3.11%
+   summed return <= 0
+   VERDICT FAIL
+
+#661 4-week reversal (bottom 10), monthly
+   Stage 1 (before 2025-07): no holds
+   Stage 2 (2025-07..2026-10): n 4, mean +2.46% (t 0.07, win 25%), sum without 3 best -46.49%
+   costs x1.5 Stage 2 mean -3.11%
+   summed return <= 0
+   VERDICT FAIL
+
+#662 New agents: buy day 7 after first candle, hold 30 days
+   Stage 1 (before 2025-07): no holds
+   Stage 2 (2025-07..2026-10): n 6, mean -19.39% (t -1.86, win 33%), sum without 3 best -116.47%
+   costs x1.5 Stage 2 mean -23.21%
+   summed return <= 0
+   VERDICT FAIL
+
+#663 First-week drift: buy at the first full day's close, hold 7 days
+   Stage 1 (before 2025-07): n 1, mean +82.58% (t nan, win 100%), sum without 3 best +nan%
+   Stage 2 (2025-07..2026-10): n 10, mean -25.94% (t -4.83, win 10%), sum without 3 best -242.74%
+   costs x1.5 Stage 2 mean -33.00%
+   summed return <= 0
+   VERDICT FAIL
+

@@ -54,3 +54,19 @@
 the momentum family is treated as confirmed.
 
 **Script/output:** `scripts/batch_nf30_20261128.py` → `docs/jx_runs/batch_nf30_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf30_20261128.txt`, re-run identical): **not testable: too few liquid tokens**
+- **Data:**
+  - 31,500 Virtuals agents listed; 965 have an LP pool on Base.
+  - Daily candles came back for 647 pools (oldest first; time budget). All are VIRTUAL-quoted.
+- **Liquidity:**
+  - Only 2 of 647 pools have median daily volume ≥ 20,000 (GeckoTerminal token-currency mode; the unit, VIRTUAL or USD, was not
+    confirmed, but either way it is small).
+  - Eligible tokens per month from 2025-07: 0–5. Big names are tiny in their Virtuals pools (AIXBT median about 11.5K/day, GAME about
+    17K).
+- **Rules as registered:**
+  - #660 and #661: 4 holds, identical, because the top 10 = the bottom 10 = everything eligible.
+  - #662: n 6, −19.4%. #663: n 10, −25.9% (t −4.83).
+  - Nothing is judgeable for momentum.
+- **Reading:** the Virtuals agent ecosystem has shrunk to a few thousand per day per pool. Even if momentum works there, the capacity is
+  far below a $15K slot. Not a viable momentum universe.
