@@ -1,0 +1,24 @@
+=== ubatchd8w
+  wikidata items 0
+  FAIL 429 https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles=Arbitrum
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Basic_Attention_Token/daily
+  FAIL 429 https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles=Bitcoin
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dogs_currency/daily/2015070
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Polkadot_%28blockchain%29/d
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Ether_%28value_token%29/dai
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Gwei/daily/20150701/2026112
+  FAIL 429 https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles=Gala%20Games
+  FAIL 429 https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles=Injective%20%2
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Litecoin-Walmart_partnershi
+  FAIL 429 https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles=MakerDAO
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Shiba_Coin/daily/20150701/2
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/%24Trump/daily/20150701/202
+  FAIL 429 https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles=Tron%20%28cryp
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/PNUT/daily/20150701/2026112
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Lumen_%28cryptocurrency%29/
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Ripple_%28cryptocurrency%29
+  FAIL 429 https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Zcash_Electric_Coin_Company
+  tickers with pageviews 39
+  wrote batchd8w_pageviews.parquet: 110555 rows
+  wrote batchd8w_titles.json: 3228 bytes
+=== ubatchd8w done in 2305s  ok 0 fail 0
