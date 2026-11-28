@@ -1,0 +1,10 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+pools 10 (with events 0), events 0, window 1.42 days; bases []
+   gaps > cost after an event: 0 (nan%); still open in a later block: 0
+
+#656 reachable value, all pools: $0 in the window -> $0/yr (events 0, reachable 0, median reachable gap nan%)
+#657 reachable value, WHYPE pools: $0 in the window -> $0/yr (events 0, reachable 0, median reachable gap nan%)
+#658 reachable value, non-HYPE bases: $0 in the window -> $0/yr (events 0, reachable 0, median reachable gap nan%)
+
+#659 gap-closing swaps 0 by 0 sender contracts; top-3 share nan%
+VERDICT KILL (Stage 1): reachable value below the bar or closed by incumbents
