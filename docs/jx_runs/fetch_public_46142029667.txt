@@ -1,0 +1,6 @@
+=== ubatchnf30
+  Virtuals agents 31500 (API https://api.virtuals.io/api/virtuals)
+  wrote batchnf30_agents.json: 5398007 bytes
+  time budget reached at 647 of 925 pools
+  wrote batchnf30_ohlcv.parquet: 53020 rows
+=== ubatchnf30 done in 10525s  ok 0 fail 0
