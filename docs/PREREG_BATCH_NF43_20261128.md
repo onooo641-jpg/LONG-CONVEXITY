@@ -137,3 +137,16 @@ launch, so the bar is judged with locked tokens valued at **zero**, as the "repo
 - **Verdict unchanged:** worth pursuing to Stage 2, now with the compliance gate. Malaysia: **Plasma's FAQ listed prohibited
   jurisdictions as UK, China, Cuba, Iran, Russia, Syria, North Korea and Ukraine — Malaysia was eligible** for XPL (third-party;
   each sale sets its own list).
+
+## Note for Stage 2 (2026-11-28): pre-deposit vaults that confer sale rights
+- Plasma's sale went to depositors in a stablecoin vault: the cap was raised to $1B for a $50M sale (third-party).
+- That makes the deposit a nearly risk-free stablecoin position that earns an allocation. Roughly: allocation ≈ 5% of the deposit,
+  which was worth about 25× at launch (and about 11× when the hyperp listed). The effective return on deposited stablecoins was
+  very large for about 2–3 months.
+- **The Stage 2 log also records any pre-deposit campaign that confers sale rights:**
+  - deposit cap and actual deposits;
+  - allocation per $ deposited;
+  - lock period;
+  - jurisdictions;
+  - the same pre-market filter (≥ 1.5× the sale price) at commitment.
+- **No backtest:** too few precedents (Plasma; MegaETH's pre-deposit was refunded) and no free per-deposit data.
