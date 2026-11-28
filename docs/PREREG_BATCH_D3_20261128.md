@@ -31,3 +31,19 @@
 (N13, N14).
 
 **Script/output:** `scripts/batch_d3_20261128.py` → `docs/jx_runs/batch_d3_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_d3_20261128.txt`, re-run identical): **#536 DURABLE; #569 NOT DURABLE**
+- **Data:** daily candles as D1; hourly 3,240,156 rows on 205 symbols (data.binance.vision, delisted coins included).
+
+| # | Rule | Pooled 2020-01..2023-05 | 2020 | 2021 | 2022 | 2023-H1 | Bear / bull / flat | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| 680 | **#536** new-listing wick bids | **+2.62%/fill (t 4.68)**, $6.2K/yr, $5.4K without the best day | +1.90% | +4.13% | +0.47% | +2.77% | +2.81% / +2.82% / +2.31% | **DURABLE** |
+| 681 | #569 hourly cascade reversal | +1.36% (t 12.8), $2.5K/yr, **$0.7K without the best day** | +0.49% | +5.60% | **−0.30%** | +0.96% | +2.70% / +2.03% / **−0.18%** | NOT DURABLE (2022, flat regime) |
+
+- #681's one-hour-delayed entry: +0.45% (t 5.92).
+
+**Reading:**
+- #536 joins #529 as the second **durable non-prop** edge: positive in every year and every BTC regime on unseen data.
+- #569 depends on crash years (2021) and loses in quiet markets. That matches its 2025–26 weakness (NF10, NF15) and the HL forward test
+  N14 remains its judge.
+- Mechanism evidence only (Binance not usable from Malaysia). #536 is forward-logged on Aster (N13).

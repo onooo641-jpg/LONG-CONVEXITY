@@ -13,6 +13,8 @@
 | NF2 (#537–#542) | Aster/dYdX listing fade, pump short, crash bounce, dying-listing bleed | 0/4; forward-only #541/#542 |
 | NF3 (#543–#546) | Binance events shorted on HL | 0/4 |
 | NF4 (#547–#551) | Korean retail flows (Upbit) on HL | 0/4; forward-only #551 |
+| D3 (#680–#681) | durable track: #536 and #569 on unseen Binance 2020–2023 | done: #536 DURABLE; #569 not |
+| D2 (#678–#679) | prop at sale prices (prop workstream; does not count for durable non-prop, Jx) | TTP Prime qualifies at ≥ 50% off |
 | D1 (#670–#673) | durable track: wick family on unseen Binance 2020–2023 | done: #529 rule DURABLE (every year and regime positive); singles not |
 | NF27 (#651–#654) | Aster funding snapshot: collect a full interval's funding holding minutes across settlement | done, 0/4 (snapshot priced in) |
 | NF26 (#647–#650) | capped / extreme funding received hedged | done, 0/4 robust (#649 fragile) |
