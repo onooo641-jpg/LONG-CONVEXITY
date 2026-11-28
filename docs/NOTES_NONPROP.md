@@ -566,6 +566,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch R6: #529 survives the 2025–26 crash era on Binance (where #389 alone fell −$18.7K)
+- +3.83%/fill, worst month −$1.2K, max drawdown −$1.3K, every half-year positive.
+- The robust size is about $30K/yr (the headline $68K includes 135 micro-cap squeeze rebounds).
+- #529, not #389, is the version to run.
+
 ## 2026-11-28 — S2d resolved: Hyperliquid resting orders do not reserve margin (#529 capacity stands)
 - Public account data: 95 accounts with large resting orders show zero margin for them. One account holds $41.8M of bids on $11.9K
   of equity.
