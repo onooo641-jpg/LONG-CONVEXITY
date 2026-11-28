@@ -4000,6 +4000,57 @@ def job_ubatchnf29gt():
     (OUT / "batchnf29gt_probe.json").write_text(json.dumps(probe, indent=1))
 
 
+D8_TITLES = {
+    "BTC": "Bitcoin", "ETH": "Ethereum", "XRP": "XRP Ledger", "LTC": "Litecoin", "BCH": "Bitcoin Cash", "ADA": "Cardano (blockchain platform)",
+    "DOGE": "Dogecoin", "DOT": "Polkadot (blockchain platform)", "SOL": "Solana (blockchain platform)", "LINK": "Chainlink (blockchain)",
+    "XLM": "Stellar (payment network)", "TRX": "Tron (cryptocurrency)", "EOS": "EOS.IO", "XMR": "Monero", "ZEC": "Zcash",
+    "DASH": "Dash (cryptocurrency)", "ETC": "Ethereum Classic", "NEO": "NEO (blockchain)", "IOTA": "IOTA (technology)", "XTZ": "Tezos",
+    "ATOM": "Cosmos (blockchain)", "AVAX": "Avalanche (blockchain platform)", "SHIB": "Shiba Inu (cryptocurrency)", "MATIC": "Polygon (blockchain)",
+    "UNI": "Uniswap", "AAVE": "Aave", "FIL": "Filecoin", "ALGO": "Algorand", "VET": "VeChain", "ICP": "Internet Computer",
+    "NEAR": "Near Protocol", "BNB": "BNB (cryptocurrency)", "HBAR": "Hedera (distributed ledger)", "LUNA": "Terra (blockchain)",
+    "ENS": "Ethereum Name Service", "PEPE": "Pepe (cryptocurrency)", "TON": "TON (blockchain)", "SUI": "Sui (blockchain)",
+    "APT": "Aptos (blockchain)", "ARB": "Arbitrum", "OP": "Optimism (blockchain)", "BAT": "Basic Attention Token", "MANA": "Decentraland",
+    "SAND": "The Sandbox (video game)", "AXS": "Axie Infinity", "GRT": "The Graph (blockchain)", "MKR": "MakerDAO", "COMP": "Compound (finance)",
+    "KSM": "Kusama (blockchain)", "WAVES": "Waves (blockchain)", "QTUM": "Qtum", "ICX": "ICON (blockchain)", "ONT": "Ontology (blockchain)",
+    "HYPE": "Hyperliquid", "WLD": "World (blockchain)", "TRUMP": "$Trump", "BONK": "Bonk (cryptocurrency)", "FLOW": "Flow (blockchain)",
+    "CHZ": "Chiliz", "EGLD": "MultiversX", "THETA": "Theta Network", "STX": "Stacks (blockchain)", "INJ": "Injective (blockchain)",
+    "RNDR": "Render Network", "FET": "Fetch.ai", "XEM": "NEM (cryptocurrency)", "ZIL": "Zilliqa", "LDO": "Lido Finance",
+    "CRV": "Curve Finance", "SNX": "Synthetix", "1INCH": "1inch", "GALA": "Gala Games", "IMX": "Immutable (company)", "FTM": "Fantom (blockchain)",
+    "KAS": "Kaspa", "WIF": "Dogwifhat", "TAO": "Bittensor", "ONDO": "Ondo Finance", "ENA": "Ethena", "PENDLE": "Pendle Finance",
+}
+
+
+def job_ubatchd8():
+    """Batch D8: Wikipedia daily pageviews (canonical + all redirects) for coin articles, 2015-07-01..2026-11-27."""
+    W = "https://en.wikipedia.org/w/api.php"
+    PV = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{}/daily/20150701/20261127"
+    H = {"User-Agent": "long-convexity-research/1.0 (public research script)", "Accept": "application/json"}
+    import urllib.parse as up
+    rows, titles = [], {}
+    for tk, title in D8_TITLES.items():
+        q = f"{W}?action=query&format=json&redirects=1&prop=redirects&rdlimit=max&titles={up.quote(title)}"
+        d = get(q, tries=3, headers=H) or {}
+        pages = list(((d.get("query") or {}).get("pages") or {}).values())
+        if not pages or "missing" in pages[0]:
+            titles[tk] = {"asked": title, "canonical": None}
+            continue
+        canon = pages[0]["title"]
+        reds = [r["title"] for r in pages[0].get("redirects") or []]
+        titles[tk] = {"asked": title, "canonical": canon, "redirects": len(reds)}
+        tot = {}
+        for t in [canon] + reds:
+            j = get(PV.format(up.quote(t.replace(" ", "_"), safe="")), tries=2, headers=H, pause=1.0) or {}
+            for it in j.get("items") or []:
+                tot[it["timestamp"][:8]] = tot.get(it["timestamp"][:8], 0) + int(it["views"])
+            time.sleep(0.05)
+        rows += [(tk, k, v) for k, v in tot.items()]
+        print(f"  {tk}: {canon} (+{len(reds)} redirects), days {len(tot)}", flush=True)
+    df = pd.DataFrame(rows, columns=["ticker", "day", "views"])
+    df["day"] = pd.to_datetime(df["day"], format="%Y%m%d")
+    save("batchd8_pageviews.parquet", df)
+    save("batchd8_titles.json", titles)
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

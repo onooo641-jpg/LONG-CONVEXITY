@@ -1,2 +1,2 @@
-# Batch NF29 addendum 2: GeckoTerminal trades per pool + aligned HL candles
-ubatchnf29gt
+# Batch D8: Wikipedia pageviews for coin articles
+ubatchd8
