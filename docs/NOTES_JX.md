@@ -1076,3 +1076,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     account (already the standing rule).
   - **Any profit split between Jx and the friend from one person's account is the risk.** Confirm in writing with each firm's support
     before go-live.
+
+## 2026-11-28 — Batch D2: buying evaluations only at sale prices (`docs/PREREG_BATCH_D2_20261128.md`)
+- **Gain:** every evaluation bought at 50% / 70% off adds $2–6K over 2016–26 per firm path (LucidFlex $40.5K → $42.8K / $43.7K).
+- **TTP Futures Prime** qualifies at ≥ 50% off (coin flip $4.6K → $7.0K, 78% positive). Buy TTP only in a ≥ 50% sale.
+- **DayTraders** still fails at 70% off (coin flip about $0).
+- This is a ceiling: it assumes a sale price at every restart.

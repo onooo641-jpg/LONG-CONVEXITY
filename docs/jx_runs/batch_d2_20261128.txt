@@ -1,0 +1,26 @@
+Bar (Topstep 50K Standard at list): real >= $19,017, coin flip >= $5,000, dip >= $-5,794
+
+list:
+  Topstep 50K Consistency (real-time, Topstep's page)            real $  39,949 (+0 vs list) | coin flip $   7,699 (78%) | dip $ -3,862 | QUALIFIES
+  LucidFlex 50K DLL ON $80.50 (EOD: unrealized does not count)   real $  40,545 (+0 vs list) | coin flip $  21,522 (99%) | dip $ -4,108 | QUALIFIES
+  LucidDaily $85.40: EOD eval, intraday funded                   real $  35,798 (+0 vs list) | coin flip $   8,115 (80%) | dip $ -4,526 | QUALIFIES
+  LucidDaily $165.20: EOD eval + EOD funded                      real $  44,558 (+0 vs list) | coin flip $  10,241 (80%) | dip $ -7,269 | fails
+  TTP Futures Prime 50K (real-time assumed)                      real $  27,843 (+0 vs list) | coin flip $   4,554 (71%) | dip $ -5,236 | fails
+  DayTraders EOD 50K $105 (real-time assumed)                    real $  40,161 (+0 vs list) | coin flip $  -3,389 (32%) | dip $ -4,005 | fails
+
+#678 50% off:
+  Topstep 50K Consistency (real-time, Topstep's page)            real $  39,949 (+0 vs list) | coin flip $   7,699 (78%) | dip $ -3,862 | QUALIFIES
+  LucidFlex 50K DLL ON $80.50 (EOD: unrealized does not count)   real $  42,799 (+2,254 vs list) | coin flip $  23,393 (100%) | dip $ -3,827 | QUALIFIES
+  LucidDaily $85.40: EOD eval, intraday funded                   real $  38,402 (+2,605 vs list) | coin flip $  10,278 (88%) | dip $ -3,715 | QUALIFIES
+  LucidDaily $165.20: EOD eval + EOD funded                      real $  48,854 (+4,295 vs list) | coin flip $  14,115 (86%) | dip $ -6,691 | fails
+  TTP Futures Prime 50K (real-time assumed)                      real $  30,813 (+2,970 vs list) | coin flip $   6,980 (78%) | dip $ -4,790 | QUALIFIES
+  DayTraders EOD 50K $105 (real-time assumed)                    real $  41,946 (+1,785 vs list) | coin flip $    -543 (48%) | dip $ -3,848 | fails
+
+#679 70% off:
+  Topstep 50K Consistency (real-time, Topstep's page)            real $  39,949 (+0 vs list) | coin flip $   7,699 (78%) | dip $ -3,862 | QUALIFIES
+  LucidFlex 50K DLL ON $80.50 (EOD: unrealized does not count)   real $  43,700 (+3,156 vs list) | coin flip $  24,093 (100%) | dip $ -3,714 | QUALIFIES
+  LucidDaily $85.40: EOD eval, intraday funded                   real $  39,444 (+3,647 vs list) | coin flip $  11,115 (88%) | dip $ -3,425 | QUALIFIES
+  LucidDaily $165.20: EOD eval + EOD funded                      real $  50,572 (+6,013 vs list) | coin flip $  15,866 (90%) | dip $ -6,459 | fails
+  TTP Futures Prime 50K (real-time assumed)                      real $  32,001 (+4,158 vs list) | coin flip $   7,994 (82%) | dip $ -4,612 | QUALIFIES
+  DayTraders EOD 50K $105 (real-time assumed)                    real $  42,660 (+2,499 vs list) | coin flip $     549 (53%) | dip $ -3,784 | fails
+

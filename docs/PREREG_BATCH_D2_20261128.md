@@ -28,3 +28,22 @@
 is restarted; that is optimistic if sales are monthly. It is a ceiling, not a forecast.
 
 **Script/output:** `scripts/batch_d2_20261128.py` → `docs/jx_runs/batch_d2_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_d2_20261128.txt`, re-run identical)
+
+| Firm row (each firm's stated rule, bot) | List: real / coin flip / dip | 50% off | 70% off |
+|---|---|---|---|
+| Topstep 50K Consistency (subscription; not discounted) | $39,949 / $7,699 / −$3,862 ✔ | same | same |
+| LucidFlex 50K (EOD) | $40,545 / $21,522 / −$4,108 ✔ | $42,799 (+$2.3K) ✔ | $43,700 (+$3.2K) ✔ |
+| LucidDaily $85.40 (EOD eval, intraday funded) | $35,798 / $8,115 ✔ | $38,402 (+$2.6K) ✔ | $39,444 (+$3.6K) ✔ |
+| LucidDaily $165.20 (EOD both) | $44,558 / $10,241 / **−$7,269** ✘ | $48,854 ✘ (dip −$6,691) | $50,572 ✘ (dip −$6,459) |
+| **TTP Futures Prime 50K** | $27,843 / **$4,554** ✘ | **$30,813 / $6,980 / −$4,790 ✔** | $32,001 / $7,994 ✔ |
+| DayTraders EOD 50K | $40,161 / **−$3,389** ✘ | coin flip −$543 ✘ | coin flip +$549 ✘ |
+
+**Reading:**
+- Sale prices add **$2–6K over ten years** per firm path. That helps, but it does not change the plan.
+- **TTP Futures Prime moves from fail to QUALIFIES at 50% off** (coin flip $4.6K → $7.0K). If TTP runs a ≥ 50% sale, it becomes a
+  fourth qualifying firm.
+- DayTraders stays a fail: its coin flip is near zero even at 70% off, so its result depends on the strategy rather than the
+  structure.
+- **Ceiling caveat:** this assumes a sale price at every restart. Monthly sales mean some waiting.
