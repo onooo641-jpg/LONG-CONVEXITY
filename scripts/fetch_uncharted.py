@@ -4033,19 +4033,30 @@ def job_ubatchnf31():
             time.sleep(0.3)
     print(f"  Clanker tokens {len(toks)} (API {good})", flush=True)
     save("batchnf31_tokens.json", toks)
-    rows, t_end = [], time.time() + 150 * 60
-    pools = [t for t in toks if t.get("pool")]
+    # addendum 1: rank by listed market cap as registered (the first run went oldest-first); resume from pools already fetched
+    prev = pd.read_parquet(OUT / "batchnf31_ohlcv.parquet") if (OUT / "batchnf31_ohlcv.parquet").exists() else pd.DataFrame()
+    done = set(prev["lp"]) if len(prev) else set()
+    rows, t_end = [tuple(r) for r in prev.itertuples(index=False)] if len(prev) else [], time.time() + 150 * 60
+
+    def mc(t):
+        try:
+            return float(t.get("mcap") or 0)
+        except Exception:  # noqa: BLE001
+            return 0.0
+    pools = sorted([t for t in toks if t.get("pool") and t["pool"] not in done], key=mc, reverse=True)
     for i, t in enumerate(pools):
         if time.time() > t_end:
             print(f"  time budget reached at {i} of {len(pools)} pools", flush=True)
             break
-        d = get(f"{GT}/networks/base/pools/{t['pool']}/ohlcv/day?limit=1000&currency=token", tries=2, pause=5, headers=GT_H) or {}
+        d = get(f"{GT}/networks/base/pools/{t['pool']}/ohlcv/day?limit=1000&currency=token", tries=3, pause=20, headers=GT_H) or {}
         if i == 0:
             probe["gt_ohlcv"] = json.dumps(d)[:800]
         lst = (((d.get("data") or {}).get("attributes") or {}).get("ohlcv_list")) or [] if isinstance(d, dict) else []
         quote = (((d.get("meta") or {}).get("quote") or {}).get("symbol")) if isinstance(d, dict) else None
         rows += [(t["pool"], t.get("symbol"), quote, int(x[0]), float(x[1]), float(x[2]), float(x[3]), float(x[4]), float(x[5])) for x in lst]
-        time.sleep(2.1)
+        if i % 100 == 99:
+            save("batchnf31_ohlcv.parquet", pd.DataFrame(rows, columns=["lp", "symbol", "quote", "t", "o", "h", "l", "c", "v_usd"]))
+        time.sleep(2.5)
     save("batchnf31_ohlcv.parquet", pd.DataFrame(rows, columns=["lp", "symbol", "quote", "t", "o", "h", "l", "c", "v_usd"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "batchnf31_probe.json").write_text(json.dumps(probe, indent=1))

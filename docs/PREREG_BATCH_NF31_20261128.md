@@ -23,3 +23,15 @@ drift).
 - Same split, kill and pass rules; −100% if the last price is below 1% of entry.
 
 **Script/output:** `scripts/batch_nf31_20261128.py` → `docs/jx_runs/batch_nf31_20261128.txt`, re-run identical.
+
+## Addendum 1 (2026-11-28, after the first fetch, before any analysis)
+- **First run:**
+  - 4,690 Clanker tokens listed.
+  - GeckoTerminal answered HTTP 429 (rate limit) for most pool requests, and only **10 pools** returned daily candles.
+  - The job went oldest-first, which deviated from the registered market-cap order.
+- **Fix:**
+  - rank pools by listed market cap (descending), as registered;
+  - resume from pools already fetched;
+  - longer back-off on 429;
+  - checkpoint every 100 pools.
+- **The analysis needs ≥ 10 eligible tokens in a month**, otherwise #664–#665 are not testable. Rules unchanged.
