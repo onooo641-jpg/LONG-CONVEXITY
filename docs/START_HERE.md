@@ -16,7 +16,7 @@ Plain-language guide. Sorted from "what makes money" to "what failed". Every num
 |---|---|---|
 | **Prop-firm recycling, Topstep 50K** (corrected 2026-11-27: loss limit checked on open P&L) | **Works (backtest 2016–26); bot runs today** | **$39,949 = $3,689/yr**, coin flip $7,699; worst dip −$3,862; up to 5 accounts |
 | Second firm: **LucidFlex 50K DLL ON** (and LucidDaily $85.40) | **Qualifies on Lucid's own stated rule** (EOD drawdown ignores open P&L); needs CrossTrade Pro ($49/month, 7-day free trial) for the bot; connector built, see `docs/HANDOFF_GO_LIVE_CROSSTRADE.md` | LucidFlex $40,545 (coin flip $21,522), LucidDaily $35,798; up to 5 Lucid funded accounts per household |
-| **#389 Resting bids under liquidation wicks** (Hyperliquid perps, own capital) | **Best non-prop result so far.** Stage 1 + out-of-sample on Binance (S2a) + risk (S2b) passed; forward paper (S2c) 2026-12-01 → 2027-01-26 and a margin check (S2d) still open | backtest ~$18.8K/yr on $15K (Hyperliquid 2023–26), (S2d resolved 2026-11-28: resting orders do **not** lock margin, so the ~$6.4K/yr case is ruled out); **loses in crash regimes** (Binance path −$22K, 2025-09 → 2026-07) |
+| **#389 Resting bids under liquidation wicks** (Hyperliquid perps, own capital) | **Best non-prop result so far.** Stage 1 + out-of-sample on Binance (S2a) + risk (S2b) passed; forward paper (S2c) 2026-12-01 → 2027-01-26 open; margin check (S2d) resolved 2026-11-28 | backtest ~$18.8K/yr on $15K (Hyperliquid 2023–26), (S2d resolved 2026-11-28: resting orders do **not** lock margin, so the ~$6.4K/yr case is ruled out); **loses in crash regimes** (Binance path −$22K, 2025-09 → 2026-07) |
 | **#529 = #389 + #522 on one $15K pot** (where both fill a coin-day, use #522's next-day exit) | **Best non-prop result**: passed out of sample 2025–26 (2026-11-28); forward paper test 2026-12-01 → 2027-01-26 decides | **~$26.7K/yr on $15K, +2.66%/fill (t 10.6), worst month −$417**; same family as #389; margin check (S2d) resolved 2026-11-28: no margin reservation for resting orders |
 | **#522 = #520 held one more day** (exit at the next day's close) | Passed out of sample 2025–26 (2026-11-28); same effect confirmed on Binance (#525) | +3.97%/fill (t 5.9), ~$8.3K/yr; in the forward paper test from 2026-12-01 |
 | **#520 Volatility-scaled wick bids** (#389 with the bid distance = 4 × the coin's 30-day volatility) | Passed out of sample 2025–26 (2026-11-28) | +3.92%/fill (t 6.6), ~$6.4K/yr; same family as #389, ~3× its per-fill edge in 2025–26 |
@@ -44,7 +44,7 @@ Plain-language guide. Sorted from "what makes money" to "what failed". Every num
 ## 2. What only Jx can do (everything else runs without him)
 | Item | Why it needs Jx | Effort |
 |---|---|---|
-| **#389 margin check** | Does a resting limit order on Hyperliquid reduce "available margin"? Decides ~$18.8K vs ~$6.4K/yr | 1 minute, ~$20 in his Hyperliquid account; place a small bid far below the price, read "available", cancel |
+| ~~#389 margin check~~ | **Resolved 2026-11-28 without Jx** from public account data: resting orders do not reserve margin (`docs/jx_runs/s2d_margin_20261128.txt`) | — |
 | UniswapX quoter application (#371) | Uniswap Labs approves quoters (intake form); a company/KYC may be asked | decide after the 2026-11-26 verdict |
 | CoW solver onboarding (#364) | CoW paused onboarding; Jx is the contact | reply when they reopen (reminder 2026-12-15) |
 | Prop accounts, payments, live trades | money/KYC | per `docs/GO_LIVE*.md` |
@@ -210,7 +210,7 @@ uncharted batch uses staged kill-only tests (section 10) with dollar bars on a $
 ### 6b. Passing so far — not yet usable (stages left)
 | # | Idea | Results so far | What is left | File |
 |---|---|---|---|---|
-| **389** | Resting bids 15% under the previous close on every Hyperliquid perp, sold at the day's close (liquidity to forced liquidations) | Hyperliquid 2023–26: 4,350 fills, +2.61%/fill (t 15.5), $19.6K/yr ($18.8K with no look-ahead sizing), every year positive; **Binance 2020–26 out-of-sample: +1.48%/fill, t 15.0, $15.8K/yr, 6/6 years positive**; worst HL drawdown −$2,480 | S2c forward paper to 2027-01-26; S2d margin check (Jx). **Warning:** loses in crash regimes (Binance −$22K over 2025-09 → 2026-07; 2022H2 and 2025H2 negative on both venues) — any live version needs a pre-registered loss limit | `PREREG_UNCHARTED_20261125.md` |
+| **389** | Resting bids 15% under the previous close on every Hyperliquid perp, sold at the day's close (liquidity to forced liquidations) | Hyperliquid 2023–26: 4,350 fills, +2.61%/fill (t 15.5), $19.6K/yr ($18.8K with no look-ahead sizing), every year positive; **Binance 2020–26 out-of-sample: +1.48%/fill, t 15.0, $15.8K/yr, 6/6 years positive**; worst HL drawdown −$2,480 | S2c forward paper to 2027-01-26; S2d resolved (no margin reservation). **Warning:** loses in crash regimes (Binance −$22K over 2025-09 → 2026-07; 2022H2 and 2025H2 negative on both venues) — any live version needs a pre-registered loss limit | `PREREG_UNCHARTED_20261125.md` |
 | **397** | Cascade-day reversal: on days when ≥ 25% of perps wick ≥ 15%, buy those perps at the close, hold 3 days | Hyperliquid: 26 events, +3.27%, 62% positive (t 1.95); **Binance 2020–26: 72 events, +3.73%, t 2.69, 62% positive** | forward check (rare: ~7–8 a year); small dollars | `PREREG_UNCHARTED_WAVE3_20261125.md` |
 | 385 | Short Hyperliquid pre-launch perps from listing to token launch + 7 days | 27 events, +18.3% mean, +24% median; 2024–25 ≈ +30% | 11 of 27 would be liquidated at 1× isolated margin → small sizes only (~$4K/yr); forward watch (radar N11) | `PREREG_UNCHARTED_20261125.md` |
 | 383 | Launch-phase perp-DEX house vaults (first 12 months) | median first-year hedged 32% (JLP 83%, HLP 87%, ZLP 32%); year 1 beat year 2 in 4/4 | below the 40% bar; only 3 true perp vaults with prices; parked | same |
@@ -267,7 +267,7 @@ Ideas and reasons: `docs/IDEAS_UNCHARTED_20261125.md`. Tests: `docs/PREREG_UNCHA
 
 | # | Idea | Verdict |
 |---|---|---|
-| 389 (U17) | Resting bids under wicks | **passing** (S1, S2a, S2b); S2c/S2d open |
+| 389 (U17) | Resting bids under wicks | **passing** (S1, S2a, S2b, S2d); S2c open |
 | 397 (U27) | Cascade-day reversal | **passing** (S1 + Binance S2) |
 | 385 (U8) | Short pre-launch perps | survives S1, small |
 | 383 (U1) | Launch-phase vaults | survives S1, below bar |
