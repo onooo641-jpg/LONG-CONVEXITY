@@ -4165,3 +4165,55 @@ def job_ubatchd3():
             if i % 25 == 0:
                 print(f"  {i}/{len(syms)} symbols, {len(out)} rows, {time.time() - t0:.0f}s", flush=True)
     save("batchd3_binance_1h.parquet", pd.DataFrame(out, columns=["coin", "t", "o", "h", "l", "c", "v_usd"]))
+
+
+def job_ubatchd4():
+    """Batch D4: Binance spot daily klines 2017-08..2019-12 (data.binance.vision monthly zips), USDT and BTC quote pairs."""
+    import concurrent.futures as cf
+    import zipfile
+    import io as _io
+    import xml.etree.ElementTree as ET
+    s3, ns = "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision", "{http://s3.amazonaws.com/doc/2006-03-01/}"
+    prefs, marker = [], ""
+    for _ in range(80):
+        u = f"{s3}?prefix=data/spot/monthly/klines/&delimiter=/" + (f"&marker={marker}" if marker else "")
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
+                root = ET.fromstring(r.read())
+        except Exception as e:  # noqa: BLE001
+            print(f"  list fail: {e}", flush=True)
+            break
+        prefs += [c.find(ns + "Prefix").text for c in root.findall(ns + "CommonPrefixes")]
+        if (root.find(ns + "IsTruncated").text or "").lower() != "true":
+            break
+        marker = prefs[-1]
+    syms = sorted({p.rstrip("/").split("/")[-1] for p in prefs})
+    syms = [x for x in syms if (x.endswith("USDT") or x.endswith("BTC")) and "_" not in x]
+    months = [m.strftime("%Y-%m") for m in pd.date_range("2017-08-01", "2019-12-01", freq="MS")]
+    print(f"  spot symbols (USDT/BTC quote): {len(syms)}", flush=True)
+
+    def one(sym):
+        rows = []
+        for mth in months:
+            u = f"https://data.binance.vision/data/spot/monthly/klines/{sym}/1d/{sym}-1d-{mth}.zip"
+            try:
+                with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r:
+                    z = zipfile.ZipFile(_io.BytesIO(r.read()))
+                    txt = z.read(z.namelist()[0]).decode()
+            except Exception:  # noqa: BLE001
+                continue
+            for ln in txt.splitlines():
+                f = ln.split(",")
+                if f and f[0].strip().isdigit():
+                    ts = int(f[0])
+                    ts = ts // 1000 if ts > 10**14 else ts
+                    rows.append((sym, ts // 1000, float(f[1]), float(f[2]), float(f[3]), float(f[4]), float(f[7])))
+        return rows
+
+    out, t0 = [], time.time()
+    with cf.ThreadPoolExecutor(24) as ex:
+        for i, r in enumerate(ex.map(one, syms)):
+            out += r
+            if i % 200 == 0:
+                print(f"  {i}/{len(syms)} symbols, {len(out)} rows, {time.time() - t0:.0f}s", flush=True)
+    save("batchd4_binance_spot_1d.parquet", pd.DataFrame(out, columns=["sym", "t", "o", "h", "l", "c", "qvol"]))

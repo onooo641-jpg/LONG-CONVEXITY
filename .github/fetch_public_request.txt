@@ -1,2 +1,2 @@
-# Batch D3 Binance hourly 2020-2023 (durable track)
-ubatchd3
+# Batch D4 Binance spot 2017-2019 (durable track)
+ubatchd4
