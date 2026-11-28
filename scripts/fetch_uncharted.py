@@ -3965,6 +3965,41 @@ def job_ubatchnf29():
     (OUT / "batchnf29_probe.json").write_text(json.dumps(probe, indent=1))
 
 
+def job_ubatchnf29gt():
+    """Batch NF29 addendum 2: GeckoTerminal latest trades per pool (replaces RPC logs) + HL 1m candles over the trades' span."""
+    pools = json.loads((OUT / "batchnf29_pools.json").read_text())
+    rows, probe = [], {}
+    for p in pools:
+        d = get(f"{GT}/networks/hyperevm/pools/{p['address']}/trades", tries=4, headers=GT_H) or {}
+        if "trades" not in probe:
+            probe["trades"] = json.dumps(d)[:1500]
+        for x in d.get("data") or []:
+            a = x.get("attributes", {})
+            rows.append({"pool": p["address"].lower(), "block": a.get("block_number"), "ts": a.get("block_timestamp"),
+                         "tx": a.get("tx_hash"), "from": a.get("tx_from_address"), "kind": a.get("kind"),
+                         "from_token": a.get("from_token_address"), "to_token": a.get("to_token_address"),
+                         "price_from_usd": a.get("price_from_in_usd"), "price_to_usd": a.get("price_to_in_usd"),
+                         "from_amt": a.get("from_token_amount"), "to_amt": a.get("to_token_amount"), "vol_usd": a.get("volume_in_usd")})
+        time.sleep(2.5)
+    df = pd.DataFrame(rows)
+    print(f"  trades {len(df)} from {df['pool'].nunique() if len(df) else 0} pools", flush=True)
+    save("batchnf29_gt_trades.parquet", df)
+    if len(df):
+        t0 = int(pd.to_datetime(df["ts"], utc=True).min().timestamp() * 1000) - 5 * 60_000
+        now = int(time.time() * 1000)
+        hrows = []
+        for base in sorted({p["base"] for p in pools}):
+            s = t0
+            while s < now:
+                c = get(HL, {"type": "candleSnapshot", "req": {"coin": base, "interval": "1m", "startTime": s, "endTime": min(now, s + 4000 * 60_000)}}) or []
+                hrows += [(base, int(x["t"]), float(x["c"]), float(x["v"])) for x in c]
+                s += 4000 * 60_000
+                time.sleep(1.05)
+        save("batchnf29_gt_hl_1m.parquet", pd.DataFrame(hrows, columns=["base", "t", "c", "v"]).drop_duplicates(["base", "t"]))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf29gt_probe.json").write_text(json.dumps(probe, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

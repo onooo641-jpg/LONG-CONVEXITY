@@ -1,2 +1,2 @@
-# Batch D5 retry 2: Luno paged daily candles + full tickers (addendum 2)
-ubatchd5
+# Batch NF29 addendum 2: GeckoTerminal trades per pool + aligned HL candles
+ubatchnf29gt

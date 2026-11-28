@@ -68,3 +68,22 @@
   - HL 1-minute candles for the same window;
   - the same pools are reused.
 - **No rule or bar changes.** Values are still annualised by × 365 / days covered.
+
+## Addendum 2 (2026-11-28, after the second fetch, before any gap was computed): data still unusable; switch the swap source
+**What the retry got (run 46151266695):**
+- In 2 h 3 min the public RPC returned only **3,350 of 125,000 blocks** (≈ 54 minutes; 203 swap logs) and failed 201 calls.
+- The HL candles were fetched at the end of the job, for a window starting about 70 minutes after the swaps. So **no swap has an HL
+  price** and the script printed "events 0, KILL".
+- **That output is a data failure, not a result. It is not recorded as a kill.**
+
+**Mechanical fix (no rule or bar changes):**
+- **Swaps:** taken from **GeckoTerminal's per-pool trades endpoint** (`/networks/hyperevm/pools/{address}/trades`: the latest 300
+  trades per pool, each with block number, timestamp, side, base-token USD price and USD volume). This replaces the RPC logs.
+- **HL 1-minute candles:** fetched **for the span the trades cover** (from the earliest trade's minute).
+- **Measures stay as registered, with two mechanical substitutions:**
+  - The **pool price after a swap** is approximated by that trade's **execution price**. This is biased toward the pre-swap price by
+    up to half the trade's own impact, which *understates* gaps the trade opened. The registered measure is otherwise kept.
+  - **"Next event in a later block"** uses the next trade's block number.
+  - The swap's **sender** is GT's `tx_from_address` (the EOA, not the bot contract) for the #659 concentration measure.
+- **Window:** whatever the 300 trades per pool span, annualised × 365 / days per pool, with the time span printed.
+- If GT also fails, NF29 is declared **not testable with free data** and closed.
