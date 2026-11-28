@@ -1,0 +1,4 @@
+=== us2dmargin
+  addresses seen 710, querying 400
+  wrote s2d_margin_accounts.parquet: 400 rows
+=== us2dmargin done in 893s  ok 0 fail 0
