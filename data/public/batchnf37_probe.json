@@ -1,0 +1,14 @@
+{
+ "https://stats-data.hyperliquid.xyz/Mainnet/leaderboard": {
+  "status": 200,
+  "head": "{\"leaderboardRows\": [{\"ethAddress\": \"0x85ecf584f25db6f146718b86d493e33c5af72052\", \"accountValue\": \"61175507.0107229874\", \"windowPerformances\": [[\"day\", {\"pnl\": \"540726.8811680002\", \"roi\": \"0.0099661288\", \"vlm\": \"1140001063.5600001812\"}], [\"week\", {\"pnl\": \"3157792.4572430011\", \"roi\": \"0.0483662545\", \"vlm\": \"11139161591.8899993896\"}], [\"month\", {\"pnl\": \"528226.9819659999\", \"roi\": \"0.0079998467\", \"vlm\": \"54930848952.7099990845\"}], [\"allTime\", {\"pnl\": \"4348839.4286769992\", \"roi\": \"0.033239812\", \"vlm\": \"302068392025.7899169922\"}]], \"prize\": 0, \"displayName\": null}, {\"ethAddress\": \"0xf5d81a135f756ca"
+ },
+ "vaultSummaries": {
+  "status": 200,
+  "head": "[]"
+ },
+ "clearinghouseState": {
+  "status": 200,
+  "head": "{\"marginSummary\": {\"accountValue\": \"0.0\", \"totalNtlPos\": \"0.0\", \"totalRawUsd\": \"0.0\", \"totalMarginUsed\": \"0.0\"}, \"crossMarginSummary\": {\"accountValue\": \"0.0\", \"totalNtlPos\": \"0.0\", \"totalRawUsd\": \"0.0\", \"totalMarginUsed\": \"0.0\"}, \"crossMaintenanceMarginUsed\": \"0.0\", \"withdrawable\": \"0.0\", \"assetPositions\": [], \"time\": 1795881792828}"
+ }
+}

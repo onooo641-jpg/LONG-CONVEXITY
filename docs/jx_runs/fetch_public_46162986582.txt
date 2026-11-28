@@ -1,0 +1,5 @@
+=== ubatchnf37
+  candidate addresses 600
+  positions read 2210 from 229 addresses
+  wrote batchnf37_positions.parquet: 2210 rows
+=== ubatchnf37 done in 212s  ok 0 fail 0
