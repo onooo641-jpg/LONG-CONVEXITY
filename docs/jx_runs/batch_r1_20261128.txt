@@ -1,0 +1,28 @@
+Binance spot 2018-19 (196 markets, data 2017-08-17..2019-12-31)
+   base                               fills  2156 | mean +4.52% | $   42,396/yr
+   S1 1% through                      fills  1923 | mean +4.39% | $   37,473/yr
+   S2 2% through                      fills  1552 | mean +4.00% | $   29,428/yr
+   S3 half size unless >=1% through   fills  2156 | mean +4.52% | $   40,106/yr
+   S4 costs x3                        fills  2156 | mean +4.12% | $   38,905/yr
+   S5 = S2+S3+S4                      fills  1552 | mean +3.60% | $   26,712/yr
+   -> S5 keeps >= 50% of base $42,396/yr with a positive mean
+
+Binance perps 2020-01..2023-05 (206 markets, data 2020-01-01..2023-06-02)
+   base                               fills  4908 | mean +4.87% | $   31,483/yr
+   S1 1% through                      fills  4517 | mean +4.56% | $   26,677/yr
+   S2 2% through                      fills  3896 | mean +4.07% | $   19,147/yr
+   S3 half size unless >=1% through   fills  4908 | mean +4.87% | $   29,230/yr
+   S4 costs x3                        fills  4908 | mean +4.73% | $   30,580/yr
+   S5 = S2+S3+S4                      fills  3896 | mean +3.93% | $   18,463/yr
+   -> S5 keeps >= 50% of base $31,483/yr with a positive mean
+
+HL 2023-06..2026-10 (235 markets, data 2023-04-01..2026-11-25)
+   base                               fills  4689 | mean +4.56% | $   29,908/yr
+   S1 1% through                      fills  4316 | mean +4.35% | $   25,292/yr
+   S2 2% through                      fills  3665 | mean +3.96% | $   17,135/yr
+   S3 half size unless >=1% through   fills  4689 | mean +4.56% | $   27,688/yr
+   S4 costs x3                        fills  4689 | mean +4.44% | $   28,977/yr
+   S5 = S2+S3+S4                      fills  3665 | mean +3.84% | $   16,415/yr
+   -> S5 keeps >= 50% of base $29,908/yr with a positive mean
+
+VERDICT ROBUST (S5 positive and >= 50% of base in every era)

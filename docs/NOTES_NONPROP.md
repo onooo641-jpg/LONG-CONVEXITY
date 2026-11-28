@@ -566,6 +566,12 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch R1 (robustness track): #529 survives harsher fill and cost assumptions in all three eras
+- Worst case (needs a 2% print through the bid, plus costs ×3) still makes +3.6% to +3.9% per fill.
+- That is $16–27K/yr, 55–63% of base, in Binance spot 2018–19, Binance perps 2020–23 and HL 2023–26.
+- The main sensitivity is fill depth, not fees.
+- Details: `docs/PREREG_BATCH_R1_20261128.md`. Next in the rotation: NF39, then D8, then R2.
+
 ## 2026-11-28 — Batch D3 (durable track): #536 durable, #569 not
 - On unseen Binance 2020-01..2023-05: #536 new-listing wick bids +2.62%/fill, positive every year (2022 +0.47%) and regime → durable (second non-prop durable edge after #529).
 - #569 hourly cascade: +1.36%/fill pooled but 2022 −0.30% and flat regime −0.18%; depends on crash years → not durable.
