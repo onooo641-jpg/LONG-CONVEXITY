@@ -40,6 +40,10 @@ Payout auto-approved
 335 ms
 $1,600.00
 Sample only. Not all payouts shown. Updates every 4 hours.
+Account size $25K & $50K
+Min. to pass 1 day
+Payout cadence Every 48 hours
+Activation fee $0
 BUILDER Plan
 Choose your account size
 Pick your account size. Same rules, different buying power.
@@ -65,11 +69,34 @@ First-time prop firm traders
 You've watched the videos and read the threads. You want a real shot without dropping serious money on your first plan. Builder is the easiest path to your first payout in prop.
 Returning traders rebuilding
 You've blown evals before. You're ready for a plan that pauses your session for the day at $1,000 down — instead of ending the account outright. The Builder DLL is a coaching mechanism, not a kill switch.
+Strategy testers
+Low cost. Low stakes. Real rules. Builder is the lowest-friction way to find out whether your edge holds when actual money is on the line.
 BUILDER VS OTHER FIRMS We hand you a path that ends at a real live brokerage seat.
 Other firms sell you a sim account. Builder sells you a ladder.
 Builder compared head-to-head against Other Firms MFFU MFFU Builder Other Firms
 Recurring Costs None Monthly
+Activation Fee $0 $99
+Path to Live Capital Yes — 5-payout ladder Rarely defined
+Pass Requirement 1-day min, $3K target 1-day min, similar target
+Daily Loss Limit $1K soft pause (account survives) None, or hard breach
+Drawdown Type EOD trailing Often intraday
+Profit Split 80/20 80/20
+Active Accounts 1 per user (focus) Multiple (dilution)
+Min Trading Days Before First Payout 2 8
+Comparison reflects publicly available terms for low-cost one-step futures prop plans as of May 18, 2026. Plan details subject to change.
 WHY BUILDER Four reasons Builder is a serious starter plan.
+PRICING
+A real evaluation. At a real entry price
+Builder is the lowest-cost plan we offer — and there's no activation fee waiting after you pass. Some competing one-step firms quietly add $99 to $149 to unlock the funded account. We don't. The price you see is the price you pay.
+SPEED
+Hit the target. Take the seat. Tomorrow.
+The Builder evaluation has a one-day minimum. Hit the $3,000 profit target, stay under the $2,000 drawdown, and you're in the funded stage the next session. Most low-cost one-step plans require eight days of trading before your first payout — Builder gets you trading sooner.
+THE BUILDER DIFFERENCE
+Five payouts. Up to $2,000 each. Then live capital.
+Most starter plans hand you a sim account and leave you there indefinitely. Builder is different. Every payout is a rung. The fifth rung is a real live brokerage account at Blue Row Capital — daily payouts, real money, no consistency rule.
+CADENCE
+Pass in a day. Get paid in two.
+Once you're funded, Builder pays every 48 hours — as soon as you've hit 2 qualifying days and cleared the buffer. Most plans make you wait weeks for your first payout. Builder keeps money moving from your first funded session onward.
 THE BUILDER LADDER Every payout is a rung on the ladder.
 Builder is the only MFFU plan with a defined climb from first payout to a real live brokerage seat. Here's the path.
 Up to 5 payouts
@@ -86,56 +113,6 @@ Evaluate
 Hit $3,000 profit in 1+ day under the drawdown
 Sim Funded — Payout #1
 Up to $2,000 (with $500 minimum)
-HOW IT WORKS Three stages. One clear path.
-1
-Evaluate
-Hit $3,000 across at least one trading day. Stay under the $2,000 drawdown. Builder evaluations have a one-day minimum.
-2
-Sim Funded
-Trade up to five payout cycles. Each payout is between $500 and $2,000, with a 50% consistency rule applied at the payout stage. Five clean payouts triggers the live transition.
-Find us where traders are talking, learning, and leveling up
-FAQ Questions about getting started.
-What's the difference between Builder and the other MFFU plans? Builder is the easiest path to funding in the prop space and the only MFFU plan with a fixed payout ladder to live capital — five rungs, each up to $2,000, then a real brokerage account. It has a one-day minimum evaluation, a $1,000 soft-pause daily loss limit, and an 80/20 split. Rapid pays daily on sim with a 90/10 split and no fixed ladder. Pro has the highest payout cap at $100K and its own path to live.
-How does the Builder payout ladder actually work? After you pass the evaluation, you trade a sim-funded Builder account through up to five approved payout cycles. Before your first payout, you need to clear the required buffer — $2,100 on the default plan, $1,600 on the add-on. Once the buffer is cleared, each payout cycle requires a minimum of 2 qualifying trading days, at least $500 net profit since your last payout, and must fall between $500 and $2,000. A 50% consistency rule applies at the payout stage — your single best day can't account for more than half of that cycle's profits. After your fifth approved sim payout, you graduate to a live brokerage account at Blue Row Capital with daily payouts, an 80/20 split, and no consistency rule.
-What is a "soft pause" daily loss limit? When your session hits $1,000 down for the day, trading pauses until the next session — but the account is not breached. It is a coaching mechanism for traders still building discipline, not a hard kill switch. You return the next day with the account intact.
-When do I graduate from sim funded to live on Builder? After five approved sim payouts on your Builder account. The fifth approved payout triggers promotion to a live account underwritten by Blue Row Capital.
-Can I have more than one Builder account at the same time? No. Builder is limited to one active Builder account per user. The plan is built for focus, not for stacking multiple evals.
-What happens if I breach on Builder? If you breach max drawdown on the sim-funded Builder account, the account ends and you start a new evaluation. Hitting the $1,000 daily soft-pause limit only ends your session for that day — it does not breach the account. Note: if you breach after graduating to a live account at Blue Row Capital, a 21-day cooldown applies — no sim funded trading, no new eval purchases, and no resets during that period.
-Is Builder good for beginners? Yes — Builder is designed as the easiest entry path to MFFU with forgiving EOD trailing drawdown, a one-day pass minimum, and a clear five-payout path to live capital. The soft-pause daily loss limit gives traders room to learn without a single bad session ending the account.
-How is Builder different from other low-cost one-step plans? Most low-cost one-step plans stop at sim. Builder includes a documented five-payout ladder to a real live brokerage seat, $0 activation fee, EOD trailing drawdown (not intraday), and a soft-pause DLL that keeps the account alive after a bad day.
-What does the live Builder account look like? After five approved sim payouts, you trade live capital at Blue Row Capital. The live account carries an EOD trailing drawdown of $2,000 (default plan) or $1,500 (add-on plan), which becomes static once the MLL reaches $0. You get daily payouts, an 80/20 split, a $1,000 daily loss limit, no consistency rule, and one live account per user. A 21-day cooldown applies if the live account is breached.
-Visit FAQ Center
-A starter plan with a finish line.
-$50K. One day to pass. Five payouts to live capital.
-Start Builder Evaluation
-OTHER PLANS Other ways to get funded.
-Account size $25K & $50K
-Min. to pass 1 day
-Payout cadence Every 48 hours
-Activation fee $0
-Strategy testers
-Low cost. Low stakes. Real rules. Builder is the lowest-friction way to find out whether your edge holds when actual money is on the line.
-Activation Fee $0 $99
-Path to Live Capital Yes — 5-payout ladder Rarely defined
-Pass Requirement 1-day min, $3K target 1-day min, similar target
-Daily Loss Limit $1K soft pause (account survives) None, or hard breach
-Drawdown Type EOD trailing Often intraday
-Profit Split 80/20 80/20
-Active Accounts 1 per user (focus) Multiple (dilution)
-Min Trading Days Before First Payout 2 8
-Comparison reflects publicly available terms for low-cost one-step futures prop plans as of May 18, 2026. Plan details subject to change.
-PRICING
-A real evaluation. At a real entry price
-Builder is the lowest-cost plan we offer — and there's no activation fee waiting after you pass. Some competing one-step firms quietly add $99 to $149 to unlock the funded account. We don't. The price you see is the price you pay.
-SPEED
-Hit the target. Take the seat. Tomorrow.
-The Builder evaluation has a one-day minimum. Hit the $3,000 profit target, stay under the $2,000 drawdown, and you're in the funded stage the next session. Most low-cost one-step plans require eight days of trading before your first payout — Builder gets you trading sooner.
-THE BUILDER DIFFERENCE
-Five payouts. Up to $2,000 each. Then live capital.
-Most starter plans hand you a sim account and leave you there indefinitely. Builder is different. Every payout is a rung. The fifth rung is a real live brokerage account at Blue Row Capital — daily payouts, real money, no consistency rule.
-CADENCE
-Pass in a day. Get paid in two.
-Once you're funded, Builder pays every 48 hours — as soon as you've hit 2 qualifying days and cleared the buffer. Most plans make you wait weeks for your first payout. Builder keeps money moving from your first funded session onward.
 Sim Funded — Payout #2
 Up to $2,000
 Sim Funded — Payout #3
@@ -147,6 +124,13 @@ Up to $2,000 — final sim payout
 Live Funded
 Real capital. Real broker. Daily payouts. No consistency rule.
 Start Builder Evaluation
+HOW IT WORKS Three stages. One clear path.
+1
+Evaluate
+Hit $3,000 across at least one trading day. Stay under the $2,000 drawdown. Builder evaluations have a one-day minimum.
+2
+Sim Funded
+Trade up to five payout cycles. Each payout is between $500 and $2,000, with a 50% consistency rule applied at the payout stage. Five clean payouts triggers the live transition.
 3
 Live Funded
 Real capital. Real broker. Daily payouts. 80/20 split. No consistency rule. Underwritten by Blue Row Capital.
@@ -290,6 +274,22 @@ EOD Trailing
 EOD Trailing
 EOD Trailing
 Start Builder Evaluation
+Find us where traders are talking, learning, and leveling up
+FAQ Questions about getting started.
+What's the difference between Builder and the other MFFU plans? Builder is the easiest path to funding in the prop space and the only MFFU plan with a fixed payout ladder to live capital — five rungs, each up to $2,000, then a real brokerage account. It has a one-day minimum evaluation, a $1,000 soft-pause daily loss limit, and an 80/20 split. Rapid pays daily on sim with a 90/10 split and no fixed ladder. Pro has the highest payout cap at $100K and its own path to live.
+How does the Builder payout ladder actually work? After you pass the evaluation, you trade a sim-funded Builder account through up to five approved payout cycles. Before your first payout, you need to clear the required buffer — $2,100 on the default plan, $1,600 on the add-on. Once the buffer is cleared, each payout cycle requires a minimum of 2 qualifying trading days, at least $500 net profit since your last payout, and must fall between $500 and $2,000. A 50% consistency rule applies at the payout stage — your single best day can't account for more than half of that cycle's profits. After your fifth approved sim payout, you graduate to a live brokerage account at Blue Row Capital with daily payouts, an 80/20 split, and no consistency rule.
+What is a "soft pause" daily loss limit? When your session hits $1,000 down for the day, trading pauses until the next session — but the account is not breached. It is a coaching mechanism for traders still building discipline, not a hard kill switch. You return the next day with the account intact.
+When do I graduate from sim funded to live on Builder? After five approved sim payouts on your Builder account. The fifth approved payout triggers promotion to a live account underwritten by Blue Row Capital.
+Can I have more than one Builder account at the same time? No. Builder is limited to one active Builder account per user. The plan is built for focus, not for stacking multiple evals.
+What happens if I breach on Builder? If you breach max drawdown on the sim-funded Builder account, the account ends and you start a new evaluation. Hitting the $1,000 daily soft-pause limit only ends your session for that day — it does not breach the account. Note: if you breach after graduating to a live account at Blue Row Capital, a 21-day cooldown applies — no sim funded trading, no new eval purchases, and no resets during that period.
+Is Builder good for beginners? Yes — Builder is designed as the easiest entry path to MFFU with forgiving EOD trailing drawdown, a one-day pass minimum, and a clear five-payout path to live capital. The soft-pause daily loss limit gives traders room to learn without a single bad session ending the account.
+How is Builder different from other low-cost one-step plans? Most low-cost one-step plans stop at sim. Builder includes a documented five-payout ladder to a real live brokerage seat, $0 activation fee, EOD trailing drawdown (not intraday), and a soft-pause DLL that keeps the account alive after a bad day.
+What does the live Builder account look like? After five approved sim payouts, you trade live capital at Blue Row Capital. The live account carries an EOD trailing drawdown of $2,000 (default plan) or $1,500 (add-on plan), which becomes static once the MLL reaches $0. You get daily payouts, an 80/20 split, a $1,000 daily loss limit, no consistency rule, and one live account per user. A 21-day cooldown applies if the live account is breached.
+Visit FAQ Center
+A starter plan with a finish line.
+$50K. One day to pass. Five payouts to live capital.
+Start Builder Evaluation
+OTHER PLANS Other ways to get funded.
 RECOMMENDED RECOMMENDED . RAPID
 Daily payouts. 90/10 split.
 Pass in 2 days. Get paid every 24 hours. Built for active traders.
