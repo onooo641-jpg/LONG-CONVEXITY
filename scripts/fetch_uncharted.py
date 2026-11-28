@@ -4060,3 +4060,69 @@ def job_ubatchnf31():
     save("batchnf31_ohlcv.parquet", pd.DataFrame(rows, columns=["lp", "symbol", "quote", "t", "o", "h", "l", "c", "v_usd"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "batchnf31_probe.json").write_text(json.dumps(probe, indent=1))
+
+
+def job_ubatchnf21y():
+    """NF21 addendum 4: on-chain staker yield for 12 subnets (top-8 validators' AlphaDividendsPerSubnet / TotalHotkeyAlpha, tempo,
+    take) at the current block and 4 historical blocks. Installs the bittensor SDK at runtime."""
+    import subprocess
+    import sys as _sys
+    probe = {"steps": []}
+
+    def note(**k):
+        probe["steps"].append(k)
+        print("  " + json.dumps(k, default=str)[:300], flush=True)
+
+    subprocess.run(["uv", "pip", "install", "--python", _sys.executable, "bittensor>=9,<11"], capture_output=True, text=True)
+    import bittensor as bt  # noqa: PLC0415
+    nets = [1, 64, 110, 54, 28, 61, 24, 107, 118, 80, 53, 74]
+    live = bt.Subtensor(network="finney")
+    arch = bt.Subtensor(network="archive")
+    head = live.get_current_block()
+    t_head = int(time.time())
+    blocks = {"now": head}
+    for lab, day in (("2026-03-01", "2026-03-01"), ("2026-06-01", "2026-06-01"), ("2026-09-01", "2026-09-01"), ("2026-11-01", "2026-11-01")):
+        blocks[lab] = int(head - (t_head - int(pd.Timestamp(day, tz="UTC").timestamp())) // 12)
+    val = lambda x: float(getattr(x, "tao", getattr(x, "value", x)) or 0)  # noqa: E731
+
+    def q(st, name, params, b):
+        for k in range(5):
+            try:
+                h = st.substrate.get_block_hash(b)
+                r = st.substrate.query("SubtensorModule", name, params, block_hash=h)
+                return getattr(r, "value", r)
+            except Exception as e:  # noqa: BLE001
+                if "rate limit" in str(e).lower():
+                    time.sleep(30 * (k + 1))
+                    continue
+                note(step="query_error", name=name, params=str(params)[:80], block=b, error=repr(e)[:200])
+                return None
+        return None
+
+    rows = []
+    for n in nets:
+        try:
+            mg = live.metagraph(n)
+            stake = [float(x) for x in getattr(mg, "alpha_stake", getattr(mg, "S", []))]
+            hk = list(mg.hotkeys)
+            top = [hk[i] for i in sorted(range(len(hk)), key=lambda i: -stake[i])[:8]]
+        except Exception as e:  # noqa: BLE001
+            note(step="metagraph", netuid=n, error=repr(e)[:200])
+            continue
+        for lab, b in blocks.items():
+            st = live if lab == "now" else arch
+            tempo = q(st, "Tempo", [n], b)
+            for h in top:
+                div = q(st, "AlphaDividendsPerSubnet", [n, h], b)
+                tot = q(st, "TotalHotkeyAlpha", [h, n], b)
+                take = q(st, "Delegates", [h], b)
+                rows.append({"netuid": n, "when": lab, "block": b, "hotkey": h, "tempo": tempo, "dividends_raw": div,
+                             "stake_raw": tot, "take_raw": take})
+                time.sleep(0.3 if lab == "now" else 2.0)
+        note(step="subnet_done", netuid=n, rows=len(rows))
+    df = pd.DataFrame(rows)
+    for c in ("dividends_raw", "stake_raw", "take_raw", "tempo"):
+        df[c] = pd.to_numeric(df[c], errors="coerce")
+    save("batchnf21y_dividends.parquet", df)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf21y_probe.json").write_text(json.dumps(probe, indent=1, default=str))

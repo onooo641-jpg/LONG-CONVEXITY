@@ -1,2 +1,2 @@
-# Batch NF31 retry (addendum 1: market-cap order, resume, 429 back-off)
-ubatchnf31
+# NF21 addendum 4: on-chain yield verification
+ubatchnf21y
