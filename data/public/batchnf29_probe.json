@@ -1,0 +1,14 @@
+{
+ "blocknumber": {
+  "status": 200,
+  "head": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"result\": \"0x320bb91\"}"
+ },
+ "block": {
+  "status": 200,
+  "head": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"result\": {\"hash\": \"0x42c4bd9090e26f027602a8e9c14802656e27494b253aa44e5f5fa9ec2cd58572\", \"parentHash\": \"0xf9a25770a73db2e15ea5a44bce771b58032fbbc96644ce2b518eae6df7f6b9a7\", \"sha3Uncles\": \"0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347\", \"miner\": \"0x0000000000000000000000000000000000000000\", \"stateRoot\": \"0x0000000000000000000000000000000000000000000000000000000000000000\", \"transactionsRoot\": \"0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421\", \"receiptsRoot\": \"0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421\", \"logsBloom\": \"0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "getlogs50": {
+  "status": 200,
+  "head": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"error\": {\"code\": -32000, \"message\": \"execution aborted (timeout = 5s)\"}}"
+ }
+}

@@ -1,0 +1,8 @@
+=== ubatchnf29
+  pools kept 10
+  wrote batchnf29_pools.json: 4004 bytes
+  wrote batchnf29_blocks.json: 624 bytes
+  blocks 52351817..52476817, reached 52355167, logs 203, failed calls 201
+  wrote batchnf29_swaps.parquet: 203 rows
+  wrote batchnf29_hl_1m.parquet: 10505 rows
+=== ubatchnf29 done in 7379s  ok 0 fail 0
