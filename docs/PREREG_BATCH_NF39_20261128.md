@@ -43,3 +43,19 @@
 - #716 and #717 have no such check, so a pass there would be reviewed for stale-print effects before any forward log.
 
 **Script/output:** `scripts/batch_nf39_20261128.py` → `docs/jx_runs/batch_nf39_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf39_20261128.txt`, re-run identical): **0 of 4**
+
+| # | Idea | Stage 1 | Stage 2 (unseen) | Verdict |
+|---|---|---|---|---|
+| 714 | BTC → alt lead-lag | −0.30% (t −15.1, 7,608 trades) | +0.05% (t 2.73); one traded hour later −0.06% (t −3.83) | KILL |
+| 715 | daily residual reversal | +0.34% (t 1.17) | +0.16% (t 0.52) | FAIL |
+| 716 | hour-of-day (00h, 16h, 20h chosen on Stage 1) | +0.02% net | −0.10% (t −2.40) | FAIL |
+| 717 | alt weekend drift | −0.10% gross, below the 0.18% cost | −0.14% | KILL |
+
+**Reading:**
+- Thin HL alts do **not** lag BTC in a tradeable way. In Stage 1 they over-shoot and revert within the hour. The small Stage 2
+  positive vanishes one hour later, so it is a stale-close effect.
+- Intraday and weekend timing patterns are smaller than the 0.09% taker cost.
+- Residual reversal is positive but noisy (t 0.5).
+- The only working mechanism on these venues is still resting liquidity (wick bids), which earns the spread instead of paying it.

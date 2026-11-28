@@ -1,0 +1,30 @@
+HL hourly: 194 alts + BTC, 2026-04-24 15:00:00+00:00..2026-11-25 15:00:00+00:00
+
+#714 BTC -> thin-alt lead-lag (|BTC 1h| >= 1%, follow for 1h)
+   Stage 1 2026-04-24..2026-08-15: trades 7608 | mean net -0.30% (t -15.05, win 38%) | $-12,085/yr | sum without 3 best $-3,849
+   Stage 2 2026-08-16..2026-11-25: trades 9113 | mean net +0.05% (t 2.73, win 49%) | $3,240/yr | sum without 3 best $817
+   costs x1.5 Stage 2 mean +0.01%
+   stale-print check, Stage 2 one traded hour later: n 9113, mean -0.06% (t -3.83)
+   VERDICT KILL (Stage 1)
+
+#715 daily residual reversal (long 5 lowest / short 5 highest BTC-residual, 24h)
+   Stage 1 2026-04-24..2026-08-15: trades 820 | mean net +0.34% (t 1.17, win 54%) | $13,641/yr | sum without 3 best $2,480
+   Stage 2 2026-08-16..2026-11-25: trades 1010 | mean net +0.16% (t 0.52, win 53%) | $8,863/yr | sum without 3 best $316
+   costs x1.5 Stage 2 mean +0.12%
+   VERDICT FAIL
+
+#716 hour-of-day: Stage 1 mean basket return by UTC hour (top 3 selected):
+   00h +0.119%, 16h +0.108%, 20h +0.099%; all-hours mean +0.006%
+#716 hour-of-day basket long in hours [0, 16, 20] (selected on Stage 1)
+   Stage 1 2026-04-24..2026-08-15: trades 337 | mean net +0.02% (t 0.47, win 48%) | $-2,387/yr | sum without 3 best $-1,832
+   Stage 2 2026-08-16..2026-11-25: trades 304 | mean net -0.10% (t -2.40, win 44%) | $-16,776/yr | sum without 3 best $-5,562
+   costs x1.5 Stage 2 mean -0.15%
+   VERDICT FAIL
+
+#717 weekend: Stage 1 mean basket-minus-BTC -0.10% over 16 weekends -> direction short alts
+#717 alt weekend drift (basket minus BTC, Sat->Mon, direction from Stage 1)
+   Stage 1 2026-04-24..2026-08-15: trades 16 | mean net -0.08% (t -0.22, win 50%) | $-658/yr | sum without 3 best $-1,022
+   Stage 2 2026-08-16..2026-11-25: trades 14 | mean net -0.14% (t -0.15, win 50%) | $-1,021/yr | sum without 3 best $-2,132
+   costs x1.5 Stage 2 mean -0.23%
+   VERDICT KILL (Stage 1)
+
