@@ -1,0 +1,37 @@
+{
+ "luno_tickers": {
+  "url": "https://api.luno.com/api/1/tickers",
+  "status": 200,
+  "head": "{\"tickers\": [{\"pair\": \"AAVEMYR\", \"timestamp\": 1795881603378, \"bid\": \"385.82\", \"ask\": \"385.83\", \"last_trade\": \"385.83\", \"rolling_24_hour_volume\": \"91.26785\", \"status\": \"ACTIVE\"}, {\"pair\": \"AAVEXBT\", \"timestamp\": 1795881600684, \"bid\": \"0.00157\", \"ask\": \"0.00209\", \"last_trade\": \"0.00209\", \"rolling_24_hour_volume\": \"0.411\", \"status\": \"ACTIVE\"}, {\"pair\": \"AAVEZAR\", \"timestamp\": 1795881551388, \"bid\": \"1650.00\", \"ask\": \"1701.00\", \"last_trade\": \"1700.00\", \"rolling_24_hour_volume\": \"0.0724\", \"status\": \"ACTIVE\"}, {\"pair\": \"ADAIDR\", \"timestamp\": 1795463287380, \"bid\": \"1000.00\", \"ask\": \"8800.00\", \"last_trade\": \"1000.00\", \"rolling_24_hour_volume\": \"0.00\", \"status\": \"ACTIVE\"}, {\"pair\": \"ADAMYR\", \"timestamp\": 1795881603734, \"bid\": \"0.6035\", \"ask\": \"0.6036\", \"last_trade\": \"0.6033\", \"rolling_24_hour_volume\": \"260253.17\", \"status\": \"ACTIVE\"}, {\"pair\": \"ADANGN\", \"timestamp\": 1795856067461, \"bid\": \"197.01\","
+ },
+ "luno_candles:https://api.luno.com/api/exchange/1/candles": {
+  "url": "https://api.luno.com/api/exchange/1/candles?pair=AAVEMYR&since=1546300800000&duration=86400",
+  "status": 401,
+  "head": "None"
+ },
+ "luno_candles:https://ajax.luno.com/ajax/1/charts_candles": {
+  "url": "https://ajax.luno.com/ajax/1/charts_candles?pair=AAVEMYR&since=1546300800&interval=86400",
+  "status": 200,
+  "head": "{\"pair\": \"AAVEMYR\", \"duration\": 604800, \"candles\": [{\"timestamp\": 1607904000, \"open\": \"432.601439000000000000000000000000000000\", \"close\": \"349.380864000000000000000000000000000000\", \"high\": \"537.283000000000000000000000000000000000\", \"low\": \"278.632200000000000000000000000000000000\", \"volume\": \"0\"}, {\"timestamp\": 1608508800, \"open\": \"347.082450000000000000000000000000000000\", \"close\": \"314.689941000000000000000000000000000000\", \"high\": \"442.977024000000000000000000000000000000\", \"low\": \"238.296960000000000000000000000000000000\", \"volume\": \"0\"}, {\"timestamp\": 1609113600, \"open\": \"313.724000000000000000000000000000000000\", \"close\": \"386.382378000000000000000000000000000000\", \"high\": \"447.300000000000000000000000000000000000\", \"low\": \"255.041926000000000000000000000000000000\", \"volume\": \"0\"}, {\"timestamp\": 1609718400, \"open\": \"391.418682000000000000000000000000000000\", \"close\": \"541.167884"
+ },
+ "hata_tickers": {
+  "url": "https://api.hata.io/orderbook/api/tickers",
+  "status": 404,
+  "head": "None"
+ },
+ "tokenize_tickers": {
+  "url": "https://api.tokenize.exchange/public/v1/market/get-summaries",
+  "status": "URLError",
+  "head": "None"
+ },
+ "mxglobal_tickers": {
+  "url": "https://www.mxglobal.com/api/v1/tickers",
+  "status": 403,
+  "head": "None"
+ },
+ "sinegy_tickers": {
+  "url": "https://api.sinegy.com/api/v1/tickers",
+  "status": "URLError",
+  "head": "None"
+ }
+}
