@@ -4243,7 +4243,7 @@ def job_ubatchd5():
     for p in pairs:
         got = []
         for u in (f"https://api.luno.com/api/exchange/1/candles?pair={p}&since={t0_ms}&duration=86400",
-                  f"https://ajax.luno.com/ajax/1/charts_candles?pair={p}&since={t0_ms // 1000}&interval=86400"):
+                  f"https://ajax.luno.com/ajax/1/charts_candles?pair={p}&since={t0_ms // 1000}&duration=86400"):
             d = J(u, "luno_candles:" + u.split("?")[0])
             items = (d or {}).get("candles") or (d or {}).get("data") or [] if isinstance(d, dict) else []
             for x in items:

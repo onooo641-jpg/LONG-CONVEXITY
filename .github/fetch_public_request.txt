@@ -1,2 +1,2 @@
-# Batch D5 Malaysian exchange candle probe (durable track)
+# Batch D5 retry: Luno daily candles (addendum 1)
 ubatchd5

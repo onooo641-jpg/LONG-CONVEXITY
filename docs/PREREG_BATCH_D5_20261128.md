@@ -28,3 +28,13 @@
 - Mechanism already shown elsewhere; this tests venue capacity and access.
 
 **Script/output:** `scripts/batch_d5_20261128.py` → `docs/jx_runs/batch_d5_20261128.txt`, re-run identical.
+
+## Addendum 1 (2026-11-28, after the probe, before any analysis)
+- **Luno:**
+  - The official candles API needs an account (HTTP 401).
+  - The public chart endpoint (`ajax.luno.com/ajax/1/charts_candles`) answers, but returned **weekly** candles (52 MYR pairs, 2019–
+    2026): the parameter is `duration`, not `interval`.
+  - **Fix:** re-fetch with `duration=86400` (daily).
+- **HATA** tickers 404; **Tokenize** and **Sinegy** URL errors; **MX Global** 403. These are **not testable** from GitHub's servers;
+  no workaround is used.
+- Rules unchanged.
