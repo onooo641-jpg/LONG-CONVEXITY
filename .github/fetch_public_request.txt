@@ -1,2 +1,2 @@
-# Batch D8: Wikipedia pageviews for coin articles
-ubatchd8
+# Batch NF40: trade tapes on zero/low-fee perp venues
+ubatchnf40
