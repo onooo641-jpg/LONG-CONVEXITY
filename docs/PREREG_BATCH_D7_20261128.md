@@ -33,3 +33,12 @@
 - **$/yr ≥ $1,000 (floor), ≥ $10,000 target** reported.
 
 **Script/output:** `scripts/batch_d7_20261128.py` → `docs/jx_runs/batch_d7_20261128.txt`, re-run identical.
+
+## Addendum 1 (2026-11-28, after the first run, before acceptance): hindsight-bias check (required)
+- **Flaw:** the registered universe is **today's** large coins, chosen with hindsight. It omits coins that were large and then collapsed
+  (LUNA in May 2022, FTT in Nov 2022) and includes coins that were small early (SOL, DOGE in 2017–19).
+- **Check:** the **point-in-time** universe. At each month start, the 7 USDT coins with the highest trailing-30-day Binance quote
+  volume (spot 2017–19, perps 2020–26), excluding stablecoins. Delisted coins are included while they ranked.
+- Same ladder, costs and exits.
+- **The fixed-list PASS is accepted only if the point-in-time version also passes the same bars.**
+- Output: `scripts/batch_d7_pit_20261128.py` → `docs/jx_runs/batch_d7_pit_20261128.txt`.
