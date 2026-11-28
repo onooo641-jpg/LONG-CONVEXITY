@@ -1,0 +1,5 @@
+=== ubatchnf29gt
+  trades 2642 from 10 pools
+  wrote batchnf29_gt_trades.parquet: 2642 rows
+  wrote batchnf29_gt_hl_1m.parquet: 7224 rows
+=== ubatchnf29gt done in 132s  ok 0 fail 0
