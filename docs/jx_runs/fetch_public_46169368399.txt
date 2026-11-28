@@ -1,0 +1,3 @@
+=== ubatchd9
+  wrote batchd9_fng.parquet: 3219 rows
+=== ubatchd9 done in 0s  ok 0 fail 0
