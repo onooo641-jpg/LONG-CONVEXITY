@@ -22,3 +22,15 @@
   pre-registered in an addendum (daily snapshot; paper bid 0.5% below the largest long-liquidation cluster within 15% of the mark,
   exit at the next daily close), compared with #529's fills on the same coins.
 - If not feasible, NF37 is recorded as not testable with free data.
+
+## Stage 0 result (2026-11-28): **NOT FEASIBLE (gate not met)**
+- **Data access works:**
+  - The HL leaderboard file answers 200 (600 addresses taken).
+  - `clearinghouseState` read 2,210 positions on 229 accounts, 1,226 with a liquidation price.
+  - `vaultSummaries` returned an empty list.
+- **Gate:** ≥ 20 coins with ≥ $1M of long notional liquidating within 25% below the mark. **Only 6:** BTC $76.2M, ETH $38.5M,
+  ZEC $13.5M, HYPE $13.4M, NEAR $11.1M, XMR $6.4M (a snapshot of top accounts only).
+- **Verdict:**
+  - Public liquidation clusters are too few and too concentrated in majors to supply a broad forward test.
+  - The majors already rarely produce #529-size wicks.
+  - Not pursued. A per-coin forward log on those 6 coins would be a separate registration if wanted.
