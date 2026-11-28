@@ -70,3 +70,20 @@
   - the HL TAO hedge's funding cost on live data.
 - **Size if it ever passes:** $1,500 × 10 subnets ≈ $15K deployed. At the backtest's +6.9%/month that would be about $1K/month. The
   backtest window is short (10 Stage 2 months), so this is an estimate, not a forecast.
+
+## Addendum 2 (2026-11-28, before running them): #627 diagnostics — none can change the verdict or the forward rule
+The question is whether #627's +6.93%/month (Stage 2) is real or an artifact. **The #627 rule is frozen.** These are checks only;
+lookback variants are reported, never adopted.
+
+1. **Placebo:** each month, 10 random eligible subnets, 200 draws (seed 1), with the same engine. Report #627's percentile against the
+   placebo means. "Real" requires #627 above the placebo's 90th percentile in Stage 2.
+2. **Decomposition:** for each hold, price-only return (yield set to 0) vs the yield part.
+3. **Month by month and by subnet:** each Stage 2 month's return, and the share of summed return from the top subnet and top 3
+   subnets.
+4. **Lookback sensitivity:** 2, 3, 6 and 8-week momentum, top 10. The question is whether the sign is stable across lookbacks; a
+   one-lookback spike would suggest noise.
+5. **Execution:** constant-product impact for $1,500 against each pool's actual tao_in (already in the model), plus the result at
+   size × 3 ($4,500/subnet). Also the median slippage per hold.
+6. **Yield formula:** the model's SN1/SN64 yields compared with any published APY snapshot reachable via search (third-party).
+
+**Output:** `scripts/batch_nf21_diag_20261128.py` → `docs/jx_runs/batch_nf21_diag_20261128.txt`, re-run identical.
