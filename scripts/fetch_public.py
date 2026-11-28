@@ -2044,6 +2044,15 @@ def job_ubatchnf21y():
 
 JOBS["ubatchnf21y"] = job_ubatchnf21y
 
+def job_ubatchd3():
+    import sys as _s
+    _s.path.insert(0, str(Path(__file__).resolve().parent))
+    from fetch_uncharted import job_ubatchd3 as _j
+    _j()
+
+
+JOBS["ubatchd3"] = job_ubatchd3
+
 
 
 

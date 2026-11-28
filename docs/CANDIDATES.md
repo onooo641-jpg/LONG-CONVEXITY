@@ -291,6 +291,7 @@ risk, 5m signals and 1m fills.
 | 670–673 | Batch D1 (durable track): wick family on unseen Binance 2020-01..2023-05, by year and BTC regime | `docs/PREREG_BATCH_D1_20261128.md` | **#673 (#529 rule) DURABLE**: +4.87%/fill (t 26.2), positive every year incl. 2022 (+0.85%) and every regime (bear +3.34%); #389/#520/#522 alone NOT durable (2022 or bear negative); delisted coins (LUNA, FTT) included | batch_d1_20261128.txt |
 | 674–677 | Batch NF33 (hourly wick bids: HL same-hour/+4h, Paradex, thin venues) | `docs/PREREG_BATCH_NF33_20261128.md` | 0 of 4 valid: HL +4h Stage 1 +0.60% → Stage 2 +0.01%; #676 Paradex printed PASS (+0.90%, t 2.68) but fails the registered delayed check (−0.14%); thin venues −0.09%. Daily #529 does not carry to hourly | batch_nf33_20261128.txt |
 | 678–679 | Batch D2 (durable track): prop recycling with every evaluation bought at 50% / 70% off (audit rule set, 2016–26) | `docs/PREREG_BATCH_D2_20261128.md` | sale prices add $2–6K over 10 yrs per firm; **TTP Futures Prime qualifies at ≥ 50% off** (coin flip $4.6K → $7.0K); DayTraders still fails (coin flip ~0); ceiling (assumes sale price at every restart) | batch_d2_20261128.txt |
+| 680–681 | Batch D3 (durable track, non-prop): #536 new-listing wick bids and #569 hourly cascades on unseen Binance 2020-01..2023-05 | `docs/PREREG_BATCH_D3_20261128.md` | registered; hourly data `ubatchd3` | — |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.

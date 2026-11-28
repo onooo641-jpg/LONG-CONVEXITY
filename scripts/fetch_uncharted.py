@@ -4126,3 +4126,42 @@ def job_ubatchnf21y():
     save("batchnf21y_dividends.parquet", df)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "batchnf21y_probe.json").write_text(json.dumps(probe, indent=1, default=str))
+
+
+def job_ubatchd3():
+    """Batch D3: Binance USD-M 1h klines 2020-01..2023-05 (data.binance.vision monthly zips) for USDT perps with data in the window."""
+    import concurrent.futures as cf
+    import zipfile
+    import io as _io
+    daily = pd.read_parquet(OUT / "uncharted_389_binance_ohlc.parquet")
+    lo, hi = int(pd.Timestamp("2020-01-01").timestamp()), int(pd.Timestamp("2023-06-01").timestamp())
+    syms = sorted(daily.loc[(daily["t"] >= lo) & (daily["t"] < hi), "sym"].unique())
+    months = [m.strftime("%Y-%m") for m in pd.date_range("2020-01-01", "2023-05-01", freq="MS")]
+    print(f"  symbols with data in window: {len(syms)}; months {len(months)}", flush=True)
+
+    def one(sym):
+        rows = []
+        for mth in months:
+            u = f"https://data.binance.vision/data/futures/um/monthly/klines/{sym}/1h/{sym}-1h-{mth}.zip"
+            try:
+                with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
+                    z = zipfile.ZipFile(_io.BytesIO(r.read()))
+                    txt = z.read(z.namelist()[0]).decode()
+            except Exception:  # noqa: BLE001
+                continue
+            for ln in txt.splitlines():
+                f = ln.split(",")
+                if not f or not f[0].strip().isdigit():
+                    continue
+                ts = int(f[0])
+                ts = ts // 1000 if ts > 10**14 else ts
+                rows.append((sym, ts, float(f[1]), float(f[2]), float(f[3]), float(f[4]), float(f[7])))
+        return rows
+
+    out, t0 = [], time.time()
+    with cf.ThreadPoolExecutor(16) as ex:
+        for i, r in enumerate(ex.map(one, syms)):
+            out += r
+            if i % 25 == 0:
+                print(f"  {i}/{len(syms)} symbols, {len(out)} rows, {time.time() - t0:.0f}s", flush=True)
+    save("batchd3_binance_1h.parquet", pd.DataFrame(out, columns=["coin", "t", "o", "h", "l", "c", "v_usd"]))

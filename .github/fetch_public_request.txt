@@ -1,2 +1,2 @@
-# NF21 addendum 4: on-chain yield verification
-ubatchnf21y
+# Batch D3 Binance hourly 2020-2023 (durable track)
+ubatchd3

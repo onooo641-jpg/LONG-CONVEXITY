@@ -47,3 +47,5 @@ is restarted; that is optimistic if sales are monthly. It is a ceiling, not a fo
 - DayTraders stays a fail: its coin flip is near zero even at 70% off, so its result depends on the strategy rather than the
   structure.
 - **Ceiling caveat:** this assumes a sale price at every restart. Monthly sales mean some waiting.
+
+**Jx (2026-11-28) after this result:** "Prop recycling doesn't count." D2 is recorded for the prop workstream; it does not count for the durable non-prop track.
