@@ -1,0 +1,12 @@
+=== ubatchd5
+  luno MYR pairs 53, candle rows 49433
+  wrote batchd5_luno_1d.parquet: 49433 rows
+  hata: MYR symbols 0, candle rows 0 (path None)
+  wrote batchd5_hata_1d.parquet: 0 rows
+  tokenize: MYR symbols 0, candle rows 0 (path None)
+  wrote batchd5_tokenize_1d.parquet: 0 rows
+  mxglobal: MYR symbols 0, candle rows 0 (path None)
+  wrote batchd5_mxglobal_1d.parquet: 0 rows
+  sinegy: MYR symbols 0, candle rows 0 (path None)
+  wrote batchd5_sinegy_1d.parquet: 0 rows
+=== ubatchd5 done in 61s  ok 0 fail 0
