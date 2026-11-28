@@ -24,3 +24,19 @@ has never been measured on the unseen eras.
 - combined mean monthly P&L ≥ $500.
 
 **Script/output:** `scripts/batch_d6_20261128.py` → `docs/jx_runs/batch_d6_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_d6_20261128.txt`, re-run identical): **TOLERABLE for a $15K account**
+
+| Era | Months | Mean / median per month | Worst month | Losing months | Longest losing run | Max drawdown | Worst day |
+|---|---|---|---|---|---|---|---|
+| Binance spot 2018–19 | 24 | $3,531 / $2,666 | −$1,523 (2019-02) | 4% | 1 | −$1,523 | −$1,933 |
+| Binance perps 2020–23 | 40 | $2,687 / $1,492 | −$1,002 (2022-05, LUNA) | 5% | 1 | −$1,002 | −$3,128 |
+| **Combined** | **64** | **$3,003** | **−$1,523** | **5%** | 1 | **−$1,523** | — |
+
+- **Capital:** the largest one-day fill notional hit the $15K pot cap. That is $15K on spot, or about $5K margin on perps at 3×.
+
+**Caveats:**
+- These are **Binance** volumes. HL's fills are fewer: its 2023–26 OOS backtest was $26.7K/yr, about $2.2K/month.
+- Fills assume a resting bid is hit when the daily low trades 0.5% through, at min($1,500, 1% of day volume).
+- Losses are concentrated on crash days that keep falling (worst day −$3.1K).
+- The HL forward test (from 2026-12-01) still decides go-live.

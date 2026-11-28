@@ -1,0 +1,11 @@
+Binance spot 2018-01..2019-12: months 24, fills 2156
+   monthly P&L mean $3,531, median $2,666, worst $-1,523 (2019-02), best $19,834
+   losing months 4%; longest losing run 1 months; max drawdown $-1,523; worst day $-1,933
+   largest one-day fill notional $15,000 (capital: spot 1x $15,000; perps at 3x $5,000)
+Binance perps 2020-01..2023-05: months 40, fills 4908
+   monthly P&L mean $2,687, median $1,492, worst $-1,002 (2022-05), best $15,713
+   losing months 5%; longest losing run 1 months; max drawdown $-1,002; worst day $-3,128
+   largest one-day fill notional $15,000 (capital: spot 1x $15,000; perps at 3x $5,000)
+
+combined 2018-01..2023-05: months 64, mean $3,003/month, worst month $-1,523, losing months 5%, max drawdown $-1,523
+VERDICT TOLERABLE for a $15K account
