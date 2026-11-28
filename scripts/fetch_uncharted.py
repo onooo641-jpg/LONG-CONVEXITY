@@ -4303,3 +4303,45 @@ def job_ubatchd5():
         save(f"batchd5_{ex}_1d.parquet", pd.DataFrame(rows, columns=["coin", "t", "o", "h", "l", "c", "v_quote"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "batchd5_probe.json").write_text(json.dumps(probe, indent=1))
+
+
+def job_ubatchnf37():
+    """Batch NF37 Stage 0: can large Hyperliquid accounts and their liquidation prices be read for free?"""
+    probe, addrs = {}, set()
+    for u in ("https://stats-data.hyperliquid.xyz/Mainnet/leaderboard",):
+        st, d = req(u, None, 60, {"Accept": "application/json"})
+        probe[u] = {"status": st, "head": json.dumps(d)[:600] if isinstance(d, (dict, list)) else str(d)[:200]}
+        rows = (d or {}).get("leaderboardRows") or [] if isinstance(d, dict) else []
+        addrs |= {r.get("ethAddress") for r in rows[:600] if isinstance(r, dict) and r.get("ethAddress")}
+    st, vs = req(HL, {"type": "vaultSummaries"}, 60)
+    probe["vaultSummaries"] = {"status": st, "head": json.dumps(vs)[:600] if isinstance(vs, (dict, list)) else str(vs)[:200]}
+    for v in (vs or [])[:300] if isinstance(vs, list) else []:
+        if isinstance(v, dict):
+            addrs |= {v.get("leader"), v.get("vaultAddress")} - {None}
+    meta = (get(HL, {"type": "meta"}) or {}).get("universe") or []
+    for u in meta[:40]:
+        st, tr = req(HL, {"type": "recentTrades", "coin": u["name"]}, 30)
+        for t in (tr or []) if isinstance(tr, list) else []:
+            for x in (t.get("users") or []) if isinstance(t, dict) else []:
+                addrs.add(x)
+        time.sleep(0.3)
+    addrs = sorted(a for a in addrs if isinstance(a, str) and a.startswith("0x"))
+    print(f"  candidate addresses {len(addrs)}", flush=True)
+    rows = []
+    for i, a in enumerate(addrs[:500]):
+        st, cs = req(HL, {"type": "clearinghouseState", "user": a}, 30)
+        if i == 0:
+            probe["clearinghouseState"] = {"status": st, "head": json.dumps(cs)[:600] if isinstance(cs, dict) else str(cs)[:200]}
+        for p in (cs or {}).get("assetPositions") or [] if isinstance(cs, dict) else []:
+            q = p.get("position") or {}
+            try:
+                rows.append((a, q.get("coin"), float(q.get("szi") or 0), float(q.get("entryPx") or 0),
+                             float(q["liquidationPx"]) if q.get("liquidationPx") else None, float(q.get("positionValue") or 0)))
+            except Exception:  # noqa: BLE001
+                pass
+        time.sleep(0.25)
+    df = pd.DataFrame(rows, columns=["address", "coin", "szi", "entry", "liq_px", "value"])
+    print(f"  positions read {len(df)} from {df['address'].nunique() if len(df) else 0} addresses", flush=True)
+    save("batchnf37_positions.parquet", df)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf37_probe.json").write_text(json.dumps(probe, indent=1))

@@ -297,6 +297,7 @@ risk, 5m signals and 1m fills.
 | 688–698 | Batch NF35 (#529 combined rule on 11 other usable venues: Aster, dYdX, Orderly, Apex, Backpack, Bluefin, Extended, Pacifica, GRVT, Hibachi, Paradex) | `docs/PREREG_BATCH_NF35_20261128.md` | 7/11 printed PASS ($130K/yr sum) but mostly venue-only spikes: dYdX/Paradex invalid (HL-confirmed fills ~0%); credible core = HL-confirmed fills on Aster/Extended/Backpack/Pacifica +1.1–1.5%, ~$17K/yr combined (correlated with HL #529); Aster $71K on non-HL coins unverifiable → forward radar N18 | batch_nf35_20261128.txt, batch_nf35_diag_20261128.txt |
 | 699–702 | Batch NF36 (crowded-side funding traded directionally: Aster long at daily funding ≤ −0.30% / ≤ −0.75%, Aster short at ≥ +0.30% vs placebo, HL long) | `docs/PREREG_BATCH_NF36_20261128.md` | 0 of 4: longs collect +3.5–4.6% funding over 3 days but price falls more (Stage 2 −0.60% / −0.27%); crowded-long short −0.54% (placebo +0.25%); HL −0.30% | batch_nf36_20261128.txt |
 | 703 | Batch D5 (durable track, non-prop): #529 on Malaysian SC-registered spot exchanges (Luno MY, Tokenize, HATA, MX Global, Sinegy) | `docs/PREREG_BATCH_D5_20261128.md` | Stage 0 data probe (`ubatchd5`) | — |
+| 704 | Batch NF37: bids at public liquidation clusters on Hyperliquid (forward-only if feasible) | `docs/PREREG_BATCH_NF37_20261128.md` | Stage 0 probe (`ubatchnf37`) | — |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.
