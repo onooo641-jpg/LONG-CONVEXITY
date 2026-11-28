@@ -35,3 +35,12 @@ drift).
   - longer back-off on 429;
   - checkpoint every 100 pools.
 - **The analysis needs ≥ 10 eligible tokens in a month**, otherwise #664–#665 are not testable. Rules unchanged.
+
+## Result (2026-11-28): **not testable (coverage)**
+- **Second run:**
+  - The Clanker list grew to 29,990 tokens, but GeckoTerminal returned candles for **no new pools**: the parquet is unchanged at 10
+    pools and 38,464 rows.
+  - The list has no market caps, so the order stayed oldest-first, as registered for that case.
+  - Ten pools cannot fill a 10-token momentum portfolio, so #664–#667 were not run.
+- **Not retried:** NF30 showed the comparable Virtuals launchpad ecosystem is too thin for a $15K slot (0–5 liquid tokens a month).
+  Clanker is the same kind of permissionless launchpad.
