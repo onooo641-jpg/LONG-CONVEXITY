@@ -524,6 +524,91 @@ def n17_new_listing_hourly(fetch, today, rows, health, out: Path):
                                                          if len(allr) else f"0 fills since {WICK_START}")
 
 
+# ------------------------------------------------------------------ N18: forward log for NF35 (#529 on Aster/Extended/Backpack/Pacifica)
+def _fills_529(bars, day0, maker, taker):
+    """bars: list of (day, o, h, l, c, usdvol) sorted. #389 (prev close x 0.85, exit close) + #522 (4 sigma30 clipped 5-30%, exit next
+    close); a coin-day where both fill counts as #522. Only completed days from WICK_START; #522 needs the next close."""
+    import numpy as _np
+    out = []
+    if len(bars) < 32:
+        return out
+    c = _np.array([b[4] for b in bars], float)
+    r = _np.diff(c) / c[:-1]
+    for i in range(31, len(bars)):
+        day, o, h, low, cl, vol = bars[i]
+        if day >= day0 or str(day.date()) < WICK_START:
+            continue
+        prev = bars[i - 1][4]
+        sig = _np.std(r[i - 31:i - 1], ddof=1) if i >= 31 else _np.nan
+        x = min(max(4 * sig, 0.05), 0.30) if _np.isfinite(sig) else None
+        lv522 = prev * (1 - x) if x else None
+        size = min(1500.0, 0.01 * vol)
+        if lv522 and low <= lv522 * (1 - WICK_THROUGH) and i + 1 < len(bars) and bars[i + 1][0] < day0:
+            px = min(lv522, o)
+            out.append({"day": str(day.date()), "rule": 522, "fill": px, "ret": bars[i + 1][4] / px - 1 - maker - taker, "size": size, "low": low})
+        elif low <= prev * 0.85 * (1 - WICK_THROUGH):
+            px = min(prev * 0.85, o)
+            out.append({"day": str(day.date()), "rule": 389, "fill": px, "ret": cl / px - 1 - maker - taker, "size": size, "low": low})
+    return out
+
+
+def n18_529_other_venues(fetch, today, rows, health, out: Path):
+    """N18: #529 paper fills on Aster, Extended, Backpack and Pacifica (completed UTC days from 2026-12-01), each tagged with HL's low
+    for the same coin and day (HL-confirmed vs venue-only), per docs/PREREG_BATCH_NF35_20261128.md."""
+    import json as _j
+    if today < WICK_START:
+        health["N18 #529 other venues (NF35)"] = f"starts {WICK_START}"
+        return
+    day0 = pd.Timestamp(today, tz="UTC").normalize()
+    st_s, st_ms = int((day0 - pd.Timedelta(days=45)).timestamp()), int((day0 - pd.Timedelta(days=45)).timestamp() * 1000)
+    recs = []
+
+    def add(venue, coin, bars, maker=0.0002, taker=0.0005):
+        bars = sorted({b[0]: b for b in bars}.values())
+        for f in _fills_529(bars, day0, maker, taker):
+            recs.append({"venue": venue, "coin": coin, **f})
+
+    _, t = fetch(f"{ASTER}/exchangeInfo")
+    for sd in (_j.loads(t) if t else {}).get("symbols", []):
+        if sd.get("contractType") != "PERPETUAL":
+            continue
+        _, kt = fetch(f"{ASTER}/klines?symbol={sd['symbol']}&interval=1d&limit=45", tries=2)
+        add("aster", sd["symbol"], [(pd.Timestamp(int(x[0]), unit="ms", tz="UTC").normalize(), float(x[1]), float(x[2]), float(x[3]),
+                                     float(x[4]), float(x[7])) for x in (_j.loads(kt) if kt else [])])
+        time.sleep(0.15)
+    _, t = fetch("https://api.backpack.exchange/api/v1/markets")
+    for m in (_j.loads(t) if t else []) or []:
+        if str(m.get("marketType", "")).upper() != "PERP":
+            continue
+        _, kt = fetch(f"https://api.backpack.exchange/api/v1/klines?symbol={m['symbol']}&interval=1d&startTime={st_s}", tries=2)
+        add("backpack", m["symbol"], [(pd.Timestamp(x["start"], tz="UTC").normalize(), float(x["open"]), float(x["high"]), float(x["low"]),
+                                       float(x["close"]), float(x.get("quoteVolume") or 0)) for x in (_j.loads(kt) if kt else []) or []])
+        time.sleep(0.15)
+    _, t = fetch("https://api.starknet.extended.exchange/api/v1/info/markets")
+    for m in ((_j.loads(t) if t else {}) or {}).get("data") or []:
+        if not m.get("active", True):
+            continue
+        _, kt = fetch(f"https://api.starknet.extended.exchange/api/v1/info/candles/{m['name']}/trades?interval=P1D&limit=45", tries=2)
+        add("extended", m["name"], [(pd.Timestamp(int(x["T"]), unit="ms", tz="UTC").normalize(), float(x["o"]), float(x["h"]), float(x["l"]),
+                                     float(x["c"]), float(x.get("v") or 0) * float(x["c"])) for x in ((_j.loads(kt) if kt else {}) or {}).get("data") or []])
+        time.sleep(0.15)
+    _, t = fetch("https://api.pacifica.fi/api/v1/info")
+    for m in ((_j.loads(t) if t else {}) or {}).get("data") or []:
+        _, kt = fetch(f"https://api.pacifica.fi/api/v1/kline?symbol={m['symbol']}&interval=1d&start_time={st_ms}&end_time={int(day0.timestamp() * 1000)}", tries=2)
+        add("pacifica", m["symbol"], [(pd.Timestamp(int(x["t"]), unit="ms", tz="UTC").normalize(), float(x["o"]), float(x["h"]), float(x["l"]),
+                                       float(x["c"]), float(x.get("v") or 0) * float(x["c"])) for x in ((_j.loads(kt) if kt else {}) or {}).get("data") or []])
+        time.sleep(0.15)
+    f = out / "nf35_529_paper.parquet"
+    cols = ["venue", "coin", "day", "rule", "fill", "ret", "size", "low"]
+    old = pd.read_parquet(f) if f.exists() else pd.DataFrame(columns=cols)
+    new = pd.DataFrame(recs, columns=cols)
+    key = lambda x: x["venue"].astype(str) + "|" + x["coin"].astype(str) + "|" + x["day"].astype(str)  # noqa: E731
+    allr = pd.concat([old, new[~key(new).isin(key(old))]], ignore_index=True)
+    allr.to_parquet(f, index=False)
+    health["N18 #529 other venues (NF35)"] = (f"{len(allr)} fills since {WICK_START}; mean net {pd.to_numeric(allr['ret']).mean():.2%}; "
+                                              f"by venue {allr['venue'].value_counts().to_dict()}" if len(allr) else f"0 fills since {WICK_START}")
+
+
 # ------------------------------------------------------------------ N13: forward paper log for #536 (docs/PREREG_BATCH_NF_20261128.md)
 ASTER = "https://fapi.asterdex.com/fapi/v1"
 
@@ -659,6 +744,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N15", lambda: n15_paradex_wick(fetch, today, rows, health, out)),
                      ("N16", lambda: n16_dtao_snapshot(fetch, today, rows, health, out)),
                      ("N17", lambda: n17_new_listing_hourly(fetch, today, rows, health, out)),
+                     ("N18", lambda: n18_529_other_venues(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()
