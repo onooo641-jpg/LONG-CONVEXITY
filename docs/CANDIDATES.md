@@ -290,6 +290,7 @@ risk, 5m signals and 1m fills.
 | 668–669 | Batch NF32 (#627 monthly momentum rule on existing data: HL spot HYPE-hedged; HL perps BTC-hedged; with placebo) | `docs/PREREG_BATCH_NF32_20261128.md` | 0 of 2 tradeable; HL spot momentum beats placebo (96th pct, −11.7% vs −13.9%/month: universe bleeds); perps no (22nd pct). Supports #627 being a real relative effect, monetisable only where yield offsets the bleed | batch_nf32_20261128.txt |
 | 670–673 | Batch D1 (durable track): wick family on unseen Binance 2020-01..2023-05, by year and BTC regime | `docs/PREREG_BATCH_D1_20261128.md` | **#673 (#529 rule) DURABLE**: +4.87%/fill (t 26.2), positive every year incl. 2022 (+0.85%) and every regime (bear +3.34%); #389/#520/#522 alone NOT durable (2022 or bear negative); delisted coins (LUNA, FTT) included | batch_d1_20261128.txt |
 | 674–677 | Batch NF33 (hourly wick bids: HL same-hour/+4h, Paradex, thin venues) | `docs/PREREG_BATCH_NF33_20261128.md` | 0 of 4 valid: HL +4h Stage 1 +0.60% → Stage 2 +0.01%; #676 Paradex printed PASS (+0.90%, t 2.68) but fails the registered delayed check (−0.14%); thin venues −0.09%. Daily #529 does not carry to hourly | batch_nf33_20261128.txt |
+| 678–679 | Batch D2 (durable track): prop recycling with every evaluation bought at 50% / 70% off (audit rule set, 2016–26) | `docs/PREREG_BATCH_D2_20261128.md` | registered | — |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.
