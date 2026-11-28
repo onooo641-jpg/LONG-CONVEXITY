@@ -836,6 +836,63 @@ def n21_akash_gpu(fetch, today, rows, health, out: Path):
     health["N21 Akash GPU (NF41 S2)"] = f"models {len(new)} today, rows {len(allr)}"
 
 
+def n22_dex_newpool_bids(fetch, today, rows, health, out: Path):
+    """N22 (NF42, forward-only): #683 hourly bid on new DEX pools (solana, base, bsc, hyperevm) via GeckoTerminal."""
+    import json as _j
+    GT = "https://api.geckoterminal.com/api/v2"
+    A = "application/json;version=20230302"
+    COST = {"solana": 0.006, "base": 0.007, "bsc": 0.006, "hyperevm": 0.007}
+    now = pd.Timestamp.now(tz="UTC")
+    fp, ff = out / "nf42_pools.parquet", out / "nf42_fills.parquet"
+    pools = pd.read_parquet(fp) if fp.exists() else pd.DataFrame(columns=["net", "pool", "name", "created", "reserve", "vol24", "found", "scored"])
+    new = []
+    for net in COST:
+        for page in range(1, 11):
+            _, t = fetch(f"{GT}/networks/{net}/new_pools?page={page}", tries=2, accept=A)
+            data = ((_j.loads(t) if t else {}) or {}).get("data") or []
+            for x in data:
+                a = x.get("attributes", {})
+                new.append({"net": net, "pool": str(a.get("address")), "name": str(a.get("name")), "created": str(a.get("pool_created_at")),
+                            "reserve": float(a.get("reserve_in_usd") or 0), "vol24": float(((a.get("volume_usd") or {}).get("h24")) or 0),
+                            "found": today, "scored": ""})
+            time.sleep(2.2)
+            if not data:
+                break
+    nd = pd.DataFrame(new)
+    if len(nd):
+        pools = pd.concat([pools, nd[~(nd["net"] + nd["pool"]).isin(pools["net"] + pools["pool"])]], ignore_index=True)
+    cr = pd.to_datetime(pools["created"], utc=True, errors="coerce")
+    age_h = (now - cr).dt.total_seconds() / 3600
+    due = pools[(age_h >= 72) & (age_h < 240) & (pools["scored"] == "") & (pools["reserve"] >= 20_000)]
+    due = due.sort_values("vol24", ascending=False).groupby("net").head(25)
+    fills = []
+    for i, r in due.iterrows():
+        _, t = fetch(f"{GT}/networks/{r['net']}/pools/{r['pool']}/ohlcv/hour?aggregate=1&limit=100&currency=usd", tries=2, accept=A)
+        lst = ((((_j.loads(t) if t else {}) or {}).get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []
+        bars = sorted((int(b[0]), float(b[1]), float(b[2]), float(b[3]), float(b[4]), float(b[5])) for b in lst)
+        c0 = pd.Timestamp(r["created"]).tz_convert("UTC").timestamp() if pd.notna(pd.Timestamp(r["created"])) else None
+        prev = None
+        for ts, o, h, l, c, v in bars:
+            if c0 is None or ts < c0 or ts >= c0 + 72 * 3600:
+                prev = c
+                continue
+            if prev and h > l and v >= 20_000:
+                bid = prev * 0.92
+                if l <= bid * (1 - 0.002):
+                    px = min(bid, o)
+                    if px > 0:
+                        fills.append({"net": r["net"], "pool": r["pool"], "ts": ts, "ret": c / px - 1 - COST[r["net"]],
+                                      "size": min(1500.0, 0.01 * v), "logged": today})
+            prev = c
+        pools.loc[i, "scored"] = today
+        time.sleep(2.2)
+    pools.to_parquet(fp, index=False)
+    fn_ = pd.DataFrame(fills, columns=["net", "pool", "ts", "ret", "size", "logged"])
+    old = pd.read_parquet(ff) if ff.exists() else fn_.iloc[0:0]
+    pd.concat([old, fn_], ignore_index=True).drop_duplicates(["net", "pool", "ts"]).to_parquet(ff, index=False)
+    health["N22 DEX new-pool bids (NF42)"] = f"pools known {len(pools)}, scored today {len(due)}, fills today {len(fn_)}"
+
+
 def run(fetch, jget, today, out: Path, root: Path, changes_today):
     """Returns (leads_all, new_today, health)."""
     rows, health = [], {}
@@ -853,6 +910,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N19", lambda: n19_luno_529(fetch, today, rows, health, out)),
                      ("N20", lambda: n20_hyperevm_gaps(fetch, today, rows, health, out)),
                      ("N21", lambda: n21_akash_gpu(fetch, today, rows, health, out)),
+                     ("N22", lambda: n22_dex_newpool_bids(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()
