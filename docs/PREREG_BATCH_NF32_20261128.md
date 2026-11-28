@@ -33,3 +33,19 @@
 also beats the placebo's 90th percentile there.
 
 **Script/output:** `scripts/batch_nf32_20261128.py` → `docs/jx_runs/batch_nf32_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf32_20261128.txt`, re-run identical): **0 of 2 tradeable; momentum confirmed relative to random in HL spot, not in perps**
+
+| # | Universe | Stage 1 | Stage 2 | Placebo Stage 2 (mean / 90th pct) | Momentum percentile | Verdict |
+|---|---|---|---|---|---|---|
+| 668 | HL spot tokens (HYPE-hedged) | −19.4% (n 6) | −11.7% (n 16) | −13.9% / −12.2% | **96th** | KILL (Stage 1) |
+| 669 | HL perps (BTC-hedged) | −3.1% (n 20) | −2.3% (n 16) | −1.2% / +0.7% | 22nd | KILL (Stage 1) |
+
+**Reading, with NF21 #627** (Bittensor: +6.9% against a placebo of +0.55%, 96th percentile):
+- **Relative** 4-week momentum beats random selection in both thin spot/AMM token universes (Bittensor alphas, HL spot). It does not in
+  perps.
+- **HL spot:** the whole universe bleeds about 14%/month against HYPE after costs, and HL spot cannot be shorted, so the relative edge
+  cannot be turned into profit.
+- **Bittensor:** staking yield offsets the bleed (placebo ≈ 0), so only there is the same relative edge positive in absolute terms.
+- This strengthens #627's case that the effect is real (two independent universes), and confirms that it depends on the yield.
+- The forward test N16 and the yield verification remain the gate.

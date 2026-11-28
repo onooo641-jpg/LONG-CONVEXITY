@@ -287,6 +287,7 @@ risk, 5m signals and 1m fills.
 | 656–659 | Batch NF29 (HyperEVM DEX pools vs Hyperliquid book: reachable arbitrage value for a newcomer, all / WHYPE / non-HYPE; incumbent concentration) | `docs/PREREG_BATCH_NF29_20261128.md` | registered; data `ubatchnf29` (Stage 1 pilot, kill only) | — |
 | 660–663 | Batch NF30 (Virtuals agent tokens on Base, VIRTUAL-hedged: 4-week momentum, reversal, new agents days 8–37, first-week drift) | `docs/PREREG_BATCH_NF30_20261128.md` | registered; data `ubatchnf30` | — |
 | 664–667 | Batch NF31 (Clanker tokens on Base, ETH-hedged: NF30 rules — momentum, reversal, new tokens, first-week drift) | `docs/PREREG_BATCH_NF31_20261128.md` | registered; data `ubatchnf31` | — |
+| 668–669 | Batch NF32 (#627 monthly momentum rule on existing data: HL spot HYPE-hedged; HL perps BTC-hedged; with placebo) | `docs/PREREG_BATCH_NF32_20261128.md` | 0 of 2 tradeable; HL spot momentum beats placebo (96th pct, −11.7% vs −13.9%/month: universe bleeds); perps no (22nd pct). Supports #627 being a real relative effect, monetisable only where yield offsets the bleed | batch_nf32_20261128.txt |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.

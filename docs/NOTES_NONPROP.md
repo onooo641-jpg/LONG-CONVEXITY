@@ -540,3 +540,5 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batches NF20–NF21 (#623–#630), Bittensor subnet pools: 0 of 8, one strong near-miss
 - #627 (monthly: buy the 10 subnet alphas with the best 4-week price change, TAO hedged) Stage 2 +6.93%/month, t 1.77, 70% of months up, positive without the 3 best months; fails only t ≥ 2 with 10 months. #626 largest pools +4.12%/month (t 1.77).
 - Both forward-only from 2026-12-01 via radar N16 (daily live subnet snapshots); judged 2027-03-31 and 2027-06-30. Before money: yield sanity check, TAO access from Malaysia, live hedge cost. Potential ~$1K/month on ~$15K if it holds (estimate).
+- #627 diagnostics: beats a random-subnet placebo (96th pct), positive at every lookback (2–8 weeks), cheap to execute; but price-only is +3.4%/month (t 0.95) and 3 subnets give 87% of profit.
+- NF32: the same rule beats random in HL spot too (96th pct) but that universe bleeds −14%/month vs HYPE; in HL perps it does not beat random. Momentum looks real in thin spot/AMM universes; Bittensor is the only one where yield makes it positive.
