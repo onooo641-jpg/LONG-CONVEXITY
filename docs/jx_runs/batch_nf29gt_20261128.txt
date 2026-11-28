@@ -1,0 +1,20 @@
+trades 2,642; with base price 2,642; with HL minute price 2,642
+
+per pool: trades, span (days), median |gap|, gaps > cost, reachable, value in window -> per year
+   UPUMP / USD₮0 0.3%            300  0.96  0.14%   27   17 $      1 -> $      284/yr
+   UPUMP / USDC 0.33%            300  0.63  0.21%   75   44 $      1 -> $      305/yr
+   UBTC / USDC 0.163%            206  0.96  0.21%   72   46 $      3 -> $    1,162/yr
+   WHYPE / USD₮0                 217  1.00  0.12%    7    1 $      0 -> $       36/yr
+   PURR / USDC 0.26%             300  0.58  0.43%  214  166 $      6 -> $    3,612/yr
+   UBTC / USDC 0.3%              271  0.99  0.24%   63   45 $      4 -> $    1,568/yr
+   WHYPE / USD₮0 0.05%           300  0.23  0.15%   77   57 $      9 -> $   14,232/yr
+   UXPL / USDC 0.3%              148  0.93  0.78%  113   86 $      2 -> $      774/yr
+   UBTC / USDC 0.2%              300  0.99  0.22%  155  109 $      6 -> $    2,278/yr
+   UBTC / USD₮0 0.05%            300  0.68  0.10%   97   45 $      1 -> $      314/yr
+
+#656 reachable value, all pools: $24,565/yr (trades 2,642, reachable 616, median reachable gap 0.44%)
+#657 reachable value, WHYPE pools: $14,268/yr (trades 517, reachable 58, median reachable gap 0.27%)
+#658 reachable value, non-HYPE bases: $10,297/yr (trades 2,125, reachable 558, median reachable gap 0.47%)
+
+#659 gap-closing trades 137 by 79 sender addresses; top-3 share 20%
+VERDICT SURVIVES Stage 1 -> Stage 2 forward log (no pass from a pilot)

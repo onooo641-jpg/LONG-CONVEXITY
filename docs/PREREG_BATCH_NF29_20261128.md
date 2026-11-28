@@ -87,3 +87,37 @@
   - The swap's **sender** is GT's `tx_from_address` (the EOA, not the bot contract) for the #659 concentration measure.
 - **Window:** whatever the 300 trades per pool span, annualised × 365 / days per pool, with the time span printed.
 - If GT also fails, NF29 is declared **not testable with free data** and closed.
+
+## Addendum 2 result: Stage 1 pilot (2026-11-28; `scripts/batch_nf29gt_20261128.py` → `docs/jx_runs/batch_nf29gt_20261128.txt`, re-run identical)
+- 2,642 GT trades across 10 pools. Each pool's window spans 0.23–1.0 days.
+- **#656, all pools: $24,565/yr; #657, WHYPE: $14,268/yr; #658, non-HYPE: $10,297/yr.**
+  - 616 trades left a gap above cost that was still open in a later block. Median reachable gap 0.44%.
+- **#659 concentration: top 3 of 79 closing addresses = 20%.** Not dominated by incumbents.
+- **By rule this SURVIVES Stage 1 (kill-only). No pass is declared.**
+
+**Why the figure is weak (honest reading):**
+- The actual dollar value in the window is about **$33**. The annualised figure multiplies that by 365/span per pool.
+- **58% of it ($14.2K/yr) comes from one pool's 5.5-hour window** (WHYPE/USDT0 0.05%: $9).
+- **Timing noise:** a trade's price is compared with the HL **minute close**, up to 60 s later. HYPE and BTC often move 0.1–0.3%
+  within a minute, the same size as the median gap. Part of the measured "gap" may be HL moving, not the pool being mispriced.
+- GT's `tx_from_address` is the EOA, not the bot contract, so the 20% concentration may understate how crowded it is.
+
+## Addendum 3 (2026-11-28, before any Stage 2 data exists): Stage 2 forward log (radar N20), with a stricter gap
+- **Data (radar N20, daily from the next radar run until 2026-12-20):**
+  - GT's latest 300 trades for each of the same 10 pools (deduplicated by pool + tx + block);
+  - HL 1-minute **OHLC** for HYPE, BTC, PUMP, PURR and XPL over the last 26 hours.
+- **Stricter gap (removes minute-timing noise):**
+  - A trade's gap counts only by how far its price lies **outside the HL minute's [low, high] range**: gap+ = px / high − 1 if
+    px > high; gap− = px / low − 1 if px < low; otherwise 0.
+  - The cost, reachability (next trade in a later block, still beyond cost, same side), value ($1,500 cap, × 0.5) and concentration
+    rules are unchanged.
+- **Annualisation:** per pool, value / covered span (sum of daily GT windows, overlaps removed) × 365.
+- **Stage 2 PASS (still not a go-live; a bot would then need a block-level paper test):** all of
+  - ≥ 14 days logged;
+  - #656 (band gap) ≥ **$3,600/yr**;
+  - positive without its best day, and without its best pool;
+  - #659 top-3 share < 95%.
+- **Otherwise FAIL.**
+- **Output:** `scripts/batch_nf29s2_20261128.py` → `docs/jx_runs/batch_nf29s2_20261128.txt` after 2026-12-20.
+- **Diagnostic now (not part of any verdict):** the pilot can be re-scored with the band gap using HL minute closes only for the
+  close (no high/low), so this is not computable for the pilot; Stage 2 decides.

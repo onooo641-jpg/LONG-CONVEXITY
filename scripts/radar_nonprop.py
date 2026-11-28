@@ -764,6 +764,46 @@ def n12_korea(fetch, today, rows, health, out: Path):
         health["N12b Upbit frenzy signals (#551)"] = f"{len(all2)} signals since {WICK_START}; new today {len(all2) - len(old2)}"
 
 
+def n20_hyperevm_gaps(fetch, today, rows, health, out: Path):
+    """N20 (NF29 Stage 2, addendum 3): GeckoTerminal latest trades for the NF29 HyperEVM pools + HL 1m OHLC for their bases.
+    Logged daily until 2026-12-20; scored by scripts/batch_nf29s2_20261128.py with the band gap (outside the HL minute's range)."""
+    import json as _j
+    if today > "2026-12-20":
+        health["N20 HyperEVM gaps (NF29 S2)"] = "window ended 2026-12-20"
+        return
+    pools = _j.loads((Path(__file__).resolve().parent.parent / "data" / "public" / "batchnf29_pools.json").read_text())
+    recs = []
+    for p in pools:
+        _, t = fetch(f"https://api.geckoterminal.com/api/v2/networks/hyperevm/pools/{p['address']}/trades", tries=3,
+                     accept="application/json;version=20230302")
+        for x in ((_j.loads(t) if t else {}) or {}).get("data") or []:
+            a = x.get("attributes", {})
+            recs.append({"pool": p["address"].lower(), "block": a.get("block_number"), "ts": a.get("block_timestamp"),
+                         "tx": a.get("tx_hash"), "from": a.get("tx_from_address"), "from_token": a.get("from_token_address"),
+                         "to_token": a.get("to_token_address"), "price_from_usd": a.get("price_from_in_usd"),
+                         "price_to_usd": a.get("price_to_in_usd"), "vol_usd": a.get("volume_in_usd"), "logged": today})
+        time.sleep(2.5)
+    f = out / "nf29_gt_trades.parquet"
+    new = pd.DataFrame(recs).astype(str) if recs else pd.DataFrame()
+    old = pd.read_parquet(f) if f.exists() else pd.DataFrame()
+    allr = pd.concat([old, new], ignore_index=True).drop_duplicates(["pool", "tx", "block"]) if len(new) else old
+    if len(allr):
+        allr.to_parquet(f, index=False)
+    end = int(pd.Timestamp.now(tz="UTC").timestamp() * 1000)
+    hrows = []
+    for base in sorted({p["base"] for p in pools}):
+        _, t = fetch(HL_INFO, post={"type": "candleSnapshot", "req": {"coin": base, "interval": "1m", "startTime": end - 26 * 3600_000,
+                                                                       "endTime": end}})
+        for c in (_j.loads(t) if t else []) or []:
+            hrows.append((base, int(c["t"]), float(c["o"]), float(c["h"]), float(c["l"]), float(c["c"])))
+        time.sleep(1.0)
+    fh = out / "nf29_hl_1m.parquet"
+    hn = pd.DataFrame(hrows, columns=["base", "t", "o", "h", "l", "c"])
+    ho = pd.read_parquet(fh) if fh.exists() else hn.iloc[0:0]
+    pd.concat([ho, hn], ignore_index=True).drop_duplicates(["base", "t"], keep="last").to_parquet(fh, index=False)
+    health["N20 HyperEVM gaps (NF29 S2)"] = f"trades logged {len(allr)}, HL minutes {len(hn)} today"
+
+
 def run(fetch, jget, today, out: Path, root: Path, changes_today):
     """Returns (leads_all, new_today, health)."""
     rows, health = [], {}
@@ -779,6 +819,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N17", lambda: n17_new_listing_hourly(fetch, today, rows, health, out)),
                      ("N18", lambda: n18_529_other_venues(fetch, today, rows, health, out)),
                      ("N19", lambda: n19_luno_529(fetch, today, rows, health, out)),
+                     ("N20", lambda: n20_hyperevm_gaps(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()
