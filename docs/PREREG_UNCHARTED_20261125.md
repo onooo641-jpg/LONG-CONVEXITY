@@ -202,3 +202,22 @@ period (pre-launch perps only exist from 2023), so tokens overlap with Stage 1 �
   - Also check that `withdrawable` ≈ accountValue − totalMarginUsed.
 - **Verdict wording:** "no reservation", "reservation", or "inconclusive". No strategy rule changes.
 - **Output:** `scripts/s2d_margin_20261128.py` → `docs/jx_runs/s2d_margin_20261128.txt`.
+
+### S2d addendum result (2026-11-28; `uv run python -m scripts.s2d_margin_20261128` → `docs/jx_runs/s2d_margin_20261128.txt`, re-run identical): **NO RESERVATION**
+- 400 active addresses were read from public trades; 218 have resting orders. 95 of them have orders that would need > $1,000 margin
+  at maximum leverage if reserved.
+- **In all 95, totalMarginUsed equals the sum of position margins exactly** (excess / reserved-if-any: median 0.000, p10–p90
+  0.000–0.000).
+- **Decisive example:** an account with $11,874 of equity holds **$41.8M of resting orders** (about 3,500× equity). Reservation at
+  maximum leverage would need $1.7M.
+- **Conclusion:** Hyperliquid does **not** reserve margin for resting orders. Margin is checked when an order fills; a fill without
+  enough margin is rejected.
+- **#389/#529 capacity case resolved:** a $15K account can post every bid. Simultaneous fills are limited by margin at fill time,
+  which the backtests' $15K daily pot cap already models. The pessimistic ~$6.4K/yr case is ruled out. The registered figures
+  (#389 ~$18.8K/yr, #529 ~$26.7K/yr backtest) stand on this point.
+- **Remaining unknowns:**
+  - `withdrawable` is below accountValue − totalMarginUsed for many accounts (median gap −$18K). This affects withdrawals, not order
+    placement.
+  - Fill-time rejection order on crash days (which bids fill first) is not modelled beyond the pot cap. The forward test (N10)
+    covers that.
+- **S2d no longer needs Jx's account.** Remaining before money: the S2c forward paper test (N10, 2026-12-01 → 2027-01-26).

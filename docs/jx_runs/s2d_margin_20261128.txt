@@ -1,0 +1,21 @@
+accounts read 400; with resting orders 218
+accounts whose resting orders would need > $1,000 margin at max leverage: 95
+   excess margin (total - positions) / (resting notional / max leverage): median 0.000, p10 0.000, p90 0.000
+   accounts with |excess| < 1% of resting/maxlev: 100%
+   withdrawable - (accountValue - totalMarginUsed): median $-18,122.09
+   of which with NO open positions: 0; their total margin used median $nan vs resting/maxlev median $nan
+
+   examples (largest resting orders):
+ n_orders  resting_notional  resting_over_maxlev  account_value  total_margin_used  pos_margin_used  withdrawable  n_pos
+     1947       202828444.0           23099810.0     31749375.0          8904949.0        8904949.0    13519655.0     86
+      138       135895099.0            5219719.0      8881472.0           169426.0         169426.0     4501690.0     11
+      701        50750894.0            3737691.0      5249309.0           298969.0         298969.0     3022112.0    138
+       78        41791125.0            1719803.0        11874.0             2970.0           2970.0           0.0      2
+      654        30095286.0            2797011.0      4671801.0          1009912.0        1009912.0     1628214.0     60
+      994        29118300.0            1315644.0      2786973.0           163352.0         163352.0     1767760.0      5
+      525        18017106.0            2708100.0      4255315.0           835029.0         835029.0     1873026.0     20
+     1551        12659672.0            1542500.0      1518884.0           292602.0         292602.0      356567.0     53
+       14         9131165.0             419233.0      2698393.0            58850.0          58850.0     2369764.0      1
+      227         8448165.0             403805.0       660254.0            13124.0          13124.0      191189.0     19
+
+VERDICT NO RESERVATION

@@ -566,6 +566,12 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — S2d resolved: Hyperliquid resting orders do not reserve margin (#529 capacity stands)
+- Public account data: 95 accounts with large resting orders show zero margin for them. One account holds $41.8M of bids on $11.9K
+  of equity.
+- The pessimistic ~$6.4K/yr case is ruled out. Only the forward test (N10, from 2026-12-01) stands between #529 and a money
+  decision.
+
 ## 2026-11-28 — Batch D8 (#718–#721): Wikipedia attention, 0 of 4, closed
 - Shorting after an attention spike is positive in 2022–26 in both universes (+8–13%/trade) but negative in 2020–21, with only 14–17
   trades and about $500/yr.
