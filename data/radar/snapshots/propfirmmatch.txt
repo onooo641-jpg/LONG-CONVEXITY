@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 9 min ago
+Data updated 1 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,7 +222,7 @@ Promo
 Actions
 Th
 The5ers
-100712
+100714
 4.7
 1451
 reviews
@@ -239,7 +239,7 @@ MATCH
 Firm
 FT
 FTMO
-44446
+44447
 4.5
 220
 reviews
@@ -255,7 +255,7 @@ $400K
 Firm
 Aq
 AquaFunded
-17264
+17266
 4.4
 347
 reviews
@@ -290,7 +290,7 @@ Firm
 5
 E8
 E8 Markets
-39337
+39336
 4.8
 498
 reviews
@@ -308,7 +308,7 @@ Firm
 6
 Mo
 Moneta Funded
-1571
+1572
 4.8
 135
 reviews
@@ -377,7 +377,7 @@ Firm
 10
 Cr
 Crypto Fund Trader
-39935
+39936
 4.1
 114
 reviews
@@ -414,7 +414,7 @@ At
 Atmos Funded
 852
 4.6
-57
+58
 reviews
 Cyprus, years in operation: 2 2
 FX, Indices, Metals, Energy, Crypto, Stocks FX
