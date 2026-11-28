@@ -1,0 +1,5 @@
+=== ubatchnf31
+  Clanker tokens 29990 (API https://www.clanker.world/api/tokens)
+  wrote batchnf31_tokens.json: 6003998 bytes
+  wrote batchnf31_ohlcv.parquet: 38464 rows
+=== ubatchnf31 done in 1763s  ok 0 fail 0
