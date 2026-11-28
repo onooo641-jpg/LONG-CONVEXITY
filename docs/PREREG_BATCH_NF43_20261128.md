@@ -1,0 +1,114 @@
+# Batch NF43 (#750–#752): public token sales hedged on Hyperliquid's pre-launch perps (issuer-subsidised discount) — registered 2026-11-28
+
+**Disclosure first:**
+- Before this file was written, I looked at hyperp prices for the five events below while checking whether the idea was worth
+  registering (an exploratory desk computation).
+- The event list below is therefore defined by an **objective rule**, not picked from results. The analysis is economics and
+  eligibility, not a significance test.
+- No pass from this file can lead to money without the Stage 2 forward paper log, Jx's KYC and Jx's approval to spend.
+
+**Why this is structural (someone else pays):**
+- Issuers deliberately price public sales below market to spread ownership (U3 in `docs/IDEAS_UNCHARTED_20261125.md`).
+- Buying **every** sale and holding lost money: −46%, 6 of 41 above the sale price (third-party). The loss comes from the post-launch
+  slide.
+- Where Hyperliquid lists a **pre-launch perp (hyperp)** of the same token, a buyer can lock the sale-to-market gap before launch by
+  shorting the hyperp, then deliver the tokens at launch. The post-launch slide no longer matters. This is ordinary hedging on
+  public venues: no rule evasion, one KYC'd person.
+
+**Event rule (objective):**
+- Every public token sale 2024-01..2026-11 that has a published per-token sale price for non-US buyers, **and** a Hyperliquid hyperp
+  listed before the token's launch (TGE), from the #385 hyperp list in `docs/jx_runs/uncharted_hyperp_20261125.txt`.
+- **Matched from public reporting (third-party, sources in the result section):**
+  - PUMP (pump.fun ICO, $0.004, 2025-07-12);
+  - XPL (Plasma on Sonar, $0.05, non-US fully unlocked at launch);
+  - WLFI (public sale at $0.015 and $0.05, 20% unlocked 2025-09-01);
+  - MON (Coinbase sale, $0.025, 2025-11-17..22);
+  - MEGA (MegaETH on Sonar, $0.0999, 2025-10-27..30).
+- Hyperps with no public sale (airdrop-only or private) are excluded: LIT, LINEA, 0G, MET, CC, STABLE, FOGO, INIT, BABY, ANIME,
+  2023–24 names.
+
+**Hedge date:** the later of (hyperp's first HL day) and (sale end, when the allocation is known):
+- PUMP 2025-07-12;
+- XPL 2025-08-22;
+- WLFI 2025-08-23;
+- MON 2025-11-22;
+- MEGA 2025-11-03 (allocations published after the sale; first HL close after 2025-11-01 used).
+
+**Launch (exit) date:** the first spot day from the #385 list; WLFI uses the 2025-09-01 unlock.
+
+| # | Variant (per $1,000 of allocation bought; HL taker 0.045% on hedges; funding from `hl_funding`) |
+|---|---|
+| 750 | **Full hedge:** short all unlocked tokens at the hedge-date close and deliver at launch. Locked gain = unlocked share × (hyperp/sale − 1); locked shares keep launch value, reported separately. **Collateral needed** = hedge notional × (1 + max run-up before launch) / 1 (no leverage credit). |
+| 751 | **No hedge, sell at launch close** (the unlocked share; locked share valued at launch) |
+| 752 | **Cost-lock hedge:** short just enough tokens to lock 1.5 × the purchase cost at the hedge price; sell the rest at launch close. Smaller collateral. |
+
+**Stage 1 (historical economics) "worth pursuing" bar:** all of
+- variant 750 or 752 has a positive gain in **every** event (no event loses);
+- median gain ≥ +50% of allocation;
+- the collateral need for 752 ≤ 2 × the allocation in the median event.
+
+**Stage 2 (forward, required before money):**
+- Paper-run the next 3 qualifying sales: a hyperp exists and the sale price is published.
+- For each, the Stage 0 desk checks:
+  - **Malaysia eligibility** on that sale's terms (Sonar lets each project set jurisdictions; Coinbase likely does not serve Malaysia
+    (third-party); pump.fun excluded US/UK only);
+  - KYC;
+  - unlock for non-US buyers;
+  - allocation size actually received.
+
+**Known risks:**
+- allocation scaling in oversubscribed sales (MegaETH 27.8×; a $2,650 baseline for ≥ 5,000 participants);
+- eligibility;
+- launch delays (MEGA: 6 months between sale and launch, with funding paid on the short);
+- hyperp squeezes (XPL +211% after hedge);
+- sale cancellations;
+- custody and contract risk.
+
+**Script/output:** `scripts/batch_nf43_20261128.py` → `docs/jx_runs/batch_nf43_20261128.txt`, re-run identical.
+
+## Result, Stage 1 historical economics (2026-11-28; `docs/jx_runs/batch_nf43_20261128.txt`, re-run identical): **WORTH PURSUING**
+**Mechanical note:** the first print added WLFI's locked 80% at the launch price. Those tokens could not be sold or hedged at
+launch, so the bar is judged with locked tokens valued at **zero**, as the "reported separately" line above intended.
+
+| Event | Sale → hyperp at hedge → launch | Run-up after hedge | #750 full hedge | #751 sell at launch | #752 cost-lock (collateral) |
+|---|---|---|---|---|---|
+| PUMP | $0.004 → ×1.74 → ×1.44 | +5% | +$749 | +$435 | **+$706** ($1,568) |
+| XPL | $0.05 → ×11.6 → ×25.6 | **+211%** | +$10,962 (collateral $36,000) | +$24,632 | **+$22,862** ($4,662) |
+| WLFI $0.015 (20% unlocked) | → ×20.1 → ×15.6 | +46% | +$15,427 (of which locked $12,449) | +$14,558 | +$14,883 |
+| WLFI $0.05 (20% unlocked) | → ×6.0 → ×4.7 | +46% | +$3,928 (of which locked $3,734) | +$3,667 | +$3,928 |
+| MON (Coinbase; Malaysia likely ineligible) | $0.025 → ×1.18 → ×1.23 | +30% | +$180 | +$231 | +$180 |
+| MEGA | $0.0999 → ×3.47 → ×1.67 (6-month wait) | +72% | +$2,474 | +$672 | **+$1,451** ($2,583) |
+
+**Per $1,000 allocated, locked tokens at zero (conservative):**
+- **#752 cost-lock:** median **+$1,078**, worst +$180, no losing event. Median collateral **$1,976**.
+- #750 full hedge: median +$1,611, but median collateral is $3,842 and XPL alone needed $36,000.
+- #751 no hedge: median +$554, worst −$67.
+
+**Honest reading:**
+- **The structural gap is real and large.** In all 6 sale events with a Hyperliquid hyperp, the hyperp traded **above** the sale
+  price when the allocation became known (×1.18 to ×20).
+- **Hedging matters when the token slides before launch.** MEGA: hedged +$1,451 vs +$672 unhedged; PUMP +$706 vs +$435.
+- **It costs upside when the token runs** (XPL).
+- **The cost-lock version** (short only enough tokens to lock 1.5× cost) keeps most of the upside with modest collateral.
+- **Dollars are concentrated.** XPL alone is +$22.9K per $1,000. Without XPL, the 2025 total at $1,000 per sale is about $2.3K.
+- **The binding constraints are not in the price data:**
+  1. **Allocation size:** oversubscribed sales scale buyers down (MegaETH 27.8×, $2,650 baseline guaranteed to ≥ 5,000
+     participants).
+  2. **Malaysia eligibility** per sale (Sonar lets each project set jurisdictions; Coinbase likely excludes Malaysia; pump.fun
+     excluded only US/UK).
+  3. **Event count:** about 5 qualifying sales in 2025.
+- **Illustration only:** $1,000 per sale in the four non-Coinbase 2025 sales ≈ $25K (#752, locked at zero), but about $2.3K without
+  XPL. $2,500 per sale ≈ $63K / $5.9K. The range is wide because the result depends on catching one or two XPL-type sales a year.
+- **Evidence grade:**
+  - sale prices, unlock terms and allocation rules: third-party news (The Block, Plasma's site, MegaETH reporting);
+  - hyperp prices: HL candles (verified data);
+  - eligibility for Malaysia: **unverified**.
+
+## Stage 2 (forward), as registered
+- **When it starts:** radar N11 already logs new Hyperliquid pre-launch listings. When one appears, the session researches whether a
+  public sale exists, with its price, non-US unlock, jurisdictions and allocation rule.
+- **Paper record per sale:** the hedge-date hyperp price and the #750/#751/#752 outcomes at launch.
+- **What only Jx can do:**
+  - complete KYC on Sonar/Echo, Legion and Buidlpad (one person, one account each);
+  - read each sale's jurisdiction list;
+  - approve any spending.

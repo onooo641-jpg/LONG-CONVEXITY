@@ -566,6 +566,18 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-28 — Batch NF43 (#750–#752): hedged public token sales — a structural, issuer-subsidised edge worth pursuing
+- **Mechanism:** buy the public-sale allocation at the issuer's discount. If a Hyperliquid pre-launch perp of the same token trades
+  higher, short it to lock the gap, then deliver the tokens at launch.
+- **2025 results:** in all 6 sale events with an HL hyperp, the hyperp was above the sale price when allocations were known.
+- **Cost-lock hedge:** median +108% on the allocation, worst +18%, collateral about 2× the allocation (locked tokens valued at zero).
+- **What decides it is not price data:**
+  - allocation size (oversubscription);
+  - Malaysia eligibility per sale (unverified);
+  - about 5 events a year;
+  - XPL-type outliers carry the dollars.
+- **Next:** forward paper on new sales flagged by N11, plus Jx's KYC on Sonar/Legion/Buidlpad.
+
 ## 2026-11-28 — Batch D11 (#746–#748): weekend drift, volume-collapse short, breadth thrust, 0 of 3
 - Another set of 2018–21 bull-market effects that flip or vanish in 2022–26.
 - One candle-labelling bug was fixed before the verdict. The misaligned window (Sun–Mon alts lag BTC) is kept only as a

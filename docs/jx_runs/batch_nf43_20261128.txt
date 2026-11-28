@@ -1,0 +1,29 @@
+Per $1,000 of sale allocation (USD gain; collateral = USD needed to hold the short through the worst run-up before launch)
+
+PUMP  sale $0.004   hedge 2025-07-12 @ 0.006959 (x1.74) | launch 2025-07-14 @ 0.005744 (x1.44) | unlocked 100% | run-up after hedge +5% | funding +0.56%
+      #750 full hedge $+749 (collateral $1,818) | #751 sell at launch $+435 | #752 cost-lock $+706 (collateral $1,568)  [pump.fun ICO; US/UK excluded]
+XPL   sale $0.05    hedge 2025-08-22 @ 0.57921 (x11.58) | launch 2025-09-25 @ 1.2822 (x25.64) | unlocked 100% | run-up after hedge +211% | funding +3.31%
+      #750 full hedge $+10,962 (collateral $36,000) | #751 sell at launch $+24,632 | #752 cost-lock $+22,862 (collateral $4,662)  [Plasma/Sonar; non-US fully unlocked at launch]
+WLFI  sale $0.015   hedge 2025-08-23 @ 0.30103 (x20.07) | launch 2025-09-01 @ 0.23339 (x15.56) | unlocked 20% | run-up after hedge +46% | funding -0.81%
+      #750 full hedge $+15,427 (collateral $5,867) | #751 sell at launch $+14,558 | #752 cost-lock $+14,883 (collateral $2,192)  [WLFI sale tranche 1; 20% unlock]
+      of which locked tokens marked at launch: $12,447 (not sellable at launch)
+WLFI  sale $0.05    hedge 2025-08-23 @ 0.30103 (x6.02) | launch 2025-09-01 @ 0.23339 (x4.67) | unlocked 20% | run-up after hedge +46% | funding -0.81%
+      #750 full hedge $+3,928 (collateral $1,760) | #751 sell at launch $+3,667 | #752 cost-lock $+3,928 (collateral $1,760)  [WLFI sale tranche 2; 20% unlock]
+      of which locked tokens marked at launch: $3,734 (not sellable at launch)
+MON   sale $0.025   hedge 2025-11-22 @ 0.02951 (x1.18) | launch 2025-11-24 @ 0.030799 (x1.23) | unlocked 100% | run-up after hedge +30% | funding +0.00%
+      #750 full hedge $+180 (collateral $1,532) | #751 sell at launch $+231 | #752 cost-lock $+180 (collateral $1,532)  [Coinbase sale (Malaysia likely ineligible)]
+MEGA  sale $0.0999  hedge 2025-11-03 @ 0.34669 (x3.47) | launch 2026-04-30 @ 0.16715 (x1.67) | unlocked 100% | run-up after hedge +72% | funding +0.15%
+      #750 full hedge $+2,474 (collateral $5,975) | #751 sell at launch $+672 | #752 cost-lock $+1,451 (collateral $2,583)  [MegaETH/Sonar; 27.8x oversubscribed]
+
+#750 full hedge: events 6, all positive True, median $+3,201, mean $+5,620, worst $+180 per $1,000 | locked tokens at zero: median $+1,611, worst $+180
+#751 sell at launch: events 6, all positive True, median $+2,170, mean $+7,366, worst $+231 per $1,000 | locked tokens at zero: median $+554, worst $-67
+#752 cost-lock hedge: events 6, all positive True, median $+2,690, mean $+7,335, worst $+180 per $1,000 | locked tokens at zero: median $+1,078, worst $+180
+collateral median: #750 $3,842, #752 $1,976 per $1,000 allocation
+(Stage 1 bar judged on the conservative figures: locked tokens valued at zero)
+
+Stage 1 (historical economics): WORTH PURSUING -> Stage 2 forward paper on the next 3 qualifying sales
+
+Illustration only (not a forecast): if a Malaysian buyer got $X per sale in the 4 non-Coinbase sales of 2025 (WLFI at $0.05):
+   $1,000 per sale: #752 $25,213 for 2025; #751 $25,673 (locked tokens at zero)
+   $2,500 per sale: #752 $63,032 for 2025; #751 $64,183 (locked tokens at zero)
+   $5,000 per sale: #752 $126,064 for 2025; #751 $128,367 (locked tokens at zero)
