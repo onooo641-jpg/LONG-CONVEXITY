@@ -1,17 +1,19 @@
 #703 luno
+   volume: candles have none; using CURRENT 24h volume per pair as a size proxy (median $2,863/day)
    pairs 52, 2019-01-01..2026-11-27
-   pooled: fills 1336 | mean net +5.32% (t 17.22, win 71%) | $0/yr | without best day $0/yr
-   costs x1.5 mean +4.82%
-   no fills on days with >= $5,000 volume
+   pooled: fills 2171 | mean net +5.47% (t 23.16, win 73%) | $1,322/yr | without best day $1,172/yr
+   costs x1.5 mean +4.97%
+   fills on days with >= $5,000 volume: fills 713 | mean net +5.23% (t 12.71, win 68%) | $1,190/yr | without best day $1,050/yr
    2019: fills 18, mean +5.07%
    2020: fills 103, mean +6.02%
-   2021: fills 479, mean +7.62%
-   2022: fills 310, mean +1.55%
-   2023: fills 65, mean +0.75%
-   2024: fills 169, mean +9.94%
-   2025: fills 106, mean +2.20%
-   2026: fills 86, mean +3.58%
-   VERDICT FAIL
+   2021: fills 481, mean +7.61%
+   2022: fills 362, mean +1.62%
+   2023: fills 127, mean +1.80%
+   2024: fills 452, mean +10.74%
+   2025: fills 330, mean +2.70%
+   2026: fills 298, mean +3.20%
+   capacity estimate with current volumes: $1,322/yr (descriptive; historical volume unknown)
+   VERDICT not measurable as registered (no historical volume for the stale-print check)
 
 #703 hata
    not testable (no public daily history)

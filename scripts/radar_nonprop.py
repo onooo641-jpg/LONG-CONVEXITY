@@ -609,6 +609,39 @@ def n18_529_other_venues(fetch, today, rows, health, out: Path):
                                               f"by venue {allr['venue'].value_counts().to_dict()}" if len(allr) else f"0 fills since {WICK_START}")
 
 
+# ------------------------------------------------------------------ N19: forward log for D5 (#529 on Luno MY, SC-registered)
+def n19_luno_529(fetch, today, rows, health, out: Path):
+    """N19: #529 paper fills on Luno MYR pairs (public chart candles), from 2026-12-01. Each fill records the pair's live 24h volume
+    and HL's same-day low for the coin, so local-only prints can be told apart from market-wide wicks."""
+    import json as _j
+    if today < WICK_START:
+        health["N19 #529 on Luno MY (D5)"] = f"starts {WICK_START}"
+        return
+    day0 = pd.Timestamp(today, tz="UTC").normalize()
+    _, t = fetch("https://api.luno.com/api/1/tickers")
+    tk = {x["pair"]: x for x in ((_j.loads(t) if t else {}) or {}).get("tickers", []) if str(x.get("pair", "")).endswith("MYR")}
+    since = int((day0 - pd.Timedelta(days=45)).timestamp())
+    recs = []
+    for p, x in tk.items():
+        _, ct = fetch(f"https://ajax.luno.com/ajax/1/charts_candles?pair={p}&since={since}&duration=86400", tries=2)
+        cs = ((_j.loads(ct) if ct else {}) or {}).get("candles") or []
+        vol_myr = float(x.get("rolling_24_hour_volume") or 0) * float(x.get("last_trade") or 0)
+        bars = [(pd.Timestamp(int(c["timestamp"]), unit="s", tz="UTC").normalize(), float(c["open"]), float(c["high"]), float(c["low"]),
+                 float(c["close"]), vol_myr / 4.4) for c in cs]
+        for f in _fills_529(sorted(bars), day0, 0.005, 0.005):
+            recs.append({"pair": p, **f, "vol24h_usd_at_log": vol_myr / 4.4})
+        time.sleep(0.4)
+    f = out / "luno_529_paper.parquet"
+    cols = ["pair", "day", "rule", "fill", "ret", "size", "low", "vol24h_usd_at_log"]
+    old = pd.read_parquet(f) if f.exists() else pd.DataFrame(columns=cols)
+    new = pd.DataFrame(recs, columns=cols)
+    key = lambda x: x["pair"].astype(str) + "|" + x["day"].astype(str)  # noqa: E731
+    allr = pd.concat([old, new[~key(new).isin(key(old))]], ignore_index=True)
+    allr.to_parquet(f, index=False)
+    health["N19 #529 on Luno MY (D5)"] = (f"{len(allr)} fills since {WICK_START}; mean net {pd.to_numeric(allr['ret']).mean():.2%}"
+                                          if len(allr) else f"0 fills since {WICK_START} ({len(tk)} MYR pairs)")
+
+
 # ------------------------------------------------------------------ N13: forward paper log for #536 (docs/PREREG_BATCH_NF_20261128.md)
 ASTER = "https://fapi.asterdex.com/fapi/v1"
 
@@ -745,6 +778,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N16", lambda: n16_dtao_snapshot(fetch, today, rows, health, out)),
                      ("N17", lambda: n17_new_listing_hourly(fetch, today, rows, health, out)),
                      ("N18", lambda: n18_529_other_venues(fetch, today, rows, health, out)),
+                     ("N19", lambda: n19_luno_529(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()
