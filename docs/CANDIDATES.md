@@ -299,6 +299,7 @@ risk, 5m signals and 1m fills.
 | 703 | Batch D5 (durable track, non-prop): #529 on Malaysian SC-registered spot exchanges (Luno MY, Tokenize, HATA, MX Global, Sinegy) | `docs/PREREG_BATCH_D5_20261128.md` | Luno MY: #529 +5.47%/fill (t 23), positive every year 2019–26, but no historical volume → not measurable; capacity est. ~$1.3K/yr; forward radar N19; other MY exchanges not testable | batch_d5_20261128.txt |
 | 704 | Batch NF37: bids at public liquidation clusters on Hyperliquid (forward-only if feasible) | `docs/PREREG_BATCH_NF37_20261128.md` | Stage 0 NOT FEASIBLE: data readable (229 accounts, 2,210 positions) but only 6 coins (BTC, ETH, ZEC, HYPE, NEAR, XMR) have ≥ $1M long liquidations within 25% (gate 20) | — |
 | 705 | Batch D6 (durable track): #529 risk profile on unseen Binance spot 2018–19 + perps 2020–23 (monthly P&L, drawdown, capital) | `docs/PREREG_BATCH_D6_20261128.md` | TOLERABLE: 64 unseen months (2018–23), mean $3.0K/month (Binance volumes), worst month −$1.5K, 5% losing months, max drawdown −$1.5K, capital $15K spot / ~$5K perps at 3× | batch_d6_20261128.txt |
+| 706–709 | Batch NF38 (stop-run reversals: break 20-day low then close back above → buy, 1 day; Binance, HL, failed-breakout short, deep version) | `docs/PREREG_BATCH_NF38_20261128.md` | registered | — |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.
