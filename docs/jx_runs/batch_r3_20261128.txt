@@ -1,0 +1,22 @@
+Binance new listings (first bar >= 2023-06-01): 713 of 713 symbols fetched
+
+#732 #682 rule: first 72h, bid at prev-hour close x 0.92, exit +4h
+   listed 2023-06..2026-10: fills 1359 on 421 listings | mean +0.68% (t 1.66, win 50%) | sum without 3 best $6,192
+   stress mean +0.65%
+   $/yr at registered size (no pot cap needed: one fill at a time per listing): $4,062
+   listed 2023: fills 119 on 46 listings, mean +0.80%
+   listed 2024: fills 227 on 91 listings, mean +1.88%
+   listed 2025: fills 840 on 221 listings, mean +0.60%
+   listed 2026: fills 173 on 63 listings, mean -0.58%
+   VERDICT DOES NOT HOLD
+
+#733 #683 rule: same bid, exit same-hour close
+   listed 2023-06..2026-10: fills 2054 on 421 listings | mean +0.46% (t 3.38, win 57%) | sum without 3 best $12,287
+   stress mean +0.43%
+   $/yr at registered size (no pot cap needed: one fill at a time per listing): $4,154
+   listed 2023: fills 162 on 46 listings, mean +0.11%
+   listed 2024: fills 308 on 91 listings, mean +1.03%
+   listed 2025: fills 1333 on 221 listings, mean +0.32%
+   listed 2026: fills 251 on 63 listings, mean +0.74%
+   VERDICT HOLDS on unseen listings
+
