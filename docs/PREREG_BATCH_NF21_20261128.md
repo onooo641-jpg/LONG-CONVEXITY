@@ -87,3 +87,22 @@ lookback variants are reported, never adopted.
 6. **Yield formula:** the model's SN1/SN64 yields compared with any published APY snapshot reachable via search (third-party).
 
 **Output:** `scripts/batch_nf21_diag_20261128.py` → `docs/jx_runs/batch_nf21_diag_20261128.txt`, re-run identical.
+
+## Diagnostics result (2026-11-28; `scripts/batch_nf21_diag_20261128.py` → `docs/jx_runs/batch_nf21_diag_20261128.txt`, re-run identical)
+
+| Check | Result | Reading |
+|---|---|---|
+| 1. Placebo (10 random subnets, 200 draws) | draws' Stage 2 mean +0.55%, 90th percentile +4.99%; #627 +6.93% is at the **96th percentile** | **passes:** momentum beats random subnet ownership |
+| 2. Decomposition | Stage 2 = model yield +3.74% + price/slippage/funding +3.19%. **With yield set to 0: Stage 2 +3.40% (t 0.95)**, Stage 1 +12.9% | about half the edge is the unverified yield formula; price alone is positive but weak |
+| 3. Months and concentration | Stage 2 months +20.1, −2.5, −11.4, −8.8, +24.9, +4.2, +17.9, +14.5, +1.9, +8.5%; **top subnet (SN53) 41% of the summed return, top 3 87%** | **fragile:** a few subnets drive it (like #536) |
+| 4. Lookbacks (top 10) | Stage 2: 2-week +7.65%, 3-week +4.60%, **6-week +11.43% (t 4.24)**, 8-week +8.65% (t 2.74); all positive in both stages | **sign stable** across lookbacks; not noise from one parameter. Not adopted (rule frozen) |
+| 5. Execution | median entry slippage 0.08% (95th percentile 0.35%); at $4,500/subnet Stage 2 +6.49% | capacity fine at about $15–45K |
+| 6. Yield formula | SN1 33%/yr, SN64 24.7%/yr (model); no published APY figure found (search returned only mechanics; SN64 takes about 14% of emissions, altFINS) | **unverified** |
+
+**Overall:** there is evidence of a real momentum effect: it beats the placebo, keeps its sign across all lookbacks, and is cheap to
+execute.
+- **Two caveats remain:**
+  - Half the return rests on an unverified yield model.
+  - The profit is concentrated in 3 subnets.
+- It stays **forward-only (N16)**. Before money, the yield must be verified against live on-chain staking (stake a small amount, or
+  read a validator's actual dividends), and the forward months must not depend on 1–3 subnets.

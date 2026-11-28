@@ -1,0 +1,23 @@
+#627 as registered: Stage 1 n 9, mean +21.65% (t 1.82) | Stage 2 n 10, mean +6.93% (t 1.77)
+
+1. placebo (10 random eligible subnets, 200 draws): Stage 2 mean of draws +0.55%, 90th pct +4.99%; #627 +6.93% is at the 96% percentile -> above the 90th
+
+2. decomposition, Stage 2 per-subnet holds (n 100): mean total +6.93% = model yield +3.74% + price/slippage/funding +3.19%
+   yield set to 0: Stage 1 n 9, mean +12.90% (t 1.21) | Stage 2 n 10, mean +3.40% (t 0.95)
+
+3. Stage 2 months: 2026-01-03 +20.1%; 2026-02-07 -2.5%; 2026-03-07 -11.4%; 2026-04-04 -8.8%; 2026-05-02 +24.9%; 2026-06-06 +4.2%; 2026-07-04 +17.9%; 2026-08-01 +14.5%; 2026-09-05 +1.9%; 2026-10-03 +8.5%
+   summed Stage 2 return +6.93 over 68 subnets; top subnet 41% (SN53), top 3 87%
+
+4. lookback sensitivity (top 10, monthly):
+   2-week: Stage 1 n 9, mean +19.55% (t 1.49) | Stage 2 n 10, mean +7.65% (t 1.44)
+   3-week: Stage 1 n 9, mean +15.44% (t 1.27) | Stage 2 n 10, mean +4.60% (t 1.19)
+   6-week: Stage 1 n 8, mean +12.33% (t 1.18) | Stage 2 n 10, mean +11.43% (t 4.24)
+   8-week: Stage 1 n 8, mean +11.05% (t 0.96) | Stage 2 n 10, mean +8.65% (t 2.74)
+
+5. execution: median entry slippage per subnet hold 0.08% (95th pct 0.35%)
+   at $4,500 per subnet: Stage 2 n 10, mean +6.49% (t 1.67)
+
+6. model staker yield SN1 at 2026-11-21: 33.0%/yr simple
+
+6. model staker yield SN64 at 2026-11-21: 24.7%/yr simple
+   (compare with published APY snapshots; recorded in the PREREG result)
