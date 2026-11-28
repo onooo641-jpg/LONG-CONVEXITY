@@ -1,0 +1,67 @@
+#688 aster: 603 markets, 2022-10-18..2026-11-25
+   Stage 1: fills 612, mean +6.41% (t 15.14, win 74%), $10,716/yr, without best day $9,591/yr
+   Stage 2: fills 4392, mean +2.25% (t 7.90, win 55%), $56,307/yr, without best day $53,271/yr
+   stress Stage 2 mean +2.21%
+   VERDICT PASS (forward log)
+
+#689 dydx: 291 markets, 2023-11-13..2026-11-25
+   Stage 1: fills 1824, mean +6.70% (t 4.83, win 54%), $28,498/yr, without best day $26,008/yr
+   Stage 2: fills 1572, mean +7.12% (t 7.69, win 47%), $34,991/yr, without best day $26,901/yr
+   stress Stage 2 mean +7.09%
+   VERDICT PASS (forward log)
+
+#690 orderly: 144 markets, 2023-11-23..2026-11-25
+   Stage 1: fills 362, mean +5.69% (t 10.42, win 67%), $11,626/yr, without best day $9,251/yr
+   Stage 2: fills 561, mean +0.64% (t 1.58, win 57%), $3,612/yr, without best day $2,628/yr
+   stress Stage 2 mean +0.60%
+   VERDICT FAIL
+
+#691 apex: 129 markets, 2024-06-15..2026-11-25
+   Stage 1: fills 635, mean +4.98% (t 9.08, win 60%), $30,610/yr, without best day $27,421/yr
+   Stage 2: fills 858, mean +0.70% (t 1.88, win 56%), $8,567/yr, without best day $6,833/yr
+   stress Stage 2 mean +0.67%
+   VERDICT FAIL
+
+#692 backpack: 101 markets, 2025-01-04..2026-11-25
+   Stage 1: fills 27, mean +0.96% (t 0.67, win 44%), $799/yr, without best day $-89/yr
+   Stage 2: fills 476, mean +1.01% (t 2.74, win 59%), $3,121/yr, without best day $1,850/yr
+   stress Stage 2 mean +0.98%
+   VERDICT PASS (forward log)
+
+#693 bluefin: 8 markets, 2025-07-18..2026-11-25
+   Stage 1: no fills
+   Stage 2: fills 46, mean +1.32% (t 1.03, win 54%), $201/yr, without best day $-107/yr
+   stress Stage 2 mean +1.28%
+   VERDICT FAIL
+
+#694 extended: 415 markets, 2024-07-26..2026-11-25
+   Stage 1: fills 195, mean +1.39% (t 2.51, win 51%), $2,118/yr, without best day $1,553/yr
+   Stage 2: fills 1239, mean +2.44% (t 6.56, win 61%), $25,416/yr, without best day $22,601/yr
+   stress Stage 2 mean +2.40%
+   VERDICT PASS (forward log)
+
+#695 pacifica: 56 markets, 2025-06-03..2026-11-25
+   Stage 1: no fills
+   Stage 2: fills 247, mean +2.01% (t 4.05, win 60%), $3,675/yr, without best day $2,717/yr
+   stress Stage 2 mean +1.98%
+   VERDICT PASS (forward log)
+
+#696 grvt: 184 markets, 2024-12-06..2026-11-25
+   Stage 1: fills 52, mean +10.56% (t 5.25, win 73%), $9,793/yr, without best day $8,222/yr
+   Stage 2: fills 690, mean +1.09% (t 2.59, win 55%), $3,598/yr, without best day $2,477/yr
+   stress Stage 2 mean +1.06%
+   VERDICT PASS (forward log)
+
+#697 hibachi: 15 markets, 2024-10-01..2026-11-25
+   Stage 1: fills 6, mean +3.61% (t 1.00, win 50%), $434/yr, without best day $82/yr
+   Stage 2: fills 40, mean +2.07% (t 2.18, win 60%), $731/yr, without best day $281/yr
+   stress Stage 2 mean +2.03%
+   VERDICT FAIL
+
+#698 paradex: 66 markets, 2026-03-01..2026-11-25
+   Stage 1: no fills
+   Stage 2: fills 236, mean +6.04% (t 9.88, win 65%), $2,817/yr, without best day $2,266/yr
+   stress Stage 2 mean +5.97%
+   VERDICT PASS (forward log)
+
+Sum of Stage 2 $/yr over passing venues: $129,927

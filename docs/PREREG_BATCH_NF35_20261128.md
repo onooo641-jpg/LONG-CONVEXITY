@@ -46,3 +46,23 @@ Backpack, Bluefin (×1e-9 fixed point, NF14 addendum 2), Extended, Pacifica (`ba
 **Multiple testing:** 11 venues. Only a pass with Stage 2 t ≥ 2.5 goes to the forward log (as NF14).
 
 **Script/output:** `scripts/batch_nf35_20261128.py` → `docs/jx_runs/batch_nf35_20261128.txt`, re-run identical.
+
+## Result (2026-11-28; `docs/jx_runs/batch_nf35_20261128.txt` and `batch_nf35_diag_20261128.txt`, both re-run identical)
+- **As registered:** 7 of 11 venues PASS. Aster $56.3K/yr, dYdX $35.0K, Extended $25.4K, Pacifica $3.7K, GRVT $3.6K, Backpack $3.1K,
+  Paradex $2.8K (Stage 2). Orderly, Apex, Bluefin and Hibachi FAIL.
+- **Stale/thin-print diagnostic (required before acceptance, NF14 lesson):** each Stage 2 fill was checked against HL's same coin and
+  day.
+  - **dYdX:** fills on days HL also traded within 5% of the venue's low averaged **+0.00%** (n 764). Its P&L comes from **venue-only
+    spikes** (n 256, +27.4%, $34.7K of $49K). 1,203 of 1,572 fills were on days with < $50K volume. **Not credible.**
+  - **Paradex:** HL-confirmed fills **−0.08%** (n 88); profit from venue-only spikes. **Not credible.**
+  - **Extended:** HL-confirmed +1.43% (n 601, $9.1K over 1.4 years); venue-only +18% ($12.3K); coins not on HL $14.3K.
+  - **Aster:** HL-confirmed +1.51% (n 704, $7.0K); **$70.9K from coins HL does not list (unverifiable with daily data).**
+  - **Backpack:** HL-confirmed +1.11% ($4.8K). **Pacifica:** +1.46% ($3.0K).
+  - **GRVT:** nothing on HL (cannot verify; one coin 54% of P&L).
+  - **Overlap:** 1,065 of 6,990 coin-days filled on ≥ 2 venues ($32K of $181K P&L).
+- **Verdict:** the headline sums are mostly single-venue spikes whose executable size cannot be shown from daily bars.
+  - **Credible part:** fills confirmed by an HL wick on Aster, Extended, Backpack and Pacifica: +1.1–1.5%/fill, about **$17K/yr
+    combined**. It is correlated with HL's own #529 (same crash days).
+  - dYdX, Paradex and GRVT passes are recorded **invalid/unverifiable**.
+- **Forward:** radar **N18** paper-logs #529 daily fills on Aster, Extended, Backpack and Pacifica from 2026-12-01. Each fill is tagged
+  HL-confirmed or venue-only, so live data shows whether the venue-only and non-HL fills are real.

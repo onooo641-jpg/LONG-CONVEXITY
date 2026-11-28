@@ -540,6 +540,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF33 (#674–#677), hourly wick bids: 0 of 4 valid
 - HL hourly wick bids paid until mid-August then ~0 (same decay as NF15); Paradex hourly printed PASS but failed the registered delayed check; thin venues fail. The durable daily #529 does not carry to hourly bars.
 
+## 2026-11-28 — Batch NF35 (#688–#698), #529 on 11 more venues: credible core ~$17K/yr
+- Printed 7 passes summing $130K/yr, but dYdX and Paradex profits come from venue-only spikes (fills confirmed by an HL wick ~0%) → invalid. Credible: HL-confirmed fills on Aster, Extended, Backpack, Pacifica (+1.1–1.5%/fill, ~$17K/yr combined, same crash days as HL #529). Aster $71K on coins HL does not list cannot be verified from daily data → live paper log N18 from 2026-12-01.
+
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
