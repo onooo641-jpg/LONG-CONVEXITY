@@ -1,0 +1,4 @@
+=== ubatchnf29
+  pools kept 10
+  wrote batchnf29_pools.json: 4004 bytes
+  wrote batchnf29_blocks.json: 1488 bytes
