@@ -1,2 +1,3 @@
 # NQ November 2026 for the prop forward log: free quote only (download needs Jx's OK)
-NQ.v.0 quote 2026-10-29 2026-11-29 5
+# 2026-11-29: Jx approved NQ forward-log data downloads every month (Nov quoted $0.11).
+NQ.v.0 download 2026-10-29 2026-11-29 1
