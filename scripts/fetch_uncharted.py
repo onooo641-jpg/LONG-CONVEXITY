@@ -4551,6 +4551,48 @@ def job_ubatchnf45():
     (OUT / "batchnf45_probe.json").write_text(json.dumps(probe, indent=1, default=str))
 
 
+def job_ubatchr8():
+    """Batch R8: minute-level check of 3,000 sampled #529 Binance fills (1m daily zips from data.binance.vision)."""
+    import concurrent.futures as cf
+    import zipfile
+    import io as _io
+    smp = pd.read_csv(OUT / "batchr8_sample.csv")
+
+    def one(r):
+        u = f"https://data.binance.vision/data/futures/um/daily/klines/{r.coin}/1m/{r.coin}-1m-{r.day}.zip"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as resp:
+                z = zipfile.ZipFile(_io.BytesIO(resp.read()))
+                txt = z.read(z.namelist()[0]).decode()
+        except Exception as e:  # noqa: BLE001
+            return {"coin": r.coin, "day": r.day, "status": type(e).__name__}
+        lv = float(r.lvl)
+        mins, vol_below, thr, min_low, first = 0, 0.0, 0, float("inf"), ""
+        for ln in txt.splitlines():
+            f = ln.split(",")
+            if not f or not f[0].strip().isdigit():
+                continue
+            lo, qv = float(f[3]), float(f[7])
+            mins += 1
+            min_low = min(min_low, lo)
+            if lo <= lv:
+                vol_below += qv
+            if lo <= lv * (1 - 0.005):
+                thr += 1
+                if not first:
+                    first = f[0]
+        return {"coin": r.coin, "day": r.day, "status": "ok", "minutes": mins, "minutes_through": thr, "vol_below_usd": vol_below,
+                "min_low": min_low, "lvl": lv, "first_touch_ms": first}
+
+    out = []
+    with cf.ThreadPoolExecutor(16) as ex:
+        for i, x in enumerate(ex.map(one, smp.itertuples(index=False))):
+            out.append(x)
+            if i % 500 == 0:
+                print(f"  {i}/{len(smp)}", flush=True)
+    save("batchr8_minutes.parquet", pd.DataFrame(out))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

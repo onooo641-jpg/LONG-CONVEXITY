@@ -1,2 +1,2 @@
-# Batch NF45: Bittensor miner economics
-ubatchnf45
+# Batch R8: 1m checks of #529 fills
+ubatchr8
