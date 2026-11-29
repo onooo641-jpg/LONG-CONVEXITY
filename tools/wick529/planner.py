@@ -22,6 +22,7 @@ machine, and the hyperliquid-python-sdk package. Never commit keys. Going live i
     uv run python tools/wick529/planner.py                 # dry run for today
     uv run python tools/wick529/planner.py --day 2026-12-05
     uv run python tools/wick529/planner.py --pot 30000 --paradex --newlistings   # bigger pot + #636 and #683 add-ons
+    uv run python tools/wick529/planner.py --no-hyperliquid --dydx --paradex      # venues not on the SC Malaysia alert list only
 """
 from __future__ import annotations
 
@@ -35,6 +36,7 @@ from pathlib import Path
 
 HL_INFO = "https://api.hyperliquid.xyz/info"
 PARADEX = "https://api.prod.paradex.trade/v1"
+DYDX = "https://indexer.dydx.trade/v4"
 CAP_USD, VOL_SHARE, X389 = 1500.0, 0.01, 0.15
 X683 = 0.08  # #683: bid at the previous HOUR's close x 0.92 during a new perp's first 72 hours, exit at that hour's close
 CLIP_LO, CLIP_HI, K = 0.05, 0.30, 4.0
@@ -132,6 +134,27 @@ def plan_paradex(day0):
     return rows
 
 
+def plan_dydx(day0):
+    """#529 bids (same rule as Hyperliquid) on every dYdX perpetual, from the indexer's 1DAY candles (usdVolume is USD)."""
+    import urllib.parse as up
+    mk = ((_get(f"{DYDX}/perpetualMarkets") or {}).get("markets") or {})
+    rows = []
+    for tk in mk:
+        c = (_get(f"{DYDX}/candles/perpetualMarkets/{up.quote(tk, safe='-')}?resolution=1DAY&limit=46") or {}).get("candles", [])
+        bars = []
+        for x in c:
+            t = int(time.mktime(time.strptime(x["startedAt"][:10], "%Y-%m-%d")) - time.timezone) * 1000
+            if t < day0:
+                cl = float(x["close"])
+                bars.append((t, float(x["open"]), float(x["high"]), float(x["low"]), cl, float(x.get("usdVolume") or 0) / max(cl, 1e-12)))
+        bars.sort()
+        if bars and bars[0][0] > day0 - 31 * DAY_MS:
+            continue
+        rows += [dict(r, venue="dydx") for r in plan_for(tk, bars)]
+        time.sleep(0.2)
+    return rows
+
+
 def plan_hl_newlistings(uni):
     now = int(time.time() * 1000)
     rows = []
@@ -155,11 +178,13 @@ def main():
     ap.add_argument("--cap", type=float, default=None)
     ap.add_argument("--paradex", action="store_true", help="also plan #636 bids on Paradex (daily bars built from hourly klines)")
     ap.add_argument("--newlistings", action="store_true", help="plan #683 hourly bids for Hyperliquid perps listed < 72 h ago")
+    ap.add_argument("--dydx", action="store_true", help="also plan #529 bids on dYdX (not on the SC Malaysia alert list)")
+    ap.add_argument("--no-hyperliquid", action="store_true", help="skip Hyperliquid (e.g. if access is restricted)")
     a = ap.parse_args()
     global CAP_USD
     CAP_USD = a.cap if a.cap else a.pot / 10
     day0 = int(time.time() // 86400 * 86400 * 1000) if not a.day else int(time.mktime(time.strptime(a.day, "%Y-%m-%d")) - time.timezone) * 1000
-    meta = _post({"type": "meta"}) or {}
+    meta = {} if a.no_hyperliquid else (_post({"type": "meta"}) or {})
     uni = [u for u in meta.get("universe", []) if not u.get("isDelisted")]
     rows = []
     for u in uni:
@@ -171,6 +196,8 @@ def main():
         time.sleep(0.2)
     if a.paradex:
         rows += plan_paradex(day0)
+    if a.dydx:
+        rows += plan_dydx(day0)
     if a.newlistings:
         rows += plan_hl_newlistings(uni)
     day_s = time.strftime("%Y-%m-%d", time.gmtime(day0 / 1000))
