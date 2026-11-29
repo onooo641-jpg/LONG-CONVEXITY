@@ -1,0 +1,11 @@
+=== ubatchr10
+  0/400
+  50/400
+  100/400
+  150/400
+  200/400
+  250/400
+  300/400
+  350/400
+  wrote batchr10_minutes.parquet: 400 rows
+=== ubatchr10 done in 80s  ok 0 fail 0
