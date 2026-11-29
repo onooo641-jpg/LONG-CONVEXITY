@@ -1,0 +1,4 @@
+=== ubatchnf46b
+  wrote batchnf46b_px.parquet: 0 rows
+  wrote batchnf46b_tvl.parquet: 2526 rows
+=== ubatchnf46b done in 119s  ok 0 fail 0
