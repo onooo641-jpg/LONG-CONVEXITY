@@ -1,2 +1,2 @@
-# Batch R10 retry: dYdX 1m checks (rate-limit fix)
-ubatchr10
+# R12 facts: dYdX live equity tier / block rate; HL, dYdX, Paradex limit pages
+ur12limits

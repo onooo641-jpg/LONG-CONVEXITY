@@ -2217,6 +2217,16 @@ def job_ubatchr10():
 
 JOBS["ubatchr10"] = job_ubatchr10
 
+
+def job_ur12limits():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ur12limits as _j
+    _j()
+
+
+JOBS["ur12limits"] = job_ur12limits
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

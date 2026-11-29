@@ -5221,3 +5221,31 @@ def job_ubatchnf37():
     save("batchnf37_positions.parquet", df)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "batchnf37_probe.json").write_text(json.dumps(probe, indent=1))
+
+
+def job_ur12limits():
+    """R12 facts: live dYdX mainnet equity-tier and block-rate limits (chain REST), plus the HL / dYdX / Paradex limit doc pages (text)."""
+    import re
+    out = {}
+    for base in ("https://dydx-rest.publicnode.com", "https://dydx-ops-rest.kingnodes.com", "https://rest-dydx.ecostake.com",
+                 "https://dydx-mainnet-lcd.autostake.com"):
+        for path in ("/dydxprotocol/clob/equity_tier", "/dydxprotocol/clob/block_rate"):
+            if (path in out) and isinstance(out[path], dict) and out[path].get("status") == 200:
+                continue
+            st, d = req(base + path, None, 30)
+            out[path] = {"status": st, "base": base, "data": d}
+    pages = {
+        "hl_rate_limits": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+        "dydx_other_limits": "https://docs.dydx.xyz/concepts/trading/other-limits",
+        "dydx_help_equity_tiers": "https://help.dydx.trade/en/articles/171918-equity-tiers-and-rate-limits",
+        "paradex_open_orders": "https://docs.paradex.trade/api/general-information/rate-limits/open-orders-per-account",
+        "paradex_common": "https://docs.paradex.trade/api/general-information/rate-limits/common-questions",
+        "paradex_profiles": "https://docs.paradex.trade/trading/trader-profiles",
+    }
+    for k, u in pages.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = d if isinstance(d, str) else json.dumps(d)
+        txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", txt or "", flags=re.S)
+        txt = re.sub(r"<[^>]+>", " ", txt)
+        out[k] = {"status": st, "url": u, "text": re.sub(r"\s+", " ", txt)[:60000]}
+    save("batchr12_limits.json", out)
