@@ -65,3 +65,10 @@
 ## 2026-11-29 (later) — Jx: "Continue batching and finding structural loopholes to exploit"
 - Batching resumes, with a focus on **structural** mechanisms where someone else pays.
 - Rotation and capacity bars as before.
+
+## 2026-11-29 — Jx: park #13, #15, #16; focus on the rest, investigate and do robustness checks
+- **Parked (no further work unless Jx reopens):**
+  - NF41 Akash GPU rental: the N21 log may keep running passively;
+  - #208 cross-venue funding gaps;
+  - #351 futures momentum.
+- **Focus:** #529 and its add-ons, prop recycling, UniswapX, CoW, NF43, NF40, #536, #627, #529 on Luno.
