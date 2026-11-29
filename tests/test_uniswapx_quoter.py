@@ -78,3 +78,15 @@ def test_http_roundtrip():
         assert r2.status == 204 and r2.read() == b""
     finally:
         srv.shutdown()
+
+
+def test_callback_encoding_matches_abi():
+    cb = importlib.util.spec_from_file_location("uxcb", ROOT / "tools" / "uniswapx_quoter" / "callback.py")
+    C = importlib.util.module_from_spec(cb)
+    cb.loader.exec_module(C)
+    enc = C.encode_callback([WETH], [USDC], bytes.fromhex("deadbeef"))
+    w = [enc[i:i + 32] for i in range(0, len(enc), 32)]
+    assert int.from_bytes(w[0], "big") == 96 and int.from_bytes(w[1], "big") == 160 and int.from_bytes(w[2], "big") == 224
+    assert int.from_bytes(w[3], "big") == 1 and w[4][12:].hex() == WETH[2:].lower()
+    assert int.from_bytes(w[5], "big") == 1 and w[6][12:].hex() == USDC[2:].lower()
+    assert int.from_bytes(w[7], "big") == 4 and w[8][:4].hex() == "deadbeef" and len(enc) == 9 * 32
