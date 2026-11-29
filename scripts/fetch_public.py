@@ -2247,6 +2247,16 @@ def job_ur13funding():
 
 JOBS["ur13funding"] = job_ur13funding
 
+
+def job_ubatchnf47():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ubatchnf47 as _j
+    _j()
+
+
+JOBS["ubatchnf47"] = job_ubatchnf47
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

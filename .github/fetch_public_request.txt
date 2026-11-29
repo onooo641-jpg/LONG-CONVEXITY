@@ -1,2 +1,2 @@
-# R13 (b): HL funding over #529 fill days
-ur13funding
+# NF47: GeckoTerminal top pools + daily OHLCV (DEX-only wick bids)
+ubatchnf47

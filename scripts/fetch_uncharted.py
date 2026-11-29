@@ -5298,3 +5298,32 @@ def job_ur13funding():
             print(f"  {i}/{len(f)}", flush=True)
             save("batchr13_hl_funding.parquet", pd.DataFrame(out))
     save("batchr13_hl_funding.parquet", pd.DataFrame(out))
+
+
+def job_ubatchnf47():
+    """NF47: top GeckoTerminal pools on base/solana/arbitrum/bsc (pages 1-10) and their daily USD OHLCV (up to 1000 days)."""
+    pools = []
+    for net in ("base", "solana", "arbitrum", "bsc"):
+        for page in range(1, 11):
+            d = gt(f"/networks/{net}/pools?page={page}&include=base_token") or {}
+            toks = {x["id"]: (x.get("attributes") or {}) for x in d.get("included") or []}
+            for p in d.get("data") or []:
+                a = p.get("attributes") or {}
+                bt = (((p.get("relationships") or {}).get("base_token") or {}).get("data") or {}).get("id")
+                pools.append({"net": net, "pool": a.get("address"), "name": a.get("name"), "base_id": bt,
+                              "base_symbol": (toks.get(bt) or {}).get("symbol"), "vol_24h": float((a.get("volume_usd") or {}).get("h24") or 0),
+                              "created": a.get("pool_created_at")})
+    pf = pd.DataFrame(pools).dropna(subset=["pool"])
+    pf = pf.sort_values("vol_24h", ascending=False).drop_duplicates("base_id")
+    save("batchnf47_pools.parquet", pf)
+    print(f"  pools after one-per-token: {len(pf)}", flush=True)
+    rows = []
+    deadline = time.time() + 170 * 60
+    for p in pf.itertuples(index=False):
+        if time.time() > deadline:
+            break
+        o = gt(f"/networks/{p.net}/pools/{p.pool}/ohlcv/day?aggregate=1&limit=1000&currency=usd") or {}
+        for x in ((o.get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []:
+            rows.append({"net": p.net, "pool": p.pool, "sym": p.base_symbol, "t": int(x[0]), "o": float(x[1]), "h": float(x[2]),
+                         "l": float(x[3]), "c": float(x[4]), "v_usd": float(x[5])})
+    save("batchnf47_ohlcv.parquet", pd.DataFrame(rows))
