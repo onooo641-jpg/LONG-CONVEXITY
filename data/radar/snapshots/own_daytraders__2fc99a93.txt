@@ -67,7 +67,7 @@ Login
 Sign Up
 Live Program
 Live Funded Trading: You Made It
-Real markets. Real execution. Real money hitting your bank account every single day you are profitable. This is where funded trading becomes a career.
+Real markets. Live execution. Daily payout eligibility on live accounts. This is where funded trading becomes a career.
 Resources
 Core Concepts
 Prop Trading Basics
@@ -109,7 +109,7 @@ Profit Splits
 Account Scaling
 Making a Living
 Live Funded Trading
-This is the moment everything changes. The evaluation is behind you. The simulated funded phase proved you can perform. Now the firm is putting real capital behind your trades.
+This is the moment everything changes. The evaluation is behind you. The simulated funded phase proved you can perform. Now your trades move to a live account with live market execution.
 A DayTraders.com live funded account is not a reward. It is a career. The evaluation was your entrance exam. The Pro account was your residency. The live account is the day you hang up your own shingle and start building something real.
 80%
 Profit Split to You
@@ -128,7 +128,7 @@ No threshold per day. Close flat, close up $50, it all counts. No minimums forci
 Daily Payouts
 Not every 8 days. Not bi-weekly. Daily. Trade profitably Monday, request payout Tuesday. Automated. No committees.
 No Profit Cap
-No maximum per payout, per month, or per lifetime. Generate $500,000 in a month, keep $400,000. The 80/20 split has no ceiling.
+No maximum per payout, per month, or per lifetime. On $500,000 in profit, the 80/20 split pays out $400,000. The 80/20 split has no ceiling.
 Free Everything
 Activation: free. Real-time data ($150/month value): free. Platform license: included. Zero additional costs.
 Real Markets, Real Execution
@@ -145,13 +145,13 @@ Straight to Live (S2L)
 Purchase an S2L evaluation, pass it, and your funded account is live from day one. No simulated funded stage. No intermediate steps.
 S2L evaluations require 8 qualifying days, a profit target proportional to account size, and a 25% consistency rule during evaluation only. Once you pass, the consistency rule drops to zero.
 Core
-$329
+$174
 $50K buying power / $3,000 target
 Edge
-$469
+$314
 $150K buying power / $8,500 target
 Ultra
-$599
+$444
 $300K buying power / $15,000 target
 All one-time fees. No activation cost. No data fees.
 Path 2
@@ -167,9 +167,9 @@ $50,000
 $150,000
 $300,000
 Contracts
+1 (10 micros)
 2 (20 micros)
 3 (30 micros)
-4 (40 micros)
 Total Drawdown
 $2,000
 $4,500
@@ -224,7 +224,7 @@ Studied markets
 Built screen time
 Passed evaluation
 Traded funded
-Live capital
+Live account
 Most traders never reach this point. The ones who do share a common trait: they treated every phase of the journey as preparation for this moment. The evaluation was not an obstacle. It was training. The psychology was not a weakness. It was a skill to develop. The consistency rules were not restrictions. They were habits being built.
 Now those habits run on autopilot. The risk management is second nature. The discipline is default behavior. And the account backing your trades is real.
 Welcome to live. This is where funded trading becomes a career.

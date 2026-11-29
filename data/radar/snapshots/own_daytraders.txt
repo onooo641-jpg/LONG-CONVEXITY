@@ -124,8 +124,8 @@ Who We Are
 We are DayTraders
 / 01 Instant Account Creation
 Our in-house technology lets you start trading immediately and easily
-/ 02 Your Journey, Our Capital
-We fully fund your account. We take the risk, you keep the profits
+/ 02 Your Journey, Our Simulated Funds
+Trade a simulated funded account with a 100% profit split
 / 03 Automated Payout Reviews
 Our automated review system checks payout requests quickly and transparently
 / 04 DayTraders Core Tech
@@ -180,7 +180,7 @@ Play DT-Games Free
 View Pricing
 Read the FAQ
 No card required
-Trusted by thousands of traders in 40+ countries
+Trusted by thousands of traders in 100+ countries
 Payouts
 This is the future
 of payouts

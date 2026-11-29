@@ -113,7 +113,7 @@ Live Funded Trading
 Max Pro Accounts
 5
 Max Live Accounts
-$150
+$35
 Smallest Entry Point
 $300K
 Largest Account Size
@@ -129,9 +129,9 @@ Qualify for and purchase larger evaluations as your confidence and track record 
 At DayTraders.com, traders can hold up to 15 Pro accounts and 5 live accounts simultaneously. Start with a single 25K and add more over time.
 Why Starting Small and Scaling Is the Best Path
 Start Small
-25K Static at $150 (lower during promotions). Low risk. Learn the rules. Build habits. Prove the strategy. Make mistakes cheaply.
+25K Static at $35. Low risk. Learn the rules. Build habits. Prove the strategy. Make mistakes cheaply.
 Start Big
-300K Trailing at $879. $15,000 profit target. High pressure. If you are still refining, that is expensive failure.
+300K Trailing at $135. $15,000 profit target. High pressure. If you are still refining, that is expensive failure.
 Traders who rush to 150K or 300K without building a foundation frequently fail and spend more in total than if they had started small. The lower entry point lets you learn the process with minimal financial exposure.
 Multiple Accounts as a Scaling Strategy
 50K
@@ -157,7 +157,7 @@ Pass a 25K or 50K evaluation
 Learn the rules, build habits, prove the strategy works within the funded structure.
 Months 2-3
 Trade funded, take payouts
-Confirm the withdrawal process. Build confidence that the system works. Collect real money.
+Confirm the withdrawal process. Build confidence that the system works.
 Months 3-6
 Add a second funded account
 Same size or one tier larger. Run both simultaneously. Distribute attention between them.
@@ -165,7 +165,7 @@ Months 6+
 Continue adding or go live
 Add more accounts, move to larger sizes, or transition to S2L for live market access with daily payouts.
 The Math of Scaling: Real Income Numbers
-Pro and S2F traders keep 100% of profits. Live traders keep 80%.
+Pro and S2F (sim funded) accounts have a 100% profit split. Live accounts use an 80/20 profit split.
 Setup
 Monthly Gross
 Take-Home
@@ -194,7 +194,7 @@ Ignoring per-account risk limits
 Each account has its own drawdown, daily loss limit , and consistency rule . A bad session on one should not cause emotional trading on another.
 ✕
 Chasing larger sizes too soon
-The 300K at $879 is tempting, but $15,000 profit target requires sustained performance at higher contract sizes. If you cannot manage 10 contracts on 50K, 40 contracts on 300K will amplify mistakes.
+The 300K at $135 is tempting, but $15,000 profit target requires sustained performance at higher contract sizes. If you cannot manage 10 contracts on 50K, 40 contracts on 300K will amplify mistakes.
 Scaling Into Live Trading
 The ultimate destination at DayTraders.com is the Straight to Live (S2L) program.
 Live Funded Accounts
@@ -205,13 +205,13 @@ Free real-time data
 No consistency rule
 Real market execution
 Core
-$329
+$174
 $50K buying power
 Edge
-$469
+$314
 $150K buying power
 Ultra
-$599
+$444
 $300K buying power
 Scaling from a single 25K evaluation to a portfolio of live funded accounts is a 6 to 12 month journey for disciplined traders. The infrastructure exists, the rules are clear, and every step rewards consistency over shortcuts.
 Start small. Scale deliberately. Build a career.

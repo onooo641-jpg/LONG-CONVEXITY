@@ -137,7 +137,7 @@ Billing Model
 One-time (always)
 Monthly subscription (auto-renew)
 Activation Fee
-$5 one-time (Pro)
+$5 (Pro)
 $0 (eliminated Jul 2025)
 Time Pressure
 None (no time limit, fixed cost)
@@ -186,8 +186,8 @@ Payouts every 8 qualifying days
 Daily payouts on Live
 30% consistency rule (Pro
 funded)
-No payout caps or earnings
-ceilings
+Fixed max payout per request
+($1,000 to $5,000 by size)
 No net-positive-between-payouts
 rule
 MFFU (by plan)
@@ -199,7 +199,7 @@ Zero activation fees on all plans
 MFFU Rapid's 90/10 split is better on paper, but the intraday trailing drawdown and $10K
 daily cap limit real-world earnings. Core's 80/20 matches DayTraders.com but with a tighter
 $3,500 payout cap and stricter 40% consistency. DayTraders.com's structure is simpler: 100%
-on Pro/S2F, no payout caps, no earnings ceilings.
+on Pro/S2F and one fixed max per payout request.
 Evaluation Rules
 DayTraders.com
 MFFU (all plans)
@@ -260,7 +260,7 @@ You need a larger drawdown buffer ($2,500 vs $1,500 on
 50K)
 You want multiple drawdown types including static
 You want 100% profit on Pro and S2F accounts
-You want no payout caps, no earnings ceilings
+You want no payout caps on Live accounts
 You need up to 20 accounts with sizes up to 300K
 You want live funded trading through S2L with no news restrictions
 Both firms are futures-only. The difference is in the structure.

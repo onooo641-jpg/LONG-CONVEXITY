@@ -152,9 +152,9 @@ Side-by-Side Comparison at DayTraders.com
 50K Static
 50K S2F (EOD)
 Price
-$379
-$200
-$570
+$65
+$45
+$337
 Profit Target
 $3,000
 $3,750

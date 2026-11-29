@@ -67,7 +67,7 @@ Login
 Sign Up
 Getting Started
 How Long to Pass a Prop Firm Evaluation?
-Some traders pass in 2 days. Others take 2 months. The evaluation measures skill and discipline, not speed. Here is what actually determines how fast you pass.
+Some traders pass in the minimum of 2 qualifying days. Others take 2 months. The evaluation measures skill and discipline, not speed. Here is what actually determines how fast you pass.
 Resources
 Core Concepts
 Prop Trading Basics
@@ -147,7 +147,7 @@ Steady profit accumulation. 1-2 losing days absorbed. Consistency rule met natur
 Extended
 4-8 Weeks
 Cautious approach. Multiple recovery cycles. Still valid with no time limit.
-Traders who try to pass in the absolute minimum time often take excessive risk, violate the drawdown, and end up buying another evaluation. The $379 cost adds up fast if you keep speed-running.
+Traders who try to pass in the absolute minimum time often take excessive risk, violate the drawdown, and end up buying another evaluation. The $65 cost adds up if you keep speed-running.
 What Slows Traders Down
 The biggest time killer is not the market. It is the recovery cycle.
 Day 3
@@ -191,10 +191,10 @@ $600-$1,200
 The Fast Path: Straight to Funded
 S2F: Skip the Evaluation Entirely
 For Experienced Traders
-No profit target. No evaluation to pass. Start trading with firm capital from day one. EOD drawdown, 20% consistency rule, 10 qualifying days before first payout.
-25K $370
-50K $570
-150K $825
+No profit target. No evaluation to pass. Start trading a simulated funded account from day one. EOD drawdown, 20% consistency rule, 10 qualifying days before first payout.
+25K $217
+50K $337
+150K $490
 What If You Keep Failing?
 If you have failed 3 or more evaluations, the issue is not the timeline. It is the process. Before buying another evaluation, answer honestly:
 Are you trading a defined strategy with specific entry criteria, or improvising?

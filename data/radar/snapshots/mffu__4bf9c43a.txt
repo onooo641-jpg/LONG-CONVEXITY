@@ -14,7 +14,6 @@ Disclaimer: MyFundedFutures provides the information on this website for general
 Trading futures involves a substantial risk of loss and is not appropriate for every person. The use of leverage amplifies exposure and can lead to significant losses. You should only participate using an understanding of these risks, and nothing in our programs should be relied upon in deciding whether to trade your own capital.
 Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S. exchanges, including those operated by CME Group (CME, CBOT, NYMEX, and COMEX). Equities, equity options, cryptocurrencies, contracts for difference (CFDs), and over-the-counter (OTC) products are prohibited.
 All MyFundedFutures evaluation and funded programs are conducted entirely in a simulated, non-executing environment. Participants are advised that hypothetical or simulated performance has inherent limitations. Unlike an actual performance record, simulated results do not represent real trading and may under- or over-compensate for factors such as slippage, liquidity, margin impact, and the psychological demands of live trading. Simulated results are often prepared with the benefit of hindsight. No representation is being made that any participant will or is likely to achieve profits or results comparable to those shown in any marketing, testimonials, or on-platform performance.
-Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures
 Simulated Performance:
 Program Performance¹: The data below is provided for informational purposes only and should not be interpreted as a guarantee, prediction, or representation of any future results. During the applicable measurement period:
 19.97% of all evaluation participants completed the required objectives and advanced beyond the evaluation stage;
@@ -32,14 +31,14 @@ Get Rapid EOD See full rules
 One-time purchase, nothing to cancel.
 Real Recent Payouts
 Rapid Payout auto-approved
-366 ms
-$921.60
+485 ms
+$1,752.30
 Payout auto-approved
-383 ms
-$1,500.30
+434 ms
+$1,752.30
 Payout auto-approved
-350 ms
-$2,898.52
+381 ms
+$934.67
 Sample only. Not all payouts shown. Updates every 4 hours.
 Profit split 90%
 Payout cadence Daily
@@ -178,6 +177,7 @@ PRO
 Highest payout cap. Path to real capital.
 $90K–$150K sizes, up to $100K per payout, no daily loss limit, defined live transition.
 View Pro
+Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures
 Legal
 Disclaimer
 Privacy Policy

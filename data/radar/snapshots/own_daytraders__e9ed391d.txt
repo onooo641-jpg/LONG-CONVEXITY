@@ -126,7 +126,7 @@ Billing Model
 One-time fees
 One-time fees
 Activation Fee
-$5 one-time (Pro)
+$5 (Pro)
 None
 Challenge-Phase Profit
 No (eval only)
@@ -157,7 +157,7 @@ DayTraders.com
 Payouts every 8 qualifying days (Pro)
 Daily payouts on Live
 30% consistency rule (Pro funded)
-Automated payout processing
+Automated payout review
 FundedNext Futures
 Up to 100% profit split on performance rewards
 24-hour payout guarantee ($1,000 penalty if missed)
@@ -165,7 +165,7 @@ Legacy: 40% consistency rule
 Rapid: No consistency rule
 Performance rewards every 5 trading days
 15% profit share during challenge phase
-FundedNext's 24-hour guarantee and potential 100% split are industry-leading headlines. DayTraders.com's structure is simpler with 100% on Pro/S2F, no buffer system complexity, and daily payouts on live accounts without a 5-day cycle requirement.
+FundedNext's 24-hour guarantee and potential 100% split are industry-leading headlines. DayTraders.com's structure is simpler with a 100% profit split on Pro/S2F (sim funded), no buffer system complexity, and daily payouts on live accounts without a 5-day cycle requirement.
 Evaluation Structure
 DayTraders.com
 FundedNext Futures

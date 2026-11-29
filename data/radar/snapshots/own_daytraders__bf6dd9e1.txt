@@ -163,7 +163,7 @@ There is no bonus for passing quickly. The only thing that matters is passing cl
 Step-by-Step: Passing a 50K Trailing Evaluation
 01
 Purchase
-Pay $379 one-time. No subscription. No recurring charges. Account credentials delivered immediately.
+Pay $65 one-time. No subscription. No recurring charges. Account credentials delivered immediately.
 02
 Trade
 Profit target: $3,000. Trailing drawdown: $2,500. Contracts: 10 (100 micros). Consistency rule : 50%. No time limit.
@@ -172,10 +172,10 @@ Hit the Target
 Reach $3,000 across at least 2 qualifying days. No single day exceeds 50% of total profits. No drawdown violation.
 04
 Activate Pro
-$5 one-time Pro activation. Setup in 1 to 5 business days. Real-time data: free. Platform license: included.
+$5 Pro activation. Setup in 1 to 5 business days. Real-time data: free. Platform license: included.
 05
 Trade Funded
-Keep 100% of profits on Pro. Consistency rule tightens to 30%. Drawdown rules same as eval. Payouts after 8 qualifying trading days.
+100% profit split on Pro (sim funded). Consistency rule tightens to 30%. Drawdown rules same as eval. Payouts after 8 qualifying trading days.
 That is the entire process. No Phase 2. No Verification step. No hidden conditions between passing and getting paid.
 What Changes Between Evaluation and Funded
 Stays the Same

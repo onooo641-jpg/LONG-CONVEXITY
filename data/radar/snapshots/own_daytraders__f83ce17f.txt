@@ -171,7 +171,7 @@ Revenge trading = chasing recovery
 Ignoring the floor = chasing profit without watching risk
 Switching strategies = chasing what works
 The traders who pass evaluations consistently are not the best traders. They are the most disciplined. They trade the same way on day 1 and day 10. They risk the same amount after a win and after a loss. They know their drawdown floor, their daily loss limit , and their consistency rule before every session.
-Discipline is not exciting. But it is the only trait that predicts whether a trader will survive the evaluation and keep the funded account long enough to make real money.
+Discipline is not exciting. But it is the only trait that predicts whether a trader will survive the evaluation and keep the funded account long enough to earn payouts.
 What to Do Before Your Next Evaluation
 01
 Read the full rule set

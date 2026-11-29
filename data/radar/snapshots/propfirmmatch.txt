@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 12 min ago
+Data updated 2 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,7 +222,7 @@ Promo
 Actions
 Th
 The5ers
-100715
+100723
 4.7
 1451
 reviews
@@ -239,7 +239,7 @@ MATCH
 Firm
 FT
 FTMO
-44448
+44449
 4.5
 220
 reviews
@@ -255,7 +255,7 @@ $400K
 Firm
 Aq
 AquaFunded
-17268
+17275
 4.4
 347
 reviews
@@ -290,7 +290,7 @@ Firm
 5
 E8
 E8 Markets
-39338
+39348
 4.8
 498
 reviews
@@ -325,7 +325,7 @@ Firm
 7
 To
 Top One Trader
-30425
+30426
 4.4
 240
 reviews
@@ -341,7 +341,7 @@ Firm
 8
 Ma
 Maven
-48343
+48344
 4.2
 804
 reviews
@@ -377,7 +377,7 @@ Firm
 10
 Cr
 Crypto Fund Trader
-39940
+39952
 4.1
 114
 reviews
@@ -412,7 +412,7 @@ Firm
 12
 At
 Atmos Funded
-852
+853
 4.6
 58
 reviews
@@ -430,7 +430,7 @@ Firm
 13
 Le
 Leveraged
-194
+195
 Less than
 20 reviews
 Saint Lucia, years in operation: 1 1
@@ -483,7 +483,7 @@ View All Firms
 PFM TV Watch live. Stay ahead
 Live trading, partner reviews, founder interviews, and practical trading education.
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review
-4.1K views • about 1 month ago
+4.1K views • about 2 months ago
 Watch Latest Video
 Partner Reviews
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review

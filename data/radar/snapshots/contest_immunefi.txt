@@ -96,7 +96,7 @@ TOTAL PAID
 MED. RESOLUTION TIME
 LAST UPDATED
 SSV Network
-$344.4k $250k Private
+$331.6k $250k Private
 Private
 24/11/2026 View bounty
 ENS Triaged by Immunefi
@@ -108,11 +108,11 @@ $54.5k $50k Private
 Private
 12/11/2026 View bounty
 Lombard Finance
-$39.9k $500k Private
+$40.0k $500k Private
 Private
 24/11/2026 View bounty
 The Graph Triaged by Immunefi
-$15.9k $50k $1.6M 1 day 25/11/2026 View bounty
+$15.2k $50k $1.6M 1 day 25/11/2026 View bounty
 Ethena Triaged by Immunefi
 $12.4k $3M Private
 Private
@@ -122,7 +122,7 @@ $11.5k $30k Private
 Private
 24/11/2026 View bounty
 DeXe Protocol
-$8.3k $500k Private
+$7.9k $500k Private
 Private
 27/11/2026 View bounty
 Immunefi Triaged by Immunefi

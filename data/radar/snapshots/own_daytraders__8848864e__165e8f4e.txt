@@ -67,7 +67,7 @@ Login
 Sign Up
 Post-Funding
 Prop Firm Profit Splits Explained
-The profit split determines how much you actually keep. At DayTraders.com, Pro and S2F traders keep 100%. Live traders keep 80%. Here is how it works, what affects your take-home, and what to watch out for.
+The profit split determines how much you actually keep. At DayTraders.com, Pro and S2F (sim funded) accounts have a 100% profit split. Live accounts use an 80/20 profit split. Here is how it works, what affects your take-home, and what to watch out for.
 Resources
 Core Concepts
 Prop Trading Basics
@@ -113,10 +113,10 @@ Live Funded Trading
 Pro & S2F
 80/20
 Live Funded
-At DayTraders.com , Pro and S2F funded traders keep 100% of all profits . No split. No firm cut. On Live funded accounts, the split is 80/20, with 80% going to the trader. Evaluations (Trailing, EOD, Static, and S2L) are evaluation phases and do not include payouts. Payouts begin once you activate a funded account.
+At DayTraders.com , Pro and S2F (sim funded) accounts have a 100% profit split . No firm cut. Live funded accounts use an 80/20 profit split, with 80% going to the trader. Evaluations (Trailing, EOD, Static, and S2L) are evaluation phases and do not include payouts. Payouts begin once you activate a funded account.
 How the Splits Work
-Pro and S2F accounts: You keep 100%. The firm takes nothing from your profits. You generate $5,000 in net profit, you withdraw $5,000. That is the entire calculation.
-Live accounts (S2L): You keep 80%. The firm takes 20%. You generate $5,000, you receive $4,000. The firm keeps $1,000.
+Pro and S2F (sim funded) accounts: 100% profit split. The firm takes nothing from your profits. You generate $5,000 in net profit, you withdraw $5,000. That is the entire calculation.
+Live accounts (S2L): 80/20 profit split. The firm takes 20%. You generate $5,000, you receive $4,000. The firm keeps $1,000.
 Pro / S2F Example
 Net Profit
 $5,000
@@ -172,7 +172,7 @@ Split
 Conditions
 DayTraders.com
 100/0 & 80/20
-100% on Pro/S2F. 80/20 on Live only. No ladders. No caps. No buffer.
+100% on Pro/S2F. 80/20 on Live only. No ladders. Fixed max per payout request.
 Topstep
 100% / 90%
 100% of first $10K, then 90/10. Requires 5 winning days with $150+ each.
@@ -189,7 +189,7 @@ DayTraders.com gives Pro and S2F traders 100% of profits. Even the Live program 
 Maximizing Your Profit Split
 01
 Withdraw regularly, not in bulk
-Small, frequent withdrawals lock in earnings and reduce the chance of giving back profits. A large unrealized balance means more capital at risk.
+Small, frequent withdrawals lock in earnings and reduce the chance of giving back profits. A large unrealized balance means more profit at risk.
 02
 Focus on consistency, not home runs
 100% split on Pro means consistent $2,000 monthly profits = $2,000 take-home. There is no split to subtract from your take-home.
@@ -200,9 +200,9 @@ The Profit Split Is Not the Whole Picture
 What are the payout frequency and minimum requirements?
 Are there payout caps or ladders?
 Is there a buffer or hold-back locking part of your profits?
-Can payout approval depend on subjective reasons?
+Can payout reviews depend on subjective reasons?
 Is the split the same from the first dollar, or does it escalate?
-DayTraders.com answers: 100% profit on Pro and S2F funded accounts. 80/20 on Live funded accounts. Evaluations have no payouts. Payouts every 8 qualifying days on Pro, daily on Live. No caps. No profit buffer. No subjective reviews.
+DayTraders.com answers: 100% profit on Pro and S2F funded accounts. 80/20 on Live funded accounts. Evaluations have no payouts. Payouts every 8 qualifying days on Pro, daily on Live. Pro and S2F payouts have a fixed max per request ($1,000 to $5,000 by account size). Live has no cap. No profit buffer. No subjective reviews.
 Effective take-home beats headline percentage every time.
 Cost vs Risk Analysis
 View Pricing

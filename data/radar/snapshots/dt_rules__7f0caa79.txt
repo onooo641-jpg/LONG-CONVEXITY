@@ -27,7 +27,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Trading Rules and Guidelines Contract Limits Contract Limits
 How max contracts work: your total open position across all instruments, with 10 micros counting as 1 mini.
-Updated today
+Updated yesterday
 Copy for LLM
 Your max contracts is the largest total open position you can hold at once, across all instruments combined.
 How it's counted

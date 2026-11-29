@@ -109,7 +109,7 @@ Profit Splits
 Account Scaling
 Making a Living
 Live Funded Trading
-Some rules are designed to protect capital. Others are designed to protect the firm's bottom line at the trader's expense. Knowing the difference helps you choose the right firm and adapt your approach to the rules that matter.
+Some rules are designed to protect the account. Others are designed to protect the firm's bottom line at the trader's expense. Knowing the difference helps you choose the right firm and adapt your approach to the rules that matter.
 Trailing Drawdown After Wins
 Lethal
 Tight Consistency Rules
