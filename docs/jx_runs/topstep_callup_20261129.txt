@@ -9,3 +9,8 @@ Addendum 1: trader-level count (payouts since the last call-up, across XFAs; all
    call-up after 5 payouts (trader)         net $  27,320 ($2,522/yr, 68% of baseline), payouts 37, worst dip $-3,862; coin-flip median $3,438, positive 70%
    call-up after 4 payouts (trader)         net $  23,479 ($2,167/yr, 59% of baseline), payouts 36, worst dip $-3,862; coin-flip median $2,735, positive 64%
    call-up after 3 payouts (trader)         net $  19,303 ($1,782/yr, 48% of baseline), payouts 33, worst dip $-3,862; coin-flip median $1,896, positive 63%
+
+Addendum 2: call-up when the trader's cash payouts since the last call-up reach $X (official page: average over $40k lifetime)
+   call-up at $40,000 paid out             net $  39,851 ($3,679/yr, 100% of baseline), payouts 41, worst dip $-3,862; coin-flip median $7,699, positive 78%
+   call-up at $20,000 paid out             net $  24,822 ($2,291/yr, 62% of baseline), payouts 36, worst dip $-3,862; coin-flip median $6,692, positive 78%
+   call-up at $10,000 paid out             net $  27,016 ($2,494/yr, 68% of baseline), payouts 37, worst dip $-3,862; coin-flip median $5,238, positive 74%

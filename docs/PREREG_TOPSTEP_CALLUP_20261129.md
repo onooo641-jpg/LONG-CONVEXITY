@@ -87,3 +87,23 @@ The "3rd–5th payout" sentence from the search snippets is **not on the current
 `max_payout_usd_per_cycle`; the default reproduces earlier figures). Live income is still $0.
 **Decision rule (same bars, applied to the $40K case, i.e. the stated average):** net ≥ 50% of baseline **and** coin-flip median
 ≥ $5,000. The $10K and $20K cases are stress cases, reported for information.
+
+## Result of addendum 2 (re-run identical)
+| Call-up when the trader's cash payouts reach | Net | Share of baseline | Coin-flip median (positive) |
+|---|---|---|---|
+| **$40,000 (the official average)** | **$39,851** | **100%** | **$7,699 (78%)** |
+| $20,000 (stress) | $24,822 | 62% | $6,692 (78%) |
+| $10,000 (stress) | $27,016 | 68% | $5,238 (74%) |
+
+**Verdict: MANAGEABLE.** At the stated $40K average, the call-up barely touches the plan: one account pays about $40K over 10 years, so
+a call-up comes near the end, if at all. Even at $10K or $20K, net stays ≥ 62% and the coin flip stays ≥ $5,000. The $10K case beats
+$20K because of path dependence (the timing of restarts).
+
+**How to read it:**
+- The payout-**count** stress (addendum 1: trader-level 3 payouts → not manageable) used wording that is no longer on Topstep's page.
+- The current official wording is dollar-based, and on it the risk is small for this plan, which takes about $3.7K/yr per account.
+- **Remaining caveats:**
+  - Call-ups are discretionary, and "average" is not a minimum.
+  - Several accounts at once reach the dollar level faster (k accounts ≈ k × the speed).
+  - Live income is counted as $0 here. If called up, Live can be traded by hand, starting with at least $10K seeded.
+  - A Shoulder Tap returns the trader to an XFA that the bot can trade.

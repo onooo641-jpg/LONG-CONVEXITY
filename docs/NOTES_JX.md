@@ -1114,3 +1114,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - N = 3 keeps 68% of the income ($2.5K/yr per account; coin flip still $6.0K): **manageable**.
   - N = 1 keeps only 20% (not structural).
   - Details: `docs/PREREG_TOPSTEP_CALLUP_20261129.md`.
+- **Update (same day), from Topstep's official call-up page:**
+  - Called-up traders "average over $40k in lifetime payouts".
+  - The call-up cannot be declined, and it closes all XFAs.
+  - A Shoulder Tap returns the trader to a payout-eligible XFA.
+- **Modelled on dollars:** a call-up at $40K keeps 100% of the plan; at $10–20K it keeps 62–68% (coin flip ≥ $5.2K). **Manageable.**
+- **The worst case:** a trader-level call-up after 3 payouts keeps only 48%. That wording ("3rd–5th payout") appears only in older
+  snippets, not on the current page.
+- **Practical rule:** run one Topstep account at a time, because several accounts reach the dollar level faster. Keep Lucid as the
+  second firm.
