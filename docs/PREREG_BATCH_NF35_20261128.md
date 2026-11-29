@@ -66,3 +66,12 @@ Backpack, Bluefin (×1e-9 fixed point, NF14 addendum 2), Extended, Pacifica (`ba
   - dYdX, Paradex and GRVT passes are recorded **invalid/unverifiable**.
 - **Forward:** radar **N18** paper-logs #529 daily fills on Aster, Extended, Backpack and Pacifica from 2026-12-01. Each fill is tagged
   HL-confirmed or venue-only, so live data shows whether the venue-only and non-HL fills are real.
+
+## Addendum 1 (2026-11-29, before any forward data): dYdX added to the N18 forward log
+- **Why:**
+  - R9 (`docs/PREREG_BATCH_R9_20261129.md`) found the #529 rule on dYdX robust under harsh fills ($27.7K/yr; mean +7.23%/fill)
+    and nearly uncorrelated with HL month to month.
+  - dYdX is not on the SC Malaysia alert list and does not restrict Malaysia.
+- **Rule:** identical to N18 (#389 + #522 on daily candles; costs 0.02% + 0.05%), on every dYdX perpetual market, from the indexer's
+  1DAY candles. Fills are logged from 2026-12-01 with the other N18 venues.
+- **Judged with N18 at the 2027-01-26 review**, plus R10's minute-level realism result.

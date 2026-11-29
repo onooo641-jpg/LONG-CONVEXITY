@@ -598,6 +598,13 @@ def n18_529_other_venues(fetch, today, rows, health, out: Path):
         add("pacifica", m["symbol"], [(pd.Timestamp(int(x["t"]), unit="ms", tz="UTC").normalize(), float(x["o"]), float(x["h"]), float(x["l"]),
                                        float(x["c"]), float(x.get("v") or 0) * float(x["c"])) for x in ((_j.loads(kt) if kt else {}) or {}).get("data") or []])
         time.sleep(0.15)
+    # dYdX (added 2026-11-29: R9 found #529 robust there; NF35 addendum 1)
+    _, t = fetch("https://indexer.dydx.trade/v4/perpetualMarkets")
+    for tk in ((((_j.loads(t) if t else {}) or {}).get("markets")) or {}):
+        _, kt = fetch(f"https://indexer.dydx.trade/v4/candles/perpetualMarkets/{urllib.parse.quote(tk, safe='-')}?resolution=1DAY&limit=45", tries=2)
+        add("dydx", tk, [(pd.Timestamp(x["startedAt"]).tz_convert("UTC").normalize(), float(x["open"]), float(x["high"]), float(x["low"]),
+                          float(x["close"]), float(x.get("usdVolume") or 0)) for x in ((_j.loads(kt) if kt else {}) or {}).get("candles") or []])
+        time.sleep(0.3)
     f = out / "nf35_529_paper.parquet"
     cols = ["venue", "coin", "day", "rule", "fill", "ret", "size", "low"]
     old = pd.read_parquet(f) if f.exists() else pd.DataFrame(columns=cols)
