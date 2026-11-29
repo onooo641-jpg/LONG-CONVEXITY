@@ -2267,6 +2267,16 @@ def job_ubatchnf48():
 
 JOBS["ubatchnf48"] = job_ubatchnf48
 
+
+def job_uradardry():
+    """Dry run of the forward paper-test radar jobs from 2026-11-15 into a scratch folder (summary only)."""
+    import subprocess
+    import sys
+    subprocess.run([sys.executable, str(Path(__file__).parent / "radar_forward_dryrun.py"), "--start", "2026-11-15"], check=False)
+
+
+JOBS["uradardry"] = job_uradardry
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

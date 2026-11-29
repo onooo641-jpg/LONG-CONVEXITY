@@ -1,2 +1,2 @@
-# NF48: Yahoo daily OHLCV for every Bursa code 0001-9999 (.KL)
-ubatchnf48
+# Dry run of forward paper-test radar jobs (start 2026-11-15) before the real start on 2026-12-01
+uradardry
