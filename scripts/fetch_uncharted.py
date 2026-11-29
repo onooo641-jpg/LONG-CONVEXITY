@@ -4754,6 +4754,45 @@ def job_uscalert():
     print("  probe", probe, flush=True)
 
 
+def job_uterms():
+    """Terms-of-use / restricted-jurisdiction pages for venues #529 could use (raw text saved; searched for country names)."""
+    import re as _re
+    H = {"User-Agent": "Mozilla/5.0 (research script)", "Accept": "text/html,*/*"}
+    urls = {
+        "hyperliquid_terms": "https://app.hyperliquid.xyz/terms",
+        "hyperliquid_terms_gitbook": "https://hyperliquid.gitbook.io/hyperliquid-docs/legal/terms-of-use",
+        "hyperfoundation_terms": "https://hyperfoundation.org/terms",
+        "paradex_terms": "https://www.paradex.trade/terms-of-service",
+        "paradex_docs_terms": "https://docs.paradex.trade/legal/terms-of-service",
+        "dydx_terms": "https://dydx.trade/terms",
+        "dydx_geo": "https://help.dydx.trade/en/articles/166970-geo-restrictions-site-access",
+        "luno_fees": "https://www.luno.com/en/my/pricing",
+        "luno_usdc": "https://www.luno.com/help/en/articles/usdc",
+    }
+    countries = ["malaysia", "united states", "ontario", "canada", "united kingdom", "china", "singapore", "restricted", "prohibited"]
+    res = {}
+    for k, u in urls.items():
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60) as r:
+                raw = r.read().decode("utf-8", "replace")
+                st = r.status
+        except urllib.error.HTTPError as e:
+            raw, st = "", e.code
+        except Exception as e:  # noqa: BLE001
+            raw, st = "", type(e).__name__
+        txt = _re.sub(r"<[^>]+>", " ", raw)
+        txt = _re.sub(r"\s+", " ", txt)
+        low = txt.lower()
+        ctx = {}
+        for c in countries:
+            i = low.find(c)
+            ctx[c] = txt[max(0, i - 300): i + 300] if i >= 0 else None
+        res[k] = {"status": st, "chars": len(txt), "mentions": {c: low.count(c) for c in countries}, "context": ctx}
+        time.sleep(2)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "terms_check.json").write_text(json.dumps(res, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

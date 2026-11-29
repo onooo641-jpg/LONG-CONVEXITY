@@ -1,2 +1,2 @@
-# SC Malaysia investor alert list check
-uscalert
+# Venue terms / restricted jurisdictions check
+uterms

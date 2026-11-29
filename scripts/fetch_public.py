@@ -2197,6 +2197,16 @@ def job_uscalert():
 
 JOBS["uscalert"] = job_uscalert
 
+
+def job_uterms():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_uterms as _j
+    _j()
+
+
+JOBS["uterms"] = job_uterms
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))
