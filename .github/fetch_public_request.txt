@@ -1,2 +1,2 @@
-# Batch R8: 1m checks of #529 fills
-ubatchr8
+# Batch NF46: points campaigns TVL + prices
+ubatchnf46

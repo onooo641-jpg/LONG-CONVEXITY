@@ -4593,6 +4593,43 @@ def job_ubatchr8():
     save("batchr8_minutes.parquet", pd.DataFrame(out))
 
 
+NF46_NAMES = {
+    "ENA": ["ethena usde", "ethena"], "USUAL": ["usual"], "RESOLV": ["resolv"], "FF": ["falcon finance", "falcon"], "SPK": ["spark"],
+    "ELX": ["elixir"], "HUMA": ["huma"], "STABLE": ["stable"], "EIGEN": ["eigenlayer"], "ETHFI": ["ether.fi stake", "ether.fi"],
+    "REZ": ["renzo"], "PUFFER": ["puffer"], "SWELL": ["swell liquid restaking", "swell"], "KERNEL": ["kelp"],
+    "SOLV": ["solv protocol", "solv"], "BARD": ["lombard"], "BABY": ["babylon"], "BR": ["bedrock"],
+}
+
+
+def job_ubatchnf46():
+    """Batch NF46: DefiLlama protocol TVL history + token price history for the registered points campaigns."""
+    J = {"Accept": "application/json"}
+    st, plist = req("https://api.llama.fi/protocols", None, 120, J)
+    plist = plist if isinstance(plist, list) else []
+    probe, tvl_rows, px_rows, matches = {"protocols": len(plist)}, [], [], {}
+    for tk, names in NF46_NAMES.items():
+        cands = [p for p in plist if any(n == str(p.get("name", "")).lower() or n in str(p.get("name", "")).lower() for n in names)]
+        cands = [p for p in cands if str(p.get("symbol", "")).upper() in (tk, "-", "")] or cands
+        cands.sort(key=lambda p: -(p.get("tvl") or 0))
+        matches[tk] = [{"name": p.get("name"), "slug": p.get("slug"), "symbol": p.get("symbol"), "gecko_id": p.get("gecko_id"),
+                        "tvl": p.get("tvl"), "category": p.get("category")} for p in cands[:6]]
+        for p in cands[:3]:
+            st, d = req(f"https://api.llama.fi/protocol/{p.get('slug')}", None, 120, J)
+            for x in (d or {}).get("tvl", []) if isinstance(d, dict) else []:
+                tvl_rows.append((tk, p.get("slug"), int(x.get("date", 0)), float(x.get("totalLiquidityUSD", 0) or 0)))
+            time.sleep(1)
+        gid = next((p.get("gecko_id") for p in cands if p.get("gecko_id")), None)
+        if gid:
+            st, d = req(f"https://coins.llama.fi/chart/coingecko:{gid}?start=1704067200&span=1100&period=1d", None, 120, J)
+            for x in (((d or {}).get("coins") or {}).get(f"coingecko:{gid}") or {}).get("prices", []) if isinstance(d, dict) else []:
+                px_rows.append((tk, gid, int(x.get("timestamp", 0)), float(x.get("price", 0) or 0)))
+            time.sleep(1)
+    save("batchnf46_tvl.parquet", pd.DataFrame(tvl_rows, columns=["ticker", "slug", "t", "tvl"]))
+    save("batchnf46_px.parquet", pd.DataFrame(px_rows, columns=["ticker", "gecko_id", "t", "price"]))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf46_matches.json").write_text(json.dumps(matches, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
