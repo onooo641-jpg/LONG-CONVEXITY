@@ -1,0 +1,165 @@
+{
+ "start": "2026-11-15",
+ "today": "2026-11-29",
+ "health": {
+  "N10 wick paper (#389 S2c)": "31 fills since 2026-11-15; mean net -2.41%; paper P&L $-1,113; new today 31",
+  "N10b wick paper (#520 S2c)": "14 fills since 2026-11-15; mean net -3.59%",
+  "N10c minute check": "15 fills checked; minute-confirmed with >= 10x size below bid: 93% (bar 75%)",
+  "N13 Aster listing paper (#541)": "0 trades",
+  "N13 Aster listing paper (#542)": "0 trades",
+  "N13 Aster new-perp wick paper (#536 S2c)": "2 fills since 2026-11-15; mean net -21.05%",
+  "N14 hourly cascade paper (#569 S2c)": "8 trades since 2026-11-15; mean net -1.07%",
+  "N15 Paradex wick paper (#636)": "2 fills since 2026-11-15; mean net 5.70%; paper P&L $5",
+  "N17 new-listing hourly bids (#682/#683)": "0 fills since 2026-11-15",
+  "N18 #529 other venues (NF35)": "345 fills since 2026-11-15; mean net 1.59%; by venue {'aster': 234, 'extended': 83, 'backpack': 12, 'pacifica': 8, 'dydx': 8}",
+  "N19 #529 on Luno MY (D5)": "6 fills since 2026-11-15; mean net 3.44%"
+ },
+ "errors": {},
+ "files": {
+  "aster_listing_paper.parquet": {
+   "rows": 0,
+   "columns": [
+    "idea",
+    "coin",
+    "entry",
+    "ret"
+   ],
+   "venues": null
+  },
+  "aster_new_paper.parquet": {
+   "rows": 2,
+   "columns": [
+    "coin",
+    "day",
+    "fill",
+    "close",
+    "ret",
+    "size"
+   ],
+   "venues": null
+  },
+  "dydx_529_orders.parquet": {
+   "rows": 3848,
+   "columns": [
+    "coin",
+    "day",
+    "n",
+    "prio"
+   ],
+   "venues": null
+  },
+  "hourly_cascade_paper.parquet": {
+   "rows": 8,
+   "columns": [
+    "coin",
+    "ts",
+    "ret",
+    "size"
+   ],
+   "venues": null
+  },
+  "luno_529_paper.parquet": {
+   "rows": 6,
+   "columns": [
+    "pair",
+    "day",
+    "rule",
+    "fill",
+    "ret",
+    "size",
+    "low",
+    "vol24h_usd_at_log"
+   ],
+   "venues": null
+  },
+  "new_listing_hourly_paper.parquet": {
+   "rows": 0,
+   "columns": [
+    "venue",
+    "coin",
+    "ts",
+    "ret683",
+    "ret682",
+    "size"
+   ],
+   "venues": {}
+  },
+  "nf35_529_paper.parquet": {
+   "rows": 345,
+   "columns": [
+    "venue",
+    "coin",
+    "day",
+    "rule",
+    "fill",
+    "ret",
+    "size",
+    "low"
+   ],
+   "venues": {
+    "aster": 234,
+    "extended": 83,
+    "backpack": 12,
+    "pacifica": 8,
+    "dydx": 8
+   }
+  },
+  "paradex_wick_paper.parquet": {
+   "rows": 2,
+   "columns": [
+    "coin",
+    "day",
+    "fill",
+    "close",
+    "ret",
+    "ret_stress",
+    "size"
+   ],
+   "venues": null
+  },
+  "wick520_paper.parquet": {
+   "rows": 14,
+   "columns": [
+    "coin",
+    "day",
+    "level",
+    "fill",
+    "close",
+    "ret",
+    "size",
+    "ret522"
+   ],
+   "venues": null
+  },
+  "wick_minute_check.parquet": {
+   "rows": 15,
+   "columns": [
+    "coin",
+    "day",
+    "rule",
+    "level",
+    "size",
+    "minutes_through",
+    "vol_below_usd",
+    "min_low",
+    "confirmed",
+    "first_touch",
+    "checked"
+   ],
+   "venues": null
+  },
+  "wick_paper.parquet": {
+   "rows": 31,
+   "columns": [
+    "coin",
+    "day",
+    "level",
+    "fill",
+    "close",
+    "ret",
+    "size"
+   ],
+   "venues": null
+  }
+ }
+}

@@ -1,0 +1,213 @@
+=== uradardry
+N10/N11: ok
+N10c: ok
+N13: ok
+N14: ok
+N15: ok
+N17: ok
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=币安人生USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-30: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=我踏马来了USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-31: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=龙虾USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-28: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=牛来USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-28: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=哈基米USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-29: ordinal not in range(128)
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ENA&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=BNB&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SUI&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=CRV&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=WLFI&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=AVAX&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ASTER&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XPL&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=2Z&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=TRUMP&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ICP&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=BCH&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XMR&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ADA&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ARB&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=USDJPY&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=TSLA&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=MEGA&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=BP&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ZRO&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=GOOGL&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=PLATINUM&interval=1d&start_time=1792022400000&end_time=17959104000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SP500&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SOL-USDC&interval=1d&start_time=1792022400000&end_time=17959104000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=CHIP&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SPCX&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=DRAM&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=PONS&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=USELESS&interval=1d&start_time=1792022400000&end_time=179591040000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=META&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XTEN&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ANT&interval=1d&start_time=1792022400000&end_time=1795910400000 -> HTTP 429
+N18: ok
+  FAIL https://ajax.luno.com/ajax/1/charts_candles?pair=POLMYR&since=1792022400&duration=86400 -> HTTP 400
+N19: ok
+{
+ "start": "2026-11-15",
+ "today": "2026-11-29",
+ "health": {
+  "N10 wick paper (#389 S2c)": "31 fills since 2026-11-15; mean net -2.41%; paper P&L $-1,113; new today 31",
+  "N10b wick paper (#520 S2c)": "14 fills since 2026-11-15; mean net -3.59%",
+  "N10c minute check": "15 fills checked; minute-confirmed with >= 10x size below bid: 93% (bar 75%)",
+  "N13 Aster listing paper (#541)": "0 trades",
+  "N13 Aster listing paper (#542)": "0 trades",
+  "N13 Aster new-perp wick paper (#536 S2c)": "2 fills since 2026-11-15; mean net -21.05%",
+  "N14 hourly cascade paper (#569 S2c)": "8 trades since 2026-11-15; mean net -1.07%",
+  "N15 Paradex wick paper (#636)": "2 fills since 2026-11-15; mean net 5.70%; paper P&L $5",
+  "N17 new-listing hourly bids (#682/#683)": "0 fills since 2026-11-15",
+  "N18 #529 other venues (NF35)": "345 fills since 2026-11-15; mean net 1.59%; by venue {'aster': 234, 'extended': 83, 'backpack': 12, 'pacifica': 8, 'dydx': 8}",
+  "N19 #529 on Luno MY (D5)": "6 fills since 2026-11-15; mean net 3.44%"
+ },
+ "errors": {},
+ "files": {
+  "aster_listing_paper.parquet": {
+   "rows": 0,
+   "columns": [
+    "idea",
+    "coin",
+    "entry",
+    "ret"
+   ],
+   "venues": null
+  },
+  "aster_new_paper.parquet": {
+   "rows": 2,
+   "columns": [
+    "coin",
+    "day",
+    "fill",
+    "close",
+    "ret",
+    "size"
+   ],
+   "venues": null
+  },
+  "dydx_529_orders.parquet": {
+   "rows": 3848,
+   "columns": [
+    "coin",
+    "day",
+    "n",
+    "prio"
+   ],
+   "venues": null
+  },
+  "hourly_cascade_paper.parquet": {
+   "rows": 8,
+   "columns": [
+    "coin",
+    "ts",
+    "ret",
+    "size"
+   ],
+   "venues": null
+  },
+  "luno_529_paper.parquet": {
+   "rows": 6,
+   "columns": [
+    "pair",
+    "day",
+    "rule",
+    "fill",
+    "ret",
+    "size",
+    "low",
+    "vol24h_usd_at_log"
+   ],
+   "venues": null
+  },
+  "new_listing_hourly_paper.parquet": {
+   "rows": 0,
+   "columns": [
+    "venue",
+    "coin",
+    "ts",
+    "ret683",
+    "ret682",
+    "size"
+   ],
+   "venues": {}
+  },
+  "nf35_529_paper.parquet": {
+   "rows": 345,
+   "columns": [
+    "venue",
+    "coin",
+    "day",
+    "rule",
+    "fill",
+    "ret",
+    "size",
+    "low"
+   ],
+   "venues": {
+    "aster": 234,
+    "extended": 83,
+    "backpack": 12,
+    "pacifica": 8,
+    "dydx": 8
+   }
+  },
+  "paradex_wick_paper.parquet": {
+   "rows": 2,
+   "columns": [
+    "coin",
+    "day",
+    "fill",
+    "close",
+    "ret",
+    "ret_stress",
+    "size"
+   ],
+   "venues": null
+  },
+  "wick520_paper.parquet": {
+   "rows": 14,
+   "columns": [
+    "coin",
+    "day",
+    "level",
+    "fill",
+    "close",
+    "ret",
+    "size",
+    "ret522"
+   ],
+   "venues": null
+  },
+  "wick_minute_check.parquet": {
+   "rows": 15,
+   "columns": [
+    "coin",
+    "day",
+    "rule",
+    "level",
+    "size",
+    "minutes_through",
+    "vol_below_usd",
+    "min_low",
+    "confirmed",
+    "first_touch",
+    "checked"
+   ],
+   "venues": null
+  },
+  "wick_paper.parquet": {
+   "rows": 31,
+   "columns": [
+    "coin",
+    "day",
+    "level",
+    "fill",
+    "close",
+    "ret",
+    "size"
+   ],
+   "venues": null
+  }
+ }
+}
+=== uradardry done in 1520s  ok 0 fail 0
