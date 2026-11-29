@@ -150,3 +150,26 @@ launch, so the bar is judged with locked tokens valued at **zero**, as the "repo
   - jurisdictions;
   - the same pre-market filter (≥ 1.5× the sale price) at commitment.
 - **No backtest:** too few precedents (Plasma; MegaETH's pre-deposit was refunded) and no free per-deposit data.
+
+## Addendum 2 (2026-11-29): what the 2025 sales' terms said about hedging, and a crowding warning
+(Third-party and official FAQ pages; the full sale-terms documents were not retrievable here.)
+
+| Sale | Hedging / short restriction found? | Other relevant term | Variant that would have been allowed |
+|---|---|---|---|
+| Plasma (XPL, Sonar) | **none found** in the FAQ or public terms (KYC, jurisdictions, non-US unlocked at launch) | prohibited: UK, CN, CU, IR, RU, SY, KP, UA; Malaysia eligible | #750/#752 (hedge), subject to the full terms |
+| Monad (MON, Coinbase) | none found | **anti-flipping:** selling soon after buying can reduce future allocations | #751 carries a future-allocation cost; Malaysia likely ineligible anyway |
+| MegaETH (MEGA, Sonar) | **yes:** lock-up tranche barred from hedging; public "hedge" talk led to revocation | lock-up option gave a 10% discount | no-lock tranche: unclear, so treated as prohibited → #751 only |
+| pump.fun (PUMP) | none found | US/UK excluded; first-come | #750/#752, subject to the full terms |
+| WLFI | not checked (80% locked) | 20% unlocked 2025-09-01 | — |
+
+**Effect:**
+- The **hedgeable** set is about PUMP + XPL (+ WLFI's unlocked share): cost-lock #752 gives +$706, +$22,862 and +$3,928 per $1,000.
+- MEGA and MON fall back to #751 (+$672, +$231).
+- The Stage 1 conclusion is unchanged: worth pursuing, with the per-sale terms check of addendum 1.
+
+**Crowding warning:**
+- The hedged-sale trade is now publicly promoted ("the 4× market-neutral trade everyone's missing", Cryptonary, on MegaETH).
+- If many buyers hedge, the pre-market premium over the sale price should shrink, and issuers may add no-hedge clauses (as MegaETH
+  did).
+- The Stage 2 log therefore records the **premium at commitment** for each new sale. If the median premium falls below 1.5× over
+  the first 5 logged sales, the edge is declared crowded.
