@@ -1,0 +1,8 @@
+Topstep 50K Consistency path, 118 monthly starts 2016-01..2025-10 (real-time loss-limit model, $900 risk)
+   budget $  850: enough for 46% of starts
+   budget $1,000: enough for 52% of starts
+   budget $1,500: enough for 69% of starts
+   budget $2,000: enough for 78% of starts
+   budget $2,800: enough for 90% of starts
+   budget $3,900: enough for 100% of starts
+   starts 2023-01..2025-10 only (34): budget $850 enough for 79%; deepest loss median $-438, worst $-1,088

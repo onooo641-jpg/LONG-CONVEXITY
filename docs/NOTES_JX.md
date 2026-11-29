@@ -1099,3 +1099,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - At the plan's $900 risk, the log restates to +$7,710 in total. These are trading P&L figures, not prop payouts.
   - Source: `docs/jx_runs/forward_log_20261129.txt`. A dry-run re-run added no trades and gave the same total.
 - **Not the friend's live fills.** Those come from `scripts/export_live_trades.py` once he pushes `data/live/`.
+
+## 2026-11-29 — Is $850 enough to start one Topstep 50K? (ledger B850)
+- **Coverage:** $850 covers **46%** of the 118 historical monthly starts (2016–25), and **79% of the 2023–25 starts**, where the deepest
+  loss had a median of −$438 and a worst of −$1,088. $2,800 covers 90%.
+- **Suggested plan-level stop:** if spending reaches $850 with no payout yet, pause and review before adding money. The model's typical
+  first payout comes after a median of ~132 days.
+- **Approval emails** (risk 1) are ready in `docs/EMAILS_PROP_APPROVAL.md` for Topstep and Lucid. They cover automation, a strategy
+  written by a friend, two people on one strategy or household, and Malaysia eligibility.
