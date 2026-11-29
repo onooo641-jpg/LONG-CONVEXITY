@@ -29,7 +29,7 @@ Sign in Start
 Payout Transparency
 We send USDT payouts on Tron or Solana and USDC payouts on Solana or Arbitrum. The ones we publish for verification are the Solana payouts, with public transaction links you can check yourself. Traders can hide their name and transaction id in the user account.
 Total Paid to Traders
-$9,760,518
+$9,766,063
 Profit-split payouts to funded traders since 2023.
 On-Chain Payouts
 $1,773,571
@@ -42,7 +42,7 @@ Average Payout
 $1,520
 Average amount received per payout across all funded traders.
 Paid in the Last 30 Days
-$459,286
+$464,830
 Sent to funded traders in the last 30 days.
 Avg. Payout Processing Time
 15h 54m
@@ -58,20 +58,20 @@ Cumulative Daily
 7d 30d 90d All
 Payouts to funded traders over time.
 Total Paid
-$9,760,518
+$9,766,063
 Verify Payouts
 Payouts sent on Solana carry a public transaction id.
 Time Network TXID Amount Verify
-10 hours ago Solana 4Fueqb…2QUKxA $1,200.00 Solscan
-10 hours ago Solana 3hcLk4…kFmAVA $896.65 Solscan
-10 hours ago Solana Yj4SXZ…eGpNc6 $1,369.00 Solscan
-10 hours ago Solana 28NXJz…wLVWZZ $184.74 Solscan
-10 hours ago Solana 2xXZ3H…ZEB1Cp $811.43 Solscan
-10 hours ago Solana 5Hxjqn…TbEh8k $107.72 Solscan
-10 hours ago Solana 2YWaVa…KhxWPY $1,040.67 Solscan
-10 hours ago Solana 5NxMRZ…dj1P5p $189.58 Solscan
-10 hours ago Solana hSGigp…2SqXbs $37.47 Solscan
-10 hours ago Solana 4RAqRL…RTSf2g $133.00 Solscan
+15 hours ago Solana 4Fueqb…2QUKxA $1,200.00 Solscan
+15 hours ago Solana 3hcLk4…kFmAVA $896.65 Solscan
+15 hours ago Solana Yj4SXZ…eGpNc6 $1,369.00 Solscan
+15 hours ago Solana 28NXJz…wLVWZZ $184.74 Solscan
+15 hours ago Solana 2xXZ3H…ZEB1Cp $811.43 Solscan
+15 hours ago Solana 5Hxjqn…TbEh8k $107.72 Solscan
+15 hours ago Solana 2YWaVa…KhxWPY $1,040.67 Solscan
+15 hours ago Solana 5NxMRZ…dj1P5p $189.58 Solscan
+15 hours ago Solana hSGigp…2SqXbs $37.47 Solscan
+15 hours ago Solana 4RAqRL…RTSf2g $133.00 Solscan
 Page 1 of 232 Previous Next
 On-Chain Wallets
 Wallet
