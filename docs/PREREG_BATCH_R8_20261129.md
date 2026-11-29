@@ -28,3 +28,17 @@ Also reported:
 - by year.
 
 **Script/output:** `scripts/batch_r8_20261129.py` → `docs/jx_runs/batch_r8_20261129.txt`, re-run identical.
+
+## Result (2026-11-29; `docs/jx_runs/batch_r8_20261129.txt`, re-run identical): **FILLS ARE REAL**
+- All 3,000 sampled fills have minute data.
+- **Volume at or below the bid ≥ 10 × the fill size on 100%.** The median is **$4.06M**, the 5th percentile 119 × size, and the
+  minimum 12 × size.
+- **Duration:** the median fill had price ≥ 0.5% through the bid for **37 minutes**. Only 14% were one-minute wicks.
+- **Return:** mean of real fills +3.64% (t 13.3). Every year 2023–26 is positive (+4.2%, +6.9%, +2.1%, +3.1%).
+
+**Honest note on the "minute-confirmed" measure:** Binance's daily low is built from the same trades as its minute bars, so
+confirmation is automatic there (100% by construction). **The informative measures are the volume at/below the bid and the
+minutes-through, and both pass with a wide margin.** On Hyperliquid the N10c forward check applies the same test to live fills.
+
+**Reading:** the backtest's fill assumption is not riding on stray prints. #529's fills on Binance 2023–26 had deep, lasting volume
+at the bid. Together with R1/R2/R6/R7 and S2d, the remaining gate is the HL forward test.
