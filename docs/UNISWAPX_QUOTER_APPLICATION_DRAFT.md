@@ -1,7 +1,7 @@
 # UniswapX quoter application — draft (not sent; Jx decides)
 
-**Where it goes:** Uniswap Labs' UniswapX quoter / filler intake (the "become a quoter" form linked from the UniswapX docs, or the
-UniswapX team's contact listed there). Fill in the bracketed parts. Keep it short; they mostly want to know you can quote reliably.
+**Where it goes:** the intake form at **https://developers.uniswap.org/quoter** (questions: quoters@uniswap.org), per Uniswap's
+"become a quoter" page (Uniswap/docs on GitHub, read 2026-11-29). Fill in the bracketed parts. Keep it short; they mostly want to know you can quote reliably.
 
 ---
 
@@ -30,5 +30,11 @@ Thanks,
 **Before sending (checklist):**
 1. Decide whether to apply as an individual or a company (the form may ask; CoW needed a company, UniswapX may not).
 2. A filler wallet with a little ETH on Arbitrum for gas.
-3. Be ready to deploy the executor contract and quote server if they reply yes (est. 1–2 weeks of build; not started).
+3. **Built 2026-11-29 (not deployed):**
+   - quote server `tools/uniswapx_quoter/server.py`: spec request/response, 204 rules, circuit breaker, 350 ms budget, paper mode
+     default; tests in `tests/test_uniswapx_quoter.py`;
+   - executor contract `contracts/src/UniswapXExecutor.sol`: 6 mock Foundry tests pass in CI
+     (`docs/jx_runs/uniswapx_executor_test.txt`), including the callback-selector match.
+   - **Still to do after approval:** an Arbitrum fork test against the real V3 Dutch reactor
+     (0xB274d5F4b833b61B340b654d600A864fB604a87c), deployment from Jx's wallet, and the beta (≥ 5 exclusive fills).
 4. Expect questions on latency: our 36-hour test measured price, not speed.
