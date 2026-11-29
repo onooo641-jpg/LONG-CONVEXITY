@@ -1,0 +1,30 @@
+#767 #636 Paradex wick bids (2024-02..2026-10)
+   base: fills 210, mean +5.84%, $4,649/yr
+   S5: fills 162, mean +5.27%, $3,429/yr
+   VERDICT ROBUST (S5 $3,429/yr = 74% of base)
+
+#768 #683 Binance new-listing first-72h hourly bids (listings 2023-06..2026-10)
+   base: fills 2054, mean +0.46%, $4,154/yr
+   harsh: fills 1636, mean -0.51%, $-3,686/yr
+   VERDICT NOT ROBUST (harsh = -89% of base)
+
+#769 #529 rule on dYdX and Aster vs HL #529 (2024-02..2026-10)
+   dydx: base fills 3318, mean +6.90%, $33,417/yr | S5 fills 2714, mean +7.23% -> ROBUST (S5 $27,698/yr = 83% of base)
+   aster: base fills 4143, mean +2.76%, $33,843/yr | S5 fills 3346, mean +1.46% -> NOT ROBUST (S5 $13,732/yr = 41% of base)
+   daily P&L correlation HL vs dydx: 0.25 over 813 active days
+   daily P&L correlation HL vs aster: 0.30 over 731 active days
+
+#770 combined book (monthly P&L)
+   base: months 33, mean $8,886/month ($106,633/yr), worst month $616 (2025-05), losing months 0%, max drawdown $0
+      by book $/yr: HL #529 $29,831, dydx #529 $33,402, aster #529 $33,828, #636 Paradex $4,647, #683 new listings $4,925
+   S5: months 33, mean $4,651/month ($55,813/yr), worst month $-4,844 (2026-06), losing months 9%, max drawdown $-4,844
+      by book $/yr: HL #529 $15,111, dydx #529 $27,686, aster #529 $13,726, #636 Paradex $3,427, #683 new listings $-4,136
+      monthly correlation matrix (S5):
+                         HL #529  dydx #529  aster #529  #636 Paradex  #683 new listings
+      HL #529               1.00      -0.04        0.11          0.30               0.00
+      dydx #529            -0.04       1.00        0.14          0.08              -0.32
+      aster #529            0.11       0.14        1.00          0.13              -0.05
+      #636 Paradex          0.30       0.08        0.13          1.00              -0.01
+      #683 new listings     0.00      -0.32       -0.05         -0.01               1.00
+
+   pots: HL $15K + dYdX $15K + Aster $15K (#529 pots); #636 and #683 use per-fill caps ($1,500) without a pot
