@@ -1,0 +1,10 @@
+UniswapX multi-source quoter benchmark (Arbitrum) - written 2026-11-29 18:46:44 UTC
+hours 5.50; orders seen 16; filled 16; filled with a quote 16; polls 16
+competitive share: budget (best of sources <= 350 ms) 75.0% vs Kyber-only 68.8%
+median gap vs winner: budget 5.4 bps, Kyber-only 3.9 bps
+budget-quote latency p50 240 ms, p95 282 ms; polls with a budget quote 100.0%
+budget wins by source: {'paraswap': 5, 'kyber': 7}
+per-source answers: kyber ok 16 (median 250 ms), err 0; odos ok 0 (median nan ms), err 16; paraswap ok 9 (median 31 ms), err 7; openocean ok 11 (median 659 ms), err 5
+per-source first errors: kyber: -; odos: HTTP 530 {"type":"https://developers.cloudflare.com/support/troubleshooting/http; paraswap: TimeoutError; openocean: None
+paper profit (budget, competitive orders) annualised $108,387/yr; volume measured $25,707
+VERDICT not yet (16 < 150 filled orders with a quote)
