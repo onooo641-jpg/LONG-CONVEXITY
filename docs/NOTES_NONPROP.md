@@ -566,6 +566,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-29 — Batch NF45: Bittensor mining is winner-take-most (KILL)
+- The median subnet pays 1% of its miners. Only SN5 and SN31 would pay a 25th-percentile newcomer more than a cheap server costs.
+
 ## 2026-11-29 — Batch R7: #529 scales roughly linearly to about $60K on HL (backtest + wick-depth check)
 - Harsh fills: about 100–110% a year on the pot ($15K → $16K/yr, $30K → $32K/yr, $60K → $61K/yr). Worst month is about −12% of the
   pot.

@@ -39,3 +39,18 @@
   they churn.
 
 **Script/output:** `scripts/batch_nf45_20261129.py` → `docs/jx_runs/batch_nf45_20261129.txt`, re-run identical.
+
+## Result (2026-11-29 snapshot; `docs/jx_runs/batch_nf45_20261129.txt`, re-run identical): **KILL (Stage 1)**
+- 128 subnets, 32,451 UIDs, TAO $181.16.
+- **Units check:** the median subnet's total UID emission is 5,904 alpha/day = 82% (miners + validators) × 7,200 alpha/day. So
+  emissions are alpha per tempo, as assumed.
+- **#760 ($150/month server):** only **2** subnets give a 25th-percentile newcomer ≥ $100/month net (needed 3):
+  - SN5: p25 $18.5/day → +$354/month;
+  - SN31: $10.8/day, flat payouts, but median tenure only 2.6 days → +$108/month.
+- **#761 ($600/month GPU server):** **0** subnets.
+- **#762:** the median subnet pays **1%** of its miners anything (Gini 0.98); 105 of 126 subnets pay fewer than half of their
+  miners.
+- **Reading:** subnet mining is winner-take-most. The protocol subsidy goes to the few miners that win each subnet's task. A
+  newcomer without a competitive model earns about nothing.
+- SN5 is the only subnet with a broad payout curve (p25 $18.5, median $25, p75 $34/day). Its task would need a desk check, but one
+  subnet alone does not meet the registered bar.
