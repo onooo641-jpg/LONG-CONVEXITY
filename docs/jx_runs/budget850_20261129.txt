@@ -6,3 +6,7 @@ Topstep 50K Consistency path, 118 monthly starts 2016-01..2025-10 (real-time los
    budget $2,800: enough for 90% of starts
    budget $3,900: enough for 100% of starts
    starts 2023-01..2025-10 only (34): budget $850 enough for 79%; deepest loss median $-438, worst $-1,088
+
+How long $850 lasts (same 118 starts)
+   payout before $850 is spent: 52% of starts
+   starts that reach -$850: 64; days until then: median 189, 1 in 4 sooner than 132, fastest 81
