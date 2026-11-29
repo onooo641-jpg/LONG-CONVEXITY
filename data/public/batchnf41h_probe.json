@@ -1,0 +1,50 @@
+{
+ "dailyUUsdSpent": {
+  "status": 200,
+  "head": "{\"currentValue\": 11121773994.954102, \"compareValue\": 10840841779.439453, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 29653446.953293674}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 95430764.64897725}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 353551.6378041506}, {\"date\": \"2021"
+ },
+ "dailyUAktSpent": {
+  "status": 200,
+  "head": "{\"currentValue\": 0, \"compareValue\": 0, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 5365976}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 15765096}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 60400}, {\"date\": \"2021-03-11T00:00:00.000Z\", \"value\": 1844000}, {\"date\": \"2021-03-12T00:"
+ },
+ "dailyUUsdcSpent": {
+  "status": 200,
+  "head": "{\"currentValue\": 11121773994.954102, \"compareValue\": 10840841779.439453, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-11T00:00:00.000Z\", \"value\": 0}, {\"date\": \"202"
+ },
+ "activeGPU": {
+  "status": 200,
+  "head": "{\"currentValue\": 252, \"compareValue\": 265, \"snapshots\": [{\"date\": \"2023-08-31T00:00:00.000Z\", \"value\": 1}, {\"date\": \"2023-09-01T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2023-09-02T00:00:00.000Z\", \"value\": 1}, {\"date\": \"2023-09-03T00:00:00.000Z\", \"value\": 8}, {\"date\": \"2023-09-04T00:00:00.000Z\", \"value"
+ },
+ "activeCPU": {
+  "status": 200,
+  "head": "{\"currentValue\": 4218425, \"compareValue\": 3903125, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 200}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-11T00:00:00.000Z\", \"value\": 200}, {\"date\": \"2021-03-12T00:00:00.0"
+ },
+ "dailyLeaseCount": {
+  "status": 200,
+  "head": "{\"currentValue\": 383, \"compareValue\": 962, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 3}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 5}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 1}, {\"date\": \"2021-03-11T00:00:00.000Z\", \"value\": 3}, {\"date\": \"2021-03-12T00:00:00.000Z\", \"value"
+ },
+ "activeLeaseCount": {
+  "status": 200,
+  "head": "{\"currentValue\": 683, \"compareValue\": 700, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 2}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2021-03-11T00:00:00.000Z\", \"value\": 2}, {\"date\": \"2021-03-12T00:00:00.000Z\", \"value"
+ },
+ "gpuUtilization": {
+  "status": 200,
+  "head": "{\"currentValue\": 64.14, \"compareValue\": 64.21, \"snapshots\": [{\"date\": \"2024-02-20T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2024-02-21T00:00:00.000Z\", \"value\": 8.33}, {\"date\": \"2024-02-22T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2024-02-23T00:00:00.000Z\", \"value\": 0}, {\"date\": \"2024-02-24T00:00:00.000Z\","
+ },
+ "totalUUsdSpent": {
+  "status": 200,
+  "head": "{\"currentValue\": 6793756528680.573, \"compareValue\": 6782634754685.619, \"snapshots\": [{\"date\": \"2021-03-08T00:00:00.000Z\", \"value\": 29653446.953293674}, {\"date\": \"2021-03-09T00:00:00.000Z\", \"value\": 125084211.60227093}, {\"date\": \"2021-03-10T00:00:00.000Z\", \"value\": 125437763.24007508}, {\"date\": \"2021"
+ },
+ "gpu-prices-history": {
+  "status": 404,
+  "head": "None"
+ },
+ "gpu-prices?history=true": {
+  "status": 200,
+  "head": "{\"availability\": {\"total\": 398, \"available\": 142}, \"models\": [{\"vendor\": \"nvidia\", \"model\": \"a100\", \"ram\": \"40Gi\", \"interface\": \"SXM4\", \"availability\": {\"total\": 1, \"available\": 1}, \"providerAvailability\": {\"total\": 1, \"available\": 1}, \"price\": {\"currency\": \"USD\", \"min\": 0.84, \"max\": 0.84, \"avg\": 0."
+ },
+ "network-capacity/history": {
+  "status": 404,
+  "head": "None"
+ }
+}
