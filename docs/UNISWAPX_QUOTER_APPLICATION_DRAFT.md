@@ -38,3 +38,17 @@ Thanks,
    - **Still to do after approval:** an Arbitrum fork test against the real V3 Dutch reactor
      (0xB274d5F4b833b61B340b654d600A864fB604a87c), deployment from Jx's wallet, and the beta (≥ 5 exclusive fills).
 4. Expect questions on latency: our 36-hour test measured price, not speed.
+
+## Intake form answers (form seen 2026-11-29; personal fields left for Jx, never committed)
+- **Company name:** no company exists. Give a trading name **and say "individual / sole trader"**; do not claim an incorporated company.
+- **Where based:** Malaysia.
+- **Wallet address:** a new dedicated Arbitrum filler wallet, used only for this. Never share its seed.
+- **GitHub handle:** the repo is public, so they can see the executor and server code.
+- **90%+ fill-rate commitment:** **Yes.** We quote only routes we can fill atomically, quotes carry a safety margin, and a circuit
+  breaker stops quoting after misses.
+- **On-chain experience:** see the template below.
+- **Capital:** an amount Jx really has. Fills are atomic through on-chain routes, so capital covers gas plus a small buffer.
+- **Max swap size:** 25,000 USDC to start (beta), to raise after a clean fill record.
+- **Pairs:** about 10–15 (Arbitrum majors and stables).
+- **Asset mix:** about 60% ETH/WETH–stable, 25% stable–stable (USDC/USDT/DAI), 15% WBTC and ARB.
+- **Other RFQ systems:** none yet (truthful). A CoW Protocol solver application is pending.
