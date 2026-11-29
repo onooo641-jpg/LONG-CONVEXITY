@@ -1,0 +1,30 @@
+# PREREG Batch NF49 #779 (2026-11-29): #529 on Drift and edgeX (liquidation-engine perp venues never tested)
+
+**Why** (`docs/REEVALUATION_20261129.md`):
+- #529 works where the forced seller is a liquidation engine.
+- Drift (Solana) and edgeX are order-book perp venues with liquidation engines. Neither has been tested, for lack of data (NF14).
+- Lighter is excluded: its candle API refuses GitHub's US servers (HTTP 403), and we do not work around geoblocks.
+
+**Stage 0 (probe job `unf49probe`), before any price is read:**
+- (a) Do public daily candles exist with the full history?
+- (b) What do the terms say about restricted jurisdictions, including Malaysia?
+- (c) Are bots allowed (public API)?
+
+A venue fails Stage 0 if it has no usable history or if its terms exclude Malaysia.
+
+**Rule:** if Stage 0 passes, the same as R9's #529 venue test (`scripts/batch_r9_20261129.py` `f529`):
+- **Costs:** (0.02%, 0.05%) per side;
+- **Harsh case:** 2% through, costs × 3.
+- $15K pot, per-fill cap $1,500, 1% of volume.
+
+**Stages:**
+- **Stage 1:** the first half of each venue's history (kill-only: harsh mean ≤ 0 with n ≥ 30).
+- **Stage 2:** the second half.
+- **PASS** needs all of:
+  - n ≥ 30;
+  - harsh mean ≥ +0.3%;
+  - t ≥ 2;
+  - ≥ $3,000/yr;
+  - positive without the best day;
+  - harsh ≥ 50% of base (R9's robustness bar).
+- A pass goes to a forward log (N18) and a minute-level check before money.

@@ -5369,3 +5369,40 @@ def job_ubatchnf48():
     print(f"  done: found {found}, missing {miss}, bars {len(rows)}", flush=True)
     save("batchnf48_bursa_1d.parquet", pd.DataFrame(rows))
     save("batchnf48_bursa_events.parquet", pd.DataFrame(ev))
+
+
+def job_unf49probe():
+    """NF49 Stage 0: Drift and edgeX public market lists + one daily-candle request per endpoint variant; terms pages (text) for
+    restricted countries. Saves raw snippets to batchnf49_probe.json."""
+    import re
+    out = {}
+
+    def grab(k, u, body=None):
+        st, d = req(u, body, 30, {"Accept": "application/json"})
+        out[k] = {"url": u, "status": st, "snippet": (json.dumps(d) if not isinstance(d, str) else d)[:3000] if d is not None else None}
+        return d
+
+    grab("drift_markets", "https://data.api.drift.trade/stats/markets")
+    grab("drift_contracts", "https://data.api.drift.trade/contracts")
+    for v in ("https://data.api.drift.trade/market/SOL-PERP/candles/D?limit=500",
+              "https://data.api.drift.trade/market/SOL-PERP/candles/1D?limit=500",
+              "https://data.api.drift.trade/candles?marketName=SOL-PERP&resolution=D&limit=500"):
+        grab("drift_candles " + v.split("drift.trade")[1][:60], v)
+    meta = grab("edgex_meta", "https://pro.edgex.exchange/api/v1/public/meta/getMetaData")
+    cid = None
+    try:
+        cl = ((meta or {}).get("data") or {}).get("contractList") or []
+        cid = next((c.get("contractId") for c in cl if str(c.get("contractName", "")).upper().startswith("SOL")), cl[0].get("contractId") if cl else None)
+        out["edgex_contract_count"] = len(cl)
+    except Exception as e:  # noqa: BLE001
+        out["edgex_meta_err"] = str(e)
+    for v in (f"https://pro.edgex.exchange/api/v1/public/quote/getKline?contractId={cid}&priceType=LAST_PRICE&klineType=DAY_1&size=500",
+              f"https://pro.edgex.exchange/api/v1/public/quote/getKline?contractId={cid}&klineType=DAY_1&size=500"):
+        grab("edgex_kline " + v.split("?")[1][:50], v)
+    for k, u in {"drift_terms": "https://docs.drift.trade/legal-and-regulations/terms-of-use",
+                 "edgex_terms": "https://www.edgex.exchange/terms-of-use"}.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
+        hits = [txt[max(0, m.start() - 300):m.start() + 500] for m in re.finditer(r"Malaysia|restricted (jurisdiction|territor|countr)|prohibited jurisdiction", txt, re.I)][:4]
+        out[k] = {"url": u, "status": st, "len": len(txt), "hits": hits}
+    save("batchnf49_probe.json", out)
