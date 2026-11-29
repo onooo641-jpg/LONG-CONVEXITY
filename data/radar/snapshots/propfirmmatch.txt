@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 6 min ago
+Data updated 12 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,7 +222,7 @@ Promo
 Actions
 Th
 The5ers
-100748
+100749
 4.7
 1452
 reviews
@@ -255,7 +255,7 @@ $400K
 Firm
 Aq
 AquaFunded
-17285
+17286
 4.4
 347
 reviews
@@ -325,7 +325,7 @@ Firm
 7
 To
 Top One Trader
-30427
+30428
 4.4
 240
 reviews
@@ -377,7 +377,7 @@ Firm
 10
 Cr
 Crypto Fund Trader
-39973
+39975
 4.1
 114
 reviews
