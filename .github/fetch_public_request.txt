@@ -1,2 +1,2 @@
-# Batch NF46: points campaigns TVL + prices
-ubatchnf46
+# NF46 second pass
+ubatchnf46b

@@ -2157,6 +2157,16 @@ def job_ubatchnf46():
 
 JOBS["ubatchnf46"] = job_ubatchnf46
 
+
+def job_ubatchnf46b():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ubatchnf46b as _j
+    _j()
+
+
+JOBS["ubatchnf46b"] = job_ubatchnf46b
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

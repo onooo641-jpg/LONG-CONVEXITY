@@ -4630,6 +4630,37 @@ def job_ubatchnf46():
     (OUT / "batchnf46_matches.json").write_text(json.dumps(matches, indent=1))
 
 
+def job_ubatchnf46b():
+    """NF46 second pass: CoinGecko search for each ticker's id (symbol match, largest market cap), price history via DefiLlama coins;
+    EigenLayer TVL under its slugs."""
+    J = {"Accept": "application/json"}
+    names = {"ENA": "ethena", "USUAL": "usual", "RESOLV": "resolv", "SPK": "spark", "ELX": "elixir", "HUMA": "huma finance",
+             "EIGEN": "eigenlayer", "ETHFI": "ether.fi", "REZ": "renzo", "PUFFER": "puffer", "SWELL": "swell", "SOLV": "solv protocol",
+             "BARD": "lombard", "BABY": "babylon"}
+    ids, px_rows, tvl_rows = {}, [], []
+    for tk, q in names.items():
+        st, d = req(f"https://api.coingecko.com/api/v3/search?query={urllib.parse.quote(q)}", None, 60, J)
+        coins = (d or {}).get("coins", []) if isinstance(d, dict) else []
+        cand = [c for c in coins if str(c.get("symbol", "")).upper() == tk]
+        cand.sort(key=lambda c: c.get("market_cap_rank") or 10**9)
+        ids[tk] = cand[0]["id"] if cand else None
+        time.sleep(7)
+        if ids[tk]:
+            st, d = req(f"https://coins.llama.fi/chart/coingecko:{ids[tk]}?start=1704067200&span=1100&period=1d", None, 120, J)
+            for x in (((d or {}).get("coins") or {}).get(f"coingecko:{ids[tk]}") or {}).get("prices", []) if isinstance(d, dict) else []:
+                px_rows.append((tk, ids[tk], int(x.get("timestamp", 0)), float(x.get("price", 0) or 0)))
+            time.sleep(1)
+    for slug in ("eigenlayer", "eigencloud", "eigenlayer-restaking"):
+        st, d = req(f"https://api.llama.fi/protocol/{slug}", None, 120, J)
+        for x in (d or {}).get("tvl", []) if isinstance(d, dict) else []:
+            tvl_rows.append(("EIGEN", slug, int(x.get("date", 0)), float(x.get("totalLiquidityUSD", 0) or 0)))
+        time.sleep(1)
+    save("batchnf46b_px.parquet", pd.DataFrame(px_rows, columns=["ticker", "gecko_id", "t", "price"]))
+    save("batchnf46b_tvl.parquet", pd.DataFrame(tvl_rows, columns=["ticker", "slug", "t", "tvl"]))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf46b_ids.json").write_text(json.dumps(ids, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
