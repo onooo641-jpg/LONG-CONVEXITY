@@ -1,14 +1,15 @@
 Compiling 3 files with Solc 0.8.26
-Solc 0.8.26 finished in 345.23ms
+Solc 0.8.26 finished in 483.05ms
 Compiler run successful!
 
-Ran 6 tests for test/UniswapXExecutor.t.sol:UniswapXExecutorTest
+Ran 7 tests for test/UniswapXExecutor.t.sol:UniswapXExecutorTest
 [PASS] testCallbackSelectorMatchesUniswapX() (gas: 119)
-[PASS] testFillKeepsSurplus() (gas: 361479)
+[PASS] testFillKeepsSurplus() (gas: 361501)
 [PASS] testOnlyCaller() (gas: 40229)
 [PASS] testOnlyOwnerSweep() (gas: 32401)
 [PASS] testOnlyReactor() (gas: 39569)
+[PASS] testPythonCallbackEncodingDecodes() (gas: 2408)
 [PASS] testRouteShortfallReverts() (gas: 281496)
-Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 824.99µs (878.64µs CPU time)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 1.18ms (1.19ms CPU time)
 
-Ran 1 test suite in 4.76ms (824.99µs CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)
+Ran 1 test suite in 5.87ms (1.18ms CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)
