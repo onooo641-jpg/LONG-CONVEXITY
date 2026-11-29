@@ -32,3 +32,19 @@
   - fill-days with < 1,300 minutes are marked "partial" and excluded;
   - a 170-minute time budget; fills not reached are reported as missing.
 - No rule or bar changes.
+
+## Result (2026-11-29, after addendum 1; `docs/jx_runs/batch_r10_20261129.txt`, re-run identical): **FILLS ARE REAL**
+- **Coverage:** 379 of 400 sampled fill-days had complete minute data; 21 partial days were excluded.
+- **Minute vs daily lows:** minute data matches the daily low (median gap 0.000%) on all of them.
+- **83%** were confirmed with volume at or below the bid ≥ 10 × the fill size (bar 75%).
+  - Median volume at/below the bid: **$2,769**.
+  - Median minutes through the bid: **177** (one-minute wicks 8%).
+- **Returns:**
+  - **real fills** n 314, mean **+8.03% (t 3.21)**, 71% of sample P&L;
+  - the rest n 65, mean +13.61%.
+- **Scaled:** S5 $27,698/yr × 71% ≈ **$19,626/yr** (bar $10,000).
+
+**Caveat (capacity):**
+- dYdX depth at the wick is small (median about $2.8K at or below the bid). Fill sizes are already small, because they are capped at
+  1% of the coin's daily volume; see the sample's fill-size median in the commit log.
+- dYdX #529 cannot be scaled up the way HL #529 can (R7). Treat about $15–20K/yr as its ceiling at the registered sizing.

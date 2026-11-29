@@ -26,8 +26,8 @@
 - `--paradex`: #636 bids on Paradex, daily bars from hourly klines.
 - `--newlistings`: #683 hourly bids for Hyperliquid perps listed less than 72 h ago. These need an hourly run.
 - `--pot N`: per-fill cap = pot ÷ 10.
-- `--dydx`: #529 on dYdX, which is **not** on the SC Malaysia alert list (R9: robust, $27.7K/yr under harsh fills; R10's minute-level
-  check pending).
+- `--dydx`: #529 on dYdX, which is **not** on the SC Malaysia alert list (R9: robust under harsh fills; R10: fills are real, about $19.6K/yr
+  counting real fills only; capacity limited, so do not scale it like HL).
 - `--no-hyperliquid`: skip Hyperliquid entirely.
 - All rules are tested against the backtests (`tests/test_wick529_planner.py`).
 
