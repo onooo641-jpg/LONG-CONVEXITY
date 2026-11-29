@@ -1,0 +1,5 @@
+fetch other index  run 46268829153  event push  2026-11-29T13:42:33Z
+NQ.v.0  ohlcv-1m  2026-10-29 -> 2026-11-29 (end exclusive)
+  quoted cost $0.1087  (cap $5.00)
+  --dry-run: stopping before download
+exit 0
