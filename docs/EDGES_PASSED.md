@@ -23,6 +23,25 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
 | 2 | **#529 on dYdX** (not on the SC list) | **~$10K** (R12: 100-order cap, real fills only) | R9 robust ($27.7K/yr uncapped); R10 83% fills real; R12 dYdX tier caps a $15K subaccount at 100 stateful orders | forward N18 (scored with the cap) | thin depth (median $2.8K at the bid); ~$16K needs 300 orders (unproven) |
 | 3 | **#636 wick bids on Paradex** | **~$3.4K** (fees charged; bot orders are "Pro") | R5 unseen 2024–26; R9 robust; R12 limits fit | forward N15 | small |
 
+### #529 capital and start risk (2026-11-29)
+- **Per year on the pot, harsh fills** (R13, Hyperliquid 2024–26; per-fill cap = pot ÷ 10):
+
+| Pot | Per year |
+|---|---|
+| $5K | ~$5.2K |
+| $10K | ~$10.2K |
+| $15K | ~$15.1K |
+
+  The return is about 100% at every size. Funding costs are being measured: R13 (b), pending.
+- **Money needed to start** (`docs/PREREG_529_START_RISK_20261129.md`, $15K pot):
+  - deepest drop below the start: 1 in 10 worse than −$3,150, worst −$7,423 (Binance 2020–26 path);
+  - 12-month result: losing in 4% of starts (worst −$993);
+  - **keep a reserve of ~20% of the pot.**
+- **Frictions checked (R13):**
+  - open-gap rejections: 1 fill of 3,125;
+  - delisted holds: 2 fills (−$0.3K/yr if counted at −50%);
+  - venue order limits: R12.
+
 **Running A together:** about **$28K/yr on ~$30K capital** (HL + dYdX + Paradex, separate accounts; monthly HL–dYdX correlation −0.04).
 Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #529, not extra income.
 

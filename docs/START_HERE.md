@@ -2,6 +2,12 @@
 
 **Passed and profitable non-prop edges on one page: `docs/EDGES_PASSED.md`.**
 
+**Decision 2026-11-29:** start **one Topstep 50K (Consistency path)** after a practice-account test. Bot on Jx's own PC with a UPS (no VPS).
+- Review point: $850 spent with no payout yet.
+- Topstep confirmed in writing: bots allowed in Combine/XFA, Malaysia eligible.
+- Live call-up risk is manageable at the official ~$40K-payout average (`docs/PREREG_TOPSTEP_CALLUP_20261129.md`).
+- Run one Topstep account at a time; any second account goes to Lucid.
+
 Plain-language guide. Sorted from "what makes money" to "what failed". Every number points to the file that explains it; every file in
 `docs/jx_runs/` is raw output of a script you can re-run; every standing figure has a row in `docs/FIGURES_LEDGER.md`. Test rules:
 `CLAUDE.md` and section 10.
