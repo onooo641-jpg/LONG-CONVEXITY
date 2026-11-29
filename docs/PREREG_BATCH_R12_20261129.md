@@ -76,3 +76,41 @@ Test: `test_cap_orders_keeps_whole_coins_by_volume`.
 **Consequence:** dYdX #529 on a $15K pot is about **$10K/yr** after the order limit and real-fill share, not $19.6K. Hyperliquid remains the
 main venue. A dYdX-only plan (the venue not on the SC list) needs about $30K across three subaccounts, or a short-term-order bot,
 to reach about $16K/yr (that is $22.6K × 0.71).
+
+## Addendum: facts verified live (2026-11-29, `data/public/batchr12_limits.json`, fetched by GitHub Actions)
+**dYdX mainnet chain state** (`dydx-rest.publicnode.com`, `/dydxprotocol/clob/equity_tier` and `/block_rate`):
+- **Stateful open orders by net collateral:** $20: 10; $100: 20; $1K: 40; **$10K: 100**; **$50K: 200**. These differ from the docs table
+  in the lower tiers.
+  - The registered K = 100 for a $15K subaccount is **confirmed**.
+  - The "cap 10" information line is moot. At $1K–10K the live cap is 40, which gives S5 $8,563/yr, or $6,080 after the real-fill share
+    (direct check, post-hoc information).
+  - A $50K subaccount gets 200.
+- **Short-term order tiers are still in the live config:** $10K: 200, $100K: 1,000. The docs say short-term tiers are "no longer in
+  effect", so it is unclear whether they are enforced.
+- **Block rate limits:** stateful orders 50 per 100 blocks; short-term orders + cancels 4,000 per 5 blocks.
+  - Placing 100 stateful orders takes about 200 blocks, a few minutes.
+  - Refreshing 200 short-term orders every ~20 blocks stays far inside 4,000 per 5 blocks.
+- **Rate limits are per account:** subaccounts share them. Equity tiers are per subaccount.
+- **Implication (not a pass; would need a forward test):** one $15K subaccount could hold 100 stateful + 200 short-term = 300 bids
+  with a bot that re-places the short-term ones. Post hoc, 300 slots gave S5 $22.6K/yr ≈ $16K/yr after the real-fill share.
+
+**Hyperliquid (official docs page, text fetched):** these figures are now verified.
+- 1 request per 1 USDC traded since address inception.
+- An initial buffer of 10,000 requests; when limited, 1 request per 10 s.
+- Cancels min(limit + 100,000, 2 × limit).
+- 1,000 open orders + 1 per $5M volume (maximum 5,000).
+- Sub-accounts count as separate users.
+- **The R12 HL stress model therefore used the verified rule. The HL PASS stands.**
+
+**Paradex (official "Retail and Pro Orders" page):** Retail vs Pro is set **per order by how it is submitted**.
+
+| | Standard API = Pro | Interactive token / UI = Retail |
+|---|---|---|
+| Fee schedule | Pro | Retail |
+| Speed bump | none | 300 ms |
+| Rate limits | 800/s | 3/s, 30/min, 300/hr, 1,000/24h |
+| RPI liquidity | no | yes |
+
+- **Consequence for #636:** an automated daily bot should be treated as **Pro (fees paid)**, because Retail is meant for UI and
+  interactive users. R9's harsh case already charged (0.02% + 0.05%) × 3 per fill, and #636 stayed ROBUST there. So the harsh R9
+  figure, not the zero-fee base, is the one to use for #636.

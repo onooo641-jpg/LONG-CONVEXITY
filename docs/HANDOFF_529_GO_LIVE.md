@@ -24,11 +24,11 @@
   machine with his API wallet key in environment variables, never committed.
 
 **Add-ons in the same planner (dry-run):**
-- `--paradex`: #636 bids on Paradex, daily bars from hourly klines.
+- `--paradex`: #636 bids on Paradex, daily bars from hourly klines. **Bot orders on Paradex are Pro orders (fees paid; R12 addendum)**: use R9's harsh #636 figure, not the zero-fee one.
 - `--newlistings`: #683 hourly bids for Hyperliquid perps listed less than 72 h ago. These need an hourly run.
 - `--pot N`: per-fill cap = pot ÷ 10.
 - `--dydx`: #529 on dYdX, which is **not** on the SC Malaysia alert list (R9: robust under harsh fills; R10: fills are real; **R12: the dYdX limit of 100
-  stateful orders per $10K–100K subaccount cuts it to about $10K/yr on a $15K pot**; ~$30K over three subaccounts restores ~$16K/yr).
+  stateful orders per $10K–100K subaccount cuts it to about $10K/yr on a $15K pot**; ~$30K over three subaccounts, or 100 stateful + 200 short-term orders re-placed by a bot, restores ~$16K/yr post hoc; live chain limits in the R12 addendum).
   The planner caps dYdX at `--dydx-max-orders` (default 100).
 - `--no-hyperliquid`: skip Hyperliquid entirely.
 - All rules are tested against the backtests (`tests/test_wick529_planner.py`).
