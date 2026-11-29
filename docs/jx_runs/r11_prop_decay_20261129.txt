@@ -1,0 +1,24 @@
+friend's NQ trades: 2185, mean gross $47.78/trade, mean net $-1.17/trade
+
+Topstep 50K Consistency path
+   full 2016-01..2026-10: net $39,949 (41 payouts)
+   2016-2019        : trades  777, net $      -3 = $     -1/yr (5 payouts)
+   2020-2022        : trades  624, net $   4,488 = $  1,497/yr (9 payouts)
+   2023-2026        : trades  784, net $  35,416 = $  9,246/yr (27 payouts)
+   recent 2024-2026 : trades  574, net $  20,181 = $  7,129/yr (17 payouts)
+   edge decay 25% (-$11.94/trade): net $  29,622 (35 payouts)
+   edge decay 50% (-$23.89/trade): net $  26,204 (33 payouts)
+   edge decay 100% (-$47.78/trade): net $  13,763 (26 payouts)
+   VERDICT NOT ROBUST (positive every era + recent window + at 25% decay)
+
+LucidDaily 50K ($85.40, intraday-funded)
+   full 2016-01..2026-10: net $30,467 (63 payouts)
+   2016-2019        : trades  777, net $   2,562 = $    641/yr (12 payouts)
+   2020-2022        : trades  624, net $   2,499 = $    833/yr (11 payouts)
+   2023-2026        : trades  784, net $  25,322 = $  6,611/yr (40 payouts)
+   recent 2024-2026 : trades  574, net $  16,622 = $  5,871/yr (27 payouts)
+   edge decay 25% (-$11.94/trade): net $  23,735 (55 payouts)
+   edge decay 50% (-$23.89/trade): net $  20,916 (53 payouts)
+   edge decay 100% (-$47.78/trade): net $   3,351 (33 payouts)
+   VERDICT ROBUST (positive every era + recent window + at 25% decay)
+
