@@ -3101,3 +3101,9 @@
 {"block_seen": 63692778, "chain": "base", "healed": true, "user": "0x7a5bb1ae3856f3247bac64a4571f54cb3173f014", "ver": 2, "wall": 1795928935.6397202}
 {"block_seen": 63697023, "chain": "base", "healed": true, "user": "0x5a082d0f4b862c77c8d503e0cb58c57a249e1dc1", "ver": 2, "wall": 1795929783.9976523}
 {"block_seen": 63699851, "chain": "base", "detect_ms": 7896, "hf": 0.9999818181818182, "n_ready": 63699885, "sim": {"bonus_oracle_usd": 1.0998280040000004e-06, "coll": "0x4200000000000000000000000000000000000006", "debt": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca", "debt_usd": 2.199656008e-05, "net_before_gas_usd": 9.888453599600001e-07, "ok": true, "premium_usd": 1.0998280040000001e-08, "proceeds_usd": 2.299640372e-05, "px_coll": 1644.38384926, "px_debt": 0.99984364, "route": "500", "seized_usd": 2.3096388084000002e-05, "user": "0x5a082d0f4b862c77c8d503e0cb58c57a249e1dc1"}, "user": "0x5a082d0f4b862c77c8d503e0cb58c57a249e1dc1", "ver": 2, "wall": 1795930353.42982}
+{"block_seen": 63703734, "chain": "base", "healed": true, "user": "0xb48df6885546a45cccd67b3bb552efd71dd18a9e", "ver": 2, "wall": 1795931130.2666593}
+{"block_seen": 63703734, "chain": "base", "healed": true, "user": "0xf6e82fd7323c6eddce41d8180cb0f2277a6925f2", "ver": 2, "wall": 1795931130.266823}
+{"block_seen": 63703734, "chain": "base", "healed": true, "user": "0x5a082d0f4b862c77c8d503e0cb58c57a249e1dc1", "ver": 2, "wall": 1795931130.2668808}
+{"block_seen": 63706310, "chain": "base", "healed": true, "user": "0xc4c4c7e08b73173df7b7bc0875b06f89f4a369c2", "ver": 2, "wall": 1795931641.3871}
+{"block_seen": 63706310, "chain": "base", "healed": true, "user": "0xfd2199b7d028b03d949a28a5ba588f2326f89b65", "ver": 2, "wall": 1795931641.3872674}
+{"block_seen": 63706310, "chain": "base", "healed": true, "user": "0x1941f179d5a824fc39426fba734c481748026904", "ver": 2, "wall": 1795931641.3873074}
