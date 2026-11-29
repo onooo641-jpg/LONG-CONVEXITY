@@ -24,28 +24,6 @@ All results occurred solely within a simulated environment and are not indicativ
 Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of what any other participant may expect. They are not a guarantee of future results, payout eligibility, or trading success. No compensation has been provided in connection with the testimonials presented herein.
 For additional program terms, eligibility, jurisdictional limitations, media disclaimers, program integrity rules, intellectual property terms, and full program performance information, see our Disclaimer and Terms .
 MyFunded Perpetuals is offered by Funding Perpetuals Holdings, Inc., a company separate from MyFunded Futures, LLC. MyFunded Futures' track record and performance history do not apply to MyFunded Perpetuals or its products.
-Legal
-Disclaimer
-Privacy Policy
-Terms
-Cancellation
-California Privacy Policy
-Job Applicant Privacy Policy
-Cookie Preferences
-About us
-Why Us
-Community
-Careers
-Testimonials
-How it works
-Learn How It Works
-More
-NinjaTrader
-Hyperprop
-Fintevo
-Blogs
-FAQ
-© 2023- 2026    MyFundedFutures. All rights reserved.
 RAPID Rapid Plan
 Trade fast. Get paid faster.
 Daily payouts. 90/10 split. Pass in as little as two days. Zero activation fees. The Rapid plan is built for active traders who don't want to wait on a payout window — or pay a fee to unlock the funded account they just earned.
@@ -126,14 +104,14 @@ See full rules
 No activation fee. No surprise unlocks. Cancel anytime.
 Real Recent Payouts
 Rapid Payout auto-approved
-485 ms
-$1,752.30
+1.4s
+$1,145.70
 Payout auto-approved
-434 ms
-$1,752.30
+374 ms
+$2,658.60
 Payout auto-approved
-381 ms
-$934.67
+410 ms
+$1,752.30
 Sample only. Not all payouts shown. Updates every 4 hours.
 Profit split 90%
 Payout cadence Daily
@@ -281,4 +259,26 @@ PRO
 Highest payout cap. Path to real capital.
 $90K–$150K sizes, up to $100K per payout, no daily loss limit, defined live transition.
 View Pro
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cancellation
+California Privacy Policy
+Job Applicant Privacy Policy
+Cookie Preferences
+About us
+Why Us
+Community
+Careers
+Testimonials
+How it works
+Learn How It Works
+More
+NinjaTrader
+Hyperprop
+Fintevo
+Blogs
+FAQ
+© 2023- 2026    MyFundedFutures. All rights reserved.
 Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures
