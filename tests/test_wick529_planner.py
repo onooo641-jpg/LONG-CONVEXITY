@@ -1,0 +1,55 @@
+"""The #529 planner's bid levels must equal the backtest's levels (scripts.batch_r1_20261128._fills) on historical HL candles."""
+from __future__ import annotations
+
+import importlib.util
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+PUB = ROOT / "data" / "public" / "uncharted_385_candles.parquet"
+
+
+def _planner():
+    spec = importlib.util.spec_from_file_location("planner", ROOT / "tools" / "wick529" / "planner.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+@pytest.mark.skipif(not PUB.exists(), reason="HL candles not on disk")
+def test_levels_match_backtest():
+    import scripts.batch_r1_20261128 as R1
+    import scripts.batch_wk_20261128 as WK
+
+    P = _planner()
+    hl = WK.load_hl("uncharted_385_candles", "coin")
+    coins = sorted(hl["coin"].unique())[:25]
+    sub = hl[hl["coin"].isin(coins)]
+    f = R1._fills(sub, "522", (0.0, 0.0), 0.005, 1.0)
+    f = f[f["day"] >= pd.Timestamp("2024-06-01", tz="UTC")].head(60)
+    assert len(f) > 10
+    low = sub.set_index(["coin", "day"])["l"]
+    checked = 0
+    for _, r in f.iterrows():
+        g = sub[sub["coin"] == r["coin"]].sort_values("day")
+        g = g[g["day"] < r["day"]]
+        bars = [(0, o, h, l, c, v) for o, h, l, c, v in zip(g["o"], g["h"], g["l"], g["c"], g["v"].astype(float))]
+        lv = P.levels(bars)
+        bt_level = float(low[(r["coin"], r["day"])]) / (1 - r["depth"])
+        assert lv is not None
+        assert np.isclose(lv["level522"], bt_level, rtol=1e-6), (r["coin"], r["day"], lv["level522"], bt_level)
+        checked += 1
+    assert checked > 10
+
+
+def test_order_set_rule():
+    P = _planner()
+    calm = [(0, 100, 101, 99, 100 + (i % 2) * 0.5, 1e6) for i in range(40)]
+    orders = P.plan_for("X", calm)
+    assert [o["rule"] for o in orders] == ["522"]  # 4 sigma clipped at 5% -> level522 above level389: one bid only
+    wild = [(0, 100, 130, 70, 100 * (1.12 if i % 2 else 0.9), 1e6) for i in range(40)]
+    orders = P.plan_for("Y", wild)
+    assert sorted(o["rule"] for o in orders) == ["389", "522"]  # 4 sigma > 15% -> both bids

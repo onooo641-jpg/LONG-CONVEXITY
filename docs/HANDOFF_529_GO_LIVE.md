@@ -1,0 +1,45 @@
+# #529 go-live kit (prepared 2026-11-29; nothing is live)
+
+**Edge:** resting bids under liquidation wicks on every Hyperliquid perp. Rules are in `docs/PREREG_BATCH_WK2_20261128.md`.
+
+**Evidence:**
+
+| Check | What it showed |
+|---|---|
+| R1 | harsh fills |
+| R2 | size vs wick volume |
+| R6 | 2025–26 crash era |
+| R7 | capacity: roughly linear to about $60K |
+| R8 | fills are real wicks: median $4M at the bid, 37 minutes through |
+| S2d | no margin reserved by resting orders |
+| D1/D4/D6 | 2018–23 eras and risk |
+
+**Remaining gate:** forward paper test, radar N10 + N10b + N10c (minute check), 2026-12-01 → 2027-01-26.
+
+**Tool:** `tools/wick529/planner.py`
+- **Dry run by default:** computes the day's exact bids from public data, with levels identical to the backtest (unit test
+  `tests/test_wick529_planner.py`).
+- `--live` is deliberately **not implemented**. It will be written only after N10 passes and Jx approves. It would run on Jx's own
+  machine with his API wallet key in environment variables, never committed.
+
+**Sizing (decide after the forward test):**
+
+| Pot (equity × leverage) | Harsh-fill backtest | Worst month |
+|---|---|---|
+| $15K | about $16K/yr | about −$1.8K |
+| $30K | about $32K/yr | about −$3.7K |
+| $60K | about $61K/yr | about −$7.3K |
+
+Set the per-fill cap to pot ÷ 10.
+
+**Mechanics for the live version (to build after the gate):**
+- **00:00:30 UTC:** cancel yesterday's unfilled bids (own orders only); place today's post-only bids from the planner.
+- **23:59:30 UTC:** market-close same-day (#389-only) positions, and positions whose #522 hold ends today.
+- **Pot control:** Hyperliquid rejects fills beyond margin. Set the account leverage so that equity × leverage = pot.
+- **Logging:** every order, fill and exit to CSV, compared with the N10 paper log.
+
+**Known risks:**
+- crash regimes (#389 alone lost in 2025-H2; #529 stayed positive);
+- squeeze-tail dependence of headline figures (use the robust figures above);
+- venue risk (Hyperliquid);
+- competition for the same wicks.
