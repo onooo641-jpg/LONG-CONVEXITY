@@ -1,0 +1,12 @@
+fetch other index  run 46269041777  event push  2026-11-29T13:45:02Z
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento.py:160: BentoWarning: The streaming request contained one or more days which have reduced quality: 2026-11-01 (degraded), 2026-11-08 (degraded), 2026-11-15 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = normalise(client.timeseries.get_range(**req).to_df())
+NQ.v.0  ohlcv-1m  2026-10-29 -> 2026-11-29 (end exclusive)
+  quoted cost $0.1087  (cap $1.00)
+  downloading ...
+  29,775 bars   2026-10-29 00:00:00+00:00 -> 2026-11-27 18:14:00+00:00
+verifying the overlap against data/processed/nq_1m.parquet ...
+  no /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet to compare against; skipping overlap check
+  no overlapping bars to check
+wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/raw/NQ_v_0_1m_2026-10-29_2026-11-29.parquet
+exit 0
