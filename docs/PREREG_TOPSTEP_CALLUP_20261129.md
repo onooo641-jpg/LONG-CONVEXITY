@@ -58,3 +58,32 @@ So the count is most likely **per trader**, not per XFA.
 ≥ $5,000.
 **Not modelled:** several Topstep accounts at once. A call-up closes them all together, so with k accounts the 3–5 payouts arrive
 about k times faster. Scaling Topstep beyond one account at a time is therefore not supported by this model.
+
+## Result of addendum 1 (trader-level count; re-run identical)
+| Call-up after (trader total) | Net | Share of baseline | Coin-flip median (positive) |
+|---|---|---|---|
+| 5 payouts | $27,320 | 68% | $3,438 (70%) |
+| 4 payouts | $23,479 | 59% | $2,735 (64%) |
+| **3 payouts** | **$19,303** | **48%** | **$1,896 (63%)** |
+
+**Verdict under the registered rule: NOT MANAGEABLE at 3 trader-level payouts** (48% < 50%; coin flip $1,896 < $5,000). Even at 5 payouts
+the coin flip ($3,438) misses the $5,000 bar.
+
+## Addendum 2 (2026-11-29, before running): the official page, fetched in full, uses dollars, not a payout count
+The current Topstep page "Live Funded Account Call Up and Call Down Process" (`data/public/topstep_live_pages.json`, job
+`utopsteplive`, fetched 2026-11-29) says:
+- "Traders with Topstep **average over $40k in lifetime payouts** before being called up to our Live program."
+- "100% of traders called to our Live program have taken a payout."
+- The review covers the whole trading profile; all transitions are discretionary.
+- "Can I decline ... and stay in my XFA? **No.**"
+- "When the call-up comes, **all Express Funded Accounts close**."
+- **Shoulder Tap:** a Live trader can be moved back to a simulated XFA that follows the standard XFA rules and pays out. The bot
+  could trade it again.
+- **Live starting balance:** 20% of the cumulative XFA balance, capped at the account size, with a minimum of $10,000.
+
+The "3rd–5th payout" sentence from the search snippets is **not on the current page**; it was probably older wording.
+
+**Run:** trader-level call-up when the trader's cash payouts since the last call-up reach **$10K, $20K or $40K** (new field
+`max_payout_usd_per_cycle`; the default reproduces earlier figures). Live income is still $0.
+**Decision rule (same bars, applied to the $40K case, i.e. the stated average):** net ≥ 50% of baseline **and** coin-flip median
+≥ $5,000. The $10K and $20K cases are stress cases, reported for information.

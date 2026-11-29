@@ -38,3 +38,12 @@ for n in (5, 4, 3):
     fl = np.array([recycle(flip(t, g, comm, rng.choice([-1, 1], len(t))), r, policy=A.pol(r))["net"] for _ in range(200)])
     print(f"   call-up after {n} payouts (trader){'':<8} net ${out['net']:>8,.0f} (${out['net'] / yrs:,.0f}/yr, {out['net'] / base:.0%} of baseline), "
           f"payouts {out['payouts']}, worst dip ${worst_dip(out):,.0f}; coin-flip median ${np.median(fl):,.0f}, positive {np.mean(fl > 0):.0%}")
+
+print("\nAddendum 2: call-up when the trader's cash payouts since the last call-up reach $X (official page: average over $40k lifetime)")
+for x in (40_000, 20_000, 10_000):
+    r = dc.replace(rules0, max_payout_usd_per_cycle=x)
+    out = recycle(t, r, policy=A.pol(r))
+    rng = np.random.default_rng(1)
+    fl = np.array([recycle(flip(t, g, comm, rng.choice([-1, 1], len(t))), r, policy=A.pol(r))["net"] for _ in range(200)])
+    print(f"   call-up at ${x:,} paid out{'':<12} net ${out['net']:>8,.0f} (${out['net'] / yrs:,.0f}/yr, {out['net'] / base:.0%} of baseline), "
+          f"payouts {out['payouts']}, worst dip ${worst_dip(out):,.0f}; coin-flip median ${np.median(fl):,.0f}, positive {np.mean(fl > 0):.0%}")

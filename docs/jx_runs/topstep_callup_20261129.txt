@@ -4,3 +4,8 @@ Topstep 50K Consistency path, real-time model, friend's NQ trades at $900, 2016-
    call-up after 3 payout(s)    net $  27,358 ($2,525/yr, 68% of baseline), payouts 37, worst dip $-3,862; coin-flip median $5,989, positive 76%
    call-up after 2 payout(s)    net $  23,176 ($2,139/yr, 58% of baseline), payouts 36, worst dip $-3,862; coin-flip median $2,187, positive 64%
    call-up after 1 payout(s)    net $   7,808 ($721/yr, 20% of baseline), payouts 27, worst dip $-3,862; coin-flip median $-4,366, positive 10%
+
+Addendum 1: trader-level count (payouts since the last call-up, across XFAs; all XFAs close at a call-up)
+   call-up after 5 payouts (trader)         net $  27,320 ($2,522/yr, 68% of baseline), payouts 37, worst dip $-3,862; coin-flip median $3,438, positive 70%
+   call-up after 4 payouts (trader)         net $  23,479 ($2,167/yr, 59% of baseline), payouts 36, worst dip $-3,862; coin-flip median $2,735, positive 64%
+   call-up after 3 payouts (trader)         net $  19,303 ($1,782/yr, 48% of baseline), payouts 33, worst dip $-3,862; coin-flip median $1,896, positive 63%

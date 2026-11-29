@@ -168,6 +168,9 @@ class XFARules:
     #: every XFA in the chain, the funded account ends (a call-up closes all Express accounts; the bot cannot trade Live, so
     #: Live income is counted as $0) and a new evaluation is bought. None = no call-up.
     max_payouts_per_cycle: int | None = None
+    #: Same, triggered by the trader's cash payouts (after split) since the last call-up reaching this many dollars
+    #: (Topstep's call-up page: called-up traders "average over $40k in lifetime payouts"). None = off.
+    max_payout_usd_per_cycle: float | None = None
     #: False = no funded scaling ladder: the evaluation's contract cap applies.
     funded_scaling: bool = True
     #: One-time pricing (Lucid): the first evaluation and every replacement
@@ -374,6 +377,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
     combine_busts = funded_busts = resets = activations = payouts = 0
     reactivations = 0
     cycle_payouts = 0  # payouts since the last Live call-up (max_payouts_per_cycle)
+    cycle_cash = 0.0  # trader's cash payouts since the last Live call-up (max_payout_usd_per_cycle)
     rebuys = 0  # funded accounts ended and replaced (one-time pricing)
     retired_combine = retired_funded = 0
     bust_streak = worst_streak = 0
@@ -561,9 +565,11 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             mark(exit_ts, "payout", at)
             account.n_payouts += 1
             cycle_payouts += 1
-            callup = rules.max_payouts_per_cycle is not None and cycle_payouts >= rules.max_payouts_per_cycle
+            cycle_cash += amount * rules.profit_split
+            callup = ((rules.max_payouts_per_cycle is not None and cycle_payouts >= rules.max_payouts_per_cycle)
+                      or (rules.max_payout_usd_per_cycle is not None and cycle_cash >= rules.max_payout_usd_per_cycle))
             if callup:
-                cycle_payouts = 0
+                cycle_payouts, cycle_cash = 0, 0.0
             if callup or (rules.max_payouts_per_xfa is not None
                           and account.n_payouts >= rules.max_payouts_per_xfa):
                 # The account ends after its last allowed payout (Lucid moves
