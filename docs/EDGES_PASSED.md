@@ -53,8 +53,8 @@ Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #5
 ## B. Passed, but small, overlapping or fragile (forward test only, no money yet)
 | Edge | Estimate | Why not in A |
 |---|---|---|
-| #569 hourly forced-flow bids on HL | ~$4.4K/yr (out of sample t 2.74) | not yet through the robustness track; forward N14 |
-| #536 new-listing wick bids (Aster/dYdX, first 30 days) | out of sample +1.74%/fill (t 2.29) | fragile: the top 10 fills are 109% of profit; forward N13 |
+| #569 hourly forced-flow bids on HL | ~$4.4K/yr (out of sample t 2.74) | **not durable** (D3: 2022 −0.30% on Binance 2020–23); forward N14 only |
+| #536 new-listing wick bids (Aster/dYdX, first 30 days) | out of sample +1.74%/fill (t 2.29) | fragile: the top 10 fills are 109% of profit; durable on Binance 2020–23 (D3) but not on 2018–19 spot (D4); forward N13 |
 | #555 Upbit panic-dump long | ~$3.9K/yr | small; forward N12b |
 
 ## C. Profitable, but only with approval or on events
