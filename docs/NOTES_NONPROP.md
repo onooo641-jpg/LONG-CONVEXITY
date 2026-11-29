@@ -714,3 +714,15 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   a median of 358 orders/day. That cuts dYdX #529 from ~$19.6K to **~$10K/yr**. Three $10K+ subaccounts (post-hoc: 300 orders, 81%)
   or short-term orders would be needed. The planner now enforces the cap.
 - **Paradex fits.** Details in `docs/PREREG_BATCH_R12_20261129.md`.
+
+## 2026-11-29 — CoW solver status (Jx joined the public "CoW Swap Solvers" Telegram, 723 members)
+- **Onboarding is still paused.** Teams are posting requests to join the shadow queue once it reopens (e.g. a new solver already live on
+  Base/BNB/Arbitrum, posted 11-25).
+- **A CoW team member answered "very soon" to whether CoW will run on Robinhood Chain** (11-29). A new chain could mean thinner solver
+  competition at first. This comes from a chat message; it is not an official announcement.
+- **Competition signal:** at least one other participant runs a UniswapX quoter and is expanding across chains and programs.
+- **Next steps:**
+  - Jx posts a queue request;
+  - we have no CoW solver engine yet. Build one only once onboarding reopens, since the shadow queue requires a working solver
+    endpoint;
+  - the reminder on 2026-12-15 stands.
