@@ -49,3 +49,25 @@ liquidations by banks, and abrupt penny-stock collapses. Bursa is regulated, loc
 ```
 uv run python -m scripts.batch_nf48_20261129 | tee docs/jx_runs/batch_nf48_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/batch_nf48_20261129.txt`, re-run identical): **FAIL (durability)**
+**Data:** 1,093 Bursa codes served by Yahoo, current listings only; 1,070 stocks with ≥ 60 bars; 10,413 corporate-action dates
+excluded.
+
+| | Fills | Mean | t | $/yr | Top-10 share |
+|---|---|---|---|---|---|
+| Stage 1 2015–21 (harsh) | 3,433 | +2.04% | 8.17 | $8,393 | — |
+| Stage 2 2022–26 (harsh) | 1,593 | +3.33% | 7.58 | $5,694 | 39% |
+| Base 2022–26 | 2,176 | +4.67% | — | $15,656 | — |
+
+- Stage 2 is positive without the best day ($5,266).
+- **By year (harsh mean):** 2015 +2.7%, 2016 +0.1%, **2017 −1.45%**, 2018 +0.9%, 2019 +7.1%, 2020 +1.6%, 2021 +2.7%, 2022 +8.8%,
+  2023 +6.0%, 2024 +0.4%, **2025 −2.52%**, 2026 −0.97%.
+- **Verdict:** two years with ≥ 20 fills fall below −1% (2017, 2025), so it **fails the pre-registered durability rule**. The edge is
+  concentrated in 2019–2023, and **2024–26 is negative**: it is fading, not structural.
+
+**Reading:**
+- Bursa forced selling paid well in the 2019–23 era of penny-stock collapses and share-pledge crashes.
+- The recent years are flat to negative under harsh fills.
+- The data favours survivors (only current listings), so the real result is worse.
+- Not pursued. No forward log, because the recent years are negative.

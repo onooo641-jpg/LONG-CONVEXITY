@@ -738,3 +738,8 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Same code on 2023–26:** +7.31% (t 5.23), which confirms the pipeline.
 - **Conclusion:** a regime bet, kept as a forward log only.
 - **Pattern across D12/D13:** only #529 (same-day or next-day exits) survives every regime. Multi-day directional holds do not.
+
+## 2026-11-29 — NF48: #529 on Bursa Malaysia stocks FAILS durability (#778)
+- **Strong overall:** Stage 2 harsh +3.33%/fill (t 7.58).
+- **Concentrated in 2019–23 and negative in 2025** (−2.52%); 2017 was also −1.45%.
+- **The edge is fading,** and the data only covers survivors. Not pursued.

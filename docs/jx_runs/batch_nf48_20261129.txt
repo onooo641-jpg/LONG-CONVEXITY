@@ -1,0 +1,17 @@
+NF48 #778: 1070 Bursa stocks with >= 60 bars, 2015-01-02..2026-11-27; corporate-action dates 10413
+   Stage 1 (2015-2021, harsh): fills 3433, mean +2.04% (t 8.17, win 48%), $8,393/yr, without best day $8,110/yr, top-10 19% of P&L, filled at a gap-down open 15%
+   Stage 2 (2022-2026, harsh): fills 1593, mean +3.33% (t 7.58, win 49%), $5,694/yr, without best day $5,266/yr, top-10 39% of P&L, filled at a gap-down open 14%
+   base case 2022-2026 (0.5% through, costs x1): fills 2176, mean +4.67% (t 13.98, win 57%), $15,656/yr, without best day $15,124/yr, top-10 14% of P&L, filled at a gap-down open 13%
+   2015 (harsh): fills 180, mean +2.66%, $3,282/yr
+   2016 (harsh): fills 202, mean +0.10%, $-2,855/yr
+   2017 (harsh): fills 228, mean -1.45%, $-5,209/yr
+   2018 (harsh): fills 371, mean +0.89%, $-1,986/yr
+   2019 (harsh): fills 345, mean +7.07%, $22,194/yr
+   2020 (harsh): fills 1485, mean +1.62%, $36,791/yr
+   2021 (harsh): fills 622, mean +2.66%, $6,489/yr
+   2022 (harsh): fills 458, mean +8.77%, $33,593/yr
+   2023 (harsh): fills 322, mean +5.96%, $11,419/yr
+   2024 (harsh): fills 361, mean +0.43%, $-4,777/yr
+   2025 (harsh): fills 227, mean -2.52%, $-7,711/yr
+   2026 (harsh): fills 225, mean -0.97%, $-4,555/yr
+   VERDICT FAIL (bad years [2017, 2025])
