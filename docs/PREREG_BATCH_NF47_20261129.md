@@ -39,3 +39,18 @@ universe: #529 so far covered CEX perps and Luno spot only.
 ```
 uv run python -m scripts.batch_nf47_20261129 | tee docs/jx_runs/batch_nf47_20261129.txt
 ```
+
+## Addendum 1 (2026-11-29, written before the data arrived): data-quality rules and diagnostics
+Thin DEX pools have gaps and stray prints that CEX data does not. The engine (`R1._fills`) assumes consecutive daily bars. Added rules:
+- **Contiguity:**
+  - a fill day counts only if the previous bar is the previous calendar day;
+  - #522 also needs the 31 bars before the fill day to be consecutive days, so σ30 is a 30-day measure;
+  - the #522 exit bar must be the next calendar day, otherwise the fill is dropped.
+- **Volume floor:** fill days need USD volume ≥ **$50,000** and ≥ **100 × the fill size**. This rejects single-print lows in pools
+  with no depth.
+- **Pool coverage:** pools with fewer than 60 bars are dropped.
+- **Diagnostics** (reported, not part of the verdict rule):
+  - share of Stage 2 P&L from the top 10 fills;
+  - fills and mean by network;
+  - Stage 1 and Stage 2 date spans (GeckoTerminal's free history may be short).
+- **Verdict rule and costs: unchanged.**
