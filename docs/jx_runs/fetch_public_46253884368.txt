@@ -1,0 +1,19 @@
+=== ubatchr10
+  0/400
+  wrote batchr10_minutes.parquet: 1 rows
+  50/400
+  wrote batchr10_minutes.parquet: 51 rows
+  100/400
+  wrote batchr10_minutes.parquet: 101 rows
+  150/400
+  wrote batchr10_minutes.parquet: 151 rows
+  200/400
+  wrote batchr10_minutes.parquet: 201 rows
+  250/400
+  wrote batchr10_minutes.parquet: 251 rows
+  300/400
+  wrote batchr10_minutes.parquet: 301 rows
+  350/400
+  wrote batchr10_minutes.parquet: 351 rows
+  wrote batchr10_minutes.parquet: 400 rows
+=== ubatchr10 done in 5074s  ok 0 fail 0
