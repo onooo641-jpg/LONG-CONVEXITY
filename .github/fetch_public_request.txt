@@ -1,2 +1,2 @@
-# NF47: GeckoTerminal top pools + daily OHLCV (DEX-only wick bids)
-ubatchnf47
+# NF48: Yahoo daily OHLCV for every Bursa code 0001-9999 (.KL)
+ubatchnf48

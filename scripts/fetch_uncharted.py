@@ -5327,3 +5327,45 @@ def job_ubatchnf47():
             rows.append({"net": p.net, "pool": p.pool, "sym": p.base_symbol, "t": int(x[0]), "o": float(x[1]), "h": float(x[2]),
                          "l": float(x[3]), "c": float(x[4]), "v_usd": float(x[5])})
     save("batchnf47_ohlcv.parquet", pd.DataFrame(rows))
+
+
+def job_ubatchnf48():
+    """NF48: Yahoo daily OHLCV (split-adjusted) + dividend/split events for every Bursa code 0001-9999 (.KL), 2015-01-01 onward."""
+    hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept": "application/json"}
+    p1, p2 = int(pd.Timestamp("2015-01-01", tz="UTC").timestamp()), int(time.time())
+    rows, ev, found, miss = [], [], 0, 0
+    deadline = time.time() + 175 * 60
+    for code in range(1, 10000):
+        if time.time() > deadline:
+            print(f"  time cap at code {code}", flush=True)
+            break
+        sym = f"{code:04d}.KL"
+        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?period1={p1}&period2={p2}&interval=1d&events=div%2Csplit"
+        st, d = None, None
+        for k in range(4):
+            st, d = req(url, None, 30, hdr)
+            if st == 429 or not isinstance(st, int) or st >= 500:
+                time.sleep(5 * (k + 1))
+                continue
+            break
+        res = (((d or {}).get("chart") or {}).get("result") or [None])[0] if isinstance(d, dict) else None
+        if not res or not res.get("timestamp"):
+            miss += 1
+            time.sleep(0.15)
+            continue
+        found += 1
+        q = (res.get("indicators") or {}).get("quote", [{}])[0]
+        for t, o, h, lo, c, v in zip(res["timestamp"], q.get("open", []), q.get("high", []), q.get("low", []), q.get("close", []), q.get("volume", [])):
+            if None not in (o, h, lo, c):
+                rows.append({"sym": sym, "t": int(t), "o": float(o), "h": float(h), "l": float(lo), "c": float(c), "v": float(v or 0)})
+        for kind in ("dividends", "splits"):
+            for x in ((res.get("events") or {}).get(kind) or {}).values():
+                ev.append({"sym": sym, "kind": kind, "t": int(x.get("date"))})
+        time.sleep(0.25)
+        if found % 100 == 0:
+            print(f"  code {code}: found {found}, missing {miss}, bars {len(rows)}", flush=True)
+            save("batchnf48_bursa_1d.parquet", pd.DataFrame(rows))
+            save("batchnf48_bursa_events.parquet", pd.DataFrame(ev))
+    print(f"  done: found {found}, missing {miss}, bars {len(rows)}", flush=True)
+    save("batchnf48_bursa_1d.parquet", pd.DataFrame(rows))
+    save("batchnf48_bursa_events.parquet", pd.DataFrame(ev))
