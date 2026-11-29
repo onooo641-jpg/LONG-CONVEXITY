@@ -89,3 +89,18 @@ allocated, $2.21/h. It was not in the fixed hardware list, so it is not scored.
     and the NF41 note says "decaying".
   - Otherwise "stable".
   - Information only. The verdict stays the 8-week forward rule.
+
+### Addendum 2 result (2026-11-29; `docs/jx_runs/batch_nf41h_20261129.txt`, re-run identical): **STABLE, not decaying; the market is small**
+- **Spend per active GPU-day** (an upper bound; total network spend includes CPU leases):
+  - 2024 Q1–Q4: $31 / $21 / $25 / $24;
+  - 2025 Q1–Q4: $21 / $24 / $25 / $26;
+  - 2026 Q1–Q4: $35 / $46 / $57 / $42.
+  - Last 90 days **$44.0 vs $24.3 a year earlier (+81%)**: the mix shifted to H100/B300/PRO 6000.
+- **GPU utilisation:** 52–67% in 2026 Q2–Q4.
+- **Network size:**
+  - active GPUs peaked at 553 (2025 Q1) and are about 190 now;
+  - total spend about $8K/day ≈ **$3M/yr** for the whole network.
+- **Reading:** the price-decay risk that worried the snapshot is not visible in the history.
+- **The binding limit is market size:** one or two GPUs fit (an A100 at $1.49/h × 71% ≈ $25/day), but the network cannot absorb much
+  capacity.
+- The 8-week forward rule stands.

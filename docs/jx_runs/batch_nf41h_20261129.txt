@@ -1,0 +1,17 @@
+Akash network by quarter (daily means): total USD spent per day, active GPUs, GPU utilisation, USD per active GPU-day (upper bound)
+
+   2024Q1: spend $   1,795/day | active GPUs     60 | util  20.9% | $  31.3/GPU-day
+   2024Q2: spend $   1,935/day | active GPUs     93 | util  23.2% | $  20.6/GPU-day
+   2024Q3: spend $   3,303/day | active GPUs    133 | util  30.4% | $  24.6/GPU-day
+   2024Q4: spend $   8,056/day | active GPUs    359 | util  60.0% | $  23.5/GPU-day
+   2025Q1: spend $  11,375/day | active GPUs    553 | util  60.4% | $  20.7/GPU-day
+   2025Q2: spend $   8,998/day | active GPUs    370 | util  53.2% | $  24.3/GPU-day
+   2025Q3: spend $   9,259/day | active GPUs    367 | util  60.1% | $  25.2/GPU-day
+   2025Q4: spend $   5,006/day | active GPUs    198 | util  42.1% | $  25.7/GPU-day
+   2026Q1: spend $   2,817/day | active GPUs     84 | util  35.7% | $  35.3/GPU-day
+   2026Q2: spend $   5,364/day | active GPUs    116 | util  54.1% | $  46.2/GPU-day
+   2026Q3: spend $   8,766/day | active GPUs    157 | util  51.7% | $  57.1/GPU-day
+   2026Q4: spend $   8,001/day | active GPUs    193 | util  66.5% | $  41.5/GPU-day
+
+last 90 days $44.0/GPU-day vs the same 90 days a year earlier $24.3 -> +81%
+READING STABLE (fall <= 30%) — information only; NF41 verdict stays the 8-week forward rule
