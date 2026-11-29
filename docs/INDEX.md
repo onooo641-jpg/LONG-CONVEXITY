@@ -1,6 +1,7 @@
 # Map of this repo, by workstream
 
 **New readers: open `docs/START_HERE.md` first** (every result sorted from what works to what failed).
+**Non-prop edges that passed, on one page: `docs/EDGES_PASSED.md`.**
 
 The repo holds three separate things. They share tools (backtest engine, pre-registration rules, figures
 ledger) but **not** results: a number from one workstream says nothing about another.

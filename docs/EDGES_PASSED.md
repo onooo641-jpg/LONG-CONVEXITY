@@ -1,0 +1,51 @@
+# Edges that passed: non-prop, own capital or approval-gated (updated 2026-11-29)
+
+**"Passed" means:** an edge passed a pre-registered backtest, held on data it had never seen, and survived the robustness checks
+(harsh fills, minute-level fill reality, capacity, venue order limits).
+**None has traded live yet.** The forward paper test, 2026-12-01 → 2027-01-26, is the gate before real money.
+All figures use **harsh fills** (price must trade 2% through the bid, costs × 3) unless marked otherwise. Each figure has a row in
+`docs/FIGURES_LEDGER.md` and raw output in `docs/jx_runs/`.
+
+## A. Passed every check so far (run these)
+| Rank | Edge | $/yr, $15K pot, harsh | Evidence | Gate left | Main risks |
+|---|---|---|---|---|---|
+| 1 | **#529 resting bids under liquidation wicks, Hyperliquid** (#389 + #522 on one pot) | **~$15–16K** (R12 $15,118; scales to ~$61K on $60K, R7) | out of sample 2025–26 +2.66%/fill (t 10.6); eras 2018–26 (D1/D4); R1, R2, R6, R7; R8 minute fills real (median $4M at the bid); S2d no margin reserved; R12 order limits fit | forward N10/N10b/N10c to 2027-01-26 | SC Malaysia Investor Alert List names Hyperliquid; crash regimes; competition for wicks |
+| 2 | **#529 on dYdX** (not on the SC list) | **~$10K** (R12: 100-order cap, real fills only) | R9 robust ($27.7K/yr uncapped); R10 83% fills real; R12 dYdX tier caps a $15K subaccount at 100 stateful orders | forward N18 (scored with the cap) | thin depth (median $2.8K at the bid); ~$16K needs 300 orders (unproven) |
+| 3 | **#636 wick bids on Paradex** | **~$3.4K** (fees charged; bot orders are "Pro") | R5 unseen 2024–26; R9 robust; R12 limits fit | forward N15 | small |
+
+**Running A together:** about **$28K/yr on ~$30K capital** (HL + dYdX + Paradex, separate accounts; monthly HL–dYdX correlation −0.04).
+Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #529, not extra income.
+
+**Tool:** `tools/wick529/planner.py`.
+- Dry run only. Flags: `--dydx`, `--paradex`, `--no-hyperliquid`, `--pot`.
+- dYdX is capped at 100 orders.
+- Go-live steps are in `docs/HANDOFF_529_GO_LIVE.md`.
+
+## B. Passed, but small, overlapping or fragile (forward test only, no money yet)
+| Edge | Estimate | Why not in A |
+|---|---|---|
+| #397 cascade-day reversal (buy perps that wicked, hold 3 days) | ~$3.7K/yr | overlaps #529's crash days |
+| #569 hourly forced-flow bids on HL | ~$4.4K/yr (out of sample t 2.74) | not yet through the robustness track; forward N14 |
+| #536 new-listing wick bids (Aster/dYdX, first 30 days) | out of sample +1.74%/fill (t 2.29) | fragile: the top 10 fills are 109% of profit; forward N13 |
+| #555 Upbit panic-dump long | ~$3.9K/yr | small; forward N12b |
+
+## C. Profitable, but only with approval or on events
+| Edge | Evidence | What it needs |
+|---|---|---|
+| **NF43 hedged public token sales** | all 6 2025 sales with an HL pre-launch market traded above the sale price; cost-lock hedge median +108% of allocation (worst +18%) | Jx's KYC on Sonar/Echo, Legion and Buidlpad; per-sale Malaysia eligibility; hedge only if the terms allow it; ~5 sales/yr; forward log `docs/NF44_SALE_LOG.md` |
+| **UniswapX quoting #371** (Arbitrum) | newly approved quoters kept about $52–85K/yr gross; quoter server and executor built and tested | Uniswap Labs approval (intake form; `docs/UNISWAPX_QUOTER_APPLICATION_DRAFT.md`) |
+| **CoW Protocol solving #364–#368** | new small teams earn $23K–386K/yr | CoW onboarding is paused; reminder 2026-12-15 |
+
+## D. Dropped from the list after robustness checks (for the record)
+- #683 new-listing hourly bids: NOT ROBUST under harsh fills (R9).
+- Aster #529: not robust (R9).
+- #385 pre-launch perp short: Stage 2 FAIL.
+- Everything else is in `docs/START_HERE.md` sections 6–8.
+
+## Calendar
+- **Paper logs start 2026-12-01:**
+  - N10/N10b/N10c (#529 HL);
+  - N13–N19 (dYdX, Paradex, Luno, #536, #569);
+  - N20–N23.
+- **Reviews:** #529 on 2027-01-26, NF42 on 2027-01-31.
+- **CoW reminder:** 2026-12-15.

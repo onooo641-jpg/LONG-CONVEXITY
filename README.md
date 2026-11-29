@@ -1,4 +1,4 @@
-> **Results at a glance: [`docs/START_HERE.md`](docs/START_HERE.md)** — approved / disapproved prop firms, liquidation bot status, every non-prop strategy tested.
+> **Passed non-prop edges: [`docs/EDGES_PASSED.md`](docs/EDGES_PASSED.md).** **Results at a glance: [`docs/START_HERE.md`](docs/START_HERE.md)** — approved / disapproved prop firms, liquidation bot status, every non-prop strategy tested.
 
 # LONG-CONVEXITY — prop-firm account recycling on Topstep
 
