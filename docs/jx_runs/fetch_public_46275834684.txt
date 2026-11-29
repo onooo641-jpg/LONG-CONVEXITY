@@ -1,0 +1,35 @@
+=== ur13funding
+  0/3125
+  wrote batchr13_hl_funding.parquet: 1 rows
+  200/3125
+  wrote batchr13_hl_funding.parquet: 201 rows
+  400/3125
+  wrote batchr13_hl_funding.parquet: 401 rows
+  600/3125
+  wrote batchr13_hl_funding.parquet: 601 rows
+  800/3125
+  wrote batchr13_hl_funding.parquet: 801 rows
+  1000/3125
+  wrote batchr13_hl_funding.parquet: 1001 rows
+  1200/3125
+  wrote batchr13_hl_funding.parquet: 1201 rows
+  1400/3125
+  wrote batchr13_hl_funding.parquet: 1401 rows
+  1600/3125
+  wrote batchr13_hl_funding.parquet: 1601 rows
+  1800/3125
+  wrote batchr13_hl_funding.parquet: 1801 rows
+  2000/3125
+  wrote batchr13_hl_funding.parquet: 2001 rows
+  2200/3125
+  wrote batchr13_hl_funding.parquet: 2201 rows
+  2400/3125
+  wrote batchr13_hl_funding.parquet: 2401 rows
+  2600/3125
+  wrote batchr13_hl_funding.parquet: 2601 rows
+  2800/3125
+  wrote batchr13_hl_funding.parquet: 2801 rows
+  3000/3125
+  wrote batchr13_hl_funding.parquet: 3001 rows
+  wrote batchr13_hl_funding.parquet: 3125 rows
+=== ur13funding done in 4086s  ok 0 fail 0
