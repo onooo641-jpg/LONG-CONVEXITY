@@ -46,5 +46,5 @@
 
 **Caveat (capacity):**
 - dYdX depth at the wick is small (median about $2.8K at or below the bid). Fill sizes are already small, because they are capped at
-  1% of the coin's daily volume; see the sample's fill-size median in the commit log.
+  1% of the coin's daily volume. In the sample the median fill was **$131**, and 23% of fills hit the $1,500 cap.
 - dYdX #529 cannot be scaled up the way HL #529 can (R7). Treat about $15–20K/yr as its ceiling at the registered sizing.

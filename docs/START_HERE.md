@@ -292,7 +292,7 @@ Counting variants of one mechanism as one idea. Files: `docs/PREREG_WICK_SCALE_2
 
 | Family | Members | Out-of-sample | Status |
 |---|---|---|---|
-| **1. Buying forced selling** | #389 (HL), #403 (dYdX: +4.16%/fill, t 6.45, ~$16.5K/yr; ~$11.2K with guard G2), #410 deeper ladder, #397 cascade reversal, #406 spot | **passed twice** (Binance 2020–26; dYdX unseen) | forward paper N10 to 2027-01-26; margin check (Jx) |
+| **1. Buying forced selling** | #389 (HL), #403 (dYdX: +4.16%/fill, t 6.45, ~$16.5K/yr; ~$11.2K with guard G2; #529 on dYdX R9 robust + R10 fills real, ~$19.6K/yr harsh, not on SC list, thin depth), #410 deeper ladder, #397 cascade reversal, #406 spot | **passed twice** (Binance 2020–26; dYdX unseen) | forward paper N10 to 2027-01-26; margin check (Jx) |
 | 2. Shorting after listing hype | #395 Korean listings (2023–26: 96 events +8.1%, t 6.5), #394 airdrop listings, #393 | **failed** (2020–23: #395 t 0.91; #394 2 events; #393 none) | forward paper N12 |
 | 3. Pre-launch perp shorts | #385 | **failed** (Binance pre-market t 0.86) | watch N11 |
 | 4. New-venue house vaults | #383 | — (too few vaults) | parked |
