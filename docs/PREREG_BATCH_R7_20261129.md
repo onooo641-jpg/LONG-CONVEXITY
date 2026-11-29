@@ -24,3 +24,31 @@
 - "Capped" if it raises it by < 20%.
 
 **Script/output:** `scripts/batch_r7_20261129.py` → `docs/jx_runs/batch_r7_20261129.txt`, re-run identical.
+
+## Result (2026-11-29; `docs/jx_runs/batch_r7_20261129.txt`, re-run identical): **SCALES** (+93% $/yr from $15K → $30K)
+
+| Pot / per-fill cap (1% share) | Base $/yr (on pot) | **S5 harsh $/yr (on pot)** | S5 worst month | S5 max drawdown |
+|---|---|---|---|---|
+| $15K / $1.5K | $29,908 (199%) | **$16,415 (109%)** | −$1,827 | −$2,109 |
+| $30K / $3K | $57,952 (193%) | **$31,648 (105%)** | −$3,656 | −$4,154 |
+| $60K / $6K | $111,757 (186%) | **$61,364 (102%)** | −$7,289 | −$8,086 |
+| $30K / $1.5K (cap not raised) | $39,058 | $21,600 | −$3,159 | −$3,159 |
+| $60K / $1.5K | $51,903 | $31,138 | −$6,030 | −$6,030 |
+
+- A 0.5% volume share changes $/yr by only 2–5%: fill sizes are cap-bound, not volume-bound, on daily volume.
+- Raising the pot without raising the per-fill cap scales much less.
+- Risk scales with size: worst month is about −12% of the pot in S5.
+
+**Diagnostic (post-run, labelled; `scripts/batch_r7_diag_20261129.py` → `docs/jx_runs/batch_r7_diag_20261129.txt`, re-run identical):**
+real wick depth on HL, from the 2026 hourly data (2026-04-26..10-31; 407 fills).
+- Volume in the hours at or below the bid: p10 $30K, p25 $120K, **median $586K**, p75 $2.7M. 34% are one-hour wicks.
+- A $6,000 fill fits within 10% of wick-hour volume on 85% of fills. With size ≤ 10% of wick-hour volume, $/yr is $75.2K vs $79.1K
+  uncapped (95%) at a $60K pot. At $30K: $38.5K vs $39.5K.
+- **Caveats:**
+  - Wick-hour volume counts the whole hour, not only prints below the bid.
+  - Only 7 months of HL hourly data.
+  - Other bots compete for the same wicks.
+
+**Reading:** on backtest and HL depth evidence, #529 scales roughly linearly to about $60K of capital, with drawdowns scaling too. The
+forward test (N10) should be read per $ of capacity. If it confirms, Jx's capital choice ($15K vs $30K+) sets income at about
+100–110% a year on the pot under harsh fill assumptions.

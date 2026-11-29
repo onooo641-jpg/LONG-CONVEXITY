@@ -1,0 +1,12 @@
+HL #529 fills 2026-04-26..10-31 with hourly data: 407 (no hourly bar at/below bid: 4)
+   volume in hours at/below the bid: p10 $30,088, p25 $119,885, median $585,854, p75 $2,666,992
+   one-hour wicks: 34%
+   fill size $1,500 fits within 5% of wick-hour volume on 90% of fills
+   fill size $1,500 fits within 10% of wick-hour volume on 96% of fills
+   fill size $3,000 fits within 5% of wick-hour volume on 85% of fills
+   fill size $3,000 fits within 10% of wick-hour volume on 90% of fills
+   fill size $6,000 fits within 5% of wick-hour volume on 75% of fills
+   fill size $6,000 fits within 10% of wick-hour volume on 85% of fills
+   cap $1,500 (pot $15,000): $/yr with size <= 10% of wick-hour volume $19,812 vs uncapped by wick volume $19,772
+   cap $3,000 (pot $30,000): $/yr with size <= 10% of wick-hour volume $38,497 vs uncapped by wick volume $39,545
+   cap $6,000 (pot $60,000): $/yr with size <= 10% of wick-hour volume $75,230 vs uncapped by wick volume $79,090
