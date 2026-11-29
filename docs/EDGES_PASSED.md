@@ -55,7 +55,7 @@ Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #5
 |---|---|---|
 | #569 hourly forced-flow bids on HL | ~$4.4K/yr (out of sample t 2.74) | **not durable** (D3: 2022 −0.30% on Binance 2020–23); forward N14 only |
 | #536 new-listing wick bids (Aster/dYdX, first 30 days) | out of sample +1.74%/fill (t 2.29) | fragile: the top 10 fills are 109% of profit; durable on Binance 2020–23 (D3) but not on 2018–19 spot (D4); forward N13 |
-| #555 Upbit panic-dump long | ~$3.9K/yr | small; forward N12b |
+| #555 Upbit pump-day short | ~$3.9K/yr | **not durable** (D13: 2020–23 −5.4%, 2021 mania −7.2%); regime bet; forward N12b only |
 
 ## C. Profitable, but only with approval or on events
 | Edge | Evidence | What it needs |

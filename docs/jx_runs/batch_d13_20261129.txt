@@ -1,0 +1,19 @@
+#555 durable test: Upbit pump-day short, signals 2020-05-01..2023-05-31, priced on Binance USD-M perps
+   Upbit signals in window 328; traded 84; skipped (no Binance perp / no prices) 232
+   random Binance alt-short baseline (3 d excess): -0.17%
+   trades 84, mean -5.36% (median +2.82%, t -1.22), positive 56%, sum without best 3 -5.54
+   2020: n 5, mean -11.79%
+   2021: n 54, mean -7.20%
+   2022: n 13, mean -1.64%
+   2023: n 12, mean +1.60%
+VERDICT NOT DURABLE
+
+Pipeline check (not part of the verdict): same code on the Hyperliquid-era window 2023-06..2026-10 priced on Binance perps
+#555 durable test: Upbit pump-day short, signals 2023-06-01..2026-10-28, priced on Binance USD-M perps
+   Upbit signals in window 319; traded 230; skipped (no Binance perp / no prices) 74
+   random Binance alt-short baseline (3 d excess): +0.13%
+   trades 230, mean +7.31% (median +10.97%, t 5.23), positive 73%, sum without best 3 +15.03
+   2023: n 22, mean +4.42%
+   2024: n 49, mean +4.57%
+   2025: n 52, mean +5.53%
+   2026: n 107, mean +10.03%

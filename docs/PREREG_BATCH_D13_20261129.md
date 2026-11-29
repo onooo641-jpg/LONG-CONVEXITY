@@ -41,3 +41,17 @@ as skipped.
 ```
 uv run python -m scripts.batch_d13_20261129 | tee docs/jx_runs/batch_d13_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/batch_d13_20261129.txt`, re-run identical): **NOT DURABLE**
+**Unseen 2020-05..2023-05:** 328 Upbit signals; 84 traded; 232 had no Binance perp.
+- Mean **−5.36%** (median +2.82%, t −1.22), 56% positive; baseline −0.17%.
+- By year: 2020 −11.8% (5), **2021 −7.2% (54)**, 2022 −1.6% (13), 2023 +1.6% (12).
+- The median trade wins, but squeeze tails in the 2021 alt mania wipe out the mean.
+
+**Pipeline check** (same code, 2023-06..2026-10, Binance prices; not part of the verdict): 230 trades, +7.31% (t 5.23), every year
+positive (+4.4% to +10.0%). This confirms the method reproduces #555's Hyperliquid-era result.
+
+**Reading:** #555 works in the 2023–26 regime and loses in a retail-mania regime (2021), where pumps keep pumping. It is a regime
+bet, like #397.
+- It stays **forward-log only** (N12b), and is never sized as a core edge.
+- A return of 2021-style alt mania is its kill condition.

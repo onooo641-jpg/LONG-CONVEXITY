@@ -732,3 +732,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - 2022 perps: −4.28% over 10 events.
 - The 3-day unhedged hold is a bull-market bet. #529, which exits the same or next day, stays positive in the same bear years.
 - #397 is removed from `docs/EDGES_PASSED.md`.
+
+## 2026-11-29 — D13: #555 Upbit pump-day short is NOT DURABLE (#777)
+- **Unseen 2020–23:** −5.36% over 84 trades. In the 2021 mania, shorting pumps lost 7.2%.
+- **Same code on 2023–26:** +7.31% (t 5.23), which confirms the pipeline.
+- **Conclusion:** a regime bet, kept as a forward log only.
+- **Pattern across D12/D13:** only #529 (same-day or next-day exits) survives every regime. Multi-day directional holds do not.
