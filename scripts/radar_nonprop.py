@@ -893,6 +893,58 @@ def n22_dex_newpool_bids(fetch, today, rows, health, out: Path):
     health["N22 DEX new-pool bids (NF42)"] = f"pools known {len(pools)}, scored today {len(due)}, fills today {len(fn_)}"
 
 
+def n10c_minute_check(fetch, today, rows, health, out: Path):
+    """N10c (S2c addendum 2026-11-29): minute-level realism for #529 paper fills of the last 3 days (HL 1m candles)."""
+    import json as _j
+    f389, f520 = out / "wick_paper.parquet", out / "wick520_paper.parquet"
+    parts = []
+    if f520.exists():
+        a = pd.read_parquet(f520)
+        parts.append(a.assign(rule="522"))
+    if f389.exists():
+        b = pd.read_parquet(f389)
+        parts.append(b.assign(rule="389"))
+    if not parts:
+        health["N10c minute check"] = "no paper fills yet"
+        return
+    fills = pd.concat(parts, ignore_index=True)
+    day0 = pd.Timestamp(today, tz="UTC").normalize()
+    recent = fills[pd.to_datetime(fills["day"]).dt.tz_localize("UTC") >= day0 - pd.Timedelta(days=3)]
+    fo = out / "wick_minute_check.parquet"
+    old = pd.read_parquet(fo) if fo.exists() else pd.DataFrame(columns=["coin", "day", "rule"])
+    done = set(old["coin"].astype(str) + "|" + old["day"].astype(str) + "|" + old["rule"].astype(str))
+    recs = []
+    for _, r in recent.iterrows():
+        k = f"{r['coin']}|{r['day']}|{r['rule']}"
+        if k in done:
+            continue
+        d0 = pd.Timestamp(r["day"], tz="UTC")
+        _, t = fetch(HL_INFO, post={"type": "candleSnapshot", "req": {"coin": r["coin"], "interval": "1m",
+                                                                       "startTime": int(d0.timestamp() * 1000),
+                                                                       "endTime": int((d0 + pd.Timedelta(days=1)).timestamp() * 1000) - 1}}, tries=2)
+        k1 = _j.loads(t) if t else []
+        time.sleep(0.3)
+        if not k1:
+            continue
+        lv = float(r["level"])
+        lows = [float(x["l"]) for x in k1]
+        vol_below = sum(float(x["v"]) * float(x["c"]) for x in k1 if float(x["l"]) <= lv)
+        thr = [x for x in k1 if float(x["l"]) <= lv * (1 - WICK_THROUGH)]
+        recs.append({"coin": r["coin"], "day": r["day"], "rule": r["rule"], "level": lv, "size": float(r["size"]),
+                     "minutes_through": len(thr), "vol_below_usd": vol_below, "min_low": min(lows),
+                     "confirmed": bool(min(lows) <= lv * (1 - WICK_THROUGH)),
+                     "first_touch": str(pd.Timestamp(int(thr[0]["t"]), unit="ms", tz="UTC")) if thr else "",
+                     "checked": today})
+    new = pd.DataFrame(recs)
+    allr = pd.concat([old, new], ignore_index=True) if len(new) else old
+    if len(allr):
+        allr.to_parquet(fo, index=False)
+        ok = (allr["confirmed"].astype(bool) & (allr["vol_below_usd"].astype(float) >= 10 * allr["size"].astype(float))).mean()
+        health["N10c minute check"] = f"{len(allr)} fills checked; minute-confirmed with >= 10x size below bid: {ok:.0%} (bar 75%)"
+    else:
+        health["N10c minute check"] = "no fills in the last 3 days"
+
+
 def run(fetch, jget, today, out: Path, root: Path, changes_today):
     """Returns (leads_all, new_today, health)."""
     rows, health = [], {}
@@ -901,6 +953,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N4", lambda: n4_contests(jget, today, rows, health, out)), ("N7", lambda: n7_cg(jget, today, rows, health, out)),
                      ("N4/N8/N9", lambda: page_leads(changes_today, today, rows)),
                      ("N10/N11", lambda: n10_n11_hyperliquid(fetch, today, rows, health, out)),
+                     ("N10c", lambda: n10c_minute_check(fetch, today, rows, health, out)),
                      ("N13", lambda: n13_aster_new(fetch, today, rows, health, out)),
                      ("N14", lambda: n14_hourly_cascade(fetch, today, rows, health, out)),
                      ("N15", lambda: n15_paradex_wick(fetch, today, rows, health, out)),

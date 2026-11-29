@@ -221,3 +221,18 @@ period (pre-launch perps only exist from 2023), so tokens overlap with Stage 1 �
   - Fill-time rejection order on crash days (which bids fill first) is not modelled beyond the pot cap. The forward test (N10)
     covers that.
 - **S2d no longer needs Jx's account.** Remaining before money: the S2c forward paper test (N10, 2026-12-01 → 2027-01-26).
+
+## S2c addendum (2026-11-29, before any forward data exists): minute-level fill realism for the #529 forward test (radar N10c)
+- **Why:** N10 judges paper fills on daily candles, like the backtest. It cannot tell a real wick with volume from a single stray
+  print.
+- **Data:** each day, for every #529 paper fill logged by N10/N10b in the previous 3 days, the radar fetches that coin's
+  Hyperliquid **1-minute candles** for the fill day (the API serves about 3.5 days). It records:
+  - **minutes through:** count of minutes with low ≤ bid × (1 − 0.5%);
+  - **volume at/below the bid:** USD volume of minutes whose low ≤ bid;
+  - **first-touch time** (UTC);
+  - **re-check:** whether the minute data confirms the daily low (min of minute lows ≤ bid × (1 − 0.5%)).
+- **Added go-live sub-criterion (with S2c's existing bars):** over the forward window, **≥ 75% of #529 paper fills** must have
+  minute-confirmed lows **and** volume at/below the bid ≥ 10 × the fill size ($15K for a $1,500 fill).
+  - If not, the backtest's fill assumption is too optimistic for live use. The fills that fail are reported separately and their
+    P&L excluded.
+- **Output:** `data/radar/wick_minute_check.parquet`; summary in the radar health line "N10c".
