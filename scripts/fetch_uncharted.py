@@ -4497,6 +4497,60 @@ def job_ubatchnf44():
     print("  probe:", probe, flush=True)
 
 
+def job_ubatchnf45():
+    """Batch NF45: Bittensor miner economics snapshot (finney): per-UID emission/incentive/registration block, burn, alpha price."""
+    import subprocess
+    import sys as _sys
+    probe = {"steps": []}
+    r = subprocess.run(["uv", "pip", "install", "--python", _sys.executable, "bittensor>=9,<11"], capture_output=True, text=True)
+    probe["steps"].append({"install": r.returncode, "tail": (r.stdout + r.stderr)[-400:]})
+    try:
+        import bittensor as bt  # noqa: PLC0415
+        st = bt.Subtensor(network="finney")
+        head = st.get_current_block()
+    except Exception as e:  # noqa: BLE001
+        probe["steps"].append({"connect_error": repr(e)[:400]})
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / "batchnf45_probe.json").write_text(json.dumps(probe, indent=1, default=str))
+        return
+    J = {"Accept": "application/json"}
+    stc, ctx = req(HL, {"type": "metaAndAssetCtxs"}, 60, J)
+    tao = None
+    try:
+        for u, c in zip(ctx[0]["universe"], ctx[1]):
+            if u["name"] == "TAO":
+                tao = float(c.get("midPx") or c.get("markPx"))
+    except Exception:  # noqa: BLE001
+        pass
+    nets = st.get_subnets() if hasattr(st, "get_subnets") else list(range(1, 129))
+    rows, subs = [], []
+    for n in nets:
+        if n == 0:
+            continue
+        try:
+            mg = st.metagraph(netuid=n, lite=True)
+            dyn = st.subnet(n)
+            price = float(getattr(dyn, "price", 0) or 0)
+            burn = float(st.recycle(n)) if hasattr(st, "recycle") else float("nan")
+            tempo = int(getattr(dyn, "tempo", 360) or 360)
+            subs.append({"netuid": n, "alpha_price_tao": price, "burn_tao": burn, "tempo": tempo, "n_uids": int(mg.n), "block": head})
+            em = [float(x) for x in mg.emission]
+            inc = [float(x) for x in mg.incentive]
+            vp = [bool(x) for x in mg.validator_permit]
+            regb = [int(x) for x in getattr(mg, "block_at_registration", [0] * int(mg.n))]
+            for i in range(int(mg.n)):
+                rows.append({"netuid": n, "uid": i, "validator_permit": vp[i], "emission": em[i], "incentive": inc[i],
+                             "reg_block": regb[i], "block": head})
+        except Exception as e:  # noqa: BLE001
+            probe["steps"].append({"netuid": n, "error": repr(e)[:200]})
+        time.sleep(0.2)
+    probe["tao_usd"] = tao
+    save("batchnf45_miners.parquet", pd.DataFrame(rows))
+    save("batchnf45_subnets.parquet", pd.DataFrame(subs).assign(tao_usd=tao))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf45_probe.json").write_text(json.dumps(probe, indent=1, default=str))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

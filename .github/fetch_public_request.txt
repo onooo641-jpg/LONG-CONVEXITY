@@ -1,2 +1,2 @@
-# Batch NF44: public-sale pages
-ubatchnf44
+# Batch NF45: Bittensor miner economics
+ubatchnf45
