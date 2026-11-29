@@ -89,3 +89,12 @@
   2. D13 (#555 Upbit panic-dump long on older history, if the data reaches back);
   3. NF48 (#529 on SC-registered Malaysian exchanges, if their APIs give history);
   4. D14 (the durable test of whatever passes next).
+
+## 2026-11-29 (night) — Jx's standing instructions while he sleeps
+- Keep batching: alternate NF and D, with R after any pass.
+- **Do not be sloppy:** the full checklist above applies to every batch.
+- **"Find a few that pass", but never by lowering bars.** If several batches pass nothing, stop and re-evaluate: write
+  `docs/REEVALUATION_<date>.md` covering what failed and why, which areas are exhausted, and where passes have come from, then
+  redirect the search.
+- **Lesson from D12/D13:** multi-day directional holds keep passing on 2023–26 and failing in older regimes. Prioritise forced-selling
+  liquidity with same-day or next-day exits, the only mechanism that has survived every regime (#529).
