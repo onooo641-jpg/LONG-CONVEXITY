@@ -22,3 +22,13 @@
 - **Scaled to the full set:** dYdX S5 $/yr × (P&L share of real fills) ≥ $10K/yr.
 
 **Script/output:** `scripts/batch_r10_20261129.py` → `docs/jx_runs/batch_r10_20261129.txt`, re-run identical.
+
+## Addendum 1 (2026-11-29, after the first fetch, before any verdict): rate-limit fix
+- **First fetch:** 388 of 400 fill-days returned no minute data, and the 12 that did had only 500–600 of 1,440 minutes. The dYdX
+  indexer throttled 6 parallel requests. The first scorer run (12 fills) is a data failure and is not a verdict.
+- **Fix:**
+  - one request at a time, 0.4 s apart, retry with back-off;
+  - URL-encode tickers with commas;
+  - fill-days with < 1,300 minutes are marked "partial" and excluded;
+  - a 170-minute time budget; fills not reached are reported as missing.
+- No rule or bar changes.

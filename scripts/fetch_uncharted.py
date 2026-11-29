@@ -4806,25 +4806,33 @@ def job_ubatchr10():
             a, b = t0 + pd.Timedelta(minutes=100 * k), min(t0 + pd.Timedelta(minutes=100 * (k + 1)), t0 + pd.Timedelta(days=1))
             u = (f"https://indexer.dydx.trade/v4/candles/perpetualMarkets/{r.coin}?resolution=1MIN&limit=100"
                  f"&fromISO={a.strftime('%Y-%m-%dT%H:%M:%SZ')}&toISO={b.strftime('%Y-%m-%dT%H:%M:%SZ')}")
-            st, d = req(u, None, 30, J)
+            st, d = None, None
+            for k2 in range(5):
+                st, d = req(u.replace(",", "%2C"), None, 30, J)
+                if st == 200:
+                    break
+                time.sleep(3 * (k2 + 1))
             for c in (d or {}).get("candles", []) if isinstance(d, dict) else []:
                 bars.append((c.get("startedAt"), float(c.get("low") or 0), float(c.get("usdVolume") or 0)))
-            time.sleep(0.05)
+            time.sleep(0.4)
         if not bars:
             return {"coin": r.coin, "day": r.day, "status": "no_data"}
         bars = list({b[0]: b for b in bars}.values())
         lv = float(r.lvl)
         lows = [b[1] for b in bars if b[1] > 0]
-        return {"coin": r.coin, "day": r.day, "status": "ok", "minutes": len(bars), "min_low": min(lows) if lows else None,
+        return {"coin": r.coin, "day": r.day, "status": "ok" if len(bars) >= 1300 else "partial", "minutes": len(bars), "min_low": min(lows) if lows else None,
                 "vol_below_usd": sum(b[2] for b in bars if 0 < b[1] <= lv),
                 "minutes_through": sum(1 for b in bars if 0 < b[1] <= lv * (1 - 0.005))}
 
     out = []
-    with cf.ThreadPoolExecutor(6) as ex:
-        for i, x in enumerate(ex.map(one, smp.itertuples(index=False))):
-            out.append(x)
-            if i % 50 == 0:
-                print(f"  {i}/{len(smp)}", flush=True)
+    t_end = time.time() + 170 * 60
+    for i, r in enumerate(smp.itertuples(index=False)):
+        if time.time() > t_end:
+            break
+        out.append(one(r))
+        if i % 50 == 0:
+            print(f"  {i}/{len(smp)}", flush=True)
+            save("batchr10_minutes.parquet", pd.DataFrame(out))
     save("batchr10_minutes.parquet", pd.DataFrame(out))
 
 

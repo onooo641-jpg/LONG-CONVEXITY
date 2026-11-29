@@ -1,0 +1,7 @@
+sample 400; minute data for 12; missing 388 ({'no_data': 388})
+   minute low vs daily low: median gap 3.753%; minute data does NOT confirm the daily low on 58%
+   confirmed with volume at/below bid >= 10x size: 17% (bar 75%); median volume at/below bid $0; median minutes through 0; one-minute wicks 40%
+   real     : n 2, mean +17.88% (t 5.49), share of sample P&L 34%
+   not real : n 10, mean +2.75% (t 0.87), share of sample P&L 66%
+   scaled: dYdX S5 $27,698/yr x real-fill P&L share 34% = $9,321/yr (bar $10,000)
+VERDICT FILL REALISM NOT SHOWN
