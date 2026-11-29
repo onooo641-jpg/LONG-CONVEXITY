@@ -147,3 +147,29 @@ Thank you,
 
 「semi-automated」官方沒有定義，所以不必再糾結這個詞 ——
 唯一的判準是訂單從個人裝置發出。
+
+---
+
+## Reply 2026-11-29 (Topstep support "Windy", an **AI agent**, not a human; Jx's email of 2026-11-29)
+> **Automation.** Trading Combine: automated strategies are allowed. Topstep does not set them up or troubleshoot them, and errant
+> trades or malfunctions are not excused. Express Funded Account: automated strategies are also allowed, with the same conditions.
+> Live Funded Account: automated strategies are not possible right now, because the API gateway is not available on Live.
+> **Important:** orders cannot be placed from a VPS or remote server that transmits orders. Your personal device must originate the
+> trading activity.
+>
+> **Strategy source.** The published rules focus on prohibited conduct, including trading on behalf of others. The documentation does
+> not specifically confirm whether a strategy written by a friend is permitted. The key rule is that you must not engage in prohibited
+> conduct, such as trading on behalf of others, or other prohibited arrangements.
+>
+> **Location (Malaysia).** Your region qualifies for full access: Trading Combine, Express Funded, Live Funded and payouts, without
+> restrictions.
+
+**What it changes:**
+- Malaysia eligibility is **confirmed**.
+- The VPS ban is confirmed again: run the bot on Jx's own PC, behind a UPS.
+- **Live Funded cannot be traded by the bot.** The recycle model never models a move from Express to Live Funded. If Topstep moves Jx
+  up, that account cannot be run by the bot, and the model's payout stream would stop at that point.
+- **Open questions, follow-up sent for a human answer:**
+  - Can a Live call-up be declined?
+  - Is there any approved automation route on Live?
+  - Is a friend-written strategy explicitly OK?
