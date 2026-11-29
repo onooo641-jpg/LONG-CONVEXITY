@@ -1,0 +1,4 @@
+=== unf49edgex
+  wrote batchnf49_edgex_1d.parquet: 0 rows
+  wrote batchnf49_edgex_terms.json: 3376 bytes
+=== unf49edgex done in 44s  ok 0 fail 0
