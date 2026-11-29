@@ -1,0 +1,4 @@
+=== ubatchnf45
+  wrote batchnf45_miners.parquet: 32451 rows
+  wrote batchnf45_subnets.parquet: 128 rows
+=== ubatchnf45 done in 428s  ok 0 fail 0

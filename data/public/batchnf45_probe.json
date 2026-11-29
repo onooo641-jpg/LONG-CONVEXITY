@@ -1,0 +1,9 @@
+{
+ "steps": [
+  {
+   "install": 0,
+   "tail": " opentelemetry-api==1.45.2\n + packaging==26.4\n + propcache==0.5.4\n + py==1.11.0\n + pycryptodome==3.24.1\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + python-statemachine==2.6.0\n + pyyaml==6.0.4\n + requests==2.34.2\n + retry==0.9.2\n + starlette==1.10.0\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + urllib3==2.8.0\n + uvicorn==0.55.0\n + websockets==17.4\n + xxhash==4.1.0\n + yarl==1.25.1\n"
+  }
+ ],
+ "tao_usd": 181.155
+}
