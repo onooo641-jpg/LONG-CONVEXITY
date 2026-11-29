@@ -1,0 +1,3 @@
+=== uscalert
+  probe {'opensanctions_targets': {'status': 200, 'bytes': 470179}, 'opensanctions_index': {'status': 200, 'bytes': 3628}, 'sc_updates': {'status': 200, 'bytes': 288567}, 'sc_2026_11_03': {'status': 200, 'bytes': 83332}}
+=== uscalert done in 12s  ok 0 fail 0

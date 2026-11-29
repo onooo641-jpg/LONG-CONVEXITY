@@ -1,0 +1,260 @@
+{
+ "probe": {
+  "opensanctions_targets": {
+   "status": 200,
+   "bytes": 470179
+  },
+  "opensanctions_index": {
+   "status": 200,
+   "bytes": 3628
+  },
+  "sc_updates": {
+   "status": 200,
+   "bytes": 288567
+  },
+  "sc_2026_11_03": {
+   "status": 200,
+   "bytes": 83332
+  }
+ },
+ "hits": {
+  "hyperliquid": {
+   "opensanctions_targets": 1,
+   "sc_updates": 1,
+   "sc_2026_11_03": 4
+  },
+  "paradex": {},
+  "aster": {
+   "opensanctions_targets": 12,
+   "sc_updates": 38,
+   "sc_2026_11_03": 27
+  },
+  "dydx": {},
+  "extended": {},
+  "lighter": {},
+  "backpack": {},
+  "pacifica": {},
+  "grvt": {},
+  "orderly": {},
+  "apex": {
+   "opensanctions_targets": 5,
+   "sc_updates": 5
+  },
+  "bluefin": {},
+  "hibachi": {},
+  "ethereal": {},
+  "nado": {},
+  "vertex": {
+   "opensanctions_targets": 1,
+   "sc_updates": 1
+  },
+  "drift": {},
+  "jupiter": {},
+  "gmx": {},
+  "uniswap": {},
+  "kyberswap": {},
+  "1inch": {},
+  "cow swap": {},
+  "sonar": {},
+  "echo": {
+   "opensanctions_targets": 1,
+   "sc_updates": 1
+  },
+  "legion": {},
+  "buidlpad": {},
+  "pump.fun": {},
+  "coinbase": {},
+  "kraken": {
+   "opensanctions_targets": 1,
+   "sc_updates": 1
+  },
+  "bybit": {
+   "sc_updates": 1
+  },
+  "binance": {
+   "opensanctions_targets": 7,
+   "sc_updates": 5
+  },
+  "okx": {},
+  "kucoin": {
+   "opensanctions_targets": 2,
+   "sc_updates": 2
+  },
+  "bitget": {
+   "opensanctions_targets": 1
+  },
+  "mexc": {
+   "opensanctions_targets": 1,
+   "sc_updates": 1
+  },
+  "gate.io": {},
+  "htx": {
+   "opensanctions_targets": 1
+  },
+  "deribit": {},
+  "derive": {},
+  "aevo": {},
+  "luno": {
+   "opensanctions_targets": 4,
+   "sc_updates": 4
+  },
+  "topstep": {},
+  "lucid": {},
+  "tradeday": {},
+  "the trading pit": {
+   "opensanctions_targets": 1,
+   "sc_updates": 1
+  },
+  "daytraders": {},
+  "crosstrade": {},
+  "ninjatrader": {},
+  "tradovate": {},
+  "rithmic": {},
+  "akash": {},
+  "nexus mutual": {},
+  "metamask": {},
+  "phantom": {}
+ },
+ "rows": [
+  {
+   "venue": "mexc",
+   "row": "\"NK-2ZwsVcLLqUYvswKtK5u4ec\",\"LegalEntity\",\"MEXC Global\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2026-08-03T09:33:14\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"NK-39didiccmRpkc5WDBZSeyv\",\"LegalEntity\",\"Master Binary\",\"Sahabat Trader Binary\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-08-30T07:55:15\""
+  },
+  {
+   "venue": "binance",
+   "row": "\"NK-9tu6SDxEmuEJXCtnvYCmJk\",\"LegalEntity\",\"Binance\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-10-08T07:55:12\",\"2026-11-28T07:55:08\",\"2026-10-08T07:55:12\""
+  },
+  {
+   "venue": "kucoin",
+   "row": "\"NK-GuvawMfYTYXWbJxNjBNGti\",\"LegalEntity\",\"KuCoin\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "bitget",
+   "row": "\"NK-HnF3PbsFcFFjxxuZFrnt2C\",\"LegalEntity\",\"Bitget\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-07-31T07:55:03\",\"2026-11-28T07:55:08\",\"2026-08-03T09:33:14\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"NK-KEdoAwChcWsWXE6RuTVbe2\",\"LegalEntity\",\"Master Trading Binary\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "binance",
+   "row": "\"my-inval-04499adacc9523d4448399978de880775953b363\",\"LegalEntity\",\"Binance Futures Investment\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "hyperliquid",
+   "row": "\"my-inval-0c989ab3b2fd1a35b8b191a859690984a52c6c7a\",\"LegalEntity\",\"Hyperliquid\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-11-04T07:55:09\",\"2026-11-28T07:55:08\",\"2026-11-17T07:55:09\""
+  },
+  {
+   "venue": "apex",
+   "row": "\"my-inval-1f352dca996abbd9c1025adf73fbcb4c7cd62671\",\"LegalEntity\",\"Apex Equity\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-11-06T07:55:10\""
+  },
+  {
+   "venue": "the trading pit",
+   "row": "\"my-inval-202ce48ccd76e419e6fe8cd7b5358d8a250a4582\",\"LegalEntity\",\"The Trading Pit\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2025-12-06T07:55:03\",\"2026-11-28T07:55:08\",\"2025-12-06T07:55:03\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-26bc5d9ef728eb5581f1ee74847dc120a5442777\",\"LegalEntity\",\"Trade Master Partners\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2026-08-03T09:33:14\""
+  },
+  {
+   "venue": "binance",
+   "row": "\"my-inval-2af1fc2a5ac817126fee6b4929a30178f8ce64e8\",\"LegalEntity\",\"Binance Market Network\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "binance",
+   "row": "\"my-inval-30699f64135020ba14ec663c39161dc3e3276f27\",\"LegalEntity\",\"Binance PRO MYR\",\"Bitcoin MYR\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "vertex",
+   "row": "\"my-inval-44ef75cc5836970194ecfebc8d4baff4208091d8\",\"LegalEntity\",\"Vertex Ventures\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "kucoin",
+   "row": "\"my-inval-556261302c9c1b3d75452a07ac6937373848878a\",\"LegalEntity\",\"Kucoin\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "kraken",
+   "row": "\"my-inval-6399784efc9dfd9b73b1bee184a9c1057fa18649\",\"LegalEntity\",\"Global Kraken\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "luno",
+   "row": "\"my-inval-65bc6297fd542a8c029ba2efd1547667a995a2b9\",\"LegalEntity\",\"Luno Gold Trader\",\"Luno Trader\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-6e043c2410492d26995a9a43fd1e75edbbde27bf\",\"LegalEntity\",\"XM Trader Malaysia\",\"Pelaburan XM Malaysia;Saham Komuniti XM;XM Broker;XM Master Trading;XM Member of Trader\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2026-08-05T18:40:33\""
+  },
+  {
+   "venue": "apex",
+   "row": "\"my-inval-71be8342ae9f22f9b247b324fcf9ba9dc00c32b9\",\"LegalEntity\",\"Apex Investment\",\"Apex Invests\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "echo",
+   "row": "\"my-inval-7ae609cdb13d79c0d3e33d6768f561975402941e\",\"LegalEntity\",\"Echo FX Trade\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-02-26T07:55:03\",\"2026-11-28T07:55:08\",\"2026-02-26T07:55:03\""
+  },
+  {
+   "venue": "apex",
+   "row": "\"my-inval-8852da68e371b9d3f41f2252a0fc45604bb46da2\",\"LegalEntity\",\"Potential clone entity - Apex Anchor Capital\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-09-07T07:55:02\",\"2026-11-28T07:55:08\",\"2026-08-03T09:33:14\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-8dd8508ea32a353465f1781d0f3889b421050542\",\"LegalEntity\",\"Quotex Mastertrade\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-95bf89181f96caf326ea1f4a01c460067f7f26b5\",\"LegalEntity\",\"Sahabat Master Binary Invest Malaysia\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-09-21T07:55:02\",\"2026-11-28T07:55:08\",\"2026-09-21T07:55:02\""
+  },
+  {
+   "venue": "htx",
+   "row": "\"my-inval-97551c1458b63abfb78fcff63e033fce4b1dfa84\",\"LegalEntity\",\"Huobi Global/HTX\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-01-12T07:55:03\",\"2026-11-28T07:55:08\",\"2026-01-12T07:55:03\""
+  },
+  {
+   "venue": "luno",
+   "row": "\"my-inval-9cd66b4c203b2a60fa1ef26d3fd1c3e3b96b5f10\",\"LegalEntity\",\"Luno\",\"Valr Trading\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-11-06T07:55:10\""
+  },
+  {
+   "venue": "apex",
+   "row": "\"my-inval-a5528acab8446571cd63405f3b2f5bb175a9cea5\",\"LegalEntity\",\"Apex Securities WhatsApp Group\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-b3b865b7b220172d024bad73150ae7d798bcfe36\",\"LegalEntity\",\"Saham Mastery\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-b42006b65cd3b55a84a5014164e892af16ffcf63\",\"LegalEntity\",\"LTM Tech Sdn Bhd (1366874-M)\",\"Lifestyle Trading Masterclass\",\"\",\"\",\"No. H-7-2, Block H, Setiawalk Perisaran Wawasan, Persiaran Bandar Puchong, 47160 Puchong, Selangor\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "binance",
+   "row": "\"my-inval-b578ad282661c9a2f8352a1455015d909bf5411f\",\"LegalEntity\",\"Global Binance Syariah\",\"Global Binance;PGB Investment\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-e19b7c9cff4eafc57b916f7b3b6f25a6ea4dc196\",\"LegalEntity\",\"LMJ Master Trade\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "luno",
+   "row": "\"my-inval-e3ecfc218799661871aca82493e0db4ebda1497e\",\"LegalEntity\",\"Luno Malaysia01 (Telegram Group)\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2026-08-10T10:36:16\",\"2026-11-28T07:55:08\",\"2026-08-10T10:36:16\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-e7d747cb27869c29e57eebc650afdc890bec2d0f\",\"LegalEntity\",\"Gold Master Trade\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-f23597e30c2109a0a0aeec278168d73856618a3d\",\"LegalEntity\",\"Binary Commerce\",\"Master Binary Trading Signals\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "binance",
+   "row": "\"my-inval-fbc69680c468a883d87b0389455565c94fae4e82\",\"LegalEntity\",\"Global Binance Pro\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-06-20T15:26:17\",\"2026-11-28T07:55:08\",\"2024-06-20T16:17:25\""
+  },
+  {
+   "venue": "aster",
+   "row": "\"my-inval-fd11096a7b1d4e6159eafaebbfa5991cb4df7d04\",\"LegalEntity\",\"Potential clone entity - Saham Mastery\",\"Wealth Academy\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Malaysia Securities Commission Investor Alert List\",\"2024-08-30T07:55:15\",\"2026-11-28T07:55:08\",\"2024-08-30T07:55:15\""
+  }
+ ]
+}
