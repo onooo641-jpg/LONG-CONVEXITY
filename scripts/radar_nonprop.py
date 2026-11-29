@@ -945,6 +945,42 @@ def n10c_minute_check(fetch, today, rows, health, out: Path):
         health["N10c minute check"] = "no fills in the last 3 days"
 
 
+SC_WATCH = ["hyperliquid", "paradex", "dydx", "aster dex", "asterdex", "extended exchange", "lighter", "backpack exchange", "pacifica",
+            "grvt", "orderly", "bluefin", "hibachi", "ethereal", "nado", "drift protocol", "jupiter exchange", "gmx", "uniswap",
+            "kyberswap", "1inch", "cow swap", "cow protocol", "sonar", "legion", "buidlpad", "pump.fun", "coinbase", "topstep",
+            "lucid trading", "lucidflex", "daytraders", "tradeday", "crosstrade", "ninjatrader", "tradovate", "rithmic", "akash",
+            "nexus mutual", "the trading pit"]
+
+
+def n23_sc_alert_watch(fetch, today, rows, health, out: Path):
+    """N23: weekly check of the SC Malaysia Investor Alert List (OpenSanctions export) for venues/firms the repo uses."""
+    if pd.Timestamp(today).dayofweek != 0 and (out / "sc_alert_watch.parquet").exists():
+        health["N23 SC alert watch"] = "weekly (Mondays)"
+        return
+    _, t = fetch("https://data.opensanctions.org/datasets/latest/my_investor_alert_list/targets.simple.csv", tries=2)
+    if not t:
+        health["N23 SC alert watch"] = "fetch failed"
+        return
+    recs = []
+    for line in t.splitlines()[1:]:
+        low = line.lower()
+        for v in SC_WATCH:
+            if v in low:
+                parts = [x.strip('"') for x in line.split('","')]
+                recs.append({"venue": v, "entity": parts[2] if len(parts) > 2 else "", "first_seen": parts[13] if len(parts) > 13 else "",
+                             "checked": today})
+    f = out / "sc_alert_watch.parquet"
+    old = pd.read_parquet(f) if f.exists() else pd.DataFrame(columns=["venue", "entity", "first_seen", "checked"])
+    new = pd.DataFrame(recs, columns=old.columns)
+    fresh = new[~(new["venue"] + "|" + new["entity"]).isin(old["venue"] + "|" + old["entity"])]
+    for _, r in fresh.iterrows():
+        _lead(rows, today, "N23", f"sc_alert_{r['venue']}_{r['entity']}"[:120], "SC Malaysia",
+              f"SC Investor Alert List now includes '{r['entity']}' (watch term '{r['venue']}') - check docs/REGULATORY_CHECK_SC_20261129.md",
+              None, "https://www.sc.com.my/resources/media/investor-alert-updates")
+    pd.concat([old, fresh], ignore_index=True).to_parquet(f, index=False)
+    health["N23 SC alert watch"] = f"{len(new)} watch-term matches; new this check {len(fresh)}"
+
+
 def run(fetch, jget, today, out: Path, root: Path, changes_today):
     """Returns (leads_all, new_today, health)."""
     rows, health = [], {}
@@ -964,6 +1000,7 @@ def run(fetch, jget, today, out: Path, root: Path, changes_today):
                      ("N20", lambda: n20_hyperevm_gaps(fetch, today, rows, health, out)),
                      ("N21", lambda: n21_akash_gpu(fetch, today, rows, health, out)),
                      ("N22", lambda: n22_dex_newpool_bids(fetch, today, rows, health, out)),
+                     ("N23", lambda: n23_sc_alert_watch(fetch, today, rows, health, out)),
                      ("N12", lambda: n12_korea(fetch, today, rows, health, out))):
         try:
             fn()
