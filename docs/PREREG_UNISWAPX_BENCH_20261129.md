@@ -51,3 +51,21 @@ All results are reported honestly in the application, whatever they are.
 python3 tools/uniswapx_bench.py --hours 0.25 --dir data/uniswapx_bench_smoke
 python3 tools/uniswapx_bench.py --summarize --dir data/uniswapx_bench
 ```
+
+## Smoke session result and mechanical fixes (2026-11-29, before the 48 h run; `data/uniswapx_bench_smoke/`)
+**Smoke run (15 min):** 2 orders, both filled.
+
+| Source | Result |
+|---|---|
+| ParaSwap | median 78 ms |
+| KyberSwap | 288 ms |
+| OpenOcean | 1,290 ms (outside the budget) |
+| Odos | HTTP 530 (Cloudflare) on `/sor/quote/v2` |
+
+**Fixes:**
+- Odos tries `/sor/quote/v3` first, then v2.
+- HTTP connections are kept alive (`requests.Session`), so quotes do not pay a new TLS handshake each time.
+- Connections are warmed at start and every ~30 s while no orders are open; warm-up quotes are not logged.
+
+These are engineering changes to the quoter being benchmarked, made before the measured run. The rules, budget and pass criteria are
+unchanged.

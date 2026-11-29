@@ -43,9 +43,25 @@ def log(event):
         fh.write(json.dumps(event) + "\n")
 
 
+try:  # persistent connections (keep-alive) when requests is available; plain urllib otherwise
+    import requests as _rq
+    _SESS = _rq.Session()
+    _SESS.mount("https://", _rq.adapters.HTTPAdapter(pool_connections=16, pool_maxsize=32))
+except Exception:  # noqa: BLE001
+    _SESS = None
+
+
 def _http(url, body=None, timeout=3.0):
     data = json.dumps(body).encode() if body is not None else None
     h = {"User-Agent": "Mozilla/5.0 (uniswapx-bench; read-only research)", "Accept": "application/json"}
+    if _SESS is not None:
+        try:
+            r = _SESS.post(url, json=body, headers=h, timeout=timeout) if body is not None else _SESS.get(url, headers=h, timeout=timeout)
+            if r.status_code >= 400:
+                return {"_error": f"HTTP {r.status_code} {r.text[:160]}"}
+            return r.json()
+        except Exception as e:  # noqa: BLE001
+            return {"_error": f"{type(e).__name__}: {str(e)[:120]}"}
     if data:
         h["Content-Type"] = "application/json"
     try:
@@ -92,7 +108,9 @@ def q_kyber(tin, tout, amt):
 def q_odos(tin, tout, amt):
     body = {"chainId": P.CHAIN, "inputTokens": [{"tokenAddress": nat(tin, P.NATIVE_UX), "amount": str(amt)}],
             "outputTokens": [{"tokenAddress": nat(tout, P.NATIVE_UX), "proportion": 1}], "slippageLimitPercent": 0.5, "compact": True}
-    d = _http("https://api.odos.xyz/sor/quote/v2", body)
+    d = _http("https://api.odos.xyz/sor/quote/v3", body)
+    if not (d or {}).get("outAmounts"):
+        d = _http("https://api.odos.xyz/sor/quote/v2", body)
     outs = (d or {}).get("outAmounts") or []
     if not outs:
         return {"error": d.get("_error") or "no route"}
@@ -147,8 +165,16 @@ def quote_all(tin, tout, amt):
     return out
 
 
+def warm():
+    """Open the keep-alive connections before measuring (WETH -> USDC on Arbitrum)."""
+    weth, usdc = "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1", "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+    for _ in range(2):
+        quote_all(weth, usdc, 10 ** 17)
+
+
 def run(hours):
     end_at = time.time() + hours * 3600
+    warm()
     tracked, gone, last_sum = {}, {}, 0.0
     log({"event": "start", "hours": hours})
     while time.time() < end_at:
@@ -177,6 +203,8 @@ def run(hours):
                 log({"event": "final", "hash": h, "status": "unknown"})
                 gone.pop(h)
                 tracked.pop(h, None)
+        if not open_now and int(time.time()) % 30 < 2:
+            warm()  # keep connections alive between orders (not logged)
         if time.time() - last_sum > 600:
             summarize(quiet=False)
             last_sum = time.time()

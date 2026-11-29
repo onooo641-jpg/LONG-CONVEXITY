@@ -33,6 +33,7 @@ jobs:
           echo "DIR=$DIR" >> "$GITHUB_ENV"
           THIS=$(python3 -c "print(min(float('$HOURS'), float('$REMAINING')))")
           echo "session hours $THIS, remaining before $REMAINING"
+          pip install --quiet requests || true
           python3 tools/uniswapx_bench.py --hours "$THIS" --dir "$DIR" || true
           python3 tools/uniswapx_bench.py --summarize --dir "$DIR" || true
           echo "THIS=$THIS" >> "$GITHUB_ENV"; echo "REMAINING=$REMAINING" >> "$GITHUB_ENV"
