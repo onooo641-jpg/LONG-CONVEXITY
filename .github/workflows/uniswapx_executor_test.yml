@@ -1,0 +1,32 @@
+# Unit tests (mocks, no fork, no keys, nothing deployed) for contracts/src/UniswapXExecutor.sol (#371 quoter kit).
+name: uniswapx executor tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [contracts/src/UniswapXExecutor.sol, contracts/test/UniswapXExecutor.t.sol, .github/workflows/uniswapx_executor_test.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+      - name: forge test
+        run: |
+          cd contracts
+          forge test --match-contract UniswapXExecutorTest -vv 2>&1 | tee ../docs/jx_runs/uniswapx_executor_test.txt
+          test ${PIPESTATUS[0]} -eq 0
+      - name: Commit output
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/uniswapx_executor_test.txt
+          git commit -m "uniswapx executor tests: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
