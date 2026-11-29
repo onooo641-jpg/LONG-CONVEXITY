@@ -54,3 +54,16 @@ Thin DEX pools have gaps and stray prints that CEX data does not. The engine (`R
   - fills and mean by network;
   - Stage 1 and Stage 2 date spans (GeckoTerminal's free history may be short).
 - **Verdict rule and costs: unchanged.**
+
+## Result (2026-11-29; `docs/jx_runs/batch_nf47_20261129.txt`, re-run identical): **FAIL**
+**Data:** GeckoTerminal's free API served at most **~184 days** per pool, not the 1,000 requested.
+- 496 pools: Solana 181, BSC 139, Base 112, Arbitrum 64.
+- Only 157 have ≥ 60 bars, and Stage 1 (before 2026) has no fills.
+
+**Stage 2 (2026, harsh):** 732 fills, mean **−1.83%** (t −2.32), 37% winners, −$23K/yr.
+- By network: BSC −2.49% (564), Arbitrum −3.45% (40), Solana −0.33% (27), Base +2.11% (101).
+- The fail comes **despite** the survivorship bias in its favour.
+
+**Reading:** DEX-only tokens that wick 15% or more keep falling. Their forced sellers are not mechanical liquidations (these tokens
+have no perps or lending markets), so a wick is information, not a temporary dislocation. This supports the re-evaluation: #529 works
+only where the forced seller is a liquidation engine.

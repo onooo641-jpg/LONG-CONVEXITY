@@ -1,0 +1,5 @@
+NF47 #775: 157 DEX-only pools with >= 60 bars ({'bsc': 90, 'base': 32, 'arbitrum': 30, 'solana': 5}), 2025-06-23..2026-11-29; excluded symbols 50
+   Stage 1 (2025-06-23..2025-12-31, harsh): no fills
+   Stage 2 (2026-01-01..2026-11-25, harsh): fills 732, mean -1.83% (t -2.32, win 37%), $-23,316/yr, without best day $-25,997/yr, top-10 fills nan% of P&L
+   Stage 2 by network: arbitrum n 40 mean -3.45%; base n 101 mean +2.11%; bsc n 564 mean -2.49%; solana n 27 mean -0.33%
+   VERDICT FAIL

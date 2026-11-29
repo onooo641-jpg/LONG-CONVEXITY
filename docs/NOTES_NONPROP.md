@@ -743,3 +743,8 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Strong overall:** Stage 2 harsh +3.33%/fill (t 7.58).
 - **Concentrated in 2019–23 and negative in 2025** (−2.52%); 2017 was also −1.45%.
 - **The edge is fading,** and the data only covers survivors. Not pursued.
+
+## 2026-11-29 — NF47: #529 on DEX-only tokens FAILS (#775)
+- **Result:** −1.83%/fill (t −2.32) in 2026, even with today's surviving pools.
+- **Why:** wicks on tokens without a liquidation engine are information (they keep falling), not forced-selling dislocations.
+- **This confirms the re-evaluation:** #529 needs a mechanical forced seller.
