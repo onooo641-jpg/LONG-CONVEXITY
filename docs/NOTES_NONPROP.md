@@ -706,3 +706,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - #627 concentration: one SN53 hold made +294% (July 2026); SN110/SN80 add more. The other 89 holds average +1.0%/month (price-only −2.8%): a right-tail momentum bet, not steady income.
 - #627 yield model verified against on-chain validator dividends on 12 subnets: median model/measured 0.87 (model conservative), 95% within 0.5–2; only very young subnets are overstated. Yield half of #627 is real; concentration remains the weakness.
 - NF30 Virtuals agents: too thin to test (0–5 tokens a month above $20K daily volume). Not a momentum slot.
+
+## 2026-11-29 — R12 venue order limits vs #529 (#773)
+- **Hyperliquid fits.** The strategy places ≤ 377 orders/day against a 1,000 open-order limit, and the action budget is never
+  exceeded.
+- **dYdX does not fit at $15K.** The equity tier allows 100 stateful orders per subaccount with $10K–100K of net collateral, but #529 needs
+  a median of 358 orders/day. That cuts dYdX #529 from ~$19.6K to **~$10K/yr**. Three $10K+ subaccounts (post-hoc: 300 orders, 81%)
+  or short-term orders would be needed. The planner now enforces the cap.
+- **Paradex fits.** Details in `docs/PREREG_BATCH_R12_20261129.md`.

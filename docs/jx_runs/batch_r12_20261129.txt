@@ -1,0 +1,11 @@
+hyperliquid: orders per day median 303, 95th pct 362, max 377; harsh fills below $10: 3.3%
+   uncapped: base $29,845/yr, S5 $15,118/yr
+   cap 1000 orders/day: S5 $15,499/yr (103% of uncapped), days at cap 0.0%
+dydx: orders per day median 358, 95th pct 474, max 487; harsh fills below $10: 29.3%
+   uncapped: base $33,389/yr, S5 $27,672/yr
+   cap 100 orders/day: S5 $14,504/yr (52% of uncapped), days at cap 91.7%
+   cap 10 orders/day: S5 $1,788/yr (6% of uncapped), days at cap 100.0%
+hyperliquid action budget: actions/yr 107,700, traded/yr $1,309,609; days over budget 0 (first none)
+paradex (#636, 1 order/market/day): markets per day median 33, max 49; max orders per market per day 1 (limit 100); total per day max 49 (limit 48,000/min)
+
+VERDICT hyperliquid PASS; dydx (cap 100) FAIL (real-fill scaled $10,298/yr; cap 10 would give $1,269/yr); paradex PASS (desk)

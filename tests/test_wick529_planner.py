@@ -91,3 +91,13 @@ def test_683_rule():
     assert P.plan_683("OLD", hb, 0, 73 * 3_600_000) == []  # past 72 h
     thin = [(0, 1.0, 1.1, 0.9, 1.0, 100.0)]
     assert P.plan_683("THIN", thin, 0, now) == []  # < $20K hour volume
+
+
+def test_cap_orders_keeps_whole_coins_by_volume():
+    import tools.wick529.planner as P
+    rows = [{"coin": "A", "size_usd": 50, "usdvol_prev": 1e6}, {"coin": "A", "size_usd": 50, "usdvol_prev": 1e6},
+            {"coin": "B", "size_usd": 50, "usdvol_prev": 2e6}, {"coin": "C", "size_usd": 5, "usdvol_prev": 9e6},
+            {"coin": "D", "size_usd": 50, "usdvol_prev": 5e5}]
+    out = P.cap_orders(rows, 2)
+    assert [r["coin"] for r in out] == ["B"]  # C dropped (< $10), A's two orders do not fit after B
+    assert [r["coin"] for r in P.cap_orders(rows, 3)] == ["B", "A", "A"]

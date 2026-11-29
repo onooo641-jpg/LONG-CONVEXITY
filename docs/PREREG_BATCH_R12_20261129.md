@@ -45,3 +45,34 @@ many orders, and how much harsh-fill P&L is left once their limits apply?
 ```
 uv run python -m scripts.batch_r12_20261129 | tee docs/jx_runs/batch_r12_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/batch_r12_20261129.txt`, re-run identical)
+- **Hyperliquid: PASS.**
+  - Orders per day: median 303, maximum 377, against the 1,000 open-order limit, which never binds.
+  - Action budget (stress model): about 108K actions/yr against about $1.31M traded/yr, so it is never exceeded.
+  - Only 3.3% of harsh fills are under $10.
+  - S5 $15.1K/yr, unchanged by the limits.
+- **dYdX (one $15K subaccount, 100 stateful orders): FAIL.**
+  - The strategy needs a median of 358 orders per day (maximum 487), so the 100-order cap binds on 92% of days.
+  - Capped S5 is $14.5K/yr, **52%** of the uncapped $27.7K. The uncapped figure runs through the same filter and is $27,742 by the
+    direct check.
+  - Scaled by R10's real-fill share this is $10.3K/yr. That clears the $10K bar but misses the 75% retention bar.
+  - At 10 orders (net collateral under $10K) it is $1.3K/yr, which is useless.
+  - 29% of harsh fills are under $10: dYdX has many very thin markets.
+- **Paradex: PASS (desk).** At most 49 markets per day with one order each, against limits of 100 per market and 800 requests per second.
+
+**Post-hoc information (not a pass):**
+- Same priority rule at larger caps: 200 orders gives $19.8K/yr S5 (71%); 300 orders gives $22.6K/yr (81%).
+- Every subaccount is checked against the tiers separately, so 300 slots would need three subaccounts each holding ≥ $10K net collateral
+  (about $30K on dYdX).
+- Short-term orders (not tier-limited, re-placed every ~20 blocks) are another route. Their block rate limits are not verified yet.
+- Any of these would need a new pre-registration.
+
+**Mechanical fix:** `tools/wick529/planner.py` now:
+- caps dYdX at `--dydx-max-orders` (default 100), keeping whole coins by previous-day USD volume;
+- drops orders under $10 on both venues.
+Test: `test_cap_orders_keeps_whole_coins_by_volume`.
+
+**Consequence:** dYdX #529 on a $15K pot is about **$10K/yr** after the order limit and real-fill share, not $19.6K. Hyperliquid remains the
+main venue. A dYdX-only plan (the venue not on the SC list) needs about $30K across three subaccounts, or a short-term-order bot,
+to reach about $16K/yr (that is $22.6K × 0.71).

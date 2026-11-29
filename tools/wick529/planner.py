@@ -67,7 +67,7 @@ def levels(bars):
     x = min(max(K * sig, CLIP_LO), CLIP_HI)
     usdvol_prev = bars[-1][5] * bars[-1][4]
     return {"prev_close": prev, "sigma30": sig, "x522": x, "level522": prev * (1 - x), "level389": prev * (1 - X389),
-            "size_usd": min(CAP_USD, VOL_SHARE * usdvol_prev)}
+            "size_usd": min(CAP_USD, VOL_SHARE * usdvol_prev), "usdvol_prev": usdvol_prev}
 
 
 def plan_636(coin, bars):
@@ -155,6 +155,25 @@ def plan_dydx(day0):
     return rows
 
 
+MIN_ORDER_USD = 10.0   # Hyperliquid minimum order value; applied to dYdX too (R12)
+DYDX_MAX_ORDERS = 100  # dYdX stateful open-order limit for one subaccount with $10K-$100K net collateral (R12, docs/PREREG_BATCH_R12_20261129.md)
+
+
+def cap_orders(rows, k):
+    """R12: keep whole coins in descending previous-day USD volume while the total order count stays <= k; drop orders < $10."""
+    rows = [r for r in rows if r["size_usd"] >= MIN_ORDER_USD]
+    by = {}
+    for r in rows:
+        by.setdefault(r["coin"], []).append(r)
+    out, n = [], 0
+    for coin in sorted(by, key=lambda c: -by[c][0].get("usdvol_prev", 0.0)):
+        if n + len(by[coin]) > k:
+            break
+        out += by[coin]
+        n += len(by[coin])
+    return out
+
+
 def plan_hl_newlistings(uni):
     now = int(time.time() * 1000)
     rows = []
@@ -179,6 +198,8 @@ def main():
     ap.add_argument("--paradex", action="store_true", help="also plan #636 bids on Paradex (daily bars built from hourly klines)")
     ap.add_argument("--newlistings", action="store_true", help="plan #683 hourly bids for Hyperliquid perps listed < 72 h ago")
     ap.add_argument("--dydx", action="store_true", help="also plan #529 bids on dYdX (not on the SC Malaysia alert list)")
+    ap.add_argument("--dydx-max-orders", type=int, default=DYDX_MAX_ORDERS,
+                    help="dYdX stateful open-order limit for the subaccount's equity tier (100 at $10K-$100K net collateral)")
     ap.add_argument("--no-hyperliquid", action="store_true", help="skip Hyperliquid (e.g. if access is restricted)")
     a = ap.parse_args()
     global CAP_USD
@@ -192,12 +213,12 @@ def main():
         bars = [(int(b["t"]), float(b["o"]), float(b["h"]), float(b["l"]), float(b["c"]), float(b["v"])) for b in k if int(b["t"]) < day0]
         if bars and bars[0][0] > day0 - 31 * DAY_MS:  # listed < 30 days before the planned day
             continue
-        rows += plan_for(u["name"], bars, u.get("szDecimals"))
+        rows += [r for r in plan_for(u["name"], bars, u.get("szDecimals")) if r["size_usd"] >= MIN_ORDER_USD]
         time.sleep(0.2)
     if a.paradex:
         rows += plan_paradex(day0)
     if a.dydx:
-        rows += plan_dydx(day0)
+        rows += cap_orders(plan_dydx(day0), a.dydx_max_orders)
     if a.newlistings:
         rows += plan_hl_newlistings(uni)
     day_s = time.strftime("%Y-%m-%d", time.gmtime(day0 / 1000))

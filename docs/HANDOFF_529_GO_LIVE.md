@@ -12,6 +12,7 @@
 | R7 | capacity: roughly linear to about $60K |
 | R8 | fills are real wicks: median $4M at the bid, 37 minutes through |
 | S2d | no margin reserved by resting orders |
+| R12 | venue order limits: HL fits (≤ 377 orders/day vs 1,000; action budget never exceeded); dYdX capped at 100 orders loses 48% |
 | D1/D4/D6 | 2018–23 eras and risk |
 
 **Remaining gate:** forward paper test, radar N10 + N10b + N10c (minute check), 2026-12-01 → 2027-01-26.
@@ -26,8 +27,9 @@
 - `--paradex`: #636 bids on Paradex, daily bars from hourly klines.
 - `--newlistings`: #683 hourly bids for Hyperliquid perps listed less than 72 h ago. These need an hourly run.
 - `--pot N`: per-fill cap = pot ÷ 10.
-- `--dydx`: #529 on dYdX, which is **not** on the SC Malaysia alert list (R9: robust under harsh fills; R10: fills are real, about $19.6K/yr
-  counting real fills only; capacity limited, so do not scale it like HL).
+- `--dydx`: #529 on dYdX, which is **not** on the SC Malaysia alert list (R9: robust under harsh fills; R10: fills are real; **R12: the dYdX limit of 100
+  stateful orders per $10K–100K subaccount cuts it to about $10K/yr on a $15K pot**; ~$30K over three subaccounts restores ~$16K/yr).
+  The planner caps dYdX at `--dydx-max-orders` (default 100).
 - `--no-hyperliquid`: skip Hyperliquid entirely.
 - All rules are tested against the backtests (`tests/test_wick529_planner.py`).
 
