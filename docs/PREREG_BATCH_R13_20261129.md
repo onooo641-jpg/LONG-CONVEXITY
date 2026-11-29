@@ -27,3 +27,26 @@
 ```
 uv run python -m scripts.batch_r13_20261129 | tee docs/jx_runs/batch_r13_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/batch_r13_20261129.txt`, re-run identical): **PASS**
+**Process note:** this plan was written before any run. Parts (a), (c) and the pot sizes were run once before the plan was pushed; the
+funding part (b) ran only after the push. One mechanical fix was made before any figure was recorded: delisted #522 fills are now
+dropped before the #389/#522 merge, as the engine does. With that, the base reproduces the engine exactly ($15,118/yr).
+
+- **(a) Open-gap rejections:** 1 fill of 3,125 (0.03%). Effect +$89/yr (a losing fill removed).
+- **(b) Funding:** HL hourly funding covers 97% of fill-days.
+  - The mean charge is **−0.008% per fill**: on crash days funding is negative, so longs are **paid**.
+  - Base with funding: $16,030/yr (+$912).
+- **(c) Delisted holds:** 2 #522 fills.
+  - (c1) exit at the fill-day close: +$1,680/yr (both were winners);
+  - (c2) −50% loss: −$303/yr.
+- **All together (a+b+c1): $17,801/yr** (118% of R12) → **PASS**. With (c2) instead: $15,818/yr.
+- **Smaller pots (harsh, no extra frictions):**
+
+| Pot | Per year | Return on the pot |
+|---|---|---|
+| $5K | $5,222 | 104% |
+| $10K | $10,243 | 102% |
+| $15K | $15,118 | 101% |
+
+**Conservative planning figure (excluding the c1 windfall):** ~$15.8K/yr on $15K, about 100% a year at any pot size from $5K up.

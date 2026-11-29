@@ -32,7 +32,7 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
 | $10K | ~$10.2K |
 | $15K | ~$15.1K |
 
-  The return is about 100% at every size. Funding costs are being measured: R13 (b), pending.
+  The return is about 100% at every size. **R13 PASS:** funding on overnight holds pays longs on crash days (+$0.9K/yr), and all frictions together give $15.8–17.8K/yr on $15K.
 - **Money needed to start** (`docs/PREREG_529_START_RISK_20261129.md`, $15K pot):
   - deepest drop below the start: 1 in 10 worse than −$3,150, worst −$7,423 (Binance 2020–26 path);
   - 12-month result: losing in 4% of starts (worst −$993);
