@@ -72,3 +72,20 @@
   - #208 cross-venue funding gaps;
   - #351 futures momentum.
 - **Focus:** #529 and its add-ons, prop recycling, UniswapX, CoW, NF43, NF40, #536, #627, #529 on Luno.
+
+## 2026-11-29 — Jx: alternate NF and D batches
+- **Order:** NF (new idea) → D (durable re-test on older, unseen history) → NF → D → …
+- **R (robustness) batches** go in whenever an idea passes.
+- **Every batch follows the checklist:**
+  - plan pushed before data;
+  - data-quality rules written before results;
+  - unit tests for new logic;
+  - harsh fills;
+  - concentration and split diagnostics;
+  - identical re-run;
+  - ledger, candidates and notes updated.
+- **Queue:**
+  1. NF47 (DEX-only wick bids; data fetching);
+  2. D13 (#555 Upbit panic-dump long on older history, if the data reaches back);
+  3. NF48 (#529 on SC-registered Malaysian exchanges, if their APIs give history);
+  4. D14 (the durable test of whatever passes next).
