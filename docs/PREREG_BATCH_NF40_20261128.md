@@ -97,3 +97,9 @@
 **Reading so far:** only Lighter's zero-fee, non-major crypto markets show a positive maker markout (+1 bps) without stock perps.
 The upper-bound caveats of Stage 1 still apply: queue position and adverse selection, plus Lighter's standard-account latency.
 Sessions 2 (2026-11-30) and 3 (2026-12-02) decide.
+
+## Note (2026-11-28): points are upside only
+- If NF40 Stage 2 passes (passive quoting roughly free or better), any live points programme on that venue adds to it. NF25 measured
+  Lighter at about $590 per $1M of volume and Paradex at about $25–100.
+- Points are not counted in any verdict, because the yields decay programme by programme (NF25).
+- Self-trading or wash volume to farm points stays excluded.
