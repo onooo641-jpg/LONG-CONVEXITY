@@ -566,6 +566,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-29 — Batch NF46: points-campaign airdrop yields crowded out (FAIL)
+- Early 2024 paid 35–611%/yr on deposits (Ethena, ether.fi, EigenLayer, Renzo).
+- From late 2024 it was 2–14% (Puffer, Swell, Solv, Lombard, Babylon, Resolv, Spark).
+- Only "first weeks of a new campaign" would pay, and that cannot be picked in advance.
+
 ## 2026-11-29 — Batch R8: #529's historical fills were real wicks, not stray prints
 - In 3,000 sampled Binance fills, the median volume traded at or below the bid was $4M, with a median of 37 minutes through the bid.
 

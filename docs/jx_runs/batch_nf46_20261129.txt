@@ -1,0 +1,23 @@
+Per campaign (airdrop value at the TGE-day price / (mean TVL over the window x window years)):
+
+   ENA    #764 stablecoin  2024-02-19..2024-04-01  mean TVL $     899M  price $0.8417  airdrop $  631.3M  ->  610.7%/yr   (TVL days covered 102%, TVL series from 2023-12-14; 750M ENA (5%), shards S1)
+   USUAL  #764 stablecoin  2024-07-10..2024-11-25  mean TVL $     252M  price $nan  airdrop $    nanM  ->    nan%/yr  [DROPPED: TVL < $500M]   (TVL days covered 97%, TVL series from 2024-07-15; 340M (8.5%) Pills; window start approx (mainnet))
+   RESOLV #764 stablecoin  2024-09-15..2025-06-01  mean TVL $     337M  price $0.3334  airdrop $   33.3M  ->   13.9%/yr  [DROPPED: TVL < $500M]   (TVL days covered 99%, TVL series from 2024-09-17; 10% S1 (6% unlocked at TGE); start approx)
+   SPK    #764 stablecoin  2023-08-20..2024-05-20  mean TVL $   1,673M  price $0.0574  airdrop $    7.5M  ->    0.6%/yr   (TVL days covered 100%, TVL series from 2023-05-01; S1 pre-farm 130.4M (FAQ says 60M; lower bound shown too))
+   HUMA   #764 stablecoin  2025-03-01..2025-05-20  mean TVL $     nanM  price $0.0665  airdrop $   33.2M  ->    nan%/yr  [DROPPED: TVL < $500M]   (TVL days covered 0%, TVL series from 2026-05-27; 5% initial airdrop; window approx)
+   EIGEN  #765 ETH         2023-06-14..2024-03-15  mean TVL $   1,660M  price $3.8400  airdrop $  433.9M  ->   34.7%/yr   (TVL days covered 100%, TVL series from 2023-06-14; S1 113M (6.75%); tradable 2024-10-01)
+   ETHFI  #765 ETH         2023-11-15..2024-03-15  mean TVL $     629M  price $3.3100  airdrop $  198.6M  ->   95.4%/yr   (TVL days covered 101%, TVL series from 2023-03-02; 60M (6%; gitbook says 7.5%); start approx)
+   REZ    #765 ETH         2023-12-20..2024-04-26  mean TVL $     942M  price $0.1665  airdrop $  116.6M  ->   35.3%/yr   (TVL days covered 101%, TVL series from 2023-12-19; 7% of 10B after the increase; start approx)
+   PUFFER #765 ETH         2024-01-30..2024-10-01  mean TVL $   1,375M  price $0.6292  airdrop $   47.2M  ->    5.1%/yr   (TVL days covered 100%, TVL series from 2024-02-01; S1 75M (7.5%); end approx)
+   SWELL  #765 ETH         2023-06-01..2024-07-01  mean TVL $     455M  price $0.0402  airdrop $   34.2M  ->    6.9%/yr   (TVL days covered 100%, TVL series from 2023-04-14; Voyage 850M (8.5% incl. loyalty); window approx)
+   SOLV   #766 BTC         2024-06-01..2024-12-31  mean TVL $   1,355M  price $0.1229  airdrop $   86.0M  ->   10.9%/yr   (TVL days covered 100%, TVL series from 2024-05-17; S1 ~7.25% of ~9.66B; window approx)
+   BARD   #766 BTC         2024-08-01..2025-08-31  mean TVL $   1,448M  price $1.0620  airdrop $   42.5M  ->    2.7%/yr   (TVL days covered 92%, TVL series from 2024-09-04; 4% first airdrop (30M to Lux holders); window approx)
+   BABY   #766 BTC         2024-08-22..2025-03-31  mean TVL $   4,192M  price $0.0836  airdrop $   50.2M  ->    2.0%/yr   (TVL days covered 73%, TVL series from 2024-10-22; 6% to early supporters incl. phase-1 stakers; end approx)
+
+   dropped before measurement: {'FF': 'depositor share not separable from the 8.3% airdrop + sale + Kaito bucket', 'STABLE': '10% bucket also covers exchange/liquidity uses; depositor share not published', 'KERNEL': 'S1 share not found', 'BR': 'share not found', 'ELX': 'TGE/window not pinned down; protocol TVL far below $500M'}
+
+#764 stablecoin: n 2, median 305.7%/yr, mean 305.7%/yr; TGE 2025-26: n 1, median 0.6%/yr -> FAIL
+#765 ETH: n 5, median 34.7%/yr, mean 35.5%/yr; TGE 2025-26: n 0, median nan%/yr -> FAIL
+#766 BTC: n 3, median 2.7%/yr, mean 5.2%/yr; TGE 2025-26: n 3, median 2.7%/yr -> FAIL
+
+   SPK with the FAQ's 60M instead of 130.4M: 0.27%/yr
