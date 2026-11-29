@@ -1,0 +1,485 @@
+{
+ "ENA": [
+  {
+   "name": "Ethena USDe",
+   "slug": "ethena-usde",
+   "symbol": "ENA",
+   "gecko_id": null,
+   "tvl": 4927265497.222739,
+   "category": "Basis Trading"
+  },
+  {
+   "name": "Ethena USDtb",
+   "slug": "ethena-usdtb",
+   "symbol": "ENA",
+   "gecko_id": null,
+   "tvl": 310007357.6048222,
+   "category": "RWA"
+  },
+  {
+   "name": "Ethena Pay",
+   "slug": "ethena-pay",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 21006538.598131858,
+   "category": "Crypto Card Issuer"
+  },
+  {
+   "name": "Ethena tsUSDe",
+   "slug": "ethena-tsusde",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 1636878.607714378,
+   "category": "Yield"
+  },
+  {
+   "name": "BounceBit Ethena",
+   "slug": "bouncebit-ethena",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 28.17788110389565,
+   "category": "Yield"
+  }
+ ],
+ "USUAL": [
+  {
+   "name": "Usual USD0",
+   "slug": "usual-usd0",
+   "symbol": "USUAL",
+   "gecko_id": "usual",
+   "tvl": 78904167.0017378,
+   "category": "RWA"
+  },
+  {
+   "name": "Usual ETH0",
+   "slug": "usual-eth0",
+   "symbol": "USUAL",
+   "gecko_id": null,
+   "tvl": 1511266.1306821532,
+   "category": "Synthetics"
+  },
+  {
+   "name": "Usual EUR0",
+   "slug": "usual-eur0",
+   "symbol": "USUAL",
+   "gecko_id": null,
+   "tvl": 223999.16436039584,
+   "category": "RWA"
+  }
+ ],
+ "RESOLV": [
+  {
+   "name": "Resolv USR",
+   "slug": "resolv-usr",
+   "symbol": "RESOLV",
+   "gecko_id": "resolv",
+   "tvl": 6147133.654717061,
+   "category": "Basis Trading"
+  },
+  {
+   "name": "Resolvium",
+   "slug": "resolvium",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "Interface"
+  }
+ ],
+ "FF": [
+  {
+   "name": "Falcon Finance",
+   "slug": "falcon-finance",
+   "symbol": "FF",
+   "gecko_id": "falcon-finance-ff",
+   "tvl": 1548531092.6549911,
+   "category": "Basis Trading"
+  },
+  {
+   "name": "Falcon Bot",
+   "slug": "falcon-bot",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "Telegram Bot"
+  }
+ ],
+ "SPK": [
+  {
+   "name": "SparkLend",
+   "slug": "sparklend",
+   "symbol": "SPK",
+   "gecko_id": null,
+   "tvl": 3019474494.335042,
+   "category": "Lending"
+  },
+  {
+   "name": "Spark Liquidity Layer",
+   "slug": "spark-liquidity-layer",
+   "symbol": "SPK",
+   "gecko_id": null,
+   "tvl": 1623653202.6614823,
+   "category": "Onchain Capital Allocator"
+  },
+  {
+   "name": "Spark Savings",
+   "slug": "spark-savings",
+   "symbol": "SPK",
+   "gecko_id": null,
+   "tvl": 1004409723.0876453,
+   "category": "Yield"
+  },
+  {
+   "name": "Allspark",
+   "slug": "allspark",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 0,
+   "category": "Derivatives"
+  },
+  {
+   "name": "SparkleX",
+   "slug": "sparklex",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "Yield"
+  },
+  {
+   "name": "Sparkling Hyperliquid",
+   "slug": "sparkling-hyperliquid",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "Interface"
+  }
+ ],
+ "ELX": [
+  {
+   "name": "Elixir",
+   "slug": "elixir",
+   "symbol": "ELX",
+   "gecko_id": "elixir-finance",
+   "tvl": 78534.00479247351,
+   "category": "Yield"
+  }
+ ],
+ "HUMA": [
+  {
+   "name": "Huma",
+   "slug": "huma",
+   "symbol": "HUMA",
+   "gecko_id": "huma-finance",
+   "tvl": 346454911.77776736,
+   "category": "RWA"
+  },
+  {
+   "name": "HumanFi",
+   "slug": "humanfi",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "DEX Aggregator"
+  },
+  {
+   "name": "Human Passport",
+   "slug": "human-passport",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "Identity & Reputation"
+  },
+  {
+   "name": "Human ID",
+   "slug": "human-id",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": null,
+   "category": "Identity & Reputation"
+  }
+ ],
+ "STABLE": [
+  {
+   "name": "Tempo Stablecoin Dex",
+   "slug": "tempo-stablecoin-dex",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 13014596.827620761,
+   "category": "Dexs"
+  },
+  {
+   "name": "StableHodl",
+   "slug": "stablehodl",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 6360006.865527162,
+   "category": "Yield"
+  },
+  {
+   "name": "Djed Stablecoin",
+   "slug": "djed-stablecoin",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 3063019.3159701126,
+   "category": "Dual-Token Stablecoin"
+  },
+  {
+   "name": "International Stable Currency",
+   "slug": "international-stable-currency",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 2407787.200713198,
+   "category": "RWA"
+  },
+  {
+   "name": "Stable Swap V3",
+   "slug": "stable-swap-v3",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 2058002.1868897262,
+   "category": "Dexs"
+  },
+  {
+   "name": "KittyPunch StableKitty",
+   "slug": "kittypunch-stablekitty",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 615457.5159387297,
+   "category": "Dexs"
+  }
+ ],
+ "EIGEN": [],
+ "ETHFI": [
+  {
+   "name": "ether.fi Stake",
+   "slug": "ether.fi-stake",
+   "symbol": "ETHFI",
+   "gecko_id": null,
+   "tvl": 3179628923.378549,
+   "category": "Liquid Staking"
+  },
+  {
+   "name": "ether.fi Liquid",
+   "slug": "ether.fi-liquid",
+   "symbol": "ETHFI",
+   "gecko_id": null,
+   "tvl": 264911514.82604697,
+   "category": "Onchain Capital Allocator"
+  }
+ ],
+ "REZ": [
+  {
+   "name": "Renzo",
+   "slug": "renzo",
+   "symbol": "REZ",
+   "gecko_id": "renzo",
+   "tvl": 73669891.11264692,
+   "category": "Liquid Restaking"
+  }
+ ],
+ "PUFFER": [
+  {
+   "name": "Puffer Stake",
+   "slug": "puffer-stake",
+   "symbol": "PUFFER",
+   "gecko_id": null,
+   "tvl": 16165799.749174936,
+   "category": "Liquid Restaking"
+  },
+  {
+   "name": "Puffer Vaults",
+   "slug": "puffer-vaults",
+   "symbol": "PUFFER",
+   "gecko_id": null,
+   "tvl": 376116.2930250857,
+   "category": "Onchain Capital Allocator"
+  },
+  {
+   "name": "Puffer UniFi",
+   "slug": "puffer-unifi",
+   "symbol": "PUFFER",
+   "gecko_id": null,
+   "tvl": 370568.625154124,
+   "category": "Yield"
+  }
+ ],
+ "SWELL": [
+  {
+   "name": "Swell Liquid Restaking",
+   "slug": "swell-liquid-restaking",
+   "symbol": "SWELL",
+   "gecko_id": null,
+   "tvl": 18375868.073015958,
+   "category": "Liquid Restaking"
+  },
+  {
+   "name": "Swell Liquid Staking",
+   "slug": "swell-liquid-staking",
+   "symbol": "SWELL",
+   "gecko_id": null,
+   "tvl": 17332445.69856178,
+   "category": "Liquid Staking"
+  },
+  {
+   "name": "Swell L2 Farm",
+   "slug": "swell-l2-farm",
+   "symbol": "SWELL",
+   "gecko_id": null,
+   "tvl": 1223932.817113342,
+   "category": "Farm"
+  },
+  {
+   "name": "Swell BTC LRT",
+   "slug": "swell-btc-lrt",
+   "symbol": "SWELL",
+   "gecko_id": null,
+   "tvl": 341435.0913146184,
+   "category": "Yield Aggregator"
+  },
+  {
+   "name": "Swell Earn",
+   "slug": "swell-earn",
+   "symbol": "SWELL",
+   "gecko_id": null,
+   "tvl": 337302.15285249497,
+   "category": "Yield Aggregator"
+  },
+  {
+   "name": "Swellchain Bridge",
+   "slug": "swellchain-bridge",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 221091.73816742413,
+   "category": "Canonical Bridge"
+  }
+ ],
+ "KERNEL": [
+  {
+   "name": "Kelp",
+   "slug": "kelp",
+   "symbol": "KERNEL",
+   "gecko_id": null,
+   "tvl": 548443408.5267578,
+   "category": "Liquid Restaking"
+  },
+  {
+   "name": "Kelpie",
+   "slug": "kelpie",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 26539.645094635707,
+   "category": "Liquidity Manager"
+  }
+ ],
+ "SOLV": [
+  {
+   "name": "SolvBTC",
+   "slug": "solvbtc",
+   "symbol": "SOLV",
+   "gecko_id": null,
+   "tvl": 344573943.2748047,
+   "category": "Bridge"
+  },
+  {
+   "name": "Solv Basis Trading",
+   "slug": "solv-basis-trading",
+   "symbol": "SOLV",
+   "gecko_id": null,
+   "tvl": 149553277.62489033,
+   "category": "Basis Trading"
+  },
+  {
+   "name": "SolvBTC LSTs",
+   "slug": "solvbtc-lsts",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 56044571.268130824,
+   "category": "Restaked BTC"
+  },
+  {
+   "name": "Solv Strategies",
+   "slug": "solv-strategies",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 49344869.20169559,
+   "category": "Onchain Capital Allocator"
+  },
+  {
+   "name": "Solv RWA",
+   "slug": "solv-rwa",
+   "symbol": "SOLV",
+   "gecko_id": null,
+   "tvl": 7011216.837457595,
+   "category": "RWA"
+  },
+  {
+   "name": "Solv Others",
+   "slug": "solv-others",
+   "symbol": "-",
+   "gecko_id": null,
+   "tvl": 653856.1631744467,
+   "category": "Anchor BTC"
+  }
+ ],
+ "BARD": [
+  {
+   "name": "Lombard LBTC",
+   "slug": "lombard-lbtc",
+   "symbol": "BARD",
+   "gecko_id": null,
+   "tvl": 364976017.5852312,
+   "category": "Restaked BTC"
+  },
+  {
+   "name": "Lombard BTC.b",
+   "slug": "lombard-btc.b",
+   "symbol": "BARD",
+   "gecko_id": null,
+   "tvl": 127681600.06247178,
+   "category": "Bridge"
+  },
+  {
+   "name": "Lombard Vaults",
+   "slug": "lombard-vaults",
+   "symbol": "BARD",
+   "gecko_id": null,
+   "tvl": 52753557.59435336,
+   "category": "Onchain Capital Allocator"
+  }
+ ],
+ "BABY": [
+  {
+   "name": "Babylon Protocol",
+   "slug": "babylon-protocol",
+   "symbol": "BABY",
+   "gecko_id": "babylon",
+   "tvl": 1517597269.1921556,
+   "category": "Restaking"
+  }
+ ],
+ "BR": [
+  {
+   "name": "Bedrock uniBTC",
+   "slug": "bedrock-unibtc",
+   "symbol": "BR",
+   "gecko_id": null,
+   "tvl": 110184816.25877935,
+   "category": "Anchor BTC"
+  },
+  {
+   "name": "Bedrock uniETH",
+   "slug": "bedrock-unieth",
+   "symbol": "BR",
+   "gecko_id": null,
+   "tvl": 16836455.93939613,
+   "category": "Liquid Restaking"
+  },
+  {
+   "name": "Bedrock uniIOTX",
+   "slug": "bedrock-uniiotx",
+   "symbol": "BR",
+   "gecko_id": null,
+   "tvl": 598317.404539752,
+   "category": "Liquid Staking"
+  }
+ ]
+}
