@@ -164,6 +164,10 @@ class XFARules:
     #: Payouts allowed per funded account before it ends (Lucid 5, then
     #: "moved live"; modelled as the account finishing). None = no limit.
     max_payouts_per_xfa: int | None = None
+    #: Trader-level cap (Topstep Live call-up, 2026-11-29): after this many payouts in total since the last call-up, across
+    #: every XFA in the chain, the funded account ends (a call-up closes all Express accounts; the bot cannot trade Live, so
+    #: Live income is counted as $0) and a new evaluation is bought. None = no call-up.
+    max_payouts_per_cycle: int | None = None
     #: False = no funded scaling ladder: the evaluation's contract cap applies.
     funded_scaling: bool = True
     #: One-time pricing (Lucid): the first evaluation and every replacement
@@ -369,6 +373,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
     account, funded = _Account(), rules.instant_funded
     combine_busts = funded_busts = resets = activations = payouts = 0
     reactivations = 0
+    cycle_payouts = 0  # payouts since the last Live call-up (max_payouts_per_cycle)
     rebuys = 0  # funded accounts ended and replaced (one-time pricing)
     retired_combine = retired_funded = 0
     bust_streak = worst_streak = 0
@@ -555,8 +560,12 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             last_cash_ts = exit_ts
             mark(exit_ts, "payout", at)
             account.n_payouts += 1
-            if (rules.max_payouts_per_xfa is not None
-                    and account.n_payouts >= rules.max_payouts_per_xfa):
+            cycle_payouts += 1
+            callup = rules.max_payouts_per_cycle is not None and cycle_payouts >= rules.max_payouts_per_cycle
+            if callup:
+                cycle_payouts = 0
+            if callup or (rules.max_payouts_per_xfa is not None
+                          and account.n_payouts >= rules.max_payouts_per_xfa):
                 # The account ends after its last allowed payout (Lucid moves
                 # it live; not modelled) and a new evaluation is bought.
                 funded_days += (exit_ts - funded_since).total_seconds() / 86400

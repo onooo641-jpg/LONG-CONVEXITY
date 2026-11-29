@@ -37,3 +37,24 @@ $5,000). The worst dip is unchanged.
 - **Below 3 payouts the structure weakens fast:** after 1 payout the plan is no longer structural.
 - **Action:** watch for Topstep's call-up rule in practice. If call-ups come after the 1st or 2nd payout, re-plan by shifting
   accounts to Lucid, which is already modelled with its 5-payout move to live.
+
+## Addendum 1 (2026-11-29, before running): trader-level count
+**New facts.** These are Topstep help-centre wording seen through search snippets; the full pages are being fetched by job
+`utopsteplive`.
+- "Most traders are moved to a Live Funded Account **between their 3rd and 5th payout**." The call-up is discretionary.
+- A call-up **cannot be declined**: the trader either switches to Live or closes the Express account.
+- **All Express Funded Accounts are closed** at a call-up.
+- After losing a Live account, a trader must pass a Combine and show consistency in an XFA again before another call-up.
+
+So the count is most likely **per trader**, not per XFA.
+
+**Model change (mechanical; default reproduces every earlier figure, checked identical):**
+- New field `XFARules.max_payouts_per_cycle`.
+- After that many payouts **in total since the last call-up**, across successive XFAs, the XFA ends and the counter resets.
+- Live income still counts as $0, and a new Combine is bought.
+
+**Run:** the same product and coin flip, with `max_payouts_per_cycle` = 3, 4 and 5 (one account at a time).
+**Decision rule (unchanged):** the call-up risk is manageable if, at **3**, net ≥ 50% of baseline **and** the coin-flip median
+≥ $5,000.
+**Not modelled:** several Topstep accounts at once. A call-up closes them all together, so with k accounts the 3–5 payouts arrive
+about k times faster. Scaling Topstep beyond one account at a time is therefore not supported by this model.

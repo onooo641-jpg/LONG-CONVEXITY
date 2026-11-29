@@ -29,3 +29,12 @@ for n in (None, 5, 3, 2, 1):
     lab = "no call-up (baseline)" if n is None else f"call-up after {n} payout(s)"
     print(f"   {lab:<28} net ${out['net']:>8,.0f} (${out['net'] / yrs:,.0f}/yr, {out['net'] / base:.0%} of baseline), "
           f"payouts {out['payouts']}, worst dip ${worst_dip(out):,.0f}; coin-flip median ${np.median(fl):,.0f}, positive {np.mean(fl > 0):.0%}")
+
+print("\nAddendum 1: trader-level count (payouts since the last call-up, across XFAs; all XFAs close at a call-up)")
+for n in (5, 4, 3):
+    r = dc.replace(rules0, max_payouts_per_cycle=n)
+    out = recycle(t, r, policy=A.pol(r))
+    rng = np.random.default_rng(1)
+    fl = np.array([recycle(flip(t, g, comm, rng.choice([-1, 1], len(t))), r, policy=A.pol(r))["net"] for _ in range(200)])
+    print(f"   call-up after {n} payouts (trader){'':<8} net ${out['net']:>8,.0f} (${out['net'] / yrs:,.0f}/yr, {out['net'] / base:.0%} of baseline), "
+          f"payouts {out['payouts']}, worst dip ${worst_dip(out):,.0f}; coin-flip median ${np.median(fl):,.0f}, positive {np.mean(fl > 0):.0%}")
