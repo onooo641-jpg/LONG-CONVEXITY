@@ -24,3 +24,25 @@ Otherwise NOT DURABLE. Fewer than 5 events in (a) means "not testable in 2018–
 ```
 uv run python -m scripts.batch_d12_20261129 | tee docs/jx_runs/batch_d12_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/batch_d12_20261129.txt`, re-run identical): **NOT DURABLE**
+**Check:** the perps run reproduces the registered Stage 2 exactly (72 events, +3.73%, t 2.69).
+
+- **(a) Binance spot 2018–19** (92 USDT pairs): 29 events, mean **−0.36%** (t −0.23), 52% positive. **Fails** (bar +2%, 60%).
+- **(b) Perps by year:**
+
+| Year | Events | Mean | Positive |
+|---|---|---|---|
+| 2020 | 12 | +5.29% | 67% |
+| 2021 | 23 | +6.52% | 70% |
+| **2022** | 10 | **−4.28%** | 30% |
+| 2023 | 6 | +3.79% | 83% |
+| 2024 | 11 | +3.56% | 64% |
+| 2025 | 8 | +3.87% | 62% |
+| 2026 | 2 | +2.43% | 50% |
+
+  **2022 fails the −2% year bar.**
+
+**Reading:** holding wicked coins unhedged for 3 days works in bull and neutral years and loses in bear markets (2018–19, 2022).
+By contrast, #529 exits the same day or the next and was positive in 2018–19 (+4.52%) and 2022 (+0.85%). **#397 is dropped from the
+passed list**; it was a regime bet, not a structural edge.

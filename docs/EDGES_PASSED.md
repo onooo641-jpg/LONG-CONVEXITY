@@ -10,7 +10,7 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
 | # | Main idea | Status | Section |
 |---|---|---|---|
 | 1 | Prop-firm recycling (Topstep, Lucid) | works; prop workstream | `docs/START_HERE.md` section 4 (not repeated here) |
-| 2 | Buying forced liquidations (wick bids: #529, #636, plus #397/#569/#536/#555) | **passed** | A and B |
+| 2 | Buying forced liquidations (wick bids: #529, #636, plus #569/#536/#555) | **passed** | A and B |
 | 3 | Approved order-flow roles (UniswapX, CoW) | profitable for approved players | C |
 | 4 | Hedged public token sales (NF43) | profitable in all 6 past sales | C |
 | 5 | Zero-fee market-making on Lighter (NF40) | **not passed**: Stage 2 sessions 2026-11-30 and 12-02 | D |
@@ -53,7 +53,6 @@ Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #5
 ## B. Passed, but small, overlapping or fragile (forward test only, no money yet)
 | Edge | Estimate | Why not in A |
 |---|---|---|
-| #397 cascade-day reversal (buy perps that wicked, hold 3 days) | ~$3.7K/yr | overlaps #529's crash days |
 | #569 hourly forced-flow bids on HL | ~$4.4K/yr (out of sample t 2.74) | not yet through the robustness track; forward N14 |
 | #536 new-listing wick bids (Aster/dYdX, first 30 days) | out of sample +1.74%/fill (t 2.29) | fragile: the top 10 fills are 109% of profit; forward N13 |
 | #555 Upbit panic-dump long | ~$3.9K/yr | small; forward N12b |
@@ -72,6 +71,7 @@ Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #5
 | #627 Bittensor subnet alpha momentum | Stage 2 +6.93%/month, t 1.77 (bar 2.0); about half the return is staking yield; TAO hedge would run on Hyperliquid | forward radar N16 from 2026-12-01, first review 2027-03-31 |
 
 ## E. Dropped from the list after robustness checks (for the record)
+- #397 cascade-day reversal: NOT DURABLE (D12). It loses in bear markets: 2018–19 −0.36%, 2022 −4.28%.
 - #683 new-listing hourly bids: NOT ROBUST under harsh fills (R9).
 - Aster #529: not robust (R9).
 - #385 pre-launch perp short: Stage 2 FAIL.

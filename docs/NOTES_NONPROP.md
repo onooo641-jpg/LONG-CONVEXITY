@@ -726,3 +726,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - we have no CoW solver engine yet. Build one only once onboarding reopens, since the shadow queue requires a working solver
     endpoint;
   - the reminder on 2026-12-15 stands.
+
+## 2026-11-29 — D12: #397 cascade-day reversal is NOT DURABLE (#776)
+- 2018–19 spot: −0.36% over 29 events.
+- 2022 perps: −4.28% over 10 events.
+- The 3-day unhedged hold is a bull-market bet. #529, which exits the same or next day, stays positive in the same bear years.
+- #397 is removed from `docs/EDGES_PASSED.md`.
