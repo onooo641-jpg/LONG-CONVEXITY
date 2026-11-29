@@ -1,0 +1,236 @@
+{
+ "hyperliquid_terms": {
+  "status": 200,
+  "chars": 1192,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ },
+ "hyperliquid_terms_gitbook": {
+  "status": 404,
+  "chars": 0,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ },
+ "hyperfoundation_terms": {
+  "status": 404,
+  "chars": 0,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ },
+ "paradex_terms": {
+  "status": 200,
+  "chars": 52483,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 5,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 3,
+   "china": 0,
+   "singapore": 6,
+   "restricted": 7,
+   "prohibited": 2
+  },
+  "context": {
+   "malaysia": null,
+   "united states": " its affiliates. \u200d PARADEX DOES NOT PROVIDE THE SERVICES TO, AND NO PART OF THE SERVICES MAY BE ACCESSED OR USED BY, ANY PERSON OR ENTITY THAT IS: \u200d A \u201cUS PERSON\u201d (AS DEFINED UNDER US COMMODITY FUTURES AND SECURITIES LAWS) - IN THE CASE OF AN INDIVIDUAL, THIS MEANS A PERSON WHO IS A RESIDENT OF THE UNITED STATES. IN THE CASE OF A LEGAL ENTITY, THIS INCLUDES AN ENTITY ORGANIZED OR ESTABLISHED UNDER THE LAWS OF A STATE OR OTHER JURISDICTION IN THE UNITED STATES OR WHICH HAS ITS \u201cPRINCIPAL PLACE OF BUSINESS\u201d IN THE UNITED STATES \u200d \u200dA \u201cCANADIAN PERSON\u201d (AS DEFINED UNDER CANADIAN SECURITIES LAWS) \u200d",
+   "ontario": null,
+   "canada": null,
+   "united kingdom": "H HAS ITS \u201cPRINCIPAL PLACE OF BUSINESS\u201d IN THE UNITED STATES \u200d \u200dA \u201cCANADIAN PERSON\u201d (AS DEFINED UNDER CANADIAN SECURITIES LAWS) \u200d THE SUBJECT OF ECONOMIC SANCTIONS OR OTHER TRADE OR EXPORT RESTRICTIONS IMPOSED OR ADMINISTERED BY THE UNITED STATES, THE EUROPEAN UNION OR ANY OF ITS MEMBER STATES, THE UNITED KINGDOM OR SINGAPORE \u200d A CITIZEN, RESIDENT, ORGANIZED OR HAS A BRANCH IN A JURISDICTION OR TERRITORY THAT IS THE SUBJECT OF COMPREHENSIVE COUNTRY-WIDE, TERRITORY-WIDE, OR REGIONAL ECONOMIC SANCTIONS BY THE UNITED STATES, THE EUROPEAN UNION OR ANY OF ITS MEMBER STATES, THE UNITED KINGDOM OR SI",
+   "china": null,
+   "singapore": "AL PLACE OF BUSINESS\u201d IN THE UNITED STATES \u200d \u200dA \u201cCANADIAN PERSON\u201d (AS DEFINED UNDER CANADIAN SECURITIES LAWS) \u200d THE SUBJECT OF ECONOMIC SANCTIONS OR OTHER TRADE OR EXPORT RESTRICTIONS IMPOSED OR ADMINISTERED BY THE UNITED STATES, THE EUROPEAN UNION OR ANY OF ITS MEMBER STATES, THE UNITED KINGDOM OR SINGAPORE \u200d A CITIZEN, RESIDENT, ORGANIZED OR HAS A BRANCH IN A JURISDICTION OR TERRITORY THAT IS THE SUBJECT OF COMPREHENSIVE COUNTRY-WIDE, TERRITORY-WIDE, OR REGIONAL ECONOMIC SANCTIONS BY THE UNITED STATES, THE EUROPEAN UNION OR ANY OF ITS MEMBER STATES, THE UNITED KINGDOM OR SINGAPORE (INCLUDING",
+   "restricted": " JURISDICTION OR TERRITORY THAT IS THE SUBJECT OF COMPREHENSIVE COUNTRY-WIDE, TERRITORY-WIDE, OR REGIONAL ECONOMIC SANCTIONS BY THE UNITED STATES, THE EUROPEAN UNION OR ANY OF ITS MEMBER STATES, THE UNITED KINGDOM OR SINGAPORE (INCLUDING AS LISTED ON PARADEX\u2019S WEBSITE AT: (https://www.paradex.trade/restricted-persons) \u200d (COLLECTIVELY, \u201cRESTRICTED PERSONS\u201d) \u200d PARADEX DOES NOT MAKE EXCEPTIONS. IF YOU ARE A RESTRICTED PERSON, DO NOT ATTEMPT TO ACCESS OR USE ANY OF THE SERVICES. THE USE OF A VIRTUAL PRIVATE NETWORK (\u201cVPN\u201d) TO CIRCUMVENT ANY APPLICABLE ACCESS RESTRICTIONS IS PROHIBITED. \u200d SERVICES ",
+   "prohibited": "ps://www.paradex.trade/restricted-persons) \u200d (COLLECTIVELY, \u201cRESTRICTED PERSONS\u201d) \u200d PARADEX DOES NOT MAKE EXCEPTIONS. IF YOU ARE A RESTRICTED PERSON, DO NOT ATTEMPT TO ACCESS OR USE ANY OF THE SERVICES. THE USE OF A VIRTUAL PRIVATE NETWORK (\u201cVPN\u201d) TO CIRCUMVENT ANY APPLICABLE ACCESS RESTRICTIONS IS PROHIBITED. \u200d SERVICES The Services are provided on an \u201cas-is\u201d and \u201cas-available\u201d basis without warranties of any kind, whether express or implied, including but not limited to warranties of merchantability and fitness for a particular purpose, operation and any particular application or use. You ac"
+  }
+ },
+ "paradex_docs_terms": {
+  "status": 404,
+  "chars": 0,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ },
+ "dydx_terms": {
+  "status": 200,
+  "chars": 3990,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ },
+ "dydx_geo": {
+  "status": 200,
+  "chars": 58628,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 4,
+   "ontario": 0,
+   "canada": 4,
+   "united kingdom": 2,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 12,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": " Access Geo Restrictions &amp; Site Access Written by dYdX Operations Services Ltd. April 23, 2026 Table of contents As per the Terms of Use, the frontends operated by dYdX Operations Services Ltd. (DOS) are not available to users in certain restricted jurisdictions, including but not limited to: \u2022 United States \u2022 Canada \u2022 United Kingdom \u2022 Sanctioned countries (e.g., Iran, North Korea) If you attempt to access the frontends (e.g., dydx.trade) from one of these locations, your connected wallet may be flagged and subject to compliance enforcement steps. What is Close-Only Mode? Close-only mode i",
+   "ontario": null,
+   "canada": "rictions &amp; Site Access Written by dYdX Operations Services Ltd. April 23, 2026 Table of contents As per the Terms of Use, the frontends operated by dYdX Operations Services Ltd. (DOS) are not available to users in certain restricted jurisdictions, including but not limited to: \u2022 United States \u2022 Canada \u2022 United Kingdom \u2022 Sanctioned countries (e.g., Iran, North Korea) If you attempt to access the frontends (e.g., dydx.trade) from one of these locations, your connected wallet may be flagged and subject to compliance enforcement steps. What is Close-Only Mode? Close-only mode is a restricted f",
+   "united kingdom": "&amp; Site Access Written by dYdX Operations Services Ltd. April 23, 2026 Table of contents As per the Terms of Use, the frontends operated by dYdX Operations Services Ltd. (DOS) are not available to users in certain restricted jurisdictions, including but not limited to: \u2022 United States \u2022 Canada \u2022 United Kingdom \u2022 Sanctioned countries (e.g., Iran, North Korea) If you attempt to access the frontends (e.g., dydx.trade) from one of these locations, your connected wallet may be flagged and subject to compliance enforcement steps. What is Close-Only Mode? Close-only mode is a restricted frontend s",
+   "china": null,
+   "singapore": null,
+   "restricted": "lections Onboarding Onboarding Geo Restrictions &amp; Site Access Geo Restrictions &amp; Site Access Written by dYdX Operations Services Ltd. April 23, 2026 Table of contents As per the Terms of Use, the frontends operated by dYdX Operations Services Ltd. (DOS) are not available to users in certain restricted jurisdictions, including but not limited to: \u2022 United States \u2022 Canada \u2022 United Kingdom \u2022 Sanctioned countries (e.g., Iran, North Korea) If you attempt to access the frontends (e.g., dydx.trade) from one of these locations, your connected wallet may be flagged and subject to compliance enf",
+   "prohibited": null
+  }
+ },
+ "luno_fees": {
+  "status": 404,
+  "chars": 0,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ },
+ "luno_usdc": {
+  "status": 200,
+  "chars": 8267,
+  "mentions": {
+   "malaysia": 0,
+   "united states": 0,
+   "ontario": 0,
+   "canada": 0,
+   "united kingdom": 0,
+   "china": 0,
+   "singapore": 0,
+   "restricted": 0,
+   "prohibited": 0
+  },
+  "context": {
+   "malaysia": null,
+   "united states": null,
+   "ontario": null,
+   "canada": null,
+   "united kingdom": null,
+   "china": null,
+   "singapore": null,
+   "restricted": null,
+   "prohibited": null
+  }
+ }
+}
