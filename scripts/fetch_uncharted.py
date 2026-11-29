@@ -5406,3 +5406,40 @@ def job_unf49probe():
         hits = [txt[max(0, m.start() - 300):m.start() + 500] for m in re.finditer(r"Malaysia|restricted (jurisdiction|territor|countr)|prohibited jurisdiction", txt, re.I)][:4]
         out[k] = {"url": u, "status": st, "len": len(txt), "hits": hits}
     save("batchnf49_probe.json", out)
+
+
+def job_unf49edgex():
+    """NF49: edgeX daily klines by numeric contractId (10000001.. upward), plus the terms-of-use text for the restricted-country list."""
+    import re
+    base = "https://pro.edgex.exchange/api/v1/public/quote/getKline"
+    t0 = int(pd.Timestamp("2023-01-01", tz="UTC").timestamp() * 1000)
+    t1 = int(time.time() * 1000)
+    rows, misses = [], 0
+    for cid in range(10000001, 10000400):
+        got = 0
+        end = t1
+        for _ in range(6):  # page backwards
+            u = (f"{base}?contractId={cid}&priceType=LAST_PRICE&klineType=DAY_1&size=200"
+                 f"&filterBeginKlineTimeInclusive={t0}&filterEndKlineTimeExclusive={end}")
+            st, d = req(u, None, 30, {"Accept": "application/json"})
+            dl = (((d or {}).get("data") or {}).get("dataList") or []) if isinstance(d, dict) else []
+            if not dl:
+                break
+            for x in dl:
+                rows.append({"cid": cid, "coin": x.get("contractName"), "t": int(x.get("klineTime") or 0), "o": float(x.get("open") or 0),
+                             "h": float(x.get("high") or 0), "l": float(x.get("low") or 0), "c": float(x.get("close") or 0),
+                             "v_usd": float(x.get("value") or x.get("turnover") or 0), "raw_keys": ",".join(sorted(x.keys()))[:200]})
+            got += len(dl)
+            end = min(int(x.get("klineTime") or end) for x in dl)
+            if len(dl) < 200:
+                break
+            time.sleep(0.3)
+        misses = 0 if got else misses + 1
+        if misses >= 60:
+            break
+        time.sleep(0.3)
+    save("batchnf49_edgex_1d.parquet", pd.DataFrame(rows))
+    st, d = req("https://www.edgex.exchange/terms-of-use", None, 30, {"Accept": "text/html"})
+    txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
+    hits = [txt[max(0, m.start() - 400):m.start() + 600] for m in re.finditer(r"restrict|prohibit|jurisdiction|sanction|Malaysia", txt, re.I)][:12]
+    save("batchnf49_edgex_terms.json", {"status": st, "len": len(txt), "hits": hits, "head": txt[:3000]})

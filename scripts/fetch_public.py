@@ -2287,6 +2287,16 @@ def job_unf49probe():
 
 JOBS["unf49probe"] = job_unf49probe
 
+
+def job_unf49edgex():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf49edgex as _j
+    _j()
+
+
+JOBS["unf49edgex"] = job_unf49edgex
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

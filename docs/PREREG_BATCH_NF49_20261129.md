@@ -28,3 +28,13 @@ A venue fails Stage 0 if it has no usable history or if its terms exclude Malays
   - positive without the best day;
   - harsh ≥ 50% of base (R9's robustness bar).
 - A pass goes to a forward log (N18) and a minute-level check before money.
+
+## Stage 0 result (2026-11-29; `data/public/batchnf49_probe.json`)
+- **Drift: fails Stage 0 (no data access).**
+  - `data.api.drift.trade` did not answer from GitHub's servers (URLError on every endpoint).
+  - Its terms restrict US persons, FATF high-risk or monitored jurisdictions and sanctioned countries; Malaysia is not named.
+  - Not testable now. No workaround through other hosts.
+- **edgeX:** the probe's contract-list path returned the website, so no contract IDs were found.
+  - The documented endpoint is `/api/v1/public/quote/getKline`, with numeric IDs (10000001 = BTC, per edgeX's docs).
+  - Re-fetched by scanning IDs (job `unf49edgex`), together with the terms text.
+  - Data-format fix only; the rule is unchanged.

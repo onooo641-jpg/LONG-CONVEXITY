@@ -1,2 +1,2 @@
-# NF49 Stage 0: Drift and edgeX probe
-unf49probe
+# NF49: edgeX daily klines by contractId + terms
+unf49edgex
