@@ -35,3 +35,14 @@
 2. **The Trading Pit is listed.** Drop TTP Prime from Jx's prop options, or treat it as unprotected. The remaining prop firms
    (Topstep, Lucid, DayTraders, TradeDay) are not listed.
 3. **Re-check before acting.** The list grows; Hyperliquid was added this month. The radar could re-fetch it weekly.
+
+## Venue terms check (2026-11-29; job `uterms` → `data/public/terms_check.json`)
+
+| Venue | Official source read | Restricted | Malaysia |
+|---|---|---|---|
+| **Paradex** | Terms of Service (paradex.trade), full text | "US persons" and persons in jurisdictions under comprehensive US/EU/UK/Singapore sanctions (list at paradex.trade/restricted-persons); **VPN use to circumvent is prohibited** | **not restricted** in the terms (the restricted-persons page itself was not fetched) |
+| **dYdX** (DOS frontends) | Geo Restrictions help page, 2026-04-23 | United States, Canada, United Kingdom, sanctioned countries (e.g. Iran, North Korea), "including but not limited to" | **not named** |
+| **Hyperliquid** | app terms page is script-rendered (empty text); gitbook and foundation pages 404 | third-party guides: US persons, Ontario, sanctioned regions | not named by the third-party guides; **official text still unread** (read in a browser before going live) |
+| **Luno Malaysia** | USDC help page fetched (text unclear) | — | SC-registered; third-party sources list USDT and USDC as Luno assets. **The withdrawal network (Ethereum vs Arbitrum) is unconfirmed**: check the in-app withdrawal screen. Hyperliquid deposits are USDC on Arbitrum; an Ethereum-only withdrawal needs one bridge step |
+
+**Lawyer brief:** `docs/LAWYER_BRIEF_529_MALAYSIA.md`.
