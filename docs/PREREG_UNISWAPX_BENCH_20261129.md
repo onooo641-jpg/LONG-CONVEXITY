@@ -69,3 +69,13 @@ python3 tools/uniswapx_bench.py --summarize --dir data/uniswapx_bench
 
 These are engineering changes to the quoter being benchmarked, made before the measured run. The rules, budget and pass criteria are
 unchanged.
+
+## Addendum (2026-11-29, after session 1 of 48 h; rules unchanged)
+- **Session 1 (5.5 h, Sunday):** 16 filled orders. Budget share 75.0% vs Kyber-only 68.8%; p95 latency 282 ms; a budget quote on every
+  poll. That is far too few orders for the n ≥ 150 bar.
+- **Extension (registered now):** if fewer than 150 filled orders have a quote after 48 h, the run continues in 5.5 h sessions until
+  150 orders, or 96 h in total, whichever comes first. If there are still fewer than 150 at 96 h, the verdict is judged on what
+  exists and labelled "below the sample bar".
+- **Odos** keeps answering HTTP 530 (Cloudflare) to GitHub's servers. It stays in the code but **contributes nothing**: no workaround.
+  The "best of sources" is therefore effectively KyberSwap + ParaSwap + OpenOcean.
+- **ParaSwap** times out on some polls at the 3 s HTTP limit. Those polls are outside the 350 ms budget anyway.
