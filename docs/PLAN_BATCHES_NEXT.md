@@ -61,3 +61,7 @@
   - the NF43/NF44 sale logs;
   - N21 (Akash).
 - Reviews on 2027-01-26 (#529) and 2027-01-31 (NF42).
+
+## 2026-11-29 (later) — Jx: "Continue batching and finding structural loopholes to exploit"
+- Batching resumes, with a focus on **structural** mechanisms where someone else pays.
+- Rotation and capacity bars as before.
