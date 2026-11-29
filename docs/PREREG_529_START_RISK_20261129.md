@@ -28,3 +28,16 @@ down after 12 months, and how long until it is back above the start? This is the
 ```
 uv run python -m scripts.start_risk_529_20261129 | tee docs/jx_runs/start_risk_529_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/start_risk_529_20261129.txt`, re-run identical)
+
+| Path | Starts | Deepest loss: median / 1-in-4 / 1-in-10 / worst | 12-month P&L median (losing) | Days to above start (median) |
+|---|---|---|---|---|
+| Hyperliquid 2024–26 | 21 | −$77 / −$1,176 / −$1,707 / −$2,124 | +$13,667 (0%) | 2 |
+| Binance 2020–26 (stress) | 70 | −$710 / −$2,215 / −$3,150 / **−$7,423** | +$17,388 (4%; worst −$993, start 2022-03) | 5 |
+
+- **Recommended reserve: $3,150** (the 1-in-10 deepest loss on the Binance path). The worst start lost **$7.4K, half the pot**,
+  before recovering.
+- **Pot-at-risk flag: no.** No start lost more than $5,000 over 12 months (worst −$993).
+- **Reading:** unlike prop, #529 puts the pot itself at risk. Budget the $15K pot plus the reserve as money that can fall ~$3K
+  (1 in 10) to ~$7K (worst) before recovering.
