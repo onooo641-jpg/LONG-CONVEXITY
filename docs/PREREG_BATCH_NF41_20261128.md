@@ -78,3 +78,14 @@ allocated, $2.21/h. It was not in the fixed hardware list, so it is not scored.
   - ≥ 3 providers still list the model.
 - RTX PRO 6000 is logged as a diagnostic only.
 - **Output:** `scripts/batch_nf41s2_20261128.py` → `docs/jx_runs/batch_nf41s2_20261128.txt` after 2027-01-24.
+
+## Addendum 2 (2026-11-29, before fetching): historical decay diagnostic (does not replace the 8-week forward rule)
+- **Question:** is GPU rental revenue per GPU on Akash falling fast? That is the main risk to a hardware purchase.
+- **Data (job `ubatchnf41h`):** Akash console API history endpoints (`/v1/graph-data/{name}` for daily spend in USD and active GPUs, plus
+  any GPU-price history endpoint the API exposes). Raw replies are saved.
+- **Measure:** network revenue per active GPU-day by quarter, 2024–2026. Total daily USD spend is an upper bound on GPU revenue.
+- **Reading rule:**
+  - If revenue per active GPU-day fell by more than 30% over the last 12 months, the forward rule's 20%-decay check is expected to fail,
+    and the NF41 note says "decaying".
+  - Otherwise "stable".
+  - Information only. The verdict stays the 8-week forward rule.

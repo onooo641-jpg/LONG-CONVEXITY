@@ -4687,6 +4687,30 @@ def job_ubatchnf46c():
     (OUT / "batchnf46c_probe.json").write_text(json.dumps(probe, indent=1))
 
 
+def job_ubatchnf41h():
+    """NF41 addendum 2: Akash console API history (graph-data series) for spend and active GPUs."""
+    J = {"Accept": "application/json"}
+    base = "https://console-api.akash.network/v1"
+    names = ["dailyUUsdSpent", "dailyUAktSpent", "dailyUUsdcSpent", "activeGPU", "activeCPU", "dailyLeaseCount", "activeLeaseCount",
+             "gpuUtilization", "totalUUsdSpent"]
+    out, probe = {}, {}
+    for n in names:
+        st, d = req(f"{base}/graph-data/{n}", None, 60, J)
+        probe[n] = {"status": st, "head": json.dumps(d)[:300] if isinstance(d, (dict, list)) else str(d)[:200]}
+        if st == 200:
+            out[n] = d
+        time.sleep(1)
+    for path in ("gpu-prices-history", "gpu-prices?history=true", "network-capacity/history"):
+        st, d = req(f"{base}/{path}", None, 60, J)
+        probe[path] = {"status": st, "head": json.dumps(d)[:300] if isinstance(d, (dict, list)) else str(d)[:200]}
+        if st == 200:
+            out[path] = d
+        time.sleep(1)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf41h.json").write_text(json.dumps(out))
+    (OUT / "batchnf41h_probe.json").write_text(json.dumps(probe, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
