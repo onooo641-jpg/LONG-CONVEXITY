@@ -11,6 +11,8 @@ Plain-language guide. Sorted from "what makes money" to "what failed". Every num
 
 ---
 
+**Regulatory flag (verified 2026-11-29):** Securities Commission Malaysia added **Hyperliquid** to its Investor Alert List (as at 2026-11-03). No investor protection, possible future restriction. See `docs/HANDOFF_529_GO_LIVE.md`.
+
 ## 1. Bottom line
 | What | Status | Money |
 |---|---|---|

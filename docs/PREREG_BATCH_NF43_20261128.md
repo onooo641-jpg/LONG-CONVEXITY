@@ -173,3 +173,22 @@ launch, so the bar is judged with locked tokens valued at **zero**, as the "repo
   did).
 - The Stage 2 log therefore records the **premium at commitment** for each new sale. If the median premium falls below 1.5× over
   the first 5 logged sales, the edge is declared crowded.
+
+## Regulatory flag (verified 2026-11-29): Securities Commission Malaysia Investor Alert List
+- SC's **Investor Alert List (as at 3/11/2026)** added **Hyperliquid**:
+  https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-3112026
+  - The SC says the list "only serves as a guide to investors".
+  - No enforcement order was found.
+- Hong Kong's SFC added "Hyperliquid / Hyperliquid Hong Kong" to its suspicious VATP alert list on 2026-11-18 (third-party report).
+- **What it means for Jx:**
+  - using Hyperliquid has **no Malaysian investor protection** and may be restricted later (precedent: Bybit was ordered out in
+    December 2024);
+  - it is not, by itself, a statement that using it is illegal for an individual. This is not legal advice; confirm with a Malaysian
+    lawyer or tax adviser before live capital.
+- **Effect on plans:**
+  - the #529 forward **paper** test (no money, public data only) runs as registered;
+  - **before any live capital on Hyperliquid:** re-check the SC list and any SC statement, re-read Hyperliquid's terms for Malaysia,
+    size live capital as fully at risk of platform or access loss, and keep a pre-registered exit (withdraw on any SC order);
+  - the same applies to NF43 hedges on Hyperliquid pre-launch perps;
+  - **Fallback venues** for the wick family: Paradex (#636), Aster, dYdX and others (NF35). Check each against the SC list before use.
+    Luno MY (SC-registered) has only about $1.3K/yr of capacity.

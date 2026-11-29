@@ -566,6 +566,21 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-11-28 — Batch NF34 (#682–#685), new listings first 72 hours hourly: 2 passes (small)
 - Binance hourly bids 8% under the previous hour close in a new listing's first 72h: Stage 2 +2.49%/fill (+4h exit, t 2.89) and +0.84% (same-hour exit, t 2.65). Forward on Aster/HL listings via radar N17 from 2026-12-01. Small capacity: an add-on to #536.
 
+## 2026-11-29 — Research "Uncovered structural income areas" + Hyperliquid on the SC Malaysia investor-alert list
+- **Report:** `reports/Uncovered structural income areas.md`, from five research areas:
+  - crypto infrastructure roles;
+  - intent solvers and market-maker programmes;
+  - ethical MEV and validators;
+  - audit contests, bounties and insurance;
+  - Malaysia structures.
+- **Finding:** no new area shows ≥ $10K/yr for a small entrant within the rules. The barriers protect incumbents (stake rank, curated
+  seats, app relationships, skill gates crowded by AI).
+- **Two clear $1K only on arithmetic, unmeasured:**
+  - cash maker-reward programmes on small perp DEXes;
+  - Nexus Mutual underwriting (about 8% APY with large tail losses).
+- **Verified:** the SC Investor Alert List (as at 2026-11-03) includes Hyperliquid. Consequences are recorded in
+  `docs/HANDOFF_529_GO_LIVE.md`.
+
 ## 2026-11-29 — Batch NF46: points-campaign airdrop yields crowded out (FAIL)
 - Early 2024 paid 35–611%/yr on deposits (Ethena, ether.fi, EigenLayer, Renzo).
 - From late 2024 it was 2–14% (Puffer, Swell, Solv, Lombard, Babylon, Resolv, Spark).
