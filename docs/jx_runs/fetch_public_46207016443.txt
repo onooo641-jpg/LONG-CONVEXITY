@@ -1,0 +1,9 @@
+=== ubatchr8
+  0/3000
+  500/3000
+  1000/3000
+  1500/3000
+  2000/3000
+  2500/3000
+  wrote batchr8_minutes.parquet: 3000 rows
+=== ubatchr8 done in 62s  ok 0 fail 0
