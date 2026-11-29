@@ -38,3 +38,10 @@ A venue fails Stage 0 if it has no usable history or if its terms exclude Malays
   - The documented endpoint is `/api/v1/public/quote/getKline`, with numeric IDs (10000001 = BTC, per edgeX's docs).
   - Re-fetched by scanning IDs (job `unf49edgex`), together with the terms text.
   - Data-format fix only; the rule is unchanged.
+
+## Result (2026-11-29): **NOT TESTABLE (data access)**: no verdict on the edge itself
+- **Drift:** the data host does not answer from GitHub's servers.
+- **edgeX:** the documented kline endpoint, scanned over contract IDs 10000001 onward, returned no candles. The host serves the web
+  app instead of JSON to GitHub's servers. Its terms page is also script-rendered, so the restricted-country list could not be read.
+- **Neither venue can be tested or confirmed for Malaysia from here.** No workaround tried. Both can be revisited if a public
+  history file appears (radar).
