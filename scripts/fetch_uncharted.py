@@ -4793,6 +4793,41 @@ def job_uterms():
     (OUT / "terms_check.json").write_text(json.dumps(res, indent=1))
 
 
+def job_ubatchr10():
+    """Batch R10: dYdX indexer 1-minute candles for 400 sampled #529 fill-days; per-fill minute metrics."""
+    import concurrent.futures as cf
+    smp = pd.read_csv(OUT / "batchr10_sample.csv")
+    J = {"Accept": "application/json"}
+
+    def one(r):
+        t0 = pd.Timestamp(r.day, tz="UTC")
+        bars = []
+        for k in range(15):
+            a, b = t0 + pd.Timedelta(minutes=100 * k), min(t0 + pd.Timedelta(minutes=100 * (k + 1)), t0 + pd.Timedelta(days=1))
+            u = (f"https://indexer.dydx.trade/v4/candles/perpetualMarkets/{r.coin}?resolution=1MIN&limit=100"
+                 f"&fromISO={a.strftime('%Y-%m-%dT%H:%M:%SZ')}&toISO={b.strftime('%Y-%m-%dT%H:%M:%SZ')}")
+            st, d = req(u, None, 30, J)
+            for c in (d or {}).get("candles", []) if isinstance(d, dict) else []:
+                bars.append((c.get("startedAt"), float(c.get("low") or 0), float(c.get("usdVolume") or 0)))
+            time.sleep(0.05)
+        if not bars:
+            return {"coin": r.coin, "day": r.day, "status": "no_data"}
+        bars = list({b[0]: b for b in bars}.values())
+        lv = float(r.lvl)
+        lows = [b[1] for b in bars if b[1] > 0]
+        return {"coin": r.coin, "day": r.day, "status": "ok", "minutes": len(bars), "min_low": min(lows) if lows else None,
+                "vol_below_usd": sum(b[2] for b in bars if 0 < b[1] <= lv),
+                "minutes_through": sum(1 for b in bars if 0 < b[1] <= lv * (1 - 0.005))}
+
+    out = []
+    with cf.ThreadPoolExecutor(6) as ex:
+        for i, x in enumerate(ex.map(one, smp.itertuples(index=False))):
+            out.append(x)
+            if i % 50 == 0:
+                print(f"  {i}/{len(smp)}", flush=True)
+    save("batchr10_minutes.parquet", pd.DataFrame(out))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

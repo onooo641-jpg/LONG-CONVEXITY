@@ -1,2 +1,2 @@
-# Venue terms / restricted jurisdictions check
-uterms
+# Batch R10: dYdX 1m checks of #529 fills
+ubatchr10

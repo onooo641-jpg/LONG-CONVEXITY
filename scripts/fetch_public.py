@@ -2207,6 +2207,16 @@ def job_uterms():
 
 JOBS["uterms"] = job_uterms
 
+
+def job_ubatchr10():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ubatchr10 as _j
+    _j()
+
+
+JOBS["ubatchr10"] = job_ubatchr10
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))
