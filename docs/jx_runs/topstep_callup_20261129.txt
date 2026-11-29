@@ -1,0 +1,6 @@
+Topstep 50K Consistency path, real-time model, friend's NQ trades at $900, 2016-01..2026-10; Live income counted as $0
+   no call-up (baseline)        net $  39,949 ($3,688/yr, 100% of baseline), payouts 41, worst dip $-3,862; coin-flip median $7,699, positive 78%
+   call-up after 5 payout(s)    net $  32,065 ($2,960/yr, 80% of baseline), payouts 38, worst dip $-3,862; coin-flip median $7,464, positive 78%
+   call-up after 3 payout(s)    net $  27,358 ($2,525/yr, 68% of baseline), payouts 37, worst dip $-3,862; coin-flip median $5,989, positive 76%
+   call-up after 2 payout(s)    net $  23,176 ($2,139/yr, 58% of baseline), payouts 36, worst dip $-3,862; coin-flip median $2,187, positive 64%
+   call-up after 1 payout(s)    net $   7,808 ($721/yr, 20% of baseline), payouts 27, worst dip $-3,862; coin-flip median $-4,366, positive 10%

@@ -21,3 +21,19 @@ median ≥ $5,000), the call-up is a manageable risk. If not, the plan depends o
 ```
 uv run python -m scripts.topstep_callup_20261129 | tee docs/jx_runs/topstep_callup_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/topstep_callup_20261129.txt`, re-run identical)
+
+| Call-up after | Net 2016–26 | Per year | Share of baseline | Coin-flip median (positive) |
+|---|---|---|---|---|
+| never (baseline) | $39,949 | $3,688 | 100% | $7,699 (78%) |
+| 5 payouts | $32,065 | $2,960 | 80% | $7,464 (78%) |
+| **3 payouts** | **$27,358** | **$2,525** | **68%** | **$5,989 (76%)** |
+| 2 payouts | $23,176 | $2,139 | 58% | $2,187 (64%) |
+| 1 payout | $7,808 | $721 | 20% | −$4,366 (10%) |
+
+**Verdict (pre-registered rule): MANAGEABLE.** At N = 3, net is 68% of baseline (bar 50%) and the coin-flip median is $5,989 (bar
+$5,000). The worst dip is unchanged.
+- **Below 3 payouts the structure weakens fast:** after 1 payout the plan is no longer structural.
+- **Action:** watch for Topstep's call-up rule in practice. If call-ups come after the 1st or 2nd payout, re-plan by shifting
+  accounts to Lucid, which is already modelled with its 5-payout move to live.

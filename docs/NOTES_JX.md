@@ -1107,3 +1107,10 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   first payout comes after a median of ~132 days.
 - **Approval emails** (risk 1) are ready in `docs/EMAILS_PROP_APPROVAL.md` for Topstep and Lucid. They cover automation, a strategy
   written by a friend, two people on one strategy or household, and Malaysia eligibility.
+
+## 2026-11-29 — Topstep: Live call-up risk (the bot cannot trade Live Funded)
+- **Support's reply:** the AI agent could not say whether a call-up can be declined ("not covered in the published rules").
+- **Model:** each XFA ends at a call-up after N payouts, with Live income counted as $0.
+  - N = 3 keeps 68% of the income ($2.5K/yr per account; coin flip still $6.0K): **manageable**.
+  - N = 1 keeps only 20% (not structural).
+  - Details: `docs/PREREG_TOPSTEP_CALLUP_20261129.md`.
