@@ -1,0 +1,35 @@
+=== ubatchnf48
+  code 140: found 100, missing 40, bars 284302
+  wrote batchnf48_bursa_1d.parquet: 284302 rows
+  wrote batchnf48_bursa_events.parquet: 678 rows
+  code 252: found 200, missing 52, bars 498380
+  wrote batchnf48_bursa_1d.parquet: 498380 rows
+  wrote batchnf48_bursa_events.parquet: 1293 rows
+  code 361: found 300, missing 61, bars 574095
+  wrote batchnf48_bursa_1d.parquet: 574095 rows
+  wrote batchnf48_bursa_events.parquet: 1590 rows
+  code 2143: found 400, missing 1743, bars 689499
+  wrote batchnf48_bursa_1d.parquet: 689499 rows
+  wrote batchnf48_bursa_events.parquet: 2165 rows
+  code 5008: found 500, missing 4508, bars 979603
+  wrote batchnf48_bursa_1d.parquet: 979603 rows
+  wrote batchnf48_bursa_events.parquet: 3419 rows
+  code 5162: found 600, missing 4562, bars 1272211
+  wrote batchnf48_bursa_1d.parquet: 1272211 rows
+  wrote batchnf48_bursa_events.parquet: 5015 rows
+  code 5305: found 700, missing 4605, bars 1537302
+  wrote batchnf48_bursa_1d.parquet: 1537302 rows
+  wrote batchnf48_bursa_events.parquet: 6420 rows
+  code 6633: found 800, missing 5833, bars 1727099
+  wrote batchnf48_bursa_1d.parquet: 1727099 rows
+  wrote batchnf48_bursa_events.parquet: 7445 rows
+  code 7155: found 900, missing 6255, bars 2020121
+  wrote batchnf48_bursa_1d.parquet: 2020121 rows
+  wrote batchnf48_bursa_events.parquet: 8699 rows
+  code 7854: found 1000, missing 6854, bars 2313143
+  wrote batchnf48_bursa_1d.parquet: 2313143 rows
+  wrote batchnf48_bursa_events.parquet: 9739 rows
+  done: found 1093, missing 8906, bars 2580011
+  wrote batchnf48_bursa_1d.parquet: 2580011 rows
+  wrote batchnf48_bursa_events.parquet: 10454 rows
+=== ubatchnf48 done in 2327s  ok 0 fail 0
