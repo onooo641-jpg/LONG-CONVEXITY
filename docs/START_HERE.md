@@ -24,7 +24,7 @@ Plain-language guide. Sorted from "what makes money" to "what failed". Every num
 | **#522 = #520 held one more day** (exit at the next day's close) | Passed out of sample 2025–26 (2026-11-28); same effect confirmed on Binance (#525) | +3.97%/fill (t 5.9), ~$8.3K/yr; in the forward paper test from 2026-12-01 |
 | **#520 Volatility-scaled wick bids** (#389 with the bid distance = 4 × the coin's 30-day volatility) | Passed out of sample 2025–26 (2026-11-28) | +3.92%/fill (t 6.6), ~$6.4K/yr; same family as #389, ~3× its per-fill edge in 2025–26 |
 | **#397 Cascade-day reversal** (buy the perps that wicked, hold 3 days) | Stage 1 + Binance Stage 2 passed | ~7–8 events/yr, +3.3–3.7% per event ≈ $3.7K/yr unlevered on $15K; overlaps #389's crash days |
-| #385 Short Hyperliquid pre-launch perps | Survives Stage 1; small sizes only | ~$4K/yr; forward watch running |
+| #385 Short Hyperliquid pre-launch perps | **Stage 2 FAIL** (Binance pre-market: t 0.86 < 1.5; 18% of trades lose > 50%); not a surviving edge | — |
 | **UniswapX quoting #371** (Arbitrum RFQ: quoters approved by Uniswap Labs) | Passed the four volume/margin checks; live paper run (Stage 5b) shows the money is reachable **only as an approved quoter** | newly approved quoters kept ≈ $52K–$85K/yr gross; verdict 2026-11-26 |
 | **CoW Protocol solving #364–#368** (a business) | New small teams measurably earn ($23K–$386K/yr); onboarding **paused** by CoW | follow-up 2026-12-15 |
 | Futures cross-sectional momentum #351 | Passed on paper, needs ~$250K+ | ~15–20%/yr on capital |
