@@ -22,3 +22,13 @@ The flag does not change the registered forward test (2026-12-01 → 2027-01-26)
 ```
 uv run python -m scripts.batch_r14_20261129 | tee docs/jx_runs/batch_r14_20261129.txt
 ```
+
+## Result (2026-11-29; `docs/jx_runs/batch_r14_20261129.txt`, re-run identical): **IN RANGE (weak month)**
+- **History (harsh, 33 months):** median +$682/month, 10th percentile −$807, worst −$1,827 (2025-10).
+- **November 2026, days 1–24 (unseen):**
+  - harsh: 101 fills, mean **+0.81%/fill**, P&L **−$750** (12th percentile of months);
+  - base: 140 fills, +1.82%/fill, −$374.
+- **Why the mean per fill is positive while the dollar P&L is negative:** the larger fills (more liquid coins, bigger size) lost, while
+  small fills won. P&L was spread across many days (worst day −$562 on Nov 15); no single collapse drove it.
+- **Reading:** a weak but normal month, inside the historical range. No change to the forward test or the plan. Keep sizing to the
+  harsh figures, and the ~20% reserve.
