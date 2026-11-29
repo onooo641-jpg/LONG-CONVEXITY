@@ -1082,3 +1082,20 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **TTP Futures Prime** qualifies at ≥ 50% off (coin flip $4.6K → $7.0K, 78% positive). Buy TTP only in a ≥ 50% sale.
 - **DayTraders** still fails at 70% off (coin flip about $0).
 - This is a ceiling: it assumes a sale price at every restart.
+
+## 2026-11-29 — Forward log: November 2026, and monthly data from now on
+- **Spending:** Jx approved the November data download ($0.11, Databento NQ 1m 2026-10-29..11-28) **and the same download every month from
+  now on** (cap $1/month).
+- **Automation:** workflow `.github/workflows/forward_monthly.yml` runs on the 2nd of each month at 07:23 UTC. It downloads, ingests,
+  extends `docs/forward_log.csv`, and writes `docs/jx_runs/forward_log_<YYYYMM>.txt`.
+- **November paper result** (friend's LTF Sweep strategy on real NQ prices, modelled fills; $500/trade log size):
+
+| | Trades | P&L at $500 | R | Win rate |
+|---|---|---|---|---|
+| **November 2026** | 14 | **+$3,411** | **+8.0R** | 79% |
+| October (now complete to the 30th) | 14 | −$1,355 | −2.1R | 43% |
+| Log total since 2026-08-31 | 44 | **+$3,832** (z +0.69 vs the out-of-sample baseline: consistent) | +9.85R | 61% |
+
+  - At the plan's $900 risk, the log restates to +$7,710 in total. These are trading P&L figures, not prop payouts.
+  - Source: `docs/jx_runs/forward_log_20261129.txt`. A dry-run re-run added no trades and gave the same total.
+- **Not the friend's live fills.** Those come from `scripts/export_live_trades.py` once he pushes `data/live/`.

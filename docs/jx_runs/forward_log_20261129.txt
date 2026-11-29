@@ -1,0 +1,26 @@
+log has 28 trades through 2026-10-28
+scoring 2026-10-29 -> 2026-11-27 (23 trading days) ...
+  16 new filled trades
+
+======================================================================
+FORWARD LOG
+======================================================================
+  2026-08-31 -> 2026-11-27   44 trading days, 44 trades
+  net P&L              $+3,831.64
+  mean per trade       $+87.08
+  win rate             61.4%
+
+  out-of-sample baseline   $+38.71/trade  (sd $462, 546 trades)
+  expected over 44 trades  $+1,703.29
+
+  z vs baseline        +0.69   -> consistent with the baseline
+
+  5-day windows in the log: median $+423, 60% positive
+
+  RESTATED AT $900/TRADE  (printed, never logged)
+    net P&L            $+7,709.58   (logged $+3,831.64)
+    mean per trade     $+175.22
+    contracts          [4, 8, 12, 20, 4, 7, 6, 12, 10, 13, 17, 31, 8, 4, 5, 4, 7, 8, 4, 6, 8, 3, 5, 3, 4, 11, 21, 2, 20, 3, 4, 5, 2, 26, 3, 4, 3, 12, 2, 2, 10, 6, 12, 3] -> [8, 14, 23, 36, 8, 13, 12, 22, 19, 24, 31, 56, 15, 8, 10, 8, 12, 16, 8, 11, 15, 5, 9, 7, 8, 20, 39, 5, 37, 6, 7, 9, 4, 48, 7, 7, 6, 23, 5, 4, 18, 11, 23, 6]
+    total R            +9.85 -> +9.85   (size does not move R; only the integer lot rounding does)
+
+wrote docs/forward_log.csv (44 trades)
