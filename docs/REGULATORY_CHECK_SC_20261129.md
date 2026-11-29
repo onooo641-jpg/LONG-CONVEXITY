@@ -1,0 +1,37 @@
+# SC Malaysia Investor Alert List check — venues and firms used by this repo (2026-11-29)
+
+**Source:**
+- the OpenSanctions export of the "Malaysia Securities Commission Investor Alert List" (dataset `my_investor_alert_list`,
+  `targets.simple.csv`, last change 2026-11-28);
+- the SC's own alert-update pages, fetched via GitHub Actions job `uscalert`.
+- Raw: `data/public/scalert_hits.json`; SC page `data/public/scalert_sc_2026_11_03.html`.
+
+**Caveats:**
+- The SC says the list is not exhaustive and "only serves as a guide to investors".
+- Not being listed does **not** mean registered or approved.
+- Being listed means the entity is not licensed by the SC, and Malaysian investors using it have **no investor protection**. It is
+  not, by itself, a ruling that an individual's use is illegal.
+- Not legal advice. Confirm with a Malaysian lawyer before live capital.
+
+| Venue / firm | Used by | Listed? | Entry (first seen in the export) |
+|---|---|---|---|
+| **Hyperliquid** | #529 / #389 wick bids, #683, NF43 hedges, HLP | **YES** | "Hyperliquid", 2026-11-04 (SC list as at 2026-11-03) |
+| **The Trading Pit** | prop: TTP Prime (AUD3 product list) | **YES** | "The Trading Pit", 2025-12-06 |
+| Binance (several entries), KuCoin, Bitget, MEXC, HTX | already excluded (not allowed in Malaysia) | yes | 2024–2026 |
+| Bybit | already excluded (SC order, December 2024) | mentioned on the SC updates page | — |
+| Paradex, dYdX, Extended, Lighter, Backpack, Pacifica, GRVT, Orderly, Bluefin, Hibachi, Ethereal, Nado, Drift, Jupiter, GMX, Uniswap, KyberSwap, 1inch, CoW Swap | wick add-ons, NF40, UniswapX kit | not found | — |
+| Aster | NF35/N13 | not found (the 12 "aster" hits are "Master …" entities) | — |
+| ApeX Omni | NF14 | not found ("Apex Equity / Investment / Securities" are unrelated entities) | — |
+| Echo / Sonar, Legion, Buidlpad, pump.fun, Coinbase | NF43 token sales | not found ("Echo FX Trade" is unrelated; "Global Kraken" is a clone) | — |
+| Luno | D5 / N19 (Luno MY is SC-registered) | **clone-like entries only:** "Luno Gold Trader / Luno Trader", "Luno Malaysia01 (Telegram Group)", "Luno / Valr Trading" | confirm that these are impersonations, not Luno Malaysia |
+| Topstep, Lucid, DayTraders, TradeDay, CrossTrade, NinjaTrader, Tradovate, Rithmic | prop recycling | not found | — |
+| Akash, Nexus Mutual | NF41, research | not found | — |
+
+**Consequences:**
+1. **#529 family on Hyperliquid.** The paper test continues (no money). Live capital needs the safeguards in
+   `docs/HANDOFF_529_GO_LIVE.md` (legal check, capital at full risk, pre-set exit).
+   - Non-listed venues with tested wick edges: Paradex (#636, about $5.3K/yr), and Aster/dYdX/others (NF35, correlated).
+   - Moving #529 to a non-listed venue would need its own forward test there; N18 already logs Aster/Extended/Backpack/Pacifica.
+2. **The Trading Pit is listed.** Drop TTP Prime from Jx's prop options, or treat it as unprotected. The remaining prop firms
+   (Topstep, Lucid, DayTraders, TradeDay) are not listed.
+3. **Re-check before acting.** The list grows; Hyperliquid was added this month. The radar could re-fetch it weekly.
