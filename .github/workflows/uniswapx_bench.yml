@@ -59,4 +59,18 @@ jobs:
           echo "hours left after this session: $LEFT"
           if python3 -c "import sys; sys.exit(0 if float('$LEFT') > 0.25 else 1)"; then
             gh workflow run uniswapx_bench.yml --ref "${GITHUB_REF_NAME}" -f hours=5.5 -f remaining="$LEFT" -f dir="$DIR"
+          else
+            # Registered extension (PREREG addendum): continue until 150 filled orders with a quote, or 96 h in total.
+            EXT=$(python3 - "$DIR/uniswapx_bench_summary.txt" <<'PY'
+          import re, sys
+          t = open(sys.argv[1]).read() if __import__("os").path.exists(sys.argv[1]) else ""
+          h = float(re.search(r"hours ([0-9.]+)", t).group(1)) if re.search(r"hours ([0-9.]+)", t) else 0.0
+          n = int(re.search(r"filled with a quote (\d+)", t).group(1)) if re.search(r"filled with a quote (\d+)", t) else 0
+          print(round(min(5.5, 96 - h), 2) if (n < 150 and h < 95.75 and h >= 40) else 0)
+          PY
+          )
+            echo "extension hours: $EXT"
+            if python3 -c "import sys; sys.exit(0 if float('${EXT:-0}') > 0.25 else 1)"; then
+              gh workflow run uniswapx_bench.yml --ref "${GITHUB_REF_NAME}" -f hours=5.5 -f remaining="$EXT" -f dir="$DIR"
+            fi
           fi
