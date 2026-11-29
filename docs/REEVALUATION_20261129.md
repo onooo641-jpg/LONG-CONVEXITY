@@ -47,3 +47,14 @@ Everything else that "passed" at some point was later found to be one of three t
    - D-track re-tests of directional ideas;
    - TradFi forced-selling ideas (they fade);
    - cross-venue gap ideas (closed).
+
+## Step 1 done (2026-11-29): forward-test readiness
+- **Dry run:** the radar jobs ran on GitHub from 2026-11-15 into a scratch folder (`scripts/radar_forward_dryrun.py`, summary
+  `data/public/radar_dryrun_summary.json`). The real logs were not touched.
+  - **No errors** in N10/N10b, N10c, N13, N14, N15, N17, N18 or N19.
+  - Each job produced fills: N10 31, N10b 14, N18 345 (dYdX 8), N19 6, N15 2. N10c confirmed 93% of fills at minute level.
+  - The dYdX order-priority log wrote 3,848 rows.
+- **Preview** (not part of any registered test, two weeks only): HL #389 −2.41% over 31 fills; #520 same-day −3.59%;
+  N18 other venues +1.59%. A weak fortnight is within the backtest's range (worst harsh month on $15K ≈ −$1.8K).
+- **Review scorer:** written now, exactly as registered in WK2 addendum 1 (`scripts/review_529_forward.py`, unit test
+  `tests/test_review_529_forward.py`), so the 2027-01-26 go/no-go is computed by code fixed in advance.
