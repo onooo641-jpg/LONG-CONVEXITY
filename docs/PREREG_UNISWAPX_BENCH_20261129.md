@@ -1,0 +1,53 @@
+# PREREG #371 Stage 6 (2026-11-29): multi-source quoter benchmark for the UniswapX application
+
+**Why.** Uniswap Labs approves quoters, and a new applicant has to show it would price competitively and answer fast. Stage 5b
+(36 h) measured one public route (KyberSwap): it matched or beat the winning quote on 51.0% of 153 filled Arbitrum orders, median gap
+0.4 bps, with **speed untested**. This stage measures whether a **best-of-several-sources** quoter, held to a **latency budget**, is
+better, and records the speed.
+
+**Data and program.**
+- **Program:** `tools/uniswapx_bench.py`. It reuses the order reading of `tools/uniswapx_paper_filler.py`. It is read-only: no wallet,
+  no keys, public APIs only.
+- **Runs on:** GitHub Actions (US servers), 48 h of chained sessions, from workflow `uniswapx_bench.yml`.
+- **Every 2 s, for each open Arbitrum UniswapX order:**
+  - query **KyberSwap, Odos, ParaSwap (Velora) and OpenOcean** in parallel (free, keyless endpoints);
+  - time each answer from the moment the request starts;
+  - log each source's output amount and gas cost.
+- **Budget quote:**
+  - the best output net of gas among sources that answered within **350 ms** (leaving 150 ms of the 500 ms limit for the network);
+  - gas is converted to output-token units with KyberSwap's USD value of the output;
+  - if no source answers within 350 ms, there is no budget quote for that poll.
+- **Kyber-only quote:** the same poll's KyberSwap answer, whatever its latency. This reproduces Stage 5b, so the two can be compared
+  on the same orders at the same moments.
+- **Fill records** come from the same public feed as in Stage 5b.
+- **Competitive:** paper profit > 0 at the winner's settled amount, using the last quote at or before the fill. This is Stage 5b's
+  definition, including $0.10 of fill overhead.
+
+**Measures** (on filled orders with a pre-fill quote):
+- competitive share, budget vs Kyber-only;
+- median gap (bps) of each;
+- latency of the budget quote, p50 and p95, i.e. the time at which the chosen source answered;
+- share of polls with a budget quote;
+- per-source win counts;
+- annualised paper profit.
+
+**Smoke session (excluded).** The first 0.25 h session checks the API formats of the new sources. Fixes to request formats after it are
+mechanical. The 48 h measurement starts after it, with these rules unchanged.
+
+**Pass criteria for using the result as application evidence** (≥ 150 filled orders with a quote):
+- **IMPROVED:** budget competitive share ≥ 60% **and** ≥ Kyber-only share + 5 points, **and** budget-quote p95 latency ≤ 500 ms
+  **and** a budget quote on ≥ 90% of polls.
+- **FAST, NOT BETTER:** the latency conditions hold, but the share condition fails. Report latency only.
+- **FAIL:** otherwise. Report as is.
+
+All results are reported honestly in the application, whatever they are.
+
+**Caveats (known before running):**
+- We quote while the order is open, after the real RFQ auction ran before the order was created.
+- Public aggregator prices are not firm, and a real fill can revert.
+- GitHub's runner location is not Uniswap's server location.
+
+```
+python3 tools/uniswapx_bench.py --hours 0.25 --dir data/uniswapx_bench_smoke
+python3 tools/uniswapx_bench.py --summarize --dir data/uniswapx_bench
+```

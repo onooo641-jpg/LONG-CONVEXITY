@@ -1,0 +1,2 @@
+# DIR HOURS_TOTAL (smoke session first; prereg docs/PREREG_UNISWAPX_BENCH_20261129.md)
+data/uniswapx_bench_smoke 0.25
