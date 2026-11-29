@@ -22,6 +22,12 @@
 - `--live` is deliberately **not implemented**. It will be written only after N10 passes and Jx approves. It would run on Jx's own
   machine with his API wallet key in environment variables, never committed.
 
+**Add-ons in the same planner (dry-run):**
+- `--paradex`: #636 bids on Paradex, daily bars from hourly klines.
+- `--newlistings`: #683 hourly bids for Hyperliquid perps listed less than 72 h ago. These need an hourly run.
+- `--pot N`: per-fill cap = pot ÷ 10.
+- All rules are tested against the backtests (`tests/test_wick529_planner.py`).
+
 **Sizing (decide after the forward test):**
 
 | Pot (equity × leverage) | Harsh-fill backtest | Worst month |

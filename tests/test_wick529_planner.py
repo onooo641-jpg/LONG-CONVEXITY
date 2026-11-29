@@ -53,3 +53,41 @@ def test_order_set_rule():
     wild = [(0, 100, 130, 70, 100 * (1.12 if i % 2 else 0.9), 1e6) for i in range(40)]
     orders = P.plan_for("Y", wild)
     assert sorted(o["rule"] for o in orders) == ["389", "522"]  # 4 sigma > 15% -> both bids
+
+
+PX = ROOT / "data" / "public" / "batchr5_paradex_1h.parquet"
+
+
+@pytest.mark.skipif(not PX.exists(), reason="Paradex hourly not on disk")
+def test_636_levels_match_backtest():
+    import scripts.batch_nf14_20261128 as B14
+
+    P = _planner()
+    h = pd.read_parquet(PX)
+    h = h.assign(v_usd=h["v_usd"] / h["c"]).sort_values(["coin", "t"])
+    h["day"] = pd.to_datetime(h["t"], unit="ms", utc=True).dt.normalize()
+    d = h.groupby(["coin", "day"]).agg(o=("o", "first"), h=("h", "max"), l=("l", "min"), c=("c", "last"), v_usd=("v_usd", "sum")).reset_index()
+    d = d[(d["c"] > 0) & (d["l"] > 0)].sort_values(["coin", "day"]).reset_index(drop=True).assign(venue="paradex")
+    B14.MK, B14.TK = 0.0, 0.0
+    f = B14.wick(d, "vol").head(40)
+    assert len(f) > 10
+    for _, r in f.iterrows():
+        g = d[(d["coin"] == r["coin"]) & (d["day"] < r["day"])]
+        bars = [(0, o, hh, lo, c, v / c) for o, hh, lo, c, v in zip(g["o"], g["h"], g["l"], g["c"], g["v_usd"])]
+        lv = P.levels(bars)
+        prev = float(g["c"].iloc[-1])
+        sig = g["c"].pct_change().iloc[-30:].std()
+        expect = prev * (1 - min(max(4 * sig, 0.05), 0.30))
+        assert np.isclose(lv["level522"], expect, rtol=1e-6)
+        assert r["ret"] == r["ret"]
+
+
+def test_683_rule():
+    P = _planner()
+    now = 10 * 3_600_000
+    hb = [(k * 3_600_000, 1.0, 1.1, 0.9, 1.0, 50_000.0) for k in range(5)]
+    o = P.plan_683("NEW", hb, 0, now)
+    assert len(o) == 1 and np.isclose(o[0]["limit_px"], 0.92)
+    assert P.plan_683("OLD", hb, 0, 73 * 3_600_000) == []  # past 72 h
+    thin = [(0, 1.0, 1.1, 0.9, 1.0, 100.0)]
+    assert P.plan_683("THIN", thin, 0, now) == []  # < $20K hour volume

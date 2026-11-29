@@ -21,6 +21,7 @@ machine, and the hyperliquid-python-sdk package. Never commit keys. Going live i
 
     uv run python tools/wick529/planner.py                 # dry run for today
     uv run python tools/wick529/planner.py --day 2026-12-05
+    uv run python tools/wick529/planner.py --pot 30000 --paradex --newlistings   # bigger pot + #636 and #683 add-ons
 """
 from __future__ import annotations
 
@@ -33,7 +34,9 @@ import urllib.request
 from pathlib import Path
 
 HL_INFO = "https://api.hyperliquid.xyz/info"
+PARADEX = "https://api.prod.paradex.trade/v1"
 CAP_USD, VOL_SHARE, X389 = 1500.0, 0.01, 0.15
+X683 = 0.08  # #683: bid at the previous HOUR's close x 0.92 during a new perp's first 72 hours, exit at that hour's close
 CLIP_LO, CLIP_HI, K = 0.05, 0.30, 4.0
 DAY_MS = 86_400_000
 
@@ -65,6 +68,29 @@ def levels(bars):
             "size_usd": min(CAP_USD, VOL_SHARE * usdvol_prev)}
 
 
+def plan_636(coin, bars):
+    """#636 (#520 rule on Paradex, zero fees): one bid at level522's distance (4 sigma30 clipped 5-30%), exit at THIS day's close."""
+    lv = levels(bars)
+    if lv is None or lv["size_usd"] <= 0:
+        return []
+    return [{"coin": coin, "rule": "636", "limit_px": lv["level522"], "size_usd": lv["size_usd"], "exit": "this day's close",
+             "size_coin": lv["size_usd"] / lv["level522"], **lv}]
+
+
+def plan_683(coin, hour_bars, listed_ms, now_ms):
+    """#683: new perp (first 72 h after its first bar): bid at the last completed hour's close x 0.92 for the coming hour; exit at that
+    hour's close. hour_bars: completed hourly (t_ms, o, h, l, c, v_base), oldest first."""
+    if not hour_bars or now_ms >= listed_ms + 72 * 3_600_000:
+        return []
+    last = hour_bars[-1]
+    usd = last[5] * last[4]
+    if not (last[2] > last[3] and usd >= 20_000):
+        return []
+    size = min(CAP_USD, VOL_SHARE * usd)
+    return [{"coin": coin, "rule": "683", "limit_px": last[4] * (1 - X683), "size_usd": size, "exit": "this hour's close",
+             "size_coin": size / (last[4] * (1 - X683)), "prev_close": last[4]}]
+
+
 def plan_for(coin, bars, sz_decimals=None):
     lv = levels(bars)
     if lv is None or lv["size_usd"] <= 0:
@@ -78,12 +104,60 @@ def plan_for(coin, bars, sz_decimals=None):
     return out
 
 
+def _get(url, tries=3):
+    for k in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"Accept": "application/json"}), timeout=30) as r:
+                return json.loads(r.read())
+        except Exception:  # noqa: BLE001
+            time.sleep(2 * (k + 1))
+    return None
+
+
+def plan_paradex(day0):
+    """#636 bids for every Paradex perp: daily bars built from hourly klines (open first, high max, low min, close last; volume is USD)."""
+    mk = (_get(f"{PARADEX}/markets") or {}).get("results", [])
+    rows = []
+    for m in [x["symbol"] for x in mk if str(x.get("asset_kind")) == "PERP"]:
+        k = (_get(f"{PARADEX}/markets/klines?symbol={m}&resolution=60&start_at={day0 - 46 * DAY_MS}&end_at={day0 - 1}") or {}).get("results", [])
+        days = {}
+        for t, o, h, lo, c, v in [x[:6] for x in k if isinstance(x, list) and len(x) >= 6]:
+            d = int(t) // DAY_MS * DAY_MS
+            b = days.setdefault(d, [d, float(o), float(h), float(lo), float(c), 0.0])
+            b[2], b[3], b[4] = max(b[2], float(h)), min(b[3], float(lo)), float(c)
+            b[5] += float(v) / max(float(c), 1e-12)  # stored volume is USD; convert to base so levels() can multiply back by close
+        bars = [tuple(days[d]) for d in sorted(days) if d < day0]
+        rows += [dict(r, venue="paradex") for r in plan_636(m, bars)]
+        time.sleep(0.2)
+    return rows
+
+
+def plan_hl_newlistings(uni):
+    now = int(time.time() * 1000)
+    rows = []
+    for u in uni:
+        k = _post({"type": "candleSnapshot", "req": {"coin": u["name"], "interval": "1h", "startTime": now - 80 * 3_600_000, "endTime": now}}) or []
+        hb = [(int(b["t"]), float(b["o"]), float(b["h"]), float(b["l"]), float(b["c"]), float(b["v"])) for b in k]
+        hb = [b for b in hb if b[0] + 3_600_000 <= now]
+        if not hb or hb[0][0] < now - 74 * 3_600_000:  # older than 72 h (or listed before the window): not new
+            continue
+        rows += plan_683(u["name"], hb, hb[0][0], now)
+        time.sleep(0.2)
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--day", help="UTC day to plan (default: today)")
     ap.add_argument("--out", default=".")
     ap.add_argument("--live", action="store_true", help="place orders with the owner's key (owner's machine only)")
+    ap.add_argument("--pot", type=float, default=15000.0, help="pot size; per-fill cap defaults to pot / 10")
+    ap.add_argument("--cap", type=float, default=None)
+    ap.add_argument("--paradex", action="store_true", help="also plan #636 bids on Paradex (daily bars built from hourly klines)")
+    ap.add_argument("--newlistings", action="store_true", help="plan #683 hourly bids for Hyperliquid perps listed < 72 h ago")
     a = ap.parse_args()
+    global CAP_USD
+    CAP_USD = a.cap if a.cap else a.pot / 10
     day0 = int(time.time() // 86400 * 86400 * 1000) if not a.day else int(time.mktime(time.strptime(a.day, "%Y-%m-%d")) - time.timezone) * 1000
     meta = _post({"type": "meta"}) or {}
     uni = [u for u in meta.get("universe", []) if not u.get("isDelisted")]
@@ -95,13 +169,17 @@ def main():
             continue
         rows += plan_for(u["name"], bars, u.get("szDecimals"))
         time.sleep(0.2)
+    if a.paradex:
+        rows += plan_paradex(day0)
+    if a.newlistings:
+        rows += plan_hl_newlistings(uni)
     day_s = time.strftime("%Y-%m-%d", time.gmtime(day0 / 1000))
     p = Path(a.out) / f"wick529_plan_{day_s}.csv"
-    cols = ["coin", "rule", "limit_px", "size_usd", "size_coin", "exit", "prev_close", "sigma30", "x522", "level522", "level389"]
+    cols = ["venue", "coin", "rule", "limit_px", "size_usd", "size_coin", "exit", "prev_close", "sigma30", "x522", "level522", "level389"]
     with open(p, "w") as f:
         f.write(",".join(cols) + "\n")
         for r in rows:
-            f.write(",".join(str(r[c]) for c in cols) + "\n")
+            f.write(",".join(str(r.get(c, "hyperliquid" if c == "venue" else "")) for c in cols) + "\n")
     tot = sum(r["size_usd"] for r in rows)
     print(f"{day_s}: {len(rows)} resting bids on {len({r['coin'] for r in rows})} perps, total resting notional ${tot:,.0f} -> {p}")
     if a.live:
