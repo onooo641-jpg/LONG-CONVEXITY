@@ -51,3 +51,13 @@
 - Bithumb frenzy;
 - new-listing dynamics on other permissionless venues once data exists (Lighter and Paradex candles were empty);
 - forward-only ideas with no free history (HL delistings, airdrop claim days, new venue launches) via radar logs.
+
+## 2026-11-29 — Jx: "You can stop batching after NF43"
+- **No new batches after NF43.** NF44, NF45 and R8 were already registered and run before this instruction; they are recorded as is.
+- **What continues (not new batches):** forward tests and logs that are already registered:
+  - N10/N10b/N10c (#529);
+  - N13–N22;
+  - NF40 Stage 2 sessions on 2026-11-30 and 12-02;
+  - the NF43/NF44 sale logs;
+  - N21 (Akash).
+- Reviews on 2027-01-26 (#529) and 2027-01-31 (NF42).
