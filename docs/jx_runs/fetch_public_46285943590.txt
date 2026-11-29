@@ -1,0 +1,5 @@
+=== ubatchnf47
+  wrote batchnf47_pools.parquet: 496 rows
+  pools after one-per-token: 496
+  wrote batchnf47_ohlcv.parquet: 37071 rows
+=== ubatchnf47 done in 7457s  ok 0 fail 0
