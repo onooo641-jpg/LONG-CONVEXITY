@@ -114,3 +114,8 @@ to reach about $16K/yr (that is $22.6K × 0.71).
 - **Consequence for #636:** an automated daily bot should be treated as **Pro (fees paid)**, because Retail is meant for UI and
   interactive users. R9's harsh case already charged (0.02% + 0.05%) × 3 per fill, and #636 stayed ROBUST there. So the harsh R9
   figure, not the zero-fee base, is the one to use for #636.
+
+**Forward log change (mechanical):**
+- N18 now also writes `dydx_529_orders.parquet`, holding each eligible dYdX coin-day's order count and previous-day USD volume.
+- At the 2027-01-26 review, dYdX paper fills are scored with the **100-order cap applied (registered)**. The 300-order case
+  (100 stateful + 200 short-term) is reported for information only.

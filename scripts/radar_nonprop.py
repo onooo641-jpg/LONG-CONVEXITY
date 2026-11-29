@@ -600,11 +600,25 @@ def n18_529_other_venues(fetch, today, rows, health, out: Path):
         time.sleep(0.15)
     # dYdX (added 2026-11-29: R9 found #529 robust there; NF35 addendum 1)
     _, t = fetch("https://indexer.dydx.trade/v4/perpetualMarkets")
+    dyo = []  # R12 (#773): per coin-day order count and priority, so the review can apply dYdX's 100 (or 300) order cap
     for tk in ((((_j.loads(t) if t else {}) or {}).get("markets")) or {}):
         _, kt = fetch(f"https://indexer.dydx.trade/v4/candles/perpetualMarkets/{urllib.parse.quote(tk, safe='-')}?resolution=1DAY&limit=45", tries=2)
-        add("dydx", tk, [(pd.Timestamp(x["startedAt"]).tz_convert("UTC").normalize(), float(x["open"]), float(x["high"]), float(x["low"]),
-                          float(x["close"]), float(x.get("usdVolume") or 0)) for x in ((_j.loads(kt) if kt else {}) or {}).get("candles") or []])
+        bars = [(pd.Timestamp(x["startedAt"]).tz_convert("UTC").normalize(), float(x["open"]), float(x["high"]), float(x["low"]),
+                 float(x["close"]), float(x.get("usdVolume") or 0)) for x in ((_j.loads(kt) if kt else {}) or {}).get("candles") or []]
+        add("dydx", tk, bars)
+        b = pd.DataFrame(sorted({x[0]: x for x in bars}.values()), columns=["day", "o", "h", "l", "c", "usdvol"])
+        if len(b) >= 32:
+            sig = (4 * b["c"].pct_change().rolling(30).std().shift()).clip(0.05, 0.30)
+            for i in range(31, len(b)):
+                d = b["day"].iloc[i]
+                if str(d.date()) >= WICK_START and d < day0 and pd.notna(sig.iloc[i]):
+                    dyo.append({"coin": tk, "day": str(d.date()), "n": 1 if sig.iloc[i] <= 0.15 else 2, "prio": float(b["usdvol"].iloc[i - 1])})
         time.sleep(0.3)
+    fo = out / "dydx_529_orders.parquet"
+    oo = pd.read_parquet(fo) if fo.exists() else pd.DataFrame(columns=["coin", "day", "n", "prio"])
+    no = pd.DataFrame(dyo, columns=["coin", "day", "n", "prio"])
+    ko = lambda x: x["coin"].astype(str) + "|" + x["day"].astype(str)  # noqa: E731
+    pd.concat([oo, no[~ko(no).isin(ko(oo))]], ignore_index=True).to_parquet(fo, index=False)
     f = out / "nf35_529_paper.parquet"
     cols = ["venue", "coin", "day", "rule", "fill", "ret", "size", "low"]
     old = pd.read_parquet(f) if f.exists() else pd.DataFrame(columns=cols)
