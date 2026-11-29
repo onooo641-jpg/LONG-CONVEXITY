@@ -1,0 +1,3 @@
+=== ubatchnf46c
+  wrote batchnf46c_px.parquet: 56 rows
+=== ubatchnf46c done in 52s  ok 0 fail 0

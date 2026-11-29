@@ -1,0 +1,58 @@
+{
+ "ENA": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:ethena\": {\"symbol\": \"ENA\", \"price\": 0.841736, \"timestamp\": 1712098852, \"confidence\": 0.99}}}"
+ },
+ "USUAL": {
+  "status": 200,
+  "head": "{\"coins\": {}}"
+ },
+ "RESOLV": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:resolv\": {\"symbol\": \"RESOLV\", \"price\": 0.333412, \"timestamp\": 1749596397, \"confidence\": 0.99}}}"
+ },
+ "SPK": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:spark-2\": {\"symbol\": \"SPK\", \"price\": 0.057354, \"timestamp\": 1750201199, \"confidence\": 0.99}}}"
+ },
+ "ELX": {
+  "status": 200,
+  "head": "{\"coins\": {}}"
+ },
+ "HUMA": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:huma-finance\": {\"symbol\": \"HUMA\", \"price\": 0.066475, \"timestamp\": 1748300396, \"confidence\": 0.99}}}"
+ },
+ "EIGEN": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:eigenlayer\": {\"symbol\": \"EIGEN\", \"price\": 3.84, \"timestamp\": 1727823580, \"confidence\": 0.99}}}"
+ },
+ "ETHFI": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:ether-fi\": {\"symbol\": \"ETHFI\", \"price\": 3.31, \"timestamp\": 1710802801, \"confidence\": 0.99}}}"
+ },
+ "REZ": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:renzo\": {\"symbol\": \"REZ\", \"price\": 0.166528, \"timestamp\": 1714518120, \"confidence\": 0.99}}}"
+ },
+ "PUFFER": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:puffer-finance\": {\"symbol\": \"PUFFER\", \"price\": 0.629224, \"timestamp\": 1728946750, \"confidence\": 0.99}}}"
+ },
+ "SWELL": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:swell-network\": {\"symbol\": \"SWELL\", \"price\": 0.04019011, \"timestamp\": 1732921195, \"confidence\": 0.99}}}"
+ },
+ "SOLV": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:solv-protocol\": {\"symbol\": \"SOLV\", \"price\": 0.122909, \"timestamp\": 1737154799, \"confidence\": 0.99}}}"
+ },
+ "BARD": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:lombard-protocol\": {\"symbol\": \"BARD\", \"price\": 1.062, \"timestamp\": 1758236402, \"confidence\": 0.99}}}"
+ },
+ "BABY": {
+  "status": 200,
+  "head": "{\"coins\": {\"coingecko:babylon\": {\"symbol\": \"BABY\", \"price\": 0.083594, \"timestamp\": 1744325992, \"confidence\": 0.99}}}"
+ }
+}
