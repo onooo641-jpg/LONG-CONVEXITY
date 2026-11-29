@@ -4711,6 +4711,49 @@ def job_ubatchnf41h():
     (OUT / "batchnf41h_probe.json").write_text(json.dumps(probe, indent=1))
 
 
+def job_uscalert():
+    """SC Malaysia Investor Alert List: OpenSanctions export + SC alert-update pages; searched for the venues the repo uses."""
+    H = {"User-Agent": "Mozilla/5.0 (research script)", "Accept": "*/*"}
+    out, probe = {}, {}
+    urls = {
+        "opensanctions_targets": "https://data.opensanctions.org/datasets/latest/my_investor_alert_list/targets.simple.csv",
+        "opensanctions_index": "https://data.opensanctions.org/datasets/latest/my_investor_alert_list/index.json",
+        "sc_updates": "https://www.sc.com.my/resources/media/investor-alert-updates",
+        "sc_2026_11_03": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-3112026",
+    }
+    for k, u in urls.items():
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=120) as r:
+                raw = r.read().decode("utf-8", "replace")
+                st = r.status
+        except urllib.error.HTTPError as e:
+            raw, st = "", e.code
+        except Exception as e:  # noqa: BLE001
+            raw, st = "", type(e).__name__
+        probe[k] = {"status": st, "bytes": len(raw)}
+        out[k] = raw
+        time.sleep(2)
+    venues = ["hyperliquid", "paradex", "aster", "dydx", "extended", "lighter", "backpack", "pacifica", "grvt", "orderly", "apex",
+              "bluefin", "hibachi", "ethereal", "nado", "vertex", "drift", "jupiter", "gmx", "uniswap", "kyberswap", "1inch", "cow swap",
+              "sonar", "echo", "legion", "buidlpad", "pump.fun", "coinbase", "kraken", "bybit", "binance", "okx", "kucoin", "bitget",
+              "mexc", "gate.io", "htx", "deribit", "derive", "aevo", "luno", "topstep", "lucid", "tradeday", "the trading pit",
+              "daytraders", "crosstrade", "ninjatrader", "tradovate", "rithmic", "akash", "nexus mutual", "metamask", "phantom"]
+    text = {k: v.lower() for k, v in out.items()}
+    hits = {}
+    for v in venues:
+        hits[v] = {k: text[k].count(v) for k in text if text[k].count(v)}
+    rows = []
+    for line in out.get("opensanctions_targets", "").splitlines():
+        low = line.lower()
+        for v in venues:
+            if v in low:
+                rows.append({"venue": v, "row": line[:400]})
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "scalert_hits.json").write_text(json.dumps({"probe": probe, "hits": hits, "rows": rows}, indent=1))
+    (OUT / "scalert_sc_2026_11_03.html").write_text(out.get("sc_2026_11_03", "")[:300000])
+    print("  probe", probe, flush=True)
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []
