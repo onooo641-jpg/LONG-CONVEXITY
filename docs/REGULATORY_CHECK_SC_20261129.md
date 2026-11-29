@@ -46,3 +46,17 @@
 | **Luno Malaysia** | USDC help page fetched (text unclear) | — | SC-registered; third-party sources list USDT and USDC as Luno assets. **The withdrawal network (Ethereum vs Arbitrum) is unconfirmed**: check the in-app withdrawal screen. Hyperliquid deposits are USDC on Arbitrum; an Ethereum-only withdrawal needs one bridge step |
 
 **Lawyer brief:** `docs/LAWYER_BRIEF_529_MALAYSIA.md`.
+
+## Jx's answers (2026-11-29)
+- **Hyperliquid terms:** Jx read the official terms in a browser. **Malaysia is not restricted.**
+- **Luno USDC withdrawal network: ERC-20 (Ethereum mainnet).**
+  - Route to **Hyperliquid:** Luno → own wallet (Ethereum) → bridge USDC to **Arbitrum** (official Arbitrum bridge or Circle CCTP) →
+    Hyperliquid deposit (Arbitrum USDC). The reverse to cash out. Ethereum gas each way.
+  - Route to **dYdX:** its frontend accepts USDC from Ethereum and routes it through Noble/CCTP.
+  - Route to **Paradex:** deposits from Ethereum via its Starknet bridge.
+- **Prop account ownership:** both Jx and the friend will hold accounts.
+  - Rule to check first: copying across **your own** accounts is allowed, but Topstep prohibits "trading in concert with other
+    traders" to tamper with its programme, and third-party guides list **third-party signal copying as prohibited** at Topstep.
+  - Lucid permits bots and trade copiers but is silent on running someone else's strategy.
+  - **Action:** ask both firms' support **in writing**: "May I run, on my own account, from my own computer and login, an automated
+    strategy written by another person (not copying their live trades)?" Keep the replies.
