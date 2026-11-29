@@ -4661,6 +4661,32 @@ def job_ubatchnf46b():
     (OUT / "batchnf46b_ids.json").write_text(json.dumps(ids, indent=1))
 
 
+NF46_TGE = {"ENA": ("ethena", "2024-04-02"), "USUAL": ("usual", "2024-11-27"), "RESOLV": ("resolv", "2025-06-10"),
+            "SPK": ("spark-2", "2025-06-17"), "ELX": ("elixir-finance", "2025-03-06"), "HUMA": ("huma-finance", "2025-05-26"),
+            "EIGEN": ("eigenlayer", "2024-10-01"), "ETHFI": ("ether-fi", "2024-03-18"), "REZ": ("renzo", "2024-04-30"),
+            "PUFFER": ("puffer-finance", "2024-10-14"), "SWELL": ("swell-network", "2024-11-29"), "SOLV": ("solv-protocol", "2025-01-17"),
+            "BARD": ("lombard-protocol", "2025-09-18"), "BABY": ("babylon", "2025-04-10")}
+
+
+def job_ubatchnf46c():
+    """NF46 third pass: token prices at TGE day and +1/+7/+30 days via DefiLlama historical prices (one call per date)."""
+    J = {"Accept": "application/json"}
+    rows, probe = [], {}
+    for tk, (gid, day) in NF46_TGE.items():
+        t0 = int(pd.Timestamp(day, tz="UTC").timestamp()) + 23 * 3600
+        for off in (0, 1, 7, 30):
+            ts = t0 + off * 86400
+            st, d = req(f"https://coins.llama.fi/prices/historical/{ts}/coingecko:{gid}?searchWidth=12h", None, 60, J)
+            if tk not in probe:
+                probe[tk] = {"status": st, "head": json.dumps(d)[:300] if isinstance(d, (dict, list)) else str(d)[:200]}
+            c = ((d or {}).get("coins") or {}).get(f"coingecko:{gid}") if isinstance(d, dict) else None
+            rows.append((tk, gid, day, off, float(c["price"]) if c and c.get("price") else None, int(c["timestamp"]) if c else None))
+            time.sleep(0.5)
+    save("batchnf46c_px.parquet", pd.DataFrame(rows, columns=["ticker", "gecko_id", "tge", "offset_d", "price", "ts"]))
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "batchnf46c_probe.json").write_text(json.dumps(probe, indent=1))
+
+
 def job_ubatchnf30():
     """Batch NF30: Virtuals agent list (all statuses) and GeckoTerminal daily OHLCV for each agent's LP pool on Base."""
     probe, agents = {}, []

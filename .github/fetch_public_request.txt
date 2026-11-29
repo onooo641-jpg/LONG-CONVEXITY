@@ -1,2 +1,2 @@
-# NF46 second pass
-ubatchnf46b
+# NF46 third pass: TGE prices
+ubatchnf46c
