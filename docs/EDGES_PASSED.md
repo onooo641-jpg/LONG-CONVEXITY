@@ -6,6 +6,16 @@
 All figures use **harsh fills** (price must trade 2% through the bid, costs × 3) unless marked otherwise. Each figure has a row in
 `docs/FIGURES_LEDGER.md` and raw output in `docs/jx_runs/`.
 
+## The six main ideas, and where each sits on this page
+| # | Main idea | Status | Section |
+|---|---|---|---|
+| 1 | Prop-firm recycling (Topstep, Lucid) | works; prop workstream | `docs/START_HERE.md` section 4 (not repeated here) |
+| 2 | Buying forced liquidations (wick bids: #529, #636, plus #397/#569/#536/#555) | **passed** | A and B |
+| 3 | Approved order-flow roles (UniswapX, CoW) | profitable for approved players | C |
+| 4 | Hedged public token sales (NF43) | profitable in all 6 past sales | C |
+| 5 | Zero-fee market-making on Lighter (NF40) | **not passed**: Stage 2 sessions 2026-11-30 and 12-02 | D |
+| 6 | Bittensor subnet momentum (#627) | **not passed**: near-miss (t 1.77), forward only | D |
+
 ## A. Passed every check so far (run these)
 | Rank | Edge | $/yr, $15K pot, harsh | Evidence | Gate left | Main risks |
 |---|---|---|---|---|---|
@@ -36,7 +46,13 @@ Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #5
 | **UniswapX quoting #371** (Arbitrum) | newly approved quoters kept about $52–85K/yr gross; quoter server and executor built and tested | Uniswap Labs approval (intake form; `docs/UNISWAPX_QUOTER_APPLICATION_DRAFT.md`) |
 | **CoW Protocol solving #364–#368** | new small teams earn $23K–386K/yr | CoW onboarding is paused; reminder 2026-12-15 |
 
-## D. Dropped from the list after robustness checks (for the record)
+## D. Main ideas still being tested (not passed, no money)
+| Edge | Where it stands | Decides |
+|---|---|---|
+| NF40 zero-fee market-making on Lighter | session 1: about +1 bps on minor coins before real fills; likely ~0 after | Stage 2 sessions 2026-11-30 and 12-02 (`docs/PREREG_BATCH_NF40_20261128.md`) |
+| #627 Bittensor subnet alpha momentum | Stage 2 +6.93%/month, t 1.77 (bar 2.0); about half the return is staking yield; TAO hedge would run on Hyperliquid | forward radar N16 from 2026-12-01, first review 2027-03-31 |
+
+## E. Dropped from the list after robustness checks (for the record)
 - #683 new-listing hourly bids: NOT ROBUST under harsh fills (R9).
 - Aster #529: not robust (R9).
 - #385 pre-launch perp short: Stage 2 FAIL.
