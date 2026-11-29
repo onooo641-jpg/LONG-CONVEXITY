@@ -2237,6 +2237,16 @@ def job_utopsteplive():
 
 JOBS["utopsteplive"] = job_utopsteplive
 
+
+def job_ur13funding():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ur13funding as _j
+    _j()
+
+
+JOBS["ur13funding"] = job_ur13funding
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

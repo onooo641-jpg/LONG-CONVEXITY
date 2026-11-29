@@ -5270,3 +5270,31 @@ def job_utopsteplive():
         txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", txt or "", flags=re.S)
         out[k] = {"status": st, "url": u, "text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt))[:60000]}
     save("topstep_live_pages.json", out)
+
+
+def job_ur13funding():
+    """R13 (b): HL hourly funding over each #529 fill day and the next day (sum of hourly rates per day)."""
+    f = pd.read_csv(OUT / "batchr13_hl_fills.csv").drop_duplicates(["coin", "day"])
+    out = []
+    t_end = time.time() + 170 * 60
+    for i, r in enumerate(f.itertuples(index=False)):
+        if time.time() > t_end:
+            break
+        t0 = int(pd.Timestamp(r.day, tz="UTC").timestamp() * 1000)
+        st, d = None, None
+        for k in range(5):
+            st, d = req("https://api.hyperliquid.xyz/info", {"type": "fundingHistory", "coin": r.coin, "startTime": t0,
+                                                              "endTime": t0 + 2 * 86_400_000 - 1}, 30)
+            if st == 200 and isinstance(d, list):
+                break
+            time.sleep(3 * (k + 1))
+        rows = d if isinstance(d, list) else []
+        r0 = [float(x["fundingRate"]) for x in rows if int(x["time"]) < t0 + 86_400_000]
+        r1 = [float(x["fundingRate"]) for x in rows if int(x["time"]) >= t0 + 86_400_000]
+        out.append({"coin": r.coin, "day": r.day, "rate_day0": sum(r0) if r0 else None, "rate_day1": sum(r1) if r1 else None,
+                    "n0": len(r0), "n1": len(r1), "status": st})
+        time.sleep(1.1)
+        if i % 200 == 0:
+            print(f"  {i}/{len(f)}", flush=True)
+            save("batchr13_hl_funding.parquet", pd.DataFrame(out))
+    save("batchr13_hl_funding.parquet", pd.DataFrame(out))

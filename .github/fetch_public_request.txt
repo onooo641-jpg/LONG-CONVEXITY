@@ -1,2 +1,2 @@
-# Topstep Live Funded call-up / call-down / platform pages
-utopsteplive
+# R13 (b): HL funding over #529 fill days
+ur13funding
