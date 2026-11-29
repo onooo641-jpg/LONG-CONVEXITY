@@ -5249,3 +5249,24 @@ def job_ur12limits():
         txt = re.sub(r"<[^>]+>", " ", txt)
         out[k] = {"status": st, "url": u, "text": re.sub(r"\s+", " ", txt)[:60000]}
     save("batchr12_limits.json", out)
+
+
+def job_utopsteplive():
+    """Topstep Live Funded call-up / call-down / platform pages (text) for the call-up risk check (2026-11-29)."""
+    import re
+    pages = {
+        "callup": "https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process",
+        "faq": "https://help.topstep.com/en/articles/8284216-express-funded-account-live-funded-account-faq-s",
+        "rules": "https://www.topstep.com/live-funded-account-rules",
+        "params": "https://help.topstep.com/en/articles/10657969-live-funded-account-parameters",
+        "multi_xfa": "https://help.topstep.com/en/articles/8284218-multiple-express-funded-accounts",
+        "payout": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+        "api": "https://help.topstep.com/en/articles/10657969-topstepx-api-access",
+    }
+    out = {}
+    for k, u in pages.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = d if isinstance(d, str) else json.dumps(d)
+        txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", txt or "", flags=re.S)
+        out[k] = {"status": st, "url": u, "text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt))[:60000]}
+    save("topstep_live_pages.json", out)

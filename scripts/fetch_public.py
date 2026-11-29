@@ -2227,6 +2227,16 @@ def job_ur12limits():
 
 JOBS["ur12limits"] = job_ur12limits
 
+
+def job_utopsteplive():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_utopsteplive as _j
+    _j()
+
+
+JOBS["utopsteplive"] = job_utopsteplive
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

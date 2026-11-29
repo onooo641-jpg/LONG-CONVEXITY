@@ -1,2 +1,2 @@
-# R12 facts: dYdX live equity tier / block rate; HL, dYdX, Paradex limit pages
-ur12limits
+# Topstep Live Funded call-up / call-down / platform pages
+utopsteplive
