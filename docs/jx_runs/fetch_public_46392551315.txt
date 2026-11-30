@@ -1,0 +1,14 @@
+=== unf55hist
+  threshold markets to fetch: 4560
+  0/4560
+  500/4560
+  1000/4560
+  1500/4560
+  2000/4560
+  2500/4560
+  3000/4560
+  3500/4560
+  4000/4560
+  4500/4560
+  wrote batchnf51_hist.parquet: 604260 rows
+=== unf55hist done in 2546s  ok 0 fail 0
