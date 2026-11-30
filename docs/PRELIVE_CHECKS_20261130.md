@@ -1,0 +1,31 @@
+# Pre-live checks without money (2026-11-30)
+
+## Prop (Topstep)
+1. **Bot rule audit:** done, passes.
+   - The bridge's guard and execution tests pass: `tests/test_bridge.py`, `test_live.py` and `test_reconcile.py`, 106 tests.
+   - The Express Funded scaling ladder is coded as < $1,500 → 20 micros, < $2,000 → 30, then 50 (`bridge/guards.py`), matching the
+     model.
+   - The bot's last entry is 15:30 ET and it goes flat at 16:00 ET (15:00 CT), before Topstep's 15:10 CT auto-flatten.
+   - Bracket orders (stop and target) go with each entry on TopstepX.
+   - Live Funded accounts cannot be traded by the bot (no API); see the call-up analysis.
+2. **Payouts to Malaysia** (Topstep payout policy page, fetched 2026-11-29, `data/public/topstep_live_pages.json`):
+   - **International payouts are by wire only:** $30 per payout, 5–10 business days. "Wise is currently unavailable as a payout
+     option" (Nov 2026). The trader keeps 90%, which the model already uses.
+   - **Effect** (`scripts/payout_costs_20261130.py`, ledger PAYC): over 2016–26, 41 payouts cost $1,230 in wire fees. An assumed 1.5%
+     for FX and bank receiving costs $892. **The net becomes $37,827, 95% of the model's $39,949.** Small, but real; ask your bank
+     for its incoming-wire fee and FX spread.
+3. **Malaysian tax** (not tax advice):
+   - Resident individuals' **foreign-sourced income received in Malaysia** is exempt to **31 Dec 2036** (PU(A) 451/2024 extended
+     the 2022–2026 exemption), subject to conditions ([PwC](https://www.pwc.com/my/en/publications/mtb/income-exempt-from-tax.html);
+     [ACCA](https://www.accaglobal.com/my/en/student/exam-support-resources/fundamentals-exams-study-resources/f6/technical-articles/fin-act-24-mys-pt1.html)).
+   - **Open question:** whether prop payouts count as *foreign-sourced*. The work is done from Malaysia, so the income may be treated
+     as Malaysian-sourced business income. Check with LHDN or a tax agent once payouts start. This only affects net income; it is
+     not a reason to delay.
+4. **Still needs you:** a practice-account run (Topstep requires one for bots), to compare live fills with the paper log.
+
+## #529 wick bids
+1. **Execution code:** the live executor is deliberately not written until the forward test passes (2027-01-26).
+   - It can be built and exercised on **dYdX or Paradex testnet** (free test funds, no real money).
+   - **Needs:** a throwaway testnet wallet created by Jx, with its key kept on Jx's machine only.
+2. **Funding path:** $50 in, then out (Luno ERC-20 USDC → dYdX/HL → back). You do this.
+3. **Venue risk** (hack or freeze): cannot be validated. Mitigate by starting with a $5K pot and splitting it across venues.
