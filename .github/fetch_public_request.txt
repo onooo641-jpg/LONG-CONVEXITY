@@ -1,2 +1,2 @@
-# D14 Kalshi settled markets + candles; NF56 Deribit terms
-ud14kalshi
+# diagnostic: gamma events filters, Kalshi fields, Deribit terms
+uprobe5

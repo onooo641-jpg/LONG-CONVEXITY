@@ -5871,3 +5871,31 @@ def job_ud14kalshi():
     txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
     save("nf56_deribit_terms.json", {"status": st, "len": len(txt), "malaysia": [txt[max(0, x.start() - 300):x.start() + 300] for x in re.finditer("Malaysia", txt)][:3],
                                      "restricted": [txt[max(0, x.start() - 200):x.start() + 800] for x in re.finditer(r"restricted (jurisdiction|countr|territor)", txt, re.I)][:3]})
+
+
+def job_uprobe5():
+    """Diagnostic: gamma /events filter names; Kalshi settled-market fields and filters; Deribit terms URLs."""
+    out = {}
+    g = "https://gamma-api.polymarket.com/events"
+    for q in ("closed=true&limit=5", "closed=true&limit=5&volume_min=100000", "closed=true&limit=5&volume_num_min=100000",
+              "closed=true&limit=5&end_date_min=2025-01-01T00:00:00Z&end_date_max=2025-01-08T00:00:00Z",
+              "closed=true&limit=5&end_date_min=2025-01-01&end_date_max=2025-01-08"):
+        st, d = req(f"{g}?{q}", None, 60)
+        rows = d if isinstance(d, list) else []
+        out["events " + q] = {"status": st, "n": len(rows), "keys": sorted(rows[0].keys())[:60] if rows else None,
+                              "vol": [r.get("volume") for r in rows][:5], "negRisk": [r.get("negRisk") for r in rows][:5],
+                              "n_markets": [len(r.get("markets") or []) for r in rows][:5]}
+    k = "https://api.elections.kalshi.com/trade-api/v2/markets"
+    for q in ("status=settled&limit=5", "status=settled&limit=5&min_close_ts=1735689600&max_close_ts=1738368000",
+              "status=finalized&limit=5", "status=closed&limit=5&min_close_ts=1735689600&max_close_ts=1738368000"):
+        st, d = req(f"{k}?{q}", None, 60)
+        rows = (d or {}).get("markets", []) if isinstance(d, dict) else []
+        out["kalshi " + q] = {"status": st, "n": len(rows), "keys": sorted(rows[0].keys()) if rows else None,
+                              "sample": {kk: rows[0].get(kk) for kk in ("ticker", "volume", "volume_fp", "volume_24h", "result", "status",
+                                                                        "close_time", "category") if rows and kk in rows[0]},
+                              "snippet": None if rows else (json.dumps(d)[:300] if d is not None else None)}
+    for u in ("https://www.deribit.com/kb/terms-of-service", "https://legal.deribit.com/terms-of-service",
+              "https://www.deribit.com/pages/information/terms-of-service"):
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        out["deribit " + u] = {"status": st, "len": len(d) if isinstance(d, str) else 0, "has_malaysia": "Malaysia" in (d if isinstance(d, str) else "")}
+    save("probe5.json", out)
