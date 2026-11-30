@@ -1,2 +1,2 @@
-# R16 addendum 1: WOO X minutes re-fetched paging backwards
+# R16 addendum 2: WOO X minutes with page/size pagination
 ubatchr16woo

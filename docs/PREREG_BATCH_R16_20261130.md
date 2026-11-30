@@ -47,3 +47,5 @@ uv run python -m scripts.batch_r16_20261130 | tee docs/jx_runs/batch_r16_2026113
   partial: no-trade minutes carry no volume. Fix: a Bitfinex day counts as complete if the response was not truncated (< 1,440 rows
   returned with limit 1,440, i.e. all trades of the day are in). Days with 0 rows are excluded as missing.
 - The real-fill rule, bars and scaling are unchanged.
+- **Addendum 2 (still before scoring):** the backward re-fetch returned exactly 100 minutes per day. WOO's endpoint pages by
+  `page` / `size` (default 100), not by time. The re-fetch now uses `size=1000` with pages 1..4 until the day is covered.

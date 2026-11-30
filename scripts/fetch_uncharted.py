@@ -5587,32 +5587,31 @@ def job_ubatchr16():
 
 
 def job_ubatchr16woo():
-    """R16 addendum 1: WOO X 1-minute candles re-fetched paging backwards over each sampled fill's UTC day."""
+    """R16 addendum 1-2: WOO X 1-minute candles for each sampled fill's UTC day, using page/size pagination (size 1000)."""
     smp = pd.read_csv(OUT / "batchr16_sample.csv")
     smp = smp[smp["venue"] == "woo"]
     out = []
     for i, r in enumerate(smp.itertuples(index=False)):
         t0 = int(pd.Timestamp(r.day, tz="UTC").timestamp() * 1000)
         t1 = t0 + 86_400_000
-        bars, end = {}, t1
-        for _ in range(8):
+        bars = {}
+        for page in range(1, 5):
             st, d = None, None
             for k in range(4):
-                st, d = req(f"https://api-pub.woo.org/v1/hist/kline?symbol={r.coin}&type=1m&start_time={t0}&end_time={end}", None, 30)
+                st, d = req(f"https://api-pub.woo.org/v1/hist/kline?symbol={r.coin}&type=1m&start_time={t0}&end_time={t1}&page={page}&size=1000",
+                            None, 30)
                 if st == 200:
                     break
                 time.sleep(3 * (k + 1))
             rr = (((d or {}).get("data") or {}).get("rows") or []) if isinstance(d, dict) else []
-            rr = [x for x in rr if t0 <= int(x["start_timestamp"]) < t1]
-            new = [x for x in rr if int(x["start_timestamp"]) not in bars]
+            new = 0
             for x in rr:
-                bars[int(x["start_timestamp"])] = (float(x["low"]), float(x.get("amount") or 0))
-            if not new:
+                ts = int(x["start_timestamp"])
+                if t0 <= ts < t1 and ts not in bars:
+                    bars[ts] = (float(x["low"]), float(x.get("amount") or 0))
+                    new += 1
+            if not rr or new == 0 or len(bars) >= 1440:
                 break
-            earliest = min(int(x["start_timestamp"]) for x in rr)
-            if earliest <= t0:
-                break
-            end = earliest
             time.sleep(0.3)
         lows = [b[0] for b in bars.values() if b[0] > 0]
         out.append({"venue": "woo", "coin": r.coin, "day": r.day, "minutes": len(bars), "min_low": min(lows) if lows else None,
