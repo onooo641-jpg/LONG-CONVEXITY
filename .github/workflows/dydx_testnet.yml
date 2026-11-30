@@ -19,6 +19,24 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install --quiet dydx-v4-client mnemonic
+      - name: Introspect client package
+        run: |
+          mkdir -p docs/jx_runs
+          python - <<'PY' 2>&1 | tee docs/jx_runs/dydx_client_introspect.txt
+          import importlib, pkgutil, inspect
+          import dydx_v4_client as d
+          from importlib.metadata import version
+          print("version", version("dydx-v4-client"))
+          print("top-level:", [n for n in dir(d) if not n.startswith("_")])
+          for m in pkgutil.walk_packages(d.__path__, d.__name__ + "."):
+              try:
+                  mod = importlib.import_module(m.name)
+                  names = [n for n, o in inspect.getmembers(mod) if (inspect.isclass(o) or inspect.isfunction(o)) and getattr(o, "__module__", "") == m.name]
+                  if names:
+                      print(m.name, names[:25])
+              except Exception as e:
+                  print(m.name, "ERR", type(e).__name__, str(e)[:80])
+          PY
       - run: python tools/wick529/dydx_testnet_check.py --out data/public/dydx_testnet_check.json 2>&1 | tee docs/jx_runs/dydx_testnet_${{ github.run_id }}.txt || true
       - name: Commit
         if: always()
