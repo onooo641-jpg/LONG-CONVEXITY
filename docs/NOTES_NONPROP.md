@@ -748,3 +748,8 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Result:** −1.83%/fill (t −2.32) in 2026, even with today's surviving pools.
 - **Why:** wicks on tokens without a liquidation engine are information (they keep falling), not forced-selling dislocations.
 - **This confirms the re-evaluation:** #529 needs a mechanical forced seller.
+
+## 2026-11-30 — R15: #529 on Extended / Backpack / Pacifica is NOT ROBUST (#781)
+- **Result:** HL-confirmed fills lose about 0.6% under harsh fills on all three venues.
+- **Consequence:** NF35's ≈ $17K/yr "credible core" is gone.
+- **The #529 venue set stays:** HL, dYdX and Paradex (#636).

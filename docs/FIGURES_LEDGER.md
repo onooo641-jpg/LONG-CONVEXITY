@@ -107,6 +107,7 @@ rulebook (`20261107`).
 | NF47 | #529 on DEX-only tokens, 2026 harsh: fills/mean/t; pools with ≥ 60 bars | 732/−1.83%/−2.32; 157 | `uv run python -m scripts.batch_nf47_20261129` | docs/jx_runs/batch_nf47_20261129.txt (re-run identical) |
 | NF48 | #529 on Bursa: Stage 1 harsh fills/mean/t; Stage 2 harsh fills/mean/t/$yr; 2025 mean | 3,433/+2.04%/8.17; 1,593/+3.33%/7.58/$5,694; −2.52% | `uv run python -m scripts.batch_nf48_20261129` | docs/jx_runs/batch_nf48_20261129.txt (re-run identical) |
 | R14 | #529 HL Nov 2026 (1–24) harsh fills/mean/P&L/percentile; history median/10th/worst month | 101/+0.81%/−$750/12%; +$682/−$807/−$1,827 | `uv run python -m scripts.batch_r14_20261129` | docs/jx_runs/batch_r14_20261129.txt (re-run identical) |
+| R15 | #529 harsh on Extended/Backpack/Pacifica: harsh $/yr; HL-confirmed harsh mean | $7,686/−$704/−$451; −0.61%/−0.67%/−0.63% | `uv run python -m scripts.batch_r15_20261130` | docs/jx_runs/batch_r15_20261130.txt (re-run identical) |
 | R1b | same | $65,467 / $17,277 / **$48,190** | `CHK1028` §1 | W1028 | 2026-11-06 | **current** |
 | R2 | chain, LOCK_FIRST (GO_LIVE 158, recycling_report headline) | $59,728 / $17,314 / $42,414 | `CHK0908` §1; `ASOF scripts/recycling_report.py --orders ORD0908 --out /tmp/r.html` | W0908 | 2026-11-06 | superseded by R1 |
 | R3 | **drift resolution** | GO_LIVE 158 = LOCK_FIRST, 189 = IMMEDIATE. Gap $2,454 net / $2,256 withdrawn. The quoted "$19,570" compares withdrawn with net. payout_cap is not the cause. | `CHK0908` §1 | W0908 | 2026-11-06 | current |
