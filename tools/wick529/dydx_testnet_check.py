@@ -27,24 +27,10 @@ async def run(out_path, max_orders=330):
 
     try:
         from mnemonic import Mnemonic
-        from dydx_v4_client import MAX_CLIENT_ID, NodeClient, OrderFlags, Wallet
+        from dydx_v4_client import MAX_CLIENT_ID, OrderFlags
         from dydx_v4_client.faucet_client import FaucetClient
-        from dydx_v4_client.indexer.rest.constants import OrderType
-        from dydx_v4_client.indexer.rest.indexer_client import IndexerClient
-        from dydx_v4_client.key_pair import KeyPair
-        from dydx_v4_client.network import TESTNET
-        from dydx_v4_client.node.market import Market
-        from dydx_v4_client.wallet import from_mnemonic as addr_from_mnemonic  # noqa: F401
-    except Exception as e:  # noqa: BLE001
-        try:
-            from dydx_v4_client.wallet import Wallet  # noqa: F401
-        except Exception:  # noqa: BLE001
-            pass
-        note(step="import", error=f"{type(e).__name__}: {e}")
-    try:
-        from mnemonic import Mnemonic
-        from dydx_v4_client import MAX_CLIENT_ID, NodeClient, OrderFlags, Wallet
-        from dydx_v4_client.faucet_client import FaucetClient
+        from dydx_v4_client.node.client import NodeClient
+        from dydx_v4_client.wallet import Wallet
         from dydx_v4_client.indexer.rest.constants import OrderType
         from dydx_v4_client.indexer.rest.indexer_client import IndexerClient
         from dydx_v4_client.key_pair import KeyPair
