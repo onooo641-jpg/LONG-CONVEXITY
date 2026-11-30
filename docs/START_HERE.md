@@ -7,6 +7,8 @@
 - Topstep confirmed in writing: bots allowed in Combine/XFA, Malaysia eligible.
 - Live call-up risk is manageable at the official ~$40K-payout average (`docs/PREREG_TOPSTEP_CALLUP_20261129.md`).
 - Run one Topstep account at a time; any second account goes to Lucid.
+- **Combined plan (Topstep + LucidFlex + #529 $5K):** set aside about **$3K** cash ($2,500 plus $500 for CrossTrade), plus the $5K pot.
+  - Worst start −$3.4K; 12-month median +$16.3K; 6% of starts losing (`docs/PREREG_CASHPLAN_20261130.md`).
 
 Plain-language guide. Sorted from "what makes money" to "what failed". Every number points to the file that explains it; every file in
 `docs/jx_runs/` is raw output of a script you can re-run; every standing figure has a row in `docs/FIGURES_LEDGER.md`. Test rules:
