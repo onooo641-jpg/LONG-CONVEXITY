@@ -1,0 +1,70 @@
+# PREREG Batches NF52–NF55 #787–#795 (2026-11-30): prediction-market structural ideas (analysis only; Jx decides on legality)
+
+Written **before any NF51 Polymarket data was analysed** (the fetch is still running).
+- **Data:** NF51's Polymarket universe (closed, binary, volume ≥ $100K; daily prices; entry measured from the last price point), plus
+  two small extra fetches (events and DVOL).
+- **Costs:** half-spread 1 cent (harsh: 2 cents) per side, plus 0.1% slippage. Exits before resolution pay the half-spread again.
+- **Splits:** markets ending before 2025-01-01 = Stage 1 (kill-only: n ≥ 30 and mean ≤ 0 → KILL); 2025-01-01 onward = Stage 2.
+- **Category** = NF51 addendum 2.
+- **Multiple-testing guard:** this family has many variants, so every Stage 2 pass needs **t ≥ 2.5**.
+
+**Sources:**
+- Kalshi favourite–longshot: Bürgi, Deng & Whelan (CEPR DP 20631; GWU WP 2026-001).
+- Polymarket arbitrage: Saguillo et al. (arXiv 2508.03474).
+- Overreaction: Clinton & Huang (2024 election markets).
+- Polymarket BTC thresholds vs options: arXiv 2606.19517.
+
+## NF52 #787–#789: certainty premium curve
+**Who pays:** capital is locked until resolution, so near-certain outcomes trade below $1 (time value plus a tail premium).
+
+**Rule:** buy the side priced **≥ $0.95** at the last price point − **30 / 14 / 3 days** (#787 / #788 / #789). Hold to resolution.
+
+**PASS** needs all of:
+- harsh n ≥ 100, mean ≥ +0.5%, t ≥ 2.5;
+- **annualised mean** (mean return / mean days held × 365) ≥ 10%;
+- every category with ≥ 30 trades positive;
+- positive without the 3 best categories.
+
+## NF53 #790–#791: daily repricing (momentum vs overreaction)
+**Signal:** a side's daily close rises by **≥ 0.15** versus the previous day, with the previous close in 0.15–0.85, and the market still
+≥ 4 days from its last price point.
+- **#790 momentum:** buy that side at the close.
+- **#791 reversal:** buy the other side at the close.
+
+**Exit:** the side's price 3 days later (half-spread paid on both legs).
+
+**PASS:** harsh n ≥ 100, mean ≥ +1%, t ≥ 2.5, categories positive, and positive without the 3 best categories. At most one of
+#790 / #791 can pass.
+
+## NF54 #792: multi-outcome sum (descriptive only)
+**Data:** gamma events (closed, weekly windows) with their markets and the `negRisk` flag.
+
+**Measure:** on each day, the sum of daily-close YES prices across all outcomes of a negRisk event. Report the share of event-days
+with a sum > 1.03 (buying all NOs then nets the sum − 1 − costs).
+
+**No pass/fail:**
+- Daily closes are not simultaneous, so they cannot show that the arbitrage was executable.
+- The research shows bots take it within seconds.
+
+Reported only, to size the opportunity.
+
+## NF55 #793–#795: crypto threshold markets vs options-implied probability
+**Universe:** markets whose question parses as "Bitcoin / Ethereum above $K on DATE" (#793/#794) or "reach $K by DATE" (#795,
+touch), using registered regexes. Markets that do not parse are excluded and counted.
+
+**Implied probability:**
+- σ = Deribit **DVOL** / 100 (BTC; ETH DVOL for ETH), S = the daily close (Binance USD-M file, HL after it ends), T = days to DATE
+  / 365.
+- **Above:** P = N(d2) with r = 0. **Touch:** P ≈ 2 × (1 − N(|ln(K/S)| / (σ√T))).
+
+**Entry:** the last price point − 7 days, comparing the market's YES price with P.
+- **#793 / #795:** if YES − P ≥ **0.05**, buy NO.
+- **#794:** if P − YES ≥ 0.05, buy YES.
+
+Hold to resolution.
+
+**PASS:** harsh n ≥ 50, mean ≥ +1%, t ≥ 2.5, and positive in both BTC and ETH where each has ≥ 15 trades.
+
+```
+uv run python -m scripts.batch_nf52_55_20261130 | tee docs/jx_runs/batch_nf52_55_20261130.txt
+```

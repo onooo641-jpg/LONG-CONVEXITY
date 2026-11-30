@@ -5745,3 +5745,47 @@ def job_unf51gamma():
                     "type": type(d).__name__, "snippet": (json.dumps(d)[:200] if d is not None and not isinstance(d, list) else None)})
         time.sleep(1)
     save("batchnf51_gamma_diag.json", out)
+
+
+def job_ubatchnf5x():
+    """NF54/NF55 extra data: Polymarket gamma events (weekly end-date windows, closed, volume >= $100K) with member market ids and the
+    negRisk flag; Deribit DVOL daily history for BTC and ETH."""
+    ev, seen = [], set()
+    w = pd.Timestamp("2022-11-01", tz="UTC")
+    while w < pd.Timestamp("2026-11-30", tz="UTC"):
+        w2 = w + pd.Timedelta(days=7)
+        for off in range(0, 2000, 100):
+            q = (f"https://gamma-api.polymarket.com/events?closed=true&limit=100&offset={off}&volume_min=100000"
+                 f"&end_date_min={w.strftime('%Y-%m-%dT%H:%M:%SZ')}&end_date_max={w2.strftime('%Y-%m-%dT%H:%M:%SZ')}")
+            st, d = None, None
+            for k in range(4):
+                st, d = req(q, None, 60)
+                if st == 200:
+                    break
+                time.sleep(3 * (k + 1))
+            rows = d if isinstance(d, list) else []
+            for e in rows:
+                if e.get("id") in seen:
+                    continue
+                seen.add(e.get("id"))
+                ev.append({"event_id": e.get("id"), "title": (e.get("title") or "")[:200], "negRisk": bool(e.get("negRisk")),
+                           "market_ids": json.dumps([m.get("id") for m in e.get("markets") or []])})
+            if len(rows) < 100:
+                break
+            time.sleep(0.2)
+        w = w2
+    save("batchnf54_events.parquet", pd.DataFrame(ev))
+    dv = []
+    for cur in ("BTC", "ETH"):
+        start = int(pd.Timestamp("2022-06-01", tz="UTC").timestamp() * 1000)
+        end_all = int(time.time() * 1000)
+        while start < end_all:
+            end = min(start + 900 * 86_400_000, end_all)
+            st, d = req(f"https://www.deribit.com/api/v2/public/get_volatility_index_data?currency={cur}&start_timestamp={start}"
+                        f"&end_timestamp={end}&resolution=1D", None, 30)
+            rows = (((d or {}).get("result") or {}).get("data") or []) if isinstance(d, dict) else []
+            for x in rows:
+                dv.append({"cur": cur, "t": int(x[0]), "o": x[1], "h": x[2], "l": x[3], "c": x[4]})
+            start = end
+            time.sleep(0.5)
+    save("batchnf55_dvol.parquet", pd.DataFrame(dv))
