@@ -36,9 +36,13 @@
   - **Crypto** for international traders: **BTC, ETH, LTC, USDT, USDC**.
   - Plaid (U.S. only) and Echlon (UK / DE / ES only) do not apply.
   - Payouts average "about 15 minutes once approved". The page states **no Lucid-side fee**.
-- **Best route for Jx:** USDC payout → Luno Malaysia (Jx confirmed Luno uses ERC-20 for USDC) → MYR.
-  - Costs: network gas plus Luno's MYR spread.
-  - **Check before the first payout:** that Luno accepts ERC-20 USDC *deposits*, and the network Lucid sends on.
+- **Route for Jx, corrected 2026-11-30:**
+  - Luno's public tickers (`data/public/batchd5_luno_tickers.json`) have **no USDCMYR or USDTMYR order book**. USDC pairs exist only
+    for KES, NGN and ZAR; MYR pairs include XBTMYR and ETHMYR.
+  - So take Lucid's crypto payout in **ETH or BTC**, deposit it to Luno and sell it straight away on ETH/MYR or BTC/MYR.
+  - Alternatively, use WorkMarket bank transfer or PayPal.
+  - USDC held in Luno would convert only through Luno's instant buy/sell, whose spread is not public. Check it in the app before
+    relying on it.
 - **Compared with Topstep** (wire only, $30, 5–10 days), Lucid is cheaper and faster for a Malaysian trader.
 - Malaysia eligibility was already verified from Lucid's official restricted list (2026-10-08), and Lucid's help centre states that
   bots are allowed.
