@@ -34,3 +34,15 @@ killed, so this tests **only the post-cascade window**.
 ```
 uv run python -m scripts.batch_nf56_20261130 | tee docs/jx_runs/batch_nf56_20261130.txt
 ```
+
+## Result (2026-11-30; `docs/jx_runs/batch_nf56_20261130.txt`, re-run identical): **FAIL**
+**Events:** only 12 cascade events with a DVOL spike in 2022-06..2026-11 (BTC 6, ETH 6).
+- Pooled harsh mean +0.93% (t 0.53); worst trade **−12.43%**, beyond the −8% tail bar.
+- Stage 1 (8): +2.32%; Stage 2 (4): −1.87%; **2026 negative** (4 events).
+- Unconditional Monday baseline: +0.24% (t 0.57).
+
+**Reading:** after crashes the premium is richer on average, but there are too few events, and a continuing crash wipes out a short
+straddle. Not an edge.
+
+**Stage 0 (separately):** Deribit's terms page served only 242 characters (script-rendered), so Malaysia eligibility was not
+confirmed; moot after the fail.

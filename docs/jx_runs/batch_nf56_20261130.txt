@@ -1,0 +1,10 @@
+Stage 0 Deribit terms: HTTP 200, text 242, Malaysia mentions 0, restricted-list passages 0
+BTC: 2022-06-01..2026-11-25; cascade events 6, mean -3.39% (worst -12.43%); Monday baseline n 117, mean +0.43%
+ETH: 2022-06-01..2026-11-25; cascade events 6, mean +5.24% (worst +3.59%); Monday baseline n 117, mean +0.06%
+#796 pooled (harsh): n 12, mean +0.93% (t 0.53), worst -12.43%; Stage 1 n 8 mean +2.32%; Stage 2 n 4 mean -1.87%
+#797 baseline (harsh, every Monday): n 234, mean +0.24% (t 0.57)
+   2022: events 5, mean +1.49%
+   2023: events 2, mean +3.73%
+   2024: events 1, mean +3.68%
+   2026: events 4, mean -1.87%
+VERDICT FAIL (bad years [2026])
