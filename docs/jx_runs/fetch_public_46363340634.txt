@@ -1,0 +1,6 @@
+=== ubatchnf40s2
+  markets: {'paradex': ['BTC-USD-PERP', 'ETH-USD-PERP', 'SOL-USD-PERP', 'HYPE-USD-PERP', 'NEAR-USD-PERP', 'ZEC-USD-PERP', 'LDO-USD-PERP', 'DOGE-USD-PERP', 'DRAM-USD-PERP', 'WLFI-USD-PERP'], 'lighter': [(1, 'BTC'), (0, 'ETH'), (24, 'HYPE'), (2, 'SOL'), (90, 'ZEC'), (162, 'SAMSUNGUSD'), (120, 'LIT'), (216, 'SKHY'), (161, 'SKHYNIXUSD'), (197, 'SOXL')], 'extended': ['ETH-USD', 'BTC-USD', 'HYPE-USD', 'BNB-USD', 'ZEC-USD', 'SOL-USD', 'XMR-USD', 'NEAR-USD', 'LIT-USD', 'PUMP-USD'], 'pacifica': ['BTC', 'ETH', 'SOL', 'HYPE', 'ZEC', 'XMR', 'LIT', 'MON', 'JUP', 'PUMP']}
+  trades per venue: {'extended': 2616, 'lighter': 31476, 'pacifica': 2930, 'paradex': 1053}
+  wrote batchnf40s2_trades.parquet: 69815 rows
+  wrote batchnf40s2_vol24h.parquet: 80 rows
+=== ubatchnf40s2 done in 3608s  ok 0 fail 0
