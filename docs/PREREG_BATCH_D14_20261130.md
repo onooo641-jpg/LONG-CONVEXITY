@@ -21,3 +21,10 @@ favourite–longshot pattern there is documented by Bürgi, Deng & Whelan (CEPR 
 - positive in each Kalshi category with ≥ 30 trades.
 
 Judged regardless of NF51's outcome; both are reported together.
+
+## Stage 0 note (2026-11-30; `data/public/probe5.json`)
+- The first fetch found 0 markets, for two reasons:
+  - the volume field is `volume_fp` (contracts, as a string), not `volume`;
+  - `status=settled` cannot be combined with `min_close_ts` / `max_close_ts` (the result is empty). Markets settled before the
+    historical cutoff (2026-09-30) are served by the historical endpoints.
+- **Deferred:** D14 needs another endpoint probe (`/historical/markets`). It runs after NF51 reports. The rule and bars are unchanged.

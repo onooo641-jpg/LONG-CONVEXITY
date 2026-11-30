@@ -68,3 +68,8 @@ Hold to resolution.
 ```
 uv run python -m scripts.batch_nf52_55_20261130 | tee docs/jx_runs/batch_nf52_55_20261130.txt
 ```
+
+## Data note (2026-11-30)
+- **NF54 events fetch returned 0 rows,** although the probe shows gamma `/events` accepts `volume_min` and `end_date_*` and carries
+  `negRisk`. The cause is not yet known. NF54 is descriptive only, so it is re-fetched after NF51–NF53 and NF55 are scored.
+- **DVOL (NF55):** 3,290 daily rows fetched.
