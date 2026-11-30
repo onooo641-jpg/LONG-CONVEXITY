@@ -1,2 +1,2 @@
-# NF50: Kraken Futures / Bitfinex / WOO X daily perps + terms + SC exact names
-unf50data
+# R16: minute-level check of NF50 WOO X / Bitfinex fills
+ubatchr16

@@ -5532,3 +5532,54 @@ def job_unf50data():
     info["counts"] = {"kraken_syms": len(syms), "bitfinex_pairs": len(pairs), "woo_perps": len(wsyms)}
     save("batchnf50_1d.parquet", pd.DataFrame(rows))
     save("batchnf50_stage0b.json", info)
+
+
+def job_ubatchr16():
+    """R16: 1-minute candles over each sampled fill's UTC day (WOO X hist kline 1m; Bitfinex trade:1m), per-fill metrics."""
+    smp = pd.read_csv(OUT / "batchr16_sample.csv")
+    out = []
+    t_end = time.time() + 170 * 60
+    for i, r in enumerate(smp.itertuples(index=False)):
+        if time.time() > t_end:
+            break
+        t0 = int(pd.Timestamp(r.day, tz="UTC").timestamp() * 1000)
+        t1 = t0 + 86_400_000
+        bars = {}
+        if r.venue == "woo":
+            start = t0
+            for _ in range(4):
+                st, d = None, None
+                for k in range(4):
+                    st, d = req(f"https://api-pub.woo.org/v1/hist/kline?symbol={r.coin}&type=1m&start_time={start}&end_time={t1}", None, 30)
+                    if st == 200:
+                        break
+                    time.sleep(3 * (k + 1))
+                rr = (((d or {}).get("data") or {}).get("rows") or []) if isinstance(d, dict) else []
+                rr = [x for x in rr if t0 <= int(x["start_timestamp"]) < t1]
+                for x in rr:
+                    bars[int(x["start_timestamp"])] = (float(x["low"]), float(x.get("amount") or 0))
+                if not rr:
+                    break
+                nxt = max(int(x["start_timestamp"]) for x in rr) + 60_000
+                if nxt >= t1 or nxt <= start:
+                    break
+                start = nxt
+                time.sleep(0.3)
+        else:
+            for k in range(4):
+                st, d = req(f"https://api-pub.bitfinex.com/v2/candles/trade:1m:t{r.coin}/hist?start={t0}&end={t1 - 1}&limit=1440&sort=1", None, 30)
+                if st == 200:
+                    break
+                time.sleep(5 * (k + 1))
+            for x in d if isinstance(d, list) else []:
+                if isinstance(x, list) and len(x) >= 6:
+                    bars[int(x[0])] = (float(x[4]), float(x[5]) * float(x[2]))
+            time.sleep(1.5)
+        lows = [b[0] for b in bars.values() if b[0] > 0]
+        out.append({"venue": r.venue, "coin": r.coin, "day": r.day, "minutes": len(bars), "min_low": min(lows) if lows else None,
+                    "vol_below_usd": sum(b[1] for b in bars.values() if 0 < b[0] <= r.px),
+                    "minutes_through": sum(1 for b in bars.values() if 0 < b[0] <= r.px * 0.995)})
+        if i % 50 == 0:
+            print(f"  {i}/{len(smp)}", flush=True)
+            save("batchr16_minutes.parquet", pd.DataFrame(out))
+    save("batchr16_minutes.parquet", pd.DataFrame(out))
