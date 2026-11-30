@@ -1,0 +1,11 @@
+Node URL should not contain http(s)://. Stripping the prefix. In the future, consider providing the URL without the http(s) prefix.
+{'step': 'wallet', 'address': 'dydx1r6e570q4h8dw9c039phcexfwj0g5vel737u5np'}
+{'step': 'network_config', 'fields': ['node', 'rest_indexer', 'websocket_indexer'], 'module_names': ['LOCAL', 'TESTNET', 'TESTNET_FAUCET', 'TESTNET_NOBLE']}
+{'step': 'faucet_native', 'status': 202}
+{'step': 'account_on_chain', 'after_s': 20}
+{'step': 'faucet_usdc', 'status': [202, 202, "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://faucet.v4testnet.dydx.exch"]}
+{'step': 'funded', 'equity': 0.0, 'waited_s': 590}
+{'step': 'markets', 'active': 54}
+{'step': 'stateful', 'accepted': 0, 'first_refusal': 'code 10001: Opening order would exceed equity tier limit of 0, for subaccount {Owner:dydx1r6e570q4h8dw9c039phcexfwj0g5vel737u5np Number:0} with net collateral +0: Subaccount cannot open more orders due to equity tier limit.'}
+{'step': 'cancel_stateful', 'cancelled': 0}
+{'step': 'short_term', 'accepted': 0, 'first_refusal': 'code 10001: Opening order would exceed equity tier limit of 0, for subaccount {Owner:dydx1r6e570q4h8dw9c039phcexfwj0g5vel737u5np Number:0} with net collateral +0: Subaccount cannot open more orders due to equity tier limit.'}
