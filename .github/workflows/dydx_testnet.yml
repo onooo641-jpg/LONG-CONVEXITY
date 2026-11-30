@@ -1,0 +1,31 @@
+# #529 dYdX TESTNET check (no real money): ephemeral wallet, faucet funds, order caps. Started by pushing .github/dydx_testnet_request.txt.
+name: dydx testnet check
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/dydx_testnet_request.txt]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet dydx-v4-client mnemonic
+      - run: python tools/wick529/dydx_testnet_check.py --out data/public/dydx_testnet_check.json 2>&1 | tee docs/jx_runs/dydx_testnet_${{ github.run_id }}.txt || true
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public/dydx_testnet_check.json docs/jx_runs || true
+          git diff --cached --quiet && exit 0
+          git commit -m "dydx testnet check: run ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do git pull --rebase --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*10)); done
