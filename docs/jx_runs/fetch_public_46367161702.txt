@@ -1,0 +1,4 @@
+=== ubatchnf5x
+  wrote batchnf54_events.parquet: 0 rows
+  wrote batchnf55_dvol.parquet: 3290 rows
+=== ubatchnf5x done in 6437s  ok 0 fail 0
