@@ -91,3 +91,15 @@ uv run python -m scripts.batch_nf52_55_20261130 | tee docs/jx_runs/batch_nf52_55
   - only 976 of 28,035 crypto-named markets parse as "above/reach $K" with data, giving 27 positions on partial data;
   - Stage 1: #793 n 2, #795 n 10 (no kill possible);
   - **next:** a targeted history fetch for the parsed threshold markets only, then Stage 2.
+
+## NF55 result (2026-11-30; `docs/jx_runs/batch_nf55_20261130.txt`, re-run identical; after the targeted history fetch for 4,560 parsed threshold markets): **all FAIL**
+- **5,461 BTC/ETH threshold markets** parsed, with a YES/NO resolution and data. Only **59** showed a YES-vs-DVOL gap of ≥ 5 points
+  seven days before the end of trading. **Polymarket's threshold prices mostly agree with options-implied probabilities.**
+
+| # | Stage 1 | Stage 2 | Verdict |
+|---|---|---|---|
+| 793 (YES rich, buy NO) | n 2 | n 12, +17.5% (t 0.51) | **FAIL** (n < 50) |
+| 794 (YES cheap, buy YES) | — | n 2 | **FAIL** |
+| 795 (touch, YES rich, buy NO) | n 10, −40.3% | n 33, +42.3% (t 2.27) | **FAIL** (n < 50, t < 2.5; Stage 1 opposite sign) |
+
+Not pursued. #795 is too small and unstable to log forward.

@@ -759,3 +759,12 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - Bitfinex and WOO X passed on daily bars, but the minute check showed their profit came from venue-only prints that never traded
   size (WOO X: 12% real). Real fills are worth about $1.8K/yr each. **Dropped.**
 - With this, every #529 venue that has reachable data has been tested. The usable set is **HL, dYdX and Paradex (#636)**.
+
+## 2026-11-30 — Prediction markets (NF51–NF55) and post-cascade options (NF56): no edge
+- **Polymarket** (105K markets ≥ $100K):
+  - favourites are priced fairly (win ≈ price), so the spread loses;
+  - certainty premium negative;
+  - repricing either way loses ~10% to spread costs;
+  - BTC/ETH threshold markets agree with options-implied odds (59 gaps ≥ 5 pts in 5,461 markets).
+- **Deribit post-cascade straddle sale:** 12 events, −12% tail.
+- **Status:** nothing to log forward. Polymarket also remains a Malaysian legal grey area, for Jx to decide.
