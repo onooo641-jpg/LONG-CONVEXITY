@@ -82,6 +82,19 @@ async def run(out_path, max_orders=330):
             except Exception:  # noqa: BLE001
                 pass
         note(step="faucet_usdc", status=sts)
+        try:
+            bals = await node.get_account_balances(address)
+            bl = [(b.denom, b.amount) for b in getattr(bals, "balances", [])] if not isinstance(bals, list) else [(b.denom, b.amount) for b in bals]
+            note(step="bank_balances", balances=bl)
+            usdc = [(d, int(a)) for d, a in bl if d.startswith("ibc/") or "usdc" in d.lower()]
+            if usdc:
+                wallet0 = await Wallet.from_mnemonic(node, mn, address)
+                q = usdc[0][1]
+                tx = await node.deposit(wallet0, address, 0, 0, q)
+                note(step="deposit_to_subaccount", quantums=q, code=getattr(getattr(tx, "tx_response", None), "code", None),
+                     log=str(getattr(getattr(tx, "tx_response", None), "raw_log", ""))[:200])
+        except Exception as e:  # noqa: BLE001
+            note(step="bank_balances", error=f"{type(e).__name__}: {str(e)[:300]}")
         eq = 0.0
         for k in range(60):  # wait up to ~10 minutes for the subaccount's USDC (net collateral)
             try:

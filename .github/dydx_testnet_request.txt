@@ -1,1 +1,1 @@
-run 8 (native first, then USDC)
+run 9 (bank balance -> deposit)
