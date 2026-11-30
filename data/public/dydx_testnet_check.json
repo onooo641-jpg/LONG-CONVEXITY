@@ -1,15 +1,15 @@
 {
- "started": "2026-11-30T15:14:48Z",
+ "started": "2026-11-30T15:15:59Z",
  "steps": [
   {
-   "step": "import",
-   "error": "ImportError: cannot import name 'NodeClient' from 'dydx_v4_client' (/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/__init__.py)"
+   "step": "wallet",
+   "address": "dydx14s655gjqkpgkkdzansyqt09fpk3haaakrunfxe"
   },
   {
    "step": "error",
-   "error": "ImportError: cannot import name 'NodeClient' from 'dydx_v4_client' (/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/__init__.py)",
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/tools/wick529/dydx_testnet_check.py\", line 46, in run\n    from dydx_v4_client import MAX_CLIENT_ID, NodeClient, OrderFlags, Wallet\nImportError: cannot import name 'NodeClient' from 'dydx_v4_client' (/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/__init__.py)\n"
+   "error": "AttributeError: 'Network' object has no attribute 'faucet_url'",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/tools/wick529/dydx_testnet_check.py\", line 47, in run\n    faucet = FaucetClient(TESTNET.faucet_url)\n                          ^^^^^^^^^^^^^^^^^^\nAttributeError: 'Network' object has no attribute 'faucet_url'\n"
   }
  ],
- "finished": "2026-11-30T15:14:48Z"
+ "finished": "2026-11-30T15:15:59Z"
 }
