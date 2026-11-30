@@ -49,22 +49,13 @@ async def run(out_path, max_orders=330):
              module_names=[a for a in dir(netmod) if a.isupper() or "FAUCET" in a.upper()])
         furl = getattr(TESTNET, "faucet_url", None) or getattr(netmod, "TESTNET_FAUCET", None) or "https://faucet.v4testnet.dydx.exchange"
         faucet = FaucetClient(furl)
-        sts = []
-        for amt in (15000, 2000):  # one larger request (the $10K tier) if the faucet allows it, else 2,000 (the $1K-$10K tier)
-            try:
-                r = await faucet.fill(address, 0, amt)
-                sts.append((amt, getattr(r, "status_code", str(r)[:60])))
-                break
-            except Exception as e:  # noqa: BLE001
-                sts.append((amt, f"{type(e).__name__}: {str(e)[:80]}"))
-                time.sleep(20)
-        note(step="faucet", status=sts)
-        if hasattr(faucet, "fill_native"):
-            try:
-                rn = await faucet.fill_native(address)
-                note(step="faucet_native", status=getattr(rn, "status_code", str(rn)[:100]))
-            except Exception as e:  # noqa: BLE001
-                note(step="faucet_native", error=f"{type(e).__name__}: {str(e)[:150]}")
+        # addendum: native tokens first, wait for the account, then USDC to the subaccount (earlier USDC requests returned 202
+        # but never reached a fresh subaccount)
+        try:
+            rn = await faucet.fill_native(address)
+            note(step="faucet_native", status=getattr(rn, "status_code", str(rn)[:100]))
+        except Exception as e:  # noqa: BLE001
+            note(step="faucet_native", error=f"{type(e).__name__}: {str(e)[:150]}")
         acct = None
         for k in range(36):
             try:
@@ -74,8 +65,23 @@ async def run(out_path, max_orders=330):
             except Exception:  # noqa: BLE001
                 time.sleep(10)
         if acct is None:
-            note(step="account_on_chain", error="not found after 6 minutes")
-            raise RuntimeError("faucet funds did not arrive")
+            raise RuntimeError("account did not appear")
+        time.sleep(15)
+        sts = []
+        for k in range(3):
+            try:
+                r = await faucet.fill(address, 0, 2000)
+                sts.append(getattr(r, "status_code", str(r)[:60]))
+            except Exception as e:  # noqa: BLE001
+                sts.append(f"{type(e).__name__}: {str(e)[:80]}")
+            time.sleep(60)
+            try:
+                sub = await indexer.account.get_subaccount(address, 0)
+                if float(((sub or {}).get("subaccount") or {}).get("equity") or 0) > 0:
+                    break
+            except Exception:  # noqa: BLE001
+                pass
+        note(step="faucet_usdc", status=sts)
         eq = 0.0
         for k in range(60):  # wait up to ~10 minutes for the subaccount's USDC (net collateral)
             try:
