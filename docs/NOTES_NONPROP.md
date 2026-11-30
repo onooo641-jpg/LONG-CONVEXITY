@@ -753,3 +753,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Result:** HL-confirmed fills lose about 0.6% under harsh fills on all three venues.
 - **Consequence:** NF35's ≈ $17K/yr "credible core" is gone.
 - **The #529 venue set stays:** HL, dYdX and Paradex (#636).
+
+## 2026-11-30 — NF50 + R16: CEX perps (Kraken Futures, Bitfinex, WOO X) — no new #529 venue (#782, #783)
+- Kraken Futures failed durability (2022).
+- Bitfinex and WOO X passed on daily bars, but the minute check showed their profit came from venue-only prints that never traded
+  size (WOO X: 12% real). Real fills are worth about $1.8K/yr each. **Dropped.**
+- With this, every #529 venue that has reachable data has been tested. The usable set is **HL, dYdX and Paradex (#636)**.

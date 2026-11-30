@@ -1,0 +1,16 @@
+woo: sample 450; complete minute data 450; partial/missing 0
+   minute low vs daily low: median gap +0.00%; real 64%; median USD at/below fill $1,118,246; median minutes through 24
+   HL-confirmed: n 150, real 99%; real mean +1.53% (n 149); not-real mean +3.99% (n 1)
+   not on HL: n 150, real 81%; real mean +1.14% (n 122); not-real mean +23.93% (n 28)
+   venue-only: n 150, real 12%; real mean -6.27% (n 18); not-real mean +16.30% (n 132)
+   scaled: Stage 2 harsh $63,026/yr x real-fill P&L share 3% = $1,811/yr
+   VERDICT NOT CONFIRMED
+
+bitfinex: sample 313; complete minute data 260; partial/missing 53
+   minute low vs daily low: median gap +0.00%; real 65%; median USD at/below fill $19,851; median minutes through 6
+   HL-confirmed: n 127, real 84%; real mean +2.62% (n 107); not-real mean +7.63% (n 20)
+   not on HL: n 74, real 58%; real mean +5.68% (n 43); not-real mean +15.41% (n 31)
+   venue-only: n 59, real 31%; real mean +4.59% (n 18); not-real mean +19.15% (n 41)
+   scaled: Stage 2 harsh $5,873/yr x real-fill P&L share 31% = $1,822/yr
+   VERDICT NOT CONFIRMED
+

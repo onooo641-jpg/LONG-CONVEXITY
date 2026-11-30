@@ -49,3 +49,16 @@ uv run python -m scripts.batch_r16_20261130 | tee docs/jx_runs/batch_r16_2026113
 - The real-fill rule, bars and scaling are unchanged.
 - **Addendum 2 (still before scoring):** the backward re-fetch returned exactly 100 minutes per day. WOO's endpoint pages by
   `page` / `size` (default 100), not by time. The re-fetch now uses `size=1000` with pages 1..4 until the day is covered.
+
+## Result (2026-11-30; `docs/jx_runs/batch_r16_20261130.txt`, re-run identical): **NOT CONFIRMED for both venues**
+
+| Venue | Real share | HL-confirmed | Not on HL | Venue-only | Scaled $/yr |
+|---|---|---|---|---|---|
+| WOO X | 64% | 99% real, +1.53% | 81% real, +1.14% | **12% real**; the not-real fills averaged +16.3% | **$1,811** (3% of $63K) |
+| Bitfinex | 65% (260 complete days) | 84% real, +2.62% | 58% real | 31% real | **$1,822** (31% of $5.9K) |
+
+**Reading:**
+- NF50's headline profits came almost entirely from **prints that never traded size at the fill price** (venue-only spikes).
+- Real fills earn about +1–2.6%, a few hundred to ~$1.8K a year on these venues: below the $3K bar.
+- **The minute check worked as intended:** it stopped a $63K/yr illusion.
+- **WOO X and Bitfinex are dropped.** No forward log, and no eligibility check needed from Jx.
