@@ -1,0 +1,7 @@
+=== ud14kalshi
+  wrote d14_kalshi_markets.parquet: 0 rows
+  Kalshi settled markets with volume >= 10,000: 0
+  candles to fetch this run: 0
+  wrote d14_kalshi_candles.parquet: 0 rows
+  wrote nf56_deribit_terms.json: 61 bytes
+=== ud14kalshi done in 519s  ok 0 fail 0
