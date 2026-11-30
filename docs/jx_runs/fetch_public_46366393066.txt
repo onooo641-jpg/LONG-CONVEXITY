@@ -1,0 +1,7 @@
+=== ubatchnf51
+  wrote batchnf51_markets.parquet: 95 rows
+  markets with volume >= $100K: 95
+  0/95 history rows 0
+  wrote batchnf51_hist.parquet: 0 rows
+  wrote batchnf51_hist.parquet: 0 rows
+=== ubatchnf51 done in 71s  ok 0 fail 0
