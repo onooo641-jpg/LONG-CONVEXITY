@@ -108,6 +108,9 @@ def nf54(ser):
         print("#792 multi-outcome sums: events not fetched")
         return
     ev = pd.read_parquet(p)
+    if ev.empty or "negRisk" not in ev:
+        print("#792 multi-outcome sums: events file empty (fetch returned no rows); not run")
+        return
     ev = ev[ev["negRisk"]]
     days, over, excess = 0, 0, []
     used = 0

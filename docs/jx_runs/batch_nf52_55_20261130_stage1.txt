@@ -1,0 +1,23 @@
+Polymarket closed binary markets (volume >= $100K) 105315; with daily history 17393
+
+#787 certainty premium >= 0.95, 30 d (harsh): Stage 1 n 680, mean -0.66% (t -1.69); Stage 2 n 1810, mean -0.26% (t -1.36); Stage 2 annualised -3.2%; categories ok False; without 3 best ok False
+   VERDICT KILL (Stage 1)
+#788 certainty premium >= 0.95, 14 d (harsh): Stage 1 n 1016, mean -0.14% (t -0.65); Stage 2 n 2478, mean -0.38% (t -2.26); Stage 2 annualised -9.8%; categories ok False; without 3 best ok False
+   VERDICT KILL (Stage 1)
+#789 certainty premium >= 0.95, 3 d (harsh): Stage 1 n 1438, mean -0.76% (t -2.82); Stage 2 n 3937, mean -1.09% (t -5.80); Stage 2 annualised -132.6%; categories ok False; without 3 best ok False
+   VERDICT KILL (Stage 1)
+
+#790 daily repricing, momentum (harsh, 3-day hold): Stage 1 n 1369, mean -10.96% (t -14.95); Stage 2 n 3457, mean -11.64% (t -25.71); categories ok False; without 3 best ok False
+   VERDICT KILL (Stage 1)
+#791 daily repricing, reversal (harsh, 3-day hold): Stage 1 n 1369, mean -10.27% (t -3.32); Stage 2 n 3457, mean -11.58% (t -7.64); categories ok False; without 3 best ok False
+   VERDICT KILL (Stage 1)
+
+#792 multi-outcome sums: events file empty (fetch returned no rows); not run
+
+#793-#795: crypto-named markets 28035; parsed with a YES/NO resolution and data 976; positions 27
+#793 above: YES rich vs DVOL -> buy NO: Stage 1 n 2, mean -43.88%; Stage 2 n 5, mean -28.32% (t -0.64); by coin {'BTC': {'size': 4, 'mean': -0.104}, 'ETH': {'size': 1, 'mean': -1.0}}
+   VERDICT FAIL
+#794 above: YES cheap vs DVOL -> buy YES: Stage 1 n 0, mean +nan%; Stage 2 n 2, mean +93.42% (t 11.11); by coin {'BTC': {'size': 1, 'mean': 1.0183}, 'ETH': {'size': 1, 'mean': 0.8501}}
+   VERDICT FAIL
+#795 touch: YES rich -> buy NO: Stage 1 n 10, mean -40.27%; Stage 2 n 8, mean -4.71% (t -0.16); by coin {'BTC': {'size': 2, 'mean': -1.0}, 'ETH': {'size': 6, 'mean': 0.2706}}
+   VERDICT FAIL

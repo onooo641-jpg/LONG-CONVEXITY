@@ -1,0 +1,22 @@
+NF51: Polymarket closed binary markets with volume >= $100K: 105315; with price history 17393
+
+#784 favourite >= 0.90, 7 days before the end of trading
+   Stage 1 (harsh): n 1385, mean -1.15% (t -2.94), win rate 97.9% at avg price 0.981; base mean -0.80%
+   Stage 2 (harsh): n 3414, mean -1.11% (t -4.55), win rate 98.0% at avg price 0.982; base mean -0.78%
+   Stage 2 categories (n >= 30): nan n 3414 -1.11%
+   categories all positive: False; positive without the 3 best categories: False; median market volume $422,403
+   VERDICT KILL (Stage 1)
+
+#785 favourite >= 0.90, 1 day before the end of trading
+   Stage 1 (harsh): n 1866, mean -0.77% (t -2.63), win rate 98.4% at avg price 0.984; base mean -0.50%
+   Stage 2 (harsh): n 5260, mean -1.03% (t -5.44), win rate 98.2% at avg price 0.984; base mean -0.75%
+   Stage 2 categories (n >= 30): nan n 5260 -1.03%
+   categories all positive: False; positive without the 3 best categories: False; median market volume $334,086
+   VERDICT KILL (Stage 1)
+
+#786 deep favourite >= 0.97, 7 days before the end of trading
+   Stage 1 (harsh): n 1072, mean -0.15% (t -0.91), win rate 99.7% at avg price 0.992; base mean +0.02%
+   Stage 2 (harsh): n 2672, mean -0.40% (t -2.84), win rate 99.5% at avg price 0.993; base mean -0.26%
+   Stage 2 categories (n >= 30): nan n 2672 -0.40%
+   categories all positive: False; positive without the 3 best categories: False; median market volume $453,646
+   VERDICT KILL (Stage 1)

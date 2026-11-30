@@ -73,3 +73,21 @@ uv run python -m scripts.batch_nf52_55_20261130 | tee docs/jx_runs/batch_nf52_55
 - **NF54 events fetch returned 0 rows,** although the probe shows gamma `/events` accepts `volume_min` and `end_date_*` and carries
   `negRisk`. The cause is not yet known. NF54 is descriptive only, so it is re-fetched after NF51–NF53 and NF55 are scored.
 - **DVOL (NF55):** 3,290 daily rows fetched.
+
+## Stage 1 results (2026-11-30; `docs/jx_runs/batch_nf52_55_20261130_stage1.txt`, re-run identical; Stage 1 data complete as in NF51)
+
+| # | Stage 1 harsh | Verdict |
+|---|---|---|
+| 787 (≥ 0.95, 30 d) | n 680, −0.66% | **KILL** |
+| 788 (≥ 0.95, 14 d) | n 1,016, −0.14% | **KILL** |
+| 789 (≥ 0.95, 3 d) | n 1,438, −0.76% | **KILL** |
+| 790 (momentum) | n 1,369, −10.96% | **KILL** |
+| 791 (reversal) | n 1,369, −10.27% | **KILL** |
+
+- **790 / 791:** with a 2-cent half-spread on entry and exit, round-trip costs of ~8% on mid-priced contracts swamp any repricing
+  effect in either direction.
+- **792 (descriptive):** the events fetch returned no rows; not run.
+- **793–795 (crypto thresholds vs DVOL):**
+  - only 976 of 28,035 crypto-named markets parse as "above/reach $K" with data, giving 27 positions on partial data;
+  - Stage 1: #793 n 2, #795 n 10 (no kill possible);
+  - **next:** a targeted history fetch for the parsed threshold markets only, then Stage 2.

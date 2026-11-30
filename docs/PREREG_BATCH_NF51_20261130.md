@@ -81,3 +81,20 @@ eligibility page does not mention Malaysia). Kalshi stays a secondary check if t
   window.
 - **Price histories** are fetched in **resumable runs:** each run skips markets already fetched, and the job is re-triggered until all
   are done. This is a data-collection method only; the universe definition (closed, binary, volume ≥ $100K) is unchanged.
+
+## Result (2026-11-30; `docs/jx_runs/batch_nf51_20261130.txt`, re-run identical): **all three KILLED at Stage 1**
+**Data:** 105,315 closed binary Polymarket markets with volume ≥ $100K.
+- Histories were fetched in end-date order. The first 17,393 cover every market with an end date before 2025, so **Stage 1 is
+  complete**.
+- Small gap: markets with a 2025+ end date that stopped trading early, before 2025, may be missing from Stage 1.
+- Stage 2 is only partly fetched and **is not judged** (its printed lines are partial).
+
+| # | Stage 1 harsh | Win rate at the average price | Verdict |
+|---|---|---|---|
+| 784 (≥ 0.90, 7 d) | n 1,385, −1.15% (t −2.94) | 97.9% at 0.981 | **KILL** |
+| 785 (≥ 0.90, 1 d) | n 1,866, −0.77% (t −2.63) | 98.4% at 0.984 | **KILL** |
+| 786 (≥ 0.97, 7 d) | n 1,072, −0.15% (t −0.91) | 99.7% at 0.992 | **KILL** |
+
+- **Reading:** on Polymarket, favourites are **not** underpriced. They win about as often as priced, and the 1–2 cent spread makes
+  them lose. Kalshi's documented bias does not carry over.
+- **D14 (Kalshi) is not run:** it is moot after Stage 1 kills, and its data needs more endpoint work. Recorded, not hidden.
