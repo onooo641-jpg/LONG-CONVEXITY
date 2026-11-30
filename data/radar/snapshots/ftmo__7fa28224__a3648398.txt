@@ -1,5 +1,5 @@
 Kdo je FTMO Trader a jak se jím stanu? | FTMO.com
-Black Friday: slevy až 30 %
+Cyber Monday: slevy až 30 %
 Uplatnit nyní
 {
 document.body.classList.toggle('no-scroll', value);

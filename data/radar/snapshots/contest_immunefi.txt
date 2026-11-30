@@ -47,7 +47,7 @@ Token
 Foundation Institutional Docs IR Contact Buy IMU
 Explore Bounties Log in
 Explore: Bug Bounties
-Metrics are updated daily, with a 2-week delay after reports are resolved to maintain confidentiality. Last updated on Nov 28th 2026 at 16:00 UTC
+Metrics are updated daily, with a 2-week delay after reports are resolved to maintain confidentiality. Last updated on Nov 29th 2026 at 16:00 UTC
 Bounties Audit Competitions Competitions
 I'm feeling lucky Roll the dice
 All
@@ -74,7 +74,7 @@ Program Type
 Project Type
 Language
 Select to limit results
-Clear Filters View 152 Bounties
+Clear Filters View 151 Bounties
 Arbitration
 Immunefi Standard
 KYC Not Required
@@ -87,8 +87,8 @@ Primacy of Impact
 Safe Harbor
 Triaged by Immunefi
 Vaults
-Clear Filters View 152 Bounties
-Showing all 152 bounty programs
+Clear Filters View 151 Bounties
+Showing all 151 bounty programs
 NAME
 VAULT TVL
 MAX BOUNTY
@@ -96,23 +96,23 @@ TOTAL PAID
 MED. RESOLUTION TIME
 LAST UPDATED
 SSV Network
-$331.6k $250k Private
+$304.8k $250k Private
 Private
 24/11/2026 View bounty
 ENS Triaged by Immunefi
 $87.9k $250k Private
 Private
-20/11/2026 View bounty
+30/11/2026 View bounty
 Cosmos Triaged by Immunefi
 $54.5k $50k Private
 Private
 12/11/2026 View bounty
 Lombard Finance
-$40.0k $500k Private
+$39.9k $500k Private
 Private
 24/11/2026 View bounty
 The Graph Triaged by Immunefi
-$15.2k $50k $1.6M 1 day 25/11/2026 View bounty
+$15.4k $50k $1.6M 1 day 25/11/2026 View bounty
 Ethena Triaged by Immunefi
 $12.4k $3M Private
 Private

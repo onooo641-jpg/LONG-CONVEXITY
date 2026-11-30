@@ -1,5 +1,5 @@
 Những phương thức thanh toán nào có thể được sử dụng? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

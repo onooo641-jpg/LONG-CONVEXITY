@@ -1271,9 +1271,9 @@ If there are no trades placed for 30 days, the account will close.
 Is there an expiration date?
 The account will expire and close after 90 days.
 Related Articles
+Topstep Program Overview
 What is the Maximum Loss Limit?
 Topstep Payout Policy
-Topstep Pricing and Payment Questions
 What is a Pro Account?
 Topstep Challenges
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

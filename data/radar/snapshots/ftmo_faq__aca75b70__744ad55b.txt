@@ -1,5 +1,5 @@
 Quelles sont les conditions requises pour un paiement d'affiliation ? | FTMO.com
-Black Friday : jusqu'à 30 % de réduction
+Cyber Monday : jusqu'à 30 % de réduction
 Profitez-en maintenant
 {
 document.body.classList.toggle('no-scroll', value);

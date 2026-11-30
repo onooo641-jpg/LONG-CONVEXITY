@@ -1,5 +1,5 @@
 Tôi có thể giao dịch theo tin tức (Trade News) được không? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

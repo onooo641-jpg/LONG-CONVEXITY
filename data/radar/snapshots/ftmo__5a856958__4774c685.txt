@@ -1,5 +1,5 @@
 Posso manter posições abertas durante a noite ou no fim de semana? | FTMO.com
-Black Friday: até 30% de Desconto
+Cyber Monday: até 30% de Desconto
 Obtenha Agora
 {
 document.body.classList.toggle('no-scroll', value);

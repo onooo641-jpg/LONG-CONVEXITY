@@ -76,7 +76,7 @@ Profit Target
 $1,500
 Daily Drawdown
 $500
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $1,000
@@ -91,7 +91,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$67
+$57
 View Funded Rules
 Choose Plan
 Most popular
@@ -105,7 +105,7 @@ Profit Target
 $3,000
 Daily Drawdown
 $1,000
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $2,000
@@ -120,7 +120,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$90
+$76
 View Funded Rules
 Choose Plan
 60% OFF
@@ -133,7 +133,7 @@ Profit Target
 $6,000
 Daily Drawdown
 $1,500
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $3,000
@@ -148,7 +148,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$145
+$122
 View Funded Rules
 Choose Plan
 60% OFF
@@ -161,7 +161,7 @@ Profit Target
 $9,000
 Daily Drawdown
 $2,250
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $4,500
@@ -176,7 +176,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$208
+$175
 View Funded Rules
 Choose Plan
 Bundle & save
@@ -231,7 +231,7 @@ Profit Target
 $1,500
 Daily Drawdown
 $500
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $1,000
@@ -246,7 +246,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$67
+$57
 View Funded Rules
 Choose Plan
 Most popular
@@ -260,7 +260,7 @@ Profit Target
 $3,000
 Daily Drawdown
 $1,000
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $2,000
@@ -275,7 +275,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$90
+$76
 View Funded Rules
 Choose Plan
 60% OFF
@@ -288,7 +288,7 @@ Profit Target
 $6,000
 Daily Drawdown
 $1,500
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $3,000
@@ -303,7 +303,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$145
+$122
 View Funded Rules
 Choose Plan
 60% OFF
@@ -316,7 +316,7 @@ Profit Target
 $9,000
 Daily Drawdown
 $2,250
-OFF
+None
 Reaching your Daily Drawdown will result in a breach of the account
 Max Drawdown
 $4,500
@@ -331,7 +331,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$208
+$175
 View Funded Rules
 Choose Plan
 Bundle & save

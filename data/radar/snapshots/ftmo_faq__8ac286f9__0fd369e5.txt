@@ -1,5 +1,5 @@
 Co je FTMO Identity a kdy ji dokončím? | FTMO.com
-Black Friday: slevy až 30 %
+Cyber Monday: slevy až 30 %
 Uplatnit nyní
 {
 document.body.classList.toggle('no-scroll', value);

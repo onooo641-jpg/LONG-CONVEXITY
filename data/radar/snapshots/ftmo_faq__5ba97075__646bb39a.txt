@@ -1,5 +1,5 @@
 Ho pagato il mio ordine, quando riceverò il conto? | FTMO.com
-Black Friday: fino al 30% di sconto
+Cyber Monday: fino al 30% di sconto
 Approfittane Ora
 {
 document.body.classList.toggle('no-scroll', value);

@@ -1,5 +1,5 @@
 Tôi có thể giữ vị thế qua đêm hoặc qua cuối tuần không? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

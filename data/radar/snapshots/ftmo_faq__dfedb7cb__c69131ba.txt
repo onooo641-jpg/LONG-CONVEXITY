@@ -1,5 +1,5 @@
 Quels instruments puis-je trader et quelle stratégie je suis autorisé à utiliser ? | FTMO.com
-Black Friday : jusqu'à 30 % de réduction
+Cyber Monday : jusqu'à 30 % de réduction
 Profitez-en maintenant
 {
 document.body.classList.toggle('no-scroll', value);

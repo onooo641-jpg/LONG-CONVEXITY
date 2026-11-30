@@ -1,5 +1,5 @@
 Sự khác biệt giữa Số dư và Vốn chủ sở hữu là gì? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

@@ -3,7 +3,6 @@ Platforms & instruments | Blue Guardian FAQ
 All accounts | CFDs & Futures Code: BLACK
 35% OFF
 All accounts | CFDs & Futures Code: BLACK
-Markets
 How It Works
 Affiliates
 About
@@ -27,9 +26,6 @@ Platforms & instruments
 Trading platforms, markets, leverage and contract limits
 4 article s All CFD Futures
 Applies to: CFD and Futures Trading platforms Which platforms CFD and Futures accounts use: MT5 and Match Trader for new CFD accounts, NinjaTrader (Tradovate) for all new Futures accounts. Existing TradeLocker and Deepcharts accounts are unaffected. Applies to: CFD CFD trading conditions: markets, commissions and leverage CFD markets, commissions, spreads, leverage by account type and the stop-out level. Applies to: Futures Futures contract limits and funded scaling Futures contract limits for Zero, Elite, Reserve, Direct and Express, and how funded scaling works on Zero, Reserve and Express. Applies to: Futures Futures instruments, codes and costs Every Futures contract you can trade, with codes, tick sizes, tick values, cost per side, market hours in New York time and month codes.
-Markets
-Forex
-Futures
 Company
 About
 How It Works

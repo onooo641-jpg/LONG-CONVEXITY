@@ -3,7 +3,6 @@ Reserve account rules | Blue Guardian FAQ
 All accounts | CFDs & Futures Code: BLACK
 35% OFF
 All accounts | CFDs & Futures Code: BLACK
-Markets
 How It Works
 Affiliates
 About
@@ -24,7 +23,7 @@ Home
 › FAQ
 › Futures plans
 › Reserve account rules
-Applies to: Futures Updated 24 Nov 2026 · 3 min read
+Applies to: Futures Updated 29 Nov 2026 · 3 min read
 Reserve account rules
 Short answer
 Reserve is a one-phase Futures evaluation. Hit a 6% profit target while meeting the consistency rule and staying within an end-of-day trailing drawdown. There's no daily loss limit unless you choose the optional one at checkout for a lower price. Once funded, you can request up to 50% of your profit after 5 winning days, with a 90% profit split.
@@ -148,9 +147,6 @@ The evaluation
 Funded account
 Resets and reactivation
 Other rules
-Markets
-Forex
-Futures
 Company
 About
 How It Works

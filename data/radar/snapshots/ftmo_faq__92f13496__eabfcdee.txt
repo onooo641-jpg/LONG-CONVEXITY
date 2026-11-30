@@ -1,5 +1,5 @@
 Qual è la differenza tra Balance (Saldo) ed Equity? | FTMO.com
-Black Friday: fino al 30% di sconto
+Cyber Monday: fino al 30% di sconto
 Approfittane Ora
 {
 document.body.classList.toggle('no-scroll', value);

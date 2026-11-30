@@ -8,7 +8,7 @@ All Collections
 General FAQ
 The most frequently asked general questions
 The most frequently asked general questions
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 1. What is Minimum Holding Time?
 At BrightFunded, we do not enforce a minimum holding time on trades. However, tick scalping is not allowed. We also recommend avoiding the closure of too many trades in very short periods of time.

@@ -1,5 +1,5 @@
 Tôi có thể thay đổi nền tảng hoặc loại tài khoản của mình không? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

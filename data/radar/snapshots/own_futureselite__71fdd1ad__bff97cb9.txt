@@ -7,7 +7,7 @@ Trading rules
 Scalping rules
 Scalping rules
 When a trade counts as a scalp and what happens.
-Updated yesterday
+Updated this week
 Table of contents
 A scalp is a trade held 10 seconds or less, or making a net profit of $20 or less per contract ($2 on micro contracts). Scalping is never a breach.
 Accounts

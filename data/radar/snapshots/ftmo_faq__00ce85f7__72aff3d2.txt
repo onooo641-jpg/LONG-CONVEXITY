@@ -1,5 +1,5 @@
 FTMO có phải là một công ty uy tín? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

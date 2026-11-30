@@ -1,5 +1,5 @@
 I paid for my order, when will I get the account? | FTMO.com
-Black Friday: Up to 30% Off
+Cyber Monday: Up to 30% Off
 Claim Now
 {
 document.body.classList.toggle('no-scroll', value);

@@ -1,5 +1,5 @@
 Was ist der Unterschied zwischen Balance (Kontostand) und Equity? | FTMO.com
-Black Friday: Bis zu 30 % Rabatt
+Cyber Monday: Bis zu 30 % Rabatt
 Jetzt beanspruchen
 {
 document.body.classList.toggle('no-scroll', value);

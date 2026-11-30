@@ -1,5 +1,5 @@
 Có thể giao dịch bằng những công cụ tài chính nào và được phép sử dụng những chiến lược nào? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

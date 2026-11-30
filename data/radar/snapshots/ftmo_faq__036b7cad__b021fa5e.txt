@@ -1,5 +1,5 @@
 ¿Qué son los Objetivos de Trading? | FTMO.com
-Black Friday: hasta un 30 % de descuento
+Cyber Monday: hasta un 30 % de descuento
 Reclamar ahora
 {
 document.body.classList.toggle('no-scroll', value);

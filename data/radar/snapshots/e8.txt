@@ -10,49 +10,49 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.09331 +0.00%
-GBPUSD 1.30988 +0.00%
-USDJPY 159.586 +0.00%
-USDCHF 0.83636 +0.00%
-AUDUSD 0.665 +0.00%
-USDCAD 1.42511 +0.00%
-NZDUSD 0.54663 +0.00%
-BTCUSD 59,101.53 +0.70%
-ETHUSD 1,639.61 +1.02%
-BNBUSD 548.39 +0.74%
-XRPUSD 0.9263 +0.68%
-SOLUSD 70.49 +1.08%
-ADAUSD 0.14211 +0.85%
-DOGEUSD 0.05621 +0.75%
-WTI 84.262 +0.00%
-BRENT 93.378 +0.00%
-SP 7,299.60 +0.00%
-NSDQ 26,706.94 +0.00%
-DOW 50,810.54 +0.00%
-DAX 25,495.63 +0.00%
-NIKKEI 58,862.00 +0.00%
-EURUSD 1.09331 +0.00%
-GBPUSD 1.30988 +0.00%
-USDJPY 159.586 +0.00%
-USDCHF 0.83636 +0.00%
-AUDUSD 0.665 +0.00%
-USDCAD 1.42511 +0.00%
-NZDUSD 0.54663 +0.00%
-BTCUSD 59,101.53 +0.70%
-ETHUSD 1,639.61 +1.02%
-BNBUSD 548.39 +0.74%
-XRPUSD 0.9263 +0.68%
-SOLUSD 70.49 +1.08%
-ADAUSD 0.14211 +0.85%
-DOGEUSD 0.05621 +0.75%
-WTI 84.262 +0.00%
-BRENT 93.378 +0.00%
-SP 7,299.60 +0.00%
-NSDQ 26,706.94 +0.00%
-DOW 50,810.54 +0.00%
-DAX 25,495.63 +0.00%
-NIKKEI 58,862.00 +0.00%
-Over paid out to traders who trained impulse into discipline
+EURUSD 1.09004 −0.02%
+GBPUSD 1.30578 −0.06%
+USDJPY 159.704 −0.03%
+USDCHF 0.8398 +0.00%
+AUDUSD 0.66104 −0.09%
+USDCAD 1.42827 −0.00%
+NZDUSD 0.54398 −0.01%
+BTCUSD 59,698.58 +0.14%
+ETHUSD 1,663.88 +0.11%
+BNBUSD 554.19 −0.08%
+XRPUSD 0.9425 +0.30%
+SOLUSD 71.55 −0.21%
+ADAUSD 0.14481 +0.07%
+DOGEUSD 0.05848 +0.33%
+WTI 84.322 −0.40%
+BRENT 93.688 −0.37%
+SP 7,334.10 +0.02%
+NSDQ 27,005.14 +0.10%
+DOW 50,930.14 −0.01%
+DAX 25,495.28 +0.12%
+NIKKEI 59,993.00 −0.09%
+EURUSD 1.09004 −0.02%
+GBPUSD 1.30578 −0.06%
+USDJPY 159.704 −0.03%
+USDCHF 0.8398 +0.00%
+AUDUSD 0.66104 −0.09%
+USDCAD 1.42827 −0.00%
+NZDUSD 0.54398 −0.01%
+BTCUSD 59,698.58 +0.14%
+ETHUSD 1,663.88 +0.11%
+BNBUSD 554.19 −0.08%
+XRPUSD 0.9425 +0.30%
+SOLUSD 71.55 −0.21%
+ADAUSD 0.14481 +0.07%
+DOGEUSD 0.05848 +0.33%
+WTI 84.322 −0.40%
+BRENT 93.688 −0.37%
+SP 7,334.10 +0.02%
+NSDQ 27,005.14 +0.10%
+DOW 50,930.14 −0.01%
+DAX 25,495.28 +0.12%
+NIKKEI 59,993.00 −0.09%
+Over $81M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
 $216,000+
@@ -66,6 +66,44 @@ E8 Terminal
 Account configurator
 Configure Your Account in Seconds
 Classic Markets Perpetual
+E8 One Most customizable product · Pass in one day · Uncapped earnings E8 Pro Daily payouts · Static drawdown · No payout caps E8 Classic Daily payouts · 4% static drawdown · Pick your daily drawdown
+30% OFF $5K $48 $34 30% OFF $10K $88 $62 30% OFF $25K $188 $132 30% OFF $50K $288 $202 30% OFF $100K Recommended $488 $342 30% OFF $200K $798 $559 30% OFF $400K $1,598 $1,119 30% OFF $500K $1,998 $1,399
+$5K
+$10K
+$25K
+$50K
+$100K
+$200K
+$400K
+$500K
+$100K selected
+E8 One · Account · $100K
+One phase
+$488 $342
+Save $146 with code E8BF
+Configure account:
+Drawdown 6% Max
+Payout 80%
+$488 $342
+Save $146 with code E8BF
+GET STARTED Pay with
+Challenge Performance
+$ %
+Challenge rules
+Profit Target $9,000
+Dynamic Drawdown $6,000
+Daily drawdown $4,000
+Pass in as little as 1 Day
+Performance rules
+Dynamic Drawdown $6,000
+Daily drawdown $4,000
+Consistency rule 40%
+Rewards
+Payout 80%
+First payout in as little as 3 Days
+Activation fee No Activation Fee
+Average First Payout $5,844
+Save with code E8BF Copy
 Turn reactive trading into controlled execution, Train under real market conditions with SimFi™. Turn reactive trading into controlled execution, and get paid.
 Start Your Training
 A/C AUD/CAD AUDCAD
@@ -212,6 +250,17 @@ ETH Ethereum ETHUSD
 Perpetual Futures
 Au Gold XAUUSD
 Metals
+Most popular challenge
+Trade $100,000 in simulated capital Trade $100,000 in simulated capital for just $398
+Take your shot at $100K. Pass the challenge. Start earning real payouts.
+$2,000,000+ paid out to traders on this tier
+Not sure yet? Ask 40,000+ traders in our Discord community
+$100K Challenge
+30% off
+$279 $398 one-time
+$100,000 simulated capital
+100% real cash and crypto payouts
+Take the $100K Challenge Configure Challenge
 Metrics that quantify your behavior
 Other platforms measure outcomes, E8 SimFi™ measures your behavior.
 You can't fix performance you can't see.
@@ -231,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of + traders is open - ask anyone who has been through the process.
+$81M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,726+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

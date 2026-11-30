@@ -1,76 +1,77 @@
-# Radar summary 2026-11-29
+# Radar summary 2026-11-30
 
 Baseline date: 2026-11-21
 
 ## Counts
-- S2 protocols: 9134
-- S1 reward pools: 1249
-- S3 Merkl live: 681
-- S4 governance hits: 56
-- pages fetched ok: 1817
-- pages total: 1862
-- candidates surviving to ranking: 83
-- of which all five filter parts verified: 18
-- near-miss rows total: 19682
+- S2 protocols: 9135
+- S1 reward pools: 1244
+- S3 Merkl live: 693
+- S4 governance hits: 57
+- pages fetched ok: 1822
+- pages total: 1867
+- candidates surviving to ranking: 79
+- of which all five filter parts verified: 17
+- near-miss rows total: 20223
 
 ## Near-miss by stage/reason (top)
 
-- first_pass / below threshold: 18709
-- quality / DefiLlama outlier flag: 285
-- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 258
-- filter / F4 price exposure, needs hedge: 170
-- filter / F5 TVL < $1,000,000: 93
+- first_pass / below threshold: 19230
+- quality / DefiLlama outlier flag: 288
+- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 261
+- filter / F4 price exposure, needs hedge: 172
+- filter / F5 TVL < $1,000,000: 95
 - deep / F2 not long-lived: 50
 - deep / F1 reward not persistent: 48
-- quality / implausible APR > 1000%: 19
+- quality / implausible APR > 1000%: 24
 - filter / F3 single pool/venue on one chain (no reused setup); F4 price exposure: 12
 - gone / disappeared from source (last seen 2026-11-25): 7
 - gone / disappeared from source (last seen 2026-11-23): 6
+- gone / disappeared from source (last seen 2026-11-29): 5
 - gone / disappeared from source (last seen 2026-11-26): 5
 - gone / disappeared from source (last seen 2026-11-22): 5
 - filter / F3 single pool/venue on one chain (no reused setup): 4
-- filter / F3 single pool/venue on one chain (no reused setup); F5 TVL < $1,000,0: 4
 
 ## Top 25 by money per competitor (reward APR on competing capital)
 
 | venue | chain | what pays | $/day | capital | reward APR % | F1 | F2 | stable | new | Malaysia |
 |---|---|---|---|---|---|---|---|---|---|---|
-| stake-dao-yield | Ethereum | PYUSD-CRVUSD Curve reward tokens ['0x5D29949F8e64f | 16,912 | 20,518,377 | 30.1 | pass | fail | True | True | unverified-onchain |
-| curve-dex | Ethereum | BOLD-LUSD nan reward tokens ['0x6440f144b7e50D6a84 | 987 | 1,539,649 | 23.4 | fail | pass | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | BOLD-USDC Curve reward tokens ['0x6440f144b7e50D6a | 2,349 | 3,878,969 | 22.1 | pass | fail | True | True | unverified-onchain |
-| curve-dex | Ethereum | BOLD-USDC nan reward tokens ['0x6440f144b7e50D6a84 | 7,810 | 13,516,889 | 21.1 | pass | pass | True | False | unverified-onchain |
-| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 832 | 2,280,293 | 13.3 | fail | fail | True | False | unverified-onchain |
-| dolomite | Ethereum | LEND Lend USDC on Dolomite | 1,062 | 3,249,845 | 11.9 | unverified | pass | True | False | unverified-onchain |
-| dolomite | Ethereum | USDC nan reward tokens ['0xdA5e1988097297dCdc1f90D | 2,268 | 7,033,297 | 11.8 | pass | pass | True | False | unverified-onchain |
-| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 799 | 3,097,942 | 9.4 | pass | unverified | True | False | unverified-onchain |
-| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 434 | 1,708,588 | 9.3 | fail | fail | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 944 | 3,825,933 | 9.0 | pass | fail | True | False | unverified-onchain |
-| lista-lending | BSC | USDT nan reward tokens ['0xFceB31A79F71AC9CBDCF853 | 424 | 1,784,752 | 8.7 | fail | fail | True | False | unverified-onchain |
-| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xa12cc123ba206d4031 | 1,905 | 8,130,603 | 8.6 | fail | fail | True | False | unverified-onchain |
-| flying-tulip-ftusd | Ethereum | SFTUSD staked ftUSD (FT rewards bought on open mar | 335 | 1,471,404 | 8.3 | pass | fail | True | False | unverified-onchain |
-| upshift | Stellar | HOLD Supply USDC in Upshift sentUSDC | 13,280 | 60,590,897 | 8.0 | unverified | pass | True | False | unverified-onchain |
-| upshift | Stellar | HOLD Supply PYUSD in Upshift sentPYUSD | 3,647 | 16,639,078 | 8.0 | unverified | pass | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 841 | 4,019,817 | 7.6 | pass | fail | True | False | unverified-onchain |
-| curve-dex | Ethereum | PMUSD-CRVUSD nan reward tokens ['0xD533a949740bb33 | 282 | 1,378,429 | 7.5 | pass | pass | True | False | unverified-onchain |
-| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfe6019ed1a7d | 765 | 3,758,757 | 7.4 | fail | fail | True | False | unverified-onchain |
-| curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 261 | 1,286,684 | 7.4 | pass | pass | True | False | unverified-onchain |
-| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 546 | 2,771,669 | 7.2 | fail | fail | True | True | unverified-onchain |
-| sky-lending | Ethereum | USDS GROVE Farming Pool reward tokens ['0xb30FE1CF | 16,688 | 84,900,716 | 7.2 | fail | fail | True | False | unverified-onchain |
-| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,337 | 95,613,679 | 7.0 | unverified | unverified | True | False | unverified-onchain |
-| bluefin-spot | Sui | USDSUI-USDC 0.01% reward tokens ['0x00000000000000 | 249 | 1,320,777 | 6.9 | pass | pass | True | False | unverified-onchain |
-| morpho-blue | Stable | GPYUSDSE nan reward tokens ['0x28f1f38a9f7db1f769a | 17,091 | 91,905,531 | 6.8 | fail | fail | True | False | unverified-onchain |
-| convex-finance | Ethereum | FRXUSD-DUSD nan reward tokens ['0xd533a949740bb330 | 478 | 2,642,956 | 6.6 | fail | unverified | True | False | unverified-onchain |
+| curve-dex | Ethereum | BOLD-LUSD nan reward tokens ['0x6440f144b7e50D6a84 | 987 | 1,544,191 | 23.3 | fail | pass | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | PYUSD-CRVUSD Curve reward tokens ['0x5D29949F8e64f | 11,432 | 18,949,134 | 22.0 | pass | fail | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | BOLD-USDC Curve reward tokens ['0x6440f144b7e50D6a | 2,627 | 4,598,248 | 20.9 | pass | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | BOLD-USDC nan reward tokens ['0x6440f144b7e50D6a84 | 7,812 | 14,257,923 | 20.0 | pass | pass | True | False | unverified-onchain |
+| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 830 | 2,277,957 | 13.3 | fail | fail | True | False | unverified-onchain |
+| dolomite | Ethereum | USDC nan reward tokens ['0xdA5e1988097297dCdc1f90D | 1,788 | 6,118,340 | 10.7 | pass | pass | True | False | unverified-onchain |
+| dolomite | Ethereum | LEND Lend USDC on Dolomite | 850 | 2,915,391 | 10.6 | unverified | pass | True | False | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 819 | 3,105,417 | 9.6 | pass | unverified | True | False | unverified-onchain |
+| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 435 | 1,713,698 | 9.3 | fail | fail | True | True | unverified-onchain |
+| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xa12cc123ba206d4031 | 1,976 | 7,873,089 | 9.2 | fail | fail | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 946 | 3,828,965 | 9.0 | pass | fail | True | False | unverified-onchain |
+| flying-tulip-ftusd | Ethereum | SFTUSD staked ftUSD (FT rewards bought on open mar | 336 | 1,471,104 | 8.3 | pass | fail | True | False | unverified-onchain |
+| upshift | Stellar | HOLD Supply USDC in Upshift sentUSDC | 13,292 | 60,642,798 | 8.0 | unverified | pass | True | False | unverified-onchain |
+| upshift | Stellar | HOLD Supply PYUSD in Upshift sentPYUSD | 3,648 | 16,643,903 | 8.0 | unverified | pass | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 869 | 4,029,399 | 7.9 | pass | fail | True | False | unverified-onchain |
+| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfe6019ed1a7d | 784 | 3,642,274 | 7.9 | fail | fail | True | False | unverified-onchain |
+| curve-dex | Ethereum | PMUSD-CRVUSD nan reward tokens ['0xD533a949740bb33 | 289 | 1,404,863 | 7.5 | pass | pass | True | False | unverified-onchain |
+| curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 268 | 1,305,135 | 7.5 | pass | pass | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 564 | 2,771,446 | 7.4 | fail | fail | True | True | unverified-onchain |
+| sky-lending | Ethereum | USDS GROVE Farming Pool reward tokens ['0xb30FE1CF | 17,195 | 84,903,092 | 7.4 | fail | fail | True | False | unverified-onchain |
+| lista-lending | BSC | USDT nan reward tokens ['0xFceB31A79F71AC9CBDCF853 | 346 | 1,729,550 | 7.3 | fail | fail | True | False | unverified-onchain |
+| bluefin-spot | Sui | USDSUI-USDC 0.01% reward tokens ['0x00000000000000 | 254 | 1,291,740 | 7.2 | pass | pass | True | False | unverified-onchain |
+| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,629 | 97,135,478 | 7.0 | unverified | unverified | True | False | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-DUSD nan reward tokens ['0xd533a949740bb330 | 489 | 2,643,117 | 6.8 | fail | unverified | True | False | unverified-onchain |
+| morpho-blue | Stable | GPYUSDSE nan reward tokens ['0x28f1f38a9f7db1f769a | 15,213 | 84,320,579 | 6.6 | fail | fail | True | False | unverified-onchain |
 
 ## Test queue (addendum 3: top 3 venues by 90-day mean of base + 0.9 x reward APR)
 
-- ember (Sui) USDC Ember Concentrated Liquidity reward tokens ['0x00000000: 15.88%/yr over 90 d, TVL $1,316,586, pool 0a3c5663-73bd-4d8a-bdcc-5e529a8b741d
-- bluefin-spot (Sui) USDSUI-USDC 0.01% reward tokens ['0x000000000000000000000000: 14.46%/yr over 90 d, TVL $1,320,777, pool e3887972-24e6-45a9-8ef5-bcc22b6b5739
-- dolomite (Ethereum) USDC nan reward tokens ['0xdA5e1988097297dCdc1f90D4dFE7909e8: 7.54%/yr over 90 d, TVL $7,033,297, pool 20e45c3e-7de7-4d34-89e7-20858ecdf252
+- ember (Sui) USDC Ember Concentrated Liquidity reward tokens ['0x00000000: 15.87%/yr over 90 d, TVL $1,316,541, pool 0a3c5663-73bd-4d8a-bdcc-5e529a8b741d
+- bluefin-spot (Sui) USDSUI-USDC 0.01% reward tokens ['0x000000000000000000000000: 14.36%/yr over 90 d, TVL $1,291,740, pool e3887972-24e6-45a9-8ef5-bcc22b6b5739
+- dolomite (Ethereum) USDC nan reward tokens ['0xdA5e1988097297dCdc1f90D4dFE7909e8: 7.61%/yr over 90 d, TVL $6,118,340, pool 20e45c3e-7de7-4d34-89e7-20858ecdf252
 
 ## Governance proposals mentioning incentives (last 45d, newest 25)
 
+- sdcrv-gov.eth: [active] Activate USD3/frxUSD LlamaLend V2 on Ethereum: set a 2,500,000 frxUSD borrow cap and 10% admin fee, a https://snapshot.org/#/sdcrv-gov.eth/proposal/0x58180ee0462779cfe2addf37e96f033f6797c5e00b33a0406f23949d01164598
 - pantherprotocol.eth: [active] PIP-45: Activating Internal Transfers, Updating the Token Whitelist and Rewards for the Polygon Zone, https://snapshot.org/#/pantherprotocol.eth/proposal/0x5af096b01a8703c292569e564a17e800c54315b0b2ce1900e6c01ca0d506ef72
-- sdcrv-gov.eth: [active] Add a gauge for the following FXSwap pool on Ethereum mainnet: fynd-pilot wethusdc https://snapshot.org/#/sdcrv-gov.eth/proposal/0xbb27d57f03759035c305a479580c30500d4d3a1c983d675044ce600a1081b28f
+- sdcrv-gov.eth: [closed] Add a gauge for the following FXSwap pool on Ethereum mainnet: fynd-pilot wethusdc https://snapshot.org/#/sdcrv-gov.eth/proposal/0xbb27d57f03759035c305a479580c30500d4d3a1c983d675044ce600a1081b28f
 - snapshot.dcl.eth: [active] Add the location 97,56 to the Points of Interest https://snapshot.org/#/snapshot.dcl.eth/proposal/0xabcc04d620a21e763d4d2a77681aeaf3d16ebfe71cbde875e713c919e447854f
 - shapeshiftdao.eth: [active] SCP-228: Accept and distribute the Zcash retroactive grant for ShapeShift's Zcash work https://snapshot.org/#/shapeshiftdao.eth/proposal/0x8c5cc561d880b798dc82ebd451690237c671d64252f91b0ca2506c393577bec9
 - sdcrv-gov.eth: [closed] Kill emissions for ETH+/ETH pool(0x7fb53345f1B21aB5d9510ADB38F7d3590BE6364b) on Ethereum mainnet. https://snapshot.org/#/sdcrv-gov.eth/proposal/0x6f429476abe8eb8b50b082cf22505e3f6be34b917b52d81d53f5d6b363e5be15
@@ -93,150 +94,128 @@ Baseline date: 2026-11-21
 - puffer-gauge.eth: [closed] Gauge Proposal [22 Gauges] 2026-11-14 01:00 GMT+1 to 2026-11-28 01:00 GMT+1 https://snapshot.org/#/puffer-gauge.eth/proposal/0xf2c95bb4273eb66ccf7fb5a57beaac3608e4624d7659869c660adfdd00a51104
 - sdcrv-gov.eth: [closed] Add yscvxCRV/CRV (factory-stable-ng-888) gauge 0x3a1EdF12445b3329485C486467Fa0789dd3C01bC to the Gaug https://snapshot.org/#/sdcrv-gov.eth/proposal/0x2887e0c342a8984e6648af42ec2737ceca725f7fddc9c47842c35bb7f9cdbe49
 - 1inch.eth: [closed] [1IP-107] Aqua LP Incentive Program — Season 2 https://snapshot.org/#/1inch.eth/proposal/0x6910f1e7fafaa4f1dd003503fd025752d0de4fbcc9a46c69cad59941bfd35b4d
-- stakedao.eth: [closed] (REPUSH) SDGP-69: Claim Deadline for sdPENDLE and sdBAL Voting-Power Rewards https://snapshot.org/#/stakedao.eth/proposal/0xe84f20a814602ed82a81a7d9365e4765930774595a69fc7d248f971f72b201a4
 
-## Prop-firm rule/price changes today: 178 pages
+## Prop-firm rule/price changes today: 536 pages
 
-- **E8 Markets** https://e8markets.com/: + in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of + traders is open -
-- **DayTraders** https://daytraders.com/: Trade a simulated funded account with a 100% profit split
-- **Traders Launch** https://traderslaunch.com/: Premium $100K–$300K Static #1 on PropScore TL Drops On Sale Now / Example Account $25,000 / Profit Target $1,500
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
-- **MyFundedFutures** https://myfundedfutures.com/plans/builder: $800.00 / $800.00 / $1,531.20
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: STRAIGHT TALK Yes, Rapid uses intraday trailing drawdown. / The Drawdown Doesn't Trail Forever / Intraday trailing drawdown only applies while building your safety buffer.
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: $1,752.30 / $1,752.30 / $934.67
-- **MyFundedFutures** https://myfundedfutures.com/plans/pro: Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
-- **Blue Guardian** https://www.blueguardian.com/payouts: $176.44 / $542.00 / $234.00
-- **FundedNext Futures** https://fundednext.com/cfds: $ 100K / $549.99 / $ 200K
+- **Blue Guardian** https://www.blueguardian.com/: $676.00 / $1,040.00
+- **Funded Futures Family** https://www.fundedfuturesfamily.com/: $32M+ paid to traders as of Nov 2026. Plans currently from $17.90 one time on TruTik with code FFONE. / $91.80 $204 one time for Prime $50K / $17.90 $179 one time for $25K
+- **The5ers** https://the5ers.com/: 16י Avg Payout Time / Monthly zero-fuss payouts
+- **E8 Markets** https://e8markets.com/: Over $81M paid out to traders who trained impulse into discipline / E8 One Most customizable product · Pass in one day · Uncapped earnings E8 Pro Daily payouts · Static drawdown · No payout caps E8 Classic Da / 30% OFF $5K $48 $34 30% OFF $10K $88 $62 30% OFF $25K $188 $132 30% OFF $50K $288 $202 30% OFF $100K Recommended $488 $342 30% OFF $200K $79
+- **Audacity Capital** https://audacitycapital.co.uk/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Goat Funded Futures** https://goatfundedfutures.com/: $57 / $76 / $122
+- **AquaFunded Futures** https://aquafunded.com/: One account · Pro Instant 100K $364 was $560 One-time fee • 100% refundable
+- **Traders Launch** https://traderslaunch.com/: Premium $100K–$300K Static #1 on PropScore TL Drops Limited Drops / Get Premium from $99 / TL Drops are how we launch new account types: numbered drops, each on sale for a limited time at a launch price. Get an email the moment the
+- **MyFundedFutures** https://myfundedfutures.com/plans/signature: 1 Signature 5K 4 payouts / 2 Signature 5K 4 payouts / 3 Signature 20K 3 payouts
+- **MyFundedFutures** https://myfundedfutures.com/plans/builder: $320.00
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: $676.80 / $808.20 / $813.60
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: $676.80 / $808.20 / $813.60
+- **MyFundedFutures** https://myfundedfutures.com/plans/pro: $3,829.50 / $5,715.84 / $3,040.80
+- **Blue Guardian** https://www.blueguardian.com/payouts: $191.06 / $824.50 / $188.87
 - **FundedNext Futures** https://fundednext.com/privacy-policy: FundedNext Labs - Limited Slots. Real Experiments. / or get $1,000 extra / $ 306.9 $ 0.0 M+
-- **FundedNext Futures** https://fundednext.com/cookie-policy: FundedNext Labs - Limited Slots. Real Experiments. / or get $1,000 extra / $ 306.9 $ 0.0 M+
-- **FundedNext Futures** https://fundednext.com/aml-policy: FundedNext Labs - Limited Slots. Real Experiments. / or get $1,000 extra / $ 306.9 $ 0.0 M+
-- **E8 Markets** https://e8markets.com/e8-traders-stories: E8 Markets maintains one of the highest average payouts at per payout. We provide top-notch support and superb trading conditions. Trade, Le / Showing 1 to 0 of 0 payouts 1 / 1
-- **HyroTrader** https://hyrotrader.com/transparency/: $9,760,518 / $1,773,571 / $1,520
-- **DayTraders** https://daytraders.com/how-futures-funding-evaluations-work: Pay $65 one-time. No subscription. No recurring charges. Account credentials delivered immediately. / $5 Pro activation. Setup in 1 to 5 business days. Real-time data: free. Platform license: included. / 100% profit split on Pro (sim funded). Consistency rule tightens to 30%. Drawdown rules same as eval. Payouts after 8 qualifying trading day
-- **DayTraders** https://daytraders.com/live-funded-trading: Real markets. Live execution. Daily payout eligibility on live accounts. This is where funded trading becomes a career. / No maximum per payout, per month, or per lifetime. On $500,000 in profit, the 80/20 split pays out $400,000. The 80/20 split has no ceiling. / $174
-- **DayTraders** https://daytraders.com/end-of-day-vs-trailing-drawdown: $65 / $45 / $337
-- **DayTraders** https://daytraders.com/prop-firm-rules-that-kill-profitable-traders: Some rules are designed to protect the account. Others are designed to protect the firm's bottom line at the trader's expense. Knowing the d
-- **DayTraders** https://daytraders.com/why-traders-fail-prop-firm-evaluations: Discipline is not exciting. But it is the only trait that predicts whether a trader will survive the evaluation and keep the funded account 
-- **DayTraders** https://daytraders.com/how-long-to-pass-prop-firm-evaluation: Traders who try to pass in the absolute minimum time often take excessive risk, violate the drawdown, and end up buying another evaluation.  / No profit target. No evaluation to pass. Start trading a simulated funded account from day one. EOD drawdown, 20% consistency rule, 10 quali / 25K $217
-- **DayTraders** https://daytraders.com/daytraders-vs-funded-next: $5 (Pro) / Automated payout review / FundedNext's 24-hour guarantee and potential 100% split are industry-leading headlines. DayTraders.com's structure is simpler with a 100% pr
-- **DayTraders** https://daytraders.com/prop-firm-account-scaling-explained: $35 / 25K Static at $35. Low risk. Learn the rules. Build habits. Prove the strategy. Make mistakes cheaply. / 300K Trailing at $135. $15,000 profit target. High pressure. If you are still refining, that is expensive failure.
-- **DayTraders** https://daytraders.com/daytraders-vs-my-funded-futures: $5 (Pro) / Fixed max payout per request / ($1,000 to $5,000 by size)
-- **Traders Launch** https://traderslaunch.com/payout-rules: Payout Rules | Traders Launch
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature/leaderboard: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
-- **MyFundedFutures** http://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
-- **DayTraders** https://daytraders.com/prop-firm-profit-splits-explained: The profit split determines how much you actually keep. At DayTraders.com, Pro and S2F (sim funded) accounts have a 100% profit split. Live  / At DayTraders.com , Pro and S2F (sim funded) accounts have a 100% profit split . No firm cut. Live funded accounts use an 80/20 profit split / Pro and S2F (sim funded) accounts: 100% profit split. The firm takes nothing from your profits. You generate $5,000 in net profit, you withd
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
-- **MyFundedFutures** https://myfundedfutures.com/plans/builder: $1,600.00 / Payout auto-approved / $800.00
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: $1,145.70 / Payout auto-approved / $2,658.60
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: $1,145.70 / Payout auto-approved / $2,658.60
-- **Blue Guardian** https://www.blueguardian.com/payouts: $1,746.00 / $1,746.00 / $1,746.00
-- **FundedNext Futures** https://fundednext.com/privacy-policy: 9. Automated Processing, Profiling and Significant Decisions / This Privacy Notice (the "Notice") explains how FundedNext, together with its relevant affiliates and operating entities involved in the pro / complete identity verification, onboarding, due diligence, compliance screening or payout verification procedures;
-- **HyroTrader** https://hyrotrader.com/transparency/: 10 hours ago Solana 4Fueqb…2QUKxA $1,200.00 Solscan / 10 hours ago Solana 3hcLk4…kFmAVA $896.65 Solscan / 10 hours ago Solana Yj4SXZ…eGpNc6 $1,369.00 Solscan
-- **Traders Launch** https://traderslaunch.com/results: Results & Payouts | Traders Launch
-- **DayTraders** https://daytraders.com/help/articles/17684724-static-drawdown: Trail Drawdown
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature/leaderboard: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
-- **MyFundedFutures** http://myfundedfutures.com/plans/signature: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
-- **Blueberry Futures** http://help.blueberryfutures.com/en/articles/12916577-ascent-account-specs-rules-targets: Drawdown Types: EOD vs. Trailing Explained
-- **Blueberry Futures** http://help.blueberryfutures.com/en/articles/11196099-how-do-i-get-paid-as-an-affiliate: Which payout methods are available?
-- **DayTraders** https://daytraders.com/help/articles/17704121-how-to-request-a-payout: EOD Payouts
-- **DayTraders** https://daytraders.com/help/articles/17684753-s2f-consistency: S2L Consistency
-- **DayTraders** https://daytraders.com/help/articles/17704101-getting-started-from-sign-up-to-first-payout: How to Request a Payout
-- **DayTraders** https://daytraders.com/help/articles/17704146-dt-wallet-faq: Static Payouts
-- **DayTraders** https://daytraders.com/help/articles/17697925-moving-from-pro-or-s2f-to-live: EOD Payouts
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures
-- **MyFundedFutures** https://myfundedfutures.com/plans/pro: Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
-- **HyroTrader** https://hyrotrader.com/transparency/: $9,766,063 / $464,830 / $9,766,063
-- **MyFundedFutures** http://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
-- **Earn2Trade** https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work: What is a Fixed Drawdown?
-- **Earn2Trade** https://help.earn2trade.com/en/articles/3292356-what-is-a-trailing-drawdown: What is the Maximum Drawdown on The Trader Career Path® and The Gauntlet Mini™ Challenges?
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures
-- **MyFundedFutures** https://myfundedfutures.com/plans/pro: Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
-- **FundedNext Futures** https://fundednext.com/aml-policy: FundedNext Labs - Limited Slots. Real Experiments. / or get $1,000 extra / $ 306.9 $ 0.0 M+
+- **The5ers** https://the5ers.com/faqs/: Bootcamp 6 Articles FAQ 29 Articles General 17 Articles High Stakes 13 Articles Hyper Growth 8 Articles New Program: ProGrowth 5 Articles NE
+- **E8 Markets** https://e8markets.com/e8-traders-stories: in earnings paid to E8 traders. Over $81M in earnings paid to E8 traders. / E8 Markets maintains one of the highest average payouts at $3,202 per payout. We provide top-notch support and superb trading conditions. Tr / 2h ago $50,000 Classic Markets +$513
+- **E8 Markets** https://e8markets.com/e8-markets-privacy-policy: Your payment information, and other identifying information may be collected by E8 Funding and / or through its third-party vendors, includi / We collect and use your Personal Data when we have a legitimate purpose to do so, including but not limited to the following reasons:
+- **E8 Markets** https://e8markets.com/e8-markets-cookies-policy: We use both session and persistent Cookies for the purposes set out below: / Targeting and Advertising Cookies
+- **E8 Markets** https://e8markets.com/legal/affiliate: These Terms and Conditions (the “Agreement”) govern the relationship between the participant of this Affiliate Program (the “Affiliate”) and / This Agreement supersedes and replaces all prior affiliate program agreements, including but not limited to the previous Forex Affiliate Pro / (d) Discount Code: A code assigned to the Affiliate which generates commission on any order or reset purchased using that code.
+- **E8 Markets** https://e8markets.com/compare-simfi-funded-accounts: E8 One Most customizable product · Pass in one day · Uncapped earnings E8 Pro Daily payouts · Static drawdown · No payout caps E8 Classic Da / 30% OFF $5K $48 $34 30% OFF $10K $88 $62 30% OFF $25K $188 $132 30% OFF $50K $288 $202 30% OFF $100K Recommended $488 $342 30% OFF $200K $79 / $5K
+- **Audacity Capital** https://audacitycapital.co.uk/funded-trader-program/: $8,500 / $1,570 / $3,416
+- **HyroTrader** https://hyrotrader.com/transparency/: $9,780,160 / $1,785,673 / $1,517
 - **Traders Launch** https://traderslaunch.com/results: Results & Payouts | Traders Launch
 - **Traders Launch** https://traderslaunch.com/payout-rules: Payout Rules | Traders Launch
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature/leaderboard: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
-- **FuturesElite** https://faq.futureselite.com/en/articles/17585756-using-cards: Consistency rules explained
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
-- **MyFundedFutures** https://myfundedfutures.com/plans/pro: Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
-- **FundedNext Futures** https://fundednext.com/cfds: $ 100K / $549.99 / $ 200K
-- **HyroTrader** https://hyrotrader.com/transparency/: 16 hours ago Solana 4Fueqb…2QUKxA $1,200.00 Solscan / 16 hours ago Solana 3hcLk4…kFmAVA $896.65 Solscan / 16 hours ago Solana Yj4SXZ…eGpNc6 $1,369.00 Solscan
-- **Traders Launch** https://traderslaunch.com/payout-rules: Payout Rules | Traders Launch
+- **E8 Futures** https://helpfutures.e8markets.com/en/articles/15935817-e8-zero-starter-and-max: Built for Futures traders who want minimal payout restrictions. The consistency rule is only in the challenge stage, which means that trader / Free reset every time after achieving 4 payouts on a single account. / $150,000 - $1,995
+- **E8 Futures** https://helpfutures.e8markets.com/en/articles/11755943-e8-signature: Unlimited Trading Days - There is no time limit but you need to place and close at least one trade each 7 days. / Unlimited Trading Days – There is no time limit but you need to place and close at least one trade every 7 days. / On E8 Signature, for your current payout, only profit earned during the current cycle is eligible. Meaning Unused profits from previous cycl
 - **MyFundedFutures** https://myfundedfutures.com/plans/signature/leaderboard: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
-- **MyFundedFutures** http://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
+- **MyFundedFutures** https://myfundedfutures.com/coupons: $3,829.50 / $5,715.84 / $3,040.80
+- **MyFundedFutures** https://help.myfundedfutures.com/en/articles/12011241-hedging-what-you-should-know: 2% Price Limit Rule
+- **MyFundedFutures** https://help.myfundedfutures.com/en/articles/10101257-understanding-live-funded-account-at-myfunded-futures: Flex Plan - $25,000 / A Comprehensive Guide
+- **MyFundedFutures** http://myfundedfutures.com/plans/signature: 1 Signature 5K 4 payouts / 2 Signature 5K 4 payouts / 3 Signature 20K 3 payouts
+- **Goat Funded Trader** https://help.goatfundedtrader.com/rewards.html: Traders on funded accounts can generate a maximum profit of $4,000 per trading day. / Traders on funded accounts can generate a maximum profit of $4,000 per trading day.
+- **BrightFunded** https://futures-help.brightfunded.com/en/articles/17568582-what-changes-between-evaluation-and-sim-funded: BrightCore: why can't I request a payout?
+- **Audacity Capital** https://audacitycapital.co.uk/tr/funded-trader-program/: $825 / $825 / $2.920
+- **Audacity Capital** https://audacitycapital.co.uk/es/funded-trader-program/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/fr/funded-trader-program/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/it/funded-trader-program/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/pt/funded-trader-program/: $8.500 / $1.570 / $3.416
+- **Audacity Capital** https://audacitycapital.co.uk/de/funded-trader-program/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/tl/funded-trader-program/: $8,500 / $1,570 / $3,416
+- **Audacity Capital** https://audacitycapital.co.uk/ru/funded-trader-program/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/ar/funded-trader-program/: $3,416 / $3,416 / $2,350
+- **Audacity Capital** https://audacitycapital.co.uk/hi/funded-trader-program/: $8,500 / $1,570 / $3,416
+- **Audacity Capital** https://audacitycapital.co.uk/ja/funded-trader-program/: $5K アカウント 35 % OFF / $32 （通常$49） / $10K アカウント 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/wissam/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/hari-prakash-ramasamy/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/shahin/: $5K 35 % OFF / $32 $49 / $10K 35 % OFF
+- **AquaFunded Futures** https://www.aquafunded.com: One account · Pro Instant 100K $364 was $560 One-time fee • 100% refundable
+- **AquaFunded Futures** https://www.aquafunded.com/: One account · Pro Instant 100K $364 was $560 One-time fee • 100% refundable
 
-## Page changes today: 190
+## Page changes today: 547
 
-- E8 Markets (firm) https://e8markets.com/: +16 / -65 lines
-- Crypto Fund Trader (firm) https://cryptofundtrader.com/: +7 / -7 lines
-- propfirmmatch (directory) https://propfirmmatch.com/: +11 / -11 lines
-- Polymarket (docs) https://docs.polymarket.com/changelog: +1 / -1 lines
+- Blue Guardian (firm) https://www.blueguardian.com/: +2 / -6 lines
+- Funded Futures Family (firm) https://www.fundedfuturesfamily.com/: +11 / -13 lines
+- FundedNext Futures (firm) https://fundednext.com/futures: +1 / -1 lines
+- FundedNext (firm) https://fundednext.com/: +1 / -1 lines
+- FTMO (firm) https://ftmo.com/en/: +3 / -3 lines
+- FTMO (firm) https://ftmo.com/en/faq/: +1 / -1 lines
+- FXIFY (firm) https://fxify.com/: +2 / -2 lines
+- Goat Funded Trader (firm) https://goatfundedtrader.com/: +7 / -7 lines
+- The5ers (firm) https://the5ers.com/: +11 / -11 lines
+- E8 Markets (firm) https://e8markets.com/: +93 / -44 lines
+- Audacity Capital (firm) https://audacitycapital.co.uk/: +31 / -31 lines
+- Crypto Fund Trader (firm) https://cryptofundtrader.com/: +9 / -9 lines
+- propfirmmatch (directory) https://propfirmmatch.com/: +18 / -18 lines
+- saveonpropfirms (directory) https://saveonpropfirms.com/: +4 / -4 lines
+- Polymarket (docs) https://docs.polymarket.com/changelog: +12 / -2 lines
 - Kalshi (docs) https://docs.kalshi.com/changelog: +1 / -1 lines
 - Kamino (docs) https://docs.kamino.finance/: +18 / -18 lines
 - Jupiter (docs) https://station.jup.ag/docs: +1 / -1 lines
-- blueberry-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/blueberry-futures: +2 / -2 lines
+- futureselite (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/futureselite: +2 / -2 lines
+- goat-funded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/goat-funded-futures: +2 / -2 lines
+- trade-the-pool (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/trade-the-pool: +2 / -2 lines
 - traders-launch (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/traders-launch: +2 / -2 lines
+- ylos-trading (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/ylos-trading: +2 / -2 lines
+- e8-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/e8-futures: +2 / -2 lines
+- the5ers-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the5ers-futures: +2 / -2 lines
 - the-trading-pit-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the-trading-pit-futures: +3 / -3 lines
-- DayTraders (firm) https://daytraders.com/: +3 / -3 lines
-- Traders Launch (firm) https://traderslaunch.com/: +23 / -5 lines
-- Immunefi (contest) https://immunefi.com/bug-bounty/: +4 / -4 lines
+- aquafunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/aquafunded-futures: +2 / -2 lines
+- Goat Funded Futures (firm) https://goatfundedfutures.com/: +16 / -16 lines
+- AquaFunded Futures (firm) https://aquafunded.com/: +8 / -10 lines
+- Traders Launch (firm) https://traderslaunch.com/: +9 / -31 lines
+- Immunefi (contest) https://immunefi.com/bug-bounty/: +8 / -8 lines
+- BNM financial consumer alert list (regulator_my) https://www.bnm.gov.my/financial-consumer-alert-list: +0 / -2 lines
 - Bebop (bot_docs) https://docs.bebop.xyz/: +1 / -1 lines
+- CoW services (release) https://github.com/cowprotocol/services/releases.atom: +5 / -5 lines
 - Orderly docs (mm_program) https://orderly.network/docs/home: +1 / -1 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/signature: +23 / -23 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/builder: +46 / -46 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/rapid: +52 / -49 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/rapid-eod: +7 / -7 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/pro: +23 / -23 lines
-- Blue Guardian (firm_sub) https://www.blueguardian.com/payouts: +30 / -30 lines
-- FundedNext Futures (firm_sub) https://fundednext.com/cfds: +6 / -0 lines
-- FundedNext Futures (firm_sub) https://fundednext.com/privacy-policy: +85 / -45 lines
-- FundedNext Futures (firm_sub) https://fundednext.com/cookie-policy: +85 / -44 lines
-- FundedNext Futures (firm_sub) https://fundednext.com/aml-policy: +85 / -44 lines
-- E8 Markets (firm_sub) https://e8markets.com/e8-traders-stories: +3 / -75 lines
-- E8 Markets (firm_sub) https://e8markets.com/e8-markets-privacy-policy: +0 / -41 lines
-- E8 Markets (firm_sub) https://e8markets.com/e8-markets-terms-and-conditions: +0 / -14 lines
-- E8 Markets (firm_sub) https://e8markets.com/e8-markets-cookies-policy: +0 / -38 lines
-- E8 Markets (firm_sub) https://e8markets.com/legal/affiliate: +0 / -32 lines
-- E8 Markets (firm_sub) https://e8markets.com/compare-simfi-funded-accounts: +0 / -38 lines
-- HyroTrader (firm_sub) https://hyrotrader.com/transparency/: +17 / -17 lines
-- DayTraders (firm_sub) https://daytraders.com/how-futures-funding-evaluations-work: +3 / -3 lines
-- DayTraders (firm_sub) https://daytraders.com/live-funded-trading: +8 / -8 lines
-- DayTraders (firm_sub) https://daytraders.com/end-of-day-vs-trailing-drawdown: +3 / -3 lines
-- DayTraders (firm_sub) https://daytraders.com/prop-firm-rules-that-kill-profitable-traders: +1 / -1 lines
-- DayTraders (firm_sub) https://daytraders.com/why-traders-fail-prop-firm-evaluations: +1 / -1 lines
-- DayTraders (firm_sub) https://daytraders.com/how-long-to-pass-prop-firm-evaluation: +6 / -6 lines
-- DayTraders (firm_sub) https://daytraders.com/daytraders-vs-funded-next: +3 / -3 lines
-- DayTraders (firm_sub) https://daytraders.com/prop-firm-account-scaling-explained: +9 / -9 lines
+- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/signature: +23 / -16 lines
+- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/builder: +27 / -27 lines
+- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/rapid: +6 / -6 lines
+- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/rapid-eod: +23 / -16 lines
+- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/pro: +6 / -6 lines
 
-## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 6
-
-### Stablecoin depegs (1)
-- BUCK: Bucket Protocol BUCK Stablecoin at $0.9714, circulating $15,293,012 https://defillama.com/stablecoin/bucket%20protocol%20buck%20stablecoin
-
-### Extreme funding (1)
-- RUNE: funding -220%/yr, open interest $2,000,089 https://app.hyperliquid.xyz/trade/RUNE
+## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 8
 
 ### Audit contest prizes (1)
 - Immunefi: page changed; largest amount in added text $500,000 https://immunefi.com/bug-bounty/
 
-### Governance: incentives / bot programmes (1)
-- morpho: [RFC] Underkeel Grant Request: Open Exit Cost Monitor for Morpho Markets on Base https://forum.morpho.org/t/rfc-underkeel-grant-request-open-exit-cost-monitor-for-morpho-markets-on-base/2534
+### Governance: incentives / bot programmes (4)
+- morpho: [RFC] punkquidity Grant Request: Monthly Morpho Vault Withdrawal Report https://forum.morpho.org/t/rfc-punkquidity-grant-request-monthly-morpho-vault-withdrawal-report/2539
+- morpho: Grant Proposal: Floor, automatic cap cuts for Morpho vaults when a collateral's bridge setup breaks https://forum.morpho.org/t/grant-proposal-floor-automatic-cap-cuts-for-morpho-vaults-when-a-collaterals-bridge-setup-breaks/2537
+- cow: Grant Application - Independently checkable GPv2Order hash and signer recovery https://forum.cow.fi/t/grant-application-independently-checkable-gpv2order-hash-and-signer-recovery/3833
+- cow: Grant Application - GrantScope: Verified Grant Discovery & Funding Transparency for Ethereum and CoW DAO https://forum.cow.fi/t/grant-application-grantscope-verified-grant-discovery-funding-transparency-for-ethereum-and-cow-dao/3832
 
-### Malaysia access / bot-role docs / market-maker programme changes (2)
+### Malaysia access / bot-role docs / market-maker programme changes (3)
+- BNM financial consumer alert list: changed:  https://www.bnm.gov.my/financial-consumer-alert-list
 - Bebop: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Bebop API Docs","colors":{"primary":"#0 https://docs.bebop.xyz/
 - Orderly docs: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Orderly","colors":{"primary":"#aa5cf8", https://orderly.network/docs/home
 
 ### Source health
 - N1 stablecoins: 470
 - N2 Hyperliquid perps: 235
-- N3 CoW payouts (21d): 633 transfers, COW price 0.09226780849999999, $694,752 to 52 recipients
+- N3 CoW payouts (21d): 633 transfers, COW price 0.0967913755, $728,813 to 52 recipients
 - N5 forums answering: 22/23
 - N4 Cantina item keys: allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,entryFee,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url
 - N4 statuses: {'cantina:complete': 144, 'sherlock:FINISHED': 30, 'cantina:live': 1, 'cantina:escalations_ended': 1}
 - N4 contests listed: 30 Sherlock, 146 Cantina
-- N7 derivatives venues (CoinGecko): 100; BTC $58790.8686
+- N7 derivatives venues (CoinGecko): 100; BTC $59213.5
 - N10 wick paper (#389 S2c): 0 fills since 2026-12-01 (179 live perps checked)
 - N10b wick paper (#520 S2c): 0 fills since 2026-12-01
 - N10c minute check: no fills in the last 3 days
@@ -249,8 +228,8 @@ Baseline date: 2026-11-21
 - N17 new-listing hourly bids (#682/#683): 0 fills since 2026-12-01
 - N18 #529 other venues (NF35): starts 2026-12-01
 - N19 #529 on Luno MY (D5): starts 2026-12-01
-- N20 HyperEVM gaps (NF29 S2): trades logged 5726, HL minutes 7804 today
-- N21 Akash GPU (NF41 S2): models 29 today, rows 29
-- N22 DEX new-pool bids (NF42): pools known 448, scored today 0, fills today 0
-- N23 SC alert watch: weekly (Mondays)
+- N20 HyperEVM gaps (NF29 S2): trades logged 8119, HL minutes 7802 today
+- N21 Akash GPU (NF41 S2): models 29 today, rows 58
+- N22 DEX new-pool bids (NF42): pools known 552, scored today 0, fills today 0
+- N23 SC alert watch: 2 watch-term matches; new this check 0
 - N12 Korea listings (#395): 1 logged since start, 0 on Hyperliquid; new today 0

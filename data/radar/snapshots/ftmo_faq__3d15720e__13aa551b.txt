@@ -1,5 +1,5 @@
 O que é o tipo de conta Swing e como funciona? | FTMO.com
-Black Friday: até 30% de Desconto
+Cyber Monday: até 30% de Desconto
 Obtenha Agora
 {
 document.body.classList.toggle('no-scroll', value);

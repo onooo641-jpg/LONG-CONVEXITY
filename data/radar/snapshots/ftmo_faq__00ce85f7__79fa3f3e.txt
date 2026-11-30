@@ -1,5 +1,5 @@
 Các loại tài khoản khác nhau do FTMO cung cấp có gì khác nhau? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

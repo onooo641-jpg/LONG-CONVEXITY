@@ -101,7 +101,7 @@ MATCH
 Th
 ThinkCapital
 4.0
-40% OFF
+50% OFF
 MATCH
 Ma
 Maven
@@ -150,8 +150,8 @@ MATCH
 RZ
 RZR Funded
 4.1
-50% OFF
-MATCHBF
+55% OFF
+MATCHBF55
 In
 Instant Funding
 4.0
@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 12 min ago
+Data updated 3 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,9 +222,9 @@ Promo
 Actions
 Th
 The5ers
-100749
+100799
 4.7
-1452
+1456
 reviews
 United Kingdom, years in operation: 10 10+
 FX, Indices, Metals, Energy, Crypto, Stocks FX
@@ -239,7 +239,7 @@ MATCH
 Firm
 FT
 FTMO
-44455
+44465
 4.5
 220
 reviews
@@ -255,7 +255,7 @@ $400K
 Firm
 Aq
 AquaFunded
-17286
+17317
 4.4
 347
 reviews
@@ -272,7 +272,7 @@ Firm
 4
 Bl
 Blueberry Funded
-26301
+26303
 4.1
 634
 reviews
@@ -290,7 +290,7 @@ Firm
 5
 E8
 E8 Markets
-39359
+39380
 4.8
 498
 reviews
@@ -308,9 +308,9 @@ Firm
 6
 Mo
 Moneta Funded
-1574
+1575
 4.8
-135
+136
 reviews
 Dubai (UAE), years in operation: 1 1
 FX, Indices, Metals, Energy, Crypto FX
@@ -325,7 +325,7 @@ Firm
 7
 To
 Top One Trader
-30428
+30441
 4.4
 240
 reviews
@@ -341,7 +341,7 @@ Firm
 8
 Ma
 Maven
-48353
+48362
 4.2
 804
 reviews
@@ -377,7 +377,7 @@ Firm
 10
 Cr
 Crypto Fund Trader
-39975
+40018
 4.1
 114
 reviews
@@ -412,7 +412,7 @@ Firm
 12
 At
 Atmos Funded
-853
+855
 4.6
 58
 reviews
@@ -430,7 +430,7 @@ Firm
 13
 Le
 Leveraged
-195
+196
 Less than
 20 reviews
 Saint Lucia, years in operation: 1 1
@@ -464,7 +464,7 @@ Firm
 15
 La
 Lark Funding
-4474
+4475
 4.5
 93
 reviews

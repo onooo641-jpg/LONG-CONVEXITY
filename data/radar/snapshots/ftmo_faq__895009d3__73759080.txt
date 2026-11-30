@@ -1,5 +1,5 @@
 Phí tham gia có được hoàn trả không? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

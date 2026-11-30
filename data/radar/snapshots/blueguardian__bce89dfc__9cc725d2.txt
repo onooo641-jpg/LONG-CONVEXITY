@@ -3,7 +3,6 @@ Trading rules | Blue Guardian FAQ
 All accounts | CFDs & Futures Code: BLACK
 35% OFF
 All accounts | CFDs & Futures Code: BLACK
-Markets
 How It Works
 Affiliates
 About
@@ -27,9 +26,6 @@ Trading rules
 What's allowed, what isn't, trading hours and risk rules
 5 article s All CFD Futures
 Applies to: CFD and Futures Prohibited trading strategies Which trading strategies are not allowed on CFD and Futures accounts, including hedging, automation, copy trading, microscalping and martingale. Applies to: CFD and Futures What happens if I break a rule? What happens if you break a rule during an evaluation or on a funded account, manual reviews, and soft vs hard breaches. Applies to: Futures Futures risk management rules Futures risk rules: stop losses, the 5:1 maximum risk-to-reward, consistent sizing and the 2% CME price limit rule. Applies to: CFD and Futures Trading hours and the trading day The 5 PM New York daily reset (rollover) for CFD and Futures, and Futures trading hours including the automatic 4:10 PM close. Applies to: CFD CFD news trading rules When CFD traders can and can't trade high-impact news, the 5-minute window, FOMC events and the full list of affected instruments.
-Markets
-Forex
-Futures
 Company
 About
 How It Works

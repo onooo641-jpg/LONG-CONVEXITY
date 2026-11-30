@@ -6,7 +6,7 @@ FAQs
 >
 Prohibited Trading Practices
 Prohibited Trading Practices
-last update: November 3, 2026
+last update: November 30, 2026
 At The5ers, we seek  genuine individual traders who can bring their own system and strategy applied to multiple market conditions. Those traders will be highly rewarded, and we will be able to assist them along their trading journey. The program is designed to cater to speculative trading strategies.
 However, some trading practices that tend to abuse our system and programs are completely forbidden and are a strict violation of our Terms and Conditions.
 This works both for our evaluation phases and Pro accounts.
@@ -37,7 +37,7 @@ Hedge Arbitrage Trading
 Situation: A trader simultaneously buys and sells the same currency pair on different accounts exploiting temporary pricing inefficiencies
 Reverse Arbitrage Trading
 Account Sharing or Reselling accounts with other individuals or entities
-Situation: A trader sells access to their Pro trading account to another individual or entity, allowing them to trade on their behalf or use the account for their own purposes in exchange for a fee or profit share.
+Situation: A trader sells access to their Pro trading account to another individual or entity, allowing them to trade on their behalf or use the account for their own purposes in exchange for a fee or a share of performance-based rewards.
 Account Management Services “Pass your Challenge” is also prohibited
 Situation: A services to manage other individuals’ challenge accounts, promising to pass the evaluation phase and gain funding on their behalf in exchange for a percentage of the rewards generated.
 Cross-operator coordinated trading, performed alone or in concert with other persons across accounts held with different providers, or proprietary trading firms, for manipulative purposes, for example by simultaneously entering into opposite positions across those accounts.

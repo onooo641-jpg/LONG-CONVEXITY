@@ -1,5 +1,5 @@
 Văn phòng của công ty ở đâu? Làm thế nào có thể liên hệ được với công ty? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

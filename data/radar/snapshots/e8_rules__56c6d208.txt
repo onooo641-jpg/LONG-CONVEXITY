@@ -7,7 +7,7 @@ Products & Rules
 Products
 E8 Signature
 E8 Signature
-Updated over 3 weeks ago
+Updated today
 Table of contents
 What is E8 Signature?
 This is our cheapest 1-Step challenge - designed exclusively for traders who value speed, clarity, softer rules, and control.
@@ -21,7 +21,7 @@ $1,500 Profit Target - $25,000 account
 $3,000 Profit Target - $50,000 account
 $6,000 Profit Target - $100,000 account
 $9,000 Profit Target - $150,000 account
-Unlimited Trading Days - There is no time limit but you need to place and close at least one trade each 60 days.
+Unlimited Trading Days - There is no time limit but you need to place and close at least one trade each 7 days.
 EOD Dynamic drawdown – A moving loss limit based on your highest end-of-day balance. It only updates once per day at market close ( intraday equity swings do not move it) . It locks permanently at the initial balance level.
 ​
 $1,000 EOD - $25,000 account
@@ -30,7 +30,7 @@ $3,000 EOD - $100,000 account
 $4,000 EOD - $150,000 account
 SimFI™ Performance rules
 You will get to the SimFI™ Performance stage once you complete SimFi™ Challenge account by following all rules and reaching the profit target. Users who follow the guardrails and comply with rules and guidelines are eligible to receive 80% of their trading performance and request a payout.
-Unlimited Trading Days – There is no time limit but you need to place and close at least one trade every 60 days.
+Unlimited Trading Days – There is no time limit but you need to place and close at least one trade every 7 days.
 2% Daily pause - A soft daily loss limit based on your starting balance of the day. If your floating or closed loss reaches 2%, trading stops until the next day. Your account is not breached. It simply pauses and resets at midnight
 ​
 ​$500 Daily Pause - $25,000 account
@@ -69,7 +69,7 @@ This determines how many payouts you can request in total from one account. Afte
 ​
 Payout Mechanism:
 ​
-On E8 Signature (futures market), for your current payout, only profit earned during the current cycle is eligible. Meaning Unused profits from previous cycles don't carry over.
+On E8 Signature, for your current payout, only profit earned during the current cycle is eligible. Meaning Unused profits from previous cycles don't carry over.
 Trading Hours and Instruments
 Please note that on E8 Signature accounts, all positions are closed by 23:00 Server time , and trading re-opens at 00:15 Server time.
 ​

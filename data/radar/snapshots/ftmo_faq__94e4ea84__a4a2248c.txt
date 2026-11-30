@@ -1,5 +1,5 @@
 Mối quan hệ pháp lý giữa Nhà giao dịch FTMO và FTMO sau khi ký kết các Điều khoản & Điều kiện của Tài khoản FTMO là gì? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

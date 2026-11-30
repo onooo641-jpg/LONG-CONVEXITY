@@ -1,5 +1,5 @@
 Tôi đã thanh toán cho đơn hàng, khi nào tôi sẽ nhận được tài khoản? | FTMO.com
-Black Friday: giảm đến 30%
+Cyber Monday: giảm đến 30%
 Nhận ngay
 {
 document.body.classList.toggle('no-scroll', value);

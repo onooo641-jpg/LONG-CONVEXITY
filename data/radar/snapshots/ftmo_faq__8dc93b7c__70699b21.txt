@@ -1,5 +1,5 @@
 Combien de temps faut-il pour devenir un FTMO Trader ? | FTMO.com
-Black Friday : jusqu'à 30 % de réduction
+Cyber Monday : jusqu'à 30 % de réduction
 Profitez-en maintenant
 {
 document.body.classList.toggle('no-scroll', value);

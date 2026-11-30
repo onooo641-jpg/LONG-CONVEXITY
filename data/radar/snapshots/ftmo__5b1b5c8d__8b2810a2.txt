@@ -1,5 +1,5 @@
 Úspěšně jsem splnil(a) FTMO Challenge. Co dál? | FTMO.com
-Black Friday: slevy až 30 %
+Cyber Monday: slevy až 30 %
 Uplatnit nyní
 {
 document.body.classList.toggle('no-scroll', value);

@@ -1,5 +1,5 @@
 Which platforms can I use for trading? | FTMO.com
-Black Friday: Up to 30% Off
+Cyber Monday: Up to 30% Off
 Claim Now
 {
 document.body.classList.toggle('no-scroll', value);

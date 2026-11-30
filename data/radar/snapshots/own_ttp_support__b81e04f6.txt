@@ -8,7 +8,7 @@ STOCKS
 Stocks Rules
 Stocks Rules
 Everything that applies to your Stocks account, in one place — what to hit to pass, the limits you can’t breach, and what counts.
-Updated over a week ago
+Updated today
 Table of contents
 These are the rules for your Stocks account. We group them into two types:
 Hard rules — breaking one breaches the account: it fails and is disabled.
@@ -31,7 +31,7 @@ Max Drawdown (trailing EOD, 4%)
 Challenge & Earning
 Hard — Breach
 Daily Pause (2%)
-Challenge & Earning
+Challenge only
 Auto-Pause For The Day
 No Overnight (10-Min Pre-Close Liquidation)
 Challenge & Earning
