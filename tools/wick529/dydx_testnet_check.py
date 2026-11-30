@@ -44,7 +44,11 @@ async def run(out_path, max_orders=330):
         note(step="wallet", address=address)
         node = await NodeClient.connect(TESTNET.node)
         indexer = IndexerClient(TESTNET.rest_indexer)
-        faucet = FaucetClient(TESTNET.faucet_url)
+        import dydx_v4_client.network as netmod
+        note(step="network_config", fields=[a for a in dir(TESTNET) if not a.startswith("_")],
+             module_names=[a for a in dir(netmod) if a.isupper() or "FAUCET" in a.upper()])
+        furl = getattr(TESTNET, "faucet_url", None) or getattr(netmod, "TESTNET_FAUCET", None) or "https://faucet.v4testnet.dydx.exchange"
+        faucet = FaucetClient(furl)
         r = await faucet.fill(address, 0, 2000)
         note(step="faucet", status=getattr(r, "status_code", str(r)[:100]))
         for _ in range(30):
