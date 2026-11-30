@@ -1,9 +1,9 @@
 {
- "started": "2026-11-30T15:24:46Z",
+ "started": "2026-11-30T15:26:32Z",
  "steps": [
   {
    "step": "wallet",
-   "address": "dydx1kywaqmqydlldg4v8r38rew5hlj62tm0ydg0sxv"
+   "address": "dydx1q6tcjdlwumfs6wpt0u58g4zm78zqxqx8ye724k"
   },
   {
    "step": "network_config",
@@ -20,10 +20,45 @@
    ]
   },
   {
-   "step": "error",
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://faucet.v4testnet.dydx.exchange/faucet/tokens'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/tools/wick529/dydx_testnet_check.py\", line 54, in run\n    r = await faucet.fill(address, 0, 2000)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/faucet_client.py\", line 30, in fill\n    return await self.post(uri, body=body, headers=headers or {})\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/indexer/rest/shared/rest.py\", line 36, in post\n    response.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py\", line 763, in raise_for_status\n    raise HTTPStatusError(message, request=request, response=self)\nhttpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://faucet.v4testnet.dydx.exchange/faucet/tokens'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429\n"
+   "step": "faucet",
+   "status": [
+    [
+     15000,
+     202
+    ]
+   ]
+  },
+  {
+   "step": "faucet_native",
+   "status": 202
+  },
+  {
+   "step": "account_on_chain",
+   "after_s": 10
+  },
+  {
+   "step": "funded",
+   "equity": 0.0,
+   "waited_s": 590
+  },
+  {
+   "step": "markets",
+   "active": 54
+  },
+  {
+   "step": "stateful",
+   "accepted": 0,
+   "first_refusal": "code 10001: Opening order would exceed equity tier limit of 0, for subaccount {Owner:dydx1q6tcjdlwumfs6wpt0u58g4zm78zqxqx8ye724k Number:0} with net collateral +0: Subaccount cannot open more orders due to equity tier limit."
+  },
+  {
+   "step": "cancel_stateful",
+   "cancelled": 0
+  },
+  {
+   "step": "short_term",
+   "accepted": 0,
+   "first_refusal": "code 10001: Opening order would exceed equity tier limit of 0, for subaccount {Owner:dydx1q6tcjdlwumfs6wpt0u58g4zm78zqxqx8ye724k Number:0} with net collateral +0: Subaccount cannot open more orders due to equity tier limit."
   }
  ],
- "finished": "2026-11-30T15:24:53Z"
+ "finished": "2026-11-30T15:36:58Z"
 }
