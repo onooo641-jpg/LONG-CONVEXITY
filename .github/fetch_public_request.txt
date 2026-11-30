@@ -1,2 +1,2 @@
-# Batch NF40 Stage 2 session 2
-ubatchnf40s2
+# NF51 Stage 0: Kalshi / Polymarket public data probe
+unf51probe

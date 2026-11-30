@@ -1,0 +1,38 @@
+# PREREG Batch NF51 #784–#786 (2026-11-30): structural edges in prediction markets (analysis only)
+
+**Legal note (Jx decides):**
+- Malaysia has no ruling on prediction markets. Polymarket is not blocked there, but the 1953 Betting / Common Gaming Houses Acts
+  may cover it (untested). Singapore and Thailand block it.
+- This batch only **analyses public data**. Whether to trade is Jx's call. Kalshi is a US-regulated exchange; whether Malaysian
+  residents may use it is also checked in Stage 0.
+
+**Ideas** (structural, someone else pays):
+
+| # | Idea | Who pays | Rule |
+|---|---|---|---|
+| 784 | **Favourite–longshot bias** | longshot buyers overpay for lottery-like contracts | Buy the side priced **≥ $0.90** at the close **7 days** before the market's close; hold to settlement |
+| 785 | **Near-expiry favourite** | the same, at the last day | Buy the side priced **≥ $0.90** at the close **1 day** before the market's close; hold to settlement |
+| 786 | **Longshot sale on the deep tail** | the same | Buy the side priced **≥ $0.97** at 7 days (the most extreme longshots, ≤ 3c, sold) |
+
+**Data:** Kalshi public API (no key).
+- Settled markets with their result; daily candlesticks (`period_interval=1440`) from the live or historical route.
+- **Polymarket's gamma / clob read API** is probed too; used only if it answers GitHub's servers.
+
+**Universe:** settled binary markets with ≥ 3 daily candles before the close, a daily volume > 0 on the entry day, and an entry price
+from the candle's close (yes_bid/yes_ask midpoint if present, else last price).
+
+**Costs:** Kalshi's taker fee ≈ 0.07 × p × (1 − p) per contract, plus a half-spread of 1 cent per contract (harsh case: 2 cents).
+
+**Return:** per $1 staked = (payout − price − fee − half-spread) / (price + fee + half-spread).
+
+**Stages:**
+- **Stage 1 (kill-only):** markets that closed before 2025-01-01. KILL if n ≥ 30 and the mean return ≤ 0.
+- **Stage 2:** 2025-01-01 → latest.
+- **PASS** needs all of:
+  - n ≥ 100;
+  - mean ≥ +0.5% per position (harsh costs);
+  - t ≥ 2;
+  - positive in each event category with ≥ 30 trades (Kalshi `category`);
+  - the worst single loss (a favourite failing) does not take the cumulative return below zero once the 3 best categories are
+    removed. This is a tail check: favourites lose 100% when they fail.
+- **Capacity** (reported): the median daily dollar volume on entry days.

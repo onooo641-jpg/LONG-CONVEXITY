@@ -5620,3 +5620,35 @@ def job_ubatchr16woo():
         if i % 50 == 0:
             print(f"  {i}/{len(smp)} minutes {len(bars)}", flush=True)
     save("batchr16_minutes_woo.parquet", pd.DataFrame(out))
+
+
+def job_unf51probe():
+    """NF51 Stage 0: Kalshi public market-data endpoints (settled markets, candlesticks live/historical, cutoff) and Polymarket read
+    APIs (gamma markets, clob prices-history) from GitHub's servers; Kalshi eligibility text."""
+    import re
+    out = {}
+    base = "https://api.elections.kalshi.com/trade-api/v2"
+    for k, u in {"kalshi_markets_settled": f"{base}/markets?status=settled&limit=5",
+                 "kalshi_cutoff": f"{base}/historical/cutoff",
+                 "kalshi_series": f"{base}/series?limit=5",
+                 "poly_gamma": "https://gamma-api.polymarket.com/markets?closed=true&limit=3",
+                 "poly_clob_hist": "https://clob.polymarket.com/prices-history?market=0&interval=max"}.items():
+        st, d = req(u, None, 30, {"Accept": "application/json"})
+        out[k] = {"status": st, "snippet": (json.dumps(d) if not isinstance(d, str) else d)[:1500] if d is not None else None}
+    try:
+        st, d = req(f"{base}/markets?status=settled&limit=1", None, 30)
+        m = (d or {}).get("markets", [{}])[0]
+        tk, ser = m.get("ticker"), m.get("event_ticker", "").split("-")[0]
+        ct = int(pd.Timestamp(m.get("close_time")).timestamp())
+        for k, u in {"kalshi_candles_live": f"{base}/series/{ser}/markets/{tk}/candlesticks?start_ts={ct - 30 * 86400}&end_ts={ct}&period_interval=1440",
+                     "kalshi_candles_hist": f"{base}/historical/markets/{tk}/candlesticks?start_ts={ct - 30 * 86400}&end_ts={ct}&period_interval=1440"}.items():
+            st, d = req(u, None, 30)
+            out[k] = {"status": st, "snippet": (json.dumps(d) if not isinstance(d, str) else d)[:1500] if d is not None else None}
+    except Exception as e:  # noqa: BLE001
+        out["candle_err"] = str(e)
+    for k, u in {"kalshi_eligibility": "https://help.kalshi.com/en/articles/13823778-international-access",
+                 "kalshi_terms": "https://kalshi.com/docs/kalshi-member-agreement.pdf"}.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
+        out[k] = {"status": st, "len": len(txt), "malaysia": [txt[max(0, m.start() - 300):m.start() + 300] for m in re.finditer("Malaysia", txt)][:3]}
+    save("batchnf51_probe.json", out)
