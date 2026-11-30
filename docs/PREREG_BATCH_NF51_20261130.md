@@ -73,3 +73,11 @@ eligibility page does not mention Malaysia). Kalshi stays a secondary check if t
   - **other:** everything else.
 - The rule and the bars are unchanged.
 - **Order fix (still before scoring):** classes are tried in the order **crypto, politics, macro, sports**, so that "Will X win the election?" is politics, not sports.
+
+## Addendum 3 (2026-11-30, before any scoring): fetch method from the gamma diagnostic (`data/public/batchnf51_gamma_diag.json`)
+- **Limits:** gamma returns at most **100** rows per request and refuses `offset` ≥ ~2,000 (HTTP 422). Server-side `volume_num_min`,
+  `end_date_min` and `end_date_max` work.
+- **Market list:** queried in **weekly end-date windows**, 2022-11-01 → 2026-11-30, with `volume_num_min=100000`, offsets 0..1,900 per
+  window.
+- **Price histories** are fetched in **resumable runs:** each run skips markets already fetched, and the job is re-triggered until all
+  are done. This is a data-collection method only; the universe definition (closed, binary, volume ≥ $100K) is unchanged.

@@ -1,2 +1,2 @@
-# NF51 diagnostic: gamma pagination/filters
-unf51gamma
+# NF51 addendum 3: Polymarket weekly-window market list + resumable histories
+ubatchnf51

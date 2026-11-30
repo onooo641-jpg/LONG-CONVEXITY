@@ -5655,54 +5655,75 @@ def job_unf51probe():
 
 
 def job_ubatchnf51():
-    """NF51: Polymarket closed binary markets with volume >= $100K (gamma, by volume) and daily prices-history of outcome 0."""
-    mk = []
-    for off in range(0, 300000, 500):
-        st, d = None, None
-        for k in range(4):
-            st, d = req(f"https://gamma-api.polymarket.com/markets?closed=true&limit=500&offset={off}", None, 60)
-            if st == 200:
-                break
-            time.sleep(3 * (k + 1))
-        rows = d if isinstance(d, list) else []
-        if not rows:
-            break
-        for m in rows:
-            try:
-                vol = float(m.get("volumeNum") or m.get("volume") or 0)
-            except (TypeError, ValueError):
-                vol = 0.0
-            if vol < 100_000:
-                continue
-            try:
-                toks = json.loads(m.get("clobTokenIds") or "[]")
-                outs = json.loads(m.get("outcomes") or "[]")
-                px = json.loads(m.get("outcomePrices") or "[]")
-            except (TypeError, ValueError):
-                continue
-            if len(toks) != 2 or len(px) != 2:
-                continue
-            tags = m.get("tags") or []
-            mk.append({"id": m.get("id"), "q": (m.get("question") or "")[:200], "token0": toks[0], "out0": outs[0] if outs else None,
-                       "final0": px[0], "final1": px[1], "vol": vol, "end": m.get("endDate"), "closed_time": m.get("closedTime"),
-                       "category": m.get("category") or (tags[0].get("label") if tags and isinstance(tags[0], dict) else None)})
-        time.sleep(0.3)
-    save("batchnf51_markets.parquet", pd.DataFrame(mk))
+    """NF51 (addendum 3): Polymarket closed binary markets with volume >= $100K, listed via weekly end-date windows (gamma caps rows at
+    100 and offset at ~2,000), then daily prices-history of outcome 0, resumable across runs."""
+    mp = OUT / "batchnf51_markets.parquet"
+    hp = OUT / "batchnf51_hist.parquet"
+    if mp.exists() and len(pd.read_parquet(mp)) > 1000:
+        mk = pd.read_parquet(mp).to_dict("records")
+    else:
+        mk, seen = [], set()
+        w = pd.Timestamp("2022-11-01", tz="UTC")
+        while w < pd.Timestamp("2026-11-30", tz="UTC"):
+            w2 = w + pd.Timedelta(days=7)
+            for off in range(0, 2000, 100):
+                q = (f"https://gamma-api.polymarket.com/markets?closed=true&limit=100&offset={off}&volume_num_min=100000"
+                     f"&end_date_min={w.strftime('%Y-%m-%dT%H:%M:%SZ')}&end_date_max={w2.strftime('%Y-%m-%dT%H:%M:%SZ')}")
+                st, d = None, None
+                for k in range(4):
+                    st, d = req(q, None, 60)
+                    if st == 200:
+                        break
+                    time.sleep(3 * (k + 1))
+                rows = d if isinstance(d, list) else []
+                for m in rows:
+                    if m.get("id") in seen:
+                        continue
+                    seen.add(m.get("id"))
+                    try:
+                        toks = json.loads(m.get("clobTokenIds") or "[]")
+                        outs = json.loads(m.get("outcomes") or "[]")
+                        px = json.loads(m.get("outcomePrices") or "[]")
+                    except (TypeError, ValueError):
+                        continue
+                    if len(toks) != 2 or len(px) != 2:
+                        continue
+                    tags = m.get("tags") or []
+                    mk.append({"id": m.get("id"), "q": (m.get("question") or "")[:200], "token0": toks[0], "out0": outs[0] if outs else None,
+                               "final0": px[0], "final1": px[1], "vol": float(m.get("volumeNum") or 0), "end": m.get("endDate"),
+                               "closed_time": m.get("closedTime"),
+                               "category": m.get("category") or (tags[0].get("label") if tags and isinstance(tags[0], dict) else None)})
+                if len(rows) < 100:
+                    break
+                time.sleep(0.2)
+            w = w2
+        save("batchnf51_markets.parquet", pd.DataFrame(mk))
     print(f"  markets with volume >= $100K: {len(mk)}", flush=True)
-    hist = []
-    t_end = time.time() + 160 * 60
-    for i, m in enumerate(mk):
+    hist = pd.read_parquet(hp).to_dict("records") if hp.exists() else []
+    done = {h["id"] for h in hist} | set((json.loads((OUT / "batchnf51_nohist.json").read_text()) if (OUT / "batchnf51_nohist.json").exists() else []))
+    nohist = list(done - {h["id"] for h in hist})
+    t_end = time.time() + 150 * 60
+    todo = [m for m in mk if m["id"] not in done]
+    print(f"  histories to fetch this run: {len(todo)}", flush=True)
+    for i, m in enumerate(todo):
         if time.time() > t_end:
-            print(f"  time cap at {i}", flush=True)
+            print(f"  time cap after {i}; re-trigger to resume", flush=True)
             break
         st, d = req(f"https://clob.polymarket.com/prices-history?market={m['token0']}&interval=max&fidelity=1440", None, 30)
-        for x in (d or {}).get("history", []) if isinstance(d, dict) else []:
-            hist.append({"id": m["id"], "t": int(x["t"]), "p": float(x["p"])})
-        time.sleep(0.25)
-        if i % 500 == 0:
-            print(f"  {i}/{len(mk)} history rows {len(hist)}", flush=True)
+        got = [{"id": m["id"], "t": int(x["t"]), "p": float(x["p"])} for x in ((d or {}).get("history", []) if isinstance(d, dict) else [])]
+        if got:
+            hist += got
+        else:
+            nohist.append(m["id"])
+        time.sleep(0.2)
+        if i % 1000 == 0:
+            print(f"  {i}/{len(todo)}", flush=True)
             save("batchnf51_hist.parquet", pd.DataFrame(hist))
+            (OUT / "batchnf51_nohist.json").write_text(json.dumps(nohist))
     save("batchnf51_hist.parquet", pd.DataFrame(hist))
+    (OUT / "batchnf51_nohist.json").write_text(json.dumps(nohist))
+    left = len([m for m in mk if m["id"] not in ({h["id"] for h in hist} | set(nohist))])
+    print(f"  histories remaining after this run: {left}", flush=True)
 
 
 def job_unf51gamma():
