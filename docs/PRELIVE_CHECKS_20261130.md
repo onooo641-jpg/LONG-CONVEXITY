@@ -55,3 +55,21 @@
 - **Feasible in practice:** an open-source grid market maker on dYdX already uses them (NautilusTrader tutorial).
 - **Unknown:** whether the live config's short-term equity tier (200 orders at $10K) is enforced; the docs say it is not.
   - **Testable on dYdX testnet at no cost,** once Jx creates a throwaway testnet wallet.
+
+## dYdX testnet check (2026-11-30; `tools/wick529/dydx_testnet_check.py`, workflow `dydx_testnet.yml`, report `data/public/dydx_testnet_check.json`)
+**Setup:** each run creates a throwaway wallet in memory (never saved), funds it from dYdX's public testnet faucet, and tries post-only
+bids 50% below market. No real money is involved.
+
+**Validated (runs 5–9):**
+- client v1.1.6: wallet derivation, node connection, signing, and broadcasting **both stateful and short-term post-only orders**;
+- the chain validated the orders and refused them only on collateral grounds: code 10001, "exceed equity tier limit of 0 … net
+  collateral +0";
+- **the equity-tier limit is enforced on SHORT-TERM orders too.** dYdX's docs say short-term tiers are "no longer in effect"; the
+  live chain says otherwise. Planning should therefore use the live config: short-term **200** at $10K–$100K, stateful **100**, so
+  about 300 per $10K+ subaccount.
+
+**Not validated:**
+- the actual counts at the $10K tier. The testnet faucet returned HTTP 202 for USDC but credited only gas tokens (`adv4tnt`);
+  the subaccount stayed at $0 after 10 minutes across five runs, and repeated requests hit HTTP 429.
+- **Stopped here:** this is a faucet limitation, not our code. To finish, fund a testnet subaccount with test USDC through dYdX's
+  testnet web faucet by hand, or measure on mainnet with the first live pilot.
