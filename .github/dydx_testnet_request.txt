@@ -1,1 +1,1 @@
-run 6 (fund to 10K tier)
+run 7 (single faucet call)

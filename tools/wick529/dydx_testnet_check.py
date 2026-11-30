@@ -50,10 +50,14 @@ async def run(out_path, max_orders=330):
         furl = getattr(TESTNET, "faucet_url", None) or getattr(netmod, "TESTNET_FAUCET", None) or "https://faucet.v4testnet.dydx.exchange"
         faucet = FaucetClient(furl)
         sts = []
-        for _ in range(6):  # 6 x 2,000 test USDC -> ~$12K, the $10K-$100K equity tier (the planned $15K account's tier)
-            r = await faucet.fill(address, 0, 2000)
-            sts.append(getattr(r, "status_code", str(r)[:60]))
-            time.sleep(3)
+        for amt in (15000, 2000):  # one larger request (the $10K tier) if the faucet allows it, else 2,000 (the $1K-$10K tier)
+            try:
+                r = await faucet.fill(address, 0, amt)
+                sts.append((amt, getattr(r, "status_code", str(r)[:60])))
+                break
+            except Exception as e:  # noqa: BLE001
+                sts.append((amt, f"{type(e).__name__}: {str(e)[:80]}"))
+                time.sleep(20)
         note(step="faucet", status=sts)
         if hasattr(faucet, "fill_native"):
             try:
@@ -79,7 +83,13 @@ async def run(out_path, max_orders=330):
                 eq = float(((sub or {}).get("subaccount") or {}).get("equity") or 0)
             except Exception:  # noqa: BLE001
                 eq = 0.0
-            if eq >= 10_000:
+            if eq >= 1_000:
+                time.sleep(20)
+                try:
+                    sub = await indexer.account.get_subaccount(address, 0)
+                    eq = float(((sub or {}).get("subaccount") or {}).get("equity") or 0)
+                except Exception:  # noqa: BLE001
+                    pass
                 break
             time.sleep(10)
         note(step="funded", equity=eq, waited_s=10 * k)
