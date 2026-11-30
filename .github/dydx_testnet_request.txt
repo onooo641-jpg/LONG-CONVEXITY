@@ -1,1 +1,1 @@
-run 5 (wait for account)
+run 6 (fund to 10K tier)

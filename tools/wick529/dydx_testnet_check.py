@@ -49,8 +49,12 @@ async def run(out_path, max_orders=330):
              module_names=[a for a in dir(netmod) if a.isupper() or "FAUCET" in a.upper()])
         furl = getattr(TESTNET, "faucet_url", None) or getattr(netmod, "TESTNET_FAUCET", None) or "https://faucet.v4testnet.dydx.exchange"
         faucet = FaucetClient(furl)
-        r = await faucet.fill(address, 0, 2000)
-        note(step="faucet", status=getattr(r, "status_code", str(r)[:100]))
+        sts = []
+        for _ in range(6):  # 6 x 2,000 test USDC -> ~$12K, the $10K-$100K equity tier (the planned $15K account's tier)
+            r = await faucet.fill(address, 0, 2000)
+            sts.append(getattr(r, "status_code", str(r)[:60]))
+            time.sleep(3)
+        note(step="faucet", status=sts)
         if hasattr(faucet, "fill_native"):
             try:
                 rn = await faucet.fill_native(address)
@@ -68,16 +72,17 @@ async def run(out_path, max_orders=330):
         if acct is None:
             note(step="account_on_chain", error="not found after 6 minutes")
             raise RuntimeError("faucet funds did not arrive")
-        for _ in range(30):
-            time.sleep(4)
+        eq = 0.0
+        for k in range(60):  # wait up to ~10 minutes for the subaccount's USDC (net collateral)
             try:
                 sub = await indexer.account.get_subaccount(address, 0)
                 eq = float(((sub or {}).get("subaccount") or {}).get("equity") or 0)
-                if eq > 0:
-                    note(step="funded", equity=eq)
-                    break
             except Exception:  # noqa: BLE001
-                continue
+                eq = 0.0
+            if eq >= 10_000:
+                break
+            time.sleep(10)
+        note(step="funded", equity=eq, waited_s=10 * k)
         wallet = await Wallet.from_mnemonic(node, mn, address)
         mk = (await indexer.markets.get_perpetual_markets()).get("markets", {})
         names = [k for k, v in mk.items() if v.get("status") == "ACTIVE"][:200]
