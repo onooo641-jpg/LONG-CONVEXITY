@@ -1,0 +1,3 @@
+=== unf51gamma
+  wrote batchnf51_gamma_diag.json: 3142 bytes
+=== unf51gamma done in 18s  ok 0 fail 0
