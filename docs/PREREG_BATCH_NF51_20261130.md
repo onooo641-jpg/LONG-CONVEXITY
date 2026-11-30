@@ -36,3 +36,27 @@ from the candle's close (yes_bid/yes_ask midpoint if present, else last price).
   - the worst single loss (a favourite failing) does not take the cumulative return below zero once the 3 best categories are
     removed. This is a tail check: favourites lose 100% when they fail.
 - **Capacity** (reported): the median daily dollar volume on entry days.
+
+## Stage 0 result and addendum 1 (2026-11-30; `data/public/batchnf51_probe.json`; no prices analysed)
+**Both read APIs answer GitHub's servers:**
+- Kalshi: settled markets, series and cutoff; the historical candle route returned 404 for the probe ticker.
+- **Polymarket:** `gamma-api` markets and `clob` prices-history.
+
+**Primary data switches to Polymarket,** because it is the venue relevant to Jx (Kalshi is a US-regulated exchange, and its
+eligibility page does not mention Malaysia). Kalshi stays a secondary check if time allows.
+
+**Polymarket universe:**
+- Closed binary markets from gamma (`closed=true`), ordered by volume, with **volume ≥ $100,000**.
+- Daily price history of the first outcome token (`prices-history`, fidelity 1 day).
+- Result = the final `outcomePrices` (1 or 0). Markets not resolving cleanly to 1/0 are excluded.
+
+**Early-resolution trap (fixed before data):**
+- Markets often resolve before their end date; "by date X" markets resolve YES early.
+- Entry is therefore measured **from the last price point** (the actual end of trading), not from `endDate`. Measuring from
+  `endDate` would silently drop early YES resolutions.
+- #784 and #786 enter at the last point − 7 days; #785 at the last point − 1 day.
+
+**Costs:** Polymarket charges no trading fee on most markets. Use a half-spread of **1 cent** (harsh case: **2 cents**) plus
+0.1% slippage.
+
+**Category:** gamma's `category` or the first tag. The rest of the rule and the bars are unchanged.

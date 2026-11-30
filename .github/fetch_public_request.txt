@@ -1,2 +1,2 @@
-# NF51 Stage 0: Kalshi / Polymarket public data probe
-unf51probe
+# NF51: Polymarket closed markets (vol >= 100K) + daily price history
+ubatchnf51

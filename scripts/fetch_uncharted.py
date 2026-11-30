@@ -5652,3 +5652,53 @@ def job_unf51probe():
         txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
         out[k] = {"status": st, "len": len(txt), "malaysia": [txt[max(0, m.start() - 300):m.start() + 300] for m in re.finditer("Malaysia", txt)][:3]}
     save("batchnf51_probe.json", out)
+
+
+def job_ubatchnf51():
+    """NF51: Polymarket closed binary markets with volume >= $100K (gamma, by volume) and daily prices-history of outcome 0."""
+    mk = []
+    for off in range(0, 40000, 500):
+        st, d = req(f"https://gamma-api.polymarket.com/markets?closed=true&limit=500&offset={off}&order=volumeNum&ascending=false", None, 60)
+        rows = d if isinstance(d, list) else []
+        if not rows:
+            break
+        stop = False
+        for m in rows:
+            try:
+                vol = float(m.get("volumeNum") or m.get("volume") or 0)
+            except (TypeError, ValueError):
+                vol = 0.0
+            if vol < 100_000:
+                stop = True
+                continue
+            try:
+                toks = json.loads(m.get("clobTokenIds") or "[]")
+                outs = json.loads(m.get("outcomes") or "[]")
+                px = json.loads(m.get("outcomePrices") or "[]")
+            except (TypeError, ValueError):
+                continue
+            if len(toks) != 2 or len(px) != 2:
+                continue
+            tags = m.get("tags") or []
+            mk.append({"id": m.get("id"), "q": (m.get("question") or "")[:200], "token0": toks[0], "out0": outs[0] if outs else None,
+                       "final0": px[0], "final1": px[1], "vol": vol, "end": m.get("endDate"), "closed_time": m.get("closedTime"),
+                       "category": m.get("category") or (tags[0].get("label") if tags and isinstance(tags[0], dict) else None)})
+        if stop:
+            break
+        time.sleep(0.3)
+    save("batchnf51_markets.parquet", pd.DataFrame(mk))
+    print(f"  markets with volume >= $100K: {len(mk)}", flush=True)
+    hist = []
+    t_end = time.time() + 160 * 60
+    for i, m in enumerate(mk):
+        if time.time() > t_end:
+            print(f"  time cap at {i}", flush=True)
+            break
+        st, d = req(f"https://clob.polymarket.com/prices-history?market={m['token0']}&interval=max&fidelity=1440", None, 30)
+        for x in (d or {}).get("history", []) if isinstance(d, dict) else []:
+            hist.append({"id": m["id"], "t": int(x["t"]), "p": float(x["p"])})
+        time.sleep(0.25)
+        if i % 500 == 0:
+            print(f"  {i}/{len(mk)} history rows {len(hist)}", flush=True)
+            save("batchnf51_hist.parquet", pd.DataFrame(hist))
+    save("batchnf51_hist.parquet", pd.DataFrame(hist))

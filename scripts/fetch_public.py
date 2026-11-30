@@ -2347,6 +2347,16 @@ def job_unf51probe():
 
 JOBS["unf51probe"] = job_unf51probe
 
+
+def job_ubatchnf51():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ubatchnf51 as _j
+    _j()
+
+
+JOBS["ubatchnf51"] = job_ubatchnf51
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))
