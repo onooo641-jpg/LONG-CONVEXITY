@@ -29,3 +29,25 @@
    - **Needs:** a throwaway testnet wallet created by Jx, with its key kept on Jx's machine only.
 2. **Funding path:** $50 in, then out (Luno ERC-20 USDC → dYdX/HL → back). You do this.
 3. **Venue risk** (hack or freeze): cannot be validated. Mitigate by starting with a $5K pot and splitting it across venues.
+
+## Lucid payouts to Malaysia (official help article "Payout Methods", fetched 2026-11-30, `data/public/lucid_payout_pages.json`)
+- **Methods:**
+  - **WorkMarket by ADP:** U.S. **and international**; bank transfer **or PayPal**; "as early as the next business day".
+  - **Crypto** for international traders: **BTC, ETH, LTC, USDT, USDC**.
+  - Plaid (U.S. only) and Echlon (UK / DE / ES only) do not apply.
+  - Payouts average "about 15 minutes once approved". The page states **no Lucid-side fee**.
+- **Best route for Jx:** USDC payout → Luno Malaysia (Jx confirmed Luno uses ERC-20 for USDC) → MYR.
+  - Costs: network gas plus Luno's MYR spread.
+  - **Check before the first payout:** that Luno accepts ERC-20 USDC *deposits*, and the network Lucid sends on.
+- **Compared with Topstep** (wire only, $30, 5–10 days), Lucid is cheaper and faster for a Malaysian trader.
+- Malaysia eligibility was already verified from Lucid's official restricted list (2026-10-08), and Lucid's help centre states that
+  bots are allowed.
+
+## dYdX short-term orders (the 300-order route for #529; research only)
+- **How they work** (dYdX help 166985 and the docs' "short term vs stateful"):
+  - good-til-block of at most **current + 20 blocks (~30 s)**, so the bot must re-place them continuously;
+  - held in validator memory, so they **do not survive a network restart**;
+  - rate limit 4,000 short-term orders + cancels per 5 blocks per account (live chain config, R12 addendum).
+- **Feasible in practice:** an open-source grid market maker on dYdX already uses them (NautilusTrader tutorial).
+- **Unknown:** whether the live config's short-term equity tier (200 orders at $10K) is enforced; the docs say it is not.
+  - **Testable on dYdX testnet at no cost,** once Jx creates a throwaway testnet wallet.
