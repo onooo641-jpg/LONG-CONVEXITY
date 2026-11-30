@@ -5920,3 +5920,17 @@ def job_unf55hist():
         if i % 500 == 0:
             print(f"  {i}/{len(sel)}", flush=True)
     save("batchnf51_hist.parquet", pd.concat([hist, pd.DataFrame(rows)], ignore_index=True))
+
+
+def job_ulucidpay():
+    """Lucid payout-method and payout-policy pages (text) for the pre-live checks."""
+    import re
+    pages = {"payout_methods": "https://support.lucidtrading.com/en/articles/12890325-payout-methods",
+             "faq": "https://lucidtrading.com/faq/"}
+    out = {}
+    for k, u in pages.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = d if isinstance(d, str) else ""
+        txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", txt, flags=re.S)
+        out[k] = {"status": st, "url": u, "text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt))[:20000]}
+    save("lucid_payout_pages.json", out)

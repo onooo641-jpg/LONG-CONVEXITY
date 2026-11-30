@@ -1,2 +1,2 @@
-# NF55 targeted: histories for BTC/ETH threshold markets
-unf55hist
+# Lucid payout pages
+ulucidpay

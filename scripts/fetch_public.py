@@ -2407,6 +2407,16 @@ def job_unf55hist():
 
 JOBS["unf55hist"] = job_unf55hist
 
+
+def job_ulucidpay():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ulucidpay as _j
+    _j()
+
+
+JOBS["ulucidpay"] = job_ulucidpay
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))
