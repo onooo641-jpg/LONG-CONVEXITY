@@ -5443,3 +5443,37 @@ def job_unf49edgex():
     txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
     hits = [txt[max(0, m.start() - 400):m.start() + 600] for m in re.finditer(r"restrict|prohibit|jurisdiction|sanction|Malaysia", txt, re.I)][:12]
     save("batchnf49_edgex_terms.json", {"status": st, "len": len(txt), "hits": hits, "head": txt[:3000]})
+
+
+def job_unf50probe():
+    """NF50 Stage 0: SC Malaysia investor-alert names (OpenSanctions mirror), terms pages, and public perp market lists + one daily
+    candle request per venue (Kraken Futures, BitMEX, Bitfinex, WOO X)."""
+    import re
+    out = {}
+    st, d = req("https://data.opensanctions.org/datasets/latest/my_investor_alert_list/targets.simple.csv", None, 60, {"Accept": "text/csv"})
+    names = d if isinstance(d, str) else ""
+    out["sc_csv"] = {"status": st, "rows": names.count("\n")}
+    for v in ("kraken", "bitmex", "bitfinex", "woo", "deribit", "coinbase", "bybit", "okx", "binance", "kucoin", "bitget", "mexc", "gate.io",
+              "phemex", "bingx", "hyperliquid", "dydx", "paradex", "luno"):
+        hits = [ln[:200] for ln in names.splitlines() if re.search(rf"\b{re.escape(v)}\b", ln, re.I)]
+        out[f"sc:{v}"] = hits[:5]
+    for k, u in {"kraken_terms": "https://www.kraken.com/legal", "kraken_geo": "https://support.kraken.com/hc/en-us/articles/360001368823",
+                 "bitmex_terms": "https://www.bitmex.com/terms", "bitfinex_terms": "https://www.bitfinex.com/legal/general/terms",
+                 "woo_terms": "https://woox.io/terms"}.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
+        out[k] = {"status": st, "len": len(txt), "malaysia": [txt[max(0, m.start() - 300):m.start() + 300] for m in re.finditer("Malaysia", txt)][:3]}
+    probes = {
+        "kraken_instruments": "https://futures.kraken.com/derivatives/api/v3/instruments",
+        "kraken_chart": "https://futures.kraken.com/api/charts/v1/trade/PF_XBTUSD/1d?from=1672531200",
+        "bitmex_instruments": "https://www.bitmex.com/api/v1/instrument/active",
+        "bitmex_bucket": "https://www.bitmex.com/api/v1/trade/bucketed?binSize=1d&symbol=XBTUSD&count=5&reverse=true",
+        "bitfinex_conf": "https://api-pub.bitfinex.com/v2/conf/pub:list:pair:futures",
+        "bitfinex_candles": "https://api-pub.bitfinex.com/v2/candles/trade:1D:tBTCF0:USTF0/hist?limit=5",
+        "woo_info": "https://api.woox.io/v1/public/info",
+        "woo_kline": "https://api-pub.woo.org/v1/hist/kline?symbol=PERP_BTC_USDT&type=1d&start_time=1672531200000",
+    }
+    for k, u in probes.items():
+        st, d = req(u, None, 30, {"Accept": "application/json"})
+        out[k] = {"status": st, "snippet": (json.dumps(d) if not isinstance(d, str) else d)[:800] if d is not None else None}
+    save("batchnf50_probe.json", out)

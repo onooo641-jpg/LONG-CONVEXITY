@@ -1,2 +1,2 @@
-# NF49: edgeX daily klines by contractId + terms
-unf49edgex
+# NF50 Stage 0: SC list, terms, CEX perp data probes
+unf50probe
