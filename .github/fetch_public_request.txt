@@ -1,2 +1,2 @@
-# NF51: Polymarket closed markets (vol >= 100K) + daily price history
+# NF51 addendum 2: Polymarket all closed markets (vol >= 100K) + history
 ubatchnf51

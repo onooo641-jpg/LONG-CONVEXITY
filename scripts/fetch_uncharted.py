@@ -5657,19 +5657,22 @@ def job_unf51probe():
 def job_ubatchnf51():
     """NF51: Polymarket closed binary markets with volume >= $100K (gamma, by volume) and daily prices-history of outcome 0."""
     mk = []
-    for off in range(0, 40000, 500):
-        st, d = req(f"https://gamma-api.polymarket.com/markets?closed=true&limit=500&offset={off}&order=volumeNum&ascending=false", None, 60)
+    for off in range(0, 300000, 500):
+        st, d = None, None
+        for k in range(4):
+            st, d = req(f"https://gamma-api.polymarket.com/markets?closed=true&limit=500&offset={off}", None, 60)
+            if st == 200:
+                break
+            time.sleep(3 * (k + 1))
         rows = d if isinstance(d, list) else []
         if not rows:
             break
-        stop = False
         for m in rows:
             try:
                 vol = float(m.get("volumeNum") or m.get("volume") or 0)
             except (TypeError, ValueError):
                 vol = 0.0
             if vol < 100_000:
-                stop = True
                 continue
             try:
                 toks = json.loads(m.get("clobTokenIds") or "[]")
@@ -5683,8 +5686,6 @@ def job_ubatchnf51():
             mk.append({"id": m.get("id"), "q": (m.get("question") or "")[:200], "token0": toks[0], "out0": outs[0] if outs else None,
                        "final0": px[0], "final1": px[1], "vol": vol, "end": m.get("endDate"), "closed_time": m.get("closedTime"),
                        "category": m.get("category") or (tags[0].get("label") if tags and isinstance(tags[0], dict) else None)})
-        if stop:
-            break
         time.sleep(0.3)
     save("batchnf51_markets.parquet", pd.DataFrame(mk))
     print(f"  markets with volume >= $100K: {len(mk)}", flush=True)

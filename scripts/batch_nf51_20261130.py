@@ -16,6 +16,23 @@ IDEAS = {784: ("favourite >= 0.90, 7 days before the end of trading", 7, 0.90),
          786: ("deep favourite >= 0.97, 7 days before the end of trading", 7, 0.97)}
 
 
+CATS = [("crypto", r"bitcoin|\bbtc\b|ethereum|\beth\b|solana|\bsol\b|\bxrp\b|\bdoge|crypto|token|\bcoin"),
+        ("politics", r"election|president|trump|biden|harris|senate|congress|governor|prime minister|parliament|\bvote|\bpoll"),
+        ("macro", r"\bfed\b|\brate|inflation|\bcpi\b|\bgdp\b|recession|unemployment"),
+        ("sports", r"\bvs\.?\b|\bnba\b|\bnfl\b|\bnhl\b|\bmlb\b|\bufc\b|premier league|champions league|\bmatch\b|\bgame\b|win the|grand prix|\bopen\b")]
+
+
+def category(given, q):
+    """Addendum 2: gamma category if present, else keyword classes on the question (first match in the registered order)."""
+    if given:
+        return str(given)
+    import re
+    for name, pat in CATS:
+        if re.search(pat, str(q or ""), re.I):
+            return name
+    return "other"
+
+
 def resolved(x):
     try:
         v = float(x)
@@ -48,7 +65,7 @@ def trades(mk, hist, days, thr, half_spread):
         else:
             continue
         cost = min(price + half_spread + SLIP * price, 0.999)
-        out.append({"id": m.id, "end": pd.Timestamp(int(last[m.id]), unit="s", tz="UTC"), "category": m.category or "none",
+        out.append({"id": m.id, "end": pd.Timestamp(int(last[m.id]), unit="s", tz="UTC"), "category": category(m.category, m.q),
                     "price": price, "win": win, "ret": (win - cost) / cost, "vol": m.vol})
     return pd.DataFrame(out, columns=["id", "end", "category", "price", "win", "ret", "vol"])
 

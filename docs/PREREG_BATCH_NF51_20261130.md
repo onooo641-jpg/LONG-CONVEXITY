@@ -60,3 +60,16 @@ eligibility page does not mention Malaysia). Kalshi stays a secondary check if t
 0.1% slippage.
 
 **Category:** gamma's `category` or the first tag. The rest of the rule and the bars are unchanged.
+
+## Addendum 2 (2026-11-30, after the first fetch, before any scoring)
+- **Pagination:** gamma ignored `order=volumeNum`, so the job's "stop at the first market under $100K" ended after one page (500
+  markets). Fix: page through **all** closed markets (until an empty page, up to offset 300,000), keeping those with volume ≥ $100K.
+- **Category:** gamma's `category` is missing for almost all markets. Fallback, applied in this order (case-insensitive keywords in
+  the question):
+  - **crypto:** bitcoin, btc, ethereum, eth, solana, sol, xrp, doge, crypto, token, coin;
+  - **sports:** vs, vs., nba, nfl, nhl, mlb, ufc, premier league, champions league, match, game, win the, grand prix, open;
+  - **politics:** election, president, trump, biden, harris, senate, congress, governor, prime minister, parliament, vote, poll;
+  - **macro:** fed, rate, inflation, cpi, gdp, recession, unemployment;
+  - **other:** everything else.
+- The rule and the bars are unchanged.
+- **Order fix (still before scoring):** classes are tried in the order **crypto, politics, macro, sports**, so that "Will X win the election?" is politics, not sports.
