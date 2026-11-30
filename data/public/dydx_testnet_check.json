@@ -1,9 +1,9 @@
 {
- "started": "2026-11-30T15:17:18Z",
+ "started": "2026-11-30T15:20:53Z",
  "steps": [
   {
    "step": "wallet",
-   "address": "dydx1lczhgnjd89d3t790mfrpn3m40ak0szwhznnulz"
+   "address": "dydx1vqa3v5zjn496vycs067p0797r6jddj7hww2m98"
   },
   {
    "step": "network_config",
@@ -24,10 +24,31 @@
    "status": 202
   },
   {
-   "step": "error",
-   "error": "_InactiveRpcError: <_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.NOT_FOUND\n\tdetails = \"account dydx1lczhgnjd89d3t790mfrpn3m40ak0szwhznnulz not found\"\n\tdebug_error_string = \"NOT_FOUND:account dydx1lczhgnjd89d3t790mfrpn3m40ak0szwhznnulz not found\"\n>",
-   "trace": "back (most recent call last):\n  File \"/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/tools/wick529/dydx_testnet_check.py\", line 64, in run\n    wallet = await Wallet.from_mnemonic(node, mn, address)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/wallet.py\", line 24, in from_mnemonic\n    account = await node.get_account(address)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/dydx_v4_client/node/client.py\", line 223, in get_account\n    response = auth.QueryStub(self.channel).Account(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_channel.py\", line 1168, in __call__\n    return _end_unary_response_blocking(state, call, False, None)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_channel.py\", line 999, in _end_unary_response_blocking\n    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ngrpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.NOT_FOUND\n\tdetails = \"account dydx1lczhgnjd89d3t790mfrpn3m40ak0szwhznnulz not found\"\n\tdebug_error_string = \"NOT_FOUND:account dydx1lczhgnjd89d3t790mfrpn3m40ak0szwhznnulz not found\"\n>\n"
+   "step": "faucet_native",
+   "status": 202
+  },
+  {
+   "step": "account_on_chain",
+   "after_s": 10
+  },
+  {
+   "step": "markets",
+   "active": 54
+  },
+  {
+   "step": "stateful",
+   "accepted": 0,
+   "first_refusal": "code 10001: Opening order would exceed equity tier limit of 0, for subaccount {Owner:dydx1vqa3v5zjn496vycs067p0797r6jddj7hww2m98 Number:0} with net collateral +0: Subaccount cannot open more orders due to equity tier limit."
+  },
+  {
+   "step": "cancel_stateful",
+   "cancelled": 0
+  },
+  {
+   "step": "short_term",
+   "accepted": 0,
+   "first_refusal": "code 10001: Opening order would exceed equity tier limit of 0, for subaccount {Owner:dydx1vqa3v5zjn496vycs067p0797r6jddj7hww2m98 Number:0} with net collateral +0: Subaccount cannot open more orders due to equity tier limit."
   }
  ],
- "finished": "2026-11-30T15:19:29Z"
+ "finished": "2026-11-30T15:23:14Z"
 }
