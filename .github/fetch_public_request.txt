@@ -1,2 +1,2 @@
-# NF50 Stage 0: SC list, terms, CEX perp data probes
-unf50probe
+# NF50: Kraken Futures / Bitfinex / WOO X daily perps + terms + SC exact names
+unf50data

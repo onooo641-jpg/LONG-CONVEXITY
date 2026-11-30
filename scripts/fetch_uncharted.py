@@ -5477,3 +5477,58 @@ def job_unf50probe():
         st, d = req(u, None, 30, {"Accept": "application/json"})
         out[k] = {"status": st, "snippet": (json.dumps(d) if not isinstance(d, str) else d)[:800] if d is not None else None}
     save("batchnf50_probe.json", out)
+
+
+def job_unf50data():
+    """NF50: daily candles for every USD perp on Kraken Futures (PF_*), Bitfinex (*F0:USTF0) and WOO X (PERP_*_USDT), plus alternate
+    terms URLs and the SC 'Payward'/'iFinex' legal-entity search."""
+    import re
+    rows, info = [], {}
+    st, d = req("https://data.opensanctions.org/datasets/latest/my_investor_alert_list/targets.simple.csv", None, 60, {"Accept": "text/csv"})
+    names = d if isinstance(d, str) else ""
+    info["sc_exact"] = {v: [ln[:160] for ln in names.splitlines() if re.search(rf'"{v}"', ln, re.I)][:3]
+                        for v in ("Kraken", "Payward", "Bitfinex", "iFinex", "WOO X", "WOO", "BitMEX")}
+    for k, u in {"bitfinex_terms": "https://www.bitfinex.com/legal/terms", "bitfinex_terms2": "https://www.bitfinex.com/terms",
+                 "woo_terms2": "https://support.woox.io/hc/en-001/articles/4404611795353", "woo_terms3": "https://woox.io/en/terms-of-service"}.items():
+        st, d = req(u, None, 30, {"Accept": "text/html"})
+        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
+        info[k] = {"status": st, "len": len(txt), "malaysia": [txt[max(0, m.start() - 300):m.start() + 300] for m in re.finditer("Malaysia", txt)][:3],
+                   "restricted": [txt[max(0, m.start() - 200):m.start() + 600] for m in re.finditer(r"restricted (jurisdiction|countr|territor)", txt, re.I)][:2]}
+    _, ins = req("https://futures.kraken.com/derivatives/api/v3/instruments", None, 30)
+    syms = [i["symbol"] for i in (ins or {}).get("instruments", []) if str(i.get("symbol", "")).startswith("PF_")]
+    for s in syms:
+        _, c = req(f"https://futures.kraken.com/api/charts/v1/trade/{s}/1d?from=1640995200", None, 30)
+        for x in (c or {}).get("candles", []) if isinstance(c, dict) else []:
+            rows.append({"venue": "kraken", "coin": s, "t": int(x["time"]) // 1000, "o": float(x["open"]), "h": float(x["high"]),
+                         "l": float(x["low"]), "c": float(x["close"]), "v_base": float(x["volume"])})
+        time.sleep(0.3)
+    _, conf = req("https://api-pub.bitfinex.com/v2/conf/pub:list:pair:futures", None, 30)
+    pairs = [p for p in ((conf or [[]])[0] if isinstance(conf, list) else []) if p.endswith("F0:USTF0")]
+    for p in pairs:
+        _, c = req(f"https://api-pub.bitfinex.com/v2/candles/trade:1D:t{p}/hist?limit=10000&sort=1", None, 30)
+        for x in c if isinstance(c, list) else []:
+            if isinstance(x, list) and len(x) >= 6:
+                rows.append({"venue": "bitfinex", "coin": p, "t": int(x[0]) // 1000, "o": float(x[1]), "c": float(x[2]), "h": float(x[3]),
+                             "l": float(x[4]), "v_base": float(x[5])})
+        time.sleep(1.2)
+    _, wi = req("https://api.woox.io/v1/public/info", None, 30)
+    wsyms = [r["symbol"] for r in (wi or {}).get("rows", []) if str(r.get("symbol", "")).startswith("PERP_")]
+    for s in wsyms:
+        start = 1640995200000
+        for _ in range(12):
+            _, c = req(f"https://api-pub.woo.org/v1/hist/kline?symbol={s}&type=1d&start_time={start}", None, 30)
+            rr = (((c or {}).get("data") or {}).get("rows") or []) if isinstance(c, dict) else []
+            if not rr:
+                break
+            for x in rr:
+                rows.append({"venue": "woo", "coin": s, "t": int(x["start_timestamp"]) // 1000, "o": float(x["open"]), "h": float(x["high"]),
+                             "l": float(x["low"]), "c": float(x["close"]), "v_base": float(x["volume"]), "v_usd": float(x.get("amount") or 0)})
+            nxt = max(int(x["start_timestamp"]) for x in rr) + 86_400_000
+            if nxt <= start or len(rr) < 100:
+                break
+            start = nxt
+            time.sleep(0.3)
+        time.sleep(0.3)
+    info["counts"] = {"kraken_syms": len(syms), "bitfinex_pairs": len(pairs), "woo_perps": len(wsyms)}
+    save("batchnf50_1d.parquet", pd.DataFrame(rows))
+    save("batchnf50_stage0b.json", info)

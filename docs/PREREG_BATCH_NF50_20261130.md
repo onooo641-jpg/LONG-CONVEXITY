@@ -25,3 +25,22 @@ for the record only.
 - **durability:** no calendar year with ≥ 20 harsh fills has a mean below −1%.
 
 A pass goes to a forward log and a minute-level check before money.
+
+## Stage 0 result and addendum 1 (2026-11-30; `data/public/batchnf50_probe.json`; no price analysed yet)
+- **(a) SC alert list:** 1,930 rows.
+  - No hits for BitMEX, Bitfinex, WOO X, Deribit, Coinbase, Bybit, OKX, Gate, Phemex, dYdX or Paradex.
+  - Hits for Binance, KuCoin, Bitget, MEXC, BingX and Hyperliquid.
+  - **"Global Kraken"** for Kraken.
+  - **"Luno Trader", "Luno Gold Trader" and "Luno Malaysia01 (Telegram Group)"** for Luno, which is itself SC-registered.
+- **Rule fix (mechanical, before any price analysis):** the Luno hits show the list names **impostor entities** built around real brands.
+  - A venue now fails (a) only if the list names its **exact brand or legal entity**: "Kraken" or "Payward" for Kraken, "BitMEX",
+    "Bitfinex" or "iFinex", "WOO X" or "WOO".
+  - "Global Kraken" is not an exact match, so Kraken **passes (a)**. A separate legal-entity search for "Payward" runs in the next job.
+- **(b) Terms:**
+  - **Kraken's** legal page and restricted-geographies article do not mention Malaysia → passes.
+  - **BitMEX's** terms are script-rendered.
+  - **Bitfinex's** terms URL returned 404, and **WOO X's** page is script-rendered. Alternate URLs are fetched next; a venue whose
+    restriction list cannot be read stays **unconfirmed** and fails (b).
+- **(c) Data:**
+  - **BitMEX returns HTTP 403 to GitHub's servers → dropped** (no workaround).
+  - Kraken Futures (charts API from 2022), Bitfinex (candles hist) and WOO X (hist kline) all answer.
