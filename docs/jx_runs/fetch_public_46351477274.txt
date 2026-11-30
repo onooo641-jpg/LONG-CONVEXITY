@@ -1,0 +1,4 @@
+=== unf50data
+  wrote batchnf50_1d.parquet: 419385 rows
+  wrote batchnf50_stage0b.json: 495 bytes
+=== unf50data done in 1348s  ok 0 fail 0
