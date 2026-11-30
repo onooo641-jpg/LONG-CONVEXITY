@@ -5583,3 +5583,41 @@ def job_ubatchr16():
             print(f"  {i}/{len(smp)}", flush=True)
             save("batchr16_minutes.parquet", pd.DataFrame(out))
     save("batchr16_minutes.parquet", pd.DataFrame(out))
+
+
+
+def job_ubatchr16woo():
+    """R16 addendum 1: WOO X 1-minute candles re-fetched paging backwards over each sampled fill's UTC day."""
+    smp = pd.read_csv(OUT / "batchr16_sample.csv")
+    smp = smp[smp["venue"] == "woo"]
+    out = []
+    for i, r in enumerate(smp.itertuples(index=False)):
+        t0 = int(pd.Timestamp(r.day, tz="UTC").timestamp() * 1000)
+        t1 = t0 + 86_400_000
+        bars, end = {}, t1
+        for _ in range(8):
+            st, d = None, None
+            for k in range(4):
+                st, d = req(f"https://api-pub.woo.org/v1/hist/kline?symbol={r.coin}&type=1m&start_time={t0}&end_time={end}", None, 30)
+                if st == 200:
+                    break
+                time.sleep(3 * (k + 1))
+            rr = (((d or {}).get("data") or {}).get("rows") or []) if isinstance(d, dict) else []
+            rr = [x for x in rr if t0 <= int(x["start_timestamp"]) < t1]
+            new = [x for x in rr if int(x["start_timestamp"]) not in bars]
+            for x in rr:
+                bars[int(x["start_timestamp"])] = (float(x["low"]), float(x.get("amount") or 0))
+            if not new:
+                break
+            earliest = min(int(x["start_timestamp"]) for x in rr)
+            if earliest <= t0:
+                break
+            end = earliest
+            time.sleep(0.3)
+        lows = [b[0] for b in bars.values() if b[0] > 0]
+        out.append({"venue": "woo", "coin": r.coin, "day": r.day, "minutes": len(bars), "min_low": min(lows) if lows else None,
+                    "vol_below_usd": sum(b[1] for b in bars.values() if 0 < b[0] <= r.px),
+                    "minutes_through": sum(1 for b in bars.values() if 0 < b[0] <= r.px * 0.995)})
+        if i % 50 == 0:
+            print(f"  {i}/{len(smp)} minutes {len(bars)}", flush=True)
+    save("batchr16_minutes_woo.parquet", pd.DataFrame(out))

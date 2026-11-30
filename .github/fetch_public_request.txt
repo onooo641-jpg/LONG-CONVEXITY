@@ -1,2 +1,2 @@
-# R16: minute-level check of NF50 WOO X / Bitfinex fills
-ubatchr16
+# R16 addendum 1: WOO X minutes re-fetched paging backwards
+ubatchr16woo

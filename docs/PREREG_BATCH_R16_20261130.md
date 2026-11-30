@@ -38,3 +38,12 @@ A pass still needs Jx to confirm at sign-up that Malaysia is accepted (terms unr
 uv run python -m scripts.batch_r16_20261130 --sample   # writes data/public/batchr16_sample.csv
 uv run python -m scripts.batch_r16_20261130 | tee docs/jx_runs/batch_r16_20261130.txt
 ```
+
+## Addendum 1 (2026-11-30, after the minute fetch, before any scoring): two data-format fixes
+- **WOO X:** every fill-day returned exactly 400 minutes. The `hist/kline` response is capped at 400 rows, and the job's forward paging
+  stopped after one page. Fix: re-fetch WOO X paging **backwards** (end_time = the earliest row returned), until the whole UTC day
+  is covered.
+- **Bitfinex:** `trade:1m` candles exist only for minutes **with trades**, so thin days have fewer than 1,300 minutes. These are not
+  partial: no-trade minutes carry no volume. Fix: a Bitfinex day counts as complete if the response was not truncated (< 1,440 rows
+  returned with limit 1,440, i.e. all trades of the day are in). Days with 0 rows are excluded as missing.
+- The real-fill rule, bars and scaling are unchanged.

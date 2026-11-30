@@ -77,6 +77,9 @@ def main():
         print(f"wrote {SAMPLE.name}: {len(s)} fills; {s.groupby(['venue', 'grp']).size().to_dict()}")
         return
     m = pd.read_parquet(MIN)
+    w = WK.PUB / "batchr16_minutes_woo.parquet"
+    if w.exists():  # addendum 1: WOO X re-fetched with backward paging replaces the capped first fetch
+        m = pd.concat([m[m["venue"] != "woo"], pd.read_parquet(w)], ignore_index=True)
     s = pd.read_csv(SAMPLE).merge(m, on=["venue", "coin", "day"], how="left")
     yrs = {}
     for v in VENUES:
@@ -84,7 +87,10 @@ def main():
         yrs[v] = ((N.HI - mid).days + 1) / 365.25
         full = f
         x = s[s["venue"] == v]
-        ok = x[x["minutes"].fillna(0) >= 1300].copy()
+        # addendum 1: WOO X needs >= 1300 minutes; Bitfinex candles exist only for minutes with trades, so a day is complete
+        # when the response was not truncated (< 1440 rows) and not empty
+        need = (x["minutes"].fillna(0) >= 1300) if v == "woo" else x["minutes"].fillna(0).between(1, 1439)
+        ok = x[need].copy()
         ok["real"] = ok["vol_below_usd"] >= 10 * ok["size"]
         print(f"{v}: sample {len(x)}; complete minute data {len(ok)}; partial/missing {len(x) - len(ok)}")
         if ok.empty:
