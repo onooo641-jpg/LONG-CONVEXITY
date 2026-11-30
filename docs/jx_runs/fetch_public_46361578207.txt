@@ -1,0 +1,12 @@
+=== ubatchr16woo
+  0/450 minutes 100
+  50/450 minutes 100
+  100/450 minutes 100
+  150/450 minutes 100
+  200/450 minutes 100
+  250/450 minutes 100
+  300/450 minutes 100
+  350/450 minutes 100
+  400/450 minutes 100
+  wrote batchr16_minutes_woo.parquet: 450 rows
+=== ubatchr16woo done in 92s  ok 0 fail 0
