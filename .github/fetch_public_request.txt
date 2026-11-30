@@ -1,2 +1,2 @@
-# NF51 addendum 2: Polymarket all closed markets (vol >= 100K) + history
-ubatchnf51
+# NF51 diagnostic: gamma pagination/filters
+unf51gamma

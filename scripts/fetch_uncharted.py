@@ -5703,3 +5703,24 @@ def job_ubatchnf51():
             print(f"  {i}/{len(mk)} history rows {len(hist)}", flush=True)
             save("batchnf51_hist.parquet", pd.DataFrame(hist))
     save("batchnf51_hist.parquet", pd.DataFrame(hist))
+
+
+def job_unf51gamma():
+    """NF51 diagnostic: how gamma pagination and filters behave (status, count, volume range, date range per request)."""
+    out = []
+    g = "https://gamma-api.polymarket.com/markets"
+    tests = [f"{g}?closed=true&limit=500&offset={o}&order=volumeNum&ascending=false" for o in (0, 500, 1000, 5000)]
+    tests += [f"{g}?closed=true&limit=500&offset={o}" for o in (0, 500, 10000, 50000)]
+    tests += [f"{g}?closed=true&limit=500&offset={o}&volume_num_min=100000" for o in (0, 500, 1000, 3000)]
+    tests += [f"{g}?closed=true&limit=500&volume_num_min=100000&end_date_min=2025-01-01T00:00:00Z",
+              f"{g}?closed=true&limit=500&volume_num_min=100000&end_date_max=2025-01-01T00:00:00Z"]
+    for u in tests:
+        st, d = req(u, None, 60)
+        rows = d if isinstance(d, list) else []
+        vols = [float(m.get("volumeNum") or 0) for m in rows]
+        ends = sorted(str(m.get("endDate") or "") for m in rows)
+        out.append({"url": u.split("markets?")[1], "status": st, "n": len(rows), "vol_min": min(vols) if vols else None,
+                    "vol_max": max(vols) if vols else None, "end_min": ends[0] if ends else None, "end_max": ends[-1] if ends else None,
+                    "type": type(d).__name__, "snippet": (json.dumps(d)[:200] if d is not None and not isinstance(d, list) else None)})
+        time.sleep(1)
+    save("batchnf51_gamma_diag.json", out)
