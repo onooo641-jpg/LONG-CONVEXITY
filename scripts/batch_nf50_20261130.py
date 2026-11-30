@@ -74,7 +74,7 @@ def main():
         b, s = book(d, 0.005, 1.0), book(d, 0.02, 3.0)
         a1, a2, b2 = stats(s, lo, mid), stats(s, mid, HI + pd.Timedelta(days=1)), stats(b, mid, HI + pd.Timedelta(days=1))
         print(f"\n{v}: {d['coin'].nunique()} perps, {lo.date()}..{d['day'].max().date()}; Stage 2 from {mid.date()}")
-        fm = lambda x: (f"fills {x['n']}, mean {x['m']:+.2%} (t {x['t']:.2f}), ${x['usd']:,.0f}/yr, without best day ${x['ex1']:,.0f}/yr"  # noqa: E731
+        fm = lambda x: (f"fills {x['n']}, mean {x['m']:+.2%} (t {x['t']:.2f}), ${x['usd']:,.0f}/yr, without best day ${x['ex1']:,.0f}/yr"
                         if x.get("n") else "no fills")
         print(f"   Stage 1 harsh: {fm(a1)}\n   Stage 2 harsh: {fm(a2)}\n   Stage 2 base:  {fm(b2)}")
         conf_ok, bad = False, []

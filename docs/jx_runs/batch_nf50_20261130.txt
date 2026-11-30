@@ -1,0 +1,32 @@
+Stage 0b: {"sc_exact": {"Kraken": [], "Payward": [], "Bitfinex": [], "iFinex": [], "WOO X": [], "WOO": [], "BitMEX": []}, "counts": {"kraken_syms": 195, "bitfinex_pairs": 76, "woo_perps": 222}}
+   bitfinex_terms: HTTP 404, text 0, Malaysia mentions 0, restricted-list passages 0
+   bitfinex_terms2: HTTP 404, text 0, Malaysia mentions 0, restricted-list passages 0
+   woo_terms2: HTTP 403, text 0, Malaysia mentions 0, restricted-list passages 0
+   woo_terms3: HTTP 200, text 2038, Malaysia mentions 0, restricted-list passages 0
+
+bitfinex: 30 perps, 2019-07-03..2026-10-31; Stage 2 from 2023-03-02
+   Stage 1 harsh: fills 227, mean +4.38% (t 4.97), $3,830/yr, without best day $3,348/yr
+   Stage 2 harsh: fills 367, mean +7.05% (t 10.72), $5,873/yr, without best day $5,054/yr
+   Stage 2 base:  fills 456, mean +7.21% (t 12.80), $7,888/yr, without best day $7,061/yr
+   Stage 2 harsh HL-confirmed: n 204, mean +3.74%, P&L $7,333
+   Stage 2 harsh not on HL: n 92, mean +8.62%, P&L $3,156
+   Stage 2 harsh venue-only: n 71, mean +14.56%, P&L $11,039
+   VERDICT PASS (forward log + minute check next) (terms/eligibility per Stage 0)
+
+kraken: 194 perps, 2022-03-23..2026-10-31; Stage 2 from 2024-07-11
+   Stage 1 harsh: fills 662, mean +2.56% (t 5.60), $6,239/yr, without best day $5,002/yr
+   Stage 2 harsh: fills 1764, mean +3.15% (t 10.52), $6,956/yr, without best day $5,375/yr
+   Stage 2 base:  fills 2283, mean +4.11% (t 15.56), $17,212/yr, without best day $15,614/yr
+   Stage 2 harsh HL-confirmed: n 1021, mean +1.62%, P&L $4,004
+   Stage 2 harsh not on HL: n 572, mean +3.11%, P&L $3,176
+   Stage 2 harsh venue-only: n 171, mean +12.40%, P&L $8,854
+   VERDICT FAIL (bad years [2022]) (terms/eligibility per Stage 0)
+
+woo: 221 perps, 2022-03-21..2026-10-31; Stage 2 from 2024-07-10
+   Stage 1 harsh: fills 1125, mean +5.01% (t 13.28), $10,415/yr, without best day $9,019/yr
+   Stage 2 harsh: fills 2840, mean +4.90% (t 17.94), $63,026/yr, without best day $61,108/yr
+   Stage 2 base:  fills 3630, mean +5.83% (t 25.11), $93,878/yr, without best day $91,848/yr
+   Stage 2 harsh HL-confirmed: n 1442, mean +2.81%, P&L $12,275
+   Stage 2 harsh not on HL: n 1082, mean +5.02%, P&L $66,740
+   Stage 2 harsh venue-only: n 316, mean +14.02%, P&L $66,450
+   VERDICT PASS (forward log + minute check next) (terms/eligibility per Stage 0)

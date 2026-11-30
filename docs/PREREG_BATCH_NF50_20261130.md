@@ -44,3 +44,23 @@ A pass goes to a forward log and a minute-level check before money.
 - **(c) Data:**
   - **BitMEX returns HTTP 403 to GitHub's servers → dropped** (no workaround).
   - Kraken Futures (charts API from 2022), Bitfinex (candles hist) and WOO X (hist kline) all answer.
+
+## Result (2026-11-30; `docs/jx_runs/batch_nf50_20261130.txt`, re-run identical)
+**Stage 0b:**
+- The SC list has **no exact-name entry** for Kraken, Payward, Bitfinex, iFinex, WOO X or BitMEX.
+- **Terms could not be read** for Bitfinex (both URLs 404) or WOO X (403 / script-rendered).
+- Under the registered rule, **Bitfinex and WOO X stay "eligibility unconfirmed"**: they cannot be used until Jx confirms at sign-up
+  that Malaysia is accepted.
+
+| Venue | Stage 1 harsh | Stage 2 harsh | Stage 2 base | HL-confirmed harsh | Verdict |
+|---|---|---|---|---|---|
+| Bitfinex (30 perps, 2019–26) | +4.38% (t 4.97) | +7.05% (t 10.72), $5,873/yr | $7,888/yr | n 204, **+3.74%** | **PASS** (statistical) |
+| Kraken Futures (194, 2022–26) | +2.56% | +3.15% (t 10.52), $6,956/yr | $17,212/yr | n 1,021, +1.62% | **FAIL**: 2022 below −1% |
+| WOO X (221, 2022–26) | +5.01% | +4.90% (t 17.94), **$63,026/yr** | $93,878/yr | n 1,442, **+2.81%** | **PASS** (statistical) |
+
+**Not accepted yet:**
+- **WOO X's headline is dominated by fills that cannot be confirmed:** coins not on HL (+5.0%, $66.7K) and venue-only spikes (+14.0%,
+  $66.5K). The HL-confirmed fills alone made $12.3K over Stage 2 (about $5K/yr).
+- **Bitfinex:** HL-confirmed fills made $7.3K over 3.7 years (about $2K/yr); venue-only fills made $11.0K.
+- The NF35 lesson (dYdX and Paradex) applies: **venue-only spikes must be shown to be fillable.**
+- **Next:** R16, a minute-level reality check (pre-registered before running), plus Jx's sign-up eligibility check.
