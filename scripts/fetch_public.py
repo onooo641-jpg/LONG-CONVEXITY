@@ -2397,6 +2397,16 @@ def job_uprobe5():
 
 JOBS["uprobe5"] = job_uprobe5
 
+
+def job_unf55hist():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf55hist as _j
+    _j()
+
+
+JOBS["unf55hist"] = job_unf55hist
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))

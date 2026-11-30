@@ -5899,3 +5899,24 @@ def job_uprobe5():
         st, d = req(u, None, 30, {"Accept": "text/html"})
         out["deribit " + u] = {"status": st, "len": len(d) if isinstance(d, str) else 0, "has_malaysia": "Malaysia" in (d if isinstance(d, str) else "")}
     save("probe5.json", out)
+
+
+def job_unf55hist():
+    """NF55: price histories only for markets whose question parses as a BTC/ETH 'above $K' or 'reach/hit $K' threshold (the NF55
+    registered regexes), appended to batchnf51_hist.parquet."""
+    import re
+    ra = re.compile(r"\b(bitcoin|btc|ethereum|eth)\b.*?\babove\s*\$?\s*([\d,]+(?:\.\d+)?)\s*(k)?", re.IGNORECASE)
+    rt = re.compile(r"\b(bitcoin|btc|ethereum|eth)\b.*?\b(reach|hit)\s*\$?\s*([\d,]+(?:\.\d+)?)\s*(k)?", re.IGNORECASE)
+    mk = pd.read_parquet(OUT / "batchnf51_markets.parquet")
+    hist = pd.read_parquet(OUT / "batchnf51_hist.parquet")
+    have = set(hist["id"])
+    sel = mk[mk["q"].fillna("").map(lambda q: bool(ra.search(q) or rt.search(q))) & ~mk["id"].isin(have)]
+    print(f"  threshold markets to fetch: {len(sel)}", flush=True)
+    rows = []
+    for i, m in enumerate(sel.itertuples(index=False)):
+        st, d = req(f"https://clob.polymarket.com/prices-history?market={m.token0}&interval=max&fidelity=1440", None, 30)
+        rows += [{"id": m.id, "t": int(x["t"]), "p": float(x["p"])} for x in ((d or {}).get("history", []) if isinstance(d, dict) else [])]
+        time.sleep(0.2)
+        if i % 500 == 0:
+            print(f"  {i}/{len(sel)}", flush=True)
+    save("batchnf51_hist.parquet", pd.concat([hist, pd.DataFrame(rows)], ignore_index=True))

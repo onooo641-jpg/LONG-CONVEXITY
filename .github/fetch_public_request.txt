@@ -1,2 +1,2 @@
-# diagnostic: gamma events filters, Kalshi fields, Deribit terms
-uprobe5
+# NF55 targeted: histories for BTC/ETH threshold markets
+unf55hist
