@@ -51,6 +51,23 @@ async def run(out_path, max_orders=330):
         faucet = FaucetClient(furl)
         r = await faucet.fill(address, 0, 2000)
         note(step="faucet", status=getattr(r, "status_code", str(r)[:100]))
+        if hasattr(faucet, "fill_native"):
+            try:
+                rn = await faucet.fill_native(address)
+                note(step="faucet_native", status=getattr(rn, "status_code", str(rn)[:100]))
+            except Exception as e:  # noqa: BLE001
+                note(step="faucet_native", error=f"{type(e).__name__}: {str(e)[:150]}")
+        acct = None
+        for k in range(36):
+            try:
+                acct = await node.get_account(address)
+                note(step="account_on_chain", after_s=10 * k)
+                break
+            except Exception:  # noqa: BLE001
+                time.sleep(10)
+        if acct is None:
+            note(step="account_on_chain", error="not found after 6 minutes")
+            raise RuntimeError("faucet funds did not arrive")
         for _ in range(30):
             time.sleep(4)
             try:

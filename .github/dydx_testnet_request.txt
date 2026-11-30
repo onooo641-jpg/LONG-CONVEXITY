@@ -1,1 +1,1 @@
-run 4 (faucet url)
+run 5 (wait for account)
