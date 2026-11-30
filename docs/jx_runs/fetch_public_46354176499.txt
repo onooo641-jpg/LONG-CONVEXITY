@@ -1,0 +1,35 @@
+=== ubatchr16
+  0/763
+  wrote batchr16_minutes.parquet: 1 rows
+  50/763
+  wrote batchr16_minutes.parquet: 51 rows
+  100/763
+  wrote batchr16_minutes.parquet: 101 rows
+  150/763
+  wrote batchr16_minutes.parquet: 151 rows
+  200/763
+  wrote batchr16_minutes.parquet: 201 rows
+  250/763
+  wrote batchr16_minutes.parquet: 251 rows
+  300/763
+  wrote batchr16_minutes.parquet: 301 rows
+  350/763
+  wrote batchr16_minutes.parquet: 351 rows
+  400/763
+  wrote batchr16_minutes.parquet: 401 rows
+  450/763
+  wrote batchr16_minutes.parquet: 451 rows
+  500/763
+  wrote batchr16_minutes.parquet: 501 rows
+  550/763
+  wrote batchr16_minutes.parquet: 551 rows
+  600/763
+  wrote batchr16_minutes.parquet: 601 rows
+  650/763
+  wrote batchr16_minutes.parquet: 651 rows
+  700/763
+  wrote batchr16_minutes.parquet: 701 rows
+  750/763
+  wrote batchr16_minutes.parquet: 751 rows
+  wrote batchr16_minutes.parquet: 763 rows
+=== ubatchr16 done in 4061s  ok 0 fail 0
