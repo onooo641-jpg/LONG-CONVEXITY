@@ -1,2 +1,2 @@
-# NF54/NF55 data: Polymarket events + Deribit DVOL
-ubatchnf5x
+# D14 Kalshi settled markets + candles; NF56 Deribit terms
+ud14kalshi

@@ -5789,3 +5789,85 @@ def job_ubatchnf5x():
             start = end
             time.sleep(0.5)
     save("batchnf55_dvol.parquet", pd.DataFrame(dv))
+
+
+def job_ud14kalshi():
+    """D14: Kalshi settled markets (volume >= 10,000 contracts, monthly close windows 2021-07..2026-11) and daily candlesticks
+    (live route after the historical cutoff, historical route before), resumable; Deribit terms text for NF56 Stage 0."""
+    import re
+    base = "https://api.elections.kalshi.com/trade-api/v2"
+    mp, cp = OUT / "d14_kalshi_markets.parquet", OUT / "d14_kalshi_candles.parquet"
+    if mp.exists() and len(pd.read_parquet(mp)) > 100:
+        mk = pd.read_parquet(mp).to_dict("records")
+    else:
+        mk = []
+        m0 = pd.Timestamp("2021-07-01", tz="UTC")
+        while m0 < pd.Timestamp("2026-12-01", tz="UTC"):
+            m1 = m0 + pd.DateOffset(months=1)
+            cur = ""
+            for _ in range(200):
+                q = f"{base}/markets?status=settled&limit=1000&min_close_ts={int(m0.timestamp())}&max_close_ts={int(m1.timestamp())}" + (f"&cursor={cur}" if cur else "")
+                st, d = None, None
+                for k in range(4):
+                    st, d = req(q, None, 60)
+                    if st == 200:
+                        break
+                    time.sleep(5 * (k + 1))
+                rows = (d or {}).get("markets", []) if isinstance(d, dict) else []
+                for m in rows:
+                    if float(m.get("volume") or 0) >= 10_000 and m.get("result") in ("yes", "no"):
+                        mk.append({"ticker": m.get("ticker"), "event": m.get("event_ticker"), "series": str(m.get("event_ticker", "")).split("-")[0],
+                                   "result": m.get("result"), "volume": float(m.get("volume") or 0), "close": m.get("close_time"),
+                                   "title": (m.get("title") or "")[:200], "category": m.get("category")})
+                cur = (d or {}).get("cursor") if isinstance(d, dict) else None
+                if not cur or not rows:
+                    break
+                time.sleep(0.3)
+            m0 = m1
+        save("d14_kalshi_markets.parquet", pd.DataFrame(mk))
+    print(f"  Kalshi settled markets with volume >= 10,000: {len(mk)}", flush=True)
+    st, d = req(f"{base}/historical/cutoff", None, 30)
+    cut = pd.Timestamp((d or {}).get("market_settled_ts", "2026-09-30T00:00:00Z")) if isinstance(d, dict) else pd.Timestamp("2026-09-30", tz="UTC")
+    cand = pd.read_parquet(cp).to_dict("records") if cp.exists() else []
+    done = {c["ticker"] for c in cand} | set(json.loads((OUT / "d14_nocandles.json").read_text()) if (OUT / "d14_nocandles.json").exists() else [])
+    nocand = list(done - {c["ticker"] for c in cand})
+    t_end = time.time() + 140 * 60
+    todo = sorted([m for m in mk if m["ticker"] not in done], key=lambda m: -m["volume"])
+    print(f"  candles to fetch this run: {len(todo)}", flush=True)
+    for i, m in enumerate(todo):
+        if time.time() > t_end:
+            print(f"  time cap after {i}; re-trigger to resume", flush=True)
+            break
+        ct = int(pd.Timestamp(m["close"]).timestamp())
+        s0 = ct - 120 * 86_400
+        if pd.Timestamp(m["close"]) > cut:
+            u = f"{base}/series/{m['series']}/markets/{m['ticker']}/candlesticks?start_ts={s0}&end_ts={ct}&period_interval=1440"
+        else:
+            u = f"{base}/historical/markets/{m['ticker']}/candlesticks?start_ts={s0}&end_ts={ct}&period_interval=1440"
+        st, d = req(u, None, 30)
+        cs = (d or {}).get("candlesticks", []) if isinstance(d, dict) else []
+        got = 0
+        for c in cs:
+            pr = c.get("price") or {}
+            yb, ya = c.get("yes_bid") or {}, c.get("yes_ask") or {}
+            close = pr.get("close") if pr.get("close") is not None else None
+            mid = (yb.get("close") + ya.get("close")) / 2 if yb.get("close") is not None and ya.get("close") is not None else None
+            p = close if close is not None else mid
+            if p is None:
+                continue
+            p = float(p) / (100 if float(p) > 1 else 1)
+            cand.append({"ticker": m["ticker"], "t": int(c.get("end_period_ts") or 0), "p": p, "vol": float(c.get("volume") or 0)})
+            got += 1
+        if not got:
+            nocand.append(m["ticker"])
+        time.sleep(0.12)
+        if i % 1000 == 0:
+            print(f"  {i}/{len(todo)} candles {len(cand)}", flush=True)
+            save("d14_kalshi_candles.parquet", pd.DataFrame(cand))
+            (OUT / "d14_nocandles.json").write_text(json.dumps(nocand))
+    save("d14_kalshi_candles.parquet", pd.DataFrame(cand))
+    (OUT / "d14_nocandles.json").write_text(json.dumps(nocand))
+    st, d = req("https://www.deribit.com/kb/terms-of-service", None, 30, {"Accept": "text/html"})
+    txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d if isinstance(d, str) else ""))
+    save("nf56_deribit_terms.json", {"status": st, "len": len(txt), "malaysia": [txt[max(0, x.start() - 300):x.start() + 300] for x in re.finditer("Malaysia", txt)][:3],
+                                     "restricted": [txt[max(0, x.start() - 200):x.start() + 800] for x in re.finditer(r"restricted (jurisdiction|countr|territor)", txt, re.I)][:3]})

@@ -2377,6 +2377,16 @@ def job_ubatchnf5x():
 
 JOBS["ubatchnf5x"] = job_ubatchnf5x
 
+
+def job_ud14kalshi():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ud14kalshi as _j
+    _j()
+
+
+JOBS["ud14kalshi"] = job_ud14kalshi
+
 def job_ubatchnf30():
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent))
