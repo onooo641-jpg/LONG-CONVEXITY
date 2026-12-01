@@ -192,3 +192,23 @@ launch, so the bar is judged with locked tokens valued at **zero**, as the "repo
   - the same applies to NF43 hedges on Hyperliquid pre-launch perps;
   - **Fallback venues** for the wick family: Paradex (#636), Aster, dYdX and others (NF35). Check each against the SC list before use.
     Luno MY (SC-registered) has only about $1.3K/yr of capacity.
+
+## Audit 2026-12-01: selection on the future (the same class of bug as #529)
+- **The question:** was a hedge possible when the money had to be committed?
+  - The hyperp's first HL day comes from `docs/jx_runs/uncharted_hyperp_20261125.txt`.
+  - Sale ends come from public reporting (third-party).
+- **Yes, hedge known in advance:**
+  - PUMP: hyperp 2025-07-10, sale 07-12.
+  - MON: hyperp 10-08, sale end 11-22; Malaysia likely ineligible.
+  - MEGA: hyperp 10-22, sale end 10-30.
+- **No, hyperp listed after the sale:**
+  - XPL: hyperp 2025-08-22, Plasma's public sale in July 2025.
+  - WLFI: hyperp 2025-08-23, public sale Oct 2024–Mar 2025.
+  - Hyperliquid lists pre-launch markets for in-demand tokens, so "a hyperp exists" selects winners. Buying every sale unhedged
+    lost about 46% (third-party).
+- **Executable historical set (3 events), cost-lock #752:** PUMP +$706, MON +$180, MEGA +$1,451 per $1,000.
+  - Median **+71%** (was +108%); every event still positive.
+  - Excluding MON (likely ineligible) leaves 2 events.
+- **The forward log is already correct:** `docs/NF44_SALE_LOG.md` records "pre-market at commitment". Only qualifying rows count.
+- **Size, honestly:** 2–3 eligible sales a year. Allocations are cut in oversubscribed sales (MEGA 27.8×). So this is likely
+  **low thousands of dollars a year**, lumpy. It is an add-on, not income.

@@ -27,7 +27,7 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
 | 1 | Prop-firm recycling (Topstep, Lucid) | works; prop workstream | `docs/START_HERE.md` section 4 (not repeated here) |
 | 2 | Buying forced liquidations (wick bids: #529, #636, plus #569/#536/#555) | **passed** | A and B |
 | 3 | Approved order-flow roles (UniswapX, CoW) | profitable for approved players | C |
-| 4 | Hedged public token sales (NF43) | profitable in all 6 past sales | C |
+| 4 | Hedged public token sales (NF43) | profitable in the 3 past sales where the hedge existed at commitment (audit 2026-12-01; was "6") | C |
 | 5 | Zero-fee market-making on Lighter (NF40) | **not passed**: Stage 2 sessions 2026-11-30 and 12-02 | D |
 | 6 | Bittensor subnet momentum (#627) | **not passed**: near-miss (t 1.77), forward only | D |
 
@@ -75,7 +75,7 @@ Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #5
 ## C. Profitable, but only with approval or on events
 | Edge | Evidence | What it needs |
 |---|---|---|
-| **NF43 hedged public token sales** | all 6 2025 sales with an HL pre-launch market traded above the sale price; cost-lock hedge median +108% of allocation (worst +18%) | Jx's KYC on Sonar/Echo, Legion and Buidlpad; per-sale Malaysia eligibility; hedge only if the terms allow it; ~5 sales/yr; forward log `docs/NF44_SALE_LOG.md` |
+| **NF43 hedged public token sales** | **audited 2026-12-01:** only 3 of the 6 sales had the hedge available when money was committed (XPL and WLFI got their pre-launch market later: selection on the future). Executable set: cost-lock median +71% (PUMP +71%, MON +18%, MEGA +145%); likely low thousands of dollars a year [was: all 6, median +108%] | Jx's KYC on Sonar/Echo, Legion and Buidlpad; per-sale Malaysia eligibility; hedge only if the terms allow it; ~5 sales/yr; forward log `docs/NF44_SALE_LOG.md` |
 | **UniswapX quoting #371** (Arbitrum) | newly approved quoters kept about $52–85K/yr gross; quoter server and executor built and tested | Uniswap Labs approval (intake form; `docs/UNISWAPX_QUOTER_APPLICATION_DRAFT.md`) |
 | **CoW Protocol solving #364–#368** | new small teams earn $23K–386K/yr | CoW onboarding is paused; reminder 2026-12-15 |
 

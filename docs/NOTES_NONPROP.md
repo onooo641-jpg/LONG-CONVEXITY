@@ -831,3 +831,13 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **#800 bear filter: FAIL** at Stage 2 (Binance 2022 still bad; start risk 1 in 10 −$21K; 2025–26 −$13.5K).
 - **Answer to "will it come back":** a strong bull run brings it back for a while. The trend underneath is fewer and shallower
   wicks with smaller bounces, which no market cycle repairs. No money; forward test only.
+
+## 2026-12-01 — NF43 audit: two of six past "wins" were selected on the future
+- **What was wrong:** XPL and WLFI got their Hyperliquid pre-launch market only after their sales closed. You could not have
+  known a hedge would exist when committing, and hyperps are listed for in-demand tokens.
+- **Executable set:** PUMP, MON and MEGA. Cost-lock median +71% per allocation (was +108%); all three positive. MON is likely
+  not open to Malaysia.
+- **Forward log:** `docs/NF44_SALE_LOG.md` already requires a pre-market at commitment. Expected size: low thousands of dollars
+  a year.
+- **UniswapX / CoW:** no selection of this kind. The UniswapX benchmark scores every filled order live, and CoW payouts are
+  recorded rewards. The known UniswapX caveat stays: we quote after the real auction.
