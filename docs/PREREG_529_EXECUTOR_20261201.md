@@ -59,3 +59,49 @@ cancellation of stale bids, the kill switch, tick rounding, and the ALO / plain-
 uv run pytest -q tests/test_wick529_executor.py
 uv run python -m scripts.replay_529_executor_20261201 | tee docs/jx_runs/replay_529_executor_20261201.txt
 ```
+
+## Result v1 (2026-12-01, `docs/jx_runs/replay_529_executor_20261201.txt`): FAIL
+- **Engine:** $15,118/yr, 3,125 fills.
+- **Executor with every deviation off (reproduction):** $14,350/yr (94.9%), 3,006 fills. The 4% gap is fills the executor cannot
+  take: the planner needs 32 completed bars, the engine's #389 only 30 days of age (diagnosed in v2).
+- **Each deviation alone:**
+
+| Deviation | $/yr | Change |
+|---|---|---|
+| previous-day sizing | $13,588 | −$762 |
+| both bids fill on deep days (both lots held to the next close) | $10,470 | **−$3,880** |
+| margin: carried lots count, first come first served, at most $15K open | $13,276 | −$1,074 (fills 3,006 → 1,238) |
+| price rounding | $14,322 | −$28 |
+| $10 minimum | $14,286 | −$64 |
+| delisted #522 holds kept | $16,031 | +$1,681 |
+
+- **Live program, all on:** $9,273/yr without the kill switch, **$8,079/yr** with it (53% of the engine). The kill switch fired
+  at equity $36,170: a $3,150 fall from a high-water mark is normal variance (largest drawdown $7,511).
+- **What this means:** the engine's "$15K pot" scales each day's NEW fills to $15K but ignores the previous day's #522 lots.
+  So it can hold up to ~$30K of positions. The planner's deep-day rule (both lots to the next close) was never what the engine
+  tested.
+
+## Addendum v2 (registered 2026-12-01, before running v2): executor design matched to the engine's own rules
+The rule (#389 + #522) is unchanged. Only how the program carries it out changes. Each choice follows from what the engine
+does; none is picked from the v1 numbers.
+1. **Deep days:** every lot keeps its own registered exit.
+   - A #389 lot exits at its fill day's close, even if the #522 bid in that coin also filled.
+   - A #522 lot exits at the next close.
+   - **Why:** each lot then follows a rule that was tested on its own (#389, #522). The v1 rule (#389 lot held to the next
+     close) was tested nowhere.
+2. **Capacity, as the engine counts it:**
+   - **New fills:** at most one pot ($15K) of new fills per day. An intraday watcher cancels the day's remaining bids once
+     the filled notional plus the largest remaining bid would exceed it.
+   - **Total positions:** at most two pots ($30K) open, including carried #522 lots. Hard backstop: account leverage 2× on
+     $15K equity.
+   - **Why:** the engine allows a pot of new fills a day plus the previous day's #522 lots.
+   - **Replay:** first come first served, random order within a day (seed 1). Watcher overshoot is not modelled.
+3. **Kill switch:** no new bids once equity is more than **$7,500** below the starting equity.
+   - **Why:** that is the worst start-to-trough loss in the Binance 2020–26 stress path
+     (`docs/PREREG_529_START_RISK_20261129.md`, −$7,423). Losing more than any historical start did means something is broken.
+   - The v1 trailing $3,150 threshold mixed up the reserve (money to set aside) with a stop.
+4. **Listing age:** kept as the planner has it (32 completed bars). The cost is reported.
+
+**Same pass criteria:** the live program (all deviations on, kill switch on) ≥ 80% of the engine's $/yr **and** ≥
+$10,000/yr. If v2 fails, the honest live estimate is v2's figure, and the #529 numbers in `docs/EDGES_PASSED.md` and the
+investor material are restated to it. There is no v3 tuning.
