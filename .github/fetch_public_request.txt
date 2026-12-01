@@ -1,2 +1,2 @@
-# NF58 #814 13E-3 going-private cash mergers
-unf58gpmerge
+# NF58 mechanical data fixes (#805 split history, #810 simpler 13E-3 query)
+unf58fix

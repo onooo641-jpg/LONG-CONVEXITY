@@ -256,3 +256,14 @@ price, completion and termination. Yahoo daily prices with volume.
 - no bad year (≥ 5 deals and a negative total);
 - top deal < 30%;
 - **profit ÷ peak capital ≥ 50%/yr**.
+
+## Mechanical data fixes (2026-12-01; #805 Stage 1 printed, #810 had no prices; rules unchanged)
+- **#805:** Yahoo's split-adjusted history reflects every later split. Serial reverse-splitters therefore made the
+  "unadjusted" price wrong (dollar figures of billions).
+  - **Fix:** fetch each ticker's full split history to today. Unadjusted price = adjusted ÷ the product of all reverse-split
+    ratios after that day.
+  - Already visible and unaffected by the fix: median +$4.06 (2024–26), win 85%, about 120 events/yr.
+- **#810:** the four-phrase query found only about 13 going-private 13E-3 filings, none with prices.
+  - **Fix:** the same forms (SC 13E3, SC 13E3/A) with only "reverse stock split". The rules, parser and pass criteria are as
+    registered.
+  - No #810 outcome had been seen.

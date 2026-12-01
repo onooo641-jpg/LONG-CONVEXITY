@@ -6245,3 +6245,59 @@ def job_unf58gpmerge():
             diag.setdefault("px_fail", []).append([r.ticker, r.file_date, st])
     save("nf58_gpmerge_px.parquet", pd.DataFrame(px))
     save("nf58_gpmerge_diag.json", diag)
+
+
+def job_unf58fix():
+    """NF58 mechanical data fixes: (a) #805 all split events from each filing to today (Yahoo adjusts history for every later
+    split); (b) #810 13E-3 filings found with a simpler query ("reverse stock split" only), with snippets and prices."""
+    import gzip
+    f = pd.read_parquet(OUT / "nf58_rsplit_filings.parquet")
+    sp = []
+    for t in sorted(f["ticker"].dropna().unique()):
+        st, d = req(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?period1=1546300800&period2={int(time.time())}"
+                    "&interval=1mo&events=splits", None, 30, {"User-Agent": "Mozilla/5.0"})
+        time.sleep(0.25)
+        try:
+            for e in (d["chart"]["result"][0].get("events", {}).get("splits", {}) or {}).values():
+                sp.append({"ticker": t, "t": int(e["date"]), "num": float(e["numerator"]), "den": float(e["denominator"])})
+        except Exception:  # noqa: BLE001
+            pass
+    save("nf58_rsplit_splits_all.parquet", pd.DataFrame(sp))
+    rows, diag = [], {}
+    st, tick = _sec("https://www.sec.gov/files/company_tickers.json")
+    cik2t = {int(v["cik_str"]): v["ticker"] for v in tick.values()} if isinstance(tick, dict) else {}
+    for form in ("SC 13E3", "SC 13E3/A"):
+        for y in range(2015, 2027):
+            hits = _efts('"reverse stock split"', form, f"{y}-01-01", f"{y}-12-31")
+            diag[f"{form} {y}"] = len(hits)
+            for h in hits:
+                s = h.get("_source", {})
+                for cik in s.get("ciks", [])[:1]:
+                    rows.append({"form": form, "cik": int(cik), "name": (s.get("display_names") or [""])[0],
+                                 "file_date": s.get("file_date"), "adsh": s.get("adsh") or h.get("_id", "").split(":")[0],
+                                 "file": h.get("_id", "").split(":")[-1], "ticker": cik2t.get(int(cik))})
+    df = pd.DataFrame(rows).drop_duplicates(["adsh", "file"])
+    save("nf58_cashout2_filings.parquet", df)
+    snips = {}
+    for r in df.itertuples():
+        st, d = _sec(f"https://www.sec.gov/Archives/edgar/data/{r.cik}/{r.adsh.replace('-', '')}/{r.file}")
+        txt = _text(d if isinstance(d, str) else "")
+        key = r"per (pre-split |pre-reverse split )?share|in cash|fewer than|reverse stock split|forward stock split|abandon|effective"
+        snips[f"{r.form}|{r.adsh}|{r.file}"] = {"status": st, "s": _snips(txt, key, width=240, cap=40)}
+    (OUT / "nf58_cashout2_snips.json.gz").write_bytes(gzip.compress(json.dumps(snips).encode()))
+    px = []
+    first = df.sort_values("file_date").groupby("cik").first().reset_index()
+    for r in first[first["ticker"].notna()].itertuples():
+        p1 = int(pd.Timestamp(r.file_date).timestamp()) - 10 * 86400
+        st, d = req(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(r.ticker)}?period1={p1}&period2={p1 + 400 * 86400}"
+                    "&interval=1d", None, 30, {"User-Agent": "Mozilla/5.0"})
+        time.sleep(0.3)
+        try:
+            res = d["chart"]["result"][0]
+            for ts, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]):
+                if c is not None:
+                    px.append({"ticker": r.ticker, "cik": r.cik, "t": int(ts), "c": float(c)})
+        except Exception:  # noqa: BLE001
+            diag.setdefault("px_fail", []).append([r.ticker, r.file_date, st])
+    save("nf58_cashout2_px.parquet", pd.DataFrame(px, columns=["ticker", "cik", "t", "c"]))
+    save("nf58_cashout2_diag.json", diag)

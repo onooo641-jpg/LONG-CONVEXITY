@@ -70,8 +70,9 @@ def rsplit():
     sp = pd.read_parquet(WK.PUB / "nf58_rsplit_splits.parquet")
     sp["day"] = pd.to_datetime(sp["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
     f["fd"] = pd.to_datetime(f["file_date"])
-    first = f[f["ticker"].notna()].sort_values("fd").groupby(["ticker"]).apply(
-        lambda g: g.assign(gap=g["fd"].diff().dt.days.fillna(999)).query("gap > 120")).reset_index(drop=True)
+    first = f[f["ticker"].notna()].sort_values(["ticker", "fd"]).copy()
+    first["gap"] = first.groupby("ticker")["fd"].diff().dt.days.fillna(999)
+    first = first[first["gap"] > 120].reset_index(drop=True)   # first filing of each split episode (120-day gap)
     out, why = [], {}
     for r in first.itertuples():
         s = sp[(sp["ticker"] == r.ticker) & (sp["day"] > r.fd) & (sp["day"] <= r.fd + pd.Timedelta(days=150))]
