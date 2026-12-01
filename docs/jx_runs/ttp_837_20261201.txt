@@ -1,0 +1,6 @@
+#837 #829 five streams on TTP Futures Prime 50K (one account each)
+
+  $99, real-time: 2021-26 $  4,176/yr (cash $ 9,993) | holdout $  2,840/yr | VALIDATE coin flip $  3,247/yr | fails
+  $99, EOD-only : 2021-26 $ 12,104/yr (cash $ 4,708) | holdout $ 14,146/yr | VALIDATE coin flip $  8,601/yr | passes
+
+VERDICT #837 (judged real-time): FAIL (see other corners)

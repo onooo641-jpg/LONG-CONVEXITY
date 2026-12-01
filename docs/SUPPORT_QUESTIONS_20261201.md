@@ -43,3 +43,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
 10. "On the EOD 50K plan, is the drawdown checked on closed (end-of-day) balances only, or on open P&L intraday? And what is the
     current price of the EOD 50K evaluation?" At ≤ $99, #836 says 5–20 accounts of Jx's own session strategies are worth running
     there.
+
+## The Trading Pit (only if Jx accepts the SC Investor Alert List caveat)
+11. "On Futures Prime 50K, is the maximum loss checked on open (unrealized) P&L intraday, or only on end-of-day balances? May I
+    run my own automated strategy on up to 5 Prime accounts?" If end-of-day only, #837 says about $12K/yr from 5 accounts.

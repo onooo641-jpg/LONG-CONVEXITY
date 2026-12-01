@@ -23,3 +23,13 @@ reported.
 ```
 uv run python -m scripts.ttp_837_20261201 | tee docs/jx_runs/ttp_837_20261201.txt
 ```
+
+## Result (2026-12-01; `docs/jx_runs/ttp_837_20261201.txt`): FAIL as judged; passes if TTP's drawdown is end-of-day only
+| Reading | 2021–26 $/yr | Cash on hand | Holdout $/yr | VALIDATE coin flip $/yr | Checks |
+|---|---|---|---|---|---|
+| **real-time (judged)** | $4,176 | $9,993 | $2,840 | $3,247 | fail (< $8K) |
+| EOD-only | $12,104 | $4,708 | $14,146 | $8,601 | pass |
+
+- **Jx action:** ask TTP support whether the Futures Prime drawdown is checked on open P&L intraday (support question 11).
+  - If end-of-day only, re-register at the confirmed rule.
+  - It would add up to 5 accounts, subject to Jx's view of the SC Investor Alert List entry.
