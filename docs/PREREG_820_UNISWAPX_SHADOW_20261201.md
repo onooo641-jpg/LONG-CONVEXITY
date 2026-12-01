@@ -39,3 +39,16 @@ simulate the route's transaction with `eth_call` on a public Arbitrum RPC at fil
 
 **Run:** `.github/workflows/uniswapx_shadow.yml`, started by `.github/uniswapx_shadow_request.txt`. Chained 5.5 h sessions stop
 at ≥ 150 RFQ-won orders or 96 h. Tool `tools/uniswapx_shadow.py`; tests `tests/test_uniswapx_shadow.py`.
+
+## Interim, session 1 (2026-12-01 15:40 UTC; `data/uniswapx_shadow/uniswapx_shadow_summary.txt`): healthy, no verdict
+- **Sample:** 22 RFQ-won filled orders with a budget quote. Quote latency p95 246 ms (bar ≤ 350 ms).
+
+  | Margin | Shadow wins | Mean post-fill profit if won |
+  |---|---|---|
+  | 1 bps | 13 (59.1%) | +10.52 bps |
+  | **3 bps (the GO margin)** | **7 (31.8%)** | **+10.94 bps** |
+  | 5 bps | 4 (18.2%) | +2.32 bps |
+  | 10 bps | 3 (13.6%) | +4.00 bps |
+
+- **Reading:** at 3 bps the win share is above the 20% bar and profit is positive, but there are only 7 wins against the 30
+  needed and 22 orders against 150. No verdict. Sessions keep chaining until 150 orders or 96 h.
