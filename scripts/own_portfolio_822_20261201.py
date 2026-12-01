@@ -31,6 +31,9 @@ WIN = {"SEARCH": ("2016-01-01", "2021-01-01"), "VALIDATE": ("2021-01-01", "2024-
 OWN = ["po3_judas", "silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "ote_retracement", "sfp_reversal", "or5_retest"]
 FRIEND = "friend_ltf"
 PRODUCTS = {"Lucid": (R(LF, api_monthly=0.0), 1200.0), "Topstep": (R(TS_CONS, api_monthly=0.0), None)}
+# Addendum C: Lucid's evaluation consistency rule (40%, or 50% with the add-on), missing from LF. --lucid-cons 0.40 applies it.
+if "--lucid-cons" in sys.argv:
+    PRODUCTS["Lucid"] = (R(LF, api_monthly=0.0, combine_consistency=float(sys.argv[sys.argv.index("--lucid-cons") + 1])), 1200.0)
 CACHE = Path(__file__).resolve().parent.parent / "data" / "cache" / "own822"   # gitignored; rebuilt if missing
 
 

@@ -209,7 +209,7 @@ and run things there. This file carries the context between them.
   - If the account can't be read, or an empty answer can't be trusted, the setup is not retried (`place_outcome_unknown`, phone
     alert). Missing one trade costs its expected value; doubling one can breach the loss limit.
 
-## #822 own-strategy engines (added 2026-12-01)
+## #822 own-strategy engines (added 2026-12-01) — NOT RECOMMENDED: #822 FAILED after the Lucid 40% consistency correction; the code is kept for testing only
 - **What:** 5 of the repo's own strategies, one per Lucid account, run with `BRIDGE_STRATEGY=<name>`:
   silver_bullet, turtle_soup, ob_retest, breaker_retest, sfp_reversal.
   - Results and evidence: `docs/PREREG_822_OWN_STRATEGY_PORTFOLIO_20261201.md`.

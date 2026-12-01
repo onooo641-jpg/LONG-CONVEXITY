@@ -1205,3 +1205,19 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   A fill decided by a quarter point is normal at a limit price.
 - **Same day, own strategies:** sfp_reversal +$1,714, ob_retest −$960, breaker_retest −$970; silver_bullet and turtle_soup
   had no setup.
+
+## 2026-12-01 — CORRECTION: #822 fails once Lucid's 40% evaluation consistency rule is modelled
+- **The error:** the LucidFlex model had no evaluation consistency rule. Lucid's pages (12945790, 12945805) say the largest
+  day must be ≤ 40% of evaluation profit, or 50% with a paid add-on.
+- **Corrected #822:**
+  - At 40%: 2 strategies qualify, $4.5K/yr.
+  - With the add-on: $10.8K/yr, but less per dollar of cash than the friend's strategy.
+  - **FAIL.** The earlier "$12.8K/yr, plan D $37K/yr" figures are withdrawn (ledger OS1, OS2, OS4, PL1, PL2 superseded; see
+    OS5, PL3).
+- **Unaffected:** every LucidFlex figure for the friend's strategy (its winning days never pass 40%), and LucidDaily, whose 50%
+  rule was already modelled.
+- **What it means for Jx:**
+  - Lucid's 5 slots are worth running only with the friend's strategy, and only if Lucid confirms that is allowed (support
+    question 3) and the friend does not trade there.
+  - Plan E (Topstep 5 + Lucid 5, all the friend's strategy) is unchanged at about $60K/yr in the backtest. It depends on both
+    support answers.

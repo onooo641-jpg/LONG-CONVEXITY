@@ -150,3 +150,19 @@ registered P-own checks are re-run without it. #822 stays PASS only if they stil
   NOTES_JX, START_HERE and the welcome-back page is restated with the corrected number.
 - **Earlier figures affected** (marked superseded in the ledger): LucidFlex 50K $40,545 (prop search 3 / audit addenda), #822
   OS1–OS4, PL1, PL2.
+
+## Result of addendum C (2026-12-01): #822 FAILS on the corrected model
+- **40% rule, as published** (`docs/jx_runs/own_portfolio_822_cons40_20261201.txt`):
+  - Only ob_retest and breaker_retest are selected on SEARCH.
+  - P-own makes $4,482/yr. It fails "3+ strategies", "≥ $10K/yr" and "net per $ ≥ B-k".
+- **50% add-on** (`docs/jx_runs/own_portfolio_822_cons50_20261201.txt`): 5 selected, $10,776/yr (holdout $6,317), but net per
+  $ of cash 18.8 vs 26.6 for 5 × the friend's strategy. **FAIL.**
+- **Why:** the own strategies' winning days are often more than 40–50% of the $3,000 evaluation target, so they pass far less
+  often. The friend's trades (about $900 per winner on a 1:1 target) never break 40%, so **every LucidFlex figure for the
+  friend's strategy stands.**
+- **What still stands:**
+  - The replay gate: 5 strategies reproduce exactly.
+  - The bridge's `BRIDGE_STRATEGY` support and its tests.
+  - The forward log, which keeps reconciling the friend's live signal across feeds.
+- **Lesson:** a figure that leans on one firm's rules needs every rule on that firm's current pages checked first. The
+  promo/rules watch now fetches Lucid's help pages daily.

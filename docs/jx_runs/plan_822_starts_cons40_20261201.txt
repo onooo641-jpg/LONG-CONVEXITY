@@ -1,0 +1,5 @@
+Start-month risk, #822 plans (fresh accounts from each month; 118 starts 2016-01..2025-10)
+
+  A Topstep 1 x friend                   deepest dip: median $ -2,143 | 1 in 10 $ -2,428 | worst $ -3,297 || 12-month net: median $  1,822 | share losing 36%
+  B Topstep 1 x friend + Lucid 5 own     deepest dip: median $ -3,172 | 1 in 10 $ -4,255 | worst $ -5,950 || 12-month net: median $  6,575 | share losing 17%
+  D Topstep 5 x friend + Lucid 5 own     deepest dip: median $ -6,432 | 1 in 10 $ -8,609 | worst $-12,614 || 12-month net: median $ 12,849 | share losing 23%
