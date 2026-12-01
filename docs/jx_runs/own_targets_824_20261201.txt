@@ -1,0 +1,41 @@
+  built silver_bullet target 0.75R
+  built silver_bullet target 1.0R
+  built silver_bullet target 1.25R
+  built turtle_soup target 0.75R
+  built turtle_soup target 1.0R
+  built turtle_soup target 1.25R
+  built ob_retest target 0.75R
+  built ob_retest target 1.0R
+  built ob_retest target 1.25R
+  built breaker_retest target 0.75R
+  built breaker_retest target 1.0R
+  built breaker_retest target 1.25R
+  built sfp_reversal target 0.75R
+  built sfp_reversal target 1.0R
+  built sfp_reversal target 1.25R
+#824 own setups with prop-shaped targets, LucidFlex 50K DLL ON with 40% evaluation consistency (combine_consistency=0.4)
+
+  silver_bullet   0.75R  SEAR real $  21,839 flip $ -2,241 (3%) | VALI real $  20,406 flip $ -1,038 (32%) | HOLD real $   7,626 flip $   -698 (39%)
+  silver_bullet    1.0R  SEAR real $  15,446 flip $ -2,058 (12%) | VALI real $  18,842 flip $    170 (53%) | HOLD real $  22,088 flip $    459 (60%)
+  silver_bullet   1.25R  SEAR real $  14,296 flip $ -1,657 (20%) | VALI real $  19,156 flip $  1,793 (68%) | HOLD real $  18,946 flip $  1,429 (69%)
+  turtle_soup     0.75R  SEAR real $   5,440 flip $   -229 (46%) | VALI real $  10,904 flip $    142 (52%) | HOLD real $   1,275 flip $    630 (56%)
+  turtle_soup      1.0R  SEAR real $   2,862 flip $    643 (58%) | VALI real $  12,124 flip $  1,211 (68%) | HOLD real $     960 flip $  1,866 (72%)
+  turtle_soup     1.25R  SEAR real $   1,034 flip $    704 (60%) | VALI real $  11,310 flip $  1,783 (68%) | HOLD real $   9,653 flip $  2,026 (72%)
+  ob_retest       0.75R  SEAR real $  11,079 flip $ -1,922 (17%) | VALI real $   2,606 flip $ -1,421 (34%) | HOLD real $  20,338 flip $   -581 (43%)
+  ob_retest        1.0R  SEAR real $  13,782 flip $ -1,194 (30%) | VALI real $  10,961 flip $     14 (50%) | HOLD real $  20,921 flip $  1,555 (64%)
+  ob_retest       1.25R  SEAR real $   9,859 flip $   -385 (47%) | VALI real $  14,294 flip $  1,549 (64%) | HOLD real $  15,059 flip $  3,666 (76%)
+  breaker_retest  0.75R  SEAR real $   9,727 flip $ -1,841 (18%) | VALI real $  20,651 flip $ -1,461 (32%) | HOLD real $  29,949 flip $   -537 (44%)
+  breaker_retest   1.0R  SEAR real $   5,342 flip $ -1,282 (34%) | VALI real $  22,081 flip $    331 (54%) | HOLD real $  30,267 flip $  1,534 (66%)
+  breaker_retest  1.25R  SEAR real $   2,541 flip $   -110 (50%) | VALI real $  23,411 flip $  1,868 (64%) | HOLD real $  17,767 flip $  3,643 (74%)
+  sfp_reversal    0.75R  SEAR real $   6,795 flip $ -3,122 (5%) | VALI real $   2,476 flip $ -1,504 (28%) | HOLD real $  13,766 flip $   -706 (40%)
+  sfp_reversal     1.0R  SEAR real $   4,808 flip $ -2,424 (16%) | VALI real $   4,438 flip $   -506 (44%) | HOLD real $   5,273 flip $  1,200 (65%)
+  sfp_reversal    1.25R  SEAR real $   2,608 flip $ -1,929 (26%) | VALI real $     577 flip $    701 (58%) | HOLD real $   2,138 flip $  2,252 (75%)
+
+CHOSEN on SEARCH: turtle_soup 1.0R
+anti-hedge skipped turtle_soup 0
+  P-own JUDGED   net $   13,940 ($  2,394/yr) | cash on hand $    562
+  P-own HOLDOUT  net $      960 ($    340/yr) | cash on hand $    562
+  (information) B-1 1 x friend JUDGED: $5,856/yr, cash on hand $1,282
+
+PASS checks: 3+ setups NO, net >= $8K/yr NO, cash <= $10K yes, holdout > 0 yes, validate flip > 0 for each yes
+VERDICT #824 FAIL

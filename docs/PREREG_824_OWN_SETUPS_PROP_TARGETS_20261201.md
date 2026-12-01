@@ -44,3 +44,17 @@ figure is reported for information.
 ```
 uv run python -m scripts.own_targets_824_20261201 | tee docs/jx_runs/own_targets_824_20261201.txt
 ```
+
+## Result (2026-12-01): FAIL (`docs/jx_runs/own_targets_824_20261201.txt`)
+- **Selection:** on SEARCH most configurations have a negative coin-flip median, so only turtle_soup 1.0R qualifies.
+- **P-own:** 1 account, $2,394/yr. It fails "3+ setups" and "≥ $8K/yr".
+- **Observation, data-selected, NOT a result:** at 1.0R the real P&L is positive in all three windows for silver_bullet
+  ($15.4K / $18.8K / $22.1K), ob_retest ($13.8K / $11.0K / $20.9K) and breaker_retest ($5.3K / $22.1K / $30.3K).
+  - This was seen after the run, so it can only be tested on new data. Pre-registered as forward-only #825 (below).
+
+## #825 (forward-only, registered 2026-12-01 before any forward data)
+- **What:** the 1.0R versions of the 5 setups go into the daily forward log (`scripts/forward_822.py`, live engine, Yahoo NQ).
+- **Judged on 2026-12-02 onward only,** at the first check after each setup has 40 forward trades:
+  - mean net per trade > $0 at $900 risk;
+  - and over the forward window, a LucidFlex (40% rule) recycle path for the setup that is net positive.
+- Pass needs ≥ 3 setups. Nothing before 2026-12-02 counts. No money before a pass.
