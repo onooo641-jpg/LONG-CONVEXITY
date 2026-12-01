@@ -1235,3 +1235,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - **The 40% evaluation consistency rule was missing.** It does not change the friend's figures, whose days never pass 40%,
     but it overturned #822.
 - **LucidDaily:** 50% evaluation consistency is modelled. ✓
+
+## 2026-12-01 — For the friend (information only; no change made): trade shape and the firms' subsidy (#826)
+- The friend's model uses a 1:1 target. With zero edge, the firms' rules pay that shape about $2.1K/yr per LucidFlex account and
+  $1.9K at Topstep.
+  - At 1.25R (Lucid, 40% rule) the figure is $2.7K.
+  - At 1.5–2R (Topstep) it is $2.7–2.9K.
+- Whether a different target suits the friend's edge is the friend's call, and would need its own pre-registered test. The
+  standing rule here is no strategy-parameter changes.
