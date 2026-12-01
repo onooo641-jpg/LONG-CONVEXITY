@@ -1,0 +1,29 @@
+#842 LucidFlex 50K funded scaling plan: model before vs corrected
+
+== model before (no ladder)
+  #829 five streams, touch  : 2021-26 $ 14,951/yr, holdout $ 14,875/yr, cash $ 2,885
+  #829 five streams, through: 2021-26 $ 13,001/yr, holdout $ 12,326/yr, cash $ 3,605
+  touch   JUDGED   plain recycle net $   87,068 | pieces, no reserve $   87,068 | no reserve $ 14,951/yr (cash $ 3,046) | WITH reserve $ 19,190/yr (cash $ 3,124)
+  touch   HOLDOUT  plain recycle net $   42,027 | pieces, no reserve $   42,027 | no reserve $ 14,875/yr (cash $ 3,046) | WITH reserve $ 17,826/yr (cash $ 3,124)
+  through JUDGED   plain recycle net $   75,708 | pieces, no reserve $   75,708 | no reserve $ 13,001/yr (cash $ 3,766) | WITH reserve $ 17,550/yr (cash $ 3,902)
+  through HOLDOUT  plain recycle net $   34,827 | pieces, no reserve $   34,827 | no reserve $ 12,326/yr (cash $ 3,766) | WITH reserve $ 17,719/yr (cash $ 3,043)
+  friend's strategy, 1 LucidFlex 50K, FULL  : net $   42,495 ($  3,925/yr)
+  friend's strategy, 1 LucidFlex 50K, JUDGED: net $   34,104 ($  5,856/yr)
+
+== corrected (scaling plan)
+  #829 five streams, touch  : 2021-26 $ 14,943/yr, holdout $ 14,875/yr, cash $ 2,884
+  #829 five streams, through: 2021-26 $ 13,005/yr, holdout $ 12,326/yr, cash $ 3,605
+  touch   JUDGED   plain recycle net $   87,018 | pieces, no reserve $   87,018 | no reserve $ 14,943/yr (cash $ 3,046) | WITH reserve $ 19,175/yr (cash $ 3,124)
+  touch   HOLDOUT  plain recycle net $   42,027 | pieces, no reserve $   42,027 | no reserve $ 14,875/yr (cash $ 3,046) | WITH reserve $ 17,818/yr (cash $ 3,124)
+  through JUDGED   plain recycle net $   75,734 | pieces, no reserve $   75,734 | no reserve $ 13,005/yr (cash $ 3,766) | WITH reserve $ 18,224/yr (cash $ 3,948)
+  through HOLDOUT  plain recycle net $   34,827 | pieces, no reserve $   34,827 | no reserve $ 12,326/yr (cash $ 3,766) | WITH reserve $ 17,710/yr (cash $ 3,043)
+  friend's strategy, 1 LucidFlex 50K, FULL  : net $   39,274 ($  3,628/yr)
+  friend's strategy, 1 LucidFlex 50K, JUDGED: net $   30,954 ($  5,315/yr)
+
+Change (corrected vs before):
+  p5      touch    $  14,951 -> $  14,943 (-0.1%) within 5%
+  p5      through  $  13,001 -> $  13,005 (+0.0%) within 5%
+  839b    touch    $  19,190 -> $  19,175 (-0.1%) within 5%
+  839b    through  $  17,550 -> $  18,224 (+3.8%) within 5%
+  friend  FULL     $   3,925 -> $   3,628 (-7.6%) SUPERSEDE
+  friend  JUDGED   $   5,856 -> $   5,315 (-9.2%) SUPERSEDE

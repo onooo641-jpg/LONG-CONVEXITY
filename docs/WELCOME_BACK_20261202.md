@@ -68,7 +68,8 @@
   - All the withdrawn figures are marked in the ledger.
 - **Your friend's strategy is unaffected:** its winning days never pass 40%. LucidDaily was already modelled correctly.
 - **The plan that's still backed by the numbers:** the friend's strategy on Topstep and Lucid.
-  - Plan E: about $60K/yr in the 2021–26 backtest with $11K cash on hand.
+  - Plan E: about $60K/yr in the 2021–26 backtest with $11K cash on hand. **#842: the Lucid part is about 8–9% lower**
+    once Lucid's funded scaling plan is modelled (it caps a new funded account at 20 micros).
   - Only if **both firms' support say yes**, and the friend doesn't run the same strategy at those firms.
   - Otherwise, today's plan: 1 Topstep account, about $6K/yr.
 - **Fallback if Lucid says no to the friend's strategy:** own strategies with Lucid's paid 50% add-on would still net about

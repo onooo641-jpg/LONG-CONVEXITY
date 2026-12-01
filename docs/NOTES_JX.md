@@ -1340,3 +1340,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **Price decides it** (information grid, not a test): S2F makes $11.4K/yr at $149, $10.0K at $199 and $7.1K at $299;
   TTP Instant makes $13.9K at $199. Support questions 14 and 15 ask the prices and account limits.
 - DayTraders allows up to 20 accounts, so S2F could sit beside the EOD accounts of #836 if both are priced right.
+
+## 2026-12-01 — #842 model fix: LucidFlex funded scaling plan
+- Lucid's page (12945808): a funded 50K may trade 20 micros until $1,000 profit, 30 until $2,000, then 40. No scaling plan
+  in the evaluation. The model allowed 40 from the first funded trade. Fixed with `XFARules.funded_ladder` (tested).
+- **Own streams (#829, #839b): unchanged** (within 0.1%; #839b through fills +3.8%). Their stops are wide, so they rarely
+  need more than 20 micros.
+- **Friend's strategy on LucidFlex: about 8–9% lower** (1 account, 2021–26: $5,856 → $5,315/yr; 2016–26: $3,925 →
+  $3,628/yr). Tighter stops mean more micros, which the plan caps on a new funded account.
+  - Every earlier friend-at-Lucid figure (e.g. Plan E's Lucid share) is superseded by this. Topstep figures are unaffected:
+    Topstep's own scaling plan was already modelled.
