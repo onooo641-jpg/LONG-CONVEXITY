@@ -202,6 +202,10 @@ class XFARules:
     #: top cap last as (inf, cap); used in BOTH phases when set. None = the
     #: Topstep funded ladder and ``combine_max_contracts``.
     ladder: tuple | None = None
+    #: Funded-only contract ladder in micros, ((profit below, cap), ...), top cap last as (inf, cap). The evaluation keeps
+    #: ``combine_max_contracts``. LucidFlex's scaling plan (support.lucidtrading.com 12945808: "There is no scaling plan
+    #: in the evaluation phase"; 50K funded 20 / 30 / 40 micros below $1,000 / $2,000 / above). None = off (unchanged).
+    funded_ladder: tuple | None = None
     #: No evaluation: every account bought starts funded (Tradeify Lightning).
     instant_funded: bool = False
     #: Payout needs this much fresh profit since the last payout: (first, later).
@@ -408,6 +412,8 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
                 mark(exit_ts, "combine_expired", at)
         if rules.ladder is not None:
             cap = next(c for lim, c in rules.ladder if account.balance < lim)
+        elif funded and rules.funded_ladder is not None:
+            cap = next(c for lim, c in rules.funded_ladder if account.balance < lim)
         elif funded and rules.funded_scaling:
             cap = scaling_tier(account.balance) * rules.scaling_mult
         else:

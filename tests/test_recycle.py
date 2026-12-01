@@ -450,3 +450,23 @@ def test_intraday_trail_raises_the_evaluation_floor_on_open_profit():
     t = seq([1000.0, -1150.0]).assign(mae_usd=[0.0, 1150.0], mfe_usd=[1900.0, 0.0])
     assert recycle(t, dataclasses.replace(RULES, intraday_trail_eval=True))["combine_busts"] == 1
     assert recycle(t, RULES)["combine_busts"] == 0
+
+
+def test_funded_ladder_caps_only_the_funded_account():
+    """LucidFlex scaling plan: no cap change in the evaluation, 20 micros on a fresh funded account."""
+    rules = dataclasses.replace(RULES, combine_max_contracts=40, funded_scaling=False, realtime_mll=False,
+                                funded_ladder=((1000.0, 20), (2000.0, 30), (float("inf"), 40)))
+    t = seq([1000.0] * 3 + [400.0], contracts=40)           # 3 x $1,000 passes; then one funded trade at 40 micros
+    out = recycle(t, rules, policy=Policy.LOCK_FIRST)
+    tl = pd.DataFrame(out["timeline"])
+    assert "passed" in set(tl["event"])                    # the evaluation was not capped (40 micros, $3,000 in 3 days)
+    plain = recycle(t, dataclasses.replace(rules, funded_ladder=None), policy=Policy.LOCK_FIRST)
+    assert plain["funded_earned"] == out["funded_earned"] == 1
+
+
+def test_funded_ladder_halves_a_40_micro_loss_on_a_fresh_funded_account():
+    base = dataclasses.replace(RULES, combine_max_contracts=40, funded_scaling=False, realtime_mll=False, instant_funded=True)
+    t = seq([-2000.0], contracts=40)
+    busts = lambda r: [e["event"] for e in recycle(t, r, policy=Policy.LOCK_FIRST)["timeline"]].count("funded_bust")  # noqa: E731
+    assert busts(base) == 1                                                       # full 40 micros: -$2,000 hits the floor
+    assert busts(dataclasses.replace(base, funded_ladder=((1000.0, 20), (float("inf"), 40)))) == 0   # capped at 20: -$1,000
