@@ -1,0 +1,36 @@
+# PREREG #830 (2026-12-01): two session streams per Lucid account
+
+**Why.**
+- Lucid caps a household at 5 accounts.
+- #826 found the firms' payout is roughly proportional to trades per account.
+- #829's 5 streams each run on their own account: NQ ASIA 30m, NQ LONDON 30m, NQ NY 15m, ES NY 15m, ES LONDON 30m.
+- If each account trades **two** streams from different sessions (never at the same time), every account trades about twice
+  as often. Each stream then appears on two accounts.
+- What limits it: Lucid's 40% evaluation rule and the $1,200 daily cap are per day, and a day can now hold two trades.
+
+**Fixed design (no selection).** Each stream appears exactly twice; each pair spans two sessions:
+
+| Account | Streams |
+|---|---|
+| A1 | NQ ASIA + NQ LONDON |
+| A2 | NQ ASIA + ES NY |
+| A3 | NQ LONDON + NQ NY |
+| A4 | NQ NY + ES LONDON |
+| A5 | ES NY + ES LONDON |
+
+- Each account's trades are the union of its two streams, after the anti-hedge filter across all 5 streams (as #829).
+- Recycle: LucidFlex 50K DLL ON, 40% rule. The daily cap applies per trade as in all earlier runs (a conservative bound for a
+  2-trade day).
+- **Comparison:** P5 (#829: one stream per account).
+
+**PASS (#830), 2021-01..2026-10** — all of:
+1. stacked net/yr ≥ 1.25 × P5's;
+2. stacked HOLDOUT net/yr > P5's HOLDOUT;
+3. stacked cash on hand ≤ $10,000;
+4. stacked coin-flip portfolio median > P5's.
+
+The replay gate carries over: the streams' orders are unchanged.
+
+```
+uv run python -m scripts.stacking_830_20261201 | tee docs/jx_runs/stacking_830_20261201.txt
+```
