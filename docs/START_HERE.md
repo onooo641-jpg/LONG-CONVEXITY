@@ -8,6 +8,13 @@
 - Live call-up risk is manageable at the official ~$40K-payout average (`docs/PREREG_TOPSTEP_CALLUP_20261129.md`).
 - Run one Topstep account at a time; any second account goes to Lucid.
 - **NEW 2026-12-01: #828 + #829 PASS: Jx's own session strategies, 5 Lucid accounts.** Built to the prop payout shape (#826). 2021–26 backtest $15.0K/yr with about $3K cash (holdout $14.9K/yr; entries 1 minute late about $9.3K/yr). Replay gate 100%. Forward log first (20 clean sessions), then buy. `docs/PREREG_829_ES_SESSION_ORB_20261201.md`.
+- **Corrections later on 2026-12-01 (#842–#846):**
+  - Lucid's funded scaling plan (#842): own streams unchanged; the friend's strategy on Lucid is about −9%.
+  - Lucid's move-to-live event (#843) closes every sim account after any account's 5th payout. **#829 is now $13.3K/yr
+    (touch) / $12.2K/yr (realistic fills)**, still a PASS. Reserves (#839b) fail.
+  - NY streams are opposite the friend's trades on 31–38% of trades: ask Lucid before running them (support Q17;
+    fallbacks priced in #845/#846).
+  - Other firms for own streams (#841): only DayTraders S2F at ≤ $199. Goat is Malaysia-restricted.
 - **#822 own-strategy accounts: FAIL (2026-12-01, after correcting a missing Lucid rule).** LucidFlex evaluations require the largest day ≤ 40% of profit; the repo's own strategies break it too often. Lucid's 5 slots are only worth it with the friend's strategy, if Lucid's support allows it.
 - **Promo watch (from 2026-12-01):** `data/radar/prop_promos.md` lists every discount on the firms' official pages, updated daily. Check it before buying. Topstep's standard affiliate code gives 20% off a first purchase (its own help page). The 25%-off code ran 25–30 Nov and has ended.
 - **Rule risk found 2026-12-01 (Topstep's official Prohibited Conduct page):** "coordinated trading ... trade the same strategy simultaneously" with others is banned. So Jx and the friend must not both run the bot at Topstep, and nobody shares payouts. Topstep's "account stacking" ban (repeat MLL hits, switch accounts) could also be read against recycling. Send the questions in `docs/SUPPORT_QUESTIONS_20261201.md` before buying.
