@@ -137,3 +137,16 @@ registered P-own checks are re-run without it. #822 stays PASS only if they stil
 - **Known live constraint:** two own models can want opposite sides at the same moment (on 27 Nov, ob_retest bought while
   sfp_reversal sold). The forward log scores each model alone; live, the hedge registry blocks the later one, as the backtest's
   anti-hedge filter does.
+
+## Addendum C (2026-12-01): model correction, Lucid's evaluation consistency rule (registered before re-running)
+- **Found:** the LucidFlex model (`LF` in `scripts/marketmix_corrected_20261126.py`) has `combine_consistency=None`.
+  - Lucid's official pages (support.lucidtrading.com 12945790 and 12945805, captured 2026-12-01 in
+    `data/public/prop4_pages.json.gz`) say a LucidFlex **evaluation** passes only if the largest single day is ≤ **40%** of
+    the evaluation profit, or ≤ 50% with a paid add-on. Funded accounts have no consistency rule.
+  - Payout rules are already modelled as published: 5 days of ≥ $150, 50% of profit up to $2,000, $500 minimum, 5 payouts.
+- **Fix (mechanical, rules as published):** `combine_consistency=0.40` on every Lucid account in #822, the plans and the start
+  risk. The 50% add-on is reported as a sensitivity at no extra cost; its price is not on the help pages.
+- **#822 is re-judged at 0.40** with the same five checks. B-k is recomputed under the same rule. Every Lucid figure in
+  NOTES_JX, START_HERE and the welcome-back page is restated with the corrected number.
+- **Earlier figures affected** (marked superseded in the ledger): LucidFlex 50K $40,545 (prop search 3 / audit addenda), #822
+  OS1–OS4, PL1, PL2.
