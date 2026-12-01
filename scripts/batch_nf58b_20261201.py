@@ -43,6 +43,30 @@ def roi_line(g, start, end, cap, col, yrs):
     return roi
 
 
+_TI = None
+
+
+def tiingo_series(cik, ref_price):
+    """Tiingo daily closes for a company (data addendum): among its candidate tickers, the one whose first close after the
+    filing satisfies 0.5 <= ref_price / close <= 2 (ticker-reuse check). None if Tiingo data is absent or nothing matches."""
+    global _TI
+    if _TI is None:
+        fp = WK.PUB / "nf58_tiingo_px.parquet"
+        _TI = pd.read_parquet(fp) if fp.exists() else pd.DataFrame()
+        if not _TI.empty:
+            _TI["day"] = pd.to_datetime(_TI["day"])
+            _TI["fd"] = pd.to_datetime(_TI["file_date"])
+    if _TI.empty or ref_price is None:
+        return None
+    x = _TI[_TI["cik"] == int(cik)]
+    for tk, g in x.groupby("ticker"):
+        g = g.sort_values("day")
+        after = g[g["day"] > g["fd"].iloc[0]]
+        if len(after) and after["c"].iloc[0] and 0.5 <= ref_price / float(after["c"].iloc[0]) <= 2.0:
+            return g[["day", "c", "v"]].assign(cik=int(cik)).reset_index(drop=True)
+    return None
+
+
 def tstat(x):
     return x.mean() / (x.std(ddof=1) / np.sqrt(len(x))) if len(x) > 1 else np.nan
 
@@ -150,11 +174,14 @@ def cashout():
     f = pd.read_parquet(WK.PUB / f"nf58_{v}_filings.parquet")
     sn = json.loads(gzip.decompress((WK.PUB / f"nf58_{v}_snips.json.gz").read_bytes()))
     px = pd.read_parquet(WK.PUB / f"nf58_{v}_px.parquet")
-    if px.empty or "t" not in px:
+    if (px.empty or "t" not in px) and not (WK.PUB / "nf58_tiingo_px.parquet").exists():
         print(f"\n#810 going-private cash-outs ({v}): no price data")
         print("VERDICT #810 inconclusive (no prices)")
         return
-    px["day"] = pd.to_datetime(px["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
+    if "t" in px:
+        px["day"] = pd.to_datetime(px["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
+    else:
+        px = pd.DataFrame(columns=["cik", "day", "c"])
     f["fd"] = pd.to_datetime(f["file_date"])
     gp = f[f["form"].str.startswith("SC 13E3")]
     out, why = [], {}
@@ -170,6 +197,9 @@ def cashout():
         abandoned = bool(re.search(r"abandon(ed|ment) the (reverse|transaction|going private)", txt_all, flags=re.I))
         tick = g["ticker"].iloc[0]
         p = px[px["cik"] == cik].sort_values("day")
+        tp = tiingo_series(cik, cash)
+        if tp is not None:   # data addendum: Tiingo (delisted included), ticker-reuse checked
+            p, tick = tp, "tiingo"
         after = p[p["day"] > fd]
         if cash is None or th is None:
             why["terms not parsed"] = why.get("terms not parsed", 0) + 1
@@ -260,6 +290,9 @@ def gpmerge():
                 term = r.fd
         tick = g["ticker"].iloc[0]
         p = px[px["cik"] == cik].sort_values("day")
+        tp = tiingo_series(cik, price)
+        if tp is not None:   # data addendum: Tiingo (delisted included), ticker-reuse checked
+            p, tick = tp, "tiingo"
         after = p[p["day"] > fd]
         if price is None:
             why["price not parsed"] = why.get("price not parsed", 0) + 1
