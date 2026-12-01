@@ -56,6 +56,6 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     be used.
 
 ## Topstep (reserve Combine)
-13. "If I pass a Trading Combine, can I wait before activating the Express Funded Account (for example until another of my
-    XFAs closes), and for how long? Can I trade a second Combine while my XFA is active?" If yes, the same reserve idea as
-    #839b could cut downtime on the friend's-strategy account. Not modelled yet.
+13. **Mostly answered from Topstep's own page (8284217, 2026-12-01):** passed Combines wait until activated ("If you have
+    multiple passed Trading Combines…"; with 5 XFAs the button is greyed out until one closes), and a passed Combine's
+    subscription is cancelled automatically. Still to ask: "Is there a time limit for activating a passed Combine?"
