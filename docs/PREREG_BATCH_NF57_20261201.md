@@ -73,3 +73,10 @@ and the sources are linked in the result.
   - **Stage 1 needs per-sale data:** sale price, refund window, tier cost, and the price at the end of the window. Executable
     payoff: max(price at window end, sale price) − sale price − fees − tier cost. Data source to try: public IDO-ROI trackers
     and DEX prices via a GitHub Actions fetch.
+
+## #803 Stage 1 data probe (2026-12-01, `data/public/nf57_probe.json`): blocked
+- **CryptoRank** launchpad pages, past-ICO list and API v0 all return HTTP 403 to GitHub Actions. There is no machine-readable
+  list of past sales (sale price, listing date, token contract).
+- **GeckoTerminal** pool and price API works, but its history is about 6 months.
+- **Without a sale list, Stage 1 cannot run.** Not pursued unless Jx can export CryptoRank's "Download Data" CSV of past sales
+  (behind its site, a facts-only-Jx-can-obtain item).
