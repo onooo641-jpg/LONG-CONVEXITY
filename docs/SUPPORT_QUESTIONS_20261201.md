@@ -59,3 +59,16 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
 13. **Mostly answered from Topstep's own page (8284217, 2026-12-01):** passed Combines wait until activated ("If you have
     multiple passed Trading Combines…"; with 5 XFAs the button is greyed out until one closes), and a passed Combine's
     subscription is cancelled automatically. Still to ask: "Is there a time limit for activating a passed Combine?"
+
+## DayTraders (S2F, #841)
+14. "What does the S2F (Straight-to-Sim-Funded) 50K cost today, and is there a reset or repurchase price? May I hold S2F and
+    EOD accounts at the same time, and how many in total?"
+    - **Why:** #841 found my own five streams on 5 S2F 50K accounts make about $10.0K/yr at $199 (holdout $11.0K, cash
+      $5.0K) and $11.4K at $149, but only $5.8K at the third-party price of $342 (fails).
+    - **Break-even for the registered bar:** about $199.
+
+## The Trading Pit (Futures Instant, #841; only if Jx accepts the SC Investor Alert List caveat)
+15. "What does Futures Instant 50K cost? How many Futures Instant accounts may one person hold, and does that count together
+    with Futures Prime accounts?"
+    - **Why:** #841, information only: about $13.9K/yr at $199 and $10.4K/yr at $299 (5 accounts, real-time model). At
+      $299 it fails the cash bar ($6.6K needed).

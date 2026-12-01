@@ -1,0 +1,12 @@
+#841 information only: price grid, 5 accounts, real-time model (2021-26 $/yr | holdout $/yr | cash)
+
+  DayTraders S2F 50K   $ 149: $ 11,449/yr | $ 12,867/yr | cash $ 3,725
+  DayTraders S2F 50K   $ 199: $  9,989/yr | $ 11,009/yr | cash $ 4,975
+  DayTraders S2F 50K   $ 249: $  8,529/yr | $  9,151/yr | cash $ 6,225
+  DayTraders S2F 50K   $ 299: $  7,070/yr | $  7,293/yr | cash $ 7,475
+  DayTraders S2F 50K   $ 342: $  5,814/yr | $  5,695/yr | cash $ 8,550
+  TTP Instant 50K      $ 149: $ 15,644/yr | $ 16,871/yr | cash $ 3,278
+  TTP Instant 50K      $ 199: $ 13,893/yr | $ 14,783/yr | cash $ 4,378
+  TTP Instant 50K      $ 249: $ 12,141/yr | $ 12,695/yr | cash $ 5,478
+  TTP Instant 50K      $ 299: $ 10,390/yr | $ 10,606/yr | cash $ 6,578
+  TTP Instant 50K      $ 342: $  8,883/yr | $  8,811/yr | cash $ 7,524

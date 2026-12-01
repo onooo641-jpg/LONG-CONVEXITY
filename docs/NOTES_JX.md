@@ -1322,3 +1322,21 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - ES LONDON −$926.
   - Day total: −$1,546. One day says nothing about the edge; the gate is 20 clean sessions (mechanics), not P&L.
 - Friend's model (ltf_sweep): sell, stopped, −$832.
+
+## 2026-12-01 — #841 own streams at other firms: one conditional pass (DayTraders S2F at $199)
+- Goat Funded Futures looked ideal (own bots allowed, copying your own trades across firms allowed, 5 funded per product
+  type, separately counted). Then the repo's verified page check showed **Malaysia is restricted** (help article 14094470).
+  Excluded at Stage 0.
+- Scan of #829's five streams, 5 accounts each, real-time loss limit, 2021–26:
+
+  | Product | $/yr | Holdout $/yr | Cash | Verdict |
+  |---|---|---|---|---|
+  | DayTraders S2F 50K $199 | $9,989 | $11,009 | $4,975 | **PASS** |
+  | DayTraders S2F 50K $342 (third-party) | $5,814 | $5,695 | $8,550 | fail (cash) |
+  | TTP Instant 50K $299 | $10,390 | $10,606 | $6,578 | fail (cash) |
+  | FTMO Futures Growth / Pro | $861 / $3,132 | | $15–21K | fail |
+  | Blueberry Ascent 50K | $216 | | $14.6K | fail |
+
+- **Price decides it** (information grid, not a test): S2F makes $11.4K/yr at $149, $10.0K at $199 and $7.1K at $299;
+  TTP Instant makes $13.9K at $199. Support questions 14 and 15 ask the prices and account limits.
+- DayTraders allows up to 20 accounts, so S2F could sit beside the EOD accounts of #836 if both are priced right.

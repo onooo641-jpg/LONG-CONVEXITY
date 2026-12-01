@@ -39,6 +39,8 @@
   | ~~Lucid's cap is per product~~ — **answered no** on Lucid's own page | (#835 closed) | — |
   | DayTraders EOD 50K costs ≤ ~$99 (Q10) | DayTraders 5 accounts (#836) | +$8.1K (up to 20 accounts allowed) |
   | You accept TTP's SC alert-list caveat (drawdown confirmed end-of-day on TTP's own page; Q11 for the evening session) | TTP 5 accounts (#837) | +$13.2K (+$10.7K without Asia) |
+  | DayTraders S2F 50K costs ≤ ~$199 (Q14) | DayTraders S2F 5 accounts (#841, real-time model) | +$10.0K (+$11.4K at $149) |
+  | TTP Futures Instant 50K costs ≤ ~$199 (Q15) | TTP Instant 5 accounts (#841, information) | +$13.9K |
 
   - Each "no" closes that line. Lucid alone (#829) stands without any of them.
 - **Biggest new lever, if Lucid confirms how reserves work (#839b, support Q12):** Lucid allows 5 evaluations "in reserve"

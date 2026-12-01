@@ -1,0 +1,15 @@
+#841 #829's five own streams (1.25R) on other firms' products, 5 accounts each
+
+PASS (real-time model): 2021-26 >= $5,000/yr, holdout >= $3,000/yr, cash <= $5,000
+
+  TTP Instant 50K $299 [sens]                              risk $  900 | real-time: $ 10,390/yr, holdout $ 10,606/yr, cash $ 6,578 fail | EOD info: $ 13,757/yr, holdout $ 15,324/yr, cash $ 5,980
+  TTP Instant 50K $499 [sens]                              risk $  900 | real-time: $  3,384/yr, holdout $  2,254/yr, cash $12,194 fail | EOD info: $  8,227/yr, holdout $  8,528/yr, cash $11,450
+  DayTraders S2F 50K $199, DLL $1,250 pause                risk $1,094 | real-time: $  9,989/yr, holdout $ 11,009/yr, cash $ 4,975 PASS | EOD info: $ 10,807/yr, holdout $ 13,055/yr, cash $ 3,781
+  DayTraders S2F 50K $342, DLL $1,250 pause                risk $1,094 | real-time: $  5,814/yr, holdout $  5,695/yr, cash $ 8,550 fail | EOD info: $  7,468/yr, holdout $  8,702/yr, cash $ 6,498
+  FTMO Futures Growth 50K                                  risk $  900 | real-time: $    861/yr, holdout $ -1,444/yr, cash $20,618 fail | EOD info: $  9,491/yr, holdout $ 11,099/yr, cash $12,982
+  FTMO Futures Pro 50K                                     risk $  800 | real-time: $  3,132/yr, holdout $  2,235/yr, cash $15,025 fail | EOD info: $  8,185/yr, holdout $  8,969/yr, cash $10,281
+  Blueberry Ascent 50K                                     risk $  900 | real-time: $    216/yr, holdout $  1,228/yr, cash $14,621 fail | EOD info: $  8,469/yr, holdout $  8,783/yr, cash $10,559
+  TFD Static Core [info: Malaysia unverified]              risk $  700 | real-time: $  4,835/yr, holdout $  6,470/yr, cash $ 7,729 fail | EOD info: $  5,827/yr, holdout $  8,707/yr, cash $ 6,591
+  TFD Static Pro [info: Malaysia unverified]               risk $1,050 | real-time: $  9,993/yr, holdout $ 12,639/yr, cash $ 6,827 fail | EOD info: $ 11,327/yr, holdout $ 15,781/yr, cash $ 5,428
+
+VERDICT #841: PASS for DayTraders S2F 50K $199, DLL $1,250 pause (usable only once Stage 0 items clear)
