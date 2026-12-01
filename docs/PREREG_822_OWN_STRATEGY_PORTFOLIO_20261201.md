@@ -70,3 +70,22 @@ Run once more and confirm identical output. Add ledger rows (FIGURES_LEDGER) and
 ```
 uv run python -m scripts.own_portfolio_822_20261201 | tee docs/jx_runs/own_portfolio_822_20261201.txt
 ```
+
+## Addendum A (2026-12-01, after the registered run printed PASS, before any replay): the executable replay gate
+The registered run took orders from each strategy's full-history generator. The standing rule says no idea is PASS until a
+program that sees only what was knowable has reproduced its trades. **So #822's PASS is provisional until this gate is
+passed.**
+
+**Replay:**
+- 80 random trading days per selected strategy, 2016–26, seed 1, from `scripts/replay_822_20261201.py`.
+- For each day, step every 5 minutes from 06:55 to 16:00 ET.
+- At each step, run the strategy on the 5-minute bars **closed by then** (lookback 5 calendar days), and keep the orders for
+  that day whose `valid_from` ≤ now. The first version of each order seen is what a live bot would have sent.
+- Compare with the orders the same generator gives for that day with the whole day available (same 5-day lookback).
+
+**Per-day classes:**
+- **identical:** the same set of (`valid_from`, side, entry, stop, target), prices within 1e-6;
+- **differs:** any order missing, extra or changed. That means a look-ahead or a repaint.
+
+**Gate:** each selected strategy has ≥ 98% of its days identical. A strategy that fails is removed from P-own, and the
+registered P-own checks are re-run without it. #822 stays PASS only if they still hold.
