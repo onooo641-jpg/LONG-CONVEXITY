@@ -94,3 +94,11 @@ uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826
   was their shape.
 - **Design rule:** stop ≥ ~20 NQ points (≤ ~22 micros at $900 risk, ≤ ~$28 commission a trade). Target 1.25R (Lucid) or 1.75R
   (Topstep). One trade a day.
+
+## Addendum C (2026-12-01, before running): risk per trade
+- Zero-edge trades on the friend's dates.
+- Risk per trade ∈ {$500, $700, $900, $1,100}. Commission scales with contracts: $30 a trade at $900, so $30 × risk / 900.
+- Shapes: LucidFlex 40% rule at k 1.25, and Topstep Consistency at k 1.75.
+- At $1,100 and k 1.25 a winning day is $1,375, 46% of the $3,000 target, so the 40% rule bites. That is part of what is
+  measured.
+- 200 runs, seed 1. Descriptive. It informs the risk setting of any future own strategy; #829's streams stay at $900.
