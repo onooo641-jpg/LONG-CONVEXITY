@@ -38,3 +38,11 @@ If #832 fails, #829's P5 stays the plan.
 ```
 uv run python -m scripts.stream_pool_832_20261201 | tee docs/jx_runs/stream_pool_832_20261201.txt
 ```
+
+## Result (2026-12-01; re-run identical; `docs/jx_runs/stream_pool_832_20261201.txt`): FAIL; #829's P5 stays the plan
+- **Selected on SEARCH:** RTY NY 30m, ES NY 15m, YM NY 15m, ES LONDON 30m, YM ASIA 30m.
+- **Three of them are New York streams in correlated markets.** They trade at the same time, so the anti-hedge filter skipped
+  309, 121 and 121 of their trades.
+- **2021–26:** $9,257/yr against P5's $14,951; HOLDOUT $9,799 against $14,875. YM ASIA's VALIDATE coin flip is negative.
+- **Lesson:** under a 5-account cap with the hedge ban, streams separated in time beat streams with the highest SEARCH score.
+  YM and RTY outside the New York session trade too rarely (7–58 a year) to matter.

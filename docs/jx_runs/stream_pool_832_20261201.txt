@@ -1,0 +1,47 @@
+#832 stream pool: NQ/ES/YM/RTY x ASIA/LONDON/NY x L 15/30/60 at LucidFlex (40% rule), 1.25R
+
+  NQ  ASIA   15m   71/yr comm $ 17.4 | SEAR real $     167 flip $    766 | VALI real $   8,003 flip $  2,196 | HOLD real $   4,618 flip $  6,388
+  NQ  ASIA   30m   92/yr comm $ 16.1 | SEAR real $   3,422 flip $  1,002 | VALI real $   8,210 flip $  3,269 | HOLD real $   3,608 flip $  5,298
+  NQ  ASIA   60m   98/yr comm $ 14.9 | SEAR real $   1,397 flip $  1,067 | VALI real $   3,597 flip $  2,541 | HOLD real $   7,444 flip $  3,836
+  NQ  LONDON 15m  105/yr comm $ 16.1 | SEAR real $   1,736 flip $  1,645 | VALI real $  13,882 flip $  6,661 | HOLD real $   3,314 flip $  9,186
+  NQ  LONDON 30m  129/yr comm $ 14.9 | SEAR real $   3,049 flip $  2,419 | VALI real $  17,012 flip $  7,869 | HOLD real $  -1,146 flip $  9,099
+  NQ  LONDON 60m  122/yr comm $ 12.4 | SEAR real $    -196 flip $  2,085 | VALI real $  10,604 flip $  5,926 | HOLD real $   2,653 flip $  7,631
+  NQ  NY     15m  178/yr comm $  8.7 | SEAR real $   2,044 flip $ 10,694 | VALI real $  15,912 flip $ 11,717 | HOLD real $  16,818 flip $  9,312
+  NQ  NY     30m  165/yr comm $  7.4 | SEAR real $    -807 flip $  9,505 | VALI real $   7,230 flip $  8,102 | HOLD real $  14,090 flip $  5,339
+  NQ  NY     60m  126/yr comm $  7.4 | SEAR real $   1,482 flip $  6,559 | VALI real $   5,077 flip $  2,615 | HOLD real $   5,761 flip $  1,650
+  ES  ASIA   15m   32/yr comm $ 21.1 | SEAR real $     404 flip $    494 | VALI real $     758 flip $    440 | HOLD real $   6,865 flip $  1,064
+  ES  ASIA   30m   50/yr comm $ 19.8 | SEAR real $  -1,041 flip $    324 | VALI real $   1,508 flip $    214 | HOLD real $   2,968 flip $  1,462
+  ES  ASIA   60m   63/yr comm $ 17.4 | SEAR real $     136 flip $    176 | VALI real $  -1,362 flip $    323 | HOLD real $   7,003 flip $  1,162
+  ES  LONDON 15m   53/yr comm $ 19.8 | SEAR real $     758 flip $    647 | VALI real $    -941 flip $  2,264 | HOLD real $    -541 flip $  2,354
+  ES  LONDON 30m   80/yr comm $ 18.6 | SEAR real $   6,708 flip $  1,280 | VALI real $    -945 flip $  3,181 | HOLD real $   5,537 flip $  3,685
+  ES  LONDON 60m   94/yr comm $ 17.4 | SEAR real $    -988 flip $  1,749 | VALI real $     754 flip $  2,605 | HOLD real $    -301 flip $  3,580
+  ES  NY     15m  145/yr comm $ 14.9 | SEAR real $  16,578 flip $  5,770 | VALI real $   9,062 flip $ 10,044 | HOLD real $  15,958 flip $ 10,497
+  ES  NY     30m  163/yr comm $ 12.4 | SEAR real $   4,303 flip $  6,745 | VALI real $   9,628 flip $  9,079 | HOLD real $   5,508 flip $  9,446
+  ES  NY     60m  151/yr comm $ 11.2 | SEAR real $     349 flip $  6,303 | VALI real $  11,739 flip $  5,517 | HOLD real $  10,800 flip $  5,201
+  YM  ASIA   15m   11/yr comm $ 21.1 | SEAR real $    -561 flip $   -401 | VALI real $    -400 flip $   -320 | HOLD real $    -242 flip $   -321
+  YM  ASIA   30m   23/yr comm $ 22.3 | SEAR real $   5,701 flip $    368 | VALI real $    -482 flip $   -401 | HOLD real $    -400 flip $    230
+  YM  ASIA   60m   32/yr comm $ 19.8 | SEAR real $   1,158 flip $    170 | VALI real $    -641 flip $   -521 | HOLD real $   2,829 flip $   -481
+  YM  LONDON 15m   25/yr comm $ 21.1 | SEAR real $    -801 flip $    386 | VALI real $    -882 flip $    337 | HOLD real $    -962 flip $    247
+  YM  LONDON 30m   46/yr comm $ 19.8 | SEAR real $   1,458 flip $    657 | VALI real $  -1,522 flip $  1,035 | HOLD real $    -493 flip $    463
+  YM  LONDON 60m   58/yr comm $ 18.6 | SEAR real $  -1,204 flip $    445 | VALI real $    -703 flip $    987 | HOLD real $  -1,362 flip $    548
+  YM  NY     15m  143/yr comm $ 16.1 | SEAR real $  13,910 flip $  4,851 | VALI real $  10,223 flip $  8,476 | HOLD real $   5,098 flip $  9,455
+  YM  NY     30m  154/yr comm $ 13.6 | SEAR real $  12,233 flip $  6,626 | VALI real $   5,521 flip $  7,141 | HOLD real $   5,002 flip $  7,608
+  YM  NY     60m  142/yr comm $ 11.2 | SEAR real $   9,029 flip $  4,634 | VALI real $     594 flip $  4,521 | HOLD real $   2,041 flip $  3,279
+  RTY ASIA   15m    7/yr comm $ 22.3 | SEAR real $    -240 flip $   -240 | VALI real $    -320 flip $   -240 | HOLD real $    -241 flip $   -320
+  RTY ASIA   30m   13/yr comm $ 21.1 | SEAR real $     877 flip $   -321 | VALI real $   1,450 flip $   -321 | HOLD real $     551 flip $   -400
+  RTY ASIA   60m   20/yr comm $ 19.8 | SEAR real $   2,797 flip $   -321 | VALI real $     621 flip $   -321 | HOLD real $    -482 flip $   -401
+  RTY LONDON 15m   12/yr comm $ 22.3 | SEAR real $    -241 flip $   -321 | VALI real $    -801 flip $   -401 | HOLD real $    -640 flip $   -322
+  RTY LONDON 30m   25/yr comm $ 21.1 | SEAR real $    -480 flip $   -322 | VALI real $  -1,202 flip $    220 | HOLD real $    -561 flip $    294
+  RTY LONDON 60m   39/yr comm $ 21.1 | SEAR real $    -720 flip $   -481 | VALI real $  -1,522 flip $    123 | HOLD real $   4,249 flip $    596
+  RTY NY     15m  142/yr comm $ 16.1 | SEAR real $   1,596 flip $  3,265 | VALI real $  17,354 flip $  9,582 | HOLD real $     869 flip $  8,170
+  RTY NY     30m  157/yr comm $ 13.6 | SEAR real $  20,348 flip $  4,180 | VALI real $   4,857 flip $  6,922 | HOLD real $  14,124 flip $  6,306
+  RTY NY     60m  138/yr comm $ 11.2 | SEAR real $  13,762 flip $  3,559 | VALI real $   8,158 flip $  2,837 | HOLD real $  11,330 flip $  2,536
+
+SELECTED (top 5 by SEARCH real): RTY NY 30m ($20,348), ES NY 15m ($16,578), YM NY 15m ($13,910), ES LONDON 30m ($6,708), YM ASIA 30m ($5,701)
+anti-hedge skipped RTY:NY:30 309, ES:NY:15 121, YM:NY:15 121, ES:LONDON:30 0, YM:ASIA:30 0
+  JUDGED   $  9,257/yr | cash on hand $  2,403  (#829 P5: $14,951/yr)
+  HOLDOUT  $  9,799/yr | cash on hand $  2,322  (#829 P5: $14,875/yr)
+configurations needing the replay gate: RTY NY 30m, YM NY 15m, YM ASIA 30m
+
+PASS checks (replay gate separate): >= P5 + $2K NO, holdout > P5 NO, cash <= $10K yes, validate flip > 0 each NO
+VERDICT #832 FAIL (keep #829 P5)
