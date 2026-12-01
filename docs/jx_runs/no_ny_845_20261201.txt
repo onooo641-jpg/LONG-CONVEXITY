@@ -1,0 +1,12 @@
+#845 Lucid own plans without NY streams (#843 move-live model, #842 ladder, anti-hedge across accounts)
+
+  touch   A (3 accounts)         SEARCH $  2,682/yr | JUDGED $  6,463/yr (cash $ 3,221, events 2) | HOLDOUT $  4,118/yr | vs P5 (#843) -51%
+  touch   B (5, copies)          SEARCH $  3,992/yr | JUDGED $ 12,128/yr (cash $ 5,963, events 2) | HOLDOUT $  6,270/yr | vs P5 (#843) -9%
+  touch   C (5, other lengths)   SEARCH $  3,115/yr | JUDGED $  9,007/yr (cash $ 3,528, events 2) | HOLDOUT $  4,766/yr | vs P5 (#843) -32%
+  through A (3 accounts)         SEARCH $  2,744/yr | JUDGED $  3,653/yr (cash $ 5,026, events 1) | HOLDOUT $  1,638/yr | vs P5 (#843) -70%
+  through B (5, copies)          SEARCH $  4,054/yr | JUDGED $  7,865/yr (cash $ 7,970, events 1) | HOLDOUT $  3,790/yr | vs P5 (#843) -36%
+  through C (5, other lengths)   SEARCH $  2,897/yr | JUDGED $  7,670/yr (cash $ 3,608, events 2) | HOLDOUT $  4,135/yr | vs P5 (#843) -37%
+
+Chosen on SEARCH: B (5, copies)
+PASS checks: JUDGED >= $9,000/yr yes, HOLDOUT >= $7,000/yr NO, cash <= $10K yes; no new configuration (no replay needed)
+VERDICT #845 FAIL
