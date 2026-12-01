@@ -22,6 +22,10 @@
   | **5 Topstep (friend) + 5 Lucid (own)** | **$37.2K** (holdout $35.3K) | **$5.3K** |
   | 10 accounts all on the friend's bot (only if Lucid says yes) | $60.0K | $11.0K |
 
+- **Cash needed, by start month** (118 starts 2016–25):
+  - Plan B: typical $2.5K, worst $4.1K. First-year net median $10.8K; 14% of starts lose money in year one.
+  - Plan D: typical $5.0K, worst $10.1K. First-year net median $16.7K.
+  - **Plan B is the first step.**
 - **Honest limits:**
   - It's a backtest. The strategies themselves are worse than coin flips; the money is Lucid's rules, which can change.
   - More accounts means more recycling, which matters for Topstep's "account stacking" clause. Ask first.
