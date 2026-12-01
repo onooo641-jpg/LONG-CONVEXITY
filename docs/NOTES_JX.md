@@ -1350,3 +1350,21 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   $3,628/yr). Tighter stops mean more micros, which the plan caps on a new funded account.
   - Every earlier friend-at-Lucid figure (e.g. Plan E's Lucid share) is superseded by this. Topstep figures are unaffected:
     Topstep's own scaling plan was already modelled.
+
+## 2026-12-01 — #843 Lucid's move-to-live event: own plan −6 to −11%, reserves fail
+- **Lucid's own page (16558826).** After any account's 5th payout (or at Lucid's discretion):
+  - **every** funded account with a payout moves live;
+  - **all other simulated accounts close**, reserve evaluations included. Lucid's own words: "do not keep evaluations in
+    reserve".
+  - Nobody in the household may trade sim while live. After blowing a live account there is a 2-week cooldown.
+- The model had ended only the one account. #843 models the event (live accounts run under Lucid's live rules until they
+  bust; sim restarts 14 days later). Validation: exact.
+- **#829, 5 own streams:** $13,259/yr with touch fills, $12,237/yr with through fills (was $14,951 / $13,001). Holdout
+  $13,096 / $11,141. Still passes its own bars. 3–4 move-live events in 2021–26.
+- **#839b reserves:** $15,342 / $14,874/yr (was $19,190 / $17,550). With touch fills, 1.16× no reserve: **fails** the
+  registered 1.2× bar. Reserves still add about $2–2.6K/yr, but each move-live event closes them unpaid. Q12 stays useful
+  only as a small extra.
+- If Jx declines live (variant B, information): P5 $13,497 / $11,434/yr.
+- **Same clause elsewhere:** DayTraders' S2F payout page says "If you're called to live: your simulated accounts are
+  closed". #836 and #841 do not model that, so treat them as optimistic by a similar 5–15%.
+- **Plan figure to use now:** Lucid 5 own about **$12–13K/yr** (2021–26 backtest), cash about $3.5–5K.

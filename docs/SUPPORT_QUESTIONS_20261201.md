@@ -72,3 +72,9 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     with Futures Prime accounts?"
     - **Why:** #841, information only: about $13.9K/yr at $199 and $10.4K/yr at $299 (5 accounts, real-time model). At
       $299 it fails the cash bar ($6.6K needed).
+
+## Lucid (move to live, #843; worth asking before buying)
+16. "When I'm moved live, are my evaluation accounts closed without a refund? How long does a live account have to be blown
+    before I can buy evaluations again, and can I decline live (cash-out) and restart straight away? How much is the cash-out
+    for a 50K LucidFlex account?" (#843 assumes the worst reading: all sim accounts closed, no refund, 14-day cooldown after
+    the last live account ends.)

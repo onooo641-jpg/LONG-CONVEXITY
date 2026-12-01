@@ -7,6 +7,8 @@
   - They're yours, not the friend's, so no shared-strategy or coordination rule applies.
 - **5 Lucid accounts** (Lucid's household cap):
   - **2021–26 backtest: $15.0K/yr with about $3K cash on hand.** Holdout 2024–26: $14.9K/yr.
+  - **Corrected late on 1 Dec (#843):** Lucid moves you live after any account's 5th payout and closes every other sim
+    account. Modelled, it's **$13.3K/yr (touch fills) / $12.2K/yr (realistic fills)**, cash $3.6–4.9K. Still passes.
   - Full 2016–26: $11.2K/yr; every year except 2016 positive.
 - **Checks passed:**
   - pre-registered with search/validate/holdout years;
@@ -16,7 +18,7 @@
 - **Honest limits:**
   - **Mostly the firm's structure:** random-sign trades on the same schedule make $13K/yr.
   - Entries 1–3 minutes late drop it to about $9.3K/yr.
-  - **Realistic: about $9–15K/yr on about $3K.** With realistic limit fills (price must trade through the order):
+  - **Realistic: about $9–13K/yr on about $3–5K** (after #843). With realistic limit fills (price must trade through the order):
     $13.0K/yr (holdout $12.3K) on $3.6K. Plan with about $12K.
   - Lucid's rules can change; the radar now watches them daily.
 - **Next, no money needed:** the free forward log on Actions now runs all 5 engines every weekday. **Buy only after 20 clean
@@ -43,7 +45,8 @@
   | TTP Futures Instant 50K costs ≤ ~$199 (Q15) | TTP Instant 5 accounts (#841, information) | +$13.9K |
 
   - Each "no" closes that line. Lucid alone (#829) stands without any of them.
-- **Biggest new lever, if Lucid confirms how reserves work (#839b, support Q12):** Lucid allows 5 evaluations "in reserve"
+- **~~Biggest new lever~~ — mostly cancelled by #843:** moving live closes reserve evaluations, so the gain falls to
+  about +$2–2.6K/yr ($14.9–15.3K/yr in total), below the registered bar. Original note: **(#839b, support Q12):** Lucid allows 5 evaluations "in reserve"
   beside 5 funded accounts. A reserve that has already passed replaces a failed funded account at once, so there is less time
   waiting on evaluations.
   - **About $17.5–19.2K/yr instead of $13–15K**, with the same ~$3–4K of cash (backtest 2021–26; holdout $17.7K with

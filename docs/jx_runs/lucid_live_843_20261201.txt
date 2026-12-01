@@ -1,0 +1,40 @@
+#843 Lucid move-to-live event, 5 LucidFlex 50K accounts (#829 streams; #842 scaling plan)
+
+  validation JUDGED  reserve=False: trigger off $87,018 vs #839b pieces $87,018
+  validation JUDGED  reserve=True : trigger off $111,661 vs #839b pieces $111,661
+  validation HOLDOUT reserve=False: trigger off $42,027 vs #839b pieces $42,027
+  validation HOLDOUT reserve=True : trigger off $50,344 vs #839b pieces $50,344
+  validation OK
+
+  touch   no reserve before (no event)        JUDGED  $ 14,943/yr, cash $ 3,046, events 0, paused     0 days
+  touch   no reserve before (no event)        HOLDOUT $ 14,875/yr, cash $ 3,046, events 0, paused     0 days
+  touch   no reserve A: move live (judged)    JUDGED  $ 13,259/yr, cash $ 3,567, events 4, paused   151 days
+  touch   no reserve A: move live (judged)    HOLDOUT $ 13,096/yr, cash $ 3,567, events 2, paused    79 days
+  touch   no reserve B: decline live (info)   JUDGED  $ 13,497/yr, cash $ 3,046, events 4, paused    56 days
+  touch   no reserve B: decline live (info)   HOLDOUT $ 12,542/yr, cash $ 3,046, events 2, paused    28 days
+  touch   reserves   before (no event)        JUDGED  $ 19,175/yr, cash $ 3,124, events 0, paused     0 days
+  touch   reserves   before (no event)        HOLDOUT $ 17,818/yr, cash $ 3,124, events 0, paused     0 days
+  touch   reserves   A: move live (judged)    JUDGED  $ 15,342/yr, cash $ 4,607, events 4, paused   153 days
+  touch   reserves   A: move live (judged)    HOLDOUT $ 15,122/yr, cash $ 4,607, events 2, paused    81 days
+  touch   reserves   B: decline live (info)   JUDGED  $ 14,593/yr, cash $ 3,448, events 4, paused    56 days
+  touch   reserves   B: decline live (info)   HOLDOUT $ 12,592/yr, cash $ 3,448, events 2, paused    28 days
+  through no reserve before (no event)        JUDGED  $ 13,005/yr, cash $ 3,766, events 0, paused     0 days
+  through no reserve before (no event)        HOLDOUT $ 12,326/yr, cash $ 3,766, events 0, paused     0 days
+  through no reserve A: move live (judged)    JUDGED  $ 12,237/yr, cash $ 4,888, events 3, paused   130 days
+  through no reserve A: move live (judged)    HOLDOUT $ 11,141/yr, cash $ 4,888, events 2, paused    79 days
+  through no reserve B: decline live (info)   JUDGED  $ 11,434/yr, cash $ 3,766, events 3, paused    42 days
+  through no reserve B: decline live (info)   HOLDOUT $  9,357/yr, cash $ 3,766, events 2, paused    28 days
+  through reserves   before (no event)        JUDGED  $ 18,224/yr, cash $ 3,948, events 0, paused     0 days
+  through reserves   before (no event)        HOLDOUT $ 17,710/yr, cash $ 3,043, events 0, paused     0 days
+  through reserves   A: move live (judged)    JUDGED  $ 14,874/yr, cash $ 5,848, events 4, paused   164 days
+  through reserves   A: move live (judged)    HOLDOUT $ 15,460/yr, cash $ 5,848, events 2, paused    77 days
+  through reserves   B: decline live (info)   JUDGED  $ 13,778/yr, cash $ 3,948, events 4, paused    56 days
+  through reserves   B: decline live (info)   HOLDOUT $ 12,922/yr, cash $ 3,043, events 2, paused    28 days
+
+  #828 three NQ accounts under A, 2021-26: $10,057/yr (events 1)
+
+Re-judging (judged = variant A):
+  touch: #829 P5 $14,943 -> $13,259/yr (-11.3%) SUPERSEDE; cash $3,567 ok; vs #828 3 accounts +$3,202 ok
+  touch: #839b $19,175 -> $15,342/yr (-20.0%) SUPERSEDE; >= 1.2 x no reserve NO (1.16x); holdout yes; cash ok
+  through: #829 P5 $13,005 -> $12,237/yr (-5.9%) SUPERSEDE; cash $4,888 ok; vs #828 3 accounts +$2,180 ok
+  through: #839b $18,224 -> $14,874/yr (-18.4%) SUPERSEDE; >= 1.2 x no reserve yes (1.22x); holdout yes; cash ok
