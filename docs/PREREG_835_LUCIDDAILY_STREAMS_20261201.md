@@ -25,3 +25,15 @@ running a stream hold the same position.
 ```
 uv run python -m scripts.luciddaily_835_20261201 | tee docs/jx_runs/luciddaily_835_20261201.txt
 ```
+
+## Result (2026-12-01; re-run identical): PASS, usable only if Lucid counts the cap per product
+**Run:** `docs/jx_runs/luciddaily_835_20261201.txt`.
+- **5 LucidDaily accounts at 1.5R:** 2021–26 **$12,693/yr**, cash on hand $5,466. HOLDOUT $10,649/yr; VALIDATE
+  $14,535/yr.
+- **VALIDATE coin-flip portfolio:** median $8,255/yr (> 0).
+- **Replay gate:** all 5 streams at 1.5R, 60 of 60 days identical (`docs/jx_runs/replay_835_nq_20261201.txt`,
+  `replay_835_es_20261201.txt`). That is more than the registered 2-day spot check.
+- **Information:** 10 accounts (#829 on LucidFlex + #835 on LucidDaily) make **$27,645/yr** (holdout $25,524) with $6,471
+  cash on hand. Each stream trades on two accounts with the same direction and timing.
+- **Condition:** Lucid's support must confirm that the 5-funded-account cap counts per product (question 9). If the cap
+  counts across products, #835 cannot be used.

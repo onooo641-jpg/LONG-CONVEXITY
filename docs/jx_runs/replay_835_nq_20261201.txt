@@ -1,0 +1,7 @@
+#828/#829 executable replay, NQ (1-minute steps, closed bars only) vs whole-day generator
+
+   ASIA   30m 1.5R: days 60, identical 60 (100%) -> ok
+   LONDON 30m 1.5R: days 60, identical 60 (100%) -> ok
+   NY     15m 1.5R: days 60, identical 60 (100%) -> ok
+
+VERDICT replay gate (#828/#829): PASS

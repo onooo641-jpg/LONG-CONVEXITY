@@ -30,6 +30,9 @@
   | Lucid 3 own (no NY) + Topstep 5 × friend | $37.1K | $40.7K | $6.8K | −$15.6K |
 
   - Topstep rows need Topstep's OK on the friend's strategy (support question 1), and the friend must not trade it at Topstep.
+- **Possible second set of 5 (#835, PASS on its own checks):** the same streams on **LucidDaily** at 1.5R.
+  - $12.7K/yr on their own; **10 accounts together $27.6K/yr (holdout $25.5K) on about $6.5K cash.**
+  - Only if Lucid counts the 5-account cap per product (support question 9).
 - **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
   - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
 

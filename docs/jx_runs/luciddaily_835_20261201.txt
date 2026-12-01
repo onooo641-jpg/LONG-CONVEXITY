@@ -1,0 +1,11 @@
+#835 #829's streams at 1.5R on LucidDaily $85.40 (50% evaluation consistency); anti-hedge skipped NQ:ASIA 0, NQ:LONDON 16, NQ:NY 71, ES:NY 83, ES:LONDON 15
+
+  JUDGED   $ 12,693/yr | cash on hand $  5,466
+  HOLDOUT  $ 10,649/yr | cash on hand $  4,426
+  VALIDATE $ 14,535/yr | cash on hand $  5,466
+  VALIDATE coin-flip portfolio median $24,765 ($8,255/yr)
+  (information) 10 accounts #829 LucidFlex + #835 LucidDaily, JUDGED: $27,645/yr, cash on hand $6,471
+  (information) 10 accounts #829 LucidFlex + #835 LucidDaily, HOLDOUT: $25,524/yr, cash on hand $6,471
+
+PASS checks (replay spot-check separate): net >= $8K/yr yes, holdout > 0 yes, cash <= $10K yes, validate coin flip > 0 yes
+VERDICT #835 PROVISIONAL PASS (spot-check replay next; usable only if Lucid counts the cap per product)
