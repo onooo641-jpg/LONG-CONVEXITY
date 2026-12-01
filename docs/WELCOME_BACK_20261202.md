@@ -20,7 +20,16 @@
   - Lucid's rules can change; the radar now watches them daily.
 - **Next, no money needed:** the free forward log on Actions now runs all 5 engines every weekday. **Buy only after 20 clean
   sessions** (about 4 weeks).
-- **With the friend's bot on 1 Topstep account as well:** about $17.7K/yr (holdout $18.8K) on about $2.6K cash (backtest).
+- **Combined plans** (backtest 2021–26, anti-hedge across every account; ledger PL4/PL5):
+
+  | Plan | $/yr | Holdout $/yr | Cash on hand | Worst start dip |
+  |---|---|---|---|---|
+  | Lucid 5 own | $15.5K | $14.8K | $2.8K | −$3.0K |
+  | Lucid 5 own + Topstep 1 × friend | $17.7K | $18.8K | $2.6K | −$3.4K |
+  | Lucid 5 own + Topstep 3 × friend | $22.0K | $26.8K | $4.1K | −$4.6K |
+  | Lucid 3 own (no NY) + Topstep 5 × friend | $37.1K | $40.7K | $6.8K | −$15.6K |
+
+  - Topstep rows need Topstep's OK on the friend's strategy (support question 1), and the friend must not trade it at Topstep.
 - **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
   - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
 
