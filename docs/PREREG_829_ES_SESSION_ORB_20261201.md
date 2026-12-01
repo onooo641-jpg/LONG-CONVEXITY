@@ -69,3 +69,11 @@ uv run python -m scripts.es_session_orb_829_20261201 | tee docs/jx_runs/es_sessi
 - #829 survives any single tightening at $9–13K a year. All three together would cut it to about $4K and need $13K of cash.
 - **Rule:** if the radar's rule-page watch flags a LucidFlex change, re-run this script with the new values before buying
   another evaluation.
+
+## Addendum C (2026-12-01, before running): fill realism
+- Every #828/#829 figure used the engine's default "touch" fill: a limit fills when price reaches it. Live, a touch often does
+  not fill.
+- **Re-run of P5 with `entry_fill_mode="through"`** (price must trade one tick beyond the limit). Same streams, sessions,
+  anti-hedge and LucidFlex 40% model.
+- Reported: 2021–26 and HOLDOUT $/yr and cash on hand, beside the registered touch figures. Descriptive.
+- **Prior expectation:** this is the realistic case for a retest limit, so it is the number to plan with if it is lower.
