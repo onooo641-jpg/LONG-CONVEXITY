@@ -105,3 +105,31 @@ does; none is picked from the v1 numbers.
 **Same pass criteria:** the live program (all deviations on, kill switch on) ≥ 80% of the engine's $/yr **and** ≥
 $10,000/yr. If v2 fails, the honest live estimate is v2's figure, and the #529 numbers in `docs/EDGES_PASSED.md` and the
 investor material are restated to it. There is no v3 tuning.
+
+## Result v2 (2026-12-01, `docs/jx_runs/replay_529_executor_20261201_v2.txt`): FAIL, and the reason is in the engine
+- **Live program v2:** **$8,341/yr** (55% of the engine), kill switch never fired. Worst month −$3,487; largest drawdown −$7,997;
+  capacity reached on 40 days.
+- **Capacity is solved:** the watcher alone gives 98.3% of the reproduction.
+- **Deep days are the problem.** Alone, "both bids fill, each lot its own exit" costs −$5,668/yr.
+- **Root cause, from the engine's own fills (same window, harsh):**
+  - On the 966 coin-days where both bids filled, the #389 lot averaged **−0.74%**. The 2,019 shallow-only #389 fills averaged
+    +1.98%, and #522 fills +5.85%.
+  - The engine's merge (`D1.combined`) drops those 966 losing lots. That uses knowledge (did the #522 bid fill later that day?)
+    which a live program does not have when the #389 bid fills.
+  - **The $15,118 headline therefore contains a look-ahead.**
+- **Standalone books (executable as tested), $15K pot:** #522 alone **$9,084/yr** (1,106 fills); #389 alone $4,381/yr.
+- **Restated live estimate (as registered in addendum v2):** about **$8.3K/yr** on $15K on Hyperliquid, not $15K. dYdX and
+  Paradex figures come from the same merge, so they are overstated too (not replayed; scale ≈ 0.55 assumed).
+
+## Addendum v3 (registered 2026-12-01, before running): #522-only program, and an executable forward criterion
+This is **not a re-tune of v2.** It is a different rule that was registered and passed on its own earlier (#522, WK1: Stage 2
++3.97%/fill, t 5.89, PASS). It needs no knowledge of the future.
+- **Program:** the v2 executor with `--rules 522`: one bid per coin at the #522 level, exit at the next close. Capacity watcher
+  and kill switch as in v2.
+- **Faithfulness criterion:** replay ≥ **80%** of the #522-alone engine book ($9,084/yr) → **FAITHFUL**. Its $/yr is reported
+  as the #522-only live estimate. No absolute bar applies: this restates a figure, it does not test a new edge.
+- **Forward test (paper, 2026-12-01 → 2027-01-26):** the registered #529 verdict in `scripts/review_529_forward.py` stays as
+  registered. That scorer drops #389 fills on #522 coin-days, which is the same look-ahead.
+  - The script now also prints two **executable** figures: #522 alone, and both rules with every lot kept.
+  - **Go-live gate, registered now before any forward fill is scored:** #522 alone ≥ **30 fills and mean ≥ +1.0%**, on the
+    radar's harsh terms.

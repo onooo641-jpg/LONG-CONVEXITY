@@ -1,0 +1,18 @@
+Engine (R13 book, harsh, $15K pot, 2024-02-01..2026-10-31): fills 3125, $15,118/yr
+
+Executor, every deviation OFF (reproduction): fills 3006, $14,350/yr (94.9% of engine); bids placed 286,260
+   engine fills the executor does not take: 119; of them listed < 32 days before the fill: 17; other 102
+
+Each live deviation alone (others off):
+   previous-day sizing: fills 3006, $13,588/yr (89.9%; change $-762)
+   both bids fill on deep days (each lot its own exit): fills 3732, $8,682/yr (57.4%; change $-5,668)
+   capacity: watcher, 1 pot new a day + 2 pots open, first come first served: fills 1259, $14,864/yr (98.3%; change $+514)
+   price rounding (5 significant figures, down): fills 3005, $14,322/yr (94.7%; change $-28)
+   $10 minimum order: fills 2998, $14,286/yr (94.5%; change $-64)
+   delisted #522 holds kept (exit at last close): fills 3008, $16,031/yr (106.0%; change $+1,681)
+
+Live program (all deviations on):
+   kill switch off: fills 1345, $8,341/yr (55.2% of engine); capacity reached on 40 days; worst month $-3,487; largest drawdown $-7,997; exits at a delisted coin's last close 2; incomplete exits 0; killed: never
+   kill switch $7,500: fills 1345, $8,341/yr (55.2% of engine); capacity reached on 40 days; worst month $-3,487; largest drawdown $-7,997; exits at a delisted coin's last close 2; incomplete exits 0; killed: never
+
+VERDICT FAIL (live program with kill switch: $8,341/yr = 55.2% of engine; bar >= 80% and >= $10,000)
