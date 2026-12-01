@@ -1288,3 +1288,17 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   written by someone else.
 - **DayTraders (Q10):** EOD drawdown trails end-of-day closes, with a $1,250 daily loss limit on 50K. The price is not on the
   help pages, and the sitemap fetch returned nothing. Still ask.
+
+## 2026-12-01 — PC practice run of 1 Dec: FAIL, diagnosed and fixed (the code reaches the PC with tonight's pull)
+- **Exit test:** the entry filled and the bracket went on. Then every positions read was reset (WinError 10054) for 30
+  minutes, so the probe could not confirm the exit.
+  - Same pattern as 30 Nov. The fix (accept the order-state evidence: one exit order Filled, the other Cancelled) was
+    committed after the PC's last pull.
+- **Engine:** the dry-run order was placed correctly (sell 15:03 UTC). A bar request was reset at 15:07, and the run then
+  ended with exit 1 without another journal row. Likely cause: an uncaught timeout.
+- **Fixed today (tested):**
+  - the CrossTrade client treats timeouts as connection errors;
+  - it retries the read-only bar request (a POST);
+  - the engine now survives any unexpected tick error (`tick_crash`) and recovers its orders after a restart.
+- **Watch:** connection resets from CrossTrade on Jx's PC are frequent (31 in 30 minutes). If they continue after these
+  fixes, check the PC's network or ask CrossTrade support.

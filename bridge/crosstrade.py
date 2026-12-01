@@ -271,11 +271,13 @@ class CrossTradeBroker:
                     continue
                 # 408 = NT8 closed or the Add-On disconnected (CrossTrade's error table).
                 raise BrokerError(f"{method} {path} -> HTTP {exc.code}: {text!r}") from exc
-            except (urllib.error.URLError, ConnectionError, http.client.HTTPException) as exc:
-                # A reset or dropped connection (WinError 10054, seen 2026-11-30). A read is safe to repeat; an
-                # order-changing call is not repeated here, its caller decides (place() looks the order up first).
+            except (urllib.error.URLError, ConnectionError, http.client.HTTPException, TimeoutError) as exc:
+                # A reset or dropped connection (WinError 10054, seen 2026-11-30 and 12-01), or a read timeout (12-01: an
+                # uncaught timeout is the likely cause of that day's early exit). A read is safe to repeat, and so is the bar
+                # request, which is a POST that changes nothing. An order-changing call is not repeated here; its caller
+                # decides (place() looks the order up first).
                 why = getattr(exc, "reason", None) or exc
-                if method == "GET" and attempt < CONNECTION_RETRIES:
+                if (method == "GET" or path.endswith("/market/bars")) and attempt < CONNECTION_RETRIES:
                     self.sleep(1.0 + attempt)
                     continue
                 raise BrokerError(f"{method} {path} -> {why}") from exc

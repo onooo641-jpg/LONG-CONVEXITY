@@ -541,3 +541,40 @@ def test_exit_probe_still_fails_when_both_exit_orders_are_merely_gone(tmp_path):
     b = CrossTradeBroker(cfg, transport=sim, journal=j, sleep=lambda s: None)
     assert not exit_probe(cfg, b, j, sleep=lambda s: None, drive=b.protect_once, wait_s=8.0,
                           now=lambda: pd.Timestamp("2026-11-27 15:05", tz="UTC"))
+
+
+def test_a_timeout_is_a_broker_error_and_the_bar_request_is_retried(monkeypatch):
+    """2026-12-01: a reset on POST /market/bars, then the run ended; a raw timeout must never escape as a crash."""
+    import bridge.crosstrade as CT
+    calls = []
+
+    class Resp:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self):
+            return b'{"bars": [], "success": true}'
+
+    def fake_urlopen(req, timeout):
+        calls.append((req.get_method(), req.full_url.rsplit("/api", 1)[-1]))
+        if len(calls) == 1:
+            raise TimeoutError("The read operation timed out")
+        return Resp()
+
+    monkeypatch.setattr(CT.urllib.request, "urlopen", fake_urlopen)
+    b = CrossTradeBroker(_cfg(account_name="Sim101"), sleep=lambda s: None)
+    b._http("POST", "/v1/api/market/bars", {"x": 1})
+    assert [c[0] for c in calls] == ["POST", "POST"]           # the read-only bar request is repeated
+
+    calls.clear()
+
+    def always_timeout(req, timeout):
+        calls.append(req.get_method())
+        raise TimeoutError("timed out")
+    monkeypatch.setattr(CT.urllib.request, "urlopen", always_timeout)
+    with pytest.raises(BrokerError):
+        b.close_position()                                       # an order-changing call: one try, a BrokerError
+    assert calls == ["POST"]
