@@ -24,7 +24,7 @@ RULES, DLL = M.PRODUCTS["Lucid"]
 def per_day(t):
     """One row per trading day (exact for end-of-day loss-limit models; mechanical addendum)."""
     t = t.copy()
-    t["_d"] = t["exit_ts"].dt.tz_convert("America/New_York").dt.date
+    t["_d"] = t["trading_date"]                       # recycle()'s own day key (CME trading date)
     agg = {c: "sum" for c in ("gross_pnl", "net_pnl", "mae_usd") if c in t}
     agg.update({c: "max" for c in ("mfe_usd",) if c in t})
     agg.update({"exit_ts": "max", "entry_ts": "min", "contracts": "max", "direction": "first"})

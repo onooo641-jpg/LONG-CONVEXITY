@@ -44,3 +44,17 @@ uv run python -m scripts.stacking_830_20261201 | tee docs/jx_runs/stacking_830_2
   - the worst open loss set to the sum of the day's worst open losses (conservative; not used by EOD models);
   - exit time = the last exit.
 - This is exact for the EOD rules, not an approximation.
+
+## Result (2026-12-01; re-run identical; `docs/jx_runs/stacking_830_20261201.txt`): PASS
+| 2021-01..2026-10 | $/yr | Cash on hand | HOLDOUT $/yr | Coin-flip median $/yr |
+|---|---|---|---|---|
+| P5, one stream per account | $14,951 | $2,885 | $14,875 | $13,006 |
+| **Stacked, two streams per account** | **$24,723** | **$3,930** | **$25,855** | **$24,415** |
+
+- **Trades a year per account:** 150–201 stacked, against 79–171 for one stream.
+- **Reading:** the gain is the frequency effect #826 predicted: more trades per account under the 5-account cap. Real and coin
+  flip are about equal, so it is the firm's structure. The streams' own edge stays small.
+- **Modelling note:** the day merge is exact for Lucid's EOD rules. The daily cap is applied to the day's total ($1,200), as
+  the DLL would.
+- **Day-level check before money:** the forward log must show the two streams of an account never holding positions at the
+  same time. Their sessions don't overlap, so this holds by construction.
