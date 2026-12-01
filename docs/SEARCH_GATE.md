@@ -36,3 +36,5 @@ a time, and each is built fully (probe → pre-registration → scorer with test
 | 2026-12-01 | near-miss #447 (Pendle PT dislocations) | G4 ROI | ~1.2%/event × ~10/yr ≈ 12%/yr < 50% | — |
 | 2026-12-01 | near-miss #626/#627 (Bittensor subnet momentum) | G5 durability | a directional momentum bet; 3 subnets = 87% of profit | forward N16 only |
 | 2026-12-01 | near-miss #462 (recurring-buy calendar variant) | G5 durability | its confirmation #493 decayed (+2.4% → −0.1%) | — |
+| 2026-12-01 | near-miss #455 (mid-month 401(k) futures long) | G4 ROI | Batch F out of sample: about $3.2K/yr on $15K capital at 10× notional (CAP $150K), about 21%/yr; 50% needs 20×+ leverage on index longs (a 5% drop wipes it) | — |
+| 2026-12-01 | near-miss #531 (natural-gas winter premium) | G4 ROI | about +13.35%/winter on notional, one trade a year (t 1.25); 50% needs about 4× leverage on natural gas | — |

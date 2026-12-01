@@ -911,3 +911,16 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   (decayed).
 - **Left for time-split searches:** #455 (mid-month 401(k) flow, futures; out of sample t 2.35, about $3.2K/yr) and #531
   (natural-gas winter premium, t 1.25).
+
+## 2026-12-01 — near-miss review complete: no new edge
+- **Of 311 candidate rows (about 800 ideas):** 46 were near-misses or forward-only. After removing the decaying wick family,
+  low-yield vaults, prop and untestable rows, 7 were worth a second look.
+- **Searched with time splits:**
+  - #816 new-listing bids: FAIL. Search t 4.87 → 2025 t 0.98.
+  - #817 odd-lot tenders: FAIL on ROI. The edge is consistent, about $2.4K/yr; the capped version is forward-tested (#804b).
+- **Desk-failed by the gate:** #537/#540 (regime), #447 (ROI), #626/#627 (directional), #462 (decayed), #455 (ROI), #531 (ROI).
+- **Conclusion:**
+  - Under the constraints (Malaysia access, free data, no data accounts, no IPO access, ≥ 50%/yr on capital, durable), no
+    own-capital non-prop edge passes.
+  - What remains: prop recycling (proven), the forward tests (#804b, #522, NF43, NF40 Lighter MM) and the approval-gated roles
+    (UniswapX, CoW).
