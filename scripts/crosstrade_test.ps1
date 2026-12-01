@@ -138,11 +138,18 @@ finally {
         } else {
             $ymd = "{0:yyyyMMdd}" -f $nyDate
             git pull --rebase --autostash origin $Branch
-            git add "docs/jx_runs/crosstrade_test_journal_$ymd.jsonl" docs/NOTES_JX.md
-            git commit -m "CrossTrade practice test: $Step journal $ymd (exit $code)"
-            git pull --rebase --autostash origin $Branch
-            git push origin $Branch
-            if ($LASTEXITCODE -ne 0) { Write-Host "Push failed; the commit is saved on this PC. Tell Claude." }
+            # 2026-11-30: the autostash re-apply clashed with the pulled NOTES_JX.md and its conflict markers were
+            # committed. Never commit a file holding them; leave everything for Claude to sort out instead.
+            $markers = Select-String -Path docs/NOTES_JX.md -Pattern '^(<<<<<<< |=======$|>>>>>>> )' -Quiet
+            if ($markers) {
+                Write-Host "docs\NOTES_JX.md has merge-conflict markers after the pull; nothing was committed. Tell Claude."
+            } else {
+                git add "docs/jx_runs/crosstrade_test_journal_$ymd.jsonl" docs/NOTES_JX.md
+                git commit -m "CrossTrade practice test: $Step journal $ymd (exit $code)"
+                git pull --rebase origin $Branch
+                git push origin $Branch
+                if ($LASTEXITCODE -ne 0) { Write-Host "Push failed; the commit is saved on this PC. Tell Claude." }
+            }
         }
     }
     Remove-Item Env:CROSSTRADE_API_KEY -ErrorAction SilentlyContinue

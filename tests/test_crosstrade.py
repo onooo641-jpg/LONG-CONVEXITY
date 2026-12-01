@@ -455,3 +455,89 @@ def test_dry_run_keeps_a_recorded_entry_resting_until_the_deadline_cancels_it():
     eng.close_out(pd.Timestamp("2026-11-27 20:30", tz="UTC"))
     assert b.open_orders() == [] and eng.outstanding == {}
     assert not any(c[0] == "POST" for c in fake.calls)                      # still nothing sent
+
+
+def test_a_read_is_repeated_after_a_reset_connection_but_an_order_is_not(monkeypatch):
+    import urllib.error
+
+    import bridge.crosstrade as CT
+
+    calls = []
+
+    class Resp:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self):
+            return b'{"positions": [], "success": true}'
+
+    def fake_urlopen(req, timeout):
+        calls.append(req.get_method())
+        if len(calls) == 1 or req.get_method() == "POST":
+            raise urllib.error.URLError(ConnectionResetError(10054, "forcibly closed"))
+        return Resp()
+
+    monkeypatch.setattr(CT.urllib.request, "urlopen", fake_urlopen)
+    b = CrossTradeBroker(_cfg(account_name="Sim101"), sleep=lambda s: None)
+    assert b.open_positions() == [] and calls == ["GET", "GET"]
+    calls.clear()
+    with pytest.raises(BrokerError):
+        b.close_position()
+    assert calls == ["POST"]                                   # never repeated blind
+
+
+class ResetPositionsNT8(ShortSimNT8):
+    """As 2026-11-30: every positions read is reset while the short is open; order lookups work."""
+
+    def __init__(self, **kw):
+        super().__init__(**kw)
+        self.state = {}
+
+    def __call__(self, method, path, body):
+        if path.endswith("/positions") and method == "GET":
+            self.calls.append((method, path, body))
+            if self.position and self.orders:
+                self.checks += 1
+                if self.checks >= self.hit_after:              # the target fills, OCO cancels the stop
+                    self.state = {"t1": "Filled", "s1": "Cancelled"}
+                    self.position, self.orders = 0, []
+            raise BrokerError(f"{method} {path} -> [WinError 10054] connection reset")
+        for oid, st in self.state.items():
+            if method == "GET" and path.endswith(f"/orders/{oid}"):
+                self.calls.append((method, path, body))
+                return {"id": oid, "orderState": st, "filled": 1 if st == "Filled" else 0, "success": True}
+        return super().__call__(method, path, body)
+
+
+def test_exit_probe_proves_the_exit_from_order_states_when_positions_cannot_be_read(tmp_path):
+    from bridge.roundtrip import exit_probe
+    sim, j = ResetPositionsNT8(), Journal(tmp_path / "j.jsonl")
+    cfg = _cfg(account_name="Sim101")
+    b = CrossTradeBroker(cfg, transport=sim, journal=j, sleep=lambda s: None)
+    assert exit_probe(cfg, b, j, sleep=lambda s: None, drive=b.protect_once,
+                      now=lambda: pd.Timestamp("2026-11-27 15:05", tz="UTC"))
+    rows = j.read()
+    ok = [r for r in rows if r["event"] == "exit_probe_ok"][0]
+    assert ok["evidence"] == "one exit order Filled, the other Cancelled" and ok["positions_unreadable"] > 0
+    assert [r["event"] for r in rows].count("exit_probe_positions_unreadable") == 1
+    assert not any(c[1].endswith("/positions/flatten") for c in sim.calls)
+
+
+def test_exit_probe_still_fails_when_both_exit_orders_are_merely_gone(tmp_path):
+    """No order left but no Filled exit either (e.g. both cancelled by hand): not proof of an OCO exit."""
+    from bridge.roundtrip import exit_probe
+
+    class Gone(ResetPositionsNT8):
+        def __call__(self, method, path, body):
+            out = super().__call__(method, path, body)
+            self.state = {k: "Cancelled" for k in self.state}
+            return out
+
+    sim, j = Gone(), Journal(tmp_path / "j.jsonl")
+    cfg = _cfg(account_name="Sim101")
+    b = CrossTradeBroker(cfg, transport=sim, journal=j, sleep=lambda s: None)
+    assert not exit_probe(cfg, b, j, sleep=lambda s: None, drive=b.protect_once, wait_s=8.0,
+                          now=lambda: pd.Timestamp("2026-11-27 15:05", tz="UTC"))

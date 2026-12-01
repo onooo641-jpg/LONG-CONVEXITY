@@ -74,6 +74,11 @@ Only Jx can do sign-ups, type passwords and spend money. Everything else is for 
       **Runs by itself:** the nightly scheduled dry run on Sim101 runs it first, every night until it passes (marker
       `data\exit_test_passed.txt` on the PC). From the first run after the PC pulls this change (the pull happens at the end of each
       nightly run), so most likely Mon 30 Nov. Look for `exit_probe_ok` in that night's line in `docs/NOTES_JX.md`.
+  - 2026-11-30 first try: **inconclusive**. Protected, then every positions read was reset by CrossTrade's server for 33 min,
+    so the exit could not be confirmed and the probe flattened. Fixed 2026-12-01: the probe now also accepts the exit orders'
+    own states (one Filled, the other Cancelled) and says which evidence it used; the engine flattens blind at 16:00 if
+    positions cannot be read. Re-runs by itself nightly. If `exit_probe_positions_unreadable` appears again on a short, ask
+    CrossTrade support about `GET /positions` resets (NOTES_JX 2026-11-30 entry).
   - The 16:00 flat uses the same `close_position()` (flatten with `cancelOrders`) that the bracket test exercised, so it is
     covered at the API level. The engine's own call to it is seen only in a dry run or live day that reaches 16:00 holding a position.
   - Partial fills cannot be forced with 1 contract on sim. This stays an accepted risk: the rest of the entry is cancelled when

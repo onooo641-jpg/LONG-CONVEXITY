@@ -345,19 +345,21 @@ class LiveEngine:
         try:
             holding = self.ours(self.broker.open_positions())
         except (BrokerError, KeyError, TypeError, ValueError) as exc:
-            self.journal.write("flatten_check_failed", error=str(exc))
-            log.error("cannot tell whether a position is open at the flat time: %s", exc)
-            return
-        if not holding:
+            # Unreadable is not flat: on 2026-11-30 CrossTrade reset every positions read while a short was open.
+            # Flatten blind; on a flat account the call only sweeps leftover exit orders for this contract.
+            self.journal.write("flatten_check_failed", error=str(exc), action="flattening blind")
+            log.error("cannot tell whether a position is open at the flat time (%s); flattening anyway", exc)
+            holding = None
+        if holding is not None and not holding:
             return
         try:
             result = self.broker.close_position()
         except BrokerError as exc:
-            self.journal.write("flatten_failed", error=str(exc))
+            self.journal.write("flatten_failed", error=str(exc), blind=holding is None)
             log.error("could not flatten at the close: %s", exc)
             return
-        self.journal.write("flattened", at=now.isoformat(), broker=result,
-                           size=sum(int(p.get("size", 0)) for p in holding))
+        self.journal.write("flattened", at=now.isoformat(), broker=result, blind=holding is None,
+                           size=None if holding is None else sum(int(p.get("size", 0)) for p in holding))
         log.info("flat at the close")
 
     def send(self, row, key: str, now: pd.Timestamp) -> Decision:
@@ -394,6 +396,14 @@ class LiveEngine:
             self.hedge.release(self.cfg.market, key, engine=self.cfg.engine_id)
         if decision.ok and decision.order_id is not None:
             self.outstanding[key] = decision.order_id
+            # Order timing (the risk docs/PREREG_FILL_BOUND_20261127.md ranks first): seconds from the signal's
+            # bar close to the broker's answer.
+            try:
+                sent, vf = pd.Timestamp.now(tz="UTC"), pd.Timestamp(row.valid_from)
+                self.journal.write("order_timing", key=key, valid_from=vf.isoformat(), tick_at=now.isoformat(),
+                                   answered_at=sent.isoformat(), latency_s=round((sent - vf).total_seconds(), 3))
+            except (AttributeError, TypeError, ValueError) as exc:   # a measurement must never stop trading
+                log.warning("order timing not recorded: %s", exc)
         log.info("%s -> %s", key, decision.detail)
         return decision
 

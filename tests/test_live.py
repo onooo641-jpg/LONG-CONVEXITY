@@ -664,3 +664,40 @@ def test_the_roundtrip_refuses_when_our_order_never_shows(tmp_path):
     assert not prove(cfg, broker, Journal(tmp_path / "j.jsonl"), path=path,
                      sleep=lambda s: None, now=now)
     assert not path.exists() and broker.cancelled, "probe cancelled, no proof"
+
+
+def test_the_flat_time_flattens_blind_when_positions_cannot_be_read(tmp_path):
+    """2026-11-30: CrossTrade reset every positions read while a short was open. Unreadable is not flat."""
+    from bridge.topstepx import BrokerError
+
+    journal = Journal(tmp_path / "j.jsonl")
+    conf = cfg(cutoff_minute=9 * 60, flat_minute=9 * 60 + 30)
+    now = pd.Timestamp("2026-09-01 13:30", tz="UTC")
+    broker = DryRunBroker(conf, bars=frame(now - pd.Timedelta(minutes=1)))
+    broker.position_size = 2
+
+    def boom():
+        raise BrokerError("GET /positions -> [WinError 10054] connection reset")
+
+    broker.open_positions = boom
+    eng = LiveEngine(cfg=conf, broker=broker, journal=journal, risk_usd=1000.0)
+    eng.tick(now)
+
+    assert broker.closed_positions == 1
+    rows = journal.read()
+    assert [r["blind"] for r in rows if r["event"] == "flattened"] == [True]
+    assert any(r["event"] == "flatten_check_failed" for r in rows)
+
+
+@needs_data
+def test_a_placed_order_records_its_timing(day, tmp_path):
+    """Order timing is the risk that matters most (docs/PREREG_FILL_BOUND_20261127.md): every order gets a row."""
+    journal = Journal(tmp_path / "j.jsonl")
+    conf = cfg()
+    broker = DryRunBroker(conf, bars=day[["ts", "open", "high", "low", "close", "volume"]])
+    eng = LiveEngine(cfg=conf, broker=broker, journal=journal, risk_usd=1000.0)
+    eng.tick(et(KNOWN_CONFIRM_ET) + pd.Timedelta(minutes=1))
+    rows = [r for r in journal.read() if r["event"] == "order_timing"]
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["key"].startswith(r["valid_from"]) and isinstance(r["latency_s"], float)

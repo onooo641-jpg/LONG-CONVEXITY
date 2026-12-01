@@ -287,26 +287,54 @@ def exit_probe(cfg: Config, broker, journal, *, sleep: Callable[[float], None] =
     journal.write("exit_probe_placed", order_id=placed.get("orderId"), entry=entry, last=last,
                   bracket=placed.get("bracket"))
 
-    protected, flat, waited = False, False, 0.0
-    while waited <= wait_s:
+    # Evidence of the exit: a flat positions answer, or -- when positions cannot be read (CrossTrade reset every
+    # positions read while the 2026-11-30 short was open) -- the two exit orders' own states: one Filled, the other
+    # Cancelled, which is the one-cancels-other exit itself.
+    protected, flat, waited, exits, pos_errors, how = False, False, 0.0, [], 0, None
+    lookup = getattr(broker, "order_status", None)
+    start = clock()
+    # Both limits: slept time (what tests drive) and the clock (slow or retried reads stretched 600 s of polling into
+    # 33 minutes on 2026-11-30).
+    while waited <= wait_s and (clock() - start).total_seconds() <= wait_s:
         if drive:
             drive()
         try:
             orders = _ours(broker.open_orders(), cfg)
-            held = _ours(broker.open_positions(), cfg)
         except (BrokerError, KeyError, TypeError, ValueError) as exc:
             journal.write("exit_probe_query_failed", error=str(exc))
-            orders = held = None
-        if held is not None:
-            if held and len(orders) == 2 and not protected:
+            orders = None
+        held = None
+        if orders is not None:
+            try:
+                held = _ours(broker.open_positions(), cfg)
+            except (BrokerError, KeyError, TypeError, ValueError) as exc:
+                pos_errors += 1
+                if pos_errors == 1:
+                    journal.write("exit_probe_positions_unreadable", error=str(exc),
+                                  why="judging the exit from the stop and target orders instead")
+        if orders is not None:
+            if len(orders) == 2 and not protected and (held is None or held):
                 protected = True
-                journal.write("exit_probe_protected", position=int(held[0].get("size", 0)),
-                              side=held[0].get("marketPosition"))
-            if protected and not held and not orders:
-                flat = True
-                journal.write("exit_probe_exited", after_s=waited,
-                              why="stop or target filled and the other was cancelled; no order left")
-                break
+                exits = [str(o.get("ntId") or o.get("id")) for o in orders]
+                journal.write("exit_probe_protected", exit_orders=exits,
+                              position=None if held is None else int(held[0].get("size", 0)),
+                              side=None if held is None else held[0].get("marketPosition"),
+                              evidence="position and two exit orders" if held else "two exit orders")
+            if protected and not orders:
+                if held is not None and not held:
+                    flat, how = True, "positions answer flat"
+                elif held is None and lookup is not None:
+                    try:
+                        states = sorted(lookup(i)["state"] for i in exits)
+                    except (BrokerError, KeyError, TypeError, ValueError) as exc:
+                        journal.write("exit_probe_query_failed", error=str(exc))
+                        states = []
+                    if len(states) == 2 and states[1] == "Filled" and states[0] in ("Cancelled", "Canceled"):
+                        flat, how = True, "one exit order Filled, the other Cancelled"
+                if flat:
+                    journal.write("exit_probe_exited", after_s=waited, evidence=how,
+                                  why="stop or target filled and the other was cancelled; no order left")
+                    break
         sleep(POLL_S)
         waited += POLL_S
 
@@ -321,5 +349,6 @@ def exit_probe(cfg: Config, broker, journal, *, sleep: Callable[[float], None] =
                       why="no exit by itself within the wait (quiet market?) or the bracket never appeared; "
                           "flattened by the probe")
         return False
-    journal.write("exit_probe_ok", account=cfg.account_name, contract_id=cfg.contract_id, at=clock().isoformat())
+    journal.write("exit_probe_ok", account=cfg.account_name, contract_id=cfg.contract_id, at=clock().isoformat(),
+                  evidence=how, positions_unreadable=pos_errors)
     return True

@@ -45,6 +45,7 @@ Three differences from TopstepX that the code has to absorb:
 
 from __future__ import annotations
 
+import http.client
 import json
 import re
 import threading
@@ -67,6 +68,8 @@ DEAD_STATES = {"Cancelled", "Rejected"}
 PROTECT_TRIES = 3
 #: 429 retries per request (each waits Retry-After). A 429 is refused before execution, so a retry cannot double.
 RATE_LIMIT_RETRIES = 3
+#: Repeats of a GET after a reset or dropped connection (each waits 1 s, then 2 s).
+CONNECTION_RETRIES = 2
 
 _CUSTOM_ID = re.compile(r"AutomatedTradingOrderId\s*(?:>|=\s*[\"'])\s*([^<\"']+)")
 
@@ -251,7 +254,7 @@ class CrossTradeBroker:
         return "/v1/api/accounts/" + urllib.parse.quote(self.cfg.account_name, safe="")
 
     def _http(self, method: str, path: str, body: dict[str, Any] | None) -> dict[str, Any]:
-        for attempt in range(RATE_LIMIT_RETRIES + 1):
+        for attempt in range(max(RATE_LIMIT_RETRIES, CONNECTION_RETRIES) + 1):
             req = urllib.request.Request(
                 f"{self.cfg.base_url.rstrip('/')}{path}",
                 data=None if body is None else json.dumps(body).encode(),
@@ -268,8 +271,14 @@ class CrossTradeBroker:
                     continue
                 # 408 = NT8 closed or the Add-On disconnected (CrossTrade's error table).
                 raise BrokerError(f"{method} {path} -> HTTP {exc.code}: {text!r}") from exc
-            except urllib.error.URLError as exc:
-                raise BrokerError(f"{method} {path} -> {exc.reason}") from exc
+            except (urllib.error.URLError, ConnectionError, http.client.HTTPException) as exc:
+                # A reset or dropped connection (WinError 10054, seen 2026-11-30). A read is safe to repeat; an
+                # order-changing call is not repeated here, its caller decides (place() looks the order up first).
+                why = getattr(exc, "reason", None) or exc
+                if method == "GET" and attempt < CONNECTION_RETRIES:
+                    self.sleep(1.0 + attempt)
+                    continue
+                raise BrokerError(f"{method} {path} -> {why}") from exc
         raise BrokerError(f"{method} {path} -> still rate limited after {RATE_LIMIT_RETRIES} retries")
 
     def _call(self, method: str, path: str, body: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -341,6 +350,11 @@ class CrossTradeBroker:
             rows += [{"id": e["entry"]["orderId"], "ntId": None, "contractId": self.cfg.contract_id, "status": "DryRun"}
                      for e in self.sent if "entry" in e and e["entry"]["orderId"] not in self._dry_cancelled]
         return rows
+
+    def order_status(self, order_id) -> dict[str, Any]:
+        """One order's state and filled quantity, by NT8 id or our own id."""
+        raw = self._call("GET", f"{self._acct()}/orders/{urllib.parse.quote(str(order_id), safe='')}")
+        return {"state": str(raw.get("orderState") or ""), "filled": int(raw.get("filled") or 0)}
 
     def open_positions(self) -> list[dict[str, Any]]:
         out = self._call("GET", f"{self._acct()}/positions")

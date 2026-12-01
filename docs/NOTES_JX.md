@@ -960,7 +960,6 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-11-27 roundtrip: **FAIL** (exit 1; 3 rows: entry_watch x1, roundtrip_failed x1, roundtrip_placed x1; errors: roundtrip_failed x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261127.jsonl`.
 - 2026-11-27 roundtrip: **FAIL** (exit 0; 6 rows: entry_watch x2, roundtrip_failed x1, roundtrip_ok x1, roundtrip_placed x2; errors: roundtrip_failed x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261127.jsonl`.
 - 2026-11-27 brackettest: **PASS** (exit 0; 5 rows: bracket_probe_ok x1, bracket_probe_placed x1, bracket_probe_protected x1, entry_watch x1, protected x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261127.jsonl`.
-<<<<<<< Updated upstream
 - 2026-11-30 dryrun: **FAIL** (exit 0; 43 rows: entry_watch x1, exit_probe_failed x1, exit_probe_placed x1, exit_probe_query_failed x35, placed x1, protect_failed x1, protected x1, session_done x1, session_start x1; errors: exit_probe_failed x1, exit_probe_query_failed x35, protect_failed x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261130.jsonl`.
 
 ## 2026-11-27 — re-verification before any money goes in (asked by Jx)
@@ -1016,9 +1015,28 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **Bot modelled at 1 micro:** payout in 29% of 118 monthly starts, median 16 days, expected +$4.31 per start.
 - **Decision:** the registered rule (≥ 30%) says skip it as the first step; the payout test is one Topstep 50K.
 - **Open check:** whether Combine/XFA accounts have the same news-window contract limits (the bot can hold MNQ over FOMC at 2 pm ET).
-=======
 - 2026-11-27 dryrun: **FAIL** (exit 0; 19 rows: placed x1, session_done x1, session_start x1, stale_feed x15, tick_error x1; errors: stale_feed x15, tick_error x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261127.jsonl`.
->>>>>>> Stashed changes
+
+### 2026-11-30 nightly run (exit test + dry run), read by the cloud session (2026-12-01)
+- **Order timing: 3 s again.** The one signal (buy, 10:37 New York) was recorded 3 s after its bar closed, the same as 27 Nov
+  (ledger XT3). Two samples, both far from the "1 minute late" row that costs money.
+- **Exit test: inconclusive, not a strategy problem.** The short filled and was protected (stop and target placed as one OCO
+  pair, on the second try after a connection reset). Then **every one of 35 positions reads was reset by the server**
+  (`[WinError 10054]`) for 33 minutes, while the order reads in the same loop worked. The probe could never confirm the exit,
+  so it flattened at the end (the flatten itself worked). Whether the stop or target was hit is in NinjaTrader's log, not the
+  journal. The 27 Nov long read positions fine, so the likely trigger is a short position on CrossTrade's positions endpoint
+  (unconfirmed: one sample).
+- **Why it matters for live:** at 16:00 the engine read positions before flattening and, on a read error, did nothing, so a
+  short still open at the close could have stayed open overnight.
+- **Fixed (mechanical, no strategy change; tests added, full suite passes):**
+  - the engine now flattens blind at 16:00 when positions cannot be read (`flatten_check_failed` then `flattened`, `blind: true`);
+  - reads (GET) are repeated twice after a reset or dropped connection; orders are never repeated blind;
+  - the exit test now proves the exit from the two exit orders' own states when positions cannot be read (one Filled, the other
+    Cancelled), reports which evidence it used, and stops on the clock as well as on its poll count;
+  - each placed order writes an `order_timing` row (bar close, answer time, latency in seconds);
+  - the PC's push step no longer commits a file with merge-conflict markers. On 30 Nov the autostash clashed and markers were
+    committed into this file; removed here, both run-log lines kept.
+- The exit test re-runs by itself tonight (marker file not written, as it failed). Not ticked in the handoff.
 
 ### 2026-11-27 first nightly dry run, read by the cloud session
 - **Order timing: 3 s.** The one signal (sell, 11:11 New York) was recorded 3 s after its bar closed. That is the result
