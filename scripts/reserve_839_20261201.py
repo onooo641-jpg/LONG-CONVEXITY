@@ -32,7 +32,8 @@ def _rows(out):
     if tl.empty:
         return pd.DataFrame(columns=["ts", "event", "cash", "delta"])
     tl = tl.sort_values("ts", kind="mergesort").reset_index(drop=True)
-    tl["delta"] = tl["cash"].diff().fillna(tl["cash"])
+    tl["net"] = tl["cash"] - tl["cost"]                 # #839b: cash is payouts only; fees are in cost
+    tl["delta"] = tl["net"].diff().fillna(tl["net"])
     return tl
 
 

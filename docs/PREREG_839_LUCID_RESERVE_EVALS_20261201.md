@@ -41,3 +41,12 @@ uv run python -m scripts.reserve_839_20261201 | tee docs/jx_runs/reserve_839_202
 - **So the piece simulation does not reproduce the model, and its reserve figures ($26.4K/yr against $20.7K/yr pieces-only)
   are not evidence.** Cash on hand printed as $0, a second sign of a bug.
 - Per the registered rule, #839 stops here. Any fix is a new registration (#839b) with the same checks.
+
+## #839b (registered 2026-12-01, before re-running): the bug and the fix
+- **Bug:** the pieces used the timeline's `cash` column as net money. In `recycle()` that column is cumulative payouts only;
+  costs are in the `cost` column (as `scripts/portfolio_20261120.daily_from_recycle` uses them).
+  - So evaluation fees were dropped, which explains the +38% and the $0 cash on hand.
+- **Fix:** each piece's money path is `cash − cost`. Nothing else changes: design, assumed reserve mechanics and checks are as
+  #839, validation first.
+- I have seen #839's (invalid) reserve figures. Since the fix only repairs the accounting the validation checks, the same
+  registered checks decide #839b.
