@@ -1,5 +1,18 @@
 # Welcome back (work done 2026-12-01 while Jx was away)
 
+## Numbers to use now (after every correction made on 1 Dec)
+| Plan (backtest 2021–26) | $/yr | Holdout 2024–26 | Cash needed | Needs |
+|---|---|---|---|---|
+| **Lucid 5 own streams (#829)** | **$12.2–13.3K** | $11.1–13.1K | $3.6–4.9K | Lucid OK on NY streams vs friend (Q17); 20 clean forward sessions |
+| + Topstep 1 × friend | about +$6K | | +$2K | Topstep OK on the friend's strategy (Q1) |
+| + DayTraders S2F 5 own (#841) | +$10.0K | +$11.0K | +$5.0K | S2F price ≤ $199 (Q14); DayTraders' call-to-live not modelled yet |
+| + TTP Prime 5 own (#837) | +$13.2K | +$15.3K | +$3.2K | You accept TTP's SC alert-list caveat (Q11) |
+| Plan E: Topstep 5 + Lucid 5, all the friend's | about $60K | | about $11K | Both firms OK the friend's strategy (Q1, Q3); friend not trading there |
+
+- Lower end = realistic limit fills (price trades through the order); upper end = touch fills.
+- Dropped today: Lucid reserves (#839b, after #843), Goat (Malaysia), second Lucid set (#835), a reserve Combine at Topstep
+  (#840).
+
 ## 0. The best new result: your own prop strategies (#828 + #829, PASS)
 - **Built from what the firm's rules pay** (#826): about 200 trades a year, targets 1.25× the stop, and stops wide enough that
   commission stays under $30 a trade.
