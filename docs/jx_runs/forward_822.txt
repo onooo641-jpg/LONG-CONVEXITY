@@ -5,3 +5,9 @@ Traceback (most recent call last):
   File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/tests/test_live.py", line 17, in <module>
     import pytest
 ModuleNotFoundError: No module named 'pytest'
+2026-11-30 ltf_sweep        sent 1 generator 1 same buy filled False expired $+0
+2026-11-30 silver_bullet    sent 0 generator 0 same  filled   $+0
+2026-11-30 turtle_soup      sent 0 generator 0 same  filled   $+0
+2026-11-30 ob_retest        sent 1 generator 1 same sell filled True stop_ambiguous $-960
+2026-11-30 breaker_retest   sent 1 generator 1 same sell filled True stop $-970
+2026-11-30 sfp_reversal     sent 1 generator 1 same sell filled True target $+1,714
