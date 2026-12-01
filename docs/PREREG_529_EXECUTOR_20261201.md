@@ -172,3 +172,14 @@ uv run python -m scripts.cashplan_20261130 --rule522 | tee docs/jx_runs/cashplan
   - The forward test and its #522 go-live gate stay.
   - **Even a pass there would not undo the Binance 2022 result.** Live money would need a reserve far above the edge's yearly
     return.
+
+## Addendum v3c (registered 2026-12-01, before running): is #520 (the rule behind Paradex #636) durable?
+- **Rule:** #520 = one bid at the #522 level (4σ30, clipped 5–30%), exit at the same day's close. A single bid, so the merge
+  look-ahead does not apply.
+- **Data:** Binance USD-M 2020–26 and HL 2024–26, harsh fills (2% through, costs × 3), $15K pot.
+- **Durability rule (the D-batches'):** a bad year = ≥ 20 fills and mean < −1%. Any bad year → #520 / #636 "not durable",
+  demoted like #529.
+
+```
+uv run python -m scripts.durability_520_20261201 | tee docs/jx_runs/durability_520_20261201.txt
+```
