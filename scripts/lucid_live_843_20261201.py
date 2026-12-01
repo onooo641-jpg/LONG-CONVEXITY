@@ -144,7 +144,28 @@ def nq3(bars):
     return no_cross_hedge(out)[0]
 
 
+def friend_main() -> int:
+    """Addendum A: the friend's strategy on 5 LucidFlex 50K accounts (Plan E's Lucid half)."""
+    friend = M.all_trades()[M.FRIEND]
+    print("#843 addendum A: friend's strategy, 5 LucidFlex 50K accounts (copies), #842 scaling plan\n")
+    out = {}
+    for lab, trig, inc in (("before (no event)", False, True), ("A: move live (judged)", True, True),
+                           ("B: decline live (info)", True, False)):
+        for w in ("JUDGED", "HOLDOUT"):
+            x = M.capped(M.window(friend, w), DLL)
+            rows, n, paused = plan([x] * 5, False, trig, inc)
+            net, py, cash = M.pstats(series(rows, w), w)
+            out[(lab, w)] = py
+            print(f"  {lab:<24} {w:<7} ${py:>7,.0f}/yr, cash ${cash:>6,.0f}, events {n}, paused {paused:>5.0f} days", flush=True)
+    b, a = out[("before (no event)", "JUDGED")], out[("A: move live (judged)", "JUDGED")]
+    print(f"\n  A vs before: {a / b - 1:+.1%}; A vs old Plan E Lucid share $29,282/yr: {a / 29282 - 1:+.1%} "
+          f"{'SUPERSEDE' if a < 0.95 * 29282 else 'within 5%'}")
+    return 0
+
+
 def main() -> int:
+    if "--friend" in sys.argv:
+        return friend_main()
     bars = {"NQ": SP.bars("NQ"), "ES": SP.bars("ES")}
     books = {"touch": P.book(bars), "through": T.book(bars, "through")}
     print("#843 Lucid move-to-live event, 5 LucidFlex 50K accounts (#829 streams; #842 scaling plan)\n")

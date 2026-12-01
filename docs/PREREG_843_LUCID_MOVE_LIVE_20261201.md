@@ -54,3 +54,14 @@ pieces, with #842's ladder) exactly.
 ```
 uv run python -m scripts.lucid_live_843_20261201 | tee docs/jx_runs/lucid_live_843_20261201.txt
 ```
+
+## Addendum A (2026-12-01, before running it): Plan E's Lucid half
+- Same model (variants A and B, #842 scaling plan) for the friend's strategy on 5 LucidFlex 50K accounts (5 copies of the
+  same trades, one per slot), JUDGED and HOLDOUT, no reserves.
+- Reported against the "before" figure (no event, with the #842 ladder) and the old Lucid share of Plan E (5 × friend,
+  ledger OS2: $29,282/yr).
+- Information for the plan tables: a fall of more than 5% supersedes Plan E's Lucid share.
+
+```
+uv run python -m scripts.lucid_live_843_20261201 --friend | tee docs/jx_runs/lucid_live_843_friend_20261201.txt
+```
