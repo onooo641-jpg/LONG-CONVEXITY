@@ -1,0 +1,52 @@
+=== unf58rsplit
+  8-K 2019: 470 hits
+  8-K 2020: 499 hits
+  8-K 2021: 492 hits
+  8-K 2022: 466 hits
+  8-K 2023: 663 hits
+  8-K 2024: 614 hits
+  8-K 2025: 616 hits
+  8-K 2026: 676 hits
+  DEF 14C 2019: 61 hits
+  DEF 14C 2020: 48 hits
+  efts DEF 14C 2021-07-01..2021-12-31 from 0: status 500
+  DEF 14C 2021: 21 hits
+  DEF 14C 2022: 38 hits
+  DEF 14C 2023: 51 hits
+  DEF 14C 2024: 37 hits
+  DEF 14C 2025: 35 hits
+  DEF 14C 2026: 51 hits
+  PRE 14C 2019: 68 hits
+  PRE 14C 2020: 50 hits
+  PRE 14C 2021: 47 hits
+  PRE 14C 2022: 41 hits
+  PRE 14C 2023: 45 hits
+  PRE 14C 2024: 37 hits
+  PRE 14C 2025: 35 hits
+  PRE 14C 2026: 54 hits
+  DEF 14A 2019: 144 hits
+  DEF 14A 2020: 173 hits
+  DEF 14A 2021: 129 hits
+  DEF 14A 2022: 188 hits
+  DEF 14A 2023: 310 hits
+  DEF 14A 2024: 274 hits
+  DEF 14A 2025: 277 hits
+  DEF 14A 2026: 268 hits
+  wrote nf58_rsplit_filings.parquet: 6978 rows
+  wrote nf58_rsplit_snips.json.gz: 4496 docs
+  wrote nf58_rsplit_px.parquet: 506541 rows
+  wrote nf58_rsplit_splits.parquet: 1786 rows
+  wrote nf58_rsplit_diag.json: 4537 bytes
+=== unf58rsplit done in 3292s  ok 0 fail 0
+=== unf58cashout
+  SC 13E3: 13 hits
+  SC 13E3/A: 8 hits
+  DEF 14A: 3095 hits
+  DEF 14C: 258 hits
+  PRE 14A: 1625 hits
+  PRE 14C: 247 hits
+  wrote nf58_cashout_filings.parquet: 5238 rows
+  wrote nf58_cashout_snips.json.gz: 14 docs
+  wrote nf58_cashout_px.parquet: 0 rows
+  wrote nf58_cashout_diag.json: 1485 bytes
+=== unf58cashout done in 77s  ok 0 fail 0
