@@ -2812,6 +2812,16 @@ def job_uprop4pages():
 JOBS["uprop4pages"] = job_uprop4pages
 
 
+def job_ulucidterms():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ulucidterms as _j
+    _j()
+
+
+JOBS["ulucidterms"] = job_ulucidterms
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

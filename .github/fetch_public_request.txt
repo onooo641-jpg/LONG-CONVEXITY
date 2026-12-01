@@ -1,2 +1,2 @@
-# Prop search 4 + shared-strategy compliance: full official rule pages
-uprop4pages
+# Lucid full terms (shared-strategy check)
+ulucidterms

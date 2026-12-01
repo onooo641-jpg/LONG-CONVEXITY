@@ -6460,3 +6460,31 @@ def job_uprop4pages():
         time.sleep(0.4)
     (OUT / "prop4_pages.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote prop4_pages.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)
+
+
+def job_ulucidterms():
+    """Lucid Trading full terms / prohibited-conduct text (shared-strategy check, PREREG_PROPSEARCH4 addendum)."""
+    import gzip
+    urls = ["https://lucidtrading.com/terms", "https://lucidtrading.com/terms-of-service", "https://lucidtrading.com/terms-and-conditions",
+            "https://www.lucidtrading.com/terms", "https://www.lucidtrading.com/terms-of-service",
+            "https://www.lucidtrading.com/terms-and-conditions", "https://lucidtrading.com/legal",
+            "https://support.lucidtrading.com/en/", "https://support.lucidtrading.com/en/collections",
+            "https://lucidtrading.com/", "https://lucidtrading.com/faq", "https://www.lucidtrading.com/faq"]
+    out = {}
+    links = set()
+    for u in urls:
+        st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        s = d if isinstance(d, str) else ""
+        out[u] = {"status": st, "text": _text(s)[:80000]}
+        for m in re.finditer(r'href="(https://(?:www\.|support\.)?lucidtrading\.com/[^"#]+)"', s):
+            links.add(m.group(1))
+        time.sleep(0.4)
+    pick = [x for x in sorted(links) if re.search(r"term|polic|prohib|rule|automat|copy|conduct|agreement|legal|collections", x, re.I)][:120]
+    for u in pick:
+        if u in out:
+            continue
+        st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        out[u] = {"status": st, "text": _text(d if isinstance(d, str) else "")[:80000]}
+        time.sleep(0.4)
+    (OUT / "lucid_terms.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote lucid_terms.json.gz: {len(out)} pages", flush=True)
