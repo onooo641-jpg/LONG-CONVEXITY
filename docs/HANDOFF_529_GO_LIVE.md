@@ -1,5 +1,10 @@
 # #529 go-live kit (prepared 2026-11-29; nothing is live)
 
+> **2026-12-01 (later): DO NOT GO LIVE.**
+> - **Why:** #522 / #529 failed the durability rule once the look-ahead was removed. Binance 2022 −5.9%/fill; start-risk
+>   reserve $25K for a $15K pot. See `docs/PREREG_529_EXECUTOR_20261201.md` v3b.
+> - **What stays:** the executor and the forward test, for information only.
+>
 > **2026-12-01: run #522 only; the executor now exists.**
 > - **Why:** the #529 merge had a look-ahead. Executor replay: both rules $8.3K/yr, **#522 alone $9.8K/yr on $15K**.
 >   See `docs/PREREG_529_EXECUTOR_20261201.md`.

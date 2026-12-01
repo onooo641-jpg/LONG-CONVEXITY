@@ -1,0 +1,13 @@
+#529 harsh fills (2% through, costs x3), $15K pot
+
+Hyperliquid: 21 monthly starts 2024-02-01..2025-10-01
+   deepest loss below start: median $-353 | 1 in 4 $-1,387 | 1 in 10 $-1,862 | worst $-2,699
+   12-month P&L: median $6,354; losing 0%; worst $2,079 (start 2024-11-01); best $14,268
+   days until above the start: median 5; never within data 0%
+Binance USD-M (stress path): 70 monthly starts 2020-01-01..2025-10-01
+   deepest loss below start: median $-11,838 | 1 in 4 $-21,059 | 1 in 10 $-25,256 | worst $-36,224
+   12-month P&L: median $9,239; losing 26%; worst $-34,739 (start 2025-09-01); best $28,930
+   days until above the start: median 14; never within data 0%
+
+Recommended reserve (1-in-10 deepest loss, Binance path): $25,256
+Pot-at-risk flag (any 12-month P&L < -$5,000): YES (worst $-34,739)

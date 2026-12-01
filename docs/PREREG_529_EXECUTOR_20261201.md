@@ -144,3 +144,31 @@ This is **not a re-tune of v2.** It is a different rule that was registered and 
 uv run python -m scripts.start_risk_529_20261129 --rule522 | tee docs/jx_runs/start_risk_529_522only_20261201.txt
 uv run python -m scripts.cashplan_20261130 --rule522 | tee docs/jx_runs/cashplan_522only_20261201.txt
 ```
+
+## Result v3 / v3b (2026-12-01): #522 is executable and faithful, but NOT durable → #529 leaves "passed"
+- **v3 replay:** FAITHFUL. Live program $9,776/yr on $15K on HL 2024-02..2026-10 (101% reproduction).
+- **v3b start risk, #522 alone** (`docs/jx_runs/start_risk_529_522only_20261201.txt`):
+
+| Path | Deepest loss median | 1 in 4 | 1 in 10 | Worst | 12-month losing |
+|---|---|---|---|---|---|
+| HL | −$353 | −$1,387 | −$1,862 | −$2,699 | 0% |
+| Binance 2020–26 | −$11,838 | −$21,059 | **−$25,256** | **−$36,224** | 26% |
+
+  - **Reserve by the registered rule: $25,256 for a $15K pot. Pot-at-risk flag: YES** (12-month worst −$34,739).
+  - The merged book's −$3,150 / −$7,423 / 4% came from the look-ahead.
+- **v3b cash plan with a $5K #522 pilot:** set aside $4,000 (was $2,500). The pilot alone: 12 months losing 26%, worst −$11,580,
+  more than the pot.
+- **Decomposition** (`scripts/decompose_529_20261201.py`):
+  - **#522 per fill, by year:**
+    - Binance: 2020 +9.85%, 2021 +13.39%, **2022 −5.92% (506 fills)**, 2023 +2.74%, 2024 +7.46%, 2025 +1.15%,
+      2026 +0.01%, which is −$32K pot-weighted.
+    - HL: 2024 +8.67%, 2025 +3.19%, 2026 +3.92%.
+  - **Bad years** (n ≥ 20 and mean < −1%, the D-batches' rule): #522 Binance [2022]; #389 alone Binance [2022, 2025];
+    both rules Binance [2022].
+  - **#389-only fills** (coin-days where #522 did not fill) look excellent in every year. That is the same selection effect,
+    because "did not go deeper" is known only at the close.
+- **Status:** #522 / #529 is **not durable** by the standard every D-batch used. It moves to "forward test only" next to #569
+  and #555.
+  - The forward test and its #522 go-live gate stay.
+  - **Even a pass there would not undo the Binance 2022 result.** Live money would need a reserve far above the edge's yearly
+    return.

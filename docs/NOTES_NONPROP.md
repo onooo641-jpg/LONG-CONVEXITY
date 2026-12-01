@@ -795,3 +795,21 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - Fixed a crash in the scorer on empty logs.
 - **Ledger:** EX1–EX4. **Raw output:** `docs/jx_runs/replay_529_executor_20261201*.txt`,
   `docs/jx_runs/restate_529_522only_20261201.txt`.
+
+## 2026-12-01 (later) — #522 / #529 is NOT durable; demoted to forward test only (#798 continued)
+- **Start risk, #522 alone (v3b):**
+  - Binance 2020–26: deepest loss 1 in 10 **−$25,256**, worst **−$36,224** on a $15K pot; 26% of 12-month starts lose.
+  - HL: 1 in 10 −$1,862.
+  - Reserve by the registered rule: $25K. Pot at risk: YES.
+- **Cash plan with a $5K #522 pilot:** set aside $4,000 (was $2,500); the pilot alone loses in 26% of 12-month starts.
+- **Durability, by year** (`docs/jx_runs/decompose_529_20261201.txt`):
+  - **#522 bad year:** Binance 2022, −5.92%/fill over 506 fills.
+  - **Binance 2026:** about 0 per fill but −$32K pot-weighted (big crash-day fills lose).
+  - **HL is positive every year** (2024 +8.7%, 2025 +3.2%, 2026 +3.9%/fill) but shrinking in dollars: $13.8K, $7.9K, $3.2K.
+- **Why the old checks passed:** D1/D4/R6 all scored the merged book. Its look-ahead removes exactly the losing deep-day #389
+  lots (Binance: 4,972 lots, −4.43%), and keeps the "#389-only" fills, which are also selected on the future.
+- **Status:** forward test only. The executable go-live gate stays (#522 ≥ 30 fills, mean ≥ +1%), but a pass would not undo
+  Binance 2022. Recommendation to Jx: no money into #529 / #522. Non-prop "passed" list is now empty of own-capital edges;
+  what is left is prop (Topstep, Lucid) and the approval/event-gated roles (UniswapX, CoW, NF43).
+- **Outputs:** `docs/jx_runs/start_risk_529_522only_20261201.txt`, `docs/jx_runs/cashplan_522only_20261201.txt`,
+  `docs/jx_runs/decompose_529_20261201.txt`; each re-run identical.

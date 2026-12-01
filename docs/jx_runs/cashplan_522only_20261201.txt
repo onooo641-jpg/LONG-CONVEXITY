@@ -1,0 +1,12 @@
+Combined cash plan, 70 monthly starts 2020-01-01..2025-10-01 (data to 2026-10-28)
+   deepest cash loss, Topstep 50K Consistency        median $-743 | 1 in 4 $-1,101 | 1 in 10 $-1,591 | worst $-2,340
+   deepest cash loss, LucidFlex 50K                  median $-446 | 1 in 4 $-853 | 1 in 10 $-1,308 | worst $-1,498
+   deepest cash loss, #529 $5K pot (Binance, harsh)  median $-3,946 | 1 in 4 $-7,020 | 1 in 10 $-8,419 | worst $-12,075
+   deepest cash loss, COMBINED                       median $-846 | 1 in 4 $-1,735 | 1 in 10 $-3,681 | worst $-6,898
+   sum of the parts' own deepest losses (naive):  1 in 10 $-10,453 | worst $-14,629
+   12-month net, Topstep    median $3,031; losing 24%; worst $-1,380
+   12-month net, LucidFlex  median $3,498; losing 13%; worst $-1,218
+   12-month net, #529 $5K   median $3,080; losing 26%; worst $-11,580
+   12-month net, COMBINED   median $11,584; losing 9%; worst $-3,885
+
+Cash to set aside (combined 1-in-10 deepest loss, rounded up to $500): $4,000; worst case $6,898; plus the $5K #529 pot

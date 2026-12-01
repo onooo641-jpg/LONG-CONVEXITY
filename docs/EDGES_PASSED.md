@@ -7,6 +7,12 @@
 > - **#522 alone makes $9.8K/yr** and reproduces its own backtest (FAITHFUL).
 >
 > **The live program is #522 only.** Rows below are restated; the old figures are kept in brackets.
+>
+> **Later the same day: #522 is NOT durable** (`docs/PREREG_529_EXECUTOR_20261201.md`, result v3b).
+> - Binance 2022: −5.92%/fill over 506 fills; Binance 2026: −$32K pot-weighted.
+> - Start risk on the Binance path: 1 in 10 −$25K, worst −$36K on a $15K pot; 26% of 12-month starts lose.
+> - The old "every era" durability came from the look-ahead merge.
+> - **Section A's #529 rows are therefore forward-test only (like section B). Do not put money in on these figures.**
 
 **"Passed" means:** an edge passed a pre-registered backtest, held on data it had never seen, and survived the robustness checks
 (harsh fills, minute-level fill reality, capacity, venue order limits).
@@ -24,7 +30,7 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
 | 5 | Zero-fee market-making on Lighter (NF40) | **not passed**: Stage 2 sessions 2026-11-30 and 12-02 | D |
 | 6 | Bittensor subnet momentum (#627) | **not passed**: near-miss (t 1.77), forward only | D |
 
-## A. Passed every check so far (run these)
+## A. Former "passed" list: #529 rows DEMOTED 2026-12-01 (not durable; forward test only)
 | Rank | Edge | $/yr, $15K pot, harsh | Evidence | Gate left | Main risks |
 |---|---|---|---|---|---|
 | 1 | **#522 resting bids under liquidation wicks, Hyperliquid** (the executable part of #529) | **~$9.8K** (executor replay 2024-02..2026-10, harsh; #522-alone engine $9,084; 2026 Jan–Oct only +$1.8K) [was ~$15–16K with the look-ahead] | out of sample 2025–26 +2.66%/fill (t 10.6); eras 2018–26 (D1/D4); R1, R2, R6, R7; R8 minute fills real (median $4M at the bid); S2d no margin reserved; R12 order limits fit | forward N10/N10b/N10c to 2027-01-26 | SC Malaysia Investor Alert List names Hyperliquid; crash regimes; competition for wicks |

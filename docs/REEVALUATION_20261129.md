@@ -58,3 +58,9 @@ Everything else that "passed" at some point was later found to be one of three t
   N18 other venues +1.59%. A weak fortnight is within the backtest's range (worst harsh month on $15K ≈ −$1.8K).
 - **Review scorer:** written now, exactly as registered in WK2 addendum 1 (`scripts/review_529_forward.py`, unit test
   `tests/test_review_529_forward.py`), so the 2027-01-26 go/no-go is computed by code fixed in advance.
+
+## Correction 2026-12-01: the #529 row of section 1 was wrong
+The "survives older eras: yes, every era tested" entry for #529 rested on a merged book with a look-ahead
+(`docs/PREREG_529_EXECUTOR_20261201.md`). The executable part (#522 alone) has a bad year (Binance 2022, −5.92%/fill) and a
+start-risk 1 in 10 of −$25K on a $15K pot. The only own-capital edge class that survives every era is now **none**. What
+survives: prop recycling (firm rules cap the loss) and approval/event-gated roles.
