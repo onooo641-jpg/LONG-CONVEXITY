@@ -936,3 +936,14 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - several brokers: allowed, about $0.7–1.2K/yr for 400+ orders.
   - Still not worth it.
 - **#627 lever (longer lookback):** already seen (6-week t 4.24), so forward data only (radar N16).
+
+## 2026-12-01 — prop durability research and the first new-structure sweep
+- **Why prop lasts** (`docs/RESEARCH_PROP_DURABILITY_20261201.md`): the firms' revenue is evaluation fees.
+  - 85–95% of evaluations fail; about 7% of buyers ever get paid.
+  - Topstep 2025: 16.8% of Combines passed; about 33% of funded traders paid.
+  - Our edge is the firm's pricing choice, not a market inefficiency, so competition does not erode it.
+  - **Risks:** rule changes, firm failure (80–100 firms closed 2024–25), regulation (CFTC consultation reported, unverified).
+  - **Response:** spread across firms, take payouts promptly, keep the rule-page watch on.
+- **New-structure sweep** (`docs/NEW_STRUCTURE_SWEEP.md`): Reya maker rebates (waits on NF40), PopDEX (lottery, excluded),
+  RISEx points (gate fail), token sales (NF43/NF44 log).
+  - The weekly scheduled task was blocked by permission settings, so the sweep runs on request.
