@@ -268,6 +268,21 @@ def merger_price(snips):
     return None
 
 
+def price_resolution(p, fd, price):
+    """Resolution addendum #814: outcome from the (delisted-inclusive) price series. Returns (exit_px, end_day, status)."""
+    data_end = min(fd + pd.Timedelta(days=420), _TI["day"].max())
+    p = p[p["day"] > fd].sort_values("day")
+    last_day, last_c = p["day"].iloc[-1], float(p["c"].iloc[-1])
+    d400 = p[p["day"] >= fd + pd.Timedelta(days=400)]
+    if len(d400):
+        return float(d400["c"].iloc[0]), d400["day"].iloc[0], "terminated"
+    if last_day <= data_end - pd.Timedelta(days=30):
+        if last_c >= 0.95 * price:
+            return price, last_day, "completed"
+        return last_c, last_day, "terminated"
+    return last_c, last_day, "unresolved"
+
+
 def gpmerge():
     f = pd.read_parquet(WK.PUB / "nf58_gpmerge_filings.parquet")
     sn = json.loads(gzip.decompress((WK.PUB / "nf58_gpmerge_snips.json.gz").read_bytes()))
@@ -280,7 +295,8 @@ def gpmerge():
         price = None
         for r in g.itertuples():
             price = price or merger_price(snip(r))
-        later = f[(f["cik"] == cik) & (f["form"] == "SC 13E3/A") & (f["fd"] > fd) & (f["fd"] <= fd + pd.Timedelta(days=400))].sort_values("fd")
+        # resolution addendum: EDGAR FTS labels amendments with the root form, so any later filing counts as one
+        later = f[(f["cik"] == cik) & (f["fd"] > fd) & (f["fd"] <= fd + pd.Timedelta(days=400))].sort_values("fd")
         done = term = None
         for r in later.itertuples():
             t = " ".join(snip(r))
@@ -317,6 +333,8 @@ def gpmerge():
             exit_px, end, status = (float(lt["c"].iloc[min(5, len(lt) - 1)]) if len(lt) else p1), term, "terminated"
         elif done is not None:
             exit_px, end, status = price, done, "completed"
+        elif tick == "tiingo":
+            exit_px, end, status = price_resolution(p, fd, price)
         else:
             exit_px, end, status = price, fd + pd.Timedelta(days=180), "unresolved"
         out.append({"file_date": fd, "d1": after["day"].iloc[0], "end": end, "ticker": tick, "price": price, "p1": p1,
