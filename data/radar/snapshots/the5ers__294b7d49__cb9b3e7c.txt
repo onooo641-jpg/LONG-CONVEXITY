@@ -1,17 +1,17 @@
-What is the Leverage in the Bootcamp Program? - The5ers | The5ers
+What Is the Leverage in the Bootcamp Program? | The5ers | The5ers
 FAQs
 Ask a question...
 Back to FAQs
 FAQs
 >
-What is the Leverage in the Bootcamp Program?
-What is the Leverage in the Bootcamp Program?
-last update: July 22, 2026
+What Is the Leverage in the Bootcamp Program?
+What Is the Leverage in the Bootcamp Program?
+last update: December 1, 2026
 In the Bootcamp program, the leverage is set to 1:30.
 Each asset group has a different margin requirement affecting the leverage as follows:
 Forex pairs- 1:30
-Metals- 1:25
-Indices- 1:25
+Metals- 1:7.5
+Indices- 1:7.5
 Commodities- 1: 1.5
 Crypto- 1:0.60
 Was this article helpful?
@@ -60,7 +60,7 @@ Refer a trader
 Press Room
 Press Kit
 FAQs
-Futures FAQs
+Have Questions About Futures Prop Trading? Futures FAQs
 Get in touch!
 help@the5ers.com
 Start chat

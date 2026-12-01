@@ -1,0 +1,272 @@
+Fast Track Evaluation: $10K Funded, Lowest Cost | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Fast Track Evaluation
+Fast Track Funded Trading Evaluation
+The lowest-cost path to a funded futures account. 10K balance, two drawdown styles (EOD or Static), no daily loss limit, one free month of funded activation included.
+Trader level: Intermediate
+Drawdown Type Varies by plan
+Daily Loss Limit None
+Micro Scaling 1 mini = 10 micros
+Do you want the opportunity to earn nearly 40 times more than what you spend, while receiving one free month of funded activation? Look no further than our Fast Track plans, which allow you to refine your edge, maintain low upfront cost, and have a high upside.
+Trader level Intermediate
+Min trading days (eval) 3
+Min qualified days (1st payout) 8
+Profit split Up to 100%
+Max withdrawal / payout cycle Up to $1,500
+What is the Fast Track evaluation?
+Fast Track is the cheapest entry point into ETF's funded account program. You pay a small evaluation fee, trade a 10K balance toward a $2,000 profit target, and after at least 3 trading days without breaching your drawdown, you activate a funded account. The first month of funded activation is included in the Fast Track price.
+The plan is built for traders who want to refine an edge cheaply before scaling into a larger account. The position cap is the tightest in the ETF lineup (1 mini or 10 micros), which is the point: keep upfront cost low, keep risk small, and prove the strategy works before you size up.
+Two drawdown variants are sold under the same name. The EOD variant uses an end-of-day trailing floor. The Static variant uses a $500 fixed floor that never moves. Pick the one that matches the way you trade.
+Starting balance $10,000 Single 10K account size.
+Max drawdown $500 EOD trailing or Static fixed floor.
+Profit target $2,000 Reach it to pass the evaluation.
+Fast Track EOD vs Fast Track Static
+Both variants share the same 10K balance, $500 drawdown, $2,000 profit target, and 1-mini position cap. The only difference is when the floor moves.
+Rule Fast Track EOD Fast Track Static
+Drawdown behavior Trails at session close, so only realized profit moves the floor. Fixed at $500 from day one. It never moves.
+When the floor moves At end of session, based on closed P&L. Open profit ignored intraday. Never. Every dollar of profit becomes permanent cushion.
+Best for which trader? Traders who scale into winners and want intraday volatility to wash out. Conservative traders who want one fixed number to plan risk against.
+Profit target $2,000 (same across variants). $2,000 (same across variants).
+The Static variant costs a little more upfront because the fixed floor is friendlier to discretionary traders who scale into winners. The EOD variant is the cheapest way into a funded account, full stop.
+What you'll like, and what to watch out for
+The same pros and cons we show on the homepage plan picker, in one place.
+Pros
+Pass your eval in as few as 3 trading days (vs the standard 5)
+Encourages early profit protection
+Encourages risk management
+Promotes consistency over aggressive trading
+Generous max drawdown percentage
+Monthly qualification fee partially covered
+Cons
+Risk of early failure
+Pressure to maintain account highs
+Requires constant account monitoring
+Difficult to manage drawdown in volatile market conditions
+Fast Track variants
+Two flavors of the same 10K Fast Track evaluation. Pick the drawdown style that suits the way you trade.
+10K Fast Track EOD
+Balance $10,000
+Drawdown $500 EOD trailing
+Daily loss limit None
+Profit target $2,000
+Max position 1 mini or 10 micros
+10K Fast Track Static
+Balance $10,000
+Drawdown $500 fixed
+Daily loss limit None
+Profit target $2,000
+Max position 1 mini or 10 micros
+Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
+Fast Track evaluation prices
+Fast Track evaluation prices in USD Account Price Billing Activation fee Reset fee
+10K EOD Eval $57 One-time $87 monthly Not available
+10K Static Eval $77 One-time $87 monthly Not available
+List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+How the Fast Track plan works
+The rules below apply across both Fast Track variants. They are designed to keep upfront cost low while still requiring a real trading edge to pass.
+Drawdown
+Two drawdown variants
+Pick the 10K EOD variant (end-of-day trailing) or the 10K Static variant (fixed-dollar floor). Same balance and same target, with a different drawdown rule.
+The variant you pick is the only loss limit on the account.
+How the loss limit works
+Loss limit
+No daily loss limit
+Fast Track does not impose a separate per-day cap. You are governed only by the drawdown style you picked.
+Breach the drawdown floor and the evaluation ends.
+How the loss limit works
+Activation
+One free month of funded activation
+The first month of funded activation is included in the Fast Track price, so the upfront cost of getting paid is partially covered.
+Month one of funded activation is on the house.
+View Fast Track details
+Activity
+3 trading day minimum
+Pass after a minimum of 3 trading days plus reaching the $2,000 profit target. The One Day to Pass add-on is not available on Fast Track.
+A valid trade each calendar week keeps the account active.
+Login and weekly-trade policy
+Resets
+No resets: start a new evaluation
+Fast Track evaluations cannot be reset. If you breach the drawdown, you purchase a new evaluation to try again. Reward points you have earned can offset the cost of the new account.
+No reset path on the eval; buy a fresh evaluation to retry.
+View Fast Track details
+Positions
+Position cap: 1 mini / 10 micros
+Fast Track accounts are 10K balances with a single-mini cap (or 10 micros). Going over the cap fails the account. This is the tightest position cap in the ETF lineup.
+Exceeding the cap fails the account.
+How maximum positions work
+Risk
+Flatten one minute before close
+All trades must be closed one minute before market close on the instrument you are trading.
+Open positions into the close are not allowed.
+View Fast Track details
+Payouts
+Safety net for payouts
+Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
+Hit drawdown + $100 in profit to clear the floor.
+Safety net requirements
+Full rules, including payout cycles, the consistency rule, position limits, hedging restrictions, and LIVE ELITE transition criteria, are documented in the Fast Track Plan help article .
+Worked example: passing a 10K Fast Track Static
+Your starting balance is $10,000, your fixed drawdown is $500, and your profit target is $2,000.
+Account value Static drawdown floor Pass target Starting balance
+Your account can never close at or below $9,500. That floor is set on day one and never moves, even if you grow the account to $11,500.
+You trade with the 1-mini cap for several days and reach $11,500. Your floor is still $9,500, so you now have $2,000 of cushion beneath you, not $500.
+You hit the $2,000 profit target at a $12,000 balance on or after your third trading day. The evaluation is passed.
+You activate your funded account, the first month of activation is included in the Fast Track price, and you start earning payouts from realized profits.
+The math that makes Fast Track interesting is upfront cost vs funded upside: a sub-$100 evaluation against payouts that can run into the thousands once you are activated. It is not a guarantee. It is the cheapest way to test whether your edge is real.
+Is Fast Track right for you?
+Quick decision guide
+Want the cheapest entry? Choose the EOD variant. It is the lowest-cost test of a strategy if you are comfortable with the 1-mini position cap.
+Want a fixed floor that never moves? Choose the Static variant, or step up to the static drawdown plan when you want more size on a fixed floor.
+Need more size or a daily loss limit? See the 1 Step evaluation or the End of Day evaluation instead.
+Frequently asked questions
+What is a Fast Track evaluation?
+Fast Track is ETF’s lowest-cost path to a funded futures account. You buy a 10K evaluation, hit a $2,000 profit target without breaching the drawdown, and activate a funded account with one free month included. There is no Phase 2 and no separate verification round.
+What is the difference between the Fast Track EOD and Static variants?
+How fast can I get funded?
+Is there a daily loss limit on Fast Track accounts?
+What does “one free month of funded activation” mean?
+What account sizes are available?
+Can I reset a failed Fast Track evaluation?
+Ready to trade
+The cheapest way to a funded account.
+Browse Fast Track evaluations and pick the drawdown style that matches the way you trade. Both variants come with one free month of funded activation.
+Browse Fast Track evaluations
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

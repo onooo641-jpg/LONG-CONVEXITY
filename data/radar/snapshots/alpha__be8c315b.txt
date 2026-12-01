@@ -7,8 +7,8 @@ Daily Loss Guard
 Daily Loss Guard, also known as Daily Loss Limit, Daily Drawdown
 B
 Written by Benjamin Chaffee
-July 15, 2026
-The Daily Loss Limit also referred to as the Daily Loss Guard is a soft breach rule on Alpha Futures Accounts. If you hit the Daily Loss Guard, you do not lose your Account, but your account will be locked until the next trading day (6PM ET).
+Updated today
+The Daily Loss Limit also referred to as the Daily Loss Guard is a soft breach rule on Alpha Futures Accounts. If you hit the Daily Loss Guard, you do not lose your Account, but your account will be locked until the next trading day (6PM EST).
 ​
 ​ There is no Daily Loss Guard on Advanced Evaluations, but there is on Zero Evaluations.
 ​

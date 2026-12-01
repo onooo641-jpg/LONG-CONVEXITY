@@ -3,20 +3,18 @@ Docs Get Started Learn Curate Developers API reference
 Search ⌘ K
 Launch App
 Get Started
-Introduction Morpho Products Customer Stories Resources Whitepapers Morpho Apps Vault App Interface Listing Policy
+Introduction Morpho Products Use cases For institutions
+Resources Whitepapers Morpho Apps Vault App Market App Interface Listing Policy
 Contract Addresses Morpho Blog Landing Page Data Page Brand Assets Disclaimer
 Morpho Docs
 Learn how Morpho works, explore its products, and build on the open credit network.
 What can I help you with?
-How do I integrate Morpho with agents? How do Morpho Vaults work? How does borrowing on Morpho work?
+How do I integrate Morpho with agents? How do Morpho Vaults work?
 Build with AI agents
-Morpho MCP and skills are experimental and pre-v1.0: tool schemas and commands may change without notice. Do not build production systems against them yet; production agents should call the Read API directly.
 Morpho MCP
-Connect Claude Code, Codex, or Cursor to live Morpho data and unsigned transactions. No API key needed.
-Set up MCP
+Set up MCP : Connect Claude Code, Codex, or Cursor to live Morpho data and unsigned transactions. No API key needed.
 Morpho Skills
-Give your coding agent the Earn and Borrow integration skills to build and review Morpho products.
-Install skills
+Install skills : Give your coding agent the Earn and Borrow integration skills to build and review Morpho products.
 Use cases
 For app builders
 Add lending and borrowing features to any app
@@ -27,6 +25,9 @@ Create a vault Setup vault roles
 For protocol developers
 Build onchain with Morpho primitives
 Explore contracts
+For institutions
+Build onchain lending products on Morpho
+Explore institutional use cases Integration stories
 Integration methods
 API reference
 Query markets, vaults, and positions through the Read API.

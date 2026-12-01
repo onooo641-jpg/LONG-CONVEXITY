@@ -1,12 +1,12 @@
-How do I Switch From the BlackArrow Demo Account to my The5ers Account? - The5ers | The5ers
-Futures FAQs
+How Do I Switch From BlackArrow Demo to The5ers? | The5ers
+Have Questions About Futures Prop Trading? Futures FAQs
 Ask a question...
 Back to FAQs
-Futures FAQs
+Have Questions About Futures Prop Trading? Futures FAQs
 >
-How do I Switch From the BlackArrow Demo Account to my The5ers Account?
-How do I Switch From the BlackArrow Demo Account to my The5ers Account?
-last update: September 23, 2026
+How Do I Switch From the BlackArrow Demo to My The5ers Account?
+How Do I Switch From the BlackArrow Demo to My The5ers Account?
+last update: November 30, 2026
 Open the account selection menu in BlackArrow and locate your The5ers account. Select the account whose  number begins with “12…”, then confirm that it is displayed as the active account before placing any trades. If  you have several The5ers accounts, make sure the selected account number and balance match the account  you intend to trade.
 Was this article helpful?
 Yes No
@@ -54,7 +54,7 @@ Refer a trader
 Press Room
 Press Kit
 FAQs
-Futures FAQs
+Have Questions About Futures Prop Trading? Futures FAQs
 Get in touch!
 help@the5ers.com
 Start chat

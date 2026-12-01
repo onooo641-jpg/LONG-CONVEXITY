@@ -57,7 +57,7 @@ Leave a Review
 Buy
 Th
 The5ers Futures
-1363
+1364
 CEO
 Saul Lokier
 Country
@@ -70,7 +70,7 @@ Years in Operation
 0
 Th
 The5ers Futures
-1363
+1364
 United Kingdom
 Set as Favorite
 CEO
@@ -128,8 +128,7 @@ The5ers Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries
 AI Summary
 The5ers Futures Firm AI Summary
-The5ers Futures, based in the United Kingdom and established in February 2026, operates a futures-focused proprietary trading program. The firm offers a 1 Step evaluation structure and provides access to the BlackArrow trading platform. Traders evaluate their performance using futures contracts as the primary instrument. The firm currently holds a review score of 4.4 out of 5 based on 9 reviews. The5ers Futures caters to traders seeking a streamlined evaluation path in the futures markets...
-Show More
+The5ers Futures is a prop firm based in the United Kingdom, established in February 2026. It offers futures trading through a 1 Step program type. Traders can use the BlackArrow platform. On review platforms, the firm holds a score of 4.4 out of 5 based on 9 reviews. Overall, The5ers Futures is a futures-focused firm with a single program type, one supported platform, and a small number of published reviews.
 Firm Overview
 Broker :
 BlackArrow

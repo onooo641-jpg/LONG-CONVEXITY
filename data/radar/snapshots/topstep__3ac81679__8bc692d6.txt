@@ -25,7 +25,7 @@ Topstep FAQs
 What is the Maximum Loss Limit?
 What is the Maximum Loss Limit?
 Topstep's singular rule - the Maximum Loss Limit.
-Updated this week
+Updated today
 Table of contents
 The Maximum Loss Limit (MLL) is the lowest point your account balance is allowed to reach. If your balance hits it at any point during the trading day, including on unrealized P&L, your account is liquidated immediately.
 Account Size
@@ -44,7 +44,7 @@ Trailing
 Rises as your end-of-day balance grows. Never moves down. Locks permanently once it reaches your starting balance.
 Static
 Never moves. Stays at the same level no matter how much your balance grows.
-All of Topstep’s original products use a trailing MLL. An account uses a static MLL only if its parameters say so. See Topstep Labs , Topstep Limited Products , and Trading Combine® Parameters .
+All of Topstep’s original products use a trailing MLL. An account uses a static MLL only if its parameters say so. See Topstep Labs , Topstep Challenges , and Trading Combine® Parameters .
 📺 Watch: How the Maximum Loss Limit works
 In the Trading Combine
 Your account starts at the full account size (e.g., $50,000 for a 50K Trading Combine), and your Maximum Loss Limit starts $2,000 below that.
@@ -94,7 +94,7 @@ Challenge
 Static MLL (both rounds)
 Starter & Launchpad Challenges
 $100
-$500K Challenge
+$500 Challenge
 $200
 $1.5K Challenge
 $500

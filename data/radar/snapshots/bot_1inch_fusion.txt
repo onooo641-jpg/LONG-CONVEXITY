@@ -9,13 +9,13 @@ What is 1inch Fusion, and how does it work?
 Everything you need to know about 1inch's Fusion protocol
 A
 Written by Alexander Neufeld
-October 9, 2026
+Updated today
 Table of contents
 In this article, we will cover:
 Mechanics of 1inch Fusion
 How to swap
 How to stake
-How to Delegate your voting power, for either resolving or governance
+How to Delegate your voting power for governance
 How to become a resolver
 Mechanics of 1inch Fusion
 With 1inch Fusion, a new 1inch swap engine is introduced for filling and executing orders. It allows users to swap at a competitive rate without needing native tokens for gas fees and seamlessly prevents front-running (MEV) attacks. In a general sense, it can be seen as a total overhaul of 1inch existing Limit order and Aggregation protocols.
@@ -37,10 +37,9 @@ No price impact
 No cost for failed transactions
 Fast execution
 Resolvers:
-Earn stake rewards
-Earn resolver fees
-Participate in the 1inch Gas refund program
-Earn 1inch DAO governance voting power
+Execute Fusion, Fusion+, and Limit Orders
+Participate in the 1inch ecosystem
+Execute using your own liquidity as a resolver
 Partial Fills
 The partial fill feature let a Fusion order be executed in smaller portions instead of requiring the full order amount to be filled at once. The maker controls this through order settings: partial fills are allowed unless the order disables them, and multiple fills can be enabled so the remaining unfilled amount stays available for later execution. When a resolver fills part of the order, the protocol calculates the corresponding maker and taker amounts for that portion, records the reduced remaining amount, and prevents future fills from exceeding what is still available. This allows large orders to be completed across multiple fills while preserving correct pricing, accounting, and invalidation behavior.
 How to swap:
@@ -62,30 +61,19 @@ To stake tokens, first connect your wallet. Then click on the “DAO” tab, fol
 Next, enter the amount of 1INCH you would like to stake, set the locking period (default is 2 years), and click “Give permission to stake”. Then sign the transaction in your connected wallet.
 This will enable the 1INCH tokens to be used by the smart contract and staked in a single transaction. Once completed, your 1INCH tokens will be staked! You will then be able to see the total amount of tokens staked, your lock period, and your total Unicorn Power (used for delegation or 1inch DAO governance voting).
 Unstaking before the end of the lock period will result in a penalty.
-How to Delegate your Unicorn power, for either resolving or 1inch DAO governance
-Stakers of 1INCH tokens can delegate their Unicorn power to both resolvers and governance participants. Delegation for Fusion resolving will deploy extra tokens for every resolver that registers as a delegate.
-Any resolver who delegates for Fusion resolving will receive an additional 1INCH token, proportionate to the amount that is delegated. This resolver-specific token will represent shares of users that delegated their “voting power” to this resolver.
-Resolvers can also deploy farms from their balance of 1INCH tokens, specifically to reward all the delegators proportionally to their stake within each farm.
-How to delegate to a resolver:
+How to Delegate your Unicorn power for 1inch DAO governance
+Stakers of 1INCH tokens can delegate their Unicorn power to governance participants.
+How to delegate for governance:
 First, you will need to stake some 1INCH tokens.
 Once you hold st1INCH, click on the "Earn" tab at the top of the page, and then "Delegate".
 If you have just finished staking your tokens, the following screen will appear. You can also delegate your tokens in this way.
-On the next screen, you will see all of the available resolvers that can be delegated to. After choosing the desired resolver, click "Delegate".
+On the next screen, choose the desired governance delegate and click "Delegate".
 Next, click "Confirm" delegation, and then confirm the transaction in your connected wallet.
-Once the transaction confirms on the chain, you will have successfully delegated your Unicorn Power to the resolver! If you have done so, you will see this screen.
+Once the transaction confirms on the chain, you will have successfully delegated your Unicorn Power for governance.
 How to become a resolver:
-To become a resolver, you need a balance of staked 1INCH (st1INCH) tokens, meeting the minimum requirement of 5% of the total supply of Unicorn Power (UP). The maximum limit of listed resolvers is 10. Holding st1INCH tokens grants users UP, which can be utilized for farming programs or various activities. The duration of the token lock, ranging from 1 month to 2 years, directly correlates to the voting power gained as a resolver.
-To uphold the integrity of the 1inch Fusion mode, a smart contract-enforced maximum gas fee rule is in place. This cap on priority gas fees prevents any attempt to bypass the limit, including direct payments to a block builder’s coinbase. Violations will incur penalties.
-Priority gas fee caps are determined by the baseFee:
-For baseFee <10.6 gwei, the priorityFee cap is 70% of the baseFee.
-For 10.6 gwei ≤ baseFee ≤ 104.1 gwei, the priorityFee cap is 50% of the baseFee.
-For baseFee >104.1 gwei, the priorityFee cap is 65% of the baseFee.
-Violators of the gas fee cap will face the following penalties:
-First offense: official warning
-Second offense: one-day block from filling orders
-Third offense: seven-day block from filling orders
-Fourth offense: thirty-day block from filling orders
-Fifth offense: three-hundred sixty-five-day block from filling orders
+To become a resolver, register on the 1inch Business Portal and select Resolver as your business segment. Existing customers can add Resolver to their company profile. Complete your resolver profile with your name, contract addresses, chains, and protocols.
+Then select your entity type, accept the applicable terms, complete KYC/KYB verification, and submit the mandatory compliance survey. After verification and survey completion, access NFTs will be minted to grant access to order fulfillment. Farming and Unicorn Power-based eligibility or exclusivity for Fusion and Limit Orders are currently disabled under 1IP-89 unless enabled through governance.
+See the resolver onboarding guide for the latest steps and technical integration resources.
 Questions, comments, concerns? Feel free to reach out in our live support chat!
 Related Articles
 1inch Fusion FAQ

@@ -125,7 +125,7 @@ BrightFunded Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries
 AI Summary
 BrightFunded Futures Firm AI Summary
-BrightFunded Futures is a futures prop trading firm based in the United States, established in October 2026. The firm offers a 1 Step evaluation program for traders seeking funded accounts. Traders can access the platform through Tradovate, NinjaTrader, and TradingView for executing their futures strategies. As a recently launched firm, BrightFunded Futures has not yet accumulated trader reviews or established a track record in the proprietary trading industry.
+BrightFunded Futures is a proprietary trading firm based in the United States, established in October 2026. The firm focuses on futures instruments and offers a 1 Step program type. Supported trading platforms include Tradovate, NinjaTrader, and TradingView. The firm's listed review score is 0/5. In summary, BrightFunded Futures is a United States-based futures prop firm that offers a 1 Step program and supports three trading platforms: Tradovate, NinjaTrader, and TradingView.
 Firm Overview
 Broker :
 NinjaTrader

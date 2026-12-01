@@ -366,7 +366,7 @@ FTMO applies limits on the maximum capital allocation as part of our risk manage
 At any given time, the total capital allocation across all accounts and products is limited to $400,000 per trader or strategy (prior to any scaling). This Maximum Allocation increases if the Premium Programme benefit is applied.
 For other base currencies, the equivalents of the $400,000 limit are: €320,000, £280,000, CAD 480,000, AUD 520,000, CHF 320,000, or CZK 8,000,000.
 Other Limits
-The number of active FTMO Instant Account products is limited to one .
+The number of active FTMO Instant Account products is limited to one per trader .
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?
@@ -413,7 +413,7 @@ Comparison Table
 Forbidden Trading Practices
 Grow
 Premium Programme
-Scaling plan
+Scaling Plan
 Futures
 Futures Overview
 Pricing
@@ -438,10 +438,10 @@ Academy
 About
 About Us
 Careers
-Contact us
+Contact Us
 Press Kit
 Press Releases
-Affiliate programme
+Affiliate Programme
 ADDRESS
 FTMO
 Quadrio offices

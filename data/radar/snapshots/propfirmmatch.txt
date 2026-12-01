@@ -73,36 +73,31 @@ AquaFunded
 4.4
 40% OFF
 MATCH
-Bl
-Blueberry Funded
-4.1
-30% OFF
-MATCH
 E8
 E8 Markets
 4.8
 30% OFF
 MATCH
-Au
-Audacity Capital
-4.1
-50% OFF
-MATCH50
-Mo
-Moneta Funded
-4.8
-55% OFF
-MATCH55
 To
 Top One Trader
 4.4
 80% OFF
 MATCH
-Th
-ThinkCapital
-4.0
-50% OFF
+Bl
+Blueberry Funded
+4.1
+30% OFF
 MATCH
+Mo
+Moneta Funded
+4.8
+55% OFF
+MATCH55
+Ho
+Hola Prime
+4.4
+10% OFF
+MATCH10
 Ma
 Maven
 4.2
@@ -113,11 +108,6 @@ WSFunded
 3.9
 55% OFF
 MATCH55
-Cr
-Crypto Fund Trader
-4.1
-30% OFF
-MATCH30
 Fi
 Fintokei
 <20 reviews
@@ -125,10 +115,32 @@ Less than
 20 reviews
 20% OFF
 MATCH
+Cr
+Crypto Fund Trader
+4.1
+7% OFF
+MATCH
 At
 Atmos Funded
 4.6
 30% OFF
+MATCH
+Au
+Audacity Capital
+4.1
+35% OFF
+MATCH35
+Or
+Orion Funded
+<20 reviews
+Less than
+20 reviews
+50% OFF
+MATCH
+Th
+ThinkCapital
+4.0
+50% OFF
 MATCH
 Le
 Leveraged
@@ -137,53 +149,41 @@ Less than
 20 reviews
 60% OFF
 MATCH
-Ci
-City Traders Imperium
-4.3
-15% OFF
-MATCH
-La
-Lark Funding
-4.5
-5% OFF
-MATCH
 RZ
 RZR Funded
 4.1
-55% OFF
-MATCHBF55
+35% OFF
+MATCH
 In
 Instant Funding
 4.0
 40% OFF
 MATCH40
+Th
+The Trading Pit
+4.0
+20% OFF
+MATCH
 BE
 BEM Funding
 4.9
-50% OFF
-MATCHFRIDA...
-Or
-Orion Funded
-<20 reviews
-Less than
-20 reviews
-50% OFF
-MATCH
-Ho
-Hola Prime
-4.4
-10% OFF
-MATCH10
-Th
-The Trading Pit
-4.1
 40% OFF
+MATCH
+Ci
+City Traders Imperium
+4.3
+15% OFF
 MATCH
 Fu
 Funded Trading Plus
 4.4
 20% OFF
 MATCHBOGOF
+La
+Lark Funding
+4.5
+5% OFF
+MATCH
 Best Forex Prop Firm Match Offers
 200LP Welcome Bonus
 Th
@@ -196,9 +196,9 @@ AquaFunded
 4.4
 40% OFF
 MATCH
-Bl
-Blueberry Funded
-4.1
+E8
+E8 Markets
+4.8
 30% OFF
 MATCH
 See All Offers
@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 3 min ago
+Data updated just now
 Firm
 Rank / Reviews
 Country / Years
@@ -222,7 +222,7 @@ Promo
 Actions
 Th
 The5ers
-100799
+100846
 4.7
 1456
 reviews
@@ -237,27 +237,11 @@ $1.43M
 10% OFF
 MATCH
 Firm
-FT
-FTMO
-44465
-4.5
-220
-reviews
-Czechia, years in operation: 11 10+
-FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
-Indices
-Metals
-Energy
-Crypto
-+ 2
-$400K
-30% OFF
-Firm
 Aq
 AquaFunded
-17317
+17345
 4.4
-347
+346
 reviews
 Dubai (UAE), years in operation: 2 2
 FX, Indices, Metals, Crypto, Other Commodities FX
@@ -269,28 +253,9 @@ $400K
 40% OFF
 MATCH
 Firm
-4
-Bl
-Blueberry Funded
-26303
-4.1
-634
-reviews
-Vanuatu, years in operation: 2 2
-FX, Indices, Metals, Energy, Crypto, GAU, Synthetic FX
-Indices
-Metals
-Energy
-Crypto
-+ 2
-$400K
-30% OFF
-MATCH
-Firm
-5
 E8
 E8 Markets
-39380
+39413
 4.8
 498
 reviews
@@ -305,12 +270,63 @@ $1.1M
 30% OFF
 MATCH
 Firm
+4
+FT
+FTMO
+44487
+4.5
+220
+reviews
+Czechia, years in operation: 11 10+
+FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
+Indices
+Metals
+Energy
+Crypto
++ 2
+$400K
+30% OFF
+Firm
+5
+To
+Top One Trader
+30471
+4.4
+240
+reviews
+United States, years in operation: 3 3
+FX, Indices, Metals, Crypto FX
+Indices
+Metals
+Crypto
+$600K
+75% OFF
+MATCH
+Firm
 6
+Bl
+Blueberry Funded
+26300
+4.1
+634
+reviews
+Vanuatu, years in operation: 2 2
+FX, Indices, Metals, Energy, Crypto, GAU, Synthetic FX
+Indices
+Metals
+Energy
+Crypto
++ 2
+$400K
+30% OFF
+MATCH
+Firm
+7
 Mo
 Moneta Funded
-1575
+1577
 4.8
-136
+135
 reviews
 Dubai (UAE), years in operation: 1 1
 FX, Indices, Metals, Energy, Crypto FX
@@ -322,30 +338,14 @@ $880K
 55% OFF
 MATCH55
 Firm
-7
-To
-Top One Trader
-30441
-4.4
-240
-reviews
-United States, years in operation: 3 3
-FX, Indices, Metals, Crypto FX
-Indices
-Metals
-Crypto
-$600K
-70% OFF
-MATCH
-Firm
 8
 Ma
 Maven
-48362
+48374
 4.2
 804
 reviews
-Saint Lucia, years in operation: 3 3
+Saint Lucia, years in operation: 4 4
 FX, Indices, Metals, Energy, Crypto, Other Commodities FX
 Indices
 Metals
@@ -359,9 +359,9 @@ Firm
 9
 WS
 WSFunded
-365
+367
 3.9
-55
+54
 reviews
 Dubai (UAE), years in operation: 2 2
 FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
@@ -375,24 +375,6 @@ $400K
 MATCH55
 Firm
 10
-Cr
-Crypto Fund Trader
-40018
-4.1
-114
-reviews
-Switzerland, years in operation: 4 4
-FX, Indices, Crypto, Stocks, Other Commodities FX
-Indices
-Crypto
-Stocks
-Other Commodities
-CF
-$300K
-30% OFF
-MATCH30
-Firm
-11
 Fi
 Fintokei
 2388
@@ -409,10 +391,28 @@ $605K
 20% OFF
 MATCH
 Firm
+11
+Cr
+Crypto Fund Trader
+40079
+4.1
+114
+reviews
+Switzerland, years in operation: 4 4
+FX, Indices, Crypto, Stocks, Other Commodities FX
+Indices
+Crypto
+Stocks
+Other Commodities
+CF
+$300K
+7% OFF
+MATCH
+Firm
 12
 At
 Atmos Funded
-855
+856
 4.6
 58
 reviews
@@ -428,62 +428,61 @@ $400K
 MATCH
 Firm
 13
-Le
-Leveraged
-196
+Au
+Audacity Capital
+6970
+4.1
+119
+reviews
+United Kingdom, years in operation: 14 10+
+FX, Indices, Metals, Energy, Crypto FX
+Indices
+Metals
+Energy
+Crypto
+$400K
+35% OFF
+MATCH35
+Firm
+14
+Or
+Orion Funded
+397
 Less than
 20 reviews
-Saint Lucia, years in operation: 1 1
+Dubai (UAE), years in operation: 3 3
 FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
 Indices
 Metals
 Energy
 Crypto
 + 2
-$1.7M
-60% OFF
+$600K
+50% OFF
 MATCH
 Firm
-14
-Ci
-City Traders Imperium
-2457
-4.3
-57
+15
+Th
+ThinkCapital
+2823
+4.0
+64
 reviews
-Dubai (UAE), years in operation: 8 8
+United States, years in operation: 2 2
 FX, Indices, Metals, Energy, Crypto FX
 Indices
 Metals
 Energy
 Crypto
-$720K
-15% OFF
-MATCH
-Firm
-15
-La
-Lark Funding
-4475
-4.5
-93
-reviews
-Canada, years in operation: 4 4
-FX, Indices, Metals, Energy, Crypto, Stocks FX
-Indices
-Metals
-Energy
-Crypto
-+ 1
-$300K
-5% OFF
+$600K
+50% OFF
 MATCH
 Firm
 View All Firms
 PFM TV Watch live. Stay ahead
 Live trading, partner reviews, founder interviews, and practical trading education.
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review
-4.2K views • about 2 months ago
+4.3K views • about 2 months ago
 Watch Latest Video
 Partner Reviews
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review
@@ -603,8 +602,8 @@ James Sixsmith • Take Profit Trader
 Guest interview
 Watch & Learn
 Updated Oct 14, 2026
-84K Subscribers
-994 Videos
+84.1K Subscribers
+995 Videos
 Trading Insights
 Live trading, interviews, and prop firm updates
 Subscribe

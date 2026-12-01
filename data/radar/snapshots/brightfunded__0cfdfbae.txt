@@ -1,7 +1,7 @@
 BrightFunded | Top-Rated Prop Trading Experiences
-Black Friday
-35% Off
-Code: BF35
+Cyber Week
+25% Off
+Code: CYBER
 CFD
 New
 Futures
@@ -14,17 +14,17 @@ Log In
 Get Funded
 CFDs
 Futures
-Black Friday
-35% Off
-Code: BF35
+Cyber Week
+25% Off
+Code: CYBER
 Get Funded
 Get Funded
 Get Funded
 CFDs
 Futures
-Black Friday
-Code: BF35
-35% Off
+Cyber Week
+Code: CYBER
+25% Off
 Get Funded
 Get Funded
 Get Funded
@@ -54,21 +54,21 @@ Instant Payouts
 13 min
 13 min
 CFD Offer
-35% Off
+25% Off
 Code:
-BF35
+CYBER
 CFD Offer
-35% Off
+25% Off
 Code:
-BF35
+CYBER
 Futures Offer
-50% Off
+40% Off
 Code:
-FBF50
+CYBER
 Futures Offer
-50% Off
+40% Off
 Code:
-FBF50
+CYBER
 $
 $
 17
@@ -178,9 +178,9 @@ $100K
 $200K
 $5K
 Account
--35% Off
+-25% Off
 €47
-€30.55
+€35.25
 Price
 Start Now
 $217.00
@@ -207,9 +207,9 @@ Phase 1
 Phase 2
 $10K
 Account
--35% Off
+-25% Off
 €87
-€56.55
+€65.25
 Price
 Start Now
 $433.00
@@ -236,9 +236,9 @@ Phase 1
 Phase 2
 $25K
 Account
--35% Off
+-25% Off
 €187
-€121.55
+€140.25
 Price
 Start Now
 $951.00
@@ -265,9 +265,9 @@ Phase 1
 Phase 2
 $50K
 Account
--35% Off
+-25% Off
 €277
-€180.05
+€207.75
 Price
 Start Now
 $1,369.00
@@ -295,9 +295,9 @@ Phase 2
 Most Popular
 $100K
 Account
--35% Off
+-25% Off
 €477
-€310.05
+€357.75
 Price
 Start Now
 $2,422.00
@@ -324,9 +324,9 @@ Phase 1
 Phase 2
 $200K
 Account
--35% Off
+-25% Off
 €947
-€615.55
+€710.25
 Price
 Start Now
 $4,272.00
@@ -391,9 +391,9 @@ Payout Ratio
 Payouts
 $5K
 Account
--35% Off
+-25% Off
 €47
-€30.55
+€35.25
 Price
 Start Now
 $217.00
@@ -412,9 +412,9 @@ Phase 1
 Phase 2
 $10K
 Account
--35% Off
+-25% Off
 €87
-€56.55
+€65.25
 Price
 Start Now
 $433.00
@@ -433,9 +433,9 @@ Phase 1
 Phase 2
 $25K
 Account
--35% Off
+-25% Off
 €187
-€121.55
+€140.25
 Price
 Start Now
 $951.00
@@ -454,9 +454,9 @@ Phase 1
 Phase 2
 $50K
 Account
--35% Off
+-25% Off
 €277
-€180.05
+€207.75
 Price
 Start Now
 $1,369.00
@@ -476,9 +476,9 @@ Phase 2
 Most Popular
 $100K
 Account
--35% Off
+-25% Off
 €477
-€310.05
+€357.75
 Price
 Start Now
 $2,422.00
@@ -497,9 +497,9 @@ Phase 1
 Phase 2
 $200K
 Account
--35% Off
+-25% Off
 €947
-€615.55
+€710.25
 Price
 Start Now
 $4,272.00
@@ -884,40 +884,40 @@ Asked Questions
 Everything you need to know.
 What is BrightFunded?
 BrightFunded is a prop trading evaluation firm. You trade a simulated account with virtual capital, and if you follow the rules you receive a share of the simulated profit as a real reward. Your only cost is the one-time account fee, and BrightFunded covers any losses on the account. You can choose CFD accounts or Futures evaluations.
-Learn more
+Read the BrightFunded overview
 What is BrightFunded?
 BrightFunded is a prop trading evaluation firm. You trade a simulated account with virtual capital, and if you follow the rules you receive a share of the simulated profit as a real reward. Your only cost is the one-time account fee, and BrightFunded covers any losses on the account. You can choose CFD accounts or Futures evaluations.
-Learn more
+Read the BrightFunded overview
 Futures or CFD: what’s the difference?
 Futures trades CME futures on NinjaTrader, Tradovate and TradingView, with one phase, a 6% profit target, no daily loss limit and an auto close at 4:45 PM ET, so no overnight holding. CFD is a separate program on MT5, cTrader and DXtrade, with 1-Step Daily, 2-Step Bright and Instant accounts. You can hold accounts in both, and the rules of one never apply to the other.
-Learn more
+Compare Futures and CFD
 Futures or CFD: what’s the difference?
 Futures trades CME futures on NinjaTrader, Tradovate and TradingView, with one phase, a 6% profit target, no daily loss limit and an auto close at 4:45 PM ET, so no overnight holding. CFD is a separate program on MT5, cTrader and DXtrade, with 1-Step Daily, 2-Step Bright and Instant accounts. You can hold accounts in both, and the rules of one never apply to the other.
-Learn more
+Compare Futures and CFD
 Is the money on a BrightFunded account real?
 All accounts are simulated: you trade virtual capital in the evaluation and in the funded stage, and Futures accounts use real-time CME data with simulated execution. Your payouts are real money, paid in USDC (ERC-20) or by bank transfer.
-Learn more
+Read about the capital you trade
 Is the money on a BrightFunded account real?
 All accounts are simulated: you trade virtual capital in the evaluation and in the funded stage, and Futures accounts use real-time CME data with simulated execution. Your payouts are real money, paid in USDC (ERC-20) or by bank transfer.
-Learn more
+Read about the capital you trade
 How fast are payouts?
 CFD payouts are processed within 1 day; they can take a little longer to reach your wallet or bank. On 1-Step Daily you can request a payout any trading day, and BrightPlus Futures accounts pay daily. Payouts are paid in USDC (ERC-20) or by bank transfer.
-Learn more
+Read how to request a payout
 How fast are payouts?
 CFD payouts are processed within 1 day; they can take a little longer to reach your wallet or bank. On 1-Step Daily you can request a payout any trading day, and BrightPlus Futures accounts pay daily. Payouts are paid in USDC (ERC-20) or by bank transfer.
-Learn more
+Read how to request a payout
 Is BrightFunded a broker? Is it regulated?
 No. BrightFunded is not a broker and is not connected to one. Prices come from data feed providers that aggregate institutional prices, and you cannot trade live markets with BrightFunded. Under UAE law no license is needed, because BrightFunded gives no investment advice and manages no money for clients.
-Learn more
+Read why BrightFunded isn't a broker
 Is BrightFunded a broker? Is it regulated?
 No. BrightFunded is not a broker and is not connected to one. Prices come from data feed providers that aggregate institutional prices, and you cannot trade live markets with BrightFunded. Under UAE law no license is needed, because BrightFunded gives no investment advice and manages no money for clients.
-Learn more
+Read why BrightFunded isn't a broker
 Who can join BrightFunded?
 You must be at least 18. You can’t join if you are on a sanctions list, have a criminal record for financial crime or terrorism, or were banned before for breaking the agreement. Residents and nationals of restricted countries can’t register.
-Learn more
+Read the eligibility rules
 Who can join BrightFunded?
 You must be at least 18. You can’t join if you are on a sanctions list, have a criminal record for financial crime or terrorism, or were banned before for breaking the agreement. Residents and nationals of restricted countries can’t register.
-Learn more
+Read the eligibility rules
 Not finding what you need?
 Not finding what you need?
 View all FAQs

@@ -29,10 +29,10 @@ Sign in Start
 Payout Transparency
 We send USDT payouts on Tron or Solana and USDC payouts on Solana or Arbitrum. The ones we publish for verification are the Solana payouts, with public transaction links you can check yourself. Traders can hide their name and transaction id in the user account.
 Total Paid to Traders
-$9,780,160
+$9,794,196
 Profit-split payouts to funded traders since 2023.
 On-Chain Payouts
-$1,785,673
+$1,796,552
 View on Solscan
 On-chain payouts launched on the Solana network in April 2026.
 Largest Payout, Last 90 Days
@@ -42,10 +42,10 @@ Average Payout
 $1,517
 Average amount received per payout across all funded traders.
 Paid in the Last 30 Days
-$478,383
+$462,104
 Sent to funded traders in the last 30 days.
 Avg. Payout Processing Time
-15h 55m
+15h 57m
 From request to on-chain confirmation.
 Payout Requests Approved
 99.8%
@@ -58,21 +58,21 @@ Cumulative Daily
 7d 30d 90d All
 Payouts to funded traders over time.
 Total Paid
-$9,780,160
+$9,794,196
 Verify Payouts
 Payouts sent on Solana carry a public transaction id.
 Time Network TXID Amount Verify
-15 hours ago Solana WZHnGP…Z22zCE $26.00 Solscan
-15 hours ago Solana uFUoSR…8CQR5M $218.00 Solscan
-15 hours ago Solana 24xy48…x9Tv4w $54.11 Solscan
-15 hours ago Solana 2WtNXK…tjoGSG $1,955.56 Solscan
-15 hours ago Solana 65n9UP…4YKAg7 $184.52 Solscan
-15 hours ago Solana CFGedT…QrUvrN $1,688.50 Solscan
-15 hours ago Solana 2NTnWa…Z3GRrS $351.84 Solscan
-15 hours ago Solana 4r449Y…a8w7Am $277.30 Solscan
-15 hours ago Solana VDKXHc…H3Gwb9 $563.59 Solscan
-15 hours ago Solana 5M1ock…mDmk4u $1,589.04 Solscan
-Page 1 of 233 Previous Next
+17 hours ago Solana 5BWAkK…x1EtMn $645.31 Solscan
+17 hours ago Solana 5f965i…Kuf6bp $1,235.90 Solscan
+17 hours ago Solana JawkzW…5AqLPK $1,377.12 Solscan
+17 hours ago Solana 2mCPLs…9KPMp9 $470.00 Solscan
+17 hours ago Solana 4Tg61e…h44hE8 $1,749.67 Solscan
+17 hours ago Solana 56wsXS…C7o7RM $1,584.94 Solscan
+17 hours ago Solana 5DCXTQ…vyr7je $2,500.30 Solscan
+17 hours ago Solana 4JtthR…kZ7NzV $103.00 Solscan
+17 hours ago Solana 5YreMH…Q5Qyjo $152.54 Solscan
+17 hours ago Solana 2CuPxY…u5vq7W $27.39 Solscan
+Page 1 of 235 Previous Next
 On-Chain Wallets
 Wallet
 Payout Wallet (Solana)

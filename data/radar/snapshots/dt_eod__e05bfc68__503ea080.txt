@@ -25,7 +25,6 @@ Take Profit and Stop Loss
 Account Manager
 Details Widget
 News Widget
-Watchlist
 ArcTrader Crypto Demo Account
 ATAS
 Bookmap
@@ -44,7 +43,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader ArcTrader
 ArcTrader Guides
-14 articles
+13 articles
 ArcTrader Platform Overview
 How to Sign into ArcTrader
 Multiple-Chart Layouts in ArcTrader
@@ -57,5 +56,4 @@ Take Profit and Stop Loss
 Account Manager
 Details Widget
 News Widget
-Watchlist
 ArcTrader Crypto Demo Account

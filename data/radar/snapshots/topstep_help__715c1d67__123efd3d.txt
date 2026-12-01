@@ -25,7 +25,7 @@ TopstepX™
 Quantower Connection Instructions
 Quantower Connection Instructions
 Quantower connects through TopstepX credentials. No API access needed.
-June 18, 2026
+Updated today
 Table of contents
 Connect using the Topstep Dashboard by selecting TopstepX as your platform. This links your account to ProjectX data — a direct CME feed for faster, cleaner market data with 10:1 Micro to Mini contract conversions.
 Quantower via TopstepX is available for the Trading Combine® and Express Funded Account® (XFA) only.
@@ -33,6 +33,13 @@ Before You Start
 Log into TopstepX™ and sign all required platform and data agreements before launching Quantower. Skipping this step will cause a "Login Blocked" error.
 No API access required — just your TopstepX™ credentials.
 If prompted to install .NET Framework during setup, allow the installation.
+Quantower uses your original TopstepX login, not your new Dashboard login.
+​
+As of November 2026, your TopstepX login matches your Topstep Dashboard credentials. Quantower hasn’t changed: sign in with your TopstepX username and the TopstepX password you used before this update.
+​
+If you can’t sign in, reset your TopstepX password here .
+​
+​ Tip: Open the reset link in an incognito window. Otherwise, you may be redirected to the new Universal Login page.
 Installing Quantower for the First Time
 Download Quantower and click Extract when prompted. The platform launches with DX Feed by default — leave it.
 Click Connections at the top of the platform.
@@ -66,7 +73,6 @@ FAQ: General Errors
 Quantower Support
 Contact Quantower support here or visit the Quantower online guide .
 Related Articles
-How to identify the Futures Front Month Contract
 General Platform Troubleshooting
 New to Topstep? Start here.
 TopstepX™ API Access

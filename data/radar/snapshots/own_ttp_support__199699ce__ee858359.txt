@@ -9,7 +9,7 @@ Futures Prime
 Futures Prime Rewards
 Futures Prime Rewards
 How and when you get paid on Futures Prime — reward share, eligibility and limits.
-Updated over 4 weeks ago
+Updated in the last hour
 Table of contents
 What Is The Futures Prime Reward Policy?
 On Futures Prime, you can receive a reward of up to 80% of the notional profit you generate in the Earning Phase.
@@ -19,15 +19,22 @@ Second and later rewards: generate a positive net profit of at least $0.01 since
 You can request a reward every 7 days.
 Note: the daily profit threshold was lowered from $200 to $150 per day on 27 July 2026. All other conditions are unchanged.
 How Much You Can Withdraw
-You can request up to 50% of your current profit buffer, capped by account size:
+You can request up to 50% of your current profit buffer, up to the maximum for your account size. The maximum depends on when you bought your account:
 Account size
-Maximum withdrawal
+Bought before 2 December 2026
+Bought on or after 2 December 2026
 $50,000
 $2,500
+$2,000
 $100,000
 $3,500
+$2,500
 $150,000
 $5,000
+$3,000
+The maximum applies to each payout request, not to your total earnings. Any profit above it stays in your account, and you can withdraw it in your following payouts, as long as you meet the eligibility conditions each time.
+​
+Accounts bought before 2 December 2026 keep their current maximum for the full life of the account.
 How Are Rewards Paid?
 Withdrawal methods, currencies and reward fees follow The Trading Pit’s general reward policy — rewards are paid by bank wire or cryptocurrency. See our general Rewards information for currencies and any transaction fees.
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

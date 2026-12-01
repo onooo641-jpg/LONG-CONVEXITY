@@ -1,0 +1,55 @@
+How to connect your account to NinjaTrader, Tradovate and TradingView | BrightFunded-Futures Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Search for articles...
+All Collections
+Getting Started
+How to connect your account to NinjaTrader, Tradovate and TradingView
+How to connect your account to NinjaTrader, Tradovate and TradingView
+Where to find your login details on the dashboard and how to connect your Futures account to each platform.
+Updated over a month ago
+Table of contents
+Every BrightFunded Futures account includes NinjaTrader , Tradovate and TradingView at no extra cost. This guide shows where to find your login details and how to connect your account.
+Step 1: Find your credentials
+Log in to your BrightFunded dashboard.
+Open your account with View Details .
+Go to the Credentials section.
+Step 2: Connect to your platform
+Before you trade, sign the non-professional user declaration in Tradovate . This activates your market data on all three platforms. Without it, the prices do not load.
+Platform
+Available on
+How to connect
+NinjaTrader
+Windows, Mac and Web
+Log in with the credentials shown on your dashboard.
+Tradovate
+Web, iOS and Android
+Log in with the credentials shown on your dashboard.
+TradingView
+Web, iOS and Android
+Connect your Futures account from the trading panel with the credentials shown on your dashboard.
+Step 3: Check the connection
+Select your Futures account in the platform.
+Check that the market data is loading.
+Good to know
+You have one account number per purchase . It stays the same in the Evaluation, in SIM Funded and after a reset.
+The platform does not change your rules. The Max Loss Limit and the auto close at 4:45 PM ET are part of your account.
+Frequently asked questions
+I cannot find my account in the platform
+Check that you are using the credentials of the right account on your dashboard, then log out and log in again. If it still does not appear, contact Support with your account number.
+​
+Can I use more than one platform at the same time?
+Yes. All three platforms are included with every account.
+​
+The prices do not load
+Check that you signed the non-professional user declaration in Tradovate. Without it, the market data does not activate.
+Still having trouble? Contact our Support team and include your account number, the platform you use and a screenshot of the message you see.
+GET FUNDED!
+Related Articles
+Platforms: NinjaTrader, Tradovate and TradingView
+Is this a real account? How the simulated environment works
+Which platform should I use? NinjaTrader, Tradovate and TradingView
+My platform does not load: quick fixes
+Futures vs CFD: which one is for me?
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

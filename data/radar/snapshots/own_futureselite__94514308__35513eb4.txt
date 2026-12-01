@@ -7,7 +7,7 @@ Instant accounts
 Instant reset fees
 Instant reset fees
 Reset prices and the 2 reset limit.
-Updated over a week ago
+Updated over 2 weeks ago
 A reset restarts the account from the starting balance. Up to 2 resets per account.
 Size
 Reset fee
@@ -25,7 +25,7 @@ $819
 $999
 $1,199
 Related Articles
-Elite checkout options
+Elite drawdown, daily loss limit and contracts
 OLD Instant payouts
 Reset fees
 Instant Max Loss Limit and Daily Loss Limit

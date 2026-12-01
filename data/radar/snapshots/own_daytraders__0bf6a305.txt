@@ -85,156 +85,156 @@ Processing Time
 Trades
 Account Type
 Location
+Nov 30, 2026
+Demontae M***
+$3,000
+1 Hours
+150k Straight to Sim Funded EOD Rithmic
+gainesville, USA
+Nov 30, 2026
+Mamed D***
+$2,000
+2 Hours
+50k Static Rithmic
+Campo Grande, Brazil
+Nov 27, 2026
+Xiaoxue M***
+$1,000
+2 Days
+25k Trail Rithmic
+MARKHAM, Canada
+Nov 27, 2026
+Xiaoxue M***
+$1,000
+2 Days
+25k Trail Rithmic
+MARKHAM, Canada
+Nov 27, 2026
+FONGCHIH H***
+$1,000
+2 Days
+50k Trail Rithmic
+Jericho, USA
+Nov 27, 2026
+Sumit B***
+$2,000
+2 Days
+50k Static ArcTrader
+Strathfield, Australia
 Nov 25, 2026
-M****
+Mario C***
 $1,500
 27 Mins
-Unknown
+50k Static ArcTrader
 West Covina, USA
 Nov 25, 2026
-N*****
+Alicia C***
+$2,000
+4 Days
+100k Static Rithmic
+Santo Domingo, Ecuador
+Nov 25, 2026
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Nathan H***
 $2,000
 3 Mins
 50k Trail Rithmic
 Duncansville, USA
 Nov 25, 2026
-H*******
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Camilo A***
+$1,000
+4 Days
+25k Trail Rithmic
+las vegas, USA
+Nov 25, 2026
+Hyeonwoo K***
 $3,000
 2 Mins
 100k Static Rithmic
 Yonginsi, South Korea
 Nov 25, 2026
-B**
+Ben W***
 $1,650
 10 Mins
 Live Account
 Auckland, New Zealand
 Nov 25, 2026
-O****
+OSCAR O***
 $1,150
 1 Hours
 Live Account
 KUMASI, Ghana
 Nov 25, 2026
-T******
+Tejaswi Y***
 $2,000
 3 Hours
-Unknown
+50k Static ArcTrader
 Vancouver, Canada
 Nov 25, 2026
-g*******
+Guangchi L***
 $700
 4 Hours
 50k Static Rithmic
 RICHMOND, Canada
 Nov 23, 2026
-D******
+Dishant S***
 $2,000
 1 Days
 50k Trail Rithmic
 St petersburg, USA
 Nov 23, 2026
-D******
+Dishant S***
 $2,000
 1 Days
 50k Trail Rithmic
 St petersburg, USA
 Nov 23, 2026
-J*****
+Julien G***
 $1,100
 3 Mins
 50k Trail Rithmic
 Toulouse, France
 Nov 23, 2026
-W*******
+Wenxiong F***
 $1,950
 35 Mins
 50k Trail Rithmic
 Queens, USA
-Nov 23, 2026
-C*****
-$500
-6 Mins
-Live Account
-Austin, USA
-Nov 23, 2026
-C*****
-$500
-6 Mins
-Live Account
-Austin, USA
-Nov 23, 2026
-A****
-$2,000
-4 Hours
-50k Trail Rithmic
-Dubai, United Arab Emirates
-Nov 23, 2026
-A****
-$2,000
-4 Hours
-50k Trail Rithmic
-Dubai, United Arab Emirates
-Nov 23, 2026
-E******
-$1,300
-1 Hours
-50K EOD Rithmic
-Bilbao, Spain
-Nov 23, 2026
-E******
-$3,500
-1 Hours
-150k Static Rithmic
-Rugby, United Kingdom
-Nov 23, 2026
-A***
-$1,000
-2 Hours
-25k Trail Rithmic
-Huntersville, USA
-Nov 20, 2026
-O******
-$600
-2 Mins
-25k Trail Rithmic
-Calgary, Canada
-Nov 20, 2026
-O******
-$600
-3 Mins
-25k Trail Rithmic
-Calgary, Canada
-Nov 20, 2026
-X******
-$1,000
-20 Mins
-25k Trail Rithmic
-MARKHAM, Canada
-Nov 20, 2026
-B*****
-$1,550
-26 Mins
-50k Trail Rithmic
-Simi Valley, USA
-Nov 20, 2026
-B*****
-$1,500
-26 Mins
-50k Trail Rithmic
-Simi Valley, USA
-Nov 20, 2026
-B*****
-$1,700
-27 Mins
-50k Trail Rithmic
-Simi Valley, USA
-Nov 20, 2026
-B*****
-$1,500
-27 Mins
-50k Trail Rithmic
-Simi Valley, USA
 1
 2
 3

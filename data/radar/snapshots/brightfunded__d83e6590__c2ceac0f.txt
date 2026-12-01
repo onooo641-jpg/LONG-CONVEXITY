@@ -7,7 +7,7 @@ Evaluation
 What changes between Evaluation and SIM Funded?
 What changes between Evaluation and SIM Funded?
 A side by side comparison of the Evaluation and SIM Funded stages: rules, Max Loss Limit, payouts, breaches and what to expect after you pass.
-Updated over 3 weeks ago
+Updated over a month ago
 Table of contents
 BrightFunded Futures has two stages you trade in: the Evaluation and the SIM Funded Account. In the Evaluation you work toward a profit target . In SIM Funded there is no profit target : you generate balance and request payouts . You keep the same account number , and your dashboard shows a new card for each stage . After SIM Funded, traders who reach the thresholds can be invited to a Live account with the Prime Program .
 Evaluation vs SIM Funded: side by side

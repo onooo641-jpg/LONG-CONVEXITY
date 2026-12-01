@@ -30,7 +30,7 @@ Market depth applies to all asset classes available on BrightFunded.
 GET FUNDED!
 Related Articles
 What is BrightFunded?
-How many BrightFunded Tokens do I receive per lot?
+Which strategies are prohibited at BrightFunded?
 Where does BrightFunded's Data Feed come from?
 Understanding Spreads and Slippage: Key Factors in Trading
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

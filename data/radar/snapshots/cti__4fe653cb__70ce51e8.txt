@@ -75,7 +75,7 @@ By Martin Najat
 ·
 July 11, 2025
 ·
-Updated September 3, 2026
+Updated November 30, 2026
 ·
 7 min read
 Reading mode
@@ -103,7 +103,8 @@ Payouts can be monthly, bi-weekly, weekly, or even on-demand, depending on your 
 Breaching risk rules like daily loss limits or using restricted strategies (e.g., trading during news events) can void your profits and reset your funded status, even if you’re otherwise profitable.
 To avoid payout delays, ensure you pass KYC, follow firm rules, and enter correct banking or wallet details. Even minor errors can disrupt the process.
 Funded Accounts vs. Personal Trading — The Basics
-A funded account is essentially a partnership between you and a proprietary trading firm. You prove your skills through an evaluation. Once you pass the test, the prop firm funds you with real capital to trade.
+A funded account is essentially a partnership between you and a proprietary trading firm . You prove your skills through an evaluation. Once you pass the test, the prop firm funds you with real capital to trade.
+Not every route starts with a test. With Direct Funding , CTI gives you a fully funded account from day one, with no challenge to pass first.
 Your benefit is that you risk only the sign-up fee and gain access to large capital more quickly. Your downside is that you must adhere to the prop firm’s risk limits.
 On the other hand, trading with your own funds  through a normal broker means you’re fully in charge, keeping 100% of the profit , with no evaluations and no firm-imposed risk limits. However, that also means  you bear 100% of the losses , and your risk is the full amount of your deposit with the broker.
 Prop Firm Payout Structures — What to Expect
@@ -286,6 +287,3 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
-Black Friday at City Traders Imperium: the only crash you want
-Select an offer to copy its discount code, then claim your discount.
-✕ Copy code CRASH15: Direct Funding, 15% off Copy Copy code CRASH20: 2-Step Challenge, 20% off Copy Copy code CRASH25: Instant Funding, 25% off Copy Copy code CRASH30: 1-Step Challenge, 30% off Copy Claim My Discount Already have an account? Log in

@@ -26,12 +26,13 @@ Topstep Challenges
 Topstep Challenges
 Topstep Challenges
 Hit the target. Do it again. Earn the Payout.
-Updated this week
+Updated today
 Table of contents
 The Basics
 Topstep Challenges give you a chance to put your futures trading skills to the test and work toward a fixed cash payout. Pay a one-time fee, hit the Profit Target in two rounds, and keep 100 percent of your Challenge payout when you pass.
 Unlike the Trading Combine®, Challenges don't lead to a funded account. They're a separate way to trade for a payout.
 Originally limited to Topstep Labs , Challenges are now a permanent part of Topstep's lineup.
+⚠️ Purchased a Challenge during Topstep Labs? Your Challenge keeps the parameters from when you bought it. These can differ from the Challenges listed below. Check Topstep Labs for the rules of your Labs drop.
 Topstep Challenge Parameters
 👉 The Profit Targets outlined below apply to both the Challenge Round and the Payout Round. See details under How it Works below.
 Special Challenges
@@ -84,7 +85,7 @@ $3,000
 How it Works
 Pick Your Challenge. Pay a one-time fee to get started in the Challenge Round.
 Pass Round 1. Trade until you hit your Profit Target. Trading locks, and your account is marked as passed.
-Pass Round 2. Activate the Payout Round in your Dashboard (allow up to 15 minutes), then trade to hit your Profit Target again.
+Pass Round 2. Activate the Payout Round in your Dashboard (allow up to 15 minutes), then trade to hit your Profit Target again. Challenge pricing is a one-time payment. Activating the Payout Round is free.
 Request Your Payout. Once you've passed both rounds, request your fixed, one-time Payout in your Dashboard. Keep 100 percent of your Payout. Your account closes afterward.
 Rules for all Challenges*
 These apply to both rounds.
@@ -104,7 +105,7 @@ Payout Round activation fee
 Free
 Lifespan
 90 days per round
-*Except the Starter Challenge, which includes 2 free Resets.
+*Except the Starter Challenge and Launchpad Challenge, which both include 2 free Resets.
 FAQs
 Where do I find Challenges?
 Head to the Challenges page in your Dashboard to purchase!
@@ -121,8 +122,10 @@ Challenges are designed around a fixed, one-time payout. Complete both rounds, r
 Trading Combines are the path to getting funded with Topstep. Pass your Trading Combine to qualify for an Express Funded Account, where you can work toward multiple Payouts and potentially a Live Funded Account.
 Can I trade a Challenge alongside my other accounts?
 Yes. Challenges are separate products. They don't replace or affect your Trading Combines®, XFAs, or Live Funded Accounts® (LFAs) . You can trade them at the same time.
-Do Challenges lead to a Live Funded Account?
-No. How you trade a Challenge has no effect on your eligibility to be called up to Live. If you're called up based on your XFA performance, your Challenges and Payout Rounds stay open and eligible.
+Do Challenges lead to a Live Funded Account (LFA)?
+No. How you trade a Challenge has no effect on your eligibility to be called up to Live. If you're called up based on your Express Funded Account performance, your Challenges and Payout Rounds stay open and eligible.
+If I’m already in an LFA, can I still trade Challenge accounts?
+Yes! You can still trade, pass, and activate the Payout round, even if you're in an Live Funded Account.
 What is a static Maximum Loss Limit?
 A static Maximum Loss Limit is a fixed loss floor. It does not trail up with the account balance like standard Trading Combines. You can learn more about different types of Maximum Loss Limits here .
 What happens if I fail a Challenge?

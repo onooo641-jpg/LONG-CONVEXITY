@@ -9,7 +9,7 @@ CFD Prime (Swing)
 CFD Prime (Swing) Rules
 CFD Prime (Swing) Rules
 Everything that applies to your CFD Prime (Swing) account, in one place — what you must do to pass, the limits you can’t breach, and what’s allowed.
-Updated this week
+Updated today
 Table of contents
 These are the rules for your CFD Prime (Swing) account. Most apply in both the Challenge and the Earning Phase. We group them into two types:
 Hard rules — breaking one breaches the account: it fails and is disabled.
@@ -77,17 +77,26 @@ This is your overall loss limit. Your account has either a Static or a Trailing 
 Which one applies to my account?
 Account
 Bought before 29 April 2026
-Bought on or after 29 April 2026
+Bought from 29 April to 15 November 2026
+Bought on or after 16 November 2026
 CFD Prime (Swing) 1-Phase $100K / $200K
 Static
+Trailing (based on End-of-Day balance)
 Trailing (based on End-of-Day balance)
 CFD Prime (Swing) 1-Phase $5K–$50K
 Static
 Static
-CFD Prime (Swing) 2-Phase ($5K–$100K)
 Static
+CFD Prime (Swing) 2-Phase ($5K–$50K)
+Static
+Static
+Static
+CFD Prime (Swing) 2-Phase ($100K)
+Static
+Trailing (based on End-of-Day balance)
 Static
 All other accounts
+Static
 Static
 Static
 You can also see your account's drawdown type in the order summary at checkout.

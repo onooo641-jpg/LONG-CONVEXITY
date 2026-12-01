@@ -1,8 +1,8 @@
 Prohibited trading strategies | Blue Guardian FAQ
-35% OFF
-All accounts | CFDs & Futures Code: BLACK
-35% OFF
-All accounts | CFDs & Futures Code: BLACK
+25% OFF
+All accounts | CFDs & Futures Code: BG25
+25% OFF
+All accounts | CFDs & Futures Code: BG25
 How It Works
 Affiliates
 About
@@ -16,14 +16,14 @@ Payouts How payouts work
 Billing & accounts Paying for your account: methods, card rules and refunds How many accounts can I have? Futures bundle discounts
 Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules
 Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs
-CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules
+CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live
 Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live
 Affiliates & competitions Affiliate program Monthly trading competition
 Home
 › FAQ
 › Trading rules
 › Prohibited trading strategies
-Applies to: CFD and Futures Updated 17 Nov 2026 · 2 min read
+Applies to: CFD and Futures Updated 30 Nov 2026 · 2 min read
 Prohibited trading strategies
 Short answer
 Trade the way you would on a live account. Any strategy that exploits the simulated environment, platform errors or our risk rules is prohibited. Breaking these rules can lead to profits being removed, payouts being denied or your account being closed.
@@ -33,7 +33,7 @@ Any strategy designed to exploit demo or simulated conditions, such as the absen
 Hedging between separate accounts, whether they belong to you or to someone else
 Coordinated trading with other people, such as placing identical or opposing trades across different accounts
 Letting someone else trade your account
-Hedging, automation and martingale at a glance
+Hedging and automation at a glance
 Rule
 CFD
 Futures
@@ -44,20 +44,16 @@ Hedging across accounts
 Not allowed
 Not allowed
 Fully automated trading (bots, AI)
-HFT, tick scalping and arbitrage bots not allowed
+HFT and arbitrage bots not allowed
 Not allowed. Semi-automated trading is allowed only if you actively monitor and manage it.
-Martingale (increasing size after losses)
-Not a prohibited strategy (the 80% margin gambling rule still applies)
-Not allowed
 CFD rules
 Not allowed
-Tick scalping, high-frequency trading and arbitrage bots
+High-frequency trading and arbitrage bots
 Reverse arbitrage, latency arbitrage and hedge arbitrage
 Trade emulators
+Tick scalping (trades closed in under 2 minutes): the profit from these trades is removed, but the account is not breached
 Gambling rule
-Using more than 80% of your margin on open trades counts as "all or nothing" gambling. It can lead to payout rejection, profit removal or account termination.
-Martingale on CFD
-Martingale is not a prohibited strategy on CFD accounts, including Buy Now Pay Later (BNPL), 1 Step, 2 Step, Nano and Instant accounts. The 80% margin gambling rule and all other CFD account rules still apply.
+On funded accounts, using more than 80% of your margin on open trades is an 80% margin breach. The account stays open; the profit made on those trades can be removed at the payout review, and profit from later trades that follow the rules counts as usual. This rule does not apply during the evaluation.
 Futures rules
 Automated trading
 Fully automated systems, AI and bots are not allowed on any account.
@@ -69,9 +65,9 @@ Allowed, including with third-party copier software, but only between accounts y
 Hedging
 Not allowed. You can't hold opposing positions in the same or closely related instruments, in one account or across several, to offset risk or get around the rules.
 Microscalping
-Scalping is allowed. Microscalping is restricted: less than 50% of your total profit may come from trades held for under 10 seconds . This applies in both the evaluation and funded phases.
+Scalping is allowed. Microscalping is restricted: less than 50% of your total profit may come from trades held for under 10 seconds . If more of your profit comes from these trades, that profit is forfeited. This applies in both the evaluation and funded phases.
 Martingale (Futures only)
-Not allowed on Futures accounts. You can't increase position sizes after losses to try to win back what you lost. This rule applies to Futures only, not to CFD accounts.
+Not allowed on Futures accounts. You can't increase position sizes after losses to try to win back what you lost. This rule applies to Futures only, not to CFD accounts: on CFD accounts martingale is not a prohibited strategy, but the 80% margin rule still applies.
 Order placement and market conduct
 Placing multiple limit orders at the same price to manipulate fills is not allowed.
 Exploiting isolated fills in gapped or illiquid markets is not allowed.
@@ -84,7 +80,7 @@ More in Trading rules
 Applies to: CFD and Futures What happens if I break a rule? Applies to: Futures Futures risk management rules Applies to: CFD and Futures Trading hours and the trading day Applies to: CFD CFD news trading rules
 On this page Short answer
 Prohibited on both CFD and Futures
-Hedging, automation and martingale at a glance
+Hedging and automation at a glance
 CFD rules
 Futures rules
 Company

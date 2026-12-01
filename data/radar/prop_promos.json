@@ -1,0 +1,52 @@
+{
+ "Topstep|15|None|Anyone new to Topstep who enters it at checkout gets 15% off their first account": {
+  "code": null,
+  "dates": null,
+  "firm": "Topstep",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "pct": 15,
+  "text": "Anyone new to Topstep who enters it at checkout gets 15% off their first account purchase",
+  "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
+ },
+ "Topstep|20|None|The standard offer is 20% off an eligible Topstep purchase (Trading Combine, Top": {
+  "code": null,
+  "dates": null,
+  "firm": "Topstep",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "pct": 20,
+  "text": "The standard offer is 20% off an eligible Topstep purchase (Trading Combine, Topstep Labs, or an Evaluation Challenge) when you check out with an affiliate\u2019s code",
+  "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
+ },
+ "Topstep|20|None|n Challenges), which are operated by TopstepTrader LLC and marketed publicly und": {
+  "code": null,
+  "dates": null,
+  "firm": "Topstep",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "pct": 20,
+  "text": "n Challenges), which are operated by TopstepTrader LLC and marketed publicly under the Topstep brand (the \u201c Prop Program(s) \u201d) purchase, the Code User receives 20% off that purchase, and the Affiliate may be compensated by Topstep",
+  "url": "https://www.topstep.com/affiliate-terms-and-conditions"
+ },
+ "Topstep|50|None|Be sure to generate a new handle-based code to offer and receive 50% off": {
+  "code": null,
+  "dates": null,
+  "firm": "Topstep",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "pct": 50,
+  "text": "Be sure to generate a new handle-based code to offer and receive 50% off",
+  "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
+ },
+ "Topstep|50|None|\ud83e\udd83 Friendsgiving Promotion: Starting November 16, 2026, through the end of Novemb": {
+  "code": null,
+  "dates": "until the end of November",
+  "firm": "Topstep",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "pct": 50,
+  "text": "\ud83e\udd83 Friendsgiving Promotion: Starting November 16, 2026, through the end of November, your Referral Code will offer 50% off (up from the standard 15%)",
+  "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
+ }
+}

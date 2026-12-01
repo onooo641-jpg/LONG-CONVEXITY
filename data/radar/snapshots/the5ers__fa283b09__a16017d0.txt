@@ -1,12 +1,12 @@
-What is the BlackArrow Demo Account? - The5ers | The5ers
-Futures FAQs
+What Is the BlackArrow Demo Account? | The5ers | The5ers
+Have Questions About Futures Prop Trading? Futures FAQs
 Ask a question...
 Back to FAQs
-Futures FAQs
+Have Questions About Futures Prop Trading? Futures FAQs
 >
-What is the BlackArrow Demo Account?
-What is the BlackArrow Demo Account?
-last update: September 23, 2026
+What Is the BlackArrow Demo Account?
+What Is the BlackArrow Demo Account?
+last update: November 30, 2026
 The BlackArrow demo account is a simulated account provided by BlackArrow for practice purposes. It is separate from your The5ers trading account.
 The demo account can be identified by its $1,000,000 balance. Trades placed on this account are simulated within the BlackArrow demo environment and are not applied to your The5ers evaluation account.
 Was this article helpful?
@@ -55,7 +55,7 @@ Refer a trader
 Press Room
 Press Kit
 FAQs
-Futures FAQs
+Have Questions About Futures Prop Trading? Futures FAQs
 Get in touch!
 help@the5ers.com
 Start chat

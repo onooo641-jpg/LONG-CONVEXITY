@@ -7,14 +7,14 @@ Completing KYC
 What you need to get verified
 B
 Written by Benjamin Chaffee
-July 8, 2026
+Updated today
 Table of contents
 Before we issue any Qualified Trader Account or process Performance Fees, we require you to verify your identity and pass our KYC screening.
 This process may be completed at any time , no need to wait until after you pass an Evaluation, but you will not be able to sign your contract until you are verified.
 ​
 Navigate to the profile section of your Alpha Futures Dashboard, select Profile, then KYC. In the Veriff section, click the Verify button and follow the instructions prompted on the screen.
 Required Documents for KYC Verification
-Government issued ID: Upon successful completion of the assessment, you must submit a valid form of ID, such as a driver's license, passport. ID card or residence permit. (Please note that we DO NOT accept paper forms of Identification or any type of permit).
+Government issued ID: Upon successful completion of the assessment, you must submit a valid form of ID, such as a driver's license, passport. ID card or residence permit. (Please note that we DO NOT accept paper forms of Identification).
 Selfie: After uploading the documents, you'll be required to take a selfie for facial matching.
 Please Note
 ​

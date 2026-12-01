@@ -1,17 +1,17 @@
-How does the Bootcamp Program work? - The5ers | The5ers
+How Does the Bootcamp Program Work? Steps & Rules | The5ers | The5ers
 FAQs
 Ask a question...
 Back to FAQs
 FAQs
 >
-How does the Bootcamp Program work?
-How does the Bootcamp Program work?
-last update: November 2, 2026
+How Does the Bootcamp Program Work?
+How Does the Bootcamp Program Work?
+last update: November 30, 2026
 The Bootcamp Program is designed to test the consistency and discipline of skilled traders.
 https://wp.the5ers.com/wp-content/uploads/2026/04/How-does-the-bootcamp-program-work.mp4
 Traders who want to apply for a trading seat with us will need to complete  3 challenge phases on a demo account.
 The challenges aim to look for consistency and profitability.
-Once the 3 challenge phases have been completed, the trader will start trading on a Pro account and be applicable for a profit split.
+Once the 3 challenge phases have been completed, the trader will start trading on a Pro account and be eligible for a profit split.
 Specifications
 Leverage for all accounts – 1:30. Margin requirements apply.
 News trading is allowed. Except for bracketing strategies.
@@ -19,9 +19,9 @@ During the pro stages, each level will be accessible up to 48 hours after comple
 Holding open trades overnight and over the weekend is allowed. Holding Indices over the weekend carries very high swaps.
 Accounts without activity for more than 30 consecutive days will be closed.
 The bootcamp program does not have a time limit to pass the evaluation stage
-Maximum number of active accounts per trader: 4 ( 1 $250K account + 1 $100K accounts, 2 $20K accounts). Each account must have a different trading method.
-The 3% daily pause applies only to Pro accounts. Traders can continue trading the very next day from 00:00 MT5 Server Time .
-First payout can be requested 14 days after receiving a Pro account, and every 2 weeks after that.
+Maximum number of active accounts per trader: 4 ( 1 $250K account + 1 $100K account, 2 $20K accounts). Each account must have a different trading method.
+The 3% daily pause applies only to Pro accounts. Traders can continue trading the very next day from 00:00 MT5 Server Time.
+The first payout can be requested 14 days after receiving a Pro account, and every 2 weeks after that.
 The 14-day payout cycle will reset every time you scale.
 The Bootcamp fee is non-refundable
 Click here for the program’s terms & conditions
@@ -71,7 +71,7 @@ Refer a trader
 Press Room
 Press Kit
 FAQs
-Futures FAQs
+Have Questions About Futures Prop Trading? Futures FAQs
 Get in touch!
 help@the5ers.com
 Start chat

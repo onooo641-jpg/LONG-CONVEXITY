@@ -9,7 +9,7 @@ Rules
 What is the "Maintain Consistency" Rule?
 What is the "Maintain Consistency" Rule?
 Written by Francis
-Updated over a week ago
+Updated over 2 weeks ago
 The Maintain Consistency rule applies to both the Trader Career Path® evaluation and the Gauntlet Mini™ .
 The "Maintain Consistency" rule states that over the course of your examination, no single trading day can exceed 30% of your total profits.
 For Example:
@@ -19,8 +19,8 @@ The Maintain Consistency rule does not apply on the LiveSim ® and/or Live accou
 The daily PnL is calculated into this rule regardless of whether or not the account balance is below or over the starting account balance.
 Related Articles
 What is the Maximum Drawdown on The Trader Career Path® and The Gauntlet Mini™ Challenges?
-What is the Progression Ladder in the Gauntlet Mini™?
 What is the Withdrawal Policy?
+What is the Progression Ladder on the Trader Career Path®?
 What Are the Evaluation Rules?
 What Happens When I Complete My Evaluation?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

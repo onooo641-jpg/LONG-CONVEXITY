@@ -24,7 +24,7 @@ Date
 21 firms tracked All firms →
 320+
 Accounts priced
-$78,603
+$69,908
 In code discounts
 Live discount codes and the real all-in price on every evaluation and funded account plan. No list-price games, no buried activation fees. The lowest verifiable number, side by side.
 Compare every firm Find my firm in 60s → New? Start here →
@@ -59,32 +59,11 @@ Prop Firm
 ? Action
 Funded Futures Family 25K Velocity
 $25,000 Evaluation 3 mini / 30 micro
-List $179 All-in ? $18 monthly
+List $179 All-in ? $36 monthly
 PT $2,500 DD $1,250 Type Intraday
 None Eval 40% Funded 40%
 Pass 3d Money 3d = 1st payout 6d
-90 % 5 Buy $18 : price breakdown for Funded Futures Family 25K Velocity Save 90 % SOPF
-Funded Futures Family 25K Velocity Daily Add-On
-$25,000 Evaluation 3 mini / 30 micro
-List $208 All-in ? $21 monthly
-PT $2,500 DD $1,250 Type Intraday
-None Eval 40% Funded None
-Pass 3d Money 1d = 1st payout 4d
-90 % 5 Buy $21 : price breakdown for Funded Futures Family 25K Velocity Daily Add-On Save 90 % SOPF
-Funded Futures Family 50K Velocity
-$50,000 Evaluation 5 mini / 50 micro
-List $265 All-in ? $26 monthly
-PT $4,000 DD $2,250 Type Intraday
-None Eval 40% Funded 40%
-Pass 3d Money 3d = 1st payout 6d
-90 % 5 Buy $26 : price breakdown for Funded Futures Family 50K Velocity Save 90 % SOPF
-Funded Futures Family 50K Velocity Daily Add-On
-$50,000 Evaluation 5 mini / 50 micro
-List $304 All-in ? $30 monthly
-PT $4,000 DD $2,250 Type Intraday
-None Eval 40% Funded None
-Pass 3d Money 1d = 1st payout 4d
-90 % 5 Buy $30 : price breakdown for Funded Futures Family 50K Velocity Daily Add-On Save 90 % SOPF
+90 % 5 Buy $36 : price breakdown for Funded Futures Family 25K Velocity Save 80 % SOPF
 TradeDay 25K Quick Pay
 $25,000 Evaluation 2 mini / 20 micro
 List $99 All-in ? $40 one-time
@@ -92,6 +71,13 @@ PT $1,500 DD $1,000 Type Intraday
 None Eval 30% Funded None
 Pass 5d Money 1d = 1st payout 6d
 50 % 3 Buy $40 : price breakdown for TradeDay 25K Quick Pay Save 60 % SOPF
+Funded Futures Family 25K Velocity Daily Add-On
+$25,000 Evaluation 3 mini / 30 micro
+List $208 All-in ? $42 monthly
+PT $2,500 DD $1,250 Type Intraday
+None Eval 40% Funded None
+Pass 3d Money 1d = 1st payout 4d
+90 % 5 Buy $42 : price breakdown for Funded Futures Family 25K Velocity Daily Add-On Save 80 % SOPF
 Phidias Prop Firm 25K Express to Live OTP
 $25,000 Evaluation 2 mini / 20 micro
 List $277 All-in ? $42 one-time
@@ -122,42 +108,37 @@ $ 500 Soft
 Eval None Funded 40%
 Pass 1d Money 3d = 1st payout 4d
 90 % 5 Buy $45 : price breakdown for FundedNext Futures 25K Rapid Pro DLL Save 58 % SOPF
-Funded Futures Family 100K Velocity
-$100,000 Evaluation 10 mini / 100 micro
-List $475 All-in ? $47 monthly
-PT $7,000 DD $3,250 Type Intraday
+Purdia Capital 10K Beginner
+$10,000 Evaluation 0 mini / 5 micro
+List $79 All-in ? $48 monthly
+PT $1,000 DD $1,000 Type EOD
+$ 250 Soft
+Eval None Funded None
+Pass 5d Money 10d = 1st payout 15d
+90 % 3 Buy $48 : price breakdown for Purdia Capital 10K Beginner Save 40 % SOPF
+Legends Trading 25K Elite
+$25,000 Evaluation 2 mini / 20 micro
+List $119 All-in ? $49 one-time
+PT $1,500 DD $1,250 Type EOD
 None Eval 40% Funded 40%
-Pass 3d Money 3d = 1st payout 6d
-90 % 5 Buy $47 : price breakdown for Funded Futures Family 100K Velocity Save 90 % SOPF
+Pass 3d Money 5d = 1st payout 8d
+90 % 5 Buy $49 : price breakdown for Legends Trading 25K Elite Save 59 % SOPF
+Lucid Trading 25K Daily INTRA DLL
+$25,000 Evaluation 2 mini / 20 micro
+List $72 All-in ? $50 one-time
+PT $1,250 DD $1,000 Type Intraday
+$ 600 Soft
+Eval 50% Funded None
+Pass 2d Money 1d = 1st payout 3d
+90 % 5 Buy $50 : price breakdown for Lucid Trading 25K Daily INTRA DLL Save 30 % SOPF
 Disclaimer: We do our best to keep account prices, activation fees, and promo codes accurate and up to date. But prop firms can change their offers at any time. To be safe, always double-check the firm's website before you buy to make sure everything still matches.
 Funded Futures Family 25K Velocity Evaluation
-List $179 All-in ? $18 monthly
+List $179 All-in ? $36 monthly
 Risk PT $2,500 DD $1,250 Type Intraday
 P/D
 Speed Pass 3d Money 3d Payout 6d
 Split 90 %
-Full specs Save 90 % SOPF Buy $18 : price breakdown for Funded Futures Family 25K Velocity
-Funded Futures Family 25K Velocity Daily Add-On Evaluation
-List $208 All-in ? $21 monthly
-Risk PT $2,500 DD $1,250 Type Intraday
-P/D
-Speed Pass 3d Money 1d Payout 4d
-Split 90 %
-Full specs Save 90 % SOPF Buy $21 : price breakdown for Funded Futures Family 25K Velocity Daily Add-On
-Funded Futures Family 50K Velocity Evaluation
-List $265 All-in ? $26 monthly
-Risk PT $4,000 DD $2,250 Type Intraday
-P/D
-Speed Pass 3d Money 3d Payout 6d
-Split 90 %
-Full specs Save 90 % SOPF Buy $26 : price breakdown for Funded Futures Family 50K Velocity
-Funded Futures Family 50K Velocity Daily Add-On Evaluation
-List $304 All-in ? $30 monthly
-Risk PT $4,000 DD $2,250 Type Intraday
-P/D
-Speed Pass 3d Money 1d Payout 4d
-Split 90 %
-Full specs Save 90 % SOPF Buy $30 : price breakdown for Funded Futures Family 50K Velocity Daily Add-On
+Full specs Save 80 % SOPF Buy $36 : price breakdown for Funded Futures Family 25K Velocity
 TradeDay 25K Quick Pay Evaluation
 List $99 All-in ? $40 one-time
 Risk PT $1,500 DD $1,000 Type Intraday
@@ -165,6 +146,13 @@ P/D
 Speed Pass 5d Money 1d Payout 6d
 Split 50 %
 Full specs Save 60 % SOPF Buy $40 : price breakdown for TradeDay 25K Quick Pay
+Funded Futures Family 25K Velocity Daily Add-On Evaluation
+List $208 All-in ? $42 monthly
+Risk PT $2,500 DD $1,250 Type Intraday
+P/D
+Speed Pass 3d Money 1d Payout 4d
+Split 90 %
+Full specs Save 80 % SOPF Buy $42 : price breakdown for Funded Futures Family 25K Velocity Daily Add-On
 Phidias Prop Firm 25K Express to Live OTP Evaluation
 List $277 All-in ? $42 one-time
 Risk PT $1,500 DD $500 Type Static
@@ -193,13 +181,27 @@ P/D
 Speed Pass 1d Money 3d Payout 4d
 Split 90 %
 Full specs Save 58 % SOPF Buy $45 : price breakdown for FundedNext Futures 25K Rapid Pro DLL
-Funded Futures Family 100K Velocity Evaluation
-List $475 All-in ? $47 monthly
-Risk PT $7,000 DD $3,250 Type Intraday
+Purdia Capital 10K Beginner Evaluation
+List $79 All-in ? $48 monthly
+Risk PT $1,000 DD $1,000 Type EOD
 P/D
-Speed Pass 3d Money 3d Payout 6d
+Speed Pass 5d Money 10d Payout 15d
 Split 90 %
-Full specs Save 90 % SOPF Buy $47 : price breakdown for Funded Futures Family 100K Velocity
+Full specs Save 40 % SOPF Buy $48 : price breakdown for Purdia Capital 10K Beginner
+Legends Trading 25K Elite Evaluation
+List $119 All-in ? $49 one-time
+Risk PT $1,500 DD $1,250 Type EOD
+P/D
+Speed Pass 3d Money 5d Payout 8d
+Split 90 %
+Full specs Save 59 % SOPF Buy $49 : price breakdown for Legends Trading 25K Elite
+Lucid Trading 25K Daily INTRA DLL Evaluation
+List $72 All-in ? $50 one-time
+Risk PT $1,250 DD $1,000 Type Intraday
+P/D
+Speed Pass 2d Money 1d Payout 3d
+Split 90 %
+Full specs Save 30 % SOPF Buy $50 : price breakdown for Lucid Trading 25K Daily INTRA DLL
 Disclaimer: We do our best to keep account prices, activation fees, and promo codes accurate and up to date. But prop firms can change their offers at any time. To be safe, always double-check the firm's website before you buy to make sure everything still matches.
 Back 1 of 34 Next How to choose a futures prop firm
 Six things decide whether an account is worth its price. Each one is a column on the board above, and each has a list of the firms that get it right. Read the rule, pick the list, then use the code shown on each row to pay the lowest price.

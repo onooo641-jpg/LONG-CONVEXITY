@@ -67,10 +67,10 @@ For Futures, read What is BrightFunded Futures? and BrightPlus vs BrightCore: wh
 Not sure which one to choose? Contact our Support team and tell us how you like to trade.
 GET FUNDED!
 Related Articles
-What is BrightFunded Futures?
 BrightPlus vs BrightCore: which plan is right for me?
 Max Loss Limit explained
 How to read your dashboard
 What changes between Evaluation and SIM Funded?
+How to connect your account to NinjaTrader, Tradovate and TradingView
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

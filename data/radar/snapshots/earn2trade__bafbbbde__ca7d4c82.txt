@@ -9,7 +9,7 @@ Rules
 How is My Daily Loss Calculated?
 How is My Daily Loss Calculated?
 Written by Orianna F.
-Updated over a week ago
+Updated over 2 weeks ago
 Daily loss is based on your Profit & Loss, including both open (real-time/unrealized), closed trades and commissions. It’s calculated daily from 5:00 pm to 5:00 pm (Central Time).
 The PnL resets at the beginning of the trading day and is taken from the balance you start the day with.
 For example, if your trading day starts with an Account Balance of $25,000, and the Daily Loss is -$550. Imagine you have an open trade with a profit of +$500 but, then the trade goes against you, and you close it at -$100, you won't fail on the Daily Loss rule. Considering the Account Balance you started the day with ($25,000), your PnL is going to be -$100.

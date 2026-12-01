@@ -1,0 +1,387 @@
+S2 protocols: 9142
+S2 new protocols (<= 30d, TVL >= $1M): 6
+S1 pools total: 15885
+S1 pools with no reward (not candidates): 14652
+S3 Merkl live opportunities: 639
+S4 Snapshot proposals (45d): 381
+  FAIL https://help.tradeify.co/ -> HTTP 403
+  FAIL https://lucidtrading.com/ -> HTTP 403
+  FAIL https://apextraderfunding.com/ -> HTTP 403
+  FAIL https://support.apextraderfunding.com/ -> HTTP 403
+  FAIL https://helpcenter.takeprofittrader.com/ -> HTTP 404
+  FAIL https://fundedtradingplus.com/ -> HTTP 403
+  FAIL https://propfirmmatch.com/futures-prop-firms -> HTTP 404
+  FAIL https://help.tradeday.com/ -> URLError: <urlopen error [Errno -2] Name or service not known>
+  FAIL https://hyperliquid.gitbook.io/hyperliquid-docs/change-log -> HTTP 404
+  FAIL https://propvator.co/ -> URLError: <urlopen error [Errno -2] Name or service not known>
+  FAIL https://thetradingpit.com/futures-prime -> HTTP 404
+  FAIL https://daytraders.com/pricing -> HTTP 404
+  FAIL https://daytraders.com/eod -> HTTP 404
+  FAIL https://fundingpips.com/ -> HTTP 429
+  FAIL https://purdiacapital.com/ -> URLError: <urlopen error [Errno -2] Name or service not known>
+  FAIL https://iqcapital.com/ -> URLError: <urlopen error [Errno 104] Connection reset by peer>
+  FAIL https://holaprime.com/ -> HTTP 429
+  FAIL https://tradeify.co/${btn_src}/ -> HTTP 404
+  FAIL https://help.tradeify.co/en/articles/18370624-miami-plan-faq -> HTTP 403
+  FAIL https://elitetraderfunding.com/static-drawdown -> HTTP 403
+  FAIL https://elitetraderfunding.com/direct-to-funded -> HTTP 403
+  FAIL https://elitetraderfunding.com/active-trade-days -> HTTP 403
+  FAIL https://elitetraderfunding.com/drawdown-calculator -> HTTP 403
+  FAIL https://elitetraderfunding.com/cost-to-get-funded-calculator -> HTTP 403
+  FAIL https://elitetraderfunding.com/beat-the-beast-rules -> HTTP 403
+  FAIL https://elitetraderfunding.com/evaluations -> HTTP 403
+  FAIL https://elitetraderfunding.com/1-step-evaluation -> HTTP 403
+  FAIL https://elitetraderfunding.com/end-of-day-evaluation -> HTTP 403
+  FAIL https://elitetraderfunding.com/diamond-hands-evaluation -> HTTP 403
+  FAIL https://checkout.aquafunded.com/ -> HTTP 302
+  FAIL https://bluskytrading.com/' + COOKIE_URL + ' -> InvalidURL: URL can't contain control characters. "/' + COOKIE_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/' + PRIVACY_URL + ' -> InvalidURL: URL can't contain control characters. "/' + PRIVACY_URL + '" (found at least ' ')
+  FAIL https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/10495938-lightning-funded-accounts -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/10495917-how-do-i-get-funded-after-passing-an-evaluation -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/10468221-supported-platforms -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/10495897-rules-trailing-max-drawdowns -> HTTP 403
+  FAIL https://help.tradeify.co/en/articles/10468321-rules-daily-loss-limit -> HTTP 403
+  FAIL https://tradeday.com/terms-conditions/ -> HTTP 404
+  FAIL https://help.alpha-futures.com/en/articles/9492083-activation-fee -> HTTP 404
+  FAIL https://ftmo.com/fr/faq/quelles-sont-les-principales-regles-promotionnelles-que-je-dois-respecter/ -> HTTP 301
+  FAIL https://fxify.com/all-faqs -> HTTP 404
+  FAIL https://elitetraderfunding.com/help/safety-net-requirements -> HTTP 403
+  FAIL https://elitetraderfunding.com/help/mandatory-30-day-login-policy-for-account-maintenance -> HTTP 403
+  FAIL https://elitetraderfunding.com/help/max-active-elite-sim-funded-accounts -> HTTP 403
+  FAIL https://elitetraderfunding.com/help/elite-account-reset-procedure -> HTTP 403
+  FAIL https://elitetraderfunding.com/help/what-are-the-elite-funded-account-fees -> HTTP 403
+  FAIL https://elitetraderfunding.com/help/etf-payout-amounts-by-account-type -> HTTP 403
+  FAIL https://fxify.com/general -> HTTP 404
+  FAIL https://fxify.com/instant-funded-faq -> HTTP 404
+  FAIL https://bluskytrading.com/faq/' + COOKIE_URL + ' -> InvalidURL: URL can't contain control characters. "/faq/' + COOKIE_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/faq/' + PRIVACY_URL + ' -> InvalidURL: URL can't contain control characters. "/faq/' + PRIVACY_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/terms-and-conditions/' + COOKIE_URL + ' -> InvalidURL: URL can't contain control characters. "/terms-and-conditions/' + COOKIE_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/terms-and-conditions/' + PRIVACY_URL + ' -> InvalidURL: URL can't contain control characters. "/terms-and-conditions/' + PRIVACY_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/privacy-policy/' + COOKIE_URL + ' -> InvalidURL: URL can't contain control characters. "/privacy-policy/' + COOKIE_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/privacy-policy/' + PRIVACY_URL + ' -> InvalidURL: URL can't contain control characters. "/privacy-policy/' + PRIVACY_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/cookie-policy/' + COOKIE_URL + ' -> InvalidURL: URL can't contain control characters. "/cookie-policy/' + COOKIE_URL + '" (found at least ' ')
+  FAIL https://bluskytrading.com/cookie-policy/' + PRIVACY_URL + ' -> InvalidURL: URL can't contain control characters. "/cookie-policy/' + PRIVACY_URL + '" (found at least ' ')
+sitemap https://propfirmmatch.com/: 17884 urls
+sitemap https://propfirmmatch.com/futures-prop-firms: 17884 urls
+  FAIL https://propvator.co/sitemap.xml -> URLError: <urlopen error [Errno -2] Name or service not known>
+sitemap https://propvator.co/: 0 urls
+sitemap https://saveonpropfirms.com/: 554 urls
+S5-S7 pages: 1880 fetched, 1820 ok, 566 baseline/changed
+  FAIL https://gov.curve.finance/latest.rss -> HTTP 403
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=币安人生USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-30: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=我踏马来了USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-31: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=龙虾USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-28: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=牛来USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-28: ordinal not in range(128)
+  FAIL https://fapi.asterdex.com/fapi/v1/klines?symbol=哈基米USDT&interval=1d&limit=45 -> UnicodeEncodeError: 'ascii' codec can't encode characters in position 27-29: ordinal not in range(128)
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ENA&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=BNB&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SUI&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=kBONK&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=PENGU&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=AVAX&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ASTER&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XPL&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=2Z&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=PAXG&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ZEC&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=BCH&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XMR&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ADA&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ARB&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=LIT&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=NVDA&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=MEGA&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=BP&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ZRO&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=GOOGL&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=COPPER&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XAU&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SOL-USDC&interval=1d&start_time=1792195200000&end_time=17960832000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=CHIP&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SPCX&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SKHYNIX&interval=1d&start_time=1792195200000&end_time=179608320000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=SAMSUNG&interval=1d&start_time=1792195200000&end_time=179608320000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=MSTR&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=META&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=XTEN&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=ANT&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://api.pacifica.fi/api/v1/kline?symbol=QQQ&interval=1d&start_time=1792195200000&end_time=1796083200000 -> HTTP 429
+  FAIL https://ajax.luno.com/ajax/1/charts_candles?pair=POLMYR&since=1792195200&duration=86400 -> HTTP 400
+  FAIL https://api.geckoterminal.com/api/v2/networks/hyperevm/pools/0x91ab7159210b8a79dadb486a0ad1e03ff786e151/trades -> HTTP 429
+  FAIL https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=2 -> HTTP 429
+  FAIL https://api.geckoterminal.com/api/v2/networks/base/new_pools?page=2 -> HTTP 429
+  FAIL https://api.geckoterminal.com/api/v2/networks/bsc/new_pools?page=2 -> HTTP 429
+radar_nonprop: leads today 35, new 11; health {'N1 stablecoins': 470, 'N2 Hyperliquid perps': 235, 'N3 CoW payouts (21d)': '633 transfers, COW price 0.102, $768,033 to 52 recipients', 'N5 forums answering': '22/23', 'N4 Cantina item keys': 'allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,entryFee,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url', 'N4 statuses': {'cantina:complete': 144, 'sherlock:FINISHED': 30, 'cantina:live': 1, 'cantina:escalations_ended': 1}, 'N4 contests listed': '30 Sherlock, 146 Cantina', 'N7 derivatives venues (CoinGecko)': '100; BTC $61360.15', 'N10 wick paper (#389 S2c)': '0 fills since 2026-12-01 (179 live perps checked)', 'N10b wick paper (#520 S2c)': '0 fills since 2026-12-01', 'N10c minute check': 'no fills in the last 3 days', 'N13 Aster listing paper (#541)': '0 trades', 'N13 Aster listing paper (#542)': '0 trades', 'N13 Aster new-perp wick paper (#536 S2c)': '0 fills since 2026-12-01', 'N14 hourly cascade paper (#569 S2c)': '0 trades since 2026-12-01', 'N15 Paradex wick paper (#636)': '0 fills since 2026-12-01 (66 Paradex perps)', 'N16 dTAO snapshots (#627/#626)': '1 days logged; 132 subnets today (block 9626645)', 'N17 new-listing hourly bids (#682/#683)': '0 fills since 2026-12-01', 'N18 #529 other venues (NF35)': '0 fills since 2026-12-01', 'N19 #529 on Luno MY (D5)': '0 fills since 2026-12-01 (53 MYR pairs)', 'N20 HyperEVM gaps (NF29 S2)': 'trades logged 10762, HL minutes 7805 today', 'N21 Akash GPU (NF41 S2)': 'models 29 today, rows 87', 'N22 DEX new-pool bids (NF42)': 'pools known 615, scored today 0, fills today 0', 'N23 SC alert watch': 'weekly (Mondays)', 'N12 Korea listings (#395)': '1 logged since start, 0 on Hyperliquid; new today 0', 'N12b Upbit frenzy signals (#551)': '2 signals since 2026-12-01; new today 2'}
+  FAIL https://www.topstep.com/prop-firm-challenges -> HTTP 404
+  FAIL https://lucidtrading.com/ -> HTTP 403
+  FAIL https://daytraders.com/pricing -> HTTP 404
+# Radar summary 2026-12-01
+
+Baseline date: 2026-11-21
+
+## Counts
+- S2 protocols: 9142
+- S1 reward pools: 1233
+- S3 Merkl live: 639
+- S4 governance hits: 56
+- pages fetched ok: 1820
+- pages total: 1880
+- candidates surviving to ranking: 79
+- of which all five filter parts verified: 18
+- near-miss rows total: 20860
+
+## Near-miss by stage/reason (top)
+
+- first_pass / below threshold: 19841
+- quality / DefiLlama outlier flag: 290
+- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 269
+- filter / F4 price exposure, needs hedge: 179
+- filter / F5 TVL < $1,000,000: 101
+- deep / F2 not long-lived: 50
+- deep / F1 reward not persistent: 48
+- quality / implausible APR > 1000%: 24
+- filter / F3 single pool/venue on one chain (no reused setup); F4 price exposure: 12
+- gone / disappeared from source (last seen 2026-11-25): 7
+- gone / disappeared from source (last seen 2026-11-23): 6
+- gone / disappeared from source (last seen 2026-11-29): 5
+- gone / disappeared from source (last seen 2026-11-22): 5
+- gone / disappeared from source (last seen 2026-11-26): 5
+- filter / F3 single pool/venue on one chain (no reused setup): 4
+
+## Top 25 by money per competitor (reward APR on competing capital)
+
+| venue | chain | what pays | $/day | capital | reward APR % | F1 | F2 | stable | new | Malaysia |
+|---|---|---|---|---|---|---|---|---|---|---|
+| dolomite | Ethereum | LEND Lend USDC on Dolomite | 854 | 1,315,002 | 23.7 | unverified | pass | True | False | unverified-onchain |
+| curve-dex | Ethereum | BOLD-LUSD nan reward tokens ['0x6440f144b7e50D6a84 | 987 | 1,548,119 | 23.3 | fail | pass | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | BOLD-USDC Curve reward tokens ['0x6440f144b7e50D6a | 2,671 | 4,656,592 | 20.9 | pass | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | BOLD-USDC nan reward tokens ['0x6440f144b7e50D6a84 | 7,830 | 14,241,502 | 20.1 | pass | pass | True | False | unverified-onchain |
+| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 833 | 2,281,885 | 13.3 | fail | fail | True | False | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 842 | 3,108,746 | 9.9 | pass | unverified | True | False | unverified-onchain |
+| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xa12cc123ba206d4031 | 2,038 | 7,892,848 | 9.4 | fail | fail | True | False | unverified-onchain |
+| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 440 | 1,731,679 | 9.3 | fail | fail | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 946 | 3,830,297 | 9.0 | pass | fail | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | PYUSD-CRVUSD Curve reward tokens ['0x5D29949F8e64f | 4,704 | 19,448,748 | 8.8 | pass | fail | True | True | unverified-onchain |
+| upshift | Stellar | HOLD Supply USDC in Upshift sentUSDC | 13,076 | 59,657,857 | 8.0 | unverified | pass | True | False | unverified-onchain |
+| upshift | Stellar | HOLD Supply PYUSD in Upshift sentPYUSD | 3,649 | 16,648,807 | 8.0 | unverified | pass | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 880 | 4,025,824 | 8.0 | pass | fail | True | False | unverified-onchain |
+| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfe6019ed1a7d | 808 | 3,696,469 | 8.0 | fail | fail | True | False | unverified-onchain |
+| flying-tulip-ftusd | Ethereum | SFTUSD staked ftUSD (FT rewards bought on open mar | 336 | 1,561,103 | 7.9 | pass | fail | True | False | unverified-onchain |
+| curve-dex | Ethereum | PMUSD-CRVUSD nan reward tokens ['0xD533a949740bb33 | 297 | 1,406,586 | 7.7 | pass | pass | True | False | unverified-onchain |
+| curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 275 | 1,306,917 | 7.7 | pass | pass | True | False | unverified-onchain |
+| bluefin-spot | Sui | USDSUI-USDC 0.01% reward tokens ['0x00000000000000 | 264 | 1,271,742 | 7.6 | pass | pass | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 573 | 2,771,215 | 7.5 | fail | fail | True | True | unverified-onchain |
+| sky-lending | Ethereum | USDS GROVE Farming Pool reward tokens ['0xb30FE1CF | 17,456 | 89,962,258 | 7.1 | fail | fail | True | False | unverified-onchain |
+| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 19,173 | 99,975,001 | 7.0 | unverified | unverified | True | False | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-DUSD nan reward tokens ['0xd533a949740bb330 | 503 | 2,644,477 | 6.9 | fail | unverified | True | False | unverified-onchain |
+| morpho-blue | Stable | GPYUSDSE nan reward tokens ['0x28f1f38a9f7db1f769a | 17,252 | 92,573,492 | 6.8 | fail | fail | True | False | unverified-onchain |
+| lista-lending | BSC | USDT nan reward tokens ['0xFceB31A79F71AC9CBDCF853 | 335 | 1,812,122 | 6.7 | fail | fail | True | False | unverified-onchain |
+| curve-dex | Ethereum | DOLA-SWANUSD nan reward tokens ['0xD533a949740bb33 | 511 | 2,771,216 | 6.7 | fail | fail | True | True | unverified-onchain |
+
+## Test queue (addendum 3: top 3 venues by 90-day mean of base + 0.9 x reward APR)
+
+- ember (Sui) USDC Ember Concentrated Liquidity reward tokens ['0x00000000: 15.90%/yr over 90 d, TVL $1,372,955, pool 0a3c5663-73bd-4d8a-bdcc-5e529a8b741d
+- bluefin-spot (Sui) USDSUI-USDC 0.01% reward tokens ['0x000000000000000000000000: 14.31%/yr over 90 d, TVL $1,271,742, pool e3887972-24e6-45a9-8ef5-bcc22b6b5739
+- curve-dex (Ethereum) PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb3306d119CC77: 6.82%/yr over 90 d, TVL $1,306,917, pool 227d976d-035c-4be3-83a9-70a6135f9c18
+
+## Governance proposals mentioning incentives (last 45d, newest 25)
+
+- sdcrv-gov.eth: [active] Kill emissions for the following pools on Ethereum mainnet: sDUSDfrxUSD (0x6cfD300bF4e3F879ba0C33c800 https://snapshot.org/#/sdcrv-gov.eth/proposal/0x90ee86ed0a94c31616b81867433ff7fd5f8de8300aaecc992fd29222ddd1d46f
+- sdcrv-gov.eth: [active] Activate fxSAVE/fxUSD LlamaLend V2 on Ethereum: set a 3,000,000 fxUSD borrow cap and 10% admin fee, a https://snapshot.org/#/sdcrv-gov.eth/proposal/0x3ee038ea3b9cf25d29c1e0c8562dc5d891ae5e68800dec97bb8221360ecf81be
+- sdcrv-gov.eth: [active] Activate USD3/frxUSD LlamaLend V2 on Ethereum: set a 2,500,000 frxUSD borrow cap and 10% admin fee, a https://snapshot.org/#/sdcrv-gov.eth/proposal/0x58180ee0462779cfe2addf37e96f033f6797c5e00b33a0406f23949d01164598
+- pantherprotocol.eth: [closed] PIP-45: Activating Internal Transfers, Updating the Token Whitelist and Rewards for the Polygon Zone, https://snapshot.org/#/pantherprotocol.eth/proposal/0x5af096b01a8703c292569e564a17e800c54315b0b2ce1900e6c01ca0d506ef72
+- sdcrv-gov.eth: [closed] Add a gauge for the following FXSwap pool on Ethereum mainnet: fynd-pilot wethusdc https://snapshot.org/#/sdcrv-gov.eth/proposal/0xbb27d57f03759035c305a479580c30500d4d3a1c983d675044ce600a1081b28f
+- snapshot.dcl.eth: [active] Add the location 97,56 to the Points of Interest https://snapshot.org/#/snapshot.dcl.eth/proposal/0xabcc04d620a21e763d4d2a77681aeaf3d16ebfe71cbde875e713c919e447854f
+- shapeshiftdao.eth: [closed] SCP-228: Accept and distribute the Zcash retroactive grant for ShapeShift's Zcash work https://snapshot.org/#/shapeshiftdao.eth/proposal/0x8c5cc561d880b798dc82ebd451690237c671d64252f91b0ca2506c393577bec9
+- sdcrv-gov.eth: [closed] Kill emissions for ETH+/ETH pool(0x7fb53345f1B21aB5d9510ADB38F7d3590BE6364b) on Ethereum mainnet. https://snapshot.org/#/sdcrv-gov.eth/proposal/0x6f429476abe8eb8b50b082cf22505e3f6be34b917b52d81d53f5d6b363e5be15
+- sdcrv-gov.eth: [closed] Add a gauge for the following pool: MET/WETH on Mainnet (Metronome DAO) REPUSH https://snapshot.org/#/sdcrv-gov.eth/proposal/0xc96d84e7a7a9c2ea4ea8659b4ce7b509d3b271577734665dbd6f8aa2fca1e2fd
+- sdcrv-gov.eth: [closed] Add a gauge for the following stableswapNG pool: bdUSD/MUSD on Mainnet (Bitcoin Dollar  REPUSH https://snapshot.org/#/sdcrv-gov.eth/proposal/0x531139312e5b87db43061bbcea2b66cb060b7dcae076a35289d26a475373725c
+- cowgrants.eth: [closed] Grant Application: CoW BYOS Security Audit https://snapshot.org/#/cowgrants.eth/proposal/0x3357a1a4f928a337883e7fbbe01d2235067c3e7a2a2e4a2696bb9aaebfce9038
+- sdcrv-gov.eth: [closed] Add a gauge for the following stableswap-NG pool: DOLA/sinvUSD [ https://snapshot.org/#/sdcrv-gov.eth/proposal/0xb6192d05068cf9ebecb2c52057c267e3f3817a1dda8f89e2db623122c68de76e
+- sdcrv-gov.eth: [closed] Update gauge implementations on the stableswap-ng, twocrypto-ng and tricrypto-ng factories and on the https://snapshot.org/#/sdcrv-gov.eth/proposal/0x3c0e84ef6ae492abe2b54aede41e4555ca7907f364aad46f0f613540ecfe7410
+- sd-yieldbasis.eth: [closed] 63# Move 2.5M YB to a multisig managing incentives for the YB/crvUSD pair https://snapshot.org/#/sd-yieldbasis.eth/proposal/0xefe4c53029244c091751001b65b884cefc6199cb0ec6a7a2dddb64c5a9f0f97f
+- assangedao.eth: [closed] AIP-22: Perpetual Fund grants, paid in $JUSTICE https://snapshot.org/#/assangedao.eth/proposal/0x08acb047d8f67bdfd35ba35df1b501238f8440f2cf2b72a76be2d2d3b42a8fa5
+- sdfxn.eth: [closed] Gauge vote FXN - 26/11/2026 - 9/12/2026 https://snapshot.org/#/sdfxn.eth/proposal/0xe7837bf1209b388558d4e2beed0160f73cde4fad79a7fe4012849c93195614b3
+- sd-yieldbasis.eth: [closed] Gauge vote YB - 26/11/2026 - 9/12/2026 https://snapshot.org/#/sd-yieldbasis.eth/proposal/0x679ea0bfa594140cce624fc024d59bee527a490cc127fbb5f4f7716c8f69079d
+- sdfxs.eth: [closed] Gauge vote FXS - 26/11/2026 - 9/12/2026 https://snapshot.org/#/sdfxs.eth/proposal/0x0d32c129ceea51c12bacf857463bffd1156e01b90d5a42e1e6348c98744ee92c
+- sdcrv.eth: [closed] Gauge vote CRV - 26/11/2026 - 9/12/2026 https://snapshot.org/#/sdcrv.eth/proposal/0x7e22fd01421f9e4f05cb7ba6242486c1cb236aafa613fddf1cce3c3b7e4e3212
+- beets-gauges.eth: [closed] Beets Sonic gauge vote (Round 49) https://snapshot.org/#/beets-gauges.eth/proposal/0xced87b2fc253636be39f3e2fc71e1324fd9b78ee4cb69f833cbc1cc6cd53342f
+- sdcrv-gov.eth: [closed] Add a gauge for the following stableswapNG pool: bdUSD/MUSD on Mainnet (Bitcoin Dollar https://snapshot.org/#/sdcrv-gov.eth/proposal/0x778b833a3ff714352912879d80f4b31fc23dcb97bf60aee042621bbdede1b36a
+- 1inch.eth: [closed] 1INCH Governance Proposal: Restore Staking Rewards or Eliminate Early Withdrawal Penalties https://snapshot.org/#/1inch.eth/proposal/0x605afa47aecb562f3139738e674f4017ed1ab795c5eac4cadd5ac3376a2dd507
+- sdcrv-gov.eth: [closed] Add the MET/WETH pool on Ethereum to the Curve Gauge Controller https://snapshot.org/#/sdcrv-gov.eth/proposal/0xf4b5267569df45f46d2155cea7809cfc27da508d44081fd327cca91c3d01a756
+- cratos.eth: [closed] CIP-47 With respect to the current reward standard, should we consider extending the deadline to Dece https://snapshot.org/#/cratos.eth/proposal/0xa78ac3f3390dc64a559a5a4e3b6f2ea0879173e3478bd8763f4f0f1ef3111536
+- puffer-gauge.eth: [closed] Gauge Proposal [22 Gauges] 2026-11-14 01:00 GMT+1 to 2026-11-28 01:00 GMT+1 https://snapshot.org/#/puffer-gauge.eth/proposal/0xf2c95bb4273eb66ccf7fb5a57beaac3608e4624d7659869c660adfdd00a51104
+
+## Prop-firm rule/price changes today: 541 pages
+
+- **Topstep** https://www.topstep.com/: Proof of Payout / $2,210 / Proof of Payout
+- **Blue Guardian** https://www.blueguardian.com/: $1,650.00 / $780.00 / $467.25
+- **Funded Futures Family** https://www.fundedfuturesfamily.com/: $32M+ paid to traders as of Nov 2026. Plans currently from $17.90 a month on TruTik with code FFONE. / Up to 90% off, with sale prices on TruTik, WealthCharts and Tradovate. / Pick your platform. See your sale price.
+- **E8 Markets** https://e8markets.com/: Average First Payout $5,841 / $81M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,764+ traders
+- **Fintokei** https://fintokei.com/: evaluation, education, and real payouts.
+- **BrightFunded** https://brightfunded.com/: Read how to request a payout / Read how to request a payout
+- **The Trading Pit** https://thetradingpit.com/: More than $18 Million Paid to Our Traders.
+- **trade-the-pool (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/trade-the-pool: 20% off all accounts + free account of the same size if reaching payout (first order only) excluding $100K and $200K Buying Power - Flex acc / 20% off all accounts + free account of the same size if reaching payout (first order only) excluding $100K and $200K Buying Power - Flex acc / Trade The Pool is a proprietary trading firm based in Israel, established in September 2022. It offers stock trading through a 1 Step progra
+- **traders-launch (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/traders-launch: Traders Launch is a proprietary trading firm based in the United States, established in November 2022. The firm offers futures and a 1 Step 
+- **the-trading-pit-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/the-trading-pit-futures: Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries Firm Ov / The Trading Pit - Futures Instant - Instant 100K $559.20 / The Trading Pit - Futures Instant - Instant 50K $399.20
+- **MyFundedFutures** https://myfundedfutures.com/plans/signature: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²;
+- **MyFundedFutures** https://myfundedfutures.com/plans/builder: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha / $1,509.02
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures / Real Recent Payouts / Rapid Payout auto-approved
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures / $485.01 / $485.01
+- **MyFundedFutures** https://myfundedfutures.com/plans/pro: Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU / ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S
+- **MyFundedFutures** https://help.myfundedfutures.com/en/articles/8229993-restricted-countries-policy: 2% Price Limit Rule
+- **Alpha Futures** https://help.alpha-futures.com/en/articles/9492048-consistency-rule: The 40% Consistency Rule states during the Qualified stage, profits from any single trading day cannot be greater than 40% of net profits ac / The 20% Consistency Rule states profits from any single trading day cannot be greater than 20% of net profits accumulated since last withdra
+- **Blue Guardian** https://www.blueguardian.com/payouts: $10.00 / $10.00 / $10.00
+- **FundedNext Futures** https://fundednext.com/cfds: $34.99 $59.99 / $ 100K / $549.99
+- **FundedNext Futures** https://fundednext.com/cookie-policy: Cookies are small files that are stored on your device and that help us collect information about your activities. In particular, cookies al / Most browsers automatically accept cookies by default. You can get more information about setting up cookies for the most common browsers he / These cookies allow you to browse the Website and use its functionalities. Through these cookies, we also ensure the security and administra
+- **The5ers** https://the5ers.com/faqs/: Bootcamp 6 Articles FAQ 29 Articles General 17 Articles High Stakes 13 Articles Hyper Growth 8 Articles New Program: ProGrowth 5 Articles NE
+- **The5ers** https://the5ers.com/futures-faqs/: BlackArrow Demo Account 4 Articles Consistency Rule 7 Articles Day Trading new 16 Articles FAQs 22 Articles Payments 4 Articles Payouts 5 Ar
+- **E8 Markets** https://e8markets.com/e8-traders-stories: E8 Markets maintains one of the highest average payouts at $3,197 per payout. We provide top-notch support and superb trading conditions. Tr / 47m ago $100,000 Classic Markets +$1,550 / 47m ago $25,000 Futures +$480
+- **E8 Markets** https://e8markets.com/legal/affiliate: (n) Qualification Threshold: At least USD $5,000 in revenue and at least five (5) Unique Users generated by the Affiliate’s Discount Codes o
+- **E8 Markets** https://e8markets.com/compare-simfi-funded-accounts: Average First Payout $5,841
+- **BrightFunded** http://www.brightfunded.com/: Read how to request a payout / Read how to request a payout
+- **HyroTrader** https://hyrotrader.com/transparency/: $9,794,196 / $1,796,552 / $462,104
+- **City Traders Imperium** https://citytradersimperium.com/cti-payout-proof/: CTI Payout Proof & Success Stories | CTI
+- **City Traders Imperium** https://citytradersimperium.com/balance-based-drawdown-explained/: Balance-Based Drawdown: Get More Trading Breathing Room | CTI / Since 2018, we’ve taken a different approach. While other firms create moving targets with equity-based calculations, we use balance-based d
+- **The Trading Pit Futures** https://support.thetradingpit.com/en/articles/835084-cfd-prime-swing-rules: CFD Prime (Swing) 2-Phase ($5K–$50K) / CFD Prime (Swing) 2-Phase ($100K)
+- **DayTraders** https://daytraders.com/payouts: $3,000 / $2,000 / $1,000
+- **Funded Futures Network** https://fundedfuturesnetwork.com/payouts: $5,348,491 / Nov 26 $5,348,491 paid to date / Requested $878
+- **Traders Launch** https://traderslaunch.com/results: Results & Payouts | Traders Launch
+- **Traders Launch** https://traderslaunch.com/payout-rules: Payout Rules | Traders Launch
+- **Traders Launch** https://traderslaunch.com/pricing: $159 / $299 / $599
+- **DayTraders** https://daytraders.com/help/articles/17684724-static-drawdown: S2F Drawdown
+- **Topstep** https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit: $500 Challenge
+- **Topstep** https://help.topstep.com/en/articles/13350348-topstep-holiday-trading-hours: Staying Outside the 2% Price Limit Zone
+- **Topstep** https://help.topstep.com/en/articles/18466040-topstep-challenges: Pass Round 2. Activate the Payout Round in your Dashboard (allow up to 15 minutes), then trade to hit your Profit Target again. Challenge pr / *Except the Starter Challenge and Launchpad Challenge, which both include 2 free Resets. / No. How you trade a Challenge has no effect on your eligibility to be called up to Live. If you're called up based on your Express Funded Ac
+- **Topstep** https://help.topstep.com/en/articles/12060405-back2funded-rules-guidelines-and-how-it-works: Topstep Payout Policy
+- **Topstep** https://help.topstep.com/en/articles/8284108-how-to-identify-the-futures-front-month-contract: Staying Outside the 2% Price Limit Zone
+- **Topstep** https://help.topstep.com/en/articles/8284179-quantower-connection-instructions: If you can’t sign in, reset your TopstepX password here . / ​ Tip: Open the reset link in an incognito window. Otherwise, you may be redirected to the new Universal Login page.
+- **MyFundedFutures** https://myfundedfutures.com/coupons: $1,534.61 / $1,533.41 / $1,533.41
+- **MyFundedFutures** http://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures / 1 Signature 5K 7 payouts / 2 Signature 20K 6 payouts
+- **Blue Guardian** https://www.blueguardian.com/faq/collections/19810140-cfd-plans: Applies to: CFD Instant Standard account rules CFD Instant Standard: no evaluation, 3% daily loss, 6% trailing drawdown, Guardian Shield, 20
+- **Blue Guardian** https://www.blueguardian.com/faq/articles/18426605-how-payouts-work: Eligible payout requests are processed within 24 business hours. Payouts aren't processed at weekends or on holidays.
+- **Blue Guardian** https://www.blueguardian.com/faq/articles/18426719-prohibited-trading-strategies: Hedging and automation at a glance / HFT and arbitrage bots not allowed / High-frequency trading and arbitrage bots
+- **FTMO** https://ftmo.com/en/faq/how-many-accounts-can-i-have/: The number of active FTMO Instant Account products is limited to one per trader .
+- **The5ers** https://the5ers.com/faqs/how-does-the-bootcamp-program-work/: Once the 3 challenge phases have been completed, the trader will start trading on a Pro account and be eligible for a profit split. / Maximum number of active accounts per trader: 4 ( 1 $250K account + 1 $100K account, 2 $20K accounts). Each account must have a different tr / The first payout can be requested 14 days after receiving a Pro account, and every 2 weeks after that.
+- **The5ers** https://the5ers.com/faqs/how-does-the-bootcamp-scaling-plan-work/: The Bootcamp scaling plan grows your account every time you hit 5% profit on your Pro account. With each 5% milestone, both your balance and
+- **BrightFunded** https://www.brightfunded.com/: Read how to request a payout / Read how to request a payout
+- **BrightFunded** https://brightfunded.com/futures: Starting at $78 / Starting at $72 / Starting at $78
+- **City Traders Imperium** https://citytradersimperium.com/what-is-drawdown-in-prop-trading/: What Is Drawdown In Prop Trading? Types, Rules & How To Manage It | CTI
+- **City Traders Imperium** https://citytradersimperium.com/meet-xing/: Xing: Achieving Trading Success With A Fully Automated EA | CTI / A Journey of Optimization and Automation In this insightful interview, we meet a remarkable trader who has successfully… / Field Details Program CTI Evaluation Result PASSED ✅ Risk-to-Reward Strict 1:3 Target Relative Drawdown Under 4% (maintained over…
+- **City Traders Imperium** https://citytradersimperium.com/meet-uger/: Vil’s Journey: From Hospitality to 10K Weeks. A Path to Consistency and Success / Field Details Program CTI Funded Account Result PASSED ✅ Account Size $100,000 Weekly Earnings $10,000 in a single… / Field Details Program CTI Challenge Result PASSED ✅ Account Size $100,000 Experience 10+ years (since 2009) Risk Per…
+- **City Traders Imperium** https://citytradersimperium.com/meet-vil/: Field Details Program CTI Challenge Result PASSED ✅ Account Size $100,000 Experience 10+ years (since 2009) Risk Per… / Xing: Achieving Trading Success with a Fully Automated EA
+- **E8 Futures** https://helpfutures.e8markets.com/en/articles/9453455-are-there-currently-any-discounts: For the Black Friday promotion, our team also prepared account drops for 5,000 users. Make sure you are registered, verified, and not from a
+- **FuturesElite** https://faq.futureselite.com/en/articles/17584947-consistency-rules-explained: Elite drawdown, daily loss limit and contracts
+- **FuturesElite** https://faq.futureselite.com/en/articles/18424959-instant-reset-fees: Elite drawdown, daily loss limit and contracts
+- **FuturesElite** https://faq.futureselite.com/en/articles/17585494-about-futureselite-and-support: How payouts are processed
+- **The Trading Pit Futures** https://support.thetradingpit.com/en/articles/836079-futures-prime-rewards: $2,000 / $2,500 / $3,000
+- **DayTraders** https://daytraders.com/help/articles/17704146-dt-wallet-faq: Trail Payouts
+- **DayTraders** https://daytraders.com/help/articles/17697924-live-scaling: Live Payouts
+- **DayTraders** https://daytraders.com/help/articles/17704079-supported-platforms: Getting Started: From Sign-Up to First Payout
+- **DayTraders** https://daytraders.com/help/articles/18352323-holiday-calendar-2027: EOD Payouts
+
+## Page changes today: 552
+
+- Topstep (firm) https://www.topstep.com/: +185 / -202 lines
+- MyFundedFutures (firm) https://myfundedfutures.com/: +1 / -2 lines
+- Tradeify (firm) https://tradeify.co/: +3 / -3 lines
+- TradeDay (firm) https://www.tradeday.com/: +2 / -2 lines
+- Alpha Futures (firm) https://alpha-futures.com/: +1 / -1 lines
+- Blue Guardian (firm) https://www.blueguardian.com/: +14 / -14 lines
+- Funded Futures Family (firm) https://www.fundedfuturesfamily.com/: +53 / -106 lines
+- FTMO (firm) https://ftmo.com/en/: +3 / -3 lines
+- FTMO (firm) https://ftmo.com/en/faq/: +3 / -3 lines
+- Breakout (firm) https://breakoutprop.com/: +2 / -2 lines
+- FXIFY (firm) https://fxify.com/: +2 / -2 lines
+- The5ers (firm) https://the5ers.com/: +14 / -14 lines
+- E8 Markets (firm) https://e8markets.com/: +44 / -44 lines
+- Maven Trading (firm) https://maventrading.com/: +7 / -19 lines
+- Alpha Capital Group (firm) https://alphacapitalgroup.uk/: +7 / -1 lines
+- Fintokei (firm) https://fintokei.com/: +4 / -4 lines
+- BrightFunded (firm) https://brightfunded.com/: +53 / -53 lines
+- Crypto Fund Trader (firm) https://cryptofundtrader.com/: +8 / -9 lines
+- The Trading Pit (firm) https://thetradingpit.com/: +5 / -5 lines
+- City Traders Imperium (firm) https://citytradersimperium.com/: +0 / -3 lines
+- propfirmmatch (directory) https://propfirmmatch.com/: +174 / -175 lines
+- saveonpropfirms (directory) https://saveonpropfirms.com/: +62 / -60 lines
+- Polymarket (docs) https://docs.polymarket.com/changelog: +6 / -2 lines
+- Kalshi (docs) https://docs.kalshi.com/changelog: +48 / -1 lines
+- Morpho (docs) https://docs.morpho.org/: +8 / -7 lines
+- Kamino (docs) https://docs.kamino.finance/: +18 / -18 lines
+- Jupiter (docs) https://station.jup.ag/docs: +1 / -1 lines
+- blueberry-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/blueberry-futures: +3 / -4 lines
+- finotive-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/finotive-futures: +1 / -2 lines
+- futureselite (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/futureselite: +3 / -3 lines
+- goat-funded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/goat-funded-futures: +6 / -6 lines
+- hola-prime-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/hola-prime-futures: +3 / -4 lines
+- trade-the-pool (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/trade-the-pool: +15 / -20 lines
+- traders-launch (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/traders-launch: +3 / -3 lines
+- ylos-trading (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/ylos-trading: +3 / -3 lines
+- e8-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/e8-futures: +1 / -1 lines
+- brightfunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/brightfunded-futures: +1 / -1 lines
+- the5ers-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the5ers-futures: +3 / -4 lines
+- the-trading-pit-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the-trading-pit-futures: +10 / -18 lines
+- aquafunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/aquafunded-futures: +5 / -5 lines
+
+## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 11
+
+### Extreme funding (2)
+- BERA: funding -1984%/yr, open interest $2,467,994 https://app.hyperliquid.xyz/trade/BERA
+- XTEN: funding +1139%/yr, open interest $6,223,929 https://app.hyperliquid.xyz/trade/XTEN
+
+### Audit contest prizes (1)
+- Immunefi: page changed; largest amount in added text $500,000 https://immunefi.com/bug-bounty/
+
+### Governance: incentives / bot programmes (1)
+- lido: 2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 https://research.lido.fi/t/2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4/12237
+
+### Perp-venue volume surges (4)
+- BYDFi (Futures): 24h volume $4,744,637,396, 8.0x the level 7+ days ago 
+- GMX Perpetuals V2 (Solana): 24h volume $769,485,734, 3.8x the level 7+ days ago 
+- Helix (Futures): 24h volume $51,447,418, 3.0x the level 7+ days ago 
+- Dipcoin (Futures): new derivatives venue in CoinGecko's list, 24h volume $11,942,167,038 
+
+### Malaysia access / bot-role docs / market-maker programme changes (3)
+- 1inch Fusion resolvers: changed: How to Delegate your voting power for governance / Execute Fusion, Fusion+, and Limit Orders https://help.1inch.io/en/articles/6796085-what-is-1inch-fusion-and-how-does-it-work
+- Bebop: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Bebop API Docs","colors":{"primary":"#0 https://docs.bebop.xyz/
+- Orderly docs: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Orderly","colors":{"primary":"#aa5cf8", https://orderly.network/docs/home
+
+### Source health
+- N1 stablecoins: 470
+- N2 Hyperliquid perps: 235
+- N3 CoW payouts (21d): 633 transfers, COW price 0.102, $768,033 to 52 recipients
+- N5 forums answering: 22/23
+- N4 Cantina item keys: allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,entryFee,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url
+- N4 statuses: {'cantina:complete': 144, 'sherlock:FINISHED': 30, 'cantina:live': 1, 'cantina:escalations_ended': 1}
+- N4 contests listed: 30 Sherlock, 146 Cantina
+- N7 derivatives venues (CoinGecko): 100; BTC $61360.15
+- N10 wick paper (#389 S2c): 0 fills since 2026-12-01 (179 live perps checked)
+- N10b wick paper (#520 S2c): 0 fills since 2026-12-01
+- N10c minute check: no fills in the last 3 days
+- N13 Aster listing paper (#541): 0 trades
+- N13 Aster listing paper (#542): 0 trades
+- N13 Aster new-perp wick paper (#536 S2c): 0 fills since 2026-12-01
+- N14 hourly cascade paper (#569 S2c): 0 trades since 2026-12-01
+- N15 Paradex wick paper (#636): 0 fills since 2026-12-01 (66 Paradex perps)
+- N16 dTAO snapshots (#627/#626): 1 days logged; 132 subnets today (block 9626645)
+- N17 new-listing hourly bids (#682/#683): 0 fills since 2026-12-01
+- N18 #529 other venues (NF35): 0 fills since 2026-12-01
+- N19 #529 on Luno MY (D5): 0 fills since 2026-12-01 (53 MYR pairs)
+- N20 HyperEVM gaps (NF29 S2): trades logged 10762, HL minutes 7805 today
+- N21 Akash GPU (NF41 S2): models 29 today, rows 87
+- N22 DEX new-pool bids (NF42): pools known 615, scored today 0, fills today 0
+- N23 SC alert watch: weekly (Mondays)
+- N12 Korea listings (#395): 1 logged since start, 0 on Hyperliquid; new today 0
+- N12b Upbit frenzy signals (#551): 2 signals since 2026-12-01; new today 2
+
+## Prop-firm promos (data/radar/prop_promos.md): 5 on pages today, 5 new
+- NEW Topstep: 50% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- NEW Topstep: 50% off  until the end of November https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- NEW Topstep: 20% off   https://www.topstep.com/affiliate-terms-and-conditions
+- NEW Topstep: 20% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- NEW Topstep: 15% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+
+done in 2039s, requests ok 4325 fail 108

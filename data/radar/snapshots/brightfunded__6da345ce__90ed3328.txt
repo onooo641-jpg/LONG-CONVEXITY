@@ -11,7 +11,7 @@ BrightFunded Plans
 How do payouts work on 1-Step Daily?
 How do payouts work on 1-Step Daily?
 Request a payout any trading day. One approved payout per trading day, how much you can withdraw, the 1% buffer and what happens after.
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 On 1-Step Daily you can request a payout any trading day, starting from your first funded trading day. There is no minimum amount, no maximum amount and no waiting period, but only one payout can be approved per trading day .
 Each payout takes all the profit above the 1% buffer. If you make new profit later that same day, you can request it again the next trading day.
