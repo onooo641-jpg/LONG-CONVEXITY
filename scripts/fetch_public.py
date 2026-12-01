@@ -2762,6 +2762,16 @@ def job_unf57probe():
 JOBS["unf57probe"] = job_unf57probe
 
 
+def job_ugate814probe():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ugate814probe as _j
+    _j()
+
+
+JOBS["ugate814probe"] = job_ugate814probe
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

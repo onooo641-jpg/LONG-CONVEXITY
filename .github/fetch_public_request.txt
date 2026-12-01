@@ -1,2 +1,2 @@
-# NF57 #803 data probe (CryptoRank launchpad pages, GeckoTerminal)
-unf57probe
+# Search gate G6 probe: Stooq delisted US history (for #814/#810/#811)
+ugate814probe

@@ -6333,3 +6333,18 @@ def job_unf57probe():
     out["geckoterminal_pools_status"] = st
     out["geckoterminal_sample"] = json.dumps(d)[:2000] if d else None
     save("nf57_probe.json", out)
+
+
+def job_ugate814probe():
+    """Search gate G6 probe for #814/#810/#811: does Stooq keep daily history for delisted US stocks? (known delisted tickers)"""
+    tests = {"TWTR": "Twitter, taken private 2022-10", "ATVI": "Activision, acquired 2023-10", "SPLK": "Splunk, acquired 2024-03",
+             "PULS": "Pulse Electronics, 13E-3 2015", "DVLY": "Deer Valley, 13E-3 2016", "AAPL": "control (listed)"}
+    out = {}
+    for t, note in tests.items():
+        for host in ("https://stooq.com", "https://stooq.pl"):
+            st, d = req(f"{host}/q/d/l/?s={t.lower()}.us&i=d", None, 30, {"User-Agent": "Mozilla/5.0", "Accept": "text/csv"})
+            txt = d if isinstance(d, str) else ""
+            lines = [x for x in txt.splitlines() if x.strip()]
+            out[f"{t} {host}"] = {"note": note, "status": st, "rows": max(len(lines) - 1, 0), "first": lines[1][:60] if len(lines) > 1 else None,
+                                 "last": lines[-1][:60] if len(lines) > 1 else None, "head": txt[:120]}
+    save("gate814_probe.json", out)
