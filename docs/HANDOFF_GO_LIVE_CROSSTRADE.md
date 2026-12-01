@@ -202,3 +202,9 @@ and run things there. This file carries the context between them.
   - A network blip on a read-only call is retried twice.
   - Order placement and the flatten are never repeated after a timeout, because a repeat could double the position.
   - Tests: `tests/test_topstepx_retry.py`.
+- **Failed order placement (`LiveEngine.retry_is_safe`):** after any placement error, the bot looks at the account before it
+  retries the next minute.
+  - If an order or position of ours is there, the entry counts as placed (`placed_unconfirmed`) and is still cancelled at the
+    deadline.
+  - If the account can't be read, or an empty answer can't be trusted, the setup is not retried (`place_outcome_unknown`, phone
+    alert). Missing one trade costs its expected value; doubling one can breach the loss limit.

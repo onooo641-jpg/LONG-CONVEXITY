@@ -23,6 +23,8 @@ EVENTS = {
     "recovered": (4, "restarted mid-session: today's orders recovered, not resent"),
     "startup_found_open": (5, "UNKNOWN open order/position at start: no entries today, check the platform"),
     "placed": (3, "order placed"),
+    "placed_unconfirmed": (4, "order errored but is on the account: treated as placed"),
+    "place_outcome_unknown": (5, "order outcome unknown: not resent, check the platform"),
     "flattened": (3, "position flattened"),
     "session_done": (2, "session done"),
     "broker_error": (5, "BROKER ERROR"),

@@ -128,7 +128,8 @@ CLEAN_CHECKS_REQUIRED = 2
 #: Unexpected errors in a row before the loop cancels what is resting and stops (exit 1, so nothing shuts down).
 MAX_TICK_CRASHES = 10
 
-RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge"})
+RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge", "placed_unconfirmed",
+                            "place_outcome_unknown"})
 
 
 def day_start(now: pd.Timestamp) -> pd.Timestamp:
@@ -224,6 +225,8 @@ class LiveEngine:
                 oid = (r.get("broker") or {}).get("orderId") if isinstance(r.get("broker"), dict) else None
                 if oid is not None:
                     outstanding[key] = oid
+            elif ev == "placed_unconfirmed" and r.get("order_id") is not None:
+                outstanding[key] = r["order_id"]
             elif ev in ("cancelled", "no_longer_resting"):
                 outstanding.pop(key, None)
         self.handled |= handled
@@ -465,6 +468,8 @@ class LiveEngine:
         # journal with the same refusal sixty times an hour.
         if decision.status != ERROR:
             self.handled.add(key)
+        elif not self.retry_is_safe(key, now):
+            self.handled.add(key)
         if self.hedge is not None and not decision.ok:
             # Nothing is resting, so the claim must not block other markets.
             self.hedge.release(self.cfg.market, key, engine=self.cfg.engine_id)
@@ -480,6 +485,37 @@ class LiveEngine:
                 log.warning("order timing not recorded: %s", exc)
         log.info("%s -> %s", key, decision.detail)
         return decision
+
+    def retry_is_safe(self, key: str, now: pd.Timestamp) -> bool:
+        """After a failed placement: may the same setup be sent again next minute?
+
+        A timeout or dropped connection can hide an order that did reach the broker; sending again would double the
+        position. So look first. Anything of ours on the contract that the engine did not place -> treat the entry as
+        placed. The account unreadable, or an empty answer that cannot be trusted -> do not retry (missing one trade
+        costs its expected value; doubling one can breach the loss limit).
+        """
+        try:
+            resting = [o for o in self.ours(self.broker.open_orders())
+                       if str(o.get("id")) not in {str(v) for v in self.outstanding.values()}]
+            holding = self.ours(self.broker.open_positions())
+        except (BrokerError, KeyError, TypeError, ValueError) as exc:
+            self.journal.write("place_outcome_unknown", key=key, error=str(exc), at=now.isoformat(),
+                               why="account unreadable after a failed placement; not sending this setup again")
+            return False
+        if resting or holding:
+            if resting:
+                self.outstanding[key] = resting[0].get("id")
+            self.journal.write("placed_unconfirmed", key=key, at=now.isoformat(), resting=len(resting),
+                               order_id=resting[0].get("id") if resting else None,
+                               holding=len(holding),
+                               why="the placement reported an error but the account shows an order or position; "
+                                   "treating the entry as placed")
+            return False
+        if not self.empty_proven:
+            self.journal.write("place_outcome_unknown", key=key, at=now.isoformat(),
+                               why="empty answer without a round-trip proof; not sending this setup again")
+            return False
+        return True
 
     def hedge_check(self, row, key: str, now: pd.Timestamp) -> Decision | None:
         """Claim this direction for our market, or refuse the entry.

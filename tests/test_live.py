@@ -819,3 +819,56 @@ def test_repeated_errors_cancel_what_is_resting_and_stop(tmp_path):
     events = [r["event"] for r in journal.read()]
     assert events.count("tick_crash") == L.MAX_TICK_CRASHES and "gave_up" in events
     assert -1 in eng.broker.cancelled and not eng.finished_clean
+
+
+class _FlakyPlace(DryRunBroker):
+    """place() raises after (optionally) the order reached the broker."""
+    reached: bool = True
+    fail_reads: bool = False
+
+    def place(self, order):
+        from bridge.topstepx import BrokerError
+        if self.reached:
+            super().place(order)
+        raise BrokerError("Order/place -> timed out")
+
+    def open_orders(self):
+        from bridge.topstepx import BrokerError
+        if self.fail_reads:
+            raise BrokerError("unreadable")
+        return super().open_orders()
+
+
+def _flaky_engine(day, tmp_path, **flags):
+    conf = cfg()
+    b = _FlakyPlace(conf, bars=day[["ts", "open", "high", "low", "close", "volume"]])
+    for k, v in flags.items():
+        setattr(b, k, v)
+    return LiveEngine(cfg=conf, broker=b, journal=Journal(tmp_path / "j.jsonl"), risk_usd=1000.0)
+
+
+@needs_data
+def test_a_timed_out_order_that_reached_the_broker_is_not_sent_again(day, tmp_path):
+    eng = _flaky_engine(day, tmp_path, reached=True)
+    for minute in pd.date_range(et("09:30"), et("10:10"), freq="1min"):
+        eng.tick(minute)
+    assert len(eng.broker.sent) == 1, "the order reached the broker once; a retry would double it"
+    assert eng.outstanding, "the found order must still be cancelled at the deadline"
+    assert "placed_unconfirmed" in [r["event"] for r in eng.journal.read()]
+
+
+@needs_data
+def test_a_refused_order_is_retried_when_the_account_is_clean(day, tmp_path):
+    eng = _flaky_engine(day, tmp_path, reached=False)
+    for minute in pd.date_range(et("09:30"), et("09:59"), freq="1min"):
+        eng.tick(minute)
+    assert eng.broker.sent == [] and not eng.handled, "nothing reached the broker, so the setup stays open for a retry"
+
+
+@needs_data
+def test_an_unreadable_account_after_a_failed_order_means_no_retry(day, tmp_path):
+    eng = _flaky_engine(day, tmp_path, reached=False, fail_reads=True)
+    for minute in pd.date_range(et("09:30"), et("09:59"), freq="1min"):
+        eng.tick(minute)
+    assert eng.handled
+    assert "place_outcome_unknown" in [r["event"] for r in eng.journal.read()]
