@@ -59,3 +59,14 @@ unless marked; firms rarely publish audited data.
 - **Take payouts promptly:** money left at a firm is exposed to firm risk.
 - **Keep the radar's prop-page watch on.** A rule change is the most likely way the edge weakens. Any change triggers a
   re-price with `backtest/recycle.py` before the next evaluation is bought.
+
+## 4. Added 2026-12-01: two rule risks found in Topstep's current official pages
+- **Coordinated trading** (Prohibited Conduct page): "performing trades in concert with others (including unconnected accounts or
+  third parties) to ... trade the same or opposite strategy simultaneously" is prohibited.
+  - If Jx and the friend both run the bot at Topstep, that wording fits literally.
+  - Fix: at most one of them runs it at Topstep, and nobody shares payouts.
+- **Account stacking** (Prohibited Trading Strategies page): "Repeatedly trading aggressively, hitting the Maximum Loss Limit
+  (MLL) in one account, then switching to another account and repeating."
+  - The recycle model restarts about 14 evaluations a year, at $900 risk per trade against a $2,000 MLL.
+  - Topstep could read that as stacking. It cannot be engineered away without changing parameters, so ask Topstep in writing.
+- Details and other firms: `docs/PREREG_PROPSEARCH4_20261201.md`.

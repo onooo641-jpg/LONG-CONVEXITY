@@ -38,3 +38,52 @@ assumed rule.
 ```
 uv run python -m scripts.prop_search4_20261201 | tee docs/jx_runs/prop_search4_20261201.txt
 ```
+
+## Stage 0 result (2026-12-01): no firm reaches Stage 1
+
+Source: full text of 171 official pages fetched by the `uprop4pages` job (`data/public/prop4_pages.json.gz`, Actions run of
+2026-12-01). Quotes below are official unless marked.
+
+| Firm | Stage 0 | Deciding wording (source) |
+|---|---|---|
+| Tradeify | **KILL (1)** | "using it across multiple firms is against Tradeify's policy"; sole ownership required (official, radar capture) |
+| Blueberry Futures | **KILL (1)** | prohibits "Running a system obtained from a friend" (official, radar capture) |
+| Finotive Futures | **KILL (1)** | bans "Coordinating trade entries... with any other person across separate accounts... shared signals" (official, radar capture) |
+| Goat Funded Futures | **KILL (1)** | "your own automated strategies and EAs are allowed, as long as they reflect your own trading"; "When several unrelated traders follow the same source... every account and user involved may be suspended" (help.goatfundedfutures.com/trading-rules, updated 25 Nov 2026) |
+| Traders Launch | **KILL (3)** | platforms are TradingView, Volumetrica and Quantower only: no ProjectX and no NinjaTrader, so no supported execution path (traderslaunch.com/faq) |
+| IQ Capital | **KILL (1)** | bots need source-code access by the firm; the code is the friend's, not Jx's to disclose (radar capture) |
+| BluSky | **unresolved** | official pages fetched carry no bot wording; a third-party page says "all trading must reflect your own independent decisions". Not priced. |
+| Bulenox | **unresolved** | the FAQ question "Can I use bots, algos or trade copiers?" is present but its answer loads by script and is not in the page text. Not priced. |
+| The Trading Pit Futures Prime | no re-check | rules unchanged except a new line: "Running the same strategy across more than 5 accounts can lead to upgrades being denied". The 2026-11-26 near-miss stands (qualifies only at ≥ 50% off). |
+
+**Verdict: prop search 4 FAILS at Stage 0.** No new firm can be priced. Bulenox and BluSky need one support question each
+(below). No Stage 1 run was made, so `scripts/prop_search4_20261201.py` was not written.
+
+## Finding that matters more: Topstep's "coordinated trading" clause
+
+Topstep's Prohibited Conduct page (help.topstep.com/en/articles/10296582, fetched 2026-12-01) prohibits:
+- "**Coordinated trading** — performing trades in concert with others (including unconnected accounts or third parties) to pool
+  risk, hedge aggregate positions, or **trade the same or opposite strategy simultaneously**";
+- "Trading on behalf of others — including sharing incentives as part of any business arrangement";
+- and adds: "Trading with friends & family is part of the Ultimate Trading Experience. Just keep it by the book — no coordinated
+  group trading, no account-sharing".
+
+Its Prohibited Trading Strategies page also lists **account stacking**: "Repeatedly trading aggressively, hitting the Maximum Loss
+Limit (MLL) in one account, then switching to another account and repeating. The goal is to run high-risk attempts until a large
+win occurs."
+
+What this means (interpretation, not legal advice):
+1. If Jx and the friend **both** run the bot on Topstep accounts, their accounts trade the same strategy at the same moments. That
+   matches the coordinated-trading wording literally. Risk: payouts denied and accounts closed for both.
+2. Jx alone running the bot at Topstep, with no payout sharing, is not covered by that clause.
+3. The recycle model restarts roughly 14 evaluations a year after loss-limit hits, at $900 risk per trade against a $2,000 MLL.
+   Topstep could read that pattern as account stacking. This risk was not in `docs/RESEARCH_PROP_DURABILITY_20261201.md`; it is
+   now. It cannot be fixed without changing strategy parameters, which the standing rules forbid; it can only be asked about.
+
+Other firms on the plan:
+- **Lucid:** only hedging is banned, including "Hedging between different users' accounts". Same-direction trades are not
+  hedging. Nothing on third-party strategies.
+- **DayTraders:** "You can use AI, scripts, bots, trade copiers and a VPS, as long as you don't trade in an HFT style or trade for
+  others" (updated 22 Oct 2026). It also says "One login per household".
+
+**Safest allocation:** at most one of Jx and the friend runs the bot at Topstep. Neither shares the other's payouts.

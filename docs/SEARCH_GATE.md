@@ -38,3 +38,4 @@ a time, and each is built fully (probe → pre-registration → scorer with test
 | 2026-12-01 | near-miss #462 (recurring-buy calendar variant) | G5 durability | its confirmation #493 decayed (+2.4% → −0.1%) | — |
 | 2026-12-01 | near-miss #455 (mid-month 401(k) futures long) | G4 ROI | Batch F out of sample: about $3.2K/yr on $15K capital at 10× notional (CAP $150K), about 21%/yr; 50% needs 20×+ leverage on index longs (a 5% drop wipes it) | — |
 | 2026-12-01 | near-miss #531 (natural-gas winter premium) | G4 ROI | about +13.35%/winter on notional, one trade a year (t 1.25); 50% needs about 4× leverage on natural gas | — |
+| 2026-12-01 | #821 prop search 4 (8 firms) | Stage 0 rules (G2 access) | Tradeify, Blueberry, Finotive, Goat, IQ Capital ban or block a strategy shared with another person; Traders Launch has no ProjectX/NinjaTrader path | Bulenox, BluSky: one support question each |

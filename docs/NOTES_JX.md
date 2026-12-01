@@ -1152,3 +1152,17 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **27 Nov CrossTrade dry run vs the research engine:** same minute (16:11 UTC), side and size. Prices are 0.25–0.75 pt apart
   (CrossTrade MNQ feed vs Databento NQ: the data bucket). Ledger XT4. 30 Nov follows after the 2 Dec data download.
 - **What is left for prop:** fills, slippage and the firms' own rule enforcement, which only live trading measures.
+
+## 2026-12-01 — Prop search 4 and a Topstep rule risk (`docs/PREREG_PROPSEARCH4_20261201.md`)
+- **Prop search 4 fails at Stage 0.** None of the 8 unpriced bot-allowing firms can take the friend's bot:
+  - Tradeify, Blueberry, Finotive, Goat and IQ Capital ban or block a strategy shared with another person;
+  - Traders Launch has no ProjectX or NinjaTrader path;
+  - Bulenox and BluSky are unresolved; their bot answer is not in the page text.
+- **Topstep risk found in its current official pages:**
+  - "Coordinated trading ... trade the same or opposite strategy simultaneously" with others is banned. Jx and the friend must not
+    both run the bot at Topstep.
+  - "Account stacking" (repeatedly hitting the MLL and switching accounts) is banned. The recycle plan restarts about 14
+    evaluations a year, so Topstep could read it that way.
+- **Lucid:** bans hedging only, including across users. **DayTraders:** allows bots, bans trading for others, one login per
+  household.
+- **Jx action:** send the support questions in `docs/SUPPORT_QUESTIONS_20261201.md` and keep the written replies.
