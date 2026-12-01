@@ -1,0 +1,9 @@
+#831 three session streams per Lucid account (LucidFlex 40% rule)
+
+trading days with a trade, per account per year: T1 206, T2 176, T3 200, T4 164, T5 206
+  JUDGED   $ 40,709/yr | cash on hand $  4,248
+  HOLDOUT  $ 44,739/yr | cash on hand $  4,730
+  entries 1 min late $ 19,337/yr | cash on hand $  7,931
+
+PASS checks: >= 1.15 x #830 yes, holdout > #830 yes, cash <= $10K yes, late > #830 late yes
+VERDICT #831 PASS

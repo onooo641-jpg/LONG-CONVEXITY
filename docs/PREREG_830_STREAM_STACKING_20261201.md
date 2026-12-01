@@ -67,3 +67,19 @@ uv run python -m scripts.stacking_830_20261201 | tee docs/jx_runs/stacking_830_2
   2024 $9,497, 2025 $49,564, 2026 $19,257. **Full 2016–26: $18,192/yr.**
 - **Start-month risk:** worst dip −$4,644; 12-month net median $13,846; 5% of starts lose in year one.
 - **Realistic expectation:** about $13–25K/yr from 5 Lucid accounts with about $4–5K of cash.
+
+## CORRECTION addendum (2026-12-01): the day-merge overstated #830 (and #831)
+- **The flaw:**
+  - With 2–3 trades a day, Lucid's $1,200 daily loss limit (it includes open P&L) and the account's loss limit can stop the
+    account **during** the day. A later trade that day then never happens.
+  - The merge summed all of a day's trades and capped the total. It counted later winners after the limit would have stopped
+    trading, and missed intraday breaches.
+  - So the #830 and #831 figures above are optimistic and are **withdrawn as judged results**.
+- **Fix (a trading rule known at decision time): stop for the day after the first losing trade.**
+  - Each account's trades are taken in entry order within the trading date. All trades up to and including the first loser
+    are kept; later ones are dropped.
+  - Then the worst a day can lose is one stopped trade (~$900 < $1,200). No open position ever starts below −$900 on the day.
+  - The intraday low of the realized balance is the day's close whenever the last trade is the loser. So the day-merge is
+    exact for both the daily limit and the account limit.
+- **Re-judged with the same checks:** #830 against P5 (unchanged: one trade a day per account), #831 against the corrected
+  #830.

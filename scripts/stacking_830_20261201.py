@@ -21,9 +21,16 @@ PAIRS = {"A1": ("NQ:ASIA", "NQ:LONDON"), "A2": ("NQ:ASIA", "ES:NY"), "A3": ("NQ:
 RULES, DLL = M.PRODUCTS["Lucid"]
 
 
+def stop_after_loss(t):
+    """Correction addendum: within each trading date, in entry order, keep trades up to and including the first loser."""
+    t = t.sort_values(["trading_date", "entry_ts"]).copy()
+    lost_before = t.groupby("trading_date")["net_pnl"].transform(lambda x: (x < 0).cumsum().shift(fill_value=0))
+    return t[lost_before == 0]
+
+
 def per_day(t):
-    """One row per trading day (exact for end-of-day loss-limit models; mechanical addendum)."""
-    t = t.copy()
+    """One row per trading day; exact for EOD rules once stop_after_loss has been applied (correction addendum)."""
+    t = stop_after_loss(t)
     t["_d"] = t["trading_date"]                       # recycle()'s own day key (CME trading date)
     agg = {c: "sum" for c in ("gross_pnl", "net_pnl", "mae_usd") if c in t}
     agg.update({c: "max" for c in ("mfe_usd",) if c in t})
