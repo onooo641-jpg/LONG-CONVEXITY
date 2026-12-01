@@ -204,3 +204,76 @@ def test_the_522_only_program_places_one_bid_per_coin():
     ex, st = Fake(), E.State()
     st, _ = run(ex, st, D0, rules=("522",))
     assert [(b[3], b[5]) for b in ex.log if b[0] == "bid"] == [(70.0, E.cloid("2026-12-01", "AAA", "522"))]
+
+
+def test_parse_order_response_shapes():
+    ok = lambda st: {"status": "ok", "response": {"type": "order", "data": {"statuses": [st]}}}
+    assert E.parse_order_response(ok({"resting": {"oid": 7}})) == {"status": "resting", "oid": 7}
+    assert E.parse_order_response(ok({"filled": {"totalSz": "1.5", "avgPx": "9", "oid": 8}}))["filled_sz"] == 1.5
+    assert E.parse_order_response(ok({"error": "Post only order would have immediately matched"}))["status"] == "error"
+    assert E.parse_order_response({"status": "err", "response": "bad"})["status"] == "error"
+
+
+def test_fills_without_a_client_id_are_matched_by_order_id():
+    ex, st = Fake(), E.State()
+    orig = ex.place_bid
+
+    def place(coin, sz, px, tif, cid):
+        orig(coin, sz, px, tif, cid)
+        return {"status": "resting", "oid": ex.next_oid - 1}
+    ex.place_bid = place
+    st, _ = run(ex, st, D0)
+    ex.fill("389", D0)
+    ex.fills[-1]["oid"] = next(v["oid"] for v in st.placed.values() if v["rule"] == "389")
+    ex.fills[-1]["cloid"] = None                                 # the venue did not echo our id
+    st, _ = run(ex, st, D0 + E.DAY_MS)
+    assert [x for x in ex.log if x[0] == "sell"] == [("sell", "AAA", pytest.approx(17.64))]
+
+
+def test_live_adapter_against_sdk_stand_ins(tmp_path):
+    """LiveHL's calls and parsing, with stand-ins shaped like hyperliquid-python-sdk 0.24.1 (method names checked)."""
+    class Info:
+        def frontend_open_orders(self, address, dex=""):
+            return [{"coin": "AAA", "oid": 5, "cloid": "0xab", "limitPx": "70"}]
+
+        def user_fills_by_time(self, address, start_time, end_time=None, aggregate_by_time=False):
+            return [{"coin": "AAA", "px": "70.0", "sz": "2", "side": "B", "time": 1, "oid": 5}]
+
+        def user_state(self, address, dex=""):
+            return {"marginSummary": {"accountValue": "15123.4"},
+                    "assetPositions": [{"position": {"coin": "AAA", "szi": "2.0"}}]}
+
+        def l2_snapshot(self, name):
+            return {"levels": [[{"px": "99"}], [{"px": "101"}]]}
+
+    class Ex:
+        def __init__(self):
+            self.calls = []
+
+        def update_leverage(self, leverage, name, is_cross=True):
+            self.calls.append(("lev", leverage, name, is_cross))
+            return {"status": "ok"}
+
+        def order(self, name, is_buy, sz, limit_px, order_type, reduce_only=False, cloid=None, builder=None):
+            self.calls.append(("order", name, is_buy, sz, limit_px, order_type, reduce_only, cloid))
+            st = {"resting": {"oid": 9}} if is_buy else {"filled": {"totalSz": str(sz), "avgPx": "98", "oid": 10}}
+            return {"status": "ok", "response": {"type": "order", "data": {"statuses": [st]}}}
+
+    class Cloid:
+        @staticmethod
+        def from_str(s):
+            return ("cloid", s)
+
+    hl = object.__new__(E.LiveHL)
+    hl.info, hl.ex, hl.Cloid, hl.account = Info(), Ex(), Cloid, "0xacct"
+    hl.lev_file, hl.lev_done, hl._meta, hl._mids, hl.sent = tmp_path / "lev.json", set(), {"universe": [{"name": "AAA", "szDecimals": 1}]}, {"AAA": 100.0}, []
+    assert hl.open_orders() == [{"coin": "AAA", "oid": 5, "cloid": "0xab"}]
+    assert hl.fills_since(0)[0]["oid"] == 5
+    assert hl.position("AAA") == 2.0 and hl.equity() == 15123.4 and hl.best_ask("AAA") == 101.0
+    assert hl.place_bid("AAA", 2.0, 70.0, "Alo", "0x" + "1" * 32) == {"status": "resting", "oid": 9}
+    assert hl.place_bid("AAA", 1.0, 69.0, "Alo", "0x" + "2" * 32)["status"] == "resting"
+    assert [c for c in hl.ex.calls if c[0] == "lev"] == [("lev", 2, "AAA", True)]       # once per coin, persisted
+    assert (tmp_path / "lev.json").exists()
+    assert hl.sell_ioc("AAA", 2.04, 95.12345) == 2.0                                     # size rounded to szDecimals
+    sell = hl.ex.calls[-1]
+    assert sell[2] is False and sell[6] is True and sell[5] == {"limit": {"tif": "Ioc"}} and sell[4] == 95.123

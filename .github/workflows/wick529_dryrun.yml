@@ -1,0 +1,48 @@
+# #529 executor, daily DRY RUN against live Hyperliquid public data (tools/wick529/executor.py, --rules 522).
+# Proves the live program runs every day before any money: universe, levels, rounding, $10 minimum, order count.
+# No key, no orders: PublicHL records the bids instead of sending them. Design: docs/PREREG_529_EXECUTOR_20261201.md.
+
+name: wick529-dryrun
+
+on:
+  schedule:
+    - cron: "7 0 * * *"      # 00:07 UTC, just after the daily close
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [tools/wick529/executor.py, tools/wick529/planner.py, .github/workflows/wick529_dryrun.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wick529-dryrun
+  cancel-in-progress: false
+
+jobs:
+  dryrun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Executor dry run
+        run: |
+          mkdir -p docs/jx_runs data/wick529
+          uv run python tools/wick529/executor.py --rules 522 2>&1 | tee -a docs/jx_runs/wick529_dryrun.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/wick529 docs/jx_runs/wick529_dryrun.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "wick529 dry run: run ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

@@ -186,7 +186,10 @@ def cycle(ex: Exchange, st: State, day_ms: int, s: Settings, j: Journal) -> Stat
 
     # 1. cancel our resting bids (anything with one of our ids)
     ours = set(st.placed)
+    oid_map = {str(v.get("oid")): k for k, v in st.placed.items() if v.get("oid") is not None}
     for o in ex.open_orders():
+        if o.get("cloid") not in ours and str(o.get("oid")) in oid_map:
+            o = {**o, "cloid": oid_map[str(o.get("oid"))]}
         if o.get("cloid") in ours:
             info = st.placed.get(o["cloid"], {})
             if info.get("day") == day:
@@ -200,9 +203,10 @@ def cycle(ex: Exchange, st: State, day_ms: int, s: Settings, j: Journal) -> Stat
     # 2. fills of our bids since the last record -> lots
     start = st.recorded_until or (day_ms - 2 * DAY_MS)
     agg: dict[str, list[float]] = {}
+    by_oid = {str(v.get("oid")): k for k, v in st.placed.items() if v.get("oid") is not None}
     for f in ex.fills_since(start):
-        cid = f.get("cloid")
-        if f.get("side") != "B" or cid not in st.placed or int(f["time"]) >= day_ms:
+        cid = f.get("cloid") if f.get("cloid") in st.placed else by_oid.get(str(f.get("oid")))
+        if f.get("side") != "B" or cid is None or int(f["time"]) >= day_ms:
             continue
         a = agg.setdefault(cid, [0.0, 0.0])
         a[0] += float(f["sz"])
@@ -281,7 +285,8 @@ def cycle(ex: Exchange, st: State, day_ms: int, s: Settings, j: Journal) -> Stat
                 res = ex.place_bid(b["coin"], b["sz"], b["px"], "Gtc", cid)
                 tif = "Gtc"
             if res.get("status") in ("resting", "filled"):
-                st.placed[cid] = {"coin": b["coin"], "rule": b["rule"], "day": day, "usd": round(b["usd"], 2)}
+                st.placed[cid] = {"coin": b["coin"], "rule": b["rule"], "day": day, "usd": round(b["usd"], 2),
+                                  "oid": res.get("oid")}
                 n += 1
             j.write("bid", coin=b["coin"], rule=b["rule"], px=b["px"], sz=b["sz"], usd=round(b["usd"], 2), tif=tif,
                     status=res.get("status"), error=res.get("error"))
@@ -303,11 +308,17 @@ def watch_once(ex: Exchange, st: State, day_ms: int, s: Settings, j: Journal) ->
     """One intraday check. Cancels every remaining bid of today when must_stop says so. Returns True once cancelled."""
     day = day_str(day_ms)
     today = {c for c, v in st.placed.items() if v["day"] == day}
+    oid_today = {str(st.placed[c].get("oid")) for c in today if st.placed[c].get("oid") is not None}
     filled = sum(float(f["sz"]) * float(f["px"]) for f in ex.fills_since(day_ms)
-                 if f.get("side") == "B" and f.get("cloid") in today)
+                 if f.get("side") == "B" and (f.get("cloid") in today or str(f.get("oid")) in oid_today))
     held = sum(x.size * x.entry_px for x in st.lots)
     open_now = held + filled
-    resting = [o for o in ex.open_orders() if o.get("cloid") in today]
+    today_oids = {str(st.placed[c].get("oid")): c for c in today if st.placed[c].get("oid") is not None}
+    resting = []
+    for o in ex.open_orders():
+        c = o.get("cloid") if o.get("cloid") in today else today_oids.get(str(o.get("oid")))
+        if c is not None:
+            resting.append({**o, "cloid": c})
     largest = max((float(st.placed[o["cloid"]].get("usd", 0.0)) for o in resting), default=0.0)
     if not must_stop(filled, open_now, largest, s):
         return False
@@ -377,11 +388,35 @@ class PublicHL:
         return sz
 
 
-class LiveHL(PublicHL):  # pragma: no cover - needs the owner's key and the SDK; exercised only on the owner's machine
-    """Hyperliquid through the official hyperliquid-python-sdk, with the owner's API wallet."""
+def parse_order_response(r: Any) -> dict[str, Any]:
+    """Hyperliquid's order answer: {"status": "ok", "response": {"data": {"statuses": [{"resting": {"oid"}} | {"filled":
+    {"totalSz", "avgPx", "oid"}} | {"error": "..."}]}}} or {"status": "err", "response": "..."}."""
+    if not isinstance(r, dict) or r.get("status") != "ok":
+        return {"status": "error", "error": str(r)}
+    try:
+        st = r["response"]["data"]["statuses"][0]
+    except (KeyError, IndexError, TypeError):
+        return {"status": "error", "error": str(r)}
+    if "error" in st:
+        return {"status": "error", "error": st["error"]}
+    if "filled" in st:
+        f = st["filled"]
+        return {"status": "filled", "oid": f.get("oid"), "filled_sz": float(f.get("totalSz", 0.0))}
+    if "resting" in st:
+        return {"status": "resting", "oid": st["resting"].get("oid")}
+    return {"status": "error", "error": str(st)}
 
-    def __init__(self, key: str, account: str):
+
+class LiveHL(PublicHL):  # pragma: no cover - needs the owner's key and the SDK; exercised only on the owner's machine
+    """Hyperliquid through the official hyperliquid-python-sdk (checked against 0.24.1), with the owner's API wallet.
+    Install on the owner's machine only: `uv pip install hyperliquid-python-sdk`."""
+
+    LEVERAGE = 2  # hard backstop: two pots of notional on one pot of equity (v2 addendum)
+
+    def __init__(self, key: str, account: str, lev_file: Path = Path("data/wick529/leverage_set.json")):
         super().__init__()
+        self.lev_file = lev_file
+        self.lev_done = set(json.loads(lev_file.read_text())) if lev_file.exists() else set()
         from eth_account import Account
         from hyperliquid.exchange import Exchange as HLExchange
         from hyperliquid.info import Info
@@ -403,7 +438,7 @@ class LiveHL(PublicHL):  # pragma: no cover - needs the owner's key and the SDK;
 
     def fills_since(self, start_ms):
         return [{"coin": f["coin"], "px": f["px"], "sz": f["sz"], "side": f["side"], "cloid": f.get("cloid"),
-                 "time": f["time"]} for f in self.info.user_fills_by_time(self.account, start_ms)]
+                 "oid": f.get("oid"), "time": f["time"]} for f in self.info.user_fills_by_time(self.account, start_ms)]
 
     def position(self, coin):
         st = self.info.user_state(self.account)
@@ -420,22 +455,29 @@ class LiveHL(PublicHL):  # pragma: no cover - needs the owner's key and the SDK;
         asks = book.get("levels", [[], []])[1]
         return float(asks[0]["px"]) if asks else None
 
-    def place_bid(self, coin, sz, px, tif, cid):
-        r = self.ex.order(coin, True, sz, px, {"limit": {"tif": tif}}, reduce_only=False, cloid=self.Cloid.from_str(cid))
+    def _leverage(self, coin):
+        if coin in self.lev_done:
+            return
+        r = self.ex.update_leverage(self.LEVERAGE, coin, is_cross=True)
         if r.get("status") != "ok":
-            return {"status": "error", "error": str(r)}
-        st = r["response"]["data"]["statuses"][0]
-        if "error" in st:
-            return {"status": "error", "error": st["error"]}
-        return {"status": "filled" if "filled" in st else "resting"}
+            raise RuntimeError(f"leverage not set for {coin}: {r}")
+        self.lev_done.add(coin)
+        self.lev_file.parent.mkdir(parents=True, exist_ok=True)
+        self.lev_file.write_text(json.dumps(sorted(self.lev_done)))
+
+    def place_bid(self, coin, sz, px, tif, cid):
+        try:
+            self._leverage(coin)
+        except Exception as exc:  # noqa: BLE001 - no bid without the backstop
+            return {"status": "error", "error": str(exc)}
+        r = self.ex.order(coin, True, sz, px, {"limit": {"tif": tif}}, reduce_only=False, cloid=self.Cloid.from_str(cid))
+        return parse_order_response(r)
 
     def sell_ioc(self, coin, sz, px):
         szd = next((u.get("szDecimals") for u in self.universe() if u["name"] == coin), None)
         r = self.ex.order(coin, False, round_sz(sz, szd), round_px(px, szd), {"limit": {"tif": "Ioc"}}, reduce_only=True)
-        if r.get("status") != "ok":
-            return 0.0
-        st = r["response"]["data"]["statuses"][0]
-        return float(st.get("filled", {}).get("totalSz", 0.0))
+        out = parse_order_response(r)
+        return float(out.get("filled_sz", 0.0))
 
 
 def main(argv=None):
@@ -464,7 +506,7 @@ def main(argv=None):
     else:
         ex = PublicHL()
         state_path = Path(a.state).with_name("dryrun_state.json")
-        journal_path = Path(a.journal).with_name("dryrun_journal.jsonl")
+        journal_path = Path(a.journal).with_name(f"dryrun_journal_{day_str(day_ms)[:7]}.jsonl")   # one file a month
     st = State.load(state_path)
     if a.reset_kill:
         st.killed, st.start_equity = False, 0.0
