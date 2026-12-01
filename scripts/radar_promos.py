@@ -31,10 +31,10 @@ PAGES = {
 }
 #: What a discount must reach for a product to qualify (from docs/radar/prop_breakeven.csv and the D2 sale test).
 WHY_IT_MATTERS = {
-    "Topstep": "Topstep 50K already qualifies at full price; any % off adds to profit (D2: +$2-6K over 2016-26 at 50-70% off).",
-    "Lucid": "LucidFlex 50K DLL ON qualifies at full price; LucidFlex 25K qualifies at <= $80.",
-    "DayTraders": "DayTraders Trail 50K qualifies at <= $55; 100K/150K Static already qualify at tracker prices.",
-    "The Trading Pit": "TTP Futures Prime 50K qualifies only at >= 50% off (Batch D2).",
+    "Topstep": "Topstep 50K already qualifies at full price for the friend's strategy; any % off adds to profit.",
+    "Lucid": "LucidFlex 50K: Jx's own streams (#829) pass at the current price; any % off adds to profit.",
+    "DayTraders": "Own streams pass on EOD 50K at <= $99 (#836) and on S2F 50K at <= $199 (#841): check those two prices.",
+    "The Trading Pit": "Own streams pass on Futures Prime 50K at $99 (#837); Futures Instant 50K needs <= ~$199 (#841, info).",
 }
 FOLLOW = re.compile(r"(promo|sale|offer|discount|black-?friday|cyber|holiday|terms-and-conditions|club|giveaway)", re.I)
 SENT = re.compile(r"[^.!?\n]{0,160}?(\b\d{1,3}\s?%\s?off\b|\buse (?:promo )?code\b|\bpromo code\b|\bcoupon\b)[^.!?\n]{0,200}", re.I)
