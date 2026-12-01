@@ -188,3 +188,33 @@ source", whatever their payoff.
 - **Origin:** designed from the WTM outlier seen above.
 - **Use:** only a forward paper log of the next 10 qualifying deals. It needs mean > $0 at the $50 fee, plus a broker check
   (Malaysia account, voluntary tender support, fee) before any money.
+
+## Desk #812 (2026-12-01): split-off exchange offers: KILL by the ROI arithmetic
+- The ROI condition (annual profit ÷ peak capital ≥ 50%) equals: premium per event × events per year ≥ 50%, when events do not
+  overlap.
+- Split-off exchange offers give about 7–10% (e.g. J&J/Kenvue, GE/Synchrony), but only about 1–3 a year → 7–30%/yr.
+- They cannot reach 50% at any size, so no data run.
+
+## Addendum #813 (registered 2026-12-01, before computing it): closed-end fund tender offers priced at % of NAV
+- **Data:** the 174 #804 filings whose offer is priced at a percentage of NAV, all with an odd-lot clause (selected by the same
+  "odd lot" search).
+- **Exchange-traded funds trade at a discount to NAV**, and the tender buys at 95–99.5% of NAV. Odd lots are accepted in full.
+- **Decision-time table:**
+
+| Decision | Input | Known when |
+|---|---|---|
+| Select | SC TO-I offer document says the price is a % of NAV, with an odd-lot clause | filing day 0 |
+| Enter | buy 99 shares at the close of the first trading day after the filing | day 1 close |
+| Exit (outcome) | the dollar purchase price stated in the results amendment | after expiry |
+
+- **Final price:** FINAL_PATS first, then the looser "at a price of $X per share" read from results text. Unlike #804, no range
+  is known in advance, so the sanity check is final ÷ day-1 close between 0.8 and 1.25. Outside that is a parse error and is
+  dropped and counted.
+- **Payoff, costs and pass:** exactly as #804: 99 × (final − day-1) − $2 − fee ($0 and $50).
+  - Stage 1 (2024–26) KILL if the median at the $50 fee ≤ $0.
+  - Stage 2 PASS needs all of: mean > $0 with t ≥ 2; ≥ $1,500/yr at the $50 fee and ≥ $3,000 at $0; no bad year; top deal < 30%;
+    **profit ÷ peak capital ≥ 50%/yr**.
+
+```
+uv run python -m scripts.batch_nf58_20261201 --nav | tee docs/jx_runs/batch_nf58_nav_20261201.txt
+```
