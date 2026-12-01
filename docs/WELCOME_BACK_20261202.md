@@ -57,5 +57,5 @@
 
 ## 4. Still running
 - **UniswapX shadow quoter (#820):** first session data around 15:40 UTC. Result: RESULT_820
-- **NF40 Lighter verdict:** 2 Dec.
+- **NF40 Lighter market-making: FAIL** (session 2 went to −0.74 bps; it needed +0.5 in all three).
 - **Forward logs:** #822 (daily) and #804b (SEER tender).
