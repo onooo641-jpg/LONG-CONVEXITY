@@ -1,0 +1,2 @@
+NF58 #813: 326 unparsed #804 filings; NAV-priced with a day-1 price 28; final dollar price found 1
+VERDICT #813 inconclusive (data): 1 complete deal(s); most NAV-priced filers are non-traded funds with no market price (Yahoo 400), and few results notices state a dollar price

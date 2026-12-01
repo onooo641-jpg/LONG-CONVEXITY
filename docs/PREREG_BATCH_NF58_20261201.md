@@ -218,3 +218,10 @@ source", whatever their payoff.
 ```
 uv run python -m scripts.batch_nf58_20261201 --nav | tee docs/jx_runs/batch_nf58_nav_20261201.txt
 ```
+
+## Result #813 (2026-12-01, `docs/jx_runs/batch_nf58_nav_20261201.txt`, re-run identical): inconclusive (data)
+- **Filings:** 326 unparsed #804 filings → 28 NAV-priced offers with a market price → **1** with a dollar final price in the
+  results text.
+- **Why so few:** most NAV-priced filers are non-traded vehicles (interval funds, non-traded BDCs and REITs such as CION, MSIF,
+  KBSR). They cannot be bought on an exchange, and Yahoo has no price for them.
+- **Not pursued further** without a NAV-history source for exchange-traded closed-end funds.
