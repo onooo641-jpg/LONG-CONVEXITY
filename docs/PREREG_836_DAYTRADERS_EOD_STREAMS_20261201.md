@@ -39,3 +39,7 @@ uv run python -m scripts.dt_eod_836_20261201 | tee docs/jx_runs/dt_eod_836_20261
 - **Jx action:** read the EOD 50K price at checkout (or in a promo; the radar's promo watch fetches daytraders.com daily).
   - At ≤ $99 it is a capacity lever: up to 20 accounts, beyond Lucid's cap.
   - It would then be re-registered at the real price, with the drawdown rule confirmed by support.
+
+## Addendum A (before running): break-even price
+- Price sweep at $99, $119, $139, $159 and $179, under the real-time reading only (the judged, conservative one).
+- Same four checks. The highest passing price is reported as the price at which #836 would pass. Descriptive.
