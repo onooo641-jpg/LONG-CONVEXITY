@@ -33,6 +33,9 @@
 - **Possible second set of 5 (#835, PASS on its own checks):** the same streams on **LucidDaily** at 1.5R.
   - $12.7K/yr on their own; **10 accounts together $27.6K/yr (holdout $25.5K) on about $6.5K cash.**
   - Only if Lucid counts the 5-account cap per product (support question 9).
+- **More capacity at DayTraders (#836):** the same streams on **DayTraders EOD 50K** (up to 20 accounts) work only if the
+  evaluation costs about **$99**. At $199 they don't.
+  - Please look up the EOD 50K price at checkout (support question 10).
 - **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
   - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
 
