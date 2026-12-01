@@ -39,3 +39,15 @@ outcome.
 ```
 uv run python -m scripts.search_817_20261201 | tee docs/jx_runs/search_817_20261201.txt
 ```
+
+## Result (2026-12-01, `docs/jx_runs/search_817_20261201.txt`, re-run identical): FAIL (ROI and concentration); the edge is consistent
+- **Chosen on search:** E1, P0%, no cap (the #804 setting). 61 deals, +$253/deal, t 3.05. Neighbour median t 2.71.
+- **Validate 2021–23:** 38 deals, +$285, t 1.90 → passes step 2.
+- **Holdout 2024–26 (one look):** 14 deals, +$231 → passes step 3.
+- **2021–26:** $2,409/yr. But ROI is 2%/yr on peak capital (WTM at $1,350 × 99), and the top deal is 35% of profit
+  → **FAIL** on the registered PASS conditions.
+- **Reading:**
+  - Positive in all three periods: a durable, issuer-paid edge of about $2.4K/yr.
+  - The capped settings (C $5,000) fix capital use but had lower search t (2.2–2.4), so the rule did not choose them.
+  - The capped version is being tested forward (#804b, live since 2026-12-01).
+  - The holdout was not re-examined for any other setting.

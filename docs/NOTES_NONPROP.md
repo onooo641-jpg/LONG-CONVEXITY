@@ -899,3 +899,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **2025 listings:** t 0.98, and negative under stress. The holdout was never opened.
 - **Lesson:** the multi-setting search works as a tool. The time split is what stopped a false edge.
 - **The wick and new-listing families are decaying:** 2023–24 strong, 2025–26 weak.
+
+## 2026-12-01 — #817 odd-lot tender search: consistent edge, fails ROI
+- **Positive in search (t 3.05), validation (t 1.90) and holdout periods:** about $2.4K/yr.
+- **Fails** the registered ROI (2% on peak capital) and concentration (top deal 35%) conditions, because of WTM's price.
+- **#804b** (the $5K cap) is the live forward test.
+- **Near-miss search queue:** #537/#540 new-perp fade shorts next, then #447, #455, #626/#627, #531, #462.

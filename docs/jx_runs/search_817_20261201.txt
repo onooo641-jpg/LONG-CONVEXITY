@@ -1,0 +1,36 @@
+#817 odd-lot tender search: 139 complete #804 deals 2015..2026
+
+SEARCH (2015-2020): n / mean $ / t by setting
+   E1 P0% C2000: n  25, mean $   +72.0, t  1.44
+   E1 P0% C5000: n  48, mean $  +199.4, t  2.30
+   E1 P0% Cnone: n  61, mean $  +252.9, t  3.05
+   E1 P2% C2000: n  24, mean $   +73.8, t  1.42
+   E1 P2% C5000: n  42, mean $  +231.9, t  2.37
+   E1 P2% Cnone: n  52, mean $  +250.6, t  2.71
+   E1 P5% C2000: n  18, mean $  +106.9, t  1.58
+   E1 P5% C5000: n  26, mean $  +339.8, t  2.20
+   E1 P5% Cnone: n  31, mean $  +372.3, t  2.48
+   E3 P0% C2000: n  22, mean $   +75.9, t  1.33
+   E3 P0% C5000: n  41, mean $  +219.3, t  2.16
+   E3 P0% Cnone: n  54, mean $  +272.9, t  2.91
+   E3 P2% C2000: n  19, mean $   +89.7, t  1.36
+   E3 P2% C5000: n  34, mean $  +260.2, t  2.14
+   E3 P2% Cnone: n  44, mean $  +300.8, t  2.69
+   E3 P5% C2000: n  14, mean $  +133.6, t  1.54
+   E3 P5% C5000: n  22, mean $  +398.7, t  2.19
+   E3 P5% Cnone: n  27, mean $  +407.9, t  2.45
+   E5 P0% C2000: n  21, mean $   +74.5, t  1.27
+   E5 P0% C5000: n  40, mean $  +224.7, t  2.15
+   E5 P0% Cnone: n  53, mean $  +270.5, t  2.93
+   E5 P2% C2000: n  18, mean $   +90.2, t  1.33
+   E5 P2% C5000: n  33, mean $  +278.6, t  2.23
+   E5 P2% Cnone: n  43, mean $  +284.1, t  2.63
+   E5 P5% C2000: n  13, mean $  +130.5, t  1.41
+   E5 P5% C5000: n  21, mean $  +426.5, t  2.24
+   E5 P5% Cnone: n  27, mean $  +441.4, t  2.68
+
+Chosen: E1 P0% CNone: n 61, mean $+252.9, t 3.05 (bar 2.5); neighbour t [np.float64(2.91), np.float64(2.71), np.float64(2.3)], median 2.71 (bar 1.5)
+VALIDATE 2021-23: n 38, mean $+284.5, t 1.90, total $+10,813
+HOLDOUT 2024-26 (one look): n 14, mean $+231.1, t 1.26, total $+3,235
+   2021-26: $2,409/yr; peak capital $136,028 -> ROI 2%/yr; top deal 35% of profit
+VERDICT #817 FAIL (size/ROI/concentration)
