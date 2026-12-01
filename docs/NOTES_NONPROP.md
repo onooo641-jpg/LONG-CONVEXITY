@@ -872,3 +872,14 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **To test them properly:** delisted-inclusive US daily prices, a paid data source. Only Jx can approve spending.
 - **Lesson for the search:** free data covers markets with continuous listings (crypto, futures, listed stocks). For corporate
   events that end in a delisting it is blind, so desk-check the data before registering such ideas.
+
+## 2026-12-01 — #804b forward paper log live; #803 blocked on data
+- **#804b** (odd-lot tenders, $5K per-deal cap; forward-only because it was designed after seeing #804):
+  - runs daily, `scripts/forward_804b.py` → `data/forward/nf58_804b_log.csv`;
+  - **first live deal: Seer (SEER)**, Dutch tender $2.05–$2.35, filed 2026-11-30, entry at the 2026-12-01 close;
+  - bar: mean > $0 at the $50 fee over 10 closed deals (about a year at roughly 10 deals/yr), then a broker check.
+- **#803 refund-protected token sales: Stage 1 blocked.** CryptoRank returns 403 to GitHub's servers. Unblocked only if Jx exports
+  CryptoRank's past-sales CSV.
+- **Search status:** with the "data must survive the event" rule, the open space is continuously traded instruments. The
+  candidates list shows those were covered heavily in #100–#800. New registrations need a mechanism not on the list and data
+  checked first.
