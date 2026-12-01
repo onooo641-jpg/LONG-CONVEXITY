@@ -16,6 +16,8 @@ strategy, plus a search for other structural edges. README.md explains the busin
   the time its inputs become known. Banned: dropping, merging or choosing trades by an outcome later in the same day or period
   (#529's #389/#522 merge), and selecting events by something that appeared after the commitment (NF43's later hyperps).
   Robustness checks must run on the executable book, not on a shared helper that could carry the bug.
+- **Search gate first (2026-12-01):** no idea is pre-registered or fetched before it passes `docs/SEARCH_GATE.md` (new, access,
+  payer, ROI arithmetic, durability, data survives the event via a probe, executable replay). Build the top 1–3 fully, one at a time.
 - **Staged tests (kill early, never pass early).** Pre-register stages from cheapest to most expensive:
   Stage 0 desk check (rules, bot policy, Malaysia access, five-part filter: minutes); Stage 1 pilot on the
   cheapest small slice of data (e.g. 2 months, 2 chains) with a KILL-ONLY threshold set loose enough that a
