@@ -1,0 +1,4 @@
+=== ugate815
+  wrote gate815_markets.json: 777 bytes
+  wrote gate815_candles.parquet: 1934 rows
+=== ugate815 done in 9s  ok 0 fail 0
