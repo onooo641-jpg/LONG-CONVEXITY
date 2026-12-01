@@ -1,0 +1,5 @@
+#522 alone, engine (harsh, $15K pot, 2024-02-01..2026-10-31): fills 1106, $9,084/yr
+Executor --rules 522, every deviation OFF (reproduction): fills 1037, $9,166/yr (100.9%)
+Executor --rules 522, live program (all deviations on, kill switch $7,500): fills 338, $9,776/yr (107.6% of engine); capacity reached on 15 days; worst month $-2,432; largest drawdown $-4,998; killed: never
+   by calendar year (equity change): 2024 $13,932, 2025 $11,093, 2026 $1,847
+VERDICT FAITHFUL (bar >= 80% of the #522-alone engine book)

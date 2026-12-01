@@ -1,5 +1,20 @@
 # #529 go-live kit (prepared 2026-11-29; nothing is live)
 
+> **2026-12-01: run #522 only; the executor now exists.**
+> - **Why:** the #529 merge had a look-ahead. Executor replay: both rules $8.3K/yr, **#522 alone $9.8K/yr on $15K**.
+>   See `docs/PREREG_529_EXECUTOR_20261201.md`.
+> - **Program:** `tools/wick529/executor.py --rules 522 --watch`, once a day just after 00:00 UTC. What it does:
+>   - cancels yesterday's bids and books the fills;
+>   - sells lots at their exit close;
+>   - places the new bids (ALO, or GTC if at or above the ask);
+>   - with `--watch`, stays up and cancels the rest once a pot of new fills is reached (two pots open at most);
+>   - stops new bids if equity is more than $7,500 below the start.
+> - **Account set-up:** leverage 2× on the pot's equity is the hard backstop.
+> - **Live:** needs the hyperliquid-python-sdk, `HL_SECRET_KEY` / `HL_ACCOUNT` in the environment on Jx's machine, and
+>   `data/wick529/APPROVAL.txt` containing APPROVED.
+> - **Go-live gate (registered 2026-12-01):** forward #522 alone ≥ 30 fills, mean ≥ +1.0%, by 2027-01-26
+>   (`scripts/review_529_forward.py`).
+
 **Edge:** resting bids under liquidation wicks on every Hyperliquid perp. Rules are in `docs/PREREG_BATCH_WK2_20261128.md`.
 
 **Evidence:**

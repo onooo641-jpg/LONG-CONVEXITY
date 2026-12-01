@@ -2,6 +2,7 @@
 candles with a paper exchange, and compare with the engine's book (R12/R13 $15,118/yr).
 
     uv run python -m scripts.replay_529_executor_20261201 | tee docs/jx_runs/replay_529_executor_20261201_v2.txt
+    uv run python -m scripts.replay_529_executor_20261201 --v3 | tee docs/jx_runs/replay_529_executor_20261201_v3.txt
 
 v1 output (planner's deep-day rule, $15K total cap, trailing $3,150 kill): docs/jx_runs/replay_529_executor_20261201.txt.
 This file runs the v2 executor (addendum v2): own exit per lot, one pot of new fills a day and two pots open (watcher), $7,500
@@ -164,7 +165,7 @@ class Paper:
 
 
 def replay(cd, *, sizing="prev", margin="live", both="live", rounding=True, min_usd=E.P.MIN_ORDER_USD, kill=E.KILL_USD,
-           drop_delisted=False):
+           drop_delisted=False, rules=("389", "522")):
     ex = Paper(cd, sizing=sizing, margin=margin, both=both)
     if drop_delisted:   # reproduction mode only: the engine drops #522 fills with no next bar (look-ahead allowed here)
         orig = ex.trade_day
@@ -180,7 +181,7 @@ def replay(cd, *, sizing="prev", margin="live", both="live", rounding=True, min_
                     fee = f["sz"] * f["px"] * COST
                     ex.realized += fee
         ex.trade_day = trade_day
-    st, s = E.State(), E.Settings(pot=POT, kill_usd=kill, round_prices=rounding, min_order_usd=min_usd)
+    st, s = E.State(), E.Settings(pot=POT, kill_usd=kill, round_prices=rounding, min_order_usd=min_usd, rules=rules)
     j = E.Journal(None)
     daily = []
     day = int(LO.value // 10**6)
@@ -200,9 +201,33 @@ def replay(cd, *, sizing="prev", margin="live", both="live", rounding=True, min_
             "bids": sum(r["event"] == "bid" for r in j.rows)}
 
 
+def main_v3(hl, cd):
+    """Addendum v3: the #522-only program against the #522-alone engine book."""
+    b = R13.fills(hl, "522", R9.HL_COST)
+    b = b[(b["day"] >= LO) & (b["day"] <= HI) & ~b["delisted"]]
+    eng = R13.usd(b)
+    print(f"#522 alone, engine (harsh, $15K pot, {LO.date()}..{HI.date()}): fills {len(b)}, ${eng:,.0f}/yr")
+    r0 = replay(cd, sizing="fill", margin="engine", both="engine", rounding=False, min_usd=0.0, kill=1e18, drop_delisted=True,
+                rules=("522",))
+    print(f"Executor --rules 522, every deviation OFF (reproduction): fills {r0['fills']}, ${r0['usd']:,.0f}/yr ({r0['usd'] / eng:.1%})")
+    r = replay(cd, rules=("522",))
+    eq = r["eq"]
+    mon = eq.resample("ME").last().diff().dropna()
+    yr = eq.resample("YE").last().diff()
+    yr.iloc[0] = eq.resample("YE").last().iloc[0] - POT
+    print(f"Executor --rules 522, live program (all deviations on, kill switch ${E.KILL_USD:,.0f}): fills {r['fills']}, "
+          f"${r['usd']:,.0f}/yr ({r['usd'] / eng:.1%} of engine); capacity reached on {r['capacity_days']} days; worst month "
+          f"${mon.min():,.0f}; largest drawdown ${(eq - eq.cummax()).min():,.0f}; killed: "
+          f"{r['killed']['equity'] if r['killed'] else 'never'}")
+    print("   by calendar year (equity change): " + ", ".join(f"{d.year} ${v:,.0f}" for d, v in yr.items()))
+    print(f"VERDICT {'FAITHFUL' if r['usd'] >= 0.8 * eng else 'NOT FAITHFUL'} (bar >= 80% of the #522-alone engine book)")
+
+
 def main():
     hl = WK.load_hl("uncharted_385_candles", "coin")
     cd = hl[["coin", "t", "o", "h", "l", "c", "v"]]
+    if "--v3" in sys.argv:
+        return main_v3(hl, cd)
     f = R13.book(hl, R9.HL_COST)
     base = f[~f["delisted"]]
     eng = R13.usd(base)

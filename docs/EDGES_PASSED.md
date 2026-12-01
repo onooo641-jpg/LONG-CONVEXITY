@@ -1,4 +1,12 @@
-# Edges that passed: non-prop, own capital or approval-gated (updated 2026-11-29)
+# Edges that passed: non-prop, own capital or approval-gated (updated 2026-12-01)
+
+> **2026-12-01 correction (`docs/PREREG_529_EXECUTOR_20261201.md`).** The #529 headline ($15,118/yr on $15K) contains a
+> look-ahead. Where both bids fill on the same coin-day, the engine drops the #389 lot (−0.74% average over 966 such days).
+> A live program cannot know that when the #389 bid fills. Replayed day by day with a real executor:
+> - both rules make **$8.3K/yr**;
+> - **#522 alone makes $9.8K/yr** and reproduces its own backtest (FAITHFUL).
+>
+> **The live program is #522 only.** Rows below are restated; the old figures are kept in brackets.
 
 **"Passed" means:** an edge passed a pre-registered backtest, held on data it had never seen, and survived the robustness checks
 (harsh fills, minute-level fill reality, capacity, venue order limits).
@@ -19,11 +27,11 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
 ## A. Passed every check so far (run these)
 | Rank | Edge | $/yr, $15K pot, harsh | Evidence | Gate left | Main risks |
 |---|---|---|---|---|---|
-| 1 | **#529 resting bids under liquidation wicks, Hyperliquid** (#389 + #522 on one pot) | **~$15–16K** (R12 $15,118; scales to ~$61K on $60K, R7) | out of sample 2025–26 +2.66%/fill (t 10.6); eras 2018–26 (D1/D4); R1, R2, R6, R7; R8 minute fills real (median $4M at the bid); S2d no margin reserved; R12 order limits fit | forward N10/N10b/N10c to 2027-01-26 | SC Malaysia Investor Alert List names Hyperliquid; crash regimes; competition for wicks |
-| 2 | **#529 on dYdX** (not on the SC list) | **~$10K** (R12: 100-order cap, real fills only) | R9 robust ($27.7K/yr uncapped); R10 83% fills real; R12 dYdX tier caps a $15K subaccount at 100 stateful orders | forward N18 (scored with the cap) | thin depth (median $2.8K at the bid); ~$16K needs 300 orders (unproven) |
+| 1 | **#522 resting bids under liquidation wicks, Hyperliquid** (the executable part of #529) | **~$9.8K** (executor replay 2024-02..2026-10, harsh; #522-alone engine $9,084; 2026 Jan–Oct only +$1.8K) [was ~$15–16K with the look-ahead] | out of sample 2025–26 +2.66%/fill (t 10.6); eras 2018–26 (D1/D4); R1, R2, R6, R7; R8 minute fills real (median $4M at the bid); S2d no margin reserved; R12 order limits fit | forward N10/N10b/N10c to 2027-01-26 | SC Malaysia Investor Alert List names Hyperliquid; crash regimes; competition for wicks |
+| 2 | **#529 on dYdX** (not on the SC list) | **~$9K** (#522 alone keeps 91% of the capped merged book; not executor-replayed) [was ~$10K] | R9 robust ($27.7K/yr uncapped); R10 83% fills real; R12 dYdX tier caps a $15K subaccount at 100 stateful orders | forward N18 (scored with the cap) | thin depth (median $2.8K at the bid); ~$16K needs 300 orders (unproven) |
 | 3 | **#636 wick bids on Paradex** | **~$3.4K** (fees charged; bot orders are "Pro") | R5 unseen 2024–26; R9 robust; R12 limits fit | forward N15 | small |
 
-### #529 capital and start risk (2026-11-29)
+### #529 capital and start risk (2026-11-29; figures below are the MERGED book with the look-ahead, see the correction at the top)
 - **Per year on the pot, harsh fills** (R13, Hyperliquid 2024–26; per-fill cap = pot ÷ 10):
 
 | Pot | Per year |
@@ -42,10 +50,10 @@ All figures use **harsh fills** (price must trade 2% through the bid, costs × 3
   - delisted holds: 2 fills (−$0.3K/yr if counted at −50%);
   - venue order limits: R12.
 
-**Running A together:** about **$28K/yr on ~$30K capital** (HL + dYdX + Paradex, separate accounts; monthly HL–dYdX correlation −0.04).
+**Running A together (restated 2026-12-01):** about **$22K/yr on ~$30K capital** (HL #522 ~$9.8K + dYdX ~$9K + Paradex ~$3.4K) [was ~$28K]. Old line:** about **$28K/yr on ~$30K capital** (HL + dYdX + Paradex, separate accounts; monthly HL–dYdX correlation −0.04).
 Without Hyperliquid it is about **$13K/yr**. #389, #520 and #522 are parts of #529, not extra income.
 
-**Tool:** `tools/wick529/planner.py`.
+**Tools:** `tools/wick529/executor.py` (places, exits, cancels; capacity watcher; kill switch; dry run unless Jx approves; use `--rules 522`) and `tools/wick529/planner.py`.
 - Dry run only. Flags: `--dydx`, `--paradex`, `--no-hyperliquid`, `--pot`.
 - dYdX is capped at 100 orders.
 - Go-live steps are in `docs/HANDOFF_529_GO_LIVE.md`.

@@ -1,0 +1,2 @@
+hyperliquid: engine merge $15,118/yr; #522 alone $9,084/yr (60%)
+dydx (cap 100 orders): engine merge $14,504/yr; #522 alone $13,254/yr (91%)

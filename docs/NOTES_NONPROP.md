@@ -768,3 +768,30 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - BTC/ETH threshold markets agree with options-implied odds (59 gaps ≥ 5 pts in 5,461 markets).
 - **Deribit post-cascade straddle sale:** 12 events, −12% tail.
 - **Status:** nothing to log forward. Polymarket also remains a Malaysian legal grey area, for Jx to decide.
+
+
+## 2026-12-01 — #529 executor built; the backtest headline had a look-ahead; live program = #522 only (#798)
+- **Built:** `tools/wick529/executor.py`, the program that actually trades #529. What it does:
+  - daily cycle: cancel, book fills, exits, kill switch, plan, place;
+  - deterministic order ids, so a re-run never double-places;
+  - Hyperliquid tick and size rounding, and the $10 minimum;
+  - an intraday capacity watcher;
+  - dry run by default; live needs Jx's approval file and his key.
+  - 14 unit tests.
+- **Replay** (pre-registered, `docs/PREREG_529_EXECUTOR_20261201.md`): the real `cycle()` run day by day on HL daily candles
+  2024-02..2026-10, harsh fills.
+  - **v1** (planner's design): $8,079/yr, 53% of the engine → FAIL.
+  - **v2** (capacity and kill switch matched to the engine): $8,341/yr → FAIL.
+  - **Root cause:** the engine's #389/#522 merge drops the #389 lot on coin-days where #522 also filled. Those 966 lots averaged
+    −0.74%, against +1.98% for shallow-only #389 fills. Live, you cannot know at the #389 fill that #522 will fill later.
+  - **v3 (#522 only, registered before running):** reproduction 101% of its engine book; **live program $9,776/yr on $15K**,
+    worst month −$2,432, largest drawdown −$4,998, kill switch never fired.
+    - By year: 2024 +$13.9K, 2025 +$11.1K, **2026 (Jan–Oct) +$1.8K**.
+- **dYdX** (R12 cap, not replayed): #522 alone $13,254 vs merge $14,504 (91%), so ~$9K after R12's real-fill haircut.
+- **Restated:** HL ~$9.8K (was ~$15–16K); dYdX ~$9K (was ~$10K); A together ~$22K on ~$30K (was ~$28K).
+  - Not restated, still on the merged book: the start-risk and cash-plan analyses. Their #529 parts are slightly optimistic.
+- **Forward test:** the registered #529 verdict stays, but its scorer has the same look-ahead.
+  - Go-live gate, registered today before any forward fill was scored: **#522 alone ≥ 30 fills and mean ≥ +1.0%**.
+  - Fixed a crash in the scorer on empty logs.
+- **Ledger:** EX1–EX4. **Raw output:** `docs/jx_runs/replay_529_executor_20261201*.txt`,
+  `docs/jx_runs/restate_529_522only_20261201.txt`.
