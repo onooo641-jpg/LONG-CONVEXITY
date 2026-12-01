@@ -31,14 +31,12 @@
   | Lucid 3 own (no NY) + Topstep 5 × friend | $37.1K | $40.7K | $6.8K | −$15.6K |
 
   - Topstep rows need Topstep's OK on the friend's strategy (support question 1), and the friend must not trade it at Topstep.
-- **Possible second set of 5 (#835, PASS on its own checks):** the same streams on **LucidDaily** at 1.5R.
-  - $12.7K/yr on their own; **10 accounts together $27.6K/yr (holdout $25.5K) on about $6.5K cash.**
-  - Only if Lucid counts the 5-account cap per product (support question 9).
+- **Second Lucid set (#835): closed.** Lucid's own page says the 5-funded-account cap counts across all its products.
 - **Extra capacity for your own streams depends on answers only you can get** (all backtest 2021–26, 5 accounts each):
 
   | If… (support question) | Then | $/yr added |
   |---|---|---|
-  | Lucid's 5-account cap is per product (Q9) | LucidDaily 5 accounts at 1.5R (#835) | +$12.7K |
+  | ~~Lucid's cap is per product~~ — **answered no** on Lucid's own page | (#835 closed) | — |
   | DayTraders EOD 50K costs ≤ ~$99 (Q10) | DayTraders 5 accounts (#836) | +$8.1K (up to 20 accounts allowed) |
   | You accept TTP's SC alert-list caveat (drawdown confirmed end-of-day on TTP's own page; Q11 for the evening session) | TTP 5 accounts (#837) | +$13.2K (+$10.7K without Asia) |
 

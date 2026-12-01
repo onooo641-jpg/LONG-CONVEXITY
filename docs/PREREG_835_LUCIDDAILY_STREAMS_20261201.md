@@ -37,3 +37,13 @@ uv run python -m scripts.luciddaily_835_20261201 | tee docs/jx_runs/luciddaily_8
   cash on hand. Each stream trades on two accounts with the same direction and timing.
 - **Condition:** Lucid's support must confirm that the 5-funded-account cap counts per product (question 9). If the cap
   counts across products, #835 cannot be used.
+
+## Closed (2026-12-01): Lucid's cap counts across products
+- Lucid's own page (support.lucidtrading.com 11404617 "Maximum Number of Accounts", captured in
+  `data/public/help_sitemaps.json.gz`): "Up to 5 active funded accounts per household … **Different types of funded accounts
+  combined may not exceed 5 accounts total.**"
+- So #835's second set of 5 LucidDaily accounts **cannot be used**. #835 stays recorded as a backtest PASS, but it is not
+  usable. Support question 9 is answered.
+- **Noted for later:** the same page allows up to 10 evaluation accounts, with 5 kept "in reserve" (and tradeable) while 5
+  funded accounts are active. A reserve evaluation that is already passed could replace a failed funded account at once,
+  cutting the evaluation downtime in #829's recycling. Modelling it needs a recycle change: a candidate test, not run.

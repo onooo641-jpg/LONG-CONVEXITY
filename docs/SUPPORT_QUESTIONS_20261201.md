@@ -36,8 +36,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
    source). Ask: "Are fully automated strategies allowed on Test and PRO accounts?"
 
 ## Lucid (add to question 3)
-9. "Is the limit of 5 funded accounts per household across **all** Lucid products, or per product (for example 5 LucidFlex
-   and 5 LucidDaily)?" The answer decides whether #835 can add a second set of 5 accounts.
+9. **Answered from Lucid's own page (2026-12-01):** the 5-funded-account cap counts across all Lucid products. No need to ask.
 
 ## DayTraders (add to question 4)
 10. "On the EOD 50K plan, is the drawdown checked on closed (end-of-day) balances only, or on open P&L intraday? And what is the
