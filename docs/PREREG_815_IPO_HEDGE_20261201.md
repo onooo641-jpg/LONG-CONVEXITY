@@ -33,3 +33,17 @@ companies list. They have priced the listing within about 3–5%.
 - The perp's price at the allocation hour ÷ the offer price − 1, net of fees and funding, per event.
 - KILL if the median ≤ 1%.
 - **ROI arithmetic:** gap × events per year must be ≥ 50%, e.g. 10% × 5 a year.
+
+## Descriptive history (2026-12-01; n=2, not a test)
+HIP-3 dex xyz daily closes (UTC), from `data/public/gate815_candles.parquet`. IPO facts are third-party:
+- **SpaceX:** Wikipedia "Initial public offering of SpaceX", and Fortune 2026-06-12.
+- **Cerebras:** accessipos.com.
+
+| IPO | Offer | Perp close on allocation day | Gap a hedge locks | First-day close (no hedge) |
+|---|---|---|---|---|
+| SpaceX (priced 2026-06-11, listed 06-12) | $135 | $172.84 (xyz:SPCX, 06-11) | +28% before fees and funding | $160.95 (+19%) |
+| Cerebras (listed about 2026-05-14) | $185 | about $289 (xyz:CBRS 05-13 close) | about +56% | $311.07 (+68%) |
+
+- **Other pre-IPO perps** (CXMT, MiniMax, Zhipu, Unitree, Shein) are China or Hong Kong listings, outside US-IPO access.
+- **Reading:** a large gap on both US events. But n=2, and whether retail allocations are reachable decides everything. Next
+  step: Jx's access answer. If yes, a forward log of each new US IPO that has a pre-IPO perp.
