@@ -1221,3 +1221,17 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     question 3) and the friend does not trade there.
   - Plan E (Topstep 5 + Lucid 5, all the friend's strategy) is unchanged at about $60K/yr in the backtest. It depends on both
     support answers.
+
+## 2026-12-01 — Re-audit of the qualifying products against today's official pages (`data/public/prop4_pages.json.gz`)
+- **Topstep 50K Consistency path:** matches the model.
+  - Combine: best day ≤ 55% (the target rises otherwise).
+  - XFA payout path: 40% consistency over 3 days; 50% of balance up to $3,000; 90/10 split.
+  - Two items are not modelled:
+    - the $125 minimum payout (minor);
+    - a limited-time offer that doubles the cap to $6,000 if a daily loss limit is added at checkout (checked earlier in
+      `scripts/audit_topstep_dll_20261127.py`).
+- **LucidFlex 50K:**
+  - EOD drawdown, payouts (5 days ≥ $150; 50% up to $2,000; $500 minimum; 5 payouts) and no funded consistency all match.
+  - **The 40% evaluation consistency rule was missing.** It does not change the friend's figures, whose days never pass 40%,
+    but it overturned #822.
+- **LucidDaily:** 50% evaluation consistency is modelled. ✓
