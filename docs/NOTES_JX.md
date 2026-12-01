@@ -1372,3 +1372,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   (holdout $34.7K), against $26.6K/yr without (2021–26, #842 ladder). A strategy with an edge keeps earning on live
   accounts, with daily payouts and no 5-payout cap. Own streams have no edge, so for them the event mostly costs downtime.
   Plan E's Lucid half (old $29.3K/yr) stands.
+
+## 2026-12-01 — #844 payout threshold at Lucid: FAIL
+- Asking for a payout only once $1,000–2,000 is allowed (instead of $500) would delay the 5th payout and get more out per
+  payout.
+- SEARCH (2016–20) picked $500: there were no move-live events in those years, so it could not see the effect. **FAIL as
+  registered.**
+- Data-selected observation (not a result): 2021–26 favours $1,000–2,000 (+3–10%). Before it can count, the forward
+  period would have to confirm it.

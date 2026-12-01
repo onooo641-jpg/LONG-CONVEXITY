@@ -1,0 +1,14 @@
+#844 Lucid payout threshold X (ask only when the allowed payout >= X), #843 move-live model, 5 accounts
+
+  touch   X $  500: SEARCH $  5,891/yr (cash $2,804, ev 0) | VALIDATE $ 13,190/yr (cash $2,644, ev 2) | HOLDOUT $ 13,096/yr (cash $3,567, ev 2) | JUDGED $ 13,259/yr (cash $3,567, ev 4)
+  touch   X $1,000: SEARCH $  5,801/yr (cash $2,804, ev 0) | VALIDATE $ 13,355/yr (cash $2,644, ev 2) | HOLDOUT $ 13,890/yr (cash $3,567, ev 2) | JUDGED $ 13,728/yr (cash $3,567, ev 4)
+  touch   X $1,500: SEARCH $  4,915/yr (cash $2,804, ev 0) | VALIDATE $ 12,898/yr (cash $3,288, ev 1) | HOLDOUT $ 14,397/yr (cash $3,126, ev 2) | JUDGED $ 13,683/yr (cash $4,612, ev 3)
+  touch   X $2,000: SEARCH $  5,041/yr (cash $2,644, ev 0) | VALIDATE $ 14,623/yr (cash $3,169, ev 1) | HOLDOUT $ 15,189/yr (cash $3,126, ev 2) | JUDGED $ 14,603/yr (cash $6,134, ev 3)
+  through X $  500: SEARCH $  3,893/yr (cash $2,883, ev 0) | VALIDATE $ 13,048/yr (cash $1,944, ev 1) | HOLDOUT $ 11,141/yr (cash $4,888, ev 2) | JUDGED $ 12,237/yr (cash $4,888, ev 3)
+  through X $1,000: SEARCH $  3,767/yr (cash $2,803, ev 0) | VALIDATE $ 12,548/yr (cash $3,369, ev 1) | HOLDOUT $ 12,339/yr (cash $4,888, ev 2) | JUDGED $ 12,561/yr (cash $4,888, ev 3)
+  through X $1,500: SEARCH $  3,431/yr (cash $2,803, ev 0) | VALIDATE $ 12,262/yr (cash $3,448, ev 0) | HOLDOUT $ 13,399/yr (cash $3,766, ev 2) | JUDGED $ 12,871/yr (cash $4,852, ev 2)
+  through X $2,000: SEARCH $  2,490/yr (cash $3,044, ev 0) | VALIDATE $ 12,142/yr (cash $3,249, ev 1) | HOLDOUT $ 12,971/yr (cash $3,206, ev 2) | JUDGED $ 12,249/yr (cash $6,294, ev 3)
+
+Chosen on SEARCH (touch): X = $500
+PASS checks: chosen X != $500 NO, VALIDATE higher NO, HOLDOUT higher NO, JUDGED >= 1.05x NO, cash <= $10K yes
+VERDICT #844 FAIL
