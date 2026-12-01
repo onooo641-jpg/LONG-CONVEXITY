@@ -1,2 +1,3 @@
-# NF58 #804 odd-lot tender offers (EDGAR SC TO-I + results + Yahoo prices)
-unf58tender
+# NF58 #805 reverse-split round-up and #810 going-private cash-outs
+unf58rsplit
+unf58cashout
