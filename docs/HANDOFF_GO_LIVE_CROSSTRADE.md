@@ -248,3 +248,12 @@ and run things there. This file carries the context between them.
   - Not tested on Windows here; send back any error it prints.
 - **Tests:** `tests/test_bridge_session_orb.py`. The live engine sends exactly the generator's order on 3 days × 3 sessions,
   Asia across midnight included.
+
+## Lucid funded scaling plan (added 2026-12-01, #842)
+- Lucid's page (12945808): a **funded** LucidFlex 50K may trade 20 micros until $1,000 profit, 30 until $2,000, then 40.
+  The evaluation has no scaling plan (40 micros).
+- The bot now knows Lucid's tiers (`bridge/guards.FIRM_SCALING`). **On a funded Lucid account, set
+  `BRIDGE_SCALING_PLAN=1`** (or run `scripts\own829_dryrun.ps1 -Funded`): it then cuts an oversized order to the tier
+  instead of sending one Lucid rejects. Leave it off on an evaluation.
+- The bot reads the tier from realised profit, which it tracks itself. After a payout, profit drops and so does the tier,
+  as on Lucid's dashboard.

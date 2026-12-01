@@ -517,3 +517,13 @@ def test_a_blocked_signal_is_journalled_with_its_reason(tmp_path):
     rows = j.read()
     assert rows[0]["event"] == "blocked"
     assert "loss limit" in rows[0]["reason"]
+
+
+def test_lucid_funded_scaling_plan_uses_lucids_tiers_not_topsteps():
+    """#842: LucidFlex 50K funded = 20 micros below $1,000 profit, 30 below $2,000, then 40 (Topstep: $1,500, top 50)."""
+    from bridge.guards import scaling_cap
+    lucid = cfg(preset="LucidFlex 50K", scaling_plan=True, max_contracts=40)
+    assert [scaling_cap(x, lucid) for x in (0.0, 999.0, 1000.0, 1999.0, 2000.0, 9000.0)] == [20, 20, 30, 30, 40, 40]
+    topstep = cfg(scaling_plan=True)
+    assert [scaling_cap(x, topstep) for x in (1000.0, 1500.0, 2000.0)] == [20, 30, 50]
+    assert scaling_cap(0.0, cfg(preset="LucidFlex 50K", scaling_plan=False, max_contracts=40)) == 40   # evaluation: no plan

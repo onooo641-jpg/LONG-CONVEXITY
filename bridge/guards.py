@@ -106,14 +106,20 @@ def block_reason(state: AccountState, planned_risk: float, cfg: Config) -> int:
 #: same plan and two copies of a ladder drift the first time one is edited.
 SCALING_TIERS: tuple[tuple[float, int], ...] = ((1500.0, 20), (2000.0, 30))
 SCALING_TOP = 50
+#: Other firms' funded scaling plans, by preset: (tiers, top). LucidFlex 50K from support.lucidtrading.com 12945808
+#: (20 micros below $1,000 profit, 30 below $2,000, then 40; none in the evaluation). backtest/recycle.py models it
+#: as ``XFARules.funded_ladder`` (#842).
+FIRM_SCALING: dict[str, tuple[tuple[tuple[float, int], ...], int]] = {
+    "LucidFlex 50K": (((1000.0, 20), (2000.0, 30)), 40),
+}
 
 
-def scaling_tier(realized: float) -> int:
-    """Micros the Express Funded scaling plan allows at this realised balance."""
-    for threshold, cap in SCALING_TIERS:
+def scaling_tier(realized: float, tiers: tuple[tuple[float, int], ...] = SCALING_TIERS, top: int = SCALING_TOP) -> int:
+    """Micros the funded scaling plan allows at this realised balance (Topstep's unless told otherwise)."""
+    for threshold, cap in tiers:
         if realized < threshold:
             return cap
-    return SCALING_TOP
+    return top
 
 
 def scaling_cap(realized: float, cfg: Config) -> int:
@@ -126,7 +132,8 @@ def scaling_cap(realized: float, cfg: Config) -> int:
     """
     if not cfg.scaling_plan:
         return cfg.max_contracts
-    return scaling_tier(realized)
+    tiers, top = FIRM_SCALING.get(cfg.preset, (SCALING_TIERS, SCALING_TOP))
+    return scaling_tier(realized, tiers, top)
 
 
 def clamp_size(qty: int, cfg: Config, realized: float = 0.0) -> int:

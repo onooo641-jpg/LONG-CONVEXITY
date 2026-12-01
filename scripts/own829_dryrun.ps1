@@ -11,7 +11,8 @@ param(
     [string]$Account = "Sim101",
     [string]$NqInstrument = "MNQ 12-26",
     [string]$EsInstrument = "MES 12-26",
-    [string]$Preset = "LucidFlex 50K"
+    [string]$Preset = "LucidFlex 50K",
+    [switch]$Funded    # funded Lucid account: apply Lucid's scaling plan (20/30/40 micros; #842)
 )
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)
@@ -24,6 +25,7 @@ $env:BRIDGE_BROKER = "crosstrade"
 $env:CROSSTRADE_ACCOUNT = $Account
 $env:BRIDGE_PRESET = $Preset
 $env:BRIDGE_USE_GUARD = "0"
+$env:BRIDGE_SCALING_PLAN = $(if ($Funded) { "1" } else { "0" })
 $env:BRIDGE_HEDGE_REGISTRY = "$PWD\data\hedge_own829.json"
 
 # session -> engines (strategy, market, instrument)
