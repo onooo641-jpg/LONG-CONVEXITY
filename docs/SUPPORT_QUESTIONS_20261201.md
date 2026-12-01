@@ -54,3 +54,8 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     funded accounts. If a reserve evaluation reaches its profit target while I already have 5 funded accounts, does it stay
     passed and become funded when one of my funded accounts closes? Or what happens to it?" The answer decides whether #839 can
     be used.
+
+## Topstep (reserve Combine)
+13. "If I pass a Trading Combine, can I wait before activating the Express Funded Account (for example until another of my
+    XFAs closes), and for how long? Can I trade a second Combine while my XFA is active?" If yes, the same reserve idea as
+    #839b could cut downtime on the friend's-strategy account. Not modelled yet.
