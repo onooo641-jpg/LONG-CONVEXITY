@@ -1,0 +1,9 @@
+#836 addendum A: DayTraders EOD 50K price sweep, real-time reading, 5 accounts
+
+  $99: $  8,093/yr (cash $ 5,104) | holdout $  5,991/yr | VALIDATE coin flip $  2,617/yr | passes
+  $119: $  6,781/yr (cash $ 6,124) | holdout $  4,519/yr | VALIDATE coin flip $    973/yr | fails
+  $139: $  5,469/yr (cash $ 7,144) | holdout $  3,047/yr | VALIDATE coin flip $   -672/yr | fails
+  $159: $  4,157/yr (cash $ 8,164) | holdout $  1,574/yr | VALIDATE coin flip $ -2,342/yr | fails
+  $179: $  2,845/yr (cash $ 9,861) | holdout $    102/yr | VALIDATE coin flip $ -3,977/yr | fails
+
+highest passing price: $99

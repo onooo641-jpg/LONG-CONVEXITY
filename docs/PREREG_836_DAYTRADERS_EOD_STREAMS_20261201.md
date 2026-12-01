@@ -43,3 +43,16 @@ uv run python -m scripts.dt_eod_836_20261201 | tee docs/jx_runs/dt_eod_836_20261
 ## Addendum A (before running): break-even price
 - Price sweep at $99, $119, $139, $159 and $179, under the real-time reading only (the judged, conservative one).
 - Same four checks. The highest passing price is reported as the price at which #836 would pass. Descriptive.
+
+### Addendum A result (`docs/jx_runs/dt_eod_836b_20261201.txt`): break-even at about $99
+| Price | 5 accounts, 2021–26 $/yr | Cash on hand | Holdout $/yr | VALIDATE coin flip $/yr | Checks |
+|---|---|---|---|---|---|
+| $99 | $8,093 | $5,104 | $5,991 | $2,617 | pass |
+| $119 | $6,781 | $6,124 | $4,519 | $973 | fail (< $8K) |
+| $139 | $5,469 | $7,144 | $3,047 | −$672 | fail |
+| $159 | $4,157 | $8,164 | $1,574 | −$2,342 | fail |
+| $179 | $2,845 | $9,861 | $102 | −$3,977 | fail |
+
+**Reading:**
+- Under the strict reading, #836 needs an EOD 50K price of about **$99 or less**.
+- Up to $119 the subsidy is still positive, but below the $8K bar for 5 accounts.
