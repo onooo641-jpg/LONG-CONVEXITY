@@ -1,2 +1,2 @@
-# Gate probe #815 pre-IPO perps on HIP-3 dexes
-ugate815
+# Historical tickers for #810/#814 from filings (for Tiingo)
+unf58tickers

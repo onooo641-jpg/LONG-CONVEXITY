@@ -295,3 +295,13 @@ price, completion and termination. Yahoo daily prices with volume.
   maximum offer price.
 - **Exit:** the final price from the results amendment.
 - **Bar, as registered:** mean > $0 at the $50 fee after 10 closed deals. Then a broker check before money.
+
+## Data addendum (2026-12-01, before any new outcome is seen): delisted prices from Tiingo for #810 and #814
+- **Source:** Tiingo daily prices (free key from Jx, used only in sandbox commands, never written to the repo).
+  - Probe: TWTR 2022 present; DVLY and UITA (OTC, going-private) present.
+- **Tickers:** extracted from each company's own filings ("under the symbol 'XXXX'") by job `unf58tickers` on Actions, plus the
+  current SEC ticker list.
+- **Ticker reuse check:** PULS is now an ETF. A price series is accepted only if the deal's cash price ÷ the day-1 close is
+  within 0.5–2.0, the same sanity bar as before. Anything else is counted as "ticker mismatch".
+- **The rules, parsers and pass criteria of #810 and #814 are unchanged.**
+- **Pacing:** the free tier allows about 50 requests an hour.

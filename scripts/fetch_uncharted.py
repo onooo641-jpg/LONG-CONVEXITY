@@ -6411,3 +6411,28 @@ def job_ugate815():
         time.sleep(0.2)
     save("gate815_markets.json", {"dexs": names, "found": found})
     save("gate815_candles.parquet", pd.DataFrame(candles, columns=["dex", "name", "t", "o", "h", "l", "c", "v"]))
+
+
+def job_unf58tickers():
+    """Historical tickers for #810/#814 companies from their own filings ('under the symbol XXXX'), for Tiingo lookups."""
+    import gzip
+    ciks = set(pd.read_parquet(OUT / "nf58_gpmerge_filings.parquet").query("form == 'SC 13E3'")["cik"])
+    ciks |= set(pd.read_parquet(OUT / "nf58_cashout2_filings.parquet").query("form == 'SC 13E3'")["cik"])
+    pat = re.compile(r"under the (?:trading |ticker )?symbols?\s*[\"“'‘]?([A-Z]{1,5}(?:\.[A-Z])?)[\"”'’]?", re.I)
+    out = {}
+    for cik in sorted(int(c) for c in ciks):
+        st, sub = _sec(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+        rec = (sub or {}).get("filings", {}).get("recent", {}) if isinstance(sub, dict) else {}
+        rows = list(zip(rec.get("form", []), rec.get("filingDate", []), rec.get("accessionNumber", []), rec.get("primaryDocument", [])))
+        docs = [r for r in rows if r[0] in ("SC 13E3", "PREM14A", "DEFM14A", "PREM14C", "DEFM14C", "DEF 14A", "DEF 14C", "10-K")][:4]
+        syms = {}
+        for form, fd, acc, doc in docs:
+            st2, d = _sec(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}")
+            for m in pat.finditer(_text(d if isinstance(d, str) else "")):
+                s = m.group(1).upper()
+                if s not in ("THE", "OUR", "A", "AN", "OF"):
+                    syms[s] = syms.get(s, 0) + 1
+        out[cik] = {"name": (sub or {}).get("name") if isinstance(sub, dict) else None,
+                    "current": (sub or {}).get("tickers") if isinstance(sub, dict) else None, "from_filings": syms}
+    (OUT / "nf58_tickers.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote nf58_tickers.json.gz: {len(out)} companies, {sum(1 for v in out.values() if v['from_filings'])} with a symbol", flush=True)

@@ -2792,6 +2792,16 @@ def job_ugate815():
 JOBS["ugate815"] = job_ugate815
 
 
+def job_unf58tickers():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf58tickers as _j
+    _j()
+
+
+JOBS["unf58tickers"] = job_unf58tickers
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
