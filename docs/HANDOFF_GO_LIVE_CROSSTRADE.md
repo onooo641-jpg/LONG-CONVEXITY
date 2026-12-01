@@ -208,3 +208,17 @@ and run things there. This file carries the context between them.
     deadline.
   - If the account can't be read, or an empty answer can't be trusted, the setup is not retried (`place_outcome_unknown`, phone
     alert). Missing one trade costs its expected value; doubling one can breach the loss limit.
+
+## #822 own-strategy engines (added 2026-12-01)
+- **What:** 5 of the repo's own strategies, one per Lucid account, run with `BRIDGE_STRATEGY=<name>`:
+  silver_bullet, turtle_soup, ob_retest, breaker_retest, sfp_reversal.
+  - Results and evidence: `docs/PREREG_822_OWN_STRATEGY_PORTFOLIO_20261201.md`.
+- **Dry run on the practice account:**
+  `powershell -ExecutionPolicy Bypass -File scripts\own822_dryrun.ps1 -Account Sim101`
+  - It starts the 5 engines with separate journals and one shared hedge registry.
+  - **Start it before 06:55 New York**: these strategies can enter from 07:00 ET, and the friend's starts at 09:30.
+  - This script is not tested on Windows. Send back any error it prints.
+- **Live, later:** one engine per Lucid account, each with its own `CROSSTRADE_ACCOUNT`, and the **same**
+  `BRIDGE_HEDGE_REGISTRY` file for all of them (and for the friend's engine, if it runs on this PC).
+- **A free forward log runs every weekday on Actions** (`data/forward/own822_log.csv`). The first real account waits for 20
+  clean sessions there.
