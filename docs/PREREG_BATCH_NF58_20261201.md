@@ -305,3 +305,25 @@ price, completion and termination. Yahoo daily prices with volume.
   within 0.5–2.0, the same sanity bar as before. Anything else is counted as "ticker mismatch".
 - **The rules, parsers and pass criteria of #810 and #814 are unchanged.**
 - **Pacing:** the free tier allows about 50 requests an hour.
+
+## Resolution addendum #814 (2026-12-01, registered before any #814 outcome is seen)
+**What was seen first.** A smoke run on 135 of 143 Tiingo jobs printed only counts: 13 scored, all "unresolved", median entry
+spread +4.8%. No P&L, completion rate or exit was looked at.
+
+**Bug (mechanical).** The EDGAR full-text data labels every amendment with the root form "SC 13E3". The scorer looked for
+"SC 13E3/A", so no deal could ever resolve. Also, the saved snippets centre on the price wording, not the outcome: only 9 later
+filings carry the registered completion phrase.
+
+**Fix (measurement only; selection, entry, sizing and pass criteria unchanged):**
+1. **Amendments** = any later filing of the same company (filing date after the first SC 13E3), whatever its form label.
+2. **Completion and termination from the price series** (Tiingo, delisted included). Each rule uses only what has happened by
+   its date.
+   - **Completed:** the series stops trading at least 30 days before the data end, and its last close is ≥ 95% of the cash
+     price. Exit at the cash price on the last trading day (a cash merger pays the cash price at closing).
+   - **Ended below the price:** the series stops with the last close < 95% of the cash price. Exit at that last close; it is
+     counted as "terminated or delisted unpaid" (conservative).
+   - **Still trading** 400 days after the filing: exit at the close on day 400; counted as terminated.
+   - **Still trading at the data end,** under 400 days: mark at the last close; counted as unresolved and left out of the
+     resolved-deal statistics, as registered.
+   - A completion or termination phrase in a later filing that comes earlier overrides the price rule's date.
+3. **Holding period** = day 1 → that exit day (capital is tied up until then).
