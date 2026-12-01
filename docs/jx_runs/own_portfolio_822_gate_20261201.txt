@@ -1,0 +1,53 @@
+#822 prop portfolio of different strategies, one per account
+
+trades per year (2016-01..2026-10): friend_ltf 202, po3_judas 11, silver_bullet 161, turtle_soup 57, ob_retest 190, breaker_retest 185, ote_retracement 129, sfp_reversal 226, or5_retest 0
+
+(1) SINGLE ACCOUNTS, Lucid
+  friend_ltf       SEAR real $   8,310 flip $   4,605 (76%) dip $ -3,524 | VALI real $  14,642 flip $   8,080 (94%) dip $ -1,282 | HOLD real $  18,347 flip $   8,954 (94%) dip $ -1,203
+  po3_judas        SEAR real $    -242 flip $    -401 (30%) dip $   -242 | VALI real $    -241 flip $    -320 (24%) dip $   -241 | HOLD real $    -321 flip $    -320 (25%) dip $   -321
+  silver_bullet    SEAR real $  12,488 flip $     228 (52%) dip $ -1,282 | VALI real $  19,182 flip $   4,908 (81%) dip $ -1,122 | HOLD real $   7,062 flip $   4,788 (83%) dip $ -1,602
+  turtle_soup      SEAR real $   5,036 flip $   4,862 (86%) dip $ -1,843 | VALI real $  -1,246 flip $   5,215 (86%) dip $ -2,805 | HOLD real $     956 flip $   5,530 (85%) dip $ -1,522
+  ob_retest        SEAR real $   2,959 flip $   2,666 (73%) dip $ -1,122 | VALI real $  10,202 flip $   6,512 (86%) dip $ -2,324 | HOLD real $   5,569 flip $   8,193 (90%) dip $ -4,166
+  breaker_retest   SEAR real $   9,335 flip $   2,782 (76%) dip $ -1,202 | VALI real $  17,477 flip $   6,571 (87%) dip $ -1,362 | HOLD real $  12,226 flip $   8,570 (90%) dip $ -2,884
+  ote_retracement  SEAR real $   1,910 flip $   9,393 (90%) dip $ -2,723 | VALI real $   7,653 flip $  11,077 (96%) dip $ -2,082 | HOLD real $  17,774 flip $  10,317 (94%) dip $   -560
+  sfp_reversal     SEAR real $   3,939 flip $     877 (57%) dip $ -2,801 | VALI real $   4,867 flip $   5,200 (83%) dip $ -2,884 | HOLD real $  -1,644 flip $   7,429 (90%) dip $ -3,124
+  or5_retest       SEAR real $       0 flip $       0 (0%) dip $      0 | VALI real $       0 flip $       0 (0%) dip $      0 | HOLD real $       0 flip $       0 (0%) dip $      0
+
+(1) SINGLE ACCOUNTS, Topstep
+  friend_ltf       SEAR real $   6,028 flip $    -410 (48%) dip $ -3,297 | VALI real $  13,856 flip $   2,803 (78%) dip $ -2,143 | HOLD real $  20,674 flip $   4,040 (82%) dip $   -937
+  po3_judas        SEAR real $  -3,042 flip $  -2,893 (2%) dip $ -2,601 | VALI real $  -1,766 flip $  -1,617 (4%) dip $   -933 | HOLD real $  -1,619 flip $  -1,619 (6%) dip $ -1,619
+  silver_bullet    SEAR real $   3,896 flip $  -2,807 (14%) dip $ -1,672 | VALI real $  22,464 flip $  -1,925 (32%) dip $   -986 | HOLD real $  10,137 flip $  -3,309 (22%) dip $ -3,105
+  turtle_soup      SEAR real $  -3,387 flip $  -3,387 (8%) dip $ -3,338 | VALI real $  -1,913 flip $  -2,209 (10%) dip $ -1,717 | HOLD real $  -2,160 flip $  -1,964 (14%) dip $ -2,160
+  ob_retest        SEAR real $  -1,054 flip $  -2,252 (26%) dip $ -1,840 | VALI real $   5,374 flip $  -4,819 (10%) dip $ -1,576 | HOLD real $     -91 flip $  -5,086 (13%) dip $ -4,038
+  breaker_retest   SEAR real $     556 flip $  -1,517 (30%) dip $ -2,775 | VALI real $   4,379 flip $  -2,257 (30%) dip $ -2,021 | HOLD real $  12,020 flip $  -2,798 (28%) dip $ -3,103
+  ote_retracement  SEAR real $    -645 flip $     888 (58%) dip $ -3,752 | VALI real $   2,447 flip $     237 (51%) dip $ -2,858 | HOLD real $  16,752 flip $   1,197 (57%) dip $ -1,080
+  sfp_reversal     SEAR real $  -2,722 flip $  -3,267 (15%) dip $ -3,930 | VALI real $    -396 flip $  -2,733 (28%) dip $ -3,103 | HOLD real $  -5,833 flip $  -2,570 (30%) dip $ -5,833
+  or5_retest       SEAR real $       0 flip $       0 (0%) dip $      0 | VALI real $       0 flip $       0 (0%) dip $      0 | HOLD real $       0 flip $       0 (0%) dip $      0
+
+REPLAY GATE (addendum A) removes: ['ote_retracement']
+
+SELECTED on SEARCH (Lucid real > 0 and flip median > 0): ['silver_bullet', 'turtle_soup', 'ob_retest', 'breaker_retest', 'sfp_reversal']
+monthly cash-flow correlation with the friend's account (Lucid, 2021-26): po3_judas +0.08, silver_bullet +0.00, turtle_soup -0.07, ob_retest -0.13, breaker_retest -0.18, ote_retracement -0.12, sfp_reversal -0.06, or5_retest +0.07
+
+(2) PORTFOLIOS, Lucid (anti-hedge filter across Jx's accounts)
+  P-own: 5 accounts; anti-hedge skipped silver_bullet 29, turtle_soup 8, ob_retest 26, breaker_retest 66, sfp_reversal 29
+     JUDGED   net $   74,660 ($ 12,821/yr) | cash on hand $   2,642 | net per $ cash 28.25
+     HOLDOUT  net $   24,297 ($  8,599/yr) | cash on hand $   2,642 | net per $ cash 9.19
+  P-mix: 6 accounts; anti-hedge skipped friend_ltf 100, silver_bullet 68, turtle_soup 11, ob_retest 28, breaker_retest 73, sfp_reversal 36
+     JUDGED   net $  102,811 ($ 17,655/yr) | cash on hand $   2,883 | net per $ cash 35.66
+     HOLDOUT  net $   38,850 ($ 13,750/yr) | cash on hand $   2,883 | net per $ cash 13.48
+  B-5 (5 x friend) JUDGED   net $  170,522 ($ 29,282/yr) | cash on hand $   6,410 | net per $ cash 26.60
+  B-5 (5 x friend) HOLDOUT  net $   91,737 ($ 32,468/yr) | cash on hand $   6,015 | net per $ cash 15.25
+
+(2) PORTFOLIOS, Topstep (anti-hedge filter across Jx's accounts)
+  P-own: 5 accounts; anti-hedge skipped silver_bullet 29, turtle_soup 8, ob_retest 26, breaker_retest 66, sfp_reversal 29
+     JUDGED   net $   48,506 ($  8,329/yr) | cash on hand $   4,809 | net per $ cash 10.09
+     HOLDOUT  net $   14,368 ($  5,085/yr) | cash on hand $   5,544 | net per $ cash 2.59
+  P-mix: 6 accounts; anti-hedge skipped friend_ltf 100, silver_bullet 68, turtle_soup 11, ob_retest 28, breaker_retest 73, sfp_reversal 36
+     JUDGED   net $   70,408 ($ 12,091/yr) | cash on hand $   3,650 | net per $ cash 19.29
+     HOLDOUT  net $   30,328 ($ 10,734/yr) | cash on hand $   4,042 | net per $ cash 7.50
+  B-5 (5 x friend) JUDGED   net $  179,032 ($ 30,743/yr) | cash on hand $  10,714 | net per $ cash 16.71
+  B-5 (5 x friend) HOLDOUT  net $  103,372 ($ 36,586/yr) | cash on hand $   4,685 | net per $ cash 22.06
+
+PASS checks (P-own, Lucid, 2021-01..2026-10): 3+ strategies yes, net >= $10K/yr yes, cash on hand <= $15K yes, holdout net > 0 yes, net per $ cash >= B-k yes
+VERDICT #822 PASS (forward dry run next)

@@ -1,0 +1,21 @@
+#822 robustness (P-own on Lucid unless stated; registered verdict unchanged)
+
+  registered P-own, 2021-01..2026-10           net $   97,072 ($ 16,669/yr) | cash on hand $  2,883 | net per $ cash 33.7
+
+R1 late entries (orders re-simulated)
+  entries 1 min late                           net $   99,038 ($ 17,007/yr) | cash on hand $  3,987 | net per $ cash 24.8
+  entries 3 min late                           net $  104,913 ($ 18,016/yr) | cash on hand $  2,323 | net per $ cash 45.2
+
+R2 Lucid cap of 5 funded accounts per household
+  5 accounts (drop ote_retracement, lowest SEARCH real) net $   74,660 ($ 12,821/yr) | cash on hand $  2,642 | net per $ cash 28.3
+     same, HOLDOUT 2024-01..2026-10            net $   24,297 ($  8,599/yr) | cash on hand $  2,642 | net per $ cash 9.2
+
+R3 by calendar year (registered P-own)
+  2021 $21,584, 2022 $20,120, 2023 $13,821, 2024 $16,213, 2025 $9,366, 2026 $15,968
+
+R4 full 2016-01..2026-10 (2016-20 in-sample for the selection)
+  P-own full period                            net $  130,442 ($ 12,050/yr) | cash on hand $  3,122 | net per $ cash 41.8
+  by year: 2016 $-1,564, 2017 $2,518, 2018 $4,560, 2019 $4,327, 2020 $23,127, 2021 $21,986, 2022 $20,120, 2023 $13,821, 2024 $16,213, 2025 $9,366, 2026 $15,968
+
+R5 coin-flip portfolio (each own account's trades random-signed, seed 1, 200 runs, 2021-26)
+  portfolio net: median $173,831 ($29,817/yr), 10th pct $141,907, share positive 100%

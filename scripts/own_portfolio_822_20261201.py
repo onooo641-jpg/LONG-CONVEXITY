@@ -114,6 +114,10 @@ def main() -> int:
             print(f"  {n:<16} " + " | ".join(parts), flush=True)
 
     chosen = [n for n in OWN if sel.get(n)]
+    excl = sys.argv[sys.argv.index("--exclude") + 1].split(",") if "--exclude" in sys.argv else []
+    if excl:   # addendum A: strategies that fail the executable replay gate leave P-own
+        print(f"\nREPLAY GATE (addendum A) removes: {excl}")
+        chosen = [n for n in chosen if n not in excl]
     print(f"\nSELECTED on SEARCH (Lucid real > 0 and flip median > 0): {chosen or 'none'}")
 
     # correlation with the friend's strategy (monthly account cash flow, Lucid, JUDGED window, unfiltered)

@@ -85,6 +85,13 @@ def _env(name: str, default=MISSING, cast=str):
     return cast(raw)
 
 
+def _strategy(name: str) -> str:
+    from .signals import STRATEGY_NAMES
+    if name not in STRATEGY_NAMES:
+        raise RuntimeError(f"BRIDGE_STRATEGY={name!r} is not one of {sorted(STRATEGY_NAMES)}")
+    return name
+
+
 @dataclass(frozen=True)
 class Config:
     """Everything the bridge needs. Built once, at startup, from the environment."""
@@ -132,12 +139,16 @@ class Config:
     lock_level: float | None = None
     #: CrossTrade only: seconds between fill checks on a resting entry (the stop/target go on after the fill).
     protect_poll_s: float = 2.0
+    #: Which signal model this engine trades: "ltf_sweep" (the friend's model, default) or a name from
+    #: strategies/registry.py (#822: one own strategy per account). See bridge/signals.py.
+    strategy: str = "ltf_sweep"
 
     @property
     def engine_id(self) -> str:
         """Unique per firm account and market: the hedge registry's owner key."""
         acct = self.account_id if self.account_id is not None else (self.account_name or "-")
-        return f"{self.broker}:{acct}:{self.market}"
+        base = f"{self.broker}:{acct}:{self.market}"
+        return base if self.strategy == "ltf_sweep" else f"{base}:{self.strategy}"
 
     def best_day_cap(self) -> float | None:
         """Largest single day that does not push the profit target up."""
@@ -208,6 +219,7 @@ class Config:
             use_guard=_env("BRIDGE_USE_GUARD", "1") not in ("0", "false", "False"),
             scaling_plan=_env("BRIDGE_SCALING_PLAN", "0") not in ("0", "false", "False"),
             consistency=cons,
+            strategy=_strategy(_env("BRIDGE_STRATEGY", "ltf_sweep")),
             market=market,
             hedge_registry=_env("BRIDGE_HEDGE_REGISTRY", None),
             broker=broker,

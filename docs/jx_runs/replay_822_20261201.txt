@@ -1,0 +1,10 @@
+#822 executable replay: first-seen orders (5-minute steps, closed bars only) vs whole-day generator
+
+   silver_bullet    days 80, orders 68, identical 80 (100%) -> ok
+   turtle_soup      days 80, orders 29, identical 80 (100%) -> ok
+   ob_retest        days 80, orders 75, identical 80 (100%) -> ok
+   breaker_retest   days 80, orders 66, identical 80 (100%) -> ok
+   ote_retracement  days 80, orders 67, identical 17 (21%) -> FAILS GATE; differs: 2017-12-01 (full 1, live 6), 2016-06-13 (full 1, live 2), 2023-02-01 (full 1, live 3), 2019-08-22 (full 1, live 3), 2023-12-18 (full 1, live 6), 2019-11-20 (full 1, live 6)
+   sfp_reversal     days 80, orders 76, identical 80 (100%) -> ok
+
+VERDICT replay gate: FAIL for the strategies marked

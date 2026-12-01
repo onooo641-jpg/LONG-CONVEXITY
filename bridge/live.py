@@ -71,6 +71,7 @@ from .execute import BLOCKED, ERROR, Decision, clamp_note, place_sized
 from .guards import AccountState
 from .hedge import HedgeRegistry, HedgeRegistryError
 from .journal import DEFAULT_PATH, Journal
+from . import signals
 from .notify import Notifier
 from .topstepx import BrokerError, DryRunBroker, TopstepXBroker
 
@@ -190,6 +191,8 @@ class LiveEngine:
     #: Set by ``recover`` when the account holds something of ours on this contract that today's journal cannot explain.
     #: No new entry is sent while it is set: a second entry on top of an unknown position could double the risk.
     entries_blocked: bool = False
+    _history: pd.DataFrame | None = None
+    _history_for: pd.Timestamp | None = None
 
     def recover(self, now: pd.Timestamp) -> dict:
         """Rebuild today's memory after a restart, from the journal and the broker.
@@ -286,7 +289,22 @@ class LiveEngine:
         )
 
     def bars(self, now: pd.Timestamp) -> pd.DataFrame:
-        raw = self.broker.retrieve_bars(day_start(now), now)
+        start = day_start(now)
+        raw = self.broker.retrieve_bars(start, now)
+        days = signals.LOOKBACK_DAYS.get(self.cfg.strategy, 0)
+        if days:
+            # Earlier sessions do not change during the day: fetch them once, a day at a time (the bar endpoint caps
+            # one request at 2,000 one-minute bars).
+            if self._history is None or self._history_for != start:
+                parts = []
+                for k in range(days, 0, -1):
+                    a = start - pd.Timedelta(days=k)
+                    parts.append(self.broker.retrieve_bars(a, a + pd.Timedelta(days=1)))
+                hist = pd.concat([x for x in parts if not x.empty]) if any(not x.empty for x in parts) else raw.iloc[0:0]
+                self._history = hist[hist["ts"] < start] if not hist.empty else hist
+                self._history_for = start
+            if not self._history.empty:
+                raw = pd.concat([self._history, raw]).drop_duplicates("ts").sort_values("ts").reset_index(drop=True)
         return D.add_time_columns(raw) if not raw.empty else raw
 
     def stale_reason(self, bars: pd.DataFrame, now: pd.Timestamp) -> str | None:
@@ -341,7 +359,16 @@ class LiveEngine:
 
         if self.entries_blocked:
             return []
-        orders = generate_orders(bars, LIVE_CONFIG)
+        orders = signals.orders(self.cfg.strategy, bars, now)
+        if self.cfg.strategy != "ltf_sweep" and not orders.empty:
+            # The own models see several days of history: only today's setups, and only ones still open.
+            today = bars["trading_date"].iloc[-1]
+            orders = orders[(pd.to_datetime(orders["trading_date"]).dt.date == pd.Timestamp(today).date())
+                            & (orders["expires_at"] > now)]
+            if self.handled:
+                # One setup a day (every own model trades at most once a day). A model that re-dates a setup as bars
+                # arrive would otherwise send it again under a new key.
+                orders = orders.iloc[0:0]
         out = []
         for row in orders.itertuples():
             key = order_key(row)
