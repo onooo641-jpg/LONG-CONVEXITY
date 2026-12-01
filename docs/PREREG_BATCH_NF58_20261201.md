@@ -86,3 +86,41 @@ pre-split share receives 1 post-split share, worth about the split ratio times t
 - top event < 30% of profit.
 
 **Even a PASS needs a broker check before money:** one live 1-share test on a Malaysia-accessible broker, at about $1 of risk.
+
+## Addendum #810 (registered 2026-12-01, before its data is fetched): going-private odd-lot cash-outs (US)
+**Mechanism.** To deregister (fewer than 300 holders of record), a small US company does a reverse split, often followed by a
+forward split. Holders of fewer than N shares (e.g. 1,000) are cashed out at a stated price, frequently above market. Larger
+holders are unaffected.
+- **Who pays:** the issuer.
+- **Capacity:** at most N − 1 shares per holder, which keeps funds out.
+- **Fixed rule:** the cash-out price and threshold are in the filing.
+- **One identity, one account.** Shares held in street name: the broker passes the cash-out through, or not. This is checked
+  with the filings' own wording about street-name holders.
+
+**Decision-time table.**
+| Decision | Input | Known when |
+|---|---|---|
+| Select | Schedule 13E-3 (or a proxy / information statement) states a reverse(/forward) split with a cash price per pre-split share for holders below a threshold | filing day 0 |
+| Enter | buy (threshold − 1) shares, capped at **$5,000**, at the close of the first trading day after the filing; skip if that close ≥ the cash-out price | day 1 close |
+| Exit (outcome) | the cash-out price, paid at the effective date | completion |
+| Exit if abandoned | the close 5 trading days after the abandonment filing | when it happens |
+
+**Data.** EDGAR full-text search 2015–2026: forms SC 13E3, SC 13E3/A, DEF 14A, DEF 14C, PRE 14A, PRE 14C, containing "reverse
+stock split" with "cash" and "fractional"; snippets around the cash price and threshold; final amendments for completion or
+abandonment. Yahoo daily prices.
+
+**Payoff per deal:** shares × (cash-out price − day-1 close) − $2.
+- **Capital** is held from day 1 to the effective date. Holding time is reported; it is often 2–4 months.
+- **Return is also reported annualised on capital.** Deals with no completion record are reported separately: unknown is not a
+  win.
+
+**Stage 1 (pilot, kill only):** filings 2022-01..2026-10. KILL if the median deal ≤ $0, or the completion rate of resolved
+deals is < 70%.
+
+**Stage 2 (2015–2026), PASS needs all of:**
+- mean > $0 with t ≥ 2;
+- ≥ $3,000/yr;
+- no bad year (a year with ≥ 3 deals and a negative total);
+- top deal < 30% of profit.
+
+Then a forward paper log and a broker street-name check.

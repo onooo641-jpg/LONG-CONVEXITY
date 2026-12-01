@@ -2712,6 +2712,16 @@ def job_unf58rsplit():
 JOBS["unf58rsplit"] = job_unf58rsplit
 
 
+def job_unf58cashout():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf58cashout as _j
+    _j()
+
+
+JOBS["unf58cashout"] = job_unf58cashout
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
