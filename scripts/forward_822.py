@@ -26,13 +26,22 @@ from bridge.journal import Journal  # noqa: E402
 from bridge.live import LiveEngine  # noqa: E402
 from bridge.topstepx import DryRunBroker  # noqa: E402
 from ict import data as D  # noqa: E402
-from tests.test_live import cfg  # noqa: E402
+from bridge.config import Config  # noqa: E402
 
 NY = "America/New_York"
 URL = "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1m&range=7d"
 LOG = Path(__file__).resolve().parent.parent / "data" / "forward" / "own822_log.csv"
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
 MODELS = ("ltf_sweep",) + signals.OWN
+
+
+def cfg() -> Config:
+    """A dry-run Topstep-50K-shaped config (guards off), as scripts/prop_replay_20261201.py."""
+    return Config(username="u", api_key="k", base_url="http://example.invalid", account_id=1, contract_id="CON.F.US.MNQ.Z26",
+                  tick_size=0.25, point_value=2.0, webhook_secret="", live=False, live_data=False,
+                  cutoff_minute=15 * 60 + 30, flat_minute=16 * 60, max_bar_age_s=150.0, preset="Topstep 50K",
+                  account_start=50000.0, profit_target=3000.0, max_loss_limit=2000.0, daily_loss_limit=1000.0,
+                  max_contracts=50, safety_mult=1.5, use_guard=False, scaling_plan=False, consistency=0.55)
 
 
 def yahoo() -> pd.DataFrame:
