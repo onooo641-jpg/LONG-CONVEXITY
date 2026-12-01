@@ -22,3 +22,15 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
 
 ## BluSky (bluskytrading.com)
 6. Same as question 5.
+
+## Apex Trader Funding (apextraderfunding.com, read it in a browser: it blocks automated fetches)
+7. Up to 20 accounts and end-of-day drawdown since March 2026 (third-party): the largest capacity lever left, if it fits.
+   Check on Apex's own rules page:
+   - (a) Are fully automated strategies (a bot placing orders through NinjaTrader) allowed on evaluation and PA accounts?
+   - (b) Is Malaysia on its restricted-countries list?
+   - (c) Is a strategy written by another person allowed?
+   - If (a) and (b) are yes, tell Claude: the pricing model is ready.
+
+## Take Profit Trader (takeprofittrader.com)
+8. Its homepage (2026-12-01) lists EOD plans with "Copy Trading Allowed". Our list marks it as banning full bots (third-party
+   source). Ask: "Are fully automated strategies allowed on Test and PRO accounts?"

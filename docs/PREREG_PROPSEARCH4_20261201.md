@@ -95,3 +95,10 @@ Other firms on the plan:
 - **The Trading Pit:** Futures Instant says "Shared or mirrored trading between different users, or copying signals from an account
   that isn't yours, is strictly prohibited". Its general terms (6.8) let it act on a suspicion of cross-account copy trading. So TTP
   carries the same risk as Topstep if Jx and the friend both trade there.
+
+### Addendum (same day): Apex and Take Profit Trader
+- **Apex Trader Funding:** up to 20 accounts; EOD drawdown since March 2026 (third-party). Its official pages return 403 to the
+  Actions fetch (`data/public/apex_tpt_pages.json.gz`, 10 of 12 pages); not worked around.
+  - Bot policy and Malaysia status are unverified → support question 7 (Jx reads it in a browser).
+- **Take Profit Trader:** the homepage shows EOD plans with "Copy Trading Allowed"; the radar list has "banned_full_bots"
+  (third-party) → support question 8.
