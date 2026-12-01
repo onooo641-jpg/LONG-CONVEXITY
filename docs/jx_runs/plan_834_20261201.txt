@@ -1,0 +1,16 @@
+#834 own streams outside NY + friend at Topstep, vs PL4 (anti-hedge across all)
+  skipped, PL4: NQ:ASIA 0, NQ:LONDON 0, NQ:NY 2, ES:NY 17, ES:LONDON 0, friend 865
+  skipped, no-NY: NQ:ASIA 0, NQ:LONDON 0, ES:LONDON 0, friend 0
+
+  PL4: Lucid 5 own + Topstep 1 friend      $ 17,653/yr (cash $ 2,620) | holdout $ 18,775/yr | worst start dip $ -3,440
+  no-NY: Lucid 3 own + Topstep 1 friend    $ 12,500/yr (cash $ 3,020) | holdout $ 11,436/yr | worst start dip $ -4,214
+  n=1: PL4 stands
+
+  PL4: Lucid 5 own + Topstep 3 friend      $ 22,020/yr (cash $ 4,112) | holdout $ 26,766/yr | worst start dip $ -4,596
+  no-NY: Lucid 3 own + Topstep 3 friend    $ 24,797/yr (cash $ 4,894) | holdout $ 26,070/yr | worst start dip $ -9,918
+  n=3: PL4 stands
+
+  PL4: Lucid 5 own + Topstep 5 friend      $ 26,386/yr (cash $ 6,280) | holdout $ 34,757/yr | worst start dip $ -6,866
+  no-NY: Lucid 3 own + Topstep 5 friend    $ 37,094/yr (cash $ 6,768) | holdout $ 40,704/yr | worst start dip $-15,622
+  n=5: NO-NY IS BETTER
+
