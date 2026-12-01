@@ -89,3 +89,35 @@ passed.**
 
 **Gate:** each selected strategy has ≥ 98% of its days identical. A strategy that fails is removed from P-own, and the
 registered P-own checks are re-run without it. #822 stays PASS only if they still hold.
+
+## Results (2026-12-01)
+- **Registered run** (`docs/jx_runs/own_portfolio_822_20261201.txt`, re-run identical):
+  - 6 strategies were selected on SEARCH.
+  - P-own on Lucid, 2021–26: $16,669/yr with $2,883 cash on hand. All five checks passed.
+  - or5_retest produced no fills: its entry sits above the close and needs its own execution settings. It was not selected, so
+    the result is unaffected. Noted, not fixed.
+- **Replay gate (addendum A)** (`docs/jx_runs/replay_822_20261201.txt`):
+  - silver_bullet, turtle_soup, ob_retest, breaker_retest and sfp_reversal: **100% of 80 days identical**.
+  - **ote_retracement: 21%.** It re-dates its setup as bars arrive (repaints), so it is removed.
+- **Checks re-run without it** (`docs/jx_runs/own_portfolio_822_gate_20261201.txt`): **PASS.**
+  - 5 accounts (= Lucid's per-household cap): $12,821/yr, $2,642 cash on hand, net per $ of cash 28.3 vs 26.6 for 5 × the
+    friend's strategy.
+  - HOLDOUT: $8,599/yr.
+- **Robustness** (`docs/jx_runs/own_portfolio_822_robust_20261201.txt`, 6-strategy set):
+  - Entries 1 or 3 minutes late give $17.0K and $18.0K a year.
+  - Every year 2021–26 is positive.
+  - Over the full 2016–26 period: $12.1K/yr; 2016 −$1.6K.
+  - **Coin-flip portfolio median: $29.8K/yr, 100% positive. The strategies earn less than random trades: the money is the
+    firm's structure, not the strategies.**
+- **Bridge:**
+  - `BRIDGE_STRATEGY=<name>` runs an own strategy (`bridge/signals.py`).
+  - Its 5-minute bars are built from the live 1-minute feed the same way the research data was.
+  - Only today's setups are sent, at most one a day.
+  - `tests/test_bridge_own_strategies.py`: the live engine sends exactly the generator's orders for all 5.
+
+**What this does and does not mean:**
+- 5 × the friend's strategy at Lucid earns more in dollars ($29K/yr). It needs 2.4× the cash and depends on Lucid accepting a
+  strategy from someone else (support question 3).
+- The own portfolio is Jx's alone. It avoids every shared-strategy and coordination clause, and Lucid's 5-account cap means
+  it does not stack on top of the friend's strategy at Lucid: **it is the fallback if Lucid says no.**
+- Next: a forward dry run of the 5 engines on the CrossTrade practice account (sim) before money.
