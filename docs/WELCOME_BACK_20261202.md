@@ -24,6 +24,11 @@
 - **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
   - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
 
+- **Tried and failed honestly (#830, #831):** trading 2–3 session streams on each account first looked like $24.7K and
+  $40.7K a year. Then I found my day-merge ignored Lucid's intraday limits. Corrected (stop for the day after the first loss),
+  both are worse than one stream per account, so the stacking figures are withdrawn. #829 (one trade per account a day) is
+  unaffected.
+
 ## 1. Honest headline
 - **The big idea of the day failed after I caught my own modelling error.**
   - **#822** (the repo's own strategies, one per Lucid account) first passed at $12.8K/yr.
