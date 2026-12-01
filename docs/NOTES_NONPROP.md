@@ -819,3 +819,15 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **HL, by year:** positive, but shrinking: $12.7K, $6.9K, $3.4K.
 - **Result:** every own-capital wick-bid edge is now forward test only. `docs/jx_runs/durability_520_20261201.txt`
   (re-run identical).
+
+## 2026-12-01 — why #522 fades: structural decay, not the bear market (#800 FAIL)
+`docs/PREREG_522_REGIME_20261201.md`, `docs/jx_runs/regime_522_20261201.txt` (re-run identical).
+- **By regime:** bull is strong everywhere (+8.4% to +12.6%/fill) and bear is positive (+4.5% to +7.0%). **Flat markets lose**
+  (Binance −1.55%, HL −0.39%).
+- **The damage is concentrated in crash events inside sideways markets:** 2022 H2 −14.8%/fill (FTX period); 2025 H2 −6.4%,
+  with median depth 47–60% through the bid.
+- **Structural decay, Binance perps non-bear:** fill rate 12.2 → 6.2 per 1,000 coin-days; mean +5.27% → +0.36% (2020–24 vs
+  2025–26). On HL the fill rate is about a fifth of 2024 H1.
+- **#800 bear filter: FAIL** at Stage 2 (Binance 2022 still bad; start risk 1 in 10 −$21K; 2025–26 −$13.5K).
+- **Answer to "will it come back":** a strong bull run brings it back for a while. The trend underneath is fewer and shallower
+  wicks with smaller bounces, which no market cycle repairs. No money; forward test only.

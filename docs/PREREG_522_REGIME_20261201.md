@@ -55,3 +55,35 @@ Both, one or neither can hold. All are reported.
 ```
 uv run python -m scripts.regime_522_20261201 | tee docs/jx_runs/regime_522_20261201.txt
 ```
+
+## Result (2026-12-01, `docs/jx_runs/regime_522_20261201.txt`, re-run identical)
+**A1, regime: NOT the explanation.** Bear markets are not where #522 loses.
+
+| Path | Bull | Flat | Bear |
+|---|---|---|---|
+| Binance perps | +8.40% (2,353 fills) | **−1.55%** (2,459) | +4.49% (932) |
+| Spot 2018–19 | +12.62% | +0.97% | +6.98% |
+| HL | +10.80% | **−0.39%** | +6.78% |
+
+- Bear is the worst regime on 0 of 3 paths. The losses sit in **sideways ("flat") markets**.
+- The worst stretches are single crash events inside flat markets:
+  - 2022 H2 (FTX period): −14.8%/fill;
+  - 2025 H2: −6.4%/fill, median depth through the bid 47–60%. One cascade went far through every bid.
+
+**A2, structural decay: YES** (Binance perps, non-bear days).
+- **Fill rate:** 12.2 per 1,000 eligible coin-days in 2020–24, 6.2 in 2025–26.
+- **Mean per fill:** +5.27% in 2020–24, +0.36% in 2025–26.
+- **Half-year slope:** −0.58%.
+- **HL:** the fill rate falls from 16.8 (2024 H1) to about 3 (2026); slope −1.69% per half-year.
+
+**Part B, #800 bear filter:** Stage 1 on spot passed (filtered +4.94%, n 390). **Stage 2 FAIL:**
+- Binance 2022 is still a bad year (−13.56%);
+- start risk 1 in 10 −$21,355, worst −$31,746;
+- Binance 2025–26 together −$13,545.
+
+The filter removes the regime where #522 does fine.
+
+**Reading for Jx:** the fade is mostly structural: fewer wicks and a smaller edge per wick, plus occasional crash events that blow
+through every bid. A broad market recovery is not a reliable fix. Strong bull stretches (2024 H1, 2025 H1) still pay well, but
+the underlying trend is down.
+- **Not tested, and not to be tested from this data:** a "flat-market filter". It would be designed on the result just seen.

@@ -1,0 +1,56 @@
+PART A1: #522 (harsh) by regime of the previous close (BTC 90-day: bull > +20%, bear < -20%)
+
+Binance perps 2020-01-01..2026-10-31: fills 5768
+   bull: fills  2353, mean +8.40% (t 27.34), P&L $41,864 over 901 days ($16,971 per regime-year)
+   flat: fills  2459, mean -1.55% (t -2.98), P&L $-17,164 over 1093 days ($-5,736 per regime-year)
+   bear: fills   932, mean +4.49% (t 5.28), P&L $3,045 over 411 days ($2,706 per regime-year)
+   n/a : fills    24, mean +3.98% (t 0.73), P&L $2,490 over 60 days ($15,159 per regime-year)
+
+Binance spot (held out) 2018-01-01..2019-12-31: fills 525
+   bull: fills   133, mean +12.62% (t 7.03), P&L $20,384 over 210 days ($35,453 per regime-year)
+   flat: fills   257, mean +0.97% (t 1.21), P&L $7,564 over 249 days ($11,095 per regime-year)
+   bear: fills   135, mean +6.98% (t 6.52), P&L $12,533 over 271 days ($16,892 per regime-year)
+
+Hyperliquid 2024-02-01..2026-10-31: fills 1106
+   bull: fills   552, mean +10.80% (t 15.11), P&L $14,084 over 332 days ($15,494 per regime-year)
+   flat: fills   453, mean -0.39% (t -0.41), P&L $5,522 over 547 days ($3,687 per regime-year)
+   bear: fills   101, mean +6.78% (t 4.18), P&L $5,363 over 125 days ($15,672 per regime-year)
+
+A1 reading: bear is the worst regime on 0 of 3 paths; Binance perps bear +4.49%, bull +8.40%, flat -1.55% -> REGIME EXPLAINS IT: NO
+
+PART A2: non-bear days only, by half-year (structural decay?)
+
+Binance perps:
+   2020H1: fills   33, per 1,000 eligible coin-days  11.7, mean +4.65%, median depth 23.5%, P&L $3,358
+   2020H2: fills   89, per 1,000 eligible coin-days  10.0, mean +11.47%, median depth 6.3%, P&L $7,123
+   2021H1: fills  281, per 1,000 eligible coin-days  22.0, mean +11.76%, median depth 14.4%, P&L $13,306
+   2021H2: fills  293, per 1,000 eligible coin-days  16.2, mean +7.13%, median depth 14.8%, P&L $5,919
+   2022H1: fills   11, per 1,000 eligible coin-days   1.2, mean +10.78%, median depth 4.7%, P&L $1,779
+   2022H2: fills  209, per 1,000 eligible coin-days  14.1, mean -14.84%, median depth 11.8%, P&L $-3,532
+   2023H1: fills  278, per 1,000 eligible coin-days   9.0, mean +0.57%, median depth 9.1%, P&L $1,100
+   2023H2: fills  393, per 1,000 eligible coin-days  10.1, mean +4.28%, median depth 6.6%, P&L $1,211
+   2024H1: fills  913, per 1,000 eligible coin-days  18.8, mean +8.05%, median depth 7.1%, P&L $7,994
+   2024H2: fills  419, per 1,000 eligible coin-days   7.7, mean +6.20%, median depth 8.2%, P&L $2,479
+   2025H1: fills  401, per 1,000 eligible coin-days   5.6, mean +13.54%, median depth 7.1%, P&L $7,987
+   2025H2: fills  718, per 1,000 eligible coin-days   8.8, mean -6.38%, median depth 46.7%, P&L $-1,042
+   2026H1: fills  353, per 1,000 eligible coin-days   5.4, mean -2.19%, median depth 7.3%, P&L $-14,453
+   2026H2: fills  445, per 1,000 eligible coin-days   4.9, mean +1.40%, median depth 7.7%, P&L $-6,037
+   slope of the half-year mean: -0.575% per half-year
+   2020-24 non-bear: mean +5.27%, rate 12.2; 2025-26: mean +0.36%, rate 6.2 -> STRUCTURAL DECAY: YES
+
+Hyperliquid:
+   2024H1: fills  332, per 1,000 eligible coin-days  16.8, mean +9.15%, median depth 7.0%, P&L $10,773
+   2024H2: fills  178, per 1,000 eligible coin-days   6.8, mean +7.78%, median depth 7.7%, P&L $3,043
+   2025H1: fills  161, per 1,000 eligible coin-days   5.4, mean +15.34%, median depth 6.8%, P&L $2,755
+   2025H2: fills  221, per 1,000 eligible coin-days   7.9, mean -6.80%, median depth 60.2%, P&L $1,244
+   2026H1: fills   51, per 1,000 eligible coin-days   2.8, mean -0.32%, median depth 4.0%, P&L $-259
+   2026H2: fills   62, per 1,000 eligible coin-days   3.1, mean +6.65%, median depth 5.4%, P&L $2,049
+   slope of the half-year mean: -1.685% per half-year
+
+PART B: #800 = #522 with no bids while the regime is bear
+Stage 1 (spot 2018-19, unseen): unfiltered mean +5.46% (n 525); filtered mean +4.94% (n 390); by year 2018 +6.30% (178), 2019 +3.79% (212)
+   Binance perps: filtered $3,979/yr (unfiltered $4,425/yr), fills 4836, mean +3.32%; by year 2020 +9.62% (122), 2021 +9.40% (574), 2022 -13.56% (220), 2023 +2.74% (671), 2024 +7.47% (1332), 2025 +0.76% (1119), 2026 -0.19% (798); bad years [2022]
+      start risk: 1-in-10 deepest $-21,355, worst $-31,746, 12-month losing 26%; 2025-26 together $-13,545
+   Binance spot (held out): filtered $13,983/yr (unfiltered $20,254/yr), fills 390, mean +4.94%; by year 2018 +6.30% (178), 2019 +3.79% (212); bad years none
+   Hyperliquid: filtered $7,132/yr (unfiltered $9,084/yr), fills 1005, mean +5.76%; by year 2024 +8.67% (510), 2025 +2.53% (382), 2026 +3.50% (113); bad years none
+VERDICT #800 FAIL: bad years on Binance perps [2022]; start risk 1-in-10 $-21,355 / worst $-31,746; Binance 2025-26 $-13,545
