@@ -34,3 +34,15 @@ Jx allows it, the sweep runs when a session is asked to do it.
 - **Anthropic IPO** (S-1 reported filed 2026-10-26; pre-IPO perps on HL, Binance and Coinbase) → #815 is closed for Jx (no IPO
   access). Recorded as context.
 - **Built this week:** nothing new. The Tiingo data for #810/#814 is still downloading (paced).
+
+### 2026-12-01 (afternoon, from official prop pages)
+- **Topstep Perps (planned):** Topstep's footer says "TopstepTrader plans to offer simulated trading of perpetual futures
+  contracts"; "Topstep Perps" is already in the site navigation.
+  - Why it matters: coin-flip trades earn money under Topstep's rules (median $7,699 on NQ, 78% positive). So the payout comes
+    from the rules, not the strategy, and a crypto-perps evaluation with the same economics could be priced the same way.
+  - A 24/7 market also means more trading days per month.
+  - **Trigger:** when its rules page appears, price it with `backtest/recycle.py`, using coin flips on BTC/ETH perp candles
+    (Hyperliquid data already in `data/public/`) and the friend's trade sizes. Bot policy and Malaysia access are Stage 0. The
+    promo watch fetches topstep.com daily, so a launch shows up there.
+- **Goat Funded Futures** also lists "Perps" and "Predictions" products (60% off, code CYBERMONDAY60, on its homepage
+  2026-12-01). Not usable: it bans strategies shared with another person (prop search 4).
