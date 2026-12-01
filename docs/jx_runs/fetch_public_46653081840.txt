@@ -1,0 +1,3 @@
+=== uapexrules
+  wrote apex_tpt_pages.json.gz: 12 pages, 1 ok
+=== uapexrules done in 6s  ok 0 fail 0
