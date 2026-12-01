@@ -133,3 +133,14 @@ This is **not a re-tune of v2.** It is a different rule that was registered and 
   - The script now also prints two **executable** figures: #522 alone, and both rules with every lot kept.
   - **Go-live gate, registered now before any forward fill is scored:** #522 alone ≥ **30 fills and mean ≥ +1.0%**, on the
     radar's harsh terms.
+
+## Addendum v3b (registered 2026-12-01, before running): restate start risk and the cash plan with #522 only
+- **Same scripts, methods and rules** (`docs/PREREG_529_START_RISK_20261129.md`, `docs/PREREG_CASHPLAN_20261130.md`). The only
+  change is the book: `--rule522` uses the #522 fills alone instead of the #389/#522 merge.
+- **Reserve rule, unchanged:** the 1-in-10 deepest loss on the Binance path. The cash plan's set-aside rule is unchanged too.
+- **Recorded either way:** these replace the merged-book figures in `docs/START_HERE.md` and `docs/EDGES_PASSED.md`.
+
+```
+uv run python -m scripts.start_risk_529_20261129 --rule522 | tee docs/jx_runs/start_risk_529_522only_20261201.txt
+uv run python -m scripts.cashplan_20261130 --rule522 | tee docs/jx_runs/cashplan_522only_20261201.txt
+```

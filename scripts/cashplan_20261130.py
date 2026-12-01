@@ -4,6 +4,8 @@
 """
 from __future__ import annotations
 
+import sys
+
 import contextlib
 import dataclasses as dc
 import io
@@ -37,7 +39,10 @@ def main():
     lf_rules, lf_dll = R(lf, one_time_price=80.5, reset=80.0, monthly=0.0, realtime_mll=False), 1200.0
     WK.POT, WK.CAP_FILL = 5_000.0, 500.0
     bn = WK.load_hl("uncharted_389_binance_ohlc", "sym", ms=False)
-    f = D1.combined(R1._fills(bn, "389", D1.BN, 0.02, 3.0), R1._fills(bn, "522", D1.BN, 0.02, 3.0))
+    if "--rule522" in sys.argv:   # #522 alone (docs/PREREG_529_EXECUTOR_20261201.md v3b): no look-ahead merge
+        f = R1._fills(bn, "522", D1.BN, 0.02, 3.0)
+    else:
+        f = D1.combined(R1._fills(bn, "389", D1.BN, 0.02, 3.0), R1._fills(bn, "522", D1.BN, 0.02, 3.0))
     f = D1.pot(f[(f["day"] >= WK.T("2020-01-01")) & (f["day"] <= WK.T("2026-10-28"))].copy())
     w529 = f.groupby("day")["pnl"].sum()
     rows = []

@@ -4,6 +4,8 @@
 """
 from __future__ import annotations
 
+import sys
+
 import numpy as np
 import pandas as pd
 
@@ -16,7 +18,10 @@ T = WK.T
 
 
 def book(d, costs, lo, hi):
-    f = D1.combined(R1._fills(d, "389", costs, 0.02, 3.0), R1._fills(d, "522", costs, 0.02, 3.0))
+    if "--rule522" in sys.argv:   # #522 alone (docs/PREREG_529_EXECUTOR_20261201.md v3b): no look-ahead merge
+        f = R1._fills(d, "522", costs, 0.02, 3.0)
+    else:
+        f = D1.combined(R1._fills(d, "389", costs, 0.02, 3.0), R1._fills(d, "522", costs, 0.02, 3.0))
     f = D1.pot(f[(f["day"] >= lo) & (f["day"] <= hi)].copy())
     return f.groupby("day")["pnl"].sum().sort_index()
 
