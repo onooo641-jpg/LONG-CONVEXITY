@@ -39,6 +39,9 @@ ERROR_EVENTS = {
     "cancel_failed", "empty_unproven", "session_end_unproven", "exit_alert",
     "bracket_probe_refused", "bracket_probe_failed", "bracket_probe_query_failed",
     "exit_probe_refused", "exit_probe_failed", "exit_probe_query_failed",
+    # added 2026-12-01 with restart recovery and crash tolerance (bridge/live.py)
+    "tick_crash", "gave_up", "startup_found_open", "startup_check_failed", "place_outcome_unknown", "placed_unconfirmed",
+    "broker_error",
 }
 _SECRETISH = re.compile(r"bearer\s+\S|\"(api_?key|secret|password|token)\"\s*:", re.I)
 
