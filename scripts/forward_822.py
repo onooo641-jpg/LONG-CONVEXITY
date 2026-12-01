@@ -32,7 +32,7 @@ NY = "America/New_York"
 URL = "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1m&range=7d"
 LOG = Path(__file__).resolve().parent.parent / "data" / "forward" / "own822_log.csv"
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
-MODELS = ("ltf_sweep",) + signals.OWN
+MODELS = ("ltf_sweep",) + signals.OWN + signals.VARIANTS   # VARIANTS: #825 forward-only (1.0R targets)
 
 
 def cfg() -> Config:

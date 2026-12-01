@@ -16,11 +16,15 @@ from strategies.ltf_sweep import LTFSweepConfig, generate_orders
 #: The live ltf_sweep config (bridge/live.py explains the 0-bar session floor).
 LIVE_CONFIG = LTFSweepConfig(min_session_bars=0)
 OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_reversal")   # ote_retracement repaints (#822 replay gate)
-STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN})
+#: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.
+VARIANTS = tuple(f"{n}@1.0" for n in OWN)
+STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).
-LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 5 for n in OWN}}
+LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
+CONFIG_CLASS = {"silver_bullet": "SilverBulletConfig", "turtle_soup": "TurtleSoupConfig", "ob_retest": "OBRetestConfig",
+                "breaker_retest": "BreakerConfig", "sfp_reversal": "SFPConfig"}
 STEP_5M = pd.Timedelta("5min")
 
 
@@ -40,4 +44,13 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
     five = closed_5m(bars1m, now)
     if five.empty:
         return pd.DataFrame()
+    if "@" in strategy:
+        base, r = strategy.split("@")
+        module, _ = registry.STRATEGIES[base]
+        cls = getattr(module, CONFIG_CLASS[base])
+        extra = {"target_mode": "fixed_r"} if base == "turtle_soup" else {}
+        o = module.generate_orders(five, cls(target_r=float(r), **extra))
+        if not o.empty:
+            o["strategy"] = strategy
+        return o
     return registry.generate(strategy, five)
