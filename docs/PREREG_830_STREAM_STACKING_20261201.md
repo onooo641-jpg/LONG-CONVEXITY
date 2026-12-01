@@ -34,3 +34,13 @@ The replay gate carries over: the streams' orders are unchanged.
 ```
 uv run python -m scripts.stacking_830_20261201 | tee docs/jx_runs/stacking_830_20261201.txt
 ```
+
+## Mechanical addendum (2026-12-01, before any stacked result was printed)
+- `recycle()` refuses two trades on one day under an end-of-day loss limit ("cannot be walked trade by trade").
+- For an EOD model (`realtime_mll=False`, as LucidFlex), what the rules see is only each day's total: the EOD loss limit, the
+  40% largest-day rule, ≥ $150 winning days, and the payout share of the balance.
+- **So each account's trades are merged into one row per trading day:**
+  - gross and net summed;
+  - the worst open loss set to the sum of the day's worst open losses (conservative; not used by EOD models);
+  - exit time = the last exit.
+- This is exact for the EOD rules, not an approximation.
