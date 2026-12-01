@@ -1,0 +1,10 @@
+#838 one trade a day per account, first signal of two streams (LucidFlex 40% rule)
+
+trades a year per account: A1 150, A2 157, A3 201, A4 191, A5 153
+  touch    JUDGED   $ 15,276/yr | cash on hand $  4,406
+  touch    HOLDOUT  $ 15,573/yr | cash on hand $  3,230
+  through  JUDGED   $ 14,228/yr | cash on hand $  4,406
+  through  HOLDOUT  $ 15,320/yr | cash on hand $  4,406
+
+PASS checks: >= 1.15 x P5 NO, holdout > P5 yes, cash <= $10K yes, through > P5 through yes
+VERDICT #838 FAIL
