@@ -167,3 +167,18 @@ and run things there. This file carries the context between them.
    docs/HANDOFF_GO_LIVE_CROSSTRADE.md."
 
 **Local session, also:** tick the checklist in section 4 of this file as steps complete.
+
+## Phone alerts (added 2026-12-01, `bridge/notify.py`)
+- **What it does:** the live bot can push alerts to your phone through ntfy.sh (free, no account).
+  - It alerts on orders placed, flattens, broker errors, a stale data feed, any failed check, and an unproven session end.
+  - Alerts run on a background thread and can never stop the bot.
+  - The same problem alerts at most once per 10 minutes.
+- **Setup (one time, on the trading PC):**
+  1. Install the ntfy app on your phone.
+  2. Make a random topic:
+     `python -c "import secrets;print('jx-bot-'+secrets.token_hex(8))"`
+  3. Subscribe to that topic in the app.
+  4. Set it before starting the bot: in PowerShell, `$env:BRIDGE_NTFY_TOPIC="<topic>"`, or add it to the bot's `.env`.
+  5. Anyone who knows the topic can read the alerts, so keep it random.
+- **Not covered:** if the PC itself dies, nothing is sent. Check the app once a day; a session with no "session done" alert means
+  the bot did not finish.

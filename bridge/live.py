@@ -71,6 +71,7 @@ from .execute import BLOCKED, ERROR, Decision, clamp_note, place_sized
 from .guards import AccountState
 from .hedge import HedgeRegistry, HedgeRegistryError
 from .journal import DEFAULT_PATH, Journal
+from .notify import Notifier
 from .topstepx import BrokerError, DryRunBroker, TopstepXBroker
 
 
@@ -582,7 +583,7 @@ def main(argv=None) -> int:
 
     if args.exit_test:
         from .roundtrip import exit_probe
-        journal = Journal(args.journal)
+        journal = Journal(args.journal, notify=Notifier())
         broker = make_broker(cfg, live=True, journal=journal)
         broker.authenticate()
         ok = exit_probe(cfg, broker, journal)
@@ -592,7 +593,7 @@ def main(argv=None) -> int:
 
     if args.bracket_test:
         from .roundtrip import bracket_probe
-        journal = Journal(args.journal)
+        journal = Journal(args.journal, notify=Notifier())
         broker = make_broker(cfg, live=True, journal=journal)
         broker.authenticate()
         ok = bracket_probe(cfg, broker, journal)
@@ -602,7 +603,7 @@ def main(argv=None) -> int:
 
     if args.roundtrip:
         from .roundtrip import proof_path, prove
-        journal = Journal(args.journal)
+        journal = Journal(args.journal, notify=Notifier())
         broker = make_broker(cfg, live=True, journal=journal)
         broker.authenticate()
         ok = prove(cfg, broker, journal, path=proof_path(cfg))
@@ -611,7 +612,7 @@ def main(argv=None) -> int:
               "details in the journal")
         return 0 if ok else 1
 
-    journal = Journal(args.journal)
+    journal = Journal(args.journal, notify=Notifier())
     broker = make_broker(cfg, live=args.live, journal=journal)
     broker.authenticate()
 

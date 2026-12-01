@@ -23,9 +23,10 @@ DEFAULT_PATH = pathlib.Path("data/bridge_journal.jsonl")
 class Journal:
     """Writes one line per event. Safe to share across request threads."""
 
-    def __init__(self, path: pathlib.Path | str | None = DEFAULT_PATH) -> None:
+    def __init__(self, path: pathlib.Path | str | None = DEFAULT_PATH, notify=None) -> None:
         self.path = pathlib.Path(path) if path else None
         self._lock = threading.Lock()
+        self.notify = notify  # optional callable(row): phone alerts (bridge/notify.py); never allowed to raise
         if self.path:
             self.path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -37,6 +38,11 @@ class Journal:
             line = json.dumps(row, default=str, sort_keys=True)
             with self._lock, self.path.open("a", encoding="utf-8") as fh:
                 fh.write(line + "\n")
+        if self.notify is not None:
+            try:
+                self.notify(row)
+            except Exception:  # noqa: BLE001  an alert failure must never stop the bot
+                pass
         return row
 
     def read(self) -> list[dict]:

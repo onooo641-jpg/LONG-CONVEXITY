@@ -7,6 +7,7 @@
 - Topstep confirmed in writing: bots allowed in Combine/XFA, Malaysia eligible.
 - Live call-up risk is manageable at the official ~$40K-payout average (`docs/PREREG_TOPSTEP_CALLUP_20261129.md`).
 - Run one Topstep account at a time; any second account goes to Lucid.
+- **Rule risk found 2026-12-01 (Topstep's official Prohibited Conduct page):** "coordinated trading ... trade the same strategy simultaneously" with others is banned. So Jx and the friend must not both run the bot at Topstep, and nobody shares payouts. Topstep's "account stacking" ban (repeat MLL hits, switch accounts) could also be read against recycling. Send the questions in `docs/SUPPORT_QUESTIONS_20261201.md` before buying.
 - **Combined plan (Topstep + LucidFlex + #529 $5K):** (its #529 part used the merged book, which is slightly optimistic; see the 2026-12-01 correction) set aside about **$3K** cash ($2,500 plus $500 for CrossTrade), plus the $5K pot.
   - Worst start −$3.4K; 12-month median +$16.3K; 6% of starts losing (`docs/PREREG_CASHPLAN_20261130.md`).
 
