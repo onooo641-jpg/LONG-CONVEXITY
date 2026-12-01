@@ -77,3 +77,20 @@ uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826
   ~17 pt stops need ~26 micros and ~$32 a trade (median, cached trades).
 - **Test:** at each product's best k, the zero-edge study with a flat commission per trade of $15, $30, $50, $80 and $110,
   replacing the friend's. 200 runs, seed 1. Descriptive.
+
+### Addendum B result (re-run identical; `docs/jx_runs/zero_edge_826c_20261201.txt`)
+| Commission per trade | LucidFlex 40%, k 1.25 | LucidDaily, k 1.5 | Topstep, k 1.75 |
+|---|---|---|---|
+| $15 | $3,441 | $3,689 | $3,666 |
+| $30 | $2,839 | $3,224 | $3,043 |
+| $50 | $2,264 | $2,239 | $2,499 |
+| $80 | $1,627 | $1,537 | $1,610 |
+| $110 | $58 | $50 | $509 |
+
+(Per account per year.)
+
+**Reading: commission decides whether the subsidy exists.**
+- The own setups pay $80–110 a trade (5–7 pt stops, 65–87 micros), which is the second reason #822 and #824 failed. The first
+  was their shape.
+- **Design rule:** stop ≥ ~20 NQ points (≤ ~22 micros at $900 risk, ≤ ~$28 commission a trade). Target 1.25R (Lucid) or 1.75R
+  (Topstep). One trade a day.

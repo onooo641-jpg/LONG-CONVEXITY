@@ -1,0 +1,23 @@
+#826 addendum B: zero-edge payout vs commission per trade (friend's 2,185 trade dates)
+
+LucidFlex 50K, 40% rule, k = 1.25
+   $   15/trade: median $  37,267 ($ 3,441/yr) | positive 100%
+   $   30/trade: median $  30,744 ($ 2,839/yr) | positive 100%
+   $   50/trade: median $  24,524 ($ 2,264/yr) | positive 100%
+   $   80/trade: median $  17,620 ($ 1,627/yr) | positive  98%
+   $  110/trade: median $     626 ($    58/yr) | positive  55%
+
+LucidDaily $85.40, k = 1.5
+   $   15/trade: median $  39,955 ($ 3,689/yr) | positive 100%
+   $   30/trade: median $  34,921 ($ 3,224/yr) | positive 100%
+   $   50/trade: median $  24,250 ($ 2,239/yr) | positive  98%
+   $   80/trade: median $  16,641 ($ 1,537/yr) | positive  92%
+   $  110/trade: median $     536 ($    50/yr) | positive  52%
+
+Topstep 50K Consistency, k = 1.75
+   $   15/trade: median $  39,700 ($ 3,666/yr) | positive 100%
+   $   30/trade: median $  32,951 ($ 3,043/yr) | positive 100%
+   $   50/trade: median $  27,062 ($ 2,499/yr) | positive  99%
+   $   80/trade: median $  17,437 ($ 1,610/yr) | positive  92%
+   $  110/trade: median $   5,508 ($   509/yr) | positive  68%
+
