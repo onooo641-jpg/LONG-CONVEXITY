@@ -1,0 +1,13 @@
+#830 two session streams per Lucid account vs one (#829 P5); LucidFlex 40% rule
+
+trades a year per account: single NQ:ASIA 92, NQ:LONDON 127, NQ:NY 171, ES:NY 137, ES:LONDON 79
+                           stacked A1 150, A2 157, A3 201, A4 191, A5 153
+  P5 single  JUDGED   $ 14,951/yr | cash on hand $  2,885
+  P5 single  HOLDOUT  $ 14,875/yr | cash on hand $  2,884
+  P5 single  coin-flip median $13,006/yr
+  stacked    JUDGED   $ 10,419/yr | cash on hand $  6,394
+  stacked    HOLDOUT  $ 10,596/yr | cash on hand $  6,877
+  stacked    coin-flip median $19,411/yr
+
+PASS checks: stacked >= 1.25 x P5 NO, holdout stacked > P5 NO, cash <= $10K yes, coin flip stacked > P5 yes
+VERDICT #830 FAIL

@@ -31,3 +31,7 @@ uv run python -m scripts.stacking_831_20261201 | tee docs/jx_runs/stacking_831_2
 - The first #831 run printed PASS ($40,709/yr), but on the day-merge that overstates multi-trade days. It is withdrawn.
 - #831 is re-run with "stop for the day after the first losing trade" and judged against the corrected #830. The same four
   checks apply, with #830's corrected figures in place of $24,723 / $25,855 / $13,670.
+
+## Corrected result (2026-12-01): #831 FAIL (`docs/jx_runs/stacking_831_corrected_20261201.txt`)
+- $5,819/yr; cash on hand $13,682; holdout $2,299/yr; 1 minute late −$1,247/yr. Every check fails.
+- The first figure ($40.7K/yr) was the same day-merge artifact and is withdrawn.

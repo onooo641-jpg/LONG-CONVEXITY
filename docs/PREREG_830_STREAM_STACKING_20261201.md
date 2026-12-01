@@ -83,3 +83,11 @@ uv run python -m scripts.stacking_830_20261201 | tee docs/jx_runs/stacking_830_2
     exact for both the daily limit and the account limit.
 - **Re-judged with the same checks:** #830 against P5 (unchanged: one trade a day per account), #831 against the corrected
   #830.
+
+## Corrected result (2026-12-01): #830 FAIL (`docs/jx_runs/stacking_830_corrected_20261201.txt`)
+- **Stacked, with stop-after-first-loss:** $10,419/yr, cash $6,394 (holdout $10,596/yr), against P5's $14,951 / $2,885.
+  It fails "≥ 1.25 × P5" and "holdout > P5".
+- **Robustness** (`docs/jx_runs/stacking_830_robust_corrected_20261201.txt`): 1 minute late $3,379/yr; full 2016–26
+  $8,867/yr; worst start dip −$6,877.
+- **The first PASS ($24.7K/yr) was an artifact of the day-merge** and is withdrawn (ledger ST830 and ST830r superseded).
+- **#829's one stream per account is unaffected:** one trade a day, so no merge is involved.
