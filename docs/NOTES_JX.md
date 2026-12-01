@@ -1302,3 +1302,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - the engine now survives any unexpected tick error (`tick_crash`) and recovers its orders after a restart.
 - **Watch:** connection resets from CrossTrade on Jx's PC are frequent (31 in 30 minutes). If they continue after these
   fixes, check the PC's network or ask CrossTrade support.
+
+## 2026-12-01 — #840 reserve Combine at Topstep: FAIL
+- The idea: Topstep lets passed Combines wait for activation, so a second Combine could be ready the moment the friend's XFA ends.
+- Result: only +4% ($6,149 → $6,376/yr, 2021–26; holdout $7,317 → $8,022). The bar was +20%.
+- Why it works at Lucid (#839b, +28–35%) and not here: the friend's Topstep XFAs live long, so there is little waiting time to
+  remove. The piece model was also 3.8% off plain `recycle()` (bar 1%; the month rounding of the $49 subscription per piece),
+  a second reason it fails as registered.
+- Not worth a support question beyond Q13's remaining "is there a time limit to activate".

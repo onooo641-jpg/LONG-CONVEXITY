@@ -1,0 +1,7 @@
+#840 Topstep reserve Combine, friend's strategy, 1 account, Topstep 50K Consistency (real-time loss limit)
+
+  JUDGED   plain recycle net $   35,806 | pieces, plain billing $   34,442 | no reserve $  6,149/yr (cash $ 2,143) | WITH reserve $  6,376/yr (cash $ 2,633)
+  HOLDOUT  plain recycle net $   20,674 | pieces, plain billing $   20,025 | no reserve $  7,317/yr (cash $   937) | WITH reserve $  8,022/yr (cash $ 1,182)
+
+PASS checks: validation within 1% NO, >= 1.2 x no-reserve NO, holdout > no-reserve yes, cash <= $10K yes
+VERDICT #840 FAIL
