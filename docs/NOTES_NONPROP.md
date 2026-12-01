@@ -966,3 +966,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **#529 forward paper (from 2026-12-01):** no fills yet on day 1. The window runs to 2027-01-26.
 - **Radar 2026-12-01:** three push-triggered runs succeeded. The scheduled 02:41 run had not appeared by 17:00 UTC (GitHub
   delayed it on 11-30 too). No manual dispatch was needed.
+
+## 2026-12-01 (late) — #820 UniswapX shadow quoter, interim 37 orders
+- At a 3 bps margin: wins 43.2%, mean profit after the fill **−0.29 bps** over 16 wins.
+- At 1 bps: +1.68 bps over 23 wins. At 5 and 10 bps: about −12 and −11 bps (adverse selection: the orders it would win at a
+  wide margin are the ones that move against it).
+- Down from +10.9 bps at 22 orders. Not final (bar: 150 orders and 30 wins). Source: `data/uniswapx_shadow/uniswapx_shadow_summary.txt`.

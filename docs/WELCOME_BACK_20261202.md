@@ -116,6 +116,8 @@
 - **Topstep Perps** (crypto, planned): price it the day it launches.
 
 ## 4. Still running
-- **UniswapX shadow quoter (#820):** first session data around 15:40 UTC. Result: RESULT_820
+- **UniswapX shadow quoter (#820):** interim at 37 of 150 orders (21:12 UTC): at a 3 bps margin the shadow
+  quote would have won 43% of orders but lost 0.29 bps on average after the fill; only the 1 bps margin is positive (+1.68 bps).
+  Weaker than the first 22 orders. Still running; the verdict comes at 150 orders.
 - **NF40 Lighter market-making: FAIL** (session 2 went to −0.74 bps; it needed +0.5 in all three).
 - **Forward logs:** #822 (daily) and #804b (SEER tender).
