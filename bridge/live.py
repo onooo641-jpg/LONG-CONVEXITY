@@ -123,6 +123,13 @@ RETRY_AFTER_S = (3.0, 6.0)
 #: unattended position.
 CLEAN_CHECKS_REQUIRED = 2
 
+#: Journal events that mean a setup was dealt with and must not be sent again after a restart. A broker error is not
+#: one of them: that setup is retried, as it would be without a restart.
+#: Unexpected errors in a row before the loop cancels what is resting and stops (exit 1, so nothing shuts down).
+MAX_TICK_CRASHES = 10
+
+RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge"})
+
 
 def day_start(now: pd.Timestamp) -> pd.Timestamp:
     """18:00 ET on the evening this trading day began."""
@@ -179,6 +186,70 @@ class LiveEngine:
     _unproven_noted: bool = False
     #: Shared anti-hedge check across markets (bridge/hedge.py). None = off.
     hedge: HedgeRegistry | None = None
+    #: Set by ``recover`` when the account holds something of ours on this contract that today's journal cannot explain.
+    #: No new entry is sent while it is set: a second entry on top of an unknown position could double the risk.
+    entries_blocked: bool = False
+
+    def recover(self, now: pd.Timestamp) -> dict:
+        """Rebuild today's memory after a restart, from the journal and the broker.
+
+        The engine keeps ``handled`` and ``outstanding`` in memory. Without this, a crash and restart after the day's
+        entry was placed would send the same entry again (two positions, double the risk), and the deadline sweep
+        would not know the first order existed. Only rows from sessions on this account, contract and mode
+        (live / dry run), since today's session began, count.
+        """
+        start = day_start(now)
+        handled, outstanding, match = set(), {}, False
+        for r in self.journal.read():
+            ev = r.get("event")
+            if ev == "session_start":
+                match = (str(r.get("account_id")) == str(self.cfg.account_id)
+                         and r.get("account_name") == self.cfg.account_name
+                         and r.get("contract_id") == self.cfg.contract_id
+                         and bool(r.get("live")) == bool(self.cfg.live))
+                continue
+            try:
+                ts = pd.Timestamp(r.get("ts"))
+                ts = ts.tz_localize("UTC") if ts.tzinfo is None else ts
+            except (TypeError, ValueError):
+                continue
+            if not match or ts < start:
+                continue
+            key = r.get("key")
+            if not key:
+                continue
+            if ev in RECOVER_EVENTS:
+                handled.add(key)
+            if ev == "placed":
+                oid = (r.get("broker") or {}).get("orderId") if isinstance(r.get("broker"), dict) else None
+                if oid is not None:
+                    outstanding[key] = oid
+            elif ev in ("cancelled", "no_longer_resting"):
+                outstanding.pop(key, None)
+        self.handled |= handled
+        for k, v in outstanding.items():
+            self.outstanding.setdefault(k, v)
+
+        unknown = None
+        if not self.handled:
+            try:
+                unknown = len(self.ours(self.broker.open_positions())) + len(self.ours(self.broker.open_orders()))
+            except (BrokerError, KeyError, TypeError, ValueError) as exc:
+                self.journal.write("startup_check_failed", error=str(exc),
+                                   why="could not read positions/orders at start; trading continues as normal")
+            if unknown:
+                self.entries_blocked = True
+        row = {"handled": sorted(handled), "outstanding": {k: str(v) for k, v in outstanding.items()},
+               "unknown_open": unknown or 0, "entries_blocked": self.entries_blocked}
+        if handled or self.entries_blocked:
+            self.journal.write("recovered" if handled else "startup_found_open", at=now.isoformat(), **row)
+            if self.entries_blocked:
+                log.error("the account already holds %s order(s)/position(s) on %s that today's journal does not "
+                          "explain; sending no new entries today. Check the platform.", unknown, self.cfg.contract_id)
+            else:
+                log.warning("restart: %d setup(s) already handled today, %d order(s) outstanding; not resending",
+                            len(handled), len(outstanding))
+        return row
 
     def announce(self) -> dict:
         """Open the journal with what this run is, so the file can say so later.
@@ -265,6 +336,8 @@ class LiveEngine:
             log.warning("not trading: %s", stale)
             return []
 
+        if self.entries_blocked:
+            return []
         orders = generate_orders(bars, LIVE_CONFIG)
         out = []
         for row in orders.itertuples():
@@ -489,13 +562,33 @@ def run(engine: LiveEngine, *, sleep=time.sleep, now=None) -> None:
     """Poll once a minute until the cutoff. Interruptible with Ctrl-C."""
     clock = now or (lambda: pd.Timestamp.now(tz="UTC"))
     retries = 0
+    crashes = 0
     while not engine.closed:
         started = clock()
         try:
             engine.tick(started)
+            crashes = 0
         except BrokerError as exc:
             engine.journal.write("tick_error", error=str(exc), at=started.isoformat())
             log.error("tick failed: %s", exc)
+        except Exception as exc:  # noqa: BLE001
+            # Anything else used to end the process mid-session, leaving an entry resting past the deadline and no
+            # flatten at the close. Record it, re-read today's journal so nothing is sent twice, and carry on.
+            crashes += 1
+            engine.journal.write("tick_crash", error=f"{type(exc).__name__}: {exc}", at=started.isoformat(), n=crashes)
+            log.exception("unexpected error in tick %d", crashes)
+            try:
+                engine.recover(started)
+            except Exception:  # noqa: BLE001
+                pass
+            if crashes >= MAX_TICK_CRASHES:
+                engine.journal.write("gave_up", at=started.isoformat(),
+                                     why=f"{crashes} ticks in a row failed; cancelling what is resting and stopping")
+                try:
+                    engine.close_out(started)
+                except Exception:  # noqa: BLE001
+                    log.exception("cancel sweep failed while giving up")
+                break
         if engine.closed:
             break
 
@@ -627,6 +720,7 @@ def main(argv=None) -> int:
                         risk_usd=args.risk, empty_proven=proven,
                         hedge=HedgeRegistry(cfg.hedge_registry) if cfg.hedge_registry else None)
     engine.announce()
+    engine.recover(pd.Timestamp.now(tz="UTC"))
     log.info("%s | %s | contract %s | risk $%.0f/trade | entries until %02d:%02d ET, "
              "flat %02d:%02d, exits when nothing is left open",
              "LIVE" if args.live else "dry run", cfg.preset, cfg.contract_id,

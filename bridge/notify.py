@@ -19,11 +19,16 @@ REPEAT_S = 600
 
 # event -> (priority 1-5, short title). Anything ending in "_failed" or "_error" is also alerted at priority 4.
 EVENTS = {
+    "session_start": (2, "bot started"),
+    "recovered": (4, "restarted mid-session: today's orders recovered, not resent"),
+    "startup_found_open": (5, "UNKNOWN open order/position at start: no entries today, check the platform"),
     "placed": (3, "order placed"),
     "flattened": (3, "position flattened"),
     "session_done": (2, "session done"),
     "broker_error": (5, "BROKER ERROR"),
     "tick_error": (4, "tick error"),
+    "tick_crash": (5, "unexpected error in the bot (it carries on)"),
+    "gave_up": (5, "BOT STOPPED after repeated errors: check the platform now"),
     "stale_feed": (4, "stale data feed: not trading"),
     "flatten_check_failed": (5, "positions unreadable: flattening blind"),
     "flatten_failed": (5, "FLATTEN FAILED: check the account now"),

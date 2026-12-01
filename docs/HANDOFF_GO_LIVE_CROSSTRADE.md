@@ -182,3 +182,18 @@ and run things there. This file carries the context between them.
   5. Anyone who knows the topic can read the alerts, so keep it random.
 - **Not covered:** if the PC itself dies, nothing is sent. Check the app once a day; a session with no "session done" alert means
   the bot did not finish.
+
+## Restart and crash safety (added 2026-12-01, `bridge/live.py`)
+- **Restart mid-session:** on start the bot reads today's journal for the same account, contract and mode.
+  - Setups already placed, skipped or blocked are not sent again.
+  - Orders it placed earlier are still cancelled at the entry deadline.
+  - Before this, a restart after the entry would have sent the same entry a second time: two positions, double the risk.
+- **Unknown position at start:** if the account already holds an order or position on the contract that today's journal can't
+  explain, the bot sends no new entries that day. It journals `startup_found_open` and alerts your phone. It still flattens at
+  the close.
+- **Unexpected error in one minute's work:** the bot records `tick_crash`, re-reads the journal and carries on.
+  - After 10 errors in a row it cancels what is resting, journals `gave_up`, alerts and exits 1.
+  - Before this, any unexpected error ended the process mid-session, so an entry could rest past the deadline and nothing would
+    flatten at the close.
+- Tests: `tests/test_live.py` (restart, deadline after restart, other-account rows ignored, unknown position, crash
+  tolerance).

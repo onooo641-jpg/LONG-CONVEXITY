@@ -701,3 +701,121 @@ def test_a_placed_order_records_its_timing(day, tmp_path):
     assert len(rows) == 1
     r = rows[0]
     assert r["key"].startswith(r["valid_from"]) and isinstance(r["latency_s"], float)
+
+
+# --------------------------------------------------------------------------
+# restart in the middle of a session (bridge/live.py LiveEngine.recover)
+
+def _restart(day, journal, **over):
+    eng = engine(day, **over)
+    eng.journal = journal
+    eng.announce()
+    return eng
+
+
+@needs_data
+def test_a_restart_after_the_entry_never_sends_it_twice(day, tmp_path):
+    journal = Journal(tmp_path / "j.jsonl")
+    first = _restart(day, journal)
+    for minute in pd.date_range(et("09:30"), et("09:58"), freq="1min"):
+        first.tick(minute)
+    assert len(first.broker.sent) == 1
+    (key, oid), = first.outstanding.items()
+
+    second = _restart(day, journal)                 # the process died and came back
+    row = second.recover(et("09:59"))
+    assert row["handled"] == [key]
+    assert second.outstanding == {key: oid}
+    for minute in pd.date_range(et("09:59"), et("10:30"), freq="1min"):
+        second.tick(minute)
+    assert second.broker.sent == [], "the recovered setup was sent a second time"
+    assert "recovered" in [r["event"] for r in journal.read()]
+
+
+@needs_data
+def test_a_restart_still_cancels_the_first_runs_order_at_the_deadline(day, tmp_path):
+    journal = Journal(tmp_path / "j.jsonl")
+    first = _restart(day, journal, cutoff_minute=EARLY)
+    for minute in pd.date_range(et("09:30"), et("09:58"), freq="1min"):
+        first.tick(minute)
+    (oid,) = first.outstanding.values()
+
+    second = _restart(day, journal, cutoff_minute=EARLY)
+    second.broker.sent = list(first.broker.sent)     # same account: the order is still resting there
+    second.recover(et("09:59"))
+    second.tick(et("10:00"))
+    assert oid in second.broker.cancelled
+
+
+def test_rows_from_another_account_or_yesterday_are_ignored(tmp_path):
+    import json
+    conf = cfg()
+    journal = Journal(tmp_path / "j.jsonl")
+    rows = [
+        {"ts": "2026-08-31T13:00:00+00:00", "event": "session_start", "account_id": 1, "account_name": conf.account_name,
+         "contract_id": conf.contract_id, "live": False},
+        {"ts": "2026-08-31T14:00:00+00:00", "event": "placed", "key": "yesterday|sell", "broker": {"orderId": -1}},
+        {"ts": "2026-09-01T13:00:00+00:00", "event": "session_start", "account_id": 2, "account_name": conf.account_name,
+         "contract_id": conf.contract_id, "live": False},
+        {"ts": "2026-09-01T14:00:00+00:00", "event": "placed", "key": "other-account|sell", "broker": {"orderId": -1}},
+    ]
+    journal.path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+    eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf), journal=journal, risk_usd=1000.0)
+    row = eng.recover(et("09:59"))
+    assert row["handled"] == [] and eng.handled == set() and not eng.entries_blocked
+
+
+def test_an_unknown_open_position_at_start_blocks_new_entries(tmp_path):
+    conf = cfg()
+    broker = DryRunBroker(conf)
+    broker.position_size = 2
+    journal = Journal(tmp_path / "j.jsonl")
+    eng = LiveEngine(cfg=conf, broker=broker, journal=journal, risk_usd=1000.0)
+    eng.recover(et("09:40"))
+    assert eng.entries_blocked
+    assert "startup_found_open" in [r["event"] for r in journal.read()]
+
+
+def test_a_clean_start_changes_nothing(tmp_path):
+    conf = cfg()
+    journal = Journal(tmp_path / "j.jsonl")
+    eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf), journal=journal, risk_usd=1000.0)
+    eng.recover(et("09:40"))
+    assert not eng.entries_blocked and eng.handled == set() and journal.read() == []
+
+
+def test_an_unexpected_error_in_one_tick_does_not_end_the_session(tmp_path):
+    conf = cfg()
+    journal = Journal(tmp_path / "j.jsonl")
+    eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf), journal=journal, risk_usd=1000.0)
+    calls = {"n": 0}
+
+    def tick(now):
+        calls["n"] += 1
+        if calls["n"] <= 2:
+            raise KeyError("odd bar payload")
+        eng.closed = True
+        return []
+    eng.tick = tick
+    t = [et("09:40")]
+    run(eng, sleep=lambda s: t.__setitem__(0, t[0] + pd.Timedelta(seconds=max(s, 1))), now=lambda: t[0])
+    assert calls["n"] == 3
+    assert [r["event"] for r in journal.read()].count("tick_crash") == 2
+
+
+def test_repeated_errors_cancel_what_is_resting_and_stop(tmp_path):
+    import bridge.live as L
+    conf = cfg()
+    journal = Journal(tmp_path / "j.jsonl")
+    eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf), journal=journal, risk_usd=1000.0)
+    eng.outstanding = {"k|sell": -1}
+    eng.broker.sent = [{}]
+
+    def tick(now):
+        raise RuntimeError("boom")
+    eng.tick = tick
+    t = [et("09:40")]
+    run(eng, sleep=lambda s: t.__setitem__(0, t[0] + pd.Timedelta(seconds=max(s, 1))), now=lambda: t[0])
+    events = [r["event"] for r in journal.read()]
+    assert events.count("tick_crash") == L.MAX_TICK_CRASHES and "gave_up" in events
+    assert -1 in eng.broker.cancelled and not eng.finished_clean
