@@ -1,2 +1,2 @@
-# Search gate G6 probe: Stooq delisted US history (for #814/#810/#811)
-ugate814probe
+# Gate G6 probe #814 from filings only (prices disclosed in proxies)
+ugate814b

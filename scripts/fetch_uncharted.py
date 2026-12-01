@@ -6348,3 +6348,39 @@ def job_ugate814probe():
             out[f"{t} {host}"] = {"note": note, "status": st, "rows": max(len(lines) - 1, 0), "first": lines[1][:60] if len(lines) > 1 else None,
                                  "last": lines[-1][:60] if len(lines) > 1 else None, "head": txt[:120]}
     save("gate814_probe.json", out)
+
+
+def job_ugate814b():
+    """Gate G6 probe for #814 from filings only: for 25 going-private companies (13E-3), list all filings via the submissions
+    API and keep price-disclosure snippets (latest practicable date close, unaffected price, cash price, completion/termination)."""
+    import gzip
+    f = pd.read_parquet(OUT / "nf58_gpmerge_filings.parquet")
+    ciks = sorted(f.loc[f["form"] == "SC 13E3", "cik"].unique())
+    rng = np.random.default_rng(1)
+    pick = [int(c) for c in rng.choice(ciks, size=min(25, len(ciks)), replace=False)]
+    out = {}
+    key = (r"closing (sale )?price|last reported sale|latest practicable|unaffected|per share in cash|merger consideration|"
+           r"completed|consummat|terminat|ceased trading|delist")
+    for cik in pick:
+        st, sub = _sec(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+        if not isinstance(sub, dict):
+            out[cik] = {"status": st}
+            continue
+        rec = sub.get("filings", {}).get("recent", {})
+        rows = list(zip(rec.get("form", []), rec.get("filingDate", []), rec.get("accessionNumber", []), rec.get("primaryDocument", [])))
+        want = [r for r in rows if r[0] in ("SC 13E3", "SC 13E3/A", "PREM14A", "DEFM14A", "PREM14C", "DEFM14C", "8-K", "15-12G",
+                                            "25-NSE", "S-8 POS")]
+        f13 = [r for r in rows if r[0] == "SC 13E3"]
+        if f13:
+            d0 = pd.Timestamp(min(r[1] for r in f13))
+            want = [r for r in want if d0 - pd.Timedelta(days=60) <= pd.Timestamp(r[1]) <= d0 + pd.Timedelta(days=420)]
+        docs = []
+        for form, fd, acc, doc in want[:30]:
+            if form in ("8-K",) and len(docs) > 20:
+                continue
+            st2, d = _sec(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}")
+            txt = _text(d if isinstance(d, str) else "")
+            docs.append({"form": form, "date": fd, "s": _snips(txt, key, width=220, cap=25)})
+        out[cik] = {"name": sub.get("name"), "tickers": sub.get("tickers"), "exchanges": sub.get("exchanges"), "docs": docs}
+    (OUT / "gate814b_probe.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote gate814b_probe.json.gz: {len(out)} companies", flush=True)
