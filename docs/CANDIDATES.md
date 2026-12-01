@@ -346,6 +346,10 @@ risk, 5m signals and 1m fills.
 | 801–803 | Batch NF57: capped-downside structures beyond futures prop (sponsored trading competitions, loss-absorbing bonuses, refund-protected token sales) | `docs/PREREG_BATCH_NF57_20261201.md` | registered; Stage 0 running | — |
 | 804 | Batch NF58: US odd-lot tender offers (re-opens parked #326; buy 99 shares day after SC TO-I, tender) | `docs/PREREG_BATCH_NF58_20261201.md` | registered; fetch via Actions | — |
 | 805 | Batch NF58: US reverse-split round-up (1 share before a round-up reverse split) | `docs/PREREG_BATCH_NF58_20261201.md` addendum | registered; fetch via Actions | — |
+| 806 | Bursa dividend reinvestment plans (DRP) at up to 10% discount | desk 2026-12-01 | dismissed: gain ≈ dividend × discount ≈ 0.3% per event, below the 0.5% round trip and the stock risk of holding over the ex-date | — |
+| 807 | Market-making Luno MYR crypto pairs | desk 2026-12-01 | dismissed: #51 found 1-tick spreads on Luno MYR pairs (nothing to capture) | — |
+| 808 | Bursa odd-lot board discount (buy odd lots, assemble board lots, sell on the main board) | desk 2026-12-01 | parked: no free historical odd-lot price data; RM8+ minimum brokerage per trade eats most of the discount on small lots | — |
+| 809 | Australian share purchase plans (SPP discounts, capped per holder) | desk 2026-12-01 | dismissed: eligibility usually AU/NZ addresses only; record date precedes announcement | — |
 | 771 | Batch R10 (robustness): minute-level reality of 400 sampled #529 dYdX fills (dYdX indexer 1MIN) | `docs/PREREG_BATCH_R10_20261129.md` | **FILLS ARE REAL**: 83% with ≥ 10× size traded at/below bid (median 177 min through); real fills +8.03% (t 3.21); scaled ≈ $19.6K/yr harsh; capacity limited (median $2.8K at the bid) |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
