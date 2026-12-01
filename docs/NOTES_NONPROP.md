@@ -883,3 +883,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Search status:** with the "data must survive the event" rule, the open space is continuously traded instruments. The
   candidates list shows those were covered heavily in #100–#800. New registrations need a mechanism not on the list and data
   checked first.
+
+## 2026-12-01 — Jx's answers close #815 and park #814/#810/#811
+- **#815 hedged IPO allocations: KILL (access).** No Sophisticated Investor status, no IBKR US-IPO access.
+  The n=2 history was large (SpaceX +28%, Cerebras +56% locked at allocation), but it is unreachable.
+- **#814, #810, #811 parked:** Jx declines a data account. Free sources drop delisted stocks, and SEC filings disclose a
+  tradable price in only 40% of deals (mostly the large ones).
+- **Keys:** Jx does not mind keys leaking. They are still never committed: the repo is public, and a leaked key can be used to
+  spend money or get the account banned.

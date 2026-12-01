@@ -30,3 +30,5 @@ a time, and each is built fully (probe → pre-registration → scorer with test
 | 2026-12-01 | #803 refund-protected token sales | G6 data | CryptoRank 403 to Actions; GeckoTerminal ~6 months only | Jx: CryptoRank past-sales CSV export |
 | 2026-12-01 | #814 via SEC filings only (no market data) | G6 coverage | 25 random 13E-3 companies (`data/public/gate814b_probe.json.gz`): a post-announcement "latest practicable date" close is found in 10 (40%), mostly larger deals with full proxies (Nuvei, Taro, Starz); microcaps rarely disclose one; the pre-announcement price is not a tradable entry | still needs delisted-inclusive prices |
 | 2026-12-01 | #815 history | G6 n | HIP-3 pre-IPO perps (`data/public/gate815_markets.json`): 2 US IPOs so far (SpaceX, Cerebras); the rest are China/HK listings | n=2: descriptive only; access (G2) decides whether a forward test is worth it |
+| 2026-12-01 | #815 | G2 access (final) | Jx: not a Sophisticated Investor; no IBKR US-IPO access | closed |
+| 2026-12-01 | #814, #810, #811 | G6 data (final) | Jx declines a data account (Tiingo or paid) | parked |

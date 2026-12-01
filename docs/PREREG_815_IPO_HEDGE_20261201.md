@@ -47,3 +47,8 @@ HIP-3 dex xyz daily closes (UTC), from `data/public/gate815_candles.parquet`. IP
 - **Other pre-IPO perps** (CXMT, MiniMax, Zhipu, Unitree, Shein) are China or Hong Kong listings, outside US-IPO access.
 - **Reading:** a large gap on both US events. But n=2, and whether retail allocations are reachable decides everything. Next
   step: Jx's access answer. If yes, a forward log of each new US IPO that has a pre-IPO perp.
+
+## Closed 2026-12-01: KILL (access)
+- Jx is not an SC Sophisticated Investor and has no US-IPO access through IBKR.
+- M+Global's retail US IPOs are small listings with no pre-IPO perps, so they cannot be hedged.
+- The mechanism stays documented (n=2: SpaceX +28%, Cerebras +56%) in case Jx's eligibility changes.
