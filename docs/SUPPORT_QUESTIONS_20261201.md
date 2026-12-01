@@ -38,3 +38,8 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
 ## Lucid (add to question 3)
 9. "Is the limit of 5 funded accounts per household across **all** Lucid products, or per product (for example 5 LucidFlex
    and 5 LucidDaily)?" The answer decides whether #835 can add a second set of 5 accounts.
+
+## DayTraders (add to question 4)
+10. "On the EOD 50K plan, is the drawdown checked on closed (end-of-day) balances only, or on open P&L intraday? And what is the
+    current price of the EOD 50K evaluation?" At ≤ $99, #836 says 5–20 accounts of Jx's own session strategies are worth running
+    there.

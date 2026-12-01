@@ -1,0 +1,8 @@
+#836 #829's five streams on DayTraders EOD 50K (one account each)
+
+  $199, real-time: 2021-26 $  1,533/yr (cash $12,061) | holdout $ -1,370/yr | VALIDATE coin flip $ -5,651/yr | fails
+  $199, EOD-only : 2021-26 $  7,085/yr (cash $10,040) | holdout $  5,864/yr | VALIDATE coin flip $    901/yr | fails
+  $99, real-time: 2021-26 $  8,093/yr (cash $ 5,104) | holdout $  5,991/yr | VALIDATE coin flip $  2,617/yr | passes
+  $99, EOD-only : 2021-26 $ 11,652/yr (cash $ 4,911) | holdout $ 11,279/yr | VALIDATE coin flip $  7,280/yr | passes
+
+VERDICT #836 (judged at $199, real-time): FAIL (see other corners)

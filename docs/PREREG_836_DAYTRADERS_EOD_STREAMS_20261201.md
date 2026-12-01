@@ -26,3 +26,16 @@ drawdown rule.
 ```
 uv run python -m scripts.dt_eod_836_20261201 | tee docs/jx_runs/dt_eod_836_20261201.txt
 ```
+
+## Result (2026-12-01; `docs/jx_runs/dt_eod_836_20261201.txt`): FAIL as judged; conditional pass at $99
+| Price, drawdown reading | 2021–26 $/yr | Cash on hand | Holdout $/yr | VALIDATE coin flip $/yr | Checks |
+|---|---|---|---|---|---|
+| **$199, real-time (judged)** | $1,533 | $12,061 | −$1,370 | −$5,651 | fail |
+| $199, EOD-only | $7,085 | $10,040 | $5,864 | $901 | fail |
+| $99, real-time | $8,093 | $5,104 | $5,991 | $2,617 | pass |
+| $99, EOD-only | $11,652 | $4,911 | $11,279 | $7,280 | pass |
+
+- **Reading:** DayTraders EOD 50K works for these streams only near $99.
+- **Jx action:** read the EOD 50K price at checkout (or in a promo; the radar's promo watch fetches daytraders.com daily).
+  - At ≤ $99 it is a capacity lever: up to 20 accounts, beyond Lucid's cap.
+  - It would then be re-registered at the real price, with the drawdown rule confirmed by support.
