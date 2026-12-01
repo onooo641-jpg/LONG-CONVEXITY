@@ -6301,3 +6301,35 @@ def job_unf58fix():
             diag.setdefault("px_fail", []).append([r.ticker, r.file_date, st])
     save("nf58_cashout2_px.parquet", pd.DataFrame(px, columns=["ticker", "cik", "t", "c"]))
     save("nf58_cashout2_diag.json", diag)
+
+
+def job_unf57probe():
+    """NF57 #803 data probe: do CryptoRank launchpad pages embed past sales (price, dates, token) as JSON? Does GeckoTerminal
+    give hourly OHLC for a token's main pool? Saves structure samples only."""
+    out = {}
+    pages = {"chaingpt": "https://cryptorank.io/fundraising-platforms/chain-gpt-pad",
+             "kommunitas": "https://cryptorank.io/fundraising-platforms/kommunitas",
+             "seedify": "https://cryptorank.io/fundraising-platforms/seedify",
+             "past_ico": "https://cryptorank.io/past-ico",
+             "api_v0": "https://api.cryptorank.io/v0/ico?limit=5"}
+    for k, u in pages.items():
+        st, d = req(u, None, 40, {"Accept": "text/html,application/json", "User-Agent": "Mozilla/5.0"})
+        txt = d if isinstance(d, str) else json.dumps(d)[:200000] if d is not None else ""
+        m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', txt or "", flags=re.S)
+        info = {"status": st, "len": len(txt or ""), "next_data": bool(m)}
+        if m:
+            try:
+                nd = json.loads(m.group(1))
+                pp = nd.get("props", {}).get("pageProps", {})
+                info["pageProps_keys"] = list(pp.keys())[:40]
+                info["sample"] = json.dumps(pp)[:6000]
+            except Exception as e:  # noqa: BLE001
+                info["err"] = str(e)
+        else:
+            info["head"] = (txt or "")[:1500]
+        out[k] = info
+    st, d = req("https://api.geckoterminal.com/api/v2/networks/bsc/tokens/0x9840652DC04fb9db2C43853633f0F62BE6f00f98/pools?page=1",
+                None, 30, {"Accept": "application/json"})
+    out["geckoterminal_pools_status"] = st
+    out["geckoterminal_sample"] = json.dumps(d)[:2000] if d else None
+    save("nf57_probe.json", out)
