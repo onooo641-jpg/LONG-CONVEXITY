@@ -1,0 +1,3 @@
+=== ulucidterms
+  wrote lucid_terms.json.gz: 22 pages
+=== ulucidterms done in 13s  ok 0 fail 0
