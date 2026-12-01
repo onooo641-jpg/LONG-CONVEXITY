@@ -33,3 +33,22 @@ uv run python -m scripts.ttp_837_20261201 | tee docs/jx_runs/ttp_837_20261201.tx
 - **Jx action:** ask TTP support whether the Futures Prime drawdown is checked on open P&L intraday (support question 11).
   - If end-of-day only, re-register at the confirmed rule.
   - It would add up to 5 accounts, subject to Jx's view of the SC Investor Alert List entry.
+
+## Addendum A (2026-12-01): the drawdown rule is verified on TTP's own page; re-judged (registered before the new runs)
+- **TTP's rule** (support.thetradingpit.com 836071, captured 2026-12-01 in `data/public/prop4_pages.json.gz`): "Max Drawdown
+  (Trailing On End-Of-Day Balance) … your Max Drawdown trails your end-of-day balance — **based on closed P&L, not intraday
+  peaks** … If your balance falls to the drawdown level, the account is breached."
+  - So the **EOD-only reading is the correct one.** #837 passed under it: $12,104/yr, cash $4,708, holdout $14,146,
+    VALIDATE coin flip $8,601.
+- **Other rules on the same page:**
+  - Copy trading only across up to 5 of one's **own** accounts.
+  - The Daily Pause applies in the Challenge only.
+  - **No overnight or weekend positions:** anything open at 14:55 CT is force-closed.
+  - The ASIA stream opens after the 17:00 CT reopen and is flat by 00:30 CT, so it never holds through a close. Whether TTP
+    counts it as "overnight" is not certain.
+- **Re-judgement:**
+  - #837 = **PASS on the verified rule**, conditional on Jx accepting the SC Investor Alert List caveat.
+  - A no-ASIA version (4 streams) is reported as the safe reading of the overnight rule.
+- **Also reported (information):** the friend's strategy on TTP Prime under the verified close-only rule (single account,
+  coin flip). The pre-live audit had it at $50,495 close-only but judged real-time. Whether TTP allows a strategy written by
+  someone else ("copying from other traders or sources is prohibited") is a support question.
