@@ -6038,3 +6038,64 @@ def job_unf58tender():
             diag.setdefault("px_fail", []).append([t, fd, st])
     save("nf58_tender_px.parquet", pd.DataFrame(px))
     save("nf58_tender_diag.json", diag)
+
+
+def job_unf58rsplit():
+    """NF58 #805: reverse-split filings that round fractions up; ratio/effective-date snippets; Yahoo prices with split events."""
+    import gzip
+    rows, diag = [], {}
+    st, tick = _sec("https://www.sec.gov/files/company_tickers.json")
+    cik2t = {}
+    if isinstance(tick, dict):
+        for v in tick.values():
+            cik2t.setdefault(int(v["cik_str"]), v["ticker"])
+    q = '"reverse stock split" "rounded up"'
+    for form in ("8-K", "DEF 14C", "PRE 14C", "DEF 14A"):
+        for y in range(2019, 2027):
+            for half in (("01-01", "06-30"), ("07-01", "12-31")):
+                hits = _efts(q, form, f"{y}-{half[0]}", f"{y}-{half[1]}")
+                diag[f"{form} {y} {half[0]}"] = len(hits)
+                for h in hits:
+                    s = h.get("_source", {})
+                    adsh = s.get("adsh") or h.get("_id", "").split(":")[0]
+                    for cik in s.get("ciks", [])[:1]:
+                        rows.append({"form": form, "cik": int(cik), "name": (s.get("display_names") or [""])[0],
+                                     "file_date": s.get("file_date"), "adsh": adsh, "file": h.get("_id", "").split(":")[-1],
+                                     "file_type": s.get("file_type"), "ticker": cik2t.get(int(cik))})
+            print(f"  {form} {y}: {sum(v for k, v in diag.items() if k.startswith(f'{form} {y}'))} hits", flush=True)
+    df = pd.DataFrame(rows).drop_duplicates(["adsh", "file"])
+    save("nf58_rsplit_filings.parquet", df)
+    snips = {}
+    for r in df[df["form"] == "8-K"].itertuples():
+        u = f"https://www.sec.gov/Archives/edgar/data/{r.cik}/{r.adsh.replace('-', '')}/{r.file}"
+        st, d = _sec(u)
+        txt = _text(d if isinstance(d, str) else "")
+        out = []
+        for m in re.finditer(r"rounded up|reverse (stock )?split|effective|1-for-\d+|one-for-|ratio", txt, flags=re.I):
+            out.append(txt[max(0, m.start() - 200): m.end() + 200])
+            if len(out) >= 25:
+                break
+        snips[f"{r.adsh}|{r.file}"] = {"status": st, "s": out}
+    (OUT / "nf58_rsplit_snips.json.gz").write_bytes(gzip.compress(json.dumps(snips).encode()))
+    print(f"  wrote nf58_rsplit_snips.json.gz: {len(snips)} docs", flush=True)
+    px, splits = [], []
+    for (t, fd), _ in df[df["ticker"].notna()].groupby(["ticker", "file_date"]):
+        p1 = int(pd.Timestamp(fd).timestamp()) - 10 * 86400
+        p2 = p1 + 200 * 86400
+        st, d = req(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?period1={p1}&period2={p2}"
+                    "&interval=1d&events=splits", None, 30, {"User-Agent": "Mozilla/5.0"})
+        time.sleep(0.3)
+        try:
+            res = d["chart"]["result"][0]
+            q0 = res["indicators"]["quote"][0]
+            for ts, c in zip(res["timestamp"], q0["close"]):
+                if c is not None:
+                    px.append({"ticker": t, "file_date": fd, "t": int(ts), "c": float(c)})
+            for e in (res.get("events", {}).get("splits", {}) or {}).values():
+                splits.append({"ticker": t, "file_date": fd, "t": int(e["date"]), "num": float(e["numerator"]),
+                               "den": float(e["denominator"])})
+        except Exception:  # noqa: BLE001
+            diag.setdefault("px_fail", []).append([t, fd, st])
+    save("nf58_rsplit_px.parquet", pd.DataFrame(px))
+    save("nf58_rsplit_splits.parquet", pd.DataFrame(splits))
+    save("nf58_rsplit_diag.json", diag)

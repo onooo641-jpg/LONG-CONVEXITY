@@ -2702,6 +2702,16 @@ def job_unf58tender():
 JOBS["unf58tender"] = job_unf58tender
 
 
+def job_unf58rsplit():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf58rsplit as _j
+    _j()
+
+
+JOBS["unf58rsplit"] = job_unf58rsplit
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

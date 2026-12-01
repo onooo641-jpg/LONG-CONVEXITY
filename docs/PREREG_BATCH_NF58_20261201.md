@@ -51,3 +51,38 @@ found; the rules are as registered there.
 ```
 uv run python -m scripts.batch_nf58_20261201 | tee docs/jx_runs/batch_nf58_20261201.txt
 ```
+
+## Addendum #805 (registered 2026-12-01, before its data is fetched): reverse-split round-up
+**Mechanism.** When a US company's reverse-split terms round fractional shares **up** to one whole share, a holder of 1
+pre-split share receives 1 post-split share, worth about the split ratio times the pre-split price.
+- **Who pays:** the issuer, by its own stated terms.
+- **Capacity:** 1 share per account. One identity and one account only; no multi-account farming.
+
+**Decision-time table.**
+| Decision | Input | Known when |
+|---|---|---|
+| Select | an 8-K or proxy states the reverse split ratio, that fractions are rounded up, and the effective date | filing day 0 |
+| Enter | buy 1 share at the close of the first trading day after the filing, if it is at least 2 trading days before the effective date | day 1 close |
+| Exit (outcome) | sell at the close of the first post-split trading day | after the split |
+
+**Data.**
+- EDGAR full-text search for 8-K / DEF 14C / PRE 14C filings 2019–2026 containing "reverse stock split" and "rounded up".
+- Yahoo daily prices with split events. Yahoo adjusts history for splits, so the unadjusted pre-split price = adjusted price ÷
+  split ratio, using the ratio Yahoo reports.
+
+**Payoff per event:** post-split close − unadjusted pre-split buy price − $2 commissions.
+
+**Key unknown:** whether the retail broker actually passes the round-up through. Many reports say yes, others say cash in lieu
+(third-party). Stage 1 reports two lines:
+- the payoff if rounded up;
+- the payoff if paid cash in lieu, which is about −2% of a tiny stake.
+
+**Stage 1 (pilot, kill only):** events 2024-01..2026-10. KILL if the median round-up payoff ≤ $0.
+
+**Stage 2 (2019–2026), PASS needs all of:**
+- mean round-up payoff > $0 with t ≥ 2;
+- ≥ $1,500/yr at the observed event frequency;
+- no bad year (a year with ≥ 10 events and a negative total);
+- top event < 30% of profit.
+
+**Even a PASS needs a broker check before money:** one live 1-share test on a Malaysia-accessible broker, at about $1 of risk.
