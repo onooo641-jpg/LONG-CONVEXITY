@@ -197,3 +197,8 @@ and run things there. This file carries the context between them.
     flatten at the close.
 - Tests: `tests/test_live.py` (restart, deadline after restart, other-account rows ignored, unknown position, crash
   tolerance).
+- **TopstepX connection (`bridge/topstepx.py`):**
+  - An expired token (HTTP 401) triggers one fresh login and one repeat of the call.
+  - A network blip on a read-only call is retried twice.
+  - Order placement and the flatten are never repeated after a timeout, because a repeat could double the position.
+  - Tests: `tests/test_topstepx_retry.py`.

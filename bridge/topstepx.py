@@ -28,8 +28,10 @@ sent. It is the default; sending real orders takes an explicit --live.
 
 from __future__ import annotations
 
+import http.client
 import json
 import math
+import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
@@ -52,6 +54,21 @@ BAR_COLUMNS = ("ts", "open", "high", "low", "close", "volume")
 
 class BrokerError(RuntimeError):
     pass
+
+
+class _Unauthorized(Exception):
+    """HTTP 401: the token was refused."""
+
+
+class _Transient(Exception):
+    """The request may not have reached the broker, or its answer was lost."""
+
+
+#: Calls that change nothing at the broker (or, for cancel, are harmless to repeat), so a lost answer can be asked again.
+SAFE_TO_REPEAT = frozenset({"/api/Order/searchOpen", "/api/Position/searchOpen", "/api/History/retrieveBars",
+                            "/api/Order/cancel", "/api/Contract/search", "/api/Trade/search", "/api/Account/search"})
+NET_RETRIES = 2
+RETRY_SLEEP_S = 1.0
 
 
 @dataclass
@@ -243,6 +260,30 @@ class TopstepXBroker:
     token: str | None = None
 
     def _post(self, path: str, body: dict[str, Any], auth: bool = True) -> dict[str, Any]:
+        """One API call. Two recoveries, both safe by construction:
+
+        - HTTP 401 (the session token expired): log in again and repeat the call once. A 401 means the request was
+          refused before anything happened, so repeating it, even an order, cannot double anything.
+        - A network failure or timeout on a read-only call (``SAFE_TO_REPEAT``): wait and repeat, up to
+          ``NET_RETRIES`` times. An order placement is never repeated after a timeout: it may have reached the
+          broker, and a second one would double the position.
+        """
+        tries, reauthed = 0, False
+        while True:
+            try:
+                return self._post_once(path, body, auth)
+            except _Unauthorized as exc:
+                if not auth or reauthed:
+                    raise BrokerError(str(exc)) from None
+                reauthed = True
+                self.authenticate()
+            except _Transient as exc:
+                if path not in SAFE_TO_REPEAT or tries >= NET_RETRIES:
+                    raise BrokerError(str(exc)) from None
+                tries += 1
+                self._sleep(RETRY_SLEEP_S * tries)
+
+    def _post_once(self, path: str, body: dict[str, Any], auth: bool) -> dict[str, Any]:
         req = urllib.request.Request(
             f"{self.cfg.base_url}{path}",
             data=json.dumps(body).encode(),
@@ -254,19 +295,30 @@ class TopstepXBroker:
                 raise BrokerError("not authenticated")
             req.add_header("Authorization", f"Bearer {self.token}")
         try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
+            with self._urlopen(req, timeout=15) as resp:
                 out = json.loads(resp.read().decode() or "{}")
         except urllib.error.HTTPError as exc:
             # 429 is rate limiting; the caller decides whether to back off. The
             # body is echoed because ProjectX puts the real reason in it.
-            raise BrokerError(f"{path} -> HTTP {exc.code}: {exc.read()[:400]!r}") from exc
+            msg = f"{path} -> HTTP {exc.code}: {exc.read()[:400]!r}"
+            if exc.code == 401:
+                raise _Unauthorized(msg) from exc
+            raise BrokerError(msg) from exc
         except urllib.error.URLError as exc:
-            raise BrokerError(f"{path} -> {exc.reason}") from exc
+            raise _Transient(f"{path} -> {exc.reason}") from exc
+        except (TimeoutError, ConnectionError, http.client.HTTPException) as exc:
+            raise _Transient(f"{path} -> {type(exc).__name__}: {exc}") from exc
+        except json.JSONDecodeError as exc:
+            raise BrokerError(f"{path} -> unreadable reply: {exc}") from exc
         if not out.get("success", False):
             raise BrokerError(
                 f"{path} -> errorCode {out.get('errorCode')}: {out.get('errorMessage')}"
             )
         return out
+
+    # Seams for tests.
+    _urlopen = staticmethod(urllib.request.urlopen)
+    _sleep = staticmethod(time.sleep)
 
     def authenticate(self) -> None:
         out = self._post("/api/Auth/loginKey",
