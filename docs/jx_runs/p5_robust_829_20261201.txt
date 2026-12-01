@@ -1,0 +1,22 @@
+#829 robustness, 5 Lucid accounts, 2021-01..2026-10 unless stated
+
+  registered P5                                $ 14,951/yr | cash on hand $  2,885
+  registered P5, HOLDOUT                       $ 14,875/yr | cash on hand $  2,884
+
+R1 late entries
+  entries 1 min late                           $  9,331/yr | cash on hand $  2,969
+  entries 3 min late                           $  9,274/yr | cash on hand $  2,564
+
+R2 by calendar year (2016-20 in-sample for the choice of L)
+  2016 $-186, 2017 $2,666, 2018 $10,851, 2019 $5,153, 2020 $10,974, 2021 $25,240, 2022 $21,038, 2023 $2,850, 2024 $6,556, 2025 $20,122, 2026 $16,174
+  full 2016-26                                 $ 11,218/yr | cash on hand $  2,884
+
+R3 start-month risk (fresh accounts each month, 2016-01..2025-10)
+  deepest dip median $-2,884, 1 in 10 $-2,885, worst $-3,046; 12-month net median $9,312, share losing 11%
+
+R4 coin-flip portfolio (200 runs, seed 1)
+  median $13,006/yr, 10th pct $8,825/yr, positive 100%
+
+R5 information: P5 + 1 Topstep account on the friend's strategy (anti-hedge across all 6)
+  P5 + Topstep friend, JUDGED                  $ 17,653/yr | cash on hand $  2,620
+  P5 + Topstep friend, HOLDOUT                 $ 18,775/yr | cash on hand $  2,620

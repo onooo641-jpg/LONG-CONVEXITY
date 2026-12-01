@@ -28,3 +28,21 @@ ES move together, so opposite positions at the same time count as a hedge; the e
 ```
 uv run python -m scripts.es_session_orb_829_20261201 | tee docs/jx_runs/es_session_orb_829_20261201.txt
 ```
+
+## Result (2026-12-01): PASS
+**Run:** `docs/jx_runs/es_session_orb_829_20261201.txt` (re-run identical).
+- **Kept on SEARCH:** ES NY 15m (SEARCH real $16.6K, coin flip $5.8K) and ES LONDON 30m.
+- **P5** (3 NQ + 2 ES Lucid accounts), 2021–26: **$14,951/yr, $2,885 cash on hand.** #828's 3 accounts made $10,502/yr, so
+  the increase is +$4,449.
+- **HOLDOUT:** $14,875/yr (increase +$8,051). All five checks passed.
+- **Replay gate** (`docs/jx_runs/replay_829_20261201.txt`): ES NY 15m and ES LONDON 30m, 60 of 60 days identical each.
+
+**Robustness** (`docs/jx_runs/p5_robust_829_20261201.txt`; reported):
+- **Entries late:** 1 minute late $9,331/yr; 3 minutes late $9,274/yr.
+- **By year:** 2016 −$186, 2017 $2,666, 2018 $10,851, 2019 $5,153, 2020 $10,974, 2021 $25,240, 2022 $21,038, 2023 $2,850,
+  2024 $6,556, 2025 $20,122, 2026 $16,174. Full 2016–26: $11,218/yr.
+- **Start-month risk:** worst dip −$3,046; 12-month net median $9,312; 11% of starts lose in year one.
+- **Coin-flip portfolio:** median $13,006/yr, 10th percentile $8,825/yr, 100% positive. Mostly the firm's structure.
+- **Information only:** with 1 Topstep account on the friend's strategy added, $17,653/yr (holdout $18,775), $2,620 cash.
+
+**Realistic expectation:** about $9–15K/yr from 5 LucidFlex accounts of Jx's own strategies, with about $3K of cash.
