@@ -1,0 +1,4 @@
+adsh,cik,name,ticker,file_date,kind,lo,hi,entry_day,entry_px,status,final_day,final_px,pl_fee50
+0001193125-26-474906,2012139,Fortress Private Lending Fund  (CIK 0002012139),,2026-11-24,unparsed,,,,,skipped: unparsed or no ticker,,,
+0001193125-26-478486,1954360,Crescent Private Credit Income Corp  (CIK 0001954360),,2026-11-25,unparsed,,,,,skipped: unparsed or no ticker,,,
+0001193125-26-480850,1726445,"Seer, Inc.  (SEER)  (CIK 0001726445)",SEER,2026-11-30,dutch,2.05,2.35,,,pending,,,
