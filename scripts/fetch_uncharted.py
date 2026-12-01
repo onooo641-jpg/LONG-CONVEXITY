@@ -5934,3 +5934,107 @@ def job_ulucidpay():
         txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", txt, flags=re.S)
         out[k] = {"status": st, "url": u, "text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt))[:20000]}
     save("lucid_payout_pages.json", out)
+
+
+# ---- NF58 #804 odd-lot tender offers (docs/PREREG_BATCH_NF58_20261201.md) ------------------------------------------
+SEC_UA = {"User-Agent": "LongConvexityResearch admin@example.org", "Accept": "application/json, text/html"}  # generic, no personal data
+
+
+def _sec(url, timeout=60):
+    time.sleep(0.15)  # SEC fair-access: <= 10 requests a second
+    return req(url, None, timeout, SEC_UA)
+
+
+def _text(html):
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", html or "", flags=re.S | re.I)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = re.sub(r"&nbsp;|&#160;|&#xa0;", " ", t)
+    t = re.sub(r"&#8217;|&rsquo;", "'", t)
+    t = re.sub(r"&amp;", "&", t)
+    return re.sub(r"\s+", " ", t)
+
+
+def _snips(txt, keys, width=260, cap=40):
+    out = []
+    for m in re.finditer(keys, txt, flags=re.I):
+        s = txt[max(0, m.start() - width): m.end() + width]
+        if "$" in s:
+            out.append(s)
+        if len(out) >= cap:
+            break
+    return out
+
+
+def _efts(q, forms, start, end):
+    hits, frm = [], 0
+    while True:
+        u = ("https://efts.sec.gov/LATEST/search-index?" + urllib.parse.urlencode(
+            {"q": q, "forms": forms, "dateRange": "custom", "startdt": start, "enddt": end, "from": frm}))
+        st, d = _sec(u)
+        if st != 200 or not isinstance(d, dict):
+            print(f"  efts {forms} {start}..{end} from {frm}: status {st}", flush=True)
+            break
+        h = d.get("hits", {}).get("hits", [])
+        hits += h
+        tot = d.get("hits", {}).get("total", {}).get("value", 0)
+        frm += len(h)
+        if not h or frm >= tot or frm >= 9900:
+            break
+    return hits
+
+
+def job_unf58tender():
+    import gzip
+    rows, diag = [], {}
+    st, tick = _sec("https://www.sec.gov/files/company_tickers.json")
+    diag["tickers_status"] = st
+    cik2t = {}
+    if isinstance(tick, dict):
+        for v in tick.values():
+            cik2t.setdefault(int(v["cik_str"]), v["ticker"])
+    for form, q in (("SC TO-I", '"odd lot"'), ("SC TO-I/A", '"accepted for purchase"')):
+        for y in range(2015, 2027):
+            hits = _efts(q, form, f"{y}-01-01", f"{y}-12-31")
+            diag[f"{form} {y}"] = len(hits)
+            print(f"  {form} {y}: {len(hits)} hits", flush=True)
+            for h in hits:
+                s = h.get("_source", {})
+                adsh = s.get("adsh") or h.get("_id", "").split(":")[0]
+                fn = h.get("_id", "").split(":")[-1]
+                for cik in s.get("ciks", [])[:1]:
+                    rows.append({"form": form, "cik": int(cik), "name": (s.get("display_names") or [""])[0],
+                                 "file_date": s.get("file_date"), "adsh": adsh, "file": fn,
+                                 "file_type": s.get("file_type"), "ticker": cik2t.get(int(cik))})
+    df = pd.DataFrame(rows).drop_duplicates(["form", "adsh", "file"])
+    # documents: offer-to-purchase / results exhibits only (skip letters of transmittal), price snippets kept
+    keep = df[df["file_type"].fillna("").str.contains(r"EX-99|SC TO-I", regex=True)
+              & ~df["file"].str.contains(r"(?i)letter|transmittal|notice.of.guar", regex=True)]
+    snips = {}
+    for r in keep.itertuples():
+        u = f"https://www.sec.gov/Archives/edgar/data/{r.cik}/{r.adsh.replace('-', '')}/{r.file}"
+        st, d = _sec(u)
+        txt = _text(d if isinstance(d, str) else "")
+        key = r"per share|purchase price|odd lot|accepted for purchase|price range|not greater than|nor less than"
+        snips[f"{r.form}|{r.adsh}|{r.file}"] = {"status": st, "len": len(txt), "s": _snips(txt, key)}
+    diag["docs"] = len(snips)
+    (OUT / "nf58_tender_snips.json.gz").write_bytes(gzip.compress(json.dumps(snips).encode()))
+    print(f"  wrote nf58_tender_snips.json.gz: {len(snips)} docs", flush=True)
+    save("nf58_tender_filings.parquet", df)
+    # prices for every ticker with an initial filing: Yahoo daily chart from 10 days before to 200 days after
+    px = []
+    for (t, fd), _ in df[(df["form"] == "SC TO-I") & df["ticker"].notna()].groupby(["ticker", "file_date"]):
+        p1 = int(pd.Timestamp(fd).timestamp()) - 10 * 86400
+        p2 = p1 + 210 * 86400
+        st, d = req(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?period1={p1}&period2={p2}&interval=1d",
+                    None, 30, {"User-Agent": "Mozilla/5.0"})
+        time.sleep(0.3)
+        try:
+            res = d["chart"]["result"][0]
+            q = res["indicators"]["quote"][0]
+            for ts, c in zip(res["timestamp"], q["close"]):
+                if c is not None:
+                    px.append({"ticker": t, "file_date": fd, "t": int(ts), "c": float(c)})
+        except Exception:  # noqa: BLE001
+            diag.setdefault("px_fail", []).append([t, fd, st])
+    save("nf58_tender_px.parquet", pd.DataFrame(px))
+    save("nf58_tender_diag.json", diag)

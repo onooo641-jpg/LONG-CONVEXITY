@@ -2692,6 +2692,16 @@ def job_ubatchk2():
 JOBS["ubatchk2"] = job_ubatchk2
 
 
+def job_unf58tender():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf58tender as _j
+    _j()
+
+
+JOBS["unf58tender"] = job_unf58tender
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
