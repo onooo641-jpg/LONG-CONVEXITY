@@ -194,9 +194,98 @@ def cashout():
     print(f"VERDICT #810 {'PASS (forward paper log + broker street-name check next)' if ok else 'FAIL'}")
 
 
+
+
+# ---- #814 13E-3 going-private cash mergers --------------------------------------------------------------------------
+MERGER_PAT = rf"(?:right to receive |consideration of |for ){NUM} per share in cash"
+
+
+def merger_price(snips):
+    vals = [float(m.group(1).replace(",", "")) for m in re.finditer(MERGER_PAT, " ".join(snips), flags=re.I)]
+    vals = [v for v in vals if 0 < v < 10_000]
+    return max(set(vals), key=vals.count) if vals else None
+
+
+def gpmerge():
+    f = pd.read_parquet(WK.PUB / "nf58_gpmerge_filings.parquet")
+    sn = json.loads(gzip.decompress((WK.PUB / "nf58_gpmerge_snips.json.gz").read_bytes()))
+    px = _px("nf58_gpmerge_px.parquet")
+    f["fd"] = pd.to_datetime(f["file_date"])
+    out, why = [], {}
+    snip = lambda r: sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", [])  # noqa: E731
+    for cik, g in f[f["form"] == "SC 13E3"].sort_values("fd").groupby("cik"):
+        fd = g["fd"].iloc[0]
+        price = None
+        for r in g.itertuples():
+            price = price or merger_price(snip(r))
+        later = f[(f["cik"] == cik) & (f["form"] == "SC 13E3/A") & (f["fd"] > fd) & (f["fd"] <= fd + pd.Timedelta(days=400))].sort_values("fd")
+        done = term = None
+        for r in later.itertuples():
+            t = " ".join(snip(r))
+            if done is None and re.search(r"(merger|transaction) (was|has been) (completed|consummated)|became effective", t, re.I):
+                done = r.fd
+            if term is None and re.search(r"(merger agreement|transaction) (was|has been) terminated", t, re.I):
+                term = r.fd
+        tick = g["ticker"].iloc[0]
+        p = px[px["cik"] == cik].sort_values("day")
+        after = p[p["day"] > fd]
+        if price is None:
+            why["price not parsed"] = why.get("price not parsed", 0) + 1
+            continue
+        if not isinstance(tick, str) or after.empty:
+            why["no ticker/price"] = why.get("no ticker/price", 0) + 1
+            continue
+        p1, v1 = float(after["c"].iloc[0]), float(after["v"].iloc[0])
+        if p1 >= price:
+            why["skip: day-1 close >= cash price"] = why.get("skip: day-1 close >= cash price", 0) + 1
+            continue
+        if not 0.5 <= price / p1 <= 2.0:
+            why["price/day-1 outside 0.5..2 (parse error)"] = why.get("price/day-1 outside 0.5..2 (parse error)", 0) + 1
+            continue
+        usd = min(5000.0, 0.10 * p1 * v1)
+        n = int(usd // p1)
+        if n < 1:
+            why["no liquidity (10% of day-1 volume < 1 share)"] = why.get("no liquidity (10% of day-1 volume < 1 share)", 0) + 1
+            continue
+        if term is not None and (done is None or term < done):
+            lt = p[p["day"] >= term]
+            exit_px, end, status = (float(lt["c"].iloc[min(5, len(lt) - 1)]) if len(lt) else p1), term, "terminated"
+        elif done is not None:
+            exit_px, end, status = price, done, "completed"
+        else:
+            exit_px, end, status = price, fd + pd.Timedelta(days=180), "unresolved"
+        out.append({"file_date": fd, "d1": after["day"].iloc[0], "end": end, "ticker": tick, "price": price, "p1": p1,
+                    "shares": n, "capital": n * p1, "status": status, "pl": n * (exit_px - p1) - COMM})
+    d = pd.DataFrame(out)
+    print(f"\n#814 13E-3 going-private cash mergers: {f.loc[f['form'] == 'SC 13E3', 'cik'].nunique()} companies; scored {len(d)}; dropped {why}")
+    if d.empty:
+        print("VERDICT #814 inconclusive (no scored deals)")
+        return
+    st = d["status"].value_counts().to_dict()
+    print(f"   status {st}; median capital ${d['capital'].median():,.0f}; median spread {(d['price'] / d['p1'] - 1).median():+.1%}")
+    res = d[d["status"] != "unresolved"]
+    print("   unresolved deals are scored at the cash price only in the 'all' line; the pass is judged on resolved deals")
+    s1 = res[res["file_date"] >= "2022-01-01"]
+    comp = (s1["status"] == "completed").mean() if len(s1) else 0
+    report("Stage 1 2022-01..2026-10 (resolved)", res, "pl", "2022-01-01", "2026-10-31", 5)
+    if s1.empty or s1["pl"].median() <= 0 or comp < 0.70:
+        print(f"VERDICT #814 KILL (Stage 1: median ${s1['pl'].median() if len(s1) else 0:+,.0f}, completion {comp:.0%})")
+        return
+    g, yrs = report("Stage 2 2015-2026 (resolved)", res, "pl", "2015-01-01", "2026-10-31", 5)
+    x = g["pl"]
+    bad = [int(y) for y, rr in g.groupby(g["file_date"].dt.year)["pl"].agg(["sum", "size"]).iterrows() if rr["size"] >= 5 and rr["sum"] < 0]
+    top = x.max() / x.sum() if x.sum() > 0 else 1
+    roi = roi_line(g, "d1", "end", "capital", "pl", yrs)
+    ok = x.mean() > 0 and tstat(x) >= 2 and x.sum() / yrs >= 1500 and not bad and top < 0.30 and roi >= 0.50
+    print(f"VERDICT #814 {'PASS (forward paper log next)' if ok else 'FAIL'}")
+
+
 if __name__ == "__main__":
     import sys
-    if "--810" not in sys.argv:
-        rsplit()
-    if "--805" not in sys.argv:
-        cashout()
+    if "--814" in sys.argv:
+        gpmerge()
+    else:
+        if "--810" not in sys.argv:
+            rsplit()
+        if "--805" not in sys.argv:
+            cashout()

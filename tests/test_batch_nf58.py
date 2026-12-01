@@ -50,3 +50,9 @@ def test_loose_final_price_only_inside_the_range():
     s = ["announced the final results of its tender offer ... at a purchase price of $31.50 per share"]
     assert final_price(s, 30.0, 33.0) == 31.5
     assert final_price(s, 10.0, 12.0) is None
+
+
+def test_merger_price():
+    from scripts.batch_nf58b_20261201 import merger_price
+    assert merger_price(["each share will be converted into the right to receive $12.50 per share in cash, without interest"]) == 12.5
+    assert merger_price(["nothing"]) is None
