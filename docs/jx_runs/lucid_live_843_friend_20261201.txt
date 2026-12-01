@@ -1,0 +1,10 @@
+#843 addendum A: friend's strategy, 5 LucidFlex 50K accounts (copies), #842 scaling plan
+
+  before (no event)        JUDGED  $ 26,577/yr, cash $ 6,958, events 0, paused     0 days
+  before (no event)        HOLDOUT $ 31,980/yr, cash $ 6,958, events 0, paused     0 days
+  A: move live (judged)    JUDGED  $ 31,119/yr, cash $ 6,812, events 3, paused   119 days
+  A: move live (judged)    HOLDOUT $ 34,721/yr, cash $ 6,558, events 2, paused    84 days
+  B: decline live (info)   JUDGED  $ 26,440/yr, cash $ 6,812, events 3, paused    42 days
+  B: decline live (info)   HOLDOUT $ 32,916/yr, cash $ 6,556, events 2, paused    28 days
+
+  A vs before: +17.1%; A vs old Plan E Lucid share $29,282/yr: +6.3% within 5%

@@ -1368,3 +1368,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **Same clause elsewhere:** DayTraders' S2F payout page says "If you're called to live: your simulated accounts are
   closed". #836 and #841 do not model that, so treat them as optimistic by a similar 5–15%.
 - **Plan figure to use now:** Lucid 5 own about **$12–13K/yr** (2021–26 backtest), cash about $3.5–5K.
+- **Addendum A (friend's strategy on 5 Lucid accounts, Plan E's Lucid half):** moving live *helps* it. With the event, $31.1K/yr
+  (holdout $34.7K), against $26.6K/yr without (2021–26, #842 ladder). A strategy with an edge keeps earning on live
+  accounts, with daily payouts and no 5-payout cap. Own streams have no edge, so for them the event mostly costs downtime.
+  Plan E's Lucid half (old $29.3K/yr) stands.
