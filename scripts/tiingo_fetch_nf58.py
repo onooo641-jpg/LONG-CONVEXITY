@@ -73,11 +73,21 @@ def main():
             t_hour, used = time.time(), 0
         start = (pd.Timestamp(fd) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")
         end = (pd.Timestamp(fd) + pd.Timedelta(days=420)).strftime("%Y-%m-%d")
-        st, d = get(f"https://api.tiingo.com/tiingo/daily/{tk.lower().replace('.', '-')}/prices?startDate={start}&endDate={end}", key)
+        url = f"https://api.tiingo.com/tiingo/daily/{tk.lower().replace('.', '-')}/prices?startDate={start}&endDate={end}"
+        st, d = get(url, key)
         used += 1
         n += 1
+        tries = 0
+        while st == 429 and tries < 6:          # hourly limit: wait and retry the same job
+            _save(rows, done)
+            rows = []
+            print("  rate limited: sleeping 3,600 s", flush=True)
+            time.sleep(3600)
+            t_hour, used, tries = time.time(), 0, tries + 1
+            st, d = get(url, key)
+            used += 1
         if st == 429:
-            print("  rate limited: stopping; resume later", flush=True)
+            print("  still rate limited after retries: stopping; resume later", flush=True)
             break
         for b in d or []:
             rows.append({"cik": cik, "src": src, "ticker": tk, "file_date": fd, "day": b["date"][:10], "c": b.get("close"),
