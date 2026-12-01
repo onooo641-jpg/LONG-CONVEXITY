@@ -1,0 +1,274 @@
+EOD Drawdown Evaluation: End of Day Trailing Rules | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+End of Day Drawdown
+End of Day Funded Trading Evaluation
+An end-of-day trailing drawdown that only moves on realized profit, plus a hard-breach daily loss limit. 50K and 100K sizes, no consistency rule.
+Trader level: Standard
+Drawdown Type End of Day Realized Profit
+Daily Loss Limit Hard Breach
+Micro Scaling 1 mini = 10 micros
+Tailored for someone new to trading and is designed to assess trading performance by focusing on daily risk management. In order to fail, you would need to trigger either the daily loss limit, or the max drawdown, whichever comes first.
+Trader level Standard
+Min trading days (eval) 5
+Min trading days (One Day to Pass add-on) 1
+Min qualified days (1st payout) 8
+Profit split Up to 100%
+Max withdrawal / payout cycle Up to $3,000
+What is an end-of-day drawdown?
+End-of-day drawdown is a maximum loss limit whose upward ratchet updates once, at the close of each trading session, based on your realized P&L. The floor never moves up intraday: open profit does not ratchet it, only a higher realized balance at session close does. Open losses are different: an intraday dip that touches your trailing floor or your daily loss limit fails the account immediately, even on an open position.
+Picture a $50,000 EOD account with a $2,000 trailing drawdown. On day one your floor sits $2,000 below your starting balance:
+Starting balance $50,000 Day-one account balance.
+EOD drawdown $2,000 The trailing drawdown amount.
+Day-one floor $48,000 Starting balance minus the drawdown.
+How the floor moves over two days
+You take a trade and your unrealized P&L spikes to +$1,800. Your floor is still $48,000, because open profit does not move it. You close the day flat at $50,000, so the floor stays at $48,000. The next day you close at $51,200; the floor ratchets up to $49,200.
+That is the core difference between EOD and live trailing drawdown: live trailing chases every profit spike up, EOD waits until you have actually realized the gain. For traders who scale into winners without wanting every spike to lift the floor, EOD is a less stressful model. Just remember the floor and the daily loss limit are still live intraday on open losses.
+End of Day vs Live Trailing
+EOD and Live Trailing are the two trailing-drawdown styles on the market. The difference is when the floor moves.
+Rule End of Day (this plan) Live Trailing (1 Step)
+When the drawdown moves At session close. Only realized profit moves the floor up. Continuously. Every spike in unrealized profit moves the floor up.
+Can open profit cost me the account? No. Floor only updates after positions are closed. Yes. A spike on an open trade can push the floor up, then giving it back fails the account.
+Daily loss limit Yes, a hard breach, per account size. No daily loss limit.
+Best for which trader? Traders who scale into winners and don’t want every profit spike to ratchet their floor. Experienced traders who can hit targets quickly without giving back open profit.
+EOD trades the live trailing's aggressive floor for a daily loss limit. Whether that is a fair trade for your trading style is the decision the comparison above is built to help you make.
+What you'll like, and what to watch out for
+The same pros and cons we show on the homepage plan picker, in one place.
+Pros
+Fresh start each day
+Encourages daily discipline
+More forgiving during volatile days
+Simpler to track and monitor
+Supports recovery after losses
+Aligns with real-world trading
+Flexibility for growing account
+Cons
+Strict daily loss limit
+Vulnerable to end of day volatility
+Learning curve for risk management
+Potential for over-cautious trading
+End of Day account sizes
+Two evaluation sizes. Each pairs an end-of-day trailing drawdown with a hard-breach daily loss limit and a clear profit target.
+50K End of Day
+Balance $50,000
+EOD trailing drawdown $2,000
+Daily loss limit $1,100
+Profit target $3,000
+Max position 8 minis or 80 micros
+100K End of Day
+Balance $100,000
+EOD trailing drawdown $3,500
+Daily loss limit $2,200
+Profit target $6,000
+Max position 14 minis or 140 micros
+Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
+End of Day evaluation prices
+End of Day evaluation prices in USD Account Price Billing Activation fee Reset fee
+50K EOD Eval $347 Every 30 days $87 monthly or $177 once $47
+100K EOD Eval $487 Every 30 days $87 monthly or $257 once $47
+List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+How the End of Day plan works
+The rules below apply across both EOD account sizes. They are designed for traders who want intraday volatility to wash out without the floor following every spike.
+Drawdown
+End-of-day trailing drawdown
+The maximum allowed loss trails your highest end-of-day realized balance. Open profit never moves the floor up; only a higher closed balance at session close does. Open losses still count: an intraday dip that touches the floor or the daily loss limit fails the account.
+The floor ratchets up only on a new closed-balance high.
+How the EOD floor works
+Loss limit
+Hard-breach daily loss limit
+Each size has a per-day loss cap ($1,100 at 50K, $2,200 at 100K). Touch it and the account is failed immediately, even if your trailing drawdown is fine. The TradeShield add-on converts this hard breach into a soft breach, so touching the daily loss limit does not instantly fail you and you can trade out of it the next session.
+Add TradeShield to soften this hard breach into a recoverable one.
+Loss limit rule explained
+Targets
+No consistency rule
+You are not required to spread profits evenly across days. One strong session does not penalize the next one.
+One strong day will not penalize the next.
+Activity
+5 trading day minimum
+Pass the evaluation after a minimum of 5 trading days plus reaching the profit target. The One Day to Pass add-on can lift the 5-day requirement.
+Counts trading days, not calendar days.
+EOD pass requirements
+Resets
+Resets at $47
+If you breach the drawdown or daily loss limit, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
+Reset instead of rebuying; subscription date is unchanged.
+How resets work
+Positions
+Maximum position limits
+Hard caps on contracts per account size: 8 minis at 50K, 14 at 100K. 1 mini equals 10 micros for position math. Going over the cap fails the account.
+Going over the cap fails the account.
+How max positions work
+Sessions
+Flatten one minute before close
+All trades must be closed one minute before market close on the instrument you are trading. EOD plans do not allow overnight positions. For that, see Diamond Hands.
+No overnight positions on EOD plans.
+EOD session rules
+Payouts
+Safety net for payouts
+Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
+Hitting the safety net removes the drawdown for good.
+Safety net requirements
+Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the End of Day Plan help article .
+Worked example: passing a 50K EOD evaluation
+Your starting balance is $50,000, your EOD trailing drawdown is $2,000, your daily loss limit is $1,100, and your profit target is $3,000.
+Account value EOD trailing floor Daily loss limit ($1,100) Pass target Starting balance
+The daily loss limit fails you before the trailing drawdown does
+Day 1 your floor is $48,000. You close +$600 realized. Day 2 opens with the floor still at $48,000 (the trail only ratchets up from a new closed-balance high).
+Day 2 you close +$1,400 realized, for a total balance of $52,000. The floor now ratchets up to $50,000 because $52,000 − $2,000 is the new trailing floor.
+Day 3 you have a rough session and close −$1,000. It stings, but it stays just inside the $1,100 daily loss limit, so the account survives. Touch −$1,100 instead and the account is failed on the spot, even though your trailing floor at $50,000 is still well below your balance.
+From there you close +$1,000 each remaining day and reach the $3,000 profit target on or after your fifth trading day. The evaluation is passed.
+On an EOD plan, the daily loss limit is usually the rule that fails you, not the trailing drawdown. Risk per day matters more than risk per trade.
+Is End of Day right for you?
+Choose an EOD account if you scale into winners, sit through intraday noise, and want a floor that ignores open P&L. The daily loss limit is the trade-off: if you tend to revenge-trade after a bad morning, EOD is going to punish that habit hard.
+If you want a drawdown that does not move at all, see the static drawdown plan . If you want to hold positions overnight or through the weekend, see the Diamond Hands plan .
+Frequently asked questions
+What is an end-of-day drawdown?
+End-of-day drawdown is a maximum loss limit whose upward ratchet only updates at the close of each trading session, based on realized P&L. Unlike live trailing drawdown (which moves up with every spike in open profit), EOD does not ratchet the floor up on unrealized profit; it recalculates once, at session close, from your highest closed-balance high-water mark. Open losses still count intraday, though: a dip that touches your floor or daily loss limit fails the account.
+How is EOD different from live trailing drawdown?
+What account sizes does Elite Trader Funding offer for EOD?
+Is there a daily loss limit on EOD accounts?
+Can I hold positions overnight on an EOD plan?
+Can I reset a failed EOD evaluation?
+What is the safety net requirement for payouts?
+Ready to trade
+A floor that waits for the close.
+Browse End of Day evaluations and pick the size that matches your daily risk budget. Most EOD traders start with the 50K.
+Browse EOD evaluations
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

@@ -1,0 +1,264 @@
+Direct to Funded (DTF): Skip the Evaluation | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Direct to Funded
+Direct to Funded (DTF) Trading Account
+Skip the evaluation phase. Pay once, trade immediately in a sim-funded environment, and start earning payouts. 10K Mini Inferno, 50K and 100K sizes, no monthly subscription.
+Trader level: Master
+Drawdown Type End of Day or Static (varies by size)
+Daily Loss Limit None
+Micro Scaling 1 mini = 1 micro
+This plan is built for traders who want to skip the normal evaluation phase and prove themselves immediately in a Sim-Funded environment. There's no challenge to pass, once you sign up, you can trade towards earning a payout and real capital invested in Live markets.
+Trader level Master
+Min trading days (eval) None (skip phase)
+Min qualified days (per cycle) Varies by size (as few as 5 on 10K)
+Profit split Up to 100%
+Max withdrawal / payout cycle Up to $5,000 (varies by size & cycle)
+What is Direct to Funded?
+Pay once, skip the eval
+One payment unlocks a sim-funded account immediately. No Phase 1 target to pass and no monthly evaluation subscription.
+The most expensive path
+DTF is the priciest way to start at ETF. You are paying upfront for the shortcut past the evaluation grind.
+Built for proven traders
+Designed for experienced, edge-proven traders who would rather pay once to trade tomorrow than spend a month in an evaluation.
+Direct to Funded (DTF for short) is a one-time-payment sim-funded futures account. There is no evaluation to pass. You pay once at purchase and start trading immediately in the same sim-funded environment a passing evaluation would have unlocked. Your goal is no longer to pass a target. Your goal is to earn a payout.
+The trade-off is upfront cost. DTF is the most expensive way to start trading at ETF, because you are paying for the shortcut. In exchange, you skip every part of the evaluation grind: no monthly subscription, no Phase 1 target, no resets to plan around.
+DTF is built for experienced traders who already know their edge works and would rather pay once to be in a sim-funded account tomorrow than spend a month proving the edge in an evaluation first.
+DTF vs a standard evaluation
+The two paths to a funded ETF account differ on three big axes: the evaluation phase, the billing model, and how micros scale.
+Rule Direct to Funded Standard evaluation
+Evaluation phase None. Start trading immediately in a sim-funded account. Yes. Pass a profit target without breaching the drawdown before activation.
+Billing model One-time payment. No monthly subscription on the trader account. Monthly evaluation subscription + monthly activation fee on the funded account.
+Micro scaling 1 mini = 1 micro. No micro size advantage. 1 mini = 10 micros. Micros offer 10× the position headroom.
+Daily loss limit None. Depends on plan. EOD and Diamond Hands enforce a hard-breach daily loss limit.
+Best for which trader? Experienced traders who want to skip evaluation entirely and pay once for a shortcut to payouts. Most traders. Lower upfront cost, proves edge before activation, smaller resets.
+For most traders the standard evaluation route is more cost-efficient: the resets are cheap, the subscriptions are small, and the upside is the same once you are funded. DTF is the shortcut for traders who would rather pay more upfront than spend time in the evaluation.
+What you'll like, and what to watch out for
+The same pros and cons we show on the homepage plan picker, in one place.
+Pros
+Skip Evaluation Process
+Hold Trades through overnight and the weekends
+Pay once and avoid monthly fees
+Request a payout in as little as 5 Active Trade Days
+Your shortcut to live trading capital
+Generous end of day drawdown
+No daily loss limits
+Motivates high performance
+Earn up to $25,000 per account
+Cons
+High stakes for beginners
+Limited contract sizes
+Less forgiveness for errors
+DTF account sizes
+Three sizes. The drawdown style differs between sizes: the 10K Mini Inferno and 50K run an EOD trailing drawdown, 100K runs a fixed floor.
+10K Mini Inferno
+Balance $10,000
+Drawdown $1,500 EOD trailing
+Profit target $1,600
+Max position 2 minis or 2 micros
+50K Direct to Funded
+Balance $50,000
+Drawdown $5,000 EOD trailing
+Profit target $5,100
+Max position 5 minis or 5 micros
+100K Direct to Funded
+Balance $100,000
+Drawdown $5,000 fixed
+Profit target $5,100
+Max position 3 minis or 3 micros
+DTF is sold one-time. Check the live evaluations page for current pricing and active promotions.
+Direct to Funded prices
+Direct to Funded evaluation prices in USD Account Price Billing Activation fee Reset fee
+10K Mini Inferno $357 One-time None $200
+50K DTF $747 One-time None $297
+100K DTF $997 One-time None $447
+List prices in USD. Promotions and coupon codes can lower the price at checkout.
+How the DTF plan works
+The rules below apply to all three DTF account sizes. The drawdown style differs between sizes. Everything else is the same.
+Skip the evaluation phase
+DTF starts in a sim-funded account. There is no Phase 1 and no profit target to unlock activation. The activation is immediate at purchase.
+One-time payment
+You pay once for the DTF account. There is no monthly evaluation subscription. Funded activation fees on the trader account follow standard ETF rules once you start earning payouts.
+No daily loss limit
+You are governed only by the drawdown style for the size you bought. The 10K Mini Inferno and 50K use an end-of-day trailing drawdown; 100K uses a $5,000 fixed drawdown.
+No daily ceiling means one bad session can breach the drawdown and end the account.
+1 mini = 1 micro (no micro headroom)
+DTF is the only ETF plan where micros do not multiply your position headroom. The cap on the 50K is 5 minis or 5 micros, and micros do not give you 10× the size.
+Sizing up with micros is not an option here, so plan position size around the mini cap.
+First payout after qualifying days
+You can earn your first payout once you complete the qualifying trading days for your account size (as few as 5 on the 10K Mini Inferno) and meet the safety net (as little as $1,600 on the 10K), without breaching the drawdown.
+Hold overnight and through the weekend
+DTF permits swing trading, so you can carry open positions across the overnight session and the weekend, with no flatten-before-close requirement. Manage gap risk across sessions.
+One trade per week to stay active
+At least one placed trade per week is required to keep your DTF account in good standing.
+Miss a week and the account is closed and any pending payouts are voided.
+Safety net for payouts
+Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
+Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the Direct to Funded help article .
+Worked example: first payout on a 10K Mini Inferno DTF
+The 10K Mini Inferno is the quickest path to a payout in the DTF lineup: just 5 Active Trade Days and a $1,600 safety net, versus 15 on the 50K and 20 on the 100K. Your starting balance is $10,000, your EOD trailing drawdown is $1,500, and your safety net to first payout is $1,600.
+Starting balance $10,000 Sim-funded from day one
+EOD trailing drawdown $1,500 Trails your highest end-of-day balance
+Safety net $1,600 Realized profit to first payout
+Account value EOD trailing floor Safety net Starting balance
+At purchase your floor is $8,500. There is no evaluation phase, so you are trading sim-funded from day one.
+You trade within the 2-mini cap. After your 5 Active Trade Days you have closed +$1,700 realized. Your balance is $11,700; the floor has trailed to $10,200.
+You have cleared the $1,600 safety net (your $1,500 max drawdown + $100) with the minimum qualifying days satisfied, so you are eligible for your first payout, up to $1,200 per cycle on the 10K.
+Because the safety net is cleared, the drawdown is permanently removed for payout eligibility and standard payout cycles continue from there.
+The math that makes the Mini Inferno interesting is speed: 5 Active Trade Days and a $1,600 safety net put a payout within reach faster than any other DTF size. Whether that quicker path is worth the tighter 2-mini cap is the call the comparison above is built to help you make.
+Is DTF right for you?
+Quick decision guide
+Choose DTF if your edge is proven, you would rather pay once than spend a month in an evaluation, and the tighter position cap (1 mini = 1 micro) is acceptable for the size you bought.
+Choose a standard evaluation if you want the cheapest path in or you want micros to multiply your position headroom.
+If you want the cheapest possible entry, see Fast Track . If you want a drawdown that does not move at all, see the static drawdown plan .
+Frequently asked questions
+What is Direct to Funded (DTF)?
+DTF is a one-time-payment sim-funded futures account that lets you skip the evaluation phase entirely. There is no Phase 1 and no profit target to unlock activation. You pay once and start trading toward a payout immediately.
+How is DTF different from a normal evaluation?
+What account sizes does Elite Trader Funding offer for DTF?
+Why are micros not 10× the position size like other plans?
+Is there a daily loss limit on DTF?
+Can I hold positions overnight on DTF?
+When can I take my first payout on DTF?
+Ready to trade
+Skip the evaluation. Start sim-funded.
+Pay once for a DTF account and trade toward your first payout from day one. Three sizes available, no monthly subscription on the trader account.
+Browse DTF accounts
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

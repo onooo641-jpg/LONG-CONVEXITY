@@ -1,0 +1,446 @@
+How the Revamped EOD Plan Works — Help Center | Elite Trader Funding
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Add-ons
+How to Install the ETF App & Enable Notifications
+Plan Information and FAQ
+Creating a Strong Password for Your New ETF Account
+Learn More about ETF
+Where should I begin?
+Understanding Our Vision and Trading Programs
+Announcements ETF Membership
+Elite Sim-Funded Credit Bonus
+LIVE ELITE LIVE ELITE Program Information
+Overnight Margin: Responsibilities and Charges
+The SMART Growth Plan (LIVE ELITE Legacy)
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign-up Procedure
+Reward Audit FAQ
+Add-ons Add-on: Double Down Deal (3D)
+Add-on: PriceSlash
+Add-on: Billing Model
+Add-on: TradeShield
+Add-on: One Day to Pass
+Trade Competition Trade Competition Terms & Conditions
+Trade Competition FAQ
+3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
+Tradovate Collecting Logs through Console
+How to roll contracts with a click of a button
+No equity button in Tradovate? Not able to select between accounts?
+Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
+How to set up bracket orders on Tradovate?
+How to track your account using Tradovate's built-in Account module
+How to determine max unrealized gains?
+Tradovate's Group Trading
+Determining Drawdown on Tradovate
+Tradovate Connection Guide
+TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+How to generate a HAR file to troubleshoot TradingView
+How to Sign Out of Your Tradovate Account on TradingView
+How to paper trade on TradingView
+Order types and when to use them
+What to do when TradingView add-on stops working
+TradingView - Selecting the Right Contract to Trade
+Connect Tradovate to TradingView Guide
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze The Tickblaze Advantage
+Connection Guide
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
+How do I reset an account?
+I ran out of time on my Legacy Fast Track evaluation. Now what?
+What if I fail the evaluation?
+Reached Evaluation Objectives (qualified), Whats Next?
+Account Resets After Unexpected Market Conditions: Policy and Principles
+Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
+Elite Minimum Balances
+Safety Net Requirements
+Max Active Elite Sim-Funded Accounts
+Mandatory 30-Day Login And Weekly Trade Policy
+What are the Elite account fees?
+How do the maximum positions work?
+Reset Your Elite Sim-Funded Account
+Promotional Beat the BEAST 👹 Challenge: How It Works
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Legal Disclosures Beat the Beast Rules
+Data, Technology, Platform Disclaimer
+Trade Copier, EA & Algo Trading Disclaimer
+Trading Disclaimer
+Performance Disclosure
+Risk Disclosure
+Privacy Policy
+Search documentation ⌘K
+Help Center
+How the Revamped EOD Plan Works
+How the Revamped EOD Plan Works
+This article explains the rules of the Revamped End of Day Plan, from the Evaluation stage through to the Elite reward.
+Watch: How the Revamped EOD Plan Works
+Download video Prefer reading? The complete plan rules are explained below.
+How to Pass the Evaluation
+Trade a minimum of 5 days.
+Hit your profit target.
+Follow the rules in this article.
+If you do that, you’ll be assigned an Elite account within 72 hours and be on your way to funding.
+End Of Day Evaluation Rules
+1. Reach the Profit Target
+Each End of Day (EOD) evaluation has its own profit target and EOD trailing drawdown. The goal is to reach the profit target without hitting the EOD trailing drawdown.
+End of Day evaluation sizes:
+50K: profit target $3,000, EOD trailing drawdown $2,000, daily loss limit $1,100, max position 8 minis or 80 micros.
+100K: profit target $6,000, EOD trailing drawdown $3,500, daily loss limit $2,200, max position 14 minis or 140 micros.
+2. EOD Evaluation Drawdown
+Q: How does the End of Day trailing drawdown work?
+In your Evaluation & Elite account, the drawdown trails your highest end-of-day balance .
+You also have a daily loss limit calculated from the prior day’s ending balance.
+Losses from open positions count intraday. If an open trade dips your balance below the daily loss limit, or the max loss limit, at any point during the session , the account fails.
+Example: You start with $50,000 and a $2,000 max drawdown (minimum balance $48,000). If you end the day with a $1,000 profit, your minimum balance moves to $49,000. If your account hits the daily loss limit at any point intraday, the account fails.
+3. Minimum Trade Day Requirement
+You must trade for a minimum of 5 days and reach your profit target to qualify for an Elite Sim-Funded account. You can purchase the Add‑On ODTP to skip the 5‑day trade minimum.
+Details on Trading Days
+Q: What qualifies as a trading day?
+Any day you place a trade qualifies.
+Q: Does Sunday count?
+No. Sunday evening and Monday are counted as the same trading day.
+Q: Is there a maximum number of days to hit my profit target?
+No. You may take as many days as you need to hit your profit target. Simply pay the Evaluation subscription every 30 days until you pass.
+Note: If you have NOT failed your Evaluation, your current profit and remaining drawdown carry over when your renewal is processed.
+Q: Can I trade on holidays and during news?
+Yes, but volatility can be very low or extremely high. Manage risk carefully.
+Note : Elite Trader Funding is not responsible for your account during times of very low or extremely high volatility.
+4. Evaluation Resets
+If you fail the Evaluation, you can reset your account anytime from your Trader Dashboard for a fee.
+You may reset as many times as needed to pass.
+Resets for failed evaluation accounts occur immediately upon monthly renewal, allowing traders to continue without significant interruption.
+Note: Resetting your Evaluation does not change your monthly subscription renewal.
+Billing Policy Overview
+Post-Oct 1, 2024 Accounts: Billing continues for passed evaluations qualified on or after October 1, 2024, ensuring account validity for activation.
+Pre-Oct 1, 2024 Accounts: Evaluations qualified before October 1 are grandfathered, with no charges for passed evaluations.
+Recommendation: Activating passed evaluations is recommended to make full use of trading opportunities, though activation is optional.
+EOD Elite Sim-Funded Rules
+In this section, we’ll cover the rules for trading your EOD Elite   Sim-Funded account and the requirements you must meet to qualify for a reward.
+1. Minimum Allowed Balance (EOD)
+Q: How does the minimum allowed balance work in Elite Sim-Funded accounts?
+How it works: The drawdown trails your highest end-of-day balance until you’ve earned realized profits equal to the max drawdown + $100 .
+When it stops: Once that safety net is reached, the daily loss limit is removed and the drawdown never moves again.
+Your minimum balance: From then on, your starting balance + $100 becomes your minimum allowable balance. If your account falls below this static level, the account will fail.
+Example: You start with $25,000 and your max loss is $1,500 (minimum balance $23,500). If you close the day with a $1,000 profit, your minimum balance moves to $24,500. Your Max Loss Limit operates the same until you reach $1,600 in realized profits (max loss $1,500 + $100). Once reached, your drawdown locks permanently at $25,100.
+2. No Hedging
+Traders are not allowed to hedge against themselves with the same or correlated instruments across one or multiple accounts. Learn more .
+3. Maximum Account Position Limits
+Each account type and size has maximum position limits for minis and micros. Please visit our Plan Information & FAQ to review the details for your current account.
+Q: How do the maximum account positions work?
+You are not allowed to exceed the maximum allowed positions at any time. Doing so will result in account failure. In Elite accounts, going over the limit will also forfeit profits with account closure.
+Legend: 1 mini = 1 position; 10 micro = 1 position.
+4. Household Trading Rule
+Traders from the same household are not allowed to participate at ETF under any circumstances. Learn more .
+5. Trading for Others
+Trading for another user, within the same household, or remotely, is strictly prohibited. Learn more .
+6. Flatten Trades
+Q: Am I allowed to hold trades overnight?
+No. All trades must be closed one minute before market close. Times vary by instrument. Check CME Market Hours .
+7. Weekly Trading Requirement
+Traders must execute at least one trade per week to keep their account active. If you cannot trade, notify ETF via the self‑serve form . Missing a week will result in account closure and voided rewards.
+8. Loss Limit Rule
+Once a trader earns 20% profit on their Elite Sim‑Funded account, a new loss limit applies. If you lose more than 35% of total accumulated profit after reaching 20% growth, the account will be removed from the Elite Sim-Funded program. This overrides the initial max drawdown and disqualifies you from the Live Elite program.
+9. Elite Reset
+All ETF Elite Sim-Funded accounts can be reset up to ten times (DTF included).
+Please visit here to review your reset pricing options.
+10. Details on Trading Days
+Q: What qualifies as a trading day on an Elite Sim-Funded account?
+Any day you place a trade counts as a trading day, but only Active Trade Days count toward your reward. A day is an Active Trade Day when it meets your plan’s profit minimum and best-day percentage (see the Active Trade Day section below). Trades held under 10 seconds and scratch trades don’t count.
+Q: Does Sunday count?
+No. Sunday evening and Monday are counted as the same trading day.
+Q: What contract can I trade?
+You must trade the most current contract with the highest volume.
+Q: Can I trade on holidays and during news?
+Yes, but volatility can be very low or extremely high. Manage risk carefully.
+Note : Elite Trader Funding is not responsible for your account during times of very low or extremely high volatility.
+Elite Sim-Funded Reward Requirements
+For each reward cycle, you must maintain the safety net and achieve the required number of Active Trade Days.
+1. Meet the Active Trade Day Requirement
+Traders must complete 8 Active Trading Days (ATDs) for Reward Cycle 1. For Reward Cycles 2–4, 10 ATDs are required.
+What qualifies as an ATD? A day you place a trade that results in at least $250 realized profit and at least 30% of your best ATD P&L, for evaluations purchased on or after October 2, 2026 at 2:00 PM PT. Evaluations purchased before then need at least $200 realized profit and at least 23% of your best ATD P&L.
+For evaluations purchased before October 2, 2026 at 2:00 PM PT, 25K EOD Elite accounts use a $100 minimum instead of $200.
+If both criteria aren’t met, the day won’t qualify as an ATD, but profits still add to your balance.
+Check out the example below:
+Note: Your best trading day P&L does not reset after a reward. It only resets if you establish a new best day with a higher realized profit.
+2. Achieve the Safety Net
+You must reach your safety net to meet the first reward requirement. Once you earn realized profits equal to the account max drawdown + $100, the EOD drawdown locks permanently, and the daily loss limit (if applicable) is removed. You cannot withdraw from the safety net during any reward cycles.
+A Reward can never take your balance below the safety net. You can request only the amount above it, up to your cycle's maximum.
+Use this table to see the reward ranges for each EOD funding amount and how they increase across cycles until reaching the $25,000 cap.
+The $25,000 Reward cap is per trader, across all of your Elite Sim-Funded accounts combined, for each SIM round, with a $150,000 lifetime total across all SIM-funded Rewards.
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+Reward Cap
+$50,000
+$100 – $1,250
+$100 – $1,500
+$100 – $1,750
+$100 – $2,000
+$25,000
+$100,000
+$100 – $1,750
+$100 – $2,000
+$100 – $2,250
+$100 – $2,500
+$25,000
+Reward Steps
+Meet Requirements: Ensure you’ve met the safety net and ATDs. Once you have, your Request Reward button becomes available.
+Request a Reward: Visit your Trader Dashboard and request a reward .
+Trade Activity Audited: Your activity will be audited for compliance.
+Subscription Active: Keep your subscription active during the reward process.
+KYC & Rise Onboarding: Complete KYC and onboard with Rise to receive payments.
+Reward Requests Timing
+Approval Timeline: Rewards are approved daily, Mon–Fri, from 3 PM Eastern (excluding holidays).
+Cut‑Off Time: The cut-off time for approved reward requests to be included in Monday’s batch is Friday at 5 PM EST and the cut-off time for the Wednesday batch is Tuesday at 5 PM EST. Requests after this time will be rolled over to next week.
+Elite Sim Rewards: Processed twice weekly, Mondays and Wednesdays.
+Live Elite Rewards: Processed daily.
+Once you request a Reward, stop trading on that account until your Reward is approved and you receive the Reward approval email.
+Once you receive email confirmation that your reward is approved, funds are deducted from your account, and you may immediately resume trading. Your Trader Dashboard will update with your next trade. You must still meet the weekly trading requirement, or your account may be closed, and rewards will be voided.
+Profit Split
+Once approved, traders keep up to 100% of simulation profits, up to the $25,000 reward cap per trader per SIM round ($150,000 lifetime total across all SIM-funded rewards).
+Reward Structure
+You are eligible to request a withdrawal once you’ve met the Active Trade Day (ATD) requirement, as well as reached the safety net on your account (account maximum drawdown + $100).
+NOTE: You cannot withdraw from the safety net during any reward cycle.
+Withdrawals can be as little as $100, up to the Reward Cycle maximum amount.
+To advance to the next Reward Cycle, you must satisfy both the ATD requirement and withdraw the maximum amount for the reward cycle. You may withdraw a minimum of $100 until you reach the Reward Cycle maximum.
+New reward requests can only be made once the reward has been processed.
+The day your reward is approved does not count toward your ATD requirement, but the funds will be added to your account balance.
+Example: In Reward Cycle 1, the maximum amount you can withdraw for a 50K account is $1,250. Once you meet the 8 Active Trade Day (ATD) requirement, you can withdraw $100 until you reach $1,250. Then you advance to Reward Cycle 2 and the amount of ATD you need to acquire gets reset. Once you meet the 10 ATD requirement for Reward Cycle 2 and withdraw $1,500, then you advance to Reward Cycle 3.
+LIVE ELITE Transition
+ETF may transition traders from their Elite Sim-Funded account to a LIVE ELITE account at our discretion. This can happen before, during, or after a reward request.
+For full details on eligibility, transition criteria, starting balances, onboarding, withdrawals, risk parameters, market data fees, contract limits, supported platforms, and the 34 CME Rules requirement, see LIVE ELITE Program Information .
+EOD accounts purchased before September 17, 2025 , will continue under the previous reward/LIVE ELITE policies.
+Legacy EOD Reward Structure
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+$50,000
+$100 – $2,000
+$100 – $2,250
+$100 – $2,500
+No Min/Max
+$100,000
+$100 – $2,500
+$100 – $2,750
+$100 – $3,000
+No Min/Max
+$150,000
+$100 – $2,750
+$100 – $3,000
+$100 – $3,250
+No Min/Max
+$250,000
+$100 – $3,000
+$100 – $3,250
+$100 – $3,500
+No Min/Max
+NOTE : ETF may transition traders from their Elite Sim-Funded account to a LIVE ELITE account at our discretion. This can happen before, during, or after a reward request.
+Active Elite Sim-Funded accounts purchased before September 17, 2025 , will continue under the previous reward/LIVE ELITE policies.
+Total Active Funded Accounts: For evaluations purchased on or after September 17, 2025, traders can have a maximum of 20 active Elite Sim-Funded accounts at one time. Accounts from passed Fast Track evaluations count toward the 20. Evaluations purchased before September 17, 2025 are grandfathered and may hold up to 20 active Elite Sim-Funded accounts.
+Fast Track Account Restriction: Under the grandfathered 20-account limit, only 5 accounts can be from passed Fast Track evaluations. This limit is designed to balance trading potential with risk management across different evaluation types.
+Direct to Funded Account Restriction (DTF): Limit of 5 active DTF accounts per trader. Under the 20-account limit, active DTF accounts count toward the 20.
+Only trade copiers on ETF's approved list can be used. Before you connect any accounts, check the approved trade copier list and rules .
+Frequently asked questions
+What is the minimum realized profit for an Active Trade Day on a 25K EOD account?
+When does the daily loss limit reset?
+Share Article
+Previous Contract Limits Next How the Revamped Diamond Hands Plan Works
+Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Add-ons
+How to Install the ETF App & Enable Notifications
+Plan Information and FAQ
+Creating a Strong Password for Your New ETF Account
+Learn More about ETF
+Where should I begin?
+Understanding Our Vision and Trading Programs
+Announcements ETF Membership
+Elite Sim-Funded Credit Bonus
+LIVE ELITE LIVE ELITE Program Information
+Overnight Margin: Responsibilities and Charges
+The SMART Growth Plan (LIVE ELITE Legacy)
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign-up Procedure
+Reward Audit FAQ
+Add-ons Add-on: Double Down Deal (3D)
+Add-on: PriceSlash
+Add-on: Billing Model
+Add-on: TradeShield
+Add-on: One Day to Pass
+Trade Competition Trade Competition Terms & Conditions
+Trade Competition FAQ
+3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
+Tradovate Collecting Logs through Console
+How to roll contracts with a click of a button
+No equity button in Tradovate? Not able to select between accounts?
+Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
+How to set up bracket orders on Tradovate?
+How to track your account using Tradovate's built-in Account module
+How to determine max unrealized gains?
+Tradovate's Group Trading
+Determining Drawdown on Tradovate
+Tradovate Connection Guide
+TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+How to generate a HAR file to troubleshoot TradingView
+How to Sign Out of Your Tradovate Account on TradingView
+How to paper trade on TradingView
+Order types and when to use them
+What to do when TradingView add-on stops working
+TradingView - Selecting the Right Contract to Trade
+Connect Tradovate to TradingView Guide
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze The Tickblaze Advantage
+Connection Guide
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
+How do I reset an account?
+I ran out of time on my Legacy Fast Track evaluation. Now what?
+What if I fail the evaluation?
+Reached Evaluation Objectives (qualified), Whats Next?
+Account Resets After Unexpected Market Conditions: Policy and Principles
+Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
+Elite Minimum Balances
+Safety Net Requirements
+Max Active Elite Sim-Funded Accounts
+Mandatory 30-Day Login And Weekly Trade Policy
+What are the Elite account fees?
+How do the maximum positions work?
+Reset Your Elite Sim-Funded Account
+Promotional Beat the BEAST 👹 Challenge: How It Works
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Legal Disclosures Beat the Beast Rules
+Data, Technology, Platform Disclaimer
+Trade Copier, EA & Algo Trading Disclaimer
+Trading Disclaimer
+Performance Disclosure
+Risk Disclosure
+Privacy Policy

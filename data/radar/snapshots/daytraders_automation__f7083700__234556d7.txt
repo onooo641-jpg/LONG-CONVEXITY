@@ -1,0 +1,51 @@
+Connecting Finamark to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Connecting Finamark to Rithmic
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Finamark Connecting Finamark to Rithmic Connecting Finamark to Rithmic
+Learn how to connect Finamark to Rithmic and ensure smooth trading.
+October 22, 2026
+Copy for LLM
+Complete the following steps to complete your connection to Rithmic so that your platform will have access to Rithmic data and trading:
+The first field specific to RIthmic is System Name. Click here for a dropdown box to select which Rithmic system: DayTraders.com .
+The next field is called Gateway. Click to select which server you want your data to connect through. The options are Americas and Europe, and you should select the one that you are geographically closest to.
+Click the User ID field and type in the user ID you were given via email for your Rithmic account.
+Click the Password field and type in the password you were given via email for your Rithmic account.
+Your connection is now configured with Rithmic.
+To connect Finamark to Rithmic, follow the detailed instructions in the Finamark/Rithmic Connection Guide .
+Before starting with RTrader Pro , ensure that you sign both mandatory agreements and select NON-PROFESSIONAL during setup. For the system, choose DayTraders.com —avoid selecting Rithmic Paper Trading .
+DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connect BookMap to Rithmic
+Connect WealthCharts to Rithmic
+Can't Login, Rithmic
+Connecting Quantower to Rithmic
+Supported Platforms

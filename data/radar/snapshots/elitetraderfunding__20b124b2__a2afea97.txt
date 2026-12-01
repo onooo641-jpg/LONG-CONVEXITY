@@ -1,0 +1,288 @@
+Mandatory 30-Day Login And Weekly Trade Policy — Help Center | Elite Trader Funding
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Add-ons
+How to Install the ETF App & Enable Notifications
+Plan Information and FAQ
+Creating a Strong Password for Your New ETF Account
+Learn More about ETF
+Where should I begin?
+Understanding Our Vision and Trading Programs
+Announcements ETF Membership
+Elite Sim-Funded Credit Bonus
+LIVE ELITE LIVE ELITE Program Information
+Overnight Margin: Responsibilities and Charges
+The SMART Growth Plan (LIVE ELITE Legacy)
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign-up Procedure
+Reward Audit FAQ
+Add-ons Add-on: Double Down Deal (3D)
+Add-on: PriceSlash
+Add-on: Billing Model
+Add-on: TradeShield
+Add-on: One Day to Pass
+Trade Competition Trade Competition Terms & Conditions
+Trade Competition FAQ
+3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
+Tradovate Collecting Logs through Console
+How to roll contracts with a click of a button
+No equity button in Tradovate? Not able to select between accounts?
+Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
+How to set up bracket orders on Tradovate?
+How to track your account using Tradovate's built-in Account module
+How to determine max unrealized gains?
+Tradovate's Group Trading
+Determining Drawdown on Tradovate
+Tradovate Connection Guide
+TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+How to generate a HAR file to troubleshoot TradingView
+How to Sign Out of Your Tradovate Account on TradingView
+How to paper trade on TradingView
+Order types and when to use them
+What to do when TradingView add-on stops working
+TradingView - Selecting the Right Contract to Trade
+Connect Tradovate to TradingView Guide
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze The Tickblaze Advantage
+Connection Guide
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
+How do I reset an account?
+I ran out of time on my Legacy Fast Track evaluation. Now what?
+What if I fail the evaluation?
+Reached Evaluation Objectives (qualified), Whats Next?
+Account Resets After Unexpected Market Conditions: Policy and Principles
+Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
+Elite Minimum Balances
+Safety Net Requirements
+Max Active Elite Sim-Funded Accounts
+Mandatory 30-Day Login And Weekly Trade Policy
+What are the Elite account fees?
+How do the maximum positions work?
+Reset Your Elite Sim-Funded Account
+Promotional Beat the BEAST 👹 Challenge: How It Works
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Legal Disclosures Beat the Beast Rules
+Data, Technology, Platform Disclaimer
+Trade Copier, EA & Algo Trading Disclaimer
+Trading Disclaimer
+Performance Disclosure
+Risk Disclosure
+Privacy Policy
+Search documentation ⌘K
+Help Center
+Mandatory 30-Day Login And Weekly Trade Policy
+Mandatory 30-Day Login And Weekly Trade Policy
+To ensure active participation, Elite Trader Funding (ETF) requires all users to log into their trading platform at least once every 30 days. If the trader has any active accounts, you must place at least one valid trade per account every calendar week (Sunday to Friday). Failure to comply with this policy will result in account deactivation and the forfeiture of any accumulated profits or credits.
+Key Requirements
+This policy applies to all ETF traders with or without active Evaluations or Elite accounts. For information regarding Live Elite Login Policies, refer to the article here .
+30-Day Login: Users must log in at least once every 30 days. This policy is crucial to identifying active accounts and optimizing platform resources.
+Weekly Trade Requirement: All traders are required to execute at least one valid trade per account every calendar week. If you are unable to trade due to specific reasons, please notify ETF via the self-serve form available here .
+Purpose of the Policy
+Maintaining active accounts requires data storage, security, and ongoing support, all of which incur costs. Inactive accounts indicate a lack of engagement and are deactivated to free resources for active traders. Regular logins ensure efficient management and high-quality service.
+Consequences of Non-Compliance
+If a user does not log in within 30 days or misses a trade week:
+Account Disabling: The account will be disabled, interpreted as voluntary abandonment.
+Profit Forfeiture: All accumulated profits or credits in the account will be forfeited.
+Exceptions for Special Circumstances
+ETF understands there may be valid reasons for extended inactivity, such as medical issues or travel. If you anticipate being unable to access your account for over 30 days, please open a support ticket via the Boomeo AI chat or email support@elitetraderfunding.com in advance to make necessary arrangements.
+Frequently asked questions
+What happens if I don't log in for 30 days?
+What happens if I skip trading for a week?
+What happens if I don't log in for a while or skip trading for a week?
+Share Article
+Previous Max Active Elite Sim-Funded Accounts Next What are the Elite account fees?
+Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Add-ons
+How to Install the ETF App & Enable Notifications
+Plan Information and FAQ
+Creating a Strong Password for Your New ETF Account
+Learn More about ETF
+Where should I begin?
+Understanding Our Vision and Trading Programs
+Announcements ETF Membership
+Elite Sim-Funded Credit Bonus
+LIVE ELITE LIVE ELITE Program Information
+Overnight Margin: Responsibilities and Charges
+The SMART Growth Plan (LIVE ELITE Legacy)
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign-up Procedure
+Reward Audit FAQ
+Add-ons Add-on: Double Down Deal (3D)
+Add-on: PriceSlash
+Add-on: Billing Model
+Add-on: TradeShield
+Add-on: One Day to Pass
+Trade Competition Trade Competition Terms & Conditions
+Trade Competition FAQ
+3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
+Tradovate Collecting Logs through Console
+How to roll contracts with a click of a button
+No equity button in Tradovate? Not able to select between accounts?
+Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
+How to set up bracket orders on Tradovate?
+How to track your account using Tradovate's built-in Account module
+How to determine max unrealized gains?
+Tradovate's Group Trading
+Determining Drawdown on Tradovate
+Tradovate Connection Guide
+TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+How to generate a HAR file to troubleshoot TradingView
+How to Sign Out of Your Tradovate Account on TradingView
+How to paper trade on TradingView
+Order types and when to use them
+What to do when TradingView add-on stops working
+TradingView - Selecting the Right Contract to Trade
+Connect Tradovate to TradingView Guide
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze The Tickblaze Advantage
+Connection Guide
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
+How do I reset an account?
+I ran out of time on my Legacy Fast Track evaluation. Now what?
+What if I fail the evaluation?
+Reached Evaluation Objectives (qualified), Whats Next?
+Account Resets After Unexpected Market Conditions: Policy and Principles
+Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
+Elite Minimum Balances
+Safety Net Requirements
+Max Active Elite Sim-Funded Accounts
+Mandatory 30-Day Login And Weekly Trade Policy
+What are the Elite account fees?
+How do the maximum positions work?
+Reset Your Elite Sim-Funded Account
+Promotional Beat the BEAST 👹 Challenge: How It Works
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Legal Disclosures Beat the Beast Rules
+Data, Technology, Platform Disclaimer
+Trade Copier, EA & Algo Trading Disclaimer
+Trading Disclaimer
+Performance Disclosure
+Risk Disclosure
+Privacy Policy

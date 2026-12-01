@@ -1,0 +1,31 @@
+Drawdown types | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+العربية English Français Português Español English
+العربية English Français Português Español English
+Search for articles...
+All Collections
+Rules
+Drawdown-related rules
+Drawdown types
+Drawdown types
+Written by Orianna F.
+Updated over 2 weeks ago
+Table of contents
+Three Types of Drawdown
+Drawdown determines the minimum balance you must maintain in your trading account. If your account balance dips below this number, the evaluation fails.
+End-of-Day Drawdown - Calculated based on the end-of-day balance and pegged to positive account performance. It adjusts upwards as your profit increases until the maximum drawdown reaches the starting balance. Open equity losses are also considered during the day. This drawdown type applies to evaluation accounts and LiveSim® accounts.
+Trailing Drawdown - Increases dollar-for-dollar with your positive account performance during the trading day until it reaches the starting balance. This applies to Live accounts.
+Fixed Drawdown - A static minimum balance that never changes. This applies exclusively to the $200,000 and $400,000 funded accounts on the Trader Career Path®.
+Related Articles
+What is a Trailing Drawdown?
+What Happens When I Complete My Evaluation?
+What is a Fixed Drawdown?
+How Does Drawdown Work on an Access LiveSim® Account?
+What Happens When I Complete My Access Evaluation?
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
+The Trader Career Path
+The Gauntlet Mini™
+Beginner Crash Course
+Risk Disclaimer

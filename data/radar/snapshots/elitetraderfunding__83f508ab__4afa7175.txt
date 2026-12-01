@@ -1,0 +1,325 @@
+What are the Elite account fees? — Help Center | Elite Trader Funding
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Add-ons
+How to Install the ETF App & Enable Notifications
+Plan Information and FAQ
+Creating a Strong Password for Your New ETF Account
+Learn More about ETF
+Where should I begin?
+Understanding Our Vision and Trading Programs
+Announcements ETF Membership
+Elite Sim-Funded Credit Bonus
+LIVE ELITE LIVE ELITE Program Information
+Overnight Margin: Responsibilities and Charges
+The SMART Growth Plan (LIVE ELITE Legacy)
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign-up Procedure
+Reward Audit FAQ
+Add-ons Add-on: Double Down Deal (3D)
+Add-on: PriceSlash
+Add-on: Billing Model
+Add-on: TradeShield
+Add-on: One Day to Pass
+Trade Competition Trade Competition Terms & Conditions
+Trade Competition FAQ
+3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
+Tradovate Collecting Logs through Console
+How to roll contracts with a click of a button
+No equity button in Tradovate? Not able to select between accounts?
+Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
+How to set up bracket orders on Tradovate?
+How to track your account using Tradovate's built-in Account module
+How to determine max unrealized gains?
+Tradovate's Group Trading
+Determining Drawdown on Tradovate
+Tradovate Connection Guide
+TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+How to generate a HAR file to troubleshoot TradingView
+How to Sign Out of Your Tradovate Account on TradingView
+How to paper trade on TradingView
+Order types and when to use them
+What to do when TradingView add-on stops working
+TradingView - Selecting the Right Contract to Trade
+Connect Tradovate to TradingView Guide
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze The Tickblaze Advantage
+Connection Guide
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
+How do I reset an account?
+I ran out of time on my Legacy Fast Track evaluation. Now what?
+What if I fail the evaluation?
+Reached Evaluation Objectives (qualified), Whats Next?
+Account Resets After Unexpected Market Conditions: Policy and Principles
+Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
+Elite Minimum Balances
+Safety Net Requirements
+Max Active Elite Sim-Funded Accounts
+Mandatory 30-Day Login And Weekly Trade Policy
+What are the Elite account fees?
+How do the maximum positions work?
+Reset Your Elite Sim-Funded Account
+Promotional Beat the BEAST 👹 Challenge: How It Works
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Legal Disclosures Beat the Beast Rules
+Data, Technology, Platform Disclaimer
+Trade Copier, EA & Algo Trading Disclaimer
+Trading Disclaimer
+Performance Disclosure
+Risk Disclosure
+Privacy Policy
+Search documentation ⌘K
+Help Center
+What are the Elite account fees?
+What are the Elite account fees?
+Get started with your Elite Sim-Funded account for as little as $47, choose between a one-time activation or a monthly subscription.
+Traders are responsible for paying to keep their Elite Sim-Funded account active . Elite Sim-Funded accounts trade in a simulated environment. Real capital is traded only in the LIVE ELITE program, which eligible traders may be considered for. Even if you win a free account through a gaming event in our community or from our socials , you must pay the activation fee . There are tremendous savings to be had and two ways to keep it active: pay once, or pay monthly.
+One-time and monthly are alternatives: you pay one or the other, never both. The one-time fee is not charged on top of the $87 monthly fee.
+You can switch from the monthly plan to the one-time fee later (not available for Fast Track), and the one-time fee is prorated by the months you've already paid.
+There's no deadline to activate after you pass, but your evaluation subscription keeps billing every 30 days until you activate or cancel it.
+One-Time Activation
+Want to pay once to activate your Elite Sim-Funded account and never worry about activation fees again? Our One-Time activation fee offers a fixed lifetime cost for activation  so you avoid paying a monthly fee .
+One-Time Activation Fee Price
+Account Size
+1 Step
+EOD
+Static
+Diamond Hands
+Fast Track
+75K and Below
+$177
+$177
+$177
+-
+Ineligible
+100K to 150K
+$247
+$257
+$177
+$307
+Ineligible
+250K and Above
+$277
+-
+-
+-
+-
+Note: Fast Track evaluations are not eligible for One-Time activation.
+Fast Track accounts use the monthly plan instead. On a Fast Track account, the first month on the Elite Sim-Funded account is free, and the $87 monthly fee starts in month two.
+Direct To Funded (DTF) accounts have no activation fee. DTF is a one-time purchase that begins as an Elite Sim-Funded account, so there is no evaluation to activate and no monthly charge (the subscription renews at $0 every 30 days).
+$87 Monthly Plan
+Still refining your edge, want some flexibility and time to weigh your options, or don't mind paying a modest monthly fee? The $87 monthly option is available for all Elite Sim-Funded accounts . You will continue paying $87 every month to keep your Elite Sim-Funded account active.
+Did you know that you always have the option to pay once to keep your Elite Sim-Funded account active ? At any point in time you can switch from the $87 monthly plan to the One-Time activation fee (not available for Fast Track) and you might qualify for a discount ! Take advantage of this option from your Trader Dashboard : on the account card, open Account Actions (the three dots in the top right corner) and choose Switch to One-Time Payment.
+Save on the Monthly Plan With 3D
+The Double Down Deal (3D) lowers what you pay on the $87 monthly activation plan, and you can add it at two points:
+When you buy your evaluation: 3D One Month is $47 and covers your first month of Elite Sim-Funded activation.
+When you activate on the monthly plan: 3D Three Months is $174. You pay for two months up front and get the third month free.
+With 3D One Month , your first month of activation is covered for $47, so you don't pay the regular monthly fee until month two.
+With 3D Three Months , you pay for two months and get the third free, so you don't pay the regular monthly fee until month four (you save $87).
+Account Reset After Failure
+In the event of account failure, traders have until subscription renewal to decide if they want to reset their active Elite Sim-Funded account up to 10 times for a fee. Click here to learn more about how to reset your Elite Sim-Funded account.
+Note: If traders do not wish to reset a failed account, they must cancel their subscription manually to avoid further billing , as the subscription remains active even if the account is in a failed state .
+Professional Trader Fee
+If you declare that you are a professional trader, you are required to pay the professional trader fee of $128 per exchange (subject to change) . Elite Trader Funding (ETF) will issue an invoice, and access to accounts will not be permitted until payment has been made.
+you must immediately open a support ticket via the Boomeo AI chat . Please note that you are liable for the fees corresponding to the months you declared professional status, regardless of whether it was done intentionally or unintentionally.
+Professional trader fees are subject to change at any time. Updates to the fees will be communicated in this article, and it is your responsibility to stay informed of any changes.
+Frequently asked questions
+How much is the one-time activation fee?
+Does my evaluation subscription stop when I activate my Elite account?
+Share Article
+Previous Mandatory 30-Day Login And Weekly Trade Policy Next How do the maximum positions work?
+Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Add-ons
+How to Install the ETF App & Enable Notifications
+Plan Information and FAQ
+Creating a Strong Password for Your New ETF Account
+Learn More about ETF
+Where should I begin?
+Understanding Our Vision and Trading Programs
+Announcements ETF Membership
+Elite Sim-Funded Credit Bonus
+LIVE ELITE LIVE ELITE Program Information
+Overnight Margin: Responsibilities and Charges
+The SMART Growth Plan (LIVE ELITE Legacy)
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign-up Procedure
+Reward Audit FAQ
+Add-ons Add-on: Double Down Deal (3D)
+Add-on: PriceSlash
+Add-on: Billing Model
+Add-on: TradeShield
+Add-on: One Day to Pass
+Trade Competition Trade Competition Terms & Conditions
+Trade Competition FAQ
+3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
+Tradovate Collecting Logs through Console
+How to roll contracts with a click of a button
+No equity button in Tradovate? Not able to select between accounts?
+Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
+How to set up bracket orders on Tradovate?
+How to track your account using Tradovate's built-in Account module
+How to determine max unrealized gains?
+Tradovate's Group Trading
+Determining Drawdown on Tradovate
+Tradovate Connection Guide
+TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+How to generate a HAR file to troubleshoot TradingView
+How to Sign Out of Your Tradovate Account on TradingView
+How to paper trade on TradingView
+Order types and when to use them
+What to do when TradingView add-on stops working
+TradingView - Selecting the Right Contract to Trade
+Connect Tradovate to TradingView Guide
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze The Tickblaze Advantage
+Connection Guide
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
+How do I reset an account?
+I ran out of time on my Legacy Fast Track evaluation. Now what?
+What if I fail the evaluation?
+Reached Evaluation Objectives (qualified), Whats Next?
+Account Resets After Unexpected Market Conditions: Policy and Principles
+Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
+Elite Minimum Balances
+Safety Net Requirements
+Max Active Elite Sim-Funded Accounts
+Mandatory 30-Day Login And Weekly Trade Policy
+What are the Elite account fees?
+How do the maximum positions work?
+Reset Your Elite Sim-Funded Account
+Promotional Beat the BEAST 👹 Challenge: How It Works
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Legal Disclosures Beat the Beast Rules
+Data, Technology, Platform Disclaimer
+Trade Copier, EA & Algo Trading Disclaimer
+Trading Disclaimer
+Performance Disclosure
+Risk Disclosure
+Privacy Policy

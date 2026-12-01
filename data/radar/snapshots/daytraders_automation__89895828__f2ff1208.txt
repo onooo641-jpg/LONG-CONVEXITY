@@ -48,10 +48,10 @@ Option 3: Use the Rithmic Trader web application to log in directly.
 Please note these methods are not officially supported by our platform and should be used at your own risk.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-How to Sign into ArcTrader
 Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
 How to Sign into ArcTrader
+Connecting VolFix to Rithmic
 Supported Platforms
 On this page
 Connecting on a Mac:

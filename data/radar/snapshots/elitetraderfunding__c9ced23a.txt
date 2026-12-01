@@ -1,0 +1,260 @@
+Diamond Hands Evaluation: Hold Overnight & Weekends | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Diamond Hands
+Diamond Hands Funded Trading Evaluation
+The only ETF evaluation that lets you hold futures positions across the overnight session and through the weekend. End-of-day trailing drawdown, daily loss limit, 100K balance.
+Trader level: Standard+
+Drawdown Type End of Day
+Daily Loss Limit Hard Breach
+Micro Scaling 1 mini = 10 micros
+Tailored for someone looking to hold positions longer through multiple sessions. The Diamond Hands account tracks how well you manage risk on positions held overnight or longer. You only fail if you breach either the end-of-day trailing drawdown or the overall max drawdown, whichever comes first, giving your winners room to run while keeping total risk contained.
+Trader level Standard+
+Min trading days (eval) 5
+Min trading days (One Day to Pass add-on) 1
+Min qualified days (1st payout) 8
+Profit split Up to 100%
+Max withdrawal / payout cycle Up to $2,500
+What is the Diamond Hands plan?
+Diamond Hands is the only ETF evaluation that permits holding open futures positions across the overnight session and the weekend. Every other evaluation (1 Step, Static, EOD, Fast Track) requires you to flatten one minute before the instrument close on every trading day.
+Overnight & weekend holds Permitted The only ETF evaluation that holds open positions across the overnight session and the weekend. No flatten-before-close on any trading day.
+Drawdown style EOD trailing The floor only moves at session close, on realized P&L. While you hold an overnight position the floor does not chase you; when you close, the realized P&L updates it as normal.
+The plan is built for traders whose edge needs more than one session. If your strategy is multi-day or you want to ride a scheduled release through to settlement, this is the plan. If you are an intraday-only trader, the regular End of Day plan is cheaper and tighter.
+Diamond Hands vs standard End of Day
+The two plans share the same end-of-day trailing drawdown mechanic. The two things that differ are when you have to flatten and the daily loss limit.
+Rule Diamond Hands (this plan) End of Day (standard)
+Hold positions overnight? Yes. Positions can stay open across the overnight session. No. All positions must be flat one minute before instrument close.
+Hold positions through the weekend? Yes. Positions can stay open across the weekend. No. Weekend holds not permitted.
+Drawdown style End-of-day trailing. Floor only updates after positions are closed. End-of-day trailing, an identical mechanic.
+Daily loss limit Yes. $1,500 hard breach. Yes. Varies by size ($1,100 at 50K, $2,200 at 100K).
+Best for which trader? Swing-style traders who want to hold winners through the close or across the weekend. Intraday traders who scale into winners and want to flatten by close.
+Diamond Hands trades a tighter position cap for the right to hold positions overnight. Whether that is a fair trade depends entirely on whether your strategy actually needs the multi-day hold.
+What you'll like, and what to watch out for
+The same pros and cons we show on the homepage plan picker, in one place.
+Pros
+Hold Trades through overnight and the weekends
+Fresh start each day
+Encourages daily discipline
+More forgiving during volatile days
+Simpler to track and monitor
+Supports recovery after losses
+Aligns with real-world trading
+Flexibility for growing account
+Cons
+Strict daily loss limit
+Vulnerable to end of day volatility
+Learning curve for risk management
+Potential for over-cautious trading
+Diamond Hands account
+One evaluation size. End-of-day trailing drawdown plus a hard-breach daily loss limit, with overnight and weekend holds permitted.
+100K Diamond Hands
+Balance $100,000
+EOD trailing drawdown $3,500
+Daily loss limit $1,500
+Profit target $5,000
+Max position 2 minis or 20 micros
+Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
+Diamond Hands evaluation prices
+Diamond Hands evaluation prices in USD Account Price Billing Activation fee Reset fee
+100K DH Eval $397 Every 30 days $87 monthly or $307 once $47
+List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+How the Diamond Hands plan works
+The rules below describe how an overnight-permitted plan behaves in practice. The drawdown mechanic is standard EOD trailing. The difference is that flatten-before-close does not apply.
+Hold rules
+Hold positions overnight
+Diamond Hands is the only ETF evaluation that permits open positions across the overnight session. You do not need to flatten before close.
+Gap risk on the next session open is yours.
+Hold rules
+Hold positions through the weekend
+Open positions can also stay live across the weekend. Plan accordingly, because gap risk is yours.
+Weekend gaps are assessed at Monday open.
+Drawdown
+End-of-day trailing drawdown
+The maximum allowed loss trails your highest end-of-day realized balance. Open profit never moves the floor up. Only a higher closed balance at session close does. Open losses still count: an intraday dip that touches the floor or the daily loss limit fails the account, even on a position held overnight.
+Open losses can still breach the floor intraday.
+Drawdown
+Hard-breach daily loss limit
+A $1,500 per-day loss cap measured from the prior day’s close. Open losses count intraday: touch it on an open or closed position and the account is failed immediately, even if your trailing drawdown is fine. The TradeShield add-on converts this hard breach into a soft breach, so touching the daily loss limit does not instantly fail you and you can trade out of it the next session.
+Add TradeShield to soften this hard breach into a recoverable one.
+Passing
+5 trading day minimum
+Pass the evaluation after a minimum of 5 trading days plus reaching the $5,000 profit target. The One Day to Pass add-on can lift the 5-day requirement.
+One Day to Pass add-on can lift the 5-day rule.
+Resets
+Resets at $47
+If you breach the drawdown or daily loss limit, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
+Unlimited resets during the evaluation.
+Positions
+Position cap: 2 minis / 20 micros
+The position cap is tighter than the same-balance EOD plan to reflect the overnight risk. 1 mini equals 10 micros for position math.
+Tighter than the same-balance EOD plan.
+Payouts
+Safety net for payouts
+Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
+Drawdown is removed once the safety net is met.
+Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the Diamond Hands Plan help article .
+Worked example: holding a position through the weekend
+Your starting balance is $100,000, your EOD trailing drawdown is $3,500, your daily loss limit is $1,500, and your profit target is $5,000.
+Starting balance $100,000
+EOD drawdown $3,500 End-of-day trailing floor.
+Daily loss limit $1,500 Hard breach, counts open losses intraday.
+Account value EOD trailing floor Daily loss limit ($1,500) Pass target Starting balance
+Friday afternoon you are long 2 minis and the position is +$800 unrealized. You decide to hold it through the weekend instead of flattening. The floor stays at the end-of-day high-water mark from Thursday's close. Open P&L does not move it.
+Monday opens with a gap in your direction. You close out at +$1,800 realized. Your daily realized P&L for Monday is now +$1,800, well clear of the daily loss limit.
+Monday's session close updates the trailing floor based on your new realized balance high.
+If Monday had opened with a gap against you, the open position would have failed the account the moment its unrealized loss touched the −$1,500 daily loss limit, at or just after the gap open, before you ever closed.
+The lesson is simple: holding overnight on Diamond Hands removes the flatten-before-close rule, but it does not remove the daily loss limit, and that limit counts open losses intraday. An adverse overnight gap can fail the account at the next session open, before you have a chance to close.
+Is Diamond Hands right for you?
+Choose Diamond Hands if your trading edge actually needs multi-session holds: swing setups, overnight gaps, scheduled releases, or strategies that work through Asia / London sessions. For intraday-only strategies, the standard EOD plan is cheaper and comes with a larger position cap.
+If you want to flatten by close but keep the EOD drawdown mechanic, see the End of Day plan . If you want a drawdown that does not move at all, see the static drawdown plan .
+Frequently asked questions
+What makes the Diamond Hands plan different?
+Diamond Hands is the only ETF evaluation that lets you hold open futures positions through the overnight session and across the weekend. Every other evaluation requires you to flatten one minute before the instrument close.
+How is the drawdown calculated on overnight positions?
+Is there a daily loss limit on Diamond Hands?
+What account sizes does Elite Trader Funding offer for Diamond Hands?
+Can I hold a position through an economic release or earnings?
+Can I reset a failed Diamond Hands evaluation?
+What is the safety net requirement for payouts?
+Ready to trade
+Hold the trade. Hold it through the weekend.
+Diamond Hands is the only ETF evaluation built for multi-day holds. Hit the $5,000 target on a 100K balance and activate a funded account.
+Browse Diamond Hands evaluations
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

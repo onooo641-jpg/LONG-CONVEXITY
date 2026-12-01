@@ -1,0 +1,125 @@
+Connecting Sierra Chart to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Connecting Sierra Chart to Rithmic
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Sierra Charts Connecting Sierra Chart to Rithmic Connecting Sierra Chart to Rithmic
+Learn how to connect Sierra Chart to Rithmic with this easy guide.
+October 22, 2026
+Copy for LLM
+For updated instructions on how to connect Sierra Chart to Rithmic, please visit their connection guide .
+Sierra Chart offers full support for the Rithmic trading platform, allowing access to the exchanges that Rithmic provides.
+Steps for Setup
+Review the Market Data Policy
+Begin by reading the Rithmic Market Data and Support Policy to ensure you're familiar with their requirements and restrictions.
+Broker Support
+To use Rithmic with Sierra Chart, you’ll need an account with a broker or trading service that supports the Rithmic platform. Confirm with your broker that they provide Rithmic as an option.
+Obtain Credentials
+Your broker will supply the connection details needed to link Rithmic to Sierra Chart, including a username and password specific to your Rithmic account.
+Required Service Package
+Ensure you are subscribed to Service Package 10 or higher to access the Rithmic service through Sierra Chart.
+Account Identifier Length
+Double-check that your broker's account identifier is no longer than 31 characters. Any identifier exceeding this length will prevent correct functionality.
+Update Sierra Chart
+Update to the latest version of Sierra Chart by following the Fast Update Instructions . This is a crucial step to ensure compatibility with Rithmic.
+Set up in Sierra Chart
+In Sierra Chart, navigate to Global Settings > Data/Trade Service Settings .
+Choose Rithmic
+In the Main Settings tab, open the Current Selected Service drop-down list and select Rithmic Direct - DTC [Trading] .
+Confirm and Close
+After selecting Rithmic, click OK to close the settings window. Wait 5-10 seconds for Sierra Chart to retrieve the server list from Rithmic.
+Reload Service Settings
+Reopen the Data/Trade Service Settings by selecting it again from the Global Settings menu. The list of servers should now be available in the Service Settings > Server list.
+Choose Your Server
+From the Server list, select the one your broker has provided. If the list is empty, try closing and reopening the settings window again. If the problem persists, wait for an hour and try once more as the Rithmic server may be unresponsive.
+Servers labeled with "Paper Trading" are for simulation accounts, while others are for live trading.
+Enter Your Credentials
+In the Service Settings , input your Rithmic trading username and password. Be careful, as these fields are case-sensitive—enter them exactly as given by your broker.
+Market Data
+To receive market data, you will need the Denali Exchange Data Feed . Refer to the Rithmic Market Data and Support Policy for more information.
+Historical Data Settings
+Under the Common Settings tab, adjust the Maximum Number of Historical Intraday Days to Download according to your needs (generally, this should be set to 186).
+Adjust Intraday Storage
+In the same Common Settings tab, set the Intraday Data Storage Time Unit as required.
+Confirm Settings
+Click OK to finalize and close the Data/Trade Service Settings window.
+Connect to Servers
+To establish a connection, go to File > Connect to Data Feed .
+Error Handling
+If the Message Log window shows any error messages when attempting to connect, go to File > Disconnect to stop the connection attempts. Review the setup steps again, and retry connecting by selecting File > Connect to Data Feed . If the issue persists, consult the troubleshooting section below.
+Common Errors
+Some common Rithmic connection errors may appear in the Sierra Chart Message Log . For example:
+"Permission Denied" errors can occur when your credentials or permissions are not set correctly. Follow the steps in the Permission Denied Resolution Procedure for more information.
+Open a Chart or Trading DOM
+To open a Historical Chart , Intraday Chart , or Trading DOM , select File > Find Symbol . Choose the desired symbol and press the relevant button to open it.
+If the symbol you need is missing from the list, you can manually enter it by looking it up in the Rithmic R|Trader software. Symbols generally follow the format [symbol].[exchange] .
+Update Symbol List
+If no symbols are listed in the Find Symbol window, go to Global Settings > Symbol Settings > Update From Server and wait for the list to refresh.
+Update Existing Chartbooks
+To update symbols in your existing chartbooks, go to Edit > Translate Symbols to Current Service in Sierra Chart.
+Market Data Issues
+If you experience market data issues and are not using the Denali Exchange Data Feed, consult the Rithmic Market Data and Support Policy for further information.
+EUREX Data
+If you need EUREX data, make sure to review the section on EUREX Historical and Real-time Data .
+Continue Setup
+For further setup guidance, refer to step 3 in the Getting Started documentation.
+Exchange Traded Spreads and Strategies
+Rithmic supports exchange-traded spreads and strategies. Follow these steps to set up an Intraday chart or Trading DOM for these:
+Locate the Symbol
+Use the Symbol Lookup feature in Rithmic’s R|Trader software to find the spread or strategy symbol you need.
+Enter the Symbol
+In Sierra Chart, select File > Find Symbol and input the spread/strategy symbol in the format [spread symbol].[exchange] , e.g., NGH3-NGZ3.NYMEX .
+Open Chart or DOM
+Press Open Intraday Chart or Open Trading DOM to load the data.
+Rithmic Symbol Format
+Rithmic symbols generally follow this structure: [futures symbol].[exchange] , e.g., ESM1.CME . You can look up these symbols through the R|Trader software provided by Rithmic. Contact your broker for more information.
+Troubleshooting Frequent Reconnections
+If you experience frequent disconnections and reconnections while using Rithmic data, non-standard symbols in your Sierra Chart setup could be causing the issue. Check your charts, watch lists, quote boards, and any other relevant lists for symbols not following the [symbol].[exchange] format and either correct or remove them.
+Rithmic Market Data and Support Policy
+It’s crucial to read the Rithmic Market Data and Support Policy when using Sierra Chart with Rithmic, particularly for market data. Issues such as frequent disconnections, slow data updates, and missing historical data are known with Rithmic. For a more reliable experience, Sierra Chart recommends using the Denali Exchange Data Feed . Sierra Chart does not provide technical support for problems with Rithmic market data or trading functionality.
+Permission Denied Error
+If you encounter a "Permission Denied" error, review your connection settings carefully. This error message typically indicates issues with username, password, or server settings. Follow these steps:
+Ensure your Trading Username and Password are correct.
+Check if the credentials are too long (greater than 31 characters).
+Ensure you’ve signed all necessary agreements with Rithmic by logging into the R-Trader software.
+DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connecting Finamark to Rithmic
+Connecting to Rithmic Services
+Connecting Quantower to Rithmic
+Connecting ATAS to Rithmic
+Connecting VolFix to Rithmic
+On this page
+Steps for Setup
+Exchange Traded Spreads and Strategies
+Rithmic Symbol Format
+Troubleshooting Frequent Reconnections
+Rithmic Market Data and Support Policy
+Permission Denied Error

@@ -1,0 +1,269 @@
+1 Step Evaluation Funded Accounts | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+1 Step Evaluation
+1 Step Funded Trading Evaluation
+Pass a single evaluation phase and skip straight to a funded account. Live trailing drawdown, no daily loss limit, 50K / 100K / 250K sizes.
+Trader level: Expert
+Drawdown Type Live Trailing, Open and Realized Profit
+Daily Loss Limit None
+Micro Scaling 1 mini = 10 micros
+This product is best suited for traders who have the ability to trade profitably while quickly controlling their risk. The max drawdown trails your highest unrealized profit which means you can fail even if you have an open profitable position.
+Trader level Expert
+Min trading days (eval) 5
+Min trading days (One Day to Pass add-on) 1
+Min qualified days (1st payout) 8
+Profit split Up to 100%
+Max withdrawal / payout cycle Up to $3,000
+What is a 1 step evaluation?
+A 1 step evaluation is a single-phase funded trading challenge. You buy an evaluation, trade futures for a minimum number of days, hit the profit target without breaching the maximum drawdown, and you activate a funded account. There is no Phase 2, no separate verification round, no second target to chase.
+Most prop firms run a two-step model: a Phase 1 with a high target, a Phase 2 with a softer target, then verification. That can stretch to three or four weeks of trading just to reach activation. The 1 step model is the shortcut: pass once, activate, start earning.
+The trade-off is the drawdown style. ETF's 1 Step plan uses a live trailing maximum drawdown that follows your highest unrealized profit. That is the most aggressive trailing style on the market, which is why this plan sits at the experienced end of the trader spectrum.
+1 Step vs 2 Step evaluations
+The biggest decision before buying a funded evaluation is how many phases you are willing to trade through, and how aggressive a drawdown you can manage in exchange for speed.
+Rule 1 Step (this plan) 2 Step (most firms)
+Number of evaluation phases One phase: pass the target once and activate. Two phases: pass a Phase 1 target, then a Phase 2 with a lower target, then activate.
+How fast you can be funded As quickly as 5 trading days. Typically 2 to 4 weeks across both phases plus verification.
+Drawdown style on this plan Live trailing: moves with your highest unrealized P&L, including open positions. Usually end-of-day trailing: only moves once trades are closed.
+Best for which trader? Experienced day traders who can hit targets quickly without giving back open profit. Traders who want a longer runway to prove a slower edge.
+Neither model is automatically better. 2 Step plans give you more runway to prove a slower edge. 1 Step plans get you funded faster but punish giving back open profit. Pick the model that matches the way you actually trade, not the model that sounds easier on paper.
+What you'll like, and what to watch out for
+The same pros and cons we show on the homepage plan picker, in one place.
+Pros
+Encourages early profit protection
+Encourages risk management
+Promotes consistency over aggressive trading
+Generous max drawdown percentage
+Cons
+Pressure to maintain account highs
+Requires constant account monitoring
+Difficult to manage drawdown in volatile market conditions
+1 Step account sizes
+Three evaluation sizes. Each pairs a live trailing drawdown with a clear profit target. None carry a daily loss limit.
+50K 1 Step
+Balance $50,000
+Live trailing drawdown $2,000
+Profit target $3,000
+Max position 8 minis or 80 micros
+100K 1 Step
+Balance $100,000
+Live trailing drawdown $3,000
+Profit target $6,000
+Max position 14 minis or 140 micros
+250K 1 Step
+Balance $250,000
+Live trailing drawdown $6,500
+Profit target $15,000
+Max position 24 minis or 240 micros
+Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
+1 Step evaluation prices
+1 Step evaluation prices in USD Account Price Billing Activation fee Reset fee
+50K Live Trailing Eval $207 Every 30 days $87 monthly or $177 once $47
+100K Live Trailing Eval $257 Every 30 days $87 monthly or $247 once $47
+150K Live Trailing Eval $347 Every 30 days $87 monthly or $247 once $47
+List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+How the 1 Step plan works
+The rules below apply across all three 1 Step account sizes. They are designed for experienced traders who can hit a profit target quickly without surrendering open P&L on the way there.
+Drawdown
+Live trailing drawdown
+The maximum allowed loss trails your highest unrealized profit during the day. If your open P&L spikes and then gives back, the floor can have moved against you, even before the trade closes.
+Giving back open profit can breach you before the trade ever closes.
+Loss limit rule
+Risk
+No daily loss limit
+You are governed only by the live trailing drawdown. There is no separate per-day cap forcing you to stop trading early.
+No per-day cap forces you to stop trading early.
+Loss limit rule
+Timing
+5 trading day minimum
+Pass the evaluation after a minimum of 5 trading days plus reaching the profit target. The One Day to Pass add-on can lift the 5-day requirement.
+The One Day to Pass add-on can lift the 5-day requirement.
+1 Step Plan
+Resets
+Resets at $47
+If you breach the drawdown, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
+Unlimited resets allowed during the evaluation.
+Reset procedure
+Positions
+Maximum position limits
+Hard caps on contracts per account size: 8 minis at 50K, 14 at 100K, 24 at 250K. 1 mini equals 10 micros for position math. Going over the cap fails the account.
+Going over the cap fails the account.
+Maximum positions
+Timing
+Flatten one minute before close
+All trades must be closed one minute before market close on the instrument you are trading.
+Close every trade one minute before the instrument closes.
+1 Step Plan
+Activity
+One trade per week to stay active
+At least one placed trade per week is required to keep your funded account in good standing.
+Miss a trade week and the account falls out of good standing.
+Login and trade policy
+Payouts
+Safety net for payouts
+Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
+Hit it and the drawdown is permanently removed for payout eligibility.
+Safety net requirements
+Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the 1 Step Plan help article .
+Worked example: passing a 50K 1 Step evaluation
+Your starting balance is $50,000, your live trailing drawdown is $2,000, and your profit target is $3,000.
+Account value Live trailing floor Pass target Starting balance
+At the moment you open the account, your floor is $48,000. The floor will move up as your highest unrealized P&L moves up.
+You take a trade and your unrealized P&L spikes to +$1,500. Your floor has now moved to $49,500. If you give back $1,000 of that open profit, you are at $49,000, still above the floor.
+You close winners and your realized balance reaches $53,000 on or after your fifth trading day. The evaluation is passed.
+You activate your funded account, earn payouts on simulated profits, and keep 80% of profits once you reach LIVE ELITE.
+The lesson the worked example teaches is simple: on a 1 Step plan, open profit is not free profit. Treat unrealized P&L like cash that is already being measured against your floor, and the live trailing drawdown becomes a tool, not a trap.
+Is a 1 Step evaluation right for you?
+Choose a 1 Step account if you can hit a profit target in a small number of trading days, you do not regularly let open winners give back significant unrealized P&L, and you want to be funded fast. Choose a static or end-of-day plan if you prefer a drawdown that does not chase your open trades.
+Most traders who blow 1 Step accounts do it the same way: they watch a +$2,000 spike turn into +$200, and the floor that climbed to chase the spike does not climb back down. If that pattern describes you, start on End of Day or Static instead. The static drawdown plan is the lowest-stress option ETF offers.
+Frequently asked questions
+What is a 1 step prop firm evaluation?
+A 1 step evaluation is a single-phase funded trading challenge: you reach the profit target once, within the minimum trading day requirement, without breaching the drawdown, and you activate a funded account. Most other prop firms require two phases plus a separate verification, which can take weeks. The 1 step model collapses that into a single test.
+How is live trailing drawdown different from end-of-day or static?
+What account sizes does Elite Trader Funding offer for 1 Step?
+Is there a daily loss limit on 1 Step accounts?
+Can I reset a failed 1 Step evaluation?
+How fast can I actually get funded on a 1 Step plan?
+What is the safety net requirement for payouts?
+Ready to trade
+One evaluation. Skip the second phase.
+Browse 1 Step evaluations and pick the size that matches the way you trade. Most 1 Step traders start with the 50K.
+Browse 1 Step evaluations
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

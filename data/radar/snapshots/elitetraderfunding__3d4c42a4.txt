@@ -1,0 +1,204 @@
+Cost to Get Funded Calculator: The True Price of Passing an Eval | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Cost to Get Funded Calculator
+Cost to Get Funded Calculator
+The eval price is only your first attempt. Enter a pass rate and the fees, and this tool shows the true expected cost of getting funded, counting the resets you should expect and the activation fee, not just the sticker price.
+The number most prop firms won't add up for you
+Highlight Counts resets, not just the eval
+Highlight Median and unlucky-run costs
+Highlight Preloaded with ETF 1-Step pricing
+A $167 eval almost never costs $167 to actually get funded. Most traders fail at least once and pay a reset to retry, and at a low pass rate those resets stack up fast. Enter the pass rate you think you can hit and this tool returns your expected attempts and true total cost, preloaded with Elite Trader Funding's real 1-Step prices.
+What it does True expected cost to get funded
+Method Geometric distribution on attempts
+Inputs Pass rate, eval, reset, funding fee
+Outputs Expected attempts + total cost
+Preloaded ETF 1-Step prices (50K to 250K)
+Try it yourself
+Pick an ETF 1-Step account to load its real eval price and funding fee, set the pass rate you expect to hit, and read the true cost. The tool shows your expected attempts, the cost just to pass, and both a typical and an unlucky run so you can see the whole range.
+ETF 1-Step account 50K 100K 150K 250K
+$50K account · $3,000 profit target · $2,000 trailing drawdown
+Pass rate per attempt 10% 20% 35% Your honest estimate. ETF doesn't publish one.
+Eval price ($) Reset fee ($) Funding fee ($)
+Include the one-time funding fee (cost to get funded, not just to pass) Expected cost to get funded $512
+on average, across 5.0 expected attempts.
+At a 20% pass rate it takes about 5.0 attempts to pass, so the real cost to get funded on a $167 eval is around $512 once you count roughly 4.0 resets and the $157 funding fee. An unlucky run (the worst 10%) needs 11 attempts and $794.
+Expected attempts to pass 5.0
+Expected resets 4.0 × fee
+Cost just to pass $355
+Typical run (median) 4 attempts · $465
+Unlucky run (worst 10%) 11 attempts · $794
+Total expected cost $512
+Educational estimate, not financial advice. It models each attempt as independent at the pass rate you enter and counts the eval once; the ETF eval is a monthly subscription ( $167 / 30 days), so attempts that span several months add a renewal per extra month. Pricing snapshot as of May 2026 . Check the live plan page for current fees. Futures trading carries a substantial risk of loss.
+How the math works
+Getting funded is a string of pass-or-fail attempts. Model each one at your pass rate and the number you'll need follows a simple, well-known distribution, so the expected cost is just arithmetic.
+1. Set a pass rate
+Enter the share of attempts you expect to pass. This is your own honest estimate (no firm publishes a guaranteed number) and it is the single biggest driver of the true cost. Lower pass rate, more resets, higher cost.
+2. Confirm the fees
+Pick an ETF account to load its real eval price and funding fee, or type your own. The reset fee is what it costs to restart after a failed attempt, usually far less than a fresh eval, which is exactly why it dominates the math.
+3. Read the true cost
+The tool returns the expected number of attempts to pass and the total cost once resets and the funding fee are counted, plus a typical (median) run and an unlucky (worst-10%) run so you can see the range, not just the average.
+The formula
+cost = eval + reset × (1 ÷ pass rate − 1) + funding fee
+The middle term (resets times your expected number of failed attempts) is what the sticker price leaves out, and at a low pass rate it dominates everything else.
+Sticker price vs the real number
+The advertised eval is the cost of one attempt. The honest cost adds the resets you should expect at your pass rate, which is why two traders buying the same eval can pay very different totals to reach the same funded account.
+Rule Sticker price True cost to get funded
+What you see $167 eval price $167 eval + resets + funding fee
+At a 20% pass rate Looks like $167 ≈ 5 attempts → roughly $500 to get funded
+At a 10% pass rate Still looks like $167 ≈ 10 attempts → roughly $750 to get funded
+The honest takeaway The sticker price is the floor Your pass rate sets the real number
+The single biggest lever is your pass rate, and the surest way to lift it is to stop failing on risk: trade well inside the drawdown so a bad streak doesn't end the account.
+Lower your real cost by passing cleaner
+Every reset you avoid comes straight off the total. Most failed attempts are not strategy failures; they are risk failures, where a position was too big for the account's drawdown. Size each trade to survive the variance and your pass rate, and your cost, both improve.
+Risk of Ruin Calculator → See your odds of hitting the drawdown. Position Size Calculator → Turn your risk into a contract count. Plans page → Pick the evaluation that fits your style.
+Frequently asked questions
+How much does it really cost to get funded?
+It depends almost entirely on your pass rate. The advertised eval price is only the cost of your first attempt; if you do not pass, you pay a reset fee to try again, and most traders need several attempts. The true expected cost is the eval price plus the reset fee times the number of extra attempts you should expect, plus the one-time fee to activate the funded account. For an ETF 1-Step 50K eval ($167 eval, $47 reset, $157 funding fee), a 20% pass rate works out to roughly $500 on average, and a 10% pass rate to roughly $750, several times the sticker price. The calculator above runs this for whatever pass rate and fees you enter.
+How is the expected cost calculated?
+What is a reset and why does it dominate the cost?
+Why is the true cost higher than the eval price?
+Does ETF charge a reset or funding fee, and what are they?
+Is this calculator financial advice?
+Know the real number
+No hidden math. Pick a plan and go.
+Now that you can see the true cost of getting funded, choose the evaluation that matches how you trade. The prices in the calculator are the prices on the plan page.
+Browse evaluations
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

@@ -1,0 +1,78 @@
+Connecting VolFix to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Connecting VolFix to Rithmic
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms VolFix Connecting VolFix to Rithmic Connecting VolFix to Rithmic
+Learn how to connect VolFix to Rithmic with this easy guide.
+October 22, 2026
+Copy for LLM
+For updated instructions on how to connect VolFix to Rithmic, please visit their connection guide .
+The platform offers full functionality for sending orders through Rithmic. Follow these steps to set up the connection.
+Instructions for Connecting to Rithmic:
+Install R|Trader
+First, download and install R|Trader. Open it to sign the CME license agreement, then close the program.
+Configure Market Watch
+Navigate to Market Watch > Setup > Connections .
+Create a New Connection
+Select New and choose Rithmic .
+Enter Account Information
+Input your Rithmic username and password.
+Apply Changes
+Click Apply to confirm the connection.
+Close Connection Window
+Once successfully connected, close the Rithmic connection window.
+Choose Your Account
+From the list of accounts, select your specific account (e.g., XXXXX RT).
+Begin Trading
+Everything is now set up for you to start trading.
+Key Features:
+Complex orders (e.g., Trailing Stop, Stop Loss, Take Profit, and Trigger orders) are processed server-side, meaning they will continue to function even if the trading terminal is closed.
+You can connect multiple Rithmic logins at once (up to 3 accounts for free).
+Important Information:
+Connection Issues
+If you encounter a connection error, follow these steps:
+Set State to OFF , click Apply .
+Then set State to ON and click Apply again.
+Avoid Trading on Multiple Platforms
+Do not trade the same account on both VolFix and another platform simultaneously.
+Account Security
+Your login information is securely stored on the VolFix servers. All credentials are encrypted during storage and transmission. VolFix staff cannot access your login or password information.
+DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connect BookMap to Rithmic
+Connecting Sierra Chart to Rithmic
+Connecting to Rithmic Services
+Connect WealthCharts to Rithmic
+Connecting MotiveWave to Rithmic
+On this page
+Instructions for Connecting to Rithmic:
+Key Features:
+Important Information:

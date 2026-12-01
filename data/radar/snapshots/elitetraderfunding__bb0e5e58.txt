@@ -1,0 +1,231 @@
+Active Trade Days (ATD): How Elite Trader Funding Measures Consistency | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Consistency, reimagined
+Active Trade Days
+Active Trade Days (ATD) is how Elite Trader Funding releases rewards on most of its plans. It never caps how much you can make in a day. Instead it asks you to prove it across a set of days. Aim for the moon; just don't expect one big day to carry you.
+The reward gate on most ETF plans
+Daily floor $250 profit
+Best-day bar 30% of your best day
+First reward from 8 Active Trade Days (varies by plan)
+Most prop firms hand you a consistency rule that quietly caps your best day. ETF flipped it. On Active Trade Days you can make whatever you want on any single day, but to actually get paid, you have to show you can do it again and again. That is the whole philosophy: aim high, then prove it.
+What it is Consistency reward gate
+Daily floor $250 profit ($125 on 10K and 25K Static)
+Best-day bar 30% of your best day
+Bought before Oct 2, 2026, 2:00 PM PT $200 floor ($100 on 10K and 25K Static) and 23% of your best day
+Direct to Funded Own floor and bar, set by account size
+First reward cycle 8 ATDs (standard plans)
+Each cycle after 10 ATDs, standard (DTF & Inferno vary by size)
+Used by 1-Step, Static, EOD, DH, DTF
+What an Active Trade Day actually is
+An Active Trade Day is simply a trading day that counts toward your reward. Not every green day qualifies as an Active Trade Day, yet the profit will still increase your account balance, and only the reward credit is affected. To receive credit for an Active Trade Day, the day has to clear two bars at once.
+1. Clear the daily floor of $250
+The day has to be a real, profitable trading day. If you net at least $250 in profit ($125 on 10K and 25K Static accounts), you pass the first test. Smaller wins and losing days do not count toward your Active Trade Days, though a small win still adds to your balance, and neither sets your progress back.
+2. Clear 30% of your best day
+Your profit also has to be worth at least 30% of your single biggest day so far. So if your best day is $1,000, every counting day from then on needs to clear $300. The bigger your best day, the higher the bar you have to keep clearing.
+Put together, the bar a day has to clear is the greater of $250 or 30% of your best day so far. Clear it and the day counts. String enough of those together and you unlock a reward .
+These numbers apply to evaluations purchased on or after October 2, 2026 at 2:00 PM PT. Evaluations purchased before then keep their original rule: a $200 floor ($100 on 10K and 25K Static) and 23% of your best day. Direct to Funded keeps its own floor and bar, set by account size, and Fast Track is not changing. Your Trader Dashboard always shows the exact numbers for your account.
+Aim for the moon, then prove it
+Here is the part that matters most. Active Trade Days do not cap how much you can make in a single day. If you have a monster day, take it. ETF will never tell you that you earned too much.
+How the bar moves after a big day
+The rule: there is no daily ceiling, but a counting day must clear the greater of $250 or 30% of your best day so far. Post a huge day and the bar ratchets up; it doesn't reset after a reward, and only moves up when you set a new best day.
+Worked example: a $5,000 day pushes the bar to $1,500, so every following day now needs $1,500+ to count toward your reward.
+Why it exists: it keeps a trader honest. One big day is allowed but not guaranteed, which stops the reckless swings and proves the consistency ETF is actually paying to find before it backs you with real capital .
+Try it yourself
+Edit your daily profit and loss below, switch between Active Trade Days and the traditional consistency rule, and tune the floor and percentage to match your account. Watch how a single big day lifts the bar, and why a steady week gets you paid faster than one home run.
+Active Trade Days Traditional consistency
+4 / 8 ATDs
+Daily floor ($) % of best day Days to get paid Trading days − 8 +
+Your daily profit / loss Steady grinder One moonshot Choppy + a loss
+Day 1 Day 2 Day 3 Day 4 Day 5 Day 6 Day 7 Day 8
+Your best day of $5,000 lifted your Active Trade Day bar to $1,500 . Days under that bar don't count toward your reward, yet the profit will still increase your account balance. A moonshot day doesn't carry you to a reward; sustained performance does. You're at 4 of 8 ATDs. Keep your daily wins steady and the rest will count.
+Day P&L Best day ATD bar Counts?
+Day 1 $300 $300 $250 ✓ ATD
+Day 2 $250 $300 $250 ✓ ATD
+Day 3 $400 $400 $250 ✓ ATD
+Day 4 $5,000 $5,000 $1,500 ✓ ATD
+Day 5 $300 $5,000 $1,500 ✗
+Day 6 $450 $5,000 $1,500 ✗
+Day 7 $280 $5,000 $1,500 ✗
+Day 8 $1,200 $5,000 $1,500 ✗
+Illustrative tool. Active Trade Days defaults reflect standard Elite Sim-Funded settings for evaluations purchased on or after October 2, 2026 at 2:00 PM PT: a $250 daily floor ($125 on 10K and 25K Static), 30% of your best day, and 8 Active Trade Days for the first reward cycle, then 10. Evaluations purchased before then keep their original rule: a $200 floor ($100 on 10K and 25K Static) and 23% of your best day. Direct to Funded uses its own floor and bar, set by account size. Traditional consistency defaults to Fast Track's $100+ days and a 30% best-day cap. Your account's exact thresholds and required days can vary by plan and are shown in your Trader Dashboard.
+ATD vs the traditional consistency rule
+ETF still uses both. The classic consistency rule (on the Fast Track plan ) caps your best day at a share of total profit. Active Trade Days removes that cap and asks for proof over time instead. Same goal (real, repeatable consistency), two different ways to get there.
+Rule Active Trade Days Traditional consistency
+Single-day upside Unlimited. Make as much as you want on any day. Your biggest day can't exceed 30% of total profit.
+How you qualify Log your required number of Active Trade Days, each ≥ $250 and ≥ 30% of your best day so far. Keep your best day under the cap, plus log 8 days of $100+ for your first reward, then 10.
+After a huge day Your bar rises, so you have to prove you can sustain that level. That huge day can delay your reward until total profit grows around it.
+Used by (Elite Sim) 1-Step, Static, End of Day, Diamond Hands, DTF. Fast Track.
+The idea Aim high, then prove it across days. Don't let one day define you.
+How many Active Trade Days you need
+The required number of Active Trade Days (ATDs) depends on your plan and which reward cycle you are in. Standard accounts ask for 8 to start, then 10; the number of ATDs varies for Direct to Funded accounts.
+Rule First reward (Cycle 1) Each cycle after
+Elite Sim-Funded (standard) 8 Active Trade Days 10 per cycle
+10K Mini Inferno 5 Active Trade Days 5 per cycle
+50K Direct to Funded 15 Active Trade Days 15 per cycle
+100K Direct to Funded 20 Active Trade Days 20 per cycle
+Your account's exact requirement is always shown in your Trader Dashboard. Active Trade Days do not carry over; the count resets at the start of each new reward cycle.
+View reward details
+What ATD rewards, and where traders trip up
+What it rewards
+Swing for big days; ATD never caps how much you can make
+Steady, repeatable profits stack your Active Trade Days the fastest
+A losing or small day never erases Active Trade Day progress; it just does not add to it
+It proves to ETF you can sustain performance over time, versus benefit from variance
+Where traders trip up
+One huge day raises the bar that every subsequent day has to clear
+Days under your bar ($250, or 30% of your best day) do not qualify as an ATD
+You need a minimum number of qualifying days each cycle, no shortcuts
+Extra Active Trade Days do not bank; the count resets each new cycle
+Frequently asked questions
+What is an Active Trade Day?
+An Active Trade Day (ATD) is a single trading day that counts toward unlocking a reward. A day qualifies when two things are true: you profit at least $250 ($125 on 10K and 25K Static accounts), and that profit is at least 30% of your best single day so far. Both conditions have to be met. A small green day or a losing day does not count toward your Active Trade Days, though a green day still adds to your balance and a non-qualifying day never undoes the Active Trade Days you have already banked.
+Does ATD cap how much I can make in a single day?
+What happens to my bar after a big day?
+Did the Active Trade Day numbers change?
+How many Active Trade Days do I need to get paid?
+Do losing days or small days hurt my progress?
+Which plans use ATD, and which use the old consistency rule?
+What's the smartest way to hit my Active Trade Days?
+Get funded
+Prove it across days. Get paid.
+Active Trade Days power rewards on almost every ETF plan. Pick the evaluation that fits how you trade, get funded, and start banking consistent days on the way to LIVE ELITE.
+Browse evaluations
+Account sizes and risk parameters are subject to change.
+Ready to Start Your Trading Journey?
+Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
+Join Our Community Start Earning Now Compare Plans
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
+Tools
+ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
+Quick Links
+Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
+Legal
+Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding, LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Sign In Sign Up
+Sign Up
+Real Feedback Trusted by Our Traders
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support MontyZ
+Price if evaluation Anita Hampton
+Top Funding. Jan E
+Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
+Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+love it this is the best brokerage around. Static account is so clutch. Trevor Blow
+Great place to trade at Rico
+Payment
+Response time
+Customer service
+Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan
+Payment
+Response time
+Customer service Mohamed Benchaaira
+Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
+Excellent Platform and great pricing. SM
+Love it - ETF is great Franco
+The help center Samuel Amaral
+Good firm is ok Vincent Danville
+The approval process is good and fast. The KYC could be easier as the website times out too fast... Paul in Texas
+Love you guys Edgar Gil
+Trading with ETF has been such a great experience. I really can't think of a problem, any problem at all with them. Their 50k static (2k DD, no DLL) account that goes on sale all the time is THE MOST UNDERRATED trading product on the market! Dennis Ronan

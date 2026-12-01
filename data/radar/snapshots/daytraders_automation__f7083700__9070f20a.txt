@@ -59,8 +59,8 @@ Adjust Update Rates : Go to the Window menu, click Preferences, navigate to the 
 For more detailed advice, check out the Rithmic Advisory on Market Movements .
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connecting Finamark to Rithmic
+Handling Technical Issues and Managing Positions in rTrader Pro
+ArcTrader Platform Overview
 Onyx Platform FAQ (Rithmic-Powered)
-rTrader Pro Copier
 Connecting Quantower to Rithmic
 Connecting ATAS to Rithmic
