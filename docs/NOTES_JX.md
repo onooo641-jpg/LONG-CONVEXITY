@@ -1258,3 +1258,20 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   would alone.
 - **Before adding Topstep accounts, compare** "own streams without NY" + friend at Topstep against these figures. That is a
   follow-up test, not yet run.
+
+## 2026-12-01 — Where the own-strategy prop line stands (#826–#838)
+- **The ceiling:** #826 says a zero-edge trade stream earns at most about $3.4–3.7K per account per year from the firms' rules.
+  That is one trade a day, the best shape, and about $15 commission.
+  - 5 Lucid accounts therefore top out near $17–18K/yr from structure.
+  - #829 makes $13–15K/yr (through/touch fills), already close. Better own strategies at Lucid can add little; the real edge
+    of these setups is small (coin flips make about as much).
+- **More income needs more accounts:** LucidDaily (#835, if the cap is per product), DayTraders EOD (#836, if ≤ ~$99), TTP
+  Prime (#837, if EOD-only). Each hinges on a support answer, so the research frontier here now waits on Jx's support replies.
+- **Tested and failed today, so not to repeat:**
+  - own setups with 2R targets (#822);
+  - DayTraders Static (#823);
+  - small targets with selection by coin flips (#824);
+  - 2–3 streams per account (#830, #831; a modelling artifact before correction);
+  - a wider market pool (#832);
+  - quiet windows (#833);
+  - one trade a day from two streams (#838; slightly better, below the bar).

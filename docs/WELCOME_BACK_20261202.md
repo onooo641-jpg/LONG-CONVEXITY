@@ -43,6 +43,9 @@
   | TTP Prime's drawdown is end-of-day only (Q11; TTP is on the SC alert list) | TTP 5 accounts (#837) | +$12.1K |
 
   - Each "no" closes that line. Lucid alone (#829) stands without any of them.
+- **Why more accounts and not better strategies:** the firms' rules pay at most about $3.5K per account a year to trades with
+  no edge, so 5 Lucid accounts top out near $17–18K. #829 already makes $13–15K. Growth now comes from more accounts, which is
+  what your support answers unlock.
 - **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
   - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
 
