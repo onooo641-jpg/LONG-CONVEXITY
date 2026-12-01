@@ -51,3 +51,8 @@ uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826
   #826 (the firm's rules), not by any setup's history.
 - Judged as #825: from 2026-12-02 on, at the first check after 40 forward trades per setup. Pass needs mean net per trade > $0
   and a net-positive LucidFlex (40% rule) recycle path, for ≥ 3 setups.
+
+## Addendum A (2026-12-01, before running): trade frequency
+- At each product's best k (LucidFlex 40% rule 1.25; LucidDaily 1.5; Topstep 1.75 = the middle of its 1.5–2.0 plateau), thin
+  the friend's trade dates at random (seed 1) to about 50, 100 and 150 trades a year, plus all ~200.
+- Same zero-edge outcomes, 200 runs. Descriptive; no pass/fail.
