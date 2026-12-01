@@ -142,6 +142,11 @@ def day_start(now: pd.Timestamp) -> pd.Timestamp:
     return start.tz_convert("UTC")
 
 
+def since_roll(minute: int) -> int:
+    """Minutes since the 18:00 ET session roll (0..1439), so deadlines after midnight sort after the evening."""
+    return (minute - SESSION_ROLL_HOUR * 60) % 1440
+
+
 def et_minute(ts: pd.Timestamp) -> int:
     ny = ts.tz_convert(NY)
     return ny.hour * 60 + ny.minute
@@ -333,9 +338,11 @@ class LiveEngine:
         # feed is exactly when an order must not be left resting unattended, so
         # a broken feed has to drive the session to its end rather than postpone
         # the steps that end it.
-        if minute >= self.cfg.cutoff_minute and not self.past_deadline:
+        # Compared as minutes since the 18:00 CME roll, so a session that crosses midnight (#828 ASIA: entries to 22:30,
+        # flat 01:30) keeps its order of events. For the New York session this is the same comparison as before.
+        if since_roll(minute) >= since_roll(self.cfg.cutoff_minute) and not self.past_deadline:
             self.close_out(now)
-        if minute >= self.cfg.flat_minute and not self.flattened:
+        if since_roll(minute) >= since_roll(self.cfg.flat_minute) and not self.flattened:
             self.flatten(now)
 
         # Finishing is a statement about the account, not about the clock: the
@@ -552,6 +559,8 @@ class LiveEngine:
         """
         flat = (now.tz_convert(NY).normalize()
                 + pd.Timedelta(minutes=self.cfg.flat_minute)).tz_convert("UTC")
+        if flat <= now:                       # a flat time after midnight (#828 ASIA) is tomorrow's calendar date
+            flat += pd.Timedelta(days=1)
         try:
             conflict = self.hedge.claim(self.cfg.market, int(row.direction), key, now, flat, engine=self.cfg.engine_id)
         except (HedgeRegistryError, TimeoutError, OSError) as exc:

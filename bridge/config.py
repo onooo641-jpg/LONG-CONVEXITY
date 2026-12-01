@@ -85,6 +85,13 @@ def _env(name: str, default=MISSING, cast=str):
     return cast(raw)
 
 
+def _session_defaults() -> tuple[int, int]:
+    """Entry cutoff and flat minutes: the session's own for a #828 engine, else 15:30 / 16:00 ET."""
+    from .signals import session_minutes
+    got = session_minutes(os.environ.get("BRIDGE_STRATEGY", "ltf_sweep"))
+    return got if got else (15 * 60 + 30, 16 * 60)
+
+
 def _strategy(name: str) -> str:
     from .signals import STRATEGY_NAMES
     if name not in STRATEGY_NAMES:
@@ -201,8 +208,8 @@ class Config:
             # fails the suite. An earlier cutoff was measured and rejected --
             # every candidate was a value picked by looking at its own P&L,
             # and the engine stops when the day's work is finished anyway.
-            cutoff_minute=_env("BRIDGE_CUTOFF_MINUTE", 15 * 60 + 30, int),
-            flat_minute=_env("BRIDGE_FLAT_MINUTE", 16 * 60, int),
+            cutoff_minute=_env("BRIDGE_CUTOFF_MINUTE", _session_defaults()[0], int),
+            flat_minute=_env("BRIDGE_FLAT_MINUTE", _session_defaults()[1], int),
             max_bar_age_s=_env("BRIDGE_MAX_BAR_AGE_S", 150.0, float),
             preset=preset,
             account_start=_env("BRIDGE_ACCOUNT_START", 50000.0, float),

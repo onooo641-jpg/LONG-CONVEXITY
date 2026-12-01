@@ -18,10 +18,12 @@ LIVE_CONFIG = LTFSweepConfig(min_session_bars=0)
 OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_reversal")   # ote_retracement repaints (#822 replay gate)
 #: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.
 VARIANTS = tuple(f"{n}@{r}" for r in ("1.0", "1.25") for n in OWN)   # 1.25R: #827 (shape from #826)
-STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS})
+#: #828: session opening-range retest at the Lucid shape (1.25R), name -> (session, range minutes).
+SESSION_ORB = {"session_orb_ASIA_30": ("ASIA", 30), "session_orb_LONDON_30": ("LONDON", 30), "session_orb_NY_15": ("NY", 15)}
+STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS, *SESSION_ORB})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).
-LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
+LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in SESSION_ORB}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
 CONFIG_CLASS = {"silver_bullet": "SilverBulletConfig", "turtle_soup": "TurtleSoupConfig", "ob_retest": "OBRetestConfig",
                 "breaker_retest": "BreakerConfig", "sfp_reversal": "SFPConfig"}
@@ -41,6 +43,10 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
     """The model's orders from the bars known at ``now`` (1-minute bars with time columns)."""
     if strategy == "ltf_sweep":
         return generate_orders(bars1m, LIVE_CONFIG)
+    if strategy in SESSION_ORB:
+        from strategies import session_orb
+        sess, length = SESSION_ORB[strategy]
+        return session_orb.generate_orders(bars1m, session_orb.SessionORBConfig(session=sess, range_minutes=length, target_r=1.25))
     five = closed_5m(bars1m, now)
     if five.empty:
         return pd.DataFrame()
@@ -54,3 +60,12 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
             o["strategy"] = strategy
         return o
     return registry.generate(strategy, five)
+
+
+def session_minutes(strategy: str) -> tuple[int, int] | None:
+    """(entry cutoff, flat) minutes for a #828 session engine, from strategies/session_orb.SESSIONS; None otherwise."""
+    if strategy not in SESSION_ORB:
+        return None
+    from strategies.session_orb import SESSIONS
+    _, deadline, flat = SESSIONS[SESSION_ORB[strategy][0]]
+    return deadline, flat

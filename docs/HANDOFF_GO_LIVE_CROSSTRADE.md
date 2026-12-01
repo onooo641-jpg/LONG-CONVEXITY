@@ -222,3 +222,21 @@ and run things there. This file carries the context between them.
   `BRIDGE_HEDGE_REGISTRY` file for all of them (and for the friend's engine, if it runs on this PC).
 - **A free forward log runs every weekday on Actions** (`data/forward/own822_log.csv`). The first real account waits for 20
   clean sessions there.
+
+## #828 session engines (added 2026-12-01; PASS, forward log first)
+- **What:** 3 of Jx's own strategies, one per Lucid account. Each trades one session a day: `BRIDGE_STRATEGY=` one of
+  `session_orb_ASIA_30`, `session_orb_LONDON_30`, `session_orb_NY_15`.
+  - The entry cutoff and flat time are set automatically from the session (`bridge/signals.session_minutes`).
+  - The Asia engine crosses midnight; the engine compares times from the 18:00 roll.
+- **When the PC must be on** (start 5 minutes before):
+
+  | Session | New York time | Malaysia time |
+  |---|---|---|
+  | ASIA | 19:55 → 01:30 | 08:55 → 14:30 |
+  | LONDON | 02:55 → 08:30 | 15:55 → 21:30 |
+  | NY | 09:25 → 15:55 | 22:25 → 04:55 |
+
+  Malaysia is 13 hours ahead of New York in winter and 12 in summer.
+- **Not before:** 20 clean sessions in the daily forward log (`data/forward/own822_log.csv`, the session_orb rows).
+- **Tests:** `tests/test_bridge_session_orb.py`. The live engine sends exactly the generator's order on 3 days × 3 sessions,
+  Asia across midnight included.

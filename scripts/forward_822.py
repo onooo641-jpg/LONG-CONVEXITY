@@ -32,7 +32,7 @@ NY = "America/New_York"
 URL = "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1m&range=7d"
 LOG = Path(__file__).resolve().parent.parent / "data" / "forward" / "own822_log.csv"
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
-MODELS = ("ltf_sweep",) + signals.OWN + signals.VARIANTS   # VARIANTS: #825 forward-only (1.0R targets)
+MODELS = ("ltf_sweep",) + signals.OWN + signals.VARIANTS + tuple(signals.SESSION_ORB)   # VARIANTS: #825/#827; SESSION_ORB: #828
 
 
 def cfg() -> Config:
@@ -70,8 +70,18 @@ def run_model(name: str, bars: pd.DataFrame, day: str) -> list[dict]:
     with tempfile.TemporaryDirectory() as tmp:
         j = Journal(Path(tmp) / "j.jsonl")
         eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf, bars=bars), journal=j, risk_usd=900.0)
-        start = "06:55" if name != "ltf_sweep" else "09:30"
-        for m in pd.date_range(pd.Timestamp(f"{day} {start}", tz=NY), pd.Timestamp(f"{day} 15:29", tz=NY), freq="1min"):
+        if name in signals.SESSION_ORB:
+            cutoff, flat = signals.session_minutes(name)
+            conf = dataclasses.replace(conf, cutoff_minute=cutoff, flat_minute=flat)
+            eng.cfg = conf
+            sess = signals.SESSION_ORB[name][0]
+            t0 = {"ASIA": pd.Timestamp(f"{day} 19:55", tz=NY) - pd.Timedelta(days=1),
+                  "LONDON": pd.Timestamp(f"{day} 02:55", tz=NY), "NY": pd.Timestamp(f"{day} 09:25", tz=NY)}[sess]
+            span = pd.date_range(t0, t0 + pd.Timedelta(hours=3), freq="1min")
+        else:
+            start = "06:55" if name != "ltf_sweep" else "09:30"
+            span = pd.date_range(pd.Timestamp(f"{day} {start}", tz=NY), pd.Timestamp(f"{day} 15:29", tz=NY), freq="1min")
+        for m in span:
             eng.tick(m.tz_convert("UTC"))
             if eng.closed:
                 break
