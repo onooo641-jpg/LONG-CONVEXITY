@@ -225,3 +225,34 @@ uv run python -m scripts.batch_nf58_20261201 --nav | tee docs/jx_runs/batch_nf58
 - **Why so few:** most NAV-priced filers are non-traded vehicles (interval funds, non-traded BDCs and REITs such as CION, MSIF,
   KBSR). They cannot be bought on an exchange, and Yahoo has no price for them.
 - **Not pursued further** without a NAV-history source for exchange-traded closed-end funds.
+
+## Addendum #814 (registered 2026-12-01, before its data is fetched): small going-private cash mergers (Schedule 13E-3)
+**Mechanism.** A controlling holder or an affiliate buys out the minority for cash. A 13E-3 is required because an affiliate is
+on both sides. In illiquid small caps, the stock can trade well below the agreed cash price until completion. Funds cannot
+trade size there, so the spread stays for small buyers.
+- **Who pays:** the acquirer's fixed price.
+- **Capacity:** liquidity. Position capped at **$5,000** and at 10% of the day-1 dollar volume.
+
+**Decision-time table.**
+| Decision | Input | Known when |
+|---|---|---|
+| Select | SC 13E3 states a merger with a cash price per share | filing day 0 |
+| Enter | buy at the close of the first trading day after the filing; skip if close ≥ cash price | day 1 close |
+| Exit (outcome) | the cash price at completion | completion filing |
+| Exit if terminated | close 5 trading days after the termination filing | when it happens |
+
+**Data.** EDGAR full-text search 2015–2026: SC 13E3 and SC 13E3/A containing "merger" and "per share in cash"; snippets for
+price, completion and termination. Yahoo daily prices with volume.
+
+**Payoff:** shares × (exit − day-1 close) − $2.
+- **Holding:** day 1 → completion or termination filing; 180 days if neither is found.
+- **Also reported:** the completion rate, and deals with no resolution as a separate count.
+
+**Stage 1 (2022–26, kill only):** KILL if the median ≤ $0, or completion of resolved deals < 70%.
+
+**Stage 2 (2015–26), PASS needs all of:**
+- mean > $0 with t ≥ 2;
+- ≥ $1,500/yr;
+- no bad year (≥ 5 deals and a negative total);
+- top deal < 30%;
+- **profit ÷ peak capital ≥ 50%/yr**.

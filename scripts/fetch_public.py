@@ -2732,6 +2732,16 @@ def job_unf58roundup():
 JOBS["unf58roundup"] = job_unf58roundup
 
 
+def job_unf58gpmerge():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf58gpmerge as _j
+    _j()
+
+
+JOBS["unf58gpmerge"] = job_unf58gpmerge
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

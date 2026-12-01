@@ -6194,3 +6194,54 @@ def job_unf58roundup():
     (OUT / "nf58_roundup_snips.json.gz").write_bytes(gzip.compress(json.dumps(snips).encode()))
     print(f"  wrote nf58_roundup_snips.json.gz: {len(snips)} docs", flush=True)
     save("nf58_roundup_diag.json", diag)
+
+
+def job_unf58gpmerge():
+    """NF58 #814: 13E-3 going-private cash mergers; price/completion snippets; Yahoo prices with volume."""
+    import gzip
+    rows, diag = [], {}
+    st, tick = _sec("https://www.sec.gov/files/company_tickers.json")
+    cik2t = {}
+    if isinstance(tick, dict):
+        for v in tick.values():
+            cik2t.setdefault(int(v["cik_str"]), v["ticker"])
+    for form in ("SC 13E3", "SC 13E3/A"):
+        for y in range(2015, 2027):
+            hits = _efts('"merger" "per share in cash"', form, f"{y}-01-01", f"{y}-12-31")
+            diag[f"{form} {y}"] = len(hits)
+            for h in hits:
+                s = h.get("_source", {})
+                adsh = s.get("adsh") or h.get("_id", "").split(":")[0]
+                for cik in s.get("ciks", [])[:1]:
+                    rows.append({"form": form, "cik": int(cik), "name": (s.get("display_names") or [""])[0],
+                                 "file_date": s.get("file_date"), "adsh": adsh, "file": h.get("_id", "").split(":")[-1],
+                                 "ticker": cik2t.get(int(cik))})
+        print(f"  {form}: {sum(v for k, v in diag.items() if k.startswith(form + ' '))} hits", flush=True)
+    df = pd.DataFrame(rows).drop_duplicates(["adsh", "file"])
+    save("nf58_gpmerge_filings.parquet", df)
+    snips = {}
+    for r in df.itertuples():
+        u = f"https://www.sec.gov/Archives/edgar/data/{r.cik}/{r.adsh.replace('-', '')}/{r.file}"
+        st, d = _sec(u)
+        txt = _text(d if isinstance(d, str) else "")
+        key = r"per share in cash|merger consideration|completed|consummat|terminat|effective time"
+        snips[f"{r.form}|{r.adsh}|{r.file}"] = {"status": st, "s": _snips(txt, key, width=220, cap=30)}
+    (OUT / "nf58_gpmerge_snips.json.gz").write_bytes(gzip.compress(json.dumps(snips).encode()))
+    print(f"  wrote nf58_gpmerge_snips.json.gz: {len(snips)} docs", flush=True)
+    px = []
+    first = df[df["form"] == "SC 13E3"].sort_values("file_date").groupby("cik").first().reset_index()
+    for r in first[first["ticker"].notna()].itertuples():
+        p1 = int(pd.Timestamp(r.file_date).timestamp()) - 10 * 86400
+        st, d = req(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(r.ticker)}?period1={p1}&period2={p1 + 420 * 86400}"
+                    "&interval=1d", None, 30, {"User-Agent": "Mozilla/5.0"})
+        time.sleep(0.3)
+        try:
+            res = d["chart"]["result"][0]
+            q0 = res["indicators"]["quote"][0]
+            for ts, c, v in zip(res["timestamp"], q0["close"], q0["volume"]):
+                if c is not None:
+                    px.append({"ticker": r.ticker, "cik": r.cik, "t": int(ts), "c": float(c), "v": float(v or 0)})
+        except Exception:  # noqa: BLE001
+            diag.setdefault("px_fail", []).append([r.ticker, r.file_date, st])
+    save("nf58_gpmerge_px.parquet", pd.DataFrame(px))
+    save("nf58_gpmerge_diag.json", diag)
