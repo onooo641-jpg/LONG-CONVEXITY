@@ -287,3 +287,11 @@ price, completion and termination. Yahoo daily prices with volume.
 - **Common cause:** free data (Yahoo, and SEC's current ticker list) drops delisted companies. Every completed corporate event is
   missing, and only pending ones remain: a survivorship bias in reverse. Testing #810, #811 and #814 properly needs
   delisted-inclusive daily prices (a paid source). **That is Jx's decision (spending).**
+
+## #804b forward log automated (2026-12-01)
+`scripts/forward_804b.py`, daily via `.github/workflows/forward_804b.yml`; log at `data/forward/nf58_804b_log.csv`.
+- **Same parsers** as #804.
+- **Entry:** the first close after the filing. **Skip** if 99 shares cost more than $5,000, or the close is at or above the
+  maximum offer price.
+- **Exit:** the final price from the results amendment.
+- **Bar, as registered:** mean > $0 at the $50 fee after 10 closed deals. Then a broker check before money.

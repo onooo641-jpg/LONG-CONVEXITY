@@ -1,0 +1,46 @@
+# #804b forward paper log: US odd-lot tender offers with a $5,000 per-deal cap (docs/PREREG_BATCH_NF58_20261201.md).
+# Daily; reads SEC EDGAR (generic client name, no personal data) and Yahoo; writes data/forward/nf58_804b_log.csv.
+name: forward-804b
+
+on:
+  schedule:
+    - cron: "17 23 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [scripts/forward_804b.py, .github/workflows/forward_804b.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forward-804b
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Forward log
+        run: |
+          mkdir -p docs/jx_runs data/forward
+          uv run python scripts/forward_804b.py 2>&1 | tee -a docs/jx_runs/forward_804b.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/forward docs/jx_runs/forward_804b.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "forward 804b: run ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
