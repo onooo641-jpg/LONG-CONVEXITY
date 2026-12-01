@@ -178,7 +178,7 @@ and run things there. This file carries the context between them.
   2. Make a random topic:
      `python -c "import secrets;print('jx-bot-'+secrets.token_hex(8))"`
   3. Subscribe to that topic in the app.
-  4. Set it before starting the bot: in PowerShell, `$env:BRIDGE_NTFY_TOPIC="<topic>"`, or add it to the bot's `.env`.
+  4. Set it before starting the bot: in PowerShell, `$env:BRIDGE_NTFY_TOPIC="<topic>"`, or set it permanently with `setx BRIDGE_NTFY_TOPIC <topic>` (new windows only).
   5. Anyone who knows the topic can read the alerts, so keep it random.
 - **Not covered:** if the PC itself dies, nothing is sent. Check the app once a day; a session with no "session done" alert means
   the bot did not finish.
