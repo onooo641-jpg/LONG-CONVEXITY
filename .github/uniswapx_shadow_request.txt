@@ -1,0 +1,2 @@
+# #820 shadow quoter: DIR HOURS_TOTAL (stops at 150 RFQ-won orders or 96 h)
+data/uniswapx_shadow 96

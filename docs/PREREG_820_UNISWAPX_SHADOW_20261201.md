@@ -26,3 +26,16 @@ simulate the route's transaction with `eth_call` on a public Arbitrum RPC at fil
 - p95 quote latency ≤ 350 ms.
 
 **Otherwise STOP** the quoter plan and record why. No money is spent in this stage. No orders are sent; `eth_call` only.
+
+## Mechanical amendment (2026-12-01, before any #820 data)
+- **`eth_call` simulation is replaced by a post-fill re-quote.** Simulating an aggregator swap from an address that does not
+  hold the input token fails without balance and allowance state overrides, which public Arbitrum RPCs do not support for
+  arbitrary ERC-20s.
+- **The execution check is now** the best route output (same sources, the 350 ms budget not applied) quoted at the first poll
+  after the order disappears from the open list, i.e. at fill time.
+- **"Profit if won" = post-fill route output net of gas − our quote.** With atomic routing (no inventory), our fill would
+  execute at the fill-time route price, so this keeps the winner's-curse check.
+- The GO bar is unchanged.
+
+**Run:** `.github/workflows/uniswapx_shadow.yml`, started by `.github/uniswapx_shadow_request.txt`. Chained 5.5 h sessions stop
+at ≥ 150 RFQ-won orders or 96 h. Tool `tools/uniswapx_shadow.py`; tests `tests/test_uniswapx_shadow.py`.
