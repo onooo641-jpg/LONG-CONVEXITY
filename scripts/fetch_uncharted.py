@@ -6528,7 +6528,8 @@ def job_uhelpsitemaps():
     for sm in sites:
         st, d = req(sm, None, 30, {"Accept": "application/xml,text/xml", "User-Agent": "Mozilla/5.0"})
         found = re.findall(r"<loc>([^<]+)</loc>", d if isinstance(d, str) else "")
-        found = [u for u in found if "/en" in u or "lucidtrading" in u]
+        # DayTraders' articles have no "/en" in their path (daytraders.com/help/articles/...): keep them (fixed 2026-12-01).
+        found = [u for u in found if "/en" in u or "lucidtrading" in u or "daytraders.com/help/" in u]
         print(f"  {sm}: status {st}, {len(found)} urls", flush=True)
         urls += found[:400]
     out = {}

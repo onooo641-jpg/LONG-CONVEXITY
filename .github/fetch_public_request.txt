@@ -1,2 +1,2 @@
-# help-centre sitemaps (support answers from official pages)
+# help-centre sitemaps again: DayTraders articles were filtered out (fixed); needed for its call-to-live rule (#836/#841)
 uhelpsitemaps
