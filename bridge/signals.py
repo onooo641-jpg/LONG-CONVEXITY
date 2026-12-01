@@ -23,10 +23,17 @@ SESSION_ORB = {"session_orb_ASIA_30": ("ASIA", 30), "session_orb_LONDON_30": ("L
                # #829: ES (MES) engines, range 8-60 points; run with BRIDGE_MARKET=ES
                "session_orb_ES_NY_15": ("NY", 15), "session_orb_ES_LONDON_30": ("LONDON", 30)}
 SESSION_ORB_RANGE = {"session_orb_ES_NY_15": (8.0, 60.0), "session_orb_ES_LONDON_30": (8.0, 60.0)}
-STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS, *SESSION_ORB})
+#: #835: the same five streams at 1.5R for LucidDaily accounts ("<name>@1.5").
+SESSION_ORB_DAILY = tuple(f"{n}@1.5" for n in SESSION_ORB)
+
+
+def _orb_base(strategy: str) -> tuple[str, float]:
+    base, _, r = strategy.partition("@")
+    return base, float(r) if r else 1.25
+STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS, *SESSION_ORB, *SESSION_ORB_DAILY})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).
-LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in SESSION_ORB}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
+LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in SESSION_ORB}, **{n: 0 for n in SESSION_ORB_DAILY}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
 CONFIG_CLASS = {"silver_bullet": "SilverBulletConfig", "turtle_soup": "TurtleSoupConfig", "ob_retest": "OBRetestConfig",
                 "breaker_retest": "BreakerConfig", "sfp_reversal": "SFPConfig"}
@@ -46,11 +53,12 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
     """The model's orders from the bars known at ``now`` (1-minute bars with time columns)."""
     if strategy == "ltf_sweep":
         return generate_orders(bars1m, LIVE_CONFIG)
-    if strategy in SESSION_ORB:
+    if _orb_base(strategy)[0] in SESSION_ORB:
         from strategies import session_orb
-        sess, length = SESSION_ORB[strategy]
-        lo, hi = SESSION_ORB_RANGE.get(strategy, (20.0, 150.0))
-        return session_orb.generate_orders(bars1m, session_orb.SessionORBConfig(session=sess, range_minutes=length, target_r=1.25,
+        base, r = _orb_base(strategy)
+        sess, length = SESSION_ORB[base]
+        lo, hi = SESSION_ORB_RANGE.get(base, (20.0, 150.0))
+        return session_orb.generate_orders(bars1m, session_orb.SessionORBConfig(session=sess, range_minutes=length, target_r=r,
                                                                                 min_range=lo, max_range=hi))
     five = closed_5m(bars1m, now)
     if five.empty:
@@ -69,8 +77,9 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
 
 def session_minutes(strategy: str) -> tuple[int, int] | None:
     """(entry cutoff, flat) minutes for a #828 session engine, from strategies/session_orb.SESSIONS; None otherwise."""
-    if strategy not in SESSION_ORB:
+    base = _orb_base(strategy)[0]
+    if base not in SESSION_ORB:
         return None
     from strategies.session_orb import SESSIONS
-    _, deadline, flat = SESSIONS[SESSION_ORB[strategy][0]]
+    _, deadline, flat = SESSIONS[SESSION_ORB[base][0]]
     return deadline, flat
