@@ -45,5 +45,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     there.
 
 ## The Trading Pit (only if Jx accepts the SC Investor Alert List caveat)
-11. "On Futures Prime 50K, is the maximum loss checked on open (unrealized) P&L intraday, or only on end-of-day balances? May I
-    run my own automated strategy on up to 5 Prime accounts?" If end-of-day only, #837 says about $12K/yr from 5 accounts.
+11. **Answered from TTP's own page (2026-12-01):** the Prime drawdown trails the end-of-day balance on closed P&L. Still to ask:
+    "May I run my own automated strategy on up to 5 Prime accounts, including evening-session trades (opened after the 17:00 CT
+    reopen and closed by 00:30 CT)? And may I run, on my own account, an automated strategy written by another person?"
+    #837: about $13K/yr from 5 accounts (or $10.7K without the evening session). The friend's strategy there also qualifies.

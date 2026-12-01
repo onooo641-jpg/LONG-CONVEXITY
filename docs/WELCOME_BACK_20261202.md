@@ -40,7 +40,7 @@
   |---|---|---|
   | Lucid's 5-account cap is per product (Q9) | LucidDaily 5 accounts at 1.5R (#835) | +$12.7K |
   | DayTraders EOD 50K costs ≤ ~$99 (Q10) | DayTraders 5 accounts (#836) | +$8.1K (up to 20 accounts allowed) |
-  | TTP Prime's drawdown is end-of-day only (Q11; TTP is on the SC alert list) | TTP 5 accounts (#837) | +$12.1K |
+  | You accept TTP's SC alert-list caveat (drawdown confirmed end-of-day on TTP's own page; Q11 for the evening session) | TTP 5 accounts (#837) | +$13.2K (+$10.7K without Asia) |
 
   - Each "no" closes that line. Lucid alone (#829) stands without any of them.
 - **Why more accounts and not better strategies:** the firms' rules pay at most about $3.5K per account a year to trades with

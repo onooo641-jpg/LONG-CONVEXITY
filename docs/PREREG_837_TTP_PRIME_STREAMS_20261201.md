@@ -52,3 +52,17 @@ uv run python -m scripts.ttp_837_20261201 | tee docs/jx_runs/ttp_837_20261201.tx
 - **Also reported (information):** the friend's strategy on TTP Prime under the verified close-only rule (single account,
   coin flip). The pre-live audit had it at $50,495 close-only but judged real-time. Whether TTP allows a strategy written by
   someone else ("copying from other traders or sources is prohibited") is a support question.
+
+### Addendum A result (`docs/jx_runs/ttp_837b_20261201.txt`): #837 PASS on the verified rule
+| Close-only drawdown (verified), $99, reset $79 | 2021–26 $/yr | Holdout $/yr | Cash on hand |
+|---|---|---|---|
+| **5 streams** | **$13,223** | **$15,271** | $3,230 |
+| 4 streams (no ASIA, safe reading of "no overnight") | $10,689 | $13,965 | $2,688 |
+
+- **#837: PASS**, conditional on Jx accepting the SC Investor Alert List caveat. Use the 4-stream version unless TTP confirms
+  that evening-session trades closed before 14:55 CT are allowed.
+- **The friend's strategy at TTP Prime, close-only, 1 account, 2016–26:**
+  - real $50,495 ($4,662/yr); coin flip $18,512 (98% positive); dip −$4,920.
+  - That **meets the prop qualifying bar** (real ≥ $19,017, coin flip ≥ $5,000, dip ≥ −$5,794).
+  - TTP's "copying from other traders or sources is prohibited" makes running someone else's strategy a support question.
+  - If the friend also traded it there, it would count as mirrored trading between users.
