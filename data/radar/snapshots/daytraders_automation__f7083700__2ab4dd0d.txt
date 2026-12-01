@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -64,9 +63,9 @@ For further assistance, contact Rithmic customer support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Handling Technical Issues and Managing Positions in rTrader Pro
+Account Manager
 Risk Management - Rithmic rTrader
 Trading Hours, Holidays and Overnight Positions
 Glossary
-How to Request a Payout
 On this page
 Available Auto Liquidate Criteria:

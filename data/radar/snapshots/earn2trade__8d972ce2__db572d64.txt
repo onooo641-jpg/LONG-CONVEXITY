@@ -1,0 +1,36 @@
+How Does Drawdown Work on an Access LiveSim® Account? | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+العربية English Français Português Español English
+العربية English Français Português Español English
+Search for articles...
+All Collections
+Evaluation
+Earn2Trade Access
+How Does Drawdown Work on an Access LiveSim® Account?
+How Does Drawdown Work on an Access LiveSim® Account?
+Written by Orianna F.
+Updated today
+Your Access LiveSim® account uses an End-of-Day (EOD) drawdown that moves up only at the end of the trading day as your account balance reaches new highs, and then locks permanently at starting balance + $100.
+Drawdown Allowance by Account Size
+Your minimum account balance ("floor") starts below your starting balance by your drawdown allowance:
+25K Account: $1,000 drawdown (floor starts at $24,000; locks at $25,100)
+50K Account: $2,000 drawdown (floor starts at $48,000; locks at $50,100)
+100K Account: $3,000 drawdown (floor starts at $97,000; locks at $100,100)
+150K Account: $4,500 drawdown (floor starts at $145,500; locks at $150,100)
+Example:
+On a 50K Access LiveSim® account ($2,000 drawdown), your minimum balance starts at $48,000, locks permanently at $50,100 once your end-of-day balance reaches $52,100 (or when you request a payout), and remains at $50,100 even after a withdrawal lowers your cash balance.
+Notes:
+Traders must be aware that open equity losses are taken into consideration when calculating whether or not the account failed on this rule. This means that if an open position dips your account balance below the minimum account balance, your evaluation attempt will fail.
+Your minimum balance locks permanently at starting balance + $100 as soon as your end-of-day balance reaches starting balance + drawdown allowance + $100 , or earlier if you submit a payout request.
+Related Articles
+What is a Trailing Drawdown?
+How Does "End of Day Drawdown" Work?
+Drawdown types
+What Happens When I Complete My Access Evaluation?
+How Do LiveSim® Withdrawals Work in Access?
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+The Trader Career Path
+The Gauntlet Mini™
+Beginner Crash Course
+Risk Disclaimer

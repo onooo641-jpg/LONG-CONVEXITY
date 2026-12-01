@@ -1,3 +1,4 @@
+Signature: Payouts Anytime | MyFundedFutures
 MyFundedFutures
 About us
 How it works
@@ -44,7 +45,6 @@ Fintevo
 Blogs
 FAQ
 © 2023- 2026    MyFundedFutures. All rights reserved.
-Signature: Payouts Anytime | MyFundedFutures
 New name Same rules, same sizes, now Signature
 Simple rules. Payouts on your schedule.
 Our simplest futures prop plan: fewer rules to track, pass the evaluation in a single trade, and request a payout the same day you qualify.
@@ -161,17 +161,17 @@ Real Signature Traders. Real Payouts.
 Updated daily. Evaluation and Sim Funded accounts use simulated trading, with real cash payouts.
 Fastest Payout
 Purchase to first approved payout
-5 min fastest this week
-1 Signature 10K 5 min
-2 Signature 10K 6 min
-3 Signature 10K 6 min
+2 min fastest this week
+1 Signature 20K 2 min
+2 Signature 10K 3 min
+3 Signature 10K 4 min
 View board →
 Most Payouts in a Day
 Approved payouts on one account in one day
 7 most in one day
 1 Signature 5K 7 payouts
-2 Signature 20K 6 payouts
-3 Signature 20K 5 payouts
+2 Signature 5K 7 payouts
+3 Signature 20K 6 payouts
 View board →
 See Full Leaderboard
 Recent Signature payouts.

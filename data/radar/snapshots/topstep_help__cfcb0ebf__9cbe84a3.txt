@@ -1,0 +1,176 @@
+Topstep Limited Products | Topstep Help Center Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Skip to main content
+Discord Topstep TopstepTV
+Discord Topstep TopstepTV
+Search for articles...
+All Collections
+Topstep Program
+Topstep Limited Products
+Topstep Limited Products
+Special drops. Purchase limits apply. Read first.
+Updated today
+Table of contents
+Overview
+Limited Products are new or promotional offerings that aren't part of Topstep's standard catalog. They are separate from Topstep Labs . Each one has its own limits, such as how many you can purchase at a time.
+Every Limited Product is listed below as it launches.
+How Limited Products Work
+Outside the standard catalog: Limited Products are new or promotional offerings.
+Not part of Labs: Labs drops are listed in the Topstep Labs article.
+Purchase limits: Each product has its own limit on how many you can purchase at a time. The limit is listed with each product.
+Limited Products
+Product
+Launch Date
+$500K Trading Combine
+December 2026
+Limited Product Parameters
+$500K Trading Combine
+The $500K Trading Combine is a limited-release Trading Combine. Our biggest yet. It has a $50,000 Profit Target and a $20,000 static Maximum Loss Limit . Pass the Trading Combine to move to an Express Funded Account® (XFA), where Payouts are capped at $50,000 per request and $150,000 total. There is no path to Live.
+Phase 1: Trading Combine®
+Parameter
+Value
+Account Size
+$500,000
+Profit Target
+$50,000
+Max Loss Limit
+$20,000 (static, non-trailing 🔥)
+Max Contracts
+25 mini / 250 micro
+Consistency Target
+55%
+Daily Loss Limit (DLL)
+Mandatory $10,000
+Price
+$1,499 one-time — no subscription. 90 Day Expiration
+Resets
+Not Available
+Funded Activation Fee
+Free
+Phase 2: Express Funded Account® (XFA)
+Parameter
+Value
+Starting Balance
+$0
+Path
+Standard
+Activation Fee
+Free
+Max Loss Limit
+$20,000 (Static. after first Payout, MLL sets to $0)
+Daily Loss Limit
+$10,000
+Payout Cap
+The Payout Cap is $50,000 per Payout, up to 50% of the eligible balance. $150,000 max per account. Once you request a total of $150,000, the account closes.
+Profit Split
+90/10
+Max Contracts
+25 mini / 250 micro, based on the Scaling Plan below
+Back2Funded
+Not Available
+Scaling Plan
+Balance
+Lots
+Below $1,500
+3 Lots
+$1,500 - $2,000
+4 Lots
+$2,000 - $3,000
+5 Lots
+$3,000 - $4,500
+10 Lots
+$4,500 - $6,000
+15 Lots
+$6,000 - $8,000
+20 Lots
+Above $8,000
+25 Lots
+Learn more about how the Scaling Plan works here .
+👉 For all Limited offerings, be sure to check the Risk Adjustments article to see how high-risk products and CPI restrictions may affect your account.
+Limited Product FAQs
+$500K Trading Combine FAQs
+​ What does "static" Maximum Loss Limit mean?
+The $20,000 Maximum Loss Limit in the Trading Combine is fixed at $480,000 and never moves up, no matter how much the account grows. If the $500K account grows to $530,000, the limit is still $480,000, which gives you $50,000 of room. In the Express Funded Account, the Maximum Loss Limit moves to $0 after your first Payout, like all other Topstep XFAs.
+How much does it cost?
+$1,499, one time (subject to taxes). No Rebills, no Resets. The Responsible Trading Discount does not apply.
+What happens after I pass?
+You move to an Express Funded Account (XFA) with a free activation, on the Standard path.
+How do Payouts work?
+You can request up to $50,000 per Payout, up to $150,000 total. To be eligible for a Payout, you need 5 winning days of $2,000 or more. There is no limit to the number of Payouts you can request, aside from the $150,000 total Payout cap.
+Each request can be up to 50% of your eligible balance. The 90/10 profit split applies.
+Does the $500K Trading Combine lead to a Live Funded Account® (LFA)?
+No. The $500K Trading Combine has no path to a Live Funded Account.
+Is this a limited release and can I buy more than 1?
+Yes, this release is limited availability; first come, first served. New units unlock monthly, and once a month’s spots are sold, it’s no longer available for purchase until the next monthly release. You can buy 1 per Trader, per calendar month, and you can hold only 1 $500K Trading Combine account at a time. The Express Funded Account (XFA) counts toward that limit.
+What does the Daily Loss Limit do when I reach it?
+The Daily Loss Limit is a temporary break, not a rule violation. Open positions are flattened, pending orders are canceled, and trading stops for the rest of the session. Your account stays active, and you can trade again when the next session opens at 5 p.m. CT.
+What happens when I reach $150,000 in total Payouts?
+You'll get a congratulatory message and the account closes. Any remaining XFA balance is forfeited. To keep trading this month, you can open a new Topstep Trading Combine or Challenge. If you are interested in buying another $500K Trading Combine, new units unlock monthly and are available until they are sold out.
+Can I use the Friendsgiving Referral discount on the $500K Trading Combine?
+No. The Friendsgiving Referral discount can't be used on the $500K Trading Combine.
+Where do I find the $500K Trading Combine?
+Currently, the $500K Trading Combine is only available through a link shared by our marketing partner, RIPS. Tune into his live trading show to learn more.
+What happens if I want a refund?
+Our standard Topstep Refund Policies apply
+What are the rules on inactivity and expiration for the $500K Trading Combine?
+The $500K Trading Combine will expire after 90 days, and will close after 30 days of inactivity.
+The $500K Express Funded Account does not have an expiration, but it will close after 30 days if no trades are placed.
+Are there any other position limit restrictions I should know about?
+Yes. There are additional restrictions outlined here: Risk Adjustments: High Risk/High Volatility . Additional restrictions are in place for specific high-risk products, and Equities and Metals are temporarily restricted further during Tier 1 News Events. Details below.
+Additional Position Restrictions Detail
+In the $500K Trading Combine :
+Additional Restrictions (always applies)
+GC, CL, HO, QM, and RB are limited to 15 lots.
+MGC is set to a max of 150 micros
+MHG and SIL are limited to 12 lots.
+HG, PL, and SI are 0.
+Added restrictions during Tier 1 News Events
+Equity & Metal Minis are blocked (ES, RTY, YM, NQ, NKD, GC, SI, HG, PL)
+MES, MNQ, MYM, M2K, MGC, CL, HO, QM, and RB set to a max of 15
+MHG and SIL are limited to 12 lots
+Tier 1 News Events Timeframes
+Equity Minis: No new opening transactions permitted during the 10-minute window surrounding the release (5 minutes before, 5 minutes after).
+Event
+Announcement (CT)
+Window (CT)
+Consumer Price Index (CPI)
+7:30 AM
+7:25 to 7:35 AM
+FOMC rate decision
+1:00 PM
+12:55 to 1:05 PM
+FOMC press conference
+1:30 PM
+1:25 to 1:35 PM
+Non Farm Payroll (NFP/Unemployment Rate)
+7:30 AM
+7:25 to 7:35 AM
+Producer Price Index (PPI)
+7:30 AM
+7:25 to 7:35 AM
+Learn more here .
+Related Articles
+Topstep Program Overview
+What is the Maximum Loss Limit?
+Topstep Payout Policy
+Topstep Labs
+Topstep Challenges
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
+Your Privacy Choices

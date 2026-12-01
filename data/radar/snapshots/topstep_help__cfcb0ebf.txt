@@ -241,9 +241,9 @@ Example: A Payout request submitted at 5:59 PM CT on Monday belongs to the Tuesd
 Related Articles
 Topstep Learning
 Express Funded Account™ Parameters
-Live Funded Account Parameters
+Live Funded Account Call Up and Call Down Process
 Topstep Labs
-Topstep Challenges
+Topstep Limited Products
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

@@ -81,7 +81,7 @@ MATCH
 To
 Top One Trader
 4.4
-80% OFF
+70% OFF
 MATCH
 Bl
 Blueberry Funded
@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated just now
+Data updated 4 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,7 +222,7 @@ Promo
 Actions
 Th
 The5ers
-100854
+100876
 4.7
 1457
 reviews
@@ -239,7 +239,7 @@ MATCH
 Firm
 Aq
 AquaFunded
-17348
+17359
 4.4
 346
 reviews
@@ -255,7 +255,7 @@ MATCH
 Firm
 E8
 E8 Markets
-39417
+39435
 4.8
 498
 reviews
@@ -273,7 +273,7 @@ Firm
 4
 FT
 FTMO
-44488
+44492
 4.5
 220
 reviews
@@ -290,9 +290,9 @@ Firm
 5
 To
 Top One Trader
-30474
+30482
 4.4
-240
+241
 reviews
 United States, years in operation: 3 3
 FX, Indices, Metals, Crypto FX
@@ -300,7 +300,7 @@ Indices
 Metals
 Crypto
 $600K
-75% OFF
+60% OFF
 MATCH
 Firm
 6
@@ -324,11 +324,13 @@ Firm
 7
 Mo
 Moneta Funded
-1577
+1576
 4.8
-135
+136
 reviews
 Dubai (UAE), years in operation: 1 1
+7
+7 total years in operation with Moneta Markets
 FX, Indices, Metals, Energy, Crypto FX
 Indices
 Metals
@@ -341,7 +343,7 @@ Firm
 8
 Ma
 Maven
-48377
+48387
 4.2
 805
 reviews
@@ -359,9 +361,9 @@ Firm
 9
 WS
 WSFunded
-367
+368
 3.9
-54
+56
 reviews
 Dubai (UAE), years in operation: 2 2
 FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
@@ -381,6 +383,8 @@ Fintokei
 Less than
 20 reviews
 Czechia, years in operation: 3 3
+10+
+10 total years in operation with Purple Trading
 FX, Indices, Metals, Energy, Crypto FX
 Indices
 Metals
@@ -394,7 +398,7 @@ Firm
 11
 Cr
 Crypto Fund Trader
-40087
+40109
 4.1
 115
 reviews
@@ -412,7 +416,7 @@ Firm
 12
 At
 Atmos Funded
-856
+857
 4.6
 58
 reviews
@@ -430,7 +434,7 @@ Firm
 13
 Au
 Audacity Capital
-6970
+6972
 4.1
 119
 reviews

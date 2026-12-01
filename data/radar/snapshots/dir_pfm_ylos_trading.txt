@@ -57,7 +57,7 @@ Leave a Review
 Buy
 Yl
 Ylos Trading
-113
+114
 CEO
 Jefferson Alexandre da Silva
 Country
@@ -70,7 +70,7 @@ Years in Operation
 2
 Yl
 Ylos Trading
-113
+114
 United States
 Set as Favorite
 CEO
@@ -117,7 +117,7 @@ Code
 Y****
 Overview Challenges 18
 Reviews 9
-Offers 4
+Offers 3
 Payouts New
 Discussions 0
 Ylos Trading - Futures Prop Firm Details
@@ -187,16 +187,26 @@ News Trading
 Allowed during the Challenge phase. In the Funded account, it is strictly forbidden to be positioned at the time of news releases.
 You must close your positions before the event, but you have complete freedom to resume trading immediately after the announcement, respecting your risk management.
 Challenges
-Ylos Trading - Static Prime - 1-step - 25K $495.00
-Ylos Trading - Instant Funding - 300K $1,665.00
-Ylos Trading - Instant Funding - 150K $998.33
-Ylos Trading - Instant Funding - 100K $831.66
-Ylos Trading - Instant Funding - 50K $581.66
-Ylos Trading - Instant Funding - 25K $331.66
-Ylos Trading - Freedom - 1-step - 50K $430.00
-Ylos Trading - Freedom 2.0 - 1-step - 25K $296.66
-Ylos Trading - No Activation - 1-step - 300K $747.50
-Ylos Trading - No Activation - 1-step - 150K $497.50
+Ylos Trading - Static Prime - 1-step - 25K $396.00
+$495.00
+Ylos Trading - Instant Funding - 300K $999.00
+$1,665.00
+Ylos Trading - Instant Funding - 150K $599.00
+$998.33
+Ylos Trading - Instant Funding - 100K $499.00
+$831.66
+Ylos Trading - Instant Funding - 50K $349.00
+$581.66
+Ylos Trading - Instant Funding - 25K $199.00
+$331.66
+Ylos Trading - Freedom - 1-step - 50K $129.00
+$430.00
+Ylos Trading - Freedom 2.0 - 1-step - 25K $89.00
+$296.66
+Ylos Trading - No Activation - 1-step - 300K $448.50
+$747.50
+Ylos Trading - No Activation - 1-step - 150K $298.50
+$497.50
 Payout Policy
 You can withdraw up to 50% of the mattress or buffer from your Funded account, and the other 50% must remain in the account.
 Minimum balance for withdrawal:

@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -63,7 +62,6 @@ Check the account, symbol, Buy/Sell direction, quantity and order type, then rev
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Order Ticket
-Depth of Market
 Order Entry in Onyx
 Market, Limit, and Stop Orders
 How to Place a Market Order in Onyx

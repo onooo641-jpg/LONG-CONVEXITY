@@ -5,6 +5,7 @@ One-Step Crypto Evaluations
 Get Funded to Trade Crypto. 24/7 Markets, 80% Split.
 Trade BTC, ETH, SOL and XRP around the clock with up to 5x leverage. One evaluation and a one-time fee.
 Get Funded
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 Listed on PropScore
 No Consistency Rules trade your way once funded
 Daily Payouts request a payout any day you profit
@@ -30,7 +31,8 @@ Crypto 5K
 $5,000 starting capital
 $20
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $200
 Max Drawdown $200 EOD Locks at starting balance
 Best Day Under 25% of profit
@@ -46,7 +48,8 @@ Crypto 10K
 $10,000 starting capital
 $69
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $500
 Max Drawdown $500 EOD Locks at starting balance
 Best Day Under 25% of profit
@@ -62,7 +65,8 @@ Crypto 20K
 $20,000 starting capital
 $199
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $1,500
 Max Drawdown $1,500 EOD Locks at starting balance
 Best Day Under 25% of profit

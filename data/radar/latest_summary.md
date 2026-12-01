@@ -3,23 +3,23 @@
 Baseline date: 2026-11-21
 
 ## Counts
-- S2 protocols: 9142
-- S1 reward pools: 1243
-- S3 Merkl live: 661
+- S2 protocols: 9147
+- S1 reward pools: 1250
+- S3 Merkl live: 666
 - S4 governance hits: 57
-- pages fetched ok: 1880
-- pages total: 1929
-- candidates surviving to ranking: 79
+- pages fetched ok: 1786
+- pages total: 1837
+- candidates surviving to ranking: 80
 - of which all five filter parts verified: 18
-- near-miss rows total: 21649
+- near-miss rows total: 22095
 
 ## Near-miss by stage/reason (top)
 
-- first_pass / below threshold: 20627
+- first_pass / below threshold: 21069
 - quality / DefiLlama outlier flag: 291
-- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 269
+- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 272
 - filter / F4 price exposure, needs hedge: 179
-- filter / F5 TVL < $1,000,000: 103
+- filter / F5 TVL < $1,000,000: 104
 - deep / F2 not long-lived: 50
 - deep / F1 reward not persistent: 48
 - quality / implausible APR > 1000%: 24
@@ -35,37 +35,37 @@ Baseline date: 2026-11-21
 
 | venue | chain | what pays | $/day | capital | reward APR % | F1 | F2 | stable | new | Malaysia |
 |---|---|---|---|---|---|---|---|---|---|---|
-| dolomite | Ethereum | LEND Lend USDC on Dolomite | 865 | 1,316,139 | 24.0 | unverified | pass | True | False | unverified-onchain |
-| curve-dex | Ethereum | BOLD-LUSD nan reward tokens ['0x6440f144b7e50D6a84 | 986 | 1,548,276 | 23.3 | fail | pass | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | BOLD-USDC Curve reward tokens ['0x6440f144b7e50D6a | 2,674 | 4,670,020 | 20.9 | pass | fail | True | True | unverified-onchain |
-| curve-dex | Ethereum | BOLD-USDC nan reward tokens ['0x6440f144b7e50D6a84 | 7,829 | 14,262,628 | 20.0 | pass | pass | True | False | unverified-onchain |
-| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 830 | 2,276,231 | 13.3 | fail | fail | True | False | unverified-onchain |
-| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xa12cc123ba206d4031 | 2,034 | 7,092,845 | 10.5 | fail | fail | True | False | unverified-onchain |
-| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 845 | 3,108,750 | 9.9 | pass | unverified | True | False | unverified-onchain |
-| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 441 | 1,736,332 | 9.3 | fail | fail | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 947 | 3,830,297 | 9.0 | pass | fail | True | False | unverified-onchain |
-| sky-lending | Ethereum | USDS GROVE Farming Pool reward tokens ['0xb30FE1CF | 17,467 | 78,752,518 | 8.1 | fail | fail | True | False | unverified-onchain |
-| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 888 | 4,025,824 | 8.1 | pass | fail | True | False | unverified-onchain |
+| curve-dex | Ethereum | BOLD-LUSD nan reward tokens ['0x6440f144b7e50D6a84 | 987 | 1,547,468 | 23.3 | fail | pass | True | True | unverified-onchain |
+| morpho | Ethereum | LEND Supply USDT on USD3/USDT 91.5% | 1,631 | 2,738,619 | 21.7 | unverified | unverified | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | BOLD-USDC Curve reward tokens ['0x6440f144b7e50D6a | 2,690 | 4,729,862 | 20.8 | pass | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | BOLD-USDC nan reward tokens ['0x6440f144b7e50D6a84 | 7,833 | 14,363,198 | 19.9 | pass | pass | True | False | unverified-onchain |
+| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 832 | 2,279,060 | 13.3 | fail | fail | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | PYUSD-CRVUSD Curve reward tokens ['0x5D29949F8e64f | 5,896 | 18,883,464 | 11.4 | pass | fail | True | True | unverified-onchain |
+| dolomite | Ethereum | LEND Lend USDC on Dolomite | 926 | 3,259,257 | 10.4 | unverified | pass | True | False | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 846 | 3,108,734 | 9.9 | pass | unverified | True | False | unverified-onchain |
+| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xa12cc123ba206d4031 | 2,057 | 7,697,870 | 9.8 | fail | fail | True | False | unverified-onchain |
+| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 450 | 1,768,176 | 9.3 | fail | fail | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 946 | 3,832,854 | 9.0 | pass | fail | True | False | unverified-onchain |
+| sky-lending | Ethereum | USDS GROVE Farming Pool reward tokens ['0xb30FE1CF | 17,510 | 76,584,702 | 8.3 | fail | fail | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 885 | 4,025,765 | 8.0 | pass | fail | True | False | unverified-onchain |
 | upshift | Stellar | HOLD Supply USDC in Upshift sentUSDC | 13,077 | 59,662,043 | 8.0 | unverified | pass | True | False | unverified-onchain |
 | upshift | Stellar | HOLD Supply PYUSD in Upshift sentPYUSD | 3,649 | 16,650,032 | 8.0 | unverified | pass | True | True | unverified-onchain |
-| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfe6019ed1a7d | 808 | 3,695,535 | 8.0 | fail | fail | True | False | unverified-onchain |
-| flying-tulip-ftusd | Ethereum | SFTUSD staked ftUSD (FT rewards bought on open mar | 338 | 1,561,103 | 7.9 | pass | fail | True | False | unverified-onchain |
-| curve-dex | Ethereum | PMUSD-CRVUSD nan reward tokens ['0xD533a949740bb33 | 299 | 1,406,940 | 7.7 | pass | pass | True | False | unverified-onchain |
-| curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 277 | 1,307,219 | 7.7 | pass | pass | True | False | unverified-onchain |
-| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 578 | 2,771,263 | 7.6 | fail | fail | True | True | unverified-onchain |
-| bluefin-spot | Sui | USDSUI-USDC 0.01% reward tokens ['0x00000000000000 | 265 | 1,271,733 | 7.6 | pass | pass | True | False | unverified-onchain |
-| morpho-blue | Stable | GPYUSDSE nan reward tokens ['0x28f1f38a9f7db1f769a | 19,848 | 103,080,361 | 7.0 | fail | fail | True | False | unverified-onchain |
-| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 19,041 | 99,285,440 | 7.0 | unverified | unverified | True | False | unverified-onchain |
-| convex-finance | Ethereum | FRXUSD-DUSD nan reward tokens ['0xd533a949740bb330 | 505 | 2,644,512 | 7.0 | fail | unverified | True | False | unverified-onchain |
-| curve-dex | Ethereum | DOLA-SWANUSD nan reward tokens ['0xD533a949740bb33 | 514 | 2,771,277 | 6.8 | fail | fail | True | True | unverified-onchain |
-| lista-lending | BSC | USDT nan reward tokens ['0xFceB31A79F71AC9CBDCF853 | 314 | 1,757,329 | 6.5 | fail | fail | True | False | unverified-onchain |
-| morpho-blue | Ethereum | SKYMONEYUSDSFLAGSHIP nan reward tokens ['0xdc035d4 | 2,267 | 13,614,985 | 6.1 | pass | pass | True | False | unverified-onchain |
+| morpho-blue | Ethereum | FCUSDT nan reward tokens ['0x056b269eb1f75477a8666 | 3,217 | 14,847,140 | 7.9 | fail | fail | True | False | unverified-onchain |
+| bluefin-spot | Sui | USDSUI-USDC 0.01% reward tokens ['0x00000000000000 | 265 | 1,240,870 | 7.8 | pass | pass | True | False | unverified-onchain |
+| curve-dex | Ethereum | PMUSD-CRVUSD nan reward tokens ['0xD533a949740bb33 | 299 | 1,406,928 | 7.8 | pass | pass | True | False | unverified-onchain |
+| curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 277 | 1,307,215 | 7.7 | pass | pass | True | False | unverified-onchain |
+| flying-tulip-ftusd | Ethereum | SFTUSD staked ftUSD (FT rewards bought on open mar | 330 | 1,567,459 | 7.7 | pass | fail | True | False | unverified-onchain |
+| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfe6019ed1a7d | 774 | 3,689,900 | 7.7 | fail | fail | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 576 | 2,770,758 | 7.6 | fail | fail | True | True | unverified-onchain |
+| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,876 | 98,423,822 | 7.0 | unverified | unverified | True | False | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-DUSD nan reward tokens ['0xd533a949740bb330 | 505 | 2,644,355 | 7.0 | fail | unverified | True | False | unverified-onchain |
+| lista-lending | BSC | USDT nan reward tokens ['0xFceB31A79F71AC9CBDCF853 | 317 | 1,662,757 | 7.0 | fail | fail | True | False | unverified-onchain |
 
 ## Test queue (addendum 3: top 3 venues by 90-day mean of base + 0.9 x reward APR)
 
-- ember (Sui) USDC Ember Concentrated Liquidity reward tokens ['0x00000000: 15.90%/yr over 90 d, TVL $1,372,894, pool 0a3c5663-73bd-4d8a-bdcc-5e529a8b741d
-- bluefin-spot (Sui) USDSUI-USDC 0.01% reward tokens ['0x000000000000000000000000: 14.32%/yr over 90 d, TVL $1,271,733, pool e3887972-24e6-45a9-8ef5-bcc22b6b5739
-- curve-dex (Ethereum) PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb3306d119CC77: 6.82%/yr over 90 d, TVL $1,307,219, pool 227d976d-035c-4be3-83a9-70a6135f9c18
+- ember (Sui) USDC Ember Concentrated Liquidity reward tokens ['0x00000000: 15.90%/yr over 90 d, TVL $1,372,983, pool 0a3c5663-73bd-4d8a-bdcc-5e529a8b741d
+- bluefin-spot (Sui) USDSUI-USDC 0.01% reward tokens ['0x000000000000000000000000: 14.33%/yr over 90 d, TVL $1,240,870, pool e3887972-24e6-45a9-8ef5-bcc22b6b5739
+- curve-dex (Ethereum) PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb3306d119CC77: 6.82%/yr over 90 d, TVL $1,307,215, pool 227d976d-035c-4be3-83a9-70a6135f9c18
 
 ## Governance proposals mentioning incentives (last 45d, newest 25)
 
@@ -95,7 +95,7 @@ Baseline date: 2026-11-21
 - sdcrv-gov.eth: [closed] Add the MET/WETH pool on Ethereum to the Curve Gauge Controller https://snapshot.org/#/sdcrv-gov.eth/proposal/0xf4b5267569df45f46d2155cea7809cfc27da508d44081fd327cca91c3d01a756
 - cratos.eth: [closed] CIP-47 With respect to the current reward standard, should we consider extending the deadline to Dece https://snapshot.org/#/cratos.eth/proposal/0xa78ac3f3390dc64a559a5a4e3b6f2ea0879173e3478bd8763f4f0f1ef3111536
 
-## Prop-firm rule/price changes today: 668 pages
+## Prop-firm rule/price changes today: 907 pages
 
 - **Topstep** https://www.topstep.com/: Proof of Payout / $2,210 / Proof of Payout
 - **Blue Guardian** https://www.blueguardian.com/: $1,650.00 / $780.00 / $467.25
@@ -205,8 +205,78 @@ Baseline date: 2026-11-21
 - **DayTraders** https://daytraders.com/help/articles/17704146-dt-wallet-faq: Static Payouts
 - **DayTraders** https://daytraders.com/help/articles/17697922-live-accounts: S2L Drawdown
 - **DayTraders** https://daytraders.com/help/articles/18352323-holiday-calendar-2027: Static Payouts
+- **Topstep** https://www.topstep.com/: $4,345 / Proof of Payout / $2,500
+- **Tradeify** https://tradeify.co/: Trade 24/7 with static drawdown and uncapped payouts. Use code “LAUNCH” / Inter Miami Static drawdown • Daily payouts / Hit 3 approved payouts to qualify for Tradeify Elite - the best live program in prop. Real, live capital with performance rewards up to $18,
+- **Elite Trader Funding** https://elitetraderfunding.com/: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **E8 Markets** https://e8markets.com/: $81M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,796+ traders
+- **ylos-trading (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/ylos-trading: Ylos Trading - Static Prime - 1-step - 25K $396.00 / $495.00 / Ylos Trading - Instant Funding - 300K $999.00
+- **Traders Launch** https://traderslaunch.com/: Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. / Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. / Get TL Drops from $59
+- **The5ers Futures** https://the5ers.com/futures/: $97 One-Time / $57 One-Time / $97 One-Time
+- **Topstep** https://www.topstep.com/terms-of-use: A Challenge Account is a Simulated Account purchased or otherwise made available under the Topstep Labs program or another evaluation challe
+- **Topstep** https://help.topstep.com/en/articles/8284233-topstep-payout-policy: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/collections/5836609-topstep-program: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284099-topstep-program-overview: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284197-trading-combine-parameters: Topstep Limited Products
+- **MyFundedFutures** https://myfundedfutures.com/plans/signature: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / 2 Signature 5K 7 payouts
+- **MyFundedFutures** https://myfundedfutures.com/plans/builder: $1,600.00 / Payout auto-approved / $1,262.38
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program / Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S / Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: $1,512.00 / $1,810.80 / $2,321.10
+- **MyFundedFutures** https://myfundedfutures.com/plans/pro: $806.35 / $2,752.18 / $2,624.00
+- **Blue Guardian** https://www.blueguardian.com/payouts: $35,325.00 / $2,182.50 / $2,182.50
+- **Earn2Trade** https://www.earn2trade.com/access: How much does an evaluation reset cost? A reset costs $5 less than the price you paid for that evaluation, on every account size. The price 
+- **Top One Futures** https://www.toponefutures.com/coupon-code-pricing: $39 / Unlimited $35 resets / Limited time offer
+- **FundedNext Futures** https://fundednext.com/privacy-policy: 9. Automated Processing, Profiling and Significant Decisions / This Privacy Notice (the "Notice") explains how FundedNext, together with its relevant affiliates and operating entities involved in the pro / complete identity verification, onboarding, due diligence, compliance screening or payout verification procedures;
+- **FundedNext Futures** https://fundednext.com/cookie-policy: Cookies are small files that are stored on your device and that help us collect information about your activities. In particular, cookies al / Most browsers automatically accept cookies by default. You can get more information about setting up cookies for the most common browsers he / These cookies allow you to browse the Website and use its functionalities. Through these cookies, we also ensure the security and administra
+- **Elite Trader Funding** https://elitetraderfunding.com/static-drawdown: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/direct-to-funded: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/elite: Payout timing Per payout cycle once you are eligible. A 48-hour guarantee covers approval of eligible Rewards and the start of eligible LIVE / How you get there Pass an evaluation, or buy Direct to Funded. Considered at 1 Reward, 5 Active Trading Days, or $1,000 in Rewards, whicheve / ETF monitors traders across every account type to find the ones ready for live markets. You're considered for LIVE ELITE once you reach 1 Re
+- **Elite Trader Funding** https://elitetraderfunding.com/payouts: Once you are Elite Sim-Funded and eligible, you request payouts from your dashboard. Each payout cycle has a $100 minimum and a maximum that / You keep requesting cycle after cycle until your cumulative payouts reach $25,000 per trader. That is not a wall. It is a doorway. Hit it an / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/active-trade-days: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/drawdown-calculator: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/cost-to-get-funded-calculator: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/evaluations: The moment you pass, you unlock an Elite Sim-Funded account . You trade a simulated funded account, keep up to 100% of your profits, and req / Keep stacking payouts and at $25,000 in cumulative withdrawals per trader you graduate to LIVE ELITE : our own capital in a live broker acco
+- **Elite Trader Funding** https://elitetraderfunding.com/1-step-evaluation: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/end-of-day-evaluation: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/diamond-hands-evaluation: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Elite Trader Funding** https://elitetraderfunding.com/fast-track-evaluation: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **E8 Markets** https://e8markets.com/e8-traders-stories: 8h ago $25,000 Classic Markets +$282 / 8h ago $50,000 Classic Markets +$480 / 8h ago $2,000 Perpetual +$100
+- **HyroTrader** https://hyrotrader.com/transparency/: $9,794,387 / $1,516 / $462,296
+- **DayTraders** https://daytraders.com/payouts: $1,000 / $1,900 / $1,000
+- **Funded Futures Network** https://fundedfuturesnetwork.com/payouts: $5,350,593 / Dec 26 $5,350,593 paid to date / Requested $1,800
+- **Traders Launch** https://traderslaunch.com/pricing: Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. / Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. / Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+- **DayTraders** https://daytraders.com/help/articles/17684724-static-drawdown: S2F Drawdown
+- **Topstep** https://www.topstep.com/terms-of-use/: A Challenge Account is a Simulated Account purchased or otherwise made available under the Topstep Labs program or another evaluation challe
+- **Topstep** https://help.topstep.com/en/articles/8284225-how-to-ensure-i-am-not-trading-within-2-of-a-price-limit: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/12578731-how-kyc-identity-verification-works: Topstep Payout Policy
+- **Topstep** https://help.topstep.com/en/articles/10406542-what-is-responsible-trading: What is a Reset?
+- **Topstep** https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep: Topstep Limited Products
+- **Topstep** https://help.topstep.com/topstep-llc/en/articles/8284197-trading-combine-parameters: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284207-what-is-the-daily-loss-limit-and-what-happens-if-i-exceed-it: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/10406542-what-topstep-means-by-trade-responsibly: What is a Reset?
+- **Topstep** https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/15520357-topstep-labs: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/18466040-topstep-challenges: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/12060405-back2funded-rules-guidelines-and-how-it-works: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284223-what-is-the-scaling-plan: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/10490293-daily-loss-limit-in-the-trading-combine-and-express-funded-account: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284116-eligibility-faq: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/10370307-reset-purchase-limits: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/13613539-risk-adjustments-high-risk-high-volatility: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/12578731-how-identity-verification-works: Topstep Payout Policy
+- **Topstep** https://help.topstep.com/en/articles/8284225-staying-outside-the-2-price-limit-zone: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/8284211-economic-releases: Topstep Limited Products
+- **Topstep** https://help.topstep.com/en/articles/14434175-topstepx: TopstepX: Price Alerts
+- **MyFundedFutures** https://myfundedfutures.com/coupons: $1,600.00 / $800.00 / $1,262.38
+- **MyFundedFutures** http://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures / 2 Signature 5K 7 payouts / 3 Signature 20K 6 payouts
+- **Tradeify** https://tradeify.co: Trade 24/7 with static drawdown and uncapped payouts. Use code “LAUNCH” / Inter Miami Static drawdown • Daily payouts / Hit 3 approved payouts to qualify for Tradeify Elite - the best live program in prop. Real, live capital with performance rewards up to $18,
+- **Earn2Trade** https://help.earn2trade.com/en/articles/3292356-what-is-a-trailing-drawdown: How Does Drawdown Work on an Access LiveSim® Account?
+- **Elite Trader Funding** https://elitetraderfunding.com/help/how-the-dtf-plan-works: ATDs don’t need to be consecutive: any qualifying day counts, even with days off in between. Before you can request a Reward, you need the A / DTF accounts are subject to a maximum total reward of $25,000, which applies per trader across all of your accounts combined (not per accoun
+- **Elite Trader Funding** https://elitetraderfunding.com/risk-of-ruin-calculator: Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with  / Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with 
+- **Blueberry Futures** http://help.blueberryfutures.com/en/articles/12916577-ascent-account-specs-rules-targets: Drawdown Types: EOD vs. Trailing Explained
+- **Traders Launch** https://traderslaunch.com/crypto: Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. / Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. / Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 
-## Page changes today: 683
+## Page changes today: 935
 
 - Topstep (firm) https://www.topstep.com/: +185 / -202 lines
 - MyFundedFutures (firm) https://myfundedfutures.com/: +1 / -2 lines
@@ -249,36 +319,38 @@ Baseline date: 2026-11-21
 - the-trading-pit-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the-trading-pit-futures: +10 / -18 lines
 - aquafunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/aquafunded-futures: +5 / -5 lines
 
-## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 9
+## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 11
 
-### Extreme funding (1)
-- BERA: funding -784%/yr, open interest $2,255,833 https://app.hyperliquid.xyz/trade/BERA
+### Extreme funding (2)
+- BERA: funding -398%/yr, open interest $2,205,846 https://app.hyperliquid.xyz/trade/BERA
+- XTEN: funding +122%/yr, open interest $5,529,759 https://app.hyperliquid.xyz/trade/XTEN
 
 ### Audit contest prizes (1)
 - Immunefi: page changed; largest amount in added text $500,000 https://immunefi.com/bug-bounty/
 
-### Governance: incentives / bot programmes (1)
+### Governance: incentives / bot programmes (2)
+- arbitrum: Rewarding Active Delegates - November 2026 Results https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798
 - lido: 2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 https://research.lido.fi/t/2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4/12237
 
-### Perp-venue volume surges (3)
-- BYDFi (Futures): 24h volume $4,970,159,511, 8.3x the level 7+ days ago 
-- GMX Perpetuals V2 (Solana): 24h volume $732,178,535, 3.6x the level 7+ days ago 
-- Helix (Futures): 24h volume $45,277,339, 2.6x the level 7+ days ago 
+### Perp-venue volume surges (2)
+- BYDFi (Futures): 24h volume $7,163,662,136, 12.0x the level 7+ days ago 
+- Helix (Futures): 24h volume $45,726,722, 2.6x the level 7+ days ago 
 
-### Malaysia access / bot-role docs / market-maker programme changes (3)
+### Malaysia access / bot-role docs / market-maker programme changes (4)
 - 1inch Fusion resolvers: changed: How to Delegate your voting power for governance / Execute Fusion, Fusion+, and Limit Orders https://help.1inch.io/en/articles/6796085-what-is-1inch-fusion-and-how-does-it-work
 - Bebop: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Bebop API Docs","colors":{"primary":"#0 https://docs.bebop.xyz/
 - Orderly docs: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Orderly","colors":{"primary":"#aa5cf8", https://orderly.network/docs/home
+- CoW solver rewards (docs source): changed: - Gnosis Chain, Avalanche, Polygon, Linea, Ink, Plasma, and Robinhood: $$\beta = 100\%$$ / - Robinhood: $$1 \;\textrm{bps}$$ https://raw.githubusercontent.com/cowprotocol/docs/main/docs/cow-protocol/reference/core/auctions/rewards.md
 
 ### Source health
 - N1 stablecoins: 470
 - N2 Hyperliquid perps: 235
-- N3 CoW payouts (21d): 633 transfers, COW price 0.102, $768,033 to 52 recipients
+- N3 CoW payouts (21d): 633 transfers, COW price 0.09950089799999999, $749,215 to 52 recipients
 - N5 forums answering: 22/23
 - N4 Cantina item keys: allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,entryFee,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url
 - N4 statuses: {'cantina:complete': 144, 'sherlock:FINISHED': 30, 'cantina:live': 1, 'cantina:escalations_ended': 1}
 - N4 contests listed: 30 Sherlock, 146 Cantina
-- N7 derivatives venues (CoinGecko): 100; BTC $60619.537541000005
+- N7 derivatives venues (CoinGecko): 100; BTC $60607.74
 - N10 wick paper (#389 S2c): 0 fills since 2026-12-01 (179 live perps checked)
 - N10b wick paper (#520 S2c): 0 fills since 2026-12-01
 - N10c minute check: no fills in the last 3 days
@@ -291,16 +363,16 @@ Baseline date: 2026-11-21
 - N17 new-listing hourly bids (#682/#683): 0 fills since 2026-12-01
 - N18 #529 other venues (NF35): 0 fills since 2026-12-01
 - N19 #529 on Luno MY (D5): 0 fills since 2026-12-01 (53 MYR pairs)
-- N20 HyperEVM gaps (NF29 S2): trades logged 11751, HL minutes 7805 today
-- N21 Akash GPU (NF41 S2): models 29 today, rows 87
-- N22 DEX new-pool bids (NF42): pools known 735, scored today 0, fills today 0
+- N20 HyperEVM gaps (NF29 S2): trades logged 13763, HL minutes 7805 today
+- N21 Akash GPU (NF41 S2): models 27 today, rows 85
+- N22 DEX new-pool bids (NF42): pools known 815, scored today 20, fills today 0
 - N23 SC alert watch: weekly (Mondays)
 - N12 Korea listings (#395): 1 logged since start, 0 on Hyperliquid; new today 0
 - N12b Upbit frenzy signals (#551): 2 signals since 2026-12-01; new today 0
 
 ## Prop-firm promos (data/radar/prop_promos.md): 5 on pages today, 5 new
-- NEW Topstep: 50% off  until the end of November https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
 - NEW Topstep: 50% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
-- NEW Topstep: 20% off   https://www.topstep.com/affiliate-terms-and-conditions
-- NEW Topstep: 20% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- NEW Topstep: 50% off  until December 7, 2026 https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
 - NEW Topstep: 15% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- NEW Topstep: 20% off   https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
+- NEW Topstep: 20% off   https://www.topstep.com/affiliate-terms-and-conditions

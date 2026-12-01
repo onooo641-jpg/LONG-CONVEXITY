@@ -24,7 +24,7 @@ Date
 21 firms tracked All firms →
 320+
 Accounts priced
-$69,908
+$76,433
 In code discounts
 Live discount codes and the real all-in price on every evaluation and funded account plan. No list-price games, no buried activation fees. The lowest verifiable number, side by side.
 Compare every firm Find my firm in 60s → New? Start here →
@@ -78,13 +78,6 @@ PT $2,500 DD $1,250 Type Intraday
 None Eval 40% Funded None
 Pass 3d Money 1d = 1st payout 4d
 90 % 5 Buy $42 : price breakdown for Funded Futures Family 25K Velocity Daily Add-On Save 80 % SOPF
-Phidias Prop Firm 25K Express to Live OTP
-$25,000 Evaluation 2 mini / 20 micro
-List $277 All-in ? $42 one-time
-PT $1,500 DD $500 Type Static
-None Eval None Funded None
-Pass 1d Money 1d = 1st payout 2d
-80 % 5 Buy $42 : price breakdown for Phidias Prop Firm 25K Express to Live OTP Save 85 % SOPF
 Alpha Futures 25K Zero
 $25,000 Evaluation 1 mini / 10 micro
 List $89 All-in ? $45 monthly
@@ -108,14 +101,6 @@ $ 500 Soft
 Eval None Funded 40%
 Pass 1d Money 3d = 1st payout 4d
 90 % 5 Buy $45 : price breakdown for FundedNext Futures 25K Rapid Pro DLL Save 58 % SOPF
-Purdia Capital 10K Beginner
-$10,000 Evaluation 0 mini / 5 micro
-List $79 All-in ? $48 monthly
-PT $1,000 DD $1,000 Type EOD
-$ 250 Soft
-Eval None Funded None
-Pass 5d Money 10d = 1st payout 15d
-90 % 3 Buy $48 : price breakdown for Purdia Capital 10K Beginner Save 40 % SOPF
 Legends Trading 25K Elite
 $25,000 Evaluation 2 mini / 20 micro
 List $119 All-in ? $49 one-time
@@ -131,6 +116,20 @@ $ 600 Soft
 Eval 50% Funded None
 Pass 2d Money 1d = 1st payout 3d
 90 % 5 Buy $50 : price breakdown for Lucid Trading 25K Daily INTRA DLL Save 30 % SOPF
+TradeDay 25K Quick Pay EOD
+$25,000 Evaluation 2 mini / 20 micro
+List $124 All-in ? $50 one-time
+PT $1,500 DD $1,000 Type EOD
+None Eval 30% Funded None
+Pass 5d Money 1d = 1st payout 6d
+50 % 3 Buy $50 : price breakdown for TradeDay 25K Quick Pay EOD Save 60 % SOPF
+TradeDay 50K Quick Pay
+$50,000 Evaluation 5 mini / 50 micro
+List $124 All-in ? $50 one-time
+PT $3,000 DD $2,000 Type Intraday
+None Eval 30% Funded None
+Pass 5d Money 1d = 1st payout 6d
+50 % 3 Buy $50 : price breakdown for TradeDay 50K Quick Pay Save 60 % SOPF
 Disclaimer: We do our best to keep account prices, activation fees, and promo codes accurate and up to date. But prop firms can change their offers at any time. To be safe, always double-check the firm's website before you buy to make sure everything still matches.
 Funded Futures Family 25K Velocity Evaluation
 List $179 All-in ? $36 monthly
@@ -153,13 +152,6 @@ P/D
 Speed Pass 3d Money 1d Payout 4d
 Split 90 %
 Full specs Save 80 % SOPF Buy $42 : price breakdown for Funded Futures Family 25K Velocity Daily Add-On
-Phidias Prop Firm 25K Express to Live OTP Evaluation
-List $277 All-in ? $42 one-time
-Risk PT $1,500 DD $500 Type Static
-P/D
-Speed Pass 1d Money 1d Payout 2d
-Split 80 %
-Full specs Save 85 % SOPF Buy $42 : price breakdown for Phidias Prop Firm 25K Express to Live OTP
 Alpha Futures 25K Zero Evaluation
 List $89 All-in ? $45 monthly
 Risk PT $1,500 DD $1,000 Type EOD
@@ -181,13 +173,6 @@ P/D
 Speed Pass 1d Money 3d Payout 4d
 Split 90 %
 Full specs Save 58 % SOPF Buy $45 : price breakdown for FundedNext Futures 25K Rapid Pro DLL
-Purdia Capital 10K Beginner Evaluation
-List $79 All-in ? $48 monthly
-Risk PT $1,000 DD $1,000 Type EOD
-P/D
-Speed Pass 5d Money 10d Payout 15d
-Split 90 %
-Full specs Save 40 % SOPF Buy $48 : price breakdown for Purdia Capital 10K Beginner
 Legends Trading 25K Elite Evaluation
 List $119 All-in ? $49 one-time
 Risk PT $1,500 DD $1,250 Type EOD
@@ -202,6 +187,20 @@ P/D
 Speed Pass 2d Money 1d Payout 3d
 Split 90 %
 Full specs Save 30 % SOPF Buy $50 : price breakdown for Lucid Trading 25K Daily INTRA DLL
+TradeDay 25K Quick Pay EOD Evaluation
+List $124 All-in ? $50 one-time
+Risk PT $1,500 DD $1,000 Type EOD
+P/D
+Speed Pass 5d Money 1d Payout 6d
+Split 50 %
+Full specs Save 60 % SOPF Buy $50 : price breakdown for TradeDay 25K Quick Pay EOD
+TradeDay 50K Quick Pay Evaluation
+List $124 All-in ? $50 one-time
+Risk PT $3,000 DD $2,000 Type Intraday
+P/D
+Speed Pass 5d Money 1d Payout 6d
+Split 50 %
+Full specs Save 60 % SOPF Buy $50 : price breakdown for TradeDay 50K Quick Pay
 Disclaimer: We do our best to keep account prices, activation fees, and promo codes accurate and up to date. But prop firms can change their offers at any time. To be safe, always double-check the firm's website before you buy to make sure everything still matches.
 Back 1 of 34 Next How to choose a futures prop firm
 Six things decide whether an account is worth its price. Each one is a column on the board above, and each has a list of the firms that get it right. Read the rule, pick the list, then use the code shown on each row to pay the lowest price.

@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -26,6 +25,20 @@ Account Manager
 Details Widget
 News Widget
 ArcTrader Crypto Demo Account
+Using ArcTrader on Your Phone
+Hotkeys in ArcTrader
+Chart Tools in ArcTrader
+Settings: Display and Order Confirmations
+Settings: Streamer Mode
+Signal in ArcTrader
+Stats in ArcTrader
+Trade Copier in ArcTrader
+ArcTrader on Phone and Tablet
+ArcTrader Troubleshooting and FAQ
+Contract Rolls in ArcTrader
+Managing Orders and Positions in ArcTrader
+Settings: Risk Limits and Position Brackets
+NQ Basics: Ticks, Points and Dollars
 ATAS
 Bookmap
 Finamark
@@ -43,7 +56,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader ArcTrader
 ArcTrader Guides
-13 articles
+27 articles
 ArcTrader Platform Overview
 How to Sign into ArcTrader
 Multiple-Chart Layouts in ArcTrader
@@ -57,3 +70,17 @@ Account Manager
 Details Widget
 News Widget
 ArcTrader Crypto Demo Account
+Using ArcTrader on Your Phone
+Hotkeys in ArcTrader
+Chart Tools in ArcTrader
+Settings: Display and Order Confirmations
+Settings: Streamer Mode
+Signal in ArcTrader
+Stats in ArcTrader
+Trade Copier in ArcTrader
+ArcTrader on Phone and Tablet
+ArcTrader Troubleshooting and FAQ
+Contract Rolls in ArcTrader
+Managing Orders and Positions in ArcTrader
+Settings: Risk Limits and Position Brackets
+NQ Basics: Ticks, Points and Dollars

@@ -4,14 +4,10 @@ For Wardens Find bugs. Get paid.
 Put your security research skills to work.
 Become a Warden
 Audits Past audits
-Bounties
 Leaderboard Past 90 days
 Past 365 days
 All time
 Resources Reports
-Help desk
-Docs
-Support
 Log in
 Login
 Log in / Register

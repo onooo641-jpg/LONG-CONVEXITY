@@ -1,0 +1,50 @@
+How Do LiveSim® Withdrawals Work in Access? | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+العربية English Français Português Español English
+العربية English Français Português Español English
+Search for articles...
+All Collections
+Evaluation
+Earn2Trade Access
+How Do LiveSim® Withdrawals Work in Access?
+How Do LiveSim® Withdrawals Work in Access?
+Written by Orianna F.
+Updated today
+Table of contents
+Withdrawals on Access LiveSim® accounts are processed weekly on Wednesdays. To submit a payout request, you must complete 5 winning days (on every request) that meet your account's daily net profit minimum and finish the cycle net-positive (your combined winning and losing days in that cycle must be above $0).
+Payout Caps by Account Size
+Account Size
+1st–2nd Payout Request Cap
+3rd Payout Onward Request Cap
+25K
+$1,000
+$1,250
+50K
+$2,000
+$2,500
+100K
+$2,500
+$3,500
+150K
+$3,000
+$4,500
+How Withdrawal Amounts & Splits Are Calculated
+Maximum Request Amount: You can request up to the lower of your current profit above your original starting balance or your payout request cap . Only one pending request is allowed per account at a time.
+50% Gross Withdrawal: Once approved, 50% of your approved request becomes the gross withdrawal (minimum $250 gross withdrawal / $500 minimum request), and the remaining 50% stays in your account.
+90/10 Split: You receive 90% of the gross withdrawal (before provider or payment fees), and 10% goes to the firm.
+Floor Lock & Balance Impact: Submitting a payout locks your minimum account balance ("floor") at starting balance + $100 if it is not already locked, and taking a payout lowers your cash balance without lowering the locked floor.
+Examples
+Example 1 — Limited by the Payout Cap (50K Account, 1st Payout): You have 5 winning days (each at least $150 net profit), a net-positive cycle, and $3,200 in profit above your $50,000 starting balance ($53,200 balance). Even though you have $3,200 in profit, your 1st payout request is capped at $2,000 . Approved at $2,000, your gross withdrawal is $1,000 (50% of $2,000), leaving $1,000 of the request in the account ($52,200 balance, with the floor locked at $50,100), and you receive $900 (90% of $1,000 before payment fees).
+Example 2 — Limited by Current Profit / Account Balance (50K Account, 1st Payout): You have 5 winning days (each at least $150 net profit), a net-positive cycle, and $1,100 in profit above your $50,000 starting balance ($51,100 balance). Because $1,100 is lower than the $2,000 payout cap, your maximum request is $1,100 . Approved at $1,100, your gross withdrawal is $550 (50% of $1,100), your account balance becomes $50,550 (with the floor locked at $50,100), and you receive $495 (90% of $550 before payment fees).
+Related Articles
+What is the Withdrawal Policy for the Trader Career Path®/Gauntlet Mini™?
+How Do I Request a Withdrawal?
+How Does Drawdown Work on an Access LiveSim® Account?
+What Happens When I Complete My Access Evaluation?
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
+The Trader Career Path
+The Gauntlet Mini™
+Beginner Crash Course
+Risk Disclaimer

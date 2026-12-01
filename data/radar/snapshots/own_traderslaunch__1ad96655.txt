@@ -10,7 +10,8 @@ Futures 100K
 $100,000 starting capital
 $159
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $2,000
 Max Drawdown $1,000 EOD Locks at starting balance
 Session Profit Limit 40% of profit target
@@ -27,7 +28,8 @@ Futures 200K
 $200,000 starting capital
 $299
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $4,000
 Max Drawdown $2,000 EOD Locks at starting balance
 Session Profit Limit 40% of profit target
@@ -44,7 +46,8 @@ Futures 300K
 $300,000 starting capital
 $599
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $6,000
 Max Drawdown $3,000 EOD Locks at starting balance
 Session Profit Limit 40% of profit target

@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -42,9 +41,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Trail Consistency
 Static Consistency
+EOD Evaluation
 EOD Pro Account
 S2F Consistency
-Plan Comparison Overview
 On this page
 How it's calculated
 If you're over the limit

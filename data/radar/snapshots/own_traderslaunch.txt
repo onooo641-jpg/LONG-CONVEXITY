@@ -15,6 +15,7 @@ Profit Target $2,000
 Max Drawdown $1,000 EOD
 60% or 80% profit split. Sizes $100K to $300K. No consistency rule once funded.
 Get Premium from $99
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 For Traders Who Want Simple Rules
 A Loss Limit That Never Moves.
 Example Account $25,000
@@ -22,20 +23,22 @@ Profit Target $1,500
 Max Drawdown $500, fixed
 60%, 80% or 90% profit split. 50% consistency rule in the evaluation only.
 Get Static from $119
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 TL Drop #3 · On Sale Now
 New Account Types, Before Anyone Else.
 Example Account $25,000
 Profit Target $1,250
 Max Drawdown $500 EOD
 60%, 80% or 90% profit split. On sale for a limited time.
-Get TL Drops from $73.75
+Get TL Drops from $59
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 For Traders Who Want Simple Rules
 A Loss Limit That Never Moves.
 Example Account $25,000
 Profit Target $1,500
 Max Drawdown $500, fixed
 60%, 80% or 90% profit split. 50% consistency rule in the evaluation only.
-Get Static from $119
+Get Static from $119 Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 # 1 Static-Drawdown Firm Rated 10/10 on PropScore
 Discount Codes & Giveaways In our Discord and by email
 The Terms
@@ -72,7 +75,8 @@ Futures 100K
 $100,000 starting capital
 $159
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $2,000
 Max Drawdown $1,000 EOD Locks at starting balance
 Session Profit Limit 40% of profit target
@@ -89,7 +93,8 @@ Futures 200K
 $200,000 starting capital
 $299
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $4,000
 Max Drawdown $2,000 EOD Locks at starting balance
 Session Profit Limit 40% of profit target
@@ -106,7 +111,8 @@ Futures 300K
 $300,000 starting capital
 $599
 One-Time Fee
-Get Funded Evaluation
+Get Funded Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
+Evaluation
 Profit Target $6,000
 Max Drawdown $3,000 EOD Locks at starting balance
 Session Profit Limit 40% of profit target

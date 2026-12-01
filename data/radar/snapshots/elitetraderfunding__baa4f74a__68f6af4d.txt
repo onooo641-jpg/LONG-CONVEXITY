@@ -163,7 +163,7 @@ How it works: The max drawdown remains static at the minimum allowed balance and
 Safety Net: You must earn realized profits equal to the account max drawdown + $100 to satisfy the safety‑net requirement. This does not change the static nature of the drawdown.
 Example: Starting with $100,000 and a $5,000 max loss (minimum balance $95,000), your minimum stays fixed at $95,000 no matter how much profit you make. Once you’ve earned $5,100 in realized profits (max loss $5,000 + $100), you’ve met the safety requirement. If your balance falls to $95,000 at any time, the account fails.
 3. ATD Requirements & Minimums (by DTF size)
-ATDs don’t need to be consecutive: any qualifying day counts, even with days off in between. DTF accounts have no profit target. Before you can request a Reward, you need the ATDs for your cycle and a balance at or above the safety net (account maximum drawdown + $100).
+ATDs don’t need to be consecutive: any qualifying day counts, even with days off in between. Before you can request a Reward, you need the ATDs for your cycle and a balance at or above the safety net (account maximum drawdown + $100).
 A Reward can never take your balance below the safety net. You can request only the amount above it, up to your cycle's maximum. For example, the 10K Mini Inferno's safety net is $11,600, so a $1,200 Reward needs a balance of at least $12,800.
 $10K DTF Account (Mini Inferno)
 ATDs per cycle: 5
@@ -190,7 +190,7 @@ Minimum realized profit per ATD: $500
 50% Rule: Each ATD must be at least 50% of your best day’s realized profit to count.
 Safety Net: $5,100 (max drawdown + $100)
 4. Reward Caps & Cycles
-DTF accounts are subject to a maximum total reward of $25,000, which applies per trader across all of your accounts combined (not per account). Reaching the cap doesn't automatically stop trading on your account. Traders also qualify for LIVE ELITE the moment they meet any one of these: 1 Reward, 5 Active Trading Days, or $1,000 in total Rewards.
+DTF accounts are subject to a maximum total reward of $25,000, which applies per trader across all of your accounts combined (not per account). Reaching the cap doesn't automatically stop trading on your account. Traders are also considered for transition to LIVE ELITE once they meet any one of these: 1 Reward, 5 Active Trading Days, or $1,000 in total Rewards.
 NOTE: The $25,000 Reward cap is per trader, across all of your Elite Sim-Funded accounts combined, for each SIM round, with a $150,000 lifetime total across all SIM-funded Rewards.
 Account Size (purchased Sep 17, 2025 or later)
 ATDs per Cycle
@@ -251,7 +251,7 @@ Prior to contract expiration, traders should close positions in the expiring con
 9. General Account Rules
 No hedging against yourself with the same/correlated instruments across one or multiple accounts.
 Position limits apply by account type/size; exceeding limits may cause failure, profit forfeiture, and closure.
-Same-household restriction : traders from the same household may not participate.
+Same-household restriction : only one trader per household may participate.
 No trading for others (same household or remote).
 Weekly trading requirement: at least one trade per week to keep the account active; use the trading-break form if needed. Missing a week will result in account closure and void rewards.
 Loss limit after +20% profit: if you subsequently lose more than 35% of total profits, ETF will remove the account from Elite Sim; this overrides the initial max drawdown and disqualifies you from LIVE Elite. This assessment occurs during audits or reward requests, where accounts are checked for stability.
@@ -263,7 +263,7 @@ Subscription Active: Keep your subscription active during the reward process.
 KYC & Rise Onboarding: Complete KYC and onboard with Rise to receive payments. Residents of restricted countries are not eligible.
 Reward Requests Timing
 Approval Timeline: Rewards are approved daily, Mon–Fri, from 3 PM Eastern (excluding holidays).
-Cut‑Off Time: The cut-off time for approved reward requests to be included in Monday’s batch is Friday at 5 PM EST and the cut-off time for the Wednesday batch is Tuesday at 5 PM EST. Requests after this time will be rolled over to next week.
+Cut‑Off Time: The cut-off time for approved reward requests to be included in Monday’s batch is Friday at 5 PM ET and the cut-off time for the Wednesday batch is Tuesday at 5 PM ET. Requests after this time will be rolled over to next week.
 Elite Sim Rewards: Processed twice weekly, Mondays and Wednesdays.
 Live Elite Rewards: Processed daily.
 Once you request a Reward, stop trading on that account until your Reward is approved and you receive the Reward approval email.

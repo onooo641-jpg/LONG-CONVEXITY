@@ -9,7 +9,7 @@ What is 1inch Fusion, and how does it work?
 Everything you need to know about 1inch's Fusion protocol
 A
 Written by Alexander Neufeld
-Updated today
+Updated yesterday
 Table of contents
 In this article, we will cover:
 Mechanics of 1inch Fusion

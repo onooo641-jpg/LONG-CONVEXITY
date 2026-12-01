@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -63,9 +62,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connect WealthCharts to Rithmic
 Can't Login, Rithmic
+How to Sign into ArcTrader
 Onyx Platform FAQ (Rithmic-Powered)
 Getting Started: From Sign-Up to First Payout
-Glossary
 On this page
 Can't log in to your platform?
 Can't log in to your Dashboard?

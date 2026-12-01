@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -62,7 +61,6 @@ Related Articles
 Market Volatility Advisory
 Onyx DOM (Depth of Market)
 Connecting Quantower to Rithmic
-Terms of Use
 Who Can Sign Up
 On this page
 Market data and professional status

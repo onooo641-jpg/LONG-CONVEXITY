@@ -1,0 +1,165 @@
+Introducing Access at Earn2Trade | New Funding Program - Earn2Trade Blog
+Home
+Funded Trader Guide
+Trader Survival Guides
+Technical Analysis
+Futures Trading
+Trading Psychology
+Economy & Finance
+People
+Fun Facts
+English
+Español ( Spanish )
+Français ( French )
+العربية ( Arabic )
+Português ( Portuguese )
+Search for:
+Home › Announcements › Introducing Access: A New Way to Get Funded With Earn2Trade
+Announcements
+Introducing Access: A New Way to Get Funded With Earn2Trade
+Alisa Ambrukova
+·
+December 1, 2026
+·
+5 min read
+One payment. Simpler trading rules. No activation fee.
+We’re expanding our range of futures trader evaluation programs with the launch of Access – a new pathway to funding for traders who want simpler rules and more flexibility in their trading. With a single payment, you get 60 days to pass your evaluation with no daily loss limit and no monthly subscription.
+Access brings a different funding model to Earn2Trade, alongside the Trader Career Path® and The Gauntlet Mini™.
+Table of Contents
+Hide
+1.
+What Makes Access Different?
+2.
+How Does the Access Evaluation Work?
+3.
+Two Ways to Get Funded, No Activation Fee
+4.
+How Do Withdrawals Work With Access?
+5.
+Three Programs. More Ways to Get Funded.
+What Makes Access Different?
+One-time payment – get 60 calendar days to pass your evaluation, with no monthly subscription or automatic renewal.
+A fresh 60 days with every reset – resetting your evaluation restores your starting balance and starts a new 60-day evaluation period.
+No daily loss limit – trade within an end-of-day drawdown (enforced in real time) without a separate daily loss limit, both during the evaluation and on LiveSim®.
+40% consistency rule – more flexibility in how you reach your evaluation profit target.
+$0 activation fee – get funded without paying an activation fee.
+90% profit share on LiveSim® – keep a larger share of your trading profits.
+Automatically enforced trading hours – positions are closed at the trading cutoff without triggering account failure, both during the evaluation and on LiveSim®.
+Earn2Trade Access Explained: Trading Rules, Funding & Withdrawals
+How Does the Access Evaluation Work?
+Choose from four account sizes: $25,000*, $50,000*, $100,000*, and $150,000*.
+A single payment gives you 60 calendar days to reach your profit target while following the evaluation’s trading rules.
+Account size Profit target EOD drawdown Drawdown stops trailing at Contract limit
+$25,000* $1,500 $1,000 $25,000* 2 minis or 20 micros
+$50,000* $3,000 $2,000 $50,000* 4 minis or 40 micros
+$100,000* $6,000 $3,000 $100,000* 8 minis or 80 micros
+$150,000* $9,000 $4,500 $150,000* 12 minis or 120 micros
+Contract limits are enforced at the system level, so you cannot fail the evaluation by exceeding them.
+In addition to reaching your profit target, you must meet the 40% consistency rule: your best trading day’s profit must account for no more than 40% of your total profit. If you exceed this threshold, you can continue trading within your evaluation period until the requirement is met.
+There is no separate minimum trading day requirement, but the 40% consistency rule means you need at least three profitable trading days to pass the evaluation.
+You must also place at least one trade per trading week to keep your account active. News trading is allowed, and all positions are automatically closed at the applicable trading cutoff.
+Flexible Reset Pricing
+Need a fresh start? You can reset your evaluation for an additional fee, restore your starting balance, and begin a new 60-day evaluation period.
+With Access’s flexible reset pricing, you can reset for less when evaluation prices drop. Here’s how it works:
+$25K and $50K accounts – resets cost $5 less than the current evaluation price, capped at $100.
+$100K and $150K accounts – resets cost $100 and $130, respectively. If the current evaluation price drops below the fixed reset price, your reset will cost $5 less than the current evaluation price.
+Throughout your evaluation, you get free access to our Beginner Crash Course and one of eight free trading platforms, which you select at checkout.
+Two Ways to Get Funded, No Activation Fee
+Once you pass your Access evaluation, you may choose between a LiveSim® and a Live funded trading account through one of our funding partners.
+With a LiveSim® funded trading account , you trade simulated capital but can withdraw a share of your simulated profits in real money.
+With a Live funded trading account , you trade the funding partner’s capital through a brokerage account, with your orders executed directly in the futures markets.
+Neither account type has an activation fee or a recurring subscription fee. Professional LiveSim® traders and Live traders are subject to market data fees.
+Access LiveSim® traders continue trading without a daily loss limit or consistency rule. The drawdown threshold trails your end-of-day balance until it reaches the account’s starting balance plus $100. If you request a withdrawal before the threshold reaches this level, it automatically locks at the starting balance plus $100. The requirement to place at least one trade per trading week also applies to LiveSim® accounts.
+Live accounts follow the funding partner’s applicable trading and withdrawal terms.
+After three approved LiveSim® withdrawals, you become eligible for a Live account review. The transition is subject to review and the funding partner’s terms. If you move to a Live account, your LiveSim® account is closed, and any remaining simulated profits will not carry over or be automatically paid out.
+How Do Withdrawals Work With Access?
+Access introduces a different withdrawal model for LiveSim® funded traders, combining weekly withdrawals with a 90% profit share.
+To qualify for a withdrawal, you need five new winning days that meet the minimum daily net profit requirement for your account size, as well as a positive net profit for the withdrawal cycle. The winning days do not have to be consecutive. Your onboarding must also be complete before you can request your first withdrawal.
+You can request profits above your account’s original starting balance, subject to the applicable request cap.
+Account size Minimum net profit per winning day Request cap: withdrawals 1–2 Request cap: withdrawal 3 onward
+$25,000* $100 $1,000 $1,250
+$50,000* $150 $2,000 $2,500
+$100,000* $200 $2,500 $3,500
+$150,000* $250 $3,000 $4,500
+Half of your approved request is withdrawn from your trading account, and you receive 90% of that amount before applicable payment-provider fees. The minimum gross withdrawal is $250, meaning your approved request must be at least $500.
+Approved withdrawal requests are processed every Wednesday. Only one withdrawal request may be pending per account at a time.
+Unwithdrawn simulated profits remain in your trading account and can count toward future withdrawal calculations, but remain exposed to trading losses.
+Let’s Look at an Example
+Suppose you have a $50,000* LiveSim® funded trading account, generate $3,000 in simulated profits, and qualify for your first withdrawal.
+Here’s how your maximum withdrawal would be calculated:
+Amount
+Current LiveSim® balance $53,000*
+Maximum withdrawal request $2,000
+Gross withdrawal (50%) $1,000
+Your share (90%) $900
+Funding partner’s share (10%) $100
+Balance after withdrawal $52,000*
+You receive $900 before applicable payment-provider fees, while the remaining $2,000 in simulated profits stays in your trading account and can count toward future withdrawal requests.
+After your first two approved withdrawals on the same account, your withdrawal request cap increases.
+The Access LiveSim® withdrawal requirements described above do not apply to Live accounts. Live traders follow their funding partner’s withdrawal terms and are exempt from the five-winning-day requirement.
+Three Programs. More Ways to Get Funded.
+With the addition of Access, you now have three funding pathways to choose from at Earn2Trade.
+Trader Career Path® – designed for traders who want to grow their funded trading accounts over time, with a structured growth plan of up to $400,000*.
+The Gauntlet Mini™ – a direct path to your preferred funded trading account size, with accounts of up to $200,000*.
+Access – a flexible path to funding with a one-time payment for 60 days of evaluation access, no daily loss limit during the evaluation or on LiveSim®, and a $0 activation fee.
+Choose Your Best Fit
+*At Earn2Trade, evaluation and LiveSim® account balances are virtual; Live accounts use real capital.
+Alisa Ambrukova
+Alisa is a Social Media Manager at Earn2Trade, specializing in copywriting and creating trading education content. She has a degree in marketing and a background in translation and editing, with over a decade of experience working with finance-related companies.
+Related Posts
+Earn2Trade Webinar on November 1st
+Lorea Lastiri
+·
+Oct 31, 2018
+ATAS Is Now Available Free for Earn2Trade Traders
+Alisa Ambrukova
+·
+Nov 16, 2026
+Earn2Trade Updates Evaluation and Withdrawal Rules
+Alisa Ambrukova
+·
+Nov 2, 2026
+Join the Discussion Cancel reply
+Share your thoughts. Your email stays private.
+Comment *
+Name *
+Email *
+Save my name, email, and website in this browser for the next time I comment
+Leave empty
+Post Comment
+FUNDED TRADER GUIDE
+What Is a Prop Firm? A Beginner’s Guide
+Prop Firm Drawdown Rules Explained
+How Funded Trading Accounts Work
+The Fear of Losing: How Loss Aversion Bias Destroys Funded Trader…
+FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your Fu…
+Categories
+Announcements
+Economy & Finance
+Fun Facts
+Funded Trader Guide
+Futures Trading
+People
+Reviews
+Technical Analysis
+Trader Survival Guides
+Trading Psychology
+RECENT POSTS
+What Is a Prop Firm? A Beginner’s Guide
+Prop Firm Drawdown Rules Explained
+How Funded Trading Accounts Work
+ATAS Is Now Available Free for Earn2Trade Traders
+Decision Fatigue in Funded Trading: When Too Many Decis…
+Registered Office
+30 N Gould St STE 4000,
+Sheridan, WY 82801
+Disclaimer
+Terms of Use
+Affiliates
+4.7 of 5 stars on Trustpilot
+© Copyright 2026 Earn2Trade.
+English
+Español ( Spanish )
+Français ( French )
+العربية ( Arabic )
+Português ( Portuguese )

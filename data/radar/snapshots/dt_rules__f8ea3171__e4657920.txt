@@ -1,0 +1,106 @@
+Depth of Market | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ArcTrader Platform Overview
+How to Sign into ArcTrader
+Multiple-Chart Layouts in ArcTrader
+Buy/Sell Buttons and Bid/Ask Lines
+Chart Trading
+Depth of Market
+Market, Limit, and Stop Orders
+Order Ticket
+Take Profit and Stop Loss
+Account Manager
+Details Widget
+News Widget
+ArcTrader Crypto Demo Account
+Using ArcTrader on Your Phone
+Hotkeys in ArcTrader
+Chart Tools in ArcTrader
+Settings: Display and Order Confirmations
+Settings: Streamer Mode
+Signal in ArcTrader
+Stats in ArcTrader
+Trade Copier in ArcTrader
+ArcTrader on Phone and Tablet
+ArcTrader Troubleshooting and FAQ
+Contract Rolls in ArcTrader
+Managing Orders and Positions in ArcTrader
+Settings: Risk Limits and Position Brackets
+NQ Basics: Ticks, Points and Dollars
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms ArcTrader Depth of Market Depth of Market
+Depth of Market, also known as DOM, allows traders to view market liquidity at different price levels.
+Updated today
+Copy for LLM
+This feature is commonly used by traders who want a more detailed view of price levels and available volume.
+What is Depth of Market?
+The DOM shows how many contracts are waiting to buy and sell at each price, and lets you send orders from the same panel.
+How to open the DOM
+On the Trade screen, click the DOM tab at the top of the trading panel on the right, next to Order .
+What the DOM shows
+Bid size (left): contracts waiting to buy at each price.
+Price (middle): each row is one tick. The current price is highlighted.
+Ask size (right): contracts waiting to sell at each price.
+The price ladder stays fixed and the current price moves up and down within it. In fast markets, price can move outside the visible range.
+How to place a market order from the DOM
+Check the account and symbol at the top of the panel.
+Enter the number of contracts in the box between Buy Mkt and Sell Mkt .
+Optional: open Details under the buttons to set TP / SL and Time in force. See Details Widget .
+Click Buy Mkt to buy or Sell Mkt to sell at the current market price.
+To place a limit or stop order at a specific price, use the Order tab. See Order Ticket.
+Other DOM buttons
+Flatten : closes your position in this symbol only. Positions in other symbols stay open.
+CXL All : cancels your working orders in this symbol.
+Reverse : flips your position from long to short, or short to long.
+Don't confuse Flatten here with Flatten All in the top toolbar. Flatten All cancels every order and closes every position on all your active accounts on this platform, after asking you to confirm.
+DOM settings
+Click the ••• menu at the top of the panel to:
+Show or hide prices with zero trade volume.
+Show or hide prices between the best bid and ask.
+Open Trading settings.
+You can also set hotkeys in Settings > Hotkeys , for example to center the order book or to buy and sell with single keys such as B and S . Hotkeys work only on the trading screen, never while you are typing in a box.
+Best practices
+Check the quantity before every click. Market orders are sent at the best available price, which can differ from the price you see in fast markets.
+In quieter markets, such as the Japanese yen (6J), market orders go through as long as the price updated in the last 3 seconds. If it didn't, the order is refused: try again a moment later.
+Liquidity in the DOM changes quickly. Don't base a trade on DOM volume alone.
+Use a stop loss on every position.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Details Widget
+Chart Trading
+ArcTrader Platform Overview
+Onyx DOM (Depth of Market)
+On this page
+What is Depth of Market?
+How to open the DOM
+What the DOM shows
+How to place a market order from the DOM
+Other DOM buttons
+DOM settings
+Best practices

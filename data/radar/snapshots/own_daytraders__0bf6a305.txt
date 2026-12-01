@@ -85,6 +85,18 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 1, 2026
+Arthur M***
+$1,000
+9 Mins
+25k Static Rithmic
+Glendale, USA
+Dec 1, 2026
+Youngsun E***
+$1,900
+1 Hours
+50k Static Rithmic
+Hwaseongsi, South Korea
 Nov 30, 2026
 Demontae M***
 $3,000
@@ -211,30 +223,18 @@ $700
 4 Hours
 50k Static Rithmic
 RICHMOND, Canada
+Nov 24, 2026
+Rodney W***
+$1,000
+6 Days
+50k Trail Rithmic
+Mansfield, USA
 Nov 23, 2026
 Dishant S***
 $2,000
 1 Days
 50k Trail Rithmic
 St petersburg, USA
-Nov 23, 2026
-Dishant S***
-$2,000
-1 Days
-50k Trail Rithmic
-St petersburg, USA
-Nov 23, 2026
-Julien G***
-$1,100
-3 Mins
-50k Trail Rithmic
-Toulouse, France
-Nov 23, 2026
-Wenxiong F***
-$1,950
-35 Mins
-50k Trail Rithmic
-Queens, USA
 1
 2
 3

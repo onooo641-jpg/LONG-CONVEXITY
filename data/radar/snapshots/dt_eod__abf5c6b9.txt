@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -22,7 +21,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account EOD Evaluation EOD Evaluation
 EOD evaluation at a glance: prices, profit targets, drawdown, contracts and how to pass.
-Updated in the last hour
+Updated today
 Copy for LLM
 The EOD evaluation is a simulated account. Reach the profit target without touching the drawdown to unlock an EOD Pro Account (simulated funded).
 At a glance
@@ -87,7 +86,7 @@ Trail Evaluation
 Static Evaluation
 EOD Pro Account
 S2F Account
-Plan Comparison Overview
+S2L Evaluation
 On this page
 At a glance
 How to pass

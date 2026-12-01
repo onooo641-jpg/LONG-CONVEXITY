@@ -38,6 +38,7 @@ Internal Pricing Mechanism
 Self-Trade Prevention
 API
 Guilds
+Strategies Server
 Security
 Security / Vulnerability Disclosure Policy
 Security Audits
