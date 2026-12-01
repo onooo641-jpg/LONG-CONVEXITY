@@ -1,0 +1,31 @@
+=== unf58tender
+  SC TO-I 2015: 224 hits
+  SC TO-I 2016: 151 hits
+  SC TO-I 2017: 157 hits
+  SC TO-I 2018: 184 hits
+  SC TO-I 2019: 190 hits
+  SC TO-I 2020: 197 hits
+  SC TO-I 2021: 193 hits
+  SC TO-I 2022: 151 hits
+  SC TO-I 2023: 145 hits
+  SC TO-I 2024: 127 hits
+  SC TO-I 2025: 84 hits
+  SC TO-I 2026: 129 hits
+  SC TO-I/A 2015: 341 hits
+  SC TO-I/A 2016: 288 hits
+  SC TO-I/A 2017: 303 hits
+  SC TO-I/A 2018: 244 hits
+  SC TO-I/A 2019: 261 hits
+  SC TO-I/A 2020: 237 hits
+  SC TO-I/A 2021: 221 hits
+  SC TO-I/A 2022: 228 hits
+  efts SC TO-I/A 2023-01-01..2023-12-31 from 200: status 500
+  SC TO-I/A 2023: 200 hits
+  SC TO-I/A 2024: 330 hits
+  SC TO-I/A 2025: 415 hits
+  SC TO-I/A 2026: 474 hits
+  wrote nf58_tender_snips.json.gz: 5345 docs
+  wrote nf58_tender_filings.parquet: 5471 rows
+  wrote nf58_tender_px.parquet: 50577 rows
+  wrote nf58_tender_diag.json: 3328 bytes
+=== unf58tender done in 2331s  ok 0 fail 0
