@@ -6488,3 +6488,31 @@ def job_ulucidterms():
         time.sleep(0.4)
     (OUT / "lucid_terms.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote lucid_terms.json.gz: {len(out)} pages", flush=True)
+
+
+def job_uapexrules():
+    """Apex Trader Funding + Take Profit Trader official rule pages: automation/bots, copy trading, restricted countries,
+    drawdown and payout rules (prop search 4 addendum: Apex allows up to 20 accounts)."""
+    import gzip
+    starts = ["https://apextraderfunding.com/", "https://support.apextraderfunding.com/", "https://support.apextraderfunding.com/hc/en-us",
+              "https://apextraderfunding.com/faq", "https://apextraderfunding.com/rules", "https://apextraderfunding.com/terms-and-conditions",
+              "https://takeprofittrader.com/", "https://takeprofittrader.com/faq", "https://takeprofittrader.com/rules",
+              "https://takeprofittrader.com/terms-and-conditions", "https://help.takeprofittrader.com/"]
+    kw = re.compile(r"automat|algo|bot|copier|copy|prohibit|rule|countr|restrict|drawdown|payout|consisten|account|faq|terms|eod|evaluation|pa-|performance", re.I)
+    out, queue, seen = {}, list(starts), set()
+    while queue and len(out) < 160:
+        u = queue.pop(0)
+        if u in seen:
+            continue
+        seen.add(u)
+        st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        s = d if isinstance(d, str) else ""
+        out[u] = {"status": st, "text": _text(s)[:60000]}
+        dom = re.match(r"https?://[^/]+", u).group(0)
+        for h in re.findall(r'href="([^"#]+)"', s):
+            v = h if h.startswith("http") else (dom + h if h.startswith("/") else None)
+            if v and ("apextraderfunding.com" in v or "takeprofittrader.com" in v) and kw.search(v) and v not in seen:
+                queue.append(v.split("?")[0])
+        time.sleep(0.4)
+    (OUT / "apex_tpt_pages.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote apex_tpt_pages.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)

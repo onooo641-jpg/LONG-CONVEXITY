@@ -1,2 +1,2 @@
-# Lucid full terms (shared-strategy check)
-ulucidterms
+# Apex + TPT official rule pages
+uapexrules

@@ -2822,6 +2822,16 @@ def job_ulucidterms():
 JOBS["ulucidterms"] = job_ulucidterms
 
 
+def job_uapexrules():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_uapexrules as _j
+    _j()
+
+
+JOBS["uapexrules"] = job_uapexrules
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
