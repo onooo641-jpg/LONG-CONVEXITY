@@ -1,0 +1,8 @@
+=== unf58gpmerge
+  SC 13E3: 491 hits
+  SC 13E3/A: 274 hits
+  wrote nf58_gpmerge_filings.parquet: 491 rows
+  wrote nf58_gpmerge_snips.json.gz: 491 docs
+  wrote nf58_gpmerge_px.parquet: 2146 rows
+  wrote nf58_gpmerge_diag.json: 631 bytes
+=== unf58gpmerge done in 278s  ok 0 fail 0
