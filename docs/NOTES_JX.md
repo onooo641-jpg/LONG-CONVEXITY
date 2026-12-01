@@ -1310,3 +1310,15 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   remove. The piece model was also 3.8% off plain `recycle()` (bar 1%; the month rounding of the $49 subscription per piece),
   a second reason it fails as registered.
 - Not worth a support question beyond Q13's remaining "is there a time limit to activate".
+
+## 2026-12-01 — Forward log, day 1 of the own streams (`data/forward/own822_log.csv`)
+- All 26 engines (friend's model, own setups, variants, #829 streams, LucidDaily @1.5) sent exactly what the whole-day
+  generator produced: repaint check "same" on every row.
+- #829's five streams on 1 Dec, paper-filled at $900 risk:
+  - ASIA −$856;
+  - LONDON +$1,050;
+  - NY not filled (premise failed);
+  - ES NY −$814;
+  - ES LONDON −$926.
+  - Day total: −$1,546. One day says nothing about the edge; the gate is 20 clean sessions (mechanics), not P&L.
+- Friend's model (ltf_sweep): sell, stopped, −$832.
