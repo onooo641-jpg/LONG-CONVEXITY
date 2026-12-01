@@ -1,0 +1,5 @@
+=== uhelpcrawl
+  daytraders: fetched 174 pages, 149 articles
+  tradingpit: fetched 45 pages, 33 articles
+  wrote help_crawl.json.gz: 182 articles
+=== uhelpcrawl done in 126s  ok 0 fail 0
