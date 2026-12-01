@@ -6384,3 +6384,30 @@ def job_ugate814b():
         out[cik] = {"name": sub.get("name"), "tickers": sub.get("tickers"), "exchanges": sub.get("exchanges"), "docs": docs}
     (OUT / "gate814b_probe.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote gate814b_probe.json.gz: {len(out)} companies", flush=True)
+
+
+def job_ugate815():
+    """Gate probe #815: every HIP-3 dex market (incl. delisted) whose name looks like a pre-IPO company; daily candles 2025-01..now."""
+    HL = "https://api.hyperliquid.xyz/info"
+    st, dexs = req(HL, {"type": "perpDexs"}, 30)
+    names = [d["name"] for d in (dexs or []) if isinstance(d, dict) and d.get("name")]
+    pat = re.compile(r"SPACE|SPCX|CEREB|CBRS|OPENAI|OAI|ANTHROP|STRIPE|DATAB|KLAR|FIGMA|DISCORD|KRAKEN|CHIME|REVOLUT|XAI|CXMT|"
+                     r"PERPLEX|SHEIN|CANVA|RIPPLE|PLAID|RAMP|SCALE|ANDURIL|NEURALINK|MISTRAL|MINIMAX|UNITREE|ZHIPU|BYTEDANCE|IPO|PRE",
+                     re.I)
+    found, candles = [], []
+    for dx in names:
+        st, meta = req(HL, {"type": "meta", "dex": dx}, 30)
+        for u in (meta or {}).get("universe", []):
+            nm = u.get("name", "")
+            if pat.search(nm):
+                found.append({"dex": dx, "name": nm, "delisted": bool(u.get("isDelisted"))})
+        time.sleep(0.2)
+    for r in found:
+        st, k = req(HL, {"type": "candleSnapshot", "req": {"coin": r["name"], "interval": "1d", "startTime": 1735689600000,
+                                                          "endTime": int(time.time() * 1000)}}, 30)
+        for b in (k or []):
+            candles.append({"dex": r["dex"], "name": r["name"], "t": int(b["t"]), "o": float(b["o"]), "h": float(b["h"]),
+                            "l": float(b["l"]), "c": float(b["c"]), "v": float(b["v"])})
+        time.sleep(0.2)
+    save("gate815_markets.json", {"dexs": names, "found": found})
+    save("gate815_candles.parquet", pd.DataFrame(candles, columns=["dex", "name", "t", "o", "h", "l", "c", "v"]))
