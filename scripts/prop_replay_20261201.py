@@ -1,6 +1,6 @@
 """Prop live engine, minute by minute, vs the backtest's cached orders (docs/PREREG_PROP_REPLAY_20261201.md).
 
-    uv run python -m scripts.prop_replay_20261201 | tee docs/jx_runs/prop_replay_20261201.txt
+    uv run python -m scripts.prop_replay_20261201 2>/dev/null | grep -E "^Prop|^   (identical|price-only|logic|no data)|^VERDICT" > docs/jx_runs/prop_replay_20261201.txt
 """
 from __future__ import annotations
 

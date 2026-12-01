@@ -22,5 +22,16 @@ compared them across many days.
 to find and fix (mechanical), then re-run on the same days.
 
 ```
-uv run python -m scripts.prop_replay_20261201 | tee docs/jx_runs/prop_replay_20261201.txt
+uv run python -m scripts.prop_replay_20261201 2>/dev/null | grep -E "^Prop|^   (identical|price-only|logic|no data)|^VERDICT" > docs/jx_runs/prop_replay_20261201.txt
 ```
+
+## Result (2026-12-01, `docs/jx_runs/prop_replay_20261201.txt`): PASS
+- **150 random days 2016–26:** 147 with data. On 143 of them the engine placed an order.
+- **Identical: 147 of 147 (100%).** Same valid_from, side, entry, stop and target as `ideas_orders_NQ.parquet`. No price-only
+  days and no logic days.
+- **3 days with no data:** 2019-12-25, 2024-01-01 and 2024-12-25 are holidays. Neither the engine nor the backtest placed
+  anything.
+- **Meaning:** the live engine places the backtest's trades. The prop figures do not carry the kind of future information that
+  broke #529 (a merge or selection on later outcomes).
+- **Still unmeasured, and only measurable live:** fills, slippage and firm-side rule enforcement (the live gates in
+  `docs/PREREG_LIVE_20261120.md`).

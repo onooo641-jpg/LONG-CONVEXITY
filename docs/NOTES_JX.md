@@ -1142,3 +1142,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   snippets, not on the current page.
 - **Practical rule:** run one Topstep account at a time, because several accounts reach the dollar level faster. Keep Lucid as the
   second firm.
+
+## 2026-12-01 — prop live engine replayed minute by minute: identical to the backtest (PASS)
+- **Why now:** #529 failed once its real program was replayed (see `docs/NOTES_NONPROP.md`). The same check on the prop
+  strategy: `LiveEngine` + `DryRunBroker`, ticked every minute 09:30–15:30 ET.
+- **Days:** 150 random days 2016–26 (seed 1), compared with `ideas_orders_NQ.parquet`
+  (`docs/PREREG_PROP_REPLAY_20261201.md`).
+- **Result: 147 of 147 days with data identical** (minute, side, entry, stop, target). The other 3 are holidays. Ledger PR1.
+- **27 Nov CrossTrade dry run vs the research engine:** same minute (16:11 UTC), side and size. Prices are 0.25–0.75 pt apart
+  (CrossTrade MNQ feed vs Databento NQ: the data bucket). Ledger XT4. 30 Nov follows after the 2 Dec data download.
+- **What is left for prop:** fills, slippage and the firms' own rule enforcement, which only live trading measures.
