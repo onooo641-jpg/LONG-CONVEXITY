@@ -1,0 +1,16 @@
+Account plan after #822 (anti-hedge across all of Jx's accounts; skipped friend_ltf 100, silver_bullet 68, turtle_soup 11, ob_retest 28, breaker_retest 73, sfp_reversal 36)
+
+JUDGED 2021-01-01 .. 2026-10-29
+  A  Topstep 1 x friend (today's plan)                                                 $   6,149/yr | cash on hand $   2,143 | net per $ cash  16.7
+  B  Topstep 1 x friend + Lucid 5 own                                                  $  17,569/yr | cash on hand $   2,465 | net per $ cash  41.5
+  C  Topstep 3 x friend + Lucid 5 own                                                  $  27,395/yr | cash on hand $   3,551 | net per $ cash  44.9
+  D  Topstep 5 x friend + Lucid 5 own                                                  $  37,221/yr | cash on hand $   5,250 | net per $ cash  41.3
+  E  Topstep 5 x friend + Lucid 5 x friend (needs Lucid's OK; same trades everywhere)  $  60,026/yr | cash on hand $  10,960 | net per $ cash  31.9
+
+HOLDOUT 2024-01-01 .. 2026-10-29
+  A  Topstep 1 x friend (today's plan)                                                 $   7,317/yr | cash on hand $     937 | net per $ cash  22.1
+  B  Topstep 1 x friend + Lucid 5 own                                                  $  13,215/yr | cash on hand $   2,568 | net per $ cash  14.5
+  C  Topstep 3 x friend + Lucid 5 own                                                  $  24,233/yr | cash on hand $   3,854 | net per $ cash  17.8
+  D  Topstep 5 x friend + Lucid 5 own                                                  $  35,251/yr | cash on hand $   5,140 | net per $ cash  19.4
+  E  Topstep 5 x friend + Lucid 5 x friend (needs Lucid's OK; same trades everywhere)  $  69,054/yr | cash on hand $   9,016 | net per $ cash  21.6
+

@@ -1166,3 +1166,32 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **Lucid:** bans hedging only, including across users. **DayTraders:** allows bots, bans trading for others, one login per
   household.
 - **Jx action:** send the support questions in `docs/SUPPORT_QUESTIONS_20261201.md` and keep the written replies.
+
+## 2026-12-01 — #822: Jx's own strategies, one per Lucid account (PASS, forward dry run next)
+- **Idea:** prop rules pay even coin-flip trades, so income grows with the number of accounts. The limit is accounts failing
+  together and the firms' caps.
+  - The repo's own frozen ICT strategies, one per account, fail at different times.
+  - They are Jx's own, so no shared-strategy or coordination clause applies.
+- **Result** (`docs/PREREG_822_OWN_STRATEGY_PORTFOLIO_20261201.md`):
+  - 5 strategies pass the executable replay gate (100% identical).
+  - On 5 Lucid accounts, 2021–26: $12.8K/yr with $2.6K cash on hand; holdout 2024–26 $8.6K/yr; every year positive.
+  - The strategies themselves are worse than coin flips. The money is Lucid's structure.
+- **Account plans** (`docs/jx_runs/plan_822_20261201.txt`, 2021–26 backtest; excludes CrossTrade $49/mo and TopstepX API
+  $14.50/mo):
+
+  | Plan | $/yr | Cash on hand |
+  |---|---|---|
+  | A. Topstep 1 × friend (current) | $6.1K | $2.1K |
+  | B. + Lucid 5 own | $17.6K | $2.5K |
+  | C. Topstep 3 × friend + Lucid 5 own | $27.4K | $3.6K |
+  | D. Topstep 5 × friend + Lucid 5 own | $37.2K | $5.3K |
+  | E. Topstep 5 + Lucid 5, all friend | $60.0K | $11.0K |
+
+  - Holdout 2024–26: A $7.3K, D $35.3K.
+  - E needs Lucid to accept a strategy from another person, and the friend must not trade at Lucid.
+- **Caveats:**
+  - Backtest only. More accounts means more recycling, so Topstep's "account stacking" clause matters more: ask first.
+  - The anti-hedge filter skips trades that would face the other way across Jx's accounts. Live, the hedge registry
+    (`BRIDGE_HEDGE_REGISTRY`) must be on for every engine.
+  - The own strategies start as early as 07:00 ET, so the scheduled task must start by 06:55 ET.
+- **Next (no money):** a forward dry run of the 5 own engines on the CrossTrade sim account, then Lucid one account at a time.
