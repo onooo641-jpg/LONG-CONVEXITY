@@ -16,17 +16,19 @@ P5_843 = {"JUDGED": 13259.0, "HOLDOUT": 13096.0}
 
 def rewrite(t, mk, friend, bars):
     close = bars[mk].set_index("ts")["close"]
-    f_in, f_out, f_dir = friend["entry_ts"].to_numpy(), friend["exit_ts"].to_numpy(), friend["direction"].to_numpy()
+    ns = lambda c: pd.to_datetime(friend[c], utc=True).astype("int64").to_numpy()  # noqa: E731
+    f_in, f_out, f_dir = ns("entry_ts"), ns("exit_ts"), friend["direction"].to_numpy()
     rows, n_cut, n_skip = [], 0, 0
     for r in t.itertuples(index=False):
-        open_opp = (f_in <= np.datetime64(r.entry_ts)) & (f_out > np.datetime64(r.entry_ts)) & (f_dir != r.direction)
+        e0, e1 = pd.Timestamp(r.entry_ts).value, pd.Timestamp(r.exit_ts).value
+        open_opp = (f_in <= e0) & (f_out > e0) & (f_dir != r.direction)
         if open_opp.any():
             n_skip += 1
             continue
-        hits = (f_in > np.datetime64(r.entry_ts)) & (f_in < np.datetime64(r.exit_ts)) & (f_dir != r.direction)
+        hits = (f_in > e0) & (f_in < e1) & (f_dir != r.direction)
         d = r._asdict()
         if hits.any():
-            fts = pd.Timestamp(f_in[hits].min()).tz_localize("UTC") if pd.Timestamp(f_in[hits].min()).tzinfo is None else pd.Timestamp(f_in[hits].min())
+            fts = pd.Timestamp(int(f_in[hits].min()), tz="UTC")
             px = float(close.get(fts, np.nan))
             if np.isnan(px):
                 px = float(close[close.index <= fts].iloc[-1])
