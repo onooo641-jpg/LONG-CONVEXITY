@@ -12,6 +12,9 @@
   - Plan E: about $60K/yr in the 2021–26 backtest with $11K cash on hand.
   - Only if **both firms' support say yes**, and the friend doesn't run the same strategy at those firms.
   - Otherwise, today's plan: 1 Topstep account, about $6K/yr.
+- **Fallback if Lucid says no to the friend's strategy:** own strategies with Lucid's paid 50% add-on would still net about
+  $10.8K/yr in the backtest (holdout $6.3K/yr) on about $3.3K cash. The add-on's price is not published. This is a FAIL as
+  registered, so it's information only.
 - **#823** (own strategies at DayTraders, up to 20 accounts): FAIL. Its rules don't pay random trades.
 
 ## 2. Do these first (only you can)
