@@ -1,0 +1,22 @@
+#823 own strategies at DayTraders Static
+
+(1) SINGLE ACCOUNTS, DayTraders 150K Static $90+$5
+  friend_ltf       SEAR real $   8,103 flip $    -492 (47%) dip $ -2,080 | VALI real $  10,799 flip $   2,422 (60%) dip $ -2,275 | HOLD real $  32,363 flip $   1,592 (70%) dip $ -1,095
+  silver_bullet    SEAR real $   6,325 flip $  -4,372 (18%) dip $ -3,905 | VALI real $  27,815 flip $  -4,758 (20%) dip $   -185 | HOLD real $   8,220 flip $  -6,700 (10%) dip $ -2,280
+  turtle_soup      SEAR real $   3,045 flip $  -2,535 (8%) dip $   -455 | VALI real $  -2,705 flip $  -2,578 (8%) dip $ -2,705 | HOLD real $  -1,895 flip $  -1,535 (10%) dip $ -1,895
+  ob_retest        SEAR real $   5,240 flip $  -4,060 (24%) dip $ -1,725 | VALI real $   4,950 flip $  -6,980 (15%) dip $ -3,275 | HOLD real $   1,840 flip $  -7,375 (10%) dip $ -4,165
+  breaker_retest   SEAR real $  10,165 flip $  -2,855 (36%) dip $ -1,735 | VALI real $  13,020 flip $  -4,288 (24%) dip $ -1,915 | HOLD real $  -2,770 flip $  -5,482 (23%) dip $ -3,615
+  sfp_reversal     SEAR real $  -7,535 flip $  -5,165 (16%) dip $ -8,495 | VALI real $  -3,190 flip $  -5,140 (14%) dip $ -3,790 | HOLD real $  -2,845 flip $  -3,845 (28%) dip $ -4,440
+  SELECTED on SEARCH: none
+
+(1) SINGLE ACCOUNTS, DayTraders 100K Static $75+$5
+  friend_ltf       SEAR real $   2,870 flip $    -260 (48%) dip $ -4,000 | VALI real $   2,950 flip $   2,288 (62%) dip $ -2,750 | HOLD real $  16,157 flip $   2,818 (68%) dip $ -1,230
+  silver_bullet    SEAR real $  11,055 flip $  -4,835 (16%) dip $ -3,115 | VALI real $  23,770 flip $  -4,995 (20%) dip $   -230 | HOLD real $   5,655 flip $  -6,900 (11%) dip $ -3,345
+  turtle_soup      SEAR real $   2,470 flip $  -2,450 (8%) dip $   -530 | VALI real $  -2,780 flip $  -2,638 (8%) dip $ -2,780 | HOLD real $  -1,880 flip $  -1,588 (10%) dip $ -1,880
+  ob_retest        SEAR real $  -2,930 flip $  -4,872 (26%) dip $ -5,555 | VALI real $  12,910 flip $  -7,490 (12%) dip $ -3,345 | HOLD real $    -215 flip $  -7,635 (9%) dip $ -5,300
+  breaker_retest   SEAR real $  12,100 flip $  -3,350 (32%) dip $ -1,675 | VALI real $   9,895 flip $  -4,860 (25%) dip $ -2,585 | HOLD real $   2,695 flip $  -6,080 (18%) dip $ -3,700
+  sfp_reversal     SEAR real $  -8,100 flip $  -5,215 (18%) dip $ -9,055 | VALI real $  -6,955 flip $  -5,312 (16%) dip $ -6,955 | HOLD real $  -4,115 flip $  -4,548 (25%) dip $ -5,145
+  SELECTED on SEARCH: none
+
+
+VERDICT #823 FAIL: nothing selected

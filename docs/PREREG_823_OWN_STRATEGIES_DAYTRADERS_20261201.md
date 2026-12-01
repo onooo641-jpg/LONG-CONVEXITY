@@ -38,3 +38,14 @@ DayTraders 150K, with the anti-hedge filter across every account.
 ```
 uv run python -m scripts.own_dt_823_20261201 | tee docs/jx_runs/own_dt_823_20261201.txt
 ```
+
+## Result (2026-12-01; re-run identical): FAIL
+- **No strategy was selected on SEARCH at either product.** Coin-flip medians are negative for all of them, from −$1.5K to
+  −$7.6K.
+  - DayTraders Static's rules (static drawdown, $300 minimum winning days, payout caps) do not pay random trades the way
+    Lucid's end-of-day rules do.
+- **The friend's strategy still earns at 150K** (holdout real +$32K; its coin flip is only +$1.6K, so most of that is the
+  strategy's own recent edge).
+- **Conclusion:** own-strategy accounts belong at Lucid only (5 per household). More capacity has to come from firms whose
+  rules pay coin flips. Prop search 2/3 lists them: LucidDirect, TTP Instant and DayTraders S2F at sale prices; the promo watch
+  covers this.
