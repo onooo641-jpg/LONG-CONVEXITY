@@ -4,7 +4,7 @@
 | Plan (backtest 2021–26) | $/yr | Holdout 2024–26 | Cash needed | Needs |
 |---|---|---|---|---|
 | **Lucid 5 own streams (#829)** | **$12.2–13.3K** | $11.1–13.1K | $3.6–4.9K | Lucid OK on NY streams vs friend (Q17); 20 clean forward sessions |
-| + Topstep 1 × friend | about +$6K | | +$2K | Topstep OK on the friend's strategy (Q1) |
+| + Topstep 1 × friend | about +$2.2K (PL4) | +$4.0K | about $0 | Topstep OK on the friend's strategy (Q1). Small because your anti-hedge filter skips its trades that run against your NY streams (about +$6K/yr alone) |
 | + DayTraders S2F 5 own (#841) | +$10.0K | +$11.0K | +$5.0K | S2F price ≤ $199 (Q14); DayTraders' call-to-live not modelled yet |
 | + TTP Prime 5 own (#837) | +$13.2K | +$15.3K | +$3.2K | You accept TTP's SC alert-list caveat (Q11) |
 | Plan E: Topstep 5 + Lucid 5, all the friend's | about $60K | | about $11K | Both firms OK the friend's strategy (Q1, Q3); friend not trading there |
