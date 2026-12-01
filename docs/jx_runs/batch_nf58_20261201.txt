@@ -1,0 +1,40 @@
+NF58 #804: 819 initial SC TO-I filings with an odd-lot clause 2015..2026
+   parsed offer terms 493 (60%); final price found 299; ticker+price 365
+   complete 167; final/day-1 price ratio outside 0.5..2 dropped as parse errors: 28
+   skipped at entry (day-1 close >= max offer price): 25; deals traded 114
+
+Random 20 deals for hand checking (seed 1):
+   2015-02-10 OMCC   NICHOLAS FINANCIAL INC  (NICK)  (CIK 000 dutch offer $14.6-15.6  day-1 $14.90  final $14.85  P&L $-7  0001193125-15-040803
+   2015-05-18 APLE   Apple Hospitality REIT, Inc.  (APLE)  (C dutch offer $19.0-21.0  day-1 $18.80  final $19.0  P&L $+18  0001185185-15-001346
+   2015-08-20 HNNA   HENNESSY ADVISORS INC  (HNNA, HNNAZ)  (C fixed offer $25.0-25.0  day-1 $16.38  final $25.0  P&L $+851  0001174947-15-001377
+   2015-12-14 FC     FRANKLIN COVEY CO  (FC)  (CIK 0000886206 dutch offer $15.5-17.75  day-1 $16.34  final $17.75  P&L $+138  0001047469-15-009182
+   2018-05-09 ABBV   AbbVie Inc.  (ABBV)  (CIK 0001551152)    dutch offer $99.0-114.0  day-1 $102.85  final $103.0  P&L $+13  0001104659-18-031769
+   2018-05-10 ABBV   AbbVie Inc.  (ABBV)  (CIK 0001551152)    dutch offer $99.0-114.0  day-1 $104.18  final $103.0  P&L $-119  0001104659-18-032230
+   2018-09-07 ALCO   ALICO INC  (ALCO)  (CIK 0000003545)      fixed offer $34.0-34.0  day-1 $33.35  final $34.0  P&L $+62  0001387131-18-004584
+   2019-05-29 BMNM   BIMINI CAPITAL MANAGEMENT, INC.  (BMNM)  dutch offer $2.0-2.2  day-1 $1.91  final $2.0  P&L $+7  0001140361-19-009976
+   2019-07-19 BFH    ALLIANCE DATA SYSTEMS CORP  (BFH)  (CIK  dutch offer $144.0-162.0  day-1 $121.90  final $148.5  P&L $+2,631  0001193125-19-197208
+   2020-08-11 NOMD   Nomad Foods Ltd  (NOMD)  (CIK 0001651717 dutch offer $23.0-25.5  day-1 $24.46  final $25.5  P&L $+101  0001193125-20-215627
+   2020-08-17 DVA    DAVITA INC.  (DVA)  (CIK 0000927066)     dutch offer $77.0-88.0  day-1 $86.54  final $88.0  P&L $+143  0001193125-20-221812
+   2020-11-02 HTH    Hilltop Holdings Inc.  (HTH)  (CIK 00012 dutch offer $21.0-24.0  day-1 $23.15  final $24.0  P&L $+82  0001104659-20-120183
+   2021-11-08 CORT   CORCEPT THERAPEUTICS INC  (CORT)  (CIK 0 dutch offer $20.75-23.75  day-1 $22.99  final $20.75  P&L $-224  0001193125-21-322396
+   2021-11-10 RRR    Red Rock Resorts, Inc.  (RRR)  (CIK 0001 dutch offer $46.0-53.0  day-1 $50.99  final $51.5  P&L $+48  0001193125-21-325421
+   2022-06-21 ASTL   Algoma Steel Group Inc.  (ASTL, ASTLW)   dutch offer $8.75-10.25  day-1 $9.43  final $9.75  P&L $+30  0001193125-22-177083
+   2022-09-12 ADT    ADT Inc.  (ADT)  (CIK 0001703056)        fixed offer $9.0-9.0  day-1 $8.38  final $9.0  P&L $+59  0001193125-22-242339
+   2023-05-11 VVV    VALVOLINE INC  (VVV)  (CIK 0001674910)   dutch offer $35.0-40.0  day-1 $38.55  final $38.0  P&L $-56  0001193125-23-141428
+   2023-08-01 TNET   TRINET GROUP, INC.  (TNET)  (CIK 0000937 fixed offer $107.0-107.0  day-1 $103.68  final $107.0  P&L $+327  0001104659-23-086012
+   2026-02-10 YEXT   Yext, Inc.  (YEXT)  (CIK 0001614178)     dutch offer $5.75-6.5  day-1 $5.53  final $5.75  P&L $+20  0001104659-26-012359
+   2026-05-18 NHP    National Healthcare Properties, Inc.  (N fixed offer $22.5-22.5  day-1 $14.91  final $22.5  P&L $+749  0001140361-26-021793
+
+Stage 1 (2024-01..2026-10): deals 15 (5.3/yr), median capital $2,181
+   fee $0: mean $+265.1 (t 1.55), median $+79.2, win 87%, $1,405/yr, top deal 63% of profit
+   fee $50: mean $+215.1 (t 1.25), median $+29.2, win 53%, $1,140/yr, top deal 76% of profit
+   by year at $50 fee: 2024 $+3,041 (6), 2025 $-420 (1), 2026 $+606 (8)
+
+Stage 2 (2015-2026): deals 114 (9.6/yr), median capital $2,310
+   fee $0: mean $+308.5 (t 4.42), median $+81.2, win 89%, $2,973/yr, top deal 14% of profit
+   fee $50: mean $+258.5 (t 3.70), median $+31.2, win 60%, $2,491/yr, top deal 17% of profit
+   by year at $50 fee: 2015 $+2,040 (20), 2016 $+2,685 (4), 2017 $+4,188 (3), 2018 $+2,670 (14), 2019 $+2,300 (8), 2020 $+1,546 (12), 2021 $+771 (16), 2022 $+9,786 (16), 2023 $+256 (6), 2024 $+3,041 (6), 2025 $-420 (1), 2026 $+606 (8)
+   capital: peak $136,028; time-weighted average $5,263; median hold 36 days
+   ROI at the $50 fee: 2%/yr on peak capital; 47%/yr on average capital
+
+VERDICT FAIL: mean $+258.5 (t 3.70), $2,491/yr at $50 fee, $2,973/yr at $0, bad years none, top 17%

@@ -159,3 +159,32 @@ completion record is found.
 **Pass:** same as #805 (Stage 1 2024–26 KILL if the median ≤ $0), plus the ROI condition (≥ 50%/yr on peak capital).
 **Expected to be rare.** If fewer than 10 events are found in 2015–26, the result is recorded as "too rare to be an income
 source", whatever their payoff.
+
+## Result #804 (2026-12-01, `docs/jx_runs/batch_nf58_20261201.txt`, re-run identical): FAIL by the registered rules
+- **First run:** parse rate 57%, below the 60% bar → inconclusive.
+- **Mechanical parser fix** (denominator unchanged; tests added): "US$" and "U.S.$" prefixes, ADS wording, and a final price
+  read from results text only when it falls inside the offer range. Parse rate **60%** (493 of 819).
+- **Not parseable by construction:** 174 closed-end funds pricing at % of NAV (#811-CEF, queued) and split-off share-exchange
+  offers (GE/Synchrony, J&J/Kenvue, Danaher; new idea #812).
+- **Stage 1 (2024–26):** 15 deals, median +$29 at the $50 fee → passes the kill check.
+- **Stage 2 (2015–26):** 114 deals (9.6/yr); median capital $2,310; median hold 36 days.
+
+| Check | Result | Bar |
+|---|---|---|
+| Mean at the $50 fee | **+$258/deal** (t 3.70, win 60%) | > $0, t ≥ 2 ✅ |
+| $/yr at the $50 fee | **$2,491** | ≥ $1,500 ✅ |
+| $/yr at a $0 fee | **$2,973** | ≥ $3,000 ❌ (by $27) |
+| Bad years | none (11 of 12 years positive; 2025 had one deal) | none ✅ |
+| Top deal | 17% of profit | < 30% ✅ |
+| Profit / peak capital | **2%/yr** (peak $136K, from WTM at $860–$1,350 × 99 shares) | ≥ 50% ❌ |
+| Profit / average capital | 47%/yr (average $5,263) | reported only |
+
+- **Verdict: FAIL.** The rules are not redefined after seeing the data.
+- **Reading:** a real and consistent small edge: about $2.5K/yr, positive almost every year, t 3.7. Only 114 of the 819
+  filings could be scored end to end, so the true deal count is higher. That cannot be assumed into a pass.
+
+## #804b (registered 2026-12-01 AFTER seeing #804; forward paper log only, never a historical pass)
+- **Change:** #804 with a per-deal cap: skip any deal where 99 shares at the day-1 close cost more than **$5,000**.
+- **Origin:** designed from the WTM outlier seen above.
+- **Use:** only a forward paper log of the next 10 qualifying deals. It needs mean > $0 at the $50 fee, plus a broker check
+  (Malaysia account, voluntary tender support, fee) before any money.

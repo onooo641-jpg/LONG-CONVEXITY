@@ -851,3 +851,13 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - #810 going-private odd-lot cash-outs.
   - All are pre-registered with decision-time tables and scored as one real account (CLAUDE.md rule of 2026-12-01).
 - **Queued:** US closed-end fund tender offers at % of NAV; German squeeze-out compensation.
+
+## 2026-12-01 — #804 odd-lot tender offers: FAIL by rule, but a real small edge
+- **Data:** 114 scorable deals 2015–26, at a $50 tender fee.
+- **Profit:** **+$258/deal** (t 3.70, 60% winners), $2,491/yr, 11 of 12 years positive.
+- **Misses** the registered $3K/yr at a $0 fee by $27, and the 50%/yr ROI on peak capital (2%). One stock causes the second
+  miss: White Mountains at $1,350 × 99 shares.
+- **On average capital ($5.3K):** 47%/yr.
+- **Next:** forward paper log of #804b (a $5K per-deal cap, designed after seeing the data, so forward-only), plus a broker
+  check. Ledger NF58a.
+- **New idea from the data:** #812 split-off exchange offers (odd-lot priority, stated discount).

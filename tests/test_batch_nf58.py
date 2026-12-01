@@ -38,3 +38,15 @@ def test_peak_capital_counts_overlaps_only():
     e = pd.to_datetime(["2025-01-20", "2025-01-25", "2025-02-10"])
     assert peak_capital(d, e, [100.0, 200.0, 500.0]) == 500.0
     assert peak_capital(d[:2], e[:2], [100.0, 200.0]) == 300.0
+
+
+def test_us_dollar_prefixes_and_ads():
+    assert offer_terms(["at a Cash Purchase Price Not Less than US$8.75 per Share and Not More than US$10.25 per Share"]) == (8.75, 10.25, "dutch")
+    assert offer_terms(["Purchase Price Not Greater Than U.S.$9.30 Nor Less Than U.S.$8.88 Per Class A Common Share"]) == (8.88, 9.30, "dutch")
+    assert offer_terms(["At a Purchase Price of $3.00 per American Depositary Share"]) == (3.0, 3.0, "fixed")
+
+
+def test_loose_final_price_only_inside_the_range():
+    s = ["announced the final results of its tender offer ... at a purchase price of $31.50 per share"]
+    assert final_price(s, 30.0, 33.0) == 31.5
+    assert final_price(s, 10.0, 12.0) is None

@@ -18,7 +18,7 @@ import scripts.batch_wk_20261128 as WK
 
 SHARES, COMM = 99, 2.0
 FEES = (0.0, 50.0)
-NUM = r"\$\s?([\d,]+(?:\.\d+)?)"
+NUM = r"(?:U\.?S\.?\s?)?\$\s?([\d,]+(?:\.\d+)?)"   # "$", "US$", "U.S.$" (parser fix after Stage 1 parse rate 57%)
 
 RANGE_PATS = [
     rf"not (?:greater|more) than {NUM}\s*(?:per share)?\s*(?:nor|or|and not) less than {NUM}",
@@ -26,12 +26,15 @@ RANGE_PATS = [
     rf"price range of {NUM}\s*(?:to|and) {NUM}",
     rf"between {NUM} and {NUM} per share",
 ]
-FIXED_PATS = [rf"(?:at a|purchase) price of {NUM} per share", rf"for {NUM} per share, net to the seller"]
+SHARE = r"per (?:american depositary )?(?:share|ADS)"
+FIXED_PATS = [rf"(?:at a|purchase) price of {NUM} {SHARE}", rf"for {NUM} {SHARE}, net to the seller"]
 FINAL_PATS = [
     rf"accepted for purchase.{{0,250}}?(?:at a (?:final )?(?:purchase )?price of|at) {NUM} per share",
     rf"final (?:purchase )?price (?:of|was|is) {NUM} per share",
     rf"purchase(?:d)? .{{0,120}}? shares .{{0,80}}?at (?:a price of )?{NUM} per share",
 ]
+#: lower priority, accepted only inside the offer's range (amendments also restate the range)
+FINAL_LOOSE = [rf"at a (?:final )?(?:purchase )?price of {NUM} {SHARE}", rf"purchase price of {NUM} {SHARE}"]
 
 
 def money(s: str) -> float:
@@ -53,12 +56,18 @@ def offer_terms(snips: list[str]) -> tuple[float | None, float | None, str]:
     return None, None, "unparsed"
 
 
-def final_price(snips: list[str]) -> float | None:
+def final_price(snips: list[str], lo: float | None = None, hi: float | None = None) -> float | None:
     txt = " ".join(snips)
     for p in FINAL_PATS:
         m = re.search(p, txt, flags=re.I)
         if m:
             return money(m.group(1))
+    if lo is not None and hi is not None and re.search(r"final results|accepted for purchase|expired", txt, flags=re.I):
+        for p in FINAL_LOOSE:
+            for m in re.finditer(p, txt, flags=re.I):
+                v = money(m.group(1))
+                if lo * 0.98 <= v <= hi * 1.25:
+                    return v
     return None
 
 
@@ -88,7 +97,7 @@ def deals(f, sn, px):
         a = amd[(amd["cik"] == cik) & (amd["fd"] > fd) & (amd["fd"] <= fd + pd.Timedelta(days=150))].sort_values("fd")
         fin, fin_day = None, None
         for r in a.itertuples():
-            v = final_price(sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", []))
+            v = final_price(sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", []), lo, hi)
             if v is not None:
                 fin, fin_day = v, r.fd
         p = px[(px["ticker"] == tick) & (px["file_date"] == g["file_date"].iloc[0])].sort_values("day") if isinstance(tick, str) else px.iloc[0:0]
