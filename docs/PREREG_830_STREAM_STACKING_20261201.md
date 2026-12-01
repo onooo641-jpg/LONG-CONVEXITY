@@ -58,3 +58,12 @@ uv run python -m scripts.stacking_830_20261201 | tee docs/jx_runs/stacking_830_2
   the DLL would.
 - **Day-level check before money:** the forward log must show the two streams of an account never holding positions at the
   same time. Their sessions don't overlap, so this holds by construction.
+
+**Robustness** (`docs/jx_runs/stacking_830_robust_20261201.txt`, re-run identical; reported):
+- **Entries late:** 1 minute late $13,670/yr; 3 minutes late $13,044/yr. A large drop.
+  - Live, the bot places the retest limit within seconds of the bar close, so the registered figure is the realistic case.
+  - The late figure is the conservative floor. The forward log's order timing will show which applies.
+- **By year:** 2016 −$585, 2017 $5,725, 2018 $16,907, 2019 $7,259, 2020 $19,150, 2021 $29,003, 2022 $25,939, 2023 $15,215,
+  2024 $9,497, 2025 $49,564, 2026 $19,257. **Full 2016–26: $18,192/yr.**
+- **Start-month risk:** worst dip −$4,644; 12-month net median $13,846; 5% of starts lose in year one.
+- **Realistic expectation:** about $13–25K/yr from 5 Lucid accounts with about $4–5K of cash.

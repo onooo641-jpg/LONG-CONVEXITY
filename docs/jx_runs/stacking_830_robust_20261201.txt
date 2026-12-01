@@ -1,0 +1,10 @@
+#830 robustness: 5 Lucid accounts x 2 session streams, 2021-01..2026-10 unless stated
+
+  registered                           $ 24,723/yr | cash on hand $  3,930
+  entries 1 min late                   $ 13,670/yr | cash on hand $  4,325
+  entries 3 min late                   $ 13,044/yr | cash on hand $  4,164
+
+by year (2016-20 in-sample for the choice of L): 2016 $-585, 2017 $5,725, 2018 $16,907, 2019 $7,259, 2020 $19,150, 2021 $29,003, 2022 $25,939, 2023 $15,215, 2024 $9,497, 2025 $49,564, 2026 $19,257
+  full 2016-26                         $ 18,192/yr | cash on hand $  3,930
+
+start-month risk: deepest dip median $-3,930, 1 in 10 $-3,930, worst $-4,644; 12-month net median $13,846, share losing 5%
