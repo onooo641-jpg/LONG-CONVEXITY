@@ -241,5 +241,10 @@ and run things there. This file carries the context between them.
   - Run them with `BRIDGE_MARKET=ES` and the MES contract.
   - All 5 engines must share one `BRIDGE_HEDGE_REGISTRY`: NQ and ES move together, so opposite sides at once count as a hedge.
 - **Not before:** 20 clean sessions in the daily forward log (`data/forward/own822_log.csv`, the session_orb rows).
+- **Practice dry run on your PC, per session** (records orders, sends none):
+  `powershell -ExecutionPolicy Bypass -File scripts\own829_dryrun.ps1 -Session NY -Account Sim101`
+  - Use `-Session LONDON` or `-Session ASIA` for the other sessions; start 5 minutes before the open.
+  - NY and LONDON run one NQ and one ES engine (MES instrument `MES 12-26`).
+  - Not tested on Windows here; send back any error it prints.
 - **Tests:** `tests/test_bridge_session_orb.py`. The live engine sends exactly the generator's order on 3 days × 3 sessions,
   Asia across midnight included.
