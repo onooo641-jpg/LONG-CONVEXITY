@@ -1,0 +1,6 @@
+NQ:ASIA    own trades  801 | overlap opposite to a friend trade    0 (0%); own entered first in 0
+NQ:LONDON  own trades 1096 | overlap opposite to a friend trade    0 (0%); own entered first in 0
+NQ:NY      own trades 1153 | overlap opposite to a friend trade  443 (38%); own entered first in 442
+ES:NY      own trades 1109 | overlap opposite to a friend trade  344 (31%); own entered first in 320
+ES:LONDON  own trades  648 | overlap opposite to a friend trade    0 (0%); own entered first in 0
+friend trades 2021+: 1199
