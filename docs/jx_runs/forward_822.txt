@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/forward_822.py", line 29, in <module>
+    from tests.test_live import cfg  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/tests/test_live.py", line 17, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
