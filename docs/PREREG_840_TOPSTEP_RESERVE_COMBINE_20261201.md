@@ -27,3 +27,12 @@ account on the friend's strategy (`TS_CONS`, real-time loss limit), 2021-01..202
 ```
 uv run python -m scripts.reserve_840_20261201 | tee docs/jx_runs/reserve_840_20261201.txt
 ```
+
+## Addendum A (2026-12-01, before any run): how the subscription is charged
+- Plain `recycle()` charges the $49 subscription for the whole run, including funded time.
+- Topstep's own page says a passed Combine's subscription is cancelled automatically. So the pieces charge it only while an
+  evaluation runs; a reserve Combine pays its own subscription while it evaluates.
+- **Validation (check 1)** chains the pieces with no reserve and also charges $49/30.4 a day during funded phases (plain's
+  convention). It must match plain `recycle()` within 1%.
+- **Checks 2–4** compare reserve and no reserve under the same, realistic convention (subscription only while evaluating).
+  The realistic no-reserve figure is also reported.
