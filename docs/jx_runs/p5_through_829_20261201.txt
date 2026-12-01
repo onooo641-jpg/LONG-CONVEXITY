@@ -1,0 +1,6 @@
+#829 addendum C: P5 entry fill realism (LucidFlex 40% rule)
+
+  touch    JUDGED   $ 14,951/yr | cash on hand $  2,885 | filled trades 2016-26 6568
+  touch    HOLDOUT  $ 14,875/yr | cash on hand $  2,884 | filled trades 2016-26 6568
+  through  JUDGED   $ 13,001/yr | cash on hand $  3,605 | filled trades 2016-26 6505
+  through  HOLDOUT  $ 12,326/yr | cash on hand $  3,605 | filled trades 2016-26 6505

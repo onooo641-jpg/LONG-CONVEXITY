@@ -16,7 +16,8 @@
 - **Honest limits:**
   - **Mostly the firm's structure:** random-sign trades on the same schedule make $13K/yr.
   - Entries 1–3 minutes late drop it to about $9.3K/yr.
-  - **Realistic: about $9–15K/yr on about $3K.**
+  - **Realistic: about $9–15K/yr on about $3K.** With realistic limit fills (price must trade through the order):
+    $13.0K/yr (holdout $12.3K) on $3.6K. Plan with about $12K.
   - Lucid's rules can change; the radar now watches them daily.
 - **Next, no money needed:** the free forward log on Actions now runs all 5 engines every weekday. **Buy only after 20 clean
   sessions** (about 4 weeks).

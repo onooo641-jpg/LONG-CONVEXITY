@@ -77,3 +77,12 @@ uv run python -m scripts.es_session_orb_829_20261201 | tee docs/jx_runs/es_sessi
   anti-hedge and LucidFlex 40% model.
 - Reported: 2021–26 and HOLDOUT $/yr and cash on hand, beside the registered touch figures. Descriptive.
 - **Prior expectation:** this is the realistic case for a retest limit, so it is the number to plan with if it is lower.
+
+### Addendum C result (`docs/jx_runs/p5_through_829_20261201.txt`)
+| Fill rule | 2021–26 $/yr | Holdout $/yr | Cash on hand | Filled trades 2016–26 |
+|---|---|---|---|---|
+| touch (registered) | $14,951 | $14,875 | $2,885 | 6,568 |
+| **through (realistic)** | **$13,001** | **$12,326** | **$3,605** | 6,505 |
+
+**Planning figure:** about $12–13K/yr from 5 Lucid accounts on about $3.6K of cash. With entries 1–3 minutes late as well,
+expect less (about $9K, addendum R1).
