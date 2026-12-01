@@ -22,6 +22,8 @@
     simulations, **if the target is 1.25–1.5× the stop** (Lucid 1.25R, Topstep 1.5–2R).
   - Targets of 0.5R or 3R lose most of it.
   - So the trade shape matters as much as the strategy.
+  - The payout is roughly $14 per trade, so frequency matters too. About 200–250 trades a year (one a day) is the ceiling: about
+    $3.3–3.7K per account per year.
   - #824 (own setups at 0.75–1.25R) failed its registered selection. Their 1.0R and 1.25R versions are now in the free daily
     forward log (#825, #827), judged on new data only.
 
