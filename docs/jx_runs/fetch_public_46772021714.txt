@@ -1,0 +1,7 @@
+=== uhelpsitemaps
+  https://support.lucidtrading.com/sitemap.xml: status 200, 70 urls
+  https://daytraders.com/help/sitemap.xml: status 404, 0 urls
+  https://help.topstep.com/sitemap.xml: status 200, 64 urls
+  https://support.thetradingpit.com/sitemap.xml: status 404, 0 urls
+  wrote help_sitemaps.json.gz: 134 pages, 134 ok
+=== uhelpsitemaps done in 81s  ok 0 fail 0
