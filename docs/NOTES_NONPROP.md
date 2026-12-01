@@ -924,3 +924,15 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
     own-capital non-prop edge passes.
   - What remains: prop recycling (proven), the forward tests (#804b, #522, NF43, NF40 Lighter MM) and the approval-gated roles
     (UniswapX, CoW).
+
+## 2026-12-01 — #522 lever test (#819, BTC beta hedge): FAIL
+- **Binance 2022:** −5.92% → −4.56% per fill at a full hedge, still a bad year.
+- **Why:** the losses are coin-specific collapses that a BTC hedge cannot offset.
+- **The remaining protection would be a coin-level filter** (e.g. skip coins with an exchange or ecosystem failure in the
+  news). That is not mechanical from free data, and would be designed after seeing 2022. Not pursued.
+- **#805 levers (desk):**
+  - bigger splits only: total barely moves;
+  - more shares: capped at one post-split share;
+  - several brokers: allowed, about $0.7–1.2K/yr for 400+ orders.
+  - Still not worth it.
+- **#627 lever (longer lookback):** already seen (6-week t 4.24), so forward data only (radar N16).

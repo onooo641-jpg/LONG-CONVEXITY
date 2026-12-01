@@ -1,0 +1,7 @@
+#819 #522 + BTC beta hedge on the overnight hold
+
+SEARCH Binance 2020-2023:
+   h 0.0: fills 1962, mean +4.55%, $9,320/yr; bad years [2022]; by year 2020 +9.85%, 2021 +13.39%, 2022 -5.92%, 2023 +2.74%
+   h 0.5: fills 1962, mean +4.12%, $8,626/yr; bad years [2022]; by year 2020 +8.18%, 2021 +12.01%, 2022 -5.24%, 2023 +2.64%
+   h 1.0: fills 1962, mean +3.69%, $7,933/yr; bad years [2022]; by year 2020 +6.51%, 2021 +10.63%, 2022 -4.56%, 2023 +2.54%
+VERDICT #819 FAIL at search (no hedged setting free of bad years)
