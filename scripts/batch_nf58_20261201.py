@@ -1,0 +1,156 @@
+"""Batch NF58 #804: US odd-lot tender offers (docs/PREREG_BATCH_NF58_20261201.md).
+
+    uv run python -m scripts.batch_nf58_20261201 | tee docs/jx_runs/batch_nf58_20261201.txt
+
+Executable rule: buy 99 shares at the close of the first trading day after the SC TO-I filing, skip if that close is at or
+above the maximum offer price, tender, receive the final purchase price (odd lots are not prorated).
+"""
+from __future__ import annotations
+
+import gzip
+import json
+import re
+
+import numpy as np
+import pandas as pd
+
+import scripts.batch_wk_20261128 as WK
+
+SHARES, COMM = 99, 2.0
+FEES = (0.0, 50.0)
+NUM = r"\$\s?([\d,]+(?:\.\d+)?)"
+
+RANGE_PATS = [
+    rf"not (?:greater|more) than {NUM}\s*(?:per share)?\s*(?:nor|or|and not) less than {NUM}",
+    rf"not less than {NUM}\s*(?:per share)?\s*(?:nor|and|or) (?:not )?(?:greater|more) than {NUM}",
+    rf"price range of {NUM}\s*(?:to|and) {NUM}",
+    rf"between {NUM} and {NUM} per share",
+]
+FIXED_PATS = [rf"(?:at a|purchase) price of {NUM} per share", rf"for {NUM} per share, net to the seller"]
+FINAL_PATS = [
+    rf"accepted for purchase.{{0,250}}?(?:at a (?:final )?(?:purchase )?price of|at) {NUM} per share",
+    rf"final (?:purchase )?price (?:of|was|is) {NUM} per share",
+    rf"purchase(?:d)? .{{0,120}}? shares .{{0,80}}?at (?:a price of )?{NUM} per share",
+]
+
+
+def money(s: str) -> float:
+    return float(s.replace(",", ""))
+
+
+def offer_terms(snips: list[str]) -> tuple[float | None, float | None, str]:
+    """(min, max, kind) of the offer price from the offer document's snippets."""
+    txt = " ".join(snips)
+    for p in RANGE_PATS:
+        m = re.search(p, txt, flags=re.I)
+        if m:
+            a, b = money(m.group(1)), money(m.group(2))
+            return min(a, b), max(a, b), "dutch"
+    vals = [money(m.group(1)) for p in FIXED_PATS for m in re.finditer(p, txt, flags=re.I)]
+    if vals:
+        v = max(set(vals), key=vals.count)
+        return v, v, "fixed"
+    return None, None, "unparsed"
+
+
+def final_price(snips: list[str]) -> float | None:
+    txt = " ".join(snips)
+    for p in FINAL_PATS:
+        m = re.search(p, txt, flags=re.I)
+        if m:
+            return money(m.group(1))
+    return None
+
+
+def load():
+    f = pd.read_parquet(WK.PUB / "nf58_tender_filings.parquet")
+    sn = json.loads(gzip.decompress((WK.PUB / "nf58_tender_snips.json.gz").read_bytes()))
+    px = pd.read_parquet(WK.PUB / "nf58_tender_px.parquet")
+    px["day"] = pd.to_datetime(px["t"], unit="s", utc=True).dt.tz_convert("America/New_York").dt.normalize().dt.tz_localize(None)
+    return f, sn, px
+
+
+def deals(f, sn, px):
+    f = f.copy()
+    f["fd"] = pd.to_datetime(f["file_date"])
+    ini = f[f["form"] == "SC TO-I"]
+    amd = f[f["form"] == "SC TO-I/A"]
+    out = []
+    for (cik, adsh), g in ini.groupby(["cik", "adsh"]):
+        fd, name, tick = g["fd"].iloc[0], g["name"].iloc[0], g["ticker"].iloc[0]
+        lo = hi = None
+        kind = "unparsed"
+        for r in g.itertuples():
+            s = sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", [])
+            lo, hi, kind = offer_terms(s)
+            if kind != "unparsed":
+                break
+        a = amd[(amd["cik"] == cik) & (amd["fd"] > fd) & (amd["fd"] <= fd + pd.Timedelta(days=150))].sort_values("fd")
+        fin, fin_day = None, None
+        for r in a.itertuples():
+            v = final_price(sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", []))
+            if v is not None:
+                fin, fin_day = v, r.fd
+        p = px[(px["ticker"] == tick) & (px["file_date"] == g["file_date"].iloc[0])].sort_values("day") if isinstance(tick, str) else px.iloc[0:0]
+        after = p[p["day"] > fd]
+        p1 = float(after["c"].iloc[0]) if len(after) else None
+        d1 = after["day"].iloc[0] if len(after) else None
+        out.append({"cik": cik, "adsh": adsh, "name": name, "ticker": tick, "file_date": fd, "kind": kind, "lo": lo, "hi": hi,
+                    "final": fin, "final_day": fin_day, "p1": p1, "d1": d1})
+    return pd.DataFrame(out)
+
+
+def main():
+    f, sn, px = load()
+    d = deals(f, sn, px)
+    n0 = len(d)
+    print(f"NF58 #804: {n0} initial SC TO-I filings with an odd-lot clause 2015..2026")
+    print(f"   parsed offer terms {int((d['kind'] != 'unparsed').sum())} ({(d['kind'] != 'unparsed').mean():.0%}); "
+          f"final price found {int(d['final'].notna().sum())}; ticker+price {int(d['p1'].notna().sum())}")
+    ok = d[(d["kind"] != "unparsed") & d["final"].notna() & d["p1"].notna()].copy()
+    sane = ok[(ok["final"] / ok["p1"]).between(0.5, 2.0)]
+    print(f"   complete {len(ok)}; final/day-1 price ratio outside 0.5..2 dropped as parse errors: {len(ok) - len(sane)}")
+    ok = sane[sane["p1"] < sane["hi"]].copy()   # skip: no premium left at entry (known at day-1 close)
+    print(f"   skipped at entry (day-1 close >= max offer price): {len(sane) - len(ok)}; deals traded {len(ok)}")
+    if ok.empty:
+        print("VERDICT inconclusive (no complete deals)")
+        return
+    ok["year"] = ok["file_date"].dt.year
+    ok["gross"] = SHARES * (ok["final"] - ok["p1"]) - COMM
+    ok["capital"] = SHARES * ok["p1"]
+    parse_rate = (d["kind"] != "unparsed").mean()
+    print("\nRandom 20 deals for hand checking (seed 1):")
+    for r in ok.sample(min(20, len(ok)), random_state=1).sort_values("file_date").itertuples():
+        print(f"   {r.file_date.date()} {r.ticker:6s} {r.name[:40]:40s} {r.kind:5s} offer ${r.lo}-{r.hi}  day-1 ${r.p1:.2f}  "
+              f"final ${r.final}  P&L ${r.gross:+,.0f}  {r.adsh}")
+    for lab, lo, hi in (("Stage 1 (2024-01..2026-10)", "2024-01-01", "2026-10-31"), ("Stage 2 (2015-2026)", "2015-01-01", "2026-10-31")):
+        g = ok[(ok["file_date"] >= lo) & (ok["file_date"] <= hi)]
+        yrs = (pd.Timestamp(hi) - pd.Timestamp(lo)).days / 365.25
+        print(f"\n{lab}: deals {len(g)} ({len(g) / yrs:.1f}/yr), median capital ${g['capital'].median():,.0f}")
+        for fee in FEES:
+            pl = g["gross"] - fee
+            t = pl.mean() / (pl.std(ddof=1) / np.sqrt(len(pl))) if len(pl) > 1 else np.nan
+            top = pl.max() / pl.sum() if pl.sum() > 0 else np.nan
+            print(f"   fee ${fee:.0f}: mean ${pl.mean():+,.1f} (t {t:.2f}), median ${pl.median():+,.1f}, win {(pl > 0).mean():.0%}, "
+                  f"${pl.sum() / yrs:,.0f}/yr, top deal {top:.0%} of profit")
+        by = g.assign(pl=g["gross"] - 50).groupby("year")["pl"].agg(["sum", "size"])
+        print("   by year at $50 fee: " + ", ".join(f"{y} ${r['sum']:+,.0f} ({int(r['size'])})" for y, r in by.iterrows()))
+    s1 = ok[ok["file_date"] >= "2024-01-01"]
+    if parse_rate < 0.6:
+        print(f"\nVERDICT inconclusive: parse rate {parse_rate:.0%} < 60% (fix the parser, a mechanical step)")
+        return
+    if (s1["gross"] - 50).median() <= 0:
+        print("\nVERDICT KILL (Stage 1: median deal at the $50 fee <= $0)")
+        return
+    pl50, pl0 = ok["gross"] - 50, ok["gross"]
+    yrs = (pd.Timestamp("2026-10-31") - pd.Timestamp("2015-01-01")).days / 365.25
+    t = pl50.mean() / (pl50.std(ddof=1) / np.sqrt(len(pl50)))
+    bad = [int(y) for y, r in ok.assign(pl=pl50).groupby("year")["pl"].agg(["sum", "size"]).iterrows() if r["size"] >= 5 and r["sum"] < 0]
+    top = pl50.max() / pl50.sum() if pl50.sum() > 0 else 1.0
+    passed = pl50.mean() > 0 and t >= 2 and pl50.sum() / yrs >= 1500 and pl0.sum() / yrs >= 3000 and not bad and top < 0.30
+    print(f"\nVERDICT {'PASS (forward paper log of 5 deals + broker check next)' if passed else 'FAIL'}: mean ${pl50.mean():+,.1f} (t {t:.2f}), "
+          f"${pl50.sum() / yrs:,.0f}/yr at $50 fee, ${pl0.sum() / yrs:,.0f}/yr at $0, bad years {bad or 'none'}, top {top:.0%}")
+
+
+if __name__ == "__main__":
+    main()

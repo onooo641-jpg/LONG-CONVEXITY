@@ -1,0 +1,22 @@
+"""NF58 #804 parsers: offer terms and final price from filing text."""
+from scripts.batch_nf58_20261201 import final_price, offer_terms
+
+
+def test_dutch_range_both_orders():
+    assert offer_terms(["at a price not greater than $25.50 nor less than $22.00 per share, net to the seller"]) == (22.0, 25.5, "dutch")
+    assert offer_terms(["at a price not less than $8.00 and not more than $9.25 per Share"]) == (8.0, 9.25, "dutch")
+
+
+def test_fixed_price_takes_the_most_common_value():
+    s = ["purchase price of $12.00 per share", "at a purchase price of $12.00 per share in cash", "a price of $1.00 per share fee"]
+    assert offer_terms(s) == (12.0, 12.0, "fixed")
+
+
+def test_unparsed_when_no_price():
+    assert offer_terms(["at a price equal to 98% of net asset value per share"]) == (None, None, "unparsed")
+
+
+def test_final_price_from_results():
+    assert final_price(["the Company accepted for purchase 1,234,567 shares at a final purchase price of $24.10 per share"]) == 24.10
+    assert final_price(["the final purchase price was $1,005.00 per share"]) == 1005.0
+    assert final_price(["no results yet"]) is None
