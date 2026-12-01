@@ -1,0 +1,19 @@
+#829 ES session opening-range (MES; range 8-60 pt; 1.25R; LucidFlex 40% rule)
+
+  ES ASIA   15m    32/yr, comm $ 21.1 | SEAR real $     404 flip $    494 (57%) | VALI real $     758 flip $    440 (62%) | HOLD real $   6,865 flip $  1,064 (60%)
+  ES ASIA   30m    50/yr, comm $ 19.8 | SEAR real $  -1,041 flip $    324 (60%) | VALI real $   1,508 flip $    214 (57%) | HOLD real $   2,968 flip $  1,462 (66%)
+  ES ASIA   60m    63/yr, comm $ 17.4 | SEAR real $     136 flip $    176 (55%) | VALI real $  -1,362 flip $    323 (57%) | HOLD real $   7,003 flip $  1,162 (66%)
+  ES LONDON 15m    53/yr, comm $ 19.8 | SEAR real $     758 flip $    647 (66%) | VALI real $    -941 flip $  2,264 (75%) | HOLD real $    -541 flip $  2,354 (70%)
+  ES LONDON 30m    80/yr, comm $ 18.6 | SEAR real $   6,708 flip $  1,280 (66%) | VALI real $    -945 flip $  3,181 (77%) | HOLD real $   5,537 flip $  3,685 (79%)
+  ES LONDON 60m    94/yr, comm $ 17.4 | SEAR real $    -988 flip $  1,749 (66%) | VALI real $     754 flip $  2,605 (77%) | HOLD real $    -301 flip $  3,580 (81%)
+  ES NY     15m   145/yr, comm $ 14.9 | SEAR real $  16,578 flip $  5,770 (85%) | VALI real $   9,062 flip $ 10,044 (96%) | HOLD real $  15,958 flip $ 10,497 (96%)
+  ES NY     30m   163/yr, comm $ 12.4 | SEAR real $   4,303 flip $  6,745 (93%) | VALI real $   9,628 flip $  9,079 (93%) | HOLD real $   5,508 flip $  9,446 (94%)
+  ES NY     60m   151/yr, comm $ 11.2 | SEAR real $     349 flip $  6,303 (90%) | VALI real $  11,739 flip $  5,517 (88%) | HOLD real $  10,800 flip $  5,201 (86%)
+
+KEPT on SEARCH (max 2): ES NY 15m, ES LONDON 30m
+anti-hedge across all 5 skipped NQ:ASIA 0, NQ:LONDON 16, NQ:NY 71, ES:NY 83, ES:LONDON 15
+  JUDGED   #828 3 accounts $ 10,502/yr (cash $2,324) | P5 $ 14,951/yr (cash $2,885) | increase $+4,449/yr
+  HOLDOUT  #828 3 accounts $  6,824/yr (cash $2,324) | P5 $ 14,875/yr (cash $2,884) | increase $+8,051/yr
+
+PASS checks (replay gate separate): 1+ ES account yes, increase >= $2K/yr yes, holdout increase > 0 yes, P5 cash <= $10K yes, validate flip > 0 each yes
+VERDICT #829 PROVISIONAL PASS (replay gate next)

@@ -18,10 +18,13 @@ N_DAYS, SEED = 60, 1
 _DF = None
 
 
+MARKET = "ES" if "--es" in sys.argv else "NQ"
+
+
 def _df():
     global _DF
     if _DF is None:
-        _DF = D.load("1m")
+        _DF = D.add_time_columns(D.load_raw("ES_v_0_1m_*.parquet")) if MARKET == "ES" else D.load("1m")
     return _DF
 
 
@@ -55,9 +58,10 @@ def replay(args):
 
 def main() -> int:
     cfgs = []
-    for a in sys.argv[1:]:
+    for a in [x for x in sys.argv[1:] if not x.startswith("--")]:
         s, L, k = a.split(":")
-        cfgs.append(SessionORBConfig(session=s, range_minutes=int(L), target_r=float(k)))
+        rng_kw = {"min_range": 8.0, "max_range": 60.0} if MARKET == "ES" else {}
+        cfgs.append(SessionORBConfig(session=s, range_minutes=int(L), target_r=float(k), **rng_kw))
     dates = pd.Series(sorted(_df()["trading_date"].unique()))
     dates = dates[(dates >= pd.Timestamp("2016-01-15").date()) & (dates <= pd.Timestamp("2026-10-28").date())].to_numpy()
     jobs = []
@@ -66,7 +70,7 @@ def main() -> int:
         jobs += [(c, str(d)) for d in rng.choice(dates, N_DAYS, replace=False)]
     with ProcessPoolExecutor(max_workers=4) as ex:
         res = list(ex.map(replay, jobs, chunksize=4))
-    print("#828 executable replay (1-minute steps, closed bars only) vs whole-day generator\n")
+    print(f"#828/#829 executable replay, {MARKET} (1-minute steps, closed bars only) vs whole-day generator\n")
     ok_all = True
     for c in cfgs:
         r = [x for x in res if x[0] == c and x[2] != "no data"]
@@ -75,7 +79,7 @@ def main() -> int:
         ok_all &= share >= 0.98
         print(f"   {c.session:<6} {c.range_minutes}m {c.target_r}R: days {len(r)}, identical {same} ({share:.0%}) -> {'ok' if share >= 0.98 else 'FAILS GATE'}"
               + (f"; differs: {[x[1] for x in r if x[2] != 'identical'][:5]}" if same < len(r) else ""))
-    print(f"\nVERDICT replay gate #828: {'PASS' if ok_all else 'FAIL'}")
+    print(f"\nVERDICT replay gate (#828/#829): {'PASS' if ok_all else 'FAIL'}")
     return 0
 
 
