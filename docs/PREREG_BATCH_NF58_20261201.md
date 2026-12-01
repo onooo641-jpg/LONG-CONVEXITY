@@ -124,3 +124,16 @@ deals is < 70%.
 - top deal < 30% of profit.
 
 Then a forward paper log and a broker street-name check.
+
+## Addendum ROI (registered 2026-12-01, before any NF58 data was seen; both fetch runs still in progress)
+Jx: what counts is a high return on the money tied up. $1K/yr on $10K is not an edge for him.
+- **Added PASS condition for #804, #805 and #810:** annual profit ÷ **peak capital ≥ 50%**.
+  - **Peak capital** is the largest total of position costs open at the same time.
+  - **Holding windows:**
+    - #804: from day 1 to 5 days after the final-results filing;
+    - #805: from day 1 to the first post-split day;
+    - #810: from day 1 to the completion or abandonment filing, or **180 days** if no such filing is found (a conservative
+      assumption).
+- **Also reported:** annual profit ÷ time-weighted average capital.
+- The $/yr floors already registered stay as they are, including #805's $1,500/yr. Jx accepts ≥ $1K/yr overall, but the
+  per-test floors are not lowered after registration.

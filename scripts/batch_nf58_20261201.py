@@ -100,6 +100,16 @@ def deals(f, sn, px):
     return pd.DataFrame(out)
 
 
+def peak_capital(starts, ends, amounts):
+    """Largest total of positions open at the same time (by day)."""
+    ev = sorted([(a, c) for a, c in zip(starts, amounts)] + [(b, -c) for b, c in zip(ends, amounts)], key=lambda x: (x[0], x[1]))
+    cur = peak = 0.0
+    for _, c in ev:
+        cur += c
+        peak = max(peak, cur)
+    return peak
+
+
 def main():
     f, sn, px = load()
     d = deals(f, sn, px)
@@ -142,12 +152,21 @@ def main():
     if (s1["gross"] - 50).median() <= 0:
         print("\nVERDICT KILL (Stage 1: median deal at the $50 fee <= $0)")
         return
+    ok["end"] = ok["final_day"] + pd.Timedelta(days=5)
+    pk = peak_capital(ok["d1"], ok["end"], ok["capital"])
+    days = (ok["end"] - ok["d1"]).dt.days.clip(lower=1)
+    span = (pd.Timestamp("2026-10-31") - pd.Timestamp("2015-01-01")).days
+    avg_cap = float((ok["capital"] * days).sum() / span)
     pl50, pl0 = ok["gross"] - 50, ok["gross"]
+    print(f"   capital: peak ${pk:,.0f}; time-weighted average ${avg_cap:,.0f}; median hold {days.median():.0f} days")
     yrs = (pd.Timestamp("2026-10-31") - pd.Timestamp("2015-01-01")).days / 365.25
     t = pl50.mean() / (pl50.std(ddof=1) / np.sqrt(len(pl50)))
     bad = [int(y) for y, r in ok.assign(pl=pl50).groupby("year")["pl"].agg(["sum", "size"]).iterrows() if r["size"] >= 5 and r["sum"] < 0]
     top = pl50.max() / pl50.sum() if pl50.sum() > 0 else 1.0
-    passed = pl50.mean() > 0 and t >= 2 and pl50.sum() / yrs >= 1500 and pl0.sum() / yrs >= 3000 and not bad and top < 0.30
+    roi = pl50.sum() / yrs / pk if pk > 0 else 0.0
+    print(f"   ROI at the $50 fee: {roi:.0%}/yr on peak capital; {pl50.sum() / yrs / max(avg_cap, 1):.0%}/yr on average capital")
+    passed = (pl50.mean() > 0 and t >= 2 and pl50.sum() / yrs >= 1500 and pl0.sum() / yrs >= 3000 and not bad and top < 0.30
+              and roi >= 0.50)
     print(f"\nVERDICT {'PASS (forward paper log of 5 deals + broker check next)' if passed else 'FAIL'}: mean ${pl50.mean():+,.1f} (t {t:.2f}), "
           f"${pl50.sum() / yrs:,.0f}/yr at $50 fee, ${pl0.sum() / yrs:,.0f}/yr at $0, bad years {bad or 'none'}, top {top:.0%}")
 

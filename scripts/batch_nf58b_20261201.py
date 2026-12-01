@@ -24,6 +24,25 @@ def _px(name):
     return px
 
 
+def peak_capital(starts, ends, amounts):
+    ev = sorted([(a, c) for a, c in zip(starts, amounts)] + [(b, -c) for b, c in zip(ends, amounts)], key=lambda x: (x[0], x[1]))
+    cur = peak = 0.0
+    for _, c in ev:
+        cur += c
+        peak = max(peak, cur)
+    return peak
+
+
+def roi_line(g, start, end, cap, col, yrs):
+    pk = peak_capital(g[start], g[end], g[cap])
+    days = (g[end] - g[start]).dt.days.clip(lower=1)
+    avg = float((g[cap] * days).sum() / (yrs * 365.25))
+    roi = g[col].sum() / yrs / pk if pk > 0 else 0.0
+    print(f"   capital: peak ${pk:,.2f}, average ${avg:,.2f}, median hold {days.median():.0f} days; ROI {roi:.0%}/yr on peak, "
+          f"{g[col].sum() / yrs / max(avg, 1e-9):.0%}/yr on average")
+    return roi
+
+
 def tstat(x):
     return x.mean() / (x.std(ddof=1) / np.sqrt(len(x))) if len(x) > 1 else np.nan
 
@@ -69,7 +88,7 @@ def rsplit():
             continue
         buy = float(pre["c"].iloc[0]) / ratio     # Yahoo history is split-adjusted: unadjusted = adjusted / ratio
         sell = float(post["c"].iloc[0])
-        out.append({"file_date": r.fd, "ticker": r.ticker, "ratio": ratio, "buy": buy, "sell": sell,
+        out.append({"file_date": r.fd, "ticker": r.ticker, "ratio": ratio, "buy": buy, "sell": sell, "d1": pre["day"].iloc[0], "sd": sd,
                     "up": sell - buy - COMM, "cash": sell / ratio - buy - COMM})
     d = pd.DataFrame(out)
     print(f"#805 reverse-split round-up: {f['adsh'].nunique()} filings, {first['ticker'].nunique()} tickers with a first filing; "
@@ -88,7 +107,8 @@ def rsplit():
     x = g["up"]
     bad = [int(y) for y, rr in g.groupby(g["file_date"].dt.year)["up"].agg(["sum", "size"]).iterrows() if rr["size"] >= 10 and rr["sum"] < 0]
     top = x.max() / x.sum() if x.sum() > 0 else 1
-    ok = x.mean() > 0 and tstat(x) >= 2 and x.sum() / yrs >= 1500 and not bad and top < 0.30
+    roi = roi_line(g, "d1", "sd", "buy", "up", yrs)
+    ok = x.mean() > 0 and tstat(x) >= 2 and x.sum() / yrs >= 1500 and not bad and top < 0.30 and roi >= 0.50
     print(f"VERDICT #805 {'PASS (broker round-up test + forward log next)' if ok else 'FAIL'}")
 
 
@@ -137,6 +157,8 @@ def cashout():
             why["skip: day-1 close >= cash price"] = why.get("skip: day-1 close >= cash price", 0) + 1
             continue
         n = min(th - 1, int(5000 // p1))
+        done = allg[allg["fd"] > fd + pd.Timedelta(days=5)]
+        end = done["fd"].iloc[-1] if len(done) else fd + pd.Timedelta(days=180)
         if abandoned:
             ab = allg[allg.apply(lambda r: bool(re.search(r"abandon", " ".join(sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", [])), re.I)), axis=1)]
             ad = ab["fd"].iloc[0] if len(ab) else fd + pd.Timedelta(days=120)
@@ -144,7 +166,7 @@ def cashout():
             exit_px = float(later["c"].iloc[min(5, len(later) - 1)]) if len(later) else p1
         else:
             exit_px = cash
-        out.append({"file_date": fd, "ticker": tick, "cik": cik, "cash": cash, "threshold": th, "p1": p1, "shares": n,
+        out.append({"file_date": fd, "d1": after["day"].iloc[0], "end": end, "ticker": tick, "cik": cik, "cash": cash, "threshold": th, "p1": p1, "shares": n,
                     "capital": n * p1, "abandoned": abandoned, "pl": n * (exit_px - p1) - COMM})
     d = pd.DataFrame(out)
     print(f"\n#810 going-private cash-outs: {gp['cik'].nunique()} companies with a 13E-3; scored {len(d)}; dropped {why}")
@@ -167,7 +189,8 @@ def cashout():
     x = g["pl"]
     bad = [int(y) for y, rr in g.groupby(g["file_date"].dt.year)["pl"].agg(["sum", "size"]).iterrows() if rr["size"] >= 3 and rr["sum"] < 0]
     top = x.max() / x.sum() if x.sum() > 0 else 1
-    ok = x.mean() > 0 and tstat(x) >= 2 and x.sum() / yrs >= 3000 and not bad and top < 0.30
+    roi = roi_line(g, "d1", "end", "capital", "pl", yrs)
+    ok = x.mean() > 0 and tstat(x) >= 2 and x.sum() / yrs >= 3000 and not bad and top < 0.30 and roi >= 0.50
     print(f"VERDICT #810 {'PASS (forward paper log + broker street-name check next)' if ok else 'FAIL'}")
 
 

@@ -28,3 +28,13 @@ def test_cashout_terms():
          "each holder of fewer than 1,000 shares immediately prior to the reverse stock split will receive $4.25 per pre-split share"]
     assert cash_terms(s) == (4.25, 1000)
     assert cash_terms(["no terms here"]) == (None, None)
+
+
+def test_peak_capital_counts_overlaps_only():
+    import pandas as pd
+
+    from scripts.batch_nf58_20261201 import peak_capital
+    d = pd.to_datetime(["2025-01-01", "2025-01-10", "2025-02-01"])
+    e = pd.to_datetime(["2025-01-20", "2025-01-25", "2025-02-10"])
+    assert peak_capital(d, e, [100.0, 200.0, 500.0]) == 500.0
+    assert peak_capital(d[:2], e[:2], [100.0, 200.0]) == 300.0
