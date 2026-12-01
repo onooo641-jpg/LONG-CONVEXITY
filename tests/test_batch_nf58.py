@@ -20,3 +20,11 @@ def test_final_price_from_results():
     assert final_price(["the Company accepted for purchase 1,234,567 shares at a final purchase price of $24.10 per share"]) == 24.10
     assert final_price(["the final purchase price was $1,005.00 per share"]) == 1005.0
     assert final_price(["no results yet"]) is None
+
+
+def test_cashout_terms():
+    from scripts.batch_nf58b_20261201 import cash_terms
+    s = ["stockholders holding fewer than 1,000 shares will receive $4.25 in cash per pre-split share",
+         "each holder of fewer than 1,000 shares immediately prior to the reverse stock split will receive $4.25 per pre-split share"]
+    assert cash_terms(s) == (4.25, 1000)
+    assert cash_terms(["no terms here"]) == (None, None)
