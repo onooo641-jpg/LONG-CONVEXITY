@@ -1,0 +1,23 @@
+#828 robustness: 3 Lucid accounts (ASIA 30m, LONDON 30m, NY 15m; 1.25R; 40% rule), 2021-01..2026-10 unless stated
+
+  registered                               $ 10,502/yr | cash on hand $  2,324
+
+R1 late entries
+  entries 1 min late                       $  5,708/yr | cash on hand $  2,243
+  entries 3 min late                       $  8,551/yr | cash on hand $  1,764
+
+R2 costs
+  commission x2                            $ 10,580/yr | cash on hand $  2,242
+
+R3 by calendar year (2016-20 in-sample for the choice of L)
+  2016 $-722, 2017 $1,400, 2018 $1,652, 2019 $5,275, 2020 $911, 2021 $16,373, 2022 $18,545, 2023 $6,456, 2024 $5,115, 2025 $10,247, 2026 $4,661
+  full 2016-26                             $  6,458/yr | cash on hand $  4,086
+
+R4 start-month risk (fresh accounts each month, 2016-01..2025-10)
+  deepest dip median $-2,324, 1 in 10 $-4,086, worst $-4,487; 12-month net median $3,867, share losing 11%
+
+R5 coin-flip portfolio (200 runs, seed 1)
+  median $8,638/yr, 10th pct $5,104/yr, share positive 100%
+
+R6 Lucid 50% add-on (same configurations)
+  50% add-on                               $ 10,502/yr | cash on hand $  2,324

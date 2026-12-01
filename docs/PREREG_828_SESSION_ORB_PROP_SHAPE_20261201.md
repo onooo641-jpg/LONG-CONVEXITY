@@ -63,3 +63,34 @@
 ```
 uv run python -m scripts.session_orb_828_20261201 | tee docs/jx_runs/session_orb_828_20261201.txt
 ```
+
+## Result (2026-12-01): PASS
+**Run:** `docs/jx_runs/session_orb_828_20261201.txt` (re-run identical).
+- **Design check:** commission $7–17 a trade (the target was ≤ $30); 71–178 trades a year.
+- **Chosen on SEARCH:** Lucid ASIA 30m, LONDON 30m, NY 15m. No Topstep configuration qualified: every SEARCH real and
+  coin-flip figure there was negative or near zero.
+- **Own portfolio** (3 Lucid accounts), 2021-01..2026-10: **$10,502/yr, $2,324 cash on hand.** HOLDOUT 2024–26: $6,824/yr.
+  All five checks passed.
+- **Replay gate** (`docs/jx_runs/replay_828_20261201.txt`): **60 of 60 days identical** for each configuration, stepped
+  minute by minute on closed bars.
+
+**Robustness** (`docs/jx_runs/session_orb_828_robust_20261201.txt`; reported, verdict unchanged):
+- **Entries late:** 1 minute late $5,708/yr; 3 minutes late $8,551/yr. Path noise of about ±$3–4K/yr.
+- **Commission ×2:** $10,580/yr (wide stops make commission small).
+- **By year:** 2016 −$722, 2017 $1,400, 2018 $1,652, 2019 $5,275, 2020 $911, 2021 $16,373, 2022 $18,545, 2023 $6,456,
+  2024 $5,115, 2025 $10,247, 2026 $4,661. Full period $6,458/yr; 2016–20 is in-sample for the choice of L.
+- **Start-month risk:**
+  - deepest dip: median −$2,324, 1 in 10 −$4,086, worst −$4,487;
+  - 12-month net: median $3,867; 11% of starts lose in year one.
+- **Coin-flip portfolio:** median $8,638/yr, 10th percentile $5,104/yr, 100% positive. **The payout is mostly the firm's
+  structure**, as #826 predicted. The strategies' own edge is small.
+- **Lucid 50% add-on:** identical (no day reaches 40% at 1.25R).
+
+**Realistic expectation:** about $6–10K/yr from 3 LucidFlex accounts with about $2.5–4.5K of cash. It uses Jx's own
+strategies, so it doesn't depend on the friend or on Lucid's answer about shared strategies. Lucid's 5-account cap leaves 2
+slots for the friend's strategy if Lucid allows it.
+
+**Next:**
+- add to the bot, with the Asia session crossing midnight;
+- add to the daily forward log;
+- before money: 20 clean forward sessions, as #822's addendum B.
