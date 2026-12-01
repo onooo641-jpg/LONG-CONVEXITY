@@ -46,3 +46,11 @@ uv run python -m scripts.es_session_orb_829_20261201 | tee docs/jx_runs/es_sessi
 - **Information only:** with 1 Topstep account on the friend's strategy added, $17,653/yr (holdout $18,775), $2,620 cash.
 
 **Realistic expectation:** about $9–15K/yr from 5 LucidFlex accounts of Jx's own strategies, with about $3K of cash.
+
+## Addendum B (2026-12-01, before running): sensitivity to Lucid rule changes (descriptive)
+- P5 (the 5 streams, anti-hedged) re-priced under:
+  - evaluation price $80.50 (base), $120 and $160 (resets at the same price);
+  - evaluation consistency 40% (base) and 30%;
+  - payout cap $2,000 (base) and $1,500.
+- One change at a time, plus the worst combination ($160, 30%, $1,500).
+- Reported per case: 2021–26 $/yr and cash on hand. No pass/fail. It shows how much of a rule tightening #829 can absorb.
