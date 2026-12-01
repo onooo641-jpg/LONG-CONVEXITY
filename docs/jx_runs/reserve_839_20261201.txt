@@ -1,0 +1,9 @@
+#839 Lucid reserve evaluations (5 streams of #829, LucidFlex 40% rule)
+
+  touch   JUDGED   plain recycle net $   87,068 | pieces, no reserve $  120,416 | no reserve $ 20,678/yr (cash $    -0) | WITH reserve $ 26,361/yr (cash $    -0)
+  touch   HOLDOUT  plain recycle net $   42,027 | pieces, no reserve $   59,584 | no reserve $ 21,088/yr (cash $    -0) | WITH reserve $ 25,741/yr (cash $    -0)
+  through JUDGED   plain recycle net $   75,708 | pieces, no reserve $  109,295 | no reserve $ 18,768/yr (cash $    -0) | WITH reserve $ 24,735/yr (cash $    -0)
+  through HOLDOUT  plain recycle net $   34,827 | pieces, no reserve $   52,622 | no reserve $ 18,624/yr (cash $    -0) | WITH reserve $ 25,492/yr (cash $    -0)
+
+PASS checks: validation within 1% NO, >= 1.2 x no-reserve yes, holdout > no-reserve yes, cash <= $10K yes
+VERDICT #839 FAIL

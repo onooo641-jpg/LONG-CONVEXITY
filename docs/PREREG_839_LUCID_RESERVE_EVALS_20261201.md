@@ -34,3 +34,10 @@
 ```
 uv run python -m scripts.reserve_839_20261201 | tee docs/jx_runs/reserve_839_20261201.txt
 ```
+
+## Result (2026-12-01; `docs/jx_runs/reserve_839_20261201.txt`): STOPPED, validation failed
+- Chaining the recycle pieces with **no** reserve gave $120,416 for 2021–26, against $87,068 from plain `recycle()` (+38%).
+  The bar was 1%.
+- **So the piece simulation does not reproduce the model, and its reserve figures ($26.4K/yr against $20.7K/yr pieces-only)
+  are not evidence.** Cash on hand printed as $0, a second sign of a bug.
+- Per the registered rule, #839 stops here. Any fix is a new registration (#839b) with the same checks.
