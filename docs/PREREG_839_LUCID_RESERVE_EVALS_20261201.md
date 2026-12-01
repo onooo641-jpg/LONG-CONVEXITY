@@ -50,3 +50,22 @@ uv run python -m scripts.reserve_839_20261201 | tee docs/jx_runs/reserve_839_202
   #839, validation first.
 - I have seen #839's (invalid) reserve figures. Since the fix only repairs the accounting the validation checks, the same
   registered checks decide #839b.
+
+## #839b result (2026-12-01; re-run identical; `docs/jx_runs/reserve_839b_20261201.txt`): PASS, conditional on Lucid's reserve mechanics
+- **Validation:** pieces with no reserve = plain `recycle()` exactly ($87,068 2021–26; holdout $42,027; through fills
+  $75,708 / $34,827).
+
+  | 5 Lucid accounts | No reserve | With a reserve evaluation |
+  |---|---|---|
+  | Touch fills, 2021–26 | $14,951/yr, cash $3,046 | **$19,190/yr**, cash $3,124 (+28%) |
+  | Touch fills, holdout | $14,875/yr | $17,826/yr |
+  | Through fills, 2021–26 | $13,001/yr, cash $3,766 | **$17,550/yr**, cash $3,902 (+35%) |
+  | Through fills, holdout | $12,326/yr | **$17,719/yr** |
+
+- **All four checks pass.**
+- **Conditions:**
+  - Lucid must confirm that a reserve evaluation that passes while 5 funded accounts are active waits, and then becomes funded
+    when a slot frees (support question 12).
+  - Each funded account and its reserve trade the same stream at the same moment. That is copying between one's own accounts,
+    which Lucid permits ("trade copiers are permitted"); it is not hedging.
+- **Planning figure if Lucid confirms:** about $17–19K/yr from 5 Lucid accounts plus 5 reserves, with about $3–4K of cash.

@@ -41,6 +41,11 @@
   | You accept TTP's SC alert-list caveat (drawdown confirmed end-of-day on TTP's own page; Q11 for the evening session) | TTP 5 accounts (#837) | +$13.2K (+$10.7K without Asia) |
 
   - Each "no" closes that line. Lucid alone (#829) stands without any of them.
+- **Biggest new lever, if Lucid confirms how reserves work (#839b, support Q12):** Lucid allows 5 evaluations "in reserve"
+  beside 5 funded accounts. A reserve that has already passed replaces a failed funded account at once, so there is less time
+  waiting on evaluations.
+  - **About $17.5–19.2K/yr instead of $13–15K**, with the same ~$3–4K of cash (backtest 2021–26; holdout $17.7K with
+    realistic fills).
 - **Why more accounts and not better strategies:** the firms' rules pay at most about $3.5K per account a year to trades with
   no edge, so 5 Lucid accounts top out near $17–18K. #829 already makes $13–15K. Growth now comes from more accounts, which is
   what your support answers unlock.
