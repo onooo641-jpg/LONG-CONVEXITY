@@ -861,3 +861,14 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Next:** forward paper log of #804b (a $5K per-deal cap, designed after seeing the data, so forward-only), plus a broker
   check. Ledger NF58a.
 - **New idea from the data:** #812 split-off exchange offers (odd-lot priority, stated discount).
+
+## 2026-12-01 — NF58 results: #805 real but tiny; #810/#811/#814 blocked by delisted data
+- **#805 reverse-split round-up:** +$2.95/event (t 10.5), 75% win, ROI 729% on about $30 of capital. But only about $220–320/yr:
+  FAIL on the $1,500 floor.
+- **#810, #811, #814 (going-private cash-outs, merger round-ups, going-private cash mergers): inconclusive.**
+  - Completed deals delist the company. Free data (Yahoo, SEC's current ticker list) has no price for them, so only pending
+    deals remain.
+  - #814 example: 111 of 160 companies have no price; the 2 pending deals have a median spread of +36.7%.
+- **To test them properly:** delisted-inclusive US daily prices, a paid data source. Only Jx can approve spending.
+- **Lesson for the search:** free data covers markets with continuous listings (crypto, futures, listed stocks). For corporate
+  events that end in a delisting it is blind, so desk-check the data before registering such ideas.

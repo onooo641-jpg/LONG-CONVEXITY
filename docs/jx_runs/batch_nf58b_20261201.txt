@@ -1,38 +1,13 @@
-#805 reverse-split round-up: 5963 filings, 1477 tickers with a first filing; scored 582; dropped {'no reverse split within 150 days': 2076, 'no entry 2 days before / no post price': 133}
-   median ratio 1-for-20; median buy price $0.79
-   Stage 1 2024-01..2026-10, rounded up: events 348 (122.9/yr), mean $+3,302,085.88 (t 1.01), median $+4.06, win 85%, $405,917,050/yr, top 99%; bad years none
-      by year: 2024 $+1,148,833,440 (107), 2025 $+258,400 (118), 2026 $+34,045 (123)
-   Stage 1 if cash in lieu instead: events 348 (122.9/yr), mean $-1,176,152.05 (t -1.00), median $-2.17, win 1%, $-144,581,391/yr, top nan%; bad years [2024, 2025, 2026]
-      by year: 2024 $-409,261,566 (107), 2025 $-33,732 (118), 2026 $-5,616 (123)
-   Stage 2 2019-2026, rounded up: events 580 (74.1/yr), mean $-1,161,918,929.46 (t -0.95), median $+6.56, win 88%, $-86,065,285,179/yr, top nan%; bad years [2023]
-      by year: 2019 $+29,890,133,068 (49), 2020 $+34,377,071 (27), 2021 $+36,141 (14), 2022 $+12,802,494 (45), 2023 $-704,999,453,748 (97), 2024 $+1,148,833,440 (107), 2025 $+258,400 (118), 2026 $+34,045 (123)
-   capital: peak $2,219,999,913,481.40, average $73,808,120,177.76, median hold 52 days; ROI -4%/yr on peak, -117%/yr on average
+#805 reverse-split round-up: 5963 filings, 1477 tickers with a first filing; scored 576; dropped {'no reverse split within 150 days': 2076, 'no entry 2 days before / no post price': 133, 'unadjusting inconsistent': 6}; full split history used
+   median ratio 1-for-20; median buy price $0.36; median value received $4.05
+   Stage 1 2024-01..2026-10, rounded up: events 344 (121.5/yr), mean $+2.67 (t 8.27), median $+1.61, win 74%, $324/yr, top 8%; bad years none
+      by year: 2024 $+235 (106), 2025 $+469 (118), 2026 $+213 (120)
+   Stage 1 if cash in lieu instead: events 344 (121.5/yr), mean $-2.25 (t -50.88), median $-2.09, win 0%, $-274/yr, top nan%; bad years [2024, 2025, 2026]
+      by year: 2024 $-225 (106), 2025 $-265 (118), 2026 $-285 (120)
+   Stage 2 2019-2026, rounded up: events 574 (73.3/yr), mean $+2.95 (t 10.51), median $+1.59, win 75%, $216/yr, top 6%; bad years none
+      by year: 2019 $+175 (48), 2020 $+103 (26), 2021 $+57 (14), 2022 $+83 (45), 2023 $+358 (97), 2024 $+235 (106), 2025 $+469 (118), 2026 $+213 (120)
+   capital: peak $29.65, average $7.43, median hold 52 days; ROI 729%/yr on peak, 2910%/yr on average
 VERDICT #805 FAIL
-Traceback (most recent call last):
-  File "/home/user/LONG-CONVEXITY/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
-    return self._engine.get_loc(casted_key)
-           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
-  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
-  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
-  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
-KeyError: 't'
 
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "<frozen runpy>", line 203, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/user/LONG-CONVEXITY/scripts/batch_nf58b_20261201.py", line 292, in <module>
-    cashout()
-    ~~~~~~~^^
-  File "/home/user/LONG-CONVEXITY/scripts/batch_nf58b_20261201.py", line 133, in cashout
-    px = _px("nf58_cashout_px.parquet")
-  File "/home/user/LONG-CONVEXITY/scripts/batch_nf58b_20261201.py", line 23, in _px
-    px["day"] = pd.to_datetime(px["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
-                               ~~^^^^^
-  File "/home/user/LONG-CONVEXITY/.venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4378, in __getitem__
-    indexer = self.columns.get_loc(key)
-  File "/home/user/LONG-CONVEXITY/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
-    raise KeyError(key) from err
-KeyError: 't'
+#810 going-private cash-outs: 85 companies with a 13E-3; scored 0; dropped {'terms not parsed': 61, 'no ticker/price': 23, 'skip: day-1 close >= cash price': 1}
+VERDICT #810 inconclusive (no scored deals)

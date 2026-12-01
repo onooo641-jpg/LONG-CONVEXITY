@@ -139,7 +139,8 @@ THRESH_PAT = r"fewer than ([\d,]+) shares"
 def cash_terms(snips):
     txt = " ".join(snips)
     th = [int(m.group(1).replace(",", "")) for m in re.finditer(THRESH_PAT, txt, flags=re.I)]
-    cash = [float(m.group(1).replace(",", "")) for p in CASH_PATS for m in re.finditer(p, txt, flags=re.I)]
+    cash = [float(m.group(1).replace(",", "")) for p in CASH_PATS for m in re.finditer(p, txt, flags=re.I)
+            if not re.search(r"par value\s*(of\s*)?$", txt[max(0, m.start() - 20): m.start()], flags=re.I)]   # not the par value
     cash = [c for c in cash if 0 < c < 10_000]
     return (max(set(cash), key=cash.count) if cash else None), (max(set(th), key=th.count) if th else None)
 
@@ -160,7 +161,7 @@ def cashout():
     for cik, g in gp.sort_values("fd").groupby("cik"):
         fd = g["fd"].iloc[0]
         allg = f[(f["cik"] == cik) & (f["fd"] >= fd - pd.Timedelta(days=30)) & (f["fd"] <= fd + pd.Timedelta(days=400))].sort_values("fd")
-        early = allg[allg["fd"] <= fd + pd.Timedelta(days=5)]
+        early = allg[allg["fd"] <= fd + pd.Timedelta(days=60)]   # parser fix: terms are often in exhibits filed in the first weeks
         cash = th = None
         for r in early.itertuples():
             c, t = cash_terms(sn.get(f"{r.form}|{r.adsh}|{r.file}", {}).get("s", []))
@@ -221,13 +222,20 @@ def cashout():
 
 
 # ---- #814 13E-3 going-private cash mergers --------------------------------------------------------------------------
-MERGER_PAT = rf"(?:right to receive |consideration of |for ){NUM} per share in cash"
+MNUM = r"(?:U\.?S\.?\s?)?\$\s?([\d,]+(?:\s?\.\s?\d+)?)"   # parser fix: "US $ 120 . 00", "US$14.00"
+MERGER_ADS = rf"{MNUM} per (?:ADS|American depositary share)"
+MERGER_PAT = rf"(?:right to receive |consideration of |for |price of ){MNUM} per (?:ordinary )?share,? in cash"
 
 
 def merger_price(snips):
-    vals = [float(m.group(1).replace(",", "")) for m in re.finditer(MERGER_PAT, " ".join(snips), flags=re.I)]
-    vals = [v for v in vals if 0 < v < 10_000]
-    return max(set(vals), key=vals.count) if vals else None
+    """Cash price per traded unit: per ADS when the deal quotes one (the ADS is what trades), else per share."""
+    txt = " ".join(snips)
+    for pat in (MERGER_ADS, MERGER_PAT):
+        vals = [float(re.sub(r"[\s,]", "", m.group(1))) for m in re.finditer(pat, txt, flags=re.I)]
+        vals = [v for v in vals if 0 < v < 10_000]
+        if vals:
+            return max(set(vals), key=vals.count)
+    return None
 
 
 def gpmerge():
@@ -292,7 +300,10 @@ def gpmerge():
     s1 = res[res["file_date"] >= "2022-01-01"]
     comp = (s1["status"] == "completed").mean() if len(s1) else 0
     report("Stage 1 2022-01..2026-10 (resolved)", res, "pl", "2022-01-01", "2026-10-31", 5)
-    if s1.empty or s1["pl"].median() <= 0 or comp < 0.70:
+    if len(s1) < 5:
+        print(f"VERDICT #814 inconclusive (data): {len(s1)} resolved deals in Stage 1")
+        return
+    if s1["pl"].median() <= 0 or comp < 0.70:
         print(f"VERDICT #814 KILL (Stage 1: median ${s1['pl'].median() if len(s1) else 0:+,.0f}, completion {comp:.0%})")
         return
     g, yrs = report("Stage 2 2015-2026 (resolved)", res, "pl", "2015-01-01", "2026-10-31", 5)

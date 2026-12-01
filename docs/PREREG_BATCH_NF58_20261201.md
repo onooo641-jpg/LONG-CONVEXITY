@@ -267,3 +267,23 @@ price, completion and termination. Yahoo daily prices with volume.
   - **Fix:** the same forms (SC 13E3, SC 13E3/A) with only "reverse stock split". The rules, parser and pass criteria are as
     registered.
   - No #810 outcome had been seen.
+
+## Results #805, #810, #811, #814 (2026-12-01; re-runs identical)
+- **#805 reverse-split round-up: FAIL** (`docs/jx_runs/batch_nf58b_20261201.txt`; full split history used after the data fix).
+  - 574 events 2019–26 (73/yr; 2024–26: 121/yr). Median 1-for-20; median buy $0.36.
+  - **Mean +$2.95/event** (t 10.51), win 75%, no bad year. ROI 729%/yr on peak capital ($30).
+  - **But only $216/yr** (2024–26: $324/yr), far below the $1,500 floor. The return on money is extreme; the dollars are tiny.
+  - If the broker pays cash in lieu instead: −$2.25/event (commission only).
+- **#810 going-private cash-outs: inconclusive (data).**
+  - The simpler query found 85 companies; 24 have terms parsed. Parser fixes: par value is excluded, and exhibits from the first
+    60 days are read.
+  - Most companies have no ticker or price: they deregistered, so they left the current SEC ticker list and Yahoo.
+- **#814 13E-3 going-private cash mergers: inconclusive (data)** (`docs/jx_runs/batch_nf58_814_20261201.txt`).
+  - 160 companies; the parser was fixed for "US $ 120 . 00" and per-ADS prices.
+  - **111 have no ticker or price**, because completed take-privates are delisted. Only 2 pending deals can be priced, with a
+    median spread of +36.7%.
+- **#811 merger/spin-off round-up: inconclusive (data).**
+  - 4,192 filings carry the phrase, but completed mergers delist the target, so its price is gone from free sources. Not scored.
+- **Common cause:** free data (Yahoo, and SEC's current ticker list) drops delisted companies. Every completed corporate event is
+  missing, and only pending ones remain: a survivorship bias in reverse. Testing #810, #811 and #814 properly needs
+  delisted-inclusive daily prices (a paid source). **That is Jx's decision (spending).**

@@ -56,3 +56,17 @@ def test_merger_price():
     from scripts.batch_nf58b_20261201 import merger_price
     assert merger_price(["each share will be converted into the right to receive $12.50 per share in cash, without interest"]) == 12.5
     assert merger_price(["nothing"]) is None
+
+
+def test_cashout_terms_ignore_par_value():
+    from scripts.batch_nf58b_20261201 import cash_terms
+    s = ["Common Stock, par value $0.001 per share", "holders of fewer than 500 shares will receive $1.25 per pre-split share",
+         "common stock, par value $0.001 per share (the Common Stock)"]
+    assert cash_terms(s) == (1.25, 500)
+
+
+def test_merger_price_ads_and_spacing():
+    from scripts.batch_nf58b_20261201 import merger_price
+    assert merger_price(["converted into the right to receive US $ 120 . 00 per Share in cash without interest"]) == 120.0
+    assert merger_price(["for US$2.88 per ADS or US$0.144 per Share in cash"]) == 2.88
+    assert merger_price(["for a purchase price of US$14.00 per Share in cash without interest"]) == 14.0

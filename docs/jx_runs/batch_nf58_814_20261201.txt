@@ -1,0 +1,6 @@
+
+#814 13E-3 going-private cash mergers: 160 companies; scored 2; dropped {'no ticker/price': 111, 'price not parsed': 42, 'skip: day-1 close >= cash price': 5}
+   status {'unresolved': 2}; median capital $4,996; median spread +36.7%
+   unresolved deals are scored at the cash price only in the 'all' line; the pass is judged on resolved deals
+   Stage 1 2022-01..2026-10 (resolved): no events
+VERDICT #814 inconclusive (data): 0 resolved deals in Stage 1
