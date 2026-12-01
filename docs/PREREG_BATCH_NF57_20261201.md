@@ -47,3 +47,29 @@ KILL if no venue passes access and rules.
 
 **Stage 0 is run now** from official pages. Network access to official pages goes through GitHub Actions renders or web search,
 and the sources are linked in the result.
+
+## Stage 0 result (2026-12-01, desk; sources are search results of official and launchpad pages, third-party unless noted)
+- **#802 loss-absorbing bonuses / trial funds: KILL (access).**
+  - The offers found are on MEXC, Binance, Bitrue and Giottus (trial funds; Giottus: "profits generated from the Futures Bonus
+    belong to you").
+  - None is a Securities Commission-registered exchange in Malaysia. The MY-registered exchanges (Luno, Tokenize, MX Global,
+    Sinegy, Hata) offer no futures and no such bonus.
+  - Using an unregistered exchange is outside the standing rules.
+- **#801 sponsored trading competitions: KILL (economics, desk).**
+  - Examples: dYdX ROI Rumble ($5.5K, teams); Dexari ROI arena ($100K–$1M, scales with volume); Orderly ($35K); Gate Perp DEX
+    ($10–30K, Gate not MY-registered); Kraken CSPR (realised-profit ranking). Many are volume-ranked, which favours whales.
+  - ROI-ranked pools are shared among thousands of entrants who already play for maximum variance. So one minimum-size identity
+    can expect roughly pool ÷ entrants: tens of dollars per competition.
+  - That cannot reach $3,000/yr for one identity without multi-accounting, which is excluded. If a competition with few entrants
+    and a large pool appears, the radar can flag it, but it is not a repeatable edge.
+- **#803 refund-protected token sales: PASS Stage 0, to Stage 1.**
+  - Launchpads publish refund terms: Ordify full refund if below sale price within 72 h; RazrFi 24 h unconditional; ChainGPT
+    Pad and Kommunitas refund policies; SatoPAD up to 90% within a week.
+  - **Structure:** a refund is a free put on a volatile new token, paid for by the project or the platform.
+  - **Known costs:** most platforms ration allocation by tier, which means staking the platform's own token. That staking is a
+    real cost and risk, and is counted in Stage 1.
+  - **Known risks:** refunds that are not honoured; small allocations; one source reports 11 of 16 sales below the sale price
+    during the window (third-party).
+  - **Stage 1 needs per-sale data:** sale price, refund window, tier cost, and the price at the end of the window. Executable
+    payoff: max(price at window end, sale price) − sale price − fees − tier cost. Data source to try: public IDO-ROI trackers
+    and DEX prices via a GitHub Actions fetch.
