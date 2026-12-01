@@ -1,2 +1,2 @@
-# Historical tickers v2 (press-release exchange:symbol form, more docs)
-unf58tickers
+# Prop search 4 + shared-strategy compliance: full official rule pages
+uprop4pages

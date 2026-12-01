@@ -6437,3 +6437,26 @@ def job_unf58tickers():
                     "current": (sub or {}).get("tickers") if isinstance(sub, dict) else None, "from_filings": syms}
     (OUT / "nf58_tickers.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote nf58_tickers.json.gz: {len(out)} companies, {sum(1 for v in out.values() if v['from_filings'])} with a symbol", flush=True)
+
+
+def job_uprop4pages():
+    """Prop search 4 + shared-strategy compliance: full text of official rule pages already found by the radar crawl."""
+    import gzip
+    p = pd.read_parquet(Path(__file__).resolve().parent.parent / "data" / "radar" / "pages.parquet")
+    firms = ("topstep", "lucidtrading", "daytraders", "bulenox", "goatfundedfutures", "bluskytrading", "traderslaunch",
+             "iqcapital", "thetradingpit")
+    kw = re.compile(r"prohibit|rule|faq|automat|bot|copy|copier|terms|agreement|third|signal|account-shar|consist|payout|pricing|"
+                    r"drawdown|loss|restricted|countr|plan|evaluation|funded", re.I)
+    urls = []
+    for u in p["url"].astype(str):
+        if any(f in u.lower() for f in firms) and kw.search(u) and "'" not in u and "${" not in u:
+            urls.append(u)
+    urls = sorted(set(urls))[:400]
+    out = {}
+    for u in urls:
+        st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        txt = _text(d if isinstance(d, str) else "")
+        out[u] = {"status": st, "text": txt[:60000]}
+        time.sleep(0.4)
+    (OUT / "prop4_pages.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote prop4_pages.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)
