@@ -2722,6 +2722,16 @@ def job_unf58cashout():
 JOBS["unf58cashout"] = job_unf58cashout
 
 
+def job_unf58roundup():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unf58roundup as _j
+    _j()
+
+
+JOBS["unf58roundup"] = job_unf58roundup
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

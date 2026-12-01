@@ -351,6 +351,7 @@ risk, 5m signals and 1m fills.
 | 808 | Bursa odd-lot board discount (buy odd lots, assemble board lots, sell on the main board) | desk 2026-12-01 | parked: no free historical odd-lot price data; RM8+ minimum brokerage per trade eats most of the discount on small lots | — |
 | 809 | Australian share purchase plans (SPP discounts, capped per holder) | desk 2026-12-01 | dismissed: eligibility usually AU/NZ addresses only; record date precedes announcement | — |
 | 810 | Batch NF58: US going-private odd-lot cash-outs (reverse/forward split, holders below threshold cashed out at a stated price) | `docs/PREREG_BATCH_NF58_20261201.md` addendum | registered; fetch via Actions | — |
+| 811 | Batch NF58: fractional round-up in stock mergers and spin-offs (1 share, rounded up to a whole new share) | `docs/PREREG_BATCH_NF58_20261201.md` addendum | registered; fetch via Actions | — |
 | 771 | Batch R10 (robustness): minute-level reality of 400 sampled #529 dYdX fills (dYdX indexer 1MIN) | `docs/PREREG_BATCH_R10_20261129.md` | **FILLS ARE REAL**: 83% with ≥ 10× size traded at/below bid (median 177 min through); real fills +8.03% (t 3.21); scaled ≈ $19.6K/yr harsh; capacity limited (median $2.8K at the bid) |
 Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.

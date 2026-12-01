@@ -6154,3 +6154,43 @@ def job_unf58cashout():
     diag["going_private_ciks"] = len(gp)
     save("nf58_cashout_px.parquet", pd.DataFrame(px))
     save("nf58_cashout_diag.json", diag)
+
+
+def job_unf58roundup():
+    """NF58 #811: mergers/spin-offs that round fractional shares up (reverse splits excluded later by the scorer)."""
+    import gzip
+    rows, diag = [], {}
+    st, tick = _sec("https://www.sec.gov/files/company_tickers.json")
+    cik2t = {}
+    if isinstance(tick, dict):
+        for v in tick.values():
+            cik2t.setdefault(int(v["cik_str"]), v["ticker"])
+    for q in ('"rounded up to the nearest whole share" "merger"', '"rounded up to the nearest whole share" "distribution"'):
+        for form in ("8-K", "S-4", "424B3", "10-12B"):
+            for y in range(2015, 2027):
+                hits = _efts(q, form, f"{y}-01-01", f"{y}-12-31")
+                diag[f"{q[:40]} {form} {y}"] = len(hits)
+                for h in hits:
+                    s = h.get("_source", {})
+                    adsh = s.get("adsh") or h.get("_id", "").split(":")[0]
+                    for cik in s.get("ciks", [])[:2]:   # S-4s list both parties
+                        rows.append({"q": q, "form": form, "cik": int(cik), "name": (s.get("display_names") or [""])[0],
+                                     "file_date": s.get("file_date"), "adsh": adsh, "file": h.get("_id", "").split(":")[-1],
+                                     "ticker": cik2t.get(int(cik))})
+            print(f"  {q[:50]} {form}: {sum(v for k, v in diag.items() if k.startswith(q[:40] + ' ' + form))} hits", flush=True)
+    df = pd.DataFrame(rows).drop_duplicates(["adsh", "file", "cik"])
+    save("nf58_roundup_filings.parquet", df)
+    snips = {}
+    for r in df.drop_duplicates(["adsh", "file"]).itertuples():
+        u = f"https://www.sec.gov/Archives/edgar/data/{r.cik}/{r.adsh.replace('-', '')}/{r.file}"
+        st, d = _sec(u)
+        txt = _text(d if isinstance(d, str) else "")
+        out = []
+        for m in re.finditer(r"rounded up|exchange ratio|for each share|reverse (stock )?split|distribution ratio", txt, flags=re.I):
+            out.append(txt[max(0, m.start() - 250): m.end() + 250])
+            if len(out) >= 25:
+                break
+        snips[f"{r.adsh}|{r.file}"] = {"status": st, "s": out}
+    (OUT / "nf58_roundup_snips.json.gz").write_bytes(gzip.compress(json.dumps(snips).encode()))
+    print(f"  wrote nf58_roundup_snips.json.gz: {len(snips)} docs", flush=True)
+    save("nf58_roundup_diag.json", diag)

@@ -137,3 +137,25 @@ Jx: what counts is a high return on the money tied up. $1K/yr on $10K is not an 
 - **Also reported:** annual profit ÷ time-weighted average capital.
 - The $/yr floors already registered stay as they are, including #805's $1,500/yr. Jx accepts ≥ $1K/yr overall, but the
   per-test floors are not lowered after registration.
+
+## Addendum #811 (registered 2026-12-01, before its data is fetched): fractional round-up in stock mergers and spin-offs
+**Mechanism.** Where a stock-for-stock merger or a spin-off rounds fractional entitlements **up** to one whole share, one share
+of the target (or parent) bought after the announcement receives one whole new share. When the exchange ratio is below 1, that
+new share is worth more than the share bought.
+- **Who pays:** the issuer, by its own terms.
+- **Capacity:** one round-up per holder.
+- One identity, one account.
+
+**Decision-time table.**
+| Decision | Input | Known when |
+|---|---|---|
+| Select | 8-K, S-4, 424B3 or Form 10 states the exchange or distribution ratio and that fractions are rounded up (reverse splits excluded: that is #805) | filing day 0 |
+| Enter | buy 1 share at the close of the first trading day after the filing | day 1 close |
+| Exit (outcome) | on completion, the new share is sold at its first close; on a spin-off, the parent share is sold that day too; an abandoned deal is sold 5 days after the abandonment filing | completion |
+
+**Payoff:** value received − buy price − $2. Capital = the buy price. Holding runs to completion; 180 days is assumed if no
+completion record is found.
+
+**Pass:** same as #805 (Stage 1 2024–26 KILL if the median ≤ $0), plus the ROI condition (≥ 50%/yr on peak capital).
+**Expected to be rare.** If fewer than 10 events are found in 2015–26, the result is recorded as "too rare to be an income
+source", whatever their payoff.
