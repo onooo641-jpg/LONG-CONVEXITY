@@ -56,3 +56,18 @@ uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826
 - At each product's best k (LucidFlex 40% rule 1.25; LucidDaily 1.5; Topstep 1.75 = the middle of its 1.5–2.0 plateau), thin
   the friend's trade dates at random (seed 1) to about 50, 100 and 150 trades a year, plus all ~200.
 - Same zero-edge outcomes, 200 runs. Descriptive; no pass/fail.
+
+### Addendum A result (re-run identical; `docs/jx_runs/zero_edge_826b_20261201.txt`)
+| Trades a year | LucidFlex 40%, k 1.25 | LucidDaily, k 1.5 | Topstep Consistency, k 1.75 |
+|---|---|---|---|
+| 51 | $532 (92%) | $547 (86%) | $378 (76%) |
+| 101 | $1,170 (98%) | $1,445 (94%) | $1,260 (94%) |
+| 151 | $1,923 (100%) | $2,069 (99%) | $2,243 (100%) |
+| 202 | $2,717 (100%) | $2,984 (100%) | $2,882 (100%) |
+
+(Per account per year; the share of runs positive in brackets.)
+
+**Reading:**
+- At the right shape, the firms pay roughly **$13–15 per zero-edge trade**, almost in proportion to frequency.
+- A one-trade-a-day strategy (up to ~250 trades a year) is the ceiling: about $3.3–3.7K per account per year.
+- Low-frequency setups (turtle_soup, 57 a year) cannot earn much from the structure, however good their shape.

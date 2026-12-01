@@ -1,0 +1,20 @@
+#826 addendum A: zero-edge payout vs trades per year (friend's dates thinned at random, seed 1; full = 202/yr)
+
+LucidFlex 50K, 40% rule, k = 1.25
+     51 trades/yr: median $   5,758 ($   532/yr) | positive  92% | 10th pct $     628
+    101 trades/yr: median $  12,671 ($ 1,170/yr) | positive  98% | 10th pct $   3,253
+    151 trades/yr: median $  20,830 ($ 1,923/yr) | positive 100% | 10th pct $  10,671
+    202 trades/yr: median $  29,423 ($ 2,717/yr) | positive 100% | 10th pct $  14,295
+
+LucidDaily $85.40, k = 1.5
+     51 trades/yr: median $   5,927 ($   547/yr) | positive  86% | 10th pct $    -746
+    101 trades/yr: median $  15,650 ($ 1,445/yr) | positive  94% | 10th pct $   2,201
+    151 trades/yr: median $  22,409 ($ 2,069/yr) | positive  99% | 10th pct $   7,102
+    202 trades/yr: median $  32,314 ($ 2,984/yr) | positive 100% | 10th pct $  13,687
+
+Topstep 50K Consistency, k = 1.75
+     51 trades/yr: median $   4,094 ($   378/yr) | positive  76% | 10th pct $  -3,078
+    101 trades/yr: median $  13,643 ($ 1,260/yr) | positive  94% | 10th pct $   3,916
+    151 trades/yr: median $  24,288 ($ 2,243/yr) | positive 100% | 10th pct $   9,548
+    202 trades/yr: median $  31,213 ($ 2,882/yr) | positive 100% | 10th pct $  13,140
+
