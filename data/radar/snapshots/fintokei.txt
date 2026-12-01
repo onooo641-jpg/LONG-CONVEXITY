@@ -481,6 +481,7 @@ The Best Platforms for Your Challenge
 TradingView
 cTrader
 MetaTrader 5
+MetaTrader 4
 Payment methods
 Fintokei by Purple
 Trading with Fintokei? You’re in expert hands! We’re part of a massive fintech group. And there’s more to it than meets the eye! Top-tier brokerage companies? We got it. Own payment solutions? Venture capital fund? That’s all part of Purple too! Established in 2011 - growing steadily ever since!

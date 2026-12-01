@@ -1680,8 +1680,42 @@
 - AUTO: Why Upload Your Own API Key?
 - AUTO: How to Upload Your API Key
 
+## DayTraders — https://daytraders.com/help/articles/17703905-understanding-the-rithmic-s-order-plant-guardian-has-disabled-your-user-id-error
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703908-troubleshooting-rtrader-pro-login-issues
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703909-market-volatility-advisory
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+- AUTO: If you can't close a trade in ArcTrader or any other platform, use rTrader Pro (desktop or mobile app) to exit open positions manually.
+
+## DayTraders — https://daytraders.com/help/articles/17703919-understanding-account-colors-in-rtrader-pro
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703930-rithmic-rtrader-pro-how-to-place-a-trade
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+- AUTO: To manually exit, click the X next to your position and confirm.
+
 ## DayTraders — https://daytraders.com/help/articles/17703935-handling-technical-issues-and-managing-positions-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703957-can-t-login-rithmic
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703960-risk-management-rithmic-rtrader
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+- AUTO: To manually set your account's auto liquidation time:
+- AUTO: ⚠️ Note: Auto liquidation times do not adjust automatically for daylight saving or standard time.
+- AUTO: You must update it manually as needed.
+
+## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703978-onyx-platform-faq-rithmic-powered
+- AUTO: Access will restore automatically once maintenance is complete.
+- AUTO: When your connection is unstable, your browser struggles to send command signals to the Rithmic servers.
+- AUTO: Manual Trade Management: If a refresh doesn't resolve the visual lag, we recommend closing the trade manually via the positions tab to avoid unintended losses due to price discrepancies.
 
 ## DayTraders — https://daytraders.com/help/articles/17703991-rtrader-pro-copier
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
@@ -1694,6 +1728,29 @@
 - AUTO: Our automatic data collection includes the use of the following technologies:
 - AUTO: How We Respond to Do Not Track Signals
 - AUTO: We do not track visitors' activities over time or across third-party websites and therefore do not respond to Do Not Track (DNT) signals.
+
+## DayTraders — https://daytraders.com/help/articles/17704027-how-to-manage-risk-with-rithmic-s-auto-liquidate-criteria
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17704030-rtrader-pro-mobile-app
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17704037-ninjatrader-trade-copier-complete-setup-guide
+- AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
+- AUTO: Change limit, stop, or quantity — followers update automatically
+- AUTO: Select a leader account — the leader is automatically excluded from the follower list.
+- AUTO: Automation, AI and Trade Copiers
+
+## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
+- AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+- AUTO: All Collections Platforms Rithmic & R | Trader Pro Disabling Alerts and Pop-Ups in RTrader Pro Disabling Alerts and Pop-Ups in RTrader Pro
+- AUTO: A quick guide to turning off those distracting alerts and popups in RTrader Pro.
+- AUTO: Title : How to Disable Alerts or Popups in RTrader Pro
+- AUTO: Description : A quick guide to turning off those distracting alerts and popups in RTrader Pro.
+- AUTO: To disable alerts or popups in RTrader Pro, follow these steps:
+- AUTO: Navigate to Windows > Preferences > Alerts .
+- AUTO: Check all the boxes for disabling alerts.
 
 ## DayTraders — https://daytraders.com/help/articles/17704072-minimum-activity-policy
 - AUTO: No High-Frequency Trading
@@ -1850,6 +1907,15 @@
 ## DayTraders — https://daytraders.com/why-traders-fail-prop-firm-evaluations
 - AUTO: Best Firms for Scalpers
 - AUTO: A trader starts the evaluation scalping ES.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704014-connecting-atas-to-rithmic
+- AUTO: Auto-Connect : Enable this if you want the connection to automatically occur when the platform starts.
+- AUTO: Connect/Disconnect : To manually connect or disconnect.
+- AUTO: Order Confirmation After Alerts :
 
 ## E8 Futures — https://help.e8markets.com/en/articles/11769446-daily-drawdown
 - AUTO: Coach Play: Never let your manual risk reach the 4% limit.
@@ -2565,6 +2631,22 @@
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
 
+## FundedNext Futures — https://fundednext.com/privacy-policy
+- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: 5.2 Automatically Through Your Use of the Services
+- AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
+- AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
+- AUTO: 6.12 Phone-Based, SMS and Automated Outreach
+- AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
+- AUTO: timing patterns, behavioural indicators and usage signals;
+- AUTO: suspicious, irregular, prohibited or escalated activity signals; and
+- AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
+- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
+- AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
+- AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
+- AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
+
 ## FundedNext Futures — https://fundednext.com/terms-of-service
 - AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
 - AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
@@ -2761,7 +2843,9 @@
 ## Goat Funded Futures — https://help.goatfundedfutures.com/trading-rules.html
 - AUTO: News Overnight holding Holding time Prohibited practices Bots and copy trading
 - AUTO: Any position still open is closed automatically at 15:55 CT, five minutes before the session ends.
+- AUTO: The automatic close at 15:55 CT doesn't run before an early close, so please close all positions before the market closes on those days.
 - AUTO: Therefore our system will automatically flatten any positions left open 5 minutes before market close at 15:55 CT.
+- AUTO: The automatic close at 15:55 CT doesn't run before an early close, so please close all positions before the market closes on those days.
 - AUTO: Tick Scalping & Unrealistic Trading Practices
 - AUTO: You may copy your own trades across your own accounts, but copying other users' trades or signals — manually, via copy services, or EAs — is prohibited, as is coordinating trades with other clients, holding opposing or hedged positions across accounts, group trading, trade signaling, or sharing devices, VPS instances, or IPs to enable linked trading.
 - AUTO: Scalping & high-frequency abuse
@@ -4538,6 +4622,10 @@
 ## Topstep — https://help.topstep.com/en/articles/13613539-risk-adjustments-high-risk-high-volatility
 - AUTO: TopstepX™ automatically enforces these limits , so no manual adjustment is required for existing trades.
 
+## Topstep — https://help.topstep.com/en/articles/13620045-what-is-the-responsible-trader-program
+- AUTO: All new Trading Combines® and XFAs automatically get a Daily Loss Limit (DLL ) :
+- AUTO: Each one will automatically have a Daily Loss Limit.
+
 ## Topstep — https://help.topstep.com/en/articles/13620045-what-is-the-responsible-trading-program
 - AUTO: All new Trading Combines® and XFAs automatically get a Daily Loss Limit (DLL ) :
 - AUTO: Each one will automatically have a Daily Loss Limit.
@@ -4599,6 +4687,10 @@
 ## Topstep — https://help.topstep.com/en/articles/15520357-topstep-labs
 - AUTO: If you haven't passed by then, it will close automatically.
 - AUTO: The Responsible Trading Advantage discount does not apply even though a DLL is automatic.
+
+## Topstep — https://help.topstep.com/en/articles/15764697-the-topstep-octagon
+- AUTO: Eligible Traders: All LFA Traders — automatically enrolled, no sign-up required
+- AUTO: All LFA Traders are eligible and automatically enrolled each month.
 
 ## Topstep — https://help.topstep.com/en/articles/16948328-topstepx-price-alerts
 - AUTO: TopstepX: Price Alerts | Topstep Help Center Copyright 2023.

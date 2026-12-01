@@ -1,0 +1,93 @@
+Connecting MotiveWave to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+Connecting MotiveWave to Rithmic
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms MotiveWave Connecting MotiveWave to Rithmic Connecting MotiveWave to Rithmic
+Follow this simple guide to download, install, and configure MotiveWave to start trading efficiently with DayTraders.
+October 22, 2026
+Copy for LLM
+Some MotiveWave users may want to connect multiple trading platforms to their Rithmic account. In order to avoid paying multiple platform fees you can use Rithmic R|Trader Pro to feed data to your trading platforms (including MotiveWave). Here are the instructions:
+Step 1: Download and Install MotiveWave
+Download : Visit MotiveWave's download page and download the software.
+Install : Follow the on-screen instructions to install MotiveWave on your computer.
+Step 2: Initial Configuration
+Launch MotiveWave : Open the application after installation.
+First Screen : Click Next to proceed.
+Second Screen : Read and agree to the terms by clicking I Agree .
+Third Screen : Enter your license key to activate the software.
+Step 3: Create Your Workspace
+Fourth Screen :
+Name your workspace DayTraders .
+Set the workspace location to MotiveWave Cloud .
+Click Next .
+Step 4: Connect Your Account
+Fifth Screen :
+Enter your account number.
+Click Test Connection to ensure proper connectivity.
+Sixth Screen :
+Enter your password.
+Configure the dropdown options as required (refer to the instructions provided).
+Wait 10–15 seconds for confirmation. Once connected, you will receive a success message.
+Step 5: Complete Setup
+Seventh Screen : Click Finish to finalize the setup.
+Login Reload :
+The client login screen will reload.
+Select the DayTraders workspace you created earlier.
+Click Continue .
+Step 6: Offline Mode Setup
+On your first login:
+Instead of clicking Connect , select Work Offline .
+This step initializes your workspace without pulling live data.
+Close the application using the Shutdown option.
+Step 7: Finalize Connection
+Reopen MotiveWave and select your workspace.
+Enter your password.
+Ensure the system is set to:
+Server : DayTraders.com
+Remember My Password : On
+Click Connect to access your trading environment.
+Your MotiveWave client is now fully configured and ready for trading. If you encounter any issues, refer to the support documentation or contact the DayTraders support team for assistance.
+With this guide, you’ve successfully downloaded, set up MotiveWave, and connected it to Rithmic. Whether you’re placing your first trade or integrating multiple platforms, you’re now ready to leverage MotiveWave’s powerful tools. Happy trading!
+DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+How to Sign into ArcTrader
+Connecting to Rithmic Services
+Connect WealthCharts to Rithmic
+Connecting Quantower to Rithmic
+Connecting VolFix to Rithmic
+On this page
+Step 1: Download and Install MotiveWave
+Step 2: Initial Configuration
+Step 3: Create Your Workspace
+Step 4: Connect Your Account
+Step 5: Complete Setup
+Step 6: Offline Mode Setup
+Step 7: Finalize Connection

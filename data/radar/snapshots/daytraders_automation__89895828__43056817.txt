@@ -1,0 +1,107 @@
+Connect to Onyx: Step-by-Step Setup | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Connect to Onyx: Step-by-Step Setup
+How to Log In to Onyx v3
+Accessing Onyx from Your Phone
+Onyx Support for macOS
+Connection Quality Monitor in Onyx
+Optimizing Onyx Performance on Slow Connections (Latency & Upload Speed)
+Troubleshooting Issues with Onyx
+Onyx Platform FAQ (Rithmic-Powered)
+Order Entry in Onyx
+How to Place a Market Order in Onyx
+Onyx – Bracket Orders and Bracket Templates
+Risk and Profit Bracket Setup Guide – Onyx
+Opening Multiple Charts in Onyx
+Saving Your Chart Layout in Onyx
+Onyx DOM (Depth of Market)
+Explore the Features of Onyx
+Journaling System – Quick Start Guide
+Market Data and Performance – Onyx
+Performance Stats – Onyx
+Trade Copier – Onyx
+Trading Lockout Feature for Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Onyx Connect to Onyx: Step-by-Step Setup Connect to Onyx: Step-by-Step Setup
+A step-by-step guide to connecting and setting up Onyx with real-time data.
+October 22, 2026
+Copy for LLM
+Getting started with Onyx is simple and takes only a few minutes. Follow the steps below to connect your account to Onyx and start trading.
+Before accessing the trading platform, you must first create an Onyx profile and connect your Rithmic credentials.
+Go to: https://app.onyx-trader.com/login
+Step 1: Create Your Onyx Profile
+Go to the Onyx website and create your Onyx profile:
+ONYX Trading | Professional Futures Trading Platform
+You can also create your profile directly from the Onyx login window by selecting the option to create a new account:
+Step 2: Add Your Rithmic Connection
+After creating and signing in to your Onyx profile:
+Click Add Broker Connection .
+Select Rithmic as your connection provider.
+Enter your Rithmic username and password.
+Save the connection.
+Step 3: Locate and Enter your Rithmic Credentials
+Your Rithmic credentials can be found in your DayTraders.com member dashboard.
+​
+Make sure the username and password are entered exactly as they appear in your dashboard.
+​
+​
+Enter your Rithmic username and password and click Sign In .
+Step 4: Log In to Onyx
+Once your Rithmic connection has been added successfully, return to the platform and log in using your Onyx profile.
+Your trading account should now appear under your Rithmic connection.
+Onyx v3 User Guide
+To learn more about the new features and functionality available in Onyx v3, review the official Onyx User Guide .
+Step 5: Sign Your Rithmic Agreements for Onyx
+You must sign your Rithmic data agreements before full access is enabled. These can be completed before your first login or immediately after signing in.
+Be sure to select Non-Professional when signing your Market Data Agreements.
+Step 6: Confirm Everything Is Working in Onyx
+After logging into Onyx , confirm the platform is functioning correctly by checking the following:
+Live market data is displaying
+Account information is syncing properly
+Trading and order management features are available
+If everything appears active and up to date, you are ready to trade.
+Need Help?
+If you experience any issues during setup, refer to the official documentation or contact the support team for assistance.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connecting Finamark to Rithmic
+Connecting to Rithmic Services
+Connect WealthCharts to Rithmic
+Onyx Platform FAQ (Rithmic-Powered)
+How to Log In to Onyx v3
+On this page
+Step 1: Create Your Onyx Profile
+Step 2: Add Your Rithmic Connection
+Step 3: Locate and Enter your Rithmic Credentials
+Step 4: Log In to Onyx
+Onyx v3 User Guide
+Step 5: Sign Your Rithmic Agreements for Onyx
+Step 6: Confirm Everything Is Working in Onyx
+Need Help?

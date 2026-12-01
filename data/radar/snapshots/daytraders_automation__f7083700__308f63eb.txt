@@ -1,0 +1,198 @@
+NinjaTrader Trade Copier – Complete Setup Guide | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+NinjaTrader Trade Copier – Complete Setup Guide
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms NinjaTrader NinjaTrader Trade Copier – Complete Setup Guide NinjaTrader Trade Copier – Complete Setup Guide
+Version 2.1.3.2 · Free for all NinjaTrader 8 traders · No license. No subscription. No limits.
+October 22, 2026
+Copy for LLM
+What Is Trade Copier?
+Trade Copier is a free, professional-grade order replication tool for NinjaTrader 8. Place a trade on one account and it instantly copies to as many accounts as you want.
+Note: NinjaTrader is not officially supported. Some traders connect it through Rithmic, but we can’t help with setup or connection issues.
+It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency. No cloud servers. No external relay. No added delay.
+Who Is This For?
+Trade Copier is built for anyone managing multiple accounts on NinjaTrader 8:
+Prop firm traders managing multiple funded accounts
+Traders running evaluations across several prop firms simultaneously
+Personal traders mirroring a sim account to live accounts
+Works with any NinjaTrader 8 connection: Rithmic, CQG, Tradovate, or simulation.
+System Requirements
+Windows 10 or Windows 11 (64-bit)
+NinjaTrader 8 (latest version recommended)
+Two or more connected accounts in NinjaTrader
+Internet connection
+Installation Guide
+Step 1: Download and Install
+Close NinjaTrader completely — make sure it is not running in the system tray.
+Download the installer: TradeCopierSetup.exe
+Right-click the installer and select Run as Administrator .
+Step 2: Log In to NinjaTrader
+Open NinjaTrader 8 and log in with your NinjaTrader account credentials.
+Step 3: Open the Tools Menu
+Click Tools in the top menu bar of the NinjaTrader Control Center.
+Step 4: Open Settings
+From the Tools dropdown, click Settings at the bottom of the list.
+Step 5: Enable Multi-Provider
+In the Settings window:
+Select General on the left
+Find Multi-provider in the Preferences section
+Check the box
+Click OK to save
+⚠️ This step is required. Trade Copier will not work without Multi-provider enabled.
+Step 6: Open Connections
+Click Connections in the top menu bar, then click configure at the bottom of the dropdown.
+Step 7: Add Your Broker Connection
+In the Connections window:
+Find your broker in the Available list on the left (e.g. Rithmic for NinjaTrader Brokerage )
+Enter your Username and Password on the right
+If using Rithmic, set the System dropdown to your provider (e.g. DayTraders.com )
+Click Apply to save
+Repeat this for each account you want to connect.
+Step 8: Connect Your Accounts
+Go back to Connections in the top menu and click your connection name to connect. A green circle next to the connection name confirms it is live.
+Repeat for all accounts you want to use.
+Step 9: Launch Trade Copier
+Click New in the top menu bar and select Trade Copier at the bottom of the list.
+If Trade Copier does not appear in the New menu, see the Troubleshooting section below.
+Step 10: Configure Trade Copier
+The Trade Copier window opens. Use the right sidebar to:
+Select your Instrument (e.g. MNQ JUN26)
+Select your Leader account (the account you will trade on)
+Select your Method (how orders are replicated to followers)
+Step 11: Enable Followers and Go Live
+Click each follower account card to toggle it ON (green). The status indicator in the top-right corner will show ONLINE when Trade Copier is active.
+Any trade placed on the leader account will now copy instantly to all enabled followers.
+Features
+Feature
+Details
+Order Replication
+Copies market, limit, and stop orders to all active followers
+Order Modification
+Change limit, stop, or quantity — followers update automatically
+Order Cancellation
+Cancel on leader, all follower orders cancel
+OCO Brackets
+OCO relationships replicate intact across followers
+5 Replication Methods
+Exact Quantity, Equal Split, Ratio, Cash Weighted, NetLiq Weighted
+Cross-Order Trading
+Trade mini on leader, copy as micro to followers. 21 pairs supported
+Activity Log
+Full log with timestamps, selectable text, one-click copy
+Sub-ms Latency
+Local execution. No cloud, no relay, no delay
+100% Free
+No license, no subscription, no per-trade fee
+Replication Methods
+Exact Quantity — Copies the exact same quantity to every follower.
+Equal Split — Divides leader quantity evenly across active followers.
+Ratio — Multiplies by a per-follower ratio. Each follower can have a different ratio.
+Cash Weighted — Distributes by available cash. Bigger accounts get more contracts.
+NetLiq Weighted — Uses net liquidation instead of cash. Better with open positions.
+Cross-Order Trading
+Trade a mini contract on the leader and copy it as a micro to followers. Enable per-follower using the CROSS toggle.
+Supported pairs: ES/MES, NQ/MNQ, YM/MYM, RTY/M2K, CL/MCL, GC/MGC, NG/QG, 6A/M6A, 6B/M6B, 6E/M6E, 6J/M6J, 6S/M6S, ZS/YK, ZC/XC, ZW/YW, HO/QH, RB/QU, ICD/MICD, IJY/MIJY, ISF/MISF, NF/MNF
+Troubleshooting
+Trade Copier is not in the New menu : Check that TradeCopier.dll is in Documents > NinjaTrader 8 > bin > Custom . Restart NinjaTrader after confirming.
+No follower accounts are showing Make sure all accounts are connected first. Select a leader account — the leader is automatically excluded from the follower list.
+Orders are not copying Check that the follower card is toggled ON (green). Verify the instrument matches on both accounts. Check the LOG tab for errors.
+Multi-provider error Go to Tools > Settings > General and make sure the Multi-provider checkbox is checked.
+How It Compares
+Feature
+DT Trade Copier
+Replikanto
+ETP Copier
+Price
+FREE
+$250
+$200+
+Subscription
+None
+None
+None
+Latency
+<1ms
+1–2ms
+1–2ms
+Cross-Order Pairs
+21
+20
+Limited
+Methods
+5
+7
+3
+Auto Installer
+Yes
+Manual
+Manual
+OCO Brackets
+Yes
+Yes
+Yes
+License Required
+No
+Yes
+Yes
+Support
+Website: daytraders.com Email: [email protected]
+When contacting support, please include:
+Your NinjaTrader version
+Full activity log (LOG tab → COPY ALL)
+What you expected vs. what happened
+Account names (leader and followers)
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Trade Copier – Onyx
+Connect to Onyx: Step-by-Step Setup
+rTrader Pro Copier
+Automation, AI and Trade Copiers
+On this page
+What Is Trade Copier?
+Who Is This For?
+System Requirements
+Installation Guide
+Step 1: Download and Install
+Step 2: Log In to NinjaTrader
+Step 3: Open the Tools Menu
+Step 4: Open Settings
+Step 5: Enable Multi-Provider
+Step 6: Open Connections
+Step 7: Add Your Broker Connection
+Step 8: Connect Your Accounts
+Step 9: Launch Trade Copier
+Step 10: Configure Trade Copier
+Step 11: Enable Followers and Go Live
+Features
+Replication Methods
+Cross-Order Trading
+Troubleshooting
+How It Compares
+Support

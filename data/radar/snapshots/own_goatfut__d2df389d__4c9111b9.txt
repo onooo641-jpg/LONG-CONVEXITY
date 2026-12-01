@@ -32,10 +32,12 @@ This rule applies to funded accounts only. There are no news trading restriction
 Can I hold positions overnight?
 All positions must be closed before the end of the trading session. This applies to every account type: EOD, 1-Day-Pass, Instant, Instant Classic, Instant Lite, Flex and GOAT Daily. Any position still open is closed automatically at 15:55 CT, five minutes before the session ends.
 Weekend holding is also not permitted.
+On CME holidays and shortened sessions the market can close early. The automatic close at 15:55 CT doesn't run before an early close, so please close all positions before the market closes on those days. Check the CME holiday calendar.
 At what time must I close my trades to avoid holding a position overnight?
 As mentioned in our rules, we don't allow holding positions overnight or over the weekend, as we consider it very risky and prone to market pricing gaps.
 Therefore our system will automatically flatten any positions left open 5 minutes before market close at 15:55 CT.
 This applies to every account type.
+On CME holidays and shortened sessions the market can close early. The automatic close at 15:55 CT doesn't run before an early close, so please close all positions before the market closes on those days. Check the CME holiday calendar.
 In this tab
 Holding time rules on each plan
 Can I take partial profit within 1 minute of opening a trade?

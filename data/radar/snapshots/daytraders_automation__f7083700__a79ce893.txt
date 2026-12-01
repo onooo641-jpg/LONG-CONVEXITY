@@ -1,0 +1,87 @@
+Risk Management - Rithmic rTrader | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Disabling Alerts and Pop-Ups in RTrader Pro
+RTrader Pro Mobile App
+Risk Management - Rithmic rTrader
+Rithmic/rTrader Pro: How to place a Trade
+Troubleshooting rTrader Pro Login Issues
+How to Manage Risk with Rithmic's Auto Liquidate Criteria
+Market Volatility Advisory
+Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error
+Can't Login, Rithmic
+Understanding Your rTrader Pro: Column Breakdown
+Understanding Account Colors in rTrader Pro
+Handling Technical Issues and Managing Positions in rTrader Pro
+rTrader Pro Copier
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Rithmic & R | Trader Pro Risk Management - Rithmic rTrader Risk Management - Rithmic rTrader
+Set and manage auto liquidation in Rithmic to control risk, protect capital, and avoid unexpected losses using RTrader Pro tools.
+October 22, 2026
+Copy for LLM
+Overview
+This guide explains how to configure Auto Liquidation settings in Rithmic using RTrader Pro. These tools help you manage risk and protect your account.
+Setting Auto Liquidation Time
+To manually set your account's auto liquidation time:
+Open RTrader Pro .
+Locate and right-click the account you wish to adjust.
+Select "View Risk Parameters" .
+Click on the "Risk Parameters Set by the Trader" tab.
+Set your preferred Auto Liquidation Time .
+⚠️ Note: Auto liquidation times do not adjust automatically for daylight saving or standard time. You must update it manually as needed.
+Managing Auto Liquidate Criteria
+To further safeguard your trading account, RTrader Pro offers customizable auto liquidation criteria:
+In RTrader Pro, open the Trader Panel .
+Right-click your account.
+Choose "Auto Liquidate Criteria" .
+Select your preferred method of risk control from the options below.
+Available Criteria:
+Minimum Account Balance : Triggers liquidation when your balance drops below a set threshold.
+Percentage of Cash on Hand Lost : Liquidates your position if a predefined percentage of your account is lost.
+Loss Limit : Defines a fixed dollar loss at which liquidation is triggered.
+Trailing Minimum Account Balance : Tracks your high-water mark and liquidates if balance falls below a trailing limit.
+Limited Trailing Minimum Account Balance : Same as trailing, but with a cap on how high the trailing balance can go.
+⚠️ Be cautious when adjusting cash on hand or loss thresholds. Incorrect setup may lead to unexpected liquidation .
+Final Tips
+Always double-check your settings to ensure they align with your risk tolerance.
+Consider consulting with Rithmic support if you're unsure about your configuration.
+By using these tools wisely, you can better manage risk and protect your trading capital.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Handling Technical Issues and Managing Positions in rTrader Pro
+Connect WealthCharts to Rithmic
+rTrader Pro Copier
+Connecting ATAS to Rithmic
+How to Manage Risk with Rithmic's Auto Liquidate Criteria
+On this page
+Overview
+Setting Auto Liquidation Time
+Managing Auto Liquidate Criteria
+Available Criteria:
+Final Tips

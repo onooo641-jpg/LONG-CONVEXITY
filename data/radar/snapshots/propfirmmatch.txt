@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated just now
+Data updated 1 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,9 +222,9 @@ Promo
 Actions
 Th
 The5ers
-100846
+100851
 4.7
-1456
+1457
 reviews
 United Kingdom, years in operation: 10 10+
 FX, Indices, Metals, Energy, Crypto, Stocks FX
@@ -239,7 +239,7 @@ MATCH
 Firm
 Aq
 AquaFunded
-17345
+17348
 4.4
 346
 reviews
@@ -255,7 +255,7 @@ MATCH
 Firm
 E8
 E8 Markets
-39413
+39415
 4.8
 498
 reviews
@@ -273,7 +273,7 @@ Firm
 4
 FT
 FTMO
-44487
+44488
 4.5
 220
 reviews
@@ -290,7 +290,7 @@ Firm
 5
 To
 Top One Trader
-30471
+30472
 4.4
 240
 reviews
@@ -341,9 +341,9 @@ Firm
 8
 Ma
 Maven
-48374
+48377
 4.2
-804
+805
 reviews
 Saint Lucia, years in operation: 4 4
 FX, Indices, Metals, Energy, Crypto, Other Commodities FX
@@ -394,7 +394,7 @@ Firm
 11
 Cr
 Crypto Fund Trader
-40079
+40085
 4.1
 114
 reviews

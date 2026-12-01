@@ -1,0 +1,61 @@
+Troubleshooting rTrader Pro Login Issues | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Disabling Alerts and Pop-Ups in RTrader Pro
+RTrader Pro Mobile App
+Risk Management - Rithmic rTrader
+Rithmic/rTrader Pro: How to place a Trade
+Troubleshooting rTrader Pro Login Issues
+How to Manage Risk with Rithmic's Auto Liquidate Criteria
+Market Volatility Advisory
+Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error
+Can't Login, Rithmic
+Understanding Your rTrader Pro: Column Breakdown
+Understanding Account Colors in rTrader Pro
+Handling Technical Issues and Managing Positions in rTrader Pro
+rTrader Pro Copier
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Rithmic & R | Trader Pro Troubleshooting rTrader Pro Login Issues Troubleshooting rTrader Pro Login Issues
+A guide to resolving common login issues with rTrader Pro.
+October 22, 2026
+Copy for LLM
+If you're having trouble logging in to rTrader Pro, here are some steps you can follow to resolve the issue:
+Ensure You Have the Correct Version : Make sure you're using the newest version of rTrader Pro. If you have an older version installed on your computer, uninstall them. Visit Rithmic to download the latest version.
+Use the Correct Credentials : Don’t use your website login for rTrader Pro. You must use the rTrader Pro login and password provided to you in your member dashboard. Make sure you’re not typing your credentials—copying and pasting them can prevent any small errors.
+Previously Logged In Without Issues? : If you could log in before, double-check your credentials for typos or extra spaces. Ensure your username and password are accurate.
+Check Your Account Expiration : If your account has expired or you no longer have active accounts, you won’t be able to log in. To check your status, visit your members' area . If your account has expired, you’ll need to sign up for a new one.
+Verify Address Information : Double-check that your address and zip code are correct in your profile, as incorrect details can prevent account creation and access.
+If you're still experiencing issues after following these steps, it may be helpful to contact support for further assistance.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Handling Technical Issues and Managing Positions in rTrader Pro
+Connect WealthCharts to Rithmic
+Can't Login, Rithmic
+rTrader Pro Copier
+RTrader Pro Mobile App

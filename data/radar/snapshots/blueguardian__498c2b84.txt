@@ -22,7 +22,7 @@ Total Payouts
 Payouts To Date
 $40,343
 Single Biggest Payout
-10h 35m
+12h 31m
 Last Payout
 $49M+
 Total Payouts
@@ -30,7 +30,7 @@ Total Payouts
 Payouts To Date
 $40,343
 Single Biggest Payout
-10h 35m
+12h 31m
 Last Payout
 $49M+
 Total Payouts
@@ -38,7 +38,7 @@ Total Payouts
 Payouts To Date
 $40,343
 Single Biggest Payout
-10h 35m
+12h 31m
 Last Payout
 The Payout Matrix
 Monthly Payout Volume
@@ -84,34 +84,34 @@ Latest Payouts
 Every payout is a testament to a trader's edge.
 Time
 Total Payouts
-10h 35m
+12h 31m
 $10.00
 View Proof
-10h 35m
+12h 31m
 $10.00
 View Proof
-10h 35m
+12h 31m
 $10.00
 View Proof
-10h 35m
+12h 31m
 $3.29
 View Proof
-10h 35m
+12h 31m
 $10.00
 View Proof
-10h 35m
+12h 31m
 $10.00
 View Proof
-12h 10m
+14h 6m
 $262.85
 View Proof
-12h 11m
+14h 7m
 $169.75
 View Proof
-12h 11m
+14h 7m
 $824.50
 View Proof
-12h 12m
+14h 7m
 $388.00
 View Proof
 Payouts
@@ -185,7 +185,6 @@ FAQs
 Brand Kit
 Growth
 Affiliates
-Instant Starter
 Buy Now Pay Later
 Blogs
 Terms & Service

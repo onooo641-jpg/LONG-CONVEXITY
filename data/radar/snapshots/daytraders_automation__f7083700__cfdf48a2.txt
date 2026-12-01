@@ -1,0 +1,52 @@
+Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Disabling Alerts and Pop-Ups in RTrader Pro
+RTrader Pro Mobile App
+Risk Management - Rithmic rTrader
+Rithmic/rTrader Pro: How to place a Trade
+Troubleshooting rTrader Pro Login Issues
+How to Manage Risk with Rithmic's Auto Liquidate Criteria
+Market Volatility Advisory
+Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error
+Can't Login, Rithmic
+Understanding Your rTrader Pro: Column Breakdown
+Understanding Account Colors in rTrader Pro
+Handling Technical Issues and Managing Positions in rTrader Pro
+rTrader Pro Copier
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Rithmic & R | Trader Pro Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error
+Learn what causes the "Order Plant Guardian has disabled your user ID" error in Rithmic and how to resolve it.
+October 22, 2026
+Copy for LLM
+This error often occurs during weekend maintenance by Rithmic. No need to worry! If you try again after 6 PM ET on Sunday, your connection should be restored, and everything will work as expected.
+If the issue persists beyond this time, feel free to check your connection or contact support for further assistance.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Onyx Platform FAQ (Rithmic-Powered)

@@ -1,0 +1,71 @@
+Can't Login, Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Disabling Alerts and Pop-Ups in RTrader Pro
+RTrader Pro Mobile App
+Risk Management - Rithmic rTrader
+Rithmic/rTrader Pro: How to place a Trade
+Troubleshooting rTrader Pro Login Issues
+How to Manage Risk with Rithmic's Auto Liquidate Criteria
+Market Volatility Advisory
+Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error
+Can't Login, Rithmic
+Understanding Your rTrader Pro: Column Breakdown
+Understanding Account Colors in rTrader Pro
+Handling Technical Issues and Managing Positions in rTrader Pro
+rTrader Pro Copier
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Rithmic & R | Trader Pro Can't Login, Rithmic Can't Login, Rithmic
+Learn how to troubleshoot the most common Rithmic login errors for smooth setup.
+October 22, 2026
+Copy for LLM
+Step 1: Get your username & password and sign your Rithmic agreements. Congratulations you have just bought your first account with DayTraders.com!The first thing we need to do is head to our member's area by logging in.
+Once you are in the member's area you can see your " Platform Login Details " and a quickstart menu . We will use the platform login details as our username and password to log in to our various trading platforms including Rithmic.
+​
+Once we open the quickstart menu, we must sign our Rithmic agreements before properly using Rithmic.
+​
+If you have not already signed your agreements, you can now use your platform login details and follow this link HERE .
+​
+Step 2: Download Rithmic and log in.
+​
+Once your agreements have been signed you will want to download an updated version of the Rithmic platform rTrader Pro with the Daytraders system. You can download the most recent version of rTrader Pro using the following link: https://www.rithmic.com/rtraderpro .
+​
+Use the Platform Login Details we collected in the beginning, for your user ID and password. These login credentials must exactly match, with the same letter casing and no additional spaces to work. Please ensure you select " DayTraders.com " as your system and the Chicago area as your gateway when logging into rTrader Pro and your trading platform.
+​
+Congratulations you successfully logged in!
+​
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connect BookMap to Rithmic
+Connecting Finamark to Rithmic
+Connect WealthCharts to Rithmic
+Can't Login, Quantower
+Connecting Quantower to Rithmic
+On this page
+Step 1: Get your username & password and sign your Rithmic agreements.Congratulations you have just bought your first account with DayTraders.com!The first thing we need to do is head to our member's area by logging in.

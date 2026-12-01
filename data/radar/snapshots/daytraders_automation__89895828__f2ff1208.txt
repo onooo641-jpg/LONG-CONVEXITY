@@ -1,0 +1,57 @@
+Connecting to Rithmic Services | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+Supported Platforms
+Connecting to Rithmic Services
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms General Platform information Connecting to Rithmic Services Connecting to Rithmic Services
+Getting connected to your trading accounts with the various 3rd Party Trading Platforms that connect to the Rithmic DMA.
+Updated this week
+Copy for LLM
+Rithmic accounts are designed to work exclusively with the Rithmic DMA broker that enables a variety of 3rd party trading platforms. To log in and start trading, follow these steps:
+Ensure that you have a Rithmic account type.
+Choose the platform you want to trade with from Supported Platforms , which links to the setup guide for each one. DayTraders recommends ArcTrader, our main platform. See How to Sign into ArcTrader .
+Sign your Rithmic Agreements online – This is required to get market data access from Rithmic. Use the username and password provided in your account dashboard under the Platform Login Details.
+Enter your login credentials – Use the same username and password you signed your Rithmic Agreements with, following the setup guide for your chosen platform.
+Start trading – Once logged in, you can begin managing your trades right away.
+Connecting on a Mac:
+ArcTrader and Onyx are both supported on Mac: ArcTrader runs in your browser, and Onyx works in the browser or as a Mac desktop app. To use other Rithmic platforms on a Mac, here are a few options (at your own risk):
+Option 1: Install Parallels to run Windows on your Mac. You can find YouTube tutorials to guide you through this setup.
+Option 2: Try Oracle’s open-source software, VirtualBox, to run Windows 10 on your Mac. Check YouTube for setup instructions.
+Option 3: Use the Rithmic Trader web application to log in directly.
+Please note these methods are not officially supported by our platform and should be used at your own risk.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+How to Sign into ArcTrader
+Connect BookMap to Rithmic
+Connecting Finamark to Rithmic
+How to Sign into ArcTrader
+Supported Platforms
+On this page
+Connecting on a Mac:

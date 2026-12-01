@@ -1,0 +1,66 @@
+Market Volatility Advisory | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Disabling Alerts and Pop-Ups in RTrader Pro
+RTrader Pro Mobile App
+Risk Management - Rithmic rTrader
+Rithmic/rTrader Pro: How to place a Trade
+Troubleshooting rTrader Pro Login Issues
+How to Manage Risk with Rithmic's Auto Liquidate Criteria
+Market Volatility Advisory
+Understanding the "Rithmic's Order Plant Guardian Has Disabled Your User ID" Error
+Can't Login, Rithmic
+Understanding Your rTrader Pro: Column Breakdown
+Understanding Account Colors in rTrader Pro
+Handling Technical Issues and Managing Positions in rTrader Pro
+rTrader Pro Copier
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Rithmic & R | Trader Pro Market Volatility Advisory Market Volatility Advisory
+Guidance on managing market volatility with Rithmic platforms to ensure smooth trading.
+Updated this week
+Copy for LLM
+Major global events can cause heightened market volatility, leading to increased traffic rates from futures exchanges. Here's how to keep your trading screens running efficiently during these times:
+Tips to Manage Volatility:
+Minimize Subscribed Instruments : Reduce the number of instruments you're tracking to lessen data load.
+Reduce Visible Windows : Close unnecessary windows to optimize computer performance.
+Closing Trades During Volatility:
+If you can't close a trade in ArcTrader or any other platform, use rTrader Pro (desktop or mobile app) to exit open positions manually.
+For rTrader™ and rTrader Pro Users:
+Check the Update Time : Ensure the time displayed in the Quote Board matches your computer's clock. If it's lagging, your data might be delayed.
+Slow Computer Warning : If you see a yellow light or hear a “Slow Computer” alarm, reduce data load by following these steps:
+Subscribe to Aggregated Quotes at the login screen by clicking the Aggregated Quotes link.
+Adjust Update Rates : Go to the Window menu, click Preferences, navigate to the Performance tab, and adjust the slider from 10 to 4.
+For more detailed advice, check out the Rithmic Advisory on Market Movements .
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connecting Finamark to Rithmic
+Onyx Platform FAQ (Rithmic-Powered)
+rTrader Pro Copier
+Connecting Quantower to Rithmic
+Connecting ATAS to Rithmic

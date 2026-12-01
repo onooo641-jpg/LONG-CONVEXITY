@@ -1,0 +1,117 @@
+Connecting Quantower to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Connecting Quantower to Rithmic
+Quantower: Connection & Common Errors
+Can't Login, Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Quantower Connecting Quantower to Rithmic Connecting Quantower to Rithmic
+Learn how to connect Quantower to Rithmic for smooth trading.
+October 22, 2026
+Copy for LLM
+QUANTOWER LICENSE
+Your Quantower license is linked to your Rithmic account with us, so there's no need to enter a License number anywhere. Just sign into our "DayTraders.com" server in Quantower with the Rithmic account we created for you, and you will get access to the license features.
+Before setting up your connection, please ensure you are using the latest Quantower version.
+This guide combines two key aspects of using Quantower with Rithmic: how to connect Quantower to Rithmic and how to set up the platform, from downloading it to placing your first trade. Follow these steps for a smooth and efficient experience.
+Step 1: Download and Install Quantower
+Download Quantower
+Click on the Download button
+The download will begin automatically.
+Install Quantower
+Once downloaded, open the installer file and follow the prompts to install Quantower. After the installation is complete, launch the platform.
+Step 2: Connecting Quantower to Rithmic
+Sign your Rithmic Agreements
+Sign in to Rithmic's Agreements webpage by clicking HERE .
+Use the Rithmic credentials found in your Dashboard .
+Sign the Agreements
+Before proceeding, ensure you have signed all required agreements.
+Note: The credentials must be entered exactly as provided, as they are case-sensitive. If you are having trouble signing in, remember to check for additional spaces.
+Start Quantower
+Open the Quantower application.
+Search for "DayTraders.com" in the left-hand menu and select it.
+Go to Connection Settings and UNcheck the box labeled "Use rTrader" .
+Enter Credentials and Connect
+Enter the same credentials you used for rTrader Pro.
+Click Connect to complete the setup.
+Log into rTrader Pro with Market Data OFF
+After signing the agreements, log into your rTrader Pro.
+Ensure Market Data is turned OFF .
+Keep rTrader Pro open during your trading session. This is critical in case you need to manually exit a position.
+**Important Note: Make sure you are disconnected from "dxfeed" to avoid any issues and error messages that can occur.
+Step 3: Configuring Your Workspace
+Quantower provides customizable workspaces based on asset types.
+Select a Workspace Template
+Click on the Workspace button and choose the pre-built template for Futures . Or you can also create your own layout. (Keep in mind that we only offer Futures Trading )
+Add Widgets
+Add chart panels, depth of market (DOM), and other tools by clicking on the + button and selecting the desired widgets.
+Arrange Your Workspace
+Drag and drop widgets to organize your workspace to fit your trading style.
+Step 4: Getting Started with Charts
+Open a Chart
+Click the + icon and select Chart from the menu. Choose the asset you want to trade by searching for the instrument or selecting it from your broker’s list.
+Customize the Chart
+Select different chart types (Candlestick, Bar, Line, etc.) and timeframes (1 min, 5 min, 1 hour, etc.).
+Right-click on the chart to add indicators such as RSI , MACD , or Bollinger Bands .
+Step 5: Placing Your First Trade
+Open the DOM (Depth of Market)
+To place a trade, click on the + icon and choose DOM Trader . The DOM shows current buy and sell orders at different price levels.
+Place a Market Order
+Select the asset in the DOM Trader window and click Buy Market or Sell Market to place a market order at the current price.
+Place a Limit or Stop Order
+Click on the price level in the DOM to place a Limit Order. For a Stop Order, right-click the price level and confirm the order in the pop-up window.
+Monitor and Manage Trades
+Open the Positions & Orders window to track active trades. Close positions or modify stop-loss/take-profit levels from this panel.
+Step 6: Practice with a Demo Account (Optional)
+Connect to a Demo Broker
+Follow the connection steps from earlier, but select a broker that offers demo accounts (e.g., Rithmic Demo, CQG Demo).
+Simulate Trades
+Practice placing trades and testing strategies without risking real money. You can also use Quantower’s Backtesting feature to test strategies with historical data.
+Conclusion
+Congratulations! You’ve successfully downloaded, set up Quantower, and connected it to Rithmic. Whether you’re using the direct connection or RTrader Pro Plugin mode, you now have everything you need to manage trades across multiple asset classes. Happy trading!
+New to RTrader Pro?
+Sign the mandatory agreements upon logging in.
+Select NON-PROFESSIONAL .
+Choose Day Traders as your system setting (avoid "Rithmic Paper Trading").
+DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connecting Finamark to Rithmic
+Connect WealthCharts to Rithmic
+Can't Login, Quantower
+Connecting ATAS to Rithmic
+Supported Platforms
+On this page
+Before setting up your connection, please ensure you are using the latest Quantower version.
+Step 1: Download and Install Quantower
+Step 2: Connecting Quantower to Rithmic
+Step 3: Configuring Your Workspace
+Step 4: Getting Started with Charts
+Step 5: Placing Your First Trade
+Step 6: Practice with a Demo Account (Optional)
+Conclusion

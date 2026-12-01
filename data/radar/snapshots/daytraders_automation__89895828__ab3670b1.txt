@@ -1,0 +1,54 @@
+Connect BookMap to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+ArcTrader
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Connect BookMap to Rithmic
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Bookmap Connect BookMap to Rithmic Connect BookMap to Rithmic
+A step-by-step guide to connecting BookMap to the Rithmic platform for Day traders.
+October 22, 2026
+Copy for LLM
+Before You Begin: Make sure you’ve updated to the latest version of BookMap (7.4 or higher) for seamless connection to the Day Traders server. Without the update, you won't be able to connect properly.
+Steps to Connect BookMap to Rithmic:
+Log in to RTrader Pro:
+Sign in and make sure to complete both mandatory agreements when prompted. These are required to use the platform.
+Choose the NON-PROFESSIONAL option during setup to avoid unnecessary fees.
+Set the System to "DayTraders.com":
+In your System settings, select DayTraders.com . Do not select "Rithmic Paper Trading"—this will prevent proper connection.
+Access Level 2 Data and Extra Logins:
+Both features are available in your Trader Dashboard . These can be added as needed for an enhanced trading experience.
+For additional help, check out the BookMap tutorial video https://www.youtube.com/watch?v=yqtfOXW3Zmg to walk you through the process visually.
+Follow these steps, and you'll be ready to start trading on BookMap with Rithmic!
+DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connecting Finamark to Rithmic
+Connect WealthCharts to Rithmic
+Connecting Quantower to Rithmic
+Connecting VolFix to Rithmic
+Supported Platforms
