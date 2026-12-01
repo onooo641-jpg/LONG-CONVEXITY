@@ -1275,3 +1275,16 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - a wider market pool (#832);
   - quiet windows (#833);
   - one trade a day from two streams (#838; slightly better, below the bar).
+
+## 2026-12-01 — Support questions partly answered from official help centres (`data/public/help_sitemaps.json.gz`)
+- **Lucid (Q9):** the 5-funded-account cap counts across all Lucid products, so #835 is closed. Up to 10 evaluations are
+  allowed, 5 of them in reserve while 5 funded accounts are active.
+- **Topstep (part of Q1):**
+  - "Can I use automated trading strategies? Yes, with conditions": Topstep won't support them, and Prohibited Conduct
+    applies. A trade copier across one's own accounts is allowed (XFAs up to $750K buying power).
+  - Nothing restricts who wrote the strategy. The open points are still coordinated trading with others (if the friend also
+    trades it at Topstep) and account stacking. Ask those two in writing.
+- **TTP (Q11):** drawdown on closed end-of-day balance (verified). Still ask about evening-session trades and a strategy
+  written by someone else.
+- **DayTraders (Q10):** EOD drawdown trails end-of-day closes, with a $1,250 daily loss limit on 50K. The price is not on the
+  help pages, and the sitemap fetch returned nothing. Still ask.
