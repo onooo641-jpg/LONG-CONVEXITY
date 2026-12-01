@@ -54,3 +54,14 @@ the same data.
 ```
 uv run python -m scripts.search_816_20261201 | tee docs/jx_runs/search_816_20261201.txt
 ```
+
+## Result (2026-12-01, `docs/jx_runs/search_816_20261201.txt`, re-run identical): FAIL at validation
+- **Search** (2023-06..2024-12 listings): a strong, broad area. 39 of 54 settings have t ≥ 2. The best with ≥ 200 fills is D 10%,
+  X 0 h, W 168 h: +1.23%/fill, t 4.87, 325 fills. Neighbour median t 4.21, so it clears the t ≥ 3 bar and the plateau check.
+- **Validate** (2025 listings): +0.22%/fill, **t 0.98** (1,016 fills). Under stress (1% through, costs ×2): **−0.65%** (t −2.43).
+- **Verdict: FAIL at step 2.** The holdout was not looked at, and there is no second grid on this data.
+- **Reading:**
+  - The edge was large in 2023–24 listings and largely gone in 2025.
+  - The base #733 figure (+0.46%, t 3.38, all years) depends on lenient fills (0.2% through).
+  - This is the same structural decay found in #522: wick edges are being competed away.
+  - **The time split did its job:** without it, the search winner (t 4.87) would have looked like a strong edge.

@@ -891,3 +891,11 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   tradable price in only 40% of deals (mostly the large ones).
 - **Keys:** Jx does not mind keys leaking. They are still never committed: the repo is public, and a leaked key can be used to
   spend money or get the account banned.
+
+## 2026-12-01 — first proper multi-setting search (#816, new-listing hourly bids): FAIL at validation
+- **Method (per Jx: search many settings, like the prop work):** 54 settings, split by time into search, validate and holdout;
+  search t ≥ 3 plus a plateau check.
+- **Search (2023–24 listings):** strong and broad. Best t 4.87, neighbours 3.2–4.9.
+- **2025 listings:** t 0.98, and negative under stress. The holdout was never opened.
+- **Lesson:** the multi-setting search works as a tool. The time split is what stopped a false edge.
+- **The wick and new-listing families are decaying:** 2023–24 strong, 2025–26 weak.

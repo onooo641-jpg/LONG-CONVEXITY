@@ -1,0 +1,17 @@
+#816 new-listing hourly bid search: 713 Binance listings 2023-06..2026-10 (delisted included)
+
+SEARCH split (listings 2023-06..2024-12): t by setting (rows D, columns X/W)
+   D     X0/W24   X0/W72   X0/W168  X1/W24   X1/W72   X1/W168  X2/W24   X2/W72   X2/W168 
+   4%      -0.70      1.94      2.86     -1.28      1.23      1.63     -1.04      0.71      0.97
+   6%       0.46      3.08      3.90      0.07      2.33      2.91      0.06      1.99      2.14
+   8%       1.83      3.62      4.84      0.94      3.01      3.66      0.54      2.68      2.98
+   10%       1.59      3.57      4.87      1.21      2.63      3.22      1.10      2.83      3.20
+   12%       1.71      3.91      4.91      1.42      3.00      3.28      0.49      2.26      2.39
+   15%       2.17      3.84      5.14      1.31      3.10      3.80     -0.13      1.81      2.42
+
+Chosen on SEARCH: D 10%, X 0h, W 168h: fills 325, mean +1.228%, t 4.87 (bar t >= 3.0)
+   plateau: neighbour t [np.float64(4.84), np.float64(4.91), np.float64(3.22), np.float64(3.57)], median 4.21 (bar >= 2.0)
+   base #733 setting (D 8%, X 0, W 72) for reference: all: fills 2054, mean +0.461% (t 3.38), win 57%, P&L $14,206
+
+VALIDATE 2025 listings: fills 1016, mean +0.221% (t 0.98), win 57%, P&L $3,372 | stress : fills 821, mean -0.645% (t -2.43), win 46%, P&L $-7,944
+VERDICT #816 FAIL at step 2 (validation)
