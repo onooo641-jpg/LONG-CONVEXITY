@@ -24,10 +24,9 @@ REPORT = ROOT / "data" / "radar" / "prop_promos.md"
 
 #: firm -> start pages (official). Promo terms pages linked from these are followed too.
 PAGES = {
-    "Topstep": ["https://www.topstep.com/", "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
-                "https://www.topstep.com/prop-firm-challenges"],
+    "Topstep": ["https://www.topstep.com/", "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"],
     "Lucid": ["https://lucidtrading.com/", "https://support.lucidtrading.com/en/collections/16781120-fees-payments-and-payouts"],
-    "DayTraders": ["https://daytraders.com/", "https://daytraders.com/pricing"],
+    "DayTraders": ["https://daytraders.com/"],
     "The Trading Pit": ["https://thetradingpit.com/", "https://thetradingpit.com/futures"],
 }
 #: What a discount must reach for a product to qualify (from docs/radar/prop_breakeven.csv and the D2 sale test).
