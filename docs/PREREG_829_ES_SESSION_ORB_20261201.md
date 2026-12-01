@@ -54,3 +54,18 @@ uv run python -m scripts.es_session_orb_829_20261201 | tee docs/jx_runs/es_sessi
   - payout cap $2,000 (base) and $1,500.
 - One change at a time, plus the worst combination ($160, 30%, $1,500).
 - Reported per case: 2021–26 $/yr and cash on hand. No pass/fail. It shows how much of a rule tightening #829 can absorb.
+
+### Addendum B result (re-run identical; `docs/jx_runs/p5_rules_829_20261201.txt`)
+| Lucid rule | P5 $/yr, 2021–26 | Cash on hand |
+|---|---|---|
+| base ($80.50, 40%, cap $2,000) | $14,951 | $2,885 |
+| price $120 | $12,106 | $4,320 |
+| price $160 | $9,248 | $8,393 |
+| consistency 30% | $10,997 | $4,369 |
+| payout cap $1,500 | $12,894 | $2,564 |
+| **all three at once** | **$4,166** | **$13,242** |
+
+**Reading:**
+- #829 survives any single tightening at $9–13K a year. All three together would cut it to about $4K and need $13K of cash.
+- **Rule:** if the radar's rule-page watch flags a LucidFlex change, re-run this script with the new values before buying
+  another evaluation.

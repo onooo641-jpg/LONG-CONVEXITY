@@ -1,0 +1,8 @@
+#829 addendum B: P5 (5 Lucid accounts) under rule changes, 2021-01..2026-10
+
+  base ($80.50, 40%, cap $2,000)     $ 14,951/yr | cash on hand $  2,885
+  price $120                         $ 12,106/yr | cash on hand $  4,320
+  price $160                         $  9,248/yr | cash on hand $  8,393
+  consistency 30%                    $ 10,997/yr | cash on hand $  4,369
+  payout cap $1,500                  $ 12,894/yr | cash on hand $  2,564
+  worst: $160 + 30% + cap $1,500     $  4,166/yr | cash on hand $ 13,242
