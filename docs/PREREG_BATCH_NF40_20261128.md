@@ -103,3 +103,13 @@ Sessions 2 (2026-11-30) and 3 (2026-12-02) decide.
   Lighter at about $590 per $1M of volume and Paradex at about $25–100.
 - Points are not counted in any verdict, because the yields decay programme by programme (NF25).
 - Self-trading or wash volume to farm points stays excluded.
+
+## Stage 2 result (2026-12-01, after session 2; `docs/jx_runs/batch_nf40s2_interim2_20261201.txt`): FAIL for every venue
+- **Lighter:** non-BTC/ETH net +1.02 bps on 11-28, then **−0.74 bps** on 11-30 (13,798 trades). The pass needs ≥ +0.5 bps in
+  all 3 sessions, so it cannot pass.
+- **Paradex** −0.68 bps, **Extended** −2.83 bps, **Pacifica** −2.37 bps on 11-30. Each also failed session 1.
+- **Verdict: #724–#727 FAIL at Stage 2.**
+  - Session 3 (12-02) cannot change it. It is still captured for the record and will be added when it lands.
+  - Stopping early here is a kill, which the staged-test rule allows.
+- Reading: passive quoting on these zero-fee venues has no measurable edge across days. Session 1's +1 bps was noise, or a
+  one-day regime.

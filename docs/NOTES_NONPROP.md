@@ -947,3 +947,8 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **New-structure sweep** (`docs/NEW_STRUCTURE_SWEEP.md`): Reya maker rebates (waits on NF40), PopDEX (lottery, excluded),
   RISEx points (gate fail), token sales (NF43/NF44 log).
   - The weekly scheduled task was blocked by permission settings, so the sweep runs on request.
+
+## 2026-12-01 — NF40 (passive market-making on zero-fee venues): FAIL at Stage 2
+- Lighter's non-major markets made +1.02 bps on 11-28 and −0.74 bps on 11-30. The pass needs ≥ +0.5 bps in all 3 sessions;
+  every venue has now failed at least one.
+- Details: `docs/PREREG_BATCH_NF40_20261128.md`.
