@@ -952,3 +952,17 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - Lighter's non-major markets made +1.02 bps on 11-28 and −0.74 bps on 11-30. The pass needs ≥ +0.5 bps in all 3 sessions;
   every venue has now failed at least one.
 - Details: `docs/PREREG_BATCH_NF40_20261128.md`.
+
+## 2026-12-01 — UniswapX benchmark final; NF58 on delisted prices; #529 forward
+- **#371 Stage 6 (multi-source quoter benchmark, 48 h, 189 filled orders): FAST, NOT BETTER.**
+  - Budget share 70.9% against Kyber alone at 66.1% (+4.8 points; the bar is +5).
+  - p95 latency 271 ms. Only the latency counts as application evidence.
+  - The quoter question now rests on #820, which quotes at order creation. Its interim is healthy: 22 orders, and at 3 bps a
+    31.8% win share and +10.9 bps over 7 wins. That is far from the 150-order and 30-win bars.
+- **NF58 on Tiingo (delisted-inclusive) prices:**
+  - #814 KILL: Stage 1 completion 33%.
+  - #810 FAIL: 7 deals, all won, but $271/yr.
+  - Free-data going-private deals are closed. Details: `docs/PREREG_BATCH_NF58_20261201.md`.
+- **#529 forward paper (from 2026-12-01):** no fills yet on day 1. The window runs to 2027-01-26.
+- **Radar 2026-12-01:** three push-triggered runs succeeded. The scheduled 02:41 run had not appeared by 17:00 UTC (GitHub
+  delayed it on 11-30 too). No manual dispatch was needed.
