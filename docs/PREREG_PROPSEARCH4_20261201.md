@@ -87,3 +87,11 @@ Other firms on the plan:
   others" (updated 22 Oct 2026). It also says "One login per household".
 
 **Safest allocation:** at most one of Jx and the friend runs the bot at Topstep. Neither shares the other's payouts.
+
+### Addendum (same day): Lucid terms and TTP wording
+- **Lucid:** lucidtrading.com returns 403 to the Actions fetch (`data/public/lucid_terms.json.gz`; not worked around). The
+  help-centre pages we have carry no clause on a strategy written by another person or on matching trades across users. Only hedging
+  across users is banned. Status: **not verified either way**; question 3 in `docs/SUPPORT_QUESTIONS_20261201.md` settles it.
+- **The Trading Pit:** Futures Instant says "Shared or mirrored trading between different users, or copying signals from an account
+  that isn't yours, is strictly prohibited". Its general terms (6.8) let it act on a suspicion of cross-account copy trading. So TTP
+  carries the same risk as Topstep if Jx and the friend both trade there.
