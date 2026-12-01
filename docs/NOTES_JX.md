@@ -1380,3 +1380,26 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   registered.**
 - Data-selected observation (not a result): 2021–26 favours $1,000–2,000 (+3–10%). Before it can count, the forward
   period would have to confirm it.
+
+## 2026-12-01 — Own NY streams vs the friend's trades: a compliance question for Jx (#845, #846)
+- **The overlap.**
+  - Jx's NY streams hold the opposite direction to one of the friend's trades at the same time on 38% (NQ NY) and 31%
+    (ES NY) of their trades (2021–26); Jx's stream is nearly always in first.
+  - ASIA and LONDON streams never overlap: the friend's model trades only 09:30–15:30 New York.
+- **The rules.** Lucid bans hedging "between different users' accounts" and "between different firms". Topstep bans
+  trading "the same or opposite strategy simultaneously" with other people.
+  - Nothing is coordinated: these are two different strategies that happen to disagree.
+  - But Jx knows the friend's strategy, and a review of linked people could read it as hedging. **Ask Lucid (support
+    question 17) before running the NY streams.**
+- **Options, priced (#843 model):**
+
+  | Option | 2021–26 $/yr (touch) | Holdout | Realistic fills | Verdict |
+  |---|---|---|---|---|
+  | Keep NY streams (#829) | $13,259 | $13,096 | $12,237 | — |
+  | Drop NY, copies of ASIA/LONDON (#845 B) | $12,128 | $6,270 | $7,865 | FAIL |
+  | Close NY when the friend's model goes opposite (#846) | $13,497 | $10,641 | $10,856 | FAIL |
+
+- **Bottom line:**
+  - If Lucid says uncoordinated opposite positions are fine, keep #829.
+  - If not, the best fallback is #846 (about −11% on realistic fills; it needs a shadow friend model in the bot, not built
+    yet). Dropping NY costs much more.

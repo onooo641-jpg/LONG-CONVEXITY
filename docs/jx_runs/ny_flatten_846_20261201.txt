@@ -1,0 +1,14 @@
+#846 NY streams closed/skipped against the friend's model, #843 move-live model, 5 Lucid accounts
+
+  touch   NQ:NY: closed early 719, skipped 3 of 1856
+  touch   ES:NY: closed early 456, skipped 28 of 1487
+  touch   JUDGED  $ 13,497/yr (cash $ 3,046, events 2)
+  touch   HOLDOUT $ 10,641/yr (cash $ 3,046, events 0)
+  through NQ:NY: closed early 717, skipped 3 of 1851
+  through ES:NY: closed early 453, skipped 27 of 1468
+  through JUDGED  $ 10,856/yr (cash $ 3,845, events 1)
+  through HOLDOUT $  8,064/yr (cash $ 3,686, events 0)
+
+  vs P5 under #843: JUDGED +1.8%, HOLDOUT -18.7%
+PASS checks: JUDGED >= 0.9 x P5 yes, HOLDOUT >= 0.9 x P5 NO
+VERDICT #846 FAIL

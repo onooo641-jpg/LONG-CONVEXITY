@@ -78,3 +78,9 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     before I can buy evaluations again, and can I decline live (cash-out) and restart straight away? How much is the cash-out
     for a 50K LucidFlex account?" (#843 assumes the worst reading: all sim accounts closed, no refund, 14-day cooldown after
     the last live account ends.)
+
+## Lucid (opposite positions with another person, #845/#846)
+17. "I run my own automated strategy on my Lucid accounts. A friend runs a different strategy on his own account (he is not
+    in my household and we do not share accounts). Sometimes our positions are in opposite directions at the same time,
+    without any coordination. Is that a hedging violation?" (Ask the same of Topstep if Jx ever runs the friend's strategy
+    there while also running his own streams.)

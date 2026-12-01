@@ -93,6 +93,12 @@
   - #824 (own setups at 0.75–1.25R) failed its registered selection. Their 1.0R and 1.25R versions are now in the free daily
     forward log (#825, #827), judged on new data only.
 
+- **Compliance check before running the NY streams (#845/#846):** your NY streams are opposite the friend's trades on
+  31–38% of their trades. Lucid bans hedging between different people's accounts. It isn't coordinated, but ask Lucid
+  (support question 17).
+  - If they say no: close NY trades when the friend's model goes opposite (−11% with realistic fills; bot change not
+    built yet), or drop NY (−36 to −51%).
+
 ## 2. Do these first (only you can)
 1. **Send the support questions** in `docs/SUPPORT_QUESTIONS_20261201.md`, in writing. They decide everything above.
    - Topstep's current rules ban "coordinated trading ... trade the same strategy simultaneously" with other people. **Until
