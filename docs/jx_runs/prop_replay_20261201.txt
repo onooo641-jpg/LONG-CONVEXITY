@@ -1,0 +1,6 @@
+Prop live engine replay: 150 random days 2016-01..2026-10 (seed 1); days with data 147; days where the engine placed an order 143
+   identical 147 (100.0%); price-only 0; logic 0; no data 3
+   no data: 2019-12-25 backtest [] | live [] | journal {} 
+   no data: 2024-01-01 backtest [] | live [] | journal {} 
+   no data: 2024-12-25 backtest [] | live [] | journal {} 
+VERDICT PASS
