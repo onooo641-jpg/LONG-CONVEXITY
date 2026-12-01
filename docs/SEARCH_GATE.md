@@ -21,3 +21,10 @@ result and is not built.
 
 **Ranking among ideas that pass:** expected $/yr × probability that it survives the full test. Only the top 1–3 are built at
 a time, and each is built fully (probe → pre-registration → scorer with tests → run → re-run → record) before the next starts.
+
+## Gate log
+| Date | Idea | Failed gate | Evidence | What would unblock it |
+|---|---|---|---|---|
+| 2026-12-01 | #814 microcap take-privates (also #810, #811) | G6 data | Yahoo and SEC's ticker list drop delisted names (111 of 160 missing); Stooq serves a bot challenge to every request, even AAPL (`data/public/gate814_probe.json`); getting past it would be bot evasion → not attempted | delisted-inclusive US prices: Tiingo free key or EODHD (~$20/mo); Jx's decision |
+| 2026-12-01 | #815 hedged IPO allocations | G2 access | Moomoo MY US IPOs only for SC Sophisticated Investors; IBKR eligibility unpublished | Jx: Sophisticated Investor status, or the IPO section in IBKR |
+| 2026-12-01 | #803 refund-protected token sales | G6 data | CryptoRank 403 to Actions; GeckoTerminal ~6 months only | Jx: CryptoRank past-sales CSV export |
