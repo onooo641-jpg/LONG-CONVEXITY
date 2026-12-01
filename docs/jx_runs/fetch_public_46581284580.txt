@@ -1,0 +1,7 @@
+=== unf58fix
+  wrote nf58_rsplit_splits_all.parquet: 1381 rows
+  efts SC 13E3 2024-01-01..2024-12-31 from 0: status 500
+  wrote nf58_cashout2_filings.parquet: 365 rows
+  wrote nf58_cashout2_px.parquet: 2435 rows
+  wrote nf58_cashout2_diag.json: 543 bytes
+=== unf58fix done in 723s  ok 0 fail 0
