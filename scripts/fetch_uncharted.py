@@ -6516,3 +6516,25 @@ def job_uapexrules():
         time.sleep(0.4)
     (OUT / "apex_tpt_pages.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote apex_tpt_pages.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)
+
+
+def job_uhelpsitemaps():
+    """Every help-centre article of Lucid, DayTraders, Topstep and TTP via their sitemaps (support questions 1-11 from
+    official pages where possible)."""
+    import gzip
+    sites = ["https://support.lucidtrading.com/sitemap.xml", "https://daytraders.com/help/sitemap.xml",
+             "https://help.topstep.com/sitemap.xml", "https://support.thetradingpit.com/sitemap.xml"]
+    urls = []
+    for sm in sites:
+        st, d = req(sm, None, 30, {"Accept": "application/xml,text/xml", "User-Agent": "Mozilla/5.0"})
+        found = re.findall(r"<loc>([^<]+)</loc>", d if isinstance(d, str) else "")
+        found = [u for u in found if "/en" in u or "lucidtrading" in u]
+        print(f"  {sm}: status {st}, {len(found)} urls", flush=True)
+        urls += found[:400]
+    out = {}
+    for u in urls:
+        st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        out[u] = {"status": st, "text": _text(d if isinstance(d, str) else "")[:40000]}
+        time.sleep(0.25)
+    (OUT / "help_sitemaps.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote help_sitemaps.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)

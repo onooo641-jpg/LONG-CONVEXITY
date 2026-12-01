@@ -1,2 +1,2 @@
-# Apex + TPT official rule pages
-uapexrules
+# help-centre sitemaps (support answers from official pages)
+uhelpsitemaps

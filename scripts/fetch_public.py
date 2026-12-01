@@ -2832,6 +2832,16 @@ def job_uapexrules():
 JOBS["uapexrules"] = job_uapexrules
 
 
+def job_uhelpsitemaps():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_uhelpsitemaps as _j
+    _j()
+
+
+JOBS["uhelpsitemaps"] = job_uhelpsitemaps
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
