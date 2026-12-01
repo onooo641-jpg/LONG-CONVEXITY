@@ -11,3 +11,4 @@ ModuleNotFoundError: No module named 'pytest'
 2026-11-30 ob_retest        sent 1 generator 1 same sell filled True stop_ambiguous $-960
 2026-11-30 breaker_retest   sent 1 generator 1 same sell filled True stop $-970
 2026-11-30 sfp_reversal     sent 1 generator 1 same sell filled True target $+1,714
+2026-11-30 already logged
