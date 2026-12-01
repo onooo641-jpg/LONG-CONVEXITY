@@ -113,7 +113,7 @@ def main() -> int:
             o = want[want["valid_from"].map(lambda v: pd.Timestamp(v).isoformat()).isin(sent_keys)]
             tr = simulate(o, t1m, BacktestConfig(risk_per_trade_usd=900))
             r0, s0 = tr.iloc[0], sent[0]
-            row.update(side=s0["side"], entry=s0["entry"], stop=s0["stop"], target=s0["target"], filled=bool(r0["filled"]),
+            row.update(valid_from=s0["key"].split("|")[0], side=s0["side"], entry=s0["entry"], stop=s0["stop"], target=s0["target"], filled=bool(r0["filled"]),
                        exit_reason=str(r0.get("exit_reason", "")), net_pnl=round(float(r0["net_pnl"]) if r0["filled"] else 0.0, 2))
         out.append(row)
         print(f"{day} {name:<16} sent {row['sent']} generator {row['generator']} {row['repaint_check']} "

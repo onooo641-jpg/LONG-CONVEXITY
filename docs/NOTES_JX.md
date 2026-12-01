@@ -1195,3 +1195,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     (`BRIDGE_HEDGE_REGISTRY`) must be on for every engine.
   - The own strategies start as early as 07:00 ET, so the scheduled task must start by 06:55 ET.
 - **Next (no money):** a forward dry run of the 5 own engines on the CrossTrade sim account, then Lucid one account at a time.
+
+## 2026-12-01 — 30 Nov signal reconciled (PC practice run vs independent forward log)
+- **Practice run on Jx's PC** (NinjaTrader MNQ feed, `docs/jx_runs/crosstrade_test_journal_20261130.jsonl`): buy at 15:37 UTC,
+  entry 26959.25, stop 26891.25, target 27027.25.
+- **#822 forward log** (Yahoo NQ=F, live engine on Actions, `data/forward/own822_log.csv`): the friend's model bought at entry
+  26959.00, stop 26891.75, target 27026.25 → **the same signal**. The 0.25–1.0 pt gaps are feed differences.
+- **Fill:** the forward log saw no fill at 26959.00 on Yahoo's bars. The PC's journal shows the entry protected after a fill.
+  A fill decided by a quarter point is normal at a limit price.
+- **Same day, own strategies:** sfp_reversal +$1,714, ob_retest −$960, breaker_retest −$970; silver_bullet and turtle_soup
+  had no setup.
