@@ -34,3 +34,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
 ## Take Profit Trader (takeprofittrader.com)
 8. Its homepage (2026-12-01) lists EOD plans with "Copy Trading Allowed". Our list marks it as banning full bots (third-party
    source). Ask: "Are fully automated strategies allowed on Test and PRO accounts?"
+
+## Lucid (add to question 3)
+9. "Is the limit of 5 funded accounts per household across **all** Lucid products, or per product (for example 5 LucidFlex
+   and 5 LucidDaily)?" The answer decides whether #835 can add a second set of 5 accounts.
