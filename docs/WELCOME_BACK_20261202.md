@@ -1,5 +1,29 @@
 # Welcome back (work done 2026-12-01 while Jx was away)
 
+## 0. The best new result: your own prop strategies (#828 + #829, PASS)
+- **Built from what the firm's rules pay** (#826): about 200 trades a year, targets 1.25× the stop, and stops wide enough that
+  commission stays under $30 a trade.
+  - One simple opening-range strategy per trading session (Asia, London, New York), on NQ and ES.
+  - They're yours, not the friend's, so no shared-strategy or coordination rule applies.
+- **5 Lucid accounts** (Lucid's household cap):
+  - **2021–26 backtest: $15.0K/yr with about $3K cash on hand.** Holdout 2024–26: $14.9K/yr.
+  - Full 2016–26: $11.2K/yr; every year except 2016 positive.
+- **Checks passed:**
+  - pre-registered with search/validate/holdout years;
+  - a minute-by-minute replay seeing only past bars: 100% identical on all 5;
+  - the live engine sends exactly the backtest's orders (tests, Asia across midnight included);
+  - re-runs identical.
+- **Honest limits:**
+  - **Mostly the firm's structure:** random-sign trades on the same schedule make $13K/yr.
+  - Entries 1–3 minutes late drop it to about $9.3K/yr.
+  - **Realistic: about $9–15K/yr on about $3K.**
+  - Lucid's rules can change; the radar now watches them daily.
+- **Next, no money needed:** the free forward log on Actions now runs all 5 engines every weekday. **Buy only after 20 clean
+  sessions** (about 4 weeks).
+- **With the friend's bot on 1 Topstep account as well:** about $17.7K/yr (holdout $18.8K) on about $2.6K cash (backtest).
+- **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
+  - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
+
 ## 1. Honest headline
 - **The big idea of the day failed after I caught my own modelling error.**
   - **#822** (the repo's own strategies, one per Lucid account) first passed at $12.8K/yr.

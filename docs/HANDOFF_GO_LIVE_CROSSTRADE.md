@@ -237,6 +237,9 @@ and run things there. This file carries the context between them.
   | NY | 09:25 → 15:55 | 22:25 → 04:55 |
 
   Malaysia is 13 hours ahead of New York in winter and 12 in summer.
+- **#829 adds 2 ES engines** for Lucid's 4th and 5th accounts: `session_orb_ES_NY_15` and `session_orb_ES_LONDON_30`.
+  - Run them with `BRIDGE_MARKET=ES` and the MES contract.
+  - All 5 engines must share one `BRIDGE_HEDGE_REGISTRY`: NQ and ES move together, so opposite sides at once count as a hedge.
 - **Not before:** 20 clean sessions in the daily forward log (`data/forward/own822_log.csv`, the session_orb rows).
 - **Tests:** `tests/test_bridge_session_orb.py`. The live engine sends exactly the generator's order on 3 days × 3 sessions,
   Asia across midnight included.

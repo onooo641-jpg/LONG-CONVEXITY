@@ -29,7 +29,7 @@ from ict import data as D  # noqa: E402
 from bridge.config import Config  # noqa: E402
 
 NY = "America/New_York"
-URL = "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1m&range=7d"
+URL = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=1m&range=7d"
 LOG = Path(__file__).resolve().parent.parent / "data" / "forward" / "own822_log.csv"
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
 MODELS = ("ltf_sweep",) + signals.OWN + signals.VARIANTS + tuple(signals.SESSION_ORB)   # VARIANTS: #825/#827; SESSION_ORB: #828
@@ -44,8 +44,8 @@ def cfg() -> Config:
                   max_contracts=50, safety_mult=1.5, use_guard=False, scaling_plan=False, consistency=0.55)
 
 
-def yahoo() -> pd.DataFrame:
-    req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (research script)"})
+def yahoo(sym: str = "NQ=F") -> pd.DataFrame:
+    req = urllib.request.Request(URL.format(sym=sym), headers={"User-Agent": "Mozilla/5.0 (research script)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         res = json.loads(r.read().decode())["chart"]["result"][0]
     q = res["indicators"]["quote"][0]
@@ -67,6 +67,8 @@ def latest_session(bars: pd.DataFrame, now: pd.Timestamp) -> str | None:
 
 def run_model(name: str, bars: pd.DataFrame, day: str) -> list[dict]:
     conf = dataclasses.replace(cfg(), strategy=name)
+    if "_ES_" in name:                    # #829 MES engines: $5 a point
+        conf = dataclasses.replace(conf, point_value=5.0, market="ES", contract_id="CON.F.US.MES.Z26")
     with tempfile.TemporaryDirectory() as tmp:
         j = Journal(Path(tmp) / "j.jsonl")
         eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf, bars=bars), journal=j, risk_usd=900.0)
@@ -110,10 +112,22 @@ def main() -> int:
         print(f"{day} already logged")
         return 0
     out = []
-    t1m = D.add_time_columns(bars)
+    try:
+        es_bars = yahoo("ES=F")
+    except Exception as exc:  # noqa: BLE001  the NQ rows still get logged
+        print(f"ES fetch failed: {exc}")
+        es_bars = None
+    feeds = {"NQ": (bars, D.add_time_columns(bars), BacktestConfig(risk_per_trade_usd=900))}
+    if es_bars is not None and len(es_bars):
+        from scripts.es_test import config_for
+        feeds["ES"] = (es_bars, D.add_time_columns(es_bars), config_for("ES"))
     for name in MODELS:
-        sent = run_model(name, bars, day)
-        want = whole_day(name, bars, day)
+        mk = "ES" if "_ES_" in name else "NQ"
+        if mk not in feeds:
+            continue
+        bars_m, t1m, bcfg = feeds[mk]
+        sent = run_model(name, bars_m, day)
+        want = whole_day(name, bars_m, day)
         want_keys = {pd.Timestamp(r.valid_from).isoformat() for r in want.itertuples()} if len(want) else set()
         sent_keys = {r["key"].split("|")[0] for r in sent}
         row = {"date": day, "model": name, "sent": len(sent), "generator": len(want),
@@ -121,7 +135,7 @@ def main() -> int:
                "target": "", "filled": "", "exit_reason": "", "net_pnl": 0.0}
         if sent and len(want):
             o = want[want["valid_from"].map(lambda v: pd.Timestamp(v).isoformat()).isin(sent_keys)]
-            tr = simulate(o, t1m, BacktestConfig(risk_per_trade_usd=900))
+            tr = simulate(o, t1m, bcfg)
             r0, s0 = tr.iloc[0], sent[0]
             row.update(valid_from=s0["key"].split("|")[0], side=s0["side"], entry=s0["entry"], stop=s0["stop"], target=s0["target"], filled=bool(r0["filled"]),
                        exit_reason=str(r0.get("exit_reason", "")), net_pnl=round(float(r0["net_pnl"]) if r0["filled"] else 0.0, 2))

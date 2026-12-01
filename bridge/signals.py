@@ -19,7 +19,10 @@ OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_rever
 #: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.
 VARIANTS = tuple(f"{n}@{r}" for r in ("1.0", "1.25") for n in OWN)   # 1.25R: #827 (shape from #826)
 #: #828: session opening-range retest at the Lucid shape (1.25R), name -> (session, range minutes).
-SESSION_ORB = {"session_orb_ASIA_30": ("ASIA", 30), "session_orb_LONDON_30": ("LONDON", 30), "session_orb_NY_15": ("NY", 15)}
+SESSION_ORB = {"session_orb_ASIA_30": ("ASIA", 30), "session_orb_LONDON_30": ("LONDON", 30), "session_orb_NY_15": ("NY", 15),
+               # #829: ES (MES) engines, range 8-60 points; run with BRIDGE_MARKET=ES
+               "session_orb_ES_NY_15": ("NY", 15), "session_orb_ES_LONDON_30": ("LONDON", 30)}
+SESSION_ORB_RANGE = {"session_orb_ES_NY_15": (8.0, 60.0), "session_orb_ES_LONDON_30": (8.0, 60.0)}
 STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS, *SESSION_ORB})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).
@@ -46,7 +49,9 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
     if strategy in SESSION_ORB:
         from strategies import session_orb
         sess, length = SESSION_ORB[strategy]
-        return session_orb.generate_orders(bars1m, session_orb.SessionORBConfig(session=sess, range_minutes=length, target_r=1.25))
+        lo, hi = SESSION_ORB_RANGE.get(strategy, (20.0, 150.0))
+        return session_orb.generate_orders(bars1m, session_orb.SessionORBConfig(session=sess, range_minutes=length, target_r=1.25,
+                                                                                min_range=lo, max_range=hi))
     five = closed_5m(bars1m, now)
     if five.empty:
         return pd.DataFrame()
