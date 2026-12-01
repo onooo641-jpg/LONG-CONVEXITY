@@ -79,3 +79,12 @@ unchanged.
 - **Odos** keeps answering HTTP 530 (Cloudflare) to GitHub's servers. It stays in the code but **contributes nothing**: no workaround.
   The "best of sources" is therefore effectively KyberSwap + ParaSwap + OpenOcean.
 - **ParaSwap** times out on some polls at the 3 s HTTP limit. Those polls are outside the 350 ms budget anyway.
+
+## Final result (2026-12-01, 48 h, 189 filled orders with a quote; `data/uniswapx_bench/uniswapx_bench_summary.txt`): FAST, NOT BETTER
+- **Speed:** budget-quote latency p50 227 ms, p95 271 ms. A budget quote came back on 99.1% of polls.
+- **Share:** competitive share 70.9% (best of sources) against 66.1% for Kyber alone. Median gap to the winner 3.5 bps.
+- **Verdict as registered: FAST, NOT BETTER.** The latency conditions hold, the share condition fails. Only the latency goes
+  forward as application evidence.
+- The "paper profit $391,566/yr" line in the summary is not a result. Quotes taken after the fill cannot claim a win (the
+  reason #820 quotes at order creation).
+- Odos returned HTTP 530 from GitHub's servers for the whole run (not worked around).

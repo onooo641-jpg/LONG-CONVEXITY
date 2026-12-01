@@ -1,0 +1,6 @@
+Plans after #829 (anti-hedge across all accounts; skipped NQ:ASIA 0, NQ:LONDON 0, NQ:NY 2, ES:NY 17, ES:LONDON 0, friend 865)
+
+  Lucid 5 own only                 2021-26 $ 15,470/yr (cash $ 2,804) | holdout $ 14,780/yr | start dip worst $ -3,046, 1 in 10 $ -2,804 | 12-month median $  9,503, losing 11%
+  Lucid 5 own + Topstep 1 friend   2021-26 $ 17,653/yr (cash $ 2,620) | holdout $ 18,775/yr | start dip worst $ -3,440, 1 in 10 $ -2,669 | 12-month median $ 10,392, losing 8%
+  Lucid 5 own + Topstep 3 friend   2021-26 $ 22,020/yr (cash $ 4,112) | holdout $ 26,766/yr | start dip worst $ -4,596, 1 in 10 $ -4,112 | 12-month median $ 11,920, losing 22%
+  Lucid 5 own + Topstep 5 friend   2021-26 $ 26,386/yr (cash $ 6,280) | holdout $ 34,757/yr | start dip worst $ -6,866, 1 in 10 $ -6,280 | 12-month median $ 14,549, losing 24%

@@ -1244,3 +1244,17 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - At 1.5–2R (Topstep) it is $2.7–2.9K.
 - Whether a different target suits the friend's edge is the friend's call, and would need its own pre-registered test. The
   standing rule here is no strategy-parameter changes.
+
+## 2026-12-01 — Plans after #829 (information; `docs/jx_runs/plan_829_20261201.txt`)
+| Plan, backtest | 2021–26 $/yr | Cash on hand | Holdout $/yr | Worst start dip |
+|---|---|---|---|---|
+| Lucid 5 own (#829) | $15.5K | $2.8K | $14.8K | −$3.0K |
+| + Topstep 1 × friend | $17.7K | $2.6K | $18.8K | −$3.4K |
+| + Topstep 3 × friend | $22.0K | $4.1K | $26.8K | −$4.6K |
+| + Topstep 5 × friend | $26.4K | $6.3K | $34.8K | −$6.9K |
+
+- **Hedge conflicts cost the friend's account:** the anti-hedge filter across Jx's accounts skips 865 of the friend's trades,
+  because they face the other way from the own NY streams at the same moment. So each friend account adds less here than it
+  would alone.
+- **Before adding Topstep accounts, compare** "own streams without NY" + friend at Topstep against these figures. That is a
+  follow-up test, not yet run.
