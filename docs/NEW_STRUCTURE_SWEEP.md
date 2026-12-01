@@ -55,3 +55,13 @@ Jx allows it, the sweep runs when a session is asked to do it.
   - Traders Launch 100K −$29,350.
   So an own strategy with no edge would lose there. Only Goat and Finotive were never priced. Goat bans copying "other
   people" but allows "your own automated strategies", so it could be priced if Jx ever has a strategy of his own. **Parked.**
+
+### 2026-12-01 (evening)
+- **Decibel (Aptos perp DEX):** maker rebates, liquidation rebates and a points programme (third-party).
+  - → Not built. NF40 (2026-12-01) just showed passive maker quoting on zero-fee venues has no edge across days, and points
+    are excluded from verdicts (NF25).
+- **Prop firm changes found (third-party):**
+  - MyFundedFutures suspended 20+ countries (already excluded for Malaysia).
+  - Goat added a 1-step Pro plan (Goat is not open to Malaysian residents).
+  - TradeDay revised its FastPass EOD terms (no automation path; parked).
+  - No change found for Topstep, Lucid or DayTraders. The radar's rule-page watch covers those daily.
