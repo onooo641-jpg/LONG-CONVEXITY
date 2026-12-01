@@ -17,6 +17,14 @@
   registered, so it's information only.
 - **#823** (own strategies at DayTraders, up to 20 accounts): FAIL. Its rules don't pay random trades.
 
+- **What the failure taught (#826, solid because no strategy results are used):**
+  - The firms' rules pay **trades with zero edge** about **$2.7–3.0K per account per year**, positive in 98–100% of
+    simulations, **if the target is 1.25–1.5× the stop** (Lucid 1.25R, Topstep 1.5–2R).
+  - Targets of 0.5R or 3R lose most of it.
+  - So the trade shape matters as much as the strategy.
+  - #824 (own setups at 0.75–1.25R) failed its registered selection. Their 1.0R and 1.25R versions are now in the free daily
+    forward log (#825, #827), judged on new data only.
+
 ## 2. Do these first (only you can)
 1. **Send the support questions** in `docs/SUPPORT_QUESTIONS_20261201.md`, in writing. They decide everything above.
    - Topstep's current rules ban "coordinated trading ... trade the same strategy simultaneously" with other people. **Until
