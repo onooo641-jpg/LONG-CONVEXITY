@@ -33,6 +33,9 @@
   | Lucid 3 own (no NY) + Topstep 5 × friend | $37.1K | $40.7K | $6.8K | −$15.6K |
 
   - Topstep rows need Topstep's OK on the friend's strategy (support question 1), and the friend must not trade it at Topstep.
+  - **#843 correction:** the "Lucid 5 own" part of each row is about 6–11% lower once Lucid's move-to-live event is
+    modelled (about $12–13K/yr instead of $15K). The friend's strategy on Lucid is the other way round: live accounts keep
+    earning, so Plan E's Lucid half stays at about $31K/yr.
 - **Second Lucid set (#835): closed.** Lucid's own page says the 5-funded-account cap counts across all its products.
 - **Extra capacity for your own streams depends on answers only you can get** (all backtest 2021–26, 5 accounts each):
 
