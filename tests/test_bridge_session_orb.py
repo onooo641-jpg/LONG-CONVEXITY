@@ -8,7 +8,7 @@ import pytest
 
 from bridge.journal import Journal
 from bridge.live import LiveEngine
-from bridge.signals import SESSION_ORB, session_minutes
+from bridge.signals import SESSION_ORB, SESSION_ORB_RANGE, session_minutes
 from bridge.topstepx import DryRunBroker
 from ict import data as D
 from strategies.session_orb import SessionORBConfig, generate_orders
@@ -19,8 +19,17 @@ DAYS = ["2023-03-08", "2024-06-12", "2025-10-15"]
 START = {"ASIA": ("-1 day", "19:55"), "LONDON": ("0 days", "02:55"), "NY": ("0 days", "09:25")}
 
 
-def window(day):
+_ES = None
+
+
+def window(day, market="NQ"):
+    global _ES
     edge = pd.Timestamp(day, tz="UTC")
+    if market == "ES":
+        if _ES is None:
+            _ES = D.load_raw("ES_v_0_1m_*.parquet")
+        f = _ES[(_ES.ts >= edge - pd.Timedelta(days=2)) & (_ES.ts < edge + pd.Timedelta(days=1))]
+        return f.reset_index(drop=True)
     f = pd.read_parquet(D.PROCESSED_DIR / "nq_1m.parquet",
                         filters=[("ts", ">=", edge - pd.Timedelta(days=2)), ("ts", "<", edge + pd.Timedelta(days=1))])
     return f.reset_index(drop=True)
@@ -32,8 +41,10 @@ def window(day):
 def test_engine_matches_generator(name, day, tmp_path):
     sess, length = SESSION_ORB[name]
     cutoff, flat = session_minutes(name)
-    conf = dataclasses.replace(cfg(), strategy=name, cutoff_minute=cutoff, flat_minute=flat)
-    f = window(day)
+    es = "_ES_" in name
+    conf = dataclasses.replace(cfg(), strategy=name, cutoff_minute=cutoff, flat_minute=flat,
+                               **({"point_value": 5.0, "market": "ES"} if es else {}))
+    f = window(day, "ES" if es else "NQ")
     j = Journal(tmp_path / "j.jsonl")
     eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf, bars=f[["ts", "open", "high", "low", "close", "volume"]]),
                      journal=j, risk_usd=900.0)
@@ -45,7 +56,9 @@ def test_engine_matches_generator(name, day, tmp_path):
             break
     sent = [(r["key"].split("|")[0], r["entry"], r["stop"], r["target"]) for r in j.read() if r["event"] == "placed"]
     t = D.add_time_columns(f)
-    o = generate_orders(t[t["trading_date"] == pd.Timestamp(day).date()], SessionORBConfig(session=sess, range_minutes=length, target_r=1.25))
+    lo, hi = SESSION_ORB_RANGE.get(name, (20.0, 150.0))
+    o = generate_orders(t[t["trading_date"] == pd.Timestamp(day).date()],
+                        SessionORBConfig(session=sess, range_minutes=length, target_r=1.25, min_range=lo, max_range=hi))
     want = [(pd.Timestamp(r.valid_from).isoformat(), float(r.entry_price), float(r.stop_price), float(r.target_price))
             for r in o.itertuples()]
     assert sent == want
