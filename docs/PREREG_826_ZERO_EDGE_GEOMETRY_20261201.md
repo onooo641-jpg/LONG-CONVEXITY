@@ -71,3 +71,9 @@ uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826
 - At the right shape, the firms pay roughly **$13–15 per zero-edge trade**, almost in proportion to frequency.
 - A one-trade-a-day strategy (up to ~250 trades a year) is the ceiling: about $3.3–3.7K per account per year.
 - Low-frequency setups (turtle_soup, 57 a year) cannot earn much from the structure, however good their shape.
+
+## Addendum B (2026-12-01, before running): commission per trade
+- **Found:** the own setups use 5–7 pt stops, so $900 of risk needs 65–87 micros and $80–110 of commission a trade. The friend's
+  ~17 pt stops need ~26 micros and ~$32 a trade (median, cached trades).
+- **Test:** at each product's best k, the zero-edge study with a flat commission per trade of $15, $30, $50, $80 and $110,
+  replacing the friend's. 200 runs, seed 1. Descriptive.
