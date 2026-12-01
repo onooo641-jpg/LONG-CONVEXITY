@@ -102,3 +102,16 @@ uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826
 - At $1,100 and k 1.25 a winning day is $1,375, 46% of the $3,000 target, so the 40% rule bites. That is part of what is
   measured.
 - 200 runs, seed 1. Descriptive. It informs the risk setting of any future own strategy; #829's streams stay at $900.
+
+### Addendum C result (re-run identical; `docs/jx_runs/zero_edge_826d_20261201.txt`)
+| Risk per trade | LucidFlex 40%, k 1.25 | Topstep, k 1.75 |
+|---|---|---|
+| $500 | $600/yr (86%) | $756/yr (88%) |
+| $700 | $1,332 (98%) | $1,774 (96%) |
+| **$900** | **$2,839 (100%)** | $3,043 (100%) |
+| $1,100 | $2,681 (100%) | **$3,332** (100%) |
+
+**Reading:**
+- Small risk loses most of the subsidy: evaluations pass slowly and monthly costs pile up.
+- $900 (45% of the $2,000 loss limit) is about the best at Lucid. Above that, the 40% rule starts to bite.
+- At Topstep $1,100 is slightly better. #829's streams and the friend's strategy stay at $900.

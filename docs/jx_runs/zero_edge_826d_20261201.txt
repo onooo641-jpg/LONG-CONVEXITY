@@ -1,0 +1,14 @@
+#826 addendum C: zero-edge payout vs risk per trade (friend's 2,185 dates; commission $30 x risk/900)
+
+LucidFlex 50K, 40% rule, k = 1.25
+   risk $  500: median $   6,497 ($   600/yr) | positive  86% | 10th pct $  -1,264
+   risk $  700: median $  14,427 ($ 1,332/yr) | positive  98% | 10th pct $   3,198
+   risk $  900: median $  30,744 ($ 2,839/yr) | positive 100% | 10th pct $  16,857
+   risk $1,100: median $  29,034 ($ 2,681/yr) | positive 100% | 10th pct $  13,906
+
+Topstep 50K Consistency, k = 1.75
+   risk $  500: median $   8,187 ($   756/yr) | positive  88% | 10th pct $    -467
+   risk $  700: median $  19,208 ($ 1,774/yr) | positive  96% | 10th pct $   4,477
+   risk $  900: median $  32,951 ($ 3,043/yr) | positive 100% | 10th pct $  13,758
+   risk $1,100: median $  36,088 ($ 3,332/yr) | positive 100% | 10th pct $  14,978
+
