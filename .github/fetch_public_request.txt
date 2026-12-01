@@ -1,2 +1,2 @@
-# help-centre sitemaps again: DayTraders articles were filtered out (fixed); needed for its call-to-live rule (#836/#841)
-uhelpsitemaps
+# DayTraders + TTP help centres by crawling (their sitemaps are 404): call-to-live rules for #836/#837/#841
+uhelpcrawl

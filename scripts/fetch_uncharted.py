@@ -6539,3 +6539,33 @@ def job_uhelpsitemaps():
         time.sleep(0.25)
     (OUT / "help_sitemaps.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote help_sitemaps.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)
+
+
+def job_uhelpcrawl():
+    """DayTraders and TTP help centres have no sitemap (404): crawl from each home page, following only article and
+    collection links on the same site (public pages, plain GETs, 0.3 s apart, at most 250 pages per site)."""
+    import gzip
+    from urllib.parse import urljoin
+    sites = {"daytraders": ("https://daytraders.com/help/", re.compile(r"^https://daytraders\.com/help/(articles|collections)/")),
+             "tradingpit": ("https://support.thetradingpit.com/en/",
+                            re.compile(r"^https://support\.thetradingpit\.com/en/(articles|collections)/"))}
+    out = {}
+    for name, (home, keep) in sites.items():
+        queue, seen, n = [home], {home}, 0
+        while queue and n < 250:
+            u = queue.pop(0)
+            st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+            html = d if isinstance(d, str) else ""
+            n += 1
+            if "/articles/" in u:
+                out[u] = {"status": st, "text": _text(html)[:40000]}
+            for h in re.findall(r'href="([^"#?]+)', html):
+                v = urljoin(u, h)
+                if keep.match(v) and v not in seen:
+                    seen.add(v)
+                    queue.append(v)
+            time.sleep(0.3)
+        print(f"  {name}: fetched {n} pages, {sum(1 for k in out if name in k.replace('thetradingpit', 'tradingpit'))} articles",
+              flush=True)
+    (OUT / "help_crawl.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote help_crawl.json.gz: {len(out)} articles", flush=True)
