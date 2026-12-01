@@ -29,7 +29,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
    - (a) Are fully automated strategies (a bot placing orders through NinjaTrader) allowed on evaluation and PA accounts?
    - (b) Is Malaysia on its restricted-countries list?
    - (c) Is a strategy written by another person allowed?
-   - If (a) and (b) are yes, tell Claude: the pricing model is ready.
+   - If (a) and (b) are yes, tell Claude: it can be priced the same day with `backtest/recycle.py` once its rules page is in hand.
 
 ## Take Profit Trader (takeprofittrader.com)
 8. Its homepage (2026-12-01) lists EOD plans with "Copy Trading Allowed". Our list marks it as banning full bots (third-party
