@@ -33,9 +33,15 @@
 - **Possible second set of 5 (#835, PASS on its own checks):** the same streams on **LucidDaily** at 1.5R.
   - $12.7K/yr on their own; **10 accounts together $27.6K/yr (holdout $25.5K) on about $6.5K cash.**
   - Only if Lucid counts the 5-account cap per product (support question 9).
-- **More capacity at DayTraders (#836):** the same streams on **DayTraders EOD 50K** (up to 20 accounts) work only if the
-  evaluation costs about **$99**. At $199 they don't.
-  - Please look up the EOD 50K price at checkout (support question 10).
+- **Extra capacity for your own streams depends on answers only you can get** (all backtest 2021–26, 5 accounts each):
+
+  | If… (support question) | Then | $/yr added |
+  |---|---|---|
+  | Lucid's 5-account cap is per product (Q9) | LucidDaily 5 accounts at 1.5R (#835) | +$12.7K |
+  | DayTraders EOD 50K costs ≤ ~$99 (Q10) | DayTraders 5 accounts (#836) | +$8.1K (up to 20 accounts allowed) |
+  | TTP Prime's drawdown is end-of-day only (Q11; TTP is on the SC alert list) | TTP 5 accounts (#837) | +$12.1K |
+
+  - Each "no" closes that line. Lucid alone (#829) stands without any of them.
 - **PC schedule** (Malaysia time, winter): Asia 08:55–14:30, London 15:55–21:30, New York 22:25–04:55.
   - Steps: `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
 
