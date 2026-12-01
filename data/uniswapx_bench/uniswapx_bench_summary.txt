@@ -1,10 +1,10 @@
-UniswapX multi-source quoter benchmark (Arbitrum) - written 2026-11-30 22:20:23 UTC
-hours 33.00; orders seen 143; filled 143; filled with a quote 143; polls 160
-competitive share: budget (best of sources <= 350 ms) 72.0% vs Kyber-only 68.5%
-median gap vs winner: budget 4.4 bps, Kyber-only 4.1 bps
-budget-quote latency p50 227 ms, p95 269 ms; polls with a budget quote 98.8%
-budget wins by source: {'paraswap': 39, 'kyber': 64}
-per-source answers: kyber ok 160 (median 245 ms), err 0; odos ok 0 (median nan ms), err 160; paraswap ok 137 (median 61 ms), err 23; openocean ok 101 (median 610 ms), err 59
+UniswapX multi-source quoter benchmark (Arbitrum) - written 2026-12-01 03:51:29 UTC
+hours 38.50; orders seen 159; filled 159; filled with a quote 159; polls 178
+competitive share: budget (best of sources <= 350 ms) 70.4% vs Kyber-only 66.7%
+median gap vs winner: budget 3.5 bps, Kyber-only 3.4 bps
+budget-quote latency p50 227 ms, p95 269 ms; polls with a budget quote 98.9%
+budget wins by source: {'paraswap': 44, 'kyber': 68}
+per-source answers: kyber ok 178 (median 244 ms), err 0; odos ok 0 (median nan ms), err 178; paraswap ok 155 (median 70 ms), err 23; openocean ok 116 (median 599 ms), err 62
 per-source first errors: kyber: -; odos: HTTP 530 {"type":"https://developers.cloudflare.com/support/troubleshooting/http; paraswap: TimeoutError; openocean: None
-paper profit (budget, competitive orders) annualised $324,909/yr; volume measured $1,127,369
-VERDICT not yet (143 < 150 filled orders with a quote)
+paper profit (budget, competitive orders) annualised $284,543/yr; volume measured $1,207,111
+VERDICT FAST, NOT BETTER
