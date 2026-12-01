@@ -183,3 +183,10 @@ uv run python -m scripts.cashplan_20261130 --rule522 | tee docs/jx_runs/cashplan
 ```
 uv run python -m scripts.durability_520_20261201 | tee docs/jx_runs/durability_520_20261201.txt
 ```
+
+## Result v3c (2026-12-01): #520 NOT durable → Paradex #636 demoted too
+- **HL, per fill:** 2024 +8.31%, 2025 +5.04%, 2026 +2.66%. No bad year, but the dollars shrink: $12.7K, $6.9K, $3.4K.
+- **Binance, per fill:** 2020 +3.75%, 2021 +9.15%, **2022 −3.04% (507 fills)**, 2023 +1.92%, 2024 +7.13%, 2025 +1.39%,
+  2026 +0.78%. Pot-weighted 2025 −$3.9K and 2026 −$14.4K.
+- **Verdict by the registered rule: NOT DURABLE.** Every own-capital wick-bid edge (#529, #522, #520 / #636) is now forward
+  test only.

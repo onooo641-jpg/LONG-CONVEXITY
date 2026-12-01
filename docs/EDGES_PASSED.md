@@ -13,6 +13,7 @@
 > - Start risk on the Binance path: 1 in 10 −$25K, worst −$36K on a $15K pot; 26% of 12-month starts lose.
 > - The old "every era" durability came from the look-ahead merge.
 > - **Section A's #529 rows are therefore forward-test only (like section B). Do not put money in on these figures.**
+> - **#636 Paradex (#520 rule) also fails durability** (Binance 2022 −3.04%/fill; v3c). All of section A is forward-test only.
 
 **"Passed" means:** an edge passed a pre-registered backtest, held on data it had never seen, and survived the robustness checks
 (harsh fills, minute-level fill reality, capacity, venue order limits).

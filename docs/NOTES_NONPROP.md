@@ -813,3 +813,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   what is left is prop (Topstep, Lucid) and the approval/event-gated roles (UniswapX, CoW, NF43).
 - **Outputs:** `docs/jx_runs/start_risk_529_522only_20261201.txt`, `docs/jx_runs/cashplan_522only_20261201.txt`,
   `docs/jx_runs/decompose_529_20261201.txt`; each re-run identical.
+
+## 2026-12-01 — #520 (Paradex #636) also NOT durable (v3c)
+- **Binance, by year:** 2022 −3.04%/fill over 507 fills; 2025 −$3.9K and 2026 −$14.4K pot-weighted.
+- **HL, by year:** positive, but shrinking: $12.7K, $6.9K, $3.4K.
+- **Result:** every own-capital wick-bid edge is now forward test only. `docs/jx_runs/durability_520_20261201.txt`
+  (re-run identical).
