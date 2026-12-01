@@ -17,7 +17,7 @@ from strategies.ltf_sweep import LTFSweepConfig, generate_orders
 LIVE_CONFIG = LTFSweepConfig(min_session_bars=0)
 OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_reversal")   # ote_retracement repaints (#822 replay gate)
 #: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.
-VARIANTS = tuple(f"{n}@1.0" for n in OWN)
+VARIANTS = tuple(f"{n}@{r}" for r in ("1.0", "1.25") for n in OWN)   # 1.25R: #827 (shape from #826)
 STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).

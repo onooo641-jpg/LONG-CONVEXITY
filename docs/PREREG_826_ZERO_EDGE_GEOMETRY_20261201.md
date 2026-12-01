@@ -27,3 +27,27 @@ is recorded as the design rule for own strategies.
 ```
 uv run python -m scripts.zero_edge_826_20261201 | tee docs/jx_runs/zero_edge_826_20261201.txt
 ```
+
+## Result (2026-12-01; re-run identical; `docs/jx_runs/zero_edge_826_20261201.txt`)
+| Product | Best k | Median, 2016–26 (per year) | Share positive | k = 1.0 | k = 2.0 |
+|---|---|---|---|---|---|
+| LucidFlex 50K, 40% rule | **1.25** | $29,423 ($2,717) | 100% | $23,184 | $14,934 |
+| LucidFlex 50K, 50% add-on | **1.5** | $31,768 ($2,933) | 100% | $23,184 | $24,164 |
+| Topstep 50K Consistency | **1.5–2.0** | $29,649 ($2,738) | 98–100% | $20,415 | $29,649 |
+| LucidDaily $85.40 | **1.5** | $32,314 ($2,984) | 100% | $19,334 | $26,193 |
+
+**Reading:**
+- With ~200 trades a year, the firms' rules pay **about $2.1–3.0K per account per year to trades with no edge at all**, if
+  the target is 1.25–1.5× the stop.
+- Small targets (0.5R) and big ones (3R) lose most of it. That is why #822's 2R setups failed Lucid's 40% rule.
+- **Design rule for any own strategy:**
+  - Lucid: 1.25R (40% rule), or 1.5R with the add-on.
+  - Topstep: 1.5–2R.
+  - Frequency near 200 trades a year.
+- A strategy with a real edge adds to this; the friend's NQ model makes about $3.7K/yr per LucidFlex account.
+
+## #827 (forward-only, registered 2026-12-01 before any forward data)
+- The 5 own setups with a **1.25R** target are added to the daily forward log next to #825's 1.0R. The shape was chosen by
+  #826 (the firm's rules), not by any setup's history.
+- Judged as #825: from 2026-12-02 on, at the first check after 40 forward trades per setup. Pass needs mean net per trade > $0
+  and a net-positive LucidFlex (40% rule) recycle path, for ≥ 3 setups.

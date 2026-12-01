@@ -1,0 +1,42 @@
+#826 zero-edge trade shapes on the friend's 2185 trade dates, 2016-01..2026-10 (200 runs, seed 1)
+
+LucidFlex 50K, 40% rule
+   k  0.5: median $   6,667 ($   616/yr) | positive  90% | 10th pct $     319
+   k 0.75: median $  14,239 ($ 1,315/yr) | positive  98% | 10th pct $   5,848
+   k  1.0: median $  23,184 ($ 2,141/yr) | positive  99% | 10th pct $  11,873
+   k 1.25: median $  29,423 ($ 2,717/yr) | positive 100% | 10th pct $  14,295
+   k  1.5: median $  26,543 ($ 2,451/yr) | positive  99% | 10th pct $  11,954
+   k  2.0: median $  14,934 ($ 1,379/yr) | positive  90% | 10th pct $    -114
+   k  3.0: median $   2,786 ($   257/yr) | positive  64% | 10th pct $  -7,986
+   best shape: k = 1.25 (median $29,423)
+
+LucidFlex 50K, 50% add-on
+   k  0.5: median $   6,667 ($   616/yr) | positive  90% | 10th pct $     319
+   k 0.75: median $  14,239 ($ 1,315/yr) | positive  98% | 10th pct $   5,848
+   k  1.0: median $  23,184 ($ 2,141/yr) | positive  99% | 10th pct $  11,873
+   k 1.25: median $  29,423 ($ 2,717/yr) | positive 100% | 10th pct $  14,295
+   k  1.5: median $  31,768 ($ 2,933/yr) | positive 100% | 10th pct $  16,537
+   k  2.0: median $  24,164 ($ 2,231/yr) | positive  98% | 10th pct $   7,549
+   k  3.0: median $   8,042 ($   743/yr) | positive  80% | 10th pct $  -4,912
+   best shape: k = 1.5 (median $31,768)
+
+Topstep 50K Consistency
+   k  0.5: median $   6,067 ($   560/yr) | positive  86% | 10th pct $    -755
+   k 0.75: median $  12,874 ($ 1,189/yr) | positive  96% | 10th pct $   4,415
+   k  1.0: median $  20,415 ($ 1,885/yr) | positive 100% | 10th pct $   7,946
+   k 1.25: median $  25,391 ($ 2,345/yr) | positive 100% | 10th pct $   9,665
+   k  1.5: median $  29,458 ($ 2,720/yr) | positive 100% | 10th pct $  13,494
+   k  2.0: median $  29,649 ($ 2,738/yr) | positive  98% | 10th pct $  10,930
+   k  3.0: median $  12,997 ($ 1,200/yr) | positive  84% | 10th pct $  -1,869
+   best shape: k = 2.0 (median $29,649)
+
+LucidDaily $85.40
+   k  0.5: median $   3,533 ($   326/yr) | positive  68% | 10th pct $  -4,304
+   k 0.75: median $   9,954 ($   919/yr) | positive  91% | 10th pct $     358
+   k  1.0: median $  19,334 ($ 1,785/yr) | positive  96% | 10th pct $   5,371
+   k 1.25: median $  28,146 ($ 2,599/yr) | positive 100% | 10th pct $  12,070
+   k  1.5: median $  32,314 ($ 2,984/yr) | positive 100% | 10th pct $  13,687
+   k  2.0: median $  26,193 ($ 2,419/yr) | positive  96% | 10th pct $   6,834
+   k  3.0: median $  18,569 ($ 1,715/yr) | positive  90% | 10th pct $     484
+   best shape: k = 1.5 (median $32,314)
+
