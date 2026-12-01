@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 
 from ict import data as D
-from strategies.session_orb import SESSIONS, SessionORBConfig, generate_orders
+from strategies.session_orb import ALL_SESSIONS as SESSIONS, SessionORBConfig, generate_orders
 
 N_DAYS, SEED = 60, 1
 _DF = None

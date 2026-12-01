@@ -33,3 +33,10 @@ If #833 fails, P5 stays.
 ```
 uv run python -m scripts.new_windows_833_20261201 | tee docs/jx_runs/new_windows_833_20261201.txt
 ```
+
+## Result (2026-12-01; re-run identical; `docs/jx_runs/new_windows_833_20261201.txt`): FAIL; P5 stays
+- **The new windows are quiet.** GLOBEX and PREMKT ranges rarely reach the 20-point (NQ) or 8-point (ES) minimum, so they trade
+  only 28–73 times a year, and SEARCH real is negative for every one of them.
+- **With one stream per window,** only 3 accounts are filled: $6,946/yr against P5's $14,951.
+- **Conclusion:** for Jx's own strategies at Lucid, #829's P5 (5 streams in 3 sessions) is the best found. Its simultaneous
+  NQ/ES pairs cost less than the quiet windows give.

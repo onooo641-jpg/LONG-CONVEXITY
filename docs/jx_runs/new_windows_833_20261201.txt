@@ -1,0 +1,22 @@
+#833 GLOBEX (18:00-19:55) and PREMKT (08:30-09:25) windows, NQ/ES, LucidFlex 40% rule, 1.25R
+
+  P5  NQ  ASIA   30m   92/yr | SEAR real $   3,422 flip $  1,002 | VALI real $   8,210 flip $  3,269 | HOLD real $   3,608 flip $  5,298
+  P5  NQ  LONDON 30m  129/yr | SEAR real $   3,049 flip $  2,419 | VALI real $  17,012 flip $  7,869 | HOLD real $  -1,146 flip $  9,099
+  P5  NQ  NY     15m  178/yr | SEAR real $   2,044 flip $ 10,694 | VALI real $  15,912 flip $ 11,717 | HOLD real $  16,818 flip $  9,312
+  P5  ES  NY     15m  145/yr | SEAR real $  16,578 flip $  5,770 | VALI real $   9,062 flip $ 10,044 | HOLD real $  15,958 flip $ 10,497
+  P5  ES  LONDON 30m   80/yr | SEAR real $   6,708 flip $  1,280 | VALI real $    -945 flip $  3,181 | HOLD real $   5,537 flip $  3,685
+  new NQ  GLOBEX 15m   63/yr | SEAR real $    -801 flip $     41 | VALI real $  -1,361 flip $    294 | HOLD real $  -1,442 flip $  1,821
+  new NQ  GLOBEX 30m   48/yr | SEAR real $    -480 flip $   -480 | VALI real $     535 flip $     65 | HOLD real $    -802 flip $    -13
+  new NQ  PREMKT 15m   73/yr | SEAR real $    -560 flip $   -480 | VALI real $    -155 flip $    100 | HOLD real $   1,536 flip $  1,106
+  new ES  GLOBEX 15m   33/yr | SEAR real $    -801 flip $   -401 | VALI real $    -722 flip $   -402 | HOLD real $     699 flip $     74
+  new ES  GLOBEX 30m   28/yr | SEAR real $    -480 flip $   -401 | VALI real $    -562 flip $   -401 | HOLD real $    -640 flip $   -481
+  new ES  PREMKT 15m   40/yr | SEAR real $    -320 flip $   -320 | VALI real $    -721 flip $   -482 | HOLD real $    -802 flip $   -274
+
+SELECTED (one per window, by SEARCH real): ES NY 15m, ES LONDON 30m, NQ ASIA 30m
+anti-hedge skipped ES:NY:15 0, ES:LONDON:30 0, NQ:ASIA:30 0
+  JUDGED   $  6,946/yr | cash on hand $  3,446  (P5 $14,951/yr)
+  HOLDOUT  $  8,884/yr | cash on hand $  1,842  (P5 $14,875/yr)
+new streams needing the replay gate: none
+
+PASS checks (replay gate separate): >= P5 + $2K NO, holdout > P5 NO, cash <= $10K yes, validate flip > 0 (new) yes
+VERDICT #833 FAIL (keep P5)

@@ -25,6 +25,10 @@ from .base import ORDER_SCHEMA, day_groups, minute_cutoff, one_trade_per_day
 SESSIONS = {"ASIA": (20 * 60, 22 * 60 + 30, 1 * 60 + 30),
             "LONDON": (3 * 60, 5 * 60 + 30, 8 * 60 + 30),
             "NY": (9 * 60 + 30, 12 * 60, 15 * 60 + 55)}
+#: #833 windows that overlap no other session. Kept apart so code looping over SESSIONS (#828, #829, #832) is unchanged.
+EXTRA_SESSIONS = {"GLOBEX": (18 * 60, 19 * 60, 19 * 60 + 55),
+                  "PREMKT": (8 * 60 + 30, 9 * 60 + 10, 9 * 60 + 25)}
+ALL_SESSIONS = {**SESSIONS, **EXTRA_SESSIONS}
 ONE_MIN = pd.Timedelta(minutes=1)
 
 
@@ -44,7 +48,7 @@ def name(config: SessionORBConfig) -> str:
 def generate_orders(df1m: pd.DataFrame, config: SessionORBConfig | None = None) -> pd.DataFrame:
     """At most one order per trading day for the configured session (1-minute bars with time columns)."""
     config = config or SessionORBConfig()
-    open_m, deadline_m, flat_m = SESSIONS[config.session]
+    open_m, deadline_m, flat_m = ALL_SESSIONS[config.session]
     span = pd.Timedelta(minutes=config.range_minutes)
     rows = []
     for _, day in day_groups(df1m).items():
