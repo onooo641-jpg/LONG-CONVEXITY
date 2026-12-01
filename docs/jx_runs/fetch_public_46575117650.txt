@@ -1,0 +1,13 @@
+=== unf58roundup
+  "rounded up to the nearest whole share" "merger" 8-K: 2036 hits
+  "rounded up to the nearest whole share" "merger" S-4: 1279 hits
+  "rounded up to the nearest whole share" "merger" 424B3: 821 hits
+  "rounded up to the nearest whole share" "merger" 10-12B: 98 hits
+  "rounded up to the nearest whole share" "distribut 8-K: 2092 hits
+  "rounded up to the nearest whole share" "distribut S-4: 1279 hits
+  "rounded up to the nearest whole share" "distribut 424B3: 846 hits
+  "rounded up to the nearest whole share" "distribut 10-12B: 132 hits
+  wrote nf58_roundup_filings.parquet: 4888 rows
+  wrote nf58_roundup_snips.json.gz: 4694 docs
+  wrote nf58_roundup_diag.json: 2904 bytes
+=== unf58roundup done in 3750s  ok 0 fail 0
