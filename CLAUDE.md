@@ -10,6 +10,12 @@ strategy, plus a search for other structural edges. README.md explains the busin
 - No strategy-parameter changes (mechanical fixes are fine). Do not reinstate the 11:00 cutoff.
 - **Pre-register every test before running it**: write `docs/PREREG_<NAME>_<YYYYMMDD>.md`
   (question, data, exact rule, costs, pass criteria), commit and push it, then run.
+- **No pass without an executable replay (rule added 2026-12-01 after #529).** Before any idea is called PASS, run it through a
+  day-by-day (or tick-by-tick) program that sees only what was knowable at each decision. Score the program's own trades, not a
+  formula over the whole history. Every pre-registration lists, for each decision (enter, size, exit, select, merge, de-duplicate),
+  the time its inputs become known. Banned: dropping, merging or choosing trades by an outcome later in the same day or period
+  (#529's #389/#522 merge), and selecting events by something that appeared after the commitment (NF43's later hyperps).
+  Robustness checks must run on the executable book, not on a shared helper that could carry the bug.
 - **Staged tests (kill early, never pass early).** Pre-register stages from cheapest to most expensive:
   Stage 0 desk check (rules, bot policy, Malaysia access, five-part filter: minutes); Stage 1 pilot on the
   cheapest small slice of data (e.g. 2 months, 2 chains) with a KILL-ONLY threshold set loose enough that a
