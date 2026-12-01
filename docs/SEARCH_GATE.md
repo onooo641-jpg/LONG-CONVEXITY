@@ -32,3 +32,7 @@ a time, and each is built fully (probe → pre-registration → scorer with test
 | 2026-12-01 | #815 history | G6 n | HIP-3 pre-IPO perps (`data/public/gate815_markets.json`): 2 US IPOs so far (SpaceX, Cerebras); the rest are China/HK listings | n=2: descriptive only; access (G2) decides whether a forward test is worth it |
 | 2026-12-01 | #815 | G2 access (final) | Jx: not a Sophisticated Investor; no IBKR US-IPO access | closed |
 | 2026-12-01 | #814, #810, #811 | G6 data (final) | Jx declines a data account (Tiingo or paid) | parked |
+| 2026-12-01 | near-miss #537/#540 (new-perp fade/bleed shorts) | G5 durability | pre-2025 listings −7.70% (t −2.07) / −0.29%; only 2025–26 positive (+3.37% / +7.18%): a regime, and a time-split search would have negative search years | none (regime) |
+| 2026-12-01 | near-miss #447 (Pendle PT dislocations) | G4 ROI | ~1.2%/event × ~10/yr ≈ 12%/yr < 50% | — |
+| 2026-12-01 | near-miss #626/#627 (Bittensor subnet momentum) | G5 durability | a directional momentum bet; 3 subnets = 87% of profit | forward N16 only |
+| 2026-12-01 | near-miss #462 (recurring-buy calendar variant) | G5 durability | its confirmation #493 decayed (+2.4% → −0.1%) | — |

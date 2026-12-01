@@ -905,3 +905,9 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - **Fails** the registered ROI (2% on peak capital) and concentration (top deal 35%) conditions, because of WTM's price.
 - **#804b** (the $5K cap) is the live forward test.
 - **Near-miss search queue:** #537/#540 new-perp fade shorts next, then #447, #455, #626/#627, #531, #462.
+
+## 2026-12-01 — near-miss queue after the gate
+- **Desk-failed:** #537/#540 (a 2025–26 regime only), #447 (ROI about 12%/yr), #626/#627 (directional and concentrated), #462
+  (decayed).
+- **Left for time-split searches:** #455 (mid-month 401(k) flow, futures; out of sample t 2.35, about $3.2K/yr) and #531
+  (natural-gas winter premium, t 1.25).
