@@ -64,11 +64,21 @@ def report(lab, g, col, lo, hi, bad_n):
 
 
 # ---- #805 reverse-split round-up ------------------------------------------------------------------------------------
+def later_factor(spl, ticker, day):
+    """Product of den/num over every split of `ticker` after `day`: adjusted(t) = unadjusted(t) x this factor."""
+    x = spl[(spl["ticker"] == ticker) & (spl["day"] > day)]
+    return float(np.prod(x["den"] / x["num"])) if len(x) else 1.0
+
+
 def rsplit():
     f = pd.read_parquet(WK.PUB / "nf58_rsplit_filings.parquet")
     px = _px("nf58_rsplit_px.parquet")
     sp = pd.read_parquet(WK.PUB / "nf58_rsplit_splits.parquet")
     sp["day"] = pd.to_datetime(sp["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
+    alls = WK.PUB / "nf58_rsplit_splits_all.parquet"
+    spa = pd.read_parquet(alls) if alls.exists() else None
+    if spa is not None:
+        spa["day"] = pd.to_datetime(spa["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
     f["fd"] = pd.to_datetime(f["file_date"])
     first = f[f["ticker"].notna()].sort_values(["ticker", "fd"]).copy()
     first["gap"] = first.groupby("ticker")["fd"].diff().dt.days.fillna(999)
@@ -87,17 +97,24 @@ def rsplit():
         if len(pre) < 2 or post.empty:   # need day-1 at least 2 trading days before the split
             why["no entry 2 days before / no post price"] = why.get("no entry 2 days before / no post price", 0) + 1
             continue
-        buy = float(pre["c"].iloc[0]) / ratio     # Yahoo history is split-adjusted: unadjusted = adjusted / ratio
-        sell = float(post["c"].iloc[0])
-        out.append({"file_date": r.fd, "ticker": r.ticker, "ratio": ratio, "buy": buy, "sell": sell, "d1": pre["day"].iloc[0], "sd": sd,
+        d1, dp = pre["day"].iloc[0], post["day"].iloc[0]
+        if spa is not None:   # undo every later split (data fix): unadjusted = adjusted / product of later den/num
+            buy = float(pre["c"].iloc[0]) / later_factor(spa, r.ticker, d1)
+            sell = float(post["c"].iloc[0]) / later_factor(spa, r.ticker, dp)
+        else:
+            buy, sell = float(pre["c"].iloc[0]) / ratio, float(post["c"].iloc[0])
+        if not (0 < buy and sell / buy < 5 * ratio):   # guard: received value cannot exceed ~ratio x the buy price
+            why["unadjusting inconsistent"] = why.get("unadjusting inconsistent", 0) + 1
+            continue
+        out.append({"file_date": r.fd, "ticker": r.ticker, "ratio": ratio, "buy": buy, "sell": sell, "d1": d1, "sd": sd,
                     "up": sell - buy - COMM, "cash": sell / ratio - buy - COMM})
     d = pd.DataFrame(out)
     print(f"#805 reverse-split round-up: {f['adsh'].nunique()} filings, {first['ticker'].nunique()} tickers with a first filing; "
-          f"scored {len(d)}; dropped {why}")
+          f"scored {len(d)}; dropped {why}; full split history {'used' if spa is not None else 'MISSING (figures unreliable)'}")
     if d.empty:
         print("VERDICT #805 inconclusive (no events)")
         return
-    print(f"   median ratio 1-for-{d['ratio'].median():.0f}; median buy price ${d['buy'].median():.2f}")
+    print(f"   median ratio 1-for-{d['ratio'].median():.0f}; median buy price ${d['buy'].median():.2f}; median value received ${d['sell'].median():.2f}")
     report("Stage 1 2024-01..2026-10, rounded up", d, "up", "2024-01-01", "2026-10-31", 10)
     report("Stage 1 if cash in lieu instead", d, "cash", "2024-01-01", "2026-10-31", 10)
     s1 = d[d["file_date"] >= "2024-01-01"]
@@ -128,9 +145,15 @@ def cash_terms(snips):
 
 
 def cashout():
-    f = pd.read_parquet(WK.PUB / "nf58_cashout_filings.parquet")
-    sn = json.loads(gzip.decompress((WK.PUB / "nf58_cashout_snips.json.gz").read_bytes()))
-    px = _px("nf58_cashout_px.parquet")
+    v = "cashout2" if (WK.PUB / "nf58_cashout2_filings.parquet").exists() else "cashout"   # data fix: simpler 13E-3 query
+    f = pd.read_parquet(WK.PUB / f"nf58_{v}_filings.parquet")
+    sn = json.loads(gzip.decompress((WK.PUB / f"nf58_{v}_snips.json.gz").read_bytes()))
+    px = pd.read_parquet(WK.PUB / f"nf58_{v}_px.parquet")
+    if px.empty or "t" not in px:
+        print(f"\n#810 going-private cash-outs ({v}): no price data")
+        print("VERDICT #810 inconclusive (no prices)")
+        return
+    px["day"] = pd.to_datetime(px["t"], unit="s", utc=True).dt.tz_convert(NY).dt.normalize().dt.tz_localize(None)
     f["fd"] = pd.to_datetime(f["file_date"])
     gp = f[f["form"].str.startswith("SC 13E3")]
     out, why = [], {}
