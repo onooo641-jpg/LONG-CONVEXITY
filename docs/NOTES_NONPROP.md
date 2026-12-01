@@ -841,3 +841,13 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   a year.
 - **UniswapX / CoW:** no selection of this kind. The UniswapX benchmark scores every filled order live, and CoW payouts are
   recorded rewards. The known UniswapX caveat stays: we quote after the real auction.
+
+## 2026-12-01 — search target set by Jx
+- **Target:** about **$10K/yr** from global (non-Malaysia-market) own-capital edges, one edge or several combined. It replaces
+  the wick family, whose executable figure was about $9.8K and falling.
+- **Running now (NF58):**
+  - #804 US odd-lot tender offers;
+  - #805 reverse-split round-up;
+  - #810 going-private odd-lot cash-outs.
+  - All are pre-registered with decision-time tables and scored as one real account (CLAUDE.md rule of 2026-12-01).
+- **Queued:** US closed-end fund tender offers at % of NAV; German squeeze-out compensation.
