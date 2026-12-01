@@ -46,3 +46,12 @@ Jx allows it, the sweep runs when a session is asked to do it.
     promo watch fetches topstep.com daily, so a launch shows up there.
 - **Goat Funded Futures** also lists "Perps" and "Predictions" products (60% off, code CYBERMONDAY60, on its homepage
   2026-12-01). Not usable: it bans strategies shared with another person (prop search 4).
+- **Idea checked: run a simple strategy Jx writes himself at firms that ban shared strategies.** Coin flips show the payout
+  comes from the rules, and an own strategy would avoid the shared-strategy bans. But those firms' rules don't pay coin flips
+  (prop search 2, `docs/jx_runs/prop_search2_20261126.txt`, real-time model):
+  - Tradeify Select Flex −$7,291;
+  - Blueberry Ascent −$14,638;
+  - Bulenox Momentum −$22,653;
+  - Traders Launch 100K −$29,350.
+  So an own strategy with no edge would lose there. Only Goat and Finotive were never priced. Goat bans copying "other
+  people" but allows "your own automated strategies", so it could be priced if Jx ever has a strategy of his own. **Parked.**
