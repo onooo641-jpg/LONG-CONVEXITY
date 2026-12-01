@@ -1,0 +1,45 @@
+# #822 forward paper log (docs/PREREG_822_OWN_STRATEGY_PORTFOLIO_20261201.md addendum B): the live engine, run on the day's
+# NQ 1-minute bars from Yahoo (free, no key), for the friend's model and the 5 own strategies. Nothing is sent to any broker.
+name: forward-822
+
+on:
+  schedule:
+    - cron: "41 22 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [scripts/forward_822.py, .github/workflows/forward_822.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forward-822
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Forward log
+        run: |
+          mkdir -p docs/jx_runs data/forward
+          uv run python scripts/forward_822.py 2>&1 | tee -a docs/jx_runs/forward_822.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/forward docs/jx_runs/forward_822.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "forward 822: run ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done

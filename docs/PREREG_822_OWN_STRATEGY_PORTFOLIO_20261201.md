@@ -121,3 +121,19 @@ registered P-own checks are re-run without it. #822 stays PASS only if they stil
 - The own portfolio is Jx's alone. It avoids every shared-strategy and coordination clause, and Lucid's 5-account cap means
   it does not stack on top of the friend's strategy at Lucid: **it is the fallback if Lucid says no.**
 - Next: a forward dry run of the 5 engines on the CrossTrade practice account (sim) before money.
+
+## Addendum B (2026-12-01): forward paper log, before any money
+- **What runs:** `scripts/forward_822.py` daily via `.github/workflows/forward_822.yml`, after the close (22:41 UTC, weekdays).
+  - Fetches Yahoo NQ=F 1-minute bars for the last 7 days.
+  - Runs the **live engine** minute by minute through the latest complete session, for the friend's model and the 5 own
+    strategies, on a dry-run broker.
+  - Logs to `data/forward/own822_log.csv`: what was sent; whether it equals the whole-day generator (live repaint check); and a
+    paper fill at $900 risk.
+- **Before the first real Lucid account, all of these must hold:**
+  - 20 logged sessions;
+  - every model "same" on every day;
+  - no session with a fetch or engine error left unexplained.
+- Forward P&L is reported, not judged: 20 sessions is too few to judge an account-level prop result.
+- **Known live constraint:** two own models can want opposite sides at the same moment (on 27 Nov, ob_retest bought while
+  sfp_reversal sold). The forward log scores each model alone; live, the hedge registry blocks the later one, as the backtest's
+  anti-hedge filter does.
