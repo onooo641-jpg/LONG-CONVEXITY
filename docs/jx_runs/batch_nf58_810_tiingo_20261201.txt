@@ -1,0 +1,17 @@
+
+#810 going-private cash-outs: 85 companies with a 13E-3; scored 7; dropped {'terms not parsed': 61, 'no ticker/price': 16, 'skip: day-1 close >= cash price': 1}
+   abandoned 0 of 7; median capital $150; median premium +28.5%
+   all scored deals (for hand checking):
+      2015-01-21 tiingo  cash $0.5 (<200 sh) day-1 $0.25 x199 P&L $+48
+      2016-01-22 tiingo  cash $0.73 (<250 sh) day-1 $0.60 x249 P&L $+30
+      2016-09-19 tiingo  cash $2.6645 (<1000 sh) day-1 $2.50 x999 P&L $+162
+      2019-05-16 tiingo  cash $1.15 (<8000 sh) day-1 $1.07 x4672 P&L $+372
+      2020-05-07 tiingo  cash $0.03 (<2000 sh) day-1 $0.02 x1999 P&L $+11
+      2020-12-28 tiingo  cash $3.06 (<3000 sh) day-1 $2.03 x2463 P&L $+2,535
+      2025-10-20 tiingo  cash $0.02 (<10000 sh) day-1 $0.01 x9999 P&L $+48
+   Stage 1 2022-01..2026-10: events 1 (0.2/yr), mean $+48.00 (t nan), median $+48.00, win 100%, $10/yr, top 100%; bad years none
+      by year: 2025 $+48 (1)
+   Stage 2 2015-2026: events 7 (0.6/yr), mean $+458.06 (t 1.31), median $+48.00, win 100%, $271/yr, top 79%; bad years none
+      by year: 2015 $+48 (1), 2016 $+193 (2), 2019 $+372 (1), 2020 $+2,546 (2), 2025 $+48 (1)
+   capital: peak $4,999.89, average $347.59, median hold 99 days; ROI 5%/yr on peak, 78%/yr on average
+VERDICT #810 FAIL

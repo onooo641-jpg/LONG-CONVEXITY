@@ -327,3 +327,16 @@ filings carry the registered completion phrase.
      resolved-deal statistics, as registered.
    - A completion or termination phrase in a later filing that comes earlier overrides the price rule's date.
 3. **Holding period** = day 1 → that exit day (capital is tied up until then).
+
+## Results on Tiingo prices (2026-12-01; re-runs identical)
+- **#814: KILL at Stage 1** (`docs/jx_runs/batch_nf58_814_tiingo_20261201.txt`; resolution addendum applied).
+  - 15 of 160 companies priced: 87 still have no ticker or price, 42 have no parsed price.
+  - Status: 7 completed, 6 terminated or delisted unpaid, 2 unresolved.
+  - Stage 1 (2022–26), 6 resolved deals: completion 33% (bar 70%), median +$76.
+  - One 2023 deal shows +$65K on $5K of capital, which is almost certainly a price or ticker error. The KILL does not rest on
+    it: completion alone fails.
+- **#810: FAIL** (`docs/jx_runs/batch_nf58_810_tiingo_20261201.txt`).
+  - 7 deals scored (61 of 85 have unparsed terms). All 7 won, at a median premium of +28.5%.
+  - But $271/yr: the cash-out thresholds cap the position at a few hundred dollars. ROI 5%/yr on peak capital.
+- **Conclusion:** with delisted prices available, US going-private deals give no edge of useful size. Every NF58 idea is now
+  closed except the #804b forward log.

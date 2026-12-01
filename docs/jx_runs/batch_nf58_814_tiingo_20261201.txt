@@ -1,0 +1,7 @@
+
+#814 13E-3 going-private cash mergers: 160 companies; scored 15; dropped {'no ticker/price': 87, 'price not parsed': 42, 'skip: day-1 close >= cash price': 15, 'no liquidity (10% of day-1 volume < 1 share)': 1}
+   status {'completed': 7, 'terminated': 6, 'unresolved': 2}; median capital $4,996; median spread +22.7%
+   unresolved deals are scored at the cash price only in the 'all' line; the pass is judged on resolved deals
+   Stage 1 2022-01..2026-10 (resolved): events 6 (1.2/yr), mean $+10,670.34 (t 0.96), median $+75.59, win 67%, $13,256/yr, top 104%; bad years none
+      by year: 2023 $+64,983 (3), 2024 $-961 (3)
+VERDICT #814 KILL (Stage 1: median $+76, completion 33%)
