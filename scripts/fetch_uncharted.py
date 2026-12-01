@@ -6418,18 +6418,19 @@ def job_unf58tickers():
     import gzip
     ciks = set(pd.read_parquet(OUT / "nf58_gpmerge_filings.parquet").query("form == 'SC 13E3'")["cik"])
     ciks |= set(pd.read_parquet(OUT / "nf58_cashout2_filings.parquet").query("form == 'SC 13E3'")["cik"])
-    pat = re.compile(r"under the (?:trading |ticker )?symbols?\s*[\"“'‘]?([A-Z]{1,5}(?:\.[A-Z])?)[\"”'’]?", re.I)
+    pat = re.compile(r"under the (?:trading |ticker )?symbols?\s*[\"“'‘]?([A-Z]{1,5}(?:\.[A-Z])?)[\"”'’]?"
+                     r"|\((?:NASDAQ|Nasdaq|NYSE(?: American| MKT)?|AMEX|OTCQX|OTCQB|OTC(?: Pink| Markets)?|OTCBB|Pink Sheets)\s*[:]\s*([A-Z]{1,5})\)")
     out = {}
     for cik in sorted(int(c) for c in ciks):
         st, sub = _sec(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
         rec = (sub or {}).get("filings", {}).get("recent", {}) if isinstance(sub, dict) else {}
         rows = list(zip(rec.get("form", []), rec.get("filingDate", []), rec.get("accessionNumber", []), rec.get("primaryDocument", [])))
-        docs = [r for r in rows if r[0] in ("SC 13E3", "PREM14A", "DEFM14A", "PREM14C", "DEFM14C", "DEF 14A", "DEF 14C", "10-K")][:4]
+        docs = [r for r in rows if r[0] in ("SC 13E3", "PREM14A", "DEFM14A", "PREM14C", "DEFM14C", "DEF 14A", "DEF 14C", "10-K", "8-K")][:10]
         syms = {}
         for form, fd, acc, doc in docs:
             st2, d = _sec(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}")
             for m in pat.finditer(_text(d if isinstance(d, str) else "")):
-                s = m.group(1).upper()
+                s = (m.group(1) or m.group(2) or "").upper()
                 if s not in ("THE", "OUR", "A", "AN", "OF"):
                     syms[s] = syms.get(s, 0) + 1
         out[cik] = {"name": (sub or {}).get("name") if isinstance(sub, dict) else None,

@@ -1,2 +1,2 @@
-# Historical tickers for #810/#814 from filings (for Tiingo)
+# Historical tickers v2 (press-release exchange:symbol form, more docs)
 unf58tickers
