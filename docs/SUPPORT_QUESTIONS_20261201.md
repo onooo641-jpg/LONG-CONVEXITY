@@ -48,3 +48,9 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     "May I run my own automated strategy on up to 5 Prime accounts, including evening-session trades (opened after the 17:00 CT
     reopen and closed by 00:30 CT)? And may I run, on my own account, an automated strategy written by another person?"
     #837: about $13K/yr from 5 accounts (or $10.7K without the evening session). The friend's strategy there also qualifies.
+
+## Lucid (reserve evaluations)
+12. "Your Maximum Number of Accounts page says I may keep 5 evaluation accounts in reserve, and trade them, while I have 5
+    funded accounts. If a reserve evaluation reaches its profit target while I already have 5 funded accounts, does it stay
+    passed and become funded when one of my funded accounts closes? Or what happens to it?" The answer decides whether #839 can
+    be used.

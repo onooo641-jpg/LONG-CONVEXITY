@@ -1,0 +1,36 @@
+# PREREG #839 (2026-12-01): a reserve evaluation per Lucid account (less downtime between funded accounts)
+
+**Why.**
+- In #829 each LucidFlex account is funded only 23–40% of the time (2021–26). The rest goes to evaluations.
+- Lucid's own page (11404617) allows up to 10 evaluations per household, **5 in reserve while 5 funded accounts are active,
+  and reserve evaluations may be traded.**
+- If each funded account has a reserve evaluation trading the same stream, a reserve that passes while the funded account is
+  alive can replace it the moment it fails. Downtime falls.
+
+**Assumed mechanics (to confirm with Lucid; support question 12):**
+- A reserve evaluation that reaches its target waits, passed, and stops trading. It is activated as funded the day a funded
+  slot frees.
+- Only then is a new reserve evaluation bought for that slot.
+
+**Simulation, per stream (exact pieces from `backtest/recycle.py`):**
+- **Evaluation phase from time t:** `recycle()` on the stream's trades from t. Its first `passed` event gives the pass time
+  and the evaluation money spent up to then.
+- **Funded phase from time t:** `recycle()` with `instant_funded=True` and no fees on the trades from t. Its first
+  `funded_bust` or `xfa_complete` gives the end, and the cash up to then is the payouts.
+- **No reserve (validation):** eval → funded → eval … must reproduce plain `recycle()` on the stream within 1% of net
+  2021–26. If not, the test stops.
+- **With a reserve:** when a funded account starts at time a, a reserve evaluation starts at a.
+  - If it passes before the funded account ends at e, it waits, and the next funded account starts at e.
+  - Otherwise the next funded account starts at the reserve's pass time.
+  - A new reserve starts whenever a funded account starts.
+- Streams, fills (touch; through reported), LucidFlex 40% model and anti-hedge as #829.
+
+**PASS (#839), 2021-01..2026-10, 5 streams** — all of:
+1. validation passes;
+2. net/yr ≥ 1.2 × the no-reserve net/yr;
+3. HOLDOUT net/yr > no-reserve HOLDOUT;
+4. cash on hand ≤ $10,000.
+
+```
+uv run python -m scripts.reserve_839_20261201 | tee docs/jx_runs/reserve_839_20261201.txt
+```
