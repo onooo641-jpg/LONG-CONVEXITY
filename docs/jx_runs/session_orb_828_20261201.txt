@@ -1,0 +1,37 @@
+#828 session opening-range strategies at the prop payout shape (Lucid k 1.25 with the 40% rule; Topstep k 1.75)
+
+(1) SINGLE ACCOUNTS, Lucid (k 1.25)
+  ASIA   15m    71/yr, comm $ 17.4 | SEAR real $     167 flip $    766 (65%) | VALI real $   8,003 flip $  2,196 (72%) | HOLD real $   4,618 flip $  6,388 (86%)
+  ASIA   30m    92/yr, comm $ 16.1 | SEAR real $   3,422 flip $  1,002 (61%) | VALI real $   8,210 flip $  3,269 (80%) | HOLD real $   3,608 flip $  5,298 (84%)
+  ASIA   60m    98/yr, comm $ 14.9 | SEAR real $   1,397 flip $  1,067 (62%) | VALI real $   3,597 flip $  2,541 (74%) | HOLD real $   7,444 flip $  3,836 (84%)
+  LONDON 15m   105/yr, comm $ 16.1 | SEAR real $   1,736 flip $  1,645 (68%) | VALI real $  13,882 flip $  6,661 (87%) | HOLD real $   3,314 flip $  9,186 (94%)
+  LONDON 30m   129/yr, comm $ 14.9 | SEAR real $   3,049 flip $  2,419 (73%) | VALI real $  17,012 flip $  7,869 (94%) | HOLD real $  -1,146 flip $  9,099 (92%)
+  LONDON 60m   122/yr, comm $ 12.4 | SEAR real $    -196 flip $  2,085 (68%) | VALI real $  10,604 flip $  5,926 (87%) | HOLD real $   2,653 flip $  7,631 (92%)
+  NY     15m   178/yr, comm $  8.7 | SEAR real $   2,044 flip $ 10,694 (93%) | VALI real $  15,912 flip $ 11,717 (98%) | HOLD real $  16,818 flip $  9,312 (92%)
+  NY     30m   165/yr, comm $  7.4 | SEAR real $    -807 flip $  9,505 (96%) | VALI real $   7,230 flip $  8,102 (95%) | HOLD real $  14,090 flip $  5,339 (87%)
+  NY     60m   126/yr, comm $  7.4 | SEAR real $   1,482 flip $  6,559 (86%) | VALI real $   5,077 flip $  2,615 (76%) | HOLD real $   5,761 flip $  1,650 (70%)
+
+(1) SINGLE ACCOUNTS, Topstep (k 1.75)
+  ASIA   15m    71/yr, comm $ 17.4 | SEAR real $  -1,773 flip $ -1,943 (22%) | VALI real $   6,210 flip $    813 (56%) | HOLD real $   1,732 flip $  3,769 (74%)
+  ASIA   30m    92/yr, comm $ 16.1 | SEAR real $  -1,971 flip $ -1,885 (28%) | VALI real $   6,158 flip $  1,259 (64%) | HOLD real $   3,911 flip $  3,089 (72%)
+  ASIA   60m    98/yr, comm $ 14.9 | SEAR real $  -1,814 flip $ -1,948 (28%) | VALI real $   1,817 flip $    -11 (50%) | HOLD real $   6,473 flip $  1,831 (67%)
+  LONDON 15m   105/yr, comm $ 16.1 | SEAR real $  -2,221 flip $   -706 (44%) | VALI real $    -612 flip $  3,857 (76%) | HOLD real $   3,377 flip $  6,033 (81%)
+  LONDON 30m   129/yr, comm $ 14.9 | SEAR real $  -2,254 flip $   -164 (48%) | VALI real $  12,293 flip $  5,029 (78%) | HOLD real $   4,300 flip $  5,373 (80%)
+  LONDON 60m   122/yr, comm $ 12.4 | SEAR real $  -1,964 flip $   -796 (42%) | VALI real $  24,216 flip $  2,865 (74%) | HOLD real $   2,033 flip $  4,761 (73%)
+  NY     15m   178/yr, comm $  8.7 | SEAR real $  -1,494 flip $  6,766 (83%) | VALI real $   3,038 flip $  8,164 (84%) | HOLD real $  21,172 flip $  7,214 (83%)
+  NY     30m   165/yr, comm $  7.4 | SEAR real $  -4,215 flip $  5,848 (78%) | VALI real $  12,475 flip $  5,840 (82%) | HOLD real $  11,207 flip $  3,221 (76%)
+  NY     60m   126/yr, comm $  7.4 | SEAR real $  -1,383 flip $  2,819 (71%) | VALI real $   1,714 flip $    641 (57%) | HOLD real $    -277 flip $   -879 (36%)
+
+CHOSEN on SEARCH: Lucid ASIA 30m, Lucid LONDON 30m, Lucid NY 15m
+anti-hedge skipped Lucid:ASIA 0, Lucid:LONDON 0, Lucid:NY 0
+
+(2) OWN PORTFOLIO: 3 accounts (Lucid:ASIA, Lucid:LONDON, Lucid:NY)
+   JUDGED   net $   61,157 ($ 10,502/yr) | cash on hand $  2,324
+   HOLDOUT  net $   19,280 ($  6,824/yr) | cash on hand $  2,324
+
+(3) information: own portfolio + 1 Topstep account on the friend's strategy (anti-hedge across all)
+   JUDGED   net $   83,427 ($ 14,326/yr) | cash on hand $  1,957
+   HOLDOUT  net $   36,732 ($ 13,000/yr) | cash on hand $  1,629
+
+PASS checks (replay gate separate): 3+ accounts yes, net >= $8K/yr yes, cash <= $10K yes, holdout > 0 yes, validate flip > 0 each yes
+VERDICT #828 PROVISIONAL PASS (replay gate next)
