@@ -645,6 +645,16 @@ def main():
             fh.write("\n".join(rn.summary_lines(fresh, health)) + "\n")
     except Exception as e:  # noqa: BLE001
         print(f"radar_nonprop failed: {type(e).__name__}: {e}", flush=True)
+    # prop-firm promo watch (scripts/radar_promos.py -> data/radar/prop_promos.md)
+    try:
+        try:
+            import radar_promos as rp
+        except ImportError:
+            from scripts import radar_promos as rp
+        with open(OUT / "latest_summary.md", "a") as fh:
+            fh.write("\n".join(rp.run(fetch, TODAY)) + "\n")
+    except Exception as e:  # noqa: BLE001
+        print(f"radar_promos failed: {type(e).__name__}: {e}", flush=True)
     print(open(OUT / "latest_summary.md").read())
     print(f"done in {time.time() - t0:.0f}s, requests ok {LOG['ok']} fail {LOG['fail']}", flush=True)
     return 0
