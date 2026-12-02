@@ -44,3 +44,25 @@ A clause that bans running the same own strategy at another firm kills that firm
 ```
 uv run python -m scripts.own_streams_860_20261202 | tee docs/jx_runs/own_streams_860_20261202.txt
 ```
+
+## Stage 0 result (2026-12-02, official pages: `data/public/prop6_pages.json.gz`, `data/public/prop6_render.json.gz`)
+| Check | Finotive 1-Step 50K | IQ Capital Flex 50K |
+|---|---|---|
+| Malaysia | OK (on neither the sim nor the live restricted list, help art. 8) | OK (named under "Accepted Jurisdictions") |
+| Own bots | OK (art. 29) | OK (terms 7.8; source code on request) |
+| Execution path | NinjaTrader (art. 14) → CrossTrade | "NinjaTrader Prop" tile on the product page → CrossTrade |
+| Rules published | yes (70 help articles) | yes (rulebook + product data); two values missing |
+| **Stage 0** | **PASS** | **PASS** |
+
+**Rules gate** (`uv run python -m scripts.rule_gate`):
+- **Finotive:** 1 unknown (commission) and 4 risks: the account-rolling clause, funded news windows, cross-firm hedging,
+  promo price.
+- **IQ Capital:** 2 unknowns (commission on NinjaTrader Prop; Flex contract cap) and 4 risks: account rolling,
+  cross-firm hedging, promo price, payout-day semantics.
+
+**Stage 1 is not run** until the unknowns are answered (support Q21 and Q23 in `docs/SUPPORT_QUESTIONS_20261201.md`).
+CLAUDE.md: a product with an unknown category is not backtested or quoted.
+
+Both firms carry an **account-rolling clause**: re-buying evaluations "in the expectation that one will eventually produce
+a payout" is reviewed or banned. That is the same family as Topstep's account stacking (Q19). Q22 and Q24 ask it in
+writing.
