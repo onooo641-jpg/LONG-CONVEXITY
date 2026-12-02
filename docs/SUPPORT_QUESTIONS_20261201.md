@@ -2,6 +2,17 @@
 
 Send each in writing (ticket or email) and save the reply in `docs/support_replies/`.
 
+**Send these first (updated 2026-12-02), most money first:**
+1. **Lucid Q17** (own NY streams sometimes opposite a friend's separate account): decides whether #829 runs as is
+   ($13.9K/yr) or without NY (−11 to −51%).
+2. **Lucid Q16** (move to live: evaluations closed? cooldown? cash-out?): confirms #843's assumptions.
+3. **Topstep Q1** (the friend's strategy on Jx's own account): unlocks the friend's line at Topstep.
+4. **FFN Q18** (own bot, account limit, Malaysia): unlocks about +$5.6K/yr (#849).
+5. **TTP Q11 / Q15** (only if Jx accepts the SC alert-list caveat): about +$14K/yr (#837).
+
+Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep reserve Combine; #840 FAIL anyway), Q14
+(DayTraders S2F: closed by #847's activity rule), Q15 partly (TTP Instant max 2 accounts).
+
 ## Topstep (help.topstep.com, support ticket)
 1. "I run an automated NQ strategy through the TopstepX API on my own account, from my own computer and login. The strategy's code
    was written by a friend, who may also run it on his own accounts. We do not share accounts, logins or payouts. Is that
