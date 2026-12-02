@@ -176,3 +176,21 @@ If any bucket is not killed, before it is reported as anything but "under audit"
   two-way rule.
 - Kill thresholds, rules and the bug checks (Addendum D) are unchanged. A smaller sample makes the bootstrap bound
   wider, so a KILL needs a clearer result, not a weaker one.
+
+## Stage 1 result and decision (2026-12-02; `docs/jx_runs/pumpfun_859_20261202.txt`, `pumpfun_859_audit.txt`)
+- **Sample:** coins created 07:35–09:08 UTC on 2 Dec (one 90-minute window). 142 filtered first-10-s trades.
+- **Filtered first-10-s rule:** mean **+0.0%** (95% −10.0% to +11.2%), median −6.4%, 27% positive, TP hit 16.2%.
+  - Unfiltered: −7.9%.
+  - Creation slot: −10.5% (95% −18.3% to −2.7%).
+  - First 60 s: −4.3% / −9.5%.
+- **Kill test:** NOT KILLED (the mean is not ≤ −10%; TP hit ≥ 2%).
+- **Bug checks (Addendum D):**
+  - 10 positive trades recompute exactly.
+  - The 21 zero-trade coins scored flat → −0.7%.
+  - Without the top trade (+314%) → −2.2%.
+  - 17 busy coins unread: scored at best case → +9.9%; dropped → 0.0%.
+- **Decision (Jx, 2026-12-02: "memecoins doesn't look like the way"):** **DROPPED, not passed.**
+  - There is no evidence of an edge. At best it breaks even, driven by rare pumps, against faster bots, with a
+    stated platform risk (the block 0 tax).
+  - A full 3-month Stage 2 is not worth its cost.
+  - Collectors stopped and their schedules removed. Data kept in `data/pumpfun/`.

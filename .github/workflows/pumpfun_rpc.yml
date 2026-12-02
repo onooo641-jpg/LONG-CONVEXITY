@@ -3,8 +3,6 @@
 name: pumpfun rpc
 on:
   workflow_dispatch: {}
-  schedule:
-    - cron: "47 */6 * * *"
   push:
     branches: [claude/ict-trading-resources-ugh07b]
     paths: [.github/pumpfun_rpc_request.txt]
