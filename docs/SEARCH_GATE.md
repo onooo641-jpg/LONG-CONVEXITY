@@ -17,6 +17,7 @@ result and is not built.
 | G4 | **ROI arithmetic** | premium per event × events per year ≥ 50%, and $/yr at a realistic size ≥ $1,000 | numbers with sources |
 | G5 | **Durability** | the payer's reason persists across market regimes; not a forecast of the market | one paragraph; if regime-dependent → reject |
 | G6 | **Data survives the event** | free data keeps the instrument after the event (no delisting loss), with ≥ 30 historical events reachable | a **probe run** (structure plus counts) before the pre-registration |
+| G8 | **Firm rules complete (prop products)** | every one of the 22 categories in `backtest/rules_register.py` is filled from the firm's own pages, with a source; `uv run python -m scripts.rule_gate` shows no unknown for the product. Every "risk" is a written support question before any money | the register entry + gate output (added 2026-12-02 after the Lucid/DayTraders/FFN/TTP/Topstep reversals) |
 | G7 | **Executable replay possible** | every decision input has a known time; no outcome-based merges or selections | the decision-time table |
 
 **Ranking among ideas that pass:** expected $/yr × probability that it survives the full test. Only the top 1–3 are built at
