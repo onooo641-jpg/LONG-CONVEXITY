@@ -1,0 +1,39 @@
+# #859: read busy SOL-quoted coins' first 40 minutes from the public Solana RPC (TradeEvents), every 10 minutes for 5.5 h.
+# Started by pushing .github/pumpfun_rpc_request.txt, or every 6 hours (GitHub may delay schedules).
+name: pumpfun rpc
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "47 */6 * * *"
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/pumpfun_rpc_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: pumpfun-rpc
+  cancel-in-progress: false
+jobs:
+  rpc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: claude/ict-trading-resources-ugh07b
+      - name: Chain reads, committing after each batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          end=$(( $(date +%s) + 19800 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q --rebase -X theirs origin claude/ict-trading-resources-ugh07b || true
+            python3 -u tools/pumpfun/collect.py rpc_early --limit 3 2>&1 | grep -v "read, " || true
+            if [ -n "$(git status --porcelain data/pumpfun/rpc_early_*.jsonl)" ]; then
+              git add data/pumpfun/rpc_early_*.jsonl
+              git commit -q -m "pumpfun rpc (run ${{ github.run_id }})"
+              for i in 1 2 3 4; do git pull --rebase -X theirs origin claude/ict-trading-resources-ugh07b && git push origin HEAD:claude/ict-trading-resources-ugh07b && break; sleep $((i*5)); done
+            fi
+            sleep 600
+          done
