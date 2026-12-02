@@ -33,7 +33,26 @@ def lucid_series(book, w):
     return L.series(L.plan(st, False, True, True)[0], w)
 
 
+def full_main() -> int:
+    """Addendum A: full period and each calendar year (each year a fresh start), 5 accounts at $99."""
+    friend = dt_cost(M.all_trades()[M.FRIEND])
+    r = dt_rules(99.0)
+    print("#857 addendum A: friend on 5 DayTraders EOD 50K, full period and by year ($99)\n")
+    M.WIN["FULL"] = ("2016-01-01", M.HI)
+    net, py, cash = M.pstats(5 * M.series(friend, r, DT_DLL, "FULL"), "FULL")
+    print(f"  2016-01..2026-10: ${py:>8,.0f}/yr, net ${net:,.0f}, cash ${cash:,.0f}")
+    for y in range(2016, 2027):
+        k = f"Y{y}"
+        M.WIN[k] = (f"{y}-01-01", f"{y + 1}-01-01" if y < 2026 else M.HI)
+        net, py, cash = M.pstats(5 * M.series(friend, r, DT_DLL, k), k)
+        print(f"  {y}: ${net:>9,.0f} (cash ${cash:>7,.0f})", flush=True)
+    return 0
+
+
 def main() -> int:
+    import sys
+    if "--full" in sys.argv:
+        return full_main()
     friend = dt_cost(M.all_trades()[M.FRIEND])
     print("#857 friend's strategy on DayTraders EOD 50K (activity rule, DLL cap, $1.02 commission), 5 accounts\n")
     for price in (99.0, 105.0):

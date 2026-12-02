@@ -26,3 +26,12 @@
 ```
 uv run python -m scripts.dt_friend_857_20261202 | tee docs/jx_runs/dt_friend_857_20261202.txt
 ```
+
+## Addendum A (2026-12-02, information, before the run): the full period
+- The friend's raw trades lost $12.0K/yr in 2016–20 and made $9.9K/yr in 2021–26. With coin flips near $0, the DayTraders
+  line depends on that edge, so the full period 2016-01..2026-10 is reported too: 5 accounts at $99, plus each year
+  separately.
+
+```
+uv run python -m scripts.dt_friend_857_20261202 --full | tee docs/jx_runs/dt_friend_857a_20261202.txt
+```
