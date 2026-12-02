@@ -22,7 +22,25 @@ def port(book, rules, dll, w):
     return M.pstats(sum(M.series(t, rules, dll, w) for t in book.values()), w)
 
 
+def promo_main() -> int:
+    """Addendum B: $53.40 (70% off), activity rule on, activation $120 or waived."""
+    bars = {"NQ": SP.bars("NQ"), "ES": SP.bars("ES")}
+    books = {"touch": P.book(bars), "through": T.book(bars, "through")}
+    print("#849 addendum B: FFN Standard MAX 50K at $53.40 (code NEXUS), 3-in-29 activity rule\n")
+    for act_fee in (120.0, 0.0):
+        rules, dll = ffn_max(50, 53.40, act_fee, 100.0)
+        rr = dc.replace(rules, activity_min_days=3, activity_min_days_funded=3, activity_day_min=-1e9, activity_window_days=29)
+        for fill, b in books.items():
+            j, h = port(b, rr, dll, "JUDGED"), port(b, rr, dll, "HOLDOUT")
+            ok = j[1] >= 5000 and h[1] >= 3000 and j[2] <= 5000
+            print(f"  activation ${act_fee:>3.0f} {fill:<7}: ${j[1]:>7,.0f}/yr (cash ${j[2]:>6,.0f}) | holdout ${h[1]:>7,.0f}/yr | "
+                  f"{'meets #849 bar' if ok else 'below bar'}", flush=True)
+    return 0
+
+
 def main() -> int:
+    if "--promo70" in sys.argv:
+        return promo_main()
     bars = {"NQ": SP.bars("NQ"), "ES": SP.bars("ES")}
     books = {"touch": P.book(bars), "through": T.book(bars, "through")}
     print("#849 #829's five own streams on FFN Standard MAX 50K, 5 accounts\n")

@@ -55,3 +55,13 @@ $178, touch and through. Judged on #849's bar at $89.
 ```
 uv run python -m scripts.ffn_849_20261202 --addendum-a | tee docs/jx_runs/ffn_849a_20261202.txt
 ```
+
+## Addendum B (2026-12-02, information, before the run): today's 70% code
+- The promo radar shows code NEXUS, 70% off any Standard MAX: a 50K costs $53.40. The $120 activation is waived only during
+  separate "No Activation Fee" promotions (article 8.2); the reset stays $100.
+- Addendum A's rules (activity rule on) at $53.40, with $120 and with $0 activation. Touch and through. Judged on #849's bar
+  as information only: promos come and go.
+
+```
+uv run python -m scripts.ffn_849_20261202 --promo70 | tee docs/jx_runs/ffn_849b_20261202.txt
+```
