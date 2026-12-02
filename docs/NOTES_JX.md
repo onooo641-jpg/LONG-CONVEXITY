@@ -962,6 +962,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-11-27 brackettest: **PASS** (exit 0; 5 rows: bracket_probe_ok x1, bracket_probe_placed x1, bracket_probe_protected x1, entry_watch x1, protected x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261127.jsonl`.
 - 2026-11-30 dryrun: **FAIL** (exit 0; 43 rows: entry_watch x1, exit_probe_failed x1, exit_probe_placed x1, exit_probe_query_failed x35, placed x1, protect_failed x1, protected x1, session_done x1, session_start x1; errors: exit_probe_failed x1, exit_probe_query_failed x35, protect_failed x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261130.jsonl`.
 - 2026-12-01 dryrun: **FAIL** (exit 1; 38 rows: entry_watch x1, exit_probe_failed x1, exit_probe_placed x1, exit_probe_query_failed x31, placed x1, protected x1, session_start x1, tick_error x1; errors: exit_probe_failed x1, exit_probe_query_failed x31, tick_error x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261201.jsonl`.
+- 2026-12-02 dryrun: **FAIL** (exit 1; 0 rows: no journal rows). Journal: `docs/jx_runs/crosstrade_test_journal_20261202.jsonl`.
 
 ## 2026-11-27 — re-verification before any money goes in (asked by Jx)
 - **Re-run, byte-identical to the recorded outputs** (these hold every figure Jx would act on: Topstep 50K Cons $39,949, LucidFlex
