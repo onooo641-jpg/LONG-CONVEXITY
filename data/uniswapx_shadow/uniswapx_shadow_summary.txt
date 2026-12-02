@@ -1,7 +1,7 @@
-#820 UniswapX shadow quoter (Arbitrum) - 2026-12-01 21:12:14 UTC
-RFQ-won filled orders with a budget quote: 37; quote latency p95 250.1 ms
-   margin  1 bps: shadow wins 23 (62.2%); mean profit if won (post-fill re-quote) +1.68 bps over 23
-   margin  3 bps: shadow wins 16 (43.2%); mean profit if won (post-fill re-quote) -0.29 bps over 16
-   margin  5 bps: shadow wins 7 (18.9%); mean profit if won (post-fill re-quote) -12.08 bps over 7
-   margin 10 bps: shadow wins 6 (16.2%); mean profit if won (post-fill re-quote) -11.12 bps over 6
-VERDICT not final (37 < 150 orders)
+#820 UniswapX shadow quoter (Arbitrum) - 2026-12-02 02:43:49 UTC
+RFQ-won filled orders with a budget quote: 49; quote latency p95 255.3 ms
+   margin  1 bps: shadow wins 31 (63.3%); mean profit if won (post-fill re-quote) -1.72 bps over 31
+   margin  3 bps: shadow wins 21 (42.9%); mean profit if won (post-fill re-quote) -4.16 bps over 21
+   margin  5 bps: shadow wins 11 (22.4%); mean profit if won (post-fill re-quote) -14.76 bps over 11
+   margin 10 bps: shadow wins 8 (16.3%); mean profit if won (post-fill re-quote) -18.06 bps over 8
+VERDICT not final (49 < 150 orders)
