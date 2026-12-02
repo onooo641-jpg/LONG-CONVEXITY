@@ -1,0 +1,11 @@
+# tag: prop_directory_my
+# #861 directory sweep: futures prop firms open to Malaysia that allow bots (to find firms missing from docs/radar/prop_firms.csv)
+https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia/challenges/allow-ea-trading
+https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia/assets
+https://propfirmmatch.com/futures/prop-firm-lists/restricted-countries/malaysia
+https://propfirmmatch.com/futures/prop-firms
+https://saveonpropfirms.com/futures-prop-firms
+https://damnpropfirms.com/prop-firms-for-malaysia/
+https://fundedtrading.com/best-futures-prop-firms/
+https://app.tradersforge.net/prop-firms/best-for-ninjatrader
+https://trackytrade.com/prop-firms

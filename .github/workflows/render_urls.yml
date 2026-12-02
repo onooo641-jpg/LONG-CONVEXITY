@@ -1,0 +1,36 @@
+# Generic headless render of listed public URLs with a headless browser (public pages only). Started by pushing
+# .github/render_urls_request.txt.
+name: render urls
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/render_urls_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: render-urls
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run --with playwright playwright install --with-deps chromium
+      - run: |
+          mkdir -p docs/jx_runs
+          uv run --with playwright python scripts/render_urls.py 2>&1 | tee docs/jx_runs/render_urls.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public/render_*.json.gz docs/jx_runs/render_urls.txt || true
+          git commit -m "render urls (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
