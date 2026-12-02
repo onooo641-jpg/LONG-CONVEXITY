@@ -1,0 +1,11 @@
+=== upumpgt
+  coins ~1 h old: 150
+  4S9ug5VCtg: pools 200/1, trades 200/3
+  CAekRWWJ8y: pools 200/1, trades 200/23
+  FAFC9BnqfX: pools 200/1, trades 429/0
+  6mrBqJgzNg: pools 429/0, trades 429/0
+  AtpZ5RWnNB: pools 429/0, trades 429/0
+  AnjW1QcR1f: pools 429/0, trades 429/0
+  Cnf4rKRMkE: pools 429/0, trades 429/0
+  6ctXC36gYB: pools 429/0, trades 429/0
+=== upumpgt done in 42s  ok 0 fail 0
