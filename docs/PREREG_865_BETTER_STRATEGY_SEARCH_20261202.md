@@ -32,3 +32,15 @@ with fewer than 5 trades now scores $0/yr for that window. Nothing else changes;
 ## Addendum B (second mechanical fix, before a verdict line)
 A window can contain trades yet produce no account events in `recycle` (empty timeline). Such a window also scores $0,
 with a printed note.
+
+## Result (2026-12-02; `docs/jx_runs/better_865_20261202.txt`): no frozen strategy beats the friend's
+- **34 candidates** (12 strategies × NQ/ES/YM, minus too-few-trade cases).
+- **None** beats `ltf_sweep` NQ ($1,300; Lucid VALIDATE/HOLDOUT $5,258/$13,012, Topstep $5,037/$11,369) at both firms
+  in both unseen windows.
+- **Nearest:**
+  - NQ session ORB NY: Topstep VALIDATE $9,199, but HOLDOUT $8,763, and Lucid below in both.
+  - ES session ORB NY: $4,426/$7,168 and $2,778/$7,880.
+- The friend's strategy on ES ($2,792/$5,047 Lucid) and YM ($2,552/$1,324) is far weaker than on NQ, so its edge is
+  NQ-specific.
+- Every YM ICT strategy loses money.
+- The confirmation re-run is pending.

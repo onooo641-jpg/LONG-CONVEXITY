@@ -17,3 +17,28 @@
   ES:turtle_soup          n=  425 | Lucid $    -80 / $   -507 / $   -510 | Topstep $   -647 / $   -703 / $   -748
   ES:ob_retest            n=  711 | Lucid $    245 / $    952 / $   -706 | Topstep $   -766 / $   -611 / $   -856
   ES:breaker_retest       n=  545 | Lucid $   -320 / $  2,970 / $  2,561 | Topstep $   -677 / $  2,278 / $  1,733
+  ES:ote_retracement      n=  425 | Lucid $    919 / $    529 / $ -1,105 | Topstep $    972 / $   -166 / $    570
+  ES:sfp_reversal         n= 1626 | Lucid $  1,085 / $ -1,107 / $  2,833 | Topstep $    497 / $ -2,168 / $  2,469
+  ES:or5_retest           only 1 trades, skipped
+  ES:ltf_sweep            n= 1754 | Lucid $  3,932 / $  2,792 / $  5,047 | Topstep $  1,992 / $   -413 / $  3,577
+  ES:session_orb_NY       n= 1570 | Lucid $  3,894 / $  4,426 / $  7,168 | Topstep $  2,161 / $  2,778 / $  7,880
+  ES:session_orb_LONDON   n=  871 | Lucid $  2,135 / $   -575 / $  2,621 | Topstep $  1,655 / $   -534 / $  2,272
+  ES:session_orb_ASIA     n=  546 | Lucid $   -336 / $    637 / $  1,523 | Topstep $   -796 / $   -430 / $  1,653
+  YM:po3_judas            n=  117 | Lucid $     95 / $    -54 / $   -170 | Topstep $   -618 / $   -605 / $   -572
+  YM:silver_bullet        n= 1837 | Lucid $   -240 / $   -347 / $   -425 | Topstep $   -618 / $   -738 / $   -642
+  YM:turtle_soup          n=  614 | Lucid $    -70 / $   -587 / $   -340 | Topstep $   -677 / $   -638 / $   -695
+  YM:ob_retest            n= 2434 | Lucid $   -368 / $   -401 / $   -227 | Topstep $   -647 / $   -737 / $   -695
+  YM:breaker_retest       n= 2469 | Lucid $    107 / $    839 / $   -155 | Topstep $   -503 / $   -481 / $   -799
+  YM:ote_retracement      n= 1596 | Lucid $   -336 / $    242 / $    501 | Topstep $   -796 / $   -449 / $ -1,046
+  YM:sfp_reversal         n= 2566 | Lucid $   -528 / $   -427 / $   -680 | Topstep $   -736 / $   -787 / $   -973
+    note: no account events for Lucid SEARCH; scored $0
+    note: no account events for Topstep SEARCH; scored $0
+  YM:or5_retest           n=   71 | Lucid $      0 / $    -54 / $    -28 | Topstep $      0 / $   -556 / $   -642
+  YM:ltf_sweep            n= 2290 | Lucid $  1,611 / $  2,552 / $  1,324 | Topstep $    112 / $    934 / $    628
+  YM:session_orb_NY       n= 1894 | Lucid $  2,639 / $  4,983 / $    550 | Topstep $  1,415 / $  3,515 / $   -341
+  YM:session_orb_LONDON   n= 2046 | Lucid $  2,590 / $   -155 / $   -172 | Topstep $    743 / $ -1,092 / $ -1,007
+  YM:session_orb_ASIA     n= 1703 | Lucid $    712 / $   -629 / $     11 | Topstep $    -32 / $ -1,185 / $   -818
+
+Benchmark (friend, ltf_sweep NQ): Lucid $3,174 / $5,258 / $13,012 | Topstep $2,059 / $5,037 / $11,369
+
+VERDICT #865: no frozen strategy beats the friend on both firms and both unseen windows
