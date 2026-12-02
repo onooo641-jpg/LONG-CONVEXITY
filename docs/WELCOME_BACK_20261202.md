@@ -1,8 +1,9 @@
 # Welcome back (work done 2026-12-01 while Jx was away)
 
 ## Numbers to use now (after every correction made on 1–2 Dec)
-**Only the Lucid line passes the new rules gate (`uv run python -m scripts.rule_gate`).** Every other line is waiting on a
-firm's written answer.
+**Biggest line: the friend's strategy on Topstep** (5 accounts ≈ $29–30K/yr, 2021–26 backtest; with Lucid 3 own non-NY
+streams ≈ $37K/yr, #834). Its rules are fully filled in the register; it waits only on Topstep's written answer to Q1
+(coordinated trading) and Q2. **Lucid own streams** (≈ $13K/yr) are the line that passes without any answer except Q17.
 
 | Plan (backtest 2021–26) | $/yr | Holdout 2024–26 | Cash needed | Needs |
 |---|---|---|---|---|

@@ -2,7 +2,9 @@
 
 Send each in writing (ticket or email) and save the reply in `docs/support_replies/`.
 
-**Send these first (updated 2026-12-02), most money first:**
+**Send these first (updated 2026-12-02 03:50 UTC), most money first:**
+0. **Topstep Q1** (the friend's strategy on your own account vs "coordinated trading"): the biggest line. Topstep 5 ×
+   friend ≈ $29–30K/yr (2021–26 backtest); with Lucid 3 own non-NY ≈ $37K/yr (#834). Send together with Q2.
 1. **Lucid Q17** (own NY streams sometimes opposite a friend's separate account): decides whether #829 runs as is
    ($13.9K/yr) or without NY (−11 to −51%).
 2. **Lucid Q16** (move to live: evaluations closed? cooldown? cash-out?): confirms #843's assumptions.
