@@ -131,6 +131,8 @@ MAX_TICK_CRASHES = 10
 #: Warn when this account's last open position is this many days old. Lucid deletes an account after 30 calendar days
 #: without a trade (Active Status Policy 11404632); TTP breaches after 21 (#848). One small trade by hand resets it.
 INACTIVITY_WARN_DAYS = 18
+#: Alert when an order reaches the broker this long after its bar closed (#843 addendum B: 1 minute late ~ -30%).
+LATE_ORDER_S = 45.0
 
 RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge", "placed_unconfirmed",
                             "place_outcome_unknown"})
@@ -549,8 +551,12 @@ class LiveEngine:
             # bar close to the broker's answer.
             try:
                 sent, vf = pd.Timestamp.now(tz="UTC"), pd.Timestamp(row.valid_from)
+                lat = round((sent - vf).total_seconds(), 3)
                 self.journal.write("order_timing", key=key, valid_from=vf.isoformat(), tick_at=now.isoformat(),
-                                   answered_at=sent.isoformat(), latency_s=round((sent - vf).total_seconds(), 3))
+                                   answered_at=sent.isoformat(), latency_s=lat)
+                if lat > LATE_ORDER_S:
+                    # #843 addendum B: each minute late costs about 30% of the own streams' income.
+                    self.journal.write("order_late", key=key, latency_s=lat)
             except (AttributeError, TypeError, ValueError) as exc:   # a measurement must never stop trading
                 log.warning("order timing not recorded: %s", exc)
         log.info("%s -> %s", key, decision.detail)
