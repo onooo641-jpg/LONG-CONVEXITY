@@ -1732,3 +1732,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     LucidFlex 50K) pass 11/11 on the current code, which includes today's news-blackout change.
   - Most likely PC-side: NinjaTrader or the CrossTrade add-on not running, or the PC asleep.
   - **For Jx:** open `data\crosstrade_dryrun_20261202.log` on the PC (console transcript) and send its last lines.
+
+## 2026-12-02 16:25 UTC check-in
+- **#865 (better strategy than the friend's?):** first run covered 31 of ~35 candidates before a crash on an empty YM
+  window (fixed, addendum A; full re-run in progress).
+  - So far **no frozen strategy beats the friend's at both firms in both unseen windows.**
+  - Nearest: NQ session ORB NY: Topstep VALIDATE $9.2K beats his $5.0K, but HOLDOUT $8.8K < $11.4K, and Lucid is
+    below him in both. All YM strategies so far are negative.
+- **#820:** 80 orders (13:47); next summary when the run chains.
+- **30 Nov reconcile** still waiting for NQ data past 27 Nov. The 2 Dec PC practice run wrote 0 rows (PC-side; log
+  requested from Jx).
