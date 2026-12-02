@@ -65,7 +65,7 @@ Ten results changed after the fact. Every time, the cause was a firm rule read *
 
 | Answer | Then |
 |---|---|
-| Q17 yes | buy 5 LucidFlex 50K after 20 clean forward sessions; about $12.9–13.9K/yr (2021–26 backtest), cash about $3.5–4K |
+| Q17 yes | buy 5 LucidFlex 50K after 20 clean forward sessions; about $12.9–13.9K/yr at $80.50 per evaluation ($10.5–11.6K at $115; 2021–26 backtest), cash about $3.5–4K |
 | Q17 no | Lucid without NY streams is weak (#845: holdout $6.3K/yr); re-plan before buying |
 | Q1 + Q2 yes | the friend's strategy on Topstep: +$2.2K/yr beside the own NY streams, about $6K/yr per account without them |
 | Q19 yes | buy $3K Challenge drops (about $100 profit per $49 attempt; skip ES LONDON) |
