@@ -1,5 +1,7 @@
 #866 addendum B: friend's ltf_sweep, buffer 1.0, $1,300 risk, one account
 
+target fills: touch
+
    0.5R [info] win rate 77.8% | Lucid $  4,601 / $ 13,076 / $ 16,151 | Topstep $  2,968 / $ 12,592 / $ 14,884
    0.6R [info] win rate 70.6% | Lucid $  3,359 / $ 12,058 / $ 14,404 | Topstep $  1,402 / $ 12,305 / $ 11,366
   0.75R        win rate 63.4% | Lucid $  3,659 / $ 11,007 / $ 15,796 | Topstep $  2,379 / $  7,379 / $ 14,192
