@@ -1762,3 +1762,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **Combined (backtest, one account, HOLDOUT 2024–26):** about $15.2K/yr at Lucid and $13.7K/yr at Topstep.
   - Both choices were made on the same history: watch the forward log.
   - The target change alters the friend's frozen rule: Jx's decision, ideally with the friend.
+
+## 2026-12-02 20:35 UTC check-in
+- **Bot:** opt-in `BRIDGE_TARGET_R` (unset = frozen 1:1; 0.75 = #866). Size opt-in is the existing `--risk`.
+  - Both are documented in HANDOFF (section "Friend's strategy: size and target opt-ins"), OFF until Jx decides.
+  - Full test suite passes.
+- **#820:** 99 orders; margins negative again (1 bps −1.57, 3 bps −5.18). Verdict at 150.
+- **Still waiting:** support replies (Topstep incl. the $1,300 size, Lucid, Finotive, IQ); the 2 Dec PC log; NQ data
+  past 27 Nov for the 30 Nov reconcile.
