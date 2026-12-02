@@ -1,0 +1,16 @@
+#850 Lucid commissions: 0 model ($1.24/micro) | A Lucid micros ($1.00) | B minis $3.50 + micros $1.00
+
+  NQ:ASIA    median 13 micros/trade; cost per trade 0 $15.94, A $12.86, B $7.41
+  NQ:LONDON  median 12 micros/trade; cost per trade 0 $14.83, A $11.96, B $7.23
+  NQ:NY      median 7 micros/trade; cost per trade 0 $10.70, A $8.63, B $6.18
+  ES:NY      median 12 micros/trade; cost per trade 0 $15.44, A $12.45, B $7.38
+  ES:LONDON  median 15 micros/trade; cost per trade 0 $18.37, A $14.82, B $7.91
+  touch   0: JUDGED $ 13,259/yr (cash $ 3,567) | HOLDOUT $ 13,096/yr
+  touch   A: JUDGED $ 13,926/yr (cash $ 3,446) | HOLDOUT $ 13,730/yr
+  touch   B: JUDGED $ 14,066/yr (cash $ 3,446) | HOLDOUT $ 14,174/yr
+  through 0: JUDGED $ 12,237/yr (cash $ 4,888) | HOLDOUT $ 11,141/yr
+  through A: JUDGED $ 12,920/yr (cash $ 3,767) | HOLDOUT $ 11,812/yr
+  through B: JUDGED $ 12,801/yr (cash $ 3,686) | HOLDOUT $ 11,953/yr
+
+  B vs A (touch): JUDGED +1.0%, HOLDOUT +3.2%
+DECISION #850: keep micros only

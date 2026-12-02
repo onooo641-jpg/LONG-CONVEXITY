@@ -1440,3 +1440,10 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - FFN's drawdown is judged at the session close (its rule articles), so wide zero-edge stops survive.
 - **Open (support Q18):** FFN's own bot policy for a strategy Jx wrote, the account limit, any activity rule, and a Rithmic
   login inside NinjaTrader (CrossTrade).
+
+## 2026-12-02 — #850 Lucid commissions: +5% correction; minis not worth building
+- Lucid's own table: MNQ/MES $0.50 per side ($1.00 round trip; the model used $1.24); NQ/ES $1.75 per side.
+- At Lucid's real micro price, #829 under all corrections is **$13.9K/yr (touch) / $12.9K/yr (realistic fills)**, holdout
+  $13.7K / $11.8K.
+- Sending the whole-mini part of each order as minis would cut commission about in half per trade. But it adds only 1–3%,
+  because Lucid's payout caps (5 payouts of up to $2,000, then live) absorb most of the extra profit. Not built.
