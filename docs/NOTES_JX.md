@@ -1573,3 +1573,14 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - A pre-commit hook now refuses Python syntax errors (one slipped into a commit and was fixed at once).
   - NF40 session 3 skipped (verdict already FAIL).
   - #858 token-sale refunds KILL on ROI.
+
+## 2026-12-02 06:50 UTC check-in
+- **Radar (run 46809739160):**
+  - Topstep "Economic releases" (8284211) changed. It only adds slippage advice: fills can land beyond the stop in
+    simulated and live trading; enable Auto-OCO. No rule change; register `news_rules` stays "risk" as before.
+  - The Topstep $500K "limited products" page and DayTraders' ±1-line edits are wording/navigation only.
+- **Forward log** (`data/forward/own822_log.csv`) is complete to 1 Dec; 2 Dec is logged by the 23:10 UTC job.
+- **#859 Pump.fun:** collector running (30-min commits). Fee verified on chain at 1.25%/side. Pump.fun's new "block 0
+  tax" (rate 0 for now) targets creation-slot snipers. Outcome-selection bug (`complete=false`) found and fixed before
+  data. See `docs/NOTES_NONPROP.md` when scored.
+- **#820:** run ends ~08:15 UTC; to be restarted.
