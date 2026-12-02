@@ -991,3 +991,6 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
     raises are small. **KILL on ROI.**
 - **What remains outside prop firms:** CoW solving (onboarding paused; reminder 15 Dec), the #522 forward test (to
   26 Jan), and #820 (trending to fail). No new subsidised area worth building today.
+- 2026-12-02 06:01 UTC: the scheduled NF40 Stage 2 session 3 task fired. Not run: NF40 already FAILED (it needed
+  ≥ +0.5 bps in all 3 sessions; session 2 was −0.74 bps), so a third session cannot change the verdict (staged-test rule:
+  kill early).
