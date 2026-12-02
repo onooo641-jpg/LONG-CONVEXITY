@@ -1712,3 +1712,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - His log risks ~$450–500 per trade (ours $900), so dollars differ by about 2×.
   - 29 Oct – 25 Nov (beyond our data, which ends 28 Oct): 14 trades, 11 wins.
 - Conclusion: every "friend's strategy" figure in this repo is on his real strategy.
+- **Follow-up, same day:** signals regenerated from `ltf_sweep.py` on our 1-minute data for 29 Oct – 27 Nov (temporary,
+  cache untouched) and simulated at $500 risk.
+  - **All 14 of his forward-log trades in that span reproduce exactly**, entry price and dollar P&L (his $3,271).
+  - So 42 of 42 forward trades match. His log runs at $500 risk, his launcher at $900, #863's best at $1,300.
