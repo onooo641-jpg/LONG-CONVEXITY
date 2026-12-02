@@ -1538,3 +1538,15 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   written answer.
 - 2026-12-02 03:40 UTC check-in: rules register and gate in force. Prop search 5 Stage 0: all KILL (BluSky 3-breach
   restriction). Lucid live repeat-blow risk added. Only the Lucid line passes the gate; the others wait on written answers.
+
+## 2026-12-02 — #857 friend's strategy at DayTraders: big backtest, but not the firm's rules paying
+- DayTraders has no same-strategy clause (only "trading for other people" and hedging are banned), so it would not need
+  the permission Topstep does. Rules register: all 22 categories filled.
+- **5 EOD 50K accounts: $33.7K/yr (2021–26), holdout $30.3K, cash $16.9K.**
+- **But coin flips make −$12/yr (50% positive).** DayTraders' rules don't subsidise trades; the money is the friend's
+  strategy's own edge. The strategy loses money on its own capital outside prop rules, so this line depends on that edge
+  holding. Weaker evidence than Topstep (coin flips +$7.7K, 78% positive) or Lucid.
+- Beside the Lucid own streams it mostly disappears: the anti-hedge filter (Lucid bans cross-firm hedging) skips 865
+  friend trades, leaving +$2.9K/yr.
+- **Use:** at most 1–2 DayTraders accounts as an edge-dependent extra, not a core line; or the core only if the own NY
+  streams are dropped.

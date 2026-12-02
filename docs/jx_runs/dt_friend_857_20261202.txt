@@ -1,0 +1,14 @@
+#857 friend's strategy on DayTraders EOD 50K (activity rule, DLL cap, $1.02 commission), 5 accounts
+
+  (a) $99 JUDGED : 5 accounts $ 33,677/yr (cash $16,910)
+  (a) $99 HOLDOUT: 5 accounts $ 30,318/yr (cash $ 6,785)
+  (a) $105 JUDGED : 5 accounts $ 33,393/yr (cash $17,900)
+  (a) $105 HOLDOUT: 5 accounts $ 30,021/yr (cash $ 7,175)
+
+  coin flip, 1 account, VALIDATE: median $-12/yr (50% positive)
+
+  anti-hedge across Lucid own streams + DayTraders friend skipped: NQ:ASIA 0, NQ:LONDON 0, NQ:NY 2, ES:NY 17, ES:LONDON 0, friend 865
+  (b) JUDGED : Lucid own $ 14,703 + DayTraders friend $  2,916 = $ 17,619/yr (cash $ 7,287)
+  (b) HOLDOUT: Lucid own $ 14,165 + DayTraders friend $ 11,841 = $ 26,005/yr (cash $ 3,108)
+
+  (b) worst dip over quarterly starts 2016-01..2025-10: $-17,049 (median $-7,287)
