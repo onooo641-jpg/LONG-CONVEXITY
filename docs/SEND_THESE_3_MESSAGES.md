@@ -1,5 +1,7 @@
 # Three messages to copy and paste (about 5 minutes in total)
 
+**Superseded 2026-12-02 by `docs/SEND_THESE_MESSAGES.md`** (friend does not trade the strategy; Finotive, IQ Capital and six more firms added).
+
 Send each from the account you would trade on (support chat or ticket). Paste the replies here or in `docs/support_replies/`.
 
 ## 1. Topstep (help.topstep.com → chat or ticket)
