@@ -1,2 +1,2 @@
-# #859 probe 2: GeckoTerminal trades for pump.fun bonding-curve pools
-upumpgt
+# #860 Finotive + IQ Capital official pages
+uprop6pages

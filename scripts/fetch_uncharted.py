@@ -6462,6 +6462,39 @@ def job_uprop4pages():
     print(f"  wrote prop4_pages.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)
 
 
+def job_uprop6pages():
+    """#860: official pages of Finotive Futures and IQ Capital Futures (Malaysia, bots, platforms, rules), 2-level crawl."""
+    import gzip
+    seeds = ["https://finotivefutures.com/", "https://www.finotivefutures.com/", "https://finotivefutures.com/faq",
+             "https://finotivefutures.com/terms-and-conditions", "https://help.finotivefutures.com/",
+             "https://iqcapital.io/", "https://www.iqcapital.io/", "https://iqcapital.io/futures", "https://iqcapital.io/faq",
+             "https://iqcapital.io/terms-and-conditions", "https://help.iqcapital.io/", "https://iqcapitalfutures.com/",
+             "https://www.iqcapitalfutures.com/", "https://help.iqcapitalfutures.com/"]
+    dom = re.compile(r'href="((?:https?://(?:www\.|help\.|support\.|app\.)?(?:finotivefutures\.com|iqcapital\.io|iqcapitalfutures\.com))?/[^"#?]*)"')
+    kw = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
+                    r"payout|drawdown|news|consisten|platform|ninja|rithmic|tradovate|ip|vps|account|article|collection|help", re.I)
+    out, queue, seen = {}, list(seeds), set()
+    for depth in range(3):
+        nxt = []
+        for u in queue:
+            if u in seen or len(out) >= 260:
+                continue
+            seen.add(u)
+            st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+            html = d if isinstance(d, str) else ""
+            out[u] = {"status": st, "text": _text(html)[:60000]}
+            base = re.match(r"https?://[^/]+", u).group(0)
+            for m in dom.finditer(html):
+                link = m.group(1)
+                link = base + link if link.startswith("/") else link
+                if kw.search(link) and link not in seen:
+                    nxt.append(link)
+            time.sleep(0.4)
+        queue = sorted(set(nxt))[:150]
+    (OUT / "prop6_pages.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote prop6_pages.json.gz: {len(out)} pages, {sum(1 for v in out.values() if v['status'] == 200)} ok", flush=True)
+
+
 def job_ulucidterms():
     """Lucid Trading full terms / prohibited-conduct text (shared-strategy check, PREREG_PROPSEARCH4 addendum)."""
     import gzip
