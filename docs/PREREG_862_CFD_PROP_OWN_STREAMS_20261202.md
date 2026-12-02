@@ -39,3 +39,10 @@ Then **rules gate:** all 22 categories, no unknown.
 - the worst dip.
 
 A pass is usable only after the MT5 connector is built and dry-run tested.
+
+## Addendum A (before any firm page is read or any figure computed): ES-stream cost and payout cadence
+- **US500 cost (ES streams):** 0.5 index points per round trip per ES-equivalent ($2.50 per micro). Typical US500 spread
+  is 0.4–0.6 points. US100: 1.5 points, as #296 ($3 per micro).
+- **Payouts:** modelled as soon as eligible, as #296. A firm's 14-day cycle is noted, not modelled.
+- **Consistency (if any) and min days:** modelled with the existing `XFARules` fields.
+- **Sensitivities (information only, not judged):** 2× cost, and 20% lower risk per trade.
