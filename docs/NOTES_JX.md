@@ -1703,3 +1703,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#863 (friend at $1,300)** stands; the bot is not switched until Jx says so and Topstep Q1 is asked with that size.
 - **#820:** 80 orders. At 1 bps +0.77 bps (45 wins); 3/5/10 bps negative. Verdict at 150.
 - **CFD render wait** stopped at its time limit; not needed (CFD family killed by the template test).
+
+## 2026-12-02 — Friend's real strategy verified against his own repo (Christopher0607/ICT-HANXIN, public parent of this fork)
+- `strategies/ltf_sweep.py` and all four TradingView scripts are **byte-identical** to this repo's.
+- His live launcher (`run_bridge.bat.example`): Topstep 50K, MNQ, `--risk 900`, entries to 15:30, flat 16:00, guard off.
+- His forward log (`docs/forward_log.csv`, 42 trades from 2026-08-31 to 2026-11-25) against our backtest: **all 28
+  overlapping days match** in date, side, entry price (to the tick) and win/loss.
+  - His log risks ~$450–500 per trade (ours $900), so dollars differ by about 2×.
+  - 29 Oct – 25 Nov (beyond our data, which ends 28 Oct): 14 trades, 11 wins.
+- Conclusion: every "friend's strategy" figure in this repo is on his real strategy.
