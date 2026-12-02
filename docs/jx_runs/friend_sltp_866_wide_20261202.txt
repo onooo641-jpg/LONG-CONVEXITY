@@ -1,0 +1,11 @@
+#866 friend's ltf_sweep, target_r x stop_buffer, NQ, $1,300 risk, one account; $/yr SEARCH / VALIDATE / HOLDOUT
+
+   1.0R buffer 1.0 (original) n= 2185 | Lucid $  3,174 / $  5,258 / $ 13,012 | Topstep $  2,059 / $  5,037 / $ 11,369
+     3R buffer 1.0            n= 2185 | Lucid $   -721 / $  2,106 / $    550 | Topstep $ -1,840 / $    567 / $ -1,609
+     4R buffer 1.0            n= 2185 | Lucid $    193 / $ -2,176 / $   -469 | Topstep $ -2,084 / $ -2,410 / $ -2,021
+     5R buffer 1.0            n= 2185 | Lucid $   -755 / $    266 / $ -1,318 | Topstep $ -2,034 / $ -2,263 / $ -1,740
+     7R buffer 1.0            n= 2185 | Lucid $ -1,284 / $ -3,016 / $ -2,096 | Topstep $ -2,042 / $ -2,898 / $ -2,434
+     9R buffer 1.0            n= 2185 | Lucid $ -1,074 / $ -2,696 / $ -1,473 | Topstep $ -1,885 / $ -2,930 / $ -2,521
+
+VERDICT #866: VALIDATE pick 1.0R / buffer 1.0 -> keep the original 1R / 1.0
+

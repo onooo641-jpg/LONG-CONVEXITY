@@ -28,3 +28,10 @@ Jx asked about "1 to 9" (reward-to-risk up to 1:9). Extension run with the same 
 - picked and judged exactly as the main grid, against the original 1R / 1.0 at both firms.
 
 `uv run python -m scripts.friend_sltp_866_20261202 --wide | tee docs/jx_runs/friend_sltp_866_wide_20261202.txt`
+
+## Addendum A result (`docs/jx_runs/friend_sltp_866_wide_20261202.txt`): 1:3 to 1:9 all lose; keep 1:1
+Per account, HOLDOUT $/yr:
+- Lucid: 1R +$13,012; 3R +$550; 4R −$469; 5R −$1,318; 7R −$2,096; 9R −$1,473.
+- Topstep: 1R +$11,369; 3R −$1,609 to 9R −$2,521.
+
+Larger targets cut the win rate, so the accounts breach in losing runs before the large wins arrive.
