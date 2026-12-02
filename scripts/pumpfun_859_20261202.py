@@ -32,6 +32,15 @@ def ts(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
 
 
+WSOL = "So11111111111111111111111111111111111111112"
+
+
+def sol_quoted(rec):
+    """Addendum F: every trade quoted in wrapped SOL (the quote token is fixed at creation)."""
+    q = {a["to_token_address"] if a["kind"] == "sell" else a["from_token_address"] for a in rec.get("trades", [])}
+    return q == {WSOL}
+
+
 def gt_trades(rec):
     out = []
     for a in rec["trades"]:
@@ -150,6 +159,9 @@ def coin_rows(coins, gt, early):
             continue
         if g["status"] == "pending":
             status["pending_40min_read"] += 1
+            continue
+        if g["status"] == "ok" and g["trades"] and not sol_quoted(g):
+            status["excluded_non_sol_quote"] += 1
             continue
         if g["status"] != "ok":
             status["failed"] += 1

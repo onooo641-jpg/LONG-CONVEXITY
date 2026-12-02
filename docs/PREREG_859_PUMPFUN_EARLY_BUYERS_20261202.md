@@ -157,3 +157,15 @@ If any bucket is not killed, before it is reported as anything but "under audit"
 - Coins already read once at ≥ 40 minutes under the earlier rule (`sampled_at` ≥ 1796193681) stay in the sample.
 - Selection is still by creation time only; nothing else changes (entries, exits, filters, costs, kill thresholds).
 - v2 start epoch: 1796196980.
+
+## Addendum F (2026-12-02, before any scoring): SOL-quoted coins only
+- **Found in the first reads:** about 6% of new coins (5 of 80) are not quoted in SOL. Pump.fun's `create_v2` lets a coin be
+  paired with another token: seen were USDC (`EPjFWd…`) and other mints (`Xsv9hR…`, `XsoCS1…`, `SPCXxc…`, `Ai8AhT…`).
+  For those coins, GeckoTerminal's "SOL" side is that token, and the on-chain `TradeEvent` SOL field is 0.
+- **Rule:** the test covers **coins whose trades are all quoted in wrapped SOL**. The quote token is fixed at creation and
+  known at entry, so this is not selection by outcome. Other coins are counted and reported as excluded.
+- **Bug check (Addendum D item 2) so far:**
+  - SOL-quoted trades: GeckoTerminal amounts equal the event amounts exactly (3 of 3).
+  - The busy coin read from the chain was non-SOL-quoted: token amounts matched GeckoTerminal; its quote amount is not
+    in the SOL field. It is excluded by this rule.
+  - The 20-coin check is repeated on SOL-quoted coins when the data is scored.

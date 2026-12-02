@@ -218,7 +218,12 @@ def rpc_early(limit):
         ta = max(x["block_timestamp"] for x in a["trades"]) if a["trades"] else ""
         tb = min(x["block_timestamp"] for x in b["trades"])
         return tb >= ta                                # a gap (or a shared second) between the two reads
-    todo = [next(iter(g.values())) for m, g in by.items() if m not in have and needs(g)][:limit]
+    wsol = "So11111111111111111111111111111111111111112"
+    def sol_quoted(g):                                 # addendum F: SOL-quoted coins only
+        q = {a["to_token_address"] if a["kind"] == "sell" else a["from_token_address"]
+             for r in g.values() for a in r.get("trades", [])}
+        return q == {wsol}
+    todo = [next(iter(g.values())) for m, g in by.items() if m not in have and needs(g) and sol_quoted(g)][:limit]
     out = ROOT / f"rpc_early_{time.strftime('%Y%m%d', time.gmtime())}.jsonl"
     for r in todo:
         sigs, before = [], None
