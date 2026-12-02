@@ -38,6 +38,7 @@ EVENTS = {
     "blocked_hedge": (4, "order blocked: would hedge"),
     "session_end_unproven": (4, "session end not proven flat"),
     "open_orders_unproven": (4, "open orders not proven empty"),
+    "inactivity_warning": (4, "account idle for 18+ days: place one small trade by hand (Lucid deletes at 30)"),
 }
 
 

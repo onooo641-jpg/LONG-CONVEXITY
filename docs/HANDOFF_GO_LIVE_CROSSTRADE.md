@@ -257,3 +257,10 @@ and run things there. This file carries the context between them.
   instead of sending one Lucid rejects. Leave it off on an evaluation.
 - The bot reads the tier from realised profit, which it tracks itself. After a payout, profit drops and so does the tier,
   as on Lucid's dashboard.
+
+## Inactivity warning (added 2026-12-02, #848)
+- Lucid deletes an account with no trade for 30 calendar days; TTP breaches one after 21. A quiet stream can go that long:
+  ES LONDON's longest gap since 2021 is 41 days.
+- At each start the bot checks when this account last held a position of ours. From 18 days on, it journals and sends
+  `inactivity_warning` to the phone.
+- **Then place one small trade by hand** (1 micro, in and out, P&L at least $1 either way). The bot never does this itself.

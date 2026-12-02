@@ -872,3 +872,42 @@ def test_an_unreadable_account_after_a_failed_order_means_no_retry(day, tmp_path
         eng.tick(minute)
     assert eng.handled
     assert "place_outcome_unknown" in [r["event"] for r in eng.journal.read()]
+
+
+# --------------------------------------------------------------------------
+# inactivity warning (#848: Lucid deletes an account after 30 idle days, TTP breaches after 21)
+
+def _idle_engine(tmp_path, rows):
+    import json as _json
+    path = tmp_path / "j.jsonl"
+    path.write_text("".join(_json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+    conf = cfg()
+    empty = pd.DataFrame(columns=["ts", "open", "high", "low", "close", "volume"])
+    return LiveEngine(cfg=conf, broker=DryRunBroker(conf, bars=empty), journal=Journal(path), risk_usd=1000.0), path
+
+
+def test_an_account_idle_for_18_days_raises_an_inactivity_warning(tmp_path):
+    now = pd.Timestamp("2026-12-20 14:00", tz="UTC")
+    rows = [{"ts": "2026-11-20T14:00:00+00:00", "event": "session_start", "account_id": 1, "account_name": None},
+            {"ts": "2026-11-25T15:00:00+00:00", "event": "position_seen", "account_id": 1, "account_name": None},
+            {"ts": "2026-12-20T14:00:00+00:00", "event": "session_start", "account_id": 1, "account_name": None}]
+    eng, path = _idle_engine(tmp_path, rows)
+    assert round(eng.inactivity_check(now)) == 25
+    assert any(r["event"] == "inactivity_warning" for r in Journal(path).read())
+
+
+def test_a_recent_position_means_no_warning(tmp_path):
+    now = pd.Timestamp("2026-12-20 14:00", tz="UTC")
+    rows = [{"ts": "2026-11-01T14:00:00+00:00", "event": "session_start", "account_id": 1, "account_name": None},
+            {"ts": "2026-12-15T15:00:00+00:00", "event": "position_seen", "account_id": 1, "account_name": None}]
+    eng, path = _idle_engine(tmp_path, rows)
+    assert eng.inactivity_check(now) < 18
+    assert not any(r["event"] == "inactivity_warning" for r in Journal(path).read())
+
+
+def test_another_accounts_position_does_not_count(tmp_path):
+    now = pd.Timestamp("2026-12-20 14:00", tz="UTC")
+    rows = [{"ts": "2026-11-01T14:00:00+00:00", "event": "session_start", "account_id": 1, "account_name": None},
+            {"ts": "2026-12-15T15:00:00+00:00", "event": "position_seen", "account_id": 2, "account_name": None}]
+    eng, path = _idle_engine(tmp_path, rows)
+    assert eng.inactivity_check(now) > 40

@@ -128,6 +128,9 @@ CLEAN_CHECKS_REQUIRED = 2
 #: one of them: that setup is retried, as it would be without a restart.
 #: Unexpected errors in a row before the loop cancels what is resting and stops (exit 1, so nothing shuts down).
 MAX_TICK_CRASHES = 10
+#: Warn when this account's last open position is this many days old. Lucid deletes an account after 30 calendar days
+#: without a trade (Active Status Policy 11404632); TTP breaches after 21 (#848). One small trade by hand resets it.
+INACTIVITY_WARN_DAYS = 18
 
 RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge", "placed_unconfirmed",
                             "place_outcome_unknown"})
@@ -198,6 +201,7 @@ class LiveEngine:
     entries_blocked: bool = False
     _history: pd.DataFrame | None = None
     _history_for: pd.Timestamp | None = None
+    _position_noted: bool = False
 
     def recover(self, now: pd.Timestamp) -> dict:
         """Rebuild today's memory after a restart, from the journal and the broker.
@@ -292,6 +296,33 @@ class LiveEngine:
             account_name=self.cfg.account_name,
             engine_id=self.cfg.engine_id,
         )
+
+    def inactivity_check(self, now: pd.Timestamp) -> float | None:
+        """Days since this account last held a position of ours (or since its first session here); warn at
+        INACTIVITY_WARN_DAYS. Lucid deletes an idle account at 30 days and TTP breaches at 21, and a quiet stream can go
+        that long (ES LONDON's longest gap since 2021 is 41 days). The bot never places a trade for this: a person does."""
+        def same(r):
+            return (str(r.get("account_id")) == str(self.cfg.account_id) and r.get("account_name") == self.cfg.account_name)
+        last = None
+        for r in self.journal.read():
+            if r.get("event") in ("position_seen", "session_start") and same(r):
+                if r.get("event") == "session_start" and last is not None:
+                    continue
+                try:
+                    ts = pd.Timestamp(r.get("ts"))
+                except (TypeError, ValueError):
+                    continue
+                ts = ts.tz_localize("UTC") if ts.tzinfo is None else ts
+                if r.get("event") == "position_seen" or last is None:
+                    last = ts
+        if last is None:
+            return None
+        days = (now - last).total_seconds() / 86400
+        if days >= INACTIVITY_WARN_DAYS:
+            self.journal.write("inactivity_warning", days=round(days, 1),
+                               why=f"no position on this account for {days:.0f} days: place one small trade by hand "
+                                   "(Lucid deletes at 30 days, TTP breaches at 21)")
+        return days
 
     def bars(self, now: pd.Timestamp) -> pd.DataFrame:
         start = day_start(now)
@@ -410,6 +441,11 @@ class LiveEngine:
             self.clean_checks = 0
             return False
 
+        if holding and not self._position_noted:
+            # The account traded today: the inactivity clock restarts (inactivity_check reads this).
+            self.journal.write("position_seen", account_id=self.cfg.account_id, account_name=self.cfg.account_name,
+                               at=now.isoformat())
+            self._position_noted = True
         if resting or holding:
             self.clean_checks = 0
             return False
@@ -793,6 +829,7 @@ def main(argv=None) -> int:
                         hedge=HedgeRegistry(cfg.hedge_registry) if cfg.hedge_registry else None)
     engine.announce()
     engine.recover(pd.Timestamp.now(tz="UTC"))
+    engine.inactivity_check(pd.Timestamp.now(tz="UTC"))
     log.info("%s | %s | contract %s | risk $%.0f/trade | entries until %02d:%02d ET, "
              "flat %02d:%02d, exits when nothing is left open",
              "LIVE" if args.live else "dry run", cfg.preset, cfg.contract_id,
