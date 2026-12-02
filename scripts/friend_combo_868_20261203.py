@@ -21,6 +21,10 @@ SPACE = {
     "target_r": [0.5, 0.6, 0.75, 1.0, 1.25], "max_risk_points": [60.0, 90.0, 120.0, 200.0],
 }
 N = 200
+from pathlib import Path  # noqa: E402
+OUT = Path("/tmp/claude-0/pf/868")
+
+
 
 
 def run(bars, kw):
@@ -32,8 +36,7 @@ def score(ev):
     return min(ev[f]["SEARCH"] + ev[f]["VALIDATE"] for f in FIRMS)
 
 
-def main():
-    bars = D.load("1m")
+def all_combos():
     rnd = random.Random(1)
     combos, seen = [], set()
     while len(combos) < N:
@@ -42,14 +45,35 @@ def main():
         if key not in seen:
             seen.add(key)
             combos.append(kw)
+    return combos
+
+
+def chunk(i, k):
+    """Run combos i, i+k, i+2k, ... and save them (4 parallel processes; the result does not depend on the split)."""
+    import json
+    bars = D.load("1m")
+    out = []
+    for j, kw in enumerate(all_combos()):
+        if j % k == i:
+            out.append({"j": j, "kw": kw, "ev": run(bars, kw)})
+            print(f"  chunk {i}: combo {j + 1} done", flush=True)
+    (OUT / f"chunk_{i}.json").write_text(json.dumps(out))
+
+
+def main():
+    import json
+    bars = D.load("1m")
+    combos = all_combos()
     bench = run(bars, {"target_r": 0.75})
     print(f"#868 {N} random combinations, $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
     print("  benchmark SEARCH+VALIDATE min over firms: $" + f"{score(bench):,.0f}/yr (shown as the sum of two windows' $/yr)\n", flush=True)
+    rows = sorted((r for f in sorted(OUT.glob("chunk_*.json")) for r in json.loads(f.read_text())), key=lambda r: r["j"])
+    assert [r["j"] for r in rows] == list(range(N)), "missing chunks"
     res = []
-    for i, kw in enumerate(combos, 1):
-        ev = run(bars, kw)
+    for r in rows:
+        kw, ev = r["kw"], r["ev"]
         res.append((score(ev), kw, ev))
-        print(f"  {i:>3} score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
+        print(f"  {r['j'] + 1:>3} score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
     res.sort(key=lambda x: -x[0])
     print("\nTop 3 (selected without the holdout), then HOLDOUT looked at once:")
     passed = []
@@ -67,4 +91,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--chunk" in sys.argv:
+        OUT.mkdir(parents=True, exist_ok=True)
+        i, k = map(int, sys.argv[sys.argv.index("--chunk") + 1].split("/"))
+        chunk(i, k)
+    else:
+        main()
