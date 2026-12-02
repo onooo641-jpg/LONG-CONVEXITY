@@ -194,6 +194,35 @@ def rpc_batch(sigs):
     return [None] * len(sigs)
 
 
+UNTIL_EXIT = False
+
+
+def exits_decided(tr, t0):
+    """Time after which no more trades are needed: for the creation-slot, 10 s and 60 s entries (bucket VWAP of buys),
+    the first trade at >= 2x or <= 0.5x the entry, or past entry + 30 min, plus 60 s for the next-trade fill.
+    None while any bucket is still open."""
+    def px(x):
+        return x["sol"] / x["tok"] if x["tok"] else None
+    ends = []
+    for horizon in (2, 10, 60):
+        b = [x for x in tr if x["t"] <= t0 + horizon and x["buy"]]
+        if not b or (tr[-1]["t"] or 0) <= t0 + horizon:
+            return None
+        entry = sum(x["sol"] for x in b) / sum(x["tok"] for x in b)
+        hit = None
+        for x in tr:
+            if x["t"] <= t0 + horizon:
+                continue
+            p = px(x)
+            if p and (p >= 2 * entry or p <= 0.5 * entry or x["t"] >= t0 + horizon + 1800):
+                hit = x["t"]
+                break
+        if hit is None:
+            return None
+        ends.append(hit + 60)
+    return max(ends)
+
+
 def rpc_early(limit):
     """For coins GeckoTerminal truncated (300 trades), read the first 40 minutes from the chain (TradeEvents)."""
     recs = []
@@ -242,7 +271,12 @@ def rpc_early(limit):
         sigs = sorted([s for s in sigs if not s.get("err") and (s.get("blockTime") or 0) <= t0 + READ_AGE_S],
                       key=lambda s: s.get("slot", 0))
         tr, missing = [], 0
+        stop_at = None                                 # --until-exit: stop once every entry bucket's exit is decided
         for k in range(0, len(sigs), 4):
+            if UNTIL_EXIT and stop_at is None and tr:
+                stop_at = exits_decided(tr, t0)
+            if stop_at is not None and (sigs[k].get("blockTime") or 0) > stop_at:
+                break
             if k % 200 == 0:
                 print(f"  {k}/{len(sigs)} read, {len(tr)} trades", flush=True)
             for tx in rpc_batch([s["signature"] for s in sigs[k:k + 4]]):
@@ -351,7 +385,10 @@ def main():
     ap.add_argument("--minutes", type=float, default=45)
     ap.add_argument("--hours", type=float, default=5.5)
     ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--until-exit", action="store_true")
     a = ap.parse_args()
+    global UNTIL_EXIT
+    UNTIL_EXIT = a.until_exit
     {"sample": lambda: sample(), "trades": lambda: trades(a.minutes), "loop": lambda: loop(a.hours),
      "rpc_early": lambda: rpc_early(a.limit)}[a.cmd]()
 

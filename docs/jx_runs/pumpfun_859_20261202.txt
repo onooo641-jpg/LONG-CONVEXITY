@@ -1,0 +1,17 @@
+#859 Stage 1 — coins sampled after fix: 863; status {'busy_missing': 17, 'excluded_non_sol_quote': 17, 'no_creation_slot': 3, 'no_trades': 21, 'not_read': 563, 'ok_gt': 265, 'ok_rpc': 1}
+/home/user/LONG-CONVEXITY/scripts/pumpfun_859_20261202.py:280: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  print(f"  creation times {datetime.utcfromtimestamp(min(t0s)):%Y-%m-%d %H:%M} .. {datetime.utcfromtimestamp(max(t0s)):%Y-%m-%d %H:%M} UTC; "
+  creation times 2026-12-02 07:35 .. 2026-12-02 09:08 UTC; trap-filtered out 101/245 (creator>10% 17, bundled>=3 20, serial>5 74)
+Entries (net of 1.25%/side fee, own impact, 0.003 SOL tx costs; 0.1 SOL per trade):
+  creation slot, unfiltered (filters not knowable): n=241 mean -10.5% (95% -18.3%..-2.7%) median -24.8% positive 24% TP hit 15.8% | fee-0 mean -8.1% | exits {'sl': 98, 'time': 13, 'mark': 92, 'tp': 38}
+  first 10 s, unfiltered: n=243 mean -7.9% (95% -15.6%..+0.1%) median -17.0% positive 25% TP hit 14.8% | fee-0 mean -5.5% | exits {'sl': 89, 'time': 14, 'mark': 104, 'tp': 36}
+  first 10 s, FILTERED (kill-test rule): n=142 mean +0.0% (95% -10.0%..+11.2%) median -6.4% positive 27% TP hit 16.2% | fee-0 mean +2.7% | exits {'time': 10, 'sl': 40, 'mark': 69, 'tp': 23}
+  first 60 s, unfiltered: n=245 mean -4.3% (95% -23.0%..+26.9%) median -18.8% positive 21% TP hit 4.9% | fee-0 mean -1.8% | exits {'mark': 150, 'time': 13, 'sl': 70, 'tp': 12}
+  first 60 s, filtered: n=144 mean -9.5% (95% -21.3%..+3.3%) median -7.1% positive 21% TP hit 4.9% | fee-0 mean -7.1% | exits {'time': 10, 'sl': 39, 'mark': 88, 'tp': 7}
+  Busy coins missing → scored as best case (+100% exit):
+  first 10 s, FILTERED + missing busy at best case: n=159 mean +9.9% (95% +0.2%..+20.3%) median -6.1% positive 35% TP hit 25.2% | fee-0 mean +12.7% | exits {'time': 10, 'sl': 40, 'mark': 69, 'tp': 23, 'best-case': 17}
+Failed reads 0 (0.0%); busy coins missing 17
+  Q1 wallets that fully exited a coin: 748; positive 37%; median -0.0045 SOL; top 1% take 68% of all winners' profit
+  Active early wallets (>= 20 buys within 10 s): 3; positive 67%; median +0.405 SOL; total +54.29 SOL (realised, fully exited coins only)
+Arithmetic: 2189 filtered trades/day in our sample (a subset of all coins) x 0.1 SOL x mean +0.0% = +25.6 SOL/yr (~$+3,324 at $130/SOL)
+VERDICT (filtered 10 s rule; kill if mean <= -10% with upper bound < 0, or TP hit < 2%): NOT KILLED at Stage 1 (cannot pass here; full 3-month test needed)
