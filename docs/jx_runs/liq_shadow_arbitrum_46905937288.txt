@@ -6,3 +6,8 @@ arbitrum: reopened 29 recorded unhealthy episodes
 arbitrum: head 529484950 cycles 556 debtors 14403 cand 1500 last_cycle 516 ms rpc ok/err 3520/1
 arbitrum: head 529486073 cycles 1112 debtors 14403 cand 1499 last_cycle 542 ms rpc ok/err 6943/2
 arbitrum: head 529487209 cycles 1473 debtors 14403 cand 1507 last_cycle 1152 ms rpc ok/err 9207/2
+arbitrum: head 529488351 cycles 1744 debtors 14403 cand 1512 last_cycle 965 ms rpc ok/err 10925/2
+arbitrum: head 529489463 cycles 2036 debtors 14403 cand 1515 last_cycle 956 ms rpc ok/err 12764/2
+arbitrum: head 529490544 cycles 2373 debtors 14404 cand 1513 last_cycle 1915 ms rpc ok/err 14875/2
+arbitrum: head 529491693 cycles 2576 debtors 14405 cand 1514 last_cycle 947 ms rpc ok/err 16200/2
+arbitrum: head 529492788 cycles 2868 debtors 14404 cand 1513 last_cycle 981 ms rpc ok/err 18051/4
