@@ -1609,3 +1609,19 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - Malaysia accepted by name; own bots OK (source code on request); copying own accounts OK.
     - Hedging across firms banned (anti-hedge filter); accounts with no trade in 8 days may be closed.
     - Flex 50K $139 promo. Funded rulebook being rendered.
+
+## 2026-12-02 08:25 UTC check-in
+- **#820:**
+  - 59 orders; every margin negative after the fill (1 bps −3.03, 3 bps −5.47 bps), worse than at 49.
+  - Run chained itself at 08:16. Verdict still waits for 150 as registered.
+- **#859 Pump.fun:**
+  - Collector v2: 753 coins sampled; 70 read at 10 min; 4 of 70 over the 300-trade cap at 10 min (to the chain read).
+  - Chain reader in the sandbox: 4 busy coins read, 0 missing transactions. Scoring once ~600 coins are complete.
+- **#860:**
+  - Finotive and IQ Capital pass Stage 0 (Malaysia, own bots, NinjaTrader).
+  - Pricing blocked by the rules gate: commission (both) and IQ's contract cap unknown → Q21–Q24 added.
+- **#861 (prop search 6) started:**
+  - Five listed firms never checked (Purdia, The5ers Futures, Hola Prime Futures, Phidias, NexGen): pages rendering
+    on GitHub.
+  - Plus a directory sweep (Prop Firm Match Malaysia + bots lists, others) for firms missing from
+    `docs/radar/prop_firms.csv`.
