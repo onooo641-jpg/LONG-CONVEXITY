@@ -1,0 +1,22 @@
+=== ulaunchpadprobe
+  https://ordify.world/: URLError, text 0, links 0, refund x0
+  https://ordify.world/projects: URLError, text 0, links 0, refund x0
+  https://ordify.world/refund-policy: URLError, text 0, links 0, refund x0
+  https://chaingpt.org/pad: 404, text 0, links 0, refund x0
+  https://pad.chaingpt.org/: 200, text 437, links 2, refund x0
+  https://pad.chaingpt.org/projects: 404, text 0, links 0, refund x0
+  https://kommunitas.net/: 403, text 0, links 0, refund x0
+  https://launchpad.kommunitas.net/: 403, text 0, links 0, refund x0
+  https://kommunitas.net/refund-policy: 403, text 0, links 0, refund x0
+  https://satopad.io/: URLError, text 0, links 0, refund x0
+  https://razrfi.com/: 200, text 1, links 0, refund x0
+  https://seedify.fund/: 403, text 0, links 0, refund x0
+  https://launchpad.seedify.fund/: URLError, text 0, links 0, refund x0
+  https://www.polkastarter.com/projects: 200, text 25, links 1, refund x0
+  https://daomaker.com/: 200, text 385, links 1, refund x0
+  https://gamestarter.com/: 504, text 0, links 0, refund x0
+  https://legion.cc/: 200, text 19549, links 2, refund x0
+  https://www.echo.xyz/: 200, text 5708, links 0, refund x0
+  https://buidlpad.com/: 403, text 0, links 0, refund x0
+  wrote launchpad_probe.json.gz: 19 pages
+=== ulaunchpadprobe done in 53s  ok 0 fail 0
