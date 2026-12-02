@@ -1,0 +1,29 @@
+# PREREG #868 (2026-12-03): random combination search over the friend's settings (test only)
+
+**Asked by Jx:** "there are thousands of combinations". #866/#867 varied settings one or two at a time. This tests
+combinations, with a bar raised for the number of tries.
+
+**Space** (values drawn independently, uniformly, seed 1; 200 combinations):
+- `lookback_candles` {2, 3, 4, 6, 8};
+- `min_penetration` {0.25, 0.5, 1.0, 2.0};
+- `confirm_within_bars` {10, 20, 30, 45, 60};
+- `min_fvg_size` {0.25, 0.5, 1.0, 2.0};
+- `entry_at` {mid, shallow, deep};
+- `stop_buffer_points` {0.5, 1.0, 2.0};
+- `target_r` {0.5, 0.6, 0.75, 1.0, 1.25};
+- `max_risk_points` {60, 90, 120, 200}.
+
+Fixed: the session window, one trade a day, $1,300 risk, NQ. Prop model as #865 (Lucid with scaling plan and DLL on open
+loss; Topstep 50K Consistency).
+
+**Benchmark:** the #866 setup (original rules, target 0.75R).
+
+**Selection without the holdout:** rank by the minimum over both firms of (SEARCH 2016–20 + VALIDATE 2021–23) $/yr.
+The top 3 go to HOLDOUT.
+
+**Pass:** a top-3 combination whose HOLDOUT (2024–26) $/yr is **≥ 1.20 × the benchmark's at both firms**, and
+whose SEARCH and VALIDATE are each ≥ the benchmark's at both firms.
+- The holdout is looked at once, for those 3 only.
+- Everything is reported.
+
+**Command:** `uv run python -m scripts.friend_combo_868_20261203 | tee docs/jx_runs/friend_combo_868_20261203.txt`

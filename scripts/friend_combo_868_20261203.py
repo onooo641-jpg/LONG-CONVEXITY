@@ -1,0 +1,70 @@
+"""#868 random combination search over the friend's ltf_sweep settings (docs/PREREG_868_FRIEND_COMBO_SEARCH_20261202.md).
+
+    uv run python -m scripts.friend_combo_868_20261203 | tee docs/jx_runs/friend_combo_868_20261203.txt
+"""
+import dataclasses as dc
+import random
+import sys
+
+sys.argv += ["--lucid-cons", "0.40", "--mae-dll"]
+import scripts.own_portfolio_822_20261201 as M  # noqa: E402
+from backtest.engine import BacktestConfig, simulate  # noqa: E402
+from ict import data as D  # noqa: E402
+from scripts.better_865_20261202 import FIRMS, evaluate  # noqa: E402
+from scripts.radar_price import scaled  # noqa: E402
+from strategies.ltf_sweep import LTFSweepConfig, generate_orders  # noqa: E402
+
+SPACE = {
+    "lookback_candles": [2, 3, 4, 6, 8], "min_penetration": [0.25, 0.5, 1.0, 2.0],
+    "confirm_within_bars": [10, 20, 30, 45, 60], "min_fvg_size": [0.25, 0.5, 1.0, 2.0],
+    "entry_at": ["mid", "shallow", "deep"], "stop_buffer_points": [0.5, 1.0, 2.0],
+    "target_r": [0.5, 0.6, 0.75, 1.0, 1.25], "max_risk_points": [60.0, 90.0, 120.0, 200.0],
+}
+N = 200
+
+
+def run(bars, kw):
+    t = M._filled(simulate(generate_orders(bars, dc.replace(LTFSweepConfig(), **kw)), bars, BacktestConfig(risk_per_trade_usd=900)))
+    return evaluate(scaled(t.sort_values("exit_ts").reset_index(drop=True), 1300 / 900))
+
+
+def score(ev):
+    return min(ev[f]["SEARCH"] + ev[f]["VALIDATE"] for f in FIRMS)
+
+
+def main():
+    bars = D.load("1m")
+    rnd = random.Random(1)
+    combos, seen = [], set()
+    while len(combos) < N:
+        kw = {k: rnd.choice(v) for k, v in SPACE.items()}
+        key = tuple(sorted(kw.items()))
+        if key not in seen:
+            seen.add(key)
+            combos.append(kw)
+    bench = run(bars, {"target_r": 0.75})
+    print(f"#868 {N} random combinations, $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
+    print("  benchmark SEARCH+VALIDATE min over firms: $" + f"{score(bench):,.0f}/yr (shown as the sum of two windows' $/yr)\n", flush=True)
+    res = []
+    for i, kw in enumerate(combos, 1):
+        ev = run(bars, kw)
+        res.append((score(ev), kw, ev))
+        print(f"  {i:>3} score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
+    res.sort(key=lambda x: -x[0])
+    print("\nTop 3 (selected without the holdout), then HOLDOUT looked at once:")
+    passed = []
+    for s, kw, ev in res[:3]:
+        ok = all(ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] and ev[f]["SEARCH"] >= bench[f]["SEARCH"]
+                 and ev[f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)
+        print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}")
+        for f in FIRMS:
+            print(f"     {f}: SEARCH ${ev[f]['SEARCH']:>7,.0f} VALIDATE ${ev[f]['VALIDATE']:>7,.0f} HOLDOUT ${ev[f]['HOLDOUT']:>7,.0f}"
+                  f"  | benchmark ${bench[f]['SEARCH']:>7,.0f} / ${bench[f]['VALIDATE']:>7,.0f} / ${bench[f]['HOLDOUT']:>7,.0f}")
+        print(f"     -> {'PASS' if ok else 'fail'}", flush=True)
+        if ok:
+            passed.append(kw)
+    print(f"\nVERDICT #868: {'combination(s) beating the benchmark by >= 20% at both firms: ' + str(passed) if passed else 'no combination beats the original rules at 0.75R by the registered margin'}")
+
+
+if __name__ == "__main__":
+    main()
