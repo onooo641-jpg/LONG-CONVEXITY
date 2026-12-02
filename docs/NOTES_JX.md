@@ -1470,3 +1470,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **At a drop:** buy about 2–3 Challenges per stream per month until the next expected drop. Keep about $1,000 per stream
   for the run of failures before a payout (95% of attempts fail).
 - The radar now watches the Topstep Labs page for new drops.
+
+## 2026-12-02 — #854 Topstep Static Combines with own streams: FAIL
+- −$4K to −$7K/yr at every size; coin flips negative too. The static floor ($2,000 on 50K) is hit before the target
+  ($4,000), so the Combines almost never pass.
+- Topstep's 5 funded slots stay for the friend's strategy (Q1). Own streams use Topstep only through $3K Challenge drops
+  (#853).

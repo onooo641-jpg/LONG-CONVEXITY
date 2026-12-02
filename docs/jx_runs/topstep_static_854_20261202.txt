@@ -1,0 +1,10 @@
+#854 #829's own streams on Topstep Static Combines, 5 accounts, real-time loss limit
+
+   50K Standard    risk $  900: $ -4,249/yr (cash $24,743) | holdout $ -5,302/yr | VALIDATE coin flip $ -5,688/yr | fail
+   50K Consistency risk $  900: $ -4,249/yr (cash $24,743) | holdout $ -5,302/yr | VALIDATE coin flip $ -5,688/yr | fail
+  100K Standard    risk $1,800: $ -5,382/yr (cash $31,343) | holdout $ -6,789/yr | VALIDATE coin flip $ -7,304/yr | fail
+  100K Consistency risk $1,800: $ -5,382/yr (cash $31,343) | holdout $ -6,789/yr | VALIDATE coin flip $ -7,304/yr | fail
+  150K Standard    risk $2,700: $ -7,196/yr (cash $41,903) | holdout $ -9,167/yr | VALIDATE coin flip $ -9,891/yr | fail
+  150K Consistency risk $2,700: $ -7,196/yr (cash $41,903) | holdout $ -9,167/yr | VALIDATE coin flip $ -9,891/yr | fail
+
+VERDICT #854: FAIL
