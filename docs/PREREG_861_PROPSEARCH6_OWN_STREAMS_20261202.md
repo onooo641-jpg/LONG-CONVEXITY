@@ -38,3 +38,17 @@ JUDGED 2021-01..2026-10, HOLDOUT 2024-01..2026-10.
     Firmup** and **Leeloo Trading**.
   - **Apex Trader Funding** was "unresolved" (bots on funded accounts).
 - These four get the same Stage 0 and rules gate as the five above (render job `firm:` selection).
+
+## Stage 0 result, part 1 (2026-12-02; `data/public/prop7_render*.json.gz`, official pages)
+| Firm | Stage 0 | Deciding wording / reason |
+|---|---|---|
+| Purdia Capital | **KILL (2)** | purdia.com/terms: "Semi-automated trading tools may be allowed when traders maintain active oversight … **Fully automated trading is strictly prohibited.** This includes unattended systems … set-and-forget systems". |
+| Phidias | **KILL (2)** | Malaysia not on its restricted list (phidiaspropfirm.com/rules), but its help centre allows only semi-automated trading with active human management (radar crawl, `PREREG_RADAR_20261121`); no full-automation permission on the rendered pages. |
+| NexGen ProTrader | **KILL (4)** | No working official site (certificate invalid / domain not resolving). |
+| The5ers Futures | unresolved | No restriction on Malaysia beyond sanctions. Commission **$2.50/side on micros** (5× Lucid's $0.50; FAQ 2026). Bans "EA from a third party" and bulk automatic orders that show "a trader is not behind the strategy". Own-bot policy and platform not stated. Third-party: max 2 × 50K accounts. Support question needed before anything else. |
+| Leeloo Trading | unresolved | Rithmic platform; cross-trader copying banned; Malaysia and bot policy not on the rendered pages. |
+| Savius, Swiss Firmup | unresolved | Official sites return 403 to the automated browser (recorded; not worked around). |
+| Hola Prime Futures, Apex | retry | HTTP 429 / timeouts; re-rendered with 12 s pacing. |
+
+Alert-assisted (semi-automated) use was modelled before for FuturesElite (#206/#251). It needs Jx at the screen for
+each signal and is not part of this own-bot search.
