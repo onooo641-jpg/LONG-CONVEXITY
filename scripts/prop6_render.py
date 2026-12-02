@@ -35,11 +35,19 @@ def grab(page, url, wait=2500):
 
 
 def rulebook(page):
-    """Click every rulebook item (1.01 ... 3.01) and every plan tab, keeping the text shown after each click."""
+    """Click every rulebook item (1.01 ... 3.01) and every plan tab, keeping the text shown after each click.
+    Also keep the raw HTML (Next.js pages embed their content in script payloads)."""
     out = {}
     d = grab(page, RULEBOOK)
     out[RULEBOOK] = d
-    items = page.locator("text=/^\\s*[1-3]\\.\\d\\d\\s/")
+    for u in (RULEBOOK, "https://iqcapital.io/futures"):
+        try:
+            page.goto(u, wait_until="networkidle", timeout=45000)
+            out[u + "#raw"] = {"status": 200, "text": page.content()[:3000000], "links": []}
+        except Exception as exc:  # noqa: BLE001
+            out[u + "#raw"] = {"status": f"error: {exc.__class__.__name__}", "text": "", "links": []}
+    page.goto(RULEBOOK, wait_until="networkidle", timeout=45000)
+    items = page.get_by_text(re.compile(r"^\s*[1-3]\.\d\d\s"))
     n = items.count()
     print(f"rulebook items: {n}", flush=True)
     for i in range(n):
