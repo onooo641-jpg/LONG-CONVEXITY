@@ -1,0 +1,6 @@
+#851 Lucid 50% consistency add-on, #829 streams, 5 accounts (#843 model, #850 commissions)
+
+  touch   JUDGED : 40% $ 13,926/yr | 50% $ 13,926/yr | extra $     0/yr over 66 evaluations/yr -> break-even add-on $0 per evaluation
+  touch   HOLDOUT: 40% $ 13,730/yr | 50% $ 13,730/yr | extra $     0/yr over 72 evaluations/yr -> break-even add-on $0 per evaluation
+  through JUDGED : 40% $ 12,920/yr | 50% $ 12,920/yr | extra $     0/yr over 66 evaluations/yr -> break-even add-on $0 per evaluation
+  through HOLDOUT: 40% $ 11,812/yr | 50% $ 11,812/yr | extra $     0/yr over 73 evaluations/yr -> break-even add-on $0 per evaluation
