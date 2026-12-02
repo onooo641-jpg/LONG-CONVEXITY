@@ -14,7 +14,10 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import base64
+import hashlib
 import json
+import struct
 import time
 import urllib.error
 import urllib.request
@@ -70,90 +73,196 @@ def gt_get(url):
     return None
 
 
-def loop(hours):
-    """Sample new coins every 10 minutes; read each coin's trades from GeckoTerminal once it is 40 minutes old."""
+DONE10, DONE40 = ROOT / "done10.txt", ROOT / "done40.txt"
+EARLY_AGE_S = 10 * 60
+
+
+def gt_read(r, tag, out):
+    d = gt_get(GT.format(pool=r["bonding_curve"]))
+    data = (d or {}).get("data")
+    rec = {"mint": r["mint"], "bonding_curve": r["bonding_curve"], "created_ms": r["created_ms"],
+           "creator": r["creator"], "read": tag, "read_at": int(time.time()),
+           "status": "ok" if isinstance(data, list) else "failed",
+           "truncated": isinstance(data, list) and len(data) >= 300,
+           "trades": [t["attributes"] for t in data] if isinstance(data, list) else []}
+    with out.open("a") as fh:
+        fh.write(json.dumps(rec) + "\n")
+    return rec
+
+
+def loop(hours, per_sample=30):
+    """v2 (addendum E): sample the 30 newest coins every 10 minutes; read each coin from GeckoTerminal at 10 minutes
+    old and, unless that read already hit 300 trades, again at 40 minutes old. The scorer merges the two reads."""
     ROOT.mkdir(parents=True, exist_ok=True)
     GT_DIR.mkdir(parents=True, exist_ok=True)
-    end, last_sample = time.time() + hours * 3600, 0.0
-    stamp = time.strftime("%Y%m%dT%H%M%S", time.gmtime())
-    out = GT_DIR / f"gt_{stamp}.jsonl"
+    end, last_sample, started = time.time() + hours * 3600, 0.0, None
+    out = GT_DIR / f"gt_{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}.jsonl"
     while time.time() < end:
         if time.time() - last_sample > 600:
-            sample(pages=2)
+            sample(pages=1, keep=per_sample)
             last_sample = time.time()
-        done = set(DONE.read_text().split()) if DONE.exists() else set()
+        d10 = set(DONE10.read_text().split()) if DONE10.exists() else set()
+        d40 = set(DONE40.read_text().split()) if DONE40.exists() else set()
         rows = [json.loads(l) for l in SAMPLE.read_text().splitlines()] if SAMPLE.exists() else []
+        rows = [r for r in rows if r.get("v") == 2 and r.get("bonding_curve") and r.get("created_ms")]
         now = time.time()
-        ready = [r for r in rows if r["mint"] not in done and r.get("bonding_curve") and r.get("created_ms")
-                 and now - r["created_ms"] / 1000 >= READ_AGE_S]
-        if not ready:
-            time.sleep(30)
-            continue
-        for r in ready[:20]:
-            d = gt_get(GT.format(pool=r["bonding_curve"]))
-            data = (d or {}).get("data")
-            rec = {"mint": r["mint"], "bonding_curve": r["bonding_curve"], "created_ms": r["created_ms"],
-                   "creator": r["creator"], "read_at": int(time.time()),
-                   "status": "ok" if isinstance(data, list) else "failed",
-                   "truncated": isinstance(data, list) and len(data) >= 300,
-                   "trades": [t["attributes"] for t in data] if isinstance(data, list) else []}
-            with out.open("a") as fh:
-                fh.write(json.dumps(rec) + "\n")
-            with DONE.open("a") as dh:
-                dh.write(r["mint"] + "\n")
+        age = lambda r: now - r["created_ms"] / 1000
+        due10 = sorted((r for r in rows if r["mint"] not in d10 and age(r) >= EARLY_AGE_S), key=lambda r: r["created_ms"])
+        due40 = sorted((r for r in rows if r["mint"] in d10 and r["mint"] not in d40 and age(r) >= READ_AGE_S),
+                       key=lambda r: r["created_ms"])
+        if due10:
+            r = due10[0]
+            rec = gt_read(r, "r10", out)
+            with DONE10.open("a") as fh:
+                fh.write(r["mint"] + "\n")
+            if rec["truncated"]:                       # busy from the start: the chain read covers it
+                with DONE40.open("a") as fh:
+                    fh.write(r["mint"] + "\n")
+        elif due40:
+            r = due40[0]
+            gt_read(r, "r40", out)
+            with DONE40.open("a") as fh:
+                fh.write(r["mint"] + "\n")
+        else:
+            time.sleep(20)
     print(f"loop done: {out}")
 
 
+DISC = hashlib.sha256(b"event:TradeEvent").digest()[:8]
+B58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
+
+
+def b58enc(b):
+    n, s = int.from_bytes(b, "big"), ""
+    while n:
+        n, r = divmod(n, 58)
+        s = B58[r] + s
+    return "1" * (len(b) - len(b.lstrip(b"\0"))) + s
+
+
+def b58dec(s):
+    n = 0
+    for c in s:
+        n = n * 58 + B58.index(c)
+    raw = n.to_bytes((n.bit_length() + 7) // 8, "big")
+    return b"\0" * (len(s) - len(s.lstrip("1"))) + raw
+
+
+def trade_events(tx, mint):
+    """Pump.fun TradeEvents for this mint: exact SOL (before fee) and token amounts, buyer/seller wallet.
+    Read from 'Program data:' logs and from emit_cpi inner instructions."""
+    blobs = []
+    for l in tx["meta"].get("logMessages") or []:
+        if l.startswith("Program data: "):
+            try:
+                blobs.append(base64.b64decode(l[14:]))
+            except ValueError:
+                pass
+    for grp in tx["meta"].get("innerInstructions") or []:
+        for ix in grp.get("instructions") or []:
+            d = ix.get("data")
+            if isinstance(d, str) and len(d) > 60:
+                try:
+                    raw = b58dec(d)
+                except ValueError:
+                    continue
+                if raw[8:16] == DISC:
+                    blobs.append(raw[8:])
+    out, seen = [], set()
+    for b in blobs:
+        if b[:8] != DISC or len(b) < 8 + 32 + 16 + 1 + 32 or b58enc(b[8:40]) != mint:
+            continue
+        sol, tok = struct.unpack_from("<QQ", b, 40)
+        key = (sol, tok, b[56])
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({"slot": tx["slot"], "t": tx.get("blockTime"), "w": b58enc(b[57:89]), "buy": bool(b[56]),
+                    "sol": sol / 1e9, "tok": tok / 1e6})
+    return out
+
+
+def rpc_batch(sigs):
+    body = [{"jsonrpc": "2.0", "id": i, "method": "getTransaction",
+             "params": [s, {"encoding": "json", "maxSupportedTransactionVersion": 1}]} for i, s in enumerate(sigs)]
+    for i in range(6):
+        d = get_json(RPC, json.dumps(body).encode())
+        time.sleep(1.05)
+        if isinstance(d, list) and not any((x.get("error") or {}).get("code") == 429 for x in d):
+            return [x.get("result") for x in sorted(d, key=lambda x: x["id"])]
+        time.sleep(2 ** i)
+    return [None] * len(sigs)
+
+
 def rpc_early(limit):
-    """For coins GeckoTerminal truncated (>= 300 trades), read the first 40 minutes from the chain, oldest first."""
+    """For coins GeckoTerminal truncated (300 trades), read the first 40 minutes from the chain (TradeEvents)."""
     recs = []
     for f in sorted(GT_DIR.glob("gt_*.jsonl")):
         recs += [json.loads(l) for l in f.read_text().splitlines()]
     have = set()
-    for f in ROOT.glob("rpc_early_*.jsonl.gz"):
-        with gzip.open(f, "rt") as fh:
-            have |= {json.loads(l)["mint"] for l in fh}
-    todo = [r for r in recs if r["truncated"] and r["mint"] not in have][:limit]
-    stamp = time.strftime("%Y%m%dT%H%M%S", time.gmtime())
-    with gzip.open(ROOT / f"rpc_early_{stamp}.jsonl.gz", "wt") as fh:
-        for r in todo:
-            sigs, before = [], None
-            for _ in range(60):
-                params = {"limit": 1000, **({"before": before} if before else {})}
-                page = rpc("getSignaturesForAddress", [r["mint"], params])
-                if not page:
-                    break
-                sigs += page
-                before = page[-1]["signature"]
-                if len(page) < 1000:
-                    break
-            sigs = sorted([s for s in sigs if not s.get("err")], key=lambda s: s.get("slot", 0))
-            t0 = (r["created_ms"] or 0) / 1000
-            tr = []
-            for s in sigs:
-                if (s.get("blockTime") or 0) > t0 + READ_AGE_S:
-                    break
-                tx = rpc("getTransaction", [s["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 0}])
-                if tx:
-                    x = parse(tx, r["mint"])
-                    if x:
-                        tr.append(x)
-            fh.write(json.dumps({"mint": r["mint"], "created_ms": r["created_ms"], "creator": r["creator"], "trades": tr}) + "\n")
-            print(f"rpc_early {r['mint'][:10]}: {len(tr)} trades", flush=True)
+    for f in ROOT.glob("rpc_early_*.jsonl"):
+        have |= {json.loads(l)["mint"] for l in f.read_text().splitlines()}
+    by = {}
+    for r in recs:
+        by.setdefault(r["mint"], {})[r.get("read", "legacy")] = r
+    def needs(g):
+        if "legacy" in g:
+            return g["legacy"]["truncated"]
+        a, b = g.get("r10"), g.get("r40")
+        if a is None or a["status"] != "ok":
+            return False
+        if a["truncated"]:
+            return True
+        if b is None or b["status"] != "ok" or not b["truncated"]:
+            return False
+        ta = max(x["block_timestamp"] for x in a["trades"]) if a["trades"] else ""
+        tb = min(x["block_timestamp"] for x in b["trades"])
+        return tb >= ta                                # a gap (or a shared second) between the two reads
+    todo = [next(iter(g.values())) for m, g in by.items() if m not in have and needs(g)][:limit]
+    out = ROOT / f"rpc_early_{time.strftime('%Y%m%d', time.gmtime())}.jsonl"
+    for r in todo:
+        sigs, before = [], None
+        for _ in range(100):
+            params = {"limit": 1000, **({"before": before} if before else {})}
+            page = rpc("getSignaturesForAddress", [r["mint"], params])
+            if not page:
+                break
+            sigs += page
+            before = page[-1]["signature"]
+            if len(page) < 1000:
+                break
+        print(f"  {r['mint'][:10]}: {len(sigs)} signatures listed", flush=True)
+        t0 = (r["created_ms"] or 0) / 1000
+        sigs = sorted([s for s in sigs if not s.get("err") and (s.get("blockTime") or 0) <= t0 + READ_AGE_S],
+                      key=lambda s: s.get("slot", 0))
+        tr, missing = [], 0
+        for k in range(0, len(sigs), 4):
+            if k % 200 == 0:
+                print(f"  {k}/{len(sigs)} read, {len(tr)} trades", flush=True)
+            for tx in rpc_batch([s["signature"] for s in sigs[k:k + 4]]):
+                if tx is None:
+                    missing += 1
+                else:
+                    tr += trade_events(tx, r["mint"])
+        with out.open("a") as fh:
+            fh.write(json.dumps({"mint": r["mint"], "created_ms": r["created_ms"], "creator": r["creator"],
+                                 "n_sigs": len(sigs), "missing_tx": missing, "source": "events", "trades": tr}) + "\n")
+        print(f"rpc_early {r['mint'][:10]}: {len(sigs)} sigs, {len(tr)} trades, {missing} missing", flush=True)
 
 
-def sample(pages=2):
+def sample(pages=2, keep=None):
     ROOT.mkdir(parents=True, exist_ok=True)
     seen = {json.loads(l)["mint"] for l in SAMPLE.read_text().splitlines()} if SAMPLE.exists() else set()
     new = 0
     with SAMPLE.open("a") as fh:
         for p in range(pages):
             d = get_json(COINS.format(off=50 * p))
-            for c in d or []:
+            for c in (d or [])[: keep if keep else None]:
                 if c.get("mint") and c["mint"] not in seen:
                     seen.add(c["mint"])
                     fh.write(json.dumps({"mint": c["mint"], "created_ms": c.get("created_timestamp"), "creator": c.get("creator"),
-                                         "bonding_curve": c.get("bonding_curve"), "sampled_at": int(time.time())}) + "\n")
+                                         "bonding_curve": c.get("bonding_curve"), "sampled_at": int(time.time()),
+                                         **({"v": 2} if keep else {})}) + "\n")
                     new += 1
             time.sleep(1.0)
     print(f"sample: +{new} coins, total {len(seen)}")

@@ -8,7 +8,6 @@ Reads data/pumpfun/sample.jsonl, data/pumpfun/gt/gt_*.jsonl and data/pumpfun/rpc
 from __future__ import annotations
 
 import argparse
-import gzip
 import json
 import math
 import random
@@ -47,6 +46,9 @@ def gt_trades(rec):
 
 
 def rpc_trades(rec):
+    if rec.get("source") == "events":           # exact Pump.fun TradeEvents (same amounts GeckoTerminal reports)
+        return sorted(({**x, "t": float(x["t"])} for x in rec["trades"] if x.get("t") and x["sol"] > 0 and x["tok"] > 0),
+                      key=lambda x: (x["slot"], x["t"]))
     out = []
     for x in rec["trades"]:
         if not x.get("t") or not x.get("tok"):
@@ -59,22 +61,47 @@ def rpc_trades(rec):
     return sorted(out, key=lambda x: (x["slot"], x["t"]))
 
 
+def merge(g):
+    """One record per coin. Legacy: one read at >= 40 min. v2 (addendum E): reads at 10 and 40 min, unioned;
+    complete only if the 10-min read is not truncated and the 40-min read reaches back past the 10-min read's end."""
+    if "legacy" in g:
+        return g["legacy"]
+    a, b = g.get("r10"), g.get("r40")
+    if a is None or a["status"] != "ok":
+        return {**(a or b), "status": "failed"}
+    if a["truncated"]:
+        return {**a, "truncated": True}
+    if b is None:
+        return {**a, "status": "pending"}
+    if b["status"] != "ok":
+        return {**b, "status": "failed"}
+    gap = b["truncated"] and b["trades"] and a["trades"] and \
+        min(x["block_timestamp"] for x in b["trades"]) >= max(x["block_timestamp"] for x in a["trades"])
+    seen, trades = set(), []
+    for x in a["trades"] + b["trades"]:
+        k = (x["tx_hash"], x["kind"], x["from_token_amount"], x["to_token_amount"])
+        if k not in seen:
+            seen.add(k)
+            trades.append(x)
+    return {**b, "truncated": bool(gap), "trades": trades}
+
+
 def load(fix_epoch):
     sample = {}
     for line in (ROOT / "sample.jsonl").read_text().splitlines():
         r = json.loads(line)
         sample.setdefault(r["mint"], r)
-    gt = {}
+    reads = defaultdict(dict)
     for f in sorted((ROOT / "gt").glob("gt_*.jsonl")):
         for line in f.read_text().splitlines():
             r = json.loads(line)
-            gt.setdefault(r["mint"], r)
+            reads[r["mint"]].setdefault(r.get("read", "legacy"), r)
+    gt = {m: merge(g) for m, g in reads.items()}
     early = {}
-    for f in sorted(ROOT.glob("rpc_early_*.jsonl.gz")):
-        with gzip.open(f, "rt") as fh:
-            for line in fh:
-                r = json.loads(line)
-                early.setdefault(r["mint"], r)
+    for f in sorted(ROOT.glob("rpc_early_*.jsonl")):
+        for line in f.read_text().splitlines():
+            r = json.loads(line)
+            early.setdefault(r["mint"], r)
     coins = {m: s for m, s in sample.items() if s.get("sampled_at", 0) >= fix_epoch and s.get("created_ms")}
     return coins, gt, early
 
@@ -120,6 +147,9 @@ def coin_rows(coins, gt, early):
         g = gt.get(m)
         if g is None:
             status["not_read"] += 1
+            continue
+        if g["status"] == "pending":
+            status["pending_40min_read"] += 1
             continue
         if g["status"] != "ok":
             status["failed"] += 1

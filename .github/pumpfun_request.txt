@@ -1,1 +1,1 @@
-# #859 collector restart (30-min commits) 2026-12-02T06:44:59Z
+# #859 collector v2 (two reads per coin) 2026-12-02T07:36:20Z

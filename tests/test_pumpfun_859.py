@@ -29,3 +29,19 @@ def test_stop_and_time_exit():
 def test_no_trades_after_entry_marks_last():
     ex, tp, why = P.score([tr(5, 1.3)], 1.0, 10)
     assert why == "mark" and math.isclose(ex, 1.3)
+
+
+def gtt(ts, h, kind="buy"):
+    return {"tx_hash": h, "kind": kind, "from_token_amount": "1", "to_token_amount": "1",
+            "block_timestamp": f"2026-12-02T00:{ts:02d}:00Z"}
+
+
+def test_merge_two_reads():
+    a = {"status": "ok", "truncated": False, "trades": [gtt(1, "a"), gtt(5, "b")]}
+    b = {"status": "ok", "truncated": True, "trades": [gtt(4, "c"), gtt(5, "b"), gtt(30, "d")]}
+    m = P.merge({"r10": a, "r40": b})
+    assert not m["truncated"] and len(m["trades"]) == 4
+    b_gap = {"status": "ok", "truncated": True, "trades": [gtt(20, "e"), gtt(30, "d")]}
+    assert P.merge({"r10": a, "r40": b_gap})["truncated"]
+    assert P.merge({"r10": {**a, "truncated": True}})["truncated"]
+    assert P.merge({"r10": a})["status"] == "pending"

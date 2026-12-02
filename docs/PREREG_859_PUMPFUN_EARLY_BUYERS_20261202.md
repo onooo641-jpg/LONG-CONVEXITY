@@ -139,3 +139,21 @@ If any bucket is not killed, before it is reported as anything but "under audit"
 3. Coins with no exit trigger are confirmed marked at their last trade, and no coin with a read record is dropped.
 4. Every truncated coin is confirmed either re-read from the chain or handled by Addendum B's two-way rule.
 5. The mean is recomputed without the top 1% of trades; a result that turns negative is reported as lottery-driven.
+
+## Addendum E (2026-12-02 07:36 UTC, before any scoring): two reads per coin (collector v2)
+- **Why:** the first 10 reads showed 2 of 10 coins at GeckoTerminal's 300-trade cap. Sampling 100 coins every 10 minutes
+  outran the read rate (≈ 600 reads/hour), so coins would be read later and more would be capped. The chain read of a
+  capped coin takes ≈ 8 minutes (≈ 3 transactions/s on the public node).
+- **v2 rule:**
+  - every 10 minutes, the **30 newest coins** are sampled (marked `"v": 2`);
+  - each coin is read at **≥ 10 minutes old** and, unless that read already hit 300 trades, again at **≥ 40 minutes old**;
+  - the two reads are unioned by transaction.
+  - A coin is complete if the 10-minute read is under the cap and the 40-minute read reaches back to (strictly before)
+    the last second of the 10-minute read. Otherwise it goes to the chain read (Addendum B rule unchanged).
+- **Chain read now decodes Pump.fun's own `TradeEvent`s** (exact SOL before fee, tokens, wallet) instead of balance
+  changes. On 3 trades checked, GeckoTerminal's amounts equal the event amounts exactly, so GeckoTerminal reports SOL
+  before the fee, and the 1.25% charge on top is not double-counted (part of Addendum D check 2).
+  Version-1 transactions are now requested (they were silently skipped before).
+- Coins already read once at ≥ 40 minutes under the earlier rule (`sampled_at` ≥ 1796193681) stay in the sample.
+- Selection is still by creation time only; nothing else changes (entries, exits, filters, costs, kill thresholds).
+- v2 start epoch: 1796196980.
