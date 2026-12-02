@@ -74,3 +74,12 @@ uv run python -m scripts.lucid_live_843_20261201 --friend | tee docs/jx_runs/luc
 ```
 uv run python -m scripts.lucid_live_843_20261201 --delay | tee docs/jx_runs/lucid_live_843_delay_20261202.txt
 ```
+
+## Addendum C (2026-12-02, information, before running it): stop slippage stress
+- #829's five streams rebuilt with `exit_slippage_ticks` 1 (default) and 3, then anti-hedge as `P.book`. Lucid's real micro
+  commission (#850 A), variant A, touch fills, JUDGED and HOLDOUT.
+- The 1-tick row must reproduce #850 A ($13,926).
+
+```
+uv run python -m scripts.slip_843c_20261202 | tee docs/jx_runs/slip_843c_20261202.txt
+```
