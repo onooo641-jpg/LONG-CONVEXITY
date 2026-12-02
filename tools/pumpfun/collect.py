@@ -225,6 +225,7 @@ def rpc_early(limit):
         return q == {wsol}
     todo = [next(iter(g.values())) for m, g in by.items() if m not in have and needs(g) and sol_quoted(g)][:limit]
     out = ROOT / f"rpc_early_{time.strftime('%Y%m%d', time.gmtime())}.jsonl"
+    done_recs = []
     for r in todo:
         sigs, before = [], None
         for _ in range(100):
@@ -249,10 +250,12 @@ def rpc_early(limit):
                     missing += 1
                 else:
                     tr += trade_events(tx, r["mint"])
-        with out.open("a") as fh:
-            fh.write(json.dumps({"mint": r["mint"], "created_ms": r["created_ms"], "creator": r["creator"],
-                                 "n_sigs": len(sigs), "missing_tx": missing, "source": "events", "trades": tr}) + "\n")
+        done_recs.append({"mint": r["mint"], "created_ms": r["created_ms"], "creator": r["creator"],
+                          "n_sigs": len(sigs), "missing_tx": missing, "source": "events", "trades": tr})
         print(f"rpc_early {r['mint'][:10]}: {len(sigs)} sigs, {len(tr)} trades, {missing} missing", flush=True)
+    if done_recs:                                      # written in one go at the end (the loop commits right after)
+        with out.open("a") as fh:
+            fh.write("".join(json.dumps(x) + "\n" for x in done_recs))
 
 
 def sample(pages=2, keep=None):
