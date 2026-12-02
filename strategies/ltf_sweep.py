@@ -72,6 +72,9 @@ class LTFSweepConfig(BaseConfig):
     # passes 0 and the sanity check stays where it belongs, in the backtest,
     # where it drops 1 of 3,625 days.
     min_session_bars: int = 60
+    #: Where in the fair value gap the limit sits: "mid" (the specified rule), "shallow" (the edge nearest price: fills
+    #: more often) or "deep" (the far edge). Test option only (#867); the default reproduces the frozen strategy exactly.
+    entry_at: str = "mid"
 
 
 def liquidity_pools(df15m: pd.DataFrame, lookback: int) -> pd.DataFrame:
@@ -198,6 +201,10 @@ def _from_sweep(session, i, direction, level, extreme, msb, gaps, step, config) 
     gap = window.iloc[-1]
 
     entry = float(gap["midpoint"])
+    if config.entry_at != "mid":
+        shallow = float(gap["top"]) if direction == BULLISH else float(gap["bottom"])
+        deep = float(gap["bottom"]) if direction == BULLISH else float(gap["top"])
+        entry = shallow if config.entry_at == "shallow" else deep
 
     # Protective extreme: the furthest point reached between the raid and the
     # structure break, not the sweeping bar's own wick.
