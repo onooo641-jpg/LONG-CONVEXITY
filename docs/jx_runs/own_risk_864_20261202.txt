@@ -1,0 +1,12 @@
+#864 own five streams at Lucid (scaling plan, DLL on open loss), risk per trade, 5 accounts
+
+  $  500        SEAR $   1,441/yr cash $ 1,601 | VALI $   4,881/yr cash $ 2,164 | HOLD $   7,386/yr cash $ 1,363
+  $  700        SEAR $   3,262/yr cash $ 2,002 | VALI $   8,519/yr cash $ 2,645 | HOLD $  11,643/yr cash $ 2,806
+  $  900        SEAR $   5,875/yr cash $ 2,804 | VALI $  14,732/yr cash $ 2,025 | HOLD $  14,875/yr cash $ 2,884
+  $1,100        SEAR $   6,252/yr cash $ 3,763 | VALI $  14,172/yr cash $ 2,732 | HOLD $  18,230/yr cash $ 3,525
+  $1,300        SEAR $   7,869/yr cash $ 3,844 | VALI $  20,299/yr cash $ 4,968 | HOLD $  19,419/yr cash $ 4,486
+  $1,500 [info] SEAR $   5,432/yr cash $ 3,924 | VALI $  14,595/yr cash $ 5,446 | HOLD $  11,562/yr cash $ 4,566
+  $2,000 [info] SEAR $   1,157/yr cash $ 6,089 | VALI $   6,525/yr cash $ 8,889 | HOLD $   8,794/yr cash $ 4,644
+
+  full 2016-26 real / coin-flip median (sum of 5): $900 $121,306 / $102,945; $900 $121,306 / $102,945
+VERDICT #864: pick $900 on VALIDATE -> keep $900

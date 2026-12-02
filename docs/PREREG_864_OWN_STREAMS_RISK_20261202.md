@@ -15,3 +15,18 @@ $900. The own streams were only tested on target and range length (#863 B), neve
 
 **Command:** `uv run python -m scripts.own_risk_864_20261202 | tee docs/jx_runs/own_risk_864_20261202.txt`; re-run
 once, identical.
+
+## Result (2026-12-02; `docs/jx_runs/own_risk_864_20261202.txt`, identical on re-run): keep $900 (by the rule)
+| Risk | SEARCH $/yr | VALIDATE $/yr (cash) | HOLDOUT $/yr |
+|---|---|---|---|
+| $900 (current) | 5,875 | 14,732 ($2,025) | 14,875 |
+| $1,100 | 6,252 | 14,172 ($2,732) | 18,230 |
+| $1,300 | 7,869 | 20,299 (**$4,968**) | 19,419 |
+| $1,500 [info] | 5,432 | 14,595 ($5,446) | 11,562 |
+
+- **Pick: $900.**
+  - $1,300 is excluded by the cash filter: its cash is $4,968, above 1.5 × $2,025.
+  - $1,100 has a lower VALIDATE.
+- **Information, not adopted:** $1,300 is higher in every window and still within the plan's $5,000 cash bar. A
+  re-registered test could consider it, but this rule keeps $900.
+- **The curve turns after $1,300**, unlike the old DLL artefact.
