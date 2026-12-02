@@ -1563,3 +1563,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     activate XFAs (register updated; it confirms the call-up risk).
   - #820 still at 49 orders (negative at all margins).
   - #857 (friend at DayTraders) recorded: edge-dependent, not structural.
+- 2026-12-02 — Topstep news-sizing check (friend's trades 2021–26, 1,199 trades):
+  - About 2 trades a year are open across 10:00 ET and about 2 across 14:00 at ≥ 20 micros (the cap on a new XFA),
+    counting every day, not only release days.
+  - The risk is small. If wanted: the bot skips entries in the 5 minutes before FOMC at 14:00. Register note updated.
