@@ -41,13 +41,15 @@ KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restri
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.I)
 PER_FIRM = 70
+WAIT = "networkidle"  # set to "domcontentloaded" by 'wait:dom' in the request file (sites that never go idle)
+PAUSE = 0.0           # seconds between pages, set by 'pause:N' (sites that rate-limit)
 
 
 def grab(browser, url):
     page = browser.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
     try:
-        r = page.goto(url, wait_until="networkidle", timeout=40000)
-        page.wait_for_timeout(1500)
+        r = page.goto(url, wait_until=WAIT, timeout=60000)
+        page.wait_for_timeout(4000 if WAIT != "networkidle" else 1500)
         txt = page.inner_text("body")[:60000]
         links = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
         d = {"status": r.status if r else None, "text": txt, "links": sorted(set(links))[:500]}
@@ -66,6 +68,11 @@ def main() -> int:
         b = p.chromium.launch()
         req = (Path(__file__).resolve().parent.parent / ".github" / "prop7_render_request.txt").read_text()
         only = [f for f in FIRMS if f"firm:{f}" in req]
+        global WAIT, PAUSE
+        if "wait:dom" in req:
+            WAIT = "domcontentloaded"
+        m = re.search(r"pause:(\d+)", req)
+        PAUSE = float(m.group(1)) if m else 0.0
         for firm, (seeds, doms) in FIRMS.items():
             if only and firm not in only:
                 continue
@@ -76,6 +83,9 @@ def main() -> int:
                     continue
                 seen.add(u)
                 d = grab(b, u)
+                if PAUSE:
+                    import time
+                    time.sleep(PAUSE)
                 out[u] = {**d, "firm": firm}
                 n += 1
                 print(f"{firm} {u}: {d['status']}, text {len(d['text'])}", flush=True)

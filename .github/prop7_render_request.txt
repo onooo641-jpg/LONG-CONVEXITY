@@ -1,2 +1,2 @@
-# #861 render: new firms from the directory sweep 2026-12-02T08:27:44Z
-firm:savius firm:swissfirmup firm:leeloo firm:apex
+# #861 render retry 2026-12-02T08:37:52Z
+firm:holaprime firm:apex wait:dom pause:12
