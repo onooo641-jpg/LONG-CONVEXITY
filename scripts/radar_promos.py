@@ -36,7 +36,7 @@ WHY_IT_MATTERS = {
     "Lucid": "LucidFlex 50K: Jx's own streams (#829) pass at the current price; any % off adds to profit.",
     "DayTraders": "Own streams fail there since #847 (minimum-activity rule); only the friend's strategy is unaffected.",
     "The Trading Pit": "Own streams pass on Futures Prime 50K at $99 (#837, $2,000 cap from 2 Dec). Futures Instant: max 2 accounts.",
-    "Funded Futures Network": "Own streams pass on Standard MAX 50K at $89 (50% off; #849); at the $178 list price only $4.3K/yr.",
+    "Funded Futures Network": "Own streams need 70% off AND a no-activation-fee promo at the same time (#849 B: $5.3K/yr); otherwise closed.",
 }
 FOLLOW = re.compile(r"(promo|sale|offer|discount|black-?friday|cyber|holiday|terms-and-conditions|club|giveaway)", re.I)
 SENT = re.compile(r"[^.!?\n]{0,160}?(\b\d{1,3}\s?%\s?off\b|\buse (?:promo )?code\b|\bpromo code\b|\bcoupon\b)[^.!?\n]{0,200}", re.I)

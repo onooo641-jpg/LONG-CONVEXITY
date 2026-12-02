@@ -1,0 +1,6 @@
+#849 addendum B: FFN Standard MAX 50K at $53.40 (code NEXUS), 3-in-29 activity rule
+
+  activation $120 touch  : $  3,460/yr (cash $ 5,896) | holdout $  3,045/yr | below bar
+  activation $120 through: $  3,193/yr (cash $ 5,223) | holdout $  2,453/yr | below bar
+  activation $  0 touch  : $  5,315/yr (cash $ 3,622) | holdout $  5,168/yr | meets #849 bar
+  activation $  0 through: $  4,903/yr (cash $ 3,534) | holdout $  4,449/yr | below bar

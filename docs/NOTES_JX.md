@@ -1501,3 +1501,6 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - Stop exits slipping 3 ticks instead of 1: $13.9K → $13.9K/yr (holdout $13.7K → $13.2K). Robust.
 - TTP's commission is not published: at $2.00 per micro (vs $1.24 assumed) #837 still makes $13.1K/yr. Robust.
 - The real sensitivity is entry timing: 1 minute late costs about 30% (#843 B). The bot alerts on late orders.
+- **FFN at today's 70% code (#849 B):** $3.5K/yr with the $120 activation. Only if a no-activation-fee promotion runs at
+  the same time: $5.3K/yr (holdout $5.2K, realistic fills $4.9K). It would also need the news-flat bot change. Watch for
+  both promos together; otherwise FFN stays closed.
