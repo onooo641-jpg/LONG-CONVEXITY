@@ -1504,3 +1504,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **FFN at today's 70% code (#849 B):** $3.5K/yr with the $120 activation. Only if a no-activation-fee promotion runs at
   the same time: $5.3K/yr (holdout $5.2K, realistic fills $4.9K). It would also need the news-flat bot change. Watch for
   both promos together; otherwise FFN stays closed.
+- **$3K Challenge with a Topstep code:** Topstep's affiliate and referral codes cover Topstep Labs too (pricing page:
+  "Trading Combine, Topstep Labs, or an Evaluation Challenge").
+  - 20% off ($39.20): about $110 per attempt.
+  - 50% referral, until 7 Dec ($24.50): about $125 per attempt.
+  - Arithmetic on #853's $100 at $49; each attempt's fee falls by that much.
