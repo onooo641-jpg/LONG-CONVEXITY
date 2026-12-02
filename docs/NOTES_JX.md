@@ -1716,3 +1716,19 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   cache untouched) and simulated at $500 risk.
   - **All 14 of his forward-log trades in that span reproduce exactly**, entry price and dollar P&L (his $3,271).
   - So 42 of 42 forward trades match. His log runs at $500 risk, his launcher at $900, #863's best at $1,300.
+
+## 2026-12-02 16:05 UTC — 30 Nov reconcile and CrossTrade practice runs (scheduled check)
+- **30 Nov reconcile: still blocked.** `data/processed/nq_1m.parquet` ends 2026-11-27 18:14 UTC; the monthly download has
+  not added 30 Nov yet. The placed key `2026-11-30T15:37:00+00:00|buy` (entry 26959.25, stop 26891.25, target 27027.25,
+  qty 6) cannot be checked against `generate_orders` until it does. The HANDOFF reconcile item stays open.
+- **1 Dec practice run: FAIL** (38 rows).
+  - The exit test placed and protected its probe, then 31 order-state reads timed out (`exit_probe_query_failed`) and
+    it gave up (`exit_probe_failed`).
+  - The dry run then placed its 15:03 UTC sell bracket correctly; one `tick_error`.
+  - Fixed in 6a98d21a (timeouts count as connection errors; the read-only POST is retried).
+- **2 Dec practice run: FAIL with 0 journal rows** (pushed by the PC at 14:25 UTC). The bot wrote nothing, so it stopped
+  before its first row.
+  - Not reproducible here: imports and the offline preflight with the PC's CrossTrade settings (Sim101, 'MNQ 12-26',
+    LucidFlex 50K) pass 11/11 on the current code, which includes today's news-blackout change.
+  - Most likely PC-side: NinjaTrader or the CrossTrade add-on not running, or the PC asleep.
+  - **For Jx:** open `data\crosstrade_dryrun_20261202.log` on the PC (console transcript) and send its last lines.
