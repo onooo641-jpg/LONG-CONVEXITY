@@ -28,3 +28,7 @@ identical.
 ## Addendum A (mechanical fix after a crash, before any verdict line was produced)
 The first run crashed on a YM candidate with no trades in one window (`daily_from_recycle` on an empty frame). A window
 with fewer than 5 trades now scores $0/yr for that window. Nothing else changes; the full run is repeated.
+
+## Addendum B (second mechanical fix, before a verdict line)
+A window can contain trades yet produce no account events in `recycle` (empty timeline). Such a window also scores $0,
+with a printed note.

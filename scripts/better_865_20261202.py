@@ -55,7 +55,11 @@ def evaluate(t):
         for w in WINS:
             lo, hi = M.WIN[w]
             n = ((t.entry_ts >= pd.Timestamp(lo, tz="UTC")) & (t.entry_ts < pd.Timestamp(hi, tz="UTC"))).sum()
-            out[f][w] = M.pstats(M.series(t, rules, dll, w), w)[1] if n >= 5 else 0.0   # too few trades in the window: $0
+            try:
+                out[f][w] = M.pstats(M.series(t, rules, dll, w), w)[1] if n >= 5 else 0.0   # too few trades: $0
+            except AttributeError:     # recycle produced no account events in the window (addendum B): $0
+                out[f][w] = 0.0
+                print(f"    note: no account events for {f} {w}; scored $0", flush=True)
     return out
 
 
