@@ -1639,3 +1639,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#859:** 300 coins read at 10 min, 218 complete at 40 min, 7 busy coins read from the chain. The chain reader moved
   to a GitHub workflow (`pumpfun_rpc.yml`) after the sandbox loop hit its 2-hour limit. Scoring at ~600 complete.
 - **#820** run in progress (59 orders at 08:16, all margins negative). Radar: no new run since 05:05 UTC.
+
+## 2026-12-02 ~11:00 UTC — bot news blackout covers all high-impact US releases
+- `bridge/news.py` now also reads `data/public/news_calendar.json`: high-impact USD releases from the public
+  ForexFactory weekly feed (third-party), refreshed daily by the radar workflow (job `unewscal`).
+- Blackout window per firm (config `news_before_min` / `news_after_min`; env `BRIDGE_NEWS_BEFORE_MIN` / `_AFTER_MIN`).
+  Finotive funded: 3 / 3 (its rule is 2 minutes either side).
+- Tests added (`tests/test_news.py`); full suite passes.
+- First fetch: 106 events this week, 2 high-impact USD (NFP and average hourly earnings, Fri 4 Dec 13:30 UTC). The bot
+  sees them together with FOMC (9 Dec 19:00 UTC).
+- Settings are in `docs/HANDOFF_GO_LIVE_CROSSTRADE.md` (news section).
