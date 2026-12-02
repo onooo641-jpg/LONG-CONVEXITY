@@ -26,6 +26,7 @@ LUCID = "support.lucidtrading.com/en/articles/"
 TTP = "support.thetradingpit.com/en/articles/"
 TS = "help.topstep.com/en/articles/"
 DT = "daytraders.com/help/articles/"
+FIN = "help.finotivefutures.com/en/articles/"
 
 REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     # ------------------------------------------------------------------ LucidFlex 50K, Jx's own streams (#829)
@@ -198,6 +199,43 @@ REGISTER["LucidFlex 50K (friend's strategy)"] = {
                                "repeat-blow cooldown risk as for own streams (Q16)."),
     "activity_inactivity": ("ok", LUCID + "11404632", "30 days; the friend's longest gap since 2021 is 8 days."),
     "fees_price_reset_activation": ("risk", LUCID + "11404620", "Modelled at $80.50 / $80 (Jx's checkout; may be promo)."),
+}
+
+
+# Finotive Futures 1-Step 50K, Jx's own streams (#860). Source: help centre rendered 2026-12-02
+# (data/public/prop6_render.json.gz) and finotivefutures.com plan table.
+REGISTER["Finotive 1-Step 50K (own streams #860)"] = {
+    "malaysia_access": ("ok", FIN + "8", "Not on the simulated (Volumetrica / NinjaTrader) or the live restricted lists."),
+    "bots_own_strategy": ("ok", FIN + "29", "'Trading bots and automated trading systems, including ... personal automated "
+                          "strategies, are allowed' in evaluation and funded; may be asked to verify ownership."),
+    "coordination_other_people": ("ok", FIN + "30", "Own strategy; copying third parties / signal services banned."),
+    "hedging_cross_account_firm_user": ("risk", FIN + "51", "Opposing positions across own accounts, other traders or "
+        "other prop firms banned, incl. correlated contracts. Anti-hedge filter across Jx's streams (modelled); the streams "
+        "also run at Lucid in the same direction only if the filter covers both firms (bridge per-engine hedge guard)."),
+    "account_caps": ("ok", FIN + "13", "Evaluations unlimited; funded capital <= $1,000,000 in total (5 x 50K is $250K)."),
+    "purchase_limits_availability": ("risk", "finotivefutures.com", "$107 is a 40%-off promo (list $179); priced at both."),
+    "fees_price_reset_activation": ("modelled", FIN + "35", "One-time $107 promo / $179 list; evaluation reset within 14 days "
+        "at the discounted price; no activation fee; funded reset 5x fee (not used)."),
+    "commission": ("unknown", FIN + "16", "No commission figure on the help centre or plan table. Support Q21."),
+    "eval_target_drawdown": ("modelled", FIN + "19", "$3,000 target; $2,000 EOD trailing max drawdown, locks at start."),
+    "eval_consistency_min_days_time_limit": ("ok", FIN + "19", "None in evaluation; no time limit."),
+    "daily_loss_limit": ("modelled", FIN + "21", "$1,250 soft breach (positions closed for the day): per-trade cap."),
+    "funded_drawdown_lock": ("modelled", FIN + "24", "Locks at the starting balance the first time profit reaches $2,000."),
+    "payout_rules": ("modelled", FIN + "57", "Buffer $2,000 kept; +$500 new profit per cycle; 3 days >= $125; 40% "
+        "consistency per cycle; min $500; caps $2,000 first / $2,500 later (modelled $2,000 all: conservative); 90%."),
+    "scaling_plan_contract_caps": ("modelled", FIN + "19", "4 minis / 40 micros; no funded scaling plan."),
+    "move_to_live_or_callup": ("modelled", FIN + "62", "Live review after payout 5 (discretionary): modelled as the account "
+        "finishing after 5 payouts; live account and bonus ignored (conservative)."),
+    "activity_inactivity": ("modelled", FIN + "16", "Account ends after 15 straight calendar days without trading."),
+    "trading_hours_flat": ("ok", FIN + "50", "Auto-flat 15:55 CT; the streams are intraday."),
+    "news_rules": ("risk", FIN + "28", "Funded: no orders 2 min either side of high-impact news; profit inside the window "
+        "removed. Bot blackout must cover all high-impact releases, not only FOMC. Not modelled."),
+    "hold_time_microscalping_hft": ("ok", FIN + "55", "<= 50% of profit from trades under 30 s; ORB trades hold minutes."),
+    "copy_trading_limits": ("ok", FIN + "30", "Copying between accounts Jx solely owns is allowed, incl. other prop firms."),
+    "device_ip_vps": ("ok", FIN + "56", "No device sharing between traders; avoid VPN/IP changes."),
+    "stacking_gambling_rolling": ("risk", FIN + "56", "'Gambling Behaviour and Account Rolling: ... repeatedly purchasing "
+        "evaluation accounts with aggressive exposure in the expectation that one will eventually produce a payout' goes "
+        "to manual review. The recycle model re-buys after breaches at fixed 1.25R. Support Q22."),
 }
 
 
