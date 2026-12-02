@@ -8,7 +8,9 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
 2. **Lucid Q16** (move to live: evaluations closed? cooldown? cash-out?): confirms #843's assumptions.
 3. **Topstep Q1** (the friend's strategy on Jx's own account): unlocks the friend's line at Topstep.
 4. ~~FFN Q18~~: no longer needed. FFN's own articles answered it, and #849 now fails.
-5. **TTP Q11 / Q15** (only if Jx accepts the SC alert-list caveat): about +$14K/yr (#837).
+5. **TTP Q11 / Q15 / Q20** (only if Jx accepts the SC alert-list caveat): about +$14K/yr (#837). Q20 (one account per
+   IP) decides whether it is possible at all.
+6. **Topstep Q19** (Challenges vs 'Account Stacking'): decides #853.
 
 Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep reserve Combine; #840 FAIL anyway), Q14
 (DayTraders S2F: closed by #847's activity rule), Q15 partly (TTP Instant max 2 accounts).
@@ -100,3 +102,13 @@ Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep
 ## Funded Futures Network (#849)
 18. "May I run my own automated strategy (written by me) on Standard MAX 50K accounts through NinjaTrader? How many funded
     accounts may one person hold? Is there a minimum-activity or inactivity rule? Do you accept residents of Malaysia?"
+
+## Added 2026-12-02 from the rules register (`scripts/rule_gate.py`)
+19. **Topstep (Challenges, extends Q2):** "On $3K Challenges I would run my own automated strategy at a fixed size of
+    about 10 micros. Most attempts end at the $1,000 limit and I buy another. Is that 'Account Stacking' under your
+    Prohibited Trading Strategies page? And may a position opened before a scheduled news release (for example FOMC) stay
+    open through it at the 10-micro maximum?"
+20. **TTP (extends Q15):** "Your device policy says 'One Account Per IP / Network — accessing multiple accounts from the
+    same IP address or network is not allowed.' May I trade several of my own Futures Prime accounts from my one home
+    computer? How many Futures Prime accounts may one person hold? Is a Futures Prime Earning Account ever moved to live,
+    and does that close my other accounts?"

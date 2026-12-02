@@ -1,14 +1,17 @@
 # Welcome back (work done 2026-12-01 while Jx was away)
 
 ## Numbers to use now (after every correction made on 1–2 Dec)
+**Only the Lucid line passes the new rules gate (`uv run python -m scripts.rule_gate`).** Every other line is waiting on a
+firm's written answer.
+
 | Plan (backtest 2021–26) | $/yr | Holdout 2024–26 | Cash needed | Needs |
 |---|---|---|---|---|
 | **Lucid 5 own streams (#829)** | **$12.9–13.9K** | $11.8–13.7K | $3.4–3.8K | Lucid OK on NY streams vs friend (Q17); 20 clean forward sessions |
 | + Topstep 1 × friend | about +$2.2K (PL4) | +$4.0K | about $0 | Topstep OK on the friend's strategy (Q1). Small because your anti-hedge filter skips its trades that run against your NY streams (about +$6K/yr alone) |
 | ~~+ DayTraders S2F / EOD own (#841, #836)~~ | — | | | **Closed by #847:** DayTraders' minimum-activity rule (4 days of $200+ per 30) keeps closing zero-edge accounts |
-| + TTP Prime 5 own (#837) | +$14.0K | +$17.8K | +$3.2K | You accept TTP's SC alert-list caveat (Q11). Re-priced with TTP's new $2,000 payout cap (from 2 Dec) |
+| + TTP Prime 5 own (#837) | +$14.0K | +$17.8K | +$3.2K | **Blocked until TTP answers Q20:** TTP's device policy says one account per IP. Also needs you to accept the SC alert-list caveat (Q11) |
 | ~~+ FFN 5 own (#849)~~ | — | | | **Closed:** FFN's own articles add a $120 activation fee, a 3-days-in-29 activity rule and a news-flat rule ($2.9K/yr) |
-| Topstep $3K Challenge drops, own streams (#853) | about $100 profit per $49 Challenge | $117 | about $1K per stream | Only when Topstep runs a drop (the radar watches the Labs page) |
+| Topstep $3K Challenge drops, own streams (#853) | about $100 profit per $49 Challenge | $117 | about $1K per stream | **Blocked until Topstep answers Q19:** this use looks like their banned 'Account Stacking'. Do not buy before a written OK |
 | Plan E: Topstep 5 + Lucid 5, all the friend's | about $60K | | about $11K | Both firms OK the friend's strategy (Q1, Q3); friend not trading there |
 
 - **Own lines together: Lucid + TTP ≈ $28K/yr** (PL6 without FFN's $5.6K, which is now closed). The same trades at both firms

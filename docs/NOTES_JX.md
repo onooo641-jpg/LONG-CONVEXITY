@@ -1509,3 +1509,30 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - 20% off ($39.20): about $110 per attempt.
   - 50% referral, until 7 Dec ($24.50): about $125 per attempt.
   - Arithmetic on #853's $100 at $49; each attempt's fee falls by that much.
+
+## 2026-12-02 — Rules register and gate (the fix for today's reversals), and what it found
+- **Why:** today's results kept reversing because a firm rule had not been read before the test:
+  - Lucid's 40% rule, funded scaling plan and move to live;
+  - DayTraders' activity rule;
+  - FFN's activation, inactivity and news rules;
+  - TTP's new cap.
+  **New rule for this repo:** before any test or plan figure, every one of 22 rule categories is filled from the firm's
+  own pages, each with a source and a status (`backtest/rules_register.py`). `uv run python -m scripts.rule_gate` lists
+  every unknown and risk; a product with an unknown cannot count in a plan. Test: `tests/test_rules_register.py`.
+- **Found on the first pass (output: `docs/jx_runs/rule_gate_20261202.txt`):**
+  - **Topstep $3K Challenge (#853): compliance-blocked.**
+    - Topstep's "Account Stacking" ban: "repeatedly trading aggressively, hitting the MLL in one account, then switching
+      to another account and repeating ... run high-risk attempts until a large win occurs". That describes #853: about
+      70% of the floor risked per trade, 95% of attempts bust, then buy the next one.
+    - Topstep also bans "trading your full Maximum Position Size directly into a scheduled major news event", and 10
+      micros is the Challenge maximum.
+    - Not usable without Topstep's written OK (Q2, extended).
+    - Correction: the $1.5K and $6K Challenges allow 5 purchases per trader ever, so they are not repeatable.
+  - **TTP Futures Prime (#837): blocked pending TTP.** TTP's device policy says "One Account Per IP / Network — accessing
+    multiple accounts from the same IP address or network is not allowed". Read literally, it rules out 5 accounts from
+    Jx's PC. Also unknown: TTP's account limit and any live transition (Q15).
+  - **Lucid (#829):** every category filled; one risk, the NY streams vs the friend (Q17).
+  - **Topstep friend line:** risks are coordination (Q1), stacking (Q2), call-up and news sizing. Inactivity is fine (the
+    friend's longest gap is 8 days).
+- **What counts today:** only Lucid's own streams, about $12.9–13.9K/yr, subject to Q17. Everything else waits on a
+  written answer.

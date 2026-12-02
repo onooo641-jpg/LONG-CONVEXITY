@@ -1,0 +1,158 @@
+"""Rules register: every rule category, per product the plan depends on, with its official source and status.
+
+Lesson of 2026-12-01/02: results kept reversing because a firm rule had not been read (Lucid 40% / scaling plan / move to
+live; DayTraders activity; FFN activation / inactivity / news; TTP cap; Topstep account stacking; TTP one account per IP).
+From now on a product counts in a plan only when every category below is filled from the firm's own pages
+(`scripts/rule_gate.py` fails otherwise).
+
+Status values:
+  "modelled"  the rule is in the backtest (name the field/test);
+  "ok"        read and does not affect this use (say why);
+  "risk"      read, and it may block or change this use: needs the firm's written answer (name the support question);
+  "unknown"   not found on the firm's pages yet: the product cannot count in a plan.
+"""
+from __future__ import annotations
+
+CATEGORIES = (
+    "malaysia_access", "bots_own_strategy", "coordination_other_people", "hedging_cross_account_firm_user",
+    "account_caps", "purchase_limits_availability", "fees_price_reset_activation", "commission",
+    "eval_target_drawdown", "eval_consistency_min_days_time_limit", "daily_loss_limit", "funded_drawdown_lock",
+    "payout_rules", "scaling_plan_contract_caps", "move_to_live_or_callup", "activity_inactivity",
+    "trading_hours_flat", "news_rules", "hold_time_microscalping_hft", "copy_trading_limits", "device_ip_vps",
+    "stacking_gambling_rolling",
+)
+
+LUCID = "support.lucidtrading.com/en/articles/"
+TTP = "support.thetradingpit.com/en/articles/"
+TS = "help.topstep.com/en/articles/"
+
+REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
+    # ------------------------------------------------------------------ LucidFlex 50K, Jx's own streams (#829)
+    "LucidFlex 50K (own streams #829)": {
+        "malaysia_access": ("ok", LUCID + "11404636", "Malaysia not on the restricted list (PROP_VERIFY 2026-11-22)."),
+        "bots_own_strategy": ("ok", LUCID + "11404728", "'Automated trading systems and trade copiers are permitted'."),
+        "coordination_other_people": ("ok", LUCID + "11404734", "Own strategy; no shared-strategy clause found."),
+        "hedging_cross_account_firm_user": ("risk", LUCID + "11404734",
+            "Bans hedging across own accounts (anti-hedge filter, modelled) AND between users/firms: NY streams are opposite "
+            "the friend's trades 31-38% of the time (#845). Support Q17."),
+        "account_caps": ("modelled", LUCID + "11404617", "5 funded per household across products; 10 evals; 5 live."),
+        "purchase_limits_availability": ("ok", LUCID + "12945790", "On sale continuously."),
+        "fees_price_reset_activation": ("modelled", LUCID + "11404620",
+            "One-time $80.50 DLL ON / reset $80 (Jx checkout 2026-11, promo; list price to re-check), no activation."),
+        "commission": ("modelled", LUCID + "11508978", "MNQ/MES $0.50 per side (#850)."),
+        "eval_target_drawdown": ("modelled", LUCID + "12945815", "$3,000 target, $2,000 EOD (close-only), lock +$100."),
+        "eval_consistency_min_days_time_limit": ("modelled", LUCID + "12945805", "40%; no time limit; never binds (#851)."),
+        "daily_loss_limit": ("modelled", LUCID + "12945790", "DLL ON $1,200 soft: per-trade cap."),
+        "funded_drawdown_lock": ("modelled", LUCID + "12945815", "EOD, locks at +$100; payout locks it (payout_locks_mll)."),
+        "payout_rules": ("modelled", LUCID + "12945796", "5 days >= $150, 50% up to $2,000, min $500, 90%, 5 payouts."),
+        "scaling_plan_contract_caps": ("modelled", LUCID + "12945808", "Funded 20/30/40 micros (#842 funded_ladder)."),
+        "move_to_live_or_callup": ("modelled", LUCID + "16558826", "Payout 5 -> all live, sim closed (#843). Q16."),
+        "activity_inactivity": ("modelled", LUCID + "11404632", "30 days without a trade deletes (#848; bot alert)."),
+        "trading_hours_flat": ("ok", LUCID + "11404729", "Flat by 4:45 PM ET; streams flat by 3:55 PM."),
+        "news_rules": ("ok", LUCID + "11404728", "News allowed on Flex."),
+        "hold_time_microscalping_hft": ("ok", LUCID + "11404742", "Flag only if >50% of profit from trades <= 5 s."),
+        "copy_trading_limits": ("ok", LUCID + "11404728", "Trade copiers permitted; streams differ per account anyway."),
+        "device_ip_vps": ("ok", LUCID + "11404728", "No device/IP/VPS restriction found on Lucid's pages."),
+        "stacking_gambling_rolling": ("ok", LUCID + "11404728", "No stacking/rolling clause found; fixed $900 risk."),
+    },
+    # ------------------------------------------------------------------ TTP Futures Prime 50K, own streams (#837)
+    "TTP Futures Prime 50K (own streams #837)": {
+        "malaysia_access": ("risk", "SC Malaysia Investor Alert List", "TTP listed since 2025-12-06; Jx's decision (Q11)."),
+        "bots_own_strategy": ("ok", TTP + "836071", "Automation allowed; HFT/grid/martingale prohibited."),
+        "coordination_other_people": ("ok", TTP + "835070", "Own strategy."),
+        "hedging_cross_account_firm_user": ("risk", TTP + "836071",
+            "Cross-account hedging prohibited; same NY-vs-friend question as Lucid (Q17 to TTP)."),
+        "account_caps": ("unknown", TTP + "836068", "Max Futures Prime accounts per person not stated (Q15)."),
+        "purchase_limits_availability": ("ok", TTP + "836068", "On sale continuously."),
+        "fees_price_reset_activation": ("modelled", "thetradingpit.com/futures", "$99, reset $79, activation $0 (promo)."),
+        "commission": ("risk", TTP + "836080", "Not published; robust up to $2.00/micro (#837 D). Q15."),
+        "eval_target_drawdown": ("modelled", TTP + "836071", "$3,000, $2,000 EOD on closed balance, 30-day challenge."),
+        "eval_consistency_min_days_time_limit": ("modelled", TTP + "836071", "40% raises target; 3 trading days; 30 days."),
+        "daily_loss_limit": ("ok", TTP + "836071", "Daily pause $1,000 (auto-close for the day); trades risk $900."),
+        "funded_drawdown_lock": ("modelled", TTP + "836071", "Trailing to static at start balance."),
+        "payout_rules": ("modelled", TTP + "836079", "5 days >= $150 first, 50% of buffer, cap $2,000 (from 2 Dec), "
+                         "every 7 days (#837 B/C)."),
+        "scaling_plan_contract_caps": ("ok", TTP + "836071", "5/50; fewer contracts at lower balance (streams use <= 22)."),
+        "move_to_live_or_callup": ("unknown", TTP + "836068", "No live-transition rule found for Futures Prime."),
+        "activity_inactivity": ("modelled", TTP + "836071", "21 days hard breach (#848; bot alert)."),
+        "trading_hours_flat": ("risk", TTP + "836071", "Force-close 14:55 CT; 'no overnight' wording vs ASIA stream (Q11)."),
+        "news_rules": ("ok", TTP + "836071", "News trading allowed on Futures Prime."),
+        "hold_time_microscalping_hft": ("ok", TTP + "836071", "Micro-scalping prohibited; streams hold minutes."),
+        "copy_trading_limits": ("ok", "PROP_VERIFY", "Copying only across up to 5 own accounts; streams differ."),
+        "device_ip_vps": ("risk", TTP + "835070",
+            "'One Account Per IP / Network - accessing multiple accounts from the same IP address or network is not "
+            "allowed.' Literal reading blocks 5 accounts from Jx's PC. Must ask TTP (Q15)."),
+        "stacking_gambling_rolling": ("ok", TTP + "836071", "Account rolling = all-in then minimal trades; fixed $900 risk."),
+    },
+    # ------------------------------------------------------------------ Topstep $3K Challenge, own streams (#853)
+    "Topstep $3K Challenge (own streams #853)": {
+        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "bots_own_strategy": ("ok", TS + "10305426", "Bots via TopstepX API from own device; no 'unfair technology'."),
+        "coordination_other_people": ("risk", TS + "10296582", "Bans trading the same/opposite strategy with others; "
+                                      "NY streams vs the friend (Q1/Q17 to Topstep)."),
+        "hedging_cross_account_firm_user": ("risk", TS + "10296582", "As above."),
+        "account_caps": ("ok", TS + "15520357", "Unlimited in the Challenge Round; 5 in the Payout Round."),
+        "purchase_limits_availability": ("risk", TS + "15520357", "Limited drops, first come first served; each drop's "
+                                         "parameters differ ($1.5K/$6K: 5 per trader ever)."),
+        "fees_price_reset_activation": ("modelled", TS + "15520357", "$49 per attempt, no resets, free activation."),
+        "commission": ("ok", TS + "8284213", "Topstep commissions as modelled ($1.24/micro all-in)."),
+        "eval_target_drawdown": ("modelled", TS + "15520357", "+$3,000 per round, static -$1,000 on open P&L."),
+        "eval_consistency_min_days_time_limit": ("ok", TS + "15520357", "No consistency or minimum days. Lifespan not "
+                                                 "stated for the $3K; judged under the strictest seen (90 days, other "
+                                                 "Challenges): attempts last ~8 trades (~2 weeks)."),
+        "daily_loss_limit": ("ok", TS + "15520357", "None."),
+        "funded_drawdown_lock": ("ok", TS + "15520357", "No funded phase: fixed $3,000 payout, account closes."),
+        "payout_rules": ("modelled", TS + "15520357", "Fixed $3,000 after round 2, no split."),
+        "scaling_plan_contract_caps": ("modelled", TS + "15520357", "10 micros / 1 mini."),
+        "move_to_live_or_callup": ("ok", TS + "15520357", "Account closes after the payout."),
+        "activity_inactivity": ("ok", TS + "15520357", "Not stated for the $3K; judged under 30 days (other Challenges): "
+                                "NY streams' longest gap since 2021 is 21 days; ES LONDON (41 days) is excluded."),
+        "trading_hours_flat": ("ok", TS + "10490293", "Topstep flat 3:10 PM CT; streams flat 3:55 PM ET."),
+        "news_rules": ("risk", TS + "10305426", "'Trading your full Maximum Position Size directly into a scheduled major "
+                       "news event' is prohibited; 10 micros is the Challenge maximum and NY trades can be open at news."),
+        "hold_time_microscalping_hft": ("ok", TS + "10305426", "SIM-fill abuse rules target seconds-long scalping."),
+        "copy_trading_limits": ("ok", TS + "10296582", "Own accounts."),
+        "device_ip_vps": ("ok", TS + "8284116", "Own device required for API bots; Jx's PC."),
+        "stacking_gambling_rolling": ("risk", TS + "10305426",
+            "'Account Stacking: repeatedly trading aggressively, hitting the MLL in one account, then switching to another "
+            "account and repeating ... run high-risk attempts until a large win occurs.' #853 risks ~70% of the floor per "
+            "trade and 95% of attempts bust: needs Topstep's written OK (Q2 extended)."),
+    },
+    # ------------------------------------------------------------------ Topstep 50K Consistency, the friend's strategy
+    "Topstep 50K Consistency (friend's strategy)": {
+        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "bots_own_strategy": ("ok", TS + "10305426", "API bots from own device allowed."),
+        "coordination_other_people": ("risk", TS + "10296582", "'Trade the same or opposite strategy simultaneously' with "
+                                      "others is coordinated trading; the friend runs the same model (Q1)."),
+        "hedging_cross_account_firm_user": ("modelled", TS + "10296582", "Anti-hedge filter across Jx's accounts (PL4)."),
+        "account_caps": ("modelled", TS + "8284217", "5 active XFAs; passed Combines wait (#840)."),
+        "purchase_limits_availability": ("ok", TS + "14289835", "Combines on sale continuously."),
+        "fees_price_reset_activation": ("modelled", TS + "14289835", "$49/mo, reset $49, activation $149."),
+        "commission": ("modelled", TS + "8284213", "MNQ $1.22-1.24 all-in."),
+        "eval_target_drawdown": ("modelled", TS + "8284204", "$3,000; $2,000 EOD trailing; real-time on open P&L."),
+        "eval_consistency_min_days_time_limit": ("modelled", TS + "8284197", "55% best day raises the target."),
+        "daily_loss_limit": ("ok", TS + "10490293", "Optional DLL; not chosen in the model."),
+        "funded_drawdown_lock": ("modelled", TS + "8284204", "Locks at $0; first payout locks it."),
+        "payout_rules": ("modelled", TS + "8284233", "Consistency path: 3 days, 40%, 50% up to $3,000, 90/10."),
+        "scaling_plan_contract_caps": ("modelled", TS + "8284223", "XFA scaling plan 20/30/50 micros."),
+        "move_to_live_or_callup": ("risk", TS + "13747178", "Call-up closes all XFAs; not modelled in plan figures "
+                                   "(sensitivity: docs/PREREG_TOPSTEP_CALLUP_20261129.md)."),
+        "activity_inactivity": ("ok", TS + "8284215", "XFA closes after 30 days without trading; the friend's longest "
+                                "gap 2021-26 is 8 days."),
+        "trading_hours_flat": ("ok", TS + "10490293", "Day ends 3:10 PM CT; the friend's model is flat by 3:30 PM ET."),
+        "news_rules": ("risk", TS + "10305426", "No full-size entries directly into major news; the friend's model "
+                       "sizes to $900 risk, often near the 50-micro cap."),
+        "hold_time_microscalping_hft": ("ok", TS + "10305426", "Minutes-long trades."),
+        "copy_trading_limits": ("ok", TS + "10296582", "Own accounts only."),
+        "device_ip_vps": ("ok", TS + "8284116", "Own device for API bots."),
+        "stacking_gambling_rolling": ("risk", TS + "10305426", "Account Stacking clause; recycling after busts (Q2)."),
+    },
+}
+
+
+def status(product: str) -> dict[str, list[str]]:
+    rows = REGISTER[product]
+    out = {"missing": [c for c in CATEGORIES if c not in rows]}
+    for s in ("unknown", "risk", "modelled", "ok"):
+        out[s] = [c for c, v in rows.items() if v[0] == s]
+    return out
