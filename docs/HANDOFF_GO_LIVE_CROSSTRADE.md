@@ -282,3 +282,9 @@ and run things there. This file carries the context between them.
 - The calendar comes from the Federal Reserve's own page (fetch job `ufomc`); re-run it once a year. Tested in
   `tests/test_news.py`.
 - Measured exposure without it: about 2 friend trades a year at full size across 14:00.
+
+## Launch scripts (added 2026-12-02; not tested on Windows here)
+- **Lucid own streams:** `scripts\own829_dryrun.ps1 -Session NY|LONDON|ASIA -Account <name> [-Funded] [-Live]`. Dry run by
+  default; `-Live` asks you to type LIVE. The FOMC blackout and the shared hedge registry are on.
+- **Topstep, friend's strategy:** `scripts\topstep_friend.ps1 -AccountId <id> [-Funded] [-Live]` (before the first `-Live` run, do the one-off round-trip proof: `uv run python -m bridge.live --roundtrip`). Only after Topstep's
+  written OK (Q1). Same hedge registry, so it never holds the opposite side to your Lucid engines.

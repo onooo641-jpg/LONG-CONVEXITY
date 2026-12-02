@@ -1567,3 +1567,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - About 2 trades a year are open across 10:00 ET and about 2 across 14:00 at ≥ 20 micros (the cap on a new XFA),
     counting every day, not only release days.
   - The risk is small. If wanted: the bot skips entries in the 5 minutes before FOMC at 14:00. Register note updated.
+- 2026-12-02 06:30 UTC check-in:
+  - Bot: FOMC news blackout from the Fed's official calendar (next decision 9 Dec), tested.
+  - Launchers: `-Live` switch on the Lucid launcher; new `topstep_friend.ps1`. Full test suite passes.
+  - A pre-commit hook now refuses Python syntax errors (one slipped into a commit and was fixed at once).
+  - NF40 session 3 skipped (verdict already FAIL).
+  - #858 token-sale refunds KILL on ROI.

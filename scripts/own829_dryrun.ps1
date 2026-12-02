@@ -12,7 +12,8 @@ param(
     [string]$NqInstrument = "MNQ 12-26",
     [string]$EsInstrument = "MES 12-26",
     [string]$Preset = "LucidFlex 50K",
-    [switch]$Funded    # funded Lucid account: apply Lucid's scaling plan (20/30/40 micros; #842)
+    [switch]$Funded,   # funded Lucid account: apply Lucid's scaling plan (20/30/40 micros; #842)
+    [switch]$Live      # send real orders (asks you to type LIVE first). Default: dry run, nothing sent.
 )
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)
@@ -34,6 +35,13 @@ $engines = @{
     "LONDON" = @(@("session_orb_LONDON_30", "NQ", $NqInstrument), @("session_orb_ES_LONDON_30", "ES", $EsInstrument));
     "NY"     = @(@("session_orb_NY_15", "NQ", $NqInstrument), @("session_orb_ES_NY_15", "ES", $EsInstrument))
 }
+$liveArg = @()
+if ($Live) {
+    $ok = Read-Host "LIVE mode sends real orders to account $Account. Type LIVE to continue"
+    if ($ok -ne "LIVE") { throw "Not confirmed; nothing started." }
+    $liveArg = @("--live")
+}
+$env:BRIDGE_NEWS_FILE = "$PWD\data\public\fomc_calendar.json"
 $procs = @()
 foreach ($e in $engines[$Session]) {
     $env:BRIDGE_STRATEGY = $e[0]
@@ -42,11 +50,11 @@ foreach ($e in $engines[$Session]) {
     $journal = "data\journal_own829_$($e[0]).jsonl"
     $log = "data\own829_$($e[0]).log"
     # Each child inherits the variables set just above (strategy, market, instrument).
-    $procs += Start-Process -FilePath "uv" -ArgumentList @("run", "python", "-m", "bridge.live", "--journal", $journal, "--risk", "900") `
+    $procs += Start-Process -FilePath "uv" -ArgumentList (@("run", "python", "-m", "bridge.live", "--journal", $journal, "--risk", "900") + $liveArg) `
         -RedirectStandardOutput $log -RedirectStandardError "$log.err" -NoNewWindow -PassThru
     Write-Host "started $($e[0]) on $($e[1]) ($($e[2])), pid $($procs[-1].Id), journal $journal"
 }
-Write-Host "`nRunning as a dry run. Each engine stops by itself after its session's flat time. Waiting..."
+Write-Host "`nRunning $(if ($Live) {'LIVE'} else {'as a dry run'}). Each engine stops by itself after its session's flat time. Waiting..."
 $procs | Wait-Process
 foreach ($p in $procs) { Write-Host "pid $($p.Id) exit $($p.ExitCode)" }
 Write-Host "Send the data\journal_own829_*.jsonl files back to Claude (or commit them under docs\jx_runs)."
