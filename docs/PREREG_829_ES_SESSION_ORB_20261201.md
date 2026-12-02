@@ -86,3 +86,15 @@ uv run python -m scripts.es_session_orb_829_20261201 | tee docs/jx_runs/es_sessi
 
 **Planning figure:** about $12–13K/yr from 5 Lucid accounts on about $3.6K of cash. With entries 1–3 minutes late as well,
 expect less (about $9K, addendum R1).
+
+## Corrections after the result (2026-12-01/02; the verdict stands)
+| Correction | 2021–26 $/yr touch / through | Holdout touch / through | Source |
+|---|---|---|---|
+| As registered | $14,951 / $13,001 | $14,875 / $12,326 | es_session_orb_829, p5_through_829 |
+| + Lucid funded scaling plan (#842) | $14,943 / $13,005 | unchanged | lucid_scaling_842 |
+| + Lucid move-to-live event (#843) | $13,259 / $12,237 | $13,096 / $11,141 | lucid_live_843 |
+| + Lucid's real micro commission (#850) | **$13,926 / $12,920** | **$13,730 / $11,812** | lucid_comm_850 |
+
+- Still passes bars 2–4: cash $3.4–3.8K; +$2–3K over #828's three accounts under #843.
+- Entries 1 minute late: $9.3K/yr (#843 addendum B).
+- **Open compliance question:** the NY streams are opposite the friend's trades 31–38% of the time (#845/#846; support Q17).
