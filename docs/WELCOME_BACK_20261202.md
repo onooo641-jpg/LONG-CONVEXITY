@@ -134,8 +134,9 @@
    - Lucid: may you run a strategy someone else wrote, on your own account?
 2. **Phone alerts (5 minutes):** install the free **ntfy** app, then `setx BRIDGE_NTFY_TOPIC <random topic>` on the trading
    PC. See `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
-3. **Before buying anything,** check `data/radar/prop_promos.md` (updated daily). Topstep gives 20% off a first purchase with
-   an affiliate code.
+3. **Before buying anything,** check `data/radar/prop_promos.md` (updated daily).
+   - **Until 7 Dec 2026:** Topstep referral codes give 50% off (Friendsgiving promotion, Topstep's pricing page).
+   - Otherwise 20% off with an affiliate code.
 
 ## 3. Done and still valid
 - **Bot safety:**
