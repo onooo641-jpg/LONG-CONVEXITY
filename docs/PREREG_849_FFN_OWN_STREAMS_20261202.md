@@ -35,3 +35,23 @@ Also reported, for information:
 ```
 uv run python -m scripts.ffn_849_20261202 | tee docs/jx_runs/ffn_849_20261202.txt
 ```
+
+## Addendum A (2026-12-02, before the run): FFN's own rule articles (`data/public/propverify/*fundedfuturesnetwork*`)
+**Facts from the articles:**
+- Malaysia is not on FFN's restricted list (12.1).
+- Sim funded accounts: at most 5 per user. One strategy may copy-trade at most 5 accounts (7.1).
+- Standard MAX: **$120 activation fee** (11.1; #849 assumed $0 from a promo).
+- **Inactivity (6.5):** at least 3 days with realised P&L of $5 or more (either way) in every rolling 29 days, or the
+  account is cancelled automatically.
+- Payout caps on a 50K: $1,000 for payouts 1–3, $1,250 from the 4th. The model keeps $1,000, which is conservative.
+- **T1 news (3.3):** a funded account must be flat from 1 minute before to 1 minute after CPI, NFP, GDP (8:30 ET) and FOMC
+  decisions (14:00). Otherwise it is liquidated and its profits forfeited.
+
+**Re-run:** #849's rules plus `activation=120` and the activity rule (3 days in 29, any non-zero trade counts), at $89 and
+$178, touch and through. Judged on #849's bar at $89.
+- **News is a bot requirement, not modelled.** On FFN the LONDON streams must flatten by 08:28 ET, and on FOMC days the NY
+  streams by 13:58. Recorded as a precondition.
+
+```
+uv run python -m scripts.ffn_849_20261202 --addendum-a | tee docs/jx_runs/ffn_849a_20261202.txt
+```
