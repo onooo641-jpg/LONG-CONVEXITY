@@ -1,0 +1,5 @@
+#843 addendum D: Lucid own streams (move-live model, #842, #850 A) at different evaluation/reset prices
+
+  $ 80.50 / reset $ 80.00: touch JUDGED $13,926 | touch HOLDOUT $13,730 | through JUDGED $12,920 | through HOLDOUT $11,812
+  $100.00 / reset $100.00: touch JUDGED $12,591 | touch HOLDOUT $12,263 | through JUDGED $11,565 | through HOLDOUT $10,330
+  $115.00 / reset $115.00: touch JUDGED $11,581 | touch HOLDOUT $11,154 | through JUDGED $10,539 | through HOLDOUT $9,210

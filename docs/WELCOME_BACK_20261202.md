@@ -6,7 +6,7 @@ firm's written answer.
 
 | Plan (backtest 2021–26) | $/yr | Holdout 2024–26 | Cash needed | Needs |
 |---|---|---|---|---|
-| **Lucid 5 own streams (#829)** | **$12.9–13.9K** | $11.8–13.7K | $3.4–3.8K | Lucid OK on NY streams vs friend (Q17); 20 clean forward sessions |
+| **Lucid 5 own streams (#829)** | **$12.9–13.9K** at $80.50 per evaluation ($10.5–11.6K at $115) | $11.8–13.7K | $3.4–3.8K | Lucid OK on NY streams vs friend (Q17); 20 clean forward sessions; confirm the evaluation price at checkout |
 | + Topstep 1 × friend | about +$2.2K (PL4) | +$4.0K | about $0 | Topstep OK on the friend's strategy (Q1). Small because your anti-hedge filter skips its trades that run against your NY streams (about +$6K/yr alone) |
 | ~~+ DayTraders S2F / EOD own (#841, #836)~~ | — | | | **Closed by #847:** DayTraders' minimum-activity rule (4 days of $200+ per 30) keeps closing zero-edge accounts |
 | + TTP Prime 5 own (#837) | +$14.0K | +$17.8K | +$3.2K | **Blocked until TTP answers Q20:** TTP's device policy says one account per IP. Also needs you to accept the SC alert-list caveat (Q11) |
