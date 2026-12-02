@@ -1584,3 +1584,28 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   tax" (rate 0 for now) targets creation-slot snipers. Outcome-selection bug (`complete=false`) found and fixed before
   data. See `docs/NOTES_NONPROP.md` when scored.
 - **#820:** run ends ~08:15 UTC; to be restarted.
+
+## 2026-12-02 ~08:30 UTC — correction from Jx: the friend does not trade the strategy himself
+- Jx: the friend is not trading the same strategy. Topstep's "coordinated trading … trade the same or opposite strategy
+  simultaneously" concern (#821) therefore does not arise from the friend. Q1 is still worth sending: it covers running
+  a strategy someone else wrote.
+- Re-reading #821: most kills were **ownership** clauses, not simultaneity:
+  - Blueberry: "a system obtained from a friend";
+  - Goat: "your own automated strategies";
+  - Tradeify: sole ownership, no cross-firm use;
+  - IQ Capital: source code on request;
+  - Finotive: shared signals.
+
+  Those still exclude the friend's strategy. They never applied to **Jx's own streams** (#829).
+- #841 covered own streams at most firms; Goat and Tradeify are Malaysia-restricted. **Finotive and IQ Capital were never
+  checked for own streams → #860** (`docs/PREREG_860_FINOTIVE_IQ_OWN_STREAMS_20261202.md`).
+- **#860 Stage 0 so far (official pages):**
+  - **Finotive:**
+    - Malaysia OK; own bots OK; NinjaTrader supported; no account cap; 1-Step 50K $107 promo / $179 list.
+    - Register: 1 unknown (commission, Q21) and 4 risks (account-rolling clause Q22, news windows, cross-firm hedging,
+      promo price).
+    - Not priced until commission is known (rules gate).
+  - **IQ Capital:**
+    - Malaysia accepted by name; own bots OK (source code on request); copying own accounts OK.
+    - Hedging across firms banned (anti-hedge filter); accounts with no trade in 8 days may be closed.
+    - Flex 50K $139 promo. Funded rulebook being rendered.

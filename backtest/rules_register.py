@@ -191,7 +191,7 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
 REGISTER["LucidFlex 50K (friend's strategy)"] = {
     **REGISTER["LucidFlex 50K (own streams #829)"],
     "coordination_other_people": ("risk", LUCID + "11404734", "No same-strategy clause found, but the code is the friend's "
-                                  "and he trades it too; Lucid Q3 ('may I run a strategy someone else wrote')."),
+                                  "(Jx, 2026-12-02: the friend does not trade it himself); Lucid Q3 ('may I run a strategy someone else wrote')."),
     "hedging_cross_account_firm_user": ("modelled", LUCID + "11404734", "Copies trade the same direction; anti-hedge with "
                                         "any own streams (PL4 method)."),
     "scaling_plan_contract_caps": ("modelled", LUCID + "12945808", "Binding for the friend (tight stops): #842 cut it 8-9%."),

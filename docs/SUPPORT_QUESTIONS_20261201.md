@@ -115,3 +115,12 @@ Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep
     same IP address or network is not allowed.' May I trade several of my own Futures Prime accounts from my one home
     computer? How many Futures Prime accounts may one person hold? Is a Futures Prime Earning Account ever moved to live,
     and does that close my other accounts?"
+
+## Finotive Futures (#860, own streams; added 2026-12-02)
+21. **Finotive (commission):** "What commission per side do you charge on MNQ and MES (micros) and NQ/ES (minis) on a
+    1-Step 50K account traded through NinjaTrader?"
+22. **Finotive (account rolling and cross-firm copies):** "I run my own automated strategy at a fixed size (about $900
+    risk per trade against the $2,000 max drawdown). If an evaluation breaches, I buy a reset and continue with the same
+    rules. Is that 'Gambling Behaviour and Account Rolling'? The same strategy also runs on my own accounts at another
+    prop firm, always in the same direction (never opposite). Is that allowed under your copy-trading article? Do your
+    high-impact news windows follow a published calendar?"
