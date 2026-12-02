@@ -1,0 +1,3 @@
+=== uprop6pages
+  wrote prop6_pages.json.gz: 97 pages, 87 ok
+=== uprop6pages done in 54s  ok 0 fail 0
