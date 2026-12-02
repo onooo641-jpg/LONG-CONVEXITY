@@ -1770,3 +1770,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#820:** 99 orders; margins negative again (1 bps −1.57, 3 bps −5.18). Verdict at 150.
 - **Still waiting:** support replies (Topstep incl. the $1,300 size, Lucid, Finotive, IQ); the 2 Dec PC log; NQ data
   past 27 Nov for the 30 Nov reconcile.
+
+## 2026-12-02 22:40 UTC — likely cause of the 2 Dec 0-row practice run, fixed
+- Reproduced here: when the bot cannot reach CrossTrade (NinjaTrader closed, add-on not running, no network),
+  `broker.authenticate()` raised before the first journal row, so the night's record showed 0 rows and no reason.
+- **Fix (`bridge/live.py: authenticate_or_journal`):** 3 login attempts 30 s apart, each failure journaled as
+  `startup_failed` with the error; then exit 1. Applied to the dry run, exit test, bracket test and roundtrip.
+  - The nightly collect now counts `startup_failed` as an error, so the reason appears in NOTES.
+  - Tests in `tests/test_startup_journal.py`; full suite passes.
+- **Jx:** check that NinjaTrader with the CrossTrade add-on is open before the nightly run time.

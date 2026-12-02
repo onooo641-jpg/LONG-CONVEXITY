@@ -42,6 +42,8 @@ ERROR_EVENTS = {
     # added 2026-12-01 with restart recovery and crash tolerance (bridge/live.py)
     "tick_crash", "gave_up", "startup_found_open", "startup_check_failed", "place_outcome_unknown", "placed_unconfirmed",
     "broker_error",
+    # added 2026-12-02: a run that cannot log in to the broker (2 Dec: 0 rows, cause invisible)
+    "startup_failed",
 }
 _SECRETISH = re.compile(r"bearer\s+\S|\"(api_?key|secret|password|token)\"\s*:", re.I)
 

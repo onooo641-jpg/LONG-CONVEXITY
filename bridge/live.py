@@ -750,6 +750,26 @@ def run(engine: LiveEngine, *, sleep=time.sleep, now=None) -> None:
         sleep(max(1.0, (nxt - clock()).total_seconds()))
 
 
+
+def authenticate_or_journal(broker, journal, tries: int = 3, wait_s: float = 30.0, sleep=None) -> bool:
+    """Log in to the broker; on failure retry, and journal every failure so a run that never starts still leaves a
+    reason in the journal (2 Dec 2026: a dry run exited with 0 journal rows because authenticate() raised first)."""
+    import time as _time
+    sleep = sleep or _time.sleep
+    for attempt in range(1, tries + 1):
+        try:
+            broker.authenticate()
+            if attempt > 1:
+                journal.write("startup_recovered", attempt=attempt)
+            return True
+        except Exception as exc:  # noqa: BLE001
+            journal.write("startup_failed", attempt=attempt, of=tries, error=str(exc)[:300],
+                          why="broker login failed: is NinjaTrader open with the CrossTrade add-on running, "
+                              "and is the network up?")
+            if attempt < tries:
+                sleep(wait_s)
+    return False
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--live", action="store_true",
@@ -820,7 +840,8 @@ def main(argv=None) -> int:
         from .roundtrip import exit_probe
         journal = Journal(args.journal, notify=Notifier())
         broker = make_broker(cfg, live=True, journal=journal)
-        broker.authenticate()
+        if not authenticate_or_journal(broker, journal):
+            return 1
         ok = exit_probe(cfg, broker, journal)
         print(f"exit test {'OK' if ok else 'FAILED'} (account {cfg.account_name}, contract {cfg.contract_id}); "
               "details in the journal")
@@ -830,7 +851,8 @@ def main(argv=None) -> int:
         from .roundtrip import bracket_probe
         journal = Journal(args.journal, notify=Notifier())
         broker = make_broker(cfg, live=True, journal=journal)
-        broker.authenticate()
+        if not authenticate_or_journal(broker, journal):
+            return 1
         ok = bracket_probe(cfg, broker, journal)
         print(f"bracket test {'OK' if ok else 'FAILED'} (account {cfg.account_name}, contract {cfg.contract_id}); "
               "details in the journal")
@@ -840,7 +862,8 @@ def main(argv=None) -> int:
         from .roundtrip import proof_path, prove
         journal = Journal(args.journal, notify=Notifier())
         broker = make_broker(cfg, live=True, journal=journal)
-        broker.authenticate()
+        if not authenticate_or_journal(broker, journal):
+            return 1
         ok = prove(cfg, broker, journal, path=proof_path(cfg))
         print(f"roundtrip {'OK -- proof written to ' + str(proof_path(cfg)) if ok else 'FAILED'}"
               f" (account {cfg.account_id or cfg.account_name}, contract {cfg.contract_id}); "
@@ -849,7 +872,9 @@ def main(argv=None) -> int:
 
     journal = Journal(args.journal, notify=Notifier())
     broker = make_broker(cfg, live=args.live, journal=journal)
-    broker.authenticate()
+    if not authenticate_or_journal(broker, journal):
+        print("broker login failed 3 times; reason in the journal (startup_failed)")
+        return 1
 
     from .roundtrip import proof_holds, proof_path
     proven = proof_holds(cfg, proof_path(cfg)) if args.live else True
