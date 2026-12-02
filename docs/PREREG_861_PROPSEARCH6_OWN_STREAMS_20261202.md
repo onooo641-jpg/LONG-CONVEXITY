@@ -52,3 +52,24 @@ JUDGED 2021-01..2026-10, HOLDOUT 2024-01..2026-10.
 
 Alert-assisted (semi-automated) use was modelled before for FuturesElite (#206/#251). It needs Jx at the screen for
 each signal and is not part of this own-bot search.
+
+## Stage 0 result, part 2 (2026-12-02)
+- **Apex:** its official pages return 403 to the automated browser (not worked around). Third-party guides mostly report
+  that fully automated trading is banned on funded PA/Live accounts (semi-automated with active monitoring only; vendor
+  sites disagree). **Unresolved, likely KILL (2).**
+- **Hola Prime Futures:** HTTP 429 on every page even at 12 s pacing (blocking automated browsers; not worked around).
+  No official bot or Malaysia policy found via search. **Unresolved.**
+
+## Verdict of #861 Stage 0
+- **No firm passes Stage 0 on official pages.**
+- Killed: Purdia (full automation banned), Phidias (semi-automated only), NexGen (no working site).
+- Unresolved, needing a manual read of their own pages or one support email each (bot policy for one's own fully
+  automated strategy, Malaysia, NinjaTrader/ProjectX, account cap):
+  - **Leeloo**;
+  - **Savius**;
+  - **Swiss Firmup**;
+  - **Hola Prime Futures**;
+  - **The5ers Futures**: commission $2.50/side on micros already makes it unlikely;
+  - **Apex**: likely banned on funded accounts.
+- The directory sweep found no other new futures firm open to Malaysia with bots allowed: Prop Firm Match's list is 6
+  firms, all already in the repo.
