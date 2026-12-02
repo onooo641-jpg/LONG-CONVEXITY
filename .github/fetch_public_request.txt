@@ -1,2 +1,2 @@
-# FOMC calendar from federalreserve.gov for the bot news blackout (Topstep news-sizing rule)
-ufomc
+# memecoin early-buyer measurement: pump.fun data probe (search gate G6)
+upumpprobe

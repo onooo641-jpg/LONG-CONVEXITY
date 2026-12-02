@@ -2872,6 +2872,16 @@ def job_ufomc():
 JOBS["ufomc"] = job_ufomc
 
 
+def job_upumpprobe():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_upumpprobe as _j
+    _j()
+
+
+JOBS["upumpprobe"] = job_upumpprobe
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

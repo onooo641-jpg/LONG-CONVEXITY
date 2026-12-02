@@ -6621,3 +6621,41 @@ def job_ufomc():
                              "day_start": int(m.group(3)), "day_end": int(m.group(4) or m.group(3)), "sep": m.group(5) == "*"})
     (OUT / "fomc_calendar.json").write_text(json.dumps({"url": url, "status": st, "meetings": meetings, "text": txt[:60000]}))
     print(f"  fomc: status {st}, {len(meetings)} meetings parsed", flush=True)
+
+
+def job_upumpprobe():
+    """Pump.fun data probe (search gate G6 for the memecoin early-buyer measurement, Jx 2026-12-02): does the public
+    frontend API serve (a) a deep enough list of new coins, both graduated and not, and (b) each coin's full trade list
+    (wallet, time, SOL size, buy/sell)? Plain GETs, public endpoints, no key, no bot-check bypass."""
+    import gzip
+    out = {"coins": {}, "trades": {}}
+    bases = ["https://frontend-api-v3.pump.fun", "https://frontend-api.pump.fun"]
+    sample = []
+    for base in bases:
+        for complete in ("false", "true"):
+            got, last = 0, None
+            for off in (0, 50, 500, 1000, 2000, 5000):
+                st, d = req(f"{base}/coins?offset={off}&limit=50&sort=created_timestamp&order=DESC&includeNsfw=false"
+                            f"&complete={complete}", None, 30, {"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+                ok = isinstance(d, list) and len(d) > 0
+                if ok:
+                    got += len(d)
+                    last = d[-1].get("created_timestamp")
+                    if off == 0:
+                        sample += [c.get("mint") for c in d[:10]]
+                out["coins"][f"{base} complete={complete} off={off}"] = {"status": st, "n": len(d) if isinstance(d, list) else 0,
+                                                                          "oldest_ts": last,
+                                                                          "keys": sorted(d[0].keys()) if ok else []}
+                time.sleep(0.4)
+            print(f"  {base} complete={complete}: rows {got}, oldest created_timestamp {last}", flush=True)
+    for mint in [m for m in sample if m][:6]:
+        for path in (f"/trades/all/{mint}?limit=200&offset=0&minimumSize=0", f"/trades/{mint}?limit=200&offset=0"):
+            for base in bases:
+                st, d = req(base + path, None, 30, {"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+                rows = d if isinstance(d, list) else (d.get("trades") if isinstance(d, dict) else None)
+                out["trades"][base + path] = {"status": st, "n": len(rows) if isinstance(rows, list) else 0,
+                                              "sample": rows[:3] if isinstance(rows, list) else str(d)[:300]}
+                print(f"  {base}{path[:40]}...: {st}, rows {len(rows) if isinstance(rows, list) else 0}", flush=True)
+                time.sleep(0.4)
+    (OUT / "pump_probe.json.gz").write_bytes(gzip.compress(json.dumps(out, default=str).encode()))
+    print("  wrote pump_probe.json.gz", flush=True)
