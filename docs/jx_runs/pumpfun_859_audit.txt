@@ -1,0 +1,17 @@
+filtered 10 s trades: 142, mean +0.03%
+
+1. Ten positive trades recomputed by hand (entry VWAP of non-creator buys after the creation slot to t0+10 s; first trigger after t0+10 s; fill = next trade):
+   5AEUM35f5p entry 2.361e-08 exit 4.625e-08 (tp) x 1.96 -> hand +86.8% scorer +86.8% OK
+   7vFEMyXAaa entry 4.140e-08 exit 7.692e-08 (tp) x 1.86 -> hand +77.3% scorer +77.3% OK
+   Fz2aTnbsWg entry 1.509e-08 exit 6.496e-08 (tp) x 4.30 -> hand +313.9% scorer +313.9% OK
+   Eu3NA89ipX entry 1.953e-08 exit 5.297e-08 (tp) x 2.71 -> hand +159.9% scorer +159.9% OK
+   FrpsKCzdRn entry 2.205e-08 exit 2.990e-08 (mark) x 1.36 -> hand +28.3% scorer +28.3% OK
+   9TQxbkghG8 entry 2.808e-08 exit 3.512e-08 (mark) x 1.25 -> hand +18.2% scorer +18.2% OK
+   2GFQYjbiM7 entry 3.186e-08 exit 7.987e-08 (tp) x 2.51 -> hand +140.2% scorer +140.2% OK
+   6GJB6Tn3is entry 3.094e-08 exit 3.350e-08 (mark) x 1.08 -> hand +1.9% scorer +1.9% OK
+   DKUjAgXcHY entry 1.443e-08 exit 3.563e-08 (tp) x 2.47 -> hand +135.9% scorer +135.9% OK
+   6ywz9WhWSM entry 3.711e-08 exit 4.596e-08 (tp) x 1.24 -> hand +17.1% scorer +17.1% OK
+
+3. Zero-trade coins excluded: 21. If each were a filtered trade at a flat price (-5.8%): mean -0.72%
+
+5. Without the top 1 trade(s) (top 1%): mean -2.19% (top trade(s): +314%)
