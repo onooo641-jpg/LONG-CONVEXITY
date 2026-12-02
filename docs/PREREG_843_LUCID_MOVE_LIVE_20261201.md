@@ -65,3 +65,12 @@ uv run python -m scripts.lucid_live_843_20261201 | tee docs/jx_runs/lucid_live_8
 ```
 uv run python -m scripts.lucid_live_843_20261201 --friend | tee docs/jx_runs/lucid_live_843_friend_20261201.txt
 ```
+
+## Addendum B (2026-12-02, before running it): late entries under the corrected model
+- Information: #829's five streams with entries 1 and 2 minutes late (`P.book(bars, delay=d)`, as #829's robustness
+  check), under variant A (#842 ladder), touch fills, JUDGED and HOLDOUT.
+- Reported against the on-time figure ($13,259 / $13,096).
+
+```
+uv run python -m scripts.lucid_live_843_20261201 --delay | tee docs/jx_runs/lucid_live_843_delay_20261202.txt
+```

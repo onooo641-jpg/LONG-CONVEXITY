@@ -163,9 +163,27 @@ def friend_main() -> int:
     return 0
 
 
+def delay_main() -> int:
+    """Addendum B: entries 1 and 2 minutes late, variant A, touch fills."""
+    bars = {"NQ": SP.bars("NQ"), "ES": SP.bars("ES")}
+    print("#843 addendum B: late entries under the move-live model (#842 ladder), 5 accounts, touch fills\n")
+    for d in (0, 1, 2):
+        book = P.book(bars, delay=d)
+        out = []
+        for w in ("JUDGED", "HOLDOUT"):
+            st = [M.capped(M.window(t, w), DLL) for t in book.values()]
+            rows, n, _ = plan(st, False, True, True)
+            net, py, cash = M.pstats(series(rows, w), w)
+            out.append(f"{w} ${py:>7,.0f}/yr (cash ${cash:>6,.0f}, events {n})")
+        print(f"  {d} min late: " + " | ".join(out), flush=True)
+    return 0
+
+
 def main() -> int:
     if "--friend" in sys.argv:
         return friend_main()
+    if "--delay" in sys.argv:
+        return delay_main()
     bars = {"NQ": SP.bars("NQ"), "ES": SP.bars("ES")}
     books = {"touch": P.book(bars), "through": T.book(bars, "through")}
     print("#843 Lucid move-to-live event, 5 LucidFlex 50K accounts (#829 streams; #842 scaling plan)\n")
