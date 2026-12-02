@@ -124,3 +124,13 @@ Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep
     rules. Is that 'Gambling Behaviour and Account Rolling'? The same strategy also runs on my own accounts at another
     prop firm, always in the same direction (never opposite). Is that allowed under your copy-trading article? Do your
     high-impact news windows follow a published calendar?"
+
+## IQ Capital (#860, own streams; added 2026-12-02)
+23. **IQ Capital (Flex 50K specifics):** "On a Futures Flex 50K traded through NinjaTrader Prop: (a) what is the commission
+    per side on MNQ/MES and NQ/ES? (b) what is the maximum contract size (minis/micros)? (c) for a payout, how many
+    days with at least $250 profit are needed, and does 'payouts every 5 days' mean one request per 5 calendar days?
+    (d) after a second Daily Loss Limit violation, is the account closed?"
+24. **IQ Capital (account rolling, cross-firm):** "I run my own automated strategy at a fixed size (about $900 risk per
+    trade against the $2,000 drawdown). If an account breaches, I buy a new one with the same rules. Is that 'account
+    rolling'? The same strategy runs on my own accounts at another prop firm, always in the same direction, never
+    opposite. Is that allowed?"

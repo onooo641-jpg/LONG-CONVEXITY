@@ -27,6 +27,7 @@ TTP = "support.thetradingpit.com/en/articles/"
 TS = "help.topstep.com/en/articles/"
 DT = "daytraders.com/help/articles/"
 FIN = "help.finotivefutures.com/en/articles/"
+IQ = "iqcapital.io/"
 
 REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     # ------------------------------------------------------------------ LucidFlex 50K, Jx's own streams (#829)
@@ -236,6 +237,46 @@ REGISTER["Finotive 1-Step 50K (own streams #860)"] = {
     "stacking_gambling_rolling": ("risk", FIN + "56", "'Gambling Behaviour and Account Rolling: ... repeatedly purchasing "
         "evaluation accounts with aggressive exposure in the expectation that one will eventually produce a payout' goes "
         "to manual review. The recycle model re-buys after breaches at fixed 1.25R. Support Q22."),
+}
+
+
+# IQ Capital Futures Flex 50K, Jx's own streams (#860). Sources: iqcapital.io pages and the product data embedded in
+# iqcapital.io/futures, rendered 2026-12-02 (data/public/prop6_render.json.gz, keys '#raw').
+REGISTER["IQ Capital Flex 50K (own streams #860)"] = {
+    "malaysia_access": ("ok", IQ + "countries", "Malaysia listed by name under 'Accepted Jurisdictions'."),
+    "bots_own_strategy": ("ok", IQ + "terms-of-use", "7.8 'Fully automated bots and EAs may only be used if you own them'; "
+                          "source code on request within 5 business days (Jx owns #829)."),
+    "coordination_other_people": ("ok", IQ + "terms-of-use", "Own strategy; cross-user copying/signals/group trading banned."),
+    "hedging_cross_account_firm_user": ("risk", IQ + "terms-of-use", "Bans 'hedging or opposite positions across your own "
+        "accounts, accounts of other persons or accounts at other firms, including correlated instruments'; futures: no "
+        "hedging even within one account. Anti-hedge filter across all of Jx's streams and firms required."),
+    "account_caps": ("ok", IQ + "futures", "Max 5 accounts per plan (Flex); up to 10 overall."),
+    "purchase_limits_availability": ("risk", IQ + "futures", "$139 is an 80%-off 'limited offer' (list $695 with DLL)."),
+    "fees_price_reset_activation": ("modelled", IQ + "futures", "One-time $139 promo / $695 list; no activation, no monthly; "
+        "no reset listed (a breached account is bought again)."),
+    "commission": ("unknown", IQ + "general-rules", "'The exact amount ... is listed on the product page': Tradovate Prop "
+        "'commission-free'; no figure for NinjaTrader Prop. Support Q23."),
+    "eval_target_drawdown": ("modelled", IQ + "general-rules", "$3,000 target; $2,000 EoD trailing (close-only), locks at "
+        "the start balance when profit reaches $2,000 or on a payout."),
+    "eval_consistency_min_days_time_limit": ("ok", IQ + "futures", "No consistency; no time limit (durationDays null)."),
+    "daily_loss_limit": ("modelled", IQ + "general-rules", "$1,300 DLL: 1st violation soft (flat for the day), 2nd hard "
+        "(account closed). Modelled as a per-trade cap; the second-violation hard breach is NOT modelled (risk, see Q23)."),
+    "funded_drawdown_lock": ("modelled", IQ + "general-rules", "EoD trailing $2,000, locks at start on profit $2,000 or payout."),
+    "payout_rules": ("risk", IQ + "futures", "Every 5 days; min profit day $250 (count per payout not stated: modelled as 5 "
+        "days >= $250); max 50% of profit; caps $1,000/$1,250/$1,500/$1,750/$2,000 (modelled $1,000 all: conservative); "
+        "half of each later payout from new profit; 90%. Support Q23."),
+    "scaling_plan_contract_caps": ("unknown", IQ + "general-rules", "'Max Contract Size ... fixed limit' but the Flex 50K value "
+        "is not on the product page. Support Q23."),
+    "move_to_live_or_callup": ("ok", IQ + "", "IQ Elite (top 1%) by application only; nothing forced."),
+    "activity_inactivity": ("modelled", IQ + "terms-of-use", "2.12 'Accounts without trading activity for more than 8 days "
+        "may be suspended or terminated': modelled as closure after 8 days without a trade."),
+    "trading_hours_flat": ("ok", IQ + "terms-of-use", "7.10 flat before session end; auto-close 16:45 ET; streams intraday."),
+    "news_rules": ("ok", IQ + "terms-of-use", "7.9 'News trading is permitted'."),
+    "hold_time_microscalping_hft": ("ok", IQ + "terms-of-use", "7.4: >= 50% of trades and profit from holds > 15 s."),
+    "copy_trading_limits": ("ok", IQ + "terms-of-use", "7.6 copying between own IQ accounts allowed."),
+    "device_ip_vps": ("ok", IQ + "terms-of-use", "No VPN for dashboard/KYC; shared VPS banned; own PC fine."),
+    "stacking_gambling_rolling": ("risk", IQ + "terms-of-use", "Bans 'all-or-nothing trades, gambling behaviour and account "
+        "rolling'. The recycle model re-buys after breaches at fixed 1.25R. Support Q24."),
 }
 
 
