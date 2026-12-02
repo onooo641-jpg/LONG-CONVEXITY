@@ -134,3 +134,16 @@ Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep
     trade against the $2,000 drawdown). If an account breaches, I buy a new one with the same rules. Is that 'account
     rolling'? The same strategy runs on my own accounts at another prop firm, always in the same direction, never
     opposite. Is that allowed?"
+
+## Six firms whose own pages could not be read (#861; added 2026-12-02)
+Send the same short email to each (Leeloo, Savius, Swiss Firmup, Hola Prime Futures, The5ers Futures, Apex):
+
+25. "Hello, I live in Malaysia. Before buying a 50K futures evaluation I'd like to confirm four things in writing:
+    (1) Can a Malaysian resident buy and receive payouts?
+    (2) May I run my own fully automated strategy (code I wrote myself, running unattended on my own PC), in the
+        evaluation and on funded accounts?
+    (3) Can I connect through NinjaTrader 8 desktop (Rithmic or Tradovate), and what is the commission per side on MNQ/MES?
+    (4) How many funded accounts may one person hold, and may I copy my own trades across my own accounts?
+    Thank you."
+
+If a firm answers yes to (1), (2) and (3), it goes through the full rules check (`backtest/rules_register.py`) and pricing (#861).
