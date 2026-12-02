@@ -18,8 +18,8 @@
    RISK     stacking_gambling_rolling: 'Account Stacking: repeatedly trading aggressively, hitting the MLL in one account, then switching to another account and repeating ... run high-risk attempts until a large win occurs.' #853 risks ~70% of the floor per trade and 95% of attempts bust: needs Topstep's written OK (Q2 extended).
 == Topstep 50K Consistency (friend's strategy): 9 modelled, 9 ok, 4 risk, 0 unknown/missing of 22
    RISK     coordination_other_people: 'Trade the same or opposite strategy simultaneously' with others is coordinated trading; the friend runs the same model (Q1).
-   RISK     move_to_live_or_callup: Call-up closes all XFAs; not modelled in plan figures (sensitivity: docs/PREREG_TOPSTEP_CALLUP_20261129.md).
-   RISK     news_rules: No full-size entries directly into major news; the friend's model sizes to $900 risk, often near the 50-micro cap.
+   RISK     move_to_live_or_callup: Call-up closes all XFAs; while in a Live Funded Account no XFA can be activated (18515544, 2026-12-02 change; 10657969). Not in plan figures (sensitivity: docs/PREREG_TOPSTEP_CALLUP_20261129.md: keeps 48-100%).
+   RISK     news_rules: No full-size entries directly into major news. Measured 2021-26: only ~2/yr friend trades open across 10:00 ET and ~2/yr across 14:00 at >= 20 micros (any day, not only news days). Small; mitigated: the bot skips entries 5 min before to 1 min after FOMC decisions and minutes (bridge/news.py, BRIDGE_NEWS_FILE; tested).
    RISK     stacking_gambling_rolling: Account Stacking clause; recycling after busts (Q2).
 == DayTraders EOD 50K (friend's strategy): 10 modelled, 10 ok, 2 risk, 0 unknown/missing of 22
    RISK     fees_price_reset_activation: Price not on help pages: $99 sens / $105 Jx checkout (PJ1); no resets (rebuy); $5 activation; Pro Monthly rebills $5 (1-day rule).
