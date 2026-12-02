@@ -1779,3 +1779,18 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - The nightly collect now counts `startup_failed` as an error, so the reason appears in NOTES.
   - Tests in `tests/test_startup_journal.py`; full suite passes.
 - **Jx:** check that NinjaTrader with the CrossTrade add-on is open before the nightly run time.
+
+## 2026-12-02 forward log (`data/forward/own822_log.csv`; workflow dispatched 23:11 UTC because the cron fired late)
+- **Repaint check:** `same` for every engine (generated orders match the forward replay).
+- **Friend (ltf_sweep):** buy 27,333.75 at 15:50 UTC → **target +$853.56** ($900 risk).
+- **#829 streams (1.25R):** net **+$169.63** for the day.
+  - NQ ASIA: entry premise failed, no fill.
+  - NQ LONDON: stop −$838.70.
+  - NQ NY: no signal.
+  - ES NY: 16:00 time exit −$89.94.
+  - ES LONDON: target +$1,098.27.
+- **ICT forward variants:**
+  - 1.0R: 3 targets, 1 stop.
+  - 1.25R: 3 targets, 1 stop.
+  - Base 2R: 4 stops.
+- **wick529 3 Dec dry run:** check scheduled for 00:25 UTC.
