@@ -1,0 +1,19 @@
+#865 frozen strategies x markets, $1,300 risk, one account; $/yr per account (SEARCH 2016-20 | VALIDATE 2021-23 | HOLDOUT 2024-26)
+
+  NQ:po3_judas            n=  116 | Lucid $    -32 / $    -54 / $   -142 | Topstep $   -608 / $   -605 / $   -590
+  NQ:silver_bullet        n= 1748 | Lucid $  1,787 / $  5,628 / $  3,288 | Topstep $    790 / $  6,588 / $  1,384
+  NQ:turtle_soup          n=  621 | Lucid $    384 / $   -561 / $   -708 | Topstep $   -108 / $   -834 / $   -799
+  NQ:ob_retest            n= 2055 | Lucid $    508 / $  1,506 / $  1,015 | Topstep $   -280 / $  1,071 / $   -205
+  NQ:breaker_retest       n= 2005 | Lucid $  1,392 / $  4,059 / $  5,121 | Topstep $      9 / $    975 / $  3,441
+  NQ:ote_retracement      n= 1395 | Lucid $    880 / $    775 / $  3,678 | Topstep $   -878 / $  1,030 / $  6,047
+  NQ:sfp_reversal         n= 2443 | Lucid $    886 / $    302 / $ -1,073 | Topstep $   -259 / $   -684 / $ -2,736
+  NQ:or5_retest           only 5 trades, skipped
+  NQ:ltf_sweep            n= 2185 | Lucid $  3,174 / $  5,258 / $ 13,012 | Topstep $  2,059 / $  5,037 / $ 11,369
+  NQ:session_orb_NY       n= 1927 | Lucid $    384 / $  4,908 / $  9,319 | Topstep $  1,195 / $  9,199 / $  8,763
+  NQ:session_orb_LONDON   n= 1394 | Lucid $    333 / $  4,625 / $  3,021 | Topstep $    410 / $  2,236 / $  1,898
+  NQ:session_orb_ASIA     n=  991 | Lucid $    643 / $  4,823 / $  1,617 | Topstep $    712 / $  5,008 / $  2,427
+  ES:po3_judas            only 49 trades, skipped
+  ES:silver_bullet        n= 1361 | Lucid $  2,041 / $  1,430 / $  2,873 | Topstep $    359 / $ -1,463 / $   -311
+  ES:turtle_soup          n=  425 | Lucid $    -80 / $   -507 / $   -510 | Topstep $   -647 / $   -703 / $   -748
+  ES:ob_retest            n=  711 | Lucid $    245 / $    952 / $   -706 | Topstep $   -766 / $   -611 / $   -856
+  ES:breaker_retest       n=  545 | Lucid $   -320 / $  2,970 / $  2,561 | Topstep $   -677 / $  2,278 / $  1,733
