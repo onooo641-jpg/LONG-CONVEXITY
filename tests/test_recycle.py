@@ -490,3 +490,18 @@ def test_minimum_activity_keeps_an_account_that_qualifies_often_enough():
 def test_minimum_activity_off_by_default_changes_nothing():
     t = seq([100.0] * 40)
     assert recycle(t, RULES)["net"] == recycle(t, dataclasses.replace(RULES, activity_day_min=200.0))["net"]
+
+
+def test_payout_every_days_spaces_payouts():
+    """TTP: a reward every 7 days. Daily winners would otherwise pay out more often."""
+    base = dataclasses.replace(RULES, instant_funded=True, realtime_mll=False, winning_days_required=0, mll_locks_at=None,
+                               payout_cap=500.0, payout_min=100.0, profit_since_payout_required=False)
+    t = seq([600.0] * 21)
+    free = recycle(t, base, policy=Policy.IMMEDIATE)["payouts"]
+    spaced = recycle(t, dataclasses.replace(base, payout_every_days=7), policy=Policy.IMMEDIATE)["payouts"]
+    assert spaced < free and spaced <= 3
+
+
+def test_payout_every_days_off_by_default():
+    t = seq([600.0] * 21)
+    assert recycle(t, RULES)["net"] == recycle(t, dataclasses.replace(RULES, payout_every_days=None))["net"]

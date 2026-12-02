@@ -213,6 +213,8 @@ class XFARules:
     activity_min_days_funded: int | None = None
     activity_day_min: float = 0.0
     activity_window_days: int = 30
+    #: Minimum days between two payouts on one funded account (TTP Futures Prime: "a reward every 7 days"). None = off.
+    payout_every_days: float | None = None
     #: No evaluation: every account bought starts funded (Tradeify Lightning).
     instant_funded: bool = False
     #: Payout needs this much fresh profit since the last payout: (first, later).
@@ -278,6 +280,8 @@ class _Account:
     #: Minimum-activity rule: first trade on this account, and the days that met ``activity_day_min``.
     started: object = None
     active_days: list = field(default_factory=list)
+    #: Time of this account's last payout (for ``payout_every_days``).
+    last_payout_ts: object = None
 
     def floor(self, limit: float, locks_at: float | None, lock_level: float = 0.0,
               static: bool = False) -> float:
@@ -572,6 +576,9 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
         if rules.payout_goal is not None:
             goal = rules.payout_goal[0] if account.n_payouts == 0 else rules.payout_goal[1]
             days_ok = days_ok and account.balance - (account.after_payout or 0.0) >= goal
+        if (rules.payout_every_days is not None and account.last_payout_ts is not None
+                and (exit_ts - account.last_payout_ts).total_seconds() < rules.payout_every_days * 86400):
+            days_ok = False
         eligible = (days_ok
                     and account.balance > 0
                     and not (rules.profit_since_payout_required
@@ -592,6 +599,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             account.winning_days = 0
             account.days_traded, account.best_day = 0, 0.0
             account.after_payout = account.balance
+            account.last_payout_ts = exit_ts
             if rules.payout_locks_mll:
                 account.paid_out = True
             gross += amount

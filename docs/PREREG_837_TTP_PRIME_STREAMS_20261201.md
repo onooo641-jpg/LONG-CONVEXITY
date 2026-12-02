@@ -78,3 +78,12 @@ uv run python -m scripts.ttp_837_20261201 | tee docs/jx_runs/ttp_837_20261201.tx
 ```
 uv run python -m scripts.ttp_837b_20261201 --cap2000 | tee docs/jx_runs/ttp_837b_cap2000_20261202.txt
 ```
+
+## Addendum C (2026-12-02, before the run): one reward every 7 days
+- TTP's Futures Prime rewards page (836079): "you can request a reward every 7 days". Not modelled so far.
+- Re-run addendum B's rules ($2,000 cap) plus `payout_every_days=7` (new rule field, tested). Re-judged on #837's bars;
+  supersedes TTP837c if more than 5% lower.
+
+```
+uv run python -m scripts.ttp_837b_20261201 --cap2000 --every7 | tee docs/jx_runs/ttp_837b_every7_20261202.txt
+```
