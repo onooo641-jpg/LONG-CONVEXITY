@@ -68,3 +68,18 @@ Larger targets cut the win rate, so the accounts breach in losing runs before th
 **touch** by default. Re-run 1.0R and 0.75R with `exit_fill_mode="through"` (the target fills only if price trades one
 tick beyond it).
 - **The 0.75R pick stands only if it still beats 1.0R at both firms in HOLDOUT with "through" fills.**
+
+## Addendum C result (`docs/jx_runs/friend_sltp_866_through_20261202.txt`): 0.75R still wins with "through" fills
+| Per account, HOLDOUT $/yr | 1.0R (original) | 0.75R |
+|---|---|---|
+| Lucid | $12,984 | **$15,156** (+17%) |
+| Topstep | $11,247 | **$13,745** (+22%) |
+
+- **Full 2016–26:**
+  - 0.75R: Lucid $93.0K (flip $25.3K), Topstep $71.1K (flip $8.9K).
+  - 1.0R: $72.4K (flip $35.8K), $57.0K (flip $15.5K).
+- **Dips:** −$1,042 / −$2,239 vs −$1,604 / −$2,960.
+
+**Verdict #866: 0.75R target (original 1-point stop buffer) passes every registered check.**
+- **Caveats:** chosen on the same history as the $1,300 size (stacked selection), and a change to the friend's
+  frozen rule, which CLAUDE.md reserves to Jx. Live switch only on Jx's word; the forward log then tests it.
