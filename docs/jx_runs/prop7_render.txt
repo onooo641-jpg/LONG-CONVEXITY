@@ -1,20 +1,81 @@
-purdia https://purdiacapital.com/: error: Error, text 0
-purdia https://purdia.com/: error: Error, text 0
-purdia https://help.purdiacapital.com/: error: Error, text 0
-purdia https://purdiacapital.com/faq: error: Error, text 0
-purdia https://purdiacapital.com/rules: error: Error, text 0
-the5ers https://the5ers.com/futures/: error: Error, text 0
-the5ers https://the5ers.com/futures-faqs/: error: Error, text 0
-the5ers https://the5ers.com/futures-faqs/futures-trading-commissions-contracts-2026/: error: Error, text 0
-the5ers https://the5ers.com/restricted-countries/: error: Error, text 0
-holaprime https://holaprime.com/futures/: error: Error, text 0
-holaprime https://holaprime.com/futures/faq/: error: Error, text 0
-holaprime https://holaprime.com/futures/prohibited-trading-practices/: error: Error, text 0
-holaprime https://holaprime.com/futures/faq/trading-platforms/commission-fee-structure/: error: Error, text 0
-phidias https://phidiaspropfirm.com/: error: Error, text 0
-phidias https://phidiaspropfirm.com/faq: error: Error, text 0
-phidias https://help.phidiaspropfirm.com/: error: Error, text 0
-nexgen https://nexgenprotraderfunding.com/: error: Error, text 0
-nexgen https://www.nexgenprotraderfunding.com/: error: Error, text 0
-nexgen https://nexgenprotrader.com/: error: Error, text 0
-wrote prop7_render.json.gz: 19 pages
+purdia https://purdiacapital.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://purdiacapital.com/
+Call log:
+  - navigating to "https://purdiacapital.com/", waiting until "networkidle"
+, text 0
+purdia https://purdia.com/: 200, text 60000
+purdia https://help.purdiacapital.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.purdiacapital.com/
+Call log:
+  - navigating to "https://help.purdiacapital.com/", waiting until "networkidle"
+, text 0
+purdia https://purdiacapital.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://purdiacapital.com/faq
+Call log:
+  - navigating to "https://purdiacapital.com/faq", waiting until "networkidle"
+, text 0
+purdia https://purdiacapital.com/rules: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://purdiacapital.com/rules
+Call log:
+  - navigating to "https://purdiacapital.com/rules", waiting until "networkidle"
+, text 0
+purdia https://purdia.com/payouts: 200, text 5025
+purdia https://purdia.com/rules: 200, text 3161
+purdia https://purdia.com/terms: 200, text 9433
+purdia https://purdia.com/trading-policy: 200, text 7307
+purdia https://purdia.com/rules?kbArticle=3bd3e46e-ff4c-4889-b975-04ee70d73b21: 200, text 6557
+purdia https://purdia.com/rules?kbArticle=427d38f5-dcb0-4715-93af-71657784324c: 200, text 6880
+purdia https://purdia.com/knowledgebase/general/rules-and-risk-management/trading-days-and-profitable-days: 200, text 6647
+purdia https://purdia.com/knowledgebase/general/getting-started/max-drawdown-types: 200, text 6990
+purdia https://purdia.com/knowledgebase/general/account-types: 200, text 3515
+purdia https://purdia.com/knowledgebase/general/payouts-global: 200, text 3446
+purdia https://purdia.com/knowledgebase/general/platforms-and-technical-support: 200, text 3496
+purdia https://purdia.com/knowledgebase/general/policies-and-compliance: 200, text 3681
+purdia https://purdia.com/knowledgebase/general/rules-and-risk-management: 200, text 3683
+the5ers https://the5ers.com/futures/: 200, text 7187
+the5ers https://the5ers.com/futures-faqs/: error: TimeoutError: Page.goto: Timeout 40000ms exceeded.
+Call log:
+  - navigating to "https://the5ers.com/futures-faqs/", waiting until "networkidle"
+, text 0
+the5ers https://the5ers.com/futures-faqs/futures-trading-commissions-contracts-2026/: 200, text 7592
+the5ers https://the5ers.com/restricted-countries/: 404, text 4726
+the5ers https://the5ers.com/aml-policy/: 200, text 7153
+the5ers https://the5ers.com/cookie-policy/: 200, text 28334
+the5ers https://the5ers.com/copyright-infringement-policy/: 200, text 12984
+the5ers https://the5ers.com/faqs/: error: TimeoutError: Page.goto: Timeout 40000ms exceeded.
+Call log:
+  - navigating to "https://the5ers.com/faqs/", waiting until "networkidle"
+, text 0
+the5ers https://the5ers.com/faqs/prohibited-trading-practices/: 200, text 15878
+the5ers https://the5ers.com/forex-to-futures/: 200, text 6866
+the5ers https://the5ers.com/futures/?type=day: 200, text 7167
+the5ers https://the5ers.com/news-sentiment/: 200, text 6214
+the5ers https://the5ers.com/privacy-policy/: 200, text 29996
+the5ers https://the5ers.com/stocks-to-futures/: 200, text 6941
+the5ers https://the5ers.com/terms-and-conditions/: 200, text 60000
+holaprime https://holaprime.com/futures/: 429, text 133
+holaprime https://holaprime.com/futures/faq/: 429, text 133
+holaprime https://holaprime.com/futures/prohibited-trading-practices/: 429, text 133
+holaprime https://holaprime.com/futures/faq/trading-platforms/commission-fee-structure/: 429, text 133
+phidias https://phidiaspropfirm.com/: 200, text 17895
+phidias https://phidiaspropfirm.com/faq: 404, text 2617
+phidias https://help.phidiaspropfirm.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.phidiaspropfirm.com/
+Call log:
+  - navigating to "https://help.phidiaspropfirm.com/", waiting until "networkidle"
+, text 0
+phidias https://helpcenter.phidiaspropfirm.com/help: 200, text 218
+phidias https://phidiaspropfirm.com/accounts: 200, text 13859
+phidias https://phidiaspropfirm.com/rules: 200, text 46701
+phidias https://phidiaspropfirm.com/tradovate: 200, text 11934
+phidias https://helpcenter.phidiaspropfirm.com/faq: 200, text 223
+phidias https://helpcenter.phidiaspropfirm.com/faq?locale=fr: 200, text 223
+phidias https://helpcenter.phidiaspropfirm.com/help?locale=fr: 200, text 218
+nexgen https://nexgenprotraderfunding.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://nexgenprotraderfunding.com/
+Call log:
+  - navigating to "https://nexgenprotraderfunding.com/", waiting until "networkidle"
+, text 0
+nexgen https://www.nexgenprotraderfunding.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.nexgenprotraderfunding.com/
+Call log:
+  - navigating to "https://www.nexgenprotraderfunding.com/", waiting until "networkidle"
+, text 0
+nexgen https://nexgenprotrader.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://nexgenprotrader.com/
+Call log:
+  - navigating to "https://nexgenprotrader.com/", waiting until "networkidle"
+, text 0
+wrote prop7_render.json.gz: 50 pages
