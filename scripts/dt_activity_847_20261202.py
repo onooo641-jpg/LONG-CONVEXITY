@@ -18,7 +18,7 @@ from scripts.radar_models2 import MODELS2  # noqa: E402
 from scripts.radar_price import flip, scaled  # noqa: E402
 
 R = dc.replace
-EOD_RISK = 875.0
+EOD_RISK = 900.0   # #836 used the $900 trades unscaled (mechanical fix to match the original script)
 
 
 def eod(price, activity):
