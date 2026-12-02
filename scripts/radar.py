@@ -564,6 +564,30 @@ def finish(cand_all, nm):
     return cand_all
 
 
+NAV_LINE = re.compile(r"^(Updated .{0,40}|Written by .{0,60})$", re.I)
+
+
+def substantive(lines: str) -> list[str]:
+    """Changed lines that can carry a rule: drop help-centre navigation (related-article titles, 'Updated this week').
+
+    A navigation line is short (<= 60 characters) with no digit and no sentence punctuation, or an 'Updated ...' stamp.
+    Added 2026-12-02: related-article titles such as 'Topstep Payout Policy' were matching the rule keywords.
+    """
+    out = []
+    for ln in lines.splitlines():
+        t = ln.strip()
+        if not t or NAV_LINE.match(t):
+            continue
+        if len(t) <= 60 and not re.search(r"[0-9$%.:;,!?]", t):
+            continue
+        if len(t) <= 60 and t.endswith("?") and not re.search(r"[0-9$%]", t):
+            continue                      # a related article titled as a question
+        if len(t) <= 40 and t.endswith("Start here.") :
+            continue
+        out.append(t)
+    return out
+
+
 def summary(cand, nm, pg, ch, counts):
     L = [f"# Radar summary {TODAY}", "", f"Baseline date: {cand['baseline_date'].iloc[0] if len(cand) else TODAY}", ""]
     L += ["## Counts"] + [f"- {k}: {v}" for k, v in counts.items()]
@@ -595,10 +619,12 @@ def summary(cand, nm, pg, ch, counts):
         fc = c[c["kind"].isin(["firm", "firm_sub", "directory_firm"])]
         L += ["", f"## Prop-firm rule/price changes today: {len(fc)} pages", ""]
         for x in fc.itertuples():
-            hits = [ln for ln in x.added.splitlines() if rk.search(ln)][:3]
+            hits = [ln for ln in substantive(x.added) if rk.search(ln)][:3]
             if hits:
                 L.append(f"- **{x.name}** {x.url}: " + " / ".join(h[:140] for h in hits))
-        L += ["", f"## Page changes today: {len(c)}", ""] + [f"- {x.name} ({x.kind}) {x.url}: +{len(x.added.splitlines())} / -{len(x.removed.splitlines())} lines" for x in c.itertuples()][:40]
+        real = [x for x in c.itertuples() if substantive(x.added) or substantive(x.removed)]
+        L += ["", f"## Page changes today: {len(real)} with real text changes ({len(c) - len(real)} navigation-only)", ""]
+        L += [f"- {x.name} ({x.kind}) {x.url}: +{len(substantive(x.added))} / -{len(substantive(x.removed))} lines" for x in real][:40]
     (OUT / "latest_summary.md").write_text("\n".join(L) + "\n")
 
 

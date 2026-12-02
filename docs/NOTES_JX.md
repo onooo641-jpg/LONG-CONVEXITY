@@ -1556,3 +1556,10 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Correction to the line above: the friend's raw trades lost $12K/yr in 2016–20 but made $9.9K/yr in 2021–26. So
     "loses on its own capital" holds for 2016–20 only.
   - **Verdict:** a lumpy, edge-dependent line. Do not make it the core.
+- 2026-12-02 04:35 UTC check-in:
+  - The radar's rule-page changes today were mostly help-centre navigation. Added a filter (`radar.substantive`, tested)
+    so real text changes stand out.
+  - The one real change in the plan's firms: Topstep 18515544 now states traders in a Live Funded Account cannot
+    activate XFAs (register updated; it confirms the call-up risk).
+  - #820 still at 49 orders (negative at all margins).
+  - #857 (friend at DayTraders) recorded: edge-dependent, not structural.

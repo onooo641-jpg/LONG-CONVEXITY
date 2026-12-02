@@ -139,8 +139,9 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "funded_drawdown_lock": ("modelled", TS + "8284204", "Locks at $0; first payout locks it."),
         "payout_rules": ("modelled", TS + "8284233", "Consistency path: 3 days, 40%, 50% up to $3,000, 90/10."),
         "scaling_plan_contract_caps": ("modelled", TS + "8284223", "XFA scaling plan 20/30/50 micros."),
-        "move_to_live_or_callup": ("risk", TS + "13747178", "Call-up closes all XFAs; not modelled in plan figures "
-                                   "(sensitivity: docs/PREREG_TOPSTEP_CALLUP_20261129.md)."),
+        "move_to_live_or_callup": ("risk", TS + "13747178", "Call-up closes all XFAs; while in a Live Funded Account no "
+                                   "XFA can be activated (18515544, 2026-12-02 change; 10657969). Not in plan figures "
+                                   "(sensitivity: docs/PREREG_TOPSTEP_CALLUP_20261129.md: keeps 48-100%)."),
         "activity_inactivity": ("ok", TS + "8284215", "XFA closes after 30 days without trading; the friend's longest "
                                 "gap 2021-26 is 8 days."),
         "trading_hours_flat": ("ok", TS + "10490293", "Day ends 3:10 PM CT; the friend's model is flat by 3:30 PM ET."),
