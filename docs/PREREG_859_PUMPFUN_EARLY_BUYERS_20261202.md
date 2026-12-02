@@ -80,3 +80,6 @@ uv run python -m scripts.pumpfun_859_20261202 | tee docs/jx_runs/pumpfun_859_202
   Stage 1 is reported as inconclusive, not as a kill.
 - **Change to Addendum A:** read at ≥ 40 min instead of ≥ 24 h. Nothing else changes: same entry buckets, exits, filters,
   costs and kill thresholds.
+- **Fix before data (2026-12-02 06:41 UTC, epoch 1796193681):** the first collector run listed coins with Pump.fun's
+  `complete=false` filter, which hides coins that already graduated: selection by outcome. That run was cancelled and the
+  filter removed. **Only coins with `sampled_at` ≥ 1796193681 are analysed.**

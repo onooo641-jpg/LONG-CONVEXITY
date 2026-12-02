@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2] / "data" / "pumpfun"
 SAMPLE = ROOT / "sample.jsonl"
 DONE = ROOT / "done.txt"
-COINS = "https://frontend-api-v3.pump.fun/coins?offset={off}&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true&complete=false"
+COINS = "https://frontend-api-v3.pump.fun/coins?offset={off}&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true"
 RPC = "https://api.mainnet-beta.solana.com"
 GT = "https://api.geckoterminal.com/api/v2/networks/solana/pools/{pool}/trades"
 GT_DIR = ROOT / "gt"

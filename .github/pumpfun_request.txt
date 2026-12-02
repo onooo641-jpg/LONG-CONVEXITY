@@ -1,1 +1,1 @@
-# #859 collector start 2026-12-02T06:38:54Z
+# #859 collector restart (no complete filter) 2026-12-02T06:41:21Z
