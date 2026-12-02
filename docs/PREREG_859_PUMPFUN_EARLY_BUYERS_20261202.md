@@ -130,3 +130,12 @@ for sensitivity only.
   - Q1 wallet P&L inside the 40-min windows: wallets that sold ≥ 99% of what they bought in a coin. Report share
     positive, median, top-1% share.
   - P&L of the most active early wallets (≥ 20 buys within 10 s of creation): do existing sniper bots win?
+
+## Addendum D (2026-12-02, before any trade data is read): a non-kill result is treated as a bug until these pass
+If any bucket is not killed, before it is reported as anything but "under audit":
+1. Ten random positive trades are recomputed by hand from the raw GeckoTerminal records (entry VWAP, trigger, next-trade fill).
+2. For 20 coins, GeckoTerminal SOL/token amounts are compared with the on-chain `TradeEvent`s (sol_amount, token_amount,
+   fee). If GeckoTerminal already excludes the fee, the fee is still charged; if it reports gross, nothing changes.
+3. Coins with no exit trigger are confirmed marked at their last trade, and no coin with a read record is dropped.
+4. Every truncated coin is confirmed either re-read from the chain or handled by Addendum B's two-way rule.
+5. The mean is recomputed without the top 1% of trades; a result that turns negative is reported as lottery-driven.
