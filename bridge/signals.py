@@ -14,7 +14,9 @@ from strategies import registry
 from strategies.ltf_sweep import LTFSweepConfig, generate_orders
 
 #: The live ltf_sweep config (bridge/live.py explains the 0-bar session floor).
-LIVE_CONFIG = LTFSweepConfig(min_session_bars=0)
+#: #866: the take-profit multiple is an opt-in setting. BRIDGE_TARGET_R unset (or 1.0) is the friend's frozen 1:1 rule;
+#: 0.75 is the #866 result (passed every registered check, but a change to his rule: Jx's decision).
+LIVE_CONFIG = LTFSweepConfig(min_session_bars=0, target_r=float(__import__("os").environ.get("BRIDGE_TARGET_R") or 1.0))
 OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_reversal")   # ote_retracement repaints (#822 replay gate)
 #: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.
 VARIANTS = tuple(f"{n}@{r}" for r in ("1.0", "1.25") for n in OWN)   # 1.25R: #827 (shape from #826)

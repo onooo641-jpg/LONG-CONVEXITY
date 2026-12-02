@@ -297,3 +297,16 @@ and run things there. This file carries the context between them.
   default; `-Live` asks you to type LIVE. The FOMC blackout and the shared hedge registry are on.
 - **Topstep, friend's strategy:** `scripts\topstep_friend.ps1 -AccountId <id> [-Funded] [-Live]` (before the first `-Live` run, do the one-off round-trip proof: `uv run python -m bridge.live --roundtrip`). Only after Topstep's
   written OK (Q1). Same hedge registry, so it never holds the opposite side to your Lucid engines.
+
+## Friend's strategy: size and target opt-ins (added 2026-12-02; OFF until Jx decides)
+- **#863 size:** `--risk 1300` instead of `--risk 900` on the friend's engines only.
+  - Per account, HOLDOUT: Topstep $11.4K vs $7.3K/yr, Lucid $13.0K vs $6.4K.
+  - It is 65% of the $2,000 loss limit per trade: mention the size in Topstep Q1 (account stacking) and to Lucid.
+  - At Lucid, every full stop above $1,200 is cut by the soft daily limit (flat for the day).
+- **#866 target:** environment `BRIDGE_TARGET_R=0.75` (unset = the frozen 1:1).
+  - With trade-through fills, a further +17% at Lucid and +22% at Topstep.
+  - It changes the friend's rule: agree it with him first.
+  - Tested in `tests/test_target_optin.py`; the default is unchanged.
+- **Together (backtest, one account, HOLDOUT 2024–26):** about $15.2K/yr at Lucid and $13.7K/yr at Topstep.
+  - Both were chosen on the same history; the forward log is the real test.
+  - Turn on one at a time if unsure (size first).

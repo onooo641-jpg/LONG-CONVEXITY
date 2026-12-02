@@ -95,7 +95,9 @@ NY = "America/New_York"
 #: where it drops 1 of 3,625 days. Replayed minute by minute it means something
 #: else: a real session has 30 bars at 10:00, and the default of 60 would hold
 #: every signal until 10:29 -- 32 minutes late, measured on 2026-09-01.
-LIVE_CONFIG = LTFSweepConfig(min_session_bars=0)
+#: #866: the take-profit multiple is an opt-in setting. BRIDGE_TARGET_R unset (or 1.0) is the friend's frozen 1:1 rule;
+#: 0.75 is the #866 result (passed every registered check, but a change to his rule: Jx's decision).
+LIVE_CONFIG = LTFSweepConfig(min_session_bars=0, target_r=float(__import__("os").environ.get("BRIDGE_TARGET_R") or 1.0))
 
 #: How far back to ask for bars. The 15-minute liquidity pools are built from
 #: candles before the open, so starting at 09:30 would price the first sweeps
