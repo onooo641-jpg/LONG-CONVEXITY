@@ -1,0 +1,8 @@
+#837 addendum A: TTP Futures Prime 50K, close-only drawdown (verified), $99 / reset $79, payout cap $2,000 (addendum B), one reward per 7 days (addendum C)
+
+  5 streams            JUDGED   $ 14,008/yr | cash on hand $  3,230
+  5 streams            HOLDOUT  $ 17,776/yr | cash on hand $  3,162
+  4 streams (no ASIA)  JUDGED   $ 11,775/yr | cash on hand $  2,688
+  4 streams (no ASIA)  HOLDOUT  $ 16,470/yr | cash on hand $  2,490
+
+  friend's strategy, 1 account, 2016-26: real $48,141 ($4,445/yr) | coin flip $18,145 (98%) | dip $-4,920
