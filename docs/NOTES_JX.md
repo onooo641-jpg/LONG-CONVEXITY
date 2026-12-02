@@ -1486,3 +1486,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - With the first two modelled: $2.9K/yr at the $89 promo, $1.4K at list. Fails. **FFN is closed for the own streams.**
   The news rule would also have needed bot changes (LONDON flat by 08:28; NY flat before FOMC).
 - Malaysia is not on FFN's restricted list, and there are at most 5 sim funded accounts per user.
+- **#853 addendum A, other sizes (own streams, net per attempt, 2021–26 / holdout):**
+
+  | Size | Net per attempt | Holdout | Coin flips | Return per $ |
+  |---|---|---|---|---|
+  | $1.5K ($39) | $57 | $48 | $24 (81% positive) | about 1.5× |
+  | $3K ($49) | $100 | $117 | $80 (99%) | about 2× |
+  | $6K ($149) | $145 | $124 | $77 (73%) | about 1× |
+
+  - All three are worth buying at a drop.
+  - **The $3K is the best use of cash and the most reliable** (99% of coin-flip runs positive).

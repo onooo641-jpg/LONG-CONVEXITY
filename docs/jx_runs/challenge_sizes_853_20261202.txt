@@ -1,0 +1,4 @@
+#853 addendum A: other Topstep Challenge sizes, #829 streams, per attempt
+
+  $1.5K ($39, 2 micros) : JUDGED 235 attempts, 15 paid, $57/attempt | HOLDOUT 138 attempts, 8 paid, $48/attempt | coin flip $24/attempt (81% positive)
+  $6K ($149, 10 micros) : JUDGED 163 attempts, 8 paid, $145/attempt | HOLDOUT 88 attempts, 4 paid, $124/attempt | coin flip $77/attempt (73% positive)
