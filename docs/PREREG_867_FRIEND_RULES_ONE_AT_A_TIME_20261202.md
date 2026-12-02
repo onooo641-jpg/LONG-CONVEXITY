@@ -28,3 +28,11 @@ The live strategy stays the original unless a variant passes **and** Jx decides 
 
 **Command:** `uv run python -m scripts.friend_rules_867_20261202 | tee docs/jx_runs/friend_rules_867_20261202.txt`;
 re-run once, identical.
+
+## Result (2026-12-02; `docs/jx_runs/friend_rules_867_20261202.txt`): keep every original rule
+- None of the 6 families passes; each VALIDATE pick fails the HOLDOUT or SEARCH test at one firm or both. Examples:
+  - `entry_at=deep`: VALIDATE Lucid $10.8K / Topstep $9.2K, but HOLDOUT $9.7K / $7.6K vs the original $13.0K / $11.4K.
+  - `confirm_within_bars=20`: HOLDOUT $8.8K / $3.3K.
+  - `lookback 6`: HOLDOUT $7.8K / $6.6K.
+- The typical pattern is a variant strong in one window and weak in the next: noise, not a better rule.
+- Together with #866, the friend's original rules hold up, except the target, where 0.75R passed every check.

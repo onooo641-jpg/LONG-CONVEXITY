@@ -1,0 +1,41 @@
+#867 friend's rules one at a time, NQ, $1,300 risk, one account; $/yr SEARCH / VALIDATE / HOLDOUT
+
+  original                          n= 2185 | Lucid $  3,174 / $  5,258 / $ 13,012 | Topstep $  2,059 / $  5,037 / $ 11,369
+
+  1 levels (lookback candles)  lookback_candles=2        n= 2223 | Lucid $  2,603 / $  6,242 / $  8,710 | Topstep $  2,563 / $   -719 / $  9,300
+  1 levels (lookback candles)  lookback_candles=3        n= 2213 | Lucid $  3,721 / $  4,203 / $  8,915 | Topstep $  2,486 / $  1,016 / $  9,803
+  1 levels (lookback candles)  lookback_candles=6        n= 2160 | Lucid $  3,804 / $  8,048 / $  7,849 | Topstep $  3,273 / $  7,039 / $  6,635
+  1 levels (lookback candles)  lookback_candles=8        n= 2134 | Lucid $  4,969 / $  7,447 / $ 10,973 | Topstep $  3,253 / $  5,084 / $  8,345
+   -> pick lookback_candles=6: keep original
+
+  2 fake-out size (points)     min_penetration=1.0      n= 2060 | Lucid $  3,238 / $  5,009 / $ 12,537 | Topstep $  2,957 / $  2,122 / $ 11,927
+  2 fake-out size (points)     min_penetration=2.0      n= 1844 | Lucid $  2,687 / $  5,589 / $  9,858 | Topstep $  1,903 / $ -1,025 / $  8,666
+   -> pick min_penetration=1.0: keep original
+
+  3 confirmation               confirm_within_bars=10       n= 2022 | Lucid $  3,583 / $  6,898 / $  4,365 | Topstep $    789 / $  6,962 / $  2,371
+  3 confirmation               confirm_within_bars=20       n= 2222 | Lucid $  4,363 / $  8,920 / $  8,786 | Topstep $  1,524 / $ 10,244 / $  3,300
+  3 confirmation               confirm_within_bars=45       n= 2110 | Lucid $  5,266 / $  4,840 / $ 11,550 | Topstep $  2,593 / $  3,007 / $ 10,389
+  3 confirmation               confirm_within_bars=60       n= 2084 | Lucid $  4,579 / $  7,467 / $ 11,111 | Topstep $  3,779 / $  2,169 / $  8,370
+  3 confirmation               require_choch=False    n= 2253 | Lucid $  4,614 / $  1,586 / $ 14,622 | Topstep $  2,194 / $  2,182 / $ 13,789
+   -> pick confirm_within_bars=20: keep original
+
+  4 gap / entry                min_fvg_size=0.25     n= 2231 | Lucid $  2,790 / $  6,981 / $ 10,815 | Topstep $  1,690 / $  3,394 / $ 10,600
+  4 gap / entry                min_fvg_size=1.0      n= 2053 | Lucid $  3,109 / $  6,972 / $ 13,653 | Topstep $  1,277 / $  4,794 / $ 11,649
+  4 gap / entry                min_fvg_size=2.0      n= 1762 | Lucid $  3,291 / $  5,417 / $ 12,840 | Topstep $  1,420 / $  2,012 / $ 10,021
+  4 gap / entry                entry_at=shallow  n= 2215 | Lucid $  3,520 / $  8,535 / $  9,394 | Topstep $  2,573 / $  2,434 / $  5,523
+  4 gap / entry                entry_at=deep     n= 2158 | Lucid $  3,849 / $ 10,801 / $  9,734 | Topstep $  1,598 / $  9,244 / $  7,569
+   -> pick entry_at=deep: keep original
+
+  7 timing                     entry_deadline=870      n= 2121 | Lucid $  4,222 / $  5,336 / $ 13,650 | Topstep $  1,933 / $  4,866 / $ 12,911
+  7 timing                     entry_deadline=900      n= 2151 | Lucid $  2,837 / $  4,820 / $ 13,188 | Topstep $  1,779 / $  5,255 / $ 12,032
+  7 timing                     exit_minute=930      n= 2185 | Lucid $  3,165 / $  5,630 / $ 13,012 | Topstep $  2,418 / $  4,956 / $ 11,357
+   -> pick exit_minute=930: keep original
+
+  8 stop distance limits       max_risk_points=60.0     n= 2226 | Lucid $  2,863 / $  6,985 / $  8,915 | Topstep $  2,496 / $  6,796 / $ 14,258
+  8 stop distance limits       max_risk_points=90.0     n= 2193 | Lucid $  3,277 / $  5,311 / $ 13,630 | Topstep $  2,040 / $  4,483 / $  9,377
+  8 stop distance limits       max_risk_points=200.0    n= 2175 | Lucid $  3,174 / $  5,285 / $  8,253 | Topstep $  2,059 / $  5,921 / $ 10,751
+  8 stop distance limits       min_risk_points=5.0      n= 2039 | Lucid $  3,500 / $  5,259 / $ 13,041 | Topstep $  1,232 / $  5,002 / $ 11,257
+  8 stop distance limits       min_risk_points=10.0     n= 1709 | Lucid $  2,587 / $  6,677 / $ 14,154 | Topstep $  1,921 / $  5,223 / $ 11,974
+   -> pick max_risk_points=60.0: keep original
+
+VERDICT #867: no rule change beats the original at both firms out of sample
