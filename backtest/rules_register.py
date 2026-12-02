@@ -71,7 +71,8 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "account_caps": ("unknown", TTP + "836068", "Max Futures Prime accounts per person not stated (Q15)."),
         "purchase_limits_availability": ("ok", TTP + "836068", "On sale continuously."),
         "fees_price_reset_activation": ("modelled", "thetradingpit.com/futures", "$99, reset $79, activation $0 (promo)."),
-        "commission": ("risk", TTP + "836080", "Not published; robust up to $2.00/micro (#837 D). Q15."),
+        "commission": ("risk", TTP + "836080", "Not published; robust up to $2.00/micro (#837 D). Q15. Third-party (Google AI summary Jx "
+                     "pasted 2026-12-02): $0.62/side all-in MNQ ($1.24 round turn), inside the robust range."),
         "eval_target_drawdown": ("modelled", TTP + "836071", "$3,000, $2,000 EOD on closed balance, 30-day challenge."),
         "eval_consistency_min_days_time_limit": ("modelled", TTP + "836071", "40% raises target; 3 trading days; 30 days."),
         "daily_loss_limit": ("ok", TTP + "836071", "Daily pause $1,000 (auto-close for the day); trades risk $900."),
@@ -268,7 +269,8 @@ REGISTER["IQ Capital Flex 50K (own streams #860)"] = {
         "days >= $250); max 50% of profit; caps $1,000/$1,250/$1,500/$1,750/$2,000 (modelled $1,000 all: conservative); "
         "half of each later payout from new profit; 90%. Support Q23."),
     "scaling_plan_contract_caps": ("unknown", IQ + "general-rules", "'Max Contract Size ... fixed limit' but the Flex 50K value "
-        "is not on the product page. Support Q23."),
+        "is not on the product page. Support Q23. The product data shows '5 Mini / 50 Micro' for "
+        "futures plans (third-party summary says Flex 50K too)."),
     "move_to_live_or_callup": ("ok", IQ + "", "IQ Elite (top 1%) by application only; nothing forced."),
     "activity_inactivity": ("modelled", IQ + "terms-of-use", "2.12 'Accounts without trading activity for more than 8 days "
         "may be suspended or terminated': modelled as closure after 8 days without a trade."),

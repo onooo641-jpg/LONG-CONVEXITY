@@ -1649,3 +1649,22 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - First fetch: 106 events this week, 2 high-impact USD (NFP and average hourly earnings, Fri 4 Dec 13:30 UTC). The bot
   sees them together with FOMC (9 Dec 19:00 UTC).
 - Settings are in `docs/HANDOFF_GO_LIVE_CROSSTRADE.md` (news section).
+
+## 2026-12-02 — Jx pasted Google AI answers to the support questions (third-party, not the firms' written replies)
+- **Use:** triage only. One point contradicts IQ's own rulebook: AI says a second DLL hit does not close the account,
+  but the rulebook says the 2nd violation is a hard breach. So none of it changes a register status to ok/modelled.
+- **TTP:**
+  - own 5 Futures Prime accounts from one PC allowed;
+  - the IP rule targets different people;
+  - max 5 Earning accounts;
+  - MNQ $1.24 round turn all-in, inside #837's robust range (≤ $2.00).
+  - Q20 still needs TTP's written answer: its device policy literally says one account per IP.
+- **Finotive:** commission not public (matches our read); same-direction strategy at other firms explicitly allowed
+  (matches help art. 30); news calendar not named. Q21–22 stand.
+- **IQ Capital:**
+  - AI: Tradovate/NinjaTrader $0.80/side MNQ; 5 minis / 50 micros; 5 days ≥ $250 per payout, every 5 trading days.
+  - Not on IQ's pages; Q23 stands.
+- **The six (Q25):**
+  - per the AI summary, five ban full automation (Leeloo, Savius, Hola Prime, The5ers, Apex);
+  - Swiss Firmup allows algos but has no NinjaTrader (dxFeed platforms only), so our bot cannot connect.
+  - **All six dropped** (third-party; consistent with our own leans). Q25 is no longer needed.
