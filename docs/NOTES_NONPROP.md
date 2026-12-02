@@ -972,3 +972,8 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - At 1 bps: +1.68 bps over 23 wins. At 5 and 10 bps: about −12 and −11 bps (adverse selection: the orders it would win at a
   wide margin are the ones that move against it).
 - Down from +10.9 bps at 22 orders. Not final (bar: 150 orders and 30 wins). Source: `data/uniswapx_shadow/uniswapx_shadow_summary.txt`.
+
+## 2026-12-02 — #529/#522 forward dry run, day 2
+- The scheduled 00:07 UTC run did not start (GitHub cron delay); dispatched by hand at 00:39 (a second run on the same day
+  is a no-op).
+- Cycle 2026-12-02: 0 lots, so none of day 1's 179 resting bids filled. Forward window to 2027-01-26.
