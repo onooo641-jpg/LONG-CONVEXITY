@@ -1,0 +1,5 @@
+#843 addendum B: late entries under the move-live model (#842 ladder), 5 accounts, touch fills
+
+  0 min late: JUDGED $ 13,259/yr (cash $ 3,567, events 4) | HOLDOUT $ 13,096/yr (cash $ 3,567, events 2)
+  1 min late: JUDGED $  9,331/yr (cash $ 2,740, events 2) | HOLDOUT $ 12,011/yr (cash $ 2,404, events 1)
+  2 min late: JUDGED $  4,957/yr (cash $ 4,135, events 3) | HOLDOUT $  7,456/yr (cash $ 2,575, events 2)

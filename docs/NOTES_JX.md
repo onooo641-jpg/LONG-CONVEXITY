@@ -1426,3 +1426,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - The friend's strategy at DayTraders is barely affected (its wins are bigger and more frequent).
 - **Own-stream capacity beyond Lucid now rests on TTP Prime (#837, $14.0K/yr) only**, if Jx accepts TTP's SC alert-list
   caveat.
+
+## 2026-12-02 — Late entries under the corrected Lucid model (#843 addendum B)
+- On time $13.3K/yr; 1 minute late $9.3K; 2 minutes late $5.0K (2021–26, touch fills).
+- The live engine places the limit order seconds after the confirming bar closes, and the forward log has matched the
+  generator on every engine so far. The figure to watch in the practice runs is the gap between `valid_from` and the
+  placement time in the journal: it must stay under about 30 seconds.
