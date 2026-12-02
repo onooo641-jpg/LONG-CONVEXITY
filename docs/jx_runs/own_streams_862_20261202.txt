@@ -1,0 +1,9 @@
+#862 addendum B: #829's five own streams on standard CFD prop templates (50K, 5 accounts, one stream each)
+Bar (#841): 2021-26 >= $5,000/yr, holdout >= $3,000/yr, cash <= $5,000. Risk = min(0.45 x max loss, 0.875 x daily).
+
+  T1 2-step 8%/5%, 5% daily, 10% static, $350                risk $2,188 | $ -11,419/yr, holdout $ -13,998/yr, cash $ 66,500 fail | [info] 2x cost $ -18,632/yr; risk -20% $  -9,737/yr
+  T2 2-step 8%/4%, 5% daily, 10% static, $250, 90%           risk $2,188 | $  -8,328/yr, holdout $ -10,175/yr, cash $ 48,500 fail | [info] 2x cost $ -13,094/yr; risk -20% $  -6,697/yr
+  T3 1-step 10%, 4% daily, 6% trailing, $300                 risk $1,350 | $ -10,166/yr, holdout $ -12,308/yr, cash $ 60,350 fail | [info] 2x cost $ -15,219/yr; risk -20% $  -7,311/yr
+  T4 instant, 5% trailing, 3% daily, 15% consistency, $500   risk $1,125 | $  18,758/yr, holdout $  15,963/yr, cash $ 20,732 fail | [info] 2x cost $   1,964/yr; risk -20% $  11,674/yr
+
+VERDICT #862 addendum B: no template passes -> CFD family KILLED

@@ -58,3 +58,17 @@ A pass is usable only after the MT5 connector is built and dry-run tested.
 - **If no template meets the #841 bar** (≥ $5,000/yr, holdout ≥ $3,000/yr, cash ≤ $5,000), the CFD family is KILLED
   without page reads: the real firms' rules sit inside or below these templates.
 - If any template passes, the firms matching it are read and priced on their own rules (Stage 0 as registered).
+
+## Result (2026-12-02; `docs/jx_runs/own_streams_862_20261202.txt`, identical on re-run): CFD family KILLED
+| Template | 2021–26 $/yr | Holdout $/yr | Cash | Verdict |
+|---|---|---|---|---|
+| T1 2-step 8%/5%, 10% static | −$11,419 | −$13,998 | $66,500 | fail |
+| T2 2-step 8%/4%, 90% split | −$8,328 | −$10,175 | $48,500 | fail |
+| T3 1-step 10%, 6% trailing | −$10,166 | −$12,308 | $60,350 | fail |
+| T4 instant, 5% trailing, 15% consistency | +$18,758 | +$15,963 | **$20,732** | fail (cash) |
+
+- **Why:** CFD rules size risk in percent of a static or trailing loss limit. At the registered risk ($1,100–2,200 per
+  trade) the streams' losing runs breach accounts faster than evaluations pass.
+- **T4 note:** instant funding is the one positive shape, but it needs ~4× the cash bar. With 2× cost it falls to
+  $1,964/yr, so it is fragile.
+- **No firm pages need reading.** The firm render already started is kept for reference only.
