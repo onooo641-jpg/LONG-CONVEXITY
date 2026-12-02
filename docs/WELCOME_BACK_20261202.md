@@ -8,6 +8,7 @@
 | ~~+ DayTraders S2F / EOD own (#841, #836)~~ | — | | | **Closed by #847:** DayTraders' minimum-activity rule (4 days of $200+ per 30) keeps closing zero-edge accounts |
 | + TTP Prime 5 own (#837) | +$14.0K | +$17.8K | +$3.2K | You accept TTP's SC alert-list caveat (Q11). Re-priced with TTP's new $2,000 payout cap (from 2 Dec) |
 | + FFN 5 own (#849) | +$5.6K (at $89 promo) | +$4.9K | +$2.6K | FFN answers Q18 (bots, account limit, Malaysia) |
+| Topstep $3K Challenge drops, own streams (#853) | about $100 profit per $49 Challenge | $117 | about $1K per stream | Only when Topstep runs a drop (the radar watches the Labs page) |
 | Plan E: Topstep 5 + Lucid 5, all the friend's | about $60K | | about $11K | Both firms OK the friend's strategy (Q1, Q3); friend not trading there |
 
 - **All three own lines together (PL6): about $33K/yr, holdout $36K; worst start dip −$12.4K**, so plan cash for about

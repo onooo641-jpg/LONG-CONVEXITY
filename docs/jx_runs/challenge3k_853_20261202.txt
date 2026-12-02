@@ -1,0 +1,17 @@
+#853 Topstep $3K Challenge ($49, two rounds of +$3,000 before -$1,000 static, 10 micros), #829 streams
+
+  JUDGED  NQ:ASIA   :   86 attempts,   4 paid (4.7%), net $   7,786 = $    91/attempt, 9.3 trades/attempt
+  JUDGED  NQ:LONDON :  135 attempts,   6 paid (4.4%), net $  11,385 = $    84/attempt, 8.1 trades/attempt
+  JUDGED  NQ:NY     :  146 attempts,  11 paid (7.5%), net $  25,846 = $   177/attempt, 7.9 trades/attempt
+  JUDGED  ES:NY     :  149 attempts,   7 paid (4.7%), net $  13,699 = $    92/attempt, 7.4 trades/attempt
+  JUDGED  ES:LONDON :   68 attempts,   1 paid (1.5%), net $    -332 = $    -5/attempt, 9.5 trades/attempt
+  JUDGED  pooled    : 584 attempts, 29 paid (5.0%), $100 per attempt
+
+  HOLDOUT NQ:ASIA   :   53 attempts,   2 paid (3.8%), net $   3,403 = $    64/attempt, 8.3 trades/attempt
+  HOLDOUT NQ:LONDON :   75 attempts,   3 paid (4.0%), net $   5,325 = $    71/attempt, 7.5 trades/attempt
+  HOLDOUT NQ:NY     :   62 attempts,   5 paid (8.1%), net $  11,962 = $   193/attempt, 8.2 trades/attempt
+  HOLDOUT ES:NY     :   78 attempts,   6 paid (7.7%), net $  14,178 = $   182/attempt, 7.2 trades/attempt
+  HOLDOUT ES:LONDON :   40 attempts,   1 paid (2.5%), net $   1,040 = $    26/attempt, 7.8 trades/attempt
+  HOLDOUT pooled    : 308 attempts, 17 paid (5.5%), $117 per attempt
+
+  VALIDATE coin flips: median $80 per attempt (99% positive)

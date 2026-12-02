@@ -1455,3 +1455,18 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - **$32.9K/yr** in 2021–26, holdout $35.8K, cash $8.0K;
   - worst start dip −$12.4K, median −$8.6K. The same trades at three firms lose together, so plan cash for about $12K.
   - Needs Lucid Q17, FFN Q18, and Jx accepting TTP's SC alert-list caveat.
+
+## 2026-12-02 — #853 Topstep $3K Challenge: buy when the next drop comes
+- **The product:**
+  - $49 per attempt;
+  - two rounds, each from $0 to +$3,000 before a static −$1,000 (open P&L);
+  - passing both pays a fixed $3,000;
+  - limited drops: first come, first served, no purchase limit, 5 at a time in the Payout Round.
+- **Own streams (one stream per Challenge, attempts in sequence):**
+  - **$100 per attempt** in 2021–26 (5.0% of 584 attempts paid), $117 in the holdout;
+  - coin flips $80 per attempt, 99% positive, so the product's structure pays;
+  - about 8 trades (1.5–2 weeks) per attempt;
+  - NQ NY and ES NY are best (about $180 per attempt); ES LONDON is about $0, so skip it.
+- **At a drop:** buy about 2–3 Challenges per stream per month until the next expected drop. Keep about $1,000 per stream
+  for the run of failures before a payout (95% of attempts fail).
+- The radar now watches the Topstep Labs page for new drops.
