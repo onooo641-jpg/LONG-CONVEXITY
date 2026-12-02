@@ -1415,3 +1415,14 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **DayTraders, call to live:** "at the firm's discretion… about 1% of simulated funded traders are currently moved to live".
   Sim accounts close when it happens; unpaid Pro accounts are refunded. No milestone to model, so it is a caveat on
   #836/#841, not a correction.
+
+## 2026-12-02 — #847 DayTraders' minimum activity rule closes both own-stream lines there
+- DayTraders closes a one-time (Lifetime) account that has fewer than 4 days of ≥ $200 profit in any rolling 30 days.
+  Monthly billing needs only 1 day but rebills the full price every 30 days (a Pro account rebills $5).
+- Zero-edge streams win on about 5 days a month, so accounts keep getting closed.
+  - EOD 50K at $99: $8.1K → $6.9K/yr.
+  - S2F 50K at $199: $10.0K → $6.6K/yr, cash $5.6K.
+  - **Both fail their bars.**
+- The friend's strategy at DayTraders is barely affected (its wins are bigger and more frequent).
+- **Own-stream capacity beyond Lucid now rests on TTP Prime (#837, $14.0K/yr) only**, if Jx accepts TTP's SC alert-list
+  caveat.

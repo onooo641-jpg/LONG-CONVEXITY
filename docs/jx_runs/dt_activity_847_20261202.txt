@@ -1,0 +1,17 @@
+#847 DayTraders minimum activity rule (4 days >= $200 per rolling 30 on Lifetime; 1 on Monthly)
+
+  EOD 50K $99   model before      : $  8,093/yr (cash $ 5,104) | holdout $  5,991/yr
+  EOD 50K $99   with activity rule: $  6,876/yr (cash $ 6,963) | holdout $  5,248/yr
+  EOD 50K $149  model before      : $  4,813/yr (cash $ 7,654) | holdout $  2,310/yr
+  EOD 50K $149  with activity rule: $  3,304/yr (cash $10,313) | holdout $  1,337/yr
+  S2F 50K $199  model before      : $  9,989/yr (cash $ 4,975) | holdout $ 11,009/yr
+  S2F 50K $199  with activity rule: $  6,580/yr (cash $ 5,572) | holdout $  8,977/yr
+  S2F 50K $342  model before      : $  5,814/yr (cash $ 8,550) | holdout $  5,695/yr
+  S2F 50K $342  with activity rule: $ -1,278/yr (cash $19,872) | holdout $    677/yr
+
+  #836 at $99 with the rule: VALIDATE coin flip $1,408/yr -> FAILS
+  #841 S2F at $199 with the rule -> FAILS
+  EOD 50K $99: $8,093 -> $6,876/yr (-15.0%) SUPERSEDE
+  S2F 50K $199: $9,989 -> $6,580/yr (-34.1%) SUPERSEDE
+  friend's strategy, 1 EOD 50K $99 account, 2021-26, without the rule: $6,502/yr
+  friend's strategy, 1 EOD 50K $99 account, 2021-26, with the rule: $6,442/yr
