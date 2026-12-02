@@ -8,16 +8,16 @@ Written by `scripts/radar_promos.py` from official pages, daily with the radar. 
 - **Lucid:** LucidFlex 50K: Jx's own streams (#829) pass at the current price; any % off adds to profit.
 - **DayTraders:** Own streams fail there since #847 (minimum-activity rule); only the friend's strategy is unaffected.
 - **The Trading Pit:** Own streams pass on Futures Prime 50K at $99 (#837, $2,000 cap from 2 Dec). Futures Instant: max 2 accounts.
-- **Funded Futures Network:** Own streams pass on Standard MAX 50K at $89 (50% off; #849); at the $178 list price only $4.3K/yr.
+- **Funded Futures Network:** Own streams need 70% off AND a no-activation-fee promo at the same time (#849 B: $5.3K/yr); otherwise closed.
 
 ## Offers
 
 | On page today | Firm | % off | Code | Dates | First seen | Last seen | Text | Page |
 |---|---|---|---|---|---|---|---|---|
-| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | Funded Futures Prop Firm / Same-Day Payouts / Funded Futures Network Futures Perps New 24/7 · 134 Markets 70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max | https://fundedfuturesnetwork.com/ |
 | **yes** | Funded Futures Network | 70 | NEXUS |  | 2026-12-02 | 2026-12-02 | 40 $658 Trading Platform 70% off Nexus Trader Nexus Connect 50% off Rithmic Onyx 50% off DeepCharts dxFeed 70 % off with NEXUS · applied 70% Discount Applied wi | https://fundedfuturesnetwork.com/ |
-| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | 70% off Nexus | https://fundedfuturesnetwork.com/ |
 | **yes** | Funded Futures Network | 70 | NEXUS |  | 2026-12-02 | 2026-12-02 | Take 70% off any Steady or Max account, any size, with code NEXUS | https://fundedfuturesnetwork.com/ |
+| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | 70% off Nexus | https://fundedfuturesnetwork.com/ |
+| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | Funded Futures Prop Firm / Same-Day Payouts / Funded Futures Network Futures Perps New 24/7 · 134 Markets 70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max | https://fundedfuturesnetwork.com/ |
 | **yes** | Topstep | 15 |  |  | 2026-12-01 | 2026-12-02 | Anyone new to Topstep who enters it at checkout gets 15% off their first account purchase | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
 | **yes** | Topstep | 20 |  |  | 2026-12-01 | 2026-12-02 | The standard offer is 20% off an eligible Topstep purchase (Trading Combine, Topstep Labs, or an Evaluation Challenge) when you check out with an affiliate’s co | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
 | **yes** | Topstep | 20 |  |  | 2026-12-01 | 2026-12-02 | n Challenges), which are operated by TopstepTrader LLC and marketed publicly under the Topstep brand (the “ Prop Program(s) ”) purchase, the Code User receives  | https://www.topstep.com/affiliate-terms-and-conditions |

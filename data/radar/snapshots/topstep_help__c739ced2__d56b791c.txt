@@ -26,7 +26,7 @@ Trading Education
 Economic Releases
 Economic Releases
 News drops. Prices spike. Know what you're walking into.
-Updated over 3 weeks ago
+Updated today
 Table of contents
 Economic releases are scheduled government reports that give the market key data on the economy — things like unemployment, interest rate decisions, and supply figures. They can trigger extreme volatility and rapid price swings that make consistent, profitable trading very difficult.
 Common Economic Releases
@@ -55,9 +55,9 @@ Topstep restricts trading for a short period during Tier 1 News Events. learn mo
 Slippage is common during these events. Orders can execute at a worse price than expected. That's not a bug — that's the market.
 FAQs
 What causes slippage during economic releases?
-Rapid price movement and low liquidity make it hard to fill orders at your expected price. The bigger the release, the more pronounced the slippage risk.
+Rapid price movement and low liquidity make it hard to fill orders at your expected price. The bigger the release, the more pronounced the slippage risk. Slippage can occur in both simulated and live trading environments. During volatile market conditions or economic releases, prices may move multiple ticks in fractions of a second, leading to fills beyond the intended stop-loss level.
 How can I minimize slippage?
-Monitor economic calendars so you know what's coming. Reduce position sizes during volatile events. Use limit orders instead of market orders. Or sit it out — sometimes that's the best trade. Check out the Risk Adjustments: High Risk/High Volatility article to learn more.
+Monitor economic calendars so you know what's coming. Reduce position sizes during volatile events. Use limit orders instead of market orders. Or sit it out — sometimes that's the best trade. Check out the Risk Adjustments: High Risk/High Volatility article to learn more. Consider enabling Auto-OCO Brackets in the TopstepX platform under Settings → Risk Settings . Additionally, check the economic calendar in the Trader Hub for high-impact events, indicated by red dots or lightning bolts, to avoid trading during these periods if you wish to reduce exposure to slippage.
 Does Topstep adjust accounts for slippage losses?
 No. Slippage is a normal market condition. Topstep doesn't make account adjustments for losses attributable to it.
 Related Articles

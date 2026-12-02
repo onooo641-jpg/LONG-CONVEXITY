@@ -130,6 +130,7 @@ If TopstepX is not in your iOS notification settings at step 5, the home screen 
 ​ Can I receive alerts by email or SMS?
 No email or SMS at this time. On a desktop computer, browser notifications cover you outside the platform. More updates are planned.
 Related Articles
+Economic Releases
 TopstepX™ API Access
 Risk Adjustments: High Risk/High Volatility
 Topstep Pricing and Payment Questions

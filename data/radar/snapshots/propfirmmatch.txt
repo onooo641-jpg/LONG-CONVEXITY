@@ -211,7 +211,7 @@ Favorite 0/5
 New
 All Firms
 Firms 15 results
-Data updated 3 min ago
+Data updated 4 min ago
 Firm
 Rank / Reviews
 Country / Years
@@ -222,7 +222,7 @@ Promo
 Actions
 Th
 The5ers
-100883
+100891
 4.7
 1457
 reviews
@@ -239,7 +239,7 @@ MATCH
 Firm
 Aq
 AquaFunded
-17365
+17371
 4.4
 346
 reviews
@@ -255,7 +255,7 @@ MATCH
 Firm
 E8
 E8 Markets
-39439
+39446
 4.8
 498
 reviews
@@ -273,7 +273,7 @@ Firm
 4
 FT
 FTMO
-44493
+44496
 4.5
 220
 reviews
@@ -290,7 +290,7 @@ Firm
 5
 To
 Top One Trader
-30483
+30485
 4.4
 241
 reviews
@@ -306,7 +306,7 @@ Firm
 6
 Bl
 Blueberry Funded
-26301
+26300
 4.1
 635
 reviews
@@ -343,7 +343,7 @@ Firm
 8
 Ma
 Maven
-48395
+48397
 4.2
 805
 reviews
@@ -398,7 +398,7 @@ Firm
 11
 Cr
 Crypto Fund Trader
-40113
+40121
 4.1
 115
 reviews

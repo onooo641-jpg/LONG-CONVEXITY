@@ -10,48 +10,48 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.0857 −0.03%
-GBPUSD 1.30133 −0.05%
-USDJPY 160.794 +0.03%
-USDCHF 0.84736 +0.05%
-AUDUSD 0.66168 −0.12%
-USDCAD 1.42724 −0.01%
-NZDUSD 0.54181 −0.02%
-BTCUSD 59,681.02 +0.15%
-ETHUSD 1,662.45 +0.03%
-BNBUSD 566.29 +0.07%
-XRPUSD 0.948 +0.07%
-SOLUSD 72.45 −0.12%
-ADAUSD 0.14781 −0.54%
-DOGEUSD 0.05873 −0.10%
-WTI 86.881 +0.06%
-BRENT 96.977 +0.00%
-SP 7,400.30 +0.01%
-NSDQ 27,472.44 +0.01%
-DOW 50,937.24 −0.01%
-DAX 25,580.78 +0.06%
-NIKKEI 61,585.00 +0.96%
-EURUSD 1.0857 −0.03%
-GBPUSD 1.30133 −0.05%
-USDJPY 160.794 +0.03%
-USDCHF 0.84736 +0.05%
-AUDUSD 0.66168 −0.12%
-USDCAD 1.42724 −0.01%
-NZDUSD 0.54181 −0.02%
-BTCUSD 59,681.02 +0.15%
-ETHUSD 1,662.45 +0.03%
-BNBUSD 566.29 +0.07%
-XRPUSD 0.948 +0.07%
-SOLUSD 72.45 −0.12%
-ADAUSD 0.14781 −0.54%
-DOGEUSD 0.05873 −0.10%
-WTI 86.881 +0.06%
-BRENT 96.977 +0.00%
-SP 7,400.30 +0.01%
-NSDQ 27,472.44 +0.01%
-DOW 50,937.24 −0.01%
-DAX 25,580.78 +0.06%
-NIKKEI 61,585.00 +0.96%
+EURUSD 1.08554 +0.01%
+GBPUSD 1.30148 −0.01%
+USDJPY 160.75 +0.01%
+USDCHF 0.84714 −0.01%
+AUDUSD 0.66266 +0.05%
+USDCAD 1.42675 −0.01%
+NZDUSD 0.54301 −0.01%
+BTCUSD 59,891.03 +0.00%
+ETHUSD 1,666.62 +0.02%
+BNBUSD 566.01 −0.22%
+XRPUSD 0.9462 −0.02%
+SOLUSD 72.56 +0.19%
+ADAUSD 0.14771 +0.14%
+DOGEUSD 0.059 +0.10%
+WTI 87.376 +0.07%
+BRENT 97.265 +0.01%
+SP 7,385.30 −0.03%
+NSDQ 27,337.44 +0.06%
+DOW 50,926.79 −0.09%
+DAX 25,610.28 −0.01%
+NIKKEI 60,976.00 −0.51%
+EURUSD 1.08554 +0.01%
+GBPUSD 1.30148 −0.01%
+USDJPY 160.75 +0.01%
+USDCHF 0.84714 −0.01%
+AUDUSD 0.66266 +0.05%
+USDCAD 1.42675 −0.01%
+NZDUSD 0.54301 −0.01%
+BTCUSD 59,891.03 +0.00%
+ETHUSD 1,666.62 +0.02%
+BNBUSD 566.01 −0.22%
+XRPUSD 0.9462 −0.02%
+SOLUSD 72.56 +0.19%
+ADAUSD 0.14771 +0.14%
+DOGEUSD 0.059 +0.10%
+WTI 87.376 +0.07%
+BRENT 97.265 +0.01%
+SP 7,385.30 −0.03%
+NSDQ 27,337.44 +0.06%
+DOW 50,926.79 −0.09%
+DAX 25,610.28 −0.01%
+NIKKEI 60,976.00 −0.51%
 Over $81M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
@@ -102,7 +102,7 @@ Rewards
 Payout 80%
 First payout in as little as 3 Days
 Activation fee No Activation Fee
-Average First Payout $5,841
+Average First Payout $5,834
 Save with code E8BF Copy
 Turn reactive trading into controlled execution, Train under real market conditions with SimFi™. Turn reactive trading into controlled execution, and get paid.
 Start Your Training
