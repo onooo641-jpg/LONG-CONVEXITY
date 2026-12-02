@@ -1684,3 +1684,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#859 collector:** no data commit since 09:39 UTC although the run shows in progress. To be checked when it ends
   (~13:06). Data so far: 300 coins complete at 40 min plus ~150 legacy reads; 7 busy coins from the chain.
 - **#820:** 59 orders (08:16), all margins negative.
+
+## 2026-12-02 — #863 config sweep: friend's risk per trade $1,300 beats $900 (identical on re-run)
+- Per account, holdout 2024–26:
+  - Topstep $11.4K vs $7.3K/yr;
+  - Lucid $13.0K vs $6.4K/yr (scaling plan and DLL-on-open-loss applied).
+- Better in every window; coin flips rise; dips unchanged.
+- Model flaw fixed for risk above the DLL (`capped` clipped only final P&L).
+- **Not switched in the bot yet.** Needs Jx's go-ahead and Topstep Q1 asked with the $1,300 size (stacking clause).
+- Own streams: target/range variants did not beat current settings out of sample.
