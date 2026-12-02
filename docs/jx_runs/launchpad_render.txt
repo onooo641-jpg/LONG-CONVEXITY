@@ -1,0 +1,32 @@
+https://pad.chaingpt.org/: 200, text 10683, project links 15
+   https://pad.chaingpt.org/blog/post/case-study-pheasant-network-public-sale: 200, text 7095
+   https://pad.chaingpt.org/blog/post/no-code-solana-token-creation-starts-before-minting: 200, text 8289
+   https://pad.chaingpt.org/ido-launchpads-for-beginners: 200, text 3912
+   https://pad.chaingpt.org/pools: 200, text 1352
+   https://pad.chaingpt.org/pools/cgpt-50k-community-giveaway?completed=true: 200, text 4630
+   https://pad.chaingpt.org/pools/dac-buzzdrop?completed=true: 200, text 5834
+   https://pad.chaingpt.org/pools/decharge?completed=true: 200, text 6683
+   https://pad.chaingpt.org/pools/dropee-buzzdrop?completed=true: 200, text 10081
+   https://pad.chaingpt.org/pools/idos?completed=true: 200, text 2750
+   https://pad.chaingpt.org/pools/pheasant?completed=true: 200, text 6019
+   https://pad.chaingpt.org/pools/public-sale/dropee-public-sale?completed=true: 200, text 7702
+   https://pad.chaingpt.org/pools/public-sale/pheasant-public-sale?completed=true: 200, text 3711
+   https://pad.chaingpt.org/pools/tagspace?completed=true: 200, text 3910
+   https://pad.chaingpt.org/saleium: 200, text 8162
+   https://pad.chaingpt.org/staking-pools: 200, text 1169
+https://www.polkastarter.com/projects: 200, text 2682, project links 5
+   https://polkastarter.com/launch: 200, text 6980
+   https://polkastarter.com/projects: 200, text 2682
+   https://polkastarter.com/projects/giantai: 200, text 5652
+   https://polkastarter.com/projects/multichainz: 200, text 15017
+   https://polkastarter.com/projects/optionroom: error: TimeoutError, text 0
+https://daomaker.com/: error: TimeoutError, text 0, project links 0
+https://app.daomaker.com/: error: TimeoutError, text 0, project links 0
+https://legion.cc/: 200, text 4615, project links 1
+   https://app.legion.cc/documents/Launchpad_Terms_of_Service.pdf: error: Error, text 0
+https://www.echo.xyz/: 200, text 3455, project links 0
+https://www.coinlist.co/: error: Error, text 0, project links 0
+https://ordify.world/: error: Error, text 0, project links 0
+https://satopad.io/: error: Error, text 0, project links 0
+https://razrfi.com/: error: Error, text 0, project links 0
+wrote launchpad_render.json.gz: 31 pages
