@@ -31,6 +31,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/public/prop7_render.json.gz docs/jx_runs/prop7_render.txt; do [ -e "$f" ] && git add "$f"; done; true
+          git add data/public/prop7_render*.json.gz docs/jx_runs/prop7_render.txt || true
           git commit -m "prop7 render (run ${{ github.run_id }})" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done

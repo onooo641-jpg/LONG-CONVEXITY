@@ -28,3 +28,13 @@ JUDGED 2021-01..2026-10, HOLDOUT 2024-01..2026-10.
 3. cash ≤ $5,000.
 
 **Compliance read first:** account rolling/stacking, cross-firm hedging and copy rules, IP/device, news.
+
+## Addendum A (2026-12-02, before reading any of their pages): firms added from the directory sweep
+- **Sweep result** (`data/public/render_prop_directory_my.json.gz`):
+  - Prop Firm Match's "Malaysia + EA/algorithmic allowed" futures list has 6 firms, all already in the repo: Lucid,
+    Traders Launch, TradeDay, DayTraders, TTP, Topstep.
+  - Its Malaysia-restricted list confirms Tradeify, MFFU, FundedNext, Goat and YLOS.
+  - DamnPropFirms lists 21 firms accepting Malaysia. New to the repo: **Savius**. Search results also name **Swiss
+    Firmup** and **Leeloo Trading**.
+  - **Apex Trader Funding** was "unresolved" (bots on funded accounts).
+- These four get the same Stage 0 and rules gate as the five above (render job `firm:` selection).

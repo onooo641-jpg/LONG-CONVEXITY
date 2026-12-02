@@ -28,6 +28,14 @@ FIRMS = {
                 ("phidias",)),
     "nexgen": (["https://nexgenprotraderfunding.com/", "https://www.nexgenprotraderfunding.com/",
                 "https://nexgenprotrader.com/"], ("nexgen",)),
+    "savius": (["https://savius.com/", "https://www.savius.com/", "https://saviusfunding.com/", "https://help.savius.com/"],
+               ("savius",)),
+    "swissfirmup": (["https://swissfirmup.com/", "https://www.swissfirmup.com/", "https://help.swissfirmup.com/"],
+                    ("swissfirmup", "firmup")),
+    "leeloo": (["https://leelootrading.com/", "https://www.leelootrading.com/", "https://help.leelootrading.com/"],
+               ("leeloo",)),
+    "apex": (["https://apextraderfunding.com/", "https://support.apextraderfunding.com/hc/en-us",
+              "https://apextraderfunding.com/rules", "https://support.apextraderfunding.com/"], ("apextraderfunding",)),
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
@@ -56,7 +64,11 @@ def main() -> int:
     out = {}
     with sync_playwright() as p:
         b = p.chromium.launch()
+        req = (Path(__file__).resolve().parent.parent / ".github" / "prop7_render_request.txt").read_text()
+        only = [f for f in FIRMS if f"firm:{f}" in req]
         for firm, (seeds, doms) in FIRMS.items():
+            if only and firm not in only:
+                continue
             queue, seen, n = list(seeds), set(), 0
             while queue and n < PER_FIRM:
                 u = queue.pop(0).split("#")[0]
@@ -72,8 +84,9 @@ def main() -> int:
                     if any(x in host for x in doms) and KW.search(urlparse(l).path) and l.split("#")[0] not in seen:
                         queue.append(l)
         b.close()
-    OUT.write_bytes(gzip.compress(json.dumps(out).encode()))
-    print(f"wrote {OUT.name}: {len(out)} pages")
+    path = OUT.with_name(f"prop7_render_{'_'.join(only)}.json.gz") if only else OUT
+    path.write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"wrote {path.name}: {len(out)} pages")
     return 0
 
 
