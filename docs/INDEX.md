@@ -14,6 +14,7 @@ firms' rules. Status: backtest + paper forward log; first live Topstep account b
 
 | What | Where |
 |---|---|
+| **Latest state (2026-12-02): Jx's own session strategies (#829) and every correction since; numbers to use now** | **`docs/WELCOME_BACK_20261202.md`** (top table), details `docs/NOTES_JX.md` from "2026-12-01 — #840" on, candidates #821–#849 |
 | What the business is and how it works | `README.md` |
 | How to go live (Chinese) and the live-account checklist | `docs/GO_LIVE.md`, `docs/WINDOWS_SETUP.md`, `bridge/README.md` |
 | **Going live on Lucid / DayTraders (CrossTrade): status, next steps, checklist** | **`docs/HANDOFF_GO_LIVE_CROSSTRADE.md`** (start here), technical guide `docs/GO_LIVE_MULTIFIRM.md` |
