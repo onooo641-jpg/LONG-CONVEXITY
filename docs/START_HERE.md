@@ -10,8 +10,8 @@
 - **NEW 2026-12-01: #828 + #829 PASS: Jx's own session strategies, 5 Lucid accounts.** Built to the prop payout shape (#826). 2021–26 backtest $15.0K/yr with about $3K cash (holdout $14.9K/yr; entries 1 minute late about $9.3K/yr). Replay gate 100%. Forward log first (20 clean sessions), then buy. `docs/PREREG_829_ES_SESSION_ORB_20261201.md`.
 - **Corrections later on 2026-12-01 (#842–#846):**
   - Lucid's funded scaling plan (#842): own streams unchanged; the friend's strategy on Lucid is about −9%.
-  - Lucid's move-to-live event (#843) closes every sim account after any account's 5th payout. **#829 is now $13.3K/yr
-    (touch) / $12.2K/yr (realistic fills)**, still a PASS. Reserves (#839b) fail.
+  - Lucid's move-to-live event (#843) closes every sim account after any account's 5th payout. **#829 is now $13.9K/yr
+    (touch) / $12.9K/yr (realistic fills; Lucid's real commissions, #850)**, still a PASS. Reserves (#839b) fail.
   - NY streams are opposite the friend's trades on 31–38% of trades: ask Lucid before running them (support Q17;
     fallbacks priced in #845/#846).
   - Other firms for own streams (#841): only DayTraders S2F at ≤ $199. Goat is Malaysia-restricted.
