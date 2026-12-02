@@ -1550,3 +1550,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   friend trades, leaving +$2.9K/yr.
 - **Use:** at most 1–2 DayTraders accounts as an edge-dependent extra, not a core line; or the core only if the own NY
   streams are dropped.
+- **Full period (#857 A):**
+  - $20.4K/yr over 2016–26, cash up to $18.9K;
+  - 5 of 11 years negative, and 2023 and 2026 carry most of it.
+  - Correction to the line above: the friend's raw trades lost $12K/yr in 2016–20 but made $9.9K/yr in 2021–26. So
+    "loses on its own capital" holds for 2016–20 only.
+  - **Verdict:** a lumpy, edge-dependent line. Do not make it the core.
