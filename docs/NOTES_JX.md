@@ -1625,3 +1625,17 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     on GitHub.
   - Plus a directory sweep (Prop Firm Match Malaysia + bots lists, others) for firms missing from
     `docs/radar/prop_firms.csv`.
+
+## 2026-12-02 10:25 UTC check-in
+- **#861 (prop search 6): no new firm passes on official pages.**
+  - Killed: Purdia (full automation banned), Phidias (semi-automated only), NexGen (no site).
+  - Six unresolved (sites block automated browsers or omit the bot rule): Leeloo, Savius, Swiss Firmup, Hola Prime,
+    The5ers ($2.50/side micros), Apex (likely banned on funded accounts). One email for all six = support Q25.
+  - Directory: Prop Firm Match's Malaysia + bots futures list is 6 firms, all already covered.
+- **Count for Jx:**
+  - passed: 2 (Lucid, Topstep);
+  - pending answers: 3 (TTP Q20, Finotive Q21–22, IQ Capital Q23–24);
+  - unknown: 6 (Q25).
+- **#859:** 300 coins read at 10 min, 218 complete at 40 min, 7 busy coins read from the chain. The chain reader moved
+  to a GitHub workflow (`pumpfun_rpc.yml`) after the sandbox loop hit its 2-hour limit. Scoring at ~600 complete.
+- **#820** run in progress (59 orders at 08:16, all margins negative). Radar: no new run since 05:05 UTC.
