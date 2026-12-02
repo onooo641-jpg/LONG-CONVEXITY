@@ -1,0 +1,5 @@
+=== unewscal
+  https://nfs.faireconomy.media/ff_calendar_thisweek.json: status 200, 107 rows
+  https://nfs.faireconomy.media/ff_calendar_nextweek.json: status 404, 0 rows
+  news_calendar.json: +106 events, 106 total, 2 high-impact USD
+=== unewscal done in 4s  ok 0 fail 0
