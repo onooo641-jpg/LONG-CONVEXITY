@@ -1,0 +1,5 @@
+NQ:ASIA    trades  801  max gap  29.0 days  gaps >14d: 11  >21d:  5  >30d:  0
+NQ:LONDON  trades 1096  max gap  14.0 days  gaps >14d:  1  >21d:  0  >30d:  0
+NQ:NY      trades 1153  max gap  21.0 days  gaps >14d:  2  >21d:  0  >30d:  0
+ES:NY      trades 1109  max gap  18.0 days  gaps >14d:  1  >21d:  0  >30d:  0
+ES:LONDON  trades  648  max gap  41.0 days  gaps >14d: 22  >21d:  9  >30d:  5
