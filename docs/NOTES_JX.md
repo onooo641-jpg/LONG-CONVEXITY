@@ -1403,3 +1403,15 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - If Lucid says uncoordinated opposite positions are fine, keep #829.
   - If not, the best fallback is #846 (about −11% on realistic fills; it needs a shadow friend model in the bot, not built
     yet). Dropping NY costs much more.
+
+## 2026-12-02 — Help centres crawled (DayTraders, TTP: no sitemaps); two rule facts
+- New fetch job `uhelpcrawl` → `data/public/help_crawl.json.gz` (149 DayTraders + 33 TTP articles). The sitemap job had
+  silently dropped every DayTraders article (URL filter bug, fixed).
+- **TTP Futures Prime, new today:** accounts bought on or after 2 Dec 2026 have a $2,000 maximum per payout (50K; was
+  $2,500).
+  - Re-priced (#837 addendum B): own streams **$14.0K/yr** (holdout $17.8K, cash $3.2K), slightly higher, because smaller
+    payouts leave more buffer. Still passes.
+- **TTP Futures Instant:** at most 2 accounts per person, so #841's 5-account TTP Instant line is not possible.
+- **DayTraders, call to live:** "at the firm's discretion… about 1% of simulated funded traders are currently moved to live".
+  Sim accounts close when it happens; unpaid Pro accounts are refunded. No milestone to model, so it is a caveat on
+  #836/#841, not a correction.

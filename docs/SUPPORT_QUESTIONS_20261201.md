@@ -68,8 +68,8 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     - **Break-even for the registered bar:** about $199.
 
 ## The Trading Pit (Futures Instant, #841; only if Jx accepts the SC Investor Alert List caveat)
-15. "What does Futures Instant 50K cost? How many Futures Instant accounts may one person hold, and does that count together
-    with Futures Prime accounts?"
+15. "What does Futures Instant 50K cost?" **Partly answered (TTP page 857315):** at most 2 Futures Instant accounts per
+    person. Still to ask: "How many Futures Prime accounts may one person hold?"
     - **Why:** #841, information only: about $13.9K/yr at $199 and $10.4K/yr at $299 (5 accounts, real-time model). At
       $299 it fails the cash bar ($6.6K needed).
 
