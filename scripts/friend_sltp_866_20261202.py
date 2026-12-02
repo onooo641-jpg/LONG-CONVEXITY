@@ -18,8 +18,10 @@ def main():
     bars = D.load("1m")
     print("#866 friend's ltf_sweep, target_r x stop_buffer, NQ, $1,300 risk, one account; $/yr SEARCH / VALIDATE / HOLDOUT\n")
     res = {}
-    for tr in (0.75, 1.0, 1.25, 1.5, 2.0):
-        for sb in (0.5, 1.0, 2.0):
+    grid = [(tr, 1.0) for tr in (1.0, 3, 4, 5, 7, 9)] if "--wide" in sys.argv else \
+        [(tr, sb) for tr in (0.75, 1.0, 1.25, 1.5, 2.0) for sb in (0.5, 1.0, 2.0)]
+    for tr, sb in grid:
+        if True:
             cfg = dc.replace(LTFSweepConfig(), target_r=tr, stop_buffer_points=sb)
             t = M._filled(simulate(generate_orders(bars, cfg), bars, BacktestConfig(risk_per_trade_usd=900)))
             t = scaled(t.sort_values("exit_ts").reset_index(drop=True), 1300 / 900)

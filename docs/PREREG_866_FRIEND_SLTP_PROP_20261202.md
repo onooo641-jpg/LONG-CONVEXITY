@@ -21,3 +21,10 @@ factor, never on prop results.
 
 **Command:** `uv run python -m scripts.friend_sltp_866_20261202 | tee docs/jx_runs/friend_sltp_866_20261202.txt`; re-run
 once, identical.
+
+## Addendum A (2026-12-02, written while the main grid was running, before any of its output was read)
+Jx asked about "1 to 9" (reward-to-risk up to 1:9). Extension run with the same rule and benchmark:
+- `target_r` ∈ {3, 4, 5, 7, 9} × `stop_buffer_points` ∈ {1.0} (the original buffer);
+- picked and judged exactly as the main grid, against the original 1R / 1.0 at both firms.
+
+`uv run python -m scripts.friend_sltp_866_20261202 --wide | tee docs/jx_runs/friend_sltp_866_wide_20261202.txt`
