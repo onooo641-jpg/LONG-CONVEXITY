@@ -16,14 +16,16 @@ from strategies.ltf_sweep import LTFSweepConfig, generate_orders  # noqa: E402
 
 def trades(bars, tr):
     cfg = dc.replace(LTFSweepConfig(), target_r=tr)
-    t = M._filled(simulate(generate_orders(bars, cfg), bars, BacktestConfig(risk_per_trade_usd=900)))
+    bt = BacktestConfig(risk_per_trade_usd=900, exit_fill_mode="through" if "--through" in sys.argv else "touch")
+    t = M._filled(simulate(generate_orders(bars, cfg), bars, bt))
     return scaled(t.sort_values("exit_ts").reset_index(drop=True), 1300 / 900)
 
 
 def main():
     bars = D.load("1m")
     print("#866 addendum B: friend's ltf_sweep, buffer 1.0, $1,300 risk, one account\n")
-    for tr in (0.5, 0.6, 0.75, 1.0):
+    print("target fills: " + ("THROUGH (one tick beyond)" if "--through" in sys.argv else "touch") + "\n")
+    for tr in ((0.75, 1.0) if "--through" in sys.argv else (0.5, 0.6, 0.75, 1.0)):
         t = trades(bars, tr)
         ev = evaluate(t)
         info = " [info]" if tr < 0.75 else ""

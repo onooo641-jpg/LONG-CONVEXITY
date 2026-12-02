@@ -52,3 +52,19 @@ Larger targets cut the win rate, so the accounts breach in losing runs before th
    plainly; the forward log is the out-of-sample check.
 
 `uv run python -m scripts.friend_sltp_866_robust | tee docs/jx_runs/friend_sltp_866_robust_20261202.txt`
+
+## Addendum B result (`docs/jx_runs/friend_sltp_866_robust_20261202.txt`)
+- **Plateau, not an edge spike.** HOLDOUT $/yr:
+  - Lucid: 0.5R $16.2K, 0.6R $14.4K, 0.75R $15.8K, 1.0R $13.0K.
+  - Topstep: $14.9K / $11.4K / $14.2K / $11.4K.
+- **Coin flip (full 2016–26):**
+  - 0.75R: Lucid real $97.2K vs flip $24.7K; Topstep $74.2K vs $8.8K.
+  - 1.0R: $72.2K vs $35.9K; $57.7K vs $15.7K.
+- **Dips:** 0.75R −$962 / −$2,092 vs −$1,604 / −$2,960.
+- **Win rate:** 63.4% at 0.75R (breakeven ≈ 57%).
+
+## Addendum C (before running): the target-fill assumption
+`backtest/engine.py` warns that "smaller targets are better" may be measuring the fill assumption: targets fill on a
+**touch** by default. Re-run 1.0R and 0.75R with `exit_fill_mode="through"` (the target fills only if price trades one
+tick beyond it).
+- **The 0.75R pick stands only if it still beats 1.0R at both firms in HOLDOUT with "through" fills.**

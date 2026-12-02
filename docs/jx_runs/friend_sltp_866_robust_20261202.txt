@@ -1,0 +1,10 @@
+#866 addendum B: friend's ltf_sweep, buffer 1.0, $1,300 risk, one account
+
+   0.5R [info] win rate 77.8% | Lucid $  4,601 / $ 13,076 / $ 16,151 | Topstep $  2,968 / $ 12,592 / $ 14,884
+   0.6R [info] win rate 70.6% | Lucid $  3,359 / $ 12,058 / $ 14,404 | Topstep $  1,402 / $ 12,305 / $ 11,366
+  0.75R        win rate 63.4% | Lucid $  3,659 / $ 11,007 / $ 15,796 | Topstep $  2,379 / $  7,379 / $ 14,192
+        Lucid: full 2016-26 real $   97,150 | coin flip $   24,672 (100%) | dip $   -962 | real > flip: yes
+        Topstep: full 2016-26 real $   74,182 | coin flip $    8,807 (84%) | dip $ -2,092 | real > flip: yes
+   1.0R        win rate 53.1% | Lucid $  3,174 / $  5,258 / $ 13,012 | Topstep $  2,059 / $  5,037 / $ 11,369
+        Lucid: full 2016-26 real $   72,243 | coin flip $   35,872 (100%) | dip $ -1,604 | real > flip: yes
+        Topstep: full 2016-26 real $   57,721 | coin flip $   15,685 (90%) | dip $ -2,960 | real > flip: yes
