@@ -24,3 +24,13 @@ buy, and how many, at the next drop.
 ```
 uv run python -m scripts.challenge3k_853_20261202 | tee docs/jx_runs/challenge3k_853_20261202.txt
 ```
+
+## Addendum A (2026-12-02, before the run): the other Challenge sizes
+- Same per-attempt test for the $1.5K Challenge ($39, target $1,500, static −$500, 2 micros, payout $1,500) and the $6K
+  Challenge ($149, target $6,000, static −$2,000, 10 micros, payout $6,000). Parameters from prop search 2 Stage C2
+  (Topstep Labs page).
+- Same "worth buying at a drop" rule.
+
+```
+uv run python -m scripts.challenge3k_853_20261202 --sizes | tee docs/jx_runs/challenge_sizes_853_20261202.txt
+```
