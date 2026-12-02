@@ -24,3 +24,7 @@ is the guard against picking a lucky one.
 
 **Command:** `uv run python -m scripts.better_865_20261202 | tee docs/jx_runs/better_865_20261202.txt`; re-run once,
 identical.
+
+## Addendum A (mechanical fix after a crash, before any verdict line was produced)
+The first run crashed on a YM candidate with no trades in one window (`daily_from_recycle` on an empty frame). A window
+with fewer than 5 trades now scores $0/yr for that window. Nothing else changes; the full run is repeated.
