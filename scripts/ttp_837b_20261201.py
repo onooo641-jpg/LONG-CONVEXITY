@@ -14,11 +14,14 @@ import scripts.stream_pool_832_20261201 as SP  # noqa: E402
 from scripts.radar_models import TTP_PRIME50  # noqa: E402
 
 RULES = dataclasses.replace(TTP_PRIME50, realtime_mll=False, reset=79.0)   # verified: close-only drawdown; reset $79 (PROP_VERIFY)
+if "--cap2000" in sys.argv:   # addendum B: accounts bought on or after 2 Dec 2026 (TTP page 836079)
+    RULES = dataclasses.replace(RULES, payout_cap=2000.0)
 
 
 def main() -> int:
     f = P.book({"NQ": SP.bars("NQ"), "ES": SP.bars("ES")})
-    print("#837 addendum A: TTP Futures Prime 50K, close-only drawdown (verified), $99 / reset $79\n")
+    print("#837 addendum A: TTP Futures Prime 50K, close-only drawdown (verified), $99 / reset $79"
+          + (", payout cap $2,000 (addendum B)" if "--cap2000" in sys.argv else "") + "\n")
     for lab, names in (("5 streams", list(f)), ("4 streams (no ASIA)", [a for a in f if "ASIA" not in a])):
         for w in ("JUDGED", "HOLDOUT"):
             net, py, cash = M.pstats(sum(M.series(f[a], RULES, None, w) for a in names), w)

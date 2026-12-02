@@ -66,3 +66,15 @@ uv run python -m scripts.ttp_837_20261201 | tee docs/jx_runs/ttp_837_20261201.tx
   - That **meets the prop qualifying bar** (real ≥ $19,017, coin flip ≥ $5,000, dip ≥ −$5,794).
   - TTP's "copying from other traders or sources is prohibited" makes running someone else's strategy a support question.
   - If the friend also traded it there, it would count as mirrored trading between users.
+
+## Addendum B (2026-12-02, before the run): TTP's new payout cap
+- TTP's Futures Prime rewards page (836079, crawled 2026-12-01 23:55 UTC, `data/public/help_crawl.json.gz`): the maximum
+  per request on a 50K is **$2,000 for accounts bought on or after 2 December 2026** (was $2,500). Jx would buy after
+  this date.
+- Re-run #837b's rules with `payout_cap=2000` (everything else unchanged): 5 streams and 4 streams, JUDGED and HOLDOUT;
+  the friend's strategy on 1 account.
+- The figures replace TTP837b if they differ by more than 5%; #837's verdict is re-judged on its registered bars.
+
+```
+uv run python -m scripts.ttp_837b_20261201 --cap2000 | tee docs/jx_runs/ttp_837b_cap2000_20261202.txt
+```
