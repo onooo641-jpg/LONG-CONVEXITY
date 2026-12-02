@@ -1,41 +1,9 @@
-savius https://savius.com/: 403, text 50
-savius https://www.savius.com/: 403, text 50
-savius https://saviusfunding.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://saviusfunding.com/
-Call log:
-  - navigating to "https://saviusfunding.com/", waiting until "networkidle"
-, text 0
-savius https://help.savius.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.savius.com/
-Call log:
-  - navigating to "https://help.savius.com/", waiting until "networkidle"
-, text 0
-swissfirmup https://swissfirmup.com/: 403, text 50
-swissfirmup https://www.swissfirmup.com/: 403, text 50
-swissfirmup https://help.swissfirmup.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.swissfirmup.com/
-Call log:
-  - navigating to "https://help.swissfirmup.com/", waiting until "networkidle"
-, text 0
-leeloo https://leelootrading.com/: 200, text 1460
-leeloo https://www.leelootrading.com/: 200, text 1460
-leeloo https://help.leelootrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.leelootrading.com/
-Call log:
-  - navigating to "https://help.leelootrading.com/", waiting until "networkidle"
-, text 0
-leeloo https://www.leelootrading.com/privacy-policy: 200, text 34512
-leeloo https://www.leelootrading.com/terms-conditions: 200, text 60000
-apex https://apextraderfunding.com/: error: TimeoutError: Page.goto: Timeout 40000ms exceeded.
-Call log:
-  - navigating to "https://apextraderfunding.com/", waiting until "networkidle"
-, text 0
-apex https://support.apextraderfunding.com/hc/en-us: error: TimeoutError: Page.goto: Timeout 40000ms exceeded.
-Call log:
-  - navigating to "https://support.apextraderfunding.com/hc/en-us", waiting until "networkidle"
-, text 0
-apex https://apextraderfunding.com/rules: error: TimeoutError: Page.goto: Timeout 40000ms exceeded.
-Call log:
-  - navigating to "https://apextraderfunding.com/rules", waiting until "networkidle"
-, text 0
-apex https://support.apextraderfunding.com/: error: TimeoutError: Page.goto: Timeout 40000ms exceeded.
-Call log:
-  - navigating to "https://support.apextraderfunding.com/", waiting until "networkidle"
-, text 0
-wrote prop7_render_savius_swissfirmup_leeloo_apex.json.gz: 16 pages
+holaprime https://holaprime.com/futures/: 429, text 133
+holaprime https://holaprime.com/futures/faq/: 429, text 133
+holaprime https://holaprime.com/futures/prohibited-trading-practices/: 429, text 133
+holaprime https://holaprime.com/futures/faq/trading-platforms/commission-fee-structure/: 429, text 133
+apex https://apextraderfunding.com/: 403, text 269
+apex https://support.apextraderfunding.com/hc/en-us: 403, text 277
+apex https://apextraderfunding.com/rules: 403, text 269
+apex https://support.apextraderfunding.com/: 403, text 277
+wrote prop7_render_holaprime_apex.json.gz: 8 pages
