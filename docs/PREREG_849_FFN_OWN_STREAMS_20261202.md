@@ -1,0 +1,37 @@
+# PREREG #849 (2026-12-02): #829's five own streams on Funded Futures Network (FFN) Standard MAX 50K
+
+**Why.**
+- FFN 50K was borderline for the friend's strategy (prop search 3: coin-flip median $4,823, 76% positive), so its rules
+  pay zero-edge trades.
+- Malaysia is selectable at FFN's checkout (PROP_VERIFY), and directory text says bots are allowed.
+- Own streams were never priced there.
+
+**Stage 0 open items (support questions, not blocking the backtest):**
+- FFN's own-page bot policy for a strategy Jx wrote;
+- the maximum number of accounts;
+- any activity or inactivity rule;
+- a Rithmic connection through NinjaTrader (CrossTrade).
+
+**Rule.**
+- `ffn_max(50, price, 0, 100)` (scripts/prop_search3_20261126.py; FFN rules articles 2.3, 3.1, 3.2, 4.2, 5.2, 5.3):
+  - end-of-day trailing drawdown judged at the session close, locking at buffer + $100;
+  - consistency 40% per payout;
+  - payout above the $2,000 buffer, $500 minimum, cap $1,000;
+  - 80% split;
+  - soft DLL $1,250, modelled as a per-trade loss cap.
+- #829's book, 5 accounts, $900 trades, anti-hedge across streams; plain `recycle()` per account via `M.series`.
+- JUDGED 2021–26 and HOLDOUT.
+
+**PASS (as #841's bar), at the 50%-off price $89 with the $100 reset** — all of:
+1. ≥ $5,000/yr;
+2. holdout ≥ $3,000/yr;
+3. cash ≤ $5,000.
+
+Also reported, for information:
+- list price $178;
+- touch vs through fills;
+- the same with a 1-day-in-30 activity rule (in case FFN has one).
+
+```
+uv run python -m scripts.ffn_849_20261202 | tee docs/jx_runs/ffn_849_20261202.txt
+```
