@@ -1,2 +1,2 @@
-# memecoin early-buyer measurement: pump.fun data probe (search gate G6)
-upumpprobe
+# #859 probe 2: GeckoTerminal trades for pump.fun bonding-curve pools
+upumpgt

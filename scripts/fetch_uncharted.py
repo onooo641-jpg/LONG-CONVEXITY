@@ -6659,3 +6659,32 @@ def job_upumpprobe():
                 time.sleep(0.4)
     (OUT / "pump_probe.json.gz").write_bytes(gzip.compress(json.dumps(out, default=str).encode()))
     print("  wrote pump_probe.json.gz", flush=True)
+
+
+def job_upumpgt():
+    """#859 probe 2: does GeckoTerminal serve trades for Pump.fun bonding-curve pools (one request per coin)? Takes coins
+    about an hour old from Pump.fun's public list and asks GeckoTerminal for their pools and trades."""
+    import gzip
+    out = {}
+    coins = []
+    for off in (900, 950, 1000):
+        st, d = req(f"https://frontend-api-v3.pump.fun/coins?offset={off}&limit=50&sort=created_timestamp&order=DESC"
+                    f"&includeNsfw=true&complete=false", None, 30, {"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+        if isinstance(d, list):
+            coins += d
+        time.sleep(1.5)
+    print(f"  coins ~1 h old: {len(coins)}", flush=True)
+    for c in coins[:8]:
+        mint, bc = c.get("mint"), c.get("bonding_curve")
+        rec = {"created_ms": c.get("created_timestamp"), "bonding_curve": bc}
+        for name, url in (("pools", f"https://api.geckoterminal.com/api/v2/networks/solana/tokens/{mint}/pools"),
+                          ("trades_bc", f"https://api.geckoterminal.com/api/v2/networks/solana/pools/{bc}/trades")):
+            st, d = req(url, None, 30, {"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+            data = d.get("data") if isinstance(d, dict) else None
+            rec[name] = {"status": st, "n": len(data) if isinstance(data, list) else 0,
+                         "sample": data[:2] if isinstance(data, list) else str(d)[:300]}
+            time.sleep(2.2)
+        out[mint] = rec
+        print(f"  {mint[:10]}: pools {rec['pools']['status']}/{rec['pools']['n']}, trades {rec['trades_bc']['status']}/"
+              f"{rec['trades_bc']['n']}", flush=True)
+    (OUT / "pump_gt_probe.json.gz").write_bytes(gzip.compress(json.dumps(out, default=str).encode()))

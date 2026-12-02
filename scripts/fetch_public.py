@@ -2882,6 +2882,16 @@ def job_upumpprobe():
 JOBS["upumpprobe"] = job_upumpprobe
 
 
+def job_upumpgt():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_upumpgt as _j
+    _j()
+
+
+JOBS["upumpgt"] = job_upumpgt
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
