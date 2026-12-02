@@ -86,6 +86,36 @@ Trades
 Account Type
 Location
 Dec 1, 2026
+Hyeonwoo K***
+$3,000
+49 Mins
+100k Static Rithmic
+Yonginsi, South Korea
+Dec 1, 2026
+Hyeonwoo K***
+$3,000
+50 Mins
+100k Static Rithmic
+Yonginsi, South Korea
+Dec 1, 2026
+Zhyldyzbek S***
+$3,000
+1 Hours
+100k Static Rithmic
+Roselle, USA
+Dec 1, 2026
+Zhyldyzbek S***
+$3,000
+1 Hours
+100k Static Rithmic
+Roselle, USA
+Dec 1, 2026
+Daniel W***
+$3,500
+1 Hours
+150k Static Rithmic
+Castle Hill, Australia
+Dec 1, 2026
 Arthur M***
 $1,000
 9 Mins
@@ -205,36 +235,6 @@ $1,650
 10 Mins
 Live Account
 Auckland, New Zealand
-Nov 25, 2026
-OSCAR O***
-$1,150
-1 Hours
-Live Account
-KUMASI, Ghana
-Nov 25, 2026
-Tejaswi Y***
-$2,000
-3 Hours
-50k Static ArcTrader
-Vancouver, Canada
-Nov 25, 2026
-Guangchi L***
-$700
-4 Hours
-50k Static Rithmic
-RICHMOND, Canada
-Nov 24, 2026
-Rodney W***
-$1,000
-6 Days
-50k Trail Rithmic
-Mansfield, USA
-Nov 23, 2026
-Dishant S***
-$2,000
-1 Days
-50k Trail Rithmic
-St petersburg, USA
 1
 2
 3

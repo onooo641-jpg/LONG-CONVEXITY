@@ -5,17 +5,17 @@ Baseline date: 2026-11-21
 ## Counts
 - S2 protocols: 9149
 - S1 reward pools: 1252
-- S3 Merkl live: 667
+- S3 Merkl live: 656
 - S4 governance hits: 57
-- pages fetched ok: 1800
-- pages total: 1852
+- pages fetched ok: 1795
+- pages total: 1847
 - candidates surviving to ranking: 79
 - of which all five filter parts verified: 17
-- near-miss rows total: 22533
+- near-miss rows total: 22659
 
 ## Near-miss by stage/reason (top)
 
-- first_pass / below threshold: 21504
+- first_pass / below threshold: 21630
 - quality / DefiLlama outlier flag: 291
 - filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 272
 - filter / F4 price exposure, needs hedge: 180
@@ -38,12 +38,12 @@ Baseline date: 2026-11-21
 | curve-dex | Ethereum | BOLD-LUSD nan reward tokens ['0x6440f144b7e50D6a84 | 987 | 1,547,569 | 23.3 | fail | pass | True | True | unverified-onchain |
 | stake-dao-yield | Ethereum | BOLD-USDC Curve reward tokens ['0x6440f144b7e50D6a | 2,689 | 4,729,840 | 20.8 | pass | fail | True | True | unverified-onchain |
 | curve-dex | Ethereum | BOLD-USDC nan reward tokens ['0x6440f144b7e50D6a84 | 7,831 | 14,363,311 | 19.9 | pass | pass | True | False | unverified-onchain |
-| morpho | Ethereum | LEND Supply USDT on USD3/USDT 91.5% | 1,631 | 3,381,575 | 17.6 | unverified | unverified | True | True | unverified-onchain |
+| morpho | Ethereum | LEND Supply USDT on USD3/USDT 91.5% | 1,631 | 3,521,514 | 16.9 | unverified | unverified | True | True | unverified-onchain |
 | mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 830 | 2,278,123 | 13.3 | fail | fail | True | False | unverified-onchain |
 | stake-dao-yield | Ethereum | PYUSD-CRVUSD Curve reward tokens ['0x5D29949F8e64f | 6,348 | 18,889,453 | 12.3 | pass | fail | True | True | unverified-onchain |
 | convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 846 | 3,108,835 | 9.9 | pass | unverified | True | False | unverified-onchain |
 | morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xa12cc123ba206d4031 | 2,061 | 7,697,946 | 9.8 | fail | fail | True | False | unverified-onchain |
-| dolomite | Ethereum | LEND Lend USDC on Dolomite | 903 | 3,501,711 | 9.4 | unverified | pass | True | False | unverified-onchain |
+| dolomite | Ethereum | LEND Lend USDC on Dolomite | 900 | 3,501,713 | 9.4 | unverified | pass | True | False | unverified-onchain |
 | morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 451 | 1,771,597 | 9.3 | fail | fail | True | True | unverified-onchain |
 | stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 947 | 3,833,045 | 9.0 | pass | fail | True | False | unverified-onchain |
 | stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 890 | 4,025,851 | 8.1 | pass | fail | True | False | unverified-onchain |
@@ -56,7 +56,7 @@ Baseline date: 2026-11-21
 | curve-dex | Ethereum | PMUSD-FRXUSD nan reward tokens ['0xD533a949740bb33 | 277 | 1,307,250 | 7.7 | pass | pass | True | False | unverified-onchain |
 | stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 579 | 2,771,332 | 7.6 | fail | fail | True | True | unverified-onchain |
 | morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfe6019ed1a7d | 772 | 3,727,668 | 7.6 | fail | fail | True | False | unverified-onchain |
-| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,876 | 98,426,047 | 7.0 | unverified | unverified | True | False | unverified-onchain |
+| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 18,875 | 98,419,359 | 7.0 | unverified | unverified | True | False | unverified-onchain |
 | convex-finance | Ethereum | FRXUSD-DUSD nan reward tokens ['0xd533a949740bb330 | 506 | 2,644,366 | 7.0 | fail | unverified | True | False | unverified-onchain |
 | morpho-blue | Stable | GPYUSDSE nan reward tokens ['0x28f1f38a9f7db1f769a | 22,192 | 118,092,565 | 6.9 | fail | fail | True | False | unverified-onchain |
 | lista-lending | BSC | USDT nan reward tokens ['0xFceB31A79F71AC9CBDCF853 | 312 | 1,662,757 | 6.9 | fail | fail | True | False | unverified-onchain |
@@ -95,7 +95,7 @@ Baseline date: 2026-11-21
 - sdcrv-gov.eth: [closed] Add the MET/WETH pool on Ethereum to the Curve Gauge Controller https://snapshot.org/#/sdcrv-gov.eth/proposal/0xf4b5267569df45f46d2155cea7809cfc27da508d44081fd327cca91c3d01a756
 - cratos.eth: [closed] CIP-47 With respect to the current reward standard, should we consider extending the deadline to Dece https://snapshot.org/#/cratos.eth/proposal/0xa78ac3f3390dc64a559a5a4e3b6f2ea0879173e3478bd8763f4f0f1ef3111536
 
-## Prop-firm rule/price changes today: 103 pages
+## Prop-firm rule/price changes today: 133 pages
 
 - **Topstep** https://help.topstep.com/en/articles/8284197-trading-combine-parameters: Topstep Payout Policy
 - **MyFundedFutures** https://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures
@@ -122,8 +122,20 @@ Baseline date: 2026-11-21
 - **FuturesElite** https://faq.futureselite.com/en/articles/17586011-credits-and-pack-rules: Elite drawdown, daily loss limit and contracts
 - **FuturesElite** https://faq.futureselite.com/en/articles/17585756-using-cards: Elite drawdown, daily loss limit and contracts / Consistency rules explained
 - **Topstep** https://help.topstep.com/en/articles/15764697-the-topstep-octagon: Topstep Payout Policy
+- **MyFundedFutures** https://myfundedfutures.com/plans/signature: Signature: Payouts Anytime | MyFundedFutures Legal
+- **MyFundedFutures** https://myfundedfutures.com/plans/builder: Account size $25K & $50K
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: Daily Payouts. Funded EOD Drawdown. / The daily payout plan traders have been asking for. EOD drawdown in funded. No DLL (yes with add-on). / Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures
+- **Blue Guardian** https://www.blueguardian.com/payouts: $1,746.00 / $1,746.00 / $1,746.00
+- **FundedNext Futures** https://fundednext.com/terms-of-service: FundedNext Labs - Limited Slots. Real Experiments. / or get $1,000 extra / $ 306.9 $ 0.0 M+
+- **FundedNext Futures** https://fundednext.com/privacy-policy: 9. Automated Processing, Profiling and Significant Decisions / This Privacy Notice (the "Notice") explains how FundedNext, together with its relevant affiliates and operating entities involved in the pro / complete identity verification, onboarding, due diligence, compliance screening or payout verification procedures;
+- **FundedNext Futures** https://fundednext.com/cookie-policy: FundedNext Labs - Limited Slots. Real Experiments. / or get $1,000 extra / $ 306.9 $ 0.0 M+
+- **E8 Markets** https://e8markets.com/e8-traders-stories: 13h ago $25,000 Classic Markets +$282 / 13h ago $50,000 Classic Markets +$480 / 14h ago $100,000 Classic Markets +$1,550
+- **HyroTrader** https://hyrotrader.com/transparency/: 5 hours ago Solana 4WsQ2i…ve5K1m $34.00 Solscan / 5 hours ago Solana P49tzU…ZQ3emU $52.79 Solscan / 5 hours ago Solana 4TVVfq…GDfsQw $220.00 Solscan
+- **DayTraders** https://daytraders.com/payouts: $3,000 / $3,000 / $3,000
+- **MyFundedFutures** http://myfundedfutures.com/plans/signature: 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha / Signature: Payouts Anytime | MyFundedFutures
 
-## Page changes today: 111
+## Page changes today: 144
 
 - Tradeify (firm) https://tradeify.co/: +14 / -0 lines
 - Funded Futures Family (firm) https://www.fundedfuturesfamily.com/: +1 / -1 lines
@@ -180,13 +192,13 @@ Baseline date: 2026-11-21
 ### Source health
 - N1 stablecoins: 470
 - N2 Hyperliquid perps: 235
-- N3 CoW payouts (21d): 571 transfers, COW price 0.0989, $743,113 to 50 recipients
+- N3 CoW payouts (21d): 571 transfers, COW price 0.0988, $742,362 to 50 recipients
 - N5 forums answering: 22/23
 - N4 Cantina item keys: allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,entryFee,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url
 - N4 statuses: {'cantina:complete': 144, 'sherlock:FINISHED': 30, 'cantina:live': 1, 'cantina:escalations_ended': 1}
 - N4 contests listed: 30 Sherlock, 146 Cantina
-- N7 derivatives venues (CoinGecko): 100; BTC $59680.2765665
-- N10 wick paper (#389 S2c): 1 fills since 2026-12-01; mean net 17.10%; paper P&L $101; new today 1
+- N7 derivatives venues (CoinGecko): 100; BTC $59703.87
+- N10 wick paper (#389 S2c): 1 fills since 2026-12-01; mean net 17.10%; paper P&L $101; new today 0
 - N10b wick paper (#520 S2c): 1 fills since 2026-12-01; mean net 14.92%
 - N10c minute check: 2 fills checked; minute-confirmed with >= 10x size below bid: 100% (bar 75%)
 - N13 Aster listing paper (#541): 0 trades
@@ -194,15 +206,19 @@ Baseline date: 2026-11-21
 - N13 Aster new-perp wick paper (#536 S2c): 0 fills since 2026-12-01
 - N14 hourly cascade paper (#569 S2c): 3 trades since 2026-12-01; mean net 3.75%
 - N15 Paradex wick paper (#636): 0 fills since 2026-12-01 (66 Paradex perps)
-- N16 dTAO snapshots (#627/#626): 2 days logged; 132 subnets today (block 9630547)
+- N16 dTAO snapshots (#627/#626): 2 days logged (today already done)
 - N17 new-listing hourly bids (#682/#683): 0 fills since 2026-12-01
 - N18 #529 other venues (NF35): 18 fills since 2026-12-01; mean net 11.55%; by venue {'aster': 11, 'extended': 7}
 - N19 #529 on Luno MY (D5): 0 fills since 2026-12-01 (53 MYR pairs)
-- N20 HyperEVM gaps (NF29 S2): trades logged 14492, HL minutes 7804 today
+- N20 HyperEVM gaps (NF29 S2): trades logged 14681, HL minutes 7802 today
 - N21 Akash GPU (NF41 S2): models 27 today, rows 112
-- N22 DEX new-pool bids (NF42): pools known 875, scored today 6, fills today 0
+- N22 DEX new-pool bids (NF42): pools known 935, scored today 4, fills today 1
 - N23 SC alert watch: weekly (Mondays)
 - N12 Korea listings (#395): 1 logged since start, 0 on Hyperliquid; new today 0
-- N12b Upbit frenzy signals (#551): 4 signals since 2026-12-01; new today 2
+- N12b Upbit frenzy signals (#551): 4 signals since 2026-12-01; new today 0
 
-## Prop-firm promos (data/radar/prop_promos.md): 5 on pages today, 0 new
+## Prop-firm promos (data/radar/prop_promos.md): 9 on pages today, 4 new
+- NEW Funded Futures Network: 70% off code NEXUS  https://fundedfuturesnetwork.com/
+- NEW Funded Futures Network: 70% off   https://fundedfuturesnetwork.com/
+- NEW Funded Futures Network: 70% off code NEXUS  https://fundedfuturesnetwork.com/
+- NEW Funded Futures Network: 70% off   https://fundedfuturesnetwork.com/
