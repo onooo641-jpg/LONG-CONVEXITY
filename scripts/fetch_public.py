@@ -2862,6 +2862,16 @@ def job_ulaunchpadprobe():
 JOBS["ulaunchpadprobe"] = job_ulaunchpadprobe
 
 
+def job_ufomc():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ufomc as _j
+    _j()
+
+
+JOBS["ufomc"] = job_ufomc
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

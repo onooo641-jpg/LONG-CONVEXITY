@@ -1,2 +1,2 @@
-# #803 refund-protected token sales: data probe of launchpads public pages (search gate G6)
-ulaunchpadprobe
+# FOMC calendar from federalreserve.gov for the bot news blackout (Topstep news-sizing rule)
+ufomc

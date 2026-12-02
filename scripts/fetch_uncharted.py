@@ -6599,3 +6599,25 @@ def job_ulaunchpadprobe():
         time.sleep(0.5)
     (OUT / "launchpad_probe.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote launchpad_probe.json.gz: {len(out)} pages", flush=True)
+
+
+def job_ufomc():
+    """FOMC meeting calendar from the Federal Reserve's own page, for the bot's news blackout (Topstep: no full-size entry
+    directly into a scheduled major news event). Writes data/public/fomc_calendar.json: the raw page text and parsed
+    meetings (year, month, day range); the decision statement is at 14:00 ET on the meeting's last day."""
+    url = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    st, d = req(url, None, 60, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+    txt = _text(d if isinstance(d, str) else "")
+    months = "January|February|March|April|May|June|July|August|September|October|November|December"
+    meetings = []
+    for block in re.split(r"(\d{4}) FOMC Meetings", txt)[1:]:
+        pass
+    parts = re.split(r"(20\d\d) FOMC Meetings", txt)
+    for i in range(1, len(parts) - 1, 2):
+        year, body = int(parts[i]), parts[i + 1]
+        for m in re.finditer(rf"({months})(?:/({months}))?\s+(\d{{1,2}})(?:-(\d{{1,2}}))?(\*?)", body):
+            mon2 = m.group(2) or m.group(1)
+            meetings.append({"year": year, "month_start": m.group(1), "month_end": mon2,
+                             "day_start": int(m.group(3)), "day_end": int(m.group(4) or m.group(3)), "sep": m.group(5) == "*"})
+    (OUT / "fomc_calendar.json").write_text(json.dumps({"url": url, "status": st, "meetings": meetings, "text": txt[:60000]}))
+    print(f"  fomc: status {st}, {len(meetings)} meetings parsed", flush=True)
