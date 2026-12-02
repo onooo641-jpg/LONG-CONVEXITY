@@ -1,6 +1,6 @@
 # Welcome back (work done 2026-12-01 while Jx was away)
 
-## Numbers to use now (after every correction made on 1 Dec)
+## Numbers to use now (after every correction made on 1–2 Dec)
 | Plan (backtest 2021–26) | $/yr | Holdout 2024–26 | Cash needed | Needs |
 |---|---|---|---|---|
 | **Lucid 5 own streams (#829)** | **$12.9–13.9K** | $11.8–13.7K | $3.4–3.8K | Lucid OK on NY streams vs friend (Q17); 20 clean forward sessions |
@@ -14,8 +14,19 @@
 - **Own lines together: Lucid + TTP ≈ $28K/yr** (PL6 without FFN's $5.6K, which is now closed). The same trades at both firms
   lose together; plan cash for about $10K.
 - Lower end = realistic limit fills (price trades through the order); upper end = touch fills.
-- Dropped today: Lucid reserves (#839b, after #843), Goat (Malaysia), second Lucid set (#835), a reserve Combine at Topstep
-  (#840).
+- Closed on 1–2 Dec:
+  - Lucid reserves (#839b, after #843);
+  - Goat (Malaysia restricted);
+  - a second Lucid set (#835);
+  - a reserve Combine at Topstep (#840);
+  - DayTraders own streams (#847);
+  - FFN (#849A);
+  - Topstep Static Combines with own streams (#854);
+  - not leaving NY streams opposite the friend (#845/#846: both cost too much).
+- **Don't buy:** Lucid's 50% consistency add-on (worth $0 for own streams, #851).
+- **Keep waiting** for the drawdown to lock before asking Lucid for a payout (#852).
+- **Bot additions:** inactivity alert at 18 days, a late-order alert, Lucid's funded scaling tiers (`-Funded`), and a
+  ready-made setup for $3K Challenge drops.
 
 ## 0. The best new result: your own prop strategies (#828 + #829, PASS)
 - **Built from what the firm's rules pay** (#826): about 200 trades a year, targets 1.25× the stop, and stops wide enough that
