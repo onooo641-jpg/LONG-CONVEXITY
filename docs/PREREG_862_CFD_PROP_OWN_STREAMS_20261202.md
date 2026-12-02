@@ -1,0 +1,41 @@
+# PREREG #862 (2026-12-02): Jx's own streams (#829) at CFD prop firms that allow bots (MT5 US100/US500)
+
+**Why.** Futures prop firms that fit Jx's setup are exhausted (#821, #841, #856, #860, #861). CFD prop firms are the last
+untested family:
+- #296 priced only FTMO, and only for the friend's strategy (FAIL: coin flip ≈ 0).
+- Jx's own five streams were never priced at any CFD firm.
+
+Asked by Jx ("continue").
+
+**Candidates** (from `docs/radar/prop_firms.csv` and the directory sweep; CFD/MT5, bots allowed per earlier reads):
+FTMO, Alpha Capital Group, Audacity Capital, Goat Funded Trader, FundedNext (CFD), The5ers (CFD), FundingPips,
+E8 Markets, BrightFunded.
+
+**Stage 0 (official pages, rendered on GitHub; `data/public/prop7_render_<firms>.json.gz`).** KILL a firm if any of
+these fails:
+1. Malaysia not restricted;
+2. own fully automated EAs allowed in evaluation and funded;
+3. US100 and US500 offered on MT5 (the execution path to build: the MetaTrader5 Python package on Jx's Windows PC; no
+   connector exists yet, so a pass also needs the build);
+4. rules published (target, static/trailing loss, daily loss, consistency, payouts, price);
+5. no clause banning the same strategy at other firms.
+
+Then **rules gate:** all 22 categories, no unknown.
+
+**Stage 1 (pricing), the #841 method with the #296 CFD settings:**
+- #829 book; each stream on its own account, 5 accounts;
+- NQ trades stand for US100 and ES trades for US500;
+- risk per trade = min(0.45 × max loss, 0.875 × daily loss) (#296 registered rule), trades scaled risk/900;
+- CFD cost: 1.5 index points per round trip per NQ-equivalent (replacing the futures commission), as #296;
+- real-time loss limit; JUDGED 2021-01..2026-10, HOLDOUT 2024-01..2026-10.
+
+**PASS (the #841 bar):**
+1. 5 accounts ≥ $5,000/yr;
+2. holdout ≥ $3,000/yr;
+3. cash ≤ $5,000.
+
+**Reported with it (not a pass condition):**
+- the coin flip (200 runs, seed 1);
+- the worst dip.
+
+A pass is usable only after the MT5 connector is built and dry-run tested.

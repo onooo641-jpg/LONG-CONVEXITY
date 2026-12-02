@@ -1,2 +1,2 @@
-# #861 render retry 2026-12-02T08:37:52Z
-firm:holaprime firm:apex wait:dom pause:12
+# #862 CFD prop firms 2026-12-02T12:16:39Z
+firm:ftmo firm:alphacapital firm:audacity firm:goattrader firm:fundednext firm:the5erscfd firm:fundingpips firm:e8markets firm:brightfunded pause:3

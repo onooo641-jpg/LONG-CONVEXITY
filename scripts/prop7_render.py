@@ -36,11 +36,25 @@ FIRMS = {
                ("leeloo",)),
     "apex": (["https://apextraderfunding.com/", "https://support.apextraderfunding.com/hc/en-us",
               "https://apextraderfunding.com/rules", "https://support.apextraderfunding.com/"], ("apextraderfunding",)),
+    "ftmo": (["https://ftmo.com/en/faq/", "https://ftmo.com/en/trading-objectives/", "https://ftmo.com/en/terms-and-conditions/"],
+             ("ftmo.com",)),
+    "alphacapital": (["https://alphacapitalgroup.uk/", "https://alphacapitalgroup.uk/faq/", "https://help.alphacapitalgroup.uk/"],
+                     ("alphacapitalgroup",)),
+    "audacity": (["https://audacitycapital.co.uk/", "https://audacitycapital.co.uk/faq/", "https://audacity.capital/"],
+                 ("audacitycapital", "audacity.capital")),
+    "goattrader": (["https://www.goatfundedtrader.com/", "https://help.goatfundedtrader.com/", "https://www.goatfundedtrader.com/faq"],
+                   ("goatfundedtrader",)),
+    "fundednext": (["https://fundednext.com/", "https://help.fundednext.com/", "https://fundednext.com/faq"], ("fundednext.com",)),
+    "the5erscfd": (["https://the5ers.com/", "https://the5ers.com/faqs/", "https://help.the5ers.com/"], ("the5ers.com",)),
+    "fundingpips": (["https://fundingpips.com/", "https://help.fundingpips.com/", "https://fundingpips.com/faq"], ("fundingpips",)),
+    "e8markets": (["https://e8markets.com/", "https://help.e8markets.com/", "https://e8markets.com/faq"], ("e8markets",)),
+    "brightfunded": (["https://brightfunded.com/", "https://help.brightfunded.com/", "https://brightfunded.com/faq"],
+                     ("brightfunded",)),
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.I)
-PER_FIRM = 70
+PER_FIRM = 45
 WAIT = "networkidle"  # set to "domcontentloaded" by 'wait:dom' in the request file (sites that never go idle)
 PAUSE = 0.0           # seconds between pages, set by 'pause:N' (sites that rate-limit)
 
