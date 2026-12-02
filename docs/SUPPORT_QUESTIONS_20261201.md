@@ -90,7 +90,8 @@ Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep
 ## Lucid (move to live, #843; worth asking before buying)
 16. "When I'm moved live, are my evaluation accounts closed without a refund? How long does a live account have to be blown
     before I can buy evaluations again, and can I decline live (cash-out) and restart straight away? How much is the cash-out
-    for a 50K LucidFlex account?" (#843 assumes the worst reading: all sim accounts closed, no refund, 14-day cooldown after
+    for a 50K LucidFlex account? If my live accounts are blown, does the cooldown get longer or the evaluation price rise for
+    later evaluations?" (#843 assumes the worst reading: all sim accounts closed, no refund, 14-day cooldown after
     the last live account ends.)
 
 ## Lucid (opposite positions with another person, #845/#846)

@@ -47,7 +47,9 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "funded_drawdown_lock": ("modelled", LUCID + "12945815", "EOD, locks at +$100; payout locks it (payout_locks_mll)."),
         "payout_rules": ("modelled", LUCID + "12945796", "5 days >= $150, 50% up to $2,000, min $500, 90%, 5 payouts."),
         "scaling_plan_contract_caps": ("modelled", LUCID + "12945808", "Funded 20/30/40 micros (#842 funded_ladder)."),
-        "move_to_live_or_callup": ("modelled", LUCID + "16558826", "Payout 5 -> all live, sim closed (#843). Q16."),
+        "move_to_live_or_callup": ("risk", LUCID + "16558826", "Payout 5 -> all live, sim closed (#843, modelled). Risk: "
+                                   "'Traders who repeatedly blow live accounts ... may be subject to longer cooldowns' "
+                                   "(and legacy LucidMaxx eval pricing tiers rise); own streams' live accounts do blow. Q16."),
         "activity_inactivity": ("modelled", LUCID + "11404632", "30 days without a trade deletes (#848; bot alert)."),
         "trading_hours_flat": ("ok", LUCID + "11404729", "Flat by 4:45 PM ET; streams flat by 3:55 PM."),
         "news_rules": ("ok", LUCID + "11404728", "News allowed on Flex."),

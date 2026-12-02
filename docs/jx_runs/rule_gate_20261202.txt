@@ -1,6 +1,7 @@
-== LucidFlex 50K (own streams #829): 10 modelled, 10 ok, 2 risk, 0 unknown/missing of 22
+== LucidFlex 50K (own streams #829): 9 modelled, 10 ok, 3 risk, 0 unknown/missing of 22
    RISK     hedging_cross_account_firm_user: Bans hedging across own accounts (anti-hedge filter, modelled) AND between users/firms: NY streams are opposite the friend's trades 31-38% of the time (#845). Support Q17.
    RISK     fees_price_reset_activation: Modelled at $80.50 / reset $80 (Jx's checkout 2026-11; may be a promo). At $115: $11.6K touch / $10.5K through (#843 D). Jx confirms the price at checkout.
+   RISK     move_to_live_or_callup: Payout 5 -> all live, sim closed (#843, modelled). Risk: 'Traders who repeatedly blow live accounts ... may be subject to longer cooldowns' (and legacy LucidMaxx eval pricing tiers rise); own streams' live accounts do blow. Q16.
 == TTP Futures Prime 50K (own streams #837): 6 modelled, 9 ok, 5 risk, 2 unknown/missing of 22
    UNKNOWN  account_caps: Max Futures Prime accounts per person not stated (Q15).
    UNKNOWN  move_to_live_or_callup: No live-transition rule found for Futures Prime.
