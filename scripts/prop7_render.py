@@ -1,0 +1,79 @@
+"""#861 Stage 0: render official rule pages of five unchecked futures prop firms (Purdia, The5ers Futures, Hola Prime
+Futures, Phidias, NexGen). Breadth-first within each firm's own domains, rule-related links only; keeps text, and raw HTML
+for pages whose text is short (script-loaded content). Public pages only, no login.
+
+    uv run --with playwright python scripts/prop7_render.py
+"""
+from __future__ import annotations
+
+import gzip
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlparse
+
+from playwright.sync_api import sync_playwright
+
+OUT = Path(__file__).resolve().parent.parent / "data" / "public" / "prop7_render.json.gz"
+FIRMS = {
+    "purdia": (["https://purdiacapital.com/", "https://purdia.com/", "https://help.purdiacapital.com/",
+                "https://purdiacapital.com/faq", "https://purdiacapital.com/rules"], ("purdia",)),
+    "the5ers": (["https://the5ers.com/futures/", "https://the5ers.com/futures-faqs/",
+                 "https://the5ers.com/futures-faqs/futures-trading-commissions-contracts-2026/",
+                 "https://the5ers.com/restricted-countries/"], ("the5ers",)),
+    "holaprime": (["https://holaprime.com/futures/", "https://holaprime.com/futures/faq/",
+                   "https://holaprime.com/futures/prohibited-trading-practices/",
+                   "https://holaprime.com/futures/faq/trading-platforms/commission-fee-structure/"], ("holaprime",)),
+    "phidias": (["https://phidiaspropfirm.com/", "https://phidiaspropfirm.com/faq", "https://help.phidiaspropfirm.com/"],
+                ("phidias",)),
+    "nexgen": (["https://nexgenprotraderfunding.com/", "https://www.nexgenprotraderfunding.com/",
+                "https://nexgenprotrader.com/"], ("nexgen",)),
+}
+KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
+                r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
+                r"collection|help|support|futures|legal|scaling|contract|inactiv", re.I)
+PER_FIRM = 70
+
+
+def grab(page, url):
+    try:
+        r = page.goto(url, wait_until="networkidle", timeout=40000)
+        page.wait_for_timeout(1500)
+        txt = page.inner_text("body")[:60000]
+        links = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+        d = {"status": r.status if r else None, "text": txt, "links": sorted(set(links))[:500]}
+        if len(txt) < 1500:
+            d["raw"] = page.content()[:1500000]
+        return d
+    except Exception as exc:  # noqa: BLE001
+        return {"status": f"error: {exc.__class__.__name__}", "text": "", "links": []}
+
+
+def main() -> int:
+    out = {}
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        page = b.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
+        for firm, (seeds, doms) in FIRMS.items():
+            queue, seen, n = list(seeds), set(), 0
+            while queue and n < PER_FIRM:
+                u = queue.pop(0).split("#")[0]
+                if u in seen:
+                    continue
+                seen.add(u)
+                d = grab(page, u)
+                out[u] = {**d, "firm": firm}
+                n += 1
+                print(f"{firm} {u}: {d['status']}, text {len(d['text'])}", flush=True)
+                for l in d["links"]:
+                    host = urlparse(l).netloc.lower()
+                    if any(x in host for x in doms) and KW.search(urlparse(l).path) and l.split("#")[0] not in seen:
+                        queue.append(l)
+        b.close()
+    OUT.write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"wrote {OUT.name}: {len(out)} pages")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
