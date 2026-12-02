@@ -25,6 +25,9 @@ SAMPLE = ROOT / "sample.jsonl"
 DONE = ROOT / "done.txt"
 COINS = "https://frontend-api-v3.pump.fun/coins?offset={off}&limit=50&sort=created_timestamp&order=DESC&includeNsfw=true&complete=false"
 RPC = "https://api.mainnet-beta.solana.com"
+GT = "https://api.geckoterminal.com/api/v2/networks/solana/pools/{pool}/trades"
+GT_DIR = ROOT / "gt"
+READ_AGE_S = 40 * 60     # read a coin's trades once it is 40 minutes old (30-min exits + 10-s entries fit inside)
 FULL_MAX = 1500          # read every transaction for coins with at most this many; else only the first 40 minutes
 EARLY_S = 40 * 60
 UA = {"User-Agent": "Mozilla/5.0 (research; public data)", "Accept": "application/json"}
@@ -52,6 +55,93 @@ def rpc(method, params):
     return (d or {}).get("result")
 
 
+def gt_get(url):
+    """GeckoTerminal with slow pacing: 6 s between calls, 60 s pause on a 429."""
+    for i in range(4):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                time.sleep(6)
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            time.sleep(60 if e.code == 429 else 10)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+            time.sleep(10)
+    return None
+
+
+def loop(hours):
+    """Sample new coins every 10 minutes; read each coin's trades from GeckoTerminal once it is 40 minutes old."""
+    ROOT.mkdir(parents=True, exist_ok=True)
+    GT_DIR.mkdir(parents=True, exist_ok=True)
+    end, last_sample = time.time() + hours * 3600, 0.0
+    stamp = time.strftime("%Y%m%dT%H%M%S", time.gmtime())
+    out = GT_DIR / f"gt_{stamp}.jsonl"
+    while time.time() < end:
+        if time.time() - last_sample > 600:
+            sample(pages=2)
+            last_sample = time.time()
+        done = set(DONE.read_text().split()) if DONE.exists() else set()
+        rows = [json.loads(l) for l in SAMPLE.read_text().splitlines()] if SAMPLE.exists() else []
+        now = time.time()
+        ready = [r for r in rows if r["mint"] not in done and r.get("bonding_curve") and r.get("created_ms")
+                 and now - r["created_ms"] / 1000 >= READ_AGE_S]
+        if not ready:
+            time.sleep(30)
+            continue
+        for r in ready[:20]:
+            d = gt_get(GT.format(pool=r["bonding_curve"]))
+            data = (d or {}).get("data")
+            rec = {"mint": r["mint"], "bonding_curve": r["bonding_curve"], "created_ms": r["created_ms"],
+                   "creator": r["creator"], "read_at": int(time.time()),
+                   "status": "ok" if isinstance(data, list) else "failed",
+                   "truncated": isinstance(data, list) and len(data) >= 300,
+                   "trades": [t["attributes"] for t in data] if isinstance(data, list) else []}
+            with out.open("a") as fh:
+                fh.write(json.dumps(rec) + "\n")
+            with DONE.open("a") as dh:
+                dh.write(r["mint"] + "\n")
+    print(f"loop done: {out}")
+
+
+def rpc_early(limit):
+    """For coins GeckoTerminal truncated (>= 300 trades), read the first 40 minutes from the chain, oldest first."""
+    recs = []
+    for f in sorted(GT_DIR.glob("gt_*.jsonl")):
+        recs += [json.loads(l) for l in f.read_text().splitlines()]
+    have = set()
+    for f in ROOT.glob("rpc_early_*.jsonl.gz"):
+        with gzip.open(f, "rt") as fh:
+            have |= {json.loads(l)["mint"] for l in fh}
+    todo = [r for r in recs if r["truncated"] and r["mint"] not in have][:limit]
+    stamp = time.strftime("%Y%m%dT%H%M%S", time.gmtime())
+    with gzip.open(ROOT / f"rpc_early_{stamp}.jsonl.gz", "wt") as fh:
+        for r in todo:
+            sigs, before = [], None
+            for _ in range(60):
+                params = {"limit": 1000, **({"before": before} if before else {})}
+                page = rpc("getSignaturesForAddress", [r["mint"], params])
+                if not page:
+                    break
+                sigs += page
+                before = page[-1]["signature"]
+                if len(page) < 1000:
+                    break
+            sigs = sorted([s for s in sigs if not s.get("err")], key=lambda s: s.get("slot", 0))
+            t0 = (r["created_ms"] or 0) / 1000
+            tr = []
+            for s in sigs:
+                if (s.get("blockTime") or 0) > t0 + READ_AGE_S:
+                    break
+                tx = rpc("getTransaction", [s["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 0}])
+                if tx:
+                    x = parse(tx, r["mint"])
+                    if x:
+                        tr.append(x)
+            fh.write(json.dumps({"mint": r["mint"], "created_ms": r["created_ms"], "creator": r["creator"], "trades": tr}) + "\n")
+            print(f"rpc_early {r['mint'][:10]}: {len(tr)} trades", flush=True)
+
+
 def sample(pages=2):
     ROOT.mkdir(parents=True, exist_ok=True)
     seen = {json.loads(l)["mint"] for l in SAMPLE.read_text().splitlines()} if SAMPLE.exists() else set()
@@ -63,7 +153,7 @@ def sample(pages=2):
                 if c.get("mint") and c["mint"] not in seen:
                     seen.add(c["mint"])
                     fh.write(json.dumps({"mint": c["mint"], "created_ms": c.get("created_timestamp"), "creator": c.get("creator"),
-                                         "sampled_at": int(time.time())}) + "\n")
+                                         "bonding_curve": c.get("bonding_curve"), "sampled_at": int(time.time())}) + "\n")
                     new += 1
             time.sleep(1.0)
     print(f"sample: +{new} coins, total {len(seen)}")
@@ -140,10 +230,13 @@ def trades(minutes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["sample", "trades"])
+    ap.add_argument("cmd", choices=["sample", "trades", "loop", "rpc_early"])
     ap.add_argument("--minutes", type=float, default=45)
+    ap.add_argument("--hours", type=float, default=5.5)
+    ap.add_argument("--limit", type=int, default=20)
     a = ap.parse_args()
-    sample() if a.cmd == "sample" else trades(a.minutes)
+    {"sample": lambda: sample(), "trades": lambda: trades(a.minutes), "loop": lambda: loop(a.hours),
+     "rpc_early": lambda: rpc_early(a.limit)}[a.cmd]()
 
 
 if __name__ == "__main__":
