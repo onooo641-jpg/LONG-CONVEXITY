@@ -87,3 +87,12 @@ uv run python -m scripts.ttp_837b_20261201 --cap2000 | tee docs/jx_runs/ttp_837b
 ```
 uv run python -m scripts.ttp_837b_20261201 --cap2000 --every7 | tee docs/jx_runs/ttp_837b_every7_20261202.txt
 ```
+
+## Addendum D (2026-12-02, information, before the run): commission sensitivity
+- TTP's pages do not state the per-contract commission; the model uses $1.24 per micro round trip.
+- Addendum C's rules, own streams with net = gross − c × micros, for c ∈ {$1.00, $1.50, $2.00}. JUDGED and HOLDOUT, 5
+  streams. The break-even c for #837's $8,000/yr bar is read off the table.
+
+```
+uv run python -m scripts.ttp_837b_20261201 --cap2000 --every7 --comm | tee docs/jx_runs/ttp_837b_comm_20261202.txt
+```

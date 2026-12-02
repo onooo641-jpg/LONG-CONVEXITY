@@ -20,7 +20,23 @@ if "--every7" in sys.argv:    # addendum C: one reward every 7 days (TTP page 83
     RULES = dataclasses.replace(RULES, payout_every_days=7)
 
 
+def comm_main() -> int:
+    """Addendum D: commission sensitivity, 5 streams."""
+    f = P.book({"NQ": SP.bars("NQ"), "ES": SP.bars("ES")})
+    print("#837 addendum D: TTP Prime 50K, own streams, commission per micro round trip (addendum C rules)\n")
+    for c in (1.00, 1.24, 1.50, 2.00):
+        g = {k: t.assign(net_pnl=t["gross_pnl"] - c * t["contracts"]) for k, t in f.items()}
+        out = []
+        for w in ("JUDGED", "HOLDOUT"):
+            net, py, cash = M.pstats(sum(M.series(t, RULES, None, w) for t in g.values()), w)
+            out.append(f"{w} ${py:>7,.0f}/yr (cash ${cash:>6,.0f})")
+        print(f"  ${c:.2f}/micro: " + " | ".join(out), flush=True)
+    return 0
+
+
 def main() -> int:
+    if "--comm" in sys.argv:
+        return comm_main()
     f = P.book({"NQ": SP.bars("NQ"), "ES": SP.bars("ES")})
     print("#837 addendum A: TTP Futures Prime 50K, close-only drawdown (verified), $99 / reset $79"
           + (", payout cap $2,000 (addendum B)" if "--cap2000" in sys.argv else "")
