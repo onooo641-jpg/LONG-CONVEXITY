@@ -981,3 +981,13 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 ## 2026-12-02 03:40 UTC — #820 interim, 49 orders
 - Every margin is now negative after the fill: 1 bps −1.72 bps (31 wins), 3 bps −4.16 bps (21 wins). That's down from
   +1.68 / −0.29 at 37 orders. Trending to FAIL; the verdict still waits for 150 orders as registered.
+
+## 2026-12-02 — Subsidised-areas check (after Jx asked)
+- **Trading competitions:** already killed on 1 Dec (#801). Pools are shared by thousands of entrants playing maximum
+  variance; one person can expect tens of dollars per competition.
+- **Refund-protected token sales (#803 re-probe, #858):**
+  - Most launchpads block GitHub's servers or are unreachable. ChainGPT Pad renders.
+  - Its refund window is 1 hour or none, vesting is partial, KYC is required, allocation needs staking its token, and
+    raises are small. **KILL on ROI.**
+- **What remains outside prop firms:** CoW solving (onboarding paused; reminder 15 Dec), the #522 forward test (to
+  26 Jan), and #820 (trending to fail). No new subsidised area worth building today.
