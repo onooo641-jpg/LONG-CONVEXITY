@@ -6569,3 +6569,33 @@ def job_uhelpcrawl():
               flush=True)
     (OUT / "help_crawl.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"  wrote help_crawl.json.gz: {len(out)} articles", flush=True)
+
+
+def job_ulaunchpadprobe():
+    """#803 Stage 1 data probe (search gate G6): can sale prices, sale dates and refund windows be read from the
+    launchpads' own public pages (CryptoRank blocks GitHub's servers)? Plain GETs only; records status, text length,
+    project-like links and a text sample per page. No login, no bot-check bypass."""
+    import gzip
+    from urllib.parse import urljoin
+    pages = [
+        "https://ordify.world/", "https://ordify.world/projects", "https://ordify.world/refund-policy",
+        "https://chaingpt.org/pad", "https://pad.chaingpt.org/", "https://pad.chaingpt.org/projects",
+        "https://kommunitas.net/", "https://launchpad.kommunitas.net/", "https://kommunitas.net/refund-policy",
+        "https://satopad.io/", "https://razrfi.com/", "https://seedify.fund/", "https://launchpad.seedify.fund/",
+        "https://www.polkastarter.com/projects", "https://daomaker.com/", "https://gamestarter.com/",
+        "https://legion.cc/", "https://www.echo.xyz/", "https://buidlpad.com/",
+    ]
+    out = {}
+    for u in pages:
+        st, d = req(u, None, 30, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        html = d if isinstance(d, str) else ""
+        links = sorted({urljoin(u, h) for h in re.findall(r'href="([^"#]+)', html)
+                        if re.search(r"(project|ido|sale|pool|launch|refund)", h, re.I)})[:80]
+        txt = _text(html)
+        out[u] = {"status": st, "len": len(txt), "links": links, "text": txt[:20000],
+                  "refund_words": len(re.findall(r"refund", txt, re.I)),
+                  "malaysia": bool(re.search(r"malaysia", txt, re.I))}
+        print(f"  {u}: {st}, text {len(txt)}, links {len(links)}, refund x{out[u]['refund_words']}", flush=True)
+        time.sleep(0.5)
+    (OUT / "launchpad_probe.json.gz").write_bytes(gzip.compress(json.dumps(out).encode()))
+    print(f"  wrote launchpad_probe.json.gz: {len(out)} pages", flush=True)

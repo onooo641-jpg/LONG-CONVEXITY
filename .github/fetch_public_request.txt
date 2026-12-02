@@ -1,2 +1,2 @@
-# DayTraders + TTP help centres by crawling (their sitemaps are 404): call-to-live rules for #836/#837/#841
-uhelpcrawl
+# #803 refund-protected token sales: data probe of launchpads public pages (search gate G6)
+ulaunchpadprobe

@@ -2852,6 +2852,16 @@ def job_uhelpcrawl():
 JOBS["uhelpcrawl"] = job_uhelpcrawl
 
 
+def job_ulaunchpadprobe():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_ulaunchpadprobe as _j
+    _j()
+
+
+JOBS["ulaunchpadprobe"] = job_ulaunchpadprobe
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
