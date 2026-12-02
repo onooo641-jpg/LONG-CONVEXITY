@@ -1,0 +1,20 @@
+purdia https://purdiacapital.com/: error: Error, text 0
+purdia https://purdia.com/: error: Error, text 0
+purdia https://help.purdiacapital.com/: error: Error, text 0
+purdia https://purdiacapital.com/faq: error: Error, text 0
+purdia https://purdiacapital.com/rules: error: Error, text 0
+the5ers https://the5ers.com/futures/: error: Error, text 0
+the5ers https://the5ers.com/futures-faqs/: error: Error, text 0
+the5ers https://the5ers.com/futures-faqs/futures-trading-commissions-contracts-2026/: error: Error, text 0
+the5ers https://the5ers.com/restricted-countries/: error: Error, text 0
+holaprime https://holaprime.com/futures/: error: Error, text 0
+holaprime https://holaprime.com/futures/faq/: error: Error, text 0
+holaprime https://holaprime.com/futures/prohibited-trading-practices/: error: Error, text 0
+holaprime https://holaprime.com/futures/faq/trading-platforms/commission-fee-structure/: error: Error, text 0
+phidias https://phidiaspropfirm.com/: error: Error, text 0
+phidias https://phidiaspropfirm.com/faq: error: Error, text 0
+phidias https://help.phidiaspropfirm.com/: error: Error, text 0
+nexgen https://nexgenprotraderfunding.com/: error: Error, text 0
+nexgen https://www.nexgenprotraderfunding.com/: error: Error, text 0
+nexgen https://nexgenprotrader.com/: error: Error, text 0
+wrote prop7_render.json.gz: 19 pages
