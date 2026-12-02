@@ -1,0 +1,9 @@
+#863 addendum A: friend's strategy, risk per trade, one account -- Lucid DLL applied on open loss (mae_usd)
+
+  Lucid+ladder $  900        SEAR $  1,647/yr | VALI $  3,751/yr | HOLD $  6,396/yr | full 2016-26: real $  39,274, coin flip $  20,082 (98%), dip $ -3,203 | trades >= 40 micros 33%
+  Lucid+ladder $1,100        SEAR $  1,961/yr | VALI $  3,525/yr | HOLD $ 10,370/yr | trades >= 40 micros 41%
+  Lucid+ladder $1,300        SEAR $  3,174/yr | VALI $  5,258/yr | HOLD $ 13,012/yr | full 2016-26: real $  72,243, coin flip $  35,872 (100%), dip $ -1,604 | trades >= 40 micros 48%
+  Lucid+ladder $1,500 [info] SEAR $  3,692/yr | VALI $  3,625/yr | HOLD $ 10,221/yr | trades >= 40 micros 55%
+  Lucid+ladder $1,700 [info] SEAR $  2,139/yr | VALI $  7,010/yr | HOLD $  8,492/yr | trades >= 40 micros 61%
+  Lucid+ladder $2,000 [info] SEAR $  2,982/yr | VALI $  5,226/yr | HOLD $  7,380/yr | trades >= 40 micros 67%
+

@@ -40,3 +40,30 @@ The first run picked **$1,300 for the friend at both firms (ADOPT by the rule)**
 
 The ADOPT stands only if, with item 1 applied, Lucid's $1,300 still beats $900 on SEARCH and HOLDOUT, and the
 $1,300 coin flip is not below the $900 coin flip.
+
+## Result (2026-12-02; `prop_config_863_20261202.txt`, `prop_config_863_robust.txt`, `prop_config_863_robust_maedll.txt`)
+
+**A. Friend's strategy: raise risk per trade from $900 to $1,300 (ADOPT at both firms; addendum A conditions hold).**
+
+| Firm, one account | $900 SEARCH / VALIDATE / HOLDOUT $/yr | $1,300 | Full 2016–26 real, coin flip, dip ($900 → $1,300) |
+|---|---|---|---|
+| Topstep 50K Consistency | 1,205 / 4,622 / 7,317 | 2,059 / 5,037 / **11,369** | $41.8K → $57.7K; flip $9.6K (86%) → $15.7K (90%); dip −$3.3K → −$3.0K |
+| Lucid (scaling plan + DLL on open loss) | 1,647 / 3,751 / 6,396 | 3,174 / 5,258 / **13,012** | $39.3K → $72.2K; flip $20.1K (98%) → $35.9K (100%); dip −$3.2K → −$1.6K |
+
+- **Model fix found on the way:** `marketmix.capped` clipped only the final P&L at the DLL, so a trade that dipped below
+  −$1,200 and then won kept its win. That is harmless at $900 (the $900 rows are identical with and without the fix)
+  but optimistic above $1,200.
+  - With the fix, Lucid's curve peaks at $1,300 and falls after it ($1,500 → $10.2K, $2,000 → $7.4K holdout).
+  - Without the fix it kept rising (the artefact).
+- **Topstep:** above $1,100 the curve is a noisy plateau (holdout $9.0–12.4K for $1,100–2,000).
+- **Why it works:** bigger risk per trade against the same $2,000 loss limit makes each account resolve faster. The
+  structure pays the variance: the coin flip rises with risk.
+- **Caveats:**
+  1. Compliance: $1,300 is 65% of the $2,000 loss limit per trade. Topstep's "account stacking" ("repeatedly trading
+     aggressively, hitting the MLL … switching to another account") and Lucid/Finotive/IQ rolling clauses fit
+     aggressive sizing better than $900 did. Ask Topstep Q1 with the new size.
+  2. At Lucid, every full stop above $1,200 is cut by the soft DLL (flat for the day).
+  3. The bot's risk setting must change: 900 → 1300 for the friend's engines only.
+
+**B. Own streams (target R × range length):** no change adopted. The SEARCH picks did not beat the current settings
+on both VALIDATE and HOLDOUT.

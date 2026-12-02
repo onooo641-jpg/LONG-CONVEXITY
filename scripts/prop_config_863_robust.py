@@ -14,10 +14,28 @@ M.PRODUCTS["Lucid+ladder"] = (M.R(lr, funded_ladder=LADDER), ldll)
 WINS = ("SEARCH", "VALIDATE", "HOLDOUT")
 
 
+def capped_mae(t, dll):
+    """Lucid's soft DLL closes a position once the open loss reaches the limit: a trade whose worst open loss (mae_usd)
+    reaches the DLL ends at -DLL, even if it later recovered to a win. (marketmix's `capped` only clipped the final
+    P&L, which keeps those recoveries; harmless at $900 risk, optimistic once risk exceeds the DLL.)"""
+    if not dll:
+        return t
+    import numpy as np
+    net = t["net_pnl"].to_numpy().copy()
+    hit = t["mae_usd"].to_numpy() >= dll
+    net[hit] = -dll
+    return t.assign(net_pnl=np.maximum(net, -dll), gross_pnl=np.where(hit, -dll, t["gross_pnl"].to_numpy()))
+
+
+if "--mae-dll" in sys.argv:
+    M.capped = capped_mae
+
+
 def main():
     fr = M.all_trades()[M.FRIEND]
-    print("#863 addendum A: friend's strategy, risk per trade, one account\n")
-    for prod in ("Topstep", "Lucid+ladder"):
+    print("#863 addendum A: friend's strategy, risk per trade, one account"
+          + (" -- Lucid DLL applied on open loss (mae_usd)" if "--mae-dll" in sys.argv else "") + "\n")
+    for prod in (("Lucid+ladder",) if "--mae-dll" in sys.argv else ("Topstep", "Lucid+ladder")):
         rules, dll = M.PRODUCTS[prod]
         for r in (900, 1100, 1300, 1500, 1700, 2000):
             t = scaled(fr, r / 900)
