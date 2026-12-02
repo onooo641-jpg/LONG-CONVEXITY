@@ -43,4 +43,4 @@ with a printed note.
 - The friend's strategy on ES ($2,792/$5,047 Lucid) and YM ($2,552/$1,324) is far weaker than on NQ, so its edge is
   NQ-specific.
 - Every YM ICT strategy loses money.
-- The confirmation re-run is pending.
+- Confirmed: the re-run is identical.
