@@ -83,3 +83,12 @@ uv run python -m scripts.lucid_live_843_20261201 --delay | tee docs/jx_runs/luci
 ```
 uv run python -m scripts.slip_843c_20261202 | tee docs/jx_runs/slip_843c_20261202.txt
 ```
+
+## Addendum D (2026-12-02, information, before running it): Lucid price sensitivity
+- The Lucid figures use $80.50 and an $80 reset (Jx's checkout, November). That may have been a promo.
+- Re-price the fully corrected line (#843 A, #842 ladder, #850 A commissions, touch and through) at evaluation and reset
+  prices of $100 and $115.
+
+```
+uv run python -m scripts.lucid_price_843d_20261202 | tee docs/jx_runs/lucid_price_843d_20261202.txt
+```
