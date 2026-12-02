@@ -1742,3 +1742,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#820:** 80 orders (13:47); next summary when the run chains.
 - **30 Nov reconcile** still waiting for NQ data past 27 Nov. The 2 Dec PC practice run wrote 0 rows (PC-side; log
   requested from Jx).
+
+## 2026-12-02 18:25 UTC check-in
+- **#865 confirmed (identical re-run):** no frozen strategy (34 candidates, NQ/ES/YM) beats the friend's at both firms
+  out of sample.
+- **#866: target 0.75R (stop unchanged) passes every registered check**, including target fills only on trade-through.
+  - Per account, HOLDOUT: Lucid $15.2K vs $13.0K, Topstep $13.7K vs $11.2K.
+  - Smaller dips; beats its coin flip by more than 1R does.
+  - 1:3–1:9 all lose.
+  - Not switched live: it changes the friend's frozen rule (Jx's call). Identity re-runs in progress.
+- **#867** (each rule one at a time) running.
