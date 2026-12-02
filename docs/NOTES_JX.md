@@ -1694,3 +1694,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - Model flaw fixed for risk above the DLL (`capped` clipped only final P&L).
 - **Not switched in the bot yet.** Needs Jx's go-ahead and Topstep Q1 asked with the $1,300 size (stacking clause).
 - Own streams: target/range variants did not beat current settings out of sample.
+
+## 2026-12-02 14:45 UTC check-in
+- **#864 own streams' risk per trade at Lucid: keep $900 by the registered rule** (identical on re-run).
+  - $1,300 earns more in every window (holdout $19.4K vs $14.9K/yr for 5 accounts) but needs ~$5.0K cash vs $2.0K, which
+    fails the 1.5× cash filter.
+  - Kept as information. Jx can choose it knowingly; it is not adopted.
+- **#863 (friend at $1,300)** stands; the bot is not switched until Jx says so and Topstep Q1 is asked with that size.
+- **#820:** 80 orders. At 1 bps +0.77 bps (45 wins); 3/5/10 bps negative. Verdict at 150.
+- **CFD render wait** stopped at its time limit; not needed (CFD family killed by the template test).
