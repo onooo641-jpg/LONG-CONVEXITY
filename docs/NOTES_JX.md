@@ -1536,3 +1536,5 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     friend's longest gap is 8 days).
 - **What counts today:** only Lucid's own streams, about $12.9–13.9K/yr, subject to Q17. Everything else waits on a
   written answer.
+- 2026-12-02 03:40 UTC check-in: rules register and gate in force. Prop search 5 Stage 0: all KILL (BluSky 3-breach
+  restriction). Lucid live repeat-blow risk added. Only the Lucid line passes the gate; the others wait on written answers.
