@@ -35,7 +35,7 @@ https://help.finotivefutures.com/en/collections/7-path-to-live: 200, text 499
    https://help.finotivefutures.com/en/articles/3-how-many-types-of-accounts-do-you-offer: 200, text 396
    https://help.finotivefutures.com/en/articles/30-is-copy-trading-allowed: 200, text 1059
    https://help.finotivefutures.com/en/articles/31-what-are-the-prohibited-trading-strategies: 200, text 587
-   https://help.finotivefutures.com/en/articles/32-is-there-a-time-limit-to-pass-the-1-step-challenge: 200, text 316
+   https://help.finotivefutures.com/en/articles/32-is-there-a-time-limit-to-pass-the-1-step-challenge: 503, text 70
    https://help.finotivefutures.com/en/articles/33-what-changes-when-i-move-from-evaluation-to-funded: 200, text 1036
    https://help.finotivefutures.com/en/articles/34-what-is-the-maximum-profit-per-day-in-funded-accounts: 200, text 668
    https://help.finotivefutures.com/en/articles/35-can-i-reset-my-1-step-challenge-account: 200, text 694
@@ -82,4 +82,4 @@ https://help.finotivefutures.com/en/collections/7-path-to-live: 200, text 499
    https://help.finotivefutures.com/en/articles/8-restricted-countries-policy: 200, text 2567
    https://help.finotivefutures.com/en/articles/9-futures-instrument-list: 200, text 2576
    https://support.iqcapital.io/en/: 200, text 488
-wrote prop6_render.json.gz: 84 pages
+wrote prop6_render.json.gz: 86 pages
