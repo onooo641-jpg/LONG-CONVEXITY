@@ -36,7 +36,7 @@ def main() -> int:
             for fill, b in books.items():
                 j, h = port(b, rr, dll, "JUDGED"), port(b, rr, dll, "HOLDOUT")
                 res[(price, act, fill)] = (j, h)
-                print(f"  ${price:>3.0f} {('+activity rule ' if act else 'no activity rule') + (' +$120 act.' if ADD_A else '')} {fill:<7}: ${j[1]:>7,.0f}/yr (cash ${j[2]:>6,.0f}) | "
+                print(f"  ${price:>3.0f} {(('+activity rule ' if act else 'no activity rule') + ' +$120 act.') if ADD_A else ('+30-day activity' if act else 'as modelled     ')} {fill:<7}: ${j[1]:>7,.0f}/yr (cash ${j[2]:>6,.0f}) | "
                       f"holdout ${h[1]:>7,.0f}/yr", flush=True)
     j, h = res[(89.0, ADD_A, "touch")]
     checks = {">= $5,000/yr": j[1] >= 5000, "holdout >= $3,000/yr": h[1] >= 3000, "cash <= $5,000": j[2] <= 5000}

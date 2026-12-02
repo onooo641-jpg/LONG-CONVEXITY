@@ -1476,3 +1476,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   ($4,000), so the Combines almost never pass.
 - Topstep's 5 funded slots stay for the friend's strategy (Q1). Own streams use Topstep only through $3K Challenge drops
   (#853).
+
+## 2026-12-02 — #849 FFN reversed to FAIL on FFN's own rule articles
+- **FFN's articles add three rules:**
+  - a $120 activation fee per funded account;
+  - at least 3 days with $5+ realised P&L in every rolling 29 days, or the account is cancelled;
+  - funded accounts must be flat from 1 minute before to 1 minute after CPI, NFP, GDP (8:30 ET) and FOMC (14:00). A
+    breach means liquidation and lost profits.
+- With the first two modelled: $2.9K/yr at the $89 promo, $1.4K at list. Fails. **FFN is closed for the own streams.**
+  The news rule would also have needed bot changes (LONDON flat by 08:28; NY flat before FOMC).
+- Malaysia is not on FFN's restricted list, and there are at most 5 sim funded accounts per user.

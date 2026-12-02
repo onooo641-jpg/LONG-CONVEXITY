@@ -1,0 +1,13 @@
+#849 #829's five own streams on FFN Standard MAX 50K, 5 accounts
+
+  $ 89 no activity rule +$120 act. touch  : $  3,870/yr (cash $ 3,666) | holdout $  2,785/yr
+  $ 89 no activity rule +$120 act. through: $  3,491/yr (cash $ 4,310) | holdout $  2,231/yr
+  $ 89 +activity rule  +$120 act. touch  : $  2,886/yr (cash $ 6,750) | holdout $  2,364/yr
+  $ 89 +activity rule  +$120 act. through: $  2,661/yr (cash $ 6,006) | holdout $  1,810/yr
+  $178 no activity rule +$120 act. touch  : $  2,526/yr (cash $ 5,947) | holdout $  1,116/yr
+  $178 no activity rule +$120 act. through: $  2,253/yr (cash $ 5,966) | holdout $    656/yr
+  $178 +activity rule  +$120 act. touch  : $  1,449/yr (cash $ 9,045) | holdout $    663/yr
+  $178 +activity rule  +$120 act. through: $  1,331/yr (cash $ 7,964) | holdout $    204/yr
+
+PASS checks ($89, touch): >= $5,000/yr NO, holdout >= $3,000/yr NO, cash <= $5,000 NO
+VERDICT #849 FAIL

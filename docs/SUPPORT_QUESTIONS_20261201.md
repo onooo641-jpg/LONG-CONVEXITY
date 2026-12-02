@@ -7,7 +7,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
    ($13.9K/yr) or without NY (−11 to −51%).
 2. **Lucid Q16** (move to live: evaluations closed? cooldown? cash-out?): confirms #843's assumptions.
 3. **Topstep Q1** (the friend's strategy on Jx's own account): unlocks the friend's line at Topstep.
-4. **FFN Q18** (own bot, account limit, Malaysia): unlocks about +$5.6K/yr (#849).
+4. ~~FFN Q18~~: no longer needed. FFN's own articles answered it, and #849 now fails.
 5. **TTP Q11 / Q15** (only if Jx accepts the SC alert-list caveat): about +$14K/yr (#837).
 
 Answered or closed since: Q9 (Lucid cap is across products), Q13 mostly (Topstep reserve Combine; #840 FAIL anyway), Q14

@@ -7,12 +7,12 @@
 | + Topstep 1 × friend | about +$2.2K (PL4) | +$4.0K | about $0 | Topstep OK on the friend's strategy (Q1). Small because your anti-hedge filter skips its trades that run against your NY streams (about +$6K/yr alone) |
 | ~~+ DayTraders S2F / EOD own (#841, #836)~~ | — | | | **Closed by #847:** DayTraders' minimum-activity rule (4 days of $200+ per 30) keeps closing zero-edge accounts |
 | + TTP Prime 5 own (#837) | +$14.0K | +$17.8K | +$3.2K | You accept TTP's SC alert-list caveat (Q11). Re-priced with TTP's new $2,000 payout cap (from 2 Dec) |
-| + FFN 5 own (#849) | +$5.6K (at $89 promo) | +$4.9K | +$2.6K | FFN answers Q18 (bots, account limit, Malaysia) |
+| ~~+ FFN 5 own (#849)~~ | — | | | **Closed:** FFN's own articles add a $120 activation fee, a 3-days-in-29 activity rule and a news-flat rule ($2.9K/yr) |
 | Topstep $3K Challenge drops, own streams (#853) | about $100 profit per $49 Challenge | $117 | about $1K per stream | Only when Topstep runs a drop (the radar watches the Labs page) |
 | Plan E: Topstep 5 + Lucid 5, all the friend's | about $60K | | about $11K | Both firms OK the friend's strategy (Q1, Q3); friend not trading there |
 
-- **All three own lines together (PL6): about $33K/yr, holdout $36K; worst start dip −$12.4K**, so plan cash for about
-  $12K. Same trades at every firm, so they lose together.
+- **Own lines together: Lucid + TTP ≈ $28K/yr** (PL6 without FFN's $5.6K, which is now closed). The same trades at both firms
+  lose together; plan cash for about $10K.
 - Lower end = realistic limit fills (price trades through the order); upper end = touch fills.
 - Dropped today: Lucid reserves (#839b, after #843), Goat (Malaysia), second Lucid set (#835), a reserve Combine at Topstep
   (#840).
