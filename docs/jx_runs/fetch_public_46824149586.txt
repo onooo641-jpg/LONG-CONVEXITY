@@ -1,0 +1,31 @@
+=== upumpprobe
+  https://frontend-api-v3.pump.fun complete=false: rows 150, oldest created_timestamp 1796188786000
+  https://frontend-api-v3.pump.fun complete=true: rows 83, oldest created_timestamp 1796126938000
+  https://frontend-api.pump.fun complete=false: rows 0, oldest created_timestamp None
+  https://frontend-api.pump.fun complete=true: rows 0, oldest created_timestamp None
+  https://frontend-api-v3.pump.fun/trades/all/8ugjHvBrTLvKsaaQiNWC7U92BkoJ...: 400, rows 0
+  https://frontend-api.pump.fun/trades/all/8ugjHvBrTLvKsaaQiNWC7U92BkoJ...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/8ugjHvBrTLvKsaaQiNWC7U92BkoJiEKK...: 404, rows 0
+  https://frontend-api.pump.fun/trades/8ugjHvBrTLvKsaaQiNWC7U92BkoJiEKK...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/all/FVTAecoJhPZNsyS6xPovNqK8UXEZ...: 400, rows 0
+  https://frontend-api.pump.fun/trades/all/FVTAecoJhPZNsyS6xPovNqK8UXEZ...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/FVTAecoJhPZNsyS6xPovNqK8UXEZVUbi...: 404, rows 0
+  https://frontend-api.pump.fun/trades/FVTAecoJhPZNsyS6xPovNqK8UXEZVUbi...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/all/9gdQivyyKmsSwF5mZyaL3mTvNSZD...: 400, rows 0
+  https://frontend-api.pump.fun/trades/all/9gdQivyyKmsSwF5mZyaL3mTvNSZD...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/9gdQivyyKmsSwF5mZyaL3mTvNSZDaNqe...: 404, rows 0
+  https://frontend-api.pump.fun/trades/9gdQivyyKmsSwF5mZyaL3mTvNSZDaNqe...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/all/Bqos5cfwEHmgvpTzBAkDt1unXHhY...: 400, rows 0
+  https://frontend-api.pump.fun/trades/all/Bqos5cfwEHmgvpTzBAkDt1unXHhY...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/Bqos5cfwEHmgvpTzBAkDt1unXHhYnWRR...: 404, rows 0
+  https://frontend-api.pump.fun/trades/Bqos5cfwEHmgvpTzBAkDt1unXHhYnWRR...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/all/D25CWeuLN2jsMWzvojiJTaprfoy1...: 400, rows 0
+  https://frontend-api.pump.fun/trades/all/D25CWeuLN2jsMWzvojiJTaprfoy1...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/D25CWeuLN2jsMWzvojiJTaprfoy1PTnG...: 404, rows 0
+  https://frontend-api.pump.fun/trades/D25CWeuLN2jsMWzvojiJTaprfoy1PTnG...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/all/2GktJcCPUyyUdsCoeuP8ZmL2hymU...: 400, rows 0
+  https://frontend-api.pump.fun/trades/all/2GktJcCPUyyUdsCoeuP8ZmL2hymU...: 530, rows 0
+  https://frontend-api-v3.pump.fun/trades/2GktJcCPUyyUdsCoeuP8ZmL2hymUBuga...: 404, rows 0
+  https://frontend-api.pump.fun/trades/2GktJcCPUyyUdsCoeuP8ZmL2hymUBuga...: 530, rows 0
+  wrote pump_probe.json.gz
+=== upumpprobe done in 23s  ok 0 fail 0
