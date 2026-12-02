@@ -977,3 +977,7 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - The scheduled 00:07 UTC run did not start (GitHub cron delay); dispatched by hand at 00:39 (a second run on the same day
   is a no-op).
 - Cycle 2026-12-02: 0 lots, so none of day 1's 179 resting bids filled. Forward window to 2027-01-26.
+
+## 2026-12-02 03:40 UTC — #820 interim, 49 orders
+- Every margin is now negative after the fill: 1 bps −1.72 bps (31 wins), 3 bps −4.16 bps (21 wins). That's down from
+  +1.68 / −0.29 at 37 orders. Trending to FAIL; the verdict still waits for 150 orders as registered.
