@@ -65,7 +65,7 @@ Trail Evaluation
 Static Evaluation
 Static Pro Account
 EOD Evaluation
-EOD Pro Account
+Plan Comparison Overview
 On this page
 What counts as a QDay
 QDays required

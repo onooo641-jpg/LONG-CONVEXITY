@@ -91,7 +91,7 @@ Related Articles
 Connecting Finamark to Rithmic
 Handling Technical Issues and Managing Positions in rTrader Pro
 Connect WealthCharts to Rithmic
-RTrader Pro Mobile App
+NinjaTrader Trade Copier – Complete Setup Guide
 Supported Platforms
 On this page
 What is the rTrader Pro Copier?

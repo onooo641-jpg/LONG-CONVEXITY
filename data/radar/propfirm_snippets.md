@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-01)
+# Prop-firm automation / country sentences (2026-12-02)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1709,10 +1709,19 @@
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 
+## DayTraders — https://daytraders.com/help/articles/17703978-onyx-platform-faq-rithmic-powered
+- AUTO: Access will restore automatically once maintenance is complete.
+- AUTO: When your connection is unstable, your browser struggles to send command signals to the Rithmic servers.
+- AUTO: Manual Trade Management: If a refresh doesn't resolve the visual lag, we recommend closing the trade manually via the positions tab to avoid unintended losses due to price discrepancies.
+
 ## DayTraders — https://daytraders.com/help/articles/17703991-rtrader-pro-copier
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 - AUTO: Learn how to use the rTrader Pro Copier provided by Rithmic to efficiently copy trades across multiple accounts while avoiding potential issues.
 - AUTO: If you need to cancel orders manually within rTrader Pro:
+
+## DayTraders — https://daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
 
 ## DayTraders — https://daytraders.com/help/articles/17704026-privacy-policy
 - AUTO: Automatic Data Collection
@@ -1726,6 +1735,12 @@
 
 ## DayTraders — https://daytraders.com/help/articles/17704030-rtrader-pro-mobile-app
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17704037-ninjatrader-trade-copier-complete-setup-guide
+- AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
+- AUTO: Change limit, stop, or quantity — followers update automatically
+- AUTO: Select a leader account — the leader is automatically excluded from the follower list.
+- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
@@ -1893,6 +1908,18 @@
 ## DayTraders — https://daytraders.com/why-traders-fail-prop-firm-evaluations
 - AUTO: Best Firms for Scalpers
 - AUTO: A trader starts the evaluation scalping ES.
+
+## DayTraders — https://help.daytraders.com/help/articles/17703921-connecting-sierra-chart-to-rithmic
+- AUTO: If the symbol you need is missing from the list, you can manually enter it by looking it up in the Rithmic R|Trader software.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704014-connecting-atas-to-rithmic
+- AUTO: Auto-Connect : Enable this if you want the connection to automatically occur when the platform starts.
+- AUTO: Connect/Disconnect : To manually connect or disconnect.
+- AUTO: Order Confirmation After Alerts :
 
 ## E8 Markets — https://e8markets.com/
 - AUTO: ALG Algorand ALGOUSD
@@ -2671,22 +2698,6 @@
 - AUTO: They should also avoid any activities that may cause financial or other harm to The Provider, such as over-leveraging, over-exposure, making one-sided bets, grid trading, tick scalping, or account rolling.
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
-
-## FundedNext Futures — https://fundednext.com/privacy-policy
-- AUTO: Automated Processing, Profiling and Significant Decisions
-- AUTO: 5.2 Automatically Through Your Use of the Services
-- AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
-- AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
-- AUTO: 6.12 Phone-Based, SMS and Automated Outreach
-- AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
-- AUTO: timing patterns, behavioural indicators and usage signals;
-- AUTO: suspicious, irregular, prohibited or escalated activity signals; and
-- AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
-- AUTO: Automated Processing, Profiling and Significant Decisions
-- AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
-- AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
-- AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
-- AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
 
 ## FundedNext Futures — https://fundednext.com/terms-of-service
 - AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
@@ -3883,6 +3894,29 @@
 ## The Trading Pit — https://support.thetradingpit.com/en/
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
+## The Trading Pit — https://support.thetradingpit.com/en/articles/835071-gambling-policy
+- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
+
+## The Trading Pit — https://support.thetradingpit.com/en/articles/836071-futures-prime-rules
+- AUTO: Gap, Grid, Martingale, HFT
+- AUTO: Copy Trading (Allowed, With Limits)
+- AUTO: You may copy trades, manually or automatically, across up to 5 of your own Challenges or 5 of your own Earning accounts.
+- AUTO: Micro-Scalping (Prohibited)
+- AUTO: The Trading Pit prohibits micro-scalping because it exploits execution mechanics rather than reflecting genuine market participation.
+- AUTO: • What is micro-scalping?
+- AUTO: • Is all scalping prohibited?
+- AUTO: Automated monitoring flags accounts where, for example, over 50% of profits come from trades held 15 seconds or less, or where ultra-fast entries and exits are combined with disproportionate sizing.
+- AUTO: The account undergoes manual review.
+- AUTO: High-Frequency Trading (HFT) (Prohibited )
+- AUTO: If a profit removal brings the account balance below the Max Drawdown level, the account is automatically breached.
+- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
+
+## The Trading Pit — https://support.thetradingpit.com/en/articles/836079-futures-prime-rewards
+- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
+
+## The Trading Pit — https://support.thetradingpit.com/en/collections/1464262-futures-prime
+- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
+
 ## The Trading Pit — https://thetradingpit.com/
 - AUTO: After passing your Challenge, sign your Signal Provider agreement and get your share of trading profits.
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
@@ -4278,9 +4312,6 @@
 - AUTO: We may assess it on its own or alongside other signals — such as trading behaviour, execution patterns and account-linkage indicators — when deciding whether a breach has occurred.
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
-## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/835071-gambling-policy
-- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
-
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/835083-cfd-prime-swing-how-it-works
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
@@ -4332,23 +4363,6 @@
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/836068-futures-prime-how-it-works
-- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
-
-## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/836071-futures-prime-rules
-- AUTO: Gap, Grid, Martingale, HFT
-- AUTO: Copy Trading (Allowed, With Limits)
-- AUTO: You may copy trades, manually or automatically, across up to 5 of your own Challenges or 5 of your own Earning accounts.
-- AUTO: Micro-Scalping (Prohibited)
-- AUTO: The Trading Pit prohibits micro-scalping because it exploits execution mechanics rather than reflecting genuine market participation.
-- AUTO: • What is micro-scalping?
-- AUTO: • Is all scalping prohibited?
-- AUTO: Automated monitoring flags accounts where, for example, over 50% of profits come from trades held 15 seconds or less, or where ultra-fast entries and exits are combined with disproportionate sizing.
-- AUTO: The account undergoes manual review.
-- AUTO: High-Frequency Trading (HFT) (Prohibited )
-- AUTO: If a profit removal brings the account balance below the Max Drawdown level, the account is automatically breached.
-- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
-
-## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/836079-futures-prime-rewards
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/836080-futures-prime-platforms-conditions
@@ -4466,9 +4480,6 @@
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/collections/1461368-cfd-instant
-- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
-
-## The Trading Pit Futures — https://support.thetradingpit.com/en/collections/1464262-futures-prime
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/collections/1464263-futures-instant

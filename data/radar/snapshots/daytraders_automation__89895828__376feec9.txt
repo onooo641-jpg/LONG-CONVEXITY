@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -69,9 +68,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connect BookMap to Rithmic
 Connecting Sierra Chart to Rithmic
-Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
-Connecting MotiveWave to Rithmic
+Connecting Quantower to Rithmic
+Connecting ATAS to Rithmic
 On this page
 Instructions for Connecting to Rithmic:
 Key Features:

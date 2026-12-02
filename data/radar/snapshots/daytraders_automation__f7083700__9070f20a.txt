@@ -62,3 +62,4 @@ Handling Technical Issues and Managing Positions in rTrader Pro
 Onyx Platform FAQ (Rithmic-Powered)
 Connecting Quantower to Rithmic
 Connecting ATAS to Rithmic
+Logging In and Credentials

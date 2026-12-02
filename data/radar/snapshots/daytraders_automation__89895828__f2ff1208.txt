@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -32,7 +31,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms General Platform information Connecting to Rithmic Services Connecting to Rithmic Services
 Getting connected to your trading accounts with the various 3rd Party Trading Platforms that connect to the Rithmic DMA.
-Updated this week
+Updated over a week ago
 Copy for LLM
 Rithmic accounts are designed to work exclusively with the Rithmic DMA broker that enables a variety of 3rd party trading platforms. To log in and start trading, follow these steps:
 Ensure that you have a Rithmic account type.

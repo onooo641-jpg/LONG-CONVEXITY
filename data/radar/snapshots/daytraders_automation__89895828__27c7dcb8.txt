@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -78,10 +77,10 @@ With this guide, you’ve successfully downloaded, set up MotiveWave, and connec
 DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-How to Sign into ArcTrader
+Connecting Finamark to Rithmic
 Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
-Connecting Quantower to Rithmic
+How to Sign into ArcTrader
 Connecting VolFix to Rithmic
 On this page
 Step 1: Download and Install MotiveWave

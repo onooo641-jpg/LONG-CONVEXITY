@@ -108,7 +108,7 @@ Permissionless Acquire USDe. Access external AMM pools to acquire or dispose of 
 Direct Mint USDe . Transfer accepted reserve assets and receive USDe, subject to clearing KYC/KYB checks exclusively for approved market making counterparties . See Supplemental USDe Terms and Conditions.
 Direct Redeem USDe . Burn USDe & receive backing assets , subject to clearing KYC/KYB checks exclusively for approved market making counterparties . See Supplemental USDe Terms and Conditions.
 Stake & Unstake USDe . Receive rewards from protocol revenue. Available exclusively for users in permitted jurisdictions.
-Last updated 2 months ago
+Last updated 3 months ago
 Was this helpful?
 Overview
 Capital efficiency

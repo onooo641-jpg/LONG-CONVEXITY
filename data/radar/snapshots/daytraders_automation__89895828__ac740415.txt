@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
 General
 Intraday Trail Accounts
 Static Accounts
@@ -51,7 +50,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Onyx Onyx Platform FAQ (Rithmic-Powered) Onyx Platform FAQ (Rithmic-Powered)
 Learn how Onyx works with Rithmic, including market hours, maintenance windows, login access, and account processing.
-Updated this week
+Updated over a week ago
 Copy for LLM
 What is the Onyx platform?
 Onyx is a supported trading platform powered by Rithmic . It uses Rithmic’s professional futures trading infrastructure for order routing, execution, and market data, while using full TradingView charts. Our main platform is ArcTrader .

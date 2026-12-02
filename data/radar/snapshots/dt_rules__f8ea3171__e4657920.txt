@@ -92,6 +92,7 @@ Liquidity in the DOM changes quickly. Don't base a trade on DOM volume alone.
 Use a stop loss on every position.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Buy/Sell Buttons and Bid/Ask Lines
 Details Widget
 Chart Trading
 ArcTrader Platform Overview
