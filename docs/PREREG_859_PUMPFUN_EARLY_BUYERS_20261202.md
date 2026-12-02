@@ -169,3 +169,10 @@ If any bucket is not killed, before it is reported as anything but "under audit"
   - The busy coin read from the chain was non-SOL-quoted: token amounts matched GeckoTerminal; its quote amount is not
     in the SOL field. It is excluded by this rule.
   - The 20-coin check is repeated on SOL-quoted coins when the data is scored.
+
+## Addendum G (2026-12-02 12:35 UTC, before any scoring): run Stage 1 on the coins complete now
+- Jx asked for a faster answer. Stage 1 is run on **every coin complete at this commit** instead of waiting for 600.
+  That is about 300 v2 coins plus about 150 earlier reads. Busy coins without a chain read are handled by Addendum B's
+  two-way rule.
+- Kill thresholds, rules and the bug checks (Addendum D) are unchanged. A smaller sample makes the bootstrap bound
+  wider, so a KILL needs a clearer result, not a weaker one.

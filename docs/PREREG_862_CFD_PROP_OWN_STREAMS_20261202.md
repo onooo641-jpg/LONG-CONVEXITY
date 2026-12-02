@@ -46,3 +46,15 @@ A pass is usable only after the MT5 connector is built and dry-run tested.
 - **Payouts:** modelled as soon as eligible, as #296. A firm's 14-day cycle is noted, not modelled.
 - **Consistency (if any) and min days:** modelled with the existing `XFARules` fields.
 - **Sensitivities (information only, not judged):** 2× cost, and 20% lower risk per trade.
+
+## Addendum B (2026-12-02 12:35 UTC, before any figure): structure-class test first (faster)
+- Before reading nine firms' pages, the own streams are priced on **standard CFD rule templates** that span the market.
+  All 50K, 80% split, payout as soon as eligible, fee refunded on the first payout where noted:
+  - **T1 2-step:** 8% then 5% targets, 5% daily, 10% static max loss, $350, refund.
+  - **T2 2-step generous:** 8% / 4%, 5% daily, 10% static, $250, refund, 90% split.
+  - **T3 1-step:** 10% target, 4% daily, 6% trailing max loss (locks at start), $300.
+  - **T4 instant:** no evaluation, 5% trailing max loss (locks at start), 3% daily, $500, 15% consistency, 80%.
+- Same #841/#296 method, the Addendum A costs, and the #296 registered risk = min(0.45 × max loss, 0.875 × daily).
+- **If no template meets the #841 bar** (≥ $5,000/yr, holdout ≥ $3,000/yr, cash ≤ $5,000), the CFD family is KILLED
+  without page reads: the real firms' rules sit inside or below these templates.
+- If any template passes, the firms matching it are read and priced on their own rules (Stage 0 as registered).
