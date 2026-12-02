@@ -31,6 +31,8 @@ LIVE = M.R(FUNDED, funded_ladder=None, ladder=((2000.0, 20), (4000.0, 30), (floa
            payout_cap=float("inf"), payout_min=500.0, max_payouts_per_xfa=None, profit_split=0.9, combine_consistency=None,
            consistency_target=None, realtime_mll=False, daily_loss_limit=None)
 COOLDOWN = pd.Timedelta(days=14)
+#: Payout timing on sim funded accounts (#852 may set IMMEDIATE); live accounts always LOCK_FIRST.
+POLICY = Policy.LOCK_FIRST
 
 
 def _after(t, ts):
@@ -40,7 +42,8 @@ def _after(t, ts):
 def _tl(t, rules):
     if t.empty:
         return pd.DataFrame(columns=["ts", "event", "delta"])
-    tl = pd.DataFrame(recycle(t, rules, policy=Policy.LOCK_FIRST)["timeline"])
+    pol = POLICY if rules is FUNDED else Policy.LOCK_FIRST
+    tl = pd.DataFrame(recycle(t, rules, policy=pol)["timeline"])
     if tl.empty:
         return pd.DataFrame(columns=["ts", "event", "delta"])
     tl = tl.sort_values("ts", kind="mergesort").reset_index(drop=True)
