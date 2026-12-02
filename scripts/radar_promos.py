@@ -28,13 +28,15 @@ PAGES = {
     "Lucid": ["https://lucidtrading.com/", "https://support.lucidtrading.com/en/collections/16781120-fees-payments-and-payouts"],
     "DayTraders": ["https://daytraders.com/"],
     "The Trading Pit": ["https://thetradingpit.com/", "https://thetradingpit.com/futures"],
+    "Funded Futures Network": ["https://fundedfuturesnetwork.com/"],
 }
 #: What a discount must reach for a product to qualify (from docs/radar/prop_breakeven.csv and the D2 sale test).
 WHY_IT_MATTERS = {
     "Topstep": "Topstep 50K already qualifies at full price for the friend's strategy; any % off adds to profit.",
     "Lucid": "LucidFlex 50K: Jx's own streams (#829) pass at the current price; any % off adds to profit.",
-    "DayTraders": "Own streams pass on EOD 50K at <= $99 (#836) and on S2F 50K at <= $199 (#841): check those two prices.",
-    "The Trading Pit": "Own streams pass on Futures Prime 50K at $99 (#837); Futures Instant 50K needs <= ~$199 (#841, info).",
+    "DayTraders": "Own streams fail there since #847 (minimum-activity rule); only the friend's strategy is unaffected.",
+    "The Trading Pit": "Own streams pass on Futures Prime 50K at $99 (#837, $2,000 cap from 2 Dec). Futures Instant: max 2 accounts.",
+    "Funded Futures Network": "Own streams pass on Standard MAX 50K at $89 (50% off; #849); at the $178 list price only $4.3K/yr.",
 }
 FOLLOW = re.compile(r"(promo|sale|offer|discount|black-?friday|cyber|holiday|terms-and-conditions|club|giveaway)", re.I)
 SENT = re.compile(r"[^.!?\n]{0,160}?(\b\d{1,3}\s?%\s?off\b|\buse (?:promo )?code\b|\bpromo code\b|\bcoupon\b)[^.!?\n]{0,200}", re.I)
