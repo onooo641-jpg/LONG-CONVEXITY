@@ -1674,3 +1674,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   it via VPN would be geoblock circumvention (CLAUDE.md) and breaks TTP's own IP/VPN policy. **TTP dropped** (register
   `malaysia_access` → unknown; the gate now fails it).
 - Remaining: Lucid and Topstep (passed); Finotive and IQ Capital (waiting on commission only).
+
+## 2026-12-02 12:25 UTC check-in
+- **TTP closed:** its site needs a VPN in Malaysia (no geoblock circumvention).
+- **Jx's pasted AI answers** recorded as third-party; the six Q25 firms dropped.
+- **Briefs written:** `docs/BRIEFS_TTP_FINOTIVE_IQ_20261202.md`. Emails to send: `docs/SEND_THESE_MESSAGES.md`; only
+  Finotive and IQ Capital commission are still needed.
+- **#862 (CFD prop firms, own streams)** pre-registered with cost addendum; official pages of 9 CFD firms rendering.
+- **#859 collector:** no data commit since 09:39 UTC although the run shows in progress. To be checked when it ends
+  (~13:06). Data so far: 300 coins complete at 40 min plus ~150 legacy reads; 7 busy coins from the chain.
+- **#820:** 59 orders (08:16), all margins negative.
