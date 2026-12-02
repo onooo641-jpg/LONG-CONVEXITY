@@ -69,3 +69,16 @@ def test_asia_deadlines_sort_after_the_evening():
     cutoff, flat = session_minutes("session_orb_ASIA_30")
     assert since_roll(20 * 60) < since_roll(cutoff) < since_roll(flat)
     assert since_roll(9 * 60 + 30) < since_roll(15 * 60 + 30) < since_roll(16 * 60)
+
+
+def test_topstep_3k_challenge_preset_runs_an_own_stream_capped_at_10_micros(monkeypatch):
+    """#853: own streams on a Topstep $3K Challenge drop. The preset loads with a session engine and caps size at 10."""
+    from bridge.config import Config
+    from bridge.guards import clamp_size
+    for k, v in {"TOPSTEPX_USERNAME": "u", "TOPSTEPX_API_KEY": "k", "TOPSTEPX_ACCOUNT_ID": "1",
+                 "BRIDGE_PRESET": "Topstep $3K Challenge", "BRIDGE_STRATEGY": "session_orb_NY_15", "BRIDGE_USE_GUARD": "0"}.items():
+        monkeypatch.setenv(k, v)
+    cfg = Config.from_env()
+    assert cfg.max_contracts == 10 and cfg.max_loss_limit == 1000.0 and cfg.floor_mode == "static"
+    assert cfg.strategy == "session_orb_NY_15"
+    assert clamp_size(13, cfg) == 10

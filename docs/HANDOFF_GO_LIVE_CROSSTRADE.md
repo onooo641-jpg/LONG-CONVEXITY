@@ -264,3 +264,12 @@ and run things there. This file carries the context between them.
 - At each start the bot checks when this account last held a position of ours. From 18 days on, it journals and sends
   `inactivity_warning` to the phone.
 - **Then place one small trade by hand** (1 micro, in and out, P&L at least $1 either way). The bot never does this itself.
+
+## Topstep $3K Challenge drops with your own streams (added 2026-12-02, #853)
+- When the radar reports a new Topstep Labs drop: buy about 2–3 Challenges per stream per month, until the next expected
+  drop. Use NQ NY and ES NY first (about $180 profit per $49 attempt); skip ES LONDON (about $0).
+- Run them through TopstepX, not CrossTrade, one Challenge per stream:
+  `BRIDGE_PRESET="Topstep $3K Challenge"`, `BRIDGE_STRATEGY=session_orb_NY_15` (or `session_orb_ES_NY_15` with
+  `BRIDGE_MARKET=ES`), `BRIDGE_USE_GUARD=0`, plus that account's `TOPSTEPX_ACCOUNT_ID`.
+- The bot caps every order at 10 micros (tested). After a fail, switch the account ID to the next Challenge.
+- Same caveat as Lucid: the NY streams are sometimes opposite the friend's trades (Q17); ask Topstep the same question.
