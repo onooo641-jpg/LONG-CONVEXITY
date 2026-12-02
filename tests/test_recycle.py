@@ -470,3 +470,23 @@ def test_funded_ladder_halves_a_40_micro_loss_on_a_fresh_funded_account():
     busts = lambda r: [e["event"] for e in recycle(t, r, policy=Policy.LOCK_FIRST)["timeline"]].count("funded_bust")  # noqa: E731
     assert busts(base) == 1                                                       # full 40 micros: -$2,000 hits the floor
     assert busts(dataclasses.replace(base, funded_ladder=((1000.0, 20), (float("inf"), 40)))) == 0   # capped at 20: -$1,000
+
+
+def test_minimum_activity_closes_an_account_with_too_few_qualifying_days():
+    """DayTraders minimum activity: fewer than 4 days >= $200 in a rolling 30 days closes the account."""
+    rules = dataclasses.replace(RULES, realtime_mll=False, profit_target=1e9, activity_min_days=4, activity_day_min=200.0)
+    t = seq([100.0] * 40)                                  # every day positive but below $200: no qualifying day
+    events = [e["event"] for e in recycle(t, rules)["timeline"]]
+    assert "combine_inactive" in events
+
+
+def test_minimum_activity_keeps_an_account_that_qualifies_often_enough():
+    rules = dataclasses.replace(RULES, realtime_mll=False, profit_target=1e9, activity_min_days=4, activity_day_min=200.0)
+    t = seq([250.0 if i % 5 == 0 else -40.0 for i in range(90)])   # a $250 day every 5 days: 6 per 30
+    events = [e["event"] for e in recycle(t, rules)["timeline"]]
+    assert "combine_inactive" not in events
+
+
+def test_minimum_activity_off_by_default_changes_nothing():
+    t = seq([100.0] * 40)
+    assert recycle(t, RULES)["net"] == recycle(t, dataclasses.replace(RULES, activity_day_min=200.0))["net"]

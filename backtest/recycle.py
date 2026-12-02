@@ -206,6 +206,13 @@ class XFARules:
     #: ``combine_max_contracts``. LucidFlex's scaling plan (support.lucidtrading.com 12945808: "There is no scaling plan
     #: in the evaluation phase"; 50K funded 20 / 30 / 40 micros below $1,000 / $2,000 / above). None = off (unchanged).
     funded_ladder: tuple | None = None
+    #: Minimum activity (DayTraders, help article 17704072): at least this many days with net P&L >= ``activity_day_min``
+    #: in every rolling ``activity_window_days`` window from the account's start, or the account is closed ("Inactive").
+    #: Lifetime billing 4, Monthly 1. Separate values for the evaluation and the funded account; None = no rule (default).
+    activity_min_days: int | None = None
+    activity_min_days_funded: int | None = None
+    activity_day_min: float = 0.0
+    activity_window_days: int = 30
     #: No evaluation: every account bought starts funded (Tradeify Lightning).
     instant_funded: bool = False
     #: Payout needs this much fresh profit since the last payout: (first, later).
@@ -268,6 +275,9 @@ class _Account:
     n_payouts: int = 0
     #: Time of the first trade on this account (for combine_max_days).
     opened: object = None
+    #: Minimum-activity rule: first trade on this account, and the days that met ``activity_day_min``.
+    started: object = None
+    active_days: list = field(default_factory=list)
 
     def floor(self, limit: float, locks_at: float | None, lock_level: float = 0.0,
               static: bool = False) -> float:
@@ -410,6 +420,27 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
                 worst_streak = max(worst_streak, bust_streak)
                 account = _Account(opened=exit_ts)
                 mark(exit_ts, "combine_expired", at)
+        need = rules.activity_min_days_funded if funded else rules.activity_min_days
+        if need:
+            if account.started is None:
+                account.started = exit_ts
+            elif (exit_ts - account.started).total_seconds() >= rules.activity_window_days * 86400:
+                lo = exit_ts - pd.Timedelta(days=rules.activity_window_days)
+                if sum(1 for d in account.active_days if d > lo) < need:
+                    # Closed as Inactive (checked at the next trade: between trades the count can only fall).
+                    resets += 1
+                    bust_streak += 1
+                    worst_streak = max(worst_streak, bust_streak)
+                    if funded:
+                        funded_busts += 1
+                        rebuys += 1
+                        funded_days += (exit_ts - funded_since).total_seconds() / 86400
+                        funded, funded_since = rules.instant_funded, (exit_ts if rules.instant_funded else None)
+                        mark(exit_ts, "funded_inactive", at)
+                    else:
+                        combine_busts += 1
+                        mark(exit_ts, "combine_inactive", at)
+                    account = _Account(started=exit_ts)
         if rules.ladder is not None:
             cap = next(c for lim, c in rules.ladder if account.balance < lim)
         elif funded and rules.funded_ladder is not None:
@@ -460,6 +491,10 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
         breached_open = realtime and (funded or rules.realtime_eval) and open_low <= floor_now
 
         account.balance += day
+        if (rules.activity_min_days or rules.activity_min_days_funded) and day >= rules.activity_day_min:
+            d0 = exit_ts.floor("D")
+            if not account.active_days or account.active_days[-1] != d0:
+                account.active_days.append(d0)
         account.peak = max(account.peak, account.balance)
         if ((funded and rules.intraday_trail_funded) or (not funded and rules.intraday_trail_eval)) and not account.paid_out:
             account.peak = max(account.peak, open_high)
