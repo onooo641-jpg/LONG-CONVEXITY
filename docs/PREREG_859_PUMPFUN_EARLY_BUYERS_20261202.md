@@ -63,3 +63,20 @@ uv run python -m scripts.pumpfun_859_20261202 | tee docs/jx_runs/pumpfun_859_202
   forward collection.
 - Question 1 (share of wallets that profit) is reported descriptively on the same sample.
 - Pump.fun's fee is read from its own pages before the run and recorded with the source.
+
+## Addendum B (2026-12-02 06:45 UTC, before any trade data is read): switch the trade source to GeckoTerminal
+- **Why:** the public RPC managed ~1 transaction/s; one 284-transaction coin timed out at 300 s, so 600 coins would take weeks.
+  GeckoTerminal's public pool-trades endpoint (`/networks/solana/pools/{bonding_curve}/trades`) returns up to 300 trades
+  per coin with wallet, side, token and SOL amounts and block time (probe: `data/public/pump_gt_probe.json.gz`).
+- **Collector:** `tools/pumpfun/collect.py loop`, run by `.github/workflows/pumpfun_collect.yml` in 5.5-hour GitHub jobs.
+  - Every 10 minutes: the 100 newest coins from Pump.fun's coin list (mint, created time, creator, bonding curve).
+  - Each coin is read once, when it is ≥ 40 minutes old (entries ≤ 60 s + 30-min time stop fit inside). 6 s between
+    requests, 60 s pause on HTTP 429. Order: oldest ready coin first. Coins are taken by creation time only.
+- **Busy coins (300 trades returned = truncated):** the first 40 minutes are re-read from the chain
+  (`collect.py rpc_early`) and that record replaces the GeckoTerminal one. If a busy coin cannot be read from the chain,
+  it is **kept in the denominator** and reported as missing; the kill test is run twice, once dropping it and once
+  scoring every missing busy coin's trades as the best case (+100% exit), so missing data cannot hide a kill or fake one.
+- **Coin-level failures** (endpoint error after 4 tries) are counted and reported; if > 10% of sampled coins fail,
+  Stage 1 is reported as inconclusive, not as a kill.
+- **Change to Addendum A:** read at ≥ 40 min instead of ≥ 24 h. Nothing else changes: same entry buckets, exits, filters,
+  costs and kill thresholds.
