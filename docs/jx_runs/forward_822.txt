@@ -42,3 +42,4 @@ ModuleNotFoundError: No module named 'pytest'
 2026-12-01 session_orb_NY_15@1.5 sent 1 generator 1 same buy filled False premise_failed $+0
 2026-12-01 session_orb_ES_NY_15@1.5 sent 1 generator 1 same buy filled True stop $-814
 2026-12-01 session_orb_ES_LONDON_30@1.5 sent 1 generator 1 same buy filled True stop $-926
+2026-12-01 already logged
