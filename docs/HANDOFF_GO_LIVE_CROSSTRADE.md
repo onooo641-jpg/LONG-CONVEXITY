@@ -273,3 +273,12 @@ and run things there. This file carries the context between them.
   `BRIDGE_MARKET=ES`), `BRIDGE_USE_GUARD=0`, plus that account's `TOPSTEPX_ACCOUNT_ID`.
 - The bot caps every order at 10 micros (tested). After a fail, switch the account ID to the next Challenge.
 - Same caveat as Lucid: the NY streams are sometimes opposite the friend's trades (Q17); ask Topstep the same question.
+
+## News blackout for Topstep accounts (added 2026-12-02)
+- Topstep bans "trading your full Maximum Position Size directly into a scheduled major news event".
+- On Topstep engines set `BRIDGE_NEWS_FILE=data\public\fomc_calendar.json`. The bot then sends no new entry from 5
+  minutes before to 1 minute after each FOMC decision and minutes release (2:00 PM ET); open positions are left alone.
+  Next decision: **9 Dec 2026**.
+- The calendar comes from the Federal Reserve's own page (fetch job `ufomc`); re-run it once a year. Tested in
+  `tests/test_news.py`.
+- Measured exposure without it: about 2 friend trades a year at full size across 14:00.

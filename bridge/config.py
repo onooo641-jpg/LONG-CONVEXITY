@@ -134,6 +134,8 @@ class Config:
     #: two markets ever hold opposite directions at once (the firms' cross-account
     #: hedging ban). None = off, which is the right setting for a single market.
     hedge_registry: str | None = None
+    #: FOMC calendar JSON (fetch job ufomc) for the news blackout (bridge/news.py). None = off.
+    news_file: str | None = None
     #: Which broker connector (BROKERS). Topstep stays the default.
     broker: str = "topstepx"
     #: Broker-side account name for connectors that address accounts by name (CrossTrade / NinjaTrader).
@@ -229,6 +231,7 @@ class Config:
             strategy=_strategy(_env("BRIDGE_STRATEGY", "ltf_sweep")),
             market=market,
             hedge_registry=_env("BRIDGE_HEDGE_REGISTRY", None),
+            news_file=_env("BRIDGE_NEWS_FILE", None),
             broker=broker,
             account_name=_env("CROSSTRADE_ACCOUNT") if ct else None,
             instrument=instrument,

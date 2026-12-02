@@ -147,7 +147,8 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "trading_hours_flat": ("ok", TS + "10490293", "Day ends 3:10 PM CT; the friend's model is flat by 3:30 PM ET."),
         "news_rules": ("risk", TS + "10305426", "No full-size entries directly into major news. Measured 2021-26: only "
                        "~2/yr friend trades open across 10:00 ET and ~2/yr across 14:00 at >= 20 micros (any day, not "
-                       "only news days). Small; a bot skip before FOMC 14:00 removes most of it."),
+                       "only news days). Small; mitigated: the bot skips entries 5 min before to 1 min after FOMC decisions and minutes
+                       (bridge/news.py, BRIDGE_NEWS_FILE; tested)."),
         "hold_time_microscalping_hft": ("ok", TS + "10305426", "Minutes-long trades."),
         "copy_trading_limits": ("ok", TS + "10296582", "Own accounts only."),
         "device_ip_vps": ("ok", TS + "8284116", "Own device for API bots."),

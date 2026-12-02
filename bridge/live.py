@@ -204,6 +204,8 @@ class LiveEngine:
     _history: pd.DataFrame | None = None
     _history_for: pd.Timestamp | None = None
     _position_noted: bool = False
+    _news: list | None = None
+    _news_noted: set = field(default_factory=set)
 
     def recover(self, now: pd.Timestamp) -> dict:
         """Rebuild today's memory after a restart, from the journal and the broker.
@@ -525,6 +527,15 @@ class LiveEngine:
         if note:
             log.warning("%s", note)
 
+        ev = self.news_blackout(now)
+        if ev is not None:
+            # Not marked handled: the setup is tried again once the window has passed, if it is still valid.
+            if key not in self._news_noted:
+                self._news_noted.add(key)
+                self.journal.write("blocked_news", key=key, event=ev.isoformat(),
+                                   why="scheduled major news (FOMC): no new entry from 5 min before to 1 min after")
+            return Decision(BLOCKED, f"news blackout around {ev.isoformat()}")
+
         if self.hedge is not None:
             blocked = self.hedge_check(row, key, now)
             if blocked is not None:
@@ -592,6 +603,20 @@ class LiveEngine:
                                why="empty answer without a round-trip proof; not sending this setup again")
             return False
         return True
+
+    def news_blackout(self, now: pd.Timestamp):
+        """The FOMC decision whose blackout window contains ``now`` (bridge/news.py), else None. Off without news_file."""
+        if not self.cfg.news_file:
+            return None
+        if self._news is None:
+            from .news import load_events
+            try:
+                self._news = load_events(self.cfg.news_file)
+            except (OSError, ValueError, KeyError) as exc:
+                self._news = []
+                self.journal.write("news_file_error", error=str(exc), why="news blackout off for this run")
+        from .news import in_blackout
+        return in_blackout(now, self._news)
 
     def hedge_check(self, row, key: str, now: pd.Timestamp) -> Decision | None:
         """Claim this direction for our market, or refuse the entry.
