@@ -35,7 +35,8 @@ KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restri
 PER_FIRM = 70
 
 
-def grab(page, url):
+def grab(browser, url):
+    page = browser.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
     try:
         r = page.goto(url, wait_until="networkidle", timeout=40000)
         page.wait_for_timeout(1500)
@@ -46,14 +47,15 @@ def grab(page, url):
             d["raw"] = page.content()[:1500000]
         return d
     except Exception as exc:  # noqa: BLE001
-        return {"status": f"error: {exc.__class__.__name__}", "text": "", "links": []}
+        return {"status": f"error: {exc.__class__.__name__}: {str(exc)[:200]}", "text": "", "links": []}
+    finally:
+        page.close()
 
 
 def main() -> int:
     out = {}
     with sync_playwright() as p:
         b = p.chromium.launch()
-        page = b.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
         for firm, (seeds, doms) in FIRMS.items():
             queue, seen, n = list(seeds), set(), 0
             while queue and n < PER_FIRM:
@@ -61,7 +63,7 @@ def main() -> int:
                 if u in seen:
                     continue
                 seen.add(u)
-                d = grab(page, u)
+                d = grab(b, u)
                 out[u] = {**d, "firm": firm}
                 n += 1
                 print(f"{firm} {u}: {d['status']}, text {len(d['text'])}", flush=True)
