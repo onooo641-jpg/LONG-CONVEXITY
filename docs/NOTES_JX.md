@@ -1447,3 +1447,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   $13.7K / $11.8K.
 - Sending the whole-mini part of each order as minis would cut commission about in half per trade. But it adds only 1–3%,
   because Lucid's payout caps (5 payouts of up to $2,000, then live) absorb most of the extra profit. Not built.
+
+## 2026-12-02 — #852 payout timing (FAIL) and PL6, all three firms together
+- **#852:** requesting Lucid payouts as soon as eligible (which locks the drawdown at +$100 with a thin cushion) does worse
+  than waiting until profit passes $2,100: $12.9K against $13.9K/yr. **Keep waiting for the lock** (the model's default).
+- **PL6 (information):** #829's streams at Lucid + TTP Prime + FFN, 5 accounts each (15 in all):
+  - **$32.9K/yr** in 2021–26, holdout $35.8K, cash $8.0K;
+  - worst start dip −$12.4K, median −$8.6K. The same trades at three firms lose together, so plan cash for about $12K.
+  - Needs Lucid Q17, FFN Q18, and Jx accepting TTP's SC alert-list caveat.

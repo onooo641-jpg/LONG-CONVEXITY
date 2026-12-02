@@ -1,0 +1,10 @@
+#852 Lucid payout timing (sim funded accounts), #843 model, #850 commissions, 5 accounts
+
+  touch   lock_first: SEARCH $  6,416/yr (cash $1,308, ev 1) | VALIDATE $ 13,888/yr (cash $2,644, ev 2) | HOLDOUT $ 13,730/yr (cash $3,446, ev 2) | JUDGED $ 13,926/yr (cash $3,446, ev 4)
+  touch   immediate : SEARCH $  6,291/yr (cash $1,308, ev 1) | VALIDATE $ 12,888/yr (cash $2,644, ev 2) | HOLDOUT $ 12,627/yr (cash $3,687, ev 2) | JUDGED $ 12,876/yr (cash $3,687, ev 4)
+  through lock_first: SEARCH $  3,887/yr (cash $2,963, ev 0) | VALIDATE $ 13,743/yr (cash $2,644, ev 2) | HOLDOUT $ 11,812/yr (cash $3,767, ev 2) | JUDGED $ 12,920/yr (cash $3,767, ev 4)
+  through immediate : SEARCH $  4,242/yr (cash $2,963, ev 0) | VALIDATE $ 13,877/yr (cash $2,644, ev 2) | HOLDOUT $ 12,023/yr (cash $3,767, ev 2) | JUDGED $ 13,092/yr (cash $3,767, ev 4)
+
+  LOCK_FIRST touch JUDGED $13,926 (must equal #850 A $13,926)
+PASS checks: IMMEDIATE chosen on SEARCH NO, VALIDATE higher NO, HOLDOUT higher NO, JUDGED >= 1.05x NO, cash <= $10K yes
+VERDICT #852 FAIL: keep waiting for the lock
