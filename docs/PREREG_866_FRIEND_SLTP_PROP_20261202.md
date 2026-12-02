@@ -35,3 +35,20 @@ Per account, HOLDOUT $/yr:
 - Topstep: 1R +$11,369; 3R −$1,609 to 9R −$2,521.
 
 Larger targets cut the win rate, so the accounts breach in losing runs before the large wins arrive.
+
+## Main-grid result (`docs/jx_runs/friend_sltp_866_20261202.txt`): 0.75R target, 1.0-point buffer PASSES the rule
+- **VALIDATE pick:** 0.75R / buffer 1.0.
+- **Lucid:** HOLDOUT $15,796 vs $13,012 (+21%); SEARCH $3,659 vs $3,174.
+- **Topstep:** HOLDOUT $14,192 vs $11,369 (+25%); SEARCH $2,379 vs $2,059.
+- The whole 0.75R row beats 1.0R at every buffer. 1.25R and up fall away, consistent with CANDIDATES #9 (own-money PF
+  falls as the target rises).
+
+## Addendum B (written after the main-grid result; robustness only, no re-selection)
+1. **Grid edge:** information rows at 0.5R and 0.6R (buffer 1.0). The pick stands only if the curve does not keep
+   rising steeply below 0.75; if it does, that is reported as a warning.
+2. **Coin flip and worst dip** (`M.single`, 200 runs, seed 1, full 2016–26) at 1.0R and 0.75R, both firms. The pick
+   stands only if its real net exceeds its coin-flip median at both firms.
+3. **Stacked selection:** the $1,300 size (#863) and the 0.75R target were both chosen on this history. Reported
+   plainly; the forward log is the out-of-sample check.
+
+`uv run python -m scripts.friend_sltp_866_robust | tee docs/jx_runs/friend_sltp_866_robust_20261202.txt`

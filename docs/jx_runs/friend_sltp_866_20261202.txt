@@ -1,0 +1,20 @@
+#866 friend's ltf_sweep, target_r x stop_buffer, NQ, $1,300 risk, one account; $/yr SEARCH / VALIDATE / HOLDOUT
+
+  0.75R buffer 0.5            n= 2185 | Lucid $  3,061 / $ 11,783 / $ 17,330 | Topstep $  2,700 / $  5,294 / $ 16,142
+  0.75R buffer 1.0            n= 2185 | Lucid $  3,659 / $ 11,007 / $ 15,796 | Topstep $  2,379 / $  7,379 / $ 14,192
+  0.75R buffer 2.0            n= 2186 | Lucid $  3,215 / $  8,352 / $ 14,439 | Topstep $  3,441 / $  4,637 / $ 14,632
+   1.0R buffer 0.5            n= 2185 | Lucid $  3,868 / $  5,869 / $ 14,332 | Topstep $  3,361 / $  5,126 / $ 14,039
+   1.0R buffer 1.0 (original) n= 2185 | Lucid $  3,174 / $  5,258 / $ 13,012 | Topstep $  2,059 / $  5,037 / $ 11,369
+   1.0R buffer 2.0            n= 2186 | Lucid $  3,075 / $  7,148 / $ 11,307 | Topstep $  2,410 / $  6,968 / $  9,830
+  1.25R buffer 0.5            n= 2185 | Lucid $  2,878 / $  5,054 / $  4,157 | Topstep $  1,996 / $  6,231 / $  3,707
+  1.25R buffer 1.0            n= 2185 | Lucid $  2,165 / $  4,207 / $  3,030 | Topstep $  1,249 / $  6,131 / $  3,573
+  1.25R buffer 2.0            n= 2186 | Lucid $  1,906 / $  5,791 / $  4,249 | Topstep $    432 / $  4,661 / $  6,330
+   1.5R buffer 0.5            n= 2185 | Lucid $  2,484 / $  3,319 / $  3,867 | Topstep $    673 / $  2,733 / $  2,135
+   1.5R buffer 1.0            n= 2185 | Lucid $  3,218 / $  3,559 / $  4,994 | Topstep $    -59 / $  3,924 / $  2,385
+   1.5R buffer 2.0            n= 2186 | Lucid $  2,419 / $  2,975 / $  3,176 | Topstep $    600 / $  3,731 / $  3,167
+   2.0R buffer 0.5            n= 2185 | Lucid $    109 / $  2,077 / $  1,653 | Topstep $ -1,093 / $  5,312 / $    406
+   2.0R buffer 1.0            n= 2185 | Lucid $    802 / $  3,387 / $  1,823 | Topstep $ -1,430 / $  6,031 / $  1,308
+   2.0R buffer 2.0            n= 2186 | Lucid $   -655 / $  5,338 / $  1,823 | Topstep $ -2,092 / $  5,934 / $  2,230
+
+VERDICT #866: VALIDATE pick 0.75R / buffer 1.0 -> ADOPT (test passed; live switch is Jx's call)
+
