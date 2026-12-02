@@ -1,0 +1,4 @@
+#843 addendum C: stop-exit slippage, #829 streams, move-live model, Lucid commissions (#850 A), touch
+
+  1 tick(s): JUDGED $ 13,926/yr (cash $ 3,446) | HOLDOUT $ 13,730/yr (cash $ 3,446)
+  3 tick(s): JUDGED $ 13,880/yr (cash $ 4,890) | HOLDOUT $ 13,212/yr (cash $ 4,890)

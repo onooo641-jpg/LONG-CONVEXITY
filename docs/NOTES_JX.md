@@ -1496,3 +1496,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 
   - All three are worth buying at a drop.
   - **The $3K is the best use of cash and the most reliable** (99% of coin-flip runs positive).
+
+## 2026-12-02 — Robustness of the Lucid own plan: slippage, and TTP commission
+- Stop exits slipping 3 ticks instead of 1: $13.9K → $13.9K/yr (holdout $13.7K → $13.2K). Robust.
+- TTP's commission is not published: at $2.00 per micro (vs $1.24 assumed) #837 still makes $13.1K/yr. Robust.
+- The real sensitivity is entry timing: 1 minute late costs about 30% (#843 B). The bot alerts on late orders.
