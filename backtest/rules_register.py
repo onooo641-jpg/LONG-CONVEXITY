@@ -183,6 +183,20 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     },
 }
 
+# The friend's strategy on LucidFlex: same firm rules as the own-stream entry, except where noted.
+REGISTER["LucidFlex 50K (friend's strategy)"] = {
+    **REGISTER["LucidFlex 50K (own streams #829)"],
+    "coordination_other_people": ("risk", LUCID + "11404734", "No same-strategy clause found, but the code is the friend's "
+                                  "and he trades it too; Lucid Q3 ('may I run a strategy someone else wrote')."),
+    "hedging_cross_account_firm_user": ("modelled", LUCID + "11404734", "Copies trade the same direction; anti-hedge with "
+                                        "any own streams (PL4 method)."),
+    "scaling_plan_contract_caps": ("modelled", LUCID + "12945808", "Binding for the friend (tight stops): #842 cut it 8-9%."),
+    "move_to_live_or_callup": ("modelled", LUCID + "16558826", "Move to live raises it (+17%, #843 addendum A); live "
+                               "repeat-blow cooldown risk as for own streams (Q16)."),
+    "activity_inactivity": ("ok", LUCID + "11404632", "30 days; the friend's longest gap since 2021 is 8 days."),
+    "fees_price_reset_activation": ("risk", LUCID + "11404620", "Modelled at $80.50 / $80 (Jx's checkout; may be promo)."),
+}
+
 
 def status(product: str) -> dict[str, list[str]]:
     rows = REGISTER[product]

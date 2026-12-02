@@ -21,5 +21,11 @@
    RISK     move_to_live_or_callup: Call-up closes all XFAs; not modelled in plan figures (sensitivity: docs/PREREG_TOPSTEP_CALLUP_20261129.md).
    RISK     news_rules: No full-size entries directly into major news; the friend's model sizes to $900 risk, often near the 50-micro cap.
    RISK     stacking_gambling_rolling: Account Stacking clause; recycling after busts (Q2).
+== DayTraders EOD 50K (friend's strategy): 10 modelled, 10 ok, 2 risk, 0 unknown/missing of 22
+   RISK     fees_price_reset_activation: Price not on help pages: $99 sens / $105 Jx checkout (PJ1); no resets (rebuy); $5 activation; Pro Monthly rebills $5 (1-day rule).
+   RISK     move_to_live_or_callup: Discretionary (~1% of traders); sim accounts close.
+== LucidFlex 50K (friend's strategy): 10 modelled, 10 ok, 2 risk, 0 unknown/missing of 22
+   RISK     coordination_other_people: No same-strategy clause found, but the code is the friend's and he trades it too; Lucid Q3 ('may I run a strategy someone else wrote').
+   RISK     fees_price_reset_activation: Modelled at $80.50 / $80 (Jx's checkout; may be promo).
 
 1 product(s) still have unknown rule categories: they cannot count in a plan until filled.
