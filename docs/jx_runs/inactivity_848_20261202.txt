@@ -1,0 +1,6 @@
+#848 inactivity limits without keep-alive trades, #829 streams, 5 accounts, touch fills
+
+  Lucid (30 days, #843 model)      JUDGED : keep-alive $ 13,259/yr -> none $ 13,259/yr (+0.0%), cash $3,567 -> $3,567
+  Lucid (30 days, #843 model)      HOLDOUT: keep-alive $ 13,096/yr -> none $ 13,068/yr (-0.2%), cash $3,567 -> $3,567
+  TTP Prime (21 days, $2,000 cap)  JUDGED : keep-alive $ 14,008/yr -> none $ 13,954/yr (-0.4%), cash $3,230 -> $3,467
+  TTP Prime (21 days, $2,000 cap)  HOLDOUT: keep-alive $ 17,776/yr -> none $ 17,748/yr (-0.2%), cash $3,162 -> $3,162
