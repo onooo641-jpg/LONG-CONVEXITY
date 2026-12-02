@@ -36,3 +36,4 @@ re-run once, identical.
   - `lookback 6`: HOLDOUT $7.8K / $6.6K.
 - The typical pattern is a variant strong in one window and weak in the next: noise, not a better rule.
 - Together with #866, the friend's original rules hold up, except the target, where 0.75R passed every check.
+- Identical on re-run (2026-12-02).

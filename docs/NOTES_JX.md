@@ -1752,3 +1752,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - 1:3–1:9 all lose.
   - Not switched live: it changes the friend's frozen rule (Jx's call). Identity re-runs in progress.
 - **#867** (each rule one at a time) running.
+
+## 2026-12-02 ~20:00 UTC — improving the friend's strategy: summary (all identical on re-run)
+- **#863:** risk $1,300 instead of $900 → per-account HOLDOUT Topstep $11.4K vs $7.3K, Lucid $13.0K vs $6.4K.
+- **#866:** target 0.75R instead of 1R (stop unchanged) → a further +17% Lucid / +22% Topstep with trade-through
+  fills. 1:1.25 and up are worse; 1:3–1:9 lose.
+- **#867:** every other rule (levels, fake-out, confirmation, gap/entry, timing, stop limits): keep the original.
+- **#865:** no other repo strategy on NQ/ES/YM beats his.
+- **Combined (backtest, one account, HOLDOUT 2024–26):** about $15.2K/yr at Lucid and $13.7K/yr at Topstep.
+  - Both choices were made on the same history: watch the forward log.
+  - The target change alters the friend's frozen rule: Jx's decision, ideally with the friend.
