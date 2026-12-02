@@ -84,3 +84,7 @@ Send each in writing (ticket or email) and save the reply in `docs/support_repli
     in my household and we do not share accounts). Sometimes our positions are in opposite directions at the same time,
     without any coordination. Is that a hedging violation?" (Ask the same of Topstep if Jx ever runs the friend's strategy
     there while also running his own streams.)
+
+## Funded Futures Network (#849)
+18. "May I run my own automated strategy (written by me) on Standard MAX 50K accounts through NinjaTrader? How many funded
+    accounts may one person hold? Is there a minimum-activity or inactivity rule? Do you accept residents of Malaysia?"

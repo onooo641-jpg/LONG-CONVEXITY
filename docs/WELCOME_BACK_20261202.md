@@ -7,6 +7,7 @@
 | + Topstep 1 × friend | about +$2.2K (PL4) | +$4.0K | about $0 | Topstep OK on the friend's strategy (Q1). Small because your anti-hedge filter skips its trades that run against your NY streams (about +$6K/yr alone) |
 | ~~+ DayTraders S2F / EOD own (#841, #836)~~ | — | | | **Closed by #847:** DayTraders' minimum-activity rule (4 days of $200+ per 30) keeps closing zero-edge accounts |
 | + TTP Prime 5 own (#837) | +$14.0K | +$17.8K | +$3.2K | You accept TTP's SC alert-list caveat (Q11). Re-priced with TTP's new $2,000 payout cap (from 2 Dec) |
+| + FFN 5 own (#849) | +$5.6K (at $89 promo) | +$4.9K | +$2.6K | FFN answers Q18 (bots, account limit, Malaysia) |
 | Plan E: Topstep 5 + Lucid 5, all the friend's | about $60K | | about $11K | Both firms OK the friend's strategy (Q1, Q3); friend not trading there |
 
 - Lower end = realistic limit fills (price trades through the order); upper end = touch fills.

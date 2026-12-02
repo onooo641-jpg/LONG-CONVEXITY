@@ -1432,3 +1432,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - The live engine places the limit order seconds after the confirming bar closes, and the forward log has matched the
   generator on every engine so far. The figure to watch in the practice runs is the gap between `valid_from` and the
   placement time in the journal: it must stay under about 30 seconds.
+
+## 2026-12-02 — #849 FFN: a small extra line for own streams (conditional)
+- Five FFN Standard MAX 50K accounts running #829's streams:
+  - $5.6K/yr at the 50%-off price of $89 (holdout $4.9K, cash $2.6K);
+  - $4.3K/yr at the $178 list price.
+- FFN's drawdown is judged at the session close (its rule articles), so wide zero-edge stops survive.
+- **Open (support Q18):** FFN's own bot policy for a strategy Jx wrote, the account limit, any activity rule, and a Rithmic
+  login inside NinjaTrader (CrossTrade).
