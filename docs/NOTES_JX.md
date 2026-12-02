@@ -1668,3 +1668,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - per the AI summary, five ban full automation (Leeloo, Savius, Hola Prime, The5ers, Apex);
   - Swiss Firmup allows algos but has no NinjaTrader (dxFeed platforms only), so our bot cannot connect.
   - **All six dropped** (third-party; consistent with our own leans). Q25 is no longer needed.
+
+## 2026-12-02 — TTP closed: site blocked in Malaysia
+- Jx: thetradingpit.com cannot be opened from Malaysia without a VPN. TTP is on the SC Investor Alert List; reaching
+  it via VPN would be geoblock circumvention (CLAUDE.md) and breaks TTP's own IP/VPN policy. **TTP dropped** (register
+  `malaysia_access` → unknown; the gate now fails it).
+- Remaining: Lucid and Topstep (passed); Finotive and IQ Capital (waiting on commission only).

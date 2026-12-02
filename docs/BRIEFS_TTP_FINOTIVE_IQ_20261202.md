@@ -3,7 +3,10 @@
 All three are for **your own 5 strategies (#829)**, run by your bot on your own PC through NinjaTrader (CrossTrade).
 Sources are each firm's own pages unless marked third-party.
 
-## The Trading Pit: Futures Prime 50K (#837)
+## The Trading Pit: Futures Prime 50K (#837) — CLOSED 2026-12-02
+**Jx: the site cannot be opened from Malaysia without a VPN.** Using a VPN would get around a Malaysian block
+(TTP is on the SC Investor Alert List) and breaks TTP's own IP/VPN policy, so TTP is out. Kept below for reference.
+
 - **Cost:** $99 per evaluation, reset $79, no activation fee (promo price).
 - **Rules:**
   - $3,000 target; $2,000 drawdown on end-of-day closed balance, which locks at the start balance;
