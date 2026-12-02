@@ -1,0 +1,33 @@
+A. Friend's strategy, risk per trade (his stops/targets unchanged), one account
+
+  Topstep  $  500 | SEAR $    364/yr cash $ 2,507 | VALI $    478/yr cash $ 2,315 | HOLD $  4,044/yr cash $ 1,084
+  Topstep  $  700 | SEAR $  1,013/yr cash $ 3,150 | VALI $  2,574/yr cash $ 2,457 | HOLD $  3,125/yr cash $ 2,517
+  Topstep  $  900 | SEAR $  1,205/yr cash $ 3,297 | VALI $  4,622/yr cash $ 2,143 | HOLD $  7,317/yr cash $   937
+  Topstep  $1,100 | SEAR $  1,746/yr cash $ 2,331 | VALI $  5,463/yr cash $ 3,280 | HOLD $ 12,389/yr cash $ 1,235
+  Topstep  $1,300 | SEAR $  2,059/yr cash $ 2,305 | VALI $  5,037/yr cash $ 3,009 | HOLD $ 11,369/yr cash $ 1,580
+  -> Topstep: pick $1300 on VALIDATE; ADOPT (HOLDOUT $11,369 vs $7,317; SEARCH $2,059 vs $1,205)
+
+  Lucid    $  500 | SEAR $    230/yr cash $ 1,567 | VALI $  1,198/yr cash $ 1,763 | HOLD $  3,965/yr cash $   722
+  Lucid    $  700 | SEAR $  1,549/yr cash $ 1,927 | VALI $  2,992/yr cash $ 1,682 | HOLD $  5,583/yr cash $ 1,764
+  Lucid    $  900 | SEAR $  1,661/yr cash $ 3,524 | VALI $  4,884/yr cash $ 1,282 | HOLD $  6,494/yr cash $ 1,203
+  Lucid    $1,100 | SEAR $  2,817/yr cash $ 3,284 | VALI $  5,640/yr cash $ 1,764 | HOLD $  8,179/yr cash $ 1,203
+  Lucid    $1,300 | SEAR $  5,898/yr cash $ 2,162 | VALI $  8,786/yr cash $ 1,684 | HOLD $ 15,479/yr cash $ 1,123
+  -> Lucid: pick $1300 on VALIDATE; ADOPT (HOLDOUT $15,479 vs $6,494; SEARCH $5,898 vs $1,661)
+
+B. Own streams: target R x range minutes, Lucid account per stream
+
+  NQ:ASIA current 1.25R/30m: SEAR $    684 | VALI $  2,739 | HOLD $  1,277
+     SEARCH pick 1.5R/30m: SEAR $  1,076 | VALI $  4,117 | HOLD $    289 -> keep current
+     [info] best 3 on HOLDOUT (not selectable): 2.0R/60m $4,938; 1.5R/15m $4,278; 1.5R/60m $3,062
+  NQ:LONDON current 1.25R/30m: SEAR $    610 | VALI $  5,674 | HOLD $   -406
+     SEARCH pick 1.5R/30m: SEAR $  1,181 | VALI $  5,035 | HOLD $  1,180 -> keep current
+     [info] best 3 on HOLDOUT (not selectable): 1.0R/60m $1,718; 2.0R/30m $1,709; 1.0R/15m $1,658
+  NQ:NY current 1.25R/15m: SEAR $    409 | VALI $  5,307 | HOLD $  5,952
+     SEARCH pick 1.25R/15m: SEAR $    409 | VALI $  5,307 | HOLD $  5,952 -> keep current
+     [info] best 3 on HOLDOUT (not selectable): 2.0R/15m $7,169; 1.5R/15m $6,655; 1.0R/15m $5,963
+  ES:NY current 1.25R/15m: SEAR $  3,314 | VALI $  3,023 | HOLD $  5,648
+     SEARCH pick 1.25R/15m: SEAR $  3,314 | VALI $  3,023 | HOLD $  5,648 -> keep current
+     [info] best 3 on HOLDOUT (not selectable): 1.25R/15m $5,648; 1.5R/15m $5,524; 2.0R/15m $5,349
+  ES:LONDON current 1.25R/30m: SEAR $  1,341 | VALI $   -315 | HOLD $  1,960
+     SEARCH pick 2.0R/30m: SEAR $  1,811 | VALI $   -988 | HOLD $  2,557 -> keep current
+     [info] best 3 on HOLDOUT (not selectable): 1.0R/30m $3,175; 2.0R/30m $2,557; 1.25R/30m $1,960

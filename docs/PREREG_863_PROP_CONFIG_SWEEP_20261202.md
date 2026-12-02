@@ -28,3 +28,15 @@ One account per stream; $/yr per account.
 **Knowable at decision:** configs are fixed before each window; nothing uses later outcomes.
 
 **Output:** `docs/jx_runs/prop_config_863_20261202.txt`; re-run once and confirm identical.
+
+## Addendum A (2026-12-02, written AFTER the first results; robustness checks, not new selection)
+The first run picked **$1,300 for the friend at both firms (ADOPT by the rule)**. Before any figure is used:
+1. **Lucid contract limits:** `M.PRODUCTS['Lucid']` lacks the funded scaling plan (#842: 20/30/40 micros below $1,000
+   / $2,000 / above). Re-run Lucid with `funded_ladder` as in `lucid_live_843.RULES`.
+2. **Grid edge:** $1,300 was the top of the grid. Information rows at $1,500, $1,700 and $2,000 show whether the curve
+   keeps rising (a warning sign of a sizing artefact) or turns. No re-selection from them.
+3. **Coin flip and worst dip** (`M.single`, 200 runs, seed 1) at $900 and $1,300, full 2016–26, one account per firm.
+4. **Contract caps:** share of trades whose size hits the firm's cap at $1,300.
+
+The ADOPT stands only if, with item 1 applied, Lucid's $1,300 still beats $900 on SEARCH and HOLDOUT, and the
+$1,300 coin flip is not below the $900 coin flip.
