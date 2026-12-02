@@ -83,3 +83,50 @@ uv run python -m scripts.pumpfun_859_20261202 | tee docs/jx_runs/pumpfun_859_202
 - **Fix before data (2026-12-02 06:41 UTC, epoch 1796193681):** the first collector run listed coins with Pump.fun's
   `complete=false` filter, which hides coins that already graduated: selection by outcome. That run was cancelled and the
   filter removed. **Only coins with `sampled_at` ≥ 1796193681 are analysed.**
+
+## Addendum C (2026-12-02, before any trade data is read): fee source and exact scoring
+**Fee (verified on chain).** Live Pump.fun `TradeEvent`s decoded from public RPC on 2026-12-02: `fee_basis_points` 95
+(protocol) + `creator_fee_basis_points` 30 = **1.25% per side** on low-cap coins. Matches third-party guides.
+Pump.fun's docs (`pump-fun/pump-public-docs`, `docs/BLOCK0_TAX.md`) add a **"block 0 tax"**, live since 27 Nov. It is an
+extra protocol fee on creation-slot trades by anyone but the creator. The rate is **0 today**, "we will announce before it
+is turned on". That is a stated platform risk for creation-slot sniping and is reported with the result. The 1.25% is
+charged on top of GeckoTerminal's SOL amounts (conservative if GeckoTerminal already nets it). A fee-0 line is reported
+for sensitivity only.
+
+**Scoring, one bot trade of 0.1 SOL per coin per bucket.**
+- **Times:**
+  - t0 = Pump.fun `created_timestamp`.
+  - Creation slot = the block of the earliest trade, if that trade is ≤ 2 s after t0; otherwise the coin is flagged.
+  - Price of a trade = its SOL ÷ its tokens.
+- **Entry price:**
+  - **10 s bucket:** the volume-weighted price of non-creator buys after the creation slot and at or before t0 + 10 s.
+    If there are none, the price of the last trade at or before t0 + 10 s. Entry time = t0 + 10 s.
+  - **60 s bucket:** the same with t0 + 60 s, using buys after the creation slot.
+  - **Creation-slot bucket:** the volume-weighted price of non-creator buys in the creation slot. If none, the
+    creator's buy price.
+  - **Own impact** (constant-product virtual reserves, k = 30 SOL × 1.073 B tokens): 0.1 ÷ √(price × k), added on entry
+    and on exit.
+- **Exit:** walk the trades after entry time.
+  - The first trade with price ≥ 2 × entry (TP), price ≤ 0.5 × entry (stop), or time ≥ entry + 30 min triggers the exit.
+  - The fill is the price of the next trade after the trigger (the trigger's own price if none follows).
+  - If no trigger is hit, the position is marked at the last trade.
+- **Net per trade:**
+  - tokens = 0.1 × (1 − 1.25%) ÷ (entry × (1 + impact));
+  - proceeds = tokens × exit × (1 − impact) × (1 − 1.25%);
+  - net = proceeds − 0.1 − 2 × 0.0015 SOL (Jito 0.001 + priority 0.0005 per transaction).
+  - Return = net ÷ 0.1.
+- **Filters (all inputs in or before the creation slot; used for the 10 s and 60 s buckets):**
+  - creator's creation-slot tokens ÷ 1 B > 10%;
+  - ≥ 3 distinct non-creator wallets buying in the creation slot;
+  - creator has > 5 earlier coins with t0 in the prior 7 days **within our sample**. Our sample sees only part of all
+    coins, so this filter is under-detected; this is stated.
+  - For the creation-slot bucket the filters are not knowable at entry, so it is reported unfiltered only.
+- **Kill tests (filtered 10 s bucket):**
+  - mean return ≤ −10% with a 2,000-resample bootstrap (seed 1, over coins) 95% upper bound < 0; or
+  - TP hit rate < 2%.
+- **Busy coins** (GeckoTerminal returned 300 trades): use the `rpc_early` record if present. From the chain, buy SOL =
+  −(signer SOL change) − transaction fee, tokens = token change. Otherwise apply Addendum B's two-way handling.
+- **Information only:**
+  - Q1 wallet P&L inside the 40-min windows: wallets that sold ≥ 99% of what they bought in a coin. Report share
+    positive, median, top-1% share.
+  - P&L of the most active early wallets (≥ 20 buys within 10 s of creation): do existing sniper bots win?
