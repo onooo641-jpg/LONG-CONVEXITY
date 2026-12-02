@@ -47,3 +47,19 @@ Anything else is reported as information.
 ```
 uv run python -m scripts.pumpfun_859_20261202 | tee docs/jx_runs/pumpfun_859_20261202.txt
 ```
+
+## Addendum A (2026-12-02, before any data): Stage 1 pilot from the blockchain (Dune key declined)
+- **Data:** Solana public RPC (api.mainnet-beta.solana.com, allowed by this environment).
+  - `getSignaturesForAddress(mint)` + `getTransaction` per coin. Trades parsed from the signer's SOL change and token
+    balance change; the first transaction is the coin's creation.
+  - Coins sampled forward: every 2 hours the 100 newest coins from Pump.fun's public coin list (fields: mint, created
+    time, creator). Each coin is read once it is ≥ 24 h old.
+  - Coins are taken by creation time only, never by outcome.
+- **Sample:** the first 600 sampled coins with complete trade histories. Expect about 3–5 days of collection.
+- **Stage 1 is KILL-ONLY** (CLAUDE.md staged tests). KILL the idea if, for the filtered first-10-s rule:
+  - mean net P&L per trade ≤ −10% with a 95% bootstrap upper bound < 0; or
+  - fewer than 2% of filtered trades ever reach +100%.
+  It can never pass at Stage 1. A pass needs the full 3-month test (main rule above), which needs Dune or a long
+  forward collection.
+- Question 1 (share of wallets that profit) is reported descriptively on the same sample.
+- Pump.fun's fee is read from its own pages before the run and recorded with the source.
