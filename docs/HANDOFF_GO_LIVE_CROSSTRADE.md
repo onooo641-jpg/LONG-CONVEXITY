@@ -282,6 +282,15 @@ and run things there. This file carries the context between them.
 - The calendar comes from the Federal Reserve's own page (fetch job `ufomc`); re-run it once a year. Tested in
   `tests/test_news.py`.
 - Measured exposure without it: about 2 friend trades a year at full size across 14:00.
+- **All high-impact US releases (added 2026-12-02, for Finotive funded accounts and as a margin elsewhere):**
+  - `data/public/news_calendar.json` holds every high-impact USD release (CPI, NFP, retail sales and so on). It comes
+    from the public ForexFactory weekly feed (third-party), refreshed daily by the radar workflow (job `unewscal`).
+  - Give the bot both files: `BRIDGE_NEWS_FILE=data\public\fomc_calendar.json,data\public\news_calendar.json`.
+  - Window per firm:
+    - Topstep keeps 5 / 1 (default);
+    - Finotive needs no orders 2 minutes either side of a release on funded accounts, so set
+      `BRIDGE_NEWS_BEFORE_MIN=3` and `BRIDGE_NEWS_AFTER_MIN=3`.
+  - Resting stop and target orders can still fill inside the window. Finotive removes profit made there (losses stay).
 
 ## Launch scripts (added 2026-12-02; not tested on Windows here)
 - **Lucid own streams:** `scripts\own829_dryrun.ps1 -Session NY|LONDON|ASIA -Account <name> [-Funded] [-Live]`. Dry run by

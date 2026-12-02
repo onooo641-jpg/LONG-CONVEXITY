@@ -230,7 +230,9 @@ REGISTER["Finotive 1-Step 50K (own streams #860)"] = {
     "activity_inactivity": ("modelled", FIN + "16", "Account ends after 15 straight calendar days without trading."),
     "trading_hours_flat": ("ok", FIN + "50", "Auto-flat 15:55 CT; the streams are intraday."),
     "news_rules": ("risk", FIN + "28", "Funded: no orders 2 min either side of high-impact news; profit inside the window "
-        "removed. Bot blackout must cover all high-impact releases, not only FOMC. Not modelled."),
+        "removed. Bot blackout now reads all high-impact USD releases (bridge/news.py + fetch job unewscal, daily with the "
+        "radar); set BRIDGE_NEWS_BEFORE_MIN/AFTER_MIN=3/3. Resting stop/target orders can still trigger inside the window "
+        "(profit there is removed). Not modelled."),
     "hold_time_microscalping_hft": ("ok", FIN + "55", "<= 50% of profit from trades under 30 s; ORB trades hold minutes."),
     "copy_trading_limits": ("ok", FIN + "30", "Copying between accounts Jx solely owns is allowed, incl. other prop firms."),
     "device_ip_vps": ("ok", FIN + "56", "No device sharing between traders; avoid VPN/IP changes."),

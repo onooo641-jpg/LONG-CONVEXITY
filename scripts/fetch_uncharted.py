@@ -6656,6 +6656,39 @@ def job_ufomc():
     print(f"  fomc: status {st}, {len(meetings)} meetings parsed", flush=True)
 
 
+def job_unewscal():
+    """High-impact USD economic releases for the bot's news blackout (Finotive funded: no orders 2 min either side of
+    high-impact news; Topstep: no full-size entry into major news). Source: the public ForexFactory weekly calendar
+    feed (the de-facto 'high impact' list prop firms refer to; third-party). Merges into data/public/news_calendar.json
+    so past and future weeks accumulate: {"events": [{"time_utc", "title", "country", "impact"}]}."""
+    path = OUT / "news_calendar.json"
+    old = json.loads(path.read_text()) if path.exists() else {"events": []}
+    seen = {(e["time_utc"], e["title"]) for e in old["events"]}
+    added = 0
+    for url in ("https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+                "https://nfs.faireconomy.media/ff_calendar_nextweek.json"):
+        st, d = req(url, None, 60, {"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+        rows = d if isinstance(d, list) else []
+        print(f"  {url}: status {st}, {len(rows)} rows", flush=True)
+        for r in rows:
+            try:
+                t = pd.Timestamp(r["date"]).tz_convert("UTC")
+            except Exception:  # noqa: BLE001  (all-day / tentative items have no clock time)
+                continue
+            e = {"time_utc": t.isoformat(), "title": r.get("title", ""), "country": r.get("country", ""),
+                 "impact": r.get("impact", "")}
+            if (e["time_utc"], e["title"]) not in seen:
+                seen.add((e["time_utc"], e["title"]))
+                old["events"].append(e)
+                added += 1
+        time.sleep(2)
+    old["events"].sort(key=lambda e: e["time_utc"])
+    old["source"] = "nfs.faireconomy.media (ForexFactory weekly feed, third-party)"
+    path.write_text(json.dumps(old, indent=0))
+    high = sum(1 for e in old["events"] if e["impact"] == "High" and e["country"] == "USD")
+    print(f"  news_calendar.json: +{added} events, {len(old['events'])} total, {high} high-impact USD", flush=True)
+
+
 def job_upumpprobe():
     """Pump.fun data probe (search gate G6 for the memecoin early-buyer measurement, Jx 2026-12-02): does the public
     frontend API serve (a) a deep enough list of new coins, both graduated and not, and (b) each coin's full trade list

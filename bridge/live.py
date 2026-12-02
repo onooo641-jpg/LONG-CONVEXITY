@@ -533,7 +533,8 @@ class LiveEngine:
             if key not in self._news_noted:
                 self._news_noted.add(key)
                 self.journal.write("blocked_news", key=key, event=ev.isoformat(),
-                                   why="scheduled major news (FOMC): no new entry from 5 min before to 1 min after")
+                                   why=f"scheduled major news: no new entry from {self.cfg.news_before_min} min before "
+                                       f"to {self.cfg.news_after_min} min after")
             return Decision(BLOCKED, f"news blackout around {ev.isoformat()}")
 
         if self.hedge is not None:
@@ -616,7 +617,7 @@ class LiveEngine:
                 self._news = []
                 self.journal.write("news_file_error", error=str(exc), why="news blackout off for this run")
         from .news import in_blackout
-        return in_blackout(now, self._news)
+        return in_blackout(now, self._news, self.cfg.news_before_min, self.cfg.news_after_min)
 
     def hedge_check(self, row, key: str, now: pd.Timestamp) -> Decision | None:
         """Claim this direction for our market, or refuse the entry.

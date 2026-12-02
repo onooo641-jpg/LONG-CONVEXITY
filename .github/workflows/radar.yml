@@ -35,12 +35,16 @@ jobs:
         run: |
           mkdir -p docs/jx_runs
           uv run python scripts/radar.py 2>&1 | tee "docs/jx_runs/radar_${{ github.run_id }}.txt"
+      - name: News calendar for the bot's blackout (high-impact USD releases)
+        continue-on-error: true
+        run: uv run python scripts/fetch_public.py unewscal
       - name: Commit
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/radar docs/jx_runs
+          git add data/public/news_calendar.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "radar: run ${{ github.run_id }}"
           for i in 1 2 3 4 5; do

@@ -2820,6 +2820,16 @@ def job_uprop6pages():
 
 JOBS["uprop6pages"] = job_uprop6pages
 
+def job_unewscal():
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from fetch_uncharted import job_unewscal as _j
+    _j()
+
+
+JOBS["unewscal"] = job_unewscal
+
+
 
 
 def job_ulucidterms():

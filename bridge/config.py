@@ -136,6 +136,10 @@ class Config:
     hedge_registry: str | None = None
     #: FOMC calendar JSON (fetch job ufomc) for the news blackout (bridge/news.py). None = off.
     news_file: str | None = None
+    #: Blackout window around each event, minutes. Topstep: 5 before / 1 after (FOMC). Finotive funded: 2 / 2 on every
+    #: high-impact release (help article 28); use 3 / 3 there to leave a margin for clock and fill delays.
+    news_before_min: int = 5
+    news_after_min: int = 1
     #: Which broker connector (BROKERS). Topstep stays the default.
     broker: str = "topstepx"
     #: Broker-side account name for connectors that address accounts by name (CrossTrade / NinjaTrader).
@@ -232,6 +236,8 @@ class Config:
             market=market,
             hedge_registry=_env("BRIDGE_HEDGE_REGISTRY", None),
             news_file=_env("BRIDGE_NEWS_FILE", None),
+            news_before_min=int(_env("BRIDGE_NEWS_BEFORE_MIN", "5")),
+            news_after_min=int(_env("BRIDGE_NEWS_AFTER_MIN", "1")),
             broker=broker,
             account_name=_env("CROSSTRADE_ACCOUNT") if ct else None,
             instrument=instrument,
