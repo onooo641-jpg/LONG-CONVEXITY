@@ -25,6 +25,7 @@ CATEGORIES = (
 LUCID = "support.lucidtrading.com/en/articles/"
 TTP = "support.thetradingpit.com/en/articles/"
 TS = "help.topstep.com/en/articles/"
+DT = "daytraders.com/help/articles/"
 
 REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     # ------------------------------------------------------------------ LucidFlex 50K, Jx's own streams (#829)
@@ -149,6 +150,36 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "copy_trading_limits": ("ok", TS + "10296582", "Own accounts only."),
         "device_ip_vps": ("ok", TS + "8284116", "Own device for API bots."),
         "stacking_gambling_rolling": ("risk", TS + "10305426", "Account Stacking clause; recycling after busts (Q2)."),
+    },
+    # ------------------------------------------------------------------ DayTraders EOD 50K, the friend's strategy
+    "DayTraders EOD 50K (friend's strategy)": {
+        "malaysia_access": ("ok", DT + "17704103", "Malaysia not on DayTraders' restricted list (PROP_VERIFY 2026-11-22)."),
+        "bots_own_strategy": ("ok", DT + "17704087", "Bots, scripts, copiers across own accounts and other firms allowed; "
+                              "VPS allowed; HFT banned."),
+        "coordination_other_people": ("ok", DT + "17704087", "Only 'trading for other people / copying into accounts that "
+                                      "aren't yours' is banned; no same-strategy clause (unlike Topstep)."),
+        "hedging_cross_account_firm_user": ("modelled", DT + "17704076", "No opposite positions across own accounts or "
+                                            "coordinated with others; the friend's copies trade the same direction."),
+        "account_caps": ("modelled", DT + "17704126", "5 EOD Pro within 15 simulated funded; one login per household."),
+        "purchase_limits_availability": ("ok", DT + "17704126", "Evaluations unlimited."),
+        "fees_price_reset_activation": ("risk", DT + "17704104", "Price not on help pages: $99 sens / $105 Jx checkout "
+                                        "(PJ1); no resets (rebuy); $5 activation; Pro Monthly rebills $5 (1-day rule)."),
+        "commission": ("modelled", DT + "17704134", "MNQ/MES $1.02 round turn (model $1.24: conservative; #857 uses $1.02)."),
+        "eval_target_drawdown": ("modelled", DT + "17684746", "$3,000; $2,000 EOD trailing, breach intraday."),
+        "eval_consistency_min_days_time_limit": ("modelled", DT + "17684741", "50%; 2 QDays; no time limit."),
+        "daily_loss_limit": ("modelled", DT + "17684742", "$1,250 soft pause: per-trade cap."),
+        "funded_drawdown_lock": ("modelled", DT + "17684746", "Stops at starting balance."),
+        "payout_rules": ("modelled", DT + "17684739", "8 QDays >= $200, 30% per cycle, balance >= $52,600, $52,000 kept, "
+                         "max $2,000, 100% split."),
+        "scaling_plan_contract_caps": ("modelled", DT + "17704092", "10 minis / 100 micros, no scaling."),
+        "move_to_live_or_callup": ("risk", DT + "17697925", "Discretionary (~1% of traders); sim accounts close."),
+        "activity_inactivity": ("modelled", DT + "17704072", "Lifetime 4 / Monthly 1 qualifying days per 30 (#847)."),
+        "trading_hours_flat": ("ok", DT + "17704089", "Overnight allowed; the friend's model is flat by 3:30 PM ET."),
+        "news_rules": ("ok", DT + "17704089", "No news restriction found on DayTraders' pages."),
+        "hold_time_microscalping_hft": ("ok", DT + "17704074", "HFT only (milliseconds, order spam)."),
+        "copy_trading_limits": ("ok", DT + "17704087", "Copiers across own accounts allowed."),
+        "device_ip_vps": ("ok", DT + "17704093", "One login per household; VPN/VPS allowed."),
+        "stacking_gambling_rolling": ("ok", DT + "17704085", "Martingale banned; fixed $900 risk."),
     },
 }
 
