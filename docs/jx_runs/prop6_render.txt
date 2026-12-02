@@ -1,0 +1,85 @@
+rulebook items: 0
+https://iqcapital.io/futures: 200, text 5666
+https://iqcapital.io/pricing: 200, text 11385
+https://iqcapital.io/terms-of-use: 200, text 20475
+https://help.finotivefutures.com/en: 200, text 705
+https://finotivefutures.com/: 200, text 8332
+https://help.finotivefutures.com/en/collections/1-getting-started: 200, text 633
+https://help.finotivefutures.com/en/collections/2-fees-payments-and-payout-methods: 200, text 253
+https://help.finotivefutures.com/en/collections/3-1-step-challenge: 200, text 731
+https://help.finotivefutures.com/en/collections/4-instant-account: 200, text 597
+https://help.finotivefutures.com/en/collections/5-trading-rules-and-guidelines: 200, text 386
+https://help.finotivefutures.com/en/collections/6-payout-information: 200, text 250
+https://help.finotivefutures.com/en/collections/7-path-to-live: 200, text 499
+   https://help.finotivefutures.com/en/articles/1-what-is-finotive-futures: 200, text 744
+   https://help.finotivefutures.com/en/articles/10-permitted-times-to-trade: 200, text 768
+   https://help.finotivefutures.com/en/articles/11-affiliate-program: 200, text 536
+   https://help.finotivefutures.com/en/articles/12-how-long-does-it-take-to-get-my-funded-account: 200, text 568
+   https://help.finotivefutures.com/en/articles/13-maximum-number-of-accounts: 200, text 608
+   https://help.finotivefutures.com/en/articles/14-supported-platforms: 200, text 431
+   https://help.finotivefutures.com/en/articles/16-simulated-account-fees: 200, text 540
+   https://help.finotivefutures.com/en/articles/17-accepted-payment-options-checkout: 200, text 924
+   https://help.finotivefutures.com/en/articles/18-payout-methods-withdrawal: 200, text 504
+   https://help.finotivefutures.com/en/articles/19-1-step-challenge-complete-guide: 200, text 5240
+   https://help.finotivefutures.com/en/articles/2-how-do-futures-prop-accounts-work: 200, text 744
+   https://help.finotivefutures.com/en/articles/20-what-is-the-profit-target: 200, text 505
+   https://help.finotivefutures.com/en/articles/21-what-is-daily-drawdown: 200, text 562
+   https://help.finotivefutures.com/en/articles/22-what-is-max-drawdown-eod-drawdown: 200, text 916
+   https://help.finotivefutures.com/en/articles/23-what-is-the-contract-limit: 200, text 486
+   https://help.finotivefutures.com/en/articles/24-what-is-the-profit-buffer: 200, text 1842
+   https://help.finotivefutures.com/en/articles/25-what-is-the-minimum-profit-goal: 200, text 525
+   https://help.finotivefutures.com/en/articles/26-what-is-the-consistency-rule: 200, text 659
+   https://help.finotivefutures.com/en/articles/27-what-are-minimum-profitable-days: 200, text 479
+   https://help.finotivefutures.com/en/articles/28-is-news-trading-allowed: 200, text 611
+   https://help.finotivefutures.com/en/articles/29-is-automated-trading-allowed: 200, text 655
+   https://help.finotivefutures.com/en/articles/3-how-many-types-of-accounts-do-you-offer: 200, text 396
+   https://help.finotivefutures.com/en/articles/30-is-copy-trading-allowed: 200, text 1059
+   https://help.finotivefutures.com/en/articles/31-what-are-the-prohibited-trading-strategies: 200, text 587
+   https://help.finotivefutures.com/en/articles/32-is-there-a-time-limit-to-pass-the-1-step-challenge: 200, text 316
+   https://help.finotivefutures.com/en/articles/33-what-changes-when-i-move-from-evaluation-to-funded: 200, text 1036
+   https://help.finotivefutures.com/en/articles/34-what-is-the-maximum-profit-per-day-in-funded-accounts: 200, text 668
+   https://help.finotivefutures.com/en/articles/35-can-i-reset-my-1-step-challenge-account: 200, text 694
+   https://help.finotivefutures.com/en/articles/36-instant-account-complete-guide: 200, text 2831
+   https://help.finotivefutures.com/en/articles/37-what-is-the-payout-milestone: 200, text 471
+   https://help.finotivefutures.com/en/articles/38-what-is-daily-drawdown-soft-breach: 200, text 525
+   https://help.finotivefutures.com/en/articles/39-what-is-max-drawdown-intraday-trailing-hard-breach: 200, text 2070
+   https://help.finotivefutures.com/en/articles/4-what-is-the-difference-between-the-1-step-challenge-and-instant-account: 200, text 963
+   https://help.finotivefutures.com/en/articles/40-what-is-the-contract-limit: 200, text 425
+   https://help.finotivefutures.com/en/articles/41-what-is-the-consistency-rule: 200, text 528
+   https://help.finotivefutures.com/en/articles/42-what-are-minimum-profitable-days: 200, text 440
+   https://help.finotivefutures.com/en/articles/43-is-news-trading-allowed: 200, text 525
+   https://help.finotivefutures.com/en/articles/44-is-automated-trading-allowed: 200, text 620
+   https://help.finotivefutures.com/en/articles/45-is-copy-trading-allowed: 200, text 1044
+   https://help.finotivefutures.com/en/articles/46-what-are-the-prohibited-trading-strategies: 200, text 586
+   https://help.finotivefutures.com/en/articles/47-what-is-the-maximum-profit-per-day-on-my-instant-account: 200, text 671
+   https://help.finotivefutures.com/en/articles/48-can-i-reset-my-instant-account: 200, text 448
+   https://help.finotivefutures.com/en/articles/49-is-news-trading-allowed: 200, text 677
+   https://help.finotivefutures.com/en/articles/5-is-this-real-money: 200, text 620
+   https://help.finotivefutures.com/en/articles/50-is-overnight-or-weekend-holding-allowed: 200, text 521
+   https://help.finotivefutures.com/en/articles/51-is-hedging-allowed: 200, text 1187
+   https://help.finotivefutures.com/en/articles/52-is-automated-trading-allowed: 200, text 1189
+   https://help.finotivefutures.com/en/articles/53-is-copy-trading-allowed: 200, text 1055
+   https://help.finotivefutures.com/en/articles/54-are-martingale-strategies-allowed: 200, text 851
+   https://help.finotivefutures.com/en/articles/55-is-microscalping-allowed: 200, text 1016
+   https://help.finotivefutures.com/en/articles/56-prohibited-trading-strategies: 200, text 7705
+   https://help.finotivefutures.com/en/articles/57-how-payouts-work: 200, text 3232
+   https://help.finotivefutures.com/en/articles/58-what-are-the-payout-caps: 200, text 1285
+   https://help.finotivefutures.com/en/articles/59-kyc-aml-and-tax: 200, text 1272
+   https://help.finotivefutures.com/en/articles/6-how-do-i-create-an-account: 200, text 741
+   https://help.finotivefutures.com/en/articles/60-what-happens-if-i-trade-after-requesting-a-payout: 200, text 723
+   https://help.finotivefutures.com/en/articles/61-what-is-finotive-futures-live-program: 200, text 1274
+   https://help.finotivefutures.com/en/articles/62-how-do-i-qualify-for-a-live-account: 200, text 817
+   https://help.finotivefutures.com/en/articles/63-what-does-a-transition-to-live-look-like: 200, text 894
+   https://help.finotivefutures.com/en/articles/64-are-there-any-consistency-rules-at-live: 200, text 369
+   https://help.finotivefutures.com/en/articles/65-what-is-the-live-bonus: 200, text 1176
+   https://help.finotivefutures.com/en/articles/66-what-is-the-difference-between-a-bonus-and-a-payout: 200, text 391
+   https://help.finotivefutures.com/en/articles/67-what-are-the-conditions-for-a-payout-on-a-live-account: 200, text 1689
+   https://help.finotivefutures.com/en/articles/68-what-happens-after-i-blow-a-live-account: 200, text 471
+   https://help.finotivefutures.com/en/articles/69-what-is-a-live-account-scaling-plan: 200, text 3063
+   https://help.finotivefutures.com/en/articles/7-can-i-upgrade-or-switch-from-one-plan-to-another: 200, text 481
+   https://help.finotivefutures.com/en/articles/70-can-i-trade-from-iraq: 200, text 285
+   https://help.finotivefutures.com/en/articles/71-can-i-trade-from-syria: 200, text 257
+   https://help.finotivefutures.com/en/articles/8-restricted-countries-policy: 200, text 2567
+   https://help.finotivefutures.com/en/articles/9-futures-instrument-list: 200, text 2576
+   https://support.iqcapital.io/en/: 200, text 488
+wrote prop6_render.json.gz: 84 pages
