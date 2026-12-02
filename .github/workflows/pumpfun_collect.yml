@@ -22,12 +22,19 @@ jobs:
         with:
           fetch-depth: 0
           ref: claude/ict-trading-resources-ugh07b
-      - run: python3 tools/pumpfun/collect.py loop --hours 5.5
-      - name: Commit
-        if: always()
+      - name: Collect in 30-minute chunks, committing after each
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for chunk in $(seq 1 11); do
+            python3 tools/pumpfun/collect.py loop --hours 0.5 || true
+            git add data/pumpfun || true
+            git commit -q -m "pumpfun collect (run ${{ github.run_id }}, chunk $chunk)" || continue
+            for i in 1 2 3 4; do git pull --rebase -X theirs origin claude/ict-trading-resources-ugh07b && git push origin HEAD:claude/ict-trading-resources-ugh07b && break; sleep $((i*5)); done
+          done
+      - name: Final commit
+        if: always()
+        run: |
           git add data/pumpfun || true
-          git commit -m "pumpfun collect (run ${{ github.run_id }})" || exit 0
+          git commit -m "pumpfun collect (run ${{ github.run_id }}, final)" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs origin claude/ict-trading-resources-ugh07b && git push origin HEAD:claude/ict-trading-resources-ugh07b && break; sleep $((i*5)); done
