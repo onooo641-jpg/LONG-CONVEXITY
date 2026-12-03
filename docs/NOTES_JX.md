@@ -1850,3 +1850,18 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - The merge's EARLY figures now run 4 at a time (identical to serial, checked).
   - Verdict expected about 05:30 UTC instead of 13:00.
 - **#820:** no new session since 00:48 (114 of 150). **wick529 and radar:** nothing new since 02:30.
+
+## 2026-12-03 06:25 UTC check-in
+- **#868 done.**
+  - Registered PASS: W (target 0.5R, max stop 60, lookback 6, penetration 2.0, confirm 45, buffer 0.5).
+  - HOLDOUT per account: Lucid $19,680, Topstep $19,185, vs $15,796 / $14,192 for his rules at 0.75R.
+  - Survives strict fills, a 1-minute-late entry and the coin flip (addendum J).
+  - Merge re-run identical; robustness re-run running. Ledger COMBO868.
+  - W, 868a and 868c are now paper variants in the forward log.
+- **#872** (second search around W, strict fills, extended grid) is pre-registered and running on Actions. Round 0 is
+  done (250/1,000).
+- **#820:** 126 of 150 orders.
+  - 1 bps margin is now **+0.72 bps** over 72 wins (was −1.30).
+  - 3/5/10 bps are still negative.
+  - Verdict at 150.
+- **forward_822:** 2 Dec already logged; 3 Dec comes after today's close.
