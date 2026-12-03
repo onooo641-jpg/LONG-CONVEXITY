@@ -104,6 +104,27 @@ def main():
                                       f"EARLY ${early_b[f]:,.0f}" for f in FIRMS))
     short = [r for r in res if all(r[2][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
     print(f"\nStep 1 shortlist (top 20 by 2021-23, at least the benchmark at both firms): {len(short)}")
+    # Addendum E: plateau check -- one-step neighbours among the evaluated combinations
+    bench_v = min(bench[f]["VALIDATE"] for f in FIRMS)
+
+    def neighbours(kw):
+        out = []
+        for _, kw2, ev2 in res:
+            diff = [k for k in SPACE if kw2[k] != kw[k]]
+            if len(diff) == 1:
+                k = diff[0]
+                if abs(SPACE[k].index(kw2[k]) - SPACE[k].index(kw[k])) == 1:
+                    out.append(min(ev2[f]["VALIDATE"] for f in FIRMS))
+        return out
+
+    flagged = []
+    for r in short:
+        nb = neighbours(r[1])
+        lone = bool(nb) and sum(nb) / len(nb) < bench_v
+        flagged.append((lone, r))
+        print(f"  plateau: {len(nb)} neighbours, mean ${(sum(nb) / len(nb)) if nb else float('nan'):,.0f} -> "
+              f"{'LONE PEAK' if lone else 'ok'} | {', '.join(f'{k}={v}' for k, v in r[1].items())}")
+    short = [r for lone, r in sorted(flagged, key=lambda x: (x[0], -x[1][0]))]
     vetted = []
     for s_, kw, ev in short:
         e = early(bars, kw)
