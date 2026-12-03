@@ -1,19 +1,23 @@
 # #868 combination search, one round on 20 runners x 4 processes (public repo: Actions minutes are free).
 # Same code and data as a local run; results land in data/combo868/ (one JSON per combination).
 name: combo868
+run-name: combo${{ inputs.search }} round ${{ inputs.round }}
 
 on:
   workflow_dispatch:
     inputs:
       round:
-        description: "round 1, 2 or 3 (needs every earlier result in data/combo868)"
+        description: "round 0-3 (needs every earlier result in data/combo<search>)"
         required: true
+      search:
+        description: "868 or 872"
+        default: "868"
 
 permissions:
   contents: write
 
 concurrency:
-  group: combo868
+  group: combo${{ inputs.search }}
   cancel-in-progress: false
 
 jobs:
@@ -33,18 +37,20 @@ jobs:
         run: |
           uv run python scripts/ingest.py | tail -2
           cp data/public/combo868_ci/ideas_orders_NQ.parquet data/processed/
-          mkdir -p data/cache/combo868 && cp data/combo868/combo_*.json data/cache/combo868/
+          S=${{ inputs.search }}
+          mkdir -p data/combo$S data/cache/combo$S && cp data/combo$S/combo_*.json data/cache/combo$S/ 2>/dev/null || true
       - name: Run
         run: |
           for p in 0 1 2 3; do
-            uv run python -u -m scripts.friend_combo_868_20261203 --chunk $(( ${{ matrix.shard }} * 4 + p ))/80 --round ${{ inputs.round }} &
+            uv run python -u -m scripts.friend_combo_${{ inputs.search }}_20261203 --chunk $(( ${{ matrix.shard }} * 4 + p ))/80 --round ${{ inputs.round }} &
           done
           wait
-          mkdir -p out && for f in data/cache/combo868/combo_*.json; do [ -e "data/combo868/$(basename $f)" ] || cp "$f" out/; done
+          S=${{ inputs.search }}
+          mkdir -p out && for f in data/cache/combo$S/combo_*.json; do [ -e "data/combo$S/$(basename $f)" ] || cp "$f" out/; done
           ls out | wc -l
       - uses: actions/upload-artifact@v4
         with:
-          name: combo868-r${{ inputs.round }}-s${{ matrix.shard }}
+          name: combo${{ inputs.search }}-r${{ inputs.round }}-s${{ matrix.shard }}
           path: out/
           if-no-files-found: ignore
 
@@ -56,18 +62,19 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          pattern: combo868-r${{ inputs.round }}-s*
+          pattern: combo${{ inputs.search }}-r${{ inputs.round }}-s*
           path: art
           merge-multiple: true
       - name: Commit
         run: |
-          cp art/combo_*.json data/combo868/
-          echo "results now: $(ls data/combo868 | wc -l)"
+          S=${{ inputs.search }}
+          mkdir -p data/combo$S && cp art/combo_*.json data/combo$S/
+          echo "results now: $(ls data/combo$S | wc -l)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/combo868
+          git add data/combo${{ inputs.search }}
           git diff --cached --quiet && exit 0
-          git commit -m "combo868: round ${{ inputs.round }} results (run ${{ github.run_id }})"
+          git commit -m "combo${{ inputs.search }}: round ${{ inputs.round }} results (run ${{ github.run_id }})"
           for i in 1 2 3 4 5 6; do
             git pull --rebase --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep $((i * 10))
