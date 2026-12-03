@@ -60,7 +60,9 @@ def main(argv=None) -> int:
 
     if not args.skip_fetch:
         start = before - dt.timedelta(days=2)
-        end = dt.datetime.now(dt.timezone.utc).date()
+        # Databento's CME licence lags real time (2026-12-03 run refused data after 2026-12-02 18:05 UTC): stop at
+        # yesterday 00:00 UTC; fetch_databento.py also clamps to the cutoff Databento names.
+        end = dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)
         if end > start:
             out = f"data/raw/NQ_v_0_1m_{start:%Y%m%d}_{end:%Y%m%d}.parquet"
             run(PY + ["scripts/fetch_databento.py", "--start", f"{start}",

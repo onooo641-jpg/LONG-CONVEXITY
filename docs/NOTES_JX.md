@@ -1805,3 +1805,20 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     and a smooth target sweep.
   - He wrote that the current window is at the 99th percentile and only new data could tell.
   - No "900 combinations" appears in his repo; the 900 there is the $900 risk.
+
+## 2026-12-03 02:30 UTC check-in
+- **#868 combination search:** 172 of 1,000 done.
+  - Plan changed twice before any result was read (addenda G and H, at Jx's request): the rest of 1–250 is drawn from
+    what #866/#867 showed in 2016–23.
+  - The search re-learns at 250, 500 and 750, then tests one-step neighbours of the top 10.
+  - 30% of every draw stays random. 2024–26 is never used for learning.
+  - ETA about 21:00 MYT.
+- **Monthly NQ update failed:** Databento's CME licence now refuses data from the last ~8–24 h (422
+  `dataset_unavailable_range`).
+  - Fix: `monthly_update.py` stops at yesterday.
+  - `fetch_databento.py` clamps to the cutoff Databento names (test added).
+  - Re-dispatched, so the 30 Nov signal check can run.
+- **wick529 dry run:** 3 Dec has 179 bids and 0 exits.
+- **#820:** 114 of 150 orders. Still losing at every margin (−1.3 to −12.1 bps).
+- **#871:** re-run identical.
+- **Radar rule pages:** 679 flagged, all sale banners or price text; no rule-category change for Lucid, Topstep or the friend's setup, so the register is unchanged.

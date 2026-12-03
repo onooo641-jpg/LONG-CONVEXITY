@@ -157,7 +157,16 @@ def main(argv=None) -> int:
         return 1
 
     print("  downloading ...")
-    df = normalise(client.timeseries.get_range(**req).to_df())
+    try:
+        df = normalise(client.timeseries.get_range(**req).to_df())
+    except Exception as exc:  # noqa: BLE001
+        # The CME licence only covers data older than a rolling cutoff; Databento names it in the error.
+        cut = licensed_end(str(exc))
+        if cut is None or cut <= args.start:
+            raise
+        print(f"  end {args.end} is past the licensed range; retrying with end {cut}")
+        args.end = req["end"] = cut
+        df = normalise(client.timeseries.get_range(**req).to_df())
     print(f"  {len(df):,} bars   {df.ts.min()} -> {df.ts.max()}")
     D.assert_clean(df)
 
@@ -177,6 +186,13 @@ def main(argv=None) -> int:
         # interactive case only.
         print("\nRotate this API key now: it was pasted into a chat transcript.")
     return 0
+
+
+def licensed_end(msg: str):
+    """From Databento's 422 dataset_unavailable_range message, the last whole day allowed (exclusive end date)."""
+    import re
+    m = re.search(r"end time before (\d{4}-\d{2}-\d{2})T", msg)
+    return m.group(1) if "dataset_unavailable_range" in msg and m else None
 
 
 if __name__ == "__main__":
