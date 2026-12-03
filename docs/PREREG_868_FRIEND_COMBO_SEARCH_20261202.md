@@ -40,3 +40,14 @@ whose SEARCH and VALIDATE are each ≥ the benchmark's at both firms.
 - For the top 3, the EARLY window (2010-06..2015-12) is also scored.
 - **A pass now also requires EARLY $/yr ≥ the benchmark's EARLY $/yr at both firms** (benchmark: Lucid −$245,
   Topstep −$715).
+
+## Addendum C (2026-12-03, Jx's decision, before any combination's result was read): focus on the 2021–26 regime
+Jx: "we should focus on the 2021–26 regime because that's what we're trading on; holding up in 2010–15 is a bonus."
+- **Selection:** rank by the minimum over both firms of VALIDATE (2021–23) $/yr only.
+- **Pass:** a top-3 combination whose HOLDOUT (2024–26) is ≥ 1.20 × the benchmark's at both firms, and whose VALIDATE
+  is ≥ the benchmark's at both firms.
+- **Information only (not pass conditions):** SEARCH (2016–20) and EARLY (2010–15). They are reported as the
+  robustness bonus.
+- Addendum B's EARLY condition and the original SEARCH condition are replaced by this.
+- Risk stated: choosing among 1,000 combinations on 3 years makes lucky winners likelier. The 20% holdout bar at both
+  firms is kept for that reason.

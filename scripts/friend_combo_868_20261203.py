@@ -50,7 +50,8 @@ def early(bars, kw):
 
 
 def score(ev):
-    return min(ev[f]["SEARCH"] + ev[f]["VALIDATE"] for f in FIRMS)
+    """Addendum C: the 2021-23 regime only."""
+    return min(ev[f]["VALIDATE"] for f in FIRMS)
 
 
 def all_combos():
@@ -100,8 +101,8 @@ def main():
     print("\nTop 3 (selected without the holdout), then HOLDOUT looked at once:")
     passed = []
     for s, kw, ev in res[:3]:
-        ok = all(ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] and ev[f]["SEARCH"] >= bench[f]["SEARCH"]
-                 and ev[f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)
+        ok = all(ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] and ev[f]["VALIDATE"] >= bench[f]["VALIDATE"]
+                 for f in FIRMS)   # addendum C: SEARCH is information only
         print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}")
         for f in FIRMS:
             print(f"     {f}: SEARCH ${ev[f]['SEARCH']:>7,.0f} VALIDATE ${ev[f]['VALIDATE']:>7,.0f} HOLDOUT ${ev[f]['HOLDOUT']:>7,.0f}"
@@ -109,7 +110,7 @@ def main():
         print(f"     -> {'PASS' if ok else 'fail'}", flush=True)
         if ok:
             passed.append(kw)
-    print("\nAddendum B: 2010-06..2015-12 (EARLY) for the benchmark and the top 3:")
+    print("\n2010-06..2015-12 (EARLY), information only (addendum C):")
     early_b = early(bars, {"target_r": 0.75})
     print(f"  benchmark EARLY: " + ", ".join(f"{f} ${early_b[f]:,.0f}/yr" for f in FIRMS))
     final = []
@@ -117,10 +118,7 @@ def main():
         e = early(bars, kw)
         ok_e = all(e[f] >= early_b[f] for f in FIRMS)
         print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}: " + ", ".join(f"{f} ${e[f]:,.0f}/yr" for f in FIRMS)
-              + f" -> {'ok' if ok_e else 'fails EARLY'}")
-        if kw in passed and ok_e:
-            final.append(kw)
-    passed = final
+              + f" -> [information only] {'holds' if ok_e else 'below benchmark'} in 2010-15")
     print(f"\nVERDICT #868: {'combination(s) beating the benchmark by >= 20% at both firms: ' + str(passed) if passed else 'no combination beats the original rules at 0.75R by the registered margin'}")
 
 
