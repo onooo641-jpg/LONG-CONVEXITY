@@ -135,3 +135,24 @@ Replaces addendum G's sampling plan. Selection and reporting (C–F) are unchang
   difference stops the CI path.
 - **Identity check result (round 1):** 56 combinations computed both locally and in CI. All 56 have the same `kw`,
   `phase` and `ev`. The CI path stands.
+
+## Addendum J (2026-12-03, after the verdict line, before any robustness figure): robustness of the passing combination
+The merge printed one registered PASS:
+- **W** = lookback 6, penetration 2.0, confirm 45, FVG 0.5, entry mid, buffer 0.5, target 0.5R, max risk 60.
+- **B** = the original rules at 0.75R.
+
+These checks can only kill W; they cannot add a new pass. Each runs on the executable book (`simulate` on
+`generate_orders`), $1,300 risk, both firms.
+
+| Check | Rule for W to survive |
+|---|---|
+| R1 exit fills "through" (target needs one tick beyond) | W ≥ B (B under the same stress) in VALIDATE and HOLDOUT at both firms |
+| R2 entry fills "through" | same |
+| R3 both "through" | same |
+| R4 entry 1 minute late (each order's `valid_from` + 1 min) | same |
+| R5 coin flip, full 2016–26, 200 runs, seed 1 | W real > coin-flip median at both firms |
+
+- **Kill rule:** W fails robustness if any of R1–R5 fails. Absolute $/yr is reported for every row.
+- **Information only:** the same checks for the next two held-out-pass rows of Jx's list (#2 and #3).
+
+Command: `uv run python -m scripts.robust_868_20261203 | tee docs/jx_runs/robust_868_20261203.txt`; re-run once.
