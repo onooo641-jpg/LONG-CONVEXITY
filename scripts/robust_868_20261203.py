@@ -47,22 +47,36 @@ def line(ev):
     return " | ".join(f"{f} " + " / ".join(f"${ev[f][w]:>7,.0f}" for w in WINS) for f in FIRMS)
 
 
+_BARS = None
+
+
+def _job(a):
+    name, key = a
+    kw = {"B": B, "W": W}.get(key) or INFO[key]
+    t = trades(_BARS, kw, STRESS[name])
+    return (name, key), (len(t), (t.net_pnl > 0).mean(), evaluate(t))
+
+
 def main():
-    bars = D.load("1m")
+    import multiprocessing as mp
+    global _BARS
+    _BARS = bars = D.load("1m")
     print("#868 addendum J robustness; $/yr per account SEARCH / VALIDATE / HOLDOUT, $1,300 risk\n")
+    jobs = [(n, k) for n in STRESS for k in ["B", "W"] + list(INFO)]
+    with mp.get_context("fork").Pool(4) as pool:      # speed only: same function per job, printed in fixed order
+        R = dict(pool.map(_job, jobs, chunksize=1))
     kills = []
     for name, st in STRESS.items():
-        tb, tw = trades(bars, B, st), trades(bars, W, st)
-        eb, ew = evaluate(tb), evaluate(tw)
+        (nb, wb, eb), (nw, ww, ew) = R[(name, "B")], R[(name, "W")]
         ok = all(ew[f][w] >= eb[f][w] for f in FIRMS for w in ("VALIDATE", "HOLDOUT"))
-        print(f"  {name:<20} B  n={len(tb):>5} win {(tb.net_pnl > 0).mean():.1%} | {line(eb)}")
-        print(f"  {'':<20} W  n={len(tw):>5} win {(tw.net_pnl > 0).mean():.1%} | {line(ew)}"
+        print(f"  {name:<20} B  n={nb:>5} win {wb:.1%} | {line(eb)}")
+        print(f"  {'':<20} W  n={nw:>5} win {ww:.1%} | {line(ew)}"
               + ("" if name == "base" else f"  -> {'ok' if ok else 'KILL'}"), flush=True)
         if name != "base" and not ok:
             kills.append(name)
-        for k, kw in INFO.items():
-            ti = trades(bars, kw, st)
-            print(f"  {'':<20} {k} [info] n={len(ti):>5} | {line(evaluate(ti))}", flush=True)
+        for k in INFO:
+            ni, _, ei = R[(name, k)]
+            print(f"  {'':<20} {k} [info] n={ni:>5} | {line(ei)}", flush=True)
     print("\n  R5 coin flip (full 2016-26, 200 runs, seed 1):")
     tw = trades(bars, W, {})
     for f, (rules, dll) in FIRMS.items():
