@@ -17,6 +17,16 @@ from strategies.ltf_sweep import LTFSweepConfig, generate_orders
 #: #866: the take-profit multiple is an opt-in setting. BRIDGE_TARGET_R unset (or 1.0) is the friend's frozen 1:1 rule;
 #: 0.75 is the #866 result (passed every registered check, but a change to his rule: Jx's decision).
 LIVE_CONFIG = LTFSweepConfig(min_session_bars=0, target_r=float(__import__("os").environ.get("BRIDGE_TARGET_R") or 1.0))
+#: #868 addendum E: forward-only paper variants of the friend's model (the top 3 vetted combinations). Never traded live
+#: unless Jx chooses one; "ltf_sweep#868W" is the registered pass W.
+FRIEND_VARIANTS = {
+    "ltf_sweep#868W": dict(lookback_candles=6, min_penetration=2.0, confirm_within_bars=45, min_fvg_size=0.5, entry_at="mid",
+                           stop_buffer_points=0.5, target_r=0.5, max_risk_points=60.0),
+    "ltf_sweep#868a": dict(lookback_candles=3, min_penetration=0.5, confirm_within_bars=20, min_fvg_size=1.0, entry_at="mid",
+                           stop_buffer_points=2.0, target_r=0.5, max_risk_points=60.0),
+    "ltf_sweep#868c": dict(lookback_candles=3, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=1.0, entry_at="mid",
+                           stop_buffer_points=2.0, target_r=0.5, max_risk_points=60.0),
+}
 OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_reversal")   # ote_retracement repaints (#822 replay gate)
 #: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.
 VARIANTS = tuple(f"{n}@{r}" for r in ("1.0", "1.25") for n in OWN)   # 1.25R: #827 (shape from #826)
@@ -32,10 +42,10 @@ SESSION_ORB_DAILY = tuple(f"{n}@1.5" for n in SESSION_ORB)
 def _orb_base(strategy: str) -> tuple[str, float]:
     base, _, r = strategy.partition("@")
     return base, float(r) if r else 1.25
-STRATEGY_NAMES = frozenset({"ltf_sweep", *OWN, *VARIANTS, *SESSION_ORB, *SESSION_ORB_DAILY})
+STRATEGY_NAMES = frozenset({"ltf_sweep", *FRIEND_VARIANTS, *OWN, *VARIANTS, *SESSION_ORB, *SESSION_ORB_DAILY})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).
-LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in SESSION_ORB}, **{n: 0 for n in SESSION_ORB_DAILY}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
+LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in FRIEND_VARIANTS}, **{n: 0 for n in SESSION_ORB}, **{n: 0 for n in SESSION_ORB_DAILY}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
 CONFIG_CLASS = {"silver_bullet": "SilverBulletConfig", "turtle_soup": "TurtleSoupConfig", "ob_retest": "OBRetestConfig",
                 "breaker_retest": "BreakerConfig", "sfp_reversal": "SFPConfig"}
@@ -55,6 +65,12 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
     """The model's orders from the bars known at ``now`` (1-minute bars with time columns)."""
     if strategy == "ltf_sweep":
         return generate_orders(bars1m, LIVE_CONFIG)
+    if strategy in FRIEND_VARIANTS:
+        import dataclasses
+        o = generate_orders(bars1m, dataclasses.replace(LTFSweepConfig(min_session_bars=0), **FRIEND_VARIANTS[strategy]))
+        if not o.empty:
+            o["strategy"] = strategy
+        return o
     if _orb_base(strategy)[0] in SESSION_ORB:
         from strategies import session_orb
         base, r = _orb_base(strategy)

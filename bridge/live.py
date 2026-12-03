@@ -404,7 +404,7 @@ class LiveEngine:
         if self.entries_blocked:
             return []
         orders = signals.orders(self.cfg.strategy, bars, now)
-        if self.cfg.strategy != "ltf_sweep" and not orders.empty:
+        if not self.cfg.strategy.startswith("ltf_sweep") and not orders.empty:
             # The own models see several days of history: only today's setups, and only ones still open.
             today = bars["trading_date"].iloc[-1]
             orders = orders[(pd.to_datetime(orders["trading_date"]).dt.date == pd.Timestamp(today).date())

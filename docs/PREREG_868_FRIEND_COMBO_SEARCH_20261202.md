@@ -156,3 +156,8 @@ These checks can only kill W; they cannot add a new pass. Each runs on the execu
 - **Information only:** the same checks for the next two held-out-pass rows of Jx's list (#2 and #3).
 
 Command: `uv run python -m scripts.robust_868_20261203 | tee docs/jx_runs/robust_868_20261203.txt`; re-run once.
+- **Addendum E done (2026-12-03):** the top 3 vetted combinations are in the daily forward log as paper variants:
+  `ltf_sweep#868W` (the pass), `ltf_sweep#868a` and `ltf_sweep#868c` (`bridge/signals.FRIEND_VARIANTS`,
+  `scripts/forward_822.py`).
+  - The live-engine replay equals the whole-day replay on 26 Nov, 30 Nov and 1 Dec.
+  - Never traded live unless Jx chooses.
