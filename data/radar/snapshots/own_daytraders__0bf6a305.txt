@@ -85,6 +85,24 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 2, 2026
+Ian N***
+$3,000
+15 Mins
+150k Straight to Sim Funded EOD Rithmic
+Kuala Lumpur, Malaysia
+Dec 2, 2026
+Hyeonwoo K***
+$3,000
+20 Mins
+100k Static Rithmic
+Yonginsi, South Korea
+Dec 2, 2026
+Joseph T***
+$800
+1 Mins
+Live Account
+AYTRE, France
 Dec 1, 2026
 Hyeonwoo K***
 $3,000
@@ -116,6 +134,12 @@ $3,500
 150k Static Rithmic
 Castle Hill, Australia
 Dec 1, 2026
+Brian T***
+$3,000
+20 Hours
+150k Straight to Sim Funded EOD Rithmic
+Addison, USA
+Dec 1, 2026
 Arthur M***
 $1,000
 9 Mins
@@ -127,12 +151,24 @@ $1,900
 1 Hours
 50k Static Rithmic
 Hwaseongsi, South Korea
+Dec 1, 2026
+Brice F***
+$1,000
+1 Days
+25k Trail Rithmic
+Saint-Avertin, France
 Nov 30, 2026
 Demontae M***
 $3,000
 1 Hours
 150k Straight to Sim Funded EOD Rithmic
 gainesville, USA
+Nov 30, 2026
+David W***
+$2,000
+1 Days
+50k Static Rithmic
+Brough, United Kingdom
 Nov 30, 2026
 Mamed D***
 $2,000
@@ -199,42 +235,6 @@ $2,000
 3 Mins
 50k Trail Rithmic
 Duncansville, USA
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Hyeonwoo K***
-$3,000
-2 Mins
-100k Static Rithmic
-Yonginsi, South Korea
-Nov 25, 2026
-Ben W***
-$1,650
-10 Mins
-Live Account
-Auckland, New Zealand
 1
 2
 3

@@ -12,14 +12,14 @@ Flex 50K Flex 100K Flex 150K
 Profit Target $3,000 (6%) $6,000 (6%) $9,000 (6%)
 Activation Fee $0 $0 $0
 Time Limit None None None
-The Flex Challenge is a one-phase evaluation with no time limit, no daily loss limit unless you add one at checkout, and no consistency rule once you are funded.
+The Flex Challenge is a one-phase evaluation with no time limit, an optional daily drawdown chosen at checkout, and no consistency rule once you are funded.
 Key benefits
 No time limit to pass the evaluation
-No daily loss limit, in evaluation or funded. You can add one at checkout for a lower price
+Optional daily drawdown, chosen at checkout. Hitting it is a hard breach
 No consistency rule on the funded account
 No per-trade holding deduction: the 1 minute rule is checked only at payout
 End of day trailing max drawdown, which locks once it reaches your starting balance
-80/20 profit split by default, with an optional 90/10 add-on
+80/20 profit split. The 90/10 add-on is only available when the daily drawdown is on
 $0 activation fee, so your funded account is activated at no extra cost
 Pricing & Targets
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
@@ -36,8 +36,8 @@ Account Size Max Drawdown
 100K $3,000 (3%)
 150K $4,500 (3%)
 Daily loss limit
-None by default. A Flex account has no daily loss limit in the evaluation phase or on the funded account.
-You can add one at checkout and pay less for the account. The limit is $1,000 on a 50K, $1,500 on a 100K and $2,500 on a 150K. It applies in both phases, and hitting it is a hard breach that closes the account. You can't add or remove it after purchase, and a reset keeps it. See Can I add a daily loss limit to my Flex account?
+The daily drawdown is optional and chosen at checkout: $1,000 (50K), $1,500 (100K), $2,500 (150K). Hitting it is a hard breach.
+It applies in both phases. You can't add or remove it after purchase, and a reset keeps it. See Is the daily drawdown on Flex optional?
 Contract Limits
 The evaluation has a fixed contract limit. From 10 November 2026, every funded Flex account uses the limits in the second table. Your limit depends on your simulated profit and goes up as that profit grows.
 Account Size Evaluation
@@ -71,10 +71,10 @@ $50,000 50% of Profit up to $2,000
 $100,000 50% of Profit up to $2,500
 $150,000 50% of Profit up to $3,000
 The 50% and the caps above are measured against the total profit on your account, before the profit split is applied. The remaining 50% stays in the account and supports your equity into the next payout cycle.
-Example on a 50K account. You have made $4,700 in total profit. Half of that is $2,350, which is above the $2,000 cap for a 50K, so you can request $2,000. At the default 80/20 split you receive $1,600. With the 90/10 add-on you receive $1,800.
+Example on a 50K account. You have made $4,700 in total profit. Half of that is $2,350, which is above the $2,000 cap for a 50K, so you can request $2,000. At 80/20 you receive $1,600. With the 90/10 add-on, available when the daily drawdown is on, you receive $1,800.
 Profit split
-80/20 by default. You can add the optional 90/10 Profit Share Add-On for an extra 20% of the challenge price. The checkout shows the exact amount.
-Traders who do not buy the add-on are paid under the default 80/20 structure.
+80/20 by default. The 90/10 add-on is only available when the daily drawdown is on, and costs an extra 20% of the challenge price. Without a daily drawdown, the split is 80/20. The checkout shows the exact amount.
+Traders who do not buy the add-on are paid 80/20.
 Holding time: the 1 minute rule
 Flex uses the same 1 minute holding rule as every GFF plan.
 When you pass the evaluation and at each payout request, both of the following must be true:
@@ -109,5 +109,5 @@ Weekend holding is not permitted.
 Inactivity
 Place at least one trade every 14 days. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. If you are going to be away, tell support in advance.
 Please monitor our website and Discord for announcements about trading parameters, updates, or system changes.
-Updated 19 November 2026
+Updated 2 December 2026
 Back to top

@@ -61,7 +61,7 @@ End of Day Drawdown
 Lowest-cost path to Funded
 1-DAY PASS
 No Consistency rule in Evaluation
-Daily Drawdown optional
+Fastest Path to Reward
 INSTANT
 Skip the Evaluation Phase
 EOD Drawdown

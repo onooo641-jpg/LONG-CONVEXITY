@@ -1,6 +1,4 @@
 How does the transfer to a Live Funded Account work? | FTMO.com
-Cyber Monday: Up to 30% Off
-Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

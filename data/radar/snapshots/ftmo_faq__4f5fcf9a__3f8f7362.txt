@@ -1,6 +1,4 @@
 Who is eligible for a Live Funded Account? | FTMO.com
-Cyber Monday: Up to 30% Off
-Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

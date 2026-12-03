@@ -356,7 +356,7 @@ AquaFunded offers CFD trading across forex, indices, metals, energies and crypto
 Which trading platforms do you offer?
 AquaFunded supports MT5, cTrader, Match-Trader and TradeLocker for CFD trading. For futures, we offer Tradovate, NinjaTrader and DeepCharts. Platform availability depends on your account type.
 How fast can I get funded?
-With Instant Funding, you can access a funded account without completing an evaluation. For evaluation models, funding is available once you successfully meet the trading objectives and pass the required account review.
+Bolt can be passed in a single trading day. Flex and Daily take a few days depending on the consistency option you choose. Instant accounts are funded right after checkout.
 How fast are rewards paid?
 AquaFunded processes rewards in approximately 4 hours on average. We also offer a 24 business hour payout guarantee, with an additional $1,000 if an eligible payout isn't processed within the guaranteed timeframe. Rewards are available through Rise and cryptocurrency.
 How much does it cost?

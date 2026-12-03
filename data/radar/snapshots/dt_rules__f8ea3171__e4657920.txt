@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Intraday Trail Accounts
 Static Accounts
@@ -56,7 +58,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader Depth of Market Depth of Market
 Depth of Market, also known as DOM, allows traders to view market liquidity at different price levels.
-Updated today
+Updated yesterday
 Copy for LLM
 This feature is commonly used by traders who want a more detailed view of price levels and available volume.
 What is Depth of Market?

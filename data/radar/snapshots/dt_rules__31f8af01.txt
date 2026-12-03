@@ -1,0 +1,84 @@
+Consistency Rules for All Accounts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Minimum Activity Policy
+No Martingale
+No High-Frequency Trading
+No Hedging
+Dollar Cost Averaging (DCA)
+Automation, AI and Trade Copiers
+Trading Hours, Holidays and Overnight Positions
+Contract Limits
+Account Sharing, VPN/VPS and Code of Conduct
+Rule Violations and Account Status
+Qualifying Days (QDays)
+Consistency Rules for All Accounts
+Affiliate Program
+Agreements and Disclaimers
+All Collections Trading Rules and Guidelines Consistency Rules for All Accounts Consistency Rules for All Accounts
+How the consistency rule works and the limit for each account type: evaluations, Pro Accounts, S2F, S2L and live.
+Updated today
+Copy for LLM
+The consistency rule makes sure your profit doesn't depend on a single big day. Every account type except live has one, with a different limit. This article compares them all.
+How it's calculated
+Largest single-day profit ÷ total profit = consistency %
+Your consistency % must be at or below your account's limit to pass an evaluation or request a payout.
+Limits by account type
+Account
+Limit
+Profit counted
+Resets
+Trail, Static and EOD evaluations
+50% (small tolerance)
+Since the start of the evaluation
+—
+Trail, Static and EOD Pro Accounts
+30%
+Since your last payout or activation
+After each payout
+S2F
+20%
+Since your last payout or purchase
+After each payout
+S2L evaluation
+25%
+Since the start of the evaluation
+—
+Live account
+No consistency rule
+—
+—
+Examples
+Pro Account (30%): $3,000 made this cycle, best day $1,200. 1,200 ÷ 3,000 = 40%, over 30%. You'd need $4,000 in the cycle before requesting a payout.
+S2F (20%): $5,000 made this cycle, best day $1,200. 1,200 ÷ 5,000 = 24%, over 20%. Once cycle profit reaches $6,000, you're back within the rule.
+S2L Core (25%): total profit $3,200, best day $900. 900 ÷ 3,200 = 28%, over 25%. Once total profit reaches $3,600, you're back within the rule.
+If you're over the limit
+Consistency is checked at the end of every trading day, after reports load. A day that ends over the limit isn't a Qualifying Day, and you can't pass or request a payout until you're back within it. You don't fail the account: keep trading to bring the percentage down. As your total profit grows, your best day becomes a smaller share of it, and days that were over the limit can then count as QDays.
+Check your numbers with the Consistency Calculator.
+Related articles
+Trail Consistency · Static Consistency · EOD Consistency · S2F Consistency · S2L Consistency · Qualifying Days (QDays)
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+EOD Consistency
+S2F Consistency
+S2L Consistency
+Maximum Number of Accounts
+Plan Comparison Overview
+On this page
+How it's calculated
+Limits by account type
+Examples
+If you're over the limit
+Related articles

@@ -7,7 +7,7 @@ Funded Accounts
 Cross Instrument Policy
 Cross Instrument Policy
 Cross Instrument Positioning
-August 24, 2026
+Updated today
 Adhering to trading rules is crucial for fostering a compliant, risk-managed, and professional trading environment. Ensuring that all traders follow these rules not only upholds fairness but also safeguards the integrity of the trading process.
 ​
 Please review and adhere to the following guidelines:
@@ -20,12 +20,12 @@ Orders that combine different instruments (e.g., 2 minis and 20 micros) may tech
 ​
 ​ 3. Intentional Rule Bypass :
 Deliberate attempts to circumvent position scaling rules are considered a breach and will be treated accordingly.
-As an example, if you are trading a Rapid 50k sim funded plan, you start off with 2 contracts (2 minis OR 20 micros) due to the scaling plan. Entering 3 minis on one instrument will reject. Attempting to execute 2 minis AND 20 micros will execute, but it is not allowed. and can lead to an account breach.
+As an example, if you are trading a Rapid 50k sim funded plan, you start off with 5 contracts (5 minis OR 50 micros) due to the scaling plan. Entering 6 minis on one instrument will reject. Attempting to execute 5 minis AND 50 micros will execute, but it is not allowed. and can lead to an account breach.
 If you're unsure about the rules or need further assistance, it's always best to reach out for at [email protected] . Thank you for your cooperation!
 ​
 Related Articles
 Futures Instrument List
-Flex Plan - $25,000 / A Comprehensive Guide
+Rapid Plan 50k - A Comprehensive Look
 Flex Plan - $50,000 / A Comprehensive Guide
 Rapid EOD with DLL - A Detailed Look
 Signature Plans - A Comprehensive Guide

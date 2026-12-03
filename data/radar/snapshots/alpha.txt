@@ -1,5 +1,5 @@
 Futures Prop Firm With One-Step Evaluations | Alpha Futures
-ALPHA TRADER APP IS OUT
+DEC40 40% off all accounts
 Home
 About
 How It Works
@@ -102,6 +102,9 @@ Daily Loss Guard
 $500
 Consistency Rule
 None
+Remove Daily Loss Guard
+Eval & Qualified
++$20
 View Qualified Rules
 Get Started
 25K Zero Qualified
@@ -122,6 +125,9 @@ Consistency Rule
 40%
 Max Payout
 $1,000
+Remove Daily Loss Guard
+Eval & Qualified
++$20
 View Evaluation Rules
 Get Started
 50K Zero Eval
@@ -140,6 +146,9 @@ Daily Loss Guard
 $1,000
 Consistency Rule
 None
+Remove Daily Loss Guard
+Eval & Qualified
++$40
 View Qualified Rules
 Get Started
 50K Zero Qualified
@@ -160,6 +169,9 @@ Consistency Rule
 40%
 Max Payout
 $1,500
+Remove Daily Loss Guard
+Eval & Qualified
++$40
 View Evaluation Rules
 Get Started
 100K Zero Eval
@@ -178,6 +190,9 @@ Daily Loss Guard
 $2,000
 Consistency Rule
 None
+Remove Daily Loss Guard
+Eval & Qualified
++$60
 View Qualified Rules
 Get Started
 100K Zero Qualified
@@ -198,6 +213,9 @@ Consistency Rule
 40%
 Max Payout
 $2,500
+Remove Daily Loss Guard
+Eval & Qualified
++$60
 View Evaluation Rules
 Get Started
 50K Standard Eval
@@ -216,9 +234,9 @@ Daily Loss Guard
 None
 Consistency Rule
 50%
-Add-ons
-No Consistency Rule On your Qualified account
-Off On +$70
+Remove Consistency Rule
+Qualified account
++$70
 View Qualified Rules
 Get Started
 50K Standard Qualified
@@ -239,9 +257,9 @@ Consistency Rule
 40%
 Max Payout
 $3,000
-Add-ons
-No Consistency Rule On your Qualified account
-Off On +$70
+Remove Consistency Rule
+Qualified account
++$70
 View Evaluation Rules
 Get Started
 Best Value
@@ -261,9 +279,9 @@ Daily Loss Guard
 None
 Consistency Rule
 50%
-Add-ons
-No Consistency Rule On your Qualified account
-Off On +$90
+Remove Consistency Rule
+Qualified account
++$90
 View Qualified Rules
 Get Started
 100K Standard Qualified
@@ -284,9 +302,9 @@ Consistency Rule
 40%
 Max Payout
 $4,000
-Add-ons
-No Consistency Rule On your Qualified account
-Off On +$90
+Remove Consistency Rule
+Qualified account
++$90
 View Evaluation Rules
 Get Started
 150K Standard Eval
@@ -305,9 +323,9 @@ Daily Loss Guard
 None
 Consistency Rule
 50%
-Add-ons
-No Consistency Rule On your Qualified account
-Off On +$110
+Remove Consistency Rule
+Qualified account
++$110
 View Qualified Rules
 Get Started
 150K Standard Qualified
@@ -328,9 +346,9 @@ Consistency Rule
 40%
 Max Payout
 $5,000
-Add-ons
-No Consistency Rule On your Qualified account
-Off On +$110
+Remove Consistency Rule
+Qualified account
++$110
 View Evaluation Rules
 Get Started
 25K Direct Qualified
@@ -439,6 +457,94 @@ Max Payout
 $15,000
 View Evaluation Rules
 Get Started
+25K Direct Qualified
+$349 one-time
+Profit Target for Payout
+$1,500 first
+$1,000 after
+Max Position Size
+2 minis / 20 micros
+Max Loss Limit (EOD)
+$1,000
+Daily Loss Limit
+$500
+Consistency Rule
+20%
+Max Payout
+$1,000
+Scaling Plan
+No
+Get Started
+50K Direct Qualified
+$519 one-time
+Profit Target for Payout
+$3,000 first
+$2,000 after
+Max Position Size
+4 minis / 40 micros
+Max Loss Limit (EOD)
+$2,000
+Daily Loss Limit
+$1,000
+Consistency Rule
+20%
+Max Payout
+$2,000
+Scaling Plan
+No
+Get Started
+100K Direct Qualified
+$689 one-time
+Profit Target for Payout
+$6,000 first
+$4,000 after
+Max Position Size
+8 minis / 80 micros
+Max Loss Limit (EOD)
+$3,000
+Daily Loss Limit
+$2,000
+Consistency Rule
+20%
+Max Payout
+$2,500
+Scaling Plan
+No
+Get Started
+150K Direct Qualified
+$859 one-time
+Profit Target for Payout
+$9,000 first
+$6,000 after
+Max Position Size
+10 minis / 100 micros
+Max Loss Limit (EOD)
+$4,500
+Daily Loss Limit
+$3,000
+Consistency Rule
+20%
+Max Payout
+$3,000
+Scaling Plan
+No
+Get Started
+50K Advanced Eval
+$209 /month
+Minimum Trading Days
+3
+Profit Target
+$4,000
+Max Position Size
+5 minis / 50 micros
+Max Drawdown
+$1,750
+Resets
+$189
+Consistency Rule
+40%
+View Evaluation Rules
+Get Started
 100K Advanced Eval
 $349 /month
 Minimum Trading Days
@@ -512,8 +618,8 @@ Full Zero plan details
 Full Standard plan details
 Full Direct plan details
 Full Advanced plan details
-ALPHA50
-50% off
+DEC40
+40% off
 No Activation Fee
 Skip the Evaluation
 MyAlpha Journaling

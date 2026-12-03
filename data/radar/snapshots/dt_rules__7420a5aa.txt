@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Intraday Trail Accounts
 Static Accounts
@@ -22,6 +24,7 @@ Contract Limits
 Account Sharing, VPN/VPS and Code of Conduct
 Rule Violations and Account Status
 Qualifying Days (QDays)
+Consistency Rules for All Accounts
 Affiliate Program
 Agreements and Disclaimers
 All Collections Trading Rules and Guidelines Rule Violations and Account Status Rule Violations and Account Status
@@ -52,9 +55,9 @@ A failed Monthly account stops rebilling, including a failed Pro Account.
 To skip the evaluation, you can buy an S2F account instead.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+EOD Daily Loss Limit
 S2F Account
 S2F Daily Loss Limit
-S2L Daily Loss Limit
 Dollar Cost Averaging (DCA)
 Glossary
 On this page

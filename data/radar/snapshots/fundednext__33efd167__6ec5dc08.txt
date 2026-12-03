@@ -5,7 +5,7 @@ Search for articles...
 All Collections
 FundedNext Labs
 FundedNext Labs
-15 articles
+16 articles
 What is FundedNext Labs?
 FNL: 001 (Not eligible for new purchase)
 FundedNext CFD
@@ -31,3 +31,6 @@ CFDs-FNL:004 FundedNext CFD
 FNL:005 (Not Eligible for new purchase)
 FundedNext CFD
 What is CFDs-FNL:005 — Same Day Pass, Same Day withdrawal?
+FNL:006 (Eligible For Purchase)
+FundedNext Futures
+Futures-FNL:006

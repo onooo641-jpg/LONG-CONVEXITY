@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -24,6 +26,7 @@ Holiday Calendar 2026
 Glossary
 About DayTraders
 Holiday Calendar 2027
+Payout Rules for All Accounts
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -54,6 +57,6 @@ Understanding Account Colors in rTrader Pro
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
 Supported Platforms
-How to Request a Payout
+Logging In and Credentials
 On this page
 When can I start trading?

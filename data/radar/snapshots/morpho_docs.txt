@@ -5,7 +5,7 @@ Launch App
 Get Started
 Introduction Morpho Products Use cases For institutions
 Resources Whitepapers Morpho Apps Vault App Market App Interface Listing Policy
-Contract Addresses Morpho Blog Landing Page Data Page Brand Assets Disclaimer
+Contract Addresses Support Morpho Blog Landing Page Data Page Brand Assets Disclaimer
 Morpho Docs
 Learn how Morpho works, explore its products, and build on the open credit network.
 What can I help you with?

@@ -1,6 +1,6 @@
 ¿Qué instrumentos puedo operar y qué estrategias puedo utilizar? | FTMO.com
-Cyber Monday: hasta un 30 % de descuento
-Reclamar ahora
+Oferta especial:
+20% de descuento en el 1-Step Challenge de $100K
 {
 document.body.classList.toggle('no-scroll', value);
 });

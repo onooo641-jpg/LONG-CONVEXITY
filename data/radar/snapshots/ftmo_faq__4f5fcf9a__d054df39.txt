@@ -1,6 +1,4 @@
 Which instruments can I trade, and what strategies am I allowed to use? | FTMO.com
-Cyber Monday: Up to 30% Off
-Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

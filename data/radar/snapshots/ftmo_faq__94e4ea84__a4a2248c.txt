@@ -1,6 +1,6 @@
 Mối quan hệ pháp lý giữa Nhà giao dịch FTMO và FTMO sau khi ký kết các Điều khoản & Điều kiện của Tài khoản FTMO là gì? | FTMO.com
-Cyber Monday: giảm đến 30%
-Nhận ngay
+Ưu đãi đặc biệt:
+giảm 20% cho Thử thách FTMO 1-Bước $100K
 {
 document.body.classList.toggle('no-scroll', value);
 });

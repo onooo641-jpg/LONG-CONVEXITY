@@ -27,14 +27,14 @@ Live Funded Account®
 What is a Pro Account?
 What is a Pro Account?
 You proved yourself. A Pro Account keeps you in the game while Live access is limited.
-September 11, 2026
+Updated today
 Table of contents
 A Pro Account is offered to Traders who would typically earn a Live Funded Account (LFA), but whose jurisdiction currently doesn’t support live market access ( learn more here ). It’s a simulated account with parameters similar to an LFA. Topstep offers it so you can keep progressing while they work to expand access.
 Pro Account Parameters
 1. One Pro Account maximum
 Traders are limited to 1 Pro Account at a time.
 2. Account size (if you have multiple XFAs)
-Size is based on the average of all open Express Funded Account (XFA) sizes, rounded up to the nearest standard size.
+Size is based on the average of open Express Funded Account (XFA) sizes that have taken a Payout, rounded up to the nearest standard size.
 Example: 2 × $50K + $100K + $150K = $87,500 average → rounds up to $100K Pro Account
 3. Starting balance
 The starting balance will equal the amount from transferred XFAs, up to 20% of the account size.

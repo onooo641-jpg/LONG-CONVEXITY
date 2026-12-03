@@ -1,5 +1,5 @@
 Alpha Futures Plans Compared: Zero vs Standard vs Advanced vs Direct (2026 Update) | Alpha Futures
-ALPHA TRADER APP IS OUT
+DEC40 40% off all accounts
 Home
 About
 How It Works
@@ -64,7 +64,7 @@ Direct $349 for 25K Qualified No evaluation 20% for performance fee eligibility
 These are entry prices displayed on the Alpha Futures pricing page when this article was updated. Other sizes cost more. Check the live plan card and checkout for the current fee and limits.
 How to choose
 Zero: simplest evaluation consistency
-Zero has no evaluation consistency rule, so one strong session may meet the profit target if all other rules are satisfied. Zero has a Daily Loss Guard and a 40% consistency rule on the Qualified Account. See the Zero plan .
+Zero has no evaluation consistency rule, so one strong session may meet the profit target if all other rules are satisfied. Zero has a Daily Loss Guard and a 40% consistency rule on the Qualified Account. Since December 2026 you can remove the Daily Loss Guard with the optional No DLL add-on . See the Zero plan .
 Standard: balanced evaluation and qualified rules
 Standard has a 50% evaluation consistency rule and 40% Qualified consistency. There is no activation fee. Compare sizes, Maximum Loss Limits, and performance fee caps on the Standard plan .
 Advanced: no qualified consistency rule

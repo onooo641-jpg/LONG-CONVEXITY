@@ -1,6 +1,6 @@
 Welche rechtliche Beziehung besteht zwischen einem FTMO Trader und FTMO nach der Unterzeichnung der FTMO Account Terms & Conditions? | FTMO.com
-Cyber Monday: Bis zu 30 % Rabatt
-Jetzt beanspruchen
+20% Rabatt-Special
+auf die $100K 1-Step Challenge
 {
 document.body.classList.toggle('no-scroll', value);
 });

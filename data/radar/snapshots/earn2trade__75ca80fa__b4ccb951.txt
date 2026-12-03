@@ -21,6 +21,8 @@ Alisa Ambrukova
 ·
 December 1, 2026
 ·
+Updated December 2, 2026
+·
 5 min read
 One payment. Simpler trading rules. No activation fee.
 We’re expanding our range of futures trader evaluation programs with the launch of Access – a new pathway to funding for traders who want simpler rules and more flexibility in their trading. With a single payment, you get 60 days to pass your evaluation with no daily loss limit and no monthly subscription.
@@ -57,7 +59,8 @@ $150,000* $9,000 $4,500 $150,000* 12 minis or 120 micros
 Contract limits are enforced at the system level, so you cannot fail the evaluation by exceeding them.
 In addition to reaching your profit target, you must meet the 40% consistency rule: your best trading day’s profit must account for no more than 40% of your total profit. If you exceed this threshold, you can continue trading within your evaluation period until the requirement is met.
 There is no separate minimum trading day requirement, but the 40% consistency rule means you need at least three profitable trading days to pass the evaluation.
-You must also place at least one trade per trading week to keep your account active. News trading is allowed, and all positions are automatically closed at the applicable trading cutoff.
+You must also place at least one trade every 7 calendar days to keep your account active.
+News trading is allowed, and all positions are automatically closed at the applicable trading cutoff.
 Flexible Reset Pricing
 Need a fresh start? You can reset your evaluation for an additional fee, restore your starting balance, and begin a new 60-day evaluation period.
 With Access’s flexible reset pricing, you can reset for less when evaluation prices drop. Here’s how it works:
@@ -69,7 +72,7 @@ Once you pass your Access evaluation, you may choose between a LiveSim® and a L
 With a LiveSim® funded trading account , you trade simulated capital but can withdraw a share of your simulated profits in real money.
 With a Live funded trading account , you trade the funding partner’s capital through a brokerage account, with your orders executed directly in the futures markets.
 Neither account type has an activation fee or a recurring subscription fee. Professional LiveSim® traders and Live traders are subject to market data fees.
-Access LiveSim® traders continue trading without a daily loss limit or consistency rule. The drawdown threshold trails your end-of-day balance until it reaches the account’s starting balance plus $100. If you request a withdrawal before the threshold reaches this level, it automatically locks at the starting balance plus $100. The requirement to place at least one trade per trading week also applies to LiveSim® accounts.
+Access LiveSim® traders continue trading without a daily loss limit or consistency rule. The drawdown threshold trails your end-of-day balance until it reaches the account’s starting balance plus $100. If you request a withdrawal before the threshold reaches this level, it automatically locks at the starting balance plus $100. The requirement to place at least one trade every 7 calendar days also applies to LiveSim® accounts.
 Live accounts follow the funding partner’s applicable trading and withdrawal terms.
 After three approved LiveSim® withdrawals, you become eligible for a Live account review. The transition is subject to review and the funding partner’s terms. If you move to a Live account, your LiveSim® account is closed, and any remaining simulated profits will not carry over or be automatically paid out.
 How Do Withdrawals Work With Access?

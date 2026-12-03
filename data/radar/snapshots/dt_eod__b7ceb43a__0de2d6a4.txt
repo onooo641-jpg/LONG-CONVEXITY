@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -24,6 +26,7 @@ Holiday Calendar 2026
 Glossary
 About DayTraders
 Holiday Calendar 2027
+Payout Rules for All Accounts
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -35,7 +38,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Maximum Number of Accounts Maximum Number of Accounts
 How many evaluations, Pro, S2F, S2L and live accounts you can hold, and how simulated and live accounts interact.
-Updated over 3 weeks ago
+Updated over a month ago
 Copy for LLM
 Evaluations are unlimited. Simulated funded accounts and live accounts have limits.
 Account type
@@ -59,9 +62,9 @@ If you have multiple S2L accounts and only some of them are passed, reach out to
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Moving from Pro or S2F to Live
-General Disclaimers
 Supported Platforms
 About DayTraders
+How to Request a Payout
 Plan Comparison Overview
 On this page
 Live accounts

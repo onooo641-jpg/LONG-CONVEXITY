@@ -38,6 +38,6 @@ Hyperliquid uses a custom consensus algorithm called HyperBFT inspired by HotStu
 Hyperliquid state execution is split into two broad components: HyperCore and the HyperEVM. HyperCore includes fully onchain perpetual futures and spot order books. Every order, cancel, trade, and liquidation happens transparently with one-block finality inherited from HyperBFT. HyperCore currently supports 200k orders / second, with throughput constantly improving as the node software is further optimized.
 The HyperEVM brings the familiar general-purpose smart contract platform pioneered by Ethereum to the Hyperliquid blockchain. With the HyperEVM, the performant liquidity and financial primitives of HyperCore are available as permissionless building blocks for all users and builders. See the HyperEVM documentation section for more technical details.
 Next Hyperliquid 101 for non-crypto audiences
-Last updated 5 months ago
+Last updated 6 months ago
 What is Hyperliquid?
 Technical overview

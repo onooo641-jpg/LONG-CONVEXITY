@@ -13,10 +13,10 @@ What plans do you offer?
 3. Instant. No evaluation. Start trading a funded account immediately. Choose 15% or 20% consistency, with or without a daily loss limit. 25K / 50K / 100K / 150K.
 4. Flex Challenge. One-phase evaluation built for flexibility. 50K / 100K / 150K.
 No time limit to pass
-No daily loss limit by default. You can add one at checkout for a lower price, and hitting it closes the account
+Optional daily drawdown, chosen at checkout: $1,000 (50K), $1,500 (100K), $2,500 (150K). Hitting it is a hard breach
 The 1 minute holding rule applies at payout, as on every plan, see the holding time article
 End of day trailing drawdown
-80/20 split by default, with an optional 90/10 add-on for 20% of the challenge price
+80/20 split. The 90/10 add-on, for 20% of the challenge price, is only available when the daily drawdown is on
 5. GOAT Daily. One-phase evaluation built around payout frequency. 25K / 50K / 100K / 150K.
 Request a payout every 24 hours once funded, with no fixed windows and no winning day requirement
 Up to 90% profit split: 80/20 by default, with an optional 90/10 add-on for 20% of the challenge price
@@ -27,7 +27,7 @@ End of day trailing drawdown during the evaluation, intraday trailing on the fun
 See the GOAT Daily specifications for the full rules.
 All five are a one-time fee. There is no monthly subscription on any GFF product.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules.
-Updated 25 November 2026
+Updated 2 December 2026
 What is the difference between our plans?
 We offer several paths to funding, each with different rules and trading mechanics.
 Here is a comparison at a glance based on the 50K account.
@@ -36,22 +36,22 @@ Drawdown type, evaluation Trailing EOD Trailing EOD N/A Trailing EOD Trailing EO
 Drawdown type, funded Trailing EOD Trailing EOD Trailing EOD Trailing EOD Trailing intraday
 Max drawdown $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%)
 Drawdown lock point Starting balance Starting balance Starting balance + $100 Starting balance Starting balance + $100
-Daily loss limit, evaluation None Optional $1,000 at checkout, closes the account if hit N/A None by default. Optional $1,000, closes the account if hit Optional $1,000 at checkout, closes the account if hit
-Daily loss limit, funded $1,250 Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit None by default. Optional $1,000, closes the account if hit Optional $1,000 at checkout, closes the account if hit
+Daily loss limit, evaluation None Optional $1,000 at checkout, closes the account if hit N/A Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit
+Daily loss limit, funded $1,250 Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit
 Consistency, evaluation 50% None N/A 50% 40% or 50%
 Consistency, funded 30% 35% 15% or 20% (your choice) None None
-Profit split 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20, 90/10 add-on Up to 90%: 80/20, 90/10 add-on
+Profit split 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20. 90/10 add-on only with the daily drawdown on Up to 90%: 80/20, 90/10 add-on
 Winning days to payout 7 5 None. First reward at 6%, then 5% per cycle 5 None
 Payout frequency Two windows a month Two windows a month Two windows a month Two windows a month Every 24 hours, no windows
 News, evaluation Unrestricted Unrestricted N/A Unrestricted 2 minute buffer
 Overnight holding Not permitted Not permitted Not permitted Not permitted Not permitted
 Reset Two available Two available Not available Two available Two available
 Flex Challenge notes
-Default profit split: 80/20
-Optional 90/10 add-on available for an additional 20% of the challenge price
+Profit split: 80/20
+The 90/10 add-on, for an additional 20% of the challenge price, is only available when the daily drawdown is on. Without a daily drawdown, the split is 80/20
 The 1 minute holding rule applies at payout, as on every plan, see the holding time article
 Drawdown by size: Flex 50K $2,000 (4%), Flex 100K $3,000 (3%), Flex 150K $4,500 (3%)
-No daily loss limit by default. You can add one at checkout for a lower price. It applies in both phases, hitting it closes the account, and it can't be changed after purchase. See Can I add a daily loss limit to my Flex account?
+The daily drawdown is optional and chosen at checkout: $1,000 (50K), $1,500 (100K), $2,500 (150K). Hitting it is a hard breach. It applies in both phases and can't be changed after purchase. See Is the daily drawdown on Flex optional?
 GOAT Daily notes
 Up to 90% profit split: 80/20 by default, 90/10 with the optional add-on for 20% of the challenge price. Accounts bought before the plan moved to 80/20 keep 90/10.
 Request a payout every 24 hours, with no fixed windows and no winning day count
@@ -67,10 +67,10 @@ News trading is unrestricted during the evaluation phase on EOD, 1-Day-Pass and 
 One holding time rule on every plan: the 1 minute rule, checked when you pass an evaluation and at each payout request: at least 70% of your closed trades and at least 70% of your net profit must come from trades held longer than 1 minute.
 No time limit to pass the evaluation on EOD, 1-Day-Pass, Flex and GOAT Daily.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules: see the Instant Classic and Instant Lite articles.
-Updated 25 November 2026
+Updated 2 December 2026
 GOAT Daily or Flex Challenge: which should I choose?
 Both are one-phase evaluations with a 6% profit target, no time limit and the same drawdown percentages. They are built for different things.
-Flex is the freedom plan. No daily loss limit unless you add one at checkout, no news restriction during the evaluation, and larger payouts when they come.
+Flex is the freedom plan. An optional daily drawdown chosen at checkout, no news restriction during the evaluation, and larger payouts when they come.
 GOAT Daily is the cash flow plan. Money out every 24 hours, in exchange for tighter rails while you trade.
 Side by side comparison for a 50K Plan
 GOAT Daily 50K Flex 50K
@@ -79,12 +79,12 @@ Max drawdown $2,000 (4%) $2,000 (4%)
 Drawdown, evaluation End of day trailing End of day trailing
 Drawdown, funded Intraday trailing End of day trailing
 Drawdown lock point Starting balance + $100 Starting balance
-Daily loss limit Optional $1,000 at checkout, one hit closes the account None by default. Optional $1,000 at checkout, one hit closes the account
+Daily loss limit Optional $1,000 at checkout, one hit closes the account Optional $1,000 at checkout, one hit closes the account
 Consistency, evaluation 40% or 50% 50%
 Consistency, funded None None
 News, evaluation 2 minute buffer No restriction
 News, funded 2 minute buffer 2 minute buffer
-Profit split Up to 90%: 80/20, 90/10 as a paid add-on 80/20, 90/10 available as a paid add-on
+Profit split Up to 90%: 80/20, 90/10 as a paid add-on 80/20. 90/10 as a paid add-on only with the daily drawdown on
 Winning days before payout None 5
 Payout frequency Every 24 hours, no windows Two windows a month
 Maximum per payout $1,000 50% of profit, up to $2,000
@@ -104,7 +104,7 @@ You prefer fewer, larger payouts
 You want your funded drawdown to trail end of day rather than in real time
 Can I hold both?
 Yes, within the account limits for each plan.
-Updated 25 November 2026
+Updated 2 December 2026
 Can I upgrade or switch from one plan to another?
 Plans cannot be converted or upgraded after purchase. Each account type is a separate product with its own rules and drawdown mechanics. If you'd like to try a different plan, you would need to purchase a new account.
 The same goes for the daily loss limit option on Flex. You choose it at checkout, and it can't be added or removed afterwards.
@@ -125,6 +125,7 @@ Profit Split: 80/20 by default, with an optional 90/10 add-on
 Activation Fee: None
 Minimum Payout: $500
 Max Funded Accounts: 5
+Funded Reset: 50K $499 (1st) / $599 (2nd), 100K $599 (1st) / $699 (2nd). Not available on the 150K
 Account Sizes
 Account Size Max Contracts (Mini / Micro) Max Drawdown
 $50,000 5 / 50 4% ($2,000)
@@ -163,11 +164,11 @@ Reset: Not available
 Minimum Payout: $500
 Max Funded Accounts: 3
 Account Sizes
-Account Size Max Contracts (Mini) Max Drawdown Daily Loss Limit (if chosen) Reward Cap, 15% option Reward Cap, 20% option
-$25,000 2 $1,000 $500 $600 $1,000
-$50,000 4 $2,000 $1,000 $1,200 $2,000
-$100,000 6 $3,000 $1,500 $1,800 $3,000
-$150,000 8 $4,500 $2,250 $2,400 $4,000
+Account Size Max Contracts (Mini / Micro) Max Drawdown Daily Loss Limit (if chosen) Reward Cap, 15% option Reward Cap, 20% option
+$25,000 2 / 20 $1,000 $500 $600 $1,000
+$50,000 4 / 40 $2,000 $1,000 $1,200 $2,000
+$100,000 6 / 60 $3,000 $1,500 $1,800 $3,000
+$150,000 8 / 80 $4,500 $2,250 $2,400 $4,000
 Instant Classic (no longer on sale)
 Instant Classic is no longer on sale. These rules apply to accounts bought before 18 November 2026.
 Rules (All Sizes)
@@ -193,10 +194,10 @@ Rules (All Sizes)
 Challenge Type: One Evaluation Phase
 Profit Target: 6%
 Drawdown Type: End of Day Trailing (locks at starting balance)
-Daily Drawdown: None by default (both Challenge and Funded phases). Optional at checkout for a lower price. It applies in both phases and is a hard breach, see Can I add a daily loss limit to my Flex account?
+Daily Drawdown: optional and chosen at checkout. $1,000 (50K), $1,500 (100K), $2,500 (150K). Hitting it is a hard breach in both phases, see Is the daily drawdown on Flex optional?
 Consistency Rule (Challenge): 50%
 Consistency Rule (Funded): None
-Profit Split: 80/20 by default, with an optional 90/10 add-on for an additional 20% of the challenge price
+Profit Split: 80/20 by default. The 90/10 add-on, for an additional 20% of the challenge price, is only available when the daily drawdown is on. Without a daily drawdown, the split is 80/20
 Activation Fee: None
 Minimum Payout: $500
 Max Payout Request: 50% per cycle (remaining profit stays in the account as buffer)
@@ -243,6 +244,7 @@ $100,000 $3,100 $103,100 $1,500
 $150,000 $4,600 $154,600 $2,500
 Optional 90/10 Profit Share Add-On
 Traders may upgrade an EOD, 1-Day-Pass, Flex Challenge, Instant or GOAT Daily purchase to a 90/10 profit split for an additional 20% of the challenge price.
+On Flex, the 90/10 add-on is only available when the daily drawdown is on. Without a daily drawdown, the split is 80/20.
 GOAT Daily accounts bought before the plan moved to 80/20 keep 90/10 with no add-on.
 General Information (All Plans)
 Payout Eligibility
@@ -258,7 +260,7 @@ Funded phase: restricted on all plans. 2 minute buffer before and after high imp
 Platforms
 NinjaTrader, Tradovate, TradingView (via Tradovate), TickBlaze, DeepCharts, ATAS, Quantower, TradeSea.
 TradeSea costs an extra $15 per account on every plan, because the platform costs more to run. It's added to your total at checkout when you select TradeSea.
-Updated 28 November 2026
+Updated 2 December 2026
 What are the profit targets for each plan?
 EOD Challenge
 Account Size Profit Target

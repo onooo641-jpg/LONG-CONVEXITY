@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -24,6 +26,7 @@ Holiday Calendar 2026
 Glossary
 About DayTraders
 Holiday Calendar 2027
+Payout Rules for All Accounts
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -73,9 +76,9 @@ If you think something is wrong, contact support with your account number.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Evaluation
+Trail Pro Account
 EOD Evaluation
 EOD Pro Account
-ArcTrader Crypto Demo Account
 Glossary
 On this page
 When it updates

@@ -1,6 +1,6 @@
 Tôi có thể giao dịch theo tin tức (Trade News) được không? | FTMO.com
-Cyber Monday: giảm đến 30%
-Nhận ngay
+Ưu đãi đặc biệt:
+giảm 20% cho Thử thách FTMO 1-Bước $100K
 {
 document.body.classList.toggle('no-scroll', value);
 });

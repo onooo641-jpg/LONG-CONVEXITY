@@ -1,0 +1,56 @@
+How do payouts work on Instant? | BrightFunded CFD Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Discord 👾 Website 💻 English Deutsch Polski Português Español English
+Discord 👾 Website 💻 English Deutsch Polski Português Español English
+Search for articles...
+All Collections
+BrightFunded Plans & Challenge Essentials
+BrightFunded Plans
+Instant
+How do payouts work on Instant?
+How do payouts work on Instant?
+Five requirements to meet at the same time, with no payout cycle.
+Updated this week
+Table of contents
+On Instant there is no fixed payout schedule and no payout cycle. You can request a payout whenever you meet all of the requirements below at the same time.
+Payout requirements
+Requirement
+What it means
+Profit buffer
+3% of account size, built before your first payout and kept in the account
+Minimum payout
+1% of account size ($1,000 on a $100K account)
+Consistency
+No single day above 15% of your total profit in the cycle. It resets when you request a payout
+Profitable days
+5 days with a profit of at least 0.5%
+Win and loss
+Your biggest losing trade is not larger than your biggest winning trade
+Consistency example. If your total profit in the cycle is $5,000, no single day can be more than $750 (15%). When you request a payout, the rule starts again for the next cycle.
+Profitable days example. On a $100K account, a profitable day is a day with a profit of at least $500 (0.5%). You need 5 of them.
+Profit split
+Profit split
+Who gets it
+90%
+Included on Instant
+100%
+With the 100% Payout Split add-on
+How much do I get?
+Each payout takes everything in your closed balance above the 3% buffer, times your profit split. There is no payout cap and no partial payouts. After the payout, your balance goes back to 103% of your starting balance.
+Example on $100K. Closed balance $110,000, so $7,000 is above the $103,000 buffer. You receive $6,300 at 90% ($7,000 at 100%), and your balance becomes $103,000.
+How do I request it?
+Make sure you meet all the requirements.
+Close all your open trades and pending orders.
+Go to the Payout section of your dashboard.
+Choose your payment method and send the request.
+You can be paid in USDC (ERC-20) or by bank transfer in euros. Our finance team processes the payment in a maximum of 1 day. It can take a little longer to show in your wallet or bank.
+GET FUNDED!
+Related Articles
+How do payouts work on 1-Step Daily?
+How do payouts work on 2-Step Bright?
+What is Instant?
+Instant: account rules
+How can I request my payout?
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

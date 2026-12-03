@@ -1,6 +1,6 @@
 Welche Gebühren erheben Sie, und fallen sie wiederkehrend an? | FTMO.com
-Cyber Monday: Bis zu 30 % Rabatt
-Jetzt beanspruchen
+20% Rabatt-Special
+auf die $100K 1-Step Challenge
 {
 document.body.classList.toggle('no-scroll', value);
 });

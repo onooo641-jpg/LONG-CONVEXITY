@@ -1,0 +1,206 @@
+Evaluation Rules for All Accounts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Evaluation Rules for All Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Evaluation Accounts Evaluation Rules for All Accounts Evaluation Rules for All Accounts
+Compare Trail, Static, EOD and S2L evaluations: profit targets, drawdown, daily loss limit, QDays and consistency.
+Updated today
+Copy for LLM
+Evaluations are simulated accounts. Reach the profit target while following the rules to unlock a Pro Account (Trail, Static, EOD) or a live account (S2L). This article compares all evaluation types.
+Rules at a glance
+Rule
+Trail
+Static
+EOD
+S2L
+Sizes
+25K · 50K · 150K · 300K
+25K · 50K · 100K · 150K
+25K · 50K · 150K · 300K
+Core (50K) · Edge (150K) · Ultra (300K)
+Drawdown type
+Intraday trailing
+Static (fixed)
+End-of-day trailing
+Intraday trailing
+Daily Loss Limit
+None
+None
+Yes
+Yes
+QDays to pass
+2
+2
+2
+8
+Consistency
+50% (small tolerance)
+50% (small tolerance)
+50% (small tolerance)
+25%
+Unlocks
+Trail Pro Account
+Static Pro Account
+EOD Pro Account
+Live account
+Targets and limits by size
+Plan
+Size
+Profit target
+Max drawdown
+Daily Loss Limit
+Max contracts
+Min. daily profit
+Trail
+25K
+$1,500
+$1,500
+None
+6 (60 micros)
+$100
+Trail
+50K
+$3,000
+$2,500
+None
+10 (100 micros)
+$200
+Trail
+150K
+$8,500
+$4,500
+None
+24 (240 micros)
+$300
+Trail
+300K
+$15,000
+$7,000
+None
+40 (400 micros)
+$400
+Static
+25K
+$2,500
+$750
+None
+4 (40 micros)
+$100
+Static
+50K
+$3,750
+$1,000
+None
+6 (60 micros)
+$200
+Static
+100K
+$5,750
+$1,500
+None
+8 (80 micros)
+$300
+Static
+150K
+$6,750
+$1,750
+None
+8 (80 micros)
+$300
+EOD
+25K
+$1,500
+$1,000
+$800
+6 (60 micros)
+$100
+EOD
+50K
+$3,000
+$2,000
+$1,250
+10 (100 micros)
+$200
+EOD
+150K
+$8,500
+$4,000
+$2,000
+24 (240 micros)
+$300
+EOD
+300K
+$15,000
+$6,500
+$3,250
+40 (400 micros)
+$400
+S2L
+Core
+$3,000
+$2,000
+$1,000
+2 (20 micros)
+$200
+S2L
+Edge
+$8,500
+$4,500
+$1,750
+3 (30 micros)
+$300
+S2L
+Ultra
+$15,000
+$7,000
+$3,250
+4 (40 micros)
+$400
+How to pass
+Reach the profit target.
+Trade the required Qualifying Days: days that meet the minimum daily profit, follow the rules and end within consistency.
+Keep your best day within the consistency limit (50%, or 25% for S2L).
+Never touch the drawdown level or exceed the Daily Loss Limit where one applies.
+Drawdown in the evaluation
+Trail and S2L: intraday trailing. Follows your highest balance in real time, including open profit, and stops trailing once it reaches your profit-target balance.
+EOD: moves only after each trading day closes, based on your closing balance, and stops at your starting balance.
+Static: fixed; never moves.
+Touching the drawdown fails the account. Hitting the Daily Loss Limit only pauses it until the next trading day (6:00 PM ET).
+After you pass
+Trail, Static and EOD: stop trading, since dropping below the profit target can void the pass. Activate your Pro Account within 10 days for $5, or the pass is forfeited.
+S2L: the evaluation closes once it passes. Ask support for a Risk Team review, upload your live documents and sign the live account agreement on your Dashboard. Your live account is set up within 1–5 business days.
+Good to know
+No time limit and no resets.
+You can buy as many evaluations as you like. S2L passes are limited to 5 live accounts at a time.
+See daytraders.com for the latest pricing.
+Related articles
+Trail Evaluation · Static Evaluation · EOD Evaluation · S2L Evaluation · Qualifying Days (QDays)
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Trail Evaluation
+Static Evaluation
+EOD Evaluation
+Contract Limits
+Plan Comparison Overview
+On this page
+Rules at a glance
+Targets and limits by size
+How to pass
+Drawdown in the evaluation
+After you pass
+Good to know
+Related articles

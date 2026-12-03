@@ -37,7 +37,7 @@ General Reward Conditions
 All rewards must be requested through the trader dashboard.
 To access the first on-demand reward, traders must have a minimum of 3% profit on their account.
 Traders must have no open trades or pending orders to receive a reward.
-Minimum withdrawal amount: $100 for funded account rewards and affiliate withdrawals.
+Minimum withdrawal amount: $100 for funded account rewards and affiliate withdrawals. Rise payouts on funded accounts need at least $150 in your share after the profit split, which is a request of at least $187.50 at an 80% split.
 Withdrawals are processed through Rise, Crypto, Skrill and Bank transfer (Bank transfer available in Kenya, South Africa, Egypt, Nigeria, Côte d'Ivoire, Tanzania, Cameroon and Ghana only).
 Your first payout includes an identity verification (KYC) step and signing the Trader Agreement, both completed when you request the payout. See " How are withdrawal/reward requests processed? " for details.
 Once a payout is requested, your selected payout method is locked and cannot be changed.
@@ -70,7 +70,7 @@ Upon checkout, you have the option to upgrade with an add-on to: 100% PROFIT SPL
 Premium Model
 Traders receive 85% of their profits. Example : If a trader earns a profit of $5,000 , they will receive $4,250 as their total reward.
 Upon checkout, you have the option to upgrade with an add-on to: 100% PROFIT SPLIT
-Updated 11 November 2026
+Updated 2 December 2026
 Reward on Demand Eligibility Criteria
 First Reward on Demand is available as an add-on for all our 1-Step, 2-Steps, 3-Steps and Goat Blitz challenges. It is not available on 2-Step Premium.
 To qualify for a Reward on Demand while trading on a funded account, traders must meet the following criteria:
@@ -150,7 +150,7 @@ In this tab
 How payouts work: eligibility, request, processing and arrival
 How long does it take to receive my reward?
 How payouts work: eligibility, request, processing and arrival
-Reward requests can be initiated from your dashboard and will be processed within 2 business days. A minimum withdrawal amount of $100 is required to submit a request. Instant Daily accounts have no $100 minimum. Each request on Instant Daily must be between 1% and 3% of the initial balance instead, or between 1% and 2% on Instant Daily with the static drawdown option.
+Reward requests can be initiated from your dashboard and will be processed within 2 business days. A minimum withdrawal amount of $100 is required to submit a request. Rise has a higher minimum of $150, explained under Payout methods and limits below. Instant Daily accounts have no $100 minimum. Each request on Instant Daily must be between 1% and 3% of the initial balance instead, or between 1% and 2% on Instant Daily with the static drawdown option.
 You can't request a payout on Saturday or Sunday. Submit your request on a weekday. If your account has an expiry date that falls on a weekend, request your payout by Friday.
 Once you request a payout, trading on that account is paused until we finish processing the request, which takes up to 2 business days. You can trade again once the payout is approved.
 We process rewards via Rise, Crypto, Skrill and Bank transfer . The name on your Goat Funded Trader (GFT) account must match the name on your payout account, and the payout address must not be in use on any other GFT account. See "Your payout details must belong to you" below.
@@ -161,7 +161,8 @@ Rise No limit
 Bank Transfer $10,000
 Skrill $5,000
 Crypto $5,000
-These amounts are per payout . Each payout request must be for the full profit amount in your account (GFT does not offer partial withdrawals, except on Instant Daily), and you can have only one payout request pending on an account at a time. If your profit is higher than a method's per-payout maximum, choose Rise, which has no limit.
+These amounts are per payout . Each payout request must be for the full profit amount in your account (GFT does not offer partial withdrawals, except on Instant Daily), and you can have only one payout request pending on an account at a time. If your profit is higher than a method's per-payout maximum, choose Rise, which has no maximum.
+Since 1 December 2026, Rise payouts need at least $150 in your share after the profit split. At an 80% split that means a request of at least $187.50, and at 60% at least $250. If your payout is smaller, choose Crypto, Skrill or Bank Transfer. The same minimum applies on Instant Daily.
 Bank transfer is currently available in Kenya, South Africa, Egypt, Nigeria, Côte d'Ivoire, Tanzania, Cameroon and Ghana only. If it isn't offered for your region, please choose another method.
 Processing timeline
 You receive your payout within 2 business days of submitting the request. Weekends and public holidays do not count toward the 2 days.
@@ -206,7 +207,7 @@ Reward Processing Fee
 All rewards are subject to a 3% processing fee. The fee is calculated on the final reward amount after applying the applicable profit split and any deductions, if applicable. The remaining amount is then paid to the trader.
 Why Are These Limits Necessary?
 These limits help create a stable and secure trading environment while allowing us to properly assess each trader's performance. The period between purchasing the program and receiving the first rewards is often too short for a full evaluation of trading behavior. By implementing these temporary restrictions, we ensure fairness, sustainability, and long-term opportunities for all traders. If you have any questions or need further clarification, please contact our support team.
-Updated 30 November 2026
+Updated 2 December 2026
 How long does it take to receive my reward?
 Once you submit your reward request, you can expect to receive your payout within 2 business days. This means weekends and public holidays are not counted toward the 2-day period.
 You can only submit a payout request from Monday to Friday. Requests can't be made on Saturday or Sunday.

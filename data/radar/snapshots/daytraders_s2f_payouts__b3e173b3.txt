@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Intraday Trail Accounts
 Static Accounts
@@ -47,8 +49,8 @@ Example (50K): the level starts at $47,500. Close the day at $51,000 and it move
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Drawdown
-Static Drawdown
 EOD Drawdown
+S2F Account
 S2F Daily Loss Limit
 S2L Drawdown
 On this page

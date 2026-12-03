@@ -1,6 +1,6 @@
 The Modern Prop Trading Firm since 2015 | FTMO
-Cyber Monday: Up to 30% Off
-Claim Now
+20% Off
+Special deal on $100K 1-Step Challenge
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -284,10 +284,10 @@ Your Demo Trading
 Improve your trading skills on our simulated platform and earn rewards
 Trade with FTMO
 Free Trial
-Cyber Monday
-Up to 30% Off
-Don’t miss out: start your FTMO Challenge for less.
-Claim Up to 30% Off
+1-Step FTMO Challenge
+$100K Special Offer
+Take your 1-Step to gain your FTMO Account.
+Claim 20% Off
 The founders of FTMO, Marek Vašíček and Otakar Šuffner, received the prestigious award EY Entrepreneur Of The Year in the category Technological Entrepreneur 2022.
 2022
 "
@@ -621,7 +621,7 @@ Careers
 Since
 2015
 Team Members
-300+
+400+
 Countries Served
 140+
 Arabic

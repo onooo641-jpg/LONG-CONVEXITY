@@ -8,6 +8,7 @@ What is the difference between EOD trailing and intraday trailing drawdown?
 How does intraday trailing drawdown work?
 What does "drawdown lock" or "DD Lock" mean?
 Why does my funded GOAT Daily account use intraday trailing drawdown?
+What is the 2% price limit rule?
 What is a trailing drawdown?
 A trailing drawdown is a loss level that moves upward as your account reaches new highs, but never moves back down. Think of it as a rising floor beneath your account. It follows your profits up but stays put when you give back. If your account equity falls to or below this level, the account is breached.
 Once the drawdown floor reaches its lock point, it stays there permanently and stops trailing. This applies to all account types, both challenges and funded accounts. On most plans the lock point is your initial starting balance. On GOAT Daily and Instant (Instant Lite included) it is your starting balance plus $100.
@@ -108,6 +109,16 @@ Instant No evaluation End of day trailing
 Instant Classic No evaluation Intraday trailing
 Instant Lite No evaluation End of day trailing
 Updated 25 November 2026
+What is the 2% price limit rule?
+You can't open or hold a position while an instrument is within 2 percentage points of its CME price limit.
+For example, if the CME price limit for an instrument is 7%, close your positions in it before the market has moved 5% towards that limit.
+Price limits can differ between overnight and regular trading hours. It's your responsibility to watch market moves and the CME price limit that applies at the time. You can check current price limits on the CME Group website .
+What happens if I break this rule?
+We deduct all profit from any trade opened or held within 2 percentage points of the limit. Any losses from those trades stay on the account.
+A violation can lead to a payout deduction, a rejected payout, and further deductions from your account balance where applicable.
+Which accounts does this apply to?
+All Sim Funded and Live Funded accounts.
+Updated 2 December 2026
 In this tab
 Is there a daily loss limit?
 The daily loss limit on GOAT Daily
@@ -130,7 +141,7 @@ Instant Lite
 50K: 2%, which is $1,000
 100K: 2%, which is $2,000
 Flex Challenge
-None by default, in either phase. If you turn on the daily loss limit option at checkout, it is $1,000 on a 50K, $1,500 on a 100K and $2,500 on a 150K. It applies in both phases, and hitting it closes the account. See below.
+Optional and chosen at checkout: $1,000 on a 50K, $1,500 on a 100K and $2,500 on a 150K. It applies in both phases, and hitting it closes the account. See below.
 GOAT Daily
 Optional at checkout. If you choose it, it applies in both phases, and hitting it closes the account.
 25K: 2%, which is $500
@@ -141,9 +152,9 @@ What happens when you reach it
 On EOD funded accounts, hitting the daily loss limit is a soft breach, not a hard one. Your open positions are closed and the account is paused for the rest of the trading day. It resumes automatically on the next trading day, and the account is not closed. On GOAT Daily, 1-Day-Pass, Instant and Flex the daily loss limit is optional at checkout, and hitting it closes the account on the first hit.
 Accounts bought before 18 November 2026: on 1-Day-Pass, Instant Classic, Instant Lite and GOAT Daily the daily loss limit is a soft breach. GOAT Daily closes the account on a third hit within any rolling 30 day period, and Instant Lite on a third hit over the life of the account.
 Flex with the daily loss limit option
-On a Flex account bought with the daily loss limit option, the first hit closes the account, in the evaluation or funded. There is no pause and no strike count. See Can I add a daily loss limit to my Flex account?
+On a Flex account bought with the daily loss limit option, the first hit closes the account, in the evaluation or funded. There is no pause and no strike count. See Is the daily drawdown on Flex optional?
 For the exact figure on your account, check your dashboard.
-Updated 25 November 2026
+Updated 2 December 2026
 The daily loss limit on GOAT Daily
 The daily loss limit on GOAT Daily is optional. You choose at checkout whether to trade with it or without it, and the choice carries into your funded account.
 The limit, if you choose it
@@ -171,12 +182,12 @@ It depends which limit you hit.
 The daily loss limit is a soft breach
 Your open positions are closed and trading is paused for the rest of the trading day. It resumes automatically on the next trading day, and your account is not closed. A daily loss limit applies to EOD funded accounts as a soft breach. On GOAT Daily, 1-Day-Pass, Instant and Flex it is optional at checkout and is a hard breach from the first hit.
 Accounts bought before 18 November 2026: on 1-Day-Pass, Instant Classic, Instant Lite and GOAT Daily the daily loss limit is a soft breach. GOAT Daily closes the account on a third hit within any rolling 30 day period, and Instant Lite on a third hit over the life of the account.
-On Flex, the daily loss limit option is a hard breach from the first hit. If you chose it at checkout and your losses for the day reach the limit, the account is closed, in the evaluation or funded. See Can I add a daily loss limit to my Flex account?
+On Flex, the daily loss limit option is a hard breach from the first hit. If you chose it at checkout and your losses for the day reach the limit, the account is closed, in the evaluation or funded. See Is the daily drawdown on Flex optional?
 The maximum drawdown is a hard breach
 If your balance or equity falls to or below your drawdown floor, the account is closed immediately. This applies in both the evaluation and funded phases, on every plan.
 Can a breached account be reset?
 A breached evaluation account can be reset up to twice, including on GOAT Daily. A breached Instant account cannot be reset. Funded account resets are available on EOD 50K and 100K accounts only, before your first payout, and are not available on GOAT Daily.
-Updated 25 November 2026
+Updated 2 December 2026
 I believe my account was wrongfully breached, what do I do?
 Before contacting support, please check the following:
 Log into your dashboard and compare your account equity against the drawdown limit. If your equity is at or below the drawdown level, the breach is correct.

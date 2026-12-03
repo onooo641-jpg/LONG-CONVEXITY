@@ -1,6 +1,6 @@
 Jaké jsou dostupné způsoby platby? | FTMO.com
-Cyber Monday: slevy až 30 %
-Uplatnit nyní
+Speciální nabídka:
+20% sleva na $100K 1-Step Challenge
 {
 document.body.classList.toggle('no-scroll', value);
 });

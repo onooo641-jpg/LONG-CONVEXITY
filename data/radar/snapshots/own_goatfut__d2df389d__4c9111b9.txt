@@ -86,13 +86,15 @@ Trade like a professional managing real capital. Disproportionate all-in bets on
 Exploiting the simulated environment
 No market manipulation, spoofing, or deceptive conduct designed to distort prices or create false trading conditions. No arbitrage of any kind — latency, hedge, reverse, or rollover. No gap trading around market closures and re-openings, and no profiting from mispriced quotes, feed latency, or external price sources used for an edge.
 Scalping & high-frequency abuse
-Every plan uses the 1 minute rule, checked when you pass an evaluation and at each payout request: at least 70% of your closed trades and at least 70% of your net profit must come from trades held longer than 1 minute. Otherwise the payout is declined and profit from trades under 1 minute is deducted (not a breach). HFT systems, tick scalping, bulk order-entry, and volume inflation are prohibited, and 100+ trades in a single day may trigger a risk review.
+Every plan uses the 1 minute rule, checked when you pass an evaluation and at each payout request: at least 70% of your closed trades and at least 70% of your net profit must come from trades held longer than 1 minute. Otherwise, profit from winning trades held under 1 minute is deducted from the payout and the rest is paid. If that deduction is larger than the amount requested, the payout is declined and the requested amount comes off the account. It is not a breach. HFT systems, tick scalping, bulk order-entry, and volume inflation are prohibited, and 100+ trades in a single day may trigger a risk review.
 Payout & requirement gaming
 Payouts reward sustainable trading. Earning the bulk of your profit in a single day and then trading the bare minimum to hit the required trading days, or placing token trades to fake activity, may result in the payout being withheld, the concentrated day's profit voided, or the account closed.
 News trading
 News trading is fully allowed on challenge accounts. On funded accounts, you may not open a new position from 2 minutes before until 2 minutes after a scheduled high-impact news release. Holding an existing position through the news is fine, as is managing or closing it.
+CME price limits
+On funded accounts, you can't open or hold a position while an instrument is within 2 percentage points of its CME price limit. Profit from those trades is deducted. See What is the 2% price limit rule?
 Unsure whether your strategy is compliant? Ask support before you trade it.
-Updated 9 November 2026
+Updated 2 December 2026
 Tick Scalping & Unrealistic Trading Practices
 Tick scalping refers to extremely short-term trading where positions are opened and closed within seconds to capture very small price movements, often using high position sizes.
 Trading strategies that generate profits through unrealistic execution conditions such as rapid entries and exits within a few ticks may not reflect real market behaviour. In live trading environments, such activity is often affected by slippage, liquidity limitations, and partial fills, making these results difficult to replicate consistently.

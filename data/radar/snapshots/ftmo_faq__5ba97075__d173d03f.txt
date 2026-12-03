@@ -1,6 +1,6 @@
 Che cos'è il conto di tipo Swing e come funziona? | FTMO.com
-Cyber Monday: fino al 30% di sconto
-Approfittane Ora
+20% di sconto
+speciale sulla FTMO Challenge 1-Step da 100K
 {
 document.body.classList.toggle('no-scroll', value);
 });

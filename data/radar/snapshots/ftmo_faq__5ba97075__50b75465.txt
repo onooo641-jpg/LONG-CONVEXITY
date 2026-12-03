@@ -1,6 +1,6 @@
 FTMO è un'azienda affidabile? | FTMO.com
-Cyber Monday: fino al 30% di sconto
-Approfittane Ora
+20% di sconto
+speciale sulla FTMO Challenge 1-Step da 100K
 {
 document.body.classList.toggle('no-scroll', value);
 });

@@ -1,6 +1,6 @@
 I paid for my order, when will I get the account? | FTMO.com
-Cyber Monday: Up to 30% Off
-Claim Now
+20% Off
+Special deal on $100K 1-Step Challenge
 {
 document.body.classList.toggle('no-scroll', value);
 });

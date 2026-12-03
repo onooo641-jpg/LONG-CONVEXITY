@@ -1,0 +1,177 @@
+Pro Account and S2F Rules (Simulated Funded) | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+Pro Account and S2F Rules (Simulated Funded)
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Pro Accounts Pro Account and S2F Rules (Simulated Funded) Pro Account and S2F Rules (Simulated Funded)
+Compare the rules of Trail, Static and EOD Pro Accounts and S2F accounts: drawdown, daily loss limit, consistency and activation.
+Updated today
+Copy for LLM
+Pro Accounts and S2F accounts are simulated funded accounts: you trade for payouts with a 100% simulated profit split. You get a Pro Account by passing a Trail, Static or EOD evaluation. S2F (Straight to Funded) skips the evaluation and appears as Instant at checkout.
+Rules at a glance
+Rule
+Trail Pro
+Static Pro
+EOD Pro
+S2F
+How you get it
+Pass a Trail evaluation
+Pass a Static evaluation
+Pass an EOD evaluation
+Buy it directly
+Activation fee
+$5
+$5
+$5
+None
+Drawdown type
+Intraday trailing, stops at starting balance
+Static (fixed)
+End-of-day trailing, stops at starting balance
+End-of-day trailing, stops at starting balance
+Daily Loss Limit
+None
+None
+25K $800 · 50K $1,250 · 150K $2,000 · 300K $3,250
+25K none · 50K $1,250 · 150K $3,750
+Min. daily profit
+Same as evaluation
+Same as evaluation
+Same as evaluation
+25K $100 · 50K $200 · 150K $300
+Consistency (per payout cycle)
+30%
+30%
+30%
+20%
+QDays between payouts
+8
+8
+8
+10
+Max accounts
+15 simulated funded in total
+15 simulated funded in total
+5 EOD (within the 15)
+5 S2F (within the 15)
+Drawdown levels by size
+On trailing accounts, the level starts at your starting balance minus the max drawdown, moves up as your balance grows, and stops at your starting balance. Static levels never move.
+Plan
+Size
+Max drawdown
+Starts at
+Stops at
+Trail Pro
+25K
+$1,500
+$23,500
+$25,000
+Trail Pro
+50K
+$2,500
+$47,500
+$50,000
+Trail Pro
+150K
+$4,500
+$145,500
+$150,000
+Trail Pro
+300K
+$7,000
+$293,000
+$300,000
+Static Pro
+25K
+$750
+$24,250
+Fixed
+Static Pro
+50K
+$1,000
+$49,000
+Fixed
+Static Pro
+100K
+$1,500
+$98,500
+Fixed
+Static Pro
+150K
+$1,750
+$148,250
+Fixed
+EOD Pro
+25K
+$1,000
+$24,000
+$25,000
+EOD Pro
+50K
+$2,000
+$48,000
+$50,000
+EOD Pro
+150K
+$4,000
+$146,000
+$150,000
+EOD Pro
+300K
+$6,500
+$293,500
+$300,000
+S2F
+25K
+$1,000
+$24,000
+$25,000
+S2F
+50K
+$2,500
+$47,500
+$50,000
+S2F
+150K
+$6,000
+$144,000
+$150,000
+Activating a Pro Account
+Within 10 days of passing, open the Funded Accounts tab on your Dashboard. After 10 days, the pass is forfeited.
+Click the passed evaluation's account number and sign the Pro Account Agreement.
+Pay the $5 activation fee. Your Pro Account is active within 30 minutes; restart your platform to see it.
+Account status
+Failed: touching the drawdown level closes the account. Pro and S2F accounts can't be reset; buy a new evaluation or S2F account to continue.
+Paused: hitting the Daily Loss Limit closes open positions and pauses the account until the next trading day starts (6:00 PM ET). It isn't failed.
+Inactive: missing the Minimum Activity Policy closes the account.
+Moving to live
+Pro and S2F traders may be invited to a live account at the firm's discretion, based on performance, consistency and rule-following. When you go live, your simulated accounts are closed. Excess simulated balances are generally forfeited, but may be used as performance rewards in live, at the Risk Team's discretion.
+Related articles
+Trail Pro Account · Static Pro Account · EOD Pro Account · S2F Account · Moving from Pro or S2F to Live · Contract Limits
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Trail Pro Account
+Static Pro Account
+EOD Pro Account
+S2F Account
+Plan Comparison Overview
+On this page
+Rules at a glance
+Drawdown levels by size
+Activating a Pro Account
+Account status
+Moving to live
+Related articles

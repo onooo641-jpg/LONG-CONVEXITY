@@ -8,7 +8,7 @@ THE FLEX PLAN
 Flex Plan - $50,000 / A Comprehensive Guide
 Flex Plan - $50,000 / A Comprehensive Guide
 At MFFU we create a clear pathway from evaluations, simulated funding, and to live capital aligning trader performance with integrity to drive consistent, scalable success.
-October 21, 2026
+Updated today
 Table of contents
 Scope of the 21-day cooldown: This policy applies only when a Live account is closed because of a Maximum Loss breach. It is not a general reset rule and must not be used for evaluation or Sim Funded breaches, reset coupons, or any question where the account stage and plan are not confirmed.
 Our mission is to unlock opportunity for disciplined traders while building durable long-term value.
@@ -51,8 +51,8 @@ Optional $1,000 soft pause available with the DLL add-on
 Inactivity rule: 7 calendar days
 News trading: Allowed
 Scaling & Contract Limits
-$0 to $1,499: 1 minis or 10 micros
-$1,500 to $1,999: 2 minis or 20 micros
+$0 to $1,000: 1 minis or 10 micros
+$1,000 to $1,999: 2 minis or 20 micros
 $2,000 and above: 3 minis or 30 micros
 Important Notes
 Sim Funded accounts start at $0, so balances may go negative until the maximum loss limit trails up to $0 or higher. This is expected and normal.

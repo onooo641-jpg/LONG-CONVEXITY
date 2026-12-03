@@ -1,8 +1,8 @@
 How payouts work | Blue Guardian FAQ
-25% OFF
-All accounts | CFDs & Futures Code: BG25
-25% OFF
-All accounts | CFDs & Futures Code: BG25
+30% OFF
+All accounts | CFDs & Futures Code: DECEMBER
+30% OFF
+All accounts | CFDs & Futures Code: DECEMBER
 How It Works
 Affiliates
 About
@@ -17,13 +17,13 @@ Billing & accounts Paying for your account: methods, card rules and refunds How 
 Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules
 Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs
 CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live
-Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live
+Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules
 Affiliates & competitions Affiliate program Monthly trading competition
 Home
 › FAQ
 › Payouts
 › How payouts work
-Applies to: CFD and Futures Updated 30 Nov 2026 · 5 min read
+Applies to: CFD and Futures Updated 2 Dec 2026 · 5 min read
 How payouts work
 Short answer
 Once your account meets its plan's payout requirements, request a payout from the Payouts tab in your dashboard. You can be paid by crypto (up to $1,000 per request) or Rise (no maximum). A 3% processing fee applies to every payout.
@@ -45,7 +45,7 @@ Rise
 CFD: $500
 Futures: see below
 No maximum
-Futures minimums (crypto or Rise): Zero, Elite, Reserve and Direct: $500. Express: $250 on $25K and $50K accounts, $500 on $100K and $150K accounts.
+Futures minimums (crypto or Rise): Zero, Elite, Reserve, Direct and Instant Reserve: $500. Express: $250 on $25K and $50K accounts, $500 on $100K and $150K accounts.
 Any payout above $1,000 must be requested through Rise. Instant Starter payouts are crypto only.
 Crypto options: USDC (Ethereum), USDT (Tron), BTC, ETH and LTC.
 Processing and fees
@@ -89,7 +89,7 @@ $200K, $300K and $400K Instant accounts: the first two payouts are capped at $10
 2 Step Nano: up to 2% of your starting balance per payout cycle.
 Futures payouts
 All funded Futures accounts receive a 90% profit split . For example, if you make $2,000 profit, you receive $1,800.
-After any approved payout, your drawdown floor locks at starting balance + $100 (for example, $50,100 on a $50,000 account).
+After any approved payout, your drawdown floor locks at starting balance + $100 (for example, $50,100 on a $50,000 account). Instant Reserve is the exception: its floor locks at the starting balance of $50,000 .
 Requirements by plan
 Plan
 When you can request
@@ -109,6 +109,9 @@ Required
 Direct
 Once you hit the profit goal and meet the consistency rule (20% for the 1st payout, 25% for the 2nd, 30% after that)
 Not required
+Instant Reserve
+After 7 qualifying days. No consistency rule. Each payout needs 7 new qualifying days.
+Required
 Where a buffer is required, you can only withdraw profit above the buffer.
 Caps, buffers and targets by account size
 Plan / rule
@@ -181,10 +184,27 @@ $1,000
 $2,000
 $4,000
 $6,000
+Instant Reserve: cap, every payout ($50K only)
+–
+$2,500
+–
+–
+Instant Reserve: buffer
+–
+$1,500
+–
+–
+Instant Reserve: minimum qualifying day
+–
+$250
+–
+–
 Zero: the $8,000 daily profit limit
 If a funded Zero account makes $8,000 net profit in a single trading day, it's closed and you choose between a $3,600 payout for each account that hit the limit (followed by a 30-day cooldown) or moving to Live with a Live Bonus. See Zero account rules and Zero Path to Live .
 Reserve: winning days and net profit
 The winning-day count and the net-profit requirement both reset after each approved payout. Net profit includes all profits and losses since your last approved payout. Example on a $50,000 account: $900 of profit and a $150 losing day gives $750 net profit, which meets the requirement. The net-profit rule only decides when you're eligible; you can still request up to 50% of your total profit, up to your cap.
+Instant Reserve: qualifying days and buffer
+A qualifying day closes at least $250 in profit with your balance closing above $50,000 . A $250+ day doesn't count if your balance is still below $50,000 at the close. After a payout, your balance must still be at least $1,500 above $50,000 , so a full $2,500 payout needs a balance of at least $54,000 . Your qualifying days reset after each payout. See Instant Reserve account rules .
 Reserve: optional daily loss limit (DLL)
 Reserve accounts have no daily loss limit by default. If you chose the optional DLL at checkout (for a lower price), these limits apply:
 Account size

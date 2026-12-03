@@ -6,7 +6,7 @@ Everything for Instant 25K to 150K: no evaluation, the 15% or 20% consistency op
 Values by account size: Instant 25K / Instant 50K / Instant 100K / Instant 150K
 Max drawdown (end of day trailing) : $1,000 / $2,000 / $3,000 / $4,500
 Daily loss limit, if chosen : $500 / $1,000 / $1,500 / $2,250
-Max contracts : 2 minis / 4 minis / 6 minis / 8 minis
+Max contracts : 2 mini / 20 micro / 4 mini / 40 micro / 6 mini / 60 micro / 8 mini / 80 micro
 First reward target (6%) : $1,500 / $3,000 / $6,000 / $9,000
 Later reward targets (5%), per cycle : $1,250 / $2,500 / $5,000 / $7,500
 Reward cap, 15% option : $600 / $1,200 / $1,800 / $2,400
@@ -26,7 +26,7 @@ Specifications by size
 Instant 25K Instant 50K Instant 100K Instant 150K
 Max drawdown (end of day trailing) $1,000 $2,000 $3,000 $4,500
 Daily loss limit, if chosen $500 $1,000 $1,500 $2,250
-Max contracts 2 minis 4 minis 6 minis 8 minis
+Max contracts 2 mini / 20 micro 4 mini / 40 micro 6 mini / 60 micro 8 mini / 80 micro
 First reward target (6%) $1,500 $3,000 $6,000 $9,000
 Later reward targets (5%), per cycle $1,250 $2,500 $5,000 $7,500
 Reward cap, 15% option $600 $1,200 $1,800 $2,400
@@ -53,5 +53,5 @@ Trading rules
 Funded accounts have a 2 minute buffer around high impact news: no opening, closing or triggering of pending orders within 2 minutes before or after a scheduled release.
 Positions cannot be held overnight.
 Resets are not available. If the account is breached, you need to buy a new one.
-Updated 25 November 2026
+Updated 2 December 2026
 Back to top

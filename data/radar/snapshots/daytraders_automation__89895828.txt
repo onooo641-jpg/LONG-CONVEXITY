@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Intraday Trail Accounts
 Static Accounts
@@ -98,7 +100,7 @@ As of today we don't support officially Ninja Trader, MT4, MT5 or Tradingview.
 Use these guides to ensure smooth integration and trading across multiple platforms!
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connect WealthCharts to Rithmic
+Connecting to Rithmic Services
 Onyx Platform FAQ (Rithmic-Powered)
 rTrader Pro Copier
 Connecting Quantower to Rithmic

@@ -1,6 +1,4 @@
 Who owns my Live Funded Account, and why do I need to complete new identity verification? | FTMO.com
-Cyber Monday: Up to 30% Off
-Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

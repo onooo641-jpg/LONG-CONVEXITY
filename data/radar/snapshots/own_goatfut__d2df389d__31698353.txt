@@ -176,7 +176,7 @@ You keep 80% of your profits by default.
 Traders may purchase the optional 90/10 Profit Share Add-On for an additional 20% of the challenge price.
 Flex Challenge
 You keep 80% of your profits by default.
-Traders may purchase the optional 90/10 Profit Share Add-On for an additional 20% of the challenge price.
+The optional 90/10 Profit Share Add-On costs an additional 20% of the challenge price. The 90/10 add-on is only available when the daily drawdown is on. Without a daily drawdown, the split is 80/20.
 GOAT Daily
 You keep up to 90%: 80% of your profits by default, 90% with the add-on.
 Traders may purchase the optional 90/10 Profit Share Add-On for an additional 20% of the challenge price.
@@ -196,7 +196,7 @@ Flex and EOD accounts follow a 50% withdrawal allowance structure. Traders may r
 1-Day-Pass accounts use a 50% payout structure. For each request, 50% of your available profit is paid out and the remaining 50% stays in your account as a profit buffer.
 Instant Classic accounts do not use the 50% withdrawal allowance. Traders should maintain sufficient account balance to remain above their maximum drawdown requirements.
 GOAT Daily accounts do not use the 50% withdrawal allowance. A profit buffer stays in the account and each request is capped by account size, with at least half of every request needing to be profit made since the last payout.
-Updated 25 November 2026
+Updated 2 December 2026
 What are the payout caps and minimum payout amounts?
 A payout cap is the maximum amount you can request during one payout cycle. The cap depends on your account type, account size and, for some plans, how many approved payouts you have already received.
 Minimum payout amount

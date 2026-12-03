@@ -1,6 +1,6 @@
 Quem é um FTMO Trader e como me torno um? | FTMO.com
-Cyber Monday: até 30% de Desconto
-Obtenha Agora
+Oferta especial:
+20% de Desconto no $100K 1-Step Challenge
 {
 document.body.classList.toggle('no-scroll', value);
 });

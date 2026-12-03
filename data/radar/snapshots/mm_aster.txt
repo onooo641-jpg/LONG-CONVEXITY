@@ -1,7 +1,15 @@
-What is Aster? | Aster
+What is Aster? | Asterdex
 For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to page URLs.
-Skip to content
+Skip to content Asterdex
 ⌘ Ctrl k
+Ask
+GitBook Assistant
+I'm here to help you with the docs.
+What is this page about? What should I read next? Can you give an example?
+⌘ Ctrl i
+AI Based on your context
+Send
+Asterdex
 OVERVIEW
 What is Aster?
 Roadmap
@@ -57,7 +65,7 @@ Terms & Conditions
 Privacy Policy
 Powered by GitBook
 On this page
-Copy
+Ask
 On this page
 OVERVIEW
 What is Aster?
@@ -75,5 +83,7 @@ Spot : Spot trading via an order book interface with deep liquidity, extremely l
 Aster also provides yield products under Aster Earn, including the BNB liquid staking derivative asBNB and the yield-bearing stablecoin, USDF.
 Next Roadmap
 Last updated 8 months ago
+Was this helpful?
 Why Aster?
 Explore Aster
+Was this helpful?

@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
@@ -24,6 +26,7 @@ Holiday Calendar 2026
 Glossary
 About DayTraders
 Holiday Calendar 2027
+Payout Rules for All Accounts
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -146,10 +149,10 @@ Wallet purchases are final
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Static Payouts
-EOD Payouts
 About DayTraders
 Paying for Your Order
 Glossary
+How to Request a Payout
 On this page
 What is the DT Wallet?
 How does the DT Wallet work?

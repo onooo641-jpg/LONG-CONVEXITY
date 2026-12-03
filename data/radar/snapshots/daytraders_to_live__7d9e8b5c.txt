@@ -3,6 +3,8 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Evaluation Accounts
+Pro Accounts
 General
 Intraday Trail Accounts
 Static Accounts
@@ -33,7 +35,7 @@ If you're over the limit
 Consistency is checked at the end of every trading day. A day that ends over 25% isn't a Qualifying Day, and you can't pass until you're back within the rule. Keep trading to bring it down, and check your numbers with the Consistency Calculator .
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Consistency
+Static Consistency
 EOD Consistency
 S2F Consistency
 S2L Evaluation

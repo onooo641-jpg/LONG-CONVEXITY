@@ -1,6 +1,6 @@
 Quels instruments puis-je trader et quelle stratégie je suis autorisé à utiliser ? | FTMO.com
-Cyber Monday : jusqu'à 30 % de réduction
-Profitez-en maintenant
+Offre Spéciale :
+20 % de Réduction sur le 1-Step Challenge de 100 000 $.
 {
 document.body.classList.toggle('no-scroll', value);
 });

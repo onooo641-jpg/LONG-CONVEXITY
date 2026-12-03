@@ -1,4 +1,4 @@
-# Prop-firm promo watch (updated 2026-12-02)
+# Prop-firm promo watch (updated 2026-12-03)
 
 Written by `scripts/radar_promos.py` from official pages, daily with the radar. **On page today** = the offer text was on the firm's page in today's fetch. Check the dates and the exact product at checkout. Promo codes are for your own use only (each firm's terms).
 
@@ -14,15 +14,16 @@ Written by `scripts/radar_promos.py` from official pages, daily with the radar. 
 
 | On page today | Firm | % off | Code | Dates | First seen | Last seen | Text | Page |
 |---|---|---|---|---|---|---|---|---|
-| **yes** | Funded Futures Network | 70 | NEXUS |  | 2026-12-02 | 2026-12-02 | 40 $658 Trading Platform 70% off Nexus Trader Nexus Connect 50% off Rithmic Onyx 50% off DeepCharts dxFeed 70 % off with NEXUS · applied 70% Discount Applied wi | https://fundedfuturesnetwork.com/ |
-| **yes** | Funded Futures Network | 70 | NEXUS |  | 2026-12-02 | 2026-12-02 | Take 70% off any Steady or Max account, any size, with code NEXUS | https://fundedfuturesnetwork.com/ |
-| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | 70% off Nexus | https://fundedfuturesnetwork.com/ |
-| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | Funded Futures Prop Firm / Same-Day Payouts / Funded Futures Network Futures Perps New 24/7 · 134 Markets 70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max | https://fundedfuturesnetwork.com/ |
-| **yes** | Topstep | 15 |  |  | 2026-12-01 | 2026-12-02 | Anyone new to Topstep who enters it at checkout gets 15% off their first account purchase | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
-| **yes** | Topstep | 20 |  |  | 2026-12-01 | 2026-12-02 | The standard offer is 20% off an eligible Topstep purchase (Trading Combine, Topstep Labs, or an Evaluation Challenge) when you check out with an affiliate’s co | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
-| **yes** | Topstep | 20 |  |  | 2026-12-01 | 2026-12-02 | n Challenges), which are operated by TopstepTrader LLC and marketed publicly under the Topstep brand (the “ Prop Program(s) ”) purchase, the Code User receives  | https://www.topstep.com/affiliate-terms-and-conditions |
-| **yes** | Topstep | 50 |  |  | 2026-12-01 | 2026-12-02 | Be sure to generate a new handle-based code to offer and receive 50% off | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
-| **yes** | Topstep | 50 |  | until December 7, 2026 | 2026-12-01 | 2026-12-02 | 🦃 Friendsgiving Promotion: Starting November 16, 2026, through December 7, 2026, your Referral Code will offer 50% off (up from the standard 15%) | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
+| **yes** | Funded Futures Network | 70 |  |  | 2026-12-03 | 2026-12-03 | FFN Futures Prop Firm / Same-Day Payouts & EOD Drawdown Futures Perps New 24/7 · 134 Markets 70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max Accounts Rul | https://fundedfuturesnetwork.com/ |
+| **yes** | Funded Futures Network | 70 | NEXUS |  | 2026-12-02 | 2026-12-03 | 40 $658 Trading Platform 70% off Nexus Trader Nexus Connect 50% off Rithmic Onyx 50% off DeepCharts dxFeed 70 % off with NEXUS · applied 70% Discount Applied wi | https://fundedfuturesnetwork.com/ |
+| **yes** | Funded Futures Network | 70 | NEXUS |  | 2026-12-02 | 2026-12-03 | Take 70% off any Steady or Max account, any size, with code NEXUS | https://fundedfuturesnetwork.com/ |
+| **yes** | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-03 | 70% off Nexus | https://fundedfuturesnetwork.com/ |
+| **yes** | Topstep | 15 |  |  | 2026-12-01 | 2026-12-03 | Anyone new to Topstep who enters it at checkout gets 15% off their first account purchase | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
+| **yes** | Topstep | 20 |  |  | 2026-12-01 | 2026-12-03 | The standard offer is 20% off an eligible Topstep purchase (Trading Combine, Topstep Labs, or an Evaluation Challenge) when you check out with an affiliate’s co | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
+| **yes** | Topstep | 20 |  |  | 2026-12-01 | 2026-12-03 | n Challenges), which are operated by TopstepTrader LLC and marketed publicly under the Topstep brand (the “ Prop Program(s) ”) purchase, the Code User receives  | https://www.topstep.com/affiliate-terms-and-conditions |
+| **yes** | Topstep | 50 |  |  | 2026-12-01 | 2026-12-03 | Be sure to generate a new handle-based code to offer and receive 50% off | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
+| **yes** | Topstep | 50 |  | until December 7, 2026 | 2026-12-01 | 2026-12-03 | 🦃 Friendsgiving Promotion: Starting November 16, 2026, through December 7, 2026, your Referral Code will offer 50% off (up from the standard 15%) | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
+| no | Funded Futures Network | 70 |  |  | 2026-12-02 | 2026-12-02 | Funded Futures Prop Firm / Same-Day Payouts / Funded Futures Network Futures Perps New 24/7 · 134 Markets 70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max | https://fundedfuturesnetwork.com/ |
 | no | Topstep | 50 |  | until the end of November | 2026-12-01 | 2026-12-01 | 🦃 Friendsgiving Promotion: Starting November 16, 2026, through the end of November, your Referral Code will offer 50% off (up from the standard 15%) | https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions |
 
 ## Pages not reachable today (not worked around)

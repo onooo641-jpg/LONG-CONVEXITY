@@ -1,7 +1,7 @@
 Welcome to Across | Across Docs
 Ask AI
 Search ⌘ K
-Introduction API Reference
+Introduction API Reference Contracts
 Introduction
 Introduction
 Welcome to Across Get Started

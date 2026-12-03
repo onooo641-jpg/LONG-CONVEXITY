@@ -1,4 +1,4 @@
-Verified Payouts | Funded Futures Network
+Verified Prop Firm Payouts | Funded Futures Network
 Futures
 Perps New 24/7 · 134 Markets
 70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max Accounts
@@ -16,17 +16,17 @@ Merch
 Contact
 Login
 Signup
-Verified Payouts
+Verified FFN Trader Payouts
 Every completed trader payout, straight from our payout ledger. Names are masked to protect our traders.
 Accounts
 300,000+
 Total payouts
-2,866
+2,876
 Total paid
-$5,350,593
-Live ledger Updated Dec 1, 2026 Identities masked
+$5,361,053
+Live ledger Updated Dec 2, 2026 Identities masked
 Total paid over time
-Dec 26 $5,350,593 paid to date
+Dec 26 $5,361,053 paid to date
 Payout history
 Trader
 Paid date
@@ -34,68 +34,68 @@ Method
 Requested
 Paid
 Receipt
-J••••• F•••••
-1 Dec 2026
-Rise
-Requested $1,800
-$1,800
-View receipt
-M••••• C•••••
-1 Dec 2026
+O••••• S•••
+2 Dec 2026
 Wise
-Requested $302
-$302
+Requested $2,700
+$2,700
 Completed
-L••••• S•••••
-30 Nov 2026
-Rise
-Requested $878
-$878
-View receipt
-R•••• I•••••
-30 Nov 2026
-Rise
-Requested $800
-$800
-View receipt
-O••• B•••••
-30 Nov 2026
-Rise
-Requested $1,200
-$1,200
-View receipt
-T••••• C•••
-30 Nov 2026
-Rise
-Requested $1,803
-$1,803
-View receipt
-T••••• C•••
-30 Nov 2026
-Rise
-Requested $2,000
-$2,000
-View receipt
-S••••• Y•••••
-30 Nov 2026
-Rise
-Requested $786
-$786
-View receipt
-O••• B•••••
-30 Nov 2026
-Rise
-Requested $500
-$500
-View receipt
-P•••• L•••••
-30 Nov 2026
-Rise
-Requested $250
-$250
-View receipt
+F••••• V•••••
+2 Dec 2026
+Wise
+Requested $987
+$987
+Completed
+K•••• M••••
+2 Dec 2026
+Wise
+Requested $409
+$409
+Completed
+M••••• H•••••
+2 Dec 2026
+Wise
+Requested $738
+$738
+Completed
+M••••• B•••••
+2 Dec 2026
+Wise
+Requested $936
+$936
+Completed
+A••••• C•••••
+2 Dec 2026
+Wise
+Requested $640
+$640
+Completed
+F•••• V•••••
+2 Dec 2026
+Wise
+Requested $350
+$350
+Completed
+E••••• M•••••
+2 Dec 2026
+Wise
+Requested $1,900
+$1,900
+Completed
+J••••• J•••••
+2 Dec 2026
+Wise
+Requested $900
+$900
+Completed
+Z••••• T•••••
+2 Dec 2026
+Wise
+Requested $900
+$900
+Completed
 Newer
-Page 1 of 287
+Page 1 of 288
 Older
 Choose Your Account
 Account Type

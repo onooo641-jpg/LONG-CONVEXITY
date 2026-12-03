@@ -1,6 +1,6 @@
 Nhà giao dịch FTMO là ai và làm thế nào để đạt được danh hiệu này? | FTMO.com
-Cyber Monday: giảm đến 30%
-Nhận ngay
+Ưu đãi đặc biệt:
+giảm 20% cho Thử thách FTMO 1-Bước $100K
 {
 document.body.classList.toggle('no-scroll', value);
 });
