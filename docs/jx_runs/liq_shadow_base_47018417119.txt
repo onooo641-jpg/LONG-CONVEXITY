@@ -1,0 +1,16 @@
+base: v2 start, head 65370347
+base: loaded 47408 cached positions
+base: recalibrated 733 cached positions
+base: positions ready: 47408 users, 13350 with debt
+base: reopened 228 recorded unhealthy episodes
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65370713, head 65370712'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65371324, head 65371304'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65371638, head 65371636'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65371835, head 65371812'}
+base: head 65372168 cycles 49 debtors 13351 cand 208 last_cycle 4229 ms rpc ok/err 466/7
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65373331, head 65373283'}
+base: head 65373667 cycles 102 debtors 13351 cand 208 last_cycle 4618 ms rpc ok/err 881/8
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65374077, head 65374075'}
+base: head 65375171 cycles 155 debtors 13353 cand 207 last_cycle 4481 ms rpc ok/err 1290/9
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65375971, head 65375968'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 65376012, head 65375989'}
