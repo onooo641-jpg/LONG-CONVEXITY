@@ -1885,3 +1885,10 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **W replay gate:** 60 of 60 sessions identical (live engine vs whole-day replay). W does not repaint.
 - **#873:** all 1,000 combinations done on Actions (11:54). The merge and its re-run are running locally.
 - **#820:** 126 of 150, no new session. **Forward log and wick529:** the 3 Dec session is not closed yet.
+- **2026-12-03 #873 FAIL.**
+  - The third search: 1,000 combinations, worst-case fills, bar +20% over W.
+  - The top 3 vetted on HOLDOUT, worst case: best Lucid $13,109 vs W $14,454 and Topstep $10,769 vs $9,834.
+  - Merge re-run identical.
+  - Across 3,000 combinations, W stays best. A +50% gain needs a new signal, not new settings.
+  - #820b (second UniswapX window, `data/uniswapx_shadow2`) is running.
+  - Summary: `docs/WELCOME_BACK_20261203.md`.

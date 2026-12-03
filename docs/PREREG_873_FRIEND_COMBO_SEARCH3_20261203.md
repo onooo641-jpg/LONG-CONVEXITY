@@ -47,3 +47,34 @@ Every figure is worst-case.
 - **Merge:** `uv run python -m scripts.friend_combo_873_20261203 | tee docs/jx_runs/friend_combo_873_20261203.txt`. Re-run
   once and confirm identical.
 - **Caveat:** HOLDOUT is on its third look. Any pass still needs forward-log sessions before Jx switches the live rules.
+
+## Result (2026-12-03): FAIL (W stays best)
+**Benchmark.** W, worst case (strict fills, or strict + 1 min late, whichever is worse):
+
+| Window | Lucid | Topstep |
+|---|---|---|
+| SEARCH | $2,246 | $1,055 |
+| VALIDATE | $18,393 | $21,496 |
+| HOLDOUT | $14,454 | $9,834 |
+
+**Steps 1–2.** 5 combinations vetted.
+
+**Step 3.** HOLDOUT for the top 3 (third look at 2024–26). All fail; none comes close to the 1.20 × bar at both firms.
+
+| lookback | pen | confirm | target | max stop | Lucid | Topstep |
+|---|---|---|---|---|---|---|
+| 6 | 0.5 | 45 | 0.5 | 40 | $13,109 (−9%) | $10,769 (+10%) |
+| 8 | 1.0 | 45 | 0.5 | 50 | $11,877 | $8,338 |
+| 5 | 1.0 | 45 | 0.55 | 50 | $10,041 | $6,496 |
+
+**Jx's list (addendum F).** 95 of 1,000 combinations beat W over 2021–26 at both firms. The best is lookback 6,
+pen 1, confirm 40, FVG 0.5, target 0.4, max stop 60: Lucid $19.3K vs $16.5K (+17%), Topstep $19.8K vs $15.8K (+25%).
+Its HOLDOUT is about equal to W's (Lucid $15.9K, Topstep $11.7K), so its gain comes from 2021–23, the window it was
+chosen on.
+
+**Conclusion.**
+- Over three searches (3,000 combinations), no setting beats W by ≥ 20% on the held-out years under harsh execution.
+- W is near the top of what these rules can do.
+- A +50% gain would need a new signal or more accounts, not a new setting.
+
+Merge: `docs/jx_runs/friend_combo_873_20261203.txt`. The re-run identity check is recorded in FIGURES_LEDGER COMBO873.
