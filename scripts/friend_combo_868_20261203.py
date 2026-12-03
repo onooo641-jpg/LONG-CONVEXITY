@@ -175,7 +175,7 @@ def all_combos(upto_round=3):
     return combos
 
 
-def chunk(i, k):
+def chunk(i, k, only_round=None):
     """Run combos i, i+k, ... (4 parallel processes). Each result is saved as soon as it is computed and skipped on a
     restart, so a container restart loses at most the combinations in flight. The split does not change the result."""
     import json
@@ -183,7 +183,9 @@ def chunk(i, k):
     import pandas as pd
     bars = D.load("1m")
     bars = bars[bars.ts >= pd.Timestamp("2015-12-01", tz="UTC")].reset_index(drop=True)   # identical trades, 19% faster (checked)
-    for r in range(4):
+    for r in (range(4) if only_round is None else [only_round]):
+        if only_round is not None:
+            assert ready(r * ROUND), f"round {r} needs every result before {r * ROUND}"
         while not ready(r * ROUND):
             time.sleep(60)
         combos = all_combos(r)
@@ -290,6 +292,7 @@ if __name__ == "__main__":
     if "--chunk" in sys.argv:
         OUT.mkdir(parents=True, exist_ok=True)
         i, k = map(int, sys.argv[sys.argv.index("--chunk") + 1].split("/"))
-        chunk(i, k)
+        rd = int(sys.argv[sys.argv.index("--round") + 1]) if "--round" in sys.argv else None
+        chunk(i, k, rd)
     else:
         main()

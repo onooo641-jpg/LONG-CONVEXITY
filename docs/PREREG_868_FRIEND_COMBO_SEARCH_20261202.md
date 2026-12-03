@@ -122,3 +122,14 @@ Replaces addendum G's sampling plan. Selection and reporting (C–F) are unchang
     thoroughly and nothing better is missed right next to a good one.
   - Any remaining slots are guided/explore, re-learned from 0–749. Seed 5.
 - Every result records its phase. The report shows phase counts in Jx's list.
+
+## Addendum I (2026-12-03): where it runs (speed only, no rule change)
+- **Where:** rounds 1–3 run on GitHub Actions (`.github/workflows/combo868.yml`): 20 runners × 4 processes each.
+  - The repo is public, so this costs nothing.
+  - Same code, same `data/raw` shards. Results are committed to `data/combo868/`.
+- **Why the data is the same:** CI data ends 2026-12-01, the local run's 2026-11-27. Every window ends by 2026-10-29
+  (`HI`), so no result can change.
+- **Extra input:** CI needs `data/processed/ideas_orders_NQ.parquet` (read at import by a helper module). The identical
+  file is committed at `data/public/combo868_ci/`.
+- **Identity check:** combinations computed both locally and in CI must be byte-identical in their `ev` figures. Any
+  difference stops the CI path.
