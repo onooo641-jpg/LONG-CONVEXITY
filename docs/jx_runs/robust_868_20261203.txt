@@ -1,0 +1,28 @@
+#868 addendum J robustness; $/yr per account SEARCH / VALIDATE / HOLDOUT, $1,300 risk
+
+  base                 B  n= 2185 win 63.4% | Lucid $  3,659 / $ 11,007 / $ 15,796 | Topstep $  2,379 / $  7,379 / $ 14,192
+                       W  n= 1878 win 79.7% | Lucid $  4,732 / $ 24,070 / $ 19,680 | Topstep $  3,222 / $ 27,356 / $ 19,185
+                       #2 [info] n= 2222 | Lucid $  5,179 / $ 20,899 / $ 20,190 | Topstep $  4,267 / $ 21,988 / $ 19,331
+                       #3 [info] n= 2073 | Lucid $  4,373 / $ 21,025 / $ 19,593 | Topstep $  2,520 / $ 26,490 / $ 19,401
+  R1 exit through      B  n= 2185 win 62.5% | Lucid $  3,595 / $  9,966 / $ 15,156 | Topstep $  2,340 / $  6,349 / $ 13,745
+                       W  n= 1878 win 78.5% | Lucid $  3,690 / $ 23,189 / $ 17,162 | Topstep $  2,561 / $ 26,604 / $ 16,260  -> ok
+                       #2 [info] n= 2222 | Lucid $  3,967 / $ 20,053 / $ 18,790 | Topstep $  3,422 / $ 20,660 / $ 17,338
+                       #3 [info] n= 2073 | Lucid $  3,325 / $ 20,124 / $ 16,772 | Topstep $  2,192 / $ 23,861 / $ 15,300
+  R2 entry through     B  n= 2178 win 61.7% | Lucid $  3,282 / $  8,698 / $ 13,203 | Topstep $  2,143 / $  5,674 / $ 10,884
+                       W  n= 1872 win 78.2% | Lucid $  3,032 / $ 22,175 / $ 16,471 | Topstep $  2,238 / $ 25,607 / $ 12,906  -> ok
+                       #2 [info] n= 2215 | Lucid $  3,805 / $ 19,557 / $ 17,798 | Topstep $  3,901 / $ 20,943 / $ 13,420
+                       #3 [info] n= 2063 | Lucid $  3,907 / $ 19,359 / $ 16,212 | Topstep $  1,766 / $ 22,046 / $ 10,948
+  R3 both through      B  n= 2178 win 60.8% | Lucid $  3,218 / $  8,051 / $ 12,572 | Topstep $  2,104 / $  5,625 / $ 10,959
+                       W  n= 1872 win 77.0% | Lucid $  2,352 / $ 20,829 / $ 15,152 | Topstep $  1,154 / $ 22,474 / $ 11,703  -> ok
+                       #2 [info] n= 2215 | Lucid $  3,073 / $ 17,899 / $ 16,854 | Topstep $  1,365 / $ 19,132 / $ 12,465
+                       #3 [info] n= 2063 | Lucid $  2,365 / $ 17,840 / $ 14,584 | Topstep $  1,420 / $ 19,213 / $  9,240
+  R4 entry 1 min late  B  n= 2087 win 63.2% | Lucid $  3,475 / $  8,404 / $ 13,369 | Topstep $  1,867 / $  4,907 / $ 13,885
+                       W  n= 1792 win 79.4% | Lucid $  4,902 / $ 21,579 / $ 16,924 | Topstep $  3,172 / $ 23,566 / $ 15,343  -> ok
+                       #2 [info] n= 2132 | Lucid $  6,307 / $ 18,682 / $ 16,859 | Topstep $  3,711 / $ 20,666 / $ 14,819
+                       #3 [info] n= 1979 | Lucid $  4,738 / $ 20,802 / $ 18,544 | Topstep $  3,279 / $ 20,077 / $ 14,671
+
+  R5 coin flip (full 2016-26, 200 runs, seed 1):
+    W Lucid: real $154,813 vs coin flip median $10,274 (94% positive), dip $-321 -> ok
+    W Topstep: real $156,259 vs coin flip median $1,118 (56% positive), dip $-643 -> ok
+
+VERDICT #868 robustness: W SURVIVES all checks
