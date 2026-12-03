@@ -1,4 +1,10 @@
 import pandas as pd
+import pytest
+
+from ict import data as D
+
+if not (D.PROCESSED_DIR / "ideas_orders_NQ.parquet").exists():   # local-only file (gitignored); absent in CI
+    pytest.skip("needs data/processed/ideas_orders_NQ.parquet", allow_module_level=True)
 
 from scripts.stacking_830_20261201 import per_day, stop_after_loss
 
