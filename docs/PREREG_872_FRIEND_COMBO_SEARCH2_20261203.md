@@ -67,3 +67,23 @@ Same as #868 addendum J, against W:
   once and confirm identical output.
 - **Caveat:** HOLDOUT is now on its second look. Any pass still needs the forward log before Jx changes the live
   rules.
+
+## Addendum A (2026-12-03, after the verdict line, before any robustness figure)
+The merge printed one registered PASS:
+- **W2** = lookback 3, penetration 1.0, confirm 75, FVG 0.75, mid, buffer 0.25, target 0.5R, max stop 30, min stop 5,
+  sweeps until 14:00 ET, CHoCH required.
+- **HOLDOUT, strict fills:** Lucid $16,758 vs W $15,152 (+10.6%); Topstep $14,345 vs W $11,703 (+22.6%). The Lucid margin
+  is thin.
+- **Note:** the verdict line's label reads "#868" (text copied from the #868 script). It is #872's verdict; the label
+  stays so the re-run stays comparable.
+
+**Robustness (kill-only), `scripts/robust_872_20261203.py`.** Each check compares W2 with W under the same stress.
+
+| Check | Rule for W2 to survive |
+|---|---|
+| R1 entry 1 minute late (strict fills) | W2 ≥ W in VALIDATE and HOLDOUT at both firms |
+| R2 touch fills | same |
+| R3 coin flip, full 2016–26, 200 runs, seed 1, strict fills | W2 real > coin-flip median at both firms |
+
+- **Kill rule:** W2 fails if any check fails. Absolute $/yr is reported.
+- **Information only:** #1 and #3 of Jx's list.
