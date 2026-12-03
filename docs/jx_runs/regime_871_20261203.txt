@@ -1,0 +1,8 @@
+#871 regime switch-off, friend's strategy $1,300 0.75R, one account; $/yr EARLY / SEARCH / VALIDATE / HOLDOUT
+
+  no switch      Lucid $   -245 / $  3,659 / $ 11,007 / $ 15,796 | Topstep $   -715 / $  2,379 / $  7,379 / $ 14,192
+  switch N=40        Lucid $   -115 / $  2,195 / $  9,406 / $ 13,251 | Topstep $   -661 / $  1,624 / $  7,099 / $ 14,054   trades kept 51% / 59% / 76% / 87%
+  switch N=20  [info]Lucid $    -72 / $  2,395 / $  7,011 / $  9,813 | Topstep $   -688 / $  1,745 / $  3,949 / $ 12,501   trades kept 47% / 56% / 66% / 75%
+  switch N=60  [info]Lucid $   -115 / $  3,004 / $  9,427 / $ 10,758 | Topstep $   -661 / $  1,812 / $  7,088 / $ 11,377   trades kept 47% / 63% / 76% / 87%
+
+VERDICT #871 (N=40): fail

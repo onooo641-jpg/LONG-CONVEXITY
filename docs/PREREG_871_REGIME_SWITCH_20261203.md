@@ -22,3 +22,16 @@ resumes when they recover, could protect the plan whatever the market does next.
 - VALIDATE + HOLDOUT $/yr with the switch is ≥ 90% of without (it costs at most 10% in the good regime).
 
 **Command:** `uv run python -m scripts.regime_871_20261203 | tee docs/jx_runs/regime_871_20261203.txt`; re-run once.
+
+## Result (`docs/jx_runs/regime_871_20261203.txt`): FAIL; the switch is not worth it
+| One account, $/yr | EARLY 2010–15 | SEARCH 2016–20 | VALIDATE 2021–23 | HOLDOUT 2024–26 |
+|---|---|---|---|---|
+| Lucid, no switch | −$245 | $3,659 | $11,007 | $15,796 |
+| Lucid, switch N=40 | −$115 | $2,195 | $9,406 | $13,251 |
+| Topstep, no switch | −$715 | $2,379 | $7,379 | $14,192 |
+| Topstep, switch N=40 | −$661 | $1,624 | $7,099 | $14,054 |
+
+- **Lucid:** the switch costs 15% of 2021–26 (limit 10%) and lowers 2016–20. Fails.
+- **N = 20 and 60 (information):** worse.
+- **Useful finding:** with no edge (2010–15), a prop account loses only about $250–700/yr, because the loss is capped
+  at fees. The forward log is a sufficient guard; no automatic switch is needed.
