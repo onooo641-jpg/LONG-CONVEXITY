@@ -35,3 +35,5 @@ resumes when they recover, could protect the plan whatever the market does next.
 - **N = 20 and 60 (information):** worse.
 - **Useful finding:** with no edge (2010–15), a prop account loses only about $250–700/yr, because the loss is capped
   at fees. The forward log is a sufficient guard; no automatic switch is needed.
+
+**Re-run (2026-12-03):** identical output confirmed (diff empty).
