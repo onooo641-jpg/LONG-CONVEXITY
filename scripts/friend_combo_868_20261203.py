@@ -142,6 +142,27 @@ def main():
             f"{f} ${ev[f]['HOLDOUT']:,.0f} vs ${bench[f]['HOLDOUT']:,.0f}" for f in FIRMS) + f" -> {'PASS' if ok else 'fail'}", flush=True)
         if ok:
             passed.append(kw)
+    # Addendum F (Jx): every combination beating the benchmark over 2021-26 at both firms and not worse in 2016-20
+    def regime(ev, f):
+        v, h = ev[f]["VALIDATE"], ev[f]["HOLDOUT"]
+        return (v * 3.0 + h * (2026.83 - 2024.0)) / (3.0 + 2026.83 - 2024.0)   # time-weighted $/yr 2021-01..2026-10
+    lst = [r for r in res if all(regime(r[2], f) >= regime(bench, f) and r[2][f]["SEARCH"] >= bench[f]["SEARCH"] for f in FIRMS)]
+    lst.sort(key=lambda r: -min(regime(r[2], f) for f in FIRMS))
+    print(f"\nADDENDUM F (Jx's list): {len(lst)} of {len(res)} combinations beat the benchmark over 2021-26 at both firms "
+          "and are no worse in 2016-20")
+    print("  benchmark 2021-26 $/yr: " + ", ".join(f"{f} ${regime(bench, f):,.0f}" for f in FIRMS))
+    for n, (s_, kw, ev) in enumerate(lst, 1):
+        held = all(ev[f]["VALIDATE"] >= bench[f]["VALIDATE"] and ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] for f in FIRMS)
+        nb = neighbours(kw)
+        lone = bool(nb) and sum(nb) / len(nb) < bench_v
+        extra = ""
+        if n <= 20:
+            e = early(bars, kw)
+            extra = " | 2010-15 " + ", ".join(f"{f} ${e[f]:,.0f}" for f in FIRMS)
+        print(f"  {n:>3}. " + ", ".join(f"{k}={v}" for k, v in kw.items()))
+        print("       2021-26 " + ", ".join(f"{f} ${regime(ev, f):,.0f}" for f in FIRMS) + " | "
+              + " | ".join(f"{f} {ev[f]['SEARCH']:,.0f}/{ev[f]['VALIDATE']:,.0f}/{ev[f]['HOLDOUT']:,.0f}" for f in FIRMS)
+              + f" | held-out pass: {'YES' if held else 'no'} | {'LONE PEAK' if lone else 'plateau ok'}{extra}", flush=True)
     print(f"\nVERDICT #868: {'combination(s) beating the benchmark by >= 20% at both firms: ' + str(passed) if passed else 'no combination beats the original rules at 0.75R by the registered margin'}")
 
 

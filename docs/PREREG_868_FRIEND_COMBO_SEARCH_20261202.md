@@ -71,3 +71,18 @@ Benchmark: the original rules at 0.75R, $1,300.
   after the non-flagged ones in the vetting order. Nothing is removed for lack of neighbours.
 - **Forward logging:** whatever the verdict, the top 3 vetted combinations are added to the daily forward log
   (`forward_822`) as paper variants, so unseen evidence accumulates from the next session.
+
+## Addendum F (2026-12-03, Jx's decision, before any combination's result was read): list every qualifier
+Jx: select on all of 2021–Nov 2026, vet on 2016–20, and show **every** combination that meets the criteria, not
+only the top 3. Jx then decides.
+- **Jx's list:**
+  - every combination whose 2021-01..2026-10 $/yr (VALIDATE and HOLDOUT together, time-weighted) is ≥ the
+    benchmark's at **both** firms;
+  - and whose SEARCH (2016–20) $/yr is ≥ the benchmark's at both firms.
+  - Sorted by the minimum over firms of the 2021–26 $/yr; every window printed.
+- **Stated cost:** with 2024–26 used for choosing, no unseen backtest years remain; the forward log is the only
+  judge for this list.
+- **Flag per listed combination: "held-out pass"** if it also meets the stricter rule (VALIDATE ≥ benchmark and
+  HOLDOUT ≥ 1.20 × benchmark at both firms). This shows which ones are more than a recent fit.
+- **Also reported:** the plateau flag (addendum E), and EARLY 2010–15 as information for the top 20 of the list.
+- Addendum D's procedure is still printed (the stricter view) for comparison.
