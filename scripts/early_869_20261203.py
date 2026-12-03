@@ -17,6 +17,8 @@ from strategies.ltf_sweep import LTFSweepConfig, generate_orders  # noqa: E402
 
 LO, HI = "2010-06-07", "2016-01-01"
 M.WIN["EARLY"] = (LO, HI)
+import scripts.portfolio_20261120 as PF  # noqa: E402
+PF.DAYS = pd.date_range(LO, HI, freq="D", tz="UTC")   # the daily calendar is 2016-2026 by default (mechanical fix)
 
 
 def early_trades(bars, tr, risk):

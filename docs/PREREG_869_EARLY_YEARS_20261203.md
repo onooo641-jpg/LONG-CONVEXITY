@@ -22,3 +22,7 @@ not affected.
 
 **Command:** `uv run python -m scripts.early_869_20261203 | tee docs/jx_runs/early_869_20261203.txt`; re-run once,
 identical.
+
+## Addendum A (mechanical fix, before any prop figure was produced)
+`portfolio_20261120.DAYS` (the daily calendar behind `M.series`) is fixed to 2016–2026, so the EARLY window came back
+empty. The calendar is set to 2010-06-07..2016-01-01 for this script. No rule changes.
