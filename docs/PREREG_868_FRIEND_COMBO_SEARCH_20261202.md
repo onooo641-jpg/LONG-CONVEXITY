@@ -27,3 +27,10 @@ whose SEARCH and VALIDATE are each ≥ the benchmark's at both firms.
 - Everything is reported.
 
 **Command:** `uv run python -m scripts.friend_combo_868_20261203 | tee docs/jx_runs/friend_combo_868_20261203.txt`
+
+## Addendum A (2026-12-03 ~01:00 UTC, before any combination's result was read): 1,000 combinations
+- Jx: 200 is not enough. N = 1,000, drawn from the same seeded sequence, so the first 200 are unchanged and kept.
+- Selection and pass rule unchanged: top 3 by min over firms of SEARCH+VALIDATE; HOLDOUT ≥ 1.20 × benchmark at both
+  firms; SEARCH and VALIDATE ≥ benchmark.
+- **Speed:** bars from 2015-12-01 instead of 2010-06 are used only if a check shows the trades are identical; all
+  scoring starts 2016-01-01 anyway.

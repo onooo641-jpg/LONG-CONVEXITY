@@ -20,7 +20,7 @@ SPACE = {
     "entry_at": ["mid", "shallow", "deep"], "stop_buffer_points": [0.5, 1.0, 2.0],
     "target_r": [0.5, 0.6, 0.75, 1.0, 1.25], "max_risk_points": [60.0, 90.0, 120.0, 200.0],
 }
-N = 200
+N = 1000
 from pathlib import Path  # noqa: E402
 OUT = Path(__file__).resolve().parent.parent / "data" / "cache" / "combo868"   # gitignored cache; resumable
 
