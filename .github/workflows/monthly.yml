@@ -55,5 +55,10 @@ jobs:
             echo "nothing changed"
           else
             git commit -m "Monthly update $(date -u +%Y-%m-%d)"
-            git push
+            ok=0
+            for i in 1 2 3 4 5; do
+              git pull --rebase --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }
+              sleep $((i * 10))
+            done
+            [ "$ok" = 1 ]
           fi
