@@ -1,2 +1,2 @@
-# #820 shadow quoter: DIR HOURS_TOTAL (stops at 150 RFQ-won orders or 96 h)
-data/uniswapx_shadow 96
+# #820b confirmation window: DIR HOURS_TOTAL (stops at 150 RFQ-won orders or 96 h; docs/PREREG_820B_UNISWAPX_SHADOW_CONFIRM_20261203.md)
+data/uniswapx_shadow2 96

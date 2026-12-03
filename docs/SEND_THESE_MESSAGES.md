@@ -43,3 +43,15 @@ Order: 1 and 2 first (they decide the main plan).
 > (3) Can I connect through NinjaTrader 8 desktop (Rithmic or Tradovate), and what is the commission per side on MNQ/MES?
 > (4) How many funded accounts may one person hold, and may I copy my own trades across my own accounts?
 > Thank you.
+
+## 7. Uniswap Labs (quoters@uniswap.org): only if you want to try the UniswapX quoter (#820)
+> Hello, I'm an individual in Malaysia interested in becoming a UniswapX RFQ quoter on Arbitrum. Before applying:
+> 1. Can a single person from Malaysia be onboarded? Is KYC or a company required?
+> 2. Are there minimum volume, capital or uptime requirements? What triggers the circuit breaker?
+> 3. May a quoter fill atomically through public aggregator routes (e.g. KyberSwap/ParaSwap) with no inventory?
+> 4. Are there any fees or revenue share for quoters?
+> 5. Is Arbitrum RFQ open to new quoters now, and for which pairs?
+> 6. Any rule against quote logic that relies on third-party aggregator APIs?
+> Thank you.
+
+Background: `docs/PLAN_820_STAGE1_QUOTER_20261203.md`. A confirmation window (#820b) is running first.
