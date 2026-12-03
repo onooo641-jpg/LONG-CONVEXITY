@@ -1891,4 +1891,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Merge re-run identical.
   - Across 3,000 combinations, W stays best. A +50% gain needs a new signal, not new settings.
   - #820b (second UniswapX window, `data/uniswapx_shadow2`) is running.
-  - Summary: `docs/WELCOME_BACK_20261203.md`.
+  - Summary: `docs/updates/2026-12-03_welcome_back.md`.

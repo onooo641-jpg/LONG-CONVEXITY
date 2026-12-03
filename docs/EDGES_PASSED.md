@@ -1,3 +1,5 @@
+> **Superseded 2026-12-03:** #529 had a look-ahead and the wick family is decaying. Current status: `docs/START_HERE.md` section 3 (#522); everything else: `docs/OTHER_RESULTS.md`. Kept for the record.
+
 # Edges that passed: non-prop, own capital or approval-gated (updated 2026-12-01)
 
 > **2026-12-01 correction (`docs/PREREG_529_EXECUTOR_20261201.md`).** The #529 headline ($15,118/yr on $15K) contains a

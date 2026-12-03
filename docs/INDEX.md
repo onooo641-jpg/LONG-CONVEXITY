@@ -1,7 +1,8 @@
 # Map of this repo, by workstream
 
-**New readers: open `docs/START_HERE.md` first** (every result sorted from what works to what failed).
-**Non-prop edges that passed, on one page: `docs/EDGES_PASSED.md`.**
+**New readers: open `docs/START_HERE.md` first** (the three things that matter: the friend's strategy and W, #820 UniswapX,
+wick bids #522). **Everything else, including every failure: `docs/OTHER_RESULTS.md`.** Daily summaries: `docs/updates/`.
+Older long results page: `docs/archive/START_HERE_full_20261129.md`. Older non-prop "passed" list: `docs/EDGES_PASSED.md`.
 
 The repo holds three separate things. They share tools (backtest engine, pre-registration rules, figures
 ledger) but **not** results: a number from one workstream says nothing about another.
@@ -14,7 +15,7 @@ firms' rules. Status: backtest + paper forward log; first live Topstep account b
 
 | What | Where |
 |---|---|
-| **Latest state (2026-12-02): Jx's own session strategies (#829) and every correction since; numbers to use now** | **`docs/WELCOME_BACK_20261202.md`** (top table), details `docs/NOTES_JX.md` from "2026-12-01 — #840" on, candidates #821–#849 |
+| **Latest state (2026-12-02): Jx's own session strategies (#829) and every correction since; numbers to use now** | **`docs/updates/2026-12-02_welcome_back.md`** (top table), details `docs/NOTES_JX.md` from "2026-12-01 — #840" on, candidates #821–#849 |
 | What the business is and how it works | `README.md` |
 | How to go live (Chinese) and the live-account checklist | `docs/GO_LIVE.md`, `docs/WINDOWS_SETUP.md`, `bridge/README.md` |
 | **Going live on Lucid / DayTraders (CrossTrade): status, next steps, checklist** | **`docs/HANDOFF_GO_LIVE_CROSSTRADE.md`** (start here), technical guide `docs/GO_LIVE_MULTIFIRM.md` |
