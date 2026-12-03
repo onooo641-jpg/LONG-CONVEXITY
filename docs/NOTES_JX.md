@@ -1865,3 +1865,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - 3/5/10 bps are still negative.
   - Verdict at 150.
 - **forward_822:** 2 Dec already logged; 3 Dec comes after today's close.
+
+## 2026-12-03 08:25 UTC check-in
+- **#868:** robustness re-run identical; done.
+- **#872:** all 1,000 combinations finished on Actions at 08:12. The merge and its re-run are running locally.
+- **Nothing new** from #820, wick529 or the forward log since 06:25.
