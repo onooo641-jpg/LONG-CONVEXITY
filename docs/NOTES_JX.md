@@ -1880,3 +1880,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **W 60-session replay gate** (live engine vs whole-day replay): running.
 - **#820:** still 126 of 150. **wick529, forward log:** no new day yet.
 - **Jx (09:xx):** no need to ask the friend (separate repos); noted in the welcome-back summary.
+
+## 2026-12-03 12:25 UTC check-in
+- **W replay gate:** 60 of 60 sessions identical (live engine vs whole-day replay). W does not repaint.
+- **#873:** all 1,000 combinations done on Actions (11:54). The merge and its re-run are running locally.
+- **#820:** 126 of 150, no new session. **Forward log and wick529:** the 3 Dec session is not closed yet.
