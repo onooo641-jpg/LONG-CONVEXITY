@@ -1,4 +1,4 @@
-monthly update, run 2026-12-03 02:05 UTC
+monthly update, run 2026-12-03 02:28 UTC
 
 === ingest stored shards
 $ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/ingest.py
@@ -14,37 +14,90 @@ verifying recomputed indicators against the shipped values ...
   1m ends 2026-11-27 18:14:00+00:00, 5m ends 2026-11-27 18:10:00+00:00 (lag 0 days 00:04:00)
 wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet and nq_5m.parquet
 
-=== fetch 2026-11-25 -> 2026-12-03
-$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/fetch_databento.py --start 2026-11-25 --end 2026-12-03 --out data/raw/NQ_v_0_1m_20261125_20261203.parquet --max-cost-usd 1.0
-NQ.v.0  ohlcv-1m  2026-11-25 -> 2026-12-03 (end exclusive)
-  quoted cost $0.0285  (cap $1.00)
+=== fetch 2026-11-25 -> 2026-12-02
+$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/fetch_databento.py --start 2026-11-25 --end 2026-12-02 --out data/raw/NQ_v_0_1m_20261125_20261202.parquet --max-cost-usd 1.0
+NQ.v.0  ohlcv-1m  2026-11-25 -> 2026-12-02 (end exclusive)
+  quoted cost $0.0235  (cap $1.00)
   downloading ...
-Traceback (most recent call last):
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento.py", line 183, in <module>
-    sys.exit(main())
-             ~~~~^^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento.py", line 160, in main
-    df = normalise(client.timeseries.get_range(**req).to_df())
-                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/databento/historical/api/timeseries.py", line 127, in get_range
-    return self._stream(
-           ~~~~~~~~~~~~^
-        url=self._base_url + ".get_range",
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<2 lines>...
-        path=path,
-        ^^^^^^^^^^
-    )
-    ^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/databento/common/http.py", line 134, in _stream
-    check_http_error(response)
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/databento/common/http.py", line 249, in check_http_error
-    raise BentoClientError(
-    ...<5 lines>...
-    )
-databento.common.error.BentoClientError: 422 dataset_unavailable_range
-Part or all of your request for dataset 'GLBX.MDP3' requires a subscription and/or license to access. Try again with an end time before 2026-12-02T18:05:13.517977000Z.
-documentation: https://databento.com/pricing#cme
+  6,435 bars   2026-11-25 00:00:00+00:00 -> 2026-12-01 23:59:00+00:00
+verifying the overlap against data/processed/nq_1m.parquet ...
+  3,615 overlapping bars match exactly
+wrote data/raw/NQ_v_0_1m_20261125_20261202.parquet
 
-FAILED at: fetch 2026-11-25 -> 2026-12-03 (exit 1)
+=== ingest with the new shard
+$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/ingest.py
+loading 1-minute shards ...
+  4,898,175 bars   2010-06-07 00:00:00+00:00 -> 2026-12-01 23:59:00+00:00
+loading 5-minute shards ...
+  989,324 bars   2010-06-07 00:00:00+00:00 -> 2026-08-28 20:55:00+00:00
+extending the 5-minute series from the 1-minute file ...
+  extending 5m by 18,363 bars 2026-08-30 22:00:00+00:00 -> 2026-12-01 23:55:00+00:00
+verifying recomputed indicators against the shipped values ...
+  ema12: max abs diff 0.0000000000 over 989,313 bars
+  atr14: max abs diff 0.0000000000 over 989,311 bars
+  1m ends 2026-12-01 23:59:00+00:00, 5m ends 2026-12-01 23:55:00+00:00 (lag 0 days 00:04:00)
+wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet and nq_5m.parquet
+
+data: last stored day 2026-11-27 -> 2026-12-01
+
+=== forward log
+$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/forward_log.py --restate-risk 900
+log has 44 trades through 2026-11-27
+scoring 2026-11-28 -> 2026-12-01 (3 trading days) ...
+  1 new filled trades
+
+======================================================================
+FORWARD LOG
+======================================================================
+  2026-08-31 -> 2026-12-01   45 trading days, 45 trades
+  net P&L              $+3,415.68
+  mean per trade       $+75.90
+  win rate             60.0%
+
+  out-of-sample baseline   $+38.71/trade  (sd $462, 546 trades)
+  expected over 45 trades  $+1,742.00
+
+  z vs baseline        +0.54   -> consistent with the baseline
+
+  5-day windows in the log: median $+416, 59% positive
+
+  RESTATED AT $900/TRADE  (printed, never logged)
+    net P&L            $+6,877.66   (logged $+3,415.68)
+    mean per trade     $+152.84
+    contracts          [4, 8, 12, 20, 4, 7, 6, 12, 10, 13, 17, 31, 8, 4, 5, 4, 7, 8, 4, 6, 8, 3, 5, 3, 4, 11, 21, 2, 20, 3, 4, 5, 2, 26, 3, 4, 3, 12, 2, 2, 10, 6, 12, 3, 4] -> [8, 14, 23, 36, 8, 13, 12, 22, 19, 24, 31, 56, 15, 8, 10, 8, 12, 16, 8, 11, 15, 5, 9, 7, 8, 20, 39, 5, 37, 6, 7, 9, 4, 48, 7, 7, 6, 23, 5, 4, 18, 11, 23, 6, 8]
+    total R            +8.84 -> +8.84   (size does not move R; only the integer lot rounding does)
+
+wrote docs/forward_log.csv (45 trades)
+
+=== tests
+$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python -m pytest -q -o addopts=
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/test_stacking_rules.py _________________
+tests/test_stacking_rules.py:3: in <module>
+    from scripts.stacking_830_20261201 import per_day, stop_after_loss
+scripts/stacking_830_20261201.py:13: in <module>
+    import scripts.own_portfolio_822_20261201 as M  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+scripts/own_portfolio_822_20261201.py:26: in <module>
+    from scripts.marketmix_corrected_20261126 import LF, TS_CONS, R, capped
+scripts/marketmix_corrected_20261126.py:25: in <module>
+    from scripts.manual_my_20261123 import m
+scripts/manual_my_20261123.py:16: in <module>
+    T = trades(pd.read_parquet(D.PROCESSED_DIR / "ideas_orders_NQ.parquet"), D.load("1m"), 3)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/pandas/io/parquet.py:671: in read_parquet
+    return impl.read(
+.venv/lib/python3.14/site-packages/pandas/io/parquet.py:253: in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+.venv/lib/python3.14/site-packages/pandas/io/parquet.py:141: in _get_path_or_handle
+    handles = get_handle(
+.venv/lib/python3.14/site-packages/pandas/io/common.py:939: in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/ideas_orders_NQ.parquet'
+=========================== short test summary info ============================
+ERROR tests/test_stacking_rules.py - FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/ideas_orders_NQ.parquet'
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.96s
+
+FAILED at: tests (exit 2)
