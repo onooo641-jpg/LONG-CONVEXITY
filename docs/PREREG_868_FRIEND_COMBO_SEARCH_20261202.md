@@ -86,3 +86,17 @@ only the top 3. Jx then decides.
   HOLDOUT ≥ 1.20 × benchmark at both firms). This shows which ones are more than a recent fit.
 - **Also reported:** the plateau flag (addendum E), and EARLY 2010–15 as information for the top 20 of the list.
 - Addendum D's procedure is still printed (the stricter view) for comparison.
+
+## Addendum G (2026-12-03, Jx's idea, before any combination's result was read): learn after 250, then guided sampling
+- **Combinations 1–250:** the original random sequence (seed 1), unchanged.
+- **After all 250 are done, automatically (no human looks first):**
+  - each setting value gets a score: the mean, over the 250, of min over firms of (SEARCH 2016–20 + VALIDATE 2021–23)
+    $/yr for combinations using that value;
+  - **HOLDOUT (2024–26) is never used for learning**, so the held-out flag keeps its meaning.
+- **Combinations 251–1,000** (deterministic, seed 2): each new combination is drawn 70% "guided" and 30% uniform random
+  (exploration).
+  - Guided means each setting's value is drawn with probability ∝ exp(z), where z is that value's score
+    standardised across the setting's values.
+  - Duplicates are skipped.
+- Selection and reporting rules (addenda C–F) are unchanged. Every listed combination states whether it came from the
+  random or the guided phase.

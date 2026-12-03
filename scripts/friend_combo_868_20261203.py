@@ -54,16 +54,70 @@ def score(ev):
     return min(ev[f]["VALIDATE"] for f in FIRMS)
 
 
-def all_combos():
-    rnd = random.Random(1)
-    combos, seen = [], set()
-    while len(combos) < N:
+RANDOM_N = 250
+
+
+def random_combos(n, rnd, seen):
+    out = []
+    while len(out) < n:
         kw = {k: rnd.choice(v) for k, v in SPACE.items()}
         key = tuple(sorted(kw.items()))
         if key not in seen:
             seen.add(key)
-            combos.append(kw)
-    return combos
+            out.append(kw)
+    return out
+
+
+def guided_combos(first, results):
+    """Addendum G: learn per-setting value scores from the first 250 (SEARCH + VALIDATE only, never HOLDOUT),
+    then draw 750 more: 70% guided (probability ~ exp(z-score)), 30% uniform random. Deterministic (seed 2)."""
+    import math
+    import statistics
+    rnd = random.Random(2)
+    sc = {}
+    for r in results:
+        s_ = min(r["ev"][f]["SEARCH"] + r["ev"][f]["VALIDATE"] for f in FIRMS)
+        for k, v in r["kw"].items():
+            sc.setdefault((k, json_key(v)), []).append(s_)
+    probs = {}
+    for k, vals in SPACE.items():
+        m = [statistics.mean(sc.get((k, json_key(v)), [0.0])) for v in vals]
+        mu, sd = statistics.mean(m), (statistics.pstdev(m) or 1.0)
+        w = [math.exp((x - mu) / sd) for x in m]
+        probs[k] = [x / sum(w) for x in w]
+    seen = {tuple(sorted(kw.items())) for kw in first}
+    out = []
+    while len(out) < N - RANDOM_N:
+        if rnd.random() < 0.7:
+            kw = {k: rnd.choices(vals, weights=probs[k])[0] for k, vals in SPACE.items()}
+            kw["_phase"] = "guided"
+        else:
+            kw = {k: rnd.choice(vals) for k, vals in SPACE.items()}
+            kw["_phase"] = "explore"
+        key = tuple(sorted((a, b) for a, b in kw.items() if a != "_phase"))
+        if key not in seen:
+            seen.add(key)
+            out.append(kw)
+    return out, probs
+
+
+def json_key(v):
+    return str(v)
+
+
+def all_combos(wait=False):
+    """First 250: the original seed-1 random sequence. 251-1,000: guided (addendum G), once all 250 results exist."""
+    import json
+    import time
+    first = random_combos(RANDOM_N, random.Random(1), set())
+    files = [OUT / f"combo_{j:03d}.json" for j in range(RANDOM_N)]
+    while wait and not all(f.exists() for f in files):
+        time.sleep(60)
+    if not all(f.exists() for f in files):
+        return first
+    results = [json.loads(f.read_text()) for f in files]
+    rest, _ = guided_combos(first, results)
+    return first + rest
 
 
 def chunk(i, k):
@@ -73,13 +127,18 @@ def chunk(i, k):
     import pandas as pd
     bars = D.load("1m")
     bars = bars[bars.ts >= pd.Timestamp("2015-12-01", tz="UTC")].reset_index(drop=True)   # identical trades, 19% faster (checked)
-    for j, kw in enumerate(all_combos()):
+    for phase in (0, 1):
+      for j, kw in enumerate(all_combos(wait=(phase == 1))):
+        if (phase == 0 and j >= RANDOM_N) or (phase == 1 and j < RANDOM_N):
+            continue
         if j % k != i:
             continue
         f = OUT / f"combo_{j:03d}.json"
         if f.exists():
             continue
-        f.write_text(json.dumps({"j": j, "kw": kw, "ev": run(bars, kw)}))
+        kw = dict(kw)
+        tag = kw.pop("_phase", "random")
+        f.write_text(json.dumps({"j": j, "kw": kw, "phase": tag, "ev": run(bars, kw)}))
         print(f"  chunk {i}: combo {j + 1} done", flush=True)
 
 
@@ -88,15 +147,17 @@ def main():
     bars = D.load("1m")
     combos = all_combos()
     bench = run(bars, {"target_r": 0.75})
-    print(f"#868 {N} random combinations, $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
+    print(f"#868 {N} combinations (1-{RANDOM_N} random, rest guided/explore, addendum G), $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
     print("  benchmark SEARCH+VALIDATE min over firms: $" + f"{score(bench):,.0f}/yr (shown as the sum of two windows' $/yr)\n", flush=True)
     rows = sorted((json.loads(f.read_text()) for f in OUT.glob("combo_*.json")), key=lambda r: r["j"])
     assert [r["j"] for r in rows] == list(range(N)), "missing chunks"
     res = []
+    phase_of = {json.dumps(r["kw"], sort_keys=True): r.get("phase", "random") for r in rows}
+    ph = lambda kw: phase_of[json.dumps(kw, sort_keys=True)]   # noqa: E731
     for r in rows:
         kw, ev = r["kw"], r["ev"]
         res.append((score(ev), kw, ev))
-        print(f"  {r['j'] + 1:>3} score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
+        print(f"  {r['j'] + 1:>3} [{r.get('phase', 'random'):<7}] score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
     res.sort(key=lambda x: -x[0])
     # Addendum D: shortlist on 2021-23, vet on 2016-20 and 2010-15 (no worse than the benchmark), then the holdout once.
     early_b = early(bars, {"target_r": 0.75})
@@ -139,7 +200,7 @@ def main():
     for s_, kw, ev in vetted[:3]:
         ok = all(ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] for f in FIRMS)
         print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}: " + " | ".join(
-            f"{f} ${ev[f]['HOLDOUT']:,.0f} vs ${bench[f]['HOLDOUT']:,.0f}" for f in FIRMS) + f" -> {'PASS' if ok else 'fail'}", flush=True)
+            f"{f} ${ev[f]['HOLDOUT']:,.0f} vs ${bench[f]['HOLDOUT']:,.0f}" for f in FIRMS) + f" -> {'PASS' if ok else 'fail'} [{ph(kw)}]", flush=True)
         if ok:
             passed.append(kw)
     # Addendum F (Jx): every combination beating the benchmark over 2021-26 at both firms and not worse in 2016-20
@@ -148,6 +209,8 @@ def main():
         return (v * 3.0 + h * (2026.83 - 2024.0)) / (3.0 + 2026.83 - 2024.0)   # time-weighted $/yr 2021-01..2026-10
     lst = [r for r in res if all(regime(r[2], f) >= regime(bench, f) and r[2][f]["SEARCH"] >= bench[f]["SEARCH"] for f in FIRMS)]
     lst.sort(key=lambda r: -min(regime(r[2], f) for f in FIRMS))
+    from collections import Counter
+    print("\n  phases in Jx's list: " + str(dict(Counter(ph(r[1]) for r in lst))) + " of " + str(dict(Counter(phase_of.values()))))
     print(f"\nADDENDUM F (Jx's list): {len(lst)} of {len(res)} combinations beat the benchmark over 2021-26 at both firms "
           "and are no worse in 2016-20")
     print("  benchmark 2021-26 $/yr: " + ", ".join(f"{f} ${regime(bench, f):,.0f}" for f in FIRMS))
@@ -159,7 +222,7 @@ def main():
         if n <= 20:
             e = early(bars, kw)
             extra = " | 2010-15 " + ", ".join(f"{f} ${e[f]:,.0f}" for f in FIRMS)
-        print(f"  {n:>3}. " + ", ".join(f"{k}={v}" for k, v in kw.items()))
+        print(f"  {n:>3}. [{ph(kw)}] " + ", ".join(f"{k}={v}" for k, v in kw.items()))
         print("       2021-26 " + ", ".join(f"{f} ${regime(ev, f):,.0f}" for f in FIRMS) + " | "
               + " | ".join(f"{f} {ev[f]['SEARCH']:,.0f}/{ev[f]['VALIDATE']:,.0f}/{ev[f]['HOLDOUT']:,.0f}" for f in FIRMS)
               + f" | held-out pass: {'YES' if held else 'no'} | {'LONE PEAK' if lone else 'plateau ok'}{extra}", flush=True)
