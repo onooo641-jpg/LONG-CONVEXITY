@@ -1,28 +1,28 @@
-monthly update, run 2026-12-03 02:28 UTC
+monthly update, run 2026-12-03 02:43 UTC
 
 === ingest stored shards
 $ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/ingest.py
 loading 1-minute shards ...
-  4,895,355 bars   2010-06-07 00:00:00+00:00 -> 2026-11-27 18:14:00+00:00
+  4,898,175 bars   2010-06-07 00:00:00+00:00 -> 2026-12-01 23:59:00+00:00
 loading 5-minute shards ...
   989,324 bars   2010-06-07 00:00:00+00:00 -> 2026-08-28 20:55:00+00:00
 extending the 5-minute series from the 1-minute file ...
-  extending 5m by 17,799 bars 2026-08-30 22:00:00+00:00 -> 2026-11-27 18:10:00+00:00
+  extending 5m by 18,363 bars 2026-08-30 22:00:00+00:00 -> 2026-12-01 23:55:00+00:00
 verifying recomputed indicators against the shipped values ...
   ema12: max abs diff 0.0000000000 over 989,313 bars
   atr14: max abs diff 0.0000000000 over 989,311 bars
-  1m ends 2026-11-27 18:14:00+00:00, 5m ends 2026-11-27 18:10:00+00:00 (lag 0 days 00:04:00)
+  1m ends 2026-12-01 23:59:00+00:00, 5m ends 2026-12-01 23:55:00+00:00 (lag 0 days 00:04:00)
 wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet and nq_5m.parquet
 
-=== fetch 2026-11-25 -> 2026-12-02
-$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/fetch_databento.py --start 2026-11-25 --end 2026-12-02 --out data/raw/NQ_v_0_1m_20261125_20261202.parquet --max-cost-usd 1.0
-NQ.v.0  ohlcv-1m  2026-11-25 -> 2026-12-02 (end exclusive)
-  quoted cost $0.0235  (cap $1.00)
+=== fetch 2026-11-29 -> 2026-12-02
+$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/fetch_databento.py --start 2026-11-29 --end 2026-12-02 --out data/raw/NQ_v_0_1m_20261129_20261202.parquet --max-cost-usd 1.0
+NQ.v.0  ohlcv-1m  2026-11-29 -> 2026-12-02 (end exclusive)
+  quoted cost $0.0103  (cap $1.00)
   downloading ...
-  6,435 bars   2026-11-25 00:00:00+00:00 -> 2026-12-01 23:59:00+00:00
+  2,820 bars   2026-11-29 23:00:00+00:00 -> 2026-12-01 23:59:00+00:00
 verifying the overlap against data/processed/nq_1m.parquet ...
-  3,615 overlapping bars match exactly
-wrote data/raw/NQ_v_0_1m_20261125_20261202.parquet
+  2,820 overlapping bars match exactly
+wrote data/raw/NQ_v_0_1m_20261129_20261202.parquet
 
 === ingest with the new shard
 $ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/ingest.py
@@ -38,13 +38,12 @@ verifying recomputed indicators against the shipped values ...
   1m ends 2026-12-01 23:59:00+00:00, 5m ends 2026-12-01 23:55:00+00:00 (lag 0 days 00:04:00)
 wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet and nq_5m.parquet
 
-data: last stored day 2026-11-27 -> 2026-12-01
+data: last stored day 2026-12-01 -> 2026-12-01
 
 === forward log
 $ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/forward_log.py --restate-risk 900
-log has 44 trades through 2026-11-27
-scoring 2026-11-28 -> 2026-12-01 (3 trading days) ...
-  1 new filled trades
+log has 45 trades through 2026-12-01
+no bars after 2026-12-02; nothing to add. Fetch newer data to extend the log.
 
 ======================================================================
 FORWARD LOG
@@ -71,33 +70,123 @@ wrote docs/forward_log.csv (45 trades)
 
 === tests
 $ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python -m pytest -q -o addopts=
-==================================== ERRORS ====================================
-________________ ERROR collecting tests/test_stacking_rules.py _________________
-tests/test_stacking_rules.py:3: in <module>
-    from scripts.stacking_830_20261201 import per_day, stop_after_loss
-scripts/stacking_830_20261201.py:13: in <module>
-    import scripts.own_portfolio_822_20261201 as M  # noqa: E402
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-scripts/own_portfolio_822_20261201.py:26: in <module>
-    from scripts.marketmix_corrected_20261126 import LF, TS_CONS, R, capped
-scripts/marketmix_corrected_20261126.py:25: in <module>
-    from scripts.manual_my_20261123 import m
-scripts/manual_my_20261123.py:16: in <module>
-    T = trades(pd.read_parquet(D.PROCESSED_DIR / "ideas_orders_NQ.parquet"), D.load("1m"), 3)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-.venv/lib/python3.14/site-packages/pandas/io/parquet.py:671: in read_parquet
-    return impl.read(
-.venv/lib/python3.14/site-packages/pandas/io/parquet.py:253: in read
-    path_or_handle, handles, filesystem = _get_path_or_handle(
-.venv/lib/python3.14/site-packages/pandas/io/parquet.py:141: in _get_path_or_handle
-    handles = get_handle(
-.venv/lib/python3.14/site-packages/pandas/io/common.py:939: in get_handle
-    handle = open(handle, ioargs.mode)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^
-E   FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/ideas_orders_NQ.parquet'
-=========================== short test summary info ============================
-ERROR tests/test_stacking_rules.py - FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/ideas_orders_NQ.parquet'
-!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-1 error in 0.96s
+........................................................................ [ 10%]
+........................................................................ [ 20%]
+........................................................................ [ 30%]
+........................................................................ [ 40%]
+........................................................................ [ 51%]
+........................................................................ [ 61%]
+........................................................................ [ 71%]
+........................................................................ [ 81%]
+........................................................................ [ 91%]
+.........................................................                [100%]
+705 passed, 1 skipped in 161.28s (0:02:41)
 
-FAILED at: tests (exit 2)
+=== three checks (current rules)
+$ /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python scripts/jx_checks.py --skip-strategy
+rules: 20261107  XFARules(profit_target=3000.0, loss_limit=2000.0, combine_max_contracts=50, funded_loss_limit=2000.0, mll_locks_at=2000.0, winning_day_min=150.0, winning_days_required=5, payout_share=0.5, payout_cap=2000.0, combine_mll_locks=True, payout_locks_mll=True, profit_since_payout_required=True, profit_split=0.9, combine_guard=False, funded_guard=False, safety_mult=1.5, consistency_target=None, consistency_days=3, scaling_mult=1, back2funded_max=0, back2funded_price=599.0, lock_level=0.0, payout_min=0.0, max_payouts_per_xfa=None, max_payouts_per_cycle=None, max_payout_usd_per_cycle=None, funded_scaling=True, one_time_price=None, daily_loss_limit=None, combine_consistency=None, free_reset_per_rebill=True, combine_max_days=None, payout_needs_both=False, payout_buffer=None, ladder=None, funded_ladder=None, activity_min_days=None, activity_min_days_funded=None, activity_day_min=0.0, activity_window_days=30, payout_every_days=None, instant_funded=False, payout_goal=None, phase2_target=None, refund_fee_on_first_payout=False, static_dd=False, realtime_mll=True, realtime_eval=True, intraday_trail_funded=False, intraday_trail_eval=False, monthly=49.0, reset=49.0, activation=149.0, api_monthly=14.5)
+data: 2015-11-17 00:00:00+00:00 -> 2026-12-01 23:59:00+00:00
+
+1. FIGURE DRIFT   ($900, one unbroken chain from 2016)
+                                                 acct  xfa  pay  withdrawn     spent        net
+  recycling_report slice, cap 4,000, LOCK_FIRST   194   56   39     56,087    19,764     36,323
+      longest no-payout 1,184 days, longest bust streak 45, unrealised at end $1,390
+  recycling_report slice, cap 4,000, IMMEDIATE    211   61   48     49,386    21,342     28,044
+      longest no-payout 482 days, longest bust streak 23, unrealised at end $1,390
+  recycling_report slice, cap 2,000, LOCK_FIRST   192   56   42     58,796    19,666     39,130
+  recycling_report slice, cap 2,000, IMMEDIATE    210   61   49     49,863    21,293     28,570
+  account_lifetime slice, cap 4,000, LOCK_FIRST   194   56   39     56,087    19,764     36,323
+  account_lifetime slice, cap 4,000, IMMEDIATE    211   61   48     49,386    21,342     28,044
+  account_lifetime slice, cap 2,000, LOCK_FIRST   192   56   42     58,796    19,666     39,130
+  account_lifetime slice, cap 2,000, IMMEDIATE    210   61   49     49,863    21,293     28,570
+  trades: report slice 2202, lifetime slice 2202; raw net of the report slice $3,155
+
+2. WITHDRAWALS BY CALENDAR YEAR   (unbroken chain, $900, cap 4000)
+
+  policy IMMEDIATE
+    year  payouts  passed  busts  withdrawn   spent*      net  cum withdrawn  share  raw strat
+    2016        1       1     16        235    1,156     -921            235     0%    -30,055
+    2017        2       3     11        238    1,160     -922            473     0%     -9,479
+    2018        1       2     23         30    1,599   -1,569            503     0%    -28,955
+    2019        7       6     17      5,289    1,901    3,388          5,792    11%      6,987
+    2020        6       5     23      7,865    2,046    5,819         13,657    16%      1,369
+    2021        2       7     20      1,127    2,197   -1,070         14,784     2%     -1,873
+    2022        4       7     27      4,314    2,540    1,774         19,098     9%     -6,581
+    2023        7      11     20      6,175    2,793    3,382         25,273    12%     22,970
+    2024        5       7     18      5,409    2,099    3,310         30,682    11%     13,496
+    2025        4       5     23      4,393    2,046    2,347         35,075     9%      1,897
+    2026       10       7     11     14,788    1,742   13,046         49,863    30%     33,379
+  * spent is booked at each event, so it lags the calendar slightly; final spend $21,293
+  2016-2023 (strategy losing)    withdrawn $  25,273 (50.7%)  spent $ 15,392  net $   9,881  raw strategy $ -45,617
+  2024-2026 (strategy winning)   withdrawn $  24,590 (49.3%)  spent $  5,886  net $  18,704  raw strategy $  48,772
+  years the strategy lost        [2016, 2017, 2018, 2021, 2022]
+                                 withdrawn $   5,944 (11.9%)  spent $  8,652  net $  -2,708  raw strategy $ -76,943
+  years the strategy made money  [2019, 2020, 2023, 2024, 2025, 2026]
+                                 withdrawn $  43,919 (88.1%)  spent $ 12,626  net $  31,292  raw strategy $  80,099
+
+  policy LOCK_FIRST
+    year  payouts  passed  busts  withdrawn   spent*      net  cum withdrawn  share  raw strat
+    2016        0       1     15          0    1,107   -1,107              0     0%    -30,055
+    2017        0       2      6          0      864     -864              0     0%     -9,479
+    2018        0       2     21          0    1,403   -1,403              0     0%    -28,955
+    2019        4       6     17      4,474    1,901    2,573          4,474     8%      6,987
+    2020        5       5     21      8,303    1,948    6,355         12,778    14%      1,369
+    2021        1       7     20      1,164    2,197   -1,033         13,942     2%     -1,873
+    2022        4       7     27      4,692    2,540    2,152         18,634     8%     -6,581
+    2023       10       7     15     15,000    1,952   13,048         33,634    26%     22,970
+    2024        4       7     16      5,481    2,001    3,480         39,115     9%     13,496
+    2025        4       5     22      4,893    1,997    2,896         44,008     8%      1,897
+    2026       10       7     11     14,788    1,742   13,046         58,796    25%     33,379
+  * spent is booked at each event, so it lags the calendar slightly; final spend $19,666
+  2016-2023 (strategy losing)    withdrawn $  33,634 (57.2%)  spent $ 13,912  net $  19,722  raw strategy $ -45,617
+  2024-2026 (strategy winning)   withdrawn $  25,161 (42.8%)  spent $  5,740  net $  19,422  raw strategy $  48,772
+  years the strategy lost        [2016, 2017, 2018, 2021, 2022]
+                                 withdrawn $   5,856 (10.0%)  spent $  8,111  net $  -2,255  raw strategy $ -76,943
+  years the strategy made money  [2019, 2020, 2023, 2024, 2025, 2026]
+                                 withdrawn $  52,939 (90.0%)  spent $ 11,540  net $  41,399  raw strategy $  80,099
+
+3. RULE-CHANGE STRESS TEST   (one change at a time, then all five)
+
+  policy IMMEDIATE
+                                                 acct  xfa  pay  withdrawn     spent        net
+  baseline (selected rulebook)                    210   61   49     49,863    21,293     28,570
+  reset 49 -> 99                                  210   61   49     49,863    25,193     24,670
+  activation per attempt (x accounts bought)      210   61   49     49,863    43,494      6,369
+  MLL never locks (mll_locks_at=None)             214   61   41     34,350    21,489     12,861
+  payout_cap 4000 -> 2000                         210   61   49     49,863    21,293     28,570
+  winning_days_required 5 -> 10                   169   47   30     42,700    17,198     25,502
+  ALL FIVE at once                                204   59   16     17,705    45,906    -28,201
+
+  pairs (net):
+    reset99 + act_attempt             2,469
+    reset99 + nolock                  8,761
+    reset99 + cap2000                24,670
+    reset99 + wd10                   23,652
+    act_attempt + nolock             -9,936
+    act_attempt + cap2000             6,369
+    act_attempt + wd10                7,324
+    nolock + cap2000                 12,861
+    nolock + wd10                    -2,996
+    cap2000 + wd10                   25,502
+
+  policy LOCK_FIRST
+                                                 acct  xfa  pay  withdrawn     spent        net
+  baseline (selected rulebook)                    192   56   42     58,796    19,666     39,130
+  reset 49 -> 99                                  192   56   42     58,796    22,666     36,130
+  activation per attempt (x accounts bought)      192   56   42     58,796    39,930     18,866
+  MLL never locks (mll_locks_at=None)             197   56    0          0    19,911    -19,911
+  payout_cap 4000 -> 2000                         192   56   42     58,796    19,666     39,130
+  winning_days_required 5 -> 10                   150   38   35     58,423    14,926     43,497
+  ALL FIVE at once                                197   56    0          0    44,170    -44,170
+
+  pairs (net):
+    reset99 + act_attempt            15,866
+    reset99 + nolock                -23,161
+    reset99 + cap2000                36,130
+    reset99 + wd10                   42,597
+    act_attempt + nolock            -40,920
+    act_attempt + cap2000            18,866
+    act_attempt + wd10               26,809
+    nolock + cap2000                -19,911
+    nolock + wd10                   -19,911
+    cap2000 + wd10                   43,497
