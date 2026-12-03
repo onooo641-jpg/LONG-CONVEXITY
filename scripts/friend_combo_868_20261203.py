@@ -22,7 +22,7 @@ SPACE = {
 }
 N = 200
 from pathlib import Path  # noqa: E402
-OUT = Path("/tmp/claude-0/pf/868")
+OUT = Path(__file__).resolve().parent.parent / "data" / "cache" / "combo868"   # gitignored cache; resumable
 
 
 
@@ -49,15 +49,18 @@ def all_combos():
 
 
 def chunk(i, k):
-    """Run combos i, i+k, i+2k, ... and save them (4 parallel processes; the result does not depend on the split)."""
+    """Run combos i, i+k, ... (4 parallel processes). Each result is saved as soon as it is computed and skipped on a
+    restart, so a container restart loses at most the combinations in flight. The split does not change the result."""
     import json
     bars = D.load("1m")
-    out = []
     for j, kw in enumerate(all_combos()):
-        if j % k == i:
-            out.append({"j": j, "kw": kw, "ev": run(bars, kw)})
-            print(f"  chunk {i}: combo {j + 1} done", flush=True)
-    (OUT / f"chunk_{i}.json").write_text(json.dumps(out))
+        if j % k != i:
+            continue
+        f = OUT / f"combo_{j:03d}.json"
+        if f.exists():
+            continue
+        f.write_text(json.dumps({"j": j, "kw": kw, "ev": run(bars, kw)}))
+        print(f"  chunk {i}: combo {j + 1} done", flush=True)
 
 
 def main():
@@ -67,7 +70,7 @@ def main():
     bench = run(bars, {"target_r": 0.75})
     print(f"#868 {N} random combinations, $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
     print("  benchmark SEARCH+VALIDATE min over firms: $" + f"{score(bench):,.0f}/yr (shown as the sum of two windows' $/yr)\n", flush=True)
-    rows = sorted((r for f in sorted(OUT.glob("chunk_*.json")) for r in json.loads(f.read_text())), key=lambda r: r["j"])
+    rows = sorted((json.loads(f.read_text()) for f in OUT.glob("combo_*.json")), key=lambda r: r["j"])
     assert [r["j"] for r in rows] == list(range(N)), "missing chunks"
     res = []
     for r in rows:
