@@ -1893,3 +1893,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Across 3,000 combinations, W stays best. A +50% gain needs a new signal, not new settings.
   - #820b (second UniswapX window, `data/uniswapx_shadow2`) is running.
   - Summary: `docs/updates/2026-12-03_welcome_back.md`.
+- **2026-12-03 repo front pages revamped (Jx asked):** README dashboard, new `docs/START_HERE.md` (friend's strategy + W, #820, wick bids #522), `docs/OTHER_RESULTS.md` for everything else; old START_HERE in `docs/archive/`, welcome-back pages in `docs/updates/`. Comparison table CMPTOP (original vs W/#868a/#868c/#872i) re-run identical.
