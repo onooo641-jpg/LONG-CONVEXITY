@@ -51,3 +51,15 @@ Jx: "we should focus on the 2021–26 regime because that's what we're trading o
 - Addendum B's EARLY condition and the original SEARCH condition are replaced by this.
 - Risk stated: choosing among 1,000 combinations on 3 years makes lucky winners likelier. The 20% holdout bar at both
   firms is kept for that reason.
+
+## Addendum D (2026-12-03, Jx's refinement, before any combination's result was read): vet on past years before the holdout
+Jx: shortlist several configurations that beat his in 2021–23, then vet them on past years. They only have to be no
+worse than his there. Final procedure (replaces addendum C's pass rule):
+1. **Shortlist:** the top 20 by the minimum over both firms of VALIDATE (2021–23) $/yr, keeping only those ≥ the
+   benchmark's VALIDATE at both firms.
+2. **Vet:** keep shortlisted combinations whose SEARCH (2016–20) and EARLY (2010-06..2015-12) $/yr are ≥ the
+   benchmark's at both firms.
+3. **Holdout:** the top 3 vetted (by step-1 score) are scored on HOLDOUT (2024–26) once. PASS if HOLDOUT ≥ 1.20 × the
+   benchmark's at both firms.
+
+Benchmark: the original rules at 0.75R, $1,300.

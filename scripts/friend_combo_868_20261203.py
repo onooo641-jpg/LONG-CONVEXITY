@@ -98,27 +98,29 @@ def main():
         res.append((score(ev), kw, ev))
         print(f"  {r['j'] + 1:>3} score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
     res.sort(key=lambda x: -x[0])
-    print("\nTop 3 (selected without the holdout), then HOLDOUT looked at once:")
-    passed = []
-    for s, kw, ev in res[:3]:
-        ok = all(ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] and ev[f]["VALIDATE"] >= bench[f]["VALIDATE"]
-                 for f in FIRMS)   # addendum C: SEARCH is information only
+    # Addendum D: shortlist on 2021-23, vet on 2016-20 and 2010-15 (no worse than the benchmark), then the holdout once.
+    early_b = early(bars, {"target_r": 0.75})
+    print("\nBenchmark: " + " | ".join(f"{f} SEARCH ${bench[f]['SEARCH']:,.0f} VALIDATE ${bench[f]['VALIDATE']:,.0f} "
+                                      f"EARLY ${early_b[f]:,.0f}" for f in FIRMS))
+    short = [r for r in res if all(r[2][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
+    print(f"\nStep 1 shortlist (top 20 by 2021-23, at least the benchmark at both firms): {len(short)}")
+    vetted = []
+    for s_, kw, ev in short:
+        e = early(bars, kw)
+        ok = all(ev[f]["SEARCH"] >= bench[f]["SEARCH"] and e[f] >= early_b[f] for f in FIRMS)
         print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}")
-        for f in FIRMS:
-            print(f"     {f}: SEARCH ${ev[f]['SEARCH']:>7,.0f} VALIDATE ${ev[f]['VALIDATE']:>7,.0f} HOLDOUT ${ev[f]['HOLDOUT']:>7,.0f}"
-                  f"  | benchmark ${bench[f]['SEARCH']:>7,.0f} / ${bench[f]['VALIDATE']:>7,.0f} / ${bench[f]['HOLDOUT']:>7,.0f}")
-        print(f"     -> {'PASS' if ok else 'fail'}", flush=True)
+        print("     " + " | ".join(f"{f} VALIDATE ${ev[f]['VALIDATE']:,.0f} SEARCH ${ev[f]['SEARCH']:,.0f} EARLY ${e[f]:,.0f}"
+                                  for f in FIRMS) + f" -> {'vetted' if ok else 'worse than his in a past period'}", flush=True)
+        if ok:
+            vetted.append((s_, kw, ev))
+    print(f"\nStep 3: holdout 2024-26 for the top 3 of {len(vetted)} vetted (looked at once):")
+    passed = []
+    for s_, kw, ev in vetted[:3]:
+        ok = all(ev[f]["HOLDOUT"] >= 1.20 * bench[f]["HOLDOUT"] for f in FIRMS)
+        print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}: " + " | ".join(
+            f"{f} ${ev[f]['HOLDOUT']:,.0f} vs ${bench[f]['HOLDOUT']:,.0f}" for f in FIRMS) + f" -> {'PASS' if ok else 'fail'}", flush=True)
         if ok:
             passed.append(kw)
-    print("\n2010-06..2015-12 (EARLY), information only (addendum C):")
-    early_b = early(bars, {"target_r": 0.75})
-    print(f"  benchmark EARLY: " + ", ".join(f"{f} ${early_b[f]:,.0f}/yr" for f in FIRMS))
-    final = []
-    for s_, kw, ev in res[:3]:
-        e = early(bars, kw)
-        ok_e = all(e[f] >= early_b[f] for f in FIRMS)
-        print(f"  {', '.join(f'{k}={v}' for k, v in kw.items())}: " + ", ".join(f"{f} ${e[f]:,.0f}/yr" for f in FIRMS)
-              + f" -> [information only] {'holds' if ok_e else 'below benchmark'} in 2010-15")
     print(f"\nVERDICT #868: {'combination(s) beating the benchmark by >= 20% at both firms: ' + str(passed) if passed else 'no combination beats the original rules at 0.75R by the registered margin'}")
 
 
