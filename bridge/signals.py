@@ -26,6 +26,10 @@ FRIEND_VARIANTS = {
                            stop_buffer_points=2.0, target_r=0.5, max_risk_points=60.0),
     "ltf_sweep#868c": dict(lookback_candles=3, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=1.0, entry_at="mid",
                            stop_buffer_points=2.0, target_r=0.5, max_risk_points=60.0),
+    # #872 information only (never a pass): Jx's list #1, robust to a 1-minute-late entry; forward data decides
+    "ltf_sweep#872i": dict(lookback_candles=5, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.75, entry_at="mid",
+                           stop_buffer_points=0.0, target_r=0.45, max_risk_points=30.0, min_risk_points=5.0, session_end=840,
+                           require_choch=False),
 }
 OWN = ("silver_bullet", "turtle_soup", "ob_retest", "breaker_retest", "sfp_reversal")   # ote_retracement repaints (#822 replay gate)
 #: #825 forward-only variants: the same setups with a 1.0R target ("name@1.0"). Entries and stops are unchanged.

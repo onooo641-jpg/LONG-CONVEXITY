@@ -87,3 +87,22 @@ The merge printed one registered PASS:
 
 - **Kill rule:** W2 fails if any check fails. Absolute $/yr is reported.
 - **Information only:** #1 and #3 of Jx's list.
+
+## Result (2026-12-03)
+- **Verdict:** W2 is killed by robustness. **#872 FAIL; W stays the best.**
+  - **Entry 1 minute late:** W2's HOLDOUT falls to Lucid $9,460 and Topstep $7,932, below W's $14,454 / $9,834.
+  - **Touch fills:** W2 trails W at Lucid HOLDOUT ($18,602 vs $19,680).
+  - **Coin flip:** passed.
+- **Re-runs:** merge identical; robustness identical.
+- **Lesson:** the 30-point max stop and 14:00 cut-off make the edge depend on the exact entry minute, which is too fragile
+  to trade live.
+- **Information only, never a pass:** Jx's list #1 (0.45R, no CHoCH, max stop 30, min stop 5, 14:00) held up under the
+  late entry (HOLDOUT Lucid $17,169, Topstep $15,781). It is added to the forward log as a paper variant
+  (`ltf_sweep#872i`), because only new data can judge it.
+- **Replay check on `ltf_sweep#872i` (2026-12-03):**
+  - 26 Nov and 1 Dec: identical.
+  - 30 Nov: the live engine sends a 14:44 UTC sell that the whole-day replay later drops. Without CHoCH, a setup
+    can be replaced after it is sent.
+  - So its backtest figures are **not executable-faithful** (fails the replay gate).
+  - The forward log keeps it only to measure what the live engine actually does. Its "repaint" column will show the
+    difference.

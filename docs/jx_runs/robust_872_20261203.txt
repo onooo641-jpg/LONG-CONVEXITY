@@ -1,0 +1,20 @@
+#872 addendum A robustness (W = #868 pass, W2 = #872 pass); $/yr per account SEARCH / VALIDATE / HOLDOUT, $1,300 risk
+
+  base (strict)        W  n= 1872 win 77.0% | Lucid $  2,352 / $ 20,829 / $ 15,152 | Topstep $  1,154 / $ 22,474 / $ 11,703
+                       W2 n= 2003 win 77.1% | Lucid $  2,549 / $ 25,137 / $ 16,758 | Topstep $  1,424 / $ 29,858 / $ 14,345
+                       #1 [info] n= 1976 | Lucid $  2,605 / $ 22,589 / $ 21,072 | Topstep $  1,706 / $ 25,736 / $ 23,975
+                       #3 [info] n= 2109 | Lucid $  2,452 / $ 24,661 / $ 18,035 | Topstep $  1,610 / $ 33,806 / $ 18,248
+  R1 1 min late (strict) W  n= 1787 win 76.7% | Lucid $  2,246 / $ 18,393 / $ 14,454 | Topstep $  1,055 / $ 21,496 / $  9,834
+                       W2 n= 1925 win 76.1% | Lucid $  2,143 / $ 21,538 / $  9,460 | Topstep $    866 / $ 27,937 / $  7,932  -> KILL
+                       #1 [info] n= 1885 | Lucid $  2,187 / $ 21,434 / $ 17,169 | Topstep $  1,297 / $ 20,171 / $ 15,781
+                       #3 [info] n= 2022 | Lucid $  1,913 / $ 21,714 / $ 14,047 | Topstep $    935 / $ 31,479 / $ 11,634
+  R2 touch fills       W  n= 1878 win 79.7% | Lucid $  4,732 / $ 24,070 / $ 19,680 | Topstep $  3,222 / $ 27,356 / $ 19,185
+                       W2 n= 2010 win 80.1% | Lucid $  4,384 / $ 26,070 / $ 18,602 | Topstep $  3,160 / $ 33,977 / $ 20,287  -> KILL
+                       #1 [info] n= 1983 | Lucid $  5,440 / $ 25,065 / $ 23,067 | Topstep $  5,381 / $ 30,774 / $ 28,633
+                       #3 [info] n= 2119 | Lucid $  4,632 / $ 25,641 / $ 21,042 | Topstep $  3,706 / $ 35,178 / $ 20,751
+
+  R3 coin flip (full 2016-26, 200 runs, seed 1, strict fills):
+    W2 Lucid: real $138,509 vs coin flip median $7,180 (88% positive), dip $-1,361 -> ok
+    W2 Topstep: real $140,751 vs coin flip median $-971 (46% positive), dip $-1,570 -> ok
+
+VERDICT #872 robustness: W2 KILLED by R1 1 min late (strict), R2 touch fills
