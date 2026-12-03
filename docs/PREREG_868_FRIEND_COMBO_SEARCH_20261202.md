@@ -162,3 +162,6 @@ Command: `uv run python -m scripts.robust_868_20261203 | tee docs/jx_runs/robust
   - The live-engine replay equals the whole-day replay on 26 Nov, 30 Nov and 1 Dec.
   - Never traded live unless Jx chooses.
 - **Robustness re-run (2026-12-03):** identical output.
+- **Replay gate for W (2026-12-03):** over the last 60 sessions (2026-09 to 2026-12-01, Databento), the live engine
+  (`forward_822.run_model`) sent exactly the whole-day replay's orders on **60 of 60 days**, for W and for his
+  original rules. W does not repaint.
