@@ -1,0 +1,48 @@
+monthly forward log 2026-12-03T09:14:03Z: NQ 1m 2026-11-28 -> 2026-12-01
+  atr14: max abs diff 0.0000000000 over 989,311 bars
+  1m ends 2026-12-01 23:59:00+00:00, 5m ends 2026-12-01 23:55:00+00:00 (lag 0 days 00:04:00)
+wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet and nq_5m.parquet
+NQ.v.0  ohlcv-1m  2026-11-28 -> 2026-12-01 (end exclusive)
+  quoted cost $0.0053  (cap $1.00)
+  downloading ...
+  1,440 bars   2026-11-29 23:00:00+00:00 -> 2026-11-30 23:59:00+00:00
+verifying the overlap against data/processed/nq_1m.parquet ...
+  1,440 overlapping bars match exactly
+wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/raw/NQ_v_0_1m_2026-11-28_2026-12-01.parquet
+  atr14: max abs diff 0.0000000000 over 989,311 bars
+  1m ends 2026-12-01 23:59:00+00:00, 5m ends 2026-12-01 23:55:00+00:00 (lag 0 days 00:04:00)
+wrote /home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/nq_1m.parquet and nq_5m.parquet
+log has 45 trades through 2026-12-01
+no bars after 2026-12-02; nothing to add. Fetch newer data to extend the log.
+
+======================================================================
+FORWARD LOG
+======================================================================
+  2026-08-31 -> 2026-12-01   45 trading days, 45 trades
+  net P&L              $+3,415.68
+  mean per trade       $+75.90
+  win rate             60.0%
+
+  out-of-sample baseline   $+38.71/trade  (sd $462, 546 trades)
+  expected over 45 trades  $+1,742.00
+
+  z vs baseline        +0.54   -> consistent with the baseline
+
+  5-day windows in the log: median $+416, 59% positive
+
+  RESTATED AT $900/TRADE  (printed, never logged)
+    net P&L            $+6,877.66   (logged $+3,415.68)
+    mean per trade     $+152.84
+    contracts          [4, 8, 12, 20, 4, 7, 6, 12, 10, 13, 17, 31, 8, 4, 5, 4, 7, 8, 4, 6, 8, 3, 5, 3, 4, 11, 21, 2, 20, 3, 4, 5, 2, 26, 3, 4, 3, 12, 2, 2, 10, 6, 12, 3, 4] -> [8, 14, 23, 36, 8, 13, 12, 22, 19, 24, 31, 56, 15, 8, 10, 8, 12, 16, 8, 11, 15, 5, 9, 7, 8, 20, 39, 5, 37, 6, 7, 9, 4, 48, 7, 7, 6, 23, 5, 4, 18, 11, 23, 6, 8]
+    total R            +8.84 -> +8.84   (size does not move R; only the integer lot rounding does)
+
+wrote docs/forward_log.csv (45 trades)
+
+BY MONTH ($500 risk; R does not depend on size)
+         trades  pnl_500     R   win
+month                               
+2026-08       1   409.04  1.00  1.00
+2026-09      15  1365.86  2.95  0.60
+2026-10      14 -1354.70 -2.09  0.43
+2026-11      14  3411.44  7.99  0.79
+2026-12       1  -415.96 -1.00  0.00
