@@ -1794,3 +1794,14 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - 1.25R: 3 targets, 1 stop.
   - Base 2R: 4 stops.
 - **wick529 3 Dec dry run:** check scheduled for 00:25 UTC.
+
+## 2026-12-03 00:25 UTC check-in
+- **wick529 dry run for 3 Dec:** not yet run after 00:07 UTC; dispatched at 00:24.
+- **#868 (200 random combinations):** restarted after a container restart lost the in-memory results. Now saves each
+  combination as it finishes (`data/cache/combo868`); 10 of 200 done.
+- **#869 (2010–2015, never used for any choice):** running. It tests the friend's original vs $1,300 vs $1,300 + 0.75R.
+- **From the friend's repo** (answering Jx):
+  - His only anti-luck checks before the forward log were a 2016–24 / 2024–26 split, a coin-flip test on the ICT set
+    and a smooth target sweep.
+  - He wrote that the current window is at the 99th percentile and only new data could tell.
+  - No "900 combinations" appears in his repo; the 900 there is the $900 risk.
