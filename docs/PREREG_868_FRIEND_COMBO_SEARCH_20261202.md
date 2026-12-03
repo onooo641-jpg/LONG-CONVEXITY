@@ -63,3 +63,11 @@ worse than his there. Final procedure (replaces addendum C's pass rule):
    benchmark's at both firms.
 
 Benchmark: the original rules at 0.75R, $1,300.
+
+## Addendum E (2026-12-03, before any combination's result was read): plateau tie-break, and forward logging
+- **Plateau check in step 1:** for each shortlisted combination, its one-step neighbours among the 1,000 (combinations
+  differing in exactly one setting by one grid step) are listed, with their mean VALIDATE score (minimum over firms).
+  A shortlisted combination whose neighbours average below the benchmark's VALIDATE is flagged "lone peak" and moves
+  after the non-flagged ones in the vetting order. Nothing is removed for lack of neighbours.
+- **Forward logging:** whatever the verdict, the top 3 vetted combinations are added to the daily forward log
+  (`forward_822`) as paper variants, so unseen evidence accumulates from the next session.
