@@ -32,7 +32,39 @@ def run(bars, kw):
     return evaluate(scaled(t.sort_values("exit_ts").reset_index(drop=True), 1300 / 900))
 
 
+_EARLY, _BARS = {}, None
+
+
+def _early_one(kw):
+    return _early_calc(_BARS, kw)
+
+
+def early_many(bars, kws):
+    """Speed only: compute early() for many combinations 4 at a time (fork) and memoise; same function, same results."""
+    import json
+    import multiprocessing as mp
+    global _BARS
+    todo, keys = [], set()
+    for kw in kws:
+        k = json.dumps(kw, sort_keys=True)
+        if k not in _EARLY and k not in keys:
+            keys.add(k)
+            todo.append(kw)
+    _BARS = bars
+    with mp.get_context("fork").Pool(4) as pool:
+        for kw, e in zip(todo, pool.map(_early_one, todo, chunksize=1)):
+            _EARLY[json.dumps(kw, sort_keys=True)] = e
+
+
 def early(bars, kw):
+    import json
+    k = json.dumps(kw, sort_keys=True)
+    if k not in _EARLY:
+        _EARLY[k] = _early_calc(bars, kw)
+    return _EARLY[k]
+
+
+def _early_calc(bars, kw):
     """EARLY window (2010-06..2015-12) $/yr per firm, as #869."""
     import pandas as pd
     import scripts.portfolio_20261120 as PF
@@ -218,6 +250,12 @@ def main():
         res.append((score(ev), kw, ev))
         print(f"  {r['j'] + 1:>3} [{r.get('phase', 'random'):<7}] score ${score(ev):>8,.0f} | " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
     res.sort(key=lambda x: -x[0])
+    # speed only: precompute the EARLY figures the report will ask for (benchmark, step-1 shortlist, top 20 of Jx's list)
+    _sh = [r[1] for r in res if all(r[2][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
+    _rg = lambda ev, f: (ev[f]["VALIDATE"] * 3.0 + ev[f]["HOLDOUT"] * (2026.83 - 2024.0)) / (3.0 + 2026.83 - 2024.0)  # noqa: E731
+    _jx = sorted((r for r in res if all(_rg(r[2], f) >= _rg(bench, f) and r[2][f]["SEARCH"] >= bench[f]["SEARCH"] for f in FIRMS)),
+                 key=lambda r: -min(_rg(r[2], f) for f in FIRMS))[:20]
+    early_many(bars, [{"target_r": 0.75}] + _sh + [r[1] for r in _jx])
     # Addendum D: shortlist on 2021-23, vet on 2016-20 and 2010-15 (no worse than the benchmark), then the holdout once.
     early_b = early(bars, {"target_r": 0.75})
     print("\nBenchmark: " + " | ".join(f"{f} SEARCH ${bench[f]['SEARCH']:,.0f} VALIDATE ${bench[f]['VALIDATE']:,.0f} "
