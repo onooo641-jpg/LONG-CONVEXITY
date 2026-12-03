@@ -1842,3 +1842,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Nothing on 30 Nov disagrees.
 - **HANDOFF item "reconcile the dry run against the research engine":** signal level done for 30 Nov and 1 Dec.
   - Fill-level reconcile still needs a live sim fill with NinjaTrader's export.
+
+## 2026-12-03 04:25 UTC check-in
+- **#868:** moved to GitHub Actions (addendum I; free on a public repo).
+  - Round 1 checked against the local run: 56/56 identical.
+  - Rounds 1 and 2 are done: 750 of 1,000. Round 3 (refine + guided) started 04:22.
+  - The merge's EARLY figures now run 4 at a time (identical to serial, checked).
+  - Verdict expected about 05:30 UTC instead of 13:00.
+- **#820:** no new session since 00:48 (114 of 150). **wick529 and radar:** nothing new since 02:30.
