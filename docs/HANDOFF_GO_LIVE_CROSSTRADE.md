@@ -86,6 +86,8 @@ Only Jx can do sign-ups, type passwords and spend money. Everything else is for 
 - [ ] Save each day's journal to `docs/jx_runs/crosstrade_test_journal_<YYYYMMDD>.jsonl` and add a dated line to `docs/NOTES_JX.md`
       (done by `-Collect`; tick after the last dry-run day).
 - [ ] Reconcile the dry run against the research engine (`scripts/reconcile.py`). Fills come from NinjaTrader's export.
+  - Signal level done 2026-12-03: 30 Nov and 1 Dec match `generate_orders` on Databento (time and side exact, prices within
+    1 point; NOTES_JX 2026-12-03 03:10). Fill level still open: needs a sim fill and NinjaTrader's export.
 - [ ] Decide (Jx): buy CrossTrade Pro ($49/month) and the first evaluation(s), then `--live`.
 
 **Open question for Jx:** whose computer and accounts will run Lucid / DayTraders, Jx's or the friend's? The friend's existing

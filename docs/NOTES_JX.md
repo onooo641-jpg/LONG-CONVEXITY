@@ -1822,3 +1822,23 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#820:** 114 of 150 orders. Still losing at every margin (−1.3 to −12.1 bps).
 - **#871:** re-run identical.
 - **Radar rule pages:** 679 flagged, all sale banners or price text; no rule-category change for Lucid, Topstep or the friend's setup, so the register is unchanged.
+
+## 2026-12-03 03:10 UTC: 30 Nov and 1 Dec signals reconciled on Databento (the backtest's own data source)
+- **Monthly update** (fixed after three runs; see the check-in above): NQ 1m now ends 2026-12-01 23:59 UTC.
+  - The run also needed a CI skip for a local-only test file and a push retry.
+- **`generate_orders` vs the PC dry runs** (NinjaTrader MNQ feed):
+
+  | Day | Research engine (Databento) | PC dry run | Match |
+  |---|---|---|---|
+  | 30 Nov | buy from 15:37 UTC, entry 26959.00, stop 26891.75, target 27026.25 | buy 15:37, 26959.25 / 26891.25 / 27027.25, qty 6 | same signal; 0.25–1.0 pt feed gaps |
+  | 1 Dec | sell from 15:03 UTC, entry 27389.125, stop 27440.25, target 27338.00 | sell 15:03, 27389.25 / 27439.5 / 27339.0, qty 8 | same signal; 0.125–1.0 pt gaps |
+
+- **Outcomes on Databento:**
+  - 30 Nov: no fill. The low after 15:37 was 26964.0, 5 points above the entry, matching the #822 forward log.
+  - 1 Dec: stop, −$416 at $900 risk (`docs/forward_log.csv`).
+- **Correction to the 1 Dec note:** "the PC's journal shows the entry protected after a fill" was wrong.
+  - That fill was the 14:25 UTC exit-test probe, not the strategy order.
+  - The strategy order was a dry run (`dryRun: true`) and never filled.
+  - Nothing on 30 Nov disagrees.
+- **HANDOFF item "reconcile the dry run against the research engine":** signal level done for 30 Nov and 1 Dec.
+  - Fill-level reconcile still needs a live sim fill with NinjaTrader's export.
