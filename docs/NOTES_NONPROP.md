@@ -994,3 +994,13 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
 - 2026-12-02 06:01 UTC: the scheduled NF40 Stage 2 session 3 task fired. Not run: NF40 already FAILED (it needed
   ≥ +0.5 bps in all 3 sessions; session 2 was −0.74 bps), so a third session cannot change the verdict (staged-test rule:
   kill early).
+
+## 2026-12-03 12:40 UTC: #820 UniswapX shadow quoter, **GO to stage 1**
+- **Sample:** 205 RFQ-won orders.
+- **At 3 bps:** we would have won 44.4%, at +6.56 bps mean (median +3.05, 88% positive). p95 latency 276 ms.
+- **Caveats:**
+  - The result flipped positive only in the last session.
+  - This is a shadow: about $4 per win, about $400 over 50 h.
+  - Real competition response and admission are unknown.
+- **Next (needs Jx):** stage 1 is the application to quote on UniswapX. Before it, a written question list (terms,
+  KYC, Malaysia access, executor requirements), per the rules gate.

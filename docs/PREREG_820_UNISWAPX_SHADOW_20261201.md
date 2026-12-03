@@ -52,3 +52,28 @@ at ≥ 150 RFQ-won orders or 96 h. Tool `tools/uniswapx_shadow.py`; tests `tests
 
 - **Reading:** at 3 bps the win share is above the 20% bar and profit is positive, but there are only 7 wins against the 30
   needed and 22 orders against 150. No verdict. Sessions keep chaining until 150 orders or 96 h.
+
+## Verdict (2026-12-03 11:51 UTC session; `docs/jx_runs/uniswapx_shadow_820_final.txt`): **GO to stage 1 (the application)**
+205 RFQ-won filled orders with a budget quote, over about 50 h of chained sessions. Quote latency p95 is 275.6 ms (bar
+≤ 350).
+
+| Margin | Shadow wins | Mean post-fill profit if won |
+|---|---|---|
+| 1 bps | 124 (60.5%) | +5.14 bps |
+| **3 bps (GO margin)** | **91 (44.4%)** | **+6.56 bps** |
+| 5 bps | 66 (32.2%) | +7.38 bps |
+| 10 bps | 37 (18.0%) | +1.24 bps |
+
+- **The GO bar is met:** win share 44.4% ≥ 20%; mean profit > 0 with 91 ≥ 30 wins; p95 ≤ 350 ms.
+- **Recomputed twice from the log:** identical.
+- **Not driven by outliers** (3 bps, information only):
+  - median +3.05 bps; 88% of wins positive;
+  - mean +5.70 bps after dropping the top and bottom 3.
+- **Dollars (information only, a shadow):** $4.38 per win on a median $2,808 order, $398 over the ~50 h.
+- **The trend flipped late:** −0.89 bps at 126 orders, then +6.56 bps at 205 after one session (79 orders). Market
+  conditions in that session drove much of it.
+- **What the shadow cannot show:**
+  - whether Uniswap Labs admits a new quoter;
+  - how the winners respond when outbid;
+  - real on-chain fill costs of an executor contract.
+  Stage 1 is the application and needs Jx (accounts, KYC, any terms). No money is spent.
