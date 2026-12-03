@@ -1870,3 +1870,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **#868:** robustness re-run identical; done.
 - **#872:** all 1,000 combinations finished on Actions at 08:12. The merge and its re-run are running locally.
 - **Nothing new** from #820, wick529 or the forward log since 06:25.
+
+## 2026-12-03 10:25 UTC check-in
+- **#872 FAIL:** W2 was killed by the 1-minute-late entry and by touch fills. W stays best.
+  - The info-only variant `ltf_sweep#872i` joined the forward log; it repaints, so it fails the replay gate.
+- **#873 pre-registered and running on Actions:** round 0 since 10:02.
+  - Scoring is robust by construction: worst of strict fills and a 1-minute-late entry.
+  - The bar is +20% over W.
+- **W 60-session replay gate** (live engine vs whole-day replay): running.
+- **#820:** still 126 of 150. **wick529, forward log:** no new day yet.
+- **Jx (09:xx):** no need to ask the friend (separate repos); noted in the welcome-back summary.
