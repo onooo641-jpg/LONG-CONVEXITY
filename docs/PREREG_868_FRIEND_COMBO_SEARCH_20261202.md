@@ -133,3 +133,5 @@ Replaces addendum G's sampling plan. Selection and reporting (C–F) are unchang
   file is committed at `data/public/combo868_ci/`.
 - **Identity check:** combinations computed both locally and in CI must be byte-identical in their `ev` figures. Any
   difference stops the CI path.
+- **Identity check result (round 1):** 56 combinations computed both locally and in CI. All 56 have the same `kw`,
+  `phase` and `ev`. The CI path stands.
