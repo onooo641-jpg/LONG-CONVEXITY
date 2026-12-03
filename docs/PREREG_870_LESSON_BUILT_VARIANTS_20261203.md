@@ -28,3 +28,12 @@ Windows: SEARCH 2016–20, VALIDATE 2021–23, HOLDOUT 2024–26.
   HOLDOUT ≥ $3,000/yr per account.
 
 **Command:** `uv run python -m scripts.lesson_870_20261203 | tee docs/jx_runs/lesson_870_20261203.txt`; re-run once.
+
+## Result (`docs/jx_runs/lesson_870_20261203.txt`): both fail
+- **A (friend + ORB NY, first fill; ORB takes 68% of days):**
+  - Lucid HOLDOUT $9,383 vs benchmark $15,796 (worse); SEARCH $471 vs $3,659.
+  - Topstep VALIDATE $15,005 / HOLDOUT $14,950 vs $7,379 / $14,192.
+  - Fails at Lucid.
+- **B (London-session sweep):**
+  - HOLDOUT Lucid $1,739, Topstep −$502.
+  - Weak and negative at Topstep. Fails.

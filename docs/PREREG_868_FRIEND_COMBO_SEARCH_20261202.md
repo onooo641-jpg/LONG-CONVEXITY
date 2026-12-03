@@ -34,3 +34,9 @@ whose SEARCH and VALIDATE are each ≥ the benchmark's at both firms.
   firms; SEARCH and VALIDATE ≥ benchmark.
 - **Speed:** bars from 2015-12-01 instead of 2010-06 are used only if a check shows the trades are identical; all
   scoring starts 2016-01-01 anyway.
+
+## Addendum B (2026-12-03, before any combination's result was read): 2010–2015 as a further check
+- #869 showed the friend's setup has no edge in 2010–15.
+- For the top 3, the EARLY window (2010-06..2015-12) is also scored.
+- **A pass now also requires EARLY $/yr ≥ the benchmark's EARLY $/yr at both firms** (benchmark: Lucid −$245,
+  Topstep −$715).

@@ -1,0 +1,13 @@
+#869 friend's strategy on 2010-06..2015-12 (never used for any choice), one account
+
+  A original $900 1R   trades  628, win rate 52.1%, own-money $ -12,721/yr
+     Lucid    $     -17/yr | real $      -96 vs coin flip $   -1,923 (17%) | dip $ -1,682
+     Topstep  $    -386/yr | real $   -2,199 vs coin flip $   -3,229 (6%) | dip $ -3,340
+  B $1,300 1R          trades  628, win rate 52.1%, own-money $ -18,374/yr
+     Lucid    $     235/yr | real $    1,308 vs coin flip $     -658 (36%) | dip $   -962
+     Topstep  $    -368/yr | real $   -2,096 vs coin flip $   -3,243 (9%) | dip $ -3,340
+  C $1,300 0.75R       trades  628, win rate 58.9%, own-money $ -18,949/yr
+     Lucid    $    -245/yr | real $   -1,362 vs coin flip $   -1,209 (26%) | dip $ -1,362
+     Topstep  $    -715/yr | real $   -4,028 vs coin flip $   -3,581 (3%) | dip $ -4,028
+
+VERDICT #869: changes hold on 2010-15: NO; C beats its coin flip at both firms: NO

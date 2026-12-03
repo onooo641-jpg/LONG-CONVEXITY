@@ -1,0 +1,7 @@
+#870 lesson-built variants, $1,300 risk, one account; $/yr SEARCH / VALIDATE / HOLDOUT
+
+  benchmark (friend 0.75R)       n= 2185 | Lucid $  3,659 / $ 11,007 / $ 15,796 | Topstep $  2,379 / $  7,379 / $ 14,192
+  A friend + ORB NY, first fill  n= 2560 | Lucid $    471 / $ 11,677 / $  9,383 | Topstep $  1,010 / $ 15,005 / $ 14,950   (ORB share 68%)
+  B London sweep (03:00-07:00)   n= 2049 | Lucid $  3,209 / $  5,133 / $  1,739 | Topstep $  2,246 / $  3,289 / $   -502
+
+VERDICT #870: A fail; B fail
