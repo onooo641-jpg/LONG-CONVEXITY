@@ -100,3 +100,25 @@ only the top 3. Jx then decides.
   - Duplicates are skipped.
 - Selection and reporting rules (addenda C–F) are unchanged. Every listed combination states whether it came from the
   random or the guided phase.
+
+## Addendum H (2026-12-03, Jx: "not random, based on what we have"; written before any combination's result was read)
+Replaces addendum G's sampling plan. Selection and reporting (C–F) are unchanged.
+- **Already run (kept, labelled `random`):** the 138 seed-1 combinations with index 0–132, 134, 135, 136, 138, 139.
+- **Rest of 1–250 (labelled `prior` / `explore`):** drawn from what we already knew before this search.
+  - Each setting value gets a prior score: min over Lucid/Topstep of (SEARCH 2016–20 + VALIDATE 2021–23) $/yr, taken
+    from the one-at-a-time tests #867 (`docs/jx_runs/friend_rules_867_20261202.txt`) and #866
+    (`docs/jx_runs/friend_sltp_866_20261202.txt`).
+  - Values never tested one at a time (min_penetration 0.5, target 0.5 and 0.6) get that setting's mean, i.e. neutral.
+  - HOLDOUT figures are not used.
+  - Each value is drawn with probability ∝ exp(z), where z is its score standardised across the setting's values.
+  - Each combination is 70% prior-drawn and 30% uniform (`explore`). Seed 3.
+- **251–500 and 501–750 (labelled `guided` / `explore`):** re-learned from all results so far, as in G.
+  - Each value's score is the mean, over the evaluated combinations using it, of min over firms of
+    (SEARCH + VALIDATE); never HOLDOUT. Sampling is 70% guided, 30% explore.
+  - Seeds 2 and 4. Learning is repeated, so early luck cannot lock the search in.
+- **751–1,000:**
+  - First, `refine`: every not-yet-evaluated one-step neighbour (one setting moved to the adjacent value) of the top 10
+    combinations by the same 2016–23 score. Taken in parent-rank order, up to 250, so the best areas are mapped
+    thoroughly and nothing better is missed right next to a good one.
+  - Any remaining slots are guided/explore, re-learned from 0–749. Seed 5.
+- Every result records its phase. The report shows phase counts in Jx's list.

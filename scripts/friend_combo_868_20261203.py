@@ -55,6 +55,25 @@ def score(ev):
 
 
 RANDOM_N = 250
+ROUND = 250
+# Addendum H: the seed-1 random combinations already run when the plan changed (kept as "random")
+RANDOM_DONE = set(range(133)) | {134, 135, 136, 138, 139}
+# Addendum H prior: min over firms of (SEARCH + VALIDATE) $/yr from the one-at-a-time tests #867 / #866 (HOLDOUT unused).
+# None = never tested one at a time -> neutral (the setting's mean).
+PRIOR = {
+    "lookback_candles": [1844, 3502, 7096, 10312, 8337],
+    "min_penetration": [7096, None, 5079, 878],
+    "confirm_within_bars": [7751, 11768, 7096, 5600, 5948],
+    "min_fvg_size": [5084, 7096, 6071, 3432],
+    "entry_at": [7096, 5007, 10842],
+    "stop_buffer_points": [8487, 7096, 9378],
+    "target_r": [None, None, 9758, 7096, 6372],
+    "max_risk_points": [9292, 6523, 7096, 7980],
+}
+
+
+def key_of(kw):
+    return tuple(sorted((a, b) for a, b in kw.items() if a != "_phase"))
 
 
 def random_combos(n, rnd, seen):
@@ -68,78 +87,116 @@ def random_combos(n, rnd, seen):
     return out
 
 
-def guided_combos(first, results):
-    """Addendum G: learn per-setting value scores from the first 250 (SEARCH + VALIDATE only, never HOLDOUT),
-    then draw 750 more: 70% guided (probability ~ exp(z-score)), 30% uniform random. Deterministic (seed 2)."""
+def ls_score(ev):
+    """Learning score: 2016-23 only (SEARCH + VALIDATE), min over firms. Never HOLDOUT."""
+    return min(ev[f]["SEARCH"] + ev[f]["VALIDATE"] for f in FIRMS)
+
+
+def weights(score_lists):
+    """score_lists: per setting, a list of per-value scores (None = neutral). Returns probability ~ exp(z)."""
     import math
     import statistics
-    rnd = random.Random(2)
-    sc = {}
-    for r in results:
-        s_ = min(r["ev"][f]["SEARCH"] + r["ev"][f]["VALIDATE"] for f in FIRMS)
-        for k, v in r["kw"].items():
-            sc.setdefault((k, json_key(v)), []).append(s_)
     probs = {}
-    for k, vals in SPACE.items():
-        m = [statistics.mean(sc.get((k, json_key(v)), [0.0])) for v in vals]
+    for k, m in score_lists.items():
+        known = [x for x in m if x is not None]
+        mu0 = statistics.mean(known) if known else 0.0
+        m = [mu0 if x is None else x for x in m]
         mu, sd = statistics.mean(m), (statistics.pstdev(m) or 1.0)
         w = [math.exp((x - mu) / sd) for x in m]
         probs[k] = [x / sum(w) for x in w]
-    seen = {tuple(sorted(kw.items())) for kw in first}
+    return probs
+
+
+def learned(results):
+    sc = {}
+    for r in results:
+        for k, v in r["kw"].items():
+            sc.setdefault((k, str(v)), []).append(ls_score(r["ev"]))
+    return weights({k: [(sum(sc[(k, str(v))]) / len(sc[(k, str(v))])) if (k, str(v)) in sc else None for v in vals]
+                    for k, vals in SPACE.items()})
+
+
+def draw(n, probs, rnd, seen, tag):
     out = []
-    while len(out) < N - RANDOM_N:
+    while len(out) < n:
         if rnd.random() < 0.7:
             kw = {k: rnd.choices(vals, weights=probs[k])[0] for k, vals in SPACE.items()}
-            kw["_phase"] = "guided"
+            kw["_phase"] = tag
         else:
             kw = {k: rnd.choice(vals) for k, vals in SPACE.items()}
             kw["_phase"] = "explore"
-        key = tuple(sorted((a, b) for a, b in kw.items() if a != "_phase"))
-        if key not in seen:
-            seen.add(key)
+        if key_of(kw) not in seen:
+            seen.add(key_of(kw))
             out.append(kw)
-    return out, probs
+    return out
 
 
-def json_key(v):
-    return str(v)
+def refine(results, seen, limit):
+    """Addendum H: unevaluated one-step neighbours of the top 10 by the 2016-23 learning score, in parent-rank order."""
+    out = []
+    for r in sorted(results, key=lambda r: -ls_score(r["ev"]))[:10]:
+        for k, vals in SPACE.items():
+            i = vals.index(r["kw"][k])
+            for i2 in (i - 1, i + 1):
+                if 0 <= i2 < len(vals) and len(out) < limit:
+                    kw = dict(r["kw"], **{k: vals[i2]}, _phase="refine")
+                    if key_of(kw) not in seen:
+                        seen.add(key_of(kw))
+                        out.append(kw)
+    return out
 
 
-def all_combos(wait=False):
-    """First 250: the original seed-1 random sequence. 251-1,000: guided (addendum G), once all 250 results exist."""
+def load(lo, hi):
     import json
-    import time
-    first = random_combos(RANDOM_N, random.Random(1), set())
-    files = [OUT / f"combo_{j:03d}.json" for j in range(RANDOM_N)]
-    while wait and not all(f.exists() for f in files):
-        time.sleep(60)
-    if not all(f.exists() for f in files):
-        return first
-    results = [json.loads(f.read_text()) for f in files]
-    rest, _ = guided_combos(first, results)
-    return first + rest
+    return [json.loads((OUT / f"combo_{j:03d}.json").read_text()) for j in range(lo, hi)]
+
+
+def ready(hi):
+    return all((OUT / f"combo_{j:03d}.json").exists() for j in range(hi))
+
+
+def all_combos(upto_round=3):
+    """Addendum H. Round 0 (0-249): kept random + prior. Rounds 1, 2: re-learned guided. Round 3: refine + guided.
+    Round r is built only once every result of rounds < r exists. Deterministic given the results."""
+    rand = random_combos(RANDOM_N, random.Random(1), set())
+    combos = [rand[j] if j in RANDOM_DONE else None for j in range(RANDOM_N)]
+    seen = {key_of(kw) for kw in combos if kw}
+    prior = draw(RANDOM_N - len(RANDOM_DONE), weights(PRIOR), random.Random(3), seen, "prior")
+    it = iter(prior)
+    combos = [kw if kw else next(it) for kw in combos]
+    for r, seed in ((1, 2), (2, 4), (3, 5)):
+        if r > upto_round or not ready(r * ROUND):
+            break
+        res = load(0, r * ROUND)
+        seen = {key_of(x["kw"]) for x in res}
+        new = refine(res, seen, ROUND) if r == 3 else []
+        new += draw(ROUND - len(new), learned(res), random.Random(seed), seen, "guided")
+        combos += new
+    return combos
 
 
 def chunk(i, k):
     """Run combos i, i+k, ... (4 parallel processes). Each result is saved as soon as it is computed and skipped on a
     restart, so a container restart loses at most the combinations in flight. The split does not change the result."""
     import json
+    import time
     import pandas as pd
     bars = D.load("1m")
     bars = bars[bars.ts >= pd.Timestamp("2015-12-01", tz="UTC")].reset_index(drop=True)   # identical trades, 19% faster (checked)
-    for phase in (0, 1):
-      for j, kw in enumerate(all_combos(wait=(phase == 1))):
-        if (phase == 0 and j >= RANDOM_N) or (phase == 1 and j < RANDOM_N):
-            continue
-        if j % k != i:
-            continue
-        f = OUT / f"combo_{j:03d}.json"
-        if f.exists():
-            continue
-        kw = dict(kw)
-        tag = kw.pop("_phase", "random")
-        f.write_text(json.dumps({"j": j, "kw": kw, "phase": tag, "ev": run(bars, kw)}))
-        print(f"  chunk {i}: combo {j + 1} done", flush=True)
+    for r in range(4):
+        while not ready(r * ROUND):
+            time.sleep(60)
+        combos = all_combos(r)
+        for j in range(r * ROUND, (r + 1) * ROUND):
+            if j % k != i:
+                continue
+            f = OUT / f"combo_{j:03d}.json"
+            if f.exists():
+                continue
+            kw = dict(combos[j])
+            tag = kw.pop("_phase", "random")
+            f.write_text(json.dumps({"j": j, "kw": kw, "phase": tag, "ev": run(bars, kw)}))
+            print(f"  chunk {i}: combo {j + 1} ({tag}) done", flush=True)
 
 
 def main():
@@ -147,7 +204,7 @@ def main():
     bars = D.load("1m")
     combos = all_combos()
     bench = run(bars, {"target_r": 0.75})
-    print(f"#868 {N} combinations (1-{RANDOM_N} random, rest guided/explore, addendum G), $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
+    print(f"#868 {N} combinations (random / prior / guided / refine / explore, addendum H), $1,300 risk, one account. Benchmark = original rules at 0.75R\n")
     print("  benchmark SEARCH+VALIDATE min over firms: $" + f"{score(bench):,.0f}/yr (shown as the sum of two windows' $/yr)\n", flush=True)
     rows = sorted((json.loads(f.read_text()) for f in OUT.glob("combo_*.json")), key=lambda r: r["j"])
     assert [r["j"] for r in rows] == list(range(N)), "missing chunks"
