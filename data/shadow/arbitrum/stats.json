@@ -1,1 +1,1 @@
-{"rpc_ok": 98608, "rpc_ms_sum": 13484553.40385437, "rpc_err": 14, "cycles": 15350, "tracked": 39455, "debtors": 14788, "last_cycle_ms": 827, "candidates": 1512, "loop_err": 1}
+{"rpc_ok": 107104, "rpc_ms_sum": 14642111.840724945, "rpc_err": 16, "cycles": 16693, "tracked": 39463, "debtors": 14788, "last_cycle_ms": 804, "candidates": 1513, "loop_err": 1}
