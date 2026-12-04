@@ -964,6 +964,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-12-01 dryrun: **FAIL** (exit 1; 38 rows: entry_watch x1, exit_probe_failed x1, exit_probe_placed x1, exit_probe_query_failed x31, placed x1, protected x1, session_start x1, tick_error x1; errors: exit_probe_failed x1, exit_probe_query_failed x31, tick_error x1). Journal: `docs/jx_runs/crosstrade_test_journal_20261201.jsonl`.
 - 2026-12-02 dryrun: **FAIL** (exit 1; 0 rows: no journal rows). Journal: `docs/jx_runs/crosstrade_test_journal_20261202.jsonl`.
 - 2026-12-03 dryrun: **FAIL** (exit 1; 0 rows: no journal rows). Journal: `docs/jx_runs/crosstrade_test_journal_20261203.jsonl`.
+- 2026-12-04 dryrun: **FAIL** (exit 1; 6 rows: startup_failed x6; errors: startup_failed x6). Journal: `docs/jx_runs/crosstrade_test_journal_20261204.jsonl`.
 
 ## 2026-11-27 — re-verification before any money goes in (asked by Jx)
 - **Re-run, byte-identical to the recorded outputs** (these hold every figure Jx would act on: Topstep 50K Cons $39,949, LucidFlex
