@@ -7,3 +7,10 @@ polygon: head 98429460 cycles 52 debtors 5980 cand 785 last_cycle 4381 ms rpc ok
 polygon: head 98429659 cycles 102 debtors 5980 cand 793 last_cycle 8624 ms rpc ok/err 842/None
 polygon: head 98429865 cycles 156 debtors 5980 cand 785 last_cycle 4194 ms rpc ok/err 1246/None
 polygon: loop error https://poly.api.pocket.network: {'code': -32000, 'message': 'invalid block range params'}
+polygon: head 98430066 cycles 207 debtors 5980 cand 788 last_cycle 4777 ms rpc ok/err 1634/1
+polygon: loop error https://poly.api.pocket.network: {'code': -32000, 'message': 'invalid block range params'}
+polygon: loop error https://poly.api.pocket.network: {'code': -32000, 'message': 'invalid block range params'}
+polygon: head 98430267 cycles 256 debtors 5979 cand 791 last_cycle 4892 ms rpc ok/err 2013/3
+polygon: head 98430468 cycles 308 debtors 5980 cand 795 last_cycle 9643 ms rpc ok/err 2418/3
+polygon: head 98430673 cycles 359 debtors 5980 cand 802 last_cycle 4596 ms rpc ok/err 2810/3
+polygon: head 98430873 cycles 408 debtors 5981 cand 814 last_cycle 5189 ms rpc ok/err 3189/3
