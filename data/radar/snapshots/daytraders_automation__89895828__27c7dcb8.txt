@@ -82,7 +82,7 @@ Related Articles
 Connecting Finamark to Rithmic
 Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
-How to Sign into ArcTrader
+Connecting Quantower to Rithmic
 Connecting VolFix to Rithmic
 On this page
 Step 1: Download and Install MotiveWave

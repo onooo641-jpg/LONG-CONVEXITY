@@ -1,3 +1,4 @@
+Crypto Trading Program | Traders Launch
 Futures Crypto
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
@@ -151,7 +152,7 @@ Yes, through their futures equivalents: SPX as ES or MES, NDX as NQ or MNQ, gold
 How do I log in to Quantower?
 Use your Volumetrica credentials to connect Quantower to your Traders Launch account. Access is included, so you don't need a separate Quantower subscription. Full setup instructions are in your account setup email. If you run into issues, ask in Discord.
 How many accounts can I have?
-You can have up to 5 live futures accounts at a time, counting evaluations and funded accounts together, across every account type and trading platform. You can still buy more: extra accounts wait in a queue and become available when one of your live accounts ends. You can't place the same trades or run the same strategy on more than 5 accounts at any one time. That includes copying trades by hand, with a trade copier or with an automated strategy. For example, copying a trade to a sixth account is not allowed. Crypto accounts have the same limit, counted separately.
+You can hold up to 5 evaluations, 5 buffer accounts and 5 sim funded accounts at once, across every account type and trading platform. Crypto evaluations have their own limit of 5, counted separately from Futures, and the 5 sim funded accounts count across Futures and Crypto. You can still buy more: extra evaluations wait in a queue and unlock automatically when an evaluation passes or fails. A buffer or sim funded account you earn while you already hold 5 is created when one of them ends. You can't place the same trades or run the same strategy on more than 5 accounts at any one time. That includes copying trades by hand, with a trade copier or with an automated strategy. For example, copying a trade to a sixth account is not allowed.
 Still Have Questions?
 Ask in Discord. Traders and staff are there every day.
 Join Discord Full FAQ
@@ -175,4 +176,3 @@ Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
 Privacy Policy
 Terms of Service
 Your Privacy Choices
-Crypto Trading Program | Traders Launch

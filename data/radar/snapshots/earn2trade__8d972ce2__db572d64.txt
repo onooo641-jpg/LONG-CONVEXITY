@@ -5,12 +5,14 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Evaluation
+Start Here & Programs
 Earn2Trade Access
 How Does Drawdown Work on an Access LiveSim® Account?
 How Does Drawdown Work on an Access LiveSim® Account?
+How End-of-Day drawdown works on Access LiveSim® accounts and how the floor locks permanently at starting balance + $100.
 Written by Orianna F.
-Updated yesterday
+Updated today
+Table of contents
 Your Access LiveSim® account uses an End-of-Day (EOD) drawdown that moves up only at the end of the trading day as your account balance reaches new highs, and then locks permanently at starting balance + $100.
 Drawdown Allowance by Account Size
 Your minimum account balance ("floor") starts below your starting balance by your drawdown allowance:
@@ -24,12 +26,18 @@ Notes:
 Traders must be aware that open equity losses are taken into consideration when calculating whether or not the account failed on this rule. This means that if an open position dips your account balance below the minimum account balance, your evaluation attempt will fail.
 Your minimum balance locks permanently at starting balance + $100 as soon as your end-of-day balance reaches starting balance + drawdown allowance + $100 , or earlier if you submit a payout request.
 Related Articles
-What is a Trailing Drawdown?
+What is Earn2Trade Access?
+What Are Access Evaluation Rules?
+How Do LiveSim® Withdrawals Work in Access?
 How Does "End of Day Drawdown" Work?
+Related Articles
+How Does "End of Day Drawdown" Work?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 Drawdown types
 What Happens When I Complete My Access Evaluation?
 How Do LiveSim® Withdrawals Work in Access?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
 The Trader Career Path
 The Gauntlet Mini™
 Beginner Crash Course

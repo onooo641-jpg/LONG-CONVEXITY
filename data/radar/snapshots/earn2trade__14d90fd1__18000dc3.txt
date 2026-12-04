@@ -5,39 +5,61 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Evaluation
-General Evaluation Guidelines & Policies
+Billing, Pricing & Resets
 Reset Pricing for Earn2Trade Accounts
 Reset Pricing for Earn2Trade Accounts
 Learn about Earn2Trade’s new flexible reset pricing structure
 Written by Orianna F.
-May 8, 2025
+Updated today
 Table of contents
-Effective May 1, 2025, Earn2Trade is launching a new reset pricing structure designed to provide greater flexibility and fairness across all account sizes.
-What’s New?
-The new model eliminates the previous flat $100 rate to better align reset prices with subscription costs. The goal is to ensure that it’s always more affordable to reset an existing account than to purchase a new one.
-How Does It Work?
-Depending on the account size, reset prices are now either dynamic or fixed:
-Dynamic Pricing ($25K–$50K Accounts)
-Reset prices for these smaller accounts adjust based on active promotions and are always set below the current price of a new subscription:
-TCP25 (Trader Career Path® 25K)
-TCP50 (Trader Career Path® 50K)
-GAU50 (Gauntlet Mini™ 50K)
-Fixed Pricing ($100K–$200K Accounts)
-Reset prices for these larger accounts are fixed and do not change with promotions:
-TCP100 (Trader Career Path® 100K) – $100
-GAU100 (Gauntlet Mini™ 100K) – $100
-GAU150 (Gauntlet Mini™ 150K) – $130
-GAU200 (Gauntlet Mini™ 200K) – $155
-These fixed rates are set to reflect the higher risks and management costs of larger accounts, while still remaining lower than the cost of a new subscription, even during major promotions.
-What This Means for Traders
-This pricing update reflects our commitment to providing fair and cost-effective options for all traders. By aligning reset prices with subscription costs, we’re making resets more accessible for smaller accounts while maintaining balanced pricing for larger ones, so you can choose the best fit for your trading goals, always at a fair price.
+Earn2Trade aligns reset pricing with each account’s size and program so resetting an active evaluation is always more affordable than purchasing a new subscription.
+1. Dynamic Reset Pricing ($25K–$50K)
+Reset prices for smaller monthly accounts adjust automatically with active promotions and always stay below the current new-subscription price:
+Account
+Reset Pricing Rule
+TCP25 (Trader Career Path® $25K)
+Dynamic — always priced below the active promo subscription price
+TCP50 (Trader Career Path® $50K)
+Dynamic — always priced below the active promo subscription price
+GAU50 (Gauntlet Mini™ $50K)
+Dynamic — always priced below the active promo subscription price
+2. Fixed Reset Pricing ($100K–$200K)
+Reset prices for larger monthly accounts are fixed and remain lower than a new subscription even during promotions:
+Account
+Fixed Reset Price
+TCP100 (Trader Career Path® $100K)
+$100
+GAU100 (Gauntlet Mini™ $100K)
+$100
+GAU150 (Gauntlet Mini™ $150K)
+$130
+GAU200 (Gauntlet Mini™ $200K)
+$155
+3. Earn2Trade Access Reset Pricing
+Your Access reset price is locked at checkout to $5 less than your initial purchase price (even if you used a promo code). Coupon codes cannot be applied to Access resets. Resetting starts a fresh 60-calendar-day window.
+Account
+Regular Reset Price
+ACC25 (Access $25K)
+$104 (regular)
+ACC50 (Access $50K)
+$160 (regular)
+ACC100 (Access $100K)
+$260 (regular)
+ACC150 (Access $150K)
+$364 (regular)
+Free Resets on Trader Career Path®
+Every active TCP25 , TCP50 , and TCP100 subscription includes 1 free reset after each monthly rebill . You must click Reset manually in your dashboard when you want to use it. See How Do I Reset My Evaluation? .
 Related Articles
 How Do I Reset My Evaluation?
-What is the commission on Earn2Trade Evaluations?
-What Assets Can I Trade?
-Prohibited Conduct in Earn2Trade Evaluations and in the LiveSim®/ Live Trading Environment
-What is Earn2Trade?
+What is the Cost of your Packages?
+When is my Gauntlet Mini™/ Trader Career Path® Subscription Billed?
+What is Earn2Trade Access?
+Related Articles
+How Do I Reset My Evaluation?
+What is the Cost of your Packages?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
+What Is the Difference Between TCP25, TCP50, and TCP100 (and the TCP Growth Plan)?
+What is a Fixed Drawdown?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The Trader Career Path

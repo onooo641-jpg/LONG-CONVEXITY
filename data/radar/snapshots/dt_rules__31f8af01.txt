@@ -29,7 +29,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Trading Rules and Guidelines Consistency Rules for All Accounts Consistency Rules for All Accounts
 How the consistency rule works and the limit for each account type: evaluations, Pro Accounts, S2F, S2L and live.
-Updated today
+Updated yesterday
 Copy for LLM
 The consistency rule makes sure your profit doesn't depend on a single big day. Every account type except live has one, with a different limit. This article compares them all.
 How it's calculated

@@ -8,7 +8,7 @@ The rules for the futures program: the one-step evaluation, the EOD drawdown, ac
 Last reviewed July 16, 2026
 Evaluation Type One-step evaluation
 Trading Days No minimum
-Account Limit Up to 5 live Futures accounts per user at a time, evaluations and funded accounts combined
+Account Limit Up to 5 Futures evaluations, 5 buffer accounts and 5 sim funded accounts per user at a time
 Payout Eligibility SimFunded account above +1%
 Drawdown EOD drawdown, no intraday trailing
 Fees Once Funded $0 activation or ongoing fees

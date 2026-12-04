@@ -49,8 +49,8 @@ Example (50K): the level starts at $47,500. Close the day at $51,000 and it move
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Drawdown
+Static Drawdown
 EOD Drawdown
-S2F Account
 S2F Daily Loss Limit
 S2L Drawdown
 On this page

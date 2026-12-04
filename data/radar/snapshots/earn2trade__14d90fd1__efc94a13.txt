@@ -5,13 +5,14 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Evaluation
-General Evaluation Guidelines & Policies
+Trading Rules
 How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
+Maximum standard and micro futures contract limits by account size ($25K–$400K) for TCP, Gauntlet Mini™, and Earn2Trade Access.
 Written by Orianna F.
-Updated over 2 weeks ago
-These limits apply to Trader Career Path® and The Gauntlet Mini™ evaluation, LiveSim® and Live accounts, according to account size.
+Updated today
+Table of contents
+These limits apply to Trader Career Path® , The Gauntlet Mini™ , and Earn2Trade Access ($25K–$150K) evaluation, LiveSim®, and Live accounts, according to account size.
 Account size
 Maximum standard contracts
 Maximum micro contracts*
@@ -35,12 +36,18 @@ $400,000
 200
 *Only MES, MNQ, MYM, M2K, MGC, MCL, M6B, M6E, and MHG are considered micros and can be traded as stated above.
 Related Articles
-How Do I Reset My Evaluation?
-What is the Progression Ladder in the Gauntlet Mini™?
-What Assets Can I Trade?
+What Are the Evaluation Rules?
 What is the Progression Ladder on the Trader Career Path®?
-Prohibited Conduct in Earn2Trade Evaluations and in the LiveSim®/ Live Trading Environment
+What Assets Can I Trade?
+What Are Access Evaluation Rules?
+Related Articles
+What is the Cost of your Packages?
+How Does "End of Day Drawdown" Work?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
+What is the Progression Ladder on the Trader Career Path®?
+Can I Take a Break from My Evaluation or Funded Trading Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
 The Trader Career Path
 The Gauntlet Mini™
 Beginner Crash Course

@@ -29,10 +29,10 @@ Sign in Start
 Payout Transparency
 We send USDT payouts on Tron or Solana and USDC payouts on Solana or Arbitrum. The ones we publish for verification are the Solana payouts, with public transaction links you can check yourself. Traders can hide their name and transaction id in the user account.
 Total Paid to Traders
-$9,819,833
+$9,858,639
 Profit-split payouts to funded traders since 2023.
 On-Chain Payouts
-$1,811,328
+$1,820,650
 View on Solscan
 On-chain payouts launched on the Solana network in April 2026.
 Largest Payout, Last 90 Days
@@ -42,7 +42,7 @@ Average Payout
 $1,511
 Average amount received per payout across all funded traders.
 Paid in the Last 30 Days
-$465,645
+$492,283
 Sent to funded traders in the last 30 days.
 Avg. Payout Processing Time
 15h 57m
@@ -58,21 +58,21 @@ Cumulative Daily
 7d 30d 90d All
 Payouts to funded traders over time.
 Total Paid
-$9,819,833
+$9,858,639
 Verify Payouts
 Payouts sent on Solana carry a public transaction id.
 Time Network TXID Amount Verify
-3 hours ago Solana 4xMKnS…7d6vDE $129.35 Solscan
-3 hours ago Solana 2YfVQ8…EFS8iQ $139.65 Solscan
-3 hours ago Solana 3rQPhj…2j24vw $437.83 Solscan
-3 hours ago Solana 4QWFfm…zSDZKk $186.56 Solscan
-3 hours ago Solana ZTK3fC…fpWikC $4.70 Solscan
-3 hours ago Solana 2t7gfK…mqQ3gE $100.00 Solscan
-4 hours ago Solana 5Fuwnk…ZARwK7 $55.85 Solscan
-4 hours ago Solana 4Zg5QK…ohYube $712.57 Solscan
-4 hours ago Solana 3gSGct…2GEerY $53.49 Solscan
-4 hours ago Solana 2aAyWN…Kc9j8W $944.00 Solscan
-Page 1 of 238 Previous Next
+8 hours ago Solana 5U6Ckx…iytKYZ $75.33 Solscan
+8 hours ago Solana JCPJvE…RGGWH9 $164.17 Solscan
+8 hours ago Solana 2J78PU…nddN6j $500.00 Solscan
+8 hours ago Solana 5gswus…txzRkp $200.00 Solscan
+8 hours ago Solana 5YMSFD…hnfb8h $499.00 Solscan
+8 hours ago Solana 3LA4JN…RbAiRF $1,454.87 Solscan
+8 hours ago Solana 5Nj3Ax…WW5tN3 $211.74 Solscan
+9 hours ago Solana M2WezT…834bmE $42.00 Solscan
+9 hours ago Solana 2uxdYn…rzixhc $300.19 Solscan
+9 hours ago Solana uS2Apv…vVFVxF $3,502.91 Solscan
+Page 1 of 239 Previous Next
 On-Chain Wallets
 Wallet
 Payout Wallet (Solana)

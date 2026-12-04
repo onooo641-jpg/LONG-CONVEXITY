@@ -21,12 +21,12 @@ Every completed trader payout, straight from our payout ledger. Names are masked
 Accounts
 300,000+
 Total payouts
-2,876
+2,896
 Total paid
-$5,361,053
-Live ledger Updated Dec 2, 2026 Identities masked
+$5,388,129
+Live ledger Updated Dec 4, 2026 Identities masked
 Total paid over time
-Dec 26 $5,361,053 paid to date
+Dec 26 $5,388,129 paid to date
 Payout history
 Trader
 Paid date
@@ -34,68 +34,68 @@ Method
 Requested
 Paid
 Receipt
-O••••• S•••
-2 Dec 2026
-Wise
-Requested $2,700
-$2,700
+S••••• T••
+4 Dec 2026
+Rise
+Requested $529
+$529
 Completed
-F••••• V•••••
-2 Dec 2026
-Wise
-Requested $987
-$987
+N••••• G•••••
+4 Dec 2026
+Rise
+Requested $4,800
+$4,800
 Completed
-K•••• M••••
-2 Dec 2026
-Wise
-Requested $409
-$409
+M••••• T••
+4 Dec 2026
+Rise
+Requested $900
+$900
 Completed
-M••••• H•••••
-2 Dec 2026
-Wise
-Requested $738
-$738
+L••••• S•••••
+4 Dec 2026
+Rise
+Requested $3,589
+$3,589
+Completed
+F••••• A•••••
+4 Dec 2026
+Rise
+Requested $2,542
+$2,542
+Completed
+T•••• J•••••
+4 Dec 2026
+Rise
+Requested $408
+$408
+Completed
+Q••• Z••••
+4 Dec 2026
+Rise
+Requested $1,345
+$1,345
+Completed
+P•••• M•••••
+4 Dec 2026
+Rise
+Requested $3,555
+$3,555
 Completed
 M••••• B•••••
-2 Dec 2026
-Wise
-Requested $936
-$936
-Completed
-A••••• C•••••
-2 Dec 2026
-Wise
-Requested $640
-$640
-Completed
-F•••• V•••••
-2 Dec 2026
-Wise
-Requested $350
-$350
-Completed
-E••••• M•••••
-2 Dec 2026
-Wise
-Requested $1,900
-$1,900
-Completed
-J••••• J•••••
-2 Dec 2026
-Wise
+4 Dec 2026
+Rise
 Requested $900
 $900
 Completed
-Z••••• T•••••
-2 Dec 2026
-Wise
-Requested $900
-$900
-Completed
+B••••• S•••••
+3 Dec 2026
+Rise
+Requested $1,350
+$1,350
+View receipt
 Newer
-Page 1 of 288
+Page 1 of 290
 Older
 Choose Your Account
 Account Type

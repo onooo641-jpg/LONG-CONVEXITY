@@ -21,7 +21,7 @@ Alisa Ambrukova
 ·
 December 1, 2026
 ·
-Updated December 2, 2026
+Updated December 3, 2026
 ·
 5 min read
 One payment. Simpler trading rules. No activation fee.
@@ -40,7 +40,7 @@ How Do Withdrawals Work With Access?
 5.
 Three Programs. More Ways to Get Funded.
 What Makes Access Different?
-One-time payment – get 60 calendar days to pass your evaluation, with no monthly subscription or automatic renewal.
+One-time payment – get 60 calendar days to pass your evaluatrion, with no monthly subscription or automatic renewal.
 A fresh 60 days with every reset – resetting your evaluation restores your starting balance and starts a new 60-day evaluation period.
 No daily loss limit – trade within an end-of-day drawdown (enforced in real time) without a separate daily loss limit, both during the evaluation and on LiveSim®.
 40% consistency rule – more flexibility in how you reach your evaluation profit target.
@@ -61,11 +61,7 @@ In addition to reaching your profit target, you must meet the 40% consistency ru
 There is no separate minimum trading day requirement, but the 40% consistency rule means you need at least three profitable trading days to pass the evaluation.
 You must also place at least one trade every 7 calendar days to keep your account active.
 News trading is allowed, and all positions are automatically closed at the applicable trading cutoff.
-Flexible Reset Pricing
 Need a fresh start? You can reset your evaluation for an additional fee, restore your starting balance, and begin a new 60-day evaluation period.
-With Access’s flexible reset pricing, you can reset for less when evaluation prices drop. Here’s how it works:
-$25K and $50K accounts – resets cost $5 less than the current evaluation price, capped at $100.
-$100K and $150K accounts – resets cost $100 and $130, respectively. If the current evaluation price drops below the fixed reset price, your reset will cost $5 less than the current evaluation price.
 Throughout your evaluation, you get free access to our Beginner Crash Course and one of eight free trading platforms, which you select at checkout.
 Two Ways to Get Funded, No Activation Fee
 Once you pass your Access evaluation, you may choose between a LiveSim® and a Live funded trading account through one of our funding partners.

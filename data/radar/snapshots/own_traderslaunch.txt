@@ -7,7 +7,7 @@ Premium, Static or the latest TL Drop, each with a one-time fee. Pick one to see
 No consistency rule once you are funded
 Request a payout any trading day, no payout caps
 See How It Works
-Premium $100K–$300K Static #1 on PropScore TL Drops On Sale Now
+Premium $100K–$300K Static #1 on PropScore Rapid $25K TL Drops On Sale Now
 For Traders Who Want Size
 Big Accounts, Full-Session Trading.
 Example Account $100,000
@@ -24,7 +24,14 @@ Max Drawdown $500, fixed
 60%, 80% or 90% profit split. 50% consistency rule in the evaluation only.
 Get Static from $119
 Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
-Drop #4 Drop #3: Rapid
+Rapid Accounts
+A $1,250 Target on a $25K Account.
+Example Account $25,000
+Profit Target $1,250
+Max Drawdown $500 EOD
+60%, 80% or 90% profit split. One payout request every 24 hours per trader.
+Get Rapid from $59
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 Drop #4 · On Sale Now
 New Account Types, Before Anyone Else.
 Example Account $25,000
@@ -32,15 +39,6 @@ Profit Target $2,000
 Max Drawdown $1,000, fixed
 60%, 80% or 90% profit split. On sale for a limited time.
 Get TL Drops from $148
-Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
-Drop #4 Drop #3: Rapid
-Drop #3: Rapid · On Sale Now
-New Account Types, Before Anyone Else.
-Example Account $25,000
-Profit Target $1,250
-Max Drawdown $500 EOD
-60%, 80% or 90% profit split. On sale for a limited time.
-Get TL Drops from $59
 Evaluation and funded accounts operate in a simulated trading environment. Payouts are real.
 For Traders Who Want Simple Rules
 A Loss Limit That Never Moves.
@@ -139,7 +137,7 @@ Trading hours: 6:00pm – 4:00pm ET the following day. At least 1 trade in any 7
 No Consistency Rules Trade your way once funded
 Daily Payouts Request a payout any day you profit
 No Payout Caps Withdraw your profits in full
-Live Drop #4 Is Open · Limited time Live Rapid Drop Is Open · Limited time
+Live Drop #4 Is Open · Limited time
 Trade on Your Favorite Platforms
 FAQ
 Quick Answers Before You Decide
@@ -160,7 +158,7 @@ Yes. The evaluation window is 60 days. If you haven't passed by day 60 but you'r
 What trading platforms are available?
 TradingView (in the browser, no download), Volumetrica (desktop and web), and Quantower (desktop) work for evaluation and SimFunded accounts. Hyperprop (web and app) runs with your own Hyperprop login. MES and MNQ come preloaded on every account; MGC (micro gold), MCL (micro crude oil), SIL (micro silver), and MYM (micro Dow) are available on request.
 How many accounts can I have?
-You can have up to 5 live futures accounts at a time, counting evaluations and funded accounts together, across every account type and trading platform. You can still buy more: extra accounts wait in a queue and become available when one of your live accounts ends. You can't place the same trades or run the same strategy on more than 5 accounts at any one time. That includes copying trades by hand, with a trade copier or with an automated strategy. For example, copying a trade to a sixth account is not allowed. Crypto accounts have the same limit, counted separately.
+You can hold up to 5 evaluations, 5 buffer accounts and 5 sim funded accounts at once, across every account type and trading platform. Crypto evaluations have their own limit of 5, counted separately from Futures, and the 5 sim funded accounts count across Futures and Crypto. You can still buy more: extra evaluations wait in a queue and unlock automatically when an evaluation passes or fails. A buffer or sim funded account you earn while you already hold 5 is created when one of them ends. You can't place the same trades or run the same strategy on more than 5 accounts at any one time. That includes copying trades by hand, with a trade copier or with an automated strategy. For example, copying a trade to a sixth account is not allowed.
 Are there restrictions on hedging?
 Yes. Hedging is not permitted. That includes hedging the same instrument across multiple accounts, such as long NQ in one account and short NQ in another; hedging through correlated instruments, such as long NQ and short ES; and coordinating with another trader or group of traders to create offsetting positions across separate accounts. The rule applies whether the accounts belong to the same trader or to different traders acting together.
 Can I average into positions?

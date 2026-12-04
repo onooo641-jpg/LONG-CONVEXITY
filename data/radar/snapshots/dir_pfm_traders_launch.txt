@@ -57,26 +57,26 @@ Leave a Review
 Buy
 Tr
 Traders Launch
-3338
+3349
 CEO
 Max Thomas
 Country
 United States
 Trustpilot
-4.5
+4.4
 Date Created
 Nov 2022
 Years in Operation
 4
 Tr
 Traders Launch
-3338
+3349
 United States
 Set as Favorite
 CEO
 Max Thomas
 Trustpilot
-4.5
+4.4
 Date Created
 Nov 2022
 Years in Operation
@@ -153,11 +153,11 @@ Most full-size contracts (ES, NQ, GC, YM): $2.00 per side / $4.00 round trip.
 CL: $2.70 per side / $5.40 round trip.
 Some agricultural and Bitcoin futures cost more. Check the platform charge for the specific contract.
 Consistency Rules
-Premium EOD and Legacy NYC:
-40% of total evaluation profits.
+Premium EOD and Legacy NYC
+40% evaluation rule (daily profit cap at 40% of target).
 Static: 50% evaluation rule (daily profit cap at 50% of target).
 No consistency requirement once SimFunded.
-TL Drop #2:
+TL Drop #2
 No consistency requirement.
 Firm Rules
 Automated Trading Strategies
@@ -169,7 +169,7 @@ No stop-loss requirements.
 News trading is allowed.
 Consistency Rule (40%)
 Premium EOD and Legacy NYC
-the evaluation consistency rule is based on 40% of total profits, not the fixed profit target. Static: 50% evaluation rule (daily profit cap at 50% of the target). No consistency requirement once SimFunded.
+40% evaluation rule (daily profit cap at 40% of the target). Static: 50% evaluation rule (daily profit cap at 50% of the target). No consistency requirement once SimFunded.
 Minimum Trading Days
 No minimum on futures plans.
 Inactivity Rules

@@ -10,49 +10,49 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.08369 −0.04%
-GBPUSD 1.30084 −0.05%
-USDJPY 160.805 +0.05%
-USDCHF 0.84922 +0.04%
-AUDUSD 0.66332 −0.10%
-USDCAD 1.4239 +0.04%
-NZDUSD 0.54242 −0.09%
-BTCUSD 59,210.90 +0.42%
-ETHUSD 1,656.84 +0.65%
-BNBUSD 561.67 +0.35%
-XRPUSD 0.9302 +0.26%
-SOLUSD 70.75 +0.13%
-ADAUSD 0.14361 −0.21%
-DOGEUSD 0.0579 +0.26%
-WTI 87.81 −0.24%
-BRENT 98.005 +0.00%
-SP 7,380.00 +0.06%
-NSDQ 27,256.54 +0.13%
-DOW 51,042.94 −0.03%
-DAX 25,804.43 +0.12%
-NIKKEI 61,031.00 +0.30%
-EURUSD 1.08369 −0.04%
-GBPUSD 1.30084 −0.05%
-USDJPY 160.805 +0.05%
-USDCHF 0.84922 +0.04%
-AUDUSD 0.66332 −0.10%
-USDCAD 1.4239 +0.04%
-NZDUSD 0.54242 −0.09%
-BTCUSD 59,210.90 +0.42%
-ETHUSD 1,656.84 +0.65%
-BNBUSD 561.67 +0.35%
-XRPUSD 0.9302 +0.26%
-SOLUSD 70.75 +0.13%
-ADAUSD 0.14361 −0.21%
-DOGEUSD 0.0579 +0.26%
-WTI 87.81 −0.24%
-BRENT 98.005 +0.00%
-SP 7,380.00 +0.06%
-NSDQ 27,256.54 +0.13%
-DOW 51,042.94 −0.03%
-DAX 25,804.43 +0.12%
-NIKKEI 61,031.00 +0.30%
-Over $81M paid out to traders who trained impulse into discipline
+EURUSD 1.0811 −0.01%
+GBPUSD 1.29592 −0.03%
+USDJPY 160.838 −0.15%
+USDCHF 0.85238 −0.07%
+AUDUSD 0.661 −0.20%
+USDCAD 1.42738 +0.01%
+NZDUSD 0.53859 −0.10%
+BTCUSD 52,320.03 −0.48%
+ETHUSD 1,597.03 −0.52%
+BNBUSD 515.83 −0.82%
+XRPUSD 0.8541 −0.26%
+SOLUSD 68.65 −0.26%
+ADAUSD 0.14091 −0.77%
+DOGEUSD 0.0563 −1.21%
+WTI 84.337 −0.56%
+BRENT 94.306 −0.57%
+SP 7,344.60 −0.65%
+NSDQ 27,205.34 −1.30%
+DOW 50,963.44 −0.30%
+DAX 25,867.88 −0.14%
+NIKKEI 60,878.00 −1.54%
+EURUSD 1.0811 −0.01%
+GBPUSD 1.29592 −0.03%
+USDJPY 160.838 −0.15%
+USDCHF 0.85238 −0.07%
+AUDUSD 0.661 −0.20%
+USDCAD 1.42738 +0.01%
+NZDUSD 0.53859 −0.10%
+BTCUSD 52,320.03 −0.48%
+ETHUSD 1,597.03 −0.52%
+BNBUSD 515.83 −0.82%
+XRPUSD 0.8541 −0.26%
+SOLUSD 68.65 −0.26%
+ADAUSD 0.14091 −0.77%
+DOGEUSD 0.0563 −1.21%
+WTI 84.337 −0.56%
+BRENT 94.306 −0.57%
+SP 7,344.60 −0.65%
+NSDQ 27,205.34 −1.30%
+DOW 50,963.44 −0.30%
+DAX 25,867.88 −0.14%
+NIKKEI 60,878.00 −1.54%
+Over $82M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
 $216,000+
@@ -67,7 +67,7 @@ Account configurator
 Configure Your Account in Seconds
 Classic Markets Perpetual
 E8 One Most customizable product · Pass in one day · Uncapped earnings E8 Pro Daily payouts · Static drawdown · No payout caps E8 Classic Daily payouts · 4% static drawdown · Pick your daily drawdown
-30% OFF $5K $48 $34 30% OFF $10K $88 $62 30% OFF $25K $188 $132 30% OFF $50K $288 $202 30% OFF $100K Recommended $488 $342 30% OFF $200K $798 $559 30% OFF $400K $1,598 $1,119 30% OFF $500K $1,998 $1,399
+35% OFF $5K $48 $32 35% OFF $10K $88 $58 35% OFF $25K $188 $123 35% OFF $50K $288 $188 35% OFF $100K Recommended $488 $318 35% OFF $200K $798 $519 35% OFF $400K $1,598 $1,039 35% OFF $500K $1,998 $1,299
 $5K
 $10K
 $25K
@@ -79,13 +79,13 @@ $500K
 $100K selected
 E8 One · Account · $100K
 One phase
-$488 $342
-Save $146 with code E8BF
+$488 $318
+Save $170 with code E8BF
 Configure account:
 Drawdown 6% Max
 Payout 80%
-$488 $342
-Save $146 with code E8BF
+$488 $318
+Save $170 with code E8BF
 GET STARTED Pay with
 Challenge Performance
 $ %
@@ -256,8 +256,8 @@ Take your shot at $100K. Pass the challenge. Start earning real payouts.
 $2,000,000+ paid out to traders on this tier
 Not sure yet? Ask 40,000+ traders in our Discord community
 $100K Challenge
-30% off
-$279 $398 one-time
+35% off
+$259 $398 one-time
 $100,000 simulated capital
 100% real cash and crypto payouts
 Take the $100K Challenge Configure Challenge
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$81M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,822+ traders is open - ask anyone who has been through the process.
+$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,868+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

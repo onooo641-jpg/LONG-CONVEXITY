@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ATAS Connecting ATAS to Rithmic Connecting ATAS to Rithmic
 Learn how to connect ATAS to Rithmic for seamless trading.
-Updated over a month ago
+November 3, 2026
 Copy for LLM
 For updated instructions on how to connect ATAS to Rithmic, please visit their connection guide .
 There are two ways to connect your Rithmic account to ATAS:

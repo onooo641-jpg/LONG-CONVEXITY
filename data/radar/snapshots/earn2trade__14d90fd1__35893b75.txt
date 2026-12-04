@@ -5,11 +5,12 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Rules
+Trading Rules
 What is the "Maintain Consistency" Rule?
 What is the "Maintain Consistency" Rule?
+Understand Earn2Trade's Maintain Consistency rule (no single trading day above 30% on TCP/GM or 40% on Access of total profits).
 Written by Francis
-Updated yesterday
+Updated today
 Table of contents
 The Maintain Consistency rule applies to the Trader Career Path® evaluation, the Gauntlet Mini™ evaluation, and the Access evaluation, with different thresholds depending on the program:
 Trader Career Path® & Gauntlet Mini™: No single trading day can exceed 30% of your total profits over the course of the evaluation.
@@ -21,11 +22,28 @@ Using the same example, if you profit $1,200 in one day, that's 40% of $3,000. Y
 On a 50K Access evaluation, the profit target is $3,000, and 40% of $3,000 is $1,200. If you make $1,500 in a single day, that day represents 50% of your $3,000 target—which is above the 40% limit. Your account does not fail; you just need to keep trading until your total profit grows enough that your $1,500 day is under 40% (dividing $1,500 by 0.40 gives $3,750, so once your total profit is over $3,750, that day drops below 40%).
 The Maintain Consistency rule does not apply on the LiveSim ® and/or Live accounts.
 The daily PnL is calculated into this rule regardless of whether or not the account balance is below or over the starting account balance.
+Quick Formula & Same-Day Tip
+Important: Maintain Consistency is a soft rule — exceeding 30% (TCP/GM) or 40% (Access) in one day never fails your account . It simply raises the total profit you need before passing:
+Program
+Max Single Day
+New Total Profit Formula
+TCP & Gauntlet Mini™
+30% (min 4 profitable days)
+Best Day ÷ 0.30
+Earn2Trade Access
+40% (min 3 profitable days)
+Best Day ÷ 0.40
+Same-day tip (before 3:50 PM CT): Consistency is calculated on your end-of-day closed session P&L (5:00 PM – 3:50 PM CT). If an outsized morning gain puts you slightly over 30%/40%, your final session P&L at 3:50 PM CT is what counts — or simply keep trading subsequent sessions until your total profit passes the recalculated target.
 Related Articles
-What is Journalytix?
-What is the Maximum Drawdown on The Trader Career Path® and The Gauntlet Mini™ Challenges?
+What Are the Evaluation Rules?
+What Are Access Evaluation Rules?
+What Happens When I Complete My Evaluation?
+Are there any Restrictions on when I can Trade in my Evaluation Account?
+Related Articles
+How is My Daily Loss Calculated?
 What is the Withdrawal Policy for the Trader Career Path®/Gauntlet Mini™?
 What Are the Evaluation Rules?
+What Happens When I Complete My Evaluation?
 What Are Access Evaluation Rules?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

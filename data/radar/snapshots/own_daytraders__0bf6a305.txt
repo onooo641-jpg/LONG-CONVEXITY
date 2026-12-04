@@ -85,6 +85,48 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 3, 2026
+Tim P***
+$7,000
+6 Mins
+Live Account
+Apple Valley, USA
+Dec 3, 2026
+Manuj V***
+$3,000
+3 Mins
+150k Straight to Sim Funded EOD Rithmic
+Hayward, USA
+Dec 3, 2026
+Isaac R***
+$2,000
+4 Mins
+50K EOD Rithmic
+Bilbao, Spain
+Dec 3, 2026
+Florian R***
+$650
+3 Hours
+50k Trail Rithmic
+Farchant, Germany
+Dec 2, 2026
+Zhyldyzbek S***
+$3,000
+1 Days
+100k Static Rithmic
+Roselle, USA
+Dec 2, 2026
+Zhyldyzbek S***
+$3,000
+1 Days
+100k Static Rithmic
+Roselle, USA
+Dec 2, 2026
+Zhyldyzbek S***
+$3,000
+1 Days
+100k Static Rithmic
+Roselle, USA
 Dec 2, 2026
 Ian N***
 $3,000
@@ -193,48 +235,6 @@ $1,000
 2 Days
 50k Trail Rithmic
 Jericho, USA
-Nov 27, 2026
-Sumit B***
-$2,000
-2 Days
-50k Static ArcTrader
-Strathfield, Australia
-Nov 25, 2026
-Mario C***
-$1,500
-27 Mins
-50k Static ArcTrader
-West Covina, USA
-Nov 25, 2026
-Alicia C***
-$2,000
-4 Days
-100k Static Rithmic
-Santo Domingo, Ecuador
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Camilo A***
-$1,000
-4 Days
-25k Trail Rithmic
-las vegas, USA
-Nov 25, 2026
-Nathan H***
-$2,000
-3 Mins
-50k Trail Rithmic
-Duncansville, USA
 1
 2
 3

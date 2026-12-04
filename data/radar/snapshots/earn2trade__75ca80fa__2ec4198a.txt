@@ -5,11 +5,12 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Funding
+Funding & Withdrawals
 What is the Withdrawal Policy for the Trader Career Path®/Gauntlet Mini™?
 What is the Withdrawal Policy for the Trader Career Path®/Gauntlet Mini™?
+Withdrawal policy for Trader Career Path® and Gauntlet Mini™ funded accounts: profit splits, winning days, payout schedule, and fees.
 Written by Orianna F.
-Updated yesterday
+Updated today
 Table of contents
 Minimum Number of Profitable Trading Days
 Traders must complete at least 5 profitable trading days before each withdrawal request . These days do not need to be consecutive.
@@ -23,6 +24,10 @@ TCP 50
 $150
 TCP 100
 $200
+TCP 200
+$400*
+TCP 400
+$800
 Gauntlet Mini™
 Account Size
 Minimum Daily Profit
@@ -33,7 +38,8 @@ $200
 GM 150
 $250
 GM 200
-$350
+$400*
+*Effective December 3, 2026, the minimum daily net profit for a winning day on $200,000 accounts (TCP 200 and GM 200) is $400 . For trading sessions completed prior to December 3, 2026, a $350 minimum threshold was applied and continues to be honored for those prior sessions.
 Additional Conditions
 Before every withdrawal: Traders must complete 5 new qualifying profitable trading days before submitting each withdrawal request. Profitable trading days counted toward a previous withdrawal cannot be reused.
 Non-consecutive days: The 5 profitable trading days do not need to occur consecutively.
@@ -107,11 +113,17 @@ $5-$40
 Direct Crypto
 0.735%
 Related Articles
-What is the Maximum Drawdown on The Trader Career Path® and The Gauntlet Mini™ Challenges?
-What is the Progression Ladder in the Gauntlet Mini™?
+How Do I Request a Withdrawal?
+How Do LiveSim® Withdrawals Work in Access?
 What is the LiveSim®?
-Can I Have Multiple Trader Career Path®, Gauntlet Mini™ and Live/LiveSim® accounts?
+What is the Fee Structure on the Live or LiveSim® Accounts?
+Payout Update for Traders in Certain U.S. States and Territories
+Related Articles
+What is the Cost of your Packages?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
+What is the Progression Ladder on the Trader Career Path®?
 What Happens When I Complete My Evaluation?
+Can I Take a Break from My Evaluation or Funded Trading Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The Trader Career Path

@@ -5,23 +5,45 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Rules
+Trading Rules
 How is My Daily Loss Calculated?
 How is My Daily Loss Calculated?
+How Daily Loss Limit is calculated (5 PM–5 PM CT, open + closed P&L and commissions) for TCP & Gauntlet Mini™ — plus no DLL on Access.
 Written by Orianna F.
-Updated over 2 weeks ago
+Updated today
+Table of contents
+Program Scope: The Daily Loss Limit applies to Trader Career Path® and Gauntlet Mini™ accounts. Earn2Trade Access evaluations and Access LiveSim® accounts have no Daily Loss Limit (see Access Evaluation Rules ).
 Daily loss is based on your Profit & Loss, including both open (real-time/unrealized), closed trades and commissions. It’s calculated daily from 5:00 pm to 5:00 pm (Central Time).
 The PnL resets at the beginning of the trading day and is taken from the balance you start the day with.
 For example, if your trading day starts with an Account Balance of $25,000, and the Daily Loss is -$550. Imagine you have an open trade with a profit of +$500 but, then the trade goes against you, and you close it at -$100, you won't fail on the Daily Loss rule. Considering the Account Balance you started the day with ($25,000), your PnL is going to be -$100.
 However, if your PnL ever hits the -$550 limit (even if you don't close your position), your evaluation fails and will be suspended from further trading. In case you wish to retry the evaluation you will need to reset it.
 You can view the P&L column in R | Trader Pro's Trader Dashboard to see how close you are to your daily loss limit. For example if your daily loss limit is $1,100, then your daily P&L cannot go below $-1,100.
+Worked Example: Why Commissions & Open Trades Can Trigger an Intraday Breach
+Because Daily Loss is tracked intraday mark-to-market (Realized + Unrealized − Commissions) , your account can breach the limit even if your realized trade loss alone looks smaller than the limit:
+Example ($50K TCP / Gauntlet Mini™ — $1,100 Daily Loss Limit): You have -$1,072 in open/closed trade P&L plus $35 in round-turn commissions. Your true intraday net P&L is -$1,107 , which crosses the -$1,100 limit and triggers an immediate hard fail — even if price bounces back seconds later.
+Rule
+When Evaluated
+Includes Open P&L + Fees?
+Daily Loss Limit
+Continuously intraday (5:00 PM – 3:50 PM CT)
+Yes — Realized + Unrealized − Commissions
+EOD Drawdown
+Once at market close (after 4:00 PM CT)
+Updated from closed end-of-day balance
+Practical tip: Set a platform-level daily loss lock at least $50–$100 tighter than your account’s Daily Loss Limit to leave room for slippage and commissions.
+Related Articles
+How Does "End of Day Drawdown" Work?
+Drawdown types
+What Is “Mark to Market”?
+What Are Access Evaluation Rules?
 Related Articles
 What Is “Mark to Market”?
 What is the "Maintain Consistency" Rule?
-How Does "End of Day Drawdown" Work?
-What Happens When I Complete My Access Evaluation?
-How Do LiveSim® Withdrawals Work in Access?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
+What Are the Evaluation Rules?
+What Happens When I Complete My Evaluation?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
 The Trader Career Path
 The Gauntlet Mini™
 Beginner Crash Course

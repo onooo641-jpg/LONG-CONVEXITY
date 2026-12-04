@@ -88,13 +88,13 @@ Payout Frequency
 PayoutFrequency info
 Please select your payout frequency.
 10 days
-10 day payout and 80% performance split
+10 day payout and % performance split
 Faster payouts with adjusted split
 14 Days
-14 day payout and 80% performance split
+14 day payout and % performance split
 Faster payouts with adjusted split
 30 days
-30 day payout and 100% performance split
+30 day payout and % performance split
 Maximize your performance split
 Addons
 Addons can be purchased to tailor the assessment and live account to your preferences.

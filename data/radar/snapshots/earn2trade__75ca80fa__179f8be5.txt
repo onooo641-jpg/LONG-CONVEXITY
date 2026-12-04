@@ -5,23 +5,31 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Rules
-Drawdown-related rules
+Trading Rules
+Drawdown Rules
 What is a Fixed Drawdown?
 What is a Fixed Drawdown?
+How Fixed Drawdown works on Trader Career Path® $200,000 and $400,000 funded accounts — a static minimum balance that never trails upward.
 Written by Angel M.
-October 17, 2025
+Updated today
+Table of contents
 A fixed drawdown is a type of drawdown that sets the minimum balance for your trading account at a fixed value that does not change. After successfully completing the Trader Career Path® program, fixed drawdowns are applied exclusively to the $200,000 and $400,000 funded trading accounts — the highest account sizes reached by funded traders who progress through the growth plan by hitting the required profit targets and withdrawing their profit share.
 Traders who pass the TCP25 and reach the $200,000 funded trading account have their drawdown fixed at $194,000.
 Traders who pass the TCP50 or TCP100 and reach the $400,000 funded trading account have their drawdown fixed at $388,000.
 Funded traders are not allowed to reach or dip below the minimum balance set by their fixed drawdown. Please note that the $200,000 funded trading account received after passing the Gauntlet Mini™ does not use a fixed drawdown.
 Related Articles
-What is a Trailing Drawdown?
-What Are the Evaluation Rules?
-What is the Difference Between the TCP25, TCP50, and TCP100?
+How Does "End of Day Drawdown" Work?
 Drawdown types
-What is Earn2Trade?
+What Is the Difference Between TCP25, TCP50, and TCP100 (and the TCP Growth Plan)?
+What Happens When I Complete My Evaluation?
+Related Articles
+What is the Cost of your Packages?
+What is a Trailing Drawdown?
+What Is the Difference Between TCP25, TCP50, and TCP100 (and the TCP Growth Plan)?
+What Happens When I Complete My Evaluation?
+Drawdown types
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
 The Trader Career Path
 The Gauntlet Mini™
 Beginner Crash Course

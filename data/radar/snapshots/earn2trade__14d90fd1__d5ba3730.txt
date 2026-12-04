@@ -5,12 +5,13 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Rules
+Trading Rules
 Are there any Restrictions on when I can Trade in my Evaluation Account?
 Are there any Restrictions on when I can Trade in my Evaluation Account?
 What are the Approved Times in the Gauntlet Mini™/ Trader Career Path®?
 Written by Francis
-November 13, 2025
+Updated today
+Table of contents
 You may trade beginning when the exchange trading opens for your particular asset. Generally this is 5pm CT but may differ based on holiday or asset .
 ​
 All positions and working orders must be closed by 3:50pm CT until 5pm CT.
@@ -19,10 +20,17 @@ XC/XK/ZC/ZL/ZM/ZS/ZW must be closed between 7:45am-8:30am CT and then again betw
 ​
 Trading can be conducted throughout the day except over public holidays and any times when the exchanges are closed.
 You are allowed to trade during news events — there are no restrictions on trading around economic announcements.
+Earn2Trade Access: Access follows the same approved CME trading hours, with approved trading times automatically enforced before market close (see Access Evaluation Rules ).
+Overnight Positions & Market Holidays
+No overnight positions: You cannot hold open positions or working orders overnight. All positions must be closed by 3:50 PM CT (or earlier for livestock and grain contracts as listed above). For holiday closures and shortened sessions, always check the official CME Group Holiday Calendar .
 Related Articles
-Can I Resume My Evaluation After Re-Subscribing?
-What are the Approved Times in the evaluation?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
+What is the Progression Ladder on the Trader Career Path®?
+What Happens When I Complete My Evaluation?
+Can I Take a Break from My Evaluation or Funded Trading Account?
+How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
 The Trader Career Path
 The Gauntlet Mini™
 Beginner Crash Course

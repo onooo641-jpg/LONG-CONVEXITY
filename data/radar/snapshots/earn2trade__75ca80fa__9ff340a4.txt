@@ -5,24 +5,26 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Ski
 العربية English Français Português Español English
 Search for articles...
 All Collections
-Rules
-Drawdown-related rules
+Trading Rules
+Drawdown Rules
 Drawdown types
 Drawdown types
+Compare End-of-Day (EOD), Trailing, and Fixed Drawdown across TCP, Gauntlet Mini™, Earn2Trade Access, LiveSim®, and Live accounts.
 Written by Orianna F.
-Updated over 2 weeks ago
+Updated today
 Table of contents
 Three Types of Drawdown
 Drawdown determines the minimum balance you must maintain in your trading account. If your account balance dips below this number, the evaluation fails.
-End-of-Day Drawdown - Calculated based on the end-of-day balance and pegged to positive account performance. It adjusts upwards as your profit increases until the maximum drawdown reaches the starting balance. Open equity losses are also considered during the day. This drawdown type applies to evaluation accounts and LiveSim® accounts.
+End-of-Day Drawdown - Calculated based on the end-of-day balance and pegged to positive account performance. It adjusts upwards as your profit increases until the maximum drawdown reaches the starting balance. Open equity losses are also considered during the day. This drawdown type applies to evaluation accounts (Trader Career Path®, Gauntlet Mini™, and Earn2Trade Access) and LiveSim® accounts. On Access LiveSim® accounts, the EOD drawdown locks permanently at starting balance + $100 (see How Drawdown Works on Access LiveSim® ).
 Trailing Drawdown - Increases dollar-for-dollar with your positive account performance during the trading day until it reaches the starting balance. This applies to Live accounts.
 Fixed Drawdown - A static minimum balance that never changes. This applies exclusively to the $200,000 and $400,000 funded accounts on the Trader Career Path®.
+Maximum Drawdown by Account Size: The exact drawdown allowance depends on your program and account size — view the full parameter table on the Trader Career Path® , Gauntlet Mini™ , and Earn2Trade Access pages, or inside your Earn2Trade Dashboard.
 Related Articles
-What is a Trailing Drawdown?
+What is the Cost of your Packages?
+How Does "End of Day Drawdown" Work?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 What Happens When I Complete My Evaluation?
-What is a Fixed Drawdown?
-How Does Drawdown Work on an Access LiveSim® Account?
-What Happens When I Complete My Access Evaluation?
+Can I Take a Break from My Evaluation or Funded Trading Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The Trader Career Path
