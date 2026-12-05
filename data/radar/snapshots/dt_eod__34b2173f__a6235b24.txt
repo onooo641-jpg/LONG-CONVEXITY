@@ -18,7 +18,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Pro Accounts Pro Account and S2F Rules (Simulated Funded) Pro Account and S2F Rules (Simulated Funded)
 Compare the rules of Trail, Static and EOD Pro Accounts and S2F accounts: drawdown, daily loss limit, consistency and activation.
-Updated yesterday
+Updated this week
 Copy for LLM
 Pro Accounts and S2F accounts are simulated funded accounts: you trade for payouts with a 100% simulated profit split. You get a Pro Account by passing a Trail, Static or EOD evaluation. S2F (Straight to Funded) skips the evaluation and appears as Instant at checkout.
 Rules at a glance

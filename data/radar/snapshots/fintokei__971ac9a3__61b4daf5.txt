@@ -7,7 +7,7 @@ Accounts and Payments
 How can I purchase the Challenge plans and Vouchers?
 How can I purchase the Challenge plans and Vouchers?
 What payment methods does Fintokei support? Pay via cards with Apple/Google Pay, crypto (BTC, USDT, ETH, etc.), SEPA wire transfers, or Walletory e-wallets.
-Updated over a month ago
+November 4, 2026
 You can use more payment methods for buying a Challenge or Voucher on Fintokei. All payments methods and payments details can be found directly on the order page.
 Credit or Debit cards (Visa, Mastercard, Maestro, JCB)*
 * incl. Apple Pay and Google Pay

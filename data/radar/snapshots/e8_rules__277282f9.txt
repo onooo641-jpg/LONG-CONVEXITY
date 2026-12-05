@@ -94,7 +94,7 @@ E8 One
 E8 Signature
 E8 pro
 News Trading
-Yes
+Yes (40% limit)
 Yes
 Challenge account - Yes
 Performance account - No

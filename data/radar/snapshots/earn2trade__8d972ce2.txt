@@ -1,5 +1,5 @@
 Access: One-Time Payment Futures Prop Firm Evaluation | Earn2Trade
-Access 40% OFF Access 40% OFF + TCP and GAU 50% OFF Introducing Access: Simpler Rules. One-Time Payment. $0 Activation Fee. Use code GETACCESS at checkout. Choose Access Products Trader Career Path® Access The Gauntlet Mini™ Beginner Crash Course
+Access 40% OFF Access 40% OFF + TCP and GAU 50% OFF Introducing Access: Simpler Rules. One-Time Payment. $0 Activation Fee. Use code GETACCESS Products Trader Career Path® Access The Gauntlet Mini™ Beginner Crash Course
 Resources About Us Partners Pledge Blog Help
 Login
 English | US Non-US
@@ -54,7 +54,7 @@ Consistency rule *
 Access period
 60 calendar days
 Required activity
-At least one trade per trading week
+At least one trade every 7 calendar days
 Trading hours * Trade until 3:50 PM CT
 * These rules are monitored automatically by the system and do not cause account failure.
 One payment, no subscription
@@ -90,7 +90,7 @@ $250
 Your profit share
 90%
 Required activity
-At least one trade per trading week
+At least one trade every 7 calendar days
 Net profit per payout cycle Must be positive
 Pending payout requests One at a time
 * These rules are monitored automatically by the system and do not cause account failure.
@@ -141,9 +141,9 @@ What does end-of-day trailing drawdown mean? The loss threshold moves based on e
 What is the maximum number of contracts? Contract limits depend on account size: 2 minis or 20 micros on 25K, 4 minis or 40 micros on 50K, 8 minis or 80 micros on 100K, and 12 minis or 120 micros on 150K. The same limits apply in the evaluation and in LiveSim®, from the start, with no position scaling or profit thresholds. Limits apply across all simultaneous open positions, not separately to each trade. One mini is equivalent to ten micros; mixed positions share the same total allowance. The mini and micro limits are alternatives, not amounts that can be added together.
 How does the 40% evaluation consistency rule work? Your best day's net profit must be no more than 40% of total net profit when you pass. A large winning day does not itself fail your account, but may increase the profit needed beyond the profit target: $1,500 on 25K, $3,000 on 50K, $6,000 on 100K or $9,000 on 150K. You need at least three profitable trading days to satisfy 40% consistency. There is no separate minimum number of trading days, and no consistency rule in the Access LiveSim® stage.
 Does Access have a daily loss limit? No. All four Access sizes have no daily loss limit in evaluation or LiveSim®. The maximum drawdown still applies at all times, including open trading losses: $1,000 on 25K, $2,000 on 50K, $3,000 on 100K and $4,500 on 150K.
-How long does Access last, and is there an activation fee? Access is a one-time payment of $109 for 25K, $165 for 50K, $265 for 100K or $369 for 150K, covering 60 calendar days of evaluation access. Current offer prices are shown on each plan. There is no monthly subscription or automatic renewal. Pass within the evaluation term and trade at least once per week. Funded-account activation is $0 for LiveSim® and Live; market data fees apply to Live accounts and professional LiveSim® accounts. A paid reset starts a fresh 60-calendar-day evaluation term. The 60-day evaluation term does not carry over to the funded account.
-How much does an evaluation reset cost? A reset costs $5 less than the price you paid for that evaluation, on every account size. The price stays the same for every reset of that evaluation, and a later promotion does not change it; to get a lower promotional price, you would need to start a new evaluation. If you buy at the current offer, resets cost $60.40 for 25K, $94 for 50K, $154 for 100K and $216.40 for 150K. Every paid reset restores the evaluation's starting balance, clears previous trading results, and starts a fresh 60-calendar-day evaluation term, just like a new account. Unused days from the previous term do not carry over. Resets are not available after you pass or cancel. The weekly trading requirement still applies.
-How often must I trade? You must place at least one trade per trading week in the evaluation and in LiveSim®. One full trading week with no trades results in account deactivation. The evaluation is purchased once for 60 days; paying once does not remove this weekly activity requirement.
+How long does Access last, and is there an activation fee? Access is a one-time payment of $109 for 25K, $165 for 50K, $265 for 100K or $369 for 150K, covering 60 calendar days of evaluation access. Current offer prices are shown on each plan. There is no monthly subscription or automatic renewal. Pass within the evaluation term and place at least one trade every 7 calendar days. Funded-account activation is $0 for LiveSim® and Live; market data fees apply to Live accounts and professional LiveSim® accounts. A paid reset starts a fresh 60-calendar-day evaluation term. The 60-day evaluation term does not carry over to the funded account.
+How much does an evaluation reset cost? A reset costs $5 less than the price you paid for that evaluation, on every account size. The price stays the same for every reset of that evaluation, and a later promotion does not change it; to get a lower promotional price, you would need to start a new evaluation. If you buy at the current offer, resets cost $60.40 for 25K, $94 for 50K, $154 for 100K and $216.40 for 150K. Every paid reset restores the evaluation's starting balance, clears previous trading results, and starts a fresh 60-calendar-day evaluation term, just like a new account. Unused days from the previous term do not carry over. Resets are not available after you pass or cancel. The requirement to place at least one trade every 7 calendar days still applies.
+How often must I trade? You must place at least one trade every 7 calendar days in the evaluation and in LiveSim®. Going 7 calendar days without placing a trade results in an evaluation failure or LiveSim® account deactivation. The evaluation is purchased once for 60 days; paying once does not remove this activity requirement.
 When am I allowed to trade? Trading is only permitted during trading hours: you can trade until 3:50 PM CT. Open positions are automatically flattened at the cutoff. This does not fail an Access evaluation or LiveSim® account, but it does not waive the other risk rules. News trading is permitted, subject to the other trading rules.
 What happens to my market data? Market data is cancelled automatically when you have no active evaluation or LiveSim® account. A reset or a new evaluation purchase reinstates it automatically.
 How is Access different from TCP? Access offers four account sizes with predefined rules: 25K, 50K, 100K and 150K. The Trader Career Path® is a monthly subscription that focuses on growing into larger funded accounts. Access is a single payment for 60 days, with one fixed set of evaluation and payout rules and a funded account of the same size.

@@ -6,7 +6,7 @@ All Collections
 General Questions
 General Questions
 General questions, Server Time, Dashboard tools
-14 articles
+15 articles
 Are there currently any discounts?
 What broker do I trade with?
 Server time
@@ -21,4 +21,5 @@ What is Margin in trading?
 Why are my SLs and TPs not working?
 November Holiday Trading Schedule
 What are Perpetual Futures?
+What is E8X (Dashboard)?
 The information provided here is for general informational purposes only and should not be considered financial advice.

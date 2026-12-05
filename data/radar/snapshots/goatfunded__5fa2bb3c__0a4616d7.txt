@@ -24,8 +24,6 @@ PRO Model
 Bi-weekly rewards : Traders can withdraw their profits every 14 days after placing their first trade.
 Premium Model
 Anytime rewards : Traders can withdraw their profits at any time once they have completed 7 minimum profitable days, each with at least 0.5% profit. The 7 days reset after each payout.
-3-Step Model
-Bi-weekly rewards : Traders can withdraw their profits every 14 days after placing their first trade.
 Instant Funding Model
 Standard Instant Funding
 Triple payday rewards , allowing traders to withdraw profits every 10 days .
@@ -70,16 +68,16 @@ Upon checkout, you have the option to upgrade with an add-on to: 100% PROFIT SPL
 Premium Model
 Traders receive 85% of their profits. Example : If a trader earns a profit of $5,000 , they will receive $4,250 as their total reward.
 Upon checkout, you have the option to upgrade with an add-on to: 100% PROFIT SPLIT
-Updated 2 December 2026
+Updated 4 December 2026
 Reward on Demand Eligibility Criteria
-First Reward on Demand is available as an add-on for all our 1-Step, 2-Steps, 3-Steps and Goat Blitz challenges. It is not available on 2-Step Premium.
+First Reward on Demand is available as an add-on for all our 1-Step, 2-Steps and Goat Blitz challenges. It is not available on 2-Step Premium.
 To qualify for a Reward on Demand while trading on a funded account, traders must meet the following criteria:
 Minimum Profit & Profitable Days: Traders must have a minimum profit of 3% in their account and complete the same number of minimum profitable days their model needs for a normal payout. On 2-Step accounts purchased from 25 July 2026 that is 4 days, and 3 days for accounts purchased before that date.
 Minimum Daily Profit: Each of those days needs at least 0.5% profit on the initial account balance, net of fees and commissions.
 For the first Reward on Demand, a 40% profit split will be applied. After this, traders become eligible for subsequent rewards every 14 or 30 days, at the usual full 80% profit split.
 Please note that failing to meet any of the above criteria will result in ineligibility for Reward on Demand. Ensure compliance with these requirements to take advantage of expedited reward processing.
 Please note that The 100% Profit Split add-on does not change the Reward on Demand profit split from 40% on first payout. Regardless of add-ons purchased, the first Reward on Demand will always be paid at a 40% profit split .
-Updated 25 November 2026
+Updated 4 December 2026
 What is the "Triple Payday" reward schedule?
 The "Triple Payday" reward schedule is the standard payout schedule for our Instant Funding Standard Account. This allows traders to request a reward on the 5th, 15th, and 25th of every month, providing more frequent access to earnings.
 To be eligible for a reward under this schedule, traders must meet the following conditions:
@@ -104,7 +102,7 @@ Account size $100,000 demo account
 Platform MT5
 Profit target None. You aim for the highest profit you can reach.
 Maximum daily loss 5%
-Maximum overall loss 10%
+Maximum overall loss 12%
 News trading Allowed
 Overnight and weekend holding Allowed
 Expert Advisors (EAs) Not allowed
@@ -116,7 +114,7 @@ The monthly competition starts on the 1st of the month at 00:00 UTC and runs unt
 When the competition ends, trading on the competition account is disabled. This is not a breach. It only means the competition is over.
 WHAT ARE THE RULES?
 Maximum daily loss: 5%. It is calculated from the higher of your balance or equity, recorded at the 5 PM EST reset.
-Maximum overall loss: 10%. It is fixed from the starting balance, so on a $100,000 account your equity must stay above $90,000.
+Maximum overall loss: 12%. It is fixed from the starting balance, so on a $100,000 account your equity must stay above $88,000.
 News trading is allowed.
 Holding trades overnight and over the weekend is permitted.
 Expert Advisors (EAs) are not allowed.
@@ -145,7 +143,7 @@ Can I withdraw the profit from my competition account?
 No. Competition accounts have no withdrawals. Only the prizes listed for the competition are awarded.
 I finished in a winning position and have not heard back.
 Prizes are sent within 10 days of the end of the competition month. If that time has passed and you have not been contacted, write to support with your full name, email address, competition account number, the name of the competition, your final position and a screenshot of the leaderboard showing your name.
-Updated 8 October 2026
+Updated 4 December 2026
 In this tab
 How payouts work: eligibility, request, processing and arrival
 How long does it take to receive my reward?

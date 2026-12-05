@@ -21,10 +21,10 @@ Order SOPF-3623
 Paid with VISA **** 7673
 Date
 ** You save $36 with SOPF **
-21 firms tracked All firms →
-320+
+22 firms tracked All firms →
+340+
 Accounts priced
-$68,092
+$71,736
 In code discounts
 Live discount codes and the real all-in price on every evaluation and funded account plan. No list-price games, no buried activation fees. The lowest verifiable number, side by side.
 Compare every firm Find my firm in 60s → New? Start here →
@@ -101,13 +101,6 @@ $ 500 Soft
 Eval None Funded 40%
 Pass 1d Money 3d = 1st payout 4d
 90 % 5 Buy $45 : price breakdown for FundedNext Futures 25K Rapid Pro DLL Save 58 % SOPF
-Legends Trading 25K Elite
-$25,000 Evaluation 2 mini / 20 micro
-List $119 All-in ? $49 one-time
-PT $1,500 DD $1,250 Type EOD
-None Eval 40% Funded 40%
-Pass 3d Money 5d = 1st payout 8d
-90 % 5 Buy $49 : price breakdown for Legends Trading 25K Elite Save 59 % SOPF
 Lucid Trading 25K Daily INTRA DLL
 $25,000 Evaluation 2 mini / 20 micro
 List $72 All-in ? $50 one-time
@@ -130,6 +123,14 @@ PT $3,000 DD $2,000 Type Intraday
 None Eval 30% Funded None
 Pass 5d Money 1d = 1st payout 6d
 50 % 3 Buy $50 : price breakdown for TradeDay 50K Quick Pay Save 60 % SOPF
+Lucid Trading 25K Flex DLL
+$25,000 Evaluation 2 mini / 20 micro
+List $76 All-in ? $53 one-time
+PT $1,250 DD $1,000 Type EOD
+$ 600 Soft
+Eval 50% Funded None
+Pass 2d Money 5d = 1st payout 7d
+90 % 5 Buy $53 : price breakdown for Lucid Trading 25K Flex DLL Save 30 % SOPF
 Disclaimer: We do our best to keep account prices, activation fees, and promo codes accurate and up to date. But prop firms can change their offers at any time. To be safe, always double-check the firm's website before you buy to make sure everything still matches.
 Funded Futures Family 25K Velocity Evaluation
 List $179 All-in ? $36 monthly
@@ -173,13 +174,6 @@ P/D
 Speed Pass 1d Money 3d Payout 4d
 Split 90 %
 Full specs Save 58 % SOPF Buy $45 : price breakdown for FundedNext Futures 25K Rapid Pro DLL
-Legends Trading 25K Elite Evaluation
-List $119 All-in ? $49 one-time
-Risk PT $1,500 DD $1,250 Type EOD
-P/D
-Speed Pass 3d Money 5d Payout 8d
-Split 90 %
-Full specs Save 59 % SOPF Buy $49 : price breakdown for Legends Trading 25K Elite
 Lucid Trading 25K Daily INTRA DLL Evaluation
 List $72 All-in ? $50 one-time
 Risk PT $1,250 DD $1,000 Type Intraday
@@ -201,8 +195,15 @@ P/D
 Speed Pass 5d Money 1d Payout 6d
 Split 50 %
 Full specs Save 60 % SOPF Buy $50 : price breakdown for TradeDay 50K Quick Pay
+Lucid Trading 25K Flex DLL Evaluation
+List $76 All-in ? $53 one-time
+Risk PT $1,250 DD $1,000 Type EOD
+P/D
+Speed Pass 2d Money 5d Payout 7d
+Split 90 %
+Full specs Save 30 % SOPF Buy $53 : price breakdown for Lucid Trading 25K Flex DLL
 Disclaimer: We do our best to keep account prices, activation fees, and promo codes accurate and up to date. But prop firms can change their offers at any time. To be safe, always double-check the firm's website before you buy to make sure everything still matches.
-Back 1 of 34 Next How to choose a futures prop firm
+Back 1 of 37 Next How to choose a futures prop firm
 Six things decide whether an account is worth its price. Each one is a column on the board above, and each has a list of the firms that get it right. Read the rule, pick the list, then use the code shown on each row to pay the lowest price.
 All-in price, not the sticker
 The evaluation fee after the discount code, plus the activation fee some firms only show at checkout. The board prices every plan that way, so a cheap-looking evaluation with an activation fee behind it ranks where it belongs.

@@ -27,6 +27,7 @@ Glossary
 About DayTraders
 Holiday Calendar 2027
 Payout Rules for All Accounts
+Canceled an account by mistake
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account

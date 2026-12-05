@@ -6,11 +6,11 @@ All Collections
 Trading Rules
 Can I trade news?
 Can I trade news?
-August 25, 2026
+Updated today
 During the evaluation phases, you can trade freely during all news releases.
 After you pass the evaluation and become a Qualified Analyst, you should be careful when trading during news releases.
 On our Qualified Analyst Pro / One / Three / Direct accounts, you are NOT permitted to execute any new trades or close existing trades on the targeted instruments (as listed in the table) within the window of 5 minutes before and 5 minutes after the release of the news announcements below.
-To clarify, we define executing a trade as opening or closing a trade, either through a pending order (including a stop-loss or take-profit) or market execution. You are allowed to hold trades on the targeted instrument(s), provided they were opened more than 5 minutes before the restricted news event.
+To clarify, we define executing a trade as opening or closing a trade, either through a pending order (including a stop-loss or take-profit) or market execution. You are allowed to hold trades on the targeted instrument(s), provided they were opened more than 5 minutes before the restricted news event. Adjusting the Stop Loss or Take Profit on an existing open trade during the restricted time window is allowed and does not, by itself, count as executing a trade or a violation.
 If your Stop Gain (an adjusted Stop Loss in profit territory) or Take Profit is triggered/filled during the restricted time window, it will be considered a violation. This will be classified as a Soft Breach, and any profits earned will not be eligible for a performance fee.
 Any losses incurred during news trading are the trader's responsibility and will not be removed. (Please refer to the Important Trading Terms article for information on potential slippage when trading under high-impact news conditions.)
 Summary

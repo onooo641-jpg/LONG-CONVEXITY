@@ -35,21 +35,21 @@ Capital expansion is reviewed weekly
 Payout eligibility is separate from capital expansion
 This structure allows traders to safely scale in while adjusting to live market conditions, working with the risk team, and maintaining a clear path to full account access.
 Starting account balance
+Topstep may make discretionary exceptions for select traders based on performance and risk evaluation.
 Your Live Funded Account includes two key values:
+20% of your combined total balance is available for trading
+The remaining balance unlocks in 25% increments through performance milestones
+Each unlock releases 25% of your reserve balance , until you reach your Live Account combined total balance
 1. Live account size
+At Live activation:
 Topstep allows traders to have one active Live Funded Account at a time. This step determines the account size of your Live Funded Account if you have multiple Express Funded Account sizes .
+Example : 2×$50K + $100K + $150K → $87.5K average → rounds to $100K Live size .
 Your Live Funded Account size is based on the average account size of your active and eligible Express Funded Accounts.
+Your actual Starting Balance is based on the combined total balance of your eligible Express Funded Accounts, up to your Live Account maximum starting balance.
 Only accounts with at least one payout are included
 The average is rounded up to the next tier of 25k, $50k, $100k, $150k, or $250k
 Your Live Funded Account maximum starting balance, rules, and limits are based on this capped size
 2. Starting balance and unlock structure
-Your actual Starting Balance is based on the combined total balance of your eligible Express Funded Accounts, up to your Live Account maximum starting balance.
-Example : 2×$50K + $100K + $150K → $87.5K average → rounds to $100K Live size .
-At Live activation:
-20% of your combined total balance is available for trading
-The remaining balance unlocks in 25% increments through performance milestones
-Each unlock releases 25% of your reserve balance , until you reach your Live Account combined total balance
-Topstep may make discretionary exceptions for select traders based on performance and risk evaluation.
 Balance expansion through performance
 Additional available balance becomes accessible through net profit milestones achieved in the Live Funded Account. These milestones are the same profit targets achieved in the Trading Combine.
 Additional rules:

@@ -21,7 +21,7 @@ Viktor Tachev
 ·
 November 24, 2026
 ·
-Updated December 3, 2026
+Updated December 4, 2026
 ·
 13 min read
 Drawdown is the maximum amount an evaluation or funded trading account can lose before the account fails. There are different types of drawdowns. An intraday trailing drawdown, for example, is a dynamic risk-management rule that moves up as your account reaches new highs during the trading session. A static drawdown, on the other hand, keeps your maximum allowable loss fixed at a certain level and never moves. A trailing end-of-day (EOD) drawdown updates based on your closing balance.
@@ -124,7 +124,7 @@ For the exact definitions and program-specific drawdown details, see the Earn2Tr
 The Trader Career Path® , Gauntlet Mini™ , and Access pages provide information on the rest of the risk rules and program requirements, such as contract limits, consistency rules, daily loss limits, and approved trading times (no overnight positions; all orders must be closed by 3:50 PM CT, and no trading is allowed until 5 PM CT; earlier cutoffs apply to some assets).
 Start Your Funding Evaluation
 Frequently asked questions
-Does a trailing drawdown ever stop trailing? It depends on the firm’s rules. Some trailing drawdowns stop moving once the floor reaches the starting balance, while others may use a different threshold or calculation. Confirm the point at which it stops, if any, before trading. At Earn2Trade, the trailing drawdown stops moving once it reaches the starting account balance.
+Does a trailing drawdown ever stop trailing? It depends on the firm’s rules. Some trailing drawdowns stop moving once the floor reaches the starting balance, while others may use a different threshold or calculation. Confirm the point at which it stops, if any, before trading. At Earn2Trade, the trailing drawdown generally stops moving once it reaches the starting account balance. However, on Access LiveSim® accounts, the end-of-day drawdown locks at the starting account balance plus $100.
 Illustrative example – not actual trading data:
 What is the difference between end-of-day and intraday trailing drawdown? An intraday trailing drawdown moves in real time as the account reaches new highs during the session. An end-of-day trailing drawdown updates based on the closing balance. That can give traders different amounts of room during an active session. Whether unrealized gains and losses factor into the drawdown calculation depends on the program. At Earn2Trade, open equity is considered, so unrealized losses count toward a breach.
 Does the daily loss limit reset each day? Yes. Many programs define the daily loss limit for each trading session, but reset times vary, so confirm the firm’s session boundary. Also, check whether it is based on realized losses, unrealized losses, commissions, or a combination. At Earn2Trade, the daily loss limit in Trader Career Path® and The Gauntlet Mini™ follows the CME trading day and is calculated on open equity in real time. Access has no daily loss limit.

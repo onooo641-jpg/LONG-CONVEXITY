@@ -7,7 +7,7 @@ Products & Rules
 Products
 E8 Classic (v.2)
 E8 Classic (v.2)
-Updated over 2 weeks ago
+Updated yesterday
 Table of contents
 What is E8 Classic?
 We are bringing back the original Classic Challenge you know and trust, now with only one phase. Enjoy straightforward trading with static drawdown, classic daily drawdown limits, and zero consistency rules. There are no confusing payout buffers or hidden mechanisms - just a pure, simple 1-step challenge with daily payout requests.
@@ -52,11 +52,11 @@ No daily Drawdown option can be selected at checkout during your purchase
 4% Static Drawdown – A fixed loss limit based on your initial balance. It never trails or moves. Never.
 Criteria for the payout:
 Payout requests can be submitted daily once you fulfill all of the payout requirements.
-Minimum profit is $100.
+Minimum profit for payout is $100.
 ​
 Amounts are taken from your net profit. Meaning, with 80% payout, you need to request at least $125. With 90% payout, you need to request at least $112.
 ​
-The minimum is the only requirement for E8 Classic accounts, and on top of that, you can request as many times per day as you want, meaning you can enjoy total freedom on the Performance stage.
+This minimum is the only requirement for E8 Classic accounts, and on top of that, you can request as many times per day as you want, meaning you can enjoy total freedom on the Performance stage.
 Trading Hours and Instruments
 Trading hours or available instruments can differ based on the Market you choose - Click here for more details.
 News trading

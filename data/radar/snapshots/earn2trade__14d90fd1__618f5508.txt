@@ -11,7 +11,7 @@ How Does "End of Day Drawdown" Work?
 How Does "End of Day Drawdown" Work?
 How End-of-Day (EOD) Drawdown updates after market close for TCP, Gauntlet Mini™, and Access, including intraday open-equity rules.
 Written by Francis
-Updated today
+Updated yesterday
 Table of contents
 The Trader Career Path®, Gauntlet Mini™, and Earn2Trade Access evaluations calculate drawdown based on the end-of-day balance of the trading account. The drawdown is pegged to your positive account performance and is adjusted at the end of the day and updated after market close. That means if you increase your profit by $1.00, then your minimum account balance will also rise by $1.00.
 Example:
@@ -31,8 +31,8 @@ Rithmic processes the regularly uploaded minimum account balance every day, duri
 Earn2Trade reserves the right to review and revise the minimum account balance. Earn2Trade advises traders to also track their own trading account history.
 Access LiveSim® Note: On funded Access LiveSim® accounts, the End-of-Day drawdown locks permanently at starting balance + $100 (rather than starting balance). Read the full breakdown in How Does Drawdown Work on an Access LiveSim® Account? .
 Related Articles
-How is My Daily Loss Calculated?
 Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
+What Are the Evaluation Rules?
 What Happens When I Complete My Evaluation?
 Drawdown types
 How Does Drawdown Work on an Access LiveSim® Account?

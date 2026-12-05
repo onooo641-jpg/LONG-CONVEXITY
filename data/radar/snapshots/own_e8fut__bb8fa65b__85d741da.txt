@@ -1,0 +1,73 @@
+What is E8X (Dashboard)? | E8 Markets Help Center Futures Skip to main content
+E8X Dashboard E8 Markets Website Classic Markets & Perpetuals Helpcenter Čeština English हिन्दी Português Español English
+E8X Dashboard E8 Markets Website Classic Markets & Perpetuals Helpcenter Čeština English हिन्दी Português Español English
+Search for articles...
+All Collections
+General Questions
+What is E8X (Dashboard)?
+What is E8X (Dashboard)?
+Components of the E8 dashboard.
+Updated today
+E8X Dashboard is your home base at E8 Markets. It's where you buy and manage your SimFi™ Challenge and Performance accounts, complete KYC verification, and get your account credentials. You can follow your loss levels and account status, request payouts, and view your payout history. Journal & Analytics shows how you trade, including Trade Score metrics. It also holds your orders, settings, and security options,
+How fast is the dashboard updated?
+The dashboard is being updated every 60 seconds automatically. While we believe that our Dashboard is one of the best tools we currently offer, delays might occur. Sometimes it might take time before the trade that you closed is shown in the dashboard, or if you make a profit, it might take a while before it is registered.
+I passed my account, but the account is still not completed and appears active. What now?
+After you close your last trade in the account and reach the profit target, it might take a few minutes for the system to identify that the profit target has been reached. After everything is confirmed, your challenge account is marked as completed, the account is closed, and a new SimFi Performance account is issued, usually within 30–120 minutes of account completion.
+​
+Meaning if you have already reached the profit target but the account is still active, and you did not receive an email confirmation about completion, do not worry; this might happen. After you close your last trade and the profit target is reached, a 15-minute "delay" before the account is closed and marked as completed is not unusual.
+Can I remove my failed accounts from the dashboard?
+​
+Unfortunately, at this moment, there is no option to delete failed accounts from the dashboard under the "Closed accounts" section; you can only hide them with a "show failed accounts" button.
+Map structure of our dashboard
+Main page (top-left bar):
+Trading - Accounts & payouts
+Account Overview - All your active and closed accounts, including trading calendar, promos, Discord link, and other social media, and the latest articles
+Forex - All your active and closed Forex accounts, including trading calendar, promos, Discord link, and other social media, and the latest articles
+Futures - All your active and closed Futures accounts, including trading calendar, promos, Discord link, and other social media, and the latest articles
+Crypto - All your active and closed Crypto accounts, including trading calendar, promos, Discord link, and other social media, and the latest articles
+Payout history - All your payout history and payout certificate to download; here, you can also see the status of your requested payout and in what step it is.
+Social promo - Base information on how it works, rewards, reward progress, and status of concrete payout certificate posts on social medias
+User - Orders & settings
+Order List - All your paid, pending, unpaid, and canceled orders with the ability to go to order detail (pay the order, see order detail and account credentials, and download invoice) or repeat order. Each individual order also shows the parameters you have chosen, such as drawdowns, platforms, the discount code you used during your purchase, whether the account is swap-free, and more.
+User settings
+General: Billing info - Change your address (Address, City, Zipcode, Region/State, Phone), and other information can be changed only by request (Email, First name, Last name, Country)
+General: Connections - Connect your Dashboard profile with your Discord account (with a connected profile, you are able to participate in your giveaways and game tournaments)
+Verification: Get Verified - Complete KYC verification before buying or starting trading
+Preferences: Time Zone - Set your timezone
+Preferences: Name on Certificates - Set nickname for your payout certificates
+Preferences: Notifications - Set up email notifications (System notifications, Login notifications, Newsletter)
+Preferences: Social - Set up a public nickname
+Security: Change password - Change your profile password
+Security: Two-Factor - Turn on/off 2FA
+Security: Phone Verification - Turn on/off phone verification
+Security: Devices - Log out of your account from all logged devices, including mobile, tablet, and desktop
+Contract & Conditions: Contract & Conditions - Includes Terms & Conditions, Privacy Policy, Trader agreements, and Eligible Simulated Participant Agreement
+Friends - Set up a public nickname
+Journal & Analytics - Track your performance
+Trading Journal - Show information about your completed trades by day or week
+​ Reports - Get a deeper look into your trading habits and account history. You can track key metrics like your average holding time, trade duration, and total number of trades, broken down by winning and losing positions. You can also analyze your cumulative P&L, average drawdown, largest profits or losses, and the win percentage of your long vs. short positions.
+To customize your view, simply filter the data by individual accounts, all accounts combined, or specific months.
+Analytics - Show detailed analytics data about your accounts, such as consistency score, what kind of strategy you focus on, behavioral score, your take profit, and stop loss discipline.
+Leaderboards - Top traders & payouts
+Payout - Overview of all completed payouts (Total in payouts, Payouts in last month, Average Payout Time, Average Payout Amount), history from all users (daily or monthly), and latest payouts
+Hall Of Fame - Leaderboard of Biggest payouts (weekly, monthly, yearly), Best traders, Best spend/payout ratio, Accounts with most number of payouts, and Longest active SimFi™ Performance Accounts
+Tournament Leaderboard - Information about the current tournament and leaderboard
+Tools - Markets & analysis
+News Feed - Latest news about trading from Forexlive and FXStreet
+Economic Calendar - Economic calendar of the last few days and the next few days with forecast, holidays, and high-impact information
+Trading symbols - List of all available instruments at Forex, Crypto, and Future accounts (Trading hours, spreads, commissions, leverages, and contract sizes)
+Analysis of volume - Statistics of buy and sell volumes of instruments
+Main page (bottom-left bar):
+Affiliate - Overview of the affiliate program and joining the program
+Base information - Information about the cut from the first purchase, from next purchase, minimum payout, payout after (in days), next payout available after (date and time)
+Custom discount code - List of your discount affiliate codes with the number of uses, and active promo
+Paid and Available to Request - Total paid and available to request
+Orders - List of all orders with your affil code
+Sales trend - Graph of sales trend over time
+Top plan by market
+Notifications - Set up report notifications (weekly and monthly)
+Help - Support & documentation
+Help (FAQ) - Forex + crypto
+Help (FAQ) - Futures
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+The information provided here is for general informational purposes only and should not be considered financial advice.

@@ -1,5 +1,5 @@
 Earn a Funded Trading Account in 4 Days | Futures Prop Firm | Earn2Trade
-Access 40% OFF Access 40% OFF + TCP and GAU 50% OFF Introducing Access: Simpler Rules. One-Time Payment. $0 Activation Fee. Use code GETACCESS at checkout. Choose Access Products Trader Career Path® Access The Gauntlet Mini™ Beginner Crash Course
+Access 40% OFF Access 40% OFF + TCP and GAU 50% OFF Introducing Access: Simpler Rules. One-Time Payment. $0 Activation Fee. Use code GETACCESS Products Trader Career Path® Access The Gauntlet Mini™ Beginner Crash Course
 Resources About Us Partners Pledge Blog Help
 Login
 English | US Non-US
@@ -104,7 +104,7 @@ How much does an evaluation cost? At our current promotional rates, monthly subs
 Access starts at $65.40 for 60 calendar days of evaluation access, with no recurring payments or activation fee.
 Which markets can I trade? You can trade futures contracts, including micro futures, listed on the CME, COMEX, NYMEX, and CBOT exchanges, with the exception of Bitcoin and Ether futures. Stocks, options, forex, cryptocurrencies, and CFDs are not available.
 How does the evaluation work? You trade a simulated account with a profit target, a consistency requirement, and clear risk limits. Hit the target while respecting the rules, and you qualify for a funded trading account.
-The Trader Career Path® and The Gauntlet Mini™ are subscription-based and have no time limit, while Access has a 60-day evaluation period with no recurring subscription fees.
+The Trader Career Path® and The Gauntlet Mini™ are subscription-based and have no time limit, while Access has a 60-day evaluation period with no recurring subscription fees. Access also asks for at least one trade every 7 calendar days.
 If you want to restart your evaluation, you can reset your account for an additional fee. Resetting does not restart the billing cycle for the Trader Career Path® or The Gauntlet Mini™, but it starts a new 60-day access period for Access.
 How quickly can I pass the evaluation? None of the three programs has a separate minimum trading day requirement. However, to pass the evaluation, you must meet the consistency rule in addition to reaching your profit target.
 To pass Access, your best trading day's profit must account for no more than 40% of your total profit. With the Trader Career Path® and The Gauntlet Mini™, this limit is 30%.
@@ -114,7 +114,7 @@ What are the evaluation rules? During the evaluation, all three programs use an 
 The Trader Career Path® and The Gauntlet Mini™ also have a daily loss limit, while Access has none.
 Every account has a contract limit, which is enforced automatically by the system.
 All positions must be closed by the applicable trading cutoff for each contract.
-Access also requires at least one trade per trading week.
+Access also requires at least one trade every 7 calendar days.
 See the full rules on the Trader Career Path® and The Gauntlet Mini™ pages.
 Can I trade during news events? Yes. News trading is allowed across all three programs, both during the evaluation and once funded, as long as you follow the applicable trading rules.
 What is the difference between a LiveSim® and a Live funded trading account? With a LiveSim® funded trading account, you trade simulated capital but can withdraw a share of your simulated profits in real money. With a Live funded trading account, you trade the funding partner's capital through a brokerage account, with your orders executed directly in the futures markets.

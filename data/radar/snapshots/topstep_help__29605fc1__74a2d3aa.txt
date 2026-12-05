@@ -25,7 +25,7 @@ Topstep FAQs
 Level 1 and Level 2 Market Data
 Level 1 and Level 2 Market Data
 Level 1 is free. Level 2 costs more. Here's the breakdown.
-Updated today
+Updated yesterday
 Table of contents
 The Basics
 Topstep covers Level 1 market data (Top of Book) for all 4 exchanges on Trading Combine® and Express Funded Account® (XFA) accounts at no cost. Level 2 (Depth of Market) is available as an upgrade for $38/month.

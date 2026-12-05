@@ -27,6 +27,7 @@ Glossary
 About DayTraders
 Holiday Calendar 2027
 Payout Rules for All Accounts
+Canceled an account by mistake
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -38,7 +39,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Payout Rules for All Accounts Payout Rules for All Accounts
 Compare payout eligibility, limits and timing for Pro Accounts, S2F and live accounts.
-Updated yesterday
+Updated this week
 Copy for LLM
 This article compares payout rules across Pro Accounts, S2F and live accounts. For step-by-step details, see the payout article for your account type.
 Rules at a glance
@@ -150,7 +151,7 @@ Trail Payouts
 Static Payouts
 EOD Pro Account
 EOD Payouts
-How to Request a Payout
+S2F Payouts
 On this page
 Rules at a glance
 Rules for every payout

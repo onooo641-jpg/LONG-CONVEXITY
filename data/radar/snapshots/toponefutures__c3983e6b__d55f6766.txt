@@ -13,7 +13,7 @@ Understanding the Drawdown Lock How the trailing drawdown lock works: when it lo
 What is the Maximum Number of Accounts I Can Trade? The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
 What is the Limit for Funded Accounts Per Household? The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
 Copy Trading Policy Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
-Minimum Trade Time Rule Explained The 10-second minimum trade time rule: why it exists, how it is applied, and what happens to trades closed too early.
+Minimum Trade Time Rule Explained The minimum trade time rule: trades must stay open more than 10 seconds (at least 10.01 seconds), why it exists, and what happens to trades closed too early.
 Can I Trade News? Our news trading policy: news trading is allowed on all accounts, with specific rules for Elite Daily and Elite ACCESS funded accounts.
 Can I Use EA's/Bots? Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
 Can I Hold Trades Overnight? The no overnight holding rule: all trades must be closed by 4:10 PM EST, and what happens if positions are left open.

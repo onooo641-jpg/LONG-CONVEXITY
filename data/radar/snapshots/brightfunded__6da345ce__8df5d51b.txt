@@ -11,7 +11,7 @@ Instant
 How do payouts work on Instant?
 How do payouts work on Instant?
 Five requirements to meet at the same time, with no payout cycle.
-Updated this week
+Updated over a week ago
 Table of contents
 On Instant there is no fixed payout schedule and no payout cycle. You can request a payout whenever you meet all of the requirements below at the same time.
 Payout requirements

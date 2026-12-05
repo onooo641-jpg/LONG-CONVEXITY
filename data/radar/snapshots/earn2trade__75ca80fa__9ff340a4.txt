@@ -11,7 +11,7 @@ Drawdown types
 Drawdown types
 Compare End-of-Day (EOD), Trailing, and Fixed Drawdown across TCP, Gauntlet Mini™, Earn2Trade Access, LiveSim®, and Live accounts.
 Written by Orianna F.
-Updated today
+Updated yesterday
 Table of contents
 Three Types of Drawdown
 Drawdown determines the minimum balance you must maintain in your trading account. If your account balance dips below this number, the evaluation fails.

@@ -1,4 +1,5 @@
 Crypto Fund Trader - FAQ
+CFT’s 4th Anniversary!!!!! Buy 1, get 1 FREE upon payout. Use code 4YEARS (10% discount) — Until Dec 6
 [ MENU ]
 [ Programs ] NEW
 [ How it works ]
@@ -104,9 +105,7 @@ No. We want to give our traders as much freedom as possible, so there is no maxi
 the evaluation.
 You can trade at your own pace and take the time you need.
 Is there a minimum trading days requirement?
-For 1-phase and 2-phase evaluations, traders must trade for at least 5 different days in each phase, unless
-they have purchased the applicable No Minimum Trading Days add-on. These trading days do not need to be
-consecutive.
+Both 1-phase and 2-phase evaluations have no minimum trading days requirement. Traders can complete each phase as soon as they reach the profit target and meet all other applicable trading rules, even within a single day.
 How are the daily and overall maximum loss limits calculated?
 Drawdown breaches are calculated based on equity.
 The daily maximum loss is calculated based on your account balance at 12:05 AM UTC each day.

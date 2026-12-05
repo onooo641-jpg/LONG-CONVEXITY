@@ -58,8 +58,13 @@ Adjust the font size of the balances shown in your header.
 Setup: Settings → Misc → Balances Font Size.
 Concurrent Sessions Limit
 Concurrent Sessions Limit
-Exchange regulations limit your access to one concurrent user session across all devices (PC, mobile, etc.). Logging into a new device will automatically disconnect your previous session.
-Note: You can open multiple browser windows or tabs simultaneously, provided they are all running on the same device and using the same browser version.
+Live market data on one device Exchange regulations limit live market data to one device or browser at a time. If you sign in on a second device, your first device stays signed in, but its live market data pauses. You will see the message "Market data is live on another device.”
+While market data is paused on a device:
+Quotes, charts, and profit and loss show as paused.
+You cannot place new orders or edit orders from that device.
+You can still close open positions and cancel working orders. To bring live market data back to a device, click "Stream live market data on this device."
+Market data then pauses on the other device
+Note: You can open multiple browser windows or tabs at the same time, provided they all run on the same device and in the same browser.
 Contract Rollover
 Contract Rollover
 TopstepX auto-updates every futures product to the current front month — no need to track rollover dates or volume yourself.
@@ -72,7 +77,7 @@ Click Save Layout to keep changes, or Save as New Layout to create a new one.
 Reset Layout restores the default setup.
 Delete Layout removes a saved layout you don't need anymore.
 Multiple windows: Pop out multiple windows by clicking the double-square icon in the top-right corner. Once a new window or tab opens, you can maximize individual components (Chart, DOM, Quotes, etc.) by clicking the square icon in the top-right corner of that section. There is no limit to the number of windows you can have open at once.
-👉 Important: Exchange rules limit you to 1 device/browser at a time — you cannot have it open simultaneously on a PC and a phone, on two different computers, or on two different browsers (like Chrome and Edge) at the same time. You are permitted to have multiple tabs or windows open at once on a single browser.
+👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
 Extended and Regular Trading Hours Toggle
 Extended and Regular Trading Hours Toggle
 Switch between ETH and RTH charts for better context.

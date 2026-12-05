@@ -25,7 +25,7 @@ TopstepX™
 TopstepX™ API Access
 TopstepX™ API Access
 Your code. Your strategies. Your edge.
-September 17, 2026
+Updated today
 Table of contents
 TopstepX™ API Access lets advanced Traders and developers build automated strategies, connect third-party tools, and execute trades directly through TopstepX. It's powered by ProjectX and billed separately from your Topstep subscription.
 What You Can Do With API Access
@@ -131,6 +131,8 @@ Can I build and use my own custom trading bot with the TopstepX / ProjectX API?
 Yes. Custom automated strategies and bots are allowed via the TopstepX / ProjectX API, subject to standard platform rules and our prohibition on highfrequency trading (HFT). You're free to develop your own system without additional restrictions beyond those standard rules. You remain the owner of your bot and are solely responsible for its design, performance, and behavior — including making sure it operates within all applicable rules.
 Can I use the ProjectX API if I'm in a Live Funded Account?
 No, Live funded accounts are not allowed to trade through the ProjectX API. The API Gateway is built for the simulated environment and isn't available on Live.
+Can I use TopstepX while my API client or bot is running?
+Yes. Your API-key session can stream market data while you use TopstepX in your browser. Each one has its own market-data stream.
 Troubleshooting
 Error creating key: User lacks subscription
 Your subscription isn't linked to your TopstepX profile. Go back and complete Part 3, then try generating your key again. If your subscription is active and linked and you still see this, email dashboardapi@topstep.com .
@@ -140,11 +142,13 @@ Where do I find my API Key
 Generate a new one from Settings ⚙️ → API tab → Add API Key , then update every tool using the old key.
 My requests are being rejected after they worked earlier
 Session tokens expire. Confirm your client refreshes its token rather than reusing an old one. If you're being rate limited, back off and retry.
+My market data stopped but my session is still connected.
+Another API-key session for your user connected to MarketHub and took over the market-data stream. Open a new MarketHub connection and subscribe again. If new connections return HTTP 429, close connections you no longer use.
 Related Articles
 What is a Reset?
+General Platform Troubleshooting
 Quantower Connection Instructions
 New to Topstep? Start here.
-What is Responsible Trading?
 TopstepX™
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

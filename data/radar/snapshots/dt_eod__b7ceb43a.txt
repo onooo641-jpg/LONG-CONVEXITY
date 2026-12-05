@@ -27,6 +27,7 @@ Glossary
 About DayTraders
 Holiday Calendar 2027
 Payout Rules for All Accounts
+Canceled an account by mistake
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -38,7 +39,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General General
 DayTraders General Information
-21 articles
+22 articles
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -60,3 +61,4 @@ Glossary
 About DayTraders
 Holiday Calendar 2027
 Payout Rules for All Accounts
+Canceled an account by mistake

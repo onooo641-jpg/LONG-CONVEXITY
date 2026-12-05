@@ -27,6 +27,7 @@ Glossary
 About DayTraders
 Holiday Calendar 2027
 Payout Rules for All Accounts
+Canceled an account by mistake
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -61,7 +62,6 @@ Other fees
 Pro Account activation is $5. Commissions are charged per contract and are included in your P&L. Onyx and Quantower licenses are included on simulated accounts; other platforms need their own license.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Onyx DOM (Depth of Market)
 Connecting Quantower to Rithmic
 Terms of Use
 Who Can Sign Up

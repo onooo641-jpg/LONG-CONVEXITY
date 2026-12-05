@@ -7,12 +7,24 @@ Get Started
 Accepted Countries
 Accepted Countries
 List of restricted countries. Who can sign up?
-October 1, 2026
+Updated today
 Table of contents
-At E8 Markets, our mission is to offer trading opportunities to individuals worldwide. However, due to regulatory requirements and compliance standards, we are unable to accommodate traders from certain countries, as outlined below.
-To maintain a secure and compliant platform, all traders must meet specific eligibility standards. This includes being of legal age to trade in their respective regions and successfully completing our Know Your Customer (KYC) process. As part of this verification, traders need to provide documentation such as government-issued identification, and any other required materials to confirm their identity in line with regulatory expectations.
-Furthermore, we are required to ensure compliance with the policies of our third-party providers. For example, the trading platforms we collaborate with only accept clients from approved regions. Additionally, payment services that we use for payouts limit transactions to specific countries, which affects where we can process payouts.
-Our commitment remains to provide a fair, transparent, and secure trading environment for all users. These practices are essential for adhering to regulatory standards and protecting the integrity of our platform. We regret any inconvenience this may cause and appreciate your understanding.
+Accepted Countries
+Before you buy, check three things:
+Product eligibility. Is the product available in your country?
+Allocation limits. Does your country have a size limit on any product?
+Payout availability. Can you verify with one of our payout providers?
+All three must apply for you to trade and receive Payouts.
+How your country is determined
+E8 uses the country on the document you provide during verification (KYC), not your current location.
+Our payout providers (WorkMarket and Rise) run their own verification under their own rules. Passing E8's KYC does not guarantee you can verify with them. Your details with the provider must match your E8 KYC details, including your email address.
+Step 1: Check payout availability first
+Before you buy, check that at least one provider supports your country:
+WorkMarket supported countries
+Rise unsupported countries and US states/territories
+If you can not complete KYC with any of our payout providers, we can not send you a Payout, even if you can buy and trade an account.
+Step 2: Check product eligibility
+Due to regulatory requirements and the policies of our platform and payment partners, we can not accept traders from the countries below. You must also be of legal age in your country.
 Restricted country list (Classic markets + Perpetuals):
 A-I
 I-S
@@ -147,31 +159,80 @@ Somalia
 Zambia
 Congo
 South Africa
-We have also decided to stop offering specific products to certain countries. This change comes in response to repeated misuse of products in ways that do not align with E8’s core values. These specific countries and restrictions can be seen below.
-​
-Restricted Products and Allocation Limits for specific regions:
-​ Not available: E8 One
-Bulgaria
-Laos
-Romania
+Step 3: Check allocation limits
+In the countries below, E8 One is available only up to $200,000 . Other products are available as shown.
+Countr
+E8 One
+E8 Pro
+E8 Classic
+E8 Signature
+E8 Zero
 Bangladesh
-Taiwan
+Up to $200K
+All sizes
+All sizes
+All sizes
+All sizes
+Bulgaria
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
 Cambodia
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
 Croatia
-Countries listed above can purchase only E8 Pro and E8 Signature accounts.
-​
-​ Allocation limits: E8 One only up to $200,000
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
 India
-VietNam
-Kenya
+Up to $200K
+All sizes
+All sizes
+All sizes
+All sizes
 Indonesia
-Countries listed above can purchase only E8 Pro (all sizes), E8 Signature accounts (all sizes), E8 Zero (all sizes), and E8 One accounts up to $200,000
-The country is determined based on the document you provide during verification , not based on your current location.
-Payout processors' restriction list:
-WorkMarket SUPPORTED countries
-​
-​ Rise unsupported countries and unsupported States or Territories in the USA
-Unfortunately, if you can't undergo KYC with our third-party payment providers, we cannot provide you with a payout payment.
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
+Kenya
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
+Laos
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
+Romania
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
+Taiwan
+Up to $200K
+All sizes
+All sizes
+All sizes
+All sizes
+VietNam
+Up to $200K
+All sizes
+All sizes
+Restricted
+Restricted
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The information provided here is for general informational purposes only and should not be considered financial advice.

@@ -6,7 +6,7 @@ All Collections
 General Questions
 General Questions
 General questions, Server Time, Dashboard tools
-7 articles
+8 articles
 Are there currently any discounts?
 What broker do I trade with?
 November Holiday Trading Schedule
@@ -14,4 +14,5 @@ Account reset
 Do you offer certificates for passing your challenge?
 Server time
 How to properly secure my account?
+What is E8X (Dashboard)?
 The information provided here is for general informational purposes only and should not be considered financial advice.

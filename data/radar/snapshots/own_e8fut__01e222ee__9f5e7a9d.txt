@@ -19,23 +19,23 @@ Type of sale
 Final price of the purchased account
 Your Commission
 Client A
-First sale (85%)
+First order (85%)
 $200
 $170
 Client B
-First sal e (10%)
+First order (85%)
 $1,000
 $300
 Client C
-4th sale (10%)
+4th order (10%)
 $1254
 $125
 Client D
-First sale (85%)
+First order (85%)
 $90
 $76
 Client D
-2nd sale (10%)
+2nd order (10%)
 $80
 $8
 Affiliate A
@@ -51,8 +51,8 @@ $679
 Tiers:
 Tier
 How you get it
-First order
-Repeat orders and resets
+First order of client
+Repeat orders and resets of client
 Friends program
 Open for everyone
 $50 credit after you invite a new user

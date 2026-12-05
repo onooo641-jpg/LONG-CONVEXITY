@@ -261,10 +261,9 @@ Model Each evaluation phase Funded, before each payout
 2 Step GOAT 3 days 3 days, or 4 days for accounts purchased from 25 July 2026
 2-Step Premium 3 days 7 days
 2-Step PRO 3 days 3 days
-3 Step None 4 days
 Pay Later 1 day 3 days, or 5 days for accounts purchased from 5 September 2026
 GOAT Blitz 5 days 5 days
-1 Step, Pay Later and GOAT Blitz have one evaluation phase. The 2-Step models have two, and 3 Step has three.
+1 Step, Pay Later and GOAT Blitz have one evaluation phase. The 2-Step models have two.
 Instant funding models
 These accounts are funded from the start, with no evaluation. The days apply before each payout.
 Model Before each payout
@@ -280,7 +279,7 @@ Good to know
 A trading day runs from 5 PM EST to 5 PM EST. A position closed after 5 PM EST counts toward the next day.
 The days don't have to be in a row.
 Want a 90% profit split? Complete 3 extra minimum profitable days before your payout with Payout Boost. It isn't available on Goat 1$, Instant Daily or accounts with the 100% split add-on. See All about Rewards and Profit Splits .
-Updated 28 November 2026
+Updated 4 December 2026
 What Is the Consistency Rule?
 Why Do We Have a Consistency Rule?
 The Consistency Rule is designed to encourage steady and sustainable trading performance. It helps ensure that traders are not relying on one unusually large trading day.

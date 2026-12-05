@@ -27,6 +27,7 @@ Glossary
 About DayTraders
 Holiday Calendar 2027
 Payout Rules for All Accounts
+Canceled an account by mistake
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -71,7 +72,7 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Trail Payouts
 Static Payouts
-EOD Payouts
+S2F Payouts
 About DayTraders
 Getting Started: From Sign-Up to First Payout
 On this page

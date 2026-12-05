@@ -46,9 +46,6 @@ There are various configurations for your solver in the driver to help you optim
 The default behavior for the driver is to set the native token address to `0xeee` and to insert interactions into your solution to unwrap the native token. It's also possible to configure this to either send the wrapped token address (WETH) and unwrap the native token, or send the wrapped token address and not unwrap the native token.
 #### - Liquidity fetching
 It is possible to enable or disable liquidity fetching for your solver. If this is enabled, the driver will search for on-chain liquidity sources for your solver to use and send them to your solver. [Docs](https://docs.cow.fi/cow-protocol/tutorials/arbitrate/solver/driver#fetching-liquidity)
-#### - Fairness checks for EBBO
-To ensure a fair execution for the users there are several EBBO rules that are maintained in the auction. Usually, an EBBO violation means that a reference pool from the base protocol would have given the user a better price than what they ended up receiving.
-In the event of an EBBO violation the team will reach out and ask you to reimburse the user. [Docs](https://docs.cow.fi/cow-protocol/reference/core/auctions/ebbo-rules)
 #### - Merging disjoint solutions
 It is possible for your solver to submit multiple solutions for a single auction and let the driver select the solution with the highest score to submit to the auction. It is possible to enable the driver to merge disjoint solutions into a single solution for the auction. [Docs](https://docs.cow.fi/cow-protocol/tutorials/arbitrate/solver/driver#postprocessing-solutions)
 ## 4. KYC checks and onboarding call
@@ -58,7 +55,7 @@ The main goal of the onboarding call is to both make sure that your team underst
 - Solver overview (what is your solver's background and strategy)
 - The bonding pool (such as how to join the bonding pool, locking 25% of the weekly rewards, and service fees)
 - KYC process and requirements
-- Surplus shifting and the EBBO rules
+- The [rules of the solver competition](/cow-protocol/reference/core/auctions/competition-rules)
 - The slippage accounting process and weekly rewards
 ## 5. Joining the staging (barn) competition
 After the onboarding call, the CoW team will begin preparing the required infrastructure for your solver to join the solver competition. If you are joining the solver competition under the CoW DAO bonding pool, then this will involve setting up and managing the driver on your behalf and setting up and managing the submission keys on your behalf.
