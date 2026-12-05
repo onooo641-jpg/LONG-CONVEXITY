@@ -1,0 +1,5 @@
+base: v2 start, head 66529808
+base: loaded 54707 cached positions
+base: recalibrated 807 cached positions
+base: positions ready: 54707 users, 15371 with debt
+base: reopened 339 recorded unhealthy episodes
