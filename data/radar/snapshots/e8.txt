@@ -17,13 +17,13 @@ USDCHF 0.85272 +0.00%
 AUDUSD 0.65854 +0.00%
 USDCAD 1.42335 +0.00%
 NZDUSD 0.53805 +0.00%
-BTCUSD 44,700.26 −0.46%
-ETHUSD 1,402.98 −0.11%
-BNBUSD 443.21 +0.33%
-XRPUSD 0.7462 +0.31%
-SOLUSD 57.34 −0.49%
-ADAUSD 0.12181 −0.16%
-DOGEUSD 0.04606 −0.54%
+BTCUSD 44,821.03 +1.08%
+ETHUSD 1,408.86 +0.60%
+BNBUSD 444.01 +0.55%
+XRPUSD 0.7487 +0.77%
+SOLUSD 59.71 +0.96%
+ADAUSD 0.12441 +1.14%
+DOGEUSD 0.04667 +1.24%
 WTI 83.679 +0.00%
 BRENT 93.537 +0.00%
 SP 7,289.50 +0.00%
@@ -38,13 +38,13 @@ USDCHF 0.85272 +0.00%
 AUDUSD 0.65854 +0.00%
 USDCAD 1.42335 +0.00%
 NZDUSD 0.53805 +0.00%
-BTCUSD 44,700.26 −0.46%
-ETHUSD 1,402.98 −0.11%
-BNBUSD 443.21 +0.33%
-XRPUSD 0.7462 +0.31%
-SOLUSD 57.34 −0.49%
-ADAUSD 0.12181 −0.16%
-DOGEUSD 0.04606 −0.54%
+BTCUSD 44,821.03 +1.08%
+ETHUSD 1,408.86 +0.60%
+BNBUSD 444.01 +0.55%
+XRPUSD 0.7487 +0.77%
+SOLUSD 59.71 +0.96%
+ADAUSD 0.12441 +1.14%
+DOGEUSD 0.04667 +1.24%
 WTI 83.679 +0.00%
 BRENT 93.537 +0.00%
 SP 7,289.50 +0.00%
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,956+ traders is open - ask anyone who has been through the process.
+$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 42,976+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

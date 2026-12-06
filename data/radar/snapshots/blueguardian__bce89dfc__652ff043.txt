@@ -23,7 +23,7 @@ Home
 › FAQ
 › Payouts
 › How payouts work
-Applies to: CFD and Futures Updated 4 Dec 2026 · 5 min read
+Applies to: CFD and Futures Updated 5 Dec 2026 · 5 min read
 How payouts work
 Short answer
 Once your account meets its plan's payout requirements, request a payout from the Payouts tab in your dashboard. You can be paid by crypto (up to $1,000 per request) or Rise (no maximum). A 3% processing fee applies to every payout.
@@ -49,7 +49,7 @@ Futures minimums (crypto or Rise): Zero, Elite, Reserve, Direct and Instant Rese
 Any payout above $1,000 must be requested through Rise. Instant Starter payouts are crypto only.
 Crypto options: USDC (Ethereum), USDT (Tron), BTC, ETH and LTC.
 Processing and fees
-Eligible payout requests are processed within 24 business hours. Business hours are 9 AM to 5 PM Dubai time, UTC+4, Monday to Friday, so this is about 3 business days. Payouts aren't processed at weekends or on holidays.
+Eligible payout requests are processed within 24 business hours. Payouts aren't processed at weekends or on holidays.
 Every payout has a 3% processing fee , so the amount you receive may be slightly lower than the figure on your payout certificate.
 All payouts are subject to compliance, account rules and risk review.
 CFD payouts

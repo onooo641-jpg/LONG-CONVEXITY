@@ -53,14 +53,14 @@ Get Rapid EOD See full rules
 One-time purchase, nothing to cancel.
 Real Recent Payouts
 Rapid Payout auto-approved
-372 ms
-$580.86
+369 ms
+$1,752.30
 Payout auto-approved
-523 ms
-$477.00
+371 ms
+$1,689.30
 Payout auto-approved
-391 ms
-$477.00
+361 ms
+$522.00
 Sample only. Not all payouts shown. Updates every 4 hours.
 Profit split 90%
 Payout cadence Daily

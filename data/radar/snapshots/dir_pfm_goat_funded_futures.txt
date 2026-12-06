@@ -57,7 +57,7 @@ Leave a Review
 Buy
 Go
 Goat Funded Futures
-13460
+13462
 CEO
 Edoardo Dalla Torre
 Country
@@ -72,7 +72,7 @@ Part of
 Goat Funded Trader ( 3 years )
 Go
 Goat Funded Futures
-13460
+13462
 Hong Kong
 Set as Favorite
 CEO
@@ -98,30 +98,9 @@ total reviews
 1
 1
 6
-Go
-Goat Funded Futures
-3.7
-29
-C****
-60% OFF
-Go
-Goat Funded Futures
-3.7
-29
-60% off all accounts
-Code
-C****
-Go
-Goat Funded Futures
-3.7
-29
-60% OFF
-60% off all accounts
-Code
-C****
 Overview Challenges 17
 Reviews 29
-Offers 1
+Offers 0
 Announcements 2
 Payouts New
 Discussions 0
@@ -276,26 +255,16 @@ Hits 1–2 close positions and pause trading until the next session; the third h
 At payout, at least 50% of net profit since the last payout must come from trades held longer than 60 seconds. Failure declines the request and deducts profit from trades held 60 seconds or less, without breaching the account. There is no separate trade-count test; tick scalping is prohibited.
 No overnight or weekend holding; automatic close at 15:55 CT. Place at least one trade every 7 calendar days in either phase; seven consecutive days without trades breaches and closes the account.
 Challenges
-Goat Funded Futures - Goat Daily - 1-Step 150K $183.20
-$458.00
-Goat Funded Futures - Goat Daily - 1-Step 100K $127.20
-$318.00
-Goat Funded Futures - Goat Daily - 1-Step 50K $79.20
-$198.00
-Goat Funded Futures - Goat Daily - 1-Step 25K $59.20
-$148.00
-Goat Funded Futures - Flex - 1-Step 150K $247.20
-$618.00
-Goat Funded Futures - Flex - 1-Step 100K $135.20
-$338.00
-Goat Funded Futures - Flex - 1-Step 50K $87.20
-$218.00
-Goat Funded Futures - 1-Day Pass - 1-Step 100K $143.20
-$358.00
-Goat Funded Futures - 1-Day Pass - 1-Step 50K $87.20
-$218.00
-Goat Funded Futures - 1-Day Pass - 1-Step 25K $63.20
-$158.00
+Goat Funded Futures - Goat Daily - 1-Step 150K $458.00
+Goat Funded Futures - Goat Daily - 1-Step 100K $318.00
+Goat Funded Futures - Goat Daily - 1-Step 50K $198.00
+Goat Funded Futures - Goat Daily - 1-Step 25K $148.00
+Goat Funded Futures - Flex - 1-Step 150K $618.00
+Goat Funded Futures - Flex - 1-Step 100K $338.00
+Goat Funded Futures - Flex - 1-Step 50K $218.00
+Goat Funded Futures - 1-Day Pass - 1-Step 100K $358.00
+Goat Funded Futures - 1-Day Pass - 1-Step 50K $218.00
+Goat Funded Futures - 1-Day Pass - 1-Step 25K $158.00
 Payout Policy
 Instant Classic profit share:
 100% on the first $10,000, then 90/10

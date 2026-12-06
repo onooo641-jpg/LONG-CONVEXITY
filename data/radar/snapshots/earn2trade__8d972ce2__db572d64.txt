@@ -11,7 +11,7 @@ How Does Drawdown Work on an Access LiveSim® Account?
 How Does Drawdown Work on an Access LiveSim® Account?
 How End-of-Day drawdown works on Access LiveSim® accounts and how the floor locks permanently at starting balance + $100.
 Written by Orianna F.
-Updated yesterday
+Updated this week
 Table of contents
 Your Access LiveSim® account uses an End-of-Day (EOD) drawdown that moves up only at the end of the trading day as your account balance reaches new highs, and then locks permanently at starting balance + $100.
 Drawdown Allowance by Account Size

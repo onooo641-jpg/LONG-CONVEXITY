@@ -39,7 +39,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Maximum Number of Accounts Maximum Number of Accounts
 How many evaluations, Pro, S2F, S2L and live accounts you can hold, and how simulated and live accounts interact.
-Updated over a month ago
+November 5, 2026
 Copy for LLM
 Evaluations are unlimited. Simulated funded accounts and live accounts have limits.
 Account type

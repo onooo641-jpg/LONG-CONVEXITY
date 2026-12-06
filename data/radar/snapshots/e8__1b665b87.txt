@@ -10,82 +10,82 @@ Read the record
 Paid out by Bank transfer Crypto Card
 Providers
 Latest payouts Live
-13h ago $50,000 Classic Markets +$358
-13h ago $50,000 Classic Markets +$649
-15h ago $5,000 Classic Markets +$101
-15h ago $10,000 Classic Markets +$2,041
-17h ago $10,000 Perpetual +$69
-17h ago $10,000 Classic Markets +$102
-18h ago $5,000 Perpetual +$102
-19h ago $10,000 Classic Markets +$330
-19h ago $25,000 Classic Markets +$254
-20h ago $10,000 Classic Markets +$392
-20h ago $25,000 Futures +$800
-20h ago $25,000 Futures +$960
-20h ago $25,000 Futures +$600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $10,000 Classic Markets +$765
-20h ago $10,000 Classic Markets +$146
-20h ago $50,000 Futures +$1,000
-20h ago $50,000 Futures +$1,000
-20h ago $25,000 Classic Markets +$246
-21h ago $500,000 Classic Markets +$10,000
-21h ago $50,000 Crypto +$1,752
-21h ago $50,000 Classic Markets +$750
-21h ago $50,000 Perpetual +$951
-21h ago $2,000 Classic Markets +$100
-21h ago $25,000 Classic Markets +$180
-21h ago $25,000 Classic Markets +$1,190
-13h ago $50,000 Classic Markets +$358
-13h ago $50,000 Classic Markets +$649
-15h ago $5,000 Classic Markets +$101
-15h ago $10,000 Classic Markets +$2,041
-17h ago $10,000 Perpetual +$69
-17h ago $10,000 Classic Markets +$102
-18h ago $5,000 Perpetual +$102
-19h ago $10,000 Classic Markets +$330
-19h ago $25,000 Classic Markets +$254
-20h ago $10,000 Classic Markets +$392
-20h ago $25,000 Futures +$800
-20h ago $25,000 Futures +$960
-20h ago $25,000 Futures +$600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $50,000 Futures +$1,600
-20h ago $10,000 Classic Markets +$765
-20h ago $10,000 Classic Markets +$146
-20h ago $50,000 Futures +$1,000
-20h ago $50,000 Futures +$1,000
-20h ago $25,000 Classic Markets +$246
-21h ago $500,000 Classic Markets +$10,000
-21h ago $50,000 Crypto +$1,752
-21h ago $50,000 Classic Markets +$750
-21h ago $50,000 Perpetual +$951
-21h ago $2,000 Classic Markets +$100
-21h ago $25,000 Classic Markets +$180
-21h ago $25,000 Classic Markets +$1,190
+15h ago $5,000 Perpetual +$103
+15h ago $5,000 Perpetual +$102
+17h ago $2,000 Perpetual +$135
+1d ago $10,000 Perpetual +$71
+1d ago $10,000 Perpetual +$101
+1d ago $10,000 Perpetual +$102
+1d ago $10,000 Perpetual +$101
+1d ago $50,000 Classic Markets +$358
+1d ago $50,000 Classic Markets +$649
+1d ago $5,000 Classic Markets +$101
+1d ago $10,000 Classic Markets +$2,041
+1d ago $10,000 Perpetual +$69
+1d ago $10,000 Classic Markets +$102
+1d ago $5,000 Perpetual +$102
+1d ago $10,000 Classic Markets +$330
+1d ago $25,000 Classic Markets +$254
+1d ago $10,000 Classic Markets +$392
+1d ago $25,000 Futures +$800
+1d ago $25,000 Futures +$960
+1d ago $25,000 Futures +$600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $10,000 Classic Markets +$765
+1d ago $10,000 Classic Markets +$146
+1d ago $50,000 Futures +$1,000
+1d ago $50,000 Futures +$1,000
+1d ago $25,000 Classic Markets +$246
+15h ago $5,000 Perpetual +$103
+15h ago $5,000 Perpetual +$102
+17h ago $2,000 Perpetual +$135
+1d ago $10,000 Perpetual +$71
+1d ago $10,000 Perpetual +$101
+1d ago $10,000 Perpetual +$102
+1d ago $10,000 Perpetual +$101
+1d ago $50,000 Classic Markets +$358
+1d ago $50,000 Classic Markets +$649
+1d ago $5,000 Classic Markets +$101
+1d ago $10,000 Classic Markets +$2,041
+1d ago $10,000 Perpetual +$69
+1d ago $10,000 Classic Markets +$102
+1d ago $5,000 Perpetual +$102
+1d ago $10,000 Classic Markets +$330
+1d ago $25,000 Classic Markets +$254
+1d ago $10,000 Classic Markets +$392
+1d ago $25,000 Futures +$800
+1d ago $25,000 Futures +$960
+1d ago $25,000 Futures +$600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $50,000 Futures +$1,600
+1d ago $10,000 Classic Markets +$765
+1d ago $10,000 Classic Markets +$146
+1d ago $50,000 Futures +$1,000
+1d ago $50,000 Futures +$1,000
+1d ago $25,000 Classic Markets +$246
 Payout record
 Live
 Daily Monthly
-Total in payouts $82,078,103 25,791 payouts
-Payouts in last month $1,716,493 1,087 payouts
+Total in payouts $82,078,818 25,798 payouts
+Payouts in last month $1,668,129 1,063 payouts
 Average payout time 14 hours
 Average payout amount $3,182
 Date Account size Market Amount
-13 hours ago Latest $50,000 Classic Markets +$358 $50,000 account
-13 hours ago $50,000 Classic Markets +$649 $50,000 account
-15 hours ago $5,000 Classic Markets +$101 $5,000 account
-15 hours ago $10,000 Classic Markets +$2,041 $10,000 account
-17 hours ago $10,000 Perpetual +$69 $10,000 account
-17 hours ago $10,000 Classic Markets +$102 $10,000 account
-18 hours ago $5,000 Perpetual +$102 $5,000 account
-19 hours ago $10,000 Classic Markets +$330 $10,000 account
+15 hours ago Latest $5,000 Perpetual +$103 $5,000 account
+15 hours ago $5,000 Perpetual +$102 $5,000 account
+17 hours ago $2,000 Perpetual +$135 $2,000 account
+1 day ago $10,000 Perpetual +$71 $10,000 account
+1 day ago $10,000 Perpetual +$101 $10,000 account
+1 day ago $10,000 Perpetual +$102 $10,000 account
+1 day ago $10,000 Perpetual +$101 $10,000 account
+1 day ago $50,000 Classic Markets +$358 $50,000 account
 Showing 1 to 8 of 30 payouts 1 / 4
 E8 is a SaaS educational simulation built for skills training, data collection, and analytical modeling. Enrollment fees purchase access to the simulation & assessment; earnings are discretionary, not guaranteed, amounts are not trading profits and contingent on E8's acceptance & licensing of your performance data. There is no live-capital, no deposits or margin risk. Hypothetical/simulated performance has inherent limitations and does not represent actual trading; results may differ materially in live market conditions.
 SimFi™ record payout holder

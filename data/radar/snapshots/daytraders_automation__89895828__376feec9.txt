@@ -72,7 +72,7 @@ Connect BookMap to Rithmic
 Connecting Sierra Chart to Rithmic
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
-Connecting ATAS to Rithmic
+Connecting MotiveWave to Rithmic
 On this page
 Instructions for Connecting to Rithmic:
 Key Features:

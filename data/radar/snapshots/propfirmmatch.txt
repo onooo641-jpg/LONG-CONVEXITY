@@ -76,11 +76,6 @@ AquaFunded
 4.4
 40% OFF
 MATCH
-E8
-E8 Markets
-4.8
-35% OFF
-MATCH
 To
 Top One Trader
 4.4
@@ -206,10 +201,10 @@ AquaFunded
 4.4
 40% OFF
 MATCH
-E8
-E8 Markets
-4.8
-35% OFF
+To
+Top One Trader
+4.4
+70% OFF
 MATCH
 See All Offers
 Firms Challenges Offers Reviews Perps Firms Trending
@@ -221,7 +216,7 @@ Favorite 0/5
 New
 All Firms
 Firms 27 results
-Data updated 1 min ago
+Data updated just now
 Firm
 Rank / Reviews
 Country / Years
@@ -232,9 +227,9 @@ Promo
 Actions
 Th
 The5ers
-101077
+101128
 4.7
-1470
+1471
 reviews
 United Kingdom, years in operation: 10 10+
 FX, Indices, Metals, Energy, Crypto, Stocks FX
@@ -249,9 +244,9 @@ MATCH
 Firm
 Aq
 AquaFunded
-17501
+17543
 4.4
-348
+347
 reviews
 Dubai (UAE), years in operation: 2 2
 FX, Indices, Metals, Crypto, Other Commodities FX
@@ -265,7 +260,7 @@ MATCH
 Firm
 E8
 E8 Markets
-39554
+39588
 4.8
 499
 reviews
@@ -277,15 +272,13 @@ Energy
 Crypto
 + 1
 $1.1M
-35% OFF
-MATCH
 Firm
 4
 FT
 FTMO
-44560
+44572
 4.5
-220
+221
 reviews
 Czechia, years in operation: 11 10+
 FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
@@ -300,9 +293,9 @@ Firm
 5
 To
 Top One Trader
-30519
+30521
 4.4
-241
+243
 reviews
 United States, years in operation: 3 3
 FX, Indices, Metals, Crypto FX
@@ -334,9 +327,9 @@ Firm
 7
 Mo
 Moneta Funded
-1583
+1592
 4.8
-139
+141
 reviews
 Dubai (UAE), years in operation: 1 1
 7
@@ -353,9 +346,9 @@ Firm
 8
 Ma
 Maven
-48720
+48793
 4.2
-807
+808
 reviews
 Dubai (UAE), years in operation: 4 4
 FX, Indices, Metals, Energy, Crypto, Other Commodities FX
@@ -373,7 +366,7 @@ WS
 WSFunded
 371
 3.9
-61
+62
 reviews
 Dubai (UAE), years in operation: 2 2
 FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
@@ -389,7 +382,7 @@ Firm
 10
 Fi
 Fintokei
-2386
+2388
 Less than
 20 reviews
 Czechia, years in operation: 3 3
@@ -408,7 +401,7 @@ Firm
 11
 Cr
 Crypto Fund Trader
-40326
+40386
 4.1
 115
 reviews
@@ -426,7 +419,7 @@ Firm
 12
 At
 Atmos Funded
-863
+865
 4.6
 59
 reviews
@@ -444,7 +437,7 @@ Firm
 13
 Au
 Audacity Capital
-6978
+6977
 4.1
 119
 reviews
@@ -497,7 +490,7 @@ Firm
 16
 Le
 Leveraged
-199
+200
 Less than
 20 reviews
 Saint Lucia, years in operation: 1 1
@@ -514,7 +507,7 @@ Firm
 17
 In
 Instant Funding
-9237
+9240
 4.0
 373
 reviews
@@ -532,7 +525,7 @@ Firm
 18
 Th
 The Trading Pit
-1665
+1666
 4.0
 49
 reviews
@@ -568,9 +561,9 @@ Firm
 20
 BE
 BEM Funding
-1991
+2009
 4.9
-40
+41
 reviews
 Dubai (UAE), years in operation: 2 2
 FX, Indices, Metals, Energy FX
@@ -584,9 +577,9 @@ Firm
 21
 Ho
 Hola Prime
-3225
+3224
 4.3
-214
+215
 reviews
 Hong Kong, years in operation: 2 2
 FX, Indices, Metals, Energy, Crypto FX
@@ -701,7 +694,7 @@ View All Firms
 PFM TV Watch live. Stay ahead
 Live trading, partner reviews, founder interviews, and practical trading education.
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-578 views • 3 days ago
+676 views • 4 days ago
 Watch Latest Video
 Partner Reviews
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review
@@ -758,7 +751,7 @@ Explore Partner Reviews
 Latest videos and updates
 All Interviews Educational Articles
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-3 days ago
+4 days ago
 The Best Crypto Prop Firm in 2026! | BrightFunded vs Breakout vs Crypto Fund Trader
 Prop Firm Education
 The Best Forex Prop Firm According to 10,000+ Real Trader Reviews
@@ -766,7 +759,7 @@ Prop Firm Education
 Explore all videos
 All Interviews Educational Articles
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-3 days ago
+4 days ago
 The Best Crypto Prop Firm in 2026! | BrightFunded vs Breakout vs Crypto Fund Trader
 Prop Firm Education
 The Best Forex Prop Firm According to 10,000+ Real Trader Reviews
@@ -824,7 +817,7 @@ Guest interview
 Watch & Learn
 Updated Dec 2, 2026
 84.1K Subscribers
-998 Videos
+1K Videos
 Trading Insights
 Live trading, interviews, and prop firm updates
 Subscribe
