@@ -36,3 +36,4 @@
 {"block_seen": 98234962, "chain": "polygon", "detect_ms": 7643, "hf": 0.9999703719490366, "n_ready": 98234967, "sim": null, "user": "0x140ceb9fe3cfeb79788ad9f2c76be0d4c8e22ad1", "ver": 2, "wall": 1796057934.5967376}
 {"block_seen": 98467288, "chain": "polygon", "detect_ms": 16972, "hf": 0.9990973531714885, "n_ready": 98467299, "sim": null, "user": "0x0ec4fa3b97542b786be2391f053632eb7f773537", "ver": 2, "wall": 1796406439.810667}
 {"block_seen": 98485661, "chain": "polygon", "detect_ms": 4964, "hf": 0.9995388995275829, "n_ready": 98485665, "sim": null, "user": "0x94eff9368da7a12e00b6c2f2e30f5e917bb57f29", "ver": 2, "wall": 1796433989.055189}
+{"block_seen": 98594258, "chain": "polygon", "detect_ms": 12349, "hf": 0.33014259148517944, "n_ready": 98594265, "sim": null, "user": "0x66757b5a38e0c07d36fc846658afc2ca00d775bd", "ver": 2, "wall": 1796596895.8203447}
