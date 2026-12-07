@@ -1,0 +1,10 @@
+#874: $/yr per account, strict fills, corrected model; cells are 2016-26 / HOLDOUT 2024-26
+
+strategy              fill bar                       Lucid               Topstep           IQ soft DLL           IQ hard DLL
+His original ($900)   allow              2,464 /   5,158       2,667 /   5,910         802 /   5,125         802 /   5,125    n=2178
+His original ($900)   certain_only       1,008 /   3,353         609 /   1,386      -1,174 /   1,619      -1,174 /   1,619    n=2178
+W                     allow             11,408 /  14,531      11,089 /  10,210      10,024 /  16,190         -65 /    -747    n=1874
+W                     certain_only       2,779 /   3,919       1,383 /   1,370       1,469 /   2,420      -4,979 /  -6,660    n=1874
+
+Decision His original ($900) (certain_only): FAIL: IQ >= $3,000 and above Lucid in every cell
+Decision W (certain_only): FAIL: IQ >= $3,000 and above Lucid in every cell

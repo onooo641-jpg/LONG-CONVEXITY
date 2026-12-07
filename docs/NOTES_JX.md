@@ -1922,3 +1922,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - `tradingview/ltf_sweep_strategy.pine:459-464` attaches the exit before the fill "so the stop and the target are live on the fill bar itself ... The research engine resolves both on the fill bar; this matches it." No `use_bar_magnifier`; `calc_on_every_tick=false`. TradingView therefore guesses the order inside the bar too.
 - `tradingview/README.md:201` calls same-bar entry+exit "routine, not a bug" (2 of 5 forward trades).
 - So his configs were chosen with the same optimistic fill-bar assumption. They are not proven best under the strict rule; the FILLBAR-B tick check (run 47852061943, still fetching) and a re-search under `certain_only` are the way to find out.
+- **2026-12-07 #874 IQ Capital (Jx: can it work?): FAIL.** Under the conservative fill-bar rule IQ pays less than Lucid for W ($1.5K/$2.4K at best) and the original (negative 2016–26). The $1,300 DLL equals W's risk. Not added to the plan.

@@ -49,3 +49,20 @@ answers.
 ```
 uv run python -m scripts.iq_friend_874_20261207 | tee docs/jx_runs/iq_friend_874_20261207.txt
 ```
+
+## Result (2026-12-07, `docs/jx_runs/iq_friend_874_20261207.txt`, re-run identical; ledger IQ874)
+| Strategy | Fill bar | Lucid | Topstep | IQ soft DLL | IQ hard DLL |
+|---|---|---|---|---|---|
+| Original $900 | allow | 2,464 / 5,158 | 2,667 / 5,910 | 802 / 5,125 | 802 / 5,125 |
+| Original $900 | certain_only | 1,008 / 3,353 | 609 / 1,386 | −1,174 / 1,619 | −1,174 / 1,619 |
+| W $1,300 | allow | 11,408 / 14,531 | 11,089 / 10,210 | 10,024 / 16,190 | −65 / −747 |
+| W $1,300 | certain_only | 2,779 / 3,919 | 1,383 / 1,370 | 1,469 / 2,420 | −4,979 / −6,660 |
+
+$/yr per account, 2016–26 / HOLDOUT.
+
+**Decision: FAIL for both.**
+- Under `certain_only`, IQ is below $3,000 and below Lucid in every cell.
+- IQ's $1,300 DLL equals W's risk, so a full stop plus slippage breaks it. If that ends the account (hard reading), W
+  loses money even on the optimistic engine. The rulebook's real rule (2nd violation ends it) lies between the two readings.
+- Re-check only if FILLBAR-B puts W near the `allow` figures. Even then IQ is no better than Lucid, and it adds the
+  compliance unknowns (own-bot 7.8, rolling ban Q24, 15-second rule).
