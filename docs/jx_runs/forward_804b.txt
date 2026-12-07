@@ -255,3 +255,4 @@ Traceback (most recent call last):
   File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/internals/blocks.py", line 468, in coerce_to_target_dtype
     raise TypeError(f"Invalid value '{other}' for dtype '{self.values.dtype}'")
 TypeError: Invalid value '2026-12-01' for dtype 'float64'
+#804b forward log 2026-12-07: new filings 1; open 1; closed 0; skipped 3
