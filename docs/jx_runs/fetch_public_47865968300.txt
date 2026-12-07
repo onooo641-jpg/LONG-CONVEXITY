@@ -1,0 +1,4 @@
+=== ufillbar_s
+  ufillbar: 219 ambiguous trades, 1284 minutes, 256 hour files
+  ufillbar: 0/256 hours, ticks kept 1500, missing 0
+  ufillbar: 100/256 hours, ticks kept 31909, missing 79
