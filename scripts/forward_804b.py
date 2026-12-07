@@ -51,6 +51,8 @@ def doc_snips(cik, adsh, fn):
 def main():
     LOG.parent.mkdir(parents=True, exist_ok=True)
     log = pd.read_csv(LOG, dtype={"adsh": str}) if LOG.exists() else pd.DataFrame(columns=COLS)
+    for c in ("name", "ticker", "file_date", "kind", "entry_day", "status", "final_day"):
+        log[c] = log[c].astype(object)   # empty text columns load as float64; pandas 3 refuses to put a date string there
     st, tick = FU._sec("https://www.sec.gov/files/company_tickers.json")
     cik2t = {int(v["cik_str"]): v["ticker"] for v in tick.values()} if isinstance(tick, dict) else {}
     today = pd.Timestamp.now(tz="UTC").normalize().tz_localize(None)

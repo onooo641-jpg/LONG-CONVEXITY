@@ -763,7 +763,14 @@ def authenticate_or_journal(broker, journal, tries: int = 3, wait_s: float = 30.
                 journal.write("startup_recovered", attempt=attempt)
             return True
         except Exception as exc:  # noqa: BLE001
-            journal.write("startup_failed", attempt=attempt, of=tries, error=str(exc)[:300],
+            msg = str(exc)
+            if "inactive" in msg.lower() and "subscription" in msg.lower():
+                # 4 Dec 2026: CrossTrade answered 401 "account is inactive" after the trial ended; retrying cannot help
+                journal.write("startup_failed", attempt=attempt, of=tries, error=msg[:300],
+                              why="CrossTrade subscription inactive (trial ended): renew it at crosstrade.io; "
+                                  "NinjaTrader and the network are fine")
+                return False
+            journal.write("startup_failed", attempt=attempt, of=tries, error=msg[:300],
                           why="broker login failed: is NinjaTrader open with the CrossTrade add-on running, "
                               "and is the network up?")
             if attempt < tries:

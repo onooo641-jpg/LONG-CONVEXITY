@@ -5,6 +5,55 @@ Earlier non-prop entries (before 2026-11-21) are in `docs/NOTES_JX.md`; the liqu
 verdict sections ("Liquidation test #100: verdict", "Liquidation shadow test: …") stay there as registered.
 New non-prop write-ups start below.
 
+## Radar week 3 (2026-12-05, written 2026-12-07)
+
+**Runs:**
+- Daily radar runs succeeded on 3, 4, 5 and 6 Dec. No scanner bug needed fixing.
+- **Mechanical fixes this week, outside the radar:**
+  - `scripts/forward_804b.py` crashed on every run since 1 Dec: empty text columns load as float in pandas 3. Fixed,
+    so the SEER Dutch tender now gets its entry.
+  - The live bot's startup message: CrossTrade's "account inactive" now reads as an expired subscription, not as a
+    NinjaTrader or network problem.
+
+**Counts (2026-12-06 run):**
+- 1,206 reward pools, 670 Merkl campaigns, 60 governance hits;
+- 1,888 of 1,936 pages fetched;
+- 73 candidates ranked, 17 with all five filter parts verified (week 2: 86 / 16);
+- near-miss table 26,013 rows (cumulative).
+
+**Top by reward APR on competing capital** (all stablecoin, Malaysia unverified-onchain):
+- Morpho USD3l/USDC 20.0% (new, F1/F2 unverified);
+- Stake DAO PYUSD-crvUSD 18.0% (fails F2);
+- Mento AUSD-USDM 17.2% and Morpho SARGT 17.0% (both fail F1/F2).
+- Everything else is ≤ 11%.
+
+**Test queue** (addendum 3, 90-day realised):
+- Ember USDC 15.96%: already FAIL in #588.
+- Bluefin USDSUI-USDC 14.27%: already tested in #203.
+- Morpho BITMXN 8.93%: below the 12% bar.
+- **No new test.**
+
+**Prop-firm page diffs:**
+- **Topstep LFA page (5 Dec):** sentences reordered only. "20% available at Live activation, rest unlocks in 25% steps"
+  is the same rule as before. No re-pricing.
+- **TopstepX API (5 Dec, new text):** an API bot session has its own market-data stream next to the browser. A second
+  API-key session for the same user takes over MarketHub.
+  - Our bridge reads bars over REST (`History/retrieveBars`), not MarketHub, so this does not affect it.
+  - Note for go-live: still run one bot process per Topstep user.
+- **TopstepX devices (5 Dec):** a second device no longer logs out the first. Its market data pauses instead, and
+  orders on the paused device are blocked, except closing.
+- **Topstep trade copier (4 Dec):** now also allowed on Challenge accounts. Labs drop size is now based on accounts that
+  took a payout (3 Dec).
+- **Topstep terms (1 Dec):** "Challenge Account" now also covers other evaluation-challenge programmes. Wording only.
+- **Lucid:** only "updated N weeks ago" stamps changed. The home page returns 403 to the radar (not worked around).
+
+**Promos:**
+- Topstep's referral code gives 50% off until **7 Dec** (today; standard 15%).
+- FFN 70% off with NEXUS. #849 B also needs a no-activation-fee promo at the same time, which is not on the page, so
+  it stays closed.
+
+**Flag to Jx: none.**
+
 ## Radar week 2 (2026-11-28)
 **Runs:** every radar run of the week succeeded (scheduled daily plus push-triggered; the scheduled ones fire around 11:00 UTC,
 not 02:41, because of GitHub's queue). No scanner bug needed fixing. The one code fix of the week (N13 empty-log key concat) was

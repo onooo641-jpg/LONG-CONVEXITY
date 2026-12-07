@@ -122,7 +122,8 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
                        "news event' is prohibited; 10 micros is the Challenge maximum and NY trades can be open at news."),
         "hold_time_microscalping_hft": ("ok", TS + "10305426", "SIM-fill abuse rules target seconds-long scalping."),
         "copy_trading_limits": ("ok", TS + "10296582", "Own accounts."),
-        "device_ip_vps": ("ok", TS + "8284116", "Own device required for API bots; Jx's PC."),
+        "device_ip_vps": ("ok", TS + "8284116", "Own device required for API bots; Jx's PC. 5 Dec 2026: one API market-data "
+                                                "stream per user (bridge uses REST bars); a 2nd device pauses data, does not log out."),
         "stacking_gambling_rolling": ("risk", TS + "10305426",
             "'Account Stacking: repeatedly trading aggressively, hitting the MLL in one account, then switching to another "
             "account and repeating ... run high-risk attempts until a large win occurs.' #853 risks ~70% of the floor per "

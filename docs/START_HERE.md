@@ -102,7 +102,9 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
 1. **Decide on switching the bot to W.** Start with one account and watch the forward log against the backtest.
 2. **Send the support emails** in [`SEND_THESE_MESSAGES.md`](SEND_THESE_MESSAGES.md) (Topstep, Lucid, Finotive, IQ
    Capital). The Uniswap Labs one (section 7) can wait for #820c.
-3. **Keep NinjaTrader and CrossTrade open** for the nightly practice run, and send the last lines of the PC log.
+3. **CrossTrade's free trial ended (4 Dec).** The nightly practice run now fails with "account inactive". Renewing
+   costs $49/month and is only needed for Lucid. Decide whether to renew now (to keep testing) or when Lucid goes live.
+   NinjaTrader and the PC were fine.
 
 **Going live:** [`HANDOFF_GO_LIVE_CROSSTRADE.md`](HANDOFF_GO_LIVE_CROSSTRADE.md), `GO_LIVE.md`, `bridge/README.md`.
 
