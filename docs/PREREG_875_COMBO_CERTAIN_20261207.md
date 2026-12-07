@@ -60,3 +60,9 @@ There is **no PASS from history.** A survivor becomes a candidate only. It goes 
 - GitHub Actions `combo868.yml` (search=875) or locally, results in `data/combo875/`.
 - Merge: `uv run python -m scripts.friend_combo_875_20261207 | tee docs/jx_runs/friend_combo_875_20261207.txt`.
 - Re-run once and confirm identical.
+
+## Addendum A (2026-12-07 19:00 UTC, mechanical, before any result)
+- **Script:** `scripts/friend_combo_875_20261203.py`. The date suffix matches the `combo868.yml` workflow's module pattern.
+  The merge output is still `docs/jx_runs/friend_combo_875_20261207.txt`.
+- **"His original" in Step 2:** the better of his original's EARLY at $900 and at $1,300, per firm (the stricter reading).
+- **Trigger met:** FILLBAR-B kept W withdrawn (18:40 UTC), so the search runs.
