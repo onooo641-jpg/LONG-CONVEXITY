@@ -50,7 +50,7 @@ def main(argv=None):
     mins = sorted(m.minute.unique())
     print(f"FILLBAR-B Databento: {len(m)} ambiguous trades, {len(mins)} distinct fill minutes")
     costs = {}
-    for schema in ("trades", "ohlcv-1s"):
+    for schema in (("trades", "ohlcv-1s") if a.mode == "quote" else ("trades",)):
         c = 0.0
         for t in mins:
             c += client.metadata.get_cost(dataset=DATASET, symbols=[SYMBOL], stype_in=STYPE_IN, schema=schema,
