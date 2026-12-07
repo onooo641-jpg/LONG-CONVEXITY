@@ -1,0 +1,51 @@
+# PREREG FILLBAR-B (2026-12-07): settle the fill-bar order with free tick data
+
+## Question
+FILLBAR left a wide band for W: fill-bar targets allowed (Lucid $11.4K/yr) vs only when certain ($2.8K/yr). For each
+ambiguous trade (entry and target inside the same 1-minute bar, bar opened on the far side of the entry), did price
+reach the entry BEFORE the target within that minute? Where in the band is W really?
+
+## Data
+- **Trades:** W and his original at $1,300, corrected AUDITW model, strict fills, `fill_bar_target="allow"`. Ambiguous =
+  exit in the fill bar with a target exit AND the fill bar opened on the far side of the entry (exactly the trades
+  `certain_only` changes). Listed by `scripts/fillbar_b_list_20261207.py` → `data/public/fillbar_b_minutes.csv`.
+- **Ticks:** Dukascopy `USATECHIDXUSD` (Nasdaq-100 CFD, free, public datafeed, bid/ask ticks), the hourly file of
+  each ambiguous minute plus the hour before, fetched by GitHub Actions (job `ufillbar`, paced, no key). Mid = (bid+ask)/2.
+- NQ futures and the Nasdaq-100 CFD are arbitrage-linked; inside one minute the CFD's path is used as a stand-in for
+  NQ's path after removing the level difference (basis).
+
+## When each input is known
+Only the order of prices inside the already-chosen fill minute is read; no trade is selected or changed by anything
+after its own exit. Trades are taken exactly as the engine produced them.
+
+## Exact rule
+1. **Basis** per trade = median over the 5 minutes before the fill minute of (NQ 1-minute close − CFD mid at that
+   minute's last tick). CFD levels: entry_c = entry − basis, target_c = target − basis.
+2. **Mapping check (per trade):** the CFD minute range must be within 0.5–2.0 × the NQ bar range and the CFD minute
+   close−open must have the same sign as NQ's (or both |·| < 1 point). Otherwise the trade is UNRESOLVED.
+3. **Primary verdict (strict, like the engine):** long: TARGET-AFTER-FILL if the first CFD tick ≤ entry_c − 0.25 occurs
+   before a later tick ≥ target_c + 0.25 within the minute; FILL-AFTER-TARGET otherwise (including when the target
+   level is only reached before the fill). Short mirrored. If the CFD never reaches entry_c − 0.25 or target_c + 0.25
+   inside the minute (basis noise), UNRESOLVED.
+4. **Secondary (basis-free) check, reported:** long: time of the minute's lowest CFD tick < time of its highest tick
+   (short mirrored). Agreement with the primary verdict is reported.
+5. **Re-scored book:** each ambiguous trade takes its `allow` result if TARGET-AFTER-FILL, else its `certain_only`
+   result. UNRESOLVED trades take the `certain_only` result (pessimistic). Non-ambiguous trades are identical in both.
+   Prop $/yr evaluated exactly as AUDITW (FIRMS_COST, FX 1.5%).
+
+## Validity gate (else INCONCLUSIVE)
+- ≥ 80% of ambiguous trades resolved, AND
+- secondary check agrees with the primary verdict on ≥ 80% of resolved trades.
+
+## Decision (fixed now)
+- **W reinstated** if the re-scored strict figures are ≥ $3,000/yr on both firms in 2016–26 and HOLDOUT AND ≥ 1.20 ×
+  his original re-scored the same way.
+- **W stays withdrawn** otherwise.
+- Reported either way: share TARGET-AFTER-FILL; re-scored figures; the SELBIAS haircut applied on top.
+
+Commands:
+```
+uv run python -m scripts.fillbar_b_list_20261207          # ambiguous minutes -> data/public/fillbar_b_minutes.csv
+# GitHub Actions job ufillbar -> data/public/fillbar_b_ticks.parquet
+uv run python -m scripts.fillbar_b_20261207 | tee docs/jx_runs/fillbar_b_20261207.txt
+```
