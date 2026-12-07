@@ -1,0 +1,11 @@
+SELBIAS: 1000 #868 settings (pre-AUDITW model, $/yr, one account)
+
+1. Spearman(rank score 2016-23, HOLDOUT 2024-26) = 0.521, p = 5.9e-61
+2. median HOLDOUT (min over firms): all $9,195 | top 5% $14,272 | top 1% $14,362
+3. W: rank by score 3 of 1000; HOLDOUT $19,185; percentile among all 99%, among top 5% 94%
+4. Selection haircut per firm (1 - top-5% median HOLDOUT / W's HOLDOUT), applied to W's corrected strict HOLDOUT:
+   Lucid    W $19,680, top-5% median $15,419, haircut 22% -> expected $11,385/yr (his original at $1,300: $9,583)
+   Topstep  W $19,185, top-5% median $14,362, haircut 25% -> expected $7,643/yr (his original at $1,300: $5,349)
+
+Pass (ranking on 2016-23 carries information): YES
+Decision: W stays; plan on the haircut figures

@@ -33,3 +33,12 @@ Both: Spearman > 0 with p < 0.01, and median H of the top 5% > median H of all 1
 - If the ranking carries no information, planning figures use the top-5% median, not W's own.
 
 Command: `uv run python -m scripts.selbias_20261207 | tee docs/jx_runs/selbias_20261207.txt`
+
+## Result (2026-12-07): PASS; W stays, plan on the haircut figures
+- **Ranking on 2016–23 does predict 2024–26:** Spearman 0.52 (p ≈ 6e-61). Median 2024–26 result: all 1,000 settings
+  $9,195/yr; top 5% $14,272; top 1% $14,362 (min over firms, pre-AUDITW model).
+- **W was lucky within the top group:** rank 3 of 1,000 by 2016–23, but its 2024–26 result is at the 94th percentile of the
+  top 5%. Haircut: 22% (Lucid), 25% (Topstep).
+- **Expected figures for a setting picked this way (corrected strict HOLDOUT × (1 − haircut)):** Lucid **$11,385/yr**,
+  Topstep **$7,643/yr**. Both stay above his original at $1,300 ($9,583 / $5,349), so no flag.
+- Output: `docs/jx_runs/selbias_20261207.txt` (re-run identical).
