@@ -1,0 +1,13 @@
+#820c UniswapX quoter on simulated swaps (Arbitrum) - 2026-12-07 10:42:46 UTC
+RFQ-won filled orders with a budget quote: 1; quote latency p95 71.3 ms
+   margin  1 bps: wins 1 (100.0%); simulated 1 (coverage 100%); mean +1.93 / median +1.93 / trimmed5% +1.93 bps, 100% positive; shadow $ +0
+   margin  3 bps: wins 0 (0.0%); simulated 0 (coverage 0%); no simulated wins; shadow $ +0
+   margin  5 bps: wins 0 (0.0%); simulated 0 (coverage 0%); no simulated wins; shadow $ +0
+   margin 10 bps: wins 0 (0.0%); simulated 0 (coverage 0%); no simulated wins; shadow $ +0
+Creation-time simulations by source (diagnostic, not judged):
+   kyber     simulated OK 1/1; quote API vs its simulation: median +0.0 bps, p90 +0.0 bps
+   paraswap  simulated OK 1/1; quote API vs its simulation: median -1.5 bps, p90 -1.5 bps
+   openocean simulated OK 1/1; quote API vs its simulation: median +2.0 bps, p90 +2.0 bps
+   odos      simulated OK 0/1; no gaps
+Quoting from creation-time simulations instead (not judged), 3 bps: wins 1 (100.0%); mean +3.67 / median +3.67 bps; shadow $ +0
+VERDICT not final (1 < 150 orders)
