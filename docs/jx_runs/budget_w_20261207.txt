@@ -1,0 +1,11 @@
+Start-up cash for ONE account: deepest cumulative cash position per monthly start, 118 starts 2016-01..2025-10
+(corrected model C1-C5: closed-bar stop, tick rounding, direct sizing, platform fee; strict fills)
+
+W                    Lucid    enough for: $850 99%, $1,300 100%, $2,000 100%, $3,000 100%, $4,000 100%, $5,000 100%
+                              deepest: median $-259, 90th pct $-606, worst $-1,034 | 2023-25 starts (34): median $-130, worst $-598 | days to first payout: median 76
+W                    Topstep  enough for: $850 77%, $1,300 93%, $2,000 100%, $3,000 100%, $4,000 100%, $5,000 100%
+                              deepest: median $-530, 90th pct $-1,159, worst $-1,675 | 2023-25 starts (34): median $-286, worst $-1,060 | days to first payout: median 88
+His original ($900)  Lucid    enough for: $850 35%, $1,300 48%, $2,000 64%, $3,000 81%, $4,000 92%, $5,000 97%
+                              deepest: median $-1,341, 90th pct $-3,650, worst $-5,274 | 2023-25 starts (34): median $-617, worst $-1,835 | days to first payout: median 164
+His original ($900)  Topstep  enough for: $850 33%, $1,300 50%, $2,000 67%, $3,000 87%, $4,000 98%, $5,000 100%
+                              deepest: median $-1,295, 90th pct $-3,166, worst $-4,254 | 2023-25 starts (34): median $-636, worst $-1,658 | days to first payout: median 150
