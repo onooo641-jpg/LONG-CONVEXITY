@@ -1,0 +1,6 @@
+data/uniswapx_shadow2 without None n=94 mean +30.86 median +4.46 pos 88.3% max +302.1
+data/uniswapx_shadow2 without openocean n=94 mean +1.66 median +2.68 pos 77.7% max +9.1
+openocean vs best other at qpost (bps): median +5.7, p90 +126.3, max +293.9, n=132
+data/uniswapx_shadow without None n=91 mean +6.56 median +3.05 pos 87.9% max +168.2
+data/uniswapx_shadow without openocean n=91 mean -42.09 median +3.00 pos 85.7% max +8.8
+openocean vs best other at qpost (bps): median +0.0, p90 +59.8, max +2974.3, n=171

@@ -1,4 +1,4 @@
-# START HERE: what matters (updated 2026-12-03)
+# START HERE: what matters (updated 2026-12-07)
 
 Three things matter. Everything else (small open items, every prop firm checked, every failed idea) is on
 [`OTHER_RESULTS.md`](OTHER_RESULTS.md). Daily summaries: [`docs/updates/`](updates/).
@@ -6,7 +6,7 @@ Three things matter. Everything else (small open items, every prop firm checked,
 | # | Thing | Status in one line |
 |---|---|---|
 | 1 | **The friend's NQ strategy on prop firms** (Topstep, Lucid) | Works in backtest; the bot is built. **W** is its best setting. 3,000 more settings found nothing clearly better. |
-| 2 | **#820 UniswapX quoter** | Shadow test (no money) passed: **GO**. A second window (#820b) is running to confirm. |
+| 2 | **#820 UniswapX quoter** | **On HOLD (7 Dec).** Two shadow windows passed, but the profit relies on one quote source (OpenOcean). Without it: about break-even. #820c now tests real simulated swaps. |
 | 3 | **Wick bids (#522)** | Backtest ~$9.8K/yr on $15K, but decaying and fails in crashes. Forward paper test only, no money. |
 
 ---
@@ -101,41 +101,44 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
 ### What only Jx can do
 1. **Decide on switching the bot to W.** Start with one account and watch the forward log against the backtest.
 2. **Send the support emails** in [`SEND_THESE_MESSAGES.md`](SEND_THESE_MESSAGES.md) (Topstep, Lucid, Finotive, IQ
-   Capital).
+   Capital). The Uniswap Labs one (section 7) can wait for #820c.
 3. **Keep NinjaTrader and CrossTrade open** for the nightly practice run, and send the last lines of the PC log.
 
 **Going live:** [`HANDOFF_GO_LIVE_CROSSTRADE.md`](HANDOFF_GO_LIVE_CROSSTRADE.md), `GO_LIVE.md`, `bridge/README.md`.
 
 ---
 
-## 2. #820 UniswapX quoter (approval-gated, no capital at risk in the test)
+## 2. #820 UniswapX quoter (on HOLD; approval-gated; no money in any test)
 **What it is:**
 - On UniswapX (Arbitrum), approved "quoters" offer prices for users' swaps.
 - If our quote wins, we fill the swap by buying the tokens on a public DEX route in the same transaction. We keep the
   difference.
 - Uniswap Labs must approve each quoter.
 
-**Shadow test (#820, 205 orders, no money):** at a 3 bps margin our quote would have won 44% of orders.
+**Shadow tests (no money), 3 bps margin:**
+| Window | Orders | Win share | Mean per win | Median | Shadow $ | Without OpenOcean: mean / $ |
+|---|---|---|---|---|---|---|
+| #820 (1–3 Dec) | 205 | 44% | +6.6 bps | +3.1 bps | +$398 | **−42 bps / −$856** |
+| #820b (3–4 Dec) | 162 | 58% | +30.9 bps | +4.5 bps | +$1,648 | **+1.7 bps / +$56** |
 
-| Measure | Result |
-|---|---|
-| Mean profit per win | +6.6 bps |
-| Median profit per win | +3.1 bps |
-| Wins that made money | 88% |
-| Speed (95th percentile) | 276 ms, inside the 350 ms limit |
-
-- **Caveat:** the result flipped late; it was −0.9 bps at 126 orders.
-- **Shadow profit:** about $398 in about 50 h. Shadow dollars only; it does not scale linearly.
+**Why HOLD (audit, 7 Dec):**
+- Both windows passed their pre-registered rule.
+- But every big win (+50 to +300 bps) comes from OpenOcean's quote API, which is often far above KyberSwap and ParaSwap
+  (once by +2,974 bps).
+- A quote API is not a trade, so we don't know if those prices were real.
+- Odos returned errors on every call in both windows.
+- **What holds up:** the typical (median) win is about +3 bps in both windows, with or without OpenOcean. That is
+  about $1 on a $3K order, before the quoter's own costs.
 
 **Now:**
-- **#820b**, a fresh 150-order confirmation window, is running on GitHub Actions (`data/uniswapx_shadow2`). Same rule.
-  If it fails, stage 1 stops.
-- **Stage 1 plan:** [`PLAN_820_STAGE1_QUOTER_20261203.md`](PLAN_820_STAGE1_QUOTER_20261203.md).
-  - Jx sends six questions to quoters@uniswap.org (section 7 of `SEND_THESE_MESSAGES.md`).
-  - No money until they answer.
+- **#820c** simulates each source's actual swap transaction on Arbitrum (no money, nothing sent) and scores those.
+  - Pass rule: [`PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md`](PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md).
+  - Pass → back to GO. Fail → #820 stops.
+- **Stage 1 plan** (only after a #820c pass): [`PLAN_820_STAGE1_QUOTER_20261203.md`](PLAN_820_STAGE1_QUOTER_20261203.md).
+  - Jx's email to quoters@uniswap.org (section 7 of `SEND_THESE_MESSAGES.md`) can wait for #820c.
 
 **Files:** [`PREREG_820_UNISWAPX_SHADOW_20261201.md`](PREREG_820_UNISWAPX_SHADOW_20261201.md),
-[`PREREG_820B_UNISWAPX_SHADOW_CONFIRM_20261203.md`](PREREG_820B_UNISWAPX_SHADOW_CONFIRM_20261203.md),
+[`PREREG_820B_UNISWAPX_SHADOW_CONFIRM_20261203.md`](PREREG_820B_UNISWAPX_SHADOW_CONFIRM_20261203.md) (audit in its result),
 `HANDOFF_UNISWAPX_QUOTER.md`, tool `tools/uniswapx_shadow.py`.
 
 ---
@@ -154,8 +157,8 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
 | Trend | **Decaying.** Fewer and shallower wicks since 2025 (#800) |
 | Regulator | Hyperliquid is on the Securities Commission Malaysia Investor Alert List |
 
-**Forward paper test:** 1 Dec 2026 to 26 Jan 2027, `tools/wick529/executor.py --rules 522` (dry run). After 3 days:
-537 resting bids, **0 fills**. No money unless the forward test is clearly positive and Jx approves.
+**Forward paper test:** 1 Dec 2026 to 26 Jan 2027, `tools/wick529/executor.py --rules 522` (dry run). After 7 days (to 7 Dec):
+1,253 resting bids, **0 fills**. No money unless the forward test is clearly positive and Jx approves.
 
 **Files:** [`PREREG_529_EXECUTOR_20261201.md`](PREREG_529_EXECUTOR_20261201.md),
 [`PREREG_522_REGIME_20261201.md`](PREREG_522_REGIME_20261201.md), `HANDOFF_529_GO_LIVE.md`, journal

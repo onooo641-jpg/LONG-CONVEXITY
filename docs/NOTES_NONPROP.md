@@ -1004,3 +1004,17 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   - Real competition response and admission are unknown.
 - **Next (needs Jx):** stage 1 is the application to quote on UniswapX. Before it, a written question list (terms,
   KYC, Malaysia access, executor requirements), per the rules gate.
+
+## 2026-12-07: #820b confirms on paper; the audit puts #820 on HOLD
+- **#820b result:** 162 orders; at 3 bps: 58% wins, mean +30.86 bps, median +4.46, p95 291 ms. CONFIRM passes as
+  pre-registered.
+- **Audit:**
+  - Every win above +50 bps takes its post-fill price from OpenOcean's quote API.
+  - OpenOcean sits far above KyberSwap and ParaSwap: p90 +126 bps, and once +2,974 bps.
+  - Without OpenOcean: #820b mean +1.66 bps ($56); #820 mean −42 bps (−$856), with one −2,407 bps loss.
+  - The median of about +3 bps is robust in both windows.
+  - Odos returned HTTP 530 on 100% of calls in both windows.
+- **Verdict:** #820 is on **HOLD**. Next: #820c (`docs/PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md`) scores simulated
+  swaps (`eth_call` with state overrides) instead of quotes.
+- **Records:** ledger UNI820B / UNI820AUD; CANDIDATES 820b.
+- **Wick bids (#522) dry run:** 7 days, 1,253 resting bids, 0 fills.
