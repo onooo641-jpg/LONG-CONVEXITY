@@ -1,2 +1,1 @@
-# FILLBAR-B: Dukascopy Nasdaq-100 CFD ticks for the ambiguous fill minutes
-ufillbar
+ufillbar_s

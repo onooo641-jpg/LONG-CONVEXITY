@@ -49,3 +49,30 @@ uv run python -m scripts.fillbar_b_list_20261207          # ambiguous minutes ->
 # GitHub Actions job ufillbar -> data/public/fillbar_b_ticks.parquet
 uv run python -m scripts.fillbar_b_20261207 | tee docs/jx_runs/fillbar_b_20261207.txt
 ```
+
+## Addendum A (2026-12-07 ~16:25 UTC, before any tick data is seen): pilot on a 25% sample, kill-only
+**Why.** The full fetch (run 47852061943, 1,566 hour files) has been running over an hour. A pilot gives an early read.
+
+**Sample.** A random 25% of the ambiguous trades per model, `random_state=1`: W 183, original 36, 256 hour files.
+- Job `ufillbar_s` → `data/public/fillbar_b_ticks_pilot.parquet`.
+- Same UA, pacing and back-off as the full job.
+
+**Method.**
+- Verdicts use the same `verdicts()` as the full test.
+- Each unsampled or unresolved ambiguous trade is given TAF with probability p, where p is the sample's TAF share among
+  resolved trades.
+- 20 draws, seed 1. Each draw is re-scored and evaluated as in the full test.
+
+**Report.** Median and min–max of W's and the original's $/yr per firm and window, plus the sample TAF share with a
+95% Wilson interval.
+
+**Kill-only rule.** The pilot can only stop W early:
+- if the upper 95% TAF bound, applied to every ambiguous trade, leaves W below $3,000/yr in any firm/window cell, the
+  pilot declares "W stays withdrawn";
+- otherwise the result is "no early decision", and the full test decides.
+
+The pilot can never reinstate W. The full-test rules above are unchanged.
+
+```
+uv run python -m scripts.fillbar_b_pilot_20261207 | tee docs/jx_runs/fillbar_b_pilot_20261207.txt
+```

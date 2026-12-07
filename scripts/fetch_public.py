@@ -2912,7 +2912,7 @@ def job_upumpgt():
 JOBS["upumpgt"] = job_upumpgt
 
 
-def job_ufillbar():
+def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
     """FILLBAR-B (docs/PREREG_FILLBAR_B_20261207.md): Dukascopy USATECHIDXUSD (Nasdaq-100 CFD) ticks for the ambiguous
     fill minutes in data/public/fillbar_b_minutes.csv, plus the 5 minutes before each (basis). Sequential and paced;
     on HTTP 429 it waits and retries a few times, then records the hour as missing. Output keeps only the needed minutes:
@@ -2920,6 +2920,8 @@ def job_ufillbar():
     import lzma
     import struct
     m = pd.read_csv(OUT / "fillbar_b_minutes.csv", parse_dates=["minute"])
+    if sample:   # FILLBAR-B pilot (addendum A): random share of trades per model, seed 1
+        m = pd.concat([g.sample(frac=sample, random_state=1) for _, g in m.groupby("model")])
     want = set()
     for t in m["minute"]:
         t = pd.Timestamp(t).tz_convert("UTC") if pd.Timestamp(t).tzinfo else pd.Timestamp(t, tz="UTC")
@@ -2965,10 +2967,11 @@ def job_ufillbar():
             print(f"  ufillbar: {n}/{len(hours)} hours, ticks kept {len(rows)}, missing {len(missing)}", flush=True)
     df = pd.DataFrame(rows, columns=["minute", "ms", "ask_raw", "bid_raw"])
     print(f"  ufillbar: done; ticks kept {len(df)}, hours missing {len(missing)}: {missing[:10]}", flush=True)
-    df.to_parquet(OUT / "fillbar_b_ticks.parquet")
+    df.to_parquet(OUT / out)
 
 
 JOBS["ufillbar"] = job_ufillbar
+JOBS["ufillbar_s"] = lambda: job_ufillbar(sample=0.25, out="fillbar_b_ticks_pilot.parquet")
 
 
 def main(argv):
