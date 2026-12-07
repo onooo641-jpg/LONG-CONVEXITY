@@ -2939,7 +2939,9 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
         rows = [tuple(x) for x in pd.read_parquet(OUT / out)[["minute", "ms", "ask_raw", "bid_raw"]].itertuples(index=False)]
     todo = [h for h in hours if h.isoformat() not in done]
     print(f"  ufillbar: {len(hours) - len(todo)} hours already done, {len(todo)} to fetch", flush=True)
-    t_start, deadline = time.time(), float(os.environ.get("UFILLBAR_DEADLINE_S", 150 * 60))
+    t_start, deadline = time.time(), float(os.environ.get("UFILLBAR_DEADLINE_S", 40 * 60))
+
+    codes = {}
 
     def save():
         pd.DataFrame(rows, columns=["minute", "ms", "ask_raw", "bid_raw"]).to_parquet(OUT / out)
@@ -2960,13 +2962,15 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
                 break
             except urllib.error.HTTPError as e:
                 st = e.code
+                codes[e.code] = codes.get(e.code, 0) + 1
                 if e.code == 429:
                     time.sleep(30 * (attempt + 1))
                     continue
                 break
-            except Exception:  # noqa: BLE001
+            except Exception as e:  # noqa: BLE001
+                codes[type(e).__name__] = codes.get(type(e).__name__, 0) + 1
                 time.sleep(5)
-        time.sleep(0.4)
+        time.sleep(1.0)
         if st != 200 or not raw:
             missing.append((h.isoformat(), st))
             if st == 404:
@@ -2984,13 +2988,13 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
             if mn in want:
                 rows.append((mn, ms % 60000, ask, bid))
         done.add(h.isoformat())
-        if n % 25 == 0:
+        if n % 10 == 0:
             save()
             print(f"  ufillbar: {n}/{len(todo)} hours ({time.time() - t_start:.0f}s), ticks kept {len(rows)}, "
-                  f"missing {len(missing)}", flush=True)
+                  f"missing {len(missing)}, errors {codes}", flush=True)
     save()
     print(f"  ufillbar: {len(done)}/{len(hours)} hours done; ticks kept {len(rows)}, missing this run {len(missing)}: "
-          f"{missing[:10]}", flush=True)
+          f"{missing[:10]}; errors {codes}; {time.time() - t_start:.0f}s", flush=True)
 
 
 JOBS["ufillbar"] = job_ufillbar
