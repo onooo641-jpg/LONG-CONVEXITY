@@ -1,0 +1,4 @@
+old 1872 net 250621 win% 76.9 avg loss -1343 avg win 578
+  by window {'SEARCH': 18699, 'VALIDATE': 142249, 'HOLDOUT': 89673}
+C2 1874 net 277451 win% 77.3 avg loss -1343 avg win 587
+  by window {'SEARCH': 32038, 'VALIDATE': 153729, 'HOLDOUT': 91684}

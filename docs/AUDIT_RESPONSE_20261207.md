@@ -23,8 +23,11 @@ Each finding was checked against the code and data. Corrected figures come from 
 - **Each correction's effect on W (strict, 2016–26):**
   - The look-ahead fix (C1) changed **no W trade result**. It moved the stop on 0.3% of orders (2 of 707 in 2024–26),
     both 10:00 ET bars, and neither changed the outcome.
-  - Tick rounding (C2) and direct sizing (C3): +12% on Lucid, +16% on Topstep. Path effects in the prop rules make
-    small trade changes move results by a few %.
+  - Tick rounding (C2) and direct sizing (C3): +12% on Lucid, +16% on Topstep. Almost all of it is C2. The bot buys at
+    or below the gap midpoint and sells at or above it, so entries improve by up to a quarter point, and the brackets
+    move with the entry. Raw trade P&L rises 11% (AUDITW-B: win rate 76.9% → 77.3%, average win $578 → $587), mostly in
+    2016–23; 2024–26 rises 2%. Strict fills still require price to trade through the better entry. **Lesson:** a
+    quarter-point change moved the yearly figures 10–19%, so differences under about 15% between settings are noise.
   - Costs (C4/C5): −6% on Lucid, −3% on Topstep.
 - **His original suffers more from direct sizing.** At $1,300 its Topstep figure falls from $4,342 to $2,275/yr.
 - **Replay gate v2** (prices compared, 60 sessions to 30 Nov): **60/60** for W and his original, before and after the
