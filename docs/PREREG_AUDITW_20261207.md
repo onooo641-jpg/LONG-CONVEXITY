@@ -56,3 +56,14 @@ As CMPTOP (`scripts/compare_friend_top_20261203.py`):
 - **Otherwise** the recommendation is withdrawn, pending a new search on corrected code.
 - Either way, the corrected figures replace the old ones on START_HERE and the README, and the old ledger rows are
   marked superseded.
+
+## Addendum A (2026-12-07, written before any AUDITW output): Topstep call-up sensitivity
+- **Audit #24–26:** the W comparison runs Topstep with the Live call-up off (`max_payout_usd_per_cycle=None`). The
+  call-up logic exists in `recycle` (#TOPSTEP_CALLUP, 29 Nov), but it was never applied to W.
+- **Added output 4,** for W and his original at $1,300 (C1–C5, strict fills, Topstep only): 2016–26 and HOLDOUT $/yr
+  with the call-up at:
+  - $40K of trader payouts (Topstep's published average);
+  - $20K;
+  - after 3 payouts (worst case in older snippets).
+- Live Funded income is counted as $0, and each call-up restarts with a new Combine (as in #TOPSTEP_CALLUP).
+- Reported, not judged. Script: `scripts/audit_w_callup_20261207.py`.
