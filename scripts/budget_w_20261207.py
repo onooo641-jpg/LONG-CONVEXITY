@@ -38,7 +38,11 @@ def starts(t, rules):
         net = np.concatenate([[0.0], tl["net"].to_numpy()])
         pay = tl[tl.event == "payout"]
         t0 = ch["entry_ts"].iloc[0]
-        rows.append(dict(start=s0, worst=net.min(), days=(pd.to_datetime(pay["ts"].iloc[0]) - t0).days if len(pay) else np.nan))
+        pos = tl[tl["net"] > 0]
+        rows.append(dict(start=s0, worst=net.min(), days=(pd.to_datetime(pay["ts"].iloc[0]) - t0).days if len(pay) else np.nan,
+                         first=float(pay["cash"].iloc[0]) if len(pay) else np.nan,
+                         even=(pd.to_datetime(pos["ts"].iloc[0]) - t0).days if len(pos) else np.nan,
+                         net12=float(tl[pd.to_datetime(tl.ts) < t0 + pd.DateOffset(months=12)]["net"].iloc[-1])))
         s0 += pd.DateOffset(months=1)
     return pd.DataFrame(rows)
 
@@ -67,6 +71,9 @@ def main():
               f" | days to first payout: median {d.days.median():.0f}")
         q = {c: -d.worst.quantile(1 - c / 100) for c in (50, 55, 60, 75, 90, 95)}
         print(f"{'':<29} cash needed to cover: " + ", ".join(f"{c}% ${v:,.0f}" for c, v in q.items()))
+        print(f"{'':<29} first payout: median ${d['first'].median():,.0f} after {d.days.median():.0f} days | back above $0 "
+              f"(cash in > cash out): median {d.even.median():.0f} days, 1 in 4 later than {d.even.quantile(0.75):.0f} | "
+              f"net after 12 months: median ${d.net12.median():,.0f}, below $0 in {(d.net12 < 0).mean():.0%} of starts")
         r24 = d[d.start >= pd.Timestamp("2024-01-01", tz=d.start.dt.tz)]
         q24 = {c: -r24.worst.quantile(1 - c / 100) for c in (50, 55, 75, 90)}
         print(f"{'':<29} 2024-25 starts only ({len(r24)}): " + ", ".join(f"{c}% ${v:,.0f}" for c, v in q24.items())
