@@ -1916,3 +1916,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **2026-12-07 16:20:** forward log now also records `net_pnl_strict_certain` (FILLBAR pessimistic end) and `same_bar_exit`, so the paper record shows both ends of the band. Note: the forward log uses 1-minute bars too, so it cannot settle FILLBAR by itself.
 - **2026-12-07 16:40 (Jx): non-prop work parked** (#820c UniswapX, wick529, non-prop radar). #820c: the running session finishes and commits its data; no further sessions (`.github/uniswapx_exec_parked`). Focus: settle FILLBAR with tick data.
 - **2026-12-07 15:18:** weekly token-sale check (NF43/NF44, non-prop) fired; skipped and its scheduled task disabled because Jx parked non-prop work. Re-enable when he unparks.
+
+## 2026-12-07: did the friend already handle the fill-bar ordering? No.
+- `strategies/ltf_sweep.py` docstring covers only stop-vs-target in one bar (reported as a pessimistic/optimistic band). Entry-vs-target on the fill bar is not mentioned.
+- `tradingview/ltf_sweep_strategy.pine:459-464` attaches the exit before the fill "so the stop and the target are live on the fill bar itself ... The research engine resolves both on the fill bar; this matches it." No `use_bar_magnifier`; `calc_on_every_tick=false`. TradingView therefore guesses the order inside the bar too.
+- `tradingview/README.md:201` calls same-bar entry+exit "routine, not a bug" (2 of 5 forward trades).
+- So his configs were chosen with the same optimistic fill-bar assumption. They are not proven best under the strict rule; the FILLBAR-B tick check (run 47852061943, still fetching) and a re-search under `certain_only` are the way to find out.
