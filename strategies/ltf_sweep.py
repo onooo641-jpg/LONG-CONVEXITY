@@ -75,6 +75,10 @@ class LTFSweepConfig(BaseConfig):
     #: Where in the fair value gap the limit sits: "mid" (the specified rule), "shallow" (the edge nearest price: fills
     #: more often) or "deep" (the far edge). Test option only (#867); the default reproduces the frozen strategy exactly.
     entry_at: str = "mid"
+    #: AUDITW C1 (2026-12-07): build the stop's protective leg from bars CLOSED by the order time (ts < confirmed_at),
+    #: as the live engine sees them. False reproduces the pre-audit figures, which also used the bar opening at
+    #: confirmed_at (not yet closed when the order is sent: a one-bar look-ahead in the stop).
+    stop_leg_closed_only: bool = True
 
 
 def liquidity_pools(df15m: pd.DataFrame, lookback: int) -> pd.DataFrame:
@@ -208,8 +212,9 @@ def _from_sweep(session, i, direction, level, extreme, msb, gaps, step, config) 
 
     # Protective extreme: the furthest point reached between the raid and the
     # structure break, not the sweeping bar's own wick.
+    end = confirmation["confirmed_at"]
     leg = session[(session["ts"] >= sweep_ts)
-                  & (session["ts"] <= confirmation["confirmed_at"])]
+                  & ((session["ts"] < end) if config.stop_leg_closed_only else (session["ts"] <= end))]
     if leg.empty:
         return None
     if direction == BULLISH:

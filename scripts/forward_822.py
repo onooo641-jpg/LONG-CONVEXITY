@@ -65,13 +65,26 @@ def latest_session(bars: pd.DataFrame, now: pd.Timestamp) -> str | None:
     return None
 
 
+def risk_for(name: str) -> float:
+    """AUDITW (#18): W and the other friend variants are logged at their intended $1,300 risk; everything else at $900."""
+    return 1300.0 if name.startswith("ltf_sweep#") else 900.0
+
+
+def broker_prices(side: str, entry: float, stop: float, target: float, tick: float = 0.25) -> tuple[float, float, float]:
+    """AUDITW (#21/#22): the prices the bot actually sends: entry snapped to the grid, brackets in whole ticks."""
+    from bridge.topstepx import snap_entry
+    e = snap_entry(float(entry), side, tick)
+    sgn = 1 if side == "buy" else -1
+    return e, e - sgn * round(abs(e - float(stop)) / tick) * tick, e + sgn * round(abs(e - float(target)) / tick) * tick
+
+
 def run_model(name: str, bars: pd.DataFrame, day: str) -> list[dict]:
     conf = dataclasses.replace(cfg(), strategy=name)
     if "_ES_" in name:                    # #829 MES engines: $5 a point
         conf = dataclasses.replace(conf, point_value=5.0, market="ES", contract_id="CON.F.US.MES.Z26")
     with tempfile.TemporaryDirectory() as tmp:
         j = Journal(Path(tmp) / "j.jsonl")
-        eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf, bars=bars), journal=j, risk_usd=900.0)
+        eng = LiveEngine(cfg=conf, broker=DryRunBroker(conf, bars=bars), journal=j, risk_usd=risk_for(name))
         if signals.session_minutes(name):
             cutoff, flat = signals.session_minutes(name)
             conf = dataclasses.replace(conf, cutoff_minute=cutoff, flat_minute=flat)
@@ -128,17 +141,30 @@ def main() -> int:
         bars_m, t1m, bcfg = feeds[mk]
         sent = run_model(name, bars_m, day)
         want = whole_day(name, bars_m, day)
-        want_keys = {pd.Timestamp(r.valid_from).isoformat() for r in want.itertuples()} if len(want) else set()
-        sent_keys = {r["key"].split("|")[0] for r in sent}
+        # AUDITW (#20): the repaint check compares the whole order (time, side, entry, stop, target), not just the time
+        def _full(vf, side, e, st, tg):
+            return (pd.Timestamp(vf).isoformat(), side, round(float(e), 6), round(float(st), 6), round(float(tg), 6))
+        want_full = {_full(r.valid_from, "buy" if r.direction > 0 else "sell", r.entry_price, r.stop_price, r.target_price)
+                     for r in want.itertuples()} if len(want) else set()
+        sent_full = {_full(r["key"].split("|")[0], r["side"], r["entry"], r["stop"], r["target"]) for r in sent}
+        risk = risk_for(name)
+        if mk == "NQ" and risk != 900.0:
+            bcfg = BacktestConfig(risk_per_trade_usd=risk)
         row = {"date": day, "model": name, "sent": len(sent), "generator": len(want),
-               "repaint_check": "same" if sent_keys == want_keys else "DIFFERS", "side": "", "entry": "", "stop": "",
-               "target": "", "filled": "", "exit_reason": "", "net_pnl": 0.0}
+               "repaint_check": "same" if sent_full == want_full else "DIFFERS", "side": "", "entry": "", "stop": "",
+               "target": "", "filled": "", "exit_reason": "", "net_pnl": 0.0, "risk": risk, "net_pnl_strict": 0.0}
         if sent and len(want):
-            o = want[want["valid_from"].map(lambda v: pd.Timestamp(v).isoformat()).isin(sent_keys)]
-            tr = simulate(o, t1m, bcfg)
-            r0, s0 = tr.iloc[0], sent[0]
-            row.update(valid_from=s0["key"].split("|")[0], side=s0["side"], entry=s0["entry"], stop=s0["stop"], target=s0["target"], filled=bool(r0["filled"]),
-                       exit_reason=str(r0.get("exit_reason", "")), net_pnl=round(float(r0["net_pnl"]) if r0["filled"] else 0.0, 2))
+            # AUDITW (#21): P&L of the order the engine SENT, at the prices the broker would get (snapped), not of the
+            # backtest's own order. "net_pnl" uses the repo's touch fills; "net_pnl_strict" needs a trade through.
+            s0 = sent[0]
+            o = want[want["valid_from"].map(lambda v: pd.Timestamp(v).isoformat()) == s0["key"].split("|")[0]].iloc[[0]].copy()
+            e, st, tg = broker_prices(s0["side"], s0["entry"], s0["stop"], s0["target"])
+            o["entry_price"], o["stop_price"], o["target_price"], o["risk_points"] = e, st, tg, abs(e - st)
+            r0 = simulate(o, t1m, bcfg).iloc[0]
+            rs = simulate(o, t1m, dataclasses.replace(bcfg, entry_fill_mode="through", exit_fill_mode="through")).iloc[0]
+            row.update(valid_from=s0["key"].split("|")[0], side=s0["side"], entry=e, stop=st, target=tg, filled=bool(r0["filled"]),
+                       exit_reason=str(r0.get("exit_reason", "")), net_pnl=round(float(r0["net_pnl"]) if r0["filled"] else 0.0, 2),
+                       net_pnl_strict=round(float(rs["net_pnl"]) if rs["filled"] else 0.0, 2))
         out.append(row)
         print(f"{day} {name:<16} sent {row['sent']} generator {row['generator']} {row['repaint_check']} "
               f"{row['side']} filled {row['filled']} {row['exit_reason']} ${row['net_pnl']:+,.0f}", flush=True)
