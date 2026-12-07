@@ -119,6 +119,9 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
   about $8.7K.
 - **LucidFlex 50K** (up to 5 per household, needs CrossTrade $49/mo): about $14.5K/yr per account.
 - Both figures are net of platform fees and 1.5% FX (corrected 7 Dec).
+- **Plan on less (SELBIAS, 7 Dec):** W's 2024–26 result is lucky even among the top settings. After a 22–25% selection
+  haircut: **Lucid about $11.4K/yr, Topstep about $7.6K/yr** per account, still above his original.
+- **Start-up cash, one account (BUDGETW):** Lucid $600 covered 90% of historical starts, $1,034 all; Topstep $1,159 / $1,675.
 - **What the Lucid figures include:**
   - Lucid's funded scaling plan (#842);
   - the daily loss limit on open losses;
