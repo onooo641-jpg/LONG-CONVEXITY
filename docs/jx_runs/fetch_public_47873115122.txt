@@ -1,0 +1,9 @@
+=== ufillbar_s
+  ufillbar: 219 ambiguous trades, 1284 minutes, 256 hour files
+  ufillbar: 0 hours already done, 256 to fetch
+  ufillbar: 0/256 hours (18s), ticks kept 1500, missing 0, errors {}
+  ufillbar: 60/256 hours (817s), ticks kept 10842, missing 51, errors {503: 50, 'URLError': 7, 'TimeoutError': 1}
+  ufillbar: 130/256 hours (2404s), ticks kept 53012, missing 103, errors {503: 98, 'URLError': 28, 'TimeoutError': 3}
+  ufillbar: deadline reached after 131 hours; saved, re-run to resume
+  ufillbar: 28/256 hours done; ticks kept 53012, missing this run 103: [('2016-01-22T18:00:00+00:00', 503), ('2016-05-04T16:00:00+00:00', 503), ('2016-05-17T14:00:00+00:00', 503), ('2016-06-21T15:00:00+00:00', 503), ('2016-10-11T17:00:00+00:00', 503), ('2016-10-13T14:00:00+00:00', 503), ('2017-05-17T17:00:00+00:00', 503), ('2017-05-18T13:00:00+00:00', 503), ('2017-06-29T14:00:00+00:00', 503), ('2017-07-03T16:00:00+00:00', 503)]; errors {503: 98, 'URLError': 28, 'TimeoutError': 3}; 2404s
+=== ufillbar_s done in 2404s  ok 0 fail 0
