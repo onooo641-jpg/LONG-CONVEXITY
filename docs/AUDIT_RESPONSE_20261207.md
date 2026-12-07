@@ -63,7 +63,7 @@ Each finding was checked against the code and data. Corrected figures come from 
 | 11 | **Confirmed** (already documented, #869) | 2010–15: about $0 for the original and every variant. The edge is post-2021. |
 | 12 | **Confirmed, open** | No independent reproduction: the Databento files are licensed, and a re-download costs money. All figures re-run identically here. |
 | 13 | **Confirmed** (documented) | The 3,000 settings in #868/#872/#873 share one history. This is why W needed the +20% bar and the robustness checks. It is still selection risk. |
-| 14 | **To reconcile** | Row counts differ between the old README and later reports (later downloads were appended). Cosmetic; no figure depends on the old count. |
+| 14 | **Partly right (cosmetic)** | Row counts differ between the old README and later reports because later downloads were appended. The file in use today: 4,898,175 one-minute bars, 2010-06-07 to 2026-12-01 (`uv run python -c "from ict import data as D; b=D.load('1m'); print(len(b), b.ts.min(), b.ts.max())"`). Every corrected figure runs on this file and states its window; none depends on the old count. |
 | 15 | **Wrong** | 2026-10-24 was a **Saturday**. The data has no bars that day, and the strategy trades 09:30–15:00 ET weekdays. Our own note calling it a Friday with a trade was wrong and is corrected. |
 | 16 | **Confirmed, open** | No back-adjustment. The strategy is intraday (flat by 16:00), so a roll only matters on the roll day. Not quantified. |
 
