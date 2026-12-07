@@ -152,7 +152,8 @@ def main() -> int:
             bcfg = BacktestConfig(risk_per_trade_usd=risk)
         row = {"date": day, "model": name, "sent": len(sent), "generator": len(want),
                "repaint_check": "same" if sent_full == want_full else "DIFFERS", "side": "", "entry": "", "stop": "",
-               "target": "", "filled": "", "exit_reason": "", "net_pnl": 0.0, "risk": risk, "net_pnl_strict": 0.0}
+               "target": "", "filled": "", "exit_reason": "", "net_pnl": 0.0, "risk": risk, "net_pnl_strict": 0.0,
+               "net_pnl_strict_certain": 0.0, "same_bar_exit": ""}
         if sent and len(want):
             # AUDITW (#21): P&L of the order the engine SENT, at the prices the broker would get (snapped), not of the
             # backtest's own order. "net_pnl" uses the repo's touch fills; "net_pnl_strict" needs a trade through.
@@ -162,9 +163,14 @@ def main() -> int:
             o["entry_price"], o["stop_price"], o["target_price"], o["risk_points"] = e, st, tg, abs(e - st)
             r0 = simulate(o, t1m, bcfg).iloc[0]
             rs = simulate(o, t1m, dataclasses.replace(bcfg, entry_fill_mode="through", exit_fill_mode="through")).iloc[0]
+            # FILLBAR: strict fills, fill-bar target only when the fill is certain (the pessimistic end).
+            rc = simulate(o, t1m, dataclasses.replace(bcfg, entry_fill_mode="through", exit_fill_mode="through",
+                                                      fill_bar_target="certain_only")).iloc[0]
             row.update(valid_from=s0["key"].split("|")[0], side=s0["side"], entry=e, stop=st, target=tg, filled=bool(r0["filled"]),
                        exit_reason=str(r0.get("exit_reason", "")), net_pnl=round(float(r0["net_pnl"]) if r0["filled"] else 0.0, 2),
-                       net_pnl_strict=round(float(rs["net_pnl"]) if rs["filled"] else 0.0, 2))
+                       net_pnl_strict=round(float(rs["net_pnl"]) if rs["filled"] else 0.0, 2),
+                       net_pnl_strict_certain=round(float(rc["net_pnl"]) if rc["filled"] else 0.0, 2),
+                       same_bar_exit=bool(r0["filled"] and r0["exit_ts"] == r0["entry_ts"]))
         out.append(row)
         print(f"{day} {name:<16} sent {row['sent']} generator {row['generator']} {row['repaint_check']} "
               f"{row['side']} filled {row['filled']} {row['exit_reason']} ${row['net_pnl']:+,.0f}", flush=True)
