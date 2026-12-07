@@ -1,2 +1,2 @@
-# #820c: DIR HOURS_TOTAL. Stage 1 smoke (mechanical only), then data/uniswapx_exec 96 (docs/PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md)
-data/uniswapx_exec_smoke 0.5
+# #820c: DIR HOURS_TOTAL. Stage 1 smoke done (data/uniswapx_exec_smoke); Stage 2 full window (docs/PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md)
+data/uniswapx_exec 96

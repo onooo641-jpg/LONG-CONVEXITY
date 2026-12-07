@@ -70,3 +70,12 @@
 - **PASS:** #820 returns to "GO for stage 1". The Uniswap Labs email becomes the next step.
 - **FAIL:** #820 stops: the shadow edge was a quote-API artefact.
 - **INCONCLUSIVE:** fix the mechanics and run a new window under this same rule.
+
+## Stage 1 (2026-12-07 10:12–10:43 UTC): mechanical pass
+- **Self-test** (`data/uniswapx_exec_smoke/selftest.txt`): KyberSwap, ParaSwap and OpenOcean swaps all simulate.
+  - WETH→USDC 0.1: simulated within −2.0 / +0.3 / −2.0 bps of each source's own quote.
+  - USDC→WETH $300: within −1.0 / −0.8 / −5.4 bps.
+  - Odos is still down (HTTP 530).
+- **Orders:** 1 order in 0.5 h (quiet Monday morning). It had a successful simulation from all three live sources, so
+  coverage is 1/1 ≥ 50%. No verdict from Stage 1.
+- **Stage 2 started:** `data/uniswapx_exec`, until 150 RFQ-won orders or 96 h. The rule above is unchanged.
