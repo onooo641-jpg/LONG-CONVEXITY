@@ -1,0 +1,65 @@
+# #820c (docs/PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md): quotes + eth_call swap simulations, read-only, nothing sent.
+# Chained sessions until the requested total is reached. Started by pushing .github/uniswapx_exec_request.txt (first line: DIR HOURS_TOTAL).
+name: uniswapx simulated-swap quoter (#820c)
+on:
+  workflow_dispatch:
+    inputs:
+      hours: {description: "hours in this session", default: "5.5"}
+      remaining: {description: "hours still to run including this session", default: "48"}
+      dir: {description: "output folder", default: "data/uniswapx_exec"}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/uniswapx_exec_request.txt]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: uniswapx-exec
+  cancel-in-progress: false
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - name: Run one session
+        run: |
+          REQ=$(grep -v '^#' .github/uniswapx_exec_request.txt | head -1)
+          DIR="${{ inputs.dir }}"; [ -z "$DIR" ] && DIR=$(echo "$REQ" | awk '{print $1}')
+          HOURS="${{ inputs.hours || '5.5' }}"; REMAINING="${{ inputs.remaining }}"; [ -z "$REMAINING" ] && REMAINING=$(echo "$REQ" | awk '{print $2}')
+          echo "DIR=$DIR" >> "$GITHUB_ENV"
+          THIS=$(python3 -c "print(min(float('$HOURS'), float('$REMAINING')))")
+          echo "session hours $THIS, remaining before $REMAINING"
+          pip install --quiet requests || true
+          mkdir -p "$DIR"; python3 tools/uniswapx_exec.py --selftest --dir "$DIR" 2>&1 | tee -a "$DIR/selftest.txt" || true
+          python3 tools/uniswapx_exec.py --hours "$THIS" --dir "$DIR" || true
+          python3 tools/uniswapx_exec.py --summarize --dir "$DIR" || true
+          echo "THIS=$THIS" >> "$GITHUB_ENV"; echo "REMAINING=$REMAINING" >> "$GITHUB_ENV"
+      - name: Commit log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DIR" || true
+          git diff --cached --quiet && exit 0
+          git commit -m "uniswapx exec #820c: session ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+      - name: Chain the next session
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LEFT=$(python3 -c "print(round(float('${REMAINING:-0}') - float('${THIS:-0}'), 2))")
+          N=$(python3 -c "import re,os; p='$DIR/uniswapx_exec_summary.txt'; t=open(p).read() if os.path.exists(p) else ''; m=re.search(r'budget quote: (\\d+)', t); print(m.group(1) if m else 0)")
+          echo "hours left after this session: $LEFT; RFQ-won orders with a budget quote: $N"
+          # Registered stop: >= 150 orders or 96 h in total (docs/PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md)
+          if python3 -c "import sys; sys.exit(0 if float('$LEFT') > 0.25 and int('$N') < 150 else 1)"; then
+            gh workflow run uniswapx_exec.yml --ref "${GITHUB_REF_NAME}" -f hours=5.5 -f remaining="$LEFT" -f dir="$DIR"
+          fi
