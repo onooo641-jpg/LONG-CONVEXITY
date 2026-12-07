@@ -1,0 +1,38 @@
+AUDITW: his original vs W with the audit's corrections; $/yr per account, one account (backtest)
+
+1. Attribution, strict fills (2016-26 time-weighted / HOLDOUT 2024-26):
+  His original at $1,300   old (as reported)        n= 2178 | Lucid   5,479 /  11,276 || Topstep   4,342 /  10,240
+  His original at $1,300   C1 leg fix               n= 2177 | Lucid   5,567 /  11,276 || Topstep   4,128 /   9,423
+  His original at $1,300   C1+C2 tick rounding      n= 2178 | Lucid   5,676 /  11,358 || Topstep   4,295 /   9,511
+  His original at $1,300   C1+C2+C3 direct sizing   n= 2178 | Lucid   5,884 /  10,318 || Topstep   2,483 /   5,605
+  His original at $1,300   all (C1-C5)              n= 2178 | Lucid   5,216 /   9,583 || Topstep   2,275 /   5,349
+  W                        old (as reported)        n= 1872 | Lucid  10,815 /  15,152 || Topstep   9,817 /  11,703
+  W                        C1 leg fix               n= 1872 | Lucid  10,815 /  15,152 || Topstep   9,817 /  11,703
+  W                        C1+C2 tick rounding      n= 1874 | Lucid  12,057 /  15,322 || Topstep  11,673 /  11,506
+  W                        C1+C2+C3 direct sizing   n= 1874 | Lucid  12,170 /  15,342 || Topstep  11,432 /  10,539
+  W                        all (C1-C5)              n= 1874 | Lucid  11,408 /  14,531 || Topstep  11,089 /  10,210
+
+2. Corrected table (C1-C5); SEARCH / VALIDATE / HOLDOUT | 2016-26 (ratio vs his original at $1,300, same fills)
+== fills: touch
+  His original ($900)      n= 2185 | Lucid   1,298 /   3,189 /   5,449 |   2,906 (x0.45) || Topstep   1,028 /   4,431 /   6,540 |   3,411 (x0.89)
+  His original at $1,300   n= 2185 | Lucid   3,874 /   5,576 /  11,965 |   6,460 (x1.00) || Topstep   1,805 /   4,695 /   6,530 |   3,840 (x1.00)
+  W                        n= 1880 | Lucid   4,528 /  24,088 /  19,166 |  13,771 (x2.13) || Topstep   4,219 /  30,688 /  20,379 |  15,774 (x4.11)
+  #868a                    n= 2061 | Lucid   4,869 /  24,538 /  16,900 |  13,462 (x2.08) || Topstep   4,367 /  28,470 /  14,974 |  13,815 (x3.60)
+  #868c                    n= 2022 | Lucid   4,774 /  22,412 /  14,940 |  12,316 (x1.91) || Topstep   3,848 /  25,985 /  12,303 |  12,190 (x3.17)
+
+== fills: strict
+  His original ($900)      n= 2178 | Lucid   1,103 /   2,191 /   5,158 |   2,464 (x0.47) || Topstep     369 /   3,437 /   5,910 |   2,667 (x1.17)
+  His original at $1,300   n= 2178 | Lucid   2,966 /   4,848 /   9,583 |   5,216 (x1.00) || Topstep     996 /   1,506 /   5,349 |   2,275 (x1.00)
+  W                        n= 1874 | Lucid   2,248 /  23,729 /  14,531 |  11,408 (x2.19) || Topstep   1,469 /  27,952 /  10,210 |  11,089 (x4.88)
+  #868a                    n= 2052 | Lucid   2,929 /  22,269 /  11,623 |  10,558 (x2.02) || Topstep   1,628 /  25,586 /  10,804 |  10,662 (x4.69)
+  #868c                    n= 2017 | Lucid   2,398 /  20,239 /  12,431 |   9,962 (x1.91) || Topstep   1,261 /  23,264 /  11,280 |   9,974 (x4.39)
+
+== fills: strict+1min late
+  His original ($900)      n= 2085 | Lucid     474 /   2,677 /   5,353 |   2,359 (x0.48) || Topstep   1,149 /   3,814 /   1,262 |   1,917 (x0.59)
+  His original at $1,300   n= 2085 | Lucid   2,536 /   5,044 /   8,838 |   4,878 (x1.00) || Topstep   2,037 /   4,554 /   4,046 |   3,259 (x1.00)
+  W                        n= 1789 | Lucid   2,284 /  19,482 /  13,488 |   9,976 (x2.05) || Topstep   1,855 /  20,961 /  11,676 |   9,714 (x2.98)
+  #868a                    n= 1971 | Lucid   3,340 /  18,777 /   9,890 |   9,328 (x1.91) || Topstep   2,361 /  27,568 /   7,803 |  10,766 (x3.30)
+  #868c                    n= 1934 | Lucid   1,900 /  19,078 /  10,076 |   8,795 (x1.80) || Topstep     766 /  20,119 /   8,157 |   8,059 (x2.47)
+
+Decision part 1 (W >= +20% over his original at $1,300 on both firms, 2016-26 and HOLDOUT, strict, C1-C5): YES
+Per-account cost at 5 Lucid accounts would be $9.80/month instead of $49.00 (not applied).

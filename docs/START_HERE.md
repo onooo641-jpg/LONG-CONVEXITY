@@ -19,34 +19,59 @@ Three things matter. Everything else (small open items, every prop firm checked,
 
 See [`README.md`](../README.md) for the business.
 
-### His original vs our best settings (backtest, $ per year per account)
-- **Data:** 2016-01 to 2026-10. "2024–26" is the held-out period that W was never chosen on.
-- **Ratio:** 2016–26 $/yr divided by his original ($900 risk, 1:1 target), under the same fills.
+### His original vs our best settings (backtest, $ per year per account; corrected 7 Dec after an external audit)
+- **Data:** 2016-01 to 2026-10.
+  - W was chosen without 2024–26, but later searches (#872/#873) looked at that period, so it is no longer a pristine
+    test.
+  - Only the forward log is clean.
+- **Corrections (all applied):**
+  - stop built from closed bars only (a one-bar look-ahead fixed);
+  - entries and brackets rounded to ticks as the broker does;
+  - each setting simulated at its own risk (not scaled);
+  - Topstep API $14.50/month and Lucid CrossTrade $49/month;
+  - 1.5% payout FX.
+- **Ratio:** 2016–26 $/yr divided by his original **at the same $1,300 risk** and the same fills.
 - **Fills:** *strict* means a price must trade one tick through our limit. It is the realistic case; *touch* is optimistic.
-- **Figures:** [`jx_runs/compare_friend_top_20261203.txt`](jx_runs/compare_friend_top_20261203.txt), ledger
-  CMPTOP.
+- **Figures:**
+  - [`jx_runs/audit_w_20261207.txt`](jx_runs/audit_w_20261207.txt) (ledger AUDITW);
+  - the point-by-point audit response: [`AUDIT_RESPONSE_20261207.md`](AUDIT_RESPONSE_20261207.md);
+  - the old uncorrected table: `jx_runs/compare_friend_top_20261203.txt`.
 
-**Strict fills (realistic):**
+**Strict fills (realistic), corrected:**
 | Setting | Lucid 2016–26 | Lucid 2024–26 | Ratio | Topstep 2016–26 | Topstep 2024–26 | Ratio |
 |---|---|---|---|---|---|---|
-| His original (1:1 target, $900 risk) | $2,876 | $5,926 | ×1.00 | $2,938 | $6,498 | ×1.00 |
-| His original at $1,300 risk | $5,479 | $11,276 | ×1.90 | $4,342 | $10,240 | ×1.48 |
-| His at 0.75R target, $1,300 (#866) | $7,001 | $12,572 | ×2.43 | $5,393 | $10,959 | ×1.84 |
-| **W (#868 pass, top 1)** | **$10,815** | **$15,152** | **×3.76** | **$9,817** | **$11,703** | **×3.34** |
-| #868a (top 2, runner-up) | $10,986 | $13,008 | ×3.82 | $9,504 | $10,091 | ×3.23 |
-| #868c (top 3, runner-up) | $9,990 | $12,453 | ×3.47 | $10,501 | $12,191 | ×3.57 |
-| #872i (info only, see warning) | $12,966 | $21,072 | ×4.51 | $14,182 | $23,975 | ×4.83 |
+| His original (1:1 target, $900 risk) | $2,464 | $5,158 | ×0.47 | $2,667 | $5,910 | ×1.17 |
+| His original at $1,300 risk | $5,216 | $9,583 | ×1.00 | $2,275 | $5,349 | ×1.00 |
+| **W (top 1)** | **$11,408** | **$14,531** | **×2.19** | **$11,089** | **$10,210** | **×4.88** |
+| #868a (top 2) | $10,558 | $11,623 | ×2.02 | $10,662 | $10,804 | ×4.69 |
+| #868c (top 3) | $9,962 | $12,431 | ×1.91 | $9,974 | $11,280 | ×4.39 |
 
-**Touch fills (optimistic):**
+**Touch fills (optimistic), corrected:**
 | Setting | Lucid 2016–26 | Lucid 2024–26 | Ratio | Topstep 2016–26 | Topstep 2024–26 | Ratio |
 |---|---|---|---|---|---|---|
-| His original (1:1, $900) | $3,471 | $6,396 | ×1.00 | $3,749 | $7,317 | ×1.00 |
-| **W** | **$13,995** | **$19,680** | **×4.03** | **$14,078** | **$19,185** | **×3.76** |
-| #868a | $13,138 | $14,792 | ×3.79 | $13,641 | $16,792 | ×3.64 |
-| #868c | $12,389 | $15,005 | ×3.57 | $13,171 | $14,380 | ×3.51 |
-| #872i (info only) | $15,483 | $23,067 | ×4.46 | $18,491 | $28,633 | ×4.93 |
+| His original at $1,300 | $6,460 | $11,965 | ×1.00 | $3,840 | $6,530 | ×1.00 |
+| **W** | **$13,771** | **$19,166** | **×2.13** | **$15,774** | **$20,379** | **×4.11** |
 
-The script also scores every setting with entries 1 minute late. W keeps ×3.2 (Lucid) and ×4.9 (Topstep) there.
+**What the corrections changed for W** (strict, 2024–26):
+- Lucid $15,152 → $14,531 (−4%); Topstep $11,703 → $10,210 (−13%).
+- The look-ahead fix changed no W trade result. Tick rounding and direct sizing moved figures by a few %, and costs
+  took about 5%.
+- His original lost more: Topstep 2016–26 fell from $4,342 to $2,275, because whole-contract sizing at $1,300 hurts it.
+
+**W vs his original (both at $1,300), strict:**
+- **Corrected:** ×2.19 on Lucid and ×4.88 on Topstep over 2016–26; ×1.52 and ×1.91 over 2024–26.
+- **Entries 1 minute late:** ×2.05 and ×2.98.
+- W still passes the pre-registered bar (≥ +20% on both firms and both periods).
+- #868a is close to W, so W's lead over the runner-ups is small.
+
+**Topstep's Live call-up** (it cannot be declined; Live income counted as $0, then a new Combine):
+
+| W on Topstep, strict, corrected | 2016–26 | 2024–26 |
+|---|---|---|
+| Call-up off (table above) | $11,089 | $10,210 |
+| Call-up at $40K paid (Topstep's published average) | $9,975 | $10,210 |
+| Call-up at $20K paid | $8,885 | $8,716 |
+| Call-up after 3 payouts (worst case, older wording) | $5,528 | $7,031 |
 
 **Why W and not #872i, though #872i shows higher numbers:**
 - #872i turns off the "change of character" check (CHoCH). Without it, a setup can appear and later vanish as new bars
@@ -54,7 +79,7 @@ The script also scores every setting with entries 1 minute late. W keeps ×3.2 (
 - On 30 Nov the live engine sent a trade that the backtest's whole-day replay later dropped. So **#872i's backtest
   figures are not trades the live bot would make**: it fails the replay gate.
 - It stays in the forward log only to measure what really happens live.
-- **W passed the replay gate on 60 of 60 sessions.**
+- **W passed the replay gate on 60 of 60 sessions** (v2, 7 Dec: entry, stop and target compared too; 60/60 for W and his original, before and after the look-ahead fix).
 
 ### W's settings (changes from his originals)
 | Setting | His original | W |
@@ -89,9 +114,11 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
 - **The same history picked W.** All settings were chosen on the same 2016–23 history, so only the forward log can
   confirm W.
 
-### Money (one account each, $1,300 risk, W, strict fills, 2024–26)
-- **Topstep 50K Consistency** (up to 5 accounts) about $11.7K/yr per account.
-- **LucidFlex 50K** (up to 5 per household, needs CrossTrade $49/mo) about $15.2K/yr per account.
+### Money (one account each, $1,300 risk, W, strict fills, 2024–26, corrected)
+- **Topstep 50K Consistency** (up to 5 accounts): about $10.2K/yr per account. With the Live call-up at $20K paid,
+  about $8.7K.
+- **LucidFlex 50K** (up to 5 per household, needs CrossTrade $49/mo): about $14.5K/yr per account.
+- Both figures are net of platform fees and 1.5% FX (corrected 7 Dec).
 - **What the Lucid figures include:**
   - Lucid's funded scaling plan (#842);
   - the daily loss limit on open losses;
@@ -100,6 +127,10 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
 
 ### What only Jx can do
 1. **Decide on switching the bot to W.** Start with one account and watch the forward log against the backtest.
+   - **Before any real TopstepX order:** place one practice-account trade and check in TopstepX that the stop-loss
+     rests as a *stop* order.
+   - The bot sends bracket type 1, and the docs can't be reached from here to confirm what that means
+     ([`AUDIT_RESPONSE_20261207.md`](AUDIT_RESPONSE_20261207.md), "new" row).
 2. **Send the support emails** in [`SEND_THESE_MESSAGES.md`](SEND_THESE_MESSAGES.md) (Topstep, Lucid, Finotive, IQ
    Capital). The Uniswap Labs one (section 7) can wait for #820c.
 3. **CrossTrade's free trial ended (4 Dec).** The nightly practice run now fails with "account inactive". Renewing

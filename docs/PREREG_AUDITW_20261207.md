@@ -67,3 +67,27 @@ As CMPTOP (`scripts/compare_friend_top_20261203.py`):
   - after 3 payouts (worst case in older snippets).
 - Live Funded income is counted as $0, and each call-up restarts with a new Combine (as in #TOPSTEP_CALLUP).
 - Reported, not judged. Script: `scripts/audit_w_callup_20261207.py`.
+
+## Result (2026-12-07): W stays the recommended setting
+**Corrected table (C1–C5, strict fills), $/yr per account:**
+
+| Setting | Lucid 2016–26 | Lucid HOLDOUT | Topstep 2016–26 | Topstep HOLDOUT |
+|---|---|---|---|---|
+| W | $11,408 | $14,531 | $11,089 | $10,210 |
+| His original at $1,300 | $5,216 | $9,583 | $2,275 | $5,349 |
+| W / original | ×2.19 | ×1.52 | ×4.88 | ×1.91 |
+
+**Decision rule:**
+- **Part 1 YES:** W beats his original by ≥ 20% on both firms and both periods (table above).
+- **Part 2 YES:** replay gate v2 matched 60/60 sessions after C1, with prices compared.
+
+**What else the run showed:**
+- **Old figures reproduced exactly** in the "old" attribution row (W strict $10,815 / $15,152 and $9,817 / $11,703).
+- **C1 affected 2 of 707 W orders in 2024–26 and changed no W result.**
+- **Addendum A (Topstep call-up), W 2016–26 / HOLDOUT:**
+  - $40K paid: $9,975 / $10,210;
+  - $20K paid: $8,885 / $8,716;
+  - after 3 payouts: $5,528 / $7,031.
+- **Re-runs:** the AUDITW and addendum A outputs were re-run identically; the replay gate re-run is in progress.
+- **Files:** `docs/jx_runs/audit_w_20261207.txt`, `audit_w_callup_20261207.txt`, `replay_gate_w_v2_20261207.txt`.
+  Response to every finding: `docs/AUDIT_RESPONSE_20261207.md`.

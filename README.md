@@ -6,7 +6,7 @@ steps. Everything else (side tests, every prop firm checked, every failed idea) 
 
 | # | What | Status | Backtest, $/yr per account (strict fills, 2016–26 avg / 2024–26) |
 |---|---|---|---|
-| 1 | **The friend's NQ strategy on prop firms, setting W** | Best setting found; 3,000 more found nothing clearly better. Bot ready; switch to W is Jx's call | Lucid $10.8K / $15.2K; Topstep $9.8K / $11.7K (**×3.8 / ×3.3** his original's 2016–26) |
+| 1 | **The friend's NQ strategy on prop firms, setting W** | Best setting found; it survived an external audit's corrections (7 Dec). Bot ready; switching to W is Jx's call, after one practice-order bracket check | Corrected, strict, 2016–26 / 2024–26: Lucid $11.4K / $14.5K; Topstep $11.1K / $10.2K (**×2.2 / ×4.9** his original at the same $1,300) |
 | 2 | **#820 UniswapX quoter** | **HOLD**: two shadow windows passed, but the profit relies on one quote source; #820c (simulated swaps) running | Median win about +3 bps; without OpenOcean about break-even |
 | 3 | **Wick bids #522** (Hyperliquid) | Forward paper test to 26 Jan 2027; decaying, fails crash years | about $9.8K/yr on $15K (2024–26), no money |
 

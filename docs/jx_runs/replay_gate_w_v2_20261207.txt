@@ -1,0 +1,7 @@
+Replay gate v2: live engine vs whole-day backtest, 60 sessions 2026-09-08..2026-11-30 (Databento)
+A session passes when every placed order matches a whole-day order on valid_from, side, entry, stop, target.
+
+  legacy stop leg (pre-audit)    ltf_sweep        sessions matching 60/60; orders placed 60, price mismatch 0, not in backtest 0
+  legacy stop leg (pre-audit)    ltf_sweep#868W   sessions matching 60/60; orders placed 56, price mismatch 0, not in backtest 0
+  C1 fix (closed bars only)      ltf_sweep        sessions matching 60/60; orders placed 60, price mismatch 0, not in backtest 0
+  C1 fix (closed bars only)      ltf_sweep#868W   sessions matching 60/60; orders placed 56, price mismatch 0, not in backtest 0
