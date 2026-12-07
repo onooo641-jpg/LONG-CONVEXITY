@@ -88,6 +88,6 @@ As CMPTOP (`scripts/compare_friend_top_20261203.py`):
   - $40K paid: $9,975 / $10,210;
   - $20K paid: $8,885 / $8,716;
   - after 3 payouts: $5,528 / $7,031.
-- **Re-runs:** the AUDITW and addendum A outputs were re-run identically; the replay gate re-run is in progress.
+- **Re-runs:** the AUDITW, addendum A and replay gate v2 outputs were all re-run identically.
 - **Files:** `docs/jx_runs/audit_w_20261207.txt`, `audit_w_callup_20261207.txt`, `replay_gate_w_v2_20261207.txt`.
   Response to every finding: `docs/AUDIT_RESPONSE_20261207.md`.
