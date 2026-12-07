@@ -99,3 +99,22 @@ instrument), so the validity gate is resolved ≥ 80%.
 ```
 uv run python -m scripts.fillbar_b_nq_20261207 | tee docs/jx_runs/fillbar_b_nq_20261207.txt
 ```
+
+## Result (2026-12-07 18:40 UTC, addendum B: Databento NQ trades; `docs/jx_runs/fillbar_b_nq_20261207.txt`, re-run identical; ledger FILLBARB)
+- **Coverage:** 100% resolved for both W (733) and the original (146). The data cost $8.67 of Databento credit (Jx-approved).
+- **Target after the fill:** W 188 (26%); original 32 (22%).
+  - In about three of four ambiguous trades, the target traded before the entry filled.
+  - The old engine counted those as wins. They were not.
+
+$/yr per account, 2016–26 / HOLDOUT:
+
+| | Lucid | Topstep |
+|---|---|---|
+| W ($1,300) | 2,839 / 3,918 | 1,615 / 1,291 |
+| His original at $1,300 | 2,429 / 5,171 | 858 / 2,199 |
+| W HOLDOUT after the 22%/25% selection haircut | 3,056 | 969 |
+
+- **Settled position:** both strategies sit at the low (`certain_only`) end of the FILLBAR range.
+- **Decision: W STAYS WITHDRAWN.** W is below $3,000/yr on Topstep, and not ≥ 1.2 × the original.
+- **#875** (search under the conservative rule) now runs as pre-registered.
+- The Dukascopy CFD route was abandoned: 503s from GitHub runners, 28 of 256 pilot hours. No agreement check was possible.

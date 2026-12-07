@@ -1,0 +1,11 @@
+FILLBAR-B (addendum B): ambiguous fill-bar trades settled with Databento NQ futures trades
+
+W: ambiguous 733; resolved 733 (100%); target AFTER fill 188 (26% of resolved); unresolved by reason {}
+  re-scored raw net $-91,515; $/yr 2016-26 / HOLDOUT: Lucid 2,839 / 3,918 || Topstep 1,615 / 1,291
+  HOLDOUT after the SELBIAS haircut: Lucid 3,056 || Topstep 969
+
+His original at $1,300: ambiguous 146; resolved 146 (100%); target AFTER fill 32 (22% of resolved); unresolved by reason {}
+  re-scored raw net $-258,026; $/yr 2016-26 / HOLDOUT: Lucid 2,429 / 5,171 || Topstep 858 / 2,199
+  HOLDOUT after the SELBIAS haircut: Lucid 4,033 || Topstep 1,649
+
+Decision: W STAYS WITHDRAWN

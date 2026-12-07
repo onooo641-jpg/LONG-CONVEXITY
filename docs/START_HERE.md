@@ -18,8 +18,12 @@ Three things matter. Everything else (small open items, every prop firm checked,
 > count as hitting the target, but 1-minute bars cannot show whether the target printed before or after the entry
 > filled. Counting the fill-bar target only when the fill is certain: W strict 2016–26 / 2024–26 Lucid **$2.8K / $3.9K**,
 > Topstep **$1.4K / $1.4K** (from $11.4K / $14.5K and $11.1K / $10.2K); raw trade net turns negative. The truth lies
-> between the two; only sub-minute data or live fills can say where. The figures below are the optimistic end.
-> Details: [`PREREG_FILLBAR_20261207.md`](PREREG_FILLBAR_20261207.md).
+> between the two.
+> **Settled the same evening (FILLBAR-B, real NQ futures trades from Databento):** the target printed after the fill in
+> only 26% of W's same-minute trades (22% for the original). W: Lucid **$2.8K / $3.9K**, Topstep **$1.6K / $1.3K** a year;
+> his original at $1,300: Lucid **$2.4K / $5.2K**, Topstep **$0.9K / $2.2K**. W stays withdrawn; the figures below are
+> the old optimistic ones. Next: search #875 under the corrected rule.
+> Details: [`PREREG_FILLBAR_20261207.md`](PREREG_FILLBAR_20261207.md), [`PREREG_FILLBAR_B_20261207.md`](PREREG_FILLBAR_B_20261207.md).
 
 **How it makes money.** The strategy is about break-even on its own. The money comes from the prop firms' rules:
 - losses are capped at the evaluation fees;
