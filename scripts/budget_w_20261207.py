@@ -67,6 +67,10 @@ def main():
               f" | days to first payout: median {d.days.median():.0f}")
         q = {c: -d.worst.quantile(1 - c / 100) for c in (50, 55, 60, 75, 90, 95)}
         print(f"{'':<29} cash needed to cover: " + ", ".join(f"{c}% ${v:,.0f}" for c, v in q.items()))
+        r24 = d[d.start >= pd.Timestamp("2024-01-01", tz=d.start.dt.tz)]
+        q24 = {c: -r24.worst.quantile(1 - c / 100) for c in (50, 55, 75, 90)}
+        print(f"{'':<29} 2024-25 starts only ({len(r24)}): " + ", ".join(f"{c}% ${v:,.0f}" for c, v in q24.items())
+              + f", worst ${-r24.worst.min():,.0f}")
 
 
 if __name__ == "__main__":

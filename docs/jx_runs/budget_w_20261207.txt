@@ -4,12 +4,16 @@ Start-up cash for ONE account: deepest cumulative cash position per monthly star
 W                    Lucid    enough for: $850 99%, $1,300 100%, $2,000 100%, $3,000 100%, $4,000 100%, $5,000 100%
                               deepest: median $-259, 90th pct $-606, worst $-1,034 | 2023-25 starts (34): median $-130, worst $-598 | days to first payout: median 76
                               cash needed to cover: 50% $259, 55% $276, 60% $311, 75% $432, 90% $606, 95% $715
+                              2024-25 starts only (22): 50% $210, 55% $210, 75% $339, 90% $468, worst $598
 W                    Topstep  enough for: $850 77%, $1,300 93%, $2,000 100%, $3,000 100%, $4,000 100%, $5,000 100%
                               deepest: median $-530, 90th pct $-1,159, worst $-1,675 | 2023-25 starts (34): median $-286, worst $-1,060 | days to first payout: median 88
                               cash needed to cover: 50% $530, 55% $568, 60% $639, 75% $810, 90% $1,159, 95% $1,361
+                              2024-25 starts only (22): 50% $350, 55% $409, 75% $612, 90% $742, worst $1,060
 His original ($900)  Lucid    enough for: $850 35%, $1,300 48%, $2,000 64%, $3,000 81%, $4,000 92%, $5,000 97%
                               deepest: median $-1,341, 90th pct $-3,650, worst $-5,274 | 2023-25 starts (34): median $-617, worst $-1,835 | days to first payout: median 164
                               cash needed to cover: 50% $1,341, 55% $1,489, 60% $1,808, 75% $2,608, 90% $3,650, 95% $4,592
+                              2024-25 starts only (22): 50% $918, 55% $1,021, 75% $1,325, 90% $1,510, worst $1,835
 His original ($900)  Topstep  enough for: $850 33%, $1,300 50%, $2,000 67%, $3,000 87%, $4,000 98%, $5,000 100%
                               deepest: median $-1,295, 90th pct $-3,166, worst $-4,254 | 2023-25 starts (34): median $-636, worst $-1,658 | days to first payout: median 150
                               cash needed to cover: 50% $1,295, 55% $1,434, 60% $1,639, 75% $2,423, 90% $3,166, 95% $3,641
+                              2024-25 starts only (22): 50% $863, 55% $872, 75% $1,022, 90% $1,323, worst $1,658
