@@ -352,3 +352,103 @@ def exit_probe(cfg: Config, broker, journal, *, sleep: Callable[[float], None] =
     journal.write("exit_probe_ok", account=cfg.account_name, contract_id=cfg.contract_id, at=clock().isoformat(),
                   evidence=how, positions_unreadable=pos_errors)
     return True
+
+
+#: TopstepX bracket probe: entry this far above the last close (a marketable buy), brackets this far away.
+TS_PROBE_ABOVE = 5.0
+TS_PROBE_DISTANCE = 20.0
+TS_STOP_TYPES = {4: "Stop", 5: "TrailingStop", 3: "StopLimit"}
+
+
+def topstepx_bracket_probe(cfg: Config, broker, journal, *, sleep: Callable[[float], None] = time.sleep,
+                           now: Callable[[], pd.Timestamp] | None = None) -> bool:
+    """Settle the open TopstepX question: does the stop-loss bracket the bot sends rest as a real STOP order?
+
+    PRACTICE accounts only (name starts with "PRAC"; a Combine is refused, it would count as a trading day).
+    Buys 1 contract with the bot's own order payload (bridge.topstepx.order_payload), then requires: the position
+    still held, one stop-type order (Stop/TrailingStop/StopLimit) about 20 points below the fill, and one limit
+    target about 20 points above. If the stop came back as a plain limit, the sell limit below the market fills at
+    once and the position vanishes; that is reported as the failure it is. Every open-order row is journalled raw.
+    Always flattens and cancels what is left.
+    """
+    from .topstepx import order_payload, stop_bracket_type
+    clock = now or (lambda: pd.Timestamp.now(tz="UTC"))
+    try:
+        acct = next((a for a in broker.accounts() if int(a.get("id", -1)) == int(cfg.account_id)), None)
+    except (BrokerError, KeyError, TypeError, ValueError) as exc:
+        journal.write("ts_bracket_probe_failed", step="accounts", error=str(exc))
+        return False
+    name = str((acct or {}).get("name", ""))
+    if not name.upper().startswith("PRAC"):
+        journal.write("ts_bracket_probe_refused", account_id=cfg.account_id, name=name,
+                      why="TopstepX PRACTICE accounts only (name must start with 'PRAC')")
+        print(f"refused: account {cfg.account_id} is '{name or 'not found'}', not a Practice account (PRAC...)")
+        return False
+    t = clock()
+    bars = broker.retrieve_bars(t - pd.Timedelta(days=4), t)
+    if bars.empty:
+        journal.write("ts_bracket_probe_failed", step="bars", why="no bars to price the probe from")
+        return False
+    last = float(bars["close"].iloc[-1])
+    entry = round((last + TS_PROBE_ABOVE) / cfg.tick_size) * cfg.tick_size
+    probe = Order(side="buy", size=1, entry=entry, stop=entry - TS_PROBE_DISTANCE,
+                  target=entry + TS_PROBE_DISTANCE, tag="bracket probe")
+    payload = order_payload(probe, cfg)
+    journal.write("ts_bracket_probe_payload", payload=payload, stop_bracket_type=stop_bracket_type(), account=name)
+    try:
+        placed = broker.place(probe)
+    except (BrokerError, KeyError, TypeError, ValueError) as exc:
+        journal.write("ts_bracket_probe_failed", step="place", error=str(exc))
+        print(f"place refused: {exc}")
+        return False
+    journal.write("ts_bracket_probe_placed", reply=placed, last=last, entry=entry)
+
+    verdict, seen = None, None
+    for i in range(BRACKET_POLLS):
+        sleep(POLL_S)
+        try:
+            orders = _ours(broker.open_orders(), cfg)
+            held = _ours(broker.open_positions(), cfg)
+        except (BrokerError, KeyError, TypeError, ValueError) as exc:
+            journal.write("ts_bracket_probe_query_failed", error=str(exc))
+            continue
+        seen = {"orders": orders, "positions": held}
+        if i in (0, BRACKET_POLLS - 1):
+            journal.write("ts_bracket_probe_seen", poll=i, **seen)
+        if not held:
+            if i >= 2 and not any(int(o.get("side", -1)) == 0 for o in orders):   # entry no longer resting
+                verdict = "position gone right after the fill: the stop bracket acted as a limit (or something closed it)"
+                break
+            continue
+        fill = float(held[0].get("averagePrice") or entry)
+        stops = [o for o in orders if int(o.get("type", 0)) in TS_STOP_TYPES]
+        limits = [o for o in orders if int(o.get("type", 0)) == 1 and int(o.get("side", -1)) == 1]
+        if (len(stops) == 1 and len(limits) == 1
+                and abs(float(stops[0].get("stopPrice") or 0) - (fill - TS_PROBE_DISTANCE)) <= 1.0
+                and abs(float(limits[0].get("limitPrice") or 0) - (fill + TS_PROBE_DISTANCE)) <= 1.0):
+            verdict = "ok"
+            journal.write("ts_bracket_probe_protected", fill=fill, stop_type=TS_STOP_TYPES[int(stops[0]["type"])],
+                          stop=stops[0].get("stopPrice"), target=limits[0].get("limitPrice"))
+            break
+    if verdict is None:
+        verdict = "no stop-type order about 20 points below the fill (see ts_bracket_probe_seen rows)"
+    journal.write("ts_bracket_probe_result", ok=verdict == "ok", why=verdict, last_seen=seen)
+
+    # Flatten and cancel whatever is left, whatever happened.
+    try:
+        if _ours(broker.open_positions(), cfg):
+            broker.close_position()
+        for o in _ours(broker.open_orders(), cfg):
+            broker.cancel(int(o["id"]))
+    except (BrokerError, KeyError, TypeError, ValueError) as exc:
+        journal.write("ts_bracket_probe_failed", step="flatten", error=str(exc), why="CHECK TOPSTEPX NOW")
+        print("FLATTEN FAILED -- check the practice account in TopstepX now")
+        return False
+    sleep(POLL_S)
+    left = _ours(broker.open_orders(), cfg) + _ours(broker.open_positions(), cfg)
+    if left:
+        journal.write("ts_bracket_probe_failed", step="flatten", left=left, why="CHECK TOPSTEPX NOW")
+        print("something is still open -- check the practice account in TopstepX now")
+        return False
+    print(f"stop bracket type sent: {stop_bracket_type()}; result: {verdict}")
+    return verdict == "ok"

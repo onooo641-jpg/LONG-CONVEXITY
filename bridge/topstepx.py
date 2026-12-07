@@ -31,6 +31,7 @@ from __future__ import annotations
 import http.client
 import json
 import math
+import os
 import time
 import urllib.error
 import urllib.request
@@ -42,6 +43,14 @@ import pandas as pd
 from .config import Config
 
 ORDER_TYPE_LIMIT = 1
+ORDER_TYPE_STOP = 4
+#: The order type sent in stopLossBracket. 1 (Limit) is what the bot has always sent; whether ProjectX then rests a
+#: real stop is unverified (AUDIT_RESPONSE_20261207, new finding). `--bracket-test` on a practice account settles it;
+#: if it fails, set TOPSTEPX_STOP_BRACKET_TYPE=4 (Stop) and run the test again.
+def stop_bracket_type() -> int:
+    return int(os.environ.get("TOPSTEPX_STOP_BRACKET_TYPE", str(ORDER_TYPE_LIMIT)))
+
+
 SIDE_BUY = 0
 SIDE_SELL = 1
 
@@ -126,7 +135,7 @@ def order_payload(order: Order, cfg: Config) -> dict[str, Any]:
         "size": int(order.size),
         "limitPrice": round(entry, 4),
         "stopLossBracket": {"ticks": bracket_ticks(entry, order.stop, cfg.tick_size),
-                            "type": ORDER_TYPE_LIMIT},
+                            "type": stop_bracket_type()},
         "takeProfitBracket": {"ticks": bracket_ticks(entry, order.target, cfg.tick_size),
                               "type": ORDER_TYPE_LIMIT},
         "customTag": order.tag[:50],

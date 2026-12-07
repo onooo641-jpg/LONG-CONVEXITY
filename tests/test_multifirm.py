@@ -1,4 +1,5 @@
 """Multi-firm go-live: engine-scoped hedge claims, firm presets, static and locked loss-limit floors, CrossTrade config."""
+from bridge.config import front_mnq
 import pandas as pd
 import pytest
 
@@ -99,4 +100,4 @@ def test_topstep_defaults_are_unchanged(monkeypatch):
     monkeypatch.setenv("TOPSTEPX_ACCOUNT_ID", "7")
     cfg = Config.from_env()
     assert (cfg.broker, cfg.floor_mode, cfg.lock_at, cfg.contract_id, cfg.engine_id) == \
-        ("topstepx", "eod", None, "CON.F.US.MNQ.Z26", "topstepx:7:NQ")
+        ("topstepx", "eod", None, front_mnq(), "topstepx:7:NQ")

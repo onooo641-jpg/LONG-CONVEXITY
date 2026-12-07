@@ -42,6 +42,9 @@ foreach ($v in "TOPSTEPX_USERNAME", "TOPSTEPX_API_KEY") {
     if (-not $val) { throw "$v is not saved as a Windows USER variable yet." }
     Set-Item -Path "env:$v" -Value $val
 }
+# Set only if scripts\topstep_bracket_check.ps1 showed the stop needs type 4 (Stop).
+$sbt = [Environment]::GetEnvironmentVariable("TOPSTEPX_STOP_BRACKET_TYPE", "User")
+if ($sbt) { $env:TOPSTEPX_STOP_BRACKET_TYPE = $sbt }
 $env:BRIDGE_BROKER = "topstepx"
 $env:TOPSTEPX_ACCOUNT_ID = $AccountId
 $env:BRIDGE_PRESET = $Preset

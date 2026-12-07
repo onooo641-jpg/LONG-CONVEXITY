@@ -1,3 +1,4 @@
+from bridge.config import front_mnq
 import json
 
 import pandas as pd
@@ -66,7 +67,7 @@ def test_market_presets_and_defaults(monkeypatch):
     monkeypatch.setenv("TOPSTEPX_API_KEY", "k")
     nq = Config.from_env()
     assert (nq.market, nq.contract_id, nq.tick_size, nq.point_value, nq.hedge_registry) == \
-        ("NQ", "CON.F.US.MNQ.Z26", 0.25, 2.0, None)          # unchanged default setup
+        ("NQ", front_mnq(), 0.25, 2.0, None)          # unchanged default setup
     monkeypatch.setenv("BRIDGE_MARKET", "YM")
     with pytest.raises(RuntimeError):                         # YM needs an explicit contract id
         Config.from_env()

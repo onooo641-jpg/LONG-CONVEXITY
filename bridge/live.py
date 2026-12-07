@@ -789,8 +789,8 @@ def main(argv=None) -> int:
                          "will trust an empty order book (docs/ARTIFACT_CLASSES.md "
                          "class 3). Sends a real order to the configured account")
     ap.add_argument("--bracket-test", action="store_true",
-                    help="CrossTrade sim accounts only: buy 1 contract at the market, require the stop and target "
-                         "to appear at the intended prices, then flatten and require nothing left")
+                    help="CrossTrade sim or TopstepX PRACTICE accounts only: buy 1 contract, require the stop (as a real stop "
+                         "order on TopstepX) and target at the intended prices, then flatten and require nothing left")
     ap.add_argument("--exit-test", action="store_true",
                     help="CrossTrade sim accounts only: sell 1 contract with a 3-point stop and target and require "
                          "the position to close by itself with the other order cancelled")
@@ -860,8 +860,12 @@ def main(argv=None) -> int:
         broker = make_broker(cfg, live=True, journal=journal)
         if not authenticate_or_journal(broker, journal):
             return 1
-        ok = bracket_probe(cfg, broker, journal)
-        print(f"bracket test {'OK' if ok else 'FAILED'} (account {cfg.account_name}, contract {cfg.contract_id}); "
+        if cfg.broker == "topstepx":
+            from .roundtrip import topstepx_bracket_probe
+            ok = topstepx_bracket_probe(cfg, broker, journal)
+        else:
+            ok = bracket_probe(cfg, broker, journal)
+        print(f"bracket test {'OK' if ok else 'FAILED'} (account {cfg.account_id or cfg.account_name}, contract {cfg.contract_id}); "
               "details in the journal")
         return 0 if ok else 1
 

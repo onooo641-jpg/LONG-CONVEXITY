@@ -7,8 +7,29 @@ secret is read from the environment and nothing here ever writes one back out.
 
 from __future__ import annotations
 
+import datetime as _dt
 import os
 from dataclasses import dataclass
+
+
+_QUARTER = {3: "H", 6: "M", 9: "U", 12: "Z"}
+
+
+def front_mnq(today: _dt.date | None = None) -> str:
+    """TopstepX id of the MNQ contract to trade on ``today``: the nearest quarterly (Mar/Jun/Sep/Dec) contract whose
+    CME roll date has not passed. Expiry is the third Friday of the month; the roll (volume moves to the next
+    contract) is the Thursday 8 days before. Only the default: BRIDGE_CONTRACT_ID still overrides it."""
+    d = today or _dt.datetime.now(_dt.timezone.utc).date()
+    y, m = d.year, d.month
+    while True:
+        if m in _QUARTER:
+            first = _dt.date(y, m, 1)
+            expiry = first + _dt.timedelta(days=(4 - first.weekday()) % 7 + 14)
+            if d < expiry - _dt.timedelta(days=8):
+                return f"CON.F.US.MNQ.{_QUARTER[m]}{y % 100:02d}"
+        m += 1
+        if m > 12:
+            y, m = y + 1, 1
 
 #: Account rules, mirroring the preset table in the Pine scripts.
 #: (profit target, maximum loss limit, daily loss limit, max micro contracts)
@@ -195,7 +216,7 @@ class Config:
             base_url=_env("CROSSTRADE_BASE_URL", "https://app.crosstrade.io") if ct
             else _env("TOPSTEPX_BASE_URL", "https://api.topstepx.com"),
             account_id=None if ct else _env("TOPSTEPX_ACCOUNT_ID", None, int),
-            contract_id=instrument if ct else _env("BRIDGE_CONTRACT_ID", "CON.F.US.MNQ.Z26" if market == "NQ" else MISSING),
+            contract_id=instrument if ct else _env("BRIDGE_CONTRACT_ID", front_mnq() if market == "NQ" else MISSING),
             tick_size=_env("BRIDGE_TICK_SIZE", tick_default, float),
             point_value=_env("BRIDGE_POINT_VALUE", pv_default, float),
             # The local signal engine has no inbound surface to protect, so the
