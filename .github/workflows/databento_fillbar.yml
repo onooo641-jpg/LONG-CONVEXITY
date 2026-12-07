@@ -1,0 +1,39 @@
+# FILLBAR-B via Databento NQ trades. Push .github/databento_fillbar_request.txt (first line: "quote" or
+# "download <cap USD>"). quote is free; download needs Jx's approval. Only verdicts are committed (raw CME data is licensed).
+name: databento fillbar
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/databento_fillbar_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: databento-fillbar
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra data
+      - env:
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+        run: |
+          mkdir -p docs/jx_runs
+          if [ -z "$DATABENTO_API_KEY" ]; then echo "::error::DATABENTO_API_KEY secret is not set"; exit 1; fi
+          read mode cap < .github/databento_fillbar_request.txt
+          uv run python scripts/fetch_databento_fillbar.py "$mode" --max-cost-usd "${cap:-0}" 2>&1 | tee docs/jx_runs/databento_fillbar_${{ github.run_id }}.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in data/public/fillbar_b_verdicts_nq.csv docs/jx_runs; do [ -e "$f" ] && git add "$f"; done; true
+          git commit -m "databento fillbar: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
