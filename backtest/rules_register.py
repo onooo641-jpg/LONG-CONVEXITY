@@ -261,20 +261,18 @@ REGISTER["IQ Capital Flex 50K (own streams #860)"] = {
     "purchase_limits_availability": ("risk", IQ + "futures", "$139 is an 80%-off 'limited offer' (list $695 with DLL)."),
     "fees_price_reset_activation": ("modelled", IQ + "futures", "One-time $139 promo / $695 list; no activation, no monthly; "
         "no reset listed (a breached account is bought again)."),
-    "commission": ("unknown", IQ + "general-rules", "'The exact amount ... is listed on the product page': Tradovate Prop "
-        "'commission-free'; no figure for NinjaTrader Prop. Support Q23."),
+    "commission": ("ok", IQ + "general-rules", "IQ support (Fin AI agent, reply pasted by Jx 2026-12-07): micros $0.75 "
+        "per side, minis $2.00 per side. Firm's AI agent, not a human: confirm before money."),
     "eval_target_drawdown": ("modelled", IQ + "general-rules", "$3,000 target; $2,000 EoD trailing (close-only), locks at "
         "the start balance when profit reaches $2,000 or on a payout."),
     "eval_consistency_min_days_time_limit": ("ok", IQ + "futures", "No consistency; no time limit (durationDays null)."),
     "daily_loss_limit": ("modelled", IQ + "general-rules", "$1,300 DLL: 1st violation soft (flat for the day), 2nd hard "
         "(account closed). Modelled as a per-trade cap; the second-violation hard breach is NOT modelled (risk, see Q23)."),
     "funded_drawdown_lock": ("modelled", IQ + "general-rules", "EoD trailing $2,000, locks at start on profit $2,000 or payout."),
-    "payout_rules": ("risk", IQ + "futures", "Every 5 days; min profit day $250 (count per payout not stated: modelled as 5 "
-        "days >= $250); max 50% of profit; caps $1,000/$1,250/$1,500/$1,750/$2,000 (modelled $1,000 all: conservative); "
+    "payout_rules": ("risk", IQ + "futures", "Payout after 5 profitable TRADING days >= $250 (IQ support, Fin AI agent, 2026-12-07; matches the model); max 50% of profit; caps $1,000/$1,250/$1,500/$1,750/$2,000 (modelled $1,000 all: conservative); "
         "half of each later payout from new profit; 90%. Support Q23."),
-    "scaling_plan_contract_caps": ("unknown", IQ + "general-rules", "'Max Contract Size ... fixed limit' but the Flex 50K value "
-        "is not on the product page. Support Q23. The product data shows '5 Mini / 50 Micro' for "
-        "futures plans (third-party summary says Flex 50K too)."),
+    "scaling_plan_contract_caps": ("ok", IQ + "general-rules", "IQ support (Fin AI agent, 2026-12-07): Flex 50K max 5 minis "
+        "or 50 micros at once."),
     "move_to_live_or_callup": ("ok", IQ + "", "IQ Elite (top 1%) by application only; nothing forced."),
     "activity_inactivity": ("modelled", IQ + "terms-of-use", "2.12 'Accounts without trading activity for more than 8 days "
         "may be suspended or terminated': modelled as closure after 8 days without a trade."),
