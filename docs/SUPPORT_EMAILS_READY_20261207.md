@@ -7,7 +7,7 @@ Limit). Send from your own account; keep the written replies (screenshot or emai
 > Hello. Before buying a 50K Combine I'd like written confirmation on two points.
 >
 > 1. I want to run an automated NQ/MNQ strategy through the TopstepX API, on my own account, from my own computer and login.
->    The strategy's code was written by a friend; I chose my own settings for it. He runs his original settings on his own accounts, so our trades are often in the same direction at about the same time. We do not share accounts,
+>    The strategy's code was written by a friend; I chose my own settings for it. He is not trading it and has no plans to for a long time. If he ever starts again, his trades would often be in the same direction as mine at about the same time. We do not share accounts,
 >    logins, devices or payouts, and we do not coordinate trades. Is this allowed, or is it "coordinated trading" under your
 >    Prohibited Conduct policy?
 > 2. The strategy risks a fixed $1,300 per trade, with at most one or two trades a day, a stop on every trade and no
@@ -16,12 +16,14 @@ Limit). Send from your own account; keep the written replies (screenshot or emai
 >
 > Thank you.
 
+(If the friend starts trading again, send a follow-up before he does.)
+
 ## Lucid Trading (support.lucidtrading.com → contact / ticket)
 > Hello. Before buying LucidFlex 50K evaluations I'd like written answers to these.
 >
 > 1. May I run, on my own account, from my own computer and login, an automated strategy written by another person, with my own
->    settings, while he runs his original settings on his own Lucid account? Our trades are often in the same direction at
->    about the same time. We do not share accounts, devices or payouts and do not coordinate trades.
+>    settings? He is not trading it now. If he starts again later on his own Lucid account, his trades would often be in
+>    the same direction as mine at about the same time: would that be a problem? We do not share accounts, devices or payouts and do not coordinate trades.
 > 2. The strategy risks a fixed $1,300 per trade. If an evaluation fails, I would buy a new one and run it unchanged. Is that
 >    allowed?
 > 3. When I'm moved to live: are my evaluation accounts closed, and is any fee refunded? How long after a live account ends
