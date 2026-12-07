@@ -1,0 +1,62 @@
+# #875 Settings search under the conservative fill-bar rule (pre-registered 2026-12-07, before the FILLBAR-B result)
+
+## When it runs
+Only if FILLBAR-B (`docs/PREREG_FILLBAR_B_20261207.md`) does **not** reinstate W, i.e. the tick check puts W nearer the
+`certain_only` figures. If FILLBAR-B reinstates W, #868–#873 stand and this is not run.
+
+## Question
+Under `fill_bar_target="certain_only"`, does any setting of the friend's ltf_sweep rules clearly beat both W and his
+original? "Clearly" means ≥ 1.20 × the better of the two, at both firms.
+
+## Lessons applied
+- **FILLBAR:** #868–#873 optimised into an engine flaw. W's 0.5R target made 40% of trades fill and exit in one bar.
+  Every figure here uses `certain_only`, and each result reports its same-bar exit share.
+- **#872/#873:** each figure is the worse of strict fills and strict + 1 min late. CHoCH is required; max stop 40–90;
+  cut-off 14:00/15:00 (never 11:00).
+- **SELBIAS:** a search winner's 2024–26 figure is about 22–25% lucky. That haircut is applied to the winner before any
+  comparison with Jx's plan.
+
+## Data, costs, firms, windows
+- Corrected AUDITW model (C1–C5) and `certain_only`. Lucid and Topstep, one account each.
+- Risk per trade: $900 or $1,300, part of the search.
+- Windows: SEARCH 2016–20, VALIDATE 2021–23, HOLDOUT 2024-01..2026-10-29, EARLY 2010-06..2015-12.
+
+## Search space (#873's, with targets widened, because a farther target depends less on the fill bar)
+| Setting | Values |
+|---|---|
+| lookback | 3–8 |
+| penetration | 0.5/1/1.5/2/3 |
+| confirm | 30/40/45/50/60/75 |
+| FVG | 0.25/0.5/0.75/1 |
+| entry | mid/shallow/deep |
+| buffer | 0.25/0.5/1/2 |
+| **target** | **0.5/0.6/0.75/1.0/1.25/1.5** |
+| max stop | 40/50/60/75/90 |
+| min stop | 1/3/5 |
+| cut-off | 14:00/15:00 |
+| risk | $900/$1,300 |
+| CHoCH | yes |
+
+## Sampling (1,000, deterministic)
+Same rounds as #873:
+- round 0: uniform, seed 3;
+- rounds 1–2: re-learned on worst-case SEARCH + VALIDATE (never HOLDOUT), 70/30, seeds 2 and 4;
+- round 3: neighbours of the top 10, seed 5.
+
+## Benchmark
+The better, per firm and window, of W and his original ($900 and $1,300), all under `certain_only` worst case.
+
+## Selection
+- **Step 1:** top 20 by VALIDATE, and VALIDATE ≥ benchmark at both firms. Plateau flag.
+- **Step 2:** SEARCH ≥ benchmark at both firms, and EARLY ≥ his original's EARLY.
+- **Step 3:** HOLDOUT for the top 3, looked at once. This is the fourth look at 2024–26, so it is **kill-only**: a top 3
+  below 1.20 × benchmark at both firms is dropped.
+
+There is **no PASS from history.** A survivor becomes a candidate only. It goes live only after the forward log (strict,
+`net_pnl_strict_certain`) has ≥ 40 filled trades with net ≥ 0, and after the replay gate (60/60) and the coin flip
+(beats the median at both firms).
+
+## Execution
+- GitHub Actions `combo868.yml` (search=875) or locally, results in `data/combo875/`.
+- Merge: `uv run python -m scripts.friend_combo_875_20261207 | tee docs/jx_runs/friend_combo_875_20261207.txt`.
+- Re-run once and confirm identical.
