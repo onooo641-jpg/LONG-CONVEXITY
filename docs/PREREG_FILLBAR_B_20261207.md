@@ -76,3 +76,26 @@ The pilot can never reinstate W. The full-test rules above are unchanged.
 ```
 uv run python -m scripts.fillbar_b_pilot_20261207 | tee docs/jx_runs/fillbar_b_pilot_20261207.txt
 ```
+
+## Addendum B (2026-12-07 17:15 UTC, before any Databento trade data is seen): NQ futures trades as the primary source
+**Why.** Dukascopy refuses most requests from GitHub runners: 79 of the first 100 hour files failed in the pilot, and the
+earlier runs were lost. Jx approved Databento (existing free credits, 2026-12-07).
+
+**Data.** Databento GLBX.MDP3 `trades`, NQ.v.0 (the backtest's own contract), for each of the 786 distinct fill minutes
+[minute, minute + 1 min). Raw CME data is licensed: the workflow commits only the verdicts
+(`data/public/fillbar_b_verdicts_nq.csv`).
+
+**Verdict per trade (strict fills, as the engine).** No basis or mapping step is needed: it is the same instrument.
+- **Long:** TAF if a trade at ≥ target + 0.25 prints after the first trade at ≤ entry − 0.25 in that minute.
+- **Short:** mirrored.
+- FAT if not, UNRESOLVED if either level does not trade.
+- Trades sharing a timestamp keep Databento's sequence order.
+
+**Re-scoring, validity and decision:** as in the main pre-registration. TAF trades keep the `allow` result; FAT and
+unresolved trades take `certain_only`. Validity needs ≥ 80% resolved. The secondary check does not apply (exact
+instrument), so the validity gate is resolved ≥ 80%.
+
+**This replaces the CFD route as the primary verdict.** If both sources finish, their agreement is reported.
+```
+uv run python -m scripts.fillbar_b_nq_20261207 | tee docs/jx_runs/fillbar_b_nq_20261207.txt
+```
