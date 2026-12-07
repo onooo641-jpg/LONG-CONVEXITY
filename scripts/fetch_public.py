@@ -10,6 +10,7 @@ worked and what didn't. Stdlib HTTP only.
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -2930,7 +2931,24 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
     hours = sorted({w.floor("h") for w in want})
     print(f"  ufillbar: {len(m)} ambiguous trades, {len(want)} minutes, {len(hours)} hour files", flush=True)
     rows, missing, scale = [], [], None
-    for n, h in enumerate(hours):
+    # Resume + incremental save (2026-12-07): a run that hits the workflow's time limit keeps what it fetched, and the
+    # next run skips hours already done. Stops itself after DEADLINE seconds so the commit step always runs.
+    done_f = OUT / (out.replace(".parquet", "") + "_done.txt")
+    done = set(done_f.read_text().split()) if done_f.exists() else set()
+    if (OUT / out).exists() and done:
+        rows = [tuple(x) for x in pd.read_parquet(OUT / out)[["minute", "ms", "ask_raw", "bid_raw"]].itertuples(index=False)]
+    todo = [h for h in hours if h.isoformat() not in done]
+    print(f"  ufillbar: {len(hours) - len(todo)} hours already done, {len(todo)} to fetch", flush=True)
+    t_start, deadline = time.time(), float(os.environ.get("UFILLBAR_DEADLINE_S", 150 * 60))
+
+    def save():
+        pd.DataFrame(rows, columns=["minute", "ms", "ask_raw", "bid_raw"]).to_parquet(OUT / out)
+        done_f.write_text("\n".join(sorted(done)))
+
+    for n, h in enumerate(todo):
+        if time.time() - t_start > deadline:
+            print(f"  ufillbar: deadline reached after {n} hours; saved, re-run to resume", flush=True)
+            break
         url = (f"https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/{h.year}/{h.month - 1:02d}/{h.day:02d}/"
                f"{h.hour:02d}h_ticks.bi5")
         raw, st = b"", None
@@ -2951,6 +2969,8 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
         time.sleep(0.4)
         if st != 200 or not raw:
             missing.append((h.isoformat(), st))
+            if st == 404:
+                done.add(h.isoformat())   # no data for that hour; a 429 stays to be retried by the next run
             continue
         try:
             data = lzma.decompress(raw)
@@ -2963,11 +2983,14 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
             mn = ts.floor("min")
             if mn in want:
                 rows.append((mn, ms % 60000, ask, bid))
-        if n % 100 == 0:
-            print(f"  ufillbar: {n}/{len(hours)} hours, ticks kept {len(rows)}, missing {len(missing)}", flush=True)
-    df = pd.DataFrame(rows, columns=["minute", "ms", "ask_raw", "bid_raw"])
-    print(f"  ufillbar: done; ticks kept {len(df)}, hours missing {len(missing)}: {missing[:10]}", flush=True)
-    df.to_parquet(OUT / out)
+        done.add(h.isoformat())
+        if n % 25 == 0:
+            save()
+            print(f"  ufillbar: {n}/{len(todo)} hours ({time.time() - t_start:.0f}s), ticks kept {len(rows)}, "
+                  f"missing {len(missing)}", flush=True)
+    save()
+    print(f"  ufillbar: {len(done)}/{len(hours)} hours done; ticks kept {len(rows)}, missing this run {len(missing)}: "
+          f"{missing[:10]}", flush=True)
 
 
 JOBS["ufillbar"] = job_ufillbar
