@@ -65,6 +65,8 @@ def main():
         print(f"{'':<29} deepest: median ${d.worst.median():,.0f}, 90th pct ${d.worst.quantile(0.10):,.0f}, worst ${d.worst.min():,.0f}"
               f" | 2023-25 starts ({len(rec)}): median ${rec.worst.median():,.0f}, worst ${rec.worst.min():,.0f}"
               f" | days to first payout: median {d.days.median():.0f}")
+        q = {c: -d.worst.quantile(1 - c / 100) for c in (50, 55, 60, 75, 90, 95)}
+        print(f"{'':<29} cash needed to cover: " + ", ".join(f"{c}% ${v:,.0f}" for c, v in q.items()))
 
 
 if __name__ == "__main__":
