@@ -17,6 +17,7 @@ import pandas as pd
 OUT = Path("data/public")
 DATASET, SYMBOL, STYPE_IN = "GLBX.MDP3", "NQ.v.0", "continuous"
 TICK = 0.25
+COLS = ["model", "i", "verdict", "why", "n_trades", "minute"]
 
 
 def minutes():
@@ -63,16 +64,25 @@ def main(argv=None):
     if costs["trades"] > a.max_cost_usd:
         print(f"ABORT: trades quote ${costs['trades']:.4f} > cap ${a.max_cost_usd:.2f}; nothing downloaded")
         return 1
-    rows = []
-    for t in mins:
+    part = OUT / "fillbar_b_verdicts_nq_partial.csv"     # resume: minutes already settled are not bought again
+    rows = [tuple(x) for x in pd.read_csv(part).itertuples(index=False)] if part.exists() else []
+    done_min = set(pd.read_csv(part)["minute"]) if part.exists() else set()
+    print(f"  resume: {len(done_min)} minutes already settled")
+    for n, t in enumerate(mins):
+        if pd.Timestamp(t).isoformat() in done_min:
+            continue
         tr = client.timeseries.get_range(dataset=DATASET, symbols=[SYMBOL], stype_in=STYPE_IN, schema="trades",
                                          start=pd.Timestamp(t).isoformat(),
                                          end=(pd.Timestamp(t) + pd.Timedelta(minutes=1)).isoformat()).to_df()
         tr = tr.sort_values("ts_event") if len(tr) else tr
         for _, r in m[m.minute == t].iterrows():
             v, why = verdict(r, tr)
-            rows.append((r.model, r.i, v, why, len(tr)))
-    out = pd.DataFrame(rows, columns=["model", "i", "verdict", "why", "n_trades"])
+            rows.append((r.model, r.i, v, why, len(tr), pd.Timestamp(t).isoformat()))
+        if n % 25 == 0:
+            pd.DataFrame(rows, columns=COLS).to_csv(part, index=False)
+            print(f"  {n}/{len(mins)} minutes", flush=True)
+    out = pd.DataFrame(rows, columns=COLS)
+    out.to_csv(part, index=False)
     out.to_csv(OUT / "fillbar_b_verdicts_nq.csv", index=False)
     for k, g in out.groupby("model"):
         rs = g[g.verdict != "UNRESOLVED"]

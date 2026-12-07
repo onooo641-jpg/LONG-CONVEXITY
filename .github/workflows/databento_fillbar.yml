@@ -14,7 +14,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,6 +34,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/public/fillbar_b_verdicts_nq.csv docs/jx_runs; do [ -e "$f" ] && git add "$f"; done; true
+          for f in data/public/fillbar_b_verdicts_nq.csv data/public/fillbar_b_verdicts_nq_partial.csv docs/jx_runs; do [ -e "$f" ] && git add "$f"; done; true
           git commit -m "databento fillbar: run ${{ github.run_id }}" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
