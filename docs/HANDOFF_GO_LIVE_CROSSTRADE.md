@@ -297,7 +297,7 @@ and run things there. This file carries the context between them.
 ## Launch scripts (added 2026-12-02; not tested on Windows here)
 - **Lucid own streams:** `scripts\own829_dryrun.ps1 -Session NY|LONDON|ASIA -Account <name> [-Funded] [-Live]`. Dry run by
   default; `-Live` asks you to type LIVE. The FOMC blackout and the shared hedge registry are on.
-- **Topstep, friend's strategy:** `scripts\topstep_friend.ps1 -AccountId <id> [-Funded] [-Live]` (before the first `-Live` run, do the one-off round-trip proof: `uv run python -m bridge.live --roundtrip`). Only after Topstep's
+- **Topstep, friend's strategy:** `scripts\topstep_friend.ps1 -AccountId <id> [-Strategy original|W] [-Funded] [-Live]` (`-Strategy W` = ltf_sweep#868W at $1,300; default is his original at $900. Two bots = run the script twice on two different accounts; the script refuses a second bot on the same account, and the shared hedge registry stops either bot entering opposite the other's open position. In 2024–26 a W order overlapped an opposite original order on about 1 day in 5 (`docs/jx_runs/two_bots_overlap_20261207.txt`), so original + W loses trades to that block; two W bots do not, but they place the same trades on both accounts, which waits on Topstep's written answer on stacking (Q2)) (before the first `-Live` run, do the one-off round-trip proof: `uv run python -m bridge.live --roundtrip`). Only after Topstep's
   written OK (Q1). Same hedge registry, so it never holds the opposite side to your Lucid engines.
 
 ## Friend's strategy: size and target opt-ins (added 2026-12-02; OFF until Jx decides)

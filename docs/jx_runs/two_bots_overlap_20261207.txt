@@ -1,0 +1,2 @@
+748 730 ['trading_date', 'signal_ts', 'valid_from', 'expires_at', 'direction', 'entry_price', 'stop_price', 'target_price', 'time_exit_ts', 'strategy', 'risk_points', 'setup_note']
+W orders overlapping an opposite original order: 135 days 135 of 912
