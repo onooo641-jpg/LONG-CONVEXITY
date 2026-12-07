@@ -255,7 +255,13 @@ def main():
     print("Top 30 by VALIDATE (min over firms):")
     for s_, r in res[:30]:
         print(f"  {r['j'] + 1:>4} [{r['phase']:<7}] VALIDATE ${s_:>7,.0f} same-bar {r['same_bar']:.0%} | {fmt(r['kw'])}")
-    early_orig = {f: max(early(bars, {"risk": 900})[f], early(bars, {"risk": 1300})[f]) for f in FIRMS}
+    import multiprocessing as mp
+    full = D.load("1m")      # EARLY needs 2010-15 bars; _bars() starts 2015-12 (addendum B)
+    short0 = [r for s_, r in res if all(r["ev"][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
+    with mp.get_context("fork").Pool(2) as pool:
+        E = pool.starmap(early, [(full, {"risk": 900}), (full, {"risk": 1300})] + [(full, r["kw"]) for r in short0])
+    early_orig = {f: max(E[0][f], E[1][f]) for f in FIRMS}
+    early_of = {r["j"]: e for r, e in zip(short0, E[2:])}
     print("\nHis original EARLY 2010-15 (better of $900/$1,300): " + ", ".join(f"{f} ${v:,.0f}" for f, v in early_orig.items()))
     short = [r for s_, r in res if all(r["ev"][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
     print(f"\nStep 1: top 20 by VALIDATE with VALIDATE >= benchmark at both firms: {len(short)}")
@@ -273,7 +279,7 @@ def main():
     for r in short:
         nb = neighbours(r["kw"])
         lone = bool(nb) and sum(nb) / len(nb) < bench_v
-        e = early(bars, r["kw"])
+        e = early_of[r["j"]]
         ok = all(r["ev"][f]["SEARCH"] >= bench[f]["SEARCH"] and e[f] >= early_orig[f] for f in FIRMS)
         print(f"  {fmt(r['kw'])}\n     " + " | ".join(
             f"{f} V ${r['ev'][f]['VALIDATE']:,.0f} S ${r['ev'][f]['SEARCH']:,.0f} EARLY ${e[f]:,.0f}" for f in FIRMS)

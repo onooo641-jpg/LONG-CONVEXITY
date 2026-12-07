@@ -66,3 +66,13 @@ There is **no PASS from history.** A survivor becomes a candidate only. It goes 
   The merge output is still `docs/jx_runs/friend_combo_875_20261207.txt`.
 - **"His original" in Step 2:** the better of his original's EARLY at $900 and at $1,300, per firm (the stricter reading).
 - **Trigger met:** FILLBAR-B kept W withdrawn (18:40 UTC), so the search runs.
+
+## Addendum B (2026-12-07 23:00 UTC, mechanical bug fix found during the first merge, before any Step 2/3 outcome was used)
+- **Bug:** the merge passed `_bars()` (data from 2015-12-01 on, for speed) to the EARLY check. EARLY 2010-06..2015-12
+  therefore saw only December 2015 (20 trades for his original), and every setting scored the same EARLY as his original
+  (Lucid −$52, Topstep −$38), so the EARLY condition in Step 2 could not drop anything.
+- **Fix:** EARLY now uses the full 1-minute history (`D.load("1m")`), as #873 did. SEARCH/VALIDATE/HOLDOUT results
+  (all from 2016 on) are unchanged; the 1,000 results are not re-run. EARLY checks run in a pool of 2 (speed only).
+- The first merge was stopped part-way through Step 2 and its output discarded. It had printed Step 1 (unchanged by
+  this fix) and SEARCH/VALIDATE for 10 shortlisted settings, but no HOLDOUT for any of them. Rules, thresholds and the
+  shortlist are unchanged.
