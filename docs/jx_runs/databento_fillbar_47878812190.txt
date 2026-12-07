@@ -1,0 +1,10 @@
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_fillbar.py:68: BentoWarning: The streaming request contained one or more days which have reduced quality: 2020-06-30 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  tr = client.timeseries.get_range(dataset=DATASET, symbols=[SYMBOL], stype_in=STYPE_IN, schema="trades",
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_fillbar.py:68: BentoWarning: The streaming request contained one or more days which have reduced quality: 2025-09-17 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  tr = client.timeseries.get_range(dataset=DATASET, symbols=[SYMBOL], stype_in=STYPE_IN, schema="trades",
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_fillbar.py:68: BentoWarning: The streaming request contained one or more days which have reduced quality: 2026-04-10 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  tr = client.timeseries.get_range(dataset=DATASET, symbols=[SYMBOL], stype_in=STYPE_IN, schema="trades",
+FILLBAR-B Databento: 879 ambiguous trades, 786 distinct fill minutes
+  quote trades   : $8.6710 for all 786 minutes
+  W: 733 trades, resolved 733, TAF 188 (26%)
+  orig: 146 trades, resolved 146, TAF 32 (22%)
