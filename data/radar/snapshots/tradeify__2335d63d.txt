@@ -124,11 +124,6 @@ Getting Started
 What Is a Prop Firm and How Does Prop Trading Work?
 How prop firms and evaluation accounts work, the rules that decide pass or fail, the real costs, and how to choose a firm.
 Read article
-26 minutes
-Getting Started
-What Is Day Trading? A Beginner's Guide to Getting Started
-A beginner's guide to day trading: how it works, the rules that apply, what it really costs, and how to build a first plan.
-Read article
 8 minutes
 Getting Started
 Free Resources to Learn Prop Trading
@@ -148,6 +143,11 @@ Read article
 Getting Started
 Best Trading Discord Servers and How to Vet Them
 A neutral guide to established trading Discord communities, how to assess them, and how to avoid alerts, scams, and rule conflicts.
+Read article
+18 min read
+Getting Started
+Market Order vs Limit Order Explained
+Market order vs limit order for futures traders, with time-in-force choices, how gaps hit each order type, and a pre-trade checklist.
 Read article
 10x your trading with up to $750k simulated funds
 Free built-in journal

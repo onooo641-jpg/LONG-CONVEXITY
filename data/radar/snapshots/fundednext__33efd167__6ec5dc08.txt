@@ -31,6 +31,6 @@ CFDs-FNL:004 FundedNext CFD
 FNL:005 (Not Eligible for new purchase)
 FundedNext CFD
 What is CFDs-FNL:005 — Same Day Pass, Same Day withdrawal?
-FNL:006 (Eligible For Purchase)
+FNL:006 (Not Eligible For Purchase)
 FundedNext Futures
 Futures-FNL:006

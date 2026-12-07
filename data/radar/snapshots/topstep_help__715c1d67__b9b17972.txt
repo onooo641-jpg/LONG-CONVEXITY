@@ -25,7 +25,7 @@ TopstepX™
 TopstepX™ API Access
 TopstepX™ API Access
 Your code. Your strategies. Your edge.
-Updated yesterday
+Updated this week
 Table of contents
 TopstepX™ API Access lets advanced Traders and developers build automated strategies, connect third-party tools, and execute trades directly through TopstepX. It's powered by ProjectX and billed separately from your Topstep subscription.
 What You Can Do With API Access

@@ -1,12 +1,52 @@
 {
+ "Funded Futures Network|50|None|The same code takes 50% off": {
+  "code": null,
+  "dates": null,
+  "firm": "Funded Futures Network",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "pct": 50,
+  "text": "The same code takes 50% off",
+  "url": "https://fundedfuturesnetwork.com/"
+ },
  "Funded Futures Network|60|NEXUS|20 $663 Trading Platform 60% off Nexus Trader Nexus Connect 50% off Rithmic Onyx": {
   "code": "NEXUS",
   "dates": null,
   "firm": "Funded Futures Network",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "pct": 60,
   "text": "20 $663 Trading Platform 60% off Nexus Trader Nexus Connect 50% off Rithmic Onyx 50% off DeepCharts dxFeed 60 % off with NEXUS \u00b7 applied 60% Discount Applied with code NEXUS You Save $ 109",
+  "url": "https://fundedfuturesnetwork.com/"
+ },
+ "Funded Futures Network|60|NEXUS|Take 60% off any Steady or Max account, any size, with code NEXUS": {
+  "code": "NEXUS",
+  "dates": null,
+  "firm": "Funded Futures Network",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "pct": 60,
+  "text": "Take 60% off any Steady or Max account, any size, with code NEXUS",
+  "url": "https://fundedfuturesnetwork.com/"
+ },
+ "Funded Futures Network|60|None|60% off Nexus": {
+  "code": null,
+  "dates": null,
+  "firm": "Funded Futures Network",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "pct": 60,
+  "text": "60% off Nexus",
+  "url": "https://fundedfuturesnetwork.com/"
+ },
+ "Funded Futures Network|60|None|FFN Futures Prop Firm | Same-Day Payouts & EOD Drawdown Futures Perps New 24/7 \u00b7": {
+  "code": null,
+  "dates": null,
+  "firm": "Funded Futures Network",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "pct": 60,
+  "text": "FFN Futures Prop Firm | Same-Day Payouts & EOD Drawdown Futures Perps New 24/7 \u00b7 134 Markets 60% OFF Nexus Accounts Rules FAQ's Blog Payouts Competition Resources About Why FFN Preferred Platforms Affiliate Program Merch Contact Login Signup Excellent The Best Futures Prop Firm to Get Funded There's",
   "url": "https://fundedfuturesnetwork.com/"
  },
  "Funded Futures Network|70|NEXUS|40 $658 Trading Platform 70% off Nexus Trader Nexus Connect 50% off Rithmic Onyx": {
@@ -64,7 +104,7 @@
   "dates": null,
   "firm": "Topstep",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "pct": 15,
   "text": "Anyone new to Topstep who enters it at checkout gets 15% off their first account purchase",
   "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
@@ -74,7 +114,7 @@
   "dates": null,
   "firm": "Topstep",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "pct": 20,
   "text": "The standard offer is 20% off an eligible Topstep purchase (Trading Combine, Topstep Labs, or an Evaluation Challenge) when you check out with an affiliate\u2019s code",
   "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
@@ -84,7 +124,7 @@
   "dates": null,
   "firm": "Topstep",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "pct": 20,
   "text": "n Challenges), which are operated by TopstepTrader LLC and marketed publicly under the Topstep brand (the \u201c Prop Program(s) \u201d) purchase, the Code User receives 20% off that purchase, and the Affiliate may be compensated by Topstep",
   "url": "https://www.topstep.com/affiliate-terms-and-conditions"
@@ -94,9 +134,19 @@
   "dates": null,
   "firm": "Topstep",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "pct": 50,
   "text": "Be sure to generate a new handle-based code to offer and receive 50% off",
+  "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
+ },
+ "Topstep|50|None|\ud83e\udd83 Friendsgiving Promotion: Starting November 16, 2026, through December 31, 2026": {
+  "code": null,
+  "dates": "until December 31, 2026",
+  "firm": "Topstep",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "pct": 50,
+  "text": "\ud83e\udd83 Friendsgiving Promotion: Starting November 16, 2026, through December 31, 2026 at 11:59 PM CT, your Referral Code will offer 50% off (up from the standard 15%)",
   "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
  },
  "Topstep|50|None|\ud83e\udd83 Friendsgiving Promotion: Starting November 16, 2026, through December 7, 2026,": {

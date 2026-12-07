@@ -7,7 +7,7 @@ Products & Rules
 Products
 E8 Pro
 E8 Pro
-Updated over 3 weeks ago
+Updated in the last 15 minutes
 Table of contents
 What is E8 Pro?
 This is our 1-Step challenge - designed exclusively for traders looking for freedom in daily payouts, static drawdown with NO consistency rules, or payout caps.
@@ -18,8 +18,6 @@ Classic Markets, Perpetual Futures.
 SimFi™ Challenge rules
 8% Profit Target - Closed profit in your simulated trading account.
 Unlimited Trading Days - There is no time limit but you need to place and close at least one trade each 60 days.
-2% Daily Profit cap - In each day, only 2% counts toward the target or profit. You can make more than 2% in a day, but only 2% of the initial balance per day counts toward the profit target or profit.
-For a $100,000 account, that’s $2,000 profit cap per day.
 2.5% Daily Drawdown – Your account must not lose more than 2.5% of your initial balance in a single day. The limit you can not exceed is calculated from your starting balance.
 8% Static drawdown – A fixed loss limit based on your initial balance. It never moves, except when a first payout is processed.
 SimFI™ Performance rules
@@ -74,7 +72,7 @@ If there is no consistency rule, can I request 50% of everything I make in one d
 Not quite. There is still a daily profit cap. For example, even if you make $15,000 on a $100,000 account in a single day, you won't be able to request 50% of that total. With a 2% daily cap, only $2,000 counts toward your profit, and the rest is forfeited at market rollover.
 Can you pass the E8 Pro challenge in one day?
 ​
-No - due to the daily profit cap, it is not possible, and the possible minimum is 4 days. However, you can enjoy freedom in the Performance stage without any consistency.
+Yes
 ​
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

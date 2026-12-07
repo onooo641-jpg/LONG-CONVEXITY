@@ -76,6 +76,11 @@ AquaFunded
 4.4
 40% OFF
 MATCH
+E8
+E8 Markets
+4.8
+35% OFF
+MATCH
 To
 Top One Trader
 4.4
@@ -201,10 +206,10 @@ AquaFunded
 4.4
 40% OFF
 MATCH
-To
-Top One Trader
-4.4
-70% OFF
+E8
+E8 Markets
+4.8
+35% OFF
 MATCH
 See All Offers
 Firms Challenges Offers Reviews Perps Firms Trending
@@ -227,9 +232,9 @@ Promo
 Actions
 Th
 The5ers
-101128
+101181
 4.7
-1471
+1476
 reviews
 United Kingdom, years in operation: 10 10+
 FX, Indices, Metals, Energy, Crypto, Stocks FX
@@ -242,41 +247,9 @@ $1.43M
 10% OFF
 MATCH
 Firm
-Aq
-AquaFunded
-17543
-4.4
-347
-reviews
-Dubai (UAE), years in operation: 2 2
-FX, Indices, Metals, Crypto, Other Commodities FX
-Indices
-Metals
-Crypto
-Other Commodities
-$400K
-40% OFF
-MATCH
-Firm
-E8
-E8 Markets
-39588
-4.8
-499
-reviews
-United States, years in operation: 5 5
-FX, Indices, Metals, Energy, Crypto FX
-Indices
-Metals
-Energy
-Crypto
-+ 1
-$1.1M
-Firm
-4
 FT
 FTMO
-44572
+44590
 4.5
 221
 reviews
@@ -290,44 +263,62 @@ Crypto
 $400K
 €101 OFF
 Firm
-5
-To
-Top One Trader
-30521
+Aq
+AquaFunded
+17584
 4.4
-243
+348
 reviews
-United States, years in operation: 3 3
-FX, Indices, Metals, Crypto FX
+Dubai (UAE), years in operation: 2 2
+FX, Indices, Metals, Crypto, Other Commodities FX
 Indices
 Metals
 Crypto
-$600K
-60% OFF
+Other Commodities
+$400K
+40% OFF
 MATCH
 Firm
-6
-Bl
-Blueberry Funded
-26310
+4
+Cr
+Crypto Fund Trader
+40451
 4.1
-636
+115
 reviews
-Vanuatu, years in operation: 2 2
-FX, Indices, Metals, Energy, Crypto, GAU, Synthetic FX
+Switzerland, years in operation: 4 4
+FX, Indices, Crypto, Stocks, Other Commodities FX
+Indices
+Crypto
+Stocks
+Other Commodities
+CF
+$300K
+7% OFF
+MATCH
+Firm
+5
+E8
+E8 Markets
+39613
+4.8
+500
+reviews
+United States, years in operation: 5 5
+FX, Indices, Metals, Energy, Crypto FX
 Indices
 Metals
 Energy
 Crypto
-+ 2
-$400K
-30% OFF
++ 1
+$1.1M
+35% OFF
 MATCH
 Firm
-7
+6
 Mo
 Moneta Funded
-1592
+1611
 4.8
 141
 reviews
@@ -343,43 +334,41 @@ $880K
 50% OFF
 MATCHFIRST
 Firm
-8
-Ma
-Maven
-48793
-4.2
-808
+7
+To
+Top One Trader
+30528
+4.4
+244
 reviews
-Dubai (UAE), years in operation: 4 4
-FX, Indices, Metals, Energy, Crypto, Other Commodities FX
+United States, years in operation: 3 3
+FX, Indices, Metals, Crypto FX
 Indices
 Metals
-Energy
 Crypto
-+ 1
-$200K
-40% OFF
-O****
+$600K
+60% OFF
+MATCH
 Firm
-9
-WS
-WSFunded
-371
-3.9
-62
+8
+Bl
+Blueberry Funded
+26311
+4.1
+636
 reviews
-Dubai (UAE), years in operation: 2 2
-FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
+Vanuatu, years in operation: 2 2
+FX, Indices, Metals, Energy, Crypto, GAU, Synthetic FX
 Indices
 Metals
 Energy
 Crypto
 + 2
 $400K
-55% OFF
-MATCH55
+30% OFF
+MATCH
 Firm
-10
+9
 Fi
 Fintokei
 2388
@@ -398,23 +387,41 @@ $605K
 20% OFF
 MATCH
 Firm
-11
-Cr
-Crypto Fund Trader
-40386
-4.1
-115
+10
+WS
+WSFunded
+371
+3.9
+62
 reviews
-Switzerland, years in operation: 4 4
-FX, Indices, Crypto, Stocks, Other Commodities FX
+Dubai (UAE), years in operation: 2 2
+FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX
 Indices
+Metals
+Energy
 Crypto
-Stocks
-Other Commodities
-CF
-$300K
-7% OFF
-MATCH
++ 2
+$400K
+55% OFF
+MATCH55
+Firm
+11
+Ma
+Maven
+48867
+4.2
+809
+reviews
+Dubai (UAE), years in operation: 4 4
+FX, Indices, Metals, Energy, Crypto, Other Commodities FX
+Indices
+Metals
+Energy
+Crypto
++ 1
+$200K
+40% OFF
+O****
 Firm
 12
 At
@@ -435,26 +442,9 @@ $400K
 MATCH
 Firm
 13
-Au
-Audacity Capital
-6977
-4.1
-119
-reviews
-United Kingdom, years in operation: 14 10+
-FX, Indices, Metals, Energy, Crypto FX
-Indices
-Metals
-Energy
-Crypto
-$400K
-14% OFF
-MATCH
-Firm
-14
 Or
 Orion Funded
-403
+405
 Less than
 20 reviews
 Dubai (UAE), years in operation: 3 3
@@ -468,7 +458,7 @@ $600K
 60% OFF
 MATCH60
 Firm
-15
+14
 Th
 ThinkCapital
 2823
@@ -487,10 +477,27 @@ $600K
 50% OFF
 MATCH
 Firm
+15
+Me
+Ment Funding
+1310
+Less than
+20 reviews
+United States, years in operation: 5 5
+FX, Indices, Metals, Energy, Crypto FX
+Indices
+Metals
+Energy
+Crypto
+Pr
+$2M
+5% OFF
+M****
+Firm
 16
 Le
 Leveraged
-200
+201
 Less than
 20 reviews
 Saint Lucia, years in operation: 1 1
@@ -505,9 +512,26 @@ $2.2M
 MATCH
 Firm
 17
+Au
+Audacity Capital
+6980
+4.1
+119
+reviews
+United Kingdom, years in operation: 14 10+
+FX, Indices, Metals, Energy, Crypto FX
+Indices
+Metals
+Energy
+Crypto
+$400K
+14% OFF
+MATCH
+Firm
+18
 In
 Instant Funding
-9240
+9242
 4.0
 373
 reviews
@@ -522,7 +546,57 @@ $1M
 40% OFF
 MATCH40
 Firm
-18
+19
+Fu
+Funded Trading Plus
+3165
+4.4
+80
+reviews
+United Kingdom, years in operation: 5 5
+FX, Indices, Metals, Energy, Crypto FX
+Indices
+Metals
+Energy
+Crypto
+$2.5M
+50% OFF
+MATCH50
+Firm
+20
+BE
+BEM Funding
+2030
+4.9
+41
+reviews
+Dubai (UAE), years in operation: 2 2
+FX, Indices, Metals, Energy FX
+Indices
+Metals
+Energy
+$200K
+40% OFF
+MATCH
+Firm
+21
+Ci
+City Traders Imperium
+2459
+4.3
+57
+reviews
+Dubai (UAE), years in operation: 8 8
+FX, Indices, Metals, Energy, Crypto FX
+Indices
+Metals
+Energy
+Crypto
+$720K
+15% OFF
+MATCH
+Firm
+22
 Th
 The Trading Pit
 1666
@@ -540,7 +614,7 @@ $400K
 20% OFF
 MATCH
 Firm
-19
+23
 RZ
 RZR Funded
 2072
@@ -558,23 +632,25 @@ $400K
 35% OFF
 MATCH
 Firm
-20
-BE
-BEM Funding
-2009
-4.9
-41
+24
+La
+Lark Funding
+4479
+4.5
+94
 reviews
-Dubai (UAE), years in operation: 2 2
-FX, Indices, Metals, Energy FX
+Canada, years in operation: 4 4
+FX, Indices, Metals, Energy, Crypto, Stocks FX
 Indices
 Metals
 Energy
-$200K
-40% OFF
+Crypto
++ 1
+$300K
+5% OFF
 MATCH
 Firm
-21
+25
 Ho
 Hola Prime
 3224
@@ -591,62 +667,10 @@ $400K
 10% OFF
 MATCH10
 Firm
-22
-Ci
-City Traders Imperium
-2459
-4.3
-57
-reviews
-Dubai (UAE), years in operation: 8 8
-FX, Indices, Metals, Energy, Crypto FX
-Indices
-Metals
-Energy
-Crypto
-$720K
-15% OFF
-MATCH
-Firm
-23
-La
-Lark Funding
-4478
-4.5
-94
-reviews
-Canada, years in operation: 4 4
-FX, Indices, Metals, Energy, Crypto, Stocks FX
-Indices
-Metals
-Energy
-Crypto
-+ 1
-$300K
-5% OFF
-MATCH
-Firm
-24
-Fu
-Funded Trading Plus
-3164
-4.4
-80
-reviews
-United Kingdom, years in operation: 5 5
-FX, Indices, Metals, Energy, Crypto FX
-Indices
-Metals
-Energy
-Crypto
-$2.5M
-50% OFF
-MATCH50
-Firm
-25
+26
 Ax
 Axi Select
-718
+719
 Less than
 20 reviews
 Australia, years in operation: 3 3
@@ -657,23 +681,6 @@ Energy
 Stocks
 + 1
 $1M
-Firm
-26
-Me
-Ment Funding
-1310
-Less than
-20 reviews
-United States, years in operation: 5 5
-FX, Indices, Metals, Energy, Crypto FX
-Indices
-Metals
-Energy
-Crypto
-Pr
-$2M
-5% OFF
-M****
 Firm
 27
 No
@@ -694,7 +701,7 @@ View All Firms
 PFM TV Watch live. Stay ahead
 Live trading, partner reviews, founder interviews, and practical trading education.
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-676 views • 4 days ago
+771 views • 5 days ago
 Watch Latest Video
 Partner Reviews
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review
@@ -751,7 +758,7 @@ Explore Partner Reviews
 Latest videos and updates
 All Interviews Educational Articles
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-4 days ago
+5 days ago
 The Best Crypto Prop Firm in 2026! | BrightFunded vs Breakout vs Crypto Fund Trader
 Prop Firm Education
 The Best Forex Prop Firm According to 10,000+ Real Trader Reviews
@@ -759,7 +766,7 @@ Prop Firm Education
 Explore all videos
 All Interviews Educational Articles
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-4 days ago
+5 days ago
 The Best Crypto Prop Firm in 2026! | BrightFunded vs Breakout vs Crypto Fund Trader
 Prop Firm Education
 The Best Forex Prop Firm According to 10,000+ Real Trader Reviews
@@ -816,7 +823,7 @@ James Sixsmith • Take Profit Trader
 Guest interview
 Watch & Learn
 Updated Dec 2, 2026
-84.1K Subscribers
+84.2K Subscribers
 1K Videos
 Trading Insights
 Live trading, interviews, and prop firm updates

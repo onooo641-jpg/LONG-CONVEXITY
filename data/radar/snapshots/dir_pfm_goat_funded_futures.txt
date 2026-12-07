@@ -57,7 +57,7 @@ Leave a Review
 Buy
 Go
 Goat Funded Futures
-13462
+13461
 CEO
 Edoardo Dalla Torre
 Country
@@ -72,7 +72,7 @@ Part of
 Goat Funded Trader ( 3 years )
 Go
 Goat Funded Futures
-13462
+13461
 Hong Kong
 Set as Favorite
 CEO
@@ -98,9 +98,30 @@ total reviews
 1
 1
 6
+Go
+Goat Funded Futures
+3.7
+29
+C****
+60% OFF
+Go
+Goat Funded Futures
+3.7
+29
+60% off all accounts
+Code
+C****
+Go
+Goat Funded Futures
+3.7
+29
+60% OFF
+60% off all accounts
+Code
+C****
 Overview Challenges 17
 Reviews 29
-Offers 0
+Offers 1
 Announcements 2
 Payouts New
 Discussions 0
@@ -108,7 +129,7 @@ Goat Funded Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries
 AI Summary
 Goat Funded Futures Firm AI Summary
-Goat Funded Futures is a prop firm based in Hong Kong, established in November 2024. The firm focuses on futures and offers two program types: 1 Step and Instant. Supported platforms include TradingView, Tickblaze, Tradesea, Quantower, Deepmap, Tradovate, Volumetrica Trading, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. The firm has a review score of 3.7/5 based on 29 reviews. Overall, Goat Funded Futures is a futures-focused firm offering 1 Step and Instant programs across ten...
+Goat Funded Futures is a prop firm based in Hong Kong, established in November 2024. The firm focuses on futures and offers two program types: 1 Step and Instant. It supports ten trading platforms: TradingView, Tickblaze, Tradesea, Quantower, Deepmap, Tradovate, WealthCharts, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. Traders have given the firm a review score of 3.7 out of 5 based on 29 reviews. Overall, Goat Funded Futures is a futures-only prop firm with 1 Step and Instant programs...
 Show More
 Firm Overview
 Broker :
@@ -125,7 +146,7 @@ Tickblaze
 Tradesea
 TradingView
 Tradovate
-Volumetrica Trading
+WealthCharts
 Payment Methods :
 Apple Pay
 Credit/Debit Card
@@ -255,16 +276,26 @@ Hits 1–2 close positions and pause trading until the next session; the third h
 At payout, at least 50% of net profit since the last payout must come from trades held longer than 60 seconds. Failure declines the request and deducts profit from trades held 60 seconds or less, without breaching the account. There is no separate trade-count test; tick scalping is prohibited.
 No overnight or weekend holding; automatic close at 15:55 CT. Place at least one trade every 7 calendar days in either phase; seven consecutive days without trades breaches and closes the account.
 Challenges
-Goat Funded Futures - Goat Daily - 1-Step 150K $458.00
-Goat Funded Futures - Goat Daily - 1-Step 100K $318.00
-Goat Funded Futures - Goat Daily - 1-Step 50K $198.00
-Goat Funded Futures - Goat Daily - 1-Step 25K $148.00
-Goat Funded Futures - Flex - 1-Step 150K $618.00
-Goat Funded Futures - Flex - 1-Step 100K $338.00
-Goat Funded Futures - Flex - 1-Step 50K $218.00
-Goat Funded Futures - 1-Day Pass - 1-Step 100K $358.00
-Goat Funded Futures - 1-Day Pass - 1-Step 50K $218.00
-Goat Funded Futures - 1-Day Pass - 1-Step 25K $158.00
+Goat Funded Futures - Goat Daily - 1-Step 150K $183.20
+$458.00
+Goat Funded Futures - Goat Daily - 1-Step 100K $127.20
+$318.00
+Goat Funded Futures - Goat Daily - 1-Step 50K $79.20
+$198.00
+Goat Funded Futures - Goat Daily - 1-Step 25K $59.20
+$148.00
+Goat Funded Futures - Flex - 1-Step 150K $247.20
+$618.00
+Goat Funded Futures - Flex - 1-Step 100K $135.20
+$338.00
+Goat Funded Futures - Flex - 1-Step 50K $87.20
+$218.00
+Goat Funded Futures - 1-Day Pass - 1-Step 100K $143.20
+$358.00
+Goat Funded Futures - 1-Day Pass - 1-Step 50K $87.20
+$218.00
+Goat Funded Futures - 1-Day Pass - 1-Step 25K $63.20
+$158.00
 Payout Policy
 Instant Classic profit share:
 100% on the first $10,000, then 90/10
@@ -421,7 +452,6 @@ Iran
 Iraq
 Isil
 Israel
-Japan
 Jordan
 Lao PDR
 Lebanon
@@ -442,17 +472,13 @@ Russia
 Rwanda
 Senegal
 Sierra Leone
-Singapore
 Slovenia
 Somalia
-South Korea
 South Sudan
 Sri Lanka
 Sudan
 Syria
 Tajikistan
-Thailand
-Togo
 Turkey
 Uganda
 Ukraine

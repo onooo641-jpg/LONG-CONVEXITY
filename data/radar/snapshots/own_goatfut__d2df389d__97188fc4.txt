@@ -23,7 +23,7 @@ End of day trailing max drawdown, which locks once it reaches your starting bala
 $0 activation fee, so your funded account is activated at no extra cost
 Pricing & Targets
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
-Two resets are available per challenge. You can hold up to 5 funded accounts. If your account has the daily loss limit option, the reset account keeps it.
+Two resets are available per challenge. You can hold up to 5 funded accounts in total across all plans. If your account has the daily loss limit option, the reset account keeps it.
 How to pass
 Reach the profit target of 6% of your starting balance.
 Stay within the trading rules and loss limits below.
@@ -109,5 +109,5 @@ Weekend holding is not permitted.
 Inactivity
 Place at least one trade every 14 days. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. If you are going to be away, tell support in advance.
 Please monitor our website and Discord for announcements about trading parameters, updates, or system changes.
-Updated 2 December 2026
+Updated 7 December 2026
 Back to top

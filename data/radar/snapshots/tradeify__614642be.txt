@@ -186,11 +186,6 @@ Perplexity
 Grok
 Google
 Recommended for you
-8 minutes
-Futures Trading Strategies
-Entry and Exit Rules Guide for Planning Every Trade
-How to write entry and exit rules that define when a trade is allowed, what invalidates it, and how it ends, then test them without hindsight.
-Read article
 11 minutes
 Futures Trading Strategies
 How Many Trades Per Day to Take and How to Set Your Maximum
@@ -215,6 +210,11 @@ Read article
 Futures Trading Strategies
 ABCD Pattern Trading Explained
 The ABCD pattern explained for futures traders, with the ratios that define the D zone, entry and invalidation rules, and how it compares with other formations.
+Read article
+12 min read
+Futures Trading Strategies
+How Many Trades Should You Backtest?
+How many trades a strategy backtest needs, why 100 is only a checkpoint, and how bias, costs, and market conditions affect sample reliability.
 Read article
 10x your trading with up to $750k simulated funds
 Free built-in journal

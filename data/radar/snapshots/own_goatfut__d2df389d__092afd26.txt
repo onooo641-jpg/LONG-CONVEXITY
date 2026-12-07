@@ -101,7 +101,7 @@ Neither is permitted. Any position still open is closed automatically at 15:55 C
 Inactivity
 Place at least one trade every 14 calendar days, in both phases. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. Tell support in advance if you are going to be away.
 Account limits and copy trading
-You can hold up to 5 funded GOAT Daily accounts. This is a separate allowance from the other plans, so 5 GOAT Daily accounts can sit alongside your EOD, 1-Day-Pass or Flex funded accounts.
+You can hold up to 5 funded accounts in total across all plans, GOAT Daily included.
 Copy trading is permitted between your own GOAT Daily accounts only. Copying to or from another trader's account is not permitted, and copying between a GOAT Daily account and any other plan is not permitted.
 Platforms and instruments
 Platforms: NinjaTrader, Tradovate, TradingView (via Tradovate), TickBlaze, DeepCharts, ATAS.
@@ -111,5 +111,5 @@ KYC verification must be completed before your first payout. On a plan built aro
 Path to Live
 GOAT Daily funded traders are eligible for GFF's Path to Live programme. Selection is at the discretion of the risk team. See the Path to Live articles for how the transition works and for the live account specifications.
 Please keep an eye on our website and Discord for announcements about trading parameters, updates or system changes.
-Updated 25 November 2026
+Updated 7 December 2026
 Back to top

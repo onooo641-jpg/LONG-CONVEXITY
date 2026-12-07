@@ -104,6 +104,8 @@ Phí
 Chọn Thử thách FTMO của bạn
 Quy trình hoạt động
 Trở thành Nhà giao dịch FTMO
+Bảng so sánh
+2-bước, 1-bước và Instant đặt cạnh nhau
 Bản dùng thử miễn phí
 Luyện tập chiến lược không giới hạn
 Mục tiêu giao dịch
@@ -231,6 +233,7 @@ Bắt đầu
 Tổng quan về CFD
 Phí
 Quy trình hoạt động
+Bảng so sánh
 Bản dùng thử miễn phí
 Mục tiêu giao dịch
 Tăng trưởng

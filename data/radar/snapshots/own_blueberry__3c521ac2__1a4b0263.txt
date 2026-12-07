@@ -20,5 +20,7 @@ Number of assets traded > X
 Number of closed trades > X
 Specific time period reached
 This gives you full control to build your own Daily Pause-style protection if you want it, without it being a hard rule from the firm.
+Related Articles
+What is the Consistency Rule?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Blueberry Futures

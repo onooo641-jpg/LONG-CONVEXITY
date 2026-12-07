@@ -1,3 +1,4 @@
+Signature: Payouts Anytime | MyFundedFutures
 MyFundedFutures
 About us
 How it works
@@ -138,17 +139,17 @@ Real Signature Traders. Real Payouts.
 Updated daily. Evaluation and Sim Funded accounts use simulated trading, with real cash payouts.
 Fastest Payout
 Purchase to first approved payout
-2 min fastest this week
-1 Signature 20K 2 min
-2 Signature 10K 3 min
-3 Signature 10K 4 min
+11 min fastest this week
+1 Signature 5K 11 min
+2 Signature 20K 22 min
+3 Signature 5K 24 min
 View board →
 Most Payouts in a Day
 Approved payouts on one account in one day
-11 most in one day
-1 Signature 20K 11 payouts
-2 Signature 10K 9 payouts
-3 Signature 20K 8 payouts
+4 most in one day
+1 Signature 5K 4 payouts
+2 Signature 10K 2 payouts
+3 Signature 20K 2 payouts
 View board →
 See Full Leaderboard
 Recent Signature payouts.
@@ -168,7 +169,6 @@ Signature accounts are simulated trading accounts. Evaluation fees are non-refun
 Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program Terms for full eligibility conditions.
 Signature from $62.50 $125
 Start Your Evaluation
-Signature: Payouts Anytime | MyFundedFutures
 Legal
 Disclaimer
 Privacy Policy

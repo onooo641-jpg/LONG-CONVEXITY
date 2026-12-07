@@ -7,6 +7,7 @@ All about Rewards and Profit Splits
 Reward on Demand Eligibility Criteria
 What is the "Triple Payday" reward schedule?
 GFT Monthly Competitions: how they work
+Do I need to pay with a payment method in my own name?
 All about Rewards and Profit Splits
 REWARD
 At Goat Funded Trader, we offer multiple reward structures tailored to different account models, ensuring traders have flexibility in withdrawing their profits. Below is a breakdown of how rewards work for each model:
@@ -144,6 +145,25 @@ No. Competition accounts have no withdrawals. Only the prizes listed for the com
 I finished in a winning position and have not heard back.
 Prizes are sent within 10 days of the end of the competition month. If that time has passed and you have not been contacted, write to support with your full name, email address, competition account number, the name of the competition, your final position and a screenshot of the leaderboard showing your name.
 Updated 4 December 2026
+Do I need to pay with a payment method in my own name?
+Yes. Every payment for a Goat Funded Trader account must come from a payment method in your own name. That name must match the name on your GFT account and the name on the ID you use for identity verification (KYC).
+Which payments this covers
+The rule covers every payment you make to us, including resets, add-ons, Pay Later payments and the GOAT Trade Copier. We check the name on payment methods that show one, such as credit and debit cards, Apple Pay, Google Pay, PayPal and Skrill.
+What isn't allowed
+Paying with a card or account that belongs to someone else, including a family member, partner or friend, even with their permission.
+Buying an account for someone else with your own card or account.
+Paying with a company or business card.
+When we check
+We check when you pass your evaluation and again when you request a payout. Instant accounts have no evaluation, so the check happens when you request a payout.
+If the names don't match
+The account bought with that payment is breached and closed. The fee isn't refunded, and any profit or pending payout on that account isn't paid.
+Small differences
+A missing middle name, names written in a different order, or accents and special characters don't count as a mismatch. If we can't tell whether it's the same person, our team reviews it before any decision.
+Before you buy
+Make sure the name on your GFT profile is your full legal name, as it appears on your ID.
+Pay with a card or account in that same name.
+Not sure? Contact support before you pay, not after.
+Updated 6 December 2026
 In this tab
 How payouts work: eligibility, request, processing and arrival
 How long does it take to receive my reward?
@@ -180,6 +200,7 @@ Your payout details must belong to you, and only you
 The payout method you submit for a payout must be in your name and used by nobody else on Goat Funded Trader. When you submit a request you confirm that this is the case.
 If the payout address on your request matches an address that is already on another GFT account, this counts as a breach. We do not ask for an explanation and we do not offer the option to swap in a different address. The check runs automatically at the point of request, and the result is final.
 This includes situations where the other account belongs to a family member, a friend, or someone who used your address without telling you. We have no way to confirm who really controls a shared address, so we treat every match the same way. Before you request a payout, make sure the address is one nobody else has used with us.
+The same goes for how you paid for the account. That payment must have come from a payment method in your own name. See " Do I need to pay with a payment method in my own name? "
 Best trade vs worst trade
 For funded accounts purchased on or after 8 October 2026, there is one more payout condition. Your largest winning trade must be at least as big as your largest losing trade.
 Every closed trade counts on its own. If you close a position in parts, each part is a separate trade. Each trade's result includes commission and swap.
@@ -205,7 +226,7 @@ Reward Processing Fee
 All rewards are subject to a 3% processing fee. The fee is calculated on the final reward amount after applying the applicable profit split and any deductions, if applicable. The remaining amount is then paid to the trader.
 Why Are These Limits Necessary?
 These limits help create a stable and secure trading environment while allowing us to properly assess each trader's performance. The period between purchasing the program and receiving the first rewards is often too short for a full evaluation of trading behavior. By implementing these temporary restrictions, we ensure fairness, sustainability, and long-term opportunities for all traders. If you have any questions or need further clarification, please contact our support team.
-Updated 2 December 2026
+Updated 6 December 2026
 How long does it take to receive my reward?
 Once you submit your reward request, you can expect to receive your payout within 2 business days. This means weekends and public holidays are not counted toward the 2-day period.
 You can only submit a payout request from Monday to Friday. Requests can't be made on Saturday or Sunday.
@@ -246,8 +267,8 @@ If your identity can't be verified through either provider, we're unable to proc
 Where to find payout details
 For the available payout methods, per-method limits, and how the payout-method lock works, see " How are withdrawal/reward requests processed? " .
 Tips for smooth verification
-Make sure the name on your GFT account matches your identity documents and your payout account.
+Make sure the name on your GFT account matches your identity documents, your payout account and the card or account you paid with.
 Use a clear, valid, government-issued ID.
 Complete verification promptly as your payout's 2 business day processing window starts once verification is complete.
-Updated 27 July 2026
+Updated 6 December 2026
 Back to top

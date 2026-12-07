@@ -57,7 +57,7 @@ Leave a Review
 Buy
 Br
 BrightFunded Futures
-57
+58
 CEO
 Jelle Dijkstra
 Country
@@ -72,7 +72,7 @@ Part of
 BrightFunded ( 3 years )
 Br
 BrightFunded Futures
-57
+58
 United States
 Set as Favorite
 CEO
@@ -98,9 +98,30 @@ total reviews
 0
 1
 0
+Br
+BrightFunded Futures
+0.0
+0
+C****
+40% OFF
+Br
+BrightFunded Futures
+Less than
+10 reviews
+40% off all accounts
+Code
+C****
+Br
+BrightFunded Futures
+Less than
+10 reviews
+40% OFF
+40% off all accounts
+Code
+C****
 Overview Challenges 8
 Reviews 0
-Offers 0
+Offers 1
 Announcements 1
 Payouts New
 Discussions 0
@@ -183,14 +204,22 @@ Missing the requirement is a hard breach.
 Accounts
 Up to 5 SIM Funded at once, unlimited evaluations
 Challenges
-BrightFunded Futures - BrightCore - 1 Step 150K $460.00
-BrightFunded Futures - BrightCore - 1 Step 100K $340.00
-BrightFunded Futures - BrightCore - 1 Step 50K $190.00
-BrightFunded Futures - BrightCore - 1 Step 25K $130.00
-BrightFunded Futures - BrightPlus - 1 Step 150K $380.00
-BrightFunded Futures - BrightPlus - 1 Step 100K $280.00
-BrightFunded Futures - BrightPlus - 1 Step 50K $165.00
-BrightFunded Futures - BrightPlus - 1 Step 25K $120.00
+BrightFunded Futures - BrightCore - 1 Step 150K $276.00
+$460.00
+BrightFunded Futures - BrightCore - 1 Step 100K $204.00
+$340.00
+BrightFunded Futures - BrightCore - 1 Step 50K $114.00
+$190.00
+BrightFunded Futures - BrightCore - 1 Step 25K $78.00
+$130.00
+BrightFunded Futures - BrightPlus - 1 Step 150K $228.00
+$380.00
+BrightFunded Futures - BrightPlus - 1 Step 100K $168.00
+$280.00
+BrightFunded Futures - BrightPlus - 1 Step 50K $99.00
+$165.00
+BrightFunded Futures - BrightPlus - 1 Step 25K $72.00
+$120.00
 Payout Policy
 BrightPlus
 Payout frequency: daily (1 payout per trading day)

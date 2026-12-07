@@ -22,7 +22,7 @@ Profit target $1,500 (6%) $3,000 (6%) $6,000 (6%)
 Activation fee $0 $0 $0
 Time limit None None None
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
-Two resets are available per challenge. You can hold up to 5 funded accounts.
+Two resets are available per challenge. You can hold up to 5 funded accounts in total across all plans.
 How to pass
 Reach the profit target of 6% of your starting balance.
 Stay within the trading rules and loss limits below.
@@ -98,5 +98,5 @@ Tick scalping , meaning opening and closing positions within seconds to capture 
 Inactivity
 Place at least one trade every 14 days. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. If you are going to be away, tell support in advance.
 Please monitor our website and Discord for announcements about trading parameters, updates, or system changes.
-Updated 28 November 2026
+Updated 7 December 2026
 Back to top

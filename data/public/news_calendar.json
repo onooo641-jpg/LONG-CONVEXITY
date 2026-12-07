@@ -637,6 +637,18 @@
 "impact": "Medium"
 },
 {
+"time_utc": "2026-12-07T00:29:00+00:00",
+"title": "ANZ Job Advertisements m/m",
+"country": "AUD",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-07T00:30:00+00:00",
+"title": "ANZ Job Advertisements m/m",
+"country": "AUD",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-07T00:35:00+00:00",
 "title": "ANZ Job Advertisements m/m",
 "country": "AUD",
@@ -662,6 +674,12 @@
 },
 {
 "time_utc": "2026-12-07T07:00:00+00:00",
+"title": "Lloyds HPI m/m",
+"country": "GBP",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-07T07:04:00+00:00",
 "title": "Lloyds HPI m/m",
 "country": "GBP",
 "impact": "Low"
