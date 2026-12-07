@@ -13,6 +13,14 @@ Three things matter. Everything else (small open items, every prop firm checked,
 
 ## 1. The friend's strategy on prop firms
 
+> **7 Dec, FILLBAR: W's recommendation is withdrawn and going live is on hold.** 40% of W's trades enter and exit
+> inside the same 1-minute bar, and those trades hold more than all of W's profit. The backtest let that bar's high/low
+> count as hitting the target, but 1-minute bars cannot show whether the target printed before or after the entry
+> filled. Counting the fill-bar target only when the fill is certain: W strict 2016–26 / 2024–26 Lucid **$2.8K / $3.9K**,
+> Topstep **$1.4K / $1.4K** (from $11.4K / $14.5K and $11.1K / $10.2K); raw trade net turns negative. The truth lies
+> between the two; only sub-minute data or live fills can say where. The figures below are the optimistic end.
+> Details: [`PREREG_FILLBAR_20261207.md`](PREREG_FILLBAR_20261207.md).
+
 **How it makes money.** The strategy is about break-even on its own. The money comes from the prop firms' rules:
 - losses are capped at the evaluation fees;
 - payouts come from the funded accounts that survive.

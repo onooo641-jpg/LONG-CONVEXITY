@@ -1,0 +1,15 @@
+FILLBAR: fill-bar target 'allow' (old) vs 'certain_only'; corrected model C1-C5, $/yr per account
+
+== fills: strict
+  His original at $1,300   allow         n= 2178 raw net $ -101,653 win 51% same-bar exits 8% (net $   93,573) | Lucid   5,216 /   9,583 || Topstep   2,275 /   5,349
+  His original at $1,300   certain_only  n= 2178 raw net $ -265,153 win 48% same-bar exits 2% (net $  -60,485) | Lucid   2,581 /   5,171 || Topstep     922 /   2,199
+  W                        allow         n= 1874 raw net $  283,036 win 77% same-bar exits 40% (net $  347,074) | Lucid  11,408 /  14,531 || Topstep  11,089 /  10,210
+  W                        certain_only  n= 1874 raw net $ -114,099 win 66% same-bar exits 2% (net $  -60,694) | Lucid   2,779 /   3,919 || Topstep   1,383 /   1,370
+
+== fills: touch
+  His original at $1,300   allow         n= 2185 raw net $    4,550 win 53% same-bar exits 9% (net $  121,635) | Lucid   6,460 /  11,965 || Topstep   3,840 /   6,530
+  His original at $1,300   certain_only  n= 2185 raw net $ -173,029 win 50% same-bar exits 2% (net $  -57,663) | Lucid   3,054 /   5,887 || Topstep   1,660 /   3,310
+  W                        allow         n= 1880 raw net $  381,396 win 80% same-bar exits 45% (net $  406,042) | Lucid  13,771 /  19,166 || Topstep  15,774 /  20,379
+  W                        certain_only  n= 1880 raw net $  -55,644 win 68% same-bar exits 2% (net $  -59,210) | Lucid   3,751 /   5,898 || Topstep   1,953 /   1,356
+
+Decision (strict, certain_only): WITHDRAWN: W below $3,000/yr on a firm/period under certain_only (fill-bar artefact)

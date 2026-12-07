@@ -36,3 +36,25 @@ Under `certain_only`, strict fills:
 The `allow` figures are reported next to them as the optimistic end of the band.
 
 Command: `uv run python -m scripts.fillbar_20261207 | tee docs/jx_runs/fillbar_20261207.txt`
+
+## Result (2026-12-07): W WITHDRAWN under the pre-registered rule
+**Strict fills, corrected model, $/yr per account, 2016–26 / 2024–26:**
+
+| Setting | Fill-bar target | Lucid | Topstep | Raw trade net 2016–26 |
+|---|---|---|---|---|
+| W | allow (old) | $11,408 / $14,531 | $11,089 / $10,210 | +$283,036 |
+| W | **certain_only** | **$2,779 / $3,919** | **$1,383 / $1,370** | **−$114,099** |
+| His original at $1,300 | allow | $5,216 / $9,583 | $2,275 / $5,349 | −$101,653 |
+| His original at $1,300 | certain_only | $2,581 / $5,171 | $922 / $2,199 | −$265,153 |
+
+- **Same-bar exits:** 40% of W's trades under `allow` (net +$347K, i.e. more than all of W's profit); 2% under
+  `certain_only`. W's win rate falls from 77% to 66%.
+- **Touch fills tell the same story:** W raw net +$381K → −$56K.
+- **What it means:** W's edge over his original, and most of its profit, comes from crediting a 0.5R target inside the
+  same minute the entry filled. 1-minute OHLC cannot say whether that target printed before or after the fill. The truth
+  lies between the two rows; `allow` is the optimistic end, `certain_only` the pessimistic end. The band is too wide to
+  go live on.
+- **Decision (pre-registered):** W's figures fall below $3,000/yr under `certain_only` → **recommendation withdrawn;
+  going live on hold** until data that resolves the fill bar (tick or 1-second data, or live fills) shows otherwise.
+- **The prop structure still helps:** even with raw trade net negative, the prop rules turn it into small positive $/yr
+  (losses capped at fees). That is the coin-flip-like structural floor, not an edge.

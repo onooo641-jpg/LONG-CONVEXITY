@@ -118,6 +118,13 @@ class BacktestConfig:
     #: touch really does trigger it.
     exit_fill_mode: str = "touch"
 
+    #: Whether the FILL bar's own high/low may hit the target (FILLBAR, 2026-12-07).
+    #: "allow" (old behaviour): yes. "certain_only": only when the entry is certain to have filled at the bar's
+    #: open (long: open <= entry; short: open >= entry), so every price in the bar came after the fill; otherwise
+    #: the target can be hit from the next bar on. The stop is still checked in the fill bar (pessimistic).
+    #: OHLC cannot tell whether a fill bar's high printed before or after price came back to a resting limit.
+    fill_bar_target: str = "allow"
+
     #: Take this share of the position off at ``target_price`` and let the rest
     #: run to ``runner_target`` with its stop moved to
     #: ``entry + runner_stop_offset``. Zero -- the default -- is the single
@@ -261,6 +268,16 @@ def simulate(orders: pd.DataFrame, bars: pd.DataFrame, config: BacktestConfig | 
             entry_price = (max(entry_price, opened) if direction > 0
                            else min(entry_price, opened))
         target_edge = TICK_SIZE if config.exit_fill_mode == "through" else 0.0
+        no_target_at = None
+        if config.fill_bar_target == "certain_only":
+            opened = open_[fill_index]
+            limit_side = config.entry_side != "stop"
+            # A resting limit is certain at the open when the bar opens at or through it; a stop entry, when the
+            # bar opens at or beyond the trigger.
+            certain = ((opened <= entry) if direction > 0 else (opened >= entry)) if limit_side else \
+                      ((opened >= entry) if direction > 0 else (opened <= entry))
+            if not certain:
+                no_target_at = fill_index
         # Whole contracts: half of one is nothing, so a one-lot position cannot
         # be scaled and comes off in one piece at the first target.
         first_size = (int(size * config.scale_out_fraction)
@@ -273,11 +290,11 @@ def simulate(orders: pd.DataFrame, bars: pd.DataFrame, config: BacktestConfig | 
             (first_index, first_price, first_reason), runner = _resolve_scaled(
                 open_, high, low, close, fill_index, final, direction,
                 stop, target, runner_stop, runner_target, slip_out,
-                pessimistic, target_edge)
+                pessimistic, target_edge, no_target_at)
         else:
             first_index, first_price, first_reason = _resolve_exit(
                 open_, high, low, close, fill_index, final,
-                direction, stop, target, slip_out, pessimistic, target_edge)
+                direction, stop, target, slip_out, pessimistic, target_edge, no_target_at)
 
         ambiguous = _bar_contains_both(high, low, fill_index, first_index, stop, target)
         first_points = (first_price - entry_price) * direction
@@ -409,8 +426,10 @@ def _find_fill(low, high, start, expiry, entry, direction, mode="touch",
 
 
 def _resolve_exit(open_, high, low, close, fill_index, final,
-                  direction, stop, target, slip_out, pessimistic, target_edge=0.0):
-    """Walk forward from the fill until stop, target or the time exit."""
+                  direction, stop, target, slip_out, pessimistic, target_edge=0.0, no_target_at=None):
+    """Walk forward from the fill until stop, target or the time exit.
+
+    ``no_target_at``: a bar index whose high/low may not hit the target (the uncertain fill bar, FILLBAR)."""
     for i in range(fill_index, final):
         if direction > 0:
             hit_stop = low[i] <= stop
@@ -418,6 +437,8 @@ def _resolve_exit(open_, high, low, close, fill_index, final,
         else:
             hit_stop = high[i] >= stop
             hit_target = low[i] <= target - target_edge
+        if i == no_target_at:
+            hit_target = False
 
         if hit_stop and hit_target:
             # Both levels inside one 1-minute bar: unresolvable from OHLC.
@@ -440,7 +461,7 @@ def _resolve_exit(open_, high, low, close, fill_index, final,
 
 def _resolve_scaled(open_, high, low, close, fill_index, final, direction,
                     stop, target, runner_stop, runner_target, slip_out,
-                    pessimistic, target_edge=0.0):
+                    pessimistic, target_edge=0.0, no_target_at=None):
     """Two legs: part off at ``target``, the rest to ``runner_target``.
 
     The first leg is resolved exactly as a single exit would be. Only if it
@@ -453,7 +474,7 @@ def _resolve_scaled(open_, high, low, close, fill_index, final, direction,
     """
     first = _resolve_exit(open_, high, low, close, fill_index, final,
                           direction, stop, target, slip_out, pessimistic,
-                          target_edge)
+                          target_edge, no_target_at)
     if not first[2].startswith("target"):
         return first, None
 
