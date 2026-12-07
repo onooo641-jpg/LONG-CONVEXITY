@@ -1,0 +1,18 @@
+RISK250: W, one account, 118 monthly starts 2016-01..2025-10, corrected model (C1-C5, strict)
+
+== Lucid
+  risk $  500 n= 1874 | within $250  31%, $400  49%, $600  57% | first payout median  210 d | 12-mo net median $  1,654, below $0  30% | $/yr 2016-26 $  3,024, HOLDOUT $  3,591
+  risk $  650 n= 1874 | within $250  34%, $400  49%, $600  58% | first payout median  154 d | 12-mo net median $  3,017, below $0  31% | $/yr 2016-26 $  4,097, HOLDOUT $  4,272
+  risk $  900 n= 1874 | within $250  31%, $400  58%, $600  67% | first payout median  122 d | 12-mo net median $  4,548, below $0  25% | $/yr 2016-26 $  6,758, HOLDOUT $  8,795
+  risk $1,100 n= 1874 | within $250  30%, $400  56%, $600  72% | first payout median   99 d | 12-mo net median $  7,071, below $0  23% | $/yr 2016-26 $  8,450, HOLDOUT $ 11,134
+  risk $1,300 n= 1874 | within $250  42%, $400  74%, $600  88% | first payout median   76 d | 12-mo net median $  9,371, below $0  13% | $/yr 2016-26 $ 11,408, HOLDOUT $ 14,531
+  decision: lower risk does not help by >= 10 points; save more cash
+
+== Topstep
+  risk $  500 n= 1874 | within $250   6%, $400  31%, $600  46% | first payout median  208 d | 12-mo net median $  1,473, below $0  40% | $/yr 2016-26 $  3,387, HOLDOUT $  3,530
+  risk $  650 n= 1874 | within $250  13%, $400  40%, $600  55% | first payout median  158 d | 12-mo net median $  2,418, below $0  26% | $/yr 2016-26 $  4,707, HOLDOUT $  4,307
+  risk $  900 n= 1874 | within $250  19%, $400  33%, $600  44% | first payout median  154 d | 12-mo net median $  3,423, below $0  30% | $/yr 2016-26 $  6,456, HOLDOUT $  6,280
+  risk $1,100 n= 1874 | within $250  23%, $400  42%, $600  58% | first payout median  108 d | 12-mo net median $  5,217, below $0  21% | $/yr 2016-26 $  9,820, HOLDOUT $ 10,421
+  risk $1,300 n= 1874 | within $250  17%, $400  39%, $600  56% | first payout median   88 d | 12-mo net median $  6,989, below $0  23% | $/yr 2016-26 $ 11,089, HOLDOUT $ 10,210
+  decision: lower risk does not help by >= 10 points; save more cash
+

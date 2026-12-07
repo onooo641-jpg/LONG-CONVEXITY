@@ -420,3 +420,4 @@ Earlier, superseded version of 13 (c21f67c): "11:00, cancel unfilled" 350 /
 +$16,409 OOS, 908 / −$10,150 dev, before confirming-bar fills were excluded.
 Not a separate idea, so not numbered.
 | SELBIAS | Selection-luck check on W (#868 ranking 2016–23 vs 2024–26) | PASS: ranking predicts (ρ 0.52); W's 2024–26 is lucky within the top 5% (haircut 22–25%); expected Lucid $11.4K, Topstep $7.6K/yr, still above his original | `docs/PREREG_SELBIAS_20261207.md` |
+| RISK250 | Lower risk per trade for a $250 budget (W, Lucid/Topstep) | No help: $1,300 on Lucid has the best $250 coverage (42%); lower risk delays payouts and adds fees. Add cash instead ($400 → 74%, $600 → 88%) | `docs/PREREG_RISK250_20261207.md` |
