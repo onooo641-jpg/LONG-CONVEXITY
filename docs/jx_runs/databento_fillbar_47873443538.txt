@@ -1,0 +1,3 @@
+FILLBAR-B Databento: 879 ambiguous trades, 786 distinct fill minutes
+  quote trades   : $8.6710 for all 786 minutes
+  quote ohlcv-1s : $0.1689 for all 786 minutes
