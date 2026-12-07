@@ -2912,6 +2912,65 @@ def job_upumpgt():
 JOBS["upumpgt"] = job_upumpgt
 
 
+def job_ufillbar():
+    """FILLBAR-B (docs/PREREG_FILLBAR_B_20261207.md): Dukascopy USATECHIDXUSD (Nasdaq-100 CFD) ticks for the ambiguous
+    fill minutes in data/public/fillbar_b_minutes.csv, plus the 5 minutes before each (basis). Sequential and paced;
+    on HTTP 429 it waits and retries a few times, then records the hour as missing. Output keeps only the needed minutes:
+    data/public/fillbar_b_ticks.parquet (minute, ms within the minute, mid, bid, ask)."""
+    import lzma
+    import struct
+    m = pd.read_csv(OUT / "fillbar_b_minutes.csv", parse_dates=["minute"])
+    want = set()
+    for t in m["minute"]:
+        t = pd.Timestamp(t).tz_convert("UTC") if pd.Timestamp(t).tzinfo else pd.Timestamp(t, tz="UTC")
+        for k in range(0, 6):
+            want.add(t - pd.Timedelta(minutes=k))
+    hours = sorted({w.floor("h") for w in want})
+    print(f"  ufillbar: {len(m)} ambiguous trades, {len(want)} minutes, {len(hours)} hour files", flush=True)
+    rows, missing, scale = [], [], None
+    for n, h in enumerate(hours):
+        url = (f"https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/{h.year}/{h.month - 1:02d}/{h.day:02d}/"
+               f"{h.hour:02d}h_ticks.bi5")
+        raw, st = b"", None
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "long-convexity-research/1.0"}),
+                                            timeout=40) as r:
+                    st, raw = r.status, r.read()
+                break
+            except urllib.error.HTTPError as e:
+                st = e.code
+                if e.code == 429:
+                    time.sleep(30 * (attempt + 1))
+                    continue
+                break
+            except Exception:  # noqa: BLE001
+                time.sleep(5)
+        time.sleep(0.4)
+        if st != 200 or not raw:
+            missing.append((h.isoformat(), st))
+            continue
+        try:
+            data = lzma.decompress(raw)
+        except Exception:  # noqa: BLE001
+            missing.append((h.isoformat(), "lzma"))
+            continue
+        for i in range(0, len(data) - 19, 20):
+            ms, ask, bid, _av, _bv = struct.unpack(">IIIff", data[i:i + 20])
+            ts = h + pd.Timedelta(milliseconds=ms)
+            mn = ts.floor("min")
+            if mn in want:
+                rows.append((mn, ms % 60000, ask, bid))
+        if n % 100 == 0:
+            print(f"  ufillbar: {n}/{len(hours)} hours, ticks kept {len(rows)}, missing {len(missing)}", flush=True)
+    df = pd.DataFrame(rows, columns=["minute", "ms", "ask_raw", "bid_raw"])
+    print(f"  ufillbar: done; ticks kept {len(df)}, hours missing {len(missing)}: {missing[:10]}", flush=True)
+    df.to_parquet(OUT / "fillbar_b_ticks.parquet")
+
+
+JOBS["ufillbar"] = job_ufillbar
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

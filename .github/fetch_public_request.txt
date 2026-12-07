@@ -1,2 +1,2 @@
-# bot news blackout: high-impact USD calendar
-unewscal
+# FILLBAR-B: Dukascopy Nasdaq-100 CFD ticks for the ambiguous fill minutes
+ufillbar
