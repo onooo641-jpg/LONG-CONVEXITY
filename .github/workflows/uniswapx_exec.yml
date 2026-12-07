@@ -32,6 +32,8 @@ jobs:
           HOURS="${{ inputs.hours || '5.5' }}"; REMAINING="${{ inputs.remaining }}"; [ -z "$REMAINING" ] && REMAINING=$(echo "$REQ" | awk '{print $2}')
           echo "DIR=$DIR" >> "$GITHUB_ENV"
           THIS=$(python3 -c "print(min(float('$HOURS'), float('$REMAINING')))")
+          # Parked by Jx (2026-12-07): no new session while .github/uniswapx_exec_parked exists.
+          if [ -f .github/uniswapx_exec_parked ]; then echo "parked"; echo "THIS=0" >> "$GITHUB_ENV"; echo "REMAINING=0" >> "$GITHUB_ENV"; exit 0; fi
           echo "session hours $THIS, remaining before $REMAINING"
           pip install --quiet requests || true
           mkdir -p "$DIR"; python3 tools/uniswapx_exec.py --selftest --dir "$DIR" 2>&1 | tee -a "$DIR/selftest.txt" || true
@@ -60,6 +62,6 @@ jobs:
           N=$(python3 -c "import re,os; p='$DIR/uniswapx_exec_summary.txt'; t=open(p).read() if os.path.exists(p) else ''; m=re.search(r'budget quote: (\\d+)', t); print(m.group(1) if m else 0)")
           echo "hours left after this session: $LEFT; RFQ-won orders with a budget quote: $N"
           # Registered stop: >= 150 orders or 96 h in total (docs/PREREG_820C_UNISWAPX_EXECUTABLE_20261207.md)
-          if python3 -c "import sys; sys.exit(0 if float('$LEFT') > 0.25 and int('$N') < 150 else 1)"; then
+          if [ ! -f .github/uniswapx_exec_parked ] && python3 -c "import sys; sys.exit(0 if float('$LEFT') > 0.25 and int('$N') < 150 else 1)"; then
             gh workflow run uniswapx_exec.yml --ref "${GITHUB_REF_NAME}" -f hours=5.5 -f remaining="$LEFT" -f dir="$DIR"
           fi
