@@ -1,0 +1,18 @@
+#883 one LucidFlex 50K account, $500 budget, CrossTrade $49/mo counted; certain_only, strict fills
+
+candidate                  SEARCH    VALID     HOLD   JUDGED | $500 covers (all / 2024-25) | 12-mo net median, <$0 | 1st payout
+W $1300                        74    6,692    5,913    6,290 |   24% /  23%               | $  2,198,  45% |  206 d (90% cash $4,363)
+friend original $1300       1,325    3,525    5,794    4,639 |   24% /  41%               | $  1,807,  40% |  142 d (90% cash $2,613)
+W $900                       -730    3,848      384    2,181 |   20% /   9%               | $    318,  49% |  338 d (90% cash $5,159)
+friend original $900          202    1,530    4,991    3,222 |   13% /  18%               | $   -371,  57% |  246 d (90% cash $4,712)
+NQ:ASIA $1300                  47    2,565    1,037    1,837 |   17% /  23%               | $   -588,  58% |  353 d (90% cash $2,858)
+NQ:LONDON $1300              -230    2,156     -137    1,375 |   10% /  14%               | $    -86,  52% |  212 d (90% cash $2,969)
+NQ:NY $1300                  -716    4,705    8,198    6,400 |   18% /  41%               | $  1,060,  34% |  144 d (90% cash $5,017)
+ES:NY $1300                 1,509    4,509   10,269    7,304 |   20% /  23%               | $  2,600,  34% |  173 d (90% cash $2,911)
+ES:LONDON $1300             1,144     -654     -635     -645 |    9% /   0%               | $   -588,  64% |  342 d (90% cash $5,560)
+NQ3 $1300                     131    3,155    3,889    3,816 |   10% /  32%               | $    359,  45% |  180 d (90% cash $4,322)
+ES2 $1300                     799   -1,353    2,770      667 |    3% /  14%               | $   -588,  69% |  266 d (90% cash $7,178)
+MIX3 $1300                  1,581      968    2,199    1,579 |   10% /  14%               | $   -668,  62% |  301 d (90% cash $5,436)
+
+Eligible (JUDGED and HOLDOUT > $0): W $1300, friend original $1300, W $900, friend original $900, NQ:ASIA $1300, NQ:NY $1300, ES:NY $1300, NQ3 $1300, ES2 $1300, MIX3 $1300
+PICK (highest $500 coverage, tie within 5 pts -> higher 12-mo median): ES:NY $1300

@@ -46,3 +46,19 @@ Measures:
 **Addendum A (before any result):** `recycle()` walks the end-of-day limit one trade per day. Bundles are therefore
 collapsed to one row per day with #877 addendum A's `daily()`, which is exact for trades that never overlap. The $1,200
 DLL cap is then applied to the day's total.
+
+## Result (2026-12-08; `docs/jx_runs/one_account_883_20261208.txt`, re-run identical)
+**Pick: ES NY session stream (#829) at $1,300.** No candidate is safe on $500.
+
+| Candidate (1 Lucid account) | JUDGED $/yr | HOLDOUT $/yr | $500 covers | 12-month net, median | below $0 at 12 months | cash for 90% |
+|---|---|---|---|---|---|---|
+| **ES NY $1,300 (Jx #829)** | **$7,304** | **$10,269** | 20% | **$2,600** | 34% | $2,911 |
+| W $1,300 (Jx) | $6,290 | $5,913 | 24% | $2,198 | 45% | $4,363 |
+| Friend original $1,300 | $4,639 | $5,794 | 24% | $1,807 | 40% | $2,613 |
+| NQ NY $1,300 (Jx #829) | $6,400 | $8,198 | 18% | $1,060 | 34% | $5,017 |
+| NQ3 bundle $1,300 | $3,816 | $3,889 | 10% | $359 | 45% | $4,322 |
+
+- CrossTrade at $49/mo, over the 140–200 days before the first payout, takes $230–330 of the $500 on its own.
+- The pick was chosen from 13 candidates on the same history, so it is optimistic. ES NY's SEARCH (2016–20) was only
+  $1,509/yr.
+- W at $1,300: SEARCH was only $74/yr. Under `certain_only`, W is far below its old allow-rule figures ($11.4K).
