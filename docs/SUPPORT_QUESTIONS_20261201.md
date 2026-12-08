@@ -28,8 +28,10 @@ $1,300).** The older list below is kept for the record; DayTraders, TTP, FFN, Fi
   hedging violation at Topstep?"
 - T4: "Is there a time limit for activating a passed Combine while I already have 5 funded accounts?"
 
-*Firms still without a verdict:* question 25's email (below) to Leeloo, Savius, Swiss Firmup, Hola Prime, The5ers,
-Earn2Trade, OneUp, TradersYard, LifeUpTrading, TickTickTrader, EmergeProfit (with the extra lines at the end of this file).
+*Firms still without a verdict:* question 25's email (below) to Earn2Trade, OneUp, TradersYard, LifeUpTrading,
+TickTickTrader, Swiss Firmup, EmergeProfit (with the extra lines at the end of this file). Hola Prime and The5ers are
+KILL from their official futures pages (#878 addendum B). Leeloo and Savius are likely bans (third-party): email only
+if you want it in writing.
 
 **Send these first (updated 2026-12-02 03:50 UTC), most money first:**
 0. **Topstep Q1** (the friend's strategy on your own account vs "coordinated trading"): the biggest line. Topstep 5 ×

@@ -105,3 +105,20 @@ Tradovate Prop directory: 29 firms. 26 already have repo verdicts; 3 are new (ad
 
 With #861's six unresolved firms, these are the only futures prop firms left without a verdict. Every firm on Tradovate
 Prop's 29-firm directory and Prop Firm Match's Malaysia + algo list now has one or is waiting on support.
+
+## Addendum B (2026-12-08): Jx's outside research checked against official pages and search
+| Firm | Outside claim | Checked | Status |
+|---|---|---|---|
+| Lucid | "deducts profits on trades closed under 3 minutes" | **Wrong.** Official 11404742: flagged only if > 50% of profits come from trades held ≤ 5 s. 11404728: "Automated trading systems and trade copiers are permitted". | in plan |
+| Topstep | bots need written approval | **Overstated.** Official 11187768 (TopstepX API access): own custom bots allowed, from your own device (no VPS/VPN/remote). The open question remains T1 (the friend's code). | in plan |
+| Hola Prime Futures | bots banned on futures | **Confirmed (official)**, holaprime.com/futures/prohibited-trading-practices: "not allowed to employ any kind of semi or fully automated trading like Bots, AI, etc. on all accounts". | **KILL (2)** |
+| The5ers Futures | "allowed with rules" | **Wrong for futures (official)**, futures FAQ "Is ... algorithmic trading ... allowed?": "No ... strictly forbidden". Terms: own automated software needs written approval. | **KILL (2)** unless written approval |
+| Leeloo | full automation banned | Third-party only (Propvator, TradingFunder); not on official pages we could read. | likely KILL; email optional |
+| Savius | bots/EAs banned | Third-party only (Propvator): third-party bots banned except platform-standard tools. | likely KILL; email optional |
+| EmergeProfit | bots OK, up to 4 accounts, own copying OK | **Conflicts** with third-party listings (EA/bots and copy trading prohibited; 3 live accounts). Site blocks automated reads. | likely KILL; email |
+| TickTickTrader | bots and copying explicitly banned | Not found anywhere. Propvator says the automation policy is unpublished. | unresolved; email |
+| Earn2Trade | NinjaTrader via Tradovate only, copiers banned | Consistent: copier ban official (12034590); Rithmic-NinjaTrader access ended 30 Jun 2026 (third-party). | unresolved; email |
+| OneUp | conflicting bot rules, max 3 funded, < 10 s banned | Consistent with official article 372 (no automation clause). | unresolved; email |
+| Swiss Firmup | dedicated "$5,000 Algo account" | **Not found** in any source. Funded accounts are real brokerage accounts (Sweet Futures / Dorman, third-party). | unresolved; email |
+| TradersYard | proprietary platform | Consistent with its own help centre (web/mobile platform). NinjaTrader not stated. | unresolved; email |
+| LifeUp | NinjaTrader via Tradovate, Malaysia unknown | Consistent. Official rule 1.7 bans external programs not authorised by LifeUp/NinjaTrader. | unresolved; email |
