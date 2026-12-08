@@ -151,3 +151,8 @@ If a firm answers yes to (1), (2) and (3), it goes through the full rules check 
 ## Lucid (bigger LucidFlex accounts, #879; added 2026-12-08)
 26. "Hello, for LucidFlex 100K and 150K with the Daily Loss Limit ON: what is the daily loss limit amount for each size,
     and what is the current one-time price and reset price for each? Thank you."
+
+## #878 unresolved firms (added 2026-12-08)
+Send question 25's email (above) to **OneUp Trader, TradersYard Futures and Earn2Trade**. For Earn2Trade, add:
+"My bot runs a different strategy on each account (not a copier). Does that count as 'batch execution across multiple
+accounts'?" For TradersYard, add: "Which platforms can futures accounts use (NinjaTrader 8 / Tradovate)?"
