@@ -2006,3 +2006,6 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   all prop workflows today succeeded (forward-822, forward-804b, radar 13:39, prop7 renders). No new rule-page change
   since the 18:30 note. FFN priced with the corrected evaluation rules: W $1,300 PASS if bots are allowed
   ($10.6K/yr 2024-26, cash $11.6K); added to the batched question. FILLBAR settled; nothing pending.
+- Check-in 2026-12-08 22:23 UTC (06:23 MYT 9 Dec): forward-822 scheduled 22:41 UTC had not run by 22:55 (GitHub
+  schedule delay; last log 08:17 UTC); no new workflow runs or rule-page changes since 20:23. Nothing else pending
+  without Jx (FFN/W and DayTraders/Z decisions open).
