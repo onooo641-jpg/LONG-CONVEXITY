@@ -105,8 +105,18 @@ FIRMS = {
                      "https://propshoptrader.com/platforms"], ("propshoptrader",)),
     "bluskyfaq": (["https://help.blusky.pro/en/", "https://bluskytrading.com/faq", "https://bluskytrading.com/rules"],
                   ("blusky",)),
+    # PROPSEARCH8 pass 3: Bulenox help-centre sections, PropShop answers (click-to-expand), BluSky conduct articles
+    "bulenoxhelp": ([f"https://bulenox.com/help-center/{x}" for x in ("qualification-account", "fast-track-account",
+                     "momentum-account", "master-account", "funded-account", "connection", "payment", "warning",
+                     "general")], ("bulenox",)),
+    "propshopexp": (["https://propshoptrader.com/help?market=Futures", "https://propshoptrader.com/help"], ("propshoptrader",)),
+    "bluskyrules": (["https://help.blusky.pro/en/articles/12069208-ethical-trading-conduct-policy-blusky-trading-company",
+                     "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
+                     "https://help.blusky.pro/en/articles/12109372-blusky-risk-team-reviews"], ("blusky.pro",)),
 }
-RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq"}
+RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules"}
+#: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
+EXPAND = {"bulenoxhelp", "propshopexp"}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.IGNORECASE)
@@ -115,11 +125,18 @@ WAIT = "networkidle"  # set to "domcontentloaded" by 'wait:dom' in the request f
 PAUSE = 0.0           # seconds between pages, set by 'pause:N' (sites that rate-limit)
 
 
-def grab(browser, url, raw=False):
+def grab(browser, url, raw=False, expand=False):
     page = browser.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
     try:
         r = page.goto(url, wait_until=WAIT, timeout=60000)
         page.wait_for_timeout(4000 if WAIT != "networkidle" else 1500)
+        if expand:
+            for el in page.query_selector_all('[aria-expanded="false"], details:not([open]) > summary')[:200]:
+                try:
+                    el.click(timeout=1500)
+                except Exception:  # noqa: BLE001, S110
+                    pass
+            page.wait_for_timeout(1500)
         txt = page.inner_text("body")[:60000]
         links = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
         d = {"status": r.status if r else None, "text": txt, "links": sorted(set(links))[:500]}
@@ -153,7 +170,7 @@ def main() -> int:
                 if u in seen:
                     continue
                 seen.add(u)
-                d = grab(b, u, firm in RAW_ALWAYS)
+                d = grab(b, u, firm in RAW_ALWAYS, firm in EXPAND)
                 if PAUSE:
                     import time
                     time.sleep(PAUSE)
