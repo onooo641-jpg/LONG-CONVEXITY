@@ -71,3 +71,52 @@ streams × $900/$1,300, worse of on-time and late) with FIRMFIT's loosened bar:
 - 2024–26 ≥ $3,000/yr;
 - 2021–23 ≥ $0;
 - cash ≤ $15,000 (5 accounts).
+
+## Addendum A (2026-12-08, Stage 0 read of render run 48085611316; before any pricing)
+
+Stage 0 so far (official pages, `data/public/prop7_render_taurus_..._blusky.json.gz`):
+
+| Firm | Malaysia | Own bot on funded | Execution path | Rules published | Stage 0 |
+|---|---|---|---|---|---|
+| Futureify | **prohibited** (Prohibited Countries article, updated 2026-09-28: "Malaysia") | EAs/copy trading allowed | NinjaTrader/Tradovate | yes | **KILL (1)** |
+| NextPropTrader | accepted (KYC FAQ whitelist lists Malaysia) | FAQ "Are trading bots permitted? Yes ... provided no HFT"; Terms (Aug 2025) "automated trading systems without prior approval" → **risk** | Rithmic / dxFeed only; FAQ "NinjaTrader is not officially supported ... a possible multi-brokerage solution may exist" → **risk** | yes (FAQ) except commission | **SURVIVES, priced as if allowed** |
+| Hyperticks | — | copy trading prohibited | no NinjaTrader / ProjectX (TradingView, DeepCharts, Volumetrica, ATAS, TradeSea, HyperT) | — | KILL (3) |
+| Taurus Arena | — | — | DeepChart, Volumetrica, ATAS, Quantower, TradingView only | — | KILL (3) |
+| Halcyon | — | bans coordinated trading across accounts / trading for others | Volumetrica / dxFeed | — | KILL (3) |
+| Phoenix, PropShop, Bulenox, BluSky | answers in accordions | — | — | — | pass 2 render (raw HTML) pending |
+
+NextProp has no same-strategy or other-person clause in the FAQ (only "account sharing is prohibited" and no hedging
+between funded accounts), so Z, W and the session streams are all eligible.
+
+### Stage 1: NextProp 50K "PRO" priced (fixed now, before any figure)
+
+Rules (all from nextproptrader.com home page plan table and FAQ, read 2026-12-08), as `XFARules`:
+- Evaluation: €169 for 30 days; $3,000 target; $2,500 trailing drawdown on real-time equity **including open profit**
+  (`intraday_trail_eval`, `realtime_eval`), stops at the starting balance; minimum 5 trading days (`combine_min_days`,
+  new mechanical field); 50 micros; no daily loss limit; no consistency. A bust or an expired term is priced as a new
+  €169 purchase (`reset` = `one_time_price`, `combine_max_days=30`). This is conservative: the real reset is €99 and
+  keeps the expiry, and an extension keeps progress.
+- Funded: same trailing drawdown on equity incl. open profit (`intraday_trail_funded`), locks at the start;
+  10 micros, +10 per $2,500 of balance up to 50 (`funded_ladder`); payout = everything above $52,500
+  (`payout_buffer=2500`), minimum $50, no cap, 100% split, one payout per 7 days (processing);
+  Consistency "Daily Lucky Punch": best day ≤ 20% of the account's **whole-history** net profit
+  (`consistency_lifetime`, new mechanical field; whole history = balance + gross paid out). "Lucky Punch" (one trade
+  ≤ 30%) is implied for one-trade-a-day books. Max 5 funded accounts.
+- Fees: €95 per month per trader (all funded accounts together), charged for the whole period (conservative);
+  CrossTrade $49/month per user. EUR priced at 1.20 USD (conservative; not looked up).
+- Commission: **not published** → assumed $1.24 per micro round turn (`net = gross − 1.24 × contracts`), marked risk.
+  $1.50 printed as information.
+- Trading hours: flat by 15:15 CT; Z, W and the session streams are flat before then.
+
+Strategies, windows, choice and PASS bar exactly as FIRMFIT:
+- Z / W / session streams at $900 and $1,300, 5 accounts, worse of on-time and 1 min late;
+- chosen on 2021–23; PASS = 2024–26 ≥ $3,000/yr, 2021–23 ≥ $0, max cash ≤ $15,000.
+- Max cash here includes the monthly fees (FIRMFIT's did not include CrossTrade).
+- Coin flip (1 account, 2021–23, 200 runs, seed 1) printed as information.
+
+**When inputs are known:** as FIRMFIT (choice on 2021–23 only; books use signals known at each bar).
+
+**What a pass means:** NextProp goes into the ONE batched question for Jx with $/yr at stake. The two risk points go in
+that question: bot approval (Terms vs FAQ) and NinjaTrader through Rithmic.
+
+Command: `uv run python -m scripts.nextprop_20261208 | tee docs/jx_runs/nextprop_20261208.txt`. Re-run once, identical.

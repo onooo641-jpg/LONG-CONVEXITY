@@ -378,3 +378,40 @@ REGISTER["LucidFlex 150K (own streams #829)"] = _lucid_big(
     "150K", "$2,700", "$265 / reset $265", "$9,000 target, $4,500 EOD, lock +$100 at +$4,600.",
     "5 days >= $250, 50% up to $3,000, min $500, 90%, 5 payouts.",
     "Funded 40/50/60/80/100 micros at <1K/<2K/<3K/<4.5K/4.5K+; eval 100.")
+
+
+# ---------------------------------------------------------------------- PROPSEARCH8 (2026-12-08): NextPropTrader 50K
+NPT = "nextproptrader.com/en/faq?category="
+REGISTER["NextPropTrader 50K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", NPT + "npt-kb-kyc", "'Is my country accepted?' whitelist lists Malaysia."),
+    "bots_own_strategy": ("risk", NPT + "npt-kb-trading", "FAQ: 'Automated strategies and trading bots are permitted provided "
+                          "they do not perform high-frequency trading'. Terms of Service (Aug 2025): 'Use automated trading "
+                          "systems without prior approval' prohibited. Batched question: is prior approval needed?"),
+    "coordination_other_people": ("ok", NPT + "npt-kb-trading", "Only account sharing is prohibited; no same-strategy or "
+                                  "other-person clause on the FAQ or Terms."),
+    "hedging_cross_account_firm_user": ("modelled", NPT + "npt-kb-trading", "No hedging within an account or between funded "
+                                        "accounts; 5 copies trade the same direction; session set uses no_cross_hedge."),
+    "account_caps": ("modelled", NPT + "npt-kb-trading", "Max 5 funded at once; evaluations unlimited."),
+    "purchase_limits_availability": ("ok", NPT + "npt-kb-lifecycle", "Sizes 10K-250K; extensions any number of times."),
+    "fees_price_reset_activation": ("modelled", "nextproptrader.com", "50K EUR169 / 30 days; reset EUR99 (priced as EUR169); "
+                                    "funded fee EUR95 / 30 days per trader (npt-kb-funded); EUR at 1.20."),
+    "commission": ("risk", "nextproptrader.com", "Not published. Assumed $1.24 per micro round turn; $1.50 information."),
+    "eval_target_drawdown": ("modelled", NPT + "npt-kb-evaluation", "$3,000 target; $2,500 trailing on real-time equity incl. "
+                             "open profit, stops at start balance; touching it is a breach."),
+    "eval_consistency_min_days_time_limit": ("modelled", NPT + "npt-kb-evaluation", "No consistency; 5 trading days "
+                                             "(combine_min_days); 30 days (combine_max_days)."),
+    "daily_loss_limit": ("ok", NPT + "npt-kb-evaluation", "None beyond the trailing drawdown."),
+    "funded_drawdown_lock": ("modelled", NPT + "npt-kb-funded", "Same trailing (incl. open profit), stops at start balance."),
+    "payout_rules": ("modelled", NPT + "npt-kb-payouts", "Above $52,500 only; min $50; no cap; 100% split; next payout after "
+                     "the previous is paid (7 days modelled); Daily Lucky Punch 20% whole history (consistency_lifetime)."),
+    "scaling_plan_contract_caps": ("modelled", NPT + "npt-kb-funded", "Eval 50 micros; funded 10 micros +10 per $2,500 up to 50."),
+    "move_to_live_or_callup": ("ok", NPT + "npt-kb-company", "Evaluation and funded accounts are simulated; no call-up found."),
+    "activity_inactivity": ("ok", NPT + "npt-kb-funded", "No inactivity rule found; funded fee must be paid every 30 days."),
+    "trading_hours_flat": ("ok", NPT + "npt-kb-trading", "Flat by 15:15 CT, no overnight/weekend; the books are intraday."),
+    "news_rules": ("ok", NPT + "npt-kb-trading", "News trading permitted."),
+    "hold_time_microscalping_hft": ("ok", NPT + "npt-kb-trading", "HFT prohibited; the books hold minutes to hours."),
+    "copy_trading_limits": ("ok", NPT + "npt-kb-trading", "Copying between own accounts and external copiers permitted."),
+    "device_ip_vps": ("risk", NPT + "npt-kb-platforms", "NinjaTrader 'not officially supported'; a multi-brokerage (Rithmic) "
+                      "connection 'may exist'. Batched question. No VPS/IP rule found."),
+    "stacking_gambling_rolling": ("ok", NPT + "npt-kb-funded", "Consistency rule targets 'gambling'; modelled. Fixed risk."),
+}

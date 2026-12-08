@@ -245,6 +245,12 @@ class XFARules:
     intraday_trail_funded: bool = False
     #: Evaluation floor trails the intra-trade equity high as well (intraday-trailing evaluations, e.g. DayTraders Trail).
     intraday_trail_eval: bool = False
+    #: Evaluation passes only after at least this many trading days in it (NextPropTrader: 5). None = no minimum.
+    combine_min_days: int | None = None
+    #: Consistency measured over the funded account's whole history, not since the last payout (NextPropTrader "Daily
+    #: Lucky Punch": best day <= ``consistency_target`` x total net profit since the account was created, payouts
+    #: included). False = since the last payout (Topstep, default).
+    consistency_lifetime: bool = False
 
     monthly: float = 49.0
     reset: float = 49.0
@@ -282,6 +288,9 @@ class _Account:
     active_days: list = field(default_factory=list)
     #: Time of this account's last payout (for ``payout_every_days``).
     last_payout_ts: object = None
+    #: Whole-history consistency (``consistency_lifetime``): best day since creation and gross paid out so far.
+    life_best: float = 0.0
+    paid_total: float = 0.0
 
     def floor(self, limit: float, locks_at: float | None, lock_level: float = 0.0,
               static: bool = False) -> float:
@@ -510,8 +519,11 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
 
         if not funded:
             account.best_day = max(account.best_day, day)
+            account.days_traded += 1
             consistent = (rules.combine_consistency is None
                           or account.best_day <= rules.combine_consistency * account.balance)
+            if rules.combine_min_days is not None and account.days_traded < rules.combine_min_days:
+                consistent = False
             target = rules.phase2_target if account.phase == 2 else rules.profit_target
             if account.balance >= target and consistent and not hard_dll:
                 if rules.phase2_target is not None and account.phase == 1:
@@ -539,6 +551,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             account.winning_days += 1
         account.days_traded += 1
         account.best_day = max(account.best_day, day)
+        account.life_best = max(account.life_best, day)
 
         if hard_dll or account.balance <= account.floor(rules.funded_loss_limit,
                                                         rules.mll_locks_at, rules.lock_level,
@@ -567,6 +580,11 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
                   and account.peak >= rules.mll_locks_at)
         if rules.consistency_target is None:
             days_ok = account.winning_days >= rules.winning_days_required
+        elif rules.consistency_lifetime:
+            total = account.balance + account.paid_total
+            days_ok = total > 0 and account.life_best <= rules.consistency_target * total
+            if rules.payout_needs_both:
+                days_ok = days_ok and account.winning_days >= rules.winning_days_required
         else:
             since = account.balance - (account.after_payout or 0.0)
             days_ok = (account.days_traded >= rules.consistency_days and since > 0
@@ -600,6 +618,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             account.days_traded, account.best_day = 0, 0.0
             account.after_payout = account.balance
             account.last_payout_ts = exit_ts
+            account.paid_total += amount
             if rules.payout_locks_mll:
                 account.paid_out = True
             gross += amount
