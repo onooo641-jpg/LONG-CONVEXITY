@@ -131,3 +131,17 @@ Command: `uv run python -m scripts.nextprop_20261208 | tee docs/jx_runs/nextprop
 | PropShop | OFAC-listed countries only excluded (Malaysia fine); Tickblaze/Rithmic; answer to "Can I automate trades or copy between accounts?" loads only on click | pass 3 (click-to-expand, public text) |
 
 Bulenox pricing (session streams × $900/$1,300, FIRMFIT bar) is pre-registered in addendum C once its Help Center rules are read.
+
+## NextProp result (2026-12-08; `docs/jx_runs/nextprop_20261208.txt`, re-run identical)
+
+Priced as if bots and NinjaTrader-via-Rithmic are allowed; 5 accounts, worse of on-time and late:
+
+| Strategy | 2021–23 | 2024–26 | Max cash |
+|---|---|---|---|
+| Z $1,300 | −$12,212 | $3,468 | $82,892 |
+| W $900 (chosen on 2021–23) | $4,961 | −$11,137 | $32,591 |
+| Session $900 | −$8,739 | −$4,952 | $26,194 |
+
+**FAIL.** The drawdown trails open profit in real time (a winner that reverses before its target ratchets the floor up),
+and each bust or expired 30-day term costs €169. The coin flip (1 account, 2021–23) median is −$2,432 (6% > 0): the
+structure works against the trader. With commission at $1.50 it is worse. No batched question for NextProp.
