@@ -80,3 +80,5 @@ Kill early if no stream survives step 2 with SEARCH > 0.
 ## Addendum B (after a crash, before any result was printed)
 The first run crashed in the loss-limit model on `OR5 ES`, which has 1 trade in 10 years (`OR5 NQ` has 0). Mechanical fix:
 a stream with fewer than 2 trades in a window scores $0 there. No rule, pool or bar changed.
+Second crash, also before any result was printed: `OR5 NQ` (4 trades in HOLDOUT) gives the account model an empty timeline.
+Same treatment: it scores $0 in that window.
