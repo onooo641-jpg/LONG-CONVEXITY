@@ -1,280 +1,66 @@
-savius https://savius.com/: 202, text 50
-savius https://www.savius.com/: 202, text 176
-savius https://saviusfunding.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://saviusfunding.com/
+ticktick https://tickticktrader.com/: 403, text 266
+ticktick https://tickticktrader.com/terms-conditions: 403, text 266
+ticktick https://help.tickticktrader.com/: 403, text 271
+ticktick https://tickticktrader.com/faq: 403, text 266
+emergeprofit https://emergeprofit.com/: 403, text 264
+emergeprofit https://help.emergeprofit.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.emergeprofit.com/
 Call log:
-  - navigating to "https://saviusfunding.com/", waiting until "networkidle"
+  - navigating to "https://help.emergeprofit.com/", waiting until "domcontentloaded"
 , text 0
-savius https://help.savius.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.savius.com/
+emergeprofit https://emergeprofit.com/faq: 403, text 264
+lifeup https://www.lifeuptrading.com/en-us: 200, text 14800
+lifeup https://help.lifeuptrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.lifeuptrading.com/
 Call log:
-  - navigating to "https://help.savius.com/", waiting until "networkidle"
+  - navigating to "https://help.lifeuptrading.com/", waiting until "domcontentloaded"
 , text 0
-ticktick https://tickticktrader.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://tickticktrader.com/", waiting until "networkidle"
-, text 0
-ticktick https://tickticktrader.com/terms-conditions: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://tickticktrader.com/terms-conditions", waiting until "networkidle"
-, text 0
-ticktick https://help.tickticktrader.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://help.tickticktrader.com/", waiting until "networkidle"
-, text 0
-ticktick https://tickticktrader.com/faq: 404, text 61
-oneup https://oneuptrader.com/: 200, text 10391
-oneup https://www.oneuptrader.com/: 200, text 10391
-oneup https://help.oneuptrader.com/: 200, text 982
-oneup https://oneuptrader.com/faq: 200, text 10391
-oneup https://help.oneuptrader.com/article/376-profit-info: 200, text 6293
-oneup https://help.oneuptrader.com/article/488-express-funding-how-does-it-work: 200, text 4684
-oneup https://oneuptrader.helpscoutdocs.com/article/365-steps-to-getting-funded: 200, text 1421
-oneup https://oneuptrader.helpscoutdocs.com/article/365-steps-to-getting-funded?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 1421
-oneup https://oneuptrader.helpscoutdocs.com/article/370-what-if-i-dont-do-well?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 464
-oneup https://oneuptrader.helpscoutdocs.com/article/372-funded-trader-rules: 200, text 2496
-oneup https://oneuptrader.helpscoutdocs.com/article/376-profit-info?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 6293
-oneup https://oneuptrader.helpscoutdocs.com/article/379-what-are-the-account-options?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 559
-oneup https://oneuptrader.helpscoutdocs.com/article/380-supported-platforms?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 927
-oneup https://oneuptrader.helpscoutdocs.com/article/387-what-are-the-rules-of-the-evaluation: 200, text 2358
-oneup https://oneuptrader.helpscoutdocs.com/article/387-what-are-the-rules-of-the-evaluation?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 2358
-oneup https://oneuptrader.helpscoutdocs.com/article/390-permissible-products-times?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 3033
-oneup https://www.oneuptrader.com/privacy-policy/: 200, text 7912
-oneup https://www.oneuptrader.com/terms-conditions/: 200, text 27459
-oneup https://help.oneuptrader.com/category/301-evaluation-platform-connection-guides: 200, text 637
-oneup https://help.oneuptrader.com/category/302-evaluation-faqs: 200, text 802
-oneup https://help.oneuptrader.com/category/303-billing-and-membership: 200, text 393
-oneup https://help.oneuptrader.com/category/304-funded-traders-rules-and-guidelines: 200, text 488
-oneup https://help.oneuptrader.com/category/305-evaluation-rules-and-guidelines: 200, text 434
-oneup https://help.oneuptrader.com/category/408-featured-articles: 200, text 422
-oneup https://help.oneuptrader.com/collection/298-faq: 200, text 476
-oneup https://help.oneuptrader.com/collection/393-about: 200, text 4479
-oneup https://help.oneuptrader.com/collection/396-how-it-works: 200, text 1421
-oneup https://help.oneuptrader.com/collection/402-contact-us: 200, text 10391
-oneup https://help.oneuptrader.com/collection/405-trader-login: 200, text 1712
-oneup https://help.oneuptrader.com/article/381-can-i-reset-my-balance: 200, text 708
-oneup https://oneuptrader.helpscoutdocs.com/article/371-how-does-the-billing-work: 200, text 2512
-oneup https://oneuptrader.helpscoutdocs.com/article/381-can-i-reset-my-balance: 200, text 708
-oneup https://help.oneuptrader.com/article/372-funded-trader-rules: 200, text 2496
-oneup https://oneuptrader.helpscoutdocs.com/article/367-economic-release-calendar: 200, text 2269
-oneup https://oneuptrader.helpscoutdocs.com/article/378-funded-trader-permissible-products: 200, text 2256
-oneup https://oneuptrader.helpscoutdocs.com/article/386-funded-trader-dynamic-scaling-targets: 200, text 855
-oneup https://help.oneuptrader.com/article/387-what-are-the-rules-of-the-evaluation: 200, text 2358
-oneup https://help.oneuptrader.com/article/325-quantower-connection-guide: 200, text 2548
-oneup https://help.oneuptrader.com/article/328-license-key: 200, text 250
-oneup https://help.oneuptrader.com/article/334-multicharts: 200, text 4144
-oneup https://help.oneuptrader.com/article/336-esignal-connection-guide: 200, text 3167
-oneup https://help.oneuptrader.com/article/348-volfix-connection-guide: 200, text 2781
-oneup https://help.oneuptrader.com/article/349-trade-navigator-connection-guide: 200, text 3128
-oneup https://help.oneuptrader.com/article/355-atas-order-flow-trading-connection-guide: 200, text 6251
-oneup https://help.oneuptrader.com/article/356-sierra-chart-connection-guide: 200, text 4766
-uprofit https://uprofit.com/: 200, text 6248
-uprofit https://www.uprofit.com/: 200, text 6248
-uprofit https://help.uprofit.com/: 404, text 179
-uprofit https://uprofit.com/faq: 404, text 2898
-uprofit https://uprofit.com/help: 200, text 3129
-uprofit https://uprofit.com/platforms: 200, text 3672
-uprofit https://uprofit.com/privacy-policy: 200, text 23183
-uprofit https://uprofit.com/terms-and-conditions: 200, text 17590
-uprofit https://uprofit.com/help/-how-do-evaluation-programs-work-38337950337940: 200, text 5703
-uprofit https://uprofit.com/help/benefits-of-uprofit-day-accounts-34553700689940: 200, text 5282
-uprofit https://uprofit.com/help/how-does-the-virtual-live-stage-of-the-one-50k-account-work-49177546289300: 200, text 3979
-uprofit https://uprofit.com/help/uprofit-flex-live-virtual-10k-54395343573908: 200, text 4261
-uprofit https://uprofit.com/help/uprofit-soft-live-virtual-10k-54394490735252: 200, text 4333
-uprofit https://uprofit.com/es/terminos-y-condiciones: 200, text 18015
-uprofit https://uprofit.com/pt/termos-e-condi%C3%A7%C3%B5es: 200, text 8579
-uprofit https://uprofit.com/fr/aide/-comment-fonctionnent-les-programmes-devaluation--38337950337940: 200, text 6624
-uprofit https://uprofit.com/help/-copy-trading-tool-38898240741012: 200, text 7836
-uprofit https://uprofit.com/help/-markets-and-trading-hours-38279727543188: 200, text 5195
-uprofit https://uprofit.com/help/-restricted-countries-41564123018772: 200, text 3739
-uprofit https://uprofit.com/help/-uprofit-trader-customer-support-policies-38248385897364: 200, text 5058
-uprofit https://uprofit.com/help/-withdrawals-with-rise-38407535508756: 200, text 6179
-uprofit https://uprofit.com/help/connection-guide-for-tradingview-and-rollover-38278064952468: 200, text 6246
-uprofit https://uprofit.com/help/connection-guide-for-tradoverse-and-rollover-38278610869908: 200, text 6133
-uprofit https://uprofit.com/help/frequently-asked-questions-faq-37099908504724: 200, text 5665
-uprofit https://uprofit.com/help/from-evaluation-to-virtual-live-steps-to-activate-your-account-38340443515156: 200, text 5424
-uprofit https://uprofit.com/help/how-does-consistency-work-in-the-one-50k-evaluation-account-49114398588180: 200, text 4259
-uprofit https://uprofit.com/help/how-does-the-one-50k-account-work-49114317399828: 200, text 4585
-uprofit https://uprofit.com/help/terms-and-conditions-uprofit-league-42347352972180: 200, text 13414
-uprofit https://uprofit.com/help/trading-best-practices-guide-38280308499604: 200, text 25275
-uprofit https://uprofit.com/help/trading-parameters-for-our-day-accounts-38280041407892: 200, text 10445
-uprofit https://uprofit.com/help/uprofit-day-100k-program-32527561378068: 200, text 4205
-uprofit https://uprofit.com/help/uprofit-day-150k-program-32527818560148: 200, text 4242
-uprofit https://uprofit.com/help/uprofit-day-50k-program-32527248207124: 200, text 4215
-uprofit https://uprofit.com/help/uprofit-day-connection-guide-32547673792276: 200, text 4012
-uprofit https://uprofit.com/help/uprofit-day-payout-policy-32526417608212: 200, text 6316
-uprofit https://uprofit.com/help/uprofit-day-virtual-live-100k-32528820458772: 200, text 4461
-uprofit https://uprofit.com/help/uprofit-day-virtual-live-150k-32529076874260: 200, text 4510
-uprofit https://uprofit.com/help/uprofit-day-virtual-live-50k-32527978526612: 200, text 4350
-uprofit https://uprofit.com/help/uprofit-flex-100k-52062454952980: 200, text 4158
-uprofit https://uprofit.com/help/uprofit-flex-10k-54395134778260: 200, text 4108
-uprofit https://uprofit.com/help/uprofit-flex-150k-52062432918292: 200, text 4168
-uprofit https://uprofit.com/help/uprofit-flex-50k-52062400375060: 200, text 4142
-uprofit https://uprofit.com/help/uprofit-flex-benefits-52062496182036: 200, text 4615
-uprofit https://uprofit.com/help/uprofit-flex-frequently-asked-questions-52062809229460: 200, text 6532
-uprofit https://uprofit.com/help/uprofit-flex-live-virtual-100k-52062625551636: 200, text 4524
-tradersyard https://tradersyard.com/: 200, text 11688
-tradersyard https://www.tradersyard.com/: 200, text 11688
-tradersyard https://help.tradersyard.com/: 200, text 657
-tradersyard https://tradersyard.com/futures: 404, text 63
-tradersyard https://help.tradersyard.com/en/articles/16414108-country-restrictions-for-tradersyard-challenges: 200, text 1270
-tradersyard https://help.tradersyard.com/en/collections/19706904-general-faqs: 200, text 359
-tradersyard https://tradersyard.com/legal/cookie-declaration: 200, text 15129
-tradersyard https://tradersyard.com/legal/imprint: 200, text 5424
-tradersyard https://tradersyard.com/legal/privacy-policy: 200, text 37396
-tradersyard https://tradersyard.com/legal/risk-disclaimer: 200, text 6547
-tradersyard https://tradersyard.com/legal/terms-conditions: 200, text 58824
-tradersyard https://tradersyard.com/rules: 200, text 8337
-tradersyard https://help.tradersyard.com/en/collections/19703248-general-information: 200, text 348
-tradersyard https://help.tradersyard.com/en/collections/19703259-tradersyard-web-platform: 200, text 403
-tradersyard https://help.tradersyard.com/en/collections/19703261-tradersyard-mobile-platform: 200, text 228
-tradersyard https://help.tradersyard.com/en/collections/19707130-tournaments: 200, text 160
-tradersyard https://help.tradersyard.com/en/collections/19715091-instant-account-guide: 200, text 456
-tradersyard https://help.tradersyard.com/en/collections/19715261-1-step-account-guide: 200, text 368
-tradersyard https://help.tradersyard.com/en/collections/19715275-2-step-account-guide: 200, text 427
-tradersyard https://help.tradersyard.com/en/collections/19716034-affiliate-program: 200, text 141
-tradersyard https://help.tradersyard.com/en/collections/19716951-giveaway-accounts: 200, text 445
-tradersyard https://help.tradersyard.com/en/collections/19720724-request-reward: 200, text 153
-tradersyard https://help.tradersyard.com/en/collections/19826050-futures-account-guide: 200, text 866
-tradersyard https://help.tradersyard.com/en/articles/16188200-getting-started-general-information: 200, text 699
-tradersyard https://help.tradersyard.com/en/articles/16188350-accounts-plans-platform: 200, text 777
-tradersyard https://help.tradersyard.com/en/articles/18852715-futures-challenge-overview: 200, text 3151
-tradersyard https://help.tradersyard.com/en/articles/18852741-funded-allocation-multiple-accounts: 200, text 2460
-tradersyard https://help.tradersyard.com/en/articles/18852751-futures-eligibility-country-restrictions: 200, text 1208
-tradersyard https://tradersyard.com/rules?type=premium&category=account-trading-conditions: 200, text 6723
-tradersyard https://tradersyard.com/rules?type=premium&category=move-to-live-account: 200, text 15868
-tradersyard https://tradersyard.com/rules?type=standard&category=account-trading-conditions: 200, text 6724
-tradersyard https://tradersyard.com/rules?type=standard&category=move-to-live-account: 200, text 15868
-tradersyard https://help.tradersyard.com/en/articles/16188437-trading-rules-risk-management: 200, text 651
-tradersyard https://help.tradersyard.com/en/articles/16188564-billing-fees-refunds: 200, text 1064
-tradersyard https://help.tradersyard.com/en/articles/16188622-rewards-payments: 200, text 788
-tradersyard https://help.tradersyard.com/en/articles/16188758-verification-legal: 200, text 587
-tradersyard https://shop.tradersyard.com/affiliate-terms-of-use/: 200, text 6721
-tradersyard https://help.tradersyard.com/en/articles/16130524-start-your-first-challenge: 200, text 1386
-tradersyard https://help.tradersyard.com/en/articles/16130586-the-challenge-dashboard: 200, text 2594
-tradersyard https://help.tradersyard.com/en/articles/16130730-connect-your-challenge-or-tournament-to-the-tradersyard-web-platform: 200, text 1118
-tradersyard https://help.tradersyard.com/en/articles/16132647-welcome-to-the-yard: 200, text 1673
-tradersyard https://help.tradersyard.com/en/articles/16132967-start-trading: 200, text 1008
-tradersyard https://help.tradersyard.com/en/collections/19703249-quick-start-guide: 200, text 246
-tradersyard https://help.tradersyard.com/en/articles/16133113-connect-to-a-tradersyard-challenge: 200, text 1060
-tradersyard https://help.tradersyard.com/en/articles/16136228-connecting-with-multiple-accounts: 200, text 1069
-earn2trade https://www.earn2trade.com/: 200, text 7442
-earn2trade https://earn2trade.com/faq: 404, text 33
-earn2trade https://help.earn2trade.com/: 200, text 1241
-earn2trade https://www.earn2trade.com/blog/how-funded-trading-accounts-work/: 200, text 25053
-earn2trade https://www.earn2trade.com/customer-support-policy: 200, text 7432
-earn2trade https://www.earn2trade.com/privacy-policy: 200, text 3601
-earn2trade https://www.earn2trade.com/terms-and-conditions: 200, text 49932
-earn2trade https://help.earn2trade.com/en/collections/15877353-start-here-programs: 200, text 979
-earn2trade https://help.earn2trade.com/en/collections/4640989-trading-rules: 200, text 952
-earn2trade https://help.earn2trade.com/en/collections/902285-billing-pricing-resets: 200, text 710
-earn2trade https://help.earn2trade.com/en/collections/902290-futures-trading-basics-education: 200, text 557
-earn2trade https://help.earn2trade.com/en/collections/902300-about-earn2trade-legal: 200, text 371
-earn2trade https://help.earn2trade.com/en/collections/902307-platforms-data-feeds-setup: 200, text 1469
-earn2trade https://help.earn2trade.com/en/collections/902361-funding-withdrawals: 200, text 770
-earn2trade https://help.earn2trade.com/en/articles/17779875-how-many-contracts-can-i-trade-on-my-evaluation-or-livesim-live-account?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=text_link: 200, text 1630
-earn2trade https://help.earn2trade.com/en/articles/3292356-what-is-a-trailing-drawdown?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=text_link: 200, text 1922
-earn2trade https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=text_link: 200, text 3245
-earn2trade https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=text_link: 200, text 4998
-earn2trade https://help.earn2trade.com/en/articles/8117088-drawdown-types?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=text_link: 200, text 2147
-earn2trade https://help.earn2trade.com/en/articles/8129235-what-is-a-fixed-drawdown?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=text_link: 200, text 1973
-earn2trade https://www.earn2trade.com/blog/category/funded-trader-guide/: 200, text 7978
-earn2trade https://www.earn2trade.com/blog/category/futures-trading/: 200, text 7316
-earn2trade https://www.earn2trade.com/blog/decision-fatigue-in-funded-trading/: 200, text 24359
-earn2trade https://www.earn2trade.com/blog/fobi-vs-fomo-in-funded-trading/: 200, text 19199
-earn2trade https://www.earn2trade.com/blog/loss-aversion-in-funded-trading/: 200, text 22598
-earn2trade https://www.earn2trade.com/blog/trailing-drawdown-explained/: 200, text 22551
-earn2trade https://www.earn2trade.com/blog/transition-from-evaluation-to-funded-trading/: 200, text 18162
-earn2trade https://www.earn2trade.com/how-funded-trading-accounts-work/: 404, text 33
-earn2trade https://www.earn2trade.com/termsofuse?utm_source=e2t_blog&utm_medium=blog_cta&utm_campaign=how-funded-trading-accounts-work&utm_content=footer_cta: 404, text 33
-earn2trade https://help.earn2trade.com/en/articles/2547638-i-m-not-an-american-us-citizen-can-i-still-get-funded: 200, text 1649
-earn2trade https://help.earn2trade.com/en/articles/16295753-earn2trade-eligibility-requirements: 200, text 1649
-earn2trade https://help.earn2trade.com/en/articles/18682229-what-is-earn2trade-access: 200, text 1919
-earn2trade https://help.earn2trade.com/en/articles/18682339-what-are-access-evaluation-rules: 200, text 1508
-earn2trade https://help.earn2trade.com/en/articles/18682478-how-does-drawdown-work-on-an-access-livesim-account: 200, text 2510
-earn2trade https://help.earn2trade.com/en/articles/18682865-what-happens-when-i-complete-my-access-evaluation: 200, text 3607
-earn2trade https://help.earn2trade.com/en/articles/18683226-how-do-livesim-withdrawals-work-in-access: 200, text 3500
-earn2trade https://help.earn2trade.com/en/articles/5374680-differences-between-trader-career-path-gauntlet-mini-earn2trade-access-and-livesim-live-accounts: 200, text 3334
-earn2trade https://help.earn2trade.com/en/articles/5660666-can-i-have-multiple-trader-career-path-gauntlet-mini-and-live-livesim-accounts: 200, text 2555
-earn2trade https://help.earn2trade.com/en/articles/6863807-what-is-the-difference-between-tcp25-tcp50-and-tcp100-and-the-tcp-growth-plan: 200, text 2471
-earn2trade https://help.earn2trade.com/en/articles/9464833-can-i-take-a-break-from-my-evaluation-or-funded-trading-account: 200, text 2200
-earn2trade https://help.earn2trade.com/en/collections/19822082-earn2trade-access: 200, text 571
-earn2trade https://help.earn2trade.com/en/articles/12034590-am-i-allowed-to-copy-trades-across-multiple-accounts: 200, text 2394
-earn2trade https://help.earn2trade.com/en/articles/17779875-how-many-contracts-can-i-trade-on-my-evaluation-or-livesim-live-account: 200, text 1630
-earn2trade https://help.earn2trade.com/en/articles/3224526-are-there-any-restrictions-on-when-i-can-trade-in-my-evaluation-account: 200, text 2078
-earn2trade https://help.earn2trade.com/en/articles/3292356-what-is-a-trailing-drawdown: 200, text 1922
-aquafutures https://aquafutures.io/: 200, text 20465
-aquafutures https://www.aquafutures.io/: 200, text 20465
-aquafutures https://intercom.help/aquafutures-help-center/en/: 200, text 566
-aquafutures https://intercom.help/aquafutures-help-center/en: 200, text 566
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692085-introduction-to-aquafutures: 200, text 2525
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692096-getting-the-most-out-of-aquafutures-support: 200, text 2125
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692102-futures-instrument-list-codes: 200, text 7680
-aquafutures https://intercom.help/aquafutures-help-center/en/collections/19675662-getting-started: 200, text 558
-aquafutures https://intercom.help/aquafutures-help-center/en/collections/19675677-trading-rules-and-guidelines: 200, text 476
-aquafutures https://intercom.help/aquafutures-help-center/en/collections/19683758-reward-information: 200, text 294
-aquafutures https://intercom.help/aquafutures-help-center/en/collections/19685956-trading-platforms: 200, text 1381
-aquafutures https://intercom.help/aquafutures-help-center/en/collections/19749869-models: 200, text 586
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863742-prohibited-trading-strategies: 200, text 14239
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/16934770-old-daily-account-rules: 200, text 12325
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/16934774-old-standard-account-rules: 200, text 12274
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/16934775-instant-account-rules: 200, text 12451
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy: 200, text 9107
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692107-how-do-giveaways-work: 200, text 4279
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692173-kyc-aml-policies: 200, text 3912
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892657-understanding-risk-settings-in-tradovate: 200, text 5641
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/17341251-what-is-the-aquafunded-futures-live-account: 200, text 12276
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/18596076-daily: 200, text 7228
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/18596814-bolt: 200, text 6814
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/18597515-flex-no-daily-loss: 200, text 5591
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/18597529-flex-daily-loss: 200, text 5622
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692106-can-i-use-someone-else-s-card: 200, text 1348
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692169-ongoing-aml-monitoring: 200, text 844
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692175-ongoing-kyc-documentation-monitoring: 200, text 968
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692179-ip-usage-devices-and-location: 200, text 6184
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692184-restricted-territories: 200, text 1791
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15692209-trading-hours: 200, text 1807
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863772-can-someone-else-trade-my-account: 200, text 757
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863773-what-are-the-commissions-for-each-trade: 200, text 4821
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863780-what-is-the-rapid-review-guarantee: 200, text 3198
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863787-how-many-funded-accounts-am-i-allowed-at-once: 200, text 1293
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863789-2-price-limit-rule: 200, text 1797
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/16759305-inactivity-rule: 200, text 1814
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15863792-do-you-have-a-reward-guarantee: 200, text 1037
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892633-aquafutures-platform-overview: 200, text 1963
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892636-how-to-trade-on-deepcharts: 200, text 3407
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892637-deepcharts-faq: 200, text 1951
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892639-deepcharts-login-installation-instructions: 200, text 3928
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892642-getting-started-with-deepcharts: 200, text 2075
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892643-how-to-log-in-and-log-out-of-tradovate: 200, text 2498
-aquafutures https://intercom.help/aquafutures-help-center/en/articles/15892645-how-to-place-and-close-trades-in-tradovate: 200, text 3927
-saviusllc https://www.saviusllc.com/: 202, text 50
-saviusllc https://saviusllc.com/: 202, text 50
-tradovateprop https://prop.tradovate.com/find-a-prop-firm: 200, text 11653
-tradovateprop https://prop.tradovate.com/guides/connect-ninjatrader-to-prop-firm?hsLang=en: 200, text 12075
-tradovateprop https://prop.tradovate.com/platform/getting-started?hsLang=en: 200, text 9830
-tradovateprop https://prop.tradovate.com/platform?hsLang=en: 200, text 7386
-tradovateprop https://prop.tradovate.com/guides/connect-ninjatrader-to-prop-firm: 200, text 12075
-tradovateprop https://prop.tradovate.com/platform/getting-started: 200, text 9830
-tradovateprop https://prop.tradovate.com/blogs/manual-lockout-tradovate-prop?hsLang=en: 200, text 12192
-tradovateprop https://prop.tradovate.com/platform: 200, text 7386
-tradovateprop https://prop.tradovate.com/blogs/get-funded-as-a-prop-trader: 200, text 11464
-tradovateprop https://prop.tradovate.com/blogs/how-prop-futures-are-regulated: 200, text 15081
-tradovateprop https://prop.tradovate.com/blogs/manual-lockout-tradovate-prop: 200, text 12192
-tradovateprop https://prop.tradovate.com/blogs/connect-prop-account-to-tradingview/: 200, text 9650
-tradovateprop https://prop.tradovate.com/blogs/prop-firm-evaluation/: 200, text 8727
-tradovateprop https://prop.tradovate.com/how-to-pass-prop-firm-evaluation/: 200, text 10647
-tradovateprop https://prop.tradovate.com/platform/getting-started/: 200, text 9830
-tradovateprop https://prop.tradovate.com/platform/risk-settings/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prop.tradovate.com/platform/risk-settings/", waiting until "networkidle"
-, text 0
-tradovateprop https://prop.tradovate.com/blogs/futures-vs-forex-vs-cfds-for-prop-trading/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prop.tradovate.com/blogs/futures-vs-forex-vs-cfds-for-prop-trading/", waiting until "networkidle"
-, text 0
-tradovateprop https://prop.tradovate.com/prop-futures/: 200, text 8032
-tradovateprop https://prop.tradovate.com/blogs/prop-firm-evaluation: 200, text 8727
-tradovateprop https://prop.tradovate.com/blogs/prop-firm-evaluation?hsLang=en: 200, text 8727
-tradovateprop https://prop.tradovate.com/blogs/getting-started-with-tradovate-prop-a-beginners-guide?hsLang=en: 200, text 9936
-tradovateprop https://prop.tradovate.com/prop-futures: 200, text 8032
-tradovateprop https://prop.tradovate.com/blogs/getting-started-with-tradovate-prop-a-beginners-guide: 200, text 9936
-wrote prop7_render_savius_ticktick_oneup_uprofit_tradersyard_earn2trade_aquafutures_saviusllc_tradovateprop.json.gz: 258 pages
+lifeup https://www.lifeuptrading.com/faq: 404, text 484
+lifeup https://guide.lifeuptrading.com/ko/articles/general-rules-122952eb: 200, text 7917
+lifeup https://www.lifeuptrading.com/en/notice/sprint-plan-official-launch: 200, text 1799
+lifeup https://www.lifeuptrading.com/en/payout-story: 200, text 6146
+lifeup https://www.lifeuptrading.com/en/payout-story/interview-trader-hard80: 200, text 5530
+lifeup https://www.lifeuptrading.com/en/payout-story/partner-riha: 200, text 6377
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-agomdori: 200, text 8895
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-agrs: 200, text 8421
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-bbd88: 200, text 6196
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-bigshort: 200, text 6766
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-bisaryang: 200, text 4731
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-bmo: 200, text 6110
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-bongbong: 200, text 5882
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-checklist: 200, text 9463
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-cherry-park: 200, text 6068
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-couquedasse: 200, text 7986
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-darkhorse: 200, text 5719
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-david: 200, text 4534
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-duburger: 200, text 6720
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-edge: 200, text 7822
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-godok: 200, text 4150
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-haengunah: 200, text 3815
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-insik: 200, text 6539
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-jemi-interview: 200, text 6081
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-jinju: 200, text 7133
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-kairo: 200, text 6315
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-kimtajum: 200, text 6021
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-kkeungi: 200, text 6557
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-masma: 200, text 5939
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-meoyong: 200, text 6526
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-minkyung-kim: 200, text 5013
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-moneyprinter: 200, text 5551
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-moonjigi: 200, text 7110
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-nogada: 200, text 6419
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-parkchajang: 200, text 6561
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-ptani: 200, text 6482
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-quokkapark: 200, text 5402
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-seonggonghaeyo: 200, text 5867
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-swia: 200, text 6283
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-woongi: 200, text 5571
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-yangbaksa: 200, text 2811
+lifeup https://www.lifeuptrading.com/en/payout-story/trader-yvn: 200, text 7178
+lifeup https://www.lifeuptrading.com/en/payouts: 200, text 2464
+tx3 https://www.tx3futures.com/: 200, text 8515
+tx3 https://help.tx3futures.com/: 404, text 9
+tx3 https://www.tx3futures.com/faq: 404, text 3887
+tx3 https://www.tx3futures.com/en/aml-policy: 200, text 12728
+tx3 https://www.tx3futures.com/en/cancellation-policy: 200, text 7207
+tx3 https://www.tx3futures.com/en/terms: 200, text 12884
+tx3 https://www.tx3futures.com/en/select-challenge?utm_code=start-challenge: 200, text 5121
+wrote prop7_render_ticktick_emergeprofit_lifeup_tx3.json.gz: 59 pages
