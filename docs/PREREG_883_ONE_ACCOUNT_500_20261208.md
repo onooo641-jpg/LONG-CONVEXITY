@@ -87,3 +87,18 @@ Reported:
 - JUDGED $/yr for one account (window run, as above).
 
 Output: `docs/jx_runs/one_account_levers_883c.txt` (`uv run python -m scripts.one_account_levers_883c`). Re-run identical.
+
+### Addendum C result (`docs/jx_runs/one_account_levers_883c.txt`, re-run identical)
+| One Lucid account | $500 covers (with CrossTrade) | $500 covers (no CrossTrade) | JUDGED $/yr (no CrossTrade) | 12-mo median (no CrossTrade) |
+|---|---|---|---|---|
+| ES NY $600 | 14% | 58% | $2,401 | $397 |
+| **ES NY $900** | 25% | **64%** | $5,123 | $1,826 |
+| ES NY $1,300 | 20% | 40% | $7,892 | $3,188 |
+| W $1,300 | 22% | 34% | $6,610 | $2,731 |
+
+- **CrossTrade is the biggest lever for a $500 start.** Its $49/mo before the first payout is most of the cash need.
+- Lucid supports NinjaTrader (official 11404614) and permits automated systems (11404728), so the bot could run inside
+  NinjaTrader as a NinjaScript strategy.
+- **Not verified:** whether Jx's NinjaTrader licence allows automated strategies on a Lucid (CQG) connection at no cost.
+- W at $1,300 here is scaled from a $900 simulation (22%), not simulated directly (24%, main table). The difference is
+  rounding of contracts.

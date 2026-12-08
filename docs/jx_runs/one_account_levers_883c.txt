@@ -1,0 +1,16 @@
+#883C one LucidFlex 50K, $500 start: share of 118 monthly starts covered; certain_only, strict fills
+
+with CrossTrade $49/mo
+  ES:NY $600   $500 covers  14% | 50% needs $ 1,390 | 12-mo net median $   -191 | JUDGED $  1,813/yr
+  ES:NY $900   $500 covers  25% | 50% needs $ 1,055 | 12-mo net median $  1,238 | JUDGED $  4,535/yr
+  ES:NY $1300  $500 covers  20% | 50% needs $ 1,137 | 12-mo net median $  2,600 | JUDGED $  7,304/yr
+  W $900       $500 covers  20% | 50% needs $ 1,659 | 12-mo net median $    318 | JUDGED $  2,181/yr
+  W $1300      $500 covers  22% | 50% needs $ 1,633 | 12-mo net median $  2,143 | JUDGED $  6,022/yr
+
+WITHOUT CrossTrade (bot inside NinjaTrader; not verified)
+  ES:NY $600   $500 covers  58% | 50% needs $   376 | 12-mo net median $    397 | JUDGED $  2,401/yr
+  ES:NY $900   $500 covers  64% | 50% needs $   402 | 12-mo net median $  1,826 | JUDGED $  5,123/yr
+  ES:NY $1300  $500 covers  40% | 50% needs $   762 | 12-mo net median $  3,188 | JUDGED $  7,892/yr
+  W $900       $500 covers  31% | 50% needs $ 1,161 | 12-mo net median $    906 | JUDGED $  2,769/yr
+  W $1300      $500 covers  34% | 50% needs $ 1,241 | 12-mo net median $  2,731 | JUDGED $  6,610/yr
+
