@@ -25,7 +25,7 @@ gross of fees is not a model.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 import numpy as np
 import pandas as pd
@@ -125,6 +125,14 @@ class BacktestConfig:
     #: OHLC cannot tell whether a fill bar's high printed before or after price came back to a resting limit.
     fill_bar_target: str = "allow"
 
+    #: Cancel a resting entry once price trades at the target before the entry fills (#880, 2026-12-08). The setup's
+    #: move already happened; filling later means entering after it. "off" (default, every existing result):
+    #: never cancel. "prior_bars": cancel if any bar before the fill bar touches the target (order known from
+    #: 1-minute bars). "prior_and_fill_bar": also cancel when the fill bar itself touches the target and the fill
+    #: is not certain at the bar's open (FILLBAR-B: the target printed first in about 74-78% of those cases).
+    #: A live bot does this from the price feed: cancel the order when the last trade reaches the target.
+    cancel_if_target_first: str = "off"
+
     #: Take this share of the position off at ``target_price`` and let the rest
     #: run to ``runner_target`` with its stop moved to
     #: ``entry + runner_stop_offset``. Zero -- the default -- is the single
@@ -156,6 +164,8 @@ class BacktestConfig:
             raise ValueError("exit_fill_mode must be 'touch' or 'through'")
         if self.entry_side not in ("limit", "stop"):
             raise ValueError("entry_side must be 'limit' or 'stop'")
+        if self.cancel_if_target_first not in ("off", "prior_bars", "prior_and_fill_bar"):
+            raise ValueError("cancel_if_target_first must be 'off', 'prior_bars' or 'prior_and_fill_bar'")
         if not 0.0 <= self.scale_out_fraction < 1.0:
             raise ValueError("scale_out_fraction must be in [0, 1)")
 
@@ -258,6 +268,19 @@ def simulate(orders: pd.DataFrame, bars: pd.DataFrame, config: BacktestConfig | 
         if fill_index is None:
             results.append(_unfilled(order))
             continue
+        if config.cancel_if_target_first != "off":
+            seg = slice(start, fill_index + 1)
+            hit = (high[seg] >= target) if direction > 0 else (low[seg] <= target)
+            if hit[:-1].any():
+                results.append(_unfilled(order, reason="target_first"))
+                continue
+            if (config.cancel_if_target_first == "prior_and_fill_bar" and hit[-1]
+                    and config.entry_side == "limit"):
+                opened = open_[fill_index]
+                certain = (opened <= entry) if direction > 0 else (opened >= entry)
+                if not certain:
+                    results.append(_unfilled(order, reason="target_first"))
+                    continue
 
         entry_price = entry + direction * slip_in
         if config.entry_side == "stop":
