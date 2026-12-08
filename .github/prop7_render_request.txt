@@ -1,2 +1,2 @@
-# #862 CFD prop firms 2026-12-02T12:16:39Z
-firm:ftmo firm:alphacapital firm:audacity firm:goattrader firm:fundednext firm:the5erscfd firm:fundingpips firm:e8markets firm:brightfunded pause:3
+# #878 prop search 7 2026-12-08T04:14:40Z
+firm:ticktick firm:oneup firm:uprofit firm:tradersyard firm:earn2trade firm:aquafutures firm:saviusllc firm:tradovateprop pause:3

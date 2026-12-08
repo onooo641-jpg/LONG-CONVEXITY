@@ -50,6 +50,21 @@ FIRMS = {
     "e8markets": (["https://e8markets.com/", "https://help.e8markets.com/", "https://e8markets.com/faq"], ("e8markets",)),
     "brightfunded": (["https://brightfunded.com/", "https://help.brightfunded.com/", "https://brightfunded.com/faq"],
                      ("brightfunded",)),
+    # #878 (2026-12-08): firms never checked, plus corrected domains for two unresolved ones
+    "ticktick": (["https://tickticktrader.com/", "https://tickticktrader.com/terms-conditions", "https://help.tickticktrader.com/",
+                  "https://tickticktrader.com/faq"], ("tickticktrader",)),
+    "oneup": (["https://oneuptrader.com/", "https://www.oneuptrader.com/", "https://help.oneuptrader.com/",
+               "https://oneuptrader.com/faq"], ("oneuptrader",)),
+    "uprofit": (["https://uprofit.com/", "https://www.uprofit.com/", "https://help.uprofit.com/", "https://uprofit.com/faq"],
+                ("uprofit",)),
+    "tradersyard": (["https://tradersyard.com/", "https://www.tradersyard.com/", "https://help.tradersyard.com/",
+                     "https://tradersyard.com/futures"], ("tradersyard",)),
+    "earn2trade": (["https://www.earn2trade.com/", "https://earn2trade.com/faq", "https://help.earn2trade.com/"],
+                   ("earn2trade",)),
+    "aquafutures": (["https://aquafutures.io/", "https://www.aquafutures.io/",
+                     "https://intercom.help/aquafutures-help-center/en/"], ("aquafutures", "intercom.help")),
+    "saviusllc": (["https://www.saviusllc.com/", "https://saviusllc.com/"], ("saviusllc",)),
+    "tradovateprop": (["https://prop.tradovate.com/find-a-prop-firm"], ("prop.tradovate.com",)),
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
