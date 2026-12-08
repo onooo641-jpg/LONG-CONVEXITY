@@ -1,0 +1,66 @@
+#877 profit levers (corrected model; SEARCH 2016-20 / VALIDATE 2021-23 / HOLDOUT 2024-26 kill-only), $/yr
+
+Part A: friend's risk per trade, one account per firm (worse of on-time and 1 min late)
+  Lucid
+    W         $  600:  -1,068 /     785 /    -519
+    W         $  900:    -990 /   3,007 /    -139
+    W         $1,100:    -748 /   3,689 /     324
+    W         $1,300:    -137 /   5,542 /   3,370
+    W         pick $1,300 on VALIDATE -> keep $1,300 (current $1,300)
+    original  $  600:  -1,038 /      10 /   1,900
+    original  $  900:    -113 /     102 /   3,353
+    original  $1,100:     101 /     254 /   4,251
+    original  $1,300:   1,479 /   1,976 /   5,171
+    original  pick $1,300 on VALIDATE -> keep $1,300 (current $1,300)
+    -> better at Lucid: W at $1,300: -137 / 5,542 / 3,370
+
+  Topstep
+    W         $  600:    -791 /     873 /    -299
+    W         $  900:    -506 /   1,693 /     -99
+    W         $1,100:    -368 /   2,353 /     282
+    W         $1,300:    -312 /   3,256 /     607
+    W         pick $1,300 on VALIDATE -> keep $1,300 (current $1,300)
+    original  $  600:    -496 /    -245 /   1,898
+    original  $  900:    -106 /     281 /   1,048
+    original  $1,100:    -626 /     -82 /   4,494
+    original  $1,300:    -273 /     117 /   2,199
+    original  pick $900 on VALIDATE -> keep $1,300 (current $1,300)
+    -> better at Topstep: W at $1,300: -312 / 3,256 / 607
+
+  DayTraders
+    W         $  600:  -1,011 /   2,407 /    -906
+    W         $  900:  -1,413 /     578 /  -1,201
+    W         $1,100:  -1,952 /   1,281 /  -1,065
+    W         $1,300:  -2,155 /     619 /  -1,652
+    W         pick $600 on VALIDATE -> ADOPT $600 (current $900)
+    original  $  600:  -1,613 /     430 /   1,552
+    original  $  900:  -2,408 /     891 /   1,616
+    original  $1,100:  -2,323 /     587 /   1,461
+    original  $1,300:  -1,591 /     133 /     526
+    original  pick $900 on VALIDATE -> keep $900 (current $900)
+    -> better at DayTraders: W at $600: -1,011 / 2,407 / -906
+
+Own streams (#829 book, through entries); NQ ASIA+LONDON+NY overlapping trades when packed: 0
+
+Part B: own streams' risk per trade at Lucid, 5 accounts (#850 model; before CrossTrade and FX)
+  $  900: SEARCH $  3,887 (cash $ 2,963) | VALIDATE $ 13,743 (cash $ 2,644) | HOLDOUT $ 11,812 (cash $ 3,767)
+  $1,100: SEARCH $  4,759 (cash $ 4,004) | VALIDATE $ 11,728 (cash $ 2,664) | HOLDOUT $ 11,736 (cash $ 5,206)
+  $1,300: SEARCH $  4,768 (cash $ 3,684) | VALIDATE $ 13,837 (cash $ 4,888) | HOLDOUT $ 19,495 (cash $ 5,766)
+  pick $900 -> keep $900
+
+Part C: own streams at DayTraders EOD $99 (activity rule), 5 accounts
+  C1 one stream/account $900 : SEARCH $ -3,506 (cash $19,337) | VALIDATE $  3,215 (cash $ 6,022) | HOLDOUT $  4,945 (cash $ 5,417)
+  C2 NQ x3 per account $450  : SEARCH $ -5,877 (cash $29,395) | VALIDATE $ -3,331 (cash $12,780) | HOLDOUT $  2,439 (cash $12,060)
+  C3 NQ x3 per account $600  : SEARCH $ -7,490 (cash $37,465) | VALIDATE $ -2,332 (cash $11,710) | HOLDOUT $ -4,226 (cash $13,395)
+  C4 NQ x3 per account $900  : SEARCH $-10,281 (cash $51,425) | VALIDATE $  5,495 (cash $ 9,285) | HOLDOUT $  1,837 (cash $22,355)
+  pick None -> keep C1
+
+Part D: combined plan (information). Topstep runs W at $1,300; anti-hedge skipped {'NQ:ASIA': 0, 'NQ:LONDON': 0, 'NQ:NY': 2, 'ES:NY': 7, 'ES:LONDON': 0, 'friend': 798}
+  JUDGED   Lucid 5 own ($900) $ 12,200 + DayTraders 5 (C1) $  5,398 + Topstep 0 x $ 3,352 = $ 17,598/yr, cash $ 9,913; with 22% luck haircut $ 13,727
+  JUDGED   Lucid 5 own ($900) $ 12,200 + DayTraders 5 (C1) $  5,398 + Topstep 1 x $ 3,352 = $ 20,951/yr, cash $11,496; with 22% luck haircut $ 16,341
+  JUDGED   Lucid 5 own ($900) $ 12,200 + DayTraders 5 (C1) $  5,398 + Topstep 3 x $ 3,352 = $ 27,656/yr, cash $14,662; with 22% luck haircut $ 21,571
+  JUDGED   Lucid 5 own ($900) $ 12,200 + DayTraders 5 (C1) $  5,398 + Topstep 5 x $ 3,352 = $ 34,361/yr, cash $17,828; with 22% luck haircut $ 26,801
+  HOLDOUT  Lucid 5 own ($900) $ 11,193 + DayTraders 5 (C1) $  4,797 + Topstep 0 x $ 2,216 = $ 15,990/yr, cash $ 9,184; with 22% luck haircut $ 12,472
+  HOLDOUT  Lucid 5 own ($900) $ 11,193 + DayTraders 5 (C1) $  4,797 + Topstep 1 x $ 2,216 = $ 18,205/yr, cash $10,603; with 22% luck haircut $ 14,200
+  HOLDOUT  Lucid 5 own ($900) $ 11,193 + DayTraders 5 (C1) $  4,797 + Topstep 3 x $ 2,216 = $ 22,637/yr, cash $13,442; with 22% luck haircut $ 17,657
+  HOLDOUT  Lucid 5 own ($900) $ 11,193 + DayTraders 5 (C1) $  4,797 + Topstep 5 x $ 2,216 = $ 27,069/yr, cash $16,281; with 22% luck haircut $ 21,113

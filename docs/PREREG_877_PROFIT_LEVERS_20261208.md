@@ -61,3 +61,15 @@ closed-P&L dip). This is exact for non-overlapping trades. Parts A and B (alread
 Part C printed all four variants, and none met the $8,000 cash bar in every window (C1 needs $19,337 in SEARCH). The pick
 step then had no candidate and crashed. Per the rule's intent, no qualifying variant means the current choice (C1) is
 kept. Code changed only for that empty case; Part D then runs with C1.
+
+## Result (2026-12-08; `docs/jx_runs/profit_levers_877_20261208.txt`, re-run identical; ledger LEV877)
+- **A:** keep $1,300 at Lucid and Topstep for both strategies; smaller risk is lower in VALIDATE everywhere. At DayTraders
+  the friend's strategy loses in SEARCH at every risk (W also in HOLDOUT); W $600 is "adopted" by the rule there but is
+  negative in two windows, so DayTraders is not used for the friend.
+- **B:** keep $900 under the $5,000 cash bar. $1,300 is higher in every window (VALIDATE $13.8K vs $13.7K, SEARCH $4.8K vs
+  $3.9K, HOLDOUT $19.5K vs $11.8K) but needs $5.8K cash in HOLDOUT. Jx then allowed about $10K of cash (2026-12-08,
+  after seeing this): under that bar $1,300 is the pick; recorded as Jx's decision, made after the result.
+- **C:** no variant meets the $8,000 cash bar; keep C1. DayTraders loses in SEARCH (−$3.5K/yr) for every variant.
+- **D (information):** Lucid 5 own ($12.2K / $11.2K) + each Topstep W account (+$3.4K / +$2.2K) is the best use of
+  about $10K of cash: 3 Topstep accounts → ≈ $22.3K / $17.8K a year on ≈ $8.5K cash (≈ $14–17K after a 22% haircut).
+  W at Topstep loses in SEARCH 2016–20, so this rests on the post-2021 period.
