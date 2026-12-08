@@ -1,0 +1,13 @@
+#882 Earn2Trade Access 50K, priced AS IF bots were allowed (own #829 streams at $1,300, no DLL cap, real-time floor); anti-hedge skipped {'NQ:ASIA': 0, 'NQ:LONDON': 0, 'NQ:NY': 2, 'ES:NY': 7, 'ES:LONDON': 0, 'friend': 798}
+net $/yr after FX (CrossTrade already paid for Lucid)
+
+One account per stream, SEARCH 2016-20 (ranking only): ES:LONDON $-141, ES:NY $-398, NQ:ASIA $-554, NQ:LONDON $-2,026, NQ:NY $-4,016
+Top 3 by SEARCH: ES:LONDON, ES:NY, NQ:ASIA
+
+  cap $1,000 list  stay : SEARCH $ -1,093 (cash $ 7,090) | VALIDATE $ -2,178 (cash $13,125) | HOLDOUT $   -356 (cash $ 6,565) | JUDGED $ -1,017 (cash $13,125)
+  cap $1,250 list  stay : SEARCH $ -1,132 (cash $ 7,105) | VALIDATE $ -3,339 (cash $12,060) | HOLDOUT $ -5,597 (cash $15,955) | JUDGED $ -4,296 (cash $25,470)
+  cap $1,000 promo stay : SEARCH $    600 (cash $ 3,558) | VALIDATE $  1,888 (cash $ 6,353) | HOLDOUT $  3,653 (cash $ 3,696) | JUDGED $  2,905 (cash $ 6,353)
+  cap $1,000 list  end3 : SEARCH $ -1,933 (cash $10,600) | VALIDATE $ -7,759 (cash $23,345) | HOLDOUT $ -7,142 (cash $20,180) | JUDGED $ -7,403 (cash $43,195)
+
+Pass bar (low cap, list price): JUDGED >= $5,000, HOLDOUT >= $3,000, cash <= $10,000 -> FAIL
+  dropped, no email

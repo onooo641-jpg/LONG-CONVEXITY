@@ -75,3 +75,26 @@ sensitivity only.
 - Copier ban (12034590): "batch execution across multiple accounts is not permitted".
 
 Eligibility: non-US citizens are eligible via W-8BEN, except sanctioned countries. Malaysia is not sanctioned.
+
+## Result (2026-12-08; `docs/jx_runs/e2t_access_882_20261208.txt`, re-run identical)
+**FAIL, even if bots were allowed. Dropped, no email.**
+
+The top 3 streams by SEARCH were ES:LONDON, ES:NY and NQ:ASIA. Every single stream loses at Access in SEARCH.
+
+| Case (3 accounts, net $/yr after FX) | SEARCH | VALIDATE | HOLDOUT | JUDGED | max cash |
+|---|---|---|---|---|---|
+| $1,000 cap, list $165 (decision case) | −$1,093 | −$2,178 | −$356 | −$1,017 | $13.1K |
+| $1,250 cap, list | −$1,132 | −$3,339 | −$5,597 | −$4,296 | $25.5K |
+| $1,000 cap, promo $99 | $600 | $1,888 | $3,653 | $2,905 | $6.4K |
+| $1,000 cap, ends after 3 payouts | −$1,933 | −$7,759 | −$7,142 | −$7,403 | $43.2K |
+
+**Why it fails where Lucid works:**
+- Open losses count against the floor (Lucid's EOD floor ignores them).
+- There is no DLL to cap a bad day.
+- Only half of each request is paid out, against a $165 fee.
+
+Even the 40%-off promo gives $2.9K/yr, below the $5K bar.
+
+**The other unclear firms** (OneUp, TradersYard, LifeUp, TickTickTrader, EmergeProfit, Savius, Leeloo, Swiss Firmup)
+cannot be priced from official pages (Stage 0 table above), so they are dropped. **Money left on the table by not
+emailing: none found.**

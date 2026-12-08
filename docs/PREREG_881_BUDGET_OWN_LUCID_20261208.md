@@ -26,3 +26,19 @@ accounts, so the same budget question is asked for that plan.
 Information only, no pass/fail; it sets the cash Jx prepares.
 
 `uv run python -m scripts.budget_own_881_20261208 | tee docs/jx_runs/budget_own_881_20261208.txt`. Re-run once, identical.
+
+## Result (2026-12-08; `docs/jx_runs/budget_own_881_20261208.txt`, re-run identical)
+| Cash covering | 55% of starts | 90% | worst |
+|---|---|---|---|
+| W, 1 Lucid account (BUDGETW, before) | $276 | $606 | $1,034 |
+| Own streams, 1 account, fees only | $881 | $2,688 | $4,888 |
+| **Own plan, 5 accounts, fees only** | **$1,378** | **$3,445** | **$6,558** |
+| Own plan, 5 accounts, incl. CrossTrade $245/mo | $3,236 | $5,880 | $9,942 |
+
+- Starts in 2024–25 only (5 accounts, fees only): 55% $1,816, 90% $3,446, worst $4,566.
+- Plan: first payout at a median of 58 days. The net after 12 months (after CrossTrade) has a median of $5,540 and is
+  below $0 in 31% of starts.
+- **A single own stream is weak:** its first payout takes a median of 229 days, and its 12-month net has a median of $88.
+  It works as a 5-account plan, not as one account.
+- **Note:** #879's "cash $5.8K" was the largest peak-to-trough drop inside each window. This table measures the drop from
+  a cold start, which also includes CrossTrade.

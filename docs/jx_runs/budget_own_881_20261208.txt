@@ -1,0 +1,12 @@
+#881 start-up cash, own #829 streams on LucidFlex 50K at $1,300 (#879 S50 book; anti-hedge skipped {'NQ:ASIA': 0, 'NQ:LONDON': 0, 'NQ:NY': 2, 'ES:NY': 7, 'ES:LONDON': 0, 'friend': 798})
+118 monthly starts 2016-01..2025-10; deepest cumulative cash from each start (fees, resets, commission); 'with CrossTrade' adds $49/mo per account up to that point
+
+ONE account (each stream alone, pooled)  fees only        covers 50% $722, 55% $881, 75% $1,685, 90% $2,688, worst $4,888 | 2024-25 starts: 50% $839, 55% $961, 90% $2,010, worst $2,884
+ONE account (each stream alone, pooled)  with CrossTrade  covers 50% $1,500, 55% $1,685, 75% $2,734, 90% $4,481, worst $6,176 | 2024-25 starts: 50% $1,153, 55% $1,247, 90% $2,811, worst $3,473
+                                         first payout: median 229 days | net after 12 months (after CrossTrade): median $88, below $0 in 48%
+
+FULL PLAN (5 accounts)                   fees only        covers 50% $1,344, 55% $1,378, 75% $2,344, 90% $3,445, worst $6,558 | 2024-25 starts: 50% $1,684, 55% $1,816, 90% $3,446, worst $4,566
+FULL PLAN (5 accounts)                   with CrossTrade  covers 50% $2,702, 55% $3,236, 75% $4,619, 90% $5,880, worst $9,942 | 2024-25 starts: 50% $2,323, 55% $2,467, 90% $4,611, worst $6,228
+                                         first payout: median 58 days | net after 12 months (after CrossTrade): median $5,540, below $0 in 31%
+
+Per stream (one account, fees only): s0 55% $480 worst $3,364 | s1 55% $962 worst $3,086 | s2 55% $1,362 worst $4,888 | s3 55% $722 worst $3,366 | s4 55% $1,308 worst $4,080
