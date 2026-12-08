@@ -73,3 +73,25 @@ No pass from history. An adopted size goes into the plan as a forward-logged var
 - `uv run python -m scripts.lucid_levers_879_20261208 | tee docs/jx_runs/lucid_levers_879_20261208.txt`
 - Re-run once and confirm identical output.
 - Records: ledger LUC879, CANDIDATES #879, rules register entries "LucidFlex 100K/150K (own streams #829)".
+
+## Result (2026-12-08; `docs/jx_runs/lucid_levers_879_20261208.txt`, re-run identical)
+**Keep LucidFlex 50K at $1,300. No bigger size qualifies.**
+
+Net $/yr for 5 accounts at the base price, SEARCH / VALIDATE / HOLDOUT / JUDGED:
+
+| Variant | SEARCH | VALIDATE | HOLDOUT | JUDGED | Max cash |
+|---|---|---|---|---|---|
+| S50 | $4,476 | $13,104 | $19,123 | $16,370 | $5.8K |
+| S150b ($2,925) | $2,900 | $13,348 | $26,364 | $20,299 | $21.2K |
+| S100b ($1,950) | $1,865 | $12,016 | $18,466 | $15,658 | $17.3K |
+
+The same-risk sizes (S100a, S150a) are far worse. S150b fails twice: its SEARCH is lower and it needs $21K of cash (bar
+$10K). List prices lower every row by roughly $0.7–3K and change no decision.
+
+- **Live bonus: $0 in every variant.** This is genuine, not a bug: a diagnostic of S50 JUDGED's 10 live accounts shows
+  they last 2–14 trading days, and the bonus needs 20.
+- **Payout timing:** IMMEDIATE vs LOCK_FIRST differs by under $550/yr either way (SEARCH −$143, VALIDATE +$532, JUDGED
+  +$274). Kept LOCK_FIRST.
+
+**Note for the plan.** #877 Part D's Lucid figure ($12,200 / $11,193) was at $900 risk. At the adopted $1,300 the Lucid
+half is $16,370 JUDGED / $19,123 HOLDOUT, after FX and CrossTrade.

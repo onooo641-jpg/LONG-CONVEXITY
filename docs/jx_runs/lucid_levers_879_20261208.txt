@@ -1,0 +1,32 @@
+#879 Lucid levers, own streams on 5 LucidFlex accounts (#877 Part D pipeline; anti-hedge vs W at Topstep skipped {'NQ:ASIA': 0, 'NQ:LONDON': 0, 'NQ:NY': 2, 'ES:NY': 7, 'ES:LONDON': 0, 'friend': 798}); net $/yr after FX and CrossTrade
+
+Price: base
+  S50    50K $1,300: SEARCH $  4,476 (cash $ 2,963, live events 0) | VALIDATE $ 13,104 (cash $ 4,888, live events 2) | HOLDOUT $ 19,123 (cash $ 5,766, live events 3) | JUDGED $ 16,370 (cash $ 5,766, live events 5)
+  S100a  100K $1,300: SEARCH $    531 (cash $ 5,850, live events 0) | VALIDATE $  6,118 (cash $ 9,221, live events 1) | HOLDOUT $  6,222 (cash $11,115, live events 2) | JUDGED $  6,235 (cash $17,612, live events 3)
+  S100b  100K $1,950: SEARCH $  1,865 (cash $ 7,215, live events 0) | VALIDATE $ 12,016 (cash $12,285, live events 3) | HOLDOUT $ 18,466 (cash $17,250, live events 3) | JUDGED $ 15,658 (cash $17,250, live events 6)
+  S150a  150K $1,300: SEARCH $   -712 (cash $ 5,830, live events 0) | VALIDATE $  2,137 (cash $ 7,685, live events 1) | HOLDOUT $  7,245 (cash $ 6,095, live events 1) | JUDGED $  5,505 (cash $ 8,451, live events 2)
+  S150b  150K $2,925: SEARCH $  2,900 (cash $ 9,540, live events 0) | VALIDATE $ 13,348 (cash $16,695, live events 3) | HOLDOUT $ 26,364 (cash $21,243, live events 3) | JUDGED $ 20,299 (cash $21,243, live events 6)
+
+Price: list
+  S50    50K $1,300: SEARCH $  3,745 (cash $ 3,480, live events 0) | VALIDATE $ 11,369 (cash $ 5,865, live events 2) | HOLDOUT $ 17,438 (cash $ 6,819, live events 3) | JUDGED $ 14,673 (cash $ 6,819, live events 5)
+  S100a  100K $1,300: SEARCH $    -48 (cash $ 6,102, live events 0) | VALIDATE $  4,849 (cash $10,313, live events 1) | HOLDOUT $  4,905 (cash $12,039, live events 2) | JUDGED $  4,970 (cash $19,628, live events 3)
+  S100b  100K $1,950: SEARCH $    905 (cash $ 7,866, live events 0) | VALIDATE $  9,560 (cash $13,785, live events 3) | HOLDOUT $ 16,474 (cash $19,182, live events 3) | JUDGED $ 13,456 (cash $19,182, live events 6)
+  S150a  150K $1,300: SEARCH $ -1,122 (cash $ 5,944, live events 0) | VALIDATE $  1,163 (cash $ 8,369, live events 1) | HOLDOUT $  6,291 (cash $ 7,051, live events 1) | JUDGED $  4,599 (cash $ 9,819, live events 2)
+  S150b  150K $2,925: SEARCH $  1,642 (cash $10,516, live events 0) | VALIDATE $ 10,089 (cash $19,445, live events 3) | HOLDOUT $ 23,701 (cash $23,751, live events 3) | JUDGED $ 17,368 (cash $23,751, live events 6)
+
+Live bonus (information, approximate; base price): $/yr added if paid as read
+  S50   : SEARCH +$     0 | VALIDATE +$     0 | HOLDOUT +$     0 | JUDGED +$     0
+  S100a : SEARCH +$     0 | VALIDATE +$     0 | HOLDOUT +$     0 | JUDGED +$     0
+  S100b : SEARCH +$     0 | VALIDATE +$     0 | HOLDOUT +$     0 | JUDGED +$     0
+  S150a : SEARCH +$     0 | VALIDATE +$     0 | HOLDOUT +$     0 | JUDGED +$     0
+  S150b : SEARCH +$     0 | VALIDATE +$     0 | HOLDOUT +$     0 | JUDGED +$     0
+
+Payout timing (information): S50 IMMEDIATE vs LOCK_FIRST
+  SEARCH $  4,333 vs $  4,476 | VALIDATE $ 13,636 vs $ 13,104 | HOLDOUT $ 19,123 vs $ 19,123 | JUDGED $ 16,644 vs $ 16,370
+
+Decision (prereg): a bigger size replaces S50 only if SEARCH, VALIDATE >= S50 and HOLDOUT >= S50 at base price, cash <= $10,000
+  S100a: no
+  S100b: no
+  S150a: no
+  S150b: no
+  DECISION: keep LucidFlex 50K at $1,300
