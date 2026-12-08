@@ -73,3 +73,17 @@ Jx asked for the 50% level. Same `start_job` as above (incl. CrossTrade), for th
 | W $1,300 | $1,611 | $1,826 | $3,314 | $4,363 | $1,192 |
 
 For comparison, the 5-account plan (#881, incl. CrossTrade): 50% $2,702, 90% $5,880.
+
+## Addendum C (2026-12-08, before running; information): levers for a $500 start
+Jx has $500. Same `start_job` method, ES NY stream and W. Variables:
+- risk per trade: $600 / $900 / $1,300;
+- **with or without CrossTrade.** Without it means the bot runs inside NinjaTrader itself; feasibility and licence cost
+  are not verified.
+
+Reported:
+- share of starts $500 covers;
+- the 50% cash level;
+- the median 12-month net;
+- JUDGED $/yr for one account (window run, as above).
+
+Output: `docs/jx_runs/one_account_levers_883c.txt` (`uv run python -m scripts.one_account_levers_883c`). Re-run identical.
