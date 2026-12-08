@@ -1,0 +1,26 @@
+LEVERSZ: Z on one LucidFlex 50K, certain-only fill bar, entries 1 minute late; 118 monthly starts 2016-01..2025-10
+
+no CrossTrade: share of starts covered by budget (all starts | 2024-25 starts)
+   risk            $500            $750          $1,000          $1,500  50% needs  75% needs
+    600     22% |  32%     38% |  64%     51% | 100%     63% | 100%        962      1,841
+    900     29% |  45%     37% |  59%     46% |  73%     55% | 100%      1,128      2,340
+  1,100     27% |  45%     40% |  59%     47% |  73%     65% |  91%      1,042      1,993
+  1,300     35% |  50%     51% |  59%     58% |  68%     84% |  91%        722      1,282
+
+with CrossTrade: share of starts covered by budget (all starts | 2024-25 starts)
+   risk            $500            $750          $1,000          $1,500  50% needs  75% needs
+    600     16% |  18%     22% |  32%     35% |  55%     48% |  95%      1,564      3,152
+    900     18% |  27%     26% |  36%     30% |  41%     46% |  77%      1,790      3,609
+  1,100     22% |  36%     29% |  45%     37% |  59%     50% |  82%      1,466      2,853
+  1,300     27% |  36%     38% |  50%     50% |  59%     64% |  82%      1,000      1,753
+
+   risk  2024-26 $/yr  (with CT)  2016-20 $/yr  first payout
+    600         2,897      2,309           301       332 days
+    900         4,442      3,854           665       226 days
+  1,100         5,796      5,208         1,231       155 days
+  1,300         7,651      7,063         2,357       144 days
+
+'Better start' rule: 2024-26 $/yr (with CrossTrade) >= 80% of $1,300's and coverage at $1,000 higher
+  $600: no
+  $900: no
+  $1,100: no
