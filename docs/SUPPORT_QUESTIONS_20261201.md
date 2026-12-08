@@ -2,6 +2,35 @@
 
 Send each in writing (ticket or email) and save the reply in `docs/support_replies/`.
 
+**SEND THESE NOW (2026-12-08, for the current plan: 5 Lucid 50K on Jx's own streams at $1,300 + 3 Topstep on W at
+$1,300).** The older list below is kept for the record; DayTraders, TTP, FFN, Finotive and IQ are out of the plan.
+
+*Lucid, one ticket:*
+- L1 (opposite positions with another person): "I run my own automated strategy on my Lucid accounts. A friend runs a
+  different strategy on his own accounts (not in my household; we share no accounts or payouts). Sometimes our positions
+  are opposite at the same time, without coordination. Is that a hedging violation?"
+- L2 (move to live): "When I'm moved live, are my evaluation accounts closed without a refund? How long is the cooldown
+  after a live account is blown, does it grow or does the evaluation price rise after repeated blown live accounts, and
+  how much is the cash-out option for a LucidFlex 50K?"
+- L3 (re-buying, other firm): "I run my own automated strategy on up to 5 LucidFlex 50K accounts, a different session
+  strategy on each, at a fixed $1,300 risk per trade. If an account fails I buy a new evaluation and continue unchanged.
+  Is that allowed (not account rolling or stacking)? I also trade a different automated strategy on my own Topstep
+  accounts. Is holding accounts at another prop firm allowed?"
+
+*Topstep, one ticket:*
+- T1 (friend's code): "I run an automated NQ strategy through the TopstepX API on my own account, from my own computer
+  and login. The code was written by a friend, who may also run it on his own accounts. We share no accounts, logins or
+  payouts. Is that 'coordinated trading', or is it allowed?"
+- T2 (re-buying): "The strategy risks a fixed $1,300 per trade (about 65% of the $2,000 Maximum Loss Limit). If an
+  account fails, I buy a new Combine and run it unchanged. Is that 'account stacking'?"
+- T3 (other firm, opposite positions): "I also run a different automated strategy on my own accounts at another prop
+  firm. Sometimes the two strategies hold opposite positions at the same time, without any coordination. Is that a
+  hedging violation at Topstep?"
+- T4: "Is there a time limit for activating a passed Combine while I already have 5 funded accounts?"
+
+*Firms still without a verdict:* question 25's email (below) to Leeloo, Savius, Swiss Firmup, Hola Prime, The5ers,
+Earn2Trade, OneUp, TradersYard, LifeUpTrading, TickTickTrader, EmergeProfit (with the extra lines at the end of this file).
+
 **Send these first (updated 2026-12-02 03:50 UTC), most money first:**
 0. **Topstep Q1** (the friend's strategy on your own account vs "coordinated trading"): the biggest line. Topstep 5 ×
    friend ≈ $29–30K/yr (2021–26 backtest); with Lucid 3 own non-NY ≈ $37K/yr (#834). Send together with Q2.
