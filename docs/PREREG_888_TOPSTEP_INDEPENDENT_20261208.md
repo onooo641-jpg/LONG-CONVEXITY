@@ -82,3 +82,20 @@ The first run crashed in the loss-limit model on `OR5 ES`, which has 1 trade in 
 a stream with fewer than 2 trades in a window scores $0 there. No rule, pool or bar changed.
 Second crash, also before any result was printed: `OR5 NQ` (4 trades in HOLDOUT) gives the account model an empty timeline.
 Same treatment: it scores $0 in that window.
+
+## Result (`docs/jx_runs/topstep_indep_888_20261208.txt`): FAIL
+- **Pool:** 64 streams, each on one Topstep 50K account at $900.
+- **Selected:** only one stream is both independent of the friend (below 10% same and opposite) and positive in
+  2016–20: GAP NQ 0.25/0.5/0.5.
+  - $/yr: SEARCH $1,447, VALIDATE −$555, HOLDOUT $2,017, JUDGED $754.
+  - At $1,300 risk: JUDGED $2,455.
+  - Bar: $5,000. FAIL.
+- **Without the overlap filter it still fails** (information). The top 5 by SEARCH, one per family and market (ORB YM 15,
+  GAP NQ 0.25/1.0/0.5, ORB RTY 30, ONB NQ 1.0 mid, GAP ES 0.5/1.0/0.5), sum to about $3.7K/yr JUDGED before FX and API.
+  Topstep's real-time floor is the limit, as in #885.
+- **Overlap is coincidence for the independent family:**
+  - Selected stream: same 0.0% (chance 0.0%), opposite 7.4% (chance 7.3%).
+  - Every New York session-ORB stream has 25–39% "opposite while both open", because both bots hold positions in the
+    same hours.
+- **Context, W:** same 69.5% against a chance level of 2.9%.
+- **The ICT families lose at Topstep** in every window (−$0.3K to −$2.5K/yr).

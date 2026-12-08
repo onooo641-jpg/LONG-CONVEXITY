@@ -1,0 +1,83 @@
+#888 strategies independent of the friend, one Topstep 50K Consistency account each (real-time floor), $900 risk, certain-only fills
+
+Context: W vs friend's original: same 69.5% (chance 2.9%), opposite 1.2% (chance 5.9%)
+
+stream                     trades/yr    SEARCH  VALIDATE   HOLDOUT    JUDGED  same  opp (SEARCH overlap)  band
+ORB YM 15                        142     2,997       124      -326       -94   2.8% 30.9%  out
+GAP NQ 0.25 1.0 0.5              103     2,615      -910     4,090     1,541   0.0% 13.9%  grey
+GAP NQ 0.5 0.5 0.5                62     2,396      -688       612       -57   0.0% 11.4%  grey
+ORB RTY 30                       153     2,021    -1,388     1,869       201   2.0% 33.4%  out
+GAP NQ 0.5 1.0 0.5                62     1,703      -903       805       -66   0.0% 20.9%  grey
+ORB YM 30                        152     1,701       810     1,102       952   2.2% 32.4%  out
+GAP NQ 0.25 0.5 0.5              103     1,646      -381     2,224       942   0.0%  7.1%  independent
+ONB NQ 1.0 mid                   186     1,018     2,119      -540       838   0.2% 22.6%  grey
+GAP NQ 0.5 1.0 1.0                60       928      -738      -695      -717   0.0% 27.4%  grey
+ONB NQ 1.25 mid                  186       823     1,014       365     1,584   0.2% 27.1%  grey
+ONB NQ 1.5 edge                  184       820      -157       167        42   0.2% 42.2%  out
+ORB RTY 60                       133       682       475     1,086       771   1.3% 28.2%  grey
+GAP ES 0.5 1.0 0.5                58       641       926     1,621     1,238   0.0% 27.8%  grey
+ORB ES 15                        143       499       385     4,123     2,199   2.6% 36.9%  out
+GAP NQ 0.25 1.0 1.0              102       403       284       497       387   0.0% 19.9%  grey
+ONB NQ 1.25 edge                 184       302       431       -91       203   0.2% 41.1%  out
+ORB YM 60                        141       233      -682      -117      -408   0.7% 25.9%  grey
+ONB ES 1.5 mid                   163       183       -65       215        79   0.4% 30.1%  out
+GAP ES 0.25 1.0 0.5              111       139     2,234     2,375     2,353   0.0% 21.6%  grey
+ORB RTY 15                       138        68       633    -1,050      -175   1.9% 32.1%  out
+ORB NQ 15                        177        27     4,505     4,483     4,503   1.2% 39.2%  out
+ONB ES 1.25 mid                  163        17        76       583       330   0.4% 28.7%  grey
+OR5 NQ                             0         0         0         0      -329   0.0%  0.0%  independent
+OR5 ES                             0         0         0         0         0   0.0%  0.0%  independent
+ONB NQ 1.0 edge                  184       -44       559      -639         3   0.2% 39.4%  out
+ONB ES 1.0 edge                  163      -129       315       127       249   0.4% 36.3%  out
+ONB ES 1.0 mid                   163      -186       956      -105       450   0.4% 26.0%  grey
+ONB NQ 1.5 mid                   186      -189     1,320    -1,251       533   0.2% 29.1%  grey
+GAP ES 0.75 1.0 0.5               32      -232        87      -889      -369   0.0% 35.1%  out
+ICT ES silver_bullet             124      -310    -1,561    -1,353    -1,427   3.2% 11.4%  grey
+GAP NQ 0.75 1.0 0.5               38      -316      -688     1,018       140   0.0% 23.5%  grey
+ICT ES po3_judas                   4      -353      -638      -520      -615   0.0% 20.0%  grey
+GAP ES 0.25 1.0 1.0              110      -402     1,003      -906       315   0.0% 27.9%  grey
+GAP ES 0.75 1.0 1.0               32      -411      -688      -278      -482   0.0% 41.1%  out
+GAP NQ 0.25 0.5 1.0              102      -431      -837      -477      -662   0.0% 10.1%  grey
+GAP NQ 0.75 0.5 0.5               38      -442      -638     1,071       191   0.0% 16.5%  grey
+GAP NQ 0.5 0.5 1.0                60      -481      -688      -642      -666   0.0% 15.5%  grey
+GAP ES 0.5 1.0 1.0                58      -482      -304      -443      -295   0.0% 33.3%  out
+GAP ES 0.25 0.5 0.5              111      -522     2,929       182     1,605   0.0% 13.5%  grey
+GAP ES 0.5 0.5 0.5                58      -533       -24        87        30   0.0% 20.3%  grey
+ONB ES 1.25 edge                 163      -534       435       145       345   0.4% 37.5%  out
+ICT NQ po3_judas                  11      -578      -605      -590      -649  10.0%  6.0%  grey
+GAP NQ 0.75 0.5 1.0               37      -588      -638      -642      -477   0.0% 20.1%  grey
+ICT NQ silver_bullet             161      -598      -715      -780      -746   3.2%  4.5%  independent
+GAP NQ 0.75 1.0 1.0               37      -618      -638      -273       -62   0.0% 29.0%  grey
+ICT ES turtle_soup                39      -618      -638      -695      -666   3.1% 13.1%  grey
+GAP ES 0.5 0.5 1.0                58      -618        27      -642      -323   0.0% 24.2%  grey
+GAP ES 0.75 0.5 1.0               32      -618      -638      -625      -479   0.0% 32.9%  out
+ICT ES breaker_retest             50      -647     2,162      -242     1,080   4.2%  3.2%  independent
+ORB ES 60                        147      -660     2,859       528     1,804   0.2% 27.5%  grey
+ICT NQ turtle_soup                57      -677      -638      -816      -657   1.7%  8.7%  independent
+ICT ES ob_retest                  65      -677       553      -669       -57   4.3%  4.3%  independent
+GAP ES 0.75 0.5 0.5               32      -677       263      -730      -227   0.0% 28.4%  grey
+ORB ES 30                        161      -747     1,212       433       843   1.3% 36.4%  out
+GAP ES 0.25 0.5 1.0              110      -766       625         6       324   0.0% 17.6%  grey
+ONB ES 1.5 edge                  163      -766     2,154       111     1,694   0.4% 38.2%  out
+ORB NQ 60                        125      -779      -153       143        -9   0.0% 25.0%  grey
+ICT NQ breaker_retest            184      -800    -2,092    -1,968    -2,024   1.9%  2.0%  independent
+ORB NQ 30                        164      -898     1,806     2,253     2,014   0.8% 35.0%  out
+ICT ES sfp_reversal              148    -1,004    -2,376    -2,475    -2,102   1.8%  5.7%  independent
+ICT NQ sfp_reversal              225    -1,048    -1,063    -2,473    -1,747   1.4%  1.0%  independent
+ICT NQ ob_retest                 189    -1,180    -1,898    -2,522    -2,176   1.2%  2.1%  independent
+
+Selected (SEARCH > 0, independent, top 5, one per family+market): GAP NQ 0.25 0.5 0.5
+Grey zone (10-30%, SEARCH > 0, information only): GAP NQ 0.25 1.0 0.5, GAP NQ 0.5 0.5 0.5, GAP NQ 0.5 1.0 0.5, ONB NQ 1.0 mid, GAP NQ 0.5 1.0 1.0
+anti-hedge vs Lucid #829 streams and each other: skipped [('GAP NQ 0.25 0.5 0.5', 0)]
+
+  Topstep set (1 accounts), $900: SEARCH $  1,447 (cash $ 2,217) | VALIDATE $   -555 (cash $ 1,774) | HOLDOUT $  2,017 (cash $ 1,525) | JUDGED $    754 (cash $ 1,774)
+  Topstep set (1 accounts), $1,300: SEARCH $  2,866 (cash $ 2,511) | VALIDATE $   -496 (cash $ 2,909) | HOLDOUT $  5,546 (cash $ 1,525) | JUDGED $  2,455 (cash $ 3,283)
+
+Overlap with the friend's original, 2016-26 (chance = his trades moved to his next trading day):
+  GAP NQ 0.25 0.5 0.5        same 0.0% (chance 0.0%), opposite 7.4% (chance 7.3%)
+
+Longest gap between trades 2021-26 (Topstep closes an XFA after 30 days without trading):
+  GAP NQ 0.25 0.5 0.5        21 days, 591 trading days
+
+PASS bar ($900, list): JUDGED >= $5,000, HOLDOUT >= $3,000, cash <= $10,000, overlap < 10% -> FAIL
+#888 VERDICT: FAIL
