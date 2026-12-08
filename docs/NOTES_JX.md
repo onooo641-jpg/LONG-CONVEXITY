@@ -1996,3 +1996,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   Evaluation", "Spark Payouts" and "Plan Comparison Overview"** (product change; DayTraders figures use the EOD product,
   which is still listed); FFN code NEXUS 60% off; Topstep 50% off to 31 Dec. Finotive and Traders Launch priced: both
   FAIL. Pre-registered FFN2 (Z/W/session at FFN, corrected engine).
+- **2026-12-09 FFN (Funded Futures Network Standard MAX 50K, $89 + $120 activation), priced as if bots are allowed:**
+  W $1,300 on 5 accounts **PASS**: 2024-26 $10,626/yr, 2021-23 $27,669/yr, max cash $11,600 (re-run identical).
+  Rules gate was written after the first run and found two missing evaluation rules (5 winning days ≥ $150, 40%
+  consistency); added (addendum A), W's figures unchanged. Coin flip negative (2% > 0): it rests on W's edge, which lost in
+  2016-20. Goes into the one batched question (bots at FFN's discretion, hedge answer). Z $1,300 at FFN 2024-26
+  $7,211 but cash $42.6K; session streams fail.

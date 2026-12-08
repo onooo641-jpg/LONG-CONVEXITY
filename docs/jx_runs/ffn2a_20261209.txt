@@ -1,0 +1,17 @@
+ADDENDUM A (eval: 5 winning days >= $150, 40% consistency)
+FFN Standard MAX 50K at $89 (50% off) + $120 activation, 3-in-29 activity rule (bots priced as allowed),
+5 accounts, corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user),
+repo default trade cost, DLL $1,250 per-trade cap; max cash over 2021-26 incl. fees
+
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900             -6,411    -4,715     5,639    32,986
+Z $1,300           -2,387    -7,666     7,211    42,622
+W $900             -5,138    10,213    -2,483    13,394
+W $1,300           -4,185    27,669    10,626    11,600
+Session $900       -3,846    -3,449       -29    10,338
+Session $1,300     -5,508    -4,617    -1,859    13,841
+
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $27,669, 2024-26 $10,626, cash $11,600 -> PASS
+  coin flip (1 acct, 2021-23): real $6,995/yr, flips median $-1,649 (2% > 0)
+  information, $178 list price: 2021-23 $26,499, 2024-26 $8,920
+  information, $71.20 (today's 60% code): 2021-23 $27,903, 2024-26 $10,967
