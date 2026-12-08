@@ -1,0 +1,43 @@
+# PREREG #889 + #890 (2026-12-08): two robustness checks on Jx's own session streams (kill-only, no parameter changes)
+
+**Plan under test:** the #829 streams on 5 LucidFlex 50K at $1,300 (#879 S50):
+- NQ ASIA 30, NQ LONDON 30, NQ NY 15, ES NY 15, ES LONDON 30;
+- session ORB, 1.25R, #832 range filters, through entries;
+- the S50 pipeline: `C850.recost(scaled(t, 1300/900), "A")`, `M.capped(…, 1200)`, `L.plan`, after FX and CrossTrade.
+
+`gap_nq_886` (GAP NQ 0.25/0.5/0.5, `C875.FILLS`) is reported as a paper row only.
+
+## #889 Out-of-sample 2010-06-07 .. 2016-01-01 (never used to choose anything)
+- **Data:** the same Databento 1-minute files as #869. NQ and ES both start 2010-06-06. The Asian session is thin before
+  about 2013 (#869 caveat).
+- **Per stream** (fixed settings, trades with entry in the window):
+  - raw trade net $/yr at $1,300 after Lucid costs;
+  - win rate;
+  - one-account Lucid recycle $/yr (`L.plan` on that stream alone);
+  - single-account coin-flip median (`M.single`: same sizes, random sign, commission kept, 200 runs, seed 1) vs real.
+- **Plan:** all 5 streams together, after `no_cross_hedge` among them. There is no friend or W filter: W at Topstep is
+  not in the plan.
+- **KILL** a stream if both its raw net and its Lucid $/yr are ≤ 0 over 2010–15. A killed stream is flagged to Jx; the
+  plan figure without it is reported. No pass is declared from this check.
+- **Decision times:** entries, sizes and exits come from each stream's own bars (the replay-gated #829 code). Nothing
+  is selected in this check.
+
+## #890 Selection haircut (as SELBIAS did for W)
+- **Pool:** every candidate the #826/#828/#829/#832 selections chose from. That is the #832 pool: NQ/ES/YM/RTY ×
+  ASIA/LONDON/NY × 15/30/60 = 36 streams. Same code, same through entries, $1,300, S50 pipeline, one LucidFlex account
+  each.
+- **Score S** = SEARCH 2016–20 $/yr, known at the end of 2020. **Outcome H** = JUDGED 2021-01..2026-10 $/yr (HOLDOUT
+  2024–26 also reported).
+- **Rule:**
+  1. Spearman between S and H over the 36, with its p-value.
+  2. Median H of: all 36; the top 5% by S (= top 2); the top 5 by S (sensitivity, the plan's own size).
+  3. The kept 5 streams' mean H, and each kept stream's percentile among all 36 by H.
+  4. **Haircut** = 1 − (median H of the top 5% by S) / (mean H of the kept 5). The top-5 version is also reported.
+  5. **Plan figure after the haircut** = S50 JUDGED $16,370 × (1 − haircut), and HOLDOUT $19,123 × (1 − its own
+     HOLDOUT haircut).
+- **Flag** (not a kill) if the haircut-corrected JUDGED plan figure falls below $10,000/yr.
+
+## Records
+- Command: `uv run python -m scripts.own_robust_889_890_20261208 | tee docs/jx_runs/own_robust_889_890_20261208.txt`.
+  Re-run once and confirm identical output.
+- Results go to START_HERE "Other things worth knowing", NOTES_JX, FIGURES_LEDGER (ROB889, SEL890) and CANDIDATES.
