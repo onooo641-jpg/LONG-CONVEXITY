@@ -1985,3 +1985,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - Check-in 2026-12-08 16:30 UTC (00:30 MYT): forward log of own streams 2026-11-30..12-07 (148 rows, sent = generator on
   every row): touch fills +$23,682, strict +$5,232, strict-certain +$5,232 (one week; information only). FILLBAR settled
   2026-12-07 (no new fetch pending). PROPSEARCH8 closed: no outside-list firm passes (Bulenox FAIL, PropShop unresolved).
+- **2026-12-09 (Jx: firms dropped for copy-trading or platform come back):** re-checked every firm searched so far.
+  Re-opened and priced: **Finotive FAIL** (every strategy negative 2024-26; best W $1,300 −$13.8K/yr) and **Traders
+  Launch FAIL** (all 18 cells negative; Quantower path). Uprofit stays out (bots need written authorization and only
+  authorized connections). Hyperticks, Taurus, Halcyon ban full automation. Others dropped for copy clauses are out for
+  other reasons (Tradeify, Goat: Malaysia; Blueberry, IQ, Earn2Trade: priced, fail; BluSky: 3-breach limit). Plan
+  unchanged: Lucid (Z) + Topstep (session streams).

@@ -33,3 +33,14 @@ while the friend does not trade (coordination clause). Bot permission goes into 
 
 Command: `uv run python -m scripts.traderslaunch_20261209 | tee docs/jx_runs/traderslaunch_20261209.txt`. Re-run once,
 identical.
+
+## Result (2026-12-09, `docs/jx_runs/traderslaunch_20261209.txt`, re-run identical)
+
+Every one of the 18 cells loses in every window. Chosen on 2021–23: W 100K $500: 2021–23 −$8,309, 2024–26 −$14,752,
+cash $41,859 → **FAIL**. Best 2024–26 cell: W 100K $300, −$10,688. Session streams −$18.3K to −$71.6K/yr.
+Coin flip (1 account, 2021–23): real −$1,493/yr, flips median −$3,445 (0% > 0). Without the 7-day rule (keep-alive
+trades) the chosen cell is still −$13.9K in 2024–26.
+Reading (not measured separately): the $1,000-per-100K drawdown is 1% of the account; a pass needs 2× the drawdown with
+the 40% session cap, and funded payouts come only from profit above a 1% cushion over a floor locked at the start, so a
+zero-edge trader buys about three evaluations per funded account and gets about two small payouts before the cushion
+goes. Bigger accounts cost more per bust and lose more. No batched question for Traders Launch; no Quantower port.
