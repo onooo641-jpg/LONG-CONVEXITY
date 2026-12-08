@@ -67,3 +67,15 @@ Coin flip (1 account per stream, 2021–23, 200 runs, seed 1) is printed as info
 - The overlap screen uses Z's trades over 2016–26. This is a compliance screen, not a profit choice.
 
 Command: `uv run python -m scripts.ownfit_20261208 | tee docs/jx_runs/ownfit_20261208.txt`. Re-run once, identical.
+
+## Result (2026-12-08; `docs/jx_runs/ownfit_20261208.txt`, re-run identical)
+
+| Firm | Stage 0 | Chosen on 2021–23 | 2021–23 | 2024–26 | Max cash | Verdict |
+|---|---|---|---|---|---|---|
+| Topstep | ρ 0.43; top-10 $531 vs pool −$111: continue | ORB RTY 60 $1,300, ORB ES 60 $900, ORB YM 15 $1,300, ICT ES breaker_retest $900, GAP ES 0.25/0.5/0.5 $1,300 | $12,137 | $1,460 | $13,551 | **FAIL** (2024–26 < $3,000). Not adopted over the session set |
+| DayTraders $105 | ρ 0.46; top-10 $246 vs pool −$1,134: continue | NQ:NY:15, ORB ES 60, ORB NQ 15, ORB RTY 60 (all $1,300), ONB ES 1.25 edge $900 | $2,349 | $871 | $29,910 | **FAIL** |
+
+Selection on 2021–23 ranks streams better than chance, but the top five drop to ~$1K/yr in 2024–26 once the per-stream
+risk is chosen, the overlap screen applied, and the five run as a set. The Topstep set stays the five session streams
+(FIRMFIT: $9,702/yr). Information: the Asia/London session streams lose at Topstep (2024–26, $900: NQ London −$1,157,
+ES London −$1,185, NQ Asia −$565), so a zero-overlap Topstep set has no profitable streams.
