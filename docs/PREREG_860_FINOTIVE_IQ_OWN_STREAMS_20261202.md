@@ -66,3 +66,22 @@ CLAUDE.md: a product with an unknown category is not backtested or quoted.
 Both firms carry an **account-rolling clause**: re-buying evaluations "in the expectation that one will eventually produce
 a payout" is reviewed or banned. That is the same family as Topstep's account stacking (Q19). Q22 and Q24 ask it in
 writing.
+
+## Addendum A (2026-12-08 04:00 UTC, before running Stage 1): IQ only
+- **Gate:** IQ Capital Flex 50K now has 0 unknown categories (support answer 2026-12-07, Q23). Finotive still has 1 unknown
+  (commission, Q21), so Finotive is **not** priced.
+- **IQ rules:** exactly #874's `IQ_BASE` (`scripts/iq_friend_874_20261207.py`): $3,000 target, $2,000 end-of-day trailing
+  loss limit, payout after 5 days ≥ $250, 50% share, $1,000 cap, 90% split, $139 price and reset, $49/mo API fee, 50-micro
+  cap. Commission +$0.26 per micro round turn above the engine's $1.24 (IQ $0.75 per side).
+- **Drawdown model:** IQ's limit trails the end-of-day closing balance (register, IQ general rules), so the verdict uses
+  `realtime_mll=False` (as #837 for TTP). The real-time figure is printed as information.
+- **Daily loss limit $1,300:** both readings, soft (per-trade cap) and hard (a hit ends the account). The verdict uses the
+  worse of the two.
+- **Book:** the #829 book. Risk $900 (1R = 45% of the $2,000 limit, as Lucid). Fills: touch (the #841 method) and through
+  (the #850 planning basis). **PASS needs both** to meet the three #841 bars. `certain_only` is not needed: #876 showed
+  same-bar exits of 0.0–0.1%.
+- **Compliance still open** whatever the result: account rolling (Q24), cross-firm hedging (the streams also run at Lucid;
+  anti-hedge across firms required), own-bot terms 7.8, and the 15-second hold rule (≥ 50% of trades held > 15 s; to be
+  checked on the book and printed).
+- Script `scripts/own_streams_860_20261202.py`; output `docs/jx_runs/own_streams_860_20261202.txt`; re-run identical;
+  ledger OWN860; CANDIDATES #860.
