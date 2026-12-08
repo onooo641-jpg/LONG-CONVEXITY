@@ -1,0 +1,13 @@
+#876: #829 P5 (5 Lucid accounts), Lucid micros $1.00 (#850 variant A), #842/#843 Lucid model
+
+  V0 touch / touch / allow               JUDGED $ 13,926/yr (cash $ 3,446) | HOLDOUT $ 13,730/yr | trades 2016-26 6568
+    reproduces #850 within $50: yes (max diff $0)
+  V1 through / touch / allow             JUDGED $ 12,920/yr (cash $ 3,767) | HOLDOUT $ 11,812/yr | trades 2016-26 6505
+    reproduces #850 within $50: yes (max diff $0)
+    same-bar exit share: NQ:ASIA 0.0%, NQ:LONDON 0.0%, NQ:NY 0.1%, ES:NY 0.1%, ES:LONDON 0.0%
+  V2 through / touch / certain_only      JUDGED $ 12,920/yr (cash $ 3,767) | HOLDOUT $ 11,812/yr | trades 2016-26 6505
+  V3 through / through / certain_only    JUDGED $ 13,198/yr (cash $ 3,846) | HOLDOUT $ 12,780/yr | trades 2016-26 6505
+  V4 = V3 + entries 1 min late           JUDGED $  8,233/yr (cash $ 3,206) | HOLDOUT $ 10,335/yr | trades 2016-26 4764
+
+  V3 vs planning figure: JUDGED 102%, HOLDOUT 108%
+DECISION #876: #829 STANDS

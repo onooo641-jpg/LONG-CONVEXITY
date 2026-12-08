@@ -37,3 +37,18 @@ OHLC cannot order; it never chooses trades by outcome.
 ## Execution
 `uv run python -m scripts.own_streams_876_20261208 | tee docs/jx_runs/own_streams_876_20261208.txt`; re-run once and
 confirm identical; ledger row OWN876; CANDIDATES #876.
+
+## Result (2026-12-08 03:40 UTC; `docs/jx_runs/own_streams_876_20261208.txt`, re-run identical; ledger OWN876): #829 STANDS
+| Variant | 2021–26 $/yr | HOLDOUT $/yr | Cash |
+|---|---|---|---|
+| V0 touch / touch / allow (= #850) | $13,926 | $13,730 | $3,446 |
+| V1 through / touch / allow (= #850 planning) | $12,920 | $11,812 | $3,767 |
+| V2 through / touch / certain_only | $12,920 | $11,812 | $3,767 |
+| V3 through / through / certain_only | $13,198 | $12,780 | $3,846 |
+| V4 V3 + entries 1 min late | $8,233 | $10,335 | $3,206 |
+
+- V0 and V1 reproduce #850 exactly. Same-bar exit share 0.0–0.1% per stream, so the fill-bar rule changes nothing (V2 = V1).
+- V3 is 102% / 108% of the planning figure, so #829 stands. V3 is above V2 because the "through" rule applies to targets
+  only (stops still fill on touch): a target missed by one tick sometimes lets the trade run to a better exit. It is
+  therefore not a stricter figure, and the planning figure stays the lower V1/V2: **$12.9K / $11.8K a year**.
+- Late entries remain the main risk (V4: $8.2K / $10.3K); the live bot must enter within the same minute.
