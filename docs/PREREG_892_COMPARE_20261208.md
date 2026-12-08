@@ -35,3 +35,8 @@ Every setup is run twice:
 
 Jx's own streams get the same switch, so both columns are like for like. The first run (after only, own streams on the
 engine default) is replaced by this one.
+
+## Addendum B (promised to Jx, before running it)
+A third row for each setup, "after late": the corrected fill bar with every order valid 1 minute later (the C875 `late`
+switch, applied to Jx's streams too). This is the stricter view, because a live bot is sometimes a minute late. The
+re-run also reproduces the before/after rows; those must match the first output exactly (identity check).
