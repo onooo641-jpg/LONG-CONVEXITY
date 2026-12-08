@@ -97,7 +97,7 @@ FIRMS = {
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
-                r"collection|help|support|futures|legal|scaling|contract|inactiv", re.I)
+                r"collection|help|support|futures|legal|scaling|contract|inactiv", re.IGNORECASE)
 PER_FIRM = 45
 WAIT = "networkidle"  # set to "domcontentloaded" by 'wait:dom' in the request file (sites that never go idle)
 PAUSE = 0.0           # seconds between pages, set by 'pause:N' (sites that rate-limit)
