@@ -85,8 +85,8 @@ Years in Operation
 2 years in futures
 Part of
 FundedElite ( 3 years )
-3.8
-27
+3.7
+28
 total reviews
 5
 14
@@ -97,15 +97,19 @@ total reviews
 2
 1
 1
-5
+6
 Overview Challenges 20
-Reviews 27
+Reviews 28
 Offers 0
 Announcements 3
 Payouts New
 Discussions 0
 FuturesElite - Futures Prop Firm Details
-Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries Firm Overview
+Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries
+AI Summary
+FuturesElite Firm AI Summary
+FuturesElite is a prop firm based in Italy, established in November 2024. It focuses on futures trading and offers Instant and 1 Step program types. The firm supports eight trading platforms: Quantower, Deepmap, Tradovate, Volumetrica Trading, WealthCharts, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. Its review score is 3.7 out of 5, based on 28 reviews. Overall, FuturesElite is a futures-focused firm with two program structures and a broad list of supported platforms.
+Firm Overview
 Broker :
 Dorman
 DXFeed

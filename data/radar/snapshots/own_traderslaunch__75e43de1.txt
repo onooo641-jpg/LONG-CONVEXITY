@@ -1,10 +1,13 @@
+Futures Evaluation Rules
 Futures Crypto
+Check Them Out
+TL Drop #4: Double $25K: 2 Minis from $148 Check Them Out
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
 Futures Rules
 Futures Evaluation Rules
 The rules for the futures program: the one-step evaluation, the EOD drawdown, account limits and the payout rules for SimFunded accounts.
-Last reviewed July 16, 2026
+Last reviewed December 8, 2026
 Evaluation Type One-step evaluation
 Trading Days No minimum
 Account Limit Up to 5 Futures evaluations, 5 buffer accounts and 5 sim funded accounts per user at a time
@@ -25,14 +28,14 @@ No minimum trading days on futures plans; a plan card that shows one has it
 At least 1 trade in any 7 days on every account; an evaluation with no trade for 7 days in a row is breached
 EOD drawdown locks at starting balance with no intraday trailing
 Hedging is not permitted, including same-instrument, correlated-instrument, or coordinated cross-trader hedging
-Reasonable scaling and averaging are allowed; excessive martingale-style trading may trigger an account review
-Scalping trades held for 5–30 seconds are allowed; HFT-style trading is not permitted, and accounts may be paused for review when more than 10% of trades are opened and fully closed within two seconds
+Reasonable adding to a position and averaging are allowed.
+Very short trades: if more than 5% of your trades on an account are opened and fully closed in less than 5 seconds, we may flag and review the account, and a deliberate pattern can fail it. We count completed trades over the life of the account, from the first opening fill to the final closing fill of each trade, using the recorded execution timestamps without rounding the duration to whole seconds. Exactly 5 seconds does not count toward this test. Positions we close and closes at the end of a session do not count. For an account from an evaluation bought before 8 December 2026, the earlier rule applies instead: repeated trades opened and closed in under 5 seconds are not allowed and can fail or flag the account. Scalping (a trade held 5 to 30 seconds) is allowed.
 Stay outside the price limit zone: while an index future is within 2% of its CME daily limit (7% today, so a 5% move from the previous settlement, up or down), close your position and do not trade it until it is back out
 02 SimFunded Account Rules
 Eligible for payouts once funded account profit is above +1%
 Stay outside the price limit zone: while an index future is within 2% of its CME daily limit (7% today, so a 5% move from the previous settlement, up or down), close your position and do not trade it until it is back out
 One payout request every 24 hours per trader, across all accounts
-No per-payout cap; at $100,000 in total payouts the next request pauses for a review of up to 5 business days
+There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
 No consistency rules once funded
 No activation fees
 No additional fees once funded
@@ -50,6 +53,7 @@ Futures
 Crypto
 Pricing
 Rules
+Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
@@ -64,4 +68,3 @@ Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
 Privacy Policy
 Terms of Service
 Your Privacy Choices
-Futures Evaluation Rules

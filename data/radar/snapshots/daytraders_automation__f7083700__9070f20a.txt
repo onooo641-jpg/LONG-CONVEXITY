@@ -44,7 +44,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Rithmic & R | Trader Pro Market Volatility Advisory Market Volatility Advisory
 Guidance on managing market volatility with Rithmic platforms to ensure smooth trading.
-Updated over a week ago
+Updated over 2 weeks ago
 Copy for LLM
 Major global events can cause heightened market volatility, leading to increased traffic rates from futures exchanges. Here's how to keep your trading screens running efficiently during these times:
 Tips to Manage Volatility:
@@ -60,7 +60,7 @@ Adjust Update Rates : Go to the Window menu, click Preferences, navigate to the 
 For more detailed advice, check out the Rithmic Advisory on Market Movements .
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Handling Technical Issues and Managing Positions in rTrader Pro
+ArcTrader Platform Overview
 Onyx Platform FAQ (Rithmic-Powered)
 Connecting Quantower to Rithmic
 Connecting ATAS to Rithmic

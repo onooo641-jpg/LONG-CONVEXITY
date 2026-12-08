@@ -9,7 +9,7 @@ CFD Intraday
 CFD Intraday Rules
 CFD Intraday Rules
 Everything that applies to your CFD Intraday account, in one place — what you must do to pass, the limits you can't breach, and what's allowed.
-Updated over a week ago
+Updated today
 Table of contents
 These are the rules for your CFD Intraday account. Most apply in both the Challenge and the Earning Phase. There are two types of rules:
 • Hard rules — breaking one breaches the account: it fails and is disabled.
@@ -55,7 +55,7 @@ Profit Target (Objective)
 • 2-Phase: reach 10% in Phase 1, then 5% in Phase 2.
 You must reach it without breaking any rules. The exact amount for your account size is shown in your Client Area.
 Minimum Profitable Days / Trading Days (Soft — No Breach)
-• All 2-Phase accounts and 1-Phase $2,500 to $50,000: at least 3 profitable days. A day is profitable when your account gains at least 0.5% of the initial balance, measured at the 16:15 CT end-of-day cut-off.
+• All 2-Phase accounts and 1-Phase $ 5,000 to $50,000: at least 3 profitable days. A day is profitable when your account gains at least 0.5% of the initial balance, measured at the 16:15 CT end-of-day cut-off.
 • 1-Phase $100,000 and $200,000: at least 3 trading days. These days don't need to be profitable.
 The days don't need to be consecutive.
 Consistency Rule (Soft — No Breach)
@@ -74,7 +74,7 @@ Account
 Daily Loss Limit
 Maximum Loss
 Drawdown Type
-1-Phase $2,500 to $50,000
+1-Phase $5,000 to $50,000
 3%
 6%
 Static
@@ -82,7 +82,7 @@ Static
 3%
 10%
 Trailing (end-of-day balance)
-2-Phase $2,500 to $100,000
+2-Phase $5,000 to $100,000
 5%
 10%
 Static

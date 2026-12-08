@@ -1,4 +1,5 @@
 How to Avoid Loss Aversion Bias in Funded Trading - Earn2Trade Blog
+Blog
 Home
 Funded Trader Guide
 Trader Survival Guides
@@ -13,6 +14,8 @@ Español ( Spanish )
 Français ( French )
 العربية ( Arabic )
 Português ( Portuguese )
+Get Funded
+Get Funded
 Search for:
 Home › Funded Trader Guide › The Fear of Losing: How Loss Aversion Bias Destroys Funded Traders – and How to Overcome It
 Funded Trader Guide
@@ -25,28 +28,14 @@ July 21, 2026
 There’s a moment every funded trader knows perfectly well – you enter a trade that matches your setup ideally, with a clean context and well-defined risk. The market begins moving in your favor, and you’re up a respectable amount (e.g., enough to cover the losses from the previous day). Then the price pulls back slightly, and you get scared, no longer thinking about the opportunity ahead, but focusing on protecting what you’ve already made. The unrealized profit starts to feel emotionally “owned,” and every tick against you feels painful, so you decide to close the trade early, locking in a small gain. Minutes later, the market explodes in the original direction without you.
 Then, a few hours later, a different setup appears. Since the previous made you cautious, this time, you hesitate and enter late. The trade fails and, instead of cutting the loss quickly, you hold on, hoping the price will recover as it did before. However, by the end of the session, you’ve done the exact opposite of what profitable trading requires – you cut the winner short, held the loser too long, and traded emotionally instead of systematically.
 This, ladies and gentlemen, is loss aversion bias in action. And in funded trading, it quietly destroys more accounts than bad strategies ever will. This guide will explore what loss aversion is and why it is so dangerous for funded traders and participants in funded trading programs such as Earn2Trade’s Trader Career Path® and The Gauntlet Mini™ . Importantly, we will provide actionable tips and strategies that you can try out to timely identify and address this common and tricky psychological bias. Let’s dive in!
-Table of Contents
-Hide
-1.
-What Is Loss Aversion Bias?
-2.
-Why Loss Aversion Is So Dangerous in Trading
-3.
-Why Funded Trading Intensifies Loss Aversion
-4.
-The Neuroscience Behind Loss Aversion
-5.
-Loss Aversion and Its Impact on Risk-to-Reward Ratios
-6.
-The Hidden Form of Loss Aversion: Not Taking Trades
-7.
-Practical Strategies to Reduce Loss Aversion
-8.
-To Wrap Up
 What Is Loss Aversion Bias?
 Loss aversion is one of the foundational concepts in behavioral finance. Introduced by the psychologists Daniel Kahneman and Amos Tversky in Prospect Theory (1979), the concept argues that we feel the pain of losses more intensely than the pleasure of equivalent gains. In fact, according to their research , humans experience losses at twice the emotional intensity of equivalent gains.
 For example, losing $1,000 usually feels significantly worse than winning $1,000 feels good. That’s how loss aversion explains why traders become irrationally aggressive or overly cautious after a losing streak.
 In everyday life, this bias influences countless decisions – holding onto failing investments, avoiding necessary risks, or clinging to certainty even when it limits opportunity.
+No Daily Loss Limit
+Trade Futures With No Daily Loss Limit
+$0 activation fee · EOD trailing drawdown · 90% LiveSim® profit split
+Explore Access
 Why Loss Aversion Is So Dangerous in Trading
 As humans, our brains are wired to avoid pain as a survival mechanism, and trading is no different. However, successful trading requires accepting losses as a normal part of the process and learning to operate comfortably in an environment where pain is unavoidable.
 Loss aversion is especially dangerous since it rarely feels irrational at the moment, as most traders genuinely believe they are being cautious, responsible, or defensive. For them, protecting profits sounds smart, while avoiding losses sounds logical. However, the reality is that markets reward disciplined probability management and not emotional comfort.
@@ -143,12 +132,19 @@ You Passed. Now It’s Real: The Psychology Behind the Transition from Evaluatio
 Viktor Tachev
 ·
 May 12, 2026
-FUNDED TRADER GUIDE
+Earn2Trade Access
+Get Funded to Trade Futures
+$0 Activation Fee
+No Daily Loss Limit
+90% LiveSim® Profit Split
+Free Platforms & Journalytix
+Explore Access
+Funded Trader Guide
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 How Funded Trading Accounts Work
-FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your Fu…
-You Passed. Now It’s Real: The Psychology Behind the Transition f…
+FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your…
+You Passed. Now It’s Real: The Psychology Behind the Transition from Evaluation…
 Categories
 Announcements
 Economy & Finance
@@ -160,12 +156,16 @@ Reviews
 Technical Analysis
 Trader Survival Guides
 Trading Psychology
-RECENT POSTS
-Introducing Access: A New Way to Get Funded With Earn2T…
+Recent Posts
+Introducing Access: A New Way to Get Funded With Earn2Trade
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 How Funded Trading Accounts Work
 ATAS Is Now Available Free for Earn2Trade Traders
+Earn2Trade Access
+Trade Futures With a Funded Account
+$0 activation fee · No Daily Loss Limit · 90% LiveSim® split
+Explore Access
 Registered Office
 30 N Gould St STE 4000,
 Sheridan, WY 82801

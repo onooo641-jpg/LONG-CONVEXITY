@@ -15,6 +15,7 @@ EOD Payouts
 EOD Consistency
 EOD Daily Loss Limit
 EOD Drawdown
+Spark Accounts
 S2F (Straight-to-Sim-Funded) Accounts
 Live & S2L Program
 Platforms
@@ -61,7 +62,7 @@ Trail Payouts
 Static Payouts
 EOD Pro Account
 S2F Payouts
-How to Request a Payout
+Spark Payouts
 On this page
 Eligibility
 Limits by size

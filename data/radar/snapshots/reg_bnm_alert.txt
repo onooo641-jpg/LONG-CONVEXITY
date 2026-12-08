@@ -53,6 +53,7 @@ Financial Sector Blueprint
 Digital Asset Innovation Hub
 Regulatory Sandbox
 Medical and Health Insurance/Takaful
+Perlindungan Tenang
 Islamic Finance
 Regulation
 Ecosystem Development
@@ -80,12 +81,16 @@ Enquiries or Complaints
 CCRIS Report
 Scams and Fraud
 Repayment Assistance
-Search any keyword
+Clear
 Our Roles
 Insights
 News & Publications
 Data
 Consumers
+Searching..
+{{ s }}
+search
+No results found
 EN
 BM
 About Us
@@ -122,6 +127,7 @@ Financial Sector Blueprint
 Digital Asset Innovation Hub
 Regulatory Sandbox
 Medical and Health Insurance/Takaful
+Perlindungan Tenang
 Back
 Islamic Finance
 Regulation

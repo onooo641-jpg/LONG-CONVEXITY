@@ -22,6 +22,7 @@ No daily profit cap.
 80/20 profit split, with 90/10 as a paid add-on (+20% on the price).
 Resets are not available.
 $0 activation fee.
+Up to 3 funded Instant accounts, within the 5 funded accounts you can hold in total across all plans.
 Specifications by size
 Instant 25K Instant 50K Instant 100K Instant 150K
 Max drawdown (end of day trailing) $1,000 $2,000 $3,000 $4,500
@@ -53,5 +54,5 @@ Trading rules
 Funded accounts have a 2 minute buffer around high impact news: no opening, closing or triggering of pending orders within 2 minutes before or after a scheduled release.
 Positions cannot be held overnight.
 Resets are not available. If the account is breached, you need to buy a new one.
-Updated 2 December 2026
+Updated 7 December 2026
 Back to top

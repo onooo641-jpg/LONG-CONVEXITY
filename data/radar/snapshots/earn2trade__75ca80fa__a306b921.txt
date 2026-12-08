@@ -1,4 +1,5 @@
-Trailing Drawdown Explained: Prop Firm Drawdown Rules - Earn2Trade Blog
+Trailing Drawdown Explained: Prop Firm Rules (2026)
+Blog
 Home
 Funded Trader Guide
 Trader Survival Guides
@@ -13,6 +14,8 @@ Español ( Spanish )
 Français ( French )
 العربية ( Arabic )
 Português ( Portuguese )
+Get Funded
+Get Funded
 Search for:
 Home › Funded Trader Guide › Prop Firm Drawdown Rules Explained
 Funded Trader Guide
@@ -21,36 +24,22 @@ Viktor Tachev
 ·
 November 24, 2026
 ·
-Updated December 4, 2026
+Updated December 7, 2026
 ·
 13 min read
+Last verified: December 2026
+TL;DR: A trailing drawdown caps how much a funded or evaluation account can lose as equity grows: EOD drawdown updates only at market close, whereas intraday trailing drawdown moves in real time with open profits. On Earn2Trade Access , only EOD drawdown applies—with no separate daily loss limit, a one-time 60-day payment, and a $0 activation fee.
 Drawdown is the maximum amount an evaluation or funded trading account can lose before the account fails. There are different types of drawdowns. An intraday trailing drawdown, for example, is a dynamic risk-management rule that moves up as your account reaches new highs during the trading session. A static drawdown, on the other hand, keeps your maximum allowable loss fixed at a certain level and never moves. A trailing end-of-day (EOD) drawdown updates based on your closing balance.
 The drawdown is among the most important rules determining whether one can keep trading or their attempt ends. In fact, Earn2Trade internal data from more than 15,000 failed accounts shows that the drawdown and daily loss limit together account for over 90% of recorded failures.
 However, drawdown is just one of a number of rules that prop firms have in place, and understanding how they work and how to stay compliant is critical for one’s funded trading performance. This guide covers everything you need to know about drawdown, daily loss limits, consistency, and other common rules across the prop trading industry.
-Table of Contents
-Hide
-1.
-What is drawdown in trading?
-2.
-The three types of prop firm drawdown
-3.
-The daily loss limit: an equally crucial rule
-4.
-The consistency rule: demonstrating sustainable performance
-5.
-Other rules that can end an evaluation
-6.
-Why most traders fail: Insights from Earn2Trade internal data
-7.
-How to trade within the rules
-8.
-How drawdown works at Earn2Trade
-9.
-Frequently asked questions
 What is drawdown in trading?
 In trading, drawdown describes a decline in equity, account balance, or asset price from a previous high to a subsequent low. It measures the drop from peak to trough in dollars or as a percentage. For example, if an account rises to $26,000* and later falls to $24,800*, the drawdown from the peak is $1,200. When measured in percentages, a 20% drawdown would require a 25% gain to recover.
 Drawdown doesn’t always reflect a realized loss but can also measure temporary capital erosion. It is an important risk-assessment metric that can estimate the aggressiveness of a trading strategy, and an invaluable trading psychology tool, since severe drawdowns can put a trader’s discipline to the test.
 Prop trading firms use drawdowns in a very specific way. The drawdown in prop trading defines the maximum loss threshold you must stay above to keep an evaluation or funded trading account active. While many firms enforce strict max drawdown limits, the exact calculation depends on the program. Furthermore, two accounts with the same advertised balance can have very different practical risk limits because their drawdown rules work differently. What they have in common, though, is that violating these limits often results in immediate account termination.
+No Daily Loss Limit
+Trade Futures With No Daily Loss Limit
+$0 activation fee · EOD trailing drawdown · 90% LiveSim® profit split
+Explore Access
 The three types of prop firm drawdown
 The most common prop firm drawdown types are intraday trailing, end-of-day trailing, and fixed/static. There is no universally best choice, as each offers different room for losses before you violate the rule.
 Drawdown type How the floor moves When it updates
@@ -92,7 +81,6 @@ A drawdown limit usually controls how far the account can fall against a defined
 Imagine a trading evaluation with a $1,500 maximum drawdown and a $550 daily loss limit. Your account starts at $25,000* and you lose $250 in the morning. Later, another trade loses $200 and, as a result, you are down $450 for the day, leaving just $100 before you reach the daily limit. Even if the overall account balance remains comfortably above its drawdown floor ($1,050 of room, to be precise), another losing trade could breach the daily loss limit and end the attempt.
 Each firm can have its own way of calculating daily losses (e.g., using realized losses, unrealized losses, commissions, etc.), so check the official rules rather than assuming the number works the same way everywhere.
 A practical approach is to set your own daily stop below the firm’s limit. If the official limit is $550, for example, you might decide to stop trading after losing $350 and ensure a buffer for slippage, fast markets, or an unexpected position change. CME Group’s educational material on proper position sizing notes that position size should reflect where the stop is placed and how much you are prepared to risk.
-Earn2Trade Daily Loss Limit Explained | Avoid Failing
 The consistency rule: demonstrating sustainable performance
 A consistency rule limits how much of your total profit can come from a single trading day or, in some programs, a single trade. The basic idea is to prevent a trader from reaching a target almost entirely through one unusually large result while producing little profit elsewhere. The consistency rule also aims to eliminate the role luck may play in one’s trading performance (e.g., a one-off big win).
 For example, suppose an evaluation has a $3,000 profit target and a 50% consistency threshold. If you have reached the target and your best day earned $1,800, that day represents 60% of your total profit. Even though you have already hit the original target, you need to earn $600 more to meet the firm’s consistency requirement.
@@ -119,7 +107,6 @@ How drawdown works at Earn2Trade
 At Earn2Trade, the drawdown method depends on the stage and program, and the rules aren’t identical across every account. For example, evaluation and LiveSim® funded trading accounts use EOD drawdown where the floor adjusts upward based on positive account performance at the end of the day. Open equity losses are still considered when determining whether the minimum balance has been breached.
 Live funded trading accounts, by contrast, use a trailing drawdown. The floor rises dollar for dollar with positive account performance during the trading day until it reaches the starting balance, then stops rising.
 For example, the TCP25 track of the Trader Career Path® has a $1,500 EOD drawdown, a $550 daily loss limit, and a 2-contract limit ( at Earn2Trade, the platform automatically enforces contract limits, so an order that would exceed the limit is blocked rather than causing a failure ). The top tier of the Trader Career Path® ($200,000* for TCP25 and $400,000* for TCP50 and TCP100), on the other hand, uses a fixed drawdown ($194,000* and $388,000*, respectively), meaning the minimum balance is set from the beginning and doesn’t trail upward.
-3 Types of Drawdown Explained | Earn2Trade
 For the exact definitions and program-specific drawdown details, see the Earn2Trade Help Center’s dedicated guide .
 The Trader Career Path® , Gauntlet Mini™ , and Access pages provide information on the rest of the risk rules and program requirements, such as contract limits, consistency rules, daily loss limits, and approved trading times (no overnight positions; all orders must be closed by 3:50 PM CT, and no trading is allowed until 5 PM CT; earlier cutoffs apply to some assets).
 Start Your Funding Evaluation
@@ -157,12 +144,12 @@ Email *
 Save my name, email, and website in this browser for the next time I comment
 Leave empty
 Post Comment
-FUNDED TRADER GUIDE
+Funded Trader Guide
 What Is a Prop Firm? A Beginner’s Guide
 How Funded Trading Accounts Work
-The Fear of Losing: How Loss Aversion Bias Destroys Funded Trader…
-FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your Fu…
-You Passed. Now It’s Real: The Psychology Behind the Transition f…
+The Fear of Losing: How Loss Aversion Bias Destroys Funded Traders –…
+FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your…
+You Passed. Now It’s Real: The Psychology Behind the Transition from Evaluation…
 Categories
 Announcements
 Economy & Finance
@@ -174,12 +161,16 @@ Reviews
 Technical Analysis
 Trader Survival Guides
 Trading Psychology
-RECENT POSTS
-Introducing Access: A New Way to Get Funded With Earn2T…
+Recent Posts
+Introducing Access: A New Way to Get Funded With Earn2Trade
 What Is a Prop Firm? A Beginner’s Guide
 How Funded Trading Accounts Work
 ATAS Is Now Available Free for Earn2Trade Traders
-Decision Fatigue in Funded Trading: When Too Many Decis…
+Decision Fatigue in Funded Trading: When Too Many Decisions Start to…
+Earn2Trade Access
+Trade Futures With a Funded Account
+$0 activation fee · No Daily Loss Limit · 90% LiveSim® split
+Explore Access
 Registered Office
 30 N Gould St STE 4000,
 Sheridan, WY 82801

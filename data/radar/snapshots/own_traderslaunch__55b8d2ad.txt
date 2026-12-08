@@ -1,15 +1,18 @@
+Crypto Evaluation Rules
 Futures Crypto
+Check Them Out
+TL Drop #4: Double $25K: 2 Minis from $148 Check Them Out
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
 Crypto Rules
 Crypto Evaluation Rules
 The rules for the crypto program: the one-step evaluation, 24/7 market access, account sizes and the payout rules for SimFunded accounts.
-Last reviewed July 16, 2026
+Last reviewed December 8, 2026
 Evaluation Type One-step evaluation
 Symbols BTC, ETH, SOL, XRP
 Leverage 5x
 Profit Split 80%
-Account Limit Up to 5 funded Crypto accounts per user at a time
+Account Limit Up to 5 evaluations at a time on futures, and up to 5 on crypto. The buffer-stage limit is 5 accounts. Separately, funded capacity is one combined limit of 5 across futures and crypto: count all futures SimFunded accounts, all crypto SimFunded accounts and all crypto buffer accounts together.
 Fees Once Funded $0 activation or ongoing fees
 On This Page
 01 Evaluation Rules
@@ -62,6 +65,7 @@ Futures
 Crypto
 Pricing
 Rules
+Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
@@ -76,4 +80,3 @@ Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
 Privacy Policy
 Terms of Service
 Your Privacy Choices
-Crypto Evaluation Rules

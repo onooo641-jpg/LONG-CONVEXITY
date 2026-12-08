@@ -373,7 +373,7 @@ Obchodujete na simulovaném obchodním účtu a musíte splnit všechna jeho Pra
 Fáze 2: Verifikace
 U 2-Step FTMO Challenge je fáze Verifikace zjednodušeným pokračováním fáze FTMO Challenge. Bez jejího splnění FTMO Account nezískáte.
 Fáze 3: FTMO Account
-Jakmile projdete Ověřovacím procesem a my potvrdíme vaše výsledky, získáte status FTMO Trader a svůj FTMO Account. Úspěšné výsledky na FTMO Account vám při dodržení pravidel vydělávají peněžní odměny.
+Jakmile projdete Ověřovacím procesem, vaše výsledky budou potvrzeny, FTMO Identity bude dokončena a Obchodní podmínky FTMO Account budou přijaty, můžete získat status FTMO Prop Trader a svůj FTMO Account. Úspěšné výsledky na FTMO Account vám při dodržení pravidel vydělávají peněžní odměny.
 FTMO Instant Account
 FTMO Instant Account nemá fázi FTMO Challenge ani Verifikace. Pravidla obchodování ale platí. Tradeři musí i tak splnit požadavek na Konzistenci, aniž by porušili pravidlo Maximální ztráty nebo pravidlo Maximální denní ztráty. Úspěšné výsledky na FTMO Account vám při dodržení pravidel vydělávají peněžní odměny.
 Často vyhledávané

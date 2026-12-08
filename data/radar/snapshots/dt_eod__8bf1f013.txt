@@ -15,6 +15,7 @@ EOD Payouts
 EOD Consistency
 EOD Daily Loss Limit
 EOD Drawdown
+Spark Accounts
 S2F (Straight-to-Sim-Funded) Accounts
 Live & S2L Program
 Platforms
@@ -94,11 +95,11 @@ If the account fails
 Touching the drawdown level closes the Pro Account. It can't be reset; start a new evaluation to continue.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Evaluation
 Trail Pro Account
 Static Pro Account
 EOD Evaluation
 S2F Account
+Spark Pro Account
 On this page
 At a glance
 How to activate

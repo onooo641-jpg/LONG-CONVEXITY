@@ -79,7 +79,7 @@ Other types of agreements and policies that you may be subject to include, but a
 Company FAQ therein, as amended from time to time and which are incorporated by reference and made a part of these Terms. By agreeing to these Terms, you are agreeing to abide to all rules identified within the knowledge center and other sources within the website.
 The Privacy Policy
 The Refund Policy (if applicable)
-For more information please visit https://help.aquafunded.com/en/ .
+For more information please visit /help .
 Electronic Communications
 Visiting this Site, contacting Company via social media and live chat support, or sending emails to Company constitutes electronic communications. You consent to receive electronic communications and you agree that all agreements, notices, disclosures and other communications that we provide to you electronically, via email, live chat support, social media and on this Site, satisfy any legal requirement that such communications be in writing.
 ‍
@@ -105,7 +105,7 @@ Utilizing any third-party strategy, off-the-shelf strategy or one marketed to pa
 Utilizing one strategy to pass an assessment and then utilizing a different strategy in a funded account, as determined by the Company in cooperation with Aqua Funded at their discretion
 Entering into an Equity CFD at or near the end of the trading day with intent of profiting from the marketing gap between when the market closes and reopens on the subsequent trading day, as determined by the Company in its sole and absolute discretion.
 Attempting to arbitrage an challenge account with another account with the Company or any third-party Company, as determined by the Company in its sole and absolute discretion.
-For more information please visit https://help.aquafunded.com/en/
+For more information please visit /help
 If the Company detects that your trading constitutes Prohibited Trading, your participation in the program will be terminated and may include forfeiture of any fees paid to the Company. Additionally, and before any Trader shall receive a funded account, the trading activity of the Trader under these Terms and Conditions shall be reviewed by both the Company and the Broker to determine whether such trading activity constitutes Prohibited Trading. In the case of Prohibited Trading, the Trader shall not receive a funded account.
 Traders are prohibited from being a principal, owner or otherwise directly associated with a competing proprietary trading firm, while at the same time trading on the Company’s platform. If a Trader is found to be a principal, owner or otherwise directly associated with a competing proprietary trading firm their trading account with the Company will be immediately terminated, and the Trader will be suspended from all further use of the platform.
 Trading Syles; Risk Management
@@ -117,7 +117,7 @@ Excessive cumulative risk taking in terms of the percentage of an account risked
 Excessive risk taking exacerbated by news events. This relates to a “Boom or Bust” approach where the success or failure of the account relies upon one simulated-trade, or a series of simulated-trades connected to a major news event;
 Simulated-trading in such a manner that if conducted in a real trading environment it would raise substantial concerns that the relevant broker or institution may suffer real financial harm resulting from the customer’s risk-taking behavior; and
 Simulated-trading which either knowingly, or unknowingly, exploits errors or delays in pricing feeds including, but not limited to Arbitrage.
-For more information please visit https://help.aquafunded.com/en/
+For more information please visit /help
 Indemnification
 You agree to indemnify, defend, and hold harmless Company , its officers, directors, employees, agents and third parties, for any losses, costs, liabilities and expenses (including reasonable attorney’s fees) relating to or arising out of your use of or inability to use the Site or services, any user postings made by you, your violation of these Terms or your violation of any rights of a third party or any applicable laws, regulations or requirements. Company reserves the right, at its own cost, to assume the exclusive defense and control of any matter otherwise subject to indemnification by you, in which event you agree to fully cooperate with Company in asserting any available defenses.
 ‍

@@ -41,10 +41,10 @@ Consistency is checked at the end of every trading day. A day that ends over the
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Evaluation
-Trail Pro Account
 Static Consistency
 EOD Consistency
 S2F Consistency
+Spark Consistency
 On this page
 How it's calculated
 If you're over the limit

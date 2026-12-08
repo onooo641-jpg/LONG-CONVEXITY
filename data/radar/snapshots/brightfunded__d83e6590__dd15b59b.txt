@@ -7,7 +7,7 @@ Getting Started
 How to connect your account to NinjaTrader, Tradovate and TradingView
 How to connect your account to NinjaTrader, Tradovate and TradingView
 Where to find your login details on the dashboard and how to connect your Futures account to each platform.
-Updated over a month ago
+November 3, 2026
 Table of contents
 Every BrightFunded Futures account includes NinjaTrader , Tradovate and TradingView at no extra cost. This guide shows where to find your login details and how to connect your account.
 Step 1: Find your credentials

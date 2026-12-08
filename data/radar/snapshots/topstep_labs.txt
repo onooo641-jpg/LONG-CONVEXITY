@@ -25,7 +25,7 @@ Getting Started
 Topstep Labs
 Topstep Labs
 Real experiments. Limited drops. Built with the community.
-Updated over a week ago
+Updated today
 Table of contents
 The Basics
 Topstep is always innovating — and Topstep Labs is where that shows up first. You've probably had ideas a prop firm should try. An account structure that made sense. A feature that could help. A program you wished existed. Labs is where those ideas get tested for real.
@@ -431,7 +431,7 @@ Daily Loss Limit
 Mandatory $1,000
 Max Contracts
 Scale In Scale Up : 5 mini / 50 micros and reduces down to a minimum of 3 mini / 30 micros if tradable balance declines.
-Call-up to Live is at the discretion of our Risk team.
+Call-up to Live is at the discretion of our Live Team.
 $1.5K Challenge - Powered Up Parameters
 Make $1.5K. Do it again. Keep $1.5K. Now with more power. 💪
 You told us 2 micros was too small. We heard you. The $1.5K Challenge is back with 10x the buying power: trade up to 2 minis / 20 micros. $99, one time fee.
@@ -819,7 +819,7 @@ Max Contracts
 10 lots. Reduces to a minimum of 3 lots if tradable balance declines.
 Scale In Scale Up
 Same as the standard $100K Trading Combine. Learn more
-Call-up to Live is at the discretion of our Risk team.
+Call-up to Live is at the discretion of our Live Team.
 $150K Static Drawdown Trading Combine
 Drop #013. $150,000 in buying power. A static Maximum Loss Limit that never moves. Hit the $12,000 Profit Target. Stay above the floor. Pay once.
 Phase 1: Trading Combine
@@ -879,7 +879,7 @@ Max Contracts
 15 lots. Reduces to a minimum of 3 lots if tradable balance declines.
 Scale In Scale Up
 Same as the standard $150K Trading Combine. Learn more
-Call-up to Live is at the discretion of our Risk team.
+Call-up to Live is at the discretion of our Live Team.
 👉 For all Labs offerings, be sure to check the Risk Adjustments article to see how high-risk products and CPI restrictions may affect your account.
 Frequently Asked Questions
 $25K Static Trading Combine
@@ -1021,7 +1021,7 @@ Standard: No consistency requirement
 Consistency: 40% Consistency Target
 Both paths have an $8,000 Payout cap and a $2,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
 ​ Is there a limit on how many Payouts I can take?
-No hard cap on the number of Payouts. Our Risk team decides on Live call-ups at its discretion.
+No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
 ​ Does the $50K Static Trading Combine lead to a Live Funded Account® (LFA)?
 Yes. Like other Trading Combines, it can lead to a Live Funded Account. Sizing mirrors the standard $50K Trading Combine, and our team makes the call-up decision. If you're called up:
 Minimum starting balance: $10,000
@@ -1140,7 +1140,7 @@ Tier 1 News Events: Trading is limited to M6A, M6B, M6E, and MNG. Equity micros 
 Learn more here .
 ​
 ​ Can I Reset my account?
-Yes. Each Launchpad Challenge is eligible for 1 Reset at $10, the same price as the Challenge. The Reset applies to the Challenge Round only. There are no Resets in the Payout Round.
+Yes. Each Launchpad Challenge is eligible for 2 free Resets. The Reset applies to the Challenge Round only. There are no Resets in the Payout Round.
 ​
 ​ Who is eligible to purchase this?
 Any Trader who has never passed a Trading Combine. The Launchpad Challenge is limited to one per qualifying Trader, for life.
@@ -1215,7 +1215,7 @@ Standard: No consistency requirement
 Consistency: 40% Consistency Target
 Both paths have a $10,000 Payout cap and a $4,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
 Is there a limit on how many Payouts I can take?
-No hard cap on the number of Payouts. Our Risk team decides on Live call-ups at its discretion.
+No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
 Does the $100K Static Trading Combine lead to a Live Funded Account® (LFA)?
 Yes. Like other Trading Combines, it can lead to a Live Funded Account. Sizing mirrors the standard $100K Trading Combine, and our team makes the call-up decision. If you're called up:
 Minimum starting balance: $10,000
@@ -1252,7 +1252,7 @@ Standard: No consistency requirement
 Consistency: 40% Consistency Target
 Both paths have a $12,000 Payout cap and a $6,000 Maximum Loss Limit (static until first Payout). After your first Payout, the MLL sets to $0.
 Is there a limit on how many Payouts I can take?
-No hard cap on the number of Payouts. Our Risk team decides on Live call-ups at its discretion.
+No hard cap on the number of Payouts. Our Live Team decides on Live call-ups at its discretion.
 Does the $150K Static Trading Combine lead to a Live Funded Account® (LFA)?
 Yes. Like other Trading Combines, it can lead to a Live Funded Account. Sizing mirrors the standard $150K Trading Combine, and our team makes the call-up decision. If you're called up:
 Minimum starting balance: $10,000

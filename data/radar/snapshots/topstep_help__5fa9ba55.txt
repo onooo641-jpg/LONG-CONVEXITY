@@ -27,7 +27,7 @@ Express Funded Account®
 Express Funded Account™ Parameters
 Express Funded Account™ Parameters
 Pass the Trading Combine. Pick your path. Start earning.
-November 3, 2026
+Updated today
 Table of contents
 The Basics
 You passed the Trading Combine®. Now it's time to trade for real Payouts. The Express Funded Account® (XFA) is the simulated funded-level account you earn after passing your Trading Combine . Your balance starts at $0 and grows from your trading profits.You can hold up to 5 active XFAs at a time. At activation, you choose your Payout path: Standard or Consistency.
@@ -116,7 +116,7 @@ XFAs with no trading activity for more than 30 days may be closed. XFAs can't be
 How do Payouts work on a simulated account?
 Topstep pays you real money based on your simulated trading results. See the Payout Policy for how to qualify and request.
 Can I get called up to a Live Funded Account?
-That's the goal — the call-up. The Risk Team is watching your tape. Keep trading consistently and let your performance make the case. Learn more here .
+That's the goal — the call-up. The Live Team is watching your tape. Keep trading consistently and let your performance make the case. Learn more here .
 Can I use automated strategies?
 Yes, with conditions. Topstep won't help set them up or cover malfunctions. Review Prohibited Conduct and Prohibited Trading Strategies first.
 Can I trade across multiple XFAs at once?

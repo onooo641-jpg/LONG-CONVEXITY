@@ -7,14 +7,14 @@ General Questions
 What is E8X (Dashboard)?
 What is E8X (Dashboard)?
 Components of the E8 dashboard.
-Updated this week
+Updated today
 E8X Dashboard is your home base at E8 Markets. It's where you buy and manage your SimFi™ Challenge and Performance accounts, complete KYC verification, and get your account credentials. You can follow your loss levels and account status, request payouts, and view your payout history. Journal & Analytics shows how you trade, including Trade Score metrics. It also holds your orders, settings, and security options,
 How fast is the dashboard updated?
 The dashboard is being updated every 60 seconds automatically. While we believe that our Dashboard is one of the best tools we currently offer, delays might occur. Sometimes it might take time before the trade that you closed is shown in the dashboard, or if you make a profit, it might take a while before it is registered.
 I passed my account, but the account is still not completed and appears active. What now?
 After you close your last trade in the account and reach the profit target, it might take a few minutes for the system to identify that the profit target has been reached. After everything is confirmed, your challenge account is marked as completed, the account is closed, and a new SimFi Performance account is issued, usually within 30–120 minutes of account completion.
 ​
-Meaning if you have already reached the profit target but the account is still active, and you did not receive an email confirmation about completion, do not worry; this might happen. After you close your last trade and the profit target is reached, a 15-minute "delay" before the account is closed and marked as completed is not unusual.
+Meaning if you have already reached the profit target but the account is still active, and you did not receive an email confirmation about completion, do not worry; this might happen. After you close your last trade and the profit target is reached, a 15-minute "delay" before the account is closed and marked as completed is not unusual. If you see that the profit target is reached, all positions are closed, and it's been more than 2 hours without receiving any update, please contact our support at support@e8markets.com .
 Can I remove my failed accounts from the dashboard?
 ​
 Unfortunately, at this moment, there is no option to delete failed accounts from the dashboard under the "Closed accounts" section; you can only hide them with a "show failed accounts" button.

@@ -1,0 +1,128 @@
+Futures Crypto
+Check Them Out
+TL Drop #4: Double $25K: 2 Minis from $148 Check Them Out
+Traders Launch How It Works Results Affiliates FAQ Join Discord
+Sign In Get Funded
+Back to Home Legal
+Rules
+Traders Launch LLC · Updated 8 December 2026 · Part of the Terms of Service
+This page carries the trading and payout rules. Your plan card, as shown when you buy, carries the numbers of your plan; where this page and your card differ on a number, the card wins. Your account starts under the version of this page in force when you bought the evaluation that led to it. The numbers on your card stay with that account, subject only to the legal-change and misprint provisions in Terms section 2. Later changes to this page apply only as notified and permitted under Terms section 2 and, for SimFunded accounts, section 1.4 of the SimFunded agreement. They do not turn earlier compliant trading into a breach or take away a payout already earned. All trading is simulated. Business days have the meaning in Terms section 0: Monday to Friday other than a United States federal holiday, measured in Philadelphia, Pennsylvania.
+1. Plans
+Plan Sizes Stages Drawdown Profit split Session (ET)
+Premium Futures 100K, 200K, 300K evaluation, buffer, SimFunded end-of-day trailing 60% or 80% 6:00 PM to 4:00 PM next day
+Legacy NYC 100K, 200K, 300K evaluation, buffer, SimFunded end-of-day trailing 55% or 80% 9:30 AM to 4:00 PM
+Static plans 25K, 50K, 100K evaluation, SimFunded static 60%, 80% or 90% 6:00 PM to 4:00 PM next day
+Crypto 5K, 10K, 20K evaluation, buffer, SimFunded end-of-day trailing 80% 24/7
+Numbers by plan:
+Profit target Drawdown Buffer Contract limit Consistency (evaluation)
+Premium Futures 100K / 200K / 300K $2,000 / $4,000 / $6,000 $1,000 / $2,000 / $3,000 $1,000 / $2,000 / $3,000 2 / 4 / 6 minis 40% of the target per session
+Legacy NYC 100K / 200K / 300K $2,000 / $3,000 / $5,000 $1,000 / $1,000 / $2,000 $1,000 / $1,000 / $2,000 5 micros / 1 mini / 2 minis 40% of the target per session
+Static 25K / 50K / 100K $1,500 / $3,000 / $6,000 $500 / $1,000 / $2,000 none 1 / 2 / 4 minis 50% of the target per session
+Crypto 5K / 10K / 20K $200 / $500 / $1,500 $200 / $500 / $1,500 $200 / $500 / $1,500 as on the plan card 25% of the target per day
+1 mini = 10 micros. Which plans are on sale, and their prices, are on the pricing page. A plan sold for a limited time has its own numbers and rules on its plan card; where the card says nothing, the rules on this page apply.
+2. Rules on every account
+Time limit. You have 60 days to pass the evaluation. There is no time limit in the buffer stage or once you are SimFunded.
+Inactivity. Place at least one trade in any 7 days in a row, on every account. An evaluation or a buffer account with no trade for 7 days in a row is breached: it is closed and cannot be reopened. A SimFunded account with no trade for 7 days in a row is turned off and counts as failed: it is closed and cannot be turned back on, and profit you have not requested as a payout is lost, so request any payout before the 7 days run out. The 7 days do not run while a payout request on that account is open, while we hold or review it, or while we pause trading. When we release the account and confirm that trading may resume, a fresh seven-day inactivity period starts. For a SimFunded account from an evaluation bought before 8 December 2026, the earlier rule applies: it is turned off, and you turn it back on in your dashboard or through support. A passed account waiting to be issued needs no trades; the 7 days start when it is issued.
+How many accounts. Up to 5 evaluations at a time on futures, and up to 5 on crypto. The buffer-stage limit is 5 accounts. Separately, funded capacity is one combined limit of 5 across futures and crypto: count all futures SimFunded accounts, all crypto SimFunded accounts and all crypto buffer accounts together. A crypto buffer occupies a funded slot already; its transition to SimFunded does not create an extra slot. Accounts after a Static or limited-time evaluation count toward funded capacity. For example, 2 SimFunded accounts plus 2 crypto buffers use 4 of the 5 funded slots. You can buy more evaluations: we show any queued status before you confirm the purchase. An extra evaluation is created right away but waits, and opens by itself, oldest first, when one of your 5 evaluations passes or fails. If you pass when the next stage has no available slot under its applicable limit, your next account waits until a qualifying slot opens. While an account waits, its time limit and inactivity rule do not start. One person, one sign-in, and one trader per home address: an account opened by a second person at the same address is treated as a duplicate account. Accounts are for individuals; a company cannot register.
+Contract limit. Your limit covers all your open positions together, across all instruments. Micros and minis count together (10 micros = 1 mini). Being above your limit at any moment is a breach, in any mix of instruments, also when the platform accepts the order, and any profit made or evaluation passed while doing it is forfeited. On Hyperprop, working orders count too. Account size and contract limits do not grow automatically over time; any larger account or other terms are a separate offer from us, in writing.
+Trading hours and closures. The futures session ends at 4:00 p.m. Eastern Time, including daylight-saving changes, or the exchange’s earlier closing time, whichever comes first. You must close open positions and cancel working orders before that cutoff. We may automatically flatten open positions and cancel working orders at the cutoff, including an early or holiday close. You remain responsible for complying with the cutoff and must not rely on automatic flattening. Futures positions may not be held through a weekend or holiday closure. You cannot switch sessions after purchase.
+Trading conduct.
+Hedging is not allowed: the same instrument long in one account and short in another, correlated instruments (long NQ, short ES), or offsetting positions coordinated with other traders.
+Price limit zone. While an index future (ES, NQ, YM and their micros) is within 2% of its CME daily price limit, close your position and do not trade it. You can trade it again once it is back out. Holding or opening a position inside the zone is a breach, also when a bot or a copier does it.
+Very short trades: if more than 5% of your trades on an account are opened and fully closed in less than 5 seconds, we may flag and review the account, and a deliberate pattern can fail it. We count completed trades over the life of the account, from the first opening fill to the final closing fill of each trade, using the recorded execution timestamps without rounding the duration to whole seconds. Exactly 5 seconds does not count toward this test. Positions we close and closes at the end of a session do not count. For an account from an evaluation bought before 8 December 2026, the earlier rule applies instead: repeated trades opened and closed in under 5 seconds are not allowed and can fail or flag the account. Scalping (a trade held 5 to 30 seconds) is allowed.
+Layering and API access for external order routing are not allowed.
+Using another of your accounts to get around a limit on one of them is a breach.
+Using a VPN, a proxy or another person's details to appear to be somewhere else is a breach and closes the account.
+Allowed: news trading (unless your plan card restricts it), bots and automated strategies you own and control while you are at your screen monitoring them (no hands-off automation, including overnight), a VPS, reasonable adding to a position and averaging.
+This list is not complete. Section 6 of the Terms covers any other method that exploits the simulation rather than trades it.
+Copy trading. You may copy your own trades between your own accounts, without hedging them, on up to 5 accounts at a time, evaluation, buffer and SimFunded accounts counted together. The same trades or the same strategy on a sixth account is not allowed. Copying another person's trades, or letting others copy yours, is not allowed.
+3. Drawdown and daily rules
+End-of-day trailing drawdown (Premium Futures and Legacy NYC). The level is calculated from your closing balance at the futures session cutoff described in section 2, moves upward only, and locks when it reaches your starting balance.
+Crypto end-of-day trailing drawdown. For crypto, the drawdown level is calculated from your closing balance at the end of each session, around 5:00 p.m. Eastern Time. Open positions do not count. The drawdown level moves upward only and stops moving once it reaches the account’s starting balance. Positions remain open through the calculation.
+Static drawdown (Static plans). A fixed level below your starting balance that never moves.
+No plan uses intraday trailing drawdown. The level never moves during a session, but it applies in real time: if your balance, counting open profit and loss, is at or below the level at any moment, the account fails at that moment. The platform's record of your balance decides.
+Consistency rule (evaluation only, and only where your plan card shows it). Your profit in one session cannot go above the share of your profit target shown in section 1. Open profit counts. Once you go above it, open positions are closed and trading pauses until the next session. It is not a breach. There is no consistency rule in the buffer stage or in a SimFunded account.
+Daily earning limit. If your plan has one, it is on your plan card. Today: Static plans at the 60% and 80% split, $1,000 / $2,000 / $4,000 by size. Once you go above it, open positions are closed and trading pauses until the next session. In the event of a delayed close above your daily earning limit, including because of a fast market or a late or failed automatic close, we may remove from your simulated balance, once, only the amount by which your profit for that session exceeds the limit. An amount we remove is not eligible for a payout. This is not a breach and does not impact future earning potential.
+Daily loss limit. If your plan has one, it is on your plan card. The card says what happens when you reach it.
+Minimum trading days. None on futures plans. On crypto plans, 4.
+Commission. Simulated commission is deducted from your simulated balance. On Volumetrica, per contract per side: micros $0.87, most full-size contracts $2.00, crude oil (CL) $2.70. On Hyperprop and on crypto the platform shows the commission on every trade.
+4. After you pass
+Buffer stage (Premium Futures, Legacy NYC, crypto). You trade a buffer account until you build the buffer in section 1. It follows the same drawdown rule and has no consistency rule. A breach in the buffer account ends it.
+Identity verification (KYC) and the SimFunded agreement. After the buffer, or right after you pass on plans without a buffer stage. You need a valid government-issued identity document in your own legal name. We decide by where you live, not by your citizenship.
+Your SimFunded account. We create it in up to two business days after your part is done and a slot is available under the shared capacity and queue rules above. While queued, the account's trading time limit and inactivity period do not run. On Premium Futures and Legacy NYC it starts at the account size plus the buffer, with the drawdown level fixed at the account size. On Static plans it starts at the account size. On crypto it starts where you finished the buffer, with the drawdown level locked at the account size.
+If you cannot complete identity verification, we cannot create your SimFunded account or pay payouts, and the evaluation fee is not refunded (Terms, sections 7 and 9).
+If you pass when the next stage has no available slot under the limits in section 2, your next account waits until a qualifying slot opens.
+There is no automatic move to a live account on any plan.
+5. Payouts
+Payout line. You can request a payout from the profit above the payout line on your plan card, on a SimFunded account. Profit below the line never counts.
+Minimum. $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own. Limited accounts may have a higher minimum payout request, shown on their plan card.
+How often. One payout request every 24 hours per trader, across all your accounts.
+How to request. Request every payout in your dashboard. If the request feature is not working, write to support in the dashboard chat or in a Discord ticket with your account email, account number and the amount; a request made that way is paid only to the payout destination already verified on your account.
+Applying a payout to a purchase. Where the payout request offers it, you may select a specific eligible Traders Launch LLC purchase and your payout destination. The amount applied to the accepted order comes from your finalized net payout after the profit split and any required withholding. We automatically pay the remainder, including small amounts, through your selected available method. The minimum and frequency limits above apply to the original request, with no separate minimum or additional request needed for the remainder. If the purchase cannot be completed as authorized, that amount is paid out instead. Unless you chose to be paid later (below), you cannot leave the remainder unpaid. Terms sections 5 and 8 govern the purchase, payment and any refund.
+The purchase option is available where the expected outgoing remainder is zero or meets the minimum displayed before you confirm your request. This selection condition does not reduce, cancel or postpone payment of an amount already finalized and payable to you. Where you can choose to be paid later, you may instead leave the remainder unpaid, whatever its size.
+Choosing to be paid later (unpaid earnings). Where your dashboard offers it, you may separately choose to leave all or part of a finalized net payout unpaid. It remains a dollar debt owed by Traders Launch LLC and appears separately as unpaid earnings. You may request payment, subject to the displayed minimum of no more than $50 and one request per 24 hours, separately from initial trading payout requests, or authorize a purchase of your own Traders Launch LLC products where offered. No top-ups, transfers, interest, holding fee or expiry. We initiate automatic payment no later than 30 calendar days after each amount’s original finalization, or promptly when the option ends where you live or your SimFunded agreement ends, without a minimum or 24-hour restriction. Bank or network processing may take longer. A lawful restriction or reasonably necessary verification or fraud-review hold may delay payment but does not itself erase the debt or restart its original date. The applicable fraud, chargeback and recovery provisions and their exceptions remain in force. Available locations and payout methods can differ from immediate payouts. Promotional credit is separate and is not cash-redeemable except where law requires. SimFunded sections 7.17–7.23 and Terms section 8 govern.
+While a request is open. Do not trade that account until we confirm the payout is finalized, the gross deduction and applicable drawdown adjustment are complete, and trading may resume. Before finalization, trading losses may cause recalculation or rejection of the request. Finalization occurs on final approval after the checks in Terms section 8. Payment-processing time alone does not extend the trading pause; finalized payouts have the protections and exceptions in that section. If we decline the request, do not resume until staff expressly releases the account and confirms that trading may resume. After release from the pause, a fresh seven-day inactivity period begins.
+Our answer and payment. We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request.
+Your drawdown after a payout. At finalization, the approved gross payout is deducted from your simulated account balance once, and any applicable drawdown adjustment on your plan card is applied. Unless your plan card says otherwise, a payout does not raise your drawdown level.
+No cap, and an invitation at $100,000. There is no cap on a single payout and no cap on the total you can earn. Reaching $100,000 puts you among our top traders, and we want to get to know you. When your earnings with us reach $100,000 in total (the gross amount of your finalized payouts, before the profit split and including payouts partly applied to purchases or left unpaid, each counted once, plus the profit on your SimFunded accounts, including open positions), we may invite you to a call with our team, by video or phone, at a time that suits you; we offer times within 5 business days. If we offer no time within that period, trading resumes. A delay caused by our scheduling or availability alone is not your failure to attend and does not permit closure or forfeiture on that ground. Until the call, we may close (flatten) your open positions at the market price and pause trading on your trading accounts. Payout requests stay open to you during the pause and are handled as usual. A position we close counts on your account like any other trade, and the inactivity rule does not run during the pause. On the call we go over your trading with you and talk about how we can work with you from here, which can include an upgrade such as a larger account or other terms, offered separately and in writing. After the call, trading resumes under these rules. The call does not close your account or change its size or its rules, and payout requests are handled under these rules as usual. If you decline or fail to attend the call within 30 days of our invitation despite reasonable times offered by us, we may close your trading accounts and pay out the profit eligible for a payout under these rules. As with any account matter, we confirm that we are speaking with the account holder.
+Before your first payout. Identity verification, the signed SimFunded agreement and a tax form (W-9 if you are a US person, W-8BEN otherwise). If you were paid before we asked for a tax form, we ask for it before your next payout. If you are a US person, you receive a Form 1099 for the payouts of each year, from us or from the payout provider that paid you, as tax law requires. We check your residence against section 6, your payout destination against sanctions lists, and that your purchases were paid with your own payment method or an expressly authorized application of your payout, unpaid earnings, promotional credit or approved affiliate commission where offered under the relevant terms. We pay only through an available payout method to a bank or payout-provider account in your own legal name, or to a crypto wallet that you give us as your own. We do not pay to a company, to another person or to another person's card. You are responsible for the payout details you give us: a payout correctly sent to the destination and network you gave us is paid, even if those details were wrong. A transfer that fails or comes back stays owed.
+Methods and fees. Methods today: crypto, ACH bank transfer, wire. Which of them we can offer you depends on the payout provider and your country. We charge no fee on payouts; network fees and your bank's fees are yours.
+6. Restricted countries
+We decide by where you live, not by your citizenship.
+Sanctioned, we cannot sell to you: Cuba, Iran, North Korea, Syria, and the Crimea, Donetsk and Luhansk regions of Ukraine.
+Not served: Afghanistan, Central African Republic, Congo (Brazzaville), Democratic Republic of Congo, Guinea, Haiti, Iraq, Libya, Mali, Myanmar (Burma), Russia, Somalia, South Sudan, Sudan, Venezuela, Yemen.
+What happens to an account and its fee is in the Terms, section 9. This list can change.
+7. Instruments and platforms
+Futures. MES, MNQ, 6E and 6B are on every account. MGC and MYM are on every Hyperprop account and are added on request on Volumetrica. MCL and SIL are added on request. Full-size ES, NQ, GC, CL and YM trade within your contract limit. Trade only these instruments; an order in any other is rejected.
+Crypto. BTC, ETH, SOL and XRP.
+Platforms. Your plan card and the email that says your account is ready tell you which platform your plan uses.
+Volumetrica (desktop and web), also reachable through their TradingView integration in the browser, Quantower and DeepChart (the desktop version on request). We create your login.
+Hyperprop (app and web terminal). You trade with your own Hyperprop login and link your account to it from your dashboard.
+Crypto: the crypto platform in your dashboard, with its own login.
+The platform's and the data provider's own agreements apply to the software and the market data.
+8. Fees, codes and failed accounts
+Fee. One-time, per evaluation. No subscription, no activation fee when you pass, no recurring charge. A purchased plan cannot be changed to another plan or platform.
+Payment. Use an available payment method in your own name, or authorize application of your finalized payout or unpaid earnings where offered. Free promotional credit and approved affiliate commission may be used only where offered under their applicable terms. A purchase paid with someone else’s card or payment account may be refused, cancelled or closed, with the consequences and correction exception in Terms section 5. Chargebacks, provider disputes, RDR and other automatic dispute refunds, and payment-fraud reports trigger the same review and verification process. Subject to that review, a chargeback on a purchase you made and received may close your trading accounts and forfeit unpaid payouts, including unpaid earnings, and profits. The refund exceptions, confirmed mistaken-report exception and valid mandatory-law claims in Terms section 5 and SimFunded section 9.3(d) apply; fraudulent claims remain subject to enforcement. Forfeiture of any finalized but unpaid payout, including an immediate payout awaiting dispatch or unpaid earnings you chose to receive later, follows the seven-calendar-day response and review process in SimFunded section 9.3(f).
+Codes. One code per order; codes do not stack. If a site-wide sale gives a bigger discount than your code, you get the sale. A plan or a promotion may limit which codes work with it. A discount cannot be applied after a purchase. You cannot use your own partner code on your own purchase.
+Failed or breached. The account is closed; your other accounts continue, unless we close them for a breach under section 11 of the Terms or a serious breach under section 9.3 of the SimFunded agreement. Payouts already paid stay yours, unless they came from fraud, a breach of the Terms, an account paid for with someone else's payment method, or a payment we sent by mistake (Terms, section 8). We do not offer resets. You can buy a new evaluation at any time; after a failed evaluation your dashboard may offer to repurchase the same plan as a new paid evaluation.
+Ask for a review. If you think a decision is wrong, write to support within 14 days of our notice, with your account number, the date and why. We check the record and answer in up to two business days.
+Refunds are in the Terms, section 5.
+On This Page 1. Plans
+2. Rules on every account
+3. Drawdown and daily rules
+4. After you pass
+5. Payouts
+6. Restricted countries
+7. Instruments and platforms
+8. Fees, codes and failed accounts
+On This Page
+1. Plans
+2. Rules on every account
+3. Drawdown and daily rules
+4. After you pass
+5. Payouts
+6. Restricted countries
+7. Instruments and platforms
+8. Fees, codes and failed accounts
+Traders Launch Futures and crypto evaluations with daily payouts.
+Evaluations
+Futures
+Crypto
+Pricing
+Rules
+Trading and Payout Rules
+Futures Rules
+Crypto Rules
+Payout Rules
+FAQ
+Company
+Results
+Affiliates
+Facts
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. Trading futures and crypto involves substantial risk of loss and is not suitable for every trader. Passing an evaluation does not guarantee funding, and payouts are not guaranteed; all payouts are subject to program rules. See terms .
+Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
+© 2026 Traders Launch LLC . All rights reserved.
+Privacy Policy
+Terms of Service
+Your Privacy Choices
+Rules | Traders Launch

@@ -15,6 +15,7 @@ EOD Payouts
 EOD Consistency
 EOD Daily Loss Limit
 EOD Drawdown
+Spark Accounts
 S2F (Straight-to-Sim-Funded) Accounts
 Live & S2L Program
 Platforms

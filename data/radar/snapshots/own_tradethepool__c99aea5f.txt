@@ -23,7 +23,7 @@ Trader’s Area
 Sign Up Sign up to the hub and get a FREE 14-day trial
 Terms & conditions
 Terms and Conditions – Trade The Pool
-Last update – Oct. 28th 2026
+Last update – Dec. 8th 2026
 Introduction
 Trade The Pool, is a registered trademark brand name, operated and owned By Five Percent Online Ltd. , having its registered office at 2 HaTidhar st., Raanana, Israel (“ We “, “ Our “, “ Us “, or “ Company “) is a technology company that provides a variety of services through tradethepool.com website (the “ Services ” and the “ Website “). These services include, but are not limited to, proprietary trading. These Terms and Conditions (the “ Terms “) govern Our legal relationship with Our Users (“ Customer ”, “ User ”, “ You ” and “ Your ”) when those access the Website, use the Services and interact with Us in any manner.
 These Terms govern the entire relationship between You and Us. We may modify these Terms from time to time in Our sole discretion. You shall be bound by such modifications effective immediately upon posting on the Website. It is Your sole responsibility to review these Terms prior to each and every use of the Services.
@@ -147,6 +147,7 @@ The Evaluation fee is non-refundable once you commence said Evaluation trading a
 Within 5 days of purchase: You may request a full monetary refund.
 After 5 days from purchase: You may request a refund in the form of Hub Credit only.
 Notwithstanding Section 8.1, any eligible refund for transactions processed via local or alternative payment methods (APMs) in Latin American jurisdictions shall be issued solely as Hub Credits, subject to Section 6.6 and provided no trading activity has commenced. Mandatory statutory consumer reversal rights under applicable local laws remain unaffected and may be exercised by contacting customer support within the relevant statutory timeframes.
+During the purchase or checkout flow for an Evaluation program, the Company may offer optional features, upgrades, or parameter customizations (“Add-Ons”) for an additional fee. Once selected and purchased, Add-Ons are final, binding, and may not be modified, removed, or transferred to another account. Notwithstanding Section 8.1, all fees paid for Add-Ons are strictly non-refundable – whether in monetary form or in Hub Credits – immediately upon purchase, regardless of whether trading activity has commenced on the Account, whether the underlying Evaluation fee is otherwise eligible for a refund or Hub Credit under Section 8.1, or whether You complete the Evaluation or become a Professional User. Mandatory statutory consumer rights under applicable local law that cannot be contractually waived remain unaffected.
 User Content
 The Hub may allow users to share content and interact with other Users on matters related to their trading activity (each: “User Content”). By submitting User Content, You grant Us a worldwide, non-exclusive, royalty-free, irrevocable, perpetual license to use, reproduce, modify, adapt, publish, translate, create derivative works from, distribute, and display such content in any media now known or hereafter developed.
 Uploading User Content will be further subject to the following:

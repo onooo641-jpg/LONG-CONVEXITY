@@ -1,4 +1,4 @@
-SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets Classic Markets (Forex, Commodities, Indices, Energies) Futures Market NQ, ES, GC and more Perpetuals 24/7 (Hyperliquid) BTC, Gold, Oil, Nasdaq, Nvidia E8 Classic v2 · Return of the King Classic is back. One step.
+SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets Classic Markets (Forex, Commodities, Indices, Energies) Futures Market NQ, ES, GC and more Perpetuals 24/7 (Hyperliquid) BTC, Gold, Oil, Nasdaq, Nvidia
 Products How it works Payouts FAQ Black Friday
 Log in Get Started
 Stop gambling. Get paid to trade with discipline.
@@ -10,48 +10,48 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.08743 +0.08%
-GBPUSD 1.3006 +0.05%
-USDJPY 160.398 −0.00%
-USDCHF 0.85119 −0.06%
-AUDUSD 0.66056 +0.06%
-USDCAD 1.42084 −0.03%
-NZDUSD 0.54076 +0.09%
-BTCUSD 47,531.25 −0.14%
-ETHUSD 1,476.74 −0.54%
-BNBUSD 457.31 −0.36%
-XRPUSD 0.7996 −0.57%
-SOLUSD 62.16 +0.16%
-ADAUSD 0.13061 −0.68%
-DOGEUSD 0.04987 −0.93%
-WTI 83.684 −0.62%
-BRENT 93.639 −0.64%
-SP 7,301.10 +0.15%
-NSDQ 26,829.44 +0.19%
-DOW 50,933.19 +0.19%
-DAX 25,930.28 +0.07%
-NIKKEI 59,820.00 +0.28%
-EURUSD 1.08743 +0.08%
-GBPUSD 1.3006 +0.05%
-USDJPY 160.398 −0.00%
-USDCHF 0.85119 −0.06%
-AUDUSD 0.66056 +0.06%
-USDCAD 1.42084 −0.03%
-NZDUSD 0.54076 +0.09%
-BTCUSD 47,531.25 −0.14%
-ETHUSD 1,476.74 −0.54%
-BNBUSD 457.31 −0.36%
-XRPUSD 0.7996 −0.57%
-SOLUSD 62.16 +0.16%
-ADAUSD 0.13061 −0.68%
-DOGEUSD 0.04987 −0.93%
-WTI 83.684 −0.62%
-BRENT 93.639 −0.64%
-SP 7,301.10 +0.15%
-NSDQ 26,829.44 +0.19%
-DOW 50,933.19 +0.19%
-DAX 25,930.28 +0.07%
-NIKKEI 59,820.00 +0.28%
+EURUSD 1.08504 +0.10%
+GBPUSD 1.29912 +0.03%
+USDJPY 160.615 −0.05%
+USDCHF 0.85532 −0.08%
+AUDUSD 0.6576 +0.06%
+USDCAD 1.42592 −0.08%
+NZDUSD 0.54054 +0.20%
+BTCUSD 47,465.05 −0.74%
+ETHUSD 1,441.76 −0.99%
+BNBUSD 445.68 −0.91%
+XRPUSD 0.7995 −0.32%
+SOLUSD 59.83 −0.81%
+ADAUSD 0.12981 −0.76%
+DOGEUSD 0.04891 −0.71%
+WTI 82.952 +0.25%
+BRENT 92.591 +0.33%
+SP 7,241.30 −0.18%
+NSDQ 26,570.74 −0.29%
+DOW 50,481.99 −0.03%
+DAX 25,798.58 −0.05%
+NIKKEI 59,679.00 −0.31%
+EURUSD 1.08504 +0.10%
+GBPUSD 1.29912 +0.03%
+USDJPY 160.615 −0.05%
+USDCHF 0.85532 −0.08%
+AUDUSD 0.6576 +0.06%
+USDCAD 1.42592 −0.08%
+NZDUSD 0.54054 +0.20%
+BTCUSD 47,465.05 −0.74%
+ETHUSD 1,441.76 −0.99%
+BNBUSD 445.68 −0.91%
+XRPUSD 0.7995 −0.32%
+SOLUSD 59.83 −0.81%
+ADAUSD 0.12981 −0.76%
+DOGEUSD 0.04891 −0.71%
+WTI 82.952 +0.25%
+BRENT 92.591 +0.33%
+SP 7,241.30 −0.18%
+NSDQ 26,570.74 −0.29%
+DOW 50,481.99 −0.03%
+DAX 25,798.58 −0.05%
+NIKKEI 59,679.00 −0.31%
 Over $82M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,007+ traders is open - ask anyone who has been through the process.
+$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,010+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

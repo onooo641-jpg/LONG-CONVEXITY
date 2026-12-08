@@ -1,4 +1,5 @@
 Funded Trader Guide Archives - Earn2Trade Blog
+Blog
 Home
 Funded Trader Guide
 Trader Survival Guides
@@ -13,24 +14,26 @@ Español ( Spanish )
 Français ( French )
 العربية ( Arabic )
 Português ( Portuguese )
+Get Funded
+Get Funded
 Search for:
 Home › Funded Trader Guide Category: Funded Trader Guide
 Practical guidance on funded trader evaluations, account rules, payouts, risk limits, and building a sustainable funded trading career.
 Funded Trader Guide
 What Is a Prop Firm? A Beginner’s Guide
-A prop firm (proprietary trading firm) lets traders trade its capital or virtual account balance in…
+Last verified: December 2026 TL;DR: A prop firm (proprietary trading firm) lets traders prove rule-based risk…
 Viktor Tachev
 ·
 Nov 27, 2026
 Funded Trader Guide
 Prop Firm Drawdown Rules Explained
-Drawdown is the maximum amount an evaluation or funded trading account can lose before the account…
+Last verified: December 2026 TL;DR: A trailing drawdown caps how much a funded or evaluation account…
 Viktor Tachev
 ·
 Nov 24, 2026
 Funded Trader Guide
 How Funded Trading Accounts Work
-A funded trading account lets you trade a firm’s capital or virtual account balance* after passing…
+Last verified: December 2026 TL;DR: A funded futures trading account lets you pass a rules-based evaluation…
 Viktor Tachev
 ·
 Nov 19, 2026
@@ -54,7 +57,7 @@ Viktor Tachev
 May 12, 2026
 Announcements
 Faster LiveSim® Access: Start Trading as Soon as You Pass
-Great news! Earn2Trade has updated the onboarding process so new passers can start trading on a…
+Last verified: December 2026 TL;DR: Earn2Trade’s streamlined onboarding lets new evaluation passers start trading their LiveSim®…
 Alisa Ambrukova
 ·
 Mar 4, 2026
@@ -72,7 +75,7 @@ Viktor Tachev
 Feb 18, 2026
 Economy & Finance
 What Is the “House Money Effect” and How It Affects Funded Traders
-Every participant in a funded trading program eventually faces a strange moment that can feel like…
+Last verified: December 2026 TL;DR: The house money effect is the cognitive bias where traders treat…
 Viktor Tachev
 ·
 Feb 3, 2026
@@ -200,12 +203,19 @@ Posts pagination
 1
 2
 Next »
-FUNDED TRADER GUIDE
+Earn2Trade Access
+Get Funded to Trade Futures
+$0 Activation Fee
+No Daily Loss Limit
+90% LiveSim® Profit Split
+Free Platforms & Journalytix
+Explore Access
+Funded Trader Guide
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 How Funded Trading Accounts Work
-The Fear of Losing: How Loss Aversion Bias Destroys Funded Trader…
-FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your Fu…
+The Fear of Losing: How Loss Aversion Bias Destroys Funded Traders –…
+FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your…
 Categories
 Announcements
 Economy & Finance
@@ -217,12 +227,16 @@ Reviews
 Technical Analysis
 Trader Survival Guides
 Trading Psychology
-RECENT POSTS
-Introducing Access: A New Way to Get Funded With Earn2T…
+Recent Posts
+Introducing Access: A New Way to Get Funded With Earn2Trade
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 How Funded Trading Accounts Work
 ATAS Is Now Available Free for Earn2Trade Traders
+Earn2Trade Access
+Trade Futures With a Funded Account
+$0 activation fee · No Daily Loss Limit · 90% LiveSim® split
+Explore Access
 Registered Office
 30 N Gould St STE 4000,
 Sheridan, WY 82801

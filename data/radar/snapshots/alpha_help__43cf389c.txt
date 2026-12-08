@@ -5,7 +5,7 @@ Trading Rules and Parameters
 Trading Rules and Parameters
 Evaluation and Qualified Account Rules
 B
-By Benjamin 1 author 14 articles
+By Benjamin 1 author 15 articles
 Maximum Loss Limit (MLL)
 Daily Loss Guard
 Prohibited Trading Practices
@@ -20,3 +20,4 @@ Advanced Account Overview
 Zero Account Overview
 Inactivity Rule
 Direct Account Overview
+Alpha Daily Account Overview

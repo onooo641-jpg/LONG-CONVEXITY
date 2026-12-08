@@ -30,7 +30,8 @@ x 40%
 x $1,250
 ✓ ✓
 x 5
-$97 One-Time
+$97
+$83 Winter Sale
 Refunded on your 3rd payout
 Loading...
 DayTrade
@@ -45,7 +46,8 @@ x 40%
 x $600
 ✓ ✓
 x 5
-$57 One-Time
+$57
+$49 Winter Sale
 Refunded on your 3rd payout
 Loading...
 Profit Target
@@ -85,7 +87,8 @@ Scaling Payouts
 Maximum Payouts
 x
 5
-$97 One-Time
+$97
+$83 Winter Sale
 Refunded on your 3rd payout
 Loading...
 DayTrade
@@ -116,7 +119,8 @@ Scaling Payouts
 Maximum Payouts
 x
 5
-$57 One-Time
+$57
+$49 Winter Sale
 Refunded on your 3rd payout
 Loading...
 More then a prop firm

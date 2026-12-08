@@ -1,0 +1,68 @@
+Alpha Daily Account Overview | Alpha Futures Limited Help Center Skip to main content
+Search for articles...
+All Collections
+Trading Rules and Parameters
+Alpha Daily Account Overview
+Alpha Daily Account Overview
+OPS #002 - Alpha Daily
+B
+Written by Benjamin Chaffee
+Updated today
+Table of contents
+For a limited time only, the Daily Account is available in the Alpha Ops portal.
+Alpha Ops is a way for Alpha to test limited release plans based on trader feedback with potential to become a permanent product.
+​
+This drop includes an account with Daily Performance Fee Withdrawals, and end of day drawdown in both Evaluation, and Qualified phase.
+​
+​ Benefits of OPS #002 - Daily Account:
+1.) Daily Withdrawals
+2.) EOD Drawdown in both Evaluation and Qualified Account
+3.) No Daily Loss Guard on Evaluation or Qualified Accounts
+4.) No Consistency Rule on Qualified Accounts
+5.) No News Trading Rule or restrictions
+6.) No Scaling Plan , get access to full contract limit at all times.
+7.) 90% profit split
+​
+​ OPS #002 - Daily Account Parameters
+Parameters
+Daily 50K
+Profit Target
+$4,000
+Maximum Loss Limit
+$1,750
+Daily Loss Guard
+NONE
+Price
+$329, one time
+Reset
+$299
+Max Position
+3 minis, 30 micros
+Scaling Rule
+No
+Consistency
+40% on Evaluation only
+News Trading
+No restrictions
+Withdrawal Details
+Withdraw Daily above your $1,850 buffer.
+Minimum of $500 net profit between each payout request.
+Withdrawal Limit
+$500 minimum $15,000 maximum
+Profit Split
+90%
+Maximum Allocation
+3 accounts
+Activation Fee
+$0
+Maximum Daily Profit and Move to Live
+OPS #002 - Alpha Daily users follow a similar structure to all Alpha Futures traders.
+A trader may be reviewed or called to live immediately if they have met one or more of the following conditions:
+5 performance fees on a single Qualified Account
+A significant amount of lifetime performance fees
+Outstanding performance in a Qualified Account
+Former member of the Alpha Futures Live Program or Alpha Prime Program
+​
+The additional condition Daily Accounts have is a Maximum Daily Sim Profit of $8,000, this will result in an automatic move to live. At this call to live, sim profit above the buffer will be paid to trader up to $10,000 across all accounts, any additional sim profit will follow the typical Path to Live Structure .
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

@@ -1,4 +1,5 @@
-How Do Funded Trading Accounts Work? A Plain-English Guide - Earn2Trade Blog
+How Funded Trading Accounts Work (2026 Rules & Payouts)
+Blog
 Home
 Funded Trader Guide
 Trader Survival Guides
@@ -13,6 +14,8 @@ Español ( Spanish )
 Français ( French )
 العربية ( Arabic )
 Português ( Portuguese )
+Get Funded
+Get Funded
 Search for:
 Home › Funded Trader Guide › How Funded Trading Accounts Work
 Funded Trader Guide
@@ -21,27 +24,20 @@ Viktor Tachev
 ·
 November 19, 2026
 ·
-Updated December 3, 2026
+Updated December 7, 2026
 ·
-14 min read
+15 min read
+Last verified: December 2026
+TL;DR: A funded futures trading account lets you pass a rules-based evaluation and withdraw a share of profits without risking personal brokerage capital. At Earn2Trade, you can choose between Access (one-time payment for 60 days, no daily loss limit, $0 activation fee, 90% LiveSim® split), Trader Career Path® (growth up to $400,000*), and The Gauntlet Mini™.
 A funded trading account lets you trade a firm’s capital or virtual account balance* after passing an evaluation. The process is simple – you pay for the evaluation, trade within set rules (e.g., profit targets, drawdown limits, etc.), and if you pass, you can withdraw a share of profits. However, the truth is that most traders don’t pass. And it is the rules, not the market, that end most attempts.
 That last point is especially important when you’re looking at funded trading accounts for the first time, since firms tend to put the headline balance front and center: $25,000*, $50,000*, $100,000* and beyond. Or that you can collect as much as 80% or 90% of the profits you make. While these numbers look like the product, they aren’t.
 What you are actually buying is access to a set of trading conditions. You need to understand those conditions before you worry about an account’s size or how much money you can potentially make.
-Table of Contents
-Hide
-1.
 Everything you should know about funded trading accounts
-2.
-How it works at Earn2Trade: Stages, rules and payouts
-3.
-Why most traders don’t pass
-4.
-Who are funded trading accounts actually for?
-5.
-FAQ
-Everything you should know about funded trading accounts
+Earn2Trade Program (2026) Pricing Daily Loss Limit Activation Fee Funded Profit Split
+Access ($25k–$150k*) One-time payment (60 days) None (EOD drawdown only) $0 90% on LiveSim®
+Trader Career Path® Monthly subscription Yes (by account size) Applies upon funding 80% (scales up to $400,000*)
+The Gauntlet Mini™ Monthly subscription Yes (by account size) Applies upon funding 80% (accounts up to $200,000*)
 The next five sections cover everything you need to know about funded trading – from what a funded trading account is and how it works, to the rules funded traders should comply with and the different types of evaluations one can choose from.
-How Funded Trading Accounts Work | Prop Firm Rules
 What is a funded trading account?
 A funded trading account is an arrangement between a proprietary trading firm and a trader, after the latter has shown they can follow the firm’s rules and meet its performance requirements. The account is called “funded” because it is provided by the prop firm*, so the trader can trade and make withdrawals without putting up their own capital.
 In most programs, the account you trade after passing the evaluation remains simulated, using real-time market data and a virtual account balance*. You can nevertheless receive a share of the profits you generate. With others, you are trading a live brokerage account with real money in compliance with the firm’s rules.
@@ -94,6 +90,10 @@ Intraday trailing drawdown The loss threshold can move with account performance 
 Static/fixed drawdown The minimum balance remains locked in. Easier to calculate, but the starting cushion may be smaller.
 Scaling contract limits Increases your contract limits in stages as your account balance* grows. The maximum number of contracts shown for your account size may not be available from the start – it can increase gradually as your account balance grows.
 There is no universally “best” structure here. A trader who dislikes recurring fees may prefer a one-time evaluation, and someone who trades cautiously may prefer a drawdown model they can calculate easily. Another trader may care more about how quickly profits become eligible for withdrawal. So the important comparison happens after you pass the evaluation phase.
+No Daily Loss Limit
+Trade Futures With No Daily Loss Limit
+$0 activation fee · EOD trailing drawdown · 90% LiveSim® profit split
+Explore Access
 How it works at Earn2Trade: Stages, rules and payouts
 At Earn2Trade, a trader’s journey has three distinct stages, starting with the evaluation, where you trade a virtual account balance* using real market data. After passing, you can receive a LiveSim® funded trading account, which remains simulated but uses real-time market data and allows eligible profits to be withdrawn. The third option is a Live funded trading account, where you trade with real capital through a brokerage arrangement.
 Trader Career Path® and Gauntlet Mini™ use monthly subscriptions and have no fixed evaluation deadline. Access requires a one-time payment for a 60-calendar-day evaluation. Each paid reset starts a fresh 60-day period. Access has no daily loss limit during the evaluation or on LiveSim®, and there is no Access activation fee.
@@ -103,11 +103,9 @@ Approved trading times
 At Earn2Trade, you are allowed to trade around news events.
 For Trader Career Path® and Gauntlet Mini™ , close positions and working orders by 3:50 p.m. CT or the earlier cutoff that applies to the contract. During the Access evaluation and on Access LiveSim®, open positions are automatically closed at the applicable trading cutoff without failing the account.
 That restriction is easy to overlook if you normally trade a strategy that carries positions through the evening session, so it needs to be part of the strategy from the beginning rather than something you remember five minutes before the cutoff.
-Earn2Trade Trading Hours: Why No Overnight Positions?
 Contract limits
 Each Earn2Trade evaluation has a fixed maximum number of contracts you can trade at once. This limit applies to the total number of contracts across all open positions. Ten micro contracts count as one contract toward your limit.
 Contract limits are enforced directly at the system level, meaning you cannot open positions that exceed your allowed limit. Attempting to exceed the contract limit does not fail your evaluation – the system simply prevents the order from going through.
-Earn2Trade Contract Limits Explained | Can You Break This Rule?
 Payouts and costs
 Earn2Trade funded accounts have no subscription fee or consistency rule. For funded accounts from Trader Career Path® and Gauntlet Mini™ subscriptions purchased on or after November 2, 2026, each withdrawal request requires five new qualifying profitable trading days. These days do not need to be consecutive. Earlier subscriptions retain their original withdrawal rules. The minimum net withdrawal for Trader Career Path® and Gauntlet Mini™ is $100.
 For Access LiveSim®, each withdrawal request requires five new winning days that meet the daily net profit minimum for the account size, plus a net-positive withdrawal cycle. The minimum request is $500. Half of the approved request becomes the gross withdrawal, and the other half stays in the trading account. The trader receives 90% of the gross withdrawal before applicable payment fees. Request caps apply.
@@ -132,7 +130,7 @@ Whether funded trading programs are one’s cup of tea is also a matter of tradi
 Choose Your Path to Funding
 FAQ
 Is a funded trading account real money? Sometimes. Many programs use a virtual account balance* even after a trader passes an evaluation, while others provide access to a live brokerage account. At Earn2Trade, a LiveSim® funded trading account remains simulated, while a Live funded trading account trades with real capital.
-Do you have to pay for a funded trading account? Usually, you pay to enter the evaluation, though pricing models vary by provider. The initial fee may be a one-time charge, a recurring subscription, or accompanied by reset costs. At Earn2Trade, there is no subscription fee once you become funded, although applicable data and activation costs can still apply.
+Do you have to pay for a funded trading account? Usually, you pay to enter the evaluation, though pricing models vary by provider. The initial fee may be a one-time charge, a recurring subscription, or accompanied by reset costs. At Earn2Trade, there is no subscription fee once you become funded, and Access has a $0 activation fee (applicable market data fees can still apply for Live or professional traders).
 How long does it take to complete an evaluation? Some evaluations can technically be completed in a single trading day. Earn2Trade has no separate minimum trading-day rule. In practice, the 30% consistency rule requires at least four profitable trading days for Trader Career Path® and Gauntlet Mini™. The 40% rule for Access requires at least three profitable trading days, and traders must meet the evaluation objectives within 60 calendar days.
 Can you lose more than the evaluation fee? It depends on the program’s terms. A funded trader generally doesn’t put up any of the firm’s headline account balance as their own capital or become personally liable for trading losses. However, they can lose the evaluation fee and other program costs they have paid, such as subscription, reset, or data fees. Futures trading itself carries much greater financial risk when you use your own real capital, which is why regulators advise understanding the risks and using only money you can afford to lose.
 What happens if you break a rule? At Earn2Trade, the consequences depend on the program, account stage, and rule. Reaching the daily loss limit can end a Trader Career Path® or Gauntlet Mini™ evaluation. Access has no daily loss limit during the evaluation or on LiveSim®, and the applicable drawdown limit still applies. Open positions are automatically closed at the Access trading cutoff without failing the evaluation or LiveSim® account. To keep an Access evaluation or LiveSim® account active, place at least one trade every seven calendar days. Access Live accounts follow the funding partner’s applicable terms.
@@ -162,12 +160,12 @@ Email *
 Save my name, email, and website in this browser for the next time I comment
 Leave empty
 Post Comment
-FUNDED TRADER GUIDE
+Funded Trader Guide
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
-The Fear of Losing: How Loss Aversion Bias Destroys Funded Trader…
-FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your Fu…
-You Passed. Now It’s Real: The Psychology Behind the Transition f…
+The Fear of Losing: How Loss Aversion Bias Destroys Funded Traders –…
+FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your…
+You Passed. Now It’s Real: The Psychology Behind the Transition from Evaluation…
 Categories
 Announcements
 Economy & Finance
@@ -179,12 +177,16 @@ Reviews
 Technical Analysis
 Trader Survival Guides
 Trading Psychology
-RECENT POSTS
-Introducing Access: A New Way to Get Funded With Earn2T…
+Recent Posts
+Introducing Access: A New Way to Get Funded With Earn2Trade
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 ATAS Is Now Available Free for Earn2Trade Traders
-Decision Fatigue in Funded Trading: When Too Many Decis…
+Decision Fatigue in Funded Trading: When Too Many Decisions Start to…
+Earn2Trade Access
+Trade Futures With a Funded Account
+$0 activation fee · No Daily Loss Limit · 90% LiveSim® split
+Explore Access
 Registered Office
 30 N Gould St STE 4000,
 Sheridan, WY 82801

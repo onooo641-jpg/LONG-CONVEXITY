@@ -27,7 +27,7 @@ Live Funded Account®
 Live Funded Account Call Up and Call Down Process
 Live Funded Account Call Up and Call Down Process
 Earn it. Get called up. Lose discipline. Get the tap.
-Updated over 3 weeks ago
+Updated today
 Table of contents
 Overview
 Moving to the Live Funded Account® (LFA) isn't automatic — it's earned. And staying there requires the same consistency that got you in. This article covers both the Call Up (moving to Live) and the Call Down (the Shoulder Tap back to a simulated account).
@@ -51,9 +51,9 @@ What is it?
 ​
 A Shoulder Tap moves a Live Trader back to a simulated account to reset and rebuild consistency while still being able to take payouts like in an XFA. This is standard risk management at proprietary trading firms.
 ​
-It is not a penalty. It's an opportunity for the Risk Team to connect with a trader and help address excessive or extreme trading behaviors that could negatively impact long-term performance.
+It is not a penalty. It's an opportunity for the Live Team to connect with a trader and help address excessive or extreme trading behaviors that could negatively impact long-term performance.
 When does it happen?
-A single trade, trading day, or isolated mistake typically won't trigger a Shoulder Tap. Instead, the Risk Team looks for recurring patterns over time, including:
+A single trade, trading day, or isolated mistake typically won't trigger a Shoulder Tap. Instead, the Live Team looks for recurring patterns over time, including:
 Significant drawdown of seeded capital (excluding profits and bonuses)
 Patterns of YOLO behavior or lack of discipline, including but not limited to:
 Repeatedly hitting the Daily Loss Limit
@@ -68,7 +68,7 @@ Every case is reviewed individually.
 What account will I trade?
 Once in the Shoulder Tap program, you will be given one Shoulder Tap Express Funded Account with a starting balance reflecting your remaining Live capital. This account will follow the standard XFA parameters and Payout Policy You will be limited to one Shoulder Tap XFA to trade. Use it to hone in your performance, take payouts, and make your way back to the big leagues through consistent and disciplined trading.
 Can I move back to Live?
-Yes. The Risk Team continues to monitor your account and once consistency and discipline are demonstrated again, you may be moved back to Live through the standard review process. When a Trader is called back up to Live, they will continue trading in their Live Funded Account with the same balance that they had when they were called down. Any seed capital still held in reserve by Topstep will be available to unlock as the Trader reaches the designated profit targets based on account size.
+Yes. The Live Team continues to monitor your account and once consistency and discipline are demonstrated again, you may be moved back to Live through the standard review process. When a Trader is called back up to Live, they will continue trading in their Live Funded Account with the same balance that they had when they were called down. Any seed capital still held in reserve by Topstep will be available to unlock as the Trader reaches the designated profit targets based on account size.
 FAQs
 Do I need 5 payouts to move to Live?
 No. All decisions are based on overall performance and Live Account team review. The more payouts you take in your XFA accounts, the more likely you will to be selected for a review to move to Live. Those XFA funds are not forfeit, they are used to determine your starting balance in your Live account.

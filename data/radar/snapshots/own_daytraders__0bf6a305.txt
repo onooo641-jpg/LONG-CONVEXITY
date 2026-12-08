@@ -85,6 +85,66 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 7, 2026
+Adad P***
+$1,000
+6 Mins
+25k Trail Rithmic
+Huntersville, USA
+Dec 7, 2026
+Douglas S***
+$2,000
+3 Mins
+50k Trail Rithmic
+TIPP CITY, USA
+Dec 7, 2026
+Douglas S***
+$2,000
+3 Mins
+50k Trail Rithmic
+TIPP CITY, USA
+Dec 7, 2026
+Douglas S***
+$2,000
+4 Mins
+50k Trail Rithmic
+TIPP CITY, USA
+Dec 7, 2026
+Jiamin Z***
+$2,000
+0 Mins
+Live Account
+San Diego, USA
+Dec 7, 2026
+Cheta A***
+$600
+2 Hours
+25k Trail Rithmic
+Southfield, USA
+Dec 7, 2026
+Vincent Z***
+$5,000
+1 Mins
+Live Account
+Bayside, USA
+Dec 7, 2026
+Camilo A***
+$500
+17 Mins
+Live Account
+las vegas, USA
+Dec 7, 2026
+Bobby K***
+$1,000
+2 Hours
+25k Trail Rithmic
+Des Plaines, USA
+Dec 7, 2026
+Bobby K***
+$1,000
+2 Hours
+25k Trail Rithmic
+Des Plaines, USA
 Dec 4, 2026
 Tim P***
 $6,800
@@ -134,6 +194,12 @@ $2,000
 50k Trail Rithmic
 Maceio, Brazil
 Dec 4, 2026
+Ekerete R***
+$3,500
+2 Days
+150k Static Rithmic
+Rugby, United Kingdom
+Dec 4, 2026
 Arthur M***
 $2,000
 6 Mins
@@ -169,72 +235,6 @@ $1,000
 1 Hours
 25k Trail Rithmic
 Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Zaid B***
-$2,000
-1 Hours
-50K EOD Rithmic
-pelabuhan klang, Malaysia
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Marcos C***
-$1,000
-2 Hours
-50k Trail Rithmic
-Xochimilco, Mexico
-Dec 4, 2026
-Oludare S***
-$1,000
-3 Hours
-25k Trail Rithmic
-Calgary, Canada
-Dec 4, 2026
-Oludare S***
-$1,000
-3 Hours
-25k Trail Rithmic
-Calgary, Canada
 1
 2
 3

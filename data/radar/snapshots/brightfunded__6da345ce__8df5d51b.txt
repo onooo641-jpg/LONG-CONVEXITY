@@ -48,7 +48,7 @@ You can be paid in USDC (ERC-20) or by bank transfer in euros. Our finance team 
 GET FUNDED!
 Related Articles
 How do payouts work on 1-Step Daily?
-How do payouts work on 2-Step Bright?
+What is 2-Step Bright?
 What is Instant?
 Instant: account rules
 How can I request my payout?

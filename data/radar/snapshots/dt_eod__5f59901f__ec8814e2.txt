@@ -1,0 +1,62 @@
+Spark Drawdown | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+EOD Evaluation
+EOD Pro Account
+EOD Payouts
+EOD Consistency
+EOD Daily Loss Limit
+EOD Drawdown
+Spark Accounts
+Spark Evaluation
+Spark Pro Account
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections EOD Trail Account Spark Accounts Spark Drawdown Spark Drawdown
+How the end-of-day trailing max loss works on Spark accounts
+Updated today
+Copy for LLM
+Spark accounts use an end-of-day trailing max loss: the level only moves after each trading day closes, based on your closing balance. Your balance must stay above it at all times, including intraday.
+How it works
+It starts at your starting balance minus the max loss.
+After a day closes at a new high, it moves up to that balance minus the max loss. It never moves down.
+Touching it fails the account.
+Size
+Max loss
+Starts at
+25K
+$600
+$24,400
+50K
+$800
+$49,200
+150K
+$1,000
+$149,000
+The max loss is separate from the Daily Loss Limit .
+Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Trail Drawdown
+EOD Drawdown
+S2F Drawdown
+Spark Evaluation
+Spark Pro Account
+On this page
+How it works

@@ -6,12 +6,13 @@ All Collections
 Qualified Analyst
 On-Demand performance fee
 On-Demand performance fee
-October 28, 2026
+Updated today
 The option of a performance fee on-demand, on Alpha Pro / Swing / One / Three / Direct accounts, means that traders can request a payout whenever they wish, provided they fulfil the following requirements:
 Adhere to the Best Day Rule.
 Meet the minimum profit requirement for your plan:
 Alpha Pro, Swing, One, and Three: a minimum of 2% of gross profits on the account balance.
 Alpha Direct: a 3% profit buffer must be reached first, and a minimum of 1% of gross profits is then required on top before you can request a payout.
+The minimum performance fee amount is $100 ($100 gross, $80 net, or $90 net with a 90% split).
 Best Day Rule
 This rule states that no single trading day should contribute more than a set percentage of the total generated profits. This percentage depends on your plan:
 Alpha Pro, Swing, One, and Three: 40%

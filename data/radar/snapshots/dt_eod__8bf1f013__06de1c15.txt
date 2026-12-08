@@ -1,0 +1,104 @@
+Spark Pro Account | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+EOD Evaluation
+EOD Pro Account
+EOD Payouts
+EOD Consistency
+EOD Daily Loss Limit
+EOD Drawdown
+Spark Accounts
+Spark Evaluation
+Spark Pro Account
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections EOD Trail Account Spark Accounts Spark Pro Account Spark Pro Account
+The simulated funded account you unlock by passing a Spark evaluation
+Updated today
+Copy for LLM
+A Spark Pro Account is the simulated funded account you unlock by passing a Spark evaluation. It keeps the evaluation's drawdown type and Daily Loss Limit, and it includes one payout.
+At a glance
+Account
+25K
+50K
+150K
+Max loss
+$600
+$800
+$1,000
+Drawdown type
+End-of-day (EOD) trailing
+End-of-day (EOD) trailing
+End-of-day (EOD) trailing
+Daily Loss Limit
+$400
+$500
+$600
+Max contracts
+6 (60 micros)
+10 (100 micros)
+24 (240 micros)
+Consistency
+30%
+30%
+30%
+Payout amount
+$300
+$400
+$500
+Payouts
+1 per trader, for life
+1 per trader, for life
+1 per trader, for life
+Activation fee
+$5
+$5
+$5
+How to activate
+Pass your Spark evaluation. It shows up in your Funded Accounts list.
+Sign the Funded Account agreement and pay the $5 activation fee within 10 days, or the pass is forfeited.
+Your Spark Pro Account opens on ArcTrader, named like PRO-DT-####-##.
+One payout per trader
+Spark includes one payout per trader, for life, no matter how many Spark accounts you have. It counts as soon as you request it, even if the request is denied.
+After you request your Spark payout:
+Any other passed Spark evaluation can't be activated.
+You can't buy new Spark accounts.
+Regular evaluations and payouts aren't affected. To keep earning payouts, move up to one of our regular evaluations.
+When the account fails
+Touching the max loss fails the account. Hitting the Daily Loss Limit only locks it until the next trading day.
+Related
+Spark Evaluation
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+EOD Evaluation
+EOD Pro Account
+S2F Account
+Spark Evaluation
+Spark Payouts
+On this page
+At a glance
+How to activate
+One payout per trader
+When the account fails
+Related

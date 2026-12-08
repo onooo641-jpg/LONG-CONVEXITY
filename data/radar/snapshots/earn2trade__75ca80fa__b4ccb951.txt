@@ -1,4 +1,5 @@
-Introducing Access at Earn2Trade | New Funding Program - Earn2Trade Blog
+Earn2Trade Access (2026): Rules, Payouts & $0 Activation
+Blog
 Home
 Funded Trader Guide
 Trader Survival Guides
@@ -13,6 +14,8 @@ Español ( Spanish )
 Français ( French )
 العربية ( Arabic )
 Português ( Portuguese )
+Get Funded
+Get Funded
 Search for:
 Home › Announcements › Introducing Access: A New Way to Get Funded With Earn2Trade
 Announcements
@@ -21,33 +24,26 @@ Alisa Ambrukova
 ·
 December 1, 2026
 ·
-Updated December 3, 2026
+Updated December 7, 2026
 ·
-5 min read
+6 min read
+Last verified: December 2026
+TL;DR: Earn2Trade Access is a futures funding evaluation with a one-time payment for 60 calendar days (no monthly subscription), no daily loss limit during evaluation or LiveSim®, a 40% consistency rule, system-enforced contract limits, a $0 activation fee , and a 90% profit share on LiveSim® across $25k–$150k* accounts.
 One payment. Simpler trading rules. No activation fee.
 We’re expanding our range of futures trader evaluation programs with the launch of Access – a new pathway to funding for traders who want simpler rules and more flexibility in their trading. With a single payment, you get 60 days to pass your evaluation with no daily loss limit and no monthly subscription.
 Access brings a different funding model to Earn2Trade, alongside the Trader Career Path® and The Gauntlet Mini™.
-Table of Contents
-Hide
-1.
 What Makes Access Different?
-2.
-How Does the Access Evaluation Work?
-3.
-Two Ways to Get Funded, No Activation Fee
-4.
-How Do Withdrawals Work With Access?
-5.
-Three Programs. More Ways to Get Funded.
-What Makes Access Different?
-One-time payment – get 60 calendar days to pass your evaluatrion, with no monthly subscription or automatic renewal.
+One-time payment – get 60 calendar days to pass your evaluation, with no monthly subscription or automatic renewal.
 A fresh 60 days with every reset – resetting your evaluation restores your starting balance and starts a new 60-day evaluation period.
 No daily loss limit – trade within an end-of-day drawdown (enforced in real time) without a separate daily loss limit, both during the evaluation and on LiveSim®.
 40% consistency rule – more flexibility in how you reach your evaluation profit target.
 $0 activation fee – get funded without paying an activation fee.
 90% profit share on LiveSim® – keep a larger share of your trading profits.
 Automatically enforced trading hours – positions are closed at the trading cutoff without triggering account failure, both during the evaluation and on LiveSim®.
-Earn2Trade Access Explained: Trading Rules, Funding & Withdrawals
+Earn2Trade Access
+Trade Futures With a Funded Account
+$0 activation fee · No Daily Loss Limit · 90% LiveSim® split
+Get Funded
 How Does the Access Evaluation Work?
 Choose from four account sizes: $25,000*, $50,000*, $100,000*, and $150,000*.
 A single payment gives you 60 calendar days to reach your profit target while following the evaluation’s trading rules.
@@ -103,6 +99,17 @@ The Gauntlet Mini™ – a direct path to your preferred funded trading account 
 Access – a flexible path to funding with a one-time payment for 60 days of evaluation access, no daily loss limit during the evaluation or on LiveSim®, and a $0 activation fee.
 Choose Your Best Fit
 *At Earn2Trade, evaluation and LiveSim® account balances are virtual; Live accounts use real capital.
+Frequently Asked Questions About Earn2Trade Access
+Does Earn2Trade Access have a daily loss limit or activation fee?
+No. Earn2Trade Access has no separate daily loss limit during either the evaluation or LiveSim® funded stage (only EOD drawdown applies), and there is a $0 activation fee and no monthly subscription.
+How long do I have to pass the Access evaluation?
+A single one-time payment gives you 60 calendar days to reach your profit target while meeting the 40% consistency rule (at least three profitable days in practice) and placing at least one trade every 7 calendar days.
+What account sizes and contract limits are available on Access?
+Access is available in four account sizes: $25,000* (2 minis / 20 micros), $50,000* (4 minis / 40 micros), $100,000* (8 minis / 80 micros), and $150,000* (12 minis / 120 micros), with all contract limits enforced at the system level.
+How do LiveSim® withdrawals and the 90% profit split work on Access?
+After five winning days meeting your account’s minimum daily net profit ($100–$250) and positive cycle profit, you can submit a withdrawal request (processed every Wednesday). Half of the approved request is withdrawn from the account and you keep 90% before payment-provider fees.
+Can I transition from Access LiveSim® to a Live brokerage account?
+Yes. You can select Live directly upon passing, or become eligible for a Live account transition review after three approved LiveSim® withdrawals.
 Alisa Ambrukova
 Alisa is a Social Media Manager at Earn2Trade, specializing in copywriting and creating trading education content. She has a degree in marketing and a background in translation and editing, with over a decade of experience working with finance-related companies.
 Related Posts
@@ -126,12 +133,19 @@ Email *
 Save my name, email, and website in this browser for the next time I comment
 Leave empty
 Post Comment
-FUNDED TRADER GUIDE
+Earn2Trade Access
+Get Funded to Trade Futures
+$0 Activation Fee
+No Daily Loss Limit
+90% LiveSim® Profit Split
+Free Platforms & Journalytix
+Explore Access
+Funded Trader Guide
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 How Funded Trading Accounts Work
-The Fear of Losing: How Loss Aversion Bias Destroys Funded Trader…
-FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your Fu…
+The Fear of Losing: How Loss Aversion Bias Destroys Funded Traders –…
+FOBI in Funded Trading: Why FOMO Isn’t the Only Threat to Your…
 Categories
 Announcements
 Economy & Finance
@@ -143,12 +157,16 @@ Reviews
 Technical Analysis
 Trader Survival Guides
 Trading Psychology
-RECENT POSTS
+Recent Posts
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
 How Funded Trading Accounts Work
 ATAS Is Now Available Free for Earn2Trade Traders
-Decision Fatigue in Funded Trading: When Too Many Decis…
+Decision Fatigue in Funded Trading: When Too Many Decisions Start to…
+Earn2Trade Access
+Trade Futures With a Funded Account
+$0 activation fee · No Daily Loss Limit · 90% LiveSim® split
+Explore Access
 Registered Office
 30 N Gould St STE 4000,
 Sheridan, WY 82801

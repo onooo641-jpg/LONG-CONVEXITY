@@ -372,7 +372,7 @@ You trade on a simulated trading account and must meet all its Trading Objective
 Phase 2: Verification
 For the 2-Step FTMO Challenge, the Verification phase represents a simplified continuation of the FTMO Challenge phase. You must pass the Verification phase to receive an FTMO Account.
 Phase 3: FTMO Account
-Once you pass the Evaluation Process and your results are confirmed, you will become an FTMO Trader and will receive your FTMO Account. Successful results on the FTMO Account earn monetary rewards, provided you follow the rules.
+Once you pass the Evaluation Process, the results are confirmed, FTMO Identity is finished and the FTMO Account Terms and Conditions are accepted, you can become an FTMO Prop Trader and receive your FTMO Account. Successful results on the FTMO Account earn monetary rewards, provided you follow the rules.
 The journey of becoming an FTMO Trader via the FTMO Instant Account
 FTMO Instant Account does not include the FTMO Challenge or Verification phase. However, the Trading Objectives apply. Traders must still meet the Consistency requirement without breaching their Maximum Loss Rule or Maximum Daily Loss Rule. Successful results on the FTMO Instant Account count towards the monetary Reward, provided you follow the rules. You become an FTMO Trader once your first Reward is approved .
 Why should I join FTMO?

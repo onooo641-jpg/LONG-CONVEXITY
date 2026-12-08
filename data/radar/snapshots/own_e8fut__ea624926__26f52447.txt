@@ -7,28 +7,35 @@ Get Started
 What is E8 Markets? - Why us?
 What is E8 Markets? - Why us?
 The Flight Simulator for Trading
-October 15, 2026
+Updated today
 Table of contents
+E8 Markets provides a paid simulated trading environment with trading tools, analytics, and performance data from your trading history.
 The problem
-In the world of charts, fundamentals, and risk, the gap between learning and succeeding is a canyon. Most traders bridge that gap with their personal capital - and lose.
+Trading takes more than knowing how charts, fundamentals, and risk management work. You also need practice: placing trades, managing losses, and sticking to a plan over time.
+For most people, the only way to get that practice is to trade with their own money. That means every mistake made while learning has a real cost. It can also make it hard to see clearly what is working and what is not, because results are mixed with the pressure of risking personal savings.
+Our mission
+E8 gives you a place to practise trading without risking your own money. Like a flight simulator for pilots, it lets you trade in simulated market conditions, using simulated capital instead of your own.
 ​
-Simulated Finance and E8 Markets are the bridge. We provide the simulated capital; you provide the skill. We are a training ground, the trading cockpit where you can test, fail, and see your progress with crystal clear data feedback. At E8, we do not just provide a testing platform — we reward proven performance.
-​
-The Mission
-Our mission is to give you top-quality simulated trading with tools and platforms that will not only guide your learning in the world of trading but also help you discover who you are as a trader and understand your weaknesses.
-The best part is that you can test your skills without risking your personal capital. You will know precisely what services you are getting and their exact cost.
-We provide a space where you can learn and get access to the simulated trading platform, free tools, and statistics, as well as data from your trading history: all in one place.
-Once you prove your skills in the Challenge stage, you'll advance to the SimFi™ Performance account . This is where you can qualify for Payouts based on your performance. It won't be easy; you need to trade with discipline, follow the guardrails (Rules), and create clean performance data. Once you do, you can finally develop as a trader.
-​
+In the simulation, you can:
+Test strategies and see how they perform over time
+Make mistakes and learn from them without your own capital at risk in the trades
+Follow your progress with statistics and data from your own trading history in the E8X Dashboard
+Work within defined guardrails, such as drawdown limits, that help you build risk discipline
+The goal is to help you understand how you trade: your strengths, your weak points, and what to improve.
+How it works
+Choose a product. Each product (E8 One, E8 Pro, E8 Classic, E8 Signature, E8 Zero) has its own rules, drawdown, and profit target.
+Complete the Challenge. Meet the objectives of your selected Challenge while staying within its guardrails.
+Move to the Performance stage. After you pass the Challenge, you receive a Performance Account .
+Qualify for Payouts. Payouts are discretionary and based on validated performance data that meets the payout eligibility requirements .
+More detail: How the process works
 Why us?
-Established in 2021, $71 million has been processed in Payouts, 300,000 + registrations.
+Established in 2021, $82 million has been processed in Payouts, 500,000 + registrations.
 You know exactly what you are paying for.
 The challenge fee is the only cost.
-You get access to the simulated environment when you can test your skills, improve, and get rewarded when your performance data speaks for itself.
+You get access to the simulated environment where you can test your skills, improve, and get rewarded when your performance data speaks for itself.
 You have access to numerous trading tools and 5 trading platforms
 You can follow your track record with our modern E8X Dashboard tool
 You get guidance throughout the whole process
-You can test your skill and eventually understand whether you are ready to trade with personal capital in live markets.
 What we are not:
 We do not act as a broker or fund.
 We do not take customer deposits

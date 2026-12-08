@@ -1,0 +1,55 @@
+Spark Daily Loss Limit | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+EOD Evaluation
+EOD Pro Account
+EOD Payouts
+EOD Consistency
+EOD Daily Loss Limit
+EOD Drawdown
+Spark Accounts
+Spark Evaluation
+Spark Pro Account
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections EOD Trail Account Spark Accounts Spark Daily Loss Limit Spark Daily Loss Limit
+The most you can lose in one trading day on a Spark account
+Updated today
+Copy for LLM
+Spark accounts have a Daily Loss Limit (DLL): the most you can lose in one trading day. It's separate from the max loss.
+Size
+Daily Loss Limit
+25K
+$400
+50K
+$500
+150K
+$600
+If you hit it
+Hitting the Daily Loss Limit locks the account until the next trading day. It isn't failed.
+Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+EOD Daily Loss Limit
+S2F Daily Loss Limit
+Spark Evaluation
+Spark Pro Account
+Spark Payouts
+On this page
+If you hit it

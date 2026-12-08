@@ -799,6 +799,18 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-08T02:30:00+00:00",
+"title": "Trade Balance",
+"country": "CNY",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-08T02:30:00+00:00",
+"title": "USD-Denominated Trade Balance",
+"country": "CNY",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-08T03:03:00+00:00",
 "title": "Trade Balance",
 "country": "CNY",
@@ -859,6 +871,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-08T10:02:00+00:00",
+"title": "10-y Bond Auction",
+"country": "GBP",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-08T10:33:00+00:00",
 "title": "10-y Bond Auction",
 "country": "GBP",
@@ -867,6 +885,12 @@
 {
 "time_utc": "2026-12-08T11:00:00+00:00",
 "title": "NFIB Small Business Index",
+"country": "USD",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-08T13:14:00+00:00",
+"title": "ADP Weekly Employment Change",
 "country": "USD",
 "impact": "Low"
 },
@@ -971,6 +995,12 @@
 "title": "ECB President Lagarde Speaks",
 "country": "EUR",
 "impact": "Medium"
+},
+{
+"time_utc": "2026-12-09T10:00:00+00:00",
+"title": "MPC Member Breeden Speaks",
+"country": "GBP",
+"impact": "Low"
 },
 {
 "time_utc": "2026-12-09T14:45:00+00:00",
@@ -1156,6 +1186,12 @@
 "time_utc": "2026-12-10T21:30:00+00:00",
 "title": "BusinessNZ Manufacturing Index",
 "country": "NZD",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-11T00:03:00+00:00",
+"title": "Mid-Year Economic and Fiscal Outlook",
+"country": "AUD",
 "impact": "Low"
 },
 {

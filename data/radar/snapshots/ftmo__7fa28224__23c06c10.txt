@@ -373,7 +373,7 @@ Negoceias numa conta de trading simulada e tens de cumprir todos os seus Objetiv
 Fase 2: Verification
 No 2-Step FTMO Challenge, a fase Verification representa uma continuação simplificada da fase FTMO Challenge. Tens de passar a fase Verification para receberes uma FTMO Account.
 Fase 3: FTMO Account
-Assim que passares o Processo de Avaliação e os teus resultados forem confirmados, tornas-te FTMO Trader e recebes a tua FTMO Account. Os resultados positivos na FTMO Account geram recompensas monetárias, desde que cumpras as regras.
+Assim que passares o Processo de Avaliação, os teus resultados forem confirmados, a FTMO Identity estiver concluída e os Termos e Condições da FTMO Account forem aceites, podes tornar-te FTMO Prop Trader e receber a tua FTMO Account. Os resultados positivos na FTMO Account geram recompensas monetárias, desde que cumpras as regras.
 FTMO Instant Account
 A FTMO Instant Account não inclui a fase FTMO Challenge nem a fase Verification. No entanto, os Objetivos de Trading aplicam-se. Os traders continuam a ter de cumprir o requisito de Consistência sem violarem a sua Regra de Perda Máxima nem a sua Regra de Perda Máxima Diária. Os resultados positivos na FTMO Account geram recompensas monetárias, desde que cumpras as regras.
 Pesquisas populares

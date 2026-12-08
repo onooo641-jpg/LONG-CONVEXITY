@@ -358,7 +358,7 @@ Bạn giao dịch trên một tài khoản giao dịch mô phỏng và phải ho
 Giai đoạn 2: Xác minh
 Đối với Thử thách FTMO 2-bước, giai đoạn Xác minh là phần tiếp nối được đơn giản hóa của giai đoạn Thử thách FTMO. Bạn phải vượt qua giai đoạn Xác minh để nhận Tài khoản FTMO.
 Giai đoạn 3: Tài khoản FTMO
-Sau khi bạn vượt qua Quy trình đánh giá và kết quả được xác nhận, bạn sẽ trở thành Nhà giao dịch FTMO và nhận Tài khoản FTMO. Kết quả giao dịch thành công trên Tài khoản FTMO sẽ mang lại Phần thưởng, với điều kiện bạn tuân thủ các quy định.
+Sau khi bạn vượt qua Quy trình đánh giá, kết quả được xác nhận, Danh tính FTMO được hoàn tất và Các Điều khoản và Điều kiện của Tài khoản FTMO được chấp nhận, bạn sẽ trở thành Nhà giao dịch FTMO Prop và nhận Tài khoản FTMO. Kết quả giao dịch thành công trên Tài khoản FTMO sẽ mang lại Phần thưởng, với điều kiện bạn tuân thủ các quy định.
 FTMO Instant Account
 FTMO Instant Account không bao gồm giai đoạn Thử thách FTMO hoặc Xác minh. Tuy nhiên, các Mục tiêu giao dịch vẫn được áp dụng. Nhà giao dịch vẫn phải đáp ứng yêu cầu về Tính nhất quán mà không vi phạm Mức lỗ tối đa hoặc Mức lỗ tối đa hàng ngày. Kết quả giao dịch thành công trên Tài khoản FTMO sẽ mang lại Phần thưởng, với điều kiện bạn tuân thủ các quy định.
 Tại sao nên tham gia FTMO?

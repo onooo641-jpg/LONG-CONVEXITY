@@ -15,6 +15,7 @@ EOD Payouts
 EOD Consistency
 EOD Daily Loss Limit
 EOD Drawdown
+Spark Accounts
 S2F (Straight-to-Sim-Funded) Accounts
 Live & S2L Program
 Platforms
@@ -23,10 +24,13 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account EOD Trail Account
 Information About EOD Trail Accounts
-6 articles
+12 articles
+Articles
 EOD Evaluation
 EOD Pro Account
 EOD Payouts
 EOD Consistency
 EOD Daily Loss Limit
 EOD Drawdown
+Collections
+Spark Accounts 6 articles

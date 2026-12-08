@@ -7,7 +7,7 @@ Get Started
 Is verification required?
 Is verification required?
 KYC and AML policies
-Updated this week
+Updated today
 Table of contents
 Is verification required?
 Verification (KYC) confirms that you are a real person, that your identity document is valid, and that you use only one E8X profile . E8 Markets is required to comply with applicable financial regulations, including laws designed to prevent money laundering and terrorist financing.
@@ -57,6 +57,7 @@ One verification per person. You can be verified only once per E8X profile under
 If your verification is not accepted
 ( in case Veriff allows resubmission ) Try again with a different accepted document, for example, a passport instead of an ID card. Make sure the photo quality is good.
 (In case verification is declined) If it can not be accepted, contact our support at support@e8markets.com .
+(It takes too long to finish) Verification is automatic and should be finished within a few minutes. If it keeps saying processing and it is taking longer than 1 hour, please contact support at support@e8markets.com .
 If your identity can not be verified, you won't be eligible to use our services. Our support team can look into what happened, but contacting support does not guarantee a different result.
 ​
 Recheck after passing the SimFi™ Challenge

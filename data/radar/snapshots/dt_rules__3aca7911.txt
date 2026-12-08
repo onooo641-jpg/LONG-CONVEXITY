@@ -53,8 +53,8 @@ Related Articles
 S2L Evaluation
 Journaling System – Quick Start Guide
 Qualifying Days (QDays)
-Getting Started: From Sign-Up to First Payout
 Dashboard Stats and Account Chart
+Spark Consistency
 On this page
 What you need
 Example

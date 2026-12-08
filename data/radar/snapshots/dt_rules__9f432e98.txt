@@ -65,10 +65,10 @@ TDays (Trading Days) count every day you traded, whether or not it qualified. Bo
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Evaluation
-Trail Pro Account
-Static Evaluation
 Static Pro Account
 EOD Evaluation
+Spark Evaluation
+Spark Payouts
 On this page
 What counts as a QDay
 QDays required

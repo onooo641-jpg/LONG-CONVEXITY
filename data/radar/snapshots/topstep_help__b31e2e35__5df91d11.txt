@@ -26,7 +26,7 @@ Payout Information
 Funded Trader Tax Questions
 Funded Trader Tax Questions
 You're an independent contractor. Not an employee. Here's what that means for your taxes.
-May 29, 2026
+Updated today
 Table of contents
 ☝️ Important: Topstep can't give tax advice. What we can do is tell you exactly what forms we send, what you're responsible for, and how your 1099-NEC works.
 2025 1099s
@@ -74,14 +74,11 @@ How to deduct the fee if you're self-employed:
 Report the full $500 from your 1099-NEC as income.
 Deduct the $30 processing fee as a business expense on Schedule C.
 Net taxable income = $470.
-Note: Wise Payouts have no processing fee — gross and net amounts are the same.
 Common Questions
 Was I overreported to the IRS?
 No. The IRS requires payers to report the gross amount before fees. Your income was reported correctly.
 Can you issue a corrected 1099-NEC for the net amount?
 No. The $30 is a processing fee, not a reduction of income. The 1099-NEC must reflect the gross amount
-Why doesn't Wise have this issue?
-Wise Payouts have no processing fee — gross and net amounts are the same.
 International Traders
 Topstep cannot offer guidance on foreign tax reporting. Report your earnings per your country's local tax laws. Consult a tax or legal professional for country-specific questions.
 Important Disclaimer: This article is for informational purposes only and is not tax advice. Consult a qualified tax professional for your specific situation.

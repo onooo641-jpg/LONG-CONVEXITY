@@ -29,7 +29,7 @@ Intraday Trail Accounts Information about Intraday Trail Accounts
 Static Accounts Information about Static Accounts
 5 articles
 EOD Trail Account Information About EOD Trail Accounts
-6 articles
+12 articles
 S2F (Straight-to-Sim-Funded) Accounts Information about S2F Accounts
 5 articles
 Live & S2L Program Information about the Live Program and S2L program

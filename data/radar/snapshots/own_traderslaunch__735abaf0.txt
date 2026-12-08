@@ -1,4 +1,7 @@
+Results & Payouts | Traders Launch
 Futures Crypto
+Check Them Out
+TL Drop #4: Double $25K: 2 Minis from $148 Check Them Out
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
 Results
@@ -24,6 +27,130 @@ Day 6 Aug 25, 2025 Kept taking payouts day after day. Kept taking payouts day af
 Day 7 Aug 26, 2025 Last payout of the week. Last payout of the week. $4,000
 Total One trading week Multiple payouts processed in under 8 hours. $24,500 $24,500 $24,500
 Certificates provided by the trader ibmcat. Amounts are net profit splits under Traders Launch rules; $24,500 was withdrawn in the window.
+Recent Trader Payouts
+Real paid payouts from the last 30 days, biggest first.
+Largest Payout Shown $5,049.02
+Payout Schedule Every business day
+Dung L.
+5 d ago
+$5,049.02
+Devon C.
+26 d ago
+$4,278.69
+Mark B.
+19 d ago
+$4,261.20
+Michael B.
+2 d ago
+$4,088.80
+shunrong C.
+6 d ago
+$3,845.79
+JINSUO Z.
+21 d ago
+$3,217.60
+Rebecca L.
+13 d ago
+$2,955.98
+Brad L.
+5 d ago
+$2,756.80
+yingtan C.
+25 d ago
+$2,693.03
+Jing W.
+20 min ago
+$1,202.40
+YANI W.
+19 min ago
+$898.67
+Weihang K.
+20 min ago
+$823.95
+Felipe D.
+19 min ago
+$810
+Shuqi W.
+14 h ago
+$396.17
+EmreCan S.
+13 h ago
+$383.41
+wenjun Z.
+18 min ago
+$287.33
+Dillon N.
+18 min ago
+$226.72
+jiayu C.
+19 min ago
+$189.90
+youssef M.
+14 h ago
+$183.58
+Furqan K.
+14 h ago
+$167.40
+Dung L.
+5 d ago
+$5,049.02
+Devon C.
+26 d ago
+$4,278.69
+Mark B.
+19 d ago
+$4,261.20
+Michael B.
+2 d ago
+$4,088.80
+shunrong C.
+6 d ago
+$3,845.79
+JINSUO Z.
+21 d ago
+$3,217.60
+Rebecca L.
+13 d ago
+$2,955.98
+Brad L.
+5 d ago
+$2,756.80
+yingtan C.
+25 d ago
+$2,693.03
+Jing W.
+20 min ago
+$1,202.40
+YANI W.
+19 min ago
+$898.67
+Weihang K.
+20 min ago
+$823.95
+Felipe D.
+19 min ago
+$810
+Shuqi W.
+14 h ago
+$396.17
+EmreCan S.
+13 h ago
+$383.41
+wenjun Z.
+18 min ago
+$287.33
+Dillon N.
+18 min ago
+$226.72
+jiayu C.
+19 min ago
+$189.90
+youssef M.
+14 h ago
+$183.58
+Furqan K.
+14 h ago
+$167.40
 From the Community
 Payout Certificates, in Traders' Own Words
 Screenshots traders have shared with us, with the caption they wrote.
@@ -52,8 +179,8 @@ Rules compared, as of Dec 2026 As of Dec 2026 Traders Launch Other Firms
 Payout Frequency Daily Weekly or monthly
 Payout Caps None $5K–$10K per cycle
 Consistency Rules Once Funded None Required
-Daily Loss Limit None (EOD drawdown only) Strict daily loss rules
-Payout Processing Same day 5–14 days
+Daily Loss Limit If your plan has one, it is on your plan card. Strict daily loss rules
+Payout Processing We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request. 5–14 days
 Activation Fee $0 $150–$500
 Methodology: Our column reflects our current published rules; competitor cells are generalized. Always verify each firm’s current rules before deciding.
 What It Costs
@@ -76,15 +203,23 @@ FAQ
 Questions About Payouts and Rules
 How do daily payouts work?
 Request any day once your funded account is +1%.
-Typical same-day delivery.
-When your total payouts reach $100,000, your next request pauses for a review of up to 5 business days.
-We process same day and you receive funds via bank wire or crypto.
+We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request.
+There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
+Methods today: crypto, ACH bank transfer, wire.
 When am I eligible to withdraw?
 Once your funded account is at least +1% above starting balance. Choose 60% or 80% profit split.
 What is end-of-day (EOD) drawdown?
-We do not enforce an intraday equity trailing drawdown. Only EOD drawdown applies and locks at the starting balance once reached.
+The level is calculated from your closing balance at the futures session cutoff, moves upward only, and locks when it reaches your starting balance. No plan uses intraday trailing drawdown. The level never moves during a session, but it applies in real time: if your balance, counting open profit and loss, is at or below the level at any moment, the account fails at that moment.
 Are there any prohibited trading rules?
-Yes. Hedging is not permitted, including same-instrument hedging across accounts, correlated-instrument hedging, and coordinating offsetting positions with other traders. An index future cannot be held or traded while it is within 2% of its CME price limit. Reasonable scaling and averaging are allowed, but repeatedly adding size to losing positions as a routine part of most trades is considered excessive martingale-style trading and may result in an account review. Scalping trades held for 5–30 seconds are allowed. HFT-style trading is not permitted; if more than 10% of your trades are opened and fully closed within two seconds, your account may be flagged and paused for review.
+Yes. In short:
+Allowed
+Scalping: trades held 5–30 seconds
+Reasonable adding to a position and averaging are allowed.
+Not Allowed
+Hedging: the same instrument across accounts, correlated instruments, or offsetting positions coordinated with other traders
+Very short trades: if more than 5% of your trades on an account are opened and fully closed in less than 5 seconds, we may flag and review the account, and a deliberate pattern can fail it. We count completed trades over the life of the account, from the first opening fill to the final closing fill of each trade, using the recorded execution timestamps without rounding the duration to whole seconds. Exactly 5 seconds does not count toward this test. Positions we close and closes at the end of a session do not count. For an account from an evaluation bought before 8 December 2026, the earlier rule applies instead: repeated trades opened and closed in under 5 seconds are not allowed and can fail or flag the account. Scalping (a trade held 5 to 30 seconds) is allowed.
+Holding or trading an index future within 2% of its CME price limit
+Read the Futures Rules
 Follow Along Before You Start
 Community
 Meet Funded Traders on Discord
@@ -97,7 +232,7 @@ Email Address Subscribe
 Ready to Trade Funded?
 Daily Payouts
 No Payout Caps
-Same-Day Processing
+No Activation Fee
 Get Funded
 Don't Take Our Word for It
 Listed on PropScore
@@ -109,6 +244,7 @@ Futures
 Crypto
 Pricing
 Rules
+Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
@@ -123,4 +259,3 @@ Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
 Privacy Policy
 Terms of Service
 Your Privacy Choices
-Results & Payouts | Traders Launch

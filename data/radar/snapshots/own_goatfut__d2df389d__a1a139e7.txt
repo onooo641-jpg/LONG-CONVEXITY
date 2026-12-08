@@ -103,8 +103,8 @@ You want to trade news freely during the evaluation
 You prefer fewer, larger payouts
 You want your funded drawdown to trail end of day rather than in real time
 Can I hold both?
-Yes, within the account limits for each plan.
-Updated 2 December 2026
+Yes. Both count toward the 5 funded accounts you can hold in total across all plans.
+Updated 7 December 2026
 Can I upgrade or switch from one plan to another?
 Plans cannot be converted or upgraded after purchase. Each account type is a separate product with its own rules and drawdown mechanics. If you'd like to try a different plan, you would need to purchase a new account.
 The same goes for the daily loss limit option on Flex. You choose it at checkout, and it can't be added or removed afterwards.

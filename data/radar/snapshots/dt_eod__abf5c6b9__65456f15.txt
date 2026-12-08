@@ -1,0 +1,103 @@
+Spark Evaluation | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+EOD Evaluation
+EOD Pro Account
+EOD Payouts
+EOD Consistency
+EOD Daily Loss Limit
+EOD Drawdown
+Spark Accounts
+Spark Evaluation
+Spark Pro Account
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections EOD Trail Account Spark Accounts Spark Evaluation Spark Evaluation
+The low-cost EOD evaluation on ArcTrader, with a tight max loss and small payouts
+Updated today
+Copy for LLM
+The Spark evaluation is a low-cost simulated EOD evaluation, only available on ArcTrader. Reach the profit target without touching the max loss to unlock a Spark Pro Account (simulated funded). Spark includes one payout per trader, for life.
+At a glance
+Account
+25K
+50K
+150K
+Price
+$15
+$20
+$25
+Profit target
+$1,500
+$3,000
+$8,500
+Max loss
+$600
+$800
+$1,000
+Drawdown type
+End-of-day (EOD) trailing
+End-of-day (EOD) trailing
+End-of-day (EOD) trailing
+Daily Loss Limit
+$400
+$500
+$600
+Max contracts
+6 (60 micros)
+10 (100 micros)
+24 (240 micros)
+Min. daily profit
+$100
+$200
+$300
+QDays to pass
+2
+2
+2
+Consistency
+50%
+50%
+50%
+See daytraders.com for the latest pricing.
+How to pass
+Reach the profit target.
+Trade at least 2 Qualifying Days: days that meet the minimum daily profit, follow the rules and end within consistency.
+Keep your best day at or below 50% of your total profit.
+Never touch the max loss or exceed the Daily Loss Limit.
+After you pass
+Stop trading: dropping below the profit target can void the pass. Activate your Spark Pro Account within 10 days for $5, or the pass is forfeited. If you already requested a Spark payout on any account, a passed Spark evaluation can no longer be activated.
+Related
+Spark Pro Account
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Trail Evaluation
+Static Evaluation
+EOD Evaluation
+EOD Pro Account
+Spark Pro Account
+On this page
+At a glance
+How to pass
+After you pass
+Related

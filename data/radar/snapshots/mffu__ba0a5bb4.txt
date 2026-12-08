@@ -6,8 +6,6 @@ How it works
 More
 Login
 Get Funded
-Login
-Get Funded
 ¹ All MFFU accounts operate in a simulated environment. Evaluation fees are non-refundable. See our Terms for full program details. All trades are executed on a demo basis and do not involve real capital. Customers who meet the required performance criteria may, at our sole discretion, receive an invitation to access live capital trading through one of our affiliated companies, by invitation only and subject to additional eligibility requirements and terms.
 ² Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program Terms for full eligibility conditions.
 Disclaimer: MyFundedFutures provides the information on this website for general informational and educational purposes only. It does not constitute investment, trading, tax, legal, or financial advice, and does not constitute an offer to buy or a solicitation to sell any financial product or derivative instrument. MyFundedFutures is not a broker-dealer, investment adviser, introducing broker, futures commission merchant (FCM), or money manager. You should consult your own advisors before engaging in any transaction.
@@ -24,7 +22,6 @@ All results occurred solely within a simulated environment and are not indicativ
 Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of what any other participant may expect. They are not a guarantee of future results, payout eligibility, or trading success. No compensation has been provided in connection with the testimonials presented herein.
 For additional program terms, eligibility, jurisdictional limitations, media disclaimers, program integrity rules, intellectual property terms, and full program performance information, see our Disclaimer and Terms .
 MyFunded Perpetuals is offered by Funding Perpetuals Holdings, Inc., a company separate from MyFunded Futures, LLC. MyFunded Futures' track record and performance history do not apply to MyFunded Perpetuals or its products.
-Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
 PRO Built for traders ready for uncapped potential.
 Up to $100,000 per payout cycle. No daily loss limit. No consistency rule once funded. A defined transition to live capital after three consecutive payouts. The Pro plan is for traders who've outgrown the limits that other "pro" tiers quietly leave in place.
 Start Pro Evaluation See full rules
@@ -80,17 +77,17 @@ Built for traders who treat this like a job.
 $50K–$150K sizes. Up to $100,000 in potential payouts. A real path to live capital.
 Start Pro Evaluation
 OTHER PLANS Other ways to get funded.
-No DLL. No consistency rule. No ceiling.
+Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU No DLL. No consistency rule. No ceiling.
 Real Recent Payouts
 Pro Payout auto-approved
-380 ms
-$4,310.40
+387 ms
+$5,118.88
 Payout auto-approved
-332 ms
-$5,590.40
+337 ms
+$4,630.88
 Payout auto-approved
-1.5s
-$5,224.00
+296 ms
+$6,190.88
 Sample only. Not all payouts shown. Updates every 4 hours.
 Max payout $100K
 DLL or consistency in funded None

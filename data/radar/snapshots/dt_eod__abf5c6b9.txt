@@ -15,6 +15,7 @@ EOD Payouts
 EOD Consistency
 EOD Daily Loss Limit
 EOD Drawdown
+Spark Accounts
 S2F (Straight-to-Sim-Funded) Accounts
 Live & S2L Program
 Platforms
@@ -23,7 +24,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account EOD Evaluation EOD Evaluation
 EOD evaluation at a glance: prices, profit targets, drawdown, contracts and how to pass.
-Updated this week
+Updated over a week ago
 Copy for LLM
 The EOD evaluation is a simulated account. Reach the profit target without touching the drawdown to unlock an EOD Pro Account (simulated funded).
 At a glance
@@ -88,7 +89,7 @@ Trail Evaluation
 Static Evaluation
 EOD Pro Account
 S2F Account
-Plan Comparison Overview
+Spark Evaluation
 On this page
 At a glance
 How to pass

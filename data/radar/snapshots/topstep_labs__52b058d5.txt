@@ -25,7 +25,7 @@ TopstepX™
 Risk Adjustments: High Risk/High Volatility
 Risk Adjustments: High Risk/High Volatility
 Markets can go haywire. When they do, Topstep may reduce position limits. That's protection, not punishment.
-Updated over 2 weeks ago
+Updated today
 Table of contents
 Position Limit Adjustments
 Markets get wild sometimes. Expanding price limits. Velocity Logic halts. Historic ranges in minutes. When that happens, even experienced Traders can get caught on the wrong side fast — and fast losses can end a trading career before it really starts.
@@ -157,7 +157,7 @@ When Do These Restrictions Apply?
 Position limit adjustments are:
 Temporary : Restrictions remain in place only while volatility levels are elevated
 Product-specific : Only products experiencing extreme volatility are affected
-Actively monitored : Our Risk Team continuously evaluates market conditions to determine when normal limits can be reinstated
+Actively monitored : Our Internal Teams continuously evaluates market conditions to determine when normal limits can be reinstated
 What You Can Still Do
 Continue trading with adjusted position sizes in affected products
 Trade other products with standard position limits
@@ -273,6 +273,11 @@ $150,000
 Blocked
 Capped at 9 micros
 $250K Standard and Static
+$250,000
+15
+Blocked
+Capped at 15 micros
+$500K Trading Combine
 $250,000
 15
 Blocked

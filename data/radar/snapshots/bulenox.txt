@@ -70,7 +70,7 @@ The daily loss limit pauses your trading for the day instead of closing the acco
 Choose and see the plans
 Same account sizes, same targets, same platforms. Only the risk model changes.
 Our partners
-Our data provider and our platform partner.
+Our data provider and our platform partners.
 Our Available Platforms
 20+ trading platforms. Connect the one you already trust.
 Direct access to all 4 CME Group exchanges — CME, CBOT, NYMEX, COMEX.

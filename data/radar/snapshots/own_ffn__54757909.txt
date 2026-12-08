@@ -1,7 +1,7 @@
 Verified Prop Firm Payouts | Funded Futures Network
 Futures
 Perps New 24/7 · 134 Markets
-70% OFF on Nexus or 50% OFF + Buy 1, Get 1 Free on Max Accounts
+60% OFF Nexus Accounts
 Rules
 FAQ's
 Blog
@@ -21,12 +21,12 @@ Every completed trader payout, straight from our payout ledger. Names are masked
 Accounts
 300,000+
 Total payouts
-2,903
+2,913
 Total paid
-$5,395,691
-Live ledger Updated Dec 5, 2026 Identities masked
+$5,403,799
+Live ledger Updated Dec 7, 2026 Identities masked
 Total paid over time
-Dec 26 $5,395,691 paid to date
+Dec 26 $5,403,799 paid to date
 Payout history
 Trader
 Paid date
@@ -34,68 +34,68 @@ Method
 Requested
 Paid
 Receipt
-T••••• J•••••
-5 Dec 2026
-Rise
-Requested $600
-$600
-View receipt
-R•••• Z•••••
-5 Dec 2026
-Rise
-Requested $642
-$642
-View receipt
-D••••• G•••••
-5 Dec 2026
-Rise
-Requested $930
-$930
-View receipt
-C•••• D•••••
-5 Dec 2026
-Rise
-Requested $918
-$918
-View receipt
-R•••• S•••••
-5 Dec 2026
-Rise
-Requested $2,700
-$2,700
-View receipt
-Z••••• B••••
-5 Dec 2026
-Rise
-Requested $1,200
-$1,200
-View receipt
-M••••• E••••
-5 Dec 2026
-Rise
-Requested $572
-$572
-View receipt
-S••••• T••
-4 Dec 2026
-Rise
-Requested $529
-$529
-View receipt
-N••••• G•••••
-4 Dec 2026
-Rise
-Requested $4,800
-$4,800
-View receipt
-M••••• T••
-4 Dec 2026
-Rise
+G••••• M•••••
+7 Dec 2026
+ACH/Wire
 Requested $900
 $900
+Completed
+F••••• V•••••
+7 Dec 2026
+ACH/Wire
+Requested $729
+$729
+Completed
+N••• N•••••
+7 Dec 2026
+ACH/Wire
+Requested $1,050
+$1,050
+Completed
+A•• N•••••
+7 Dec 2026
+ACH/Wire
+Requested $256
+$256
+Completed
+M••••• B•••••
+7 Dec 2026
+ACH/Wire
+Requested $250
+$250
+Completed
+M••••• M•••
+7 Dec 2026
+ACH/Wire
+Requested $1,125
+$1,125
+Completed
+S••••• S•••••
+7 Dec 2026
+ACH/Wire
+Requested $636
+$636
+Completed
+B••• A•••••
+7 Dec 2026
+Rise
+Requested $675
+$675
+View receipt
+M••••• M••••
+7 Dec 2026
+Rise
+Requested $675
+$675
+View receipt
+H••••• Z•••
+7 Dec 2026
+Rise
+Requested $1,812
+$1,812
 View receipt
 Newer
-Page 1 of 291
+Page 1 of 292
 Older
 Choose Your Account
 Account Type
@@ -208,9 +208,10 @@ Cookie Policy
 Consent Preferences
 Risk Disclosure
 © 2022 Funded Futures Network LLC. The FFN logo is a trademark of Funded Futures Network LLC. Futures trading involves substantial risk of loss and is not suitable for every investor. You could lose all or more than your initial investment, so only risk capital should be used. Past performance is not indicative of future results, and hypothetical or simulated results have inherent limitations. Testimonials on this site are not a guarantee of future performance or success. Read the full risk disclosure .
-Winter Holiday Sale. 70% off Nexus.
-Trade on Nexus? Take 70% off any Steady or Max account, any size, with code NEXUS . Select Nexus Trader or Nexus Connect at checkout.
-Max: a 50K comes to $53.40. The 250K, our largest, is $197.40.
-Steady: a 50K comes to $68.70.
-Skip the Eval not included. No Buy 1, Get 1. Terms apply.
+Winter Holiday Sale. 60% off Nexus.
+Trade on Nexus? Take 60% off any Steady or Max account, any size, with code NEXUS . Select Nexus Trader or Nexus Connect at checkout.
+On Rithmic, Onyx or DeepCharts? The same code takes 50% off.
+Max on Nexus: a 50K comes to $73.20. The 250K, our largest, is $265.20.
+Steady on Nexus: a 50K comes to $93.60.
+Skip the Eval not included. Terms apply.
 Claim Offer

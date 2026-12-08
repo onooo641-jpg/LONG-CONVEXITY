@@ -1,13 +1,17 @@
 Futures Crypto
+Check Them Out
+TL Drop #4: Double $25K: 2 Minis from $148 Check Them Out
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
 Payout Rules
 Daily Payout Requests
-You can request one payout every 24 hours, counted from your last accepted request. The limit is per trader, across all your accounts. Futures funded accounts are eligible once the account is above +1% profit. No per-payout cap. When your total payouts reach $100,000, your next request pauses for a review of up to 5 business days.
-Last reviewed July 16, 2026
+You can request one payout every 24 hours, counted from your last accepted request. The limit is per trader, across all your accounts. Futures funded accounts are eligible once the account is above +1% profit. Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own. We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request. There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
+Last reviewed December 8, 2026
 Payout Requests One every 24 hours per trader
 Futures Eligibility SimFunded account above +1%
-Payout Policy No per-payout cap · $100,000 review
+Minimum Request $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own.
+Answer and Payment We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request.
+Payout Policy No cap, and an invitation at $100,000
 Fees No activation fees · no additional fees once funded
 Terms Rules and restrictions apply
 On This Page
@@ -19,16 +23,20 @@ See Trader Results
 01 Key Points
 One payout request every 24 hours per trader, across all accounts
 Futures funded accounts are eligible once above +1%
-No per-payout cap; at $100,000 in total payouts the next request pauses for a review of up to 5 business days
+Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own.
+While a request is open. Do not trade that account until we confirm the payout is finalized, the gross deduction and applicable drawdown adjustment are complete, and trading may resume.
+We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request.
+There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
 No consistency rules once funded
 No activation fees
 No additional fees once funded
 Payouts and funded account restrictions are subject to program rules and Terms
 02 Why Payout Rules Matter
-Payout rules are one of the clearest ways to compare prop firms. Traders Launch keeps payout eligibility, the $100,000 payout review and processing terms visible, with requests subject to program rules and Terms.
+Payout rules are one of the clearest ways to compare prop firms. Traders Launch keeps payout eligibility, the invitation at $100,000 and processing terms visible, with requests subject to program rules and Terms.
 03 Fees
 Futures and crypto evaluations both have a one-time fee. Once you are funded, there are no recurring charges.
 04 Related Pages
+Rules The trading and payout rules
 Futures Rules Evaluation, drawdown and SimFunded account rules
 Crypto Rules Evaluation rules and account sizes
 Trader Results Proof and payout examples
@@ -41,6 +49,7 @@ Futures
 Crypto
 Pricing
 Rules
+Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
