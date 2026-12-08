@@ -40,3 +40,21 @@ engine default) is replaced by this one.
 A third row for each setup, "after late": the corrected fill bar with every order valid 1 minute later (the C875 `late`
 switch, applied to Jx's streams too). This is the stricter view, because a live bot is sometimes a minute late. The
 re-run also reproduces the before/after rows; those must match the first output exactly (identity check).
+
+## Result (`docs/jx_runs/compare_892_20261208.txt`; the before/after rows reproduced exactly in the late re-run)
+Headline period 2024-01..2026-10 (Jx). 5 accounts, $/yr. Z = the friend's strategy, W = Jx's settings.
+
+| 2024–26 | Lucid on time | Lucid 1 min late | Topstep on time | Topstep 1 min late | Lucid max cash (late) |
+|---|---|---|---|---|---|
+| Z | $31,321 | **$37,668** | $11,679 | $12,713 | $12.0K |
+| W | $31,917 | $24,046 | $7,536 | $3,723 | $15.6K |
+| Jx session streams | $14,732 | $9,156 | $11,349 | $9,702 | $5.3K |
+
+- **Fill-bar fix, 2024–26, Lucid:** Z $57,284 → $31,321 (−45%); W $90,660 → $31,917 (−65%); session streams unchanged.
+- **1 minute late, 2024–26, Lucid:** Z +20%; W −25%; session streams −38%.
+  - Z's entries wait for price to come back, so a later entry is often at a better level.
+  - The session streams lose the most, because their retest entries are the first touch of the range edge.
+- **Other periods (context):**
+  - Z late: 2016–20 $11,198; 2010–15 −$361.
+  - Session streams late: 2016–20 $3,264; 2010–15 −$792.
+- **Own money (no firm) is negative for all three** in 2024–26. The profit is the prop structure.
