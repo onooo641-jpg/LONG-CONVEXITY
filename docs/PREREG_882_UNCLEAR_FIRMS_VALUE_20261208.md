@@ -41,3 +41,37 @@ the bar earns a question to Jx, at most one batch, and only when money is at sta
 - Signals are bar by bar.
 
 `uv run python -m scripts.e2t_access_882_20261208 | tee docs/jx_runs/e2t_access_882_20261208.txt`. Re-run once, identical.
+
+## Addendum A (2026-12-08, before the run): Earn2Trade Access 50K values read from `prop7_render_e2taccess.json.gz`
+
+**Price:** $165 one-time, reset $160 (article 2159050 / 11183609). Promo $99 / reset $94 (code GETACCESS, 40% off), as a
+sensitivity only.
+
+**Rules, as modelled:**
+- **Target $3,000, assumed.** The /access page rendered only the 25K tab ($1,500 target, $1,000 DD, 2 contracts). Every
+  other 50K figure is exactly 2× the 25K one ($2,000 DD, 4 contracts, $2,000 payout cap).
+- **Drawdown:** EOD floor $2,000, locking at +$100. Open losses count (18682478), so `realtime_mll=True` in both phases.
+  This is stricter than Lucid's EOD.
+- **No DLL**, so trades are not capped. The Lucid book's $1,200 cap is dropped.
+- **Contracts:** 40 micros fixed, no funded ladder.
+- **60-day term:** `combine_max_days=60`.
+- **40% eval consistency.**
+- **Payout:**
+  - 5 winning days ≥ $150 and a positive cycle;
+  - the request is min(profit, $2,000) for payouts 1–2 and $2,500 from payout 3; 50% of the request is paid, 90% split.
+  - In `recycle()` this is `payout_share=0.5` with a gross cap of $1,000 for payouts 1–2 and $1,250 from payout 3.
+  - `recycle()` has one cap, so the run reports both caps as **bounds**; the decision uses the $1,000 (low) bound.
+  - Minimum gross payout: $250.
+- **Funded life:** after 3 payouts the account is "eligible for review" for Live; staying on LiveSim is allowed.
+  - Main case: stay on LiveSim (no payout limit).
+  - Sensitivity: the account ends after 3 payouts.
+- **1 trade per 7 days:** not modelled. Most streams trade on most days.
+
+**Official wording found, not a verdict here (it is what the batched question would be about):**
+- Terms and conditions: "You shall not create or use any program, tags, markers, bots ... to automatically access or
+  manipulate the Service".
+- Prohibited conduct (9286647): "Utilizing software, artificial intelligence, or ultra-fast data entry techniques that
+  could ... provide an unfair advantage".
+- Copier ban (12034590): "batch execution across multiple accounts is not permitted".
+
+Eligibility: non-US citizens are eligible via W-8BEN, except sanctioned countries. Malaysia is not sanctioned.
