@@ -1991,3 +1991,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   authorized connections). Hyperticks, Taurus, Halcyon ban full automation. Others dropped for copy clauses are out for
   other reasons (Tradeify, Goat: Malaysia; Blueberry, IQ, Earn2Trade: priced, fail; BluSky: 3-breach limit). Plan
   unchanged: Lucid (Z) + Topstep (session streams).
+- Check-in 2026-12-08 18:30 UTC (02:30 MYT): forward log unchanged since 08:17 UTC (next entry after today's NY
+  session). Radar 8 Dec: **DayTraders help centre removed "Trail Pro Account" and "Static Evaluation" and added "Spark
+  Evaluation", "Spark Payouts" and "Plan Comparison Overview"** (product change; DayTraders figures use the EOD product,
+  which is still listed); FFN code NEXUS 60% off; Topstep 50% off to 31 Dec. Finotive and Traders Launch priced: both
+  FAIL. Pre-registered FFN2 (Z/W/session at FFN, corrected engine).
