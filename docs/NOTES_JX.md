@@ -2002,3 +2002,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   consistency); added (addendum A), W's figures unchanged. Coin flip negative (2% > 0): it rests on W's edge, which lost in
   2016-20. Goes into the one batched question (bots at FFN's discretion, hedge answer). Z $1,300 at FFN 2024-26
   $7,211 but cash $42.6K; session streams fail.
+- Check-in 2026-12-08 20:23 UTC (04:23 MYT 9 Dec): no new forward log since 08:17 UTC (next after today's NY session);
+  all prop workflows today succeeded (forward-822, forward-804b, radar 13:39, prop7 renders). No new rule-page change
+  since the 18:30 note. FFN priced with the corrected evaluation rules: W $1,300 PASS if bots are allowed
+  ($10.6K/yr 2024-26, cash $11.6K); added to the batched question. FILLBAR settled; nothing pending.
