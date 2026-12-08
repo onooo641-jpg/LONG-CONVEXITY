@@ -63,6 +63,34 @@ def build_market(mk):
     return out
 
 
+def build_scaled(spec):
+    """Addendum B (information only): range filters scaled each year 2010-15 by that year's median close / the 2016-20
+    median close. Same code otherwise."""
+    mk, s, n = spec
+    f = CACHE / f"scaled_{mk}_{s}_{n}.parquet"
+    if not f.exists():
+        b = SP.bars(mk)
+        lo, hi = SP.MARKETS[mk]
+        cfg = dc.replace(SP.cfg_for(mk), entry_fill_mode="through")
+        ref = float(b[(b["ts"] >= pd.Timestamp("2016-01-01", tz="UTC")) & (b["ts"] < pd.Timestamp("2021-01-01", tz="UTC"))]
+                    ["close"].median())
+        parts = []
+        for y in range(2010, 2016):
+            y0, y1 = pd.Timestamp(f"{y}-01-01", tz="UTC"), pd.Timestamp(f"{y + 1}-01-01", tz="UTC")
+            by = b[(b["ts"] >= y0 - pd.Timedelta(days=3)) & (b["ts"] < y1 + pd.Timedelta(days=3))].reset_index(drop=True)
+            if by.empty:
+                continue
+            r = float(b[(b["ts"] >= y0) & (b["ts"] < y1)]["close"].median()) / ref
+            o = generate_orders(by, SessionORBConfig(session=s, range_minutes=n, target_r=1.25, min_range=lo * r,
+                                                     max_range=hi * r))
+            if len(o):
+                t = simulate(o, by, cfg)
+                t = t[t["filled"] & (t["entry_ts"] >= y0) & (t["entry_ts"] < y1)]
+                parts.append(t)
+        pd.concat(parts, ignore_index=True).sort_values("exit_ts").reset_index(drop=True).to_parquet(f, index=False)
+    return f"scaled {mk}:{s}:{n}", pd.read_parquet(f)
+
+
 def lucid_t(t, w):
     return M.capped(M.window(C850.recost(scaled(t, 1300 / 900), "A"), w), 1200)
 
@@ -73,13 +101,19 @@ def one_acct(args):
     t = lucid_t(_T[k], w)
     if len(t) < 2:
         return args, 0.0
-    rows, _, _ = L.plan([t], False, True, True)
+    try:
+        rows, _, _ = L.plan([t], False, True, True)
+    except ValueError:   # addendum B: no account event in the window -> $0
+        return args, 0.0
     return args, P877.fx(M.pstats(L.series(rows, w), w)[1])
 
 
 def plan_yr(keys, w):
     filt, _ = no_cross_hedge({k: _T[k] for k in keys})
-    rows, _, _ = L.plan([lucid_t(filt[k], w) for k in keys], False, True, True)
+    try:
+        rows, _, _ = L.plan([lucid_t(filt[k], w) for k in keys], False, True, True)
+    except ValueError:   # addendum B
+        return 0.0, 0.0
     _, yr, cash = M.pstats(L.series(rows, w), w)
     return P877.fx(yr) - P877.CROSSTRADE, cash
 
@@ -120,7 +154,20 @@ def main() -> int:
         for w in ("EARLY", "JUDGED", "HOLDOUT"):
             y2, c2 = plan_yr(rest, w)
             print(f"  without {', '.join(killed)}: {w} ${y2:,.0f}/yr (cash ${c2:,.0f})")
-    print(f"#889 VERDICT: {'streams killed: ' + ', '.join(killed) if killed else 'no stream killed'}\n")
+    print(f"#889 VERDICT: {'streams killed: ' + ', '.join(killed) if killed else 'no stream killed'}")
+    print("  (kill rule on fixed settings; a stream with few 2010-15 trades is not informative)\n")
+    with mp.get_context("fork").Pool(2) as pool:
+        _T.update(dict(pool.map(build_scaled, KEPT, chunksize=1)))
+    sk = [f"scaled {k}" for k in kept]
+    with mp.get_context("fork").Pool(3) as pool:
+        E2 = dict(pool.map(one_acct, [(k, "EARLY") for k in sk], chunksize=1))
+        rows2 = dict(pool.map(early_row, sk, chunksize=1))
+    print("Information only (addendum B): range filters scaled to each year's price level")
+    for k in sk:
+        n, wr, raw, real, fmed, fpos = rows2[k]
+        print(f"{k:<23}{n:>6}{wr:>7.1%}{raw:>12,.0f}{E2[(k, 'EARLY')]:>12,.0f}{real:>12,.0f}{fmed:>12,.0f}{fpos:>7.0%}")
+    y2, c2 = plan_yr(sk, "EARLY")
+    print(f"Plan (scaled filters), 2010-15: ${y2:,.0f}/yr after FX and CrossTrade (max cash ${c2:,.0f})\n")
 
     print("#890 selection haircut: 36-stream pool (NQ/ES/YM/RTY x ASIA/LONDON/NY x 15/30/60), one LucidFlex 50K each, "
           "$/yr after FX before CrossTrade\n")

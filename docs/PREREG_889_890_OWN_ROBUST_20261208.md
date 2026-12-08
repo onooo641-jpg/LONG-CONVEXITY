@@ -45,3 +45,22 @@
 ## Addendum A (mechanical, before any output)
 `scipy` is not installed. The Spearman rho is computed from pandas ranks. Its p-value is a two-sided permutation test
 (10,000 shuffles, seed 1). No rule changed.
+
+## Addendum B (after seeing 2010-15 trade counts, before any dollar result)
+- **What happened:** the first run crashed because the Lucid plan has no events when a stream barely trades. The fixed
+  range filters are absolute points (NQ 20–150, ES 8–60), and prices in 2010–15 were 3–8× lower.
+- **2010–15 trade counts:**
+
+  | Stream | Trades 2010–15 | Note |
+  |---|---|---|
+  | NQ ASIA 30 | 4 | not informative |
+  | NQ LONDON 30 | 11 | not informative |
+  | NQ NY 15 | 120 | mostly 2014–15 |
+  | ES NY 15 | 125 | mostly 2014–15 |
+  | ES LONDON 30 | 26 | not informative |
+  | gap_nq_886 | 400 | |
+
+- **Mechanical fix:** a window with no account event scores $0.
+- **Information-only sensitivity:** each year's range filters are scaled by that year's median close divided by the
+  2016–20 median close. Nothing else changes. Its figures are reported, but no kill, pass or plan change comes from it.
+  The kill rule applies to the fixed settings as registered.
