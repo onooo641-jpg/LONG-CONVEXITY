@@ -258,7 +258,7 @@ def main():
     import multiprocessing as mp
     full = D.load("1m")      # EARLY needs 2010-15 bars; _bars() starts 2015-12 (addendum B)
     short0 = [r for s_, r in res if all(r["ev"][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
-    with mp.get_context("fork").Pool(2) as pool:
+    with mp.get_context("fork").Pool(3) as pool:
         E = pool.starmap(early, [(full, {"risk": 900}), (full, {"risk": 1300})] + [(full, r["kw"]) for r in short0])
     early_orig = {f: max(E[0][f], E[1][f]) for f in FIRMS}
     early_of = {r["j"]: e for r, e in zip(short0, E[2:])}
