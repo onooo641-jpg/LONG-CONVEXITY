@@ -97,3 +97,7 @@ writing.
 - Reading: IQ's payout cap ($1,000 at 50% of profit), $3,000 target and $49/mo API fee per account (~$2.9K/yr for 5
   accounts) consume the streams' edge. The same book makes $12.9K/yr at Lucid. IQ is not added to the plan.
   Finotive stays unpriced until its commission is known (Q21).
+
+- **Correction (2026-12-08):** the run charged IQ_BASE's $49/mo API fee to each of the 5 accounts (~$2,940/yr). The fee is
+  CrossTrade's, per user (AUDITW C4), so about $2,350/yr too much was charged. Corrected estimate about +$1.1K/yr
+  (2021–26) and +$1.4K/yr (holdout): still FAIL against the $5,000 / $3,000 bars. Cash needed (~$20K) is unaffected.
