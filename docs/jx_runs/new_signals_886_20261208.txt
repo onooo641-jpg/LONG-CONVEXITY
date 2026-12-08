@@ -1,0 +1,61 @@
+#886 new signal families, one LucidFlex 50K at $1,300 (net $/yr after FX and CrossTrade); Topstep 50K one account for information
+
+candidate                trades    SEARCH  VALIDATE   HOLDOUT    JUDGED | Topstep JUDGED
+GAP NQ 0.25 0.5 0.5        1115     3,004       575     4,069     2,284 |    2,457
+GAP NQ 0.5 0.5 0.5          668     2,662    -1,684     3,138       678 |      584
+GAP NQ 0.25 1.0 0.5        1115     2,455    -2,217     4,697     1,164 |    1,103
+ONB NQ 1.5 edge            1988     2,151       620     1,119       875 |     -778
+ONB NQ 1.25 edge           1988     1,407       405      -150       292 |   -1,754
+ONB NQ 1.0 edge            1988     1,399     1,272      -172       749 |   -1,009
+ONB NQ 1.0 mid             2014     1,379     2,372      -523     1,617 |    1,178
+GAP NQ 0.5 1.0 0.5          668       924    -1,709     2,242       217 |     -184
+GAP NQ 0.5 1.0 1.0          655       909    -1,336      -247      -785 |     -715
+ONB NQ 1.25 mid            2014       583       591     1,082     1,837 |    2,561
+GAP NQ 0.25 1.0 1.0        1102       575       630     1,435     1,034 |      762
+ONB NQ 1.5 mid             2014       540     3,757    -1,214     2,067 |    2,698
+GAP NQ 0.5 0.5 1.0          655       476      -783      -534      -662 |     -737
+ONB ES 1.0 edge            1765        81     2,496     1,858     2,187 |      357
+ONB ES 1.5 mid             1765        29       462       707       622 |     -158
+GAP ES 0.5 1.0 0.5          632      -108       292       875       575 |      366
+GAP ES 0.5 1.0 1.0          628      -151      -687      -129      -402 |     -434
+ONB ES 1.0 mid             1765      -193     2,653       240     1,496 |    1,132
+ONB ES 1.25 mid            1765      -232       596     1,066     1,317 |    1,056
+GAP NQ 0.25 0.5 1.0        1102      -258       404       721       558 |      705
+GAP NQ 0.75 0.5 0.5         410      -339    -1,256     1,503       102 |      283
+ONB ES 1.25 edge           1765      -415     3,208       724     2,003 |    1,424
+GAP ES 0.5 0.5 0.5          632      -516     1,861       474     1,188 |    1,340
+GAP ES 0.75 1.0 1.0         343      -654      -234       221       -53 |     -366
+GAP ES 0.25 1.0 0.5        1198      -669     1,130     4,989     3,016 |      794
+GAP NQ 0.75 1.0 1.0         397      -672      -635       516       153 |       23
+GAP ES 0.75 1.0 0.5         347      -729    -1,176      -843    -1,042 |     -479
+GAP ES 0.75 0.5 0.5         347      -738     1,131      -957       428 |      157
+GAP ES 0.25 1.0 1.0        1194      -772     1,025       476       731 |      609
+GAP ES 0.75 0.5 1.0         343      -780      -360      -758      -552 |     -383
+ONB ES 1.5 edge            1765      -782     2,846       935     1,919 |    3,150
+GAP NQ 0.75 0.5 1.0         397      -796      -576      -463      -355 |     -493
+GAP ES 0.5 0.5 1.0          628      -940       230      -530      -125 |       -8
+GAP NQ 0.75 1.0 0.5         410    -1,052    -1,229     1,503       115 |      402
+GAP ES 0.25 0.5 1.0        1194    -1,096     1,086      -200       462 |      558
+GAP ES 0.25 0.5 0.5        1198    -1,493     2,381       925     1,701 |    3,201
+
+GAP: forwarded GAP NQ 0.25 0.5 0.5 (SEARCH $3,004); VALIDATE $575, HOLDOUT $4,069 -> alive
+
+ONB: forwarded ONB NQ 1.5 edge (SEARCH $2,151); VALIDATE $620, HOLDOUT $1,119 -> alive
+
+Plan test for GAP NQ 0.25 0.5 0.5: replace one #829 stream (S50: SEARCH $4,476, VALIDATE $13,104, HOLDOUT $19,123, JUDGED $16,370)
+  replace NQ:ASIA   : SEARCH $  6,227 | VALIDATE $ 11,692 | HOLDOUT $ 19,735 | JUDGED $ 15,953 | max cash $4,888
+  replace NQ:LONDON : SEARCH $  6,473 | VALIDATE $ 12,726 | HOLDOUT $ 21,762 | JUDGED $ 17,151 | max cash $4,887
+  replace NQ:NY     : SEARCH $  7,110 | VALIDATE $  7,815 | HOLDOUT $ 13,860 | JUDGED $ 11,120 | max cash $6,250
+  replace ES:NY     : SEARCH $  5,483 | VALIDATE $  9,298 | HOLDOUT $ 14,375 | JUDGED $ 12,120 | max cash $5,528
+  replace ES:LONDON : SEARCH $  5,099 | VALIDATE $ 13,578 | HOLDOUT $ 21,518 | JUDGED $ 17,803 | max cash $4,725
+  chosen on SEARCH: replace NQ:NY -> FAIL
+
+Plan test for ONB NQ 1.5 edge: replace one #829 stream (S50: SEARCH $4,476, VALIDATE $13,104, HOLDOUT $19,123, JUDGED $16,370)
+  replace NQ:ASIA   : SEARCH $  5,311 | VALIDATE $  7,707 | HOLDOUT $ 15,417 | JUDGED $ 12,433 | max cash $6,290
+  replace NQ:LONDON : SEARCH $  5,602 | VALIDATE $  7,688 | HOLDOUT $ 15,339 | JUDGED $ 12,068 | max cash $4,006
+  replace NQ:NY     : SEARCH $  5,577 | VALIDATE $  5,960 | HOLDOUT $ 12,032 | JUDGED $  9,278 | max cash $4,968
+  replace ES:NY     : SEARCH $  4,445 | VALIDATE $  6,659 | HOLDOUT $  6,208 | JUDGED $  7,425 | max cash $4,406
+  replace ES:LONDON : SEARCH $  4,955 | VALIDATE $  9,350 | HOLDOUT $ 17,677 | JUDGED $ 14,389 | max cash $4,966
+  chosen on SEARCH: replace NQ:LONDON -> FAIL
+
+#886 VERDICT: FAIL

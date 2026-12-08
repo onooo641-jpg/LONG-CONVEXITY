@@ -51,3 +51,24 @@ A pass is a forward-logged variant, not a live change.
 - Selection uses SEARCH only.
 
 `uv run python -m scripts.new_signals_886_20261208 | tee docs/jx_runs/new_signals_886_20261208.txt`. Re-run once, identical.
+
+## Result (2026-12-08; `docs/jx_runs/new_signals_886_20261208.txt`, re-run identical)
+**FAIL by the registered rule.**
+
+**Forwarded on SEARCH:**
+- GAP NQ 0.25/0.5/0.5 (fade gaps ≥ 0.25%, target half the gap, stop half the gap): one Lucid account $3,004 / $575 /
+  $4,069 / $2,284.
+- ONB NQ 1.5 edge: $2,151 / $620 / $1,119 / $875.
+
+**Plan test:** SEARCH chose the replacement slot.
+- GAP replaced NQ NY: VALIDATE $7,815, HOLDOUT $13,860. FAIL.
+- ONB replaced NQ LONDON: FAIL.
+
+**Observation (data-selected, NOT a pass):**
+- GAP NQ in place of **ES LONDON** beats S50 in every window: SEARCH $5,099, VALIDATE $13,578, HOLDOUT $21,518,
+  JUDGED $17,803 (+$1.4K/yr), cash $4.7K.
+- The registered rule did not pick that slot, and the slot was seen after VALIDATE/HOLDOUT.
+- The only honest next step is a forward paper log of GAP NQ 0.25/0.5/0.5 beside ES LONDON. No live change.
+
+Single-account Topstep figures (information) are all below the $5K/yr bar.
+- **Forward paper log:** `gap_nq_886` was added to forward_822 (bridge/signals.py GAP) on 2026-12-08, logged at $900 like the other own models.
