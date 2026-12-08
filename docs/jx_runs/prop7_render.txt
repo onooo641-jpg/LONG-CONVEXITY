@@ -1,46 +1,320 @@
-e2taccess https://help.earn2trade.com/en/collections/19822082-earn2trade-access: 200, text 571
-e2taccess https://help.earn2trade.com/en/collections/4640989-trading-rules: 200, text 952
-e2taccess https://help.earn2trade.com/en/collections/15877353-start-here-programs: 200, text 979
-e2taccess https://www.earn2trade.com/access: 200, text 17207
-e2taccess https://www.earn2trade.com/pricing: 200, text 1256
-e2taccess https://help.earn2trade.com/en/: 200, text 1241
-e2taccess https://help.earn2trade.com/en/articles/18682229-what-is-earn2trade-access: 200, text 1919
-e2taccess https://help.earn2trade.com/en/articles/18682339-what-are-access-evaluation-rules: 200, text 1508
-e2taccess https://help.earn2trade.com/en/articles/18682478-how-does-drawdown-work-on-an-access-livesim-account: 200, text 2510
-e2taccess https://help.earn2trade.com/en/articles/18682865-what-happens-when-i-complete-my-access-evaluation: 200, text 3607
-e2taccess https://help.earn2trade.com/en/articles/18683226-how-do-livesim-withdrawals-work-in-access: 200, text 3500
-e2taccess https://help.earn2trade.com/en/articles/12034590-am-i-allowed-to-copy-trades-across-multiple-accounts: 200, text 2394
-e2taccess https://help.earn2trade.com/en/articles/17779875-how-many-contracts-can-i-trade-on-my-evaluation-or-livesim-live-account: 200, text 1630
-e2taccess https://help.earn2trade.com/en/articles/3224526-are-there-any-restrictions-on-when-i-can-trade-in-my-evaluation-account: 200, text 2078
-e2taccess https://help.earn2trade.com/en/articles/3292356-what-is-a-trailing-drawdown: 200, text 1922
-e2taccess https://help.earn2trade.com/en/articles/3320460-what-assets-can-i-trade: 200, text 2335
-e2taccess https://help.earn2trade.com/en/articles/3395926-how-is-my-daily-loss-calculated: 200, text 3363
-e2taccess https://help.earn2trade.com/en/articles/3849975-what-is-the-maintain-consistency-rule: 200, text 3754
-e2taccess https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work: 200, text 3245
-e2taccess https://help.earn2trade.com/en/articles/5922873-what-is-the-progression-ladder-on-the-trader-career-path: 200, text 2458
-e2taccess https://help.earn2trade.com/en/articles/5941958-what-are-the-evaluation-rules: 200, text 2328
-e2taccess https://help.earn2trade.com/en/articles/8117088-drawdown-types: 200, text 2147
-e2taccess https://help.earn2trade.com/en/articles/8129235-what-is-a-fixed-drawdown: 200, text 1973
-e2taccess https://help.earn2trade.com/en/articles/9286647-prohibited-conduct-in-earn2trade-evaluations-and-in-the-livesim-live-trading-environment: 200, text 3622
-e2taccess https://help.earn2trade.com/en/collections/16644435-drawdown-rules: 200, text 476
-e2taccess https://help.earn2trade.com/en/articles/16295753-earn2trade-eligibility-requirements: 200, text 1649
-e2taccess https://help.earn2trade.com/en/articles/5374680-differences-between-trader-career-path-gauntlet-mini-earn2trade-access-and-livesim-live-accounts: 200, text 3334
-e2taccess https://help.earn2trade.com/en/articles/5660666-can-i-have-multiple-trader-career-path-gauntlet-mini-and-live-livesim-accounts: 200, text 2555
-e2taccess https://help.earn2trade.com/en/articles/6863807-what-is-the-difference-between-tcp25-tcp50-and-tcp100-and-the-tcp-growth-plan: 200, text 2471
-e2taccess https://help.earn2trade.com/en/articles/9464833-can-i-take-a-break-from-my-evaluation-or-funded-trading-account: 200, text 2200
-e2taccess https://help.earn2trade.com/en/articles/11183609-reset-pricing-for-earn2trade-accounts: 200, text 2905
-e2taccess https://www.earn2trade.com/customer-support-policy: 200, text 7432
-e2taccess https://www.earn2trade.com/privacy-policy: 200, text 3601
-e2taccess https://www.earn2trade.com/terms-and-conditions: 200, text 49932
-e2taccess https://help.earn2trade.com/en/collections/902285-billing-pricing-resets: 200, text 710
-e2taccess https://help.earn2trade.com/en/collections/902290-futures-trading-basics-education: 200, text 557
-e2taccess https://help.earn2trade.com/en/collections/902300-about-earn2trade-legal: 200, text 371
-e2taccess https://help.earn2trade.com/en/collections/902307-platforms-data-feeds-setup: 200, text 1469
-e2taccess https://help.earn2trade.com/en/collections/902361-funding-withdrawals: 200, text 770
-e2taccess https://help.earn2trade.com/en/articles/16295637-what-is-earn2trade: 200, text 3039
-e2taccess https://help.earn2trade.com/en/articles/2159050-what-is-the-cost-of-your-packages: 200, text 2516
-e2taccess https://help.earn2trade.com/en/articles/2280137-what-is-the-fee-structure-on-the-live-or-livesim-accounts: 200, text 2596
-e2taccess https://help.earn2trade.com/en/articles/1585409-which-proprietary-trading-firm-will-contact-me-after-i-pass-my-evaluation: 200, text 1800
-e2taccess https://help.earn2trade.com/en/articles/6877364-what-happens-when-i-complete-my-evaluation: 200, text 4163
-e2taccess https://help.earn2trade.com/en/articles/12036369-how-do-i-request-a-withdrawal: 200, text 1497
-wrote prop7_render_e2taccess.json.gz: 45 pages
+taurus https://taurusarena.com/: 200, text 9376
+taurus https://taurusarena.com/plans: 200, text 9376
+taurus https://taurusarena.com/faq: 404, text 75
+taurus https://help.taurusarena.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.taurusarena.com/
+Call log:
+  - navigating to "https://help.taurusarena.com/", waiting until "networkidle"
+, text 0
+taurus https://dashboard.taurusarena.com/Identity/Account/Login?ReturnUrl=%2F: 200, text 101
+taurus https://support.taurusarena.com/help: 200, text 1993
+taurus https://support.taurusarena.com/support: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://support.taurusarena.com/support", waiting until "networkidle"
+, text 0
+taurus https://taurusarena.com/en/faq/: 200, text 2052
+taurus https://taurusarena.com/en/terms/: 200, text 5849
+taurus https://dashboard.taurusarena.com/Identity/Account/ForgotPassword: 200, text 146
+taurus https://dashboard.taurusarena.com/Identity/Account/Register?returnUrl=%2F: 200, text 2630
+taurus https://support.taurusarena.com/help/category/affiliate: 200, text 1703
+taurus https://support.taurusarena.com/help/category/eligibility-compliance: 200, text 2082
+taurus https://support.taurusarena.com/help/category/evaluations-accounts: 200, text 1836
+taurus https://support.taurusarena.com/help/category/fees-add-ons: 200, text 1239
+taurus https://support.taurusarena.com/help/category/getting-started: 200, text 1581
+taurus https://support.taurusarena.com/help/category/markets-data: 200, text 1636
+taurus https://support.taurusarena.com/help/category/payout: 200, text 2680
+taurus https://support.taurusarena.com/help/category/platform-technical: 200, text 2345
+taurus https://support.taurusarena.com/help/category/trading-rules: 200, text 3179
+taurus https://support.taurusarena.com/help/consistency-rule-2: 200, text 4440
+taurus https://support.taurusarena.com/help/es: 200, text 2315
+taurus https://support.taurusarena.com/help/fr: 200, text 2389
+taurus https://support.taurusarena.com/help/what-is-taurus-2: 200, text 6218
+taurus https://support.taurusarena.com/help/what-payout-methods-are-available-2: 200, text 2018
+taurus https://support.taurusarena.com/help/what-trading-platform-does-taurus-use-2: 200, text 1738
+taurus https://support.taurusarena.com/help/which-trading-practices-are-prohibited: 200, text 1697
+taurus https://support.taurusarena.com/legal: 200, text 571
+taurus https://support.taurusarena.com/support/requests: 200, text 251
+taurus https://dashboard.taurusarena.com/Identity/Account/Login: 200, text 101
+taurus https://support.taurusarena.com/help/how-are-affiliate-commissions-tracked-2: 200, text 738
+taurus https://support.taurusarena.com/help/how-do-i-become-a-taurus-affiliate: 200, text 1818
+taurus https://support.taurusarena.com/help/how-does-the-taurus-affiliate-program-work-2: 200, text 2370
+taurus https://support.taurusarena.com/help/how-to-request-your-affiliate-commissions-2: 200, text 790
+taurus https://support.taurusarena.com/help/is-there-a-limit-to-how-many-sub-affiliates-i-can-have-2: 200, text 636
+taurus https://support.taurusarena.com/help/what-is-a-sub-affiliate: 200, text 1290
+taurus https://support.taurusarena.com/help/what-is-the-minimum-requirement-to-receive-sub-affiliate-commissions-2: 200, text 762
+taurus https://support.taurusarena.com/help/are-there-any-restrictions-on-ip-addresses: 200, text 934
+taurus https://support.taurusarena.com/help/are-there-limits-on-the-number-of-accounts-per-residential-address: 200, text 1481
+taurus https://support.taurusarena.com/help/are-vps-proxy-and-ip-masking-allowed: 200, text 922
+taurus https://support.taurusarena.com/help/can-i-register-with-multiple-email-addresses-2: 200, text 1793
+taurus https://support.taurusarena.com/help/can-someone-else-trade-my-evaluation-account: 200, text 1332
+taurus https://support.taurusarena.com/help/is-group-trading-allowed-2: 200, text 5170
+taurus https://support.taurusarena.com/help/what-if-i-am-a-citizen-of-a-restricted-country-but-reside-elsewhere-2: 200, text 1180
+taurus https://support.taurusarena.com/help/which-countries-are-restricted-from-using-taurus-2: 200, text 2432
+phoenix https://phoenixtraderfunding.com/: 200, text 14119
+phoenix https://www.phoenixtraderfunding.com/: 200, text 14119
+phoenix https://phoenixtraderfunding.com/faq: 200, text 4114
+phoenix https://phoenixtraderfunding.com/billing-terms: 200, text 8840
+phoenix https://phoenixtraderfunding.com/cfd-futures: 200, text 5093
+phoenix https://phoenixtraderfunding.com/classic-accounts: 200, text 8769
+phoenix https://phoenixtraderfunding.com/daily-accounts: 200, text 12712
+phoenix https://phoenixtraderfunding.com/evaluations: 200, text 6762
+phoenix https://phoenixtraderfunding.com/faq/detail/2/41: 200, text 6089
+phoenix https://phoenixtraderfunding.com/merit-accounts: 200, text 10554
+phoenix https://phoenixtraderfunding.com/privacy-policy: 200, text 9980
+phoenix https://phoenixtraderfunding.com/spark-accounts: 200, text 8366
+phoenix https://phoenixtraderfunding.com/terms: 200, text 13660
+phoenix https://www.phoenixtraderfunding.com/billing-terms: 200, text 8840
+phoenix https://www.phoenixtraderfunding.com/cfd-futures: 200, text 5093
+phoenix https://www.phoenixtraderfunding.com/classic-accounts: 200, text 8769
+phoenix https://www.phoenixtraderfunding.com/daily-accounts: 200, text 12712
+phoenix https://www.phoenixtraderfunding.com/evaluations: 200, text 6762
+phoenix https://www.phoenixtraderfunding.com/faq: 200, text 4114
+phoenix https://www.phoenixtraderfunding.com/faq/detail/2/41: 200, text 6089
+phoenix https://www.phoenixtraderfunding.com/merit-accounts: 200, text 10554
+phoenix https://www.phoenixtraderfunding.com/privacy-policy: 200, text 9980
+phoenix https://www.phoenixtraderfunding.com/spark-accounts: 200, text 8366
+phoenix https://www.phoenixtraderfunding.com/terms: 200, text 13660
+phoenix https://phoenixtraderfunding.com/faq/1: 200, text 4796
+phoenix https://phoenixtraderfunding.com/faq/16: 200, text 4373
+phoenix https://phoenixtraderfunding.com/faq/17: 200, text 4197
+phoenix https://phoenixtraderfunding.com/faq/2: 200, text 5020
+phoenix https://phoenixtraderfunding.com/faq/21: 200, text 4534
+phoenix https://phoenixtraderfunding.com/faq/24: 200, text 4167
+phoenix https://phoenixtraderfunding.com/faq/25: 200, text 4199
+phoenix https://phoenixtraderfunding.com/faq/26: 200, text 4379
+phoenix https://phoenixtraderfunding.com/faq/27: 200, text 4168
+phoenix https://phoenixtraderfunding.com/faq/3: 200, text 4306
+phoenix https://phoenixtraderfunding.com/faq/5: 200, text 4218
+phoenix https://phoenixtraderfunding.com/faq/detail/1/74: 200, text 4870
+phoenix https://phoenixtraderfunding.com/faq/detail/1/37: 200, text 7064
+phoenix https://phoenixtraderfunding.com/faq/detail/17/135: 200, text 5630
+phoenix https://phoenixtraderfunding.com/faq/detail/classic-accounts/classic-accounts-payout-rules: 200, text 6374
+phoenix https://phoenixtraderfunding.com/faq/detail/2/43: 200, text 7291
+phoenix https://phoenixtraderfunding.com/faq/detail/2/45: 200, text 5763
+phoenix https://phoenixtraderfunding.com/faq/detail/2/47: 200, text 4732
+phoenix https://phoenixtraderfunding.com/faq/detail/25/141: 200, text 7184
+phoenix https://phoenixtraderfunding.com/faq/detail/25/142: 200, text 5530
+phoenix https://www.phoenixtraderfunding.com/faq/detail/1/37: 200, text 7064
+hyperticks https://hyperticks.com/: 200, text 11239
+hyperticks https://www.hyperticks.com/: 200, text 11239
+hyperticks https://intercom.help/HyperTicks/en/: 200, text 805
+hyperticks https://hyperticks.com/futures: 200, text 11239
+hyperticks https://intercom.help/HyperTicks/en/articles/16988683-beginner-standard-evaluation-account: 200, text 7748
+hyperticks https://www.hyperticks.com/futures: 200, text 11239
+hyperticks https://intercom.help/HyperTicks/en/articles/11808283-what-is-hyperticks: 200, text 1375
+hyperticks https://intercom.help/HyperTicks/en/articles/11808285-why-choose-hyperticks: 200, text 2632
+hyperticks https://intercom.help/HyperTicks/en/articles/11808291-how-do-you-get-started-with-hyperticks: 200, text 976
+hyperticks https://intercom.help/HyperTicks/en/collections/14071657-introduction: 200, text 973
+hyperticks https://intercom.help/HyperTicks/en/collections/14071766-general-futures-faq: 200, text 2441
+hyperticks https://intercom.help/HyperTicks/en/collections/14074700-payout-policy-guidelines: 200, text 877
+hyperticks https://intercom.help/HyperTicks/en/collections/14074763-trading-rules-violations: 200, text 1786
+hyperticks https://intercom.help/HyperTicks/en/collections/14074808-trading-platforms: 200, text 1350
+hyperticks https://intercom.help/HyperTicks/en/collections/17223238-instant-pro: 200, text 267
+hyperticks https://intercom.help/HyperTicks/en/collections/17223245-beginner-accounts-evaluation-program: 200, text 345
+hyperticks https://intercom.help/HyperTicks/en/collections/19673702-hyper-account: 200, text 710
+hyperticks https://intercom.help/HyperTicks/en/collections/19692742-instant-flex-account: 200, text 268
+hyperticks https://intercom.help/HyperTicks/en/articles/12046045-what-is-ongoing-aml-monitoring-at-hyperticks: 200, text 1567
+hyperticks https://intercom.help/HyperTicks/en/articles/12046069-which-futures-instruments-can-i-trade-on-hyperticks: 200, text 6079
+hyperticks https://intercom.help/HyperTicks/en/articles/11808298-is-there-a-time-limit-to-complete-the-evaluation-challenge: 200, text 1153
+hyperticks https://intercom.help/HyperTicks/en/articles/11808301-which-trading-platforms-are-supported-by-hyperticks: 200, text 1572
+hyperticks https://intercom.help/HyperTicks/en/articles/11808320-when-should-i-complete-kyc-at-hyperticks: 200, text 1028
+hyperticks https://intercom.help/HyperTicks/en/articles/11808321-can-i-trade-with-hyperticks-while-trading-with-another-firm: 200, text 1103
+hyperticks https://intercom.help/HyperTicks/en/articles/11808331-what-is-the-maximum-number-of-accounts-i-can-hold-at-hyperticks: 200, text 2911
+hyperticks https://intercom.help/HyperTicks/en/articles/11808332-what-is-a-trading-day-at-hyperticks: 200, text 742
+hyperticks https://intercom.help/HyperTicks/en/articles/11808333-how-does-the-end-of-day-eod-drawdown-work-at-hyperticks: 200, text 2774
+hyperticks https://intercom.help/HyperTicks/en/articles/11808336-what-is-the-consistency-rule-at-hyperticks: 200, text 2361
+hyperticks https://intercom.help/HyperTicks/en/articles/11808346-what-are-the-trading-hours-at-hyperticks: 200, text 874
+hyperticks https://intercom.help/HyperTicks/en/articles/11808348-who-is-allowed-to-trade-a-hyperticks-account: 200, text 2021
+hyperticks https://intercom.help/HyperTicks/en/articles/12046111-are-there-any-restricted-countries-at-hyperticks: 200, text 2122
+hyperticks https://intercom.help/HyperTicks/en/articles/12046264-when-am-i-allowed-to-trade-on-hyperticks: 200, text 2266
+hyperticks https://intercom.help/HyperTicks/en/articles/12442222-how-do-giveaway-accounts-work-at-hyperticks: 200, text 1238
+hyperticks https://intercom.help/HyperTicks/en/articles/17460044-giveaway-winners-which-trading-platform-can-i-use: 200, text 1576
+hyperticks https://intercom.help/HyperTicks/en/articles/18482044-rewards-payouts-free-account-milestones: 200, text 1250
+hyperticks https://intercom.help/HyperTicks/en/articles/11808787-when-are-payouts-processed-at-hyperticks: 200, text 1480
+hyperticks https://intercom.help/HyperTicks/en/articles/11808809-what-is-the-minimum-payout-amount-at-hyperticks: 200, text 870
+hyperticks https://intercom.help/HyperTicks/en/articles/11808925-what-payout-methods-are-accepted-at-hyperticks: 200, text 948
+hyperticks https://intercom.help/HyperTicks/en/articles/16991656-instant-pro: 200, text 3690
+hyperticks https://intercom.help/HyperTicks/en/articles/16991659-beginner-accounts: 200, text 4575
+hyperticks https://intercom.help/HyperTicks/en/articles/16991660-instant-flex-payout-policy: 200, text 3273
+hyperticks https://intercom.help/HyperTicks/en/articles/16991663-hyper-accounts-discontinued: 200, text 2533
+hyperticks https://intercom.help/HyperTicks/en/articles/11808991-what-is-the-microscalping-policy-at-hyperticks: 200, text 2821
+hyperticks https://intercom.help/HyperTicks/en/articles/11808993-automated-trading-third-party-tools: 200, text 1870
+hyperticks https://intercom.help/HyperTicks/en/articles/11808995-order-management-ethical-trading-conduct: 200, text 5538
+futureify https://futureify.com/: 200, text 8691
+futureify https://www.futureify.com/: 200, text 8691
+futureify https://help.futureify.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.futureify.com/
+Call log:
+  - navigating to "https://help.futureify.com/", waiting until "networkidle"
+, text 0
+futureify https://futureify.com/faqs/: 200, text 3176
+futureify https://futureify.com/privacy-policy/: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://futureify.com/privacy-policy/", waiting until "networkidle"
+, text 0
+futureify https://futureify.com/terms-and-conditions/: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://futureify.com/terms-and-conditions/", waiting until "networkidle"
+, text 0
+futureify https://futureify.com/faqs/billing/: 200, text 2070
+futureify https://futureify.com/faqs/billing/can-i-use-someone-elses-card-to-make-a-purchase/: 200, text 2568
+futureify https://futureify.com/faqs/billing/how-does-the-account-reset-option-work/: 200, text 3556
+futureify https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/: 200, text 3468
+futureify https://futureify.com/faqs/billing/what-payment-methods-are-available/: 200, text 2432
+futureify https://futureify.com/faqs/direct-plan/: 200, text 1902
+futureify https://futureify.com/faqs/direct-plan/direct-plan-overview/: 200, text 5121
+futureify https://futureify.com/faqs/direct-plan/direct-plan-payout-policy/: 200, text 4104
+futureify https://futureify.com/faqs/flex-plan/: 200, text 1894
+futureify https://futureify.com/faqs/flex-plan/flex-plan-overview/: 200, text 5591
+futureify https://futureify.com/faqs/flex-plan/flex-plan-payout-policy/: 200, text 4628
+futureify https://futureify.com/faqs/general-rules/: 200, text 2293
+futureify https://futureify.com/faqs/general-rules/how-do-futureify-add-ons-work/: 200, text 3477
+futureify https://futureify.com/faqs/general-rules/prohibited-countries-and-restrictions/: 200, text 3404
+futureify https://futureify.com/faqs/general-rules/what-are-futureify-consistency-rules/: 200, text 4683
+futureify https://futureify.com/faqs/general-rules/what-is-futureify-price-limit-trading-policy/: 200, text 5207
+futureify https://futureify.com/faqs/getting-started/: 200, text 2126
+futureify https://futureify.com/faqs/getting-started/how-to-complete-kyc-verification/: 200, text 5010
+futureify https://futureify.com/faqs/getting-started/introduction-to-futureify/: 200, text 3556
+futureify https://futureify.com/faqs/getting-started/what-trading-plans-does-futureify-offer/: 200, text 4307
+futureify https://futureify.com/faqs/path-to-live/: 200, text 1909
+futureify https://futureify.com/faqs/path-to-live/futureify-live-trading-program/: 200, text 13072
+futureify https://futureify.com/faqs/trading-platforms/: 200, text 2123
+futureify https://futureify.com/faqs/trading-platforms/how-to-log-in-to-tradovate/: 200, text 3823
+futureify https://futureify.com/faqs/trading-platforms/how-to-reset-your-trading-account-password/: 200, text 2475
+futureify https://futureify.com/faqs/trading-platforms/what-is-the-difference-between-level-1-and-level-2-data/: 200, text 3057
+futureify https://futureify.com/pt-br/faqs/: 200, text 3578
+futureify https://futureify.com/es/faqs/facturacion/: 200, text 2422
+futureify https://futureify.com/faqs/billing/what-is-futureify-refund-and-cancellation-policy/: 200, text 3436
+futureify https://futureify.com/pt-br/faqs/faturamento/: 200, text 2283
+futureify https://futureify.com/es/faqs/facturacion/puedo-usar-la-tarjeta-de-otra-persona-para-hacer-una-compra/: 200, text 3007
+futureify https://futureify.com/pt-br/faqs/faturamento/posso-usar-o-cartao-de-outra-pessoa-para-fazer-uma-compra/: 200, text 2818
+futureify https://futureify.com/es/faqs/facturacion/como-funciona-la-opcion-de-reinicio-de-cuenta/: 200, text 3967
+futureify https://futureify.com/pt-br/faqs/faturamento/como-funciona-a-opcao-de-reset-de-conta/: 200, text 3763
+futureify https://futureify.com/es/faqs/facturacion/cual-es-la-estructura-de-pago-de-las-cuentas-de-futureify/: 200, text 3970
+futureify https://futureify.com/pt-br/faqs/faturamento/qual-e-a-estrutura-de-pagamento-das-contas-da-futureify/: 200, text 3757
+futureify https://futureify.com/es/faqs/facturacion/que-metodos-de-pago-estan-disponibles/: 200, text 2815
+futureify https://futureify.com/pt-br/faqs/faturamento/quais-metodos-de-pagamento-estao-disponiveis/: 200, text 2698
+futureify https://futureify.com/es/faqs/plan-direct/: 200, text 2214
+propshop https://propshoptrader.com/: 200, text 12414
+propshop https://www.propshoptrader.com/: 200, text 12414
+propshop https://help.propshoptrader.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.propshoptrader.com/
+Call log:
+  - navigating to "https://help.propshoptrader.com/", waiting until "networkidle"
+, text 0
+propshop https://propshoptrader.com/help: 200, text 9035
+propshop https://propshoptrader.com/help?market=Futures: 200, text 5594
+propshop https://propshoptrader.com/legal: 200, text 5520
+propshop https://propshoptrader.com/platforms: 200, text 5905
+propshop https://propshoptraderdashboard.propaccount.com/en/challenges: 200, text 2419
+propshop https://propshoptrader.com/help?market=All: 200, text 9035
+nextprop https://nextproptrader.com/: 200, text 21907
+nextprop https://www.nextproptrader.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.nextproptrader.com/
+Call log:
+  - navigating to "https://www.nextproptrader.com/", waiting until "networkidle"
+, text 0
+nextprop https://nextproptrader.com/faq: 200, text 1629
+nextprop https://nextproptrader.com/en/faq: 200, text 1629
+nextprop https://nextproptrader.com/en/privacy-policy: 200, text 8172
+nextprop https://nextproptrader.com/en/terms-of-service: 200, text 9906
+nextprop https://nextproptrader.com/privacy-policy: 200, text 8172
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-account: 200, text 1034
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-affiliate: 200, text 1016
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-company: 200, text 803
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-evaluation: 200, text 1376
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-funded: 200, text 1527
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-kyc: 200, text 839
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-lifecycle: 200, text 1125
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-payments: 200, text 818
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-payouts: 200, text 1063
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-platforms: 200, text 1058
+nextprop https://nextproptrader.com/en/faq?category=npt-kb-trading: 200, text 1301
+nextprop https://nextproptrader.com/en/faq/282537e4-12db-5230-bb31-d7a695cfff58?category=npt-kb-account: 200, text 1060
+nextprop https://nextproptrader.com/en/faq/5b4596f5-23d2-5dd1-b327-d4200a7cfa05?category=npt-kb-account: 200, text 1018
+nextprop https://nextproptrader.com/en/faq/918a87f5-081c-5fa0-8698-7ae18bd2b26b?category=npt-kb-account: 200, text 1012
+nextprop https://nextproptrader.com/en/faq/948eaa97-d3b1-5276-9980-f68633c292a3?category=npt-kb-account: 200, text 1039
+nextprop https://nextproptrader.com/en/faq/a9c4350a-9455-5ba6-a3c5-7fb10a195e14?category=npt-kb-account: 200, text 979
+nextprop https://nextproptrader.com/en/faq/af0c9f65-52bc-54f3-86ab-460baa7df9b0?category=npt-kb-account: 200, text 988
+nextprop https://nextproptrader.com/en/faq/c5c42988-3082-529e-9444-24bba21781f8?category=npt-kb-account: 200, text 1050
+nextprop https://nextproptrader.com/en/faq/ec0f42ff-8148-5ab3-a06b-c35153a3fc97?category=npt-kb-account: 200, text 1015
+nextprop https://nextproptrader.com/en/faq/f8283aac-3f8a-5f00-8502-a56ee6138bad?category=npt-kb-account: 200, text 1043
+nextprop https://nextproptrader.com/en/faq/12b333e6-e04f-5744-bcf9-27b5f8a734c1?category=npt-kb-affiliate: 200, text 986
+nextprop https://nextproptrader.com/en/faq/22a070ea-22a7-581b-aa4c-e8d93865a661?category=npt-kb-affiliate: 200, text 1007
+nextprop https://nextproptrader.com/en/faq/2c5e859d-0187-5ab2-8442-c558926c80b0?category=npt-kb-affiliate: 200, text 982
+nextprop https://nextproptrader.com/en/faq/ab048928-ad38-5296-93a5-6e44dd14d477?category=npt-kb-affiliate: 200, text 1012
+nextprop https://nextproptrader.com/en/faq/adbeba94-c392-563e-be2d-1ee15bbaca77?category=npt-kb-affiliate: 200, text 966
+nextprop https://nextproptrader.com/en/faq/c3953c65-5ef6-5751-8705-3242b87b38ca?category=npt-kb-affiliate: 200, text 1008
+nextprop https://nextproptrader.com/en/faq/d8376718-4730-53bd-ae4e-649d20c3391f?category=npt-kb-affiliate: 200, text 1039
+nextprop https://nextproptrader.com/en/faq/d994b01a-5a90-51d4-a693-ceddd5663c93?category=npt-kb-affiliate: 200, text 1008
+nextprop https://nextproptrader.com/en/faq/f4ccaaf8-3213-5e59-afd4-a954b0cd6be9?category=npt-kb-affiliate: 200, text 1650
+nextprop https://nextproptrader.com/en/faq/0b0617db-d525-59f6-ab3d-deee7b2d754b?category=npt-kb-company: 200, text 1026
+nextprop https://nextproptrader.com/en/faq/316a2ad9-0045-57e9-a9d0-213ccd131824?category=npt-kb-company: 200, text 1028
+nextprop https://nextproptrader.com/en/faq/5a5bbd64-7575-560d-98c1-74319c117242?category=npt-kb-company: 200, text 910
+nextprop https://nextproptrader.com/en/faq/a7c0d157-f08f-5191-a654-843d0d4e8264?category=npt-kb-company: 200, text 926
+nextprop https://nextproptrader.com/en/faq/e446fecb-1768-5561-bef2-3142a864a33c?category=npt-kb-company: 200, text 997
+nextprop https://nextproptrader.com/en/faq/f20ba9af-cd57-56f1-973a-e834b97f25b4?category=npt-kb-company: 200, text 949
+nextprop https://nextproptrader.com/en/faq/19291df9-443c-5312-b64b-5340eef56979?category=npt-kb-evaluation: 200, text 894
+nextprop https://nextproptrader.com/en/faq/2cbd1805-ba80-5dbc-91ed-c63313031b0d?category=npt-kb-evaluation: 200, text 962
+nextprop https://nextproptrader.com/en/faq/3c278d31-afde-5903-b50b-b274312fbc08?category=npt-kb-evaluation: 200, text 971
+halcyon https://halcyontraderfunding.com/: 200, text 8266
+halcyon https://www.halcyontraderfunding.com/: 200, text 8278
+halcyon https://halcyontraderfunding.com/faq: 200, text 1421
+halcyon https://halcyontraderfunding.com/anti-fraud-policy: 200, text 7418
+halcyon https://halcyontraderfunding.com/anti-money-laundering-policy: 200, text 13821
+halcyon https://halcyontraderfunding.com/billing-and-refund-policy: 200, text 9140
+halcyon https://halcyontraderfunding.com/no-chargeback-policy: 200, text 8442
+halcyon https://halcyontraderfunding.com/privacy-policy: 200, text 31609
+halcyon https://halcyontraderfunding.com/support: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://halcyontraderfunding.com/support", waiting until "networkidle"
+, text 0
+halcyon https://halcyontraderfunding.com/terms-and-conditions: 200, text 31691
+halcyon https://halcyontraderfunding.kb.help/account-fees-accepted-payment-types-and-rewards/: 200, text 272
+halcyon https://halcyontraderfunding.kb.help/halcyon-dynamic-accounts-full-guide/: 200, text 2994
+halcyon https://halcyontraderfunding.kb.help/halcyon-dynamic-reward-account-rewards-guide/: 200, text 5643
+halcyon https://halcyontraderfunding.kb.help/halcyon-lite-accounts/: 200, text 1983
+halcyon https://halcyontraderfunding.kb.help/halcyon-lite-reward-account-rewards-guide/: 200, text 4888
+halcyon https://halcyontraderfunding.kb.help/halcyon-live-brokerage-accounts/: 200, text 457
+halcyon https://halcyontraderfunding.kb.help/halcyon-prime-accounts/: 200, text 3007
+halcyon https://halcyontraderfunding.kb.help/halcyon-prime-reward-account-rewards-guide/: 200, text 5297
+halcyon https://halcyontraderfunding.kb.help/halcyon-trader-funding-transition-to-live-brokerage-account-trading/: 200, text 5215
+halcyon https://halcyontraderfunding.kb.help/how-is-halcyon-trader-funding-helping-traders/: 200, text 1681
+halcyon https://halcyontraderfunding.kb.help/how-to-reset-a-failed-account/: 200, text 1253
+halcyon https://halcyontraderfunding.kb.help/rules/: 200, text 276
+halcyon https://halcyontraderfunding.kb.help/simple-and-easy-moving-to-a-live-brokerage-account/: 200, text 3396
+halcyon https://halcyontraderfunding.kb.help/simple-and-easy-moving-to-the-trader-live-training-program-faq/: 200, text 3340
+halcyon https://halcyontraderfunding.kb.help/simulated-trading-account-fees/: 200, text 2792
+halcyon https://halcyontraderfunding.kb.help/trading-platforms-data-connections-and-how-to-start-trading/: 200, text 353
+halcyon https://halcyontraderfunding.kb.help/trading-rules-risk-guidelines/: 200, text 5490
+halcyon https://halcyontraderfunding.kb.help/volumetrica-trading-platform-and-dxfeed-data-connection/: 200, text 4418
+halcyon https://halcyontraderfunding.kb.help/what-is-a-simulated-trading-account/: 200, text 2453
+halcyon https://halcyontraderfunding.kb.help/live-brokerage-account-rewards-benefits-policy/: 200, text 3218
+halcyon https://halcyontraderfunding.kb.help/what-to-do-if-you-dont-succeed-in-your-live-account/: 200, text 3592
+halcyon https://halcyontraderfunding.kb.help/billing-refund-policy/: 200, text 2887
+halcyon https://halcyontraderfunding.kb.help/chargeback-policy/: 200, text 2403
+halcyon https://halcyontraderfunding.kb.help/contract-selection/: 200, text 2152
+bulenox https://bulenox.com/: 200, text 5414
+bulenox https://bulenox.com/help/: 403, text 148
+bulenox https://bulenox.com/faq: 200, text 2682
+bulenox https://bulenox.com/accounts-pricing: 200, text 4473
+bulenox https://bulenox.com/accounts-pricing?risk=eod: 200, text 4414
+bulenox https://bulenox.com/accounts-pricing?risk=trailing: 200, text 4392
+bulenox https://bulenox.com/help-center: 200, text 2273
+bulenox https://bulenox.com/legal/Privacy_Policy.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://bulenox.com/legal/Privacy_Policy.pdf", waiting until "networkidle"
+, text 0
+bulenox https://bulenox.com/legal/Risk_Disclosure.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://bulenox.com/legal/Risk_Disclosure.pdf", waiting until "networkidle"
+, text 0
+bulenox https://bulenox.com/legal/Terms_of_Use.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://bulenox.com/legal/Terms_of_Use.pdf", waiting until "networkidle"
+, text 0
+bulenox https://bulenox.com/legal/Bulenox-Rates.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://bulenox.com/legal/Bulenox-Rates.pdf", waiting until "networkidle"
+, text 0
+bulenox https://bulenox.com/help-center/general: 200, text 2273
+blusky https://bluskytrading.com/: 200, text 7225
+blusky https://www.bluskytrading.com/: 200, text 7225
+blusky https://help.bluskytrading.com/: 200, text 7225
+wrote prop7_render_taurus_phoenix_hyperticks_futureify_propshop_nextprop_halcyon_bulenox_blusky.json.gz: 283 pages
