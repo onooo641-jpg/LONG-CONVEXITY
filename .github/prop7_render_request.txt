@@ -1,2 +1,2 @@
-# #878 prop search 7 2026-12-08T04:14:40Z
-firm:ticktick firm:oneup firm:uprofit firm:tradersyard firm:earn2trade firm:aquafutures firm:saviusllc firm:tradovateprop pause:3
+# #878 addendum A 2026-12-08T04:52:44Z
+firm:ticktick firm:emergeprofit firm:lifeup firm:tx3 wait:dom pause:3

@@ -64,3 +64,12 @@ A pass is information only. It is added to the plan only when it beats the margi
 - Firm rules are read from today's pages.
 - The book uses only signals known at each bar (#829 replay).
 - No firm is selected by its backtest result before the Stage 0 and gate checks.
+
+## Addendum A (2026-12-08, written before reading these firms' pages)
+- **Tradovate Prop directory** (29 firms listed) has three firms with no verdict in the repo: **EmergeProfit**
+  (emergeprofit.com), **LifeUpTrading** (lifeuptrading.com) and **TX3 Futures** (tx3futures.com). They get the same
+  Stage 0.
+- **TickTickTrader** timed out on every page with `networkidle`. It is retried with `wait:dom`. This is a page-load
+  setting, not a bot-block workaround.
+- `firm:saviusllc` also matched the old `savius` key, because the key contains the string. That is harmless:
+  saviusllc.com returned HTTP 202 with a 50-character bot-check page, so it is **unresolved** and not worked around.

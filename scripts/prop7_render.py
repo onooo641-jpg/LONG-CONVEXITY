@@ -65,6 +65,12 @@ FIRMS = {
                      "https://intercom.help/aquafutures-help-center/en/"], ("aquafutures", "intercom.help")),
     "saviusllc": (["https://www.saviusllc.com/", "https://saviusllc.com/"], ("saviusllc",)),
     "tradovateprop": (["https://prop.tradovate.com/find-a-prop-firm"], ("prop.tradovate.com",)),
+    # #878 addendum A: firms new to the repo from the Tradovate Prop directory
+    "emergeprofit": (["https://emergeprofit.com/", "https://help.emergeprofit.com/", "https://emergeprofit.com/faq"],
+                     ("emergeprofit",)),
+    "lifeup": (["https://www.lifeuptrading.com/en-us", "https://help.lifeuptrading.com/", "https://www.lifeuptrading.com/faq"],
+               ("lifeuptrading",)),
+    "tx3": (["https://www.tx3futures.com/", "https://help.tx3futures.com/", "https://www.tx3futures.com/faq"], ("tx3futures",)),
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
