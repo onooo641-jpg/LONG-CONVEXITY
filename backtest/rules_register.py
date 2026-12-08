@@ -161,6 +161,36 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "device_ip_vps": ("ok", TS + "8284116", "Own device for API bots."),
         "stacking_gambling_rolling": ("risk", TS + "10305426", "Account Stacking clause; recycling after busts (Q2)."),
     },
+    # ------------------------------------------------------------------ Topstep 50K Consistency, Jx's own Asia/London streams (#885)
+    "Topstep 50K Consistency (own Asia/London streams #885)": {
+        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "bots_own_strategy": ("ok", TS + "11187768", "API bots (own or third-party) from own device allowed."),
+        "coordination_other_people": ("ok", TS + "10296582", "Jx's own session strategies, Asia/London only; the friend's "
+                                      "bot trades NY hours (entries to 15:30, flat 16:00 ET), so no same/opposite trades "
+                                      "with him (#885 measures it)."),
+        "hedging_cross_account_firm_user": ("modelled", TS + "10296582", "no_cross_hedge across all of Jx's accounts."),
+        "account_caps": ("modelled", TS + "8284217", "5 active XFAs; passed Combines wait."),
+        "purchase_limits_availability": ("ok", TS + "14289835", "Combines on sale continuously (50% off to 31 Dec 2026)."),
+        "fees_price_reset_activation": ("modelled", TS + "14289835", "$49/mo, reset $49, activation $149; API $14.50/mo."),
+        "commission": ("modelled", TS + "8284213", "Micros $1.22-1.24 all-in."),
+        "eval_target_drawdown": ("modelled", TS + "8284204", "$3,000; $2,000 EOD trailing; real-time on open P&L."),
+        "eval_consistency_min_days_time_limit": ("modelled", TS + "8284197", "55% best day raises the target."),
+        "daily_loss_limit": ("ok", TS + "10490293", "Optional DLL; not chosen in the model."),
+        "funded_drawdown_lock": ("modelled", TS + "8284204", "Locks at $0; first payout locks it."),
+        "payout_rules": ("modelled", TS + "8284233", "Consistency path: 3 days, 40%, 50% up to $3,000, 90/10."),
+        "scaling_plan_contract_caps": ("modelled", TS + "8284223", "XFA scaling plan 20/30/50 micros."),
+        "move_to_live_or_callup": ("risk", TS + "13747178", "Call-up closes all XFAs (not in plan figures; sensitivity "
+                                   "docs/PREREG_TOPSTEP_CALLUP_20261129.md)."),
+        "activity_inactivity": ("risk", TS + "8284215", "XFA closes after 30 days without trading; #885 prints each "
+                                "selected stream's longest gap."),
+        "trading_hours_flat": ("ok", TS + "10490293", "Day ends 3:10 PM CT; Asia flat 01:30 ET, London flat 08:30 ET."),
+        "news_rules": ("risk", TS + "10305426", "No full-size entries directly into major news: London streams are flat at "
+                       "08:30 ET, the time of CPI/NFP releases (entries end 05:30 ET, so no entries into news)."),
+        "hold_time_microscalping_hft": ("ok", TS + "10305426", "Minutes-to-hours trades."),
+        "copy_trading_limits": ("ok", TS + "10296582", "Own accounts only."),
+        "device_ip_vps": ("ok", TS + "8284116", "Own device for API bots."),
+        "stacking_gambling_rolling": ("risk", TS + "10305426", "Account Stacking clause; recycling after busts at fixed risk."),
+    },
     # ------------------------------------------------------------------ DayTraders EOD 50K, the friend's strategy
     "DayTraders EOD 50K (friend's strategy)": {
         "malaysia_access": ("ok", DT + "17704103", "Malaysia not on DayTraders' restricted list (PROP_VERIFY 2026-11-22)."),
