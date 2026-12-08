@@ -10,7 +10,7 @@ import pandas as pd
 
 import scripts.lucid_comm_850_20261202 as C
 from backtest.engine import simulate
-from scripts.lucid_live_843_20261201 import M, P, SP
+from scripts.lucid_live_843_20261201 import SP, M, P
 from scripts.marketmix_20261120 import no_cross_hedge
 from strategies.session_orb import SessionORBConfig, generate_orders
 
