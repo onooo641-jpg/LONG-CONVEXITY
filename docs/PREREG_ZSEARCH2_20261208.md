@@ -128,3 +128,20 @@ The merge uses only that day's own trades and sums all of them: none is dropped 
 
 Z's book is unaffected (at most one trade a day). Books are cached in `data/cache/zsearch2` (gitignored) so a re-run
 reuses them.
+
+## Result (2026-12-08)
+
+**Stage 0:** KILL for picking a best setting (B1, B2). The top 50 by 2016–23 average $1,437 in 2024–26, against $1,508 for
+all 1,000 settings. Z ($5,171) beats 96% of them.
+
+**Method A, neighbour ensemble: FAIL.** Worse of on-time and late, 5 LucidFlex 50K:
+
+| Period | A | Z |
+|---|---|---|
+| 2021–23 | $19,730 | $17,257 |
+| 2024–26 | −$389 | $31,321 |
+
+A's max cash is $37.9K vs Z's $12.0K. Splitting $1,300 over 16 rules multiplies commissions by ~14× (29K trades) and
+averages Z down toward its neighbours.
+
+**Verdict:** Z stays. Re-runs identical.

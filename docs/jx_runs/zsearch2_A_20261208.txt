@@ -1,0 +1,10 @@
+ZSEARCH2 method A: Z + 15 one-step neighbours, each at $1,300/16, vs Z at $1,300; 5 LucidFlex 50K (S50 pipeline), certain-only, net $/yr after FX and CrossTrade
+
+                                     2016-20   2021-23   2024-26  max cash  trades
+Z (on time)                            8,979    19,976    31,321    12,012   2,178
+Z (1 min late)                        11,198    17,257    37,668    12,012   2,085
+A: neighbour ensemble (on time)       -3,926    19,730      -389    37,938  29,364
+A: neighbour ensemble (1 min late)    -2,685    20,686       705    27,925  28,286
+
+worse of on-time and late: Z 2021-23 $17,257, 2024-26 $31,321 | A 2021-23 $19,730, 2024-26 $-389
+METHOD A: FAIL (Z stays)
