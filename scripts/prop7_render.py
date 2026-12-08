@@ -94,7 +94,19 @@ FIRMS = {
     "bulenox": (["https://bulenox.com/", "https://bulenox.com/help/", "https://bulenox.com/faq"], ("bulenox",)),
     "blusky": (["https://bluskytrading.com/", "https://www.bluskytrading.com/", "https://help.bluskytrading.com/"],
                ("bluskytrading",)),
+    # PROPSEARCH8 pass 2: FAQ answers hidden in accordions (raw HTML kept for every page of these keys)
+    "phoenixfaq": ([f"https://phoenixtraderfunding.com/faq/detail/{c}/{i}" for c, ids in {
+        1: (32, 33, 34, 35, 36, 38, 39, 67, 75, 84, 125, 127), 2: (48, 49, 50, 51, 57, 63, 68, 82, 83, 91, 96, 98, 99, 113,
+        122, 123, 128, 133, 134), 3: (52, 53, 54, 64, 65, 85, 86), 5: (66, 94, 97, 114, 126)}.items() for i in ids],
+        ("phoenixtraderfunding",)),
+    "bulenoxfaq": (["https://bulenox.com/faq", "https://bulenox.com/help-center", "https://bulenox.com/legal/Terms_of_Use.pdf"],
+                   ("bulenox",)),
+    "propshopfaq": (["https://propshoptrader.com/help?market=Futures", "https://propshoptrader.com/legal",
+                     "https://propshoptrader.com/platforms"], ("propshoptrader",)),
+    "bluskyfaq": (["https://help.blusky.pro/en/", "https://bluskytrading.com/faq", "https://bluskytrading.com/rules"],
+                  ("blusky",)),
 }
+RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq"}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.IGNORECASE)
@@ -103,7 +115,7 @@ WAIT = "networkidle"  # set to "domcontentloaded" by 'wait:dom' in the request f
 PAUSE = 0.0           # seconds between pages, set by 'pause:N' (sites that rate-limit)
 
 
-def grab(browser, url):
+def grab(browser, url, raw=False):
     page = browser.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
     try:
         r = page.goto(url, wait_until=WAIT, timeout=60000)
@@ -111,7 +123,7 @@ def grab(browser, url):
         txt = page.inner_text("body")[:60000]
         links = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
         d = {"status": r.status if r else None, "text": txt, "links": sorted(set(links))[:500]}
-        if len(txt) < 1500:
+        if raw or len(txt) < 1500:
             d["raw"] = page.content()[:1500000]
         return d
     except Exception as exc:  # noqa: BLE001
@@ -125,7 +137,7 @@ def main() -> int:
     with sync_playwright() as p:
         b = p.chromium.launch()
         req = (Path(__file__).resolve().parent.parent / ".github" / "prop7_render_request.txt").read_text()
-        only = [f for f in FIRMS if f"firm:{f}" in req]
+        only = [f for f in FIRMS if f"firm:{f}" in req.split()]
         global WAIT, PAUSE
         if "wait:dom" in req:
             WAIT = "domcontentloaded"
@@ -135,12 +147,13 @@ def main() -> int:
             if only and firm not in only:
                 continue
             queue, seen, n = list(seeds), set(), 0
-            while queue and n < PER_FIRM:
+            cap = max(PER_FIRM, len(seeds))
+            while queue and n < cap:
                 u = queue.pop(0).split("#")[0]
                 if u in seen:
                     continue
                 seen.add(u)
-                d = grab(b, u)
+                d = grab(b, u, firm in RAW_ALWAYS)
                 if PAUSE:
                     import time
                     time.sleep(PAUSE)
