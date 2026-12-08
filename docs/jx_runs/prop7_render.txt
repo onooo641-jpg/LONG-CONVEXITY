@@ -1,6 +1,2 @@
-bulenoxexp https://bulenox.com/help-center/qualification: 200, text 12989
-bulenoxexp https://bulenox.com/help-center/momentum: 200, text 5647
-bulenoxexp https://bulenox.com/help-center/master: 200, text 13941
-bulenoxexp https://bulenox.com/help-center/fast-track: 200, text 5246
-bulenoxexp https://bulenox.com/help-center/funded: 200, text 7683
-wrote prop7_render_bulenoxexp.json.gz: 5 pages
+propshopexp2 https://propshoptrader.com/help?market=Futures: 200, text 5594
+wrote prop7_render_propshopexp2.json.gz: 1 pages
