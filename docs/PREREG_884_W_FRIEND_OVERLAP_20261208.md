@@ -29,3 +29,14 @@
 Opposite overlap above 5% is flagged as a hedging risk.
 
 `uv run python -m scripts.w_overlap_884_20261208 | tee docs/jx_runs/w_overlap_884_20261208.txt`. Re-run once, identical.
+
+## Result (2026-12-08; `docs/jx_runs/w_overlap_884_20261208.txt`, re-run identical)
+**69.5% of W's trades are the friend's trade:** same day, same direction, entry within 5 minutes (68.8% in 2024–26).
+Almost all of these match within 1 minute. Opposite positions open at the same time: 1.2%.
+
+**Reading: > 30%. W at Topstep stays out while the friend trades the original at Topstep.**
+- A rewrite of the code produces the same trades, so it cannot change this. Hiding the shared origin would be evasion.
+- Two legitimate routes:
+  - the friend trades somewhere other than Topstep;
+  - Jx uses Topstep for a strategy whose trades do not match the friend's, such as his own session streams (Topstep's
+    real-time loss limit made those weak in #854, static).

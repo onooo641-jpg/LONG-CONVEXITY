@@ -1,0 +1,21 @@
+#884 W vs friend's original (certain_only, strict fills), share of W trades
+
+2016-01..2026-10
+  W trades                           1874
+  original trades                    2178
+  same dir within 1 min              69.4%
+  same dir within 5 min              69.5%
+  same dir within 30 min             70.7%
+  opposite, open at the same time    1.2%
+  original trades same day           91.5%
+
+2024-01..2026-10
+  W trades                           571
+  original trades                    573
+  same dir within 1 min              68.7%
+  same dir within 5 min              68.8%
+  same dir within 30 min             70.1%
+  opposite, open at the same time    0.9%
+  original trades same day           90.2%
+
+Reading (prereg): > 30%: matches too often; W at Topstep stays out
