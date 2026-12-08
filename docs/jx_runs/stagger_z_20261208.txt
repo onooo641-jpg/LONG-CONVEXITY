@@ -1,5 +1,5 @@
 STAGGERZ: Z on LucidFlex 50K at $1,300, certain-only, 1 min late; 118 monthly starts 2016-01..2025-10
-deepest cumulative cash from each start; CrossTrade = $49 per active account per month
+deepest cumulative cash from each start; CrossTrade = $49 per month per user (all accounts together)
 
 no CrossTrade: share of starts covered (all | 2024-25 starts), cash for 50% / 75%, median net after 12 / 24 months
 plan                                    $1,000        $1,500        $2,000        $3,000        $5,000     50%     75%    12 mo    24 mo
@@ -9,9 +9,9 @@ C: 2, then +3 at first payout       21% |  23%    31% |  27%    37% |  32%    51
 
 with CrossTrade: share of starts covered (all | 2024-25 starts), cash for 50% / 75%, median net after 12 / 24 months
 plan                                    $1,000        $1,500        $2,000        $3,000        $5,000     50%     75%    12 mo    24 mo
-A: 5 at once                         8% |   5%    17% |  18%    21% |  23%    30% |  41%    49% |  59%   5,115   8,990    8,336   40,766
-B: 1, then +4 at first payout       16% |  18%    20% |  32%    27% |  45%    33% |  59%    48% |  59%   5,297   7,557    1,848   33,705
-C: 2, then +3 at first payout       14% |  18%    19% |  23%    26% |  27%    36% |  41%    51% |  73%   4,578   7,552    3,870   35,724
+A: 5 at once                        19% |  18%    22% |  23%    26% |  36%    38% |  50%    57% |  68%   3,904   6,901   10,688   45,470
+B: 1, then +4 at first payout       20% |  18%    26% |  36%    35% |  55%    45% |  59%    64% |  68%   4,026   6,196    3,449   37,527
+C: 2, then +3 at first payout       19% |  23%    25% |  27%    34% |  32%    46% |  55%    69% |  91%   3,373   5,622    5,754   39,766
 
 A: 5 at once                     accounts running at month 12: median 5
 B: 1, then +4 at first payout    accounts running at month 12: median 5
