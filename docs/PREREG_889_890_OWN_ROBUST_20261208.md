@@ -64,3 +64,45 @@
 - **Information-only sensitivity:** each year's range filters are scaled by that year's median close divided by the
   2016–20 median close. Nothing else changes. Its figures are reported, but no kill, pass or plan change comes from it.
   The kill rule applies to the fixed settings as registered.
+
+## Result (`docs/jx_runs/own_robust_889_890_20261208.txt`): both checks FLAG the plan
+
+### #889 2010–15: the two New York streams are killed by the registered rule
+| Stream (fixed settings) | Trades | Raw net $/yr | Lucid 1 account $/yr | Real vs coin flip $/yr | Verdict |
+|---|---|---|---|---|---|
+| NQ ASIA 30 | 4 | +$474 | $0 | $0 vs $0 | not informative |
+| NQ LONDON 30 | 11 | +$643 | $0 | −$14 vs −$29 | not informative |
+| **NQ NY 15** | 120 | **−$4,615** | **−$374** | −$374 vs +$290 | **KILL** |
+| **ES NY 15** | 125 | **−$4,470** | **−$360** | −$389 vs +$370 | **KILL** |
+| ES LONDON 30 | 26 | +$1,617 | +$151 | +$294 vs −$58 | survives (few trades) |
+| gap_nq_886 (paper) | 400 | −$11,253 | +$125 | −$533 vs +$587 | paper row |
+
+- **Plan, 5 accounts, 2010–15:** −$1,154/yr. Without the two New York streams: 2010–15 −$437, 2021–26 $2,856, 2024–26
+  $1,442 (3 accounts).
+- **Information only (filters scaled to price):**
+  - plan +$1,653/yr;
+  - ES NY +$1,880 on Lucid, but raw −$6,710;
+  - NQ NY −$82 on Lucid, raw −$17,183.
+- **Reading:**
+  - In 2010–15 the New York streams lost on raw trades and did worse than a coin flip on the same sizes.
+  - Their 2016–26 profit is not a property of the rule in every market regime. The friend's strategy showed the same
+    (#869).
+
+### #890 selection haircut: 48% (JUDGED), 20% (HOLDOUT)
+- **2016–20 ranking does not predict 2021–26** across the 36 candidates: Spearman 0.10 (p 0.55) for JUDGED, 0.21
+  (p 0.21) for HOLDOUT.
+- **Median one-account $/yr, JUDGED (HOLDOUT):**
+  - all 36: $1,212 ($1,265);
+  - top 5% by SEARCH: $2,029 ($3,764);
+  - kept 5 mean: $3,932 ($4,684).
+- **Kept streams by 2021–26:** NQ NY 15 sits at the 94th percentile and ES NY 15 at the 97th. Both ranked low on
+  2016–20 (5th and 23rd), so their later strength was not what the selection saw.
+- **Plan after the haircut:** JUDGED $16,370 → **$8,446/yr** (FLAG, below $10,000); HOLDOUT $19,123 → $15,369. Top-5
+  sensitivity: $11,081 / $23,302.
+- **Structural floor (information):** a typical session stream earns about $1.2K/yr per Lucid account (pool median),
+  about $6K/yr for 5 accounts.
+
+### What follows (no rule change; for Jx)
+- Plan on **$8–11K/yr**, not $16K, for the 5-account own-stream plan.
+- The New York streams carry most of the 2021–26 figure. They failed 2010–15. The forward log is the only clean test.
+- Nothing is dropped automatically. The pre-registration says flag; going live stays Jx's call with these figures.
