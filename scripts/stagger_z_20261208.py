@@ -38,7 +38,7 @@ def one(args):
             parts.append(r1.assign(delta=r1["delta"] * (5 - k0))[["ts", "delta"]])
             groups.append((s1, 5 - k0))
     out = {}
-    for lab, extra in (("no", []), ("ct", [ct_rows(s, k) for s, k in groups])):
+    for lab, extra in (("no", []), ("ct", [ct_rows(s0, 1)])):   # addendum A: per user, not per account
         r = pd.concat(parts + extra, ignore_index=True)
         r["ts"] = pd.DatetimeIndex(r["ts"]).tz_convert("UTC")
         r = r.sort_values("ts", kind="mergesort")
@@ -58,7 +58,7 @@ def main() -> int:
     with mp.get_context("fork").Pool(3) as pool:
         R = dict(pool.map(one, [(p, s) for p in PLANS for s in starts], chunksize=4))
     print("STAGGERZ: Z on LucidFlex 50K at $1,300, certain-only, 1 min late; 118 monthly starts 2016-01..2025-10")
-    print("deepest cumulative cash from each start; CrossTrade = $49 per active account per month\n")
+    print("deepest cumulative cash from each start; CrossTrade = $49 per month per user (all accounts together)\n")
     for lab, ct in (("no", "no CrossTrade"), ("ct", "with CrossTrade")):
         print(f"{ct}: share of starts covered (all | 2024-25 starts), cash for 50% / 75%, median net after 12 / 24 months")
         print(f"{'plan':<32}" + "".join(f"{'$' + format(b, ','):>14}" for b in BUDGETS)

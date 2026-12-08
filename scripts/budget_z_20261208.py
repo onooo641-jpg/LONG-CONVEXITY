@@ -54,9 +54,9 @@ def one(args):
     months = 0.0 if i == 0 else max((ts[i - 1] - s0).days / 30.44, 0.0)
     pay = r[r["event"] == "payout"]
     n12 = r[ts < s0 + pd.DateOffset(months=12)]["delta"].sum()
-    return args, {"worst": net.min(), "worst_ct": net.min() - CROSSTRADE_MO * len(st) * (months + 1),
+    return args, {"worst": net.min(), "worst_ct": net.min() - CROSSTRADE_MO * (months + 1),
                   "days": (pd.Timestamp(pay["ts"].iloc[0]) - s0).days if len(pay) else np.nan,
-                  "net12": n12 - 12 * CROSSTRADE_MO * len(st)}
+                  "net12": n12 - 12 * CROSSTRADE_MO}
 
 
 def main() -> int:
@@ -71,7 +71,7 @@ def main() -> int:
         R = dict(pool.map(one, [(k, s) for k in keys for s in starts], chunksize=4))
     print("BUDGETZ start-up cash, Z (friend's strategy) on LucidFlex 50K at $1,300, certain-only fill bar")
     print(f"{len(starts)} monthly starts 2016-01..2025-10; deepest cumulative cash from each start (fees, resets, commission);"
-          " 'with CrossTrade' adds $49/mo per account up to that point\n")
+          " 'with CrossTrade' adds $49/mo per user (all accounts together) up to that point\n")
     for k in keys:
         label = f"Z {k[0]}, {'1 account' if k[1] == 'one' else '5 accounts'}"
         for col, name in (("worst", "no CrossTrade"), ("worst_ct", "with CrossTrade")):

@@ -31,3 +31,8 @@ All starts are reported, plus the 2024–25 starts.
 
 Command: `uv run python -m scripts.stagger_z_20261208 | tee docs/jx_runs/stagger_z_20261208.txt`. Re-run once and
 confirm identical output.
+
+## Addendum A (2026-12-08): CrossTrade is per user, not per account (correction)
+CrossTrade Pro is $49/month per user (AUDITW C4; #860 correction), so 5 accounts pay $49/month in total, not $245.
+"With CrossTrade" now adds $49/month once from the first start. The "no CrossTrade" figures are unchanged. Re-run once,
+identical.
