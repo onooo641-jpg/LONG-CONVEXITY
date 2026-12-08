@@ -1982,3 +1982,6 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     payouts). PropShop: answers unreadable after 3 passes, unresolved, not priced. No outside-list firm passes.
   - Correction: CrossTrade is $49/mo per user, not per account. Z on 5 Lucid with CrossTrade: 50% of starts need $3.9K
     (was $5.0K), 75% $6.9K (was $9.0K).
+- Check-in 2026-12-08 16:30 UTC (00:30 MYT): forward log of own streams 2026-11-30..12-07 (148 rows, sent = generator on
+  every row): touch fills +$23,682, strict +$5,232, strict-certain +$5,232 (one week; information only). FILLBAR settled
+  2026-12-07 (no new fetch pending). PROPSEARCH8 closed: no outside-list firm passes (Bulenox FAIL, PropShop unresolved).
