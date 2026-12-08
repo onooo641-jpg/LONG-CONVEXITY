@@ -55,7 +55,8 @@ strategy, plus a search for other structural edges. README.md explains the busin
   emails; at most one batch, only when money is proven at stake (#882).
 
 - **Names (Jx, 2026-12-08):** "W" is **Jx's** strategy (the settings he chose in #868, run on the sweep code,
-  `FRIEND_VARIANTS["ltf_sweep#868W"]`). "His original" / "the friend's strategy" is the friend's default settings.
+  `FRIEND_VARIANTS["ltf_sweep#868W"]`). **"Z" (Jx, 2026-12-08) is the friend's strategy** (his default settings, formerly
+  "his original"); always call it Z. Do not label things with test numbers when talking to Jx.
   "#829 session streams" are Jx's session ORB streams. Never call W the friend's strategy.
 
 ## Benchmark every idea against
