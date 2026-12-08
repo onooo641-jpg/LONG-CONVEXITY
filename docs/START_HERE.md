@@ -217,8 +217,8 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
 ## Other things worth knowing
 - **Jx's own session strategies (#829):**
   - Passed: about $12.9K/yr on 5 Lucid accounts at $900 risk (realistic fills), about $3–5K cash.
-  - At $1,300 risk (Jx's ~$10K cash budget, #877/#879): **$16.4K/yr 2021–26, $19.1K 2024–26**, cash $5.8K, after FX and
-    CrossTrade. Bigger Lucid accounts (100K/150K) do not beat 50K (#879). Plan with 3 Topstep W accounts: about $26K/yr
+  - At $1,300 risk (Jx's ~$10K cash budget, #877/#879): **$16.4K/yr 2021–26, $19.1K 2024–26**, after FX and CrossTrade.
+    Start-up cash (#881): $3.2K covers 55% of starts, $5.9K 90%, worst $9.9K (incl. CrossTrade $245/mo). Bigger Lucid accounts (100K/150K) do not beat 50K (#879). Plan with 3 Topstep W accounts: about $26K/yr
     before the 22% luck haircut. Fill-bar flaw does not touch these streams (#876).
   - They compete with the friend's strategy for Lucid's 5 slots and need Lucid's answer first.
   - Details in [`OTHER_RESULTS.md`](OTHER_RESULTS.md).
