@@ -111,3 +111,20 @@ sizing. Trades too small for one micro are not taken, as live.
 them would be selection.
 
 Run: `uv run python -m scripts.zsearch2_20261208 --stage A | tee docs/jx_runs/zsearch2_A_20261208.txt`.
+
+## Addendum B (2026-12-08, after a crash, before any valid A figure)
+
+**What happened.** The first A run printed $0 everywhere. `recycle()` refuses more than one trade per trading day
+(ValueError, caught as $0). The ensemble often trades several times a day.
+
+**Fix (mechanical, written before any valid A figure).** Recost and cap each trade as before. Then merge each trading
+day's trades into one row:
+- net_pnl summed;
+- mae_usd summed (conservative: assumes every trade's worst point came at the same moment);
+- first entry_ts, last exit_ts.
+
+This is the end-of-day balance Lucid's drawdown uses, so the EOD check is exact. The intraday check is conservative.
+The merge uses only that day's own trades and sums all of them: none is dropped or chosen by outcome.
+
+Z's book is unaffected (at most one trade a day). Books are cached in `data/cache/zsearch2` (gitignored) so a re-run
+reuses them.

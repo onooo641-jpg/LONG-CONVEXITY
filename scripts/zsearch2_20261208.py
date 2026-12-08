@@ -90,15 +90,32 @@ def stage_a() -> None:
     kws = [{}] + [{k: v} for k, v in NEIGH]
     jobs = [(kw, 1300.0, late) for late in (False, True) for kw in [{}]] + \
            [(kw, 1300.0 / len(kws), late) for late in (False, True) for kw in kws]
-    with mp.get_context("fork").Pool(4) as pool:
-        books = pool.map(_bk, jobs, chunksize=1)
+    cache = ROOT / "data" / "cache" / "zsearch2" / "books_A.pkl"
+    if cache.exists():
+        books = pd.read_pickle(cache)
+    else:
+        with mp.get_context("fork").Pool(4) as pool:
+            books = pool.map(_bk, jobs, chunksize=1)
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        pd.to_pickle(books, cache)
     Z = {False: books[0], True: books[1]}
     n = len(kws)
     A = {False: pd.concat(books[2:2 + n], ignore_index=True).sort_values("exit_ts", kind="mergesort").reset_index(drop=True),
          True: pd.concat(books[2 + n:], ignore_index=True).sort_values("exit_ts", kind="mergesort").reset_index(drop=True)}
 
+    def daymerge(t):
+        """Addendum B: one row per trading day (P&L and MAE summed, first entry, last exit); no trade dropped."""
+        if t.empty or t.groupby("trading_date").size().max() <= 1:
+            return t
+        agg = {c: "first" for c in t.columns if c != "trading_date"}
+        agg.update(net_pnl="sum", entry_ts="min", exit_ts="max")
+        if "mae_usd" in t:
+            agg["mae_usd"] = "sum"
+        d = t.groupby("trading_date", as_index=False, sort=True).agg(agg)
+        return d.sort_values("exit_ts", kind="mergesort").reset_index(drop=True)
+
     def five(t, w):
-        st = [M.capped(M.window(C850.recost(t, "A"), w), 1200)] * 5
+        st = [daymerge(M.capped(M.window(C850.recost(t, "A"), w), 1200))] * 5
         try:
             rows, _, _ = L.plan(st, False, True, True)
         except ValueError:
