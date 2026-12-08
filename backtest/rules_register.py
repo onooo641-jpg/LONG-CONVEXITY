@@ -455,3 +455,44 @@ REGISTER["Bulenox 50K Momentum / Qualification (own session streams)"] = {
                       "software: NinjaTrader is native, CrossTrade may count; charged (conservative)."),
     "stacking_gambling_rolling": ("ok", BX + "faq", "No stacking/rolling clause found; fixed risk per stream."),
 }
+
+# Traders Launch Futures standard 80% (100K / 200K / 300K), Z, W or Jx's session streams. Official pages read 2026-12-01
+# (data/public/propverify/traderslaunch.com.json: /futures/rules, /payout-rules, /pricing, /faq, /terms; "last reviewed
+# 2026-07-16"). Re-opened 2026-12-09: the #821 kill was "no NinjaTrader/ProjectX"; Quantower runs automated strategies.
+TL = "traderslaunch.com/"
+REGISTER["Traders Launch Futures 80% 100K/200K/300K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", TL + "faq", "Restricted list (Crimea, Afghanistan, ... Yemen) does not name Malaysia."),
+    "bots_own_strategy": ("risk", TL + "faq", "No explicit permission or ban; the copy limit names 'an automated strategy' "
+                          "as a way of copying across up to 5 accounts, implying automation is allowed."),
+    "coordination_other_people": ("risk", TL + "faq", "Bans coordinating with other traders to hedge; same strategy on > 5 "
+        "accounts banned. Z/W are the friend's code; the friend does not trade now (Jx 2026-12-07)."),
+    "hedging_cross_account_firm_user": ("modelled", TL + "faq", "Same/correlated-instrument hedges across own accounts "
+        "banned: anti-hedge filter across the streams (no_cross_hedge); plan-level filter must cover other firms."),
+    "account_caps": ("modelled", TL + "futures/rules", "Up to 5 live futures accounts (evaluations + funded combined)."),
+    "purchase_limits_availability": ("ok", TL + "pricing", "List prices $159 / $299 / $599 (80%); 'Rapid Drop' promos ignored."),
+    "fees_price_reset_activation": ("modelled", TL + "pricing", "One-time fee per evaluation; no reset product (a bust is a "
+        "new purchase); no activation, no monthly fees."),
+    "commission": ("modelled", TL + "faq", "Micros $0.87/side = $1.74 round trip; minis $4.00."),
+    "eval_target_drawdown": ("modelled", TL + "pricing", "Target $2K/$4K/$6K; EOD drawdown $1K/$2K/$3K, no intraday "
+        "trailing, locks at start; breach checked on open P&L (conservative)."),
+    "eval_consistency_min_days_time_limit": ("modelled", TL + "faq", "Session profit cap 40% of target (positions closed, "
+        "not a breach): modelled as best day <= 40% of profit to pass (conservative). No minimum days. 60-day limit "
+        "(free 30-day extension above 50% of target, ignored: conservative)."),
+    "daily_loss_limit": ("ok", TL + "futures/rules", "None stated."),
+    "funded_drawdown_lock": ("modelled", TL + "faq", "Buffer stage: build $1K/$2K/$3K above start, then the floor locks "
+        "at the starting balance permanently; payouts do not lower it."),
+    "payout_rules": ("modelled", TL + "payout-rules", "Eligible above +1%; one request per 24 h per trader; no cap; no "
+        "consistency; 80% split. Policy (pre-registered): withdraw everything above +1% when it is >= $500."),
+    "scaling_plan_contract_caps": ("modelled", TL + "pricing", "Fixed 20 / 40 / 60 micros (2 / 4 / 6 minis)."),
+    "move_to_live_or_callup": ("ok", TL + "terms", "Funding offer after evaluation is in the terms (legacy wording); no "
+        "forced move found. $100K total payouts triggers a review of up to 5 business days."),
+    "activity_inactivity": ("modelled", TL + "faq", "1 trade in any 7 days per account; evaluation breached, funded "
+        "turned off (reactivate). Modelled as binding (no keep-alive trades)."),
+    "trading_hours_flat": ("ok", TL + "pricing", "18:00-16:00 ET; streams are intraday."),
+    "news_rules": ("ok", TL + "futures/rules", "No news rule; price-limit zone (within 2% of CME limit) banned, rare."),
+    "hold_time_microscalping_hft": ("ok", TL + "faq", "HFT flag if > 10% of trades close within 2 s; ORB trades hold minutes."),
+    "copy_trading_limits": ("ok", TL + "faq", "Same strategy on at most 5 accounts at a time."),
+    "device_ip_vps": ("risk", TL + "terms", "No device/IP clause found on the pages read."),
+    "stacking_gambling_rolling": ("risk", TL + "faq", "Excessive martingale-style trading may trigger review; no rolling "
+        "clause found."),
+}
