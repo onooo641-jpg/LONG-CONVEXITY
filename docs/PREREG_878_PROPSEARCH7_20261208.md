@@ -73,3 +73,18 @@ A pass is information only. It is added to the plan only when it beats the margi
   setting, not a bot-block workaround.
 - `firm:saviusllc` also matched the old `savius` key, because the key contains the string. That is harmless:
   saviusllc.com returned HTTP 202 with a 50-character bot-check page, so it is **unresolved** and not worked around.
+
+## Stage 0 result, part 1 (2026-12-08)
+Official pages in `data/public/prop7_render_savius_ticktick_oneup_uprofit_tradersyard_earn2trade_aquafutures_saviusllc_tradovateprop.json.gz`.
+
+| Firm | Stage 0 | Deciding wording / reason |
+|---|---|---|
+| **AquaFutures** | **KILL (2)** | Help centre article 15863742, "Prohibited Trading Strategies": "The use of fully automated systems, unattended algorithms, trading bots ... is strictly prohibited across all AquaFutures account types." Semi-automated only with the trader present. (Malaysia is not on its restricted list.) |
+| **Uprofit** | **KILL (3)** | Its help centre lists only TradingView and Tradoverse connection guides, so no NinjaTrader/CrossTrade or ProjectX path. Its terms also ban "simultaneously placing opposing or identical trades between separate accounts" and automated software "to ... gain unfair advantages". (Malaysia is not on its restricted list.) |
+| **Earn2Trade** | unresolved, likely KILL | Article 12034590: "copy-trading and batch execution across multiple accounts is not permitted ... All trading must be your own". The prohibited-conduct article was not captured, so there is no explicit bot clause. Eligibility: non-US traders OK except sanctioned countries. Platforms: NinjaTrader/Tradovate/Rithmic. A bot driving several accounts at once risks "batch execution". Support question. |
+| **OneUp Trader** | unresolved | The funded rules (article 372) have no automation clause. Copying across one's own accounts is allowed. Group trading is banned. Max 3 funded. News: flat before and during major releases. A weekly trade-count minimum of 50% of the evaluation average. 15-day positive-P&L checks during a 90-day probation. Monthly subscription ($75/mo plus $75 activation at 50K). Malaysia is not mentioned. NinjaTrader is the preferred platform (Rithmic). Support question on bots and Malaysia. The news-flat and subscription rules resemble the subscription firms that lost before (#54–#56); not a verdict. |
+| **TradersYard Futures** | unresolved | Malaysia eligible, but funded allocation is capped at **$100,000** (two 50K accounts). The terms ban VPS use "to mask identity" (Jx's own PC is fine), copying external signals and cross-account hedging. News trading and overnight holds are not allowed. No bot clause and no platform found (own web platform; its NinjaTrader/Tradovate support is not stated). Support question. |
+| Savius (saviusllc.com) | unresolved | Bot-check page (HTTP 202); not worked around. |
+| TickTickTrader | retry | Timeouts (addendum A). |
+
+Tradovate Prop directory: 29 firms. 26 already have repo verdicts; 3 are new (addendum A).
