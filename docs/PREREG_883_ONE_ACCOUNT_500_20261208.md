@@ -42,3 +42,7 @@ Measures:
 - Each start uses only trades after it.
 
 `uv run python -m scripts.one_account_883_20261208 | tee docs/jx_runs/one_account_883_20261208.txt`. Re-run once, identical.
+
+**Addendum A (before any result):** `recycle()` walks the end-of-day limit one trade per day. Bundles are therefore
+collapsed to one row per day with #877 addendum A's `daily()`, which is exact for trades that never overlap. The $1,200
+DLL cap is then applied to the day's total.
