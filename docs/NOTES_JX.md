@@ -1968,3 +1968,16 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **2026-12-08 12:25 check-in:** no new prop data. Forward log current to 7 Dec (8 Dec after the close); no radar or rule-page run since 47816157490. FILLBAR settled. Done since 10:25: Z vs W vs session streams compared (2024-26, 5 Lucid, 1 min late: Z $37.7K, W $24.0K, session $9.2K); Z start-up cash (5 accounts: $3.6K/$5.0K for 50% without/with CrossTrade); lower risk does not cut Z's cash (keep $1,300); staggered start trims a little; no CrossTrade is the main cash lever. Next: NinjaScript port of Z (removes CrossTrade).
 - **2026-12-08 14:25 check-in:** radar ran 13:39 (48072586376): 369 page changes, Lucid only a date stamp (LucidPro customization page), no Lucid rule change; Topstep "Octagon" prohibited-conduct page changed (no text diff captured). Forward log current to 7 Dec. FILLBAR settled. Done since 12:25: second Z search (statistical) Stage 0 KILL for picking a best setting (top 50 by 2016-23 average $1,437 in 2024-26 vs $1,508 for all; Z $5,171 beats 96%); neighbour-ensemble method crashed on one-trade-per-day assertion, fixed (addendum B), re-running.
 - **2026-12-08 (second Z search, Jx asked for a statistical re-run):** picking a best setting has no skill on Z's code (the top 50 of 1,000 by 2016-23 did worse than average in 2024-26), and blending Z with its 15 neighbours collapses 2024-26 to ~$0 (commissions ×14, weaker neighbours). Z at default settings stays the strategy. No further setting searches planned; remaining levers are operational (no CrossTrade, staged start).
+- **2026-12-08 (firms × strategies, Jx's "different strategies for different firms" + outside firm list):**
+  - Strategy-by-firm test: Lucid passes (Z $31.3K/yr 2024-26), Topstep passes with the session streams only ($9.7K, cash
+    $8.0K, coin flip positive), DayTraders and IQ fail every strategy. Theory supported, via eligibility (Topstep only
+    allows Jx's own streams).
+  - Own strategies rebuilt per firm (chosen on 2021-23): fail at Topstep ($1.5K/yr) and DayTraders ($0.9K/yr); the
+    Topstep set stays the five session streams. Asia/London streams lose at Topstep, so a set with zero overlap with Z
+    does not exist.
+  - Outside list, official pages: Futureify bans Malaysia; Phoenix bans "EA bots"; Hyperticks, Taurus, Halcyon have no
+    NinjaTrader path; BluSky bans account mirroring (3 funded max). NextProp (bots allowed per FAQ) priced as if allowed:
+    FAIL (W −$11.1K/yr 2024-26; the drawdown trails open profit). Bulenox allows own user-built bots (not the friend's):
+    priced for the session streams once its Help Center rules are read. PropShop: answer still being read.
+  - Correction: CrossTrade is $49/mo per user, not per account. Z on 5 Lucid with CrossTrade: 50% of starts need $3.9K
+    (was $5.0K), 75% $6.9K (was $9.0K).
