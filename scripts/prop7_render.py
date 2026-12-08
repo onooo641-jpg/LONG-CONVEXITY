@@ -116,13 +116,15 @@ FIRMS = {
     # PROPSEARCH8 pass 4: Bulenox help-centre sections (real slugs) and the help-centre bundle holding all section text
     "bulenoxhelp2": (["https://bulenox.com/assets/HelpCenter-DfNfbMzs.js"] + [f"https://bulenox.com/help-center/{x}" for x in
                      ("qualification", "fast-track", "momentum", "master", "funded", "subscription")], ("bulenox.com/help",)),
+    "bulenoxexp": ([f"https://bulenox.com/help-center/{x}" for x in ("qualification", "momentum", "master", "fast-track", "funded")],
+                   ("bulenox.com/help",)),
     "propshopjs": (["https://propshoptrader.com/assets/help-CPObCmij.js", "https://propshoptrader.com/assets/blocks-BEC53CMQ.js"],
                    ("propshoptrader.com/help",)),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"bulenoxhelp", "propshopexp"}
+EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp"}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.IGNORECASE)
@@ -136,14 +138,21 @@ def grab(browser, url, raw=False, expand=False):
     try:
         r = page.goto(url, wait_until=WAIT, timeout=60000)
         page.wait_for_timeout(4000 if WAIT != "networkidle" else 1500)
+        extra = []
         if expand:
+            # Accordions that keep one item open: read the page after every click and keep each new line once.
+            seen_lines = set(page.inner_text("body").splitlines())
             for el in page.query_selector_all('[aria-expanded="false"], details:not([open]) > summary')[:200]:
                 try:
                     el.click(timeout=1500)
-                except Exception:  # noqa: BLE001, S110
-                    pass
-            page.wait_for_timeout(1500)
-        txt = page.inner_text("body")[:60000]
+                    page.wait_for_timeout(400)
+                except Exception:  # noqa: BLE001, S112
+                    continue
+                for line in page.inner_text("body").splitlines():
+                    if line.strip() and line not in seen_lines:
+                        seen_lines.add(line)
+                        extra.append(line)
+        txt = (page.inner_text("body") + ("\n\n[EXPANDED]\n" + "\n".join(extra) if extra else ""))[:200000]
         links = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
         d = {"status": r.status if r else None, "text": txt, "links": sorted(set(links))[:500]}
         if raw or len(txt) < 1500:
