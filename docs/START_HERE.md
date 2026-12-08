@@ -22,7 +22,7 @@ Three things matter. Everything else (small open items, every prop firm checked,
 > **Settled the same evening (FILLBAR-B, real NQ futures trades from Databento):** the target printed after the fill in
 > only 26% of W's same-minute trades (22% for the original). W: Lucid **$2.8K / $3.9K**, Topstep **$1.6K / $1.3K** a year;
 > his original at $1,300: Lucid **$2.4K / $5.2K**, Topstep **$0.9K / $2.2K**. W stays withdrawn; the figures below are
-> the old optimistic ones. Next: search #875 under the corrected rule.
+> the old optimistic ones. Search #875 under the corrected rule (8 Dec) found no better setting: W and his original stay the reference.
 > Details: [`PREREG_FILLBAR_20261207.md`](PREREG_FILLBAR_20261207.md), [`PREREG_FILLBAR_B_20261207.md`](PREREG_FILLBAR_B_20261207.md).
 
 **How it makes money.** The strategy is about break-even on its own. The money comes from the prop firms' rules:

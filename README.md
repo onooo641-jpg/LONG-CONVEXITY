@@ -6,7 +6,7 @@ steps. Everything else (side tests, every prop firm checked, every failed idea) 
 
 | # | What | Status | Backtest, $/yr per account (strict fills, 2016–26 avg / 2024–26) |
 |---|---|---|---|
-| 1 | **Setting W (found by Jx's search) of the friend's NQ strategy, on prop firms** | **WITHDRAWN 7 Dec (FILLBAR); going live on hold.** 40% of W's trades open and close inside one 1-minute bar, and the backtest assumed the target came after the fill. **Settled 7 Dec with real NQ trades (FILLBAR-B): in 74% of those trades the target printed before the fill, so W sits at the low end.** Search #875 under the corrected rule is running | Strict, 2016–26 / 2024–26, settled: Lucid **$2.8K / $3.9K**; Topstep **$1.6K / $1.3K** (was $11.4K / $14.5K and $11.1K / $10.2K) |
+| 1 | **Setting W (found by Jx's search) of the friend's NQ strategy, on prop firms** | **WITHDRAWN 7 Dec (FILLBAR); going live on hold.** 40% of W's trades open and close inside one 1-minute bar, and the backtest assumed the target came after the fill. **Settled 7 Dec with real NQ trades (FILLBAR-B): in 74% of those trades the target printed before the fill, so W sits at the low end.** Search #875 under the corrected rule (8 Dec): FAIL, no better setting; his original at $1,300 is about level (Lucid $2.4K / $5.2K) | Strict, 2016–26 / 2024–26, settled: Lucid **$2.8K / $3.9K**; Topstep **$1.6K / $1.3K** (was $11.4K / $14.5K and $11.1K / $10.2K) |
 | 2 | **#820 UniswapX quoter** | **HOLD**: two shadow windows passed, but the profit relies on one quote source; #820c (simulated swaps) running | Median win about +3 bps; without OpenOcean about break-even |
 | 3 | **Wick bids #522** (Hyperliquid) | Forward paper test to 26 Jan 2027; decaying, fails crash years | about $9.8K/yr on $15K (2024–26), no money |
 
