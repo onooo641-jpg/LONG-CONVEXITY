@@ -49,6 +49,10 @@ strategy, plus a search for other structural edges. README.md explains the busin
   official pages only. Where a rule is unclear or the page is silent or blocked, choose the setup that does not need the
   answer, or treat the firm/variant as out. The zero-email plan is 5 LucidFlex 50K on Jx's own streams (friend not
   trading at Lucid); Topstep with the friend's code stays out unless Jx brings an answer himself.
+  **Refined 2026-12-08 (Jx: "I would lose money opportunities"):** an unclear firm is not dropped unpriced. Price it as if
+  the unclear point were allowed (rules gate marks it "risk"). If it clears the pass bar and beats the marginal option,
+  it goes into ONE batched question for Jx, with the $/yr at stake. Otherwise drop it silently. Never send drip-fed
+  emails; at most one batch, only when money is proven at stake (#882).
 
 ## Benchmark every idea against
 **Corrected 2026-11-26 (`docs/AUDIT_PRE_LIVE_20261126.md`): the loss limit is checked on OPEN P&L in real time.**
