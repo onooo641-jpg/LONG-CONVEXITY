@@ -118,13 +118,14 @@ FIRMS = {
                      ("qualification", "fast-track", "momentum", "master", "funded", "subscription")], ("bulenox.com/help",)),
     "bulenoxexp": ([f"https://bulenox.com/help-center/{x}" for x in ("qualification", "momentum", "master", "fast-track", "funded")],
                    ("bulenox.com/help",)),
+    "propshopexp2": (["https://propshoptrader.com/help?market=Futures"], ("propshoptrader.com/help",)),
     "propshopjs": (["https://propshoptrader.com/assets/help-CPObCmij.js", "https://propshoptrader.com/assets/blocks-BEC53CMQ.js"],
                    ("propshoptrader.com/help",)),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp"}
+EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2"}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.IGNORECASE)
