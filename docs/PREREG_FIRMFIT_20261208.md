@@ -88,3 +88,27 @@ Register entries from official pages for FTMO Futures, TradeDay, Bulenox, DayTra
 bar. Malaysia, bots and the friend's-strategy clause are checked first.
 
 Command: `uv run python -m scripts.firmfit_20261208 | tee docs/jx_runs/firmfit_20261208.txt`. Re-run once, identical.
+
+## Result (2026-12-08; `docs/jx_runs/firmfit_20261208.txt`)
+
+Choices made on 2021–23 (worse-of), 5 accounts:
+
+| Firm | Choice | 2021–23 | 2024–26 | Max cash | Verdict | Coin flip, 1 acct (real / median) |
+|---|---|---|---|---|---|---|
+| Lucid | W $1,300 | $33,752 | $24,046 | $7,208 | PASS | $8,514 / $118 |
+| DayTraders $105 | W $1,300 | $36,738 | −$724 | $22,806 | fail | $12,356 / −$2,692 |
+| DayTraders $99 | W $1,300 | $37,250 | $63 | $20,706 | fail | $12,440 / −$2,506 |
+| Topstep | Session $1,300 | $4,302 | $9,702 | $8,029 | PASS | $4,171 / $1,023 |
+| IQ | Session $900 | −$11,698 | −$6,871 | $34,413 | fail | −$1,960 / −$2,517 |
+
+**Theory "different strategies fit different firms": SUPPORTED by the rule.** Topstep passes with the session streams,
+Lucid's choice is W.
+
+The support comes from eligibility (Topstep allows only the session streams for Jx), not from economics. Where all three
+strategies are allowed (Lucid, DayTraders), the strategy that wins 2021–23 is W at both, and W fails 2024–26 at DayTraders.
+
+**Information (not choices):**
+- Z at Lucid $1,300 makes $31,321 in 2024–26.
+- Z at DayTraders $900 makes $7,195, but needs $36.8K cash.
+
+Re-run identity: see the ledger row.

@@ -1,0 +1,36 @@
+FIRMFIT: strategy x firm, 5 accounts, corrected engine (certain-only), worse of on-time and 1 min late;
+net $/yr after fees, FX, CrossTrade ($588/yr per user) or Topstep API; max cash over 2021-26
+
+firm             strategy          2016-20   2021-23   2024-26  max cash
+Lucid            Z $900              2,737     3,189    21,624    19,635
+Lucid            Z $1,300            8,979    17,257    31,321    10,420
+Lucid            W $900             -2,343    20,105     1,904     6,812
+Lucid            W $1,300            1,148    33,752    24,046     7,208
+Lucid            Session $900        2,437     5,517     9,557     3,767
+Lucid            Session $1,300      3,264     7,878     9,156     5,766
+DayTraders $105  Z $900            -11,275     3,511     7,195    36,825
+DayTraders $105  Z $1,300           -4,676       365     4,110    36,925
+DayTraders $105  W $900             -7,845     5,064    -6,780    23,550
+DayTraders $105  W $1,300           -9,159    36,738      -724    22,806
+DayTraders $105  Session $900       -4,356    -3,959     2,748    10,960
+DayTraders $105  Session $1,300     -5,446      -485    -1,239    12,365
+DayTraders $99   Z $900            -10,430     4,191     7,718    34,785
+DayTraders $99   Z $1,300           -3,669     1,222     5,009    34,315
+DayTraders $99   W $900             -7,414     5,448    -6,355    22,260
+DayTraders $99   W $1,300           -8,541    37,250        63    20,706
+DayTraders $99   Session $900       -4,049    -3,520     3,126    10,144
+DayTraders $99   Session $1,300     -5,007        14      -659    11,465
+Topstep          Session $900           30    -1,123     6,038     6,927
+Topstep          Session $1,300      2,176     4,302     9,702     8,029
+IQ               Session $900      -10,272   -11,698    -6,871    34,413
+IQ               Session $1,300    -11,645   -17,348    -9,672    51,106
+
+Choice per firm by 2021-23 (worse-of); 2024-26 read once. PASS: 2024-26 >= $3,000, 2021-23 >= $0, cash <= $15,000
+  Lucid             -> W $1,300: 2021-23 $33,752, 2024-26 $24,046, cash $7,208 -> PASS | coin flip (1 acct, 2021-23): real $8,514/yr, flips median $118 (54% > 0)
+  DayTraders $105   -> W $1,300: 2021-23 $36,738, 2024-26 $-724, cash $22,806 -> fail | coin flip (1 acct, 2021-23): real $12,356/yr, flips median $-2,692 (2% > 0)
+  DayTraders $99    -> W $1,300: 2021-23 $37,250, 2024-26 $63, cash $20,706 -> fail | coin flip (1 acct, 2021-23): real $12,440/yr, flips median $-2,506 (2% > 0)
+  Topstep           -> Session $1,300: 2021-23 $4,302, 2024-26 $9,702, cash $8,029 -> PASS | coin flip (1 acct, 2021-23): real $4,171/yr, flips median $1,023 (66% > 0)
+  IQ                -> Session $900: 2021-23 $-11,698, 2024-26 $-6,871, cash $34,413 -> fail | coin flip (1 acct, 2021-23): real $-1,960/yr, flips median $-2,517 (0% > 0)
+
+THEORY 'different strategies fit different firms': SUPPORTED (Lucid's choice: W)
+FIRMS PASSING: Lucid (W), Topstep (Session)
