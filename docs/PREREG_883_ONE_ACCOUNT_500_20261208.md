@@ -62,3 +62,14 @@ DLL cap is then applied to the day's total.
 - The pick was chosen from 13 candidates on the same history, so it is optimistic. ES NY's SEARCH (2016–20) was only
   $1,509/yr.
 - W at $1,300: SEARCH was only $74/yr. Under `certain_only`, W is far below its old allow-rule figures ($11.4K).
+
+## Addendum B (2026-12-08, information): cash covering 50% of starts
+Jx asked for the 50% level. Same `start_job` as above (incl. CrossTrade), for the pick and W. Output:
+`docs/jx_runs/one_account_50pct_883b.txt` (`uv run python -m scripts.one_account_50pct_883b`, re-run identical).
+
+| One Lucid account | 50% | 55% | 75% | 90% | 2024–25 starts, 50% |
+|---|---|---|---|---|---|
+| ES NY $1,300 | $1,137 | $1,273 | $1,783 | $2,911 | $1,270 |
+| W $1,300 | $1,611 | $1,826 | $3,314 | $4,363 | $1,192 |
+
+For comparison, the 5-account plan (#881, incl. CrossTrade): 50% $2,702, 90% $5,880.
