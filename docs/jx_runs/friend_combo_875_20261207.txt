@@ -1,0 +1,87 @@
+#875: 1000 combinations, corrected model + certain_only, worst of strict and 1-min-late, one account
+
+  W         n= 1874 same-bar 2% | Lucid -137/5,542/3,370 | Topstep -312/3,256/607
+  orig900   n= 2178 same-bar 2% | Lucid -113/102/3,353 | Topstep -106/281/1,048
+  orig1300  n= 2178 same-bar 2% | Lucid 1,479/1,976/5,171 | Topstep -273/117/2,199
+  BENCHMARK (best of the three per cell) Lucid 1,479/5,542/5,171 | Topstep -106/3,256/2,199  (SEARCH/VALIDATE/HOLDOUT $/yr)
+
+Top 30 by VALIDATE (min over firms):
+   837 [refine ] VALIDATE $ 15,340 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   902 [refine ] VALIDATE $ 14,774 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   781 [refine ] VALIDATE $ 14,707 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=50.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   757 [refine ] VALIDATE $ 13,879 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+   777 [refine ] VALIDATE $ 13,791 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.25, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   696 [guided ] VALIDATE $ 13,470 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   755 [refine ] VALIDATE $ 13,042 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+   784 [refine ] VALIDATE $ 13,027 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=840, require_choch=True, risk=1300
+   783 [refine ] VALIDATE $ 12,976 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+   778 [refine ] VALIDATE $ 12,914 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   814 [refine ] VALIDATE $ 12,883 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+   790 [refine ] VALIDATE $ 12,750 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   843 [refine ] VALIDATE $ 12,743 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=50.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   840 [refine ] VALIDATE $ 12,737 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   821 [refine ] VALIDATE $ 12,663 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=45, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   807 [refine ] VALIDATE $ 12,654 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=45, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   827 [refine ] VALIDATE $ 12,427 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=45, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+   659 [guided ] VALIDATE $ 12,424 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   766 [refine ] VALIDATE $ 12,416 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   895 [refine ] VALIDATE $ 12,372 same-bar 2% | lookback_candles=6, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=840, require_choch=True, risk=1300
+   805 [refine ] VALIDATE $ 12,331 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   769 [refine ] VALIDATE $ 12,322 same-bar 1% | lookback_candles=6, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   900 [refine ] VALIDATE $ 12,232 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   767 [refine ] VALIDATE $ 12,023 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=840, require_choch=True, risk=1300
+   771 [refine ] VALIDATE $ 12,012 same-bar 1% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   773 [refine ] VALIDATE $ 11,997 same-bar 1% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+   810 [refine ] VALIDATE $ 11,996 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   353 [guided ] VALIDATE $ 11,957 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   813 [refine ] VALIDATE $ 11,940 same-bar 2% | lookback_candles=7, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=50.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+   791 [refine ] VALIDATE $ 11,916 same-bar 2% | lookback_candles=7, min_penetration=1.0, confirm_within_bars=50, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+
+His original EARLY 2010-15 (better of $900/$1,300): Lucid $-654, Topstep $-663
+
+Step 1: top 20 by VALIDATE with VALIDATE >= benchmark at both firms: 20
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $15,340 S $1,327 EARLY $184 | Topstep V $18,114 S $1,290 EARLY $-201 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $14,774 S $1,071 EARLY $-425 | Topstep V $17,259 S $915 EARLY $-642 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=50.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $14,707 S $-518 EARLY $-586 | Topstep V $15,386 S $645 EARLY $-773 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $13,879 S $1,551 EARLY $-811 | Topstep V $16,399 S $1,857 EARLY $-673 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.25, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $13,791 S $-84 EARLY $-540 | Topstep V $15,525 S $1,135 EARLY $-735 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $13,470 S $-139 EARLY $-586 | Topstep V $15,436 S $236 EARLY $-773 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $13,042 S $3,232 EARLY $-782 | Topstep V $15,584 S $2,858 EARLY $-646 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=840, require_choch=True, risk=1300
+     Lucid V $13,027 S $547 EARLY $-768 | Topstep V $15,589 S $732 EARLY $-940 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=60.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,976 S $-165 EARLY $-667 | Topstep V $14,571 S $921 EARLY $-967 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=30, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=60.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,914 S $338 EARLY $-418 | Topstep V $14,602 S $159 EARLY $-842 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,883 S $466 EARLY $-854 | Topstep V $15,356 S $-35 EARLY $-678 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $13,080 S $308 EARLY $-955 | Topstep V $12,750 S $372 EARLY $-913 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=50.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $13,793 S $232 EARLY $-198 | Topstep V $12,743 S $1,153 EARLY $-645 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=40, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=1.0, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,737 S $324 EARLY $-153 | Topstep V $13,621 S $710 EARLY $-576 | same-bar 1% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=0.5, confirm_within_bars=45, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,663 S $946 EARLY $-719 | Topstep V $18,367 S $1,134 EARLY $-967 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=0.5, confirm_within_bars=45, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,654 S $426 EARLY $-969 | Topstep V $15,311 S $-233 EARLY $-940 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=0.5, confirm_within_bars=45, min_fvg_size=0.25, entry_at=shallow, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=3.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,427 S $762 EARLY $-826 | Topstep V $14,118 S $1,400 EARLY $-978 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.25, entry_at=mid, stop_buffer_points=0.25, target_r=1.25, max_risk_points=40.0, min_risk_points=1.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,424 S $167 EARLY $-969 | Topstep V $15,291 S $519 EARLY $-713 | same-bar 2% | plateau ok -> dropped
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300
+     Lucid V $12,416 S $2,665 EARLY $-276 | Topstep V $12,509 S $3,573 EARLY $-639 | same-bar 2% | plateau ok -> vetted
+  lookback_candles=6, min_penetration=0.5, confirm_within_bars=40, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=840, require_choch=True, risk=1300
+     Lucid V $12,372 S $139 EARLY $-189 | Topstep V $14,243 S $1,277 EARLY $-573 | same-bar 2% | plateau ok -> dropped
+
+Step 3 (kill-only, 4th look at 2024-26): HOLDOUT >= 1.20 x benchmark at both firms, top 3 of 1:
+  lookback_candles=7, min_penetration=1.0, confirm_within_bars=45, min_fvg_size=0.5, entry_at=mid, stop_buffer_points=0.5, target_r=1.25, max_risk_points=40.0, min_risk_points=5.0, session_end=900, require_choch=True, risk=1300: Lucid $1,965 vs $5,171 | Topstep $310 vs $2,199 -> killed
+
+VERDICT #875: no setting beats the better of W and his original by the registered margin

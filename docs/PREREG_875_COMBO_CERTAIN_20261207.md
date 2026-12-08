@@ -76,3 +76,14 @@ There is **no PASS from history.** A survivor becomes a candidate only. It goes 
 - The first merge was stopped part-way through Step 2 and its output discarded. It had printed Step 1 (unchanged by
   this fix) and SEARCH/VALIDATE for 10 shortlisted settings, but no HOLDOUT for any of them. Rules, thresholds and the
   shortlist are unchanged.
+
+## Result (2026-12-08 02:50 UTC; `docs/jx_runs/friend_combo_875_20261207.txt`, re-run identical; ledger C875): FAIL
+- **Benchmark** ($/yr SEARCH / VALIDATE / HOLDOUT): Lucid $1,479 / $5,542 / $5,171; Topstep −$106 / $3,256 / $2,199
+  (best per cell of W, original $900 and original $1,300). His original's EARLY 2010–15: Lucid −$654, Topstep −$663.
+- **Step 1:** 20 settings beat the benchmark's VALIDATE at both firms ($12.4K–$18.1K a year in 2021–23). All are 1.25R at
+  $1,300, nearly all lookback 7; plateau check: none a lone peak.
+- **Step 2:** 19 dropped, because SEARCH 2016–20 (mostly −$500 to +$1,500) or EARLY 2010–15 fell below the benchmark. 1 vetted:
+  lookback 7, penetration 1.0, confirm 45, FVG 0.5, mid, buffer 0.5, 1.25R, max stop 40, min stop 5, 15:00, $1,300.
+- **Step 3 (kill-only):** that setting's HOLDOUT was Lucid $1,965 vs $5,171 and Topstep $310 vs $2,199, so it was killed.
+- **Reading:** the search found settings that fit 2021–23 only. Outside that period they do worse than W or his original.
+  Nothing goes to the forward log. W and his original at $1,300 remain the reference figures (FILLBARB).
