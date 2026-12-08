@@ -1,0 +1,16 @@
+ZSEARCH2 Stage 0: does picking settings have skill? 1000 corrected-engine settings, Lucid one account, worse of on-time and 1 min late, $/yr
+
+  rank correlation 2016-20 -> 2021-23: rho +0.440 (permutation p 0.000)
+  rank correlation 2021-23 -> 2024-26: rho +0.185 (permutation p 0.000)
+  rank correlation 2016-23 -> 2024-26: rho +0.194 (permutation p 0.000)
+
+  2024-26: top 50 by 2016-23 mean $1,437 | all 1,000 mean $1,508 | median $1,299 | Z $5,171
+  2016-23: top 50 mean $5,527 | all mean $2,400 | Z $1,665
+  settings beating Z in 2024-26: 4% of all; 2% of the top 50
+    top  10 by 2016-23: 2024-26 mean $  1,482
+    top  25 by 2016-23: 2024-26 mean $  1,117
+    top  50 by 2016-23: 2024-26 mean $  1,437
+    top 100 by 2016-23: 2024-26 mean $  1,703
+    top 200 by 2016-23: 2024-26 mean $  1,714
+
+STAGE 0: KILL picking one best setting (B1, B2); the neighbour ensemble (A) runs regardless

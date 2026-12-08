@@ -61,3 +61,69 @@ def stage0() -> bool:
 if __name__ == "__main__":
     if "--stage" in sys.argv and sys.argv[sys.argv.index("--stage") + 1] == "0":
         stage0()
+
+
+# ---------------------------------------------------------------- method A: neighbour ensemble (addendum A)
+NEIGH = [("lookback_candles", 3), ("lookback_candles", 5), ("min_penetration", 0.5), ("confirm_within_bars", 40),
+         ("min_fvg_size", 0.25), ("min_fvg_size", 0.75), ("entry_at", "shallow"), ("entry_at", "deep"),
+         ("stop_buffer_points", 0.5), ("stop_buffer_points", 2.0), ("target_r", 0.75), ("target_r", 1.25),
+         ("max_risk_points", 90.0), ("min_risk_points", 3.0), ("session_end", 14 * 60)]
+_BARS: list = []
+
+
+def _bk(args):
+    import scripts.lucid_levers_879_20261208 as P879
+    kw, risk, late = args
+    return P879.C875._book(_BARS[0], kw, risk, late)
+
+
+def stage_a() -> None:
+    import multiprocessing as mp
+
+    import pandas as pd
+
+    import scripts.lucid_levers_879_20261208 as P879  # sets the #877 model flags first
+    import scripts.lucid_live_843_20261201 as L
+    P877, C850, C875, M = P879.P877, P879.C850, P879.C875, P879.M
+    L.live_phase = P879._orig_live
+    _BARS.append(C875._bars())
+    kws = [{}] + [{k: v} for k, v in NEIGH]
+    jobs = [(kw, 1300.0, late) for late in (False, True) for kw in [{}]] + \
+           [(kw, 1300.0 / len(kws), late) for late in (False, True) for kw in kws]
+    with mp.get_context("fork").Pool(4) as pool:
+        books = pool.map(_bk, jobs, chunksize=1)
+    Z = {False: books[0], True: books[1]}
+    n = len(kws)
+    A = {False: pd.concat(books[2:2 + n], ignore_index=True).sort_values("exit_ts", kind="mergesort").reset_index(drop=True),
+         True: pd.concat(books[2 + n:], ignore_index=True).sort_values("exit_ts", kind="mergesort").reset_index(drop=True)}
+
+    def five(t, w):
+        st = [M.capped(M.window(C850.recost(t, "A"), w), 1200)] * 5
+        try:
+            rows, _, _ = L.plan(st, False, True, True)
+        except ValueError:
+            return 0.0, 0.0
+        _, yr, cash = M.pstats(L.series(rows, w), w)
+        return P877.fx(yr) - P877.CROSSTRADE, cash
+
+    print("ZSEARCH2 method A: Z + 15 one-step neighbours, each at $1,300/16, vs Z at $1,300; 5 LucidFlex 50K (S50 "
+          "pipeline), certain-only, net $/yr after FX and CrossTrade\n")
+    print(f"{'':<34}{'2016-20':>10}{'2021-23':>10}{'2024-26':>10}{'max cash':>10}{'trades':>8}")
+    res = {}
+    for name, B in (("Z", Z), ("A: neighbour ensemble", A)):
+        for late in (False, True):
+            vals = {w: five(B[late], w) for w in ("SEARCH", "VALIDATE", "HOLDOUT")}
+            res[(name, late)] = vals
+            print(f"{name + (' (1 min late)' if late else ' (on time)'):<34}" + "".join(f"{vals[w][0]:>10,.0f}" for w in vals)
+                  + f"{max(v[1] for v in vals.values()):>10,.0f}{len(B[late]):>8,}")
+    worst = {nm: {w: min(res[(nm, False)][w][0], res[(nm, True)][w][0]) for w in ("VALIDATE", "HOLDOUT")} for nm in ("Z", "A: neighbour ensemble")}
+    cash = {nm: max(res[(nm, lt)][w][1] for lt in (False, True) for w in ("VALIDATE", "HOLDOUT")) for nm in worst}
+    a, z = worst["A: neighbour ensemble"], worst["Z"]
+    ok = a["HOLDOUT"] >= 1.2 * z["HOLDOUT"] and a["VALIDATE"] >= z["VALIDATE"] and cash["A: neighbour ensemble"] <= 1.25 * cash["Z"]
+    print(f"\nworse of on-time and late: Z 2021-23 ${z['VALIDATE']:,.0f}, 2024-26 ${z['HOLDOUT']:,.0f} | "
+          f"A 2021-23 ${a['VALIDATE']:,.0f}, 2024-26 ${a['HOLDOUT']:,.0f}")
+    print(f"METHOD A: {'PASS (forward-log candidate)' if ok else 'FAIL (Z stays)'}")
+
+
+if __name__ == "__main__" and "--stage" in sys.argv and sys.argv[sys.argv.index("--stage") + 1] == "A":
+    stage_a()

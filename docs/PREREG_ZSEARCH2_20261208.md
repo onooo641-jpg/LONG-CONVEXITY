@@ -80,3 +80,34 @@ A pass makes the method a candidate for the forward log (NinjaTrader Sim), not f
 - Stages 1–2: `uv run python -m scripts.zsearch2_20261208 | tee docs/jx_runs/zsearch2_20261208.txt`
 
 Re-run once and confirm identical output.
+
+## Addendum A (2026-12-08, after Stage 0, before any Stage 1/2 figure)
+
+**Stage 0 result:** KILL for B1/B2. The top 50 by 2016–23 average $1,437 in 2024–26, below the all-settings mean of
+$1,508. ρ is 0.19.
+
+**PBO:** its only use was B's pass rule, so it is not computed.
+
+**Neighbours of Z (method A), fixed now.** Z's value is varied one step in the search space's ordering. Where Z's value
+lies outside the grid, the nearest grid value is its single neighbour.
+
+| Setting | Z's value | Neighbour values |
+|---|---|---|
+| lookback | 4 | 3, 5 |
+| penetration | 0.25 | 0.5 |
+| confirm | 30 | 40 |
+| FVG | 0.5 | 0.25, 0.75 |
+| entry point | mid | shallow, deep |
+| stop buffer | 1.0 | 0.5, 2.0 |
+| target | 1.0 | 0.75, 1.25 |
+| max stop | 120 | 90 |
+| min stop | 1.0 | 3.0 |
+| cut-off | 15:00 | 14:00 |
+
+That gives 15 neighbours. Together with Z, 16 books, each at $1,300 / 16 = $81.25 risk with the engine's own whole-micro
+sizing. Trades too small for one micro are not taken, as live.
+
+**A2 (information only, same rule):** Z plus the 4 neighbours closest in time-of-entry behaviour is NOT run. Choosing
+them would be selection.
+
+Run: `uv run python -m scripts.zsearch2_20261208 --stage A | tee docs/jx_runs/zsearch2_A_20261208.txt`.
