@@ -54,6 +54,10 @@ strategy, plus a search for other structural edges. README.md explains the busin
   it goes into ONE batched question for Jx, with the $/yr at stake. Otherwise drop it silently. Never send drip-fed
   emails; at most one batch, only when money is proven at stake (#882).
 
+- **Names (Jx, 2026-12-08):** "W" is **Jx's** strategy (the settings he chose in #868, run on the sweep code,
+  `FRIEND_VARIANTS["ltf_sweep#868W"]`). "His original" / "the friend's strategy" is the friend's default settings.
+  "#829 session streams" are Jx's session ORB streams. Never call W the friend's strategy.
+
 ## Benchmark every idea against
 **Corrected 2026-11-26 (`docs/AUDIT_PRE_LIVE_20261126.md`): the loss limit is checked on OPEN P&L in real time.**
 `recycle()` now does this by default (`realtime_mll=True`, needs the `mae_usd` column `simulate` adds); figures made before
