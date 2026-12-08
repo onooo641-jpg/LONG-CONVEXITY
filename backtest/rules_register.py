@@ -292,3 +292,30 @@ def status(product: str) -> dict[str, list[str]]:
     for s in ("unknown", "risk", "modelled", "ok"):
         out[s] = [c for c, v in rows.items() if v[0] == s]
     return out
+
+
+# ---------------------------------------------------------------------- #879 (2026-12-08): LucidFlex 100K / 150K
+def _lucid_big(size: str, dll: str, price: str, mll: str, payout: str, scaling: str) -> dict[str, tuple[str, str, str]]:
+    rows = dict(REGISTER["LucidFlex 50K (own streams #829)"])
+    rows.update({
+        "fees_price_reset_activation": ("risk", LUCID + "11404620", f"{price} (list x 0.70, as the 50K checkout); list "
+                                        "price as sensitivity. Jx confirms at checkout."),
+        "eval_target_drawdown": ("modelled", LUCID + "12945790", mll),
+        "daily_loss_limit": ("risk", LUCID + "16226050", f"DLL-on configuration; amount not on the Flex pages: {dll} "
+                             "assumed (LucidPro value, 12890122). Support Q26."),
+        "funded_drawdown_lock": ("modelled", LUCID + "12945815", "EOD, locks at +$100; payout locks it."),
+        "payout_rules": ("modelled", LUCID + "12945796", payout),
+        "scaling_plan_contract_caps": ("modelled", LUCID + "12945808", scaling),
+        "move_to_live_or_callup": ("risk", LUCID + "16558826", f"Payout 5 -> all live ({size} live drawdown and live "
+                                   "scaling 15245873 modelled). Same cooldown risk as 50K (Q16)."),
+    })
+    return rows
+
+
+REGISTER["LucidFlex 100K (own streams #829)"] = _lucid_big(
+    "100K", "$1,800", "$195 / reset $195", "$6,000 target, $3,000 EOD, lock +$100 at +$3,100.",
+    "5 days >= $200, 50% up to $2,500, min $500, 90%, 5 payouts.", "Funded 30/40/50/60 micros at <1K/<2K/<3K/3K+; eval 60.")
+REGISTER["LucidFlex 150K (own streams #829)"] = _lucid_big(
+    "150K", "$2,700", "$265 / reset $265", "$9,000 target, $4,500 EOD, lock +$100 at +$4,600.",
+    "5 days >= $250, 50% up to $3,000, min $500, 90%, 5 payouts.",
+    "Funded 40/50/60/80/100 micros at <1K/<2K/<3K/<4.5K/4.5K+; eval 100.")

@@ -147,3 +147,7 @@ Send the same short email to each (Leeloo, Savius, Swiss Firmup, Hola Prime Futu
     Thank you."
 
 If a firm answers yes to (1), (2) and (3), it goes through the full rules check (`backtest/rules_register.py`) and pricing (#861).
+
+## Lucid (bigger LucidFlex accounts, #879; added 2026-12-08)
+26. "Hello, for LucidFlex 100K and 150K with the Daily Loss Limit ON: what is the daily loss limit amount for each size,
+    and what is the current one-time price and reset price for each? Thank you."
