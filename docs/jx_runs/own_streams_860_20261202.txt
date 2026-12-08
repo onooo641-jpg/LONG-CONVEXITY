@@ -1,0 +1,19 @@
+#860 Stage 1: #829's five own streams at IQ Capital Flex 50K, 5 accounts, risk $900
+
+PASS (per fill rule, worse DLL reading, end-of-day model): 2021-26 >= $5,000/yr, holdout >= $3,000/yr, cash <= $5,000
+
+  touch: trades 2016-26 6568; exits in the fill minute 0.03% (upper bound on trades held < 15 s; IQ needs >= 50% held > 15 s)
+  through: trades 2016-26 6505; exits in the fill minute 0.03% (upper bound on trades held < 15 s; IQ needs >= 50% held > 15 s)
+  touch    soft DLL  EOD             2021-26 $ -1,888/yr (cash $20,800) | holdout $   -773/yr
+  touch    soft DLL  real-time info  2021-26 $ -5,133/yr (cash $31,914) | holdout $ -4,974/yr
+  touch    hard DLL  EOD             2021-26 $ -1,888/yr (cash $20,800) | holdout $   -773/yr
+  touch    hard DLL  real-time info  2021-26 $ -5,133/yr (cash $31,914) | holdout $ -4,974/yr
+  -> touch worse reading: $-1,888/yr, holdout $-773/yr, cash $20,800: fails the bars
+
+  through  soft DLL  EOD             2021-26 $ -1,284/yr (cash $19,939) | holdout $   -949/yr
+  through  soft DLL  real-time info  2021-26 $ -5,391/yr (cash $31,394) | holdout $ -7,195/yr
+  through  hard DLL  EOD             2021-26 $ -1,284/yr (cash $19,939) | holdout $   -949/yr
+  through  hard DLL  real-time info  2021-26 $ -5,391/yr (cash $31,394) | holdout $ -7,195/yr
+  -> through worse reading: $-1,284/yr, holdout $-949/yr, cash $19,939: fails the bars
+
+VERDICT #860 (IQ Capital Flex 50K, own streams): FAIL

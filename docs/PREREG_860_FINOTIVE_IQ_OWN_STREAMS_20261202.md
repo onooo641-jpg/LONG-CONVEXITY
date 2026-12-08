@@ -85,3 +85,15 @@ writing.
   checked on the book and printed).
 - Script `scripts/own_streams_860_20261202.py`; output `docs/jx_runs/own_streams_860_20261202.txt`; re-run identical;
   ledger OWN860; CANDIDATES #860.
+
+## Stage 1 result, IQ (2026-12-08; `docs/jx_runs/own_streams_860_20261202.txt`, re-run identical; ledger OWN860): FAIL
+| Fill rule | 2021–26 $/yr (EOD model) | Holdout $/yr | Cash |
+|---|---|---|---|
+| touch | −$1,888 | −$773 | $20,800 |
+| through | −$1,284 | −$949 | $19,939 |
+
+- Soft and hard DLL readings are identical (a one-trade-a-day stream at $900 risk never reaches $1,300). Real-time model
+  (information): −$5.1K to −$7.2K. Fill-minute exits 0.03%, so the 15-second rule is not a problem.
+- Reading: IQ's payout cap ($1,000 at 50% of profit), $3,000 target and $49/mo API fee per account (~$2.9K/yr for 5
+  accounts) consume the streams' edge. The same book makes $12.9K/yr at Lucid. IQ is not added to the plan.
+  Finotive stays unpriced until its commission is known (Q21).
