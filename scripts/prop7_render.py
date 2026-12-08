@@ -77,6 +77,23 @@ FIRMS = {
                    "https://help.earn2trade.com/en/collections/15877353-start-here-programs",
                    "https://www.earn2trade.com/access", "https://www.earn2trade.com/pricing",
                    "https://help.earn2trade.com/en/"], ("help.earn2trade.com", "www.earn2trade.com")),
+    # PROPSEARCH8 (2026-12-08): firms new to the repo from Jx's outside list, plus Bulenox/BluSky bot re-check
+    "taurus": (["https://taurusarena.com/", "https://taurusarena.com/plans", "https://taurusarena.com/faq",
+                "https://help.taurusarena.com/"], ("taurusarena",)),
+    "phoenix": (["https://phoenixtraderfunding.com/", "https://www.phoenixtraderfunding.com/",
+                 "https://phoenixtraderfunding.com/faq"], ("phoenixtraderfunding",)),
+    "hyperticks": (["https://hyperticks.com/", "https://www.hyperticks.com/", "https://intercom.help/HyperTicks/en/"],
+                   ("hyperticks", "intercom.help")),
+    "futureify": (["https://futureify.com/", "https://www.futureify.com/", "https://help.futureify.com/"], ("futureify",)),
+    "propshop": (["https://propshoptrader.com/", "https://www.propshoptrader.com/", "https://help.propshoptrader.com/"],
+                 ("propshoptrader",)),
+    "nextprop": (["https://nextproptrader.com/", "https://www.nextproptrader.com/", "https://nextproptrader.com/faq"],
+                 ("nextproptrader",)),
+    "halcyon": (["https://halcyontraderfunding.com/", "https://www.halcyontraderfunding.com/",
+                 "https://halcyontraderfunding.com/faq"], ("halcyontraderfunding",)),
+    "bulenox": (["https://bulenox.com/", "https://bulenox.com/help/", "https://bulenox.com/faq"], ("bulenox",)),
+    "blusky": (["https://bluskytrading.com/", "https://www.bluskytrading.com/", "https://help.bluskytrading.com/"],
+               ("bluskytrading",)),
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
