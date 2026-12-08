@@ -57,8 +57,26 @@ def dt_own(book, variant, w):
         return M.pstats(sum(M.series(t, DT_RULES, None, w) for t in book.values()), w)
     r = {"C2": 450, "C3": 600, "C4": 900}[variant]
     acct = pd.concat([scaled(book[k], r / 900) for k in NQ3]).sort_values("exit_ts").reset_index(drop=True)
-    s = M.series(acct, DT_RULES, None, w)
+    s = M.series(daily(acct), DT_RULES, None, w)
     return M.pstats(5 * s, w)
+
+
+def daily(t):
+    """Addendum A: one row per trading day (recycle walks end-of-day limits one trade a day). Exact for trades that never
+    overlap: P&L adds up; the day's worst open loss is the worst of (closed P&L so far today - open trade's adverse move)."""
+    rows = []
+    for _, g in t.sort_values("entry_ts").groupby("trading_date", sort=True):
+        before = g["net_pnl"].cumsum().shift(fill_value=0.0)
+        worst = max(0.0, float((g["mae_usd"] - before).max()), float((-g["net_pnl"].cumsum()).max()))
+        first = g.iloc[0].copy()
+        first["exit_ts"] = g["exit_ts"].max()
+        for c in ("net_pnl", "gross_pnl"):
+            first[c] = float(g[c].sum())
+        first["mae_usd"] = worst
+        first["mfe_usd"] = float((before + g["mfe_usd"]).max())
+        first["contracts"] = int(g["contracts"].max())
+        rows.append(first)
+    return pd.DataFrame(rows).sort_values("exit_ts").reset_index(drop=True)
 
 
 def overlaps(t):

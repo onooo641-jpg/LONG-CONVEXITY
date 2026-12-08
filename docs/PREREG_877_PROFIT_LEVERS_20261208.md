@@ -50,3 +50,9 @@ drops a later order that would oppose an open one, using only orders already liv
 ## Execution
 `uv run python -m scripts.profit_levers_877_20261208 | tee docs/jx_runs/profit_levers_877_20261208.txt`; re-run once and
 confirm identical; ledger LEV877; CANDIDATES #877.
+
+## Addendum A (2026-12-08, mechanical, before any Part C result)
+The first run stopped at Part C: `recycle()` refuses more than one trade per trading day for end-of-day limits. The three
+NQ streams never overlap (the run printed 0 overlapping trades), so each packed account's day is collapsed into one row:
+P&L summed; the day's worst open loss = max(0, max over trades of (adverse move − closed P&L earlier that day), worst
+closed-P&L dip). This is exact for non-overlapping trades. Parts A and B (already printed) are unchanged; rules unchanged.
