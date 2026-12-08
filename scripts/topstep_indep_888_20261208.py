@@ -110,7 +110,7 @@ def shifted(fr):
 def one(args):
     k, risk, w = args
     t = _ST[k]
-    if t.empty or "exit_ts" not in t or M.window(t, w).empty:
+    if t.empty or "exit_ts" not in t or len(M.window(t, w)) < 2:   # addendum B: <2 trades scores $0
         return args, 0.0
     return args, M.pstats(M.series(scaled(t, risk / 900), TS_RULES, None, w), w)[1]
 

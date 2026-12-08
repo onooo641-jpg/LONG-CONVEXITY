@@ -76,3 +76,7 @@ A pass here makes the streams **candidates only**. Before any money they need th
 replay, as #822/#829) and a Sim forward run.
 
 Kill early if no stream survives step 2 with SEARCH > 0.
+
+## Addendum B (after a crash, before any result was printed)
+The first run crashed in the loss-limit model on `OR5 ES`, which has 1 trade in 10 years (`OR5 NQ` has 0). Mechanical fix:
+a stream with fewer than 2 trades in a window scores $0 there. No rule, pool or bar changed.
