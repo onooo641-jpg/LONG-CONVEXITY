@@ -1961,3 +1961,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - **#891.** Keep $1,300 in both phases.
   - **Conclusion:** more config searching mostly finds luck. The New York streams need the forward log (Sim via
     `ninjatrader/SessionOrbJx.cs`) before money. Next: #887 (price the unclear firms as if allowed).
+- **2026-12-08 10:25 check-in:** no new prop data. Forward log current to 7 Dec (8 Dec after the close); no radar run since 47816157490. Done since 08:25: Topstep independent strategies FAIL; 2010-15 test kills the two NY own streams; selection haircut 48%; eval/funded risk split: keep $1,300. Running: like-for-like comparison his original vs W vs own streams, before/after the fill-bar fix.
