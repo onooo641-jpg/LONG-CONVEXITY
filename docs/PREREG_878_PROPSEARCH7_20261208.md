@@ -122,3 +122,14 @@ Prop's 29-firm directory and Prop Firm Match's Malaysia + algo list now has one 
 | Swiss Firmup | dedicated "$5,000 Algo account" | **Not found** in any source. Funded accounts are real brokerage accounts (Sweet Futures / Dorman, third-party). | unresolved; email |
 | TradersYard | proprietary platform | Consistent with its own help centre (web/mobile platform). NinjaTrader not stated. | unresolved; email |
 | LifeUp | NinjaTrader via Tradovate, Malaysia unknown | Consistent. Official rule 1.7 bans external programs not authorised by LifeUp/NinjaTrader. | unresolved; email |
+
+## Addendum (2026-12-09): Uprofit re-checked (Jx: firms killed for the platform come back if another service works)
+
+Stored official pages (`prop7_render_savius_..._tradovateprop.json.gz`, help article 38280308499604 "Trading Best
+Practices Guide"): "use only platforms, connections, and tools authorized by UProfit. Automated systems, bots,
+algorithms, or artificial intelligence tools that place or manage orders require written authorization from UProfit";
+copying only through UProfit's built-in tool, no third-party copiers. Platforms are TradingView and Tradoverse only, so
+running the bot needs both written bot authorization and an order connection UProfit has not authorized (TradingView has
+no native automated order path into a prop account without a third-party bridge). Also: max 3 Virtual Live accounts,
+then one Funded Live account; monthly subscriptions. **KILL stands** (no permitted way to run a bot without written
+permission for two things; not priced).
