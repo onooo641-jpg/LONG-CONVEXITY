@@ -1,0 +1,20 @@
+#880 cancel the entry once the target trades first; $1,300; corrected model, certain_only; worse of on-time and 1 min late; $/yr SEARCH / VALIDATE / HOLDOUT
+
+W:
+  K0 trades  1874 (+0%) | Lucid    -137 /   5,542 /   3,370 || Topstep    -312 /   3,256 /     607
+  K1 trades   315 (-83%) | Lucid    -748 /    -500 /     863 || Topstep    -614 /    -543 /     -12
+  K2 trades   228 (-88%) | Lucid    -748 /    -882 /     462 || Topstep    -851 /    -912 /    -630
+  K3 trades   246 (-87%) | Lucid    -748 /    -882 /     110 || Topstep    -851 /    -961 /    -630 | verdicts used {'TAF': 18, 'FAT': 66, 'none': 3}
+  cancelled by K2: 1646 trades; their K0 result: mean $-57, total $-94,020
+  DECISION W at Lucid: keep current (no cancel)
+  DECISION W at Topstep: keep current (no cancel)
+
+orig:
+  K0 trades  2178 (+0%) | Lucid   1,479 /   1,976 /   5,171 || Topstep    -273 /     117 /   2,199
+  K1 trades   880 (-60%) | Lucid    -217 /     -79 /   5,869 || Topstep    -383 /    -804 /   1,003
+  K2 trades   855 (-61%) | Lucid    -577 /    -157 /   5,437 || Topstep    -363 /    -837 /   1,020
+  K3 trades   859 (-61%) | Lucid    -577 /    -184 /   5,437 || Topstep    -363 /    -837 /   1,020 | verdicts used {'TAF': 4, 'FAT': 20, 'none': 1}
+  cancelled by K2: 1323 trades; their K0 result: mean $-111, total $-146,642
+  DECISION orig at Lucid: keep current (no cancel)
+  DECISION orig at Topstep: keep current (no cancel)
+

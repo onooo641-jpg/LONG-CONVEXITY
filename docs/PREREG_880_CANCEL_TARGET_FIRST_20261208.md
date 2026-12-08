@@ -39,3 +39,29 @@ the order goes live and before it fills. K3's verdicts are what the live price f
 ## Execution
 `uv run python -m scripts.cancel_880_20261208 | tee docs/jx_runs/cancel_880_20261208.txt`; re-run once and confirm
 identical; ledger CAN880; CANDIDATES #880.
+
+## Result (2026-12-08; `docs/jx_runs/cancel_880_20261208.txt`, re-run identical)
+**Keep both strategies as they are (no cancel), at both firms.**
+
+**How much the rule cancels.** Most of the friend's fills come after price has already traded at the target: K1 (target in
+an earlier bar) cancels **83% of W's trades** and 60% of the original's; K2 cancels 88% and 61%.
+
+**What those trades are worth.** On their own, the cancelled trades lose on average: W −$57/trade (total −$94K over
+2016–26); the original −$111/trade (total −$147K). Removing them still makes every prop result worse, because the few trades
+left (W about 21 a year) are too rare to pass evaluations and earn payouts against the fixed monthly and API costs.
+
+$/yr SEARCH / VALIDATE / HOLDOUT (worse of on-time and 1 min late):
+
+| | K0 (current) | K2 | K3 (tick-true) |
+|---|---|---|---|
+| W at Lucid | −$137 / $5,542 / $3,370 | −$748 / −$882 / $462 | −$748 / −$882 / $110 |
+| W at Topstep | −$312 / $3,256 / $607 | −$851 / −$912 / −$630 | −$851 / −$961 / −$630 |
+| Original at Lucid | $1,479 / $1,976 / $5,171 | −$577 / −$157 / $5,437 | −$577 / −$184 / $5,437 |
+| Original at Topstep | −$273 / $117 / $2,199 | −$363 / −$837 / $1,020 | same as K2 |
+
+The Databento verdicts settled 87 of W's same-minute cases (66 target first, 18 fill first, 3 none) and 25 of the
+original's.
+
+**What it means.** The friend's prop results depend on trade frequency, including many entries filled after the move.
+There is no simple rule that keeps the frequency and drops the late fills. The engine switch stays in the code, default
+`"off"`, so nothing existing changed.
