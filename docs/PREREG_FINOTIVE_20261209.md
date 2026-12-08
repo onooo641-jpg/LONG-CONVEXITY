@@ -38,3 +38,16 @@ Coin flip (1 account, 2021–23, 200 runs, seed 1) as information. A pass goes i
 (commission + ownership verification), with the $/yr at stake.
 
 Command: `uv run python -m scripts.finotive_20261209 | tee docs/jx_runs/finotive_20261209.txt`. Re-run once, identical.
+
+## Result (2026-12-09, `docs/jx_runs/finotive_20261209.txt`, re-run identical)
+
+| Cell (5 accounts, worse of on-time / late) | 2021–23 | 2024–26 | Max cash |
+|---|---|---|---|
+| W $1,300 (chosen on 2021–23) | $6,135 | −$13,781 | $59,456 |
+| Session $1,300 | −$10,504 | −$8,322 | $32,327 |
+| Z $900 | −$15,495 | −$1,345 | $62,261 |
+
+**FAIL.** Every cell loses in 2024–26. Coin flip (1 account, 2021–23): real $2,484/yr, flips median −$4,324 (0% > 0):
+Finotive's rules ($1,000 drawdown room to $2,000 lock, +$500 cycles, $2,000 cap, end after 5 payouts) take money
+from a zero-edge trader. Information: commission $1.24 → 2024–26 −$9,214; $2.50 → −$13,292; $107 promo → −$3,970.
+No batched question for Finotive.
