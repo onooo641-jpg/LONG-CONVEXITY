@@ -120,3 +120,14 @@ Strategies, windows, choice and PASS bar exactly as FIRMFIT:
 that question: bot approval (Terms vs FAQ) and NinjaTrader through Rithmic.
 
 Command: `uv run python -m scripts.nextprop_20261208 | tee docs/jx_runs/nextprop_20261208.txt`. Re-run once, identical.
+
+## Addendum B (2026-12-08, pass 2 render `prop7_render_phoenixfaq_bulenoxfaq_propshopfaq_bluskyfaq.json.gz`)
+
+| Firm | Finding (official page) | Stage 0 |
+|---|---|---|
+| Phoenix | faq/detail/2/83 "Prohibited everywhere: ... **HFT and EA bots. Automated systems that trade without you** ... what we cannot fund is software trading in your place"; also bans "account rolling or account stacking" | **KILL (2)** |
+| Bulenox | FAQ (JSON-LD): "Yes. Bots, algorithms and trade copiers are permitted ... **Only user-built tools intended solely for the account owner's personal use** ... Commercial, shared, rented or publicly distributed automation tools are not allowed"; +$100/mo for Rithmic via third-party API; NinjaTrader 8 free licence on the Master Account; Malaysia **not** on the restricted list; up to 5 Master accounts | **Survives for Jx's own session streams only** (Z and W run the friend's code: out). Payout/consistency/activation are in the Help Center: pass 3 |
+| BluSky | Malaysia not restricted; no automation statement on the pages read; #856 already KILLed it (one account after 3 funded breaches, $10K profit ceiling then accounts merged at call-up, no explicit own-bot permission) | **KILL stands (#856)**; conduct article read in pass 3 for the record only |
+| PropShop | OFAC-listed countries only excluded (Malaysia fine); Tickblaze/Rithmic; answer to "Can I automate trades or copy between accounts?" loads only on click | pass 3 (click-to-expand, public text) |
+
+Bulenox pricing (session streams × $900/$1,300, FIRMFIT bar) is pre-registered in addendum C once its Help Center rules are read.
