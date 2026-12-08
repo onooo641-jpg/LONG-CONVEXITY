@@ -56,3 +56,8 @@ The first run stopped at Part C: `recycle()` refuses more than one trade per tra
 NQ streams never overlap (the run printed 0 overlapping trades), so each packed account's day is collapsed into one row:
 P&L summed; the day's worst open loss = max(0, max over trades of (adverse move − closed P&L earlier that day), worst
 closed-P&L dip). This is exact for non-overlapping trades. Parts A and B (already printed) are unchanged; rules unchanged.
+
+## Addendum B (2026-12-08, mechanical)
+Part C printed all four variants, and none met the $8,000 cash bar in every window (C1 needs $19,337 in SEARCH). The pick
+step then had no candidate and crashed. Per the rule's intent, no qualifying variant means the current choice (C1) is
+kept. Code changed only for that empty case; Part D then runs with C1.

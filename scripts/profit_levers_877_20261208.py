@@ -42,7 +42,10 @@ def job_a(args):
 
 def adopt(cands, cur, ok_cash=lambda k: True):
     """cands: {key: {window: $/yr}}; pick best VALIDATE (cash-ok); adopt only if SEARCH and HOLDOUT >= current."""
-    pick = max((k for k in cands if ok_cash(k)), key=lambda k: cands[k]["VALIDATE"])
+    ok = [k for k in cands if ok_cash(k)]
+    if not ok:                                      # addendum B: nothing meets the cash bar -> keep the current choice
+        return None, cur
+    pick = max(ok, key=lambda k: cands[k]["VALIDATE"])
     keep = all(cands[pick][w] >= cands[cur][w] for w in ("SEARCH", "HOLDOUT"))
     return pick, (pick if keep else cur)
 
