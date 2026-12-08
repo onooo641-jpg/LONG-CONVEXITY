@@ -247,6 +247,8 @@ class XFARules:
     intraday_trail_eval: bool = False
     #: Evaluation passes only after at least this many trading days in it (NextPropTrader: 5). None = no minimum.
     combine_min_days: int | None = None
+    #: Evaluation needs this many days with day P&L >= ``winning_day_min`` before it can pass (FFN Standard MAX: 5).
+    combine_min_winning_days: int | None = None
     #: Consistency measured over the funded account's whole history, not since the last payout (NextPropTrader "Daily
     #: Lucky Punch": best day <= ``consistency_target`` x total net profit since the account was created, payouts
     #: included). False = since the last payout (Topstep, default).
@@ -520,9 +522,13 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
         if not funded:
             account.best_day = max(account.best_day, day)
             account.days_traded += 1
+            if rules.combine_min_winning_days is not None and day >= rules.winning_day_min:
+                account.winning_days += 1
             consistent = (rules.combine_consistency is None
                           or account.best_day <= rules.combine_consistency * account.balance)
             if rules.combine_min_days is not None and account.days_traded < rules.combine_min_days:
+                consistent = False
+            if rules.combine_min_winning_days is not None and account.winning_days < rules.combine_min_winning_days:
                 consistent = False
             target = rules.phase2_target if account.phase == 2 else rules.profit_target
             if account.balance >= target and consistent and not hard_dll:

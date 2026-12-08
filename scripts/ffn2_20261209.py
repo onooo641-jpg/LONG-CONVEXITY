@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import dataclasses as dc
 import multiprocessing as mp
+import sys
 
 import numpy as np
 
@@ -16,13 +17,16 @@ from scripts.radar_price import flip
 P877, C892, M, PF = FF.P877, FF.C892, FF.M, FF.PF
 WINS = FF.WINS
 FEES_YR = 12 * 49.0                 # CrossTrade per user
+ADD_A = "--addendum-a" in sys.argv
 COMM = 0.0                          # repo default per-trade cost already in net_pnl (as #849)
 
 
 def ffn(price_):
     r, dll = ffn_max(50, price_, 120.0, 100.0)
-    return dc.replace(r, activity_min_days=3, activity_min_days_funded=3, activity_day_min=-1e9,
-                      activity_window_days=29), dll
+    r = dc.replace(r, activity_min_days=3, activity_min_days_funded=3, activity_day_min=-1e9, activity_window_days=29)
+    if ADD_A:   # addendum A: evaluation needs 5 winning days >= $150 and 40% consistency (article 2.3)
+        r = dc.replace(r, combine_min_winning_days=5, winning_day_min=150.0, combine_consistency=0.40)
+    return r, dll
 
 
 FIN, DLL = ffn(89.0)
@@ -85,7 +89,7 @@ def main() -> int:
     jobs = [(s, r, lt, w) for s, r in CELLS for lt in (False, True) for w in WINS]
     with mp.get_context("fork").Pool(4) as pool:
         R = dict(pool.map(job, jobs, chunksize=1))
-    print("FFN Standard MAX 50K at $89 (50% off) + $120 activation, 3-in-29 activity rule (bots priced as allowed),\n"
+    print(("ADDENDUM A (eval: 5 winning days >= $150, 40% consistency)\n" if ADD_A else "") + "FFN Standard MAX 50K at $89 (50% off) + $120 activation, 3-in-29 activity rule (bots priced as allowed),\n"
           "5 accounts, corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade "
           f"(${FEES_YR:,.0f}/yr per user),\nrepo default trade cost, DLL ${DLL:,.0f} per-trade cap; "
           "max cash over 2021-26 incl. fees\n")

@@ -496,3 +496,41 @@ REGISTER["Traders Launch Futures 80% 100K/200K/300K (Z, W or own streams)"] = {
     "stacking_gambling_rolling": ("risk", TL + "faq", "Excessive martingale-style trading may trigger review; no rolling "
         "clause found."),
 }
+
+# Funded Futures Network Standard MAX 50K (Z, W or own streams). Official rules articles (app.fundedfuturesnetwork.com/
+# nexus/rules, stored data/public/propverify/*fundedfuturesnetwork*, read 2026-12-02/09). Written 2026-12-09 AFTER the
+# FFN2 run 1 (gate missed; recorded in docs/PREREG_FFN2_20261209.md addendum A).
+FFN = "app.fundedfuturesnetwork.com/nexus/rules/article-"
+REGISTER["FFN Standard MAX 50K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", FFN + "12-1", "Restricted list (Afghanistan ... Yemen) does not name Malaysia."),
+    "bots_own_strategy": ("risk", "fundedfuturesnetwork.com FAQ", "'Automated trading is allowed but at the discretion of "
+                          "FFN'; HFT bots / exploiting the sim banned."),
+    "coordination_other_people": ("risk", FFN + "7-1", "Same trades, signals or automated strategy on at most 5 accounts. Z/W "
+        "are the friend's code; the friend does not trade now (Jx 2026-12-07)."),
+    "hedging_cross_account_firm_user": ("risk", "fundedfuturesnetwork.com FAQ", "FAQ item 'Can I Hedge?' present, answer "
+        "not in the stored text; anti-hedge across own accounts modelled; plan-level filter must cover other firms."),
+    "account_caps": ("modelled", FFN + "7-1", "Max 5 sim funded accounts per user; 5 copy-traded at a time."),
+    "purchase_limits_availability": ("modelled", FFN + "8-2", "List $178; promos change often (50/60/70% codes, BOGO); "
+        "decision at $89 (50%), information at $178 and $71.20."),
+    "fees_price_reset_activation": ("modelled", FFN + "1-3", "Reset $100; activation $120 unless a promo waives it "
+        "(charged); funded reset not used."),
+    "commission": ("risk", FFN + "12-1", "Product/commission table not parsed; repo default trade cost used (as #849)."),
+    "eval_target_drawdown": ("modelled", FFN + "2-3", "$3,000 target; $2,000 EOD drawdown measured at 4:50 PM close."),
+    "eval_consistency_min_days_time_limit": ("modelled", FFN + "2-3", "5 winning days >= $150 and 40% consistency in the "
+        "evaluation (added in FFN2 addendum A); no time limit found."),
+    "daily_loss_limit": ("modelled", FFN + "3-2", "$1,250 soft (session lockout): per-trade cap."),
+    "funded_drawdown_lock": ("modelled", FFN + "4-2", "Buffer = EOD drawdown ($2,000); locks at buffer + $100 -> +$100."),
+    "payout_rules": ("modelled", FFN + "5-2", "Buffer built, balance >= buffer + $500, 40% consistency, min $500, only profit "
+        "since last payout, cap $1,000 (payouts 1-3; $1,250 later kept at $1,000), $10,000 per user per event; 80%."),
+    "scaling_plan_contract_caps": ("modelled", FFN + "2-3", "4 minis / 40 micros; limit set daily (3.5)."),
+    "move_to_live_or_callup": ("ok", FFN + "4-3", "Institution by Promotion Review (selected traders); not forced."),
+    "activity_inactivity": ("modelled", FFN + "6-5", "3 trading days with realised P&L >= $5 in every 29 days."),
+    "trading_hours_flat": ("ok", FFN + "3-4", "Flat by 4:50 PM ET or the account fails; streams are intraday."),
+    "news_rules": ("risk", FFN + "3-3", "Funded: flat (no positions, no orders) 1 min before to 1 min after T1 events "
+        "(CPI, NFP, GDP, FOMC) or liquidation and forfeit. Bot blackout required; not modelled."),
+    "hold_time_microscalping_hft": ("ok", FFN + "6-3", "Profit from trades <= 5 s ineligible if > 30% of a day's trades; "
+        "streams hold minutes."),
+    "copy_trading_limits": ("modelled", FFN + "7-1", "At most 5 accounts per strategy; > 5 fails all copied accounts."),
+    "device_ip_vps": ("risk", FFN, "No device/IP article in the stored set."),
+    "stacking_gambling_rolling": ("risk", FFN + "6-3", "No rolling clause found; risk manager may contact on rule-breaking style."),
+}
