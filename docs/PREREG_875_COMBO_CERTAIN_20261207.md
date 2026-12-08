@@ -72,7 +72,7 @@ There is **no PASS from history.** A survivor becomes a candidate only. It goes 
   therefore saw only December 2015 (20 trades for his original), and every setting scored the same EARLY as his original
   (Lucid −$52, Topstep −$38), so the EARLY condition in Step 2 could not drop anything.
 - **Fix:** EARLY now uses the full 1-minute history (`D.load("1m")`), as #873 did. SEARCH/VALIDATE/HOLDOUT results
-  (all from 2016 on) are unchanged; the 1,000 results are not re-run. EARLY checks run in a pool of 3 (speed only).
+  (all from 2016 on) are unchanged; the 1,000 results are not re-run. EARLY checks run in a pool of 3 on bars up to 2016-01-08 (speed and memory only; checked identical to the full history for his original at $900 and $1,300: Lucid −$983/−$654, Topstep −$724/−$663).
 - The first merge was stopped part-way through Step 2 and its output discarded. It had printed Step 1 (unchanged by
   this fix) and SEARCH/VALIDATE for 10 shortlisted settings, but no HOLDOUT for any of them. Rules, thresholds and the
   shortlist are unchanged.

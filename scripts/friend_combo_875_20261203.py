@@ -238,6 +238,7 @@ def fmt(kw):
 
 
 def main():
+    import pandas as pd
     bars = _bars()
     bench_parts = {}
     for name, (kw, risk) in BENCH.items():
@@ -257,6 +258,7 @@ def main():
         print(f"  {r['j'] + 1:>4} [{r['phase']:<7}] VALIDATE ${s_:>7,.0f} same-bar {r['same_bar']:.0%} | {fmt(r['kw'])}")
     import multiprocessing as mp
     full = D.load("1m")      # EARLY needs 2010-15 bars; _bars() starts 2015-12 (addendum B)
+    full = full[full.ts < pd.Timestamp("2016-01-08", tz="UTC")].reset_index(drop=True)   # same EARLY, 6x faster
     short0 = [r for s_, r in res if all(r["ev"][f]["VALIDATE"] >= bench[f]["VALIDATE"] for f in FIRMS)][:20]
     with mp.get_context("fork").Pool(3) as pool:
         E = pool.starmap(early, [(full, {"risk": 900}), (full, {"risk": 1300})] + [(full, r["kw"]) for r in short0])
