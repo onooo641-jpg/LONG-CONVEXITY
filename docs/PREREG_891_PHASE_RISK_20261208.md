@@ -35,3 +35,10 @@ Otherwise S50 stays. All 12 pairs are reported.
 
 Command: `uv run python -m scripts.phase_risk_891_20261208 | tee docs/jx_runs/phase_risk_891_20261208.txt`. Re-run once
 and confirm identical output.
+
+## Result (`docs/jx_runs/phase_risk_891_20261208.txt`): keep $1,300 in both phases
+- **Best on SEARCH: (1,300, 1,300)**, which is S50 (reproduced exactly: $4,476 / $13,104 / $19,123 / $16,370).
+- **No pair beats it on SEARCH.** Higher evaluation risk is worse in every window: the $1,200 per-trade cap and the
+  evaluation contract maximum bind, and more evaluations fail.
+- **Information:** E $900 / F $1,300 earns $15,784/yr JUDGED on $3.8K max cash (S50: $16,370 on $5.8K), but is lower on
+  SEARCH and HOLDOUT. It is a cash-saving option, not a profit lever.

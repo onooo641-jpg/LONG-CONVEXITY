@@ -222,6 +222,14 @@ Unchanged: gap size 0.5, mid-gap entry, CHoCH required, 09:30–15:00 ET. Bot se
     before the 22% luck haircut. Fill-bar flaw does not touch these streams (#876).
   - They compete with the friend's strategy for Lucid's 5 slots and need Lucid's answer first.
   - Details in [`OTHER_RESULTS.md`](OTHER_RESULTS.md).
+- **Robustness checks on Jx's own streams (8 Dec, #889/#890):**
+  - Out of sample, 2010–15: the two New York streams (NQ NY 15, ES NY 15) lost money and did worse than a coin flip,
+    so they are killed by the pre-registered rule. The other three barely trade then.
+  - Selection luck: ranking on 2016–20 does not predict 2021–26 (ρ 0.10). The haircut is 48%.
+  - Plan on about **$8.4K/yr** (2021–26) or $15.4K (2024–26), not $16.4K.
+  - The forward log (Sim) is the only clean test before money.
+  - Evaluation-vs-funded risk split (#891): keep $1,300 in both phases.
+  - Independent strategies at Topstep (#888): FAIL.
 - **The previous long version of this page** (every table, 29 Nov):
   [`archive/START_HERE_full_20261129.md`](archive/START_HERE_full_20261129.md).
 - **Rules every test follows:** `CLAUDE.md`. **Every figure and its command:** `FIGURES_LEDGER.md`.

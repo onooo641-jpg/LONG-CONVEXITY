@@ -1951,3 +1951,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **2026-12-08 ($500 levers, #883C):** without CrossTrade (bot inside NinjaTrader as NinjaScript) $500 covers 64% of starts for ES NY at $900 ($5.1K/yr) or 40% at $1,300 ($7.9K/yr), vs 20–25% with CrossTrade. Lucid supports NinjaTrader and allows bots; NinjaTrader licence for automated trading on Lucid's connection not verified. Next: write the ES NY session strategy as a NinjaScript strategy.
 
 - 2026-12-08: NinjaScript draft of the ES NY session strategy in `ninjatrader/SessionOrbJx.cs` (+ README steps). Not compiled or run yet; Jx compiles in NT8, runs 2+ weeks on Sim against forward_822 `session_orb_ES_NY_15`, checks the NT licence for automated trading on Lucid. Purpose: drop CrossTrade ($49/mo) so $500 covers 64% of starts at $900 risk (#883C).
+- **2026-12-08 (Jx's six questions + two robustness checks):**
+  - **#888 FAIL.** No strategy independent of the friend pays at Topstep. The NQ gap fade makes $754/yr, against a $5K
+    bar.
+  - **#889 FLAG.** NQ NY 15 and ES NY 15 lost in 2010–15 and did worse than a coin flip, so the pre-registered rule
+    kills them. The other streams barely trade then.
+  - **#890 FLAG.** 48% selection haircut: plan on about $8.4K/yr (JUDGED) or $15.4K (HOLDOUT), not $16.4K. Ranking on
+    2016–20 does not predict 2021–26.
+  - **#891.** Keep $1,300 in both phases.
+  - **Conclusion:** more config searching mostly finds luck. The New York streams need the forward log (Sim via
+    `ninjatrader/SessionOrbJx.cs`) before money. Next: #887 (price the unclear firms as if allowed).
