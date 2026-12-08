@@ -45,6 +45,11 @@ strategy, plus a search for other structural edges. README.md explains the busin
   pre-register, fetch, test, fix, re-run, record, push. Only stop for things only Jx can do or decide: spending money, accounts/KYC,
   placing live trades, or facts only he can obtain (e.g. a checkout price behind a login). Report what was done, not what could be done.
 
+- **No support emails for Jx (rule set by Jx, 2026-12-08).** Do not ask Jx to send support emails or chats. Verify from
+  official pages only. Where a rule is unclear or the page is silent or blocked, choose the setup that does not need the
+  answer, or treat the firm/variant as out. The zero-email plan is 5 LucidFlex 50K on Jx's own streams (friend not
+  trading at Lucid); Topstep with the friend's code stays out unless Jx brings an answer himself.
+
 ## Benchmark every idea against
 **Corrected 2026-11-26 (`docs/AUDIT_PRE_LIVE_20261126.md`): the loss limit is checked on OPEN P&L in real time.**
 `recycle()` now does this by default (`realtime_mll=True`, needs the `mae_usd` column `simulate` adds); figures made before

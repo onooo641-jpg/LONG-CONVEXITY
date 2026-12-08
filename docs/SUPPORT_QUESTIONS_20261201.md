@@ -2,6 +2,8 @@
 
 Send each in writing (ticket or email) and save the reply in `docs/support_replies/`.
 
+**SUPERSEDED 2026-12-08: no emails (CLAUDE.md rule). Unclear rules are designed around; this file is a record only.**
+
 **MINIMUM (Jx, 2026-12-08: tired of emails). Only two messages matter: Topstep T1 (friend's code) and Lucid L1 (opposite positions with the friend). Paste both into each firm's live chat. Everything else below is optional and will not be asked for again unless it changes money. Without T1, run Lucid only (own streams, about $16K/yr).**
 
 **SEND THESE NOW (2026-12-08, for the current plan: 5 Lucid 50K on Jx's own streams at $1,300 + 3 Topstep on W at
