@@ -57,6 +57,8 @@ strategy, plus a search for other structural edges. README.md explains the busin
 - **Names (Jx, 2026-12-08):** "W" is **Jx's** strategy (the settings he chose in #868, run on the sweep code,
   `FRIEND_VARIANTS["ltf_sweep#868W"]`). **"Z" (Jx, 2026-12-08) is the friend's strategy** (his default settings, formerly
   "his original"); always call it Z. Do not label things with test numbers when talking to Jx.
+- **Headline period (Jx, 2026-12-08):** compare strategies on 2024-01..2026-10 (the current regime), not 2021–26.
+  Other periods may appear as context only.
   "#829 session streams" are Jx's session ORB streams. Never call W the friend's strategy.
 
 ## Benchmark every idea against
