@@ -1,8 +1,3 @@
-bulenoxhelp2 https://bulenox.com/assets/HelpCenter-DfNfbMzs.js: 200, text 7021
-bulenoxhelp2 https://bulenox.com/help-center/qualification: 200, text 4207
-bulenoxhelp2 https://bulenox.com/help-center/fast-track: 200, text 3528
-bulenoxhelp2 https://bulenox.com/help-center/momentum: 200, text 2846
-bulenoxhelp2 https://bulenox.com/help-center/master: 200, text 2805
-bulenoxhelp2 https://bulenox.com/help-center/funded: 200, text 2876
-bulenoxhelp2 https://bulenox.com/help-center/subscription: 200, text 2108
-wrote prop7_render_bulenoxhelp2.json.gz: 7 pages
+propshopjs https://propshoptrader.com/assets/help-CPObCmij.js: 200, text 4399
+propshopjs https://propshoptrader.com/assets/blocks-BEC53CMQ.js: 200, text 18188
+wrote prop7_render_propshopjs.json.gz: 2 pages
