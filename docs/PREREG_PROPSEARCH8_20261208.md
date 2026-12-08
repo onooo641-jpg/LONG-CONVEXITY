@@ -204,3 +204,16 @@ Nine outside-list firms checked. KILL at Stage 0: Futureify (Malaysia prohibited
 Taurus, Halcyon (no NinjaTrader path), BluSky (account mirroring banned, 3 funded max). FAIL when priced: NextProp
 (priced as if allowed), Bulenox (session streams). Unresolved, not priced: PropShop. **No new firm passes.** The plan
 stays Lucid (Z) + Topstep (session streams).
+
+### Addendum D (2026-12-08): platform kill re-checked (Jx: "any other services?")
+
+The "no NinjaTrader path" kill was too narrow (ATAS/Quantower can run strategies). Re-read on the stored pages
+(`prop7_render_taurus_..._blusky.json.gz`); all three stay KILL, now on bot policy:
+- Hyperticks (Malaysia not restricted; platforms HyperT, Volumetrica, TradingView, DeepCharts, DeepDOM, ATAS, TradeSea,
+  Quantower): help article 11808993 "Fully Automated Trading Is Not Allowed ... API integrations that automatically
+  execute orders without human oversight"; semi-automation only if the trader actively monitors and approves entries and
+  exits. Also bans risking > 2% per trade idea and "sacrificing" accounts (11808995).
+- Taurus: prohibited practices include "algorithmic, AI-driven, or bot trading".
+- Halcyon: Terms "Fully automated trading is strictly prohibited".
+Only route left at Hyperticks is a human-approved (semi-automated) setup where Jx approves each entry live; not priced
+(needs Jx's presence at every session open; his decision).
