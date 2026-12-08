@@ -113,8 +113,12 @@ FIRMS = {
     "bluskyrules": (["https://help.blusky.pro/en/articles/12069208-ethical-trading-conduct-policy-blusky-trading-company",
                      "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
                      "https://help.blusky.pro/en/articles/12109372-blusky-risk-team-reviews"], ("blusky.pro",)),
+    # PROPSEARCH8 pass 4: Bulenox help-centre sections (real slugs) and the help-centre bundle holding all section text
+    "bulenoxhelp2": (["https://bulenox.com/assets/HelpCenter-DfNfbMzs.js"] + [f"https://bulenox.com/help-center/{x}" for x in
+                     ("qualification", "fast-track", "momentum", "master", "funded", "subscription")], ("bulenox.com/help",)),
 }
-RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules"}
+RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+              "bulenoxhelp2"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"bulenoxhelp", "propshopexp"}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"

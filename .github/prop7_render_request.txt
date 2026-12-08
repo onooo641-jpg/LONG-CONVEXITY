@@ -1,2 +1,2 @@
-# PROPSEARCH8 pass 3 2026-12-08T15:45:01Z
-firm:bulenoxhelp firm:propshopexp firm:bluskyrules pause:2
+# PROPSEARCH8 pass 4 2026-12-08T15:59:24Z
+firm:bulenoxhelp2 pause:2
