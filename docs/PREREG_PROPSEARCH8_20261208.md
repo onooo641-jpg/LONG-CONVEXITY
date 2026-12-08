@@ -145,3 +145,33 @@ Priced as if bots and NinjaTrader-via-Rithmic are allowed; 5 accounts, worse of 
 **FAIL.** The drawdown trails open profit in real time (a winner that reverses before its target ratchets the floor up),
 and each bust or expired 30-day term costs €169. The coin flip (1 account, 2021–23) median is −$2,432 (6% > 0): the
 structure works against the trader. With commission at $1.50 it is worse. No batched question for NextProp.
+
+## Addendum C (2026-12-08, Bulenox Help Center read via passes 4 and 6; before any Bulenox figure)
+
+Other firms closed: BluSky's Ethical Trading & Conduct Policy bans "Account Mirroring: copying trades from another
+trader, account, or signal provider" (KILL stands). PropShop: answers not readable after two attempts (pass 7 is a last
+try); if still unreadable it stays **unresolved, not priced** (its plan rules sit behind the same items).
+
+### Bulenox 50K, Jx's five session streams only (Z/W excluded: "only user-built tools")
+
+Products (register entry "Bulenox 50K Momentum / Qualification (own session streams)"):
+
+| Cell | Evaluation | Master (funded) |
+|---|---|---|
+| Momentum Opt 1 | $143 once, rebuy $143 on bust or 30-day expiry; $3,000 / $2,000 trailing incl. open profit; 70 micros | free; trails (incl. open profit) to +$100 then fixed; 5 days ≥ $150 + best day ≤ 35% of cycle profit; balance ≥ $3,000 profit, keep $2,000, min $1,000, cap $1,500 (lowest tier, conservative), later cycles need $2,000 new profit (50K figure not printed: assumed from Fast Track); 90% |
+| Momentum Opt 2 | same price; $2,000 EOD (breach checked on open P&L); DLL $1,200 pause; 40 micros | as Opt 1 but EOD trail |
+| Qualification Opt 1 | $175, bust = reset $78 (expiry not extended: a 30-day expiry is a $175 rebuy); $3,000 / $2,500 trailing incl. open profit; 70 micros | activation $148; trails to +$100 (locks at +$2,600); 10 trading days + best day ≤ 40% of cycle profit; keep $2,600, min $1,000, cap $1,500; weekly; 90% |
+| Qualification Opt 2 | same price; $2,500 EOD; DLL $1,100 pause; scaling 20 / 40 / 70 micros at < $1,500 / < $4,000 / above | as Opt 1 but EOD trail, same scaling |
+
+All cells: after 3 payouts a Master ends (discretionary move to live; live income counted $0, conservative) and a new
+evaluation is bought. Commission $1.88 per micro round turn. Fees per user: $100/month third-party-API charge
+(conservative; may not apply to native NinjaTrader) + CrossTrade $49/month = $1,788/yr, included in max cash.
+
+Strategies: the five session streams, one per account, `no_cross_hedge`, at $900 and $1,300 (as FIRMFIT's session set),
+worse of on-time and 1 min late. Choice of (product, option, risk) on 2021–23 worse-of. PASS (FIRMFIT bar):
+2024–26 ≥ $3,000/yr, 2021–23 ≥ $0, max cash ≤ $15,000. Coin flip (1 account, 2021–23, 200 runs, seed 1) as information.
+
+**What a pass means:** Bulenox becomes a sixth-to-tenth account slot for the session streams alongside Topstep's five
+(the streams may run at both firms; no compliance clause links them). The Topstep overlap question is unaffected.
+
+Command: `uv run python -m scripts.bulenox_20261208 | tee docs/jx_runs/bulenox_20261208.txt`. Re-run once, identical.

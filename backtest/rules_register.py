@@ -415,3 +415,43 @@ REGISTER["NextPropTrader 50K (Z, W or own streams)"] = {
                       "connection 'may exist'. Batched question. No VPS/IP rule found."),
     "stacking_gambling_rolling": ("ok", NPT + "npt-kb-funded", "Consistency rule targets 'gambling'; modelled. Fixed risk."),
 }
+
+
+# ---------------------------------------------------------------------- PROPSEARCH8 (2026-12-08): Bulenox 50K, own streams
+BX = "bulenox.com/"
+REGISTER["Bulenox 50K Momentum / Qualification (own session streams)"] = {
+    "malaysia_access": ("ok", BX + "faq", "'Is my country supported?' restricted list does not include Malaysia."),
+    "bots_own_strategy": ("ok", BX + "faq", "'Bots, algorithms and trade copiers are permitted ... Only user-built tools intended "
+                          "solely for the account owner's personal use' (Jx's own streams; the friend's Z/W are out)."),
+    "coordination_other_people": ("ok", BX + "faq", "Shared/rented/distributed automation banned; own streams only."),
+    "hedging_cross_account_firm_user": ("modelled", BX + "help-center/qualification", "Balances cannot be combined; "
+                                        "no_cross_hedge within the session set."),
+    "account_caps": ("modelled", BX + "help-center/master", "Up to 5 Master-level accounts; one profile, one Rithmic ID."),
+    "purchase_limits_availability": ("ok", BX + "accounts-pricing", "Qualification accounts unlimited."),
+    "fees_price_reset_activation": ("modelled", BX + "help-center/momentum", "Momentum 50K $143 once (Master free); "
+                                    "Qualification 50K $175, reset $78 (term not extended), Master activation $148."),
+    "commission": ("risk", BX + "help-center/qualification", "Tradovate sheet MNQ/MES $1.88 round turn; Rithmic sheet (PDF) "
+                   "not read, assumed the same."),
+    "eval_target_drawdown": ("modelled", BX + "help-center/momentum", "Momentum $3,000 / $2,000; Qualification $3,000 / "
+                             "$2,500; Option 1 trails incl. open profit in real time, Option 2 EOD."),
+    "eval_consistency_min_days_time_limit": ("modelled", BX + "help-center/momentum", "No consistency, no minimum days; "
+                                             "30-day access (combine_max_days)."),
+    "daily_loss_limit": ("modelled", BX + "help-center/qualification", "Option 2 only: $1,100 (Qualification) / $1,200 "
+                         "(Momentum) pause; per-trade cap."),
+    "funded_drawdown_lock": ("modelled", BX + "help-center/qualification", "Master: trails until start + $100, then fixed."),
+    "payout_rules": ("modelled", BX + "help-center/master", "Momentum: 5 days >= $150, 35%/cycle, balance >= $53,000, "
+                     "keep $2,000, caps 1.5/2/2.5/3K, later goal assumed $2,000. Master: 10 trading days, 40%/cycle, "
+                     "keep $2,600, cap $1,500 (then < 50% of profit), weekly. 90% split."),
+    "scaling_plan_contract_caps": ("modelled", BX + "help-center/momentum", "Option 1: 70 micros. Option 2: Momentum 40; "
+                                   "Qualification scaling 20/40/70 at $1,500/$4,000."),
+    "move_to_live_or_callup": ("risk", BX + "help-center/funded", "After 3 payouts, discretionary move to a live Funded "
+                               "account (80% split, own EOD drawdown). Modelled as the Master ending, live income $0."),
+    "activity_inactivity": ("ok", BX + "help-center/master", "At least one trade a week; each stream trades most weeks."),
+    "trading_hours_flat": ("ok", BX + "faq", "Flat by 15:59 CT; no overnight; streams are intraday."),
+    "news_rules": ("ok", BX + "faq", "News trading allowed."),
+    "hold_time_microscalping_hft": ("ok", BX + "faq", "No hold-time rule found."),
+    "copy_trading_limits": ("ok", BX + "faq", "Trade copiers permitted (one stream per account here)."),
+    "device_ip_vps": ("risk", BX + "help-center/qualification", "+$100/month for Rithmic via third-party API or composite "
+                      "software: NinjaTrader is native, CrossTrade may count; charged (conservative)."),
+    "stacking_gambling_rolling": ("ok", BX + "faq", "No stacking/rolling clause found; fixed risk per stream."),
+}
