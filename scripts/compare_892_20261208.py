@@ -31,22 +31,29 @@ DEFAULT_DAYS = PF.DAYS
 _B: dict = {}
 
 
-def friend_book(kw):
+def fills(mode):
+    """Addendum A: 'after' = the corrected certain-only fill bar; 'before' = the old engine default ('allow')."""
+    return C875.FILLS if mode == "after" else {**C875.FILLS, "fill_bar_target": "allow"}
+
+
+def friend_book(args):
     """C875._book at $1,300 without the 2016 cut (all years 2010-06..2026-10)."""
+    kw, mode = args
     bars = D.load("1m")
     o = A.snap_orders(generate_orders(bars, dc.replace(LTFSweepConfig(), **kw, stop_leg_closed_only=True)))
-    t = simulate(o, bars, BacktestConfig(risk_per_trade_usd=1300, **C875.FILLS))
+    t = simulate(o, bars, BacktestConfig(risk_per_trade_usd=1300, **fills(mode)))
     return t[t["filled"]].sort_values("exit_ts").reset_index(drop=True)
 
 
-def own_books():
+def own_books(mode):
     """The #829 five streams, all years, through entries, then scaled to $1,300 (S50 path)."""
     out = {}
     for mk, s, n in [("NQ", "ASIA", 30), ("NQ", "LONDON", 30), ("NQ", "NY", 15), ("ES", "NY", 15), ("ES", "LONDON", 30)]:
         b = SP.bars(mk)
         lo, hi = SP.MARKETS[mk]
         o = T.generate_orders(b, T.SessionORBConfig(session=s, range_minutes=n, target_r=1.25, min_range=lo, max_range=hi))
-        t = simulate(o, b, dc.replace(SP.cfg_for(mk), entry_fill_mode="through"))
+        t = simulate(o, b, dc.replace(SP.cfg_for(mk), entry_fill_mode="through",
+                                      fill_bar_target=fills(mode)["fill_bar_target"]))
         out[f"{mk}:{s}:{n}"] = scaled(t[t["filled"]].sort_values("exit_ts").reset_index(drop=True), 1300 / 900)
     return no_cross_hedge(out)[0]
 
@@ -89,42 +96,47 @@ def raw(name, w):
     t = pd.concat([M.window(x, w) for x in _B[name]], ignore_index=True)
     lo, hi = M.WIN[w]
     yrs = (pd.Timestamp(hi) - pd.Timestamp(lo)).days / 365.25
-    k = 5 if name != "Jx own" else 1          # the friend's book is counted once, not 5 times
+    k = 1 if name.startswith("Jx own") else 5   # the friend's book is counted once, not 5 times
     n = len(t) // k
     return n / yrs, (t["net_pnl"] > 0).mean() if len(t) else 0.0, t["net_pnl"].sum() / k / yrs
 
 
 def main() -> int:
+    specs = [(n, kw, m) for m in ("before", "after") for n, kw in (("His original", {}), ("W", dict(P877.STRATS["W"])))]
     with mp.get_context("fork").Pool(2) as pool:
-        orig, w = pool.map(friend_book, [{}, dict(P877.STRATS["W"])], chunksize=1)
-    _B["His original"] = [orig] * 5
-    _B["W"] = [w] * 5
-    own = own_books()
-    _B["Jx own"] = list(own.values())
+        books = pool.map(friend_book, [(kw, m) for _, kw, m in specs], chunksize=1)
+        owns = pool.map(own_books, ["before", "after"], chunksize=1)
+    for (n, _, m), t in zip(specs, books, strict=True):
+        _B[f"{n} {m}"] = [t] * 5
+    for m, own in zip(("before", "after"), owns, strict=True):
+        _B[f"Jx own {m}"] = list(own.values())
+    order = [f"{n} {m}" for n in ("His original", "W", "Jx own") for m in ("before", "after")]
+    _B.update({k: _B.pop(k) for k in order})
     names = list(_B)
     jobs = [(n, w) for n in names for w in WINS]
     with mp.get_context("fork").Pool(3) as pool:
         LU = dict(pool.map(lucid, jobs, chunksize=1))
         TS = dict(pool.map(topstep, jobs, chunksize=1))
-    print("#892 like-for-like comparison, all at $1,300 risk, strict fills, certain-only fill bar\n")
-    head = f"{'':<16}" + "".join(f"{w:>11}" for w in WINS)
+    print("#892 like-for-like comparison, all at $1,300 risk, strict fills; before / after = fill-bar target allowed / "
+          "certain-only (the FILLBAR correction)\n")
+    head = f"{'':<20}" + "".join(f"{w:>11}" for w in WINS)
     print("5 LucidFlex 50K, net $/yr after FX and CrossTrade")
     print(head)
     for n in names:
-        print(f"{n:<16}" + "".join(f"{LU[(n, w)][0]:>11,.0f}" for w in WINS)
+        print(f"{n:<20}" + "".join(f"{LU[(n, w)][0]:>11,.0f}" for w in WINS)
               + f"   max cash ${max(LU[(n, w)][1] for w in WINS):,.0f}")
     print("\n5 Topstep 50K Consistency, net $/yr after FX and API")
     print(head)
     for n in names:
-        print(f"{n:<16}" + "".join(f"{TS[(n, w)][0]:>11,.0f}" for w in WINS)
+        print(f"{n:<20}" + "".join(f"{TS[(n, w)][0]:>11,.0f}" for w in WINS)
               + f"   max cash ${max(TS[(n, w)][1] for w in WINS):,.0f}")
     print("\nOwn money, no firm (one set of trades: the friend's book once, Jx's 5 streams together): "
           "trades/yr, win rate, net $/yr")
     print(head)
     for n in names:
         cells = [raw(n, w) for w in WINS]
-        print(f"{n:<16}" + "".join(f"{c[2]:>11,.0f}" for c in cells))
-        print(f"{'':<16}" + "".join(f"{f'{c[0]:.0f}/{c[1]:.0%}':>11}" for c in cells))
+        print(f"{n:<20}" + "".join(f"{c[2]:>11,.0f}" for c in cells))
+        print(f"{'':<20}" + "".join(f"{f'{c[0]:.0f}/{c[1]:.0%}':>11}" for c in cells))
     return 0
 
 

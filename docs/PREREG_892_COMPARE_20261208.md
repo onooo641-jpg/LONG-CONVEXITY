@@ -27,3 +27,11 @@ Mechanical: Topstep's daily calendar (`portfolio_20261120.DAYS`) is set to the w
 
 Command: `uv run python -m scripts.compare_892_20261208 | tee docs/jx_runs/compare_892_20261208.txt`. Re-run once and
 confirm identical output.
+
+## Addendum A (Jx: "include before/after in the table")
+Every setup is run twice:
+- **before:** the old engine default, fill-bar target "allow";
+- **after:** the corrected rule, "certain_only" (FILLBAR).
+
+Jx's own streams get the same switch, so both columns are like for like. The first run (after only, own streams on the
+engine default) is replaced by this one.
