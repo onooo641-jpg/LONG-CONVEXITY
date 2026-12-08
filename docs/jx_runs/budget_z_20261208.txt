@@ -1,19 +1,19 @@
 BUDGETZ start-up cash, Z (friend's strategy) on LucidFlex 50K at $1,300, certain-only fill bar
-118 monthly starts 2016-01..2025-10; deepest cumulative cash from each start (fees, resets, commission); 'with CrossTrade' adds $49/mo per account up to that point
+118 monthly starts 2016-01..2025-10; deepest cumulative cash from each start (fees, resets, commission); 'with CrossTrade' adds $49/mo per user (all accounts together) up to that point
 
 Z on time, 1 account         no CrossTrade    covers 50% $881, 55% $962, 75% $1,363, 90% $1,842, worst $2,402 | 2024-25 starts: 50% $682, 55% $728, 90% $1,586, worst $1,922
 Z on time, 1 account         with CrossTrade  covers 50% $1,156, 55% $1,316, 75% $1,901, 90% $2,594, worst $3,966 | 2024-25 starts: 50% $874, 55% $1,023, 90% $1,884, worst $2,367
                              first payout: median 142 days (2024-25 starts 85) | net after 12 months (with CrossTrade): median $1,807, below $0 in 40%
 
 Z on time, 5 accounts        no CrossTrade    covers 50% $4,406, 55% $4,808, 75% $6,814, 90% $9,210, worst $12,012 | 2024-25 starts: 50% $3,409, 55% $3,641, 90% $7,930, worst $9,612
-Z on time, 5 accounts        with CrossTrade  covers 50% $5,782, 55% $6,579, 75% $9,504, 90% $12,969, worst $19,831 | 2024-25 starts: 50% $4,370, 55% $5,117, 90% $9,418, worst $11,837
-                             first payout: median 142 days (2024-25 starts 85) | net after 12 months (with CrossTrade): median $9,037, below $0 in 40%
+Z on time, 5 accounts        with CrossTrade  covers 50% $4,653, 55% $5,068, 75% $7,229, 90% $9,970, worst $13,576 | 2024-25 starts: 50% $3,601, 55% $4,023, 90% $8,228, worst $10,057
+                             first payout: median 142 days (2024-25 starts 85) | net after 12 months (with CrossTrade): median $11,389, below $0 in 33%
 
 Z 1 min late, 1 account      no CrossTrade    covers 50% $722, 55% $881, 75% $1,282, 90% $1,762, worst $2,402 | 2024-25 starts: 50% $562, 55% $686, 90% $1,354, worst $1,763
 Z 1 min late, 1 account      with CrossTrade  covers 50% $1,000, 55% $1,144, 75% $1,753, 90% $2,487, worst $3,961 | 2024-25 starts: 50% $750, 55% $890, 90% $1,696, worst $2,208
                              first payout: median 144 days (2024-25 starts 98) | net after 12 months (with CrossTrade): median $1,667, below $0 in 36%
 
 Z 1 min late, 5 accounts     no CrossTrade    covers 50% $3,610, 55% $4,405, 75% $6,408, 90% $8,812, worst $12,012 | 2024-25 starts: 50% $2,809, 55% $3,430, 90% $6,772, worst $8,815
-Z 1 min late, 5 accounts     with CrossTrade  covers 50% $4,999, 55% $5,720, 75% $8,767, 90% $12,436, worst $19,807 | 2024-25 starts: 50% $3,749, 55% $4,450, 90% $8,481, worst $11,040
-                             first payout: median 144 days (2024-25 starts 98) | net after 12 months (with CrossTrade): median $8,336, below $0 in 36%
+Z 1 min late, 5 accounts     with CrossTrade  covers 50% $3,888, 55% $4,675, 75% $6,870, 90% $9,515, worst $13,571 | 2024-25 starts: 50% $2,996, 55% $3,634, 90% $7,114, worst $9,260
+                             first payout: median 144 days (2024-25 starts 98) | net after 12 months (with CrossTrade): median $10,688, below $0 in 31%
 
