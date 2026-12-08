@@ -41,3 +41,7 @@
 - Command: `uv run python -m scripts.own_robust_889_890_20261208 | tee docs/jx_runs/own_robust_889_890_20261208.txt`.
   Re-run once and confirm identical output.
 - Results go to START_HERE "Other things worth knowing", NOTES_JX, FIGURES_LEDGER (ROB889, SEL890) and CANDIDATES.
+
+## Addendum A (mechanical, before any output)
+`scipy` is not installed. The Spearman rho is computed from pandas ranks. Its p-value is a two-sided permutation test
+(10,000 shuffles, seed 1). No rule changed.

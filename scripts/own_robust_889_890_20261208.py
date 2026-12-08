@@ -10,7 +10,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import spearmanr
 
 import scripts.lucid_levers_879_20261208 as P879
 import scripts.lucid_live_843_20261201 as L
@@ -30,6 +29,15 @@ S50 = {"JUDGED": 16370.0, "HOLDOUT": 19123.0}
 CACHE = Path(__file__).resolve().parent.parent / "data" / "cache" / "own890"
 RULES, DLL = M.PRODUCTS["Lucid"]
 _T: dict = {}
+
+
+def spearmanr(x, y):
+    """Spearman rho and a two-sided permutation p-value (10,000 shuffles, seed 1); scipy is not installed (addendum A)."""
+    rx, ry = pd.Series(x).rank().to_numpy(), pd.Series(y).rank().to_numpy()
+    rho = float(np.corrcoef(rx, ry)[0, 1])
+    rng = np.random.default_rng(1)
+    null = np.array([np.corrcoef(rx, rng.permutation(ry))[0, 1] for _ in range(10000)])
+    return rho, float((np.abs(null) >= abs(rho)).mean())
 
 
 def build_market(mk):
