@@ -32,7 +32,7 @@ NY = "America/New_York"
 URL = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=1m&range=7d"
 LOG = Path(__file__).resolve().parent.parent / "data" / "forward" / "own822_log.csv"
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
-MODELS = ("ltf_sweep",) + tuple(signals.FRIEND_VARIANTS) + signals.OWN + signals.VARIANTS + tuple(signals.SESSION_ORB) + signals.SESSION_ORB_DAILY   # VARIANTS: #825/#827; SESSION_ORB: #828/#829; _DAILY: #835
+MODELS = ("ltf_sweep",) + tuple(signals.FRIEND_VARIANTS) + signals.OWN + signals.VARIANTS + tuple(signals.SESSION_ORB) + signals.SESSION_ORB_DAILY + tuple(signals.GAP)   # GAP: #886 paper; VARIANTS: #825/#827; SESSION_ORB: #828/#829; _DAILY: #835
 
 
 def cfg() -> Config:

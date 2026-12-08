@@ -41,15 +41,18 @@ SESSION_ORB = {"session_orb_ASIA_30": ("ASIA", 30), "session_orb_LONDON_30": ("L
 SESSION_ORB_RANGE = {"session_orb_ES_NY_15": (8.0, 60.0), "session_orb_ES_LONDON_30": (8.0, 60.0)}
 #: #835: the same five streams at 1.5R for LucidDaily accounts ("<name>@1.5").
 SESSION_ORB_DAILY = tuple(f"{n}@1.5" for n in SESSION_ORB)
+#: #886 forward-only paper model (observation, not a pass): NQ RTH opening-gap fade, gap >= 0.25%, target and stop half
+#: the gap (strategies/gap_overnight.py). Never traded live unless Jx chooses it after forward data.
+GAP = {"gap_nq_886": (0.25, 0.5, 0.5)}
 
 
 def _orb_base(strategy: str) -> tuple[str, float]:
     base, _, r = strategy.partition("@")
     return base, float(r) if r else 1.25
-STRATEGY_NAMES = frozenset({"ltf_sweep", *FRIEND_VARIANTS, *OWN, *VARIANTS, *SESSION_ORB, *SESSION_ORB_DAILY})
+STRATEGY_NAMES = frozenset({"ltf_sweep", *FRIEND_VARIANTS, *OWN, *VARIANTS, *SESSION_ORB, *SESSION_ORB_DAILY, *GAP})
 #: Calendar days of history before today's session that each model reads (turtle_soup needs the prior day's range;
 #: 5 days matches the #822 replay gate).
-LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in FRIEND_VARIANTS}, **{n: 0 for n in SESSION_ORB}, **{n: 0 for n in SESSION_ORB_DAILY}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}}
+LOOKBACK_DAYS = {"ltf_sweep": 0, **{n: 0 for n in FRIEND_VARIANTS}, **{n: 0 for n in SESSION_ORB}, **{n: 0 for n in SESSION_ORB_DAILY}, **{n: 5 for n in OWN}, **{n: 5 for n in VARIANTS}, **{n: 5 for n in GAP}}
 OHLCV = ["ts", "open", "high", "low", "close", "volume"]
 CONFIG_CLASS = {"silver_bullet": "SilverBulletConfig", "turtle_soup": "TurtleSoupConfig", "ob_retest": "OBRetestConfig",
                 "breaker_retest": "BreakerConfig", "sfp_reversal": "SFPConfig"}
@@ -72,6 +75,12 @@ def orders(strategy: str, bars1m: pd.DataFrame, now: pd.Timestamp) -> pd.DataFra
     if strategy in FRIEND_VARIANTS:
         import dataclasses
         o = generate_orders(bars1m, dataclasses.replace(LTFSweepConfig(min_session_bars=0), **FRIEND_VARIANTS[strategy]))
+        if not o.empty:
+            o["strategy"] = strategy
+        return o
+    if strategy in GAP:
+        from strategies.gap_overnight import GapConfig, gap_orders
+        o = gap_orders(bars1m, GapConfig(*GAP[strategy]))
         if not o.empty:
             o["strategy"] = strategy
         return o
