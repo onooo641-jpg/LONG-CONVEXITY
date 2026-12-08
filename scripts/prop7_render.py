@@ -71,6 +71,12 @@ FIRMS = {
     "lifeup": (["https://www.lifeuptrading.com/en-us", "https://help.lifeuptrading.com/", "https://www.lifeuptrading.com/faq"],
                ("lifeuptrading",)),
     "tx3": (["https://www.tx3futures.com/", "https://help.tx3futures.com/", "https://www.tx3futures.com/faq"], ("tx3futures",)),
+    # #882 (2026-12-08): Earn2Trade Access price/target and the prohibited-conduct article (help-centre collections)
+    "e2taccess": (["https://help.earn2trade.com/en/collections/19822082-earn2trade-access",
+                   "https://help.earn2trade.com/en/collections/4640989-trading-rules",
+                   "https://help.earn2trade.com/en/collections/15877353-start-here-programs",
+                   "https://www.earn2trade.com/access", "https://www.earn2trade.com/pricing",
+                   "https://help.earn2trade.com/en/"], ("help.earn2trade.com", "www.earn2trade.com")),
 }
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
