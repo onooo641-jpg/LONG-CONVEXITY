@@ -175,3 +175,9 @@ worse of on-time and 1 min late. Choice of (product, option, risk) on 2021–23 
 (the streams may run at both firms; no compliance clause links them). The Topstep overlap question is unaffected.
 
 Command: `uv run python -m scripts.bulenox_20261208 | tee docs/jx_runs/bulenox_20261208.txt`. Re-run once, identical.
+
+### PropShop (pass 7, 2026-12-08)
+
+Pass 7 (click-expand on `help?market=Futures`) returned the 13 Futures question titles but no answers: the items are
+not standard accordions and the answers load behind them. Three attempts, no rules read. **Unresolved, not priced**
+(rules gate cannot be completed from public pages; per the no-email rule it is not sent as a question).
