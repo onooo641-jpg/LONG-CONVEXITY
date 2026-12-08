@@ -1,0 +1,34 @@
+#892 like-for-like comparison, all at $1,300 risk, strict fills; before / after = fill-bar target allowed / certain-only (the FILLBAR correction)
+
+5 LucidFlex 50K, net $/yr after FX and CrossTrade
+                          EARLY     SEARCH   VALIDATE    HOLDOUT       FULL     JUDGED
+His original before         940     14,359     29,102     57,284     30,982     43,671   max cash $10,810
+His original after          -71      8,979     19,976     31,321     17,965     25,548   max cash $12,012
+W before                   -876     16,161    112,682     90,660     63,564    102,624   max cash $2,808
+W after                    -948      2,720     35,810     31,917     20,367     33,800   max cash $12,094
+Jx own before            -1,154      4,108     13,041     14,732      9,734     14,207   max cash $5,766
+Jx own after             -1,154      4,108     13,041     14,732      9,734     14,207   max cash $5,766
+
+5 Topstep 50K Consistency, net $/yr after FX and API
+                          EARLY     SEARCH   VALIDATE    HOLDOUT       FULL     JUDGED
+His original before      -2,067      5,660      8,211     27,432     12,138     17,661   max cash $17,190
+His original after       -1,933      4,090      1,269     11,679      5,311      6,318   max cash $24,174
+W before                 -3,389      8,029    140,444     51,733     57,162     97,706   max cash $17,905
+W after                  -3,255       -866     21,794      7,536      7,782     15,036   max cash $24,845
+Jx own before            -2,458      3,597     15,680     11,349      9,485     13,665   max cash $12,719
+Jx own after             -2,458      3,597     15,680     11,349      9,485     13,665   max cash $12,719
+
+Own money, no firm (one set of trades: the friend's book once, Jx's 5 streams together): trades/yr, win rate, net $/yr
+                          EARLY     SEARCH   VALIDATE    HOLDOUT       FULL     JUDGED
+His original before     -27,598    -28,797      1,097     13,839     -9,390      7,279
+                        111/48%    196/49%    208/52%    203/54%    201/51%    206/53%
+His original after      -30,001    -43,812    -13,692     -1,754    -24,493     -7,900
+                        111/47%    196/46%    208/49%    203/51%    201/48%    206/50%
+W before                 -1,796      7,076     51,539     32,962     26,145     42,525
+                         36/72%    137/73%    206/82%    202/77%    173/77%    204/79%
+W after                  -6,184    -20,210      5,981    -10,950    -10,540     -2,234
+                         36/65%    137/63%    206/71%    202/66%    173/66%    204/68%
+Jx own before            -6,763    -10,289     -2,697    -23,275    -11,576    -12,681
+                         51/42%    349/46%    800/47%    836/46%    601/46%    817/47%
+Jx own after             -6,763    -10,289     -2,697    -23,275    -11,576    -12,681
+                         51/42%    349/46%    800/47%    836/46%    601/46%    817/47%
