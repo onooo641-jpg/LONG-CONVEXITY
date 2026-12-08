@@ -1978,6 +1978,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Outside list, official pages: Futureify bans Malaysia; Phoenix bans "EA bots"; Hyperticks, Taurus, Halcyon have no
     NinjaTrader path; BluSky bans account mirroring (3 funded max). NextProp (bots allowed per FAQ) priced as if allowed:
     FAIL (W −$11.1K/yr 2024-26; the drawdown trails open profit). Bulenox allows own user-built bots (not the friend's):
-    priced for the session streams once its Help Center rules are read. PropShop: answer still being read.
+    priced for the session streams: FAIL (best −$4.8K/yr 2024-26; likely drivers, not measured separately: 30-day expiries, $1,500 cap, Master ends after 3
+    payouts). PropShop: answers unreadable after 3 passes, unresolved, not priced. No outside-list firm passes.
   - Correction: CrossTrade is $49/mo per user, not per account. Z on 5 Lucid with CrossTrade: 50% of starts need $3.9K
     (was $5.0K), 75% $6.9K (was $9.0K).

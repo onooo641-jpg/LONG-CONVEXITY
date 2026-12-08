@@ -1,0 +1,17 @@
+Bulenox 50K, Jx's five session streams (one per account, anti-hedged), corrected engine, worse of on-time and
+1 min late; net $/yr after fees, FX, commission $1.88/micro, per-user fees $1,788/yr; max cash 2021-26 incl. fees
+
+product                  risk   2016-20   2021-23   2024-26  max cash
+Momentum Opt 1           $900   -10,139   -13,746   -13,629    41,205
+Momentum Opt 1         $1,300   -11,900   -24,893   -25,433    74,623
+Momentum Opt 2           $900    -7,092    -9,510    -8,015    29,233
+Momentum Opt 2         $1,300    -6,552    -8,278   -11,375    32,135
+Qualification Opt 1      $900    -6,177    -7,272    -7,412    21,796
+Qualification Opt 1    $1,300    -6,867   -13,217   -11,535    40,106
+Qualification Opt 2      $900    -5,000    -4,886    -4,814    14,644
+Qualification Opt 2    $1,300    -3,070    -6,506    -6,403    21,994
+
+Choice by 2021-23 (worse-of): Qualification Opt 2 $900: 2021-23 $-4,886, 2024-26 $-4,814, cash $14,644 -> FAIL
+  coin flip (1 acct, 2021-23): real $795/yr, flips median $-872 (20% > 0)
+  information, every bust priced as a $175 rebuy: 2021-23 $-9,546, 2024-26 $-9,599
+  information, without the $100/mo API charge: +$1,200/yr on every row

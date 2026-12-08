@@ -181,3 +181,26 @@ Command: `uv run python -m scripts.bulenox_20261208 | tee docs/jx_runs/bulenox_2
 Pass 7 (click-expand on `help?market=Futures`) returned the 13 Futures question titles but no answers: the items are
 not standard accordions and the answers load behind them. Three attempts, no rules read. **Unresolved, not priced**
 (rules gate cannot be completed from public pages; per the no-email rule it is not sent as a question).
+
+## Result: Bulenox (2026-12-08, `docs/jx_runs/bulenox_20261208.txt`, re-run identical)
+
+Every cell loses money in every window (worse of on-time and 1 min late, after per-user fees):
+
+| Cell | 2021–23 | 2024–26 | Max cash |
+|---|---|---|---|
+| Qualification Opt 2 $900 (chosen on 2021–23) | −$4,886 | −$4,814 | $14,644 |
+| Qualification Opt 2 $1,300 | −$6,506 | −$6,403 | $21,994 |
+| Momentum Opt 2 $900 | −$9,510 | −$8,015 | $29,233 |
+| Momentum Opt 1 $900 | −$13,746 | −$13,629 | $41,205 |
+
+**FAIL.** Coin flip (1 account, 2021–23): real $795/yr, flips median −$872 (20% > 0), so the first stream alone carries a
+small edge; the likely drivers (not measured separately) are 30-day expiries, the $1,500 payout cap, the 3-payout end of each Master and $1,788/yr of per-user fees
+outweigh it. Without the $100/mo API charge the best cell is still −$3.6K/yr. Pricing every bust as a $175 rebuy
+(information) makes it −$9.6K. No batched question for Bulenox.
+
+## PROPSEARCH8 overall
+
+Nine outside-list firms checked. KILL at Stage 0: Futureify (Malaysia prohibited), Phoenix (EA bots banned), Hyperticks,
+Taurus, Halcyon (no NinjaTrader path), BluSky (account mirroring banned, 3 funded max). FAIL when priced: NextProp
+(priced as if allowed), Bulenox (session streams). Unresolved, not priced: PropShop. **No new firm passes.** The plan
+stays Lucid (Z) + Topstep (session streams).
