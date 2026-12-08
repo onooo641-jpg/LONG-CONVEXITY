@@ -54,3 +54,23 @@ used to choose.
 - Rules and prices are fixed now.
 
 `uv run python -m scripts.topstep_own_885_20261208 | tee docs/jx_runs/topstep_own_885_20261208.txt`. Re-run once, identical.
+
+## Result (2026-12-08; `docs/jx_runs/topstep_own_885_20261208.txt`, re-run identical)
+**FAIL.** Only 4 of 24 streams are positive in SEARCH, and only barely ($119–572/yr):
+- NQ ASIA 30;
+- YM ASIA 30;
+- RTY ASIA 60;
+- ES LONDON 30.
+
+As a 4-account Topstep set at $900 (list price, after FX and API):
+
+| | SEARCH | VALIDATE | HOLDOUT | JUDGED | max cash |
+|---|---|---|---|---|---|
+| list, $900 | $1,407 | $1,282 | **−$3,707** | **−$1,119** | $12.2K |
+| list, $1,300 | $2,411 | $2,524 | −$3 | $1,315 | $9.2K |
+| promo 50% off, $900 | $2,444 | $2,522 | −$2,355 | $176 | $7.5K |
+
+- **Friend overlap: 0.0%** same and 0.0% opposite for every stream, as expected.
+- **YM and RTY ASIA have gaps of 341–389 days** between trades, so Topstep's 30-day inactivity rule would close them.
+- **Cause:** Topstep checks the floor on open P&L in real time, and these wide-stop streams breathe through it. Lucid's
+  end-of-day floor is why the same streams work there.

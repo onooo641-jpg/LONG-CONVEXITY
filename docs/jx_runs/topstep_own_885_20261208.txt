@@ -1,0 +1,31 @@
+#885 own Asia/London session streams on Topstep 50K Consistency (real-time floor), through entries, $900 risk
+
+SEARCH 2016-20, one account each ($/yr before FX/API): NQ:ASIA:30 $572, YM:ASIA:30 $425, RTY:ASIA:60 $359, ES:LONDON:30 $119, RTY:ASIA:15 $-147, NQ:ASIA:60 $-154, NQ:LONDON:15 $-288, NQ:LONDON:30 $-297, ES:ASIA:15 $-326, RTY:LONDON:30 $-343, RTY:ASIA:30 $-373, RTY:LONDON:15 $-373, YM:ASIA:60 $-404, RTY:LONDON:60 $-412, ES:LONDON:15 $-417, NQ:LONDON:60 $-423, YM:LONDON:30 $-451, ES:LONDON:60 $-538, YM:ASIA:15 $-618, YM:LONDON:15 $-618, ES:ASIA:30 $-647, YM:LONDON:60 $-647, NQ:ASIA:15 $-677, ES:ASIA:60 $-677
+
+Selected (SEARCH > 0, top 5, one per market+session): NQ:ASIA:30, YM:ASIA:30, RTY:ASIA:60, ES:LONDON:30
+anti-hedge vs Lucid #829 streams and each other: skipped [('NQ:ASIA:30', 7), ('YM:ASIA:30', 9), ('RTY:ASIA:60', 9), ('ES:LONDON:30', 14)]
+
+  list, $900           SEARCH $  1,407 (cash $ 7,963) | VALIDATE $  1,282 (cash $ 4,032) | HOLDOUT $ -3,707 (cash $ 9,983) | JUDGED $ -1,119 (cash $12,192)
+  list, $600           SEARCH $ -1,139 (cash $ 9,318) | VALIDATE $   -879 (cash $ 4,124) | HOLDOUT $ -1,133 (cash $ 4,171) | JUDGED $ -1,036 (cash $ 8,491)
+  list, $1,300         SEARCH $  2,411 (cash $ 7,850) | VALIDATE $  2,524 (cash $ 6,102) | HOLDOUT $     -3 (cash $ 6,979) | JUDGED $  1,315 (cash $ 9,241)
+  promo 50% off, $900  SEARCH $  2,444 (cash $ 3,676) | VALIDATE $  2,522 (cash $ 2,538) | HOLDOUT $ -2,355 (cash $ 6,290) | JUDGED $    176 (cash $ 7,543)
+
+Per stream (list, $900, $/yr): 
+  NQ:ASIA:30       SEARCH $    572 | VALIDATE $  3,428 | HOLDOUT $   -565 | JUDGED $  1,516
+  YM:ASIA:30       SEARCH $    425 | VALIDATE $   -688 | HOLDOUT $   -590 | JUDGED $   -666
+  RTY:ASIA:60      SEARCH $    359 | VALIDATE $   -212 | HOLDOUT $   -678 | JUDGED $   -446
+  ES:LONDON:30     SEARCH $    119 | VALIDATE $ -1,000 | HOLDOUT $ -1,238 | JUDGED $ -1,099
+
+Longest gap between trades 2021-26 (Topstep closes an XFA after 30 days without trading):
+  NQ:ASIA:30       45 days, 783 trading days
+  YM:ASIA:30       389 days, 145 trading days
+  RTY:ASIA:60      341 days, 143 trading days
+  ES:LONDON:30     41 days, 630 trading days
+
+Overlap with the friend's original (share of each stream's trades):
+  NQ:ASIA:30       same within 5 min 0.0%, opposite while both open 0.0%
+  YM:ASIA:30       same within 5 min 0.0%, opposite while both open 0.0%
+  RTY:ASIA:60      same within 5 min 0.0%, opposite while both open 0.0%
+  ES:LONDON:30     same within 5 min 0.0%, opposite while both open 0.0%
+
+PASS bar (list, $900): JUDGED >= $5,000, HOLDOUT >= $3,000, cash <= $10,000, friend overlap < 1% -> FAIL
