@@ -156,3 +156,5 @@ If a firm answers yes to (1), (2) and (3), it goes through the full rules check 
 Send question 25's email (above) to **OneUp Trader, TradersYard Futures and Earn2Trade**. For Earn2Trade, add:
 "My bot runs a different strategy on each account (not a copier). Does that count as 'batch execution across multiple
 accounts'?" For TradersYard, add: "Which platforms can futures accounts use (NinjaTrader 8 / Tradovate)?"
+Also send question 25's email to **LifeUpTrading, TickTickTrader and EmergeProfit**. For LifeUp, add: "My strategy runs in
+NinjaTrader 8 through the CrossTrade add-on. Is that an authorised program under rule 1.7, and is Malaysia a served country?"

@@ -88,3 +88,20 @@ Official pages in `data/public/prop7_render_savius_ticktick_oneup_uprofit_trader
 | TickTickTrader | retry | Timeouts (addendum A). |
 
 Tradovate Prop directory: 29 firms. 26 already have repo verdicts; 3 are new (addendum A).
+
+## Stage 0 result, part 2 (2026-12-08; `data/public/prop7_render_ticktick_emergeprofit_lifeup_tx3.json.gz`)
+| Firm | Stage 0 | Deciding wording / reason |
+|---|---|---|
+| **TX3 Futures** | **KILL (2)** | tx3futures.com/en/terms: users may not, "without express written permission, ... collude, copy-trade, use bots or automated scripts ...". (Restricted: Israel, New Zealand, Iran, North Korea, Russia; Malaysia not named.) |
+| **LifeUpTrading** (Korea) | unresolved | guide.lifeuptrading.com "General rules" 1.7 bans "비인가 프로그램 사용: 라이프업 및 닌자트레이더로부터 허가받지 않은 외부 프로그램" (external programs not authorised by LifeUp and NinjaTrader), HFT scalping programs, coordinated trading with other users, and opposite positions across accounts (≥ 6 s overlap = account failed). Copy trading across own accounts is offered free; max 5 reward accounts. Payouts in KRW. The country page ("서비스 금지 국가") was not captured. A CrossTrade bridge is an external program, so permission is needed. Support question. |
+| TickTickTrader | unresolved | HTTP 403 on every page with `wait:dom` (blocks automated browsers; not worked around). |
+| EmergeProfit | unresolved | HTTP 403 (blocks automated browsers; not worked around). |
+
+## Conclusion (2026-12-08)
+**No firm passes Stage 0, so nothing goes to pricing.**
+- **KILL:** AquaFutures, Uprofit, TX3 Futures.
+- **Unresolved (support questions in `docs/SUPPORT_QUESTIONS_20261201.md`):** Earn2Trade, OneUp Trader, TradersYard,
+  LifeUpTrading, TickTickTrader, EmergeProfit, Savius.
+
+With #861's six unresolved firms, these are the only futures prop firms left without a verdict. Every firm on Tradovate
+Prop's 29-firm directory and Prop Firm Match's Malaysia + algo list now has one or is waiting on support.
