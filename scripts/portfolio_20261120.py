@@ -19,7 +19,8 @@ DAYS = pd.date_range(LO, HI, freq="D", tz="UTC")
 
 
 def daily_from_recycle(t, rules):
-    out = recycle(t, rules, policy=Policy.LOCK_FIRST)
+    # A rule that never locks never pays under LOCK_FIRST: use IMMEDIATE there (repo convention since 2026-11-25).
+    out = recycle(t, rules, policy=Policy.IMMEDIATE if rules.mll_locks_at is None else Policy.LOCK_FIRST)
     tl = pd.DataFrame(out["timeline"])
     first = t.entry_ts.iloc[0]
     per_month = rules.monthly + rules.api_monthly

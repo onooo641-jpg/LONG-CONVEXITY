@@ -210,3 +210,8 @@ Pro at $1,300 collapses (hard $1,000 daily loss below the trade risk).
 - Decision times: entries/exits are the streams' own (known at the bar); account buys, resets, payouts are decided from
   the account's state at that trade's close; the cell is chosen on 2021–23 only.
 - Script `scripts/ps9_livox_20261209.py`, output `docs/jx_runs/ps9_livox_20261209.txt`, run twice.
+- **Mechanical fix before the verdict run (2026-12-09):** run 1 paid nothing because `portfolio_20261120.daily_from_recycle`
+  always used `Policy.LOCK_FIRST`, and a rule with no lock (`mll_locks_at=None`) never pays under it. The helper now uses
+  `Policy.IMMEDIATE` when `mll_locks_at is None` (the convention every other no-lock script already used). Only this
+  script sends a no-lock rule through that helper, so no earlier figure changes. Model, grid and pass bar unchanged;
+  run 1 is discarded.
