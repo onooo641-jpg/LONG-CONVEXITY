@@ -2060,3 +2060,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - STEADY fails.
     - Atlas, Hydra and Bulenox EOD fail.
   - Lucid is still the only firm that passes with a loss limit ignoring open P&L, Malaysia allowed and bots allowed.
+- 2026-12-09 LUCIDLIKE2 D: Jx's outside list. Top One KILL: its terms ban bots, and breaches are checked live on equity. Imperial's site is unreachable from the render, so it is not assessed. TradeFundrr and 4PropTrader were already KILL (automation banned). PropShop is unreadable. Funded Family One is the same operator as Futureify.

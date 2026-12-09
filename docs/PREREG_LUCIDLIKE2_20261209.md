@@ -190,3 +190,12 @@ Session streams only. Rows are 2024–26 $/yr, with max cash in brackets:
 
 The render goes through GitHub Actions (`firm:topone2 firm:imperial`). Any survivor gets a register entry, then an
 addendum with pricing, before it is run.
+
+### Addendum D result (render `data/public/prop7_render_topone2_imperial.json.gz`, 49 pages)
+- **Top One Futures: KILL. It fails two of the criteria.**
+  - Criterion 2 (bots): the terms list "Using bots, Expert Advisors (EAs), or automated trading systems" as
+    prohibited. The help centre says "automated trading is not allowed on any account".
+  - Criterion 1 (closing balance): Elite drawdown articles say the threshold moves on end-of-day balance, but "The
+    breach level is checked in real time. If your equity goes at or below it at any moment, the account is breached."
+- **Imperial Trader Funding: not assessed.** All three site URLs timed out after 60 s and the help subdomain does not
+  resolve. No official rules could be read, so it is not priced (rules gate). It is not counted as a pass or a kill.
