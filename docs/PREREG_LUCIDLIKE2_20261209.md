@@ -248,3 +248,27 @@ ATAS and NinjaTrader on Rithmic.
 - Platform is BlackArrow, and it is not known whether that is the only platform. Breach basis is not yet read.
 
 **Second render:** TradersYard futures rule articles and the The5ers futures FAQ (`firm:ty2 firm:the5ers2`).
+
+### Addendum E, second render (`prop7_render_ty2_the5ers2.json.gz`)
+
+**TradersYard: KILL on criterion 1.** Article 18852724 says the floor "applies throughout the trading day. If your
+equity falls below the current floor, the account fails, even before 17:00. The end-of-day check only determines
+whether the floor moves up." Two further clauses also count against it:
+- VPN or VPS use brings a permanent ban.
+- "Account churning" is prohibited.
+
+**The5ers Futures: unresolved, not priced.** The futures FAQ articles load only by script (the category tabs gave 3
+shells and no articles), so the rules gate cannot reach 0 unknown. Missing items:
+- breach basis;
+- daily-pause amount;
+- contract caps;
+- platforms (only BlackArrow is referenced).
+
+Bots also need prior written approval. It stays in the residual list with PropShop, Hola Prime, Savius, Swiss Firmup
+and OneUp.
+
+### LUCIDLIKE2 status after addenda D and E
+No new Lucid-like firm passes:
+- Top One, Imperial and TradersYard: the floor is set at end of day, but the breach is on intraday equity.
+- Leeloo: bots not permitted.
+- Unresolved, rules not readable: PropShop, Hola Prime, Savius, Swiss Firmup, The5ers Futures, OneUp.
