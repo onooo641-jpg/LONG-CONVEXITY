@@ -135,3 +135,8 @@ and ISP-block risk. Lucid remains the only Lucid-like firm that passes.
   - result: **FAIL on cash only**.
 - The bar is not changed and no other cell is chosen after seeing the data. W $1,300 (2024–26 $3,994, cash $7,553)
   is reported as information only.
+- **When the cash is needed** (`docs/jx_runs/ttp_cash_20261209.txt`):
+  - **2021–23:** the $20.3K worst case is a hole from the start. Losses ran from Jan 2021 to Apr 2023 before the
+    account came back to +$35.7K by the end of 2023.
+  - **2024–26:** the lowest point was −$9.5K, in Dec 2024. The worst dip was $10.9K, from Jul 2025 to May 2026.
+  - **2016–20:** −$16.3K by Apr 2019.
