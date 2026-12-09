@@ -792,7 +792,7 @@ REGISTER["Livox Capital 50K 1-phase (Z, W or own streams)"] = {
 # (data/radar/snapshots/own_goatfut__d2df389d__3731d6b3.txt EOD Challenge, __48081c77.txt Drawdown, own_goatfut.txt).
 GOAT = "help.goatfundedfutures.com/"
 REGISTER["Goat Funded Futures EOD 50K (W or own streams)"] = {
-    "malaysia_access": ("risk", GOAT, "Own restricted-country list not readable (site DNS blocked from the sandbox); "
+    "malaysia_access": ("restricted", GOAT, "Jx 2026-12-09: Malaysia restricted at checkout. Own list not readable from the sandbox; "
         "PropFirmMatch and Trusted Prop list Malaysia as restricted. Jx checks the country list at checkout."),
     "bots_own_strategy": ("ok", GOAT, "'your own automated strategies and EAs are allowed' on EOD."),
     "coordination_other_people": ("risk", GOAT, "W and the session streams are Jx's own; Z is the friend's code "

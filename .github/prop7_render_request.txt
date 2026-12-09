@@ -1,2 +1,2 @@
-# PROPSEARCH9 pass 3 2026-12-09
-firm:livox2 firm:wild2 firm:tenacity2 pause:1
+# LUCIDLIKE2 2026-12-09
+firm:dirbreach firm:atlasfut firm:hydrafut pause:1

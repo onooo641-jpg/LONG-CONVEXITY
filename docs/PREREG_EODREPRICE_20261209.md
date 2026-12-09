@@ -112,3 +112,4 @@
   was added after the run, against the rules-gate order; the run is kept because the entry changes no modelled value.
 - **What decides it:** whether Malaysia is offered at Goat's checkout, and the 50K EOD price shown there. Jx can see
   both at checkout without any email. If either fails (Malaysia blocked, or price above ~$100), Goat is out.
+- **Update 2026-12-09 (Jx, from Goat's checkout): Malaysia is restricted → Goat KILL.**
