@@ -572,3 +572,48 @@ REGISTER["BluSky Launch 50K (Z, W or own streams)"] = {
     "stacking_gambling_rolling": ("modelled", BLU + "17297032", "3+ funded breaches -> may be restricted to ONE Sim Funded "
         "account; 'creating accounts to immediately close them' may block new evaluations. Verdict priced on 1 account."),
 }
+
+# PROPSEARCH9 (2026-12-09): Boxcar Trading, new to the repo. Official pages boxcartrading.com (homepage pricing card and
+# support centre), stored data/public/prop7_render_*boxcar*.json.gz. Third-party: thegodfunded.com (commission only).
+BOX = "boxcartrading.com/support/"
+REGISTER["Boxcar Prime 50K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", BOX + "country-eligibility", "Malaysia is on the supported trading-account address list."),
+    "bots_own_strategy": ("ok", BOX + "automated-strategies-and-copy-trading", "'You may run automated strategies and copy "
+                          "trades across your own Boxcar evaluation and simulated-funded accounts.'"),
+    "coordination_other_people": ("risk", BOX + "hedging-rules", "Opposing positions with another trader's accounts banned; "
+                                  "Z/W are the friend's code (friend not trading at Boxcar). No ban on using another's code found."),
+    "hedging_cross_account_firm_user": ("risk", BOX + "hedging-rules", "Opposing positions in the same or correlated products "
+        "across own accounts AND accounts at other firms banned: Jx's books at other firms must not be opposite (plan-level "
+        "anti-hedge filter needed); 5 Boxcar accounts on one stream trade the same direction."),
+    "account_caps": ("modelled", BOX + "account-and-position-limits", "Unlimited evaluations; 5 funded accounts across plans."),
+    "purchase_limits_availability": ("modelled", "boxcartrading.com", "Prime 50K one-time $150 without DLL with code ONTRACK "
+                                     "(shown on the pricing card; $120 with DLL; list $200)."),
+    "fees_price_reset_activation": ("modelled", BOX + "billing-coupons-and-reset-fees", "One-time, no renewal, no activation; "
+        "reset = today's price with ONTRACK ($150); a breached funded account needs a new evaluation at the current price."),
+    "commission": ("risk", "thegodfunded.com/en/firms/boxcartrading/", "Third-party: micro equity $0.50/side ($1.00 round trip); "
+                   "priced at the repo default $1.24/micro (conservative)."),
+    "eval_target_drawdown": ("modelled", BOX + "boxcarprime-rules", "$3,000 target; $2,000 EOD-trailing MLL enforced in real "
+        "time on open P&L (drawdown-and-daily-loss-limits); floor locks at +$100 once the EOD balance reaches +$2,100."),
+    "eval_consistency_min_days_time_limit": ("ok", BOX + "boxcarprime-rules", "No evaluation consistency; one-day pass "
+                                             "possible; no deadline."),
+    "daily_loss_limit": ("ok", BOX + "boxcarprime-rules", "DLL optional at purchase; priced without DLL."),
+    "funded_drawdown_lock": ("modelled", BOX + "drawdown-and-daily-loss-limits", "Funded: same $2,000 EOD trailing, locks at "
+                             "+$100 at +$2,100, real-time enforcement."),
+    "payout_rules": ("modelled", BOX + "boxcarprime-rules", "Cycle goal $500, best day <= 40% of cycle profit, keep $52,100 "
+        "after payout, first max $2,000 then $2,500 (modelled $2,000 every time), min $500, 90%; 3 days to payout (pricing card)."),
+    "scaling_plan_contract_caps": ("modelled", BOX + "account-and-position-limits", "4 minis / 40 micros, no funded scaling."),
+    "move_to_live_or_callup": ("risk", BOX + "live-account-progression", "5 approved payouts per account, then live review "
+        "(remaining sim profit forfeited): modelled as the account ending. Earlier discretionary live selection on lifetime "
+        "history closes ALL sim accounts: not modelled; live income counted $0."),
+    "activity_inactivity": ("ok", BOX + "inactivity-and-account-removal", "1 trade with >= $1 P&L per 30 days; streams trade "
+                            "far more often."),
+    "trading_hours_flat": ("ok", BOX + "news-trading-rules", "Intraday streams, flat before the session cutoff."),
+    "news_rules": ("ok", BOX + "news-trading-rules", "News trading allowed on Prime (the flat window is BoxcarPayout funded only)."),
+    "hold_time_microscalping_hft": ("ok", BOX + "scalping-and-high-frequency-trading", "Review only if >50% of profit from "
+        "trades held <= 5 s; W's median hold 3 min (FFN check: 2.3% of trades exit in the entry minute)."),
+    "copy_trading_limits": ("ok", BOX + "automated-strategies-and-copy-trading", "Platform and third-party copiers allowed "
+                            "across own accounts."),
+    "device_ip_vps": ("ok", BOX + "automated-strategies-and-copy-trading", "Own computer or VPS; free Chicago VPS offered."),
+    "stacking_gambling_rolling": ("risk", BOX + "live-account-progression", "No rolling/stacking clause found; lifetime "
+        "history across failed and replaced accounts is reviewed for live selection."),
+}

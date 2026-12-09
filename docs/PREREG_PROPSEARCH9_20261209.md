@@ -69,3 +69,24 @@ identical. Information row: no funded consistency at all (upper bound for "34% o
 Z $900 +$1,679 (cash $17.6K). Coin flip (1 account): flips median −$1,611 (14% > 0). Without funded consistency
 (upper bound): chosen cell 2024–26 −$972. Reading (not measured separately): the $3,000 buffer must be rebuilt after
 every bust and only profit above it is paid, and the $59 monthly fee runs while each evaluation is retried.
+
+## Addendum B (2026-12-09, before any Boxcar figure): Boxcar Prime 50K
+Stage 0: Malaysia on the supported list; own automation and copiers allowed on own accounts (official support pages,
+render stored `data/public/prop7_render_*boxcar*`). Rules gate "Boxcar Prime 50K (Z, W or own streams)": 0 unknown,
+5 risk (friend's code, cross-firm opposite positions, commission third-party, early live selection, lifetime review).
+Plan choice (made from the rules, before any figure): **Prime** (no evaluation consistency, EOD drawdown, $500 cycle
+goal). Flex (50%-of-profit payouts, funded size starts at 2 minis), Payout (funded intraday trailing + news flat) and
+BoxcarFunded (20% consistency, $3,000 first goal) are not priced; their purchase prices are not on the stored pages.
+Model (`XFARules`):
+- Evaluation: $3,000 target, $2,000 EOD-trailing floor checked on open P&L, locks at +$100 (at +$2,100), 40 micros,
+  no consistency, no deadline.
+- Funded: same floor and lock; payout when cycle profit ≥ $500, best day ≤ 40% of cycle profit, ≥ 3 days in the
+  cycle, and the balance stays ≥ +$2,100 after payout; amount = balance − $2,100, capped $2,000 (the later $2,500 cap
+  not used: conservative), min $500, 90%. Account ends after 5 payouts (live review; live income $0); a new evaluation
+  is bought.
+- Fees: one-time $150 per evaluation (no DLL, code ONTRACK on the pricing card), reset $150, no monthly, no
+  activation. Commission: repo default $1.24/micro (third-party figure is $1.00). CrossTrade $588/yr per user.
+- **Verdict on 5 accounts** (the funded cap). Cells, worse-of on-time / 1 min late, choice on 2021–23 and PASS bar as
+  in Stages. Coin flip on 1 account as information. Information rows: list price $200; later payout cap $2,500.
+Command: `uv run python -m scripts.ps9_boxcar_20261209 | tee docs/jx_runs/ps9_boxcar_20261209.txt`. Re-run once,
+identical.
