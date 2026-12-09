@@ -165,11 +165,21 @@ FIRMS = {
               "https://elitetraderfunding.app/help/countries-restricted-and-supported", "https://elitetraderfunding.app/help"],
              ("elitetraderfunding.app/help",)),
     "ftmofut2": (['https://ftmo.com/en/futures/trading-objectives-and-rules/', 'https://ftmo.com/en/futures/forbidden-trading-practices/', 'https://ftmo.com/en/futures/comparison-table/', 'https://ftmo.com/en/futures/how-it-works/', 'https://ftmo.com/en/futures/faq/ftr-what-are-the-trading-objectives/', 'https://ftmo.com/en/futures/faq/ftr-how-does-your-consistency-rule-work/', 'https://ftmo.com/en/futures/faq/ftr-how-many-accounts-can-i-have/', 'https://ftmo.com/en/futures/faq/ftr-can-i-trade-news/', 'https://ftmo.com/en/futures/faq/ftr-how-do-ftmo-futures-commissions-work/', 'https://ftmo.com/en/futures/faq/ftr-what-are-the-account-specifications/', 'https://ftmo.com/en/futures/faq/how-do-the-growth-and-pro-products-differ/', 'https://ftmo.com/en/futures/faq/how-does-the-payment-for-the-evaluation-work-is-it-one-time-fee-or-a-subscription/', 'https://ftmo.com/en/futures/faq/who-can-join-ftmo-futures/', 'https://ftmo.com/en/futures/faq/what-is-the-maximum-number-of-contracts-i-can-trade/', 'https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-sim-funded-account/', 'https://ftmo.com/en/futures/faq/how-does-the-transfer-to-a-live-funded-account-work/', 'https://ftmo.com/en/futures/faq/who-is-eligible-for-a-live-funded-account/', 'https://ftmo.com/en/futures/faq/ftr-which-platforms-can-i-use-for-trading/', 'https://ftmo.com/en/futures/faq/ftr-can-i-travel-or-use-vpn-vps/', 'https://ftmo.com/en/futures/faq/i-have-successfully-passed-the-evaluation-what-to-do-now/', 'https://futures.ftmo.com/en/configure-account/'], ("ftmo.com/en/futures/faq",)),
+    # PROPSEARCH9 pass 3 (2026-12-09): small CME futures firms whose rules were not on the first pages
+    "livox2": (["https://livoxcapital.com/faqs/", "https://livoxcapital.com/cuentas/", "https://livoxcapital.com/evaluaciones/",
+                "https://livoxcapital.com/pase-directo/", "https://livoxcapital.com/plataformas/", "https://livoxcapital.com/ayuda/",
+                "https://livoxcapital.com/en/", "https://livoxcapital.com/terminos-y-condiciones/"], ("livoxcapital.com",)),
+    "wild2": (["https://wildfunded.com/challenges", "https://wildfunded.com/faq", "https://wildfunded.com/rules",
+               "https://wildfunded.com/en/faq", "https://help.wildfunded.com/", "https://wildfunded.com/terms",
+               "https://wildfunded.com/terms-and-conditions", "https://wildfunded.com/en/challenges"], ("wildfunded.com",)),
+    "tenacity2": (["https://tenacitytrading.co/", "https://tenacity.trading/", "https://www.tenacitytradingfirm.com/",
+                   "https://tenacitytrading.net/", "https://tenacityfunding.com/", "https://www.tenacitytrading.com/"],
+                  ("tenacity",)),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2"}
+EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
 CLICK = {"tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}

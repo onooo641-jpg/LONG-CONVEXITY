@@ -1,2 +1,2 @@
-# PROPSEARCH9 pass 2 2026-12-09
-firm:tradeday2 firm:tradedayeod firm:elevate2 firm:dayone2 firm:etf2 firm:ftmofut2 pause:1
+# PROPSEARCH9 pass 3 2026-12-09
+firm:livox2 firm:wild2 firm:tenacity2 pause:1
