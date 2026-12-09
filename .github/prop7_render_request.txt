@@ -1,2 +1,2 @@
-# LUCIDLIKE2 addendum E2 2026-12-09: TradersYard + The5ers rule articles
-firm:ty2 firm:the5ers2 pause:1
+# TTP re-open (Jx accepts the SC-alert / ISP-block risk) 2026-12-09
+firm:ttp2 pause:1
