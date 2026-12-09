@@ -702,3 +702,47 @@ REGISTER["Elevate X Titan TrueEdge 50K (Z, W or own streams)"] = {
     "device_ip_vps": ("ok", ELX + "terms", "VPN/proxy to circumvent restrictions banned; Jx trades from Malaysia."),
     "stacking_gambling_rolling": ("risk", ELX + "terms", "Sole and final discretion over any account (section 5)."),
 }
+
+# PROPSEARCH9 (2026-12-09): FTMO Futures 50K Growth/Pro re-priced on the corrected engine with Z, W and own streams.
+# Official ftmo.com/en/futures pages (render pass 2, data/public/prop7_render_*ftmofut2*).
+FTF = "ftmo.com/en/futures/"
+REGISTER["FTMO Futures 50K Growth/Pro (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", FTF + "faq/who-can-join-ftmo-futures/", "Available globally except Iran, Syria, Myanmar, North "
+                        "Korea (and listed US states)."),
+    "bots_own_strategy": ("ok", FTF + "forbidden-trading-practices/", "'Automated trading is permitted.'"),
+    "coordination_other_people": ("risk", FTF + "forbidden-trading-practices/", "No replicating trading decisions that "
+        "originate from someone other than the account holder: Z is the friend's algorithm (strong risk); W and the session "
+        "streams are Jx's."),
+    "hedging_cross_account_firm_user": ("risk", FTF + "forbidden-trading-practices/", "No opposing positions across FTMO "
+        "accounts or ANY other operator, correlated products included: plan-level anti-hedge needed across firms."),
+    "account_caps": ("modelled", FTF + "faq/ftr-how-many-accounts-can-i-have/", "Unlimited evaluations; 3 Sim-Funded."),
+    "purchase_limits_availability": ("risk", FTF + "faq/ftr-how-many-accounts-can-i-have/", "While holding a Live Funded "
+        "Account: no evaluations or Sim-Funded accounts; transfer to live is at FTMO's discretion, no opt-out. Not modelled."),
+    "fees_price_reset_activation": ("modelled", FTF + "comparison-table/", "Monthly: Growth $119, Pro $139; reset $109 / $129; "
+        "renewal issues a fresh evaluation; no activation; subscription stops on passing (model bills every day: conservative)."),
+    "commission": ("risk", FTF, "Commission rate not read: repo default $1.24/micro."),
+    "eval_target_drawdown": ("modelled", FTF + "comparison-table/", "$3,000 target; EOD trailing $2,000 (Growth) / $3,000 "
+                             "(Pro), checked on open P&L (conservative)."),
+    "eval_consistency_min_days_time_limit": ("modelled", FTF + "how-it-works/", "Best day <= 40% (Growth) / 50% (Pro), can "
+                                             "always be passed later; no time limit."),
+    "daily_loss_limit": ("modelled", FTF + "faq/how-do-the-growth-and-pro-products-differ/", "Pro: hard $1,000 (fail) in "
+        "both stages; Growth: none in evaluation, soft $1,000 in Sim-Funded (modelled as a $1,000 daily cap throughout)."),
+    "funded_drawdown_lock": ("risk", FTF + "comparison-table/", "Sim-Funded EOD trailing $2,000 / $3,000; lock level not on "
+                             "the stored pages: modelled locking at the starting balance (as 2026-11-20)."),
+    "payout_rules": ("modelled", FTF + "comparison-table/", "Growth: 4 days >= $150, every 4 days, 50% of available profit, "
+        "cap $2,500; Pro: 5 days >= $200, every 5 days, 100%, cap $5,000; 90%; min $20."),
+    "scaling_plan_contract_caps": ("risk", FTF + "faq/what-is-the-maximum-number-of-contracts-i-can-trade/", "5 minis / 50 "
+        "micros in evaluation; Sim-Funded starts lower and scales (table not stored): modelled at 50 micros."),
+    "move_to_live_or_callup": ("risk", FTF + "faq/how-does-the-transfer-to-a-live-funded-account-work/", "Discretionary, any "
+                               "time, no opt-out; ends all sim accounts. Not modelled; live income $0."),
+    "activity_inactivity": ("ok", FTF, "No inactivity figure on the pages read; streams trade most days."),
+    "trading_hours_flat": ("ok", FTF + "faq/ftr-can-i-hold-positions-overnight-or-over-the-weekend/", "Intraday streams."),
+    "news_rules": ("ok", FTF + "faq/ftr-can-i-trade-news/", "News trading allowed in every phase."),
+    "hold_time_microscalping_hft": ("ok", FTF + "forbidden-trading-practices/", "Sim-exploiting strategies banned; streams "
+                                    "hold minutes."),
+    "copy_trading_limits": ("risk", FTF + "forbidden-trading-practices/", "Trade copiers named in the third-party ban; own-"
+                            "account copying not stated: one bot per account via CrossTrade instead."),
+    "device_ip_vps": ("ok", FTF + "faq/ftr-can-i-travel-or-use-vpn-vps/", "Read; Jx trades from Malaysia."),
+    "stacking_gambling_rolling": ("ok", FTF + "forbidden-trading-practices/", "Drawdown as sole exit banned: streams use "
+                                  "stops."),
+}

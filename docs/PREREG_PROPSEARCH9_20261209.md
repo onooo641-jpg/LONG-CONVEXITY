@@ -144,3 +144,16 @@ identical.
 **TradeDay FAIL.** Chosen W $900 Intraday: 2021–23 +$2,261, 2024–26 −$6,030/yr, cash $17,358. Best 2024–26 cells:
 Z $900 EOD +$7,208 (2021–23 +$973, cash $26,112) and Z $900 Intraday +$6,190 (cash $24,468): over the cash limit and
 not chosen. Session $900 Intraday +$1,760 (cash $7.1K). Coin flip median −$1,015 (20% > 0). List price: −$14,193.
+
+## Addendum E (2026-12-09, before any figure): FTMO Futures 50K Growth / Pro, re-priced
+Stage 0 (render pass 2): rules and prices match the 2026-11-20 model (`scripts/ftmo_futures_20261120.py`); new facts:
+automated trading permitted; a renewal issues a fresh evaluation (free reset per rebill); news trading allowed.
+Rules gate "FTMO Futures 50K Growth/Pro (Z, W or own streams)": 0 unknown, 8 risk (Z = third-party decisions,
+cross-firm hedging, live-transfer purchase ban, commission, funded lock level, funded contract scaling, copier, —).
+Model: Growth ($119/month, reset $109, $2,000 EOD trail, 40% eval consistency, payout 50% of profit, cap $2,500, 4 days
+≥ $150, every 4 days) and Pro ($139, $129, $3,000 trail, hard $1,000 daily loss = fail, 50% consistency, 100%, cap
+$5,000, 5 days ≥ $200, every 5 days) as a plan dimension; both: $3,000 target, open-P&L check, funded lock at the
+starting balance, 50 micros, 90%, free reset per rebill, monthly billed every day (conservative); Growth gets a $1,000
+daily cap (soft). Commission repo default; CrossTrade $588/yr. **Verdict on 3 accounts** (Sim-Funded cap). Cells
+Z / W / Session × $900 / $1,300 × plan, worse-of, choice on 2021–23, PASS bar as in Stages; coin flip as information.
+Command: `uv run python -m scripts.ps9_ftmo_20261209 | tee docs/jx_runs/ps9_ftmo_20261209.txt`. Re-run once, identical.
