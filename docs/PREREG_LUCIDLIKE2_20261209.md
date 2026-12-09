@@ -175,3 +175,18 @@ Session streams only. Rows are 2024–26 $/yr, with max cash in brackets:
 - **Without the $100/mo API charge:** still −$1,794/yr.
 - **Why it fails:** fixing the breach basis is not enough. The Option 2 DLL counts open losses. The fees run to
   $1,788/yr per user. Session's 2024–26 edge is too thin to cover both.
+
+## Addendum D (2026-12-09): Jx's outside list (another assistant's directory cross-check)
+
+**Already covered in the repo:**
+- TradeFundrr and 4PropTrader: KILL in PROPSEARCH9 pass 1 (automation banned).
+- PropShopTrader: unresolved after 3 render passes in PROPSEARCH8 (answers not public).
+- Funded Family One: the same operator as Futureify, already in PROPSEARCH8.
+- Top One Futures: bots banned in Round 3 (2026-11-20).
+
+**Stage 0 now, on official pages, with the four LUCIDLIKE2 criteria:**
+- Top One Futures: re-read, because its ruling is three weeks old.
+- Imperial Trader Funding: new.
+
+The render goes through GitHub Actions (`firm:topone2 firm:imperial`). Any survivor gets a register entry, then an
+addendum with pricing, before it is run.

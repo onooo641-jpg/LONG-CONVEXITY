@@ -1,2 +1,2 @@
-# LUCIDLIKE2 2026-12-09
-firm:dirbreach firm:atlasfut firm:hydrafut pause:1
+# LUCIDLIKE2 addendum D 2026-12-09
+firm:topone2 firm:imperial pause:1
