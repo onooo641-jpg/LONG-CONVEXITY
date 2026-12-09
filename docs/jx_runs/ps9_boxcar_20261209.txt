@@ -1,0 +1,18 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Boxcar Prime 50K ($150 one-time, no DLL, code ONTRACK), bots allowed; corrected engine, worse of
+on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), repo default commission $1.24/micro;
+max cash over 2021-26 incl. fees. Verdict on 5 accounts (the funded cap)
+
+--- 5 accounts
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900             -8,827    -9,119     1,730    50,151
+Z $1,300           -7,977   -18,728   -11,066    57,315
+W $900             -6,090     2,277    -9,071    32,215
+W $1,300           -5,780     2,172    -7,652    43,527
+Session $900       -2,849    -5,674    -3,052    18,121
+Session $1,300     -2,249    -4,306    -4,319    17,518
+Choice by 2021-23 (worse-of): W $900: 2021-23 $2,277, 2024-26 $-9,071, cash $32,215 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $1,266/yr, flips median $-1,927 (6% > 0)
+  information, list price $200: 2021-23 $-765, 2024-26 $-12,964
+  information, later payout cap $2,500: 2021-23 $2,277, 2024-26 $-9,071
+
