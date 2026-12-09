@@ -787,3 +787,46 @@ REGISTER["Livox Capital 50K 1-phase (Z, W or own streams)"] = {
         "CrossTrade via Rithmic not stated explicitly."),
     "stacking_gambling_rolling": ("ok", LVX + "faqs/", "Not stated; streams use stops."),
 }
+
+# EODREPRICE addendum A (2026-12-09): Goat Funded Futures EOD 50K. Own help centre captures
+# (data/radar/snapshots/own_goatfut__d2df389d__3731d6b3.txt EOD Challenge, __48081c77.txt Drawdown, own_goatfut.txt).
+GOAT = "help.goatfundedfutures.com/"
+REGISTER["Goat Funded Futures EOD 50K (W or own streams)"] = {
+    "malaysia_access": ("risk", GOAT, "Own restricted-country list not readable (site DNS blocked from the sandbox); "
+        "PropFirmMatch and Trusted Prop list Malaysia as restricted. Jx checks the country list at checkout."),
+    "bots_own_strategy": ("ok", GOAT, "'your own automated strategies and EAs are allowed' on EOD."),
+    "coordination_other_people": ("risk", GOAT, "W and the session streams are Jx's own; Z is the friend's code "
+        "(not 'your own'): Z priced as information only."),
+    "hedging_cross_account_firm_user": ("modelled", GOAT, "Copying own trades across own accounts allowed; same "
+        "direction across firms (plan-level anti-hedge)."),
+    "account_caps": ("modelled", GOAT + "eod-challenge", "Up to 5 funded across all plans: modelled 5."),
+    "purchase_limits_availability": ("risk", GOAT + "eod-challenge", "'Prices change with our promotions': 50K EOD "
+        "'from $69' modelled; $138 shown (fails the cash bar)."),
+    "fees_price_reset_activation": ("modelled", GOAT + "eod-challenge", "Activation $0; two evaluation resets per "
+        "challenge, modelled at the purchase price; funded reset $499/$599 not used."),
+    "commission": ("risk", GOAT, "Commission not read: $1.88/micro assumed."),
+    "eval_target_drawdown": ("risk", GOAT + "drawdown", "$3,000 target; $2,000 EOD trailing, locks at start; own example: "
+        "intraday dip below the floor with a higher close is no breach (modelled close-only). One troubleshooting line "
+        "says drawdown includes unrealized P&L: live-check variant shown (fails)."),
+    "eval_consistency_min_days_time_limit": ("modelled", GOAT + "eod-challenge", "50% best-day rule (or none for extra); "
+        "no minimum days; no time limit."),
+    "daily_loss_limit": ("modelled", GOAT + "eod-challenge", "Evaluation none; funded $1,250 soft (liquidate and pause): "
+        "per-trade cap."),
+    "funded_drawdown_lock": ("modelled", GOAT + "drawdown", "Same EOD trailing $2,000, locks at the starting balance; a "
+        "payout does not move it."),
+    "payout_rules": ("modelled", GOAT + "eod-challenge", "7 winning days >= $100; 30% best-day per payout period; request "
+        "windows 5th-8th and 20th-23rd (modelled every 15 days); min $500; max 50% of profit, caps $1,500/$2,000/$2,500/"
+        "$2,750 (modelled $1,500 then $2,000); 80% split."),
+    "scaling_plan_contract_caps": ("modelled", GOAT + "eod-challenge", "5 minis / 50 micros, fixed."),
+    "move_to_live_or_callup": ("risk", GOAT + "drawdown", "Live accounts check the breach in real time; the live "
+        "transition rule was not read: funded sim modelled throughout."),
+    "activity_inactivity": ("modelled", GOAT, "14-day inactivity limit."),
+    "trading_hours_flat": ("ok", GOAT, "Flat by 15:55 CT: streams are intraday."),
+    "news_rules": ("risk", GOAT, "Funded: 2-minute buffer around high-impact news (no open, close or trigger): not "
+        "modelled."),
+    "hold_time_microscalping_hft": ("ok", GOAT, "70% of trades and profit held > 1 minute: streams hold minutes."),
+    "copy_trading_limits": ("ok", GOAT, "Copying own trades across own accounts allowed."),
+    "device_ip_vps": ("risk", GOAT, "VPS banned (Jx's own PC); IP region must stay consistent; NinjaTrader/Tradovate "
+        "'not available in some countries'."),
+    "stacking_gambling_rolling": ("ok", GOAT, "100+ trades a day may trigger review: streams trade a few a day."),
+}

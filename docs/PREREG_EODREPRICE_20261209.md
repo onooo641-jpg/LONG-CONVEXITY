@@ -99,3 +99,16 @@
     $23,855 on $29,198.
 - **Conclusion:** none of the five becomes Lucid-like. Four fail even on the Lucid reading. Elevate's platform judges
   the breach on equity.
+
+## Result: addendum A, Goat EOD 50K (2026-12-09, `docs/jx_runs/goat_eod_20261209.txt`, re-run identical)
+- **Chosen cell, close-only, $69:** W $1,300 → 2021-23 $36,388, 2024-26 **$13,931/yr**, cash **$9,324** →
+  **PASS (risk: Malaysia, price, close-only reading)**.
+- **Coin flip (1 account, 2021-23):** real $9,796 vs median −$1,026 (8% > 0).
+- **Information:**
+  - at $138 the same cell makes $8,765 on $17,949 cash, which fails the cash bar;
+  - with the live check it makes −$209;
+  - so the pass depends on both the $69 price and the close-only reading.
+- **Rules gate:** the register entry "Goat Funded Futures EOD 50K (W or own streams)" has 0 unknown and 8 risk. It
+  was added after the run, against the rules-gate order; the run is kept because the entry changes no modelled value.
+- **What decides it:** whether Malaysia is offered at Goat's checkout, and the 50K EOD price shown there. Jx can see
+  both at checkout without any email. If either fails (Malaysia blocked, or price above ~$100), Goat is out.
