@@ -1,0 +1,78 @@
+ROLLSTART2 (ff): one account, fresh start on the 1st of each month 2021-01..2025-10, run to 2026-10;
+fees/resets + CrossTrade $49/mo (Topstep: API $14.50/mo); worse of on-time and 1 min late per start
+
+Lucid W $1,300
+                           median      75%      90%    worst
+  hole $                    667.7  1,103.6  1,656.6  2,018.3
+  1st payout (mo)             3.1      5.6      7.9     11.8
+  back >= 0 (mo)              4.3      8.7     12.7     18.8
+  $/mo to bottom            177.1    197.4    227.9    270.6
+  never paid: 0/58; still below zero at 2026-10: 0/58
+  mean net to 2026-10 by start year: 2021 $32,985, 2022 $28,600, 2023 $18,163, 2024 $11,198, 2025 $3,632
+
+Lucid Z $1,300
+                           median      75%      90%    worst
+  hole $                  1,147.5  1,775.7  2,122.6  2,697.4
+  1st payout (mo)             4.1      6.2      8.2     12.5
+  back >= 0 (mo)              9.4     15.6     22.7     28.6
+  $/mo to bottom            207.4    266.7    283.6    367.8
+  never paid: 0/58; still below zero at 2026-10: 0/58
+  mean net to 2026-10 by start year: 2021 $28,723, 2022 $28,435, 2023 $22,212, 2024 $17,172, 2025 $10,830
+
+Topstep Session $1,300
+                           median      75%      90%    worst
+  hole $                  1,584.7  2,787.3  3,659.2  4,852.6
+  1st payout (mo)             5.0      8.4     11.1     15.2
+  back >= 0 (mo)             16.2     26.1     35.9     40.7
+  $/mo to bottom            308.7    363.4    386.1    597.8
+  never paid: 2/58; still below zero at 2026-10: 9/58
+  mean net to 2026-10 by start year: 2021 $17,601, 2022 $17,548, 2023 $17,592, 2024 $9,192, 2025 $-1,830
+
+DayTraders Z $900
+                           median      75%      90%    worst
+  hole $                  3,578.7  4,780.9  6,697.2  8,357.6
+  1st payout (mo)            12.0     16.8     23.0     28.6
+  back >= 0 (mo)             19.9     32.1     60.1     66.2
+  $/mo to bottom            261.6    291.9    299.6    310.5
+  never paid: 0/58; still below zero at 2026-10: 0/58
+  mean net to 2026-10 by start year: 2021 $6,129, 2022 $9,343, 2023 $6,605, 2024 $3,682, 2025 $1,983
+
+TTP Z $1,300
+                           median      75%      90%    worst
+  hole $                  2,533.9  3,400.8  4,168.1  5,134.6
+  1st payout (mo)             8.2     11.3     13.4     17.0
+  back >= 0 (mo)             18.1     25.8     31.2     35.6
+  $/mo to bottom            199.6    221.4    241.0    322.4
+  never paid: 0/58; still below zero at 2026-10: 0/58
+  mean net to 2026-10 by start year: 2021 $16,192, 2022 $18,176, 2023 $13,308, 2024 $10,574, 2025 $9,712
+
+TTP Session $1,300
+                           median      75%      90%    worst
+  hole $                  4,204.9  5,540.3  7,291.5  8,097.6
+  1st payout (mo)            12.4     23.0     27.2     31.9
+  back >= 0 (mo)              5.1      8.4      9.9     10.9
+  $/mo to bottom            193.5    224.0    257.6    272.5
+  never paid: 9/58; still below zero at 2026-10: 47/58
+  mean net to 2026-10 by start year: 2021 $-2,787, 2022 $-1,010, 2023 $-850, 2024 $5,610, 2025 $-3,667
+
+ROLLSTART2 (nm): one account, fresh start on the 1st of each month 2021-01..2025-10, run to 2026-10;
+fees/resets + CrossTrade $49/mo (Topstep: API $14.50/mo); worse of on-time and 1 min late per start
+
+Elevate X Z $1,300
+                           median      75%      90%    worst
+  hole $                  2,465.9  3,769.8  6,163.6  7,551.0
+  1st payout (mo)             6.9     13.3     21.8     27.5
+  back >= 0 (mo)             11.1     17.6     23.0     30.5
+  $/mo to bottom            285.8    301.8    307.4    325.2
+  never paid: 0/58; still below zero at 2026-10: 0/58
+  mean net to 2026-10 by start year: 2021 $18,812, 2022 $22,179, 2023 $17,340, 2024 $12,703, 2025 $10,175
+
+FTMO Pro Session $900
+                           median      75%      90%    worst
+  hole $                  1,670.9  2,995.3  3,581.6  4,795.3
+  1st payout (mo)             3.7      8.0     12.1     18.9
+  back >= 0 (mo)             17.3     32.1     37.4     40.9
+  $/mo to bottom            231.1    268.4    287.8    413.4
+  never paid: 0/58; still below zero at 2026-10: 3/58
+  mean net to 2026-10 by start year: 2021 $7,500, 2022 $6,632, 2023 $4,953, 2024 $10,091, 2025 $851
+
