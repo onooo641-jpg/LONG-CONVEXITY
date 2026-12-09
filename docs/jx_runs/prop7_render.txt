@@ -1,52 +1,121 @@
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000085101-automated-algo-and-bot-trading: 200, text 1300
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000354796-multiple-accounts: 200, text 5970
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000123294-prohibited-countries: 200, text 4251
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000335937-quick-pay-funded-sim-payout-policy: 200, text 4914
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000353468-quick-pay-funded-sim-path-to-live-trading: 200, text 3649
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008849-what-is-the-consistency-objective-: 200, text 4344
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008894-are-there-any-fees-when-i-am-funded-: 200, text 1644
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008899-are-there-any-inactivity-fees-or-minimum-trading-requirements-: 200, text 1452
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000121031-prohibited-trade-practices: 200, text 4989
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000262630-how-do-i-request-a-payout-withdrawal-and-how-long-does-it-take-: 200, text 2826
-tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008833-can-i-have-multiple-accounts-can-i-use-copy-trader-: 200, text 2769
-tradedayeod https://members.tradeday.com/membership-plans-pricing: 200, text 5372
-tradedayeod https://www.tradeday.com/: 200, text 19697
-elevate2 https://elevatexfutures.com/faq: 200, text 24021
-elevate2 https://elevatexfutures.com/: 200, text 13464
-dayone2 https://www.dayonefunded.com/faq/trading-rules: 200, text 10938
-dayone2 https://www.dayonefunded.com/faq/general: 200, text 30444
-dayone2 https://www.dayonefunded.com/faq/funded-accounts: 200, text 13764
-dayone2 https://www.dayonefunded.com/faq/express-account: 200, text 13430
-dayone2 https://www.dayonefunded.com/faq/growth-account: 200, text 12338
-dayone2 https://www.dayonefunded.com/futures/express: 200, text 5726
-dayone2 https://www.dayonefunded.com/futures/growth: 200, text 5740
-dayone2 https://www.dayonefunded.com/futures: 200, text 7327
-etf2 https://elitetraderfunding.app/help/trade-copier-disclaimer: 200, text 9207
-etf2 https://elitetraderfunding.app/trade-copier-disclaimer: 200, text 5763
-etf2 https://elitetraderfunding.app/help/countries-restricted-and-supported: 200, text 9236
-etf2 https://elitetraderfunding.app/help: 200, text 12292
-ftmofut2 https://ftmo.com/en/futures/trading-objectives-and-rules/: 200, text 2648
-ftmofut2 https://ftmo.com/en/futures/forbidden-trading-practices/: 200, text 8914
-ftmofut2 https://ftmo.com/en/futures/comparison-table/: 200, text 3853
-ftmofut2 https://ftmo.com/en/futures/how-it-works/: 200, text 5389
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-what-are-the-trading-objectives/: 200, text 4625
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-how-does-your-consistency-rule-work/: 200, text 3321
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-how-many-accounts-can-i-have/: 200, text 4039
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-can-i-trade-news/: 200, text 3345
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-how-do-ftmo-futures-commissions-work/: 200, text 5838
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-what-are-the-account-specifications/: 200, text 3718
-ftmofut2 https://ftmo.com/en/futures/faq/how-do-the-growth-and-pro-products-differ/: 200, text 4475
-ftmofut2 https://ftmo.com/en/futures/faq/how-does-the-payment-for-the-evaluation-work-is-it-one-time-fee-or-a-subscription/: 200, text 4346
-ftmofut2 https://ftmo.com/en/futures/faq/who-can-join-ftmo-futures/: 200, text 7508
-ftmofut2 https://ftmo.com/en/futures/faq/what-is-the-maximum-number-of-contracts-i-can-trade/: 200, text 4080
-ftmofut2 https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-sim-funded-account/: 200, text 5224
-ftmofut2 https://ftmo.com/en/futures/faq/how-does-the-transfer-to-a-live-funded-account-work/: 200, text 6532
-ftmofut2 https://ftmo.com/en/futures/faq/who-is-eligible-for-a-live-funded-account/: 200, text 4568
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-which-platforms-can-i-use-for-trading/: 200, text 3949
-ftmofut2 https://ftmo.com/en/futures/faq/ftr-can-i-travel-or-use-vpn-vps/: 200, text 3435
-ftmofut2 https://ftmo.com/en/futures/faq/i-have-successfully-passed-the-evaluation-what-to-do-now/: 200, text 3938
-ftmofut2 https://futures.ftmo.com/en/configure-account/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+livox2 https://livoxcapital.com/faqs/: 200, text 25568
+livox2 https://livoxcapital.com/cuentas/: 404, text 1446
+livox2 https://livoxcapital.com/evaluaciones/: 404, text 1446
+livox2 https://livoxcapital.com/pase-directo/: 200, text 2072
+livox2 https://livoxcapital.com/plataformas/: 200, text 9786
+livox2 https://livoxcapital.com/ayuda/: 404, text 1446
+livox2 https://livoxcapital.com/en/: 200, text 7168
+livox2 https://livoxcapital.com/terminos-y-condiciones/: 404, text 1446
+livox2 https://livoxcapital.com/my-account/: 200, text 2034
+livox2 https://livoxcapital.com/producto/20-000-1-phase-challenge/: 200, text 2568
+livox2 https://livoxcapital.com/producto/50-000-1-phase-challenge/: 200, text 2572
+livox2 https://livoxcapital.com/producto/75-000-1-phase-challenge/: 200, text 2510
+livox2 https://livoxcapital.com/my-account/lost-password/: 200, text 1822
+livox2 https://livoxcapital.com/producto/1-000-000-1-phase-challenge/: 200, text 2589
+livox2 https://livoxcapital.com/producto/100-000-1-phase-challenge/: 200, text 2498
+livox2 https://livoxcapital.com/producto/20-000-1-phase-challenge/?add-to-cart=1602: 200, text 2071
+livox2 https://livoxcapital.com/producto/20-000-1-phase-challenge/?add-to-cart=96: 200, text 2128
+livox2 https://livoxcapital.com/producto/20-000-1-phase-challenge/?add-to-cart=98: 200, text 2128
+livox2 https://livoxcapital.com/producto/20-000-1-phase-challenge/?add-to-cart=99: 200, text 2122
+livox2 https://livoxcapital.com/producto/500-000-1-phase-challenge/: 200, text 2498
+livox2 https://livoxcapital.com/producto/50-000-1-phase-challenge/?add-to-cart=1478: 200, text 2092
+livox2 https://livoxcapital.com/producto/50-000-1-phase-challenge/?add-to-cart=3757: 200, text 2092
+livox2 https://livoxcapital.com/producto/50-000-1-phase-challenge/?add-to-cart=99: 200, text 2122
+livox2 https://livoxcapital.com/producto/50k-activation-fee/: 200, text 1832
+livox2 https://livoxcapital.com/producto/50-000-1-phase-challenge1/: 200, text 1914
+livox2 https://livoxcapital.com/producto/75-000-1-phase-challenge/?add-to-cart=1478: 200, text 2092
+livox2 https://livoxcapital.com/producto/75-000-1-phase-challenge/?add-to-cart=258: 200, text 2036
+livox2 https://livoxcapital.com/producto/75-000-1-phase-challenge/?add-to-cart=4242: 200, text 2149
+livox2 https://livoxcapital.com/producto/75-000-1-phase-challenge/?add-to-cart=88: 200, text 2123
+livox2 https://livoxcapital.com/producto/1-000-000-1-phase-challenge/?add-to-cart=258: 200, text 2036
+livox2 https://livoxcapital.com/producto/1-000-000-1-phase-challenge/?add-to-cart=4467: 200, text 2058
+livox2 https://livoxcapital.com/producto/1-000-000-1-phase-challenge/?add-to-cart=94: 200, text 2125
+livox2 https://livoxcapital.com/producto/100-000-1-phase-challenge/?add-to-cart=1478: 200, text 2092
+livox2 https://livoxcapital.com/producto/100-000-1-phase-challenge/?add-to-cart=4242: 200, text 2149
+livox2 https://livoxcapital.com/producto/100-000-1-phase-challenge/?add-to-cart=97: 200, text 2128
+livox2 https://livoxcapital.com/producto/100-000-1-phase-challenge/?add-to-cart=99: 200, text 2122
+livox2 https://livoxcapital.com/producto/250-000-1-phase-challenge/: 200, text 2582
+livox2 https://livoxcapital.com/producto/500-000-1-phase-challenge/?add-to-cart=1478: 200, text 2092
+livox2 https://livoxcapital.com/producto/500-000-1-phase-challenge/?add-to-cart=4242: 200, text 2149
+livox2 https://livoxcapital.com/producto/500-000-1-phase-challenge/?add-to-cart=88: 200, text 2123
+livox2 https://livoxcapital.com/producto/500-000-1-phase-challenge/?add-to-cart=97: 200, text 2128
+livox2 https://livoxcapital.com/producto/50k-activation-fee/?add-to-cart=4242: 200, text 2149
+livox2 https://livoxcapital.com/producto/50k-activation-fee/?add-to-cart=4467: 200, text 2058
+livox2 https://livoxcapital.com/producto/50k-activation-fee/?add-to-cart=88: 200, text 2123
+livox2 https://livoxcapital.com/producto/50k-activation-fee/?add-to-cart=98: 200, text 2128
+wild2 https://wildfunded.com/challenges: 200, text 7634
+wild2 https://wildfunded.com/faq: 404, text 5941
+wild2 https://wildfunded.com/rules: 404, text 5941
+wild2 https://wildfunded.com/en/faq: 404, text 5941
+wild2 https://help.wildfunded.com/: 200, text 2874
+wild2 https://wildfunded.com/terms: 200, text 27228
+wild2 https://wildfunded.com/terms-and-conditions: 404, text 5941
+wild2 https://wildfunded.com/en/challenges: 200, text 7634
+wild2 https://help.wildfunded.com/direct-accounts/: 200, text 2806
+wild2 https://help.wildfunded.com/es/help-center-es/: 200, text 3169
+wild2 https://help.wildfunded.com/funded-accounts/: 200, text 16533
+wild2 https://help.wildfunded.com/payout-policy/: 200, text 15610
+wild2 https://help.wildfunded.com/platform/: 200, text 3363
+wild2 https://help.wildfunded.com/prohibitions/: 200, text 13502
+wild2 https://help.wildfunded.com/pt/help-center-pt/: 200, text 3077
+wild2 https://help.wildfunded.com/trading-rules/: 200, text 18389
+wild2 https://help.wildfunded.com/wildfunded-coins/: 200, text 3298
+wild2 https://help.wildfunded.com/es/direct-accounts-es/: 200, text 3208
+wild2 https://help.wildfunded.com/helpcenter/: 200, text 2874
+wild2 https://help.wildfunded.com/pt/direct-accounts-pt/: 200, text 3018
+wild2 https://help.wildfunded.com/direct-accounts-es/: 200, text 3208
+wild2 https://help.wildfunded.com/funded-accounts-es/: 200, text 18695
+wild2 https://help.wildfunded.com/live-accounts/: 404, text 123
+wild2 https://help.wildfunded.com/payout-policy-es/: 200, text 17151
+wild2 https://help.wildfunded.com/platform-es/: 200, text 3799
+wild2 https://help.wildfunded.com/prohibitions-es/: 200, text 15193
+wild2 https://help.wildfunded.com/trading-rules-es/: 200, text 20260
+wild2 https://help.wildfunded.com/wildfunded-coins-es/: 200, text 3548
+wild2 https://help.wildfunded.com/es/funded-accounts-es/: 200, text 18695
+wild2 https://help.wildfunded.com/pt/funded-accounts-pt/: 200, text 18149
+wild2 https://help.wildfunded.com/es/payout-policy-es/: 200, text 17151
+wild2 https://help.wildfunded.com/pt/payout-policy-pt/: 200, text 16974
+wild2 https://help.wildfunded.com/es/platform-es/: 200, text 3799
+wild2 https://help.wildfunded.com/pt/platform-pt/: 200, text 3783
+wild2 https://help.wildfunded.com/es/prohibitions-es/: 200, text 15193
+wild2 https://help.wildfunded.com/pt/prohibitions-pt/: 200, text 14370
+wild2 https://help.wildfunded.com/direct-accounts-pt/: 200, text 3018
+wild2 https://help.wildfunded.com/funded-accounts-pt/: 200, text 18149
+wild2 https://help.wildfunded.com/payout-policy-pt/: 200, text 16974
+wild2 https://help.wildfunded.com/platform-pt/: 200, text 3783
+wild2 https://help.wildfunded.com/prohibitions-pt/: 200, text 14370
+wild2 https://help.wildfunded.com/trading-rules-pt/: 200, text 19753
+wild2 https://help.wildfunded.com/wildfunded-coins-pt/: 200, text 3630
+wild2 https://help.wildfunded.com/es/trading-rules-es/: 200, text 20260
+wild2 https://help.wildfunded.com/pt/trading-rules-pt/: 200, text 19753
+tenacity2 https://tenacitytrading.co/: 200, text 11839
+tenacity2 https://tenacity.trading/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tenacity.trading/
 Call log:
-  - navigating to "https://futures.ftmo.com/en/configure-account/", waiting until "networkidle"
+  - navigating to "https://tenacity.trading/", waiting until "networkidle"
 , text 0
-wrote prop7_render_tradeday2_tradedayeod_elevate2_dayone2_etf2_ftmofut2.json.gz: 48 pages
+tenacity2 https://www.tenacitytradingfirm.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tenacitytradingfirm.com/
+Call log:
+  - navigating to "https://www.tenacitytradingfirm.com/", waiting until "networkidle"
+, text 0
+tenacity2 https://tenacitytrading.net/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tenacitytrading.net/
+Call log:
+  - navigating to "https://tenacitytrading.net/", waiting until "networkidle"
+, text 0
+tenacity2 https://tenacityfunding.com/: 200, text 5300
+tenacity2 https://www.tenacitytrading.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.tenacitytrading.com/", waiting until "networkidle"
+, text 0
+tenacity2 https://tenacity.tradingthings.io/platform: 200, text 258
+tenacity2 https://tenacitytrading.co/account-setup: 200, text 131
+tenacity2 https://tenacitytrading.co/buy-account: 200, text 131
+tenacity2 https://tenacitytrading.co/faq: 200, text 4395
+tenacity2 https://tenacitytrading.co/privacy-policy: 200, text 13178
+tenacity2 https://tenacitytrading.co/rules: 200, text 4147
+tenacity2 https://tenacitytrading.co/rules?page=fixed_end_variable_payout: 200, text 4147
+tenacity2 https://tenacitytrading.co/support: 200, text 131
+tenacity2 https://tenacitytrading.co/terms-conditions: 200, text 14121
+tenacity2 https://tenacityfunding.com/solutions/equipment-financing: 200, text 3987
+tenacity2 https://tenacityfunding.com/solutions/term-loans: 200, text 4049
+tenacity2 https://tenacityfunding.com/terms: 200, text 3217
+wrote prop7_render_livox2_wild2_tenacity2.json.gz: 108 pages
