@@ -1,2 +1,10 @@
-propshopexp2 https://propshoptrader.com/help?market=Futures: 200, text 5594
-wrote prop7_render_propshopexp2.json.gz: 1 pages
+dirfpf https://fundedprogramfinder.com/futures-prop-firms-list/: 200, text 10996
+dirpfc https://propfirm.compare/new-prop-firms: 200, text 8667
+dirpfc https://propfirm.compare/futures: 200, text 14913
+dirwhich https://whichprop.co/: 200, text 12374
+dirtrack https://track360.io/blog/prop-trading-firms-directory-2026: 200, text 29079
+dirdamn https://damnpropfirms.com/futures-prop-firms/: 200, text 49628
+dirmemo https://prop-memo.com/en/articles/futures-prop-firms-ea-allowed-2026: 200, text 64186
+diralgo https://algoproven.com/best-prop-firms-for-algo-trading: 200, text 4604
+dirpfm https://propfirmmatch.com/futures: 200, text 17709
+wrote prop7_render_dirfpf_dirpfc_dirwhich_dirtrack_dirdamn_dirmemo_diralgo_dirpfm.json.gz: 9 pages
