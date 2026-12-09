@@ -222,3 +222,29 @@ addendum with pricing, before it is run.
 - **Stage 0:** apply the four LUCIDLIKE2 criteria on official wording only. Any survivor gets a register entry and a
   pricing addendum before it is run.
 - **PropShop:** not re-tried. It failed after 3 passes because its answers are not public.
+
+### Addendum E, first render (`prop7_render_the5ers_holaprime_savius_..._saviusllc.json.gz`)
+
+**Unreadable again (0 text), so not assessed:** Hola Prime, Savius, Swiss Firmup.
+
+**Leeloo: KILL on criterion 2.** The terms restrict "Unauthorized bots, scripts, APIs ... Product rules may expressly
+permit specified tools". No product rule permitting a bot was found.
+
+**OneUp: open.** Pages read, but no bot or breach wording was found. It has a monthly subscription and Trade Navigator,
+ATAS and NinjaTrader on Rithmic.
+
+**TradersYard: open, strongest lead.**
+- Malaysia is explicitly eligible, but funded allocation is capped at $100K, so 2 × 50K.
+- EoD trailing drawdown of 3% (Standard), set at 17:00 EST, locks at the initial balance.
+- One-time fee; no daily drawdown; up to 5 funded accounts.
+- Breach basis, bot policy and platform are not yet read. Terms ban "VPNs, VPS, or malicious algorithms to mask
+  identity or manipulate order flow".
+
+**The5ers Futures: open.**
+- DayTrade 50K: $83 one-time, refunded at the 3rd payout; $2,000 EOD; 5 payouts max, $1,250 cap.
+- Malaysia is not on its restricted-countries page.
+- Automated software needs the firm's prior written approval, which means a question to the firm; that falls under
+  the batched-question rule.
+- Platform is BlackArrow, and it is not known whether that is the only platform. Breach basis is not yet read.
+
+**Second render:** TradersYard futures rule articles and the The5ers futures FAQ (`firm:ty2 firm:the5ers2`).
