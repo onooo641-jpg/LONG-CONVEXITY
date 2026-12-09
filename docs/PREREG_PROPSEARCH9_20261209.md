@@ -164,3 +164,20 @@ limit: Z $1,300 +$7,380 / +$12,694 / +$21,736 (2016–20 / 2021–23 / 2024–26
 cash $26,218. Session $900 2024–26 +$6,039, cash $6.0K, but 2021–23 −$632. Coin flip (W $1,300, 1 account): median
 −$1,292 (16% > 0). No Activation Fee plan: chosen cell 2024–26 −$2,830. Not modelled: the Phase 2 flat window around
 high-impact news (would cut or change trades open across releases).
+
+### Stage 0 outcomes (2026-12-09, render passes 1–2; official pages unless marked)
+| Firm | Outcome | Reason (source) |
+|---|---|---|
+| Boxcar | priced (addendum B) | FAIL |
+| TradeDay | priced (addendum C) | FAIL |
+| Elevate X | priced (addendum D) | FAIL |
+| FTMO Futures | priced (addendum E) | see result |
+| BluSky | priced (addendum A) | FAIL |
+| Elite Trader Funding | KILL | "The only automated trading tools currently authorized are the approved trade copiers ... An EA, AI tool, or algorithmic trading system that isn't one of those is not authorized" (elitetraderfunding.app/help/trade-copier-disclaimer). Not an unclear point: no algo is authorized. |
+| Day One Funded | KILL | Express (monthly, billed while funded) runs on Tickblaze only, no NinjaTrader/CrossTrade path for the bot; Straight-to-Funded pays at most $3,500 for $9,000 of phase targets on 25K (39%), 50K caps not on the pages; bot policy silent. ROI arithmetic below every priced firm. |
+| TradeFundrr, 4PropTrader, Midgard, LMI | KILL | Automation banned (pass 1). |
+| FunderPro | KILL | Futures page returns 404; MT5/cTrader CFD product only (CFD firms covered by #862). |
+| Ment Funding | KILL | CFD product (DXtrade/cTrader); futures offer not found on its pages. |
+| Humble Futures, Legends Trading | not located | Domains belong to unrelated businesses; no official futures-firm site found. |
+| Precision Funding, Alpha Funded | not located | No page text on any guessed domain (no workaround). |
+| Livox Capital, WildFunded, Tenacity Trading | render pass 3 | CME futures firms; rules not on the first pages. |
