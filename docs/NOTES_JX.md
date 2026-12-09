@@ -2072,3 +2072,18 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-12-09 ONEACCT (information; each firm on one account, 2024-26 $/yr and cash): Lucid W $4.3K on $1.4K (301%), FTMO Pro Session $4.6K on $2.4K (190%), Topstep Session $3.8K on $3.0K (130%), TTP Session $2.8K on $3.4K (81%), Elevate Z $3.9K on $7.6K (51%), DayTraders Z $1.1K on $7.0K (15%). FFN is dropped from the shortlist because it loses money.
 - 2026-12-09 ROLLSTART (Lucid W, 1 account, 58 monthly starts, CrossTrade included): the hole is $668 at the median and $2,018 at worst. Out-of-pocket is about $180/mo until the first payout, which takes 3 months at the median and 12 months at worst. Warning: later starts earn much less. 2025 starts made only about $3–4K by 2026-10, and 2025-03 to 2025-07 starts waited 8–12 months for a first payout. The ONEACCT $1,442 left out CrossTrade.
 - 2026-12-09 ROLLSTART2 (every shortlisted firm, 1 account, 58 monthly starts): Lucid has the smallest hole (W median $668; Z $1,148) and the fastest first payout (3–4 months). Since 2025, Z holds up: 2025 starts made Lucid Z $10.8K, TTP Z $9.7K and Elevate Z $10.2K. W ($3.6K) and the Session streams (Topstep −$1.8K, FTMO $0.9K) faded. Information only; verdicts unchanged.
+- **2026-12-09 16:25 check-in:**
+  - forward_822: no new rows (last 8 Dec). FILLBAR is settled.
+  - Radar run 48336587864 found a Lucid rule-page change, the "New Live Structure" article 16558826 (updated today):
+    - the Live Bonus still needs 20 trading days at a 90/10 split;
+    - "a trading day of +$1/−$1 net" now reads "20 legitimate trading days";
+    - "contract flipping" may now lead to "forfeiture of the bonus".
+  - Effect on the model: none. The bots trade the strategy on most days, which is legitimate. The live model
+    (`lucid_live_843.LIVE`) pays at 90% and does not count the 20 days. That simplification is unchanged; W/Z trade
+    about 200 days a year, so 20 days takes about a month.
+  - Other prop pages in today's diff are price or marketing text.
+  - Done since 14:25:
+    - TTP Addendum A: 5 own accounts allowed; Z $18.8K/yr fails on cash.
+    - TTP cash timing.
+    - ONEACCT and ROLLSTART/ROLLSTART2: one-account cash by start month for every shortlisted firm. Z holds up since
+      2025; W and the Session streams fade.
