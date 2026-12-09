@@ -6,7 +6,6 @@ from __future__ import annotations
 
 import multiprocessing as mp
 
-import numpy as np
 import pandas as pd
 
 import scripts.firmfit_20261208 as FF
@@ -48,6 +47,7 @@ def main() -> int:
     with mp.get_context("fork").Pool(4) as pool:
         for (_, a, b), v in pool.map(FF.build, specs, chunksize=1):
             FF._B[(a, b[0], b[1])] = v
+    with mp.get_context("fork").Pool(4) as pool:     # fork after the books exist
         R = dict(pool.map(job, [(r, lt, w) for r in RISKS for lt in (False, True) for w in WINS], chunksize=1))
     print("TOPSTEPZ: Z on 5 Topstep 50K (Consistency path), corrected engine, worse of on-time and 1 min late;\n"
           f"net $/yr after FX and Topstep API (${C892.API_YR:,.0f}/yr); max cash over 2021-26. 2010-15 = information\n")
