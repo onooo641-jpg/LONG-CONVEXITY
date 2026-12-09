@@ -1,0 +1,35 @@
+TTP Futures Prime 50K, close-only (official 2026-12-09), $99 / reset $79, cap $2,000, every 7 days,
+contracts 20/30/40 micros by profit, 21-day inactivity; worse of on-time and 1 min late; net $/yr after FX
+and CrossTrade ($588/yr); max cash 2021-26 incl. fees. Choice by 2021-23.
+
+VERDICT: 1 account (TTP 'One Account Per IP / Network'), Daily Pause $1,000 on open loss
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900               -735    -1,310     2,917     5,364
+  Z $1,300             -407     1,875     3,291     5,135
+  W $900             -1,587      -565      -585     3,386
+  W $1,300           -1,544       698       328     2,021
+  Session $900         -525       633     2,989     2,369
+  Session $1,300     -1,279     3,218     2,786     3,423
+  choice: Session $1,300: 2021-23 $3,218, 2024-26 $2,786, cash $3,423 -> FAIL
+
+information: 5 accounts (only if TTP's IP rule allowed it)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900             -1,324    -4,196    16,938    21,332
+  Z $1,300              318    11,727    18,808    20,296
+  W $900             -5,583      -474      -571    11,107
+  W $1,300           -5,366     5,844     3,994     7,553
+  Session $900         -961       -31     6,082     5,789
+  Session $1,300     -1,495       598     3,837     7,607
+  choice: Z $1,300: 2021-23 $11,727, 2024-26 $18,808, cash $20,296 -> FAIL
+
+information: 1 account, Daily Pause off in Earning (TTP removed it there 14 Jul 2026)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900               -751    -1,310     2,917     5,364
+  Z $1,300             -697    -1,575     5,120     5,950
+  W $900             -1,587      -565      -585     3,386
+  W $1,300           -1,027     3,611       499     2,617
+  Session $900         -525       633     2,989     2,369
+  Session $1,300     -1,395     2,342     8,066     2,876
+  choice: W $1,300: 2021-23 $3,611, 2024-26 $499, cash $2,617 -> FAIL
+
+coin flip, verdict choice (1 acct, 2021-23): real $4,764/yr, flips median $4,612 (92% > 0)

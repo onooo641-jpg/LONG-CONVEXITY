@@ -84,3 +84,32 @@ data knowable at the start of the holdout.
   - Automation is allowed; Futures Prime lists NinjaTrader as a supported platform.
   - The breach is close-only.
   - IP rule: 1 account.
+
+## Stage 1 result (2026-12-09; `docs/jx_runs/ttp_reopen_20261209.txt`)
+
+**Verdict, 1 account (Daily Pause on open loss, both phases): FAIL.**
+
+| Item | Value |
+|---|---|
+| Choice | Session $1,300 |
+| 2021–23 | $3,218/yr |
+| 2024–26 | **$2,786/yr** (bar: $3,000) |
+| Max cash | $3,423 |
+
+- Short of the bar by about $200/yr. Next best cells: Z $1,300 at $3,291/yr and Session $900 at $2,989/yr in 2024–26.
+  Neither is the pre-registered choice.
+- Coin flip: real $4,764/yr against a flip median of $4,612 (92% > 0).
+  - This uses the on-time book only, so it differs from the table's worse-of figure.
+  - What TTP pays here is structural: random-sign trades earn about the same as the strategy does.
+
+**Information only.**
+- **5 accounts:** Z $1,300, $18,808/yr on $20,296 cash. This is above the $15K cash bar, and TTP's IP rule rules it out.
+- **Daily Pause off in Earning:** the choice is W $1,300, $499/yr.
+  - Session $1,300 would make $8,066/yr there, but it was not the 2021–23 choice.
+  - The verdict's Daily Pause in both phases is conservative. TTP's page says it applies in the Challenge only, so the
+    real figure for the chosen Session $1,300 sits between $2,786 and $8,066/yr.
+  - Both bounds are model figures, not a pass.
+
+**Conclusion.** TTP on 1 account does not clear the bar under the pre-registered model, and there is no re-test
+with the bar or choice changed. TTP is worth at most a small top-up of about $3K–8K/yr, and it carries the SC alert
+and ISP-block risk. Lucid remains the only Lucid-like firm that passes.
