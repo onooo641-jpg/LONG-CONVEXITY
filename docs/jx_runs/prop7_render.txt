@@ -1,475 +1,52 @@
-tradeday https://www.tradeday.com/: 200, text 9638
-tradeday https://www.tradeday.com/faq: 404, text 83
-tradeday https://www.tradeday.com/rules: 404, text 83
-tradeday https://help.tradeday.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.tradeday.com/
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000085101-automated-algo-and-bot-trading: 200, text 1300
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000354796-multiple-accounts: 200, text 5970
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000123294-prohibited-countries: 200, text 4251
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000335937-quick-pay-funded-sim-payout-policy: 200, text 4914
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000353468-quick-pay-funded-sim-path-to-live-trading: 200, text 3649
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008849-what-is-the-consistency-objective-: 200, text 4344
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008894-are-there-any-fees-when-i-am-funded-: 200, text 1644
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008899-are-there-any-inactivity-fees-or-minimum-trading-requirements-: 200, text 1452
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000121031-prohibited-trade-practices: 200, text 4989
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000262630-how-do-i-request-a-payout-withdrawal-and-how-long-does-it-take-: 200, text 2826
+tradeday2 https://tradeday.freshdesk.com/en/support/solutions/articles/103000008833-can-i-have-multiple-accounts-can-i-use-copy-trader-: 200, text 2769
+tradedayeod https://members.tradeday.com/membership-plans-pricing: 200, text 5372
+tradedayeod https://www.tradeday.com/: 200, text 19697
+elevate2 https://elevatexfutures.com/faq: 200, text 24021
+elevate2 https://elevatexfutures.com/: 200, text 13464
+dayone2 https://www.dayonefunded.com/faq/trading-rules: 200, text 10938
+dayone2 https://www.dayonefunded.com/faq/general: 200, text 30444
+dayone2 https://www.dayonefunded.com/faq/funded-accounts: 200, text 13764
+dayone2 https://www.dayonefunded.com/faq/express-account: 200, text 13430
+dayone2 https://www.dayonefunded.com/faq/growth-account: 200, text 12338
+dayone2 https://www.dayonefunded.com/futures/express: 200, text 5726
+dayone2 https://www.dayonefunded.com/futures/growth: 200, text 5740
+dayone2 https://www.dayonefunded.com/futures: 200, text 7327
+etf2 https://elitetraderfunding.app/help/trade-copier-disclaimer: 200, text 9207
+etf2 https://elitetraderfunding.app/trade-copier-disclaimer: 200, text 5763
+etf2 https://elitetraderfunding.app/help/countries-restricted-and-supported: 200, text 9236
+etf2 https://elitetraderfunding.app/help: 200, text 12292
+ftmofut2 https://ftmo.com/en/futures/trading-objectives-and-rules/: 200, text 2648
+ftmofut2 https://ftmo.com/en/futures/forbidden-trading-practices/: 200, text 8914
+ftmofut2 https://ftmo.com/en/futures/comparison-table/: 200, text 3853
+ftmofut2 https://ftmo.com/en/futures/how-it-works/: 200, text 5389
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-what-are-the-trading-objectives/: 200, text 4625
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-how-does-your-consistency-rule-work/: 200, text 3321
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-how-many-accounts-can-i-have/: 200, text 4039
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-can-i-trade-news/: 200, text 3345
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-how-do-ftmo-futures-commissions-work/: 200, text 5838
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-what-are-the-account-specifications/: 200, text 3718
+ftmofut2 https://ftmo.com/en/futures/faq/how-do-the-growth-and-pro-products-differ/: 200, text 4475
+ftmofut2 https://ftmo.com/en/futures/faq/how-does-the-payment-for-the-evaluation-work-is-it-one-time-fee-or-a-subscription/: 200, text 4346
+ftmofut2 https://ftmo.com/en/futures/faq/who-can-join-ftmo-futures/: 200, text 7508
+ftmofut2 https://ftmo.com/en/futures/faq/what-is-the-maximum-number-of-contracts-i-can-trade/: 200, text 4080
+ftmofut2 https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-sim-funded-account/: 200, text 5224
+ftmofut2 https://ftmo.com/en/futures/faq/how-does-the-transfer-to-a-live-funded-account-work/: 200, text 6532
+ftmofut2 https://ftmo.com/en/futures/faq/who-is-eligible-for-a-live-funded-account/: 200, text 4568
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-which-platforms-can-i-use-for-trading/: 200, text 3949
+ftmofut2 https://ftmo.com/en/futures/faq/ftr-can-i-travel-or-use-vpn-vps/: 200, text 3435
+ftmofut2 https://ftmo.com/en/futures/faq/i-have-successfully-passed-the-evaluation-what-to-do-now/: 200, text 3938
+ftmofut2 https://futures.ftmo.com/en/configure-account/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://help.tradeday.com/", waiting until "networkidle"
+  - navigating to "https://futures.ftmo.com/en/configure-account/", waiting until "networkidle"
 , text 0
-tradeday https://www.tradeday.com/evaluations: 404, text 83
-tradeday https://members.tradeday.com/en/user_registration/100k-ot-intraday-evaluation-qp: 200, text 233
-tradeday https://members.tradeday.com/en/user_registration/150k-ot-intraday-evaluation-qp: 200, text 233
-tradeday https://members.tradeday.com/en/user_registration/25k-ot-intraday-evaluation-qp: 200, text 233
-tradeday https://members.tradeday.com/en/user_registration/50k-ot-intraday-evaluation-qp: 200, text 233
-tradeday https://tradeday.freshdesk.com/en/support/solutions: 200, text 1607
-tradeday https://tradeday.freshdesk.com/en/support/tickets/new: 200, text 413
-tradeday https://www.tradeday.com/cookie-policy: 200, text 11012
-tradeday https://www.tradeday.com/privacy-policy: 200, text 53880
-tradeday https://www.tradeday.com/terms-and-conditions: 200, text 69550
-tradeday https://members.tradeday.com/membership-plans-pricing: 200, text 2592
-tradeday https://members.tradeday.com/privacy-policy: 200, text 51907
-tradeday https://members.tradeday.com/terms: 200, text 67045
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008910-refund-policy: 200, text 1816
-tradeday https://tradeday.freshdesk.com/en/support/home: 200, text 831
-tradeday https://tradeday.freshdesk.com/en/support/login: 200, text 246
-tradeday https://tradeday.freshdesk.com/en/support/search/solutions: 200, text 135
-tradeday https://tradeday.freshdesk.com/en/support/search/tickets: 200, text 246
-tradeday https://tradeday.freshdesk.com/en/support/search/topics: 200, text 246
-tradeday https://tradeday.freshdesk.com/en/support/solutions/103000010020: 200, text 1607
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008676-what-is-tradeday-: 200, text 3416
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008683-can-anyone-join-tradeday-: 200, text 3212
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008793-how-do-i-get-started-: 200, text 2511
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008802-what-is-leverage-and-how-does-tradeday-use-leverage-: 200, text 2863
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008808-what-sort-of-education-resources-do-you-have-inside-the-membership-: 200, text 1734
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008811-do-you-have-coaching-is-1-on-1-mentoring-available-: 200, text 1462
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008813-which-trading-platforms-does-tradeday-use-: 200, text 15938
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008819-how-to-set-up-the-tradovate-trading-platform: 200, text 7139
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008847-what-are-the-objectives-and-rules-of-the-quick-pay-and-fast-pass-evaluation-: 200, text 2903
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008848-what-is-the-profit-target-objective-: 200, text 2037
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008855-what-is-the-maximum-drawdown-rule-: 200, text 4424
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008883-will-tradeday-evaluate-and-fund-scalpers-: 200, text 3108
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008887-what-is-the-process-after-completing-the-evaluation-: 200, text 2630
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008889-what-are-the-rules-for-funded-funded-sim-and-funded-live-traders-: 200, text 2426
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008898-what-are-the-payment-methods-for-my-trading-profits-: 200, text 1999
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000008906-can-i-upgrade-my-membership-: 200, text 886
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000025471-how-to-set-up-the-ninjatrader-trading-platform: 200, text 6241
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000032594-how-do-i-check-my-account-transaction-details: 200, text 720
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000121031-prohibited-trade-practices: 200, text 4989
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000123294-prohibited-countries: 200, text 4251
-tradeday https://tradeday.freshdesk.com/en/support/solutions/articles/103000262630-how-do-i-request-a-payout-withdrawal-and-how-long-does-it-take-: 200, text 2826
-ftmofut https://ftmo.com/en/futures/: 200, text 4994
-ftmofut https://ftmo.com/en/futures/faq/: 200, text 6016
-ftmofut https://ftmo.com/en/futures/faq/ftr-which-instruments-can-i-trade-and-what-strategies-am-i-allowed-to-use/: 200, text 5218
-etf https://elitetraderfunding.com/: 200, text 16326
-etf https://help.elitetraderfunding.com/: 200, text 12292
-etf https://elitetraderfunding.com/faq: 200, text 12292
-etf https://elitetraderfunding.app/1-step-evaluation: 200, text 18418
-etf https://elitetraderfunding.app/account-deletion: 200, text 4050
-etf https://elitetraderfunding.app/beat-the-beast-rules: 200, text 6364
-etf https://elitetraderfunding.app/blog/futures-market-hours-77-of-loss-was-off-hours-elite-tape: 200, text 15339
-etf https://elitetraderfunding.app/blog/is-elite-trader-funding-sim-funded-the-truth-about-our-funding-model: 200, text 9315
-etf https://elitetraderfunding.app/blog/prop-trading-challenge-most-traders-beat-the-jingle-beast: 200, text 10415
-etf https://elitetraderfunding.app/cost-to-get-funded-calculator: 200, text 15152
-etf https://elitetraderfunding.app/diamond-hands-evaluation: 200, text 18852
-etf https://elitetraderfunding.app/direct-to-funded: 200, text 18618
-etf https://elitetraderfunding.app/drawdown-calculator: 200, text 18234
-etf https://elitetraderfunding.app/end-of-day-evaluation: 200, text 19180
-etf https://elitetraderfunding.app/evaluations: 200, text 14036
-etf https://elitetraderfunding.app/evaluations?category=1: 200, text 14036
-etf https://elitetraderfunding.app/evaluations?category=11: 200, text 13528
-etf https://elitetraderfunding.app/evaluations?category=12: 200, text 13018
-etf https://elitetraderfunding.app/evaluations?category=16: 200, text 14071
-etf https://elitetraderfunding.app/evaluations?category=3: 200, text 13735
-etf https://elitetraderfunding.app/evaluations?category=9: 200, text 14003
-etf https://elitetraderfunding.app/fast-track-evaluation: 200, text 18058
-etf https://elitetraderfunding.app/futures-contract-specs: 200, text 15716
-etf https://elitetraderfunding.app/help: 200, text 12292
-etf https://elitetraderfunding.app/payouts: 200, text 17467
-etf https://elitetraderfunding.app/privacy-policy: 200, text 34611
-etf https://elitetraderfunding.app/static-drawdown: 200, text 17386
-etf https://elitetraderfunding.app/terms-of-service: 200, text 123035
-etf https://elitetraderfunding.app/help/48-hour-payout-guarantee: 200, text 7622
-etf https://elitetraderfunding.app/help/account-closure-for-non-productive-trading-activity: 200, text 8325
-etf https://elitetraderfunding.app/help/account-resets-after-unexpected-market-conditions-policy-and-principles: 200, text 7875
-etf https://elitetraderfunding.app/help/add-on-billing-model: 200, text 6771
-etf https://elitetraderfunding.app/help/add-on-double-down-deal-3d: 200, text 7846
-etf https://elitetraderfunding.app/help/add-on-one-day-to-pass: 200, text 7635
-etf https://elitetraderfunding.app/help/add-on-priceslash: 200, text 7051
-etf https://elitetraderfunding.app/help/add-on-tradeshield: 200, text 6925
-etf https://elitetraderfunding.app/help/add-ons: 200, text 6213
-etf https://elitetraderfunding.app/help/affiliate-program: 200, text 8075
-etf https://elitetraderfunding.app/help/automatic-reset-on-subscription-renewal: 200, text 6775
-etf https://elitetraderfunding.app/help/beat-the-beast-challenge-how-it-works: 200, text 9136
-etf https://elitetraderfunding.app/help/beat-the-beast-rules: 200, text 9011
-etf https://elitetraderfunding.app/help/can-i-signup-as-a-business-entity: 200, text 5860
-etf https://elitetraderfunding.app/help/can-i-update-my-email-address: 200, text 6479
-etf https://elitetraderfunding.app/help/collecting-logs-through-console: 200, text 7148
-etf https://elitetraderfunding.app/help/connect-tradovate-to-tradingview-guide: 200, text 7302
-legends2 https://legendstrading.com/: 200, text 1284
-legends2 https://www.legendstrading.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.legendstrading.com/", waiting until "networkidle"
-, text 0
-legends2 https://help.legendstrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.legendstrading.com/
-Call log:
-  - navigating to "https://help.legendstrading.com/", waiting until "networkidle"
-, text 0
-legends2 https://legendstrading.com/faq: 404, text 67
-legends2 https://www.legendstrading.com/mentorship: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.legendstrading.com/mentorship", waiting until "networkidle"
-, text 0
-legends2 https://www.legendstrading.com/privacy-policy: 200, text 4962
-funderpro https://funderpro.com/futures/: 404, text 689
-funderpro https://funderpro.com/: 200, text 8634
-funderpro https://traderssecondbrain.com/prop-firm/funderpro-futures: 404, text 2659
-funderpro https://funderpro.com/the-challenge/: 200, text 5705
-funderpro https://funderpro.com/trading-platforms/: 200, text 4707
-funderpro https://funderpro.com/affiliate-terms-and-conditions/: 200, text 41010
-funderpro https://funderpro.com/cookies-policy/: 200, text 13111
-funderpro https://funderpro.com/general-terms-of-use/: 200, text 16392
-funderpro https://funderpro.com/instant-account-terms-and-conditions/: 200, text 32567
-funderpro https://funderpro.com/terms-conditions/: 200, text 47599
-funderpro https://funderpro.com/trading-rules/: 200, text 4576
-funderpro https://support.funderpro.com/en/articles/409950-how-can-i-join-funderpro: 200, text 877
-funderpro https://support.funderpro.com/en/articles/376945-sign-up-age-limits-and-country-restrictions: 200, text 1618
-funderpro https://support.funderpro.com/en/articles/377862-how-can-i-receive-a-refund: 200, text 2706
-funderpro https://support.funderpro.com/en/articles/396597-what-are-funderpro-competitions: 200, text 2400
-funderpro https://support.funderpro.com/en/articles/530597-fraud-alert-beware-of-fake-websites-impersonating-funderpro: 200, text 2940
-funderpro https://support.funderpro.com/en/collections/878797-account-access: 200, text 1060
-funderpro https://support.funderpro.com/en/articles/378005-are-vpn-and-vps-allowed: 200, text 1791
-funderpro https://support.funderpro.com/en/articles/377851-how-does-the-inactivity-rule-affect-my-challenge: 200, text 2256
-funderpro https://support.funderpro.com/en/articles/377865-how-does-the-challenge-upgrade-feature-work: 200, text 3401
-funderpro https://support.funderpro.com/en/articles/377978-what-happens-after-i-pass-my-challenge: 200, text 1947
-funderpro https://support.funderpro.com/en/articles/377983-will-my-challenge-fee-be-credited-back: 200, text 1938
-funderpro https://support.funderpro.com/en/articles/412020-what-add-ons-can-i-choose-with-my-challenge: 200, text 3042
-funderpro https://support.funderpro.com/en/collections/878985-challenge-progress: 200, text 2554
-funderpro https://support.funderpro.com/en/articles/376950-are-prop-firms-regulated: 200, text 1129
-funderpro https://support.funderpro.com/en/articles/702955-the-affiliate-rolex-race: 200, text 4102
-funderpro https://support.funderpro.com/en/collections/918454-competitions: 200, text 537
-funderpro https://support.funderpro.com/en/collections/861766-general: 200, text 565
-funderpro https://support.funderpro.com/en/articles/376943-can-i-change-my-registered-email-address: 200, text 1179
-funderpro https://support.funderpro.com/en/articles/376944-how-can-i-close-my-account: 200, text 1032
-funderpro https://support.funderpro.com/en/articles/377847-where-can-i-find-my-trading-platform-login-credentials: 200, text 1484
-funderpro https://support.funderpro.com/en/articles/377859-how-do-i-reset-the-password-for-my-funded-account-challenge: 200, text 1464
-funderpro https://support.funderpro.com/en/articles/378010-is-scalping-allowed: 200, text 1326
-funderpro https://support.funderpro.com/en/articles/679179-instant-second-chance-get-another-shot-at-your-reward: 200, text 3214
-funderpro https://support.funderpro.com/en/collections/878831-trading-questions: 200, text 2241
-funderpro https://support.funderpro.com/en/articles/377852-what-is-the-consistency-rule-and-how-does-it-affect-my-challenge: 200, text 2482
-funderpro https://support.funderpro.com/en/articles/377856-how-does-funderpro-evaluate-trader-success-during-a-challenge: 200, text 2298
-funderpro https://support.funderpro.com/en/articles/377864-how-to-reset-my-funded-account-challenge: 200, text 2207
-funderpro https://support.funderpro.com/en/articles/378026-is-there-a-margin-rule-or-max-lot-size-during-the-challenge: 200, text 2150
-funderpro https://support.funderpro.com/en/articles/419844-how-does-reward-frequency-and-eligibility-work-for-funderpro-challenges: 200, text 3751
-funderpro https://support.funderpro.com/en/collections/879028-funded-accounts: 200, text 1367
-funderpro https://support.funderpro.com/en/articles/377999-can-i-hold-trades-over-the-weekend: 200, text 1710
-funderpro https://support.funderpro.com/en/articles/418449-leverage-with-the-swing-account-add-on-margin-reductions: 200, text 1876
-funderpro https://support.funderpro.com/en/articles/422676-leverage-on-funderpro-challenges: 200, text 2582
-funderpro https://support.funderpro.com/en/articles/377850-how-quickly-can-i-start-trading-after-signing-up: 200, text 1419
-ment https://mentfunding.com/: 200, text 17502
-ment https://www.mentfunding.com/: 200, text 17502
-ment https://propfirmmatch.com/futures/prop-firms/ment-funding: 200, text 7407
-ment https://dashboard.mentfunding.com/en/order-challenge/purchase: 200, text 1033
-ment https://mentfunding.com/cookie-policy.html: 200, text 5951
-ment https://mentfunding.com/privacy-policy.html: 200, text 22772
-ment https://mentfunding.com/refund-policy.html: 200, text 3222
-ment https://mentfunding.com/terms-of-service.html: 200, text 33472
-ment https://www.mentfunding.com/cookie-policy.html: 200, text 5951
-ment https://www.mentfunding.com/privacy-policy.html: 200, text 22772
-ment https://www.mentfunding.com/refund-policy.html: 200, text 3222
-ment https://www.mentfunding.com/terms-of-service.html: 200, text 33472
-ment https://mentfunding.com/terms-of-service: 200, text 33472
-ment https://mentfunding.com/es/cookie-policy.html: 200, text 7010
-ment https://mentfunding.com/es/privacy-policy.html: 200, text 25638
-ment https://mentfunding.com/es/refund-policy.html: 200, text 3715
-ment https://mentfunding.com/es/terms-of-service.html: 200, text 36148
-ment https://www.mentfunding.com/es/cookie-policy.html: 200, text 7010
-ment https://www.mentfunding.com/es/privacy-policy.html: 200, text 25638
-ment https://www.mentfunding.com/es/refund-policy.html: 200, text 3715
-ment https://www.mentfunding.com/es/terms-of-service.html: 200, text 36148
-fundrr https://tradefundrr.com/: 200, text 15210
-fundrr https://www.tradefundrr.com/: 200, text 15210
-fundrr https://propfirmmap.com/blog/tradefundrr-review: 200, text 11626
-fundrr https://dashboard.tradefundrr.com/Identity/Account/Login?ReturnUrl=%2FClient: 200, text 285
-fundrr https://tradefundrr.com/futures-trader-funding/prop/: 200, text 9607
-fundrr https://tradefundrr.freshdesk.com/support/home: 200, text 279
-fundrr https://dashboard.tradefundrr.com/Identity/Account/ForgotPassword: 200, text 148
-fundrr https://dashboard.tradefundrr.com/Identity/Account/Register?returnUrl=%2FClient: 200, text 2293
-fundrr https://tradefundrr.freshdesk.com/support/login: 200, text 246
-fundrr https://tradefundrr.freshdesk.com/support/search/solutions: 200, text 117
-fundrr https://tradefundrr.freshdesk.com/support/search/tickets: 200, text 246
-fundrr https://tradefundrr.freshdesk.com/support/search/topics: 200, text 246
-fundrr https://tradefundrr.freshdesk.com/support/solutions: 200, text 5754
-fundrr https://tradefundrr.freshdesk.com/support/solutions/202000025155: 200, text 632
-fundrr https://tradefundrr.freshdesk.com/support/solutions/202000030273: 200, text 4578
-fundrr https://tradefundrr.freshdesk.com/support/solutions/202000047193: 200, text 500
-fundrr https://tradefundrr.freshdesk.com/support/solutions/202000105790: 200, text 260
-fundrr https://dashboard.tradefundrr.com/Identity/Account/Login: 200, text 285
-fundrr https://dashboard.tradefundrr.com/Identity/Account/Login?returnUrl=%2FClient: 200, text 285
-fundrr https://tradefundrr.freshdesk.com/support/search/solutions?term=: 200, text 117
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000040778-can-i-change-my-subscriptions-after-i-sign-up-: 200, text 787
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000040779-do-you-offer-promotions-: 200, text 1967
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000083881-what-is-tradefundrr-trader-powered-by-volumetrica-: 200, text 996
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000083884-is-there-a-demo-version-of-tradefundrr-trader-: 200, text 793
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000083886-is-tradefundrr-trader-compatible-with-mac-ios-: 200, text 814
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000086554-connecting-your-tradefundrr-account-to-ninjatrader-prop: 200, text 657
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000086557-connecting-your-tradefundrr-account-to-tradingview: 200, text 635
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000089142-what-is-the-commission-per-stock-trade-: 200, text 940
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000089143-what-are-the-trading-hours-for-stocks-in-the-instant-funding-and-incubator-accounts-: 200, text 986
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000089144-am-i-allowed-to-hold-overnight-or-swing-trade-: 200, text 862
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000090251-step-1-sign-market-data-agreements: 200, text 1653
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000090252-step-2-accessing-your-trading-platform: 200, text 2483
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000090306-step-1-sign-market-data-agreements: 200, text 1346
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000090309-step-2-accessing-your-trading-platform: 200, text 1472
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000091208-tradefundrr-dashboard-overview: 200, text 480
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000091209-tradefundrr-active-challenge-account-overview: 200, text 561
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000091210-managing-trades-and-positions-in-the-web-trader: 200, text 691
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000091211-adding-indicators-to-your-charts-on-the-web-platform: 200, text 638
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000091212-tradefundrr-web-platform-overview: 200, text 630
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000092208-connecting-your-tradefundrr-account-to-quantower: 200, text 646
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000093116-what-is-the-commission-per-options-trade-: 200, text 958
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000093117-what-are-the-trading-hours-for-options-in-the-instant-funding-and-incubator-accounts-: 200, text 1089
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000093118-am-i-allowed-to-hold-overnight-or-swing-trade-: 200, text 920
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000093758-step-1-sign-market-data-agreement: 200, text 1342
-fundrr https://tradefundrr.freshdesk.com/support/solutions/articles/202000095802-are-there-general-guidelines-for-maximum-payouts-per-trader-: 200, text 2020
-4prop https://4proptrader.com/: 200, text 8538
-4prop https://www.4proptrader.com/: 200, text 8538
-4prop https://4proptrader.com/en/aml-policies: 200, text 1417
-4prop https://4proptrader.com/en/cookie-policy: 200, text 2695
-4prop https://4proptrader.com/en/faq/cfd: 200, text 4775
-4prop https://4proptrader.com/en/faq/futures: 200, text 5337
-4prop https://4proptrader.com/en/futures-funded-account: 200, text 2794
-4prop https://4proptrader.com/en/futures-trading-how-it-works: 200, text 3325
-4prop https://4proptrader.com/en/partner-terms: 200, text 4979
-4prop https://4proptrader.com/en/refund-policies: 200, text 2771
-4prop https://4proptrader.com/en/terms: 200, text 51051
-4prop https://4proptrader.com/de/aml-policies: 200, text 1505
-4prop https://4proptrader.com/es/aml-policies: 200, text 1519
-4prop https://4proptrader.com/fr/aml-policies: 200, text 1611
-4prop https://4proptrader.com/it/aml-policies: 200, text 1549
-4prop https://4proptrader.com/ru/aml-policies: 200, text 1531
-4prop https://4proptrader.com/de/cookie-policy: 200, text 2783
-4prop https://4proptrader.com/es/cookie-policy: 200, text 2797
-4prop https://4proptrader.com/fr/cookie-policy: 200, text 2889
-4prop https://4proptrader.com/it/cookie-policy: 200, text 2827
-4prop https://4proptrader.com/ru/cookie-policy: 200, text 2809
-4prop https://4proptrader.com/de/faq/cfd: 200, text 5038
-4prop https://4proptrader.com/en/funded/funded-trader-rules-cfd: 200, text 4852
-4prop https://4proptrader.com/es/faq/cfd: 200, text 5100
-4prop https://4proptrader.com/fr/faq/cfd: 200, text 5485
-4prop https://4proptrader.com/it/faq/cfd: 200, text 5258
-4prop https://4proptrader.com/ru/faq/cfd: 200, text 5106
-4prop https://4proptrader.com/de/faq/futures: 200, text 5306
-4prop https://4proptrader.com/en/funded/funded-trader-rules-futures: 200, text 9640
-4prop https://4proptrader.com/es/faq/futures: 200, text 5560
-4prop https://4proptrader.com/fr/faq/futures: 200, text 5855
-4prop https://4proptrader.com/it/faq/futures: 200, text 5858
-4prop https://4proptrader.com/ru/faq/futures: 200, text 5344
-4prop https://4proptrader.com/storage/FAQ%20Images/WhatsApp%20Image%202023-06-26%20at%2022.26.34.jpeg: 200, text 0
-4prop https://4proptrader.com/de/futures-funded-account: 200, text 2886
-4prop https://4proptrader.com/es/futures-funded-account: 200, text 2982
-4prop https://4proptrader.com/fr/futures-funded-account: 200, text 3233
-4prop https://4proptrader.com/it/futures-funded-account: 200, text 3167
-4prop https://4proptrader.com/ru/futures-funded-account: 200, text 3014
-4prop https://4proptrader.com/de/futures-trading-how-it-works: 200, text 3728
-4prop https://4proptrader.com/es/futures-trading-how-it-works: 200, text 3743
-4prop https://4proptrader.com/fr/futures-trading-how-it-works: 200, text 3994
-4prop https://4proptrader.com/it/futures-trading-how-it-works: 200, text 3789
-4prop https://4proptrader.com/ru/futures-trading-how-it-works: 200, text 3805
-4prop https://4proptrader.com/de/partner-terms: 200, text 5067
-precision https://precisionfunding.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://precisionfunding.com/", waiting until "networkidle"
-, text 0
-precision https://www.precisionfunding.io/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.precisionfunding.io/
-Call log:
-  - navigating to "https://www.precisionfunding.io/", waiting until "networkidle"
-, text 0
-precision https://precisionfundingfutures.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://precisionfundingfutures.com/
-Call log:
-  - navigating to "https://precisionfundingfutures.com/", waiting until "networkidle"
-, text 0
-humble https://humblefutures.com/: 200, text 1543
-humble https://www.humblefutures.com/: 200, text 1543
-tenacity https://nexusfi.com/d/prop-firms/tenacity-trading/: 200, text 3793
-tenacity https://tenacitytrading.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://tenacitytrading.com/", waiting until "networkidle"
-, text 0
-tenacity https://www.tenacitytrading.io/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tenacitytrading.io/
-Call log:
-  - navigating to "https://www.tenacitytrading.io/", waiting until "networkidle"
-, text 0
-midgard https://thegodfunded.com/en/firms/midgardtrading/: 200, text 25588
-midgard https://midgardtrading.com/: 200, text 5176
-midgard https://www.midgardtrading.com/: 200, text 5176
-midgard https://midgardtrading.com/daily-payout-prop-firm: 200, text 4402
-midgard https://midgardtrading.com/faq: 200, text 1981
-midgard https://midgardtrading.com/futures-prop-firm: 200, text 5067
-midgard https://midgardtrading.com/payout-ledger: 200, text 1258
-midgard https://midgardtrading.com/prop-firm-plans: 200, text 4346
-midgard https://midgardtrading.com/prop-firm-platforms: 200, text 5246
-midgard https://midgardtrading.com/restricted-countries: 200, text 2537
-midgard https://midgardtrading.com/rules: 200, text 8980
-midgard https://midgardtrading.com/terms: 200, text 28886
-midgard https://midgardtrading.com/commissions: 200, text 2554
-midgard https://midgardtrading.com/no-activation-fee-prop-firm: 200, text 5962
-alphafunded https://alphafunded.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://alphafunded.com/", waiting until "networkidle"
-, text 0
-alphafunded https://www.alphafunded.io/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.alphafunded.io/
-Call log:
-  - navigating to "https://www.alphafunded.io/", waiting until "networkidle"
-, text 0
-alphafunded https://alphafunded.co/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://alphafunded.co/
-Call log:
-  - navigating to "https://alphafunded.co/", waiting until "networkidle"
-, text 0
-boxcar https://thegodfunded.com/en/firms/boxcartrading/: 200, text 30947
-boxcar https://boxcartrading.com/: 200, text 5608
-boxcar https://www.boxcartrading.com/: 200, text 5608
-boxcar https://boxcartrading.com/business-partnerships: 200, text 1971
-boxcar https://boxcartrading.com/disclaimer-of-liability-refunds-and-chargeback-policy: 200, text 7984
-boxcar https://boxcartrading.com/free-trading-vps: 200, text 5080
-boxcar https://boxcartrading.com/privacy-policy: 200, text 15035
-boxcar https://boxcartrading.com/support: 200, text 3614
-boxcar https://boxcartrading.com/support/supported-platforms: 200, text 1238
-boxcar https://boxcartrading.com/terms-of-use: 200, text 20981
-boxcar https://boxcartrading.com/privacy-policy/analytics: 200, text 19819
-boxcar https://boxcartrading.com/support/account-and-position-limits: 200, text 4356
-boxcar https://boxcartrading.com/support/account-login-and-password-help: 200, text 3403
-boxcar https://boxcartrading.com/support/automated-strategies-and-copy-trading: 200, text 5938
-boxcar https://boxcartrading.com/support/billing-and-refund-review: 200, text 2717
-boxcar https://boxcartrading.com/support/billing-coupons-and-reset-fees: 200, text 4119
-boxcar https://boxcartrading.com/support/boxcarflex-rules: 200, text 6430
-boxcar https://boxcartrading.com/support/boxcarfunded-rules: 200, text 4935
-boxcar https://boxcartrading.com/support/boxcarpayout-rules: 200, text 5156
-boxcar https://boxcartrading.com/support/boxcarprime-rules: 200, text 4509
-boxcar https://boxcartrading.com/support/business-account-registration: 200, text 3122
-boxcar https://boxcartrading.com/support/choose-a-boxcar-plan: 200, text 4599
-boxcar https://boxcartrading.com/support/connect-a-trading-platform: 200, text 4308
-boxcar https://boxcartrading.com/support/consistency-rules-explained: 200, text 4684
-boxcar https://boxcartrading.com/support/country-eligibility: 200, text 5109
-boxcar https://boxcartrading.com/support/drawdown-and-daily-loss-limits: 200, text 6096
-boxcar https://boxcartrading.com/support/evaluation-resets: 200, text 3839
-boxcar https://boxcartrading.com/support/flex-funded-position-scaling: 200, text 2304
-boxcar https://boxcartrading.com/support/free-chicago-trading-vps: 200, text 3272
-boxcar https://boxcartrading.com/support/hedging-rules: 200, text 3631
-boxcar https://boxcartrading.com/support/how-boxcar-stages-work: 200, text 4470
-boxcar https://boxcartrading.com/support/inactivity-and-account-removal: 200, text 2170
-boxcar https://boxcartrading.com/support/level-2-market-data: 200, text 4355
-boxcar https://boxcartrading.com/support/live-account-progression: 200, text 14203
-boxcar https://boxcartrading.com/support/news-trading-rules: 200, text 4425
-boxcar https://boxcartrading.com/support/october-26-program-rule-update: 200, text 4052
-boxcar https://boxcartrading.com/support/pass-your-evaluation: 200, text 4817
-boxcar https://boxcartrading.com/support/payments-and-declined-cards: 200, text 2843
-boxcar https://boxcartrading.com/support/payout-eligibility-by-plan: 200, text 6580
-boxcar https://boxcartrading.com/support/permitted-trading-activities: 200, text 4018
-boxcar https://boxcartrading.com/support/recommended-trading-tools: 200, text 1909
-boxcar https://boxcartrading.com/support/request-a-payout: 200, text 6262
-boxcar https://boxcartrading.com/support/rithmic-and-boxcar-dashboard: 200, text 3222
-boxcar https://boxcartrading.com/support/rithmic-trade-copier: 200, text 6195
-boxcar https://boxcartrading.com/support/scalping-and-high-frequency-trading: 200, text 3324
-elevate https://fundedbyelevate.com/: 200, text 5715
-elevate https://elevatexfutures.com/: 200, text 13377
-elevate https://www.elevatex.com/: 200, text 5170
-elevate https://trader.fundedbyelevate.com/challenges?discount=CASHXMAS: 200, text 1160
-elevate https://trader.fundedbyelevate.com/en/challenges/purchase?planId=209,209&discount=CASHXMAS: 200, text 430
-elevate https://trader.fundedbyelevate.com/en/challenges/purchase?planId=298,298&discount=CASHXMAS: 200, text 430
-elevate https://trader.fundedbyelevate.com/en/challenges/purchase?planId=346,346&discount=CASHXMAS: 200, text 430
-elevate https://www.fundedbyelevate.com/faq: 200, text 2165
-elevate https://www.fundedbyelevate.com/payouts: 200, text 3299
-elevate https://www.fundedbyelevate.com/plans: 200, text 3260
-elevate https://www.fundedbyelevate.com/rules: 200, text 8118
-elevate https://elevatexfutures.com/faq: 200, text 4460
-elevate https://elevatexfutures.com/rules: 200, text 4460
-elevate https://elevatexfutures.com/support: 200, text 4152
-elevate https://elevatexfutures.com/terms: 200, text 22470
-elevate https://www.elevate-hr.com/news-events-resources/: 200, text 5170
-elevate https://www.elevate-hr.com/news/elevate-hr-partner-of-the-year-press-release/: 200, text 5170
-elevate https://www.elevate-hr.com/privacy-policy/: 200, text 19151
-elevate https://www.elevate-hr.com/solutions/industry/by-platform-workday/: 200, text 6678
-elevate https://trader.fundedbyelevate.com/en/challenges/purchase?planId=375,375&discount=CASHXMAS: 200, text 1096
-elevate https://trader.fundedbyelevate.com/en/challenges/purchase?planId=391,391&discount=CASHXMAS: 200, text 430
-elevate https://elevatexfutures.com/legal/elevatex-terms-20261125.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://elevatexfutures.com/legal/elevatex-terms-20261125.pdf", waiting until "networkidle"
-, text 0
-livox https://livoxcapital.com/: 200, text 6907
-livox https://www.livoxcapital.com/: 200, text 6907
-livox https://livoxcapital.com/faqs/: 200, text 4349
-livox https://livoxcapital.com/my-account/: 200, text 1811
-livox https://livoxcapital.com/my-account/lost-password/: 200, text 1599
-wildfunded https://wildfunded.com/: 200, text 14960
-wildfunded https://www.wildfunded.com/: 200, text 14952
-dayone https://dayonefunded.com/: 200, text 7204
-dayone https://www.dayonefunded.com/: 200, text 7204
-dayone https://app.dayonefunded.com/en/challenges/purchase?planId=209&discount=BLAZE50: 200, text 1263
-dayone https://www.dayonefunded.com/challenges: 200, text 7349
-dayone https://www.dayonefunded.com/faq: 200, text 4005
-dayone https://www.dayonefunded.com/futures: 200, text 7327
-dayone https://www.dayonefunded.com/terms: 200, text 10119
-dayone https://app.dayonefunded.com/en/challenges/purchase?categoryId=30: 200, text 1530
-dayone https://app.dayonefunded.com/en/challenges/purchase?categoryId=35: 200, text 1465
-dayone https://app.dayonefunded.com/en/challenges/purchase?categoryId=36: 200, text 2218
-dayone https://app.dayonefunded.com/en/challenges/purchase?categoryId=4: 200, text 1245
-dayone https://app.dayonefunded.com/en/challenges/purchase?categoryId=5: 200, text 1254
-dayone https://www.dayonefunded.com/faq/express-account: 200, text 4093
-dayone https://www.dayonefunded.com/faq/funded-accounts: 200, text 4397
-dayone https://www.dayonefunded.com/faq/general: 200, text 5871
-dayone https://www.dayonefunded.com/faq/growth-account: 200, text 4501
-dayone https://www.dayonefunded.com/faq/trading-rules: 200, text 3985
-dayone https://app.dayonefunded.com/en/challenges/purchase?planId=258&discount=BLAZE50: 200, text 2271
-dayone https://www.dayonefunded.com/futures/express: 200, text 5682
-dayone https://www.dayonefunded.com/futures/growth: 200, text 5696
-dayone https://app.dayonefunded.com/en/challenges/purchase?planId=99&discount=BLAZE50: 200, text 1504
-lmi https://lmitrade.com/: 200, text 11246
-lmi https://www.lmitrade.com/: 200, text 11246
-lmi https://libertymarketinvestment.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://libertymarketinvestment.com/
-Call log:
-  - navigating to "https://libertymarketinvestment.com/", waiting until "networkidle"
-, text 0
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496474965791-Prohibited-Activities: 200, text 7049
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481334559-Funded-Session-Consistency-Rule: 200, text 3556
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481375519-LMI-Trade-Report-VolFix-Platform: 200, text 4754
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489941535-Qualifying-Session-rules-Activation-Fee-Accounts: 200, text 1980
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568761375-How-can-I-extend-my-Qualifying-Session-subscription: 200, text 3772
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568795807-Qualifying-Session-rules: 200, text 2002
-lmi https://lmitrade.com/en/privacy_policy: 200, text 22185
-lmi https://lmitrade.com/en/privacy_policy/: 200, text 22185
-lmi https://lmitrade.com/en/refund_policy: 200, text 17377
-lmi https://lmitrade.com/en/terms_of_use: 200, text 16381
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481365023-Instruments-Commission-Table: 200, text 3006
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489927583-Rollover-most-actively-traded-futures-contract: 200, text 1898
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489931679-Intraweek-Overnight-Trading-for-Qualifying-Funded-Sessions: 200, text 1731
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496506527135-Allowed-products-and-trading-times: 200, text 7454
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568778911-Holidays-Calendar: 200, text 6408
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496474912671-Profit-Split: 200, text 1305
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481324703: 200, text 4971
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481324703-How-can-I-withdraw-my-profits: 200, text 4971
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496496718879-Re-Qualifying-Session: 200, text 2654
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496496721695-7-1-Risk-Reward-Ratio-Rule: 200, text 3512
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496506492447-Do-I-risk-my-own-money-when-I-trade-with-LMI: 200, text 1450
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568710175-Funded-Session-Rules: 200, text 2885
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568710943-How-am-I-paying-the-taxes-off-of-my-profits: 200, text 1197
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568712223-Funded-Session-Commissions: 200, text 1072
-lmi https://docs.lmitrade.com/hc/en-us/articles/5698664968607-Inactivity-Policy: 200, text 1425
-lmi https://docs.lmitrade.com/hc/en-us/categories/5496568389535-Funded-Session: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://docs.lmitrade.com/hc/en-us/categories/5496568389535-Funded-Session", waiting until "networkidle"
-, text 0
-lmi https://docs.lmitrade.com/hc/en-us/sections/5496481048479-Funded-Session: 200, text 1656
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496474939167: 200, text 5938
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481376415-How-do-I-get-funded: 200, text 1683
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489904543: 200, text 136
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489944479-If-I-break-a-rule-will-my-account-be-closed: 200, text 1210
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496506527135: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://docs.lmitrade.com/hc/en-us/articles/5496506527135", waiting until "networkidle"
-, text 0
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568744991: 200, text 1148
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568798111-How-to-Start-Trading-your-New-Account: 200, text 1768
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568798879-How-to-choose-your-Qualifying-Session-Start-Day: 200, text 1610
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496474947999: 200, text 1216
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481374623: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://docs.lmitrade.com/hc/en-us/articles/5496481374623", waiting until "networkidle"
-, text 0
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496481374623-Consistency-Target-Rule: 200, text 3170
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489907231: 200, text 2308
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489940383: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://docs.lmitrade.com/hc/en-us/articles/5496489940383", waiting until "networkidle"
-, text 0
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496489940383-Qualifying-Session-Restart: 200, text 1511
-lmi https://docs.lmitrade.com/hc/en-us/articles/5496568761375: 200, text 3512
-wrote prop7_render_tradeday_ftmofut_etf_legends2_funderpro_ment_fundrr_4prop_precision_humble_tenacity_midgard_alphafunded_boxcar_elevate_livox_wildfunded_dayone_lmi.json.gz: 420 pages
+wrote prop7_render_tradeday2_tradedayeod_elevate2_dayone2_etf2_ftmofut2.json.gz: 48 pages
