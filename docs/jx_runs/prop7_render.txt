@@ -1,149 +1,16 @@
-the5ers https://the5ers.com/futures/: 200, text 7185
-the5ers https://the5ers.com/futures-faqs/: 200, text 5710
-the5ers https://the5ers.com/futures-faqs/futures-trading-commissions-contracts-2026/: 200, text 7592
-the5ers https://the5ers.com/restricted-countries/: 404, text 4726
-the5ers https://the5ers.com/aml-policy/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://the5ers.com/aml-policy/", waiting until "networkidle"
-, text 0
-the5ers https://the5ers.com/cookie-policy/: 200, text 28334
-the5ers https://the5ers.com/copyright-infringement-policy/: 200, text 12984
-the5ers https://the5ers.com/faqs/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://the5ers.com/faqs/", waiting until "networkidle"
-, text 0
-the5ers https://the5ers.com/faqs/prohibited-trading-practices/: 200, text 15878
-the5ers https://the5ers.com/forex-to-futures/: 200, text 6866
-the5ers https://the5ers.com/futures/?type=day: 200, text 7185
-the5ers https://the5ers.com/news-sentiment/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://the5ers.com/news-sentiment/", waiting until "networkidle"
-, text 0
-the5ers https://the5ers.com/privacy-policy/: 200, text 29996
-the5ers https://the5ers.com/stocks-to-futures/: 200, text 6941
-the5ers https://the5ers.com/terms-and-conditions/: 200, text 73664
-the5ers https://the5ers.com/futures-faqs/how-can-i-identify-my-the5ers-evaluation-account-in-blackarrow/: 200, text 5832
-the5ers https://the5ers.com/futures-faqs/how-do-i-switch-from-the-blackarrow-demo-account-to-my-the5ers-account/: 200, text 5856
-the5ers https://the5ers.com/futures-faqs/what-happens-if-i-trade-on-the-blackarrow-demo-account/: 200, text 6071
-the5ers https://the5ers.com/futures-faqs/what-is-the-blackarrow-demo-account/: 200, text 5809
-holaprime https://holaprime.com/futures/: 429, text 133
-holaprime https://holaprime.com/futures/faq/: 429, text 133
-holaprime https://holaprime.com/futures/prohibited-trading-practices/: 429, text 133
-holaprime https://holaprime.com/futures/faq/trading-platforms/commission-fee-structure/: 429, text 133
-savius https://savius.com/: 403, text 50
-savius https://www.savius.com/: 403, text 50
-savius https://saviusfunding.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://saviusfunding.com/
-Call log:
-  - navigating to "https://saviusfunding.com/", waiting until "networkidle"
-, text 0
-savius https://help.savius.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.savius.com/
-Call log:
-  - navigating to "https://help.savius.com/", waiting until "networkidle"
-, text 0
-swissfirmup https://swissfirmup.com/: 403, text 50
-swissfirmup https://www.swissfirmup.com/: 403, text 50
-swissfirmup https://help.swissfirmup.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.swissfirmup.com/
-Call log:
-  - navigating to "https://help.swissfirmup.com/", waiting until "networkidle"
-, text 0
-leeloo https://leelootrading.com/: 200, text 1460
-leeloo https://www.leelootrading.com/: 200, text 1460
-leeloo https://help.leelootrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.leelootrading.com/
-Call log:
-  - navigating to "https://help.leelootrading.com/", waiting until "networkidle"
-, text 0
-leeloo https://www.leelootrading.com/privacy-policy: 200, text 34512
-leeloo https://www.leelootrading.com/terms-conditions: 200, text 62988
-oneup https://oneuptrader.com/: 200, text 10391
-oneup https://www.oneuptrader.com/: 200, text 10391
-oneup https://help.oneuptrader.com/: 200, text 982
-oneup https://oneuptrader.com/faq: 200, text 10391
-oneup https://help.oneuptrader.com/article/376-profit-info: 200, text 6293
-oneup https://help.oneuptrader.com/article/488-express-funding-how-does-it-work: 200, text 4684
-oneup https://oneuptrader.helpscoutdocs.com/article/365-steps-to-getting-funded: 200, text 1421
-oneup https://oneuptrader.helpscoutdocs.com/article/365-steps-to-getting-funded?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 1421
-oneup https://oneuptrader.helpscoutdocs.com/article/370-what-if-i-dont-do-well?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 464
-oneup https://oneuptrader.helpscoutdocs.com/article/372-funded-trader-rules: 200, text 2496
-oneup https://oneuptrader.helpscoutdocs.com/article/376-profit-info?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 6293
-oneup https://oneuptrader.helpscoutdocs.com/article/379-what-are-the-account-options?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 559
-oneup https://oneuptrader.helpscoutdocs.com/article/380-supported-platforms?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 927
-oneup https://oneuptrader.helpscoutdocs.com/article/387-what-are-the-rules-of-the-evaluation: 200, text 2358
-oneup https://oneuptrader.helpscoutdocs.com/article/387-what-are-the-rules-of-the-evaluation?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 2358
-oneup https://oneuptrader.helpscoutdocs.com/article/390-permissible-products-times?utm_source=oup+institutional&utm_medium=footer&utm_campaign=cross-domain+tracking: 200, text 3033
-oneup https://www.oneuptrader.com/privacy-policy/: 200, text 7912
-oneup https://www.oneuptrader.com/terms-conditions/: 200, text 27459
-oneup https://help.oneuptrader.com/category/301-evaluation-platform-connection-guides: 200, text 637
-oneup https://help.oneuptrader.com/category/302-evaluation-faqs: 200, text 802
-oneup https://help.oneuptrader.com/category/303-billing-and-membership: 200, text 393
-oneup https://help.oneuptrader.com/category/304-funded-traders-rules-and-guidelines: 200, text 488
-oneup https://help.oneuptrader.com/category/305-evaluation-rules-and-guidelines: 200, text 434
-oneup https://help.oneuptrader.com/category/408-featured-articles: 200, text 422
-oneup https://help.oneuptrader.com/collection/298-faq: 200, text 476
-oneup https://help.oneuptrader.com/collection/393-about: 200, text 4479
-oneup https://help.oneuptrader.com/collection/396-how-it-works: 200, text 1421
-oneup https://help.oneuptrader.com/collection/402-contact-us: 200, text 10391
-oneup https://help.oneuptrader.com/collection/405-trader-login: 200, text 1712
-oneup https://help.oneuptrader.com/article/381-can-i-reset-my-balance: 200, text 708
-oneup https://oneuptrader.helpscoutdocs.com/article/371-how-does-the-billing-work: 200, text 2512
-oneup https://oneuptrader.helpscoutdocs.com/article/381-can-i-reset-my-balance: 200, text 708
-oneup https://help.oneuptrader.com/article/372-funded-trader-rules: 200, text 2496
-oneup https://oneuptrader.helpscoutdocs.com/article/367-economic-release-calendar: 200, text 2269
-oneup https://oneuptrader.helpscoutdocs.com/article/378-funded-trader-permissible-products: 200, text 2256
-oneup https://oneuptrader.helpscoutdocs.com/article/386-funded-trader-dynamic-scaling-targets: 200, text 855
-oneup https://help.oneuptrader.com/article/387-what-are-the-rules-of-the-evaluation: 200, text 2358
-oneup https://help.oneuptrader.com/article/325-quantower-connection-guide: 200, text 2548
-oneup https://help.oneuptrader.com/article/328-license-key: 200, text 250
-oneup https://help.oneuptrader.com/article/334-multicharts: 200, text 4144
-oneup https://help.oneuptrader.com/article/336-esignal-connection-guide: 200, text 3167
-oneup https://help.oneuptrader.com/article/348-volfix-connection-guide: 200, text 2781
-oneup https://help.oneuptrader.com/article/349-trade-navigator-connection-guide: 200, text 3128
-oneup https://help.oneuptrader.com/article/355-atas-order-flow-trading-connection-guide: 200, text 6251
-oneup https://help.oneuptrader.com/article/356-sierra-chart-connection-guide: 200, text 4766
-tradersyard https://tradersyard.com/: 200, text 11688
-tradersyard https://www.tradersyard.com/: 200, text 11688
-tradersyard https://help.tradersyard.com/: 200, text 657
-tradersyard https://tradersyard.com/futures: 404, text 63
-tradersyard https://help.tradersyard.com/en/articles/16414108-country-restrictions-for-tradersyard-challenges: 200, text 1274
-tradersyard https://help.tradersyard.com/en/collections/19706904-general-faqs: 200, text 359
-tradersyard https://tradersyard.com/legal/cookie-declaration: 200, text 14900
-tradersyard https://tradersyard.com/legal/imprint: 200, text 5424
-tradersyard https://tradersyard.com/legal/privacy-policy: 200, text 37396
-tradersyard https://tradersyard.com/legal/risk-disclaimer: 200, text 6547
-tradersyard https://tradersyard.com/legal/terms-conditions: 200, text 58824
-tradersyard https://tradersyard.com/rules: 200, text 8330
-tradersyard https://help.tradersyard.com/en/collections/19703248-general-information: 200, text 348
-tradersyard https://help.tradersyard.com/en/collections/19703259-tradersyard-web-platform: 200, text 403
-tradersyard https://help.tradersyard.com/en/collections/19703261-tradersyard-mobile-platform: 200, text 228
-tradersyard https://help.tradersyard.com/en/collections/19707130-tournaments: 200, text 160
-tradersyard https://help.tradersyard.com/en/collections/19715091-instant-account-guide: 200, text 456
-tradersyard https://help.tradersyard.com/en/collections/19715261-1-step-account-guide: 200, text 368
-tradersyard https://help.tradersyard.com/en/collections/19715275-2-step-account-guide: 200, text 427
-tradersyard https://help.tradersyard.com/en/collections/19716034-affiliate-program: 200, text 141
-tradersyard https://help.tradersyard.com/en/collections/19716951-giveaway-accounts: 200, text 445
-tradersyard https://help.tradersyard.com/en/collections/19720724-request-reward: 200, text 153
-tradersyard https://help.tradersyard.com/en/collections/19826050-futures-account-guide: 200, text 866
-tradersyard https://help.tradersyard.com/en/articles/16188200-getting-started-general-information: 200, text 703
-tradersyard https://help.tradersyard.com/en/articles/16188350-accounts-plans-platform: 200, text 781
-tradersyard https://help.tradersyard.com/en/articles/18852715-futures-challenge-overview: 200, text 3137
-tradersyard https://help.tradersyard.com/en/articles/18852741-funded-allocation-multiple-accounts: 200, text 2464
-tradersyard https://help.tradersyard.com/en/articles/18852751-futures-eligibility-country-restrictions: 200, text 1212
-tradersyard https://tradersyard.com/rules?type=premium&category=account-trading-conditions: 200, text 6716
-tradersyard https://tradersyard.com/rules?type=premium&category=move-to-live-account: 200, text 8592
-tradersyard https://tradersyard.com/rules?type=standard&category=account-trading-conditions: 200, text 6717
-tradersyard https://tradersyard.com/rules?type=standard&category=move-to-live-account: 200, text 8330
-tradersyard https://help.tradersyard.com/en/articles/16188437-trading-rules-risk-management: 200, text 655
-tradersyard https://help.tradersyard.com/en/articles/16188564-billing-fees-refunds: 200, text 1051
-tradersyard https://help.tradersyard.com/en/articles/16188622-rewards-payments: 200, text 792
-tradersyard https://help.tradersyard.com/en/articles/16188758-verification-legal: 200, text 591
-tradersyard https://shop.tradersyard.com/affiliate-terms-of-use/: 200, text 6721
-tradersyard https://help.tradersyard.com/en/articles/16130524-start-your-first-challenge: 200, text 1359
-tradersyard https://help.tradersyard.com/en/articles/16130586-the-challenge-dashboard: 200, text 2598
-tradersyard https://help.tradersyard.com/en/articles/16130730-connect-your-challenge-or-tournament-to-the-tradersyard-web-platform: 200, text 1122
-tradersyard https://help.tradersyard.com/en/articles/16132647-welcome-to-the-yard: 200, text 1677
-tradersyard https://help.tradersyard.com/en/articles/16132967-start-trading: 200, text 1012
-tradersyard https://help.tradersyard.com/en/collections/19703249-quick-start-guide: 200, text 246
-tradersyard https://help.tradersyard.com/en/articles/16133113-connect-to-a-tradersyard-challenge: 200, text 1064
-tradersyard https://help.tradersyard.com/en/articles/16136228-connecting-with-multiple-accounts: 200, text 1073
-saviusllc https://www.saviusllc.com/: 403, text 50
-saviusllc https://saviusllc.com/: 403, text 50
-wrote prop7_render_the5ers_holaprime_savius_swissfirmup_leeloo_oneup_tradersyard_saviusllc.json.gz: 127 pages
+ty2 https://help.tradersyard.com/en/articles/18852724-futures-eod-trailing-maximum-drawdown: 200, text 2890
+ty2 https://help.tradersyard.com/en/articles/18852730-futures-trading-rules-prohibited-practices: 200, text 4831
+ty2 https://help.tradersyard.com/en/articles/18852734-futures-commissions-fees-trading-costs: 200, text 1767
+ty2 https://help.tradersyard.com/en/articles/18852735-futures-funded-account-reward-eligibility: 200, text 3497
+ty2 https://help.tradersyard.com/en/articles/18852736-futures-payout-withdrawal-reward-split: 200, text 3833
+ty2 https://help.tradersyard.com/en/articles/18852739-futures-reward-caps: 200, text 2519
+ty2 https://help.tradersyard.com/en/articles/18852740-reward-frequency-review-cooldown: 200, text 2542
+ty2 https://help.tradersyard.com/en/articles/18852784-futures-faqs: 200, text 1893
+ty2 https://help.tradersyard.com/en/articles/18852770-live-account-rules-rewards: 200, text 3575
+ty2 https://help.tradersyard.com/en/articles/16188350-accounts-plans-platform: 200, text 781
+ty2 https://help.tradersyard.com/en/articles/16188437-trading-rules-risk-management: 200, text 655
+ty2 https://help.tradersyard.com/en/articles/16414108-country-restrictions-for-tradersyard-challenges: 200, text 1274
+the5ers2 https://the5ers.com/futures-faqs/: 200, text 5710
+the5ers2 https://the5ers.com/futures-faqs/?cat=day-trading: 200, text 5710
+the5ers2 https://the5ers.com/futures-faqs/?cat=faqs: 200, text 5710
+wrote prop7_render_ty2_the5ers2.json.gz: 15 pages
