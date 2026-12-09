@@ -1,0 +1,20 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+FTMO Futures 50K Growth ($119/month, reset $109) / Pro ($139, $129, hard $1,000 daily loss), automation allowed;
+corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), repo default commission $1.24/micro;
+max cash over 2021-26 incl. fees. 3 accounts (Sim-Funded cap)
+
+strategy                   2016-20   2021-23   2024-26  max cash
+Z $900 Growth               -2,471    -5,272     1,118    22,535
+Z $900 Pro                   2,669       -14     6,303    15,799
+Z $1,300 Growth              5,003    -2,874      -818    26,833
+Z $1,300 Pro                -9,528   -34,655   -37,794   106,783
+W $900 Growth               -3,638     2,070    -4,170    17,057
+W $900 Pro                  -3,898     3,086       397    10,230
+W $1,300 Growth             -3,688     6,452    -3,838    14,327
+W $1,300 Pro               -10,628   -14,118   -18,937    53,758
+Session $900 Growth         -2,863    -1,470     1,949     6,395
+Session $900 Pro            -1,862     3,026     5,444     5,074
+Session $1,300 Growth       -3,428    -1,788    -3,399    13,506
+Session $1,300 Pro         -12,482   -26,001   -31,179    88,093
+Choice by 2021-23 (worse-of): W $1,300 Growth: 2021-23 $6,452, 2024-26 $-3,838, cash $14,327 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $3,960/yr, flips median $-2,608 (1% > 0)

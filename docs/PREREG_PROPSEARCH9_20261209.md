@@ -157,3 +157,10 @@ starting balance, 50 micros, 90%, free reset per rebill, monthly billed every da
 daily cap (soft). Commission repo default; CrossTrade $588/yr. **Verdict on 3 accounts** (Sim-Funded cap). Cells
 Z / W / Session × $900 / $1,300 × plan, worse-of, choice on 2021–23, PASS bar as in Stages; coin flip as information.
 Command: `uv run python -m scripts.ps9_ftmo_20261209 | tee docs/jx_runs/ps9_ftmo_20261209.txt`. Re-run once, identical.
+
+### Addendum D result (2026-12-09, `docs/jx_runs/ps9_elevate_20261209.txt`, re-run identical)
+**Elevate X FAIL.** Chosen W $1,300: 2021–23 +$14,085, 2024–26 −$2,316/yr, cash $16,572. Not chosen, outside the cash
+limit: Z $1,300 +$7,380 / +$12,694 / +$21,736 (2016–20 / 2021–23 / 2024–26), cash $32,378; Z $900 +$13,430 in 2024–26,
+cash $26,218. Session $900 2024–26 +$6,039, cash $6.0K, but 2021–23 −$632. Coin flip (W $1,300, 1 account): median
+−$1,292 (16% > 0). No Activation Fee plan: chosen cell 2024–26 −$2,830. Not modelled: the Phase 2 flat window around
+high-impact news (would cut or change trades open across releases).
