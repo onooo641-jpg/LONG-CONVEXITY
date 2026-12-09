@@ -2022,3 +2022,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   data): 2.3% exit on the entry minute (true hold 0-60 s unknown), median hold 3 min; W trades about once a day, so such
   a day is 100% short trades and only that day's win is withheld. Effect small (not re-priced); 5 accounts is within
   FFN's 5-account limit. Bots remain discretionary (not a written yes for W).
+- Check-in 2026-12-09 04:23 UTC (12:23 MYT): no new forward log since 00:33 UTC; radar (02:41 schedule) not yet run
+  (GitHub delay; ran 13:39 UTC yesterday). PROPSEARCH9 under way (Jx: re-open lapsed firms, find unlisted ones):
+  fundedprogramfinder lists 63 active futures firms, 15 never checked; BluSky Launch 50K priced with its 3-breach rule:
+  FAIL (1 account −$1.5K/yr 2024-26). Stage 0 render of 19 firms (TradeDay, FTMO Futures, ETF, Legends + 15 new)
+  running.
