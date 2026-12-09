@@ -42,3 +42,59 @@
   - $178 list price → $8,920/yr.
   - Source: `docs/jx_runs/ffn2a_20261209.txt`, re-run identical.
 - Pending: render of breach-basis directories, Atlas Futures and Hydra Futures (GitHub Actions).
+
+## Stage 0 kills (render landed, 62 pages, `data/public/prop7_render_dirbreach_atlasfut_hydrafut.json.gz`)
+- Atlas Funded Futures: the official rules page breaches on equity in real time. KILL on criterion 1.
+- Hydra Futures: official pages breach on equity and ban automated trading. KILL on criteria 1 and 2.
+- The breach-basis directories named no close-only firm that is not already checked.
+
+## Addendum B (2026-12-09, written before any run): FFN STEADY 50K, and the Promotion Review fix for Standard MAX
+**New fact from FFN's own article 4.3 (captured 2026-12-09):** a Promotion Review starts at a trader's 4th payout
+request on one Sim Funded account, OR at 10 payouts in total since the last review. In every outcome **all** the
+trader's Sim Funded accounts close. The payout that triggered the review is still paid. The optional $1,000 for
+declining an offered promotion is discretionary, so it is counted as $0. This covers every FFN Sim Funded account, so
+the FFN2 Standard MAX result ($10,626/yr) did not model it. That is a mechanical fix, not a parameter change.
+
+**How the review is modelled.** The engine runs each account chain on its own and cannot close all five chains at
+once, so two readings are used:
+- **Verdict:** each funded account ends after its **2nd** payout. 10 per review across 5 accounts works out to 2 each.
+  A new evaluation is then bought.
+- **Information:** each funded account ends after its **4th** payout. This ignores the 10-in-total trigger and is an
+  upper bound.
+
+**FFN STEADY 50K (article 2.5):**
+
+| Phase | Rule | Model |
+|---|---|---|
+| Price | $229 list, "often" 50% off at $114.50; no activation | Verdict $114.50; information $229 |
+| Reset | $180 list, $90 at 50% off | $90 with $114.50; $180 with $229 |
+| Evaluation | Target $3,000; $2,000 EOD trailing drawdown, locks at start + $100 | |
+| Evaluation | No daily loss limit | No per-trade cap |
+| Evaluation | 52% consistency; at least 2 winning days of $150 or more | |
+| Funded | Buffer $2,000; no consistency | |
+| Funded | 5 winning days of $150 or more per payout cycle | The counter resets after each payout |
+| Funded | Net rule | The balance must exceed the balance left after the last payout |
+| Funded | Payouts | Min $500; cap $1,000 for payouts 1–3, $1,250 from the 4th; 90% split |
+| Funded | $10,000 global cap per payout event | Not binding with 5 × $1,250 |
+| All | Activity rule as Standard MAX: 3 days with realised P&L in every 29 | |
+| All | Contract cap not stated for STEADY | Standard MAX's 4 minis / 40 micros used (risk) |
+| All | News flat ±1 min for T1 events | Not modelled (risk, as FFN2) |
+| All | Funded reset ($625) | Not used |
+
+**Breach basis.** The STEADY page contradicts itself:
+- "intraday swings don't fail the account, only the EOD trailing balance matters";
+- "If you hit your drawdown at any point at all this will result in a failed account".
+
+So the verdict uses close-only (FFN's general article 3.1), and **live check** is run as information. If live check
+fails the bar, the STEADY result is marked as depending on the close-only reading.
+
+**Cells and bar:** same as FFN2 and FIRMFIT:
+- Cells: Z / W / Session × $900 / $1,300, on 5 accounts. Every figure is the worse of on-time and 1-min-late entry.
+- Choice is made on 2021–23.
+- PASS: 2021–23 ≥ $0, 2024–26 ≥ $3,000/yr, cash ≤ $15K.
+- Coin flip: 1 account, 200 runs, seed 1.
+- Also reported: Standard MAX re-priced under the verdict and information review readings (same cells, FFN2's $89 price).
+
+**Script and output:**
+- Script: `scripts/ffn_steady_20261209.py`. Output: `docs/jx_runs/ffn_steady_20261209.txt`.
+- Run twice and check the output is identical. The register entry is written before the run.
