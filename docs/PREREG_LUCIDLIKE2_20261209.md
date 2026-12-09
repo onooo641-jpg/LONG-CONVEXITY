@@ -215,3 +215,10 @@ addendum with pricing, before it is run.
   - **Instant Funding:** "If you ... fail the account, you must wait 180 days before purchasing any new account".
     That rules out recycling.
   - Bot and Malaysia pages were not needed.
+
+## Addendum E (2026-12-09): re-try firms whose rules were unreadable (BREACHAUDIT section 4)
+- **Firms:** The5ers Futures, Hola Prime Futures, Savius, Swiss Firmup, Leeloo, OneUp and TradersYard.
+- **Method:** re-render their official pages (`firm:` keys as before).
+- **Stage 0:** apply the four LUCIDLIKE2 criteria on official wording only. Any survivor gets a register entry and a
+  pricing addendum before it is run.
+- **PropShop:** not re-tried. It failed after 3 passes because its answers are not public.

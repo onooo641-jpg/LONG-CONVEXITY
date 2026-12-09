@@ -1,2 +1,2 @@
-# LUCIDLIKE2 addendum D2 2026-12-09 (Imperial official Zendesk help centre)
-firm:imperial2 pause:1
+# LUCIDLIKE2 addendum E 2026-12-09: re-try unresolved firms
+firm:the5ers firm:holaprime firm:savius firm:saviusllc firm:swissfirmup firm:leeloo firm:oneup firm:tradersyard pause:1
