@@ -435,11 +435,14 @@ REGISTER["Bulenox 50K Momentum / Qualification (own session streams)"] = {
     "commission": ("risk", BX + "help-center/qualification", "Tradovate sheet MNQ/MES $1.88 round turn; Rithmic sheet (PDF) "
                    "not read, assumed the same."),
     "eval_target_drawdown": ("modelled", BX + "help-center/momentum", "Momentum $3,000 / $2,000; Qualification $3,000 / "
-                             "$2,500; Option 1 trails incl. open profit in real time, Option 2 EOD."),
+                             "$2,500; Option 1 trails incl. open profit in real time, Option 2 EOD: 'based only on your closing account balance. "
+                             "Intraday fluctuations do not affect your threshold' (intraday breach not stated: close-only "
+                             "priced as risk in LUCIDLIKE2 addendum C)."),
     "eval_consistency_min_days_time_limit": ("modelled", BX + "help-center/momentum", "No consistency, no minimum days; "
                                              "30-day access (combine_max_days)."),
     "daily_loss_limit": ("modelled", BX + "help-center/qualification", "Option 2 only: $1,100 (Qualification) / $1,200 "
-                         "(Momentum) pause; per-trade cap."),
+                         "(Momentum) pause, realised + unrealised P&L; per-trade cap (addendum C: trade closed at -DLL "
+                         "when its open loss reaches it)."),
     "funded_drawdown_lock": ("modelled", BX + "help-center/qualification", "Master: trails until start + $100, then fixed."),
     "payout_rules": ("modelled", BX + "help-center/master", "Momentum: 5 days >= $150, 35%/cycle, balance >= $53,000, "
                      "keep $2,000, caps 1.5/2/2.5/3K, later goal assumed $2,000. Master: 10 trading days, 40%/cycle, "

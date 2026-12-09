@@ -98,3 +98,64 @@ fails the bar, the STEADY result is marked as depending on the close-only readin
 **Script and output:**
 - Script: `scripts/ffn_steady_20261209.py`. Output: `docs/jx_runs/ffn_steady_20261209.txt`.
 - Run twice and check the output is identical. The register entry is written before the run.
+
+## Addendum B results (2026-12-09; `docs/jx_runs/ffn_steady_20261209.txt`, re-run identical)
+
+| Plan | Chosen | 2021–23 | 2024–26 | Cash | Verdict |
+|---|---|---|---|---|---|
+| **STEADY close-only, review after 2nd payout (verdict)** | W $1,300 | $5,548 | **−$1,400** | $11,178 | **FAIL** |
+| STEADY close-only, review after 4th (upper bound) | W $1,300 | $13,653 | $6,070 | $9,589 | would pass |
+| STEADY live check | W $1,300 | $898 | −$6,742 | $22,634 | fail |
+| STEADY at $229 list | W $900 | −$930 | −$7,733 | $26,269 | fail |
+| **Standard MAX, review after 2nd (corrected FFN2)** | W $1,300 | $6,783 | **−$1,193** | $11,600 | **FAIL** |
+| Standard MAX, review after 4th (upper bound) | W $1,300 | $12,916 | $3,688 | $11,600 | would pass |
+
+- Coin flips: STEADY median −$278 (38% > 0); Standard MAX median −$1,722 (0% > 0).
+- **Why the result flipped:** FFN closes all sim accounts at the 10th payout in total. Five accounts then share about
+  10 payouts of ≤ $1,000 between rebuys, and every rebuy costs a new evaluation (plus activation on Standard MAX).
+  Without the closure, Standard MAX made $10,626/yr.
+- Even the upper bound (4th payout on one account, 10-in-total ignored) gives Standard MAX only $3.7K/yr. The true
+  figure lies between the two readings. Because it is 5 accounts against a 10-payout pool, it sits nearer the verdict.
+- **FFN verdict: FAIL.** The FFN2 PASS is superseded.
+
+## LUCIDLIKE2 conclusion
+Firms whose loss limit ignores open P&L, with Malaysia and bots checked on official pages:
+
+| Firm | Outcome |
+|---|---|
+| Lucid | Only one that passes |
+| FFN | Fails once the Promotion Review closure is modelled |
+| Goat | Malaysia restricted at checkout |
+| TTP | Geoblocked |
+| IQ | Fails on price |
+
+Every other futures firm in the repo's lists breaches on equity, bans bots, or is restricted:
+- Atlas and Hydra: this search.
+- Alpha Futures: restricted.
+- Take Profit Trader and Elite Trader Funding: bots banned.
+- FundingTicks: wound down January 2026.
+- Tradeify: restricted.
+
+## Addendum C (2026-12-09, written before the run): Bulenox 50K Option 2 (EOD), re-priced close-only
+- **Why re-open.** Bulenox's own Qualification page says of Option 2: "The End-of-Day (EOD) drawdown ... is based only
+  on your closing account balance. Intraday fluctuations do not affect your threshold." The FAQ adds that it "updates
+  once a day at the close on realised profit".
+- **What PROPSEARCH8 got wrong.** It priced Option 2 with live breach checks (`realtime_mll=True`), so this is the same
+  mechanical mis-reading EODREPRICE fixed.
+- **What the page does not say.** It never states that an intraday dip below the threshold is allowed. Close-only is
+  the verdict reading, marked **risk**. The live-check figures stay from PROPSEARCH8.
+- **Daily loss limit.** Option 2's DLL ($1,200 on Momentum 50K, $1,100 on Qualification 50K) counts realised AND
+  unrealised P&L, and stops trading for the day. It is not a breach. Model: any trade whose worst open loss reaches
+  −DLL is closed at −DLL (via `mae_usd`), otherwise net P&L is capped at −DLL. It is applied in the evaluation and
+  funded phases. The DLL is removed once the Master threshold locks; that removal is ignored (conservative).
+- **Streams.** Bulenox allows only "user-built tools intended solely for the account owner's personal use", so the
+  strategies are **Session streams only**. Z and W are out, as in PROPSEARCH8.
+- **Products, rules, fees, cells.**
+  - Products: Momentum Opt 2 and Qualification Opt 2.
+  - Rules, fees ($1,788/yr per user incl. the $100/mo API charge) and cells ($900/$1,300, 5 accounts, worse of
+    on-time/late, choice on 2021–23): all as `scripts/bulenox_20261208.py`.
+  - The only changes are `realtime_mll=False, realtime_eval=False` and the DLL treatment above.
+- **Pass bar and outputs.**
+  - Pass bar as FIRMFIT; coin flip on 1 account.
+  - Register: the Bulenox entry's drawdown line is updated before the run.
+  - Script `scripts/bulenox_eod_20261209.py`, output `docs/jx_runs/bulenox_eod_20261209.txt`. Run twice.

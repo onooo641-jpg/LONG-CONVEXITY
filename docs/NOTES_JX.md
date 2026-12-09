@@ -2041,3 +2041,14 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-12-09 CORRECTION (Jx: "blatant lie"): "no other Lucid-like firm" was wrong. FFN, TTP and IQ were already close-only. Five EOD firms (BluSky, Elevate X, FTMO, Finotive, Traders Launch) had been priced with open P&L breaching as an assumption; they are re-priced on the Lucid reading (EODREPRICE). Goat is re-opened and priced as if allowed. E8, BrightFunded, Trade The Pool, Legends and NexGen get Stage 0.
 - 2026-12-09 EODREPRICE + GOAT: five EOD firms re-priced on the Lucid reading. BluSky, FTMO, Finotive, Traders Launch fail; Elevate passes close-only but its platform breaches on equity → FAIL. Goat EOD 50K is Lucid-like (own example: an intraday dip is no breach) and **PASSES (risk)**: W $1,300 +$13.9K/yr on $9.3K cash at $69. It is decided by Malaysia and the price at Goat's checkout (Jx can check, no email).
 - 2026-12-09 GOAT KILL: Jx checked Goat's checkout, Malaysia is restricted. Searching on for a firm whose loss limit ignores open P&L.
+- 2026-12-09 FFN-ST (LUCIDLIKE2 addendum B): **FFN fails after all.**
+  - FFN's article 4.3 closes ALL sim funded accounts at a Promotion Review: the 4th payout on one account, or 10 in total. The earlier FFN2 PASS (+$10.6K/yr) did not model this.
+  - With the rule, both FFN plans fail:
+    - Standard MAX: W $1,300 −$1.2K/yr in 2024-26; upper bound +$3.7K.
+    - STEADY: W $1,300 −$1.4K/yr; upper bound +$6.1K; live-check reading −$6.7K.
+  - Atlas and Hydra are KILL: their loss limits use equity, and Hydra bans bots.
+  - Outcome: of the close-only firms, only Lucid passes with Malaysia and bots allowed:
+    - Goat: Malaysia restricted.
+    - TTP: geoblocked.
+    - IQ: fails on price.
+    - FFN: fails.

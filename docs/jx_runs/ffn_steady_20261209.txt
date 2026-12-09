@@ -1,0 +1,66 @@
+FFN STEADY 50K and Standard MAX 50K with the Promotion Review closure (article 4.3), bots priced as allowed,
+5 accounts, corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user),
+repo default trade cost; max cash over 2021-26 incl. fees. Choice by 2021-23 within each plan.
+
+STEADY close-only, review after 2nd payout (VERDICT)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900             -3,701    -2,697     1,214    25,493
+  Z $1,300           -3,228    -4,573     1,215    22,738
+  W $900             -4,235     4,219    -1,652    11,011
+  W $1,300           -4,562     5,548    -1,400    11,178
+  Session $900       -2,708    -2,614      -370     9,093
+  Session $1,300     -2,116    -2,952       447    12,095
+  choice: W $1,300: 2021-23 $5,548, 2024-26 $-1,400, cash $11,178 -> FAIL
+  coin flip (1 acct, 2021-23): real $1,915/yr, flips median $-278 (38% > 0)
+
+STEADY close-only, review after 4th payout (info)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900             -3,316      -692     6,051    25,493
+  Z $1,300           -1,920       668     4,866    22,738
+  W $900             -4,235    11,062       779     8,861
+  W $1,300           -3,548    13,653     6,070     9,589
+  Session $900       -1,982      -698     3,222     5,616
+  Session $1,300     -1,617       -37     3,635     7,130
+  choice: W $1,300: 2021-23 $13,653, 2024-26 $6,070, cash $9,589 -> PASS
+
+STEADY live check, review after 2nd payout (info)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900             -5,670    -6,381    -4,428    32,243
+  Z $1,300           -4,668   -13,453   -10,923    41,531
+  W $900             -4,345       -80    -5,469    20,895
+  W $1,300           -5,429       898    -6,742    22,634
+  Session $900       -3,953    -4,761    -4,099    15,416
+  Session $1,300     -4,997    -6,084    -8,001    23,093
+  choice: W $1,300: 2021-23 $898, 2024-26 $-6,742, cash $22,634 -> FAIL
+
+STEADY close-only, $229 list, review after 2nd (info)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900            -12,189   -12,003    -6,937    49,586
+  Z $1,300          -12,673   -19,567   -12,829    58,986
+  W $900             -8,651      -930    -7,733    26,269
+  W $1,300          -10,433    -3,432   -11,534    34,922
+  Session $900       -7,060    -8,696    -8,517    27,124
+  Session $1,300     -7,999   -12,778   -12,346    40,075
+  choice: W $900: 2021-23 $-930, 2024-26 $-7,733, cash $26,269 -> FAIL
+
+Standard MAX, review after 2nd payout (corrected FFN2)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900             -6,800    -6,381    -3,548    32,986
+  Z $1,300           -3,884    -9,027    -2,881    42,622
+  W $900             -5,138       968    -3,203    14,431
+  W $1,300           -5,994     6,783    -1,193    11,600
+  Session $900       -4,390    -5,104    -4,256    15,301
+  Session $1,300     -6,193    -7,890    -7,591    23,653
+  choice: W $1,300: 2021-23 $6,783, 2024-26 $-1,193, cash $11,600 -> FAIL
+  coin flip (1 acct, 2021-23): real $1,496/yr, flips median $-1,722 (0% > 0)
+
+Standard MAX, review after 4th payout (info)
+  strategy          2016-20   2021-23   2024-26  max cash
+  Z $900             -6,411    -5,866     1,966    32,986
+  Z $1,300           -2,387    -8,512     2,096    42,622
+  W $900             -5,138     6,779    -2,483    13,394
+  W $1,300           -4,274    12,916     3,688    11,600
+  Session $900       -3,846    -3,652    -2,304    10,947
+  Session $1,300     -5,508    -5,945    -4,889    17,822
+  choice: W $1,300: 2021-23 $12,916, 2024-26 $3,688, cash $11,600 -> PASS
+
