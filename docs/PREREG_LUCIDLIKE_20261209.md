@@ -64,6 +64,23 @@ Jx asked:
 | OneUp | not Lucid-like | $75/mo + $75 activation. The drawdown is not stated as EOD. |
 | Directory and web scan | nothing new | Every futures firm the scan surfaced is already in the repo: PROPSEARCH4–9, #878, and the `dir_pfm_*` captures. |
 
+## Result A and B (2026-12-09, `docs/jx_runs/lucidlike_20261209.txt`, re-run identical)
+**A. Why Lucid earns ~3x (information only, 5 accounts at $1,300, 2024-26 $/yr):**
+| Strategy | (i) EOD, as modelled | (ii) loss limit checked live on open P&L | (iii) = (ii) + $49/mo per account |
+|---|---|---|---|
+| W | 24,046 | 7,663 | 4,723 |
+| Z | 31,321 | 22,139 | 19,199 |
+| Session | 9,156 | 1,877 | −1,063 |
+- The end-of-day loss limit is most of the edge: it is worth $16.4K of W's $19.3K gap and $7.3K of Session's $10.2K gap.
+- Monthly fees are the rest (−$2.9K/yr on 5 accounts).
+- With a live check, W's cash need also rises ($7.2K → $8.4K), and Z's more than doubles ($10.4K → $24.7K).
+
+**B. W at Topstep:**
+- Chosen W $1,300: 2021-23 $16,964, 2024-26 $3,723, cash $12,627 → **PASS** (bar: ≥ $0, ≥ $3,000, ≤ $15K).
+- W $900: 2024-26 $199.
+- Coin flip (1 account, 2021-23): real $4,457 vs median −$142 (46% > 0).
+- W passes but is the weakest of the three at Topstep on 2024-26. The session streams stay first: +$9.7K on $8.0K cash (FIRMFIT). Z $1,300 makes +$11.7K but fails on cash ($23.9K).
+
 ## Decision times
 As FIRMFIT:
 - trade entries and exits come from each strategy's own bars;

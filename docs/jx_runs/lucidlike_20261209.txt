@@ -1,0 +1,21 @@
+LUCIDLIKE A: Lucid 5 accounts at $1,300, worse of on-time and 1 min late; (i) loss limit on end-of-day balance
+(as modelled), (ii) on open P&L in real time, (iii) = (ii) minus $49/month per account ($/yr only)
+
+strategy  variant            2016-20   2021-23   2024-26  max cash
+W         (i) end of day       1,148    33,752    24,046     7,208
+W         (ii) live check        360    22,872     7,663     8,412
+W         (iii) + monthly     -2,580    19,932     4,723
+Z         (i) end of day       8,979    17,257    31,321    10,420
+Z         (ii) live check      4,091      -856    22,139    24,650
+Z         (iii) + monthly      1,151    -3,796    19,199
+Session   (i) end of day       3,264     7,878     9,156     5,766
+Session   (ii) live check      1,176     1,922     1,877    10,102
+Session   (iii) + monthly     -1,764    -1,018    -1,063
+
+LUCIDLIKE B: W on 5 Topstep 50K (Consistency path), API $174/yr, worse of on-time and 1 min late
+
+strategy       2016-20   2021-23   2024-26  max cash
+W $900          -1,835     9,149       199     9,129
+W $1,300          -866    16,964     3,723    12,627
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $16,964, 2024-26 $3,723, cash $12,627 -> PASS (verdict)
+  coin flip (1 acct, 2021-23): real $4,457/yr, flips median $-142 (46% > 0)
