@@ -1,0 +1,49 @@
+# PREREG PROPSEARCH9 (2026-12-09): re-open firms whose discard reason lapsed + futures firms never checked
+
+Written before any figure. Jx (2026-12-09): "some we discarded are due to work now" and "you haven't located all".
+
+## Sources of the firm universe
+- Repo radar list `docs/radar/prop_firms.csv` (48 firms) and every later prop search (PROPSEARCH4–8, #861, #878, #882).
+- Directory pages rendered 2026-12-09 (`data/public/prop7_render_dir*.json.gz`; third-party, names only):
+  fundedprogramfinder.com futures list (98 firms: 63 active, 23 closed, 11 upcoming, 1 merged), whichprop.co
+  (25 futures firms with bot policy, checked 2026-12-07), prop-memo.com (28 firms, 5 automation tiers), propfirm.compare,
+  propfirmmatch, damnpropfirms, track360, algoproven.
+
+## Stage 0 classification (each discard reason re-checked against the current setup: friend not trading, any platform
+that runs the bot, unclear points priced as allowed)
+**Reason lapsed or never priced with W / session streams on the corrected engine → re-open:**
+| Firm | Old status | Why re-open |
+|---|---|---|
+| TradeDay | priced 2026-11-20 with Z only (old engine); "no API" | self-built bots allowed on NinjaTrader/Quantower etc. (whichprop, prop-memo); Malaysia eligible (Jx 2026-11-22); TradeDay 2.0 (May 2026) changed the product: rules must be re-read from official pages |
+| FTMO Futures | priced 2026-11-20 with Z (old engine), fail | full bots allowed (prop-memo tier A); launched 31 Aug 2026, rules may differ from the November model |
+| BluSky | killed at Stage 0 (one account after 3 funded breaches) | that is an economic rule, not a ban: price it with the rule |
+| Elite Trader Funding | "bots banned" | actually "bots need ETF's written authorization" (whichprop): an unclear point, priced as allowed |
+| Legends Trading | page unreadable | no bot policy found (whichprop "unclear"): priced as allowed if rules can be read |
+| 8 blocked-page firms (OneUp, TradersYard, LifeUp, EmergeProfit, Savius, Leeloo, Swiss Firmup; TickTickTrader now CLOSED) | dropped unpriced (#882) | refined no-email rule: not dropped unpriced; Leeloo is banned per prop-memo/whichprop (stays out) |
+
+**New to the repo (active per fundedprogramfinder, never checked):** FunderPro Futures, Ment Funding, Trade Fundrr,
+4Prop Trader, Precision Funding, Humble Futures, Tenacity Trading, Midgard Trading, Alpha Funded, Boxcar Trading,
+Elevate X Futures (possibly "Funded by Elevate"), Livox Capital, WildFunded, Day One Funded, LMI Trade.
+
+**Reason still valid (stay out, not re-opened):** Malaysia-restricted (MFFU, FundedNext, Tradeify, Alpha, Blue Guardian
+futures, FuturesElite, Goat Funded Futures); full-bot bans (Apex, Take Profit Trader, Top One, Phidias, Purdia, Aqua,
+YLOS, Hola Prime, The5ers Futures, Hyperticks, Taurus, Halcyon, Funded Futures Family, FXIFY Futures, Leeloo, E8
+Futures); VPN needed (TTP); written bot authorization + authorized connections only (Uprofit); closed (TickTickTrader,
+Funding Ticks, NexGen, The Futures Desk merged); not selling (YRM Prop); priced and failed on the corrected engine with
+every strategy (Finotive, Traders Launch, Bulenox, IQ, Earn2Trade Access, Blueberry, DayTraders W).
+**Semi-automated-only firms** (bot alerts, a human places each order) are listed for Jx separately: they need him to
+click every trade, which is his decision, not a modelling question.
+
+## Stages
+- **Stage 0 (desk):** render each re-opened / new firm's own pages (GitHub job, public pages, no login, sites that block
+  automated browsers are not worked around). KILL on: Malaysia restricted, full automation banned, not CME futures,
+  not selling, closed. Otherwise write the rules-register entry (22 categories, 0 unknown; unclear = "risk").
+- **Stage 2 (price):** each survivor priced exactly as FIRMFIT/FFN2: cells Z / W / Session × $900 / $1,300, 5 accounts
+  (or the firm's cap), corrected engine (certain-only fills), worse of on-time and 1 min late, choice on 2021–23
+  worse-of. **PASS:** 2024–26 ≥ $3,000/yr, 2021–23 ≥ $0, max cash ≤ $15,000. Coin flip (1 account, 2021–23, 200
+  runs, seed 1) as information. Third-party rule figures allowed only where the firm's page is blocked, marked as such.
+  Decision inputs: `recycle()` replay sees only trades up to the current bar; payout policy uses the current balance.
+- A firm that passes goes into the one batched question with its $/yr; nothing is bought.
+
+Each priced firm gets its own script `scripts/ps9_<firm>_20261209.py`, output `docs/jx_runs/ps9_<firm>_20261209.txt`,
+re-run identical, ledger + CANDIDATES rows.
