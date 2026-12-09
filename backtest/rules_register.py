@@ -134,7 +134,9 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
         "bots_own_strategy": ("ok", TS + "10305426", "API bots from own device allowed."),
         "coordination_other_people": ("risk", TS + "10296582", "'Trade the same or opposite strategy simultaneously' with "
-                                      "others is coordinated trading; the friend runs the same model (Q1)."),
+                                      "others is coordinated trading. Jx (2026-12-09): the friend will not trade until 2028, so no simultaneous "
+                                      "trading by him (Jx's statement, not verifiable; re-check if he resumes). Still risk: the "
+                                      "code is someone else's (Q1 not asked)."),
         "hedging_cross_account_firm_user": ("modelled", TS + "10296582", "Anti-hedge filter across Jx's accounts (PL4)."),
         "account_caps": ("modelled", TS + "8284217", "5 active XFAs; passed Combines wait (#840)."),
         "purchase_limits_availability": ("ok", TS + "14289835", "Combines on sale continuously."),
