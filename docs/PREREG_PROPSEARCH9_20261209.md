@@ -118,3 +118,24 @@ Model (`XFARules`), two plans as a choice dimension (choice on 2021–23 worse-o
   PASS bar as in Stages. Coin flip (1 account, chosen cell). Information: list prices ($174 / $124).
 Command: `uv run python -m scripts.ps9_tradeday_20261209 | tee docs/jx_runs/ps9_tradeday_20261209.txt`. Re-run once,
 identical.
+
+## Addendum D (2026-12-09, before any Elevate X figure): Elevate X Titan TrueEdge 50K
+Stage 0 (render pass 2, FAQ accordion opened): Malaysia not restricted; algorithmic trading permitted; copy across
+own accounts allowed. Rules gate "Elevate X Titan TrueEdge 50K (Z, W or own streams)": 0 unknown, 4 risk (coordinated-
+trading wording, commission, Phase 2 news flat window not modelled, sole discretion). Atlas (EOD) not priced: its
+price and drawdown size are not on the stored pages.
+Engine change (mechanical, before any figure): `XFARules.max_paid_per_xfa`: total payouts per funded account; the last
+payout is cut to fit and the account ends. pytest passes.
+Model (`XFARules`, Standard plan):
+- Phase 1: $3,000 target, $2,000 trailing on the closed balance (the engine's trade-by-trade peak), breach checked on
+  open P&L, no lock (not stated), 40% consistency (target rises), 40 micros; $28.60 per month (billed on every day:
+  conservative), reset $53, activation $53 on passing; $1,000 daily loss cap (soft limit) in both phases.
+- Phase 2: same trail, locks at the starting balance once +$2,000 is reached; payout when best day ≤ 40% of the
+  account's net profit (whole history), balance ≥ +$2,000 after, min $500, max $2,000 per payout, 100% to the trader;
+  account ends after $10,000 of payouts (live review; live income $0) and a new Phase 1 starts (reset).
+- Commission repo default $1.24/micro; CrossTrade $588/yr per user. **Verdict on 5 accounts.** Cells Z / W / Session
+  × $900 / $1,300, worse-of, choice on 2021–23, PASS bar as in Stages; coin flip as information; information row:
+  No Activation Fee plan ($57.40/month, $0 activation). The Phase 2 news window is a listed risk; if the verdict is
+  PASS, the share of funded-phase trades open at 08:30, 10:00 or 14:00 ET is reported before anything else.
+Command: `uv run python -m scripts.ps9_elevate_20261209 | tee docs/jx_runs/ps9_elevate_20261209.txt`. Re-run once,
+identical.

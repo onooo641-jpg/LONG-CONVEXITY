@@ -253,6 +253,9 @@ class XFARules:
     #: profit above it removed, moved to Funded Live). The balance left at that point is cashed out at
     #: ``gross_cap_cashout_split``; live income is not modelled. None = no threshold.
     funded_gross_cap: float | None = None
+    #: Total payouts (gross, before split) one funded account may make; the last one is cut to fit and the account then
+    #: ends (Elevate X 50K: $10,000, then live review). None = no cap.
+    max_paid_per_xfa: float | None = None
     gross_cap_cashout_split: float = 0.0
     #: Consistency measured over the funded account's whole history, not since the last payout (NextPropTrader "Daily
     #: Lucky Punch": best day <= ``consistency_target`` x total net profit since the account was created, payouts
@@ -627,9 +630,10 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
                              and account.balance <= account.after_payout)
                     and (locked or policy is Policy.IMMEDIATE))
         def _amount():
+            room = float("inf") if rules.max_paid_per_xfa is None else rules.max_paid_per_xfa - account.paid_total
             if rules.payout_buffer is not None:
-                return min(account.balance - rules.payout_buffer, rules.payout_cap)
-            return min(account.balance * rules.payout_share, rules.payout_cap)
+                return min(account.balance - rules.payout_buffer, rules.payout_cap, room)
+            return min(account.balance * rules.payout_share, rules.payout_cap, room)
         if eligible and (_amount() < rules.payout_min or _amount() <= 0):
             eligible = False
         if eligible:
@@ -662,7 +666,8 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             if callup:
                 cycle_payouts, cycle_cash = 0, 0.0
             if callup or (rules.max_payouts_per_xfa is not None
-                          and account.n_payouts >= rules.max_payouts_per_xfa):
+                          and account.n_payouts >= rules.max_payouts_per_xfa) or (
+                    rules.max_paid_per_xfa is not None and account.paid_total >= rules.max_paid_per_xfa - 1e-6):
                 # The account ends after its last allowed payout (Lucid moves
                 # it live; not modelled) and a new evaluation is bought.
                 funded_days += (exit_ts - funded_since).total_seconds() / 86400

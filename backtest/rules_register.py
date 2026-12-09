@@ -662,3 +662,43 @@ REGISTER["TradeDay Quick Pay 50K (Z, W or own streams)"] = {
     "device_ip_vps": ("risk", TDY + "103000121031", "VPN/VPS 'to mask the location' banned: run on Jx's own PC in Malaysia."),
     "stacking_gambling_rolling": ("ok", TDY + "103000121031", "No rolling clause; one username per household."),
 }
+
+# PROPSEARCH9 (2026-12-09): Elevate X Futures Titan TrueEdge 50K, new to the repo. Official: elevatexfutures.com home
+# (pricing + account card), /faq (accordion opened), /terms (2026-11-25); stored data/public/prop7_render_*elevate*.
+ELX = "elevatexfutures.com/"
+REGISTER["Elevate X Titan TrueEdge 50K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", ELX + "terms", "Restricted list (citizenship/residency) does not name Malaysia."),
+    "bots_own_strategy": ("ok", ELX + "faq", "'Algorithmic trading is permitted on Atlas and Titan TrueEdge.'"),
+    "coordination_other_people": ("risk", ELX + "faq", "Someone else trading on your behalf, group and coordinated trading "
+        "banned; Z is the friend's code run by Jx (friend not trading at Elevate)."),
+    "hedging_cross_account_firm_user": ("modelled", ELX + "terms", "Opposing positions across own accounts = hedging "
+                                        "violation; one stream per 5 accounts trades one direction."),
+    "account_caps": ("modelled", ELX + "faq", "10 Phase 1 + 5 active Phase 2; copy across all 15 allowed."),
+    "purchase_limits_availability": ("modelled", ELX, "Standard: 5 accounts $143/month ($28.60 each); 2-account promo "
+                                     "$35.50 each (not used)."),
+    "fees_price_reset_activation": ("modelled", ELX, "Phase 1 monthly $28.60/account (5-pack), Phase 1 reset $53, Phase 2 "
+        "activation $53 (Standard); Phase 2 no recurring fee (FAQ). Model bills the monthly fee on every day "
+        "(conservative). No Activation Fee plan: $287/5 per month, $0 activation (information)."),
+    "commission": ("risk", ELX, "Commission not stated on the pages read: repo default $1.24/micro."),
+    "eval_target_drawdown": ("modelled", ELX + "faq", "$3,000 target; $2,000 trailing recalculated after closed winning "
+        "trades (not open profit); account limit breach checked on open P&L (conservative); Phase 1 lock not stated: none."),
+    "eval_consistency_min_days_time_limit": ("modelled", ELX + "faq", "40% of target; target rises to best/0.40, no fail; "
+                                             "no time limit; 29-day inactivity."),
+    "daily_loss_limit": ("modelled", ELX + "faq", "$1,000 both phases: positions closed, trading paused to next session, "
+                         "not a fail: modelled as a $1,000 cap on a day's loss."),
+    "funded_drawdown_lock": ("modelled", ELX, "Phase 2: same TrueEdge trail; locks at the starting balance once the $2,000 "
+                             "buffer is built."),
+    "payout_rules": ("modelled", ELX + "faq", "Transfer when net profit > 0, best session <= 40% of net profit (whole "
+        "account), balance >= $52,000 after; min $500, max $2,000 per session, 100% to trader; $10,000 total per account."),
+    "scaling_plan_contract_caps": ("modelled", ELX, "4 minis / 40 micros, no scaling."),
+    "move_to_live_or_callup": ("modelled", ELX + "faq", "After $10,000 total transfers: live funding review. Modelled: "
+                               "account ends; live income $0."),
+    "activity_inactivity": ("ok", ELX + "faq", "29-day inactivity rule; streams trade far more often."),
+    "trading_hours_flat": ("ok", ELX + "faq", "Flat by 4:59 PM ET; intraday streams."),
+    "news_rules": ("risk", ELX + "faq", "Phase 2: flat 1 min before to 1 min after HIGH-impact news (ForexFactory). No "
+        "historical calendar in the repo: not modelled; the bot must flatten/skip around releases (changes trades)."),
+    "hold_time_microscalping_hft": ("ok", ELX + "faq", "No more than 50% of trades shorter than 8 s; streams hold minutes."),
+    "copy_trading_limits": ("ok", ELX + "faq", "Copy across all 15 own accounts allowed."),
+    "device_ip_vps": ("ok", ELX + "terms", "VPN/proxy to circumvent restrictions banned; Jx trades from Malaysia."),
+    "stacking_gambling_rolling": ("risk", ELX + "terms", "Sole and final discretion over any account (section 5)."),
+}
