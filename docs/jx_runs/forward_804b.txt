@@ -257,3 +257,4 @@ Traceback (most recent call last):
 TypeError: Invalid value '2026-12-01' for dtype 'float64'
 #804b forward log 2026-12-07: new filings 1; open 1; closed 0; skipped 3
 #804b forward log 2026-12-08: new filings 0; open 1; closed 0; skipped 3
+#804b forward log 2026-12-09: new filings 0; open 1; closed 0; skipped 3
