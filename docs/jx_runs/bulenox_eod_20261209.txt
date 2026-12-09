@@ -1,0 +1,14 @@
+Bulenox 50K Option 2 (EOD) CLOSE-ONLY (breach on closing balance; page: 'based only on your closing account
+balance. Intraday fluctuations do not affect your threshold'), Jx's five session streams, DLL on open P&L
+(trade closed at -DLL), worse of on-time and 1 min late; net $/yr after fees, FX, commission $1.88/micro,
+per-user fees $1,788/yr; max cash 2021-26 incl. fees
+
+product                  risk   2016-20   2021-23   2024-26  max cash
+Momentum Opt 2           $900    -5,120    -5,013    -5,040    15,753
+Momentum Opt 2         $1,300    -3,261    -5,613    -4,937    20,438
+Qualification Opt 2      $900    -4,901    -4,265    -4,594    12,974
+Qualification Opt 2    $1,300    -2,702    -2,512    -2,994    10,098
+
+Choice by 2021-23 (worse-of): Qualification Opt 2 $1,300: 2021-23 $-2,512, 2024-26 $-2,994, cash $10,098 -> FAIL
+  coin flip (1 acct, 2021-23): real $-405/yr, flips median $-166 (46% > 0)
+  information, without the $100/mo API charge: +$1,200/yr on every row

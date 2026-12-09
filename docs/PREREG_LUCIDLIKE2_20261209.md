@@ -159,3 +159,19 @@ Every other futures firm in the repo's lists breaches on equity, bans bots, or i
   - Pass bar as FIRMFIT; coin flip on 1 account.
   - Register: the Bulenox entry's drawdown line is updated before the run.
   - Script `scripts/bulenox_eod_20261209.py`, output `docs/jx_runs/bulenox_eod_20261209.txt`. Run twice.
+
+## Addendum C result (`docs/jx_runs/bulenox_eod_20261209.txt`)
+
+Session streams only. Rows are 2024–26 $/yr, with max cash in brackets:
+
+| Product | $900 | $1,300 |
+|---|---|---|
+| Momentum Opt 2 | −$5,040 ($15,753) | −$4,937 ($20,438) |
+| Qualification Opt 2 | −$4,594 ($12,974) | −$2,994 ($10,098) |
+
+- **Chosen cell:** Qualification Opt 2 $1,300 (choice on 2021–23). 2021–23 −$2,512, 2024–26 −$2,994, cash $10,098.
+  **FAIL.**
+- **Coin flip:** median −$166 (46% > 0).
+- **Without the $100/mo API charge:** still −$1,794/yr.
+- **Why it fails:** fixing the breach basis is not enough. The Option 2 DLL counts open losses. The fees run to
+  $1,788/yr per user. Session's 2024–26 edge is too thin to cover both.

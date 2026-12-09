@@ -2052,3 +2052,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - TTP: geoblocked.
     - IQ: fails on price.
     - FFN: fails.
+- 2026-12-09 BX-EOD: Bulenox Option 2 (its EOD threshold uses closing balance) re-priced close-only with Jx's session streams. **FAIL**: −$3.0K/yr in 2024-26. Its daily loss limit counts open losses, and fees are $1.8K/yr.
+- **2026-12-09 12:35 check-in:**
+  - No new prop data. forward_822 last ran at 07:09. No radar or rule-page change. FILLBAR is settled.
+  - Done since 10:35:
+    - FFN fails once its Promotion Review closure is modelled. The FFN2 PASS is superseded.
+    - STEADY fails.
+    - Atlas, Hydra and Bulenox EOD fail.
+  - Lucid is still the only firm that passes with a loss limit ignoring open P&L, Malaysia allowed and bots allowed.
