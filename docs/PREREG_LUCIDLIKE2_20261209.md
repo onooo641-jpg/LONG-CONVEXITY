@@ -207,3 +207,11 @@ addendum with pricing, before it is run.
 
   The official help centre is on `imperialtraderfunding.zendesk.com`; it is rendered now (`firm:imperial2`). Stage 0
   uses the four criteria, judged on the official pages only.
+- **Imperial D2 result (official Zendesk, `data/public/prop7_render_imperial2.json.gz`): KILL on criterion 1 and on
+  recycling.**
+  - **Elite 50K:** "Your equity is not allowed to drop below your peak EOD equity - 3500 ... provided you stay above
+    the hard breach limit". The floor is set at the close, but the breach is on intraday equity, as at Top One.
+  - **Foundation:** the floor is static, and a DLL on intraday equity is a hard breach.
+  - **Instant Funding:** "If you ... fail the account, you must wait 180 days before purchasing any new account".
+    That rules out recycling.
+  - Bot and Malaysia pages were not needed.
