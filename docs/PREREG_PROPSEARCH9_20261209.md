@@ -61,4 +61,4 @@ Sim Funded floor level, activity figure, news sizing). Model (`XFARules`):
 - **Verdict on 1 account** (the firm may restrict a trader to one Sim Funded account after 3 funded breaches; recycling
   breaches routinely). 3 accounts reported as information. Cells, worse-of, choice and PASS bar as above.
 Command: `uv run python -m scripts.ps9_blusky_20261209 | tee docs/jx_runs/ps9_blusky_20261209.txt`. Re-run once,
-identical. Information row: 34% consistency only on the first payout cycle.
+identical. Information row: no funded consistency at all (upper bound for "34% only in the Buffer").
