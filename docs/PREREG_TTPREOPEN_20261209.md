@@ -113,3 +113,25 @@ data knowable at the start of the holdout.
 **Conclusion.** TTP on 1 account does not clear the bar under the pre-registered model, and there is no re-test
 with the bar or choice changed. TTP is worth at most a small top-up of about $3K–8K/yr, and it carries the SC alert
 and ISP-block risk. Lucid remains the only Lucid-like firm that passes.
+
+## Addendum A (2026-12-09): 5 accounts re-read from TTP's own pages
+- **Prompt.** Jx sent a third-party AI summary: one Client Account per person; up to 5 active Futures Earning
+  accounts; duplicate profiles prohibited.
+- **Check against TTP's own article 836071 (official capture, 2026-12-09):**
+  - "There is no limit on how many Futures accounts you can purchase."
+  - "In the Earning Phase you can hold a maximum of 5 active Earning accounts."
+  - "You may copy trades ... across up to 5 of your own Challenges or 5 of your own Earning accounts."
+  - "An IP that changes several times within the same day can raise suspicion of account sharing."
+- **835070** states its purpose as "prevent shared or coordinated activity". In that context, "One Account Per IP /
+  Network" reads as one client per IP, not one trading account.
+- **New reading:** 5 own accounts from Jx's IP are allowed. The register keeps `device_ip_vps` as **risk**, because
+  the literal sentence still exists.
+- **No new run.** The 5-account table was pre-registered and already run as information. It is now read as the
+  verdict, with the same choice rule and the same bar:
+  - choice: Z $1,300;
+  - 2021–23: $11,727/yr;
+  - 2024–26: **$18,808/yr**;
+  - max cash: **$20,296**, against the $15K bar;
+  - result: **FAIL on cash only**.
+- The bar is not changed and no other cell is chosen after seeing the data. W $1,300 (2024–26 $3,994, cash $7,553)
+  is reported as information only.
