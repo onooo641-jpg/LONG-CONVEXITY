@@ -28,3 +28,17 @@
 
 ## Records
 - Ledger, CANDIDATES and NOTES_JX rows; the Stage 0 table goes here.
+
+## Stage 0 so far (2026-12-09)
+- **FFN Standard MAX 50K meets all four criteria, from its own rules pages** (captures in `data/public/propverify/`):
+  - Article 3.1: "An intraday dip below the drawdown during an open trade is NOT caught by the system (unlike live
+    drawdown systems)"; "updates once at the END of each trading session". This is Lucid's rule.
+  - Article 12.1: Malaysia is not on the restricted list.
+  - FAQ: "Automated trading is allowed but at the discretion of FFN" (risk).
+  - Article 7.1: the same bot may run on at most 5 FFN accounts.
+  - Live funding comes only by promotion review, not forced. FFN's live accounts check the floor continuously.
+- **Already priced:** FFN2 PASS priced as allowed. W $1,300: 2024-26 $10,626/yr on $11,600 cash.
+  - coin flip real $6,995 vs median −$1,655 (4% > 0);
+  - $178 list price → $8,920/yr.
+  - Source: `docs/jx_runs/ffn2a_20261209.txt`, re-run identical.
+- Pending: render of breach-basis directories, Atlas Futures and Hydra Futures (GitHub Actions).
