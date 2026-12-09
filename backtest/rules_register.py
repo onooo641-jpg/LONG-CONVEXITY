@@ -63,10 +63,10 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     },
     # ------------------------------------------------------------------ TTP Futures Prime 50K, own streams (#837)
     "TTP Futures Prime 50K (own streams #837)": {
-        "malaysia_access": ("unknown", "SC Malaysia Investor Alert List", "TTP listed since 2025-12-06. Jx, 2026-12-02: "
-                            "thetradingpit.com cannot be opened from Malaysia without a VPN. Using a VPN to reach it would "
-                            "be geoblock circumvention (CLAUDE.md: not allowed) and breaks TTP's own IP/VPN policy. "
-                            "Product closed for this plan unless reachable without one."),
+        "malaysia_access": ("risk", TTP + "835065", "Malaysia not on TTP's own restricted or futures-unsupported lists. "
+                            "SC Malaysia Investor Alert List since 2025-12-06; Malaysian ISPs block the site. Jx 2026-12-09 "
+                            "accepts that risk and reaches it by changing DNS (his decision; TTP's 835070 also permits VPN). "
+                            "Jx confirms Futures Prime is purchasable at checkout."),
         "bots_own_strategy": ("ok", TTP + "836071", "Automation allowed; HFT/grid/martingale prohibited."),
         "coordination_other_people": ("ok", TTP + "835070", "Own strategy."),
         "hedging_cross_account_firm_user": ("risk", TTP + "836071",

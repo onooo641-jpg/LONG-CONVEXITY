@@ -71,3 +71,16 @@ data knowable at the start of the holdout.
 - Coin flip: on the verdict choice.
 
 **Run condition.** The script runs only if Stage 0 part 2 finds Malaysia is NOT on TTP's own restricted-country list.
+
+## Stage 0, part 2 (country list)
+- **Source.** The FAQ article 835065 ("Eligibility & Requirements") is linked from the getting-started collection in
+  the `ttp3` render. Its text comes from the stored capture `data/public/propverify/deep_support.thetradingpit.com.json`.
+- **All-services list:** Burundi, Cuba, Iran, North Korea, South Sudan, Sudan.
+- **Futures not supported:** Afghanistan … Iraq, Russia (28 entries).
+- **Malaysia is on neither list. Stage 0 PASSES.**
+- **Caveat.** "Your Client Area will display only the products available in your country of residence", so Jx
+  confirms that Futures Prime is purchasable at checkout.
+- **Other Stage 0 results.**
+  - Automation is allowed; Futures Prime lists NinjaTrader as a supported platform.
+  - The breach is close-only.
+  - IP rule: 1 account.
