@@ -215,3 +215,10 @@ Pro at $1,300 collapses (hard $1,000 daily loss below the trade risk).
   `Policy.IMMEDIATE` when `mll_locks_at is None` (the convention every other no-lock script already used). Only this
   script sends a no-lock rule through that helper, so no earlier figure changes. Model, grid and pass bar unchanged;
   run 1 is discarded.
+
+### Addendum F result (2026-12-09, `docs/jx_runs/ps9_livox_20261209.txt`, re-run identical)
+
+**FAIL.** Chosen Z $900: 2021–23 −$14,464/yr, 2024–26 −$24,867/yr, cash $85,550. No cell is above −$14K/yr in any
+window. Cause: the $2,500 limit trails open P&L and never locks, so funded accounts bust before the $2,500 buffer is
+built, while $167/month runs on five accounts. A one-account check with an end-of-day trail (kinder than the stated rule)
+was still −$2.8K over 2021–23 for W $900. Coin flip median −$6,201 (2% > 0).
