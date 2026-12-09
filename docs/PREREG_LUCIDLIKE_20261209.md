@@ -53,7 +53,16 @@ Jx asked:
   - an addendum here pushed before its run;
   - the FIRMFIT method (Z, W, Session × $900/$1,300, the firm's cap or 5 accounts, worse-of, choice by 2021–23, same pass bar).
 
-### C result: Stage 0 (2026-12-09): no new Lucid-like firm survives
+### C result: Stage 0 (2026-12-09)
+**Correction (same day, after Jx challenged it):** the line "no new Lucid-like firm" was wrong.
+- FFN, TTP and IQ were already modelled close-only.
+- Five end-of-day firms had been priced as if open P&L breached, as an assumption, not a verified rule. They are
+  re-priced in `docs/PREREG_EODREPRICE_20261209.md`.
+- Goat was dropped on directory listings, against the official-pages rule. It is re-opened, priced as if Malaysia is
+  allowed, and that point is marked risk.
+- E8 Futures, BrightFunded, Trade The Pool, Legends and NexGen were never settled.
+
+The table below only covers firms checked in this pass.
 | Firm | Verdict | Reason (source) |
 |---|---|---|
 | Goat Funded Futures | KILL | Malaysia is on the restricted list in two directories: PropFirmMatch capture `dir_pfm_goat_funded_futures.txt` and Trusted Prop (Oct 2025). The official help pages confirm "restricted-country rules" are enforced, but the list itself was not captured, and the site's DNS is blocked from the sandbox. The official pages also contradict each other: an EOD example says an intraday dip is no breach, yet another line says "drawdown calculations include unrealized P&L". **Re-open** only if Malaysia is offered at Goat's checkout. |
