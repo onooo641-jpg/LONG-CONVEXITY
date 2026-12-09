@@ -2087,3 +2087,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - TTP cash timing.
     - ONEACCT and ROLLSTART/ROLLSTART2: one-account cash by start month for every shortlisted firm. Z holds up since
       2025; W and the Session streams fade.
+- **2026-12-09 18:25 check-in:**
+  - No new prop data: forward_822 has run up to 8 Dec, with 9 Dec due after the close. No radar or rule-page run
+    since 16:25. FILLBAR is settled.
+  - Forward paper tally, 30 Nov to 8 Dec (7 days, $900 risk, net):
+    - Z (ltf_sweep): −$77 on 6 fills;
+    - W: +$1,620 on 3 fills (+$1,234 under the certain-fill rule);
+    - Session streams: ES LONDON +$3,390, ES NY +$520, NQ LONDON +$486, ASIA +$138, NY no fill.
+  - Far too few days to judge; it only confirms the bots fire. Done since 16:25: answered Jx on one-account Lucid
+    budget (W ~$1.1K, Z ~$1.8K; worst $2.0K / $2.7K).
