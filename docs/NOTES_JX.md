@@ -2028,3 +2028,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   FAIL (1 account −$1.5K/yr 2024-26). Stage 0 render of 19 firms (TradeDay, FTMO Futures, ETF, Legends + 15 new)
   running.
 - 2026-12-09 PROPSEARCH9 Boxcar Prime 50K (new firm, Malaysia OK, bots allowed): **FAIL** — chosen W $900 −$9.1K/yr 2024-26, cash $32K (open-P&L floor, 5-payout cap). Render pass 2 (TradeDay, Elevate X, Day One, ETF, FTMO Futures) running.
+- 2026-12-09 PROPSEARCH9 TradeDay Quick Pay 50K (Malaysia OK, own bots OK, one-time $49.60-$69.60): **FAIL** — chosen W $900 −$6.0K/yr 2024-26; Z $900 +$7.2K/yr but cash $26K. Also: no new purchases while any account is Funded Live.

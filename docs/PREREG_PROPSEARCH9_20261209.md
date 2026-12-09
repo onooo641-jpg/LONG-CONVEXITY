@@ -139,3 +139,8 @@ Model (`XFARules`, Standard plan):
   PASS, the share of funded-phase trades open at 08:30, 10:00 or 14:00 ET is reported before anything else.
 Command: `uv run python -m scripts.ps9_elevate_20261209 | tee docs/jx_runs/ps9_elevate_20261209.txt`. Re-run once,
 identical.
+
+### Addendum C result (2026-12-09, `docs/jx_runs/ps9_tradeday_20261209.txt`, re-run identical)
+**TradeDay FAIL.** Chosen W $900 Intraday: 2021–23 +$2,261, 2024–26 −$6,030/yr, cash $17,358. Best 2024–26 cells:
+Z $900 EOD +$7,208 (2021–23 +$973, cash $26,112) and Z $900 Intraday +$6,190 (cash $24,468): over the cash limit and
+not chosen. Session $900 Intraday +$1,760 (cash $7.1K). Coin flip median −$1,015 (20% > 0). List price: −$14,193.

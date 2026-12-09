@@ -1,0 +1,21 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+TradeDay Quick Pay 50K (SALE60: EOD plan $69.60, Intraday plan $49.60, one-time), bots allowed; corrected
+engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), repo default commission $1.24/micro;
+withdraw above +$4,000 at 80%; account ends at $10,000 gross (rest cashed at 50%); max cash over 2021-26 incl. fees. 5 accounts
+
+strategy                   2016-20   2021-23   2024-26  max cash
+Z $900 EOD                  -7,330       973     7,208    26,112
+Z $900 Intraday             -7,876     1,859     6,190    24,468
+Z $1,300 EOD                -7,751    -9,976    -7,974    38,042
+Z $1,300 Intraday             -396    -8,425   -10,026    37,209
+W $900 EOD                  -4,393     2,235    -5,761    16,450
+W $900 Intraday             -3,909     2,261    -6,030    17,358
+W $1,300 EOD                -6,571    -1,135    -6,708    27,949
+W $1,300 Intraday           -4,355        38    -7,256    26,748
+Session $900 EOD            -2,600    -1,308       804     7,862
+Session $900 Intraday       -2,071      -854     1,760     7,069
+Session $1,300 EOD          -2,753    -5,715      -676    17,133
+Session $1,300 Intraday     -2,251    -4,874    -3,255    14,610
+Choice by 2021-23 (worse-of): W $900 Intraday: 2021-23 $2,261, 2024-26 $-6,030, cash $17,358 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $2,255/yr, flips median $-1,015 (20% > 0)
+  information, list price: 2021-23 $-4,272, 2024-26 $-14,193
