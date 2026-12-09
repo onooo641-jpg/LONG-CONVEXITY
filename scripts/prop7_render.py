@@ -152,11 +152,27 @@ FIRMS = {
     "wildfunded": (['https://wildfunded.com/', 'https://www.wildfunded.com/'], ('wildfunded',)),
     "dayone": (['https://dayonefunded.com/', 'https://www.dayonefunded.com/'], ('dayonefunded',)),
     "lmi": (['https://lmitrade.com/', 'https://www.lmitrade.com/', 'https://libertymarketinvestment.com/'], ('lmitrade', 'libertymarket')),
+    # PROPSEARCH9 pass 2 (2026-12-09): TradeDay articles + EOD pricing toggle, Elevate X / Day One FAQ accordions,
+    # ETF copier/algo and country articles, FTMO Futures rules and FAQ
+    "tradeday2": (['https://tradeday.freshdesk.com/en/support/solutions/articles/103000085101-automated-algo-and-bot-trading', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000354796-multiple-accounts', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000123294-prohibited-countries', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000335937-quick-pay-funded-sim-payout-policy', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000353468-quick-pay-funded-sim-path-to-live-trading', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000008849-what-is-the-consistency-objective-', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000008894-are-there-any-fees-when-i-am-funded-', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000008899-are-there-any-inactivity-fees-or-minimum-trading-requirements-', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000121031-prohibited-trade-practices', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000262630-how-do-i-request-a-payout-withdrawal-and-how-long-does-it-take-', 'https://tradeday.freshdesk.com/en/support/solutions/articles/103000008833-can-i-have-multiple-accounts-can-i-use-copy-trader-'], ("tradeday.freshdesk.com/en/support/solutions/articles",)),
+    "tradedayeod": (["https://members.tradeday.com/membership-plans-pricing", "https://www.tradeday.com/"], ("tradeday.com/x",)),
+    "elevate2": (["https://elevatexfutures.com/faq", "https://elevatexfutures.com/"], ("elevatexfutures.com/x",)),
+    "dayone2": (["https://www.dayonefunded.com/faq/trading-rules", "https://www.dayonefunded.com/faq/general",
+                 "https://www.dayonefunded.com/faq/funded-accounts", "https://www.dayonefunded.com/faq/express-account",
+                 "https://www.dayonefunded.com/faq/growth-account", "https://www.dayonefunded.com/futures/express",
+                 "https://www.dayonefunded.com/futures/growth", "https://www.dayonefunded.com/futures"], ("dayonefunded.com/x",)),
+    "etf2": (["https://elitetraderfunding.app/help/trade-copier-disclaimer", "https://elitetraderfunding.app/trade-copier-disclaimer",
+              "https://elitetraderfunding.app/help/countries-restricted-and-supported", "https://elitetraderfunding.app/help"],
+             ("elitetraderfunding.app/help",)),
+    "ftmofut2": (['https://ftmo.com/en/futures/trading-objectives-and-rules/', 'https://ftmo.com/en/futures/forbidden-trading-practices/', 'https://ftmo.com/en/futures/comparison-table/', 'https://ftmo.com/en/futures/how-it-works/', 'https://ftmo.com/en/futures/faq/ftr-what-are-the-trading-objectives/', 'https://ftmo.com/en/futures/faq/ftr-how-does-your-consistency-rule-work/', 'https://ftmo.com/en/futures/faq/ftr-how-many-accounts-can-i-have/', 'https://ftmo.com/en/futures/faq/ftr-can-i-trade-news/', 'https://ftmo.com/en/futures/faq/ftr-how-do-ftmo-futures-commissions-work/', 'https://ftmo.com/en/futures/faq/ftr-what-are-the-account-specifications/', 'https://ftmo.com/en/futures/faq/how-do-the-growth-and-pro-products-differ/', 'https://ftmo.com/en/futures/faq/how-does-the-payment-for-the-evaluation-work-is-it-one-time-fee-or-a-subscription/', 'https://ftmo.com/en/futures/faq/who-can-join-ftmo-futures/', 'https://ftmo.com/en/futures/faq/what-is-the-maximum-number-of-contracts-i-can-trade/', 'https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-sim-funded-account/', 'https://ftmo.com/en/futures/faq/how-does-the-transfer-to-a-live-funded-account-work/', 'https://ftmo.com/en/futures/faq/who-is-eligible-for-a-live-funded-account/', 'https://ftmo.com/en/futures/faq/ftr-which-platforms-can-i-use-for-trading/', 'https://ftmo.com/en/futures/faq/ftr-can-i-travel-or-use-vpn-vps/', 'https://ftmo.com/en/futures/faq/i-have-successfully-passed-the-evaluation-what-to-do-now/', 'https://futures.ftmo.com/en/configure-account/'], ("ftmo.com/en/futures/faq",)),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2"}
+EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2"}
+#: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
+CLICK = {"tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
+         "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
                 r"collection|help|support|futures|legal|scaling|contract|inactiv", re.IGNORECASE)
@@ -165,12 +181,19 @@ WAIT = "networkidle"  # set to "domcontentloaded" by 'wait:dom' in the request f
 PAUSE = 0.0           # seconds between pages, set by 'pause:N' (sites that rate-limit)
 
 
-def grab(browser, url, raw=False, expand=False):
+def grab(browser, url, raw=False, expand=False, clicks=()):
     page = browser.new_page(user_agent="Mozilla/5.0 (research script; public pages only)")
     try:
         r = page.goto(url, wait_until=WAIT, timeout=60000)
         page.wait_for_timeout(4000 if WAIT != "networkidle" else 1500)
         extra = []
+        for label in clicks:
+            try:
+                page.get_by_text(label, exact=True).first.click(timeout=3000)
+                page.wait_for_timeout(1200)
+                extra.append(f"[CLICKED {label}]\n" + page.inner_text("body"))
+            except Exception:  # noqa: BLE001, S112
+                extra.append(f"[CLICK FAILED {label}]")
         if expand:
             # Accordions that keep one item open: read the page after every click and keep each new line once.
             seen_lines = set(page.inner_text("body").splitlines())
@@ -217,7 +240,7 @@ def main() -> int:
                 if u in seen:
                     continue
                 seen.add(u)
-                d = grab(b, u, firm in RAW_ALWAYS, firm in EXPAND)
+                d = grab(b, u, firm in RAW_ALWAYS, firm in EXPAND, CLICK.get(firm, ()))
                 if PAUSE:
                     import time
                     time.sleep(PAUSE)

@@ -1,2 +1,2 @@
-# PROPSEARCH9 Stage 0 2026-12-09
-firm:tradeday firm:ftmofut firm:etf firm:legends2 firm:funderpro firm:ment firm:fundrr firm:4prop firm:precision firm:humble firm:tenacity firm:midgard firm:alphafunded firm:boxcar firm:elevate firm:livox firm:wildfunded firm:dayone firm:lmi pause:1
+# PROPSEARCH9 pass 2 2026-12-09
+firm:tradeday2 firm:tradedayeod firm:elevate2 firm:dayone2 firm:etf2 firm:ftmofut2 pause:1
