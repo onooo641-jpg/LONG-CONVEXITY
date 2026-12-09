@@ -2016,3 +2016,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   strict-certain +$166. No rule-page change since the 18:30 radar. Nothing else pending without Jx.
 - Check-in 2026-12-09 02:23 UTC (10:23 MYT): no new forward log since the 00:33 UTC run (8 Dec recorded above); no
   workflow runs since; today's radar (02:41 UTC schedule) not yet run. Nothing else pending without Jx.
+- 2026-12-09 (Jx pasted a search summary of FFN's bot rule): matches the register ("automated trading allowed at
+  FFN's discretion; no HFT or sim exploits"). New point checked: accounts bought from 22 Oct 2026 lose the winning
+  profits of a day's trades held ≤ 5 s when they are > 30% of that day's trades. W (1,874 trades 2016-26, 1-minute
+  data): 2.3% exit on the entry minute (true hold 0-60 s unknown), median hold 3 min; W trades about once a day, so such
+  a day is 100% short trades and only that day's win is withheld. Effect small (not re-priced); 5 accounts is within
+  FFN's 5-account limit. Bots remain discretionary (not a written yes for W).
