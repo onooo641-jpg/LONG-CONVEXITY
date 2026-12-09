@@ -1,0 +1,16 @@
+NEARMISS9: fixed near-miss cells, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr),
+repo commission $1.24/micro; N = largest account count with 2021-23 cash <= $15,000; cash = max over the 4 windows
+
+cell                                N   2010-15   2016-20   2021-23   2024-26  max cash  verdict
+E1 Elevate X Z $1,300               2    -1,799     2,599     4,725     8,341    13,758  FAIL
+E1 Elevate X Z $1,300 news-cut      2    -1,790     1,838     3,108    11,683    12,592  FAIL
+E2 Elevate X Z $900                 2    -1,691       249       594     5,019    11,327  FAIL
+E2 Elevate X Z $900 news-cut        2    -1,701      -797    -2,371     6,024    11,432  FAIL
+T1 TradeDay EOD Z $900              2    -1,963    -3,285        36     2,530    11,287  FAIL
+F1 FTMO Pro Session $900            3    -1,911    -1,862     3,026     5,444    10,640  FAIL
+
+2010-15 trades (on-time, first N accounts): E1 3085, E2 3085, T1 3085, F1 133
+  coin flip E1 (1 acct, 2021-23): real $2,695/yr, flips median $297 (60% > 0)
+  coin flip E2 (1 acct, 2021-23): real $599/yr, flips median $564 (64% > 0)
+  coin flip T1 (1 acct, 2021-23): real $317/yr, flips median $-97 (48% > 0)
+  coin flip F1 (1 acct, 2021-23): real $782/yr, flips median $-1,565 (16% > 0)

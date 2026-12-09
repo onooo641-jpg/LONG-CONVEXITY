@@ -69,3 +69,17 @@ Other rules:
   2010–15 → UNJUDGED" now applies to every cell, not only F1, so an empty window can never pass.
 - **Disclosure:** run 1 showed the 2016–26 columns and N for each cell, with no valid 2010–15 figure. The cells, N rule,
   windows and pass conditions are unchanged; run 1 is discarded.
+
+## Result (2026-12-09, `docs/jx_runs/nearmiss9_20261209.txt`, re-run identical)
+**FAIL, all four cells.** Each loses money in 2010–15, the period never used to pick them:
+- E1 Elevate Z $1,300 (N = 2): −$1,799/yr in 2010–15 (−$1,790 with the news bound).
+- E2 Elevate Z $900: −$1,691.
+- T1 TradeDay Z $900: −$1,963.
+- F1 FTMO Pro session $900 (N = 3, 133 trades): −$1,911.
+
+Context:
+- E1 is the strongest cell: positive in every window since 2016 (+$2.6K, +$4.7K, +$8.3K/yr), $13.8K cash on 2 accounts.
+  The news bound does not hurt it (2024–26 +$11.7K).
+- Z had no edge in 2010–15 at any firm (#869 also showed this), so this is a risk that every Z plan shares, not only
+  Elevate.
+- Coin flip on one account, 2021–23: E1 real $2,695 vs flip median $297 (60% > 0); F1 $782 vs −$1,565 (16%).
