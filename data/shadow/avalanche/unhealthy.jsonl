@@ -4570,3 +4570,11 @@
 {"block_seen": 102693901, "chain": "avalanche", "healed": true, "user": "0x276f55a95f8579d1ba13680167d1211bea5454da", "ver": 2, "wall": 1796847842.0885005}
 {"block_seen": 102693907, "chain": "avalanche", "healed": true, "user": "0x46b2e0e5bc105423c0ab96085280d57ed88ec655", "ver": 2, "wall": 1796847845.3661544}
 {"block_seen": 102695093, "chain": "avalanche", "healed": true, "user": "0x1e71fc8eefbbded89e48f4238df6de352b4a9bbf", "ver": 2, "wall": 1796848811.061385}
+{"block_seen": 102695324, "chain": "avalanche", "healed": true, "user": "0x6bb19408e2a2e82c8c218a5e6eb855a509132625", "ver": 2, "wall": 1796849020.4875593}
+{"block_seen": 102696025, "chain": "avalanche", "healed": true, "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6", "ver": 2, "wall": 1796849595.7573624}
+{"block_seen": 102696119, "chain": "avalanche", "detect_ms": 37940, "hf": 0.9997291482200636, "n_ready": 102696156, "sim": {"coll": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7", "debt": "0x5c49b268c9841aff1cc3b0a418ff5c3442ee3f3b", "ok": false, "reason": "no_quote", "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6"}, "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6", "ver": 2, "wall": 1796849710.5479796}
+{"block_seen": 102696166, "chain": "avalanche", "healed": true, "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6", "ver": 2, "wall": 1796849718.460355}
+{"block_seen": 102696445, "chain": "avalanche", "healed": true, "user": "0x4e41f1cb8c7a999141f6888ee923c572f4861713", "ver": 2, "wall": 1796849969.5417838}
+{"block_seen": 102696445, "chain": "avalanche", "healed": true, "user": "0x33c642e420ced82e64f81e6819ff6d57da054377", "ver": 2, "wall": 1796849969.541977}
+{"block_seen": 102696548, "chain": "avalanche", "healed": true, "user": "0xfd1b47bac96419d2d29face325794430474fe00e", "ver": 2, "wall": 1796850048.0101354}
+{"block_seen": 102696548, "chain": "avalanche", "healed": true, "user": "0x05ef6a08b9c2c15f23bb39fb7456a444898b369c", "ver": 2, "wall": 1796850048.0102901}
