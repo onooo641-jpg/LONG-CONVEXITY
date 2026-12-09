@@ -90,3 +90,9 @@ Model (`XFARules`):
   in Stages. Coin flip on 1 account as information. Information rows: list price $200; later payout cap $2,500.
 Command: `uv run python -m scripts.ps9_boxcar_20261209 | tee docs/jx_runs/ps9_boxcar_20261209.txt`. Re-run once,
 identical.
+
+### Addendum B result (2026-12-09, `docs/jx_runs/ps9_boxcar_20261209.txt`, re-run identical)
+**Boxcar FAIL.** 5 accounts: chosen W $900: 2021–23 +$2,277, 2024–26 −$9,071/yr, cash $32,215. Only Z $900 is positive
+in 2024–26 (+$1,730, cash $50K). Coin flip (1 account): median −$1,927 (6% > 0). List price $200: 2024–26 −$12,964;
+later $2,500 cap: unchanged (payouts never reach the cap). Reading (not measured separately): the floor is checked on
+open P&L, payouts need a $500 cycle with 40% consistency above a $2,100 buffer, and each account ends after 5 payouts.
