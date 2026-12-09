@@ -71,7 +71,8 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "coordination_other_people": ("ok", TTP + "835070", "Own strategy."),
         "hedging_cross_account_firm_user": ("risk", TTP + "836071",
             "Cross-account hedging prohibited; same NY-vs-friend question as Lucid (Q17 to TTP)."),
-        "account_caps": ("unknown", TTP + "836068", "Max Futures Prime accounts per person not stated (Q15)."),
+        "account_caps": ("modelled", TTP + "836071", "Unlimited Challenge purchases; max 5 active Earning accounts (2026-12-09). "
+            "Verdict 1 account (IP rule)."),
         "purchase_limits_availability": ("ok", TTP + "836068", "On sale continuously."),
         "fees_price_reset_activation": ("modelled", "thetradingpit.com/futures", "$99, reset $79, activation $0 (promo)."),
         "commission": ("risk", TTP + "836080", "Not published; robust up to $2.00/micro (#837 D). Q15. Third-party (Google AI summary Jx "
@@ -83,7 +84,8 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "payout_rules": ("modelled", TTP + "836079", "5 days >= $150 first, 50% of buffer, cap $2,000 (from 2 Dec), "
                          "every 7 days (#837 B/C)."),
         "scaling_plan_contract_caps": ("ok", TTP + "836071", "5/50; fewer contracts at lower balance (streams use <= 22)."),
-        "move_to_live_or_callup": ("unknown", TTP + "836068", "No live-transition rule found for Futures Prime."),
+        "move_to_live_or_callup": ("risk", TTP + "836071", "No live-transition or forced call-up rule in the Futures Prime rules, "
+            "rewards or how-it-works articles (2026-12-09); none modelled."),
         "activity_inactivity": ("modelled", TTP + "836071", "21 days hard breach (#848; bot alert)."),
         "trading_hours_flat": ("risk", TTP + "836071", "Force-close 14:55 CT; 'no overnight' wording vs ASIA stream (Q11)."),
         "news_rules": ("ok", TTP + "836071", "News trading allowed on Futures Prime."),
@@ -91,7 +93,7 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "copy_trading_limits": ("ok", "PROP_VERIFY", "Copying only across up to 5 own accounts; streams differ."),
         "device_ip_vps": ("risk", TTP + "835070",
             "'One Account Per IP / Network - accessing multiple accounts from the same IP address or network is not "
-            "allowed.' Literal reading blocks 5 accounts from Jx's PC. Must ask TTP (Q15)."),
+            "allowed.' Literal reading blocks 5 accounts from Jx's PC: verdict priced on 1 account (TTPREOPEN 2026-12-09)."),
         "stacking_gambling_rolling": ("ok", TTP + "836071", "Account rolling = all-in then minimal trades; fixed $900 risk."),
     },
     # ------------------------------------------------------------------ Topstep $3K Challenge, own streams (#853)
