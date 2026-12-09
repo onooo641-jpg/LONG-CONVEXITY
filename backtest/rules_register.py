@@ -746,3 +746,42 @@ REGISTER["FTMO Futures 50K Growth/Pro (Z, W or own streams)"] = {
     "stacking_gambling_rolling": ("ok", FTF + "forbidden-trading-practices/", "Drawdown as sole exit banned: streams use "
                                   "stops."),
 }
+
+# PROPSEARCH9 (2026-12-09): Livox Capital 50K one-phase evaluation (Spanish site, CME futures via Rithmic).
+# Official livoxcapital.com pages (render pass 3, data/public/prop7_render_livox2_wild2_tenacity2.json.gz).
+LVX = "livoxcapital.com/"
+REGISTER["Livox Capital 50K 1-phase (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", LVX + "faqs/", "'No hay países restringidos.'"),
+    "bots_own_strategy": ("ok", LVX + "faqs/", "'Los robots y sistemas automáticos están permitidos.'"),
+    "coordination_other_people": ("risk", LVX + "faqs/", "No statement on trading another person's decisions; Z is the "
+        "friend's algorithm (risk); W and the session streams are Jx's."),
+    "hedging_cross_account_firm_user": ("risk", LVX + "faqs/", "Not stated on the pages read: plan-level anti-hedge kept."),
+    "account_caps": ("modelled", LVX + "faqs/", "Up to 10 LIVE accounts at once; modelled 5."),
+    "purchase_limits_availability": ("ok", LVX + "faqs/", "Extra evaluations can be bought; no stated block."),
+    "fees_price_reset_activation": ("modelled", LVX + "producto/50-000-1-phase-challenge/", "$167 every 30 days until "
+        "passed or cancelled; activation $169; data $37 once per user (not modelled, <$10/yr); 50K reset price not shown "
+        "(20K reset $79.20 = 80% of $99): modelled $133.60, every reset paid (risk). Promo codes (LIVOX90/LIVOX70) ignored."),
+    "commission": ("risk", LVX, "Commission rate not read: repo default $1.24/micro."),
+    "eval_target_drawdown": ("modelled", LVX + "producto/50-000-1-phase-challenge/", "Target 6% = $3,000; max loss 5% = "
+        "$2,500, 'dinámico', may include open gains (FAQ): modelled trailing intraday on open P&L, no lock (conservative)."),
+    "eval_consistency_min_days_time_limit": ("modelled", LVX + "producto/50-000-1-phase-challenge/", "Best day <= 35% of "
+        "total; min 5 trading days; no time limit."),
+    "daily_loss_limit": ("modelled", LVX + "producto/50-000-1-phase-challenge/", "2.5% = $1,250 in both stages, modelled "
+        "as a hard limit (fail)."),
+    "funded_drawdown_lock": ("modelled", LVX + "producto/50-000-1-phase-challenge/", "Funded max loss 5% = $2,500 dynamic; "
+        "no lock stated: modelled trailing forever on open P&L (conservative)."),
+    "payout_rules": ("risk", LVX + "producto/50-000-1-phase-challenge/", "First 3 payouts $1,000 cap at 100%, then no cap "
+        "at 90%; 10 'días efectivos' (modelled as 10 profitable days per payout), consistency 35% per cycle, weekly. "
+        "Minimum buffer exists but amount not shown: modelled $2,500 (= max loss)."),
+    "scaling_plan_contract_caps": ("modelled", LVX + "faqs/", "50K: 7 minis / 70 micros in evaluation and funded."),
+    "move_to_live_or_callup": ("ok", LVX + "faqs/", "Funded is described as live capital; no forced move stated."),
+    "activity_inactivity": ("risk", LVX + "faqs/", "Activity rule per account not shown; streams trade most days."),
+    "trading_hours_flat": ("ok", LVX + "faqs/", "No overnight or weekend holds: streams are intraday."),
+    "news_rules": ("ok", LVX + "faqs/", "Trading allowed during macro events."),
+    "hold_time_microscalping_hft": ("ok", LVX + "faqs/", "No hold-time rule stated; streams hold minutes."),
+    "copy_trading_limits": ("risk", LVX + "faqs/", "'No está permitido copiar operaciones (Copy Trading)': one bot instance "
+        "per account via CrossTrade, no copier. Whether identical own bots on 5 accounts count as copying is not stated."),
+    "device_ip_vps": ("risk", LVX + "plataformas/", "Rithmic + ATAS; a 'conector' to the account is allowed; NinjaTrader/"
+        "CrossTrade via Rithmic not stated explicitly."),
+    "stacking_gambling_rolling": ("ok", LVX + "faqs/", "Not stated; streams use stops."),
+}

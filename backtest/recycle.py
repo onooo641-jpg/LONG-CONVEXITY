@@ -256,6 +256,9 @@ class XFARules:
     #: Total payouts (gross, before split) one funded account may make; the last one is cut to fit and the account then
     #: ends (Elevate X 50K: $10,000, then live review). None = no cap.
     max_paid_per_xfa: float | None = None
+    #: First payouts on their own terms: (n, cap, split). Livox: first 3 payouts at 100% capped $1,000, then
+    #: ``payout_cap`` / ``profit_split``. None = every payout uses ``payout_cap`` / ``profit_split``.
+    early_payouts: tuple | None = None
     gross_cap_cashout_split: float = 0.0
     #: Consistency measured over the funded account's whole history, not since the last payout (NextPropTrader "Daily
     #: Lucky Punch": best day <= ``consistency_target`` x total net profit since the account was created, payouts
@@ -629,11 +632,15 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
                              and account.after_payout is not None
                              and account.balance <= account.after_payout)
                     and (locked or policy is Policy.IMMEDIATE))
+        early = rules.early_payouts is not None and account.n_payouts < rules.early_payouts[0]
+        cap_now = rules.early_payouts[1] if early else rules.payout_cap
+        split_now = rules.early_payouts[2] if early else rules.profit_split
+
         def _amount():
             room = float("inf") if rules.max_paid_per_xfa is None else rules.max_paid_per_xfa - account.paid_total
             if rules.payout_buffer is not None:
-                return min(account.balance - rules.payout_buffer, rules.payout_cap, room)
-            return min(account.balance * rules.payout_share, rules.payout_cap, room)
+                return min(account.balance - rules.payout_buffer, cap_now, room)
+            return min(account.balance * rules.payout_share, cap_now, room)
         if eligible and (_amount() < rules.payout_min or _amount() <= 0):
             eligible = False
         if eligible:
@@ -649,7 +656,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             if rules.payout_locks_mll:
                 account.paid_out = True
             gross += amount
-            cash += amount * rules.profit_split
+            cash += amount * split_now
             if rules.refund_fee_on_first_payout and account.n_payouts == 0:
                 cash += rules.one_time_price or 0.0
             payouts += 1
@@ -660,7 +667,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             mark(exit_ts, "payout", at)
             account.n_payouts += 1
             cycle_payouts += 1
-            cycle_cash += amount * rules.profit_split
+            cycle_cash += amount * split_now
             callup = ((rules.max_payouts_per_cycle is not None and cycle_payouts >= rules.max_payouts_per_cycle)
                       or (rules.max_payout_usd_per_cycle is not None and cycle_cash >= rules.max_payout_usd_per_cycle))
             if callup:

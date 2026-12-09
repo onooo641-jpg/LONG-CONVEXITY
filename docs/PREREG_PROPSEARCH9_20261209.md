@@ -187,3 +187,26 @@ high-impact news (would cut or change trades open across releases).
 −$2,608 (1% > 0). Not chosen: Session $900 Pro +$3,026 / +$5,444 (2021–23 / 2024–26), cash $5,074, i.e. it would clear
 the bar figures, but picking it now would be selection on the holdout; Z $900 Pro 2024–26 +$6,303, cash $15,799.
 Pro at $1,300 collapses (hard $1,000 daily loss below the trade risk).
+
+### Stage 0 outcomes, render pass 3 (2026-12-09, official pages)
+
+| Firm | Outcome | Reason (quote) |
+|---|---|---|
+| WildFunded | KILL | help.wildfunded.com/prohibitions: "The use of AI, bots, and other automated trading mechanisms is strictly prohibited across all account types." |
+| Tenacity Trading | KILL | tenacitytrading.co/rules: weekly paid-entry tournament, prize pool = 80% of entry fees, only the top ~8.8% of entrants paid. Payoff depends on other entrants' results (no history, not backtestable) and a pooled-entry prize contest is gambling-like under Malaysian law (same exclusion as prediction markets). |
+| Livox Capital | Survives → Addendum F | livoxcapital.com/faqs: "Los robots y sistemas automáticos están permitidos." "No hay países restringidos." Copy trading banned (risk). |
+
+## Addendum F (2026-12-09, before any Livox figure): Livox Capital 50K one-phase
+
+- Rules: register entry "Livox Capital 50K 1-phase (Z, W or own streams)", 0 unknown, 7 risk.
+- Model (`XFARules`): target $3,000; loss limit $2,500 trailing intraday on open P&L in both stages, no lock
+  (`mll_locks_at=None`); hard daily loss $1,250; 70 micros; evaluation consistency 0.35, min 5 days; funded: 10 profitable
+  days AND best day ≤ 35% of profit since last payout, at most one payout per 7 days, buffer $2,500, first 3 payouts
+  capped $1,000 at 100% then uncapped at 90% (new mechanical engine field `early_payouts`); $167 every 30 days (billed
+  every day: conservative), every reset paid at $133.60, activation $169, no API fee.
+- Grid: Z / W / Session × $900 / $1,300; 5 accounts; every figure the worse of on-time and 1-min-late; CrossTrade $588/yr.
+- Choice by 2021–23 worse-of. PASS: 2024–26 ≥ $3,000/yr, 2021–23 ≥ $0, max cash ≤ $15,000. Coin flip on the chosen cell:
+  1 account, 2021–23, 200 runs, seed 1 (information).
+- Decision times: entries/exits are the streams' own (known at the bar); account buys, resets, payouts are decided from
+  the account's state at that trade's close; the cell is chosen on 2021–23 only.
+- Script `scripts/ps9_livox_20261209.py`, output `docs/jx_runs/ps9_livox_20261209.txt`, run twice.
