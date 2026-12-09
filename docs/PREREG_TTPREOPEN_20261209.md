@@ -29,3 +29,19 @@
 - Pass bar, scaled to the one account Jx is allowed: 2021–23 ≥ $0, 2024–26 ≥ $3,000/yr, cash ≤ $15K. Coin flip on
   1 account.
 - Script `scripts/ttp_reopen_20261209.py`, output `docs/jx_runs/ttp_reopen_20261209.txt`, run twice.
+
+## Stage 0, part 1 (render `prop7_render_ttp2.json.gz`, 2026-12-09)
+- **Breach basis: close-only, kept.** Article 836071: the drawdown "trails your end-of-day balance — based on closed
+  P&L, not intraday peaks" and "If your balance falls to the drawdown level, the account is breached".
+- **IP rule, still in force.** Article 835070 (updated 2026-10-02): "One Account Per IP / Network — accessing multiple
+  accounts from the same IP address or network is not allowed".
+  - The same article says "VPN usage is permitted, provided it isn't used to enable shared access or to mask
+    coordinated activity".
+  - Article 836071 allows copying "across up to 5 of your own Challenges or 5 of your own Earning accounts". That
+    clashes with the IP rule. The verdict uses the literal IP rule: **1 account**.
+- **Price, payouts, contracts.**
+  - 50K is $99, reset $79. The earlier "$129 activation" is now shown as $0.
+  - Payout: 5 days ≥ $150, every 7 days, cap $2,000, net rule.
+  - Contracts: 2 standard / 20 micros at the start, scaling by profit.
+  - Copying: "up to 5 of your own" accounts.
+- **Country list:** sits in the FAQ and has not been read yet. Render part 2 is `firm:ttp3`.

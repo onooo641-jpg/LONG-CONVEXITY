@@ -1,2 +1,2 @@
-# TTP re-open (Jx accepts the SC-alert / ISP-block risk) 2026-12-09
-firm:ttp2 pause:1
+# TTPREOPEN Stage 0 part 2: country list 2026-12-09
+firm:ttp3 pause:1
