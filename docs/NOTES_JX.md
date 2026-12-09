@@ -2096,3 +2096,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - Session streams: ES LONDON +$3,390, ES NY +$520, NQ LONDON +$486, ASIA +$138, NY no fill.
   - Far too few days to judge; it only confirms the bots fire. Done since 16:25: answered Jx on one-account Lucid
     budget (W ~$1.1K, Z ~$1.8K; worst $2.0K / $2.7K).
+- **2026-12-09 20:25 check-in:** no new prop data. forward_822 last logged 8 Dec; 9 Dec comes after the NY close. No radar or rule-page run since 16:25. FILLBAR is settled. Nothing new to run; open decisions are Jx's: Z or W for the first Lucid account, and the account count.
