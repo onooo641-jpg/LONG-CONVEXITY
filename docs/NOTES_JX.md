@@ -2097,3 +2097,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Far too few days to judge; it only confirms the bots fire. Done since 16:25: answered Jx on one-account Lucid
     budget (W ~$1.1K, Z ~$1.8K; worst $2.0K / $2.7K).
 - **2026-12-09 20:25 check-in:** no new prop data. forward_822 last logged 8 Dec; 9 Dec comes after the NY close. No radar or rule-page run since 16:25. FILLBAR is settled. Nothing new to run; open decisions are Jx's: Z or W for the first Lucid account, and the account count.
+- **2026-12-09 22:25 check-in:** no new prop data. forward_822 logs each day at about 00:30 UTC, so 9 Dec is due about 00:30 on 10 Dec. No radar or rule-page run since 16:25. FILLBAR is settled. Nothing to run; Jx still has to choose Z or W and the number of Lucid accounts.
