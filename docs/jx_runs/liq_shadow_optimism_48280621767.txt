@@ -1,0 +1,8 @@
+optimism: v2 start, head 160606823
+optimism: loaded 19399 cached positions
+optimism: recalibrated 906 cached positions
+optimism: positions ready: 19399 users, 5203 with debt
+optimism: reopened 26 recorded unhealthy episodes
+optimism: head 160606987 cycles 168 debtors 5203 cand 1228 last_cycle 1656 ms rpc ok/err 1146/None
+optimism: head 160607137 cycles 342 debtors 5203 cand 1228 last_cycle 1642 ms rpc ok/err 2237/None
+optimism: head 160607288 cycles 518 debtors 5203 cand 1229 last_cycle 1681 ms rpc ok/err 3346/None
