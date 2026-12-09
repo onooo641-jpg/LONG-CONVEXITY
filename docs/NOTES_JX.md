@@ -2014,3 +2014,5 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   −$5,065 (several targets hit on the fill bar, counted as losses under the pessimistic rule). Running total
   2026-11-30..12-08 (all variants summed, overlapping; information only): touch +$28,989, strict +$10,539,
   strict-certain +$166. No rule-page change since the 18:30 radar. Nothing else pending without Jx.
+- Check-in 2026-12-09 02:23 UTC (10:23 MYT): no new forward log since the 00:33 UTC run (8 Dec recorded above); no
+  workflow runs since; today's radar (02:41 UTC schedule) not yet run. Nothing else pending without Jx.
