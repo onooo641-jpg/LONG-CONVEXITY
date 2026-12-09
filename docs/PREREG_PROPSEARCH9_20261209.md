@@ -181,3 +181,9 @@ high-impact news (would cut or change trades open across releases).
 | Humble Futures, Legends Trading | not located | Domains belong to unrelated businesses; no official futures-firm site found. |
 | Precision Funding, Alpha Funded | not located | No page text on any guessed domain (no workaround). |
 | Livox Capital, WildFunded, Tenacity Trading | render pass 3 | CME futures firms; rules not on the first pages. |
+
+### Addendum E result (2026-12-09, `docs/jx_runs/ps9_ftmo_20261209.txt`, re-run identical)
+**FTMO Futures FAIL.** Chosen W $1,300 Growth: 2021–23 +$6,452, 2024–26 −$3,838/yr, cash $14,327. Coin flip median
+−$2,608 (1% > 0). Not chosen: Session $900 Pro +$3,026 / +$5,444 (2021–23 / 2024–26), cash $5,074, i.e. it would clear
+the bar figures, but picking it now would be selection on the holdout; Z $900 Pro 2024–26 +$6,303, cash $15,799.
+Pro at $1,300 collapses (hard $1,000 daily loss below the trade risk).
