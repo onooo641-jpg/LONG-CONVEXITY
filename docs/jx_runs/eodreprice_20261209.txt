@@ -1,0 +1,116 @@
+EODREPRICE: each firm's own script, unchanged except the loss limit is judged on closed balance
+(realtime_mll=False, realtime_eval=False), the Lucid reading. Script headers below are the originals.
+
+================ ps9_blusky_20261209 (closed-balance reading)
+BluSky Launch 50K ($59/30 days, $99 launch fee), priced as if bots are allowed; corrected engine, worse of
+on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), commission $1.88/micro (assumed);
+max cash over 2021-26 incl. fees. Verdict on 1 account (3-breach restriction); 3 accounts as information
+
+--- 1 account
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900             -1,260       624     1,294     6,068
+Z $1,300             -672       238     1,388     5,595
+W $900             -1,355       448      -730     2,848
+W $1,300           -1,034     1,309    -1,129     5,644
+Session $900       -1,375    -1,259    -1,234     3,773
+Session $1,300     -1,129    -1,151      -811     4,091
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $1,309, 2024-26 $-1,129, cash $5,644 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $1,924/yr, flips median $-524 (36% > 0)
+  information, no funded consistency: 2021-23 $770, 2024-26 $-591
+
+--- 3 accounts
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900             -2,603     3,049     5,058    15,402
+Z $1,300             -839     1,891     5,339    13,985
+W $900             -2,889     2,521    -1,014     6,432
+W $1,300           -1,925     5,102    -2,210    14,040
+Session $900       -2,671       419       797     3,733
+Session $1,300       -944      -320     2,676     5,830
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $5,102, 2024-26 $-2,210, cash $14,040 -> FAIL (information)
+
+
+================ ps9_elevate_20261209 (closed-balance reading)
+Elevate X Titan TrueEdge 50K (Standard: $28.60/month per account, $53 reset, $53 activation), algos allowed;
+corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), repo default commission $1.24/micro;
+$1,000 daily loss cap; 100% payouts above +$2,000, max $2,000 each, $10,000 per account; max cash over 2021-26 incl. fees. 5 accounts
+
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900              3,523     8,503    21,318    21,978
+Z $1,300           15,289    21,482    23,855    29,198
+W $900             -3,311    20,939      -219     9,728
+W $1,300           -1,971    21,667     4,898    12,653
+Session $900        2,562     5,280    11,895     4,372
+Session $1,300      4,498     2,629    10,552     9,996
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $21,667, 2024-26 $4,898, cash $12,653 -> PASS (verdict)
+  coin flip (1 acct, 2021-23): real $4,516/yr, flips median $-495 (37% > 0)
+  information, No Activation Fee plan: 2021-23 $21,357, 2024-26 $4,299
+
+================ ps9_ftmo_20261209 (closed-balance reading)
+FTMO Futures 50K Growth ($119/month, reset $109) / Pro ($139, $129, hard $1,000 daily loss), automation allowed;
+corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), repo default commission $1.24/micro;
+max cash over 2021-26 incl. fees. 3 accounts (Sim-Funded cap)
+
+strategy                   2016-20   2021-23   2024-26  max cash
+Z $900 Growth               -2,459     1,480    11,090    18,611
+Z $900 Pro                   3,492     7,889    18,448    13,477
+Z $1,300 Growth              5,476     3,106    13,331    18,087
+Z $1,300 Pro                -9,301   -34,655   -37,794   106,783
+W $900 Growth               -3,633     7,378       539     7,632
+W $900 Pro                  -3,898     9,723     1,550     8,841
+W $1,300 Growth             -2,116    15,168        94    14,502
+W $1,300 Pro               -10,551   -11,131   -18,663    53,371
+Session $900 Growth         -2,294     1,667     4,648     4,348
+Session $900 Pro            -3,250     3,788     6,040     4,642
+Session $1,300 Growth       -2,745      -452    -1,200     9,713
+Session $1,300 Pro         -12,456   -26,001   -31,179    88,093
+Choice by 2021-23 (worse-of): W $1,300 Growth: 2021-23 $15,168, 2024-26 $94, cash $14,502 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $6,249/yr, flips median $-1,518 (11% > 0)
+
+================ finotive_20261209 (closed-balance reading)
+Finotive 1-Step 50K at $179 list (priced as if commission, ownership checks and rolling review are fine),
+5 accounts, corrected engine, worse of on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user),
+commission $1.88/micro (assumed), DLL $1,250 per-trade cap; max cash over 2021-26 incl. fees
+
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900            -11,691    -9,450     8,579    50,626
+Z $1,300           -3,026    -8,281    16,483    51,561
+W $900            -10,129     2,103    -7,922    23,002
+W $1,300           -6,374    24,093    -1,039    23,173
+Session $900       -5,550    -5,576      -648    17,808
+Session $1,300     -4,696    -4,344     1,621    16,089
+
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $24,093, 2024-26 $-1,039, cash $23,173 -> FAIL
+  coin flip (1 acct, 2021-23): real $5,766/yr, flips median $-2,806 (3% > 0)
+  information, commission $1.24/micro: 2021-23 $30,777, 2024-26 $12,370
+  information, commission $2.50/micro: 2021-23 $22,404, 2024-26 $2,649
+  information, $107 promo price: 2021-23 $28,943, 2024-26 $4,741
+
+================ traderslaunch_20261209 (closed-balance reading)
+Traders Launch Futures standard 80% (priced as if bots are allowed), 5 accounts, corrected engine, worse of
+on-time and 1 min late; net $/yr after FX, commission $1.74/micro, Quantower $840/yr per user (assumed);
+max cash over 2021-26 incl. fees
+
+strategy    size    risk   2016-20   2021-23   2024-26  max cash
+Z           100K    $300   -16,892   -10,928    -7,888    37,100
+Z           100K    $500   -19,026   -19,985   -14,679    59,912
+Z           200K    $500   -29,233   -20,063   -22,534    64,920
+Z           200K    $900   -29,007   -25,725   -12,997    84,228
+Z           300K    $900   -61,314   -40,272   -29,991   133,854
+Z           300K  $1,300   -60,095   -52,448   -39,159   160,738
+W           100K    $300   -15,144    -8,795   -10,407    29,401
+W           100K    $500   -15,884    -5,835   -14,338    40,508
+W           200K    $500   -26,543   -16,299   -18,301    51,706
+W           200K    $900   -28,997   -13,762   -20,419    57,692
+W           300K    $900   -54,728   -30,811   -36,880   104,201
+W           300K  $1,300   -58,320   -31,274   -39,034   110,287
+Session     100K    $300   -11,292   -19,403   -18,054    58,166
+Session     100K    $500   -11,563   -18,827   -16,343    56,440
+Session     200K    $500   -21,463   -35,647   -33,506   106,867
+Session     200K    $900   -19,777   -32,927   -30,505    98,711
+Session     300K    $900   -40,342   -70,771   -66,376   212,166
+Session     300K  $1,300   -39,235   -67,533   -63,040   202,458
+
+Choice by 2021-23 (worse-of): W 100K $500: 2021-23 $-5,835, 2024-26 $-14,338, cash $40,508 -> FAIL
+  coin flip (1 acct, 2021-23): real $-998/yr, flips median $-2,695 (0% > 0)
+  information, without the 7-day rule (keep-alive trades): 2021-23 $-5,039, 2024-26 $-12,233
+

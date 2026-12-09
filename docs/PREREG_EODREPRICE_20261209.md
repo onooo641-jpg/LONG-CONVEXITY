@@ -79,3 +79,23 @@
   - Trade The Pool: stocks only.
   - NexGen: merged and not selling.
   - Legends: not located.
+
+## Result: five firms (2026-12-09, `docs/jx_runs/eodreprice_20261209.txt`, re-run identical)
+| Firm | Chosen cell (close-only reading) | 2021-23 | 2024-26 | Cash | Verdict |
+|---|---|---|---|---|---|
+| BluSky (1 acct) | W $1,300 | 1,309 | −1,129 | 5,644 | FAIL |
+| Elevate X (5) | W $1,300 | 21,667 | 4,898 | 12,653 | passes the bar on this reading, then **FAIL on the breach check** (below) |
+| FTMO Futures (3) | W $1,300 Growth | 15,168 | 94 | 14,502 | FAIL |
+| Finotive (5) | W $1,300 | 24,093 | −1,039 | 23,173 | FAIL |
+| Traders Launch (5) | W 100K $500 | −5,835 | −14,338 | 40,508 | FAIL |
+
+- **Elevate breach check (as pre-registered):**
+  - Elevate's page only says open *profits* do not raise the limit ("recalculates its trailing loss threshold after
+    a winning trade closes").
+  - Its own trader platform (capture `trader.fundedbyelevate.com`) has the breach message "Current Equity of {0} is
+    less than Max Drawdown Equity Level of {1}", so the breach is judged on equity, i.e. open P&L.
+  - That is the live reading, already priced in PROPSEARCH9 → **FAIL**.
+  - Information: on the close-only reading, Session $900 makes $11,895/yr 2024-26 on $4,372 cash, and Z $1,300 makes
+    $23,855 on $29,198.
+- **Conclusion:** none of the five becomes Lucid-like. Four fail even on the Lucid reading. Elevate's platform judges
+  the breach on equity.
