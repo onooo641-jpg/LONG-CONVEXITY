@@ -1,2 +1,2 @@
-# PROPSEARCH9 directories 2026-12-09
-firm:dirfpf firm:dirpfc firm:dirwhich firm:dirtrack firm:dirdamn firm:dirmemo firm:diralgo firm:dirpfm
+# PROPSEARCH9 Stage 0 2026-12-09
+firm:tradeday firm:ftmofut firm:etf firm:legends2 firm:funderpro firm:ment firm:fundrr firm:4prop firm:precision firm:humble firm:tenacity firm:midgard firm:alphafunded firm:boxcar firm:elevate firm:livox firm:wildfunded firm:dayone firm:lmi pause:1

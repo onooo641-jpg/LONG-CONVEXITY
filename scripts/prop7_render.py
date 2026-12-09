@@ -131,6 +131,27 @@ FIRMS = {
     "dirmemo": (["https://prop-memo.com/en/articles/futures-prop-firms-ea-allowed-2026"], ("prop-memo.com/en/articles/futures",)),
     "diralgo": (["https://algoproven.com/best-prop-firms-for-algo-trading"], ("algoproven.com/best",)),
     "dirpfm": (["https://propfirmmatch.com/futures"], ("propfirmmatch.com/futures",)),
+    # PROPSEARCH9 Stage 0 (2026-12-09): re-opened firms and futures firms new to the repo (domain guesses + directory
+    # pages that link the official site)
+    "tradeday": (['https://www.tradeday.com/', 'https://www.tradeday.com/faq', 'https://www.tradeday.com/rules', 'https://help.tradeday.com/', 'https://www.tradeday.com/evaluations'], ('tradeday',)),
+    "ftmofut": (['https://ftmo.com/en/futures/', 'https://ftmo.com/en/futures/faq/', 'https://ftmo.com/en/futures/faq/ftr-which-instruments-can-i-trade-and-what-strategies-am-i-allowed-to-use/'], ('ftmo.com/en/futures',)),
+    "etf": (['https://elitetraderfunding.com/', 'https://help.elitetraderfunding.com/', 'https://elitetraderfunding.com/faq'], ('elitetraderfunding',)),
+    "legends2": (['https://legendstrading.com/', 'https://www.legendstrading.com/', 'https://help.legendstrading.com/', 'https://legendstrading.com/faq'], ('legendstrading',)),
+    "funderpro": (['https://funderpro.com/futures/', 'https://funderpro.com/', 'https://traderssecondbrain.com/prop-firm/funderpro-futures'], ('funderpro',)),
+    "ment": (['https://mentfunding.com/', 'https://www.mentfunding.com/', 'https://propfirmmatch.com/futures/prop-firms/ment-funding'], ('mentfunding', 'ment-funding')),
+    "fundrr": (['https://tradefundrr.com/', 'https://www.tradefundrr.com/', 'https://propfirmmap.com/blog/tradefundrr-review'], ('tradefundrr',)),
+    "4prop": (['https://4proptrader.com/', 'https://www.4proptrader.com/'], ('4proptrader',)),
+    "precision": (['https://precisionfunding.com/', 'https://www.precisionfunding.io/', 'https://precisionfundingfutures.com/'], ('precisionfunding',)),
+    "humble": (['https://humblefutures.com/', 'https://www.humblefutures.com/'], ('humblefutures',)),
+    "tenacity": (['https://nexusfi.com/d/prop-firms/tenacity-trading/', 'https://tenacitytrading.com/', 'https://www.tenacitytrading.io/'], ('tenacity',)),
+    "midgard": (['https://thegodfunded.com/en/firms/midgardtrading/', 'https://midgardtrading.com/', 'https://www.midgardtrading.com/'], ('midgard',)),
+    "alphafunded": (['https://alphafunded.com/', 'https://www.alphafunded.io/', 'https://alphafunded.co/'], ('alphafunded',)),
+    "boxcar": (['https://thegodfunded.com/en/firms/boxcartrading/', 'https://boxcartrading.com/', 'https://www.boxcartrading.com/'], ('boxcar',)),
+    "elevate": (['https://fundedbyelevate.com/', 'https://elevatexfutures.com/', 'https://www.elevatex.com/'], ('elevate',)),
+    "livox": (['https://livoxcapital.com/', 'https://www.livoxcapital.com/'], ('livox',)),
+    "wildfunded": (['https://wildfunded.com/', 'https://www.wildfunded.com/'], ('wildfunded',)),
+    "dayone": (['https://dayonefunded.com/', 'https://www.dayonefunded.com/'], ('dayonefunded',)),
+    "lmi": (['https://lmitrade.com/', 'https://www.lmitrade.com/', 'https://libertymarketinvestment.com/'], ('lmitrade', 'libertymarket')),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
