@@ -2009,3 +2009,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - Check-in 2026-12-08 22:23 UTC (06:23 MYT 9 Dec): forward-822 scheduled 22:41 UTC had not run by 22:55 (GitHub
   schedule delay; last log 08:17 UTC); no new workflow runs or rule-page changes since 20:23. Nothing else pending
   without Jx (FFN/W and DayTraders/Z decisions open).
+- Check-in 2026-12-09 00:23 UTC (08:23 MYT): forward-822 schedule was hours late again, so it was dispatched by hand
+  (run succeeded). 8 Dec: 31 rows, sent = generator on every row; touch +$5,307, strict +$5,307, strict-certain
+  −$5,065 (several targets hit on the fill bar, counted as losses under the pessimistic rule). Running total
+  2026-11-30..12-08 (all variants summed, overlapping; information only): touch +$28,989, strict +$10,539,
+  strict-certain +$166. No rule-page change since the 18:30 radar. Nothing else pending without Jx.
