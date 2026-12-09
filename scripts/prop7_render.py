@@ -121,6 +121,16 @@ FIRMS = {
     "propshopexp2": (["https://propshoptrader.com/help?market=Futures"], ("propshoptrader.com/help",)),
     "propshopjs": (["https://propshoptrader.com/assets/help-CPObCmij.js", "https://propshoptrader.com/assets/blocks-BEC53CMQ.js"],
                    ("propshoptrader.com/help",)),
+    # PROPSEARCH9 (2026-12-09): directory pages, to find futures firms not yet in the repo (names only; rules are read
+    # from each firm's own pages afterwards)
+    "dirfpf": (["https://fundedprogramfinder.com/futures-prop-firms-list/"], ("fundedprogramfinder.com/futures",)),
+    "dirpfc": (["https://propfirm.compare/new-prop-firms", "https://propfirm.compare/futures"], ("propfirm.compare/new",)),
+    "dirwhich": (["https://whichprop.co/"], ("whichprop.co/firm",)),
+    "dirtrack": (["https://track360.io/blog/prop-trading-firms-directory-2026"], ("track360.io/blog/prop-trading-firms-dir",)),
+    "dirdamn": (["https://damnpropfirms.com/futures-prop-firms/"], ("damnpropfirms.com/futures",)),
+    "dirmemo": (["https://prop-memo.com/en/articles/futures-prop-firms-ea-allowed-2026"], ("prop-memo.com/en/articles/futures",)),
+    "diralgo": (["https://algoproven.com/best-prop-firms-for-algo-trading"], ("algoproven.com/best",)),
+    "dirpfm": (["https://propfirmmatch.com/futures"], ("propfirmmatch.com/futures",)),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}

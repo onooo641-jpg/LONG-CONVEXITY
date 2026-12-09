@@ -1,2 +1,2 @@
-# PROPSEARCH8 pass 7 2026-12-08T16:14:18Z
-firm:propshopexp2 pause:1
+# PROPSEARCH9 directories 2026-12-09
+firm:dirfpf firm:dirpfc firm:dirwhich firm:dirtrack firm:dirdamn firm:dirmemo firm:diralgo firm:dirpfm
