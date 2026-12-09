@@ -199,3 +199,11 @@ addendum with pricing, before it is run.
     breach level is checked in real time. If your equity goes at or below it at any moment, the account is breached."
 - **Imperial Trader Funding: not assessed.** All three site URLs timed out after 60 s and the help subdomain does not
   resolve. No official rules could be read, so it is not priced (rules gate). It is not counted as a pass or a kill.
+- **Imperial (D2, 2026-12-09).** Jx pasted third-party claims:
+  - EAs and bots are allowed on at least one plan.
+  - Elite 1-step uses an EOD trailing drawdown ($3,500 on 50K) with no DLL.
+  - Foundation 2-step is static with a DLL.
+  - Instant uses a 5% EOD trailing drawdown.
+
+  The official help centre is on `imperialtraderfunding.zendesk.com`; it is rendered now (`firm:imperial2`). Stage 0
+  uses the four criteria, judged on the official pages only.
