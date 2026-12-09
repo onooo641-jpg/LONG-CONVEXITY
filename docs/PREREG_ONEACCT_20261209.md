@@ -26,3 +26,17 @@
 
 **Output.** `scripts/oneacct_20261209.py`, written to `docs/jx_runs/oneacct_20261209.txt`. Run twice and check the
 two outputs are identical.
+
+## Result (`docs/jx_runs/oneacct_20261209.txt`)
+
+| Firm | Cell | 2021–23 | 2024–26 | Cash | ROI |
+|---|---|---|---|---|---|
+| Lucid | W $1,300 | $6,280 | $4,339 | $1,442 | 301% |
+| FTMO Pro | Session $900 | $3,973 | $4,553 | $2,399 | 190% |
+| Topstep | Session $1,300 | $4,847 | $3,846 | $2,960 | 130% |
+| TTP | Session $1,300 (from TTPREOPEN) | $3,218 | $2,786 | $3,423 | 81% |
+| TTP | Z $1,300 (from TTPREOPEN) | $1,875 | $3,291 | $5,135 | 64% |
+| Elevate X | Z $1,300 | $2,068 | $3,877 | $7,551 | 51% |
+| DayTraders $99 | Z $900 | $368 | $1,073 | $6,957 | 15% |
+
+These are information only; each firm's pass or fail is unchanged.

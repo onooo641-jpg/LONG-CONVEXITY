@@ -1,0 +1,9 @@
+ONEACCT (ff): one account per firm, worse of on-time/late, cash = max over 2021-23 and 2024-26
+  firm            cell               2021-23   2024-26      cash     ROI
+  Lucid           W $1,300             6,280     4,339     1,442    301%
+  Topstep         Session $1,300       4,847     3,846     2,960    130%
+  DayTraders $99  Z $900                 368     1,073     6,957     15%
+ONEACCT (nm): one account per firm, worse of on-time/late, cash = max over 2021-23 and 2024-26
+  firm            cell               2021-23   2024-26      cash     ROI
+  Elevate X       Z $1,300             2,068     3,877     7,551     51%
+  FTMO Pro        Session $900         3,973     4,553     2,399    190%
