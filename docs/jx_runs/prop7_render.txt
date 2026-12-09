@@ -1,16 +1,10 @@
-ty2 https://help.tradersyard.com/en/articles/18852724-futures-eod-trailing-maximum-drawdown: 200, text 2890
-ty2 https://help.tradersyard.com/en/articles/18852730-futures-trading-rules-prohibited-practices: 200, text 4831
-ty2 https://help.tradersyard.com/en/articles/18852734-futures-commissions-fees-trading-costs: 200, text 1767
-ty2 https://help.tradersyard.com/en/articles/18852735-futures-funded-account-reward-eligibility: 200, text 3497
-ty2 https://help.tradersyard.com/en/articles/18852736-futures-payout-withdrawal-reward-split: 200, text 3833
-ty2 https://help.tradersyard.com/en/articles/18852739-futures-reward-caps: 200, text 2519
-ty2 https://help.tradersyard.com/en/articles/18852740-reward-frequency-review-cooldown: 200, text 2542
-ty2 https://help.tradersyard.com/en/articles/18852784-futures-faqs: 200, text 1893
-ty2 https://help.tradersyard.com/en/articles/18852770-live-account-rules-rewards: 200, text 3575
-ty2 https://help.tradersyard.com/en/articles/16188350-accounts-plans-platform: 200, text 781
-ty2 https://help.tradersyard.com/en/articles/16188437-trading-rules-risk-management: 200, text 655
-ty2 https://help.tradersyard.com/en/articles/16414108-country-restrictions-for-tradersyard-challenges: 200, text 1274
-the5ers2 https://the5ers.com/futures-faqs/: 200, text 5710
-the5ers2 https://the5ers.com/futures-faqs/?cat=day-trading: 200, text 5710
-the5ers2 https://the5ers.com/futures-faqs/?cat=faqs: 200, text 5710
-wrote prop7_render_ty2_the5ers2.json.gz: 15 pages
+ttp2 https://thetradingpit.com/futures: 200, text 7040
+ttp2 https://support.thetradingpit.com/en/: 200, text 3753
+ttp2 https://support.thetradingpit.com/en/articles/836071: 200, text 16179
+ttp2 https://support.thetradingpit.com/en/articles/836068: 200, text 5468
+ttp2 https://support.thetradingpit.com/en/articles/836079: 200, text 4909
+ttp2 https://support.thetradingpit.com/en/articles/836080: 200, text 8747
+ttp2 https://support.thetradingpit.com/en/articles/835070: 200, text 4454
+ttp2 https://thetradingpit.com/terms-and-conditions: 404, text 4112
+ttp2 https://thetradingpit.com/restricted-countries: 404, text 4112
+wrote prop7_render_ttp2.json.gz: 9 pages
