@@ -20,3 +20,8 @@ others" clause no longer bites. FIRMFIT only allowed the session streams at Tops
 - **Records:**
   - `uv run python -m scripts.topstepz_20261209 | tee docs/jx_runs/topstepz_20261209.txt`, re-run identical;
   - ledger row TSZ, CANDIDATES row, NOTES_JX line.
+
+## Result (2026-12-09, `docs/jx_runs/topstepz_20261209.txt`, re-run identical)
+**FAIL on cash.** Chosen Z $900: 2021–23 +$2,087/yr, 2024–26 +$5,928/yr, cash $24,140. Z $1,300: 2024–26 +$11,679/yr,
+cash $23,929. 2010–15 (information): −$2,937 / −$2,628. Coin flip: real $1,258 vs median $894 (68% > 0). A first run
+crashed before any output (pricing pool forked before the books existed); fixed, no figure seen.

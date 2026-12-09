@@ -1,0 +1,8 @@
+TOPSTEPZ: Z on 5 Topstep 50K (Consistency path), corrected engine, worse of on-time and 1 min late;
+net $/yr after FX and Topstep API ($174/yr); max cash over 2021-26. 2010-15 = information
+
+strategy       2010-15   2016-20   2021-23   2024-26  max cash
+Z $900          -2,937       159     2,087     5,928    24,140
+Z $1,300        -2,628      -671     1,269    11,679    23,929
+Choice by 2021-23 (worse-of): Z $900: 2021-23 $2,087, 2024-26 $5,928, cash $24,140 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $1,258/yr, flips median $894 (68% > 0)
