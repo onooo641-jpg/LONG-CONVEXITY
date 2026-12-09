@@ -42,3 +42,40 @@
 ## Records
 - `uv run python -m scripts.eodreprice_20261209 | tee docs/jx_runs/eodreprice_20261209.txt`, re-run identical.
 - Ledger row EOD-RP, CANDIDATES row, NOTES_JX line.
+
+## Addendum A (pushed before its run): Goat Funded Futures EOD 50K, priced as if allowed
+- **Source:** Goat's own help centre (captures `own_goatfut__d2df389d__3731d6b3.txt` EOD Challenge, `__48081c77.txt` Drawdown).
+- **Drawdown:** EOD trailing $2,000. Locks at the starting balance in both phases. Goat's own example: "equity dips to
+  $49,200 intraday but you close at $50,800. No breach, because the floor is based on your end of day balance".
+  This is the Lucid mechanic and is modelled close-only. One other help line says "drawdown calculations include
+  unrealized P&L", so a live-check variant is shown as information.
+- **Evaluation and limits:**
+  - target $3,000, 50% evaluation consistency, no time limit, no minimum days;
+  - 50 micros;
+  - funded soft daily loss limit $1,250.
+- **Payouts:**
+  - every 7 winning days of at least $100;
+  - 30% consistency per payout period;
+  - each request is at most 50% of profit, minimum $500;
+  - caps $1,500 / $2,000 / $2,500 / $2,750 (modelled $1,500 then $2,000: conservative);
+  - requests twice a month (modelled as 15 days);
+  - 80% split.
+- **Costs and caps:**
+  - activation $0; max 5 funded;
+  - price "from $69": modelled $69, with evaluation resets at the same price;
+  - $138 shown as information;
+  - CrossTrade $588/yr; commission $1.88/micro assumed.
+- **Risk points, priced as allowed:**
+  - Malaysia: two directories list it as restricted, and Goat's own list was not readable;
+  - Z is someone else's code (the help centre allows "your own automated strategies");
+  - NinjaTrader is "not available in some countries";
+  - funded news 2-minute buffer, not modelled;
+  - VPS banned (Jx's own PC).
+- **Method:** FIRMFIT cells (Z, W, Session × $900/$1,300). Choice on 2021–23 in the close-only $69 variant; same pass bar.
+  `uv run python -m scripts.goat_eod_20261209 | tee docs/jx_runs/goat_eod_20261209.txt`, re-run identical.
+- **Other firms settled at Stage 0 (official or directory pages):**
+  - BrightFunded: not Lucid-like. Official: "The breach check still runs all day on your live equity".
+  - E8 Futures: bots "No" (PropFirmMatch).
+  - Trade The Pool: stocks only.
+  - NexGen: merged and not selling.
+  - Legends: not located.
