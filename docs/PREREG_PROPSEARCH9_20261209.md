@@ -62,3 +62,10 @@ Sim Funded floor level, activity figure, news sizing). Model (`XFARules`):
   breaches routinely). 3 accounts reported as information. Cells, worse-of, choice and PASS bar as above.
 Command: `uv run python -m scripts.ps9_blusky_20261209 | tee docs/jx_runs/ps9_blusky_20261209.txt`. Re-run once,
 identical. Information row: no funded consistency at all (upper bound for "34% only in the Buffer").
+
+### Addendum A result (2026-12-09, `docs/jx_runs/ps9_blusky_20261209.txt`, re-run identical)
+**BluSky FAIL.** 1 account (verdict): chosen W $1,300: 2021–23 −$10, 2024–26 −$1,493/yr; every cell negative in
+2024–26 except Z $900 (+$168). 3 accounts (information): chosen W $1,300 2024–26 −$3,302, cash $17,124; best 2024–26
+Z $900 +$1,679 (cash $17.6K). Coin flip (1 account): flips median −$1,611 (14% > 0). Without funded consistency
+(upper bound): chosen cell 2024–26 −$972. Reading (not measured separately): the $3,000 buffer must be rebuilt after
+every bust and only profit above it is paid, and the $59 monthly fee runs while each evaluation is retried.

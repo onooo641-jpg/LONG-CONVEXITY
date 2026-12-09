@@ -1,0 +1,26 @@
+BluSky Launch 50K ($59/30 days, $99 launch fee), priced as if bots are allowed; corrected engine, worse of
+on-time and 1 min late; net $/yr after FX, CrossTrade ($588/yr per user), commission $1.88/micro (assumed);
+max cash over 2021-26 incl. fees. Verdict on 1 account (3-breach restriction); 3 accounts as information
+
+--- 1 account
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900             -1,913    -1,393       168     6,803
+Z $1,300           -1,655    -1,977    -1,813     8,623
+W $900             -1,322      -590    -1,669     4,934
+W $1,300           -1,702       -10    -1,493     6,672
+Session $900       -1,395    -1,247    -1,734     4,897
+Session $1,300     -1,169    -1,494      -980     4,623
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $-10, 2024-26 $-1,493, cash $6,672 -> FAIL (verdict)
+  coin flip (1 acct, 2021-23): real $586/yr, flips median $-1,611 (14% > 0)
+  information, no funded consistency: 2021-23 $-203, 2024-26 $-972
+
+--- 3 accounts
+strategy          2016-20   2021-23   2024-26  max cash
+Z $900             -4,562    -3,003     1,679    17,607
+Z $1,300           -3,789    -4,756    -4,262    22,881
+W $900             -2,790      -594    -3,832    11,844
+W $1,300           -3,931     1,145    -3,302    17,124
+Session $900       -2,629      -918    -1,109     6,240
+Session $1,300     -2,106    -1,100      -317     7,081
+Choice by 2021-23 (worse-of): W $1,300: 2021-23 $1,145, 2024-26 $-3,302, cash $17,124 -> FAIL (information)
+
