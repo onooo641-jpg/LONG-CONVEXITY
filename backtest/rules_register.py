@@ -534,3 +534,41 @@ REGISTER["FFN Standard MAX 50K (Z, W or own streams)"] = {
     "device_ip_vps": ("risk", FFN, "No device/IP article in the stored set."),
     "stacking_gambling_rolling": ("risk", FFN + "6-3", "No rolling clause found; risk manager may contact on rule-breaking style."),
 }
+
+# PROPSEARCH9 (2026-12-09): BluSky Launch 50K, re-opened (PROPSEARCH5 killed it on the 3-breach clause, which is an
+# economic rule priced here). Official help centre help.blusky.pro, stored data/public/prop7_render*blusky*.json.gz.
+BLU = "help.blusky.pro/en/articles/"
+REGISTER["BluSky Launch 50K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", BLU + "12434004", "Country list (FCM/broker) does not name Malaysia (PROPSEARCH5)."),
+    "bots_own_strategy": ("risk", BLU + "12069208", "No explicit bot permission; conduct policy bans automated software used "
+                          "to unfairly influence outcomes. whichprop (third-party, 2026-12-07): 'No ban on bots'."),
+    "coordination_other_people": ("risk", BLU + "12069208", "Copying other traders banned; Z/W are the friend's code (friend "
+                                  "not trading, Jx 2026-12-07)."),
+    "hedging_cross_account_firm_user": ("modelled", BLU + "12433943", "Long in one own account and short in another banned "
+                                        "(CME 534): anti-hedge across own accounts; plan-level filter needed."),
+    "account_caps": ("modelled", BLU + "12433943", "Evaluations unlimited; 3 Sim Funded at a time."),
+    "purchase_limits_availability": ("modelled", "bluskytrading.com", "Launch 50K $59 per 30 days (list); Welcome26 50% off "
+                                     "first Launch (not used)."),
+    "fees_price_reset_activation": ("modelled", BLU + "16300846", "$59/30 days during evaluation only; renewal on a failed "
+        "account includes a free reset; reset $49; $99 launch fee when passed (modelled as activation)."),
+    "commission": ("risk", BLU + "16300846", "Commission not read: priced at $1.88/micro (conservative)."),
+    "eval_target_drawdown": ("modelled", BLU + "16300846", "$3,000 target; $2,000 trailing (EOD), no lock stated; breach "
+                             "checked on open P&L (conservative)."),
+    "eval_consistency_min_days_time_limit": ("modelled", BLU + "14462222", "55% consistency in evaluation; no time limit."),
+    "daily_loss_limit": ("ok", BLU + "16300846", "None in Launch evaluation or Buffer."),
+    "funded_drawdown_lock": ("risk", BLU + "12434458", "Buffer Zone: $2,000 trailing, static once the +$3,000 buffer is "
+        "built; Sim Funded floor level not stated: modelled as $2,000 below the $53,000 start (locks at +$1,000)."),
+    "payout_rules": ("modelled", BLU + "12292284", "Withdraw above $53,000 (buffer not withdrawable), min $250, $250 new "
+        "profit between requests, cap $3,000/week, 90%; 34% consistency in the Buffer (applied to every cycle: conservative)."),
+    "scaling_plan_contract_caps": ("modelled", BLU + "12434458", "5 minis / 50 micros in evaluation and Sim Funded."),
+    "move_to_live_or_callup": ("modelled", BLU + "17297032", "$10,000 total profit per account -> Brokerage Review: go live "
+        "($0 start, Bonus Vault) or $1,000 buyout. Modelled as the account ending at ~$9,000 cash (buyout ignored)."),
+    "activity_inactivity": ("risk", BLU + "17297032", "'Account activity requirements' mentioned, figure not stated."),
+    "trading_hours_flat": ("ok", BLU + "16300846", "Intraday streams; no overnight holds."),
+    "news_rules": ("risk", BLU + "11760172", "Brokers may cut size around news (margin); no news ban found."),
+    "hold_time_microscalping_hft": ("ok", BLU + "12069208", "Latency/glitch exploitation banned; streams hold minutes."),
+    "copy_trading_limits": ("ok", BLU + "12433943", "Trade copier allowed on every plan."),
+    "device_ip_vps": ("ok", BLU + "12433943", "Household traders on different machines; one trader here."),
+    "stacking_gambling_rolling": ("modelled", BLU + "17297032", "3+ funded breaches -> may be restricted to ONE Sim Funded "
+        "account; 'creating accounts to immediately close them' may block new evaluations. Verdict priced on 1 account."),
+}

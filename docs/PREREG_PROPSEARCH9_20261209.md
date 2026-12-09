@@ -47,3 +47,18 @@ click every trade, which is his decision, not a modelling question.
 
 Each priced firm gets its own script `scripts/ps9_<firm>_20261209.py`, output `docs/jx_runs/ps9_<firm>_20261209.txt`,
 re-run identical, ledger + CANDIDATES rows.
+
+## Addendum A (2026-12-09, before any BluSky figure): BluSky Launch 50K
+Rules gate: "BluSky Launch 50K (Z, W or own streams)": 0 unknown, 6 risk (bots implicit, friend's code, commission,
+Sim Funded floor level, activity figure, news sizing). Model (`XFARules`):
+- Evaluation: $3,000 target, $2,000 trailing (no lock, open P&L checked), 55% consistency, 50 micros; $59 per 30 days
+  while in evaluation, free reset on renewal, reset $49; $99 launch fee on passing (activation).
+- Buffer + Sim Funded as one funded phase: $2,000 trailing that locks at +$1,000 once the balance reaches +$3,000;
+  withdraw only above +$3,000; first payout at +$3,250, then +$250 new profit; min $250; cap $3,000 per 7 days; 90%;
+  34% best-day consistency on every cycle (conservative: the real rule is Buffer only). Account ends after $9,000 cash
+  (the $10,000 Brokerage Review; buyout ignored) and a new evaluation is bought.
+- Costs: $1.88/micro commission (assumed); CrossTrade $588/yr per user.
+- **Verdict on 1 account** (the firm may restrict a trader to one Sim Funded account after 3 funded breaches; recycling
+  breaches routinely). 3 accounts reported as information. Cells, worse-of, choice and PASS bar as above.
+Command: `uv run python -m scripts.ps9_blusky_20261209 | tee docs/jx_runs/ps9_blusky_20261209.txt`. Re-run once,
+identical. Information row: 34% consistency only on the first payout cycle.
