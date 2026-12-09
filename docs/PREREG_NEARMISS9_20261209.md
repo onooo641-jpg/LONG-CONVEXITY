@@ -60,3 +60,12 @@ Other rules:
 - Command: `uv run python -m scripts.nearmiss9_20261209 | tee docs/jx_runs/nearmiss9_20261209.txt`.
 - Re-run once and confirm identical output.
 - Rows: FIGURES_LEDGER NM9, CANDIDATES NM9, a NOTES_JX line.
+
+## Addendum A (mechanical, after a broken run 1, before any valid 2010–15 figure)
+- **What broke:** run 1 had 0 Z trades in 2010–15. Removing the `C875._bars` cut was not enough, because
+  `own_portfolio_822._filled` also drops trades before its `LO` = 2016-01-01. So run 1's 2010–15 column was $0 for
+  every Z cell, and its "PASS" rows passed condition 1 with no data.
+- **Fix:** the script sets `M.LO = "2010-06-07"`. `LO` is used only by `_filled`. The guard "fewer than 100 trades in
+  2010–15 → UNJUDGED" now applies to every cell, not only F1, so an empty window can never pass.
+- **Disclosure:** run 1 showed the 2016–26 columns and N for each cell, with no valid 2010–15 figure. The cells, N rule,
+  windows and pass conditions are unchanged; run 1 is discarded.

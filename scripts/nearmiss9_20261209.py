@@ -18,6 +18,7 @@ from scripts.radar_price import flip
 
 P877, C892, C875, M, PF = FF.P877, FF.C892, FF.C875, FF.M, FF.PF
 C875._bars = lambda: D.load("1m")          # prereg: all years 2010-06..2026-10 (the 2015-12 cut removed)
+M.LO = "2010-06-07"                         # addendum A: M._filled also cut trades before 2016
 M.WIN["EARLY"] = ("2010-06-07", "2016-01-01")
 WINS = ("EARLY", "SEARCH", "VALIDATE", "HOLDOUT")
 FEES_YR = 12 * 49.0
@@ -124,7 +125,7 @@ def main() -> int:
             cash = max(R[(c, lt, w, n, cut)][1] for lt in (False, True) for w in ("EARLY", "VALIDATE", "HOLDOUT"))
             rest = v["VALIDATE"] >= 0 and v["HOLDOUT"] >= 3000 and cash <= 15000
             verdict = "PASS" if rest and v["EARLY"] >= 0 else "FAIL"
-            if c == "F1" and early_trades[c] < 100:     # prereg: too few 2010-15 trades to judge
+            if early_trades[c] < 100:     # prereg (F1) + addendum A (all cells): too few 2010-15 trades to judge
                 verdict = "UNJUDGED" if rest else "FAIL"
             label = f"{c} {firm} {strat} ${risk:,}" + (" news-cut" if cut else "")
             print(f"{label:<34}{n:>3}" + "".join(f"{v[w]:>10,.0f}" for w in WINS) + f"{cash:>10,.0f}  {verdict}")
