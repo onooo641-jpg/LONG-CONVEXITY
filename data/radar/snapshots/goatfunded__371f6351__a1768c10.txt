@@ -33,7 +33,7 @@ FAQ
 Log In Get Funded
 Log In Get Funded
 Privacy Policy
-Welcome to Goat Funded Trader, a trade name of Wishes Tower International Limited (76428795) (the “Company,” “we,” “us,” or “our”). We have created this privacy notice to explain our data collection and processing practices. By using our Services, you acknowledge and agree to our policies and procedures regarding personal information. If you have any questions or concerns, feel free to reach out to us at support@goatfundedtrader.com . If you do not agree with our policies, please refrain from using our Services.
+Welcome to Goat Funded Trader, a trade name of Wishes Tower International Limited (76428795) (the “Company,” “we,” “us,” or “our”). We have created this privacy notice to explain our data collection and processing practices. By using our Services, you acknowledge and agree to our policies and procedures regarding personal information. If you have any questions or concerns, feel free to reach out to us at [email protected] . If you do not agree with our policies, please refrain from using our Services.
 What Information Do We Collect?
 Personal information is gathered from you through voluntary means when you register on our Services, show interest in learning about us or our products/services, take part in activities on the Services, or contact us.
 The personal information we collect is based on your interactions with us and the Services, the choices you make, and the products/features you use. This can include:
@@ -76,7 +76,7 @@ To protect your rights
 To serve our legitimate business interests, including protecting the Company against fraud
 For Users in the EU or UK
 Under GDPR and UK GDPR, we process your information based on:
-Consent : You can revoke consent at any time by contacting support@goatfundedtrader.com .
+Consent : You can revoke consent at any time by contacting [email protected] .
 Legitimate Interest : When necessary for our business interests and when they do not override your rights.
 Legal Obligation : To comply with law enforcement, legal rights, or evidence in legal proceedings.
 Vital Interests : To safeguard your vital interests or those of others.
@@ -95,7 +95,7 @@ We retain personal information as long as necessary or legally required. If dele
 How Do We Keep Your Information Safe?
 We take technical and organizational measures to secure personal information. However, no online system is completely secure. Users must also take precautions to protect their data.
 Do We Collect Information from Minors?
-No, we do not intentionally collect information from individuals under 18. If we discover such information, we will delete it. Contact us at support@goatfundedtrader.com for concerns.
+No, we do not intentionally collect information from individuals under 18. If we discover such information, we will delete it. Contact us at [email protected] for concerns.
 What Are Your Privacy Rights?
 Depending on your location, you may have rights such as:
 Accessing and copying your personal information.
@@ -103,17 +103,17 @@ Requesting corrections or deletion.
 Limiting processing or requesting data portability.
 Objecting to data processing.
 How Can You Review, Update, Or Delete Your Data?
-To review, update, or delete your data, email us at support@goatfundedtrader.com .
+To review, update, or delete your data, email us at [email protected] .
 Do California Residents Have Specific Privacy Rights?
 Yes, California residents have additional rights, including:
 The right to request deletion of data.
 The right to know what personal information is collected and shared.
 The right to non-discrimination for exercising privacy rights.
-To exercise these rights, contact us at support@goatfundedtrader.com .
+To exercise these rights, contact us at [email protected] .
 Do We Make Updates to This Notice?
 Yes, we may update this privacy notice. Updates will be indicated by a revised date and will take effect immediately upon posting.
 How Can You Contact Us?
-For questions, email us at support@goatfundedtrader.com .
+For questions, email us at [email protected] .
 Effective Date: 05/06/2023
 ‍
 Link to home
@@ -155,7 +155,8 @@ Disclaimer:
 Goat Funded Trader, a trade name of Wishes Tower International Limited, a company registered in Hong Kong (Company Number 76428795), with registered office at Room 2007, 20/F, Futura Plaza, 111-113 How Ming Street, Kwun Tong, Hong Kong, publish and distribute content that should be regarded as general information only. None of the information provided by the Company or contained herein is intended as investment advice, an offer or solicitation of an offer to buy or sell securities, or a recommendation, endorsement, or sponsorship of any security, company, or fund. The information contained on the Company's websites is provided for informational purposes only and is not intended to be relied upon for making investment decisions. Any use of the information contained on the Company's websites is at your own risk, and the Company assumes no responsibility or liability for any use or misuse of such information. All purchase fees paid to the Company are strictly for participation in evaluation challenges, educational assessments, and access to the simulated trading platform. Purchase fees do not constitute a trading deposit, investment capital, or a guarantee of receiving an account or compensation. Nothing contained herein constitutes a solicitation or an offer to buy or sell futures, options, or forex. Please note that past performance is not necessarily indicative of future results, and any investment involves risks, including the possibility of total loss of the invested amount. You should always seek professional advice before making any investment decisions. The Company is not a financial broker, financial advisor, or financial representative, and does not accept client deposits.
 Goat Funded Trader does not offer or provide trading or investment recommendations, and any trading or investment decisions you make are entirely your responsibility and at your own risk. The results of these services are directly related to each individual's professional skill level and their capacity to follow the program guidelines and objectives detailed for each service.
 Disclosure on Hypothetical Performance: The accounts utilized for our services are demo accounts. Hypothetical performance results come with inherent limitations, among which include the fact that they do not reflect actual trading. No claim is made that any account will achieve or is likely to achieve profits or losses comparable to those discussed; in reality, actual results can significantly differ from those predicted by hypothetical performance. Hypothetical performance often benefits from hindsight, does not account for financial risk, and cannot consider the financial risk in actual trading. For instance, the capacity to endure losses or to stick to a trading plan despite losses are crucial factors that can negatively impact real trading results. Many other market factors or aspects of implementing a specific trading program not accounted for in hypothetical performance preparation can also adversely affect actual trading results.
-Goat Funded LTD - Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, PO Box 838, Castries, Saint Lucia, with company number 2025-00240 - , provides the simulated trading services advertised on www.goatfundedtrader.com. For more information on simulated trading services provided by Goat Funded please contact support@goatfundedtrader.com . Metatrader 5 "MT5" services and information on this site are not intended for U.S. citizens/residents and should not be used in jurisdictions where such use would violate applicable laws or regulations.
+Goat Funded LTD - Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, PO Box 838, Castries, Saint Lucia, with company number 2025-00240 - , provides the simulated trading services advertised on www.goatfundedtrader.com. For more information on simulated trading services provided by Goat Funded please contact [email protected] . Metatrader 5 "MT5" services and information on this site are not intended for U.S. citizens/residents and should not be used in jurisdictions where such use would violate applicable laws or regulations.
+Our Services are not available to Hong Kong residents or to persons accessing the Services from Hong Kong, including through Hong Kong IP addresses.
 Funded Account Disclaimer
 Refund Policy
 Complaints Policy

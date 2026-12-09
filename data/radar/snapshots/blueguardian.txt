@@ -191,8 +191,9 @@ Whether positions can be held open overnight. Overnight Holding
 Yes
 Instant 100K
 Bundle & Save BEST VALUE The more you add, the more you save 1
-1 2 3
-Add 2 more to unlock the bundle Save $937.60
+1 2 3 MAX
+Saving $290.73 Max $937.60
+Unlock Max Savings
 Total 1 x Instant 100K
 $726.83 $436.10
 You save $290.73

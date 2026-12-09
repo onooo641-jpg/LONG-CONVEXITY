@@ -25,7 +25,7 @@ Getting Started
 Topstep Holiday Trading Hours
 Topstep Holiday Trading Hours
 Holidays bring shortened or closed markets. Know before you trade.
-Updated over 2 weeks ago
+Updated today
 Table of contents
 Overview
 Holidays bring shortened or closed markets. All account types must close positions 15 minutes before any early close. Positions still open at the cutoff are auto-liquidated. Topstep emails details before each holiday.
@@ -81,14 +81,14 @@ Thu Nov 26, 2026
 11:45 CT
 17:00 CT Thu Nov 26
 Day After Thanksgiving
-Fri Nov 27, 2026
+Fri a 27, 2026
 SIM: 12:00 CT
 Live: 11:25 CT
 17:00 CT Sun Nov 29
 Christmas Eve
 Thu Dec 24, 2026
 12:00 CT
-—
+17:00 CT Sun Dec 27
 Christmas Day
 Fri Dec 25, 2026
 Markets closed
@@ -126,7 +126,7 @@ Key Takeaway: Before trading around a holiday, always confirm whether your accou
 Related Articles
 Am I Eligible to Trade with Topstep?
 When and What Products Can I Trade?
-Consistency at Topstep
+TopstepX™ — Commissions and Fees
 Staying Outside the 2% Price Limit Zone
 Topstep Payout Policy
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

@@ -30,7 +30,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Daily Loss Limit Spark Daily Loss Limit
 The most you can lose in one trading day on a Spark account
-Updated today
+Updated yesterday
 Copy for LLM
 Spark accounts have a Daily Loss Limit (DLL): the most you can lose in one trading day. It's separate from the max loss.
 Size

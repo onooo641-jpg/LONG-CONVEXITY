@@ -925,6 +925,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-08T14:30:00+00:00",
+"title": "Treasury Sec Bessent Speaks",
+"country": "USD",
+"impact": "Medium"
+},
+{
 "time_utc": "2026-12-08T18:01:00+00:00",
 "title": "10-y Bond Auction",
 "country": "USD",

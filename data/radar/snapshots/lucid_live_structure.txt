@@ -10,7 +10,7 @@ New Live Structure
 New Live Structure
 LucidLive: Lucid's live account program. Earn a live account after Payout 5, receive daily payouts, EOD drawdown, no daily loss limit, plus a repeatable monthly Live Bonus up to $4,500. Full rules inside.
 Written by Joel
-October 14, 2026
+Updated today
 Table of contents
 Being Evaluated for Live
 Lucid's risk team continuously monitors trader performance to determine when a trader is ready to transition to live futures trading.
@@ -59,11 +59,12 @@ The MLL increases as the account balance grows, up to a defined point.
 Once a trader generates live profits equal to their starting live drawdown, the Max Loss Limit locks at $100 and no longer moves.
 If a trader requests a live payout before generating profits over the live drawdown, the Max Loss Limit locks to $100.
 Repeatable Live Bonus
-A trader may be eligible to earn a repeatable bonus, based on their Live performance. The Live Bonus is subject to a 90/10 profit split.
+A trader may be eligible to earn a repeatable bonus based on their Live performance. The Live Bonus is subject to a 90/10 profit split.
 To earn the Live Bonus, a trader must meet 2 objectives:
 Generate Live Profits above the starting balance, equal to the Profit target outlined below.
 Complete 20 trading days
-A trading day is defined as 1+ trade taken, generating +$1/-$1 P&L net of fees at the end of the trading session. We strongly encourage legitimate trading activity, and exploitation of this bonus system, via "contract flipping" or similar, may lead to further review.
+All trading days should constitute as legitimate trading activity.
+Exploitation of this bonus system, by intentionally "contract flipping" for a significant number of days, may lead to further review and forfeiture of the bonus.
 ​
 The Live Bonus Profit Target calculation is not negatively impacted by taking payouts.
 Funded Account Size
@@ -90,7 +91,7 @@ Example
 A trader is moved live with five $50,000 funded accounts:
 Each account starts with $0 balance and $2,000 EOD drawdown
 The trader earns the Live Profit Target in each account
-The trader completes 20 trading days with a net PnL of +$1/-$1, net of fees
+The trader completes 20 legitimate trading days
 Lucid releases a $2,000 Live Bonus, per account, as a payout to the trader
 Trader receives a $9,000 bonus payout in total, after the 90/10 profit split
 The repeatable bonus may be earned on all accounts moved live, after completion of 20 trading days.

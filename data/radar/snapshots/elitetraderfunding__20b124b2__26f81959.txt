@@ -22,7 +22,7 @@ Rewards Reward Withdrawal Options
 48-Hour Reward Guarantee
 KYC Policy and Registering as a Business
 How Do Rewards Work?
-Rise Sign-up Procedure
+Rise Sign Up: Create Your Rise Account for Payouts
 Reward Audit FAQ
 Add-ons Add-on: Double Down Deal (3D)
 Add-on: PriceSlash
@@ -42,14 +42,14 @@ How to determine max unrealized gains?
 Tradovate's Group Trading
 Determining Drawdown on Tradovate
 Tradovate Connection Guide
-TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+TradingView Fix TradingView Session Restore Failed (Tradovate)
 How to generate a HAR file to troubleshoot TradingView
 How to Sign Out of Your Tradovate Account on TradingView
-How to paper trade on TradingView
+How to Paper Trade on TradingView: 3 Steps
 Order types and when to use them
 What to do when TradingView add-on stops working
 TradingView - Selecting the Right Contract to Trade
-Connect Tradovate to TradingView Guide
+How to Connect Tradovate to TradingView
 Rithmic Rithmic Data Feed Pricing Update
 Error 1001. InstallUtilLib.dll: Unknown error.
 Rithmic not available during weekends
@@ -232,7 +232,7 @@ Rewards Reward Withdrawal Options
 48-Hour Reward Guarantee
 KYC Policy and Registering as a Business
 How Do Rewards Work?
-Rise Sign-up Procedure
+Rise Sign Up: Create Your Rise Account for Payouts
 Reward Audit FAQ
 Add-ons Add-on: Double Down Deal (3D)
 Add-on: PriceSlash
@@ -252,14 +252,14 @@ How to determine max unrealized gains?
 Tradovate's Group Trading
 Determining Drawdown on Tradovate
 Tradovate Connection Guide
-TradingView TradingView/Tradovate Login Sessions: The issues, the explanation, and the fix.
+TradingView Fix TradingView Session Restore Failed (Tradovate)
 How to generate a HAR file to troubleshoot TradingView
 How to Sign Out of Your Tradovate Account on TradingView
-How to paper trade on TradingView
+How to Paper Trade on TradingView: 3 Steps
 Order types and when to use them
 What to do when TradingView add-on stops working
 TradingView - Selecting the Right Contract to Trade
-Connect Tradovate to TradingView Guide
+How to Connect Tradovate to TradingView
 Rithmic Rithmic Data Feed Pricing Update
 Error 1001. InstallUtilLib.dll: Unknown error.
 Rithmic not available during weekends

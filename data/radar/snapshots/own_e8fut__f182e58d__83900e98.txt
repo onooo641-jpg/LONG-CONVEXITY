@@ -7,7 +7,7 @@ Payouts
 Everything about Payouts (When, How, How fast..)
 Everything about Payouts (When, How, How fast..)
 What are the payout methods? How fast can you receive them? This is the article
-Updated over 2 weeks ago
+Updated today
 Table of contents
 When?
 Payouts can be requested only in the SimFi™ Performance stage. Generally, there is no fixed schedule, no unnecessary waiting , with our programs, you can request daily or anytime, as long as all on-demand requirements, such as Best day, are fulfilled.
@@ -29,8 +29,7 @@ We don’t charge any commissions or fees for payouts, but the processor of the 
 How?
 Payouts can be requested within the SimFi performance stage directly from the dashboard, as you can see below.
 ​
-Once you are eligible for a payout, the request payout button will light up. If you are unable to click on it, it is most likely due to not fulfilling all your requirements. For such an unfinished objective, you will see the status as "pending" in the Payout overview within your dashboard.
-​
+Once you are eligible for a payout, the Request Payout button will light up. If you are unable to click on it, it is most likely due to not fulfilling all your requirements. For such an unfinished objective, you will see the status as "pending" in the Payout overview within your dashboard.
 Please note that the minimum payout that you can request with every product type is $100.
 ​
 Amounts are taken from your payout %. Meaning, with 80% payout, you need to request at least $125.
@@ -74,7 +73,8 @@ E8 One - Yes, in specific situations, it is better to leave a buffer in the acco
 E8 Pro - Thanks to the built-in payout mechanism on these accounts, there is no need to leave a buffer, and you can always request as much as the account allows you.
 ​
 ​ Note: Daily Drawdown or Daily Pause is never affected by payout requests. Once the payout is requested, those limits are calculated from your new balance.
-​
+Do I need to close open positions before I request a payout?
+​Yes, make sure that all positions are closed before you request payouts; otherwise, you won't be able to request a payout, or your positions and account can be negatively affected.
 ​
 ​
 ​

@@ -22,6 +22,29 @@ All results occurred solely within a simulated environment and are not indicativ
 Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of what any other participant may expect. They are not a guarantee of future results, payout eligibility, or trading success. No compensation has been provided in connection with the testimonials presented herein.
 For additional program terms, eligibility, jurisdictional limitations, media disclaimers, program integrity rules, intellectual property terms, and full program performance information, see our Disclaimer and Terms .
 MyFunded Perpetuals is offered by Funding Perpetuals Holdings, Inc., a company separate from MyFunded Futures, LLC. MyFunded Futures' track record and performance history do not apply to MyFunded Perpetuals or its products.
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cancellation
+California Privacy Policy
+Job Applicant Privacy Policy
+Cookie Preferences
+About us
+Why Us
+Community
+Careers
+Testimonials
+How it works
+Learn How It Works
+More
+NinjaTrader Prop
+Hyperprop
+Fintevo
+Blogs
+FAQ
+© 2023- 2026    MyFundedFutures. All rights reserved.
+Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
 PRO Built for traders ready for uncapped potential.
 Up to $100,000 per payout cycle. No daily loss limit. No consistency rule once funded. A defined transition to live capital after three consecutive payouts. The Pro plan is for traders who've outgrown the limits that other "pro" tiers quietly leave in place.
 Start Pro Evaluation See full rules
@@ -77,17 +100,17 @@ Built for traders who treat this like a job.
 $50K–$150K sizes. Up to $100,000 in potential payouts. A real path to live capital.
 Start Pro Evaluation
 OTHER PLANS Other ways to get funded.
-Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU No DLL. No consistency rule. No ceiling.
+No DLL. No consistency rule. No ceiling.
 Real Recent Payouts
 Pro Payout auto-approved
-387 ms
-$5,118.88
+421 ms
+$1,000.00
 Payout auto-approved
-337 ms
-$4,630.88
+349 ms
+$825.60
 Payout auto-approved
-296 ms
-$6,190.88
+334 ms
+$2,656.40
 Sample only. Not all payouts shown. Updates every 4 hours.
 Max payout $100K
 DLL or consistency in funded None
@@ -210,25 +233,3 @@ BUILDER
 Easiest entry. Real path to live.
 $50K plan, one-day pass, structured 5-payout ladder to a live brokerage seat.
 View Builder
-Legal
-Disclaimer
-Privacy Policy
-Terms
-Cancellation
-California Privacy Policy
-Job Applicant Privacy Policy
-Cookie Preferences
-About us
-Why Us
-Community
-Careers
-Testimonials
-How it works
-Learn How It Works
-More
-NinjaTrader Prop
-Hyperprop
-Fintevo
-Blogs
-FAQ
-© 2023- 2026    MyFundedFutures. All rights reserved.

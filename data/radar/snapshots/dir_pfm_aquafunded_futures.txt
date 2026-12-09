@@ -57,7 +57,7 @@ Leave a Review
 Buy
 Aq
 AquaFunded Futures
-5391
+5392
 CEO
 Lewis Morton (COO)
 Country
@@ -72,7 +72,7 @@ Part of
 AquaFunded ( 2 years )
 Aq
 AquaFunded Futures
-5391
+5392
 Dubai (UAE)
 Set as Favorite
 CEO
@@ -119,7 +119,7 @@ AquaFunded Futures
 40% off all accounts
 Code
 MATCH
-Overview Challenges 16
+Overview Challenges 24
 Reviews 88
 Offers 1
 Announcements 4
@@ -158,20 +158,7 @@ Crypto
 Bonds
 Agricultural Products
 Leverage
-Standard
-$50K Account: Up to 4 Minis or 40 Micros
-$100K Account: Up to 8 Minis or 80 Micros
-$150K Account: Up to 12 Minis or 120 Micros
-Instant
-$25K Account: Up to 1 Minis or 10 Micros
-$50K Account: Up to 4 Minis or 40 Micros
-$100K Account: Up to 8 Minis or 80 Micros
-$150K Account: Up to 12 Minis or 120 Micros
-Flex DLL and Flex No DLL
-$50K Account: Up to 4 Minis or 40 Micros
-$100K Account: Up to 8 Minis or 80 Micros
-$150K Account: Up to 12 Minis or 120 Micros
-Daily
+$25K Account: Up to 2 Minis or 20 Micros
 $50K Account: Up to 4 Minis or 40 Micros
 $100K Account: Up to 8 Minis or 80 Micros
 $150K Account: Up to 12 Minis or 120 Micros
@@ -179,14 +166,12 @@ Learn More About AquaFunded Futures Leverage
 Commissions
 https://intercom.help/aquafutures-help-center/en/articles/15863773-what-are-the-commissions-for-each-trade
 Consistency Rules
-Standard:
-No single trading day may account for 40% or more of the total profits (Funded)
-Instant:
-Your largest profitable day must not exceed 20% of your total profits for the cycle. (Funded)
 Flex DLL and Flex No DLL:
-No single trading day may account for 50% or more of the total profits (Evaluation)
-Daily:
-No single trading day may account for 40% or more of the total profits (Evaluation)
+No single trading day may account for 40%/50% or more of the total profits (Evaluation) - can be configured during checkout
+Daily EOD and Daily Intraday:
+No single trading day may account for 30%/40% or more of the total profits (Evaluation) - can be configured during checkout
+Bolt:
+No single trading day may account for 35% or more of the total profits (Funded)
 Firm Rules
 News Trading
 Allowed for all evaluations and funded accounts
@@ -221,82 +206,74 @@ AquaFunded Futures - Instant - Instant 100K $460.20
 $767.00
 AquaFunded Futures - Instant - Instant 50K $294.00
 $490.00
-AquaFunded Futures - Standard Evaluation - 1-Step 150K $239.40
-$399.00
-AquaFunded Futures - Standard Evaluation - 1-Step 100K $180.00
-$300.00
-AquaFunded Futures - Standard Evaluation - 1-Step 50K $96.00
-$160.00
-AquaFunded Futures - Daily - 1-Step 150K $160.20
-$267.00
-AquaFunded Futures - Daily - 1-Step 100K $103.80
-$173.00
-AquaFunded Futures - Daily - 1-Step 50K $67.80
-$113.00
+AquaFunded Futures - Daily Intraday - 1-Step 150K $124.20
+$207.00
+AquaFunded Futures - Daily Intraday - 1-Step 100K $87.60
+$146.00
+AquaFunded Futures - Daily Intraday - 1-Step 50K $50.40
+$84.00
+AquaFunded Futures - Daily EOD - 1-Step 150K $161.40
+$269.00
+AquaFunded Futures - Daily EOD - 1-Step 100K $109.80
+$183.00
+AquaFunded Futures - Daily EOD - 1-Step 50K $69.00
+$115.00
 Payout Policy
 Profit Split
 All accounts pay out at a 90% profit split
 Minimum Withdrawal:
-$500
-Standard Accounts
-Profit Target:
-$50K Account: $2,100
-$100K Account: $3,600
-$150K Account: $5,100
-Max Reward per Request
-$50K Account: Payout 1: $2000, Payout 2+: $2500
-$100K Account: Payout 1: $2500, Payout 2+: $3000
-$150K Account: Payout 1: $3500, Payout 2+: $4000
+Minimum Withdrawal for Flex, Daily, Bolt accounts : $500
+Minimum Withdrawal for Instant accounts : 1% of the starting balance
 Instant Accounts
-Profit Target:
-$25K Account: Payout 1: $1500, Payout 2+: $1000
-$50K Account: Payout 1: $3000, Payout 2+: $2500
-$100K Account: Payout 1: $6000, Payout 2+: $4000
-$150K Account: Payout 1: $9000, Payout 2+: $6000
+Profit Buffer:
+3% of initial account balance, above this level withdrawals can be made
+Minimum withdrawal amount: 1% of initial account balance
 Max Reward per Request
-$50K: $1000
-$50K: $2000
-$100K: $2500
-$150K: $3000
+$25K Account: Payout 1: $750, Payout 2+: $1000
+$50K Account: Payout 1: $1500, Payout 2+: $2000
+$100K Account: Payout 1: $3000, Payout 2+: $3000
+$150K Account: Payout 1: $4500, Payout 2+: $4500
 Flex DLL Accounts
-5 Winning Days with profit of minimum:
-$50K: $200
-$100K: $250
-$150K: $300
-Net profit required for payouts 2-5:
-$50K: $1000
-$100K: $1250
-$150K: $1500
+5 Winning Days with profit of minimum 0.5% of the starting balance
 Max Reward per Request
+$25K: 50% of profits up to $1000
 $50K: 50% of profits up to $2000
 $100K: 50% of profits up to $2500
 $150K: 50% of profits up to $3000
 Flex No DLL Accounts
-5 Winning Days with profit of minimum:
-$50K: $200
-$100K: $250
-$150K: $300
-Net profit required for payouts 2-5:
-$50K: $1000
-$100K: $1250
-$150K: $1500
+7 Winning Days with profit of minimum 0.5% of the starting balance
 Max Reward per Request
-$50K: 50% of profits up to $1000
-$100K: 50% of profits up to $1500
-$150K: 50% of profits up to $2000
+$25K: 50% of profits up to $1000
+$50K: 50% of profits up to $2000
+$100K: 50% of profits up to $2500
+$150K: 50% of profits up to $3000
 Daily Accounts:
-Profit Target:
+Profit Buffer:
+$25K Account: $1,100
 $50K Account: $2,100
-$100K Account: $3,600
-$150K Account: $5,100
+$100K Account: $3,100
+$150K Account: $4,600
 Net Profit required each cycle:
-$50K Account: $550
+$25K Account: $250
+$50K Account: $500
 $100K Account: $1000
 $150K Account: $1500
 Max Reward per Request
-$50K Account: $1,100
-$100K Account: $2,200
-$150K Account: $3,300
+$25K Account: $600
+$50K Account: $1,250
+$100K Account: $1,750
+$150K Account: $2,500
+Bolt Accounts:
+Profit Buffer:
+$25K Account: $1,100
+$50K Account: $2,100
+$100K Account: $3,600
+$150K Account: $5,100
+Max Reward per Request
+$25K Account: Payout 1: $1000, Payout 2+: $1000
+$50K Account: Payout 1: $2500, Payout 2+: $3000
+$100K Account: Payout 1: $3000, Payout 2+: $3500
+$150K Account: Payout 1: $4000, Payout 2+: $4500
 Restricted Countries
 Afghanistan
 Albania

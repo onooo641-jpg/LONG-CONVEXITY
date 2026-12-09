@@ -92,6 +92,7 @@ ETF Editorial Team
 What Is Static Drawdown? Prop Firm Guide (2026)
 Static drawdown never trails your profits, unlike trailing drawdown. See which futures prop firms offer it and how the fixed loss limit works.
 If you have spent any time comparing prop firms, you have probably hit the same wall every futures trader hits: the drawdown rule. Most firms use a trailing drawdown that follows your account higher as you make money, which means a single good day can quietly raise the floor you are not allowed to fall below. Static drawdown works differently. It sets one fixed dollar amount and leaves it there for the entire evaluation.
+Ready to trade a static drawdown account? See the Static Drawdown evaluation for sizes, rules, and pricing.
 This guide explains exactly what a static drawdown prop firm is, how static drawdown compares to trailing drawdown, which firms offer it, and how Elite Trader Funding's static accounts are structured in 2026.
 Elite Trader Funding is a futures prop firm that has paid out more than $13 million to traders . We offer both trailing and static drawdown evaluations, so the comparisons below come from running both models in production, not from theory.
 What Is Static Drawdown?

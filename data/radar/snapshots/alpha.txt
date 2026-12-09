@@ -1,5 +1,5 @@
 Futures Prop Firm With One-Step Evaluations | Alpha Futures
-ALPHA40 40% off Zero · ALPHA50 50% off Advanced, Standard & Direct 50% off the rest
+OPS 002 Alpha Daily is open: daily performance fee requests Alpha Daily is open · DAILY $230.30 one-time $230.30
 Home
 About
 How It Works
@@ -80,465 +80,57 @@ Your Maximum Loss Limit stays intact from the date of your withdrawal, so you ke
 ‍
 Lightning Fast Performance Fees
 Hit your performance milestone and request your performance fee. Approved requests are paid in five business days or less. No 30 day waits. No friction.
-Pricing
-Choose the Futures Evaluation That Fits Your Strategy
-Zero
-Standard
-Direct
-Advanced
-25K Zero Eval
-$89 /month
-Minimum Trading Days
+Checkout
+Set Up Your Account
 1
-Profit Target
-$1,500
-Max Position Size
-1 mini / 10 micros
-Max Drawdown
-$1,000
-Resets
-$79
-Daily Loss Guard
-$500
-Consistency Rule
-None
-Remove Daily Loss Guard
-Eval & Qualified
-+$20
-View Qualified Rules
-Get Started
-25K Zero Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-1 mini / 10 micros
-Max Drawdown
-$1,000
-Resets
-$399
-Daily Loss Guard
-$500
-Consistency Rule
-40%
-Max Payout
-$1,000
-Remove Daily Loss Guard
-Eval & Qualified
-+$20
-View Evaluation Rules
-Get Started
-50K Zero Eval
-$169 /month
-Minimum Trading Days
-1
-Profit Target
-$3,000
-Max Position Size
-3 minis / 30 micros
-Max Drawdown
-$2,000
-Resets
-$149
-Daily Loss Guard
-$1,000
-Consistency Rule
-None
-Remove Daily Loss Guard
-Eval & Qualified
-+$40
-View Qualified Rules
-Get Started
-50K Zero Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-3 minis / 30 micros
-Max Drawdown
-$2,000
-Resets
-$499
-Daily Loss Guard
-$1,000
-Consistency Rule
-40%
-Max Payout
-$1,500
-Remove Daily Loss Guard
-Eval & Qualified
-+$40
-View Evaluation Rules
-Get Started
-100K Zero Eval
-$279 /month
-Minimum Trading Days
-1
-Profit Target
-$6,000
-Max Position Size
-6 minis / 60 micros
-Max Drawdown
-$3,000
-Resets
-$249
-Daily Loss Guard
-$2,000
-Consistency Rule
-None
-Remove Daily Loss Guard
-Eval & Qualified
-+$60
-View Qualified Rules
-Get Started
-100K Zero Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-6 minis / 60 micros
-Max Drawdown
-$3,000
-Resets
-$799
-Daily Loss Guard
-$2,000
-Consistency Rule
-40%
-Max Payout
-$2,500
-Remove Daily Loss Guard
-Eval & Qualified
-+$60
-View Evaluation Rules
-Get Started
-50K Standard Eval
-$129 /month
-Minimum Trading Days
+Step 1 Select Plan
 2
-Profit Target
-$3,000
-Max Position Size
-5 minis / 50 micros
-Max Drawdown
-$2,000
-Resets
-$109
-Daily Loss Guard
-None
-Consistency Rule
-50%
-Remove Consistency Rule
-Qualified account
-+$70
-View Qualified Rules
-Get Started
-50K Standard Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-5 minis / 50 micros
-Max Drawdown
-$2,000
-Resets
-$599
-Daily Loss Guard
-$1,000
-Consistency Rule
-40%
-Max Payout
-$3,000
-Remove Consistency Rule
-Qualified account
-+$70
-View Evaluation Rules
-Get Started
-Best Value
-100K Standard Eval
-$239 /month
-Minimum Trading Days
-2
-Profit Target
-$6,000
-Max Position Size
-10 minis / 100 micros
-Max Drawdown
-$3,000
-Resets
-$199
-Daily Loss Guard
-None
-Consistency Rule
-50%
-Remove Consistency Rule
-Qualified account
-+$90
-View Qualified Rules
-Get Started
-100K Standard Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-10 minis / 100 micros
-Max Drawdown
-$3,000
-Resets
-$799
-Daily Loss Guard
-$2,000
-Consistency Rule
-40%
-Max Payout
-$4,000
-Remove Consistency Rule
-Qualified account
-+$90
-View Evaluation Rules
-Get Started
-150K Standard Eval
-$349 /month
-Minimum Trading Days
-2
-Profit Target
-$9,000
-Max Position Size
-15 minis / 150 micros
-Max Drawdown
-$4,500
-Resets
-$289
-Daily Loss Guard
-None
-Consistency Rule
-50%
-Remove Consistency Rule
-Qualified account
-+$110
-View Qualified Rules
-Get Started
-150K Standard Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-15 minis / 150 micros
-Max Drawdown
-$4,500
-Resets
-$999
-Daily Loss Guard
-$3,000
-Consistency Rule
-40%
-Max Payout
-$5,000
-Remove Consistency Rule
-Qualified account
-+$110
-View Evaluation Rules
-Get Started
-25K Direct Qualified
-$349 one-time
-Profit Target for Payout
-$1,500 first
-$1,000 after
-Max Position Size
-2 minis / 20 micros
-Max Loss Limit (EOD)
-$1,000
-Daily Loss Limit
-$500
-Consistency Rule
-20%
-Max Payout
-$1,000
-Scaling Plan
-No
-Get Started
-50K Direct Qualified
-$519 one-time
-Profit Target for Payout
-$3,000 first
-$2,000 after
-Max Position Size
-4 minis / 40 micros
-Max Loss Limit (EOD)
-$2,000
-Daily Loss Limit
-$1,000
-Consistency Rule
-20%
-Max Payout
-$2,000
-Scaling Plan
-No
-Get Started
-100K Direct Qualified
-$689 one-time
-Profit Target for Payout
-$6,000 first
-$4,000 after
-Max Position Size
-8 minis / 80 micros
-Max Loss Limit (EOD)
-$3,000
-Daily Loss Limit
-$2,000
-Consistency Rule
-20%
-Max Payout
-$2,500
-Scaling Plan
-No
-Get Started
-150K Direct Qualified
-$859 one-time
-Profit Target for Payout
-$9,000 first
-$6,000 after
-Max Position Size
-10 minis / 100 micros
-Max Loss Limit (EOD)
-$4,500
-Daily Loss Limit
-$3,000
-Consistency Rule
-20%
-Max Payout
-$3,000
-Scaling Plan
-No
-Get Started
-50K Advanced Eval
-$209 /month
-Minimum Trading Days
-3
-Profit Target
-$4,000
-Max Position Size
-5 minis / 50 micros
-Max Drawdown
-$1,750
-Resets
-$189
-Consistency Rule
-40%
-View Qualified Rules
-Get Started
-50K Advanced Qualified
-No Fee Once Qualified
-Days to Payout
-5 Days
-Profit Target
-None
-Max Position Size
-5 minis / 50 micros No scaling plan
-Max Drawdown
-$1,750
-Resets
-None
-Consistency Rule
-None
-Max Payout
-$15,000
-View Evaluation Rules
-Get Started
-100K Advanced Eval
-$349 /month
-Minimum Trading Days
-3
-Profit Target
-$8,000
-Max Position Size
-10 minis / 100 micros
-Max Drawdown
-$3,500
-Resets
-$319
-Consistency Rule
-40%
-View Qualified Rules
-Get Started
-100K Advanced Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-10 minis / 100 micros No scaling plan
-Max Drawdown
-$3,500
-Resets
-None
-Consistency Rule
-None
-Max Payout
-$15,000
-View Evaluation Rules
-Get Started
-150K Advanced Eval
-$489 /month
-Minimum Trading Days
-3
-Profit Target
-$12,000
-Max Position Size
-15 minis / 150 micros
-Max Drawdown
-$5,250
-Resets
-$449
-Consistency Rule
-40%
-View Qualified Rules
-Get Started
-150K Advanced Qualified
-No Fee Once Qualified
-Minimum Trading Days
-5
-Profit Target
-None
-Max Position Size
-15 minis / 150 micros No scaling plan
-Max Drawdown
-$5,250
-Resets
-None
-Consistency Rule
-None
-Max Payout
-$15,000
-View Evaluation Rules
-Get Started
-Included With Your Plan
-Full Zero plan details
-Full Standard plan details
-Full Direct plan details
-Full Advanced plan details
-ALPHA50
-50% off
-No Activation Fee
-Skip the Evaluation
-MyAlpha Journaling
-Economic Calendar
-Road to Alpha Prime
-Divento Academy Soon
-Discord Community
+Step 2 Checkout
+Loading plans...
+Account Type
+Choose the account that best matches your strategy, goals and trading style.
+Account Size
+Show Objectives
+Pick the account balance you want to trade with.
+Add-ons
+Optional extras for this account.
+Platform
+Choose the platform you want to trade on. It can't be changed after purchase.
+Next
+Payment Method
+You'll complete payment on the provider's secure page.
+Customer Information
+Use your legal name: the name on the card must exactly match the name on your account.
+First name
+Last name
+Email
+Already have an account? Use the same email. Your profile details won't change.
+Confirm email
+Date of birth
+Phone number
+Country
+Select country
+Not listed? We can't offer accounts in these countries .
+State / region (optional)
+City
+Marketing Preferences
+I would like to receive an exclusive welcome offer, personalised promotions, trader insights and product updates from Alpha Futures via:
+Email
+WhatsApp
+SMS
+By ticking SMS, I agree to receive marketing text messages from Alpha Futures at the number provided. Msg frequency varies. Msg & data rates may apply. Reply HELP for help or STOP to opt out.
+Optional. You can change these at any time from your profile. See our Terms & Conditions and Privacy Policy .
+Please tick both boxes to continue.
+We'll email your login details. Once you've paid, we'll also send an email to verify your address: verify it, then sign in.
+Previous
+Proceed to Payment
+Order Summary
+Discount Code
+Apply
+Claim
+Total due
+Claim
+Order summary
 Trusted by Qualified Analysts
 Every name below is a Qualified Analyst inside the Alpha Futures simulated trading environment. Performance fees shown are based on simulated profits.
 Imtiaz Prodhania

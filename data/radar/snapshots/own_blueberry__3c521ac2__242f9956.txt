@@ -76,6 +76,7 @@ My consistency figure changed to a different number and then reverted. Why? Temp
 ​
 Which number counts for my withdrawal? The CST consistency figure shown on your dashboard at the time you submit the withdrawal request.
 Related Articles
+Do you have payout caps?
 How is the payout cycle structured?
 Ascent Account Specs: Rules & Targets
 What is the Minimum Trading Days rule?

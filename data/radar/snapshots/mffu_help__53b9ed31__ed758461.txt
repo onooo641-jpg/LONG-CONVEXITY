@@ -137,9 +137,9 @@ A. No. The Rapid EOD account does not have an activation fee.
 Q. How do I transition to a Live account on Rapid EOD?
 A. See Understanding Rapid Live for transition triggers, Live account parameters, and the Reserve Program. Both versions follow the existing Rapid Live values for their account size.
 Related Articles
-Traders Evaluation Simplified
 Rapid Plan 50k - A Comprehensive Look
 Understanding Rapid Live
+Rapid Plan 25k - A Comprehensive Look
 Rapid EOD 50k – A Comprehensive Look
 Rapid EOD 25k - A Comprehensive Look
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

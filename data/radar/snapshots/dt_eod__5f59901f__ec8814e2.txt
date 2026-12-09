@@ -30,7 +30,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Drawdown Spark Drawdown
 How the end-of-day trailing max loss works on Spark accounts
-Updated today
+Updated yesterday
 Copy for LLM
 Spark accounts use an end-of-day trailing max loss: the level only moves after each trading day closes, based on your closing balance. Your balance must stay above it at all times, including intraday.
 How it works

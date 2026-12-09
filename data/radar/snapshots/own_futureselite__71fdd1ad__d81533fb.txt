@@ -7,7 +7,7 @@ Trading rules
 Drawdown types explained
 Drawdown types explained
 End of Day trailing vs intraday trailing.
-Updated yesterday
+Updated this week
 Both models keep a fixed distance below a reference point and only ever move up. The difference is the reference point.
 End of Day trailing
 Intraday trailing

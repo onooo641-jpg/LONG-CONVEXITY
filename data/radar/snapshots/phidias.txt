@@ -77,8 +77,6 @@ Static and EOD drawdown. Your floor never chases intraday profits. No buffer tra
 Static + EOD drawdown: your floor never trails intraday profits
 No buffer lock: nothing trapped when you withdraw
 We profit when you go LIVE, not when you fail
-83%
-Higher success: swing vs intraday-only
 Hold Overnight. Trade News. Use Any Platform.
 Most firms force close before the bell. Phidias Premium accounts let you hold overnight and over the weekend. No micro-scalping rules. No platform lock-in.
 Hold overnight + over the weekend on Premium accounts
@@ -318,14 +316,14 @@ Your profits are never locked above an artificial line. At most firms, a buffer 
 06 How are Phidias's incentives different from other firms?
 Top traders graduate to real LIVE accounts with Dorman Trading. When you succeed, we succeed. Most prop firms generate revenue primarily from evaluation fees — when traders fail and repurchase, that is revenue. At Phidias, our business model is aligned with your success. This is why our rules are designed for trader success, not to keep you stuck in evaluations.
 07 Can I hold positions overnight and over the weekend?
-Yes — with Premium accounts. Our data shows swing traders have an 83% higher success rate. Most prop firms force you to close all positions before market close. At Phidias, Premium accounts (50K, 100K, 150K) let you hold overnight and over the weekend. This is based on our data from 50,000+ traders — swing strategies consistently outperform when given room to breathe.
+Yes, with Premium accounts. Most prop firms force you to close all positions before market close. At Phidias, Premium accounts (50K, 100K, 150K) let you hold overnight and over the weekend. This is based on our data from 50,000+ traders — swing strategies consistently outperform when given room to breathe.
 08 What is your support like?
 Average resolution: under 15 minutes. English, French, and Spanish. Unlike firms where support quality drops once you start requesting payouts, we invest more in supporting funded traders because their success is directly tied to ours. You'll never feel like support is trying to slow you down.
 09 What platforms can I trade on?
 Rithmic, Tradovate, and DeepCharts. You're never locked into a proprietary platform. Tradovate connects natively to TradingView and enables NinjaTrader with its own built-in data feed. Rithmic / R|Trader provides institutional-grade data feeds and direct access execution. DeepCharts gives you advanced orderflow tools available on web, desktop, and mobile.
 10 What is the profit split on Phidias accounts?
 Up to 100% profit split on Premium accounts. Most prop firms cap traders at 80% or 90%. Express to Live and Fundamental accounts use a fixed 80/20 profit split (you keep 80%). Premium accounts use a progressive split that climbs from 75% to 100% as you stack payouts: 75% on payout 1, 80% on payout 2, 85% on payout 3, 90% on payout 4, and 100% from payout 5 onwards . After 5 payouts on a Premium account, you keep every dollar of profit you generate.
-Stop Paying to Fail. Start Getting Paid.
+Start Getting Consistent Results.
 Join 50,000+ traders who chose the fastest, fairest futures prop firm. Your first funded account evaluation starts at $44 .
 Get Your Funded Account
 Join Discord

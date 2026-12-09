@@ -58,7 +58,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader Depth of Market Depth of Market
 Depth of Market, also known as DOM, allows traders to view market liquidity at different price levels.
-Updated this week
+Updated over a week ago
 Copy for LLM
 This feature is commonly used by traders who want a more detailed view of price levels and available volume.
 What is Depth of Market?

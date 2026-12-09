@@ -58,8 +58,7 @@ EOD Trailing Drawdown Only
 No Profit Goal to Reach
 No Hard Breach on DLL
 Start Challenge Discover
-Three Challenges
-One-time fee
+Three Challenges One-time fee
 Explore Labs Compare Ask Fundee Help me choose
 Explore Labs
 Flex Flex

@@ -29,14 +29,14 @@ Get Rapid EOD See full rules
 One-time purchase, nothing to cancel.
 Real Recent Payouts
 Rapid Payout auto-approved
-1.3s
-$454.87
+311 ms
+$464.15
 Payout auto-approved
-454 ms
-$2,026.80
+361 ms
+$464.15
 Payout auto-approved
-327 ms
-$481.50
+379 ms
+$464.15
 Sample only. Not all payouts shown. Updates every 4 hours.
 Profit split 90%
 Payout cadence Daily
@@ -161,7 +161,7 @@ BUILDER
 Easiest entry. Real path to live.
 $50K plan, one-day pass, structured 5-payout ladder to a live brokerage seat.
 View Builder
-Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures Days to Pass 4 days 5 days
+Days to Pass 4 days 5 days
 Profit Split 90% 80%
 Activation Fee $0 $130
 Payout Cadence Daily Daily (post-activation)
@@ -197,3 +197,4 @@ Fintevo
 Blogs
 FAQ
 © 2023- 2026    MyFundedFutures. All rights reserved.
+Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures

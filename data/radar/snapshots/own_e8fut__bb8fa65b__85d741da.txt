@@ -7,7 +7,7 @@ General Questions
 What is E8X (Dashboard)?
 What is E8X (Dashboard)?
 Components of the E8 dashboard.
-Updated today
+Updated yesterday
 E8X Dashboard is your home base at E8 Markets. It's where you buy and manage your SimFi™ Challenge and Performance accounts, complete KYC verification, and get your account credentials. You can follow your loss levels and account status, request payouts, and view your payout history. Journal & Analytics shows how you trade, including Trade Score metrics. It also holds your orders, settings, and security options,
 How fast is the dashboard updated?
 The dashboard is being updated every 60 seconds automatically. While we believe that our Dashboard is one of the best tools we currently offer, delays might occur. Sometimes it might take time before the trade that you closed is shown in the dashboard, or if you make a profit, it might take a while before it is registered.

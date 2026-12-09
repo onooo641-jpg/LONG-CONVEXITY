@@ -30,7 +30,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Consistency Spark Consistency
 How the consistency rule works in Spark evaluations and Pro Accounts
-Updated today
+Updated yesterday
 Copy for LLM
 Spark accounts have two consistency rules: 50% in the evaluation and 30% in the Pro Account, before your payout.
 How it's calculated

@@ -85,12 +85,72 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 8, 2026
+Serigne K***
+$800
+24 Mins
+50k Static ArcTrader
+Bronx, USA
+Dec 8, 2026
+Vincent Z***
+$1,500
+21 Mins
+Live Account
+Bayside, USA
+Dec 8, 2026
+Daniel W***
+$3,500
+31 Mins
+150k Static Rithmic
+Castle Hill, Australia
+Dec 8, 2026
+Daniel W***
+$3,500
+32 Mins
+150k Static Rithmic
+Castle Hill, Australia
+Dec 8, 2026
+Hyeonwoo K***
+$500
+1 Hours
+Live Account
+Yonginsi, South Korea
+Dec 8, 2026
+Camilo A***
+$500
+1 Hours
+Live Account
+las vegas, USA
+Dec 8, 2026
+Bonaventura P***
+$950
+2 Hours
+25k Trail Rithmic
+Castelldefels, Spain
+Dec 8, 2026
+Valentin C***
+$2,000
+2 Hours
+50k Trail Rithmic
+saint hilaire cottes, France
 Dec 7, 2026
 Adad P***
 $1,000
 6 Mins
 25k Trail Rithmic
 Huntersville, USA
+Dec 7, 2026
+Chiyao Y***
+$2,000
+19 Hours
+50k Trail Rithmic
+San Jose, USA
+Dec 7, 2026
+Chiyao Y***
+$2,000
+19 Hours
+50k Trail Rithmic
+San Jose, USA
 Dec 7, 2026
 Douglas S***
 $2,000
@@ -175,66 +235,6 @@ $2,000
 2 Days
 50k Trail Rithmic
 mtskheta, Georgia
-Dec 4, 2026
-Marcus P***
-$500
-5 Hours
-25k Trail Rithmic
-Alabaster, USA
-Dec 4, 2026
-Souhaibe B***
-$600
-5 Hours
-25k Static Rithmic
-sant climent de llobregat, Spain
-Dec 4, 2026
-Anibal E***
-$2,000
-5 Hours
-50k Trail Rithmic
-Maceio, Brazil
-Dec 4, 2026
-Ekerete R***
-$3,500
-2 Days
-150k Static Rithmic
-Rugby, United Kingdom
-Dec 4, 2026
-Arthur M***
-$2,000
-6 Mins
-50k Static ArcTrader
-Glendale, USA
-Dec 4, 2026
-Lucky O***
-$1,300
-4 Mins
-Live Account
-Bowie, USA
-Dec 4, 2026
-Camilo A***
-$550
-48 Mins
-Live Account
-las vegas, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
-Dec 4, 2026
-Jonathan W***
-$1,000
-1 Hours
-25k Trail Rithmic
-Seal Beach, USA
 1
 2
 3
