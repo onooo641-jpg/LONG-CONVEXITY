@@ -1,10 +1,7 @@
-ttp2 https://thetradingpit.com/futures: 200, text 7040
-ttp2 https://support.thetradingpit.com/en/: 200, text 3753
-ttp2 https://support.thetradingpit.com/en/articles/836071: 200, text 16179
-ttp2 https://support.thetradingpit.com/en/articles/836068: 200, text 5468
-ttp2 https://support.thetradingpit.com/en/articles/836079: 200, text 4909
-ttp2 https://support.thetradingpit.com/en/articles/836080: 200, text 8747
-ttp2 https://support.thetradingpit.com/en/articles/835070: 200, text 4454
-ttp2 https://thetradingpit.com/terms-and-conditions: 404, text 4112
-ttp2 https://thetradingpit.com/restricted-countries: 404, text 4112
-wrote prop7_render_ttp2.json.gz: 9 pages
+ttp3 https://support.thetradingpit.com/en/collections/1461315-getting-started: 200, text 3302
+ttp3 https://support.thetradingpit.com/en/collections/1461320-policy: 200, text 3288
+ttp3 https://support.thetradingpit.com/en/collections/1461317-futures: 200, text 3388
+ttp3 https://support.thetradingpit.com/en/collections/1464262-futures-prime: 200, text 3345
+ttp3 https://support.thetradingpit.com/en/articles/857316-futures-instant-rules: 200, text 11744
+ttp3 https://support.thetradingpit.com/en/articles/835071-gambling-policy: 200, text 5672
+wrote prop7_render_ttp3.json.gz: 6 pages
