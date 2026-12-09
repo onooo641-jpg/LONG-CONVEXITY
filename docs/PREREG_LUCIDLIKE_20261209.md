@@ -53,6 +53,17 @@ Jx asked:
   - an addendum here pushed before its run;
   - the FIRMFIT method (Z, W, Session × $900/$1,300, the firm's cap or 5 accounts, worse-of, choice by 2021–23, same pass bar).
 
+### C result: Stage 0 (2026-12-09): no new Lucid-like firm survives
+| Firm | Verdict | Reason (source) |
+|---|---|---|
+| Goat Funded Futures | KILL | Malaysia is on the restricted list in two directories: PropFirmMatch capture `dir_pfm_goat_funded_futures.txt` and Trusted Prop (Oct 2025). The official help pages confirm "restricted-country rules" are enforced, but the list itself was not captured, and the site's DNS is blocked from the sandbox. The official pages also contradict each other: an EOD example says an intraday dip is no breach, yet another line says "drawdown calculations include unrealized P&L". **Re-open** only if Malaysia is offered at Goat's checkout. |
+| Blueberry Futures | KILL | Official help pages: the only platform is BlackArrow (Nelogica; "we do not offer Tradovate, Rithmic, or NinjaTrader"), so our bots have no route in. Bots must be self-built with source code owned and disclosed in advance. Z is banned and W is too (W runs on the friend's code, and "being able to change the settings does not make one yours"). Even on the EOD plan, "live equity … must never fall below the current Minimum Balance at any time", which is not Lucid-like. Malaysia is not restricted. |
+| Apex Trader Funding | KILL | Full bot ban, already in the repo (PROPSEARCH8 table). |
+| AquaFunded Futures | KILL | "fully automated systems … strictly prohibited" (PropFirmMatch capture). |
+| TradersYard | KILL | Its own web and mobile platform only, so there is no bot route. VPN/VPS banned. |
+| OneUp | not Lucid-like | $75/mo + $75 activation. The drawdown is not stated as EOD. |
+| Directory and web scan | nothing new | Every futures firm the scan surfaced is already in the repo: PROPSEARCH4–9, #878, and the `dir_pfm_*` captures. |
+
 ## Decision times
 As FIRMFIT:
 - trade entries and exits come from each strategy's own bars;
