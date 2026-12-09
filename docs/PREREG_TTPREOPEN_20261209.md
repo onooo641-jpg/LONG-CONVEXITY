@@ -45,3 +45,29 @@
   - Contracts: 2 standard / 20 micros at the start, scaling by profit.
   - Copying: "up to 5 of your own" accounts.
 - **Country list:** sits in the FAQ and has not been read yet. Render part 2 is `firm:ttp3`.
+
+## Stage 1 details (fixed before any run; `scripts/ttp_reopen_20261209.py`)
+
+**Model.**
+- Base: `TTP_PRIME50`, close-only.
+- Fees and price: $99, reset $79, activation $0.
+- Rewards: cap $2,000, every 7 days, net rule, 5 days ≥ $150, 50% of the buffer.
+- Contracts: 20 / 30 / 40 micros below $2,500 / $5,000 / above.
+- Inactivity: 21 days.
+- Costs: CrossTrade $588/yr; Level 1 data is free.
+
+**Daily Pause ($1,000).** It closes all positions on the day's loss, open P&L included, and applies in the Challenge
+only.
+- Verdict: a trade whose open loss reaches $1,000 is closed at −$1,000. This is applied in BOTH phases, which is
+  conservative.
+- Information: no Daily Pause at all.
+
+**Session with 1 account.** The account runs the single stream with the best 2021–23 result. That choice uses only
+data knowable at the start of the holdout.
+
+**Tables.**
+- Verdict: 1 account.
+- Information: 5 accounts, and 1 account with the Daily Pause off.
+- Coin flip: on the verdict choice.
+
+**Run condition.** The script runs only if Stage 0 part 2 finds Malaysia is NOT on TTP's own restricted-country list.
