@@ -249,6 +249,11 @@ class XFARules:
     combine_min_days: int | None = None
     #: Evaluation needs this many days with day P&L >= ``winning_day_min`` before it can pass (FFN Standard MAX: 5).
     combine_min_winning_days: int | None = None
+    #: Funded account ends once balance + payouts ("gross profit") reaches this (TradeDay Quick Pay: $10,000 -> paused,
+    #: profit above it removed, moved to Funded Live). The balance left at that point is cashed out at
+    #: ``gross_cap_cashout_split``; live income is not modelled. None = no threshold.
+    funded_gross_cap: float | None = None
+    gross_cap_cashout_split: float = 0.0
     #: Consistency measured over the funded account's whole history, not since the last payout (NextPropTrader "Daily
     #: Lucky Punch": best day <= ``consistency_target`` x total net profit since the account was created, payouts
     #: included). False = since the last payout (Topstep, default).
@@ -578,6 +583,18 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             worst_streak = max(worst_streak, bust_streak)
             funded, account, funded_since = rules.instant_funded, _Account(), (exit_ts if rules.instant_funded else None)
             mark(exit_ts, "funded_bust", at)
+            continue
+
+        if rules.funded_gross_cap is not None and account.balance + account.paid_total >= rules.funded_gross_cap:
+            # Paused at the threshold; profit above it is removed and the rest leaves with the account.
+            left = max(rules.funded_gross_cap - account.paid_total, 0.0)
+            gross += left
+            cash += left * rules.gross_cap_cashout_split
+            funded_days += (exit_ts - funded_since).total_seconds() / 86400
+            resets += 1
+            rebuys += 1
+            funded, account, funded_since = rules.instant_funded, _Account(), (exit_ts if rules.instant_funded else None)
+            mark(exit_ts, "xfa_complete", at)
             continue
 
         # mll_locks_at=None is the rule with no lock at all: the limit trails

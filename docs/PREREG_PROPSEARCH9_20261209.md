@@ -96,3 +96,25 @@ identical.
 in 2024–26 (+$1,730, cash $50K). Coin flip (1 account): median −$1,927 (6% > 0). List price $200: 2024–26 −$12,964;
 later $2,500 cap: unchanged (payouts never reach the cap). Reading (not measured separately): the floor is checked on
 open P&L, payouts need a $500 cycle with 40% consistency above a $2,100 buffer, and each account ends after 5 payouts.
+
+## Addendum C (2026-12-09, before any TradeDay figure): TradeDay Quick Pay 50K
+Stage 0 (render pass 2, `data/public/prop7_render_tradeday2_*`): Malaysia not prohibited; own ATS on NinjaTrader
+allowed (no API: CrossTrade drives NinjaTrader); Fast Pass no longer sold (only Quick Pay plans on the pricing page).
+Rules gate "TradeDay Quick Pay 50K (Z, W or own streams)": 0 unknown, 5 risk (same-trades-by-multiple-users clause,
+no purchases while in Funded Live, commission rate, news-profit clawback on loss, VPS wording).
+Engine change (mechanical, before any figure): `XFARules.funded_gross_cap` / `gross_cap_cashout_split`: a funded
+account ends once balance + payouts reaches the cap; the balance left is cashed at the given split. pytest passes.
+Model (`XFARules`), two plans as a choice dimension (choice on 2021–23 worse-of, like strategy and risk):
+- **EOD plan** ($69.60 one-time, SALE60): evaluation $3,000 target, $2,000 EOD-trailing floor checked on open P&L,
+  locks at the starting balance; **Intraday plan** ($49.60): same, floor trails the open-equity high.
+- Both: 30% evaluation consistency (target rises, no fail), min 5 trading days, 50 micros, no activation, a failed
+  evaluation or ended funded account is replaced at the same price.
+- Funded Sim: $2,000 floor trailing the open-equity high, locks at the starting balance, not lowered by payouts.
+  Payout policy (fixed now): withdraw everything above +$4,000 whenever ≥ $250, at 80%. At $10,000 gross profit
+  (balance + payouts) the account ends (Funded Live; live income $0), the balance left is cashed at 50%
+  (conservative), and a new evaluation is bought (purchase ban while in Funded Live marked risk).
+- Commission repo default $1.24/micro; CrossTrade $588/yr per user. **Verdict on 5 accounts** (Funded Sim cap).
+- Cells Z / W / Session × $900 / $1,300 × plan EOD / Intraday; worse of on-time and 1 min late; choice on 2021–23;
+  PASS bar as in Stages. Coin flip (1 account, chosen cell). Information: list prices ($174 / $124).
+Command: `uv run python -m scripts.ps9_tradeday_20261209 | tee docs/jx_runs/ps9_tradeday_20261209.txt`. Re-run once,
+identical.

@@ -617,3 +617,48 @@ REGISTER["Boxcar Prime 50K (Z, W or own streams)"] = {
     "stacking_gambling_rolling": ("risk", BOX + "live-account-progression", "No rolling/stacking clause found; lifetime "
         "history across failed and replaced accounts is reviewed for live selection."),
 }
+
+# PROPSEARCH9 (2026-12-09): TradeDay Quick Pay 50K, re-opened (old "no API" reason lapsed: CrossTrade drives NinjaTrader).
+# Official: tradeday.com pricing card, members.tradeday.com/membership-plans-pricing, tradeday.freshdesk.com articles,
+# stored data/public/prop7_render_tradeday*.json.gz.
+TDY = "tradeday.freshdesk.com/en/support/solutions/articles/"
+REGISTER["TradeDay Quick Pay 50K (Z, W or own streams)"] = {
+    "malaysia_access": ("ok", TDY + "103000123294", "Malaysia not on the prohibited-countries list (Indonesia, Philippines, "
+                        "Vietnam are)."),
+    "bots_own_strategy": ("ok", TDY + "103000085101", "ATS allowed on NinjaTrader/Tradovate/TradingView/Jigsaw/Quantower; "
+                          "no platform API (CrossTrade drives NinjaTrader); bots bought from third parties banned."),
+    "coordination_other_people": ("risk", TDY + "103000085101", "'If multiple users are making the same trades, all the "
+        "accounts will be shut down': friend not trading at TradeDay; Z is the friend's code (not purchased)."),
+    "hedging_cross_account_firm_user": ("modelled", TDY + "103000354796", "Long in one account and short in another for "
+                                        "the same product banned; one stream across 5 accounts trades one direction."),
+    "account_caps": ("modelled", TDY + "103000354796", "10 accounts total, max 5 active Funded Sim; one broker."),
+    "purchase_limits_availability": ("risk", TDY + "103000354796", "'When in Funded Live, you will not be able to purchase "
+        "additional accounts.' Modelled as cashing out the graduated account and continuing (assumes closing it restores "
+        "purchasing; unverified)."),
+    "fees_price_reset_activation": ("modelled", "members.tradeday.com/membership-plans-pricing", "One-time per account, "
+        "SALE60: 50K EOD-eval $69.60 (list $174), intraday-eval $49.60 (list $124); no activation (article 103000008894)."),
+    "commission": ("risk", TDY + "103000008894", "Sim commission included in P&L, rate not stated: repo default $1.24/micro."),
+    "eval_target_drawdown": ("modelled", TDY + "103000008855", "$3,000 target; $2,000 trailing (EOD or intraday variant), "
+        "enforced in real time on open P&L; trails until the starting balance, then locks."),
+    "eval_consistency_min_days_time_limit": ("modelled", TDY + "103000008849", "30% of total profit (target rises, no "
+                                             "fail); min 5 trading days; no time limit."),
+    "daily_loss_limit": ("ok", TDY + "103000008847", "None: 'just one rule - don't break the Maximum Drawdown'."),
+    "funded_drawdown_lock": ("modelled", TDY + "103000335937", "Funded Sim: $2,000 intraday trailing (open equity), on gross "
+        "profit (payouts do not lower it), locks at the starting balance."),
+    "payout_rules": ("modelled", TDY + "103000335937", "Any time with positive balance, min $250, 1 day; 80% only on profit "
+        "above $4,000 left in the account, else 50%. Policy: withdraw above +$4,000 at 80%."),
+    "scaling_plan_contract_caps": ("modelled", "members.tradeday.com/membership-plans-pricing", "5 minis / 50 micros, no "
+                                   "scaling."),
+    "move_to_live_or_callup": ("modelled", TDY + "103000353468", "At $10,000 gross profit per account: paused, excess "
+        "removed, moved to Funded Live. Modelled: account ends, balance left cashed at 50%; live income $0."),
+    "activity_inactivity": ("ok", TDY + "103000008899", "Account removed after 30 days without a trade; streams trade more."),
+    "trading_hours_flat": ("ok", TDY + "103000008889", "Permitted times; intraday streams. Funded: not within 2% of a price "
+                           "limit (NQ limit events rare)."),
+    "news_rules": ("risk", TDY + "103000008889", "Profits from tier-1 data releases not returned if a funded account is lost "
+                   "with a positive balance; no news ban on trading."),
+    "hold_time_microscalping_hft": ("ok", TDY + "103000121031", "Max 200 trades/day; no few-second tick scalps; streams "
+                                    "hold minutes."),
+    "copy_trading_limits": ("ok", TDY + "103000008833", "Copy across 2-10 evaluation/Funded Sim accounts allowed."),
+    "device_ip_vps": ("risk", TDY + "103000121031", "VPN/VPS 'to mask the location' banned: run on Jx's own PC in Malaysia."),
+    "stacking_gambling_rolling": ("ok", TDY + "103000121031", "No rolling clause; one username per household."),
+}
