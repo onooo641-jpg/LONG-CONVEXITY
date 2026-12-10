@@ -2213,3 +2213,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   (21:00 UTC). There has been no rule-page run since 9 Dec. FILLBAR is settled. Done since 18:25: LUCIDREPLAY PASS,
   re-run identical. The live bot with the Lucid settings matches the research book on 111/111 days, after one
   mechanical sizing fix. Waiting on Jx to buy next week.
+
+- **2026-12-10 22:25 check-in:** no new prop data. The forward_822 cron for 10 Dec (22:41 UTC) has not run yet.
+  There has been no rule-page run since 9 Dec. FILLBAR is settled. No new work since 20:25; waiting on Jx to buy next
+  week.
