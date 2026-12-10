@@ -60,3 +60,13 @@ target are equal.
 - **Scoring change.** The bot's journaled entry is passed through `snap_entry`. This is the price the broker payload
   carries, so the bot is scored on what it actually sends.
 - Classes and the pass bar are unchanged.
+
+## Run 2 (`docs/jx_runs/lucid_replay_20261210.txt`): **PASS**
+
+All 111 days with a book trade are identical: direction, snapped entry, stop, target and quantity. There are no
+qty-only, price-only or logic days.
+- 3 days have no data (holidays).
+- 36 days have no book trade; on 32 of them the bot rested a limit entry that the model also leaves unfilled.
+
+The live bot with Jx's Lucid settings ($1,300, guard off, 40-micro cap) places exactly the orders the Lucid figures
+assume.

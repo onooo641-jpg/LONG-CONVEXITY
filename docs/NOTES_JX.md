@@ -2203,3 +2203,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - ZLEVERS and ZLEVERS2 (no per-account lever beats 50K, $1,300, 40% consistency, DLL on).
   - Go-live hardening (orphan-exit sweep, funded ladder setting, roll check, payout guide).
   - LUCIDREPLAY pre-registered and running: the live bot with the Lucid settings against the research book, on 150 days.
+- 2026-12-10 LUCIDREPLAY: the live bot with Jx's exact Lucid settings, replayed minute by minute on 150 random days.
+  - **Run 1:** 85/111 identical. 26 days differed only in the logged entry, by half a tick (the order sent is
+    snapped). One real difference: 2018-04-27 sized 34 micros against the model's 35.
+  - **Fix:** `LiveEngine.send` now sizes from the snapped prices, as the book does.
+  - **Run 2:** 111/111 identical. **PASS.**
