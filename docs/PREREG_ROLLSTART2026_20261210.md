@@ -24,3 +24,15 @@ and check the two outputs are identical.
 - **Mean net to 2026-10-29:** W **$3,208**, Z **$7,660**.
 - **Reading:** 2026 has been good for both, and Z made about 2.4× W with a similar hole. This is the same pattern as
   2025 starts. Information only.
+
+## Addendum A (2026-12-10): extend to 2026-12-01
+- **Why.** Jx asked why the check stops at 29 Oct. The processed NQ 1-minute data already runs to 2026-12-01 23:59
+  UTC. The 29 Oct cut is only the fixed end of the 2024–26 test window (`M.HI`), and it stays unchanged for every
+  verdict.
+- **Rule.**
+  - Same script logic, with the window end moved to 2026-12-02 (exclusive), for this information check only.
+  - Starts: the 1st of each month from 2026-01 to 2026-10 (10 starts).
+  - Same costs, the same worse-of on-time and 1-minute-late, and the same metrics.
+  - The script also prints the last day each account's series reaches, to show the data was used to the end.
+- **Output.** `scripts/rollstart2026b_20261210.py`, written to `docs/jx_runs/rollstart2026b_20261210.txt`. Run
+  twice and check the two outputs are identical.
