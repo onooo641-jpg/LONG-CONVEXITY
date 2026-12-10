@@ -73,7 +73,7 @@ from .hedge import HedgeRegistry, HedgeRegistryError
 from .journal import DEFAULT_PATH, Journal
 from . import signals
 from .notify import Notifier
-from .topstepx import BrokerError, DryRunBroker, TopstepXBroker
+from .topstepx import BrokerError, DryRunBroker, TopstepXBroker, bracket_ticks, snap_entry
 
 
 def make_broker(cfg: Config, *, live: bool, journal=None):
@@ -579,7 +579,15 @@ class LiveEngine:
 
     def send(self, row, key: str, now: pd.Timestamp) -> Decision:
         side = "buy" if row.direction > 0 else "sell"
-        qty = position_size(row.entry_price, row.stop_price, self.cfg, self.risk_usd)
+        # Size from the prices actually sent (entry on the tick grid, stop a whole number of ticks away), as the
+        # research book does (audit_w snap_orders, C2). Sizing from the raw gap midpoint gave 34 micros where the
+        # model trades 35 on 2018-04-27 (LUCIDREPLAY, 2026-12-10).
+        e = snap_entry(float(row.entry_price), side, self.cfg.tick_size)
+        try:
+            st_pts = bracket_ticks(e, float(row.stop_price), self.cfg.tick_size) * self.cfg.tick_size
+        except BrokerError:
+            st_pts = 0.0                       # stop under one tick away: the book drops these orders too
+        qty = position_size(e, e - st_pts, self.cfg, self.risk_usd) if st_pts > 0 else 0
         day = str(row.trading_date)
         if qty < 1:
             self.handled.add(key)

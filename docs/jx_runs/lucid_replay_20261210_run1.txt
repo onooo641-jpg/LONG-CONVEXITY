@@ -1,0 +1,30 @@
+LUCIDREPLAY: 150 random days (seed 1), LucidFlex 50K, Z at $1,300, guard off, 40-micro cap
+   days without data 3; days with no book trade 36 (bot placed an unfilled order on 32)
+   days with a book trade 111: identical 85 (76.6%); qty-only 0; price-only 26; logic 0
+   price-only: 2016-01-29 book [(-1, 4218.25, 4230.5, 4205.75, 40)] | bot [(-1, 4218.125, 4230.5, 4205.75, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2016-05-12 book [(1, 4357.75, 4351.25, 4364.5, 40)] | bot [(1, 4357.875, 4351.25, 4364.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2016-08-30 book [(1, 4772.5, 4765.25, 4780.0, 40)] | bot [(1, 4772.625, 4765.25, 4780.0, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2016-11-21 book [(-1, 4850.0, 4855.25, 4844.5, 40)] | bot [(-1, 4849.875, 4855.25, 4844.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2016-12-19 book [(-1, 4956.0, 4960.25, 4951.5, 40)] | bot [(-1, 4955.875, 4960.25, 4951.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2017-03-21 book [(1, 5358.25, 5353.25, 5363.5, 40)] | bot [(1, 5358.375, 5353.25, 5363.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2017-05-25 book [(-1, 5777.0, 5780.25, 5773.5, 40)] | bot [(-1, 5776.875, 5780.25, 5773.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2017-06-27 book [(1, 5750.75, 5739.25, 5762.5, 40)] | bot [(1, 5750.875, 5739.25, 5762.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2017-07-31 book [(1, 5877.25, 5869.25, 5885.5, 40)] | bot [(1, 5877.375, 5869.25, 5885.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2017-09-07 book [(-1, 5978.25, 5981.5, 5974.75, 40)] | bot [(-1, 5978.125, 5981.5, 5974.75, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2018-01-17 book [(1, 6763.25, 6750.5, 6776.25, 40)] | bot [(1, 6763.375, 6750.5, 6776.25, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2018-04-11 book [(-1, 6611.0, 6622.5, 6599.25, 40)] | bot [(-1, 6610.875, 6622.5, 6599.25, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2018-04-27 book [(1, 6648.25, 6629.75, 6667.0, 35)] | bot [(1, 6648.375, 6629.75, 6667.0, 34)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2018-09-21 book [(1, 7580.25, 7574.25, 7586.5, 40)] | bot [(1, 7580.375, 7574.25, 7586.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2018-09-25 book [(1, 7568.75, 7557.0, 7580.75, 40)] | bot [(1, 7568.875, 7557.0, 7580.75, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2018-11-26 book [(1, 6618.75, 6597.75, 6640.0, 30)] | bot [(1, 6618.875, 6597.75, 6640.0, 30)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2019-05-21 book [(-1, 7442.5, 7460.75, 7424.0, 35)] | bot [(-1, 7442.375, 7460.75, 7424.0, 35)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2019-08-27 book [(-1, 7579.75, 7588.0, 7571.25, 40)] | bot [(-1, 7579.625, 7588.0, 7571.25, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2019-10-25 book [(-1, 8033.75, 8040.75, 8026.5, 40)] | bot [(-1, 8033.625, 8040.75, 8026.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-03-10 book [(1, 8174.25, 8134.0, 8214.75, 16)] | bot [(1, 8174.375, 8134.0, 8214.75, 16)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-03-20 book [(1, 7326.0, 7287.25, 7365.0, 16)] | bot [(1, 7326.125, 7287.25, 7365.0, 16)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-06-02 book [(1, 9577.5, 9563.75, 9591.5, 40)] | bot [(1, 9577.625, 9563.75, 9591.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-06-10 book [(-1, 10072.0, 10078.75, 10065.0, 40)] | bot [(-1, 10071.875, 10078.75, 10065.0, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-09-15 book [(-1, 11475.25, 11486.75, 11463.5, 40)] | bot [(-1, 11475.125, 11486.75, 11463.5, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-10-14 book [(1, 12043.5, 12035.5, 12051.75, 40)] | bot [(1, 12043.625, 12035.5, 12051.75, 40)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+   price-only: 2020-11-05 book [(1, 12068.25, 12012.5, 12124.25, 11)] | bot [(1, 12068.375, 12012.5, 12124.25, 11)] | journal {"cancelled": 1, "entry_deadline": 1, "order_late": 1, "order_timing": 1, "placed": 1}
+VERDICT NOT YET: explain or fix each listed day, then re-run

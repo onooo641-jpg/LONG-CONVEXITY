@@ -18,7 +18,7 @@ import pandas as pd
 import scripts.prop_replay_20261201 as PR
 from bridge.journal import Journal
 from bridge.live import LiveEngine
-from bridge.topstepx import DryRunBroker
+from bridge.topstepx import DryRunBroker, snap_entry
 from ict import data as D
 
 NY = PR.NY
@@ -48,8 +48,9 @@ def replay(day: str) -> dict:
             if eng.closed:
                 break
         rows = j.read()
-    placed = [(1 if r["side"] == "buy" else -1, float(r["entry"]), float(r["stop"]), float(r["target"]), int(r["qty"]))
-              for r in rows if r["event"] == "placed"]
+    # Addendum A: score the entry the broker payload carries (bracket_levels snaps it), not the journal's raw midpoint.
+    placed = [(1 if r["side"] == "buy" else -1, snap_entry(float(r["entry"]), r["side"], 0.25), float(r["stop"]),
+               float(r["target"]), int(r["qty"])) for r in rows if r["event"] == "placed"]
     ev: dict[str, int] = {}
     for r in rows:
         ev[r["event"]] = ev.get(r["event"], 0) + 1

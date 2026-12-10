@@ -37,3 +37,26 @@ one by one.
 
 **Output.** `scripts/lucid_replay_20261210.py`, written to `docs/jx_runs/lucid_replay_20261210.txt`. Run twice and
 check the two outputs are identical.
+
+## Run 1 (`docs/jx_runs/lucid_replay_20261210_run1.txt`): NOT YET
+
+| Days with a book trade | identical | qty-only | price-only | logic |
+|---|---|---|---|---|
+| 111 | 85 | 0 | 26 | 0 |
+
+**Explanation of the 26 price-only days.** Every one differs by exactly half a tick (0.125) on the entry, and stop and
+target are equal.
+- **Not a real difference.** The journal's `placed` row logs the strategy's raw gap midpoint. The order the broker
+  receives is snapped: `crosstrade.bracket_levels` and `snap_entry` move buys down and sells up. That is the book's
+  price.
+- **One real difference: 2018-04-27, 34 vs 35 micros.** The bot sized from the raw entry, while the model sizes from
+  the snapped entry.
+
+## Addendum A (2026-12-10, before run 2)
+
+- **Fix (mechanical, no strategy change).** `LiveEngine.send` sizes from the snapped entry and a stop a whole number
+  of ticks away, exactly as `audit_w.snap_orders`. An order whose stop is under one tick away is skipped, as the book
+  drops it.
+- **Scoring change.** The bot's journaled entry is passed through `snap_entry`. This is the price the broker payload
+  carries, so the bot is scored on what it actually sends.
+- Classes and the pass bar are unchanged.
