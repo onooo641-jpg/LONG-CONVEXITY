@@ -2112,3 +2112,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - Session: ASIA −$905, NQ LONDON −$865 and ES LONDON −$945 (all stops); NY no trade; ES NY premise failed;
     - gap_nq_886: +$887.
   - The log now has 8 days, still far too few to judge. No rule-page run since 16:25. FILLBAR is settled.
+- **2026-12-10 04:25 check-in:** no new prop data. The only forward commit since 02:25 is the manual 9 Dec run, 48456246051, with no duplicate rows. No rule-page run since 16:25 yesterday. FILLBAR is settled. Nothing to run.
