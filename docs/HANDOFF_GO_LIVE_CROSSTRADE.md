@@ -340,3 +340,17 @@ and run things there. This file carries the context between them.
 6. Run a dry run for 1–2 nights on the Lucid account without `--live`. Compare the journal with the forward_822
    `ltf_sweep` rows.
 7. Then add `--live`.
+
+**Facts confirmed 2026-12-10.**
+- Jx's screenshot shows the 50K FLEX at $80.50 with coupon (list $115), reset $80, DLL $1,200 on, consistency 40%.
+  This matches the model.
+- Lucid's platform page (11404614) lists NinjaTrader under its "CQG supported platforms". It does not say whether a
+  NinjaTrader licence is needed. Jx checks for a licence prompt when he connects, and sends a screenshot before paying
+  anything.
+
+**Expected timeline if bought on Thu 10 Dec (Malaysia time).** Steps 1–5 can be done the same day while the market is
+open (CME Globex runs Mon 07:00 – Sat 06:00 MYT, with a daily break 06:00–07:00). Dry runs are Fri 11 Dec night and Mon
+14 Dec night. Live from Tue 15 Dec if both dry runs match the forward_822 rows.
+
+**Day-one cash.** $129.50 ($80.50 eval + $49 CrossTrade), plus any NinjaTrader licence. Plan $530 for month 1 and
+$2,700 in total (ROLLSTART2 worst hole, FIRSTMONTH worst first month).

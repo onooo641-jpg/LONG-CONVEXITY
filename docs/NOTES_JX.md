@@ -2144,3 +2144,10 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Start-up cash for month 1: worst −$529.
   - FIRSTMONTH: the first month does not predict the next 12 (Z −0.08, W −0.28).
   Waiting on Jx to buy the account and renew CrossTrade.
+
+- **2026-12-10 14:25 check-in:** no new prop data: forward_822 is still at 9 Dec (10 Dec comes after the NY close), no
+  rule-page run since 16:25 on 9 Dec, and FILLBAR is settled. Done since 12:25:
+  - Answered Jx: day-one cash $129.50 plus a possible NinjaTrader licence (not verified); month 1 $530; total $2,700;
+    go-live about Tue 15 Dec after two dry runs.
+  - Added these facts and the timeline to `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
+  Waiting on Jx to buy.
