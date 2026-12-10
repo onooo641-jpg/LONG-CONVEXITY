@@ -1,0 +1,10 @@
+polygon: v2 start, head 98808612
+polygon: loaded 22829 cached positions
+polygon: recalibrated 538 cached positions
+polygon: positions ready: 22829 users, 6427 with debt
+polygon: reopened 24 recorded unhealthy episodes
+polygon: head 98808853 cycles 37 debtors 6427 cand 829 last_cycle 12909 ms rpc ok/err 363/None
+polygon: loop error https://poly.api.pocket.network: {'code': -32602, 'message': "invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block ran
+polygon: loop error https://poly.api.pocket.network: {'code': -32000, 'message': 'invalid block range params'}
+polygon: head 98809058 cycles 72 debtors 6427 cand 829 last_cycle 5880 ms rpc ok/err 648/2
+polygon: head 98809253 cycles 108 debtors 6426 cand 830 last_cycle 12903 ms rpc ok/err 945/3
