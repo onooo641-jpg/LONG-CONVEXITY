@@ -314,3 +314,29 @@ and run things there. This file carries the context between them.
 - **Together (backtest, one account, HOLDOUT 2024–26):** about $15.2K/yr at Lucid and $13.7K/yr at Topstep.
   - Both were chosen on the same history; the forward log is the real test.
   - Turn on one at a time if unsure (size first).
+
+## Lucid with Z, 1 account (Jx decision 2026-12-10)
+
+**Settings on the PC.** The PC runs the bot with these Windows user variables and arguments:
+
+| Setting | Value |
+|---|---|
+| `BRIDGE_BROKER` | `crosstrade` |
+| `BRIDGE_PRESET` | `LucidFlex 50K` |
+| `BRIDGE_STRATEGY` | `ltf_sweep` (Z, the friend's default settings) |
+| `CROSSTRADE_INSTRUMENT` | `MNQ 03-27` (the March contract is the front month from 10 Dec) |
+| `CROSSTRADE_ACCOUNT` | the Lucid account name, as shown in NinjaTrader |
+| Risk argument | `--risk 1300` (the size the figures use). Every full stop above $1,200 is cut by Lucid's soft daily limit. |
+| Target | `BRIDGE_TARGET_R` stays unset: the friend's frozen 1:1 target |
+
+**Order of steps.**
+1. Jx buys 1 LucidFlex 50K and confirms the price at checkout.
+2. Jx renews CrossTrade at $49/mo. The trial ended about 4 Dec, so the nightly sim dry runs have stopped since then.
+3. Jx checks whether the NinjaTrader trial ended about 10 Dec, and whether Lucid's account comes with a NinjaTrader
+   or data connection. This is not verified here; Lucid's setup email or help centre says.
+4. On the PC: `git pull`, then `uv run python -m bridge.live --preflight` with the variables above. Then
+   `--exit-test` on Sim101, which is still open: there is no `exit_probe_ok` in NOTES_JX.
+5. Run `--roundtrip` once on the Lucid account; it places one far-off 1-lot order and cancels it.
+6. Run a dry run for 1–2 nights on the Lucid account without `--live`. Compare the journal with the forward_822
+   `ltf_sweep` rows.
+7. Then add `--live`.
