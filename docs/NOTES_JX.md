@@ -2113,3 +2113,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     - gap_nq_886: +$887.
   - The log now has 8 days, still far too few to judge. No rule-page run since 16:25. FILLBAR is settled.
 - **2026-12-10 04:25 check-in:** no new prop data. The only forward commit since 02:25 is the manual 9 Dec run, 48456246051, with no duplicate rows. No rule-page run since 16:25 yesterday. FILLBAR is settled. Nothing to run.
+- **2026-12-10 DECISION (Jx): Lucid first with Z ("which earns most, we will go with that"), 1 account to start.**
+  - Basis: Z earns the most at Lucid. 2024–26 on 5 accounts: $31–38K/yr against W at $24K. 1-account starts: 2024
+    $17.2K and 2025 $10.8K, against W at $11.2K and $3.6K.
+  - Cash for 1 account: typical $1,148, worst $2,697, including CrossTrade. About $210/mo until the first payout,
+    which takes about 4 months typically.
+  - Not the pre-registered pick (FIRMFIT chose W on 2021–23); this is Jx's choice on 2024–26 and recent starts.
+  - Risk kept: Lucid Q3 (running someone else's code) is unanswered, so it is priced as allowed. The friend must not
+    trade at Lucid.
