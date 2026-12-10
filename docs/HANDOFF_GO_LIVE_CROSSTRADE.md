@@ -355,3 +355,42 @@ open (CME Globex runs Mon 07:00 – Sat 06:00 MYT, with a daily break 06:00–07
 
 **Day-one cash.** $129.50 ($80.50 eval + $49 CrossTrade), plus any NinjaTrader licence. Plan $530 for month 1 and
 $2,700 in total (ROLLSTART2 worst hole, FIRSTMONTH worst first month).
+
+## Running the Lucid account like the model (added 2026-12-10)
+
+The figures follow these rules (`L.FUNDED`, `Policy.LOCK_FIRST`, `recycle()`). Doing the same by hand keeps live
+results comparable with the backtest.
+
+**Evaluation**
+- Settings: the table above, plus `BRIDGE_SCALING_PLAN=0` (40 micros flat in the evaluation).
+- The bot stops once the target is made. A $1,300 winning day can lift the target to about $3,250 under the 40%
+  consistency rule; preflight warns about this.
+- After an evaluation bust, buy the $80 reset at once. The model re-buys immediately.
+
+**When the evaluation passes (Lucid upgrades within 5–30 minutes)**
+1. The funded account will probably have its own account name in NinjaTrader (not verified). Set
+   `CROSSTRADE_ACCOUNT` to it and run `--roundtrip` on it once, so the bot trusts its empty order book.
+2. Set `BRIDGE_SCALING_PLAN=1` and `BRIDGE_ACCOUNT_PROFIT=0`.
+3. Raise `BRIDGE_ACCOUNT_PROFIT` to the profit shown on Lucid's dashboard, at least when it first passes +$1,000 and
+   +$2,000. Lucid's funded ladder is 20 micros below +$1,000, 30 below +$2,000, then 40. Without this setting the bot
+   would stay at 20 for the life of the account.
+
+**Payouts (request by hand, after the bot is done for the day).** Request one only when **all** of these are true:
+1. **First payout only:** the account has closed a day at or above +$2,100 at least once. This locks the loss limit
+   at +$100; the model waits for the lock before taking money out.
+2. **At least 5 days with ≥ $150 profit each since the last payout.**
+3. **The balance is above where it was just after the last payout.**
+4. **Amount:** 50% of the profit above $50,000, at most $2,000. If 50% is under $500, wait.
+
+Lucid pays 90% of the amount. After the 5th payout Lucid moves the account to live; that is modelled. Follow Lucid's
+email and point `CROSSTRADE_ACCOUNT` at the live account the same way.
+
+**Funded bust.** Buy a new evaluation at once, as the model does.
+
+**Automatic protections added 2026-12-10**
+- **Leftover exit orders.** If Lucid's daily limit, or a hand close, flattens the position, the bot cancels the stop
+  and target left working after 3 checks (one per minute). A later touch could otherwise open a new trade with no
+  stop. The same sweep runs at the 16:00 flat time.
+- **Contract roll.** Preflight and the session start warn within 7 days of the roll and fail after it. MNQ 03-27 rolls
+  on Thu 11 Mar 2027; switch `CROSSTRADE_INSTRUMENT` to `MNQ 06-27` by then.
+- **`guard vs risk` preflight check.** It blocks a launch with the guard ON when the guard would refuse every trade.

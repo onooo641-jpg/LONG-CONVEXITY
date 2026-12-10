@@ -911,3 +911,81 @@ def test_another_accounts_position_does_not_count(tmp_path):
             {"ts": "2026-12-15T15:00:00+00:00", "event": "position_seen", "account_id": 2, "account_name": None}]
     eng, path = _idle_engine(tmp_path, rows)
     assert eng.inactivity_check(now) > 40
+
+
+# --------------------------------------------------------------------------
+# orphan exits (2026-12-10): a position closed outside the bot (Lucid DLL liquidation, hand close) leaves the NT8
+# OCO stop/target working; a later touch would open a new, unprotected position.
+
+class _OrphanBroker:
+    def __init__(self, orders, positions):
+        self.orders, self.positions, self.flattens = orders, positions, 0
+
+    def open_orders(self):
+        return list(self.orders)
+
+    def open_positions(self):
+        return list(self.positions)
+
+    def close_position(self):
+        self.flattens += 1
+        self.orders = []
+        return {"success": True}
+
+
+def _orphan_engine(broker_name, orders, positions, outstanding=None):
+    conf = cfg(broker=broker_name)
+    b = _OrphanBroker(orders, positions)
+    eng = LiveEngine(cfg=conf, broker=b, journal=Journal(None), risk_usd=1300.0)
+    eng.handled = {"k"}
+    eng.outstanding = dict(outstanding or {})
+    return eng, b
+
+
+EXIT_ROWS = [{"id": "oco-stop", "contractId": "CON.F.US.MNQ.Z26"}, {"id": "oco-tgt", "contractId": "CON.F.US.MNQ.Z26"}]
+
+
+def test_leftover_exit_orders_on_a_flat_account_are_swept_after_three_checks():
+    eng, b = _orphan_engine("crosstrade", EXIT_ROWS, [])
+    for i in range(2):
+        assert not eng.day_done(et("11:00") + pd.Timedelta(minutes=i)) and b.flattens == 0
+    eng.day_done(et("11:02"))
+    assert b.flattens == 1 and b.orders == []
+
+
+def test_a_resting_entry_on_a_flat_account_is_not_an_orphan():
+    eng, b = _orphan_engine("crosstrade", [{"id": "e1", "contractId": "CON.F.US.MNQ.Z26"}], [], {"k|sell": "e1"})
+    for i in range(5):
+        eng.day_done(et("10:00") + pd.Timedelta(minutes=i))
+    assert b.flattens == 0
+
+
+def test_exit_orders_with_a_position_open_are_left_alone():
+    eng, b = _orphan_engine("crosstrade", EXIT_ROWS, [{"contractId": "CON.F.US.MNQ.Z26", "size": 4}])
+    for i in range(5):
+        eng.day_done(et("10:00") + pd.Timedelta(minutes=i))
+    assert b.flattens == 0
+
+
+def test_one_flat_reading_between_two_held_readings_does_not_sweep():
+    eng, b = _orphan_engine("crosstrade", EXIT_ROWS, [])
+    eng.day_done(et("10:00"))
+    eng.day_done(et("10:01"))
+    b.positions = [{"contractId": "CON.F.US.MNQ.Z26", "size": 4}]
+    eng.day_done(et("10:02"))
+    b.positions = []
+    eng.day_done(et("10:03"))
+    assert b.flattens == 0 and eng.orphan_checks == 1
+
+
+def test_topstepx_brackets_are_not_swept():
+    eng, b = _orphan_engine("topstepx", EXIT_ROWS, [])
+    for i in range(5):
+        eng.day_done(et("10:00") + pd.Timedelta(minutes=i))
+    assert b.flattens == 0
+
+
+def test_flat_at_the_close_with_leftover_exits_sweeps_them():
+    eng, b = _orphan_engine("crosstrade", EXIT_ROWS, [])
+    eng.flatten(et("16:00"))
+    assert b.flattens == 1 and b.orders == []

@@ -569,3 +569,32 @@ def test_preflight_fails_when_guard_would_block_every_trade(monkeypatch):
     st = AccountState()
     st.roll_day("2026-12-15", cfg)
     assert block_reason(st, 1300.0, cfg) == 0
+
+
+def test_nt_roll_status_follows_the_cme_roll_calendar():
+    import datetime as dt
+    from bridge.config import nt_roll_status
+    assert nt_roll_status("MNQ 03-27", dt.date(2026, 12, 15))[0] == "ok"      # Dec 26 rolled on 2026-12-10
+    assert nt_roll_status("MNQ 12-26", dt.date(2026, 12, 15))[0] == "fail"    # past its roll
+    assert nt_roll_status("MNQ 06-27", dt.date(2026, 12, 15))[0] == "fail"    # back month
+    st, why = nt_roll_status("MNQ 03-27", dt.date(2027, 3, 8))
+    assert st == "warn" and "2027-03-11" in why                              # expiry Fri 19 Mar, roll Thu 11 Mar
+    assert nt_roll_status("MNQ 03-27", dt.date(2027, 3, 11))[0] == "fail"
+
+
+def test_funded_scaling_ceiling_reads_the_account_profit(monkeypatch):
+    """Lucid funded ladder: 20 / 30 / 40 micros below +$1,000 / +$2,000 / above. A session's own P&L starts at $0, so
+    without BRIDGE_ACCOUNT_PROFIT the bot would stay at 20 micros for the life of the account."""
+    from bridge.config import Config
+    from bridge.guards import scaling_cap
+    for k, v in {"BRIDGE_BROKER": "crosstrade", "BRIDGE_PRESET": "LucidFlex 50K", "BRIDGE_STRATEGY": "ltf_sweep",
+                 "CROSSTRADE_INSTRUMENT": "MNQ 03-27", "CROSSTRADE_ACCOUNT": "TEST", "CROSSTRADE_API_KEY": "x" * 20,
+                 "BRIDGE_SCALING_PLAN": "1"}.items():
+        monkeypatch.setenv(k, v)
+    assert scaling_cap(0.0 + Config.from_env(live=False).account_profit, Config.from_env(live=False)) == 20
+    monkeypatch.setenv("BRIDGE_ACCOUNT_PROFIT", "1500")
+    c = Config.from_env(live=False)
+    assert c.account_profit == 1500.0 and scaling_cap(c.account_profit, c) == 30
+    monkeypatch.setenv("BRIDGE_ACCOUNT_PROFIT", "2400")
+    c = Config.from_env(live=False)
+    assert scaling_cap(c.account_profit, c) == 40

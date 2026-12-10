@@ -125,6 +125,12 @@ RETRY_AFTER_S = (3.0, 6.0)
 #: symmetric -- an extra hour awake is electricity, an hour short is an
 #: unattended position.
 CLEAN_CHECKS_REQUIRED = 2
+#: Consecutive minute checks that must see "flat, but exit orders of ours still working" before they are swept
+#: (CrossTrade only). NT8's OCO stop/target is a pair of plain orders: if the position is closed by something else --
+#: the firm's daily-loss liquidation (Lucid's DLL is on open loss), or a hand close -- the pair stays live and a later
+#: touch opens a NEW position with no stop. Three checks ride out the moment between a target fill and the OCO cancel
+#: of its stop, and a single bad positions read (CrossTrade, 2026-11-30).
+ORPHAN_CHECKS_REQUIRED = 3
 
 #: Journal events that mean a setup was dealt with and must not be sent again after a restart. A broker error is not
 #: one of them: that setup is retried, as it would be without a restart.
@@ -191,6 +197,7 @@ class LiveEngine:
     past_deadline: bool = False
     flattened: bool = False
     clean_checks: int = 0
+    orphan_checks: int = 0
     #: Newest bar seen on the last tick, for the late-publication retry.
     last_bar_ts: pd.Timestamp | None = None
     #: Whether an empty open_orders / open_positions from this account can be
@@ -284,6 +291,12 @@ class LiveEngine:
         Named fields only, never ``asdict(cfg)``: the config carries the API key
         and the webhook secret, and a journal is a file that gets copied around.
         """
+        if getattr(self.cfg, "broker", "topstepx") == "crosstrade":
+            from .config import nt_roll_status
+            st, why = nt_roll_status(getattr(self.cfg, "instrument", None))
+            if st != "ok":
+                self.journal.write("contract_roll_" + st, detail=why)
+                log.warning("contract roll: %s", why)
         return self.journal.write(
             "session_start",
             account_id=self.cfg.account_id,
@@ -452,6 +465,10 @@ class LiveEngine:
             self.journal.write("position_seen", account_id=self.cfg.account_id, account_name=self.cfg.account_name,
                                at=now.isoformat())
             self._position_noted = True
+        if not holding and resting:
+            self.orphan_sweep(resting, now)
+        else:
+            self.orphan_checks = 0
         if resting or holding:
             self.clean_checks = 0
             return False
@@ -480,6 +497,39 @@ class LiveEngine:
         self.clean_checks += 1
         return self.clean_checks >= CLEAN_CHECKS_REQUIRED
 
+    def _exits(self, resting) -> list:
+        """Resting orders of ours that are not a pending entry: the stop/target of a bracket."""
+        entries = {str(v) for v in self.outstanding.values()}
+        return [o for o in resting if str(o.get("id")) not in entries]
+
+    def orphan_sweep(self, resting, now: pd.Timestamp) -> bool:
+        """Flat, yet exit orders still work: count it, and on the third consecutive check cancel them by flattening
+        the contract (on a flat account CrossTrade's flatten only cancels orders). If the 'flat' reading were wrong,
+        flattening closes the position instead -- an early exit, never an unprotected one."""
+        if getattr(self.cfg, "broker", "topstepx") != "crosstrade":
+            return False
+        exits = self._exits(resting)
+        if not exits:
+            self.orphan_checks = 0
+            return False
+        self.orphan_checks += 1
+        if self.orphan_checks == 1:
+            self.journal.write("orphan_exits_seen", at=now.isoformat(), n=len(exits),
+                               ids=[str(o.get("id")) for o in exits])
+        if self.orphan_checks < ORPHAN_CHECKS_REQUIRED or not self.empty_proven:
+            return False
+        try:
+            result = self.broker.close_position()
+        except BrokerError as exc:
+            self.journal.write("orphan_sweep_failed", error=str(exc),
+                               why="EXIT ORDERS LEFT WORKING ON A FLAT ACCOUNT -- cancel them in NinjaTrader now")
+            log.error("could not cancel leftover exit orders: %s", exc)
+            return False
+        self.orphan_checks = 0
+        self.journal.write("orphan_exits_swept", at=now.isoformat(), n=len(exits), broker=result)
+        log.warning("position closed outside the bot; cancelled %d leftover exit order(s)", len(exits))
+        return True
+
     def finish(self, now: pd.Timestamp) -> None:
         self.closed = True
         self.finished_clean = True
@@ -504,6 +554,18 @@ class LiveEngine:
             log.error("cannot tell whether a position is open at the flat time (%s); flattening anyway", exc)
             holding = None
         if holding is not None and not holding:
+            # Flat at the close, but a bracket left behind by an outside close would stay live overnight.
+            if getattr(self.cfg, "broker", "topstepx") == "crosstrade":
+                try:
+                    left = self._exits(self.ours(self.broker.open_orders()))
+                except (BrokerError, KeyError, TypeError, ValueError):
+                    left = [None]          # unreadable: sweep anyway; on a flat account it only cancels orders
+                if left:
+                    try:
+                        result = self.broker.close_position()
+                        self.journal.write("flatten_swept_orders", at=now.isoformat(), broker=result)
+                    except BrokerError as exc:
+                        self.journal.write("flatten_sweep_failed", error=str(exc))
             return
         try:
             result = self.broker.close_position()

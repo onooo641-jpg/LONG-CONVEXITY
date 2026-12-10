@@ -58,7 +58,7 @@ def place_sized(
     """
     state.roll_day(day, cfg)
 
-    sized = clamp_size(qty, cfg, realized=state.realized)
+    sized = clamp_size(qty, cfg, realized=state.realized + getattr(cfg, "account_profit", 0.0))
     if sized < 1:
         journal.write(SKIPPED, key=key, why="size clamps to zero", qty=qty)
         return Decision(SKIPPED, f"size {qty} clamps to {sized}", qty=sized)
@@ -99,5 +99,5 @@ def clamp_note(qty: int, sized: int, state: AccountState, cfg: Config) -> str | 
     """A line worth logging when the ceiling cut the size, else None."""
     if sized == qty:
         return None
-    return (f"size {qty} over the {scaling_cap(state.realized, cfg)} ceiling, "
+    return (f"size {qty} over the {scaling_cap(state.realized + getattr(cfg, 'account_profit', 0.0), cfg)} ceiling, "
             f"cut to {sized}")

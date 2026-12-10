@@ -2185,3 +2185,15 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - DLL OFF adds at most +6% in 2024–26 but turns 2021–23 negative.
   Keep 40% consistency and DLL $1,200 ON (the screenshot settings). With 11 + 13 per-account variants tested, the
   current setup is the best single account.
+- 2026-12-10 go-live hardening (Jx: "put the usage to good use"), with no strategy change. Fixes:
+  - **Orphan exits.** A position closed outside the bot (Lucid DLL liquidation or a hand close) left the NT8 OCO
+    stop/target working. A later touch could open an unprotected new position. CrossTrade engines now sweep them
+    after 3 consecutive flat checks. The 16:00 flatten also sweeps them on a flat account; before this fix it returned
+    early and left them working overnight. 6 tests.
+  - **Funded contract ladder.** The bot sized from session P&L only, so a Lucid funded account would have stayed at
+    20 micros for its whole life, against the model's 30 and 40 tiers. The new setting `BRIDGE_ACCOUNT_PROFIT` feeds
+    the ceiling only. 1 test.
+  - **Contract-roll check** in preflight and at session start: MNQ 03-27 rolls on 11 Mar 2027. 1 test.
+  - **Payout and operations guide** matching the model (lock first, 5 days ≥ $150, 50% up to $2,000), added to
+    `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
+  The full test suite passes. Offline preflight with the Lucid Z settings shows 12/12 PASSED, with 1 WARN.

@@ -31,6 +31,34 @@ def front_mnq(today: _dt.date | None = None) -> str:
         if m > 12:
             y, m = y + 1, 1
 
+def nt_roll_status(instrument: str | None, today: _dt.date | None = None) -> tuple[str, str]:
+    """('ok' | 'warn' | 'fail', detail) for a dated NT8 name such as 'MNQ 03-27' on ``today``.
+
+    Same calendar as ``front_mnq``: expiry is the third Friday, volume moves to the next contract on the Thursday
+    8 days before. 'fail' when the name is past its roll or is not the front contract (a back month trades thin);
+    'warn' within 7 days of the roll. Unparseable names are 'warn' (the separate format check handles them)."""
+    import re as _re
+    d = today or _dt.datetime.now(_dt.timezone.utc).date()
+    m = _re.fullmatch(r"\s*(\S+)\s+(\d{2})-(\d{2})\s*", instrument or "")
+    if not m:
+        return "warn", f"cannot read a contract month from {instrument!r}"
+    sym, mon, yr = m.group(1), int(m.group(2)), 2000 + int(m.group(3))
+    if mon not in _QUARTER:
+        return "warn", f"{instrument!r} is not a quarterly month"
+    first = _dt.date(yr, mon, 1)
+    roll = first + _dt.timedelta(days=(4 - first.weekday()) % 7 + 14) - _dt.timedelta(days=8)
+    front = front_mnq(d)                       # e.g. CON.F.US.MNQ.H27
+    code = f"{_QUARTER[mon]}{yr % 100:02d}"
+    if d >= roll:
+        return "fail", f"{instrument} rolled on {roll:%Y-%m-%d}; switch CROSSTRADE_INSTRUMENT to the next quarter"
+    if not front.endswith(code):
+        return "fail", f"{instrument} is not the front contract (front is {front[-3:]}); a back month trades thin"
+    left = (roll - d).days
+    if left <= 7:
+        return "warn", f"{instrument} rolls on {roll:%Y-%m-%d} ({left} days): switch to the next quarter by then ({sym})"
+    return "ok", f"{instrument} is the front contract until the roll on {roll:%Y-%m-%d}"
+
+
 #: Account rules, mirroring the preset table in the Pine scripts.
 #: (profit target, maximum loss limit, daily loss limit, max micro contracts)
 #: tests/test_bridge.py asserts these stay identical to the Pine arrays: two
@@ -155,6 +183,10 @@ class Config:
     #: two markets ever hold opposite directions at once (the firms' cross-account
     #: hedging ban). None = off, which is the right setting for a single market.
     hedge_registry: str | None = None
+    #: Funded scaling plans step up with the ACCOUNT's profit (Lucid: 20 micros below +$1,000, 30 below +$2,000, then
+    #: 40), which one session's realised P&L cannot see. BRIDGE_ACCOUNT_PROFIT = the profit the firm's dashboard shows
+    #: at the last close; only the scaling ceiling reads it (never the target or loss checks).
+    account_profit: float = 0.0
     #: FOMC calendar JSON (fetch job ufomc) for the news blackout (bridge/news.py). None = off.
     news_file: str | None = None
     #: Blackout window around each event, minutes. Topstep: 5 before / 1 after (FOMC). Finotive funded: 2 / 2 on every
@@ -256,6 +288,7 @@ class Config:
             strategy=_strategy(_env("BRIDGE_STRATEGY", "ltf_sweep")),
             market=market,
             hedge_registry=_env("BRIDGE_HEDGE_REGISTRY", None),
+            account_profit=_env("BRIDGE_ACCOUNT_PROFIT", 0.0, float),
             news_file=_env("BRIDGE_NEWS_FILE", None),
             news_before_min=int(_env("BRIDGE_NEWS_BEFORE_MIN", "5")),
             news_after_min=int(_env("BRIDGE_NEWS_AFTER_MIN", "1")),

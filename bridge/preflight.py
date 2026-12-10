@@ -56,6 +56,9 @@ def run(cfg: Config, reach_broker: bool = True, need_webhook: bool = True,
         out.append(Check("NinjaTrader instrument", bool(cfg.instrument) and " " in (cfg.instrument or ""),
                          f"{cfg.instrument!r} -- must be the dated NT8 name, e.g. 'MNQ 12-26' (no continuous "
                          "symbols such as MNQ1!); update it at every roll"))
+        from .config import nt_roll_status
+        st, why = nt_roll_status(cfg.instrument)
+        out.append(Check("contract roll", st != "fail", why, warn=st == "warn"))
     else:
         out.append(Check("username present", bool(cfg.username), cfg.username or "empty"))
 
@@ -75,9 +78,10 @@ def run(cfg: Config, reach_broker: bool = True, need_webhook: bool = True,
                                                        f"+${cfg.lock_at:,.0f}" if cfg.lock_at else "")
                         if cfg.preset in FIRM_PRESETS else "")))
 
-    cap = scaling_cap(0.0, cfg)
+    prof = getattr(cfg, "account_profit", 0.0)
+    cap = scaling_cap(prof, cfg)
     out.append(Check("contract ceiling", cap >= 1,
-                     f"{cap} micros at $0 balance"
+                     f"{cap} micros at ${prof:,.0f} account profit (BRIDGE_ACCOUNT_PROFIT)"
                      + (" (Express Funded scaling ON)" if cfg.scaling_plan
                         else " (flat evaluation cap)")))
 
