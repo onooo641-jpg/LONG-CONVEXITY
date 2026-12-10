@@ -14,3 +14,13 @@
 
 **Output.** `scripts/rollstart2026_20261210.py`, written to `docs/jx_runs/rollstart2026_20261210.txt`. Run twice
 and check the two outputs are identical.
+
+## Result (`docs/jx_runs/rollstart2026_20261210.txt`, re-run identical)
+
+- **2026-01 to 2026-06 starts:**
+  - W: hole $126–732, first payout after 1.0–4.8 months, net $2.5K–5.9K by 2026-10-29;
+  - Z: hole $108–1,008, first payout after 0.6–4.3 months, net **$8.2K–10.0K**.
+- **2026-07 start:** W has no payout yet (−$595); Z +$280.
+- **Mean net to 2026-10-29:** W **$3,208**, Z **$7,660**.
+- **Reading:** 2026 has been good for both, and Z made about 2.4× W with a similar hole. This is the same pattern as
+  2025 starts. Information only.

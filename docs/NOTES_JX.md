@@ -2121,3 +2121,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Not the pre-registered pick (FIRMFIT chose W on 2021–23); this is Jx's choice on 2024–26 and recent starts.
   - Risk kept: Lucid Q3 (running someone else's code) is unanswered, so it is priced as allowed. The friend must not
     trade at Lucid.
+- 2026-12-10 ROLLSTART2026: Lucid 1-account starts in Jan–Jul 2026, run to 29 Oct. Z made $7.7K on average against W's $3.2K, with similar holes (up to about $1K). Jan–Jun starts: Z made $8–10K in 4–10 months. Z leads in 2025 and 2026 starts.
