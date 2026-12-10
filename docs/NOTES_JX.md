@@ -2208,3 +2208,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     snapped). One real difference: 2018-04-27 sized 34 micros against the model's 35.
   - **Fix:** `LiveEngine.send` now sizes from the snapped prices, as the book does.
   - **Run 2:** 111/111 identical. **PASS.**
+
+- **2026-12-10 20:25 check-in:** no new prop data. forward_822 is still at 9 Dec; 10 Dec comes after the NY close
+  (21:00 UTC). There has been no rule-page run since 9 Dec. FILLBAR is settled. Done since 18:25: LUCIDREPLAY PASS,
+  re-run identical. The live bot with the Lucid settings matches the research book on 111/111 days, after one
+  mechanical sizing fix. Waiting on Jx to buy next week.
