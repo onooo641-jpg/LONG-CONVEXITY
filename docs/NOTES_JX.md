@@ -2166,3 +2166,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     The full test suite passes.
   - With the Lucid Z settings plus `BRIDGE_USE_GUARD=0`, offline preflight shows 11/11 PASSED, with 1 WARN.
     No strategy parameters were changed.
+
+- **2026-12-10 16:25 check-in:** no new prop data. forward_822 is still at 9 Dec, and 10 Dec comes after the NY close.
+  There has been no rule-page run since 9 Dec. FILLBAR is settled. Done since 14:25: offline go-live checks found two
+  launch blockers, both fixed (see the entry above):
+  - Lucid Z needs `BRIDGE_USE_GUARD=0`; the new `guard vs risk` preflight check enforces it.
+  - The consistency check is now a WARN instead of a FAIL.
+  The rule gate now counts `restricted` rows, and the full test suite passes. Jx's capital arrives next week; his PC
+  can stay off until test day.
