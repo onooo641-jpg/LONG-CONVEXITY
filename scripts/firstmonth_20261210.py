@@ -11,6 +11,11 @@ import pandas as pd
 
 import scripts.rollstart2_20261209 as R2
 
+
+def rho(a, b):
+    """Spearman rank correlation (no scipy)."""
+    return float(pd.Series(a).rank().corr(pd.Series(b).rank()))
+
 FF, M = R2.FF, R2.M
 CELLS = ["Lucid Z $1,300", "Lucid W $1,300"]
 
@@ -21,17 +26,14 @@ def one(args):
     key = f"R{start:%Y%m}"
     M.WIN[key] = (f"{start:%Y-%m-%d}", M.HI)
     t = FF.accounts(strat, risk, late)[0]
-    raw = R2.curve(firm, t, key).ffill().fillna(0.0)
-    raw.index = pd.to_datetime(raw.index)
-    days = pd.date_range(start, M.HI, freq="D")
-    raw = raw.reindex(raw.index.union(days)).ffill().fillna(0.0).reindex(days)
-    d = np.arange(len(days), dtype=float)
+    raw = R2.curve(firm, t, key).ffill().fillna(0.0)   # daily index from the start date
+    d = np.arange(len(raw), dtype=float)
     s = raw - 49.0 * 12 / 365.25 * d
     at = lambda k: float(s.iloc[min(k, len(s) - 1)])
-    rup = raw.iloc[:31].diff().fillna(0.0)
+    rup = raw.iloc[:31].diff().fillna(raw.iloc[0])
     paid = bool((rup > 0.5).any())
-    resets = int((rup < -0.5).sum()) - 1  # first drop is the eval purchase
-    return args, (at(30), at(395) - at(30), at(len(s) - 1) - at(30), paid, max(resets, 0))
+    resets = max(int((rup < -0.5).sum()) - 1, 0)       # first fee event is the eval purchase
+    return args, (at(30), at(395) - at(30), at(len(s) - 1) - at(30), paid, resets)
 
 
 def main() -> int:
@@ -48,13 +50,13 @@ def main() -> int:
             df = pd.DataFrame([R[(n, s, late)] for s in R2.STARTS], index=R2.STARTS,
                               columns=["m1", "next12", "to_end", "paid", "resets"])
             if late:
-                print(f"  [late check] Spearman m1 vs next12 {df.m1.corr(df.next12, method='spearman'):+.2f}, "
-                      f"vs to_end {df.m1.corr(df.to_end, method='spearman'):+.2f}\n")
+                print(f"  [late check] Spearman m1 vs next12 {rho(df.m1.values, df.next12.values):+.2f}, "
+                      f"vs to_end {rho(df.m1.values, df.to_end.values):+.2f}\n")
                 continue
             print(f"{n} (on-time)")
             print(f"  month-1 cash: median ${df.m1.median():,.0f}, best ${df.m1.max():,.0f}, worst ${df.m1.min():,.0f}")
-            print(f"  Spearman m1 vs next12 {df.m1.corr(df.next12, method='spearman'):+.2f}, "
-                  f"vs to_end {df.m1.corr(df.to_end, method='spearman'):+.2f}")
+            print(f"  Spearman m1 vs next12 {rho(df.m1.values, df.next12.values):+.2f}, "
+                  f"vs to_end {rho(df.m1.values, df.to_end.values):+.2f}")
             grp = np.where(df.paid, "payout in month 1", np.where(df.resets > 0, ">=1 reset in month 1", "no payout, no reset"))
             for g in ("payout in month 1", "no payout, no reset", ">=1 reset in month 1"):
                 x = df.next12[grp == g]

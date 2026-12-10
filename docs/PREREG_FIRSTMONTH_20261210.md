@@ -26,3 +26,18 @@ On-time fills are primary; 1-minute-late fills are reported as a check.
 
 **Output.** `scripts/firstmonth_20261210.py`, written to `docs/jx_runs/firstmonth_20261210.txt`. Run twice and check
 the two outputs are identical.
+
+## Result (`docs/jx_runs/firstmonth_20261210.txt`, re-run identical)
+
+**Verdict: not useful. Month 1 does not tell you enough; follow the cash plan.**
+
+| | Z | W |
+|---|---|---|
+| Month-1 cash: median / worst / best | −$289 / −$529 / +$1,671 | −$209 / −$529 / +$1,253 |
+| Spearman, month 1 vs next 12 months: on-time / late | −0.08 / +0.01 | −0.28 / −0.08 |
+| Stop if month 1 < −$200: later mean, stopped / continued | $4,946 (n=44) / $3,882 (n=14) | $6,940 (n=35) / $5,319 (n=23) |
+
+- Both strategies fail the ≥ 0.30 correlation test.
+- Stopping after a bad first month would have cut the starts that did better afterwards.
+- Z starts with a payout in month 1 (n=7) were all positive over the next 12 months. That is too few to rely on, and it
+  was not a pre-set criterion.

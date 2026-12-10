@@ -2133,3 +2133,6 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   consistency 40%/50% toggle, On Demand Payouts toggle. Matches the modelled rules; buy it with DLL $1,200 ON and consistency
   40%. The 50K PRO ($126) has different payout rules (buffer $52,100, funded 40% consistency) and is not modelled; the 25K
   ($1,000 max loss) cannot hold Z's $1,300 risk. Register price note updated.
+- 2026-12-10 FIRSTMONTH (Jx: "Can I predict based on the first month?"): **no**. Across 58 Lucid starts the first month
+  says nothing about the next 12 months (Z rank correlation −0.08, W −0.28 on-time, ~0 late). A "stop after a bad month"
+  rule would have cut the better starts. First month costs: Z median −$289, worst −$529. `docs/PREREG_FIRSTMONTH_20261210.md`.

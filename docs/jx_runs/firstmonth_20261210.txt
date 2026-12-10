@@ -1,0 +1,20 @@
+FIRSTMONTH: Lucid one account, 58 starts 2021-01..2025-10, to 2026-10; fees, resets, CrossTrade $49/mo
+
+Lucid Z $1,300 (on-time)
+  month-1 cash: median $-289, best $1,671, worst $-529
+  Spearman m1 vs next12 -0.08, vs to_end -0.01
+  payout in month 1        n= 7  next 12 mo mean $  7,551  median $  9,751  >0 100%
+  no payout, no reset      n=14  next 12 mo mean $  1,988  median $  1,048  >0  57%
+  >=1 reset in month 1     n=37  next 12 mo mean $  5,170  median $  5,214  >0  76%
+  stop rule (m1 < -$200): stopped n=44 later mean $4,946; continued n=14 later mean $3,882
+  [late check] Spearman m1 vs next12 +0.01, vs to_end -0.04
+
+Lucid W $1,300 (on-time)
+  month-1 cash: median $-209, best $1,253, worst $-529
+  Spearman m1 vs next12 -0.28, vs to_end -0.07
+  payout in month 1        n= 5  next 12 mo mean $  4,453  median $  2,683  >0  80%
+  no payout, no reset      n=34  next 12 mo mean $  5,696  median $  5,592  >0  91%
+  >=1 reset in month 1     n=19  next 12 mo mean $  7,858  median $  8,148  >0 100%
+  stop rule (m1 < -$200): stopped n=35 later mean $6,940; continued n=23 later mean $5,319
+  [late check] Spearman m1 vs next12 -0.08, vs to_end -0.10
+
