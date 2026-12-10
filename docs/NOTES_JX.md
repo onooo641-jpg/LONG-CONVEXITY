@@ -2128,3 +2128,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **2026-12-10 08:25 check-in:** no new prop data. forward_822 runs to 9 Dec; no rule-page run since 16:25 on 9 Dec. FILLBAR is settled. Done since 06:25: ROLLSTART2026 B, month-by-month cash for one Lucid account in 2026 (Z $11.8K; payouts in 5 of 11 months). Waiting on Jx to buy the account and renew CrossTrade.
 - 2026-12-10 ROLLSTART2026 C (monthly chart, 1 account opened 1 Jan, each calendar year): Z made −$51 in 2024 (needed $1,352 from pocket; red until December), $3.7K in 2025 and $11.8K in 2026. W made $5.1K, $1.3K and $8.2K. Z had a poor 2024 on its own; W did better that year.
 - **2026-12-10 10:25 check-in:** no new prop data (forward_822 to 9 Dec; no rule-page run since 16:25 on 9 Dec). FILLBAR is settled. Done since 08:25: ROLLSTART2026 C, the monthly chart for accounts opened in Jan 2024, 2025 and 2026 (Z −$51 / $3.7K / $11.8K; W $5.1K / $1.3K / $8.2K). Told Jx good and bad months cannot be predicted reliably (no filter: strategy settings are frozen).
+
+- 2026-12-10 (Jx screenshot): Lucid still sells **50K FLEX** at $80.50 with coupon (list $115), reset $80, DLL $1,200 on,
+  consistency 40%/50% toggle, On Demand Payouts toggle. Matches the modelled rules; buy it with DLL $1,200 ON and consistency
+  40%. The 50K PRO ($126) has different payout rules (buffer $52,100, funded 40% consistency) and is not modelled; the 25K
+  ($1,000 max loss) cannot hold Z's $1,300 risk. Register price note updated.

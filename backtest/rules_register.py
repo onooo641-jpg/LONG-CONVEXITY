@@ -41,8 +41,8 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
         "account_caps": ("modelled", LUCID + "11404617", "5 funded per household across products; 10 evals; 5 live."),
         "purchase_limits_availability": ("ok", LUCID + "12945790", "On sale continuously."),
         "fees_price_reset_activation": ("risk", LUCID + "11404620",
-            "Modelled at $80.50 / reset $80 (Jx's checkout 2026-11; may be a promo). At $115: $11.6K touch / $10.5K "
-            "through (#843 D). Jx confirms the price at checkout."),
+            "Modelled at $80.50 / reset $80 (Jx's checkout 2026-11; reconfirmed by Jx screenshot 2026-12-10: list $115, "
+            "$80.50 with coupon, reset $80, DLL $1,200 on, consistency 40%). At $115: $11.6K touch / $10.5K through (#843 D)."),
         "commission": ("modelled", LUCID + "11508978", "MNQ/MES $0.50 per side (#850)."),
         "eval_target_drawdown": ("modelled", LUCID + "12945815", "$3,000 target, $2,000 EOD (close-only), lock +$100."),
         "eval_consistency_min_days_time_limit": ("modelled", LUCID + "12945805", "40%; no time limit; never binds (#851)."),
