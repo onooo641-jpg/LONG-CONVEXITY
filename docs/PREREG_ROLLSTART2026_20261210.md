@@ -48,3 +48,14 @@ and check the two outputs are identical.
   - Every start has been paid by now (the Jul start of W first paid at 4.6 months).
 - **Mean over the 10 starts:** W **$3,054**, Z **$6,967**. November added about $0.9K–1.7K for every
   still-running account.
+
+## Addendum B (2026-12-10): month-by-month cash for one account
+- **Why.** Jx read the start table as monthly profit and asked where November is.
+- **Rule.**
+  - One Lucid account, W or Z at $1,300, started 2026-01-01 and run to 2026-12-01, with the same model as
+    addendum A.
+  - Net cash per calendar month, Jan–Nov 2026: payouts minus fees, resets and $49/mo CrossTrade.
+  - Shown for both on-time and 1-minute-late entry.
+  - Also: an account started 2026-11-01, with its November result.
+- **Output.** `scripts/monthly2026_20261210.py`, written to `docs/jx_runs/monthly2026_20261210.txt`. Run twice and
+  check the two outputs are identical.
