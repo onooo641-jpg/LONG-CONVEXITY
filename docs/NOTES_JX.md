@@ -2136,3 +2136,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-12-10 FIRSTMONTH (Jx: "Can I predict based on the first month?"): **no**. Across 58 Lucid starts the first month
   says nothing about the next 12 months (Z rank correlation −0.08, W −0.28 on-time, ~0 late). A "stop after a bad month"
   rule would have cut the better starts. First month costs: Z median −$289, worst −$529. `docs/PREREG_FIRSTMONTH_20261210.md`.
+
+- **2026-12-10 12:25 check-in:** no new prop data. The late 9 Dec forward_822 run (10:49 UTC) found 9 Dec already
+  logged; 10 Dec comes after the NY close. No rule-page run since 16:25 on 9 Dec. FILLBAR is settled. Done since 10:25:
+  - Jx's screenshot confirms the 50K FLEX at $80.50 / reset $80, DLL $1,200, consistency 40%, matching the model.
+    The 50K PRO ($126) is a different product and not modelled.
+  - Start-up cash for month 1: worst −$529.
+  - FIRSTMONTH: the first month does not predict the next 12 (Z −0.08, W −0.28).
+  Waiting on Jx to buy the account and renew CrossTrade.
