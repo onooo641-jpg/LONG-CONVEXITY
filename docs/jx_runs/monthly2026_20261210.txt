@@ -1,0 +1,20 @@
+Month-by-month net cash, ONE Lucid account at $1,300, payouts minus fees/resets and CrossTrade $49/mo
+
+Account opened 2026-01-01:
+  month       W on-time      W late   Z on-time      Z late
+  2026-01          -290        -210        -290        -210
+  2026-02         1,272       1,349       1,670       1,128
+  2026-03          -370        -210        -290       3,240
+  2026-04          -210        -210        -370        -210
+  2026-05          -209         -49        -130        -130
+  2026-06         2,843       1,270       3,050       3,009
+  2026-07         3,551       3,063       5,351       3,551
+  2026-08           983        -130       1,517       4,458
+  2026-09           -49        -210        -210        -210
+  2026-10          -210        -130        -290        -209
+  2026-11           924         922       1,751       1,751
+  total           8,238       5,458      11,761      16,171
+
+Account opened 2026-11-01, November:
+     W on-time      W late   Z on-time      Z late
+          -130        -130       1,670       1,670

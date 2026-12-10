@@ -59,3 +59,16 @@ and check the two outputs are identical.
   - Also: an account started 2026-11-01, with its November result.
 - **Output.** `scripts/monthly2026_20261210.py`, written to `docs/jx_runs/monthly2026_20261210.txt`. Run twice and
   check the two outputs are identical.
+
+### Addendum B result (`docs/jx_runs/monthly2026_20261210.txt`, re-run identical)
+- **One account opened 2026-01-01, Z, on-time entry.** Net cash by month, Jan–Nov:
+
+  | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov |
+  |---|---|---|---|---|---|---|---|---|---|---|---|
+  | Z on-time | −$290 | +$1,670 | −$290 | −$370 | −$130 | +$3,050 | +$5,351 | +$1,517 | −$210 | −$290 | +$1,751 |
+
+  - Total: $11,761. With late entry the total is $16,171.
+  - W totals: $8,238 on-time, $5,458 late.
+- **Pattern.** 5 of 11 months had payouts, and 6 were small losses of fees, resets and CrossTrade at $49–370. Most of
+  the year's money came in Jun–Aug.
+- **Account opened 2026-11-01.** In November, Z made +$1,670 and W −$130.
