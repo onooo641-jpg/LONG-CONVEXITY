@@ -2197,3 +2197,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - **Payout and operations guide** matching the model (lock first, 5 days ≥ $150, 50% up to $2,000), added to
     `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
   The full test suite passes. Offline preflight with the Lucid Z settings shows 12/12 PASSED, with 1 WARN.
+
+- **2026-12-10 18:25 check-in:** no new prop data. forward_822 is still at 9 Dec; 10 Dec comes after the NY close.
+  There has been no rule-page run since 9 Dec. FILLBAR is settled. Done since 16:25:
+  - ZLEVERS and ZLEVERS2 (no per-account lever beats 50K, $1,300, 40% consistency, DLL on).
+  - Go-live hardening (orphan-exit sweep, funded ladder setting, roll check, payout guide).
+  - LUCIDREPLAY pre-registered and running: the live bot with the Lucid settings against the research book, on 150 days.
