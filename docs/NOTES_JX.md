@@ -2103,3 +2103,12 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     late (the last two started at 00:24 and 07:09).
   - No radar or rule-page run since 16:25. FILLBAR is settled. Nothing to run.
   - The 02:25 check-in picks up the 9 Dec rows.
+- **2026-12-10 02:25 check-in:**
+  - The scheduled forward_822 run for 9 Dec had not started after about 4 hours, so I dispatched it by hand. It is
+    paper only; nothing is sent to a broker.
+  - 9 Dec, $900 risk, net (strict = certain):
+    - Z: +$891 target;
+    - W: +$608 target (a same-bar exit, but the fill was certain);
+    - Session: ASIA −$905, NQ LONDON −$865 and ES LONDON −$945 (all stops); NY no trade; ES NY premise failed;
+    - gap_nq_886: +$887.
+  - The log now has 8 days, still far too few to judge. No rule-page run since 16:25. FILLBAR is settled.
