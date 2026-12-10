@@ -2098,3 +2098,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     budget (W ~$1.1K, Z ~$1.8K; worst $2.0K / $2.7K).
 - **2026-12-09 20:25 check-in:** no new prop data. forward_822 last logged 8 Dec; 9 Dec comes after the NY close. No radar or rule-page run since 16:25. FILLBAR is settled. Nothing new to run; open decisions are Jx's: Z or W for the first Lucid account, and the account count.
 - **2026-12-09 22:25 check-in:** no new prop data. forward_822 logs each day at about 00:30 UTC, so 9 Dec is due about 00:30 on 10 Dec. No radar or rule-page run since 16:25. FILLBAR is settled. Nothing to run; Jx still has to choose Z or W and the number of Lucid accounts.
+- **2026-12-10 00:25 check-in:**
+  - forward_822 for 9 Dec has not run yet. It is scheduled for 22:41 UTC on weekdays, and GitHub usually starts it
+    late (the last two started at 00:24 and 07:09).
+  - No radar or rule-page run since 16:25. FILLBAR is settled. Nothing to run.
+  - The 02:25 check-in picks up the 9 Dec rows.
