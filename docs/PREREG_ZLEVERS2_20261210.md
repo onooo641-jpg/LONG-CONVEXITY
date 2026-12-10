@@ -38,3 +38,19 @@ checkout price is at or below that fee. CNONE cannot be bought and is informatio
 
 **Output.** `scripts/zlevers2_20261210.py`, written to `docs/jx_runs/zlevers2_20261210.txt`. Run twice and check the
 two outputs are identical.
+
+## Result (`docs/jx_runs/zlevers2_20261210.txt`, re-run identical)
+
+**DECISION: keep C40 (40% consistency, DLL $1,200 on). No toggle qualifies.**
+
+| Cell | 2016–20 | 2021–23 | 2024–26 | Worst cash |
+|---|---|---|---|---|
+| **C40 (current)** | **$1,325** | **$2,981** | **$5,794** | **$2,402** |
+| C50 @ $80.50 (same as CNONE) | $1,342 | $2,872 | $5,794 | $2,784 |
+| DLL off, $1,300 @ $80.50 | $288 | −$54 | $6,137 | $3,923 |
+| DLL off, $1,500 @ $80.50 | $236 | $927 | $5,877 | $3,282 |
+
+- **Consistency 40% vs 50%.** The two are equal in 2024–26. 50% is the same as having no rule at all, so the rule
+  barely binds. 40% is slightly better in 2021–23 because of path effects.
+- **DLL off.** It adds at most +6% in 2024–26. 2016–23 collapse, because the $1,200 cap on open loss saves money on
+  bad days. A higher fee makes it worse.

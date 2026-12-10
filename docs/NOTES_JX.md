@@ -2180,3 +2180,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Bigger accounts: 100K/150K need $10–17K cash and lose in 2016–23.
   - Payout timing: immediate payout ties in 2024–26 and is worse in 2021–23.
   - Remaining profit lever: more accounts (up to 5) or a second account running W, when capital allows.
+- 2026-12-10 ZLEVERS2 (Jx: "per account"): the checkout toggles do not help.
+  - Consistency 50% ties 2024–26 and is slightly worse in 2021–23.
+  - DLL OFF adds at most +6% in 2024–26 but turns 2021–23 negative.
+  Keep 40% consistency and DLL $1,200 ON (the screenshot settings). With 11 + 13 per-account variants tested, the
+  current setup is the best single account.
