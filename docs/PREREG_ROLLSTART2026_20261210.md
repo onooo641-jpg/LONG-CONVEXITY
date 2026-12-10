@@ -72,3 +72,16 @@ and check the two outputs are identical.
 - **Pattern.** 5 of 11 months had payouts, and 6 were small losses of fees, resets and CrossTrade at $49–370. Most of
   the year's money came in Jun–Aug.
 - **Account opened 2026-11-01.** In November, Z made +$1,670 and W −$130.
+
+## Addendum C (2026-12-10): the same monthly chart for 2024 and 2025
+- **Why.** Jx asked for the monthly chart for 2024, 2025 and 2026.
+- **Rule.**
+  - One Lucid account, W or Z at $1,300, on-time entry (the same choice as the addendum B chart), with the same model.
+  - Accounts are opened 2024-01-01, 2025-01-01 and 2026-01-01. Each is followed through its own calendar year; 2026
+    runs to 2026-11.
+  - Per month: net cash (payouts minus fees, resets and $49 CrossTrade) and the running total.
+  - "From your pocket" is new money needed that month: the amount by which the running total falls below its previous
+    low, counted only while the running total is below 0.
+  - Late-entry totals are printed too.
+- **Output.** `scripts/monthly3y_20261210.py`, written to `docs/jx_runs/monthly3y_20261210.txt`. Run twice and check
+  the two outputs are identical.
