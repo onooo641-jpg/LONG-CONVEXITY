@@ -85,3 +85,17 @@ and check the two outputs are identical.
   - Late-entry totals are printed too.
 - **Output.** `scripts/monthly3y_20261210.py`, written to `docs/jx_runs/monthly3y_20261210.txt`. Run twice and check
   the two outputs are identical.
+
+### Addendum C result (`docs/jx_runs/monthly3y_20261210.txt`, re-run identical)
+One account opened on 1 Jan and followed through that calendar year, on-time entry.
+
+| Year | Z made | Z from pocket | W made | W from pocket | Late entry: Z / W |
+|---|---|---|---|---|---|
+| 2024 | −$51 | $1,352 | $5,104 | $837 | $1,088 / $4,538 |
+| 2025 | $3,744 | $258 | $1,328 | $0 | $2,924 / $483 |
+| 2026 (to Nov) | $11,761 | $290 | $8,238 | $290 | $16,171 / $5,458 |
+
+- In 2024, Z ran in the red until December: 10 of its 12 months lost money. W did better in 2024; Z did better in
+  2025 and 2026.
+- Each chart stops at year end. The 2024–26 per-year averages and the ROLLSTART start figures follow accounts that
+  keep running across year ends, so they are not the sum of these three charts.
