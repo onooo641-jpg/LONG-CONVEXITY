@@ -36,3 +36,15 @@ and check the two outputs are identical.
   - The script also prints the last day each account's series reaches, to show the data was used to the end.
 - **Output.** `scripts/rollstart2026b_20261210.py`, written to `docs/jx_runs/rollstart2026b_20261210.txt`. Run
   twice and check the two outputs are identical.
+
+### Addendum A result (`docs/jx_runs/rollstart2026b_20261210.txt`, re-run identical)
+- The data was used to the end: the last trade exit is 2026-12-01 for both strategies.
+- **Jan–Jun 2026 starts, net to 2026-12-01:**
+  - W: $3.4K–6.8K;
+  - Z: **$10.0K–11.8K**.
+- **Jul–Oct 2026 starts, 2–5 months in:**
+  - W: $0.3K–0.7K;
+  - Z: $1.1K–2.0K.
+  - Every start has been paid by now (the Jul start of W first paid at 4.6 months).
+- **Mean over the 10 starts:** W **$3,054**, Z **$6,967**. November added about $0.9K–1.7K for every
+  still-running account.

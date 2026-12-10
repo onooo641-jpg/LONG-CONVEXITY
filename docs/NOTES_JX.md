@@ -2122,3 +2122,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - Risk kept: Lucid Q3 (running someone else's code) is unanswered, so it is priced as allowed. The friend must not
     trade at Lucid.
 - 2026-12-10 ROLLSTART2026: Lucid 1-account starts in Jan–Jul 2026, run to 29 Oct. Z made $7.7K on average against W's $3.2K, with similar holes (up to about $1K). Jan–Jun starts: Z made $8–10K in 4–10 months. Z leads in 2025 and 2026 starts.
+- 2026-12-10 ROLLSTART2026 A: the minute data already runs to 1 Dec 2026; 29 Oct was only the fixed end of the test window. Extended to 1 Dec, Jan–Jun 2026 starts made Z $10–11.8K against W $3.4–6.8K. Jul–Oct starts are 2–5 months in: Z $1.1–2.0K, W $0.3–0.7K. Mean: Z $7.0K, W $3.1K. Dec 2–9 is only in the forward paper log (Yahoo).
