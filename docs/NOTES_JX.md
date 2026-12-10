@@ -2174,3 +2174,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   - The consistency check is now a WARN instead of a FAIL.
   The rule gate now counts `restricted` rows, and the full test suite passes. Jx's capital arrives next week; his PC
   can stay off until test day.
+- 2026-12-10 ZLEVERS (Jx: "Can we improve anything like profits?"): **no lever beats the current plan.** One Lucid account
+  with Z is best at 50K and $1,300 risk: $5,794/yr in 2024–26, $2,981 in 2021–23, $1,325 in 2016–20, cash $2,402.
+  - Other risk levels: $900–1,100 earn less; $1,500–2,000 earn less because the open-loss DLL cuts winners.
+  - Bigger accounts: 100K/150K need $10–17K cash and lose in 2016–23.
+  - Payout timing: immediate payout ties in 2024–26 and is worse in 2021–23.
+  - Remaining profit lever: more accounts (up to 5) or a second account running W, when capital allows.

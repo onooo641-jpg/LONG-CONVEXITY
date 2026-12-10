@@ -50,3 +50,26 @@ If more than one cell qualifies, the one with the higher VALIDATE wins. Otherwis
 
 **Output.** `scripts/zlevers_20261210.py`, written to `docs/jx_runs/zlevers_20261210.txt`. Run twice and check the two
 outputs are identical.
+
+## Result (`docs/jx_runs/zlevers_20261210.txt`, re-run identical)
+
+**DECISION: keep R1300, the current plan (50K, $1,300, lock first). No cell qualifies.**
+
+$/yr for one account. "Cash" is the worst need across the three windows.
+
+| Cell | 2016–20 | 2021–23 | 2024–26 | Cash |
+|---|---|---|---|---|
+| R900 | $77 | $167 | $3,854 | $3,927 |
+| R1100 | $3 | $379 | $4,918 | $3,684 |
+| **R1300** | **$1,325** | **$2,981** | **$5,794** | **$2,402** |
+| R1500 | $922 | $2,711 | $2,440 | $4,304 |
+| R1700 | $323 | $2,575 | $1,928 | $4,318 |
+| R2000 | $248 | $853 | $1,731 | $3,925 |
+| 100K at $1,300 / $1,950 | −$1,767 / $357 | −$1,781 / $670 | $2,798 / $4,360 | $10.1K / $12.3K |
+| 150K at $1,300 / $2,925 | −$2,962 / −$88 | −$1,742 / $907 | $3,003 / $2,960 | $14.0K / $16.7K |
+| IMM (immediate payout) | $1,360 | $1,554 | $5,778 | $1,982 |
+
+- **Risk.** $1,300 is the peak. Above it, Lucid's $1,200 daily limit (applied on open loss) cuts more winning trades
+  before they recover.
+- **Account size.** Bigger accounts cost more and need $10–17K cash.
+- **Payout timing.** Immediate payout ties in 2024–26 and loses in 2021–23.
