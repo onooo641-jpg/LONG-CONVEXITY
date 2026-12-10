@@ -445,7 +445,9 @@ def names(checks):
 
 
 def test_preflight_passes_a_complete_configuration():
-    checks = preflight.run(cfg(), reach_broker=False)
+    # $900 is the bridge's default risk; at $1,000 on Topstep 50K the guard blocks every trade (full stop == daily
+    # limit), which the 'guard vs risk' check now reports (2026-12-10).
+    checks = preflight.run(cfg(), reach_broker=False, risk_usd=900.0)
     assert all(c.ok for c in checks), [c for c in checks if not c.ok]
 
 
@@ -527,3 +529,43 @@ def test_lucid_funded_scaling_plan_uses_lucids_tiers_not_topsteps():
     topstep = cfg(scaling_plan=True)
     assert [scaling_cap(x, topstep) for x in (1000.0, 1500.0, 2000.0)] == [20, 30, 50]
     assert scaling_cap(0.0, cfg(preset="LucidFlex 50K", scaling_plan=False, max_contracts=40)) == 40   # evaluation: no plan
+
+
+def test_preflight_consistency_over_cap_warns_not_fails(monkeypatch):
+    """Lucid Z at $1,300 risk: one winning day can top the 40% cap. That raises the target (priced in the model),
+    so preflight must WARN, not FAIL (2026-12-10: the FAIL would have blocked Jx's first launch)."""
+    from bridge.config import Config
+    from bridge.preflight import run
+    for k, v in {"BRIDGE_BROKER": "crosstrade", "BRIDGE_PRESET": "LucidFlex 50K", "BRIDGE_STRATEGY": "ltf_sweep",
+                 "CROSSTRADE_INSTRUMENT": "MNQ 03-27", "CROSSTRADE_ACCOUNT": "TEST",
+                 "CROSSTRADE_API_KEY": "x" * 20}.items():
+        monkeypatch.setenv(k, v)
+    cfg = Config.from_env(live=False)
+    hi = {c.name: c for c in run(cfg, reach_broker=False, need_webhook=False, risk_usd=1300.0)}["consistency target"]
+    lo = {c.name: c for c in run(cfg, reach_broker=False, need_webhook=False, risk_usd=900.0)}["consistency target"]
+    assert hi.ok and hi.warn and "3,250" in hi.detail
+    assert lo.ok and not lo.warn
+
+
+def test_preflight_fails_when_guard_would_block_every_trade(monkeypatch):
+    """LucidFlex 50K at $1,300 with the guard ON blocks nearly every signal; the figures assume guard OFF."""
+    from bridge.config import Config
+    from bridge.guards import AccountState, block_reason
+    from bridge.preflight import run
+    for k, v in {"BRIDGE_BROKER": "crosstrade", "BRIDGE_PRESET": "LucidFlex 50K", "BRIDGE_STRATEGY": "ltf_sweep",
+                 "CROSSTRADE_INSTRUMENT": "MNQ 03-27", "CROSSTRADE_ACCOUNT": "TEST",
+                 "CROSSTRADE_API_KEY": "x" * 20}.items():
+        monkeypatch.setenv(k, v)
+    cfg = Config.from_env(live=False)
+    st = AccountState()
+    st.roll_day("2026-12-15", cfg)
+    assert block_reason(st, 1300.0, cfg) != 0          # the behaviour the check exists for
+    on = {c.name: c for c in run(cfg, reach_broker=False, need_webhook=False, risk_usd=1300.0)}
+    assert not on["guard vs risk"].ok and "BRIDGE_USE_GUARD=0" in on["guard vs risk"].detail
+    monkeypatch.setenv("BRIDGE_USE_GUARD", "0")
+    cfg = Config.from_env(live=False)
+    off = {c.name: c for c in run(cfg, reach_broker=False, need_webhook=False, risk_usd=1300.0)}
+    assert "guard vs risk" not in off and all(c.ok for c in off.values())
+    st = AccountState()
+    st.roll_day("2026-12-15", cfg)
+    assert block_reason(st, 1300.0, cfg) == 0

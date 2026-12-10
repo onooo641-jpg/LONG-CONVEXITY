@@ -2151,3 +2151,18 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
     go-live about Tue 15 Dec after two dry runs.
   - Added these facts and the timeline to `docs/HANDOFF_GO_LIVE_CROSSTRADE.md`.
   Waiting on Jx to buy.
+- 2026-12-10 (Jx has no capital until next week; offline go-live checks with the Lucid Z settings found two launch blockers):
+  - **The guard would have blocked nearly every Z trade.** With `BRIDGE_USE_GUARD` at its default of 1 and `--risk 1300`,
+    `block_reason` refuses any trade whose full stop is at or above Lucid's $1,200 daily limit. After any small loss it
+    also refuses because the stop is too close to the trailing loss limit. The Lucid figures take every trade, since
+    `recycle()` guards default to off. Fixes:
+    - The settings now require `BRIDGE_USE_GUARD=0`.
+    - Preflight has a new `guard vs risk` check that FAILs when the guard would block every trade.
+    - New test `test_preflight_fails_when_guard_would_block_every_trade`.
+  - **Preflight FAILed on consistency.** A $1,300 winning day is over Lucid's 40% x $3,000 cap. This only raises the
+    target (config.py says "not a failure"), and the model prices it. It is now a WARN.
+  - **Rule gate.** Goat's `restricted` Malaysia row was silently dropped from the gate's counts, and
+    `test_rules_register` was failing. `restricted` now counts as BLOCKED, and any unrecognised status is reported.
+    The full test suite passes.
+  - With the Lucid Z settings plus `BRIDGE_USE_GUARD=0`, offline preflight shows 11/11 PASSED, with 1 WARN.
+    No strategy parameters were changed.

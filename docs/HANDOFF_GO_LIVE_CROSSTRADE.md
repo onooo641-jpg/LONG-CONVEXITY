@@ -328,13 +328,14 @@ and run things there. This file carries the context between them.
 | `CROSSTRADE_ACCOUNT` | the Lucid account name, as shown in NinjaTrader |
 | Risk argument | `--risk 1300` (the size the figures use). Every full stop above $1,200 is cut by Lucid's soft daily limit. |
 | Target | `BRIDGE_TARGET_R` stays unset: the friend's frozen 1:1 target |
+| `BRIDGE_USE_GUARD` | `0` (**required**, added 2026-12-10). With the guard ON, a $1,300 stop is over Lucid's $1,200 daily limit, so the bot blocks nearly every signal. The figures take every trade and let Lucid's soft daily limit cut the loss at $1,200. Preflight now fails with the guard ON at this risk (`guard vs risk`). |
 
 **Order of steps.**
 1. Jx buys 1 LucidFlex 50K and confirms the price at checkout.
 2. Jx renews CrossTrade at $49/mo. The trial ended about 4 Dec, so the nightly sim dry runs have stopped since then.
 3. Jx checks whether the NinjaTrader trial ended about 10 Dec, and whether Lucid's account comes with a NinjaTrader
    or data connection. This is not verified here; Lucid's setup email or help centre says.
-4. On the PC: `git pull`, then `uv run python -m bridge.live --preflight` with the variables above. Then
+4. On the PC: `git pull`, then `uv run python -m bridge.live --preflight --risk 1300` with the variables above. The expected result is `PREFLIGHT PASSED` with one `[WARN] consistency target`: a $1,300 winning day lifts the evaluation target to about $3,250, which the model already prices. Then
    `--exit-test` on Sim101, which is still open: there is no `exit_probe_ok` in NOTES_JX.
 5. Run `--roundtrip` once on the Lucid account; it places one far-off 1-lot order and cancels it.
 6. Run a dry run for 1–2 nights on the Lucid account without `--live`. Compare the journal with the forward_822

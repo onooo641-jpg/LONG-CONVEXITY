@@ -29,6 +29,7 @@ class Check:
     name: str
     ok: bool
     detail: str
+    warn: bool = False   # passes, but worth reading: a rule that moves a goalpost rather than failing the account
 
 
 def _mask(value: str) -> str:
@@ -92,14 +93,17 @@ def run(cfg: Config, reach_broker: bool = True, need_webhook: bool = True,
         # it raises the profit target, which is the kind of thing you notice
         # weeks later while wondering why you have not passed.
         biggest = risk_usd
-        out.append(Check("consistency target", biggest <= cap,
+        # Over the cap is a WARN, not a FAIL (config.CONSISTENCY: "Not a failure -- it moves the goalposts").
+        # The research model prices the rising target already (rules_register eval_consistency, #851), so a
+        # FAIL here would block a launch the figures assume.
+        out.append(Check("consistency target", True,
                          f"best day may not exceed ${cap:,.0f} "
                          f"({cfg.consistency:.0%} of the ${cfg.profit_target:,.0f} target). "
                          f"One trade a day at ${biggest:,.0f} risk tops out near "
                          f"${biggest:,.0f}"
                          + ("" if biggest <= cap else
                             f" -- over the cap, so the target would rise to "
-                            f"${biggest / cfg.consistency:,.0f}")))
+                            f"${biggest / cfg.consistency:,.0f}"), warn=biggest > cap))
 
     out.append(Check("session window", 0 < cfg.cutoff_minute <= 16 * 60,
                      f"places orders until {cfg.cutoff_minute // 60:02d}:"
@@ -115,6 +119,22 @@ def run(cfg: Config, reach_broker: bool = True, need_webhook: bool = True,
                      ("ON -- blocks near the loss limit" if cfg.use_guard
                       else "OFF -- will trade into the loss limit; correct only for "
                            "an evaluation you would re-buy")))
+    if cfg.use_guard:
+        # 2026-12-10: at LucidFlex 50K with --risk 1300 the guard blocks nearly every signal (a full stop is over the
+        # $1,200 daily limit, and 1.5x the risk is over the $2,000 loss limit after any small loss). The research
+        # figures (backtest/recycle.py combine_guard/funded_guard default False) take every trade and let the firm's
+        # soft daily limit cut the loss, so a guard that blocks every trade is a different strategy, not a safety net.
+        dll_block = risk_usd >= cfg.daily_loss_limit
+        mll_block = risk_usd * cfg.safety_mult >= cfg.max_loss_limit
+        out.append(Check("guard vs risk", not (dll_block or mll_block),
+                         (f"${risk_usd:,.0f} risk fits under the daily ${cfg.daily_loss_limit:,.0f} and "
+                          f"{cfg.safety_mult:g}x under the loss limit ${cfg.max_loss_limit:,.0f}")
+                         if not (dll_block or mll_block) else
+                         (f"guard ON would block nearly every trade at ${risk_usd:,.0f} risk ("
+                          + ("full stop >= daily limit" if dll_block else "")
+                          + (", " if dll_block and mll_block else "")
+                          + (f"{cfg.safety_mult:g}x risk >= loss limit" if mll_block else "")
+                          + "); the figures assume every trade is taken: set BRIDGE_USE_GUARD=0")))
 
     # The bracket arithmetic, shown rather than trusted. A stop 20 points from
     # a 100.00 entry on a 0.25 tick is 80 ticks; anything else here is wrong.
@@ -295,7 +315,7 @@ def report(checks: list[Check]) -> bool:
     """Print the result; return True when everything passed."""
     width = max(len(c.name) for c in checks)
     for c in checks:
-        print(f"  [{'PASS' if c.ok else 'FAIL'}] {c.name:<{width}}  {c.detail}")
+        print(f"  [{'FAIL' if not c.ok else 'WARN' if c.warn else 'PASS'}] {c.name:<{width}}  {c.detail}")
     passed = all(c.ok for c in checks)
     print(f"\n{'PREFLIGHT PASSED' if passed else 'PREFLIGHT FAILED'} -- "
           f"{sum(c.ok for c in checks)}/{len(checks)} checks")

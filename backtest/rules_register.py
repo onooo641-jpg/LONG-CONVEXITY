@@ -353,7 +353,10 @@ REGISTER["IQ Capital Flex 50K (own streams #860)"] = {
 def status(product: str) -> dict[str, list[str]]:
     rows = REGISTER[product]
     out = {"missing": [c for c in CATEGORIES if c not in rows]}
-    for s in ("unknown", "risk", "modelled", "ok"):
+    # "restricted" = the firm's own rule shuts Jx out (e.g. Malaysia at checkout): blocks the product like "unknown".
+    # Any other status is a typo and is reported as unknown rather than dropped (2026-12-10: Goat's row vanished).
+    out["bad_status"] = [c for c, v in rows.items() if v[0] not in ("unknown", "risk", "modelled", "ok", "restricted")]
+    for s in ("unknown", "risk", "modelled", "ok", "restricted"):
         out[s] = [c for c, v in rows.items() if v[0] == s]
     return out
 
