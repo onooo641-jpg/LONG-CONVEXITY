@@ -1,0 +1,179 @@
+Futures Instrument List | Finotive Futures
+Help center
+Powered by
+All collections Getting Started Futures Instrument List
+Futures Instrument List
+Copy for LLM
+Finotive Futures accounts can trade the following instruments:
+Category
+Instrument
+Symbol
+Exchange
+Equity Index
+E-Mini S&P 500 Futures
+ES
+CME
+Equity Index
+Micro E-Mini S&P 500
+MES
+CME
+Equity Index
+E-Mini Nasdaq 100 Futures
+NQ
+CME
+Equity Index
+Micro E-Mini Nasdaq 100
+MNQ
+CME
+Equity Index
+E-Mini Russell 2000
+RTY
+CME
+Equity Index
+Micro E-Mini Russell 2000
+M2K
+CME
+Equity Index
+Nikkei 225 USD Futures
+NKD
+CME
+Equity Index
+E-Mini Dow Jones ($5)
+YM
+CBOT
+Equity Index
+Micro E-Mini Dow Jones
+MYM
+CBOT
+Currency
+Australian Dollar Futures
+6A
+CME
+Currency
+British Pound Futures
+6B
+CME
+Currency
+Canadian Dollar Futures
+6C
+CME
+Currency
+Euro FX Futures
+6E
+CME
+Currency
+Japanese Yen Futures
+6J
+CME
+Currency
+Swiss Franc Futures
+6S
+CME
+Currency
+New Zealand Dollar Futures
+6N
+CME
+Currency
+E-Micro AUD/USD Futures
+M6A
+CME
+Currency
+E-Micro EUR/USD Futures
+M6E
+CME
+Interest Rate
+5-Year Treasury Note Futures
+ZF
+CBOT
+Interest Rate
+2-Year Treasury Note Futures
+ZT
+CBOT
+Agricultural
+Lean Hogs Futures
+HE
+CME
+Agricultural
+Live Cattle Futures
+LE
+CME
+Agricultural
+Corn Futures
+ZC
+CBOT
+Agricultural
+Soybean Futures
+ZS
+CBOT
+Agricultural
+Wheat Futures
+ZW
+CBOT
+Agricultural
+Soybean Meal Futures
+ZM
+CBOT
+Agricultural
+Soybean Oil Futures
+ZL
+CBOT
+Metals
+Gold Futures (100 oz)
+GC
+COMEX
+Metals
+E-Micro Gold Futures (10 oz)
+MGC
+COMEX
+Metals
+Silver Futures (5000 oz)
+SI
+COMEX
+Metals
+Copper Futures
+HG
+COMEX
+Metals
+Micro Copper Futures
+MHG
+COMEX
+Metals
+Platinum Futures
+PL
+NYMEX
+Energy
+Crude Oil Futures (WTI)
+CL
+NYMEX
+Energy
+E-Mini Crude Oil Futures
+QM
+NYMEX
+Energy
+Micro Crude Oil Futures
+MCL
+NYMEX
+Energy
+Natural Gas Futures (Henry Hub)
+NG
+NYMEX
+Energy
+E-Mini Natural Gas Futures
+QG
+NYMEX
+Energy
+RBOB Gasoline Futures
+RB
+NYMEX
+Crypto
+Micro Bitcoin Futures
+MBT
+CME
+Crypto
+Micro Ether Futures
+MET
+CME
+Did this answer your question?
+😞
+😐
+😁

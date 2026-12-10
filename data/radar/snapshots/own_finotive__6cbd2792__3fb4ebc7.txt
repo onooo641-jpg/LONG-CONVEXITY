@@ -1,0 +1,12 @@
+How Do Futures Prop Accounts Work? | Finotive Futures
+Help center
+All collections Getting Started How Do Futures Prop Accounts Work?
+How Do Futures Prop Accounts Work?
+Copy for LLM
+You purchase a simulated trading account for a one-time fee. Depending on the product you choose, you either pass an evaluation stage first or start funded immediately. Either way, you trade on a simulated account balance while following Finotive Futures' Trading Rules and Guidelines.
+Once you meet the eligibility conditions for your account type, you request a payout through your Dashboard, and Finotive Futures pays you your Reward Split of the eligible profit. The account balance itself stays simulated throughout, it's only the payout you receive that is real money.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

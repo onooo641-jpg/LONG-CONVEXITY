@@ -7,11 +7,12 @@ Payouts, fees and billing
 Commissions, exchange fees and market data
 Commissions, exchange fees and market data
 Per-symbol fees and data options.
-October 13, 2026
+Updated in the last hour
 Table of contents
 All fees are per round turn: a $0.04 regulatory fee plus the exchange fee.
+For simulated accounts, the table lists the rates per round turn. No order is placed on an exchange on your behalf.
 Symbol
-Product
+Instrument
 Total
 /ES · /NQ · /RTY · /EMD · /YM
 E-mini equity index
@@ -87,8 +88,8 @@ Livestock
 $4.24
 DX Feed commissions: $1.60 for micros and $5.00 for standard contracts, round trip.
 Market data
-Level 1 data is free in the challenge and Sim Funded stages: bid/ask, volume, open interest, time and sales.
-Level 2 data is $39 a month from your dashboard: ladders, market depth and order sizes.
+Level 1 data is included at no additional charge during the Evaluation and Elite Account stages, both of which use simulated accounts. It covers bid and ask prices, volume, open interest, and time and sales.
+Level 2 data is an optional USD 39 monthly upgrade available in your dashboard. It adds depth of market, order sizes and price ladders.
 Live accounts buy and maintain their own exchange data.
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

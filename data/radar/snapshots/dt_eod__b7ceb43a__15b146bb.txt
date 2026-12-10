@@ -6,6 +6,7 @@ Search ⌘ K
 Evaluation Accounts
 Pro Accounts
 General
+DT-Games and Arcade Rules
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -100,9 +101,9 @@ At checkout, S2F appears as Instant and S2L as Live . Pro Accounts keep the draw
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Evaluation
+Trail Pro Account
 Trail Drawdown
 EOD Drawdown
-S2F Account
 S2F Drawdown
 On this page
 Which plan is for you

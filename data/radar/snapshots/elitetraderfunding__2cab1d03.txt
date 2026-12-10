@@ -18,7 +18,7 @@ LIVE ELITE split 80% to you
 Minimum withdrawal $250
 Reward approval, LIVE ELITE start 48-hour guarantee
 Paid via Rise (ACH or crypto)
-Sim payout cap $25,000 per trader
+Sim payout cap $25,000 per trader per SIM round
 Recent payouts, paid to real traders
 This is the same live feed that runs on our homepage: actual withdrawals, paid to actual funded traders around the world. It is not a highlight reel we curated.
 Want to watch them roll in? Traders post their payouts every day in the payout-success channel of our Discord community .
@@ -27,13 +27,13 @@ We get messages from traders every week. The surprising part is what they thank 
 That is the outcome we are built for. A payout is evidence that something clicked: you managed your risk, controlled your emotions, and let an edge play out. The number on the withdrawal is just the receipt. What it represents is the skill, and the skill is what lasts.
 How payouts work
 Per-cycle minimum $100
-Sim payout cap $25,000 per trader
+Sim payout cap $25,000 per trader per SIM round
 LIVE ELITE split 80% to you
 Once you are Elite Sim-Funded and eligible, you request payouts from your dashboard. Each payout cycle has a $100 minimum and a maximum that scales with your account size and how many cycles you have completed. A $50K account, for instance, can request $100 to $1,250 in its first cycle and grows toward $2,000 in later cycles. You keep up to 100% of your simulated profits. Our 48-hour guarantee covers approval of eligible Elite Sim-Funded Rewards and the start of eligible LIVE ELITE transitions, with exceptions (see the Terms).
 Worked example: a $50K account
 First cycle: request anywhere from $100 up to $1,250 . As you complete more cycles, the per-cycle maximum grows toward $2,000 . The $100 per-cycle request minimum is separate from the $250 LIVE ELITE withdrawal minimum that applies once you transition to real capital.
-You keep requesting cycle after cycle until your cumulative payouts reach $25,000 per trader. That is not a wall. It is a doorway. Hit it and you transition to LIVE ELITE, where you trade real capital on an 80/20 split with uncapped payouts, a withdrawal request every trading day processed on business days, and a $250 minimum. Everything is paid through Rise via ACH or crypto.
-See the full per-cycle amounts by account size in the payout amounts help article , and read why $25K is a doorway, not a ceiling, in our payout cap explainer .
+Sim payouts are capped at $25,000 per trader per SIM round. Traders qualify for LIVE ELITE consideration after 1 Reward, 5 Active Trade Days, or $1,000 in total Rewards, with promotion at our discretion. On LIVE ELITE you trade real capital on an 80/20 split with uncapped payouts, a withdrawal request every trading day processed on business days, and a $250 minimum. Everything is paid through Rise via ACH or crypto.
+See the full per-cycle amounts by account size in the payout amounts help article , and read why $25K isn't your ceiling in our payout cap explainer .
 Active Trade Days: built to make you consistent
 Every payout cycle requires a set number of Active Trade Days (ATD). On standard Elite plans that is 8 for your first cycle and 10 for each one after; Direct to Funded varies by account size (5, 10, 15, or 20 per cycle). An Active Trade Day is a day you actually trade and meet your plan's criteria. It is not busywork. It is the mechanism, on purpose.
 Plan ATD required
@@ -93,13 +93,9 @@ About Us
 Contact Us
 Purchase Guarantee
 Plans & Products
-All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
 Tools
-ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
 Quick Links
-Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
 Legal
-Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
 Socials
 Discord
 X
@@ -137,6 +133,7 @@ Trade Copier Disclaimer
 Terms of Service
 Data Disclaimer
 Beat the Beast Rules
+Boomeo AI Data Sharing
 Socials
 Discord
 X
@@ -168,7 +165,7 @@ Outstanding Customer Service and Support!
 Throughout my trading journey with Elite Trader Funding, I have made several mistakes that required assistance from their support team. Each time, they have been understanding, accommodating, and willing to help resolve the situation.
 Having worked with several other proprietary trading firms, I can say from personal experience that not all companies provide this level of customer service or flexibility.
 Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with their traders rather than simply dismiss their concerns speaks volumes about the company.
-I genuinely appreciate their professionalism, understanding, and commitment to customer satisfaction. I would highly recommend Elite Trader Funding to anyone looking for a prop firm that truly supports its traders.
+I genuinely appreciate their professionalism, understanding, and commitment to customer satisfaction. I would highly recommend Elite Trader Funding to anyone looking for a prop firm that truly supports its traders. wesley burnett
 The kind of firm that let's you get in cheap. Gregory Connell
 Easy to use and pay outs are smooth. Omar Mayen
 Always quick with responses to queries Van Gend Botha
@@ -182,7 +179,7 @@ Outstanding Customer Service and Support!
 Throughout my trading journey with Elite Trader Funding, I have made several mistakes that required assistance from their support team. Each time, they have been understanding, accommodating, and willing to help resolve the situation.
 Having worked with several other proprietary trading firms, I can say from personal experience that not all companies provide this level of customer service or flexibility.
 Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with their traders rather than simply dismiss their concerns speaks volumes about the company.
-I genuinely appreciate their professionalism, understanding, and commitment to customer satisfaction. I would highly recommend Elite Trader Funding to anyone looking for a prop firm that truly supports its traders.
+I genuinely appreciate their professionalism, understanding, and commitment to customer satisfaction. I would highly recommend Elite Trader Funding to anyone looking for a prop firm that truly supports its traders. wesley burnett
 The kind of firm that let's you get in cheap. Gregory Connell
 Easy to use and pay outs are smooth. Omar Mayen
 Always quick with responses to queries Van Gend Botha
@@ -190,11 +187,10 @@ I been with elite for over 3 years but never got a payout, I been close so many 
 Great communication and support MontyZ
 Price if evaluation Anita Hampton
 Top Funding. Jan E
-wesley burnett
-wesley burnett
 Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
 Payout efficiency is a huge plus—they honor their 48-hour approval promise and pushed my payout through even when Rise had issues.
-The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you. LotTrader
+The main downside? Too many micro-rules that change depending on the account. Elite should streamline rules, like making the 30% consistency rule uniform across the board. If you actually take the time to learn the rules before trading, this firm will absolutely reward you.
+LotTrader
 love it this is the best brokerage around. Static account is so clutch. Trevor Blow
 Great place to trade at Rico
 Payment

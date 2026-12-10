@@ -30,7 +30,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Pro Account Spark Pro Account
 The simulated funded account you unlock by passing a Spark evaluation
-Updated yesterday
+Updated this week
 Copy for LLM
 A Spark Pro Account is the simulated funded account you unlock by passing a Spark evaluation. It keeps the evaluation's drawdown type and Daily Loss Limit, and it includes one payout.
 At a glance

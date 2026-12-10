@@ -8,7 +8,7 @@ General Rules
 How many accounts can I apply for at once?
 How many accounts can I apply for at once?
 What is the maximum allocation of E8 accounts I can apply for?
-Updated over 3 weeks ago
+Updated today
 Table of contents
 SimFi™ Challenge accounts (Phase 1):
 All products - UNLIMITED
@@ -17,7 +17,7 @@ Maximum allocation for SimFI™ Performance accounts:
 Max for E8 One = $500,000 allocation per market
 Max for E8 Pro = $500,000 allocation per market
 E8 Zero = 3 performance accounts
-E8 Classic = $100,000 allocation
+E8 Classic = $100,000 allocation per market
 E8 Signatures Futures = 5 performance accounts with $50,000 size, or 3 performance accounts with size of $150,000 or $100,000 ( 5 is always maximum, meaning you can combine, for example, 3x $150,000 with 2x $50,000)
 This means that in the Simfi™ Performance accounts, you can manage up to $3,900,000 in Simulated capital at the same time!
 Note: These allocation limits apply per household . Multiple users within the same residence/same IP must not exceed this collective maximum.

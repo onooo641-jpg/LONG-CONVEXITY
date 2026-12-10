@@ -85,6 +85,54 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 9, 2026
+Tejaswi Y***
+$2,000
+9 Hours
+50k Static ArcTrader
+Vancouver, Canada
+Dec 9, 2026
+Erik C***
+$800
+12 Mins
+25k Static Rithmic
+Wichita Falls, USA
+Dec 9, 2026
+FONGCHIH H***
+$600
+11 Mins
+50k Trail Rithmic
+Jericho, USA
+Dec 9, 2026
+Erik C***
+$800
+23 Mins
+25k Static Rithmic
+Wichita Falls, USA
+Dec 9, 2026
+Jay M***
+$2,000
+10 Mins
+50k Trail Rithmic
+BELMONT, USA
+Dec 9, 2026
+Jay M***
+$1,950
+1 Hours
+50k Trail Rithmic
+BELMONT, USA
+Dec 9, 2026
+Jay M***
+$2,000
+1 Hours
+50k Trail Rithmic
+BELMONT, USA
+Dec 9, 2026
+Minh B***
+$1,000
+2 Hours
+25k Trail ArcTrader
+Brampton, Canada
 Dec 8, 2026
 Serigne K***
 $800
@@ -127,6 +175,18 @@ $950
 2 Hours
 25k Trail Rithmic
 Castelldefels, Spain
+Dec 8, 2026
+Luis U***
+$3,500
+1 Days
+150k Trail Rithmic
+Zaragoza, Spain
+Dec 8, 2026
+Luis U***
+$3,500
+1 Days
+150k Trail Rithmic
+Zaragoza, Spain
 Dec 8, 2026
 Valentin C***
 $2,000
@@ -175,66 +235,6 @@ $2,000
 0 Mins
 Live Account
 San Diego, USA
-Dec 7, 2026
-Cheta A***
-$600
-2 Hours
-25k Trail Rithmic
-Southfield, USA
-Dec 7, 2026
-Vincent Z***
-$5,000
-1 Mins
-Live Account
-Bayside, USA
-Dec 7, 2026
-Camilo A***
-$500
-17 Mins
-Live Account
-las vegas, USA
-Dec 7, 2026
-Bobby K***
-$1,000
-2 Hours
-25k Trail Rithmic
-Des Plaines, USA
-Dec 7, 2026
-Bobby K***
-$1,000
-2 Hours
-25k Trail Rithmic
-Des Plaines, USA
-Dec 4, 2026
-Tim P***
-$6,800
-5 Hours
-Live Account
-Apple Valley, USA
-Dec 4, 2026
-Goga K***
-$2,000
-2 Days
-50k Trail Rithmic
-mtskheta, Georgia
-Dec 4, 2026
-Goga K***
-$2,000
-2 Days
-50k Trail Rithmic
-mtskheta, Georgia
-Dec 4, 2026
-Goga K***
-$2,000
-2 Days
-50k Trail Rithmic
-mtskheta, Georgia
-Dec 4, 2026
-Goga K***
-$2,000
-2 Days
-50k Trail Rithmic
-mtskheta, Georgia
 1
 2
 3

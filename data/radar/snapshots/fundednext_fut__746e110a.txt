@@ -1,12 +1,12 @@
 Partner Program Terms & Conditions · FundedNext Partners
-Back to application v5 · 2026-12-01
+Back to application v7 · 2026-12-10
 Legal Agreement
 Partner Program
 Terms & Conditions
 This agreement governs your participation in the FundedNext Partner Program. Please read every clause carefully before accepting.
 26 Sections
 UAE Law Jurisdiction
-v5 Current
+v7 Current
 Contents
 1 General Provisions 2 Definitions and Interpretation 3 Onboarding and Sign-Up Process 4 Appointment, Scope, and Independent Contractor Status 5 The Partner Program – Customer Acquisition 6 Commission Structure and Partner Tiers 7 Reward Eligibility, Refunds, Disputes, and Clawback 8 Payment and Withdrawal of Rewards 9 Obligations of the Partner 10 Attribution Integrity, Anti-Fraud, and Monitoring 11 Anti-Bribery, Anti-Collusion, and Anti-Incentivisation 12 Audit Rights 13 Data Protection 14 Confidentiality 15 Intellectual Property, Content Usage, and Licence 16 Non-Disparagement and Takedown Cooperation 17 Compliance, KYC, and Mandatory Notifications 18 Term and Termination 19 Limited Warranty and Limitation of Liability 20 Indemnification 21 Communication and Notices 22 Changes to the T&C 23 Governing Law and Dispute Resolution 24 Personal Execution; No Proxy Signing 25 Final Provisions 26 Partner Experience Review Sessions
 Currently in effect
@@ -76,9 +76,9 @@ Provider GrowthNext F.Z.E, as set out in Clause 1.1.
 6.1 The Partner Program operates on a three-tier structure: Silver, Gold, and Platinum. The Commission is payable in two forms: (i) a First-Time Purchase Commission, applicable to CFD Products only; and (ii) a Recurring Commission, applicable to Futures Products only. No First-Time Purchase Commission is payable on Futures Products, and no Recurring Commission is payable on CFD Products.
 6.2 The applicable Commission rates for each tier are as follows:
 Partner Tier CFD — First-Time Purchase Commission Futures — Recurring Commission
-Silver 10% 8%
-Gold 12% 10%
-Platinum 15% 12%
+Silver 12% 15%
+Gold 15% 18%
+Platinum 18% 20%
 6.3 Key points: (a) First-Time Purchase Commission applies to CFD purchases only; (b) Recurring Commission applies to Futures purchases only, and is earned on each Qualifying Recurring Purchase while attribution subsists; and (c) all Commissions are calculated on the net amount actually received and retained by the Provider for the relevant transaction.
 6.4 Tier Promotion. A Partner may be promoted between tiers based on the number of Unique Referred Customers generated, as follows:
 Tier Progression Eligibility Requirement
@@ -210,4 +210,4 @@ Important limitation — please read carefully
 Acceptance
 By clicking “I agree with the FundedNext Partner Program Terms & Conditions”, or by otherwise accessing or using the Partner Program, the Partner confirms that it has read, understood, and agreed to be bound by this T&C, and that it is accepting personally in accordance with Clause 24.
 Office No. 7, AI Robotics Hub, C1 Building, Ajman Free Zone, Ajman, United Arab Emirates
-v5 · 2026-12-01
+v7 · 2026-12-10

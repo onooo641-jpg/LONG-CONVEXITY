@@ -1,0 +1,12 @@
+Is Automated Trading Allowed? | Finotive Futures
+Help center
+All collections Instant Account Is Automated Trading Allowed?
+Is Automated Trading Allowed?
+Copy for LLM
+Yes. Trading bots and automated trading systems, including EAs and personal automated strategies, are allowed on Instant Accounts, as long as they match your normal trading style and do not exploit system vulnerabilities, latency, or data feed anomalies.
+What is not allowed is using automation to manipulate the simulated environment instead of trading genuine market conditions. Finotive Futures may ask you to verify ownership and control of a bot at any time.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

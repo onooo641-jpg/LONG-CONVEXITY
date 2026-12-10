@@ -1,0 +1,13 @@
+Is Copy Trading Allowed? | Finotive Futures
+Help center
+Powered by
+All collections Instant Account Is Copy Trading Allowed?
+Is Copy Trading Allowed?
+Copy for LLM
+Copy trading is permitted only between accounts that you personally own and control. This includes your Finotive Futures accounts and accounts held with other prop firms, provided you are the sole owner of every account involved.
+Copying, mirroring, or replicating positions from any third party is not permitted. This includes signal services, other traders, and external copy-trading platforms. The account you copy from must reflect your own trading decisions and must not itself be relaying an external source.
+We actively monitor for hedging and other attempts to exploit correlation across accounts. If we detect opposing positions used to lock or offset risk, coordinated hedging across accounts, or any behaviour we consider fraudulent or abusive, we will open an investigation. During that investigation we may suspend the accounts involved and withhold any payouts until it is resolved.
+Did this answer your question?
+😞
+😐
+😁

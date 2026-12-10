@@ -22,7 +22,7 @@ Wsparcie Uzyskaj natychmiastową pomoc
 Zaloguj się Bezpłatny okres próbny
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano
@@ -41,7 +41,7 @@ Indonesia
 Čeština
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano

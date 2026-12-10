@@ -1,0 +1,228 @@
+How Do Rewards Work? | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+How Do Rewards Work?
+How Do Rewards Work?
+Rewards were formerly called payouts. See how payouts (Rewards) work for every ETF account type, including Elite Sim-Funded and Direct to Funded (DTF): the minimum and maximum per reward cycle and the $25,000 reward cap.
+Watch: How Rewards Work
+Download video Prefer reading? The reward amounts and rules for each plan are explained below.
+Reward Cycle Amounts by Plan
+Rewards are what we used to call payouts, so this is the page for "how do payouts work". It shows the minimum and maximum you can request in each reward cycle until you reach the $25,000 reward cap per trader per SIM round ($150,000 lifetime total across all SIM-funded rewards). Eligible Rewards are approved daily, Monday to Friday, from 3 PM Eastern (excluding holidays), and always within 48 hours of your request, not counting weekends and U.S. bank and Federal holidays (see the 48-Hour Reward Guarantee for its conditions). Approved Elite Sim-Funded Rewards are then processed in two batches a week, on Mondays and Wednesdays.
+The tables below specify how much you can request per reward cycle, until you reach the $25,000 reward cap per trader per SIM round ($150,000 lifetime total across all SIM-funded rewards). Traders are considered for transition to LIVE ELITE once they meet any one of these: 1 Reward, 5 Active Trading Days, or $1,000 in total Rewards. Please note that each reward cycle requires a set of Active Trade Days (ATD).
+Click here to understand the ATD criteria for the specific account(s) you are trading.
+Stop trading while a Reward is pending. Once you request a Reward, stop trading on that account until your Reward is approved and you receive the Reward approval email. This applies to every Elite Sim-Funded plan.
+How to request a Reward. Use the Request Reward button on your Trader Dashboard. It appears once your account meets its plan's requirements for the current Reward Cycle.
+Elite Sim-Funded Accounts (Excluding Fast Tracks and DTF)
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+Reward Cap
+$10,000
+$100 – $500
+$100 – $500
+$100 – $500
+$100 – $1,000
+$25,000
+$25,000
+$100 – $750
+$100 – $1,000
+$100 – $1,250
+$100 – $1,500
+$25,000
+$50,000
+$100 – $1,250
+$100 – $1,500
+$100 – $1,750
+$100 – $2,000
+$25,000
+$100,000
+$100 – $1,750
+$100 – $2,000
+$100 – $2,250
+$100 – $2,500
+$25,000
+$150,000
+$100 – $2,250
+$100 – $2,500
+$100 – $2,750
+$100 – $3,000
+$25,000
+$250,000
+$100 – $2,750
+$100 – $2,750
+$100 – $3,000
+$100 – $3,000
+$25,000
+NOTE: See reward cycle amounts for Fast Tracks below.
+1 Step
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+Reward Cap
+$50,000
+$250 - $1,000
+$250 - $1,250
+$250 - $1,500
+$250 - $1,750
+$25,000
+$100,000
+$250 - $1,250
+$250 - $1,500
+$250 - $1,750
+$250 - $2,000
+$25,000
+$150,000
+$250 - $1,500
+$250 - $1,750
+$250 - $2,000
+$250 - $2,250
+$25,000
+NOTE: 1-Step ATD requirements by purchase date — before July 6, 2026 = 8 / 10 / 10 / 10; July 6 – July 27, 2026 = 5 / 5 / 3 / 2 (limited-time cadence); on or after July 28, 2026 = 8 / 10 / 10 / 10. Separately, a $250 minimum withdrawal limit applies to 1-Step accounts purchased from July 6, 2026 onward — that date affects the withdrawal minimum only, not ATD requirements. You can always see your account's exact ATD requirement in your dashboard.
+10K - Mini Inferno (DTF)
+Funding Amount
+1st Reward Cycle (5 ATD)
+2nd Reward Cycle (5 ATD)
+3rd Reward Cycle (5 ATD)
+4th+ Reward Cycle (5 ATD)
+Reward Cap
+$10,000
+$1,200
+$1,200
+$1,200
+$1,200
+$25,000
+25K - Direct To Funded (DTF)
+Funding Amount
+1st Reward Cycle (10 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+Reward Cap
+$25,000
+$1,000
+$2,000
+$3,000
+$4,000
+$25,000
+50K - Direct To Funded (DTF)
+Funding Amount
+1st Reward Cycle (15 ATD)
+2nd Reward Cycle (15 ATD)
+3rd Reward Cycle (15 ATD)
+4th+ Reward Cycle (15 ATD)
+Reward Cap
+$50,000
+$2,500
+$2,500
+$5,000
+$5,000
+$25,000
+NOTE: 25K & 50K DTF accounts have a $1,000 minimum withdrawal limit.
+100K - Direct To Funded (DTF)
+Funding Amount
+1st Reward Cycle (20 ATD)
+2nd Reward Cycle (20 ATD)
+3rd Reward Cycle (20 ATD)
+4th+ Reward Cycle (20 ATD)
+Reward Cap
+$100,000
+$1,500
+$2,500
+$3,500
+$5,000
+$25,000
+NOTE: 10K & 100K DTF accounts have a $500 minimum withdrawal limit.
+Fast Track – 10K End of Day
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+Reward Cap
+$10,000
+$100 – $500
+$100 – $750
+$100 – $1,000
+$25,000
+Fast Track - 10K Static
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+Reward Cap
+$10,000
+$100 – $750
+$100 – $1,000
+$100 – $1,250
+$25,000
+Ready to get paid? See how ETF payouts work .
+Frequently asked questions
+Are payouts and withdrawals the same as Rewards?
+Is the $25,000 reward cap per account or per trader?
+Are reward minimums and maximums the same for every account?
+What do I need to request a reward on a 10K Mini Inferno (DTF) account?
+How do the $25,000 and $150,000 SIM reward caps work together?
+What is the lowest number of Active Trade Days (ATDs) I need to get paid?
+How much of the profits do I keep?
+How many Active Trade Days does a DTF account need per reward cycle?
+What's the Safety Net requirement for requesting a reward?
+Once my reward is approved, when will the funds arrive?
+When does the Request Reward button appear on my dashboard?
+Where is my Reward?
+What are the Reward rules?
+What Reward methods can I use? Can I get paid in crypto?
+On which days are Rewards processed?
+Related articles
+Safety Net Requirements The table below defines the minimum balance and safety net requirements for 1-Step, Static, End of Day and Diamond Hands Elite accounts. For DTF accounts, including the 10K Mini Inferno, see How the DTF Plan Works. Minimum Balance: The lowest allowable equity before a breach occurs. Once you earn your…
+Reward Withdrawal Options Learn how ETF rewards move through Rise, your bank, crypto wallet, and exchange withdrawal options, and what to do before requesting a reward.
+Reward Audit FAQ Elite Trader Funding (ETF) monitors traders’ activities to ensure compliance with the Terms of Service and uphold integrity in trading. Below are answers to frequently asked questions regarding reward audits and expectations.
+Share Article
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign Up: Create Your Rise Account for Payouts
+Reward Audit FAQ
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Previous KYC Policy and Registering as a Business Next Rise Sign Up: Create Your Rise Account for Payouts

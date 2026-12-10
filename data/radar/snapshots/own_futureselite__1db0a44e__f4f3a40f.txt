@@ -1,0 +1,21 @@
+One participant per household: IP addresses, VPNs and trade copiers | FuturesElite FAQ Skip to main content
+Back to Website Discord
+Back to Website Discord
+Search for articles...
+All Collections
+Identity and compliance
+One participant per household: IP addresses, VPNs and trade copiers
+One participant per household: IP addresses, VPNs and trade copiers
+Rules for personal use of your accounts.
+Updated in the last hour
+Only one participant per household. Different participants must not use the same IP address.
+If you use a VPN, VPS, trade copier, copy trading software or any tool that routes your connection through a shared or dynamic IP, tell Support in advance.
+If you can't explain shared-IP activity, it is treated as an IP-sharing violation and the account may be closed or reset.
+Logging in from several countries may be flagged as account sharing.
+Copying trades between your own accounts with our in-house copy trader is allowed.
+Related Articles
+Allowed and prohibited trading practices
+Logging in to your trading platform
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+FuturesElite FAQ
+We run on Intercom

@@ -51,7 +51,7 @@ How many emails can I register?
 Can I share my account with someone else?
 How many accounts can I have?
 How many accounts can I have?
-You can hold up to 5 funded accounts in total, across all plans combined: EOD Challenge, 1-Day-Pass, Flex Challenge, GOAT Daily, GOAT Access, Instant and Instant Classic.
+You can hold up to 5 funded accounts in total, across all plans combined: EOD Challenge, 1-Day-Pass (archived), Flex Challenge, GOAT Daily, GOAT Access, Instant and Instant Classic.
 Of those 5, up to 3 can be Instant or Instant Classic.
 For example:
 3 Instant accounts and 2 Flex funded accounts: 5 in total, allowed
@@ -59,7 +59,7 @@ For example:
 5 GOAT Daily funded accounts and 5 Flex funded accounts: 10 in total, not allowed
 4 Instant accounts and 1 EOD funded account: not allowed, Instant is capped at 3
 There is no limit on the number of evaluation accounts you may purchase.
-Updated 7 December 2026
+Updated 10 December 2026
 I want to buy 5 accounts, how do I trade them simultaneously?
 You can buy 5 accounts for a discounted bundle price on our checkout, and then you can indeed copy trades into all 5 accounts.
 On GOAT Daily, copy trading is permitted between your own GOAT Daily accounts only. GOAT Daily accounts count toward your 5 funded accounts in total across all plans.

@@ -27,13 +27,13 @@ Express Funded Account®
 What is the Scaling Plan?
 What is the Scaling Plan?
 Larger balance. More buying power.
-July 16, 2026
+Updated yesterday
 Table of contents
 Overview
-The Scaling Plan is an Express Funded Account® (XFA) objective. It sets your Maximum Position Size — the max contracts you can hold at one time — based on your current account balance.
+The Scaling Plan is a feature of the Express Funded Account® (XFA) and Pro Account . It sets your Maximum Position Size — the max contracts you can hold at one time — based on your current account balance.
 ☝️ The Scaling Plan does not apply to the Live Funded Account®. It’s been replaced in the Live Funded Account by Dynamic Live Risk Expansion .
 How It Works
-Your XFA starts at a $0 balance
+Your XFA (or Pro Account) starts at a $0 balance
 As your balance grows, so does your buying power — shown below
 You're never required to trade your maximum contracts
 → Key rule: Your max contracts do not increase mid-session. Hit the threshold to release more buying power? Wait for the next session.

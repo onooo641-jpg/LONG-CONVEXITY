@@ -22,7 +22,7 @@ Támogatás Azonnali segítség
 Bejelentkezés Ingyenes próba
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano
@@ -41,7 +41,7 @@ Indonesia
 Čeština
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano

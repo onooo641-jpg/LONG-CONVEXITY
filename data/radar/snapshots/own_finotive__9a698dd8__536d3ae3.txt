@@ -1,0 +1,12 @@
+Is Overnight or Weekend Holding Allowed? | Finotive Futures
+Help center
+All collections Trading Rules & Guidelines Is Overnight or Weekend Holding Allowed?
+Is Overnight or Weekend Holding Allowed?
+Copy for LLM
+No. Overnight holding is not permitted. All positions must be closed before the end of the trading session, and Finotive Futures automatically closes any open positions 5 minutes before the daily close, at 15:55:00 CT.
+Weekend holding is also not permitted. No positions can be carried from the Friday close into the Sunday reopen.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

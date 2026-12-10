@@ -80,10 +80,10 @@ No. Trades are simulated. Payouts are real money paid by FuturesElite.
 Express Live is a simulated trading program. The balance is simulated capital, not a deposit. Payouts follow these rules and the terms you accept before activation.
 Related Articles
 Elite drawdown, daily loss limit and contracts
+Elite checkout options
 Nitro rules at a glance
 Live accounts: loss floor, cushion and reserve
-Credits and pack rules
-Instant rules at a glance
+Live account rules and costs
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

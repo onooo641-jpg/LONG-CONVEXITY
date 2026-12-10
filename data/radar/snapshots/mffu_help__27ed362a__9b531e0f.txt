@@ -7,7 +7,7 @@ Studio & Signature Plans
 Studio Instant #004 and #005 - Comprehensive Guides
 Studio Instant #004 and #005 - Comprehensive Guides
 Studio Instant is a Studio plan with no Evaluation. Traders can now purchase a $5,000 (#004) or $10,000 (#005) simulated funded account.
-Updated in the last hour
+Updated today
 Table of contents
 Studio Instant is only for traders who passed an MFFU Evaluation or had a Sim Funded account before. It has one loss rule to remember: a static intraday Max Loss Limit (MLL).
 ​
@@ -23,7 +23,7 @@ $0
 Evaluation
 None
 None
-Max Loss Limit (static, intraday)
+Max Loss Limit (static)
 $200
 $400
 Max contracts
@@ -59,7 +59,7 @@ Profit split (Live)
 No recurring billing. The price is paid once, at checkout.
 What makes Studio Instant different
 No Evaluation — Your account starts straight in Sim Funded. A past MFFU Evaluation pass or Sim Funded account is what lets you buy it.
-Static Max Loss Limit — Your MLL is static and intraday, with open P&L included. If it is reached, the account is closed for good, with no warning.
+Static Max Loss Limit — Your MLL is static. If it is reached, the account is closed for good, with no warning.
 No Daily Loss Limit, profit target, or consistency rule — None of the three apply on Studio Instant.
 No first payout gate — No profit amount and no trade count are needed before your first payout. Payouts any time, from $50 on both sizes.
 Separate from Signature — You can hold one active Studio Instant account next to a Signature account.
@@ -102,8 +102,8 @@ Eligible after
 10 approved payouts or $3,000 in total payouts requested
 10 approved payouts or $6,000 in total payouts requested
 Live starting balance
+40% of the amount requested, up to $1,000
 40% of the amount requested, up to $2,000
-40% of the amount requested, up to $4,000
 Live loss rule
 End-of-day trailing MLL, locks at +$100
 End-of-day trailing MLL, locks at +$100
@@ -116,7 +116,6 @@ Live max contracts
 Live payout frequency
 One request a day
 One request a day
-Example: a Studio Instant #004 trader who requested $3,000 gets 40%, which is $1,200. That is below the $2,000 cap, so the Live account starts at $1,200.
 How to buy Studio Instant
 Visit the Studio Instant landing page.
 Choose #004 or #005 and your platform
@@ -141,7 +140,7 @@ Not on this plan. A past Evaluation pass or Sim Funded account is what lets you 
 When can I buy it?
 From Wednesday, December 9, 2026, on the Studio Instant landing page.
 How does the Max Loss Limit work?
-$200 (#004) or $400 (#005). It is static and intraday, with open P&L included. If it is reached, the account is closed for good, with no warning.
+$200 (#004) or $400 (#005). It is static. If it is reached, the account is closed.
 Is there a Daily Loss Limit, profit target, or consistency rule?
 No, none of the three.
 When can I request my first payout?

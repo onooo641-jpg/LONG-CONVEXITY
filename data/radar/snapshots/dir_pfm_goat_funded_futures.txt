@@ -3,16 +3,13 @@ LIVE
 LIVE Futures Trading
 London & New York Session with Zach, Luna, Alex & Fabio
 Watch Now
-New Giveaway Available → Check Now
+New Giveaway Available Check Now
 Forex Futures Crypto Perps
 Compare firms with verified data
 Where prop firms do business
 Prop Firm Marketplace Find vetted providers. Reach prop firms
 Join prop trading's global event series
-Forex
-Futures
-Crypto
-Perps
+Forex Futures Crypto Perps
 En En Es
 Log in Sign Up Sign Up
 En En Es
@@ -57,7 +54,7 @@ Leave a Review
 Buy
 Go
 Goat Funded Futures
-13467
+13469
 CEO
 Edoardo Dalla Torre
 Country
@@ -72,7 +69,7 @@ Part of
 Goat Funded Trader ( 3 years )
 Go
 Goat Funded Futures
-13467
+13469
 Hong Kong
 Set as Favorite
 CEO
@@ -100,34 +97,23 @@ total reviews
 6
 Go
 Goat Funded Futures
-3.7
-29
+3.7 29
 C****
 60% OFF
 Go
 Goat Funded Futures
-3.7
-29
+3.7 29
 60% off all accounts
-Code
-C****
+CODE C**** Copied to clipboard
 Go
 Goat Funded Futures
-3.7
-29
+3.7 29
 60% OFF
 60% off all accounts
-Code
-C****
-Overview Challenges 17
-Reviews 29
-Offers 1
-Announcements 2
-Payouts New
-Discussions 0
+CODE C**** Copied to clipboard
+Overview Challenges 17 Reviews 29 Offers 1 Announcements 2 Payouts New Discussions 0
 Goat Funded Futures - Futures Prop Firm Details
-Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries
-AI Summary
+Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 Goat Funded Futures Firm AI Summary
 Goat Funded Futures is a prop firm based in Hong Kong, established in November 2024. The firm focuses on futures and offers two program types: 1 Step and Instant. It supports ten trading platforms: TradingView, Tickblaze, Tradesea, Quantower, Deepmap, Tradovate, WealthCharts, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. Traders have given the firm a review score of 3.7 out of 5 based on 29 reviews. Overall, Goat Funded Futures is a futures-only prop firm with 1 Step and Instant programs...
 Show More
@@ -238,11 +224,8 @@ Prohibited Strategies
 Breaching any rule below may result in a warning, profit adjustment, account review, or termination.
 1. Market manipulation and deception:
 No fraudulent conduct, price manipulation, spoofing, or anything designed to distort the market or create false trading conditions.
-2. Microscalping:
-Trades closed within 2 minutes of opening. Not a breach in itself, but any profit from them is deducted from your account. (Not applicable to Goat Daily or Flex Accounts For Flex Accounts, At each payout request, both of the following must be true for that payout cycle:
-at least 50% of your closed trades were held longer than 1 minute, and
-at least 50% of your net profit came from trades held longer than 1 minute.
-If either is not met, the payout request is declined and all profit from trades held under 1 minute in that cycle is deducted from the account. This is not an account breach, and your account stays open.
+2. Holding time, 1 minute rule (all plans):
+at each payout request, at least 70% of closed trades and at least 70% of net profit in the cycle must come from trades held longer than 1 minute. If not, profit from winning trades held under 1 minute is deducted from the payout; no breach. The same check applies when passing an evaluation. The 2 minute microscalping rule no longer applies.
 3. Exploiting pricing or feed errors:
 No profiting from mispriced quotes, lagging updates, feed latency, or data discrepancies. Using external or slower price sources (broker accounts, third-party feeds) for an edge is also prohibited.
 4. High-frequency and algorithmic exploitation:
@@ -273,7 +256,7 @@ Daily loss limits in evaluation and funded
 100K: $1,500
 150K: $2,250
 Hits 1–2 close positions and pause trading until the next session; the third hit within a rolling 30-day period closes the account.
-At payout, at least 50% of net profit since the last payout must come from trades held longer than 60 seconds. Failure declines the request and deducts profit from trades held 60 seconds or less, without breaching the account. There is no separate trade-count test; tick scalping is prohibited.
+The 1 minute rule applies instead: at least 70% of closed trades and 70% of net profit from trades held longer than 1 minute. tick scalping is prohibited.
 No overnight or weekend holding; automatic close at 15:55 CT. Place at least one trade every 7 calendar days in either phase; seven consecutive days without trades breaches and closes the account.
 Challenges
 Goat Funded Futures - Goat Daily - 1-Step 150K $183.20
@@ -297,56 +280,11 @@ $218.00
 Goat Funded Futures - 1-Day Pass - 1-Step 25K $63.20
 $158.00
 Payout Policy
-Instant Classic profit share:
-100% on the first $10,000, then 90/10
-Payout Frequency:
-7 winning days (a winning day = net P&L of at least 0.2% of your account starting balance), with 10 calendar day minimum before first payout
-First Payout Profit Goals
-7% of the initial account Balance
-Withdrawal Caps:
-25K:
-$1000
-50K:
-$2000
-100K:
-$3000
-150K:
-$4000
-A new payout can only be requested after surpassing the equity high from before the previous withdrawal.
-Instant Lite
-Profit Target for the first payout
-25K:
-$1,500
-50K:
-$3,000
-100K:
-$6,500
-Profit Target for all future payouts
-25K:
-$1,250
-50K:
-$2,400
-100K:
-$3,500
-Minimum payout is $500
-Maximum Daily Profit Allowed
-25K:
-$1250
-50K:
-$2500
-100K:
-$5000
-Maximum Payout Request
-25K:
-$1000
-50K:
-$2000
-100K:
-$3000
+Instant: profit split 80% | 90% with add on. Payout target 6% for the first payout (25K $1,500 | 50K $3,000 | 100K $6,000 | 150K $9,000), 5% for later payouts. Max per payout: 25K $600 | 50K $1,200 | 100K $1,800 | 150K $2,400.
 One Day Pass Plan
-profit share:
+profit share
 90/10
-Payout Frequency:
+Payout Frequency
 5 winning days (a winning day = net P&L of at least 0.2% of your account starting balance).
 50% of your available profit is paid out per payout request. The remaining 50% stays in your account as a buffer to support future payouts.
 Payout Caps
@@ -354,73 +292,73 @@ $25K — 1st Payout: $800 | 2nd Payout: $1,000 | 3rd Payout: $1,200 | 4th+ Payou
 $50K — 1st Payout: $1,500 | 2nd Payout: $1,750 | 3rd Payout: $2,000 | 4th+ Payout: $2,500
 $100K — 1st Payout: $2,500 | 2nd Payout: $3,000 | 3rd Payout: $3,500 | 4th+ Payout: $4,500
 EOD challenge
-profit share:
+profit share
 80% | 90% with add on
-Payout Frequency:
+Payout Frequency
 7 winning days (a winning day = net P&L of at least 0.2% of your account starting balance).
-No fixed profit buffer. Maximum request:
+No fixed profit buffer. Maximum request
 50% of available profit, subject to the $500 minimum and applicable payout cap.
 Payout Caps
 $50K — 1st Payout: $1,500 | 2nd Payout: $2,000 | 3rd Payout: $2,500 | 4th+ Payout: $2,750
 $100K — 1st Payout: $2,000 | 2nd Payout: $2,750 | 3rd Payout: $3,250 | 4th+ Payout: $3,750
 $150K — 1st Payout: $2,500 | 2nd Payout: $3,250 | 3rd Payout: $3,750 | 4th+ Payout: $4,250
 Flex challenge
-profit share:
+profit share
 80% | 90% with add on
-Payout Frequency:
+Payout Frequency
 5 winning days ​Note: The minimum net profit required for a winning day depends on the account size:
-Flex 50K:
+Flex 50K
 0.5% — $250
-Flex 100K:
+Flex 100K
 0.4% — $400
-Flex 150K:
+Flex 150K
 0.3% — $450
 Maximum payout request
 50k - 50% of profit Up to $2,000
 100k - 50% of profit Up to $2,500
 150k - 50% of profit Up to $3,000
 Goat Daily
-Trader split:
+Trader split
 90% from the first payout, without an add-on. First request: 24 hours after the first funded trade is placed. Thereafter: one request every 24 hours, with no winning-day requirement or monthly window. Complete KYC before the first payout.
-Minimum request:
+Minimum request
 $500.
-Profit buffer that stays in the account:
-25K:
+Profit buffer that stays in the account
+25K
 $1,100
-50K:
+50K
 $2,100
-100K:
+100K
 $3,100
-150K:
+150K
 $4,600
 Maximum per payout request
-25K:
+25K
 $650
-50K:
+50K
 $1,000
-100K:
+100K
 $1,500
-150K:
+150K
 $2,500
 These are request amounts before the split and processing fee.
-At least 50% of each request must be profit made since the last approved payout. The 60-second net-profit holding test also applies.
-GFF processing:
+At least 50% of each request must be profit made since the last approved payout. The 1 minute rule (70% of closed trades and 70% of net profit held longer than 1 minute) also applies.
+GFF processing
 within 48 hours, followed by delivery through Rise or crypto. A 3% processing fee is deducted after the 90/10 split. A $1,000 approved request yields $873 after these deductions.
-Drawdown:
+Drawdown
 EOD trailing during evaluation; intraday equity trailing when funded, including unrealized P&L. The floor locks at starting balance + $100. Payouts reduce the balance without moving the floor.
-Minimum payout request on all programs:
+Minimum payout request on all programs
 $500
 Drawdown lock is a floor level, not the current account balance. On Goat Daily and Instant Lite, the floor stops trailing at starting balance + $100. On EOD, One Day Pass, Flex and Instant Classic, the floor stops trailing at starting balance. A payout does not move or lock the floor.
 Payout Submission window
-EOD, One Day Pass, Flex and Instant Classic:
+EOD, One Day Pass, Flex and Instant Classic
 submit during the 5th–8th or 20th–23rd of each month.
-Goat Daily:
+Goat Daily
 one request every 24 hours, subject to its eligibility rules.
 Giveaway Accounts
 Giveaway accounts follow the same rules as purchased accounts but are subject to a 2% of starting balance payout cap per payout cycle.
-Minimum payout request on all programs:
+Minimum payout request on all programs
 $500
-Payout processing fee on all programs:
+Payout processing fee on all programs
 3%, deducted from every payout
 Recurring payouts
 For EOD, One Day Pass, Flex and Instant Classic accounts created after August 7, 2026: from the second payout, at least 50% of each request must be new profit since the previous approved payout.

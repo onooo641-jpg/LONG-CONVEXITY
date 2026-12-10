@@ -7,18 +7,17 @@ Trading rules
 High-frequency and automated trading
 High-frequency and automated trading
 Why HFT is prohibited.
-October 13, 2026
+Updated in the last hour
 High-frequency trading means automated strategies that submit and execute large numbers of orders in seconds or milliseconds. It is strictly prohibited.
-It strains the platform, slows execution and data for every trader, and doesn't show discretionary skill. Automated detection monitors every account.
+It strains the platform, slows execution and data for every trader, and does not let us assess your own trading method. Automated detection monitors every account.
 Account termination, immediately and without warning.
-HFT profits voided.
-Passed evaluations reviewed.
+Profits from HFT are excluded. On a Simulated Account, those results are excluded from the calculation of any Programme Payment.
+Completed Evaluations that you have passed are reviewed.
 Permanent restriction for repeated or severe cases.
 If you think your account was flagged by mistake, send an appeal to Support.
 Related Articles
-Hedging policy
+Nitro Programme Payments
 Trading hours and the 2% price-limit rule
-What happens if a rule is broken
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 FuturesElite FAQ
 We run on Intercom

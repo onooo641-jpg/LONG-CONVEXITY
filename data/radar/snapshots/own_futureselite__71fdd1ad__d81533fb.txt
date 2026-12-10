@@ -26,7 +26,6 @@ Nitro Sim Funded
 Intraday trailing is the stricter model. Check your account's collection for exactly where the floor locks.
 Related Articles
 Elite drawdown, daily loss limit and contracts
-Nitro drawdown: End of Day, then intraday
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 FuturesElite FAQ
 We run on Intercom

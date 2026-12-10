@@ -54,7 +54,7 @@ Account size Daily loss limit
 100K $1,500 (1.5%)
 150K $2,250 (1.5%)
 Hitting it is a hard breach. The account is closed on the first hit, in the evaluation or funded. There is no pause and no strike count.
-On EOD funded accounts the daily loss limit is a soft breach. On Flex, 1-Day-Pass and Instant it is optional at checkout and closes the account on the first hit, the same as here.
+On EOD funded accounts the daily loss limit is a soft breach. On Flex, 1-Day-Pass (archived) and Instant it is optional at checkout and closes the account on the first hit, the same as here.
 Accounts bought before 18 November 2026: the daily loss limit is always on. Hitting it is a soft breach that pauses trading for the rest of the day, and a third hit within any rolling 30 day period closes the account.
 Contract limits
 Full contract limits are available from your first trading day, in both phases. There is no scaling plan.
@@ -111,5 +111,5 @@ KYC verification must be completed before your first payout. On a plan built aro
 Path to Live
 GOAT Daily funded traders are eligible for GFF's Path to Live programme. Selection is at the discretion of the risk team. See the Path to Live articles for how the transition works and for the live account specifications.
 Please keep an eye on our website and Discord for announcements about trading parameters, updates or system changes.
-Updated 7 December 2026
+Updated 10 December 2026
 Back to top

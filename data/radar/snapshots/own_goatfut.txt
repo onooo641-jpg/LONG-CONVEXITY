@@ -59,12 +59,11 @@ No Consistency rule in Funded
 EOD
 End of Day Drawdown
 Lowest-cost path to Funded
-1-DAY PASS
-No Consistency rule in Evaluation
-Fastest Path to Reward
 INSTANT
 Skip the Evaluation Phase
 EOD Drawdown
+New plan
+Coming soon
 Account size
 55% OFF
 $25K
@@ -91,7 +90,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$57
+$64
 View Funded Rules
 Choose Plan
 Most popular
@@ -120,7 +119,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$76
+$85
 View Funded Rules
 Choose Plan
 55% OFF
@@ -148,7 +147,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$122
+$136
 View Funded Rules
 Choose Plan
 55% OFF
@@ -176,7 +175,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$175
+$196
 View Funded Rules
 Choose Plan
 Bundle & save
@@ -185,19 +184,19 @@ Selected
 $50K GOAT Daily
 How many accounts?
 1
-Add a 2nd — 4% off
+Add a 2nd — 2% off
 1 account
 Full price
 $90
 2 accounts
-4% OFF
-$86
+2% OFF
+$88
 3 accounts
-6% OFF
-$84
+3% OFF
+$87
 5 accounts
-10% OFF
-$81
+5% OFF
+$85
 Per account
 $90
 Total price
@@ -218,8 +217,9 @@ Compare the plans below to find the account size, trading rules and reward terms
 GOAT DAILY
 FLEX
 EOD
-1-DAY PASS
 INSTANT
+New plan
+Coming soon
 Account size
 55% OFF
 $25K
@@ -246,7 +246,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$57
+$64
 View Funded Rules
 Choose Plan
 Most popular
@@ -275,7 +275,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$76
+$85
 View Funded Rules
 Choose Plan
 55% OFF
@@ -303,7 +303,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$122
+$136
 View Funded Rules
 Choose Plan
 55% OFF
@@ -331,7 +331,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$175
+$196
 View Funded Rules
 Choose Plan
 Bundle & save
@@ -340,19 +340,19 @@ Selected
 $50K GOAT Daily
 How many accounts?
 1
-Add a 2nd — 4% off
+Add a 2nd — 2% off
 1 account
 Full price
 $90
 2 accounts
-4% OFF
-$86
+2% OFF
+$88
 3 accounts
-6% OFF
-$84
+3% OFF
+$87
 5 accounts
-10% OFF
-$81
+5% OFF
+$85
 Per account
 $90
 Total price
@@ -562,8 +562,8 @@ Francisco
 …and thousands more
 …and thousands more
 Why Futures Traders Choose Goat Funded Futures
-50K EOD Plan from $69
-50K EOD Plan from $69
+50K EOD Plan from $70
+50K EOD Plan from $70
 No Activation Fee After Passing
 No Activation Fee After Passing
 Up to 90% profit split
@@ -742,7 +742,7 @@ Futures prop firms give traders access to accounts under a defined set of tradin
 What funding plans does Goat Funded Futures offer?
 Goat Funded Futures offers GOAT Daily, Flex, EOD, 1-Day Pass and Instant plans. The evaluation plans require traders to meet the relevant targets before progressing to a funded account. The Instant plan skips the evaluation stage.
 How much does an evaluation cost?
-The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $198 (pre-discount), with no activation fee after passing and reset fees from $90. See the pricing table for current prices and discounts.
+The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $198 (pre-discount), with no activation fee after passing, and a reset costs 95% of the current price of the same account, including any active promotion. See the pricing table for current prices and discounts.
 What does the evaluation involve?
 During an evaluation, you trade a simulated account and aim to reach the profit target while staying within the plan's trading rules. For GOAT Daily, during the evaluation, no single day can account for more than 40% or 50% of your total profit, depending on the option you choose at checkout. Once funded, there is no consistency rule. Once you meet the requirements, you can progress to a funded account.
 Rules vary between plans, so check the requirements for your chosen account before purchasing.
@@ -764,7 +764,7 @@ Futures prop firms give traders access to accounts under a defined set of tradin
 What funding plans does Goat Funded Futures offer?
 Goat Funded Futures offers GOAT Daily, Flex, EOD, 1-Day Pass and Instant plans. The evaluation plans require traders to meet the relevant targets before progressing to a funded account. The Instant plan skips the evaluation stage.
 How much does an evaluation cost?
-The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $198 (pre-discount), with no activation fee after passing and reset fees from $90. See the pricing table for current prices and discounts.
+The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $198 (pre-discount), with no activation fee after passing, and a reset costs 95% of the current price of the same account, including any active promotion. See the pricing table for current prices and discounts.
 What does the evaluation involve?
 During an evaluation, you trade a simulated account and aim to reach the profit target while staying within the plan's trading rules. For GOAT Daily, during the evaluation, no single day can account for more than 40% or 50% of your total profit, depending on the option you choose at checkout. Once funded, there is no consistency rule. Once you meet the requirements, you can progress to a funded account.
 Rules vary between plans, so check the requirements for your chosen account before purchasing.
@@ -786,7 +786,7 @@ Futures prop firms give traders access to accounts under a defined set of tradin
 What funding plans does Goat Funded Futures offer?
 Goat Funded Futures offers GOAT Daily, Flex, EOD, 1-Day Pass and Instant plans. The evaluation plans require traders to meet the relevant targets before progressing to a funded account. The Instant plan skips the evaluation stage.
 How much does an evaluation cost?
-The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $198 (pre-discount), with no activation fee after passing and reset fees from $90. See the pricing table for current prices and discounts.
+The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $198 (pre-discount), with no activation fee after passing, and a reset costs 95% of the current price of the same account, including any active promotion. See the pricing table for current prices and discounts.
 What does the evaluation involve?
 During an evaluation, you trade a simulated account and aim to reach the profit target while staying within the plan's trading rules. For GOAT Daily, during the evaluation, no single day can account for more than 40% or 50% of your total profit, depending on the option you choose at checkout. Once funded, there is no consistency rule. Once you meet the requirements, you can progress to a funded account.
 Rules vary between plans, so check the requirements for your chosen account before purchasing.

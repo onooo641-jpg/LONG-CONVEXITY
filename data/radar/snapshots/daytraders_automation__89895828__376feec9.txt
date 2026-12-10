@@ -70,8 +70,8 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connect BookMap to Rithmic
 Connecting Sierra Chart to Rithmic
+Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
-Connecting Quantower to Rithmic
 Connecting MotiveWave to Rithmic
 On this page
 Instructions for Connecting to Rithmic:

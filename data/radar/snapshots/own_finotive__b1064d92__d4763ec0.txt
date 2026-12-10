@@ -1,0 +1,40 @@
+What are the Payout Caps? | Finotive Futures
+Help center
+Powered by
+All collections Payout Information What are the Payout Caps?
+What are the Payout Caps?
+Copy for LLM
+Maximum payout amounts depend on your account type, size, and, for 1-Step Challenge accounts, whether it is your first payout or a later one.
+Account Size
+1-Step, 1st Payout Cap
+1-Step, 2nd+ Payout Cap
+Instant Max Payout Cap (Every Payout)
+Min Payout (All Account Type and Size)
+$25,000
+$1,000
+$1,500
+$1,000
+$500
+$50,000
+$2,000
+$2,500
+$2,000
+$500
+$100,000
+$2,500
+$3,000
+$3,000
+$500
+$150,000
+$3,000
+$3,500
+$4,000
+$500
+On both account types, the minimum Payout you can request is $500, measured before the Reward Split is applied.
+Worked Example
+Take that same $50,000 1-Step Challenge Funded Account, but this time the trader has built up $3,500 of profit above the Profit Buffer, well above what is needed. The first-payout cap for a $50,000 account is $2,000, so the trader can only request $2,000 in this Payout, even though $3,500 is available.
+The remaining $1,500 stays in the account and rolls into the next Payout Cycle. On the trader's second Payout, the cap rises to $2,500, so a larger amount can be requested next time.
+Did this answer your question?
+😞
+😐
+😁

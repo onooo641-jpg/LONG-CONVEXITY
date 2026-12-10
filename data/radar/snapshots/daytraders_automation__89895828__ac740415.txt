@@ -52,7 +52,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Onyx Onyx Platform FAQ (Rithmic-Powered) Onyx Platform FAQ (Rithmic-Powered)
 Learn how Onyx works with Rithmic, including market hours, maintenance windows, login access, and account processing.
-Updated over a week ago
+Updated over 2 weeks ago
 Copy for LLM
 What is the Onyx platform?
 Onyx is a supported trading platform powered by Rithmic . It uses Rithmic’s professional futures trading infrastructure for order routing, execution, and market data, while using full TradingView charts. Our main platform is ArcTrader .

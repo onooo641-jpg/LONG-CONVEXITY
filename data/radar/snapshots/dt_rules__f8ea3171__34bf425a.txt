@@ -6,6 +6,7 @@ Search ⌘ K
 Evaluation Accounts
 Pro Accounts
 General
+DT-Games and Arcade Rules
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -86,8 +87,8 @@ Slippage
 The difference between the price you expected and the price your order filled at.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+S2F Account
 Live Accounts
 Supported Platforms
-About DayTraders
 Getting Started: From Sign-Up to First Payout
 Plan Comparison Overview

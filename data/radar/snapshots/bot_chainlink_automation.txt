@@ -1,5 +1,6 @@
 Chainlink Automation | Chainlink Documentation
 Docs
+Solutions
 Changelog
 Get Certified
 Overview

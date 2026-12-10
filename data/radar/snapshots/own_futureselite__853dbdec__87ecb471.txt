@@ -7,18 +7,18 @@ Elite Packs
 Credits and pack rules
 Credits and pack rules
 Buying credits, free packs, refunds and the Ultra 50K Elite.
-October 18, 2026
+Updated in the last hour
 Table of contents
-Credits are bought in fixed packages from the Add credits panel.
-Credits have no cash value and can't be transferred or redeemed for cash.
+Use the Add credits panel to buy credits for Elite Packs in the package sizes shown.
+These credits have no cash value: you cannot transfer them or exchange them for money. They are separate from Elite Credits, which record an approved Programme Payment in the dashboard. Recording a Programme Payment as Elite Credits does not, by itself, discharge our obligation to pay it.
 The Pack Pass gives a free Ignition Pack for every 1,800 credits you spend. Giveaway and Discord keys open free packs.
 Opened packs are final. If something goes wrong during an opening, contact Support with the time of the opening.
 Packs are available to account holders aged 18 or over, where our services are available.
 Ultra 50K Elite
-Ultra 50K Elite works like the 50K Elite with these differences: payout cap up to $4,000 per payout (instead of $2,000); the $1,200 daily loss limit is always on; it cannot be reset; in evaluation the trailing floor stops at $50,100. It isn't sold on the dashboard; you unlock the right to buy it with the Ultra 50K Elite Access card.
+Ultra 50K Elite works like the 50K Elite with these differences: the cap is up to $4,000 per Programme Payment (instead of $2,000); the $1,200 daily loss limit is always on; it cannot be reset; during the Evaluation the trailing floor stops at $50,100. It isn't sold on the dashboard; you unlock the right to buy it with the Ultra 50K Elite Access card.
 Evaluation rule
 Ultra 50K Elite
-Profit target
+Simulated profit target
 $3,000
 Max Loss Limit (EOD)
 $2,000
@@ -35,7 +35,7 @@ Elite rules at a glance
 Prime rules at a glance
 Prime drawdown and Daily Loss Limit
 Nitro rules at a glance
-Instant rules at a glance
+Elite Credits
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

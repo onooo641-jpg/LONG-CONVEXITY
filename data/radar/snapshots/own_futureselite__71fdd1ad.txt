@@ -15,7 +15,7 @@ High-frequency and automated trading
 Trading hours and the 2% price-limit rule
 Drawdown types explained
 Consistency rules explained
-Minimum trading days must be real trading
+How we assess minimum trading days
 What happens if a rule is broken
 FuturesElite FAQ
 We run on Intercom

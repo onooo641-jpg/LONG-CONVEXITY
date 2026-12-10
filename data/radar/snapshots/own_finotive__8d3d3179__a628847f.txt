@@ -1,0 +1,21 @@
+What is Daily Drawdown? | Finotive Futures
+Help center
+Powered by
+All collections 1-Step Challenge What is Daily Drawdown?
+What is Daily Drawdown?
+Copy for LLM
+Daily Drawdown is the maximum amount your account balance is allowed to fall within a single trading day, measured from 17:00:00 CT to 15:55:00 CT the next day. Breaching it closes all open trades automatically at the end of day. It applies during both the evaluation stage and the Funded stage.
+Account Size
+Daily Drawdown
+$25,000
+$600
+$50,000
+$1,250
+$100,000
+$2,000
+$150,000
+$3,000
+Did this answer your question?
+😞
+😐
+😁

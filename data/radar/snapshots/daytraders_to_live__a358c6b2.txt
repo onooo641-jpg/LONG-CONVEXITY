@@ -56,7 +56,7 @@ EOD Pro Account
 EOD Payouts
 Moving from Pro or S2F to Live
 How to Request a Payout
-Spark Evaluation
+Payout Rules for All Accounts
 On this page
 When you can request
 How it's processed

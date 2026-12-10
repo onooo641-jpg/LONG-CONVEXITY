@@ -6,6 +6,7 @@ Search ⌘ K
 Evaluation Accounts
 Pro Accounts
 General
+DT-Games and Arcade Rules
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -149,11 +150,11 @@ Wallet funds cannot be used on monthly plans
 Wallet purchases are final
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-EOD Payouts
 About DayTraders
 Paying for Your Order
 Glossary
 How to Request a Payout
+DT-Games and Arcade Rules
 On this page
 What is the DT Wallet?
 How does the DT Wallet work?

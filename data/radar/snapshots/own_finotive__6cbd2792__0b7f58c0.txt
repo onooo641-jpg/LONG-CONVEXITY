@@ -1,0 +1,17 @@
+Restricted Countries Policy | Finotive Futures
+Help center
+Powered by
+All collections Getting Started Restricted Countries Policy
+Restricted Countries Policy
+Copy for LLM
+Finotive Futures cannot offer its services to residents of a Restricted Jurisdiction, to citizens of a Restricted Jurisdiction where local law prohibits our services, or to anyone located in or operating from a Restricted Jurisdiction. This applies to registration, purchases, KYC, platform access, Dashboard access, Finotive Pay access, Payout Requests, withdrawals, and continued account access generally.
+Currently restricted countries on simulated environment are based on platforms:
+Volumetrica: Belarus, Cuba, Iran, Iraq, North Korea, Russia, and Syria
+NinjaTrader: Cuba, North Korea, Ukraine regions, Syria, and Iran.
+For Live Account:
+Afghanistan, Albania, Algeria, Angola, Antarctica, Barbados, Belarus, Belize, Benin, Bosnia and Herzegovina, Botswana, Bulgaria, Burkina Faso, Burundi, Cameroon, Cape Verde, Chad, Christmas Island, Cocos (Keeling) Islands, Comoros, Congo, Cook Islands, Croatia (Hrvatska), Cuba, Djibouti, Dominica, East Timor, Equatorial Guinea, Eritrea, Ethiopia, Falkland Islands (Malvinas), Fiji, France, Metropolitan, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Guyana, Haiti, Heard and Mc Donald Islands, Iran (Islamic Republic of), Iraq, Ivory Coast, Jamaica, Jordan, Kazakhstan, Kenya, Kiribati, Korea, Democratic People's Republic of, Kosovo, Lao People's Democratic Republic, Lebanon, Lesotho, Liberia, Libyan Arab Jamahiriya, Macedonia, Malawi, Mali, Malta, Mauritania, Mauritius, Mayotte, Micronesia, Federated States of, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Nicaragua, Niger, Nigeria, Northern Mariana Islands, Pakistan, Panama, Papua New Guinea, Philippines, Qatar, Romania, Russian Federation, Rwanda, Saint Vincent and the Grenadines, Sao Tome and Principe, Senegal, Serbia, Seychelles, Sierra Leone, Slovenia, Somalia, South Africa, South Georgia South Sandwich Islands, Sri Lanka, Sudan, Suriname, Svalbarn and Jan Mayen Islands, Syrian Arab Republic, Tajikistan, Tanzania, United Republic of, Togo, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, Venezuela, Vietnam, Western Sahara, Yemen, Yugoslavia, Zaire, Zambia, Zimbabwe.
+This list can be updated at any time, without prior notice, based on sanctions, payment provider requirements, regulatory changes, or risk considerations. If your location becomes restricted, your access, including pending payouts, may be suspended.
+Did this answer your question?
+😞
+😐
+😁

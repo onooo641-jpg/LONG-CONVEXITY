@@ -18,7 +18,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Evaluation Accounts Evaluation Rules for All Accounts Evaluation Rules for All Accounts
 Compare Trail, Static, EOD and S2L evaluations: profit targets, drawdown, daily loss limit, QDays and consistency.
-Updated this week
+Updated over a week ago
 Copy for LLM
 Evaluations are simulated accounts. Reach the profit target while following the rules to unlock a Pro Account (Trail, Static, EOD) or a live account (S2L). This article compares all evaluation types.
 Rules at a glance
@@ -194,7 +194,7 @@ Related Articles
 Trail Evaluation
 Static Evaluation
 EOD Evaluation
-Contract Limits
+EOD Pro Account
 Plan Comparison Overview
 On this page
 Rules at a glance

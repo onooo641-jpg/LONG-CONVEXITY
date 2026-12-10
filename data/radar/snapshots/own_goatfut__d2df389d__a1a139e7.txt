@@ -9,7 +9,7 @@ GOAT Daily or Flex Challenge: which should I choose?
 Can I upgrade or switch from one plan to another?
 What plans do you offer?
 1. EOD Challenge. One-phase evaluation with end of day trailing drawdown. Best for traders who want the most forgiving drawdown and room to manage intraday swings. 50K / 100K / 150K.
-2. 1-Day-Pass. One-phase evaluation with end of day trailing drawdown. An optional daily loss limit, chosen at checkout, applies in both phases and closes the account if hit, the split is 80/20 with an optional 90/10 add-on, and payouts open after 5 winning days. 25K / 50K / 100K.
+2. 1-Day-Pass (archived). One-phase evaluation with end of day trailing drawdown. An optional daily loss limit, chosen at checkout, applies in both phases and closes the account if hit, the split is 80/20 with an optional 90/10 add-on, and payouts open after 5 winning days. 25K / 50K / 100K.
 3. Instant. No evaluation. Start trading a funded account immediately. Choose 15% or 20% consistency, with or without a daily loss limit. 25K / 50K / 100K / 150K.
 4. Flex Challenge. One-phase evaluation built for flexibility. 50K / 100K / 150K.
 No time limit to pass
@@ -27,11 +27,11 @@ End of day trailing drawdown during the evaluation, intraday trailing on the fun
 See the GOAT Daily specifications for the full rules.
 All five are a one-time fee. There is no monthly subscription on any GFF product.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules.
-Updated 2 December 2026
+Updated 10 December 2026
 What is the difference between our plans?
 We offer several paths to funding, each with different rules and trading mechanics.
 Here is a comparison at a glance based on the 50K account.
-EOD Challenge 1-Day-Pass Instant Flex Challenge GOAT Daily
+EOD Challenge 1-Day-Pass (archived) Instant Flex Challenge GOAT Daily
 Drawdown type, evaluation Trailing EOD Trailing EOD N/A Trailing EOD Trailing EOD
 Drawdown type, funded Trailing EOD Trailing EOD Trailing EOD Trailing EOD Trailing intraday
 Max drawdown $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%)
@@ -63,11 +63,11 @@ Drawdown by size: 25K $1,000 (4%), 50K $2,000 (4%), 100K $3,000 (3%), 150K $4,50
 Full rules in the GOAT Daily specifications
 What all plans have in common
 $0 activation fee.
-News trading is unrestricted during the evaluation phase on EOD, 1-Day-Pass and Flex. GOAT Daily applies the 2 minute buffer in both phases. On all funded accounts a 2 minute buffer applies around high impact news events, with no opening, closing or triggering of pending orders within 2 minutes before or after a scheduled release.
+News trading is unrestricted during the evaluation phase on EOD, 1-Day-Pass (archived) and Flex. GOAT Daily applies the 2 minute buffer in both phases. On all funded accounts a 2 minute buffer applies around high impact news events, with no opening, closing or triggering of pending orders within 2 minutes before or after a scheduled release.
 One holding time rule on every plan: the 1 minute rule, checked when you pass an evaluation and at each payout request: at least 70% of your closed trades and at least 70% of your net profit must come from trades held longer than 1 minute.
-No time limit to pass the evaluation on EOD, 1-Day-Pass, Flex and GOAT Daily.
+No time limit to pass the evaluation on EOD, 1-Day-Pass (archived), Flex and GOAT Daily.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules: see the Instant Classic and Instant Lite articles.
-Updated 2 December 2026
+Updated 10 December 2026
 GOAT Daily or Flex Challenge: which should I choose?
 Both are one-phase evaluations with a 6% profit target, no time limit and the same drawdown percentages. They are built for different things.
 Flex is the freedom plan. An optional daily drawdown chosen at checkout, no news restriction during the evaluation, and larger payouts when they come.
@@ -131,7 +131,7 @@ Account Size Max Contracts (Mini / Micro) Max Drawdown
 $50,000 5 / 50 4% ($2,000)
 $100,000 9 / 90 3% ($3,000)
 $150,000 12 / 120 3% ($4,500)
-1-Day-Pass
+1-Day-Pass (archived)
 A fast-paced one-phase evaluation with End-of-Day (EOD) Trailing Drawdown and faster payout eligibility.
 Rules (All Sizes)
 Challenge Type: One Evaluation Phase
@@ -243,31 +243,31 @@ $50,000 $2,100 $52,100 $1,000
 $100,000 $3,100 $103,100 $1,500
 $150,000 $4,600 $154,600 $2,500
 Optional 90/10 Profit Share Add-On
-Traders may upgrade an EOD, 1-Day-Pass, Flex Challenge, Instant or GOAT Daily purchase to a 90/10 profit split for an additional 20% of the challenge price.
+Traders may upgrade an EOD, 1-Day-Pass (archived), Flex Challenge, Instant or GOAT Daily purchase to a 90/10 profit split for an additional 20% of the challenge price.
 On Flex, the 90/10 add-on is only available when the daily drawdown is on. Without a daily drawdown, the split is 80/20.
 GOAT Daily accounts bought before the plan moved to 80/20 keep 90/10 with no add-on.
 General Information (All Plans)
 Payout Eligibility
 EOD: 7 days of minimum 0.2% of the starting balance
-1-Day-Pass: 5 days of minimum 0.2% of the starting balance
+1-Day-Pass (archived): 5 days of minimum 0.2% of the starting balance
 Instant: no winning days. Your first reward opens at 6% profit, then 5% per cycle, within the payout windows.
 Flex: 5 winning days. The minimum profit for a winning day depends on the account size: $250 (0.5%) on 50K, $400 (0.4%) on 100K, and $450 (0.3%) on 150K.
 GOAT Daily: no winning days. Your first request is available 24 hours after your first funded trade, then one request every 24 hours.
 Minimum payout amount: $500
 News Trading
-Evaluation phase: allowed on EOD, 1-Day-Pass and Flex. A 2 minute buffer applies on GOAT Daily.
+Evaluation phase: allowed on EOD, 1-Day-Pass (archived) and Flex. A 2 minute buffer applies on GOAT Daily.
 Funded phase: restricted on all plans. 2 minute buffer before and after high impact news events.
 Platforms
 NinjaTrader, Tradovate, TradingView (via Tradovate), TickBlaze, DeepCharts, ATAS, Quantower, TradeSea.
 TradeSea costs an extra $15 per account on every plan, because the platform costs more to run. It's added to your total at checkout when you select TradeSea.
-Updated 7 December 2026
+Updated 10 December 2026
 What are the profit targets for each plan?
 EOD Challenge
 Account Size Profit Target
 50K $3,000
 100K $6,000
 150K $9,000
-1-Day-Pass
+1-Day-Pass (archived)
 Account Size Profit Target
 25K $1,500
 50K $3,000
@@ -292,5 +292,5 @@ Account Size Profit Target
 100K $6,000 (6%)
 150K $9,000 (6%)
 There is no time limit on reaching the target. On GOAT Daily the consistency rule during the evaluation is 40% or 50%, chosen at checkout. With 40%, your profit needs to be spread across at least three trading days.
-Updated 25 November 2026
+Updated 10 December 2026
 Back to top

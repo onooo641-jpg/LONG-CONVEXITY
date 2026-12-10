@@ -1,0 +1,12 @@
+What is the Consistency Rule? | Finotive Futures
+Help center
+All collections Instant Account What is the Consistency Rule?
+What is the Consistency Rule?
+Copy for LLM
+The Consistency Rule limits how much of your total Payout Cycle profit can come from a single trading day. On Instant Accounts, the limit is 20%, tighter than the 40% used on 1-Step Funded accounts.
+Instant Accounts skip the evaluation stage, so this tighter rule helps make sure your payout profit is built from steady, repeatable trading rather than a single lucky day.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

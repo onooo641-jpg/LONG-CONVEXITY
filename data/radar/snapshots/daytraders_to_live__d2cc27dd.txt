@@ -6,6 +6,7 @@ Search ⌘ K
 Evaluation Accounts
 Pro Accounts
 General
+DT-Games and Arcade Rules
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -71,10 +72,10 @@ Live & S2L: Live Payouts
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Payouts
-Static Payouts
-S2F Payouts
+EOD Payouts
 About DayTraders
 Getting Started: From Sign-Up to First Payout
+Payout Rules for All Accounts
 On this page
 1. Set up your Payout Method (one time)
 2. Request a payout

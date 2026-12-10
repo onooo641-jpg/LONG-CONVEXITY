@@ -1,0 +1,13 @@
+Is Automated Trading Allowed? | Finotive Futures
+Help center
+Powered by
+All collections Trading Rules & Guidelines Is Automated Trading Allowed?
+Is Automated Trading Allowed?
+Copy for LLM
+Yes. Trading bots and automated trading systems, including EAs and personal automated strategies, are allowed on all Finotive Futures accounts, during both the evaluation stage and the Funded stage, as long as they match your normal trading style and do not exploit system vulnerabilities, latency, or data feed anomalies.
+What is not allowed is using automation to manipulate the simulated environment instead of trading genuine market conditions. Avoid anything that profits from pricing or feed errors, uses external or slower price sources for an edge, or relies on high frequency trading, tick scalping, bulk order entry, or arbitrage to exploit speed or inefficiencies.
+Finotive Futures may ask you to verify ownership and control of a bot at any time, including through Enhanced KYC, a compliance interview, or a live demonstration. Failing to cooperate or to prove ownership and control can lead to profit removal, payout denial, account suspension, funded account termination, permanent ban, or account closure.
+Did this answer your question?
+😞
+😐
+😁

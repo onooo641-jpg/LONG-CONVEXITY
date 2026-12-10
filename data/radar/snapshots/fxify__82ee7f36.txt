@@ -52,8 +52,6 @@ Standard - Trailing
 Lite - Instant Funding Lite
 Standard - Instant Funding Standard
 Pro - Static
-Standard - Trailing
-Black Friday Account - Static
 Account Balance
 This is the initial starting capital that you will start with on your assessment phase and also the same initial starting balance for the live account.
 Select your initial starting capital.

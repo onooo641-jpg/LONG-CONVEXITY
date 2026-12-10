@@ -1,0 +1,21 @@
+What is the Contract Limit? | Finotive Futures
+Help center
+Powered by
+All collections Instant Account What is the Contract Limit?
+What is the Contract Limit?
+Copy for LLM
+The Contract Limit is the maximum number of mini and micro futures contracts you can hold open at the same time on your Instant Account.
+Account Size
+Contract Limit (Mini/Micro)
+$25,000
+2 / 20
+$50,000
+4 / 40
+$100,000
+6 / 60
+$150,000
+8 / 80
+Did this answer your question?
+😞
+😐
+😁

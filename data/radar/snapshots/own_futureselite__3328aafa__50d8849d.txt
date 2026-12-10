@@ -6,27 +6,27 @@ All Collections
 Getting started
 How FuturesElite works
 How FuturesElite works
-From your first challenge to live capital, step by step.
-October 13, 2026
+What you buy and how the programme works
+Updated in the last hour
 Table of contents
-Every FuturesElite account follows the same path. You buy a challenge, pass one evaluation phase, verify your identity, trade a simulated funded account and request payouts. Consistent traders are invited to a live account with real capital.
+Quantum SRL, trading as FuturesElite, is your contractual seller. The Product consists of limited rights of access to the third-party Trading Platform and associated Simulated Account environment. Quantum acquires these rights from Suppliers and resells them to you online in its own name. The single purchase price includes the Educational Service and associated support. Quantum operates the Evaluation and is responsible for any Programme Payment due. The steps below describe the usual route, the direct-entry option for Instant accounts and the separate Live invitation.
 The five stages
-Buy a challenge. You can buy as many challenges as you like and there is no time limit to pass.
-Pass the evaluation. One phase. Reach the profit target without hitting the loss limits, and meet your account's minimum days and consistency rule.
-Verify and sign. Complete KYC with Veriff in your dashboard, then sign the funded trader contract.
-Trade Sim Funded. Request payouts once your account's payout conditions are met.
-Go live. The Risk Team invites traders to a live account. The usual path is your 4th consecutive payout.
-Instant accounts skip the evaluation and start at the Sim Funded stage.
+Purchase platform access for your chosen Evaluation. You may purchase access to as many Evaluations as you wish. There is no deadline to pass.
+Complete the one-phase Evaluation. Reach the simulated profit target without hitting the loss limits, and meet the minimum trading-day and consistency rules for your plan.
+Verify and sign. Complete identity verification with Veriff in your dashboard, then sign the Elite Account Access Agreement to activate your Elite Account.
+Trade on your Elite Account (shown as “Sim Funded” on the site). Once you meet its payment conditions, you can request a Programme Payment calculated from simulated results.
+A separate invitation to Live. The usual point at which the Risk Team may invite you is after your fourth consecutive Programme Payment. When you move to Live, you choose between Real Live, which uses real capital, and Express Live, where trading remains simulated.
+Instant accounts skip the Evaluation and start at the Elite Account stage.
 Good to know
-Trading happens on simulated accounts until you go live.
-Your dashboard shows the exact rules for each account you own: how much you can still lose, the daily loss limit, what is left to the target and your consistency share.
-If something goes wrong technically during a challenge (an outage or a data feed problem), contact Support straight away.
+Trading in the Evaluation and Elite Account stages is simulated. See “ Express Live: Rules and FAQs ” for the differences between the two Live options.
+Your dashboard shows each account’s remaining loss allowance, daily loss limit, distance from the target and consistency figure.
+If an outage or data feed problem occurs during your Evaluation, contact Support straight away.
 Related Articles
-Elite rules at a glance
-Allowed and prohibited trading practices
-How payouts are processed
-Community cards and community codes
-Express Live: Rules and FAQs
+Elite checkout options
+Nitro Programme Payments
+How we assess minimum trading days
+About FuturesElite and support
+Credits and pack rules
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

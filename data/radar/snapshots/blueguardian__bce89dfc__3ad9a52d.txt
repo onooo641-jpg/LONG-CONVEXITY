@@ -11,7 +11,7 @@ FAQ
 Login Get Funded
 Browse topics Search the FAQ
 Getting started Account inactivity rule How Blue Guardian works Getting help and using your dashboard
-Verification & KYC KYC verification: what you need and when Who can sign up: age and restricted countries Account rules: ownership, devices and fair use
+Verification & KYC KYC verification: what you need and when Who can sign up: age and restricted countries Account rules: ownership, devices and fair use KYT assessment: what it is and how it works
 Payouts How payouts work
 Billing & accounts Paying for your account: methods, card rules and refunds How many accounts can I have? Futures bundle discounts
 Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules
@@ -65,7 +65,7 @@ Still need help?
 Our support team and AI assistant are online 24/7.
 Contact us
 More in Verification & KYC
-Applies to: CFD and Futures Who can sign up: age and restricted countries Applies to: CFD and Futures Account rules: ownership, devices and fair use
+Applies to: CFD and Futures Who can sign up: age and restricted countries Applies to: CFD and Futures Account rules: ownership, devices and fair use Applies to: CFD and Futures KYT assessment: what it is and how it works
 On this page Short answer
 When is KYC required?
 What you'll need

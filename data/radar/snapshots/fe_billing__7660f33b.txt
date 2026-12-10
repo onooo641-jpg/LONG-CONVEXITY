@@ -7,16 +7,16 @@ Payouts, fees and billing
 Inactivity rules
 Inactivity rules
 How long an account can go without a trade.
-October 18, 2026
+Updated in the last hour
 Account
 Rule
 Standard accounts
 Closed after 29 days without trading
-Instant accounts bought after 23 Nov 2025
+Instant accounts for which access was purchased after 23 Nov 2025
 Closed after 7 days without trading
 Live accounts
 Closed after 29 days without trading
-Instant accounts are closed after 7 days without trading; all other accounts after 29 days without trading. There is no time limit to pass an evaluation.
+Instant accounts are closed after 7 days without trading; all other accounts after 29 days without trading. There is no time limit to pass an Evaluation.
 Need a pause for health, personal or technical reasons? Contact Support before the deadline.
 Related Articles
 OLD Instant drawdown and staying active

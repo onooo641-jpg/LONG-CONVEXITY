@@ -1,0 +1,20 @@
+How we assess minimum trading days | FuturesElite FAQ Skip to main content
+Back to Website Discord
+Back to Website Discord
+Search for articles...
+All Collections
+Trading rules
+How we assess minimum trading days
+How we assess minimum trading days
+How we review Programme Payment requests that rest on one trade.
+Updated in the last hour
+Minimum trading days are there to show a repeatable trading process, not just one favourable result. A standout day is fine. What we review is a Programme Payment request that rests almost entirely on one trade, followed by token trades to fill the remaining days.
+When you request a Programme Payment, we look at the share of total simulated profit that came from the single best trade, how profit is spread across trades, and how your trading days compare in size and frequency.
+There is no fixed cutoff. Decisions are case by case.
+A flagged Programme Payment request is paused, not denied, while we review it.
+We also check your other Elite Accounts for the same pattern.
+Related Articles
+How FuturesElite works
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+FuturesElite FAQ
+We run on Intercom

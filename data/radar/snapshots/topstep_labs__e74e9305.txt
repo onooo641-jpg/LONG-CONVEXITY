@@ -57,7 +57,7 @@ $100K
 $2,000
 $150K
 $3,000
-6. No Balance Expansion
+6. Contract Limits - No Balance Expansion
 Pro Accounts do not have the Balance Expansion feature available in the Live Funded Account. Balance adjusts only through P&L and Payouts. Pro Accounts are subject to the contract size Scaling Plan .
 Payouts
 Payout rules are the same as a standard Express Funded Account: 5 or more winning days of $150 (non-consecutive), Payout up to 50% of the account and up to $5,000, and net positive after your first Payout.
@@ -86,7 +86,7 @@ Related Articles
 What is the Maximum Loss Limit?
 Express Funded Account™ Parameters
 Live Funded Account Parameters
-Risk Adjustments: High Risk/High Volatility
+Back2Funded: Rules, Guidelines, and How It Works
 Topstep Labs
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

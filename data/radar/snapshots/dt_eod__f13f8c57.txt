@@ -62,7 +62,7 @@ Trail Payouts
 Static Payouts
 EOD Pro Account
 S2F Payouts
-Spark Payouts
+Payout Rules for All Accounts
 On this page
 Eligibility
 Limits by size

@@ -102,8 +102,8 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connect WealthCharts to Rithmic
 Onyx Platform FAQ (Rithmic-Powered)
-rTrader Pro Copier
 Connecting Quantower to Rithmic
+Logging In and Credentials
 Market Data, Add-Ons and Fees
 On this page
 Simulated accounts

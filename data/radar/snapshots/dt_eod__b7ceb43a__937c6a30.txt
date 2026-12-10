@@ -6,6 +6,7 @@ Search ⌘ K
 Evaluation Accounts
 Pro Accounts
 General
+DT-Games and Arcade Rules
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -39,7 +40,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Giveaway Rules Giveaway Rules
 Learn the basic eligibility rules for DayTraders giveaways, including restricted country limitations and the deadline to claim your prize.
-October 22, 2026
+Updated today
 Copy for LLM
 Giveaway Eligibility
 DayTraders giveaways are open to eligible participants only. Before entering or claiming a giveaway prize, please make sure you meet all applicable account, location, and platform requirements.
@@ -49,7 +50,12 @@ Check the list of restricted countries
 Participants located in, residing in, or registering from a restricted country are not eligible to win DayTraders giveaways.
 If a winner is selected and we determine that they are from a restricted country, the prize cannot be awarded or redeemed.
 DayTraders may review the winner’s account information, registration details, and eligibility before issuing any giveaway prize.
-2. Prizes Must Be Claimed Within 7 Days
+2. Winner Requirements
+Winners must be 18 or older.
+Each person may win under one DayTraders account only. Our one-login-per-household rule applies.
+Giveaway prizes are free simulated evaluations.
+Before activating a funded account or receiving any payout, every winner completes the same Veriff identity check as all traders: a government photo ID and a live selfie, with a name that matches the account.
+3. Prizes Must Be Claimed Within 7 Days
 If you are selected as a giveaway winner, you must claim or redeem your prize within 7 days from the date we notify you.
 To claim your prize, follow the instructions provided in the giveaway notification. This may include replying to an email, confirming your account details, or accepting the applicable terms.
 If the prize is not claimed within 7 days, the offer will expire and the prize may no longer be available.
@@ -64,11 +70,14 @@ Disclaimer: Giveaway prizes have no cash value and cannot be exchanged for cash.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Terms of Use
+Who Can Sign Up
+DT-Games and Arcade Rules
 On this page
 Giveaway Eligibility
 Important Giveaway Rules
 1. Restricted Countries Are Not Eligible
-2. Prizes Must Be Claimed Within 7 Days
+2. Winner Requirements
+3. Prizes Must Be Claimed Within 7 Days
 What Happens If I Do Not Claim My Prize in Time?
 Can I Transfer My Giveaway Prize to Someone Else?
 Final Review Before Prize Issuance

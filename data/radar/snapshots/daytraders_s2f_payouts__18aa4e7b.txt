@@ -1,0 +1,165 @@
+Payout Rules for All Accounts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+DT-Games and Arcade Rules
+Getting Started: From Sign-Up to First Payout
+Logging In and Credentials
+Plan Comparison Overview
+Maximum Number of Accounts
+Instruments and Commissions
+Billing
+Paying for Your Order
+Market Data, Add-Ons and Fees
+How to Request a Payout
+Taxes and Payout Documents
+Dashboard Stats and Account Chart
+Understanding Futures Contracts And When To Roll
+Market Orders vs. Limit Orders
+Giveaway Rules
+Who Can Sign Up
+DT Wallet FAQ
+Holiday Calendar 2026
+Glossary
+About DayTraders
+Holiday Calendar 2027
+Payout Rules for All Accounts
+Canceled an account by mistake
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections General Payout Rules for All Accounts Payout Rules for All Accounts
+Compare payout eligibility, limits and timing for Pro Accounts, S2F and live accounts.
+Updated yesterday
+Copy for LLM
+This article compares payout rules across Pro Accounts, S2F and live accounts. For step-by-step details, see the payout article for your account type.
+Rules at a glance
+Rule
+Pro Accounts (Trail, Static, EOD)
+S2F
+Live
+Profit split
+100% (simulated)
+100% (simulated)
+80/20
+QDays needed
+8 since last payout or activation
+10 since last payout or purchase
+None
+Consistency
+30% of the cycle
+20% of the cycle
+None
+Other requirement
+Balance at or above the minimum to request, and stays above the minimum after the payout
+Reach the cycle's profit target
+Drawdown locked at starting balance; keep a $1,000 buffer
+Max per request
+By size (see below)
+25K: $1,000 · 50K: $2,000 · 150K: $3,000
+No limit above the buffer
+Paid through
+Plane or DT Wallet
+Plane or DT Wallet
+Plane
+Rules for every payout
+Requests start at $500, in $50 increments.
+The day you request doesn't count as a QDay.
+Simulated payouts need a Payout Method set up (Plane or DT Wallet).
+Request from your Dashboard: click Request Payout, choose the account and amount, and submit. Then place at least one trade so the payout shows on your charts.
+Payouts approved before the daily reports load (5:00–6:00 PM ET) are reflected the same day.
+​
+Timing matters: what counts is when your payout is approved and debited, not when you request it. If you request before 5:00 PM ET but the payout is approved and debited after 5:00 PM ET, it appears on your charts the next day, and the amount is deducted from your account balance the next day. Place a small trade on the day it's approved so the payout shows when the reports load the following day.
+Pro Account limits by size
+Size
+Min. balance to request
+Min. balance after payout
+Max per request
+Applies to
+25K
+$26,600
+$26,000
+$1,000
+Trail, Static, EOD
+50K
+$52,600
+$52,000
+$2,000
+Trail, Static, EOD
+100K
+$103,500
+$103,000
+$3,000
+Static
+150K
+$155,100
+$153,500
+$3,500
+Trail, Static, EOD
+300K
+$307,600
+$305,000
+$5,000
+Trail, EOD
+S2F profit targets per cycle
+Payout
+25K
+50K
+150K
+1st payout
+$2,000
+$3,500
+$10,000
+2nd payout
+$1,500
+$3,000
+$5,000
+3rd payout onwards
+$1,000
+$2,500
+$3,500
+Only profit made since your last payout (or since purchase) counts. Example (50K): your first payout needs $3,500 profit (balance $53,500); you can then request up to $2,000.
+Live payouts
+Payouts unlock once your drawdown has locked at your starting balance. You can withdraw any profit above a $1,000 buffer, without limit. You can trade into the buffer, but not withdraw it.
+Plan
+Drawdown locks when peak reaches
+You can withdraw anything above
+Core
+$52,000
+$51,000
+Edge
+$154,500
+$151,000
+Ultra
+$307,000
+$301,000
+Live requests are processed between 11:00 AM and 4:00 PM ET on business days; later requests are processed the next business day. If your balance drops below starting balance + $1,000 before processing, the payout is skipped and you can request again once you're back above it.
+If you're called to live
+Your simulated accounts are closed. Excess simulated balances are generally forfeited, but may be used as performance rewards in live, at the Risk Team's discretion. If you're not comfortable with this, don't build large excess simulated balances. See Moving from Pro or S2F to Live for how payouts work on the day you're called.
+Related articles
+Trail Payouts · Static Payouts · EOD Payouts · S2F Payouts · Live Payouts
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Trail Payouts
+Static Payouts
+EOD Pro Account
+EOD Payouts
+How to Request a Payout
+On this page
+Rules at a glance
+Rules for every payout
+Pro Account limits by size
+S2F profit targets per cycle
+Live payouts
+If you're called to live
+Related articles

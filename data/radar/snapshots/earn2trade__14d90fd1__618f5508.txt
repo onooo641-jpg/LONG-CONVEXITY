@@ -11,7 +11,7 @@ How Does "End of Day Drawdown" Work?
 How Does "End of Day Drawdown" Work?
 How End-of-Day (EOD) Drawdown updates after market close for TCP, Gauntlet Mini™, and Access, including intraday open-equity rules.
 Written by Francis
-Updated this week
+Updated over a week ago
 Table of contents
 The Trader Career Path®, Gauntlet Mini™, and Earn2Trade Access evaluations calculate drawdown based on the end-of-day balance of the trading account. The drawdown is pegged to your positive account performance and is adjusted at the end of the day and updated after market close. That means if you increase your profit by $1.00, then your minimum account balance will also rise by $1.00.
 Example:

@@ -1,139 +1,27 @@
-Safety Net Requirements — Help Center | Elite Trader Funding
+Safety Net Requirements | ETF Help
 Back to ETF Home
 Still need help?
 Contact our support team
 Toggle Sidebar
 Search documentation ⌘K
 Get your account
-Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
 Add-ons
-How to Install the ETF App & Enable Notifications
-Plan Information and FAQ
-Creating a Strong Password for Your New ETF Account
-Learn More about ETF
-Where should I begin?
-Understanding Our Vision and Trading Programs
-Announcements ETF Membership
-Elite Sim-Funded Credit Bonus
-LIVE ELITE LIVE ELITE Program Information
-Overnight Margin: Responsibilities and Charges
-The SMART Growth Plan (LIVE ELITE Legacy)
-Rewards Reward Withdrawal Options
-48-Hour Reward Guarantee
-KYC Policy and Registering as a Business
-How Do Rewards Work?
-Rise Sign Up: Create Your Rise Account for Payouts
-Reward Audit FAQ
-Add-ons Add-on: Double Down Deal (3D)
-Add-on: PriceSlash
-Add-on: Billing Model
-Add-on: TradeShield
-Add-on: One Day to Pass
-Trade Competition Trade Competition Terms & Conditions
-Trade Competition FAQ
-3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
-Tradovate Collecting Logs through Console
-How to roll contracts with a click of a button
-No equity button in Tradovate? Not able to select between accounts?
-Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
-How to set up bracket orders on Tradovate?
-How to track your account using Tradovate's built-in Account module
-How to determine max unrealized gains?
-Tradovate's Group Trading
-Determining Drawdown on Tradovate
-Tradovate Connection Guide
-TradingView Fix TradingView Session Restore Failed (Tradovate)
-How to generate a HAR file to troubleshoot TradingView
-How to Sign Out of Your Tradovate Account on TradingView
-How to Paper Trade on TradingView: 3 Steps
-Order types and when to use them
-What to do when TradingView add-on stops working
-TradingView - Selecting the Right Contract to Trade
-How to Connect Tradovate to TradingView
-Rithmic Rithmic Data Feed Pricing Update
-Error 1001. InstallUtilLib.dll: Unknown error.
-Rithmic not available during weekends
-Routine Maintenance every weekday between 4-5pm (CST)
-Rithmic Routine Weekend Maintenance
-Connecting your Rithmic account to QuanTower
-Rithmic Account not showing in NinjaTrader
-Tracking Real-Time Drawdown Made Easy
-NinjaTrader Connection Guide
-Rithmic Connection Guide
-Troubleshooting Rithmic Login Issues
-Tickblaze The Tickblaze Advantage
-Connection Guide
-General Questions Affiliate Program
-Can I Update My Email Address?
-Troubleshooting: ERR_SSL_PROTOCOL_ERROR
-Refund Policy
-Why We Use SumSub for Customer Verification
-Phone Number Opt-In: Simple & Secure
-Our Bug Bounty Program: Responsible Disclosure Policy
-Routine Maintenance Every Weekday Between 4-5 PM CST
-Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
-How to find contract roll-over dates
-Guide on Using Market Depth Level 2
-What instruments can I trade?
-Does the renewal cost start from the date of purchase or from your first trading day?
-Why did I get charged for a failed account?
-Why did I get charged for an account I archived?
-Can I signup as a business entity?
-How do I Contact Support?
-FIX: Not Receiving Password Recovery and Other Email Notifications
-Managing Billing Information and Invoices
-How do I cancel my subscription?
-What are Reward Points?
-Automatic Reset on Subscription Renewal
-Supported Platforms & Data Feed
-Trading Major Economic Releases
-Guide to Our Commissions and Exchanges We Support
-Professional vs Non-Professional Market Data
-What's included with my Evaluation?
-Restrictions on Who Can Join ETF?
-Countries Restricted and Supported
-Is CME Market Depth a One-Time Payment or a Monthly Subscription?
-Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
-Contract Limits
-How the Revamped EOD Plan Works
-How the Revamped Diamond Hands Plan Works
-How the Revamped Fast-Track Plan Works
-How the Legacy Fast-Track Plan Works
-How the Legacy Diamond Hands Plan Works
-How the Static Account Plan Works
-How the 1-Step Plan Works
-How The Legacy End Of Day Plan Works
-How the DTF Plan Works
-Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
-How do I reset an account?
-I ran out of time on my Legacy Fast Track evaluation. Now what?
-What if I fail the evaluation?
-Reached Evaluation Objectives (qualified), Whats Next?
-Account Resets After Unexpected Market Conditions: Policy and Principles
-Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
-Elite Minimum Balances
-Safety Net Requirements
-Max Active Elite Sim-Funded Accounts
-Mandatory 30-Day Login And Weekly Trade Policy
-What are the Elite account fees?
-How do the maximum positions work?
-Reset Your Elite Sim-Funded Account
-Promotional Beat the BEAST 👹 Challenge: How It Works
-Trader Policies Can I Use a VPN or IP-Masking Technology?
-Correlated and Substantially Similar Instruments
-Account Closure for Non-Productive Trading Activity
-Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
-Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
-Policy: Trading for Another User
-Policy: Trading for Another User in the Same Household
-Policy: One Account per User for ETF Registration
-Legal Disclosures Beat the Beast Rules
-Data, Technology, Platform Disclaimer
-Trade Copier, EA & Algo Trading Disclaimer
-Trading Disclaimer
-Performance Disclosure
-Risk Disclosure
-Privacy Policy
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
 Search documentation ⌘K
 Help Center
 Safety Net Requirements
@@ -206,112 +94,20 @@ $257,100 USD
 $100,100.00 USD
 $103,600 USD
 Share Article
-Previous Elite Minimum Balances Next Max Active Elite Sim-Funded Accounts
-Getting Started! Connection Guide: Getting Connected to Your ETF Account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
 Add-ons
-How to Install the ETF App & Enable Notifications
-Plan Information and FAQ
-Creating a Strong Password for Your New ETF Account
-Learn More about ETF
-Where should I begin?
-Understanding Our Vision and Trading Programs
-Announcements ETF Membership
-Elite Sim-Funded Credit Bonus
-LIVE ELITE LIVE ELITE Program Information
-Overnight Margin: Responsibilities and Charges
-The SMART Growth Plan (LIVE ELITE Legacy)
-Rewards Reward Withdrawal Options
-48-Hour Reward Guarantee
-KYC Policy and Registering as a Business
-How Do Rewards Work?
-Rise Sign Up: Create Your Rise Account for Payouts
-Reward Audit FAQ
-Add-ons Add-on: Double Down Deal (3D)
-Add-on: PriceSlash
-Add-on: Billing Model
-Add-on: TradeShield
-Add-on: One Day to Pass
-Trade Competition Trade Competition Terms & Conditions
-Trade Competition FAQ
-3rd Party Platform Guides NinjaTrader on Mac: Parallels + Windows 11 Setup
-Tradovate Collecting Logs through Console
-How to roll contracts with a click of a button
-No equity button in Tradovate? Not able to select between accounts?
-Tradovate Account Troubleshooting: No Real-Time Data or Access Issues in TradingView
-How to set up bracket orders on Tradovate?
-How to track your account using Tradovate's built-in Account module
-How to determine max unrealized gains?
-Tradovate's Group Trading
-Determining Drawdown on Tradovate
-Tradovate Connection Guide
-TradingView Fix TradingView Session Restore Failed (Tradovate)
-How to generate a HAR file to troubleshoot TradingView
-How to Sign Out of Your Tradovate Account on TradingView
-How to Paper Trade on TradingView: 3 Steps
-Order types and when to use them
-What to do when TradingView add-on stops working
-TradingView - Selecting the Right Contract to Trade
-How to Connect Tradovate to TradingView
-Rithmic Rithmic Data Feed Pricing Update
-Error 1001. InstallUtilLib.dll: Unknown error.
-Rithmic not available during weekends
-Routine Maintenance every weekday between 4-5pm (CST)
-Rithmic Routine Weekend Maintenance
-Connecting your Rithmic account to QuanTower
-Rithmic Account not showing in NinjaTrader
-Tracking Real-Time Drawdown Made Easy
-NinjaTrader Connection Guide
-Rithmic Connection Guide
-Troubleshooting Rithmic Login Issues
-Tickblaze The Tickblaze Advantage
-Connection Guide
-General Questions Affiliate Program
-Can I Update My Email Address?
-Troubleshooting: ERR_SSL_PROTOCOL_ERROR
-Refund Policy
-Why We Use SumSub for Customer Verification
-Phone Number Opt-In: Simple & Secure
-Our Bug Bounty Program: Responsible Disclosure Policy
-Routine Maintenance Every Weekday Between 4-5 PM CST
-Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
-How to find contract roll-over dates
-Guide on Using Market Depth Level 2
-What instruments can I trade?
-Does the renewal cost start from the date of purchase or from your first trading day?
-Why did I get charged for a failed account?
-Why did I get charged for an account I archived?
-Can I signup as a business entity?
-How do I Contact Support?
-FIX: Not Receiving Password Recovery and Other Email Notifications
-Managing Billing Information and Invoices
-How do I cancel my subscription?
-What are Reward Points?
-Automatic Reset on Subscription Renewal
-Supported Platforms & Data Feed
-Trading Major Economic Releases
-Guide to Our Commissions and Exchanges We Support
-Professional vs Non-Professional Market Data
-What's included with my Evaluation?
-Restrictions on Who Can Join ETF?
-Countries Restricted and Supported
-Is CME Market Depth a One-Time Payment or a Monthly Subscription?
-Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
-Contract Limits
-How the Revamped EOD Plan Works
-How the Revamped Diamond Hands Plan Works
-How the Revamped Fast-Track Plan Works
-How the Legacy Fast-Track Plan Works
-How the Legacy Diamond Hands Plan Works
-How the Static Account Plan Works
-How the 1-Step Plan Works
-How The Legacy End Of Day Plan Works
-How the DTF Plan Works
-Evaluation FAQ Evaluation Billing Policy Overview & Qualified Accounts
-How do I reset an account?
-I ran out of time on my Legacy Fast Track evaluation. Now what?
-What if I fail the evaluation?
-Reached Evaluation Objectives (qualified), Whats Next?
-Account Resets After Unexpected Market Conditions: Policy and Principles
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
 Elite FAQ Understanding the Loss Limit Rule at Elite Trader Funding
 Elite Minimum Balances
 Safety Net Requirements
@@ -320,19 +116,6 @@ Mandatory 30-Day Login And Weekly Trade Policy
 What are the Elite account fees?
 How do the maximum positions work?
 Reset Your Elite Sim-Funded Account
-Promotional Beat the BEAST 👹 Challenge: How It Works
-Trader Policies Can I Use a VPN or IP-Masking Technology?
-Correlated and Substantially Similar Instruments
-Account Closure for Non-Productive Trading Activity
-Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
-Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
-Policy: Trading for Another User
-Policy: Trading for Another User in the Same Household
-Policy: One Account per User for ETF Registration
-Legal Disclosures Beat the Beast Rules
-Data, Technology, Platform Disclaimer
-Trade Copier, EA & Algo Trading Disclaimer
-Trading Disclaimer
-Performance Disclosure
-Risk Disclosure
-Privacy Policy
+Promotional
+Trader Policies
+Previous Elite Minimum Balances Next Max Active Elite Sim-Funded Accounts

@@ -25,7 +25,7 @@ TopstepX™
 Quantower Connection Instructions
 Quantower Connection Instructions
 Quantower connects through TopstepX credentials. No API access needed.
-Updated this week
+Updated over a week ago
 Table of contents
 Connect using the Topstep Dashboard by selecting TopstepX as your platform. This links your account to ProjectX data — a direct CME feed for faster, cleaner market data with 10:1 Micro to Mini contract conversions.
 Quantower via TopstepX is available for the Trading Combine® and Express Funded Account® (XFA) only.

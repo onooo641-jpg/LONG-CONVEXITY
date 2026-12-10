@@ -12,7 +12,7 @@ How futures prop firm evaluations work
 An evaluation is a paid test in a simulated futures account. You trade live market data with no real money at risk, hit a profit target without breaching your account drawdown, and meet a few simple rules. Clear it and you earn a funded account. At Elite Trader Funding every evaluation runs on the same simple spine. Only the risk rules change.
 Step 1
 Pick and pass
-Choose the evaluation that fits your style, on an account from 10K to 250K. Hit the profit target over a short minimum of trading days without breaching your drawdown.
+Choose the evaluation that fits your style, on an account from 10K to 150K. Hit the profit target over a short minimum of trading days without breaching your drawdown.
 See how drawdown works →
 Step 2
 Get sim-funded
@@ -20,13 +20,13 @@ Pass and you unlock an Elite Sim-Funded account. Keep up to 100% of your simulat
 How Elite works →
 Step 3
 Earn real capital
-Reach $25,000 in cumulative payouts and you move to LIVE ELITE: our own money in a live broker account, an 80/20 split, and daily payouts on business days.
+Traders qualify for LIVE ELITE consideration after 1 Reward, 5 Active Trade Days, or $1,000 in total Rewards, with promotion at our discretion: our own money in a live broker account, an 80/20 split, and daily payouts on business days.
 See LIVE ELITE →
 Same simulated data, same payout system, same path to live capital. The evaluation you pick just decides how your drawdown and risk limits behave. See exactly how the money moves on our payouts page .
 How to choose the right evaluation
 The fastest way to pick is to start from how you actually trade. Each ETF evaluation is built around a different drawdown style and risk temperament, so the right one is mostly about fit.
 1-Step: get funded fastest
-One evaluation phase and a live trailing drawdown that follows your highest unrealized profit. Built for experienced day traders who hit their target fast and lock it in. Sizes 50K to 250K.
+One evaluation phase and a live trailing drawdown that follows your highest unrealized profit. Built for experienced day traders who hit their target fast and lock it in. Sizes 50K to 150K.
 1-Step details →
 Fast Track: the cheapest way in
 A single 10K account, available under $100 on the End of Day variant, with one free month of funded activation. The lowest-cost way to test an edge before you scale up.
@@ -52,7 +52,7 @@ Live trailing: follows your highest unrealized profit, including open positions,
 End-of-day trailing: only ratchets up at the session close on realized profit, so intraday spikes never move your floor. Used on End of Day and Diamond Hands.
 Static: a fixed dollar floor set on day one that never trails, so every dollar of profit becomes permanent cushion. Used on Static Drawdown and the 100K Direct to Funded.
 Evaluation Drawdown style Daily loss limit Account sizes
-1-Step Live trailing None 50K, 100K, 150K, 250K
+1-Step Live trailing None 50K, 100K, 150K
 Fast Track End of Day or Static ($500) None 10K
 End of Day End-of-day trailing Yes ($1,100 to $2,200 by size) 50K, 100K, 150K
 Static Drawdown Static (fixed) None 10K, 25K, 50K
@@ -91,10 +91,10 @@ List prices in USD. Promotions and coupon codes can lower the price at checkout.
 What happens after you pass an evaluation
 Passing is the start, not the finish. Here is the path from a cleared evaluation to trading our real capital.
 Sim profit split Up to 100% of your simulated profits
-Sim payout cap $25,000 per trader, then you go live
+Sim payout cap $25,000 per trader per SIM round
 LIVE ELITE split 80% to you, uncapped
 The moment you pass, you unlock an Elite Sim-Funded account . You trade a simulated funded account, keep up to 100% of your profits, and request a payout each cycle once you have met your Active Trade Days (8 for your first cycle, 10 after on standard plans). Our 48-hour guarantee covers approval of eligible Elite Sim-Funded Rewards and the start of eligible LIVE ELITE transitions, with exceptions (see the Terms).
-Keep stacking payouts and at $25,000 in cumulative withdrawals per trader you graduate to LIVE ELITE : our own capital in a live broker account on an 80/20 split, with uncapped payouts, a withdrawal request every trading day processed on business days, and a $250 minimum. The cap is a doorway, not a ceiling.
+Sim payouts are capped at $25,000 per trader per SIM round. Traders qualify for consideration for LIVE ELITE after 1 Reward, 5 Active Trade Days, or $1,000 in total Rewards, with promotion at our discretion: our own capital in a live broker account on an 80/20 split, with uncapped payouts, a withdrawal request every trading day processed on business days, and a $250 minimum.
 Evaluation FAQ
 What is a futures prop firm evaluation?
 It is a paid test in a simulated futures account. You trade live market data with no real money at risk, reach a profit target without breaching your account drawdown, and follow a few simple rules. Pass and Elite Trader Funding gives you a funded account, with a clear path to trading our real capital on LIVE ELITE.
@@ -121,13 +121,9 @@ About Us
 Contact Us
 Purchase Guarantee
 Plans & Products
-All Plans 1 Step Static Drawdown End of Day Diamond Hands Fast Track Direct to Funded Elite Sim-Funded LIVE ELITE Payouts
 Tools
-ATD Calculator Consistency Calculator Drawdown Calculator Position Size Calculator Expectancy Calculator Risk of Ruin Calculator Cost to Get Funded Futures Contract Specs
 Quick Links
-Plans Rewards Blog Help Center About Us Contact Us Purchase Guarantee
 Legal
-Privacy Policy Delete Account Risk Disclosure Performance Disclosure Trading Disclaimer Trade Copier Disclaimer Terms of Service Data Disclaimer Beat the Beast Rules
 Socials
 Discord
 X
@@ -165,6 +161,7 @@ Trade Copier Disclaimer
 Terms of Service
 Data Disclaimer
 Beat the Beast Rules
+Boomeo AI Data Sharing
 Socials
 Discord
 X

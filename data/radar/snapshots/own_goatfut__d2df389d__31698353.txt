@@ -10,13 +10,13 @@ The requirements before a payout request depend on your account type. Most GFF p
 Requirements by account type
 Account type Winning days required Minimum profit for a winning day Additional first-payout requirement
 EOD Funded 7 0.2% of the starting balance None
-1-Day-Pass Funded 5 0.2% of the starting balance None
+1-Day-Pass (archived) Funded 5 0.2% of the starting balance None
 Flex Funded 5 Depends on the account size None
 Instant Classic 7 0.2% of the starting balance At least 10 calendar days after your first trade and 7% account growth
 GOAT Daily Funded None Not applicable First request available 24 hours after your first funded trade
 What counts as a winning day?
 A winning day is a trading day where your net P&L, after commissions and fees, reaches the minimum required amount.
-For EOD, 1-Day-Pass and Instant Classic accounts, the requirement is at least 0.2% of the account's starting balance.
+For EOD, 1-Day-Pass (archived) and Instant Classic accounts, the requirement is at least 0.2% of the account's starting balance.
 For example, a winning day on a 50K account requires at least $100 in net profit.
 For Flex accounts, the minimum depends on the account size:
 Flex 50K: $250, which is 0.5%
@@ -25,7 +25,7 @@ Flex 150K: $450, which is 0.3%
 Winning days do not need to be consecutive. They accumulate until you reach the required number for your payout cycle.
 GOAT Daily does not use winning days. Payout eligibility on GOAT Daily is based on time since your last request, your profit buffer, and the daily progression rule.
 When can I request my first payout?
-For EOD, 1-Day-Pass and Flex funded accounts, you can request your first payout after completing the required winning days and meeting all other applicable payout rules.
+For EOD, 1-Day-Pass (archived) and Flex funded accounts, you can request your first payout after completing the required winning days and meeting all other applicable payout rules.
 For GOAT Daily accounts, you can request 24 hours after you place your first trade on the funded account, with no winning days required. See how the 24 hour payout cycle works .
 For Instant accounts, your first reward opens at 6% profit: $1,500 on a 25K, $3,000 on a 50K, $6,000 on a 100K, $9,000 on a 150K. There is no minimum number of days. Later rewards open at 5% profit per cycle: $1,250, $2,500, $5,000 and $7,500. Each reward is capped by the consistency option you chose at checkout: with 15%, $600 / $1,200 / $1,800 / $2,400; with 20%, $1,000 / $2,000 / $3,000 / $4,000 (25K / 50K / 100K / 150K). Rewards are requested within the payout windows, the same as our other plans (GOAT Daily is the only exception).
 For Instant Classic accounts bought before 18 November 2026, all of the following must be completed before your first payout:
@@ -39,7 +39,7 @@ A new payout cycle begins after each approved payout.
 For Instant Classic accounts bought before 18 November 2026, you must also surpass your previous equity high, meaning the account equity level reached before your last withdrawal, before requesting another payout.
 Additional recurring-payout requirements may apply depending on when your account was created. Please review the recurring payouts article before submitting another request.
 When can I submit a payout request?
-EOD, 1-Day-Pass, Flex, Instant and Instant Classic
+EOD, 1-Day-Pass (archived), Flex, Instant and Instant Classic
 Payout requests are submitted through your dashboard during either of the monthly payout windows:
 5th to 8th of each month
 20th to 23rd of each month
@@ -54,7 +54,7 @@ You meet the minimum payout amount and applicable payout cap.
 You satisfy any recurring-payout requirements.
 Your KYC verification is complete when required.
 On GOAT Daily, check instead that at least 24 hours have passed since your last request, that your balance is above the profit buffer for your size, that at least half of what you are requesting is profit made since your last payout, and that your KYC is complete.
-Updated 25 November 2026
+Updated 10 December 2026
 What are the requirements for recurring payouts?
 After an approved payout, a new payout cycle begins on the same account. You must meet the applicable payout requirements again before submitting another request.
 What resets after a payout?
@@ -104,7 +104,7 @@ Your highest-profit day must not be more than the consistency threshold for your
 Consistency thresholds by account type
 Account type Evaluation Funded
 EOD Challenge 50% or none (your checkout choice) 30%
-1-Day-Pass No consistency rule 35%
+1-Day-Pass (archived) No consistency rule 35%
 Instant Not applicable 15% or 20%, chosen at checkout and fixed on every reward
 Instant Classic (bought before 18 November 2026) Not applicable 20%
 Flex Challenge 50% No consistency percentage
@@ -126,7 +126,7 @@ Does Flex have a funded consistency rule?
 Flex funded accounts do not have a numerical consistency percentage. However, all trading must still comply with GFF trading rules and must reflect genuine trading activity. Having no funded consistency percentage does not override prohibited-strategy or anti-gaming rules.
 Does GOAT Daily have a funded consistency rule?
 No. GOAT Daily has no consistency rule on the funded account, so it places no limit on your payouts. The 40% consistency rule applies during the evaluation only, and in practice it means spreading your profit across at least three trading days.
-Updated 25 November 2026
+Updated 10 December 2026
 What is the daily progression rule on GOAT Daily?
 On GOAT Daily, at least 50% of every payout request must be profit generated since your last approved payout.
 Turn that around and it is easier to use: you can request up to twice the profit you have made since your last payout. The minimum of $500 and the maximum for your account size still apply on top.
@@ -158,7 +158,7 @@ What is the profit split?
 What are the payout caps and minimum payout amounts?
 What is the profit split?
 Profit splits vary by account type.
-1-Day-Pass
+1-Day-Pass (archived)
 You keep 80% of your profits by default.
 Traders may purchase the optional 90/10 Profit Share Add-On for an additional 20% of the challenge price.
 Payouts become available after completing 5 winning days.
@@ -193,15 +193,15 @@ What the 90/10 add-on costs
 The add-on costs an extra 20% of the challenge price. The checkout shows the exact amount for your account.
 How the withdrawal allowance works
 Flex and EOD accounts follow a 50% withdrawal allowance structure. Traders may request up to 50% of their available profit, subject to the applicable payout caps, and the remaining 50% stays in the account for future payout requests.
-1-Day-Pass accounts use a 50% payout structure. For each request, 50% of your available profit is paid out and the remaining 50% stays in your account as a profit buffer.
+1-Day-Pass (archived) accounts use a 50% payout structure. For each request, 50% of your available profit is paid out and the remaining 50% stays in your account as a profit buffer.
 Instant Classic accounts do not use the 50% withdrawal allowance. Traders should maintain sufficient account balance to remain above their maximum drawdown requirements.
 GOAT Daily accounts do not use the 50% withdrawal allowance. A profit buffer stays in the account and each request is capped by account size, with at least half of every request needing to be profit made since the last payout.
-Updated 2 December 2026
+Updated 10 December 2026
 What are the payout caps and minimum payout amounts?
 A payout cap is the maximum amount you can request during one payout cycle. The cap depends on your account type, account size and, for some plans, how many approved payouts you have already received.
 Minimum payout amount
 The minimum payout request across all GFF account types is $500 .
-This applies to EOD, 1-Day-Pass, Instant, Flex and GOAT Daily accounts. If your eligible payout amount is below $500, keep trading until you reach the minimum and meet the other payout requirements.
+This applies to EOD, 1-Day-Pass (archived), Instant, Flex and GOAT Daily accounts. If your eligible payout amount is below $500, keep trading until you reach the minimum and meet the other payout requirements.
 EOD funded accounts
 You may request up to 50% of your available profit, subject to the cap for your account size and payout number. The remaining 50% stays in the account as a buffer for future payout cycles.
 Payout 50K 100K 150K
@@ -209,13 +209,13 @@ Payout 50K 100K 150K
 2nd $2,000 $2,750 $3,250
 3rd $2,500 $3,250 $3,750
 4th and later $2,750 $3,750 $4,250
-1-Day-Pass funded accounts
+1-Day-Pass (archived) funded accounts
 You may request up to 50% of your available profit, subject to the cap for your account size. Your first payout has one cap, and every payout after it has a higher one. The remaining 50% stays in the account as a buffer for future payout cycles.
 Payout 25K 50K 100K
 1st $1,000 $1,500 $2,500
 2nd and later $1,500 $2,000 $3,000
 The cap applies to your request before the profit split is deducted.
-These caps apply to every 1-Day-Pass account, including accounts bought before 18 November 2026.
+These caps apply to every 1-Day-Pass (archived) account, including accounts bought before 18 November 2026.
 Instant accounts
 Each Instant reward is capped by the consistency option you chose at checkout:
 Account size 15% option 20% option
@@ -255,15 +255,15 @@ If your eligible payout exceeds the cap, the maximum you may request is the appl
 You must also meet any winning day, consistency, recurring-payout and KYC requirements that apply to your account type. GOAT Daily has no winning day requirement and no consistency rule on the funded account.
 Processing fee for payouts
 A 3% fee is applied to all payouts to cover payment processing and transaction costs. As a result, the final amount that arrives in your account may be slightly lower than the total shown on your payout certificate.
-Updated 28 November 2026
+Updated 10 December 2026
 In this tab
 How are payouts sent and how long do they take?
 How the 24 hour payout cycle works on GOAT Daily
 How are payouts sent and how long do they take?
-GFF pays out in two ways: through Rise (Riseworks), a third-party payout platform widely used in the futures prop trading industry, or in crypto (USDT or USDC).
+GFF pays out in two ways: through Rise (Riseworks), a third-party payout platform widely used in the futures prop trading industry, or in crypto (USDT or USDC). Please note that transactions involving MEXC Global are no longer supported.
 How do I receive my payout?
 Once you are eligible to request a payout, submit the request through your GFF dashboard and choose Rise or crypto.
-On EOD, 1-Day-Pass, Flex, Instant and Instant Classic that has to be during an available payout window. GOAT Daily has no windows, so you can request on any day, once every 24 hours.
+On EOD, 1-Day-Pass (archived), Flex, Instant and Instant Classic that has to be during an available payout window. GOAT Daily has no windows, so you can request on any day, once every 24 hours.
 We then send your payout through the method you chose. You must have completed the required KYC verification before the payout can be completed.
 How do crypto payouts work?
 You can be paid in USDT on the Tron network (TRC20) or USDC on the Ethereum network (ERC20) .
@@ -272,7 +272,7 @@ Anything above $1,800 in the same cycle can be withdrawn through Rise.
 Check that your wallet address is on the network you choose. Funds sent to an address on the wrong network can be lost.
 The same 3% processing fee applies to crypto payouts.
 When is KYC required?
-EOD, 1-Day-Pass and Flex: KYC must be completed before your account is upgraded to the funded stage.
+EOD, 1-Day-Pass (archived) and Flex: KYC must be completed before your account is upgraded to the funded stage.
 Instant and Instant Classic: KYC must be completed when you become eligible for your first payout.
 GOAT Daily: KYC must be completed before your first payout.
 The same KYC covers crypto payouts, so you don't need to verify again to be paid in crypto. If your KYC verification is incomplete or requires additional review, your payout may be delayed.
@@ -283,7 +283,7 @@ What should I do if my payout is taking longer?
 If more than two business days have passed and you have not received an update, contact GFF Support and provide your account details and payout-request information so the team can investigate.
 Processing fee for payouts
 A 3% fee is applied to all payouts, Rise and crypto, to cover payment processing and transaction costs. As a result, the final amount that arrives in your account may be slightly lower than the total shown on your payout certificate.
-Updated 25 November 2026
+Updated 10 December 2026
 How the 24 hour payout cycle works on GOAT Daily
 GOAT Daily is the only GFF plan where payout requests are not tied to a monthly window or to a winning day count. Here is how the cycle actually works.
 Your first request
@@ -334,7 +334,7 @@ How long does it take to complete KYC?
 KYC & Identity Verification Policy
 Do I need KYC verification for payouts?
 Yes, KYC verification is required, but the timing depends on your account type:
-EOD, 1-Day-Pass and Flex Challenge — KYC must be completed before your account is upgraded to the funded stage.
+EOD, 1-Day-Pass (archived) and Flex Challenge — KYC must be completed before your account is upgraded to the funded stage.
 Instant and Instant Classic — you can buy and trade the account without KYC. You need to complete it once you become eligible for your first payout.
 GOAT Daily — KYC must be completed before your first payout.
 On GOAT Daily you can request a payout every 24 hours, so verification is the step most likely to hold up an early request. Start it as soon as your funded account is activated rather than waiting until you want the money.
@@ -342,7 +342,7 @@ Challenge accounts: upon passing your Challenge and getting your review approved
 A government-issued photo ID (passport, driver's license, or national ID)
 Proof of address dated within the last 3 months (utility bill, bank statement, or similar document)
 We recommend completing KYC early to avoid any delays when it's time to get funded or request a payout.
-Updated 25 November 2026
+Updated 10 December 2026
 How long does it take to complete KYC?
 If it's your first time successfully reaching all your Challenge objectives with GOAT Funded Futures, we will require you to complete KYC.
 Our team may take up to 2 business days to review your passed Challenge account (usually within hours) and you will then instantly receive your KYC link via email.

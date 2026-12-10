@@ -1,0 +1,127 @@
+1-Step Challenge: Complete Guide | Finotive Futures
+Help center
+Powered by
+All collections 1-Step Challenge 1-Step Challenge: Complete Guide
+1-Step Challenge: Complete Guide
+Copy for LLM
+This article covers everything you need to know about the 1-Step Challenge: the evaluation stage, the funded stage, and payouts, all in one place.
+Key Benefits
+• You can pass Evaluation in as little as One Day - No Consistency and Minimum Profitable Days in Evaluation.
+• No time limit to complete the evaluation.
+• Max Drawdown trails on an End of Day basis, giving you room to build a track record.
+• No activation fee. Your Funded Account is activated at no extra cost once you pass.
+• 90/10 Reward Split once funded.
+Evaluation Stage
+Your goal during evaluation is to hit the Profit Target for your account size, and stay within the risk limits below. News trading is fully allowed during evaluation, and there is no fixed time limit to complete it.
+Account Size
+Profit Target
+Daily Drawdown
+Max Drawdown
+Contract Limit (Mini/Micro)
+$25,000
+$1,200
+$600
+$1,000
+2 / 20
+$50,000
+$3,000
+$1,250
+$2,000
+4 / 40
+$100,000
+$6,000
+$2,000
+$3,000
+6 / 60
+$150,000
+$9,000
+$3,000
+$4,500
+10 / 100
+Daily Drawdown (Soft Breach)
+Daily Drawdown is a Soft Breach. Exceeding it on a single day closes your open positions for the day but does not fail your account.
+Maximum Drawdown (Hard Breach)
+1-Step Challenge evaluation and Funded Accounts use an End of Day Drawdown system to calculate the Max Drawdown.
+At the end of each trading day, the system calculates your account's highest closing balance. The Max Drawdown then rises in line with that balance, up to a defined point. Once your Max Drawdown reaches equal to the Initial Account Balance, the Max Drawdown locks in place and no longer moves.
+Example: on a $50,000 account, the floor starts at $48,000. If your end of day balance grows to $52,000, the floor trails up to $50,000 and gets locked, now even if you make further profit, it will not move.
+Consistency Rule & Minimum Profitable days
+There is no consistency rule and Minimum Profitable Days in Evaluation Stage. You can pass the evaluation as little as in One Day.
+Funded Stage
+Once you are funded, your goal shifts to clearing your Profit Buffer and requesting payouts. The Profit Buffer is the amount of profit that always has to stay in your account before you are allowed to request a payout, a cushion that protects the account rather than something you can withdraw.
+Account Size
+Daily Drawdown
+Max Drawdown (locks after Buffer)
+Profit Buffer
+Consistency Rule
+Contract Limit (Mini/Micro)
+Minimum Profitable Days
+$25,000
+$600
+$1,000
+$1,000
+40%
+2 / 20
+3
+$50,000
+$1,250
+$2,000
+$2,000
+40%
+4 / 40
+3
+$100,000
+$2,000
+$3,000
+$3,000
+40%
+6 / 60
+3
+$150,000
+$3,000
+$4,500
+$4,500
+40%
+10 / 100
+3
+During the Funded stage, news trading is restricted ( Four Minutes window, No Trades 2 minutes before or after high-impact news, any profit will be deducted), and 3 Minimum Profitable Days (at least 0.25% each day) are required per Payout Cycle. There is no hard dollar cap on daily profit; the Consistency Rule simply limits how much of your total cycle profit can come from a single day.
+Payouts
+To request a payout, you first need to build a profit buffer. When you reach the profit buffer, your Max Drawdown floor is sitting at your initial balance, where it locks permanently and never moves again. The profit buffer dollar value is equal to your Max Drawdown (Profit Buffer = Max DD + $0), so the buffer is reached once your profit equals your Max Drawdown.
+From that point on, every payout request, whether it is your first or a later one, only needs to meet the following :
+• The Minimum Profit Goal for your account size, in new profit above what is already in the account (see table below). This is what you need every Payout Cycle, not the Profit Buffer again.
+• 3 Minimum Profitable Days completed in this Payout Cycle.
+• Consistency Rule met: no single day over 40% of payout cycle profit.
+• The requested amount is at least $500, before the Reward Split.
+• All open positions are closed, and KYC and compliance checks are clear.
+Note : The Consistency Percentage resets after each payout and must be met again after each payout.
+Account Size
+Minimum Profit Goal
+$25,000
+$250
+$50,000
+$500
+$100,000
+$1,000
+$150,000
+$1,500
+Your Reward Split is 90%. You keep 90% of eligible profits, and Finotive Futures retains 10%.
+Account Size
+Max 1st Payout
+Max 2nd+ Payout
+$25,000
+$1,000
+$1,500
+$50,000
+$2,000
+$2,500
+$100,000
+$2,500
+$3,000
+$150,000
+$3,000
+$3,500
+Resets
+If you fail the evaluation stage, you can purchase a reset within 14 calendar days of the breach at a discounted price. If you fail a Funded Account, you can purchase a Funded Account Reset within 14 calendar days of the breach, up to 2 resets before your first payout on that account. The reset fee is 5 times the evaluation fee for your account size.
+Did this answer your question?
+😞
+😐
+😁

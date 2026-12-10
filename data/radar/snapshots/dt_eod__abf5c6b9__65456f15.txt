@@ -30,7 +30,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Evaluation Spark Evaluation
 The low-cost EOD evaluation on ArcTrader, with a tight max loss and small payouts
-Updated yesterday
+Updated this week
 Copy for LLM
 The Spark evaluation is a low-cost simulated EOD evaluation, only available on ArcTrader. Reach the profit target without touching the max loss to unlock a Spark Pro Account (simulated funded). Spark includes one payout per trader, for life.
 At a glance

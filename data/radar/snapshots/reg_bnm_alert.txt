@@ -24,8 +24,9 @@ Procurement
 Contact Us
 BM
 Our Roles
+News
+Publications
 Insights
-News & Publications
 Data
 Consumers
 Monetary Stability
@@ -73,8 +74,6 @@ Circulation & Commemorative Banknotes & Coins
 Currency Handling
 Currency-Related Regulations
 Communications on Currency
-All News
-All Publications
 Directory of Financial Services Providers
 Enquiries or Complaints
 CCRIS Report
@@ -82,8 +81,9 @@ Scams and Fraud
 Repayment Assistance
 Clear
 Our Roles
+News
+Publications
 Insights
-News & Publications
 Data
 Consumers
 Searching..
@@ -151,10 +151,6 @@ Circulation & Commemorative Banknotes & Coins
 Currency Handling
 Currency-Related Regulations
 Communications on Currency
-Back
-News & Publications
-All News
-All Publications
 Back
 Consumers
 Directory of Financial Services Providers

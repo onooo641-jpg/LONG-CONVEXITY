@@ -1,0 +1,14 @@
+Supported Platforms | Finotive Futures
+Help center
+All collections Getting Started Supported Platforms
+Supported Platforms
+Copy for LLM
+Finotive Futures gives you access to six trading platforms, through two channels:
+• Through the NinjaTrader ecosystem: NinjaTrader, Tradovate, and TradingView.
+• Through the Volumetrica and Dxfeed ecosystem: DeepCharts, ATAS, and Quantower.
+You choose your preferred platform when you check out.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

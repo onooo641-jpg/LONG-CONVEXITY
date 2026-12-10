@@ -1,0 +1,15 @@
+Payout Methods (Withdrawal) | Finotive Futures
+Help center
+Powered by
+All collections Fees, Payments & Payout Methods Payout Methods (Withdrawal)
+Payout Methods (Withdrawal)
+Copy for LLM
+Approved payouts can be withdrawn using any of the following methods:
+• Bank Transfer
+• Crypto
+• Revolut
+Payouts are processed through Finotive Pay, the payment layer of the Finotive ecosystem, which has its own eligibility, KYC, and compliance requirements. The exact currencies and processing times available can change over time.
+Did this answer your question?
+😞
+😐
+😁

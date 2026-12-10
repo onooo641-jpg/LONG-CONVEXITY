@@ -22,7 +22,7 @@ Soporte Obtén ayuda inmediata
 Iniciar sesión Prueba gratuita
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano
@@ -41,7 +41,7 @@ Indonesia
 Čeština
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano

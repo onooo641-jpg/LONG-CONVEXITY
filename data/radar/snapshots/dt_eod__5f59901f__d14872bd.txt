@@ -1,0 +1,95 @@
+Spark Payouts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+EOD Evaluation
+EOD Pro Account
+EOD Payouts
+EOD Consistency
+EOD Daily Loss Limit
+EOD Drawdown
+Spark Accounts
+Spark Evaluation
+Spark Pro Account
+Spark Payouts
+Spark Consistency
+Spark Daily Loss Limit
+Spark Drawdown
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections EOD Trail Account Spark Accounts Spark Payouts Spark Payouts
+How and when you can request payouts from a Spark Pro Account
+Updated this week
+Copy for LLM
+Spark includes one payout per trader, for life. You request it from your Spark Pro Account once you meet the requirements below.
+At a glance
+Account
+25K
+50K
+150K
+Payout amount (fixed)
+$300
+$400
+$500
+Balance needed to request
+$25,300
+$50,400
+$150,500
+Balance after the payout
+$25,000
+$50,000
+$150,000
+Min. daily profit
+$100
+$200
+$300
+Qualifying days needed
+8
+8
+8
+Payouts
+1 per trader, for life
+1 per trader, for life
+1 per trader, for life
+Eligibility
+You have at least 8 qualifying days: trading days that meet the minimum daily profit with no rule violations.
+Your balance reaches your starting balance plus the payout amount. There is no buffer.
+Your best day is no more than 30% of your total profit (see Spark Consistency).
+Your payout profile is set up with a bank account.
+You haven't requested a Spark payout before, on any Spark account.
+Requesting a payout
+Payouts can only be requested from your Spark Pro Account, through the normal payout page. On your Dashboard, click Request Payout, choose the account and submit. The amount is fixed at $300, $400 or $500 depending on the size.
+After your Spark payout
+Your Spark payout counts as soon as you request it, even if the request is denied. After that:
+Any other passed Spark evaluation can't be activated.
+You can't buy new Spark accounts.
+Regular evaluations and payouts aren't affected. To keep earning payouts, move up to one of our regular evaluations.
+Related
+Spark Evaluation
+Spark Pro Account
+Spark Consistency
+Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Static Payouts
+EOD Payouts
+Spark Evaluation
+Spark Pro Account
+Spark Consistency
+On this page
+At a glance
+Eligibility
+Requesting a payout
+After your Spark payout
+Related

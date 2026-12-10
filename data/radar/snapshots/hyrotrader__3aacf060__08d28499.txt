@@ -22,7 +22,7 @@ Assistance Obtenez une aide instantanée
 Se connecter Essai gratuit
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano
@@ -41,7 +41,7 @@ Indonesia
 Čeština
 English
 Deutsch
-Русский
+Русский (СНГ)
 Español
 Français
 Italiano

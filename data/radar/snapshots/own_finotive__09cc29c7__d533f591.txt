@@ -1,0 +1,11 @@
+Is News Trading Allowed? | Finotive Futures
+Help center
+All collections Instant Account Is News Trading Allowed?
+Is News Trading Allowed?
+Copy for LLM
+A four minute restricted window applies around high impact news events on your Instant Account. You cannot open, close, or trigger pending orders within 2 minutes before or after a scheduled release. Positions opened before the window began may be held through the event. Any profit made from activity inside the restricted window is removed, while any loss stays on the account.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

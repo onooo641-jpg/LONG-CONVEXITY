@@ -7,18 +7,19 @@ Elite Packs
 Using cards
 Using cards
 Where cards can be used and how many times.
-October 13, 2026
-Open your Inventory, choose a card and press Use card . Cards that act on an account ask which account first; the apply screen only lists accounts the card can be used on. Read the card's scope first so you pick the right one.
+Updated in the last hour
+Open your Inventory, choose a card and press Use card. Cards that act on an account ask which account first; the apply screen only lists accounts the card can be used on. Read the card's scope first so you pick the right one.
+If a card changes an account rule, only the change shown for that card applies, on the account or accounts and for the period specified. All other rules continue to apply.
 Scope on the card
 Where it works
 Evaluation
 Evaluation accounts only
 Funded Sim
-Funded simulated accounts only
+Elite Accounts only
 Any Account
-An evaluation or a funded simulated account
+An Evaluation account or an Elite Account
 New Account
-Opens a fresh challenge
+Opens a new Evaluation account
 Checkout
 Your next purchase
 Cards don't expire and can't be sold, traded or transferred.
@@ -28,10 +29,10 @@ If a card doesn't fit an account, nothing is lost: the card stays in your invent
 One discount card per purchase, on top of the current dashboard code.
 Related Articles
 How FuturesElite works
-Elite payouts
-Payments, refunds and the one-time fee
+Elite checkout options
+Consistency rules explained
 What are Elite Packs?
-Community cards and community codes
+Credits and pack rules
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 FuturesElite FAQ
 We run on Intercom

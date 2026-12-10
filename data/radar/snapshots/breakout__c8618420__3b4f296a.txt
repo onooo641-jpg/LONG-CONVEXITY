@@ -1,0 +1,128 @@
+Breakout Updates in November: Trailing Stops, Reduce-Only, & More - Breakout
+Pricing
+How It Works
+FAQ
+Learn
+Intro to Trading Course
+Drawdown Rules
+More
+Newsletter
+Blog
+Symbols
+Kraken
+Affiliates
+Merch
+Advanced Charts
+Contact
+Log in
+Cart
+Cart
+Blog
+Breakout Updates in November: Trailing Stops, Reduce-Only, & More
+In-terminal agreements, trailing stops, reduce-only orders, faster web charts, and mobile layout controls all shipped on Breakout in November 2026.
+December 9, 2026
+·
+3 min read
+On this page
+The big stuff
+Faster and cleaner on Web and Portal
+Upgrades in the Mobile App
+Keep the feedback coming
+You asked for better order controls, faster charts, and fixes to a few things our redesign got wrong. We heard you, and we got to work.
+Here’s everything we’ve pushed live across the Breakout web terminal, mobile app, and portal this November, and what it means for you:
+The big stuff
+No more DocuSign (Web)
+Pass your evaluation and sign your Funded Trader Agreement right in the terminal. No more waiting on an email.
+Trailing stops (Web + App)
+Let your winners run without babysitting the chart: attach a trailing stop to an open position and it moves with price when a trade goes your way.
+Quick note: trailing stops attach to existing open positions, not as standalone entry orders.
+Reduce-only orders (Web + App)
+Scale out of trades without risking an accidental flip. When you use reduce-only, an order can only trim or close your open position, never add to it.
+Clearer exits before you close (Web)
+You no longer need to dig through open orders to check your levels: TP and SL prices now show right in the positions table when a single order covers your full position.
+Before you confirm a close, the close dialog also shows your estimated P&L and resulting balance (both are estimates, not final fill numbers).
+You flagged it, we fixed it (Web)
+After our November redesign went live, traders called out three annoyances fast. All three are fixed:
+The favorites bar is back along the bottom.
+Your active account name is back up top, so you can always see which account you’re trading.
+We switched to a clearer number font so a 0 never looks like an 8. Apologies for making you squint.
+Spark002 (Limited drop)
+We launched Spark002, our second limited $50,000 Spark release, with a revised ruleset (equity-based Trailing max drawdown; open profit counts toward your high-water mark).
+It sold out in under three hours. Missed it? Join the Spark waitlist to hear first if more evaluations open up.
+Faster and cleaner on Web and Portal
+Faster chart loading (Web): Charts are ready in roughly half the time, and return visits load charts up to 2x faster. Zippy.
+Separate crypto and TradFi sizing (Web): Crypto and TradFi keep their own size units, so switching from BTC to gold stops resetting how you size.
+New Breakout look (Web + Portal): A refreshed terminal and portal with the sidebar grouped around what you actually came to do.
+Easier Refer a Friend (Portal): Refer friends without buying an evaluation first, see what unlocks your $25 credit (your friend buys with 5% off their first order, verifies identity, and clears the hold), and get a heads-up before credits expire.
+Quick shortcuts (Web): 5m and 30m charts are now in the default timeframe picker, the P&L calendar opens straight from the account menu, and you can mute alerts you don’t need.
+Get Breakout updates in your inbox
+Platform releases, trader interviews, and product updates from the Breakout team. No spam, unsubscribe anytime.
+Leave this field blank
+Continue
+I agree to receive marketing emails. You can unsubscribe at any time.
+Subscribe
+Upgrades in the Mobile App
+One order form, your way (App): Everyone now trades on the enhanced order form. You can open trading settings to put it Left, Right, or Full width to fit the view you like best.
+Clearer US pricing (App, US): See the web price and exact savings before you buy, with plain Apple and Google purchase buttons.
+Clearer order details (App): Reduce-only orders are clearly labeled, order types read in plain English, and small-priced assets show every decimal.
+Keep the feedback coming
+Starting December 14, we’re moving these recaps to every two weeks so you don’t have to wait a month to see what shipped.
+If something in the terminal, app, or portal slows you down, drop it in the Breakout Discord or ping support: half of this list came straight from traders calling it out.
+As always, thanks for your time and trust. We’re working hard to keep earning both.
+On this page
+The big stuff
+Faster and cleaner on Web and Portal
+Upgrades in the Mobile App
+Keep the feedback coming
+Share this article
+Copy link
+Keep reading
+View all articles →
+The Heat Sheet: November 2026 on Breakout
+November on Breakout: a record $12.08M paid to traders, 9,700+ payouts, 16 traders paid $100K+, and a top 20 where all cleared six figures in profit.
+5 minutes read
+7. 12. 2026
+Read post
+Breakout After Hours: Crypto’s Ugly Weekend and What’s Next
+Bitcoin hit a four-month low near $62,000, Nvidia, the Fed and Anthropic's IPO all land inside 48 hours, and Breakout got a new look.
+2 minutes read
+18. 11. 2026
+Read post
+Breakout After Hours: Nvidia Probe, Hot CPI, Bitcoin Struggles
+Nvidia opened a probe into its CEO, October CPI ran hot and Bitcoin fell to an 11-week low. Breakout After Hours, week of November 10, 2026.
+2 minutes read
+11. 11. 2026
+Read post
+Become a Crypto Prop Trader
+Start trading with Breakout’s capital today.
+Choose an Evaluation
+Trade crypto without depositing your own money.
+[email protected]
+Product
+Pricing
+FAQ
+Contact
+Learn
+How To Trade Market Structure Like a Pro
+10 Years of Crypto Trading Knowledge in 10 Minutes
+Smart Money Concepts
+Breakers Explained
+Legal
+Terms and Conditions
+Privacy Policy
+Cookie Settings
+Refer-a-friend: Terms and Conditions
+Join Our Mailing List
+Leave this field blank
+Continue
+I agree to receive marketing emails. You can unsubscribe at any time.
+Get Free Access
+Kraken
+Kraken Pro
+Krak
+xStocks
+NinjaTrader
+CF Benchmarks
+Reap
+Payward Services
+© 2026 BREAKOUT TRADING GROUP, LLC.

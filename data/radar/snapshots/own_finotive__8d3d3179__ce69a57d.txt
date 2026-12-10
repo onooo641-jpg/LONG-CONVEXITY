@@ -1,0 +1,12 @@
+Is News Trading Allowed? | Finotive Futures
+Help center
+All collections 1-Step Challenge Is News Trading Allowed?
+Is News Trading Allowed?
+Copy for LLM
+During the evaluation stage, there are no restrictions on trading around news events.
+Once you are funded, a four minute restriction window applies around high impact news events. You cannot open, close, or trigger pending orders 2 minutes before or after a high impact news release. Positions opened before the window began may be held through the event. Any profit made from activity inside the restricted window is removed, while any loss stays on the account.
+Did this answer your question?
+😞
+😐
+😁
+Powered by

@@ -3,16 +3,13 @@ LIVE
 LIVE Futures Trading
 London & New York Session with Zach, Luna, Alex & Fabio
 Watch Now
-New Giveaway Available → Check Now
+New Giveaway Available Check Now
 Forex Futures Crypto Perps
 Compare firms with verified data
 Where prop firms do business
 Prop Firm Marketplace Find vetted providers. Reach prop firms
 Join prop trading's global event series
-Forex
-Futures
-Crypto
-Perps
+Forex Futures Crypto Perps
 En En Es
 Log in Sign Up Sign Up
 En En Es
@@ -57,7 +54,7 @@ Leave a Review
 Buy
 Tr
 Traders Launch
-3427
+3445
 CEO
 Max Thomas
 Country
@@ -70,7 +67,7 @@ Years in Operation
 4
 Tr
 Traders Launch
-3427
+3445
 United States
 Set as Favorite
 CEO
@@ -94,15 +91,9 @@ total reviews
 0
 1
 0
-Overview Challenges 24
-Reviews 75
-Offers 0
-Announcements 2
-Payouts New
-Discussions 0
+Overview Challenges 27 Reviews 75 Offers 0 Announcements 2 Payouts New Discussions 0
 Traders Launch - Futures Prop Firm Details
-Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries
-AI Summary
+Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 Traders Launch Firm AI Summary
 Traders Launch is a proprietary trading firm based in the United States, established in November 2022. The firm offers futures and a 1 Step program type. Account sizes range from $5,000 to $100,000. Supported platforms include TradingView, Hyperprop, Quantower, and Volumetrica Trading. Tradable assets listed include all ETFs and around 300 of the most liquid stocks, along with Index ETF equivalents such as SPX (SPY), NDX (QQQ), US30 (DIA), and Gold (GLD). Traders Launch has a review score of...
 Show More
@@ -127,6 +118,7 @@ Type of Instruments :
 Futures
 Assets :
 Futures
+FX
 Metals
 Indices
 Energy
@@ -146,6 +138,8 @@ Static starting limits:
 100K: 4 minis or 40 micros
 TL Drop #2:
 25K: 1 mini or 10 micros.
+Rapid:
+25K: 10 micros total; no minis.
 Learn More About Traders Launch Leverage
 Commissions
 Micro contracts (MES, MNQ, MGC): $0.87 per side / $1.74 round trip.
@@ -158,6 +152,8 @@ Premium EOD and Legacy NYC
 Static: 50% evaluation rule (daily profit cap at 50% of target).
 No consistency requirement once SimFunded.
 TL Drop #2
+No consistency requirement.
+Rapid
 No consistency requirement.
 Firm Rules
 Automated Trading Strategies
@@ -188,6 +184,9 @@ Funded daily earnings: 60%/80% splits capped at $2000; 90% split has no cap.
 CME Price Limit
 Holding or opening a position in an index future (ES, NQ, YM and their micros) within 2% of its CME price limit is prohibited.
 Challenges
+Traders Launch - Rapid - 80% Profit Split - 1-Step 25K $111.25
+Traders Launch - Rapid 25K - 90% Split - 1-Step 25K $136.25
+Traders Launch - Rapid 25K - 60% Split - 1-Step 25K $73.75
 Traders Launch - TL Drop #2 - 90% Profit Split - 1-Step 25K $119.00
 Traders Launch - TL Drop #2 - 80% Profit Split - 1-Step 25K $99.00
 Traders Launch - TL Drop #2 - 60% Profit Split - 1-Step 25K $79.00
@@ -195,9 +194,6 @@ Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 100K $6
 Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 50K $339.00
 Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 25K $169.00
 Traders Launch - Futures Evaluation - Static - 80% Profit Split - 1-Step 100K $599.00
-Traders Launch - Futures Evaluation - Static - 80% Profit Split - 1-Step 50K $299.00
-Traders Launch - Futures Evaluation - Static - 80% Profit Split - 1-Step 25K $149.00
-Traders Launch - Futures Evaluation - Static - 60% Profit Split - 1-Step 100K $479.00
 Payout Policy
 Premium EOD and Legacy NYC:
 After passing, complete the buffer stage, KYC and contract signing, then trade a payout-eligible SimFunded account.
@@ -218,6 +214,8 @@ Payout processing:
 Crypto (USDT on Solana) and ACH: every 24 hours. Bank wire: weekly. Requests are subject to program rules and Terms. At $100000 cumulative payouts, trading pauses for scaling review; live-capital consideration is not an automatic brokerage transfer.
 TL Drop #2:
 Withdraw above $25600; first payout at $25800. Minimum $200 gross before the selected 60%/80%/90% split. Maximum 1 payout per day. No fixed payout cap; the 60%/80% daily earnings cap is a trading limit.
+Rapid:
+Withdraw above $25600; first payout at $25850. Minimum $250 gross before the selected 60%/80%/90% split. Maximum 1 payout per day. Daily earnings up to $1000 once SimFunded; positions close at the limit.
 Restricted Countries
 Afghanistan
 Central African Republic

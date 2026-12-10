@@ -7,13 +7,13 @@ Instant accounts
 OLD Instant drawdown and staying active
 OLD Instant drawdown and staying active
 How the Max Loss Limit locks and the 7-day trading rule.
-Updated over 3 weeks ago
+Updated in the last hour
 Table of contents
 Max Loss Limit
-The drawdown is End of Day: based on your closed balance, unchanged after a losing day and raised only after a profitable day. Once your equity reaches your starting balance plus the Max Loss Limit, the limit locks at your starting balance.
+The drawdown is End of Day: based on your closing virtual balance, unchanged after a losing day and raised only after a profitable day. Once your equity reaches your starting balance plus the Max Loss Limit, the limit locks at your starting balance.
 Size
 Max Loss
-Lowest balance
+Lowest virtual balance
 Locks at start once equity reaches
 25K
 $1,000
@@ -32,7 +32,7 @@ $4,500
 $145,500
 $154,500
 Keep the account active
-Place at least one trade every 7 calendar days. Instant accounts bought after 23 November 2025 are breached if no trade is placed for 7 days.
+Place at least one trade every 7 calendar days. If access to the Instant account was purchased after 23 November 2025, the account is breached if no trade is placed for 7 days.
 Related Articles
 Elite drawdown, daily loss limit and contracts
 Elite checkout options

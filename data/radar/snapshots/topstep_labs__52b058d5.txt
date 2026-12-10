@@ -25,7 +25,7 @@ TopstepX™
 Risk Adjustments: High Risk/High Volatility
 Risk Adjustments: High Risk/High Volatility
 Markets can go haywire. When they do, Topstep may reduce position limits. That's protection, not punishment.
-Updated yesterday
+Updated today
 Table of contents
 Position Limit Adjustments
 Markets get wild sometimes. Expanding price limits. Velocity Logic halts. Historic ranges in minutes. When that happens, even experienced Traders can get caught on the wrong side fast — and fast losses can end a trading career before it really starts.
@@ -91,6 +91,7 @@ In the Return of the $3K Undead Challenge , MCL and MGC are limited to 31 lots. 
 In the Revenge of the $3K Slasher Challenge , MCL and MGC are limited to 12 lots. MBT and MET are limited to 2 lots. CL, GC, HO, QM, RB, MHG, and SIL are limited to 1 lot. HG, PL, and SI are 0. During Tier 1 News Events, GC is 0, and MES, MNQ, MYM, M2K, and MGC are limited to 1 lot.
 ​
 The $100K & $150K Static Trading Combines have the same limitations as standard $100K and $150K Trading Combines listed in the table above.
+In the Best Trading Combine ($5K / $10K / $20K / $25K / $50K), MCL and MGC are limited to 12/18/25/25/30 lots. CL, GC, HO, QM, and RB are limited to 1/1/2/2/3 lots. MHG and SIL are limited to 1/1/2/2/2 lots. MBT and MET are limited to 2/3/4/4/5 lots. HG, PL, and SI are 0. During Tier 1 News Events, GC is 0, and MES, MNQ, MYM, M2K, and MGC are limited to 1/1/2/2/3 lots. These limits apply to both the Trading Combine and the Express Funded Account.
 ⚠️ Please note: For Express Funded Accounts, position limits for restricted products have a ceiling of the contracts listed above (CL = 3/6/9, for example).
 ​
 However, a trader's actual limit may be lower depending on their current account balance, as the Scaling Plan applies independently. Learn more below. 👇
@@ -282,6 +283,31 @@ $250,000
 15
 Blocked
 Capped at 15 micros
+$5K Best Trading Combine
+$20,000
+1
+Blocked
+Capped at 1 micro
+$10K Best Trading Combine
+$30,000
+1
+Blocked
+Capped at 1 micro
+$20K Best Trading Combine
+$40,000
+2
+Blocked
+Capped at 2 micros
+$25K Best Trading Combine
+$40,000
+2
+Blocked
+Capped at 2 micros
+$50K Best Trading Combine
+$50,000
+3
+Blocked
+Capped at 3 micros
 Express Funded Accounts
 Express Funded Accounts (XFAs) have margin that scales with balance. This is called the Scaling Plan . See details on your Maximum Position Size when accounting for both Tier 1 News Event restrictions, and the Scaling Plan.
 Account
@@ -349,6 +375,31 @@ Above $4,500
 $150,000
 0/9
 0/7
+$5K Best XFA
+Any balance
+$20,000
+0/1
+0/1
+$10K Best XFA
+Any balance
+$30,000
+0/1
+0/1
+$20K Best XFA
+Any balance
+$40,000
+0/2
+0/2
+$25K Best XFA
+Any balance
+$40,000
+0/2
+0/2
+$50K Best XFA
+Any balance
+$50,000
+0/3
+0/2
 Have Questions?
 Our Trader Support Team is here to help. If you have questions about current position limits or how these adjustments affect your trading, please contact support .
 Related Articles:
@@ -357,7 +408,7 @@ When and What Products Can I Trade?
 Topstep Program Overview
 Related Articles
 Topstep Learning
-TopstepX™ — Commissions and Fees
+What is the Scaling Plan?
 Topstep Labs
 Topstep Challenges
 Topstep Limited Products
