@@ -294,6 +294,31 @@ REGISTER["LucidPro 50K (friend's strategy)"] = {
 }
 
 
+# LucidDaily 50K for Z (DAILYZ, 2026-12-11). Pages: rendered snapshots data/radar/snapshots/lucid_help__5fcb389f*.
+LD = LUCID
+REGISTER["LucidDaily 50K (friend's strategy)"] = {
+    **REGISTER["LucidFlex 50K (friend's strategy)"],
+    "fees_price_reset_activation": ("risk", LD + "16033858", "Price set by checkout options (DLL on/off, EOD/intraday). Last "
+                                    "seen $85.40 (EOD eval, intraday funded) and $165.20 (EOD eval + EOD funded), Nov 2026 "
+                                    "(docs/AUDIT_PRE_LIVE_20261126.md); priced at both and +50%. Reset = price."),
+    "eval_target_drawdown": ("modelled", LD + "15996664", "$3,000 target, $2,000 MLL, 40 micros; EOD evaluation drawdown "
+                             "(16033858: unrealized P&L does not count)."),
+    "eval_consistency_min_days_time_limit": ("modelled", LD + "16033858", "40% standard (15998336 says 50%; 40% is the "
+                                             "stricter reading, used)."),
+    "daily_loss_limit": ("modelled", LD + "16085900", "DLL ON: fixed $1,200 both phases (per-trade cap). DLL OFF: none "
+                         "(required for EOD funded, option 4)."),
+    "funded_drawdown_lock": ("modelled", LD + "15998425", "$2,000; intraday trail (default: open P&L counts, trails the "
+                             "intra-trade high) or EOD (add-on); locks at $50,100 once above $52,100."),
+    "payout_rules": ("modelled", LD + "15997266", "Daily, no consistency, no winning days, no cap per request: everything "
+                     "above the $52,100 buffer, min $500, positive profit since last payout, 90%. Max daily profit "
+                     "$8,000 (never reached by Z)."),
+    "scaling_plan_contract_caps": ("modelled", LD + "15997244", "4 minis / 40 micros, no scaling plan."),
+    "move_to_live_or_callup": ("risk", LD + "16010520", "Discretionary (risk team); no fixed payout count. Modelled: stays "
+                               "sim funded (no forced move). Sim profit above the buffer paid on the move, capped $15K."),
+    "news_rules": ("risk", LD + "15997244", "Funded: flat from 1 min before to 1 min after high-impact USD news (hard "
+                   "breach). Stage 1 ignores it (upper bound); Stage 2 must model it before any pass."),
+}
+
 # Finotive Futures 1-Step 50K, Jx's own streams (#860). Source: help centre rendered 2026-12-02
 # (data/public/prop6_render.json.gz) and finotivefutures.com plan table.
 REGISTER["Finotive 1-Step 50K (own streams #860)"] = {
