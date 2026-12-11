@@ -1,0 +1,22 @@
+DAILYZ Stage 1: Z $1,300, ONE Lucid 50K, LucidDaily vs LucidFlex; news rule NOT modelled (upper bound);
+$/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+  cell                              SEARCH              VALIDATE               HOLDOUT  worst cash
+  FLEX $80.50         $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402
+  DAILY-ID $85.40     $   1,762 ($ 2,544)  $    -477 ($ 5,728)  $   1,653 ($ 2,758)       5,728
+  DAILY-ID $128       $   1,082 ($ 4,561)  $  -1,868 ($ 9,307)  $     153 ($ 5,279)       9,307
+  DAILY-EOD $165.20   $    -519 ($ 9,141)  $     150 ($ 7,722)  $   5,601 ($ 3,634)       9,141
+  DAILY-EOD $248      $  -2,123 ($14,275)  $  -2,518 ($14,264)  $   3,263 ($ 5,456)      14,275
+
+  events, on-time entries, HOLDOUT (count, $ sum):
+    FLEX $80.50       combine_bust 53 ($-5,286), funded_bust 22 ($0), passed 22 ($-805), payout 17 ($24,398), xfa_complete 1 ($0)
+    DAILY-ID $85.40   combine_bust 68 ($-7,430), funded_bust 32 ($0), passed 32 ($-1,196), payout 13 ($15,055)
+    DAILY-ID $128     combine_bust 68 ($-11,136), funded_bust 32 ($0), passed 32 ($-1,792), payout 13 ($15,055)
+    DAILY-EOD $165.20 combine_bust 58 ($-12,060), funded_bust 26 ($0), passed 26 ($-1,982), payout 30 ($32,976)
+    DAILY-EOD $248    combine_bust 58 ($-18,104), funded_bust 26 ($0), passed 26 ($-2,976), payout 30 ($32,976)
+
+  FLEX reproduces ZLEVERS R1300: YES
+  DAILY-ID $85.40: HOLDOUT -71% vs Flex; SEARCH +437, VALIDATE -3,458 -> kill
+  DAILY-EOD $165.20: HOLDOUT -3% vs Flex; SEARCH -1,844, VALIDATE -2,831 -> kill
+
+VERDICT DAILYZ Stage 1: KILL (keep Flex)
