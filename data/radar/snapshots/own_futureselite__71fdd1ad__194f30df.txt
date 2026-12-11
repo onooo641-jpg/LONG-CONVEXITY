@@ -7,10 +7,10 @@ Trading rules
 News trading
 News trading
 Tier-1 news in the Evaluation and Elite Account stages.
-Updated in the last hour
+Updated yesterday
 Table of contents
 Evaluation: Tier-1 news trading is allowed.
-Elite Account: a simulated trade placed in a restricted news window is voided, not a breach. The account stays active and that trade doesn't count.
+Elite Account: a profitable simulated trade placed in a restricted news window is voided, not a breach. A losing trade is not voided. The account stays active and the voided trade doesn't count.
 Nitro Elite Accounts: Tier-1 news trading is not permitted.
 Tier-1 events
 Tier-1 events include employment reports, CPI, EIA reports for energy traders and key agricultural reports for agricultural traders. FOMC Minutes are no longer Tier 1. Use the Economic Calendar in your dashboard: events it doesn't mark as Tier 1 are not restricted.

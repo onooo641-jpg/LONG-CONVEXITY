@@ -12,7 +12,6 @@ Disclaimer: MyFundedFutures provides the information on this website for general
 Trading futures involves a substantial risk of loss and is not appropriate for every person. The use of leverage amplifies exposure and can lead to significant losses. You should only participate using an understanding of these risks, and nothing in our programs should be relied upon in deciding whether to trade your own capital.
 Permitted Instruments: Participants may trade, within the simulated environment only, standardized futures contracts listed on regulated U.S. exchanges, including those operated by CME Group (CME, CBOT, NYMEX, and COMEX). Equities, equity options, cryptocurrencies, contracts for difference (CFDs), and over-the-counter (OTC) products are prohibited.
 All MyFundedFutures evaluation and funded programs are conducted entirely in a simulated, non-executing environment. Participants are advised that hypothetical or simulated performance has inherent limitations. Unlike an actual performance record, simulated results do not represent real trading and may under- or over-compensate for factors such as slippage, liquidity, margin impact, and the psychological demands of live trading. Simulated results are often prepared with the benefit of hindsight. No representation is being made that any participant will or is likely to achieve profits or results comparable to those shown in any marketing, testimonials, or on-platform performance.
-Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures
 Simulated Performance:
 Program Performance¹: The data below is provided for informational purposes only and should not be interpreted as a guarantee, prediction, or representation of any future results. During the applicable measurement period:
 19.97% of all evaluation participants completed the required objectives and advanced beyond the evaluation stage;
@@ -23,28 +22,6 @@ All results occurred solely within a simulated environment and are not indicativ
 Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of what any other participant may expect. They are not a guarantee of future results, payout eligibility, or trading success. No compensation has been provided in connection with the testimonials presented herein.
 For additional program terms, eligibility, jurisdictional limitations, media disclaimers, program integrity rules, intellectual property terms, and full program performance information, see our Disclaimer and Terms .
 MyFunded Perpetuals is offered by Funding Perpetuals Holdings, Inc., a company separate from MyFunded Futures, LLC. MyFunded Futures' track record and performance history do not apply to MyFunded Perpetuals or its products.
-Legal
-Disclaimer
-Privacy Policy
-Terms
-Cancellation
-California Privacy Policy
-Job Applicant Privacy Policy
-Cookie Preferences
-About us
-Why Us
-Community
-Careers
-Testimonials
-How it works
-Learn How It Works
-More
-NinjaTrader Prop
-Hyperprop
-Fintevo
-Blogs
-FAQ
-© 2023- 2026    MyFundedFutures. All rights reserved.
 Rapid EOD Rapid EOD Plan
 Daily Payouts. Funded EOD Drawdown.
 The daily payout plan traders have been asking for. EOD drawdown in funded. No DLL (yes with add-on).
@@ -52,14 +29,14 @@ Get Rapid EOD See full rules
 One-time purchase, nothing to cancel.
 Real Recent Payouts
 Rapid Payout auto-approved
-1.6s
-$1,053.00
+305 ms
+$1,770.84
 Payout auto-approved
-350 ms
-$1,590.66
+337 ms
+$2,595.17
 Payout auto-approved
-340 ms
-$540.00
+380 ms
+$2,598.30
 Sample only. Not all payouts shown. Updates every 4 hours.
 Profit split 90%
 Payout cadence Daily
@@ -198,3 +175,26 @@ PRO
 Highest payout cap. Path to real capital.
 $90K–$150K sizes, up to $100K per payout, no daily loss limit, defined live transition.
 View Pro
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cancellation
+California Privacy Policy
+Job Applicant Privacy Policy
+Cookie Preferences
+About us
+Why Us
+Community
+Careers
+Testimonials
+How it works
+Learn How It Works
+More
+NinjaTrader Prop
+Hyperprop
+Fintevo
+Blogs
+FAQ
+© 2023- 2026    MyFundedFutures. All rights reserved.
+Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures

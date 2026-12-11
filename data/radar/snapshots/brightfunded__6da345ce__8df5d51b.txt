@@ -11,7 +11,7 @@ Instant
 How do payouts work on Instant?
 How do payouts work on Instant?
 Five requirements to meet at the same time, with no payout cycle.
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 On Instant there is no fixed payout schedule and no payout cycle. You can request a payout whenever you meet all of the requirements below at the same time.
 Payout requirements
@@ -47,8 +47,8 @@ Choose your payment method and send the request.
 You can be paid in USDC (ERC-20) or by bank transfer in euros. Our finance team processes the payment in a maximum of 1 day. It can take a little longer to show in your wallet or bank.
 GET FUNDED!
 Related Articles
+What is 1-Step Daily?
 How do payouts work on 1-Step Daily?
-How do payouts work on 2-Step Bright?
 What is Instant?
 Instant: account rules
 How can I request my payout?

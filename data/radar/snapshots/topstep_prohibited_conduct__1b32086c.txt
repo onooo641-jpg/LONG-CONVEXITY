@@ -26,7 +26,7 @@ Trading Education
 Staying Outside the 2% Price Limit Zone
 Staying Outside the 2% Price Limit Zone
 Know the Limits Before You Hit One.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Table of contents
 Who this applies to: The 2% rule applies to all Topstep account types, including the Trading Combine®, Express Funded Account™ and Live Funded Account.
 What Are CME Price Limits?
@@ -53,7 +53,7 @@ To protect the firm and its Traders. When a product is within 2% of a price limi
 📑 For product details, visit CME Group and select your contract.
 📺 Check out the video below to learn more about trading around price limits.
 Related Articles
-TopstepX™ — Commissions and Fees
+What is the Maximum Loss Limit?
 Order Types, Fills, and Slippage
 Topstep Holiday Trading Hours
 CME Velocity Logic

@@ -1,4 +1,4 @@
-利用規約と条件 | オーダシティ・キャピタル
+利用規約と条件| オーダシティ・キャピタル
 祝う 14 年間購入すると、14% オフ すべてのプログラム用 コード: 14th 祝う 14 年間購入すると、14% オフ すべてのプログラム用
 コード: 14th 祝う 14 年間購入すると、14% オフ すべてのプログラム用
 コード: 14th 祝う 14 年間購入すると、14% オフ すべてのプログラム用
@@ -16,291 +16,290 @@
 JA English Türkçe Español Français Italiano Português Deutsch Filipino Русский العربية हिन्दी 日本語
 ログイン
 利用規約
-あなたのデータとプライバシーは私たちにとって重要です。そこで、欧州における新しい一般データ保護規則 (GDPR) に従い、当社がお客様の情報を収集、使用、開示、転送、保存する方法を対象とするプライバシーポリシーを更新しました。
-プライバシー・ポリシー
+プライバシーポリシー
 データコントローラー
-適用されるデータ保護法の観点から、お客様の個人データを処理する目的と手段を決定する責任を負うのはAudaCity Global LTD（AudaCity Capitalとして取引されています）がデータ管理者です。
-個人情報の収集、処理、保管、保護に関するご質問は、下記までご連絡ください。 support@audacity.capital .
+適用されるデータ保護法の目的上、お客様の個人データを処理する目的と手段を決定する責任を負うのはAudaCity Global LTD（AudaCity Capitalとして取引されています）がデータ管理者です。
+個人情報の収集、処理、保管、保護に関するご質問は、下記までご連絡ください。 support@audacity.capital 。
 あなたの情報は安全に保管されています
 お客様が個人情報をAudaCity Capitalに送信する際、当社はお客様のプライバシーを保護し、適用されるデータ保護法に従ってお客様の個人データを安全かつ責任を持って取り扱うことを約束します。
-このプライバシーポリシーでは、お客様が当社のウェブサイトにアクセスしたり、アカウントを登録したり、当社のサービスを利用したりする際に、当社がお客様の個人情報を収集、使用、保存、共有、保護する方法について説明しています。
-個人データに関するお客様の権利と選択肢について説明しています。
-当社がお客様のデータをどのように使用するかを説明します。
-当社がお客様のプライバシーを保護する方法について説明しています。
+このプライバシーポリシーでは、お客様が当社のウェブサイトにアクセスしたり、アカウントを登録したり、当社のサービスを利用したりする際に、当社がお客様の個人情報を収集、使用、保存、共有、保護する方法について説明します。
+個人データに関するお客様の権利と選択肢について説明します
+当社がお客様のデータをどのように使用するかを説明します
+当社がお客様のプライバシーを保護する方法を説明しています
 当社が収集するもの
-お客様がアカウントを登録したり、当社のサービスを購入したり、AudaCity Capitalの取引プログラムに参加したりする際に、以下の情報を収集して処理することがあります。
-個人情報:氏名、生年月日、住所、国籍、およびアカウント登録に必要なその他の情報。
+お客様がアカウントを登録したり、当社のサービスを購入したり、AudaCity Capitalの取引プログラムに参加したりする際に、以下の情報を収集して処理する場合があります。
+個人情報：氏名、生年月日、住所、国籍、その他のアカウント登録に必要な情報。
 連絡先情報:メールアドレス、電話番号、その他の連絡先情報。
-本人確認情報:政府発行の身分証明書、写真、自撮り、住所証明、および本人確認 (KYC) およびコンプライアンスに必要なその他の情報。
-技術情報およびデバイス情報:アカウントのセキュリティ、不正防止、コンプライアンス監視に使用されるIPアドレス、デバイス識別子、ブラウザ情報、ログインアクティビティ、およびその他の技術データ。
+本人確認情報：政府発行の身分証明書、写真、自撮り、住所証明、および本人確認（KYC）およびコンプライアンス目的で必要なその他の情報。
+技術情報およびデバイス情報：アカウントのセキュリティ、不正防止、コンプライアンス監視に使用されるIPアドレス、デバイス識別子、ブラウザ情報、ログインアクティビティ、およびその他の技術データ。
 支払い情報:取引の詳細、支払い方法、請求情報、購入履歴、支払い記録。
-取引および口座情報:取引履歴、口座活動、注文記録、取引実績、リスク評価、口座違反、および当社のプログラムへの参加に関連するその他の情報。
+取引および口座情報：取引履歴、口座活動、注文記録、取引実績、リスク評価、口座違反、および当社のプログラムへの参加に関連するその他の情報。
 その他の情報:カスタマーサポート、アンケート、コミュニケーション、プロモーション活動を通じて自発的に提供された情報。
-当社は、サービスの提供、お客様の身元確認、口座のセキュリティの維持、取引活動の監視、詐欺の防止、法的義務の履行、および当社の製品およびサービスの改善を目的として、このような情報を収集および処理します。
+当社は、サービスの提供、お客様の身元確認、アカウントのセキュリティの維持、取引活動の監視、詐欺の防止、法的義務の履行、および当社の製品およびサービスの改善を目的として、このような情報を収集および処理します。
 収集した情報をどう扱うか
-当社は、お客様にニュースレターへのアクセスを提供するためにこの情報を使用しますが、それ以外にも以下の情報を使用する場合があります。
+当社は、お客様にニュースレターへのアクセスを提供するためにこの情報を使用しますが、それに加えて以下の情報を使用する場合があります。
 お客様と連絡を取るため
 当社の製品およびサービスを改善するため。
-AudaCity Capitalのイベント、アワード、その他お客様が興味を持ちそうな情報に関するプロモーションメッセージを電子メール、SMS、WhatsAppで定期的に送信すること。その際、お客様が提供した連絡先情報を使用し、当該チャネルを通じてマーケティングコミュニケーションを受け取ることを選択している場合に限ります。
+AudaCity Capitalのイベント、アワード、その他お客様が興味を持つと思われる情報に関するプロモーションメッセージを電子メール、SMS、WhatsAppで定期的に送信すること。その際、お客様が提供した連絡先情報を使用して、当該チャネルを通じてマーケティングコミュニケーションを受け取ることを選択している場合に限ります。
 内部記録管理
 また、時折、お客様の情報を使用して市場調査の目的でお客様に連絡する場合があります。当社は、電子メール、郵便、SMS、WhatsAppでお客様に連絡し、その情報を使用してお客様の好みに合わせてウェブサイトをカスタマイズする場合があります。当社は、お客様が個別にオプトインしている場合に限り、市場調査またはマーケティングメッセージの送信を目的としてお客様に連絡します。今後マーケティングメッセージを受け取りたくない場合は、メールの最後にあるリンクを使用するか、SMSメッセージに「停止」と返信するか、WhatsAppでオプトアウトすることで、いつでも配信を停止できます。
 個人情報の共有
-当社は、本サービスの提供、お客様の身元確認、支払い処理、取引活動の監視、詐欺の防止、および適用される法的義務の遵守に必要な場合、お客様の個人情報を認可された第三者サービスプロバイダーおよび関連会社と共有することがあります。
+当社は、本サービスの提供、顧客の身元確認、支払いの処理、取引活動の監視、詐欺の防止、および適用される法的義務の遵守に必要な場合、お客様の個人情報を認定された第三者のサービスプロバイダーおよび関連会社と共有する場合があります。
 このような受領者には以下が含まれる場合があります。
 Sumsubを含む本人確認およびコンプライアンスサービスプロバイダー。
 取引と支払いの処理を担当する支払い処理業者および金融機関。
-取引プラットフォームプロバイダー、リスク監視プロバイダー、テクノロジーサービスプロバイダー。
-本サービスの管理、運営、管理に関与するAudaCity Capitalの関連会社。
+取引プラットフォームプロバイダー、リスク監視プロバイダー、およびテクノロジーサービスプロバイダー。
+当社のサービスの管理、運営、管理に関与するAudaCity Capitalの関連会社。
 規制当局、法執行機関、または適用法により開示が義務付けられているその他の関係者。
 当社は、当社に代わって個人情報を取り扱うサービスプロバイダーに対し、適切なセキュリティおよびデータ保護対策を実施するよう求めています。
 国際データ転送
-AudaCity Capitalは国際的に事業を展開しているため、お客様の個人情報は、お客様の居住国以外に所在する認定関連会社および第三者サービスプロバイダーに転送、保存、またはアクセスされる場合があります。
-このような転送は、口座管理、本人確認、支払い処理、カスタマーサポート、取引活動の監視、リスク管理、および適用される法的要件の遵守を目的として行われる場合があります。
+AudaCity Capitalは国際的に事業を展開しているため、お客様の個人情報は、お客様の居住国以外にある認定関連会社および第三者サービスプロバイダーに転送、保存、またはアクセスされる場合があります。
+このような送金は、口座管理、本人確認、支払い処理、カスタマーサポート、取引活動の監視、リスク管理、および適用される法的要件の遵守を目的として行われる場合があります。
 国際移転が適用されるデータ保護制限の対象となる場合、当社は適切な法的移転メカニズムが整っていることを確認します。状況によっては、適用される妥当性規制、認められている契約上の保護措置、または法的に認められているその他の移転メカニズムが含まれる場合があります。
-関連する移転先の詳細、適用される保護措置、さらに詳しい情報やそれらの保護措置の写しの入手方法については、お問い合わせください。 support@audacity.capital .
-セキュリティ
-当社は、不正アクセスや不適切な使用からお客様のプライバシーを保護することを目的としてテクノロジーとポリシーを導入しており、新しいテクノロジーが利用可能になり次第、これらの対策を適宜更新します。お客様の権利と自由を脅かすようなデータ侵害が発生した場合、当社は気づいてから72時間以内に関係監督当局に通知し、侵害がお客様に高いリスクをもたらす可能性がある場合は、遅滞なくお客様に直接通知します。
+関連する転送先の詳細、適用される保護措置、および詳細情報またはそれらの保護措置の写しの入手方法については、お問い合わせください。 support@audacity.capital 。
+[セキュリティ]
+当社は、不正アクセスや不適切な使用からお客様のプライバシーを保護することを目的としてテクノロジーとポリシーを導入しており、新しいテクノロジーが利用可能になり次第、これらの対策を必要に応じて更新します。お客様の権利と自由を脅かすようなデータ侵害が発生した場合、弊社は気づいてから72時間以内に関係監督当局に通知し、侵害がお客様に高いリスクをもたらす可能性がある場合は、遅滞なくお客様に直接通知します。
 クッキー
 クッキーの使用を拒否することもできますが、その結果一部のウェブブラウザの機能に影響が出ます。必須ではないクッキーは、ウェブサイトへの初回訪問時に表示されるクッキーバナーを通じて同意を得た後にのみ設定されます。ウェブサイトのフッターにあるクッキー設定リンクから、いつでも同意を取り消すことができます。
-クッキーとは何ですか?
-クッキーは、ウェブサイトにアクセスした際にお客様のデバイスに保存される小さなテキストファイルです。クッキーは、ウェブサイトがユーザーの好みを記憶し、ログインセッションを維持し、セキュリティを強化し、よりパーソナライズされたブラウジング体験を提供するのに役立ちます。クッキーは、訪問者が当社ウェブサイトをどのように利用しているかを把握するためにも使用されます。
-クッキーにはどのようなメリットがありますか？
+クッキーとは
+クッキーは、ウェブサイトにアクセスしたときにデバイスに保存される小さなテキストファイルです。クッキーは、ウェブサイトがユーザーの好みを記憶し、ログインセッションを維持し、セキュリティを強化し、よりパーソナライズされたブラウジング体験を提供するのに役立ちます。クッキーは、訪問者が当社ウェブサイトをどのように利用しているかを把握するためにも使用されます。
+クッキーの利点とは？
 クッキーは、安全なログインセッションの維持、ユーザー設定の記憶、ウェブサイトの機能の向上、訪問者の当社ウェブサイトとのやりとりの理解に役立ちます。
-当社サービスの適切な運営に必要なクッキーもあれば、該当する同意要件に従い、分析やパフォーマンスの向上に使用されるクッキーもあります。
-クッキーの設定は、当社ウェブサイトにあるクッキー設定で管理できます。
+特定のクッキーは、当社のサービスの適切な運用に必要ですが、その他のクッキーは、該当する同意要件に従い、分析やパフォーマンスの向上に使用される場合があります。
+当社のウェブサイトで利用可能なクッキー設定を通じて、クッキーの設定を管理できます。
 個人データに関するお客様の権利と選択肢
 データ保護法に基づき、お客様には個人データの使用に関して以下のようないくつかの権利があります。
 確認権とアクセス権
-データ主体として、お客様には、お客様に関する個人データが処理されているかどうかについて、データ管理者から確認を得る権利があります。また、お客様には、保存されているお客様の個人データに関する情報、およびこの情報のコピーをいつでも無料で当社から入手する権利があります。さらに、お客様には、個人データが第三国または国際機関に転送されるかどうかに関する情報を入手する権利があります。この場合、お客様には移転に関連する適切な保護措置について知らされる権利もあります。
+データ主体として、お客様には、お客様に関する個人データが処理されているかどうかについて、データ管理者から確認を得る権利があります。また、お客様には、保存されているお客様の個人データに関する情報、およびこの情報のコピーをいつでも無料で入手する権利があります。さらに、お客様には、個人データが第三国または国際機関に転送されるかどうかに関する情報を入手する権利があります。この場合、お客様には移転に関連する適切な保護措置について知らされる権利もあります。
 訂正および削除の権利 (忘れられる権利)
-お客様には、不正確なデータの修正または当社が保有する不完全な個人データの完全化を当社に求める権利があります。お客様には、法的根拠のいずれかが当てはまる場合、処理が不要である限り、お客様の個人データを遅滞なく消去するよう当社に求める権利があります。特定の個人情報を削除したために契約上または法的義務を履行できなくなった場合、サービスの一部または全部を引き続き提供できなくなることがあります。このような制限は、適用されるデータ保護法に従って評価されます。
+お客様には、不正確なデータの修正または当社が保有する不完全な個人データの補完を当社に求める権利があります。お客様には、法的根拠のいずれかが当てはまる場合、処理が不要である限り、お客様の個人データを遅滞なく消去するよう当社に求める権利があります。特定の個人情報を削除したために契約上または法的義務を履行できなくなった場合、サービスの一部または全部を引き続き提供できなくなることがあります。このような制限は、適用されるデータ保護法に従って評価されます。
 処理制限の権利/異議を申し立てる権利
-お客様には、個人情報の正確性に異議を唱えたり、当社が検証している間、またはお客様が処理に異議を唱えたり、処理を継続する正当な理由があるかどうかを検討している場合など、特定の状況下で個人データの処理を制限する権利があります。お客様には、特定の状況に関連する理由で、いつでもお客様に関する個人データの処理に異議を申し立てる権利があります。
+お客様には、特定の状況下で、お客様の個人データの処理を制限する権利があります。これには、お客様がその正確性に異議を唱えた場合や、当社が処理を継続する正当な理由があるかどうかを検討している間など、個人データの処理を制限する権利があります。お客様には、特定の状況に関連する理由で、いつでもお客様に関する個人データの処理に異議を申し立てる権利があります。
 データポータビリティの権利
-また、お客様には、当社に提供した特定のデータを、他のデータ管理者に簡単に移動、コピー、または転送できるように、構造化された一般的に使用される電子形式 (Microsoft Excel ファイルなど) で提供する権利もあります。また、当社にとって現実的に可能な別の組織にこのデータを直接送信するよう要求することもできます。
-意思決定とプロファイリングの自動化
-AudaCity Capitalは、自動システムおよび監視ツールを使用して、取引活動の分析、潜在的な取引ルール違反の特定、疑わしい口座行動の検出、内部リスク管理と不正防止のサポートを行う場合があります。
+また、お客様には、当社に提供した特定のデータを、構造化された一般的に使用される電子形式（Microsoft Excelファイルなど）で提供する権利もあります。これにより、このデータを別のデータ管理者に簡単に移動、コピー、または転送できます。また、当社にとって現実的に可能な別の組織にこのデータを直接送信するよう要求することもできます。
+自動意思決定とプロファイリング
+AudaCity Capitalは、自動システムおよび監視ツールを使用して、取引アクティビティの分析、潜在的な取引ルール違反の特定、疑わしい口座行動の検出、内部リスク管理と詐欺防止のサポートを行う場合があります。
 これらのシステムは、取引活動および当社の利用規約の遵守状況に基づいて、アラート、リスク評価、または口座制限を生成する場合があります。
 自動処理の結果、トレーダーに法的または同様に重大な影響をもたらす決定が下された場合、AudaCity Capitalは、適用されるデータ保護法で義務付けられている情報、審査の機会、および保護手段を提供します。これには、人的介入を要求したり、該当する場合は決定に異議を唱えたりする機能も含まれます。
 個人データ処理の法的根拠
-AudaCity Capitalは、適用されるデータ保護法に従い、合法かつ特定の目的で個人情報を処理します。
+AudaCity Capitalは、適用されるデータ保護法に従って、正当かつ特定の目的で個人情報を処理します。
 処理の性質と目的に応じて、当社は以下の法的根拠に依拠する場合があります。
-契約の履行：取引口座の登録と管理、本サービスへのアクセスの提供、取引と支払いの処理、およびトレーダーに対する契約上の義務の履行のため。
-法的義務の遵守:本人確認、記録管理、規制上の義務 (該当する場合) を含む、適用される法的要件を遵守すること。
-正当な利益:本サービスのセキュリティと完全性の維持、詐欺の防止、禁止されている取引慣行の検出、口座活動の監視、違反の可能性の調査、紛争の解決、および本サービスの改善のため。ただし、これらの利益が個人の権利と自由よりも優先されない場合に限ります。
-同意:必要に応じて、マーケティングコミュニケーションの送信、必須ではないクッキーの使用、または同意を必要とするその他の目的で個人情報を処理すること。
-処理が同意に基づく場合、撤回前に行われた処理の合法性に影響を与えることなく、いつでも同意を取り消すことができます。
+契約の履行：取引口座の登録と管理、当社サービスへのアクセスの提供、取引と支払いの処理、およびトレーダーに対する契約上の義務の履行のため。
+法的義務の遵守：本人確認、記録管理、規制上の義務（該当する場合）を含む、該当する法的要件を遵守すること。
+正当な利益:本サービスの安全性と完全性の維持、詐欺の防止、禁止されている取引慣行の検知、口座活動の監視、潜在的な違反の調査、紛争の解決、および本サービスの改善のため。ただし、これらの利益が個人の権利と自由によって優先されない場合に限ります。
+同意：必要に応じて、マーケティングコミュニケーションの送信、必須ではないクッキーの使用、または同意を必要とするその他の目的で個人情報を処理します。
+処理が同意に基づいている場合、撤回前に行われた処理の合法性に影響を与えることなく、いつでも同意を撤回することができます。
 当社が特別カテゴリーの個人データを処理する場合、適用法で義務付けられている場合は、追加の法的条件を特定し、それに準じます。
 苦情を申し立てる権利
-AudaCity Capitalがお客様の個人情報を収集、処理、保存、または保護する方法について懸念がある場合は、まず次のアドレスまでお問い合わせいただくことをお勧めします。 support@audacity.capital 当社がお客様の懸念事項を調査して対処できるように。
-また、適用法で認められている場合は、関連するデータ保護監督当局に苦情を申し立てる権利もあります。
-英国のデータ保護法が適用される場合は、次のアドレスで情報コミッショナーオフィス (ICO) に連絡してください。 https://ico.org.uk/ .
-本プライバシーポリシーのいかなる規定も、お客様が関連する監督当局に連絡する権利や、適用されるデータ保護法に基づく権利を行使する権利を制限するものではありません。
+AudaCity Capitalがお客様の個人情報を収集、処理、保存、または保護する方法について懸念がある場合は、まず次のアドレスまでお問い合わせいただくことをお勧めします。 support@audacity.capital お客様の懸念事項を調査して対処できるように。
+また、適用法で許可されている場合、関連するデータ保護監督当局に苦情を申し立てる権利もあります。
+英国のデータ保護法が適用される場合は、次のアドレスで情報コミッショナーオフィス（ICO）にお問い合わせください。 https://ico.org.uk/ 。
+本プライバシーポリシーのいかなる規定も、お客様が関連する監督当局に連絡する権利、または適用されるデータ保護法に基づく権利を行使する権利を制限するものではありません。
 雇用および採用手続きにおけるデータ保護
-当社が採用または雇用手続きのためのデータをどのように処理するかについての詳細は別に記載されており、人事プロセスの一環として応募者/従業員に提供されます。
+採用または雇用手続きのためのデータ処理方法の詳細は別途規定されており、人事プロセスの一環として応募者/従業員に提供されます。
 権利を行使する方法
 上記の権利のいずれかに関して当社に連絡したい場合は、020 8050 1985または電子メールで当社のデータ保護責任者に連絡してください。 support@audacity.capital 。お客様のリクエストには無料で、通常は1か月以内に対応します。
 一般利用規約
-本ウェブサイトのコンテンツは、お客様の一般的な情報提供のみを目的として提供されており、投資に関する助言や売却の申し出、または投資の購入の申し出を勧誘するものではありません。本ウェブサイトに含まれる情報は誠意を持って提供されており、その正確性を確保するためにあらゆる努力が払われています。AudaCity Capitalは、本ウェブサイトのコンテンツの一部に依拠した結果生じたいかなる損失についても責任を負わず、そのような情報またはコンテンツの正確性についても保証しません。各取引プログラムに適用される条件は、以下のナレッジセンターで公開されている関連するプログラム固有の規則および要件とともに、本利用規約に記載されています。 https://audacity.capital/knowledge-center/ これらは本規約の不可欠な部分を構成します。アカウントを登録したり、取引プログラムを購入したり、その他の方法で本利用規約に明示的に同意したりすることにより、お客様は適用法に従って本規約に拘束されることに同意したものとみなされます。AudaCity Capitalは、本ウェブサイトのコンテンツ、または本ウェブサイトを通じてハイパーテキストリンクでアクセスできる他のウェブサイトのコンテンツについて、いかなる表明または保証も行いません。このウェブサイトからのリンクを使用して他のウェブサイトにアクセスする場合、その他のウェブサイトへのアクセスはAudaCity Capitalから独立しており、AudaCity Capitalはウェブサイトのコンテンツを管理しておらず、AudaCity Capitalはいかなる方法でもそのウェブサイトのコンテンツを承認または承認しないことを理解する必要があります。いかなる場合も、AudaCity Capitalは、本ウェブサイトの使用に関連する損失または損害（直接的、間接的、結果的、特別またはその他のものを問わない）について、お客様または他の個人または組織に対して一切責任を負いません。
+このウェブサイトのコンテンツは、お客様の一般的な情報提供のみを目的として提供されており、投資に関する助言や売却の申し出、または投資の購入の申し出の勧誘を構成するものではありません。本ウェブサイトに含まれる情報は誠意を持って提供されており、その正確性を確保するためにあらゆる努力が払われています。AudaCity Capitalは、本ウェブサイトのコンテンツの一部に依拠した結果生じたいかなる損失についても責任を負わず、そのような情報またはコンテンツの正確性についても保証しません。各取引プログラムに適用される条件は、以下のナレッジセンターで公開されている関連するプログラム固有の規則および要件とともに、本利用規約に記載されています。 https://audacity.capital/knowledge-center/ 、これらは本規約の不可欠な部分を形成します。アカウントを登録したり、取引プログラムを購入したり、その他の方法で本利用規約に明示的に同意したりすることにより、お客様は適用法に従って本規約に拘束されることに同意したものとみなされます。AudaCity Capitalは、本ウェブサイトのコンテンツ、または本ウェブサイトを通じてハイパーテキストリンクでアクセスできる他のウェブサイトのコンテンツについて、いかなる表明または保証も行いません。このウェブサイトからのリンクを使用して他のウェブサイトにアクセスする場合、その他のウェブサイトへのアクセスはAudaCity Capitalから独立しており、AudaCity Capitalはウェブサイトのコンテンツを管理しておらず、AudaCity Capitalはいかなる方法でもそのウェブサイトのコンテンツを承認または承認しないことを理解する必要があります。いかなる場合も、AudaCity Capitalは、本ウェブサイトの使用に関連する損失または損害（直接的、間接的、結果的、特別またはその他のものを問わない）について、お客様または他の個人または組織に対して一切責任を負いません。
 上記は、当社の過失、詐欺、不正な不実表示、または適用法により除外または制限できないその他の責任によって引き起こされた死亡または人身傷害に対する当社の責任を除外または制限するものではありません。
 上記に従い、適用法で認められる範囲で、契約、不法行為（過失を含む）、法定義務違反、その他を問わず、本規約または当社のサービスの提供に起因または関連して生じるAudaCity Capitalの総責任は、請求の原因となった特定のサービスに関連してお客様が支払った手数料の総額に制限されるものとします。
 本規約のいかなる規定も、法的に除外または制限することができない法的権利または保護には影響しないものとします。
-本ウェブサイトに含まれる情報について疑問がある場合は、当社にご連絡いただくか、通常の金融専門アドバイザー（ある場合）にご相談ください。ウェブサイトに含まれる意見やその他の情報は、お客様の個人的な使用および情報提供のみを目的としており、必ずしもAudaCity Capitalまたは寄稿者の見解や意見であり、その見解や意見は随時変更されることがあります。
-6か月間連続して取引口座で取引活動を行わなかった場合、取引口座が停止されたことになります。
+このウェブサイトに含まれる情報について疑問がある場合は、当社に連絡するか、通常のプロのファイナンシャルアドバイザー（ある場合）にご相談ください。ウェブサイトに含まれる意見やその他の情報は、お客様の個人的な使用および情報提供のみを目的としており、必ずしもAudaCity Capitalまたは寄稿者の見解や意見であり、その見解や意見は随時変更されることがあります。
+30暦日以上連続して適格な取引活動を行わなかったために非アクティブポリシーに従わなかった場合、事前の警告または猶予期間なしにアカウントが永久に解約されます。
 本規約の変更。
-当社は、ナレッジセンターで公開されている取引ルールを含め、本規約を随時更新することがあります。取引ルール、適用手数料、支払い条件の変更など、既存のアカウントに影響する重大な変更が有効になる前に、少なくとも7暦日前に電子メールまたはユーザーエリアを通じて通知します。
+当社は、当社のナレッジセンターで公開されている取引ルールを含め、本規約を随時更新することがあります。取引ルール、適用手数料、支払い条件の変更など、既存のアカウントに影響する重大な変更が有効になる前に、少なくとも7暦日前に電子メールまたはユーザーエリアを通じて通知します。
 新規購入にのみ適用される広告商品価格の変更は、事前の通知なしに直ちに有効になる場合があり、すでに購入または有効化されたアカウントには影響しません。
-重要ではない変更 (訂正や明確化など)、法律で義務付けられている変更、またはお客様の利益のみを目的とする変更は、ただちに有効になる場合があります。重要な変更に同意しない場合は、その変更が有効になる前にアカウントを閉鎖することができます。取引ルールへの変更は、変更が有効になる前に開かれた取引には遡って適用されません。
+重要ではない変更（訂正や明確化など）、法律で義務付けられている変更、またはお客様の利益のみを目的とする変更は、直ちに有効になる場合があります。重要な変更に同意しない場合は、その変更が有効になる前にアカウントを閉鎖することができます。取引ルールの変更は、変更が有効になる前に開かれた取引には遡って適用されません。
 定義と解釈
 本利用規約の目的上、以下の定義が適用されるものとします。
 「AudaCity Capital」または「プロバイダー」とは、本利用規約に基づいてサービスを提供する事業体であるAudaCity Global LTDを指します。
 「トレーダー」または「顧客」とは、AudaCity Capitalの取引プログラムのいずれかに登録、購入、または参加する個人を指します。
-「サービス」とは、AudaCity Capitalが提供する取引プログラム、プラットフォーム、ツール、口座へのアクセス、および関連サービスを指します。
+「サービス」とは、AudaCity Capitalが提供する取引プログラム、プラットフォーム、ツール、アカウントアクセス、および関連サービスを指します。
 「アビリティチャレンジ」とは、該当する取引目標と要件に応じて、AudaCity Capitalの2段階評価プログラムを指します。
-「アビリティ・ワン」とは、該当する取引目標と要件に応じて、AudaCity Capitalのワンステップ評価プログラムを指します。
-「FTPインスタント・ファンディング」とは、該当する取引ルールと要件に従い、資格のあるトレーダーが標準の評価段階を完了しなくても参加できるようにするAudaCity Capitalの取引プログラムを指します。
+「アビリティ・ワン」とは、該当する取引目的と要件に応じて、AudaCity Capitalのワンステップ評価プログラムを指します。
+「FTPインスタントファンディング」とは、該当する取引ルールと要件に従い、資格のあるトレーダーが標準の評価段階を完了しなくても参加できるAudaCity Capitalの取引プログラムを指します。
 「模擬取引」とは、実際の金融市場でトレーダーの注文を直接実行することなく、架空の資金と市場データを使用してシミュレートされた環境で行われる取引活動を指します。
 「ライブトレーディング」とは、AudaCity Capitalの内部リスク管理評価と承認を条件として、ライブ金融市場で実際のプロバイダー自身の資本を使用して行われる取引活動を指します。
-「ナレッジセンター」とは、以下のサイトで公開されている公式情報および規則を指します。 https://audacity.capital/knowledge-center/ 該当する取引要件、禁止事項、支払い条件を含みます。
+「ナレッジセンター」とは、以下で公開されている公式情報およびルールを指します https://audacity.capital/knowledge-center/ 該当する取引要件、禁止事項、支払い条件を含みます。
 「支払い」とは、該当するプログラム規則および支払い条件に従ってトレーダーが受け取る資格があるパフォーマンスベースの支払いを指します。
-シミュレートされたライブトレーディング環境とトレーディング環境
-アビリティ・チャレンジ（2ステップ）、アビリティ・ワン（1ステップ）、FTP（インスタント・ファンディング）などのAudaCity Capitalの取引プログラムは、主に架空の資金を使用してシミュレートされた取引環境で運営されています。
-AudaCity Capitalは、その裁量により、また社内のリスク管理評価に基づいて、参加のどの段階においても、適格なトレーダーをプロバイダーの自己資本を使用してライブ取引環境に配分または譲渡する権利を留保します。
-いずれのプログラムに参加しても、ライブ取引環境への配分が保証されるわけではありません。AudaCity Capitalは、適用法および契約上の義務に従い、ライブアロケーションを行うトレーダーの選択について裁量権を有します。
-取引規則、リスク管理要件、および支払い条件は、トレーダーのそれぞれのプログラムと取引環境に従って適用されるものとします。
+シミュレートされた取引環境とライブ取引環境
+アビリティチャレンジ（2ステップ）、アビリティワン（1ステップ）、FTP（インスタントファンディング）などのAudaCity Capitalの取引プログラムは、主に架空の資金を使用してシミュレートされた取引環境で運営されています。
+AudaCity Capitalは、その裁量により、また内部リスク管理評価に基づいて、参加のどの段階においても、適格なトレーダーをプロバイダーの自己資本を使用してライブ取引環境に配分または移転する権利を留保します。
+いかなるプログラムに参加しても、ライブ取引環境への配分が保証されるわけではありません。AudaCity Capitalは、適用法および契約上の義務に従い、ライブアロケーションを行うトレーダーの選択について裁量権を有します。
+Trading rules, risk management requirements, and payout conditions shall apply according to the trader's respective program and trading environment.
 免責事項
-本利用規約に同意することにより、お客様は居住する州または地域の成人年齢以上であり、かつ18歳以上であることを表明したものとみなされます。いかなる状況においても、未成年者は本サービスを利用することはできません。
-お客様は、違法または不正な目的で当社のサービスを利用することはできません。また、本サービスの利用において、お客様の管轄区域の法律（著作権法を含むがこれに限定されない）に違反することもできません。本規約のいずれかに違反または違反した場合、違反の性質と重大度に応じて、AudaCity Capitalが合理的に判断するとおり、お客様のサービスが一時停止または即時終了される場合があります。本ウェブサイト上の資料は一般的な情報提供のみを目的として提供されており、一次的な、より正確な、より完全な、またはよりタイムリーな情報源を参照せずに、意思決定の唯一の根拠として信頼したり使用したりしないでください。本ウェブサイト上の資料を信頼することは、お客様ご自身の責任で行ってください。リスクを軽減するためのオプションとして、いつでも次のアドレスに質問を電子メールで送信してください。 support@audacity.capital .
+By agreeing to these Terms of Service, you represent that you are at least the age of majority in your state or province of residence and are at least eighteen (18) years of age. The Services are not available to minors under any circumstances.
+違法または不正な目的で当社のサービスを使用することはできません。また、本サービスの使用において、お客様の管轄区域の法律（著作権法を含むがこれに限定されない）に違反することもできません。本規約のいずれかに違反または違反した場合、違反の性質と重大度に応じて、AudaCity Capitalが合理的に判断するとおり、お客様のサービスが一時停止または即時終了される場合があります。本ウェブサイト上の資料は一般的な情報提供のみを目的として提供されており、一次的な、より正確な、より完全な、またはよりタイムリーな情報源を参照せずに、意思決定の唯一の根拠として信頼したり使用したりしないでください。本ウェブサイト上の資料を信頼される場合は、お客様ご自身の責任で行ってください。リスクを軽減するためのオプションとして、いつでも次のアドレスに質問を電子メールで送信してください。 support@audacity.capital 。
 適格性と検証。
-本サービスを利用できるのは、(a) 18歳以上の個人、(b) 当社が本サービスを提供していない国に居住していない場合、(c) 英国、欧州連合、国連、米国外国資産管理局、またはその他の適用当局による制裁の対象とならない場合のみです。支払いを行う前を含め、当社が必要とする本人確認（「顧客確認」またはKYC）チェックをすべて完了する必要があります。これらの要件を満たさなくなった場合は、速やかに当社に通知する必要があります。その場合、当社はお客様のアカウントを一時停止または閉鎖することがあります。
-一般条件と修正
-当社は、当社の製品またはサービスの販売を任意の個人、地域、または管轄区域に限定する権利を留保しますが、義務ではありません。当社は、ケースバイケースでこの権利を行使する場合があります。当社は、提供する製品またはサービスの数量を制限する権利を留保します。
-すべての製品説明または製品価格は、当社の単独の裁量により、事前の通知なしにいつでも変更される場合があります。このような価格変更は新規購入にのみ適用され、すでに購入または有効化されたアカウントには影響しません。
+You may only use the Services if you: (a) are an individual aged eighteen (18) or over; (b) are not resident in a country where we do not offer the Services; and (c) are not subject to sanctions imposed by the United Kingdom, the European Union, the United Nations, the US Office of Foreign Assets Control or any other applicable authority. You must complete any identity verification ("know your customer" or KYC) checks we require, including before any payout is made. If you stop meeting these requirements, you must tell us promptly, and we may suspend or close your account.
+General Conditions and Modifications
+当社は、当社の製品またはサービスの販売を任意の個人、地理的地域、または管轄区域に限定する権利を留保しますが、義務ではありません。当社は、ケースバイケースでこの権利を行使する場合があります。当社は、提供する製品またはサービスの数量を制限する権利を留保します。
+All descriptions of products or product pricing are subject to change at any time without prior notice, at our sole discretion. Such price changes will apply only to new purchases and will not affect accounts already purchased or activated.
 当社は、いつでも製品を中止する権利を留保します。当社は、「本規約の変更」に概説されている通知要件に従い、本サービス（提供されたアカウント）またはその一部または内容を変更または中止する権利を留保します。
-当社は、適用法により当該責任が排除できない場合を除き、本サービスの変更、価格変更、一時停止、または中止について、お客様または第三者に対して一切の責任を負わないものとします。
-中止時にアクティブなアビリティチャレンジ (2ステップ) とアビリティワン (1ステップ)、またはFTPインスタントファンディングアカウントをお持ちの場合は、合理的に可能な限り、少なくとも14日前に通知します。
-準拠法と管轄。
-本規約、および本規約に起因または関連して生じる紛争または請求（非契約上の紛争または請求を含む）は、イングランドおよびウェールズの法律に準拠します。イングランドおよびウェールズの裁判所は、居住国でお客様が有する消費者保護に関する強制的な権利を損なうことなく、かかる紛争については非専属的管轄権を有します。
-個人データ
-ウェブサイトやサービスを通じた個人情報の送信には、当社のプライバシーポリシーが適用されます。
-データストレージとセキュリティ
-当社は、お客様の個人データのセキュリティと機密性の確保に努めています。収集されたすべてのデータは、不正アクセス、開示、改ざんを防ぐために、業界標準の暗号化とセキュリティ対策を使用して安全に保管されます。お客様の情報を保護するために、厳格なアクセス制御、データ暗号化、安全なストレージソリューションを導入しています。
-個人データは、サービスの提供、内部リスク管理、詐欺防止、紛争解決、適用される法的義務の遵守など、収集された目的を達成するために合理的に必要な期間のみ保持されます。
-口座情報、KYC記録、および過去の取引データは、該当する処理目的および法的要件により正当化される場合、通常、口座閉鎖後5年間保持されます。特定の情報は、適用法で義務付けられている場合または許可されている場合に、より長い期間または短い期間保持される場合があります。
-マーケティング情報は、適用されるデータ保護法および当社のマーケティング保存慣行に従って保持されます。同意が取り消された場合は、法的保持要件に従い、その同意に基づく処理を中止します。
-禁止されている用途
-利用規約に定められているその他の禁止事項に加えて、（a）違法な目的で、（b）違法行為を実行または参加するよう他者に勧誘すること、（c）国際、連邦、州、または州の規制、規則、法律、または地方条例に違反すること、（d）当社の知的財産権を侵害または侵害する目的で、ウェブサイトまたはそのコンテンツを使用することは禁止されています。または他者の知的所有権。(e) 嫌がらせ、虐待、侮辱、危害、中傷、中傷、中傷、中傷、中傷、脅迫、または性別、性別、性別志向、宗教、民族、人種、年齢、国籍、または障害、(f) 虚偽または誤解を招く情報を送信すること、(g) 本サービスまたは関連するウェブサイト、他のウェブサイト、またはインターネットの機能または運営に影響を与える方法で使用される可能性がある、または使用される可能性のあるウイルスまたはその他の種類の悪意のあるコードをアップロードまたは送信すること、(h) 他者の個人情報を収集または追跡すること、(i) スパム、フィッシング、ファーマ、プレテキスト、スパイダー、クロール、スクレイプ
+We shall not be liable to you or any third party for any modification, price change, suspension or discontinuance of the Service, except where such liability cannot be excluded under applicable law.
+Where you have an active Ability Challenge (2-Step) and Ability One (1-Step), or FTP Instant Funding account at the time of a discontinuation, we will provide at least fourteen (14) days' notice where reasonably possible.
+準拠法および管轄。
+These Terms, and any dispute or claim arising out of or in connection with them (including non-contractual disputes or claims), are governed by the laws of England and Wales. The courts of England and Wales have non-exclusive jurisdiction over any such dispute, without prejudice to any mandatory consumer-protection rights you have in your country of residence.
+Personal Data
+Your submission of personal information through the website and services is governed by our Privacy Policy.
+Data Storage & Security
+We are committed to ensuring the security and confidentiality of your personal data. All collected data is securely stored using industry-standard encryption and security measures to prevent unauthorised access, disclosure, or alteration. We implement strict access controls, data encryption, and secure storage solutions to safeguard your information.
+Personal data will be retained only for as long as reasonably necessary to fulfil the purposes for which it was collected, including the provision of our Services, internal risk management, fraud prevention, dispute resolution, and compliance with applicable legal obligations.
+Account information, KYC records, and historical trading data will generally be retained for five (5) years following account closure, where justified by the applicable processing purposes and legal requirements. Certain information may be retained for a longer or shorter period where required or permitted by applicable law.
+Marketing information will be retained in accordance with applicable data protection laws and our marketing retention practices. Where consent is withdrawn, we will cease the processing based on that consent, subject to any lawful retention requirements.
+Prohibited Uses
+利用規約に定められているその他の禁止事項に加えて、（a）違法な目的で、（b）違法行為を実行または参加するよう他者に勧誘すること、（c）国際、連邦、州、または州の規制、規則、法律、または地方条例に違反すること、（d）当社の知的財産権を侵害または侵害する目的で、ウェブサイトまたはそのコンテンツを使用することは禁止されています。または他者の知的財産権。(e) 嫌がらせ、虐待、侮辱、危害、中傷、中傷、中傷、中傷、中傷、脅迫、または性別、性別、性別オリエンテーション、宗教、民族、人種、年齢、国籍、または障害、(f) 虚偽または誤解を招く情報を送信すること、(g) 本サービスまたは関連するウェブサイト、他のウェブサイト、またはインターネットの機能または運営に影響を与える方法で使用される可能性がある、または使用される可能性のあるウイルスまたはその他の種類の悪意のあるコードをアップロードまたは送信すること、(h) 他者の個人情報を収集または追跡すること、(i) スパム、フィッシング、ファーマ、プレテキスト、スパイダー、クロール、またはスクレイプ。
 (j) わいせつまたは不道徳な目的のため、または (k) 本サービスまたは関連するウェブサイト、他のウェブサイト、またはインターネットのセキュリティ機能を妨害または回避すること。当社は、禁止されている使用法に違反したとして、お客様による本サービスまたは関連ウェブサイトの利用を終了する権利を留保します。
 支払いと利益分配
-トレーダーが支払いの拒否、調整、没収を含む支払い決定に異議を唱える場合、トレーダーはAudaCity Capitalに連絡して審査を要求することができます。 support@audacity.capital .
-AudaCity Capitalは、係争中の支払いを調査し、関連する取引活動、口座記録、および適用される取引規則の遵守状況を確認する権利を留保します。調査中、合理的に必要な場合、影響を受けた支払いの処理が一時的に中断される場合があります。
-すべての審査は、本利用規約および該当するプログラム規則に従って合理的に行われるものとします。審査が完了すると、AudaCity Capitalはその決定を伝え、その決定の根拠について一般的な説明を行います。機密のリスク管理手順、独自の検出方法、または機密性の高い内部情報を開示する必要はありません。
-本条項のいかなる規定も、適用法に基づきトレーダーが利用できる権利または救済を制限するものではありません。
-解約
-本利用規約は、その規定に従って終了するまで有効であるものとします。
-トレーダーは、以下のアドレスでAudaCity Capitalに連絡することにより、取引口座の閉鎖および本サービスへの参加の終了を要求することができます。 support@audacity.capital .
-ウェブサイトへのアクセスを中止しただけでは、アクティブな取引口座が自動的に終了するわけではありません。ただし、アカウントには引き続き本利用規約の非アクティブ要件およびその他の該当する解約条項が適用されます。
-解約前に生じた権利または義務は、引き続き本規約および適用法の対象となります。
-過去のアカウントデータの保持と使用
-当社は、閉鎖、一時停止、終了、期限切れ、違反、またはその他の理由で利用できなくなったアカウントを含む、お客様に関連する以前のアカウントに関するデータを保持、保存、分析する権利を留保します。このような履歴データは、内部リスク管理、コンプライアンス監視、不正防止と検知、業績分析、紛争解決、監査要件、および当社のサービス、製品、プログラム、またはプロモーションへの将来の参加資格の評価を含むがこれらに限定されない、正当な事業目的で使用される場合があります。
-当社のサービスを利用することにより、お客様は、適用法および当社のプライバシーポリシーに従い、今後のアプリケーション、アカウントリクエスト、または当社のプラットフォームへの継続的なアクセスを評価する際に、このような過去のアカウントデータを利用する場合があることを認め、同意したものとみなされます。
-過去のアカウントデータは、正当な事業目的または適用される法的要件によって正当化される場合、通常、アカウント閉鎖後5年間保持されます。適用法で義務付けられている場合や許可されている場合には、より長い保存期間または短い保持期間が適用される場合があります。該当する保持期間が満了すると、継続的な保持が法的に正当化されない限り、個人データは安全に削除されるか、匿名化されます。
+トレーダーが支払いの拒否、調整、または没収を含む支払い決定に異議を唱える場合、トレーダーはAudaCity Capitalに連絡して審査を要求することができます。 support@audacity.capital 。
+AudaCity Capital reserves the right to investigate disputed payouts and review relevant trading activity, account records, and compliance with applicable trading rules. During an investigation, the processing of the affected payout may be temporarily suspended where reasonably necessary.
+All reviews shall be conducted reasonably and in accordance with these Terms and Conditions and the applicable program rules. Upon completion of the review, AudaCity Capital will communicate its decision and provide a general explanation of the grounds for that decision, without being required to disclose confidential risk management procedures, proprietary detection methods, or sensitive internal information.
+Nothing in this provision shall restrict any rights or remedies available to the Trader under applicable law.
+終了
+These Terms and Conditions shall remain effective until terminated in accordance with their provisions.
+A Trader may request the closure of their trading account and termination of their participation in the Services by contacting AudaCity Capital at support@audacity.capital 。
+Merely ceasing to visit the Website shall not automatically terminate an active trading account. However, accounts remain subject to the inactivity requirements, including the requirement to maintain qualifying trading activity within every 30-consecutive-calendar-day period, and other applicable termination provisions of these Terms and Conditions.
+Any rights or obligations accrued before termination shall remain subject to these Terms and applicable law.
+Retention and Use of Historical Account Data
+We reserve the right to retain, store, and analyze data relating to any previous accounts associated with you, including accounts that have been closed, suspended, terminated, expired, breached, or otherwise ceased to be active. Such historical data may be used for legitimate business purposes, including but not limited to internal risk management, compliance monitoring, fraud prevention and detection, performance analysis, dispute resolution, audit requirements, and assessing your eligibility for future participation in our services, products, programs, or promotions.
+By using our services, you acknowledge and agree that we may rely on such historical account data when evaluating future applications, account requests, or continued access to our platform, subject to applicable laws and our Privacy Policy.
+Historical account data will generally be retained for five (5) years following account closure, where justified by legitimate business purposes or applicable legal requirements. A longer or shorter retention period may apply where required or permitted under applicable law. Upon expiration of the applicable retention period, personal data will be securely deleted or anonymised unless continued retention is legally justified.
 取引ルールと禁止慣行
-以下のナレッジセンターで公開されている取引ルールを遵守する必要があります。 https://audacity.capital/knowledge-center/ 当社は随時更新することがありますので、ご了承ください。本ルールは、アビリティチャレンジ (2ステップ)、アビリティワン (1ステップ)、FTPインスタントファンディングを含むすべてのサービスに適用され、本規約の一部を構成します。ナレッジセンターの規則が本規約に記載されている規則と矛盾する場合、本規約の規則が適用されます。
-禁止されている慣行。以下の戦略や慣行は、いかなるアカウントでも使用してはなりません。
-(a) 高頻度取引（HFT）：エキスパートアドバイザー（EA）、ボット、またはアルゴリズムを使用して、数分の1秒以内に大量の取引を開始および終了します。
+当社のナレッジセンターで公開されている取引ルールを遵守する必要があります。 https://audacity.capital/knowledge-center/ 、随時更新される場合がありますので。本ルールは、アビリティチャレンジ (2ステップ)、アビリティワン (1ステップ)、FTPインスタントファンディングを含むすべてのサービスに適用され、本規約の一部を構成します。ナレッジセンターの規則が本規約に記載されている規則と矛盾する場合、本規約の規則が適用されます。
+Prohibited Practices. You must not use any of the following strategies or practices on any account:
+(a) High-frequency trading (HFT): using Expert Advisors (EAs), bots or algorithms to open and close large volumes of trades within fractions of a second;
 (b) ティックスキャルピング：わずかな価格変動を捉えるために、非常に短い時間帯（2分以下）で取引を開始および終了します。
 (c) ヘッジまたはグループヘッジング：1つの口座内でも複数の口座でも、同じ商品に相反する買いポジションと売りポジションを置くこと。
-(d) アベレージングダウンまたはマーチンゲール：負けた後にポジションサイズを大きくして、以前の損失を取り戻すために、同じように負けた後にポジションサイズを増やす。
-(e) ドルコスト平均法（DCA）：元のエントリーに対して価格がさらに変動するにつれて、負けているポジションに繰り返し追加します。
-(f) 第三者のエキスパートアドバイザー：お客様が個人的に構築したものではないEA、ボット、またはアルゴリズムを実行している。
-(g) 第三者口座管理：第三者があなたに代わって口座を取引することを許可すること。
-(h) コピー取引：他のトレーダーの取引をお客様の口座にミラーリングまたは複製すること。
+(d) Averaging down or martingale: increasing your position size after a loss, on the same losing idea, to recover previous losses;
+(e) ドルコスト平均法（DCA）：元のエントリーに対して価格がさらに変動するにつれて、損失ポジションに繰り返し追加されます。
+(f) Third-party Expert Advisors: running an EA, bot or algorithm that you did not personally build;
+(g) Third-party account management: allowing anyone else to trade your account on your behalf;
+(h) Copy trading: mirroring or duplicating another trader's trades onto your account;
 (i) グリッド取引：あらかじめ設定された一連の買い注文と売り注文を一定の価格間隔で出すこと。
-(j) ニュース期間中の一方的なベット：ボラティリティの急上昇から利益を得るためだけにニュースリリースに先立って注文を出すこと
-(k) システムの脆弱性の悪用：技術的な欠陥、エラー、バグ、または異常価格を利用する方法での取引
-(l) 重要度の低い方向取引：実際の市場評価を行わずに、取引を一方向に繰り返し行うこと。
-(m) 自動マルチトレード活動：自動化されたツールを使って同時に多数のポジションをオープンすること。
-(n) ロットサイズの乱用：口座の規模に比べると不釣り合いに大きいロットサイズでポジションをオープンすること。
-(o) 週末ギャップ取引ルール：トレーダーは、金曜日の市場終了から日曜日または月曜日の市場再開までの間に生じる価格ギャップを意図的に悪用することを禁じられています。
-このリストはすべてを網羅しているわけではありません。詳細と例については、以下のナレッジセンターをご覧ください。 https://audacity.capital/knowledge-center/trading-guidelines/#what-are-the-prohibited-strategies? .
-違反による影響。
-お客様が禁止行為を行っている、または取引ルールに違反していると当社が合理的に判断した場合、当社は、当社の裁量により、影響を受けた取引を結果から除外し、お客様のアカウントを直ちに停止または解約し、影響を受けた活動に関連する支払いまたは返金を拒否することができます。当社は、この判断を下す際に合理的に行動し、要請があれば、該当する行為のカテゴリーについて一般的な説明を行います。
-トレーディングプログラムの利用規約
+(j) One-sided bets during news: placing orders ahead of news releases purely to profit from the volatility spike;
+(k) Exploiting system vulnerabilities: trading in a way that takes advantage of technical flaws, errors, bugs or pricing anomalies;
+(l) Uncritical directional trading: repeatedly placing trades in one direction without any real market assessment;
+(m) 自動化されたマルチトレード活動：自動化されたツールを使用して同時に多数のポジションをオープンすること。
+(n) ロットサイズの乱用：お客様の口座サイズに対して不釣り合いに大きいロットサイズのポジションをオープンすること。
+(o) Weekend Gap Trading Rule: Traders are prohibited from intentionally exploiting price gaps that occur between the market close on Friday and the market reopening on Sunday or Monday.
+This list is not exhaustive. Further detail and examples are set out in our Knowledge Center at https://audacity.capital/knowledge-center/trading-guidelines/#what-are-the-prohibited-strategies？ 。
+Consequences of a breach.
+Where we reasonably determine that you have engaged in a Prohibited Practice or breached any trading rule, we may, at our discretion: disregard the affected trades from your results; suspend or terminate your account with immediate effect; and decline any payout or refund associated with the affected activity. We will act reasonably in making this determination and, on request, will provide a general explanation of the category of conduct concerned.
+トレーディングプログラム利用規約
 本利用規約は、以下を含むAudaCity Global LTD（AudaCity Capitalとして取引）が提供する取引プログラムに参加するトレーダーの権利と義務を規定します。
-(a) アビリティチャレンジ (2 ステップ);
-(b) アビリティ1 (1ステップ)、および
-(c) FTP インスタントファンディング。
-3 つのプログラムはすべて、以下のナレッジセンターで公開されている本利用規約および該当するプログラム固有の規則に準拠します。 https://audacity.capital/knowledge-center/ .
-これらのプログラムは一般的な枠組みは同じですが、評価段階、利益目標、ドローダウン制限、取引要件、手数料、支払い条件、その他適用されるパラメーターが異なる場合があります。
-トレーダーは、本利用規約の不可欠な部分を構成する、選択したプログラムの特定の規則と要件を遵守する責任を負います。
-本規約は、主にAudaCity Global LTD (登録番号:15850) を通じて提供されるサービス (以下「サービス」) の利用に関する権利と義務を規定します。 https://audacity.capital/ ウェブサイト (「ウェブサイト」)。本利用規約をよくお読みください。本利用規約は、コモロ連合が発行する国際仲介・決済機関ライセンス（L15850/WL）に基づいてライセンスされ、コモロ連邦ハムチャコ、ムツァムドゥ、アンジュアン、コモロ連邦に登録事務所を有する本サービスの利用に関連するお客様（「お客様」または「トレーダー」）の権利と義務に適用されます。また、英国ロンドンのE14 4QZにあるキャボットスクエア25階に英国オフィスを構えています。
-本規約のいずれかの部分に同意または理解しない場合でも、本サービスを利用する義務はありません。また、本規約を理解し同意しない限り、本サービスを利用すべきではありません。本利用規約の最新版は、このページでいつでも確認できます。当社は、当社のウェブサイトに更新および/または変更を掲載することにより、本利用規約のいずれかの部分を更新、変更、または置き換える権利を留保します。このページとウェブサイトに変更がないか定期的に確認するのはお客様の責任です。
-重大な変更が有効になる前に、電子メールまたはユーザーエリアを通じて、少なくとも7暦日前に通知します。重要な変更に同意しない場合は、変更が有効になる前にアカウントを閉鎖し、本サービスの利用を停止することができます。
+(a) Ability Challenge (2-Step);
+(b) Ability One (1-Step); and
+(c) FTP Instant Funding.
+All three programs are governed by these Terms and Conditions and the applicable program-specific rules published in our Knowledge Center at https://audacity.capital/knowledge-center/ 。
+これらのプログラムは一般的なフレームワークは同じですが、評価段階、利益目標、ドローダウン制限、取引要件、手数料、支払い条件、およびその他の適用パラメータが異なる場合があります。
+Traders are responsible for complying with the specific rules and requirements of their selected program, which form an integral part of these Terms and Conditions.
+These Terms govern rights and obligations in connection with the use of services provided by AudaCity Global LTD (Registration Number: 15850) (the “Services”), offered mainly through the https://audacity.capital/ website (the “Website”). Please read these terms and conditions carefully. These terms and conditions govern your (“you”, “your”, or the “Trader”) rights and obligations in connection with the use of the Services, licensed under the International Brokerage and Clearing House Licence (L15850/WL) issued by the Union of Comoros, with a registered office at Hamchako, Mutsamudu, Anjouan, Union of Comoros. We also operate a UK office at 25 Cabot Square, Level 11, London, E14 4QZ United Kingdom.
+You are under no obligation to use the Services if you do not agree or understand any portion of these Terms, nor should you use the Services unless you understand and agree to these Terms. You can review the most current version of the Terms of Service at any time on this page. We reserve the right to update, change or replace any part of these Terms of Service by posting updates and/or changes to our website. It is your responsibility to check this page AND the website periodically for changes.
+We will give at least seven (7) calendar days’ notice, by email or through the User Area, before a material change takes effect. If you do not agree with a material change, you may close your account and stop using the Services before it takes effect.
 取引プログラムと評価要件
 AudaCity Capitalは3つの取引プログラムを提供しています。
-(a) アビリティチャレンジ (2ステップ): トレーダーが次のステージに進む前に該当する評価目標を達成することを要求する2段階の評価プログラム。
-(b) アビリティワン (1ステップ): トレーダーが次のステージに進む前に該当する評価目標を達成することを要求する単一フェーズの評価プログラム。
-(c) FTPインスタント・ファンディング：標準評価段階の完了を必要とせず、独自の取引要件と支払い条件の対象となる取引プログラム。
-各プログラムに適用される利益目標、ドローダウン限度額、最低取引日数、およびその他の取引要件は、本利用規約の一部を構成するAudaCity Capitalのナレッジセンターに公開されている関連規則に準拠するものとします。
-取引プログラム、評価段階、取引要件
-(a) 最大ドローダウン限度
-トレーダーは、常に口座残高が適用される最大ドローダウン限度内にとどまるようにしなければなりません。
-ドローダウンの上限は以下の通りです。
-アビリティチャレンジ (2 ステップ): チャレンジフェーズ (フェーズ 1): 15%
-検証フェーズ (フェーズ 2): 10%
-資金供与ステージ:10%
-アビリティワン (1ステップ): チャレンジフェーズ:6%
+(a) Ability Challenge (2-Step): A two-phase evaluation program requiring Traders to complete the applicable evaluation objectives before progressing to the next stage.
+(b) Ability One (1-Step): A single-phase evaluation program requiring Traders to complete the applicable evaluation objectives before progressing to the next stage.
+(c) FTP Instant Funding: A trading program that does not require completion of the standard evaluation stages and is subject to its own trading requirements and payout conditions.
+各プログラムに適用される利益目標、ドローダウン制限、最低取引日数、およびその他の取引要件は、本利用規約の一部を構成するAudaCity Capitalのナレッジセンターに公開されている関連規則に準拠するものとします。
+Trading Programs, Evaluation Stages and Trading Requirements
+(a) Maximum Drawdown Limits
+トレーダーは、アカウントのエクイティが常に適用される最大ドローダウン制限内に収まるようにする必要があります。
+The maximum drawdown limits are as follows:
+アビリティチャレンジ (2ステップ): Challenge Phase (Phase 1): 15%
+Verification Phase (Phase 2): 10%
+Funded Stage: 10%
+アビリティ1 (1ステップ): Challenge Phase: 6%
 資金提供ステージ:6%
-FTP インスタントファンディング: 該当するすべてのステージ:10%
+FTP インスタント資金: 該当する全ステージ:10%
 これらの制限の計算と適用は、AudaCity Capitalのナレッジセンターで公開されている関連するプログラム固有の規則に従うものとします。
-(b) 1日の最大ドローダウン限度額
-トレーダーは、選択したプログラムに参加している間、適用される1日のドローダウン制限を遵守しなければなりません。
-1日のドローダウン制限は以下の通りです。
-アビリティチャレンジ (2 ステップ): チャレンジフェーズ (フェーズ 1): 7.5%
-検証フェーズ (フェーズ 2): 5%
-資金供与段階:5%
-アビリティワン (1ステップ): チャレンジフェーズ:3%
+(b) Maximum Daily Drawdown Limits
+Traders must comply with the applicable daily drawdown limits throughout their participation in the selected program.
+The daily drawdown limits are as follows:
+アビリティチャレンジ (2ステップ): チャレンジフェーズ（フェーズ1）: 7.5%
+Verification Phase (Phase 2): 5%
+Funded Stage: 5%
+アビリティ1 (1ステップ): Challenge Phase: 3%
 資金提供ステージ:3%
-FTP インスタントファンディング: 該当する全ステージ:5%
-適用されるリセット時間や計算方法を含む毎日のドローダウンの計算は、AudaCity Capitalのナレッジセンターで公開されている特定のリスク管理要件に準拠するものとします。
+FTP インスタント資金: All applicable stages: 5%
+Daily drawdown calculations, including applicable reset times and calculation methods, shall be governed by the specific risk management requirements published in AudaCity Capital's Knowledge Center.
 (c) 利益目標と取引目標
-評価プログラムに参加するトレーダーは、適用されるすべての取引ルールを遵守しながら、必要な利益目標を達成しなければなりません。
+Traders participating in an evaluation program must achieve the required profit targets while complying with all applicable trading rules.
 利益目標は以下の通りです。
-アビリティチャレンジ (2 ステップ): チャレンジフェーズ (フェーズ 1): 初期口座残高の 10%
-検証フェーズ (フェーズ 2): 初期口座残高の 5%。
-アビリティワン (1ステップ): チャレンジフェーズ:初期口座残高の 10%。
-FTP インスタントファンディング: 初期評価は不要です。
+アビリティチャレンジ (2ステップ): チャレンジフェーズ (フェーズ 1): 初期口座残高の 10%。
+検証フェーズ（フェーズ2）：初期口座残高の 5%
+アビリティ1 (1ステップ): Challenge Phase: 10% of the initial account balance.
+FTP インスタント資金: No initial evaluation is required.
 利益目標を達成したからといって、トレーダーが適用されるその他の取引要件の遵守を免除されるわけではありません。
-(d) 最低取引日数
-トレーダーは、選択したプログラムまたは評価フェーズに必要な最低取引日数を完了する必要があります。
-取引日の最低要件は以下の通りです。
-アビリティチャレンジ (2 ステップ): チャレンジフェーズ (フェーズ 1): 4 取引日
-検証フェーズ (フェーズ 2): 4 取引日。
-資金供与ステージ:最低取引日数はありません。
-アビリティワン (1ステップ): チャレンジフェーズ:最低取引日数はありません。
-資金供与ステージ:最低取引日数はありません。
-FTP インスタントファンディング: 最低取引日数はありません。
-対象となる取引日の定義と計算は、当社のナレッジセンターで公開されている該当するプログラムルールに従うものとします。
-(e) 取引要件の遵守
-すべてのトレーダーは、該当する取引目標、ドローダウン制限、最低取引日数、禁止されている取引慣行、および選択したプログラムに適用されるその他の要件を遵守しなければなりません。
-トレーダーが適用要件に違反したとAudaCity Capitalが合理的に判断した場合、本利用規約の「違反による影響」の規定に従ってアカウントが一時停止、制限、または終了される場合があります。
+(d) Minimum Trading Days
+Traders must complete the minimum number of trading days required for their selected program or evaluation phase.
+The minimum trading day requirements are as follows:
+アビリティチャレンジ (2ステップ): Challenge Phase (Phase 1): 4 trading days.
+検証フェーズ（フェーズ2）：4取引日。
+ファンディングステージ：最低取引日数はありません。
+アビリティ1 (1ステップ): チャレンジフェーズ:最低取引日数はありません。
+ファンディングステージ：最低取引日数はありません。
+FTP インスタント資金: 最低取引日数はありません。
+The definition and calculation of a qualifying trading day shall follow the applicable program rules published in our Knowledge Center.
+(e) Compliance with Trading Requirements
+All Traders must comply with the applicable trading objectives, drawdown limits, minimum trading days, prohibited trading practices, and other requirements governing their selected program.
+トレーダーが適用要件に違反したとAudaCity Capitalが合理的に判断した場合、本利用規約の「違反による影響」の規定に従って、アカウントが一時停止、制限、または終了される場合があります。
 プログラム固有の取引要件の計算、適用、実施に関する詳細は、以下のナレッジセンターで公開されています。 https://audacity.capital/knowledge-center/ また、本利用規約の不可欠な部分でもあります。
-既存のアカウントに影響する重要な修正は、「本規約の変更」に概説されている通知要件に従うものとします。
-(f) 一貫性規則
-コンシステンシー・ルールは、取引実績が該当するプログラムの要件を満たしていることを確認するために、取引日におけるトレーダーの利益配分を評価します。
-コンシステンシー・ルールには以下の制限が適用されます。
-アビリティチャレンジ (2 ステップ): 該当するプログラムルールに別段の定めがない限り、一貫性ルールは適用されません。
-アビリティ1（1ステップ）：資金提供されたステージでは、最大50％のコンシステンシースコアが適用されます。この要件は評価段階には適用されません。
-FTP インスタント・ファンディング:コンシステンシー・スコアの上限は 35% です。
-コンシステンシー・スコアは次の式を使用して計算されます。
-コンシステンシー% = (最高取引日の利益 ÷ 総純利益) × 100
-適用されるコンシステンシー・ルールを満たすには、トレーダーの純利益総額がプラスでなければなりません。取引コストの計算期間と取り扱いは、当社のナレッジセンターで公開されている該当するプログラム固有のルールに従うものとします。
-トレーダーが適用されるコンシステンシー・ルールを満たしていない場合、適用されるプログラム・ルールで別の結果が明示的に規定されていない限り、そのトレーダーは要件が満たされるまで、影響を受ける支払いを受け取る資格がありません。
-(g) FTP インスタントファンディング口座限度額
-トレーダーは、一度に最大1つのアクティブなFTPインスタントファンディング口座を持つことができます。
-トレーダーは、口座の規模や購入日にかかわらず、複数のアクティブな FTP インスタントファンディング口座を維持することを禁じられています。
+Any material amendments affecting existing accounts shall be subject to the notice requirements outlined under "Changes to these Terms".
+(f) コンシステンシー・ルール
+The Consistency Rule evaluates the distribution of a Trader's profits across trading days to ensure that trading performance meets the requirements of the applicable program.
+以下のコンシステンシルール制限が適用されます。
+Ability Challenge (2-Step): No Consistency Rule applies unless otherwise specified in the applicable program rules.
+アビリティ1（1ステップ）：ファンディングステージでは、最大50％のコンシステンシースコアが適用されます。この要件は評価段階には適用されません。
+FTPインスタント・ファンディング:コンシステンシー・スコアの上限は 35% です。
+The Consistency Score is calculated using the following formula:
+コンシステンシー% = (ベストトレーディングデイ利益 × 総純利益) × 100
+適用されるコンシステンシー・ルールを満たすためには、トレーダーの純利益総額がプラスでなければなりません。取引コストの計算期間と取り扱いは、当社のナレッジセンターで公開されている該当するプログラム固有のルールに従うものとします。
+Where a Trader has not satisfied the applicable Consistency Rule, the Trader shall not be eligible to receive the affected payout until the requirement is met, unless a different consequence is expressly provided under the applicable program rules.
+(g) FTPインスタント・ファンディング口座の上限
+トレーダーは、一度に最大1つのアクティブなFTPインスタントファンディングアカウントを保持できます。
+Traders are prohibited from maintaining multiple active FTP Instant Funding accounts, regardless of account size or purchase date.
 AudaCity Capitalは、本利用規約の「違反による影響」条項に従い、同じトレーダーに関連するアカウントを確認し、この制限の違反が合理的に立証された場合に適切な措置を講じる権利を留保します。
-この制限は特に FTP インスタントファンディング口座に適用され、他の取引プログラムに適用される口座配分限度額を変更するものではありません。この制限の適用上、有効なFTP (インスタントファンディング) 口座とは、AudaCity Capitalによって正式に閉鎖または解約されていない口座のことです。一時的に停止または審査を受けているアカウントは、そのステータスが正式に解決されるまで、引き続き有効とみなされます。
-トレーダーは、別のFTP（インスタントファンディング）アカウントを有効にする前に、既存のFTP（インスタントファンディング）アカウントが正式に閉鎖されていることを確認する必要があります。
-1.サービス
-1.1 本ウェブサイトに登録することにより、または登録が不要な場合は、本サービスを初めて使用した時点で、選択したサービスの提供に関する契約をプロバイダーと締結したことになります。本利用規約はその契約の不可欠な部分を構成し、本サービスに登録または利用することにより、お客様は本規約に拘束されることに同意したものとみなされます。
-1.2 本サービスは、本サービスを利用できる国に居住する 18 歳以上の方のみを対象としています。本ウェブサイトに登録することにより、18歳以上であることを確認したものとみなされます。18 歳未満の方は、本サービスを利用することはできません。お客様は、本サービスが利用可能な国のいずれかからのみ本サービスにアクセスすることを約束します。お客様は、一部の国では本サービスへのアクセスと利用が法律によって制限または禁止されている場合があることを認め、適用法に従ってのみ本サービスにアクセスして利用することを約束します。
-1.3 本ウェブサイトまたは取引プラットフォームに追加された新しい機能、ツール、またはサービスも、本利用規約の対象となります。
-1.4 アビリティチャレンジ (2ステップ)、アビリティワン (1ステップ)、FTPインスタントファンディングは、本利用規約が適用される個別の取引プログラムです。各プログラムには、適用される取引目標、リスク管理パラメーター、支払い条件、および本利用規約の一部を構成するナレッジセンターで公開されているその他の要件が適用されます。
-2.取引環境と口座運用
-2.1 本サービスは、主に金融市場での模擬取引のためのツールの提供で構成されています。アビリティ・チャレンジ（2ステップ）、アビリティ・ワン（1ステップ）、FTP（インスタント・ファンディング）を含むすべての取引プログラムは、最初は架空の資金と市場データを使用してシミュレートされた取引環境で動作します。
-2.2 トレーダーは、シミュレートされた環境で行われる取引活動には、実際の金融市場での注文の直接執行は含まれないことを認識しています。模擬取引のために提供される資金は架空のものであり、トレーダーには当該資金に対する所有権はなく、また模擬口座残高を引き出す権利もありません。
-2.3 AudaCity Capitalは、その裁量により、また内部リスク管理評価に基づいて、参加のどの段階においても、適格なトレーダーをプロバイダーの自己資本を使用してライブ取引環境に譲渡する権利を留保します。このような譲渡は保証されるものではなく、引き続き本利用規約および該当する取引規則に従うものとします。
+This restriction applies specifically to FTP Instant Funding accounts and does not alter the account allocation limits applicable to other trading programs. For the purposes of this restriction, an active FTP (Instant Funding) account is an account that has been activated and has not been formally closed or terminated by AudaCity Capital. An account under temporary suspension or review shall continue to be considered active until its status is formally resolved.
+Traders must ensure that any existing FTP (Instant Funding) account has been formally closed before activating another FTP (Instant Funding) account.
+1. Services
+1.1 ウェブサイトに登録することにより、または登録が不要な場合は、本サービスを初めて使用した時点で、選択したサービスの提供に関する契約をプロバイダーと締結したことになります。本利用規約はその契約の不可欠な部分を構成し、本サービスに登録または利用することにより、お客様は本規約に拘束されることに同意したものとみなされます。
+1.2 The Services are only intended for persons at the age of 18 or over residing in the country for which the Services are available. By registering on the Website, you confirm that you are 18 or over years of age. If you are under 18 years of age, you may not use the Services. You undertake to access the Services solely from one of the countries for which the Services are available. You acknowledge that your access to and use of the Services may be restricted or prohibited by law in some countries, and you undertake to only access and use the Services in accordance with applicable laws.
+1.3 Any new features, tools, or services added to the Website or trading platform shall also be subject to these Terms and Conditions.
+1.4 Ability Challenge (2-Step), Ability One (1-Step), and FTP Instant Funding are separate trading programs governed by these Terms and Conditions. Each program is subject to its applicable trading objectives, risk management parameters, payout conditions, and other requirements published in our Knowledge Center, which form part of these Terms and Conditions.
+2。取引環境と口座運用
+2.1 The Services primarily consist of the provision of tools for simulated trading on financial markets. All trading programs, including Ability Challenge (2-Step), Ability One (1-Step), and FTP (Instant Funding), initially operate in a simulated trading environment using fictitious funds and market data.
+2.2 Traders acknowledge that trading activities conducted in the simulated environment do not involve the direct execution of their orders in live financial markets. The funds provided for simulated trading are fictitious, and Traders have no ownership rights over such funds or entitlement to withdraw the simulated account balance.
+2.3 AudaCity Capital reserves the right, at its discretion and based on internal risk management assessments, to transfer eligible Traders to a live trading environment using the Provider's own capital at any stage of their participation. Such transfer is not guaranteed and shall remain subject to these Terms and Conditions and the applicable trading rules.
 2.4 すべての支払いおよび利益分配の取り決めは、本利用規約の不可欠な部分を構成する、当社のナレッジセンターで公開されている資格要件、利益分配率、処理条件、および該当する取引規則の対象となります。
-トレーダーは、選択したプログラムの該当する要件を満たした場合にのみ、支払いをリクエストできます。AudaCity Capitalは、本利用規約および関連するプログラム規則の遵守を確認するために、支払い請求を審査することがあります。
-2.5 トレーダーは、模擬取引によって発生した取引損失を補償する義務を負わないものとします。トレーダーがライブ取引環境に移行した場合、プロバイダーは、適用法に従い、自己資金を使用して行われた取引に関連する資本リスクを負担するものとします。
-2.6 6か月連続して取引口座で取引活動を行わなかった場合、取引がないことにより口座が解約されることになります。
-3.手数料
-3.1 アビリティチャレンジ (2-Step)、Ability One (1-Step)、FTP (インスタントファンディング) の登録料は、選択したプログラムとアカウントサイズによって異なります。適用される手数料と利用可能なオプションは当社のウェブサイトに表示され、最終的な支払い金額は購入完了前のチェックアウト時に確認されます。
-選択した取引プログラムおよび関連サービスへのアクセスには、登録料が請求されます。AudaCity Capitalは、適用法に従い、独自の裁量により、プロモーション価格または個別に合意した条件を提供する場合があります。
-3.2 本利用規約に別段の定めがある場合や適用法で義務付けられている場合を除き、トレーダーが選択した取引プログラムの使用を開始した後は、登録料は通常、返金されません。
-評価を完了できなかったり、取引目的を達成できなかったり、支払いを受ける資格を得られなかったり、有効な取引口座を維持できなかったりしても、それだけではトレーダーは払い戻しを受ける資格がありません。
-アビリティチャレンジ (2ステップ) に参加するトレーダーは、当社のナレッジセンターに公開されている適用条件に従い、プログラム特典として登録料の払い戻しを別途受けることができます。この特典はアビリティ・ワン (1-Step) やFTP (インスタント・ファンディング) には適用されません。
-トレーダーが手数料の請求について懸念を抱いている場合、トレーダーは連絡を取ることができます。 support@audacity.capital 。本規約のいかなる規定も、法的に許可されている場合に銀行または決済プロバイダーに支払い紛争を提起する権利を制限するものではありません。
-3.3 アビリティチャレンジ（2ステップ）、アビリティワン（1ステップ）、FTP（インスタントファンディング）の各オプションの手数料は、米ドル（USD）、英国ポンド（GBP）、ユーロ（EUR）で表示されます。利用可能な支払い方法によっては、他の通貨での支払いも受け付けられる場合があります。通貨換算が必要な場合、適用される為替レートと追加の両替手数料は、関連する支払いプロバイダーまたは金融機関によって決定されるものとします。最終的な取引金額と支払い通貨は、購入が完了する前のチェックアウト時に表示されます。
-3.4 アビリティチャレンジ (2ステップ)、アビリティワン (1ステップ)、FTP (インスタントファンディング) の選択したオプションの料金は、支払いカード、銀行振込、またはプロバイダーが現在ウェブサイトで提供しているその他の支払い方法を使用して支払うことができます。
-3.5 トレーダーが消費者としての資格を有し、購入を撤回またはキャンセルする法的権利を有する場合、その権利は関連する消費者保護法に従って適用されるものとします。
-該当する出金権の行使を希望するトレーダーは、以下にご連絡ください。 support@audacity.capital 該当する法定期間内に。
-トレーダーが該当する撤回期間内に本サービスを開始するよう要請した場合、撤回権に対する影響や、すでに提供されているサービスに対して許容される控除は、適用法および必要な消費者承認書に従って決定されるものとします。
-本条項のいかなる規定も、法定キャンセル権または返金権を除外または制限するものではありません。
-4.雇用と契約上の地位
-4.1 トレーダーは独立した参加者としてAudaCity Capitalの取引プログラムに参加し、プログラムへの参加だけではAudaCity Capitalの従業員、パートナー、代表者または代理人とはみなされないものとします。
-4.2 AudaCity Capitalは、独自の裁量により、内部リスク管理評価に基づいて、適格なトレーダーをシミュレートされた取引環境からプロバイダー自身の資本を使用してライブ取引環境に移行する権利を留保します。このような譲渡には個別の条件は必要なく、本利用規約は引き続きトレーダーのプログラムへの参加に適用されます。
-4.3 トレーダーがライブ取引環境で事業を行う場合、トレーダーは引き続きAudaCity Capitalの取引規則、リスク管理要件、および適用される支払い条件に従うものとします。ライブ取引環境への移管自体は雇用関係を確立するものではなく、トレーダーの法的地位は適用法に従って決定されるものとします。
-4.4 トレーダーは、適用法で義務付けられている範囲で、AudaCity Capitalのプログラムへの参加を通じて受け取った報酬または支払いから生じるすべての該当する納税義務について責任を負うものとします。
-4.5 AudaCity Capitalの取引プログラムへの参加は、模擬取引環境かライブ取引環境かを問わず、自動的にトレーダーをプロの顧客として分類したり、該当する消費者保護権から除外したりするものではありません。このような分類はすべて、適用法および規制に従って決定されるものとします。
+Traders may request payouts only when they satisfy the applicable requirements of their selected program. AudaCity Capital may review payout requests to verify compliance with these Terms and Conditions and the relevant program rules.
+2.5 Traders shall not be required to cover trading losses incurred through simulated trading. Where a Trader is transferred to a live trading environment, the Provider shall bear the capital risk associated with trading conducted using its own funds, subject to applicable law.
+2.6 Failure to comply with the inactivity policy by not engaging in qualifying trading activity for more than 30 consecutive calendar days will result in permanent account termination without prior warning or a grace period.
+3. Fees
+3.1 アビリティチャレンジ（2ステップ）、アビリティワン（1ステップ）、FTP（インスタントファンディング）の登録料は、選択したプログラムとアカウントサイズによって異なります。適用される手数料と利用可能なオプションは当社のウェブサイトに表示され、購入が完了する前のチェックアウト時に最終的な支払い金額が確認されます。
+Registration fees are charged for access to the selected trading program and its associated Services. AudaCity Capital may offer promotional pricing or individually agreed conditions at its discretion, subject to applicable law.
+3.2 Registration fees are generally non-refundable once the Trader has commenced using the selected trading program, except where otherwise provided under these Terms and Conditions or required by applicable law.
+評価を完了できなかったり、取引目的を達成できなかったり、支払いを受ける資格を得られなかったり、アクティブな取引口座を維持できなかったりしても、それだけではトレーダーは払い戻しを受ける権利がありません。
+Traders participating in Ability Challenge (2-Step) may separately qualify for a registration fee reimbursement as a program benefit, subject to the applicable conditions published in our Knowledge Center. This benefit does not apply to Ability One (1-Step) or FTP (Instant Funding).
+トレーダーが手数料の請求について懸念を抱いている場合、トレーダーは連絡を取ることができます support@audacity.capital . Nothing in these Terms restricts any right to raise a payment dispute with a bank or payment provider where legally permitted.
+3.3 アビリティチャレンジ（2ステップ）、アビリティワン（1ステップ）、FTP（インスタントファンディング）オプションの料金は、米ドル（USD）、英国ポンド（GBP）、ユーロ（EUR）で表示されます。利用可能な支払い方法によっては、他の通貨での支払いも受け付けられる場合があります。通貨換算が必要な場合、適用される為替レートと追加の両替手数料は、関連する支払いプロバイダーまたは金融機関によって決定されるものとします。最終的な取引金額と支払い通貨は、購入が完了する前のチェックアウト時に表示されます。
+3.4 アビリティチャレンジ（2ステップ）、アビリティワン（1ステップ）、FTP（インスタントファンディング）の選択したオプションの料金は、支払いカード、銀行振込、またはプロバイダーが現在ウェブサイトで提供しているその他の支払い方法を使用して支払うことができます。
+3.5 Where a Trader qualifies as a Consumer and has a statutory right to withdraw from or cancel a purchase, that right shall apply in accordance with the relevant consumer protection laws.
+A Trader wishing to exercise an applicable withdrawal right may contact support@audacity.capital within the relevant statutory period.
+Where the Trader requests that the Services begin during an applicable withdrawal period, any resulting effect on the right to withdraw, or any permitted deduction for Services already provided, shall be determined in accordance with applicable law and the required consumer acknowledgements.
+Nothing in this clause excludes or restricts any statutory cancellation or refund right.
+4。雇用と契約上の地位
+4.1 The Trader participates in AudaCity Capital's trading programs as an independent participant and shall not, solely by participating in the program, be considered an employee, partner, representative, or agent of AudaCity Capital.
+4.2 AudaCity Capitalは、独自の裁量により、内部リスク管理評価に基づいて、適格なトレーダーをシミュレートされた取引環境からプロバイダーの自己資本を使用するライブ取引環境に移行する権利を留保します。このような譲渡には個別の条件は必要なく、本利用規約は引き続きトレーダーのプログラムへの参加に適用されます。
+4.3 Where a Trader operates in a live trading environment, the Trader shall remain subject to AudaCity Capital's trading rules, risk management requirements, and applicable payout conditions. The transfer to a live trading environment shall not, by itself, establish an employment relationship, and the Trader's legal status shall be determined in accordance with applicable law.
+4.4 The Trader shall be responsible for any applicable tax obligations arising from remuneration or payouts received through participation in AudaCity Capital's programs, to the extent required by applicable law.
+4.5 Participation in any AudaCity Capital trading program, whether in a simulated or live trading environment, does not automatically classify the Trader as a professional client or exclude the Trader from applicable consumer protection rights. Any such classification shall be determined in accordance with applicable laws and regulations.
 無責任取引
-リスク管理チームは、違法行為、裁定取引、ギャンブル行為、過度のリスクテイク、またはその他の取引規則および禁止慣行への違反を含むがこれらに限定されない取引不正行為を行ったとAudaCity Capitalが合理的に判断した場合、契約を一時停止または終了し、取引口座へのアクセスを取り消す権利を留保します。
-これらの制限は、トレーダーがシミュレートされた取引環境またはライブ取引環境で活動しているかどうかにかかわらず、AudaCity Capitalのプログラムを通じて行われるすべての取引活動に適用されます。
-プログラムの一時停止、終了、または撤回は、一般利用規約の「違反による影響」に概説されている規定に従って処理されるものとします。
+The Risk Management Team reserves the right to suspend or terminate the agreement and revoke access to any trading account where AudaCity Capital reasonably determines that a trader has engaged in trading misconduct, including but not limited to illegal activity, arbitrage, gambling behaviour, excessive risk-taking, or any other violation of the Trading Rules and Prohibited Practices.
+These restrictions apply to all trading activities conducted through AudaCity Capital's programs, regardless of whether the trader operates in a simulated or live trading environment.
+Any suspension, termination, or withdrawal from the program shall be handled in accordance with the provisions outlined under Consequences of a Breach in the General Terms and Conditions.
 免責事項
-上記 (一般利用条件の) 免責事項を参照してください。
+上記の「免責事項」（一般利用規約）を参照してください。
 企業情報
 利用規約 お問い合わせ アフィリエイトプログラム 会社概要 マネーロンダリング防止方針 禁止取引行為 行動規範
 コミュニティ

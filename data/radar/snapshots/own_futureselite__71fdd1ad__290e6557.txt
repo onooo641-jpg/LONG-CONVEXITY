@@ -7,7 +7,7 @@ Trading rules
 High-frequency and automated trading
 High-frequency and automated trading
 Why HFT is prohibited.
-Updated in the last hour
+Updated yesterday
 High-frequency trading means automated strategies that submit and execute large numbers of orders in seconds or milliseconds. It is strictly prohibited.
 It strains the platform, slows execution and data for every trader, and does not let us assess your own trading method. Automated detection monitors every account.
 Account termination, immediately and without warning.

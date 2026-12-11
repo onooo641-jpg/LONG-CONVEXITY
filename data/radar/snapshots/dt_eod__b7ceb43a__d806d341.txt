@@ -40,7 +40,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General DT Wallet FAQ DT Wallet FAQ
 The DT Wallet allows you to receive an approved simulated payout as DayTraders account credit instead of sending the funds to your bank, if you are eligible.
-Updated over 3 weeks ago
+Updated over a month ago
 Copy for LLM
 Wallet funds are available immediately after payout approval and can be used toward eligible purchases on DayTraders.
 What is the DT Wallet?
@@ -153,7 +153,7 @@ Related Articles
 About DayTraders
 Paying for Your Order
 Glossary
-How to Request a Payout
+Payout Rules for All Accounts
 DT-Games and Arcade Rules
 On this page
 What is the DT Wallet?

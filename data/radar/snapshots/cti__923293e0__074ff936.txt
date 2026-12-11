@@ -1,0 +1,198 @@
+Does CTI Allow EA Trading? | CTI
+Home
+Funding Programs
+1-Step Challenge
+2-Step Challenge
+Instant Funding
+Direct Funding
+FAQs
+Academy
+Resources
+Join Community
+Blog
+Market News
+Symbols Live Feed
+Economic Calendar
+Trading Platforms
+MetaTrader 5
+Match Trader
+Calculators
+Challenge Drawdown Calculator
+Margin Calculator
+Swap Calculator
+Pip Calculator
+Position Size Calculator
+Risk Of Ruin Calculator
+MT5 Trade Manager
+More
+Become an Affiliate
+Partners
+About Us
+Shop
+Start a Prop Firm
+LOG IN
+FREE TRIAL
+LOGIN
+Home
+Funding Programs
+1-Step Challenge
+2-Step Challenge
+Instant Funding
+Direct Funding
+FAQs
+Academy
+Resources
+Join Community
+Blog
+Market News
+Symbols Live Feed
+Economic Calendar
+Trading Platforms
+MetaTrader 5
+Match Trader
+Calculators
+All Calculators
+Challenge Drawdown Calculator
+Margin Calculator
+Swap Calculator
+Pip Calculator
+Position Size Calculator
+Risk Of Ruin Calculator
+MT5 Trade Manager
+More
+Become an Affiliate
+Partners
+About Us
+Shop
+Start a Prop Firm
+Skip to content
+Search articles
+My program:
+All programs
+1-Step
+2-Step
+3-Step
+Instant Funding
+Direct Funding
+Help Center › Essential Rules & Guidelines › Does CTI Allow EA Trading?
+Does CTI Allow EA Trading?
+Created 20 November 2025 · Updated 10 November 2026
+Quick answer
+Yes. On the 1-Step Challenge you can use any third-party EA. On the 2-Step Challenge, Instant Funding and Direct Funding you must own the EA and give CTI its full source code on request.
+Yes! CTI supports the use of Expert Advisors (EAs) and automated trading systems, provided they follow our approved guidelines.
+We want traders to use tools that genuinely reflect their own strategy, while keeping the trading environment fair, ethical, and safe for everyone.
+✅ EA Usage Rules by Program
+Ask about this
+🔷 1-Step Challenge
+You may use any third-party EA, even if you do not own the source code.
+Using a popular or widely distributed EA may put your account at risk of a Coordinated trading violation if it produces trades highly similar (entry, timing, size, behaviour) to those of other CTI traders.
+🔷 2-Step Challenge, Instant Funding & Direct Funding
+Ask about this
+These programs require full ownership and transparency of the EA you use.
+To use an EA on these accounts, you must:
+✔️ Own the EA (not rented, not shared, not purchased without source code).
+✔️ Provide the full source code to CTI upon request.
+✔️ Demonstrate that the EA reflects your own trading strategy.
+This rule ensures all automated trading is genuine, traceable, and aligned with your personal trading style, not someone else’s signals or systems.
+However:
+You must provide the EA source code to CTI upon request so our risk team can verify its behaviour and ensure it does not violate prohibited trading methods.
+❌ What Is Not Allowed (All Programs)
+Ask about this
+To protect the integrity of our platform, the following automated behaviours are strictly prohibited:
+Exploiting Market or Price Feed Inefficiencies
+This includes bots that attempt to:
+⛔ EAs that scalp during rollover to exploit price feed around 00:00 server time.
+⛔ Gaps or news scalping bots that open and close trades right before or during major news events or significant price gaps.
+⛔ Arbitrage to exploit price delays or differences between platforms or brokers.
+⛔ Take advantage of any incorrect or delayed pricing.
+⛔ Open/close trades instantly during news spikes.
+High-Frequency Trading or Ultra-Fast Scalping
+⛔ HFT.
+⛔ Tick-scalping.
+⛔ Micro-scalping.
+⛔ Emulators.
+⛔ Systems sending extremely high order frequency.
+These styles distort normal trading behaviour and are not permitted.
+Arbitrage Bots
+All forms of arbitrage are prohibited, including:
+⛔ Latency arbitrage
+⛔ Reverse arbitrage
+⛔ Hedge arbitrage
+These systems distort real trading performance and undermine fair funding evaluations.
+CTI supports automated trading when it reflects your own strategy, logic, and skill.
+Any system designed to exploit feeds, manipulate execution, or mirror another trader’s performance is not allowed.
+⁉️ Unsure about your EA? ⁉️
+If you’re ever unsure whether your EA is permitted, reach out to us, and we’re happy to help.
+Did this answer your question?
+Sorry about that. What was missing?
+Unclear
+Out of date
+Not my question
+Missing information
+Thanks, your feedback goes straight to our team.
+Related articles
+Stop Loss Rule Copy Trading Policy IP, VPS, VPN, & Max Number of Devices Allowed to Use Prohibited Trading Methods
+Still need help?
+Support is online · usually replies in under 10 minutes
+Chat with us
+On this page
+Overview
+EA Usage Rules by Program
+1-Step Challenge
+2-Step Challenge, Instant Funding & Direct Funding
+What Is Not Allowed (All Programs)
+Exploiting Market or Price Feed Inefficiencies
+High-Frequency Trading or Ultra-Fast Scalping
+Arbitrage Bots
+Related articles
+Still need help?
+Follow Us
+Funding Programs
+1-Step Challenge
+2-Step Challenge
+Instant Funding
+Direct Funding
+Success Stories
+FAQs
+Free Trial
+Resources
+CTI Academy
+Join Community
+Blog
+Market News
+Symbols Live Feed
+Calculators
+MT5 Trade Manager
+More
+Become an Affiliate
+Partners
+About Us
+Shop
+Start a Prop Firm
+Contact Us
+Contact Support
+Email: support@citytradersimperium.com
+Live Chat: available on the website
+Discord: Join Community
+Terms & Conditions
+Privacy Policy
+Refund Policy
+AML Policy
+Affiliate Agreement
+Conduct Policy
+Editorial Policy
+Sitemap
+Cookie Settings
+Skill assessment programs and simulated demo trading services are provided exclusively by City Traders Imperium Limited, a company incorporated under the laws of Comoros Union with company number 15969 (License No. L15969/CTI), registered address at Hamchako, Mutsamudu, Autonomous Island of Anjouan, Comoros Union, with operating address at Edificio Faro, Oficina 4, Avenidas 12 y 14, Calle 12, Barrio Luján, San José, Costa Rica. City Traders Imperium Academy educational courses are provided by CTI FZCO (Company No. DSO-FZCO-21340), registered at Dubai Silicon Oasis, DDP, Building A1, Dubai, United Arab Emirates.
+Legal Disclosure: City Traders Imperium Limited provides access to simulated trading skill assessment programs designed solely for the evaluation of trading proficiency and risk-management skills. City Traders Imperium Academy provides structured educational courses. All trading activity occurs in a demo environment using virtual capital.
+No Client Funds / No Live Trading: Neither CTI FZCO nor City Traders Imperium Limited is a broker, dealer, exchange, or investment adviser, and neither accepts nor manages client deposits. Participants do not trade real assets or place live market orders. Any rewards are performance-based and derived from skill assessment results only.
+Evaluation & Educational Use Only: All content, tools, and services are provided for educational and evaluation purposes only and shall not be construed as investment advice, solicitation, or an offer to buy or sell any financial product, cryptocurrency, or derivative. Participants are encouraged to consult independent financial, legal, or tax advisors before engaging in any trading activity outside of these services.
+Platforms: MetaTrader 5 & Match-Trader platforms are used exclusively in connection with the simulated skill assessment environment operated by City Traders Imperium Limited.
+Hypothetical Performance Disclosure: Simulated or hypothetical trading results have inherent limitations. Unlike actual performance records, they do not represent real trading activity and may be designed with the benefit of hindsight. No representation is being made that any account will, or is likely to, achieve profits or losses similar to those shown or implied.
+Payments & Refunds: All fees paid are educational service fees for access to courses or skill assessment programs. All fees are non-refundable except as outlined in our Refund Policy .
+Jurisdictional Restrictions: Neither entity offers services to nationals or residents of the following jurisdictions: North Korea (DPRK), Iran, Syria, Cuba, Russia, or to any individual under international sanctions.
+Non-Targeted Reach: Information on these websites is not directed to residents of any country where such distribution or use would be contrary to local law or regulation. It is the user's responsibility to ensure that any use of the websites or services adheres to their local laws or regulations.
+Beware of Impersonators: This is our only official website.
+© 2026 Copyright
+City Traders Imperium & City Traders Imperium Academy.
+All Rights Reserved.

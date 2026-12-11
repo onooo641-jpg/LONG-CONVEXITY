@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Go
 Goat Funded Futures
-13469
+13472
 CEO
 Edoardo Dalla Torre
 Country
@@ -69,7 +69,7 @@ Part of
 Goat Funded Trader ( 3 years )
 Go
 Goat Funded Futures
-13469
+13472
 Hong Kong
 Set as Favorite
 CEO
@@ -98,19 +98,19 @@ total reviews
 Go
 Goat Funded Futures
 3.7 29
-C****
-60% OFF
+G****
+55% OFF
 Go
 Goat Funded Futures
 3.7 29
-60% off all accounts
-CODE C**** Copied to clipboard
+55% off all accounts
+CODE G**** Copied to clipboard
 Go
 Goat Funded Futures
 3.7 29
-60% OFF
-60% off all accounts
-CODE C**** Copied to clipboard
+55% OFF
+55% off all accounts
+CODE G**** Copied to clipboard
 Overview Challenges 17 Reviews 29 Offers 1 Announcements 2 Payouts New Discussions 0
 Goat Funded Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
@@ -259,25 +259,25 @@ Hits 1–2 close positions and pause trading until the next session; the third h
 The 1 minute rule applies instead: at least 70% of closed trades and 70% of net profit from trades held longer than 1 minute. tick scalping is prohibited.
 No overnight or weekend holding; automatic close at 15:55 CT. Place at least one trade every 7 calendar days in either phase; seven consecutive days without trades breaches and closes the account.
 Challenges
-Goat Funded Futures - Goat Daily - 1-Step 150K $183.20
+Goat Funded Futures - Goat Daily - 1-Step 150K $206.10
 $458.00
-Goat Funded Futures - Goat Daily - 1-Step 100K $127.20
+Goat Funded Futures - Goat Daily - 1-Step 100K $143.10
 $318.00
-Goat Funded Futures - Goat Daily - 1-Step 50K $79.20
+Goat Funded Futures - Goat Daily - 1-Step 50K $89.10
 $198.00
-Goat Funded Futures - Goat Daily - 1-Step 25K $59.20
+Goat Funded Futures - Goat Daily - 1-Step 25K $66.60
 $148.00
-Goat Funded Futures - Flex - 1-Step 150K $247.20
+Goat Funded Futures - Flex - 1-Step 150K $278.10
 $618.00
-Goat Funded Futures - Flex - 1-Step 100K $135.20
+Goat Funded Futures - Flex - 1-Step 100K $152.10
 $338.00
-Goat Funded Futures - Flex - 1-Step 50K $87.20
+Goat Funded Futures - Flex - 1-Step 50K $98.10
 $218.00
-Goat Funded Futures - 1-Day Pass - 1-Step 100K $143.20
+Goat Funded Futures - 1-Day Pass - 1-Step 100K $161.10
 $358.00
-Goat Funded Futures - 1-Day Pass - 1-Step 50K $87.20
+Goat Funded Futures - 1-Day Pass - 1-Step 50K $98.10
 $218.00
-Goat Funded Futures - 1-Day Pass - 1-Step 25K $63.20
+Goat Funded Futures - 1-Day Pass - 1-Step 25K $71.10
 $158.00
 Payout Policy
 Instant: profit split 80% | 90% with add on. Payout target 6% for the first payout (25K $1,500 | 50K $3,000 | 100K $6,000 | 150K $9,000), 5% for later payouts. Max per payout: 25K $600 | 50K $1,200 | 100K $1,800 | 150K $2,400.
@@ -441,6 +441,20 @@ No consistency rule and no scaling plan once funded (full contract limits from d
 Get started today and trade futures with true 24-hour payout access.
 Sep 9, 2026
 Get Funded
+Frequently Asked Questions (FAQ)
+What is Goat Funded Futures?
+Goat Funded Futures is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. Goat Funded Futures currently lists 17 evaluations on PropFirmMatch.
+When was Goat Funded Futures founded and where is it based?
+Goat Funded Futures was founded in 2024 and is based in Hong Kong.
+What can I trade with Goat Funded Futures?
+Goat Funded Futures lets traders trade Agricultural Products, Bonds, Crypto, Energy, Futures, Forex, Indices, Metals futures on ATAS Orderflow Trading, Deepcharts, Deepmap, NinjaTrader, Quantower, Tickblaze, Tradesea, TradingView, Tradovate, WealthCharts. Futures accounts limit position size by the number of contracts rather than by leverage, so check the contract limit for your account size.
+What is the official Goat Funded Futures website?
+The official Goat Funded Futures website is http://goatfundedfutures.com/ . Buy challenges only from the official site, and check the address before you enter payment details, to avoid look-alike sites.
+How do I get started with Goat Funded Futures?
+Pick one of the Goat Funded Futures evaluations by account size, pass it without breaching the drawdown, then move to a funded account and request payouts under the firm's rules. Some futures firms bill evaluations monthly or charge an activation fee once you pass, so check the full Goat Funded Futures cost on the Challenges tab.
+Is Goat Funded Futures legit?
+Goat Funded Futures is a real prop firm listed on PropFirmMatch, operating since 2024 and based in Hong Kong. Traders rate it 3.7 from 29 reviews. It has paid traders $3,119,252 in payouts tracked by PropFirmMatch. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
+Help Center
 Additional Information
 Discover everything you need to know about Goat Funded Futures. This page covers all the essentials in one place, including broker details, available trading platforms, payout structures, payment methods, supported instruments, leverage, commissions, and key firm rules.
 Whether you are evaluating Goat Funded Futures for the first time or comparing it with other top prop firms, you will find accurate, up-to-date information to help you decide if it is the right fit for your trading goals.

@@ -56,11 +56,11 @@ Live account : trades in live markets. You get one by passing S2L or by invitati
 Moving from a Pro Account or S2F to live is at the firm's discretion. There's no fixed milestone, and about 1% of simulated funded traders are currently moved to live. Services are for non-professional traders only.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Moving from Pro or S2F to Live
 Getting Started: From Sign-Up to First Payout
 Glossary
 How to Request a Payout
 Maximum Number of Accounts
+Plan Comparison Overview
 On this page
 What's simulated
 Payouts are real

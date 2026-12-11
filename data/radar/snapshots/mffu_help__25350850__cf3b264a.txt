@@ -6,7 +6,7 @@ All Collections
 Pro Plan
 Comprehensive Look into Redesigned Pro Plan
 Comprehensive Look into Redesigned Pro Plan
-Updated over a week ago
+Updated yesterday
 Table of contents
 At MyFundedFutures, we believe that a trader's career hinges on their ability to progress without compromise. Our goal is to support this progression from simulated funding stages to live funding stages, ensuring every trader has the opportunity to succeed.
 Introducing the new Pro Plan at MyFundedFutures!
@@ -164,6 +164,7 @@ Profit Split
 80 / 20
 Pro 50k One Day account follow the same rules as the Pro 50k.
 Live accounts start at $0. The account can go negative up to max of the max loss limits above. The Reserve covers only negative balance.
+Additional information regarding Live accounts can be found here .
 The Reserve
 The Reserve is Sim Funded profit that MyFundedFutures holds while the trader is on a live account. It ends in one of two ways.
 Up to $5,000 is placed in the Reserve Program and any remaining amount in excess of the Sim Funded Cap is forfeited.
@@ -208,8 +209,8 @@ Old Pro Sim Funded accounts do not go into Reserve when the trader moves to Live
 Take the Challenge Now
 Related Articles
 Legacy Pro Plan Sim-Funded and Live Account Highlights
-Rapid Plan 100k - A Comprehensive Look
-Rapid Plan 25k - A Comprehensive Look
+Rapid Plan 50k - A Comprehensive Look
+Payout Policy Overview, Best and Fastest Prop-Firm Payouts
 Rapid EOD 50k – A Comprehensive Look
 Builder Plan 150k - Comprehensive Guide
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

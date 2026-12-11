@@ -7,7 +7,7 @@ Orders & Billings
 Tax information
 Tax information
 Tax, 1099, W-8
-November 10, 2026
+Updated today
 Table of contents
 To help you navigate your responsibilities, we have created this basic guide on how taxes work for our traders with payouts.
 ​
@@ -28,7 +28,6 @@ W-8 Form is being automatically provided by our third-party processors for payou
 For detailed information also we recommend visiting our payout processors.
 WorkMarket
 Riseworks
-AeroPay (USA only)
 Disclaimer: E8 Markets does not provide legal or tax advice. We recommend consulting with a qualified tax professional regarding your specific situation. All customers are responsible for filling out their tax forms based on their jurisdiction.
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

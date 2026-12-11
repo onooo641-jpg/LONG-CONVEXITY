@@ -23,7 +23,7 @@ Home
 › FAQ
 › Trading rules
 › Prohibited trading strategies
-Applies to: CFD and Futures Updated 30 Nov 2026 · 2 min read
+Applies to: CFD and Futures Updated 10 Dec 2026 · 2 min read
 Prohibited trading strategies
 Short answer
 Trade the way you would on a live account. Any strategy that exploits the simulated environment, platform errors or our risk rules is prohibited. Breaking these rules can lead to profits being removed, payouts being denied or your account being closed.
@@ -52,8 +52,6 @@ High-frequency trading and arbitrage bots
 Reverse arbitrage, latency arbitrage and hedge arbitrage
 Trade emulators
 Tick scalping (trades closed in under 2 minutes): the profit from these trades is removed, but the account is not breached
-Gambling rule
-On funded accounts, using more than 80% of your margin on open trades is an 80% margin breach. The account stays open; the profit made on those trades can be removed at the payout review, and profit from later trades that follow the rules counts as usual. This rule does not apply during the evaluation.
 Futures rules
 Automated trading
 Fully automated systems, AI and bots are not allowed on any account.
@@ -67,7 +65,7 @@ Not allowed. You can't hold opposing positions in the same or closely related in
 Microscalping
 Scalping is allowed. Microscalping is restricted: less than 50% of your total profit may come from trades held for under 10 seconds . If more of your profit comes from these trades, that profit is forfeited. This applies in both the evaluation and funded phases.
 Martingale (Futures only)
-Not allowed on Futures accounts. You can't increase position sizes after losses to try to win back what you lost. This rule applies to Futures only, not to CFD accounts: on CFD accounts martingale is not a prohibited strategy, but the 80% margin rule still applies.
+Not allowed on Futures accounts. You can't increase position sizes after losses to try to win back what you lost. This rule applies to Futures only, not to CFD accounts: on CFD accounts martingale is not a prohibited strategy.
 Order placement and market conduct
 Placing multiple limit orders at the same price to manipulate fills is not allowed.
 Exploiting isolated fills in gapped or illiquid markets is not allowed.
@@ -116,6 +114,6 @@ Privacy
 Refund
 Cookie settings
 ©2026 All Rights Reserved - Blue Guardian
-We value your privacy
+Blue Guardian Futures on PropFirm Compare We value your privacy
 We use cookies to run the site, analyse traffic, and support our marketing. You can accept all, reject non-essential cookies, or choose which categories to allow.
 Manage preferences Reject all Accept all

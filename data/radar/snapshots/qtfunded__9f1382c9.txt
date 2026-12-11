@@ -1,0 +1,161 @@
+FAQs and plan rules · QT Funded
+Skip to content
+QT FUNDED
+Products
+QT One Most popular One step. Pass in a day, paid every 4 days.
+QT Two Two steps. Up to $200K and an 80% split.
+QT Instant No evaluation. Funded from day one, 100% split.
+QT Power New Two steps at the lowest fee. 6% target, 80% split.
+Compare all four plans
+How it works
+Payouts
+Affiliates
+FAQs
+Company
+Get funded
+QT FUNDED
+Products
+QT One
+QT Two
+QT Instant
+QT Power
+Compare all four plans
+How it works
+Payouts
+Affiliates
+FAQs
+Company
+QT Capital
+Support Sign in
+Get funded
+CFDs QT Funded
+Futures Opens January
+Perps QT Perps
+Support
+Sign in
+QT FUNDED
+Products
+QT One Most popular One step. Pass in a day, paid every 4 days.
+QT Two Two steps. Up to $200K and an 80% split.
+QT Instant No evaluation. Funded from day one, 100% split.
+QT Power New Two steps at the lowest fee. 6% target, 80% split.
+Compare all four plans
+How it works
+Payouts
+Affiliates
+FAQs
+Company
+Get funded
+FAQs
+Questions, answered plainly.
+How QT Funded works, and the rule sheet for each plan, in one place.
+General
+QT One rules
+QT Two rules
+All funded accounts
+More help
+General
+How do I get started with QT Funded? Choose the plan and account size that fit how you trade on the plans page , pay the one-time fee, and your account is delivered straight after checkout.
+How quickly can I pass a challenge? With QT One you can pass in just one day, and potentially in just one trade.
+Our other evaluation types have a minimum number of required trading days. These are shown on your dashboard, so you can track your progress and see exactly where you are.
+What rules do you enforce? We want trading at QT Funded to be as clear and transparent as possible. Our risk management system automatically monitors trading activity and informs traders of any rule breaches.
+If a violation occurs, we aim to let you know immediately and will email you to explain what happened and how you can avoid it in the future. If anything isn't clear, you can open a support ticket for clarification.
+The rules for each plan are in the comparison table and in the rule sheets below.
+I've passed. What's next? Once you've completed all the requirements to pass, complete the identity check on your dashboard and keep an eye on your emails.
+Once our team has verified your results, you'll receive a contract to sign. As soon as that's completed, your account is released and you're ready to go.
+The whole process shouldn't take longer than 2 business days, and most clients receive their account within 24 hours.
+How do payouts work? Once your trading cycle is complete and you've met the requirements to withdraw, head to your dashboard and click Request Payout. Enter your preferred crypto wallet details and submit your request. We aim to approve payouts within 1 business day.
+As long as you've met the requirements, you can request a withdrawal every 4 trading days with QT One, while QT Two and QT Instant allow withdrawals once every 14 days.
+QT One rules
+How QT One works QT One is a single evaluation phase with no recurring subscription.
+Purchase your evaluation and begin trading immediately.
+Trade and pass. Reach the 6% profit target while complying with the trading objectives and rules.
+Risk review. Once you pass, your account is reviewed by our Risk Team to make sure it complies with all trading rules.
+Get funded. After a successful review your funded account is issued.
+Evaluation objectives 6% profit target
+Daily drawdown limit of 3%
+Maximum drawdown limit of 6%
+No minimum trading days: you can pass in a single day
+No consistency score requirement
+How the daily drawdown is calculated The daily drawdown is 3% of your starting account balance. It is recalculated at the start of each trading day from the higher of your previous day's closing balance or closing equity.
+So the amount you can lose in a day stays fixed at 3% of the starting account size, but the threshold moves up whenever your previous day's closing balance or equity increases. The threshold is then fixed for the rest of that trading day.
+Previous day's higher of closing balance or equity Daily loss limit Threshold
+$10,000 $300 $9,700
+$11,000 $300 $10,700
+$11,500 $300 $11,200
+Example for a $10,000 account.
+Funded account: the floating loss rule The total floating loss on your funded account must not exceed 1% at any time. It is calculated from the combined unrealised loss across all open positions. Exceeding the limit is a hard breach of your account.
+This rule applies to funded accounts only.
+Payouts on QT One Profit split: 70%
+Trading cycle: 4 trading days
+Minimum trading days: 4
+No consistency score requirement
+Once all payout requirements have been met, you may request a payout after completing each 4-day trading cycle.
+Inactivity rule All QT One accounts are subject to a 7-day inactivity rule. If no trades have been placed, the period starts from the date the account is created. Once trading has started, it is counted from the date of your most recent closed trade.
+If there is no trading activity within the 7-day period, the account is considered inactive, which is a hard breach.
+QT Two rules
+How QT Two works Purchase your evaluation and begin trading immediately.
+Complete Phase 1. Achieve the 8% profit target while complying with the trading objectives and rules.
+Complete Phase 2. Achieve the 5% profit target while continuing to meet all trading rules.
+Risk review. Your account is reviewed by our Risk Team to make sure it complies with all trading rules.
+Get funded. After a successful review your funded account is issued.
+Evaluation objectives Phase 1 profit target: 8%
+Phase 2 profit target: 5%
+Minimum trading days: 4 in each phase
+Daily drawdown limit: 4%
+Maximum drawdown limit: 8% (static)
+How the daily drawdown is calculated The daily drawdown is fixed at 4% of your starting account balance and does not increase as your account grows. The daily loss threshold is your previous day's closing balance minus that fixed amount.
+Previous day's closing balance Daily loss limit Threshold
+$10,000 $400 $9,600
+$11,000 $400 $10,600
+$11,500 $400 $11,100
+Example for a $10,000 account.
+Evaluation: the exposure rule Your total risk exposure must not exceed 75% of your daily drawdown limit at any time during the evaluation. High-risk or “all-or-nothing” trading behaviour is strictly prohibited.
+If your total risk exposure reaches or exceeds 75% of your daily drawdown limit, the Risk Team may deny funding or reset your account back to Phase 1.
+Funded account: the floating loss rule Your total floating loss must not exceed 1% of your account balance at any time. It is calculated from the combined unrealised loss across all open positions.
+A first breach is a soft breach. A second breach is a hard breach. This rule applies to funded accounts only.
+Funded account: the stop loss rule Every position opened on a funded account must have a stop loss applied within 60 seconds. Failure to comply is a hard breach of the account. This rule applies to funded accounts only.
+Payouts on QT Two Profit split: 80%
+Trading cycle: 14 days
+Minimum trading days: 4 days at 0.5% profit
+QT Two accounts have a 5% profit cap per cycle. Any additional profit is withdrawn from the account before your next cycle.
+All funded accounts
+Prohibited strategies To keep the trading environment fair, all traders must comply with our Prohibited Strategies Policy. The full rule article is in the help centre , and the governing terms are in our Terms of Service .
+Maximum capital allocation The Maximum Capital Allocation Rule applies across all funded accounts. The full rule article is in the help centre .
+Where are the rules for QT Instant and QT Power? The headline terms for both are on the plans page , and QT Instant is in the comparison table . For anything not covered there, ask support before you buy.
+More help
+The help centre has the full rule articles, and support is open 24/7. Go to the help centre .
+$17,000,000+ paid to traders so far.
+Get funded
+Read the FAQs
+QT FUNDED
+All accounts use simulated capital.
+Trustpilot Discord YouTube Instagram X
+Products
+QT One
+QT Two
+QT Instant
+QT Power
+Compare all plans
+Trade
+How it works
+Payouts
+FAQs
+Affiliates
+Company
+About
+QT Capital
+Careers
+Help
+Support centre
+Sign in
+Terms of Service
+Privacy Policy
+QT Funded is a trading evaluation platform. QT Funded does not provide financial advice or act as a broker. All trading involves risk and you should only trade with funds you can afford to lose. The information on this website is for general informational purposes only and should not be considered as financial advice.
+Jurisdictional Notice. qtfunded.com does not offer or solicit its services in jurisdictions where such activities would be unlawful. Our virtual proprietary trading programs are not available to residents of Cyprus, Iran, North Korea, Sudan, Syria, Russia, or any other jurisdiction where the offering would be contrary to local laws or regulations. While we may onboard clients from the United States, MetaQuotes-based services (e.g., MT5) are not available to U.S. residents. U.S. clients may use alternative platforms such as TradeLocker.
+General Risk Disclaimer. The content of this website is for general educational purposes only and does not constitute investment advice, a solicitation, or an offer to buy or sell any financial instruments. QTFunded, its affiliates, employees, and contractors do not make any representations regarding the suitability or profitability of any trading strategy or financial instrument. Trading involves significant risk. Individuals are solely responsible for their trading decisions. All content is provided “as is” without warranty of any kind, either express or implied. Quant Tekel shall not be liable for any direct, indirect, or consequential loss arising from the use of this website.
+Proprietary Trading Services. Quant Tekel LLC – 3984 LLC 2025 provides virtual proprietary trading programs through simulated environments. These services are educational in nature and are not intended to provide access to live trading or regulated financial instruments. Participants engage in evaluations designed to assess trading performance under hypothetical market conditions. No real trading occurs, and funds paid to enter an evaluation are considered subscription fees and do not constitute client money or investment deposits. All trading accounts operate within a simulated environment using virtual capital. Participants may qualify for performance-based rewards subject to meeting the applicable programme rules, trading objectives, eligibility requirements and verification procedures. Purchasing or successfully completing an evaluation does not guarantee a reward or payout. Past performance, including simulated trading performance and historical rewards, is not indicative of future results.
+Brokerage Services (Separate Entity). Quant Tekel (Pty) Ltd is a regulated broker authorised by the Financial Sector Conduct Authority (FSP No. 53227) in South Africa. Its address is 1 Edgmere Road, Elfindale, Western Cape, Cape Town, 7945, South Africa.
+Quant Tekel (Pty) Ltd provides brokerage services only to permitted jurisdictions within Africa and Asia via quanttekel.com. QTFunded.com does not offer brokerage, CFD trading, or live market access to clients in any jurisdiction.
+Payment Processing. Customer payments for qtfunded.com services are processed by QT Treasury Limited (Company Number: HE 487624), a company registered in the Republic of Cyprus, as part of group treasury operations. QT Treasury Limited performs internal treasury functions for the Quant Tekel corporate group and does not provide regulated financial or trading services. All QTFunded services are provided by Quant Tekel SVG (St. Vincent and the Grenadines), an offshore entity. Customers contract with Quant Tekel SVG, not QT Treasury Limited. Registered Office: QT Treasury Limited, Savva Kouti, 10, Ineia, 8704, Paphos, Cyprus
+© 2026 QT Funded. All rights reserved. All accounts use simulated capital.

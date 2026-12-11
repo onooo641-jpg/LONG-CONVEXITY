@@ -7,7 +7,7 @@ Payouts
 Everything about Payouts (When, How, How fast..)
 Everything about Payouts (When, How, How fast..)
 What are the payout methods? How fast can you receive them? This is the article
-Updated this week
+Updated today
 Table of contents
 When?
 Payouts can be requested only in the SimFi™ Performance stage. Generally, there is no fixed schedule, no unnecessary waiting , with our programs, you can request daily or anytime, as long as all on-demand requirements, such as Best day, are fulfilled.
@@ -20,7 +20,6 @@ WorkMarket - this option provides fast bank transfers to your account.
 ​
 Rise - With Rise, you have the quickest and most flexible solution for onboarding and making global payments in either cash or cryptocurrency, all accessible from a single platform.
 ​
-Aeoropay - A direct bank-to-bank payout option connecting to 12,000+ U.S. banks, with same-day-or-faster settlement. Available only for U.S. clients. This process might seem easier for some clients, as the whole process is done within our E8X Dashboard and you do not need to register anywhere else.
 To receive the payout, you need to be allowed to onboard by WorkMarket or Riseworks
 ​ WorkMarket supported countries
 ​ Rise unsupported countries and unsupported States or Territories in the USA
@@ -60,11 +59,6 @@ Please ensure the email address registered with us matches the one used on your 
 ​
 How to change email with Rise
 How to change email with Workmarket
-Aeropay process:
-During your first payout request with Aeropay, you will have to complete phone verification and link your bank account.
-After that, you need to complete the W-8/W-9 tax Form (the button for that will appear within the specific account dashboard on which you request a payout).
-Once all of those steps are completed, we will process your approval and send the payment to your bank account.
-If you have already received a payout from us using this payment method, you can skip these steps and simply wait for the payment to arrive in your bank account.
 The length of time it takes to receive money from the Rise / Workmarket account depends on the payment method you choose. Crypto payments through Rise will be faster than Wire Transfer from Workmarket, for example.
 Do I need to leave Buffer in the account when requesting a payout?
 Since the payout amount you are requesting is being deducted from the Performance account, in certain situations and products, it is crucial to leave a buffer; otherwise, your Dynamic/EOD/Static drawdowns might be negatively affected.

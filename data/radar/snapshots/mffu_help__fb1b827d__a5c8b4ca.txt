@@ -7,7 +7,7 @@ Live Accounts
 Understanding Live Funded Account at MyFunded Futures
 Understanding Live Funded Account at MyFunded Futures
 Path to Live Funding
-August 24, 2026
+Updated yesterday
 Table of contents
 Upon completing your evaluation, you will be transitioned to a Sim Funded Account. After demonstrating consistent profitability, a Risk Manager will reach out, inviting you to trade on a Live Funded Account.
 What is the Difference Between a Sim Funded Account and a Live Funded Account?
@@ -39,14 +39,16 @@ Unfortunately, rejecting the move to a Live Funded Account is not possible.
 What happens to active Sim Funded Accounts when moving to a Live Funded Account?
 When you transition to a Live Funded Account, your active Sim Funded Account(s) will be placed in a dormant state.
 ​
+What happens if my Live application is not approved?
+If your Live application is not approved by our partner FCM, your Reserves or Live allocation will be paid out in accordance with the applicable plan rules and payout policies. Dormant accounts are closed and refunded where applicable, and any remaining profits are forfeited. Further Sim Funded trading, Evaluation purchases, and resets will not be available.
 Will multiple Sim Funded Accounts be merged into a single Live Funded Account?
 Yes, your Sim Funded Accounts will be merged into one Live Funded Account. If you recently passed an evaluation, your Sim Funded Account will be put in a dormant state. Alternatively, you have the option to request a refund for the evaluation fee.
 ​
 Related Articles
 Legacy Pro Plan Sim-Funded and Live Account Highlights
-Comprehensive FAQ - Live Accounts at MyFunded Futures
 Understanding Rapid Live
 Builder Plan 50k - A Comprehensive Guide
 Flex Plan - $50,000 / A Comprehensive Guide
+Comprehensive Look into Redesigned Pro Plan
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

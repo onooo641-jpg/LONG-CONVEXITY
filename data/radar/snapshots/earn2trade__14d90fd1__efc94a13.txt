@@ -10,7 +10,7 @@ How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 Maximum standard and micro futures contract limits by account size ($25K–$400K) for TCP, Gauntlet Mini™, and Earn2Trade Access.
 Written by Orianna F.
-Updated this week
+Updated over a week ago
 Table of contents
 These limits apply to Trader Career Path® , The Gauntlet Mini™ , and Earn2Trade Access ($25K–$150K) evaluation, LiveSim®, and Live accounts, according to account size.
 Account size
@@ -41,9 +41,9 @@ What is the Progression Ladder on the Trader Career Path®?
 What Assets Can I Trade?
 What Are Access Evaluation Rules?
 Related Articles
-What is the Cost of your Packages?
 What is the Fee Structure on the Live or LiveSim® Accounts?
 How Does "End of Day Drawdown" Work?
+Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 What is the Progression Ladder on the Trader Career Path®?
 Can I Take a Break from My Evaluation or Funded Trading Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

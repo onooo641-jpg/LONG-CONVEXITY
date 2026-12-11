@@ -7,7 +7,7 @@ Get Started
 Is verification required?
 Is verification required?
 KYC and AML policies
-Updated this week
+Updated today
 Table of contents
 Is verification required?
 Verification (KYC) confirms that you are a real person, that your identity document is valid, and that you use only one E8X profile . E8 Markets is required to comply with applicable financial regulations, including laws designed to prevent money laundering and terrorist financing.
@@ -38,10 +38,6 @@ After passing the SimFi™ Challenge
 Our team manually rechecks your verification details within 24 hours before your Performance account is ready.
 Required in some cases
 Manual check by our team
-Aeropay option (USA only)
-Receiving payout with Aeropay
-Only for Aeropay
-Phone verification
 We always recommend finishing standard verification with Veriff first to have full access to all parts of our service
 Standard verification (Veriff)
 Verification is done through our KYC partner, Veriff. It is automated and usually takes only a few minutes. You can start it in your Dashboard.
@@ -65,8 +61,8 @@ To make sure your documents have not expired, we may ask for a secondary verific
 Extra
 How do I know that my main verification with Veriff is done?
 Verification is complete when you see a green check mark and the text "Your verification is complete".
-Phone verification:
-Phone verification is not required at this moment, and if you do not have it, it won't limit you in any way. Only in the case that you are from the USA, and you want to utilize the Aero pay option at checkout, you need to verify your phone.
+Phone verification
+Phone verification is not required at this moment, and if you do not have it, it won't
 ESPA:
 ​
 To access our services, all users are required to review and sign the new Educational Simulation Participant Agreement (ESPA). The ESPA replaces the previous E8 Trader Agreement and reflects our updated terms for participation in E8’s educational simulation environment. To sign ESPA, you need to access it with a password code that is automatically sent to your email.

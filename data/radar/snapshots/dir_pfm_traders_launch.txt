@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Tr
 Traders Launch
-3445
+3461
 CEO
 Max Thomas
 Country
@@ -67,7 +67,7 @@ Years in Operation
 4
 Tr
 Traders Launch
-3445
+3461
 United States
 Set as Favorite
 CEO
@@ -279,6 +279,20 @@ On 60% and 80% it's $1K / $2K / $4K a day, depending on size
 Price: one-time fee. 25K from $90, 50K from $180, 100K from $360
 Sep 30, 2026
 TL LIMITED
+Frequently Asked Questions (FAQ)
+What is Traders Launch?
+Traders Launch is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. Traders Launch currently lists 27 evaluations on PropFirmMatch.
+When was Traders Launch founded and where is it based?
+Traders Launch was founded in 2022 and is based in United States.
+What can I trade with Traders Launch?
+Traders Launch lets traders trade Energy, Futures, Forex, Indices, Metals futures on Hyperprop, Quantower, TradingView, Volumetrica Trading. Futures accounts limit position size by the number of contracts rather than by leverage, so check the contract limit for your account size.
+What is the official Traders Launch website?
+The official Traders Launch website is http://traderslaunch.com/ . Buy challenges only from the official site, and check the address before you enter payment details, to avoid look-alike sites.
+How do I get started with Traders Launch?
+Pick one of the Traders Launch evaluations by account size, pass it without breaching the drawdown, then move to a funded account and request payouts under the firm's rules. Some futures firms bill evaluations monthly or charge an activation fee once you pass, so check the full Traders Launch cost on the Challenges tab.
+Is Traders Launch legit?
+Traders Launch is a real prop firm listed on PropFirmMatch, operating since 2022 and based in United States. Traders rate it 4.8 from 75 reviews. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
+Help Center
 Additional Information
 Discover everything you need to know about Traders Launch. This page covers all the essentials in one place, including broker details, available trading platforms, payout structures, payment methods, supported instruments, leverage, commissions, and key firm rules.
 Whether you are evaluating Traders Launch for the first time or comparing it with other top prop firms, you will find accurate, up-to-date information to help you decide if it is the right fit for your trading goals.

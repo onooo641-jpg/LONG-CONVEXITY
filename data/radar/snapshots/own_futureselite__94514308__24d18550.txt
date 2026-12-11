@@ -7,7 +7,7 @@ Instant accounts
 Programme Payments on OLD Instant accounts
 Programme Payments on OLD Instant accounts
 Simulated profit goals, caps and consistency.
-Updated in the last hour
+Updated yesterday
 Table of contents
 Simulated profit goal
 Each Programme Payment cycle has a simulated profit goal: the minimum simulated profit before you can request a payment. You must reach it again every cycle, and simulated profit from scalps doesn't count toward it. Once you reach it, you can request up to 50% of your simulated profit for the cycle, up to the cap.

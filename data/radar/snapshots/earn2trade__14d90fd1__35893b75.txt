@@ -10,7 +10,7 @@ What is the "Maintain Consistency" Rule?
 What is the "Maintain Consistency" Rule?
 Understand Earn2Trade's Maintain Consistency rule (no single trading day above 30% on TCP/GM or 40% on Access of total profits).
 Written by Francis
-Updated this week
+Updated over a week ago
 Table of contents
 The Maintain Consistency rule applies to the Trader Career Path® evaluation, the Gauntlet Mini™ evaluation, and the Access evaluation, with different thresholds depending on the program:
 Trader Career Path® & Gauntlet Mini™: No single trading day can exceed 30% of your total profits over the course of the evaluation.
@@ -40,7 +40,7 @@ What Are Access Evaluation Rules?
 What Happens When I Complete My Evaluation?
 Are there any Restrictions on when I can Trade in my Evaluation Account?
 Related Articles
-What is the Fee Structure on the Live or LiveSim® Accounts?
+How is My Daily Loss Calculated?
 What is the Withdrawal Policy for the Trader Career Path®/Gauntlet Mini™?
 What Are the Evaluation Rules?
 What Happens When I Complete My Evaluation?

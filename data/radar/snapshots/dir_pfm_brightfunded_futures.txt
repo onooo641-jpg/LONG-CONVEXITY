@@ -98,19 +98,19 @@ total reviews
 Br
 BrightFunded Futures
 0.0 0
-C****
-40% OFF
+1****
+30% OFF
 Br
 BrightFunded Futures
 Less than 10 reviews
-40% off all accounts
-CODE C**** Copied to clipboard
+30% off + free account at payout - all accounts
+CODE 1**** Copied to clipboard
 Br
 BrightFunded Futures
 Less than 10 reviews
-40% OFF
-40% off all accounts
-CODE C**** Copied to clipboard
+30% OFF
+30% off + free account at payout - all accounts
+CODE 1**** Copied to clipboard
 Overview Challenges 8 Reviews 0 Offers 1 Announcements 1 Payouts New Discussions 0
 BrightFunded Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries Firm Overview
@@ -191,21 +191,21 @@ Missing the requirement is a hard breach.
 Accounts
 Up to 5 SIM Funded at once, unlimited evaluations
 Challenges
-BrightFunded Futures - BrightCore - 1 Step 150K $276.00
+BrightFunded Futures - BrightCore - 1 Step 150K $322.00
 $460.00
-BrightFunded Futures - BrightCore - 1 Step 100K $204.00
+BrightFunded Futures - BrightCore - 1 Step 100K $238.00
 $340.00
-BrightFunded Futures - BrightCore - 1 Step 50K $114.00
+BrightFunded Futures - BrightCore - 1 Step 50K $133.00
 $190.00
-BrightFunded Futures - BrightCore - 1 Step 25K $78.00
+BrightFunded Futures - BrightCore - 1 Step 25K $91.00
 $130.00
-BrightFunded Futures - BrightPlus - 1 Step 150K $228.00
+BrightFunded Futures - BrightPlus - 1 Step 150K $266.00
 $380.00
-BrightFunded Futures - BrightPlus - 1 Step 100K $168.00
+BrightFunded Futures - BrightPlus - 1 Step 100K $196.00
 $280.00
-BrightFunded Futures - BrightPlus - 1 Step 50K $99.00
+BrightFunded Futures - BrightPlus - 1 Step 50K $115.50
 $165.00
-BrightFunded Futures - BrightPlus - 1 Step 25K $72.00
+BrightFunded Futures - BrightPlus - 1 Step 25K $84.00
 $120.00
 Payout Policy
 BrightPlus
@@ -303,6 +303,20 @@ Available on ALL Futures Evaluations.
 Use Code: MATCH
 Oct 28, 2026
 GET 50% OFF
+Frequently Asked Questions (FAQ)
+What is BrightFunded Futures?
+BrightFunded Futures is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. BrightFunded Futures currently lists 8 evaluations on PropFirmMatch.
+When was BrightFunded Futures founded and where is it based?
+BrightFunded Futures was founded in 2026 and is based in United States.
+What can I trade with BrightFunded Futures?
+BrightFunded Futures lets traders trade Agricultural Products, Energy, Futures, Forex, Indices, Metals, Stocks futures on NinjaTrader, TradingView, Tradovate. Futures accounts limit position size by the number of contracts rather than by leverage, so check the contract limit for your account size.
+What is the official BrightFunded Futures website?
+The official BrightFunded Futures website is https://brightfunded.com/futures . Buy challenges only from the official site, and check the address before you enter payment details, to avoid look-alike sites.
+How do I get started with BrightFunded Futures?
+Pick one of the BrightFunded Futures evaluations by account size, pass it without breaching the drawdown, then move to a funded account and request payouts under the firm's rules. Some futures firms bill evaluations monthly or charge an activation fee once you pass, so check the full BrightFunded Futures cost on the Challenges tab.
+Is BrightFunded Futures legit?
+BrightFunded Futures is a real prop firm listed on PropFirmMatch, operating since 2026 and based in United States. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
+Help Center
 Additional Information
 Discover everything you need to know about BrightFunded Futures. This page covers all the essentials in one place, including broker details, available trading platforms, payout structures, payment methods, supported instruments, leverage, commissions, and key firm rules.
 Whether you are evaluating BrightFunded Futures for the first time or comparing it with other top prop firms, you will find accurate, up-to-date information to help you decide if it is the right fit for your trading goals.

@@ -85,6 +85,102 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 11, 2026
+Marcus P***
+$700
+16 Mins
+25k Trail Rithmic
+Alabaster, USA
+Dec 11, 2026
+Lucky O***
+$2,650
+15 Mins
+Live Account
+Bowie, USA
+Dec 11, 2026
+Jiamin Z***
+$1,500
+59 Mins
+Live Account
+San Diego, USA
+Dec 11, 2026
+Jeffrey S***
+$3,000
+2 Hours
+150k Straight to Sim Funded EOD Rithmic
+Palm Beach Gardens, USA
+Dec 11, 2026
+Jean-pierre V***
+$1,000
+2 Hours
+25k Trail Rithmic
+Vitry sur Seine, France
+Dec 11, 2026
+Muhammad M***
+$2,000
+2 Hours
+50k Trail ArcTrader
+Stretford, United Kingdom
+Dec 11, 2026
+Martin Z***
+$750
+3 Hours
+25k Trail Rithmic
+Ponikla, Czech Republic
+Dec 10, 2026
+Abdul K***
+$1,000
+17 Hours
+25k Static Rithmic
+Mississauga, Canada
+Dec 10, 2026
+Abdul K***
+$1,000
+17 Hours
+25k Static Rithmic
+Mississauga, Canada
+Dec 10, 2026
+Abdul K***
+$1,000
+17 Hours
+25k Static Rithmic
+Mississauga, Canada
+Dec 10, 2026
+Abdul K***
+$1,000
+17 Hours
+25k Static Rithmic
+Mississauga, Canada
+Dec 10, 2026
+Ioan T***
+$3,000
+18 Hours
+100k Static Rithmic
+Iasi, Romania
+Dec 10, 2026
+Ioan T***
+$3,000
+18 Hours
+100k Static Rithmic
+Iasi, Romania
+Dec 10, 2026
+Ryan L***
+$1,950
+1 Hours
+50k Trail ArcTrader
+Seattle, USA
+Dec 10, 2026
+Hieu N***
+$800
+9 Mins
+25k Trail ArcTrader
+Iowa City, USA
+Dec 10, 2026
+Avneesh S***
+$1,000
+20 Mins
+25k Trail ArcTrader
+sacramento, USA
 Dec 9, 2026
 Tejaswi Y***
 $2,000
@@ -98,143 +194,47 @@ $800
 25k Static Rithmic
 Wichita Falls, USA
 Dec 9, 2026
-FONGCHIH H***
+Ahmad M***
 $600
-11 Mins
-50k Trail Rithmic
-Jericho, USA
-Dec 9, 2026
-Erik C***
-$800
-23 Mins
-25k Static Rithmic
-Wichita Falls, USA
-Dec 9, 2026
-Jay M***
-$2,000
-10 Mins
-50k Trail Rithmic
-BELMONT, USA
-Dec 9, 2026
-Jay M***
-$1,950
-1 Hours
-50k Trail Rithmic
-BELMONT, USA
-Dec 9, 2026
-Jay M***
-$2,000
-1 Hours
-50k Trail Rithmic
-BELMONT, USA
-Dec 9, 2026
-Minh B***
-$1,000
-2 Hours
-25k Trail ArcTrader
-Brampton, Canada
-Dec 8, 2026
-Serigne K***
-$800
-24 Mins
-50k Static ArcTrader
-Bronx, USA
-Dec 8, 2026
-Vincent Z***
-$1,500
-21 Mins
-Live Account
-Bayside, USA
-Dec 8, 2026
-Daniel W***
-$3,500
-31 Mins
-150k Static Rithmic
-Castle Hill, Australia
-Dec 8, 2026
-Daniel W***
-$3,500
-32 Mins
-150k Static Rithmic
-Castle Hill, Australia
-Dec 8, 2026
-Hyeonwoo K***
-$500
-1 Hours
-Live Account
-Yonginsi, South Korea
-Dec 8, 2026
-Camilo A***
-$500
-1 Hours
-Live Account
-las vegas, USA
-Dec 8, 2026
-Bonaventura P***
-$950
-2 Hours
-25k Trail Rithmic
-Castelldefels, Spain
-Dec 8, 2026
-Luis U***
-$3,500
-1 Days
-150k Trail Rithmic
-Zaragoza, Spain
-Dec 8, 2026
-Luis U***
-$3,500
-1 Days
-150k Trail Rithmic
-Zaragoza, Spain
-Dec 8, 2026
-Valentin C***
-$2,000
-2 Hours
-50k Trail Rithmic
-saint hilaire cottes, France
-Dec 7, 2026
-Adad P***
-$1,000
-6 Mins
-25k Trail Rithmic
-Huntersville, USA
-Dec 7, 2026
-Chiyao Y***
-$2,000
 19 Hours
-50k Trail Rithmic
-San Jose, USA
-Dec 7, 2026
-Chiyao Y***
-$2,000
+25k Trail Rithmic
+Stone Mountain, USA
+Dec 9, 2026
+Ahmad M***
+$600
 19 Hours
-50k Trail Rithmic
-San Jose, USA
-Dec 7, 2026
-Douglas S***
-$2,000
-3 Mins
-50k Trail Rithmic
-TIPP CITY, USA
-Dec 7, 2026
-Douglas S***
-$2,000
-3 Mins
-50k Trail Rithmic
-TIPP CITY, USA
-Dec 7, 2026
-Douglas S***
-$2,000
-4 Mins
-50k Trail Rithmic
-TIPP CITY, USA
-Dec 7, 2026
-Jiamin Z***
-$2,000
-0 Mins
-Live Account
-San Diego, USA
+25k Trail Rithmic
+Stone Mountain, USA
+Dec 9, 2026
+Ahmad M***
+$600
+19 Hours
+25k Trail Rithmic
+Stone Mountain, USA
+Dec 9, 2026
+Ahmad M***
+$600
+19 Hours
+25k Trail Rithmic
+Stone Mountain, USA
+Dec 9, 2026
+Ahmad M***
+$600
+19 Hours
+25k Trail Rithmic
+Stone Mountain, USA
+Dec 9, 2026
+Ahmad M***
+$600
+19 Hours
+25k Trail Rithmic
+Stone Mountain, USA
+Dec 9, 2026
+Ahmad M***
+$600
+19 Hours
+25k Trail Rithmic
+Stone Mountain, USA
 1
 2
 3

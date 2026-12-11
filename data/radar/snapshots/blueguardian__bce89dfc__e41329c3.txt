@@ -23,7 +23,7 @@ Home
 › FAQ
 › CFD plans
 › 1 Step Standard rules
-Applies to: CFD Updated 23 Nov 2026 · 3 min read
+Applies to: CFD Updated 10 Dec 2026 · 3 min read
 1 Step Standard rules
 Short answer
 1 Step Standard is a one-phase CFD evaluation. Reach 9% profit over at least 3 trading days, staying within a 4% daily loss and a 6% trailing drawdown. Once funded, you need 3 profitable trading days in every payout cycle, and you can request a payout every 14 days (or every 7 days with the add-on), with an 85% profit split (90% with the add-on).
@@ -79,7 +79,6 @@ Overnight and weekends: allowed.
 Expert Advisors: allowed, if they're your own setup. VPNs and VPS are allowed, but not to get around copy trading, group trading or signal rules.
 Copy trading: only between accounts you legally own, including between your own evaluation and funded accounts.
 Stop losses: not mandatory, but you're responsible for staying within the rules.
-Gambling rule: using more than 80% of your margin on open trades counts as "all or nothing" gambling. It can lead to payout rejection, profit removal or account termination.
 Still need help?
 Our support team and AI assistant are online 24/7.
 Contact us
@@ -124,6 +123,6 @@ Privacy
 Refund
 Cookie settings
 ©2026 All Rights Reserved - Blue Guardian
-We value your privacy
+Blue Guardian Futures on PropFirm Compare We value your privacy
 We use cookies to run the site, analyse traffic, and support our marketing. You can accept all, reject non-essential cookies, or choose which categories to allow.
 Manage preferences Reject all Accept all

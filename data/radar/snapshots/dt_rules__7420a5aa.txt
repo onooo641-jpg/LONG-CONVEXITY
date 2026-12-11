@@ -59,7 +59,7 @@ S2F Account
 S2F Daily Loss Limit
 Dollar Cost Averaging (DCA)
 Glossary
-Dashboard Stats and Account Chart
+Spark Pro Account
 On this page
 Account statuses
 "Only Admins Can Place Trades"

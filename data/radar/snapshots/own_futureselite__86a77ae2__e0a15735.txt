@@ -7,7 +7,7 @@ Prime accounts
 Prime drawdown and Daily Loss Limit
 Prime drawdown and Daily Loss Limit
 The End of Day Max Loss Limit and the soft-breach Daily Loss Limit.
-Updated in the last hour
+Updated yesterday
 Table of contents
 End of Day Max Loss Limit
 Maximum decline permitted in your simulated account balance: $1,000 (25K), $2,000 (50K), $3,000 (100K) or $4,500 (150K). It is checked on your end-of-day balance. On a 50K Prime it starts at $48,000.

@@ -7,7 +7,7 @@ Identity and compliance
 Logging in to your trading platform
 Logging in to your trading platform
 How to use your access credentials on the third-party platform for your account: Tradovate, NinjaTrader, Deepchart or ATAS.
-Updated in the last hour
+Updated yesterday
 Table of contents
 Tradovate and NinjaTrader
 In your dashboard, open the account and click Credentials.

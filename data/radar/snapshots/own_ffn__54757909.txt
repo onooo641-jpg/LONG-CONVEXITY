@@ -1,7 +1,7 @@
 Verified Prop Firm Payouts | Funded Futures Network
 Futures
 Perps New 24/7 · 134 Markets
-70% OFF Nexus Accounts + MAX BOGO
+70% OFF Nexus Accounts
 Rules
 FAQ's
 Blog
@@ -21,12 +21,12 @@ Every completed trader payout, straight from our payout ledger. Names are masked
 Accounts
 300,000+
 Total payouts
-2,922
+2,927
 Total paid
-$5,415,607
-Live ledger Updated Dec 9, 2026 Identities masked
+$5,420,516
+Live ledger Updated Dec 10, 2026 Identities masked
 Total paid over time
-Dec 26 $5,415,607 paid to date
+Dec 26 $5,420,516 paid to date
 Payout history
 Trader
 Paid date
@@ -34,6 +34,36 @@ Method
 Requested
 Paid
 Receipt
+F••••• I•••••
+10 Dec 2026
+Rise
+Requested $1,763
+$1,763
+View receipt
+A••••• W•••••
+10 Dec 2026
+Rise
+Requested $675
+$675
+View receipt
+M••••• M•••••
+10 Dec 2026
+Rise
+Requested $800
+$800
+View receipt
+R•••• M•••••
+10 Dec 2026
+Rise
+Requested $524
+$524
+View receipt
+F••••• I•••••
+10 Dec 2026
+Rise
+Requested $1,147
+$1,147
+View receipt
 G••• F••••
 9 Dec 2026
 ACH/Wire
@@ -64,36 +94,6 @@ Rise
 Requested $2,700
 $2,700
 View receipt
-A••••• S•••••
-9 Dec 2026
-Rise
-Requested $675
-$675
-View receipt
-Y••••• C•••
-9 Dec 2026
-Rise
-Requested $2,025
-$2,025
-View receipt
-G••••• D•••••
-9 Dec 2026
-Rise
-Requested $1,350
-$1,350
-View receipt
-M••••• D•••••
-9 Dec 2026
-Rise
-Requested $1,924
-$1,924
-View receipt
-G••••• M•••••
-7 Dec 2026
-ACH/Wire
-Requested $900
-$900
-Completed
 Newer
 Page 1 of 293
 Older

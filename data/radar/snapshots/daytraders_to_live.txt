@@ -25,24 +25,26 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Live & S2L Program Moving from Pro or S2F to Live Moving from Pro or S2F to Live
 How Pro and S2F traders may be invited to live and how payouts are handled when they are.
-October 22, 2026
+Updated today
 Copy for LLM
-Traders with Pro Accounts or S2F accounts may be invited to a live account at the firm's discretion. There's no fixed milestone: performance, consistency and rule-following are reviewed continuously, and about 1% of simulated funded traders are currently moved to live.
+Traders with Pro Accounts or S2F accounts may be invited to a live account at the firm's discretion. There's no fixed milestone: performance, consistency and rule-following are reviewed continuously, and about 1% of all traders are currently moved to live.
 Your live account
 A Risk Manager sets your live account's parameters with you, including the starting balance. Invited accounts most likely use an EOD or static drawdown. If you're in a restricted country, the Risk Manager will discuss your options.
 Payouts when you're called to live
-If you're called to live when you request a payout, all payout requests you submit that day are added together. For example, five $2,000 requests count as $10,000.
-$10,000 or more: half is paid to your Payout Method and half becomes your live account's max drawdown.
-Less than $10,000: take 100% of the payout plus free S2L evaluations (usually matched 1:1 in size, up to 5 Core or 3 Edge/Ultra), or put $1,000–$10,000 toward live as your max drawdown and receive the rest.
-Scaling is discussed with the Risk Team.
+If you're called to live when you request a payout, all payout requests you submit that day are added together. You then choose one of two options in your Dashboard:
+Cash and live: whole accounts are paid to your Payout Method, largest first, up to half of the day's total. The rest goes to your live account. An account's payout is never split in two, so if you request from only one account, all of it goes to live.
+All to live: the full total goes to your live account.
+Example: with three $3,500 requests, one is paid in cash ($3,500) and two go to live ($7,000).
+The amount that goes to live becomes your live account's max drawdown. Your live account's balance is shown at twice that amount. Scaling is discussed with the Risk Team.
+Accounts purchased before Dec 11, 2026: if every account in that day's requests was purchased before Dec 11, 2026 and the day's total is less than $10,000, the earlier terms apply. You receive 100% of the payout plus free S2L evaluations (usually matched 1:1 in size, up to 5 Core or 3 Edge/Ultra).
 Your other accounts
 Once you're live, your simulated accounts are closed. Excess simulated balances are generally forfeited, but they may be used as performance rewards in live, subject to the Risk Team's discretion. If you are not comfortable with this, do not build large excess simulated balances.
 Any Pro accounts that have not received a payout and are in good standing will be refunded along with their respective evaluations.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Static Payouts
-EOD Payouts
-S2F Payouts
+Trail Pro Account
+Static Pro Account
+EOD Pro Account
 How to Request a Payout
 Payout Rules for All Accounts
 On this page

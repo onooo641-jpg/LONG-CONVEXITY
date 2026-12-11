@@ -7,7 +7,7 @@ Payouts, fees and billing
 Reset prices
 Reset prices
 What a reset does and what it costs.
-Updated in the last hour
+Updated yesterday
 Table of contents
 A reset restores the starting virtual balance, trading-day count, drawdown and consistency settings, and the other original parameters of the eligible simulated account. You can reset in the Evaluation and after a breach, and resume trading immediately. Resets are available at the prices shown for each plan. Elite Accounts can be reset up to 5 times. Elite accounts created before 23 July 2026 cannot be reset.
 Evaluation reset

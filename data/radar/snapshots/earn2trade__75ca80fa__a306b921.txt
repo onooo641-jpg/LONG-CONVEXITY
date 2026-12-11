@@ -32,14 +32,21 @@ TL;DR: A trailing drawdown caps how much a funded or evaluation account can lose
 Drawdown is the maximum amount an evaluation or funded trading account can lose before the account fails. There are different types of drawdowns. An intraday trailing drawdown, for example, is a dynamic risk-management rule that moves up as your account reaches new highs during the trading session. A static drawdown, on the other hand, keeps your maximum allowable loss fixed at a certain level and never moves. A trailing end-of-day (EOD) drawdown updates based on your closing balance.
 The drawdown is among the most important rules determining whether one can keep trading or their attempt ends. In fact, Earn2Trade internal data from more than 15,000 failed accounts shows that the drawdown and daily loss limit together account for over 90% of recorded failures.
 However, drawdown is just one of a number of rules that prop firms have in place, and understanding how they work and how to stay compliant is critical for one’s funded trading performance. This guide covers everything you need to know about drawdown, daily loss limits, consistency, and other common rules across the prop trading industry.
+Table of Contents Show Hide What is drawdown in trading?
+The three types of prop firm drawdown Intraday trailing drawdown
+End-of-day trailing drawdown
+Static drawdown
+The daily loss limit: an equally crucial rule
+The consistency rule: demonstrating sustainable performance At Earn2Trade
+Other rules that can end an evaluation
+Why most traders fail: Insights from Earn2Trade internal data
+How to trade within the rules
+How drawdown works at Earn2Trade
+Frequently asked questions
 What is drawdown in trading?
 In trading, drawdown describes a decline in equity, account balance, or asset price from a previous high to a subsequent low. It measures the drop from peak to trough in dollars or as a percentage. For example, if an account rises to $26,000* and later falls to $24,800*, the drawdown from the peak is $1,200. When measured in percentages, a 20% drawdown would require a 25% gain to recover.
 Drawdown doesn’t always reflect a realized loss but can also measure temporary capital erosion. It is an important risk-assessment metric that can estimate the aggressiveness of a trading strategy, and an invaluable trading psychology tool, since severe drawdowns can put a trader’s discipline to the test.
 Prop trading firms use drawdowns in a very specific way. The drawdown in prop trading defines the maximum loss threshold you must stay above to keep an evaluation or funded trading account active. While many firms enforce strict max drawdown limits, the exact calculation depends on the program. Furthermore, two accounts with the same advertised balance can have very different practical risk limits because their drawdown rules work differently. What they have in common, though, is that violating these limits often results in immediate account termination.
-No Daily Loss Limit
-Trade Futures With No Daily Loss Limit
-$0 activation fee · EOD trailing drawdown · 90% LiveSim® profit split
-Explore Access
 The three types of prop firm drawdown
 The most common prop firm drawdown types are intraday trailing, end-of-day trailing, and fixed/static. There is no universally best choice, as each offers different room for losses before you violate the rule.
 Drawdown type How the floor moves When it updates
@@ -132,34 +139,35 @@ How Funded Trading Accounts Work
 Viktor Tachev
 ·
 Nov 19, 2026
-The Trader Career Path ® – How to Build Your Career as a Trader
-Viktor Tachev
+Faster LiveSim® Access: Start Trading as Soon as You Pass
+Alisa Ambrukova
 ·
-Sep 15, 2023
+Mar 4, 2026
 Join the Discussion Cancel reply
 Share your thoughts. Your email stays private.
 Comment *
 Name *
 Email *
-Save my name, email, and website in this browser for the next time I comment
+Save my name and email in this browser for the next time I comment.
 Leave empty
 Post Comment
 Funded Trader Guide
 Are Prop Firms Legit?
 What Is a Prop Firm? A Beginner’s Guide
 How Funded Trading Accounts Work
-The Trader Career Path ® – How to Build Your Career as…
-Retail Trading vs. Prop Trading Accounts – Advantages and Disadvantages
+Faster LiveSim® Access: Start Trading as Soon as You Pass
+When Your Trading Strategy Stops Working: Methods for Adapting Inside a Funded…
 Categories
 Announcements
 Economy & Finance
 Fun Facts
 Funded Trader Guide
+Futures Trading
 People
 Reviews
+Technical Analysis
 Trader Survival Guides
 Trading Psychology
-Uncategorized
 Recent Posts
 Are Prop Firms Legit?
 Introducing Access: A New Way to Get Funded With Earn2Trade

@@ -7,7 +7,7 @@ Payouts, fees and billing
 Commissions, exchange fees and market data
 Commissions, exchange fees and market data
 Per-symbol fees and data options.
-Updated in the last hour
+Updated yesterday
 Table of contents
 All fees are per round turn: a $0.04 regulatory fee plus the exchange fee.
 For simulated accounts, the table lists the rates per round turn. No order is placed on an exchange on your behalf.

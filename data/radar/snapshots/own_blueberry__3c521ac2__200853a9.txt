@@ -32,7 +32,6 @@ Definition : You must generate a Net Realized Profit of at least $200 on that sp
 ❌ Not Counted: You have a losing day of -$500 . (Losing days do not count).
 This rule applies across ALL account sizes ($50k, $100k, and $150k) and stages (Evaluation & Funded).
 Related Articles
-How is the payout cycle structured?
 Detailed Parameters of our Challenges
 Ascent Account Specs: Rules & Targets
 What is the Consistency Rule?

@@ -7,7 +7,7 @@ Trading rules
 Scalping rules
 Scalping rules
 When a trade counts as a scalp and what happens.
-Updated in the last hour
+Updated yesterday
 Table of contents
 A scalp is a trade held 10 seconds or less, or making a net profit of $20 or less per contract ($2 on micro contracts). Scalping is never a breach.
 Accounts
@@ -25,6 +25,7 @@ Elite Account: scalping is never a breach. Simulated profit from scalps increase
 New Instant: simulated profit from scalps doesn't count toward the profit target for a Programme Payment.
 Related Articles
 How FuturesElite works
+Maximum Daily Profit and the move to Live
 Credits and pack rules
 Instant rules at a glance
 Express Live: Rules and FAQs

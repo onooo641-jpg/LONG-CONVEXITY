@@ -7,7 +7,7 @@ Payouts, fees and billing
 Inactivity rules
 Inactivity rules
 How long an account can go without a trade.
-Updated in the last hour
+Updated yesterday
 Account
 Rule
 Standard accounts

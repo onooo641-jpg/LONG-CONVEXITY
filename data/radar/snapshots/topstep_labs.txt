@@ -25,7 +25,7 @@ Getting Started
 Topstep Labs
 Topstep Labs
 Real experiments. Limited drops. Built with the community.
-Updated in the last 15 minutes
+Updated today
 Table of contents
 The Basics
 Topstep is always innovating — and Topstep Labs is where that shows up first. You've probably had ideas a prop firm should try. An account structure that made sense. A feature that could help. A program you wished existed. Labs is where those ideas get tested for real.
@@ -186,7 +186,7 @@ Phase 2: Express Funded Account® (XFA)
 Parameter
 Value
 Path
-Standard
+Standard (5 winning days of $1,000+)
 Payout Cap
 $25,000
 Max Loss Limit
@@ -1410,7 +1410,7 @@ Why does my Best Trading Combine XFA start at $0?
 The $0 starting balance means any profit above $0 is available for a Payout. There is no buffer to build before you can request a Payout! However, the minimum Payout amount you can request is $125.
 How do Payouts work on the Best Trading Combine?
 Payouts start once you pass the Trading Combine and activate your Express Funded Account (XFA). You cannot request a Payout from the Trading Combine.
-In your XFA, request a Payout any time your profit is $125 or more. There is no daily limit, no per-Payout cap, and no profit buffer. An 80/20 spilt applies, so you keep 80% of every Payout.
+In your XFA, request a Payout any time your profit is $125 or more. There is no daily limit, no per-Payout cap, and no profit buffer. An 80/20 split applies, so you keep 80% of every Payout.
 Example: your $10K XFA shows $400 in profit. You can request any amount from $125 to $400.
 Is there a limit on how many Payouts I can take?
 No limit on the number of Payouts. Total Payouts on each account are capped at $50,000. The account closes once it reaches the cap. Your other accounts are not affected.

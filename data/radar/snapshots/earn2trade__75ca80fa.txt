@@ -32,6 +32,17 @@ TL;DR: A funded futures trading account lets you pass a rules-based evaluation a
 A funded trading account lets you trade a firm’s capital or virtual account balance* after passing an evaluation. The process is simple – you pay for the evaluation, trade within set rules (e.g., profit targets, drawdown limits, etc.), and if you pass, you can withdraw a share of profits. However, the truth is that most traders don’t pass. And it is the rules, not the market, that end most attempts.
 That last point is especially important when you’re looking at funded trading accounts for the first time, since firms tend to put the headline balance front and center: $25,000*, $50,000*, $100,000* and beyond. Or that you can collect as much as 80% or 90% of the profits you make. While these numbers look like the product, they aren’t.
 What you are actually buying is access to a set of trading conditions. You need to understand those conditions before you worry about an account’s size or how much money you can potentially make.
+Table of Contents Show Hide Everything you should know about funded trading accounts What is a funded trading account?
+How funded trading accounts work, step by step
+The rules that decide whether you pass or fail
+How prop trading firms make money
+The main types of evaluations in funded trading programs
+How it works at Earn2Trade: Stages, rules and payouts Approved trading times
+Contract limits
+Payouts and costs
+Why most traders don’t pass
+Who are funded trading accounts actually for?
+FAQ
 Everything you should know about funded trading accounts
 Earn2Trade Program (2026) Pricing Daily Loss Limit Activation Fee Funded Profit Split
 Access ($25k–$150k*) One-time payment (60 days) None (EOD drawdown only) $0 90% on LiveSim®
@@ -90,10 +101,6 @@ Intraday trailing drawdown The loss threshold can move with account performance 
 Static/fixed drawdown The minimum balance remains locked in. Easier to calculate, but the starting cushion may be smaller.
 Scaling contract limits Increases your contract limits in stages as your account balance* grows. The maximum number of contracts shown for your account size may not be available from the start – it can increase gradually as your account balance grows.
 There is no universally “best” structure here. A trader who dislikes recurring fees may prefer a one-time evaluation, and someone who trades cautiously may prefer a drawdown model they can calculate easily. Another trader may care more about how quickly profits become eligible for withdrawal. So the important comparison happens after you pass the evaluation phase.
-No Daily Loss Limit
-Trade Futures With No Daily Loss Limit
-$0 activation fee · EOD trailing drawdown · 90% LiveSim® profit split
-Explore Access
 How it works at Earn2Trade: Stages, rules and payouts
 At Earn2Trade, a trader’s journey has three distinct stages, starting with the evaluation, where you trade a virtual account balance* using real market data. After passing, you can receive a LiveSim® funded trading account, which remains simulated but uses real-time market data and allows eligible profits to be withdrawn. The third option is a Live funded trading account, where you trade with real capital through a brokerage arrangement.
 Trader Career Path® and Gauntlet Mini™ use monthly subscriptions and have no fixed evaluation deadline. Access requires a one-time payment for a 60-calendar-day evaluation. Each paid reset starts a fresh 60-day period. Access has no daily loss limit during the evaluation or on LiveSim®, and there is no Access activation fee.
@@ -144,38 +151,39 @@ Prop Firm Drawdown Rules Explained
 Viktor Tachev
 ·
 Nov 24, 2026
-The Trader Career Path ® – How to Build Your Career as a Trader
+Faster LiveSim® Access: Start Trading as Soon as You Pass
+Alisa Ambrukova
+·
+Mar 4, 2026
+When Your Trading Strategy Stops Working: Methods for Adapting Inside a Funded Program
 Viktor Tachev
 ·
-Sep 15, 2023
-Retail Trading vs. Prop Trading Accounts – Advantages and Disadvantages
-Kiril Nikolaev
-·
-Jun 25, 2021
+Jan 20, 2026
 Join the Discussion Cancel reply
 Share your thoughts. Your email stays private.
 Comment *
 Name *
 Email *
-Save my name, email, and website in this browser for the next time I comment
+Save my name and email in this browser for the next time I comment.
 Leave empty
 Post Comment
 Funded Trader Guide
 Are Prop Firms Legit?
 What Is a Prop Firm? A Beginner’s Guide
 Prop Firm Drawdown Rules Explained
-The Trader Career Path ® – How to Build Your Career as…
-Retail Trading vs. Prop Trading Accounts – Advantages and Disadvantages
+Faster LiveSim® Access: Start Trading as Soon as You Pass
+When Your Trading Strategy Stops Working: Methods for Adapting Inside a Funded…
 Categories
 Announcements
 Economy & Finance
 Fun Facts
 Funded Trader Guide
+Futures Trading
 People
 Reviews
+Technical Analysis
 Trader Survival Guides
 Trading Psychology
-Uncategorized
 Recent Posts
 Are Prop Firms Legit?
 Introducing Access: A New Way to Get Funded With Earn2Trade

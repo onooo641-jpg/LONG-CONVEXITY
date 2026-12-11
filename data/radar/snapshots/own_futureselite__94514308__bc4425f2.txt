@@ -7,7 +7,7 @@ Instant accounts
 Instant reset prices
 Instant reset prices
 Reset prices and the 2 reset limit.
-Updated in the last hour
+Updated yesterday
 A paid reset restores the Instant account’s starting virtual balance. Each account can be reset at most twice. The table shows the charge for each account size and Daily Loss Limit option.
 Size
 Reset price
