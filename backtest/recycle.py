@@ -215,6 +215,9 @@ class XFARules:
     activity_window_days: int = 30
     #: Minimum days between two payouts on one funded account (TTP Futures Prime: "a reward every 7 days"). None = off.
     payout_every_days: float | None = None
+    #: PAYDELAY (2026-12-11): the trader requests a payout only once the account has stayed eligible this many days (models
+    #: checking eligibility late). 0 = request at the first eligible close (default, unchanged behaviour).
+    payout_delay_days: float = 0.0
     #: No evaluation: every account bought starts funded (Tradeify Lightning).
     instant_funded: bool = False
     #: Payout needs this much fresh profit since the last payout: (first, later).
@@ -304,6 +307,8 @@ class _Account:
     #: Whole-history consistency (``consistency_lifetime``): best day since creation and gross paid out so far.
     life_best: float = 0.0
     paid_total: float = 0.0
+    #: First close at which a payout was allowed and not yet taken (``payout_delay_days``).
+    eligible_since: object = None
 
     def floor(self, limit: float, locks_at: float | None, lock_level: float = 0.0,
               static: bool = False) -> float:
@@ -643,6 +648,14 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             return min(account.balance * rules.payout_share, cap_now, room)
         if eligible and (_amount() < rules.payout_min or _amount() <= 0):
             eligible = False
+        if rules.payout_delay_days > 0:
+            if not eligible:
+                account.eligible_since = None
+            else:
+                if account.eligible_since is None:
+                    account.eligible_since = exit_ts
+                if (exit_ts - account.eligible_since).total_seconds() < rules.payout_delay_days * 86400:
+                    eligible = False
         if eligible:
             amount = _amount()
             # The balance falls; the high-water mark the limit trails does not.
@@ -652,6 +665,7 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             account.days_traded, account.best_day = 0, 0.0
             account.after_payout = account.balance
             account.last_payout_ts = exit_ts
+            account.eligible_since = None
             account.paid_total += amount
             if rules.payout_locks_mll:
                 account.paid_out = True
