@@ -1,0 +1,12 @@
+LIVERISK: Z $1,300 in evaluation and funded, ONE LucidFlex 50K, live-account risk L; $/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+       L                SEARCH              VALIDATE               HOLDOUT  worst cash  live moves (on-time)
+     600  $   1,325 ($ 2,402)  $   2,883 ($ 2,084)  $   5,929 ($ 1,842)       2,402  0 / 1 / 1
+     900  $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   6,414 ($ 1,842)       2,402  0 / 1 / 1
+   1,100  $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,577 ($ 1,842)       2,402  0 / 1 / 1
+   1,300  $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402  0 / 1 / 1
+
+  L = $1,300 reproduces ZLEVERS R1300: YES
+  best VALIDATE: L $900: $1,325 / $2,981 / $6,414
+
+VERDICT LIVERISK: ADOPT live risk $900

@@ -16,3 +16,10 @@ reproduce $1,325 / $2,981 / $5,794, cash $2,402, else void.
 
 **Decision rule.** Pick the L with the best VALIDATE. Adopt it only if it is not $1,300, its SEARCH ≥ current SEARCH and
 its HOLDOUT ≥ current HOLDOUT. Re-run once; output must be identical.
+
+## Addendum A (2026-12-11, after the run): the printed ADOPT is not a real pass
+The script printed "ADOPT live risk $900", but: (1) $900, $1,100 and $1,300 tie exactly in VALIDATE ($2,981); the rule did
+not say how to break a tie and `max()` took the first in the list ($900). (2) The whole HOLDOUT difference comes from ONE
+live account (1 move to live in 2024–26, 0 in 2016–20). (3) The effect is not monotonic ($1,100 is below $1,300, $900 above).
+Recorded as **NO EVIDENCE: keep $1,300** (the plan is unchanged). Revisit with the real live account when it happens
+(~once in 3 years per account).
