@@ -2217,3 +2217,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **2026-12-10 22:25 check-in:** no new prop data. The forward_822 cron for 10 Dec (22:41 UTC) has not run yet.
   There has been no rule-page run since 9 Dec. FILLBAR is settled. No new work since 20:25; waiting on Jx to buy next
   week.
+
+- **2026-12-11 00:25 check-in:** no new prop data. The forward_822 cron for 10 Dec (22:41 UTC) has not started yet
+  (GitHub delay, as on 9 Dec). It will be dispatched by hand at 02:25 if it is still missing. There has been no
+  rule-page run since 9 Dec. FILLBAR is settled. Waiting on Jx to buy next week.
