@@ -1,0 +1,4 @@
+ZPORT parity from 2016-01-01: generator 2744 orders, bar-by-bar 2744 orders
+  same time and prices: 2744; same time, different prices: 0; generator only: 0; bar-by-bar only: 0
+
+VERDICT ZPORT parity: IDENTICAL
