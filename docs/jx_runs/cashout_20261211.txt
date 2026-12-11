@@ -1,0 +1,10 @@
+CASHOUT: Z $1,300, ONE LucidFlex 50K, at the 5th payout: live vs cash-out $900 net; $/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+  cell                    SEARCH              VALIDATE               HOLDOUT  worst cash  events (on-time)
+  LIVE      $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402  0 / 1 / 1
+  CASH14    $   1,325 ($ 2,402)  $   2,582 ($ 2,084)  $   5,562 ($ 1,842)       2,402  0 / 1 / 1
+  CASH0     $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,953 ($ 1,842)       2,402  0 / 1 / 1
+
+  LIVE reproduces ZLEVERS R1300: YES
+
+VERDICT CASHOUT: go live (as modelled)
