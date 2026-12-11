@@ -1,11 +1,11 @@
-# tag: prop_directory_my
-# #861 directory sweep: futures prop firms open to Malaysia that allow bots (to find firms missing from docs/radar/prop_firms.csv)
-https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia/challenges/allow-ea-trading
-https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia/assets
-https://propfirmmatch.com/futures/prop-firm-lists/restricted-countries/malaysia
-https://propfirmmatch.com/futures/prop-firms
-https://saveonpropfirms.com/futures-prop-firms
-https://damnpropfirms.com/prop-firms-for-malaysia/
-https://fundedtrading.com/best-futures-prop-firms/
-https://app.tradersforge.net/prop-firms/best-for-ninjatrader
-https://trackytrade.com/prop-firms
+# tag: nt_crosstrade_cost
+# CROSSTRADE cost lever (2026-12-11): CrossTrade tiers/annual price; NinjaTrader licence needed for automated strategies on a prop (CQG) connection; Lucid NinjaTrader licence wording
+https://crosstrade.io/pricing
+https://crosstrade.io/
+https://docs.crosstrade.io/
+https://ninjatrader.com/pricing/
+https://ninjatrader.com/pricing/ninjatrader-platform/
+https://ninjatrader.com/futures/blogs/prop-firm-trading-with-ninjatrader/
+https://support.ninjatrader.com/s/article/Do-I-need-a-license-key-to-trade-a-prop-firm-account
+https://support.lucidtrading.com/en/articles/11404614-lucid-trading-supported-platforms
+https://support.lucidtrading.com/en/?q=ninjatrader
