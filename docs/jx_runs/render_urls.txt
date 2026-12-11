@@ -1,10 +1,10 @@
-https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia/challenges/allow-ea-trading: 200, text 5723, links 101
-https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia/assets: 200, text 2847, links 93
-https://propfirmmatch.com/futures/prop-firm-lists/restricted-countries/malaysia: 200, text 3144, links 77
-https://propfirmmatch.com/futures/prop-firms: error: TimeoutError, text 0, links 0
-https://saveonpropfirms.com/futures-prop-firms: 404, text 2241, links 26
-https://damnpropfirms.com/prop-firms-for-malaysia/: 200, text 21907, links 203
-https://fundedtrading.com/best-futures-prop-firms/: 200, text 35175, links 66
-https://app.tradersforge.net/prop-firms/best-for-ninjatrader: 200, text 12538, links 43
-https://trackytrade.com/prop-firms: 200, text 8239, links 23
-wrote render_prop_directory_my.json.gz: 9 pages
+https://crosstrade.io/pricing: 200, text 8112, links 63
+https://crosstrade.io/: 200, text 32592, links 69
+https://docs.crosstrade.io/: 200, text 1121, links 40
+https://ninjatrader.com/pricing/: 200, text 10613, links 95
+https://ninjatrader.com/pricing/ninjatrader-platform/: 404, text 5383, links 89
+https://ninjatrader.com/futures/blogs/prop-firm-trading-with-ninjatrader/: 404, text 5383, links 89
+https://support.ninjatrader.com/s/article/Do-I-need-a-license-key-to-trade-a-prop-firm-account: 404, text 916, links 9
+https://support.lucidtrading.com/en/articles/11404614-lucid-trading-supported-platforms: 200, text 1084, links 11
+https://support.lucidtrading.com/en/?q=ninjatrader: 200, text 451, links 6
+wrote render_nt_crosstrade_cost.json.gz: 9 pages
