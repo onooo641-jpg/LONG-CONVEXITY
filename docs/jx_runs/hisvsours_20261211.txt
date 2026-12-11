@@ -1,0 +1,13 @@
+HISVSOURS: Z, ONE 50K account, $/yr after FX and platform fee (Topstep API $174 / CrossTrade $588), worse of on-time / 1 min late; 2010-15 = information
+
+  cell    firm       risk      EARLY     SEARCH   VALIDATE    HOLDOUT  worst cash
+  HIS     Topstep     900          0       -107        278      1,046       4,828
+  TS1300  Topstep   1,300          0       -273        115      2,197       5,424
+  LU900   Lucid       900          0         77        167      3,854       3,927
+  OURS    Lucid     1,300          0      1,325      2,981      5,794       2,402
+
+  OURS-HIS                        +0     +1,433     +2,703     +4,747
+  risk effect TS1300-HIS          +0       -166       -164     +1,150
+  firm effect LU900-HIS           +0       +185       -111     +2,808
+
+  OURS reproduces ZLEVERS R1300: YES

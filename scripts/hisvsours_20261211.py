@@ -15,7 +15,12 @@ P877, C875, M = FF.P877, FF.C875, FF.M
 _DEFAULT_BARS = C875._bars
 M.WIN["EARLY"] = ("2010-06-07", "2016-01-01")
 WINS = ("EARLY", "SEARCH", "VALIDATE", "HOLDOUT")
+import sys
+
 CELLS = {"HIS": ("Topstep", 900), "TS1300": ("Topstep", 1300), "LU900": ("Lucid", 900), "OURS": ("Lucid", 1300)}
+if "--his500" in sys.argv:   # addendum A: his forward log's ~$500 risk, 2016-26 windows only
+    CELLS = {"HIS500": ("Topstep", 500)}
+    WINS = ("SEARCH", "VALIDATE", "HOLDOUT")
 _B: dict = {}
 
 
@@ -34,7 +39,8 @@ def job(args):
 
 
 def main() -> int:
-    specs = [(r, lt, a) for r in (900, 1300) for lt in (False, True) for a in (False, True)]
+    risks = sorted({r for _, r in CELLS.values()})
+    specs = [(r, lt, a) for r in risks for lt in (False, True) for a in (False, True) if a is False or "EARLY" in WINS]
     with mp.get_context("fork").Pool(4) as pool:
         _B.update(pool.map(build, specs, chunksize=1))
     jobs = [(c, lt, w) for c in CELLS for lt in (False, True) for w in WINS]
@@ -47,6 +53,8 @@ def main() -> int:
     print(f"  {'cell':<8}{'firm':<9}{'risk':>6}" + "".join(f"{w:>11}" for w in WINS) + f"{'worst cash':>12}")
     for c, (firm, risk) in CELLS.items():
         print(f"  {c:<8}{firm:<9}{risk:>6,}" + "".join(f"{V[(c, w)]:>11,.0f}" for w in WINS) + f"{cash[c]:>12,.0f}")
+    if "OURS" not in CELLS:
+        return 0
     print(f"\n  {'OURS-HIS':<23}" + "".join(f"{V[('OURS', w)] - V[('HIS', w)]:>+11,.0f}" for w in WINS))
     print(f"  {'risk effect TS1300-HIS':<23}" + "".join(f"{V[('TS1300', w)] - V[('HIS', w)]:>+11,.0f}" for w in WINS))
     print(f"  {'firm effect LU900-HIS':<23}" + "".join(f"{V[('LU900', w)] - V[('HIS', w)]:>+11,.0f}" for w in WINS))

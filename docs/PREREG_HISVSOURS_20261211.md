@@ -18,3 +18,10 @@ already-fixed setups. Re-run once; the output must be identical.
 
 **Report.** The four cells, OURS − HIS per window, and the split of the gap into the risk effect (TS1300 − HIS) and the
 firm effect (LU900 − HIS).
+
+## Addendum A (2026-12-11, after run 1, before any $500 figure was seen)
+- The EARLY (2010–15) column printed 0 for every cell: the window is not wired through `FF.price` (it sets
+  `PF.DAYS` to the 2016+ default). EARLY is information only and is dropped from the report. The 2016–26 columns
+  are unaffected, and OURS reproduces ZLEVERS R1300.
+- Added at Jx's request: cell HIS500 = Z $500 at Topstep. His forward log trades about $500 risk; his launcher uses
+  $900. Same method; run as `--his500`.
