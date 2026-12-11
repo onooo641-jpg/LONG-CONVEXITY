@@ -271,6 +271,28 @@ REGISTER["LucidFlex 50K (friend's strategy)"] = {
     "fees_price_reset_activation": ("risk", LUCID + "11404620", "Modelled at $80.50 / $80 (Jx's checkout; may be promo)."),
 }
 
+# LucidPro 50K, the friend's strategy (Z), one account (PROLUCID, 2026-12-11). Pages: support.lucidtrading.com articles
+# 12890029 evaluation, 12890069 funded, 12890092 payouts, 12890109 consistency, 12890122 DLL, 12890136 drawdown,
+# 16226068 customization, 16558826 live structure ("applies to Flex, Pro, and Direct"), 11404728 other activities (news).
+REGISTER["LucidPro 50K (friend's strategy)"] = {
+    **REGISTER["LucidFlex 50K (friend's strategy)"],
+    "fees_price_reset_activation": ("risk", LUCID + "16226068", "$126 DLL-on (Jx's checkout screenshot 2026-12-10, may be a "
+                                    "coupon price); reset price not shown: assumed = $126; $180 list as sensitivity. No "
+                                    "activation fee (12890029)."),
+    "eval_target_drawdown": ("modelled", LUCID + "12890029", "$3,000 target, $2,000 EOD (12890136), 40 micros, no time limit."),
+    "eval_consistency_min_days_time_limit": ("modelled", LUCID + "12890109", "No evaluation consistency ('applies only during "
+                                             "the funded account stage'); can pass in one day."),
+    "daily_loss_limit": ("modelled", LUCID + "12890122", "DLL ON $1,200 soft: per-trade cap. Funded DLL becomes 60% of peak "
+                         "EOD profit above $52,100 (only larger): the fixed $1,200 cap is conservative."),
+    "funded_drawdown_lock": ("modelled", LUCID + "12890136", "EOD $2,000, locks at $50,100 once above $52,100."),
+    "payout_rules": ("modelled", LUCID + "12890092", "Per cycle: profit >= $500, best day <= 40% of cycle profit, payout only "
+                     "above $52,100 buffer, min $500, max $2,000 first then $2,500, 90%. Payout 5 -> live (16558826)."),
+    "scaling_plan_contract_caps": ("modelled", LUCID + "12890069", "No scaling plan: 40 micros from day one."),
+    "move_to_live_or_callup": ("modelled", LUCID + "16558826", "Same live structure as Flex ('applies to Flex, Pro, and "
+                               "Direct'); repeat-blow cooldown risk as Flex (Q16)."),
+    "news_rules": ("ok", LUCID + "11404728", "'Allowed on Flex, Pro and Direct'."),
+}
+
 
 # Finotive Futures 1-Step 50K, Jx's own streams (#860). Source: help centre rendered 2026-12-02
 # (data/public/prop6_render.json.gz) and finotivefutures.com plan table.
