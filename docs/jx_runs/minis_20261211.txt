@@ -1,0 +1,13 @@
+MINIS: Z $1,300, ONE LucidFlex 50K; A all MNQ ($1.00 rt) vs B NQ minis ($3.50 rt) + MNQ remainder;
+$/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+  contracts/trade (on-time book): median 38, mean 56.0, share >= 10: 95%
+
+  cell                 SEARCH              VALIDATE               HOLDOUT  worst cash  cost/trade (on-time)
+  A      $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402  $86.77 / $35.31 / $25.93
+  B      $   1,379 ($ 2,242)  $   2,849 ($ 2,084)  $   5,936 ($ 1,842)       2,242  $32.90 / $15.22 / $11.90
+
+  A reproduces ZLEVERS R1300: YES
+  B - A: SEARCH $+54 (+4.1%)  VALIDATE $-132 (-4.4%)  HOLDOUT $+143 (+2.5%)
+
+VERDICT MINIS: keep micros
