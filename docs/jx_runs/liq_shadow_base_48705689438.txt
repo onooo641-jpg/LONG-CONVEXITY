@@ -1,0 +1,10 @@
+base: v2 start, head 68848138
+base: loaded 58707 cached positions
+base: recalibrated 938 cached positions
+base: positions ready: 58707 users, 16485 with debt
+base: reopened 301 recorded unhealthy episodes
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 68849029, head 68849012'}
+base: head 68850045 cycles 34 debtors 16493 cand 312 last_cycle 19937 ms rpc ok/err 433/54
+base: head 68851575 cycles 70 debtors 16501 cand 301 last_cycle 19962 ms rpc ok/err 776/80
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': "invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block ran
+base: head 68853134 cycles 110 debtors 16504 cand 282 last_cycle 10733 ms rpc ok/err 1119/104
