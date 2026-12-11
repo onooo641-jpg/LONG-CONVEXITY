@@ -1,0 +1,4 @@
+HISVSOURS: Z, ONE 50K account, $/yr after FX and platform fee (Topstep API $174 / CrossTrade $588), worse of on-time / 1 min late; 2010-15 = information
+
+  cell    firm       risk     SEARCH   VALIDATE    HOLDOUT  worst cash
+  HIS500  Topstep     500       -826       -409        415       4,230
