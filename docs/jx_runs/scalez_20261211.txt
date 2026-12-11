@@ -1,0 +1,10 @@
+SCALEZ: Z $1,300 on n LucidFlex 50K accounts (copies), $/yr after FX and one CrossTrade, worse of on-time / 1 min late; cash = worst need 2016-26
+
+   n     SEARCH   VALIDATE    HOLDOUT  worst cash  HOLDOUT/cash  + per acct
+   1      1,325      2,981      5,794       2,402          2.4x      +5,794
+   2      3,239      6,550     12,176       4,805          2.5x      +6,382
+   3      5,152     10,119     18,557       7,208          2.6x      +6,382
+   4      7,065     13,688     24,939       9,610          2.6x      +6,382
+   5      8,979     17,257     31,321      12,012          2.6x      +6,382
+
+  n=1 reproduces ZLEVERS R1300: YES
