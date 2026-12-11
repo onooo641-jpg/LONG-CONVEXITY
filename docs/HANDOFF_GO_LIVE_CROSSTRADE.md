@@ -374,8 +374,16 @@ results comparable with the backtest.
 3. Raise `BRIDGE_ACCOUNT_PROFIT` to the profit shown on Lucid's dashboard, at least when it first passes +$1,000 and
    +$2,000. Lucid's funded ladder is 20 micros below +$1,000, 30 below +$2,000, then 40. Without this setting the bot
    would stay at 20 for the life of the account.
+4. Set `BRIDGE_PAYOUT_ALERT=lucidflex` (only on the funded account, never on the evaluation). At each day's close the bot
+   reads the balance and checks the payout rules below. When a payout is allowed, your phone gets a priority alert
+   "PAYOUT ALLOWED" with the amount (needs `BRIDGE_NTFY_TOPIC`, see Phone alerts). **Request it the same evening,
+   before the next session.** Waiting costs real money: in the backtest a 3-day delay cost $1,911/yr in 2024–26 and
+   every delay cut 2016–20 (PAYDELAY). The bot notices the payout itself the next morning (the balance drops between
+   sessions) and restarts the count. Its state is in `data/payout_<account>.json`; delete that file only when the
+   account changes.
 
-**Payouts (request by hand, after the bot is done for the day).** Request one only when **all** of these are true:
+**Payouts (request by hand, after the bot is done for the day; the payout alert above checks these for you).** Request
+one only when **all** of these are true:
 1. **First payout only:** the account has closed a day at or above +$2,100 at least once. This locks the loss limit
    at +$100; the model waits for the lock before taking money out.
 2. **At least 5 days with ≥ $150 profit each since the last payout.**

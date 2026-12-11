@@ -187,6 +187,8 @@ class Config:
     #: 40), which one session's realised P&L cannot see. BRIDGE_ACCOUNT_PROFIT = the profit the firm's dashboard shows
     #: at the last close; only the scaling ceiling reads it (never the target or loss checks).
     account_profit: float = 0.0
+    #: Payout alert (bridge/payout.py): "lucidflex" on a FUNDED LucidFlex account, None = off (evaluation).
+    payout_alert: str | None = None
     #: FOMC calendar JSON (fetch job ufomc) for the news blackout (bridge/news.py). None = off.
     news_file: str | None = None
     #: Blackout window around each event, minutes. Topstep: 5 before / 1 after (FOMC). Finotive funded: 2 / 2 on every
@@ -289,6 +291,7 @@ class Config:
             market=market,
             hedge_registry=_env("BRIDGE_HEDGE_REGISTRY", None),
             account_profit=_env("BRIDGE_ACCOUNT_PROFIT", 0.0, float),
+            payout_alert=_env("BRIDGE_PAYOUT_ALERT", None) or None,
             news_file=_env("BRIDGE_NEWS_FILE", None),
             news_before_min=int(_env("BRIDGE_NEWS_BEFORE_MIN", "5")),
             news_after_min=int(_env("BRIDGE_NEWS_AFTER_MIN", "1")),

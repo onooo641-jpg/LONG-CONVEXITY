@@ -1,0 +1,13 @@
+PAYDELAY: Z $1,300, ONE LucidFlex 50K, payout requested N days after first eligible; $/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+  delay                    SEARCH              VALIDATE               HOLDOUT  worst cash  HOLDOUT cost
+   0 days   $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402             0
+   1 days   $   1,162 ($ 2,402)  $   1,365 ($ 2,693)  $   5,589 ($ 1,842)       2,693           205
+   3 days   $     806 ($ 2,402)  $   1,476 ($ 2,286)  $   3,882 ($ 1,842)       2,402         1,911
+   7 days   $     542 ($ 2,883)  $   1,628 ($ 3,008)  $   5,511 ($ 1,697)       3,008           283
+  14 days   $     114 ($ 2,883)  $   1,076 ($ 3,008)  $   3,788 ($ 2,164)       3,008         2,006
+
+  delay 0 reproduces ZLEVERS R1300: YES
+  HOLDOUT cost: 3 days $1,911/yr, 7 days $283/yr; first delay costing >= 10%: 3
+
+VERDICT PAYDELAY: BUILD the payout alert

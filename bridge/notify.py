@@ -40,6 +40,8 @@ EVENTS = {
     "open_orders_unproven": (4, "open orders not proven empty"),
     "order_late": (4, "order sent 45+ s after its bar closed: check the PC's clock, feed and load"),
     "inactivity_warning": (4, "account idle for 18+ days: place one small trade by hand (Lucid deletes at 30)"),
+    "payout_allowed": (5, "PAYOUT ALLOWED: request it on Lucid before the next session"),
+    "payout_seen": (3, "payout seen on the account"),
 }
 
 

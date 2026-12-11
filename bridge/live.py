@@ -530,11 +530,59 @@ class LiveEngine:
         log.warning("position closed outside the bot; cancelled %d leftover exit order(s)", len(exits))
         return True
 
+    def _payout_path(self):
+        import pathlib
+        base = self.journal.path.parent if getattr(self.journal, "path", None) else pathlib.Path("data")
+        name = str(self.cfg.account_name or self.cfg.account_id or "account").replace(" ", "_").replace("/", "_")
+        return base / f"payout_{name}.json"
+
+    def _profit(self) -> float:
+        item = (self.broker.account() or {}).get("item") or {}
+        return float(item["netLiquidation"]) - float(self.cfg.account_start)
+
+    def payout_open(self, now: pd.Timestamp) -> None:
+        """Session start: detect a payout taken since the last close (bridge/payout.py). Never breaks trading."""
+        if getattr(self.cfg, "payout_alert", None) != "lucidflex" or getattr(self.cfg, "broker", "") != "crosstrade":
+            return
+        from . import payout as PO
+        try:
+            path = self._payout_path()
+            st = PO.load(path)
+            profit = self._profit()
+            taken = PO.on_open(st, profit, str(now.tz_convert("America/New_York").date()))
+            PO.save(path, st)
+            if taken:
+                self.journal.write("payout_seen", amount=taken, profit=round(profit, 2), payouts=st.payouts)
+        except Exception as exc:  # noqa: BLE001
+            self.journal.write("payout_check_failed", at="open", error=f"{type(exc).__name__}: {exc}")
+
+    def payout_close(self, now: pd.Timestamp) -> None:
+        """Session end, flat: count the day and alert if a payout can be requested."""
+        if getattr(self.cfg, "payout_alert", None) != "lucidflex" or getattr(self.cfg, "broker", "") != "crosstrade":
+            return
+        from . import payout as PO
+        try:
+            path = self._payout_path()
+            st = PO.load(path)
+            profit = self._profit()
+            PO.on_close(st, profit, str(now.tz_convert("America/New_York").date()))
+            PO.save(path, st)
+            amount, why = PO.allowed(st)
+            if amount > 0:
+                self.journal.write("payout_allowed", request_usd=amount, profit=round(profit, 2),
+                                   winning_days=st.winning_days, payouts_so_far=st.payouts,
+                                   how="Lucid dashboard -> request payout after today's close, before the next session")
+            else:
+                self.journal.write("payout_not_yet", profit=round(profit, 2), why=why)
+        except Exception as exc:  # noqa: BLE001
+            self.journal.write("payout_check_failed", at="close", error=f"{type(exc).__name__}: {exc}")
+
     def finish(self, now: pd.Timestamp) -> None:
         self.closed = True
         self.finished_clean = True
         if self.hedge is not None:
             self.hedge.release(self.cfg.market, engine=self.cfg.engine_id)
+        self.payout_close(now)
         self.journal.write("session_done", at=now.isoformat(),
                            et_minute=et_minute(now),
                            nothing_outstanding=not self.outstanding)
@@ -968,6 +1016,7 @@ def main(argv=None) -> int:
                         risk_usd=args.risk, empty_proven=proven,
                         hedge=HedgeRegistry(cfg.hedge_registry) if cfg.hedge_registry else None)
     engine.announce()
+    engine.payout_open(pd.Timestamp.now(tz="UTC"))
     engine.recover(pd.Timestamp.now(tz="UTC"))
     engine.inactivity_check(pd.Timestamp.now(tz="UTC"))
     log.info("%s | %s | contract %s | risk $%.0f/trade | entries until %02d:%02d ET, "
