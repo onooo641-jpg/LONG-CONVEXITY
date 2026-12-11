@@ -5022,3 +5022,5 @@
 {"block_seen": 102798313, "chain": "avalanche", "healed": true, "user": "0x453d6b0bb38b3b1789a80961fa9eb9ac2e00297a", "ver": 2, "wall": 1796946545.3093636}
 {"block_seen": 102801058, "chain": "avalanche", "healed": true, "user": "0x3be3c0530cfaf944a9e004288a654f424c717c88", "ver": 2, "wall": 1796949430.4362519}
 {"block_seen": 102801189, "chain": "avalanche", "healed": true, "user": "0x60c8cd406ea7141b58ab6521fc548863a8d29339", "ver": 2, "wall": 1796949553.9063356}
+{"block_seen": 102801957, "chain": "avalanche", "healed": true, "user": "0x95a3cfb1805984c5003463506aa168aab0ccaa7a", "ver": 2, "wall": 1796950335.3243182}
+{"block_seen": 102802283, "chain": "avalanche", "healed": true, "user": "0x5ef31854bd27c308305e87cbb09af526203c2ba4", "ver": 2, "wall": 1796950679.4137068}
