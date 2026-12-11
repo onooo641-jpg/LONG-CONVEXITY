@@ -11,8 +11,8 @@ NinjaTrader on the same CQG connection, so whatever NinjaTrader licence Lucid ne
 - `scripts/zport_parity.py`: the bar-by-bar rules (mirrored line for line in the C#) give the same orders as Z's
   generator on every day 2016–2026 (`docs/jx_runs/zport_parity.txt`).
 - `scripts/zport_cs_check.py`: the C# file itself, compiled with mono against stand-ins for NinjaTrader's classes
-  (`check/`), fed the 1-minute bars: same 748 orders in 2024–26 as Z + the Python bot's tick rounding and sizing
-  (time, side, contracts, entry, stop, target), none extra (`docs/jx_runs/zport_cs_check.txt`).
+  (`check/`), fed the 1-minute bars: same orders as Z + the Python bot's tick rounding and sizing (time, side, contracts, entry,
+  stop, target), none extra: 748/748 in 2024–26, 2,744/2,744 in 2016–26 (`docs/jx_runs/zport_cs_check*.txt`).
 - Not covered offline: NinjaTrader's own bar time stamps, order handling, restarts. The Sim run below covers those.
 
 **Steps (Jx, on your PC):**

@@ -1,0 +1,3 @@
+ZPORT C# check from 2016-01-01: generator 2744 orders; C# matches 2744, differs/missing 0, C# extra 0
+
+VERDICT ZPORT C#: IDENTICAL (logic; NinjaTrader behaviour still needs the Sim run)
