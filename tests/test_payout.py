@@ -111,3 +111,15 @@ def test_bot_payout_check_is_off_by_default_and_never_raises(tmp_path):
     eng2 = LiveEngine(cfg=_cfg(), broker=object(), journal=j, risk_usd=1300.0)   # no account(): must not raise
     eng2.payout_close(now)
     assert [r["event"] for r in j.read()] == ["payout_check_failed"]
+
+
+def test_bot_reads_account_profit_for_the_scaling_ladder(tmp_path):
+    from bridge.guards import scaling_cap
+    j = Journal(tmp_path / "journal.jsonl")
+    b = _Acct()
+    b.balance = 51450.0                                     # +$1,450: Lucid's ladder allows 30 micros
+    eng = LiveEngine(cfg=_cfg(account_profit=0.0), broker=b, journal=j, risk_usd=1300.0)
+    eng.payout_open(pd.Timestamp("2027-01-04 14:00", tz="UTC"))
+    assert eng.cfg.account_profit == 1450.0
+    assert [r["event"] for r in j.read()] == ["scaling_profit_read"]
+    assert scaling_cap(eng.cfg.account_profit, eng.cfg) == 30 and scaling_cap(0.0, eng.cfg) == 20

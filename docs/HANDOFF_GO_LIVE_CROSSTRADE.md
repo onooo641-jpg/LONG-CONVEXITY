@@ -371,9 +371,10 @@ results comparable with the backtest.
 1. The funded account will probably have its own account name in NinjaTrader (not verified). Set
    `CROSSTRADE_ACCOUNT` to it and run `--roundtrip` on it once, so the bot trusts its empty order book.
 2. Set `BRIDGE_SCALING_PLAN=1` and `BRIDGE_ACCOUNT_PROFIT=0`.
-3. Raise `BRIDGE_ACCOUNT_PROFIT` to the profit shown on Lucid's dashboard, at least when it first passes +$1,000 and
-   +$2,000. Lucid's funded ladder is 20 micros below +$1,000, 30 below +$2,000, then 40. Without this setting the bot
-   would stay at 20 for the life of the account.
+3. Lucid's funded ladder is 20 micros below +$1,000, 30 below +$2,000, then 40. With `BRIDGE_PAYOUT_ALERT=lucidflex`
+   (step 4) the bot reads the profit from the account at each session start and sets the ladder itself (journal
+   `scaling_profit_read`). Without step 4, raise `BRIDGE_ACCOUNT_PROFIT` by hand to the dashboard profit, at least
+   when it first passes +$1,000 and +$2,000, or the bot stays at 20 for the life of the account.
 4. Set `BRIDGE_PAYOUT_ALERT=lucidflex` (only on the funded account, never on the evaluation). At each day's close the bot
    reads the balance and checks the payout rules below. When a payout is allowed, your phone gets a priority alert
    "PAYOUT ALLOWED" with the amount (needs `BRIDGE_NTFY_TOPIC`, see Phone alerts). **Request it the same evening,

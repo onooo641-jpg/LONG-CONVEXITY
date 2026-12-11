@@ -551,6 +551,12 @@ class LiveEngine:
             profit = self._profit()
             taken = PO.on_open(st, profit, str(now.tz_convert("America/New_York").date()))
             PO.save(path, st)
+            if self.cfg.scaling_plan and abs(profit - float(self.cfg.account_profit)) >= 1.0:
+                # The funded ladder (20/30/40 micros) follows the account's profit; read it rather than rely on
+                # BRIDGE_ACCOUNT_PROFIT being raised by hand at +$1,000 and +$2,000.
+                import dataclasses
+                self.journal.write("scaling_profit_read", typed=float(self.cfg.account_profit), read=round(profit, 2))
+                self.cfg = dataclasses.replace(self.cfg, account_profit=round(profit, 2))
             if taken:
                 self.journal.write("payout_seen", amount=taken, profit=round(profit, 2), payouts=st.payouts)
         except Exception as exc:  # noqa: BLE001
