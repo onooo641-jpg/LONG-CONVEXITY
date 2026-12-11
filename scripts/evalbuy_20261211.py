@@ -8,6 +8,8 @@ from __future__ import annotations
 import scripts.lucid_levers_879_20261208 as P879
 import scripts.lucid_live_843_20261201 as L
 import scripts.prop_config_863_robust as PC
+import pandas as pd
+
 from backtest.recycle import Policy
 
 P877, C850, C875, M = P879.P877, P879.C850, P879.C875, P879.M
@@ -23,7 +25,7 @@ def main() -> int:
         dll = P879.set_size(50, "base")
         L.POLICY = Policy.LOCK_FIRST
         rows, _, _ = L.plan([M.capped(M.window(C850.recost(book, "A"), w), dll)], False, True, True)
-        lo, hi = M.WIN[w]
+        lo, hi = (pd.Timestamp(x) for x in M.WIN[w])
         yrs = (hi - lo).days / 365.25
         g = rows.groupby("event")["delta"].agg(["count", "sum"])
         n = sum(int(g.loc[e, "count"]) for e in ("combine_bust", "passed") if e in g.index)
