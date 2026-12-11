@@ -8418,3 +8418,5 @@
 {"block_seen": 68962055, "chain": "base", "healed": true, "user": "0x764581689937387d68c216664d79115f388212c2", "ver": 2, "wall": 1796982792.2707298}
 {"block_seen": 68964601, "chain": "base", "healed": true, "user": "0x19cd2e4d9c6f1d654c2d42d3ab6804b34cd53033", "ver": 2, "wall": 1796983302.1347375}
 {"block_seen": 68964601, "chain": "base", "healed": true, "user": "0x24f87208b7c86c6bd7fa1673d75126e7ef66adb0", "ver": 2, "wall": 1796983302.1349058}
+{"block_seen": 68978725, "chain": "base", "healed": true, "user": "0xce0c6d52308536170e0c42b206b71f92afeb64b4", "ver": 2, "wall": 1796986126.950038}
+{"block_seen": 68978725, "chain": "base", "healed": true, "user": "0xed155991bf720ae0dbc0ba9a842a60d2bc89c7b7", "ver": 2, "wall": 1796986126.9501903}
