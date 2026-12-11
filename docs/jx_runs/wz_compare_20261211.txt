@@ -1,0 +1,5 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+W vs Z, one LucidFlex 50K, $1,300, $/yr after FX and CrossTrade, worse of on-time / 1 min late
+  2016-01-01..2021-01-01: Z $1,325  W $-241 
+  2021-01-01..2024-01-01: Z $2,981  W $6,280 
+  2024-01-01..2026-10-29: Z $5,794  W $4,339 
