@@ -1,0 +1,19 @@
+PROLUCID: Z $1,300, ONE Lucid 50K account, $/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+  cell                         SEARCH              VALIDATE               HOLDOUT  worst cash
+  FLEX $80.50    $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402
+  PRO $126       $   1,347 ($ 5,418)  $   1,409 ($ 3,747)  $   3,630 ($ 2,646)       5,418
+  PRO $180       $     550 ($ 7,740)  $     -81 ($ 6,969)  $   2,350 ($ 3,937)       7,740
+
+  events, on-time entries, HOLDOUT (count, $ sum):
+    FLEX $80.50  combine_bust 53 ($-5,286), funded_bust 22 ($0), passed 22 ($-805), payout 17 ($24,398), xfa_complete 1 ($0)
+    PRO $126     combine_bust 52 ($-8,190), funded_bust 21 ($0), passed 21 ($-1,134), payout 17 ($30,288), xfa_complete 2 ($0)
+    PRO $180     combine_bust 52 ($-11,700), funded_bust 21 ($0), passed 21 ($-1,620), payout 17 ($30,288), xfa_complete 2 ($0)
+
+  Flex baseline reproduces ZLEVERS R1300: YES
+  1 HOLDOUT >= 1.15 x Flex: NO
+  2 VALIDATE >= Flex, SEARCH >= 0.90 x Flex: NO
+  3 cash <= Flex + $500: NO
+  4 Pro@$180 HOLDOUT >= Flex: NO
+
+VERDICT PROLUCID: FAIL (keep Flex)  HOLDOUT Pro/Flex -37%
