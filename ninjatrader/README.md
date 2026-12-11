@@ -1,19 +1,38 @@
-# Running the ES NY session strategy inside NinjaTrader (no CrossTrade)
+# Running strategies inside NinjaTrader (no CrossTrade)
 
-**Why:** with a $500 start, CrossTrade's $49/mo is most of the cash need (#883 addendum C). Run in NinjaTrader itself,
-$500 covers 64% of start months at $900 risk and 40% at $1,300, against 20–25% with CrossTrade.
+**Why:** CrossTrade Pro costs $49/mo ($588/yr; about $470/yr billed yearly, "Pay yearly and save up to 20%",
+crosstrade.io/pricing rendered 2026-12-11, `data/public/render_nt_crosstrade_cost.json.gz`). On one Lucid account that
+is about 10% of Z's modelled income (2024–26: $5,794/yr after CrossTrade → $6,382/yr without). Both routes run inside
+NinjaTrader on the same CQG connection, so whatever NinjaTrader licence Lucid needs is needed either way.
 
-**Status: DRAFT.** `SessionOrbJx.cs` ports `strategies/session_orb.py`. It has not been compiled or run yet.
+## LtfSweepZ.cs: the friend's strategy Z (use this one)
+
+**Status: logic verified offline; not yet run inside NinjaTrader.**
+- `scripts/zport_parity.py`: the bar-by-bar rules (mirrored line for line in the C#) give the same orders as Z's
+  generator on every day 2016–2026 (`docs/jx_runs/zport_parity.txt`).
+- `scripts/zport_cs_check.py`: the C# file itself, compiled with mono against stand-ins for NinjaTrader's classes
+  (`check/`), fed the 1-minute bars: same 748 orders in 2024–26 as Z + the Python bot's tick rounding and sizing
+  (time, side, contracts, entry, stop, target), none extra (`docs/jx_runs/zport_cs_check.txt`).
+- Not covered offline: NinjaTrader's own bar time stamps, order handling, restarts. The Sim run below covers those.
 
 **Steps (Jx, on your PC):**
-1. **Install:** NinjaTrader 8 → New → NinjaScript Editor → Strategies → right-click → New Strategy, name it `SessionOrbJx`.
-   Replace all the text with `SessionOrbJx.cs`, then press F5 to compile. Send me any errors.
-2. **Set up a test:** on a **Sim** account, open an MES chart, 1 Minute, the front month (MES 03-27 after the roll).
-   Add the strategy with the defaults.
-3. **Run 2+ weeks on Sim.** Check each day's trade in the Output window against the forward log line
-   `session_orb_ES_NY_15`. Entry, stop and target should match to the tick.
-4. **Check the licence:** confirm in NinjaTrader that automated strategies are allowed on your Lucid connection with your
-   licence type. Not verified here.
-5. **Go live:** only then attach it to the Lucid account.
-   - Risk: $900 for the best chance on $500, or $1,300 for more income.
-   - Max contracts: 20 until the account has $1,000 profit (Lucid scaling), then 30, then 40.
+1. **Install:** NinjaTrader 8 → New → NinjaScript Editor → Strategies → right-click → New Strategy, name it `LtfSweepZ`.
+   Replace all the text with `LtfSweepZ.cs`, press F5 to compile. Send me any errors.
+2. **Chart:** MNQ front month, 1 Minute, Trading Hours **CME US Index Futures ETH** (24 hours: the 15-minute pools use
+   overnight bars), Days to load 3 or more. Add the strategy with the defaults ($1,300 risk, 40 max).
+3. **Sim first, 2+ weeks, next to the Python bot.** Each day compare the Output window line `Z SENT: ...` with the bot's
+   journal / forward_822 `ltf_sweep` row: time, side, contracts, entry, stop and target must match to the tick.
+4. **Lucid account:** evaluation: `Lucid funded ladder` off, Max contracts 40. Funded: ladder on and `Account start
+   balance` 50000 (it reads the balance and uses 20/30/40 micros at < $1,000 / < $2,000 / above).
+5. **Then** switch the Lucid account from the Python bot to this strategy and cancel CrossTrade. Run one or the other,
+   never both on the same account.
+
+**Rules of use:** start it before 09:30 ET and leave it running all session; it sends at most one order a day. If
+NinjaTrader restarts mid-session it rebuilds the day from history and will not send a second order, but it does not
+re-attach to an order already working: check the account's orders by hand after any restart. The Python bot's extras
+(payout alert, journal, news blackout, restart recovery) are not in this file.
+
+## SessionOrbJx.cs: Jx's ES NY session stream (draft)
+
+Ports `strategies/session_orb.py`. Compiles against the stand-ins; trades not checked against the generator yet.
+Same Sim-first steps, on an MES chart (MES front month), defaults = ES NY 15m.

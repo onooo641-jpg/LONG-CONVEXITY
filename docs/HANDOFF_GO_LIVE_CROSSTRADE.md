@@ -18,6 +18,7 @@ Detailed technical guide: `docs/GO_LIVE_MULTIFIRM.md`. Topstep's own path: `docs
 |---|---|
 | CrossTrade's trading API (REST) needs the **Pro plan or above** | Official: crosstrade.io/docs/api/overview (rendered 2026-11-27, run 45929437254) |
 | Pro = **$49/month or $469/year**; Standard $29/month has no API | Third-party: Jx's Google search 2026-11-27 (citing CrossTrade pricing page, QuantVPS, Copygram). Confirm at checkout |
+| **Verified 2026-12-11 on crosstrade.io/pricing** (rendered by GitHub Actions, `data/public/render_nt_crosstrade_cost.json.gz`): Standard $29/mo (webhooks; REST API listed under Pro), Pro $49/mo (full REST API, which the bot uses), Elite $99/mo; "Pay yearly and save up to 20%"; unlimited accounts on every plan | Official page. Paying Pro yearly saves about $118/yr. Dropping CrossTrade entirely: `ninjatrader/LtfSweepZ.cs` (saves $588/yr) |
 | CrossTrade **7-day free trial**, no card, does not auto-renew, includes the REST API | Jx, 2026-11-27 (third-party). The connected check confirms API access on day one |
 | Jx's NinjaTrader account: simulation account `DEMO10100109`, $50K sim balance, free trial "expires in 13 days" on 2026-11-27 (ends ≈ 2026-12-10) | Jx's screenshot, 2026-11-27 |
 | Lucid commission MNQ **$0.50 per side ($1.00 round trip)**; the model uses $1.24, so Lucid figures are slightly conservative. Whether exchange fees are included is not stated | Official: support.lucidtrading.com article 11508978 (read in the planning chat 2026-11-27) |
