@@ -1,0 +1,11 @@
+PAYSIZE: Z $1,300, ONE LucidFlex 50K, payout request size; $/yr after FX and CrossTrade (worse of on-time / 1 min late), (cash = worst need)
+
+  cell                     SEARCH              VALIDATE               HOLDOUT  worst cash
+  MAX        $   1,325 ($ 2,402)  $   2,981 ($ 2,084)  $   5,794 ($ 1,842)       2,402
+  HALF       $      13 ($ 2,430)  $   1,627 ($ 2,673)  $   2,778 ($ 1,683)       2,673
+  MIN        $    -598 ($ 2,402)  $    -262 ($ 3,699)  $   1,275 ($ 1,714)       3,699
+  CAP1000    $     450 ($ 2,402)  $   1,686 ($ 2,730)  $   2,708 ($ 1,683)       2,730
+
+  MAX reproduces ZLEVERS R1300: YES
+
+VERDICT PAYSIZE: keep requesting the maximum
