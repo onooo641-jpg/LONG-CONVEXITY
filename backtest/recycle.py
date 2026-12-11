@@ -368,7 +368,8 @@ def costs(rules: XFARules, days: float, resets: int, activations: int,
 
 def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             policy: Policy = Policy.LOCK_FIRST,
-            funded_scale: float = 1.0, risk_usd: float | None = None) -> dict:
+            funded_scale: float = 1.0, risk_usd: float | None = None,
+            size_fn=None) -> dict:
     """Run one real sequence of trades through buy / pass / earn / lose.
 
     ``trades`` must already be simulated at the evaluation's risk per trade and
@@ -382,6 +383,10 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
     ``risk_usd`` is the dollars risked per evaluation trade, and is required
     only when a guard is on: the guard's test is about the room left against
     the size of the next trade, so it cannot be evaluated without knowing it.
+
+    ``size_fn(funded, account, rules) -> f`` (optional, ROOMSIZE) re-sizes a trade from the account's state BEFORE it
+    (balance, best day, floor: all known from earlier closes): contracts become max(1, ceil(f x capped contracts)).
+    None (default) changes nothing.
 
     Returns cash withdrawn, money spent, and the counts behind both.
     """
@@ -481,6 +486,11 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
         else:
             cap = rules.combine_max_contracts
         scale = min(int(contracts), cap) / contracts if contracts else 0.0
+        if size_fn is not None and contracts:
+            f = float(size_fn(funded, account, rules))
+            if f < 1.0:
+                n_cap = min(int(contracts), cap)
+                scale = max(1, math.ceil(f * n_cap - 1e-9)) / contracts if n_cap else 0.0
         day = float(pnl) * scale * (funded_scale if funded else 1.0)
 
         # The guard looks at the room left BEFORE the trade, which is the
