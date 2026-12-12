@@ -1,0 +1,373 @@
+nt8 compile run 48913659555 2026-12-12T01:34:48.9902460+00:00
+download FAILED:  Page Not Found              window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'wait_for_update': 500
+});(function () {
+    var hosts = ["ninjatrader.com","www.ninjatrader.com","nt-temp.ninjatrader.com"];
+    if (hosts.indexOf(location.hostname.toLowerCase()) === -1) {
+        (function (w, d, s, l, i) {
+    w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+    j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+    f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-5H2422D');
+        return;
+    }
+    function ext(src, attrs, onload) {
+        var s = document.createElement('script');
+        s.src = src; s.async = false;
+        for (var k in attrs) s.setAttribute(k, attrs[k]);
+        if (onload) { s.onload = onload; s.onerror = onload; }
+        document.head.appendChild(s);
+    }
+    function startSegment() {
+        !function(){var i="analytics",analytics=window[i]=window[i]||[];if(!analytics.initialize)if(analytics.invoked)window.console&&console.error&&console.error("Segment snippet included twice.");else{analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","screen","once","off","on","addSourceMiddleware","addIntegrationMiddleware","setAnonymousId","addDestinationMiddleware","register"];analytics.factory=function(e){return function(){if(window[i].initialized)return window[i][e].apply(window[i],arguments);var n=Array.prototype.slice.call(arguments);if(["track","screen","alias","group","page","identify"].indexOf(e)>-1){var c=document.querySelector("link[rel='canonical']");n.push({__t:"bpc",c:c&&c.getAttribute("href")||void 0,p:location.pathname,u:location.href,s:location.search,t:document.title,r:document.referrer})}n.unshift(e);analytics.push(n);return analytics}};for(var n=0;n.hero-slider-wrapper .slider-button{display:-ms-flexbox;display:flex}.margin-table__as-of{color:#6b7280;white-space:nowrap;margin:0;font-size:.875rem}
+      Skip to Main Content                 Change language and country/region          Country  United States             English  French  German  Italian  Portuguese  Russian  Spanish    Language  English            Continue    Log In Open account                    Futures           Intro to futures    Futures contracts    Why trade futures?    Futures trading basics    Futures trading plan    Futures risk management    Compare to stocks      Platforms           Platform overview    Platform training    Free trading charts    Trading simulator    Mobile app    Customization    Market data &amp; brokerage options    NinjaTrader Pulse    NinjaScript    Prop trading      Pricing    Learn           How to start futures trading    Daily livestreams    How to trade futures    Technical analysis basics    Arena: Futures Competitions    Day trading leaders      Blog    Company           About NinjaTrader    Careers    Contact Us    Newsroom      Support          Download The App            Change language and country/region          Country  United States             English  French  German  Italian  Portuguese  Russian  Spanish    Language  English            Continue       Log In Open account              Page Not Found           This page may not be available in your selected language. Please use the language selector in the upper right hand corner &amp; select &quot;English&quot; to access the page.Additionally, you can use the site menu or choose from the links below to enter the site.HomeGet Started with UNLIMITED FREE USE!Ready for Live Trading?Trade Futures for LessHave Questions? Contact Support                       Futures             Overview    Why Trade Futures?    Futures Contracts    E-mini S&amp;P Futures    Micro E-Mini Futures    Futures Basics    Blog       Learn             Overview    Daily Livestreams    Platform Training    How to Trade Futures    Futures Order Types    Place a Futures Order    Margin in Futures    Technical Analysis    Building a Trading Strategy       Platform             Overview    Mobile Apps    Charting    Simulation    NinjaTrader Prop    NinjaTrader Connect       Pricing             Overview    Margins       Support             Overview    Contact Support    Support Forum       About us             About NinjaTrader    Newsroom    Careers    Contact Us        Connect with us Support:
+800-496-1683
+Open a support request hereTrade Desk:
+312-423-2234 Follow Us on Social       X       Facebook       Youtube       LinkedIn       Instagram    
+
+
+&nbsp;     
+by PAYWARD &copy; 2011&ndash;2026 Payward, Inc.
+
+
+Trading Kraken Kraken Pro NinjaTrader Breakout VIP API trading | Services Payward Services xStocks CF Benchmarks Reap | Banking Krak Prime OTC Custody | Asset Management
+
+
+
+Disclosures | Privacy Policy | GDPR | Sitemap
+
+&copy; 2026 NinjaTrader Group, LLC. All rights reserved. By Payward.
+
+NinjaTrader is a group of affiliated companies operating under NinjaTrader Group, LLC (&ldquo;NTG&rdquo;), including NinjaTrader, LLC (&ldquo;NT&rdquo;) and NinjaTrader Clearing, LLC d/b/a NinjaTrader, Kraken Derivatives US, and Tradovate (&ldquo;NTC&rdquo;). NT owns and supports the proprietary NinjaTrader trading platform as a software development company, while NTC provides brokerage services. View Disclosures.
+
+NTC is registered with the Commodity Futures Trading Commission (&ldquo;CFTC&rdquo;) as a futures commission merchant (&ldquo;FCM&rdquo;) and is a National Futures Association (&ldquo;NFA&rdquo;) Member (NFA ID: 0309379). Questions related to brokerage accounts should be directed to your broker.
+
+Futures, security futures, options, foreign currency, digital asset, and event contract trading involves substantial risk and is not suitable for everyone. An investor may lose all or more than the initial investment. Trading should be undertaken only with risk capital&mdash;funds that can be lost without jeopardizing one&rsquo;s financial security or lifestyle&mdash;and only by those who can afford such losses. Past performance is not necessarily indicative of future results. Prior to trading digital assets, review the CFTC and NFA advisories for additional information regarding the significant risks involved. View Risk Disclosure Statement,&nbsp;including the Risk Disclosure Statement for Security Futures Products.
+
+Any trading symbols, company names, logos, or trademarks displayed are used for illustrative purposes only and remain the property of their respective owners. Their use does not imply affiliation with, endorsement by, or sponsorship of NinjaTrader, nor do any trading symbols displayed constitute investment advice or recommendations.
+
+Simulated trading does not represent actual trading and is based on hypothetical conditions. Actual trading results may differ significantly due to factors such as market conditions, liquidity, execution, and the emotional and psychological impact of risking real money. Simulated trading is provided for educational and platform-familiarization purposes only and should not be relied upon as an indication or expectation of results in a live trading environment.
+
+NinjaTrader was recognized as the &ldquo;Best Futures Broker&rdquo; by BrokerChooser for 2026 and 2025, &ldquo;Best Broker for Trading Silver (SI) Futures in the United States&rdquo; for 2026 and 2025, and &ldquo;Best Broker for Trading Micro Gold (MGC) Futures&rdquo; for 2026. BrokerChooser.com determines the ratings based on evaluation and real-account testing of brokers and investment platforms. NinjaTrader has a paid marketing relationship with BrokerChooser, but paid no application fee to earn this rating or otherwise participate in BrokerChooser&rsquo;s independent methodology.
+
+NinjaTrader was recognized as the &ldquo;Best Trading Software&rdquo; by Technical Analysis of Stocks &amp; Commodities (TASC) Magazine&rsquo;s Readers&rsquo; Choice Awards for 2024. TASC determines the ratings based on votes from traders and market enthusiasts. NinjaTrader paid no application fee to participate.
+
+NinjaTrader was recognized as the &ldquo;Excellence in Futures Education&rdquo; by Benzinga Global Fintech Awards for 2024. Benzinga determines the ratings based on evaluation and scoring by Benzinga&rsquo;s Editorial Board, focusing on innovation, functionality, impact, and industry readiness. NinjaTrader paid an application fee to participate.
+
+This website is provided by NinjaTrader on an &ldquo;as-is&rdquo; basis for informational purposes only and does not constitute investment advice, a recommendation, or an offer or solicitation to buy, sell, or hold any commodity interest or financial product or engage in any investment strategy. Content may include statements or opinions of NTG and its affiliates or third-party information; no representation or warranty, express or implied, is made as to the accuracy or completeness of the information herein. NinjaTrader disclaims all liability arising from use of or reliance on such information.                            
+  document.querySelectorAll("[popover]").forEach(function (p) {
+    const b = document.querySelector('[popovertarget="' + p.id + '"]');
+    if (!b || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (e) {
+      if (!e[0].isIntersecting && p.matches(":popover-open")) p.hidePopover();
+    }).observe(b);
+  });
+                 (function(){const cultures = {"English":[{"country":"United States","url":"/"},{"country":"United Kingdom","url":"/uk/"},{"country":"Europe - Germany","url":"/eu/en-de/"},{"country":"Europe - Netherlands","url":"/eu/en-nl/"},{"country":"Europe","url":"/eu/"},{"country":"Europe - France","url":"/eu/en-fr/"},{"country":"Europe - Italy","url":"/eu/en-it/"},{"country":"Europe - Spain","url":"/eu/en-es/"}],"French":[{"country":"United States","url":"/fr-fr/"},{"country":"Europe - France","url":"/eu/fr-fr/"}],"German":[{"country":"United States","url":"/de-de/"},{"country":"Europe - Germany","url":"/eu/de-de/"}],"Italian":[{"country":"United States","url":"/it-it/"},{"country":"Europe - Italy","url":"/eu/it-it/"}],"Portuguese":[{"country":"United States","url":"/pt-pt/"}],"Russian":[{"country":"United States","url":"/ru-ru/"}],"Spanish":[{"country":"United States","url":"/es-es/"},{"country":"Europe - Spain","url":"/eu/es-es/"}],"Dutch":[{"country":"Europe - Netherlands","url":"/eu/nl-nl/"}],"Simplified Chinese":[{"country":"United States","url":"/zh-hans/"}],"Traditional Chinese":[{"country":"United States","url":"/zh-hant/"}]};
+
+      window.cultures = cultures;
+    })();      
+      (function () {
+        function initHero() {
+          const $ = window.jQuery;
+          if (!$) return;
+          // Ported from the live CMS source (Accelerator .../globals/functions.js):
+          // a FADE carousel, autoplay from data-rotation-speed, the custom prev/next
+          // buttons passed as slick arrows (bound in place since they're elements, not
+          // HTML), dots into [data-slider-dots], plus a manual play/pause toggle.
+          $("[data-hero-slider-container]").each(function () {
+            const container = this; // eslint-disable-line @typescript-eslint/no-this-alias -- jQuery .each() pattern
+            const sliderBox = container.querySelector("[data-hero-slider]");
+            if (!sliderBox || $(sliderBox).hasClass("slick-initialized")) return;
+            const prevBtn = container.querySelector("[data-slider-previous]");
+            const nextBtn = container.querySelector("[data-slider-next]");
+            const dots = container.querySelector("[data-slider-dots]");
+            const autoplayBtn = container.querySelector("[data-slider-autoplay]");
+            const srAnnouncer = container.querySelector("[data-carousel-announcer]");
+            const rotationSpeed = ($(container).data("rotation-speed") || 5) * 1000;
+
+            $(sliderBox).slick({
+              mobileFirst: true,
+              prevArrow: prevBtn,
+              nextArrow: nextBtn,
+              adaptiveHeight: false,
+              autoplay: true,
+              dots: true,
+              arrows: true,
+              dotsClass: "slider-dots",
+              appendDots: dots,
+              autoplaySpeed: rotationSpeed,
+              fade: true,
+              speed: 200,
+            });
+
+            if (autoplayBtn) {
+              autoplayBtn.addEventListener("click", function () {
+                if ($(autoplayBtn).hasClass("playing")) {
+                  $(sliderBox).slick("slickPause");
+                  $(autoplayBtn).addClass("paused").removeClass("playing");
+                } else {
+                  $(sliderBox).slick("slickPlay");
+                  $(autoplayBtn).addClass("playing").removeClass("paused");
+                }
+              });
+            }
+
+            $(sliderBox).on("beforeChange", function (event, slick, currentSlide, nextSlide) {
+              if (srAnnouncer)
+                srAnnouncer.innerHTML =
+                  "now showing slide " + (nextSlide + 1) + " of " + slick.slideCount;
+            });
+          });
+        }
+        // Basic Carousel widget slider. Ported verbatim from the live CMS source
+        // (functions.js initiateBasicCarousel + handleCarouselItemWidth): each
+        // .basic-carousel .slider becomes an infinite 4-up slick carousel (responsive
+        // 1024→3, 600→2, 480→1) driven by the sibling .slider-btn--prev/--next arrows.
+        // handleCarouselItemWidth pins each .slider__item's max-width to its slick width
+        // (live keeps items from over-stretching) and reruns on slick's breakpoint event.
+        function initBasicCarousel() {
+          const $ = window.jQuery;
+          if (!$) return;
+          $(".basic-carousel .slider").each(function () {
+            const slider = this; // eslint-disable-line @typescript-eslint/no-this-alias -- jQuery .each() pattern
+            if ($(slider).hasClass("slick-initialized")) return;
+            function handleCarouselItemWidth() {
+              $(slider)
+                .find(".slider__item")
+                .each(function () {
+                  $(this).css("max-width", this.style.width);
+                });
+            }
+            $(slider).slick({
+              dots: true,
+              infinite: true,
+              speed: 300,
+              slidesToShow: 4,
+              slidesToScroll: 1,
+              prevArrow: $(slider).parent().find(".slider-btn--prev"),
+              nextArrow: $(slider).parent().find(".slider-btn--next"),
+              responsive: [
+                {
+                  breakpoint: 1024,
+                  settings: { slidesToShow: 3, slidesToScroll: 1, infinite: true },
+                },
+                { breakpoint: 600, settings: { slidesToShow: 2, slidesToScroll: 1 } },
+                { breakpoint: 480, settings: { slidesToShow: 1, slidesToScroll: 1 } },
+              ],
+            });
+            handleCarouselItemWidth();
+            $(slider).on("breakpoint", function () {
+              handleCarouselItemWidth();
+            });
+          });
+        }
+        function initBlogSlider() {
+          const $ = window.jQuery;
+          if (!$) return;
+          const $slider = $("#blog-listing-slider");
+          if (!$slider.length || $slider.hasClass("slick-initialized")) return;
+          const $wrap = $slider.closest(".blog-listing-slider");
+          // Ported from the live CMS source (functions.js blogSliderSettings):
+          // variable-width, mobile-first, responsive slidesToShow 1/2/3/4, dots into
+          // #blog-listing-slider__dots, custom .slider-button arrows scoped to this
+          // slider. (Upstream's `inifinite:false` is a typo, so slick keeps infinite:true.)
+          $slider.slick({
+            dots: true,
+            arrows: false,
+            autoplay: false,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            mobileFirst: true,
+            speed: 600,
+            adaptiveHeight: true,
+            variableWidth: true,
+            dotsClass: "slider-dots",
+            appendDots: $("#blog-listing-slider__dots"),
+            prevArrow: $wrap.find(".slider-button--left"),
+            nextArrow: $wrap.find(".slider-button--right"),
+            responsive: [
+              { breakpoint: 768, settings: { slidesToShow: 2, slidesToScroll: 2, arrows: false } },
+              { breakpoint: 1439, settings: { arrows: true, slidesToShow: 3, slidesToScroll: 3 } },
+              { breakpoint: 1560, settings: { arrows: true, slidesToShow: 4, slidesToScroll: 4 } },
+            ],
+            rows: 0,
+          });
+        }
+        // Related-posts slider on the NewsPage detail (#posts-listing-slider). Ported from
+        // the live CMS source (functions.js relatedSliderSettings + initiateReslicking): it's
+        // a slick slider only on mobile (≤1000px) and "unslick" on desktop (>1000px), with a
+        // resize handler that re-slicks/un-slicks across the breakpoint. Dots go into
+        // #blog-listing-slider__dots. Guarded so non-news pages skip it entirely.
+        function initRelatedSlider() {
+          const $ = window.jQuery;
+          if (!$) return;
+          const $slider = $("#posts-listing-slider");
+          if (!$slider.length || $slider.hasClass("slick-initialized")) return;
+          // (Upstream's `inifinite:false` is a typo, so live slick keeps infinite:true —
+          //  omit the key here to match, like initBlogSlider above.)
+          const settings = {
+            dots: true,
+            arrows: false,
+            autoplay: false,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            mobileFirst: true,
+            speed: 300,
+            adaptiveHeight: true,
+            variableWidth: true,
+            dotsClass: "slider-dots",
+            appendDots: $("#blog-listing-slider__dots"),
+            responsive: [{ breakpoint: 1000, settings: "unslick" }],
+            rows: 0,
+          };
+          const breakpoint = settings.responsive[0].breakpoint;
+          $slider.slick(settings);
+          $(window).on("resize", function () {
+            if ($(window).width() > breakpoint) {
+              if ($slider.hasClass("slick-initialized")) $slider.slick("unslick");
+              return;
+            }
+            if (!$slider.hasClass("slick-initialized")) $slider.slick(settings);
+          });
+        }
+        // Header/nav (+ tabs/accordions): the site's data-expander system handles
+        // mega-menu dropdowns, the mobile menu overlay, the culture modal, and the
+        // homepage tabs — all via [data-expander]. One unified system, as on live.
+        function initNav() {
+          const t = window.talonUtil;
+          if (t && typeof t.setupToggles === "function") t.setupToggles();
+        }
+        // Sticky header (inlined from utils.js vendorPlugins, minus the lazy-loader):
+        // toggle sticky-header-up/down on body as the user scrolls past the header.
+        function initStickyHeader() {
+          const hdr = document.querySelector(".site-header");
+          if (!hdr || !hdr.classList.contains("sticky-header")) return;
+          const body = document.body;
+          let lastScroll = 0;
+          const debounce = window.talonUtil && window.talonUtil.debounce;
+          const handler = function () {
+            const cur = window.pageYOffset,
+              h = hdr.offsetHeight;
+            if (cur  lastScroll && !body.classList.contains("sticky-header-down")) {
+              body.classList.remove("sticky-header-up");
+              body.classList.add("sticky-header-down");
+            } else if (cur ' +
+                '' +
+                srText +
+                ""
+              );
+            }
+
+            // Mirror _Pagination.cshtml's chunk window for the given current page.
+            function controlsFor(current) {
+              let startPage = Math.max(1, current - Math.floor((chunkSize - 1) / 2));
+              const endPage = Math.min(startPage + chunkSize - 1, totalPages);
+              if (endPage === totalPages) startPage = Math.max(1, totalPages - chunkSize + 1);
+              const out = [];
+              if (current > 1) out.push({ k: "prev", p: current - 1 });
+              if (startPage !== 1) out.push({ k: "first", p: 1 });
+              if (current > Math.floor((chunkSize - 1) / 2) && startPage !== 1)
+                out.push({ k: "prevChunk", p: Math.max(current - chunkSize, 1) });
+              for (let n = startPage; n ' +
+                    svgLink("arrow-left-slider", "Previous page") +
+                    "";
+                else if (c.k === "first")
+                  html +=
+                    '1';
+                else if (c.k === "prevChunk")
+                  html +=
+                    '...Previous chunk';
+                else if (c.k === "page")
+                  html += c.active
+                    ? '' +
+                      c.p +
+                      ""
+                    : '' +
+                      c.p +
+                      "";
+                else if (c.k === "nextChunk")
+                  html +=
+                    '...Next chunk';
+                else if (c.k === "last")
+                  html +=
+                    '' +
+                    c.p +
+                    "";
+                else if (c.k === "next")
+                  html +=
+                    '' +
+                    svgLink("arrow-right-slider", "Next page") +
+                    "";
+              });
+              list.innerHTML = html;
+            }
+
+            list.addEventListener("click", function (e) {
+              const li =
+                e.target && e.target.closest ? e.target.closest("[data-page-number]") : null;
+              if (!li || !list.contains(li)) return;
+              e.preventDefault();
+              const target = parseInt(li.getAttribute("data-page-number"), 10);
+              if (!target || target  totalPages) return;
+              render(target);
+              root.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+          });
+        }
+        function initAll() {
+          initHero();
+          initBlogSlider();
+          initRelatedSlider();
+          initBasicCarousel();
+          initNav();
+          initStickyHeader();
+          initVideoModal();
+          initNewsPagination();
+        }
+        if (document.readyState !== "loading") initAll();
+        else document.addEventListener("DOMContentLoaded", initAll);
+      })();
+      (function(){const sb = {"title":"Attention!","continueLabel":"Continue","message":"You are now leaving a NinjaTrader website and will be redirected to a third-party site. Neither NinjaTrader nor its affiliated entities has endorsed or recommended for use any product, service, or statement offered or presented on the site you are about to visit. Third-party vendors and their websites, products, and services are independent and not affiliated with NinjaTrader or its affiliated entities.\u003cbr />\u003cbr />By clicking the button below, I confirm to have read and understood the statement above.","blacklistedDomains":["ninjatraderecosystem.com","youtube.com","anthonycrudele.com","daytradetowin.com","thelabtrading.com","livestreamtrading.com","moneylinetradingco.com","thepaxgroup.org","stratalerts.ai","x.com","vipertradingsystems.com","crowdedmarketsreport.com","idta.com.au","jtrader.co","microefutures.wordpress.com","crowdedmarketreport.com","try.takeprofittrader.com","blusky.pro","emergeprofit.com","elitetraderfunding.com","fundedfuturesfamily.com","checkout.fundingfutures.com","app.fundingticks.com","tradefundrr.com","fxifyfutures.com","ninjatrader.thelegendstrading.com","lifeuptrading.com","myfundedfutures.com","purdia.com","client-area.thetradingpit.com","tickticktrader.com","tradeday.com","fundingtrading.com","tradeify.co","apextraderfunding.com","fundednext.com","goatfundedfutures.com","thelegendstrading.com","lucidtrading.com","takeprofittrader.com","fundingfutures.com","thetradingpit.com","app.fxifyfutures.com","facebook.com","x.com","linkedin.com","instagram.com","phidiaspropfirm.com","tradingview.com"]};
+
+  (function () {
+    function init() {
+      const $ = window.jQuery;
+      if (!$ || !$.fn || typeof $.fn.modaal !== "function") return;
+      const cancelBtn =
+        '';
+
+      Array.prototype.forEach.call(document.getElementsByTagName("a"), function (el) {
+        const domain = (el.host || "").replace(/^www\./, "").toLowerCase();
+        const match =
+          sb.blacklistedDomains.indexOf(domain) !== -1 ||
+          el.classList.contains("js-globalspeedbump");
+        if (!match || el.classList.contains("js-noglobalspeedbump")) return;
+
+        // Capture the destination, then let modaal own the click (it preventDefaults +
+        // opens the confirm; Continue runs the callback). Idiomatic modaal binding —
+        // re-opens correctly on repeat clicks, unlike the live start_open href-rewrite.
+        const url = el.href;
+        $(el).modaal({
+          type: "confirm",
+          confirm_title: sb.title,
+          confirm_content: sb.message,
+          confirm_button_text: sb.continueLabel,
+          confirm_cancel_button_text: cancelBtn,
+          confirm_callback: function () {
+            window.open(url);
+          },
+        });
+      });
+    }
+    if (document.readyState !== "loading") init();
+    else document.addEventListener("DOMContentLoaded", init);
+  })();
+})();  
