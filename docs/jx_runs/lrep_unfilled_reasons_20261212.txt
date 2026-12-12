@@ -1,0 +1,12 @@
+sample days with an order but no fill: 32
+exit_reason
+expired           23
+premise_failed     9
+Name: day, dtype: int64
+ALL 2016-26 days with order, no fill: 588 filled days: 2178
+exit_reason
+expired           400
+premise_failed    151
+stop               19
+target             18
+Name: day, dtype: int64
