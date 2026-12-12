@@ -166,6 +166,22 @@ def et_minute(ts: pd.Timestamp) -> int:
     return ny.hour * 60 + ny.minute
 
 
+def premise_price(bars, valid_from):
+    """The price the research book tests the entry against: the open of the first bar at or after valid_from
+    (engine.simulate), or, while that bar is not in yet, the close of the last bar before it. None if unknown."""
+    if bars is None or len(bars) == 0 or valid_from is None:
+        return None
+    vf = pd.Timestamp(valid_from)
+    ts = pd.to_datetime(bars["ts"])
+    at = bars[ts >= vf]
+    if len(at):
+        return float(at["open"].iloc[0]), "open"
+    before = bars[ts < vf]
+    if len(before):
+        return float(before["close"].iloc[-1]), "close"
+    return None
+
+
 def order_key(row) -> str:
     """Stable identity for one setup, so a re-run never sends it twice."""
     return f"{row.valid_from.isoformat()}|{'buy' if row.direction > 0 else 'sell'}"
@@ -198,6 +214,7 @@ class LiveEngine:
     past_deadline: bool = False
     flattened: bool = False
     _early_noted: bool = False
+    _bars: object = None          # the bars of the current tick, for the premise check in send()
     clean_checks: int = 0
     orphan_checks: int = 0
     #: Newest bar seen on the last tick, for the late-publication retry.
@@ -423,6 +440,7 @@ class LiveEngine:
 
         if self.entries_blocked:
             return []
+        self._bars = bars
         orders = signals.orders(self.cfg.strategy, bars, now)
         if not self.cfg.strategy.startswith("ltf_sweep") and not orders.empty:
             # The own models see several days of history: only today's setups, and only ones still open.
@@ -655,6 +673,17 @@ class LiveEngine:
             self.journal.write("skipped", key=key, why="risk buys less than one contract",
                                entry=row.entry_price, stop=row.stop_price)
             return Decision("skipped", "risk buys less than one contract")
+
+        ref = premise_price(self._bars, getattr(row, "valid_from", None))
+        if ref is not None and (ref[0] < e if row.direction > 0 else ref[0] > e):
+            # The research book skips a limit whose first price after the signal is already through the entry
+            # (engine.skip_marketable_entries, on by default): the retracement it waits for never happened. Sending it
+            # anyway fills at once at a worse premise. Before this check the live bot sent them: 150 such trades over
+            # 2016-26 at $1,300 lost $29,570 (ZPORT-ORD); the NinjaTrader port already skips them.
+            self.handled.add(key)
+            self.journal.write("skipped", key=key, why="premise_failed: market already through the entry",
+                               entry=e, ref_price=ref[0], ref=ref[1])
+            return Decision("skipped", "market already through the entry")
 
         note = clamp_note(qty, min(qty, self.cfg.max_contracts), self.state, self.cfg)
         if note:
