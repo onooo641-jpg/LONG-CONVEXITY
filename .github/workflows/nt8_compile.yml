@@ -1,0 +1,70 @@
+# Compile ninjatrader/*.cs against the REAL NinjaTrader 8 (official installer, ninjatrader.com/PlatformDirect) on a
+# GitHub-hosted Windows machine, because Jx cannot run NinjaTrader himself. Only the compile log is committed; nothing
+# from the NinjaTrader install is stored. Started by pushing .github/nt8_compile_request.txt.
+name: nt8 compile
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/nt8_compile_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: nt8-compile
+  cancel-in-progress: false
+jobs:
+  compile:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Install NinjaTrader 8 and compile
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\nt8_compile.txt"
+          function L($s) { $s | Tee-Object -FilePath $log -Append }
+          L "nt8 compile run ${{ github.run_id }} $(Get-Date -Format o)"
+          $msi = "$env:RUNNER_TEMP\nt8.msi"
+          try {
+            $r = Invoke-WebRequest -Uri "https://ninjatrader.com/PlatformDirect" -OutFile $msi -PassThru -MaximumRedirection 10 -UseBasicParsing
+            L "download: content-type $($r.Headers['Content-Type']) size $((Get-Item $msi).Length)"
+          } catch { L "download FAILED: $_"; exit 0 }
+          $p = Start-Process msiexec.exe -ArgumentList "/i `"$msi`" /qn /norestart /l*v `"$env:RUNNER_TEMP\install.log`"" -Wait -PassThru
+          L "msiexec exit $($p.ExitCode)"
+          Get-Content "$env:RUNNER_TEMP\install.log" -Tail 25 -ErrorAction SilentlyContinue | ForEach-Object { L "  install: $_" }
+          $roots = @("C:\Program Files\NinjaTrader 8", "C:\Program Files (x86)\NinjaTrader 8", "$env:USERPROFILE\Documents\NinjaTrader 8")
+          function Find($name) { foreach ($r in $roots) { if (Test-Path $r) { Get-ChildItem $r -Recurse -Filter $name -ErrorAction SilentlyContinue } } }
+          $proj = Find "NinjaTrader.Custom.csproj" | Select-Object -First 1
+          if (-not $proj) {
+            L "no Custom project after install; starting NinjaTrader once (first run creates Documents\NinjaTrader 8)"
+            $exe = Find "NinjaTrader.exe" | Select-Object -First 1
+            if ($exe) { $nt = Start-Process $exe.FullName -PassThru; Start-Sleep -Seconds 120; Stop-Process -Id $nt.Id -Force -ErrorAction SilentlyContinue }
+            $proj = Find "NinjaTrader.Custom.csproj" | Select-Object -First 1
+          }
+          foreach ($r in $roots) { if (Test-Path $r) { L "tree $r :"; Get-ChildItem $r -Depth 2 -ErrorAction SilentlyContinue | Select-Object -First 60 | ForEach-Object { L "  $($_.FullName)" } } }
+          if (-not $proj) { L "RESULT: no NinjaTrader.Custom.csproj found; cannot compile"; exit 0 }
+          L "project: $($proj.FullName)"
+          $custom = $proj.DirectoryName
+          Copy-Item "$env:GITHUB_WORKSPACE\ninjatrader\LtfSweepZ.cs" "$custom\Strategies\LtfSweepZ.cs" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\ninjatrader\SessionOrbJx.cs" "$custom\Strategies\SessionOrbJx.cs" -Force
+          $msb = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -requires Microsoft.Component.MSBuild -find "MSBuild\**\Bin\MSBuild.exe" | Select-Object -First 1
+          L "msbuild: $msb"
+          & $msb $proj.FullName /t:Build /p:Configuration=Release /p:OutputPath="$env:RUNNER_TEMP\ntout\" /nologo /v:minimal 2>&1 | ForEach-Object { L "  build: $_" }
+          L "msbuild exit $LASTEXITCODE"
+          $errs = Select-String -Path $log -Pattern "error CS" | Where-Object { $_.Line -match "LtfSweepZ|SessionOrbJx" }
+          L "errors in our files: $(@($errs).Count)"
+          if ($LASTEXITCODE -eq 0) { L "RESULT: COMPILED (LtfSweepZ.cs and SessionOrbJx.cs with NinjaTrader's own project)" } else { L "RESULT: BUILD FAILED (see errors above)" }
+      - name: Commit log
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p docs/jx_runs
+          cp nt8_compile.txt docs/jx_runs/nt8_compile.txt || echo "no log" > docs/jx_runs/nt8_compile.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/nt8_compile.txt
+          git commit -m "nt8 compile (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
