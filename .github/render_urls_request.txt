@@ -1,11 +1,46 @@
-# tag: nt_crosstrade_cost
-# CROSSTRADE cost lever (2026-12-11): CrossTrade tiers/annual price; NinjaTrader licence needed for automated strategies on a prop (CQG) connection; Lucid NinjaTrader licence wording
-https://crosstrade.io/pricing
-https://crosstrade.io/
-https://docs.crosstrade.io/
+# tag: nt_licence_api
+# NTCHECK (2026-12-12): (1) does trading a Lucid (prop) account in NinjaTrader Desktop, incl. NinjaScript strategies, need a paid licence after the free trial; (2) NinjaTrader's 50%-off Lucid evaluations offer; (3) official NinjaScript reference for every member ninjatrader/LtfSweepZ.cs uses (API desk check)
+https://support.ninjatrader.com/s/article/How-Migrate-License-Key-Into-Latest-Version-NinjaTrader-Desktop
+https://support.ninjatrader.com/s/article/Connecting-To-Evaluation-Services-via-Rithmic-Connection?language=en_US
+https://support.ninjatrader.com/s/article/NinjaTrader-Desktop-Installation-Guide?language=en_US
+https://prop.ninjatrader.com/guides/prop-trading-platform-guide/
+https://prop.ninjatrader.com/find-a-prop-firm/
+https://ninjatrader.com/ufc/
 https://ninjatrader.com/pricing/
-https://ninjatrader.com/pricing/ninjatrader-platform/
-https://ninjatrader.com/futures/blogs/prop-firm-trading-with-ninjatrader/
-https://support.ninjatrader.com/s/article/Do-I-need-a-license-key-to-trade-a-prop-firm-account
-https://support.lucidtrading.com/en/articles/11404614-lucid-trading-supported-platforms
-https://support.lucidtrading.com/en/?q=ninjatrader
+https://support.lucidtrading.com/en/?q=license
+https://support.lucidtrading.com/en/?q=tradovate
+https://ninjatrader.com/support/helpGuides/nt8/enterlonglimit.htm
+https://ninjatrader.com/support/helpGuides/nt8/entershortlimit.htm
+https://ninjatrader.com/support/helpGuides/nt8/setstoploss.htm
+https://ninjatrader.com/support/helpGuides/nt8/setprofittarget.htm
+https://ninjatrader.com/support/helpGuides/nt8/exitlong.htm
+https://ninjatrader.com/support/helpGuides/nt8/exitshort.htm
+https://ninjatrader.com/support/helpGuides/nt8/cancelorder.htm
+https://ninjatrader.com/support/helpGuides/nt8/getcurrentask.htm
+https://ninjatrader.com/support/helpGuides/nt8/getcurrentbid.htm
+https://ninjatrader.com/support/helpGuides/nt8/islastbarofsession.htm
+https://ninjatrader.com/support/helpGuides/nt8/timeinforce.htm
+https://ninjatrader.com/support/helpGuides/nt8/isexitonsessionclosestrategy.htm
+https://ninjatrader.com/support/helpGuides/nt8/exitonsessionclosesecs.htm
+https://ninjatrader.com/support/helpGuides/nt8/onorderupdate.htm
+https://ninjatrader.com/support/helpGuides/nt8/orderstate.htm
+https://ninjatrader.com/support/helpGuides/nt8/order.htm
+https://ninjatrader.com/support/helpGuides/nt8/startbehavior.htm
+https://ninjatrader.com/support/helpGuides/nt8/realtimeerrorhandling.htm
+https://ninjatrader.com/support/helpGuides/nt8/calculate.htm
+https://ninjatrader.com/support/helpGuides/nt8/entrieshandling.htm
+https://ninjatrader.com/support/helpGuides/nt8/entriesperdirection.htm
+https://ninjatrader.com/support/helpGuides/nt8/barsrequiredtotrade.htm
+https://ninjatrader.com/support/helpGuides/nt8/get.htm
+https://ninjatrader.com/support/helpGuides/nt8/accountitem.htm
+https://ninjatrader.com/support/helpGuides/nt8/position_marketposition.htm
+https://ninjatrader.com/support/helpGuides/nt8/marketposition.htm
+https://ninjatrader.com/support/helpGuides/nt8/ticksize.htm
+https://ninjatrader.com/support/helpGuides/nt8/pointvalue.htm
+https://ninjatrader.com/support/helpGuides/nt8/time.htm
+https://ninjatrader.com/support/helpGuides/nt8/state.htm
+https://ninjatrader.com/support/helpGuides/nt8/onstatechange.htm
+https://ninjatrader.com/support/helpGuides/nt8/barsinprogress.htm
+https://ninjatrader.com/support/helpGuides/nt8/currentbar.htm
+https://ninjatrader.com/support/helpGuides/nt8/print.htm
+https://ninjatrader.com/support/helpGuides/nt8/ninjascriptproperty.htm
