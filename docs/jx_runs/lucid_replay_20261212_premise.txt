@@ -1,0 +1,4 @@
+LUCIDREPLAY: 150 random days (seed 1), LucidFlex 50K, Z at $1,300, guard off, 40-micro cap
+   days without data 3; days with no book trade 36 (bot placed an unfilled order on 23)
+   days with a book trade 111: identical 111 (100.0%); qty-only 0; price-only 0; logic 0
+VERDICT PASS
