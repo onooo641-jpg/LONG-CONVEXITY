@@ -6,3 +6,8 @@ optimism: reopened 26 recorded unhealthy episodes
 optimism: head 160722880 cycles 167 debtors 5218 cand 1222 last_cycle 1752 ms rpc ok/err 1155/None
 optimism: head 160723030 cycles 341 debtors 5218 cand 1222 last_cycle 1619 ms rpc ok/err 2247/None
 optimism: head 160723180 cycles 516 debtors 5218 cand 1222 last_cycle 1376 ms rpc ok/err 3345/None
+optimism: head 160723331 cycles 692 debtors 5218 cand 1221 last_cycle 3015 ms rpc ok/err 4456/None
+optimism: head 160723482 cycles 867 debtors 5218 cand 1222 last_cycle 1603 ms rpc ok/err 5551/None
+optimism: head 160723632 cycles 1044 debtors 5218 cand 1221 last_cycle 1408 ms rpc ok/err 6657/None
+optimism: head 160723783 cycles 1220 debtors 5218 cand 1222 last_cycle 1586 ms rpc ok/err 7759/None
+optimism: head 160723933 cycles 1398 debtors 5218 cand 1222 last_cycle 1363 ms rpc ok/err 8866/None
