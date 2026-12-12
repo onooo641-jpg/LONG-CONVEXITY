@@ -73,6 +73,7 @@ from .hedge import HedgeRegistry, HedgeRegistryError
 from .journal import DEFAULT_PATH, Journal
 from . import signals
 from .notify import Notifier
+from .cme_calendar import day_deadlines
 from .topstepx import BrokerError, DryRunBroker, TopstepXBroker, bracket_ticks, snap_entry
 
 
@@ -196,6 +197,7 @@ class LiveEngine:
     finished_clean: bool = False
     past_deadline: bool = False
     flattened: bool = False
+    _early_noted: bool = False
     clean_checks: int = 0
     orphan_checks: int = 0
     #: Newest bar seen on the last tick, for the late-publication retry.
@@ -390,9 +392,14 @@ class LiveEngine:
         # the steps that end it.
         # Compared as minutes since the 18:00 CME roll, so a session that crosses midnight (#828 ASIA: entries to 22:30,
         # flat 01:30) keeps its order of events. For the New York session this is the same comparison as before.
-        if since_roll(minute) >= since_roll(self.cfg.cutoff_minute) and not self.past_deadline:
+        # A holiday early close (13:00 ET) pulls both in to 12:55 (bridge/cme_calendar.py).
+        cutoff_m, flat_m = day_deadlines(now, self.cfg.cutoff_minute, self.cfg.flat_minute)
+        if (cutoff_m, flat_m) != (self.cfg.cutoff_minute, self.cfg.flat_minute) and not self._early_noted:
+            self._early_noted = True
+            self.journal.write("early_close_day", at=now.isoformat(), cutoff_minute=cutoff_m, flat_minute=flat_m)
+        if since_roll(minute) >= since_roll(cutoff_m) and not self.past_deadline:
             self.close_out(now)
-        if since_roll(minute) >= since_roll(self.cfg.flat_minute) and not self.flattened:
+        if since_roll(minute) >= since_roll(flat_m) and not self.flattened:
             self.flatten(now)
 
         # Finishing is a statement about the account, not about the clock: the
