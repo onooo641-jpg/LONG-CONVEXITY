@@ -350,6 +350,19 @@ and run things there. This file carries the context between them.
   NinjaTrader licence is needed. Jx checks for a licence prompt when he connects, and sends a screenshot before paying
   anything.
 
+**Platform choice at checkout (added 2026-12-12, official pages rendered on GitHub, `data/public/render_nt_licence_api.json.gz`).**
+- ninjatrader.com/ufc: new Lucid traders get **50% off any two evaluations** when they choose **NinjaTrader Prop or
+  Tradovate Prop** as the platform at checkout; no promo code. prop.ninjatrader.com/find-a-prop-firm lists the same offer
+  for Lucid as code NINJAPROP (one-time use). Whether it stacks with the coupon Jx used ($80.50 vs $115 list) is not stated.
+- "Lucid provides you the credentials to log in to NinjaTrader Prop" (ufc page). NinjaTrader Prop is described as
+  "mobile app, web, and desktop ... custom indicators, and automated trading strategies" (find-a-prop-firm page).
+  Reading: with NinjaTrader Prop chosen, the Lucid login itself opens NinjaTrader Desktop, so no paid NinjaTrader
+  licence should be needed for the account. **Not verified**: that NinjaScript strategies and the CrossTrade add-on run
+  under a NinjaTrader Prop login, and whether commissions differ from the CQG route. Jx checks for a licence prompt
+  at first login, as before.
+- So: at checkout pick **NinjaTrader Prop** (not CQG/other platforms). This gets the discount and the NinjaTrader access
+  in one step.
+
 **Expected timeline if bought on Thu 10 Dec (Malaysia time).** Steps 1–5 can be done the same day while the market is
 open (CME Globex runs Mon 07:00 – Sat 06:00 MYT, with a daily break 06:00–07:00). Dry runs are Fri 11 Dec night and Mon
 14 Dec night. Live from Tue 15 Dec if both dry runs match the forward_822 rows.
