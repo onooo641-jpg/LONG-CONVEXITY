@@ -9,8 +9,8 @@
 param(
     [ValidateSet("ASIA", "LONDON", "NY")] [string]$Session = "NY",
     [string]$Account = "Sim101",
-    [string]$NqInstrument = "MNQ 12-26",
-    [string]$EsInstrument = "MES 12-26",
+    [string]$NqInstrument = "MNQ 03-27",
+    [string]$EsInstrument = "MES 03-27",
     [string]$Preset = "LucidFlex 50K",
     [switch]$Funded,   # funded Lucid account: apply Lucid's scaling plan (20/30/40 micros; #842)
     [switch]$Live      # send real orders (asks you to type LIVE first). Default: dry run, nothing sent.

@@ -7,7 +7,7 @@
 #
 param(
     [string]$Account = "Sim101",
-    [string]$Instrument = "MNQ 12-26",
+    [string]$Instrument = "MNQ 03-27",
     [string]$Preset = "LucidFlex 50K"
 )
 $ErrorActionPreference = "Stop"
