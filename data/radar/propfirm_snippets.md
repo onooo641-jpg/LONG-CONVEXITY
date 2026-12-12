@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-11)
+# Prop-firm automation / country sentences (2026-12-12)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1468,6 +1468,15 @@
 - AUTO: Xing Tao, a seasoned trader with over 11 years of experience, has achieved what many traders dream of—a fully automated trading system that does…
 - AUTO: A Journey of Optimization and Automation In this insightful interview, we meet a remarkable trader who has successfully automated his trading strategy, allowing him…
 
+## City Traders Imperium — https://citytradersimperium.com/category/funded-traders/page/2/
+- AUTO: February 24, 2023 · 2 Min Read Nev: How He Automated His Way to Consistency and Success
+- AUTO: Automation Meet Nev, the latest portfolio manager at City Traders Imperium, who successfully automated a breakout strategy…
+
+## City Traders Imperium — https://citytradersimperium.com/category/prop-trading/
+- AUTO: January 12, 2026 · 8 Min Read EA Trading Rules at CTI: What Your Expert Advisor Can Do
+- AUTO: Expert advisors are welcome on every CTI program.
+- AUTO: Here is which EAs each program accepts, the house rules every EA follows, and what it…
+
 ## City Traders Imperium — https://citytradersimperium.com/code-of-conduct-policy/
 - AUTO: Knowingly violating Prohibited Trading Methods, including using banned strategies, unauthorised copy trading, or account misuse.
 
@@ -1527,9 +1536,6 @@
 ## City Traders Imperium — https://citytradersimperium.com/helpcenter/
 - AUTO: 4 Does CTI Allow EA Trading?
 
-## City Traders Imperium — https://citytradersimperium.com/helpcenter/articles/12889263-30-day-inactivity-period/
-- AUTO: Stop Loss Rule Copy Trading Policy IP, VPS, VPN, & Max Number of Devices Allowed to Use Prohibited Trading Methods
-
 ## City Traders Imperium — https://citytradersimperium.com/helpcenter/articles/12889959-does-cti-allow-ea-trading/
 - AUTO: Does CTI Allow EA Trading?
 - AUTO: Help Center › Essential Rules & Guidelines › Does CTI Allow EA Trading?
@@ -1569,6 +1575,17 @@
 - AUTO: Stop Loss Rule Copy Trading Policy IP, VPS, VPN, & Max Number of Devices Allowed to Use Prohibited Trading Methods Other Things You Should Know 30-Day Inactivity Period Can I hold positions over the weekend and overnight?
 - AUTO: Does CTI Allow EA Trading?
 
+## City Traders Imperium — https://citytradersimperium.com/how-to-pass-a-funded-account-challenge/
+- AUTO: Essential Risk Management Tools: Use these calculators to automate your risk calculations and maintain discipline:
+
+## City Traders Imperium — https://citytradersimperium.com/instant-funding/
+- AUTO: Expert Advisors Personal EAs only – no third-party
+- AUTO: Expert Advisors (EAs)
+
+## City Traders Imperium — https://citytradersimperium.com/meet-vil/
+- AUTO: This led him to explore day trading and scalping, where he combined strategies from another mentor, “Trade Talk,” and added his unique approach to create a method that finally clicked.
+- AUTO: Xing: Achieving Trading Success with a Fully Automated EA
+
 ## City Traders Imperium — https://citytradersimperium.com/meet-xing/
 - AUTO: Xing: Achieving Trading Success With A Fully Automated EA | CTI
 - AUTO: › Xing: Achieving Trading Success with a Fully Automated EA
@@ -1596,6 +1613,26 @@
 - AUTO: The Strategy Behind the EA: Simple Yet Effective
 - AUTO: A Journey of Optimization and Automation In this insightful interview, we meet a remarkable trader who has successfully…
 
+## City Traders Imperium — https://citytradersimperium.com/optimizing-payouts-scaling/
+- AUTO: News trading, weekend holds, overnight positions, and Expert Advisors (including martingale) are all permitted on the 1-Step Challenge.
+- AUTO: You trade your way without worrying about EA restrictions.
+- AUTO: ✓ Expert Advisors – Personal and third-party EAs permitted
+- AUTO: All trading freedoms (news, EAs, weekend holds)
+- AUTO: These days are tracked automatically on your dashboard and prove consistency.
+- AUTO: EAs must be coded to place the SL automatically when opening a trade.
+- AUTO: If the system doesn’t detect a stop-loss, it may automatically close your trade.
+- AUTO: It’s not personal; it’s just the algorithm doing its job.
+- AUTO: 💡 Trader Pro tip:  If you’re using automation, test your EA in a demo first to ensure it places visible SLs correctly.
+- AUTO: Running your EA on a VPS for uptime and latency
+- AUTO: Logging in from five countries in 24 hours (CTI’s compliance bots will assume you’ve been cloned)
+- AUTO: It supports Expert Advisors, custom indicators, and advanced charting.
+- AUTO: If your automation runs on MQL5, this is your playground.
+- AUTO: It’s a web-based platform with no downloads, strong execution speed, and native copy-trading tools.
+- AUTO: If you’re running EAs, double-check compatibility or talk to support before funding.
+- AUTO: Myth: “CTI bans EAs, martingale, or news trading.”
+- AUTO: Reality Check: Automation’s fine.
+- AUTO: 💡 Pro tip: You don’t need to rush scaling as it’s reviewed automatically when you meet the criteria.
+
 ## City Traders Imperium — https://citytradersimperium.com/privacy-policy/
 - AUTO: Automated Decisions 15.
 - AUTO: Automated technologies and interactions
@@ -1604,6 +1641,9 @@
 - AUTO: We do not make decisions about you that are based solely on automated processing and that have legal or similarly significant effects on you.
 - AUTO: Previous Automated Decisions Next How We Use Your Data for Marketing
 - AUTO: Automated decisions – You have the right not to be subject to a decision based solely on automated processing that significantly affects you (see section 14).
+
+## City Traders Imperium — https://citytradersimperium.com/what-is-a-funded-trader-program-all-you-need-to-know/
+- AUTO: ❌ Trading Restrictions: Some firms limit strategies, such as news trading or Expert Advisors (EAs).
 
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
@@ -1750,10 +1790,19 @@
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 
+## DayTraders — https://daytraders.com/help/articles/17703978-onyx-platform-faq-rithmic-powered
+- AUTO: Access will restore automatically once maintenance is complete.
+- AUTO: When your connection is unstable, your browser struggles to send command signals to the Rithmic servers.
+- AUTO: Manual Trade Management: If a refresh doesn't resolve the visual lag, we recommend closing the trade manually via the positions tab to avoid unintended losses due to price discrepancies.
+
 ## DayTraders — https://daytraders.com/help/articles/17703991-rtrader-pro-copier
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 - AUTO: Learn how to use the rTrader Pro Copier provided by Rithmic to efficiently copy trades across multiple accounts while avoiding potential issues.
 - AUTO: If you need to cancel orders manually within rTrader Pro:
+
+## DayTraders — https://daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
 
 ## DayTraders — https://daytraders.com/help/articles/17704026-privacy-policy
 - AUTO: Automatic Data Collection
@@ -1767,6 +1816,12 @@
 
 ## DayTraders — https://daytraders.com/help/articles/17704030-rtrader-pro-mobile-app
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17704037-ninjatrader-trade-copier-complete-setup-guide
+- AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
+- AUTO: Change limit, stop, or quantity — followers update automatically
+- AUTO: Select a leader account — the leader is automatically excluded from the follower list.
+- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
@@ -1941,6 +1996,18 @@
 ## DayTraders — https://daytraders.com/why-traders-fail-prop-firm-evaluations
 - AUTO: Best Firms for Scalpers
 - AUTO: A trader starts the evaluation scalping ES.
+
+## DayTraders — https://help.daytraders.com/help/articles/17703921-connecting-sierra-chart-to-rithmic
+- AUTO: If the symbol you need is missing from the list, you can manually enter it by looking it up in the Rithmic R|Trader software.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704014-connecting-atas-to-rithmic
+- AUTO: Auto-Connect : Enable this if you want the connection to automatically occur when the platform starts.
+- AUTO: Connect/Disconnect : To manually connect or disconnect.
+- AUTO: Order Confirmation After Alerts :
 
 ## E8 Futures — https://help.e8markets.com/en/articles/11769446-daily-drawdown
 - AUTO: Coach Play: Never let your manual risk reach the 4% limit.
@@ -2832,13 +2899,6 @@
 - AUTO: The Customer must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
 - AUTO: The Provider may apply measures, including through automated or manual systems, it deems appropriate to protect programme integrity, including warnings, restrictions, suspensions, profit adjustments, disqualification, termination, denial of progression, and permanent bans, and/or the withholding, suspension, adjustment, reversal, denial, or set-off of any Performance Reward.
 
-## FundedNext Futures — https://fundednext.com/cookie-policy
-- AUTO: Most browsers automatically accept cookies by default.
-- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
-- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
-- AUTO: Right not to be the subject of automated decision-making
-- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
-
 ## FundedNext Futures — https://fundednext.com/futures-challenge-terms
 - AUTO: Upon reaching or exceeding the applicable Maximum Loss Limit (MLL) or Daily Loss Limit (DLL), FundedNext reserves the right to automatically restrict trading activity on the affected account for a certain period of time or indefinitely.
 - AUTO: These restrictions are implemented as part of FundedNext's automated risk management and platform integrity controls and may occur immediately upon detection of a loss limit breach, without prior notice.
@@ -3176,7 +3236,6 @@
 - AUTO: Expert Advisors (EAs) Not allowed
 - AUTO: Expert Advisors (EAs) are not allowed.
 - AUTO: The check runs automatically at the point of request, and the result is final.
-- AUTO: When you request your payout, a Veriff link is sent to you automatically.
 
 ## Goat Funded Trader — https://help.goatfundedtrader.com/trading-rules.html
 - AUTO: Can I use Expert Advisors (EAs)?
@@ -5595,7 +5654,7 @@
 - AUTO: High-Frequency Trading (HFT)
 - AUTO: High-Frequency Trading (HFT) is not permitted on any of our accounts.
 - AUTO: Positions still open at session end are closed automatically at 15:55 CT.
-- COUNTRY: Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
+- COUNTRY: Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries Firm Overview
 - COUNTRY: Restricted Countries
 
 ## the5ers-futures (via propfirmmatch) — https://propfirmmatch.com/futures/prop-firms/the5ers-futures

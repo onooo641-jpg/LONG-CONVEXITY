@@ -41,6 +41,7 @@ Contract Rolls in ArcTrader
 Managing Orders and Positions in ArcTrader
 Settings: Risk Limits and Position Brackets
 NQ Basics: Ticks, Points and Dollars
+How to Add ArcTrader to Your Home Screen
 ATAS
 Bookmap
 Finamark
@@ -58,7 +59,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader ArcTrader
 ArcTrader Guides
-27 articles
+28 articles
 ArcTrader Platform Overview
 How to Sign into ArcTrader
 Multiple-Chart Layouts in ArcTrader
@@ -86,3 +87,4 @@ Contract Rolls in ArcTrader
 Managing Orders and Positions in ArcTrader
 Settings: Risk Limits and Position Brackets
 NQ Basics: Ticks, Points and Dollars
+How to Add ArcTrader to Your Home Screen

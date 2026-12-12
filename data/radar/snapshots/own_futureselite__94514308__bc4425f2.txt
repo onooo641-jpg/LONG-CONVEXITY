@@ -7,7 +7,7 @@ Instant accounts
 Instant reset prices
 Instant reset prices
 Reset prices and the 2 reset limit.
-Updated yesterday
+Updated this week
 A paid reset restores the Instant account’s starting virtual balance. Each account can be reset at most twice. The table shows the charge for each account size and Daily Loss Limit option.
 Size
 Reset price
@@ -27,8 +27,8 @@ $1,199
 Related Articles
 Elite drawdown, daily loss limit and contracts
 Prime drawdown and Daily Loss Limit
+OLD Instant rules at a glance
 Reset prices
-Instant rules at a glance
 Instant Max Loss Limit and Daily Loss Limit
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 FuturesElite FAQ

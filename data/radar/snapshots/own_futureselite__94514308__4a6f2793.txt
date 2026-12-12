@@ -7,7 +7,7 @@ Instant accounts
 Instant rules at a glance
 Instant rules at a glance
 Every Instant Elite number for 25K, 50K, 100K and 150K.
-Updated over 3 weeks ago
+Updated today
 Table of contents
 Funded from day one, with no consistency rule. Every rule for each size:
 Rule
@@ -29,7 +29,7 @@ Contracts at start (mini or micro)
 1
 2
 3
-4
+3
 Max contracts, scaling with profit
 2
 4
@@ -71,10 +71,10 @@ $500
 $1,000
 $1,500
 Profit split
-100%
-100%
-100%
-100%
+90% (100% with checkout add-on)
+90% (100% with checkout add-on)
+90% (100% with checkout add-on)
+90% (100% with checkout add-on)
 News trading is allowed. Close all positions by 4:55 PM ET every day. Place at least one trade every 30 days.
 Contract scaling
 You start with a smaller contract allowance. More contracts unlock as the profit on the account grows:
@@ -85,10 +85,10 @@ Contracts by profit on the account
 50K
 2 below $1,500 · 3 from $1,500 · 4 from $2,500
 100K
-3 below $3,500 · 6 from $3,500 · 8 from $4,500 ($4,800 without Daily Loss Limit)
+3 below $6,000 · 6 from $6,000 · 8 from $7,000
 150K
-4 below $4,000 · 8 from $4,000 · 10 from $5,500 · 12 from $6,800
-The limit counts contracts held at the same time across all instruments.
+3 below $6,000 · 6 from $6,000 · 8 from $7,500 · 12 from $9,000
+The limit counts contracts held at the same time across all instruments. The 100K and 150K scaling above applies to accounts purchased from 11 December 2026, 23:20 CET. Accounts bought earlier keep the limits shown in their dashboard.
 Funded accounts at the same time
 You can trade up to 5 Instant Elite funded accounts at the same time. This limit is shared with your Elite and Nitro funded accounts, so together they can't go over 5. More in How many accounts can I have?
 Related Articles

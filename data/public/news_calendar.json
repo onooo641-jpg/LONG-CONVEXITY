@@ -1183,6 +1183,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-10T18:58:00+00:00",
+"title": "Federal Budget Balance",
+"country": "USD",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-10T19:00:00+00:00",
 "title": "Federal Budget Balance",
 "country": "USD",
@@ -1192,6 +1198,12 @@
 "time_utc": "2026-12-10T21:30:00+00:00",
 "title": "BusinessNZ Manufacturing Index",
 "country": "NZD",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-10T21:30:00+00:00",
+"title": "Mid-Year Economic and Fiscal Outlook",
+"country": "AUD",
 "impact": "Low"
 },
 {

@@ -36,7 +36,7 @@ Cash and live: whole accounts are paid to your Payout Method, largest first, up 
 All to live: the full total goes to your live account.
 Example: with three $3,500 requests, one is paid in cash ($3,500) and two go to live ($7,000).
 The amount that goes to live becomes your live account's max drawdown. Your live account's balance is shown at twice that amount. Scaling is discussed with the Risk Team.
-Accounts purchased before Dec 11, 2026: if every account in that day's requests was purchased before Dec 11, 2026 and the day's total is less than $10,000, the earlier terms apply. You receive 100% of the payout plus free S2L evaluations (usually matched 1:1 in size, up to 5 Core or 3 Edge/Ultra).
+Accounts purchased before Dec 10, 2026: if every account in that day's requests was purchased before Dec 10, 2026 and the day's total is less than $10,000, the earlier terms apply. You receive 100% of the payout plus free S2L evaluations (usually matched 1:1 in size, up to 5 Core or 3 Edge/Ultra).
 Your other accounts
 Once you're live, your simulated accounts are closed. Excess simulated balances are generally forfeited, but they may be used as performance rewards in live, subject to the Risk Team's discretion. If you are not comfortable with this, do not build large excess simulated balances.
 Any Pro accounts that have not received a payout and are in good standing will be refunded along with their respective evaluations.

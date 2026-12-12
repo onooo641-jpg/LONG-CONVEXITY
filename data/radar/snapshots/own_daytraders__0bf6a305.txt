@@ -86,6 +86,78 @@ Trades
 Account Type
 Location
 Dec 11, 2026
+Meridith W***
+$1,000
+1 Mins
+25k Trail Rithmic
+Byhalia, USA
+Dec 11, 2026
+Guangnan W***
+$3,500
+4 Mins
+150k Static Rithmic
+Whitby, Canada
+Dec 11, 2026
+Changhai L***
+$3,000
+31 Mins
+150k Straight to Sim Funded EOD Rithmic
+MODESTO, USA
+Dec 11, 2026
+Daniel W***
+$3,500
+54 Mins
+150k Static Rithmic
+Castle Hill, Australia
+Dec 11, 2026
+Kfir G***
+$700
+3 Mins
+25k Static Rithmic
+Ness Ziona, Israel
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
+Hansen L***
+$2,000
+47 Mins
+50k Trail Rithmic
+Columbus, USA
+Dec 11, 2026
 Marcus P***
 $700
 16 Mins
@@ -103,6 +175,12 @@ $1,500
 59 Mins
 Live Account
 San Diego, USA
+Dec 11, 2026
+Jonathan B***
+$1,950
+9 Hours
+50k Static Rithmic
+Winnipeg, Canada
 Dec 11, 2026
 Jeffrey S***
 $3,000
@@ -157,84 +235,6 @@ $3,000
 18 Hours
 100k Static Rithmic
 Iasi, Romania
-Dec 10, 2026
-Ioan T***
-$3,000
-18 Hours
-100k Static Rithmic
-Iasi, Romania
-Dec 10, 2026
-Ryan L***
-$1,950
-1 Hours
-50k Trail ArcTrader
-Seattle, USA
-Dec 10, 2026
-Hieu N***
-$800
-9 Mins
-25k Trail ArcTrader
-Iowa City, USA
-Dec 10, 2026
-Avneesh S***
-$1,000
-20 Mins
-25k Trail ArcTrader
-sacramento, USA
-Dec 9, 2026
-Tejaswi Y***
-$2,000
-9 Hours
-50k Static ArcTrader
-Vancouver, Canada
-Dec 9, 2026
-Erik C***
-$800
-12 Mins
-25k Static Rithmic
-Wichita Falls, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
-Dec 9, 2026
-Ahmad M***
-$600
-19 Hours
-25k Trail Rithmic
-Stone Mountain, USA
 1
 2
 3

@@ -7,7 +7,7 @@ Instant accounts
 Programme Payments on OLD Instant accounts
 Programme Payments on OLD Instant accounts
 Simulated profit goals, caps and consistency.
-Updated yesterday
+Updated this week
 Table of contents
 Simulated profit goal
 Each Programme Payment cycle has a simulated profit goal: the minimum simulated profit before you can request a payment. You must reach it again every cycle, and simulated profit from scalps doesn't count toward it. Once you reach it, you can request up to 50% of your simulated profit for the cycle, up to the cap.
@@ -36,10 +36,10 @@ At least 10 trading days, each with at least $75 (25K), $150 (50K), $250 (100K) 
 Consistency: 20% for the 1st Programme Payment, 25% for the 2nd, 30% from the 3rd. No single day can be more than that share of your total simulated profit.
 For this version of Instant, the Programme Payment percentage is 80%.
 Related Articles
+Elite payouts
 Prime rules at a glance
 Prime funded stage and payouts
 Nitro Programme Payments
-Instant rules at a glance
 Instant payouts and cushion
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

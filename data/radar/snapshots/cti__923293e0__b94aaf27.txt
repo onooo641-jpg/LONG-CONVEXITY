@@ -71,7 +71,6 @@ My program:
 All programs
 1-Step
 2-Step
-3-Step
 Instant Funding
 Direct Funding
 Help Center › Getting Funded › Completing Your KYC

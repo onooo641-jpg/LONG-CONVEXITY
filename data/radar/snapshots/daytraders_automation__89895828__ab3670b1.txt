@@ -50,6 +50,6 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
-Can't Login, Rithmic
 Connecting Quantower to Rithmic
+Connecting VolFix to Rithmic
 Supported Platforms

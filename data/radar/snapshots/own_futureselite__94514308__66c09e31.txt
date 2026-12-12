@@ -7,7 +7,7 @@ Instant accounts
 Instant payouts and cushion
 Instant payouts and cushion
 Payout conditions, cushion and caps.
-Updated over 3 weeks ago
+Updated today
 Table of contents
 Payout conditions
 6 trading days, each with at least $200 (25K), $250 (50K), $500 (100K) or $750 (150K) of net profit.
@@ -41,7 +41,7 @@ $8,700
 Example
 50K at $54,000: $54,000 minus $50,000 minus the $1,500 cushion leaves $2,500, the 1st payout cap.
 After a payout
-Trading days restart from zero. You can request again after at least 1 day. Profit split: 100%.
+Trading days restart from zero. You can request again after at least 1 day. Profit split: 90%, or 100% if you select the profit split add-on at checkout.
 Related Articles
 Elite payouts
 Prime funded stage and payouts

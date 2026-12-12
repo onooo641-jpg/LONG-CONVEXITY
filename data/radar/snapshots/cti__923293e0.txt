@@ -72,7 +72,6 @@ My program:
 All programs
 1-Step
 2-Step
-3-Step
 Instant Funding
 Direct Funding
 Support is online
@@ -101,17 +100,17 @@ Getting paid
 Payouts, Wallet and withdrawals.
 Top questions this week
 From what traders asked our support team
-1 How Do I Request a Payout?
-2 Completing Your KYC
-3 Max Daily Drawdown (MDD)
+1 Direct Funding
+2 How Do I Request a Payout?
+3 Completing Your KYC
 4 Does CTI Allow EA Trading?
-5 30-Day Inactivity Period
+5 Max Daily Drawdown (MDD)
 Browse by topic
-All 53 articles
+All 52 articles
 Why CTI?
 3
 Choose a Funding Program
-5
+4
 Getting Started
 9
 Getting Funded
