@@ -48,6 +48,36 @@ NinjaTrader restarts mid-session it rebuilds the day from history and will not s
 re-attach to an order already working: check the account's orders by hand after any restart. The Python bot's extras
 (payout alert, journal, news blackout, restart recovery) are not in this file.
 
+### API desk check against NinjaTrader's official reference (2026-12-12)
+
+Source: developer.ninjatrader.com/docs/desktop/<member>, rendered on GitHub (`data/public/render_nt_api_ref.json.gz`).
+Every member LtfSweepZ.cs uses was compared with its documented signature and usage rules. **No mismatch found.**
+
+| Used in the port | Official reference | OK |
+|---|---|---|
+| `EnterLongLimit/EnterShortLimit(0, true, qty, e, Sig)` | `(int barsInProgressIndex, bool isLiveUntilCancelled, int quantity, double limitPrice, string signalName)`. `isLiveUntilCancelled=true` keeps the order alive past the bar; without it a managed limit expires at the end of the bar | yes |
+| `SetStopLoss(Sig, CalculationMode.Price, price, false)` called before the entry | `(string fromEntrySignal, CalculationMode mode, double value, bool isSimulatedStop)`; "should be called prior to submitting the associated entry order"; stop + target go out as OCO | yes |
+| `SetProfitTarget(Sig, CalculationMode.Price, price)` | `(string fromEntrySignal, CalculationMode mode, double value)` | yes |
+| `ExitLong/ExitShort("Flat", Sig)` | `(string signalName, string fromEntrySignal)`; Set() stop/target are cancelled automatically when the position is closed by another exit | yes |
+| `CancelOrder(entryOrder)`; reference kept from `OnOrderUpdate` by `order.Name` | `CancelOrder(Order)`; the docs advise assigning the order in OnOrderUpdate and matching by name | yes |
+| `OnOrderUpdate(Order, double, double, int, int, double, OrderState, DateTime, ErrorCode, string)` | identical signature | yes |
+| `OrderState.Working/Accepted/PartFilled/Filled/Cancelled/Rejected` | all listed values | yes |
+| `GetCurrentAsk()/GetCurrentBid()` only in State.Realtime | returns the close of the bar in history; the port returns before this in history | yes |
+| `Bars.IsLastBarOfSession` with `Calculate.OnBarClose` | read-only bool; always true on the live bar only with OnEachTick/OnPriceChange, so OnBarClose is the right setting | yes |
+| `TimeInForce = TimeInForce.Day` | Day = cancelled by the broker at session end; default is Gtc; an unsupported TIF is rejected by the broker (CME futures support Day) | yes |
+| `IsExitOnSessionCloseStrategy = true; ExitOnSessionCloseSeconds = 30` in SetDefaults | must be set in SetDefaults/Configure; the official example uses exactly these values | yes |
+| `Calculate`, `EntriesPerDirection = 1`, `BarsRequiredToTrade = 0`, `StartBehavior.WaitUntilFlat`, `RealtimeErrorHandling.StopCancelClose` | all valid enum values / ints set in SetDefaults; StopCancelClose is the default (stop, cancel, flatten on a rejection) | yes |
+| `Account.Get(AccountItem.NetLiquidation, Currency.UsDollar)` | `Get(AccountItem itemType, Cbi.Currency currency)`; NetLiquidation listed | yes |
+| `Instrument.MasterInstrument.PointValue`, `Time[0]`, `CurrentBar`, `BarsInProgress`, `State`, `Print` | as documented | yes |
+
+Still not checked: compiling against the real DLLs and behaviour inside NinjaTrader (needs NinjaTrader on Jx's PC).
+
+**NinjaTrader access without a licence (official pages, 2026-12-12).** Lucid evaluations bought with **NinjaTrader Prop**
+chosen as the platform come with a NinjaTrader Prop login from Lucid (ninjatrader.com/ufc), described as desktop +
+"automated trading strategies" (prop.ninjatrader.com/find-a-prop-firm). New Lucid traders also get 50% off any two
+evaluations that way. Lucid's help centre: "Automated trading systems and trade copiers are permitted." Not verified:
+that NinjaScript strategies run under that login without a paid plan; check at first login.
+
 ## SessionOrbJx.cs: Jx's ES NY session stream (draft)
 
 Ports `strategies/session_orb.py`. Compiles against the stand-ins; trades not checked against the generator yet.
