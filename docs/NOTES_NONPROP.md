@@ -5,6 +5,21 @@ Earlier non-prop entries (before 2026-11-21) are in `docs/NOTES_JX.md`; the liqu
 verdict sections ("Liquidation test #100: verdict", "Liquidation shadow test: …") stay there as registered.
 New non-prop write-ups start below.
 
+## Radar week 4 (2026-12-12)
+
+Non-prop work is parked by Jx (2026-12-07), so steps 1, 3 and 4 (scanner fixes, test queue, near-miss review) were
+not run; the daily radar kept running (7 runs, 5–11 Dec, all succeeded). Only the prop-firm review (step 2) was done.
+
+- **Plan firms.** Lucid: one wording change, "New Live Structure" (16558826, 9 Dec): the live bonus still needs 20
+  trading days at 90/10 and now warns that "contract flipping" may forfeit it (recorded in NOTES_JX 9 Dec; the bonus
+  never pays in the backtest, so the plan is unchanged). All other Lucid diffs are "Updated over N weeks ago" stamps.
+  Topstep: 50% off until 31 Dec (help.topstep.com 14289835), static Trading Combines / Challenge pages; Topstep stays
+  out of the plan. DayTraders: payouts-page amounts and new S2F pages (not in the plan).
+- **Automation policy.** No written change at any tracked firm; docs/radar/prop_firms.csv unchanged.
+- **Also this week (prop):** NinjaTrader's own pages: Lucid evaluations bought with NinjaTrader Prop as the platform get
+  50% off two (new traders) and come with the NinjaTrader login (NOTES_JX NTLICENCE).
+- **Tests:** none (non-prop parked). **Flag to Jx:** no flag.
+
 ## Radar week 3 (2026-12-05, written 2026-12-07)
 
 **Runs:**
