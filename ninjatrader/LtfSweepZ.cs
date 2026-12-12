@@ -1,5 +1,6 @@
 // LtfSweepZ: the friend's strategy Z (strategies/ltf_sweep.py, default settings) as a NinjaTrader 8 strategy, so the
-// Lucid account can run without CrossTrade ($49/mo). DRAFT: not compiled or run by anyone yet.
+// Lucid account can run without CrossTrade ($49/mo). Checked offline only (mono + stand-ins, scripts/zport_cs_check.py and
+// scripts/zport_nt_emulate.py); never compiled or run inside NinjaTrader itself.
 //
 // The logic is a line-for-line translation of scripts/zport_parity.py `Stream`, which reproduces the research/live-bot
 // order generator exactly (same time, side, entry, stop, target) on every order 2016-2026: docs/jx_runs/zport_parity.txt.
@@ -60,7 +61,9 @@ namespace NinjaTrader.NinjaScript.Strategies
                 Calculate = Calculate.OnBarClose;
                 EntriesPerDirection = 1;
                 EntryHandling = EntryHandling.AllEntries;
-                IsExitOnSessionCloseStrategy = false;            // flat at 16:00 ET is done below
+                IsExitOnSessionCloseStrategy = true;             // safety net only: flat at 16:00 ET is done below; this
+                ExitOnSessionCloseSeconds = 30;                  // also flattens before a holiday early close (ETH template)
+                TimeInForce = TimeInForce.Day;                   // as the Python bot: an entry never survives a session break
                 BarsRequiredToTrade = 0;
                 StartBehavior = StartBehavior.WaitUntilFlat;
                 RealtimeErrorHandling = RealtimeErrorHandling.StopCancelClose;
@@ -76,7 +79,9 @@ namespace NinjaTrader.NinjaScript.Strategies
             if (BarsInProgress != 0 || CurrentBar < 1)
                 return;
             // NinjaTrader stamps a bar at its CLOSE in the PC's time zone; the Python model uses the bar's OPEN in New York.
-            DateTime openEt = TimeZoneInfo.ConvertTime(Time[0].AddMinutes(-1), Core.Globals.GeneralOptions.TimeZoneInfo, Eastern);
+            // SpecifyKind: ConvertTime throws if a Local/Utc-kind time is converted from a different source zone.
+            DateTime openEt = TimeZoneInfo.ConvertTime(DateTime.SpecifyKind(Time[0].AddMinutes(-1), DateTimeKind.Unspecified),
+                                                       Core.Globals.GeneralOptions.TimeZoneInfo, Eastern);
             double o = Open[0], hi = High[0], low = Low[0], c = Close[0];
 
             // --- 15-minute pool: extreme of the previous LookbackCandles completed candles ---
@@ -214,6 +219,12 @@ namespace NinjaTrader.NinjaScript.Strategies
                                         e + d * tgtTicks * tick, entry);
             if (qty < 1) { Print("Z skipped (under one contract): " + line); return; }
             if (State != State.Realtime) { Print("Z (history, not sent): " + line); return; }
+            // As the backtest (skip_marketable_entries): if the market is already through the limit when the order would
+            // go in, the retracement it waits for never happened -- skip. With Calculate.OnBarClose this runs on the
+            // first tick of the next bar, so bid/ask here stand for that bar's open. Those trades lost $30.5K over
+            // 2016-23 at $1,300 (docs/jx_runs/zport_nt_emulate.txt).
+            double px = d == 1 ? GetCurrentAsk() : GetCurrentBid();
+            if (px > 0 && (d == 1 ? px < e : px > e)) { Print("Z skipped (market already through the entry): " + line); return; }
             SetStopLoss(Sig, CalculationMode.Price, e - d * stopTicks * tick, false);
             SetProfitTarget(Sig, CalculationMode.Price, e + d * tgtTicks * tick);
             entryOrder = d == 1 ? EnterLongLimit(0, true, qty, e, Sig) : EnterShortLimit(0, true, qty, e, Sig);
@@ -233,8 +244,18 @@ namespace NinjaTrader.NinjaScript.Strategies
         private void ManageOpen(int m)
         {
             if (State != State.Realtime) return;
-            if (m + 1 >= EntryDeadline && entryOrder != null && Position.MarketPosition == MarketPosition.Flat
-                && (entryOrder.OrderState == OrderState.Working || entryOrder.OrderState == OrderState.Accepted))
+            // Holiday early close (13:00 ET halt): no bar arrives at 15:30, so cancel at the session's last bar instead of
+            // letting the entry rest until the 18:00 reopen. (The position itself: IsExitOnSessionCloseStrategy.)
+            if (Bars.IsLastBarOfSession && entryOrder != null
+                && (entryOrder.OrderState == OrderState.Working || entryOrder.OrderState == OrderState.Accepted
+                    || entryOrder.OrderState == OrderState.PartFilled))
+            {
+                CancelOrder(entryOrder); Print("Z: entry cancelled at the session's last bar (early close)");
+            }
+            // At the deadline cancel whatever of the entry is still working, also the unfilled rest of a part fill.
+            if (m + 1 >= EntryDeadline && entryOrder != null
+                && (entryOrder.OrderState == OrderState.Working || entryOrder.OrderState == OrderState.Accepted
+                    || entryOrder.OrderState == OrderState.PartFilled))
             {
                 CancelOrder(entryOrder); Print("Z: unfilled order cancelled at the entry deadline");
             }
@@ -248,8 +269,11 @@ namespace NinjaTrader.NinjaScript.Strategies
                                               double averageFillPrice, OrderState orderState, DateTime time, ErrorCode error,
                                               string comment)
         {
-            if (order.Name == Sig && (orderState == OrderState.Rejected || orderState == OrderState.Cancelled))
+            if (order.Name != Sig) return;
+            if (orderState == OrderState.Rejected || orderState == OrderState.Cancelled || orderState == OrderState.Filled)
                 entryOrder = null;
+            else if (entryOrder == null)
+                entryOrder = order;                              // NinjaTrader's advice: keep the reference from OnOrderUpdate
         }
 
         #region Properties

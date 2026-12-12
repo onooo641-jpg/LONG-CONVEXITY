@@ -1,0 +1,9 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ZPORT order-handling check from 2016-01-01: backtest orders 2744, emulated NinjaTrader trades 2194
+      1  1530 (backtest fills in the 15:30 bar, bots cancelled)
+   2174  IDENTICAL trade
+    549  both unfilled
+      1  early close (holiday): NinjaTrader's session-close exit = backtest's last bar
+     19  timeexit (same trade; exit 1 bar apart by design)
+
+VERDICT ZPORT orders: NO UNEXPLAINED DIFFERENCE
