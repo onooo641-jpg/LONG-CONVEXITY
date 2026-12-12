@@ -339,8 +339,16 @@ and run things there. This file carries the context between them.
 4. On the PC: `git pull`, then `uv run python -m bridge.live --preflight --risk 1300` with the variables above. The expected result is `PREFLIGHT PASSED` with one `[WARN] consistency target`: a $1,300 winning day lifts the evaluation target to about $3,250, which the model already prices. Then
    `--exit-test` on Sim101, which is still open: there is no `exit_probe_ok` in NOTES_JX.
 5. Run `--roundtrip` once on the Lucid account; it places one far-off 1-lot order and cancels it.
-6. Run a dry run for 1–2 nights on the Lucid account without `--live`. Compare the journal with the forward_822
-   `ltf_sweep` rows.
+   **This is also the licence check (2026-12-12):** CrossTrade places orders through NinjaTrader itself, so a
+   `roundtrip_ok` proves NinjaTrader can trade the Lucid account. If it fails, or NinjaTrader shows a plan/licence
+   prompt, do not pay anything: stop and push the journal (`git pull` then run the bot once; it uploads itself).
+6. Run a dry run for 1–2 nights on the Lucid account without `--live`. **Automatic since 2026-12-12:** after each
+   session the bot pushes a redacted copy of its journal to `data/live/journal_<market>_<strategy>_<hash>.jsonl`
+   (bridge/journal_upload.py; account names, tokens and e-mails removed; from a temporary worktree, so the checkout is
+   not touched; `BRIDGE_JOURNAL_PUSH=0` turns it off). The 2-hourly check-in runs `uv run python -m scripts.live_check`,
+   which compares each day with the forward_822 `ltf_sweep` row and flags late orders (> 45 s). STOP on any day means
+   stop trading until that day is explained. Needs: `git push` works from the PC without a password prompt (it
+   fails fast if not; then the journal is copied by hand).
 7. Then add `--live`.
 
 **Facts confirmed 2026-12-10.**
@@ -358,8 +366,8 @@ and run things there. This file carries the context between them.
   "mobile app, web, and desktop ... custom indicators, and automated trading strategies" (find-a-prop-firm page).
   Reading: with NinjaTrader Prop chosen, the Lucid login itself opens NinjaTrader Desktop, so no paid NinjaTrader
   licence should be needed for the account. **Not verified**: that NinjaScript strategies and the CrossTrade add-on run
-  under a NinjaTrader Prop login, and whether commissions differ from the CQG route. Jx checks for a licence prompt
-  at first login, as before.
+  under a NinjaTrader Prop login, and whether commissions differ from the CQG route. Step 5's `--roundtrip` settles
+  it: a `roundtrip_ok` means NinjaTrader trades the account.
 - So: at checkout pick **NinjaTrader Prop** (not CQG/other platforms). This gets the discount and the NinjaTrader access
   in one step.
 

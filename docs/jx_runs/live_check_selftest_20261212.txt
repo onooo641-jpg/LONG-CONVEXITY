@@ -1,0 +1,48 @@
+== 1. clean run
+LIVECHECK: 1 journal file(s), model ltf_sweep, 40 trading day(s)
+  2016-04-20  OK      bot buy 40 @ 4542.75 stop 4541.25 tgt 4544.25 | forward buy @ 4542.75 stop 4541.25 tgt 4544.25 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2016-05-18  OK      bot sell 40 @ 4347.25 stop 4352.0 tgt 4342.5 | forward sell @ 4347.25 stop 4352.0 tgt 4342.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2016-12-05  OK      bot sell 40 @ 4778.75 stop 4788.5 tgt 4768.75 | forward sell @ 4778.75 stop 4788.5 tgt 4768.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2017-05-04  OK      bot buy 40 @ 5611.0 stop 5603.25 tgt 5619.0 | forward buy @ 5611.0 stop 5603.25 tgt 5619.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2017-05-08  OK      bot buy 40 @ 5640.75 stop 5636.75 tgt 5644.75 | forward buy @ 5640.75 stop 5636.75 tgt 5644.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2017-06-14  OK      bot buy 40 @ 5764.75 stop 5754.25 tgt 5775.25 | forward buy @ 5764.75 stop 5754.25 tgt 5775.25 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2017-07-19  OK      bot sell 40 @ 5919.0 stop 5924.5 tgt 5913.25 | forward sell @ 5919.0 stop 5924.5 tgt 5913.25 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2018-03-15  OK      bot buy 37 @ 7055.0 stop 7037.5 tgt 7072.75 | forward buy @ 7055.0 stop 7037.5 tgt 7072.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2018-09-03  OK      bot sell 40 @ 7678.0 stop 7680.0 tgt 7675.75 | forward sell @ 7678.0 stop 7680.0 tgt 7675.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2018-10-04  OK      bot buy 40 @ 7588.25 stop 7575.75 tgt 7600.75 | forward buy @ 7588.25 stop 7575.75 tgt 7600.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2018-11-05  OK      bot sell 40 @ 6913.75 stop 6924.5 tgt 6902.75 | forward sell @ 6913.75 stop 6924.5 tgt 6902.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2018-12-06  OK      bot buy 39 @ 6649.0 stop 6632.5 tgt 6665.5 | forward buy @ 6649.0 stop 6632.5 tgt 6665.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2019-04-10  OK      bot sell 40 @ 7627.5 stop 7631.5 tgt 7623.5 | forward sell @ 7627.5 stop 7631.5 tgt 7623.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2019-05-07  OK      bot buy 40 @ 7689.75 stop 7681.0 tgt 7698.5 | forward buy @ 7689.75 stop 7681.0 tgt 7698.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2019-07-23  OK      bot buy 40 @ 7918.75 stop 7912.75 tgt 7924.75 | forward buy @ 7918.75 stop 7912.75 tgt 7924.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2020-02-21  OK      bot buy 20 @ 9503.25 stop 9471.75 tgt 9535.0 | forward buy @ 9503.25 stop 9471.75 tgt 9535.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2020-05-12  OK      bot buy 40 @ 9266.0 stop 9250.0 tgt 9282.0 | forward buy @ 9266.0 stop 9250.0 tgt 9282.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2020-05-25  OK      no setup on either side
+  2020-07-16  OK      bot sell 24 @ 10573.75 stop 10600.75 tgt 10546.75 | forward sell @ 10573.75 stop 10600.75 tgt 10546.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2020-11-17  OK      bot buy 22 @ 11989.5 stop 11960.5 tgt 12018.5 | forward buy @ 11989.5 stop 11960.5 tgt 12018.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2020-11-24  OK      bot buy 40 @ 11887.75 stop 11871.75 tgt 11903.75 | forward buy @ 11887.75 stop 11871.75 tgt 11903.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2021-01-21  OK      bot buy 21 @ 13312.5 stop 13282.25 tgt 13343.0 | forward buy @ 13312.5 stop 13282.25 tgt 13343.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2021-06-10  OK      bot sell 40 @ 13923.75 stop 13936.5 tgt 13910.75 | forward sell @ 13923.75 stop 13936.5 tgt 13910.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2021-06-22  OK      bot sell 40 @ 14173.5 stop 14185.75 tgt 14161.25 | forward sell @ 14173.5 stop 14185.75 tgt 14161.25 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2021-10-19  OK      bot sell 38 @ 15345.75 stop 15362.75 tgt 15328.75 | forward sell @ 15345.75 stop 15362.75 tgt 15328.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2021-11-26  OK      bot sell 10 @ 16227.25 stop 16291.0 tgt 16163.5 | forward sell @ 16227.25 stop 16291.0 tgt 16163.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2022-12-01  OK      bot sell 31 @ 12125.5 stop 12146.0 tgt 12104.75 | forward sell @ 12125.5 stop 12146.0 tgt 12104.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2024-01-25  OK      bot buy 23 @ 17676.5 stop 17648.25 tgt 17705.0 | forward buy @ 17676.5 stop 17648.25 tgt 17705.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2024-02-08  OK      bot sell 32 @ 17846.75 stop 17867.0 tgt 17826.25 | forward sell @ 17846.75 stop 17867.0 tgt 17826.25 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2024-07-02  OK      bot sell 20 @ 20064.5 stop 20096.75 tgt 20032.0 | forward sell @ 20064.5 stop 20096.75 tgt 20032.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2024-10-21  OK      bot sell 24 @ 20523.75 stop 20550.75 tgt 20496.75 | forward sell @ 20523.75 stop 20550.75 tgt 20496.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2024-10-22  OK      bot sell 38 @ 20586.5 stop 20603.25 tgt 20569.5 | forward sell @ 20586.5 stop 20603.25 tgt 20569.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2024-11-18  OK      bot buy 37 @ 20517.5 stop 20500.0 tgt 20535.0 | forward buy @ 20517.5 stop 20500.0 tgt 20535.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2025-01-07  OK      bot sell 15 @ 21766.0 stop 21807.0 tgt 21724.75 | forward sell @ 21766.0 stop 21807.0 tgt 21724.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2025-04-23  OK      bot sell 12 @ 19071.25 stop 19123.25 tgt 19019.25 | forward sell @ 19071.25 stop 19123.25 tgt 19019.25 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2025-04-24  OK      no setup on either side
+  2025-10-10  OK      bot sell 25 @ 25363.0 stop 25389.0 tgt 25336.75 | forward sell @ 25363.0 stop 25389.0 tgt 25336.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2026-02-25  OK      bot sell 18 @ 25327.5 stop 25362.75 tgt 25292.0 | forward sell @ 25327.5 stop 25362.75 tgt 25292.0 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2026-02-26  OK      bot buy 8 @ 24945.75 stop 24870.0 tgt 25021.75 | forward buy @ 24945.75 stop 24870.0 tgt 25021.75 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+  2026-07-20  OK      bot sell 22 @ 29165.0 stop 29193.5 tgt 29136.5 | forward sell @ 29165.0 stop 29193.5 tgt 29136.5 | diff entry 0.00 stop 0.00 target 0.00 | dry run
+VERDICT LIVECHECK: OK (OK 40)
+
+== 2flip: 2016-04-20 expected STOP got STOP: ok
+== 2drop: 2016-05-18 expected STOP got STOP: ok
+== 2crash: 2016-12-05 expected STOP got STOP: ok
+== 2late: 2017-05-04 expected CHECK got CHECK: ok

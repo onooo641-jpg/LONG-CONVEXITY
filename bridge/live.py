@@ -937,6 +937,12 @@ def authenticate_or_journal(broker, journal, tries: int = 3, wait_s: float = 30.
                 sleep(wait_s)
     return False
 
+def _upload_probe(args, cfg, journal) -> None:
+    """Probe results (roundtrip_ok settles the NinjaTrader access question) reach the repo like a session's journal."""
+    from bridge.journal_upload import upload, upload_label
+    log.info("journal upload: %s", upload(args.journal, engine_id=upload_label(cfg), journal=journal))
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--live", action="store_true",
@@ -1012,6 +1018,7 @@ def main(argv=None) -> int:
         ok = exit_probe(cfg, broker, journal)
         print(f"exit test {'OK' if ok else 'FAILED'} (account {cfg.account_name}, contract {cfg.contract_id}); "
               "details in the journal")
+        _upload_probe(args, cfg, journal)
         return 0 if ok else 1
 
     if args.bracket_test:
@@ -1027,6 +1034,7 @@ def main(argv=None) -> int:
             ok = bracket_probe(cfg, broker, journal)
         print(f"bracket test {'OK' if ok else 'FAILED'} (account {cfg.account_id or cfg.account_name}, contract {cfg.contract_id}); "
               "details in the journal")
+        _upload_probe(args, cfg, journal)
         return 0 if ok else 1
 
     if args.roundtrip:
@@ -1039,6 +1047,7 @@ def main(argv=None) -> int:
         print(f"roundtrip {'OK -- proof written to ' + str(proof_path(cfg)) if ok else 'FAILED'}"
               f" (account {cfg.account_id or cfg.account_name}, contract {cfg.contract_id}); "
               "details in the journal")
+        _upload_probe(args, cfg, journal)
         return 0 if ok else 1
 
     journal = Journal(args.journal, notify=Notifier())
@@ -1071,6 +1080,11 @@ def main(argv=None) -> int:
     except KeyboardInterrupt:
         log.info("interrupted; cancelling anything still resting")
         engine.close_out(pd.Timestamp.now(tz="UTC"))
+    finally:
+        # After the loop, never during it: a redacted copy of the journal goes to the repo for the daily
+        # live-vs-forward check (scripts/live_check.py). Never raises; BRIDGE_JOURNAL_PUSH=0 turns it off.
+        from bridge.journal_upload import upload, upload_label
+        log.info("journal upload: %s", upload(args.journal, engine_id=upload_label(cfg), journal=journal))
 
     # The exit code is what a shutdown wrapper reads, so it has to mean exactly
     # one thing: nothing of ours is open. Anything else -- an error, an
