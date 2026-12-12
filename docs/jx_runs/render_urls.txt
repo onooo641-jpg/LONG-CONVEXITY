@@ -1,10 +1,45 @@
-https://crosstrade.io/pricing: 200, text 8112, links 63
-https://crosstrade.io/: 200, text 32592, links 69
-https://docs.crosstrade.io/: 200, text 1121, links 40
+https://support.ninjatrader.com/s/article/How-Migrate-License-Key-Into-Latest-Version-NinjaTrader-Desktop: error: TimeoutError, text 0, links 0
+https://support.ninjatrader.com/s/article/Connecting-To-Evaluation-Services-via-Rithmic-Connection?language=en_US: error: TimeoutError, text 0, links 0
+https://support.ninjatrader.com/s/article/NinjaTrader-Desktop-Installation-Guide?language=en_US: 200, text 9793, links 33
+https://prop.ninjatrader.com/guides/prop-trading-platform-guide/: 200, text 14686, links 46
+https://prop.ninjatrader.com/find-a-prop-firm/: 200, text 14938, links 81
+https://ninjatrader.com/ufc/: 200, text 12491, links 90
 https://ninjatrader.com/pricing/: 200, text 10613, links 95
-https://ninjatrader.com/pricing/ninjatrader-platform/: 404, text 5383, links 89
-https://ninjatrader.com/futures/blogs/prop-firm-trading-with-ninjatrader/: 404, text 5383, links 89
-https://support.ninjatrader.com/s/article/Do-I-need-a-license-key-to-trade-a-prop-firm-account: 404, text 916, links 9
-https://support.lucidtrading.com/en/articles/11404614-lucid-trading-supported-platforms: 200, text 1084, links 11
-https://support.lucidtrading.com/en/?q=ninjatrader: 200, text 451, links 6
-wrote render_nt_crosstrade_cost.json.gz: 9 pages
+https://support.lucidtrading.com/en/?q=license: 200, text 173, links 5
+https://support.lucidtrading.com/en/?q=tradovate: 200, text 571, links 7
+https://ninjatrader.com/support/helpGuides/nt8/enterlonglimit.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/entershortlimit.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/setstoploss.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/setprofittarget.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/exitlong.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/exitshort.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/cancelorder.htm: 404, text 252, links 1
+https://ninjatrader.com/support/helpGuides/nt8/getcurrentask.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/getcurrentbid.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/islastbarofsession.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/timeinforce.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/isexitonsessionclosestrategy.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/exitonsessionclosesecs.htm: 404, text 252, links 1
+https://ninjatrader.com/support/helpGuides/nt8/onorderupdate.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/orderstate.htm: 404, text 252, links 1
+https://ninjatrader.com/support/helpGuides/nt8/order.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/startbehavior.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/realtimeerrorhandling.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/calculate.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/entrieshandling.htm: 404, text 252, links 1
+https://ninjatrader.com/support/helpGuides/nt8/entriesperdirection.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/barsrequiredtotrade.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/get.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/accountitem.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/position_marketposition.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/marketposition.htm: 404, text 252, links 1
+https://ninjatrader.com/support/helpGuides/nt8/ticksize.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/pointvalue.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/time.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/state.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/onstatechange.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/barsinprogress.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/currentbar.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/print.htm: 200, text 1, links 0
+https://ninjatrader.com/support/helpGuides/nt8/ninjascriptproperty.htm: 404, text 252, links 1
+wrote render_nt_licence_api.json.gz: 44 pages
