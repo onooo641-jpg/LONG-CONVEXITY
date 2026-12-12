@@ -72,3 +72,7 @@
 {"block_seen": 530459408, "chain": "arbitrum", "detect_ms": 792, "hf": 0.9884430409409278, "n_ready": 530459412, "sim": null, "user": "0x22d023e1183833d263369dd45fc45e27c962613a", "ver": 2, "wall": 1796477773.7050686}
 {"block_seen": 530459440, "chain": "arbitrum", "detect_ms": 769, "hf": 0.9888957856702126, "n_ready": 530459442, "sim": null, "user": "0x22d023e1183833d263369dd45fc45e27c962613a", "ver": 2, "wall": 1796477781.5040126}
 {"block_seen": 530586627, "chain": "arbitrum", "detect_ms": 765, "hf": 0.6305679349374369, "n_ready": 530586629, "sim": null, "user": "0x2032994d925dd3624721c00c5a983a7111effef9", "ver": 2, "wall": 1796510061.4067695}
+{"block_seen": 532766348, "chain": "arbitrum", "detect_ms": 25828, "hf": 0.2740851990104117, "n_ready": 532766437, "sim": null, "user": "0x45764fd7927e40b28f8038d1375a69aef22b2db3", "ver": 2, "wall": 1797108415.8377626}
+{"block_seen": 532766348, "chain": "arbitrum", "detect_ms": 26149, "hf": 0.3165481392195269, "n_ready": 532766439, "sim": null, "user": "0x558b449a8dac6eb3ffcb5eaa61c47f3185e78a9b", "ver": 2, "wall": 1797108416.1586082}
+{"block_seen": 532766439, "chain": "arbitrum", "detect_ms": 173362, "hf": 0.8948922176460571, "n_ready": 532766965, "sim": null, "user": "0x0d46de67f54645cb4d3f5562534fb6efcd2eb403", "ver": 2, "wall": 1797108589.5234249}
+{"block_seen": 532766439, "chain": "arbitrum", "detect_ms": 173675, "hf": 0.9258846449197349, "n_ready": 532766967, "sim": null, "user": "0x0ded4a9cccf818b6c200cc53a15842c2c0933bd1", "ver": 2, "wall": 1797108589.836895}
