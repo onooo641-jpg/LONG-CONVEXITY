@@ -29,7 +29,7 @@ Sign in Start
 Payout Transparency
 We send USDT payouts on Tron or Solana and USDC payouts on Solana or Arbitrum. The ones we publish for verification are the Solana payouts, with public transaction links you can check yourself. Traders can hide their name and transaction id in the user account.
 Total Paid to Traders
-$10,027,314
+$10,041,364
 Profit-split payouts to funded traders since 2023.
 On-Chain Payouts
 $1,923,397
@@ -40,13 +40,13 @@ $7,551
 View on Solscan
 Biggest single payout in the last 90 days.
 Average Payout
-$1,491
+$1,492
 Average amount received per payout across all funded traders.
 Paid in the Last 30 Days
-$525,763
+$520,336
 Sent to funded traders in the last 30 days.
 Avg. Payout Processing Time
-15h 53m
+15h 54m
 From request to on-chain confirmation.
 Payout Requests Approved
 99.8%
@@ -59,20 +59,20 @@ Cumulative Daily
 7d 30d 90d All
 Payouts to funded traders over time.
 Total Paid
-$10,027,314
+$10,041,364
 Verify Payouts
 Payouts sent on Solana carry a public transaction id.
 Time Network TXID Amount Verify
-2 hours ago Solana KBZS7Y…LpDfBx $878.35 Solscan
-2 hours ago Solana 3JXywB…gfBMG2 $1,181.15 Solscan
-2 hours ago Solana x3JLHP…uA3E5g $71.00 Solscan
-2 hours ago Solana KRoyNE…7yuT4D $2,539.72 Solscan
-2 hours ago Solana 5vojFs…R29QZ4 $2,500.00 Solscan
-2 hours ago Solana J1QGAd…rpNGFf $61.28 Solscan
-2 hours ago Solana 3H3kQF…w2SmNd $257.58 Solscan
-2 hours ago Solana 4qyEEh…ELuWN9 $138.02 Solscan
-2 hours ago Solana 5JFqjc…yRFvWK $400.00 Solscan
-3 hours ago Solana 34KGhY…4D2qm6 $63.26 Solscan
+1 day ago Solana KBZS7Y…LpDfBx $878.35 Solscan
+1 day ago Solana 3JXywB…gfBMG2 $1,181.15 Solscan
+1 day ago Solana x3JLHP…uA3E5g $71.00 Solscan
+1 day ago Solana KRoyNE…7yuT4D $2,539.72 Solscan
+1 day ago Solana 5vojFs…R29QZ4 $2,500.00 Solscan
+1 day ago Solana J1QGAd…rpNGFf $61.28 Solscan
+1 day ago Solana 3H3kQF…w2SmNd $257.58 Solscan
+1 day ago Solana 4qyEEh…ELuWN9 $138.02 Solscan
+1 day ago Solana 5JFqjc…yRFvWK $400.00 Solscan
+1 day ago Solana 34KGhY…4D2qm6 $63.26 Solscan
 Page 1 of 254 Previous Next
 On-Chain Wallets
 Wallet

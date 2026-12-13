@@ -33,8 +33,6 @@ Arbitrage
 Exploiting platform freezes, data delays, or price feed errors.
 4. HFT (High-Frequency Trading)
 Strategies that enter and exit positions in sub-second intervals to exploit server latency.
-Related Articles
-What trading behaviors are prohibited?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Blueberry Futures

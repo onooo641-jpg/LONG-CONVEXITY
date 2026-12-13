@@ -81,7 +81,7 @@ Express Live is a simulated trading program. The balance is simulated capital, n
 Related Articles
 Elite drawdown, daily loss limit and contracts
 Elite checkout options
-OLD Instant drawdown and staying active
+Nitro rules at a glance
 Live accounts: loss floor, cushion and reserve
 Live account rules and costs
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

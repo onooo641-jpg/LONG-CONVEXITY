@@ -12,6 +12,8 @@ Phidias PropFirm
 Votre accès au trading institutionnel
 Continuer avec Google
 ou
+ou
+Se connecter avec une passkey
 Connexion
 Accédez à votre espace de trading
 Adresse email

@@ -53,7 +53,7 @@ Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaime
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Consistency
-EOD Consistency
+Static Consistency
 Spark Evaluation
 Spark Pro Account
 Spark Payouts

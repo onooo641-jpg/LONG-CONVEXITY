@@ -25,7 +25,7 @@ Getting Started
 Topstep Labs
 Topstep Labs
 Real experiments. Limited drops. Built with the community.
-Updated yesterday
+Updated this week
 Table of contents
 The Basics
 Topstep is always innovating — and Topstep Labs is where that shows up first. You've probably had ideas a prop firm should try. An account structure that made sense. A feature that could help. A program you wished existed. Labs is where those ideas get tested for real.
@@ -1428,7 +1428,7 @@ Is there an expiration date?
 The Trading Combine expires and closes 90 days after purchase. The XFA has no set expiration date.
 Related Articles
 What is the Maximum Loss Limit?
-Topstep Pricing and Payment Questions
+Risk Adjustments: High Risk/High Volatility
 What is a Pro Account?
 Topstep Challenges
 Topstep Limited Products

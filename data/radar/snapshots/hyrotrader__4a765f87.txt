@@ -22,7 +22,7 @@ About Us Our mission & vision
 Support Get instant help
 Sign in Free trial
 Sign in Start
-Last updated: December 6, 2026
+Last updated: December 13, 2026
 Terms and Conditions
 Table of contents 1. Preamble
 2. Definitions
@@ -459,7 +459,7 @@ Where sanctions screening, tax certification, or an investigation under §10 is 
 12. Restricted Jurisdictions
 12.1 Prohibited Jurisdictions (hard block)
 The Service is not available to, and you must not use the Service if you are a resident of, citizen of, incorporated in, or currently located in, any of the following jurisdictions:
-Afghanistan, Belarus, Burma (Myanmar), Central African Republic, Cuba, Democratic Republic of the Congo, Eritrea, Ethiopia, Haiti, Iran, Iraq, Lebanon, Libya, Nicaragua, North Korea, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe, and the following regions of Ukraine: Crimea, Donetsk, Kherson, Luhansk, Zaporizhzhia.
+Afghanistan, Belarus, Burma (Myanmar), Central African Republic, Cuba, Democratic Republic of the Congo, Eritrea, Ethiopia, Haiti, Iran, Iraq, Lebanon, Libya, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe, and the following regions of Ukraine: Crimea, Donetsk, Kherson, Luhansk, Zaporizhzhia.
 12.2 Restricted Jurisdictions (enhanced due diligence)
 In addition to the Prohibited Jurisdictions in §12.1, the Service is subject to enhanced due diligence, and may be refused or provided on a case-by-case basis where the Provider, acting reasonably, considers it necessary to comply with Applicable Law, to manage sanctions or financial-crime risk, or to protect the integrity of the Service, in respect of any person resident in, a citizen of, or located in:
 (a) any jurisdiction subject to a Financial Action Task Force ("FATF") call for action or listed by the FATF as being under increased monitoring; (b) any jurisdiction subject to sectoral or targeted sanctions imposed by the United Arab Emirates, the United Nations Security Council, the European Union, the United Kingdom, or the United States that are relevant to the Service; and (c) any further jurisdiction designated by the Provider and published in the Restricted Jurisdictions List on the Platform.
