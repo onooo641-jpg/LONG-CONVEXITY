@@ -1,0 +1,23 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ROTATEZ3: 5 LucidFlex 50K accounts, multi-account variations; $/yr after FX and one CrossTrade, worse of on-time / 1 min late; cash = worst need 2016-26
+
+  variant      SEARCH   VALIDATE    HOLDOUT  worst cash  HOLDOUT/cash  payouts/yr  max gap  >18d  >30d  hedge skips
+  copies        8,979     17,257     31,321      12,012          2.6x        30.1        -     -     -            0
+  MIXRISK       4,255      6,441     23,330      16,093          1.4x        24.8        -     -     -            0
+  Z4W1          7,740     20,993     27,094      10,572          2.6x        26.9        -     -     -           40
+  Z3W2          6,501     24,729     27,705       9,132          3.0x        28.3        -     -     -           40
+  SEQ           9,468     17,915     30,552       9,530          3.2x        29.0        -     -     -            0
+  EVALROT         686      5,167     14,309       4,288          3.3x        11.0       20     4     0            0
+  FUNDROT       1,213      4,801     10,341       6,885          1.5x        10.6       19     3     0            0
+
+  copies = SCALEZ n=5: YES
+
+  Per variant (decision rule):
+    MIXRISK  no                (equal-cash reference: 5 copies 8,979 / 17,257 / 31,321)
+    Z4W1     no                (equal-cash reference: 4 copies 7,065 / 13,688 / 24,939)
+    Z3W2     BETTER PER DOLLAR (equal-cash reference: 3 copies 5,152 / 10,119 / 18,557)
+    SEQ      BETTER PER DOLLAR (equal-cash reference: 3 copies 5,152 / 10,119 / 18,557)
+    EVALROT  BETTER PER DOLLAR (equal-cash reference: 1 copies 1,325 / 2,981 / 5,794)
+    FUNDROT  no                (equal-cash reference: 2 copies 3,239 / 6,550 / 12,176)
+
+VERDICT ROTATEZ3: Z3W2 BETTER PER DOLLAR; SEQ BETTER PER DOLLAR; EVALROT BETTER PER DOLLAR
