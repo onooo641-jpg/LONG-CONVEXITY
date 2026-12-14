@@ -1,0 +1,29 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ROTATEZ2: Z $1,300 on 5 LucidFlex 50K accounts, routing variants; $/yr after FX and one CrossTrade, worse of on-time / 1 min late; cash = worst need 2016-26
+
+  variant      SEARCH   VALIDATE    HOLDOUT  worst cash  HOLDOUT/cash  payouts/yr  max gap  >18d  >30d
+  copies        8,979     17,257     31,321      12,012          2.6x        30.1        -     -     -
+  RR1            -134      2,058      3,674       4,004          0.9x         4.6       20     6     0
+  RR2             160      3,512     14,977       5,370          2.8x        13.4        -     -     -
+  RR3           3,344      8,402     16,264       7,760          2.1x        14.9        -     -     -
+  RR4           5,920      6,662     25,642       9,930          2.6x        23.0        -     -     -
+  LOSS           -313      4,166      7,201       4,087          1.8x         6.0       45    30    22
+  WIN            -318      1,632      3,567       4,728          0.8x         4.2       46    30    25
+  DAY            -134      2,058      3,674       4,004          0.9x         4.6       20     6     0
+  LEAD          1,278      2,234      4,378       2,483          1.8x         5.0     1315    30    30
+  LAG           1,073        799      1,744       4,915          0.4x         2.8     1245    30    30
+
+  copies = SCALEZ n=5 and RR1 = ROTATEZ: YES
+
+  Per variant (decision rule):
+    RR1   no                (equal-cash reference: 1 copies 5,794 in HOLDOUT)
+    RR2   no                (equal-cash reference: 2 copies 12,176 in HOLDOUT)
+    RR3   no                (equal-cash reference: 3 copies 18,557 in HOLDOUT)
+    RR4   no                (equal-cash reference: 4 copies 24,939 in HOLDOUT)
+    LOSS  no                (equal-cash reference: 1 copies 5,794 in HOLDOUT)
+    WIN   no                (equal-cash reference: 1 copies 5,794 in HOLDOUT)
+    DAY   no                (equal-cash reference: 1 copies 5,794 in HOLDOUT)
+    LEAD  no                (equal-cash reference: 1 copies 5,794 in HOLDOUT)
+    LAG   no                (equal-cash reference: 2 copies 12,176 in HOLDOUT)
+
+VERDICT ROTATEZ2: no routing variant beats copies or is better per dollar; keep copies
