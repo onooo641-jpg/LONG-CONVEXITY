@@ -7,9 +7,9 @@ Live accounts
 Live account rules and costs
 Live account rules and costs
 What you agree to when trading live.
-Updated this week
+Updated in the last hour
 Table of contents
-For information about the simulated Express Live option, see “ Express Live: Rules and FAQs ”.
+Every trader moved to Live goes straight to Express Live (see “ Moving to Live: Express Live, then Real Live on Plus500 ”). The rules below apply to Real Live accounts on Plus500 (with GFF Brokers), which you move to after at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days.
 Attach a stop order to every open position, without exception.
 Close all positions at least 15 minutes before the market closes, or they are liquidated automatically.
 Place your first trade within 15 calendar days of your credentials being sent and the account being created; if no trade is placed in that time, the live account is lost and closed permanently.
@@ -27,11 +27,11 @@ Any platform licence fees.
 Bank or broker transfer fees on withdrawals.
 No hidden administrative fees.
 Related Articles
-Elite rules at a glance
 Trading hours and the 2% price-limit rule
-Inactivity rules
+The Live Trading Program
 Live accounts: loss floor, cushion and reserve
 Express Live: Rules and FAQs
+Moving to Live: Express Live, then Real Live on Plus500
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

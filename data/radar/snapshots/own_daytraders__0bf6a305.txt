@@ -85,6 +85,18 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 14, 2026
+Hyeonwoo K***
+$500
+22 Mins
+Live Account
+Yonginsi, South Korea
+Dec 14, 2026
+THAO N***
+$700
+2 Hours
+50k Static ArcTrader
+FOLSOM, USA
 Dec 11, 2026
 Meridith W***
 $1,000
@@ -223,18 +235,6 @@ $1,000
 17 Hours
 25k Static Rithmic
 Mississauga, Canada
-Dec 10, 2026
-Abdul K***
-$1,000
-17 Hours
-25k Static Rithmic
-Mississauga, Canada
-Dec 10, 2026
-Ioan T***
-$3,000
-18 Hours
-100k Static Rithmic
-Iasi, Romania
 1
 2
 3

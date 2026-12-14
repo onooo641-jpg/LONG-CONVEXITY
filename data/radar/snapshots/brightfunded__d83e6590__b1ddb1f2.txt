@@ -1,7 +1,7 @@
 BrightFunded | Futures Prop Firm – Get Funded to Trade
-Winter Offer
-40% Off
-Code: BRIGHTFUTURES
+Holiday Offer
+45% Off
+Code: BRIGHTMAS
 CFD
 New
 Futures
@@ -14,9 +14,9 @@ Log In
 Get Funded
 CFDs
 Futures
-Winter Offer
-Code: BRIGHTFUTURES
-40% Off
+Holiday Offer
+Code: BRIGHTMAS
+45% Off
 Get Funded
 Get Funded
 Get Funded
@@ -33,9 +33,9 @@ No Consistency Once Funded
 No Daily Loss Limit
 Up To $750K Simulated Capital
 No Consistency Once Funded
-Claim 40% Off
-Claim 40% Off
-Claim 40% Off
+Claim 45% Off
+Claim 45% Off
+Claim 45% Off
 View Plans
 View Plans
 View Plans
@@ -45,8 +45,8 @@ Instant Payouts
 Instant Payouts
 •
 •
-13 min
-13 min
+<2 min
+<2 min
 $18M+
 $18M+
 Paid in Rewards
@@ -72,7 +72,7 @@ Both plans share the same targets, capital and payout record. They differ in how
 Best Value
 BrightCore
 For traders who want more room and a 5-day payout rhythm.
-Starting at $78
+Starting at $71.50
 5-Day Payouts
 End of Day Drawdown
 Max. Daily Loss - None
@@ -84,7 +84,7 @@ Faster
 BrightPlus
 For intraday traders who want fast payouts and accept a tighter, real-time drawdown.
 For intraday traders who want fast payouts and accept a tighter, real-time drawdown.
-Starting at $72
+Starting at $66
 Daily Payouts
 Intraday Drawdown
 Max. Daily Loss - None
@@ -95,7 +95,7 @@ Learn More
 Best Value
 BrightCore
 For traders who want more room and a 5-day payout rhythm.
-Starting at $78
+Starting at $71.50
 5-Day Payouts
 End of Day Drawdown
 Max. Daily Loss - None
@@ -106,7 +106,7 @@ Learn More
 Faster
 BrightPlus
 For intraday traders who want fast payouts and accept a tighter, real-time drawdown.
-Starting at $72
+Starting at $66
 Daily Payouts
 Intraday Drawdown
 Max. Daily Loss - None
@@ -161,9 +161,9 @@ $100K
 $150K
 $25K
 Account
--40% Off
+-45% Off
 $130
-$78
+$71.50
 Price
 Start Now
 $1,000 / Cycle
@@ -191,9 +191,9 @@ Up to
 All rules
 $100K
 Account
--40% Off
+-45% Off
 $340
-$204
+$187
 Price
 Start Now
 $3,000 / Cycle
@@ -221,9 +221,9 @@ All rules
 Most Popular
 $50K
 Account
--40% Off
+-45% Off
 $190
-$114
+$104.50
 Price
 Start Now
 $2,000 / Cycle
@@ -250,9 +250,9 @@ Up to
 All rules
 $150K
 Account
--40% Off
+-45% Off
 $460
-$276
+$253
 Price
 Start Now
 $4,000 / Cycle
@@ -310,9 +310,9 @@ Payout Cycle
 Payout Ratio
 $25K
 Account
--40% Off
+-45% Off
 $130
-$78
+$71.50
 Price
 Start Now
 $1,000 / Cycle
@@ -331,9 +331,9 @@ Up to
 All rules
 $100K
 Account
--40% Off
+-45% Off
 $340
-$204
+$187
 Price
 Start Now
 $3,000 / Cycle
@@ -352,9 +352,9 @@ Up to
 All rules
 $150K
 Account
--40% Off
+-45% Off
 $460
-$276
+$253
 Price
 Start Now
 $4,000 / Cycle
@@ -374,9 +374,9 @@ All rules
 Most Popular
 $50K
 Account
--40% Off
+-45% Off
 $190
-$114
+$104.50
 Price
 Start Now
 $2,000 / Cycle

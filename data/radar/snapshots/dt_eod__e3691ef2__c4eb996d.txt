@@ -3,6 +3,7 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -53,7 +54,7 @@ Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaime
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Consistency
-Static Consistency
+EOD Consistency
 Spark Evaluation
 Spark Pro Account
 Spark Payouts

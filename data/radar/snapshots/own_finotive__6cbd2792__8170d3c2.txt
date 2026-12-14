@@ -1,13 +1,15 @@
 Maximum Number of Accounts | Finotive Futures
 Help center
+Powered by
 All collections Getting Started Maximum Number of Accounts
 Maximum Number of Accounts
 Copy for LLM
-You can hold as many accounts as you like. The only limit is on funded capital: your total funded allocation cannot exceed $1,000,000 at any point.
-Evaluation accounts: unlimited. There is no cap on the number of 1-Step Challenge evaluation accounts you can hold while you are still in the evaluation stage.
-Funded accounts: capped by allocation. Across all funded accounts combined (1-Step and Instant), your total funded capital cannot exceed $1,000,000.
+Account Allocation Limits
+You can hold as many evaluation accounts as you like. Funded accounts are limited as follows:
+Evaluation accounts: unlimited. There is no cap on the number of 1-Step Challenge or Flex Challenge evaluation accounts you can hold while you are still in the evaluation stage.
+Funded accounts: capped by allocation. Across all funded accounts combined (1-Step Funded, Flex Funded and Instant), your total funded capital cannot exceed $1,000,000 at any point.
+Flex Funded accounts: maximum of three (3). You can hold up to three Flex Funded Accounts at a time, and they count toward the $1,000,000 combined limit above.
 Did this answer your question?
 😞
 😐
 😁
-Powered by

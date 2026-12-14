@@ -7,8 +7,9 @@ Live accounts
 Live accounts: loss floor, cushion and reserve
 Live accounts: loss floor, cushion and reserve
 How a live account protects capital and pays you.
-Updated over 2 weeks ago
+Updated in the last hour
 Table of contents
+These rules apply to Real Live accounts on Plus500 (with GFF Brokers). Every trader moved to Live goes straight to Express Live and moves to Plus500 after at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days. See “ Moving to Live: Express Live, then Real Live on Plus500 ”.
 Loss floor
 Every live account starts at $0 with a loss floor below it ($2,000 on a 50K).
 The floor moves only at the daily close, to sit one floor-width below your best close.
@@ -21,7 +22,8 @@ Profit above the cushion is withdrawable from day one.
 The cushion is released after 15 profitable days, not necessarily in a row. A day counts when realised profit reaches the daily minimum ($150 on a 50K).
 Withdrawals never move the floor.
 Reserve
-Unlocks begin after 15 profitable live days and $5,000 of total live profit.
+The profit on your funded accounts when you are moved to Live goes into your Reserve. It stays locked while you are on Express Live and can only be unlocked on Plus500.
+On Plus500, unlocks begin after 15 profitable live days and $5,000 of total live profit.
 Then every extra $5,000 of profit unlocks $2,500.
 Locked Reserve can't be withdrawn. Released Reserve can be withdrawn or used for margin.
 Gambling, oversizing or reckless trading forfeits Reserve unlocks.
@@ -30,9 +32,9 @@ Payouts are daily with a $200 minimum: live profit above the cushion plus any re
 Related Articles
 Elite drawdown, daily loss limit and contracts
 The Live Trading Program
-Instant rules at a glance
-Instant Max Loss Limit and Daily Loss Limit
+Live account rules and costs
 Express Live: Rules and FAQs
+Moving to Live: Express Live, then Real Live on Plus500
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

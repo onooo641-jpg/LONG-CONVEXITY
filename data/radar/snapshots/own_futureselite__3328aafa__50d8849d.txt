@@ -7,7 +7,7 @@ Getting started
 How FuturesElite works
 How FuturesElite works
 What you buy and how the programme works
-Updated this week
+Updated in the last hour
 Table of contents
 Quantum SRL, trading as FuturesElite, is your contractual seller. The Product consists of limited rights of access to the third-party Trading Platform and associated Simulated Account environment. Quantum acquires these rights from Suppliers and resells them to you online in its own name. The single purchase price includes the Educational Service and associated support. Quantum operates the Evaluation and is responsible for any Programme Payment due. The steps below describe the usual route, the direct-entry option for Instant accounts and the separate Live invitation.
 The five stages
@@ -15,17 +15,17 @@ Purchase platform access for your chosen Evaluation. You may purchase access to 
 Complete the one-phase Evaluation. Reach the simulated profit target without hitting the loss limits, and meet the minimum trading-day and consistency rules for your plan.
 Verify and sign. Complete identity verification with Veriff in your dashboard, then sign the Elite Account Access Agreement to activate your Elite Account.
 Trade on your Elite Account (shown as “Sim Funded” on the site). Once you meet its payment conditions, you can request a Programme Payment calculated from simulated results.
-A separate invitation to Live. The usual point at which the Risk Team may invite you is after your fourth consecutive Programme Payment. When you move to Live, you choose between Real Live, which uses real capital, and Express Live, where trading remains simulated.
+A separate invitation to Live. The usual point at which the Risk Team may invite you is after your fourth consecutive Programme Payment. When you move to Live, you go straight to Express Live, a demo where trading remains simulated and payouts are real, and your funded-account profit goes into your Reserve. After at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days, you move to a Real Live account on Plus500, which uses real capital.
 Instant accounts skip the Evaluation and start at the Elite Account stage.
 Good to know
-Trading in the Evaluation and Elite Account stages is simulated. See “ Express Live: Rules and FAQs ” for the differences between the two Live options.
+Trading in the Evaluation and Elite Account stages is simulated. See “ Moving to Live: Express Live, then Real Live on Plus500 ” for the full Live path.
 Your dashboard shows each account’s remaining loss allowance, daily loss limit, distance from the target and consistency figure.
 If an outage or data feed problem occurs during your Evaluation, contact Support straight away.
 Related Articles
 Elite checkout options
-Nitro Programme Payments
-Maximum Daily Profit and the move to Live
 About FuturesElite and support
+The Live Trading Program
+Live account rules and costs
 Credits and pack rules
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

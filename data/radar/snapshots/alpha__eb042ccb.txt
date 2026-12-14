@@ -1,5 +1,5 @@
 Return Policy | Alpha Futures
-OPS 002 Alpha Daily is open: daily performance fee requests Alpha Daily is open · DAILY $230.30 one-time $230.30
+OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35
 Home
 About
 How It Works

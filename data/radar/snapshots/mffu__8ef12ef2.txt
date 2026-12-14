@@ -20,40 +20,18 @@ All results occurred solely within a simulated environment and are not indicativ
 Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of what any other participant may expect. They are not a guarantee of future results, payout eligibility, or trading success. No compensation has been provided in connection with the testimonials presented herein.
 For additional program terms, eligibility, jurisdictional limitations, media disclaimers, program integrity rules, intellectual property terms, and full program performance information, see our Disclaimer and Terms .
 MyFunded Perpetuals is offered by Funding Perpetuals Holdings, Inc., a company separate from MyFunded Futures, LLC. MyFunded Futures' track record and performance history do not apply to MyFunded Perpetuals or its products.
-MyFundedFutures Signature Plan: Payouts Anytime
-Legal
-Disclaimer
-Privacy Policy
-Terms
-Cancellation
-California Privacy Policy
-Job Applicant Privacy Policy
-Cookie Preferences
-About us
-Why Us
-Community
-Careers
-Testimonials
-How it works
-Learn How It Works
-More
-NinjaTrader Prop
-Hyperprop
-Fintevo
-Blogs
-FAQ
-© 2023- 2026    MyFundedFutures. All rights reserved.
 New name Same rules, same sizes, now Signature
 Simple rules. Payouts on your schedule.
 Our simplest futures prop plan: fewer rules to track, pass the evaluation in a single trade, and request a payout the same day you qualify.
 From $62.50 $125 Based on current promotions
 Start Your Evaluation See how it compares
 Pick your size.
+Christmas promo Get paid up to $100K No daily profit cap on Signature until Dec 31 (ET).
 Signature 5K $62.50 Signature 5K $62.50
 Evaluation
 Signature 5K
 Formerly Studio #003
-$62.50 $125
+Profit cap removed $62.50 $125
 Based on current promotions
 Profit to pass $500
 Max loss $250, never moves
@@ -66,7 +44,7 @@ Signature 5K $62.50
 Sim Funded
 Signature 5K
 Formerly Studio #003
-$62.50 $125
+Profit cap removed $62.50 $125
 Based on current promotions
 Payout requests Anytime
 Smallest payout $100
@@ -79,7 +57,7 @@ Signature 10K $116.50 Signature 10K $116.50
 Evaluation
 Signature 10K
 Formerly Studio #001
-$116.50 $233
+Profit cap removed $116.50 $233
 Based on current promotions
 Profit to pass $1,000
 Max loss $500, never moves
@@ -92,7 +70,7 @@ Signature 10K $116.50
 Sim Funded
 Signature 10K
 Formerly Studio #001
-$116.50 $233
+Profit cap removed $116.50 $233
 Based on current promotions
 Payout requests Anytime
 Smallest payout $250
@@ -105,7 +83,7 @@ Signature 20K $233.50 Signature 20K $233.50
 Evaluation
 Signature 20K
 Formerly Studio #002
-$233.50 $467
+Profit cap removed $233.50 $467
 Based on current promotions
 Profit to pass $2,000
 Max loss $1,000, never moves
@@ -118,7 +96,7 @@ Signature 20K $233.50
 Sim Funded
 Signature 20K
 Formerly Studio #002
-$233.50 $467
+Profit cap removed $233.50 $467
 Based on current promotions
 Payout requests Anytime
 Smallest payout $250
@@ -159,17 +137,17 @@ Real Signature Traders. Real Payouts.
 Updated daily. Evaluation and Sim Funded accounts use simulated trading, with real cash payouts.
 Fastest Payout
 Purchase to first approved payout
-3 min fastest this week
-1 Signature 20K 3 min
-2 Signature 10K 3 min
-3 Signature 5K 3 min
+4 min fastest this week
+1 Signature 5K 4 min
+2 Signature 5K 5 min
+3 Signature 5K 6 min
 View board →
 Most Payouts in a Day
 Approved payouts on one account in one day
-15 most in one day
-1 Signature 20K 15 payouts
-2 Signature 20K 14 payouts
-3 Signature 20K 12 payouts
+9 most in one day
+1 Signature 20K 9 payouts
+2 Signature 20K 7 payouts
+3 Signature 20K 6 payouts
 View board →
 See Full Leaderboard
 Recent Signature payouts.
@@ -181,7 +159,6 @@ How many days do I need to trade? One day in the evaluation. Hit the profit to p
 What are the payout requirements? Once you pass, request all your profits anytime at an 80% profit split: $100 minimum on Signature 5K, $250 on 10K and 20K. Close your positions, then submit the request in your dashboard. Payouts are subject to plan terms, eligibility and review.
 What happens when I pass? You move to a Sim Funded account of the same size. Your max loss stays where it was and never moves, and you can request payouts at any time: $100 minimum on Signature 5K, $250 on 10K and 20K, with an 80% profit split.
 How big can I trade? Up to 5 micro contracts on Signature 5K, 10 on 10K, 20 on 20K. The size limit is the same in the evaluation and in Sim Funded.
-When can I move to a Live Account? After 5 payouts or $5,000 requested, you can be considered for a Live Account. Signature accounts are simulated until then.
 Start with Signature.
 From $62.50 $125 Based on current promotions
 Start Your Evaluation
@@ -189,3 +166,25 @@ Signature accounts are simulated trading accounts. Evaluation fees are non-refun
 Payouts are based on simulated account profits and are subject to rules compliance, trading day requirements, and firm review. See program Terms for full eligibility conditions.
 Signature from $62.50 $125
 Start Your Evaluation
+MyFundedFutures Signature Plan: Payouts Anytime Legal
+Disclaimer
+Privacy Policy
+Terms
+Cancellation
+California Privacy Policy
+Job Applicant Privacy Policy
+Cookie Preferences
+About us
+Why Us
+Community
+Careers
+Testimonials
+How it works
+Learn How It Works
+More
+NinjaTrader Prop
+Hyperprop
+Fintevo
+Blogs
+FAQ
+© 2023- 2026    MyFundedFutures. All rights reserved.

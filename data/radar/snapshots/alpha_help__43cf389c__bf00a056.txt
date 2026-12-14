@@ -1,0 +1,83 @@
+Static Account Overview | Alpha Futures Limited Help Center Skip to main content
+Search for articles...
+All Collections
+Trading Rules and Parameters
+Static Account Overview
+Static Account Overview
+OPS #003 - Static
+B
+Written by Benjamin Chaffee
+Updated today
+For a limited time only, the Static Account is available in the Alpha Ops portal.
+Alpha Ops is a way for Alpha to test limited release plans based on trader feedback with potential to become a permanent product.
+​
+This drop includes our lowest entry to market accounts and static drawdown in both Evaluation, and Qualified phase.
+​
+​ Benefits of OPS #003 - Static Account:
+1.) Static Drawdown in both Evaluation and Qualified Account, no trailing at all
+2.) No Daily Loss Guard on Evaluation or Qualified Accounts
+3.) No Consistency Rule on Evaluation or Qualified Accounts
+4.) No News Trading Rule
+5.) 90% profit split
+6.) One time fee, no subscription
+7.) No buffer zone or 50% of profit withdrawal rule
+​
+​
+Parameters
+Static 5k
+Static 10k
+Static 15k
+Profit Target
+$400
+$800
+$1,200
+Maximum Loss Limit
+$200
+$400
+$600
+Daily Loss Guard
+None
+None
+None
+Price
+$70
+$110
+$190
+Evaluation Reset
+None
+None
+None
+Max Position
+5 micros
+10 micros
+15 micros
+Scaling Rule
+​ (Qualified Only)
+None
+None
+None
+Consistency
+None
+None
+None
+News Trading
+No restrictions
+No restrictions
+No restrictions
+Qualification for Payouts
+Withdraw every 5 winning days of $100 or more.
+Withdraw every 5 winning days of $100 or more.
+Withdraw every 5 winning days of $100 or more.
+Withdrawal Limit
+$200 minimum $2,000 maximum
+$200 minimum $2,500 maximum
+$200 minimum $3,000 maximum
+Profit Split
+90%
+90%
+90%
+Maximum Allocation
+5 Accounts
+5 Accounts
+5 Accounts
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

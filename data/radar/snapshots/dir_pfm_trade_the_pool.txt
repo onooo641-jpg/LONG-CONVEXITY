@@ -1,7 +1,7 @@
 Trade The Pool Prop Firm | 20% OFF | Prop Firm Match
 LIVE
 LIVE Futures Trading
-London & New York Session with Zach, Luna, Alex & Fabio
+New York Session
 Watch Now
 New Giveaway Available Check Now
 Forex Futures Crypto Perps
@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Tr
 Trade The Pool
-1572
+1574
 CEO
 Michael Katz
 Country
@@ -69,7 +69,7 @@ Part of
 The5ers ( 10 years )
 Tr
 Trade The Pool
-1572
+1574
 Israel
 Set as Favorite
 CEO
@@ -195,6 +195,9 @@ Multiple entries and orders on the same instrument within the same minute are ag
 Violating trades may be invalidated and could result in additional restrictions or account review.
 FLEX: If the previous minute has no trading volume, the most recent one-minute candle with volume is used.
 Trading Conditions
+Minimum Positions:
+FLEX Day: A minimum of 10 positions is required.
+FLEX Swing: A minimum of 5 positions is required.
 Copy Trading:
 FLEX:
 You may copy trades between a maximum of two accounts. All trades must be executed directly by the trader. The use of external or automated third-party copying tools/software is strictly prohibited.

@@ -1,0 +1,162 @@
+Moving to Live: Express Live, then Real Live on Plus500 | FuturesElite FAQ Skip to main content
+Back to Website Discord
+Back to Website Discord
+Search for articles...
+All Collections
+Live accounts
+Moving to Live: Express Live, then Real Live on Plus500
+Moving to Live: Express Live, then Real Live on Plus500
+The full Live path: Express Live first, Reserve, and the move to a Real Live account on Plus500.
+Updated in the last hour
+Table of contents
+When our Risk team moves you to Live, you go straight to Express Live . Once you meet the requirements below, you move to a Real Live account on Plus500. This article covers the whole path.
+The path at a glance
+Express Live. A demo account: trading is simulated, payouts are real money. The usual Express Live rules apply.
+Reserve. All the profit on your funded accounts when you are moved to Live goes into your Reserve. It stays locked while you are on Express Live.
+Real Live on Plus500. After at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days, you are moved to a Real Live account on Plus500 (with GFF Brokers). Only there can you unlock your Reserve and further live accounts.
+Stage 1: Express Live
+Express Live is a demo account for traders moved to Live. It can't be bought. Trades are simulated; payouts are real money paid by FuturesElite.
+Account sizes
+Account
+Max loss (3%)
+Max minis
+Max micros
+Min profit per day
+$25,000
+$750
+1
+10
+$200
+$50,000
+$1,500
+2
+20
+$250
+$100,000
+$3,000
+4
+40
+$500
+$150,000
+$4,500
+5
+50
+$750
+Max loss
+3% of your starting balance. The level is set on end of day equity: it moves up with your highest end of day equity and locks at starting balance + $100.
+Your equity can never go below the max loss, not even for a moment during the day. It is checked in real time, open trades included. If your equity touches or goes below it, the account is closed immediately, even if the market comes back later. A 30 day cooldown starts, then the Risk team decides if you can buy new challenges.
+What is not required
+No separate daily loss limit. The max loss always applies, intraday included.
+No consistency rule
+No profit buffer
+Payouts
+8 profitable days per payout cycle, not necessarily in a row. A day counts when it reaches the minimum profit per day in the table above. Fees count. The count restarts after each payout.
+Up to 50% of your available profit per request
+No payout cap
+Minimum $250 on a 50K account
+A payout can't take you down to the liquidation level
+Other accounts
+While on Express Live you can't buy challenges or Instant accounts. Express Live accounts are sent 2 at a time.
+Not allowed
+Account sharing or third party trading
+Hedging across accounts
+Exploiting platform errors
+Fraud or market manipulation
+Going over your contract limits
+News rules, if any, are shared before activation.
+Your Reserve
+All the profit on your funded accounts when you are moved to Live goes into your Reserve, up to the conversion cap for your account size. Anything above the cap doesn't carry over.
+Size
+Conversion cap
+25K
+$6,000
+50K
+$12,000
+75K
+$14,000
+100K
+$16,000
+150K
+$20,000
+Your Reserve stays locked while you are on Express Live. Reserve unlocks, further live accounts and everything else in the Real Live program only start once you are on your Plus500 Real Live account.
+Moving to Real Live on Plus500
+You are moved to a Real Live account on Plus500 (with GFF Brokers) when you have both:
+at least 4 consecutive payouts on the same Express Live account , and
+at least 15 profitable trading days on Express Live.
+Stage 2: Real Live on Plus500
+On Plus500 the current Real Live rules apply.
+Account sizes
+Size
+Loss floor
+Cushion
+Profitable day
+Contracts (mini / micro)
+25K
+$1,000
+$500
+$75+
+1 / 10
+50K
+$2,000
+$1,000
+$150+
+2 / 20
+75K
+$2,500
+$1,250
+$225+
+3 / 30
+100K
+$3,000
+$1,500
+$300+
+4 / 40
+150K
+$4,500
+$2,250
+$450+
+5 / 50
+Loss floor
+Every live account starts at $0 with a loss floor below it ($2,000 on a 50K).
+The floor moves only at the daily close, to sit one floor-width below your best close. Once it reaches $0 it stops there permanently.
+Your equity can never go below the floor, not even intraday. If it touches or goes below the floor at any moment, the account is closed immediately and lost, including any cushion it holds. There is no separate daily loss limit.
+Cushion
+Half the starting floor ($1,000 on a 50K). Your first profits fill it.
+Profit above the cushion is withdrawable from day one.
+The cushion is released after 15 profitable days, not necessarily in a row. A day counts when realised profit reaches the daily minimum ($150 on a 50K).
+Withdrawals never move the floor.
+Reserve unlocks
+Unlocks begin after 15 profitable live days and $5,000 of total live profit on Plus500.
+Then every extra $5,000 of profit unlocks $2,500.
+Locked Reserve can't be withdrawn. Released Reserve can be withdrawn or used for margin.
+Gambling, oversizing or reckless trading forfeits Reserve unlocks.
+Further live accounts
+All your funded accounts convert, but they go live one at a time. The first starts at $0 with its own floor and cushion; the others wait in a queue with their money in Reserve. Every 10 profitable trading days, the next account can go live after a risk check.
+Getting paid
+Payouts are daily with a $200 minimum: live profit above the cushion plus any released Reserve. The split is 90%.
+Rules
+Attach a stop order to every open position, without exception.
+Close all positions at least 15 minutes before the market closes, or they are liquidated automatically.
+Place your first trade within 15 calendar days of your credentials being sent and the account being created; otherwise the live account is lost and closed permanently.
+Keep your phone and email up to date and stay reachable while trading live.
+Holding long and short in the same instrument at once, in one account or across accounts you control, means an immediate permanent ban, all accounts closed and locked Reserve forfeited.
+FuturesElite may close trades, pause activity or terminate an account at any time if risk, compliance or operational concerns arise.
+If you lose a live account, you can purchase access to a new Evaluation after 1 month.
+Costs
+Your own live market data subscription for every exchange you trade.
+Commissions and exchange fees on every trade, deducted automatically. Regulatory and exchange fees post during overnight settlement, around 2:00 AM CT; if they push the balance below the loss floor, the account may be closed.
+Any platform licence fees and bank or broker transfer fees on withdrawals.
+No hidden administrative fees.
+Eligibility
+You can't hold a Real Live account if you have felony convictions or financial crimes on record, have been banned or sanctioned by regulators, owe money to a clearing firm or broker, or have used fraudulent payment methods or filed chargebacks.
+Express Live is a simulated trading program: the balance is simulated capital, not a deposit. Payouts follow these rules and the terms you accept before activation.
+Related Articles
+How FuturesElite works
+The Live Trading Program
+Live accounts: loss floor, cushion and reserve
+Live account rules and costs
+Express Live: Rules and FAQs
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
+FuturesElite FAQ
+We run on Intercom

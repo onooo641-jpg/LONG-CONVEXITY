@@ -40,6 +40,7 @@ API
 Guilds
 Strategies Server
 Security
+Wallet Screening & Compliance
 Security / Vulnerability Disclosure Policy
 Security Audits
 Powered by GitBook

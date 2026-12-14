@@ -22,7 +22,7 @@ About Us Our mission & vision
 Support Get instant help
 Sign in Free trial
 Sign in Start
-Last updated: December 13, 2026
+Last updated: December 14, 2026
 Terms and Conditions
 Table of contents 1. Preamble
 2. Definitions
@@ -272,6 +272,16 @@ Activation means your affirmative action within the Platform confirming commenc
 Neither payment of the Refundable Challenge Deposit nor issuance of a Challenge constitutes Activation. Nor does logging in, viewing the Platform, or placing a trade on a Free Trial account. A Challenge is not Activated until you take the designated action.
 Until Activation, no Challenge is running, your Deposit is held subject to return in full under §8.1, and you may cancel at any time. The date and time of Activation is recorded on your Account and is determinative for the purposes of §8.
 Hyro Instant has no Challenge and is not Activated. References in these Terms to Activation do not apply to Hyro Instant; a Hyro Instant funded account is Issued under §6.1B.
+7.10 Hyro Credits
+(a) Nature. Hyro Credits ("Credits") are a promotional unit recorded in your Account. One Credit counts as USD 1 towards a Deposit, Challenge Fee or Instant Fee at checkout. Credits are not money, electronic money, a deposit, cryptocurrency or a financial instrument, have no cash value, and give you no claim against the Provider other than the right to use them under this §7.10.
+(b) Use. Credits may be used only to pay, in whole or in part, a Deposit, a Challenge Fee or an Instant Fee. They cannot be withdrawn, redeemed for cash, exchanged for USDT or any other cryptocurrency or fiat currency, transferred to another Account, or sold.
+(c) How Credits are obtained. Credits may be (i) purchased in bundles offered on the Platform, which may include bonus Credits; (ii) won through promotions on the Platform, including the daily calendar and the daily leaderboard; (iii) earned as cashback under the cashback tiers published on the Platform; or (iv) granted by the Provider at its discretion. Amounts, tiers, prizes and conditions are those published on the Platform at the time. The Provider may change, suspend or end any bundle, promotion or tier for the future.
+(d) Cashback. Cashback is calculated only on the part of an order not paid with Credits.
+(e) Returns. Where a Deposit, Challenge Fee or Instant Fee is returned under §8, the part paid with Credits is returned as Credits.
+(f) Reversal. If an order that earned cashback or bonus Credits is refunded, cancelled or charged back, the Provider may deduct those Credits from your Account.
+(g) Misuse. Credits obtained through a breach of these Terms, multiple Accounts or a Prohibited Trading Practice may be removed.
+(h) Refund of purchased Credits. Purchased Credits may be refunded to the original payment method within fourteen (14) calendar days of purchase, provided you have not used any Credits since that purchase. Any bonus Credits included with that purchase are then removed. After that period, or once you have used Credits after that purchase, purchased Credits are not refundable. Your statutory rights are not affected (§8.2, §24.1).
+(i) Closure. Credits lapse, without compensation, when your Account is closed by you or terminated by the Provider.
 8. Return and retention of the Deposit, the Challenge Fee and the Instant Fee
 8.1 Cancellation before Activation — full return
 At any time before Activation (§7.9) you may cancel your entry into the Challenge Program for any reason or none.
@@ -730,7 +740,7 @@ KYC / AML Policy — see §11 of these Terms and the separate detailed policy p
 Privacy Policy — published on the Platform
 Affiliate Program Terms — published on the Platform, where applicable
 Funded Trader Agreement — provided at the point of transition to the Funded Trader Phase or, for Hyro Instant, during setup before the account is Issued
-Effective Date and Versioning: Version 1.17 — effective 4 November 2026. It applies to every Deposit placed, Challenge Fee paid or Instant Fee paid from that date. For a Customer who accepted an earlier version, it applies in accordance with §19 from the date stated in the notice sent under §19.2.
+Effective Date and Versioning: Version 1.18 — effective 14 December 2026. It applies to every Deposit placed, Challenge Fee paid or Instant Fee paid from that date. For a Customer who accepted an earlier version, it applies in accordance with §19 from the date stated in the notice sent under §19.2.
 Backed by the community
 All systems operational
 Company

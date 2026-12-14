@@ -1,3 +1,4 @@
+Crypto Trading Program | Traders Launch
 Futures Crypto
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
@@ -42,7 +43,7 @@ Get Paid Any day After the $200 buffer
 Profit Split 80%
 Consistency Rule None
 Activation Fee None
-5x leverage on BTC, ETH, SOL, XRP . At least 1 trade a week. Drawdown resets daily at 4:00pm EST. Crypto trades 24/7.
+5x leverage on BTC, ETH, SOL, XRP . At least 1 trade in any 7 days; holding an open position does not count. Drawdown resets daily at 4:00pm EST. Crypto trades 24/7.
 Crypto 10K
 80 % Profit Split
 $10,000 starting capital
@@ -59,7 +60,7 @@ Get Paid Any day After the $500 buffer
 Profit Split 80%
 Consistency Rule None
 Activation Fee None
-5x leverage on BTC, ETH, SOL, XRP . At least 1 trade a week. Drawdown resets daily at 4:00pm EST. Crypto trades 24/7.
+5x leverage on BTC, ETH, SOL, XRP . At least 1 trade in any 7 days; holding an open position does not count. Drawdown resets daily at 4:00pm EST. Crypto trades 24/7.
 Crypto 20K
 80 % Profit Split
 $20,000 starting capital
@@ -76,7 +77,7 @@ Get Paid Any day After the $1,500 buffer
 Profit Split 80%
 Consistency Rule None
 Activation Fee None
-5x leverage on BTC, ETH, SOL, XRP . At least 1 trade a week. Drawdown resets daily at 4:00pm EST. Crypto trades 24/7.
+5x leverage on BTC, ETH, SOL, XRP . At least 1 trade in any 7 days; holding an open position does not count. Drawdown resets daily at 4:00pm EST. Crypto trades 24/7.
 No Consistency Rules Trade your way once funded
 Daily Payouts Request a payout any day you profit
 No Payout Caps Withdraw your profits in full
@@ -127,6 +128,7 @@ Yes. Trade at least once every 7 days on each account.
 Evaluation: breached (permanent), like hitting a loss limit
 Funded: paused. Reactivate in Billing and Accounts, or ask support.
 Passed and waiting: clock starts when issued
+Open position: holding one is not a trade. On Volumetrica it is closed with the account.
 What are the contract limits?
 Your starting size is your limit. It does not grow over time.
 Contract limit by size Size Standard 60% / 80% Legacy NYC
@@ -224,4 +226,3 @@ Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
 Privacy Policy
 Terms of Service
 Your Privacy Choices
-Crypto Trading Program | Traders Launch

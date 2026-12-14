@@ -6,13 +6,18 @@ All Collections
 Live accounts
 The Live Trading Program
 The Live Trading Program
-How you qualify and what transfers with you.
-October 18, 2026
+How you qualify, Express Live first, then Real Live, and what transfers with you.
+Updated in the last hour
 Table of contents
 How you qualify
-Our Risk team decides who moves to a Live account. It usually happens after the 4th consecutive payout, but it can happen earlier depending on our risk review. Live payouts are daily, with a $200 minimum and a 90% split. Other paths are large withdrawals over time, outstanding Sim Funded results, or previous live trading. None of these is a guarantee: if you're selected, we contact you directly with full details.
+Our Risk team decides who moves to Live. It usually happens after the 4th consecutive payout, but it can happen earlier depending on our risk review. Other paths are large withdrawals over time, outstanding Sim Funded results, or previous live trading. None of these is a guarantee: if you're selected, we contact you directly with full details.
+Express Live first, then Real Live on Plus500
+Every trader moved to Live goes straight to Express Live , a demo account: trading is simulated and payouts are real money. See “ Express Live: Rules and FAQs ”.
+After at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days , you are moved to a Real Live account on Plus500 (with GFF Brokers).
+On Plus500 the rules below apply. Real Live payouts are daily, with a $200 minimum and a 90% split.
+The full path is in “ Moving to Live: Express Live, then Real Live on Plus500 ”.
 What transfers with you
-Your funded-account profit converts to live capital up to a cap for your account size. Anything above the cap doesn't carry over. Converted money goes into your Reserve , which you earn back by trading well.
+When you are moved to Live, your funded-account profit goes into your Reserve , up to a cap for your account size. Anything above the cap doesn't carry over. Your Reserve stays locked while you are on Express Live and can only be unlocked once you are on Plus500, where you earn it back by trading well.
 Size
 Loss floor
 Cushion
@@ -50,13 +55,13 @@ $450+
 5 / 50
 $20,000
 Several funded accounts
-All your funded accounts convert, but they go live one at a time. The first starts at $0 with its own floor and cushion; the others wait in a queue with their money in Reserve. Every 10 profitable trading days, the next account can go live after a risk check.
+All your funded accounts convert, but on Plus500 they go live one at a time. The first starts at $0 with its own floor and cushion; the others wait in a queue with their money in Reserve. Every 10 profitable trading days, the next account can go live after a risk check.
 Related Articles
-Elite rules at a glance
-Elite payouts
+How FuturesElite works
 Live accounts: loss floor, cushion and reserve
-Instant rules at a glance
+Live account rules and costs
 Express Live: Rules and FAQs
+Moving to Live: Express Live, then Real Live on Plus500
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

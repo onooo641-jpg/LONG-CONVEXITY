@@ -1427,8 +1427,8 @@ If there are no trades placed for 30 days, the account will close. This applies 
 Is there an expiration date?
 The Trading Combine expires and closes 90 days after purchase. The XFA has no set expiration date.
 Related Articles
+Topstep Program Overview
 What is the Maximum Loss Limit?
-Risk Adjustments: High Risk/High Volatility
 What is a Pro Account?
 Topstep Challenges
 Topstep Limited Products

@@ -1,4 +1,3 @@
-Crypto Evaluation Rules
 Futures Crypto
 Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
@@ -23,6 +22,8 @@ One-step evaluation
 24/7 crypto trading
 Minimum 4 trading days
 60-day maximum time limit to pass
+At least 1 trade in any 7 days; an evaluation with no trade for 7 days in a row is breached
+Holding an open position does not count as a trade, and an open position is closed with the account
 Trade BTC, ETH, SOL, and XRP
 02 SimFunded Account Rules
 80% profit split
@@ -78,3 +79,4 @@ Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
 Privacy Policy
 Terms of Service
 Your Privacy Choices
+Crypto Evaluation Rules

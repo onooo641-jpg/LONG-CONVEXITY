@@ -6,7 +6,7 @@ All Collections
 Alpha Plans
 Alpha Direct
 Alpha Direct
-November 4, 2026
+Updated today
 The Alpha Direct plan is Alpha Capital Group's Instant-Qualified account.
 Key Features:
 Profit Targets and Drawdown Limits:
@@ -71,7 +71,7 @@ Sources
 Veriff: Get Verified
 ​
 Maximum allocation
-The maximum allocation is $400,000, which is shared across all five plans: Pro, Swing, One, Three, and Direct.
+The maximum allocation is $400,000, which is shared across all plans.
 Additional Notes
 Expert Advisors (EAs) are disabled on Alpha Direct accounts and cannot be used.
 Alpha Direct accounts cannot be merged or scaled

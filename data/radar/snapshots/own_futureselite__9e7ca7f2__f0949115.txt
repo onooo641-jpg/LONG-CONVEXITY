@@ -6,14 +6,17 @@ All Collections
 Live accounts
 Express Live: Rules and FAQs
 Express Live: Rules and FAQs
-How Express Live works: rules, payouts and activation time.
-Updated over 2 weeks ago
+Every trader moved to Live starts on Express Live: rules, payouts, Reserve and the move to Real Live.
+Updated in the last hour
 Table of contents
-Express Live is an invite only account for traders moved to Live. Trading is simulated. Payouts are real money.
-Express Live or Real Live?
-You choose when you are moved to Live.
+Express Live is a demo account and the first step for every trader moved to Live. Trading is simulated. Payouts are real money. For the full Live path in one place, see “ Moving to Live: Express Live, then Real Live on Plus500 ”.
+How the move to Live works
+You start on Express Live. When our Risk team moves you to Live, you are always moved straight to Express Live.
+Your profit goes into your Reserve. All the profit on your funded accounts when you are moved to Live is kept in your Reserve, up to the conversion cap for your account size. Your Reserve stays locked while you are on Express Live.
+You move to Real Live on Plus500. After at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days, you are moved to a Real Live account on Plus500 (with GFF Brokers).
+Unlocks happen only on Plus500. The usual Real Live rules apply there: Reserve unlocks, further live accounts and the rest of the program, as described in “ Live accounts: loss floor, cushion and reserve ”.
 Who can get it?
-Only traders invited by our Risk team. It can't be bought.
+Only traders moved to Live by our Risk team. It can't be bought.
 Account sizes
 Account
 Max loss (3%)
@@ -63,9 +66,9 @@ A payout can't take you down to the liquidation level
 Profit split
 Other accounts
 While on Express Live you can't buy challenges or Instant accounts, and you can't also be on Real Live. Express Live accounts are sent 2 at a time.
-Demo accounts you already hold follow your transition terms.
-Moving to Real Live later
-Possible with Risk team approval. It isn't automatic.
+The profit on your funded accounts when you are moved to Live goes into your Reserve, as described above.
+Moving to Real Live on Plus500
+You are moved to a Real Live account on Plus500 (with GFF Brokers) once you have at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days. From there the current Real Live rules apply, and only there are your Reserve and further live accounts unlocked.
 If you hit the max loss
 The account is closed immediately, even if it happens intraday and the market comes back later. A 30 day cooldown starts, then the Risk team decides if you can buy new challenges.
 Not allowed
@@ -76,14 +79,14 @@ Fraud or market manipulation
 Going over your contract limits
 News rules, if any, are shared before activation.
 Is it a real brokerage account?
-No. Trades are simulated. Payouts are real money paid by FuturesElite.
+No. Express Live is a demo: trades are simulated. Payouts are real money paid by FuturesElite.
 Express Live is a simulated trading program. The balance is simulated capital, not a deposit. Payouts follow these rules and the terms you accept before activation.
 Related Articles
-Elite drawdown, daily loss limit and contracts
-Elite checkout options
-Nitro rules at a glance
+How FuturesElite works
+The Live Trading Program
 Live accounts: loss floor, cushion and reserve
 Live account rules and costs
+Moving to Live: Express Live, then Real Live on Plus500
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ
