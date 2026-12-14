@@ -1,0 +1,17 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ROTATEZ: Z $1,300 on LucidFlex 50K, $/yr after FX and one CrossTrade, worse of on-time / 1 min late; cash = worst need 2016-26
+
+  variant         SEARCH   VALIDATE    HOLDOUT  worst cash  HOLDOUT/cash  payouts/yr
+  1 account        1,325      2,981      5,794       2,402          2.4x         6.0
+  5 copies         8,979     17,257     31,321      12,012          2.6x        30.1
+  5 rotated         -134      2,058      3,674       4,004          0.9x         4.6
+
+  Rotated, longest gap between an account's trades (days; per account 1-5), on-time | late:
+    SEARCH    [18, 18, 16, 19, 19] | [20, 19, 19, 18, 19]
+    VALIDATE  [17, 14, 14, 13, 14] | [15, 18, 18, 14, 14]
+    HOLDOUT   [18, 14, 18, 16, 18] | [16, 16, 18, 18, 18]
+  account-windows with a gap > 18 days (hand trade needed): 6; > 30 days (deleted if ignored): 0
+
+  1 account and 5 copies reproduce SCALEZ: YES
+
+VERDICT ROTATEZ: COPIES: rotation below 5 copies in HOLDOUT; at equal cash (1 copies, SCALEZ 1,325 / 2,981 / 5,794) rotation does not beat it
