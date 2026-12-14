@@ -1,0 +1,21 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+SEQZ: Z on LucidFlex 50K at $1,300, certain-only, 1 min late; 118 monthly starts 2016-01..2025-10;
+CrossTrade $49/month per user included; cash = deepest cumulative cash from each start
+
+all starts (118): share of starts covered, cash for 50% / 75%, median net after 12 / 24 months (24 mo: starts with 24 months of data), median $/yr to end
+plan       $3,000   $5,000   $7,500  $10,000  50% cash  75% cash    12 mo    24 mo  $/yr to end
+copies        38%      57%      82%      92%     3,904     6,901   10,688   40,134       30,190
+SEQ           42%      66%      89%      98%     3,587     6,181    5,654   35,178       29,460
+SEQR          42%      66%      89%      98%     3,587     6,181    5,654   34,467       29,643
+
+2024-25 starts (22): share of starts covered, cash for 50% / 75%, median net after 12 / 24 months (24 mo: starts with 24 months of data), median $/yr to end
+plan       $3,000   $5,000   $7,500  $10,000  50% cash  75% cash    12 mo    24 mo  $/yr to end
+copies        50%      68%      91%     100%     3,004     5,495   24,831   47,744       49,498
+SEQ           55%      86%     100%     100%     2,635     4,205   27,952   51,508       47,561
+SEQR          55%      86%     100%     100%     2,635     4,205   27,952   51,508       48,253
+
+Decision rule: 50% and 75% cash need below copies' and median 24-month net >= 90% of copies'
+  SEQ: 50% 3,587 vs 3,904; 75% 6,181 vs 6,901; 24 mo 35,178 vs 40,134 (88%) -> not confirmed
+  SEQR: 50% 3,587 vs 3,904; 75% 6,181 vs 6,901; 24 mo 34,467 vs 40,134 (86%) -> not confirmed
+
+VERDICT SEQZ: SEQ not confirmed; keep copies
