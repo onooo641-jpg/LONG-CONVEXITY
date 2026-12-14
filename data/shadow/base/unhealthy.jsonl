@@ -8886,3 +8886,6 @@
 {"block_seen": 70497932, "chain": "base", "healed": true, "user": "0xe137f54218985e5b72a6b6aab979d92d5370c75b", "ver": 2, "wall": 1797289975.5953062}
 {"block_seen": 70499280, "chain": "base", "healed": true, "user": "0x584d81001c4136a5ccbe7202a48e59906801b2da", "ver": 2, "wall": 1797290235.2352679}
 {"block_seen": 70500641, "chain": "base", "healed": true, "user": "0x5a04eb9aec59de8fee6027e4827567f6e6f6d8f9", "ver": 2, "wall": 1797290519.5931182}
+{"block_seen": 70503393, "chain": "base", "healed": true, "user": "0xe99ef2fe2ecb8ba3f834437829216b26035a74bb", "ver": 2, "wall": 1797291068.1949914}
+{"block_seen": 70503485, "chain": "base", "detect_ms": 89384, "hf": 0.9992174002733296, "n_ready": 70503931, "sim": {"coll": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf", "debt": "0x6bb7a212910682dcfdbd5bcbb3e28fb4e8da10ee", "ok": false, "reason": "no_quote", "user": "0xe99ef2fe2ecb8ba3f834437829216b26035a74bb"}, "user": "0xe99ef2fe2ecb8ba3f834437829216b26035a74bb", "ver": 2, "wall": 1797291161.7837977}
+{"block_seen": 70505307, "chain": "base", "healed": true, "user": "0xe99ef2fe2ecb8ba3f834437829216b26035a74bb", "ver": 2, "wall": 1797291441.9752817}
