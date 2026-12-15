@@ -1,0 +1,8 @@
+PROPSEARCH10 addendum A (information): Z $1,300, 5 accounts at each firm, run together. Per-firm rows are
+before CrossTrade; combined row pays CrossTrade once. Worse of on-time / 1 min late; cash = max hole.
+
+                              2021-23 $/yr  2024-26 $/yr  cash 2024-26  cash 2021-26
+Lucid                               17,845        31,909         9,212        10,420
+TTP                                 12,315        19,396        10,380        18,952
+Elevate X                           13,282        22,324        13,641        31,034
+Combined (one CrossTrade)           45,573        73,040        27,561        56,780

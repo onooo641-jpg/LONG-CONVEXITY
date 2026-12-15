@@ -83,3 +83,8 @@ Lucid 5 + TTP Prime 5 + Elevate X 5, all Z $1,300 (each firm's chosen/Jx cell), 
 each firm's own account series (same models as Stage A) summed by day; one CrossTrade subscription ($588/yr) for the
 user instead of one per firm; $/yr after FX; cash = max hole of the summed series. Worse of on-time and 1 min late.
 No verdict (each firm was judged in Stage A). Script `scripts/propsearch10_combo_20261215.py`.
+
+### Addendum A result (information, `docs/jx_runs/propsearch10_combo_20261215.txt`)
+Lucid + TTP + Elevate X, 5 accounts each, Z $1,300, run together: **2024-26 +$73,040/yr**, 2021-23 +$45,573/yr; cash
+hole $27,561 if started 2024-01, **$56,780 if started 2021-01** (the 2021-23 start loses at all three firms together).
+Per firm (before CrossTrade): Lucid $31.9K, TTP $19.4K, Elevate $22.3K (2024-26).
