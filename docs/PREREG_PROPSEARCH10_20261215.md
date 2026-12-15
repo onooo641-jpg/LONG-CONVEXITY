@@ -264,3 +264,14 @@ different strategies, so one stream per account fits it. The copy-trade page's "
   2021-23 >= 0, ROI >= Topstep's ROI for the same session streams at the same risk and 5 accounts, same run).
 - Script `scripts/propsearch10_fhero_20261215.py`; a PASS goes into Jx's batched question (own-code / monitoring wording,
   copy-page conflict) with its $/yr.
+
+### Addendum E result (2026-12-15, `docs/jx_runs/propsearch10_fhero_20261215.txt`, re-run identical)
+| Plan (5 accounts, one stream each) | Risk | 2021-23 | 2024-26 | Cash | ROI | Topstep ROI | Verdict |
+|---|---|---|---|---|---|---|---|
+| Hero X promo $135.80, floor locks after payout | $900 (chosen) | 4,057 | 7,239 | 4,211 | 172% | 87% | **PASS** |
+| same | $1,300 | 2,768 | 8,823 | 9,122 | 97% | 121% | — |
+| list $388 (info) | $900 | 80 | 3,194 | 8,982 | 36% | | info |
+| floor never locks (info) | $900 | 1,757 | 2,923 | 4,634 | 63% | | info |
+30-second rule: 0 of 6,822 stream trades closed in profit within 30 s. Rules gate: blocked (malaysia_access unknown;
+8 risks incl. own-code + monitoring wording, copy-page conflict, floor lock reading, promo price). Not counted in any plan
+until the restricted-country list is read (render pass 10).

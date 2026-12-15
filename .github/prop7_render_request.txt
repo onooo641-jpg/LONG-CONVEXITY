@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 9: FTMO Futures official rules page (breach basis)
-firm:ps10ftmo3 wait:dom
+# PROPSEARCH10 pass 10: FundedHero restricted countries, prohibited practices, terms
+firm:nfhero3 wait:dom

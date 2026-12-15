@@ -917,3 +917,49 @@ REGISTER["Goat Funded Futures EOD 50K (W or own streams)"] = {
         "'not available in some countries'."),
     "stacking_gambling_rolling": ("ok", GOAT, "100+ trades a day may trigger review: streams trade a few a day."),
 }
+
+# PROPSEARCH10 Addendum E (2026-12-15): FundedHero Futures Hero X 50K with Jx's own session streams, one per account.
+# Official fundedherofutures.com/rules/* pages (render passes 6a/7, data/public/prop7_render_*nfhero*).
+FH = "fundedherofutures.com/rules/"
+REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
+    "malaysia_access": ("unknown", FH + "who-can-trade-at-fundedhero-futures/", "'You do not reside in a restricted "
+                        "country': the list itself is not on any rendered page (render pass 10 queued)."),
+    "bots_own_strategy": ("risk", FH + "can-i-automate-my-trading-with-fundedhero-futures/", "'A bot or EA built on your own "
+        "strategy and your own code' allowed if actively monitored; fully hands-off 24/7 systems banned. Jx must watch it."),
+    "coordination_other_people": ("risk", FH + "can-i-copy-trade-at-fundedhero-futures/", "Copying between different "
+        "users banned; the copy page also lists 'Automated trading ... strictly prohibited' (conflicts with the bot page)."),
+    "hedging_cross_account_firm_user": ("modelled", FH + "can-i-automate-my-trading-with-fundedhero-futures/", "'Multiple "
+        "accounts ... running the same strategy ... may be breached': one different stream per account; no_cross_hedge."),
+    "account_caps": ("modelled", FH + "how-many-accounts-can-i-have-at-fundedhero-futures/", "10 active, max 5 sim-funded "
+                     "($450K combined)."),
+    "purchase_limits_availability": ("risk", "fundedherofutures.com", "$135.80 = HOLIDAYHERO 65% off $388 (list fails the "
+                                     "ROI bar: 36%)."),
+    "fees_price_reset_activation": ("modelled", FH + "hero-x-one-step/", "Hero X 50K: no activation fee, eval reset $83, "
+                                    "funded reset $599 (not used: a new evaluation is cheaper)."),
+    "commission": ("risk", "fundedherofutures.com", "Commission not stated on the pages read: repo default."),
+    "eval_target_drawdown": ("modelled", FH + "end-of-day-trailing-drawdown-rule/", "$3,000 target; $2,000 trailing on the "
+        "6 PM ET closing balance only ('Intraday swings don't count'); never decreases; no lock stated."),
+    "eval_consistency_min_days_time_limit": ("modelled", FH + "hero-x-one-step/", "50% evaluation consistency; no minimum "
+                                             "days; no time limit."),
+    "daily_loss_limit": ("ok", FH + "hero-x-one-step/", "Hero X: no daily drawdown limit."),
+    "funded_drawdown_lock": ("risk", FH + "trailing-withdrawable-balance-policy/", "Funded $2,000 EOD trailing; floor at "
+        "the start balance after a payout is the Hero Live example, applied to Hero X as the as-if-allowed reading "
+        "(never-locking: 2024-26 $2,923, ROI 63%, fails the bar)."),
+    "payout_rules": ("modelled", FH + "payout-eligibility-by-challenge-type/", "5 winning days >= $150; up to 60% of profit "
+                     "since the last payout, max $2,000; no minimum; 90% split; 3-day cycle; no funded consistency."),
+    "scaling_plan_contract_caps": ("modelled", FH + "what-s-the-max-contract-limit-per-account/", "Hero X 50K: 4 minis / "
+                                   "40 micros, no scaling."),
+    "move_to_live_or_callup": ("risk", "fundedherofutures.com", "Hero Live exists; no Hero X call-up rule read: funded sim "
+                               "modelled throughout."),
+    "activity_inactivity": ("ok", "fundedherofutures.com", "No inactivity rule read; streams trade most days."),
+    "trading_hours_flat": ("ok", FH + "what-happens-if-i-don-t-close-my-trade-by-the-end-of-the-day/", "Auto-flat 4:10 PM ET; "
+                           "intraday streams."),
+    "news_rules": ("ok", FH + "is-news-trading-allowed-at-fundedhero-futures/", "News trading fully allowed."),
+    "hold_time_microscalping_hft": ("ok", FH + "minimum-hold-duration-policy/", "30-second rule (profitable trades): 0 of "
+                                    "6,822 stream trades closed in profit within 30 s."),
+    "copy_trading_limits": ("ok", FH + "can-i-copy-trade-at-fundedhero-futures/", "Copying between own accounts allowed "
+                            "(not used: one stream per account)."),
+    "device_ip_vps": ("risk", "fundedherofutures.com", "Not read: NinjaTrader + FundedHero Connect on Jx's own PC."),
+    "stacking_gambling_rolling": ("risk", FH + "what-can-get-your-account-flagged-or-terminated/", "Page not yet read in "
+                                  "full (pass 10)."),
+}

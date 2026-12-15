@@ -198,6 +198,9 @@ class XFARules:
     #: Payout is whatever sits above this balance, up to the cap (Bulenox
     #: Momentum keeps $3,000 in the account). None = payout_share of balance.
     payout_buffer: float | None = None
+    #: FundedHero Hero X (2026-12-15): ``payout_share`` applies to the profit since the last payout instead of the whole
+    #: balance ("up to 60% of your profit since your last payout"). False = unchanged behaviour.
+    payout_share_since: bool = False
     #: Firm-specific contract ladder in micros, ((balance below, cap), ...),
     #: top cap last as (inf, cap); used in BOTH phases when set. None = the
     #: Topstep funded ladder and ``combine_max_contracts``.
@@ -655,7 +658,8 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
             room = float("inf") if rules.max_paid_per_xfa is None else rules.max_paid_per_xfa - account.paid_total
             if rules.payout_buffer is not None:
                 return min(account.balance - rules.payout_buffer, cap_now, room)
-            return min(account.balance * rules.payout_share, cap_now, room)
+            base = (account.balance - (account.after_payout or 0.0)) if rules.payout_share_since else account.balance
+            return min(base * rules.payout_share, cap_now, room)
         if eligible and (_amount() < rules.payout_min or _amount() <= 0):
             eligible = False
         if rules.payout_delay_days > 0:

@@ -1,0 +1,19 @@
+30-second rule (info): profitable trades closed in < 30 s per stream: 0/993, 0/1405, 0/1975, 0/1591, 0/858
+
+PROPSEARCH10 Addendum E: FundedHero Hero X 50K, Jx's 5 session streams (one per account); worse of on-time and 1 min late;
+net $/yr after firm costs, FX and CrossTrade; cash = max hole 2021-26; ROI = 2024-26 $/yr / cash
+
+plan                                              risk   2021-23   2024-26     cash    ROI
+Topstep 50K (baseline)                             900    -1,123     6,038    6,927    87%
+Topstep 50K (baseline)                           1,300     4,302     9,702    8,029   121%
+Hero X 50K promo, lock after payout (verdict)      900     4,057     7,239    4,211   172%
+Hero X 50K promo, lock after payout (verdict)    1,300     2,768     8,823    9,122    97%
+Hero X 50K list $388 (info)                        900        80     3,194    8,982    36%
+Hero X 50K list $388 (info)                      1,300    -3,237     3,284   17,192    19%
+Hero X 50K floor never locks (info)                900     1,757     2,923    4,634    63%
+Hero X 50K floor never locks (info)              1,300    -3,276      -679   14,400    -5%
+
+Verdict (risk chosen by 2021-23; PASS: 2024-26 >= $3,000, 2021-23 >= 0, ROI >= Topstep's at the same risk)
+  Hero X 50K promo, lock after payout (verdict)    $900: 2021-23    4,057, 2024-26    7,239, cash   4,211, ROI  172% vs Topstep 87% -> PASS
+  Hero X 50K list $388 (info)                      $900: 2021-23       80, 2024-26    3,194, cash   8,982, ROI   36% vs Topstep 87% -> info
+  Hero X 50K floor never locks (info)              $900: 2021-23    1,757, 2024-26    2,923, cash   4,634, ROI   63% vs Topstep 87% -> info
