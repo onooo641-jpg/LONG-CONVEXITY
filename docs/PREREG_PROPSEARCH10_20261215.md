@@ -275,3 +275,12 @@ different strategies, so one stream per account fits it. The copy-trade page's "
 30-second rule: 0 of 6,822 stream trades closed in profit within 30 s. Rules gate: blocked (malaysia_access unknown;
 8 risks incl. own-code + monitoring wording, copy-page conflict, floor lock reading, promo price). Not counted in any plan
 until the restricted-country list is read (render pass 10).
+
+## Stage 0, render pass 10 (2026-12-15; `prop7_render_nfhero3.json.gz`): FundedHero access and conduct
+- Restricted-country list: not on any official page rendered (who-can-trade in 8 languages, terms, privacy, fundedhero.com;
+  the sign-up dashboard renders empty). Malaysia stays **unknown** → the rules gate blocks the product. Per Jx's
+  2026-12-08 rule it goes into the one batched question with its $/yr (Addendum E: $7.2K/yr on $4.2K cash).
+- Prohibited practices (official): account cycling "recklessly blowing accounts and buying new ones to hit one lucky
+  trade" (risk: the plan re-buys after breaches at normal risk); hedging across own accounts "even in technically
+  different markets" (streams are cross-hedge filtered); ultra-short scalping < 2 min (0.0-0.2% of stream trades; median
+  holds 67-167 min); logins must come from the profile address, travel reported before trading, VPN = termination.

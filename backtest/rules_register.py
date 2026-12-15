@@ -923,7 +923,8 @@ REGISTER["Goat Funded Futures EOD 50K (W or own streams)"] = {
 FH = "fundedherofutures.com/rules/"
 REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
     "malaysia_access": ("unknown", FH + "who-can-trade-at-fundedhero-futures/", "'You do not reside in a restricted "
-                        "country': the list itself is not on any rendered page (render pass 10 queued)."),
+                        "country': no list on any rendered page (passes 6a/7/10: rules, terms, privacy, fundedhero.com). Not "
+                        "verifiable from official pages: goes into Jx's one batched question."),
     "bots_own_strategy": ("risk", FH + "can-i-automate-my-trading-with-fundedhero-futures/", "'A bot or EA built on your own "
         "strategy and your own code' allowed if actively monitored; fully hands-off 24/7 systems banned. Jx must watch it."),
     "coordination_other_people": ("risk", FH + "can-i-copy-trade-at-fundedhero-futures/", "Copying between different "
@@ -959,7 +960,9 @@ REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
                                     "6,822 stream trades closed in profit within 30 s."),
     "copy_trading_limits": ("ok", FH + "can-i-copy-trade-at-fundedhero-futures/", "Copying between own accounts allowed "
                             "(not used: one stream per account)."),
-    "device_ip_vps": ("risk", "fundedherofutures.com", "Not read: NinjaTrader + FundedHero Connect on Jx's own PC."),
-    "stacking_gambling_rolling": ("risk", FH + "what-can-get-your-account-flagged-or-terminated/", "Page not yet read in "
-                                  "full (pass 10)."),
+    "device_ip_vps": ("risk", FH + "what-can-get-your-account-flagged-or-terminated/", "One trader, own device/IP; logins "
+                      "and trades must come from the profile address; travel must be reported BEFORE trading; VPN = termination."),
+    "stacking_gambling_rolling": ("risk", FH + "prohibited-trading-practices-at-fundedhero-futures/", "'Account cycling or "
+        "gambling. Recklessly blowing accounts and buying new ones to hit one lucky trade' banned; the plan re-buys after "
+        "breaches at normal risk ($900 on a $2,000 limit). Ultra-short scalping (<2 min) banned: 0.0-0.2% of stream trades."),
 }
