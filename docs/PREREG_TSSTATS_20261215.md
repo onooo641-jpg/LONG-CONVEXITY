@@ -80,3 +80,20 @@ same windows, same 200-flip coin test, same 118-start survival measure):
 
 W's settings were chosen on 2016–23 data (#868), so W's 2016–23 figures are in-sample. 2024–26 is the fair comparison.
 Script: `scripts/tscompare_20261215.py`. Output: `docs/jx_runs/tscompare_20261215.txt`.
+
+### Addendum B result
+`docs/jx_runs/tscompare_20261215.txt`. Figures are for 2024–26, 1 minute late, one Topstep 50K account.
+
+| Cell | Win rate | Per trade | Own $/yr | Pass rate | Net $/yr | Flips ≥ real |
+|---|---|---|---|---|---|---|
+| Z $900 | 51% | −$4 | −$700 | 28% | +$1,238 | 46% |
+| Z $1,300 | 51% | −$7 | −$1,340 | 25% | +$2,614 | 38% |
+| W $900 | 66% | −$38 | −$7,162 | 15% | +$76 | 38% |
+| W $1,300 | 66% | −$54 | −$10,219 | 21% | +$790 | 36% |
+
+- **No cell has an edge in 2024–26.**
+- W shows an edge only in 2021–23 (4% of flips ≥ real at $1,300). Those are the years its settings were chosen on, so
+  this is in-sample.
+- **Survival cash, 2024–25 starts, 75% / 100%:** Z $900 $1,439 / $2,125; Z $1,300 $1,649 / $2,609; W $1,300
+  $2,066 / $3,262.
+- **At Topstep, Z at $1,300 earns the most.** Descriptive only; not re-run.
