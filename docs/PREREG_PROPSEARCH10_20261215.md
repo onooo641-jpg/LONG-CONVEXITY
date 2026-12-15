@@ -130,3 +130,17 @@ for Z at the scaled risk, and at $1,300 the slower target and fewer payouts cost
 | Elevate X 100K/150K | not priced | official pages show price, payout per session ($3,500/$5,000), caps ($17,500/$25,000) and buffers ($103,500/$155,000) but not the target, trailing loss or DLL (size toggle cannot be clicked by the renderer; terms PDF is a download). Prereg rule: not priced. Lucid and TTP 100K/150K both fail by wide margins (Addendum B) |
 | PropFirmMatch Malaysia list (19 firms), CrossTrade (17), propfirmcorner (31), whichprop (25), prop-memo (28), trackytrade (16), pipback/proptradingvibes/miltraders EOD lists | no new firm | every name already settled in the repo |
 | propfirmmap platform lists (Volumetrica/NinjaTrader/Tradovate/Rithmic) + FundedFast Volumetrica list | **27 names new to the repo** | 18th Street Trading, Astrofund, Atlas Funded, BestProp4U, CypherTicks, DojoTraders, Emerge Profit, FLI Capital, FundedHero Futures, Iceberg Funding, Kingdom Wealth Funding, Lvlup Futures, Miltraders, NETRICO, PropEd Capital, PropTime USA, Shark Futures, Solo Clash, Sparrow Funding (Talon Futures), TradePath Funding, TradeSport, Trader on the Street, Uzo Markets, Veridium Trading, Vertex Funding, Winbance, Zenit Funding (+ YRM Prop, not selling per prop-memo). Official sites rendered in passes 6a/6b |
+
+## Stage 0, render pass 6a (2026-12-15; `prop7_render_n18th_..._ps10pfm.json.gz`, official sites)
+| Firm | Outcome | Evidence (official unless marked) |
+|---|---|---|
+| **FundedHero Futures** | **open: Lucid-like** | fundedherofutures.com/rules/end-of-day-trailing-drawdown-rule: "Only your end-of-day balance is checked against the drawdown level. Intraday swings don't count." CME futures; NinjaTrader 8 via its free "FundedHero Connect" add-on (copies NT8 trades to the account); one-time fees, Hero ZERO/Hero X no activation fee; positions closed 4:10 PM ET. Bot policy, account cap, countries, Hero X funded terms: render pass 7 |
+| **18th Street Trading** | open | trade18th.com: CME futures, Rithmic (NinjaTrader mentioned), "permits traders to use their own automated strategies, subject to its prohibited trading policy"; only OFAC countries excluded (Malaysia eligible); 5% EOD trailing loss; four simulated phases with payouts from Phase 1, then Live; Prop Account LLC affiliate (same back office as Elevate's sister brand: breach basis to check). FAQ answers collapsed: pass 7 (expanded) |
+| FLI Capital | open | Tickblaze / Rithmic / Volumetrica; terms: "expert advisors, automation tools ... used entirely at your own risk". Rules/countries: pass 7 |
+| Miltraders | KILL (bots) | miltraders.com/terms 11.1: automated trading prohibited; allowed only on ALGO accounts, which "never give rise to a Payout" |
+| Atlas Funded (futures) | KILL (no bot path) | EAs allowed (rules s.13), but futures trade only on Volumetrica, HyperProp, Tradara or Atlas Pro (no NinjaTrader/Rithmic/Tradovate route for our bot). Note: Atlas Access Futures = $5 challenge, funded fee ($249 50K) only after a pass; re-open if a NinjaTrader route appears |
+| CypherTicks | KILL (no bot path) | Volumetrica DeepChart only; $109/month; "EOD trailing balance based drawdown" |
+| Lvlup Futures | KILL (no bot path) | Volumetrica only (directories: Volumetrica sole platform) |
+| BestProp4U | KILL | cTrader (forex/CFD); terms ban "automated trading systems (EAs) or third-party strategies that facilitate copy trading" |
+| Emerge Profit | not read | Cloudflare check page; not worked around |
+| Astrofund | not read | empty pages (135 chars) |
