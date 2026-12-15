@@ -1,0 +1,9 @@
+base: v2 start, head 70641001
+base: loaded 61233 cached positions
+base: recalibrated 940 cached positions
+base: positions ready: 61233 users, 17363 with debt
+base: reopened 317 recorded unhealthy episodes
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 70642725, head 70642724'}
+base: head 70642946 cycles 228 debtors 17366 cand 327 last_cycle 277 ms rpc ok/err 1575/24
+base: head 70644435 cycles 439 debtors 17367 cand 327 last_cycle 4786 ms rpc ok/err 2950/79
+base: head 70645959 cycles 536 debtors 17367 cand 327 last_cycle 5035 ms rpc ok/err 3643/140
