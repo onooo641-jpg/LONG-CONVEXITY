@@ -233,13 +233,28 @@ FIRMS = {
                      "https://intercom.help/10-four-7b8055c6eaf7/en/articles/13727500-are-there-any-countries-where-futures-trading-is-restricted",
                      "https://10four.com/", "https://www.10four.com/", "https://propfirmmap.com/blog/10four-review"],
                     ("intercom.help", "10four.com")),
+    # PROPSEARCH10 pass 3: Apex bot rule + fees (Malaysia not on its list), Elevate Atlas pricing, Tradeify help centre
+    "ps10apex2": (["https://apextraderfunding.com/help-center/getting-started/prohibited-activities",
+                   "https://apextraderfunding.com/help-center/additional-helpful-items/new-products/",
+                   "https://apextraderfunding.com/help-center/billing/evaluation-plan-fees-and-access-explained/",
+                   "https://apextraderfunding.com/help-center/billing/pa-activation-process-deadline-explained/",
+                   "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/",
+                   "https://apextraderfunding.com/help-center/additional-helpful-items/daily-loss-limit-explained/",
+                   "https://apextraderfunding.com/help-center/additional-helpful-items/50-consistency-requirement/",
+                   "https://apextraderfunding.com/help-center/getting-started/restricted-countries/",
+                   "https://apextraderfunding.com/help-center/tradovate/tradovate-group-copier/",
+                   "https://apextraderfunding.com/"], ("apextraderfunding.com/help-center/getting",)),
+    "ps10atlas": (["https://elevatexfutures.com/"], ("elevatexfutures.com/x",)),
+    "ps10tradeify2": (["https://help.tradeify.co/en/articles/10495888-rules-restricted-countries",
+                       "https://intercom.help/tradeify-test/en/articles/11807996-rules-restricted-countries",
+                       "https://help.tradeify.co/en/"], ("help.tradeify.co",)),
 }
-RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
+EXPAND = {"ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
-CLICK = {"tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
+CLICK = {"ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"

@@ -1,2 +1,2 @@
-# PROPSEARCH10 Stage 0 pass 2 (2026-12-15)
-firm:ps10ftmo firm:ps10tenfour
+# PROPSEARCH10 Stage 0 pass 3 (2026-12-15)
+firm:ps10apex2 firm:ps10atlas firm:ps10tradeify2 wait:dom
