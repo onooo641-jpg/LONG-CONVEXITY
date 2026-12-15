@@ -52,3 +52,20 @@ firm's structure (losses capped at fees), not from Z. Cost per funded account at
 $258.
 
 Not re-run: this is descriptive and backs no adoption.
+
+## Addendum A (2026-12-15, before running): cash needed to survive
+Jx asked how much cash is needed "to survive" at each pass rate. The PDF must name no other firm or strategy. Two
+measures:
+
+1. **By pass rate (arithmetic).** For pass rates 25 / 50 / 75 / 100% and confidence levels 50 / 75 / 90 / 99% (100%
+   is impossible below a 100% pass rate):
+   - attempts k = ceil(ln(1 − c) / ln(1 − p));
+   - cash = k × 0.6 months × $49 + $149 activation + API $14.50 × months.
+2. **Real data.** One account started on the 1st of each month, 2016-01..2025-10 (118 starts), runs to 2026-10-29, 1
+   minute late.
+   - Each start's hole is the most negative point of (payouts − fees − activations − API $14.50/month), read on
+     recycle()'s own timeline.
+   - Report the cash that covers 50 / 75 / 90 / 100% of starts, for all starts and for 2024–25 starts.
+   - Also report each start's median net per year.
+
+Script: `scripts/tssurvive_20261215.py`. Output: `docs/jx_runs/tssurvive_20261215.txt`. The PDF goes to `docs/`.
