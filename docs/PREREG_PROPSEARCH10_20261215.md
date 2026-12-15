@@ -234,3 +234,11 @@ Source: proptime-usa.com official pages (pass 6b): futures-evaluation, faq, can-
 | close-only, promo | $1,300 | −19,382 | −7,653 | 70,191 | −11% | — |
 | close-only, list $625 (info) | $900 | −31,442 | −19,611 | 98,867 | −20% | info |
 | open-P&L breach, promo (info) | $900 | −19,015 | −6,673 | 61,091 | −11% | info |
+
+## Stage 0, render pass 9 (2026-12-15; `prop7_render_ps10ftmo3.json.gz`): FTMO Futures breach basis
+FTMO's futures rules page again rendered without its script-loaded rule text (2.8K chars; FAQ lists only question titles).
+Not settled from an official page. Third-party summaries of that page (search result, newyorkcityservers.com,
+fundedtrading.com) quote it as an end-of-day trailing limit "which your account equity (i.e., Balance + Open Positions
+P&L – Commissions) cannot hit at any point": the open-P&L reading, under which FTMO Pro FAILS for Z (2021-23 −$14).
+Status unchanged: FTMO Pro stays in Jx's pending question (close-only reading $18.4K/yr on $13.5K), now marked
+"likely equity (third-party)", plus FTMO's ban on replicating decisions that originate from someone else (Z).
