@@ -1,0 +1,25 @@
+PROPSEARCH10 Addendum D: PropTime USA Funded Futures 50K, Z; worse of on-time and 1 min late; net $/yr after
+plan fees (+$100 Rithmic), FX and CrossTrade; cash = max hole 2021-26; ROI = 2024-26 $/yr / cash
+
+plan                                          risk accts   2021-23   2024-26     cash    ROI
+Topstep 50K (baseline)                         900     1       278     1,046    4,828    22%
+Topstep 50K (baseline)                         900     5     2,087     5,928   24,140    25%
+Topstep 50K (baseline)                       1,300     1       115     2,197    4,786    46%
+Topstep 50K (baseline)                       1,300     5     1,269    11,679   23,929    49%
+PropTime 50K close-only, promo (verdict)       900     1    -3,292    -1,255   12,362   -10%
+PropTime 50K close-only, promo (verdict)       900     5   -14,106    -3,922   56,342    -7%
+PropTime 50K close-only, promo (verdict)     1,300     1    -4,347    -2,001   15,111   -13%
+PropTime 50K close-only, promo (verdict)     1,300     5   -19,382    -7,653   70,191   -11%
+PropTime 50K close-only, list (info)           900     1    -6,759    -4,393   20,867   -21%
+PropTime 50K close-only, list (info)           900     5   -31,442   -19,611   98,867   -20%
+PropTime 50K close-only, list (info)         1,300     1    -9,469    -6,737   28,378   -24%
+PropTime 50K close-only, list (info)         1,300     5   -44,993   -31,335  136,341   -23%
+PropTime 50K open-P&L breach, promo (info)     900     1    -4,273    -1,805   13,512   -13%
+PropTime 50K open-P&L breach, promo (info)     900     5   -19,015    -6,673   61,091   -11%
+PropTime 50K open-P&L breach, promo (info)   1,300     1    -5,292    -3,691   16,666   -22%
+PropTime 50K open-P&L breach, promo (info)   1,300     5   -24,106   -16,105   77,966   -21%
+
+Verdict (5 accounts; risk chosen by 2021-23; PASS: 2024-26 >= $3,000, 2021-23 >= 0, ROI >= Topstep's)
+  PropTime 50K close-only, promo (verdict)     $900: 2021-23  -14,106, 2024-26   -3,922, cash  56,342, ROI   -7% vs Topstep 25% -> FAIL
+  PropTime 50K close-only, list (info)         $900: 2021-23  -31,442, 2024-26  -19,611, cash  98,867, ROI  -20% vs Topstep 25% -> info
+  PropTime 50K open-P&L breach, promo (info)   $900: 2021-23  -19,015, 2024-26   -6,673, cash  61,091, ROI  -11% vs Topstep 25% -> info

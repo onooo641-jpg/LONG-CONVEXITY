@@ -226,3 +226,11 @@ Source: proptime-usa.com official pages (pass 6b): futures-evaluation, faq, can-
   Futures: as-if-allowed); CrossTrade $588/yr; FX; PASS = 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >= Topstep's Z ROI at
   the same risk/count in the same run). 1-account figures printed as information (the one-per-size reading).
 - A PASS goes into Jx's batched question (account count per size, own-strategy wording, NinjaTrader via Rithmic).
+
+### Addendum D result (2026-12-15, `docs/jx_runs/propsearch10_proptime_20261215.txt`, single run: FAIL, no repeat per Jx)
+| Plan (5 accounts) | Risk | 2021-23 | 2024-26 | Cash | ROI | Verdict |
+|---|---|---|---|---|---|---|
+| close-only, promo $388.75 | $900 (chosen) | −14,106 | −3,922 | 56,342 | −7% | FAIL |
+| close-only, promo | $1,300 | −19,382 | −7,653 | 70,191 | −11% | — |
+| close-only, list $625 (info) | $900 | −31,442 | −19,611 | 98,867 | −20% | info |
+| open-P&L breach, promo (info) | $900 | −19,015 | −6,673 | 61,091 | −11% | info |
