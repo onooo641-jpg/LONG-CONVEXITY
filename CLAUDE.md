@@ -31,6 +31,7 @@ strategy, plus a search for other structural edges. README.md explains the busin
   seeing pilot data.
 - Every reported figure needs a reproducible command and a row in `docs/FIGURES_LEDGER.md`;
   raw output goes to `docs/jx_runs/<script>.txt`; re-run once and confirm identical output.
+  **Jx (2026-12-15): skip the repeat run for ideas that fail;** re-run only results that pass or are adopted.
 - Each tested idea gets a row in `docs/CANDIDATES.md`. Numbering: main branch continues
   from #60; the non-prop branch uses #100 upward to avoid collisions.
 - Be honest about uncertainty; say which facts are verified vs third-party vs assumed.
