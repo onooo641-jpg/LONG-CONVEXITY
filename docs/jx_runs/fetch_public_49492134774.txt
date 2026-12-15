@@ -1,0 +1,8 @@
+=== ufomchist
+  https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm: status 200, 8 meetings
+  https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm: status 200, 6 meetings
+  https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm: status 200, 7 meetings
+  https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm: status 200, 8 meetings
+  https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm: status 200, 9 meetings
+  wrote fomc_hist.json: 38 meetings
+=== ufomchist done in 3s  ok 0 fail 0
