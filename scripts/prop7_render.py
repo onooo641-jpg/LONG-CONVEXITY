@@ -268,6 +268,18 @@ FIRMS = {
                   "https://saveonpropfirms.com/tools/country-checker/malaysia",
                   "https://proptradingvibes.com/best-prop-firms/malaysia",
                   "https://fundedfast.com/", "https://fundedfast.com/business/vendors"], ("fundedfast.com/business",)),
+    "ps10dir3": (["https://propfirmcorner.com/futures-prop-firms/", "https://trackytrade.com/prop-firms",
+                  "https://propnavi.io/en/blog/best-futures-prop-firms/",
+                  "https://prop-memo.com/en/articles/futures-prop-firms-automation-2026-09",
+                  "https://pipback.com/firms/features/eod-drawdown", "https://whichprop.co/",
+                  "https://proptradingvibes.com/best-prop-firms/eod-drawdown",
+                  "https://miltraders.com/best-eod-drawdown-futures-prop-firms/",
+                  "https://h2tfunding.com/", "https://damnpropfirms.com/prop-firm-rules/"], ()),
+    "ps10elite": (["https://futureselite.com/", "https://futureselite.com/faq", "https://futureselite.com/rules",
+                   "https://help.futureselite.com/", "https://futureselite.com/terms-and-conditions"],
+                  ("futureselite.com",)),
+    "ps10velo": (["https://velotrade.com/", "https://velotrade.com/faq", "https://velotrade.com/futures"],
+                 ("velotrade.com",)),
 }
 RAW_ALWAYS = {"ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}

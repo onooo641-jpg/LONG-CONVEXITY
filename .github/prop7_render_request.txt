@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 4 (2026-12-15)
-firm:ps10dir2 wait:dom
+# PROPSEARCH10 pass 5 (2026-12-15)
+firm:ps10dir3 firm:ps10elite firm:ps10velo wait:dom
