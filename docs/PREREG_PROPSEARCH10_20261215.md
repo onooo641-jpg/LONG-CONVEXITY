@@ -190,3 +190,12 @@ restricted-countries, terms).
 | PropEd 50K open-P&L (info) | $900 | −14,764 | −4,702 | 56,497 | −8% | | info |
 Sanity check (scratch, on-time $1,300 book, information only): LucidFlex's own rules through the same pricer give 2024-26
 +$36.4K; PropEd with Lucid's $80 price gives +$3.6K / +$19.9K. The $175 re-buy per breach is the main cost.
+
+## Stage 0, render pass 7 (2026-12-15; `prop7_render_nfhero2_n18th2_nfli2.json.gz`, official sites)
+| Firm | Outcome | Evidence (official) |
+|---|---|---|
+| FundedHero Futures | KILL for Z (bot policy) | /rules/can-i-automate-my-trading: allowed only "A bot or EA built on your own strategy and your own code" with active monitoring; "If multiple accounts are detected running the same strategy, those accounts may be breached"; /rules/can-i-copy-trade: "Automated trading, group trading and reverse trading (these stay strictly prohibited)". Z is the friend's code on 5 accounts. (Facts kept: close-only EOD breach, 10 accounts / 5 funded, Hero X 50K target $3,000, DD $2,000, eval reset $83, funded reset $599, 5 winning days of $150, 60% of profit up to $2,000, 90% split, 30-second hold rule.) |
+| 18th Street Trading | KILL for Z | FAQ: automation "Yes, if the strategy is your own ... Purchased, third-party or off-the-shelf strategies ... are prohibited"; "NinjaTrader is not currently available"; one account per size. (50K $525, 9% target per phase, 5% EOD, fixed phase payouts $1,000/$1,500/$1,500/$3,000.) |
+| FLI Capital | KILL | 50K $162.50 **per month**; one assessment per size per Step framework; third-party / off-the-shelf strategies not permitted on funded; 50% withdrawal limit and 6-8% processing fee per payout; Tickblaze/Rithmic/Volumetrica |
+Pattern: the 2026 entrants increasingly allow bots only when the strategy and code are the trader's own; Z (the friend's
+code) fails that wording. A firm with that wording stays out for Z (compliance first).
