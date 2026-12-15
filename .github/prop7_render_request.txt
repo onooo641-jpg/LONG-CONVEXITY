@@ -1,2 +1,2 @@
-# TTPREOPEN Stage 0 part 2: country list 2026-12-09
-firm:ttp3 pause:1
+# PROPSEARCH10 Stage 0 pass 1 (2026-12-15)
+firm:ps10fnf firm:ps10mffu firm:ps10tradeify firm:ps10alpha firm:ps10goat firm:ps10apex firm:ps10dir

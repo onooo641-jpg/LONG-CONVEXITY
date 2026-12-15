@@ -202,11 +202,32 @@ FIRMS = {
     "tenacity2": (["https://tenacitytrading.co/", "https://tenacity.trading/", "https://www.tenacitytradingfirm.com/",
                    "https://tenacitytrading.net/", "https://tenacityfunding.com/", "https://www.tenacitytrading.com/"],
                   ("tenacity",)),
+    # PROPSEARCH10 (2026-12-15): re-check Malaysia lists of firms killed for Malaysia (lists change), bot policies said to
+    # have changed (MFFU July 2025, Apex March 2026), and directory pages for firms not yet in the repo (names only)
+    "ps10fnf": (["https://helpfutures.fundednext.com/en/articles/17228971-are-any-countries-restricted-on-fundednext-futures",
+                 "https://helpfutures.fundednext.com/en/articles/14274473-are-any-countries-restricted-on-fundednext-futures",
+                 "https://helpfutures.fundednext.com/en/"], ("helpfutures.fundednext.com",)),
+    "ps10mffu": (["https://help.myfundedfutures.com/en/articles/8229993-restricted-countries-policy",
+                  "https://help.myfundedfutures.com/en/"], ("help.myfundedfutures.com",)),
+    "ps10tradeify": (["https://help.tradeify.co/en/", "https://tradeify.co/faq", "https://tradeify.co/terms-of-service"],
+                     ("tradeify.co",)),
+    "ps10alpha": (["https://help.alpha-futures.com/en/articles/9523389-countries-with-limitations",
+                   "https://help.alpha-futures.com/en/"], ("help.alpha-futures.com",)),
+    "ps10goat": (["https://help.goatfundedfutures.com/en/articles/14094470-which-countries-are-restricted",
+                  "https://help.goatfundedfutures.com/en/"], ("help.goatfundedfutures.com",)),
+    "ps10apex": (["https://support.apextraderfunding.com/hc/en-us", "https://apextraderfunding.com/"],
+                 ("apextraderfunding.com",)),
+    "ps10dir": (["https://damnpropfirms.com/best-prop-firms-for-algo-trading/",
+                 "https://tradersforge.net/prop-firms/best-for-ninjatrader",
+                 "https://propfirmsradar.com/prop-firms-for-ninjatrader",
+                 "https://tradetanto.com/learn/futures-prop-firm-comparison",
+                 "https://algopropfirms.pages.dev/", "https://finseeds.com/firms/prop-firms-with-ninjatrader/",
+                 "https://fundedprogramfinder.com/futures-prop-firms/"], ("algopropfirms.pages.dev",)),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
+EXPAND = {"ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
 CLICK = {"tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
