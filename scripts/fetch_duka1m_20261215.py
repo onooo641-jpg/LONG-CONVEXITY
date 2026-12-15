@@ -53,9 +53,9 @@ def day(ins, side, dd):
     return rows
 
 
-def build(ins, workers=3):
+def build(ins, workers=3, start=START, end=END, out=None):
     CACHE.mkdir(parents=True, exist_ok=True)
-    days = list(pd.date_range(START, END, freq="D"))
+    days = list(pd.date_range(start, end, freq="D"))
     out = {}
     for side in ("BID", "ASK"):
         t0, miss, got = time.time(), 0, []
@@ -75,10 +75,27 @@ def build(ins, workers=3):
     df["spread"] = (ask["close"].reindex(df.index) - df["close"]).clip(lower=0)
     df["spread"] = df["spread"].fillna(df["spread"].median())
     df["ts"] = pd.to_datetime(df.index, unit="s", utc=True)
-    df.reset_index(drop=True)[["ts", "open", "high", "low", "close", "spread"]].to_parquet(CACHE / f"{ins}_1m.parquet")
-    print(f"  wrote {ins}_1m.parquet rows {len(df)}", flush=True)
+    out = out or CACHE / f"{ins}_1m.parquet"
+    df.reset_index(drop=True)[["ts", "open", "high", "low", "close", "spread"]].to_parquet(out)
+    print(f"  wrote {out} rows {len(df)}", flush=True)
+
+
+def merge(ins, parts):
+    """Join chunk files (from parallel Actions jobs) into CACHE/<ins>_1m.parquet."""
+    df = pd.concat([pd.read_parquet(p) for p in sorted(parts)]).drop_duplicates("ts").sort_values("ts")
+    CACHE.mkdir(parents=True, exist_ok=True)
+    df.reset_index(drop=True).to_parquet(CACHE / f"{ins}_1m.parquet")
+    print(f"  merged {ins}: {len(parts)} chunks, rows {len(df)}, {df['ts'].min()} .. {df['ts'].max()}", flush=True)
 
 
 if __name__ == "__main__":
-    for ins in sys.argv[1:]:
-        build(ins)
+    # chunk mode: --chunk INS START END OUTFILE ; merge mode: --merge INS FILE...
+    if sys.argv[1] == "--chunk":
+        ins, s0, s1, out = sys.argv[2:6]
+        for _ in range(3):  # extra passes pick up days that failed (not cached)
+            build(ins, workers=3, start=s0, end=s1, out=Path(out))
+    elif sys.argv[1] == "--merge":
+        merge(sys.argv[2], sys.argv[3:])
+    else:
+        for ins in sys.argv[1:]:
+            build(ins)

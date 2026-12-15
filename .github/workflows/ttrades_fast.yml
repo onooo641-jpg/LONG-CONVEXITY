@@ -1,0 +1,112 @@
+# TTRADES fast path (docs/PREREG_TTRADES_20261215.md): same fetch and model as ttrades.yml, split into parallel jobs.
+# 16 fetch jobs (2 instruments x 8 date ranges, each on its own runner) -> analysis per symbol, run twice in parallel
+# -> one commit of the text output. Raw data moves between jobs as short-lived artifacts and is never committed.
+name: ttrades fast
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/ttrades_fast_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: ttrades-fast
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        ins: [XAUUSD, LIGHTCMDUSD]
+        rng:
+          - "2016-01-01 2017-05-31"
+          - "2017-06-01 2018-10-31"
+          - "2018-11-01 2020-03-31"
+          - "2020-04-01 2021-08-31"
+          - "2021-09-01 2023-01-31"
+          - "2023-02-01 2024-06-30"
+          - "2024-07-01 2025-08-31"
+          - "2025-09-01 2026-11-30"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            pyproject.toml
+            uv.lock
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: |
+          set -- ${{ matrix.rng }}
+          mkdir -p chunks
+          uv run python -m scripts.fetch_duka1m_20261215 --chunk ${{ matrix.ins }} $1 $2 chunks/${{ matrix.ins }}_$1.parquet 2>&1 | grep -E "missing days|wrote|Traceback|Error"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.ins }}-${{ strategy.job-index }}
+          path: chunks/
+          retention-days: 2
+  analyse:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        sym: [GC, CL]
+        run: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            backtest
+            pyproject.toml
+            uv.lock
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+      - run: |
+          ins=$([ "${{ matrix.sym }}" = GC ] && echo XAUUSD || echo LIGHTCMDUSD)
+          uv run python -m scripts.fetch_duka1m_20261215 --merge $ins chunks/${ins}_*.parquet > out_${{ matrix.sym }}_${{ matrix.run }}.txt 2>&1
+          uv run python -m scripts.ttrades_20261215 ${{ matrix.sym }} >> out_${{ matrix.sym }}_${{ matrix.run }}.txt 2>&1
+          grep -v UV_ out_${{ matrix.sym }}_${{ matrix.run }}.txt > o.txt; mv o.txt out_${{ matrix.sym }}_${{ matrix.run }}.txt
+          cat out_${{ matrix.sym }}_${{ matrix.run }}.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.sym }}-${{ matrix.run }}
+          path: out_${{ matrix.sym }}_${{ matrix.run }}.txt
+          retention-days: 2
+  commit:
+    needs: analyse
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: outs
+          merge-multiple: true
+      - run: |
+          mkdir -p docs/jx_runs
+          f=docs/jx_runs/ttrades_fast_20261215.txt
+          : > $f
+          for s in GC CL; do
+            echo "##### $s (run 1)" >> $f; cat outs/out_${s}_1.txt >> $f 2>/dev/null || echo "missing" >> $f
+            if cmp -s outs/out_${s}_1.txt outs/out_${s}_2.txt; then echo "RE-RUN $s: identical" >> $f; else echo "RE-RUN $s: DIFFERS or missing" >> $f; fi
+          done
+          cat $f
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs
+          git commit -m "ttrades fast: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
