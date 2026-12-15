@@ -2289,3 +2289,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 22:25 UTC check-in (2026-12-14): no change (forward ends 11 Dec; Mon 14 Dec row due ~Tue 11:47 UTC; no live journal; no radar run after 49354263811).
 - 00:25 UTC check-in (2026-12-15): no change (forward ends 11 Dec; Mon 14 Dec row due ~11:47 UTC today; no live journal; no new radar run).
 - 02:25 UTC check-in (2026-12-15): no change (forward ends 11 Dec; Mon 14 Dec row due ~11:47 UTC; no live journal; no new radar run).
+- **2026-12-15 04:25 check-in:** forward_822 still ends 2026-12-11 (Monday 14 Dec's row is due ~11:47 UTC), so FWDSWITCH has nothing new. No data/live journal. No radar run since 49354263811 (already reviewed). TTRADES (friend's A+ gold/oil pack) Actions run 49458521154 in progress; the NQ cell reproduced the pack's IN-window result (161 vs 163 trades) and loses out of sample.
