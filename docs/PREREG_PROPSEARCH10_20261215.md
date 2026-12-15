@@ -157,3 +157,27 @@ for Z at the scaled risk, and at $1,300 the slower target and fewer payouts cost
 | **PropEd Capital** | open (breach basis unknown) | Sanctions-list countries only (Malaysia OK); "EAs / Bots / Automated" among allowed styles; max 5 funded accounts; bans coordinated hedging incl. opposite NQ/ES across own accounts. Standard Eval 50K $175, $2,000 EOD drawdown, $0 buffer, 40% consistency, 80% split, payout min $500 / cap $2,000 biweekly. Platform Onyx/Nexus Connect (browser); terms: "Traders may use supported third-party Rithmic screens at their own cost" (NinjaTrader-over-Rithmic plausible, not named). Breach timing "per account agreement" (not public) |
 | PropTime USA | open (odd) | OFAC only; automation allowed on Funded Futures; four phases, 9% target each, 5% trailing on EOD balance, 14 idle days = breach; DXFutures/Volumetrica, Rithmic on request for $100 (Prop Account LLC back office) |
 | Winbance | open | NinjaTrader/Quantower/R|Trader via Rithmic; one-time payment; rules/countries not on rendered pages |
+
+## Addendum C (2026-12-15, before any figure): PropEd Capital Standard Eval 50K, Z
+Source: propedcapital.com official pages rendered in pass 6b (plans/standard-evaluation, faq/drawdowns, consistency-rule,
+withdrawal-buffer, payouts-profit-splits, trading-rules, evaluation-queueing, live-funded-accounts, blacklist-ban-policy,
+restricted-countries, terms).
+- **Model** (`XFARules` from LucidFlex 50K with PropEd's values): one-time $175, re-buy $175 after a breach (no reset
+  product shown), no activation fee, no monthly; target $3,000; $2,000 EOD trailing loss, locks at the start balance once
+  the peak reaches +$2,000 (lock level not published: assumption); 50 micros max (5 minis); evaluation consistency 40%
+  (best day <= 40% of profit); evaluation passes on unrealised P&L (realtime_eval=True, official); no daily loss limit
+  shown (none modelled); funded: $0 withdrawal buffer (payout = profit up to the cap), cap $2,000, min $500, every 14 days
+  (biweekly), 40% funded consistency plus 5 winning days of $150 (days not published: Lucid's count as assumption),
+  80% split, account retired after 4 payouts (live review; the live account's value is ignored).
+- **Breach basis:** "EOD" with timing "per account agreement" (not public). Priced as if allowed (close-only,
+  realtime_mll=False, the Lucid reading) for the verdict; the open-P&L reading is printed as information.
+- **Book, windows, risk choice, costs, PASS bar:** exactly Stage A ($900/$1,300 chosen on 2021-23 at 5 accounts, the
+  firm cap; worse of on-time and 1 min late; CrossTrade $588/yr; FX; PASS = 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >=
+  Topstep's Z ROI at the same risk and count, computed in the same run).
+- **Decision timing:** as Stage A; payout/breach/re-buy decisions inside `recycle()` see only closed trades and the
+  day's close.
+- **Known unmodelled risks (stated, not priced):** a live move closes all sim accounts ("You cannot hold sim-funded accounts
+  while a live account is open"); NinjaTrader is not named (only "supported third-party Rithmic screens"); hedging rule
+  bans opposite NQ/ES across own accounts (Z on 5 accounts is same-direction: no conflict).
+- A PASS goes into Jx's one batched question (breach timing, NinjaTrader route, live-move rule) with its $/yr.
+- Script `scripts/propsearch10_proped_20261215.py`, output `docs/jx_runs/propsearch10_proped_20261215.txt`.
