@@ -1,0 +1,27 @@
+ZIDEAS2: Z on ONE LucidFlex 50K; $/yr after FX and CrossTrade (worse of on-time / 1 min late), worst cash, trades in window (on-time)
+
+  books (on-time): Z 2178, ES 1734, YM 2282, LDN 2130
+  facts days 2837; NR7 days 442; WEEKPAUSE skips 468
+
+  variant                        SEARCH                VALIDATE                 HOLDOUT  worst cash  verdict
+  base           $   1,325    +0% n 981  $   2,981    +0% n 624  $   5,794    +0% n 573       2,402  
+  I1 INVERSE     $     418   -68% n 981  $    -219  -107% n 624  $     330   -94% n 573       3,524  fail
+  H1 ES ONLY     $    -617  -147% n 617  $    -919  -131% n 581  $     143   -98% n 536       4,325  fail
+  H2 YM ONLY     $    -295  -122% n1041  $  -1,074  -136% n 647  $    -260  -104% n 594       2,003  fail
+  H3 +LDN        $   2,085   +57% n1195  $   2,869    -4% n 746  $    -117  -102% n 701       3,204  fail
+  H4 LDN ONLY    $   1,952   +47% n 888  $   1,875   -37% n 624  $    -604  -110% n 618       3,526  fail
+  J1 TREND       $     827   -38% n 526  $     364   -88% n 309  $   4,021   -31% n 318       1,522  fail
+  J2 COUNTER     $    -764  -158% n 455  $    -207  -107% n 315  $   2,152   -63% n 255       2,082  fail
+  J3 ONMOVE      $  -1,139  -186% n 505  $       1  -100% n 310  $   6,427   +11% n 280       2,758  fail
+  J4 ONFADE      $     882   -33% n 476  $     -19  -101% n 312  $    -147  -103% n 292       1,764  fail
+  K1 WEEKPAUSE   $     569   -57% n 762  $    -217  -107% n 481  $   6,508   +12% n 467       3,025  fail
+  K2 NR7         $   1,164   -12% n 822  $   1,561   -48% n 530  $   5,290    -9% n 488       2,084  fail
+  L1 OPEX        $     855   -35% n 938  $   2,357   -21% n 595  $   6,750   +17% n 549       2,723  fail
+  L2 NFPPROXY    $     786   -41% n 939  $   1,180   -60% n 598  $   3,187   -45% n 546       3,846  fail
+  N1 ES->Z       $   1,800   +36% n 617  $  -1,020  -134% n 581  $   5,347    -8% n 536       2,990  fail
+  N2 Z->ES       $  -1,243  -194% n 981  $     802   -73% n 624  $   1,420   -75% n 573       3,277  fail
+
+  base reproduces ZLEVERS R1300: YES
+VERDICT ZIDEAS2 Stage 1: no variant passes
+EXIT 0
+RE-RUN identical (run 1 vs run 2, 2026-12-15)

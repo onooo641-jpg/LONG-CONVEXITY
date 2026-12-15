@@ -1,0 +1,39 @@
+ZIDEAS2 Stage 2: 5 LucidFlex 50K, $1,300, certain-only, 1 min late; 118 monthly starts; CrossTrade $49/month
+  M1 4NQ+1ES: anti-hedge filter dropped ES 25, NQ 28 trades
+  M2 3NQ+2ES: anti-hedge filter dropped ES 25, NQ 28 trades
+  M3 2NQ+2ES+1YM: anti-hedge filter dropped ES 51, NQ 66, YM 82 trades
+
+all starts (118): share of starts covered by budget, cash for 50% / 75%, median net after 12 / 24 months, median $/yr to end
+plan                     $3,000   $5,000   $7,500  $10,000  50% cash  75% cash    12 mo    24 mo  $/yr to end
+copies                      38%      57%      82%      92%     3,904     6,901   10,688   40,134       30,190
+M1 4NQ+1ES                  39%      57%      72%      90%     4,196     8,071    7,456   23,565       21,684
+M2 3NQ+2ES                  36%      58%      75%      92%     4,340     7,600    5,769   18,095       16,667
+M3 2NQ+2ES+1YM              41%      75%      98%     100%     3,429     5,002    3,924    9,822        9,862
+--lucid-cons (x5)           38%      57%      82%      92%     3,904     6,901   10,688   40,134       30,190
+0.40 (x5)                   38%      57%      82%      92%     3,904     6,901   10,688   40,134       30,190
+--mae-dll (x5)              38%      57%      82%      92%     3,904     6,901   10,688   40,134       30,190
+
+2024-25 starts (22): share of starts covered by budget, cash for 50% / 75%, median net after 12 / 24 months, median $/yr to end
+plan                     $3,000   $5,000   $7,500  $10,000  50% cash  75% cash    12 mo    24 mo  $/yr to end
+copies                      50%      68%      91%     100%     3,004     5,495   24,831   47,744       49,498
+M1 4NQ+1ES                  45%      68%      91%     100%     3,044     5,410   12,957   28,950       34,443
+M2 3NQ+2ES                  36%      73%     100%     100%     3,507     5,205    8,133   21,198       27,546
+M3 2NQ+2ES+1YM              41%      77%     100%     100%     3,460     4,917    4,153   13,750       17,101
+--lucid-cons (x5)           50%      68%      91%     100%     3,004     5,495   24,831   47,744       49,498
+0.40 (x5)                   50%      68%      91%     100%     3,004     5,495   24,831   47,744       49,498
+--mae-dll (x5)              50%      68%      91%     100%     3,004     5,495   24,831   47,744       49,498
+
+copies reproduces SEQZ: YES
+  M1 4NQ+1ES             24 mo   59% (>=105%), 50% cash  4,196 vs 3,904 (<=), 2024-25 $/yr  34,443 vs 49,498 (>=): no
+  M2 3NQ+2ES             24 mo   45% (>=105%), 50% cash  4,340 vs 3,904 (<=), 2024-25 $/yr  27,546 vs 49,498 (>=): no
+  M3 2NQ+2ES+1YM         24 mo   24% (>=105%), 50% cash  3,429 vs 3,904 (<=), 2024-25 $/yr  17,101 vs 49,498 (>=): no
+  --lucid-cons (x5)      24 mo  100% (>=105%), 50% cash  3,904 vs 3,904 (<=), 2024-25 $/yr  49,498 vs 49,498 (>=): no
+  0.40 (x5)              24 mo  100% (>=105%), 50% cash  3,904 vs 3,904 (<=), 2024-25 $/yr  49,498 vs 49,498 (>=): no
+  --mae-dll (x5)         24 mo  100% (>=105%), 50% cash  3,904 vs 3,904 (<=), 2024-25 $/yr  49,498 vs 49,498 (>=): no
+
+VERDICT ZIDEAS2 Stage 2: nothing adopted; keep Z copies
+EXIT 0
+NOTE: the three "(x5)" rows (--lucid-cons, 0.40, --mae-dll) are not variants: the model imports append their own flags
+to argv and this first version read them as survivor names, so each row is plain Z copies (identical to "copies"). Fixed
+in commit fe5a66ba9 (only names in Z2.VARIANTS are read). The M1-M3 rows and the verdict are unaffected. Not re-run:
+nothing passed, and Jx (2026-12-15) said repeat runs are not needed for ideas that fail.

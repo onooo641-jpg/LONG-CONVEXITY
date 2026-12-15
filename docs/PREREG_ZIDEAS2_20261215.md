@@ -68,3 +68,28 @@ Copies must reproduce SEQZ ($3,904 / $6,901 / $40,134), or the run is void.
 - Stage 1: `docs/jx_runs/zideas2_20261215.txt`.
 - Stage 2: `docs/jx_runs/zideas2_stage2_20261215.txt`.
 - Each is re-run once, and the output must be identical.
+
+## Result (2026-12-15)
+**Stage 1** (`docs/jx_runs/zideas2_20261215.txt`, re-run identical): base reproduces ZLEVERS. **No variant passes.**
+- ES or YM alone loses money on one account (H1 −147/−131/−98%, H2 −122/−136/−104%).
+- The London book helps 2016–20 (+57% added as first fill) but loses money in 2024–26 (−102%).
+- Trend, overnight-move, week-pause, NR7, OPEX and NFP filters each lose in at least one window. Only J3 ONMOVE, K1
+  WEEKPAUSE and L1 OPEX gain in 2024–26 (+11% to +17%), and each loses 35–186% in 2016–20.
+- Inverse Z loses in every window.
+- Using a different market per phase (ES→Z, Z→ES) fails.
+
+**Stage 2** (`docs/jx_runs/zideas2_stage2_20261215.txt`; copies reproduce SEQZ). Market-split accounts cut profit:
+
+| Plan | 24-month net vs copies | 50% cash | 2024–25 $/yr |
+|---|---|---|---|
+| copies | 100% | $3,904 | $49,498 |
+| M1 4NQ+1ES | 59% | $4,196 | $34,443 |
+| M2 3NQ+2ES | 45% | $4,340 | $27,546 |
+| M3 2NQ+2ES+1YM | 24% | $3,429 | $17,101 |
+
+**Verdict: nothing adopted; keep Z copies.**
+
+**Run notes:**
+- The first Stage 2 run also printed three junk "(x5)" rows: model flags read from the command line as names, each
+  identical to copies. The argv parsing was fixed afterwards.
+- Stage 2 was not re-run, by Jx's instruction (2026-12-15): no repeat runs for ideas that fail.
