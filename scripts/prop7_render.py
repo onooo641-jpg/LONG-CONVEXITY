@@ -223,11 +223,21 @@ FIRMS = {
                  "https://tradetanto.com/learn/futures-prop-firm-comparison",
                  "https://algopropfirms.pages.dev/", "https://finseeds.com/firms/prop-firms-with-ninjatrader/",
                  "https://fundedprogramfinder.com/futures-prop-firms/"], ("algopropfirms.pages.dev",)),
+    # PROPSEARCH10 pass 2: FTMO Futures breach basis (balance vs equity) and 10FOUR (Hong Kong, 2026) help centre
+    "ps10ftmo": (["https://ftmo.com/en/futures/faq/ftr-what-is-the-difference-between-balance-and-equity/",
+                  "https://ftmo.com/en/faq/futures/ftr-what-is-the-difference-between-balance-and-equity/",
+                  "https://ftmo.com/en/futures/trading-objectives-and-rules/",
+                  "https://ftmo.com/en/futures/faq/ftr-what-are-the-trading-objectives/"], ("ftmo.com/en/futures/faq/ftr-w",)),
+    "ps10tenfour": (["https://intercom.help/10-four-7b8055c6eaf7/en/",
+                     "https://intercom.help/10-four-7b8055c6eaf7/en/articles/13729946-what-is-10-four",
+                     "https://intercom.help/10-four-7b8055c6eaf7/en/articles/13727500-are-there-any-countries-where-futures-trading-is-restricted",
+                     "https://10four.com/", "https://www.10four.com/", "https://propfirmmap.com/blog/10four-review"],
+                    ("intercom.help", "10four.com")),
 }
 RAW_ALWAYS = {"phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
+EXPAND = {"ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
 CLICK = {"tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
