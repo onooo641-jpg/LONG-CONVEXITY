@@ -1,0 +1,29 @@
+# Free Databento cost quote (no purchase). Push .github/databento_quote_request.txt. Only the quote text is committed.
+name: databento quote
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/databento_quote_request.txt]
+permissions:
+  contents: write
+jobs:
+  quote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra data
+      - env:
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+        run: |
+          mkdir -p docs/jx_runs
+          uv run python scripts/databento_quote_ttrades.py 2>&1 | grep -v UV_ | tee docs/jx_runs/databento_quote_ttrades.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/databento_quote_ttrades.txt
+          git commit -m "databento quote: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
