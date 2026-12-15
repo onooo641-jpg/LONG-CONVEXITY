@@ -89,3 +89,21 @@ A Stage 1 survival is never a pass.
 - mean R and t-stat by window;
 - R by year;
 - the IN-window figures (to check the replication matches the pack).
+
+## Addendum A (2026-12-15 06:45 UTC, before any gold/oil figure): data source switched to Databento futures
+- **Why:** Dukascopy throttled both the sandbox and the GitHub runners. One fetch chunk of 16 finished in about 50 minutes.
+  Jx approved up to $40 of Databento credit ("40usd left credit use them").
+- **Data:** GC.v.0 and CL.v.0 one-minute bars from GLBX.MDP3, 2016-01..2026-11 (front month by volume).
+  - These are the contracts traded at a futures prop firm (as MGC/MCL micros), so they match the pack's own symbols.
+  - The purchase runs only if the quote is ≤ $36, which leaves credit for the monthly jobs. Licensed data is never
+    committed.
+- **Rolls:** the pack's rule is restored.
+  - A roll happens where `instrument_id` changes.
+  - A setup is skipped if C1, C2 or C3 contains a roll.
+  - An open trade exits at the previous minute's close before a roll.
+- **Realistic cost (futures):**
+  - Slippage: one tick (GC 0.10, CL 0.01), in place of the quoted spread.
+  - Commission per round trip: GC 0.07, CL 0.02, as registered.
+- **Unchanged:** the rule, the windows (IN 2024-12..2026-11, OUT 2016-01..2024-11), the promoted cells, and the kill
+  criterion.
+- The Dukascopy CFD path is dropped. Its one finished chunk is not used.

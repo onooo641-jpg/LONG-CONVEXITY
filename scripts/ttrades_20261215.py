@@ -24,7 +24,19 @@ IN1 = pd.Timestamp("2026-12-01", tz="UTC")
 PROMOTED = [("GC", "1H/5m"), ("CL", "4H/15m")]
 
 
+DB = False  # set by --db: Databento GC/CL futures (Addendum A) instead of Dukascopy CFDs
+
+
 def load(sym):
+    if DB and sym in ("GC", "CL"):
+        df = pd.read_parquet(Path("data/cache/db1m") / f"{sym}_1m.parquet")
+        df["ts"] = pd.to_datetime(df["ts"], utc=True)
+        df = df.sort_values("ts").reset_index(drop=True)
+        df["roll_flag"] = df["instrument_id"] != df["instrument_id"].shift(1)
+        df.loc[0, "roll_flag"] = False
+        df["spread"] = TICK[sym]  # futures: one tick of slippage in place of a quoted spread
+        df["session_dt"] = (df["ts"].dt.tz_convert(NY) + pd.Timedelta(hours=6)).dt.tz_localize(None)
+        return df.set_index("session_dt")
     if sym == "MNQ":
         fs = ["NQ_v_0_1m_2010_2017.parquet", "NQ_v_0_1m_2018_2022.parquet", "NQ_v_0_1m_2023_2026.parquet"]
         df = pd.concat([pd.read_parquet(Path("data/raw") / f) for f in fs], ignore_index=True)
@@ -115,8 +127,11 @@ def run_pair(df, d, htf, ltf, sym, pair):
     ts1 = df["ts"].values.astype("datetime64[ns]")
     H, L, C, SP = df["high"].values, df["low"].values, df["close"].values, df["spread"].values
     hO, hH, hL, hC = htf["open"].values, htf["high"].values, htf["low"].values, htf["close"].values
+    hR, R1 = htf["roll_flag"].values.astype(bool), df["roll_flag"].values.astype(bool)
     trades, last_exit = [], np.datetime64("1970-01-01")
     for i in range(3, len(htf) - 1):
+        if hR[i - 1] or hR[i] or hR[i + 1]:
+            continue
         dk = hidx[i + 1].normalize()
         if dk not in biases:
             continue
@@ -204,6 +219,10 @@ def run_pair(df, d, htf, ltf, sym, pair):
         end = min(len(ts1), sp + 2880)
         r = None; xp = end - 1
         for p in range(sp, end):
+            if R1[p]:  # exit at market before a contract roll (the pack's rule)
+                r = (C[p - 1] - ent) / risk if bias == 1 else (ent - C[p - 1]) / risk
+                xp = p - 1
+                break
             if bias == 1:
                 if L[p] <= sl:
                     r, xp = -1.0, p; break
@@ -278,4 +297,8 @@ def main(syms=("GC", "CL", "MNQ")):
 
 if __name__ == "__main__":
     import sys
-    main(tuple(sys.argv[1:]) or ("GC", "CL", "MNQ"))
+    args = sys.argv[1:]
+    if "--db" in args:
+        DB = True
+        args.remove("--db")
+    main(tuple(args) or ("GC", "CL", "MNQ"))

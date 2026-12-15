@@ -1,0 +1,45 @@
+# TTRADES Addendum A (docs/PREREG_TTRADES_20261215.md): Databento GC/CL one-minute futures (Jx approved <= $40 credit),
+# quote-then-buy (cap $36), run the A+ model twice, commit only the text output. Raw licensed data is never committed.
+name: ttrades databento
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/ttrades_db_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: ttrades-db
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra data
+      - name: Fetch and run
+        env:
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+        run: |
+          mkdir -p docs/jx_runs
+          uv run python scripts/fetch_databento_ttrades.py --max-cost-usd 36 2>&1 | grep -v UV_ | tee docs/jx_runs/ttrades_db_fetch.txt
+          ls data/cache/db1m/GC_1m.parquet data/cache/db1m/CL_1m.parquet || exit 1
+          uv run python -m scripts.ttrades_20261215 --db GC CL > docs/jx_runs/ttrades_20261215.txt 2>&1 &
+          uv run python -m scripts.ttrades_20261215 --db GC CL > rerun.txt 2>&1 &
+          wait
+          grep -v UV_ docs/jx_runs/ttrades_20261215.txt > o.txt; mv o.txt docs/jx_runs/ttrades_20261215.txt
+          grep -v UV_ rerun.txt > o.txt; mv o.txt rerun.txt
+          if cmp -s docs/jx_runs/ttrades_20261215.txt rerun.txt; then echo "RE-RUN: identical" >> docs/jx_runs/ttrades_20261215.txt; else echo "RE-RUN: DIFFERS" >> docs/jx_runs/ttrades_20261215.txt; fi
+          cat docs/jx_runs/ttrades_20261215.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/ttrades_db_fetch.txt docs/jx_runs/ttrades_20261215.txt 2>/dev/null || true
+          git commit -m "ttrades databento: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
