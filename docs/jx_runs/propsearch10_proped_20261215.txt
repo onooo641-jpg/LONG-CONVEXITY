@@ -1,0 +1,15 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+PROPSEARCH10 Addendum C: PropEd Capital Standard Eval 50K, Z, 5 accounts; worse of on-time and 1 min late;
+net $/yr after firm costs, FX and CrossTrade; cash = max hole 2021-26; ROI = 2024-26 $/yr / cash
+
+plan                                  risk   2021-23   2024-26     cash    ROI
+Topstep 50K (baseline)                 900     2,087     5,928   24,140    25%
+Topstep 50K (baseline)               1,300     1,269    11,679   23,929    49%
+PropEd 50K close-only (verdict)        900    -6,842     2,157   44,271     5%
+PropEd 50K close-only (verdict)      1,300   -10,261     7,169   54,526    13%
+PropEd 50K open-P&L breach (info)      900   -14,764    -4,702   56,497    -8%
+PropEd 50K open-P&L breach (info)    1,300   -22,895   -13,285   71,252   -19%
+
+Verdict (risk chosen by 2021-23; PASS: 2024-26 >= $3,000, 2021-23 >= 0, ROI >= Topstep's at the same risk)
+  PropEd 50K close-only (verdict)      $900: 2021-23   -6,842, 2024-26    2,157, cash  44,271, ROI    5% vs Topstep 25% -> FAIL
+  PropEd 50K open-P&L breach (info)    $900: 2021-23  -14,764, 2024-26   -4,702, cash  56,497, ROI   -8% vs Topstep 25% -> info

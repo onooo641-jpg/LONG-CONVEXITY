@@ -181,3 +181,12 @@ restricted-countries, terms).
   bans opposite NQ/ES across own accounts (Z on 5 accounts is same-direction: no conflict).
 - A PASS goes into Jx's one batched question (breach timing, NinjaTrader route, live-move rule) with its $/yr.
 - Script `scripts/propsearch10_proped_20261215.py`, output `docs/jx_runs/propsearch10_proped_20261215.txt`.
+
+### Addendum C result (2026-12-15, `docs/jx_runs/propsearch10_proped_20261215.txt`, single run: FAIL, no repeat per Jx)
+| Plan | Risk | 2021-23 | 2024-26 | Cash | ROI | Topstep ROI | Verdict |
+|---|---|---|---|---|---|---|---|
+| PropEd 50K close-only | $900 (chosen) | −6,842 | 2,157 | 44,271 | 5% | 25% | FAIL |
+| PropEd 50K close-only | $1,300 | −10,261 | 7,169 | 54,526 | 13% | 49% | — |
+| PropEd 50K open-P&L (info) | $900 | −14,764 | −4,702 | 56,497 | −8% | | info |
+Sanity check (scratch, on-time $1,300 book, information only): LucidFlex's own rules through the same pricer give 2024-26
++$36.4K; PropEd with Lucid's $80 price gives +$3.6K / +$19.9K. The $175 re-buy per breach is the main cost.
