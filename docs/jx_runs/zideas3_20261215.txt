@@ -1,0 +1,15 @@
+ZIDEAS3: one LucidFlex 50K; $/yr after FX and CrossTrade (worse of on-time / 1 min late), worst cash, evaluation-book trades in window (on-time)
+
+  variant                        SEARCH                VALIDATE                 HOLDOUT  worst cash  verdict
+  base           $   1,325    +0% n 981  $   2,981    +0% n 624  $   5,794    +0% n 573       2,402  
+  P1 D1-EVAL     $   1,052   -21% n1087  $   2,709    -9% n 717  $   4,669   -19% n 668       3,204  fail
+  P2 D1-FUND     $   1,095   -17% n 981  $   7,424  +149% n 624  $   6,915   +19% n 573       2,883  fail
+  P3 D2-EVAL     $   1,582   +19% n1231  $     110   -96% n 763  $   4,366   -25% n 719       3,542  fail
+  P4 ZW-EVAL     $     983   -26% n1042  $   2,577   -14% n 667  $   5,929    +2% n 629       2,962  fail
+  P5 ZW-ALL      $   1,875   +42% n1042  $   3,117    +5% n 667  $   5,723    -1% n 629       2,482  fail
+  P6 ZWES-EVAL   $   1,561   +18% n1117  $   3,240    +9% n 731  $   4,487   -23% n 692       3,364  fail
+
+  base reproduces ZLEVERS R1300: YES
+VERDICT ZIDEAS3 Stage 1: no variant passes
+EXIT 0
+Single run: nothing passed; per Jx (2026-12-15) failing ideas are not re-run.

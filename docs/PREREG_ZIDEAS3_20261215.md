@@ -57,3 +57,20 @@ Per Jx (2026-12-15), only an adopted variant is re-run, and its output must be i
 
 ## Output
 `docs/jx_runs/zideas3_20261215.txt`.
+
+## Result (2026-12-15)
+`docs/jx_runs/zideas3_20261215.txt`. The base reproduces ZLEVERS. **No variant passes Stage 1, so there is no
+Stage 2.**
+
+**The hypothesis is refuted.** Extra days in the evaluation only lower profit:
+- P1 D1-EVAL: −21% / −9% / −19%.
+- P3 D2-EVAL: +19% / −96% / −25%.
+- P4 ZW-EVAL: −26% / −14% / +2%.
+
+**D1's gain came from the funded phase, not the evaluation.** P2 D1-FUND (ES first fill only when funded) gains +149%
+in 2021–23 and +19% in 2024–26. It loses 17% in 2016–20, and its worst cash, $2,883, is $1 over the limit. So it
+fails.
+
+P5 ZW-ALL fails 2024–26 (−1%). P6 fails 2024–26 (−23%).
+
+**Verdict: nothing adopted; keep Z copies.** Not re-run: nothing passed, per Jx.
