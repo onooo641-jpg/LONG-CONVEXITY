@@ -47,3 +47,23 @@ Platform fees (CrossTrade/API) and FX are not deducted, as in the original table
 
 **Status column:** current rules-gate notes, i.e. what changed since November. Descriptive; re-run only if it backs a
 decision. Output: `docs/jx_runs/proproi2_20261215.txt`.
+
+## Result (2026-12-15)
+`docs/jx_runs/proproi2_20261215.txt`. 2024–26, Z $1,300, one account, net $/yr / ROI on fees / return on cash:
+
+| Product | Net $/yr | ROI on fees | Return on cash |
+|---|---|---|---|
+| LucidDaily promo | +$8,813 | 356% | 543% |
+| TTP Prime | +$6,636 | 309% | 332% |
+| LucidFlex | +$5,626 | 263% | 346% |
+| Topstep Consistency | +$2,440 | 73% | 115% |
+| DayTraders | +$1,238 | 41% | 28% |
+| TradeDay | +$1,144 | 43% | 30% |
+| Topstep Standard | +$1,083 | 33% | 26% |
+
+The closed-balance firms (Lucid, TTP) are 3–8× the live-breach firms.
+
+**Caveats:**
+- LucidDaily and TradeDay are not re-checked in the current rules gate.
+- TTP has a Malaysia access risk (SC alert, ISP block; Jx accepts DNS).
+- Descriptive; not re-run.

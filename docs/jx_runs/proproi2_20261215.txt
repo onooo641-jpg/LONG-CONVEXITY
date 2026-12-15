@@ -1,0 +1,22 @@
+PROPROI2: the 7 approved prop products, Z at $1,300, certain-only, 1 min late, ONE account each, breach basis per BREACHAUDIT; before platform fees and FX
+
+--- 2024-26 ---
+product                                net/yr  fees/yr ROI on fees  worst dip  return on cash  bought  payouts
+LucidDaily 50K EOD ($85.40 promo)      +8,813    2,476        356%     -1,623            543%      82       28
+TTP Futures Prime 50K ($99)            +6,636    2,146        309%     -1,996            332%      71       15
+DayTraders EOD 50K ($105)              +1,238    3,005         41%     -4,445             28%      80        6
+Topstep 50K Consistency                +2,440    3,363         73%     -2,120            115%     105        9
+Topstep 50K Standard                   +1,083    3,329         33%     -4,196             26%     103        8
+LucidFlex 50K DLL ($80.50)             +5,626    2,136        263%     -1,627            346%      68       13
+TradeDay 50K ($85 code)                +1,144    2,675         43%     -3,780             30%      83        9
+
+--- 2016-26 ---
+product                                net/yr  fees/yr ROI on fees  worst dip  return on cash  bought  payouts
+LucidDaily 50K EOD ($85.40 promo)      +4,126    2,114        195%     -4,295             96%     268       62
+TTP Futures Prime 50K ($99)            +3,440    2,139        161%     -4,670             74%     276       40
+DayTraders EOD 50K ($105)              +1,055    2,824         37%     -8,895             12%     288       21
+Topstep 50K Consistency                +1,055    2,613         40%     -6,100             17%     326       21
+Topstep 50K Standard                     +751    2,640         28%     -5,234             14%     329       25
+LucidFlex 50K DLL ($80.50)             +3,516    1,816        194%     -3,920             90%     219       38
+TradeDay 50K ($85 code)                  +252    2,511         10%     -9,010              3%     297       25
+
