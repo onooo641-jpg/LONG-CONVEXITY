@@ -77,3 +77,9 @@ References (Z, 5 accounts, $1,300): Lucid $31,321 on $10,420 (301%); TTP $18,808
 | Elevate X Atlas (EOD trail) | not priced | price not readable (toggle click failed); Titan TrueEdge already priced |
 | FundedSeat | closed (Sep 2026) | third-party (financemagnates), already in RESEARCH_PROP_DURABILITY |
 | Directory sweep (damnpropfirms, tradersforge, propfirmsradar, tradetanto, algopropfirms, finseeds, fundedprogramfinder) | no futures firm new to the repo that is open to Malaysia with bots allowed | names only |
+
+## Addendum A (2026-12-15, before any figure): combined plan, information only
+Lucid 5 + TTP Prime 5 + Elevate X 5, all Z $1,300 (each firm's chosen/Jx cell), run together on 2024-26 (and 2021-23):
+each firm's own account series (same models as Stage A) summed by day; one CrossTrade subscription ($588/yr) for the
+user instead of one per firm; $/yr after FX; cash = max hole of the summed series. Worse of on-time and 1 min late.
+No verdict (each firm was judged in Stage A). Script `scripts/propsearch10_combo_20261215.py`.
