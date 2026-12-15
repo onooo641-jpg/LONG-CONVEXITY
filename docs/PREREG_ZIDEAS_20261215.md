@@ -63,3 +63,18 @@ With 21 variants, a pass here is **not** adoption. Each survivor goes to **Stage
 - Combinations of survivors are tested only in Stage 2.
 
 Raw output goes to `docs/jx_runs/zideas_20261215.txt`. It is re-run once, and the output must be identical.
+
+## Result (2026-12-15)
+**Stage 1** (`docs/jx_runs/zideas_20261215.txt`, re-run identical): base reproduces ZLEVERS R1300. 20 of 21 variants
+fail. Only **D1 +ES** passes: +6% / +97% / +13% $/yr in SEARCH / VALIDATE / HOLDOUT, worst cash $2,646 (limit $2,882).
+D2 +ES+YM gains 23–28% in every window but fails the cash limit ($3,045). Every sizing, filter, exit, W/Z mix and
+restart variant loses money relative to Z in at least one window.
+
+**Stage 2** (`docs/jx_runs/zideas_stage2_20261215.txt`, re-run identical), 5 accounts, 118 monthly starts, copies
+reproduce SEQZ: D1 median 24-month net $55,852 vs $40,134 (139%, passes), but 50% cash $4,627 vs $3,904 (fails "no
+worse"). On 2024–25 starts (the headline regime) D1 is worse on every measure: 50% cash $6,381 vs $3,004, 24-month
+net $43,836 vs $47,744, $/yr to end $45,212 vs $49,498.
+
+**Verdict: D1 not confirmed; keep Z copies.** No ZIDEAS variant is adopted. D2 (info only, failed Stage 1 cash) is
+the best on 2024–25 starts ($2,551 cash, $61,629 24-month net) but it did not pass the pre-registered gate and is
+not adopted; any follow-up needs its own pre-registration with fresh out-of-sample data.

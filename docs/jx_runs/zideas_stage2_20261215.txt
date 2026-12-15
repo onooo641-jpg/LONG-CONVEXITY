@@ -1,0 +1,21 @@
+ZIDEAS Stage 2: 5 LucidFlex 50K, $1,300, certain-only, 1 min late; 118 monthly starts; CrossTrade $49/month
+trades: Z 2085, D1 2430 (ES adds 345 net of NQ days it pre-empts), D2 2689
+
+all starts (118): share of starts covered by budget, cash for 50% / 75%, median net after 12 / 24 months, median $/yr to end
+plan                 $3,000   $5,000   $7,500  $10,000  50% cash  75% cash    12 mo    24 mo  $/yr to end
+copies                  38%      57%      82%      92%     3,904     6,901   10,688   40,134       30,190
+D1 +ES                  36%      53%      69%      92%     4,627     7,893   20,408   55,852       39,070
+D2 +ES+YM (info)        39%      63%      75%      87%     3,813     7,516   17,527   43,687       31,894
+
+2024-25 starts (22): share of starts covered by budget, cash for 50% / 75%, median net after 12 / 24 months, median $/yr to end
+plan                 $3,000   $5,000   $7,500  $10,000  50% cash  75% cash    12 mo    24 mo  $/yr to end
+copies                  50%      68%      91%     100%     3,004     5,495   24,831   47,744       49,498
+D1 +ES                  27%      41%      64%      86%     6,381     7,928   19,796   43,836       45,212
+D2 +ES+YM (info)        59%      91%     100%     100%     2,551     4,083   27,178   61,629       52,953
+
+copies reproduces SEQZ: YES
+D1: 24 mo 55,852 vs 40,134 (139%, need >= 105%); 50% cash 4,627 vs 3,904 (need <=)
+
+VERDICT ZIDEAS Stage 2: D1 not confirmed; keep Z copies
+EXIT 0
+RE-RUN identical (run 1 vs run 2, 2026-12-15)
