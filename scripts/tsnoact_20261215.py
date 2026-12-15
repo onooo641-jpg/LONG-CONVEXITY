@@ -60,19 +60,17 @@ def hole(r, w):
 def boot(t, rng):
     """Whole trading days resampled with replacement, laid on the real calendar of trade days in order."""
     day = pd.to_datetime(t["trading_date"])
-    days = day.drop_duplicates().sort_values().to_numpy()
-    groups = {pd.Timestamp(d): g for d, g in t.groupby(day)}
+    days = np.sort(day.unique())
+    rows = [np.flatnonzero((day == d).to_numpy()) for d in days]
     pick = rng.integers(0, len(days), len(days))
-    parts = []
-    for tgt, i in zip(days, pick):
-        g = groups[pd.Timestamp(days[i])].copy()
-        shift = pd.Timestamp(tgt) - pd.Timestamp(days[i])
-        g["entry_ts"] += shift
-        g["exit_ts"] += shift
-        g["trading_date"] = type(t["trading_date"].iloc[0])(pd.Timestamp(tgt).date()) if not isinstance(
-            t["trading_date"].iloc[0], pd.Timestamp) else pd.Timestamp(tgt)
-        parts.append(g)
-    return pd.concat(parts).sort_values("exit_ts").reset_index(drop=True)
+    idx = np.concatenate([rows[i] for i in pick])
+    shift = np.concatenate([np.full(len(rows[i]), days[k] - days[i]) for k, i in enumerate(pick)])
+    out = t.iloc[idx].copy()
+    sh = pd.to_timedelta(shift)
+    out["entry_ts"] = out["entry_ts"] + sh.to_numpy()
+    out["exit_ts"] = out["exit_ts"] + sh.to_numpy()
+    out["trading_date"] = [pd.Timestamp(days[k]).date() for k, i in enumerate(pick) for _ in rows[i]]
+    return out.sort_values("exit_ts").reset_index(drop=True)
 
 
 def real(args):
