@@ -1,0 +1,13 @@
+TSSURVIVE: Z $900, Topstep 50K Consistency, ONE account, 1 min late; fees $49/mo + $149 activation + API $14.50/mo
+
+A. By pass rate (arithmetic): cash for a given chance of at least one pass
+ pass rate      50% chance      75% chance      90% chance      99% chance
+       25%        $263 (3)        $340 (5)        $492 (9)       $797 (17)
+       50%        $187 (1)        $225 (2)        $301 (4)        $416 (7)
+       75%        $187 (1)        $187 (1)        $225 (2)        $301 (4)
+      100%        $187 (1)        $187 (1)        $187 (1)        $187 (1)
+  (k) = attempts needed; 0.6 months per attempt measured 2024-26
+
+B. Real data: one account started each month; cash that covers the deepest hole
+  all starts 2016-01..2025-10 (118): cash for 50% of starts $2,340, 75% $3,868, 90% $4,759, 100% $5,579; median net/yr $+872; starts ending positive 100%
+  2024-25 starts (22): cash for 50% of starts $940, 75% $1,439, 90% $1,742, 100% $2,125; median net/yr $+1,038; starts ending positive 100%
