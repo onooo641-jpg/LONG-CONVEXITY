@@ -2287,3 +2287,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 18:25 UTC check-in (2026-12-14): forward_822 still ends 11 Dec; no live journal; radar run 49354263811 started 17:58 UTC and was still running (review at the next check-in); FILLBAR unchanged.
 - 20:25 UTC check-in (2026-12-14): radar 49354263811 reviewed: Lucid snapshot changes are only "Updated over 3 weeks ago" → "over a month ago" (no rule text change; homepage 403 as always); DayTraders S2F payouts page +1/-1 line (not in the plan); Topstep homepage price churn. No plan-firm rule change. forward_822 still ends 11 Dec; no live journal.
 - 22:25 UTC check-in (2026-12-14): no change (forward ends 11 Dec; Mon 14 Dec row due ~Tue 11:47 UTC; no live journal; no radar run after 49354263811).
+- 00:25 UTC check-in (2026-12-15): no change (forward ends 11 Dec; Mon 14 Dec row due ~11:47 UTC today; no live journal; no new radar run).
