@@ -62,3 +62,18 @@ References (Z, 5 accounts, $1,300): Lucid $31,321 on $10,420 (301%); TTP $18,808
   same trades → all shut down" and the Funded-Live purchase ban. Listed, not recommended over Elevate/TTP.
 - FTMO Pro: next step is FTMO's own balance-vs-equity article (render pass 2). FTMO also bans replicating decisions that
   originate from someone else (Z is the friend's algorithm): strong risk regardless of the breach basis.
+
+## Stage 0 result (2026-12-15, render passes 1-3: `data/public/prop7_render_ps10*.json.gz`, official pages)
+| Firm | Outcome | Evidence (official unless marked) |
+|---|---|---|
+| FundedNext Futures | KILL (unchanged) | helpfutures.fundednext.com articles 17228971 and 14274473 list Malaysia |
+| MFFU | KILL (unchanged) | help.myfundedfutures.com 8229993 lists Malaysia (bots now allowed, but country decides) |
+| Alpha Futures | KILL (unchanged) | help.alpha-futures.com 9523389 lists Malaysia |
+| Goat Funded Futures | KILL (unchanged) | help.goatfundedfutures.com 14094470 lists Malaysia |
+| Tradeify | not settled | help centre timed out (pass 1) then Cloudflare 403 (pass 3); not worked around. Third-party lists say Malaysia restricted |
+| Apex Trader Funding | KILL (bots) | New EOD 50K read (one-time 30-day eval, $3,000 target, $2,000 EOD floor enforced on equity, $1,000 DLL, PA 6 payouts $1.5K-$3K, 5 days of $250, 50% consistency). Restricted list and prohibited-activities page: Cloudflare 403 (pass 3), not worked around; most third-party sources say fully automated trading is banned on PAs. Kept out; Jx can read the prohibited-activities page in his browser if he wants it re-opened |
+| FTMO Futures | unsettled | balance/equity FAQ defines both terms but the rules pages (script-loaded) do not say which one the Max Drawdown uses |
+| 10FOUR | KILL | 10four.com terms: Hong Kong pre-launch social trading app; its prop firm trades crypto perpetuals (moved to 10four.xyz): not CME futures |
+| Elevate X Atlas (EOD trail) | not priced | price not readable (toggle click failed); Titan TrueEdge already priced |
+| FundedSeat | closed (Sep 2026) | third-party (financemagnates), already in RESEARCH_PROP_DURABILITY |
+| Directory sweep (damnpropfirms, tradersforge, propfirmsradar, tradetanto, algopropfirms, finseeds, fundedprogramfinder) | no futures firm new to the repo that is open to Malaysia with bots allowed | names only |
