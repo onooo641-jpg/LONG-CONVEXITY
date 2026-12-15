@@ -199,3 +199,30 @@ Sanity check (scratch, on-time $1,300 book, information only): LucidFlex's own r
 | FLI Capital | KILL | 50K $162.50 **per month**; one assessment per size per Step framework; third-party / off-the-shelf strategies not permitted on funded; 50% withdrawal limit and 6-8% processing fee per payout; Tickblaze/Rithmic/Volumetrica |
 Pattern: the 2026 entrants increasingly allow bots only when the strategy and code are the trader's own; Z (the friend's
 code) fails that wording. A firm with that wording stays out for Z (compliance first).
+
+## Stage 0, render pass 8 (2026-12-15; `prop7_render_ps10news_nwinb2.json.gz`)
+| Source / firm | Outcome | Evidence |
+|---|---|---|
+| Winbance | KILL (bots) | help.winbance.com "Which trading platforms are compatible?": "Bots and automated trading are not allowed, even if your platform supports them" |
+| NinjaTrader news (NT Technologies prop brands), PropFirmMatch announcements p1-3, tradersforge, thefalconai, alphatradecircle, propfirmsradar, finseeds, thepropfirmguide, fundedtrading, damnpropfirms, crosstrade guide | no new futures firm | every name already settled (TradeDay one-time pricing already in Stage A; FFF/Futureify Malaysia; Top One bots banned; AquaFunded manual only; FundedNext Malaysia; Traders Launch Z negative; FXIFY no bots; Swiss Firmup no NinjaTrader). PineX Capital (Germany) is a CFD firm |
+
+## Addendum D (2026-12-15, before any figure): PropTime USA "Funded Futures" 50K, Z
+Source: proptime-usa.com official pages (pass 6b): futures-evaluation, faq, can-i-use-automated-strategies, rules.
+- **Access:** OFAC-only exclusion (Malaysia eligible); "Automated strategies are permitted on ... Funded Futures, subject to
+  the Prohibited Trading policy" (no own-strategy clause on PropTime's pages; its sister brand 18th Street has one: risk);
+  platform DXFutures/Volumetrica, Rithmic on request for $100 (NinjaTrader over Rithmic: not named, risk).
+- **Product (50K):** four simulated phases, each from a fresh $50,000 balance: target 9% ($4,500); 5% ($2,500) trailing on
+  the end-of-day balance, locking at the start balance after a 5% gain (lock per 18th Street's identical sheet: assumption);
+  25% consistency (best day <= 25% of phase profit) and at least 4 trading days; 60 calendar days per phase from the first
+  trade (expiry = fail); 30 micros max; fixed phase payouts $1,000 / $1,500 / $1,500 / $3,000 paid on completion (no
+  split); live stage after phase 4 ignored (account ends); no resets: a breach or expiry = buy a new plan.
+- **Price:** verdict at the current CHRISTMAS26 price $288.75 + $100 Rithmic per plan; list $525 + $100 printed as info.
+- **Replay (executable, day by day, `scripts/propsearch10_proptime_20261215.py`):** trades in exit order; P&L scaled by
+  min(contracts, 30)/contracts; at each day's close: breach if close-only balance <= floor (verdict) — information variant
+  breaches when balance − MAE while a trade is open <= floor; then phase complete if balance >= target, best day <= 25%
+  of profit and >= 4 trading days; then 60-day expiry. Every decision uses only trades closed so far that day.
+- **Book, windows, risk choice, accounts, costs, PASS bar:** Stage A exactly (Z $900/$1,300 chosen on 2021-23; worse of
+  on-time and 1 min late; 5 accounts priced (per-person cap $1M of evaluation plans; one-per-size not stated for Funded
+  Futures: as-if-allowed); CrossTrade $588/yr; FX; PASS = 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >= Topstep's Z ROI at
+  the same risk/count in the same run). 1-account figures printed as information (the one-per-size reading).
+- A PASS goes into Jx's batched question (account count per size, own-strategy wording, NinjaTrader via Rithmic).
