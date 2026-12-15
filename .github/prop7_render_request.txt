@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 6a (2026-12-15)
-firm:ps10pfm firm:n18th firm:nastro firm:natlasf firm:nbp4u firm:ncypher firm:nemerge firm:nfli firm:nfhero firm:nlvlup firm:nmil wait:dom
+# PROPSEARCH10 pass 6b (2026-12-15)
+firm:npropedc firm:nproptime firm:nshark firm:ntsport firm:ntots firm:nuzo firm:nveridium firm:nwinb firm:nzenit firm:nyrm wait:dom
