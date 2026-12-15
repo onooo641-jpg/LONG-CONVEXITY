@@ -1,15 +1,22 @@
-ps10apex2 https://apextraderfunding.com/help-center/getting-started/prohibited-activities: 403, text 269
-ps10apex2 https://apextraderfunding.com/help-center/additional-helpful-items/new-products/: 403, text 269
-ps10apex2 https://apextraderfunding.com/help-center/billing/evaluation-plan-fees-and-access-explained/: 200, text 5537
-ps10apex2 https://apextraderfunding.com/help-center/billing/pa-activation-process-deadline-explained/: 403, text 269
-ps10apex2 https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/: 403, text 269
-ps10apex2 https://apextraderfunding.com/help-center/additional-helpful-items/daily-loss-limit-explained/: 403, text 269
-ps10apex2 https://apextraderfunding.com/help-center/additional-helpful-items/50-consistency-requirement/: 200, text 3598
-ps10apex2 https://apextraderfunding.com/help-center/getting-started/restricted-countries/: 403, text 269
-ps10apex2 https://apextraderfunding.com/help-center/tradovate/tradovate-group-copier/: 403, text 269
-ps10apex2 https://apextraderfunding.com/: 403, text 269
-ps10atlas https://elevatexfutures.com/: 200, text 13498
-ps10tradeify2 https://help.tradeify.co/en/articles/10495888-rules-restricted-countries: 403, text 264
-ps10tradeify2 https://intercom.help/tradeify-test/en/articles/11807996-rules-restricted-countries: 404, text 202
-ps10tradeify2 https://help.tradeify.co/en/: 403, text 264
-wrote prop7_render_ps10apex2_ps10atlas_ps10tradeify2.json.gz: 14 pages
+ps10dir2 https://fundedfast.com/business/vendors/volumetrica: 200, text 3704
+ps10dir2 https://damnpropfirms.com/prop-firms-for-malaysia/: 200, text 20887
+ps10dir2 https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia: 200, text 5395
+ps10dir2 https://propfirmmatch.com/futures/prop-firm-lists/restricted-countries/malaysia: 200, text 3444
+ps10dir2 https://propfirmmatch.com/futures/prop-firm-lists/platforms/volumetrica-trading: 200, text 4020
+ps10dir2 https://propfirmmatch.com/futures/prop-firm-lists/platforms/ninjatrader: 200, text 4857
+ps10dir2 https://propfirmmatch.com/futures/prop-firm-lists/platforms/tradovate: 200, text 4888
+ps10dir2 https://propfirmmatch.com/futures/prop-firm-lists/platforms/rithmic: 200, text 3814
+ps10dir2 https://propfirmmap.com/firms-by-platform/volumetrica: 200, text 6622
+ps10dir2 https://propfirmmap.com/firms-by-platform/ninjatrader: 200, text 6024
+ps10dir2 https://propfirmmap.com/firms-by-platform/tradovate: 200, text 5706
+ps10dir2 https://propfirmmap.com/firms-by-platform/rithmic: 200, text 6165
+ps10dir2 https://thegodfunded.com/en/lists/: 200, text 6071
+ps10dir2 https://thegodfunded.com/en/lists/platforms/volumetrica/: 200, text 5564
+ps10dir2 https://www.babypips.com/prop-firms/directory/futures: 403, text 264
+ps10dir2 https://crosstrade.io/prop-funding: 200, text 41275
+ps10dir2 https://volumetricatrading.com/en/futurespropfirm: 200, text 3933
+ps10dir2 https://saveonpropfirms.com/tools/country-checker/malaysia: 200, text 12368
+ps10dir2 https://proptradingvibes.com/best-prop-firms/malaysia: 200, text 4135
+ps10dir2 https://fundedfast.com/: 200, text 15010
+ps10dir2 https://fundedfast.com/business/vendors: 404, text 155
+wrote prop7_render_ps10dir2.json.gz: 21 pages
