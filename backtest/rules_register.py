@@ -922,9 +922,9 @@ REGISTER["Goat Funded Futures EOD 50K (W or own streams)"] = {
 # Official fundedherofutures.com/rules/* pages (render passes 6a/7, data/public/prop7_render_*nfhero*).
 FH = "fundedherofutures.com/rules/"
 REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
-    "malaysia_access": ("unknown", FH + "who-can-trade-at-fundedhero-futures/", "'You do not reside in a restricted "
-                        "country': no list on any rendered page (passes 6a/7/10: rules, terms, privacy, fundedhero.com). Not "
-                        "verifiable from official pages: goes into Jx's one batched question."),
+    "malaysia_access": ("risk", FH + "who-can-trade-at-fundedhero-futures/", "'You do not reside in a restricted country': "
+                        "no list published (passes 6a/7/10). Jx 2026-12-15: counted as a pass (nothing points to a "
+                        "restriction); not written confirmation."),
     "bots_own_strategy": ("risk", FH + "can-i-automate-my-trading-with-fundedhero-futures/", "'A bot or EA built on your own "
         "strategy and your own code' allowed if actively monitored; fully hands-off 24/7 systems banned. Jx must watch it."),
     "coordination_other_people": ("risk", FH + "can-i-copy-trade-at-fundedhero-futures/", "Copying between different "
@@ -943,9 +943,9 @@ REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
     "eval_consistency_min_days_time_limit": ("modelled", FH + "hero-x-one-step/", "50% evaluation consistency; no minimum "
                                              "days; no time limit."),
     "daily_loss_limit": ("ok", FH + "hero-x-one-step/", "Hero X: no daily drawdown limit."),
-    "funded_drawdown_lock": ("risk", FH + "trailing-withdrawable-balance-policy/", "Funded $2,000 EOD trailing; floor at "
-        "the start balance after a payout is the Hero Live example, applied to Hero X as the as-if-allowed reading "
-        "(never-locking: 2024-26 $2,923, ROI 63%, fails the bar)."),
+    "funded_drawdown_lock": ("risk", FH + "trailing-withdrawable-balance-policy/", "Funded $2,000 EOD trailing; after a payout "
+        "the breach level is the original funded balance (official trailing-withdrawable-balance policy; its example is a "
+        "Hero Live account, Hero X-specific wording not seen). Never-locking reading: 2024-26 $2,923, ROI 63%, fails."),
     "payout_rules": ("modelled", FH + "payout-eligibility-by-challenge-type/", "5 winning days >= $150; up to 60% of profit "
                      "since the last payout, max $2,000; no minimum; 90% split; 3-day cycle; no funded consistency."),
     "scaling_plan_contract_caps": ("modelled", FH + "what-s-the-max-contract-limit-per-account/", "Hero X 50K: 4 minis / "

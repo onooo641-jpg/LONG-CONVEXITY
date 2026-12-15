@@ -284,3 +284,13 @@ until the restricted-country list is read (render pass 10).
   trade" (risk: the plan re-buys after breaches at normal risk); hedging across own accounts "even in technically
   different markets" (streams are cross-hedge filtered); ultra-short scalping < 2 min (0.0-0.2% of stream trades; median
   holds 67-167 min); logins must come from the profile address, travel reported before trading, VPN = termination.
+
+## Jx decisions (2026-12-15 evening)
+- **FundedHero Malaysia:** Jx: "count as pass for Malaysia since it points that way" (no published restricted list; nothing
+  names Malaysia). Register `malaysia_access` set to risk (not unknown); the gate no longer blocks. **Addendum E PASS
+  counts:** FundedHero Hero X 50K with Jx's five session streams, one per account, $7.2K/yr 2024-26 on $4.2K cash (172%).
+  Remaining risks: own-code bot page vs copy-trade page ("automated trading ... strictly prohibited"); floor-after-payout
+  example is Hero Live; account-cycling clause; promo price (list fails the bar).
+- **FTMO Futures Pro:** Jx's pasted review quotes FTMO's official futures rules: "Your account equity (Balance + Open
+  Positions P&L − Commissions) cannot hit the Maximum Drawdown Limit at any point." That is the open-P&L reading already
+  modelled in Stage A → **FAIL** (2021-23 −$14). The close-only info line is void; FTMO leaves the pending question.
