@@ -1082,3 +1082,4 @@ Jx's free Coinalyze key gave daily OI and liquidations from 2020. The five OI an
   swaps (`eth_call` with state overrides) instead of quotes.
 - **Records:** ledger UNI820B / UNI820AUD; CANDIDATES 820b.
 - **Wick bids (#522) dry run:** 7 days, 1,253 resting bids, 0 fills.
+- 2026-12-15 01:00 UTC CoW follow-up trigger (trig_011nqBxj3j3H6d85oZiKLfCr) fired: radar shows no CoW forum/docs post on solver onboarding or BYOS; only a TSolver bonding-pool migration draft, grant posts, and "winding down the CoW grants program". #368 stays as recorded (staging cannot test a solver). No Telegram follow-up: CoW solving is excluded (Jx: no approval-gated work) and non-prop is parked since 2026-12-07. The trigger should be disabled; left for Jx.
