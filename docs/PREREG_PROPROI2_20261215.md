@@ -67,3 +67,11 @@ The closed-balance firms (Lucid, TTP) are 3–8× the live-breach firms.
 - LucidDaily and TradeDay are not re-checked in the current rules gate.
 - TTP has a Malaysia access risk (SC alert, ISP block; Jx accepts DNS).
 - Descriptive; not re-run.
+
+**Correction note (same day, after reading DAILYZ 2026-12-11).** The LucidDaily row uses November's simple rules
+object. It does not model LucidDaily paying out everything above the buffer, which leaves a $2,000 cushion after
+each payout and so causes more busts.
+
+The dedicated full-pipeline test DAILYZ priced LucidDaily for Z at $5,601/yr in 2024–26, against $5,794 for
+LucidFlex, and worse in 2016–23, and killed it. DAILYZ stands. The LucidDaily row here is optimistic and must not be
+used.
