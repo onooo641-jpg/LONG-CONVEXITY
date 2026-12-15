@@ -278,15 +278,18 @@ FIRMS = {
     "ps10elite": (["https://futureselite.com/", "https://futureselite.com/faq", "https://futureselite.com/rules",
                    "https://help.futureselite.com/", "https://futureselite.com/terms-and-conditions"],
                   ("futureselite.com",)),
+    "ps10elev100": (["https://elevatexfutures.com/", "https://elevatexfutures.com/faq",
+                     "https://elevatexfutures.com/accounts", "https://elevatexfutures.com/how-it-works"],
+                    ("elevatexfutures.com",)),
     "ps10velo": (["https://velotrade.com/", "https://velotrade.com/faq", "https://velotrade.com/futures"],
                  ("velotrade.com",)),
 }
-RAW_ALWAYS = {"ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
-CLICK = {"ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
+CLICK = {"ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
@@ -304,7 +307,10 @@ def grab(browser, url, raw=False, expand=False, clicks=()):
         extra = []
         for label in clicks:
             try:
-                page.get_by_text(label, exact=True).first.click(timeout=3000)
+                if label.startswith("~"):   # loose match: any element whose text contains the label
+                    page.get_by_text(label[1:], exact=False).first.click(timeout=3000)
+                else:
+                    page.get_by_text(label, exact=True).first.click(timeout=3000)
                 page.wait_for_timeout(1200)
                 extra.append(f"[CLICKED {label}]\n" + page.inner_text("body"))
             except Exception:  # noqa: BLE001, S112
