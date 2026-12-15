@@ -1,0 +1,91 @@
+# PREREG TTRADES (2026-12-15): the friend's "TTrades Fractal A+" pack, out of sample
+
+**Why.** Jx (2026-12-15): "My friend found a new idea he said it has a high chance of being better than my current lucid
+strategy investigate and research." The pack is `TTrades_Fractal_APlus_PropFirm_Pack.zip`. It holds:
+- a Python backtest, `strategies/ttrades_fractal_aplus.py`;
+- a Pine script;
+- two CFD prop-firm simulators;
+- a Chinese-language report.
+
+The report's claims:
+- **Window:** 2024-12..2026-12 (2 years), on one-minute bars.
+- **Bare model, net of 0.1R:**
+  - CL 4H/15m: +20.5R over 55 trades.
+  - GC 1H/5m: +18.6R over 174 trades.
+  - MNQ 1H/5m: −23.3R. The model loses on Nasdaq.
+- **Prop results, 3 accounts at 100K risking $2,000 a trade, over 2 years:**
+  - GC 1H/5m at FundingPips (CFD): +$13,626.
+  - CL 4H/15m at E8 One: +$14,202.
+  - "LTF Sweep v6 (MNQ)" at Topstep 100K: +$26,601.
+
+The Python file is not committed here. It is the friend's code from an uploaded zip, and the repo records the rule, not
+the file. The rule is reproduced in `scripts/ttrades_20261215.py`. Only the data loader changes.
+
+## Search gate (desk, before any data)
+- **G1 New:** in our candidates list, no gold or oil prop stream and no TTrades/CISD/fractal model.
+- **G3 Payer:** prop-firm fees, as for Z.
+- **G4 ROI arithmetic, from the pack's own table:**
+  - The best A+ cell earns $14,202 per 2 years on 3 CFD accounts, about $7,100/yr.
+  - In the same table, the friend's LTF sweep at Topstep earns $26,601, about $13,300/yr.
+  - Z on 5 LucidFlex in the 2024–26 headline earns $31,321/yr on $12,012 cash.
+  - So the pack does not show A+ beating Z, even by its own numbers.
+  - The test is still run, for two reasons:
+    1. A+ trades gold and oil, which are uncorrelated with Z's NQ trades. It could be an extra stream on the same
+       accounts.
+    2. Its edge is claimed from a 2-year window chosen after the fact: the best 2 of 10 symbol/timeframe cells. Only
+       data outside that window can show whether the edge is real.
+- **G2 Access, third-party only (the official help pages on intercom.help are blocked from this sandbox):**
+  - FundingPips reportedly allows only the trader's own EA, with proof of ownership. A third-party EA is not allowed
+    unless it only manages trades. The friend's code would be third-party for Jx.
+  - E8 reportedly bans the same EA or strategy run by multiple users or across multiple accounts.
+  - Both are "risk" until read on the firm's own pages.
+- **G6 Data probe:** Dukascopy one-minute BID and ASK candles for XAUUSD and LIGHTCMDUSD (the WTI CFD). These are the
+  instruments a CFD firm trades. Fetched day by day from datafeed.dukascopy.com, 2016-01..2026-11.
+- **G7 Replay:** the model is already a bar-by-bar replay. Decision times are listed below.
+
+## Decision times (G7)
+| Decision | Inputs | Known at |
+|---|---|---|
+| Daily bias (C2 closure, C3 engulf), EQ | last 3 daily candles, session day ending 18:00 New York | that day's close (bias applies to the next day) |
+| HTF C2 closure at a POI | C1, C2 high/low/close; HTF FVGs formed in the 30 bars before C2 | C2 close |
+| LTF CISD | extreme of C2's LTF bars; a later LTF close beyond the open of the run of candles that set it | that LTF bar's close |
+| Entry (C3 continuation) | an LTF pullback that taps an LTF FVG, then a close beyond the pullback's open | LTF bar close; filled from the next minute |
+| Stop / target | stop = the pullback extreme; target = +2R, kept only if inside the 20-bar HTF high/low | entry |
+| Exit | one-minute high/low; stop first if both are hit in one minute; 48 h time stop | each minute |
+| One trade at a time per cell | entry must be after the previous exit | entry |
+
+## Data and periods
+- **Gold:** Dukascopy XAUUSD one-minute BID; ASK for the spread.
+- **Oil:** Dukascopy LIGHTCMDUSD one-minute BID and ASK. CFD price, no contract rolls. Any roll gaps the series
+  carries are kept as they are; this is a limitation.
+- **Nasdaq:** NQ one-minute futures in the repo, for the MNQ row.
+- **IN window** (the friend's): 2024-12-01..2026-11-30.
+- **OUT window:** 2016-01-01..2024-11-30. This is the test.
+
+## Costs
+1. **The pack's flat 0.1R per trade.** Shown for comparison only.
+2. **Realistic, judged:**
+   - Signals use BID, as the model's charts do.
+   - Spread: a long enters at ASK (BID close plus that minute's spread) and exits at BID. A short enters at BID and its
+     exit pays the exit minute's spread.
+   - Commission per round trip, in price units: gold $0.07/oz ($7 per lot), oil $0.02/bbl ($20 per 1,000 bbl lot).
+   - Cost in R = (spread paid + commission) / stop distance.
+
+## Stage 1: kill-only
+Cells judged: the two cells the pack promotes, **GC 1H/5m** and **CL 4H/15m**. The other 8 cells are reported only.
+
+A cell is **killed** if its OUT-window mean R after realistic cost is ≤ 0.
+
+- If both cells die, the verdict is **FAIL**. A+ is not better than Z, and Stage 2 is not run.
+- If a cell survives, **Stage 2** is pre-registered separately before any figure. It will price A+ on LucidFlex 50K
+  micros (MGC/MCL) as an extra stream next to Z, on the Lucid pipeline. Its bar: Z + A+ beats Z alone on 2024–26 $/yr
+  per cash dollar.
+
+A Stage 1 survival is never a pass.
+
+**Reported with it:**
+- trades per year;
+- win rate;
+- mean R and t-stat by window;
+- R by year;
+- the IN-window figures (to check the replication matches the pack).
