@@ -1,0 +1,36 @@
+TSSTATS: Z (friend's GitHub strategy, default settings) at $900 risk, Topstep 50K Consistency ($49/mo, $49 reset, $149 activation), one account at a time
+
+--- 1 min late (realistic) ---
+2016-20: trades 952 (190/yr), win rate 46.5%, avg win $818, avg loss $-995, per trade $-151.2
+   own money (no prop firm): $-143,980 total ($-28,784/yr); coin-flip median $-74,590; flips >= real 99% -> no edge (50/50)
+   Topstep: Combines bought 90, passed 13, busted 77 -> pass rate 14%; months paid 60 (0.7/attempt); funded busts 12
+   payouts 6 = $7,527; costs $6,347; net $+427 ($+85/yr); coin-flip median $+155; flips >= real 46% -> no edge (50/50)
+2021-23: trades 596 (199/yr), win rate 49.5%, avg win $850, avg loss $-911, per trade $-39.5
+   own money (no prop firm): $-23,526 total ($-7,847/yr); coin-flip median $-19,568; flips >= real 56% -> no edge (50/50)
+   Topstep: Combines bought 66, passed 16, busted 49 -> pass rate 25%; months paid 36 (0.6/attempt); funded busts 16
+   payouts 5 = $7,771; costs $5,618; net $+1,376 ($+459/yr); coin-flip median $+2,100; flips >= real 56% -> no edge (50/50)
+2024-26: trades 537 (190/yr), win rate 51.0%, avg win $846, avg loss $-889, per trade $-3.7
+   own money (no prop firm): $-1,980 total ($-700/yr); coin-flip median $-12,052; flips >= real 30% -> no edge (50/50)
+   Topstep: Combines bought 62, passed 17, busted 44 -> pass rate 28%; months paid 34 (0.6/attempt); funded busts 17
+   payouts 8 = $10,079; costs $5,571; net $+3,501 ($+1,238/yr); coin-flip median $+3,237; flips >= real 46% -> no edge (50/50)
+
+--- on time ---
+2016-20: trades 981 (196/yr), win rate 46.1%, avg win $818, avg loss $-995, per trade $-159.5
+   own money (no prop firm): $-156,512 total ($-31,290/yr); coin-flip median $-78,665; flips >= real 100% -> no edge (50/50)
+   Topstep: Combines bought 101, passed 14, busted 87 -> pass rate 14%; months paid 60 (0.6/attempt); funded busts 13
+   payouts 6 = $8,192; costs $7,035; net $+338 ($+68/yr); coin-flip median $+79; flips >= real 48% -> no edge (50/50)
+2021-23: trades 624 (208/yr), win rate 49.2%, avg win $850, avg loss $-910, per trade $-44.2
+   own money (no prop firm): $-27,559 total ($-9,192/yr); coin-flip median $-18,876; flips >= real 64% -> no edge (50/50)
+   Topstep: Combines bought 76, passed 17, busted 58 -> pass rate 23%; months paid 36 (0.5/attempt); funded busts 17
+   payouts 7 = $11,146; costs $6,257; net $+3,775 ($+1,259/yr); coin-flip median $+2,682; flips >= real 40% -> no edge (50/50)
+2024-26: trades 573 (203/yr), win rate 51.0%, avg win $847, avg loss $-890, per trade $-4.9
+   own money (no prop firm): $-2,822 total ($-998/yr); coin-flip median $-13,068; flips >= real 32% -> no edge (50/50)
+   Topstep: Combines bought 67, passed 16, busted 50 -> pass rate 24%; months paid 34 (0.5/attempt); funded busts 16
+   payouts 9 = $11,261; costs $5,667; net $+4,468 ($+1,580/yr); coin-flip median $+3,025; flips >= real 42% -> no edge (50/50)
+
+Cost per funded account (months per attempt 0.6 from 2024-26, 1 min late; $49/mo, $149 activation)
+ pass rate  cost per pass   cash for 90% chance of 1 pass
+       25%            258                             395   (9 attempts)
+       50%            204                             258   (4 attempts)
+       75%            185                             204   (2 attempts)
+      100%            176                             176   (1 attempt)
