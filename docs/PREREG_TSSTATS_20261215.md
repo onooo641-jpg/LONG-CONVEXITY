@@ -69,3 +69,14 @@ measures:
    - Also report each start's median net per year.
 
 Script: `scripts/tssurvive_20261215.py`. Output: `docs/jx_runs/tssurvive_20261215.txt`. The PDF goes to `docs/`.
+
+## Addendum B (2026-12-15, before running): his strategy vs Jx's (W) at Topstep
+Jx: "compare his to ours". Cells, one Topstep 50K account, 1 minute late, built exactly as in the main test (same rules,
+same windows, same 200-flip coin test, same 118-start survival measure):
+- **Z $900:** his setup.
+- **Z $1,300:** his strategy at our sizing.
+- **W $900.**
+- **W $1,300:** Jx's strategy (`FRIEND_VARIANTS["ltf_sweep#868W"]`).
+
+W's settings were chosen on 2016–23 data (#868), so W's 2016–23 figures are in-sample. 2024–26 is the fair comparison.
+Script: `scripts/tscompare_20261215.py`. Output: `docs/jx_runs/tscompare_20261215.txt`.
