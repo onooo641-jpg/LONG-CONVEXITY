@@ -242,3 +242,25 @@ fundedtrading.com) quote it as an end-of-day trailing limit "which your account 
 P&L – Commissions) cannot hit at any point": the open-P&L reading, under which FTMO Pro FAILS for Z (2021-23 −$14).
 Status unchanged: FTMO Pro stays in Jx's pending question (close-only reading $18.4K/yr on $13.5K), now marked
 "likely equity (third-party)", plus FTMO's ban on replicating decisions that originate from someone else (Z).
+
+## Addendum E (2026-12-15, before any figure): FundedHero Hero X 50K with Jx's own session streams, one per account
+Why: FundedHero (close-only EOD breach, Malaysia not named as restricted, NinjaTrader 8 via its free Connect add-on) allows
+"A bot or EA built on your own strategy and your own code" that is actively monitored, and breaches "multiple accounts
+... running the same strategy". Z fails that wording; Jx's five #829 session streams are his own code and are five
+different strategies, so one stream per account fits it. The copy-trade page's "Automated trading ... strictly prohibited"
+(listed under copying between different users) is a stated risk.
+- **Book:** the five #829 session streams (`FF.accounts("Session", risk, late)`, certain-only fills, no cross-hedge
+  filter), one per account, scaled to $900 / $1,300; worse of on-time and 1 min late.
+- **Model (XFARules, official FundedHero pages, pass 7):** price $135.80 (Hero X 50K list $388 with HOLIDAYHERO 65% off;
+  list $388 printed as info), evaluation reset $83, no activation, no monthly; target $3,000; $2,000 trailing on the 6 PM
+  ET closing balance, never decreasing, no lock (close-only, realtime_mll=False); evaluation consistency 50%; 40 micros
+  max; no daily loss limit; funded: same $2,000 close-only trailing until the first payout, then the floor is the start
+  balance (Hero Live example in the "Trailing withdrawable balance" policy; applied to Hero X as the as-if-allowed reading;
+  never-locking printed as info); 5 winning days of >= $150 per payout; payout = 60% of profit since the last payout, up
+  to $2,000; no minimum; 90% split; 5 funded accounts max. Engine: new mechanical XFARules flag `payout_share_since`
+  (payout share applied to profit since the last payout; default off, existing results unchanged).
+- **Info lines:** list price; floor never locks; the share of profitable trades closed in under 30 s (the 30-second rule).
+- **Risk choice, windows, costs, bar:** Stage A (risk on 2021-23; CrossTrade $588/yr; FX; PASS = 2024-26 >= $3,000,
+  2021-23 >= 0, ROI >= Topstep's ROI for the same session streams at the same risk and 5 accounts, same run).
+- Script `scripts/propsearch10_fhero_20261215.py`; a PASS goes into Jx's batched question (own-code / monitoring wording,
+  copy-page conflict) with its $/yr.
