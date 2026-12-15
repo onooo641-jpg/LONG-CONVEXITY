@@ -88,3 +88,26 @@ No verdict (each firm was judged in Stage A). Script `scripts/propsearch10_combo
 Lucid + TTP + Elevate X, 5 accounts each, Z $1,300, run together: **2024-26 +$73,040/yr**, 2021-23 +$45,573/yr; cash
 hole $27,561 if started 2024-01, **$56,780 if started 2021-01** (the 2021-23 start loses at all three firms together).
 Per firm (before CrossTrade): Lucid $31.9K, TTP $19.4K, Elevate $22.3K (2024-26).
+
+## Addendum B (2026-12-15, before any figure): bigger accounts at the three passing firms, Z only
+Question: does a 100K or 150K account at Lucid, TTP Prime or Elevate X earn more for Z than the 50K already chosen?
+(#879 tested Lucid 100K/150K on Jx's own streams only; Z was never priced on bigger accounts.)
+- Firms and rules (official pages):
+  - Lucid 100K/150K: the #879 register values (`scripts/lucid_levers_879_20261208.SIZES`, base price), same Lucid
+    pipeline as Addendum A (recost "A", DLL per size, `L.plan`/`L.series`).
+  - TTP Prime 100K / 150K (thetradingpit.com/futures, render ttp2): $189 / $289 one time, reset $149 / $229, max drawdown
+    $3,000 / $4,500 close-only, Daily Pause $2,000 / $3,000, target $6,000 / $9,000, Earning contracts 30/40/50 and 50/70/100
+    micros by profit (0, $2,500, $5,000), reward 50% of profit capped $2,500 / $3,000 every 7 days, 5 days of $150. Every
+    other term as the 50K model (`scripts/ttp_reopen_20261209.RULES`).
+  - Elevate X Titan TrueEdge 100K / 150K (elevatexfutures.com): $50.20 / $71.80 a month (5-account price), reset
+    $107 / $152, activation $80 / $107, payout $3,500 / $5,000 per session, cap $17,500 / $25,000 per account, buffer
+    $103,500 / $155,000. Target, trailing loss and daily loss limit are taken from the official render (pass 5); **if any
+    of them is not shown on an official page, Elevate 100K/150K is not priced.**
+- Strategy and risk: Z, risk per trade from {$1,300, $1,950, $2,925} (50K risk scaled by the 100K/150K loss-limit ratio).
+  Each firm's size and risk are chosen together by the 2021-23 figure (worse of on-time and 1 min late); 2024-26 read once.
+- Accounts: 5 per firm (each firm's cap). Costs, FX and CrossTrade as Stage A / Addendum A.
+- Decision timing: unchanged from Stage A (every trade decision uses only past data; size/risk chosen on 2021-23 only).
+- PASS (per firm): chosen bigger cell has 2021-23 >= 0, 2024-26 $/yr above the same firm's 50K Z $1,300 x5 figure from the
+  same script, and ROI (2024-26 $/yr / max cash 2021-26) >= Topstep's Z ROI (49%, Stage A). A pass replaces the 50K at that
+  firm (the account caps count accounts of every size together).
+- Script: `scripts/propsearch10_sizes_20261215.py`. Fails are not re-run.
