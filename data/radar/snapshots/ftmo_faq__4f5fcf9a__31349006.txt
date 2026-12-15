@@ -345,6 +345,7 @@ How does a Sim-Funded Account work from the technical side?
 How does a Sim-Funded Account work from the technical side?
 After you become an FTMO Trader, you trade on a Sim-Funded Account . This is an account with simulated funds, but with quotes based on the real market directly from regulated exchanges. You never actually trade on live markets at this stage – yet you are eligible for real monetary Payouts based on your results.
 A small number of top-performing traders may later be moved to a Live Funded Account , which is a real-money account, where futures trading is done with actual capital. Please note that progression to a Live Funded Account is solely at FTMO’s discretion.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

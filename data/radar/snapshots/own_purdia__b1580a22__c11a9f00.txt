@@ -1,0 +1,140 @@
+Funded Trader Tax Information — Purdia Knowledge Base Purdia Capital Knowledge base Accounts Payouts Support Get Funded
+Payouts Search the knowledge base /
+Overview Getting Started Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Choosing the Right Account Type
+Setting Up Your Trading Account
+Max Drawdown Types
+What & When Can I Trade?
+How Many Accounts Can I Trade?
+Prohibited Countries
+Using the Purdia Dashboard
+Purdia Mobile App
+Funding Process Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Evaluation Phase
+Sim Funded Account
+Temp Sim Funded Account
+Live Funded Account
+Live Funded Account Onboarding
+Live Funded Account Scaling Plan
+Account Types Overview
+Choosing the Right Account Type
+Pro Evaluation
+EOD Evaluations
+Beginner Evaluations
+EOD Instant Funded Accounts
+Static Instant Funded Accounts
+Rules & Risk Management Overview
+The Daily Loss Limit (DLL)
+The Max Drawdown
+Max Drawdown Types
+What & When Can I Trade?
+Position Size Limits
+News Trading
+Automated & Copy Trading
+Live Funded Account Scaling Plan
+Permitted and Prohibited Trading Practices
+Trading Days & Profitable Days
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Percentage-Based Consistency Rule
+Protected Buffer
+Payouts Overview
+Payouts Overview
+Payout Eligibility
+Payout Processing & Methods
+Temp Sim Funded Account Payouts
+Live Funded Account Payouts
+Funded Trader Tax Information
+Platforms & Technical Support Overview
+Setting Up Your Trading Account
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Using the Purdia Dashboard
+Common Platform Errors
+Purdia Mobile App
+Policies & Compliance Overview
+Account Ownership & Household Restrictions
+Refund Policy
+Terms & Conditions
+Privacy Policy
+Fraud Prevention & Payment Verification
+How Many Accounts Can I Trade?
+Live Brokerage Approval Policy
+Prohibited Countries
+Affiliate Program Policies
+Automated & Copy Trading
+Order Execution & Slippage
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Trader Education Overview
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Order Execution & Slippage
+Contract Expiration & Rollover
+Purdia Pilot Overview
+Purdia Pilot Overview
+Pilot #001 - Pioneer
+Purdia Pilot FAQ
+Knowledge base Payouts Funded Trader Tax Information
+3 min read Updated Jun 8, 2026
+Funded traders at Purdia Capital are considered independent contractors, not employees. Traders are responsible for understanding and complying with the tax laws applicable in their jurisdiction. Purdia Capital is only required to issue tax documentation for eligible US-based traders. Traders outside the United States are responsible for managing their own tax reporting obligations in accordance with their local laws and regulations. Purdia Capital does not provide tax or legal advice.
+Funded traders at Purdia Capital are considered independent contractors, not employees. Traders are responsible for understanding and complying with the tax laws applicable in their jurisdiction.
+Purdia Capital is only required to issue tax documentation for eligible US-based traders. Traders outside the United States are responsible for managing their own tax reporting obligations in accordance with their local laws and regulations.
+Purdia Capital does not provide tax or legal advice.
+Independent Contractor Status
+Funded traders are not employees of Purdia Capital.
+All traders operate as independent contractors and are responsible for:
+their own taxes,
+business structure decisions,
+and personal reporting obligations.
+Payouts received from funded accounts should generally be treated as income. Traders should consult a qualified tax professional regarding their specific reporting requirements.
+US-Based Traders
+Traders who are US citizens or US resident aliens are required to complete a W-9 form.
+This requirement applies even if the trader currently resides outside the United States.
+US traders will also be required to provide: payout banking information, and tax identification information before any payouts can be processed.
+Traders who receive more than $600 in payouts during a calendar year will generally receive a 1099-NEC form from Purdia Capital during the following tax year, as required under US tax reporting rules.
+The 1099-NEC will reflect payout amounts issued as non-employee compensation.
+Non-US Traders
+Traders who are not US citizens and who reside outside the United States may be required to complete a W-8BEN form.
+Purdia Capital is not required to provide tax reporting documents to non-US traders. Traders outside the United States are responsible for understanding and complying with the tax laws applicable in their own country or jurisdiction.
+Purdia Capital does not provide guidance regarding:
+foreign tax filing,
+foreign reporting requirements,
+or international tax treatment.
+Traders should consult a qualified tax or legal professional within their own jurisdiction if they have questions regarding tax reporting obligations.
+Business Entities & LLCs
+Purdia Capital accounts and Live Funded Account onboarding must always be completed using the trader’s personal legal identity in order to satisfy compliance and KYC requirements.
+Accounts cannot be opened directly under a company, corporation, or LLC name.
+However, traders may choose to:
+receive payouts into a business bank account,
+use business tax information where applicable,
+or manage payout reporting through a business entity
+provided the underlying trading account itself remains associated with the trader’s personal identity.
+For example, a trader may complete onboarding using their personal legal information, but later choose to receive payouts through an eligible business account or LLC.
+Traders are responsible for ensuring that all submitted banking and tax information is accurate and properly associated with their business entity.
+Final Notes
+Tax laws vary significantly by country and jurisdiction. Purdia Capital strongly recommends that traders consult a qualified tax professional regarding:
+income reporting,
+business structure decisions,
+deductions,
+and local filing requirements.
+Purdia Capital cannot provide legal or tax advice.
+Previous Live Funded Account Payouts Next Tradovate Setup Guide
+On this page
+Independent Contractor Status
+US-Based Traders
+Non-US Traders
+Business Entities & LLCs
+Final Notes
+Purdia Capital Rules Knowledge base Terms Trading policy Risk disclosure Privacy Support
+Futures trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the investor's initial investment. Only risk capital—money that can be lost without jeopardizing one's financial security or lifestyle—should be used for trading. Only those individuals with sufficient risk capital should consider trading. Nothing contained herein is a solicitation or an offer to buy or sell futures, options, or forex. Past performance is not necessarily indicative of future results.
+All content published and distributed by Purdia Capital and its affiliates (collectively, the "Company") is to be treated as general information only. None of the information provided by the Company or contained herein is intended as investment advice, an offer or solicitation, or a recommendation, endorsement, or sponsorship of any security, company, or fund. Testimonials appearing on the Company's websites may not be representative of other clients or customers and are not a guarantee of future performance or success. Use of the information contained on the Company's websites is at your own risk. The Company and its partners, representatives, agents, employees, and contractors assume no responsibility or liability for any use or misuse of such information.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Since the trades have not been executed, the results may have under-or-over compensated for certain market factors, such as lack of liquidity. Simulated trading programs are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown or discussed within this site, support, and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own.
+This document was last updated on June 7, 2026.
+© 2026 Purdia Capital

@@ -1,6 +1,7 @@
 Do you offer a Free Trial? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -370,6 +373,7 @@ Successfully completing a Free Trial is a strong indicator that you are ready fo
 Regardless of your Free Trial results, you must successfully meet the conditions of the selected product to become an FTMO Trader and receive monetary rewards. The Free Trial is intended as a preparatory experience, not a qualification step .
 With your Free Trial, you can also use most of our proprietary applications, including the Statistical Application, Account MetriX, Trading Journal, and a shortened version of the Account Analysis.
 For more details, see the dedicated Free Trial page.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

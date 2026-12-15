@@ -1,6 +1,7 @@
 Who is an FTMO Trader, and how do I become one? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -375,6 +378,7 @@ Phase 3: FTMO Account
 Once you pass the Evaluation Process, the results are confirmed, FTMO Identity is finished and the FTMO Account Terms and Conditions are accepted, you can become an FTMO Prop Trader and receive your FTMO Account. Successful results on the FTMO Account earn monetary rewards, provided you follow the rules.
 The journey of becoming an FTMO Trader via the FTMO Instant Account
 FTMO Instant Account does not include the FTMO Challenge or Verification phase. However, the Trading Objectives apply. Traders must still meet the Consistency requirement without breaching their Maximum Loss Rule or Maximum Daily Loss Rule. Successful results on the FTMO Instant Account count towards the monetary Reward, provided you follow the rules. You become an FTMO Trader once your first Reward is approved .
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

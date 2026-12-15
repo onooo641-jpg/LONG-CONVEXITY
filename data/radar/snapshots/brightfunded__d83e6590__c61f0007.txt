@@ -125,7 +125,7 @@ BrightCore: prices and addons
 GET FUNDED!
 Related Articles
 How do payouts work?
-BrightCore: complete guide
+Futures glossary
 Why can't I request a payout?
 What changes between Evaluation and SIM Funded?
 Futures vs CFD: which one is for me?

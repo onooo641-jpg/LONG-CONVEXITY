@@ -1,6 +1,7 @@
 Quels instruments puis-je trader et quelle stratégie je suis autorisé à utiliser ? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -371,6 +374,7 @@ Si vous envisagez d’utiliser des robots de trading (Expert Advisors – EA), g
 Veuillez noter que les serveurs de la plateforme ont une limite de 200 ordres à la fois et de 2000 positions maximum par jour , ainsi qu’une acceptation limitée des messages serveur (ordres et modifications d’ordres tels que les mises à jour de TP/SL et de limit orders). Si votre EA provoque une hyperactivité sur un serveur de plateforme, nous pourrions vous alerter et vous demander d’ajuster la logique de votre EA ou les paramètres de votre stratégie.
 Veuillez éviter les pratiques n’ayant rien de commun avec un trading sérieux. Si nous identifions de telles pratiques, nous nous réservons le droit de prendre les mesures nécessaires pour limiter les risques. Cela peut aller de la suppression des positions concernées, du rééquilibrage du compte, jusqu’à la résiliation complète du compte et la cessation de notre collaboration. Vous pouvez consulter la page Pratiques de Trading Interdites pour en savoir plus sur ce qui constitue une Pratique de Trading Interdite. Veuillez utiliser nos services avec des intentions sincères et nous démontrer votre avantage sur les marchés ainsi qu’une régularité dont vous pouvez être fier.
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

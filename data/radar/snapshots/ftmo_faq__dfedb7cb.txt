@@ -1,6 +1,7 @@
 Which instruments can I trade, and what strategies am I allowed to use? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -369,6 +372,7 @@ Your trading style is up to you. As long as your trading is legitimate and in li
 If you intend to use trading robots (Expert Advisors – EAs), keep in mind that if you use an EA from a third party, there might be other traders already using the same EA and therefore exactly the same strategy. By using a third-party EA, you potentially run a risk of being denied the FTMO Account if you exceed the maximum capital allocation rule .
 Please note that platform servers have  a limit of 200 orders at a time  and  2000 max positions per day , as well as limited acceptance of server messages (orders and order modifications such as updates of TP/ SL and updates of limit orders). If your EA causes hyperactivity to a platform server, we might alert you and ask you to adjust the EA logic or parameters of your strategy.
 Please beware of practices that have nothing in common with serious trading. If we identify such practice, we reserve our right to take the necessary action to mitigate risk. This might vary from removing the conflicting positions, rebalancing the account, or terminating the account completely and ceasing our cooperation altogether. You may refer to the Forbidden Trading Practices page for more information on what constitutes Forbidden Trading Practices. Please use our services with genuine intentions and show us your edge in the markets and consistency that you can be proud of.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

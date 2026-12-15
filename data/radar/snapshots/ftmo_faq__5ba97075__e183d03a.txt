@@ -1,6 +1,7 @@
 Che cos'é FTMO? | FTMO.com
-20% di sconto
-speciale sulla FTMO Challenge 1-Step da 100K
+FTMO Refer & Save:
+Regala il 20%. Ricevi il 20%.
+Scopri di più
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -333,6 +333,8 @@ Come accedere a MT5?
 Come accedere a cTrader?
 Come accedere a TradingView?
 Applicazioni & altri Servizi
+Come funziona il programma FTMO Refer & Save?
+Chi può partecipare al programma FTMO Refer & Save?
 Oltre all' FTMO Account, fornite altro valore aggiunto ai trader?
 Offrite una Free Trial?
 FTMO fornisce qualche tipo di aiuto riguardo alla psicologia nel trading?
@@ -368,6 +370,7 @@ Che cos'é FTMO?
 FTMO è un progetto volto a individuare trader esperti con comprovate capacità di trading. Per valutare queste competenze, offriamo i prodotti 1-Step FTMO Challenge e 2-Step FTMO Challenge , attraverso i quali valutiamo le performance di trading e la gestione del rischio. Per i trader altamente esperti con una rigorosa gestione del rischio, offriamo inoltre l’ FTMO Instant Account .
 Dopo aver completato con successo la relativa fase FTMO Challenge per il prodotto 1-Step FTMO Challenge, oppure le fasi FTMO Challenge e Verification per il prodotto 2-Step FTMO Challenge, il trader potrà ottenere l’accesso ad un FTMO Account, sul quale le Remunerazioni vengono corrisposte in base ai risultati ottenuti, in conformità con le condizioni del rispettivo prodotto. Per il prodotto FTMO Instant Account, i risultati vengono conteggiati immediatamente ai fini del calcolo dell’importo della Remunerazione, a condizione che tutte le regole siano rigorosamente rispettate.
 Ricerche popolari
+Come funziona il programma FTMO Refer & Save?
 Perché dovrei entrare a far parte di FTMO?
 Perché c'è un costo iniziale?
 Chi è un FTMO Trader e come posso diventarlo?

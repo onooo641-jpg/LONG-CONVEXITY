@@ -350,6 +350,7 @@ It is calculated as: equity = balance + unrealised net profit and loss
 Summary:
 Balance reflects results from closed trades only
 Equity reflects the actual current value of the account
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

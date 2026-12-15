@@ -1,6 +1,7 @@
 How do I withdraw my reward? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -382,6 +385,7 @@ FTMO Points
 Instead of a Reward payout, you can choose to receive your Reward (in whole or in part) as FTMO Points during the Reward processing. One FTMO Point equals 1 EUR . FTMO Points can be used exclusively to purchase services and/or products from FTMO or our affiliates and cannot be exchanged for cash (real money) or other monetary value. For more information, see the FAQ “ What are FTMO Points, and how can I use them? “.
 Taxes
 Please bear in mind that you are solely responsible and liable for the payment of any and all taxes, levies, or fees that apply to you in relation to the FTMO Account Terms & Conditions under the applicable laws and regulations. FTMO is neither able nor authorised to provide any tax advice or instructions.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 Comment fonctionne votre Règle de Cohérence? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -372,6 +375,7 @@ Le 2-Step FTMO Challenge n’est soumis à aucune Règle de Cohérence, mais vou
 Cette règle vise à garantir qu’ aucun jour de trading ne représente une part trop importante de votre profit total. Elle évite ainsi qu’une seule journée exceptionnelle ne porte à elle seule l’ensemble du résultat.
 Pour en savoir plus sur la Règle de Cohérence, veuillez consulter la page des Objectifs de Trading .
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

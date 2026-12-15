@@ -1,6 +1,7 @@
 In which currency are my commissions calculated and paid? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,6 +370,7 @@ The FTMO Challenge and FTMO Instant Account are priced in each programme’s own
 FTMO Futures is priced in USD everywhere, and what happens next differs by programme.
 In the FTMO programme , a Futures order is converted from USD to EUR using the rate valid on the day the order is created, and your commission is calculated from that EUR amount. At payout, your balance converts from EUR into your chosen payout currency at the rate current at withdrawal. Two separate rates can therefore apply across a single commission: the order date rate sets the amount your commission is calculated from, and the payout date rate sets what you receive, so the final amount may differ slightly from a direct percentage of the price shown to the trader. Your FTMO level thresholds are also set in EUR while Futures is priced in USD, so exchange rate movement can affect where your monthly total sits relative to a threshold.
 In FTMO US there is no conversion at any point: your commission is calculated directly from the USD order value and paid in USD, so the amount you see when a commission is approved is the amount you are paid.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

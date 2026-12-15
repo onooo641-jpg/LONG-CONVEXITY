@@ -1,6 +1,7 @@
 Qu'est-ce que le type de compte Swing et comment fonctionne-t-il ? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -378,6 +381,7 @@ Puis-je modifier le type de compte une fois la commande créée ?
 Vous pouvez demander à passer d’un type de compte Swing à un type de compte Standard . Nous ne pouvons traiter cette modification que pour les comptes sans aucun trade . Notez que nous vous fournissons un nouveau compte chaque fois que vous réussissez une phase ou que vous retirez une Récompense. Ce nouveau compte est considéré comme un compte sans trade et est donc éligible à la modification.
 Il n’est pas possible de passer du type de compte Standard au type de compte Swing.
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

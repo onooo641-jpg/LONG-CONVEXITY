@@ -1,6 +1,7 @@
 Como posso resgatar a minha recompensa? | FTMO.com
-Oferta especial:
-20% de Desconto no $100K 1-Step Challenge
+FTMO Refer & Save:
+Ofereça 20%. Receba 20%.
+Saiba mais
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Como faço login na MT5?
 Como faço login na cTrader?
 Como faço login na TradingView?
 Aplicações & outros Serviços
+Como funciona o programa FTMO Refer & Save?
+Quem pode participar no programa FTMO Refer & Save?
 Para além de uma FTMO Account, fornecem mais algum valor aos traders?
 Oferecem um Free Trial?
 E quanto à psicologia do trading? Alguma ajuda aqui?
@@ -384,6 +387,7 @@ Em vez do pagamento da Recompensa, podes optar por receber a tua Recompensa (tot
 Impostos
 Tem em atenção que és o único responsável pelo pagamento de todos e quaisquer impostos, taxas ou encargos que te sejam aplicáveis em relação aos Termos e Condições da FTMO Account, ao abrigo das leis e regulamentos aplicáveis. A FTMO não pode nem está autorizada a prestar qualquer aconselhamento ou instruções fiscais.
 Pesquisas populares
+Como funciona o programa FTMO Refer & Save?
 Porque devo aderir à FTMO?
 Porque existe uma taxa?
 Quem é um FTMO Trader e como me torno um?

@@ -1,6 +1,7 @@
 Are there country restrictions for affiliates and referred clients? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -380,6 +383,7 @@ FTMO Futures available: subscription and Account Reset commissions apply. Some o
 FTMO Challenge and FTMO Instant Account only: no FTMO Futures at all, so only one-time commissions apply.
 Fully restricted: no services, no commissions, and no affiliate payouts to residents.
 The country lists are maintained in Who can join FTMO Futures? and can change, so always check there rather than assuming.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

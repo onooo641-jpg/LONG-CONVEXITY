@@ -369,6 +369,7 @@ Your Sim-Funded payouts
 Payouts already in process are honoured and finalised.
 If you have profit that is eligible for a payout but you have not requested it yet, we automatically process one additional payout at the maximum available amount. If more than one payout is eligible across your Sim-Funded Accounts, only the highest one is processed, and the others are forfeited.
 Any profit on your Sim-Funded Accounts above the amount you can receive as a payout is forfeited.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 Ho pagato il mio ordine, quando riceverò il conto? | FTMO.com
-20% di sconto
-speciale sulla FTMO Challenge 1-Step da 100K
+FTMO Refer & Save:
+Regala il 20%. Ricevi il 20%.
+Scopri di più
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -333,6 +333,8 @@ Come accedere a MT5?
 Come accedere a cTrader?
 Come accedere a TradingView?
 Applicazioni & altri Servizi
+Come funziona il programma FTMO Refer & Save?
+Chi può partecipare al programma FTMO Refer & Save?
 Oltre all' FTMO Account, fornite altro valore aggiunto ai trader?
 Offrite una Free Trial?
 FTMO fornisce qualche tipo di aiuto riguardo alla psicologia nel trading?
@@ -369,6 +371,7 @@ Inizieremo ad elaborare il tuo ordine non appena riceviamo il pagamento. Nella m
 Una volta creato il tuo conto di trading, riceverai un’email di notifica che ti informerà che il conto è pronto. Le credenziali d’accesso alla piattaforma di trading saranno disponibili nella tua Area Clienti. Assicurati di controllare la tua casella di posta, comprese le cartelle spam o la posta indesiderata .
 Assicurati di mantenere al sicuro le tue credenziali d’accesso e di non autorizzare nessun’altra persona ad accedervi. FTMO non può essere ritenuta responsabile qualora il tuo conto venga utilizzato da terze parti.
 Ricerche popolari
+Come funziona il programma FTMO Refer & Save?
 Perché dovrei entrare a far parte di FTMO?
 Perché c'è un costo iniziale?
 Chi è un FTMO Trader e come posso diventarlo?

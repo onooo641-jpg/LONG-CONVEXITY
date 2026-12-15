@@ -17,13 +17,13 @@ Billing & accounts Paying for your account: methods, card rules and refunds How 
 Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules
 Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs
 CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live
-Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules
+Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules The Gauntlet account rules
 Affiliates & competitions Affiliate program Monthly trading competition
 Home
 › FAQ
 › Futures plans
 › Zero account rules
-Applies to: Futures Updated 29 Nov 2026 · 6 min read
+Applies to: Futures Updated 15 Dec 2026 · 6 min read
 Zero account rules
 Short answer
 Zero is a one-phase Futures evaluation built around daily payouts with no payout cap. Hit a 6% profit target while meeting your chosen consistency rule and staying within the drawdown. You build your account at checkout: end-of-day or intraday drawdown for the evaluation, with or without a daily loss limit, and 30%, 40% or 50% consistency. Once funded, you can withdraw profit above your buffer every day, with a 90% profit split. Zero is available on NinjaTrader.
@@ -158,7 +158,7 @@ Can I change my options after buying? No. Your options are set at checkout and s
 Can I reset a Zero account? You can reset a breached evaluation from your dashboard, at the evaluation's current sale price. Funded Zero accounts can't be reset.
 Does the daily loss limit fail my account? No. It's a soft breach. Trading locks for the rest of the day and unlocks at the 5:00 PM New York rollover.
 Can I trade the news? Yes during the evaluation. Once you're funded, news trading isn't allowed.
-How fast can I get paid? Once your balance is above the buffer, you can request a payout every day. Requests are processed within 24 business hours. See How payouts work .
+How fast can I get paid? Once your balance is above the buffer, you can request a payout every day. Requests are processed within 24 business hours. Payouts are processed between 9 AM and 5 PM Dubai time (GMT+4), Monday to Friday, and time outside these hours and weekends doesn't count. See How payouts work .
 What happens if I make $8,000 in one day? That account is closed and we email you with two options: take a $3,600 payout for each account that hit $8,000, followed by a 30-day cooldown; or move to Live with a Live Bonus for each funded Zero account. Profit above $8,000 that day isn't kept.
 How many Zero accounts can I have? Up to 5 funded Zero accounts at a time, of any size.
 Which platform can I use? Zero is available on NinjaTrader.
@@ -166,7 +166,7 @@ Still need help?
 Our support team and AI assistant are online 24/7.
 Contact us
 More in Futures plans
-Applies to: Futures Reserve account rules Applies to: Futures Elite account rules Applies to: Futures Express account rules Applies to: Futures Direct account rules Applies to: Futures Elite, Reserve & Direct Path to Live Applies to: Futures Zero Path to Live Applies to: Futures Instant Reserve account rules
+Applies to: Futures Reserve account rules Applies to: Futures Elite account rules Applies to: Futures Express account rules Applies to: Futures Direct account rules Applies to: Futures Elite, Reserve & Direct Path to Live Applies to: Futures Zero Path to Live Applies to: Futures Instant Reserve account rules Applies to: Futures The Gauntlet account rules
 There are no CFD related articles here. Switch to Futures or All to see them.
 On this page Short answer
 Key numbers
@@ -209,6 +209,6 @@ Privacy
 Refund
 Cookie settings
 ©2026 All Rights Reserved - Blue Guardian
-Blue Guardian Futures on PropFirm Compare We value your privacy
+We value your privacy
 We use cookies to run the site, analyse traffic, and support our marketing. You can accept all, reject non-essential cookies, or choose which categories to allow.
 Manage preferences Reject all Accept all

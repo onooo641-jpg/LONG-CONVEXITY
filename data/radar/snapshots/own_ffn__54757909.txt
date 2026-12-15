@@ -21,12 +21,12 @@ Every completed trader payout, straight from our payout ledger. Names are masked
 Accounts
 300,000+
 Total payouts
-2,927
+2,945
 Total paid
-$5,420,516
-Live ledger Updated Dec 10, 2026 Identities masked
+$5,443,679
+Live ledger Updated Dec 15, 2026 Identities masked
 Total paid over time
-Dec 26 $5,420,516 paid to date
+Dec 26 $5,443,679 paid to date
 Payout history
 Trader
 Paid date
@@ -34,68 +34,68 @@ Method
 Requested
 Paid
 Receipt
-F••••• I•••••
-10 Dec 2026
-Rise
-Requested $1,763
-$1,763
-View receipt
-A••••• W•••••
-10 Dec 2026
+J•••• S•••••
+15 Dec 2026
+Wise
+Requested $1,800
+$1,800
+Completed
+E••••• O••••
+15 Dec 2026
 Rise
 Requested $675
 $675
-View receipt
-M••••• M•••••
-10 Dec 2026
-Rise
-Requested $800
-$800
-View receipt
-R•••• M•••••
-10 Dec 2026
-Rise
-Requested $524
-$524
-View receipt
-F••••• I•••••
-10 Dec 2026
-Rise
-Requested $1,147
-$1,147
-View receipt
-G••• F••••
-9 Dec 2026
-ACH/Wire
-Requested $1,120
-$1,120
 Completed
-L••••• L•••••
-9 Dec 2026
-Rise
-Requested $711
-$711
-View receipt
-J••• M••••
-9 Dec 2026
-Rise
-Requested $503
-$503
-View receipt
-L••••• P•••••
-9 Dec 2026
-Rise
+N••• S••••
+15 Dec 2026
+ACH/Wire
 Requested $800
 $800
-View receipt
-T••••• T•••
-9 Dec 2026
+Completed
+M•••• V•••
+15 Dec 2026
+ACH/Wire
+Requested $2,400
+$2,400
+Completed
+F••••• B•••••
+15 Dec 2026
+ACH/Wire
+Requested $660
+$660
+Completed
+R••••• L••
+15 Dec 2026
 Rise
-Requested $2,700
-$2,700
-View receipt
+Requested $1,403
+$1,403
+Completed
+H••••• G•••••
+15 Dec 2026
+Rise
+Requested $2,300
+$2,300
+Completed
+H••••• G•••••
+15 Dec 2026
+Rise
+Requested $600
+$600
+Completed
+B•••• B•••••
+15 Dec 2026
+Rise
+Requested $830
+$830
+Completed
+J••••• P•••••
+15 Dec 2026
+Rise
+Requested $1,000
+$1,000
+Completed
 Newer
-Page 1 of 293
+Page 1 of 295
 Older
 Choose Your Account
 Account Type

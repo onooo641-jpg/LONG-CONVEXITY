@@ -1,6 +1,7 @@
 Política de Privacidad | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });

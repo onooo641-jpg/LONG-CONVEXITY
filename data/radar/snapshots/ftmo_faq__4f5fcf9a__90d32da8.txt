@@ -345,6 +345,7 @@ How does your Consistency Rule work?
 How does your Consistency Rule work?
 The Consistency Rule applies during the Evaluation only, ensuring that no single trading day may account for too large a share of your total profit. This prevents one outsized day from carrying the whole result.
 To find more information about the Consistency Rule, please visit the Trading Objectives and Rules page.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 Quelle est la relation juridique entre un FTMO Trader et FTMO après la signature des Conditions Générales du FTMO Account ? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -419,6 +422,7 @@ Document d’identité valide indiquant la nationalité – passeport ou carte d
 Autorisation d’agir au nom de la société (il n’est pas nécessaire de téléverser l’autorisation si vous êtes le directeur de la société ou tout autre dirigeant disposant de pouvoirs exécutifs inscrits dans le registre public correspondant).
 Veuillez noter que nous ne pouvons pas signer de contrat avec des organisations à but non lucratif ou des Trusts , ni avec des sociétés détenues ou co-détenues par des organisations à but non lucratif ou des Trusts.
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

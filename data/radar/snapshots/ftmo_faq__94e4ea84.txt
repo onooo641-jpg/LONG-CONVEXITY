@@ -1,6 +1,7 @@
 What is the legal relationship between an FTMO Trader and FTMO after signing the FTMO Account Terms & Conditions? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -417,6 +420,7 @@ Information about persons acting on behalf of the company in relation to the bus
 Valid ID document showing nationality – passport or ID document. In case your ID document is solely in one of the following languages, please use an international passport with a Latin alphabet transcription of information – Amharic, Arabic, Armenian, Bengali, Burmese, Dari, Dhivehi, Farsi, Georgian, Hindi, Khmer (Cambodian), Kinyarwanda, Lao, Mongolian, Nepali, Sinhalese, Urdu. Note that we don’t accept driving licences, residence permits or other documents that don’t display nationality.
 Authorisation to act on behalf of the company (no need to upload the authorization in case you are the director of the company or any other official with executive powers recorded in the respective state registry).
 Note that we cannot sign a contract with nonprofit organizations or Trusts , just as with companies that are owned or co-owned by nonprofit organizations or Trusts.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 How do I log in to TradingView? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -388,6 +391,7 @@ Click Connect
 Click Continue with FTMO Profile
 A pop-up requiring you to log in to the FTMO Client Area may appear. If it does, log in to your FTMO registration as usual.
 To find the Symbols offered by FTMO , open the symbols search window (e.g., by navigating to the watchlist in the bottom menu and clicking the “plus” button in the top-right corner). Once opened, you will see a search bar and a list of instrument classes below. Choose the option on the left with the “ OANDA ” logo. This will display all Symbols tradable with FTMO.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

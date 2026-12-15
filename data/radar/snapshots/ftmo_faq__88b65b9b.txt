@@ -1,6 +1,7 @@
 How do the different accounts provided by FTMO differ? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -369,6 +372,7 @@ The 2-Step FTMO Challenge product includes an Evaluation Process consisting of t
 The 1-Step FTMO Challenge product works on the same principles as the 2-Step, but the Evaluation Process is shortened by removing the Verification phase and therefore contains only one evaluation phase .
 The FTMO Instant Account is a product where results are immediately factored into the available Reward . Note that you still need to meet the applicable rules before any Reward withdrawal.
 On top of those paid accounts, we also offer a Free Trial , where you can test out the trading platforms, rules, or your strategy.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

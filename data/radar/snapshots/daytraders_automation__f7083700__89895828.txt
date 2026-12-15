@@ -34,7 +34,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms General Platform information Supported Platforms Supported Platforms
 Which trading platforms you can use on evaluations, Pro, S2F, S2L and live accounts, including Mac options.
-Updated over 2 weeks ago
+Updated today
 Copy for LLM
 Evaluations, Pro Accounts, S2F and S2L evaluations all use the same platforms, connected through Rithmic.
 Simulated accounts
@@ -49,12 +49,17 @@ Onyx is offered and the free version of Quantower is available. Other platforms 
 NinjaTrader is not officially supported. Some traders connect it through Rithmic, but we can't help with setup or connection issues.
 Mac users
 ArcTrader and Onyx work on Mac in the browser. Rithmic isn't fully compatible with macOS; to use rTrader Pro or other Windows platforms, run Windows with Parallels or VirtualBox, or use the Rithmic Trader web app. These options aren't officially supported.
-ArcTrader is fully supported by DayTraders. For other third-party platforms we offer limited support. For platform issues, contact the platform's support.
+Disclaimer: Apart from ArcTrader, all platforms listed here are third-party platforms that connect to DayTraders through Rithmic. DayTraders does not develop or troubleshoot them, access is not guaranteed, and some features may require a separate license, subscription or add-on from the platform provider.
 Here’s a list of platform connection guides to help you connect your Rithmic account with third-party trading platforms:
 Platform
 Mobile Compatible
 Mac Compatible
 Copier
+ArcTrader
+(Recommended, included)
+Yes
+Yes
+-Built-in Trade Copier
 ONYX
 (License Included)
 Yes

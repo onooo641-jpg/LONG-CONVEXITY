@@ -1,6 +1,7 @@
 I paid for my order, when will I get the account? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,6 +370,7 @@ I paid for my order, when will I get the account?
 We start processing your order as soon as we receive the payment. In most cases, it takes no more than a few hours to create your account. In rare cases, the process may take up to 24 hours .
 Once your trading account is created, you will receive an email notification that your account is ready. Your trading platform login credentials will be available in your Client Area. Please make sure to check your mailbox, including spam or junk folders .
 Please ensure that you keep your login credentials secure and do not authorise anyone else to access them. FTMO cannot be held responsible if your account is accessed by a third party.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

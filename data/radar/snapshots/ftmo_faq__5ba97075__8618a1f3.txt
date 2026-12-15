@@ -1,6 +1,7 @@
 Quali costi vengono applicati e sono ricorrenti? | FTMO.com
-20% di sconto
-speciale sulla FTMO Challenge 1-Step da 100K
+FTMO Refer & Save:
+Regala il 20%. Ricevi il 20%.
+Scopri di più
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -333,6 +333,8 @@ Come accedere a MT5?
 Come accedere a cTrader?
 Come accedere a TradingView?
 Applicazioni & altri Servizi
+Come funziona il programma FTMO Refer & Save?
+Chi può partecipare al programma FTMO Refer & Save?
 Oltre all' FTMO Account, fornite altro valore aggiunto ai trader?
 Offrite una Free Trial?
 FTMO fornisce qualche tipo di aiuto riguardo alla psicologia nel trading?
@@ -368,6 +370,7 @@ Quali costi vengono applicati e sono ricorrenti?
 FTMO applica esclusivamente una quota una tantum per l’acquisto della 1-Step FTMO Challenge, della 2-Step FTMO Challenge o dell’FTMO Instant Account. Non applichiamo costi aggiuntivi o nascosti .
 Per la 2-Step FTMO Challenge , ti rimborseremo la quota iniziale d’acquisto quando richiederai il prelievo della tua prima Remunerazione . Per gli altri prodotti, la quota d’ingresso non è rimborsabile.
 Ricerche popolari
+Come funziona il programma FTMO Refer & Save?
 Perché dovrei entrare a far parte di FTMO?
 Perché c'è un costo iniziale?
 Chi è un FTMO Trader e come posso diventarlo?

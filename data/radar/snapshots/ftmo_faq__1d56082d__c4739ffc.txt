@@ -1,6 +1,7 @@
 ¿Es FTMO una empresa seria? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -369,6 +372,7 @@ Habiendo operado con éxito desde 2015 , hemos prestado nuestros servicios a mil
 Sabemos que la reputación es el aspecto más valioso de este negocio. La mejor manera de evaluar si una empresa es legítima es revisar las opiniones independientes de sus clientes. Puede realizar su propia debida diligencia consultando las reseñas sobre FTMO en Trustpilot . Muchos clientes también comparten sus experiencias en YouTube o directamente con nosotros en la sección de Testimonios . También le invitamos a unirse a nuestra comunidad en Discord .
 Dejamos que nuestros clientes hablen por nosotros.
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

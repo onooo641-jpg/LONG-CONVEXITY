@@ -1,6 +1,7 @@
 ¿Qué instrumentos puedo operar y qué estrategias puedo utilizar? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -371,6 +374,7 @@ Si tiene la intención de utilizar robots de trading (Expert Advisors – EAs), 
 Tenga en cuenta que los servidores de la plataforma tienen una limitación de 200 órdenes a la vez y un máximo de 2000 posiciones por día , así como la aceptación limitada de mensajes del servidor (órdenes y modificaciones de órdenes, tales como actualizaciones de TP/SL y actualizaciones de órdenes límite). Si su EA causa hiperactividad en el servidor de la plataforma, es posible que le alertemos y le pidamos que ajuste la lógica del EA o los parámetros de su estrategia.
 Por favor, tenga cuidado con las prácticas que no tienen nada en común con el trading serio. Si identificamos dicha práctica, nos reservamos el derecho de tomar las medidas necesarias para mitigar el riesgo. Esto puede variar desde eliminar las posiciones en conflicto, reequilibrar la cuenta o cancelar la cuenta por completo y cesar nuestra cooperación en su totalidad. Puede consultar la página de Prácticas de Trading Prohibidas para obtener más información sobre lo que constituye una Práctica de Trading Prohibida. Utilice nuestros servicios con intenciones legítimas y muéstrenos su ventaja en los mercados y una consistencia de la que pueda estar orgulloso.
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

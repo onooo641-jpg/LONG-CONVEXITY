@@ -24,11 +24,11 @@ Alisa Ambrukova
 ·
 December 1, 2026
 ·
-Updated December 7, 2026
+Updated December 15, 2026
 ·
-6 min read
+7 min read
 Last verified: December 2026
-TL;DR: Earn2Trade Access is a futures funding evaluation with a one-time payment for 60 calendar days (no monthly subscription), no daily loss limit during evaluation or LiveSim®, a 40% consistency rule, system-enforced contract limits, a $0 activation fee , and a 90% profit share on LiveSim® across $25k–$150k* accounts.
+TL;DR: Earn2Trade Access is a 60-calendar-day futures funding evaluation with a single one-time payment ($109–$369 regular, no monthly subscription), no daily loss limit during evaluation or LiveSim®, a 40% or less consistency rule, system-enforced contract limits, a $0 activation fee , and a 90% profit share on LiveSim® across $25K–$150K* accounts.
 One payment. Simpler trading rules. No activation fee.
 We’re expanding our range of futures trader evaluation programs with the launch of Access – a new pathway to funding for traders who want simpler rules and more flexibility in their trading. With a single payment, you get 60 days to pass your evaluation with no daily loss limit and no monthly subscription.
 Access brings a different funding model to Earn2Trade, alongside the Trader Career Path® and The Gauntlet Mini™.
@@ -38,6 +38,7 @@ Two Ways to Get Funded, No Activation Fee
 How Do Withdrawals Work With Access? Let’s Look at an Example
 Three Programs. More Ways to Get Funded.
 Frequently Asked Questions About Earn2Trade Access Does Earn2Trade Access have a daily loss limit or activation fee?
+How much does Earn2Trade Access cost, and how do resets work?
 How long do I have to pass the Access evaluation?
 What account sizes and contract limits are available on Access?
 How do LiveSim® withdrawals and the 90% profit split work on Access?
@@ -53,18 +54,18 @@ Automatically enforced trading hours – positions are closed at the trading cut
 How Does the Access Evaluation Work?
 Choose from four account sizes: $25,000*, $50,000*, $100,000*, and $150,000*.
 A single payment gives you 60 calendar days to reach your profit target while following the evaluation’s trading rules.
-Account size Profit target EOD drawdown Drawdown stops trailing at Contract limit
-$25,000* $1,500 $1,000 $25,000* 2 minis or 20 micros
-$50,000* $3,000 $2,000 $50,000* 4 minis or 40 micros
-$100,000* $6,000 $3,000 $100,000* 8 minis or 80 micros
-$150,000* $9,000 $4,500 $150,000* 12 minis or 120 micros
+Account size Regular price (60 days) Regular reset price Profit target EOD drawdown Drawdown stops trailing at Contract limit
+$25,000* $109 $104 $1,500 $1,000 $25,000* 2 minis or 20 micros
+$50,000* $165 $160 $3,000 $2,000 $50,000* 4 minis or 40 micros
+$100,000* $265 $260 $6,000 $3,000 $100,000* 8 minis or 80 micros
+$150,000* $369 $364 $9,000 $4,500 $150,000* 12 minis or 120 micros
 Contract limits are enforced at the system level, so you cannot fail the evaluation by exceeding them.
-In addition to reaching your profit target, you must meet the 40% consistency rule: your best trading day’s profit must account for no more than 40% of your total profit. If you exceed this threshold, you can continue trading within your evaluation period until the requirement is met.
+In addition to reaching your profit target, you must meet the 40% consistency rule: your best single trading day must be 40% or less of your total profit to pass. If one day exceeds 40%, you do not fail—simply continue trading within your 60-day evaluation period until the requirement is met.
 There is no separate minimum trading day requirement, but the 40% consistency rule means you need at least three profitable trading days to pass the evaluation.
 You must also place at least one trade every 7 calendar days to keep your account active.
 News trading is allowed, and all positions are automatically closed at the applicable trading cutoff.
-Need a fresh start? You can reset your evaluation for an additional fee, restore your starting balance, and begin a new 60-day evaluation period.
-Throughout your evaluation, you get free access to our Beginner Crash Course and one of eight free trading platforms, which you select at checkout.
+Need a fresh start? You can reset your evaluation to restore your starting balance and start a fresh 60-day evaluation period. Your Access reset price is locked at checkout as your initial amount paid minus $5 ($104–$364 at regular pricing), so any initial checkout discount carries over automatically (separate reset coupon codes do not apply).
+Throughout your evaluation, you get free access to our Beginner Crash Course, Level 1 CME Group market data (CME, CBOT, NYMEX, COMEX for non-professionals), and 8 free trading platforms across 4 data feeds (selected at checkout; your data feed cannot be switched after purchase): Rithmic (R|Trader Pro, Quantower, Finamark, Journalytix + 20+ compatible platforms), NinjaTrader®/Tradovate (NinjaTrader®, Tradovate, TradingView via add-on), dxFeed (DeepCharts, Quantower, ATAS), and BlackArrow (BlackArrow One).
 Two Ways to Get Funded, No Activation Fee
 Once you pass your Access evaluation, you may choose between a LiveSim® and a Live funded trading account through one of our funding partners.
 With a LiveSim® funded trading account , you trade simulated capital but can withdraw a share of your simulated profits in real money.
@@ -108,8 +109,10 @@ Choose Your Best Fit
 Frequently Asked Questions About Earn2Trade Access
 Does Earn2Trade Access have a daily loss limit or activation fee?
 No. Earn2Trade Access has no separate daily loss limit during either the evaluation or LiveSim® funded stage (only EOD drawdown applies), and there is a $0 activation fee and no monthly subscription.
+How much does Earn2Trade Access cost, and how do resets work?
+Regular one-time pricing for 60 calendar days is $109 ($25K), $165 ($50K), $265 ($100K), and $369 ($150K) with no recurring monthly billing. Every reset restores your starting balance, starts a fresh 60-day period, and is locked at checkout at your initial price paid minus $5 ($104–$364 regular).
 How long do I have to pass the Access evaluation?
-A single one-time payment gives you 60 calendar days to reach your profit target while meeting the 40% consistency rule (at least three profitable days in practice) and placing at least one trade every 7 calendar days.
+A single one-time payment gives you 60 calendar days to reach your profit target while keeping your best day at 40% or less of total profit to pass and placing at least one trade per trading week.
 What account sizes and contract limits are available on Access?
 Access is available in four account sizes: $25,000* (2 minis / 20 micros), $50,000* (4 minis / 40 micros), $100,000* (8 minis / 80 micros), and $150,000* (12 minis / 120 micros), with all contract limits enforced at the system level.
 How do LiveSim® withdrawals and the 90% profit split work on Access?

@@ -6,7 +6,7 @@ All Collections
 Studio & Signature Plans
 Signature Plans - A Comprehensive Guide
 Signature Plans - A Comprehensive Guide
-Updated over 3 weeks ago
+Updated today
 Table of contents
 Signature plans are MyFundedFutures' line of distinct plan structures.
 Each Signature plan has its own evaluation and payout rules.
@@ -217,7 +217,7 @@ When you move to Live, the Sim Funded account that triggered the move is closed.
 How to buy Signature
 Visit the Signature page .
 Choose one of the Signature plans and follow the checkout steps.
-Pay by card or crypto.
+Pay with your card.
 FAQ
 What is the difference between Signature 5k, 10k and 20k?
 Same plan shape at two sizes:

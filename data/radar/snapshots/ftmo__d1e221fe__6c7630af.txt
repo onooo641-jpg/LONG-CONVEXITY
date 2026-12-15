@@ -1,6 +1,7 @@
 How do I qualify for the Supreme Status? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -377,6 +380,7 @@ Merging two $200K regular FTMO Accounts into one $400K FTMO Account and passing 
 Merging a $200K regular FTMO Account with a $200K Prime FTMO Account . In this situation, you will lose the Prime Status and will have to qualify for the Prime Status again.
 Purchasing a $400K FTMO Challenge , which is available for traders with Prime Status, and passing all conditions required for the Prime Status .
 The conditions for merging FTMO Accounts are described in the FAQ “ Can I merge my accounts? “.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

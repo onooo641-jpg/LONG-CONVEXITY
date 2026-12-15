@@ -17,13 +17,13 @@ Billing & accounts Paying for your account: methods, card rules and refunds How 
 Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules
 Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs
 CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live
-Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules
+Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules The Gauntlet account rules
 Affiliates & competitions Affiliate program Monthly trading competition
 Home
 › FAQ
 › Payouts
 › How payouts work
-Applies to: CFD and Futures Updated 5 Dec 2026 · 5 min read
+Applies to: CFD and Futures Updated 15 Dec 2026 · 5 min read
 How payouts work
 Short answer
 Once your account meets its plan's payout requirements, request a payout from the Payouts tab in your dashboard. You can be paid by crypto (up to $1,000 per request) or Rise (no maximum). A 3% processing fee applies to every payout.
@@ -49,7 +49,7 @@ Futures minimums (crypto or Rise): Zero, Elite, Reserve, Direct and Instant Rese
 Any payout above $1,000 must be requested through Rise. Instant Starter payouts are crypto only.
 Crypto options: USDC (Ethereum), USDT (Tron), BTC, ETH and LTC.
 Processing and fees
-Eligible payout requests are processed within 24 business hours. Payouts aren't processed at weekends or on holidays.
+Eligible payout requests are processed within 24 business hours. Payouts are processed between 9 AM and 5 PM Dubai time (GMT+4), Monday to Friday. Time outside these hours, weekends and holidays don't count towards the processing time.
 Every payout has a 3% processing fee , so the amount you receive may be slightly lower than the figure on your payout certificate.
 All payouts are subject to compliance, account rules and risk review.
 CFD payouts
@@ -261,6 +261,6 @@ Privacy
 Refund
 Cookie settings
 ©2026 All Rights Reserved - Blue Guardian
-Blue Guardian Futures on PropFirm Compare We value your privacy
+We value your privacy
 We use cookies to run the site, analyse traffic, and support our marketing. You can accept all, reject non-essential cookies, or choose which categories to allow.
 Manage preferences Reject all Accept all

@@ -58,7 +58,7 @@ Trusted platform to compare prop trading firms using verified data and insights,
 Transparency Statement
 Leadership update
 Prop Firm Match appoints Kathy Lien as CEO
-Read the transparency statement
+Read the statement Read the transparency statement
 Best Forex Prop Firm Match Offers
 Welcome Bonus 200
 Th
@@ -143,7 +143,7 @@ The Trading Pit
 35% OFF MATCH Copied
 BE
 BEM Funding
-4.8
+4.7
 40% OFF MATCH Copied
 La
 Lark Funding
@@ -201,8 +201,8 @@ Actions
 1
 Th
 The5ers
-101,556 likes
-4.7 1,483 reviews
+101,616 likes
+4.7 1,489 reviews
 GB United Kingdom
 10+ years
 FX, Indices, Metals, Energy, Crypto, Stocks FX, Indices, Metals, Energy + 2
@@ -211,8 +211,8 @@ $1.33M
 2
 Aq
 AquaFunded
-17,859 likes
-4.4 352 reviews
+17,895 likes
+4.4 351 reviews
 AE Dubai (UAE)
 3 years
 FX, Indices, Metals, Crypto, Other Commodities FX, Indices, Metals, Crypto + 1
@@ -221,8 +221,8 @@ $400K
 3
 E8
 E8 Markets
-39,881 likes
-4.8 506 reviews
+39,918 likes
+4.8 511 reviews
 US United States
 5 years
 FX, Indices, Metals, Energy, Crypto FX, Indices, Metals, Energy + 1
@@ -232,7 +232,7 @@ $1.1M
 4
 Ma
 Maven
-49,229 likes
+49,247 likes
 4.2 813 reviews
 AE Dubai (UAE)
 4 years
@@ -242,7 +242,7 @@ $200K
 5
 FT
 FTMO
-44,717 likes
+44,737 likes
 4.5 221 reviews
 CZ Czechia
 10+ years
@@ -252,7 +252,7 @@ $400K
 6
 Tr
 Tradeify FX
-334 likes
+337 likes
 < 20 reviews
 LC Saint Lucia
 New to Forex Tradeify brand · 2 years
@@ -262,7 +262,7 @@ $300K
 7
 To
 Top One Trader
-30,583 likes
+30,588 likes
 4.4 249 reviews
 US United States
 3 years
@@ -272,7 +272,7 @@ $600K
 8
 Cr
 Crypto Fund Trader
-40,979 likes
+41,039 likes
 4.1 115 reviews
 CH Switzerland
 4 years
@@ -283,7 +283,7 @@ $300K
 9
 Bl
 Blueberry Funded
-26,325 likes
+26,331 likes
 4.1 637 reviews
 VU Vanuatu
 2 years
@@ -304,7 +304,7 @@ $605K
 11
 WS
 WSFunded
-374 likes
+375 likes
 3.9 64 reviews
 AE Dubai (UAE)
 2 years
@@ -314,7 +314,7 @@ $400K
 12
 Mo
 Moneta Funded
-1,634 likes
+1,636 likes
 4.8 152 reviews
 AE Dubai (UAE)
 1 year in Forex Moneta Markets brand · 7 years
@@ -336,7 +336,7 @@ $2M
 In
 Instant Funding
 9,264 likes
-4.0 374 reviews
+4.0 375 reviews
 GB United Kingdom
 4 years
 FX, Indices, Metals, Energy, Crypto, Other Commodities FX, Indices, Metals, Energy + 2
@@ -365,7 +365,7 @@ $2.2M
 17
 Au
 Audacity Capital
-7,002 likes
+7,005 likes
 4.1 120 reviews
 GB United Kingdom
 10+ years
@@ -375,7 +375,7 @@ $400K
 18
 Th
 ThinkCapital
-2,822 likes
+2,823 likes
 4.0 64 reviews
 US United States
 2 years in Forex ThinkMarkets brand · 10+ years
@@ -385,7 +385,7 @@ $600K
 19
 Or
 Orion Funded
-416 likes
+417 likes
 < 20 reviews
 AE Dubai (UAE)
 3 years
@@ -395,7 +395,7 @@ $400K
 20
 Fu
 Funded Trading Plus
-3,178 likes
+3,179 likes
 4.4 82 reviews
 GB United Kingdom
 5 years
@@ -405,7 +405,7 @@ $2.5M
 21
 Ci
 City Traders Imperium
-2,459 likes
+2,460 likes
 4.3 57 reviews
 AE Dubai (UAE)
 8 years
@@ -416,7 +416,7 @@ $720K
 Th
 The Trading Pit
 1,668 likes
-4.0 49 reviews
+4.0 50 reviews
 LI Liechtenstein
 4 years
 FX, Indices, Metals, Energy, Crypto, Stocks, Other Commodities FX, Indices, Metals, Energy + 3
@@ -425,8 +425,8 @@ $400K
 23
 BE
 BEM Funding
-2,131 likes
-4.8 42 reviews
+2,148 likes
+4.7 43 reviews
 AE Dubai (UAE)
 2 years
 FX, Indices, Metals, Energy FX, Indices, Metals, Energy
@@ -436,7 +436,7 @@ $200K
 La
 Lark Funding
 4,480 likes
-4.5 96 reviews
+4.5 97 reviews
 CA Canada
 4 years
 FX, Indices, Metals, Energy, Crypto, Stocks FX, Indices, Metals, Energy + 2
@@ -445,7 +445,7 @@ $200K
 25
 Ho
 Hola Prime
-3,237 likes
+3,239 likes
 4.4 217 reviews
 HK Hong Kong
 2 years
@@ -455,7 +455,7 @@ $400K
 26
 RZ
 RZR Funded
-2,073 likes
+2,075 likes
 4.1 60 reviews
 MU Mauritius
 3 years
@@ -484,10 +484,9 @@ $1M
 View All Firms
 PFM TV Watch live. Stay ahead
 Live trading, partner reviews, founder interviews, and practical trading education.
-LIVE
-LIVE Futures Trading | New York Session | PFM TV | 14/12/2026
-Live now • Dec 14, 2026
-Watch Live
+The5ers Prop Firm Review (2027) | Rules and Challenge Explained
+1.4K views • 13 days ago
+Watch Latest Video
 Partner Reviews
 FTMO Futures Challenge Explained (2026) | FTMO Futures Challenge Review
 Partner review • 2026
@@ -543,7 +542,7 @@ Explore Partner Reviews
 Latest videos and updates
 All Interviews Educational Articles
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-12 days ago
+13 days ago
 The Best Crypto Prop Firm in 2026! | BrightFunded vs Breakout vs Crypto Fund Trader
 Prop Firm Education
 The Best Forex Prop Firm According to 10,000+ Real Trader Reviews
@@ -551,7 +550,7 @@ Prop Firm Education
 Explore all videos
 All Interviews Educational Articles
 The5ers Prop Firm Review (2027) | Rules and Challenge Explained
-12 days ago
+13 days ago
 The Best Crypto Prop Firm in 2026! | BrightFunded vs Breakout vs Crypto Fund Trader
 Prop Firm Education
 The Best Forex Prop Firm According to 10,000+ Real Trader Reviews
@@ -608,7 +607,7 @@ James Sixsmith • Take Profit Trader
 Guest interview
 Watch & Learn
 Updated Dec 2, 2026
-84.5K Subscribers
+84.6K Subscribers
 1K Videos
 Trading Insights
 Live trading, interviews, and prop firm updates

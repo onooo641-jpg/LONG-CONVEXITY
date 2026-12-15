@@ -3,9 +3,10 @@ CFD
 Holiday Offer
 30% Off + 15% Evaluation Profit Reward
 Code: BRIGHTMAS
-CFD
-New
+CFDs
 Futures
+Perps
+New
 Trading
 Payouts
 FAQ
@@ -15,6 +16,7 @@ Log In
 Get Funded
 CFDs
 Futures
+Perps
 CFD
 Holiday Offer
 30% Off + 15% Evaluation Profit Reward
@@ -24,6 +26,7 @@ Get Funded
 Get Funded
 CFDs
 Futures
+Perps
 Holiday Offer
 Code: BRIGHTMAS
 30% Off + 15% Evaluation Profit Reward
@@ -168,6 +171,8 @@ Futures
 Futures Overview
 BrightPlus
 BrightCore
+Perps
+Perps Overview
 Trading
 How It Works
 FAQ
@@ -218,6 +223,8 @@ Futures
 Futures Overview
 BrightPlus
 BrightCore
+Perps
+Perps Overview
 Trading
 How It Works
 FAQ
@@ -268,6 +275,8 @@ Futures
 Futures Overview
 BrightPlus
 BrightCore
+Perps
+Perps Overview
 Trading
 How It Works
 FAQ

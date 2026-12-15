@@ -1,6 +1,7 @@
 Can I hold positions overnight or over the weekend? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -370,6 +373,7 @@ any Swing type accounts
 any accounts in the FTMO Challenge or Verification
 With these accounts, you can hold your trades freely over any longer market closure (e.g. the weekend), provided that the Forbidden Trading Practices are avoided.
 Trading hours depend on the specific instrument and may vary due to market conditions, holidays, or other events. Current trading hours are always available directly in the trading platform and on the Symbols page and Trading Updates page.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 Zaplatil jsem objednávku, kdy dostanu účet? | FTMO.com
-Speciální nabídka:
-20% sleva na $100K 1-Step Challenge
+FTMO Doporučte a ušetřete:
+Darujte 20 %. Získejte 20 %.
+Zjistěte více
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -333,6 +333,8 @@ Jak se přihlásím do MT5?
 Jak se přihlásím do cTraderu?
 Jak se přihlásím do TradingView?
 Aplikace & další služby
+Jak funguje program FTMO Refer & Save?
+Kdo se může zúčastnit programu FTMO Refer & Save?
 Kromě obchodních účtů nabízíte nějaké jiné užitečné služby?
 Nabízíte Free Trial?
 A co psychologie? Nabízíte pomoc i zde?
@@ -369,6 +371,7 @@ Objednávku začínáme zpracovávat hned, jakmile obdržíme platbu. Ve větši
 Jakmile je váš obchodní účet vytvořený, dostanete e-mail s oznámením, že je připravený. Přihlašovací údaje k obchodní platformě najdete ve své Klientské sekci. Zkontrolujte si svou schránku včetně složek se spamem .
 Přihlašovací údaje si dobře chraňte a nedávejte k nim přístup nikomu dalšímu . FTMO nenese odpovědnost za případy, kdy k vašemu účtu získá přístup třetí strana.
 Často vyhledávané
+Jak funguje program FTMO Refer & Save?
 Proč bych se měl připojit k FTMO?
 Proč vybíráte poplatek?
 Kdo je FTMO Trader a jak se jím stanu?

@@ -1,6 +1,7 @@
 ¿Dónde está su oficina? ¿Cómo puedo contactar con ustedes? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -374,6 +377,7 @@ WhatsApp
 llamando directamente a nuestro número de teléfono
 Los datos de contacto específicos se muestran en la sección de Contacto .
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

@@ -1,6 +1,7 @@
 Why should I join FTMO? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -377,6 +380,7 @@ To receive a Reward from the FTMO Challenge product, you must first reach the FT
 Our three products, 1-Step FTMO Challenge, 2-Step FTMO Challenge and FTMO Instant Account, let you choose the conditions that fit your trading style. For the 2-Step FTMO Challenge , we will refund you the initial purchase fee once you request your first Reward withdrawal, using the same payment method you used.
 Having experience with trading ourselves, we understand that to be a great trader, you need more than just enough capital to trade with. It is in our interest to provide our clients with conditions under which they can perform at their best. Our clients will receive wide access to our innovative Trading Applications, which can enhance their trading edge, and they will also receive detailed feedback from our company. FTMO Traders and clients with an FTMO Instant Account who have placed their first trade may also periodically consult with our Trading Psychology Coach   free of charge .
 Last but not least, there is the trading discipline that we emphasise. You cannot be all loosey-goosey with the FTMO accounts. Our rules are designed to teach you professional risk management habits and ultimately make you a better trader.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

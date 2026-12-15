@@ -1,6 +1,7 @@
 ¿Cuáles son las reglas promocionales clave que debo seguir? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -331,6 +332,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -372,6 +375,7 @@ Sin afirmaciones falsas sobre los productos de FTMO o sobre descuentos: la publi
 Uso de sus recompensas
 Cuando reciba un producto FTMO gratuito como recompensa, puede utilizarlo usted mismo o regalarlo a sus amigos o seguidores. Desde el momento en que reciba la recompensa, cualquier plan para utilizarla como sorteo, por ejemplo un concurso, rifa o promoción, debe ser revisado y aprobado primero por el Affiliate Manager.
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

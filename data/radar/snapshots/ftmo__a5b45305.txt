@@ -1,6 +1,7 @@
 How to start? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -375,6 +378,7 @@ Accounts are paid for with a one-time fee ; no further fees are charged.
 Available trading platforms are MetaTrader 4, MetaTrader 5, cTrader or TradingView.
 Important note
 Please note that it is not possible to obtain an FTMO Account based on any external trading track record . To qualify for a Reward, you must successfully meet the Trading Objectives and applicable eligibility requirements of the selected account.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

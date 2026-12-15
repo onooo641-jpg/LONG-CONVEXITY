@@ -1,0 +1,60 @@
+Nitro drawdown: End of Day, then intraday | FuturesElite
+Menu
+CFDs Perps Futures
+Pricing
+Challenges
+Instant Account Evaluation Account
+Affiliates
+Community Cards Become an Affiliate
+Elite Packs
+Skills & Quests
+Company
+About Us Contact FAQs
+Start Challenge
+Start Challenge
+Login
+Login Start Challenge
+Start Challenge
+FAQ
+Nitro
+Nitro drawdown: End of Day, then intraday
+Why the drawdown changes when you're funded.
+Updated October 13, 2026
+Intraday trailing
+Equity
+Max Loss Limit (floor)
+Example: 50K Nitro Sim Funded, $2,000 Max Loss Limit. The floor follows your equity high in real time, open profit included, and locks at $50,100. Evaluation: End of Day trailing
+Your Max Loss Limit moves only after each session close, based on your end-of-day balance. It never moves intraday and never moves down. A dip below it during the day is fine as long as you recover by the close; open positions count in the closing check.
+Sim Funded: intraday trailing
+Your Max Loss Limit trails your equity high in real time, not just at the close. A spike in open profit lifts the floor immediately, even if you give it back. Any moment below the floor is a breach.
+Once the floor reaches $100 above your starting balance ($25,100, $50,100, $100,100 or $150,100) it stops trailing and stays there.
+Live
+Live accounts go back to End of Day trailing, which stops at the starting balance.
+Previous Nitro rules at a glance Next Nitro Programme Payments Still have a question? Our support team replies by live chat and at support@futureselite.com.
+Contact support
+Contact support
+Nitro
+Nitro rules at a glance
+Nitro drawdown: End of Day, then intraday
+Nitro Programme Payments
+Maximum Daily Profit and the move to Live
+← All sections
+Disclaimer:
+The content on this website is intended solely for educational purposes. It does not provide any specific investment recommendations, business advice, investment opportunity analysis, or general recommendations regarding financial activities.
+The services offered are aimed at assessing professional skills. The results of these services are directly related to each individual's professional skill level and their capacity to follow the program guidelines and objectives detailed for each service. We encourage clients to conduct a comprehensive review of the program requirements before enrolling in any services.Disclosure on Hypothetical Performance:The accounts used for our services are demo accounts intended for practice purposes only. Hypothetical performance results do not reflect actual trading and come with inherent limitations. We do not promise any profits, and actual results can differ significantly from hypothetical outcomes. These practice tools are subject to the benefits of hindsight and do not account for financial risk or other real-world factors that can impact actual results.Please be aware that we do not offer specific investment advice, business consulting, analysis of investment opportunities, or any general recommendations. Activities in financial markets carry a high level of risk, and we advise against risking more than you can afford to lose.This website, FuturesElite.com, is owned and operated by Quantum SRL, Corso G. Matteotti 61, Latina 04100, 03095010595.
+Read More Read Less Subscribe to get updates
+Receive exclusive 10% discount code
+Leave this field empty
+Thank you! Your submission has been received!
+Oops! Something went wrong while submitting the form.
+Main Pages
+Pricing About Us FAQ Contact Tournaments Skills & Quests Become an Affiliate Affiliate Communities
+Policy
+Privacy Policy Terms and Conditions
+Subscribe to get updates
+Receive exclusive 10% discount code
+Leave this field empty
+Thank you! Your submission has been received!
+Oops! Something went wrong while submitting the form.
+© Copyright 2026 FuturesElite . All rights reserved.
+Recent Payouts Vivian Tony  $6,570 USA • Citronella  $8,120 USA • Cooper  $7,490 USA • Alex C  $9,580 Canada • Brian  $24,000 USA • Nesa  $1,425 Serbia • Benjamin R  $2,586 USA • Marchin  $1,221 Germany • Vaslile M  $3,540 Brazil • James F  $8,080 UK • Bjorn  $2,550 Sweden • Georgy M  $2,600 USA • Vivian Tony  $6,570 USA • Citronella  $8,120 USA • Cooper  $7,490 USA • Alex C  $9,580 Canada • Brian  $24,000 USA • Nesa  $1,425 Serbia • Benjamin R  $2,586 USA • Marchin  $1,221 Germany • Vaslile M  $3,540 Brazil • James F  $8,080 UK • Bjorn  $2,550 Sweden • Georgy M  $2,600 USA •

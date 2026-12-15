@@ -1,6 +1,7 @@
 Terms & Policies | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -266,12 +267,12 @@ Log In
 Terms & Policies
 All terms and policies in one place
 Categories
-All categories • 9
-CFDs • 3
+All categories • 10
+CFDs • 4
 Futures • 3
 General • 3
-All categories • 9
-CFDs • 3
+All categories • 10
+CFDs • 4
 Futures • 3
 General • 3
 All categories
@@ -280,6 +281,8 @@ CFDs
 CFDs Trading Objectives
 CFDs
 CFDs Forbidden Trading Practices
+CFDs
+CFDs Referral Program
 CFDs
 Futures Terms and Conditions
 Futures
@@ -299,6 +302,8 @@ CFDs
 CFDs Trading Objectives
 CFDs
 CFDs Forbidden Trading Practices
+CFDs
+CFDs Referral Program
 CFDs
 Futures
 Futures Terms and Conditions

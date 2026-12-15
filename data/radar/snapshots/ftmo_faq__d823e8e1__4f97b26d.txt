@@ -1,6 +1,7 @@
 Warum sollte ich FTMO beitreten? | FTMO.com
-20% Rabatt-Special
-auf die $100K 1-Step Challenge
+FTMO Empfehlen & Sparen:
+20 % schenken. 20 % erhalten.
+Mehr erfahren
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -333,6 +333,8 @@ Wie melde ich mich bei MT5 an?
 Wie melde ich mich bei cTrader an?
 Wie melde ich mich bei TradingView an?
 Apps & andere Dienstleistungen
+Wie funktioniert das FTMO Refer & Save-Programm?
+Wer kann am FTMO Refer & Save-Programm teilnehmen?
 Abgesehen von einem FTMO Account, bieten Sie noch weiteren Mehrwert für Trader?
 Bieten Sie ein Free Trial an?
 Wie sieht es mit der Handelspsychologie aus? Können Sie hier helfen?
@@ -379,6 +381,7 @@ Mit unseren drei Produkten, 1-Step FTMO Challenge, 2-Step FTMO Challenge und FTM
 Da wir selbst Erfahrung im Trading haben, wissen wir: Um ein großartiger Trader zu sein, brauchen Sie mehr als nur genug Kapital zum Handeln. Es liegt in unserem Interesse, unseren Kunden Bedingungen zu bieten, unter denen sie ihre beste Leistung abrufen können. Unsere Kunden erhalten umfassenden Zugang zu unseren innovativen Trading-Anwendungen, die ihren Trading-Edge stärken können, sowie detailliertes Feedback von unserem Unternehmen. FTMO Trader sowie Kunden mit einem FTMO Instant Account, die ihren ersten Trade platziert haben, können sich außerdem regelmäßig kostenlos mit unserem Coach für Trading-Psychologie beraten.
 Nicht zuletzt legen wir großen Wert auf Handelsdisziplin. Auf den FTMO Konten können Sie nicht einfach nachlässig vorgehen. Unsere Regeln sollen Ihnen professionelle Gewohnheiten im Risikomanagement vermitteln und Sie letztlich zu einem besseren Trader machen.
 Beliebte Suchanfragen
+Wie funktioniert das FTMO Refer & Save-Programm?
 Warum sollte ich FTMO beitreten?
 Warum gibt es eine Gebühr?
 Wer ist ein FTMO Trader und wie werde ich einer?

@@ -1,6 +1,7 @@
 How about trading psychology? Any help here? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -368,6 +371,7 @@ Certainly. We know very well that psychology can be a major obstacle for many tr
 Holders of the FTMO Instant Account can use the Trading Psychology Coach services at intervals of a minimum of 30 days . Eligibility for Trading Psychology Coaching begins once the account is activated by placing the first trade.
 Holders of the FTMO Account initiated from the 1-Step or 2-Step FTMO Challenge products can use the Trading Psychology Coach services at intervals of a minimum of 14 days .
 Review our Trading Psychology page for more information.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 How many accounts can I have? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,9 +370,12 @@ How many accounts can I have?
 Maximum Allocation
 FTMO applies limits on the maximum capital allocation as part of our risk management and diversification measures. Circumventing these limits through different registrations is strictly prohibited. If identical or substantially similar trading is detected across multiple FTMO accounts, including trades copied from or based on the same third-party source (such as signal groups or copy-trading services), and the total fictitious capital exceeds the following limits, FTMO reserves the right to suspend the affected accounts.
 At any given time, the total capital allocation across all accounts and products is limited to $400,000 per trader or strategy (prior to any scaling). This Maximum Allocation increases if the Premium Programme benefit is applied.
-For other base currencies, the equivalents of the $400,000 limit are: €320,000, £280,000, CAD 480,000, AUD 520,000, CHF 320,000, or CZK 8,000,000.
+Accounts in base currencies other than USD count towards the Maximum Allocation as USD accounts of the same size tier. For example:
+the €80,000 FTMO Account (2-Step) counts towards the Maximum Allocation as $100,000 FTMO Account
+the €10,000 FTMO Account (2-Step) counts towards the Maximum Allocation as $10,000 FTMO Account
 Other Limits
 The number of active FTMO Instant Account products is limited to one per trader .
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

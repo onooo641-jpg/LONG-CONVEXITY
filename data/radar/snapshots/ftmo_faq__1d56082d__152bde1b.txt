@@ -1,0 +1,481 @@
+¿Cómo funciona el programa FTMO Refer & Save? | FTMO.com
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
+{
+document.body.classList.toggle('no-scroll', value);
+});
+// Set scroll to true when we are scrolled 5.2% of viewport height on mobile or 6% on desktop.
+// Scroll variable is used to change navbar background from transparent to solid when scrolling.
+const checkScroll = () => {
+const isMobile = window.innerWidth threshold;
+};
+checkScroll();
+window.addEventListener('scroll', checkScroll);
+}
+}"
+@keydown.escape.prevent.stop="
+if (menuOpen || activeItem) {
+activeItem = null;
+menuOpen = false;
+}
+"
+>
+{ document.getElementById('first-mega-item-cfd')?.focus() })"
+@blur="hoveredItem = null"
+:class="{ 'bg-background-hover':
+hoveredItem === 'cfd' ||
+activeItem === 'cfd',
+'text-content-primary':
+hoveredItem === 'cfd' ||
+activeItem === 'cfd' ||
+hoveredItem === null && !menuOpen,
+'text-gray-400':
+(hoveredItem !== null && hoveredItem !== 'cfd' && (activeItem === 'cfd' ? false : true)) ||
+(menuOpen && hoveredItem === null && (activeItem === 'cfd' ? false : true))
+}"
+class="flex items-center gap-1.5 py-3 px-2 xl:px-3 transition-colors duration-200 rounded-lg focus:outline-none">
+CFD
+{ document.getElementById('first-mega-item-futures')?.focus() })"
+@blur="hoveredItem = null"
+:class="{ 'bg-background-hover':
+hoveredItem === 'futures' ||
+activeItem === 'futures',
+'text-content-primary':
+hoveredItem === 'futures' ||
+activeItem === 'futures' ||
+hoveredItem === null && !menuOpen,
+'text-gray-400':
+(hoveredItem !== null && hoveredItem !== 'futures' && (activeItem === 'futures' ? false : true)) ||
+(menuOpen && hoveredItem === null && (activeItem === 'futures' ? false : true))
+}"
+class="flex items-center gap-1.5 py-3 px-2 xl:px-3 transition-colors duration-200 rounded-lg focus:outline-none">
+New
+Futures
+{ document.getElementById('first-mega-item-trading')?.focus() })"
+@blur="hoveredItem = null"
+:class="{ 'bg-background-hover':
+hoveredItem === 'trading' ||
+activeItem === 'trading',
+'text-content-primary':
+hoveredItem === 'trading' ||
+activeItem === 'trading' ||
+hoveredItem === null && !menuOpen,
+'text-gray-400':
+(hoveredItem !== null && hoveredItem !== 'trading' && (activeItem === 'trading' ? false : true)) ||
+(menuOpen && hoveredItem === null && (activeItem === 'trading' ? false : true))
+}"
+class="flex items-center gap-1.5 py-3 px-2 xl:px-3 transition-colors duration-200 rounded-lg focus:outline-none">
+Trading
+{ document.getElementById('first-mega-item-acerca-de')?.focus() })"
+@blur="hoveredItem = null"
+:class="{ 'bg-background-hover':
+hoveredItem === 'acerca-de' ||
+activeItem === 'acerca-de',
+'text-content-primary':
+hoveredItem === 'acerca-de' ||
+activeItem === 'acerca-de' ||
+hoveredItem === null && !menuOpen,
+'text-gray-400':
+(hoveredItem !== null && hoveredItem !== 'acerca-de' && (activeItem === 'acerca-de' ? false : true)) ||
+(menuOpen && hoveredItem === null && (activeItem === 'acerca-de' ? false : true))
+}"
+class="flex items-center gap-1.5 py-3 px-2 xl:px-3 transition-colors duration-200 rounded-lg focus:outline-none">
+Acerca de
+= 1024) && activeItem === 'cfd'"
+@mouseleave="activeItem = null; menuOpen = false;"
+@keydown.escape.window="
+if (activeItem || menuOpen) {
+activeItem = null;
+menuOpen = false;
+document.getElementById('mega-menu-button-cfd')?.focus();
+}
+"
+x-cloak x-transition:enter="transition ease-out duration-200"
+x-transition:enter-start="opacity-0 transform translate-y-10"
+x-transition:enter-end="opacity-100 transform translate-y-0"
+x-transition:leave="transition ease-in duration-200"
+x-transition:leave-start="opacity-0 transform translate-y-0"
+x-transition:leave-end="opacity-0 transform translate-y-10"
+>
+Empezar
+CFD Overview
+Su camino hacia FTMO
+Pricing
+Elija su FTMO Challenge
+How It Works
+Conviértase en FTMO Trader
+Tabla Comparativa
+2-Step, 1-Step e Instant lado a lado
+Free Trial
+Práctica ilimitada para su estrategia
+Objetivos de Trading
+Reglas clave para superar cada fase
+Logra Más
+Psicología de Trading
+Para una mentalidad más fuerte
+Premium Programme
+Únase a los mejores
+Scaling Plan
+Crezca hasta $2M
+Comenzar FTMO Challenge
+Empiece ahora
+= 1024) && activeItem === 'futures'"
+@mouseleave="activeItem = null; menuOpen = false;"
+@keydown.escape.window="
+if (activeItem || menuOpen) {
+activeItem = null;
+menuOpen = false;
+document.getElementById('mega-menu-button-futures')?.focus();
+}
+"
+x-cloak x-transition:enter="transition ease-out duration-200"
+x-transition:enter-start="opacity-0 transform translate-y-10"
+x-transition:enter-end="opacity-100 transform translate-y-0"
+x-transition:leave="transition ease-in duration-200"
+x-transition:leave-start="opacity-0 transform translate-y-0"
+x-transition:leave-end="opacity-0 transform translate-y-10"
+>
+English only
+Get Started
+Futures Overview
+Enter FTMO Futures
+Pricing
+Fees and account options
+How Futures Work
+Your path to FTMO Futures
+Trading Objectives
+Evaluation rules explained
+Comience su Evaluación
+Empiece ahora
+= 1024) && activeItem === 'trading'"
+@mouseleave="activeItem = null; menuOpen = false;"
+@keydown.escape.window="
+if (activeItem || menuOpen) {
+activeItem = null;
+menuOpen = false;
+document.getElementById('mega-menu-button-trading')?.focus();
+}
+"
+x-cloak x-transition:enter="transition ease-out duration-200"
+x-transition:enter-start="opacity-0 transform translate-y-10"
+x-transition:enter-end="opacity-100 transform translate-y-0"
+x-transition:leave="transition ease-in duration-200"
+x-transition:leave-start="opacity-0 transform translate-y-0"
+x-transition:leave-end="opacity-0 transform translate-y-10"
+>
+Fundamentos del Trading
+Calendario Económico
+Eventos importantes en tiempo real
+Actualizaciones de Trading
+Últimos cambios e información
+Símbolos Operables
+Lista de símbolos
+Plataformas de Trading
+Elija lo que mejor se adapte a usted
+Zona de Rendimiento
+Resumen de Herramientas
+Eleve su rendimiento de trading
+Leaderboard
+Ranking de los mejores FTMO Traders
+App Suite
+Descubra el App Suite de FX Blue
+Knowledge
+FAQ
+Respuestas a preguntas frecuentes
+Blog
+Noticias, consejos e historias de trading
+Academy
+Educación de trading gratuita
+= 1024) && activeItem === 'acerca-de'"
+@mouseleave="activeItem = null; menuOpen = false;"
+@keydown.escape.window="
+if (activeItem || menuOpen) {
+activeItem = null;
+menuOpen = false;
+document.getElementById('mega-menu-button-acerca-de')?.focus();
+}
+"
+x-cloak x-transition:enter="transition ease-out duration-200"
+x-transition:enter-start="opacity-0 transform translate-y-10"
+x-transition:enter-end="opacity-100 transform translate-y-0"
+x-transition:leave="transition ease-in duration-200"
+x-transition:leave-start="opacity-0 transform translate-y-0"
+x-transition:leave-end="opacity-0 transform translate-y-10"
+>
+Compañía
+Sobre Nosotros
+Conoce más sobre nuestra compañía
+FTMO Group
+Más información sobre FTMO Group
+Tienda
+Mercancía exclusiva de FTMO
+Conectar
+Contáctanos
+Soporte 24/7
+Para los medios
+Recursos de marca y activos para medios
+Careers
+Únase a nuestro equipo de profesionales
+ES
+Español
+Čeština
+English
+Italiano
+Deutsch
+Português
+Français
+Iniciar Sesión
+Empezar
+Empezar
+CFD
+Empezar
+CFD Overview
+Pricing
+How It Works
+Tabla Comparativa
+Free Trial
+Objetivos de Trading
+Logra Más
+Psicología de Trading
+Premium Programme
+Scaling Plan
+Futures
+New
+Get Started
+Futures Overview
+Pricing
+How Futures Work
+Trading Objectives
+Trading
+Fundamentos del Trading
+Calendario Económico
+Actualizaciones de Trading
+Símbolos Operables
+Plataformas de Trading
+Zona de Rendimiento
+Resumen de Herramientas
+Leaderboard
+App Suite
+Knowledge
+FAQ
+Blog
+Academy
+Acerca de
+Compañía
+Sobre Nosotros
+FTMO Group
+Tienda
+Conectar
+Contáctanos
+Para los medios
+Careers
+Search
+ES
+Español
+Čeština
+English
+Italiano
+Deutsch
+Português
+Français
+Empezar
+Iniciar Sesión
+CFDs
+Futures
+$refs.faqSearch?.focus())">
+Buscar Preguntas Frecuentes
+Nuevo en FTMO
+¿Qué es FTMO?
+¿Por qué debería unirme a FTMO?
+¿Quién puede unirse a FTMO?
+¿Es FTMO una empresa seria?
+¿Dónde está su oficina? ¿Cómo puedo contactar con ustedes?
+¿Cómo empezar?
+Pedidos y Facturación
+¿Qué tarifas cobran y son recurrentes?
+¿Qué métodos de pago están disponibles?
+He pagado mi orden, ¿cuándo recibiré la cuenta?
+¿Por qué hay una tarifa?
+¿Se reembolsa el costo de inscripción?
+Proceso de Evaluación
+¿En qué se diferencian las distintas cuentas que ofrece FTMO?
+¿Qué es el tipo de cuenta Swing y cómo funciona?
+He pasado con éxito, ¿qué debo hacer ahora?
+FTMO Account
+¿Quién es un FTMO Trader y cómo me convierto en uno?
+¿Cuánto tiempo lleva convertirse en un FTMO Trader?
+¿Qué es FTMO Identity y cuándo lo completo?
+¿Cuál es la relación legal entre un FTMO Trader y FTMO tras firmar los Términos y Condiciones de la FTMO Account?
+¿Cómo puedo retirar mi recompensa?
+Trading Objectives
+¿Qué son los Objetivos de Trading?
+¿Cómo funciona su regla de Consistencia?
+¿Cuál es la diferencia entre el Balance y el Equity?
+Reglas
+¿Puedo operar durante las noticias?
+¿Puedo operar durante el fin de semana?
+¿Puedo mantener posiciones abiertas durante la noche o el fin de semana?
+¿Puedo viajar o usar VPN/VPS?
+¿Puedo fusionar mis cuentas?
+¿Puedo modificar mi plataforma o tipo de cuenta?
+¿Cuántas cuentas puedo tener?
+¿Qué es el Discipline Score?
+¿Qué es ‘Operar de acuerdo al mercado real’?
+¿Qué instrumentos puedo operar y qué estrategias puedo utilizar?
+Plataformas
+¿Qué plataformas puedo utilizar para operar?
+¿Cómo funciona la infraestructura técnica de FTMO?
+¿Cuáles son las especificaciones de la cuenta?
+¿Cómo inicio sesión en MT4?
+¿Cómo inicio sesión en MT5?
+¿Cómo inicio sesión en cTrader?
+¿Cómo inicio sesión en TradingView?
+Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
+Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
+¿Ofrecen un Free Trial?
+¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
+¿Qué son los FTMO Points y cómo puedo utilizarlos?
+Premium Programme
+¿Cómo puedo obtener el Prime Status?
+¿Cuáles son las ventajas del Prime status?
+¿Cómo puedo obtener el Supreme status?
+¿Cuáles son las ventajas del Supreme status?
+Una vez que estoy en el Premium Programme, ¿lo mantengo permanentemente?
+¿Es compatible el Premium Programme con el Scaling Plan?
+¿Se requiere un tamaño de cuenta específico para solicitar el Prime status?
+¿Hay algo que me descalifique para unirme al Premium Programme?
+Programa de Afiliados
+¿Cómo funciona el Programa de Afiliados de FTMO?
+¿Cuál es el proceso de solicitud y aprobación?
+¿Existen restricciones de país para afiliados y clientes referidos?
+¿Cómo gano comisiones como afiliado?
+¿Cómo funciona el sistema de niveles de afiliados?
+¿Cómo funcionan las comisiones de FTMO Futures?
+¿Cuál es mi código de afiliado y cómo lo usan los traders?
+¿Cómo funciona la atribución para las recomendaciones de FTMO Futures?
+¿Los traders que recomendé antes del lanzamiento de FTMO Futures me generan comisiones de Futures?
+¿Cómo funciona el proceso de aprobación de la comisión?
+¿En qué moneda se calculan y pagan mis comisiones?
+¿Cuáles son los requisitos para recibir un pago de afiliado?
+¿Cuáles son las reglas promocionales clave que debo seguir?
+¿En qué se diferencian los programas de afiliados de FTMO y FTMO US?
+Todas las Preguntas Frecuentes
+CFDs
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Cómo funciona el programa FTMO Refer & Save?
+El programa de referidos FTMO Refer & Save le permite invitar a sus amigos con su enlace de referido personal. Cuando un amigo compra su primer FTMO Challenge o una FTMO Instant Account y abre su primera operación, ambos obtienen un descuento. Es independiente del Programa de Afiliados de FTMO , que está destinado a socios.
+El programa se desarrolla por rondas ; cada ronda tiene sus propias reglas. Estas reglas no cambian durante una ronda. Cada referido pertenece a la ronda en la que su amigo aceptó la invitación y mantiene las reglas de esa ronda incluso después de que esta termine.
+Ronda 1
+Información principal
+Regla
+Ronda 1
+Duración
+Del 14 de diciembre de 2026 a las 00:00:00 al 31 de enero de 2027 a las 23:59:59 UTC, o hasta que se hayan emitido 500.000 cupones, lo que ocurra primero
+Plazas de referido por Referente
+3 (cada cliente puede referir hasta a tres amigos)
+Tamaño del descuento
+20 % tanto para el Referente como para el Usuario Referido
+Productos elegibles
+FTMO Challenge: 1-Step y FTMO Challenge: 2-Step , tipo de cuenta Standard , en tamaños de 10K , 25K , 50K y 100K , tanto para el Referente como para el Usuario Referido
+Validez del cupón
+30 días naturales para el Usuario Referido y 90 días naturales para el Referente
+Requisitos de participación
+Consulte ¿Quién puede participar en el programa FTMO Refer & Save?
+Cómo funciona para el Referente
+Para referir a un amigo, vaya a la sección Refer & Save de su Área de Cliente y envíe a su amigo el enlace que aparece allí. Una vez que su amigo abra el enlace, acepte la invitación, compre un producto elegible y abra su primera operación en él dentro de los 30 días naturales , recibirá su cupón en un plazo de 24 horas . Puede referir hasta a 3 amigos . Un amigo ocupa una de sus plazas de referido en cuanto acepta la invitación en la ventana emergente que se muestra en el Área de Cliente del amigo, tras hacer clic en el enlace de referido, aunque nunca llegue a comprar nada. La sección Refer & Save muestra el estado de cada amigo. Cuando termina la ronda, su enlace deja de funcionar, pero los cupones que ya haya recibido mantienen su validez estándar. Los amigos que aceptaron su invitación durante la ronda aún pueden comprar una cuenta. Si lo hacen y, además, abren su primera operación dentro de los 30 días naturales siguientes a la aceptación de la invitación, usted seguirá recibiendo su cupón por haberlos referido.
+Solo se puede utilizar un descuento por orden , por lo que su cupón no se puede combinar con otro descuento.
+Cómo funciona para el Usuario Referido
+Para unirse a través de un amigo, abra su enlace, regístrese o inicie sesión y acepte la invitación en la ventana emergente que se muestra en su Área de Cliente. Una vez aceptada, recibirá un cupón de descuento que puede aplicar en el Formulario de Orden de su Área de Cliente . Si rechaza la invitación, puede volver a abrir el enlace y aceptarla más tarde. No puede aceptar la invitación si ya ha aceptado la invitación de otro cliente o de un Socio Afiliado. Si no supera su primer FTMO Challenge antes de firmar el FTMO Account Agreement, recibirá un segundo cupón de descuento del 20 % para su próximo producto elegible.
+Solo se puede utilizar un descuento por orden , por lo que su descuento por referido no se puede combinar con otro descuento.
+Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Por qué debería unirme a FTMO?
+¿Por qué hay una tarifa?
+¿Quién es un FTMO Trader y cómo me convierto en uno?
+¿Puedo modificar mi plataforma o tipo de cuenta?
+¿Cómo empezar?
+Comienza a operar con FTMO hoy
+Tantas Free Trials como necesites
+Hasta 200 000 USD en una cuenta
+Sin Límite de Tiempo
+Opera con FTMO
+Free Trial
+Reseñas de todo el mundo
+Demuestra tus habilidades con una Firma de confianza
+Hemos estado impulsando a traders desde 2015. ¡Únete a ellos ahora!
+4,5 M+
+Clientes a nivel mundial
+650 M $+
+Pagos de recompensas a nivel mundial
+4,8/5
+Trustpilot
+FAQ
+Cómo Funciona
+Programa de Afiliados
+Objetivos de Trading
+FTMO Store (EN)
+Support
+Comenzar chat
+Contáctanos
+[email protected]
++420 910 920 345
+CFD
+Descripción general CFDs
+Pricing
+Cómo Funcionan los CFDs
+FTMO Free Trial
+Objetivos de Trading
+1-Step FTMO Challenge
+2-Step FTMO Challenge
+FTMO Instant Account
+Tabla Comparativa
+Prácticas de Trading Prohibidas
+Grow
+Premium Programme
+Scaling Plan
+Futures
+EN Only
+Futures Overview
+Pricing
+How Futures Works
+Trading Objectives
+Comparison Table
+Forbidden Trading Practices
+Trading
+Calendario Económico
+Actualizaciones de Trading
+Símbolos
+Plataformas de Trading
+Tools & Services
+Resumen de Herramientas
+Trading Psychology
+Leaderboard
+App Suite
+Resources
+FAQ
+Blog
+Academy (EN)
+About
+Sobre Nosotros
+Careers (EN)
+Contáctanos
+Kit de Prensa
+Press Releases (EN)
+Programa de Afiliados
+Obtenga información exclusiva de FTMO
+Análisis expertos de trading
+Últimas actualizaciones
+Ofertas especiales
+Suscribirse
+Suscripción realizada con éxito.
+Toda la información proporcionada en este sitio tiene como único propósito la educación relacionada con el trading en los mercados financieros y no constituye en ningún caso una recomendación de inversión específica, una recomendación de trading, un análisis de oportunidad de inversión ni una recomendación general similar respecto al comercio de instrumentos financieros. FTMO únicamente ofrece servicios de trading simulado y herramientas educativas para traders. La información en este sitio no está dirigida a residentes de ningún país o jurisdicción donde dicha distribución o uso sea contrario a las leyes o regulaciones locales. Las empresas de FTMO no actúan como bróker ni aceptan depósitos. La solución técnica ofrecida para las plataformas y el suministro de datos de FTMO es proporcionada por proveedores de liquidez.
+Copyright © 2026 FTMO s.r.o. Todos los derechos reservados.
+Configuración de cookies
+Cookies
+Imprint
+Términos y Condiciones
+Política de Privacidad
+Made with for trading

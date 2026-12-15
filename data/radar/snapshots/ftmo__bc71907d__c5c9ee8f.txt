@@ -1,6 +1,7 @@
 How do FTMO Futures commissions work? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -372,6 +375,7 @@ They are moved to a Live Funded Account. Their active Evaluations are closed. Co
 Futures Account Resets. If a referred trader fails their Evaluation, they can purchase an Account Reset to start again. Every Account Reset earns you commission at half your subscription rate for that level.
 The 12-month commission period. You earn FTMO Futures commissions on each referred trader for 12 months from the date of that trader’s first FTMO Futures Evaluation purchase, whichever affiliate it was attributed to, or none. The period is counted per trader, not per account: it starts once, with the trader’s very first Futures purchase, and does not restart when they buy further Evaluations, use a different affiliate code, or are referred by someone else. During the period you earn on all subscription renewals and Account Resets on accounts attributed to you. After 12 months, no further commissions are credited for that trader on any account.
 Both subscription and Account Reset commissions count toward your monthly commission total for levelling. Recurring subscription commissions and Account Resets apply to FTMO Futures only.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

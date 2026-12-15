@@ -1,6 +1,7 @@
 Porque devo aderir à FTMO? | FTMO.com
-Oferta especial:
-20% de Desconto no $100K 1-Step Challenge
+FTMO Refer & Save:
+Ofereça 20%. Receba 20%.
+Saiba mais
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Como faço login na MT5?
 Como faço login na cTrader?
 Como faço login na TradingView?
 Aplicações & outros Serviços
+Como funciona o programa FTMO Refer & Save?
+Quem pode participar no programa FTMO Refer & Save?
 Para além de uma FTMO Account, fornecem mais algum valor aos traders?
 Oferecem um Free Trial?
 E quanto à psicologia do trading? Alguma ajuda aqui?
@@ -379,6 +382,7 @@ Os nossos três produtos, 1-Step FTMO Challenge, 2-Step FTMO Challenge e FTMO In
 Como também temos experiência em trading, sabemos que, para seres um grande trader, precisas de mais do que capital suficiente para negociar. É do nosso interesse proporcionar aos nossos clientes condições em que possam dar o seu melhor. Os nossos clientes terão amplo acesso às nossas inovadoras Aplicações de Trading, que podem reforçar a sua vantagem no trading, e receberão também feedback detalhado da nossa empresa. Os FTMO Traders e os clientes com uma FTMO Instant Account que tenham efetuado a sua primeira operação podem ainda consultar periodicamente o nosso Coach de Psicologia de Trading , sem qualquer custo .
 Por último, mas não menos importante, há a disciplina de trading a que damos ênfase. Não podes levar as contas FTMO de ânimo leve. As nossas regras foram concebidas para te ensinar hábitos profissionais de gestão de risco e, em última análise, fazer de ti um trader melhor.
 Pesquisas populares
+Como funciona o programa FTMO Refer & Save?
 Porque devo aderir à FTMO?
 Porque existe uma taxa?
 Quem é um FTMO Trader e como me torno um?

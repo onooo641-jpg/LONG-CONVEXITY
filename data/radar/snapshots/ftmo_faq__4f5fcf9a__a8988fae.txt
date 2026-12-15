@@ -349,6 +349,7 @@ Tax documentation (FTMO US only): before your first FTMO US payout, you must com
 Minimum payout balance: €50 in FTMO, $55 in FTMO US.
 Once you meet these requirements, you can set up your withdrawal. FTMO payouts are available via bank transfer, Skrill or crypto, in EUR, USD or GBP. FTMO US payouts are processed via wire transfer, in USD.
 Your FTMO and FTMO US balances are held separately and cannot be combined into a single payout.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

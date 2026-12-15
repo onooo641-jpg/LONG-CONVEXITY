@@ -1,6 +1,7 @@
 ¿Cuáles son los requisitos para recibir un pago de afiliado? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -331,6 +332,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -370,6 +373,7 @@ Saldo mínimo de pago: €50 en FTMO, $55 en FTMO US.
 Una vez que cumpla con estos requisitos, podrá configurar su retiro. Los pagos de FTMO están disponibles mediante transferencia bancaria, Skrill o criptomonedas, en EUR, USD o GBP. Los pagos de FTMO US se procesan mediante transferencia bancaria (wire transfer), en USD.
 Sus saldos de FTMO y FTMO US se mantienen por separado y no se pueden combinar en un solo pago.
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

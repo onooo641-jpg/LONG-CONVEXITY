@@ -1,6 +1,7 @@
 How long does it take to become an FTMO Trader? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -374,6 +377,7 @@ The same minimum requirement applies to the Verification phase, where you are ag
 There is no maximum time limit to complete the 2-Step FTMO Challenge, allowing you to progress at your own pace. Once all Trading Objectives are met and your trades are reviewed, you may proceed to the next steps toward obtaining an FTMO Account. In total, you can proceed to your FTMO Account after as few as 8 Trading Days . Results on the FTMO Account count towards the monetary reward, provided the rules are followed, and you become an FTMO Trader by receiving the FTMO Account.
 FTMO Instant Account
 Your results count toward the monetary Reward right away , provided the rules are followed. You can request your first Reward 14 days after the first trade is placed, and you become an FTMO Trader once your first Reward is approved.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

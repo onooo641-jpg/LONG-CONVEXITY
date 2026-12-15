@@ -1,6 +1,7 @@
 How does attribution work for FTMO Futures referrals? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -370,6 +373,7 @@ If a trader buys a new Evaluation without entering any code, the account is attr
 Attribution is decided only at the moment a new Evaluation account is purchased. Renewals and Account Resets always follow the account they belong to and cannot be moved to another affiliate.
 Example: a trader you referred buys a $50K Evaluation. You earn commission on all its renewals and Account Resets. Six months later the same trader buys a $150K Evaluation and enters another affiliate’s code. The $150K account is attributed to the other affiliate. The $50K account and everything it produces stay with you until the trader’s 12-month commission period ends.
 This applies to FTMO Futures only. FTMO Challenge and FTMO Instant Account referrals are attributed by link: the trader is attributed to the affiliate whose link they used, and you earn a one-time commission on their first purchase of each product (1-Step FTMO Challenge, 2-Step FTMO Challenge and FTMO Instant Account).
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

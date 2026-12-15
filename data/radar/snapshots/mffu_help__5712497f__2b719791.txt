@@ -7,10 +7,10 @@ Welcome Aboard
 The Basics
 Accepted Payment Methods
 Accepted Payment Methods
-Learn which payment methods are accepted when purchasing a My Funded Futures account.
-Updated in the last hour
+Learn which payment methods are accepted when purchasing a MyFundedFutures account.
+Updated today
 Table of contents
-MyFundedFutures accepts payment by credit/debit card and by cryptocurrency. This article outlines each accepted payment method and what to do after completing a purchase.
+MyFundedFutures accepts payment by credit/debit card. This article outlines each accepted payment method and what to do after completing a purchase.
 Credit/Debit Card
 Use the card that is in your name.
 Payment Method
@@ -35,6 +35,9 @@ Card payments must be made with a card in your name.
 Google Pay and Apple Pay are available at certain states only.
 Check your Stats tab for the credentials after making a purchase.
 Related Articles
+Can I use someone else's card?
+KYC/AML Policies
+Refund & Cancellation Policy - Transparent and Trader-First
 Dispute & Chargeback Abuse Policy
 MyFundedClub - Membership Perks and Rewards
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

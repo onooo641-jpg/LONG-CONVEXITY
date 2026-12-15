@@ -10,7 +10,7 @@ New Live Structure
 New Live Structure
 LucidLive: Lucid's live account program. Earn a live account after Payout 5, receive daily payouts, EOD drawdown, no daily loss limit, plus a repeatable monthly Live Bonus up to $4,500. Full rules inside.
 Written by Joel
-Updated this week
+Updated today
 Table of contents
 Being Evaluated for Live
 Lucid's risk team continuously monitors trader performance to determine when a trader is ready to transition to live futures trading.
@@ -63,7 +63,7 @@ A trader may be eligible to earn a repeatable bonus based on their Live performa
 To earn the Live Bonus, a trader must meet 2 objectives:
 Generate Live Profits above the starting balance, equal to the Profit target outlined below.
 Complete 20 trading days
-All trading days should constitute as legitimate trading activity.
+All trading days should constitute legitimate trading activity.
 Exploitation of this bonus system, by intentionally "contract flipping" for a significant number of days, may lead to further review and forfeiture of the bonus.
 ​
 The Live Bonus Profit Target calculation is not negatively impacted by taking payouts.

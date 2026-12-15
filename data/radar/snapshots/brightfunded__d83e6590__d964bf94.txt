@@ -89,7 +89,7 @@ Is there a daily loss limit?
 ​
 GET FUNDED!
 Related Articles
-How to read your dashboard
+Futures glossary
 BrightPlus: Max Loss Limit explained
 BrightPlus: when does my Max Loss Limit lock?
 BrightCore: Max Loss Limit explained

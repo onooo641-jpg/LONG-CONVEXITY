@@ -1591,6 +1591,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-15T14:13:00+00:00",
+"title": "GDT Price Index",
+"country": "NZD",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-15T15:00:00+00:00",
 "title": "FOMC Member Bowman Speaks",
 "country": "USD",
@@ -1919,6 +1925,12 @@
 "title": "Official Bank Rate",
 "country": "GBP",
 "impact": "High"
+},
+{
+"time_utc": "2026-12-17T12:00:00+00:00",
+"title": "BOE Inflation Letter",
+"country": "GBP",
+"impact": "Low"
 },
 {
 "time_utc": "2026-12-17T13:15:00+00:00",

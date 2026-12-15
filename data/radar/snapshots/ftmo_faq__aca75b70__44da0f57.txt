@@ -1,6 +1,7 @@
 Jaké jsou požadavky pro výplatu provize affiliate partnerům? | FTMO.com
-Speciální nabídka:
-20% sleva na $100K 1-Step Challenge
+FTMO Doporučte a ušetřete:
+Darujte 20 %. Získejte 20 %.
+Zjistěte více
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -331,6 +331,8 @@ Jak se přihlásím do MT5?
 Jak se přihlásím do cTraderu?
 Jak se přihlásím do TradingView?
 Aplikace & další služby
+Jak funguje program FTMO Refer & Save?
+Kdo se může zúčastnit programu FTMO Refer & Save?
 Kromě obchodních účtů nabízíte nějaké jiné užitečné služby?
 Nabízíte Free Trial?
 A co psychologie? Nabízíte pomoc i zde?
@@ -370,6 +372,7 @@ Minimální zůstatek pro výplatu: 50 € v programu FTMO, 55 $ v programu FTMO
 Jakmile tyto požadavky splníte, můžete si nastavit výběr. Výplaty z programu FTMO jsou dostupné bankovním převodem, přes Skrill nebo v kryptoměnách, v EUR, USD nebo GBP. Výplaty z programu FTMO US se zpracovávají bankovním převodem (wire transfer) v USD.
 Zůstatky v programech FTMO a FTMO US jsou vedené odděleně a nelze je spojit do jedné výplaty.
 Často vyhledávané
+Jak funguje program FTMO Refer & Save?
 Proč bych se měl připojit k FTMO?
 Proč vybíráte poplatek?
 Kdo je FTMO Trader a jak se jím stanu?

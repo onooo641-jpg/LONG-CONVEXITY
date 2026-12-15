@@ -1,6 +1,7 @@
 Pourquoi devrais-je rejoindre FTMO ? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -379,6 +382,7 @@ Nos trois produits, 1-Step FTMO Challenge, 2-Step FTMO Challenge et FTMO Instant
 Ayant nous-mêmes de l’expérience en trading, nous comprenons que pour devenir un excellent trader, il ne suffit pas d’avoir simplement assez de capital pour trader. Il est dans notre intérêt de fournir à nos clients les conditions leur permettant de performer au mieux. Nos clients bénéficient d’un large accès à nos Applications de Trading innovantes, qui peuvent renforcer leur avantage en trading, ainsi que de retours détaillés de la part de notre entreprise. Les FTMO Traders et les clients disposant d’un FTMO Instant Account ayant passé leur premier trade peuvent également consulter périodiquement notre Trading Psychology Coach gratuitement .
 Enfin, il y a la discipline de trading que nous mettons en avant. Vous ne pouvez pas vous permettre d’être négligent avec les comptes FTMO. Nos règles sont conçues pour vous enseigner des habitudes professionnelles de gestion des risques et, in fine, faire de vous un meilleur trader.
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

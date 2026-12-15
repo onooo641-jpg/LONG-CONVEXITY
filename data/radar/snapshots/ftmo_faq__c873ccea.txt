@@ -1,6 +1,7 @@
 What is the Swing account type, and how does it work? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -376,6 +379,7 @@ Please note that if you purchase an FTMO Challenge as a Standard account type, i
 Can I modify the account type once the order is created?
 You can request a change from a Swing account type to a Standard account type . We can process this change only for accounts with no trades . Note that we provide you with a new account once you pass each phase or withdraw a Reward. The new account is considered an account with no trades and is therefore eligible for the modification.
 You may not change from the Standard account type to the Swing account type.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 Can I merge my accounts? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -375,6 +378,7 @@ You can merge Swing FTMO Accounts as long as the combined initial balance does n
 If a Swing type FTMO Account is merged with a Standard type FTMO Account, the merged FTMO Account will be a Standard type account .
 The resulting merged FTMO Account will have a combined balance as well as correspondingly adjusted drawdown limits .
 Once your FTMO Accounts are merged into a single FTMO Account, the merge is irreversible .
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,0 +1,214 @@
+Single Stocks Now on Breakout: Nvidia, SpaceX and 14 More - Breakout
+Pricing
+How It Works
+FAQ
+Learn
+Intro to Trading Course
+Drawdown Rules
+More
+Newsletter
+Blog
+Symbols
+Kraken
+Affiliates
+Merch
+Advanced Charts
+Contact
+Log in
+Cart
+Cart
+Blog
+Single Stocks Now on Breakout: Nvidia, SpaceX and 14 More
+Breakout now lists 16 single stocks, including Nvidia, Tesla and SpaceX. Trade 24/7 with no news restrictions. Not available in the U.S.
+December 15, 2026
+·
+3 min read
+On this page
+Trade 16 single stocks 24/7, now on Breakout
+Breakout’s not just in crypto anymore
+Trade breaking news without restrictions
+Trade stocks 24/7, including weekends
+Trade the stock in play, not (just) the index
+Trade the AI build-out on Breakout
+Quick summary
+New to Breakout?
+Trade 16 single stocks 24/7, now on Breakout
+On December 8, 2026, Breakout added 16 single-stock markets, including Nvidia, Tesla, SpaceX, Apple, Meta and Google. They trade 24/7, weekends included, with no news restrictions and up to $200K in funded capital.
+Not available in the U.S.
+Single-stock markets on Breakout are not available to traders in the U.S. or U.S. territories.
+Breakout’s not just in crypto anymore
+We launched as a crypto prop firm in ’23. Then we added gold, oil, silver and the big indices .
+Today, single stocks have joined the party to give traders more assets and opportunities to trade what they want to, when they want to.
+The NYSE might be 23/5, but you can trade these assets on Breakout 24/7, including weekends, without ever getting flattened.
+Here are the stocks we’re starting with:
+Ticker
+Company
+Max leverage*
+Max position size*
+NVDA
+Nvidia
+10x
+$200K
+META
+Meta
+10x
+$200K
+GOOGL
+Alphabet (Google)
+10x
+$200K
+AAPL
+Apple
+10x
+$100K
+MSFT
+Microsoft
+10x
+$100K
+AMZN
+Amazon
+10x
+$100K
+TSLA
+Tesla
+10x
+$100K
+SPCX
+SpaceX
+10x
+$100K
+MU
+Micron
+10x
+$100K
+SKHY
+SK Hynix
+10x
+$100K
+SNDK
+Sandisk
+10x
+$100K
+INTC
+Intel
+10x
+$100K
+NBIS
+Nebius
+10x
+$100K
+AMD
+AMD
+5x
+$100K
+CRWV
+CoreWeave
+5x
+$100K
+CRCL
+Circle
+5x
+$100K
+*Trade signals and positions are simulated. Payouts are real and based on simulated performance. Max position size is the largest position you can open in a single stock. It is a separate limit from your funded account size, which goes up to $200K.
+Trade breaking news without restrictions
+When companies report earnings, the stock reacts in seconds and doesn’t care at all about the closing bell.
+A surprise beat, a guidance miss, a CEO suddenly “stepping back to spend more time with family,” and a double-digit move can be over before most people have even refreshed the page.
+Plenty of funded programs tell you to sit on your hands for exactly that moment.
+Breakout allows news trading on every market, single stocks included, so you can trade the earnings reaction as it happens.
+Trade stocks 24/7, including weekends
+Company news keeps a terrible schedule. A hit piece can land Saturday morning. A recall can break on Sunday.
+Now, you don’t need to spend the weekend staring at the news in a cold sweat, only to find out how bad the gap is when the market reopens. Breakout’s single-stock markets trade 24/7, so you can trade Saturday’s news… on Saturday.
+What a concept.
+Weekend holding is allowed, so nothing forces you flat on Friday. You can swing a position for days or weeks (but our well-dressed lawyers would like us to remind you: holding isn’t free and open positions carry a daily swap fee).
+Get Breakout updates in your inbox
+Platform releases, trader interviews, and product updates from the Breakout team. No spam, unsubscribe anytime.
+Leave this field blank
+Continue
+I agree to receive marketing emails. You can unsubscribe at any time.
+Subscribe
+Trade the stock in play, not (just) the index
+Sometimes, one company is the story: Tesla deliveries. A chip supplier warning. Apple doing something to the iPhone that makes half the internet angry as hell.
+Before single stocks, you’d trade the Nasdaq 100 on Breakout and hope that one company moved it enough to make a difference. Now, you just trade the stock.
+Hear that? It was your watchlist getting 16 names longer.
+Trade the AI build-out on Breakout
+You might’ve noticed a theme: 12 of the 16 stocks sit in the middle of the AI build-out.
+Chips and memory: Nvidia, AMD, Micron, SK Hynix, Sandisk, Intel
+AI cloud: CoreWeave, Nebius
+The big spenders: Microsoft, Google, Meta, Amazon
+These companies react to earnings reports, chip export headlines and capex numbers. So if crypto ever goes quiet, you’ve got a new avenue to explore.
+AI-industry news at 2 a.m. doesn’t wait for an opening bell, and now, neither do you.
+Quick summary
+Markets added: the 16 stocks listed above
+Hours: 24/7, weekends included
+Leverage: 10x on most stocks, 5x on AMD, CoreWeave and Circle. Set automatically per market.*
+Max position size: $200K on Nvidia, Meta and Google, $100K on the rest*
+Trade fee: 0.02% per order (2 bps per side)
+Holding: overnight and weekend holding allowed, with a daily swap fee on open positions
+News trading: allowed
+Availability: not available in the U.S. or U.S. territories
+*You provide trade signals only. You do not hold real positions. Any stated limits are simulated. Payouts are real, based on your simulated performance.
+New to Breakout?
+Breakout is a Kraken-backed prop firm for funded trading . For traders who want to trade volatility with leverage, it’s a way to size up your trading without ever risking more than a fixed fee.
+You pass an evaluation (a trading test that proves you can manage risk) then trade with up to $200K of Breakout’s capital. Once funded, you can keep 80-90% of the profits.
+Start an evaluation
+On this page
+Trade 16 single stocks 24/7, now on Breakout
+Breakout’s not just in crypto anymore
+Trade breaking news without restrictions
+Trade stocks 24/7, including weekends
+Trade the stock in play, not (just) the index
+Trade the AI build-out on Breakout
+Quick summary
+New to Breakout?
+Share this article
+Copy link
+Keep reading
+View all articles →
+Breakout Updates in November: Trailing Stops, Reduce-Only, & More
+In-terminal agreements, trailing stops, reduce-only orders, faster web charts, and mobile layout controls all shipped on Breakout in November 2026.
+3 minutes read
+9. 12. 2026
+Read post
+The Heat Sheet: November 2026 on Breakout
+November on Breakout: a record $12.08M paid to traders, 9,700+ payouts, 16 traders paid $100K+, and a top 20 where all cleared six figures in profit.
+5 minutes read
+7. 12. 2026
+Read post
+Breakout After Hours: Crypto’s Ugly Weekend and What’s Next
+Bitcoin hit a four-month low near $62,000, Nvidia, the Fed and Anthropic's IPO all land inside 48 hours, and Breakout got a new look.
+2 minutes read
+18. 11. 2026
+Read post
+Become a Crypto Prop Trader
+Start trading with Breakout’s capital today.
+Choose an Evaluation
+Trade crypto without depositing your own money.
+[email protected]
+Product
+Pricing
+FAQ
+Contact
+Learn
+How To Trade Market Structure Like a Pro
+10 Years of Crypto Trading Knowledge in 10 Minutes
+Smart Money Concepts
+Breakers Explained
+Legal
+Terms and Conditions
+Privacy Policy
+Cookie Settings
+Refer-a-friend: Terms and Conditions
+Join Our Mailing List
+Leave this field blank
+Continue
+I agree to receive marketing emails. You can unsubscribe at any time.
+Get Free Access
+Kraken
+Kraken Pro
+Krak
+xStocks
+NinjaTrader
+CF Benchmarks
+Reap
+Payward Services
+© 2026 BREAKOUT TRADING GROUP, LLC.

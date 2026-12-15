@@ -1,6 +1,7 @@
 Paguei a minha ordem, quando vou receber a conta? | FTMO.com
-Oferta especial:
-20% de Desconto no $100K 1-Step Challenge
+FTMO Refer & Save:
+Ofereça 20%. Receba 20%.
+Saiba mais
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Como faço login na MT5?
 Como faço login na cTrader?
 Como faço login na TradingView?
 Aplicações & outros Serviços
+Como funciona o programa FTMO Refer & Save?
+Quem pode participar no programa FTMO Refer & Save?
 Para além de uma FTMO Account, fornecem mais algum valor aos traders?
 Oferecem um Free Trial?
 E quanto à psicologia do trading? Alguma ajuda aqui?
@@ -369,6 +372,7 @@ Começamos a processar a tua encomenda assim que recebemos o pagamento. Na maior
 Assim que a tua conta de trading for criada, recebes um e-mail a informar que a conta está pronta. As credenciais de acesso à plataforma de trading ficam disponíveis na tua Área do Cliente. Verifica a tua caixa de correio, incluindo as pastas de spam ou de lixo .
 Mantém as tuas credenciais de acesso em segurança e não autorizes mais ninguém a utilizá-las. A FTMO não se responsabiliza se a tua conta for acedida por terceiros.
 Pesquisas populares
+Como funciona o programa FTMO Refer & Save?
 Porque devo aderir à FTMO?
 Porque existe uma taxa?
 Quem é um FTMO Trader e como me torno um?

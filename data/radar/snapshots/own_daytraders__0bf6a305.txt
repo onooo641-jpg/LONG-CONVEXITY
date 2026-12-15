@@ -85,6 +85,84 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 15, 2026
+Juergen K***
+$1,950
+1 Hours
+50K EOD Rithmic
+Zeihen, Switzerland
+Dec 15, 2026
+Juergen K***
+$2,000
+1 Hours
+50K EOD Rithmic
+Zeihen, Switzerland
+Dec 15, 2026
+Juergen K***
+$2,000
+1 Hours
+50K EOD Rithmic
+Zeihen, Switzerland
+Dec 15, 2026
+Juergen K***
+$2,000
+1 Hours
+50K EOD Rithmic
+Zeihen, Switzerland
+Dec 15, 2026
+Juergen K***
+$2,000
+1 Hours
+50K EOD Rithmic
+Zeihen, Switzerland
+Dec 15, 2026
+Leon H***
+$2,000
+2 Hours
+50k Static ArcTrader
+Rosenheim, Germany
+Dec 15, 2026
+THAO N***
+$850
+2 Hours
+50k Static ArcTrader
+FOLSOM, USA
+Dec 14, 2026
+Guangchi L***
+$1,000
+2 Mins
+50k Trail Rithmic
+RICHMOND, Canada
+Dec 14, 2026
+Daniel S***
+$3,500
+25 Mins
+150k Static Rithmic
+Carrying Place, Canada
+Dec 14, 2026
+Daniel S***
+$3,500
+26 Mins
+150k Static Rithmic
+Carrying Place, Canada
+Dec 14, 2026
+Daniel S***
+$3,500
+26 Mins
+150k Static Rithmic
+Carrying Place, Canada
+Dec 14, 2026
+Hieu N***
+$650
+1 Hours
+25k Trail ArcTrader
+Iowa City, USA
+Dec 14, 2026
+Jose C***
+$700
+5 Mins
+50k Trail Rithmic
+BENILLOBA, Spain
 Dec 14, 2026
 Hyeonwoo K***
 $500
@@ -110,131 +188,53 @@ $3,500
 150k Static Rithmic
 Whitby, Canada
 Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
+Fernando G***
+$1,000
+2 Days
+25k Trail Rithmic
+west valley city, USA
+Dec 11, 2026
 Changhai L***
 $3,000
 31 Mins
 150k Straight to Sim Funded EOD Rithmic
 MODESTO, USA
-Dec 11, 2026
-Daniel W***
-$3,500
-54 Mins
-150k Static Rithmic
-Castle Hill, Australia
-Dec 11, 2026
-Kfir G***
-$700
-3 Mins
-25k Static Rithmic
-Ness Ziona, Israel
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Hansen L***
-$2,000
-47 Mins
-50k Trail Rithmic
-Columbus, USA
-Dec 11, 2026
-Marcus P***
-$700
-16 Mins
-25k Trail Rithmic
-Alabaster, USA
-Dec 11, 2026
-Lucky O***
-$2,650
-15 Mins
-Live Account
-Bowie, USA
-Dec 11, 2026
-Jiamin Z***
-$1,500
-59 Mins
-Live Account
-San Diego, USA
-Dec 11, 2026
-Jonathan B***
-$1,950
-9 Hours
-50k Static Rithmic
-Winnipeg, Canada
-Dec 11, 2026
-Jeffrey S***
-$3,000
-2 Hours
-150k Straight to Sim Funded EOD Rithmic
-Palm Beach Gardens, USA
-Dec 11, 2026
-Jean-pierre V***
-$1,000
-2 Hours
-25k Trail Rithmic
-Vitry sur Seine, France
-Dec 11, 2026
-Muhammad M***
-$2,000
-2 Hours
-50k Trail ArcTrader
-Stretford, United Kingdom
-Dec 11, 2026
-Martin Z***
-$750
-3 Hours
-25k Trail Rithmic
-Ponikla, Czech Republic
-Dec 10, 2026
-Abdul K***
-$1,000
-17 Hours
-25k Static Rithmic
-Mississauga, Canada
-Dec 10, 2026
-Abdul K***
-$1,000
-17 Hours
-25k Static Rithmic
-Mississauga, Canada
-Dec 10, 2026
-Abdul K***
-$1,000
-17 Hours
-25k Static Rithmic
-Mississauga, Canada
 1
 2
 3

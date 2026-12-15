@@ -1,6 +1,7 @@
 Do traders I referred before the FTMO Futures launch earn me Futures commissions? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -369,6 +372,7 @@ Subscription and Account Reset commissions are paid at your level rate at the ti
 FTMO Futures country availability still applies.
 This also works the other way around: if you referred a trader for FTMO Futures and they later buy an FTMO Challenge or FTMO Instant Account, their first purchase of each product (1-Step FTMO Challenge, 2-Step FTMO Challenge and FTMO Instant Account) attributes to you automatically and earns you a one-time commission.
 No action is needed on your side. Attribution follows your existing referral automatically.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

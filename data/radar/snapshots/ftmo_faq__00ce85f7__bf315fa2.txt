@@ -1,6 +1,4 @@
 Những phương thức thanh toán nào có thể được sử dụng? | FTMO.com
-Ưu đãi đặc biệt:
-giảm 20% cho Thử thách FTMO 1-Bước $100K
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +133,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures

@@ -25,7 +25,7 @@ Topstep FAQs
 What is the Responsible Trading Program?
 What is the Responsible Trading Program?
 Bad habits catch up with you. The Responsible Trading Program is how Topstep helps you fix them.
-Updated over a week ago
+Updated today
 Table of contents
 The Basics
 The Responsible Trading Program exists because we're seeing a common theme among struggling Traders: inconsistency, emotional tilt, and lack of discipline.
@@ -62,11 +62,13 @@ Going forward, you can choose a Standard or Consistency XFA for new accounts
 ⚠️ Please note: Traders moved from the Live program voluntarily or due to the account breaching the Loss Limit and closing may be placed in the Responsible Trading Program (RTP).
 Responsible Trading Program FAQs
 How is RTP different from the Focused Trader Program (FTP)?
-Under the Focused Trader Program, Traders are limited to one Express Funded Account at a time. Under the Responsible Trading Program, Traders may trade up to five Express Funded Accounts while following a consistency requirement during payout periods. You can learn more about the Focused Trader Program here
+Under the Focused Trader Program, Traders are limited to one Express Funded Account at a time. Under the Responsible Trading Program, Traders may trade up to five Express Funded Accounts while following a consistency requirement during payout periods. You can learn more about the Focused Trader Program here .
 Is the RTP replacing the FTP?
 Not necessarily. Some traders may still benefit from being in the Focused Trader Program. However, a Trader may be moved from RTP to FTP if they continue to violate our Trader Pledge or carry out the other prohibited trading strategies outlined here .
 Are there limitations to what I can purchase while in the Responsible Trading Program?
-You can purchase any size and type of Trading Combine — there's no limit on how many you can hold. Each one will automatically have a Daily Loss Limit. For Express Funded Accounts, there's an additional restriction: once you pass a TC while in RTP, you'll be placed on the Consistency path rather than Standard.
+You can purchase any size and type of Trading Combine — there's no limit on how many you can hold at one time. However, standard purchase limits apply.
+​
+Each one will automatically have a Daily Loss Limit. For Express Funded Accounts, there's an additional restriction: once you pass a Trading Combine while in RTP, you'll be placed on the Consistency path rather than Standard.
 Is RTP a punishment or restriction?
 RTP is not a punishment. It is a support-focused program designed to help Traders improve consistency, develop the mindset to manage emotional tilt, and instill trading discipline, all while maintaining access to multiple Express Funded Accounts. In fact, compared to the prior Focused Trader Program, RTP allows more flexibility, not less.
 Will I always receive a warning before being put in RTP?
@@ -84,11 +86,11 @@ Yes, Traders in RTP can Reactivate their Express Funded Account using our Back2F
 Take full advantage of the free coaching and resources available to you on TopstepTV and in our Discord community .
 👉 We're here to support your growth every step of the way.
 Related Articles
-What is a Reset?
-Express Funded Account™ Parameters
+Daily Loss Limit in the Trading Combine and Express Funded Account
 What is the Focused Trader Program?
 Back2Funded: Rules, Guidelines, and How It Works
 Live Funded Account Call Up and Call Down Process
+What is a Pro Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

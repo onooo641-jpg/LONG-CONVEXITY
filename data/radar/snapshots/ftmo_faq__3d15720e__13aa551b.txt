@@ -1,6 +1,7 @@
 O que é o tipo de conta Swing e como funciona? | FTMO.com
-Oferta especial:
-20% de Desconto no $100K 1-Step Challenge
+FTMO Refer & Save:
+Ofereça 20%. Receba 20%.
+Saiba mais
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Como faço login na MT5?
 Como faço login na cTrader?
 Como faço login na TradingView?
 Aplicações & outros Serviços
+Como funciona o programa FTMO Refer & Save?
+Quem pode participar no programa FTMO Refer & Save?
 Para além de uma FTMO Account, fornecem mais algum valor aos traders?
 Oferecem um Free Trial?
 E quanto à psicologia do trading? Alguma ajuda aqui?
@@ -378,6 +381,7 @@ Posso alterar o tipo de conta depois de a encomenda estar criada?
 Podes pedir a mudança do tipo de conta Swing para o tipo de conta Standard . Só conseguimos processar esta alteração em contas sem operações . Nota que te fornecemos uma nova conta sempre que passas cada fase ou levantas uma Recompensa. A nova conta é considerada uma conta sem operações e, por isso, é elegível para a alteração.
 Não é permitido mudar do tipo de conta Standard para o tipo de conta Swing.
 Pesquisas populares
+Como funciona o programa FTMO Refer & Save?
 Porque devo aderir à FTMO?
 Porque existe uma taxa?
 Quem é um FTMO Trader e como me torno um?

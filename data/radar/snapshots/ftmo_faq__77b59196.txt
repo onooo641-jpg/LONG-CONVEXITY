@@ -1,6 +1,7 @@
 Is FTMO a trustworthy company? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,6 +370,7 @@ Is FTMO a trustworthy company?
 Having successfully operated since 2015 , we have provided our services to millions of clients and have processed more than $650 million in rewards. We have also been featured in Forbes and have been awarded multiple times by Deloitte and EY .
 We know that reputation is the most valuable aspect of this business. The best way to assess whether a company is legitimate is to review independent feedback from its clients. You can conduct your own due diligence by checking reviews of FTMO on Trustpilot . Many clients also share their experiences on YouTube or directly with us in the Testimonials section. You are also welcome to join our community on Discord .
 We let our clients speak for us.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

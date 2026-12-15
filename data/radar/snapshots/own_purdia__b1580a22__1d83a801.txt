@@ -1,0 +1,142 @@
+Payout Processing & Methods — Purdia Knowledge Base Purdia Capital Knowledge base Accounts Payouts Support Get Funded
+Payouts Search the knowledge base /
+Overview Getting Started Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Choosing the Right Account Type
+Setting Up Your Trading Account
+Max Drawdown Types
+What & When Can I Trade?
+How Many Accounts Can I Trade?
+Prohibited Countries
+Using the Purdia Dashboard
+Purdia Mobile App
+Funding Process Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Evaluation Phase
+Sim Funded Account
+Temp Sim Funded Account
+Live Funded Account
+Live Funded Account Onboarding
+Live Funded Account Scaling Plan
+Account Types Overview
+Choosing the Right Account Type
+Pro Evaluation
+EOD Evaluations
+Beginner Evaluations
+EOD Instant Funded Accounts
+Static Instant Funded Accounts
+Rules & Risk Management Overview
+The Daily Loss Limit (DLL)
+The Max Drawdown
+Max Drawdown Types
+What & When Can I Trade?
+Position Size Limits
+News Trading
+Automated & Copy Trading
+Live Funded Account Scaling Plan
+Permitted and Prohibited Trading Practices
+Trading Days & Profitable Days
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Percentage-Based Consistency Rule
+Protected Buffer
+Payouts Overview
+Payouts Overview
+Payout Eligibility
+Payout Processing & Methods
+Temp Sim Funded Account Payouts
+Live Funded Account Payouts
+Funded Trader Tax Information
+Platforms & Technical Support Overview
+Setting Up Your Trading Account
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Using the Purdia Dashboard
+Common Platform Errors
+Purdia Mobile App
+Policies & Compliance Overview
+Account Ownership & Household Restrictions
+Refund Policy
+Terms & Conditions
+Privacy Policy
+Fraud Prevention & Payment Verification
+How Many Accounts Can I Trade?
+Live Brokerage Approval Policy
+Prohibited Countries
+Affiliate Program Policies
+Automated & Copy Trading
+Order Execution & Slippage
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Trader Education Overview
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Order Execution & Slippage
+Contract Expiration & Rollover
+Purdia Pilot Overview
+Purdia Pilot Overview
+Pilot #001 - Pioneer
+Purdia Pilot FAQ
+Knowledge base Payouts Payout Processing & Methods
+2 min read Updated Jun 8, 2026
+Eligible traders may request payouts directly through the Purdia web dashboard or the Purdia mobile app. Purdia Capital processes payouts manually on business days, and payout timing can vary depending on banking systems, request volume, compliance review, weekends, and holidays. Purdia Capital currently supports ACH transfers, Wise transfers, and international wire payments.
+Eligible traders may request daily payouts directly through the Purdia web dashboard or the Purdia mobile app. Purdia Capital processes payouts manually on business days, and payout timing can vary depending on banking systems, request volume, compliance review, weekends, and holidays.
+Purdia Capital currently supports ACH transfers, Wise transfers, and international wire payments.
+Requesting a Payout
+Eligible traders may submit daily payout requests directly through the Purdia web dashboard or the Purdia mobile app.
+Once submitted, payout requests enter the review and processing queue. Payouts are processed manually rather than automatically, which allows the firm to review account status, eligibility, account balances, and payout details before funds are released.
+Payout requests submitted outside normal business hours, on weekends, or during holidays may not begin processing until the next business day.
+Processing Times
+Small payouts up to $500 are approved automatically and are generally processed much more quickly than larger payouts. Typically, payouts up to $500 are processed within 1-2 business days, while larger payouts make take up to 3-5 business days.
+Processing times can vary depending on:
+payout amount
+request volume,
+banking timelines,
+compliance reviews,
+weekends,
+and holidays.
+Purdia Capital generally processes payouts daily on business days.
+ACH transfers may take several business days to fully settle depending on the receiving institution. International wire transfers may also vary significantly depending on intermediary banks, country-specific banking systems, and receiving bank procedures.
+Purdia Capital cannot control delays caused by external banking systems after a payout has been sent successfully.
+Supported Payout Methods
+Purdia Capital currently supports:
+ACH transfers,
+Wise transfers (conducted via ACH),
+and international wire payments.
+Payouts are currently issued in USD only.
+Wise accounts function as ACH accounts for payout purposes, meaning both domestic and international traders may use Wise as an alternative to traditional international wire transfers.
+Some banks charge fees for receiving international wire payments. Any intermediary bank fees or receiving bank fees are the responsibility of the trader.
+Banking Information
+Traders are responsible for ensuring that all submitted payout information is accurate.
+Incorrect account numbers, routing information, SWIFT codes, or banking details may result in payout delays, rejected payments, or additional processing time.
+Purdia Capital is not responsible for delays caused by inaccurate banking information submitted by the trader.
+Compliance & Review
+Payout requests may occasionally require additional review before processing.
+This may include:
+identity verification,
+account review,
+banking verification,
+compliance review,
+or other operational checks.
+These reviews are a normal part of operating within regulated financial and banking environments and help maintain the security and integrity of the funding program.
+Final Notes
+Purdia Capital’s payout system is designed to remain straightforward, transparent, and operationally sustainable while supporting traders worldwide.
+If you experience unusual payout delays or have questions regarding payout methods or banking setup, please contact support for assistance.
+Previous Payout Eligibility Next Temp Sim Funded Account Payouts
+On this page
+Requesting a Payout
+Processing Times
+Supported Payout Methods
+Banking Information
+Compliance & Review
+Final Notes
+Purdia Capital Rules Knowledge base Terms Trading policy Risk disclosure Privacy Support
+Futures trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the investor's initial investment. Only risk capital—money that can be lost without jeopardizing one's financial security or lifestyle—should be used for trading. Only those individuals with sufficient risk capital should consider trading. Nothing contained herein is a solicitation or an offer to buy or sell futures, options, or forex. Past performance is not necessarily indicative of future results.
+All content published and distributed by Purdia Capital and its affiliates (collectively, the "Company") is to be treated as general information only. None of the information provided by the Company or contained herein is intended as investment advice, an offer or solicitation, or a recommendation, endorsement, or sponsorship of any security, company, or fund. Testimonials appearing on the Company's websites may not be representative of other clients or customers and are not a guarantee of future performance or success. Use of the information contained on the Company's websites is at your own risk. The Company and its partners, representatives, agents, employees, and contractors assume no responsibility or liability for any use or misuse of such information.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Since the trades have not been executed, the results may have under-or-over compensated for certain market factors, such as lack of liquidity. Simulated trading programs are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown or discussed within this site, support, and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own.
+This document was last updated on June 7, 2026.
+© 2026 Purdia Capital

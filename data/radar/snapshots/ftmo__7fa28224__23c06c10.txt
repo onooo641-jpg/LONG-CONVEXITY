@@ -1,6 +1,7 @@
 Quem é um FTMO Trader e como me torno um? | FTMO.com
-Oferta especial:
-20% de Desconto no $100K 1-Step Challenge
+FTMO Refer & Save:
+Ofereça 20%. Receba 20%.
+Saiba mais
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Como faço login na MT5?
 Como faço login na cTrader?
 Como faço login na TradingView?
 Aplicações & outros Serviços
+Como funciona o programa FTMO Refer & Save?
+Quem pode participar no programa FTMO Refer & Save?
 Para além de uma FTMO Account, fornecem mais algum valor aos traders?
 Oferecem um Free Trial?
 E quanto à psicologia do trading? Alguma ajuda aqui?
@@ -377,6 +380,7 @@ Assim que passares o Processo de Avaliação, os teus resultados forem confirmad
 FTMO Instant Account
 A FTMO Instant Account não inclui a fase FTMO Challenge nem a fase Verification. No entanto, os Objetivos de Trading aplicam-se. Os traders continuam a ter de cumprir o requisito de Consistência sem violarem a sua Regra de Perda Máxima nem a sua Regra de Perda Máxima Diária. Os resultados positivos na FTMO Account geram recompensas monetárias, desde que cumpras as regras.
 Pesquisas populares
+Como funciona o programa FTMO Refer & Save?
 Porque devo aderir à FTMO?
 Porque existe uma taxa?
 Quem é um FTMO Trader e como me torno um?

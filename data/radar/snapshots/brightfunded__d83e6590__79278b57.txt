@@ -35,7 +35,7 @@ An account that trades real CME capital. It starts at $0 and uses the same contr
 Go Live
 One of the two choices you get when you are invited to the Prime Program. You have 24 hours to choose, and if you do not answer, you go Live.
 Cash out
-The other choice. You receive 50% of the MLL of each eligible account, paid in full with no profit split. Your SIM Funded Accounts close and your open Evaluations are paused. After a 30-day cooldown, you can trade and buy again.
+The other choice. You receive 50% of the MLL of each eligible account, paid in full with no profit split. Your SIM Funded Accounts and your open Evaluations close. An open Evaluation is refunded if more than 50% of its MLL is left, the same rule as a SIM Funded Account that does not move. After a 30-day cooldown, you can buy again.
 Prime Ladder
 The levels you climb on a Live account: Copper, Bronze, Iron, Steel, Silver, Gold, Platinum and Diamond, from 10 to 80 winning days. Each level pays a cash bonus. A breach resets the ladder to zero.
 Prime Trader
@@ -150,9 +150,9 @@ Your Live account and the Prime Ladder
 ​
 GET FUNDED!
 Related Articles
-BrightPlus vs BrightCore: which plan is right for me?
 Max Loss Limit explained
 How to read your dashboard
+What changes between Evaluation and SIM Funded?
 BrightPlus: Max Loss Limit explained
 BrightCore: Max Loss Limit explained
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

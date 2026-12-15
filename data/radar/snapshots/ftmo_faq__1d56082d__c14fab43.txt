@@ -1,6 +1,7 @@
 ¿En qué se diferencian las distintas cuentas que ofrece FTMO? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -371,6 +374,7 @@ El producto 1-Step FTMO Challenge funciona con los mismos principios que el 2-St
 La FTMO Instant Account es un producto donde los resultados se consideran inmediatamente para la Recompensa disponible . Tenga en cuenta que aún debe cumplir con las reglas aplicables antes de realizar cualquier retiro de Recompensa.
 Además de estas cuentas de pago, también ofrecemos un Free Trial , en el que puede probar las plataformas de trading, las reglas o su estrategia.
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

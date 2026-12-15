@@ -1,6 +1,7 @@
 How does the FTMO technical infrastructure work? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -375,6 +378,7 @@ Does FTMO apply hidden markups or added slippage?
 We do not add hidden markups or additional slippage . Trades are executed according to the pricing visible on the trading platform. In the case of slippage, the executed price was affected due to the technical delay that we explained above. Slippage can be both positive and negative without any preference.
 How does copying trades affect FTMO Traders?
 In case FTMO wishes to replicate a client’s trades, the replication technology runs in a separate environment  without interfering with the client’s account. The trading conditions remain the same on the client’s platform, regardless of whether the client’s trades are replicated or not.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

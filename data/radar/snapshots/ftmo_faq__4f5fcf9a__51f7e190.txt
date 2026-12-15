@@ -347,6 +347,7 @@ FTMO Futures is based on a recurring monthly subscription , not a one-time fee. 
 There is no activation fee , and there are no hidden fees beyond the subscription.
 During the Evaluation, we also allow you to pay a Reset Fee. Upon payment of the Reset Fee, we will issue you a new Evaluation account which will have the same starting conditions as your original account under the same Subscription ID . The Reset Fee does not change the Billing Day applicable to your subscription and is non-refundable.
 More information about the pricing can be found in our pricing table or on our Trading Objectives and Rules page, in the Fee section.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

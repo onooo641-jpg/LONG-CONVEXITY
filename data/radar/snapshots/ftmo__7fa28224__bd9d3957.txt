@@ -1,6 +1,7 @@
 What is the application and approval process? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -369,6 +372,7 @@ We evaluate your suitability based on the quality of your responses, your online
 Applications are reviewed within 1 to 2 business days .
 If approved, you will receive an onboarding email with all the necessary details to start promoting FTMO.
 One application covers both programmes. When you first enter your Affiliate Dashboard after approval, you accept the Terms and Conditions of both the FTMO and the FTMO US Affiliate Programme. From then on, no additional step is needed to promote to US clients: switch your Affiliate Dashboard to the FTMO US view and your FTMO US affiliate link is ready there.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 What is the Discipline Score? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,6 +370,7 @@ What is the Discipline Score?
 The Discipline Score is a separate metric from the Consistency rule that applies to the 1-Step FTMO Challenge and FTMO Instant Account product.
 The Discipline Score is an informative metric in your Account MetriX that helps you evaluate consistency and better understand your trading behaviour based on individual trading-day results. A higher score indicates more evenly distributed and consistent performance over time.
 Please note that the Discipline Score does not affect eligibility for passing the FTMO Challenge or Verification phases, or eligibility for the Reward withdrawal on an FTMO Account.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

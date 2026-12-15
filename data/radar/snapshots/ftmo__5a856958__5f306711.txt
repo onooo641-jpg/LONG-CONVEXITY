@@ -1,6 +1,7 @@
 ¿Puedo mantener posiciones abiertas durante la noche o el fin de semana? | FTMO.com
-Oferta especial:
-20% de descuento en el 1-Step Challenge de $100K
+FTMO Recomienda y ahorra:
+Regala un 20 %. Recibe un 20 %.
+Más información
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -333,6 +334,8 @@ Plataformas
 ¿Cómo inicio sesión en cTrader?
 ¿Cómo inicio sesión en TradingView?
 Aplicaciones y otros Servicios
+¿Cómo funciona el programa FTMO Refer & Save?
+¿Quién puede participar en el programa FTMO Refer & Save?
 Además de la FTMO Account, ¿proveen algún otro tipo de valor para los traders?
 ¿Ofrecen un Free Trial?
 ¿Qué hay de la psicología? ¿Algún tipo de ayuda aquí?
@@ -372,6 +375,7 @@ ninguna cuenta en la fase de FTMO Challenge o Verification
 Con estas cuentas, puede mantener sus operaciones libremente durante cualquier cierre prolongado del mercado (por ejemplo, el fin de semana), siempre que se eviten las Prácticas de Trading Prohibidas .
 El horario de trading depende del instrumento específico y puede variar debido a las condiciones del mercado, días festivos u otros eventos. El horario de trading actual siempre está disponible directamente en la plataforma de trading y en la página de Símbolos y la página de Actualizaciones de Trading .
 Búsquedas populares
+¿Cómo funciona el programa FTMO Refer & Save?
 ¿Por qué debería unirme a FTMO?
 ¿Por qué hay una tarifa?
 ¿Quién es un FTMO Trader y cómo me convierto en uno?

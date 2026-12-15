@@ -1,6 +1,7 @@
 What is my affiliate code and how do traders use it? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,6 +370,7 @@ Affiliates at Silver level and above can choose a custom code of their own, and 
 Traders enter the code in the Affiliate code field at FTMO Futures checkout when buying a new Evaluation, separate from the Discount field. The account, including its subscription renewals and Account Resets, is then attributed to you even if the trader did not arrive through your link.
 The affiliate code does not change the price. It is not a discount code: discounts go in the separate Discount field, and a trader can use both an affiliate code and a discount code on the same order. The affiliate code’s only purpose is to credit the account to you.
 Affiliate codes are currently entered at FTMO Futures checkout only . For FTMO Challenge and FTMO Instant Account referrals, use your affiliate link. If a brand-new trader’s very first purchase is a Futures Evaluation with your code, they are paired to you as a trader and their later FTMO Challenge and FTMO Instant Account purchases are attributed to you as well. You cannot use your own code or link for your own purchases.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

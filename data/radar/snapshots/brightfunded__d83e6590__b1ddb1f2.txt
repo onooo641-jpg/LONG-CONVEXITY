@@ -2,9 +2,10 @@ BrightFunded | Futures Prop Firm – Get Funded to Trade
 Holiday Offer
 45% Off
 Code: BRIGHTMAS
-CFD
-New
+CFDs
 Futures
+Perps
+New
 Trading
 Payouts
 FAQ
@@ -14,6 +15,7 @@ Log In
 Get Funded
 CFDs
 Futures
+Perps
 Holiday Offer
 Code: BRIGHTMAS
 45% Off
@@ -146,7 +148,6 @@ Comparison Table
 Comparison Table
 CFDs
 Futures
-New!
 Trusted by Traders
 We've got a plan for everybody
 Easier, or cheaper? Build a Challenge that fits your strategy.
@@ -291,7 +292,6 @@ Doubles the most you can withdraw per day.
 Get paid every 3 days instead of every 5, with 3 winning days instead of 5.
 CFDs
 Futures
-New!
 Trusted by Traders
 We've got a plan for everybody
 Choose an Evaluation that suits your style.
@@ -769,6 +769,8 @@ Futures
 Futures Overview
 BrightPlus
 BrightCore
+Perps
+Perps Overview
 Trading
 How It Works
 FAQ
@@ -818,6 +820,8 @@ Futures
 Futures Overview
 BrightPlus
 BrightCore
+Perps
+Perps Overview
 Trading
 How It Works
 FAQ
@@ -867,6 +871,8 @@ Futures
 Futures Overview
 BrightPlus
 BrightCore
+Perps
+Perps Overview
 Trading
 How It Works
 FAQ

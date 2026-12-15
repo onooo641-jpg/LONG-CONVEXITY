@@ -6,7 +6,7 @@ All Collections
 Trading Rules
 What are the Daily Risk Limits and how do they work?
 What are the Daily Risk Limits and how do they work?
-November 2, 2026
+Updated today
 Daily Loss Limit Calculation:
 Alpha Pro 6% - Based on balance or equity, whichever is greater: 3%
 Alpha Pro 8% - Balance-based: 4%
@@ -17,6 +17,7 @@ Alpha One 12% - Based on balance or equity, whichever is greater: 5%
 Alpha Swing - Balance-based: 5%
 Alpha Three - Based on balance or equity, whichever is greater: 4%
 Alpha Direct - Based on balance or equity, whichever is greater: 3%
+Alpha 99 - Based on the highest end-of-day balance or equity, whichever is greater: 1%
 The daily loss limit is determined based on the percentages above, calculated from your starting balance and/or equity for each trading day.
 The starting balance and equity refer to the account balance and equity at the end of the trading day/beginning of the daily candle (broker time), which is 00:00 GMT+2 .
 Example for Alpha Pro 10% / Alpha Swing:

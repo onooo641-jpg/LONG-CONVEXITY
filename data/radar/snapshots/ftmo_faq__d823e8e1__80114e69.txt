@@ -1,6 +1,7 @@
 Wie lange dauert es, um ein FTMO Trader zu werden? | FTMO.com
-20% Rabatt-Special
-auf die $100K 1-Step Challenge
+FTMO Empfehlen & Sparen:
+20 % schenken. 20 % erhalten.
+Mehr erfahren
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -135,7 +136,6 @@ x-transition:leave="transition ease-in duration-200"
 x-transition:leave-start="opacity-0 transform translate-y-0"
 x-transition:leave-end="opacity-0 transform translate-y-10"
 >
-English only
 Get Started
 Futures Overview
 Enter FTMO Futures
@@ -333,6 +333,8 @@ Wie melde ich mich bei MT5 an?
 Wie melde ich mich bei cTrader an?
 Wie melde ich mich bei TradingView an?
 Apps & andere Dienstleistungen
+Wie funktioniert das FTMO Refer & Save-Programm?
+Wer kann am FTMO Refer & Save-Programm teilnehmen?
 Abgesehen von einem FTMO Account, bieten Sie noch weiteren Mehrwert für Trader?
 Bieten Sie ein Free Trial an?
 Wie sieht es mit der Handelspsychologie aus? Können Sie hier helfen?
@@ -377,6 +379,7 @@ Sobald Sie den Evaluierungsprozess bestanden haben und wir Ihre Ergebnisse best�
 Der Weg zum FTMO Trader über den FTMO Instant Account
 Der FTMO Instant Account enthält weder die FTMO Challenge noch die Verification-Phase. Die Handelsziele gelten jedoch. Trader müssen weiterhin die Konsistenz-Anforderung erfüllen, ohne ihre Regel zum Maximalen Verlust oder ihre Regel zum Maximalen Tagesverlust zu verletzen. Erfolgreiche Ergebnisse auf dem FTMO Instant Account zählen für die Geldbelohnung, sofern Sie die Regeln einhalten. Sie werden FTMO Trader, sobald Ihre erste Belohnung genehmigt wurde .
 Beliebte Suchanfragen
+Wie funktioniert das FTMO Refer & Save-Programm?
 Warum sollte ich FTMO beitreten?
 Warum gibt es eine Gebühr?
 Wer ist ein FTMO Trader und wie werde ich einer?

@@ -1,6 +1,7 @@
 What is FTMO? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -367,6 +370,7 @@ What is FTMO?
 FTMO is a project focused on identifying experienced traders with proven trading skills. To assess these abilities, we offer the 1-Step FTMO Challenge and 2-Step FTMO Challenge products, through which we evaluate trading performance and risk management. For highly experienced traders with strict risk management, we also offer the FTMO Instant Account .
 Upon successful completion of the relevant FTMO Challenge phase for the 1-Step FTMO Challenge product, or the FTMO Challenge and Verification phase for the 2-Step FTMO Challenge product, a trader may gain access to an FTMO Account, where rewards are paid based on achieved results, in accordance with the conditions of the respective product. For the FTMO Instant Account product, the results count immediately towards the reward amount, provided all rules are strictly followed.
 The trader’s journey is demanding, which is why we provide our clients with educational applications, detailed account analyses, and support from an experienced Trading Psychology Coach to help them continuously improve their trading performance.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

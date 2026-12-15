@@ -1,0 +1,120 @@
+Live Funded Account Payouts — Purdia Knowledge Base Purdia Capital Knowledge base Accounts Payouts Support Get Funded
+Payouts Search the knowledge base /
+Overview Getting Started Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Choosing the Right Account Type
+Setting Up Your Trading Account
+Max Drawdown Types
+What & When Can I Trade?
+How Many Accounts Can I Trade?
+Prohibited Countries
+Using the Purdia Dashboard
+Purdia Mobile App
+Funding Process Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Evaluation Phase
+Sim Funded Account
+Temp Sim Funded Account
+Live Funded Account
+Live Funded Account Onboarding
+Live Funded Account Scaling Plan
+Account Types Overview
+Choosing the Right Account Type
+Pro Evaluation
+EOD Evaluations
+Beginner Evaluations
+EOD Instant Funded Accounts
+Static Instant Funded Accounts
+Rules & Risk Management Overview
+The Daily Loss Limit (DLL)
+The Max Drawdown
+Max Drawdown Types
+What & When Can I Trade?
+Position Size Limits
+News Trading
+Automated & Copy Trading
+Live Funded Account Scaling Plan
+Permitted and Prohibited Trading Practices
+Trading Days & Profitable Days
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Percentage-Based Consistency Rule
+Protected Buffer
+Payouts Overview
+Payouts Overview
+Payout Eligibility
+Payout Processing & Methods
+Temp Sim Funded Account Payouts
+Live Funded Account Payouts
+Funded Trader Tax Information
+Platforms & Technical Support Overview
+Setting Up Your Trading Account
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Using the Purdia Dashboard
+Common Platform Errors
+Purdia Mobile App
+Policies & Compliance Overview
+Account Ownership & Household Restrictions
+Refund Policy
+Terms & Conditions
+Privacy Policy
+Fraud Prevention & Payment Verification
+How Many Accounts Can I Trade?
+Live Brokerage Approval Policy
+Prohibited Countries
+Affiliate Program Policies
+Automated & Copy Trading
+Order Execution & Slippage
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Trader Education Overview
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Order Execution & Slippage
+Contract Expiration & Rollover
+Purdia Pilot Overview
+Purdia Pilot Overview
+Pilot #001 - Pioneer
+Purdia Pilot FAQ
+Knowledge base Payouts Live Funded Account Payouts
+2 min read Updated May 28, 2026
+Live Funded Accounts (LFAs) are genuine live brokerage accounts trading real capital. Once a trader reaches the LFA stage, payouts remain available daily provided the account remains in good standing and maintains the required minimum balance thresholds.
+Live Funded Account (LFA) Payouts
+Summary
+Live Funded Accounts (LFAs) are genuine live brokerage accounts trading real capital. Once a trader reaches the LFA stage, payouts remain available daily provided the account remains in good standing and maintains the required minimum balance thresholds.
+Daily Payout Availability
+Eligible LFA traders may request payouts daily through the Purdia web dashboard or mobile app.
+However, payout eligibility does not remove the expectation of responsible account management and sustainable trading behavior.
+Some specific account types may have other requirements attached to payouts, and in that case these requirements will be listed with the other account specifications.
+Minimum Balance Thresholds
+All LFAs operate with a static minimum balance threshold set at breakeven plus $100. This additional buffer exists to help protect against slippage and execution fluctuations in live market conditions.
+For example, if an LFA starts with a $5,000 balance, the minimum balance threshold would be $100.
+As long as the account balance remains above the active threshold, payouts may continue to be requested. If the account balance falls below the threshold at any point, including during an open trade, the account fails immediately.
+Additional details regarding drawdown behavior and minimum balance thresholds can be found in the Max Drawdown Knowledgebase article.
+Responsible Payout Behavior
+The purpose of the LFA stage is long-term live trading and responsible capital management.
+While traders are free to request payouts, consistently withdrawing large portions of the account balance without maintaining a viable operating cushion may result in review of continued funding eligibility.
+The goal of the program is not simply to extract account balances as quickly as possible, but to identify traders capable of managing live capital responsibly over time.
+Purdia Capital reserves the right to review payout activity and account management behavior if an account appears operationally unsustainable.
+Final Notes
+The LFA stage represents the final stage of the Purdia Capital funding process and is designed around long-term live trading relationships.
+Traders who manage risk responsibly, maintain sustainable account balances, and demonstrate consistent performance may continue scaling and growing their accounts over time.
+Previous Temp Sim Funded Account Payouts Next Funded Trader Tax Information
+On this page
+Live Funded Account (LFA) Payouts
+Summary
+Daily Payout Availability
+Minimum Balance Thresholds
+Responsible Payout Behavior
+Final Notes
+Purdia Capital Rules Knowledge base Terms Trading policy Risk disclosure Privacy Support
+Futures trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the investor's initial investment. Only risk capital—money that can be lost without jeopardizing one's financial security or lifestyle—should be used for trading. Only those individuals with sufficient risk capital should consider trading. Nothing contained herein is a solicitation or an offer to buy or sell futures, options, or forex. Past performance is not necessarily indicative of future results.
+All content published and distributed by Purdia Capital and its affiliates (collectively, the "Company") is to be treated as general information only. None of the information provided by the Company or contained herein is intended as investment advice, an offer or solicitation, or a recommendation, endorsement, or sponsorship of any security, company, or fund. Testimonials appearing on the Company's websites may not be representative of other clients or customers and are not a guarantee of future performance or success. Use of the information contained on the Company's websites is at your own risk. The Company and its partners, representatives, agents, employees, and contractors assume no responsibility or liability for any use or misuse of such information.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Since the trades have not been executed, the results may have under-or-over compensated for certain market factors, such as lack of liquidity. Simulated trading programs are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown or discussed within this site, support, and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own.
+This document was last updated on June 7, 2026.
+© 2026 Purdia Capital

@@ -18,27 +18,27 @@ on Google
 Payout are processed by rise & Ξ ₿ ₮
 $51M+
 Total Payouts
-28,470+
+28,623+
 Payouts To Date
-$46,859
+$72,118
 Single Biggest Payout
-33m 4s
+1h 18m
 Last Payout
 $51M+
 Total Payouts
-28,470+
+28,623+
 Payouts To Date
-$46,859
+$72,118
 Single Biggest Payout
-33m 4s
+1h 18m
 Last Payout
 $51M+
 Total Payouts
-28,470+
+28,623+
 Payouts To Date
-$46,859
+$72,118
 Single Biggest Payout
-33m 4s
+1h 18m
 Last Payout
 The Payout Matrix
 Monthly Payout Volume
@@ -51,68 +51,68 @@ The Live Arena
 Top 10 Guardians
 These traders represent the pinnacle of discipline and execution.
 1
+Dec 15, 2026
+$72,118.00
+2
 Dec 08, 2026
 $46,859.00
-2
+3
 May 09, 2024
 $40,343.00
-3
+4
 Oct 13, 2026
 $39,669.00
-4
+5
 Oct 05, 2026
 $35,385.00
-5
+6
 Dec 01, 2026
 $35,325.00
-6
+7
 Oct 01, 2026
 $32,348.00
-7
+8
 May 03, 2024
 $32,000.00
-8
+9
 Oct 21, 2026
 $29,614.46
-9
+10
 Sep 05, 2026
 $29,155.00
-10
-Oct 15, 2026
-$27,000.00
 Latest Payouts
 Every payout is a testament to a trader's edge.
 Time
 Total Payouts
-33m 4s
-$236.68
+1h 18m
+$185.31
 View Proof
-33m 34s
-$102.03
+1h 19m
+$213.40
 View Proof
-33m 49s
-$218.25
+1h 19m
+$228.92
 View Proof
-34m 19s
-$210.39
+1h 20m
+$454.83
 View Proof
-34m 34s
-$204.72
+1h 20m
+$240.56
 View Proof
-35m 19s
-$169.85
+1h 21m
+$428.64
 View Proof
-35m 34s
-$114.94
+2h 23m
+$873.00
 View Proof
-36m 4s
-$480.15
+2h 25m
+$1,746.00
 View Proof
-36m 34s
-$380.24
+2h 27m
+$1,746.00
 View Proof
-37m 4s
-$143.17
+2h 27m
+$1,746.00
 View Proof
 Payouts
 Payouts Built for Speed
@@ -210,6 +210,6 @@ Privacy
 Refund
 Cookie settings
 ©2026 All Rights Reserved - Blue Guardian
-Blue Guardian Futures on PropFirm Compare We value your privacy
+We value your privacy
 We use cookies to run the site, analyse traffic, and support our marketing. You can accept all, reject non-essential cookies, or choose which categories to allow.
 Manage preferences Reject all Accept all

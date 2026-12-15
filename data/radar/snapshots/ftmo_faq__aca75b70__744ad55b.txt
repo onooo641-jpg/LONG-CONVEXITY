@@ -1,6 +1,7 @@
 Quelles sont les conditions requises pour un paiement d'affiliation ? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -331,6 +332,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -370,6 +373,7 @@ Solde minimum de payout : 50 € dans FTMO, 55 $ dans FTMO US.
 Une fois ces conditions remplies, vous pouvez configurer votre retrait. Les payouts FTMO sont disponibles par virement bancaire, Skrill ou crypto, en EUR, USD ou GBP. Les payouts FTMO US sont traités par virement bancaire (wire transfer), en USD.
 Vos soldes FTMO et FTMO US sont détenus séparément et ne peuvent pas être regroupés en un seul payout.
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

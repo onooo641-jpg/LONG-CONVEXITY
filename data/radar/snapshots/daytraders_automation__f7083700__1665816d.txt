@@ -33,7 +33,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Wealthcharts Connect WealthCharts to Rithmic Connect WealthCharts to Rithmic
 Follow this step-by-step guide to connect WealthCharts to Rithmic for Day Traders Evaluation or Pro Accounts.
-October 22, 2026
+Updated today
 Copy for LLM
 Step 1: Connect to Rithmic RTrader Pro
 Install Rithmic RTrader Pro
@@ -65,11 +65,11 @@ Click the blue "Login" button.
 Choose the Day Traders account (DT-xxxx-xx or PRO-DT-xxxx-xx) from the dropdown.
 Confirm "DayTraders Chicago" and "Connected" in the top WealthCharts info bar.
 You’re now connected and ready to trade with WealthCharts! For more workspace setup tips, consult the WealthCharts documentation.
-DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Disclaimer: WealthCharts is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from WealthCharts. For setup, feature or billing questions, please contact WealthCharts's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connect BookMap to Rithmic
+Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
-Can't Login, Rithmic
 Connecting Quantower to Rithmic
 Supported Platforms

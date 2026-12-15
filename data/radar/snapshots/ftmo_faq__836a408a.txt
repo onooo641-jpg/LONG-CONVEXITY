@@ -1,6 +1,7 @@
 What is FTMO Identity, and when do I complete it? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -368,6 +371,7 @@ The term “ FTMO Identity ” refers to FTMO’s identity verification process 
 For the 1-Step FTMO Challenge and 2-Step FTMO Challenge products, the FTMO Identity process becomes available after all applicable Trading Objectives of the Evaluation Process are met.
 For the FTMO Instant Account product, you complete FTMO Identity when you request your first Reward .
 If you already have a valid FTMO Identity, you will not be asked to create a new one . To see more information about FTMO Identity, see this FAQ .
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

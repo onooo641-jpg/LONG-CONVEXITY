@@ -1,6 +1,7 @@
 How does the commission approval process work? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -330,6 +331,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -373,6 +376,7 @@ Order not paid: an order was created using your link, but we have not yet receiv
 Processing: the trader has paid, and the commission is in the holding period awaiting approval.
 Accepted: the commission has been approved and is now in your balance, ready to be paid out.
 Rejected: the commission was not approved. A commission will be rejected if the order was cancelled or not paid, or if we manually rejected it for a rule violation, such as using an unauthorised promotion or attempting a self-referral.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

@@ -1,6 +1,7 @@
 What fees do you charge, and are they recurrent? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -332,6 +333,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -366,6 +369,7 @@ What fees do you charge, and are they recurrent?
 What fees do you charge, and are they recurrent?
 FTMO charges only a one-time purchase fee for the 1-Step FTMO Challenge, 2-Step FTMO Challenge, or FTMO Instant Account. We do not charge any additional or hidden fees .
 For the 2-Step FTMO Challenge , we will refund you the initial purchase fee once you request your first Reward withdrawal . For other products, the entry fee is not refundable.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?
