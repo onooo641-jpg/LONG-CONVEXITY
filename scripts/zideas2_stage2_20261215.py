@@ -43,7 +43,7 @@ def one(args):
 
 
 def main() -> int:
-    surv = sys.argv[1:]
+    surv = [a for a in sys.argv[1:] if a in Z2.VARIANTS]  # the #877 model imports append their own flags to argv
     need = ["Z", "ES", "YM"] + (["LDN"] if any("LDN" in s for s in surv) else [])
     with mp.get_context("fork").Pool(4) as pool:
         ZI._B.update(pool.map(ZI.build, [(b, True) for b in need], chunksize=1))
