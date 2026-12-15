@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 6b (2026-12-15)
-firm:npropedc firm:nproptime firm:nshark firm:ntsport firm:ntots firm:nuzo firm:nveridium firm:nwinb firm:nzenit firm:nyrm wait:dom
+# PROPSEARCH10 pass 7 (2026-12-15)
+firm:nfhero2 firm:n18th2 firm:nfli2 wait:dom
