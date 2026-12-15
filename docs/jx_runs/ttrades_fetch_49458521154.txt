@@ -1,0 +1,2 @@
+  XAUUSD BID 0/3987 61s missing 0
+  XAUUSD BID 500/3987 7904s missing 3
