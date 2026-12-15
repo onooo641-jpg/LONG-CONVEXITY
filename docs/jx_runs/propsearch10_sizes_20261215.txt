@@ -1,0 +1,23 @@
+PROPSEARCH10 Addendum B: Z on 50K/100K/150K, 5 accounts per firm; worse of on-time and 1 min late; net $/yr
+after firm costs, FX and CrossTrade; cash = max hole 2021-26 (incl. CrossTrade); ROI = 2024-26 $/yr / cash
+firm         size   risk   2021-23   2024-26     cash    ROI
+Lucid         50K  1,300    17,257    31,321   11,033   284%
+Lucid        100K  1,300    -6,551    16,344   43,309    38%
+Lucid        100K  1,950     5,704    24,153   62,816    38%
+Lucid        100K  2,925    -1,237      -652   60,785    -1%
+Lucid        150K  1,300    -6,359    17,369   38,502    45%
+Lucid        150K  1,950    -6,561    20,873   61,009    34%
+Lucid        150K  2,925     6,886    17,152   84,866    20%
+TTP Prime     50K  1,300    11,727    18,808   20,296    93%
+TTP Prime    100K  1,300   -15,650    18,054   46,916    38%
+TTP Prime    100K  1,950   -16,714    23,309   50,106    47%
+TTP Prime    100K  2,925     9,129    11,930   43,569    27%
+TTP Prime    150K  1,300   -19,603   -12,782   58,766   -22%
+TTP Prime    150K  1,950   -12,284    25,226   61,597    41%
+TTP Prime    150K  2,925   -15,978    21,349   72,030    30%
+Elevate X     50K  1,300    12,694    21,736   32,378    67%
+Elevate X 100K/150K not priced: target/loss/DLL not shown on an official page (prereg rule).
+Verdict (bigger size+risk chosen by 2021-23; PASS: 2021-23 >= 0, 2024-26 above the firm's 50K, ROI >= 49%)
+  Lucid       150K $2,925: 2021-23    6,886, 2024-26   17,152, cash  84,866, ROI   20% | 50K:   31,321 on  11,033 (284%) -> FAIL
+  TTP Prime   100K $2,925: 2021-23    9,129, 2024-26   11,930, cash  43,569, ROI   27% | 50K:   18,808 on  20,296 (93%) -> FAIL
+  Elevate X   no bigger size priced

@@ -111,3 +111,12 @@ Question: does a 100K or 150K account at Lucid, TTP Prime or Elevate X earn more
   same script, and ROI (2024-26 $/yr / max cash 2021-26) >= Topstep's Z ROI (49%, Stage A). A pass replaces the 50K at that
   firm (the account caps count accounts of every size together).
 - Script: `scripts/propsearch10_sizes_20261215.py`. Fails are not re-run.
+
+### Addendum B result (`docs/jx_runs/propsearch10_sizes_20261215.txt`, single run: fails are not re-run)
+| Firm | Chosen bigger cell (by 2021-23) | 2021-23 | 2024-26 $/yr | Cash | ROI | 50K Z $1,300 | Verdict |
+|---|---|---|---|---|---|---|---|
+| Lucid | 150K, $2,925 | 6,886 | 17,152 | 84,866 | 20% | 31,321 on 11,033 (284%) | FAIL |
+| TTP Prime | 100K, $2,925 | 9,129 | 11,930 | 43,569 | 27% | 18,808 on 20,296 (93%) | FAIL |
+| Elevate X | not priced | | | | | 21,736 on 32,378 (67%) | official target/loss/DLL not read yet (render pass 5) |
+Every 100K/150K cell at Lucid and TTP needs $38-85K cash and most lose in 2021-23: the bigger loss limit is not enough
+for Z at the scaled risk, and at $1,300 the slower target and fewer payouts cost more than the extra room saves. Keep 50K.
