@@ -2893,6 +2893,16 @@ def job_ufomc():
 JOBS["ufomc"] = job_ufomc
 
 
+def job_ufomchist():
+    import sys as _s
+    _s.path.insert(0, str(Path(__file__).resolve().parent))
+    from fetch_uncharted import job_ufomchist as _j
+    _j()
+
+
+JOBS["ufomchist"] = job_ufomchist
+
+
 def job_upumpprobe():
     import sys
     sys.path.insert(0, str(Path(__file__).parent))

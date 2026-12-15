@@ -6656,6 +6656,28 @@ def job_ufomc():
     print(f"  fomc: status {st}, {len(meetings)} meetings parsed", flush=True)
 
 
+def job_ufomchist():
+    """FOMC meetings 2016-2020 from the Federal Reserve's historical pages (ZIDEAS news filter; fomccalendars.htm only
+    covers the last five years). Writes data/public/fomc_hist.json: [{year, month_end, day_end, unscheduled}]; the
+    decision is on the meeting's last day."""
+    months = "January|February|March|April|May|June|July|August|September|October|November|December"
+    out = []
+    for y in range(2016, 2021):
+        url = f"https://www.federalreserve.gov/monetarypolicy/fomchistorical{y}.htm"
+        st, d = req(url, None, 60, {"Accept": "text/html", "User-Agent": "Mozilla/5.0"})
+        txt = _text(d if isinstance(d, str) else "")
+        n0 = len(out)
+        for m in re.finditer(rf"({months})(?:/({months}))?\s+(\d{{1,2}})(?:-(\d{{1,2}}))?\s*(\(unscheduled\))?\s*(?:Meeting|Conference Call)\s*-\s*(\d{{4}})", txt):
+            if int(m.group(6)) != y:
+                continue
+            out.append({"year": y, "month_end": m.group(2) or m.group(1), "day_end": int(m.group(4) or m.group(3)),
+                        "unscheduled": bool(m.group(5)) or "Conference Call" in m.group(0)})
+        print(f"  {url}: status {st}, {len(out) - n0} meetings", flush=True)
+        time.sleep(0.5)
+    (OUT / "fomc_hist.json").write_text(json.dumps(out))
+    print(f"  wrote fomc_hist.json: {len(out)} meetings", flush=True)
+
+
 def job_unewscal():
     """High-impact USD economic releases for the bot's news blackout (Finotive funded: no orders 2 min either side of
     high-impact news; Topstep: no full-size entry into major news). Source: the public ForexFactory weekly calendar
