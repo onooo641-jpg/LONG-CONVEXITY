@@ -319,12 +319,14 @@ FIRMS = {
                   "https://crosstrade.io/learn/risk-management/trailing-drawdown-survival-guide"], ()),
     "nwinb2": (["https://winbance.com/", "https://winbance.com/en", "https://winbance.com/en/faq", "https://winbance.com/faq",
                 "https://winbance.com/en/rules", "https://winbance.com/en/terms", "https://help.winbance.com/"], ("winbance.com",)),
+    "ps10ftmo3": (["https://ftmo.com/en/futures/trading-objectives-and-rules/", "https://ftmo.com/en/futures/",
+                   "https://ftmo.com/en/futures/faq/"], ()),
     "nfli2": (["https://flicapital.com/", "https://flicapital.com/tickblaze.html", "https://flicapital.com/terms.html", "https://dashboard.flicapital.com/challenges", "https://dashboard.flicapital.com/en/challenges/purchase?planid=124&category=35"], ()),
 }
-RAW_ALWAYS = {"nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
+EXPAND = {"ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
 CLICK = {"ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}

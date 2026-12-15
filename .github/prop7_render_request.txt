@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 8 (2026-12-15): newest-firm lists + Winbance rules
-firm:ps10news firm:nwinb2 wait:dom
+# PROPSEARCH10 pass 9: FTMO Futures official rules page (breach basis)
+firm:ps10ftmo3 wait:dom
