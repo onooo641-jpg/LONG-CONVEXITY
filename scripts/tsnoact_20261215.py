@@ -59,9 +59,9 @@ def hole(r, w):
 
 def boot(t, rng):
     """Whole trading days resampled with replacement, laid on the real calendar of trade days in order."""
-    day = t["entry_ts"].dt.floor("D")
+    day = pd.to_datetime(t["trading_date"])
     days = day.drop_duplicates().sort_values().to_numpy()
-    groups = {d: g for d, g in t.groupby(day)}
+    groups = {pd.Timestamp(d): g for d, g in t.groupby(day)}
     pick = rng.integers(0, len(days), len(days))
     parts = []
     for tgt, i in zip(days, pick):
@@ -69,6 +69,8 @@ def boot(t, rng):
         shift = pd.Timestamp(tgt) - pd.Timestamp(days[i])
         g["entry_ts"] += shift
         g["exit_ts"] += shift
+        g["trading_date"] = type(t["trading_date"].iloc[0])(pd.Timestamp(tgt).date()) if not isinstance(
+            t["trading_date"].iloc[0], pd.Timestamp) else pd.Timestamp(tgt)
         parts.append(g)
     return pd.concat(parts).sort_values("exit_ts").reset_index(drop=True)
 
