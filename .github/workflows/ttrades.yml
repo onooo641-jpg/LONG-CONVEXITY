@@ -1,0 +1,42 @@
+# TTRADES (docs/PREREG_TTRADES_20261215.md): fetch Dukascopy one-minute gold/oil (blocked from the sandbox by rate limits),
+# run the friend's A+ model twice (reproducibility), commit only the text output. Raw data is never committed.
+# Started by pushing .github/ttrades_request.txt.
+name: ttrades
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/ttrades_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: ttrades
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Fetch and run
+        run: |
+          mkdir -p docs/jx_runs
+          uv run python -m scripts.fetch_duka1m_20261215 XAUUSD LIGHTCMDUSD 2>&1 | tee docs/jx_runs/ttrades_fetch_${{ github.run_id }}.txt
+          uv run python -m scripts.fetch_duka1m_20261215 XAUUSD LIGHTCMDUSD 2>&1 | tail -8 | tee -a docs/jx_runs/ttrades_fetch_${{ github.run_id }}.txt
+          uv run python -m scripts.ttrades_20261215 > docs/jx_runs/ttrades_20261215.txt 2>&1
+          uv run python -m scripts.ttrades_20261215 > rerun.txt 2>&1
+          if cmp -s docs/jx_runs/ttrades_20261215.txt rerun.txt; then echo "RE-RUN: identical" >> docs/jx_runs/ttrades_20261215.txt; else echo "RE-RUN: DIFFERS" >> docs/jx_runs/ttrades_20261215.txt; fi
+          cat docs/jx_runs/ttrades_20261215.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs || true
+          git commit -m "ttrades: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
