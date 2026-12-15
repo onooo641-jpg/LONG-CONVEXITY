@@ -1,0 +1,104 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+PROPSEARCH10 Stage A: Z only, certain-only fills, worse of on-time and 1 min late; net $/yr after each firm's
+costs and FX; cash = max hole 2021-26; ROI = 2024-26 $/yr / cash. Each firm's own model and breach basis.
+
+firm                               accts   risk   2021-23   2024-26     cash     ROI
+Topstep 50K (baseline)                 1    900       278     1,046    4,828     22%
+Topstep 50K (baseline)                 1  1,300       115     2,197    4,786     46%
+Topstep 50K (baseline)                 3    900     1,182     3,487   14,484     24%
+Topstep 50K (baseline)                 3  1,300       692     6,938   14,357     48%
+Topstep 50K (baseline)                 5    900     2,087     5,928   24,140     25%
+Topstep 50K (baseline)                 5  1,300     1,269    11,679   23,929     49%
+Lucid (reference)                      1    900       167     3,854    3,927     98%
+Lucid (reference)                      1  1,300     2,981     5,794    2,084    278%
+Lucid (reference)                      5    900     3,189    21,624   19,635    110%
+Lucid (reference)                      5  1,300    17,257    31,321   10,420    301%
+TTP Prime (reference)                  1    900    -1,310     2,917    5,364     54%
+TTP Prime (reference)                  1  1,300     1,875     3,291    5,135     64%
+TTP Prime (reference)                  5    900    -4,196    16,938   21,332     79%
+TTP Prime (reference)                  5  1,300    11,727    18,808   20,296     93%
+DayTraders EOD $99                     1    900       368     1,073    6,957     15%
+DayTraders EOD $99                     1  1,300      -226       531    6,863      8%
+DayTraders EOD $99                     5    900     4,191     7,718   34,785     22%
+DayTraders EOD $99                     5  1,300     1,222     5,009   34,315     15%
+Elevate X Standard                     1    900         3     2,216    6,364     35%
+Elevate X Standard                     1  1,300     2,068     3,877    7,551     51%
+Elevate X Standard                     5    900     2,366    13,430   26,218     51%
+Elevate X Standard                     5  1,300    12,694    21,736   32,378     67%
+FTMO Growth                            1    900    -2,149       -19    8,439     -0%
+FTMO Growth                            1  1,300    -1,350      -665    9,827     -7%
+FTMO Growth                            3    900    -5,272     1,118   22,535      5%
+FTMO Growth                            3  1,300    -2,874      -818   26,833     -3%
+FTMO Pro                               1    900      -397     1,709    6,189     28%
+FTMO Pro                               1  1,300   -11,944   -12,990   36,701    -35%
+FTMO Pro                               3    900       -14     6,303   15,799     40%
+FTMO Pro                               3  1,300   -34,655   -37,794  106,783    -35%
+FTMO Growth close-only (info)          1    900       101     3,305    7,131     46%
+FTMO Growth close-only (info)          1  1,300       643     4,052    6,797     60%
+FTMO Growth close-only (info)          3    900     1,480    11,090   18,611     60%
+FTMO Growth close-only (info)          3  1,300     3,106    13,331   18,087     74%
+FTMO Pro close-only (info)             1    900     2,238     5,757    5,415    106%
+FTMO Pro close-only (info)             1  1,300   -11,944   -12,990   36,701    -35%
+FTMO Pro close-only (info)             3    900     7,889    18,448   13,477    137%
+FTMO Pro close-only (info)             3  1,300   -34,655   -37,794  106,783    -35%
+BluSky Launch                          1    900    -1,393       168    6,803      2%
+BluSky Launch                          1  1,300    -1,977    -1,813    8,623    -21%
+Boxcar Prime                           1    900    -2,294      -124   11,151     -1%
+Boxcar Prime                           1  1,300    -4,216    -2,684   12,658    -21%
+Boxcar Prime                           5    900    -9,119     1,730   50,151      3%
+Boxcar Prime                           5  1,300   -18,728   -11,066   57,315    -19%
+Finotive 1-Step                        1    900    -3,569      -739   13,573     -5%
+Finotive 1-Step                        1  1,300    -5,275    -2,381   15,999    -15%
+Finotive 1-Step                        5    900   -15,495    -1,345   62,261     -2%
+Finotive 1-Step                        5  1,300   -24,022    -9,552   74,028    -13%
+TradeDay EOD                           1    900      -276       971    6,345     15%
+TradeDay EOD                           1  1,300    -2,466    -2,065    8,810    -23%
+TradeDay EOD                           5    900       973     7,208   26,112     28%
+TradeDay EOD                           5  1,300    -9,976    -7,974   38,042    -21%
+TradeDay Intraday                      1    900       -99       768    6,017     13%
+TradeDay Intraday                      1  1,300    -2,155    -2,476    8,640    -29%
+TradeDay Intraday                      5    900     1,859     6,190   24,468     25%
+TradeDay Intraday                      5  1,300    -8,425   -10,026   37,209    -27%
+FFN STEADY                             1    900    -1,010      -228    6,219     -4%
+FFN STEADY                             1  1,300    -1,385      -227    5,560     -4%
+FFN STEADY                             5    900    -2,697     1,214   25,493      5%
+FFN STEADY                             5  1,300    -4,573     1,215   22,738      5%
+NextPropTrader                         1    900    -3,607    -1,802   15,280    -12%
+NextPropTrader                         1  1,300    -4,007      -871   20,430     -4%
+NextPropTrader                         5    900   -10,212    -1,186   57,462     -2%
+NextPropTrader                         5  1,300   -12,212     3,468   82,892      4%
+IQ Capital                             1    900    -2,101       799   11,023      7%
+IQ Capital                             1  1,300    -4,166       840   11,818      7%
+IQ Capital                             5    900    -8,155     6,345   55,115     12%
+IQ Capital                             5  1,300   -18,479     6,551   59,090     11%
+Bulenox Momentum Opt 2                 1    900    -3,602    -1,531   12,124    -13%
+Bulenox Momentum Opt 2                 1  1,300    -3,972      -472   12,866     -4%
+Bulenox Momentum Opt 2                 5    900   -10,857      -504   43,584     -1%
+Bulenox Momentum Opt 2                 5  1,300   -12,710     4,794   47,254     10%
+Bulenox Qualification Opt 2            1    900    -3,412      -913   10,223     -9%
+Bulenox Qualification Opt 2            1  1,300    -2,654    -1,397   10,479    -13%
+Bulenox Qualification Opt 2            5    900    -9,907     2,589   30,109      9%
+Bulenox Qualification Opt 2            5  1,300    -6,116       168   35,967      0%
+
+Verdict (cap count; risk chosen by 2021-23; bar: 2024-26 >= $3,000, 2021-23 >= 0, ROI >= Topstep's Z ROI at the same risk and account count)
+  Topstep 50K (baseline)             Z $900 x5: 2021-23    2,087, 2024-26    5,928, cash  24,140, ROI   25% vs Topstep   25% -> info
+  Lucid (reference)                  Z $1,300 x5: 2021-23   17,257, 2024-26   31,321, cash  10,420, ROI  301% vs Topstep   49% -> info
+  TTP Prime (reference)              Z $1,300 x5: 2021-23   11,727, 2024-26   18,808, cash  20,296, ROI   93% vs Topstep   49% -> info
+  DayTraders EOD $99                 Z $900 x5: 2021-23    4,191, 2024-26    7,718, cash  34,785, ROI   22% vs Topstep   25% -> FAIL
+  Elevate X Standard                 Z $1,300 x5: 2021-23   12,694, 2024-26   21,736, cash  32,378, ROI   67% vs Topstep   49% -> PASS
+  FTMO Growth                        Z $1,300 x3: 2021-23   -2,874, 2024-26     -818, cash  26,833, ROI   -3% vs Topstep   48% -> FAIL
+  FTMO Pro                           Z $900 x3: 2021-23      -14, 2024-26    6,303, cash  15,799, ROI   40% vs Topstep   24% -> FAIL
+  FTMO Growth close-only (info)      Z $1,300 x3: 2021-23    3,106, 2024-26   13,331, cash  18,087, ROI   74% vs Topstep   48% -> info
+  FTMO Pro close-only (info)         Z $900 x3: 2021-23    7,889, 2024-26   18,448, cash  13,477, ROI  137% vs Topstep   24% -> info
+  BluSky Launch                      Z $900 x1: 2021-23   -1,393, 2024-26      168, cash   6,803, ROI    2% vs Topstep   22% -> FAIL
+  Boxcar Prime                       Z $900 x5: 2021-23   -9,119, 2024-26    1,730, cash  50,151, ROI    3% vs Topstep   25% -> FAIL
+  Finotive 1-Step                    Z $900 x5: 2021-23  -15,495, 2024-26   -1,345, cash  62,261, ROI   -2% vs Topstep   25% -> FAIL
+  TradeDay EOD                       Z $900 x5: 2021-23      973, 2024-26    7,208, cash  26,112, ROI   28% vs Topstep   25% -> PASS
+  TradeDay Intraday                  Z $900 x5: 2021-23    1,859, 2024-26    6,190, cash  24,468, ROI   25% vs Topstep   25% -> PASS
+  FFN STEADY                         Z $900 x5: 2021-23   -2,697, 2024-26    1,214, cash  25,493, ROI    5% vs Topstep   25% -> FAIL
+  NextPropTrader                     Z $900 x5: 2021-23  -10,212, 2024-26   -1,186, cash  57,462, ROI   -2% vs Topstep   25% -> FAIL
+  IQ Capital                         Z $900 x5: 2021-23   -8,155, 2024-26    6,345, cash  55,115, ROI   12% vs Topstep   25% -> FAIL
+  Bulenox Momentum Opt 2             Z $900 x5: 2021-23  -10,857, 2024-26     -504, cash  43,584, ROI   -1% vs Topstep   25% -> FAIL
+  Bulenox Qualification Opt 2        Z $1,300 x5: 2021-23   -6,116, 2024-26      168, cash  35,967, ROI    0% vs Topstep   49% -> FAIL
+EXIT 0
+RE-RUN 2026-12-15: identical output.

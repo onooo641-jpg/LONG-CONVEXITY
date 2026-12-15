@@ -42,3 +42,23 @@ firms are listed first, but every modelled firm open to Malaysia with bots allow
 ## Records
 Output `docs/jx_runs/propsearch10_20261215.txt`; ledger, CANDIDATES and NOTES_JX rows. A PASS is re-run once (identical) and
 goes into Jx's one batched question with its $/yr; nothing is bought.
+
+## Stage A result (2026-12-15, `docs/jx_runs/propsearch10_20261215.txt`, re-run identical)
+First run crashed at the verdict print (no Topstep row for 3 accounts); fixed mechanically (Topstep priced at 1/3/5
+accounts), table unchanged, then run twice.
+| Firm (cap) | Chosen Z cell | 2021-23 | 2024-26 $/yr | cash | ROI | Topstep ROI | Verdict |
+|---|---|---|---|---|---|---|---|
+| **Elevate X Standard (5)** | $1,300 | 12,694 | **21,736** | 32,378 | **67%** | 49% | **PASS** |
+| TradeDay EOD (5) | $900 | 973 | 7,208 | 26,112 | 28% | 25% | PASS (marginal) |
+| TradeDay Intraday (5) | $900 | 1,859 | 6,190 | 24,468 | 25% | 25% | PASS (tie, marginal) |
+| FTMO Pro (3), open-P&L breach | $900 | −14 | 6,303 | 15,799 | 40% | 24% | FAIL (2021-23 by $14) |
+| FTMO Pro (3), close-only (info) | $900 | 7,889 | 18,448 | 13,477 | 137% | 24% | info: decided by FTMO's breach basis |
+| DayTraders $99, FTMO Growth, BluSky, Boxcar, Finotive, FFN, NextProp, IQ, Bulenox Opt 2 | | | | | | | FAIL |
+References (Z, 5 accounts, $1,300): Lucid $31,321 on $10,420 (301%); TTP $18,808 on $20,296 (93%); Topstep $11,679 on $23,929 (49%).
+- Elevate X: the only clear new pass. Risks from its register entry: coordinated/on-behalf trading clause (Z is the friend's
+  code run by Jx), high-impact news flat window in Phase 2 (NEARMISS9: Z $1,300 unaffected), $10,000 per-account cap then
+  live review (modelled as account end), commission assumed $1.24/micro. 2010-15 loses ~$1.7-2.0K/yr (NEARMISS9), as all Z plans.
+- TradeDay passes only because Topstep's Z $900 baseline is weak (25%); its register also has "multiple users making the
+  same trades → all shut down" and the Funded-Live purchase ban. Listed, not recommended over Elevate/TTP.
+- FTMO Pro: next step is FTMO's own balance-vs-equity article (render pass 2). FTMO also bans replicating decisions that
+  originate from someone else (Z is the friend's algorithm): strong risk regardless of the breach basis.
