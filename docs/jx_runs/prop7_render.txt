@@ -1,12 +1,15 @@
-ps10ftmo https://ftmo.com/en/futures/faq/ftr-what-is-the-difference-between-balance-and-equity/: 200, text 3863
-ps10ftmo https://ftmo.com/en/faq/futures/ftr-what-is-the-difference-between-balance-and-equity/: 200, text 3863
-ps10ftmo https://ftmo.com/en/futures/trading-objectives-and-rules/: 200, text 2817
-ps10ftmo https://ftmo.com/en/futures/faq/ftr-what-are-the-trading-objectives/: 200, text 4839
-ps10tenfour https://intercom.help/10-four-7b8055c6eaf7/en/: 404, text 9
-ps10tenfour https://intercom.help/10-four-7b8055c6eaf7/en/articles/13729946-what-is-10-four: 404, text 9
-ps10tenfour https://intercom.help/10-four-7b8055c6eaf7/en/articles/13727500-are-there-any-countries-where-futures-trading-is-restricted: 404, text 9
-ps10tenfour https://10four.com/: 200, text 2363
-ps10tenfour https://www.10four.com/: 200, text 2363
-ps10tenfour https://propfirmmap.com/blog/10four-review: 200, text 11683
-ps10tenfour https://10four.com/terms: 200, text 10737
-wrote prop7_render_ps10ftmo_ps10tenfour.json.gz: 11 pages
+ps10apex2 https://apextraderfunding.com/help-center/getting-started/prohibited-activities: 403, text 269
+ps10apex2 https://apextraderfunding.com/help-center/additional-helpful-items/new-products/: 403, text 269
+ps10apex2 https://apextraderfunding.com/help-center/billing/evaluation-plan-fees-and-access-explained/: 200, text 5537
+ps10apex2 https://apextraderfunding.com/help-center/billing/pa-activation-process-deadline-explained/: 403, text 269
+ps10apex2 https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/: 403, text 269
+ps10apex2 https://apextraderfunding.com/help-center/additional-helpful-items/daily-loss-limit-explained/: 403, text 269
+ps10apex2 https://apextraderfunding.com/help-center/additional-helpful-items/50-consistency-requirement/: 200, text 3598
+ps10apex2 https://apextraderfunding.com/help-center/getting-started/restricted-countries/: 403, text 269
+ps10apex2 https://apextraderfunding.com/help-center/tradovate/tradovate-group-copier/: 403, text 269
+ps10apex2 https://apextraderfunding.com/: 403, text 269
+ps10atlas https://elevatexfutures.com/: 200, text 13498
+ps10tradeify2 https://help.tradeify.co/en/articles/10495888-rules-restricted-countries: 403, text 264
+ps10tradeify2 https://intercom.help/tradeify-test/en/articles/11807996-rules-restricted-countries: 404, text 202
+ps10tradeify2 https://help.tradeify.co/en/: 403, text 264
+wrote prop7_render_ps10apex2_ps10atlas_ps10tradeify2.json.gz: 14 pages
