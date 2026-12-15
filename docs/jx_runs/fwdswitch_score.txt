@@ -1,0 +1,10 @@
+FWDSWITCH forward scorer: rows 2026-12-11..2026-12-14, Z filled trades 2/80, gate date 2027-06-01: NOT JUDGED YET (report only)
+
+  model   days  fills  total R  mean R/day  vs Z: t   Holm p  R1  R2
+  Z          2      2    -0.04      -0.022
+  W          2      2    -2.01      -1.007     0.00    1.000   -   -
+  868a       2      2    -0.52      -0.258     0.00    1.000   -   -
+  868c       2      2    -0.52      -0.258     0.00    1.000   -   -
+  872i       2      1     0.42       0.212     0.00    1.000   -   -
+
+  Rule 3 (Lucid replay) runs with --judge once the gate is open. Nothing is acted on before then.
