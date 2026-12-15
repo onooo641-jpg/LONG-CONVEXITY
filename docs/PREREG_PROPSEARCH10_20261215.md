@@ -120,3 +120,13 @@ Question: does a 100K or 150K account at Lucid, TTP Prime or Elevate X earn more
 | Elevate X | not priced | | | | | 21,736 on 32,378 (67%) | official target/loss/DLL not read yet (render pass 5) |
 Every 100K/150K cell at Lucid and TTP needs $38-85K cash and most lose in 2021-23: the bigger loss limit is not enough
 for Z at the scaled risk, and at $1,300 the slower target and fewer payouts cost more than the extra room saves. Keep 50K.
+
+## Stage 0, render passes 4-5 (2026-12-15; `prop7_render_ps10dir2.json.gz`, `prop7_render_ps10dir3_ps10elite_ps10elev100_ps10velo.json.gz`)
+| Firm / source | Outcome | Evidence |
+|---|---|---|
+| FuturesElite (Quantum SRL, Italy) | KILL (bots, recycling) | Official FAQ "Allowed and prohibited trading practices" (updated 13 Oct 2026): "Not allowed: Fully automated trading with AI or bots" and "Account flipping and rolling: ... buying many accounts and gambling until one hits". Malaysia is **not** on its 10 Dec 2026 restricted list (third-party H2T was wrong); Elite plan breach is on the daily close (Lucid-like), $1,200 optional DLL - but the bot and rolling bans decide |
+| Velotrade | KILL | velotrade.com: perpetuals prop (prices from KuCoin), not CME futures |
+| Vest Markets (whichprop) | KILL | no API on any Evaluation/Funded account (third-party summary of its terms); not a CME futures prop with NinjaTrader |
+| Elevate X 100K/150K | not priced | official pages show price, payout per session ($3,500/$5,000), caps ($17,500/$25,000) and buffers ($103,500/$155,000) but not the target, trailing loss or DLL (size toggle cannot be clicked by the renderer; terms PDF is a download). Prereg rule: not priced. Lucid and TTP 100K/150K both fail by wide margins (Addendum B) |
+| PropFirmMatch Malaysia list (19 firms), CrossTrade (17), propfirmcorner (31), whichprop (25), prop-memo (28), trackytrade (16), pipback/proptradingvibes/miltraders EOD lists | no new firm | every name already settled in the repo |
+| propfirmmap platform lists (Volumetrica/NinjaTrader/Tradovate/Rithmic) + FundedFast Volumetrica list | **27 names new to the repo** | 18th Street Trading, Astrofund, Atlas Funded, BestProp4U, CypherTicks, DojoTraders, Emerge Profit, FLI Capital, FundedHero Futures, Iceberg Funding, Kingdom Wealth Funding, Lvlup Futures, Miltraders, NETRICO, PropEd Capital, PropTime USA, Shark Futures, Solo Clash, Sparrow Funding (Talon Futures), TradePath Funding, TradeSport, Trader on the Street, Uzo Markets, Veridium Trading, Vertex Funding, Winbance, Zenit Funding (+ YRM Prop, not selling per prop-memo). Official sites rendered in passes 6a/6b |
