@@ -144,3 +144,16 @@ for Z at the scaled risk, and at $1,300 the slower target and fewer payouts cost
 | BestProp4U | KILL | cTrader (forex/CFD); terms ban "automated trading systems (EAs) or third-party strategies that facilitate copy trading" |
 | Emerge Profit | not read | Cloudflare check page; not worked around |
 | Astrofund | not read | empty pages (135 chars) |
+
+## Stage 0, render pass 6b (2026-12-15; `prop7_render_npropedc_..._nyrm.json.gz`, official sites)
+| Firm | Outcome | Evidence (official unless marked) |
+|---|---|---|
+| Shark Futures | KILL (Malaysia) | official help article 13934578 lists Malaysia as a restricted country |
+| TradeSport | deprioritised | trailing loss follows intraday equity (no Lucid-like edge) |
+| Veridium Trading | deprioritised | intraday equity trailing |
+| Uzo Markets / Zenit Funding | KILL (no bot path) | MT5 / ATAS / Volumetrica only, no NinjaTrader/Rithmic/Tradovate route |
+| YRM Prop | KILL | not selling |
+| Trader on the Street | not read | no rules on rendered pages |
+| **PropEd Capital** | open (breach basis unknown) | Sanctions-list countries only (Malaysia OK); "EAs / Bots / Automated" among allowed styles; max 5 funded accounts; bans coordinated hedging incl. opposite NQ/ES across own accounts. Standard Eval 50K $175, $2,000 EOD drawdown, $0 buffer, 40% consistency, 80% split, payout min $500 / cap $2,000 biweekly. Platform Onyx/Nexus Connect (browser); terms: "Traders may use supported third-party Rithmic screens at their own cost" (NinjaTrader-over-Rithmic plausible, not named). Breach timing "per account agreement" (not public) |
+| PropTime USA | open (odd) | OFAC only; automation allowed on Funded Futures; four phases, 9% target each, 5% trailing on EOD balance, 14 idle days = breach; DXFutures/Volumetrica, Rithmic on request for $100 (Prop Account LLC back office) |
+| Winbance | open | NinjaTrader/Quantower/R|Trader via Rithmic; one-time payment; rules/countries not on rendered pages |
