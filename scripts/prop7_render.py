@@ -248,6 +248,26 @@ FIRMS = {
     "ps10tradeify2": (["https://help.tradeify.co/en/articles/10495888-rules-restricted-countries",
                        "https://intercom.help/tradeify-test/en/articles/11807996-rules-restricted-countries",
                        "https://help.tradeify.co/en/"], ("help.tradeify.co",)),
+    # PROPSEARCH10 pass 4 (2026-12-15): bigger directories and Malaysia-filtered lists, to find futures firms not yet in
+    # the repo (names only; rules are then read from each firm's own pages)
+    "ps10dir2": (["https://fundedfast.com/business/vendors/volumetrica",
+                  "https://damnpropfirms.com/prop-firms-for-malaysia/",
+                  "https://propfirmmatch.com/futures/prop-firm-lists/countries/malaysia",
+                  "https://propfirmmatch.com/futures/prop-firm-lists/restricted-countries/malaysia",
+                  "https://propfirmmatch.com/futures/prop-firm-lists/platforms/volumetrica-trading",
+                  "https://propfirmmatch.com/futures/prop-firm-lists/platforms/ninjatrader",
+                  "https://propfirmmatch.com/futures/prop-firm-lists/platforms/tradovate",
+                  "https://propfirmmatch.com/futures/prop-firm-lists/platforms/rithmic",
+                  "https://propfirmmap.com/firms-by-platform/volumetrica",
+                  "https://propfirmmap.com/firms-by-platform/ninjatrader",
+                  "https://propfirmmap.com/firms-by-platform/tradovate",
+                  "https://propfirmmap.com/firms-by-platform/rithmic",
+                  "https://thegodfunded.com/en/lists/", "https://thegodfunded.com/en/lists/platforms/volumetrica/",
+                  "https://www.babypips.com/prop-firms/directory/futures",
+                  "https://crosstrade.io/prop-funding", "https://volumetricatrading.com/en/futurespropfirm",
+                  "https://saveonpropfirms.com/tools/country-checker/malaysia",
+                  "https://proptradingvibes.com/best-prop-firms/malaysia",
+                  "https://fundedfast.com/", "https://fundedfast.com/business/vendors"], ("fundedfast.com/business",)),
 }
 RAW_ALWAYS = {"ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
