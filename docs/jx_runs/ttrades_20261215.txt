@@ -1,0 +1,66 @@
+  done GC 4H/15m: 311 trades
+  done GC 1H/5m: 803 trades
+  done CL 4H/15m: 277 trades
+  done CL 1H/5m: 734 trades
+
+=== Per cell: IN window (2024-12..2026-11, the pack's) and OUT window (2016-01..2024-11, the test) ===
+CL   1H/5m   IN  gross: n  150 ( 75.7/yr) win 32.7% mean -0.020R t -0.17 sum    -3.0R
+                  flat0.1R: n  150 ( 75.7/yr) win 32.7% mean -0.120R t -1.04 sum   -18.0R
+                  realistic: n  150 ( 75.7/yr) win 32.7% mean -0.317R t -2.70 sum   -47.5R  (median cost 0.231R)
+CL   1H/5m   OUT gross: n  584 ( 65.8/yr) win 31.7% mean -0.048R t -0.83 sum   -28.0R
+                  flat0.1R: n  584 ( 65.8/yr) win 31.7% mean -0.148R t -2.56 sum   -86.4R
+                  realistic: n  584 ( 65.8/yr) win 31.7% mean -0.429R t -7.21 sum  -250.7R  (median cost 0.300R)
+CL   4H/15m  IN  gross: n   54 ( 27.9/yr) win 50.0% mean +0.500R t +2.43 sum   +27.0R <- promoted
+                  flat0.1R: n   54 ( 27.9/yr) win 50.0% mean +0.400R t +1.94 sum   +21.6R
+                  realistic: n   54 ( 27.9/yr) win 50.0% mean +0.350R t +1.73 sum   +18.9R  (median cost 0.111R)
+CL   4H/15m  OUT gross: n  223 ( 25.3/yr) win 35.0% mean +0.044R t +0.46 sum    +9.9R <- promoted
+                  flat0.1R: n  223 ( 25.3/yr) win 35.0% mean -0.056R t -0.58 sum   -12.4R
+                  realistic: n  223 ( 25.3/yr) win 35.0% mean -0.176R t -1.82 sum   -39.3R  (median cost 0.176R)
+GC   1H/5m   IN  gross: n  172 ( 87.3/yr) win 38.4% mean +0.151R t +1.35 sum   +26.0R <- promoted
+                  flat0.1R: n  172 ( 87.3/yr) win 38.4% mean +0.051R t +0.46 sum    +8.8R
+                  realistic: n  172 ( 87.3/yr) win 38.4% mean +0.095R t +0.85 sum   +16.4R  (median cost 0.049R)
+GC   1H/5m   OUT gross: n  631 ( 71.1/yr) win 28.8% mean -0.135R t -2.50 sum   -85.5R <- promoted
+                  flat0.1R: n  631 ( 71.1/yr) win 28.8% mean -0.235R t -4.35 sum  -148.6R
+                  realistic: n  631 ( 71.1/yr) win 28.8% mean -0.330R t -6.03 sum  -208.2R  (median cost 0.155R)
+GC   4H/15m  IN  gross: n   52 ( 26.6/yr) win 36.5% mean +0.096R t +0.48 sum    +5.0R
+                  flat0.1R: n   52 ( 26.6/yr) win 36.5% mean -0.004R t -0.02 sum    -0.2R
+                  realistic: n   52 ( 26.6/yr) win 36.5% mean +0.065R t +0.32 sum    +3.4R  (median cost 0.028R)
+GC   4H/15m  OUT gross: n  259 ( 29.4/yr) win 32.4% mean -0.027R t -0.31 sum    -7.0R
+                  flat0.1R: n  259 ( 29.4/yr) win 32.4% mean -0.127R t -1.45 sum   -32.9R
+                  realistic: n  259 ( 29.4/yr) win 32.4% mean -0.143R t -1.63 sum   -37.0R  (median cost 0.094R)
+
+=== OUT window by year, realistic cost (promoted cells) ===
+GC 1H/5m
+           count    sum  mean
+entry_utc                    
+2016          76 -39.27 -0.52
+2017          47 -29.95 -0.64
+2018          73 -24.79 -0.34
+2019          64 -36.21 -0.57
+2020          79  -9.51 -0.12
+2021          78 -17.85 -0.23
+2022          85 -10.98 -0.13
+2023          66 -23.26 -0.35
+2024          68 -21.78 -0.32
+2025          84  15.23  0.18
+2026          83   6.52  0.08
+CL 4H/15m
+           count    sum  mean
+entry_utc                    
+2016          21  -7.73 -0.37
+2017          22  -4.71 -0.21
+2018          30 -10.80 -0.36
+2019          35 -10.61 -0.30
+2020          28 -13.59 -0.49
+2021          20   8.30  0.41
+2022          24   9.89  0.41
+2023          27  -1.79 -0.07
+2024          17  -6.34 -0.37
+2025          23   5.05  0.22
+2026          30  11.98  0.40
+
+=== Stage 1 verdict (kill if OUT mean realistic R <= 0) ===
+GC 1H/5m: OUT mean -0.330R over 631 trades -> KILLED
+CL 4H/15m: OUT mean -0.176R over 223 trades -> KILLED
+VERDICT: FAIL (both promoted cells killed)
+RE-RUN: identical

@@ -1,0 +1,63 @@
+quote GC.v.0 ohlcv-1m 2016-01-01..2026-12-01: $13.90
+quote CL.v.0 ohlcv-1m 2016-01-01..2026-12-01: $13.96
+quote total: $27.86 (cap $36.00)
+  GC 2016-01-01: 347990 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2017-11-13 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2017-01-01: 346699 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2018-10-21 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2018-01-01: 347107 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2019-01-15 (degraded), 2019-02-22 (degraded), 2019-03-13 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2019-01-01: 348036 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2020-02-27 (degraded), 2020-02-28 (degraded), 2020-05-05 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2020-01-01: 350083 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2021-12-05 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2021-01-01: 348357 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2022-01-02 (degraded), 2022-11-06 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2022-01-01: 349732 rows
+  GC 2023-01-01: 346674 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2024-09-18 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2024-01-01: 351320 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2025-09-17 (degraded), 2025-09-24 (degraded), 2025-11-28 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2025-01-01: 350874 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2026-01-31 (degraded), 2026-03-15 (degraded), 2026-03-16 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  GC 2026-01-01: 320931 rows
+wrote GC: 3807803 rows 2016-01-03 23:00:00+00:00 .. 2026-11-30 23:59:00+00:00, contracts 56
+  CL 2016-01-01: 351618 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2017-11-13 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2017-01-01: 349402 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2018-10-21 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2018-01-01: 351877 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2019-01-15 (degraded), 2019-02-22 (degraded), 2019-03-13 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2019-01-01: 351933 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2020-02-27 (degraded), 2020-02-28 (degraded), 2020-05-05 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2020-01-01: 350429 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2021-12-05 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2021-01-01: 352233 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2022-01-02 (degraded), 2022-11-06 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2022-01-01: 350548 rows
+  CL 2023-01-01: 348882 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2024-09-18 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2024-01-01: 349143 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2025-09-17 (degraded), 2025-09-24 (degraded), 2025-11-28 (degraded). See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2025-01-01: 346890 rows
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/fetch_databento_ttrades.py:39: BentoWarning: The streaming request contained one or more days which have reduced quality: 2026-01-31 (degraded), 2026-03-15 (degraded), 2026-03-16 (degraded)... See: https://databento.com/docs/api-reference-historical/metadata/metadata-get-dataset-condition
+  df = c.timeseries.get_range(symbols=[s], start=s0, end=s1, **kw).to_df()
+  CL 2026-01-01: 320998 rows
+wrote CL: 3823953 rows 2016-01-03 23:00:00+00:00 .. 2026-11-30 23:59:00+00:00, contracts 132
