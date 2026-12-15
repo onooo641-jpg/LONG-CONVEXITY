@@ -107,3 +107,19 @@ A Stage 1 survival is never a pass.
 - **Unchanged:** the rule, the windows (IN 2024-12..2026-11, OUT 2016-01..2024-11), the promoted cells, and the kill
   criterion.
 - The Dukascopy CFD path is dropped. Its one finished chunk is not used.
+
+## Result (2026-12-15; `docs/jx_runs/ttrades_20261215.txt`, RE-RUN identical): FAIL
+- **Replication:** the port matches the pack's own 2-year window within 1–2 trades per cell:
+  - CL 4H/15m: 54 trades / 50.0% / +27.0R, against the pack's 55 / 49.1% / +26.0R.
+  - GC 1H/5m: 172 / 38.4% / +26.0R, against 174 / 40.2% / +36.0R.
+  - MNQ: 161 / 32.9%, against 163 / 31.9%.
+- **OUT 2016-01..2024-11, after realistic cost:**
+  - GC 1H/5m: −0.330R per trade over 631 trades, t −6.0. It is negative even gross (t −2.5), and negative in every
+    year 2016–24.
+  - CL 4H/15m: −0.176R per trade over 223 trades, t −1.8. Gross is +0.044R, which costs erase.
+- **Both promoted cells are killed. Stage 2 is not run.**
+- **Why the pack looked good:** both cells were picked from 10 on a 2-year window. In the by-year table, gold is
+  positive only in 2025–26, which is that window. (The table's 2025 and 2026 rows are IN-window rows printed with the
+  OUT years.)
+- **Data:** Databento GC.v.0 + CL.v.0 ohlcv-1m, 2016-01..2026-11, $27.86 of credit (Jx approved up to $40). Databento
+  flagged a few degraded days; they are kept.
