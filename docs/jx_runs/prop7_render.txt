@@ -1,9 +1,5 @@
-ofp43 https://ofpfunding.com/?plan=plus: 200, text 51155
-ofp43 https://ofpfunding.com/trading-rules/: 200, text 6399
-ofp43 https://ofpfunding.com/trading-rules: 200, text 6399
-ofp43 https://ofpfunding.com/help/: 404, text 388
-ofp43 https://ofpfunding.com/help: 404, text 388
-ofp43 https://ofpfunding.com/platforms/: 404, text 388
-ofp43 https://ofpfunding.com/about-ofp/: 404, text 388
-ofp43 https://ofpfunding.com/reward-tracker/: 404, text 388
-wrote prop7_render_ofp43.json.gz: 8 pages
+ofp44 https://ofpfunding.com/trading-rules/: 200, text 33322
+ofp44 https://tradelocker.com/hub/prop-firms/ofp-funding: 404, text 2262
+ofp44 https://www.forexpeacearmy.com/community/threads/ofp-funding-refusing-2250-payout-using-false-gambling-rule-instant-account.87627/: 403, text 778
+ofp44 https://propfirmmatch.com/unlisted-prop-firms/ofp-funding?tab=warnings: 200, text 30351
+wrote prop7_render_ofp44.json.gz: 4 pages
