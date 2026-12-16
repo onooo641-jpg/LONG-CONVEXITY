@@ -1,0 +1,82 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+CFDSWEEP: 1580 cells (Z, W x 9 shapes x 5 sizes x 9 risks x 2 bases, risk < daily limit), 5 accounts,
+worse of on-time and 1-min-late books, US100 cost 1.5 pts/round trip/micro-equivalent, FX 1.5%.
+
+Best 2021-23 cell per shape (selection window only):
+strat basis      shape                                           size   risk  21-23 $/yr     cash    ROI
+Z     realtime   A 2-step 10/5, 5% day, 10% static               100K  2.00%       5,440   42,500    13%
+Z     realtime   B 2-step 8/5, 5% day, 10% static                100K  3.00%      11,708   64,818    18%
+Z     realtime   C 2-step 8/4, 4% day, 8% static, 90%            100K  2.50%      14,696   82,500    18%
+Z     realtime   D 1-step 10, 3% day, 6% static                  100K  1.25%       4,171   37,500    11%
+Z     realtime   E 1-step 10, 4% day, 6% trailing                100K  3.00%     -27,946  158,718   -18%
+Z     realtime   F 1-step 8, 4% day, 5% trailing                 100K  0.75%     -10,561   45,000   -23%
+Z     realtime   G instant, 3% day, 5% trailing, 15% cons        100K  1.25%     -15,398  139,123   -11%
+Z     realtime   H instant, 4% day, 6% static, 20% cons          100K  2.50%      78,776   69,731   113%
+Z     realtime   I instant, no day, 8% trailing, 15% cons        100K  3.00%      28,056  169,928    17%
+Z     close-only A 2-step 10/5, 5% day, 10% static               100K  3.00%      13,962   49,818    28%
+Z     close-only B 2-step 8/5, 5% day, 10% static                100K  3.00%      24,499   67,500    36%
+Z     close-only C 2-step 8/4, 4% day, 8% static, 90%            100K  3.00%      30,268   63,956    47%
+Z     close-only D 1-step 10, 3% day, 6% static                  100K  2.50%      17,863   87,658    20%
+Z     close-only E 1-step 10, 4% day, 6% trailing                100K  3.00%      -5,313  135,563    -4%
+Z     close-only F 1-step 8, 4% day, 5% trailing                 100K  3.00%      17,291  103,825    17%
+Z     close-only G instant, 3% day, 5% trailing, 15% cons        100K  1.25%      -8,426  119,123    -7%
+Z     close-only H instant, 4% day, 6% static, 20% cons          100K  3.00%     104,471   75,000   139%
+Z     close-only I instant, no day, 8% trailing, 15% cons        100K  2.00%      19,247  105,000    18%
+W     realtime   A 2-step 10/5, 5% day, 10% static               100K  3.00%      30,989   30,000   103%
+W     realtime   B 2-step 8/5, 5% day, 10% static                100K  3.00%      40,876   35,000   117%
+W     realtime   C 2-step 8/4, 4% day, 8% static, 90%            100K  2.50%      22,645   27,500    82%
+W     realtime   D 1-step 10, 3% day, 6% static                  100K  2.00%      12,336   30,912    40%
+W     realtime   E 1-step 10, 4% day, 6% trailing                100K  1.50%      -6,559   55,000   -12%
+W     realtime   F 1-step 8, 4% day, 5% trailing                 100K  1.25%      -4,040   55,000    -7%
+W     realtime   G instant, 3% day, 5% trailing, 15% cons        100K  2.50%      37,876  148,735    25%
+W     realtime   H instant, 4% day, 6% static, 20% cons          100K  3.00%     138,971   65,000   214%
+W     realtime   I instant, no day, 8% trailing, 15% cons        100K  2.50%      69,989   85,000    82%
+W     close-only A 2-step 10/5, 5% day, 10% static               100K  3.00%      34,856   30,000   116%
+W     close-only B 2-step 8/5, 5% day, 10% static                100K  3.00%      41,391   25,000   166%
+W     close-only C 2-step 8/4, 4% day, 8% static, 90%            100K  3.00%      42,855   42,500   101%
+W     close-only D 1-step 10, 3% day, 6% static                  100K  2.50%      24,173   40,000    60%
+W     close-only E 1-step 10, 4% day, 6% trailing                100K  2.50%       4,679   77,500     6%
+W     close-only F 1-step 8, 4% day, 5% trailing                 100K  3.00%      -1,129  119,440    -1%
+W     close-only G instant, 3% day, 5% trailing, 15% cons        100K  1.50%      26,511   55,655    48%
+W     close-only H instant, 4% day, 6% static, 20% cons          100K  2.50%     105,490   45,000   234%
+W     close-only I instant, no day, 8% trailing, 15% cons        100K  2.50%      90,508   55,000   165%
+
+cells with 2021-23 $/yr > 0: 418 of 1580
+
+SELECTED (top 10 per basis by 2021-23 ROI, 2021-23 >= 0); 2024-26 read once:
+
+[realtime]
+#  strat shape                                         size   risk    21-23    24-26     cash   ROI  2x cost  nbrs  flip med flip>0  verdict
+1  W     H instant, 4% day, 6% static, 20% cons        100K  3.00%  138,971   67,724   65,000  104%   16,619    ok    10,946    69%  PASS
+2  W     H instant, 4% day, 6% static, 20% cons        200K  3.00%  277,942  135,447  130,000  104%   33,238    ok    21,891    69%  PASS
+3  W     H instant, 4% day, 6% static, 20% cons        100K  2.00%   81,557   36,121   40,000   90%    4,278    ok     5,102    65%  PASS
+4  W     H instant, 4% day, 6% static, 20% cons        200K  2.00%  163,114   72,242   80,000   90%    8,556    ok    10,204    65%  PASS
+5  W     H instant, 4% day, 6% static, 20% cons        100K  2.50%  101,072   43,927   50,000   88%   -1,320    ok     7,815    70%  fail
+6  W     H instant, 4% day, 6% static, 20% cons        200K  2.50%  202,144   87,854  100,000   88%   -2,641    ok    15,631    70%  fail
+7  W     H instant, 4% day, 6% static, 20% cons        100K  1.50%   56,785   14,188   30,000   47%  -19,521    ok     2,231    56%  fail
+8  W     H instant, 4% day, 6% static, 20% cons        200K  1.50%  113,570   28,375   60,000   47%  -39,043    ok     4,462    56%  fail
+9  W     H instant, 4% day, 6% static, 20% cons         50K  3.00%   63,079   26,890   39,000   69%     -766    ok     1,916    59%  fail
+10 W     H instant, 4% day, 6% static, 20% cons         50K  2.00%   37,329   13,877   24,000   58%   -4,022    ok       719    57%  fail
+
+[close-only]
+#  strat shape                                         size   risk    21-23    24-26     cash   ROI  2x cost  nbrs  flip med flip>0  verdict
+1  W     H instant, 4% day, 6% static, 20% cons        100K  2.50%  105,490   53,458   45,000  119%  -13,956    ok    13,825    79%  fail
+2  W     H instant, 4% day, 6% static, 20% cons        200K  2.50%  210,980  106,915   90,000  119%  -27,911    ok    27,649    79%  fail
+3  W     H instant, 4% day, 6% static, 20% cons        100K  3.00%  128,826   76,808   55,000  140%   14,265    ok    18,265    76%  PASS
+4  W     H instant, 4% day, 6% static, 20% cons        200K  3.00%  257,652  153,615  110,000  140%   28,530    ok    36,530    76%  PASS
+5  W     H instant, 4% day, 6% static, 20% cons        100K  2.00%   80,976   17,784   40,000   44%   -9,858    ok     8,242    71%  fail
+6  W     H instant, 4% day, 6% static, 20% cons        200K  2.00%  161,952   35,567   80,000   44%  -19,715    ok    16,484    71%  fail
+7  W     H instant, 4% day, 6% static, 20% cons         50K  2.50%   48,802   22,022   27,000   82%  -12,641    ok     4,707    70%  fail
+8  W     H instant, 4% day, 6% static, 20% cons         50K  3.00%   58,992   32,303   33,000   98%   -1,430    ok     6,343    72%  fail
+9  W     B 2-step 8/5, 5% day, 10% static              100K  3.00%   41,391   16,772   25,000   67%  -14,398    no     3,114    62%  fail
+10 W     B 2-step 8/5, 5% day, 10% static              200K  3.00%   82,782   33,543   50,000   67%  -28,795    no     6,228    62%  fail
+
+Info (not judged): selected cells at 1.0 pt cost, 2024-26 $/yr:
+  realtime   W  H instant, 4% day, 6% static, 20% cons       100K 3.00%: $92,148/yr
+  realtime   W  H instant, 4% day, 6% static, 20% cons       200K 3.00%: $184,295/yr
+  realtime   W  H instant, 4% day, 6% static, 20% cons       100K 2.00%: $43,461/yr
+  close-only W  H instant, 4% day, 6% static, 20% cons       100K 2.50%: $45,241/yr
+  close-only W  H instant, 4% day, 6% static, 20% cons       200K 2.50%: $90,482/yr
+  close-only W  H instant, 4% day, 6% static, 20% cons       100K 3.00%: $107,417/yr
+
+VERDICT: PASS cells -> Stage 0 firm reading: realtime W H instant, 4% day, 6% static, 20% cons 100K 3.00%; realtime W H instant, 4% day, 6% static, 20% cons 200K 3.00%; realtime W H instant, 4% day, 6% static, 20% cons 100K 2.00%; realtime W H instant, 4% day, 6% static, 20% cons 200K 2.00%; close-only W H instant, 4% day, 6% static, 20% cons 100K 3.00%; close-only W H instant, 4% day, 6% static, 20% cons 200K 3.00%

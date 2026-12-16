@@ -58,3 +58,19 @@ Shapes (targets, daily, max loss as % of size; split 80%; fee refunded on first 
 Kill-only: this stage can kill; a pass here only opens firm reading, never a plan figure.
 
 Command: `uv run python -m scripts.cfdsweep_20261216 | tee docs/jx_runs/cfdsweep_20261216.txt`
+
+## Result (2026-12-16; `docs/jx_runs/cfdsweep_20261216.txt`): W passes on one shape; Z fails everywhere
+- 1,580 cells run (risk ≥ daily limit skipped). 418 have 2021-23 $/yr > 0.
+- **Z: no cell reaches the selected top 10.** Best Z cell is H (instant, 6% static) realtime 2.5%: 2021-23 $78,776/yr but
+  cash $69,731 (113%); it is out-ranked by W cells. Every trailing shape (E, F, G) loses money for Z.
+- **W, shape H (instant, 4% daily, 6% static, 20% consistency):** registered PASS at 2% and 3% risk, both bases.
+  Realtime 100K at 3%: 2021-23 $138,971/yr, **2024-26 $67,724/yr**, cash $65,000 (ROI 104%), 2× cost +$16,619/yr,
+  neighbours positive, **coin flip median +$10,946 (69% positive)** → the shape itself pays random play.
+  Realtime 100K at 2%: 2024-26 $36,121/yr, cash $40,000 (90%), 2× cost +$4,278. (Per 5 accounts; 200K rows are ×2.)
+- W fails the 2× cost check at 1.5% and 2.5% (realtime) and at 2.0/2.5% (close-only): the pass is cost-sensitive.
+- **What the pass rests on (not a plan figure):** payouts as soon as profit exists, no payout cycle, no cap, 80% split,
+  instant price = 2× an evaluation ($1,000 per 100K), static floor that never moves. Real instant accounts usually add
+  14-day cycles, minimum profit days, caps and lower splits. Stage 0 now reads real firms with this shape and prices
+  them on their own rules (same engine). Candidates found so far (third-party lists, to verify): City Traders Imperium,
+  FundYourFX Instant, Sure Leverage Funding, Blue Guardian, FXIFY Instant, Instant Funding, Vanta Trading Instant,
+  Iceberg, Mubite.
