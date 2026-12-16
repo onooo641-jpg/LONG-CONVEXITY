@@ -172,3 +172,17 @@ rules text, not calling `recycle()` or `M.series`, replays the same trades (same
 - $/yr = cash at window end / years, 1.5% FX on positive; cash needed = worst dip of the cumulative cash line.
 Report: medians and per-seed comparison with the engine. If any window's median differs from the engine by > 25%, the
 independent figure is the one quoted to Jx and the gap is explained.
+
+### Addendum G result
+Output `docs/jx_runs/cfdnew_indep_20261216.txt`. Medians, independent | engine: Classic $335: 16-20 $11,135 | $11,057;
+21-23 $23,541 | $24,037; 24-26 $26,739 | $23,084 (cash $3,015 | $3,350). Plus $670: $44,547 | $44,204; $73,088 |
+$67,947; $37,615 | $33,854 (cash $8,375 | $8,710). All windows within 16%; the engine is the lower figure, so the
+engine figures stand. 100% of seeds positive in every window. Turnover: Classic buys ~12 accounts/yr, Plus ~20/yr.
+
+## Addendum H (2026-12-16, before running): "normal-looking" risk (context only)
+OFP's official rules page (render `ofp44`, ofpfunding.com/trading-rules) has no written "gambling" rule; it lists
+news straddling, cross-account hedging/martingale, arbitrage, HFT, copy trading (including across one's own accounts),
+public third-party EAs and platform exploits, and reserves holistic evaluation of "the spirit" of trading. The
+third-party denials cite one loss far larger than typical wins and very uneven lot sizes. Question: what does the same
+structure earn at risk 0.5% and 1% per trade (the T&C's 1% Rule level), same 20 seeds, independent simulator, best
+S∈{15,30,60} and k∈{1,2,4} chosen on 2016-20 median? Context only; no pass verdict.
