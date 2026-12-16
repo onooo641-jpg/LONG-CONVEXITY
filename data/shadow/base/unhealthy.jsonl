@@ -9259,3 +9259,4 @@
 {"block_seen": 71282765, "chain": "base", "healed": true, "user": "0xfe78475e4ad1b09913d95c666dd179be59698f0a", "ver": 2, "wall": 1797446933.5795033}
 {"block_seen": 71283354, "chain": "base", "healed": true, "user": "0x5fa1860661c283b33edab7285770b125bcca01d3", "ver": 2, "wall": 1797447054.371884}
 {"block_seen": 71284195, "chain": "base", "detect_ms": 114482, "hf": 0.9998968253648257, "n_ready": 71284764, "sim": {"coll": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42", "debt": "0x6bb7a212910682dcfdbd5bcbb3e28fb4e8da10ee", "ok": false, "reason": "no_quote", "user": "0x0b97e4ada36f37b7cd077af015898dae7f6103a1"}, "user": "0x0b97e4ada36f37b7cd077af015898dae7f6103a1", "ver": 2, "wall": 1797447328.5832973}
+{"block_seen": 71316750, "chain": "base", "healed": true, "user": "0x0b97e4ada36f37b7cd077af015898dae7f6103a1", "ver": 2, "wall": 1797453735.4842703}
