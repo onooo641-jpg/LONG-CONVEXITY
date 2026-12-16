@@ -1,3 +1,9 @@
-ofp42p https://ofpfunding.com/: 200, text 51085
-ofp42c https://ofpfunding.com/: 200, text 51652
-wrote prop7_render_ofp42p_ofp42c.json.gz: 1 pages
+ofp43 https://ofpfunding.com/?plan=plus: 200, text 51155
+ofp43 https://ofpfunding.com/trading-rules/: 200, text 6399
+ofp43 https://ofpfunding.com/trading-rules: 200, text 6399
+ofp43 https://ofpfunding.com/help/: 404, text 388
+ofp43 https://ofpfunding.com/help: 404, text 388
+ofp43 https://ofpfunding.com/platforms/: 404, text 388
+ofp43 https://ofpfunding.com/about-ofp/: 404, text 388
+ofp43 https://ofpfunding.com/reward-tracker/: 404, text 388
+wrote prop7_render_ofp43.json.gz: 8 pages
