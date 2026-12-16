@@ -59,3 +59,20 @@ All decisions above use only facts published before the run. No firm is added to
 - **Velotrade** Classic 1-Step and 2-Step 100K: rules above, price $499 / $399 **assumed** (5K price ×20 × 0.75),
   80%, payout immediate, leverage 1:20 and 1:50 (worse judged).
 - PASS (per firm, one W account): 2024-26 ≥ $3,000/yr, 2021-23 ≥ 0, ROI ≥ 49%, 2× cost > 0, neighbours > 0.
+
+## Stage 1 result (2026-12-16; `docs/jx_runs/cryptostock_price_20261216.txt`): all KILL for W
+| Product (1 account) | W verdict | Why (engine detail, `scratchpad` inspection of 2021-23 at 0.5–3% risk) |
+|---|---|---|
+| Propr 1-Step Max 25K / 50K, DLL on or off | **KILL**: no risk step with 2021-23 ≥ 0 | 10% target vs 5% static floor: ~70% of evaluations bust (50K, DLL off, 2%: 22 bought, 17 busts, payouts $12.3K vs fees $19.2K). |
+| MFP Direct 25K (as if allowed) | **KILL** at the assumed $900 price | gross payouts $48.6K vs fees $53.1K at 2% risk (2021-23): breaks even only below ~$820 per account; real price not published. Also bans account cycling, VPS, likely Malaysia. |
+| MFP Elite 50K (as if allowed) | **KILL** | same evaluation shape as Propr. |
+| Velotrade Classic 1-Step / 2-Step 100K | **KILL** | W: 2024-26 $1,079 / −$1,772 per account; fails 2× cost. |
+| Vanta Trading | **KILL at Stage 0** | Classic = Propr's shape (10% / 5% static on equity); index leverage 8× (W ≤ ~0.4% risk); Instant = EOD-trailing 5/8% + 3% daily, one per person. |
+
+Context (not judged, Z was registered as context only): Z on Velotrade Classic 1-Step 100K at 1:20, 3% risk:
+2021-23 $2,538/yr, 2024-26 $13,388/yr per account, cash $8,888, 2× cost +$9,145. Weak 2021-23; a Z test would need its
+own pre-registration (Malaysia list and real price still unread).
+
+**Crypto/perp and stock prop: no firm passes.** The perp firms copy CFD rules (equity-based static floors, 3–5% daily,
+evaluations at 10%), and W/Z lose money on those shapes; the one shape that pays (instant + cheap + 6% static +
+immediate payouts) is not sold by any perp firm read here.
