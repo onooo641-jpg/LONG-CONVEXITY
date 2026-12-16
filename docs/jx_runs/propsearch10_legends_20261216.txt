@@ -1,0 +1,26 @@
+PROPSEARCH10 Addendum F: Legends 50K Apprentice (kill-only upper bound), Z, 5 accounts; worse of on-time and 1 min late;
+net $/yr after firm costs, FX and CrossTrade; cash = max hole 2021-26; ROI = 2024-26 $/yr / cash
+
+plan                                          risk   2021-23   2024-26     cash    ROI
+Topstep 50K (baseline)                         900     2,087     5,928   24,140    25%
+Topstep 50K (baseline)                       1,300     1,269    11,679   23,929    49%
+Legends 50K promo, close-only (verdict)        900     1,485    17,615   20,322    87%
+Legends 50K promo, close-only (verdict)      1,300     3,833    40,622   25,140   162%
+Legends 50K list $59, close-only (info)        900    -1,081    15,209   26,694    57%
+Legends 50K list $59, close-only (info)      1,300       751    37,691   32,928   114%
+Legends 50K promo, open-P&L breach (info)      900        89    21,704   22,387    97%
+Legends 50K promo, open-P&L breach (info)    1,300     2,731    18,190   26,379    69%
+info: cap $2,000/payout, 50% of balance        900       861    13,932   20,322    69%
+info: cap $2,000/payout, 50% of balance      1,300    -3,048    16,833   25,140    67%
+info: + 5 winning days of $150                 900       861    13,932   20,322    69%
+info: + 5 winning days of $150               1,300    -3,048    16,833   25,140    67%
+info: + open-P&L breach                        900      -278     1,435   22,387     6%
+info: + open-P&L breach                      1,300    -3,461     5,810   26,379    22%
+
+Verdict (risk chosen by 2021-23; KILL unless 2024-26 >= $3,000, 2021-23 >= 0, ROI >= Topstep's at the same risk)
+  Legends 50K promo, close-only (verdict)      $1,300: 2021-23    3,833, 2024-26   40,622, cash  25,140, ROI  162% vs Topstep 49% -> SURVIVES (batch question, not a pass)
+  Legends 50K list $59, close-only (info)      $1,300: 2021-23      751, 2024-26   37,691, cash  32,928, ROI  114% vs Topstep 49% -> info
+  Legends 50K promo, open-P&L breach (info)    $1,300: 2021-23    2,731, 2024-26   18,190, cash  26,379, ROI   69% vs Topstep 49% -> info
+  info: cap $2,000/payout, 50% of balance      $900: 2021-23      861, 2024-26   13,932, cash  20,322, ROI   69% vs Topstep 25% -> info
+  info: + 5 winning days of $150               $900: 2021-23      861, 2024-26   13,932, cash  20,322, ROI   69% vs Topstep 25% -> info
+  info: + open-P&L breach                      $900: 2021-23     -278, 2024-26    1,435, cash  22,387, ROI    6% vs Topstep 25% -> info

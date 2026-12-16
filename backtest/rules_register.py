@@ -966,3 +966,39 @@ REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
         "gambling. Recklessly blowing accounts and buying new ones to hit one lucky trade' banned; the plan re-buys after "
         "breaches at normal risk ($900 on a $2,000 limit). Ultra-short scalping (<2 min) banned: 0.0-0.2% of stream trades."),
 }
+
+# PROPSEARCH10 Addendum F (2026-12-16): Legends Trading 50K Apprentice, priced as an upper bound only. Official home/plans
+# pages read (render pass 15); the rules knowledge base (knowledge.thelegendstrading.com) is behind a Cloudflare check
+# and was not read, so every rule it holds is "unknown" and the product cannot count in a plan.
+LEG = "thelegendstrading.com/"
+LEGKB = "knowledge.thelegendstrading.com (Cloudflare, not read)"
+REGISTER["Legends Trading 50K Apprentice (Z)"] = {
+    "malaysia_access": ("unknown", LEGKB, "Country list not on the public pages. Trustpilot shows reviewers from Singapore, "
+                        "South Korea, Turkey, Poland (third-party)."),
+    "bots_own_strategy": ("unknown", LEGKB, "Home page advertises a 'visual automation builder' in its own dashboard; policy "
+                          "for third-party bots (NinjaTrader/CrossTrade) not read."),
+    "coordination_other_people": ("unknown", LEGKB, "Not read; Z is the friend's code."),
+    "hedging_cross_account_firm_user": ("unknown", LEGKB, "Not read; plan-level anti-hedge kept."),
+    "account_caps": ("unknown", LEGKB, "Not read; modelled 5. One Trustpilot reviewer bought 10 on a promo (third-party)."),
+    "purchase_limits_availability": ("ok", LEG + "plans", "Monthly subscription, promo code shown on the plans page."),
+    "fees_price_reset_activation": ("modelled", LEG + "plans", "50K $59/mo list, $41.30 with the current code; activation "
+                                    "$74; reset price not read: modelled one month's fee."),
+    "commission": ("risk", LEGKB, "Not read: repo default."),
+    "eval_target_drawdown": ("risk", LEG + "plans", "$3,000 target; $2,000 EOD trailing max loss, 'calculated at the end of "
+                             "each trading day'. Whether open P&L touching the floor intraday breaches is not stated: "
+                             "close-only modelled (verdict), open-P&L shown (fails the sensitivity)."),
+    "eval_consistency_min_days_time_limit": ("ok", LEG + "plans", "No consistency in the evaluation; 'pass in 1 day'."),
+    "daily_loss_limit": ("ok", LEG, "'No Daily Loss Limit'."),
+    "funded_drawdown_lock": ("unknown", LEGKB, "Master drawdown/lock not read: modelled as Topstep (lock at start)."),
+    "payout_rules": ("unknown", LEG, "Home: 30% consistency, payouts up to twice a month, 90/10. Minimum, cap and buffer "
+                     "not read: upper bound uses no cap/no buffer; sensitivity with $2,000 cap / 50% of balance."),
+    "scaling_plan_contract_caps": ("modelled", LEG + "plans", "50K: max 2 minis / 20 micros (applied in both phases)."),
+    "move_to_live_or_callup": ("risk", LEG, "'Join live funded after 2nd payout': live terms not read; sim modelled."),
+    "activity_inactivity": ("unknown", LEGKB, "Not read."),
+    "trading_hours_flat": ("unknown", LEGKB, "Not read; Z is intraday."),
+    "news_rules": ("unknown", LEGKB, "Not read."),
+    "hold_time_microscalping_hft": ("unknown", LEGKB, "Not read."),
+    "copy_trading_limits": ("unknown", LEGKB, "Not read; same Z book on 5 accounts."),
+    "device_ip_vps": ("unknown", LEGKB, "Not read; platforms (Tradovate per its listing on prop.tradovate.com) not confirmed."),
+    "stacking_gambling_rolling": ("unknown", LEGKB, "Not read; the model re-buys after breaches."),
+}

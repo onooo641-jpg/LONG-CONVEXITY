@@ -346,3 +346,16 @@ Legends Trading Group (Calabasas CA; thelegendstrading.com, official home/plans 
   engine sees each day's trades in order; risk chosen on 2021-23 only).
 - Kill-only bar: KILL if the upper bound fails any of 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >= Topstep's ROI at the same risk.
   Open-P&L breach printed as info. Script `scripts/propsearch10_legends_20261216.py`; single run if it fails.
+
+### Addendum F result (`docs/jx_runs/propsearch10_legends_20261216.txt`; verdict rows identical on 2 runs)
+| Reading | Risk | 2021-23 | 2024-26 $/yr | Cash | ROI | Topstep ROI |
+|---|---|---|---|---|---|---|
+| Upper bound, promo (verdict) | $1,300 | 3,833 | 40,622 | 25,140 | 162% | 49% |
+| Upper bound, list $59 (info) | $1,300 | 751 | 37,691 | 32,928 | 114% | 49% |
+| Upper bound, open-P&L breach (info) | $1,300 | 2,731 | 18,190 | 26,379 | 69% | 49% |
+| Post-hoc info: $2,000 cap, 50% of balance (+/- 5 days of $150: same) | $900 | 861 | 13,932 | 20,322 | 69% | 25% |
+| Post-hoc info: same + open-P&L breach | $900 | -278 | 1,435 | 22,387 | 6% | 25% |
+**Survives the kill-only bar. Not a pass:** 14 of 22 rule categories are unread (rules gate). The deciding unknowns are the breach basis
+(close-only vs open P&L touching the EOD floor) and the bot/country policy: with open-P&L breach plus Topstep-like payouts it fails.
+Per Jx's 2026-12-08 rule it goes into the one batched question (bots for third-party NinjaTrader code, Malaysia, breach basis, payout cap).
+Cash ($20-25K) is above Lucid's $11K for the same Z: the 20-micro cap and $2,000 trail make busts more frequent.
