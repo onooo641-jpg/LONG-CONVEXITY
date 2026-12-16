@@ -101,3 +101,14 @@ the last payout), payouts on 14-day reviews (`payout_review_days=14`), 80% split
 "Minimum withdrawal 5%" read two ways: (a) a payout needs ≥ 5% of size in profit ($5,000) — **judged**; (b) no minimum —
 context. Strategies and selection as Addendum A/B (random brackets = structure test; N1/N2/N3; risk/L chosen on 2016-20;
 2021-23 and 2024-26 read once; same PASS bar).
+
+## Addendum D (2026-12-16, before running): OFP "Plus" as sold today
+Render `ofp43` (homepage after clicking Plus, $100,000, 80%): **$670**; split 80%, minimum withdrawal 5%, 1:100*,
+daily 3%, **overall 5%**, **1% Rule: no**, no target, **min 5 trading days**, no max, news allowed, **bi-weekly**
+payouts, **no consistency**. Platforms (T&C 6.1): cTrader, Match Trade, TradeLocker, OFPTrader (cTrader/TradeLocker allow
+automation; bots are not named in Schedule B, which bans software that "might manipulate, abuse, or give an unfair
+advantage": priced as if allowed, flagged). OFP's trading-rules page has sections (prohibited strategies, instruments
+and leverage, payouts, account merging, IP address) that did not render: still to read.
+Model: 100K, $670, 5% static, 3% daily, 14-day reviews, 80%, index 1:20, no consistency.
+Judged reading (strictest): payout needs ≥ $5,000 profit (min withdrawal 5%) AND ≥ 5 days with a trade close since the
+last payout. Context readings: no minimum withdrawal; no minimum days. Strategies/selection/PASS bar as Addendum A.
