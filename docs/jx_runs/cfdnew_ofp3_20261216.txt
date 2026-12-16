@@ -1,0 +1,42 @@
+CFDNEW OFP: own rules, 100K, one account, 80% split, payouts on 28-day reviews (Addendum B) or every 28 days (A), index 1:20.
+1% Rule = breach when a trade's floating loss reaches 1% of size. Risk/L chosen on 2016-20 per fee.
+
+RANDOM BRACKETS (zero edge; median of 20 seeds):
+
+OFP-CLASSIC-LIVE (a) min withdrawal $5,000 [judged]
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   335        S=30 k=1 2.00%   11,057   24,037   23,084   4,188  551%   17,136    ok  PASS
+   600        S=30 k=1 2.00%    8,943   21,120   20,335   7,500  271%   13,764    ok  PASS
+ 1,000        S=30 k=1 2.00%    5,753   16,717   15,896  12,500  127%    8,194    ok  PASS
+
+OFP-CLASSIC-LIVE (b) no minimum [context]
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   335        S=30 k=1 2.00%   11,057   24,037   23,084   4,188  551%   17,136    ok  PASS
+   600        S=30 k=1 2.00%    8,943   21,120   20,335   7,500  271%   13,764    ok  PASS
+ 1,000        S=30 k=1 2.00%    5,753   16,717   15,896  12,500  127%    8,194    ok  PASS
+
+N1/N2/N3 (swap 7%/yr; own-capital edge required: only N3 has one):
+
+OFP-CLASSIC-LIVE (a) min withdrawal $5,000 [judged]
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       335   no L with 2016-20 >= 0  KILL
+N1       600   no L with 2016-20 >= 0  KILL
+N1     1,000   no L with 2016-20 >= 0  KILL
+N2       335                   L=3       19    1,892   -1,660  10,050  -17%   -1,897    no  fail
+N2       600   no L with 2016-20 >= 0  KILL
+N2     1,000   no L with 2016-20 >= 0  KILL
+N3       335                 L=0.5        0        0     -237     670  -35%     -237    no  fail
+N3       600                 L=0.5        0        0     -425   1,200  -35%     -425    no  fail
+N3     1,000                 L=0.5        0        0     -708   2,000  -35%     -708    no  fail
+
+OFP-CLASSIC-LIVE (b) no minimum [context]
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       335   no L with 2016-20 >= 0  KILL
+N1       600   no L with 2016-20 >= 0  KILL
+N1     1,000   no L with 2016-20 >= 0  KILL
+N2       335                   L=3       19    1,892   -1,660  10,050  -17%   -1,897    no  fail
+N2       600   no L with 2016-20 >= 0  KILL
+N2     1,000   no L with 2016-20 >= 0  KILL
+N3       335                 L=0.5        0        0     -237     670  -35%     -237    no  fail
+N3       600                 L=0.5        0        0     -425   1,200  -35%     -425    no  fail
+N3     1,000                 L=0.5        0        0     -708   2,000  -35%     -708    no  fail
