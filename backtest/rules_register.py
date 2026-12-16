@@ -973,8 +973,7 @@ REGISTER["FundedHero Hero X 50K (own streams, one per account)"] = {
 LEG = "thelegendstrading.com/"
 LEGKB = "knowledge.thelegendstrading.com (Cloudflare, not read)"
 REGISTER["Legends Trading 50K Apprentice (Z)"] = {
-    "malaysia_access": ("unknown", LEGKB, "Country list not on the public pages. Trustpilot shows reviewers from Singapore, "
-                        "South Korea, Turkey, Poland (third-party)."),
+    "malaysia_access": ("restricted", LEGKB, "Jx 2026-12-16: Malaysia is not allowed. (Country list not on the public pages.)"),
     "bots_own_strategy": ("unknown", LEGKB, "Home/about pages list 'Automated Trading' and a 'visual automation builder' "
                           "(own dashboard) as features (pass 17); policy for third-party bots (NinjaTrader/CrossTrade) not read."),
     "coordination_other_people": ("unknown", LEGKB, "Not read; Z is the friend's code."),

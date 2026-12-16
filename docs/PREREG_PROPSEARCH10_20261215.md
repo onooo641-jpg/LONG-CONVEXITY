@@ -359,3 +359,4 @@ Legends Trading Group (Calabasas CA; thelegendstrading.com, official home/plans 
 (close-only vs open P&L touching the EOD floor) and the bot/country policy: with open-P&L breach plus Topstep-like payouts it fails.
 Per Jx's 2026-12-08 rule it goes into the one batched question (bots for third-party NinjaTrader code, Malaysia, breach basis, payout cap).
 Cash ($20-25K) is above Lucid's $11K for the same Z: the 20-micro cap and $2,000 trail make busts more frequent.
+**Update 2026-12-16 (Jx): Malaysia is not allowed at Legends -> KILL.** Dropped from the batched question.
