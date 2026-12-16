@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 10: FundedHero restricted countries, prohibited practices, terms
-firm:nfhero3 wait:dom
+# TSNOACT: friend's Gemini report
+firm:gemrep wait:dom
