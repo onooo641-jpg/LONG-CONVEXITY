@@ -112,3 +112,23 @@ and leverage, payouts, account merging, IP address) that did not render: still t
 Model: 100K, $670, 5% static, 3% daily, 14-day reviews, 80%, index 1:20, no consistency.
 Judged reading (strictest): payout needs ≥ $5,000 profit (min withdrawal 5%) AND ≥ 5 days with a trade close since the
 last payout. Context readings: no minimum withdrawal; no minimum days. Strategies/selection/PASS bar as Addendum A.
+
+## OFP: KILLED at Stage 0 re-check (before Addendum D's verdict)
+PropFirmMatch lists OFP as unlisted with **14 warnings** (render `ofp44`, third-party): payouts denied at OFP's
+discretion as "gambling" (one case: largest loss 1% of account), as "copy trading" by an automated system, and after
+"strategy verification" videos; support changing reasons. TradeLocker's OFP listing (search snippet; the page 404'd
+in the render) marks Expert Advisors "No ... termination". A strategy whose profit comes from OFP's payout structure is
+exactly what this discretion targets, and Jx's standard needs the own bot permitted. Addendum D is recorded as context.
+
+## Addendum E (2026-12-16, before running): the bot-friendly firms where the zero-edge test was positive
+- **BG** Blue Guardian Instant Standard 100K (PropFirmStats, third-party; official pricing page 404): $779, 6% trailing
+  (closed balance, locks at start as the template), 3% daily, 20% consistency, 80%, on-demand payouts, index 1:10,
+  Guardian Shield = trade closed at 1% floating loss (modelled as the loss capped at 1%, not a breach). EAs allowed
+  (third-party). Not modelled: Instant Standard bans news trading.
+- **VELO** Velotrade Classic 1-Step 100K (own pages, `cryoff36`): 10% target, 4% daily, 7% static, equity-based, 80%,
+  on-demand; Nasdaq only via the **QQQ perp at 5×** (no NAS100 CFD); cost = 2.7 bps of notional per round trip;
+  funding 0.03% of notional per day held over 00:30 UTC (weekends included); API/algos allowed ("genuine market
+  risk"); bans overleveraging, account rolling, grid/HFT/tick scalping. Price not read → $300/$500/$800 grid.
+Strategies: random brackets (structure test) and N3 (only Stage 2 strategy with an own-capital edge). Selection and
+PASS bar as Addendum A (risk/L on 2016-20; 2021-23, 2024-26 read once; 2×cost; neighbours). A random-bracket "pass" is a
+structure finding only: before money it needs a real rule-based strategy and the firm's payout record checked.
