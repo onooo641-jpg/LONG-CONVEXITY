@@ -1,2 +1,2 @@
-# CFDSWEEP: official pages of Blue Guardian, OFP, PropXP, IFUNDS
-firm:inst39 wait:dom
+# CFDSWEEP2: balance-based (closed) drawdown CFD/perp firm lists
+firm:bal40 wait:dom
