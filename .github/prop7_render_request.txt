@@ -1,2 +1,2 @@
-# Rev One credibility: shutdown news (Aug 2026), live site, Trustpilot (Jx 2026-12-16)
-firm:revnews31 wait:dom
+# Lucid live overhaul / LucidMaxx: official support pages + guides (Jx 2026-12-16)
+firm:lucmaxx32 wait:dom
