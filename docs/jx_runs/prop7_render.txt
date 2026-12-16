@@ -1,12 +1,4 @@
-humble21 https://www.humblefunding.co/faq: 200, text 5887
-humble21 https://www.humblefunding.co/payout-guidelines-&-comissions: 200, text 5004
-humble21p https://www.humblefunding.co/: 200, text 9535
-humble21p https://www.humblefunding.co/legal-disclaimers: 200, text 539
-humble21p https://www.humblefunding.co/about-us: 200, text 539
-humble21p https://www.humblefunding.co/faq: 200, text 5174
-humble21p https://www.humblefunding.co/payout-guidelines-&-comissions: 200, text 4291
-pst21 https://propshoptrader.com/help?market=Futures: 200, text 5017
-pst21 https://propshoptrader.com/help: 200, text 4737
-pst21 https://propshoptrader.com/legal: 200, text 4703
-pst21 https://propshoptrader.com/platforms: 200, text 5088
-wrote prop7_render_humble21_humble21p_pst21.json.gz: 9 pages
+hum22 https://www.humblefunding.co/assets/index-C-dnmUr5.js: 200, text 200000
+pst22 https://dashboardanalytix.com/client-terms-and-policies/: 200, text 31896
+pst22p https://propshoptrader.com/: 200, text 7907
+wrote prop7_render_hum22_pst22_pst22p.json.gz: 3 pages
