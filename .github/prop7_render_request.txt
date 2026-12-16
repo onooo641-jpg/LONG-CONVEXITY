@@ -1,2 +1,2 @@
-# Lucid live overhaul / LucidMaxx: official support pages + guides (Jx 2026-12-16)
-firm:lucmaxx32 wait:dom
+# Lucid support articles: new live structure (updated 2026-12-15), LucidFlex rules (Jx 2026-12-16)
+firm:lucart33 wait:dom
