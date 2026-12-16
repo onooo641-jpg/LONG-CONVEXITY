@@ -74,3 +74,15 @@ Command: `uv run python -m scripts.cfdsweep_20261216 | tee docs/jx_runs/cfdsweep
   them on their own rules (same engine). Candidates found so far (third-party lists, to verify): City Traders Imperium,
   FundYourFX Instant, Sure Leverage Funding, Blue Guardian, FXIFY Instant, Instant Funding, Vanta Trading Instant,
   Iceberg, Mubite.
+- Re-run: identical (`diff` of the two outputs, 2026-12-16).
+
+## Addendum A (2026-12-16, before any firm page is read or priced): Stage 1 pricing of real instant-static firms
+Each Stage-0 survivor is priced with the same books and engine, on its **own** published rules, plus:
+1. **Leverage cap.** Contracts per trade are capped so notional ≤ leverage × account size (NQ-equivalent micro
+   notional = entry price × $2). A capped trade keeps its stop and scales P&L/MAE down. Leverage = the firm's published
+   index leverage; if unpublished, priced at 1:20 and 1:50 and the worse is judged.
+2. **Payout timing** as published (first payout after N days, then every N days; minimum; caps; split). If a rule is
+   unclear, the firm is priced "as if allowed" (CLAUDE.md 2026-12-08) and marked risk.
+3. **Risk per trade** chosen by 2021-23 among the CFDSWEEP grid steps (0.25–3%, < daily limit); 2024-26 read once.
+4. Same PASS bar as the sweep (2024-26 ≥ $3,000/yr, 2021-23 ≥ 0, ROI ≥ 49%, 2× cost > 0, neighbours > 0), plus the
+   rules gate (22 categories) before any plan figure. Strategy W only for the verdict (Z context).
