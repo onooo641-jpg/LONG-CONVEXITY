@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 15: Legends Trading (official domain thelegendstrading.com, from the Tradovate partner list)
-firm:nlegends wait:dom
+# PROPSEARCH10 pass 16: Legends Trading third-party rule summaries (official knowledge base is behind Cloudflare: not worked around)
+firm:nlegends3p wait:dom
