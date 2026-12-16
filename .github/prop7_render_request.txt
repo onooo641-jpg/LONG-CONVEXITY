@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 23: new directory sources (Tradesyncer firm list, BabyPips futures directory, bot/EOD lists, NinjaTrader Prop list)
-firm:dir23 wait:dom
+# PROPSEARCH10 pass 24: full-firm finders (PropTraderz radar, 1PAlgos finder, ThePropFirmGuide futures-all-firms)
+firm:dir24 wait:dom
