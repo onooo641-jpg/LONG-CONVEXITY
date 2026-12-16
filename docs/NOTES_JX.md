@@ -2382,3 +2382,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   Jx). With Rev One closed, the Lucid-like list has no new firm. Still passing: Lucid (Z, 301%), Elevate X (Z, 67%),
   FundedHero (own streams, 172%); TTP Z 93% but over the cash bar; TradeDay marginal. Watch list of 11 firms not yet
   open is in `docs/PROPSEARCH10_LIST_FOR_JX.md`.
+- **2026-12-16 13:40 check-in:** forward_822 still ends 15 Dec (run 2ec17f37a already scored), no FWDSWITCH re-score (3/80 Z fills, report only). No data/live journal. Since 10:25: CFDSWEEP (1,580 CFD rule cells; Z fails, W only on an instant template), Addendum B/C (Z's 2021-26 profit at real instant CFD firms reverses in 2016-20: killed), CRYPTOSTOCK (16 crypto/perp/stock firms, all KILL); Addendum D (Blue Guardian/PropXP on their real rules) running.
