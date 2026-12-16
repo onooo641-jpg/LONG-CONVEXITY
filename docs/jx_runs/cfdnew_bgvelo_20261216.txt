@@ -1,0 +1,22 @@
+CFDNEW Addendum E: Blue Guardian Instant Standard and Velotrade 1-Step on own rules; one account, 100K.
+
+
+BG Instant Standard 100K - random brackets (median of 20 seeds)
+   fee                    cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   779          S=60 k=4 1.00%      905    5,406    5,325  10,906   49%    3,966    ok  fail
+
+BG Instant Standard 100K - N3 turn of month
+   fee                    cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   779                     L=1        0     -780     -551   2,337  -24%     -551    no  fail
+
+VELO 1-Step 100K (QQQ 5x) - random brackets (median of 20 seeds)
+   fee                    cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   300          S=30 k=4 2.00%    7,978    4,676     -201   4,716   -4%   -2,917    no  fail
+   500          S=30 k=4 2.00%    5,989    2,475   -1,563   8,677  -18%   -5,022    no  fail
+   800          S=60 k=4 2.00%    2,918    9,820      289  10,739    3%   -6,727    no  fail
+
+VELO 1-Step 100K (QQQ 5x) - N3 turn of month
+   fee                    cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   300                     L=5    5,344      814    9,096   3,300  276%    8,918    ok  PASS
+   500                     L=5    4,320     -574    7,981   5,500  145%    7,802    ok  fail
+   800                     L=5    2,784   -2,676    6,307   8,800   72%    6,129    no  fail

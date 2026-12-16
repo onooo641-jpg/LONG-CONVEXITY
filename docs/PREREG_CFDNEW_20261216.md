@@ -132,3 +132,19 @@ exactly what this discretion targets, and Jx's standard needs the own bot permit
 Strategies: random brackets (structure test) and N3 (only Stage 2 strategy with an own-capital edge). Selection and
 PASS bar as Addendum A (risk/L on 2016-20; 2021-23, 2024-26 read once; 2×cost; neighbours). A random-bracket "pass" is a
 structure finding only: before money it needs a real rule-based strategy and the firm's payout record checked.
+
+## Addendum E result (2026-12-16)
+Output `docs/jx_runs/cfdnew_bgvelo_20261216.txt`.
+- **BG** at $779: random brackets best S=60 k=4 1%: 2016-20 $905, 2021-23 $5,406, 2024-26 $5,325/yr, ROI 49%,
+  cash $10.9K: judged **fail** by the script (ROI at the 49% bar, not above it; Topstep baseline).
+  N3 fails (−$551/yr in 2024-26). **BG: KILL.**
+- **VELO Classic 1-Step**: N3 L=5 passes only at a $300 fee (2024-26 $9,096/yr, 2021-23 $814). It fails at $500 and
+  $800. The real price (search snippets of Velotrade's own table, 2026-12-16) is **$1,075 list, $806 discounted**, so
+  the judged cell is $800: **fail**. Random brackets fail at every fee (2024-26 ≤ $289/yr).
+
+## Addendum F (2026-12-16, before running): Velotrade PRO 1-Step 100K
+Own pages (render `cryoff36`, velotrade.com/challenges and FAQ): PRO 1-Step = 10% target, 3% daily (from the higher of
+balance/equity at 00:30 UTC), **3% static** max drawdown on equity, min 5 trading days, no consistency rule, 80% split,
+API/EAs allowed. Price (search snippets of Velotrade's table): **$558 list**, $446 with the 20% code. Same instrument,
+costs and funding as Addendum E. Fees judged: $558 (list) and $446 (context). Strategies, selection and PASS bar as
+Addendum E. Min 5 trading days is not modelled (it only delays passing; optimistic).
