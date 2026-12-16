@@ -320,3 +320,29 @@ ProjectX, Quantower, Rithmic, NinjaTrader, Volumetrica, Tickblaze, WealthCharts 
 "Find a Prop Firm" page lists 28 firms; 27 are already settled in the repo ("FN Futures" = FundedNext Futures, settled). The one gap:
 **Legends Trading** ("EOD Max Trailing Loss & No Daily Loss Limit", 70% off evaluations) was killed in #856/LUCIDLIKE only because
 the wrong domain (legendstrading.com) returned an empty page. Its official domain is thelegendstrading.com: render pass 15.
+
+## Stage 0, render passes 15-16 (2026-12-16; `prop7_render_nlegends.json.gz`, `prop7_render_nlegends3p.json.gz`)
+Legends Trading Group (Calabasas CA; thelegendstrading.com, official home/plans pages):
+- 50K Apprentice $59/mo list, **$41.30/mo with the current code**, activation $74; $3,000 target; **$2,000 EOD trailing max loss**
+  ("We calculate your Max Drawdown at the end of each trading day"); **no daily loss limit**; no consistency in the evaluation;
+  pass in 1 day; max 2 contracts / 20 micros. Master (funded sim): 30% consistency ("If you exceed it, we adjust the extra, no
+  account deactivation"), payouts up to twice a month after the consistency rule is met, 90/10 split, live after the 2nd payout.
+- **Not readable:** bot/automation policy, countries, breach basis (closed balance vs open P&L touching the EOD floor), payout
+  min/cap/buffer, reset price, account cap. All live on knowledge.thelegendstrading.com, which serves a Cloudflare
+  "security verification" page (403); not worked around. Third-party: Trustpilot 3.8 from 302 reviews (payouts made; one
+  reviewer held 10 accounts); propfirmmap blocked; whichprop/propfirmmatch have no page.
+
+## Addendum F (2026-12-16, written before any figure): Legends 50K Apprentice, kill-only upper bound
+- Question: could Legends 50K be a Lucid-like pass for Z even on the most favourable reading of every unread rule? If NOT,
+  Legends is dropped silently (Jx rule 2026-12-08). If it does, it enters the one batched question with the unread rules
+  listed; it is NOT a pass (no official rules gate).
+- Rules (official where read; favourable assumptions marked A): target $3,000; EOD trailing $2,000 in both phases, locks at start
+  after +$2,000 (A) and on the first payout (A); **close-only breach** (A, the Lucid reading); no DLL; eval consistency none;
+  funded consistency 30% of profit (best day) with payout after 1 day of the rule met (A: no winning-day count); payouts every
+  14 days (twice a month), no minimum, **no cap, no buffer** (A); split 90%; 20 micros cap in both phases; monthly $41.30 (promo)
+  and $59 (list), reset = one month's fee (A), activation $74; CrossTrade $588/yr; 5 accounts (A, as other firms).
+- Strategy/risk: Z, $900 and $1,300, chosen on 2021-23 (worse of on-time and 1 min late); 2024-26 read once. Topstep 50K baseline
+  from the same script (FF.price). Decision timing: unchanged from Stage A (every trade decision uses only past data; the
+  engine sees each day's trades in order; risk chosen on 2021-23 only).
+- Kill-only bar: KILL if the upper bound fails any of 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >= Topstep's ROI at the same risk.
+  Open-P&L breach printed as info. Script `scripts/propsearch10_legends_20261216.py`; single run if it fails.
