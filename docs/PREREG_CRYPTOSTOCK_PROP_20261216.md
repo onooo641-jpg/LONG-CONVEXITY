@@ -29,3 +29,33 @@ perp prop firms (Propr, Hypernova, E8 Perpetuals and others) that list a **Nasda
 
 All decisions above use only facts published before the run. No firm is added to a plan figure without the rules gate
 (22 categories).
+
+## Stage 0 results (2026-12-16; official pages in `data/public/prop7_render_cryoff36.json.gz`, directories in `..._cry35`)
+| Firm | Verdict | Reason (firm's own page unless marked) |
+|---|---|---|
+| **Propr** (Hyperliquid perps) | **→ Stage 1** | Malaysia not on its list; bots + API allowed (terms 8.13); XYZ100 Nasdaq perp, 40× on 1-Step Max; 5% static equity floor, DLL 3% optional; payout on demand from $20, 80%, full sweep resets to start. **Constraints:** identical trades across own accounts banned (1 W account), "repeated maximum-risk binary bets" banned, herd/off-the-shelf bots may be flagged. Changelog last entry Apr 2026 but Max page "checked 10 Dec 2026" and a December promo: alive. |
+| **Velotrade** (DXtrade CFD/perps) | **→ Stage 1** (Malaysia list unread: second render) | API on all accounts; indices; static DD all families (2-Step 10/5, 5% day, 10%; 1-Step 10, 4% day, 7%; Pro 10, 3%, 3%). |
+| **MyFundedPerps** (MFFU brand) | Stage 1 **as if allowed** (risk) | Direct = instant, 4% static, no DLL, 95%, ≤$25K; Elite 1-step 10%, 5% static. Bots via official API only; VPS/VM banned; "sacrificial accounts / account cycling" and "repeated maximum-risk attempts" banned; Malaysia: list not readable, MFFU parent restricts Malaysia (earlier note). |
+| Vest Markets | KILL | API "coming soon" (no bot route). |
+| HyroTrader | KILL | USDT crypto perps only (no Nasdaq instrument). |
+| Crypto Fund Trader | KILL | EAs limited to size calculators / trade managers (PFM summary of its rules). |
+| SizeProp | KILL | No API for third-party automation (third-party; firm footer silent). |
+| Breakout | KILL | Acquired by Kraken; Kraken Prop has no API (Kraken's own FAQ). |
+| Kraken Prop | KILL | No API, manual orders only (own FAQ). |
+| E8 Perpetuals | KILL (not priced) | E8 pages sat behind a bot check in #856; E8 Pro caps daily credited profit at 2% (PFM summary), E8 One trails. |
+| 100X Club | KILL | EAs not allowed (FXEmpire). |
+| For Traders / Bitfunded | KILL | bots banned / manual only (HyroTrader comparison of their pages). |
+| Trade The Pool (stocks) | KILL stays | automation only a revocable beta (SignalStack); 4%/2% of buying power; stocks/ETFs only. |
+| Mubite, Iceberg, Hypernova (closed beta), Carrot, Bungee, SuperFunded | KILL (not priced) | no rule pages read / invite-only / crypto-only per third-party lists; re-open only if a page shows API + Nasdaq + Malaysia OK. |
+| Vanta Trading | pending render | 100% split, 5% static, equity checked once a day (third-party): close-only-like. |
+
+## Stage 1 rules (registered before pricing; W = verdict, Z = context, 1 account per firm because of copy bans)
+- Engine/books/cost as CFDSWEEP Addendum A (1.5 pts, 2× = 3 pts; worse of on-time/late; leverage cap; risk grid by 2021-23).
+- **Propr 1-Step Max** 25K and 50K: target 10%, 5% static on equity, DLL 3% of start-of-day balance (on) or none (off);
+  fees $249 / $438 (25K on/off), $495 (50K on), 50K off **$871 assumed** (25K ratio); 40× leverage; payout immediately,
+  80%, full sweep (= static floor from start). Funded news window ignored (W trades the open; noted).
+- **MyFundedPerps Direct 25K** (as if allowed): instant, 4% static, no DLL, 95%, leverage 40×, price **$900 assumed**
+  (not read). **Elite 50K**: 10% target, 5% static, DLL off, 90%, price $1,090 (list $545 ×2 for 50K, assumed).
+- **Velotrade** Classic 1-Step and 2-Step 100K: rules above, price $499 / $399 **assumed** (5K price ×20 × 0.75),
+  80%, payout immediate, leverage 1:20 and 1:50 (worse judged).
+- PASS (per firm, one W account): 2024-26 ≥ $3,000/yr, 2021-23 ≥ 0, ROI ≥ 49%, 2× cost > 0, neighbours > 0.
