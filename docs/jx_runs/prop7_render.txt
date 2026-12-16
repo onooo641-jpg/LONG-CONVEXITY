@@ -1,30 +1,41 @@
-cry35 https://propfirmmatch.com/perpetuals?tab=all: 200, text 14522
-cry35 https://propfirmmatch.com/perpetuals/prop-firm-rules: 200, text 24157
-cry35 https://propfirmmatch.com/llms.txt: 200, text 98867
-cry35 https://propfirmmatch.com/crypto/prop-firm-lists/countries/united-states/challenges/eod-drawdown: 200, text 6426
-cry35 https://propfirmmatch.com/crypto/blog/best-funded-stock-trading-accounts: 200, text 11828
-cry35 https://edgeable.app/perpetuals/perp-prop-firms/: 200, text 6965
-cry35 https://www.hyrotrader.com/blog/prop-firms-that-allow-bots/: 200, text 21574
-cry35 https://www.hyrotrader.com/blog/hyperliquid-prop-firms/: 200, text 18118
-cry35 https://velotrade.com/llms.txt: 200, text 100511
-cry35 https://velotrade.com/blog/best-crypto-prop-firms-algo-traders: 200, text 37721
-cry35 https://velotrade.com/blog/crypto-prop-firm-rules-explained: 200, text 33187
-cry35 https://roya-trading.com/blog/best-prop-firm-trading-bots-api/: 200, text 29844
-cry35 https://fundedtrading.com/propfirm/propr/: 200, text 5845
-cry35 https://damnpropfirms.com/firm/hypernova/: 200, text 34315
-cry35 https://damnpropfirms.com/perpetual-futures-prop-firms/hypernova/: 200, text 34315
-cry35 https://defiprime.com/onchain-prop-firms: 200, text 24449
-cry35 https://www.coingecko.com/learn/best-crypto-prop-firms: 200, text 29054
-cry35 https://www.fxempire.com/prop-firms/best/stocks: 200, text 28733
-cry35 https://www.fortraders.com/blog/best-prop-firm-for-stock-trading: 200, text 45397
-cry35 https://www.babypips.com/prop-firms/directory: 403, text 264
-cry35 https://thegodfunded.com/en/firms/bungee/: 200, text 14704
-cry35 https://www.sizeprop.com/blog/algorithmic-trading-prop-firm: 200, text 21178
-cry35 https://www.eltraderfinanciado.com/en/perps/faq: 200, text 7288
-cry35 https://propr.xyz/: 200, text 10898
-cry35 https://www.tradethepool.com/: 200, text 13696
-cry35 https://www.tradethepool.com/faq/: error: Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.tradethepool.com/faq/
-Call log:
-  - navigating to "https://www.tradethepool.com/faq/", waiting until "domcontentloaded"
-, text 0
-wrote prop7_render_cry35.json.gz: 26 pages
+cryoff36 https://www.propr.xyz/rules: 200, text 38465
+cryoff36 https://www.propr.xyz/faq: 200, text 2535
+cryoff36 https://www.propr.xyz/funded-terms: 200, text 40705
+cryoff36 https://www.propr.xyz/terms: 200, text 62932
+cryoff36 https://www.propr.xyz/universe: 200, text 10865
+cryoff36 https://www.propr.xyz/developers: 200, text 3526
+cryoff36 https://www.propr.xyz/changelog: 200, text 6425
+cryoff36 https://www.propr.xyz/max: 200, text 9363
+cryoff36 https://help.e8markets.com/en/articles/6929927-trading-policies-and-prohibited-trading-strategies: 200, text 7494
+cryoff36 https://e8markets.com/: 200, text 12562
+cryoff36 https://next.vestmarkets.com/prop-terms-of-service: 200, text 82668
+cryoff36 https://docs.vestmarkets.com/trading/multi-account-trading: 200, text 5483
+cryoff36 https://myfundedperpetuals.com/: 200, text 18902
+cryoff36 https://myfundedperpetuals.com/faq: 200, text 44016
+cryoff36 https://www.breakoutprop.com/: 200, text 10245
+cryoff36 https://breakoutprop.com/symbols: 200, text 4877
+cryoff36 https://intercom.help/breakoutprop/en/articles/11647201-what-trading-practices-are-prohibited-in-my-funded-account: 200, text 1614
+cryoff36 https://www.sizeprop.com/our-rules: 200, text 4976
+cryoff36 https://www.sizeprop.com/tos: 200, text 1779
+cryoff36 https://www.hyrotrader.com/trading-rules/: 200, text 8688
+cryoff36 https://www.hyrotrader.com/terms-and-conditions/: 200, text 10431
+cryoff36 https://www.hyrotrader.com/trading-platforms/: 200, text 7092
+cryoff36 https://velotrade.com/rules: 200, text 51941
+cryoff36 https://velotrade.com/indices: 200, text 21399
+cryoff36 https://velotrade.com/stocks: 200, text 30711
+cryoff36 https://velotrade.com/api-access: 200, text 24416
+cryoff36 https://velotrade.com/terms: 200, text 27495
+cryoff36 https://velotrade.com/faq: 200, text 50202
+cryoff36 https://velotrade.com/challenges: 200, text 29222
+cryoff36 https://velotrade.com/blog/eod-trailing-vs-tick-by-tick-drawdown: 200, text 26031
+cryoff36 https://cryptofundtrader.com/faq/: 200, text 44072
+cryoff36 https://tradethepool.com/program-terms/: 200, text 40465
+cryoff36 https://tradethepool.com/the-program/: 200, text 7861
+cryoff36 https://tradethepool.com/terms-and-conditions/: 200, text 71182
+cryoff36 https://tradethepool.com/funded-phase/: 200, text 5495
+cryoff36 https://tradethepool.com/markets/: 200, text 7708
+cryoff36 https://tradethepool.com/ai/ai-trading-bots-on-funded-accounts/: 200, text 19685
+cryoff36 https://mubite.com/: 200, text 12396
+cryoff36 https://www.fxempire.com/prop-firms/100xclub: 200, text 37230
+cryoff36 https://blog.kraken.com/news/kraken-acquires-breakout: 200, text 24185
+wrote prop7_render_cryoff36.json.gz: 40 pages
