@@ -24,7 +24,7 @@ def rules(prod, fee):
     r = C.inst(.05, .03, None, .80, fee, None)
     r = dc.replace(r, payout_review_days=14.0, payout_min=mw)
     if days:
-        r = dc.replace(r, consistency_target=1.0, consistency_days=days)
+        r = dc.replace(r, consistency_target=1e9, consistency_days=days)
     return r
 
 
