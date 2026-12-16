@@ -2398,3 +2398,6 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   CFD/perp firms. Overnight strategies lose on own capital; turn of month has a small real edge (~$1.1K/yr per $100K).
   On paper, instant CFD rules pay even random trading, but only at OFP (killed: 1% rule, EA ban, payouts denied as
   "gambling"). At the bot-friendly firms, Blue Guardian ($779) and Velotrade (Classic $806+, PRO $558), nothing passes.
+- **2026-12-16 17:20 check-in:** forward_822 still ends 15 Dec (no new rows, no FWDSWITCH re-score; 3/80 Z fills,
+  report only). No data/live journal. No new radar run since 49810813860. Done: CFDNEW closed KILL (Blue Guardian,
+  Velotrade Classic and PRO fail on their own rules; OFP killed for payout-denial record and EA ban).
