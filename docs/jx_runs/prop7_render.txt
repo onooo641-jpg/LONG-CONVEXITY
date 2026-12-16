@@ -1,7 +1,18 @@
-nlegends4 https://dashboard.thelegendstrading.com/signup: 404, text 157
-nlegends4 https://dashboard.thelegendstrading.com/register: 404, text 157
-nlegends4 https://dashboard.thelegendstrading.com/sign-up: 404, text 157
-nlegends4 https://thelegendstrading.com/about: 200, text 5155
-nlegends4 https://thelegendstrading.com/contact: 200, text 4295
-nlegends4 https://knowledge.thelegendstrading.com/: 403, text 279
-wrote prop7_render_nlegends4.json.gz: 6 pages
+ps10new18 https://phidiaspropfirm.com/new-futures-prop-firms: 200, text 24568
+ps10new18 https://propfirmmatch.com/futures/prop-firm-announcements: 200, text 10209
+ps10new18 https://propfirmmatch.com/futures/prop-firm-announcements?page=2: 200, text 9164
+ps10new18 https://newyorkcityservers.com/futures-prop-firms: 403, text 270
+ps10new18 https://www.quantvps.com/blog/list-of-futures-prop-trading-firms: 429, text 133
+ps10new18 https://propnavi.io/en/blog/best-futures-prop-firms/: 200, text 22026
+ps10new18 https://www.proptraderz.com/battle/axis-funded-vs-swiss-firmup/: 403, text 267
+ps10new18 https://gladiatorfutures.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gladiatorfutures.com/
+Call log:
+  - navigating to "https://gladiatorfutures.com/", waiting until "domcontentloaded"
+, text 0
+ps10new18 https://www.gladiatorfutures.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gladiatorfutures.com/faq
+Call log:
+  - navigating to "https://www.gladiatorfutures.com/faq", waiting until "domcontentloaded"
+, text 0
+ps10new18 https://axisfunded.com/: 200, text 22066
+ps10new18 https://www.axisfunded.com/faq: 200, text 4736
+wrote prop7_render_ps10new18.json.gz: 11 pages
