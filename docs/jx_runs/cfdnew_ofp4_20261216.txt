@@ -1,0 +1,48 @@
+CFDNEW OFP: own rules, 100K, one account, 80% split, payouts on 28-day reviews (Addendum B) or every 28 days (A), index 1:20.
+1% Rule = breach when a trade's floating loss reaches 1% of size. Risk/L chosen on 2016-20 per fee.
+
+RANDOM BRACKETS (zero edge; median of 20 seeds):
+
+OFP-PLUS-LIVE strict: min $5,000 + 5 days [judged]
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   670        S=15 k=4 2.00%   44,204   67,947   33,854  11,725  289%   25,081    ok  PASS
+ 1,000        S=15 k=4 2.00%   36,025   56,997   26,454  19,000  139%   16,050    ok  PASS
+
+OFP-PLUS-LIVE: no min withdrawal, 5 days [context]
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   670        S=15 k=4 2.00%   46,717   72,047   41,109  10,385  396%   28,140    ok  PASS
+ 1,000        S=15 k=4 2.00%   38,367   61,102   33,573  16,000  210%   19,052    ok  PASS
+
+OFP-PLUS-LIVE: no minimums [context]
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   670        S=15 k=4 2.00%   46,717   72,047   41,109  10,385  396%   28,140    ok  PASS
+ 1,000        S=15 k=4 2.00%   38,367   61,102   33,573  16,000  210%   19,052    ok  PASS
+
+N1/N2/N3 (swap 7%/yr; own-capital edge required: only N3 has one):
+
+OFP-PLUS-LIVE strict: min $5,000 + 5 days [judged]
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       670                   L=5    2,810   12,218    7,402  24,333   30%    4,416    ok  fail
+N1     1,000   no L with 2016-20 >= 0  KILL
+N2       670                  L=10   10,826   18,627   11,378  23,432   49%    5,903    ok  fail
+N2     1,000                   L=5    2,201    5,888    4,410  26,000   17%    1,184    ok  fail
+N3       670                   L=1    2,440    1,066    2,525   1,340  188%    2,493    no  fail
+N3     1,000                   L=1    2,050      741    2,179   2,000  109%    2,148    no  fail
+
+OFP-PLUS-LIVE: no min withdrawal, 5 days [context]
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       670                   L=5    8,054   17,163   14,891  13,400  111%   11,799    ok  fail
+N1     1,000                   L=5    1,425   12,717   10,290  29,865   34%    7,082    no  fail
+N2       670                   L=5    9,965   10,312   15,121   9,978  152%   12,133    ok  fail
+N2     1,000                   L=5    5,546    8,144   11,555  18,398   63%    8,452    ok  fail
+N3       670                   L=1    1,617    1,679    1,837   1,340  137%    1,799    ok  fail
+N3     1,000                   L=1    1,227    1,354    1,492   2,000   75%    1,454    no  fail
+
+OFP-PLUS-LIVE: no minimums [context]
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       670                   L=5    8,054   17,163   14,891  13,400  111%   11,799    ok  fail
+N1     1,000                   L=5    1,425   12,717   10,290  29,865   34%    7,082    no  fail
+N2       670                   L=5   10,523   10,312   15,121   9,978  152%   12,133    ok  fail
+N2     1,000                   L=5    6,039    8,144   11,555  17,568   66%    8,452    ok  fail
+N3       670                   L=1    4,457    3,397    2,775   1,227  226%    2,733    ok  fail
+N3     1,000                   L=1    4,002    2,964    2,430   1,887  129%    2,388    ok  fail
