@@ -44,6 +44,7 @@ def run(k):
 def main() -> int:
     with mp.get_context("fork").Pool(4) as pool:
         _B.update(pool.map(build, [(p, lt) for p in PCT for lt in (True, False)]))
+    with mp.get_context("fork").Pool(4) as pool:   # fork again so workers see the books
         R = dict(pool.map(run, [(c, p, x) for c in CELLS for p in PATHS for x in PCT]))
     print("TSNOACT Addendum A: Z at Topstep 50K, 2016-01..2026-10, net for 3 accounts (3 x one account), API included\n")
     print(f"{'cell':<26}{'path':>9}" + "".join(f"{f'{x}%':>10}" for x in PCT))
