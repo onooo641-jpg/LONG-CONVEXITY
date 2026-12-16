@@ -37,6 +37,7 @@ def sim(t, size, fee, lo, hi, after="lock", order="pessimistic", cost_mult=1.0, 
     ex = t.exit_ts.to_numpy()
     mae, mfe = t.mae_usd.to_numpy(), t.mfe_usd.to_numpy()
     net = (t.net_pnl - (cost_mult - 1.0) * (t.gross_pnl - t.net_pnl)).to_numpy()
+    fl = mae + (t.gross_pnl - net).to_numpy()   # floating loss incl. spread/costs, for the 1% floating-loss rule
     ev = [(lo, -fee)]
     bal = 0.0
     peak = 0.0
@@ -58,7 +59,7 @@ def sim(t, size, fee, lo, hi, after="lock", order="pessimistic", cost_mult=1.0, 
             f = floor()
         else:
             f = f0
-        if bal - mae[i] <= f or mae[i] >= dd or (float1 and mae[i] >= .01 * size):
+        if bal - mae[i] <= f or mae[i] >= dd or (float1 and fl[i] >= .01 * size):
             ev.append((ex[i], -fee))
             buys += 1
             bal = peak = 0.0

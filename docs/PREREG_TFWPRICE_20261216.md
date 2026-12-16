@@ -44,5 +44,5 @@ Also confirmed: EAs allowed if own and pre-approved on funded/instant (source or
 trades across accounts = copy trading (banned); indices commission $0; VPS allowed for stability; Malaysia not
 restricted; 3 paid payouts on an instant account refund its fee (not modelled; favourable).
 Re-run (same simulator plus): risk ∈ {0.5, 0.75, 0.9}% (1% cap with a margin); **a trade whose MAE ≥ 1% of size =
-account lost** (judged; context: ignored); N3 dropped (overnight holds breach the 1% floating cap). Fees judged at
+account lost** (MAE plus the trade's cost, i.e. floating loss incl. spread; judged; context: ignored); N3 dropped (overnight holds breach the 1% floating cap). Fees judged at
 list ($733 / $1,133); current-code price ($439 / $679) reported. Selection, windows and PASS bar as before.
