@@ -1,0 +1,14 @@
+=== untsl
+Resolved 1 package in 297ms
+Prepared 1 package in 113ms
+Installed 1 package in 116ms
+ + pypdf==7.4.0
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python: No module named pip
+fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/Type': '/Font', '/Subtype': '/Type1', '/ToUnicode': IndirectObject(13163, 0, 125714961116064), '/Widths': IndirectObject(13164, 0, 125714961116064), '/FirstChar': 58, '/LastChar': 62, '/BaseFont': '/JJXQAM+CMMI10', '/FontDescriptor': IndirectObject(13197, 0, 125714961116064)}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/Type': '/Font', '/Subtype': '/Type1', '/ToUnicode': IndirectObject(13163, 0, 125714961116064), '/Widths': IndirectObject(13164, 0, 125714961116064), '/FirstChar': 58, '/LastChar': 62, '/BaseFont': '/JJXQAM+CMMI10', '/FontDescriptor': IndirectObject(13197, 0, 125714961116064)}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/Type': '/Font', '/Subtype': '/Type1', '/ToUnicode': IndirectObject(13166, 0, 125714961116064), '/Widths': IndirectObject(13167, 0, 125714961116064), '/FirstChar': 50, '/LastChar': 50, '/BaseFont': '/HTGGBD+CMR10', '/FontDescriptor': IndirectObject(13198, 0, 125714961116064)}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/Type': '/Font', '/Subtype': '/Type1', '/ToUnicode': IndirectObject(13169, 0, 125714961116064), '/Widths': IndirectObject(13170, 0, 125714961116064), '/FirstChar': 51, '/LastChar': 53, '/BaseFont': '/AASNMX+CMR7', '/FontDescriptor': IndirectObject(13199, 0, 125714961116064)}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/Type': '/Font', '/Subtype': '/Type1', '/ToUnicode': IndirectObject(13172, 0, 125714961116064), '/Widths': IndirectObject(13173, 0, 125714961116064), '/FirstChar': 58, '/LastChar': 58, '/BaseFont': '/IGXTCC+CMMI7', '/FontDescriptor': IndirectObject(13200, 0, 125714961116064)}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+untsl: 20,825,740 bytes
+untsl: 576 pages written
+=== untsl done in 7s  ok 0 fail 0
