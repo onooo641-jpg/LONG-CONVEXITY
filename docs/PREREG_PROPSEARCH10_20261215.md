@@ -397,3 +397,44 @@ OneUp Trader. Render pass 20 retries their official domains as given (no workaro
 | PropShopTrader (Prop Account LLC) | **KILL (check 2)** | Client terms (dashboardanalytix.com): "Using automated trading systems (EAs) or third-party trading strategies that facilitate copy trading is strictly prohibited"; "signal services ... or any other methods that bypass individual strategy are not allowed"; "trades that mirror or closely align with another trader ... across multiple accounts" prohibited (Z = the friend's strategy, also traded by him). OFAC-only countries; EOD trailing; Tickblaze/Rithmic. Same terms cover TradePath and the other Prop Account LLC brands |
 | OneUp Trader | HOLD (unverified) | $65/mo 50K-class evaluation, trailing drawdown on "Account Balance" (intraday basis not stated), 80%-of-best-day consistency, 10 min days; bot policy and countries not on the pages read |
 | Elevate X Atlas | unchanged | FAQ: Atlas EOD trailing at session close; "Algorithmic trading is permitted on Atlas and Titan TrueEdge, subject to platform availability"; Titan already the Elevate pass; Atlas no gain for Z (Stage 0 pass 11) |
+
+## Stage 0, render passes 23-26 (2026-12-16): new futures names from directories, then official sites
+Sources: pass 24 PropTraderz "What Prop Firms Allow" (292 firms) and radar, 1PAlgos finder (third-party); pass 25
+PropTraderz profiles of 24 futures firms new to the repo (third-party, each cites the firm's official pages, checked
+Nov-Dec 2026); pass 26 official sites (`prop7_render_off26.json.gz`). Standard (Jx's 3 checks): Malaysia not barred, own
+bot through a NinjaTrader route (Rithmic/Tradovate), close-only/EOD breach.
+| Firm | Outcome | Evidence |
+|---|---|---|
+| Fund Your Edge | KILL (no bot route) | profile: "NinjaTrader is no longer supported"; Rithmic via TradeSea/MotiveWave/Quantower/ATAS/Bookmap/Sierra only, "unapproved platforms" banned; also 3 funded max, own algos only (off-the-shelf banned). Official home: EOD max loss, Rithmic |
+| Quantum X Futures | KILL (no bot route) | Volumetrica/DeepCharts only (profile); official home: "End-of-day drawdown only", bots allowed, 5 Performance accounts, $113 50K no activation |
+| Swiss Firmup | KILL on platform (unverified: site 403) | profile: dxFeed platforms only (ATAS, DeepCharts, Volfix, TradingView); EOD on **realized** balance (the Lucid mechanic), $49 + $99 activation, 5 funded, algos allowed. Priced in Addendum G as if a NinjaTrader route existed (its "Algo account" is unexplained) |
+| Rev One Trading | open (bot route unclear) | official home: "EOD Trail", "automated systems" allowed, 102 countries (Malaysia not on its OFAC-style list); platform BlackArrow (Zimtra web terminal) only, no NinjaTrader route named. Priced in Addendum G |
+| TradeShield (EOD) | unverified (no official site found) | 1PAlgos only: $164 50K, EOD $2,000, NinjaTrader/Tradovate, bots yes, 3 accounts, buffer $2,100, 25% consistency, caps $1,250 rising $250 per payout to $2,250. Four guessed domains do not resolve. Priced in Addendum G |
+| The Futures Desk | open, not priceable | official home: "Static or EOD", "Microscalping + Algos Allowed"; Rithmic option; owned by TS TFD Buyer LLC (Topstep affiliate). Funded = real live account at Dorman (broker risk in real time, not Lucid-like); total drawdown across accounts capped $6,000, max 2 live; prices only in the member plan builder (login) |
+| Certa Futures | open, weak | official home: "your preferred Rithmic platform" (NinjaTrader route plausible); one evaluation at a time and ONE live real-money account (later passes add to it); live floor touch = breach; VPS banned. Capacity too small to reach $3,000/yr arithmetic without one big account; not priced |
+| Fandora Futures | KILL (realtime) | own platform; "net open loss over 2% of balance closes the account" (terms) |
+| Papaya Funding Futures | KILL (by back office) | run with Prop Account LLC (dashboardanalytix.com), whose client terms ban EAs (PropShopTrader pass 22) |
+| Whitepips | KILL | "No automated trading" |
+| Upcomers, NYS Markets, Lvlup, Day One, Halcyon, Alpha Trader | KILL | Volumetrica/dxFeed-only or bot ban (Alpha), unchanged where already in the repo |
+| Funded Forge, FundedCore, Paragon, TraderFunder, Tradexprop, Funded Traders Global, NextGen | KILL | CFD platforms (DXTrade/MatchTrader/cTrader/MT4-5), not CME futures through NinjaTrader |
+
+## Addendum G (2026-12-16, written before any figure): Rev One, Swiss Firmup, TradeShield 50K, kill-only upper bounds
+- Question: could any of the three be a Lucid-like pass for Z on the most favourable reading of every unread rule? If NOT,
+  dropped silently. If yes, it goes into the batched question for Jx (not a pass: rules gate not cleared).
+- Common: Z, $900 and $1,300 chosen on 2021-23 (worse of on-time / 1 min late), 2024-26 read once; **close-only breach**
+  (A) in both phases; CrossTrade $588/yr; FX as Stage A; Topstep 50K baseline from the same script; script
+  `scripts/propsearch10_g_20261216.py`, output `docs/jx_runs/propsearch10_g_20261216.txt`; single run if all fail.
+  Open-P&L breach printed as info. Decision timing unchanged from Stage A (each trade decision uses only past data; the
+  engine sees each day's trades in order; payouts/breaches/re-buys use closed trades only; risk chosen on 2021-23).
+- **Rev One Flex 50K** (official home + profile): one-time $125, eval reset $112.50, no activation; target $2,500, EOD $2,000,
+  50% best-day consistency in eval, 2 min days, 40 micros cap; funded EOD $4,000 (8%) locking at start (A); payout after 5
+  days of $150, 50% of profit capped $2,000, min $500; 5 payouts then account ends (Rev One Live not modelled); split 90% (A:
+  behaviour score at max); 5 funded accounts.
+- **Swiss Firmup Classic 50K** (profile; site 403): one-time $49, restart $39, activation $99; target $3,000, EOD $2,000 on
+  realized balance, eval consistency 50% (delays, not a fail), 2 min days, 100 micros eval / 20 micros funded; funded floor
+  locks at start; payout: 5 days of $150 AND best day <= 40%, 50% of profit capped $2,000, min $200, any business day;
+  split 90%; 5 funded accounts.
+- **TradeShield EOD 50K** (1PAlgos only): $164 one-time (A; monthly as info), setup $25 (activation), reset $85; target $3,000,
+  EOD $2,000, 50 micros, no eval consistency; funded: buffer $2,100 (payout = balance above start + $2,100), 25% consistency,
+  payout cap $2,250 (A; $1,250 first-payout cap as info), every 10 days; split 90%; 3 accounts.
+- Kill-only bar: KILL if the upper bound fails any of 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >= Topstep's ROI at the same risk.
