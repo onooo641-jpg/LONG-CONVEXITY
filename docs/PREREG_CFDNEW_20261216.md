@@ -148,3 +148,13 @@ balance/equity at 00:30 UTC), **3% static** max drawdown on equity, min 5 tradin
 API/EAs allowed. Price (search snippets of Velotrade's table): **$558 list**, $446 with the 20% code. Same instrument,
 costs and funding as Addendum E. Fees judged: $558 (list) and $446 (context). Strategies, selection and PASS bar as
 Addendum E. Min 5 trading days is not modelled (it only delays passing; optimistic).
+
+## Addendum F result and CFDNEW verdict (2026-12-16)
+Output `docs/jx_runs/cfdnew_velopro_20261216.txt`: Velotrade PRO at $446/$558: no random-bracket or N3 cell has 2016-20
+≥ 0 (3% static equity floor at 5× QQQ). **KILL.**
+
+**CFDNEW: KILL.** N1/N2 lose on own capital; N3 (turn of month) has a small own-capital edge (+$1,140/yr at L=1 on
+$100K) but passes only on paper at OFP (killed: 1% rule, EA ban on TradeLocker, discretionary "gambling" payout
+denials) or at a Velotrade Classic fee of $300 (real $806–1,075). Blue Guardian and Velotrade PRO fail. The structure
+finding stands: instant CFD rules with on-paper payouts can pay a zero-edge strategy, but the firms where that holds
+defend with discretionary payout denial; the bot-friendly firms with a payout record do not pay.

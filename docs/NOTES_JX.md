@@ -2393,3 +2393,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   balance-based breach, real leverage (1:20/1:50), 14-day payouts, and a 2016-20 out-of-sample check. 0 of 36 rows
   survive: every shape loses money in 2016-20 for both Z and W. Even a CFD firm with Lucid's loss-limit feature would
   not pay. No firm hunt needed.
+- **2026-12-16 CFDNEW (Jx: "completely new strategy, not W or Z"): KILL.** Built three new rule-based strategies for
+  CFD rules (overnight long, overnight long in uptrends, turn of month) plus a random-entry structure test, across 8
+  CFD/perp firms. Overnight strategies lose on own capital; turn of month has a small real edge (~$1.1K/yr per $100K).
+  On paper, instant CFD rules pay even random trading, but only at OFP (killed: 1% rule, EA ban, payouts denied as
+  "gambling"). At the bot-friendly firms, Blue Guardian ($779) and Velotrade (Classic $806+, PRO $558), nothing passes.

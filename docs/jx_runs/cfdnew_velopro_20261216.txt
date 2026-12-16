@@ -1,0 +1,12 @@
+CFDNEW Addendum E: Blue Guardian Instant Standard and Velotrade 1-Step on own rules; one account, 100K.
+
+
+VELO PRO 1-Step 100K (QQQ 5x) - random brackets (median of 20 seeds)
+   fee                    cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   446   no cell with 2016-20 >= 0  KILL
+   558   no cell with 2016-20 >= 0  KILL
+
+VELO PRO 1-Step 100K (QQQ 5x) - N3 turn of month
+   fee                    cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   446   no cell with 2016-20 >= 0  KILL
+   558   no cell with 2016-20 >= 0  KILL
