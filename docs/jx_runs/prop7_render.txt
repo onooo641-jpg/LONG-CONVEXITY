@@ -1,18 +1,19 @@
-ps10new18 https://phidiaspropfirm.com/new-futures-prop-firms: 200, text 24568
-ps10new18 https://propfirmmatch.com/futures/prop-firm-announcements: 200, text 10209
-ps10new18 https://propfirmmatch.com/futures/prop-firm-announcements?page=2: 200, text 9164
-ps10new18 https://newyorkcityservers.com/futures-prop-firms: 403, text 270
-ps10new18 https://www.quantvps.com/blog/list-of-futures-prop-trading-firms: 429, text 133
-ps10new18 https://propnavi.io/en/blog/best-futures-prop-firms/: 200, text 22026
-ps10new18 https://www.proptraderz.com/battle/axis-funded-vs-swiss-firmup/: 403, text 267
-ps10new18 https://gladiatorfutures.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gladiatorfutures.com/
+phidias2 https://phidiaspropfirm.com/rules: 200, text 46986
+phidias2 https://phidiaspropfirm.com/faq: 404, text 2573
+phidias2 https://phidiaspropfirm.com/accounts: 200, text 14125
+phidias2 https://help.phidiaspropfirm.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.phidiaspropfirm.com/
 Call log:
-  - navigating to "https://gladiatorfutures.com/", waiting until "domcontentloaded"
+  - navigating to "https://help.phidiaspropfirm.com/", waiting until "domcontentloaded"
 , text 0
-ps10new18 https://www.gladiatorfutures.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gladiatorfutures.com/faq
+phidias2 https://help.phidiaspropfirm.com/en/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.phidiaspropfirm.com/en/
 Call log:
-  - navigating to "https://www.gladiatorfutures.com/faq", waiting until "domcontentloaded"
+  - navigating to "https://help.phidiaspropfirm.com/en/", waiting until "domcontentloaded"
 , text 0
-ps10new18 https://axisfunded.com/: 200, text 22066
-ps10new18 https://www.axisfunded.com/faq: 200, text 4736
-wrote prop7_render_ps10new18.json.gz: 11 pages
+phidias2 https://phidiaspropfirm.com/terms-and-conditions: 404, text 2864
+phidias2 https://phidiaspropfirm.com/terms: 404, text 2864
+phidias2 https://helpcenter.phidiaspropfirm.com/help: 200, text 280
+phidias2 https://phidiaspropfirm.com/tradovate: 200, text 12513
+phidias2 https://helpcenter.phidiaspropfirm.com/faq: 200, text 285
+phidias2 https://helpcenter.phidiaspropfirm.com/faq?locale=fr: 200, text 285
+phidias2 https://helpcenter.phidiaspropfirm.com/help?locale=fr: 200, text 280
+wrote prop7_render_phidias2.json.gz: 12 pages
