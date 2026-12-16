@@ -379,9 +379,15 @@ FIRMS = {
     "hum22": (["https://www.humblefunding.co/assets/index-C-dnmUr5.js"], ()),
     "pst22": (["https://dashboardanalytix.com/client-terms-and-policies/"], ()),
     "pst22p": (["https://propshoptrader.com/"], ()),
+    "dir23": (["https://tradesyncer.pages.dev/propfirms/", "https://tradesyncer.com/prop-firm-trade-copier", "https://www.babypips.com/prop-firms/directory/futures",
+               "https://livepropfirmtrading.com/prop-firms-that-allow-bots/", "https://www.proptraderz.com/best-prop-firms-end-of-day-drawdown/",
+               "https://www.jptradingcapital.com/blog/en/best-prop-firm-for-futures-trading", "https://1palgos.io/insights/best-prop-firm-for-futures-2026",
+               "https://thepropfirmguide.com/prop-firm-rules-comparison/", "https://vettedbrokers.net/futures-prop-firms-that-allow-automated-trading-and-bots/",
+               "https://www.tesseratrades.com/learn/prop-firm-trading-bot", "https://propfirmmatch.com/prop-firm-lists/brokers/ninjatrader",
+               "https://prop.ninjatrader.com/find-a-prop-firm/"], ()),
     "nfli2": (["https://flicapital.com/", "https://flicapital.com/tickblaze.html", "https://flicapital.com/terms.html", "https://dashboard.flicapital.com/challenges", "https://dashboard.flicapital.com/en/challenges/purchase?planid=124&category=35"], ()),
 }
-RAW_ALWAYS = {"hum22", "pst22", "pst22p", "humble21", "humble21p", "pst21", "unver20", "phidias2", "ps10new18", "nlegends4", "nlegends3p", "nlegends", "plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"dir23", "hum22", "pst22", "pst22p", "humble21", "humble21p", "pst21", "unver20", "phidias2", "ps10new18", "nlegends4", "nlegends3p", "nlegends", "plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"pst22", "humble21", "humble21p", "pst21", "unver20", "phidias2", "nlegends", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
