@@ -2401,3 +2401,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - **2026-12-16 17:20 check-in:** forward_822 still ends 15 Dec (no new rows, no FWDSWITCH re-score; 3/80 Z fills,
   report only). No data/live journal. No new radar run since 49810813860. Done: CFDNEW closed KILL (Blue Guardian,
   Velotrade Classic and PRO fail on their own rules; OFP killed for payout-denial record and EA ban).
+- **2026-12-16 OFP open decision for Jx (morning):** OFP Classic $335 / Plus $670 per 100K. Independent sim confirms
+  ~$23K (Classic) / ~$34K (Plus) per account per yr in 2024-26 on paper (ROI ~550% / ~290%; Plus at 1% risk ~$24K,
+  ~380%). Own bot allowed per OFP's rules page; copy trading across own accounts banned. Risk = discretionary
+  "gambling" payout denials (third-party reports). Probe = keep buying until the first payout request: ~$1.1K fees
+  (Classic) / ~$2.7K (Plus) on average, set aside ~$3-4K. Waiting on Jx: yes/no.
