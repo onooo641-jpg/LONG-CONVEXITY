@@ -1,2 +1,2 @@
-# INSTMAP: 20 instant firms (PropFirmStats pages, Malaysia, EA rules, payout stats) + official homepages
-firm:inst46 wait:dom
+# INSTMAP: The Funded Way rules (help centre articles, T&C, KYC/countries) + PropFirmMatch warnings for bot-friendly instant firms
+firm:inst47 wait:dom
