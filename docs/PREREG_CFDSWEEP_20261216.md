@@ -86,3 +86,16 @@ Each Stage-0 survivor is priced with the same books and engine, on its **own** p
 3. **Risk per trade** chosen by 2021-23 among the CFDSWEEP grid steps (0.25–3%, < daily limit); 2024-26 read once.
 4. Same PASS bar as the sweep (2024-26 ≥ $3,000/yr, 2021-23 ≥ 0, ROI ≥ 49%, 2× cost > 0, neighbours > 0), plus the
    rules gate (22 categories) before any plan figure. Strategy W only for the verdict (Z context).
+
+## Addendum B (2026-12-16, before pricing): real instant-static products (PropFirmStats table "verified 9 Oct 2026",
+`data/public/prop7_render_inst38.json.gz`; third-party, so a pass still needs the firm's own pages + rules gate)
+| Product (100K) | Floor | Daily | Consistency | Payout timing modelled | Split | Price |
+|---|---|---|---|---|---|---|
+| Blue Guardian Instant | 10% static | 4% | 20% | immediate (on-demand) | 90% | **unknown → $1,000 and $2,000** |
+| IFUNDS Instant | 6% static | none | none | immediate (none published) | 50% (scales to 90%; 50% judged) | $2,200 |
+| OFP Instant | 5% static | 3% | none | every 30 days (monthly) | 80% | $1,499 |
+| Evercrest Static Instant | 5% static | 3% | 20% | every 14 days | 80% | $1,699 |
+| PropXP Instant | 6% static | 3% | 20% | every 14 days | 90% | **unknown → $1,000** |
+Leverage 1:20 and 1:50 (worse judged); W verdict, one account (CFD firms usually ban identical trades across own
+accounts as copy trading; the 5-account figure is ×5 only if the firm allows it). Same PASS bar as Addendum A.
+Minimum-profitable-day rules (0.5% days) are not modelled (favourable).
