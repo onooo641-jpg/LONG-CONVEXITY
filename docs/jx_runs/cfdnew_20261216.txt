@@ -1,0 +1,47 @@
+CFDNEW (docs/PREREG_CFDNEW_20261216.md). US100 = NQ 1m bars; 1.5 pts/round trip; swap 7%/yr notional per night.
+
+STAGE 1: zero-edge random brackets, 2016-01..2026-10, one account, median of 20 seeds ($/yr after fees)
+product best cell (S pts, k, risk)     median $/yr seeds > 0 worst cell median
+OFP     S=30, k=4, 2.0%                     39,948      100%            -2,300
+BG      S=60, k=1, 2.0%                     11,518      100%            -2,127
+IFUNDS  S=30, k=4, 2.0%                     13,047      100%            -6,707
+EVER    S=60, k=2, 2.0%                      7,267      100%            -4,643
+PROPR   S=60, k=4, 2.0%                         80       50%            -5,772
+VELO    S=30, k=4, 2.0%                     17,935      100%            -1,645
+TPL-H   S=30, k=2, 2.0%                     16,788      100%              -601
+TPL-C   S=30, k=4, 2.0%                     11,591      100%            -1,675
+Stage 1: structure pays a zero-edge strategy somewhere: YES (kill-only; Stage 2 judges)
+
+STAGE 2 own-capital check (no prop): L=1 on $100K, 2016-01..2026-10, net of 1.5 pts + 7% swap
+  N1: 2794 trades, net $-106,865 ($-9,867/yr); gross $12,847; swap 0%: $-30,292
+  N2: 2282 trades, net $-59,393 ($-5,484/yr); gross $37,148; swap 0%: $2,829
+  N3: 128 trades, net $12,344 ($1,140/yr); gross $25,532; swap 0%: $23,564
+
+STAGE 2: L chosen on 2016-20; 2021-23 and 2024-26 read once. $/yr per account.
+strat product     L    16-20    21-23    24-26    cash   ROI  2x cost  nbrs swap0 24-26  verdict
+N1    OFP        no L with 2016-20 >= 0  KILL
+N1    BG         no L with 2016-20 >= 0  KILL
+N1    IFUNDS     no L with 2016-20 >= 0  KILL
+N1    EVER       no L with 2016-20 >= 0  KILL
+N1    PROPR      no L with 2016-20 >= 0  KILL
+N1    VELO       10    6,675   12,358    9,356  25,909   36%    7,695    ok      28,602  fail
+N1    TPL-H      no L with 2016-20 >= 0  KILL
+N1    TPL-C      10    5,090     -626    9,061  29,370   31%    3,714    ok      16,250  fail
+N2    OFP        10      105    1,245   10,421  51,120   20%    4,880    ok      32,628  fail
+N2    BG         no L with 2016-20 >= 0  KILL
+N2    IFUNDS     no L with 2016-20 >= 0  KILL
+N2    EVER       no L with 2016-20 >= 0  KILL
+N2    PROPR      no L with 2016-20 >= 0  KILL
+N2    VELO       10    7,017    7,478    9,635  22,107   44%    8,070    ok      28,425  fail
+N2    TPL-H      no L with 2016-20 >= 0  KILL
+N2    TPL-C      10    7,526    2,096    8,891  24,000   37%    5,317    ok      17,514  fail
+N3    OFP         5   20,449   14,461   17,774  10,493  169%   17,676    ok      19,164  PASS
+N3    BG        0.5        0        0     -551   1,558  -35%     -551    no        -551  fail
+N3    IFUNDS     10   15,337    7,476   -5,636  30,800  -18%   -5,708    ok      -4,664  fail
+N3    EVER      0.5        0        0   -1,203   3,398  -35%   -1,203    no      -1,203  fail
+N3    PROPR      10    1,572   -5,284   -3,982  15,840  -25%   -3,988    ok      -3,848  fail
+N3    VELO        5    4,679     -477    8,456   5,489  154%    8,411    no       9,075  fail
+N3    TPL-H     0.5        0        0        0       0  nan%        0    no           0  fail
+N3    TPL-C      10   27,321   -1,995   11,125   7,500  148%   11,045    ok      12,206  fail
+
+Stage 2 passes: 1
