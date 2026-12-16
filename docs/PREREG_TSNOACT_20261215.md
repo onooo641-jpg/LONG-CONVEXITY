@@ -41,3 +41,15 @@ its 2024-26 figure is then read. Not chosen on 2024-26.
 3.5% No-Activation counts as "best" only if: (a) its 2024-26 net/yr beats Standard at $1,750 and No-Activation at $900 and
 $1,300; (b) 2021-23 ≥ 0; (c) MC median 2024-26 > 0 and chance > 0 ≥ 60%; (d) the coin-flip share ≥ real < 5% or, if
 not, it is reported as "structure, not edge" (as TSSTATS). Failing any → report which.
+
+## Addendum A (2026-12-16): reconcile the friend's chart
+The friend's chart ("Topstep 50K, 3 Acc, 2016-2026 Strict 48.4% WR") shows 3.5% as a peak worth $79,175 over 11 years on 3
+accounts (Standard), about 5x ours. Question: which assumption makes the gap? Same Z book, risk 1.0/2.0/2.5/3.0/3.5/4.0% of $50K
+($500..$2,000), 2016-01..2026-10, Standard and No-Activation, net = 3 x one account (all three take the same trades), API
+included. Cells, one assumption changed at a time:
+1. ours: 1 min late, loss limit on open P&L in real time;
+2. on time (no late minute), open P&L;
+3. 1 min late, loss limit on closed P&L only (`realtime_mll=False, realtime_eval=False`);
+4. on time and closed P&L (closest to a simple backtest).
+Also printed: win rate of the book per cell, and why 4% collapses (a single full stop ≈ the $2,000 limit).
+No pass/fail; this is a diagnosis. The verdict of the main test is not changed by it.
