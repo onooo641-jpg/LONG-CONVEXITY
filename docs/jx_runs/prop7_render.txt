@@ -1,10 +1,17 @@
-ntpath2 https://tradepathfunding.com/plans/: 200, text 91485
-ntpath2 https://tradepathfunding.com/cookie-policy/: 200, text 8356
-ntpath2 https://tradepathfunding.com/faqs/: 200, text 11524
-ntpath2 https://tradepathfunding.com/futures/: 200, text 15235
-ntpath2 https://tradepathfunding.com/payouts/: 200, text 17495
-ntpath2 https://tradepathfunding.com/plans/?from=menu: 200, text 91485
-ntpath2 https://tradepathfunding.com/privacy-policy/: 200, text 29661
-ntpath2 https://tradepathfunding.com/refund-policy/: 200, text 5228
-ntpath2 https://tradepathfunding.com/terms-and-conditions/: 200, text 31522
-wrote prop7_render_ntpath2.json.gz: 9 pages
+plat14 https://www.projectx.com/: 200, text 10307
+plat14 https://www.projectx.com/firms: 404, text 66
+plat14 https://www.projectx.com/partners: 404, text 66
+plat14 https://www.quantower.com/prop-firms: 404, text 1105
+plat14 https://www.quantower.com/prop-trading: 404, text 1105
+plat14 https://www.rithmic.com/prop-firms: 200, text 58
+plat14 https://ninjatrader.com/prop-firms/: 404, text 5383
+plat14 https://ninjatrader.com/partners/prop-firms/: 404, text 5383
+plat14 https://volumetricatrading.com/prop-firms: 404, text 0
+plat14 https://www.tickblaze.com/prop-firms: 404, text 227
+plat14 https://dxfutures.com/prop-firms: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://dxfutures.com/prop-firms
+Call log:
+  - navigating to "https://dxfutures.com/prop-firms", waiting until "domcontentloaded"
+, text 0
+plat14 https://www.wealthcharts.com/prop-firms: 404, text 2414
+plat14 https://prop.tradovate.com/find-a-prop-firm: 200, text 11572
+wrote prop7_render_plat14.json.gz: 13 pages
