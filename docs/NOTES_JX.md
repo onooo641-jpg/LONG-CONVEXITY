@@ -2425,3 +2425,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   target before any withdrawal**, 5 min days, up to 80%, bi-weekly; FTP 100K fee not shown ("from $199"); own EAs allowed,
   copy only between own accounts. The 10% unlock target makes it an evaluation in disguise (zero-edge pass ≈ coin toss) and
   PropFirmMatch reports a 35% consistency rule → not priced; below TFW. No pre-registration made (Stage 0 desk drop).
+- 2026-12-16 18:25 check-in: no new forward_822 rows since the 02:38 run (fwdswitch not re-run; still report-only, gate
+  2027-06-01 / 80 Z fills); no data/live/journal_*.jsonl (live_check not run); no prop rule-page radar run since
+  49810813860; FILLBAR done earlier. Desk read from the INSTMAP map (not a test): Evercrest Static ($1,699, 5% floor, 20%
+  consistency) sits above the map's median highest passing fee for 20% consistency (~$1,100) → not worth a prereg;
+  Sway Funded fixed add-on stays unpriced (no official fee page captured). Open decisions for Jx unchanged (OFP probe, TFW 100K).
