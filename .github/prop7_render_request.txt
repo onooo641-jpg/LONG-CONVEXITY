@@ -1,2 +1,4 @@
-# PROPSEARCH10 pass 20: official sites of the 7 unverified firms (Jx screening)
-firm:unver20 wait:dom
+# PROPSEARCH10 pass 21: Humble FAQ answers, Humble plans/legal, PropShop futures FAQ answers
+firm:humble21 wait:dom
+firm:humble21p wait:dom
+firm:pst21 wait:dom
