@@ -1342,6 +1342,9 @@
 ## BrightFunded — https://futures-help.brightfunded.com/en/articles/17507316-brightplus-vs-brightcore-which-plan-is-right-for-me
 - AUTO: On both plans all positions close automatically at 4:45 PM ET.
 
+## BrightFunded — https://futures-help.brightfunded.com/en/articles/17568477-is-this-a-real-account-how-the-simulated-environment-works
+- AUTO: All open positions close automatically at 4:45 PM ET, Monday to Friday.
+
 ## BrightFunded — https://futures-help.brightfunded.com/en/articles/17666633-futures-vs-cfd-which-one-is-for-me
 - AUTO: All positions close automatically at 4:45 PM ET, Monday to Friday
 - AUTO: You close your trades inside the session and are fine with the automatic close at 4:45 PM ET.
@@ -1352,13 +1355,6 @@
 ## BrightFunded — https://help.brightfunded.com/en/articles/10855521-what-trading-platform-does-brightfunded-offer
 - COUNTRY: This also applies to restricted countries.
 - COUNTRY: This also applies to restricted countries.
-
-## BrightFunded — https://help.brightfunded.com/en/articles/12000749-the-most-frequently-asked-general-questions
-- AUTO: However, tick scalping is not allowed.
-- AUTO: Can I use Copy Trading?
-- AUTO: Yes, copy trading is allowed only between accounts owned by the same person.
-- COUNTRY: Is my country restricted to buy a challenge?
-- COUNTRY: You are eligible to buy a challenge unless you reside in one of the following restricted countries: Cuba, Iran, North Korea, Pakistan, Syria, or Vietnam.
 
 ## BrightFunded — https://help.brightfunded.com/en/articles/18450308-what-is-1-step-daily
 - AUTO: After the check, your Trader Contract is sent automatically and your Funded Account is activated as soon as you sign it.
@@ -1628,6 +1624,45 @@
 
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/faq
+- AUTO: high-frequency trading, tick scalping, latency arbitrage, or any strategy that does not reflect real market
+- AUTO: may be manually closed.
+- AUTO: Disconnecting or modifying the API
+- AUTO: Disconnecting, modifying, altering, or interfering with the assigned API connection is strictly prohibited.
+- AUTO: Any attempt to disconnect or modify the API connection may result in immediate account suspension.
+- AUTO: High-Frequency Trading
+- AUTO: High-frequency trading is not allowed.
+- AUTO: This includes using programs, algorithms, bots, or automated systems
+- AUTO: Tick scalping is not allowed.
+- AUTO: Tick scalping is prohibited whether performed manually or through an Expert Advisor, bot, script, or
+- AUTO: This includes the use of bots, Expert Advisors, or automated systems
+- AUTO: Prohibited strategies include, but are not limited to, news scalping EAs, arbitrage EAs, multi-account
+- AUTO: reverse trading EAs, or any similar system designed to exploit the platform or data feed.
+- AUTO: How to create an account and connect the API key
+- AUTO: API Key must be generated and connected to the Crypto Fund Trader dashboard.
+- AUTO: The API Key must remain active and unchanged throughout the entire evaluation period.
+- AUTO: Important information about API keys
+- AUTO: Once an API Key and sub-account are connected to the evaluation, they must not be edited, deleted, or
+- AUTO: Doing so will result in the automatic invalidation of the evaluation account.
+- AUTO: If any trades remain open, they may be manually closed.
+- AUTO: activity will be manually reviewed by our team.
+- AUTO: may be manually closed.
+- AUTO: Is copy trading allowed in Break accounts?
+- AUTO: Copy trading between different traders, third parties, groups, or unrelated accounts is prohibited.
+- AUTO: Copy trading or coordinated activity is not allowed in the Final Stage.
+- AUTO: Is copy trading allowed in Ascend accounts?
+- AUTO: Copy trading between Ascend accounts is prohibited.
+- AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
+- AUTO: may be manually closed.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
+- AUTO: Automatically collected information.
+- AUTO: will automatically retain and store such information.
+- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/refund-policy/
+- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
 
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
@@ -5293,31 +5328,27 @@
 - AUTO: Our analytics providers may set and read cookies to collect this data and your web browser will automatically send data collected by those cookies to our analytics providers.
 
 ## TradeDay — https://www.tradeday.com/pt/cookie-policy
+- AUTO: Por exemplo, esses cookies podem ser usados para lembrar qual idioma você prefere, em quais páginas você clicou ou qual é seu nome de usuário e senha, para que você possa fazer login automaticamente em sua conta.
 - AUTO: Por exemplo, estes cookies podem ser utilizados para memorizar o idioma que prefere, em que páginas clicou ou qual o seu nome de utilizador e palavra-passe, para que possa iniciar sessão automaticamente na sua conta.
+- AUTO: Este é um serviço que verifica se os dados foram inseridos por um humano ou por um programa automatizado.
 - AUTO: Este é um serviço que verifica se os dados são introduzidos por um ser humano ou por um programa automatizado.
 - AUTO: Proteção contra bots
 
 ## TradeDay — https://www.tradeday.com/pt/privacy-policy
+- AUTO: “Dados de Registro” significa as informações que seu navegador envia sempre que você visita um site; essas informações são registradas automaticamente por nossos servidores.
 - AUTO: “Dados de Registo” significa informações que o seu navegador envia sempre que visita um website; estas informações são registadas automaticamente pelos nossos servidores.
+- AUTO: Você concorda que tais atividades podem ser realizadas automaticamente e que, em nenhuma circunstância, você terá direito a qualquer pagamento ou compensação.
 - AUTO: Concorda que tais atividades podem ser realizadas automaticamente e que, em circunstância alguma, terá direito a qualquer pagamento ou compensação.
-- AUTO: state privacy laws may require us to let you know how we respond to web browser Do Not Track Signals or other mechanisms that provide consumers the ability to exercise choice regarding the automatic collection about your online activities over time.
-- AUTO: states can opt out by broadcasting an Opt-Out Preference Signal, including through the use of the Global Privacy Control (“GPC”), depending on which browsers and/or browser extensions you use that may support such signals.
-- AUTO: To take a look at extensions and browsers supporting the GPC browser signals, please visit here: https://globalprivacycontrol.org/ .
-- AUTO: Note that if you choose to use the GPC signal, you will need to turn it on for each supported browser or browser extension you use.
-- AUTO: not to be subject to a decision based on automated decision-making, including profiling;
-- AUTO: Most browsers automatically accept cookies.
-- AUTO: Our servers also automatically record Log Data which includes information such as your internet service provider, your computer’s internet protocol address, browser type and operating system, referring/exit pages, clickstream data, pages of our Services that you visit (and the time spent on these pages), information you search for on our Services, and other statistics.
-- AUTO: Our analytics providers may set and read cookies to collect this data and your web browser will automatically send data collected by those cookies to our analytics providers.
+- AUTO: não ser submetido a uma decisão baseada em processamento automatizado, incluindo definição de perfil;
+- AUTO: A maioria dos navegadores aceita cookies automaticamente.
+- AUTO: Nossos provedores de análise podem definir e ler cookies para coletar esses dados, e seu navegador da web enviará automaticamente os dados coletados por esses cookies para nossos provedores de análise.
 
 ## TradeDay — https://www.tradeday.com/pt/terms-and-conditions
-- AUTO: However, you can take the evaluation again by either: (1) purchase a retake, known as a “ reset ,” the cost of a reset is $99; or (2) waiting for your next subscription payment to go through, which will result in an automatic reset.
-- AUTO: Using trading bots or Automated Trading Systems (ATS) purchased from a third party.
-- AUTO: Or multiple users using the same trading bots and ATS'.
-- AUTO: Using automated trading systems designed to scalp at an extremely high frequency.
-- AUTO: Performing, alone or in concert with any other persons, including between connected accounts or accounts held with different TradeDay parties, trades, or combinations of trades, the purpose of which is to manipulate, abuse, or give the user an unfair advantage, for example, by engaging in any short-term or high frequency trades or simultaneously entering into opposite positions.
-- AUTO: Please see our scalping policy here.
-- AUTO: Using any manual or automated software, devices, or other processes to “crawl” or “spider” any web pages contained in the Sites or Services;
-- AUTO: If we do waive a default by you, we will only do so in writing, and that will not mean that we will automatically waive any later default by you.
+- AUTO: Uso de robôs de negociação ou Sistemas de Negociação Automatizados (ATS) adquiridos de terceiros.
+- AUTO: Uso de sistemas de negociação automatizados projetados para realizar scalping em frequência extremamente alta.
+- AUTO: Consulte nossa política de scalping aqui.
+- AUTO: Usar qualquer software, dispositivo ou outro processo manual ou automatizado para "rastrear" ou "indexar" quaisquer páginas da web contidas nos Sites ou Serviços;
+- AUTO: Se renunciarmos a uma inadimplência sua, faremos isso apenas por escrito, e isso não significará que renunciaremos automaticamente a qualquer inadimplência futura sua.
 
 ## TradeDay — https://www.tradeday.com/terms-and-conditions
 - AUTO: However, you can take the evaluation again by either: (1) purchase a retake, known as a “ reset ,” the cost of a reset is $99; or (2) waiting for your next subscription payment to go through, which will result in an automatic reset.

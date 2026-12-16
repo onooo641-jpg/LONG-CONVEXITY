@@ -29,7 +29,7 @@ Sign in Start
 Payout Transparency
 We send USDT payouts on Tron or Solana and USDC payouts on Solana or Arbitrum. The ones we publish for verification are the Solana payouts, with public transaction links you can check yourself. Traders can hide their name and transaction id in the user account.
 Total Paid to Traders
-$10,083,881
+$10,084,035
 Profit-split payouts to funded traders since 2023.
 On-Chain Payouts
 $1,949,937
@@ -40,10 +40,10 @@ $7,551
 View on Solscan
 Biggest single payout in the last 90 days.
 Average Payout
-$1,486
+$1,485
 Average amount received per payout across all funded traders.
 Paid in the Last 30 Days
-$499,194
+$499,348
 Sent to funded traders in the last 30 days.
 Avg. Payout Processing Time
 15h 46m
@@ -59,20 +59,20 @@ Cumulative Daily
 7d 30d 90d All
 Payouts to funded traders over time.
 Total Paid
-$10,083,881
+$10,084,035
 Verify Payouts
 Payouts sent on Solana carry a public transaction id.
 Time Network TXID Amount Verify
-1 hour ago Solana 656h5Z…g2oPpd $37.90 Solscan
-1 hour ago Solana 2eGcM5…wzv3Eq $832.82 Solscan
-1 hour ago Solana 5D3JGw…jUqpyF $1,050.00 Solscan
-14 hours ago Solana 2PmU51…tEnHne $329.56 Solscan
-18 hours ago Solana 2VNfyq…qT5894 $250.00 Solscan
-18 hours ago Solana 5y7kPu…TKcssS $390.00 Solscan
-18 hours ago Solana 3zx2JF…aG8sxd $125.32 Solscan
-18 hours ago Solana 2W6TsJ…WL1wAW $1,500.00 Solscan
-18 hours ago Solana 61NRbT…9NRkms $15.84 Solscan
-18 hours ago Solana 3q3RhK…kgN6fe $61.16 Solscan
+3 hours ago Solana 656h5Z…g2oPpd $37.90 Solscan
+3 hours ago Solana 2eGcM5…wzv3Eq $832.82 Solscan
+3 hours ago Solana 5D3JGw…jUqpyF $1,050.00 Solscan
+16 hours ago Solana 2PmU51…tEnHne $329.56 Solscan
+20 hours ago Solana 2VNfyq…qT5894 $250.00 Solscan
+20 hours ago Solana 5y7kPu…TKcssS $390.00 Solscan
+20 hours ago Solana 3zx2JF…aG8sxd $125.32 Solscan
+20 hours ago Solana 2W6TsJ…WL1wAW $1,500.00 Solscan
+20 hours ago Solana 61NRbT…9NRkms $15.84 Solscan
+20 hours ago Solana 3q3RhK…kgN6fe $61.16 Solscan
 Page 1 of 258 Previous Next
 On-Chain Wallets
 Wallet
