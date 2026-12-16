@@ -1,0 +1,4 @@
+Z port reference (NTSL-shaped bar-by-bar logic) vs strategies.ltf_sweep.generate_orders, full history
+reference orders 3,514; NTSL-shaped orders 3,514
+days in both 3,514; identical (time, side, entry, stop, target) 3,514
+only in reference 0; only in NTSL-shaped 0
