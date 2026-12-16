@@ -132,3 +132,12 @@ breakeven; verdict OPEN (price needed) if W passes at ≥ $750, KILL if it fails
 Blue Guardian's ban on news trading on Instant Standard; PropXP's 6% first target / 3% per-cycle target and news add-on.
 Malaysia not confirmed for either (Blue Guardian "160+ countries"). Z context only (killed in Addendum C).
 Inputs known at each decision: same as Addendum A (trade-level, pre-trade size; Shield and 2-min rule act on the trade's own path).
+
+## Addendum D result (`docs/jx_runs/cfdsweep_real_20261216.txt`): W KILLED at both; CFDSWEEP closed
+- Blue Guardian Instant Standard 100K on its real rules (6% trailing, 3% daily, 1:10 index leverage, Shield worse case),
+  $779 list: W 2024-26 **−$371/yr**, 2× cost −$4,687 → fail (at the $506 code price: $967/yr, 27%, 2× cost −$3,044 → fail).
+- PropXP Instant 100K with the 2-minute hold rule (20.9% of W's trades are winners held < 2 min): W fails at $500 and has
+  no risk step with 2021-23 ≥ 0 at $750 and above → KILL.
+- Z context only (killed out-of-sample in Addendum C): Blue Guardian $779 $5,130/yr (82%); PropXP $500 $7,944/yr.
+- Addendum B's W passes came from rules that were wrong (Blue Guardian static 10%, 1:20+ leverage) or a price assumed.
+  On the published rules no CFD product passes for W or Z. CFDSWEEP verdict: **KILL**.

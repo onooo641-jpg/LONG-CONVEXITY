@@ -1,0 +1,25 @@
+W: 1874 trades, held < 2 min: 28.1%, winners < 2 min: 20.9%
+Z: 2178 trades, held < 2 min: 11.5%, winners < 2 min: 4.5%
+lev 10.0001 = Blue Guardian with Guardian Shield; 20.0001/50.0001 = PropXP with 2-min rule
+
+CRYPTOSTOCK Stage 1: one account per firm (copy bans), worse of on-time/late, leverage-capped, 1.5 pts cost,
+FX 1.5%; risk chosen by 2021-23 ROI; 2024-26 read once. $/yr per account.
+
+firm                                                strat  lev   risk    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+Blue Guardian Instant Standard 100K ($779 list)     W     10.0001  2.00%    5,579     -371   5,453   -7%   -4,687    no  fail
+Blue Guardian Instant Standard 100K ($779 list)     Z     10.0001  1.25%    2,423    5,130   6,232   82%    1,455    ok  info
+Blue Guardian Instant Standard 100K ($506 code, context)W     10.0001  2.00%    7,194      967   3,542   27%   -3,044    no  fail
+Blue Guardian Instant Standard 100K ($506 code, context)Z     10.0001  1.25%    4,576    7,128   4,048  176%    3,453    ok  info
+PropXP Instant 100K [price $500 assumed]            W     50.0001  2.50%    2,018   -2,015  12,500  -16%   -3,735    no  fail
+PropXP Instant 100K [price $500 assumed]            Z     20.0001  1.00%    2,557    7,944   4,500  177%    5,240    ok  info
+PropXP Instant 100K [price $750 assumed]            W     50.0001         no risk step with 2021-23 >= 0  -> KILL
+PropXP Instant 100K [price $750 assumed]            Z     20.0001  0.75%      875    2,735   7,500   36%      526    ok  info
+PropXP Instant 100K [price $1,000 assumed]          W     50.0001         no risk step with 2021-23 >= 0  -> KILL
+PropXP Instant 100K [price $1,000 assumed]          Z     20.0001         no risk step with 2021-23 >= 0  -> info
+PropXP Instant 100K [price $1,250 assumed]          W     50.0001         no risk step with 2021-23 >= 0  -> KILL
+PropXP Instant 100K [price $1,250 assumed]          Z     50.0001         no risk step with 2021-23 >= 0  -> info
+PropXP Instant 100K [price $1,500 assumed]          W     50.0001         no risk step with 2021-23 >= 0  -> KILL
+PropXP Instant 100K [price $1,500 assumed]          Z     50.0001         no risk step with 2021-23 >= 0  -> info
+PropXP Instant 100K [price $2,000 assumed]          W     50.0001         no risk step with 2021-23 >= 0  -> KILL
+PropXP Instant 100K [price $2,000 assumed]          Z     50.0001         no risk step with 2021-23 >= 0  -> info
+
