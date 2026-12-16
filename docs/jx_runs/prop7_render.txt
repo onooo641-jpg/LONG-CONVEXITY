@@ -1,13 +1,11 @@
-revnews31 https://www.financemagnates.com/forex/tft-founder-closes-futures-prop-firm-turns-to-prediction-markets/: 200, text 11111
-revnews31 https://fundedtruth.com/prop-firm-news/rev-one-trading-shuts-down-founder-cites-platform-problems-and-exits-for-prediction-markets/: 200, text 507
-revnews31 https://traderpayout.com/prop-firm-news/rev-one-trading-shutdown-founder-history: 200, text 6956
-revnews31 https://www.fxbrokertrust.com/insights/tft-founder-shuts-rev-one-trading-citing-platform-limits: 200, text 6601
-revnews31 https://propfirmtrading.net/graveyard: 429, text 133
-revnews31 https://revonetrading.com/: 200, text 14023
-revnews31 https://revonetrading.com/pricing: 404, text 162
-revnews31 https://revonetrading.com/blog: 200, text 5630
-revnews31 https://revonetrading.com/newsletter: 200, text 8654
-revnews31 https://www.trustpilot.com/review/revonetrading.com: 403, text 13879
-revnews31 https://www.trustpilot.com/review/revonetrading.com?page=2: 403, text 16099
-revnews31 https://vettedpropfirms.com/rev-one-trading-review/: 200, text 674
-wrote prop7_render_revnews31.json.gz: 12 pages
+lucmaxx32 https://support.lucidtrading.com/sitemap.xml: 200, text 10114
+lucmaxx32 https://support.lucidtrading.com/en/: 200, text 992
+lucmaxx32 https://support.lucidtrading.com/en/collections: 404, text 199
+lucmaxx32 https://lucidtrading.com/: 403, text 264
+lucmaxx32 https://lucidtrading.com/pricing: 403, text 264
+lucmaxx32 https://lucidtrading.com/faq: 403, text 264
+lucmaxx32 https://spicyfutures.com/lucidmaxx-explained/: 200, text 23318
+lucmaxx32 https://bestprops.com/lucid-trading-live-account-lucidmaxx/: 200, text 53933
+lucmaxx32 https://fundedprogramfinder.com/lucid-live-bonus-maxx-update/: 200, text 9511
+lucmaxx32 https://thedefiant.io/news/markets/lucid-trading-rolls-out-major-live-program-overhaul-and-launches-lucidmaxx: 403, text 261
+wrote prop7_render_lucmaxx32.json.gz: 10 pages
