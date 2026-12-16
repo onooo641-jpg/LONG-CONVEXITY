@@ -2420,3 +2420,8 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   Lower $ than OFP on paper (~$23K) but a much better payout record and an explicit bot permission.
   Waiting on Jx: (1) OFP probe yes/no; (2) TFW: buy one 100K Rapid PRO ($679 with code) and submit the EA for
   pre-approval, yes/no. Everything else is done.
+
+- 2026-12-16 late: Audacity FTP (instant) checked on its official page (render inst48): 5% daily / 10% max, **10% profit
+  target before any withdrawal**, 5 min days, up to 80%, bi-weekly; FTP 100K fee not shown ("from $199"); own EAs allowed,
+  copy only between own accounts. The 10% unlock target makes it an evaluation in disguise (zero-edge pass ≈ coin toss) and
+  PropFirmMatch reports a 35% consistency rule → not priced; below TFW. No pre-registration made (Stage 0 desk drop).
