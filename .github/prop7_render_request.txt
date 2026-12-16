@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 16: Legends Trading third-party rule summaries (official knowledge base is behind Cloudflare: not worked around)
-firm:nlegends3p wait:dom
+# PROPSEARCH10 pass 17: Legends sign-up / about / contact pages (official) for the agreement terms
+firm:nlegends4 wait:dom
