@@ -3011,6 +3011,35 @@ JOBS["ufillbar"] = job_ufillbar
 JOBS["ufillbar_s"] = lambda: job_ufillbar(sample=0.25, out="fillbar_b_ticks_pilot.parquet")
 
 
+def job_untsl():
+    """Nelogica NTSL manual (BlackArrow strategy language) for the Rev One port check: PDF -> text (gz)."""
+    import gzip
+    import subprocess
+    import sys
+    url = "https://downloadserver-cdn.nelogica.com.br/content/profit/manual_ntsl/ManualNTSL_EN.pdf"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        pdf = r.read()
+    print(f"untsl: {len(pdf):,} bytes")
+    try:
+        import pypdf  # noqa: F401
+    except ImportError:
+        subprocess.run(["uv", "pip", "install", "--python", sys.executable, "pypdf"], check=False)
+        subprocess.run([sys.executable, "-m", "pip", "install", "pypdf"], check=False)
+    import io
+
+    import pypdf
+    rd = pypdf.PdfReader(io.BytesIO(pdf))
+    parts = [f"\n===== page {i + 1}\n{(pg.extract_text() or '')}" for i, pg in enumerate(rd.pages)]
+    OUT.mkdir(parents=True, exist_ok=True)
+    with gzip.open(OUT / "ntsl_manual_en.txt.gz", "wt", encoding="utf-8") as f:
+        f.write("".join(parts))
+    print(f"untsl: {len(rd.pages)} pages written")
+
+
+JOBS["untsl"] = job_untsl
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:

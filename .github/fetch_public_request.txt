@@ -1,2 +1,2 @@
-# ZIDEAS news filter: FOMC 2016-2020 (2026-12-15T07:53:32Z)
-ufomchist
+# Rev One port check: NTSL manual (BlackArrow) text (2026-12-16T10:34:14Z)
+untsl
