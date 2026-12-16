@@ -360,3 +360,13 @@ Legends Trading Group (Calabasas CA; thelegendstrading.com, official home/plans 
 Per Jx's 2026-12-08 rule it goes into the one batched question (bots for third-party NinjaTrader code, Malaysia, breach basis, payout cap).
 Cash ($20-25K) is above Lucid's $11K for the same Z: the 20-micro cap and $2,000 trail make busts more frequent.
 **Update 2026-12-16 (Jx): Malaysia is not allowed at Legends -> KILL.** Dropped from the batched question.
+
+## Stage 0, render pass 18 (2026-12-16; `prop7_render_ps10new18.json.gz`): new-firm lists, web search
+Web search (new futures firms Nov-Dec 2026) + Phidias "new futures prop firms", PropFirmMatch announcements p1-2, PropNavi:
+| Firm | Outcome | Evidence |
+|---|---|---|
+| Axis Funded (ACG Technology, SVG/UK) | KILL | axisfunded.com: CFD/FX on Match-Trader (not CME futures); "EAs or algorithmic bots ... are not permitted on any AXIS account type" |
+| Gladiator Futures | KILL (no site) | gladiatorfutures.com does not resolve; only a third-party April 2026 price listing |
+| Take Profit Trader EOD PRO (23 Nov 2026) | unchanged KILL | product change only; terms still want "discretionary traders, not automated trading robots" |
+| Top One Launchpad X-HYPER, FFF CHOICE, FundedNext Lab drops, E2T Access, TradeDay one-time | unchanged | Top One/FFF bots banned; FundedNext lists Malaysia; E2T Access priced in #882; TradeDay one-time priced in Stage A |
+| Phidias (50K Fundamental OTP $116 on promo to 23 Dec, $2,500 EOD, no DLL, Rithmic) | re-check bot rule | #861 kill rests on a 21 Nov crawl ("semi-automated with active management"): render pass 19 reads the current rules |
