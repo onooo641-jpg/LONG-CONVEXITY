@@ -1,4 +1,31 @@
-cme29 https://www.proptraderz.com/cme-non-professional-rule-2027-prop-firms/: 200, text 18105
-cme29 https://www.proptraderz.com/topstep-best-trading-combine/: 200, text 17360
-cme29 https://www.proptraderz.com/forum/topic/topstep-lot-limits-for-the-labs-best-trading-combine/: 200, text 4537
-wrote prop7_render_cme29.json.gz: 3 pages
+ts30 https://tradeshield.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/
+Call log:
+  - navigating to "https://tradeshield.com/", waiting until "domcontentloaded"
+, text 0
+ts30 https://tradeshield.com/pricing: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/pricing
+Call log:
+  - navigating to "https://tradeshield.com/pricing", waiting until "domcontentloaded"
+, text 0
+ts30 https://tradeshield.com/rules: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/rules
+Call log:
+  - navigating to "https://tradeshield.com/rules", waiting until "domcontentloaded"
+, text 0
+ts30 https://tradeshield.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/faq
+Call log:
+  - navigating to "https://tradeshield.com/faq", waiting until "domcontentloaded"
+, text 0
+ts30 https://tradeshield.com/terms: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/terms
+Call log:
+  - navigating to "https://tradeshield.com/terms", waiting until "domcontentloaded"
+, text 0
+ts30 https://tradeshield.com/terms-of-service: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/terms-of-service
+Call log:
+  - navigating to "https://tradeshield.com/terms-of-service", waiting until "domcontentloaded"
+, text 0
+ts30 https://www.swissfirmup.com/: 403, text 50
+ts30 https://swissfirmup.com/rules: 403, text 50
+ts30 https://www.blackarrowtrading.com/en/help: 200, text 14234
+ts30 https://help.blackarrowtrading.com/: 403, text 274
+ts30 https://www.blackarrowtrading.com/en/strategy-builder: 200, text 14234
+ts30 https://www.blackarrowtrading.com/en/automation: 200, text 14234
+wrote prop7_render_ts30.json.gz: 12 pages
