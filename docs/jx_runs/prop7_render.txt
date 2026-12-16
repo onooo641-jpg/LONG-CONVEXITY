@@ -1,18 +1,12 @@
-rev27 https://revonetrading.com/rules: 200, text 3943
-rev27 https://revonetrading.com/legal/terms: 200, text 55615
-rev27 https://help.revonetrading.com/: error: Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://help.revonetrading.com/
-Call log:
-  - navigating to "https://help.revonetrading.com/", waiting until "domcontentloaded"
-, text 0
-rev27 https://revonetrading.com/compare: 200, text 4179
-rev27 https://revonetrading.com/changelog: 200, text 38397
-rev27 https://revonetrading.com/stats: 200, text 6322
-rev27 https://revonetrading.com/about-us: 200, text 3664
-rev27 https://www.blackarrowtrading.com/en/: 200, text 14234
-rev27 https://www.blackarrowtrading.com/en/download: 200, text 1612
-rev27 https://www.thefuturesdesk.com/knowledge-base: 200, text 7309
-rev27 https://www.thefuturesdesk.com/terms-conditions: 200, text 81031
-rev27 https://www.certafutures.com/evaluation: 200, text 1246
-rev27 https://www.certafutures.com/legal/terms: 200, text 33097
-rev27 https://www.certafutures.com/live-accounts: 200, text 5156
-wrote prop7_render_rev27.json.gz: 14 pages
+ptz28 https://www.proptraderz.com/trading-platforms/ninjatrader/: 200, text 7476
+ptz28 https://www.proptraderz.com/trading-platforms/ninjatrader-8/: 404, text 3186
+ptz28 https://www.proptraderz.com/trading-platforms/tradovate/: 200, text 7228
+ptz28 https://www.proptraderz.com/trading-platforms/rithmic/: 200, text 8348
+ptz28 https://www.proptraderz.com/trading-platforms/r-trader-pro/: 404, text 3215
+ptz28 https://www.proptraderz.com/prop-firm-rule-changes/: 200, text 100541
+ptz28 https://www.proptraderz.com/prop-firm-pass-probability/: 200, text 6081
+ptz28 https://www.proptraderz.com/latest-prop-firm-deals/: 200, text 11433
+ptz28 https://thepropfirmguide.com/futures-deals/: 200, text 27632
+ptz28 https://www.proptraderz.com/trading-platforms/blackarrow/: 404, text 3179
+ptz28 https://www.proptraderz.com/compare-trading-platforms/: 200, text 3868
+wrote prop7_render_ptz28.json.gz: 11 pages
