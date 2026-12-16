@@ -2342,3 +2342,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   traders who share profits may become Professional ($139.20/month per exchange per user vs $1.60). ~$1,670/yr per person if
   passed on (~5% of the Lucid Z plan); main risk is firm rule changes/closures. Watch plan firms' notices before March.
 - **2026-12-16 10:25 check-in:** forward_822 run 49769492746 logged nothing new ("2026-12-15 already logged"), so no FWDSWITCH re-score (still 3/80 Z fills, report only). No data/live journal. No prop radar run since 49659218214 (already reviewed). Done since the last check-in: PROPSEARCH10 passes 23-29 + Addendum G (Rev One 286% upper bound, Swiss Firmup 102%, TradeShield marginal), list for Jx (`docs/PROPSEARCH10_LIST_FOR_JX.md`), CME Non-Pro 2027 data-rule risk noted. Waiting on Jx: BlackArrow Strategy Builder and Malaysia at Rev One; Swiss Firmup Algo-account platform.
+- **2026-12-16 Jx paste (third-party) on Rev One/Swiss Firmup/TradeShield:** Rise does not restrict Malaysia; Swiss Firmup's
+  Algo account pays nothing (testing only), so Swiss Firmup stays blocked on platform; tradeshield.com does not resolve from
+  GitHub's servers, so TradeShield stays unverified. Rev One's port question narrowed to two NTSL features (variable order
+  size; a limit order that rests across bars); Z's signals are all decided at 1m bar close, so bar-close evaluation suffices.

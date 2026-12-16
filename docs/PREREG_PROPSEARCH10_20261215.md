@@ -470,3 +470,17 @@ bot through a NinjaTrader route (Rithmic/Tradovate), close-only/EOD breach.
 - Topstep Labs Best Trading Combine (limited drop): static floor, payouts on demand from $125, 80/20, $50K lifetime cap,
   3 accounts per size. Not for Z (Topstep out for the friend until 2028); a possible own-stream product, not priced.
 - List compiled for Jx: `docs/PROPSEARCH10_LIST_FOR_JX.md` (2 high-potential: Rev One, Swiss Firmup).
+
+## Stage 0, Jx's pasted check (2026-12-16, third-party AI summary) + render pass 30
+- Paste (third-party): BlackArrow automation supports condition-triggered orders, fixed quantity / max position, OCO stop and
+  target, daily loss/gain limits; strategy code is NTSL (Nelogica); dynamic quantity from a $-risk not confirmed; ordinary
+  strategies evaluate at candle close. Rise's country page does not list Malaysia as restricted. Swiss Firmup's $29 Algo
+  account is a $5,000 sim on dxFeed with no payouts (testing only). TradeShield: "tradeshield.com", $139 one-time EOD 50K,
+  NinjaTrader/Tradovate, 30% funded consistency.
+- Pass 30 (GitHub Actions, US): **tradeshield.com and www.tradeshield.com do not resolve (no DNS record)**, so the pasted
+  "official site" cannot be confirmed; TradeShield stays unverified and is not re-priced (it only survived by 2 points).
+  swissfirmup.com still 403; help.blackarrowtrading.com 403; the other BlackArrow URLs serve the home page only.
+- Z's order shape (from `ideas_orders_NQ.parquet`): every signal is fixed at a 1m bar close (15m pool sweep, then 1m CHoCH,
+  FVG level); it rests a LIMIT order at `entry_price` from `valid_from` to `expires_at` (19:30 UTC), fixed stop and target,
+  time exit 20:00 UTC; size = floor($risk / (risk_points x $2 per MNQ)), capped. Bar-close evaluation is therefore enough;
+  the open points for BlackArrow are (1) a variable order quantity and (2) a resting limit order that lasts across bars.
