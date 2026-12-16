@@ -294,3 +294,12 @@ until the restricted-country list is read (render pass 10).
 - **FTMO Futures Pro:** Jx's pasted review quotes FTMO's official futures rules: "Your account equity (Balance + Open
   Positions P&L − Commissions) cannot hit the Maximum Drawdown Limit at any point." That is the open-P&L reading already
   modelled in Stage A → **FAIL** (2021-23 −$14). The close-only info line is void; FTMO leaves the pending question.
+
+## Stage 0, render pass 11 (2026-12-16; `prop7_render_nice_ntpath_nsparrow_nvertex_ndojo_nkingdom_nnetrico.json.gz`, official sites)
+| Firm | Outcome | Evidence (official unless marked) |
+|---|---|---|
+| Elevate X Atlas (re-read, pass 5 data) | not priced (no gain for Z) | Atlas trails at the session close, Titan after each closed winning trade: for Z (one trade a day) the floor moves the same. Atlas drops the $1,000 daily pause in Phase 2 (losses at $1,300 risk run to the stop) and adds a paid Phase 2 reset; Atlas price not readable. Cannot beat the Titan pass for Z |
+| Iceberg Funding | same as PropTime (FAIL by analogy) | Futures 4-Phase Challenge: 9% target/phase, 5% trailing on EOD balance, 25% consistency, 60 days/phase, 3/30 contracts on 50K, fixed payouts $1,000/$1,500/$1,500/$3,000, one funded account per size; OFAC-only countries; automated strategies allowed; Rithmic/DXFutures/Volumetrica. Price not shown. PropTime (same programme) failed Addendum D by −$14K (2021-23) |
+| TradePath Funding | **open** (Prop Account LLC menu) | OFAC-only; automation allowed except "signal services ... any other method that bypasses individual strategy" (risk for the friend's code, like Elevate's on-behalf clause). Futures plans: Funded Futures (4-phase, as Iceberg), One Step Futures Assessment ($159.99/mo at 25K, 6% target, payout on demand), **One Step Basecamp** (one-time, 6% target, 2.5% DLL, **5% EOD trailing**), **Two Step Trailhead** (one-time, 4%+3%, 3% DLL, 5% EOD trailing), One Step Summit (9%, 2.5% static), Instant Ridge (3% EOD trail, 60/40). 50K prices and breach basis: pass 12 |
+| NETRICO, Sparrow (Talon), Vertex, Kingdom Wealth | same back office (propaccount.com dashboards) | same plan family; NETRICO FAQ: drawdown trails closed balance, breach when equity touches it (open-P&L breach); first withdrawal on demand, then 30 days, drawdown locks at start after a withdrawal |
+| DojoTraders | not read | 403 on every page; not worked around |
