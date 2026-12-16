@@ -355,9 +355,14 @@ FIRMS = {
     "nlegends4": (["https://dashboard.thelegendstrading.com/signup", "https://dashboard.thelegendstrading.com/register",
                    "https://dashboard.thelegendstrading.com/sign-up", "https://thelegendstrading.com/about", "https://thelegendstrading.com/contact",
                    "https://knowledge.thelegendstrading.com/"], ()),
+    "ps10new18": (["https://phidiaspropfirm.com/new-futures-prop-firms", "https://propfirmmatch.com/futures/prop-firm-announcements",
+                   "https://propfirmmatch.com/futures/prop-firm-announcements?page=2", "https://newyorkcityservers.com/futures-prop-firms",
+                   "https://www.quantvps.com/blog/list-of-futures-prop-trading-firms", "https://propnavi.io/en/blog/best-futures-prop-firms/",
+                   "https://www.proptraderz.com/battle/axis-funded-vs-swiss-firmup/",
+                   "https://gladiatorfutures.com/", "https://www.gladiatorfutures.com/faq", "https://axisfunded.com/", "https://www.axisfunded.com/faq"], ()),
     "nfli2": (["https://flicapital.com/", "https://flicapital.com/tickblaze.html", "https://flicapital.com/terms.html", "https://dashboard.flicapital.com/challenges", "https://dashboard.flicapital.com/en/challenges/purchase?planid=124&category=35"], ()),
 }
-RAW_ALWAYS = {"nlegends4", "nlegends3p", "nlegends", "plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"ps10new18", "nlegends4", "nlegends3p", "nlegends", "plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"nlegends", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}

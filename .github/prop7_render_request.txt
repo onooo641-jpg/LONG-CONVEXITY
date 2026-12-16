@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 17: Legends sign-up / about / contact pages (official) for the agreement terms
-firm:nlegends4 wait:dom
+# PROPSEARCH10 pass 18: new-firm lists (Phidias Nov 2026, PropFirmMatch announcements, NYC Servers, QuantVPS, PropNavi) + Gladiator Futures, Axis Funded
+firm:ps10new18 wait:dom
