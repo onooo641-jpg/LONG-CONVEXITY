@@ -158,3 +158,17 @@ $100K) but passes only on paper at OFP (killed: 1% rule, EA ban on TradeLocker, 
 denials) or at a Velotrade Classic fee of $300 (real $806–1,075). Blue Guardian and Velotrade PRO fail. The structure
 finding stands: instant CFD rules with on-paper payouts can pay a zero-edge strategy, but the firms where that holds
 defend with discretionary payout denial; the bot-friendly firms with a payout record do not pay.
+
+## Addendum G (2026-12-16, before running): independent re-check of the OFP live figures (Jx asked)
+Context only (OFP stays killed on payout record unless Jx decides a live probe). A new simulator written from the
+rules text, not calling `recycle()` or `M.series`, replays the same trades (same 20 seeds, same cells: Classic S=30 k=1
+2% at $335; Plus S=15 k=4 2% at $670; 1.5 pts cost, 1:20) per window (each window starts with a fresh account):
+- account bought at the window start and after each breach (fee charged then); reviews every 14 days from the
+  account's first trade; at a review the trader is paid 80% of profit since the last payout if eligible, and the
+  balance and floor reset;
+- breach when balance − trade MAE ≤ −floor (Classic 6%, Plus 5%) or trade MAE ≥ 3% (one trade per day);
+- eligibility: profit ≥ $5,000 (judged; $0 context); Classic best day ≤ 20% of profit since last payout; Plus ≥ 5 days
+  with a close since the last payout;
+- $/yr = cash at window end / years, 1.5% FX on positive; cash needed = worst dip of the cumulative cash line.
+Report: medians and per-seed comparison with the engine. If any window's median differs from the engine by > 25%, the
+independent figure is the one quoted to Jx and the gap is explained.
