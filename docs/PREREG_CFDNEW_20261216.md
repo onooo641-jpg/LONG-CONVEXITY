@@ -72,3 +72,21 @@ before). Same windows and PASS bar as Stage 2 (risk or L chosen on 2016-20; 2021
 neighbours). For the random brackets this is a structure-only test: a pass there means the payout rules pay a zero-edge
 strategy, which then needs OFP's discretion clause ("unusual trading behaviour") weighed before any money.
 Minimum trading days (5 or 10 per 28 days) are not modelled (N3 trades about 5 days a month: flagged).
+
+## Addendum A result (`docs/jx_runs/cfdnew_ofp_20261216.txt`) and why it is not a verdict
+Random brackets and N1/N2/N3 "passed" widely at OFP (e.g. random OFP-PLUS $1,000 fee: 2024-26 $39,836/yr; N3 OFP-PLUS
+L=3: $16,340/yr). An independent simple simulator (payout only at each 28-day review) gave much less for the same trades
+(seed 1-3, OFP-PLUS, 2016-20: $13-32K/yr vs the engine's $38-49K): `recycle()` lets an account's **first** payout happen
+at its first profitable close (it only spaces payouts after the first). OFP pays at the 28-day review. Mechanical fix:
+`XFARules.payout_review_days` (default off; test `tests/test_payout_review.py`).
+OFP's own homepage (render `ofp41`): Instant **Lite** 100K costs **$200** (80% split) / $240 (100%): 3% daily, 5% overall,
+"1% Rule (soft rule)", 5% profit target, 5 min days, 28-day account duration, monthly payout, no consistency.
+"Instant Plus" is still sold (homepage tab; a Plus payout is advertised). Plus and Classic 100K prices: render `ofp42p/c`.
+The homepage calls the 1% Rule a "soft rule"; the T&C says the account "will be closed immediately": the hard reading is judged.
+
+## Addendum B (2026-12-16, before running): OFP with review-day payouts
+As Addendum A, with `payout_review_days=28` (and no other payout spacing), products:
+OFP-R (5% overall, 3% daily, 1% Rule), OFP-CLASSIC (T&C: 10% overall, 5% daily, 1% Rule, 25% consistency),
+OFP-PLUS (6% overall, 3% daily, no risk limit, no consistency). Fees $300-$2,000 as before; verdict at the real price
+once read (Plus/Classic from `ofp42p/c`). Lite is not modelled (one-shot 5% target in 28 days; rules for what happens
+after a Lite reward are not on the pages read). Everything else unchanged.

@@ -218,6 +218,10 @@ class XFARules:
     activity_window_days: int = 30
     #: Minimum days between two payouts on one funded account (TTP Futures Prime: "a reward every 7 days"). None = off.
     payout_every_days: float | None = None
+    #: CFDNEW (2026-12-16): payouts only on fixed review days, every N days from the account's first trade (OFP: "the
+    #: assessment ... at the end of each 28-day period"). At the first close on/after a review date the account is paid
+    #: if eligible; either way the next review is N days later. None = off (default, unchanged behaviour).
+    payout_review_days: float | None = None
     #: PAYDELAY (2026-12-11): the trader requests a payout only once the account has stayed eligible this many days (models
     #: checking eligibility late). 0 = request at the first eligible close (default, unchanged behaviour).
     payout_delay_days: float = 0.0
@@ -307,6 +311,8 @@ class _Account:
     active_days: list = field(default_factory=list)
     #: Time of this account's last payout (for ``payout_every_days``).
     last_payout_ts: object = None
+    #: Next review date for ``payout_review_days``.
+    next_review: object = None
     #: Whole-history consistency (``consistency_lifetime``): best day since creation and gross paid out so far.
     life_best: float = 0.0
     paid_total: float = 0.0
@@ -644,6 +650,16 @@ def recycle(trades: pd.DataFrame, rules: XFARules = XFARules(),
         if (rules.payout_every_days is not None and account.last_payout_ts is not None
                 and (exit_ts - account.last_payout_ts).total_seconds() < rules.payout_every_days * 86400):
             days_ok = False
+        if rules.payout_review_days is not None:
+            step = pd.Timedelta(days=rules.payout_review_days)
+            if account.next_review is None:
+                account.next_review = exit_ts + step
+                days_ok = False
+            elif exit_ts < account.next_review:
+                days_ok = False
+            else:
+                while account.next_review <= exit_ts:
+                    account.next_review += step
         eligible = (days_ok
                     and account.balance > 0
                     and not (rules.profit_since_payout_required

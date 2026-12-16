@@ -90,7 +90,7 @@ def main() -> int:
     C.init()
     for n in ("N1", "N2", "N3"):
         C._S2[n] = C.base(C.strat_rows(n))
-    print("CFDNEW Addendum A: OFP on its own rules, 100K, one account, 80% split, payouts every 28 days, index 1:20.\n"
+    print("CFDNEW OFP: own rules, 100K, one account, 80% split, payouts on 28-day reviews (Addendum B) or every 28 days (A), index 1:20.\n"
           "1% Rule = breach when a trade's floating loss reaches 1% of size. Risk/L chosen on 2016-20 per fee.\n")
     # random brackets: aggregate seed medians
     risks = {p: ((.0025, .005, .0075) if on else (.005, .01, .02)) for p, (_, on) in PRODS.items()}
