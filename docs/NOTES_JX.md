@@ -2388,3 +2388,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   structure). W passed only on an idealised template or on wrong rules; on Blue Guardian's published rules (6% trailing,
   1:10 index leverage, $779) W makes −$371/yr, and PropXP's 2-minute hold rule kills it. Crypto/perp/stock firms
   (CRYPTOSTOCK, 16 firms): all KILL. Nothing replaces Lucid/Topstep.
+- **2026-12-16 14:25 check-in:** forward_822 still ends 15 Dec (no FWDSWITCH re-score; 3/80 Z fills, report only). No data/live journal. Radar 49810813860: no Lucid/Topstep/Elevate X/FundedHero rule change; Trading Pit hit is its stocks page (not our product), DayTraders payouts snippet shows "$1,000" with no rule text change visible, TradeDay hit is a cookie page. Done: CFDSWEEP Addendum D recorded (W killed on Blue Guardian/PropXP real rules), CFDSWEEP closed KILL.
