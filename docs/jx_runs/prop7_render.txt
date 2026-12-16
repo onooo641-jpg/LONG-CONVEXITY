@@ -1,56 +1,12 @@
-nice https://icebergfunding.com/: 200, text 11984
-nice https://icebergfunding.com/rules: 200, text 13062
-nice https://icebergfunding.com/faq: 200, text 95264
-nice https://icebergfunding.com/terms: 404, text 89
-nice https://icebergfunding.com/futures: 404, text 89
-ntpath https://tradepathfunding.com/: 200, text 11446
-ntpath https://tradepathfunding.com/rules: 404, text 3268
-ntpath https://tradepathfunding.com/faq: 200, text 7092
-ntpath https://tradepathfunding.com/terms: 404, text 3268
-ntpath https://tradepathfunding.com/payouts/: 200, text 8493
-ntpath https://tradepathfunding.com/futures: 200, text 7363
-ntpath https://tradepathfunding.com/cookie-policy/: 200, text 7843
-ntpath https://tradepathfunding.com/faqs/: 200, text 7092
-ntpath https://tradepathfunding.com/futures/: 200, text 7363
-ntpath https://tradepathfunding.com/plans/: 200, text 10260
-ntpath https://tradepathfunding.com/plans/?from=menu: 200, text 10260
-ntpath https://tradepathfunding.com/privacy-policy/: 200, text 29148
-ntpath https://tradepathfunding.com/refund-policy/: 200, text 4715
-ntpath https://tradepathfunding.com/terms-and-conditions/: 200, text 31009
-nsparrow https://tdbfinance.odoo.com/sparrowfunding: 200, text 8040
-nsparrow https://sparrowfunding.com/: 200, text 224
-nsparrow https://sparrowfunding.com/rules: 200, text 224
-nsparrow https://sparrowfunding.com/faq: 200, text 228
-nsparrow https://talonfutures.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://talonfutures.com/
-Call log:
-  - navigating to "https://talonfutures.com/", waiting until "domcontentloaded"
-, text 0
-nsparrow https://sparrowfundingdashboard.propaccount.com/en/challenges: 200, text 1380
-nvertex https://vertexfunding.com/: 200, text 225
-nvertex https://vertexfunding.com/rules: 200, text 225
-nvertex https://vertexfunding.com/faq: 200, text 225
-nvertex https://vertexfunding.co.uk/: 200, text 1046
-nvertex https://vertex-funding.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://vertex-funding.com/
-Call log:
-  - navigating to "https://vertex-funding.com/", waiting until "domcontentloaded"
-, text 0
-nvertex https://vertexfunding.co.uk/funding-faq: 200, text 2164
-nvertex https://vertexfunding.co.uk/funding-futures: 200, text 2267
-nvertex https://vertexdashboard.propaccount.com/evaluation: 200, text 1394
-nvertex https://vertexdashboard.propaccount.com/en/challenges: 200, text 1394
-ndojo https://dojotraders.com/: 403, text 50
-ndojo https://dojotraders.com/rules/: 403, text 50
-ndojo https://dojotraders.com/faq/: 403, text 50
-ndojo https://dojotraders.com/terms/: 403, text 50
-ndojo https://dojotraders.com/futures/: 403, text 50
-nkingdom https://kingdomwealthfunding.com/: 200, text 34088
-nkingdom https://kingdomwealthfunding.com/rules/: 404, text 232
-nkingdom https://kingdomwealthfunding.com/faq/: 404, text 232
-nkingdom https://kingdomwealthfunding.com/terms/: 200, text 34088
-nkingdom https://kingdomwealthfunding.com/my-account/: 200, text 34088
-nnetrico https://netrico.us/: 200, text 24917
-nnetrico https://netrico.us/rules: 404, text 111
-nnetrico https://netrico.us/faq: 404, text 111
-nnetrico https://netrico.us/terms: 404, text 111
-nnetrico https://dashboard.netrico.us/en/challenges/: 200, text 1345
-wrote prop7_render_nice_ntpath_nsparrow_nvertex_ndojo_nkingdom_nnetrico.json.gz: 49 pages
+ntpath2 https://tradepathfunding.com/trading-objectives/: 200, text 15104
+ntpath2 https://tradepathfunding.com/how-it-works/: 200, text 10264
+ntpath2 https://tradepathfunding.com/plans/: 200, text 60481
+ntpath2 https://tradepathfunding.com/faqs/: 200, text 11584
+ntpath2 https://tradepathfunding.com/cookie-policy/: 200, text 8679
+ntpath2 https://tradepathfunding.com/futures/: 200, text 15558
+ntpath2 https://tradepathfunding.com/payouts/: 200, text 17818
+ntpath2 https://tradepathfunding.com/plans/?from=menu: 200, text 60481
+ntpath2 https://tradepathfunding.com/privacy-policy/: 200, text 29984
+ntpath2 https://tradepathfunding.com/refund-policy/: 200, text 5551
+ntpath2 https://tradepathfunding.com/terms-and-conditions/: 200, text 31845
+wrote prop7_render_ntpath2.json.gz: 11 pages
