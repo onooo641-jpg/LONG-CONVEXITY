@@ -2376,3 +2376,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   pages (last edited Jul-Oct 2026) match the model field by field: $3,000 target, $2,000 EOD drawdown locking at
   $50,100, 40% eval consistency, funded 20/30/40 micro ladder, 5 days of $150, 50% up to $2,000, $500 minimum, 5 payouts
   then live, 90/10 split.
+- **2026-12-16 PROPSEARCH10 pass 34: market exhausted.** Funded Program Finder's full list of 97 futures firms (63
+  active, 23 closed, 11 not open) plus other directories and 2026 news: every active firm already has a verdict; no
+  new candidate. TradeShield is listed as shut down (KILLED); Swiss Firmup is out (its algo account pays nothing, per
+  Jx). With Rev One closed, the Lucid-like list has no new firm. Still passing: Lucid (Z, 301%), Elevate X (Z, 67%),
+  FundedHero (own streams, 172%); TTP Z 93% but over the cash bar; TradeDay marginal. Watch list of 11 firms not yet
+  open is in `docs/PROPSEARCH10_LIST_FOR_JX.md`.

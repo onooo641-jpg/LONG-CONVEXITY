@@ -484,3 +484,21 @@ bot through a NinjaTrader route (Rithmic/Tradovate), close-only/EOD breach.
   FVG level); it rests a LIMIT order at `entry_price` from `valid_from` to `expires_at` (19:30 UTC), fixed stop and target,
   time exit 20:00 UTC; size = floor($risk / (risk_points x $2 per MNQ)), capped. Bar-close evaluation is therefore enough;
   the open points for BlackArrow are (1) a variable order quantity and (2) a resting limit order that lasts across bars.
+
+## Pass 34 (2026-12-16): full futures-firm directory + 2026 news (`data/public/prop7_render_dir34.json.gz`)
+Sources: Funded Program Finder "Futures prop firms list" (97 firms with founding year and status: 63 active, 23 closed,
+11 not live), propfirmprice.com, bestprops (futures compare), spicyfutures (63 plans, 18 firms), Finance Magnates
+prop-firm tag (to 9 Dec 2026), TradeInformer, El Trader Financiado.
+- Every **active** firm on the 97-firm list already has a verdict in the repo (CANDIDATES / PROPSEARCH4-10 / LUCIDLIKE).
+  None is new. Names with no repo row are all closed or not yet live.
+- **TradeShield: listed as shut down** (FPF closed list) -> PS10-G3 KILLED.
+- **Swiss Firmup:** Jx's paste (16 Dec) says its "$29 Algo account" is a $5,000 sim with no payouts, and its platforms
+  are dxFeed only (no NinjaTrader route) -> PS10-G2 out.
+- Not live yet (watch list, re-check when they open): Certa Futures, EdgeProp, Finotive Futures, FLI Capital,
+  FundYourEdge, Onyx Futures, P1 Futures, QuantGeeks, Squirrel Futures, TradeFunded, Velocity Funds.
+- News checked for kill reasons that may have lapsed: MFFU now allows bots but still lists Malaysia (KILL unchanged);
+  Tradeify cut funded-account limits in 51 countries (8 Dec) and still bans running the bot at other firms (KILL
+  unchanged); Take Profit Trader's new EOD plan (23 Nov) keeps its bot ban (KILL unchanged); 2026 closures FundingTicks,
+  Rev One, FundedSeat, Alpha Premium (Finance Magnates 13 Nov).
+- **Result: no new candidate. The search space is exhausted for Z under the 3 checks**; 7 high-potential new firms do
+  not exist on the current market.
