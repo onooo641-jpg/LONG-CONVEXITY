@@ -303,3 +303,14 @@ until the restricted-country list is read (render pass 10).
 | TradePath Funding | **open** (Prop Account LLC menu) | OFAC-only; automation allowed except "signal services ... any other method that bypasses individual strategy" (risk for the friend's code, like Elevate's on-behalf clause). Futures plans: Funded Futures (4-phase, as Iceberg), One Step Futures Assessment ($159.99/mo at 25K, 6% target, payout on demand), **One Step Basecamp** (one-time, 6% target, 2.5% DLL, **5% EOD trailing**), **Two Step Trailhead** (one-time, 4%+3%, 3% DLL, 5% EOD trailing), One Step Summit (9%, 2.5% static), Instant Ridge (3% EOD trail, 60/40). 50K prices and breach basis: pass 12 |
 | NETRICO, Sparrow (Talon), Vertex, Kingdom Wealth | same back office (propaccount.com dashboards) | same plan family; NETRICO FAQ: drawdown trails closed balance, breach when equity touches it (open-P&L breach); first withdrawal on demand, then 30 days, drawdown locks at start after a withdrawal |
 | DojoTraders | not read | 403 on every page; not worked around |
+
+## Stage 0, render passes 12-13 (2026-12-16; `prop7_render_ntpath2.json.gz`): TradePath / Prop Account LLC futures plans at 50K
+| Plan (50K) | Outcome | Evidence (tradepathfunding.com/plans, official) |
+|---|---|---|
+| One Step Basecamp | KILL (no bot path; fails by analogy) | $275.40 with code (list $459), one-time, **no resets**; $3,000 target; $1,250 DLL hard breach; 5% EOD trail in eval ($2,500), 4% funded ($2,000), "does not trail intraday", stops at start; 40% consistency; 3/30 contracts; first 3 payouts capped at $1,500 before the 80% split; automated strategies allowed. **Platforms DXFutures, TickBlaze or Volumetrica only** (no NinjaTrader/Rithmic/Tradovate route for our bot, same rule as Atlas Funded and CypherTicks). Economics: PropEd ($175 re-buy, same EOD $2,000 shape) already failed Addendum C; a $275 re-buy is worse |
+| Two Step Trailhead | KILL (same) | $191.40 (list $319); 4% + 3% steps; 3% DLL hard breach; same EOD trail, payouts and platforms |
+| One Step Summit | KILL | 2.5% static drawdown ($1,250 on 50K) is below one Z loss at $900 plus a second; 70/30 split; same platforms |
+| One Step Futures | KILL | trailing **intraday** drawdown (trading-objectives table) |
+| Funded Futures (4-phase; also Iceberg, PropTime) | FAIL by analogy | $317.99 (list $529.99): the PropTime programme, which failed Addendum D |
+Pass 11-13 conclusion: every unread white-label name (Iceberg, TradePath, NETRICO, Sparrow/Talon, Vertex, Kingdom Wealth) sells the
+same Prop Account LLC futures menu; none passes for Z. DojoTraders (403), Emerge (Cloudflare), Tradeify (Cloudflare) stay unread.
