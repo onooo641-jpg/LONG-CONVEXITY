@@ -1,31 +1,13 @@
-ts30 https://tradeshield.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/
-Call log:
-  - navigating to "https://tradeshield.com/", waiting until "domcontentloaded"
-, text 0
-ts30 https://tradeshield.com/pricing: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/pricing
-Call log:
-  - navigating to "https://tradeshield.com/pricing", waiting until "domcontentloaded"
-, text 0
-ts30 https://tradeshield.com/rules: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/rules
-Call log:
-  - navigating to "https://tradeshield.com/rules", waiting until "domcontentloaded"
-, text 0
-ts30 https://tradeshield.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/faq
-Call log:
-  - navigating to "https://tradeshield.com/faq", waiting until "domcontentloaded"
-, text 0
-ts30 https://tradeshield.com/terms: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/terms
-Call log:
-  - navigating to "https://tradeshield.com/terms", waiting until "domcontentloaded"
-, text 0
-ts30 https://tradeshield.com/terms-of-service: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradeshield.com/terms-of-service
-Call log:
-  - navigating to "https://tradeshield.com/terms-of-service", waiting until "domcontentloaded"
-, text 0
-ts30 https://www.swissfirmup.com/: 403, text 50
-ts30 https://swissfirmup.com/rules: 403, text 50
-ts30 https://www.blackarrowtrading.com/en/help: 200, text 14234
-ts30 https://help.blackarrowtrading.com/: 403, text 274
-ts30 https://www.blackarrowtrading.com/en/strategy-builder: 200, text 14234
-ts30 https://www.blackarrowtrading.com/en/automation: 200, text 14234
-wrote prop7_render_ts30.json.gz: 12 pages
+revnews31 https://www.financemagnates.com/forex/tft-founder-closes-futures-prop-firm-turns-to-prediction-markets/: 200, text 11111
+revnews31 https://fundedtruth.com/prop-firm-news/rev-one-trading-shuts-down-founder-cites-platform-problems-and-exits-for-prediction-markets/: 200, text 507
+revnews31 https://traderpayout.com/prop-firm-news/rev-one-trading-shutdown-founder-history: 200, text 6956
+revnews31 https://www.fxbrokertrust.com/insights/tft-founder-shuts-rev-one-trading-citing-platform-limits: 200, text 6601
+revnews31 https://propfirmtrading.net/graveyard: 429, text 133
+revnews31 https://revonetrading.com/: 200, text 14023
+revnews31 https://revonetrading.com/pricing: 404, text 162
+revnews31 https://revonetrading.com/blog: 200, text 5630
+revnews31 https://revonetrading.com/newsletter: 200, text 8654
+revnews31 https://www.trustpilot.com/review/revonetrading.com: 403, text 13879
+revnews31 https://www.trustpilot.com/review/revonetrading.com?page=2: 403, text 16099
+revnews31 https://vettedpropfirms.com/rev-one-trading-review/: 200, text 674
+wrote prop7_render_revnews31.json.gz: 12 pages
