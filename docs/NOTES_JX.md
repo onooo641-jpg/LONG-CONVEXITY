@@ -2354,3 +2354,13 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   $39,220/yr, cash $13,748, ROI 285% (was $38,799, 286%), still a close-only upper bound. Next (Jx only): paste the file into
   BlackArrow's strategy editor, compile, backtest NQ/MNQ 1-minute 2024-26, export the trade list; we compare it with
   `docs/jx_runs/zport_ntsl_expected.csv` (98% bar). Not compiled here (no NTSL compiler outside Profit/BlackArrow).
+- **2026-12-16 Rev One: KILLED, the firm is closed.** Founder Angelo Ciaramello (also founder of The Funded Trader) on X,
+  21 Aug 2026: "As of last week @revonetrading has been shut down. We built an amazing product but did not have a top
+  platform option which hurt our ability to scale" (Finance Magnates and FXBrokerTrust, both 21-22 Aug 2026, read via
+  `data/public/prop7_render_revnews31.json.gz`). The site is still online and still shows checkout, which is why the
+  rules pages read on 15-16 Dec looked live; its changelog stops 17 Jul 2026, newsletter 5 Aug, home page "1 active
+  this week". No statement on open accounts or pending payouts. Background: The Funded Trader suspended payouts and
+  operations in March 2024 and was sued by FPFX in 2025 (allegations); Rev One's own Trustpilot is 2.7/5 from 56 reviews
+  (66% one-star, complaints about a payout-pool model). The NTSL port is shelved (no other priced firm uses BlackArrow).
+  Lesson, applied from now on: before pricing any firm, search news for closure/payout suspension and check the site's
+  latest dated content (changelog, blog, newsletter), not just that the pages load.

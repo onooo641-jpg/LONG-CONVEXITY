@@ -47,3 +47,8 @@ No pass is declared from this file or the expected-trade file. Pass needs the Bl
 - Rev One on the port's trades (`uv run python -m scripts.zport_ntsl_revone`): $1,300, 2024-26 $39,220/yr, cash
   $13,748, ROI 285% (upper bound, close-only breach). Unchanged verdict: survives, not a pass.
 - Waiting for the BlackArrow export; no pass declared.
+
+## Shelved (2026-12-16)
+Rev One closed in August 2026 (founder's X post 21 Aug 2026, Finance Magnates 21/08/2026; rendered
+`data/public/prop7_render_revnews31.json.gz`). No other priced firm uses BlackArrow, so the port is shelved; the code
+and expected-trade file stay in the repo. No BlackArrow run is needed.

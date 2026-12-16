@@ -11,7 +11,7 @@ None is a pass yet: each still has the open points listed.
 
 | # | Firm | Upper bound (2024-26) | ROI vs Topstep | Source quality | Blocker / open points |
 |---|---|---|---|---|---|
-| 1 | **Rev One Trading, Flex 50K** ($125 one-time, funded breach only at 8% = $4,000) | **$38,799/yr** on $13,582 cash | **286%** vs 49% | official site (rules, compare, terms) | (a) platform is BlackArrow only: Z must be rebuilt in its Strategy Builder (no NinjaTrader); (b) Malaysia not named on its banned list; (c) terms ban mirroring/copying across accounts "for unfair advantage"; (d) very young firm (~$12K paid out in total); (e) split set by a behaviour score (modelled 90%). Still 100% ROI if open losses count |
+| 1 | ~~**Rev One Trading, Flex 50K**~~ **KILLED 2026-12-16: firm closed Aug 2026 (founder's X post 21 Aug; Finance Magnates)** ($125 one-time, funded breach only at 8% = $4,000) | **$38,799/yr** on $13,582 cash | **286%** vs 49% | official site (rules, compare, terms) | (a) platform is BlackArrow only: Z must be rebuilt in its Strategy Builder (no NinjaTrader); (b) Malaysia not named on its banned list; (c) terms ban mirroring/copying across accounts "for unfair advantage"; (d) very young firm (~$12K paid out in total); (e) split set by a behaviour score (modelled 90%). Still 100% ROI if open losses count |
 | 2 | **Swiss Firmup, Classic 50K** ($49 + $99 activation, EOD on realized balance) | $19,901/yr on $19,493 ($900 risk) | 102% vs 25% | third-party only (site returns 403) | (a) platforms are ATAS/DeepCharts/Volfix/TradingView (dxFeed): no NinjaTrader route; what its "$29 Algo account" runs on is unknown; (b) Malaysia not named; (c) all rules unverified |
 | 3 | TradeShield EOD 50K ($164) | $5,151/yr ($900, 3 accounts) | 27% vs 25% (marginal) | 1PAlgos listing only; no official site found | fails if $164 is monthly or the first payout is capped at $1,250. Says NinjaTrader/Tradovate, bots yes |
 | 4 | The Futures Desk (owned by Topstep) | not priceable | - | official home page | bots allowed "solely controlled by you", Rithmic option, EOD/static assessment; but funded = real live account (risk checked live, not Lucid-like), total drawdown capped $6,000 across accounts, prices only after login |
@@ -27,9 +27,9 @@ Already passed or in the plan (for comparison): Lucid 301%, TTP 93%, Elevate X 6
 FundedHero (Jx's own streams, 172%).
 
 ## What only Jx can check (browser, no support emails)
-1. Rev One: open the BlackArrow platform (web.blackarrowtrading.com) from a Rev One account or demo. Does its Strategy Builder
+1. ~~(void: Rev One closed)~~ Rev One: open the BlackArrow platform (web.blackarrowtrading.com) from a Rev One account or demo. Does its Strategy Builder
    allow a rule set like Z (entry at a level, stop, target, size by risk)? If yes, I can write the port spec.
-2. Rev One: at sign-up, is Malaysia in the country list, and does the payout flow (Rise) show Malaysia as supported?
+2. ~~(void: Rev One closed)~~ Rev One: at sign-up, is Malaysia in the country list, and does the payout flow (Rise) show Malaysia as supported?
 3. Swiss Firmup: open swissfirmup.com. Which platform does the "Algo account" use? Any NinjaTrader or Rithmic option?
 4. TradeShield: any official website? Is the $164 one-time or monthly?
 
