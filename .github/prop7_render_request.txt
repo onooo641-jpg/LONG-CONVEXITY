@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 30: TradeShield official site, Swiss Firmup rulebook, BlackArrow automation docs (Jx paste 2026-12-16)
-firm:ts30 wait:dom
+# Rev One credibility: shutdown news (Aug 2026), live site, Trustpilot (Jx 2026-12-16)
+firm:revnews31 wait:dom
