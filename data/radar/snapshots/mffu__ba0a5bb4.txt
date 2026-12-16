@@ -44,7 +44,6 @@ Fintevo
 Blogs
 FAQ
 © 2023- 2026    MyFundedFutures. All rights reserved.
-Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU
 PRO Built for traders ready for uncapped potential.
 Up to $100,000 per payout cycle. No daily loss limit. No consistency rule once funded. A defined transition to live capital after three consecutive payouts. The Pro plan is for traders who've outgrown the limits that other "pro" tiers quietly leave in place.
 Start Pro Evaluation See full rules
@@ -103,14 +102,14 @@ OTHER PLANS Other ways to get funded.
 No DLL. No consistency rule. No ceiling.
 Real Recent Payouts
 Pro Payout auto-approved
-547 ms
-$2,666.42
+1.5s
+$6,000.00
 Payout auto-approved
-591 ms
-$2,666.42
+683 ms
+$800.00
 Payout auto-approved
-595 ms
-$2,666.42
+1.7s
+$3,579.20
 Sample only. Not all payouts shown. Updates every 4 hours.
 Max payout $100K
 DLL or consistency in funded None
@@ -233,3 +232,4 @@ BUILDER
 Easiest entry. Real path to live.
 $50K plan, one-day pass, structured 5-payout ladder to a live brokerage seat.
 View Builder
+Pro Plan — Up to $100K total Sim Funded payouts per user, Defined Path to Live Capital | MFFU

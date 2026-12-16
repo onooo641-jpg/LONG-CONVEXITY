@@ -1681,6 +1681,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-16T00:02:00+00:00",
+"title": "MI Leading Index m/m",
+"country": "AUD",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-16T00:30:00+00:00",
 "title": "Flash Manufacturing PMI",
 "country": "JPY",

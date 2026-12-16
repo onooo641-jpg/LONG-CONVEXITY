@@ -6,6 +6,7 @@ edgeX Docs
 About edgeX
 Whitepaper
 edgeX V1
+edgeX V2
 eStrategy
 EDGE ($EDGE) Token
 Getting started

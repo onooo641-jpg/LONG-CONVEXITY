@@ -24,7 +24,7 @@ Viktor Tachev
 ·
 November 19, 2026
 ·
-Updated December 7, 2026
+Updated December 15, 2026
 ·
 15 min read
 Last verified: December 2026
@@ -46,8 +46,8 @@ FAQ
 Everything you should know about funded trading accounts
 Earn2Trade Program (2026) Pricing Daily Loss Limit Activation Fee Funded Profit Split
 Access ($25k–$150k*) One-time payment (60 days) None (EOD drawdown only) $0 90% on LiveSim®
-Trader Career Path® Monthly subscription Yes (by account size) Applies upon funding 80% (scales up to $400,000*)
-The Gauntlet Mini™ Monthly subscription Yes (by account size) Applies upon funding 80% (accounts up to $200,000*)
+Trader Career Path® Monthly subscription Yes (by account size) $139 from 1st payout ($0 upfront) 80% (scales up to $400,000*)
+The Gauntlet Mini™ Monthly subscription Yes (by account size) $139 from 1st payout ($0 upfront) 80% (accounts up to $200,000*)
 The next five sections cover everything you need to know about funded trading – from what a funded trading account is and how it works, to the rules funded traders should comply with and the different types of evaluations one can choose from.
 What is a funded trading account?
 A funded trading account is an arrangement between a proprietary trading firm and a trader, after the latter has shown they can follow the firm’s rules and meet its performance requirements. The account is called “funded” because it is provided by the prop firm*, so the trader can trade and make withdrawals without putting up their own capital.

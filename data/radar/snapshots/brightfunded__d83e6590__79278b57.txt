@@ -7,7 +7,7 @@ Getting Started
 Futures glossary
 Futures glossary
 The key words used in BrightFunded Futures, explained in plain language: MLL, floor, highest point, equity, balance, Current, buffer, Prime Program, Live account and more.
-Updated today
+Updated yesterday
 Table of contents
 This glossary explains the words you will see in your BrightFunded Futures dashboard and in our articles. The most important ones are MLL , floor , highest point , equity , balance , Current and buffer .
 Your account, its stages and contracts

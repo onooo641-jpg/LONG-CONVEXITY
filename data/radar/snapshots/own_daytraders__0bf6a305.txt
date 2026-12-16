@@ -86,6 +86,12 @@ Trades
 Account Type
 Location
 Dec 15, 2026
+Cameron H***
+$1,000
+1 Mins
+25k Static ArcTrader
+cannon, USA
+Dec 15, 2026
 Juergen K***
 $1,950
 1 Hours
@@ -229,12 +235,6 @@ $1,000
 2 Days
 25k Trail Rithmic
 west valley city, USA
-Dec 11, 2026
-Changhai L***
-$3,000
-31 Mins
-150k Straight to Sim Funded EOD Rithmic
-MODESTO, USA
 1
 2
 3

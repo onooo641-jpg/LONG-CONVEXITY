@@ -1,0 +1,24 @@
+What are Minimum Profitable Days (Only Funded Stage)? | Finotive Futures
+Help center
+Powered by
+All collections Finotive Flex Accounts What are Minimum Profitable Days (Only Funded Stage)?
+What are Minimum Profitable Days (Only Funded Stage)?
+Minimum Profitable Days
+Copy for LLM
+Minimum Profitable Days apply only in the funded stage. A Minimum Profitable Day is a trading day on which your net realized profit as per the table below, measured from 17:00 CT to 15:55 CT the next day. You need 5 of these in each payout cycle before you can request a payout.
+Account Size
+Minimum Profit per Day
+Days Needed per Payout Cycle
+50k
+$200
+5
+100k
+$250
+5
+150k
+$300
+5
+Did this answer your question?
+😞
+😐
+😁

@@ -1,0 +1,246 @@
+Finotive Flex Challenge (1-Step) : Complete Guide. | Finotive Futures
+Help center
+Powered by
+All collections Finotive Flex Accounts Finotive Flex Challenge (1-Step) : Complete Guide.
+Finotive Flex Challenge (1-Step) : Complete Guide.
+Complete Guide on Finotive Future Flex Challenge
+Copy for LLM
+This guide covers everything you need to know about the Flex Challenge: fees, the evaluation stage, the Max Drawdown, the funded stage and payouts.
+1. Key Benefits
+· No daily loss limit, in evaluation or funded.
+· No activation fee. Your Funded Account is activated at no extra cost once you pass.
+· No buffer. You can request a payout without building a buffer first.
+· No consistency rule once funded.
+· Max Drawdown trails on an end-of-day basis, then locks in place.
+· No time limit to pass the evaluation.
+· Unlimited evaluation accounts, and up to 3 Funded Accounts.
+· 90/10 profit split once funded.
+2. Fees
+Account Size
+Evaluation Fee (70% Discount)
+Reset Fee
+Activation Fee
+50k
+$72
+$72
+None
+100k
+$142
+$142
+None
+150k
+$250
+$250
+None
+· Evaluation fee: a one-time payment for your evaluation account.
+· Reset fee: if you breach during evaluation, you can buy a reset within 14 days of the breach. After that, you need a new evaluation at the standard price.
+· Activation fee: none. Your Funded Account is activated at no extra cost when you pass.
+· Funded Accounts cannot be reset.
+3. Evaluation Stage
+Your goal is to reach the Profit Target for your account size while staying within the rules below. There is no time limit, but you must trade at least once every 15 days.
+Account Size
+Profit Target
+Daily Loss
+Max Drawdown
+Consistency
+Contract Limit (Mini / Micro)
+Min. Profitable Days
+50k
+$2,500
+None
+$1,500
+40%
+3 / 30
+None
+100k
+$5,000
+None
+$2,500
+40%
+5 / 50
+None
+150k
+$8,000
+None
+$4,000
+40%
+8 / 80
+None
+Consistency Rule
+No single trading day can make up more than 40% of your total evaluation profit. It is checked when you request your Funded Account, and it applies only in the evaluation stage.
+Example: a trader passes a 50k account with $2,500 profit. The best day is $900, which is 36% of $2,500, so the rule is met. The largest day allowed would be $1,000 (40%).
+News Trading
+News trading is allowed during the evaluation. Restrictions apply once you are funded (see section 5).
+4. Max Drawdown (EOD Trailing)
+Your Max Drawdown is the lowest your account is allowed to go. If your balance or equity, including open losses, touches it or falls below it at any time, your account is breached immediately.
+· Where it starts: your starting balance minus the Max Drawdown. On a 50k account, the floor starts at $48,500.
+· How it moves: at the end of each trading day, if your closing balance is a new high, the floor moves up to stay the same distance below it. It never moves down.
+· Intraday highs don't count: only your closing balance moves the floor.
+· When it locks: the floor locks permanently at your starting balance + $100. In evaluation, this happens when your end-of-day balance reaches the lock trigger below. On a Funded Account, it happens at whichever comes first: the lock trigger, or your first payout being processed.
+Account Size
+Max Drawdown
+Starting Floor
+Locks at
+Lock trigger (EOD balance)
+50k
+$1,500
+$48,500
+$50,100
+$51,600
+100k
+$2,500
+$97,500
+$100,100
+$102,600
+150k
+$4,000
+$146,000
+$150,100
+$154,100
+Example 1: $50,000 Evaluation, locked by the lock trigger
+Day
+Daily Profit
+EOD Balance
+Max Drawdown
+Room Left
+Start
+None
+$50,000
+$48,500
+$1,500
+Day 1
+$400
+$50,400
+$48,900
+$1,500
+Day 2
+$600
+$51,000
+$49,500
+$1,500
+Day 3
+$600
+$51,600
+$50,100 (locked)
+$1,500
+Day 4
+$900
+$52,500
+$50,100
+$2,400
+On Day 3 the balance closes at $51,600, so the floor locks at $50,100. From then on, every dollar of profit adds to your room. On Day 4 the trader reaches the $2,500 target, and the best day ($900) is 36% of total profit, so the Consistency Rule is met.
+Example 2: $50,000 Funded Account, locked by the first payout
+Stage
+Balance
+Max Drawdown
+Room Left
+Start
+$50,000
+$48,500
+$1,500
+Day 1: +$200
+$50,200
+$48,700
+$1,500
+Day 2: +$200
+$50,400
+$48,900
+$1,500
+Day 3: +$200
+$50,600
+$49,100
+$1,500
+Day 4: +$200
+$50,800
+$49,300
+$1,500
+Day 5: +$200
+$51,000
+$49,500
+$1,500
+$500 payout processed
+$50,500
+$50,100 (locked)
+$400
+The balance never reached $51,600, so the floor was still trailing at $49,500. When the first payout is processed, it locks at $50,100. The trader now has $400 of room, so losing $400 or more closes the account. The trader receives $450 (90% of $500).
+Tip: your first payout locks the floor, so whatever you withdraw comes out of your room. The more profit you leave in the account, the more room you have to trade.
+5. Funded Stage
+Once funded, your account starts again at the starting balance. There is no Profit Target and no Consistency Rule. Your goal is to trade within the rules and request payouts.
+Account Size
+Daily Loss
+Max Drawdown
+Contract Limit (Mini / Micro)
+Buffer
+Consistency
+Max Funded Accounts
+Minimum Profitable Days
+50k
+None
+$1,500
+3 / 30
+None
+None
+3
+5 days
+100k
+None
+$2,500
+5 / 50
+None
+None
+3
+5 days
+150k
+None
+$4,000
+8 / 80
+None
+None
+3
+5 days
+What changes when you move from evaluation to funded
+1. The Profit Target no longer applies.
+2. The Consistency Rule no longer applies.
+3. You need 5 Minimum Profitable Days and the 1% Minimum Profit Goal in each payout cycle before requesting a payout (see section 6).
+4. The Max Drawdown also locks after your first payout (see section 4).
+5. News trading becomes restricted (see below).
+News Trading
+From 2 minutes before to 2 minutes after a high-impact news event, you cannot open or close positions, and pending orders cannot be triggered. Any profit from activity in that window is removed at payout. Losses stay on the account.
+6. Payouts
+Payouts are on demand. Every payout request, first or later, must meet all of the following in the current payout cycle:
+· 5 Minimum Profitable Days, each at or above the daily amount for your account size.
+· Minimum Profit Goal: 1% of your starting balance, earned as new profit in the cycle.
+· Minimum withdrawal of $250, before the profit split.
+· All positions closed.
+Account Size
+Min. Profitable Day
+Minimum Profit Goal (1%)
+Minimum Withdrawal
+Max Payout
+50k
+$200
+$500
+$250
+50% of cycle profit, max $1,200
+100k
+$250
+$1,000
+$250
+50% of cycle profit, max $2,000
+150k
+$300
+$1,500
+$250
+50% of cycle profit, max $3,000
+Minimum withdrawal and maximum payout amounts are before the profit split.
+Profit Split
+Your profit split is 90/10. You keep 90% of each payout and Finotive Futures retains 10%. For example, a $1,200 payout pays you $1,080.
+7. Other Rules
+· Inactivity: your account must place at least one trade every 15 days, or it will be closed. This applies in evaluation and funded.
+· No overnight or weekend holding: all open positions are closed automatically at 15:55 CT.
+· Microscalping: allowed, but no more than 50% of your profit can come from trades held under 30 seconds.
+· Account limits: unlimited evaluation accounts, and a maximum of 3 Flex Funded Accounts.
+Did this answer your question?
+😞
+😐
+😁

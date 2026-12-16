@@ -1,0 +1,76 @@
+What is Max Drawdown (EOD Drawdown)? | Finotive Futures
+Help center
+Powered by
+All collections Finotive Flex Accounts What is Max Drawdown (EOD Drawdown)?
+What is Max Drawdown (EOD Drawdown)?
+Max Drawdown
+Copy for LLM
+Your Maximum Drawdown is the lowest your account is allowed to go. If your balance or equity, including open losses, touches it or falls below it at any time, your account is permanently closed.
+1. Where it starts
+Your drawdown floor starts at your starting balance minus the Maximum Drawdown. On a 50k account, the floor starts at $48,500.
+2. It follows your profits
+At the end of each trading day, if your closing balance is a new high, the floor moves up to stay the same distance below it. It never moves down. Only your closing balance counts: intraday highs do not move the floor.
+3. When it locks
+The floor locks permanently at your starting balance + $100, at whichever of these happens first:
+· your end-of-day balance reaches the lock trigger in the table below; or
+· your first payout on a funded account is processed, even if the floor has not trailed up that far yet.
+Account Size
+Maximum Drawdown
+Max DD starting Floor
+Max DD Locks at
+Lock trigger (EOD balance)
+50k
+$1,500
+$48,500
+$50,100
+$51,600
+100k
+$2,500
+$97,500
+$100,100
+$102,600
+150k
+$4,000
+$146,000
+$150,100
+$154,100
+Example: $50,000 Flex Funded Account
+Stage
+Balance
+Maximum Drawdown
+Room Left
+Start
+$50,000
+$48,500
+$1,500
+Day 1: +$200
+$50,200
+$48,700
+$1,500
+Day 2: +$200
+$50,400
+$48,900
+$1,500
+Day 3: +$200
+$50,600
+$49,100
+$1,500
+Day 4: +$200
+$50,800
+$49,300
+$1,500
+Day 5: +$200
+$51,000
+$49,500
+$1,500
+$500 payout processed
+$50,500
+$50,100 (locked)
+$400
+The balance never reached $51,600, so the floor was still trailing at $49,500. When the first payout is processed, it locks at $50,100. You now have $400 of room, so losing $400 or more will close your account. You receive $450 (90% of $500).
+4. Plan before you withdraw
+Your first payout locks the floor at $50,100, so whatever you withdraw comes out of your room. The more profit you leave in the account, the more room you have to trade.
+Did this answer your question?
+😞
+😐
+😁

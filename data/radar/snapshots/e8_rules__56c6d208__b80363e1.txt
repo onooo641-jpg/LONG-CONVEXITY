@@ -8,7 +8,7 @@ Guardrails
 EOD Dynamic Drawdown
 EOD Dynamic Drawdown
 What is EOD Dynamic Drawdown?
-Updated over a month ago
+November 16, 2026
 Table of contents
 Available for: E8 Zero , E8 Signature
 EOD Dynamic Drawdown refers to the calculation based on your highest achieved balance at the end of the trading day.

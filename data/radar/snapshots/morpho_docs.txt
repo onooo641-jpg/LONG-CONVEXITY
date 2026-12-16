@@ -1,21 +1,21 @@
 Get Started | Morpho Docs
 Docs Get Started Learn Curate Developers API reference
 Search ⌘ K
-Launch App
+Vaults App Markets App
 Get Started
+Vaults App Markets App
 Introduction Morpho Products Use cases For institutions
-Resources Whitepapers Morpho Apps Vault App Market App Interface Listing Policy
+Resources Whitepapers Morpho Apps Vaults App Markets App Interface Listing Policy
 Contract Addresses Support Morpho Blog Landing Page Data Page Brand Assets Disclaimer
 Morpho Docs
 Learn how Morpho works, explore its products, and build on the open credit network.
-What can I help you with?
-How do I integrate Morpho with agents? How do Morpho Vaults work?
-Build with AI agents
-Morpho MCP
-Set up MCP : Connect Claude Code, Codex, or Cursor to live Morpho data and unsigned transactions. No API key needed.
-Morpho Skills
-Install skills : Give your coding agent the Earn and Borrow integration skills to build and review Morpho products.
-Use cases
+Morpho Connect
+Build earn and borrow products.
+APIs and tools to build on Morpho without writing the onchain transaction logic yourself.
+Explore Morpho Connect →
+Your app Connect Morpho
+The tools behind your integration API reference Action API MCP & skills
+Building closer to the protocol? TypeScript SDK → Smart contracts → Use cases
 For app builders
 Add lending and borrowing features to any app
 Integrate Earn Integrate Borrow
@@ -28,12 +28,11 @@ Explore contracts
 For institutions
 Build onchain lending products on Morpho
 Explore institutional use cases Integration stories
-Integration methods
-API reference
-Query markets, vaults, and positions through the Read API.
-→
-Typescript SDK
-Typed, viem-based libraries for reading data and building transactions.
-→
+Build with AI agents
+Morpho MCP
+Set up MCP : Connect Claude Code, Codex, or Cursor to live Morpho data and unsigned transactions. No API key needed.
+Morpho Skills
+Install skills : Give your coding agent the Earn and Borrow integration skills to build and review Morpho products.
+Need help finding your next step?
 Products
 Build powerful financial applications with Morpho's decentralized lending infrastructure.

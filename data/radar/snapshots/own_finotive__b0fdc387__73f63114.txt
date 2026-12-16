@@ -1,0 +1,40 @@
+What is the Consistency Rule? | Finotive Futures
+Help center
+Powered by
+All collections Finotive Flex Accounts What is the Consistency Rule?
+What is the Consistency Rule?
+Consistency Rule
+Copy for LLM
+The Consistency Rule limits how much of your total evaluation profit can come from a single trading day. On the Flex Challenge the limit is 40%, and it applies only in the evaluation. It is checked when you request your Funded Account. There is no Consistency Rule once you are funded.
+Account Size
+Evaluation
+Funded
+50k
+40%
+None
+100k
+40%
+None
+150k
+40%
+None
+Passing example: $50,000 account (Profit Target $2,500)
+Trading Day
+Profit
+1
+$900
+2
+$600
+3
+$400
+4
+$350
+5
+$250
+Total
+$2,500
+Your best day is Day 1 at $900. $900 ÷ $2,500 = 36%, which is under 40%, so the rule is met. If your best day is above 40%, keep trading until it falls to 40% or below.
+Did this answer your question?
+😞
+😐
+😁
