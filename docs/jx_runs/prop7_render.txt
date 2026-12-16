@@ -1,26 +1,11 @@
-nlegends https://thelegendstrading.com/: 200, text 10101
-nlegends https://thelegendstrading.com/faq: 200, text 2791
-nlegends https://thelegendstrading.com/rules: 404, text 82
-nlegends https://thelegendstrading.com/pricing: 404, text 82
-nlegends https://thelegendstrading.com/terms: 404, text 82
-nlegends https://thelegendstrading.com/terms-of-service: 404, text 82
-nlegends https://thelegendstrading.com/evaluation: 404, text 82
-nlegends https://thelegendstrading.com/master: 404, text 82
-nlegends https://help.thelegendstrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.thelegendstrading.com/
-Call log:
-  - navigating to "https://help.thelegendstrading.com/", waiting until "domcontentloaded"
-, text 0
-nlegends https://support.thelegendstrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://support.thelegendstrading.com/
-Call log:
-  - navigating to "https://support.thelegendstrading.com/", waiting until "domcontentloaded"
-, text 0
-nlegends https://thelegendstrading.com/restricted-countries: 404, text 82
-nlegends https://thelegendstrading.com/plans: 200, text 10158
-nlegends https://thelegendstrading.com/privacy-policy: 200, text 21125
-nlegends https://thelegendstrading.com/terms-conditions: 200, text 14187
-nlegends https://knowledge.thelegendstrading.com/account-settings: 403, text 279
-nlegends https://knowledge.thelegendstrading.com/apprenticeship-evaluation: 403, text 279
-nlegends https://knowledge.thelegendstrading.com/master-account: 403, text 279
-nlegends https://knowledge.thelegendstrading.com/trading-platforms: 403, text 279
-nlegends https://knowledge.thelegendstrading.com/transfers-payouts: 403, text 279
-wrote prop7_render_nlegends.json.gz: 19 pages
+nlegends3p https://propfirmmap.com/firms/legendstrading: 200, text 51
+nlegends3p https://propfirmmap.com/firms/legends-trading: 200, text 51
+nlegends3p https://propfirmmap.com/firms/thelegendstrading: 200, text 51
+nlegends3p https://propfirmmatch.com/prop-firms/legends-trading: 404, text 902
+nlegends3p https://propfirmmatch.com/futures/prop-firms/legends-trading: 404, text 894
+nlegends3p https://www.trustpilot.com/review/thelegendstrading.com: 403, text 22462
+nlegends3p https://crosstrade.io/prop-funding: 200, text 41275
+nlegends3p https://www.whichprop.com/prop-firms/legends-trading: 200, text 245
+nlegends3p https://www.proptradingvibes.com/legends-trading-review: 404, text 1571
+nlegends3p https://dashboard.thelegendstrading.com/: 200, text 124
+wrote prop7_render_nlegends3p.json.gz: 10 pages
