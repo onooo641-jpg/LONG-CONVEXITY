@@ -386,3 +386,14 @@ Exclusions it lists (third-party, recorded as such): Tradeify (Malaysia), Hola P
 NexGen (inactive), Precision Funding (closed), Gladiator (no firm), Legends and Goat (Malaysia). All were already unpriced or KILL here.
 To investigate (its list): Swiss Firmup, DojoTraders, PropShopTrader, Elevate X Atlas, Imperial Trader Funding, Humble Futures Funding,
 OneUp Trader. Render pass 20 retries their official domains as given (no workaround of any security check).
+
+### Render passes 20-22 result (`prop7_render_unver20`, `..humble21_humble21p_pst21`, `..hum22_pst22_pst22p`), official pages, against the 3-check standard
+| Firm | Verdict | Evidence |
+|---|---|---|
+| Swiss Firmup | unverified (403) | swissfirmup.com returns 403 on every page; not worked around |
+| DojoTraders | unverified (403) | dojotraders.com 403 |
+| Imperial Trader Funding | KILL (no site) | imperialfunding.com is a California mortgage lender |
+| Humble Futures Funding | **KILL (checks 2 and 3)** | FAQ (site bundle): "Use of automated trading bots or algorithms not approved by Humble Futures Funding is strictly prohibited"; "If your account balance - through realized or unrealized losses - reaches or falls below the Minimum Account Balance at any time, the account is immediately liquidated" (EOD path trails at the close but breaches on live equity). Malaysia not on its restricted list. 50K Standard trailing $2,000, payout cap $1,500/period, 4 PA per path |
+| PropShopTrader (Prop Account LLC) | **KILL (check 2)** | Client terms (dashboardanalytix.com): "Using automated trading systems (EAs) or third-party trading strategies that facilitate copy trading is strictly prohibited"; "signal services ... or any other methods that bypass individual strategy are not allowed"; "trades that mirror or closely align with another trader ... across multiple accounts" prohibited (Z = the friend's strategy, also traded by him). OFAC-only countries; EOD trailing; Tickblaze/Rithmic. Same terms cover TradePath and the other Prop Account LLC brands |
+| OneUp Trader | HOLD (unverified) | $65/mo 50K-class evaluation, trailing drawdown on "Account Balance" (intraday basis not stated), 80%-of-best-day consistency, 10 min days; bot policy and countries not on the pages read |
+| Elevate X Atlas | unchanged | FAQ: Atlas EOD trailing at session close; "Algorithmic trading is permitted on Atlas and Titan TrueEdge, subject to platform availability"; Titan already the Elevate pass; Atlas no gain for Z (Stage 0 pass 11) |
