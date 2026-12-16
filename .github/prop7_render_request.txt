@@ -1,2 +1,2 @@
-# CRYPTOSTOCK: Vanta, MFP terms, Velotrade countries/instruments, Propr API docs
-firm:cryoff37 wait:dom
+# CFDSWEEP Stage 0: instant-funding static-floor CFD firms (shape H)
+firm:inst38 wait:dom

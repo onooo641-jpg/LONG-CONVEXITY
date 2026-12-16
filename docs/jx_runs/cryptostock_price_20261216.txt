@@ -1,0 +1,21 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+CRYPTOSTOCK Stage 1: one account per firm (copy bans), worse of on-time/late, leverage-capped, 1.5 pts cost,
+FX 1.5%; risk chosen by 2021-23 ROI; 2024-26 read once. $/yr per account.
+
+firm                                                strat  lev   risk    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+Propr 1-Step Max 25K, DLL on                        W       40         no risk step with 2021-23 >= 0  -> KILL
+Propr 1-Step Max 25K, DLL on                        Z       40         no risk step with 2021-23 >= 0  -> info
+Propr 1-Step Max 25K, DLL off                       W       40         no risk step with 2021-23 >= 0  -> KILL
+Propr 1-Step Max 25K, DLL off                       Z       40         no risk step with 2021-23 >= 0  -> info
+Propr 1-Step Max 50K, DLL on                        W       40         no risk step with 2021-23 >= 0  -> KILL
+Propr 1-Step Max 50K, DLL on                        Z       40         no risk step with 2021-23 >= 0  -> info
+Propr 1-Step Max 50K, DLL off [price assumed]       W       40         no risk step with 2021-23 >= 0  -> KILL
+Propr 1-Step Max 50K, DLL off [price assumed]       Z       40         no risk step with 2021-23 >= 0  -> info
+MFP Direct 25K [as if allowed, price assumed]       W       40         no risk step with 2021-23 >= 0  -> KILL
+MFP Direct 25K [as if allowed, price assumed]       Z       40         no risk step with 2021-23 >= 0  -> info
+MFP Elite 50K no DLL [as if allowed, price assumed] W       40         no risk step with 2021-23 >= 0  -> KILL
+MFP Elite 50K no DLL [as if allowed, price assumed] Z       40         no risk step with 2021-23 >= 0  -> info
+Velotrade Classic 1-Step 100K [price assumed]       W       50  3.00%    8,443    1,079   7,896   14%   -3,768    ok  fail
+Velotrade Classic 1-Step 100K [price assumed]       Z       20  3.00%    2,538   13,388   8,888  151%    9,145    ok  info
+Velotrade Classic 2-Step 100K [price assumed]       W       50  3.00%    5,305   -1,772   5,672  -31%   -3,389    no  fail
+Velotrade Classic 2-Step 100K [price assumed]       Z       50  2.00%    2,460    3,806   7,182   53%    3,278    ok  info
