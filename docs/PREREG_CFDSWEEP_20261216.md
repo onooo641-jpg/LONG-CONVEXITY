@@ -113,3 +113,8 @@ Z's figures above were context, so they are not a pass. A clean check on data no
 for each product, Z at the risk step chosen above (by 2021-23 ROI, worse leverage), run **2016-01..2020-12** once.
 Z survives a product only if 2016-20 $/yr > 0 **and** 2016-20 at 2× cost > 0. Survivors then need the firm's own pages
 (Malaysia, EAs on US100, leverage, real price, per-trade risk caps such as OFP's "1% rule", copy rules) and the rules gate.
+
+## Addendum C result (`docs/jx_runs/cfdsweep_zoos_20261216.txt`): Z KILLED on all five products
+2016-2020, one account, chosen risk/leverage: Blue Guardian ($1,000) −$4,066/yr (cash $40,214), Blue Guardian ($2,000)
+−$15,261, IFUNDS −$24,468 (cash $133,198), OFP −$13,770 (cash $102,493), PropXP −$5,661; all negative at 2× cost too.
+Z's 2021-26 profit on these shapes does not hold in 2016-20: era-specific, not structural.

@@ -1,0 +1,9 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+CFDSWEEP Addendum C: Z, 2016-2020 (never used here), one account, worse of on-time/late, leverage-capped
+
+product                                               risk  lev  16-20 $/yr     cash   2x cost  verdict
+Blue Guardian Instant 100K [price $1,000 assumed]     2.0%   50      -4,066   40,214   -14,158  KILL
+Blue Guardian Instant 100K [price $2,000 assumed]     2.0%   50     -15,261   89,214   -32,151  KILL
+IFUNDS Instant 100K ($2,200, 50% split)               3.0%   20     -24,468  133,198   -49,047  KILL
+OFP Instant 100K ($1,499, monthly)                    2.5%   20     -13,770  102,493   -51,395  KILL
+PropXP Instant 100K [price $1,000 assumed, 14d]       2.0%   50      -5,661   56,126   -44,516  KILL
