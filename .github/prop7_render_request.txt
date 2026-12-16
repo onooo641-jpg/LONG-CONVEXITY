@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 26: official sites of new leads (Fund Your Edge, Rev One, The Futures Desk, Fandora, Certa, TradeShield guesses, Quantum X)
-firm:off26 wait:dom
+# PROPSEARCH10 pass 27: Rev One rules/terms/help + BlackArrow automation, TFD knowledge base, Certa terms
+firm:rev27 wait:dom
