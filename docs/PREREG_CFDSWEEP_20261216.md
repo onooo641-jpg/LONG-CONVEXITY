@@ -1,0 +1,60 @@
+# PREREG CFDSWEEP (2026-12-16): Z and W at CFD prop rule shapes, full grid
+
+**Why (Jx, 2026-12-16):** "Did you try thousands of combinations for CFD?" No. #296 priced only FTMO 2-Step, with the
+old friend book (not Z) at one risk. #862 priced only the own session streams, on 4 templates, at one risk.
+**Z and W were never priced at any CFD prop shape.** This test is the grid.
+
+**What is searched:** rule shapes × account sizes × risk per trade × breach basis, for Z and W. Strategies are not
+searched: Z and W are already the survivors of earlier searches (#868 tried 1,000 W configs). Picking the best of
+thousands of new strategies on one window would select luck, so the grid is chosen on 2021-23 and read once on 2024-26.
+
+## Data and book (all inputs known at decision time)
+- Z = `LTFSweepConfig()` defaults; W = `P877.STRATS["W"]`; book `C875._book(bars, kw, 1300, late)`, certain-only
+  fills, snapped orders, on-time and 1-min-late books, **worse of the two** reported.
+  Entry, size, stop, target and exit are the book's own (all known at the order's `valid_from`).
+- US100 stands for NQ. Trades are scaled linearly to the grid's risk (CFD lots are fractional, 0.01 lot).
+- **CFD cost:** 1.5 index points per round trip per NQ-equivalent micro ($3 per micro), replacing the futures commission
+  (#296/#862 registered value). Info only: 1.0 point and 3.0 points.
+- FX 1.5% on positive $/yr (as AUDITW). No CrossTrade fee (MT5 route; connector not built, noted).
+- Engine `recycle()` through `own_portfolio_822.series` (as #862). Breach basis per cell: real-time on open equity
+  (`realtime_mll=True`, the CFD standard) or close-only (exists at few CFD firms; a close-only pass counts only if a
+  real firm with that basis is then found and verified).
+- Daily loss: the engine's day limit (closed day P&L). Z/W take at most ~1 trade per day, so the risk cap
+  (risk < daily limit) is the binding guard; a cell with risk ≥ daily limit is skipped.
+
+## Grid (fixed before any figure)
+Shapes (targets, daily, max loss as % of size; split 80%; fee refunded on first payout for evaluations):
+
+| key | type | target(s) | daily | max loss | other |
+|---|---|---|---|---|---|
+| A | 2-step | 10% / 5% | 5% | 10% static | |
+| B | 2-step | 8% / 5% | 5% | 10% static | |
+| C | 2-step | 8% / 4% | 4% | 8% static | 90% split |
+| D | 1-step | 10% | 3% | 6% static | |
+| E | 1-step | 10% | 4% | 6% trailing, locks at start | no refund |
+| F | 1-step | 8% | 4% | 5% trailing, locks at start | no refund |
+| G | instant | — | 3% | 5% trailing, locks at start | 15% consistency, no refund |
+| H | instant | — | 4% | 6% static | 20% consistency, no refund |
+| I | instant | — | none | 8% trailing, locks at start | 15% consistency, no refund |
+
+- Sizes: 10K, 25K, 50K, 100K, 200K. Prices: evaluations $90 / $190 / $300 / $500 / $1,000; instant ×2.
+- Risk per trade: 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0 % of size (skipped where ≥ daily limit).
+- Breach basis: real-time, close-only.
+- Plan = 5 accounts of the cell (same book, as the Lucid plan). Total cells ≈ 2 × 9 × 5 × 9 × 2 = 1,620.
+
+## Selection and pass (registered)
+1. Rank cells by 2021-23 ROI ($/yr ÷ cash) among cells with 2021-23 $/yr ≥ 0. Top 10 per basis go to step 2.
+2. Read 2024-26 once for those. **PASS** needs all of:
+   - 2024-26 ≥ $3,000/yr (5 accounts) and 2021-23 ≥ $0;
+   - ROI 2024-26 ≥ Topstep's at $1,300 (49%), cash = max hole over 2021-26;
+   - 2× cost (3.0 points) 2024-26 $/yr > 0 (#862's T4 failed exactly here);
+   - both neighbouring risk steps have 2024-26 $/yr > 0 (not a knife-edge cell).
+3. A real-time PASS → read the firms with that shape (Stage 0: Malaysia, own EAs, US100 on MT5/cTrader, no cross-firm
+   strategy ban), rules gate, then price on their own rules. A close-only-only PASS → search for a firm with that basis.
+4. Reported for every selected cell (not a pass condition): coin-flip median and share positive (200 runs, seed 1,
+   `M.single`'s flip), worst dip.
+5. If nothing passes: CFD prop family stays KILLED for Z and W as well.
+
+Kill-only: this stage can kill; a pass here only opens firm reading, never a plan figure.
+
+Command: `uv run python -m scripts.cfdsweep_20261216 | tee docs/jx_runs/cfdsweep_20261216.txt`
