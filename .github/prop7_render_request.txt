@@ -1,2 +1,2 @@
-# CFDNEW: OFP Instant Plus and Classic 100K prices
-firm:ofp42p firm:ofp42c wait:dom
+# CFDNEW: OFP Plus price, trading rules, platforms
+firm:ofp43 wait:dom
