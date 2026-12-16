@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 29: CME Non-Professional rule 2027 (prop-firm impact) + Topstep Labs Best Trading Combine
-firm:cme29 wait:dom
+# PROPSEARCH10 pass 30: TradeShield official site, Swiss Firmup rulebook, BlackArrow automation docs (Jx paste 2026-12-16)
+firm:ts30 wait:dom
