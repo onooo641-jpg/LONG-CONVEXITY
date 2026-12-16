@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 28: PropTraderz platform pages (NinjaTrader/Tradovate/Rithmic/BlackArrow firm lists), rule-change feed, pass-probability, deals
-firm:ptz28 wait:dom
+# PROPSEARCH10 pass 29: CME Non-Professional rule 2027 (prop-firm impact) + Topstep Labs Best Trading Combine
+firm:cme29 wait:dom
