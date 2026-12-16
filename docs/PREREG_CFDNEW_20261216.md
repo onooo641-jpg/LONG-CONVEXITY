@@ -46,3 +46,29 @@ neighbouring L steps > 0 in 2024-26, and the same strategy on own capital (no pr
 return net of costs (an edge that exists without the firm). Context also reported: swap at 0%.
 Inputs known at each decision: entry/exit clock times fixed; N2's filter uses prices up to entry; L from 2016-20 only.
 A PASS then goes to the firm's own pages (overnight/weekend holding allowed, swap rate, Malaysia, EAs) and the rules gate.
+
+## Stage 1/2 first run (`docs/jx_runs/cfdnew_20261216.txt`), BEFORE the firm's own rules: not a verdict
+Stage 1: zero-edge random brackets have a positive median at OFP ($39,948/yr), VELO, TPL-H, IFUNDS, BG, TPL-C, EVER
+(all at 2% risk). Stage 2: N3 (turn of month) "PASS" at OFP (L=5: 2016-20 $20,449, 2021-23 $14,461, 2024-26 $17,774/yr,
+cash $10,493, 169%); N1/N2 fail everywhere (own-capital net negative after swap); N3 own capital +$1,140/yr.
+**OFP's own T&C (`prop7_render_inst39`, ofpfunding.com/terms-and-conditions, Schedule A) then showed the 1% Rule:**
+"your floating PnL must not exceed −1% of the account size ... the account will be closed immediately", on Instant
+Lite/Classic/Pro/Prime (and the homepage's current instant product). Only **Instant Plus** has no risk limit
+(100K: leverage 1:100*, daily 3%, overall 6%, no target, min 5 trading days, no consistency; price not on the page).
+Restricted jurisdictions: Russia, Iran, Iraq, North Korea, Syria, Afghanistan, Yemen, Somalia (Malaysia not listed).
+Prohibited: news-gap trading, "unusual trading behaviour" at OFP's discretion, abuse via software/AI.
+So the OFP "PASS" above used rules OFP does not have; it is void.
+
+## Addendum A (2026-12-16, before running): OFP on its own rules
+Products (100K, one account, 80% split judged though Schedule A says 100%, payouts every 28 days, index leverage 1:20
+because "1:100*" is starred):
+- **OFP-R** (1% Rule products, e.g. Instant Pro: 3% daily, 5% overall): 1% Rule modelled as an immediate account
+  breach whenever a trade's floating loss (MAE, gaps included) reaches 1% of account size.
+- **OFP-PLUS** (Instant Plus: 3% daily, 6% overall, no risk limit, no consistency).
+Prices are not yet read from OFP's page (render `ofp41` queued): each product is priced at $300/$600/$1,000/$1,500/$2,000
+and the highest fee that still passes is reported as the breakeven.
+Strategies: Stage 1 random brackets (risk 0.25/0.5/0.75% for OFP-R; 0.5/1/2% for OFP-PLUS) and N1/N2/N3 (L grid as
+before). Same windows and PASS bar as Stage 2 (risk or L chosen on 2016-20; 2021-23 and 2024-26 read once; 2× cost;
+neighbours). For the random brackets this is a structure-only test: a pass there means the payout rules pay a zero-edge
+strategy, which then needs OFP's discretion clause ("unusual trading behaviour") weighed before any money.
+Minimum trading days (5 or 10 per 28 days) are not modelled (N3 trades about 5 days a month: flagged).

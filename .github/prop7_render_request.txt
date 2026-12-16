@@ -1,2 +1,2 @@
-# CFDSWEEP2: balance-based (closed) drawdown CFD/perp firm lists
-firm:bal40 wait:dom
+# CFDNEW Addendum A: OFP 100K prices and instant variants
+firm:ofp41 wait:dom
