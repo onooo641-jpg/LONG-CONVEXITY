@@ -370,3 +370,10 @@ Web search (new futures firms Nov-Dec 2026) + Phidias "new futures prop firms", 
 | Take Profit Trader EOD PRO (23 Nov 2026) | unchanged KILL | product change only; terms still want "discretionary traders, not automated trading robots" |
 | Top One Launchpad X-HYPER, FFF CHOICE, FundedNext Lab drops, E2T Access, TradeDay one-time | unchanged | Top One/FFF bots banned; FundedNext lists Malaysia; E2T Access priced in #882; TradeDay one-time priced in Stage A |
 | Phidias (50K Fundamental OTP $116 on promo to 23 Dec, $2,500 EOD, no DLL, Rithmic) | re-check bot rule | #861 kill rests on a 21 Nov crawl ("semi-automated with active management"): render pass 19 reads the current rules |
+
+## Stage 0, render pass 19 (2026-12-16; `prop7_render_phidias2.json.gz`): Phidias re-check
+phidiaspropfirm.com/rules (current): "3. No Automated / HFT Trading: The use of robots, fully automated trading algorithms, or any other
+form of automated trading is not permitted. Only semi-automated software is permitted, provided the trader actively monitors and
+manually adjusts all trades." -> **KILL unchanged** (Malaysia is not on its restricted list; EOD $2,500 on realized balance; max 5 CASH).
+**PROPSEARCH10 search status (2026-12-16):** every name from the directories, platform partner lists, announcement feeds and web search is
+settled. Unread only behind Cloudflare/403: DojoTraders, Emerge Profit, Tradeify rule pages. No new pass beyond Elevate X (Stage A).
