@@ -1,12 +1,4 @@
-ptz28 https://www.proptraderz.com/trading-platforms/ninjatrader/: 200, text 7476
-ptz28 https://www.proptraderz.com/trading-platforms/ninjatrader-8/: 404, text 3186
-ptz28 https://www.proptraderz.com/trading-platforms/tradovate/: 200, text 7228
-ptz28 https://www.proptraderz.com/trading-platforms/rithmic/: 200, text 8348
-ptz28 https://www.proptraderz.com/trading-platforms/r-trader-pro/: 404, text 3215
-ptz28 https://www.proptraderz.com/prop-firm-rule-changes/: 200, text 100541
-ptz28 https://www.proptraderz.com/prop-firm-pass-probability/: 200, text 6081
-ptz28 https://www.proptraderz.com/latest-prop-firm-deals/: 200, text 11433
-ptz28 https://thepropfirmguide.com/futures-deals/: 200, text 27632
-ptz28 https://www.proptraderz.com/trading-platforms/blackarrow/: 404, text 3179
-ptz28 https://www.proptraderz.com/compare-trading-platforms/: 200, text 3868
-wrote prop7_render_ptz28.json.gz: 11 pages
+cme29 https://www.proptraderz.com/cme-non-professional-rule-2027-prop-firms/: 200, text 18105
+cme29 https://www.proptraderz.com/topstep-best-trading-combine/: 200, text 17360
+cme29 https://www.proptraderz.com/forum/topic/topstep-lot-limits-for-the-labs-best-trading-combine/: 200, text 4537
+wrote prop7_render_cme29.json.gz: 3 pages
