@@ -1,18 +1,8 @@
-bal40 https://audacity.capital/trading-guides/balance-base-drawdown-prop-firms/: 200, text 28035
-bal40 https://dailyforex.com/forex-brokers/best-forex-brokers/balance-based-drawdown-prop-firms: 200, text 17508
-bal40 https://fxnx.com/en/blog/unlock-funding-balance-based-dd-prop-firms-2026: 200, text 24964
-bal40 https://fundedtrading.com/balance-based-drawdown/: 404, text 2947
-bal40 https://fundedtrading.com/equity-based-drawdown/: 200, text 22585
-bal40 https://fundedtrading.com/how-prop-firm-drawdown-works/: 200, text 24306
-bal40 https://fundedtrading.com/prop-firms-for-expert-advisors-ea-trading/: 200, text 30343
-bal40 https://tradersfundhub.com/blog/balance-based-drawdown-vs-equity-based-drawdown: 200, text 15124
-bal40 https://intercom.help/SeacrestFunded/en/articles/12651316-what-is-floating-loss-and-how-does-it-impact-your-drawdown-limits: 404, text 9
-bal40 https://intercom.help/funding-your-trades/en/articles/14430329-instant-funding-prime: 404, text 9
-bal40 https://fundedtradermarkets.com/prop-firm-static-drawdown: 200, text 36388
-bal40 https://coincodecap.com/best-prop-firms-with-static-drawdown: 200, text 19625
-bal40 https://propfirmmatch.com/prop-firm-rules: 200, text 50414
-bal40 https://propfirmmatch.com/prop-firm-rules?page=2: 200, text 53492
-bal40 https://www.mql5.com/en/blogs/post/772232: 200, text 7189
-bal40 https://myforexfirms.com/blogs/how-drawdown-rules-actually-work-across-top-prop-firms: 200, text 7273
-bal40 https://propfirmmap.com/blog/understanding-prop-firm-drawdown-rules-complete-guide-2026: 200, text 14202
-wrote prop7_render_bal40.json.gz: 17 pages
+ofp41 https://ofpfunding.com/: 200, text 76516
+ofp41 https://ofpfunding.com/instant-funding/: 200, text 6356
+ofp41 https://ofpfunding.com/pricing/: 200, text 77950
+ofp41 https://ofpfunding.com/faq/: 404, text 436
+ofp41 https://help.ofpfunding.com/: 404, text 418
+ofp41 https://ofpfunding.com/instant-plus/: 404, text 436
+ofp41 https://ofpfunding.com/rules/: 404, text 436
+wrote prop7_render_ofp41.json.gz: 7 pages
