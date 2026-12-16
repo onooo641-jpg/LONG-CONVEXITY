@@ -31,3 +31,18 @@ Selection: cell with the best 2016-20 median at the list fee, 'lock', 1x cost; 2
 PASS (per account, list fee, 'lock'): 2021-23 ≥ 0, 2024-26 ≥ $3,000/yr, ROI ≥ 49% (cash = median worst dip), 2x cost
 2024-26 > 0. A random-bracket pass is a structure finding: before money it needs the help-centre bot rule, a rule-based
 entry with the same bracket shape, and Jx's go-ahead (one account at a time; no copy trading).
+
+## Addendum A (2026-12-16, after the first run, before the re-run): the first run is VOID
+TFW's help centre (render `inst48`, official, read after the first run) corrects two inputs:
+1. **Price.** The store table's prices already include the live 40% code (2-Step 10K shows "$92 ... $55, 40% OFF" and
+   the table lists $55). Rapid PRO Way list (help article 12903576, 15 Oct 2026): 50K **$733**, 100K **$1,133**;
+   with the 40% code: **$439 / $679**. The first run's "$407 with code" was a double discount.
+2. **Rapid PRO Way risk rules** (Prohibited Trading Practices §9, 26 Oct 2026, accounts bought after 1 July 2026): max
+   risk per Trading Idea **1% of initial balance** (stop-loss within 1 minute), **max floating loss 1%** at any moment;
+   1st violation soft breach (split cut to 40% and/or profit removed), 2nd hard breach.
+Also confirmed: EAs allowed if own and pre-approved on funded/instant (source or compiled file submitted); identical
+trades across accounts = copy trading (banned); indices commission $0; VPS allowed for stability; Malaysia not
+restricted; 3 paid payouts on an instant account refund its fee (not modelled; favourable).
+Re-run (same simulator plus): risk ∈ {0.5, 0.75, 0.9}% (1% cap with a margin); **a trade whose MAE ≥ 1% of size =
+account lost** (judged; context: ignored); N3 dropped (overnight holds breach the 1% floating cap). Fees judged at
+list ($733 / $1,133); current-code price ($439 / $679) reported. Selection, windows and PASS bar as before.

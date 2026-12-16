@@ -17,15 +17,15 @@ import scripts.cfdnew_indep_20261216 as G
 C = G.C
 FX = 0.015
 WIN = G.WIN
-SIZES = {50_000: (439.0, 263.4), 100_000: (679.0, 407.4)}   # size -> (list fee, fee with the live 40% code)
+SIZES = {50_000: (733.0, 439.0), 100_000: (1133.0, 679.0)}   # size -> (list fee, fee with the live 40% code)
 LEV = 10          # indices 1:10 on Rapid Pro Way (TFW instant-sizes page)
 SEEDS = range(1, 21)
 SK = ((15, 1), (15, 2), (15, 4), (30, 1), (30, 2), (30, 4), (60, 1), (60, 2), (60, 4))
-RISKS = (.005, .01, .015, .02)
+RISKS = (.005, .0075, .009)
 LS = (0.5, 1, 2, 3, 5)
 
 
-def sim(t, size, fee, lo, hi, after="lock", order="pessimistic", cost_mult=1.0):
+def sim(t, size, fee, lo, hi, after="lock", order="pessimistic", cost_mult=1.0, float1=True):
     """t: trades (entry_ts, exit_ts, mae_usd, mfe_usd, net_pnl, gross_pnl). Returns ($/yr after FX, worst dip, buys, pays).
     Rapid PRO Way: 3% daily (from the higher of balance/equity at 00:00; one trade per day -> balance), Smart Drawdown 6%
     trailing the equity peak until 3% below start, then locked; reward on demand when >= 5 qualifying days (closed day
@@ -58,7 +58,7 @@ def sim(t, size, fee, lo, hi, after="lock", order="pessimistic", cost_mult=1.0):
             f = floor()
         else:
             f = f0
-        if bal - mae[i] <= f or mae[i] >= dd:
+        if bal - mae[i] <= f or mae[i] >= dd or (float1 and mae[i] >= .01 * size):
             ev.append((ex[i], -fee))
             buys += 1
             bal = peak = 0.0
@@ -112,6 +112,8 @@ def job(args):
             for cm in (1.0, 2.0):
                 out[(fee_i, after, cm)] = {w: sim(t, size, fee, lo, hi, after, "pessimistic", cm)
                                           for w, (lo, hi) in WIN.items()}
+        out[(fee_i, "nofloat", 1.0)] = {w: sim(t, size, fee, lo, hi, "lock", "pessimistic", 1.0, False)
+                                       for w, (lo, hi) in WIN.items()}
     return args, out
 
 
@@ -122,12 +124,13 @@ def init_worker():
 
 def main() -> int:
     jobs = [("R", sz, S, k, rk, s) for sz in SIZES for (S, k) in SK for rk in RISKS for s in SEEDS]
-    jobs += [("N3", sz, 0, 0, L, 0) for sz in SIZES for L in LS]
     with mp.Pool(initializer=init_worker) as pool:
         res = dict(pool.map(job, jobs, chunksize=8))
     print("TFWPRICE: The Funded Way Instant Rapid PRO Way, own rules, one account at a time (independent simulator).")
-    print("$/yr after fees, 80% split, FX 1.5%; cell chosen on 2016-20 at the list fee, 'lock' reading, 1x cost.\n")
-    for kind in ("R", "N3"):
+    print("$/yr after fees, 80% split, FX 1.5%; cell chosen on 2016-20 at the list fee, 'lock' reading, 1x cost.")
+    print("Addendum A: list fees $733/$1,133, current code $439/$679; a trade with MAE >= 1% of size loses the account "
+          "('nofloat' rows ignore that rule).\n")
+    for kind in ("R",):
         for sz in SIZES:
             cells = sorted({(a, b, x) for (k_, s_, a, b, x, _) in res if k_ == kind and s_ == sz})
 
@@ -140,7 +143,7 @@ def main() -> int:
             print(f"{'random brackets (median of 20 seeds)' if kind == 'R' else 'N3 turn of month'}  {sz // 1000}K  {lab}")
             print(f"  {'fee':>6} {'after reward':>12} {'cost':>4} {'16-20':>8} {'21-23':>8} {'24-26':>8} {'cash':>7} "
                   f"{'ROI':>5} {'buys/yr':>7} {'pays/yr':>7}")
-            for (fi, after, cm) in it.product((0, 1), ("lock", "reset"), (1.0, 2.0)):
+            for (fi, after, cm) in list(it.product((0, 1), ("lock", "reset"), (1.0, 2.0))) + [(0, "nofloat", 1.0), (1, "nofloat", 1.0)]:
                 key = (fi, after, cm)
                 y = [med(best, key, w, 0) for w in WIN]
                 cash = med(best, key, "24-26", 1)

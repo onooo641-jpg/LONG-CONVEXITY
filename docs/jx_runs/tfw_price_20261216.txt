@@ -1,0 +1,47 @@
+TFWPRICE: The Funded Way Instant Rapid PRO Way, own rules, one account at a time (independent simulator).
+$/yr after fees, 80% split, FX 1.5%; cell chosen on 2016-20 at the list fee, 'lock' reading, 1x cost.
+
+random brackets (median of 20 seeds)  50K  S=15 k=2 risk 2.0%
+     fee after reward cost    16-20    21-23    24-26    cash   ROI buys/yr pays/yr
+     439         lock    1x    9,857    9,219    1,506   3,732   40%     9.4     2.5
+     439         lock    2x      767    3,611   -1,551   6,881  -23%    11.3     1.8
+     439        reset    1x   10,217    9,409    1,506   3,512   43%     8.8     2.5
+     439        reset    2x    1,243    3,885   -1,319   6,881  -19%    11.0     1.8
+     263         lock    1x   14,543   12,392    3,129   2,239  140%     9.4     2.5
+     263         lock    2x    6,631    7,418      462   3,188   14%    11.3     1.8
+     263        reset    1x   14,798   12,583    3,128   2,107  148%     8.8     2.5
+     263        reset    2x    6,897    7,491      752   3,188   24%    11.0     1.8
+
+random brackets (median of 20 seeds)  100K  S=30 k=1 risk 2.0%
+     fee after reward cost    16-20    21-23    24-26    cash   ROI buys/yr pays/yr
+     679         lock    1x   14,692   24,580   16,211   5,432  298%    15.0     6.5
+     679         lock    2x    6,289   16,203    9,445   6,790  139%    16.8     5.1
+     679        reset    1x   15,449   26,577   17,491   5,432  322%    14.0     6.5
+     679        reset    2x    6,548   16,283    8,939   6,790  132%    15.2     5.0
+     407         lock    1x   19,670   31,675   20,165   3,259  619%    15.0     6.5
+     407         lock    2x   11,833   23,476   13,900   4,074  341%    16.8     5.1
+     407        reset    1x   19,620   32,692   21,041   3,259  646%    14.0     6.5
+     407        reset    2x   11,675   23,333   12,963   4,074  318%    15.2     5.0
+
+N3 turn of month  50K  L=0.5
+     fee after reward cost    16-20    21-23    24-26    cash   ROI buys/yr pays/yr
+     439         lock    1x      593     -439     -311     878  -35%     0.7     0.0
+     439         lock    2x      135     -439     -311     878  -35%     0.7     0.0
+     439        reset    1x      593     -439     -311     878  -35%     0.7     0.0
+     439        reset    2x      135     -439     -311     878  -35%     0.7     0.0
+     263         lock    1x      696     -264     -186     527  -35%     0.7     0.0
+     263         lock    2x      239     -264     -186     527  -35%     0.7     0.0
+     263        reset    1x      696     -264     -186     527  -35%     0.7     0.0
+     263        reset    2x      239     -264     -186     527  -35%     0.7     0.0
+
+N3 turn of month  100K  L=0.5
+     fee after reward cost    16-20    21-23    24-26    cash   ROI buys/yr pays/yr
+     679         lock    1x    1,174     -679     -481   1,358  -35%     0.7     0.0
+     679         lock    2x      387     -679     -481   1,358  -35%     0.7     0.0
+     679        reset    1x    1,174     -679     -481   1,358  -35%     0.7     0.0
+     679        reset    2x      387     -679     -481   1,358  -35%     0.7     0.0
+     407         lock    1x    1,335     -408     -288     815  -35%     0.7     0.0
+     407         lock    2x      547     -408     -288     815  -35%     0.7     0.0
+     407        reset    1x    1,335     -408     -288     815  -35%     0.7     0.0
+     407        reset    2x      547     -408     -288     815  -35%     0.7     0.0
+
