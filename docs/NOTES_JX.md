@@ -2364,3 +2364,15 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   (66% one-star, complaints about a payout-pool model). The NTSL port is shelved (no other priced firm uses BlackArrow).
   Lesson, applied from now on: before pricing any firm, search news for closure/payout suspension and check the site's
   latest dated content (changelog, blog, newsletter), not just that the pages load.
+- **2026-12-16 LUCIDMAXX check (Jx asked whether Lucid's "live overhaul / LucidMaxx" changes our figures): no change.**
+  Read Lucid's own help articles (`data/public/prop7_render_lucart33.json.gz`; sitemap in `..._lucmaxx32.json.gz`).
+  (1) The overhaul was announced in March 2026 and revised on 4-5 Oct 2026. It is already in the model: the live
+  account starts at $0 with a $2,000 end-of-day drawdown that locks at $100 after +$2,000, and the 20/30/40-micro
+  ladder (`lucid_live_843.LIVE`). The repeatable live bonus ($2,000 per $4,000 of live profit and 20 trading days) was
+  tested in #879 and never pays in the backtest, because live accounts last at most 14 trading days. Cash-out at the
+  move to live was tested in CASHOUT on 11 Dec (going live is better). (2) The "New Live Structure" page edited on 15
+  Dec changed one word ("constitute as" -> "constitute"; radar run 49659218214). (3) LucidMaxx is invite-only (Lucid's
+  risk team picks traders by record), so it cannot be planned; it is upside if Jx is invited later. (4) LucidFlex 50K
+  pages (last edited Jul-Oct 2026) match the model field by field: $3,000 target, $2,000 EOD drawdown locking at
+  $50,100, 40% eval consistency, funded 20/30/40 micro ladder, 5 days of $150, 50% up to $2,000, $500 minimum, 5 payouts
+  then live, 90/10 split.
