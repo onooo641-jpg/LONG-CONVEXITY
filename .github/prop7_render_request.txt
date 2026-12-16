@@ -1,4 +1,4 @@
-# PROPSEARCH10 pass 21: Humble FAQ answers, Humble plans/legal, PropShop futures FAQ answers
-firm:humble21 wait:dom
-firm:humble21p wait:dom
-firm:pst21 wait:dom
+# PROPSEARCH10 pass 22: Humble FAQ bundle, PropShop client terms, PropShop 50K plan cards
+firm:hum22 wait:dom
+firm:pst22 wait:dom
+firm:pst22p wait:dom
