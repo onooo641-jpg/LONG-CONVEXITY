@@ -90,3 +90,14 @@ OFP-R (5% overall, 3% daily, 1% Rule), OFP-CLASSIC (T&C: 10% overall, 5% daily, 
 OFP-PLUS (6% overall, 3% daily, no risk limit, no consistency). Fees $300-$2,000 as before; verdict at the real price
 once read (Plus/Classic from `ofp42p/c`). Lite is not modelled (one-shot 5% target in 28 days; rules for what happens
 after a Lite reward are not on the pages read). Everything else unchanged.
+
+## Addendum C (2026-12-16, before running): OFP "Classic" as sold on ofpfunding.com today
+Render `ofp42p_ofp42c` (homepage price table after clicking Classic, $100,000, 80%): **$335**; profit split 80%,
+"minimum withdrawal 5%", leverage 1:100*, daily 3%, overall 6%, **1% Rule: no**, no profit target, no min/max days,
+news allowed, **bi-weekly payouts, consistency 20%**. (This differs from the T&C's Schedule A "Classic"; the live table
+is used. The Plus click did not register; Plus stays unpriced.)
+Model: 100K, $335, 6% static floor (from start/after reward), 3% daily, consistency 20% (best day ≤ 20% of profit since
+the last payout), payouts on 14-day reviews (`payout_review_days=14`), 80% split, index 1:20.
+"Minimum withdrawal 5%" read two ways: (a) a payout needs ≥ 5% of size in profit ($5,000) — **judged**; (b) no minimum —
+context. Strategies and selection as Addendum A/B (random brackets = structure test; N1/N2/N3; risk/L chosen on 2016-20;
+2021-23 and 2024-26 read once; same PASS bar).
