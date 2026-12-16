@@ -14,3 +14,12 @@ withdrawal {0, 1%, 5%} of size.
 at which the 10-seed median passes: 2021-23 ≥ 0, 2024-26 ≥ $3,000/yr, ROI ≥ 49% (cash = median worst dip).
 This is a map, not a pass: a firm matching a paying shape still needs the rules gate, bot policy, Malaysia access and
 its payout record, then its own pricing.
+
+## Result (`docs/jx_runs/instmap_20261216.txt`)
+All 540 static-floor shapes have a passing fee for a zero-edge strategy (map, not a pass). Median highest passing fee
+per 100K: floor 4% $1,200, 5% $1,250, 6% $1,300, 8% $1,800, 10% $2,100; consistency none $2,050 vs 20% $1,100; review
+7/14 days $1,600 vs 30 days $1,200; the daily limit and minimum withdrawal barely matter at ≤ 2% risk. Firms found that
+match a paying shape and allow own bots: The Funded Way (priced in `docs/PREREG_TFWPRICE_20261216.md`), Audacity FTP
+(10% static, own EAs only, but "uncritical directional trading" banned and 35% consistency per PropFirmMatch), Sway
+Funded (8%, 20% consistency, intraday trailing unless the free fixed add-on; 1 PFM warning), Blue Guardian (rules
+conflict between sources; official pages 404). OFP is the other paying firm (decision with Jx).

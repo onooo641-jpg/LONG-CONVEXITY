@@ -46,3 +46,14 @@ restricted; 3 paid payouts on an instant account refund its fee (not modelled; f
 Re-run (same simulator plus): risk ∈ {0.5, 0.75, 0.9}% (1% cap with a margin); **a trade whose MAE ≥ 1% of size =
 account lost** (MAE plus the trade's cost, i.e. floating loss incl. spread; judged; context: ignored); N3 dropped (overnight holds breach the 1% floating cap). Fees judged at
 list ($733 / $1,133); current-code price ($439 / $679) reported. Selection, windows and PASS bar as before.
+
+## Result (re-run under Addendum A) — `docs/jx_runs/tfw_price_20261216.txt` (void first run: `tfw_price_20261216_void.txt`)
+Random brackets (structure test), median of 20 seeds, judged reading ('lock', 1% floating rule, list fee):
+- **100K at $1,133 (list): S=60 k=4 risk 0.9%: 2016-20 $1,222, 2021-23 $9,462, 2024-26 $8,209/yr, cash $8,428, ROI 97%,
+  2x cost $6,497 → PASS (structure).** At the live code price $679: $3,100 / $13,191 / $12,779, cash $4,753, ROI 269%.
+  ~11 accounts bought and ~5 rewards per year.
+- 50K at $733 (list): 2024-26 $285/yr → fail; at $439: $4,042/yr, ROI 92%.
+The 1% floating rule never bound at these settings ('nofloat' rows identical). Not modelled: fee refund after 3 paid
+rewards (favourable), spreads beyond 1.5 pts (2x row covers 3 pts). Before money: Jx's go-ahead, a rule-based entry
+with the same bracket (60-pt stop, 4:1 target, flat by 15:55, ≤ 0.9% risk), EA pre-approval by TFW, one account at a
+time (identical trades on several accounts = copy trading).
