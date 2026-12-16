@@ -74,8 +74,8 @@ def base(rows):
         if not np.isnan(xp):
             mae = min(mae, abs(e - xp)) if (xp - e) * d < 0 else mae
         nights = int((pd.Timestamp(td[xi]) - pd.Timestamp(td[ei])).days)
-        out.append((ts[ei], ts[xi], e, (x - e) * d, max(0.0, mae), max(0.0, mfe), nights))
-    return pd.DataFrame(out, columns=["entry_ts", "exit_ts", "entry_price", "pts", "mae_pts", "mfe_pts", "nights"])
+        out.append((ts[ei], ts[xi], e, (x - e) * d, max(0.0, mae), max(0.0, mfe), nights, pd.Timestamp(td[xi]).date()))
+    return pd.DataFrame(out, columns=["entry_ts", "exit_ts", "entry_price", "pts", "mae_pts", "mfe_pts", "nights", "trading_date"])
 
 
 def book(b, units_fn, size, lev, pts_cost=COST, swap=SWAP):
@@ -88,7 +88,7 @@ def book(b, units_fn, size, lev, pts_cost=COST, swap=SWAP):
     net = gross - c * 2.0 * pts_cost - swap * notional * b.nights.to_numpy()
     return pd.DataFrame({"entry_ts": b.entry_ts, "exit_ts": b.exit_ts, "entry_price": b.entry_price, "contracts": c,
                          "gross_pnl": gross, "net_pnl": net, "mae_usd": c * 2.0 * b.mae_pts.to_numpy(),
-                         "mfe_usd": c * 2.0 * b.mfe_pts.to_numpy()}).sort_values("exit_ts").reset_index(drop=True)
+                         "mfe_usd": c * 2.0 * b.mfe_pts.to_numpy(), "trading_date": b.trading_date}).sort_values("exit_ts").reset_index(drop=True)
 
 
 # ---------------- Stage 1: random brackets ----------------
