@@ -1,2 +1,2 @@
-# CRYPTOSTOCK: official pages of perp/crypto/stock prop candidates
-firm:cryoff36 wait:dom
+# CRYPTOSTOCK: Vanta, MFP terms, Velotrade countries/instruments, Propr API docs
+firm:cryoff37 wait:dom
