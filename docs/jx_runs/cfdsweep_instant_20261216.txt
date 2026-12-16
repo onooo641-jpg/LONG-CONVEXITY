@@ -1,0 +1,17 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+CRYPTOSTOCK Stage 1: one account per firm (copy bans), worse of on-time/late, leverage-capped, 1.5 pts cost,
+FX 1.5%; risk chosen by 2021-23 ROI; 2024-26 read once. $/yr per account.
+
+firm                                                strat  lev   risk    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+Blue Guardian Instant 100K [price $1,000 assumed]   W       20  3.00%   23,147    8,944   5,000  179%    5,323    ok  PASS
+Blue Guardian Instant 100K [price $1,000 assumed]   Z       50  2.00%   14,584   22,129   6,000  369%   10,637    ok  info
+Blue Guardian Instant 100K [price $2,000 assumed]   W       20  3.00%   19,532    5,806  10,000   58%     -259    ok  fail
+Blue Guardian Instant 100K [price $2,000 assumed]   Z       50  2.00%    8,013   17,597  12,952  136%    5,408    ok  info
+IFUNDS Instant 100K ($2,200, 50% split)             W       50  3.00%    5,371   -3,329  25,344  -13%  -16,593    no  fail
+IFUNDS Instant 100K ($2,200, 50% split)             Z       20  3.00%    3,146   14,249  24,268   59%    7,690    ok  info
+OFP Instant 100K ($1,499, monthly)                  W       50  2.00%   13,206    3,512  11,738   30%   -6,352    no  fail
+OFP Instant 100K ($1,499, monthly)                  Z       20  2.50%   11,102   27,483  10,402  264%   19,350    ok  info
+Evercrest Static Instant 100K ($1,699, 14d)         W       50  2.50%   12,484    1,293  20,701    6%  -14,859    no  fail
+Evercrest Static Instant 100K ($1,699, 14d)         Z       50         no risk step with 2021-23 >= 0  -> info
+PropXP Instant 100K [price $1,000 assumed, 14d]     W       50  2.50%   24,028   11,739   9,000  130%      128    ok  PASS
+PropXP Instant 100K [price $1,000 assumed, 14d]     Z       50  2.00%   14,514   21,978  11,000  200%   12,163    ok  info

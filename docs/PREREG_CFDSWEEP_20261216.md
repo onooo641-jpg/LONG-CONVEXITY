@@ -99,3 +99,17 @@ Each Stage-0 survivor is priced with the same books and engine, on its **own** p
 Leverage 1:20 and 1:50 (worse judged); W verdict, one account (CFD firms usually ban identical trades across own
 accounts as copy trading; the 5-account figure is ×5 only if the firm allows it). Same PASS bar as Addendum A.
 Minimum-profitable-day rules (0.5% days) are not modelled (favourable).
+
+## Addendum B result (`docs/jx_runs/cfdsweep_instant_20261216.txt`): W passes only at an assumed price
+- Blue Guardian Instant 100K at **assumed $1,000**: W PASS (1:20 worse case, 3%): 2021-23 $23,147, **2024-26 $8,944/yr
+  per account**, cash $5,000, ROI 179%, 2× cost +$5,323. At $2,000: fail (2× cost −$259). Price decides it.
+- PropXP Instant 100K at **assumed $1,000**: W PASS on a knife edge (2× cost +$128).
+- IFUNDS ($2,200, 50% split), OFP ($1,499, monthly), Evercrest ($1,699, 14 d): W fail.
+- Context, Z (not judged): OFP 2024-26 $27,483/yr per account (cash $10,402, 264%, 2× cost +$19,350); Blue Guardian
+  $22,129 ($1,000) / $17,597 ($2,000); PropXP $21,978; IFUNDS $14,249; Evercrest none.
+
+## Addendum C (2026-12-16, before running): Z out-of-sample on 2016-2020 for these products
+Z's figures above were context, so they are not a pass. A clean check on data not used by any step here:
+for each product, Z at the risk step chosen above (by 2021-23 ROI, worse leverage), run **2016-01..2020-12** once.
+Z survives a product only if 2016-20 $/yr > 0 **and** 2016-20 at 2× cost > 0. Survivors then need the firm's own pages
+(Malaysia, EAs on US100, leverage, real price, per-trade risk caps such as OFP's "1% rule", copy rules) and the rules gate.
