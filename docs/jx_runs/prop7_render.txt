@@ -1,25 +1,21 @@
-cryoff37 https://vantatrading.io/: 200, text 14428
-cryoff37 https://vantatrading.io/rules: 200, text 15159
-cryoff37 https://vantatrading.io/faq: 200, text 4988
-cryoff37 https://vantatrading.io/terms: 404, text 168
-cryoff37 https://vantatrading.io/pricing: 200, text 5484
-cryoff37 https://docs.vantatrading.io/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://docs.vantatrading.io/
-Call log:
-  - navigating to "https://docs.vantatrading.io/", waiting until "domcontentloaded"
-, text 0
-cryoff37 https://myfundedperpetuals.com/terms: 200, text 37486
-cryoff37 https://myfundedperpetuals.com/terms-of-use: 404, text 545
-cryoff37 https://myfundedperpetuals.com/challenges: 404, text 545
-cryoff37 https://myfundedperpetuals.com/markets: 200, text 5996
-cryoff37 https://velotrade.com/restricted-countries: 404, text 9714
-cryoff37 https://velotrade.com/instruments: 200, text 41375
-cryoff37 https://velotrade.com/payouts: 200, text 20630
-cryoff37 https://www.propr.xyz/developers: 200, text 3526
-cryoff37 https://docs.propr.xyz/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://docs.propr.xyz/
-Call log:
-  - navigating to "https://docs.propr.xyz/", waiting until "domcontentloaded"
-, text 0
-cryoff37 https://e8markets.com/perpetuals: 404, text 4933
-cryoff37 https://help.e8markets.com/en/: 200, text 966
-cryoff37 https://www.hyrotrader.com/faq/rules/: 200, text 5278
-wrote prop7_render_cryoff37.json.gz: 18 pages
+inst38 https://propfirmstats.com/instant-funding: 200, text 14428
+inst38 https://fundedtrading.com/best-instant-funding-prop-firms/: 200, text 40586
+inst38 https://track360.io/blog/best-instant-funding-prop-firms-2026-no-challenge-comparison: 200, text 17417
+inst38 https://www.holoforex.com/blogs/best-instant-funding-prop-firms: 200, text 43766
+inst38 https://www.luxalgo.com/blog/instant-funding-prop-firms-2025/: 200, text 31263
+inst38 https://citytradersimperium.com/instant-funding/: 200, text 14614
+inst38 https://citytradersimperium.com/faq/: 200, text 51
+inst38 https://citytradersimperium.com/terms-and-conditions/: 200, text 51
+inst38 https://fundyourfx.com/: 200, text 8163
+inst38 https://fundyourfx.com/faq/: 200, text 807
+inst38 https://sureleveragefunding.com/: 200, text 5557
+inst38 https://sureleveragefunding.com/faq/: 200, text 4583
+inst38 https://www.blueguardian.com/: 200, text 12724
+inst38 https://www.blueguardian.com/instant-funding: 404, text 3489
+inst38 https://fxify.com/instant-funding/: 200, text 5683
+inst38 https://fxify.com/faq/: 200, text 3467
+inst38 https://instantfunding.com/: 200, text 7957
+inst38 https://instantfunding.com/faq/: 200, text 3676
+inst38 https://vantatrading.io/pricing: 200, text 5484
+inst38 https://vantatrading.io/faq: 200, text 4988
+wrote prop7_render_inst38.json.gz: 20 pages
