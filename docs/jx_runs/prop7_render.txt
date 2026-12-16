@@ -1,16 +1,15 @@
-lucart33 https://support.lucidtrading.com/en/articles/16558826-new-live-structure: 200, text 6507
-lucart33 https://support.lucidtrading.com/en/articles/15245873-live-scaling-plan: 200, text 3088
-lucart33 https://support.lucidtrading.com/en/articles/13425130-legacy-live-structure: 200, text 5454
-lucart33 https://support.lucidtrading.com/en/articles/13424914-lucidflex-live-legacy: 200, text 3962
-lucart33 https://support.lucidtrading.com/en/articles/17327076-new-lucidmaxx-program: 200, text 5719
-lucart33 https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account: 200, text 1614
-lucart33 https://support.lucidtrading.com/en/articles/12945795-lucidflex-funded-account: 200, text 1430
-lucart33 https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts: 200, text 3150
-lucart33 https://support.lucidtrading.com/en/articles/12945805-lucidflex-consistency-percentage: 200, text 2760
-lucart33 https://support.lucidtrading.com/en/articles/12945808-lucidflex-scaling-plan: 200, text 3334
-lucart33 https://support.lucidtrading.com/en/articles/12945815-lucidflex-drawdown: 200, text 1462
-lucart33 https://support.lucidtrading.com/en/articles/16226050-lucidflex-customization: 200, text 3654
-lucart33 https://support.lucidtrading.com/en/articles/11404617-maximum-number-of-accounts: 200, text 1491
-lucart33 https://support.lucidtrading.com/en/articles/11404728-other-trading-activities: 200, text 2723
-lucart33 https://support.lucidtrading.com/en/articles/11404620-simulated-account-fees: 200, text 1129
-wrote prop7_render_lucart33.json.gz: 15 pages
+dir34 https://fundedprogramfinder.com/futures-prop-firms-list/: 200, text 8009
+dir34 https://fundedprogramfinder.com/price-lists/: 200, text 25618
+dir34 https://fundedprogramfinder.com/prop-firms/: 200, text 8539
+dir34 https://propfirmprice.com/: 200, text 23769
+dir34 https://bestprops.com/compare/futures/: 200, text 38282
+dir34 https://bestprops.com/best-futures-prop-firms/: 200, text 98731
+dir34 https://bestprops.com/cheapest-futures-prop-firms/: 200, text 111164
+dir34 https://bestprops.com/prop-firms/: 200, text 9901
+dir34 https://spicyfutures.com/compare/: 200, text 21744
+dir34 https://spicyfutures.com/prop-firm-reviews/: 200, text 5517
+dir34 https://www.financemagnates.com/tag/prop-firms/: 200, text 10514
+dir34 https://www.financemagnates.com/forex/: 200, text 10447
+dir34 https://tradeinformer.com/broker-news: 200, text 7614
+dir34 https://www.eltraderfinanciado.com/en/news: 200, text 9401
+wrote prop7_render_dir34.json.gz: 14 pages
