@@ -1,2 +1,2 @@
-# CRYPTOSTOCK prop search: crypto/perp + stock prop directories (Jx 2026-12-16)
-firm:cry35 wait:dom
+# CRYPTOSTOCK: official pages of perp/crypto/stock prop candidates
+firm:cryoff36 wait:dom
