@@ -338,9 +338,14 @@ FIRMS = {
                  "https://fundedherofutures.com/terms-and-conditions/", "https://fundedhero.com/", "https://fundedhero.com/faq/",
                  "https://dashboard.fundedherofutures.com/register", "https://dashboard.fundedherofutures.com/sign-up"],
                 ("fundedhero.com", "fundedherofutures.com")),
+    "plat14": (["https://www.projectx.com/", "https://www.projectx.com/firms", "https://www.projectx.com/partners",
+                "https://www.quantower.com/prop-firms", "https://www.quantower.com/prop-trading",
+                "https://www.rithmic.com/prop-firms", "https://ninjatrader.com/prop-firms/", "https://ninjatrader.com/partners/prop-firms/",
+                "https://volumetricatrading.com/prop-firms", "https://www.tickblaze.com/prop-firms", "https://dxfutures.com/prop-firms",
+                "https://www.wealthcharts.com/prop-firms", "https://prop.tradovate.com/find-a-prop-firm"], ()),
     "nfli2": (["https://flicapital.com/", "https://flicapital.com/tickblaze.html", "https://flicapital.com/terms.html", "https://dashboard.flicapital.com/challenges", "https://dashboard.flicapital.com/en/challenges/purchase?planid=124&category=35"], ()),
 }
-RAW_ALWAYS = {"ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}

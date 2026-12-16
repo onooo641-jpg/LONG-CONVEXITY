@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 13: TradePath futures plans at 50K (visible size click)
-firm:ntpath2 wait:dom
+# PROPSEARCH10 pass 14: platform partner-firm lists (ProjectX, Quantower, Rithmic, NinjaTrader, Volumetrica, Tickblaze, DXFutures, WealthCharts, Tradovate)
+firm:plat14 wait:dom
