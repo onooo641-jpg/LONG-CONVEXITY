@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 24: full-firm finders (PropTraderz radar, 1PAlgos finder, ThePropFirmGuide futures-all-firms)
-firm:dir24 wait:dom
+# PROPSEARCH10 pass 25: third-party profiles of new futures firms from the PropTraderz table (find official domains + rules)
+firm:ptz25 wait:dom
