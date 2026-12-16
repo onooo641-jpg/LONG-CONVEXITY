@@ -1,0 +1,84 @@
+CFDNEW OFP: own rules, 100K, one account, 80% split, payouts on 28-day reviews (Addendum B) or every 28 days (A), index 1:20.
+1% Rule = breach when a trade's floating loss reaches 1% of size. Risk/L chosen on 2016-20 per fee.
+
+RANDOM BRACKETS (zero edge; median of 20 seeds):
+
+OFP-R (1% Rule, 5% overall, 3% daily)
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   300        S=15 k=4 0.75%   11,233   19,487   16,892   2,100  804%   10,425    ok  PASS
+   600        S=15 k=4 0.75%    9,313   16,234   13,057   4,575  285%    6,390    ok  PASS
+ 1,000        S=15 k=4 0.75%    6,753   12,178    8,456   9,050   93%    1,074    ok  PASS
+ 1,500        S=60 k=4 0.75%    2,096    8,780    7,985   7,500  106%    5,566    ok  PASS
+ 2,000        S=60 k=4 0.75%    1,007    6,808    5,632  10,068   56%    2,864    ok  PASS
+
+OFP-CLASSIC (1% Rule, 10% overall, 5% daily, 25% cons)
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   300        S=60 k=4 0.75%    1,732    4,316    5,749     900  639%    4,541    ok  PASS
+   600        S=60 k=4 0.75%    1,407    3,971    5,226   1,800  290%    4,122    ok  PASS
+ 1,000        S=60 k=4 0.75%      974    3,569    4,529   3,000  151%    3,565    ok  PASS
+ 1,500        S=60 k=4 0.75%      433    3,158    3,561   4,500   79%    2,830    ok  PASS
+ 2,000        S=30 k=4 0.50%       82      902    2,255   9,000   25%     -351    no  fail
+
+OFP-PLUS (no risk limit, 6% overall, 3% daily)
+   fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+   300        S=15 k=4 2.00%   39,081   62,711   32,824   4,350  755%   25,597    ok  PASS
+   600        S=15 k=4 2.00%   34,250   55,466   27,911   9,830  284%   18,904    ok  PASS
+ 1,000        S=60 k=2 2.00%   12,616   33,908   34,104   7,500  455%   29,947    ok  PASS
+ 1,500        S=60 k=4 2.00%   11,474   32,401   33,686  13,500  250%   27,769    ok  PASS
+ 2,000        S=60 k=4 2.00%    8,619   26,767   27,149  18,926  143%   20,535    ok  PASS
+
+N1/N2/N3 (swap 7%/yr; own-capital edge required: only N3 has one):
+
+OFP-R (1% Rule, 5% overall, 3% daily)
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       300   no L with 2016-20 >= 0  KILL
+N1       600   no L with 2016-20 >= 0  KILL
+N1     1,000   no L with 2016-20 >= 0  KILL
+N1     1,500   no L with 2016-20 >= 0  KILL
+N1     2,000   no L with 2016-20 >= 0  KILL
+N2       300                   L=1      461      106      411   4,920    8%      120    no  fail
+N2       600   no L with 2016-20 >= 0  KILL
+N2     1,000   no L with 2016-20 >= 0  KILL
+N2     1,500   no L with 2016-20 >= 0  KILL
+N2     2,000   no L with 2016-20 >= 0  KILL
+N3       300                 L=0.5      873      130    1,023   2,147   48%    1,010    no  fail
+N3       600                   L=2      987   -6,404   -3,748  19,200  -20%   -3,760    no  fail
+N3     1,000   no L with 2016-20 >= 0  KILL
+N3     1,500   no L with 2016-20 >= 0  KILL
+N3     2,000   no L with 2016-20 >= 0  KILL
+
+OFP-CLASSIC (1% Rule, 10% overall, 5% daily, 25% cons)
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       300   no L with 2016-20 >= 0  KILL
+N1       600   no L with 2016-20 >= 0  KILL
+N1     1,000   no L with 2016-20 >= 0  KILL
+N1     1,500   no L with 2016-20 >= 0  KILL
+N1     2,000   no L with 2016-20 >= 0  KILL
+N2       300   no L with 2016-20 >= 0  KILL
+N2       600   no L with 2016-20 >= 0  KILL
+N2     1,000   no L with 2016-20 >= 0  KILL
+N2     1,500   no L with 2016-20 >= 0  KILL
+N2     2,000   no L with 2016-20 >= 0  KILL
+N3       300   no L with 2016-20 >= 0  KILL
+N3       600   no L with 2016-20 >= 0  KILL
+N3     1,000   no L with 2016-20 >= 0  KILL
+N3     1,500   no L with 2016-20 >= 0  KILL
+N3     2,000   no L with 2016-20 >= 0  KILL
+
+OFP-PLUS (no risk limit, 6% overall, 3% daily)
+strat    fee                  cell    16-20    21-23    24-26    cash   ROI  2x cost  nbrs  verdict
+N1       300                   L=3    4,581    8,525    9,849   5,100  193%    8,647    ok  fail
+N1       600                   L=3    1,627    6,750    7,758  12,497   62%    6,137    ok  fail
+N1     1,000   no L with 2016-20 >= 0  KILL
+N1     1,500   no L with 2016-20 >= 0  KILL
+N1     2,000   no L with 2016-20 >= 0  KILL
+N2       300                   L=3    6,144    5,410    8,776   2,693  326%    7,786    ok  fail
+N2       600                   L=3    4,254    4,720    7,103   5,722  124%    5,799    ok  fail
+N2     1,000                   L=3    1,733    3,800    4,872  10,887   45%    3,149    ok  fail
+N2     1,500   no L with 2016-20 >= 0  KILL
+N2     2,000   no L with 2016-20 >= 0  KILL
+N3       300                   L=3   16,362   15,524   19,209   1,500 1281%   19,106    ok  PASS
+N3       600                   L=3   15,181   14,045   17,850   3,000  595%   17,747    ok  PASS
+N3     1,000                   L=3   13,605   12,074   16,037   5,556  289%   15,934    ok  PASS
+N3     1,500                   L=2    8,067    3,966    8,519   6,000  142%    8,447    ok  PASS
+N3     2,000                   L=2    6,689    1,995    7,124   8,560   83%    7,052    ok  PASS
