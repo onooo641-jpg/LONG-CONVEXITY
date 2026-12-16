@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 12: Prop Account LLC futures plans (TradePath) 50K terms
+# PROPSEARCH10 pass 13: TradePath futures plans at 50K (visible size click)
 firm:ntpath2 wait:dom

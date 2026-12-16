@@ -329,7 +329,7 @@ FIRMS = {
     "ndojo": (["https://dojotraders.com/", "https://dojotraders.com/rules/", "https://dojotraders.com/faq/", "https://dojotraders.com/terms/", "https://dojotraders.com/futures/"], ("dojotraders.com",)),
     "nkingdom": (["https://kingdomwealthfunding.com/", "https://kingdomwealthfunding.com/rules/", "https://kingdomwealthfunding.com/faq/", "https://kingdomwealthfunding.com/terms/"], ("kingdomwealthfunding.com",)),
     "nnetrico": (["https://netrico.us/", "https://netrico.us/rules", "https://netrico.us/faq", "https://netrico.us/terms"], ("netrico.us",)),
-    "ntpath2": (["https://tradepathfunding.com/trading-objectives/", "https://tradepathfunding.com/how-it-works/", "https://tradepathfunding.com/plans/", "https://tradepathfunding.com/faqs/"], ("tradepathfunding.com",)),
+    "ntpath2": (["https://tradepathfunding.com/plans/"], ("tradepathfunding.com",)),
     "gemrep": (["https://share.gemini.google/k4RFdgFvopYX"], ()),   # friend's Gemini report (TSNOACT reconcile)
     "nfhero3": (["https://fundedherofutures.com/rules/who-can-trade-at-fundedhero-futures/",
                  "https://fundedherofutures.com/rules/account-ownership-trading-integrity/",
@@ -345,7 +345,7 @@ RAW_ALWAYS = {"ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkin
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
-CLICK = {"gemrep": ["Continue"], "ntpath2": ["~Futures 6 plans", "~One Step Basecamp", "$50K", "~Two Step Trailhead", "$50K", "~One Step Summit", "$50K", "~One Step Futures Assessment", "$50K", "~Funded Futures", "$50K"], "ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
+CLICK = {"gemrep": ["Continue"], "ntpath2": ["~Futures 6 plans", "~One Step Basecamp", "!$50K", "~Two Step Trailhead", "!$50K", "~One Step Summit", "!$50K", "~Funded Futures", "!$50K"], "ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
@@ -363,7 +363,9 @@ def grab(browser, url, raw=False, expand=False, clicks=()):
         extra = []
         for label in clicks:
             try:
-                if label.startswith("~"):   # loose match: any element whose text contains the label
+                if label.startswith("!"):   # exact text, first VISIBLE match (size toggles repeated in hidden cards)
+                    page.locator(f'text="{label[1:]}" >> visible=true').first.click(timeout=3000)
+                elif label.startswith("~"):   # loose match: any element whose text contains the label
                     page.get_by_text(label[1:], exact=False).first.click(timeout=3000)
                 else:
                     page.get_by_text(label, exact=True).first.click(timeout=3000)
