@@ -1,17 +1,26 @@
-plat14 https://www.projectx.com/: 200, text 10307
-plat14 https://www.projectx.com/firms: 404, text 66
-plat14 https://www.projectx.com/partners: 404, text 66
-plat14 https://www.quantower.com/prop-firms: 404, text 1105
-plat14 https://www.quantower.com/prop-trading: 404, text 1105
-plat14 https://www.rithmic.com/prop-firms: 200, text 58
-plat14 https://ninjatrader.com/prop-firms/: 404, text 5383
-plat14 https://ninjatrader.com/partners/prop-firms/: 404, text 5383
-plat14 https://volumetricatrading.com/prop-firms: 404, text 0
-plat14 https://www.tickblaze.com/prop-firms: 404, text 227
-plat14 https://dxfutures.com/prop-firms: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://dxfutures.com/prop-firms
+nlegends https://thelegendstrading.com/: 200, text 10101
+nlegends https://thelegendstrading.com/faq: 200, text 2791
+nlegends https://thelegendstrading.com/rules: 404, text 82
+nlegends https://thelegendstrading.com/pricing: 404, text 82
+nlegends https://thelegendstrading.com/terms: 404, text 82
+nlegends https://thelegendstrading.com/terms-of-service: 404, text 82
+nlegends https://thelegendstrading.com/evaluation: 404, text 82
+nlegends https://thelegendstrading.com/master: 404, text 82
+nlegends https://help.thelegendstrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.thelegendstrading.com/
 Call log:
-  - navigating to "https://dxfutures.com/prop-firms", waiting until "domcontentloaded"
+  - navigating to "https://help.thelegendstrading.com/", waiting until "domcontentloaded"
 , text 0
-plat14 https://www.wealthcharts.com/prop-firms: 404, text 2414
-plat14 https://prop.tradovate.com/find-a-prop-firm: 200, text 11572
-wrote prop7_render_plat14.json.gz: 13 pages
+nlegends https://support.thelegendstrading.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://support.thelegendstrading.com/
+Call log:
+  - navigating to "https://support.thelegendstrading.com/", waiting until "domcontentloaded"
+, text 0
+nlegends https://thelegendstrading.com/restricted-countries: 404, text 82
+nlegends https://thelegendstrading.com/plans: 200, text 10158
+nlegends https://thelegendstrading.com/privacy-policy: 200, text 21125
+nlegends https://thelegendstrading.com/terms-conditions: 200, text 14187
+nlegends https://knowledge.thelegendstrading.com/account-settings: 403, text 279
+nlegends https://knowledge.thelegendstrading.com/apprenticeship-evaluation: 403, text 279
+nlegends https://knowledge.thelegendstrading.com/master-account: 403, text 279
+nlegends https://knowledge.thelegendstrading.com/trading-platforms: 403, text 279
+nlegends https://knowledge.thelegendstrading.com/transfers-payouts: 403, text 279
+wrote prop7_render_nlegends.json.gz: 19 pages
