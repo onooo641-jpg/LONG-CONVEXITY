@@ -1,0 +1,32 @@
+PROPSEARCH10 Addendum G: Rev One / Swiss Firmup (5 accts) / TradeShield (3 accts), kill-only upper bounds, Z; worse of on-time and 1 min late;
+net $/yr after firm costs, FX and CrossTrade; cash = max hole 2021-26; ROI = 2024-26 $/yr / cash
+
+plan                                          risk   2021-23   2024-26     cash    ROI
+Topstep 50K (baseline)                         900     2,087     5,928   24,140    25%
+Topstep 50K (baseline)                       1,300     1,269    11,679   23,929    49%
+Rev One Flex 50K (verdict)                     900     5,786    26,089   23,072   113%
+Rev One Flex 50K (verdict)                   1,300    14,706    38,799   13,582   286%
+Rev One, open-P&L breach (info)                900     6,505    22,586   21,259   106%
+Rev One, open-P&L breach (info)              1,300    10,044    26,386   26,307   100%
+Swiss Firmup Classic 50K (verdict)             900     5,920    19,901   19,493   102%
+Swiss Firmup Classic 50K (verdict)           1,300     5,633    29,815   11,927   250%
+Swiss Firmup, open-P&L breach (info)           900     2,365     1,780   22,223     8%
+Swiss Firmup, open-P&L breach (info)         1,300     4,237    16,744   15,242   110%
+TradeShield EOD 50K (verdict)                  900       886     5,151   19,086    27%
+TradeShield EOD 50K (verdict)                1,300      -556     7,192   19,531    37%
+TradeShield, 1st payout cap $1,250 (info)      900       537     4,008   19,086    21%
+TradeShield, 1st payout cap $1,250 (info)    1,300    -2,357     4,178   22,231    19%
+TradeShield, $164 monthly (info)               900    -7,681    -2,521   41,394    -6%
+TradeShield, $164 monthly (info)             1,300   -10,043    -1,539   44,530    -3%
+TradeShield, open-P&L breach (info)            900      -454     2,928   23,166    13%
+TradeShield, open-P&L breach (info)          1,300    -7,936     1,706   26,416     6%
+
+Verdict (risk chosen by 2021-23; KILL unless 2024-26 >= $3,000, 2021-23 >= 0, ROI >= Topstep's at the same risk)
+  Rev One Flex 50K (verdict)                   $1,300: 2021-23   14,706, 2024-26   38,799, cash  13,582, ROI  286% vs Topstep 49% -> SURVIVES (batch question, not a pass)
+  Rev One, open-P&L breach (info)              $1,300: 2021-23   10,044, 2024-26   26,386, cash  26,307, ROI  100% vs Topstep 49% -> info
+  Swiss Firmup Classic 50K (verdict)           $900: 2021-23    5,920, 2024-26   19,901, cash  19,493, ROI  102% vs Topstep 25% -> SURVIVES (batch question, not a pass)
+  Swiss Firmup, open-P&L breach (info)         $1,300: 2021-23    4,237, 2024-26   16,744, cash  15,242, ROI  110% vs Topstep 49% -> info
+  TradeShield EOD 50K (verdict)                $900: 2021-23      886, 2024-26    5,151, cash  19,086, ROI   27% vs Topstep 25% -> SURVIVES (batch question, not a pass)
+  TradeShield, 1st payout cap $1,250 (info)    $900: 2021-23      537, 2024-26    4,008, cash  19,086, ROI   21% vs Topstep 25% -> info
+  TradeShield, $164 monthly (info)             $900: 2021-23   -7,681, 2024-26   -2,521, cash  41,394, ROI   -6% vs Topstep 25% -> info
+  TradeShield, open-P&L breach (info)          $900: 2021-23     -454, 2024-26    2,928, cash  23,166, ROI   13% vs Topstep 25% -> info

@@ -1001,3 +1001,47 @@ REGISTER["Legends Trading 50K Apprentice (Z)"] = {
     "device_ip_vps": ("unknown", LEGKB, "Not read; platforms (Tradovate per its listing on prop.tradovate.com) not confirmed."),
     "stacking_gambling_rolling": ("unknown", LEGKB, "Not read; the model re-buys after breaches."),
 }
+
+# PROPSEARCH10 Addendum G (2026-12-16): Rev One Flex 50K (official home/rules/compare/terms, render passes 26-27) and two
+# third-party-only firms. Kill-only upper bounds survived; NOT passes.
+REV1 = "revonetrading.com "
+REGISTER["Rev One Flex 50K (Z)"] = {
+    "malaysia_access": ("risk", REV1 + "legal/terms 3.x", "Barred: comprehensive-US-sanctions countries (Cuba, Iran, North Korea, "
+                        "Syria, Crimea/Donetsk/Luhansk, Russia, Belarus, Myanmar) and OFAC SDN. Malaysia not named; 'traders in "
+                        "102 countries'; payout flow 'flags where payouts are not available yet' (changelog)."),
+    "bots_own_strategy": ("risk", REV1 + "rules, compare", "'Automated systems: Allowed' (rules, compare vs Lucid). Platform is "
+                          "BlackArrow (Nelogica) only, whose own Strategy Builder runs automation; no NinjaTrader/CrossTrade "
+                          "route named. Z would have to be rebuilt inside BlackArrow. Terms 15.x ban automated software 'that "
+                          "manipulate or exploit the Services, unless expressly permitted by the applicable Trading Rules'."),
+    "coordination_other_people": ("risk", REV1 + "legal/terms 15.x", "Bans trades 'alone or in concert with any other person, "
+                                  "between connected or unconnected accounts, or across accounts held with different entities, "
+                                  "the purpose or effect of which is to ... mirror, copy, or coordinate trading results for "
+                                  "unfair advantage'. Z is the friend's code; same book on 5 accounts and at Lucid."),
+    "hedging_cross_account_firm_user": ("risk", REV1 + "legal/terms 15.x", "Hedge/mirror across accounts and entities banned; "
+                                        "plan-level anti-hedge kept."),
+    "account_caps": ("ok", REV1 + "(profile)", "Up to 10 active, at most 5 funded; one user account per person (terms 4.2)."),
+    "purchase_limits_availability": ("ok", REV1, "Flex 50K $125 one-time; all sales final."),
+    "fees_price_reset_activation": ("modelled", REV1, "$125 one-time, eval reset $112.50, funded reset $312.50 (not used), "
+                                    "no activation. Terms also describe monthly 'Classic'/'Rally' variants (stale?)."),
+    "commission": ("risk", REV1 + "(profile)", "$0.50-$2.40 per side (third-party): repo default used."),
+    "eval_target_drawdown": ("risk", REV1, "Target 5% ($2,500), 'EOD Trail' 4% ($2,000). Whether open P&L touching the floor "
+                             "breaches is not stated: close-only verdict; open-P&L sensitivity still 100% ROI."),
+    "eval_consistency_min_days_time_limit": ("modelled", REV1 + "(profile)", "50% best day (profile; home banner says none), "
+                                             "2 min days, 30 days extendable."),
+    "daily_loss_limit": ("ok", REV1, "No daily loss limit."),
+    "funded_drawdown_lock": ("risk", REV1 + "rules, compare", "Funded 8% ($4,000): past 4% the split drops, breach at 8%. "
+                             "Lock level not published: modelled locking at start."),
+    "payout_rules": ("modelled", REV1, "5 profitable days, $500 minimum, 50% of profit per period capped $2,000 (50K); max 5 "
+                     "payouts then account ends (terms 9.3). Split 'up to 90%' set by a six-factor behaviour score (modelled 90%)."),
+    "scaling_plan_contract_caps": ("modelled", REV1 + "(profile)", "50K: 4 minis / 40 micros."),
+    "move_to_live_or_callup": ("risk", REV1, "After 5 payouts 'Rev One Live' (not modelled: account ends)."),
+    "activity_inactivity": ("ok", REV1 + "(profile)", "One trade every 30 days."),
+    "trading_hours_flat": ("ok", REV1 + "legal/terms 8.4", "Flat before close (Z is intraday)."),
+    "news_rules": ("ok", REV1, "News allowed (lowers the behaviour score, never breaches)."),
+    "hold_time_microscalping_hft": ("ok", REV1, "Heavy scalping lowers the score; Z is not a scalper."),
+    "copy_trading_limits": ("risk", REV1 + "legal/terms 15.x", "Copy-trading services banned unless permitted; mirror/copy "
+                            "across accounts 'for unfair advantage' banned."),
+    "device_ip_vps": ("unknown", REV1, "Help centre has an invalid certificate (pass 27); VPS/IP rules not read."),
+    "stacking_gambling_rolling": ("risk", REV1 + "legal/terms 15.x", "'gaming ... not a viable trading strategy' at the "
+                                  "firm's sole discretion; firm is young (~$12K paid in total by Nov 2026, third-party)."),
+}

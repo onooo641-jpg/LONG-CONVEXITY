@@ -438,3 +438,24 @@ bot through a NinjaTrader route (Rithmic/Tradovate), close-only/EOD breach.
   EOD $2,000, 50 micros, no eval consistency; funded: buffer $2,100 (payout = balance above start + $2,100), 25% consistency,
   payout cap $2,250 (A; $1,250 first-payout cap as info), every 10 days; split 90%; 3 accounts.
 - Kill-only bar: KILL if the upper bound fails any of 2024-26 >= $3,000/yr, 2021-23 >= 0, ROI >= Topstep's ROI at the same risk.
+
+### Addendum G result (`docs/jx_runs/propsearch10_g_20261216.txt`; whole output identical on 2 runs)
+| Plan (accounts) | Risk | 2021-23 | 2024-26 $/yr | Cash | ROI | Topstep ROI | Verdict |
+|---|---|---|---|---|---|---|---|
+| **Rev One Flex 50K (5)** | $1,300 | 14,706 | **38,799** | 13,582 | **286%** | 49% | survives (not a pass) |
+| Rev One, open-P&L breach (info) | $1,300 | 10,044 | 26,386 | 26,307 | 100% | 49% | info: still clears the bar |
+| **Swiss Firmup Classic 50K (5)** | $900 | 5,920 | 19,901 | 19,493 | 102% | 25% | survives (not a pass) |
+| Swiss Firmup $1,300 (info, not chosen on 2021-23) | $1,300 | 5,633 | 29,815 | 11,927 | 250% | 49% | info |
+| Swiss Firmup, open-P&L breach (info) | $1,300 | 4,237 | 16,744 | 15,242 | 110% | 49% | info |
+| TradeShield EOD 50K (3) | $900 | 886 | 5,151 | 19,086 | 27% | 25% | survives by 2 points (marginal) |
+| TradeShield, first payout cap $1,250 (info) | $900 | 537 | 4,008 | 19,086 | 21% | 25% | info: fails |
+| TradeShield, $164 monthly (info) | $900 | -7,681 | -2,521 | 41,394 | -6% | 25% | info: fails |
+- **Rev One** is the strongest new name of PROPSEARCH10: its funded account breaches only at 8% ($4,000 on 50K) and the eval is
+  $125 one-time, so busts are rare and cheap; it clears the bar even with an open-P&L breach. Rules gate: 21 of 22 read (10
+  risk). Deciding points: (1) the platform is BlackArrow only; Z must be rebuilt in BlackArrow's Strategy Builder (no
+  NinjaTrader route), (2) Malaysia not named on its sanctions-style list, (3) mirror/copy-across-accounts clause, (4) a very
+  young firm (~$12K paid in total, third-party), (5) behaviour-score split (modelled at 90%).
+- **Swiss Firmup**: the exact Lucid mechanic (EOD drawdown on realized balance) but all rules are third-party (site 403) and its
+  platforms are dxFeed only (ATAS/DeepCharts/Volfix/TradingView): no route for Z's NinjaTrader code.
+- **TradeShield**: survives only on the one-time-price assumption; with the first-payout cap or monthly billing it fails. No
+  official site found. Weak.
