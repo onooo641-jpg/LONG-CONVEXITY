@@ -314,3 +314,9 @@ until the restricted-country list is read (render pass 10).
 | Funded Futures (4-phase; also Iceberg, PropTime) | FAIL by analogy | $317.99 (list $529.99): the PropTime programme, which failed Addendum D |
 Pass 11-13 conclusion: every unread white-label name (Iceberg, TradePath, NETRICO, Sparrow/Talon, Vertex, Kingdom Wealth) sells the
 same Prop Account LLC futures menu; none passes for Z. DojoTraders (403), Emerge (Cloudflare), Tradeify (Cloudflare) stay unread.
+
+## Stage 0, render pass 14 (2026-12-16; `prop7_render_plat14.json.gz`): platform partner lists
+ProjectX, Quantower, Rithmic, NinjaTrader, Volumetrica, Tickblaze, WealthCharts partner pages: 404 (no public list). Tradovate's
+"Find a Prop Firm" page lists 28 firms; 27 are already settled in the repo ("FN Futures" = FundedNext Futures, settled). The one gap:
+**Legends Trading** ("EOD Max Trailing Loss & No Daily Loss Limit", 70% off evaluations) was killed in #856/LUCIDLIKE only because
+the wrong domain (legendstrading.com) returned an empty page. Its official domain is thelegendstrading.com: render pass 15.

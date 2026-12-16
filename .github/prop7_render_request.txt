@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 14: platform partner-firm lists (ProjectX, Quantower, Rithmic, NinjaTrader, Volumetrica, Tickblaze, DXFutures, WealthCharts, Tradovate)
-firm:plat14 wait:dom
+# PROPSEARCH10 pass 15: Legends Trading (official domain thelegendstrading.com, from the Tradovate partner list)
+firm:nlegends wait:dom
