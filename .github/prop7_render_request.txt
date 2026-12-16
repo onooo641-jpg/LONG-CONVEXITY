@@ -1,2 +1,2 @@
-# INSTMAP: The Funded Way rules (help centre articles, T&C, KYC/countries) + PropFirmMatch warnings for bot-friendly instant firms
-firm:inst47 wait:dom
+# INSTMAP: The Funded Way help-centre articles (Intercom ids), Audacity FTP rules, Blue Guardian, Sway instant
+firm:inst48 wait:dom
