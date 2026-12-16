@@ -1,12 +1,10 @@
-ntpath2 https://tradepathfunding.com/trading-objectives/: 200, text 15104
-ntpath2 https://tradepathfunding.com/how-it-works/: 200, text 10264
-ntpath2 https://tradepathfunding.com/plans/: 200, text 60481
-ntpath2 https://tradepathfunding.com/faqs/: 200, text 11584
-ntpath2 https://tradepathfunding.com/cookie-policy/: 200, text 8679
-ntpath2 https://tradepathfunding.com/futures/: 200, text 15558
-ntpath2 https://tradepathfunding.com/payouts/: 200, text 17818
-ntpath2 https://tradepathfunding.com/plans/?from=menu: 200, text 60481
-ntpath2 https://tradepathfunding.com/privacy-policy/: 200, text 29984
-ntpath2 https://tradepathfunding.com/refund-policy/: 200, text 5551
-ntpath2 https://tradepathfunding.com/terms-and-conditions/: 200, text 31845
-wrote prop7_render_ntpath2.json.gz: 11 pages
+ntpath2 https://tradepathfunding.com/plans/: 200, text 91485
+ntpath2 https://tradepathfunding.com/cookie-policy/: 200, text 8356
+ntpath2 https://tradepathfunding.com/faqs/: 200, text 11524
+ntpath2 https://tradepathfunding.com/futures/: 200, text 15235
+ntpath2 https://tradepathfunding.com/payouts/: 200, text 17495
+ntpath2 https://tradepathfunding.com/plans/?from=menu: 200, text 91485
+ntpath2 https://tradepathfunding.com/privacy-policy/: 200, text 29661
+ntpath2 https://tradepathfunding.com/refund-policy/: 200, text 5228
+ntpath2 https://tradepathfunding.com/terms-and-conditions/: 200, text 31522
+wrote prop7_render_ntpath2.json.gz: 9 pages
