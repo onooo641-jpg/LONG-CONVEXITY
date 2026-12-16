@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 25: third-party profiles of new futures firms from the PropTraderz table (find official domains + rules)
-firm:ptz25 wait:dom
+# PROPSEARCH10 pass 26: official sites of new leads (Fund Your Edge, Rev One, The Futures Desk, Fandora, Certa, TradeShield guesses, Quantum X)
+firm:off26 wait:dom
