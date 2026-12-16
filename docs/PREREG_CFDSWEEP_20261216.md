@@ -118,3 +118,17 @@ Z survives a product only if 2016-20 $/yr > 0 **and** 2016-20 at 2× cost > 0. S
 2016-2020, one account, chosen risk/leverage: Blue Guardian ($1,000) −$4,066/yr (cash $40,214), Blue Guardian ($2,000)
 −$15,261, IFUNDS −$24,468 (cash $133,198), OFP −$13,770 (cash $102,493), PropXP −$5,661; all negative at 2× cost too.
 Z's 2021-26 profit on these shapes does not hold in 2016-20: era-specific, not structural.
+
+## Addendum D (2026-12-16, before running): Blue Guardian and PropXP on their real published rules
+Source: `data/public/prop7_render_inst39.json.gz` (PropFirmStats firm pages, third-party; blueguardian.com/pricing 404,
+propxp.com/instant-funding 404, so official pages could not confirm). Addendum B's Blue Guardian row was wrong:
+| Product (100K) | Floor | Daily | Cons. | Split | Payouts | Index leverage | Price | Extra rule modelled |
+|---|---|---|---|---|---|---|---|---|
+| Blue Guardian Instant Standard | **6% trailing** (closed balance, locks at start, as the template) | 3% | 20% | 80% | on demand | **1:10** | **$779 list** ($506 with code, context) | "Guardian Shield" closes a trade at 1% open loss: run with and without, worse judged |
+| PropXP Instant | 6% static | 3% | 20% | 90% | every 14 days | 1:50 (and 1:20, worse judged) | **not published** → grid $500/$750/$1,000/$1,250/$1,500/$2,000 | 2-minute minimum hold: profit of winning trades held < 2 min set to 0 (cost kept) |
+W verdict, one account (PropXP bans copy trading; Blue Guardian copy rules unread). Same PASS bar and risk selection as
+Addendum A/B. Blue Guardian: PASS/fail at $779. PropXP: the highest grid price at which W passes is reported as the
+breakeven; verdict OPEN (price needed) if W passes at ≥ $750, KILL if it fails at every price. Not modelled (favourable):
+Blue Guardian's ban on news trading on Instant Standard; PropXP's 6% first target / 3% per-cycle target and news add-on.
+Malaysia not confirmed for either (Blue Guardian "160+ countries"). Z context only (killed in Addendum C).
+Inputs known at each decision: same as Addendum A (trade-level, pre-trade size; Shield and 2-min rule act on the trade's own path).
