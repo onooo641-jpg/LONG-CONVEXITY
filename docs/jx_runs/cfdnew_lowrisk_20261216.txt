@@ -1,0 +1,6 @@
+CFDNEW Addendum H: OFP live rules at 0.5% / 1% risk per trade, independent simulator, median of 20 seeds.
+
+Classic $335  risk 0.5%  S=30 k=4  16-20    1,199  21-23    4,986  24-26    5,662  cash 24-26   1,675  accounts bought 24-26 9
+Classic $335  risk 1.0%  S=15 k=2  16-20    5,414  21-23    9,910  24-26    7,814  cash 24-26   3,350  accounts bought 24-26 20
+Plus $670     risk 0.5%  S=15 k=4  16-20    2,042  21-23    7,675  24-26    4,227  cash 24-26   6,030  accounts bought 24-26 16
+Plus $670     risk 1.0%  S=15 k=4  16-20   13,220  21-23   25,288  24-26   24,387  cash 24-26   6,365  accounts bought 24-26 46

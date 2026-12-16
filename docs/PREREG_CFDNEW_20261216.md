@@ -186,3 +186,10 @@ public third-party EAs and platform exploits, and reserves holistic evaluation o
 third-party denials cite one loss far larger than typical wins and very uneven lot sizes. Question: what does the same
 structure earn at risk 0.5% and 1% per trade (the T&C's 1% Rule level), same 20 seeds, independent simulator, best
 S∈{15,30,60} and k∈{1,2,4} chosen on 2016-20 median? Context only; no pass verdict.
+
+### Addendum H result
+Output `docs/jx_runs/cfdnew_lowrisk_20261216.txt` (medians, $/yr): Classic 0.5%: 2024-26 $5,662; Classic 1%: $7,814;
+Plus 0.5%: $4,227; Plus 1% (S=15 k=4): 16-20 $13,220, 21-23 $25,288, 24-26 $24,387, cash $6,365, 46 accounts bought in
+2024-26. Correction to the OFP kill note: OFP's own rules page bans only *public/commercial third-party* EAs built to
+exploit the platform, not a trader's own bot (the TradeLocker snippet was third-party); copy trading across one's own
+accounts is banned. OFP stays out on the discretionary payout-denial record unless Jx decides a live probe.
