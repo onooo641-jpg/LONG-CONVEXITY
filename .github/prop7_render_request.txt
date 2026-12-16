@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 27: Rev One rules/terms/help + BlackArrow automation, TFD knowledge base, Certa terms
-firm:rev27 wait:dom
+# PROPSEARCH10 pass 28: PropTraderz platform pages (NinjaTrader/Tradovate/Rithmic/BlackArrow firm lists), rule-change feed, pass-probability, deals
+firm:ptz28 wait:dom
