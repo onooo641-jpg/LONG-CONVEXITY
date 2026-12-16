@@ -57,3 +57,12 @@ The 1% floating rule never bound at these settings ('nofloat' rows identical). N
 rewards (favourable), spreads beyond 1.5 pts (2x row covers 3 pts). Before money: Jx's go-ahead, a rule-based entry
 with the same bracket (60-pt stop, 4:1 target, flat by 15:55, ≤ 0.9% risk), EA pre-approval by TFW, one account at a
 time (identical trades on several accounts = copy trading).
+
+## Addendum B (2026-12-16, before running): rule-based entries with the passing bracket
+A live bot should not trade coin flips (TFW asks for the EA's logic at pre-approval). Three fixed rules, no tuning,
+each with the bracket that passed (stop 60 pts, target 240 pts, flat by 15:55 NY, risk 0.9%, 1:10 cap), one trade/day:
+- **RB1 opening drive:** at 10:00 NY, trade in the direction of the 09:30→10:00 move (skip if flat).
+- **RB2 prior day:** at 09:45, trade in the direction of the prior session's 09:30→15:55 move.
+- **RB3 gap fade:** at 09:45, trade against the overnight gap (09:30 open vs prior 15:55 close; skip if |gap| < 5 pts).
+Inputs known at entry (bars up to the entry minute). Same simulator, judged reading, PASS bar and fees as Addendum A
+(list $1,133 judged, $679 reported). Own-capital net on $100K at the same size reported as context.
