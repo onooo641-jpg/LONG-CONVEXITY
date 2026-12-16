@@ -975,8 +975,8 @@ LEGKB = "knowledge.thelegendstrading.com (Cloudflare, not read)"
 REGISTER["Legends Trading 50K Apprentice (Z)"] = {
     "malaysia_access": ("unknown", LEGKB, "Country list not on the public pages. Trustpilot shows reviewers from Singapore, "
                         "South Korea, Turkey, Poland (third-party)."),
-    "bots_own_strategy": ("unknown", LEGKB, "Home page advertises a 'visual automation builder' in its own dashboard; policy "
-                          "for third-party bots (NinjaTrader/CrossTrade) not read."),
+    "bots_own_strategy": ("unknown", LEGKB, "Home/about pages list 'Automated Trading' and a 'visual automation builder' "
+                          "(own dashboard) as features (pass 17); policy for third-party bots (NinjaTrader/CrossTrade) not read."),
     "coordination_other_people": ("unknown", LEGKB, "Not read; Z is the friend's code."),
     "hedging_cross_account_firm_user": ("unknown", LEGKB, "Not read; plan-level anti-hedge kept."),
     "account_caps": ("unknown", LEGKB, "Not read; modelled 5. One Trustpilot reviewer bought 10 on a promo (third-party)."),
