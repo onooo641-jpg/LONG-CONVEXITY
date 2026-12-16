@@ -1,4 +1,16 @@
-hum22 https://www.humblefunding.co/assets/index-C-dnmUr5.js: 200, text 200000
-pst22 https://dashboardanalytix.com/client-terms-and-policies/: 200, text 31896
-pst22p https://propshoptrader.com/: 200, text 7907
-wrote prop7_render_hum22_pst22_pst22p.json.gz: 3 pages
+dir23 https://tradesyncer.pages.dev/propfirms/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://tradesyncer.pages.dev/propfirms/
+Call log:
+  - navigating to "https://tradesyncer.pages.dev/propfirms/", waiting until "domcontentloaded"
+, text 0
+dir23 https://tradesyncer.com/prop-firm-trade-copier: 200, text 9785
+dir23 https://www.babypips.com/prop-firms/directory/futures: 403, text 264
+dir23 https://livepropfirmtrading.com/prop-firms-that-allow-bots/: error: TypeError: cannot use 'dict' as a set element (unhashable type: 'dict'), text 0
+dir23 https://www.proptraderz.com/best-prop-firms-end-of-day-drawdown/: 200, text 16177
+dir23 https://www.jptradingcapital.com/blog/en/best-prop-firm-for-futures-trading: 200, text 17515
+dir23 https://1palgos.io/insights/best-prop-firm-for-futures-2026: 200, text 10821
+dir23 https://thepropfirmguide.com/prop-firm-rules-comparison/: 200, text 9924
+dir23 https://vettedbrokers.net/futures-prop-firms-that-allow-automated-trading-and-bots/: 200, text 12883
+dir23 https://www.tesseratrades.com/learn/prop-firm-trading-bot: 200, text 16042
+dir23 https://propfirmmatch.com/prop-firm-lists/brokers/ninjatrader: 200, text 6266
+dir23 https://prop.ninjatrader.com/find-a-prop-firm/: 200, text 14938
+wrote prop7_render_dir23.json.gz: 12 pages
