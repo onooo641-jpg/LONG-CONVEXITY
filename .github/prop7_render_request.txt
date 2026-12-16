@@ -1,2 +1,2 @@
-# CFDNEW Addendum A: OFP 100K prices and instant variants
-firm:ofp41 wait:dom
+# CFDNEW: OFP Instant Plus and Classic 100K prices
+firm:ofp42p firm:ofp42c wait:dom
