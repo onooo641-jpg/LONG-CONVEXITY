@@ -1,9 +1,28 @@
-dir24 https://www.proptraderz.com/prop-firm-radar/: 200, text 69278
-dir24 https://www.proptraderz.com/what-prop-firms-allow/: 200, text 69338
-dir24 https://1palgos.io/prop-firm-finder: 200, text 24520
-dir24 https://thepropfirmguide.com/futures-all-firms/: 200, text 15066
-dir24 https://thepropfirmguide.com/futures-compare/: 200, text 11535
-dir24 https://thepropfirmguide.com/delisted-firms/: 200, text 5617
-dir24 https://thepropfirmguide.com/best-prop-firms-for-indian-traders/: 200, text 10323
-dir24 https://www.proptraderz.com/trading-platforms-radar/: 200, text 30145
-wrote prop7_render_dir24.json.gz: 8 pages
+ptz25 https://www.proptraderz.com/prop-firms/the-futures-desk/: 200, text 18464
+ptz25 https://www.proptraderz.com/prop-firms/quantum-x-futures/: 200, text 18060
+ptz25 https://www.proptraderz.com/prop-firms/rev-one-trading/: 200, text 17386
+ptz25 https://www.proptraderz.com/prop-firms/upcomers-futures/: 200, text 14249
+ptz25 https://www.proptraderz.com/prop-firms/fandora-funded/: 200, text 17628
+ptz25 https://www.proptraderz.com/prop-firms/fund-your-edge/: 200, text 20393
+ptz25 https://www.proptraderz.com/prop-firms/day-one-funded-futures/: 200, text 14651
+ptz25 https://www.proptraderz.com/prop-firms/certa-futures/: 200, text 26935
+ptz25 https://www.proptraderz.com/prop-firms/whitepips-futures/: 200, text 15215
+ptz25 https://www.proptraderz.com/prop-firms/papaya-funding-futures/: 200, text 14177
+ptz25 https://www.proptraderz.com/prop-firms/nys-markets-futures/: 200, text 18626
+ptz25 https://www.proptraderz.com/prop-firms/get-funded-now-futures/: 200, text 13033
+ptz25 https://www.proptraderz.com/prop-firms/funded-forge/: 200, text 17963
+ptz25 https://www.proptraderz.com/prop-firms/fundedcore/: 200, text 16856
+ptz25 https://www.proptraderz.com/prop-firms/paragon-funded-trader/: 200, text 19279
+ptz25 https://www.proptraderz.com/prop-firms/alpha-trader-futures/: 200, text 24574
+ptz25 https://www.proptraderz.com/prop-firms/lvlup-futures/: 200, text 23567
+ptz25 https://www.proptraderz.com/prop-firms/halcyon-trader-funding/: 200, text 19250
+ptz25 https://www.proptraderz.com/prop-firms/nextgen-funding/: 200, text 17074
+ptz25 https://www.proptraderz.com/prop-firms/swiss-firmup/: 200, text 17440
+ptz25 https://www.proptraderz.com/prop-firms/dojotraders/: 200, text 14682
+ptz25 https://www.proptraderz.com/prop-firms/traderfunder/: 200, text 16787
+ptz25 https://www.proptraderz.com/prop-firms/funded-traders-global/: 200, text 16838
+ptz25 https://www.proptraderz.com/prop-firms/tradexprop/: 200, text 16881
+ptz25 https://1palgos.io/prop-firms/tradeshield-eod: 200, text 5817
+ptz25 https://1palgos.io/prop-firms/the-futures-desk-eod: 200, text 5809
+ptz25 https://1palgos.io/prop-firms/the-futures-desk-static: 200, text 5862
+wrote prop7_render_ptz25.json.gz: 27 pages
