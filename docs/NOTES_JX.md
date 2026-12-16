@@ -2335,3 +2335,9 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   Fandora (2% open-loss cap), Papaya (Prop Account LLC terms), Whitepips (no bots), CFD-platform family (Funded Forge etc.).
   Priced as upper bounds: **Rev One Flex 50K $38.8K/yr at 286% ROI (100% even with open-P&L breach)**; Swiss Firmup 102%;
   TradeShield 27% (marginal). None is a pass; Rev One's blocker is its BlackArrow-only platform (Z must be rebuilt there).
+- **2026-12-16 list for Jx (`docs/PROPSEARCH10_LIST_FOR_JX.md`):** only 2 new high-potential Lucid-like firms after ~300
+  directory names and 24 new futures firms screened: Rev One Flex 50K (upper bound 286% ROI; blocker BlackArrow-only
+  platform) and Swiss Firmup (102%; dxFeed platforms, site 403). TradeShield marginal; TFD/Certa/Atlas/Dojo not useful.
+- **2026-12-16 plan-wide risk: CME Non-Pro data rule from 1 Mar 2027** (third-party reports of CME's 1 Dec notice): funded
+  traders who share profits may become Professional ($139.20/month per exchange per user vs $1.60). ~$1,670/yr per person if
+  passed on (~5% of the Lucid Z plan); main risk is firm rule changes/closures. Watch plan firms' notices before March.

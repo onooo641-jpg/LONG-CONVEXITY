@@ -459,3 +459,14 @@ bot through a NinjaTrader route (Rithmic/Tradovate), close-only/EOD breach.
   platforms are dxFeed only (ATAS/DeepCharts/Volfix/TradingView): no route for Z's NinjaTrader code.
 - **TradeShield**: survives only on the one-time-price assumption; with the first-payout cap or monthly billing it fails. No
   official site found. Weak.
+
+## Stage 0, render passes 28-29 (2026-12-16): platform pages, feeds, CME data rule
+- PropTraderz NinjaTrader/Tradovate/Rithmic pages list only firms already settled (Boxcar, BrightFunded, Finotive, Futureify,
+  LifeUp, OneUp, Phoenix, FLI, Midgard). Chronos Funding (1PAlgos): intraday trail -> KILL. DojoTraders profile: DXTrade/
+  cTrader/MatchTrader/Volumetrica platforms -> KILL (no NinjaTrader route; third-party).
+- **CME Non-Professional rule (third-party reading of CME's 1 Dec 2026 vendor notice; CME text not read):** from 1 Mar 2027
+  Non-Pro requires no profit-sharing arrangement and own capital; pro real-time device $139.20/month per exchange per user.
+  Plan-wide risk, recorded in NOTES_JX; not modelled (CME has not said how simulated prop accounts are treated).
+- Topstep Labs Best Trading Combine (limited drop): static floor, payouts on demand from $125, 80/20, $50K lifetime cap,
+  3 accounts per size. Not for Z (Topstep out for the friend until 2028); a possible own-stream product, not priced.
+- List compiled for Jx: `docs/PROPSEARCH10_LIST_FOR_JX.md` (2 high-potential: Rev One, Swiss Firmup).
