@@ -1,2 +1,2 @@
-# CFDNEW: OFP trading rules sections (bots, prohibited, payouts), third-party warnings
-firm:ofp44 wait:dom
+# INSTMAP: 20 instant firms (PropFirmStats pages, Malaysia, EA rules, payout stats) + official homepages
+firm:inst46 wait:dom
