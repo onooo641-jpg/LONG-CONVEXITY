@@ -66,3 +66,15 @@ each with the bracket that passed (stop 60 pts, target 240 pts, flat by 15:55 NY
 - **RB3 gap fade:** at 09:45, trade against the overnight gap (09:30 open vs prior 15:55 close; skip if |gap| < 5 pts).
 Inputs known at entry (bars up to the entry minute). Same simulator, judged reading, PASS bar and fees as Addendum A
 (list $1,133 judged, $679 reported). Own-capital net on $100K at the same size reported as context.
+
+### Addendum B result (`docs/jx_runs/tfw_rules_20261216.txt`; re-run identical; Addendum A re-run identical)
+| rule | list $1,133: 16-20 | 21-23 | 24-26 | cash | ROI | 2x cost 24-26 | $679: 24-26 | own capital $/yr | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| RB1 opening drive | $2,996 | $12,511 | $6,812 | $9,064 | 75% | $4,537 | $13,618 (ROI 251%) | −$2,022 | **PASS** |
+| RB2 prior day | $1,331 | $3,532 | $27,219 | $5,665 | 480% | $23,310 | $32,284 | −$190 | **PASS** |
+| RB3 gap fade | $4,439 | −$841 | $3,377 | $17,458 | 19% | $2,538 | $10,025 | −$7,331 | fail |
+Both passing rules lose money on own capital: the profit is TFW's structure (fees capped, rewards paid), as at Lucid.
+RB1 is the steadier (all windows positive at list and 2x cost); RB2's 2024-26 is regime-heavy (2021-23 $3.5K).
+Open risks: TFW's discretion (EA pre-approval can be refused; "highly correlated activity" review), the first two
+rewards capped at $5,000, one account at a time, slippage through the stop could breach the 1% floating cap (soft
+breach first).

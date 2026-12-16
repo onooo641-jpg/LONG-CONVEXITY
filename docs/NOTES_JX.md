@@ -2406,3 +2406,17 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   ~380%). Own bot allowed per OFP's rules page; copy trading across own accounts banned. Risk = discretionary
   "gambling" payout denials (third-party reports). Probe = keep buying until the first payout request: ~$1.1K fees
   (Classic) / ~$2.7K (Plus) on average, set aside ~$3-4K. Waiting on Jx: yes/no.
+- **2026-12-16 evening, for Jx's morning: new option found — The Funded Way (TFW) instant CFD account.**
+  Searched instant-funding CFD firms for the OFP structure without OFP's payout-denial record. Mapped 540 rule shapes
+  (all static-floor instant rules pay even random trading on paper), then checked 24 instant firms (PropFirmStats
+  list) for own-bot permission, Malaysia and payout record. Best: **TFW Rapid PRO Way 100K** — own EAs allowed with
+  pre-approval (official help centre), Malaysia not restricted (official T&C), 0 PropFirmMatch warnings, 206 verified
+  payouts (PropFirmStats, third-party), indices commission $0. Rules priced from TFW's own pages: 6% Smart Drawdown
+  (locks at −3%), 3% daily, max 1% risk per idea and 1% floating loss, 5 profitable days + 5% profit per reward, first
+  two rewards capped at $5,000, 80% split, fee refunded after 3 rewards (not counted).
+  A real rule (trade the 09:30-10:00 direction at 10:00, stop 60 pts, target 240, flat by 15:55, 0.9% risk) passes:
+  **~$6.8K/yr per account at the $1,133 list price (ROI 75%), ~$13.6K/yr at today's $679 (40% code, ROI 251%)**;
+  2016-20 $3.0K, 2021-23 $12.5K at list. One account at a time (identical trades across accounts = copy trading).
+  Lower $ than OFP on paper (~$23K) but a much better payout record and an explicit bot permission.
+  Waiting on Jx: (1) OFP probe yes/no; (2) TFW: buy one 100K Rapid PRO ($679 with code) and submit the EA for
+  pre-approval, yes/no. Everything else is done.
