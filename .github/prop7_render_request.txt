@@ -1,2 +1,2 @@
-# CFDSWEEP Stage 0: instant-funding static-floor CFD firms (shape H)
-firm:inst38 wait:dom
+# CFDSWEEP: official pages of Blue Guardian, OFP, PropXP, IFUNDS
+firm:inst39 wait:dom
