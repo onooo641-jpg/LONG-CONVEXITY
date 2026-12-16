@@ -1,2 +1,2 @@
 # TSNOACT: friend's Gemini report
-firm:gemrep wait:dom
+firm:gemrep wait:dom run:2

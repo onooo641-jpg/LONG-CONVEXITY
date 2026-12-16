@@ -336,7 +336,7 @@ RAW_ALWAYS = {"gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
 EXPAND = {"gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
-CLICK = {"ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
+CLICK = {"gemrep": ["Continue"], "ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}
 KW = re.compile(r"faq|rule|term|polic|prohib|automat|bot|algo|copy|countr|restrict|plan|pricing|challenge|evaluat|funded|"
                 r"payout|drawdown|news|consisten|platform|ninja|tradovate|rithmic|commission|fee|ip|vps|account|article|"
@@ -375,6 +375,15 @@ def grab(browser, url, raw=False, expand=False, clicks=()):
                     if line.strip() and line not in seen_lines:
                         seen_lines.add(line)
                         extra.append(line)
+        if clicks:   # apps that load in frames after a click (e.g. a shared Gemini Canvas): wait, then read every frame
+            page.wait_for_timeout(10000)
+            for fr in page.frames[1:]:
+                try:
+                    extra.append(f"[FRAME {fr.url[:120]}]\n" + fr.inner_text("body"))
+                    for sub in fr.child_frames:
+                        extra.append(f"[SUBFRAME {sub.url[:120]}]\n" + sub.inner_text("body"))
+                except Exception:  # noqa: BLE001, S112
+                    continue
         txt = (page.inner_text("body") + ("\n\n[EXPANDED]\n" + "\n".join(extra) if extra else ""))[:200000]
         links = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
         d = {"status": r.status if r else None, "text": txt, "links": sorted(set(links))[:500]}
