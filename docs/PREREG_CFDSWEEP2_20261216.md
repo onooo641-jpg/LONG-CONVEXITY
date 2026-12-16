@@ -32,3 +32,14 @@ Firm names from balance-based-drawdown lists (render `bal40`), then each firm's 
 say floating/open P&L does not count, for daily and max), EAs/bots on indices, Malaysia, index leverage, minimum hold,
 per-trade risk caps, copy rules, price, payout timing. Then rules gate (22 categories), then price on the firm's exact
 rules with the Stage 1 bar, judged per firm. Results appended here.
+
+## Stage 1 result (`docs/jx_runs/cfdsweep2_20261216.txt`): 0 survivors → CFDSWEEP2 KILL
+All 36 (shape × strategy × leverage) rows lose money on 2016-20, and all lose at 2× cost there. Closest: W, instant
+6% static, 1:20: 2024-26 $9,216/yr (56%) but 2016-20 −$618/yr (2× cost −$15,615); Z, same shape, 1:20: 2024-26
+$27,338/yr (51%) but 2016-20 −$1,757/yr (2× cost −$21,367). With real leverage (1:20/1:50) and 14-day payouts, the
+2-step and 1-step shapes give W only $500–$5,000/yr in 2024-26 and lose in 2016-20.
+So even a CFD firm with Lucid's feature (loss limit on closed balance) would not pay for Z or W. Stage 2 (firm hunt)
+is not run; the `bal40` render of balance-based-drawdown lists stays unread for this test.
+Why futures firms differ (interpretation, not tested here): futures firms charge ~$100-200 for an account that
+trades Z at full size, while CFD firms add spread cost (1.5 pts per round trip), leverage caps and 8-10% targets,
+which Z and W only cleared in the 2021-26 regime.

@@ -1,0 +1,42 @@
+CFDSWEEP2 Stage 1: close-only (balance-based) shapes, 100K, one account, payouts every 14 days, leverage cap,
+worse of on-time/late, 1.5 pts (2x = 3 pts), FX 1.5%; risk chosen on 2021-23; then 2024-26 and 2016-20 read.
+
+shape                                         st  lev   risk    21-23    24-26    cash   ROI 24-26 2x    16-20 16-20 2x  verdict
+A 2-step 10/5, 5% day, 10% static             W    20  3.00%    5,667    1,934  15,000   13%   -2,216   -2,799   -4,998  KILL
+A 2-step 10/5, 5% day, 10% static             W    50  2.50%    4,007   -1,926  17,000  -11%   -3,539   -3,132   -5,598  KILL
+A 2-step 10/5, 5% day, 10% static             Z    20  3.00%    1,514   13,076  25,371   52%    6,776   -3,564   -7,274  KILL
+A 2-step 10/5, 5% day, 10% static             Z    50  3.00%    3,546   15,051  38,000   40%    7,208   -4,243  -15,804  KILL
+B 2-step 8/5, 5% day, 10% static              W    20  3.00%    8,369    2,034  15,000   14%   -2,155   -2,698   -4,998  KILL
+B 2-step 8/5, 5% day, 10% static              W    50  3.00%    6,672    3,078  20,500   15%   -3,592   -3,792   -7,197  KILL
+B 2-step 8/5, 5% day, 10% static              Z    20  2.50%    2,396    8,644  23,945   36%    6,116   -3,264   -7,477  KILL
+B 2-step 8/5, 5% day, 10% static              Z    50  3.00%    6,549   17,339  34,381   50%    6,950   -4,635  -14,610  KILL
+C 2-step 8/4, 4% day, 8% static, 90%          W    20  3.00%    7,857    4,936  18,500   27%   -1,360   -3,373   -6,997  KILL
+C 2-step 8/4, 4% day, 8% static, 90%          W    50  2.50%    6,021      499  20,500    2%   -3,108   -3,805   -7,897  KILL
+C 2-step 8/4, 4% day, 8% static, 90%          Z    20  3.00%    4,283   19,514  29,489   66%    7,041   -3,993  -11,297  KILL
+C 2-step 8/4, 4% day, 8% static, 90%          Z    50  3.00%    5,914   20,414  61,334   33%    9,412   -9,853  -29,686  KILL
+D 1-step 10, 3% day, 6% static                W    20  2.50%    8,397      758  29,500    3%   -2,852   -5,230  -11,689  KILL
+D 1-step 10, 3% day, 6% static                W    50  2.00%    3,924   -1,475  22,000   -7%   -4,194   -4,166   -8,996  KILL
+D 1-step 10, 3% day, 6% static                Z    20  2.50%    2,048   13,975  47,849   29%    5,833   -7,408  -23,431  KILL
+D 1-step 10, 3% day, 6% static                Z    50  2.00%    2,607    9,862  37,273   26%    2,623   -6,308  -23,296  KILL
+E 1-step 10, 4% day, 6% trailing              W    20  3.00%    2,300     -329  33,500   -1%   -4,587   -5,568   -9,896  KILL
+E 1-step 10, 4% day, 6% trailing              W    50   no risk with 2021-23 >= 0  KILL
+E 1-step 10, 4% day, 6% trailing              Z    20   no risk with 2021-23 >= 0  KILL
+E 1-step 10, 4% day, 6% trailing              Z    50   no risk with 2021-23 >= 0  KILL
+F 1-step 8, 4% day, 5% trailing               W    20  3.00%    3,654   -4,682  41,500  -11%   -6,871   -6,355  -10,151  KILL
+F 1-step 8, 4% day, 5% trailing               W    50  3.00%    1,956   -5,377  51,000  -11%  -10,257   -8,767  -14,886  KILL
+F 1-step 8, 4% day, 5% trailing               Z    20   no risk with 2021-23 >= 0  KILL
+F 1-step 8, 4% day, 5% trailing               Z    50   no risk with 2021-23 >= 0  KILL
+G instant, 3% day, 5% trailing, 15% cons      W    20  2.00%    9,306    1,720  55,028    3%   -6,439   -9,586  -17,412  KILL
+G instant, 3% day, 5% trailing, 15% cons      W    50  1.50%    5,294   -1,986  45,887   -4%   -7,443   -8,330  -14,794  KILL
+G instant, 3% day, 5% trailing, 15% cons      Z    20   no risk with 2021-23 >= 0  KILL
+G instant, 3% day, 5% trailing, 15% cons      Z    50   no risk with 2021-23 >= 0  KILL
+H instant, 4% day, 6% static, 20% cons        W    20  3.00%   21,600    9,216  16,571   56%    1,494     -618  -15,615  KILL
+H instant, 4% day, 6% static, 20% cons        W    50  3.00%   27,448   12,931  42,262   31%    4,628   -5,959  -25,079  KILL
+H instant, 4% day, 6% static, 20% cons        Z    20  3.00%    9,722   27,338  53,775   51%   21,953   -1,757  -21,367  KILL
+H instant, 4% day, 6% static, 20% cons        Z    50  2.50%   12,497   28,312  74,301   38%   13,734   -6,772  -35,836  KILL
+I instant, no day, 8% trailing, 15% cons      W    20  2.50%   18,077    3,371  44,000    8%     -822   -7,418  -12,195  KILL
+I instant, no day, 8% trailing, 15% cons      W    50  2.50%   18,494    6,641  45,145   15%   -4,931   -7,291  -14,594  KILL
+I instant, no day, 8% trailing, 15% cons      Z    20  2.50%    2,608   23,530  70,000   34%    8,184   -9,336  -19,083  KILL
+I instant, no day, 8% trailing, 15% cons      Z    50  3.00%    3,885   24,682  89,000   28%   16,462  -12,278  -30,410  KILL
+
+Stage 1 survivors: 0

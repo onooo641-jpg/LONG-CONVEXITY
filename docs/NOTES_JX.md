@@ -2389,3 +2389,7 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   1:10 index leverage, $779) W makes −$371/yr, and PropXP's 2-minute hold rule kills it. Crypto/perp/stock firms
   (CRYPTOSTOCK, 16 firms): all KILL. Nothing replaces Lucid/Topstep.
 - **2026-12-16 14:25 check-in:** forward_822 still ends 15 Dec (no FWDSWITCH re-score; 3/80 Z fills, report only). No data/live journal. Radar 49810813860: no Lucid/Topstep/Elevate X/FundedHero rule change; Trading Pit hit is its stocks page (not our product), DayTraders payouts snippet shows "$1,000" with no rule text change visible, TradeDay hit is a cookie page. Done: CFDSWEEP Addendum D recorded (W killed on Blue Guardian/PropXP real rules), CFDSWEEP closed KILL.
+- **2026-12-16 CFDSWEEP2 (Jx: "try again with lesson learnt"): KILL.** Re-ran CFD with the lessons: only Lucid-like
+  balance-based breach, real leverage (1:20/1:50), 14-day payouts, and a 2016-20 out-of-sample check. 0 of 36 rows
+  survive: every shape loses money in 2016-20 for both Z and W. Even a CFD firm with Lucid's loss-limit feature would
+  not pay. No firm hunt needed.
