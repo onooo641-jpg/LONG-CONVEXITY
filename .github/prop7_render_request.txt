@@ -1,2 +1,2 @@
-# PROPSEARCH10 pass 19: Phidias current rules (bot policy re-check)
-firm:phidias2 wait:dom
+# PROPSEARCH10 pass 20: official sites of the 7 unverified firms (Jx screening)
+firm:unver20 wait:dom

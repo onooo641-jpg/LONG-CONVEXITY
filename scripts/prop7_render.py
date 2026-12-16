@@ -363,12 +363,21 @@ FIRMS = {
     "phidias2": (["https://phidiaspropfirm.com/rules", "https://phidiaspropfirm.com/faq", "https://phidiaspropfirm.com/accounts",
                   "https://help.phidiaspropfirm.com/", "https://help.phidiaspropfirm.com/en/", "https://phidiaspropfirm.com/terms-and-conditions",
                   "https://phidiaspropfirm.com/terms"], ("phidiaspropfirm.com",)),
+    "unver20": (["https://swissfirmup.com/", "https://swissfirmup.com/faq", "https://swissfirmup.com/rules", "https://www.swissfirmup.com/",
+                 "https://dojotraders.com/", "https://dojotraders.com/faq",
+                 "https://propshoptrader.com/", "https://propshoptrader.com/faq", "https://intercom.help/propshoptrader/en/",
+                 "https://imperialfunding.com/", "https://imperialfunding.com/faq",
+                 "https://www.humblefunding.co/", "https://www.humblefunding.co/faq",
+                 "https://www.oneuptrader.com/", "https://www.oneuptrader.com/faq", "https://help.oneuptrader.com/",
+                 "https://elevatexfutures.com/atlas", "https://elevatexfutures.com/faq"],
+                ("swissfirmup.com", "dojotraders.com", "propshoptrader.com", "imperialfunding.com", "humblefunding.co",
+                 "oneuptrader.com", "elevatexfutures.com")),
     "nfli2": (["https://flicapital.com/", "https://flicapital.com/tickblaze.html", "https://flicapital.com/terms.html", "https://dashboard.flicapital.com/challenges", "https://dashboard.flicapital.com/en/challenges/purchase?planid=124&category=35"], ()),
 }
-RAW_ALWAYS = {"phidias2", "ps10new18", "nlegends4", "nlegends3p", "nlegends", "plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
+RAW_ALWAYS = {"unver20", "phidias2", "ps10new18", "nlegends4", "nlegends3p", "nlegends", "plat14", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10elev100", "ps10apex2", "phoenixfaq", "bulenoxfaq", "propshopfaq", "bluskyfaq", "bulenoxhelp", "propshopexp", "bluskyrules",
               "bulenoxhelp2", "propshopjs"}
 #: Keys whose pages hide answers behind click-to-expand items: every collapsed item is opened before the text is read.
-EXPAND = {"phidias2", "nlegends", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
+EXPAND = {"unver20", "phidias2", "nlegends", "ntpath2", "nice", "ntpath", "nsparrow", "nvertex", "ndojo", "nkingdom", "nnetrico", "gemrep", "nfhero3", "ps10ftmo3", "nwinb2", "n18th2", "nfli2", "ps10apex2", "ps10ftmo", "ps10tradeify", "ps10apex", "bulenoxhelp", "propshopexp", "bulenoxexp", "propshopexp2", "elevate2", "dayone2", "ftmofut2", "livox2", "wild2"}
 #: Keys whose pages show a plan only after a toggle is clicked: each label is clicked and the page read again.
 CLICK = {"gemrep": ["Continue"], "ntpath2": ["~Futures 6 plans", "~One Step Basecamp", "!$50K", "~Two Step Trailhead", "!$50K", "~One Step Summit", "!$50K", "~Funded Futures", "!$50K"], "ps10elev100": ["~100K", "~$100K", "~150K", "~$150K", "~Atlas"], "ps10atlas": ["Atlas", "No Activation Fee", "Standard"], "tradedayeod": ["End Of Day", "End of Day", "Fast Pass", "Quick Pay", "Rithmic", "Tradovate"],
          "elevate2": ["Atlas", "No Activation Fee", "$100K"]}

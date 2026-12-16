@@ -377,3 +377,12 @@ form of automated trading is not permitted. Only semi-automated software is perm
 manually adjusts all trades." -> **KILL unchanged** (Malaysia is not on its restricted list; EOD $2,500 on realized balance; max 5 CASH).
 **PROPSEARCH10 search status (2026-12-16):** every name from the directories, platform partner lists, announcement feeds and web search is
 settled. Unread only behind Cloudflare/403: DojoTraders, Emerge Profit, Tradeify rule pages. No new pass beyond Elevate X (Stage A).
+
+## Stage 0, Jx's pasted screening (2026-12-16; third-party, not official pages) + render pass 20
+Jx pasted an outside screening. Standard adopted (matches ours): a firm counts only if (1) Malaysia explicitly permitted, (2) own-coded
+NinjaTrader automation explicitly permitted, (3) breach on end-of-day balance only; unverified firms never enter plan figures.
+Exclusions it lists (third-party, recorded as such): Tradeify (Malaysia), Hola Prime Futures (bots), Emerge Profit (bots), Savius
+(third-party bots), E8 (automation), Apex (automation), The5ers Futures (futures FAQ bans algos), Alpha Funded (Malaysia, automation),
+NexGen (inactive), Precision Funding (closed), Gladiator (no firm), Legends and Goat (Malaysia). All were already unpriced or KILL here.
+To investigate (its list): Swiss Firmup, DojoTraders, PropShopTrader, Elevate X Atlas, Imperial Trader Funding, Humble Futures Funding,
+OneUp Trader. Render pass 20 retries their official domains as given (no workaround of any security check).
