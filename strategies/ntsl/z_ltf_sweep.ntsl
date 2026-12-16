@@ -1,0 +1,286 @@
+// Z (ltf_sweep, frozen default settings) for BlackArrow / Nelogica NTSL. DRAFT: not yet compiled.
+// Line-by-line translation of scripts/zport_reference.py::z_day, which reproduces
+// strategies/ltf_sweep.generate_orders on 3,514 of 3,514 days (docs/jx_runs/zport_reference.txt).
+//
+// Chart: NQ or MNQ, 1-minute candles, full electronic session (the 15-minute pool before 09:30 ET needs pre-open bars).
+// Automation: "Send orders at the close of the candle" + "execute only at candle close or position update".
+// Spec and test plan: docs/ZPORT_NTSL_SPEC.md.
+//
+// Design rule: every run rebuilds the whole day from the candles (no state carried between runs except the
+// "already traded today" date), because NTSL may re-run code on past candles (manual 3.x) and global
+// variables would drift.
+
+input
+  RiskUSD(1300.0);       // risk per trade in dollars
+  PointValue(2.0);       // $ per point per contract: MNQ = 2, NQ = 20
+  MaxQty(40);            // firm contract cap (Rev One 50K: 40 micros / 4 minis)
+  ETMinusExch(60);       // minutes to add to exchange (Chicago) time to get New York time
+  Tick(0.25);            // NQ/MNQ tick
+  StopSlipPts(5.0);
+  LateMode(1);           // 1 = the research book's "1 minute late" variant: the order starts one candle after the CHoCH
+                         // close and is skipped when price is already beyond the entry then (backtest premise rule);
+                         // 0 = order from the CHoCH close with no premise check (takes the trades the book skips)      // stop-limit protection: the protective stop's limit sits this many points beyond the stop
+
+var
+  // per-candle series: time (ET minutes from midnight, candle OPEN) and date, so past candles can be read back
+  sMin : Float;
+  sDate : Float;
+  // today's session candles 09:30-16:00 ET, oldest first
+  bH, bL, bC, bPH, bPL : array[0..450] of Float;
+  bM : array[0..450] of Integer;
+  nB : Integer;
+  // 15-minute clock buckets of today (index = minute div 15), built from all of today's candles
+  qH, qL : array[0..100] of Float;
+  qOK : array[0..100] of Boolean;
+  // detectors
+  fvB, fvD : array[0..450] of Integer;
+  fvM : array[0..450] of Float;
+  nF : Integer;
+  swB, swD : array[0..450] of Integer;
+  swX : array[0..450] of Float;
+  swOpen : array[0..450] of Boolean;
+  nS : Integer;
+  pendHi, pendLo : Float;
+  hasHi, hasLo : Boolean;
+  trend, chochDir : Integer;
+  // working
+  i, j, k, q, m, back, g, s, d, p, cnt : Integer;
+  okH, okL, found, sweeping, touched, premise, canEnter : Boolean;
+  ent, stp, tgt, risk, ext, x : Float;
+  oDir, oFrom : Integer;
+  oEnt, oStp, oTgt : Float;
+  qty : Integer;
+  today : Integer;
+  tradedDate : Integer;   // global: date of the last day a position was seen (belt; the touch check below is the rule)
+
+begin
+  // ---- 0. stamp this candle's ET time and date into series so later runs can read them back
+  sMin := TimeToMinutes(TimeExchange) + ETMinusExch;
+  sDate := Date;
+  today := Date;
+
+  if HasPosition then
+    tradedDate := today;
+
+  // ---- 1. collect today's candles (walk back while the date is today); fill 15m buckets and the session arrays
+  for q := 0 to 100 do
+  begin
+    qOK[q] := False;
+    qH[q] := 0;
+    qL[q] := 0;
+  end;
+  back := 0;
+  while (back < CurrentBar) and (back < 1400) and (sDate[back] = today) do
+    back := back + 1;
+  // back = number of today's candles up to and including this one; index back-1 is the oldest
+  nB := 0;
+  for k := back - 1 downto 0 do
+  begin
+    m := sMin[k];
+    q := Floor(m / 15);
+    if not qOK[q] then
+    begin
+      qOK[q] := True;
+      qH[q] := High[k];
+      qL[q] := Low[k];
+    end
+    else
+    begin
+      qH[q] := Max(qH[q], High[k]);
+      qL[q] := Min(qL[q], Low[k]);
+    end;
+    if (m >= 570) and (m <= 960) then
+    begin
+      bH[nB] := High[k];
+      bL[nB] := Low[k];
+      bC[nB] := Close[k];
+      bM[nB] := m;
+      nB := nB + 1;
+    end;
+  end;
+  // pool for a session candle = extreme of the 4 previous non-empty 15m buckets (strategy: rolling(4).shift(1)
+  // over the resampled 15m candles, which skip empty buckets)
+  for i := 0 to nB - 1 do
+  begin
+    q := Floor(bM[i] / 15);
+    bPH[i] := 0;
+    bPL[i] := 0;
+    cnt := 0;
+    p := q - 1;
+    while (p >= 0) and (cnt < 4) do
+    begin
+      if qOK[p] then
+      begin
+        if cnt = 0 then begin bPH[i] := qH[p]; bPL[i] := qL[p]; end
+        else begin bPH[i] := Max(bPH[i], qH[p]); bPL[i] := Min(bPL[i], qL[p]); end;
+        cnt := cnt + 1;
+      end;
+      p := p - 1;
+    end;
+    if cnt < 4 then begin bPH[i] := 0; bPL[i] := 0; end;
+  end;
+
+  // ---- 2. run Z over today's session candles (scripts/zport_reference.py::z_day)
+  found := False;
+  hasHi := False;
+  hasLo := False;
+  trend := 0;
+  nF := 0;
+  nS := 0;
+  sweeping := True;
+  i := 0;
+  while (i < nB) and (not found) do
+  begin
+    // 2a. structure break at candle i (before absorbing the swing confirmed at i)
+    chochDir := 0;
+    if hasHi and (bC[i] > pendHi) then
+    begin
+      if trend < 0 then chochDir := 1;
+      trend := 1;
+      hasHi := False;
+    end
+    else if hasLo and (bC[i] < pendLo) then
+    begin
+      if trend > 0 then chochDir := -1;
+      trend := -1;
+      hasLo := False;
+    end;
+    // 2b. swing (2 candles each side, strict) at j = i - 2, known now
+    j := i - 2;
+    if j >= 2 then
+    begin
+      okH := (bH[j] > bH[j - 1]) and (bH[j] > bH[j - 2]) and (bH[j] > bH[j + 1]) and (bH[j] > bH[j + 2]);
+      okL := (bL[j] < bL[j - 1]) and (bL[j] < bL[j - 2]) and (bL[j] < bL[j + 1]) and (bL[j] < bL[j + 2]);
+      if okH then begin pendHi := bH[j]; hasHi := True; end;
+      if okL then begin pendLo := bL[j]; hasLo := True; end;
+    end;
+    // 2c. fair value gap confirmed by candle i (size >= 0.5)
+    if i >= 2 then
+    begin
+      if (bL[i] > bH[i - 2]) and (bL[i] - bH[i - 2] >= 0.5) then
+      begin
+        fvB[nF] := i; fvD[nF] := 1; fvM[nF] := (bL[i] + bH[i - 2]) / 2; nF := nF + 1;
+      end
+      else if (bH[i] < bL[i - 2]) and (bL[i - 2] - bH[i] >= 0.5) then
+      begin
+        fvB[nF] := i; fvD[nF] := -1; fvM[nF] := (bL[i - 2] + bH[i]) / 2; nF := nF + 1;
+      end;
+    end;
+    // 2d. a CHoCH at i is the first one for every open same-direction sweep inside its 29-minute window
+    if chochDir <> 0 then
+    begin
+      for s := 0 to nS - 1 do
+      begin
+        if (not found) and swOpen[s] and (swD[s] = chochDir) and (bM[i] > bM[swB[s]])
+           and (bM[i] + 1 <= bM[swB[s]] + 30) then
+        begin
+          swOpen[s] := False;
+          d := swD[s];
+          // latest same-direction gap after the sweep, up to this candle
+          g := -1;
+          for k := 0 to nF - 1 do
+            if (fvD[k] = d) and (bM[fvB[k]] > bM[swB[s]]) and (fvB[k] <= i) then g := k;
+          if g >= 0 then
+          begin
+            ent := fvM[g];
+            ext := swX[s];
+            for k := swB[s] to i do
+            begin
+              if d > 0 then ext := Min(ext, bL[k]) else ext := Max(ext, bH[k]);
+            end;
+            if d > 0 then stp := ext - 1.0 else stp := ext + 1.0;
+            risk := ABS(ent - stp);
+            if ((d > 0) and (stp < ent)) or ((d < 0) and (stp > ent)) then
+              if (risk >= 1.0) and (risk <= 120.0) and (bM[i] + 1 <= 930) then
+              begin
+                found := True;
+                oDir := d;
+                oFrom := bM[i] + 1;            // order valid from the CHoCH candle close (ET minutes)
+                oEnt := ent;
+                oStp := stp;
+                oTgt := ent + d * risk;         // 1R target
+              end;
+          end;
+        end;
+      end;
+    end;
+    // 2e. close sweeps whose window has passed
+    for s := 0 to nS - 1 do
+      if swOpen[s] and not (bM[i] + 1 < bM[swB[s]] + 30) then swOpen[s] := False;
+    // 2f. new sweep at candle i (only up to 15:00 ET; pool high checked first)
+    if sweeping and (bM[i] > 900) then sweeping := False;
+    if sweeping and (not found) and (bPH[i] > 0) then
+    begin
+      if (bH[i] > bPH[i] + 0.25) and (bC[i] < bPH[i]) then
+      begin
+        swB[nS] := i; swD[nS] := -1; swX[nS] := bH[i]; swOpen[nS] := True; nS := nS + 1;
+      end
+      else if (bL[i] < bPL[i] - 0.25) and (bC[i] > bPL[i]) then
+      begin
+        swB[nS] := i; swD[nS] := 1; swX[nS] := bL[i]; swOpen[nS] := True; nS := nS + 1;
+      end;
+    end;
+    i := i + 1;
+  end;
+
+  // ---- 3. orders (this run happens at the close of the current candle, whose open minute is sMin)
+  canEnter := False;
+  if found then
+  begin
+    // the live bot's grid: entry buy rounds down / sell rounds up to the tick; brackets in whole ticks
+    // (same as snap_orders in scripts/audit_w_20261207.py: stop and target each rounded to whole ticks from the snapped entry)
+    if oDir > 0 then oEnt := Floor(oEnt / Tick) * Tick else oEnt := Ceiling(oEnt / Tick) * Tick;
+    risk := Round(ABS(oEnt - oStp) / Tick) * Tick;
+    x := Round(ABS(oEnt - oTgt) / Tick) * Tick;
+    if (risk < Tick) or (x < Tick) then found := False;
+    if oDir > 0 then begin oStp := oEnt - risk; oTgt := oEnt + x; end
+    else begin oStp := oEnt + risk; oTgt := oEnt - x; end;
+    qty := 0;
+    if risk >= Tick then qty := Floor(RiskUSD / (risk * PointValue));
+    if qty > MaxQty then qty := MaxQty;
+    // one trade per day without trusting stored state: once any candle since the order's start traded one tick
+    // through the entry (the production fill rule), the day's trade has happened, so no new entry is sent
+    // LateMode: the order's first candle is oFrom + 1; the book skips it when that candle OPENS beyond the entry.
+    // At the close of candle oFrom (when the first send happens) that open is not known yet, so candle oFrom's
+    // close stands in for it (normally the same price or one tick apart).
+    if LateMode = 1 then oFrom := oFrom + 1;
+    touched := False;
+    premise := False;
+    for k := 0 to nB - 1 do
+    begin
+      if bM[k] >= oFrom then
+      begin
+        if (oDir > 0) and (bL[k] <= oEnt - Tick) then touched := True;
+        if (oDir < 0) and (bH[k] >= oEnt + Tick) then touched := True;
+      end;
+      if (LateMode = 1) and (bM[k] = oFrom - 1) then
+      begin
+        if (oDir > 0) and (bC[k] < oEnt) then premise := True;
+        if (oDir < 0) and (bC[k] > oEnt) then premise := True;
+      end;
+    end;
+    canEnter := found and (not touched) and (not premise) and (qty >= 1) and (sMin + 1 >= oFrom) and (sMin + 1 < 930);
+  end;
+
+  if HasPosition then
+  begin
+    // exits re-sent every candle (cover orders live one candle); flat at 16:00 ET
+    if sMin >= 959 then
+      ClosePosition
+    else if IsBought then
+    begin
+      SellToCoverStop(oStp, oStp - StopSlipPts, ABS(Position));
+      SellToCoverLimit(oTgt, ABS(Position));
+    end
+    else if IsSold then
+    begin
+      BuyToCoverStop(oStp, oStp + StopSlipPts, ABS(Position));
+      BuyToCoverLimit(oTgt, ABS(Position));
+    end;
+  end
+  else if canEnter and (tradedDate <> today) then
+  begin
+    // entry limit, re-sent every candle until filled or 15:30 ET (an unsent order is cancelled after one candle)
+    if oDir > 0 then BuyLimit(oEnt, qty) else SellShortLimit(oEnt, qty);
+  end;
+end;

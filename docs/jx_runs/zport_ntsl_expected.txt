@@ -1,0 +1,9 @@
+ZPORT-NTSL expected trades (LateMode=1, $1,300, cap 40 micros) 2024-01-01..2026-11-01: orders 726, late-book trades 539, port trades 541
+      1  book trade, port none (proxy_skip)
+    114  no trade either (book expired, port expired)
+     70  no trade either (book premise_failed, port proxy_skip)
+      3  port trade, book none (book premise_failed)
+    533  same trade
+      5  same trade, exit at 16:00:00 (timeexit)
+late book net $2,556; port net $8 (timeexit at the book's price)
+wrote docs/jx_runs/zport_ntsl_expected.csv

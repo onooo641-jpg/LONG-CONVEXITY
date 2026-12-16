@@ -2346,3 +2346,11 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   Algo account pays nothing (testing only), so Swiss Firmup stays blocked on platform; tradeshield.com does not resolve from
   GitHub's servers, so TradeShield stays unverified. Rev One's port question narrowed to two NTSL features (variable order
   size; a limit order that rests across bars); Z's signals are all decided at 1m bar close, so bar-close evaluation suffices.
+- **2026-12-16 ZPORT-NTSL (Rev One needs Z on BlackArrow).** Draft NTSL port written: `strategies/ntsl/z_ltf_sweep.ntsl`,
+  spec `docs/ZPORT_NTSL_SPEC.md`, gate `docs/PREREG_ZPORT_NTSL_20261216.md`. Z rewritten candle by candle matches the
+  research orders on 3,514/3,514 days. NTSL sends at a candle's close and cannot see the next open, so the port runs as
+  the book's "1 minute late" variant (on time would either give up 66 first-minute fills worth +$4,946 in 2024-26 or take
+  the trades the book skips). Port vs late book 2024-26: 538 of 542 trades identical. Rev One x5 on the port's own trades:
+  $39,220/yr, cash $13,748, ROI 285% (was $38,799, 286%), still a close-only upper bound. Next (Jx only): paste the file into
+  BlackArrow's strategy editor, compile, backtest NQ/MNQ 1-minute 2024-26, export the trade list; we compare it with
+  `docs/jx_runs/zport_ntsl_expected.csv` (98% bar). Not compiled here (no NTSL compiler outside Profit/BlackArrow).

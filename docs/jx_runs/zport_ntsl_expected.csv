@@ -1,0 +1,727 @@
+date_et,first_candle_et,side,entry,stop,target,qty_micros,port_fill_et,port_exit_et,port_exit_reason,port_net,book_result,book_net,class
+2024-01-02,10:01,BUY,16740.25,16718.5,16762.0,29,10:15,10:28,stop,-1311.96,stop,-1311.96,same trade
+2024-01-03,10:53,BUY,16567.75,16553.0,16582.5,40,11:40,11:46,target,1130.4,target,1130.4,same trade
+2024-01-04,09:56,BUY,16481.0,16442.25,16519.75,16,09:56,10:13,target,1220.16,target,1220.16,same trade
+2024-01-05,10:17,SELL,16474.5,16556.25,16392.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-01-08,10:39,SELL,16632.5,16657.0,16607.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-01-09,10:06,SELL,16684.0,16714.0,16653.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-01-10,10:14,BUY,16828.0,16800.5,16855.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-01-11,15:10,SELL,16964.25,16984.75,16943.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-01-12,10:32,BUY,16964.5,16934.25,16994.75,21,10:37,10:49,stop,-1307.04,stop,-1307.04,same trade
+2024-01-15,11:46,SELL,16974.0,16980.0,16968.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-01-16,09:57,BUY,16873.25,16854.0,16892.75,33,14:16,14:27,target,1246.08,target,1246.08,same trade
+2024-01-17,10:09,BUY,16732.0,16688.25,16776.0,14,10:10,10:41,target,1214.64,target,1214.64,same trade
+2024-01-18,10:04,SELL,17024.5,17055.25,16993.75,21,10:17,10:37,stop,-1328.04,stop,-1328.04,same trade
+2024-01-19,10:09,SELL,17202.75,17233.75,17171.75,20,10:16,10:55,stop,-1274.8,stop,-1274.8,same trade
+2024-01-22,10:05,SELL,17531.5,17582.5,17480.25,12,10:09,10:30,target,1215.12,target,1215.12,same trade
+2024-01-23,11:46,BUY,17441.5,17426.5,17456.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-01-24,10:57,SELL,17742.5,17766.0,17719.0,27,11:00,11:06,target,1235.52,target,1235.52,same trade
+2024-01-25,10:10,BUY,17676.5,17648.25,17705.0,23,12:08,12:35,stop,-1339.52,stop,-1339.52,same trade
+2024-01-26,10:23,BUY,17535.75,17503.0,17568.5,19,12:48,14:51,target,1220.94,target,1220.94,same trade
+2024-01-29,11:12,BUY,17536.0,17520.5,17551.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-01-30,10:33,BUY,17645.5,17630.25,17661.0,40,10:41,10:45,stop,-1289.6,stop,-1289.6,same trade
+2024-01-31,13:30,SELL,17384.5,17404.5,17364.5,32,13:31,14:00,target,1240.32,target,1240.32,same trade
+2024-02-01,10:06,BUY,17299.5,17269.0,17330.0,21,10:53,11:00,stop,-1317.54,stop,-1317.54,same trade
+2024-02-02,11:03,SELL,17647.5,17667.75,17627.25,32,11:12,11:29,stop,-1351.68,stop,-1351.68,same trade
+2024-02-05,11:43,SELL,17634.25,17645.75,17622.75,40,11:45,11:48,stop,-989.6,stop,-989.6,same trade
+2024-02-06,10:35,BUY,17617.25,17598.0,17636.5,33,10:52,10:55,target,1229.58,target,1229.58,same trade
+2024-02-07,09:50,BUY,17738.75,17718.5,17759.25,32,09:55,10:09,target,1272.32,target,1272.32,same trade
+2024-02-08,10:32,SELL,17846.75,17867.0,17826.25,32,10:33,10:48,stop,-1351.68,stop,-1351.68,same trade
+2024-02-09,10:07,SELL,17938.5,17952.75,17924.0,40,10:08,10:16,stop,-1209.6,stop,-1209.6,same trade
+2024-02-12,09:57,BUY,18033.0,18006.25,18059.75,24,09:59,10:44,target,1254.24,target,1254.24,same trade
+2024-02-13,09:56,BUY,17650.0,17585.75,17714.5,10,10:04,10:25,target,1277.6,target,1277.6,same trade
+2024-02-14,11:24,BUY,17718.25,17703.0,17733.5,40,12:00,12:02,stop,-1289.6,stop,-1289.6,same trade
+2024-02-15,10:09,BUY,17819.75,17802.75,17836.75,38,10:28,10:39,target,1244.88,target,1244.88,same trade
+2024-02-16,10:11,BUY,17757.25,17716.0,17798.75,15,10:12,10:39,target,1226.4,target,1226.4,same trade
+2024-02-19,10:01,SELL,17798.0,17808.5,17787.5,40,10:05,10:17,target,790.4,target,790.4,same trade
+2024-02-20,10:45,BUY,17499.5,17481.0,17518.25,35,12:00,12:08,stop,-1355.9,stop,-1355.9,same trade
+2024-02-21,09:58,BUY,17463.75,17447.25,17480.5,39,10:01,10:02,target,1258.14,target,1258.14,same trade
+2024-02-22,10:45,SELL,17948.5,17976.0,17920.75,23,11:11,11:35,stop,-1305.02,stop,-1305.02,same trade
+2024-02-23,10:17,BUY,18076.0,18053.25,18099.0,28,10:17,10:23,stop,-1322.72,stop,-1322.72,same trade
+2024-02-26,10:09,BUY,17989.5,17965.0,18014.25,26,13:34,13:59,target,1254.76,target,1254.76,same trade
+2024-02-27,11:49,BUY,17976.5,17964.0,17989.0,40,12:22,12:25,stop,-1069.6,stop,-1069.6,same trade
+2024-02-28,10:10,BUY,17894.75,17875.0,17914.75,32,10:27,10:31,target,1240.32,target,1240.32,same trade
+2024-02-29,11:16,BUY,17999.5,17972.5,18026.5,24,11:21,11:30,stop,-1337.76,stop,-1337.76,same trade
+2024-03-01,10:34,SELL,18164.25,18197.75,18130.75,19,10:35,10:56,stop,-1306.06,stop,-1306.06,same trade
+2024-03-04,09:58,BUY,18299.25,18289.25,18309.25,40,09:58,10:00,stop,-869.6,stop,-869.6,same trade
+2024-03-05,12:00,BUY,17923.5,17906.5,17940.75,38,13:18,13:37,stop,-1358.12,stop,-1358.12,same trade
+2024-03-06,09:49,SELL,18096.5,18115.75,18077.0,33,11:01,11:32,target,1246.08,target,1246.08,same trade
+2024-03-07,10:07,BUY,18174.75,18126.25,18223.5,13,10:08,10:15,target,1251.38,target,1251.38,same trade
+2024-03-08,10:37,SELL,18413.0,18437.5,18388.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-03-11,10:20,BUY,17920.25,17889.5,17951.0,21,10:21,10:30,target,1265.46,target,1265.46,same trade
+2024-03-12,09:57,BUY,17976.0,17930.5,18021.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-03-13,10:53,SELL,18368.0,18385.5,18350.5,37,13:01,13:08,stop,-1359.38,stop,-1359.38,same trade
+2024-03-14,10:13,BUY,18235.75,18207.25,18264.25,22,13:11,13:51,target,1226.72,target,1226.72,same trade
+2024-03-15,09:54,BUY,18119.25,18069.0,18169.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-03-18,09:54,SELL,18328.0,18362.75,18293.0,18,10:07,10:25,stop,-1282.32,stop,-1282.32,same trade
+2024-03-19,11:01,SELL,18128.25,18147.75,18108.75,33,11:04,11:24,target,1246.08,target,1246.08,same trade
+2024-03-20,12:25,BUY,18264.0,18252.0,18276.25,40,12:31,12:38,target,930.4,target,930.4,same trade
+2024-03-21,10:10,BUY,18639.75,18625.0,18654.75,40,10:14,10:15,target,1150.4,target,1150.4,same trade
+2024-03-22,10:28,SELL,18536.5,18566.0,18506.75,22,10:30,10:40,target,1281.72,target,1281.72,same trade
+2024-03-25,12:02,SELL,18545.75,18554.5,18537.0,40,13:26,13:43,stop,-769.6,stop,-769.6,same trade
+2024-03-26,10:27,SELL,18594.5,18606.0,18582.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-03-27,10:17,BUY,18409.0,18377.5,18440.5,20,10:25,10:38,target,1235.2,target,1235.2,same trade
+2024-03-28,10:10,SELL,18514.75,18539.75,18489.5,26,10:36,11:07,target,1280.76,target,1280.76,same trade
+2024-04-01,10:04,SELL,18594.5,18608.0,18580.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-04-02,10:01,BUY,18243.25,18222.25,18264.25,30,10:01,10:02,target,1222.8,target,1222.8,same trade
+2024-04-03,11:40,SELL,18436.0,18452.75,18419.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-04-04,13:04,SELL,18553.25,18567.25,18539.0,40,13:09,13:32,target,1090.4,target,1090.4,same trade
+2024-04-05,10:09,SELL,18200.5,18232.75,18168.0,20,10:09,10:12,stop,-1324.8,stop,-1324.8,same trade
+2024-04-08,09:50,BUY,18274.0,18236.5,18311.75,17,09:50,10:01,target,1262.42,target,1262.42,same trade
+2024-04-09,10:04,BUY,18392.5,18334.25,18450.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-04-10,12:05,BUY,18136.75,18124.25,18149.5,40,12:12,12:25,target,970.4,target,970.4,same trade
+2024-04-11,11:30,SELL,18256.75,18278.0,18235.5,30,11:31,11:41,stop,-1327.2,stop,-1327.2,same trade
+2024-04-12,11:19,BUY,18213.0,18192.25,18233.75,31,12:19,12:31,stop,-1340.44,stop,-1340.44,same trade
+2024-04-15,11:29,BUY,18170.25,18157.5,18183.0,40,12:22,12:23,stop,-1089.6,stop,-1089.6,same trade
+2024-04-16,09:58,BUY,17871.25,17821.0,17921.75,12,10:07,10:15,target,1197.12,target,1197.12,same trade
+2024-04-17,10:27,BUY,17826.5,17807.25,17845.75,33,10:36,10:48,target,1229.58,target,1229.58,same trade
+2024-04-18,11:06,SELL,17713.25,17732.0,17694.5,34,11:08,11:11,stop,-1334.16,stop,-1334.16,same trade
+2024-04-19,11:49,BUY,17332.0,17307.5,17356.5,26,11:51,11:55,stop,-1319.24,stop,-1319.24,same trade
+2024-04-22,10:08,SELL,17301.0,17319.0,17282.75,36,13:06,13:24,stop,-1358.64,stop,-1358.64,same trade
+2024-04-23,10:04,SELL,17478.0,17528.75,17427.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-04-24,09:55,SELL,17781.75,17796.5,17766.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-04-25,10:07,BUY,17352.0,17318.0,17386.0,19,10:52,11:03,target,1268.44,target,1268.44,same trade
+2024-04-26,11:12,SELL,17838.5,17887.25,17789.5,13,11:14,13:00,stop,-1290.12,stop,-1290.12,same trade
+2024-04-29,11:57,BUY,17874.5,17843.75,17905.25,21,13:06,13:21,target,1265.46,target,1265.46,same trade
+2024-04-30,10:13,SELL,17871.25,17896.25,17846.0,26,10:15,10:27,target,1280.76,target,1280.76,same trade
+2024-05-01,10:29,BUY,17446.0,17424.75,17467.25,30,11:10,11:17,stop,-1327.2,stop,-1327.2,same trade
+2024-05-02,09:58,BUY,17500.75,17482.0,17519.75,34,09:59,10:00,stop,-1334.16,stop,-1334.16,same trade
+2024-05-03,10:03,SELL,17994.25,18051.25,17937.0,11,11:53,16:00,time_exit,-420.64,time_exit,-420.64,"same trade, exit at 16:00:00 (timeexit)"
+2024-05-06,10:13,SELL,18100.5,18118.0,18082.75,37,10:15,10:18,target,1267.62,target,1267.62,same trade
+2024-05-07,11:25,SELL,18248.25,18264.75,18231.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-05-08,10:14,SELL,18167.75,18180.0,18155.5,40,10:16,10:20,stop,-1049.6,stop,-1049.6,same trade
+2024-05-09,11:15,SELL,18221.25,18232.25,18210.25,40,11:15,11:30,stop,-949.6,stop,-949.6,same trade
+2024-05-10,10:02,SELL,18336.75,18349.0,18324.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-05-13,10:01,BUY,18273.0,18251.25,18295.0,29,11:30,11:54,target,1240.04,target,1240.04,same trade
+2024-05-14,12:38,BUY,18307.75,18301.75,18313.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-05-15,12:02,SELL,18597.25,18606.0,18588.5,40,12:10,12:26,stop,-769.6,stop,-769.6,same trade
+2024-05-16,10:08,SELL,18706.5,18717.5,18695.5,40,10:19,10:23,stop,-949.6,stop,-949.6,same trade
+2024-05-17,10:04,BUY,18634.5,18619.5,18649.5,40,10:06,10:21,target,1150.4,target,1150.4,same trade
+2024-05-20,13:46,BUY,18744.75,18734.5,18755.25,40,13:49,14:08,stop,-889.6,stop,-889.6,same trade
+2024-05-21,10:46,SELL,18748.5,18759.75,18737.25,40,10:50,11:01,stop,-969.6,stop,-969.6,same trade
+2024-05-22,10:09,SELL,18820.25,18833.75,18806.75,40,10:12,10:22,target,1030.4,target,1030.4,same trade
+2024-05-23,10:12,BUY,18871.25,18837.0,18905.5,18,10:21,10:32,target,1210.68,target,1210.68,same trade
+2024-05-24,09:56,SELL,18744.25,18788.25,18700.25,14,09:56,10:00,stop,-1256.36,stop,-1256.36,same trade
+2024-05-27,12:09,SELL,18937.75,18942.25,18933.25,40,12:13,12:15,stop,-429.6,stop,-429.6,same trade
+2024-05-28,10:04,BUY,18853.75,18838.0,18869.5,40,14:32,14:36,stop,-1329.6,stop,-1329.6,same trade
+2024-05-29,10:58,SELL,18868.0,18880.75,18855.25,40,10:59,11:06,target,970.4,target,970.4,same trade
+2024-05-30,10:24,BUY,18713.0,18683.25,18742.75,21,10:26,10:35,stop,-1286.04,stop,-1286.04,same trade
+2024-05-31,12:32,BUY,18258.0,18240.25,18275.75,36,12:37,12:39,target,1233.36,target,1233.36,same trade
+2024-06-03,09:52,SELL,18734.25,18756.5,18712.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-06-04,10:02,BUY,18608.0,18578.5,18637.5,22,10:05,10:14,stop,-1336.28,stop,-1336.28,same trade
+2024-06-05,11:28,SELL,18967.0,18982.75,18951.0,40,11:29,11:42,stop,-1329.6,stop,-1329.6,same trade
+2024-06-06,11:53,BUY,19065.75,19051.0,19080.5,40,11:55,12:16,stop,-1249.6,stop,-1249.6,same trade
+2024-06-07,10:12,SELL,19035.25,19066.0,19004.5,21,10:12,10:37,stop,-1328.04,stop,-1328.04,same trade
+2024-06-10,09:58,BUY,19007.75,18976.75,19038.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-06-11,11:05,SELL,19129.75,19138.0,19121.5,40,13:04,13:06,target,610.4,target,610.4,same trade
+2024-06-12,10:46,SELL,19518.25,19547.75,19488.75,22,10:47,10:55,target,1270.72,target,1270.72,same trade
+2024-06-13,10:41,BUY,19586.25,19533.75,19638.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-06-14,10:33,SELL,19627.0,19648.5,19605.5,30,10:50,11:02,target,1252.8,target,1252.8,same trade
+2024-06-17,09:59,BUY,19677.25,19639.5,19715.0,17,10:27,11:00,target,1262.42,target,1262.42,same trade
+2024-06-18,09:59,BUY,19914.0,19888.75,19939.25,25,09:59,10:45,stop,-1306.0,stop,-1306.0,same trade
+2024-06-19,10:49,BUY,20234.75,20232.5,20237.25,40,10:53,10:56,target,150.4,target,150.4,same trade
+2024-06-20,12:42,BUY,20033.25,20010.5,20056.25,28,13:03,13:06,stop,-1322.72,stop,-1322.72,same trade
+2024-06-21,10:00,BUY,19935.5,19913.25,19958.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-06-24,09:56,BUY,19907.5,19865.75,19949.25,15,10:28,10:43,stop,-1278.6,stop,-1278.6,same trade
+2024-06-25,10:02,BUY,19819.75,19796.75,19842.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-06-26,10:29,SELL,19993.75,20025.0,19962.25,20,10:36,11:02,target,1235.2,target,1235.2,same trade
+2024-06-27,10:34,SELL,20085.25,20117.75,20052.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-06-28,10:38,SELL,20229.0,20274.25,20183.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-07-01,09:59,BUY,19861.5,19840.25,19882.75,30,10:11,10:12,stop,-1327.2,stop,-1327.2,same trade
+2024-07-02,10:12,SELL,20064.5,20096.75,20032.0,20,10:30,10:40,stop,-1324.8,stop,-1324.8,same trade
+2024-07-03,11:06,SELL,20306.5,20321.75,20291.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-07-04,11:02,BUY,20374.5,20368.75,20380.5,40,12:13,12:27,target,430.4,target,430.4,same trade
+2024-07-05,11:01,SELL,20536.0,20553.0,20519.0,38,11:06,11:10,stop,-1358.12,stop,-1358.12,same trade
+2024-07-08,09:45,BUY,20633.25,20599.5,20667.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-07-09,10:08,SELL,20738.5,20763.25,20713.5,26,10:08,10:12,stop,-1332.24,stop,-1332.24,same trade
+2024-07-10,10:20,SELL,20774.0,20797.5,20750.5,27,10:20,10:23,target,1235.52,target,1235.52,same trade
+2024-07-11,12:10,BUY,20487.0,20453.25,20520.75,19,12:15,12:33,target,1258.94,target,1258.94,same trade
+2024-07-12,11:25,SELL,20647.5,20667.25,20627.5,32,11:28,11:58,target,1240.32,target,1240.32,same trade
+2024-07-15,09:46,SELL,20637.75,20667.25,20608.0,22,09:48,09:50,target,1281.72,target,1281.72,same trade
+2024-07-16,09:46,SELL,20656.0,20685.5,20626.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-07-17,11:11,BUY,20115.5,20094.5,20136.5,30,11:11,11:16,stop,-1312.2,stop,-1312.2,same trade
+2024-07-18,09:52,BUY,20044.75,20025.0,20064.75,32,09:52,09:54,stop,-1319.68,stop,-1319.68,same trade
+2024-07-19,09:49,SELL,19917.25,19958.0,19876.25,15,09:50,10:00,target,1211.4,target,1211.4,same trade
+2024-07-22,09:59,SELL,20008.25,20027.75,19988.5,33,10:39,10:49,target,1262.58,target,1262.58,same trade
+2024-07-23,10:32,SELL,20024.75,20040.5,20008.75,40,11:11,11:13,stop,-1329.6,stop,-1329.6,same trade
+2024-07-24,13:08,BUY,19325.5,19307.5,19343.75,36,13:54,14:03,stop,-1358.64,stop,-1358.64,same trade
+2024-07-25,11:07,SELL,19183.0,19219.0,19146.75,18,11:07,11:11,stop,-1327.32,stop,-1327.32,same trade
+2024-07-26,10:25,BUY,19093.25,19044.25,19142.5,13,10:31,10:47,stop,-1296.62,stop,-1296.62,same trade
+2024-07-29,11:28,BUY,19165.5,19145.25,19185.75,32,11:30,11:31,stop,-1351.68,stop,-1351.68,same trade
+2024-07-30,09:46,SELL,19287.5,19320.75,19254.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-07-31,10:52,SELL,19454.25,19495.0,19413.5,15,10:59,11:30,stop,-1248.6,stop,-1248.6,same trade
+2024-08-01,10:07,SELL,19621.5,19683.0,19560.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-08-02,12:12,SELL,18572.5,18631.0,18513.75,11,12:19,12:41,stop,-1306.14,stop,-1306.14,same trade
+2024-08-05,10:30,SELL,17933.75,18028.5,17838.75,6,10:34,10:38,stop,-1147.44,stop,-1147.44,same trade
+2024-08-06,09:54,BUY,18037.0,17965.0,18109.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-08-07,12:22,BUY,18394.5,18279.25,18510.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-08-08,10:01,BUY,18157.0,18063.25,18250.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-08-09,11:31,SELL,18538.0,18579.75,18496.0,15,11:47,11:56,target,1241.4,target,1241.4,same trade
+2024-08-12,10:07,BUY,18562.0,18522.5,18601.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-08-13,10:20,SELL,18885.25,18923.5,18847.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-08-14,10:49,BUY,18985.25,18955.25,19015.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-08-15,10:54,SELL,19504.0,19515.75,19492.0,40,11:12,11:15,stop,-1009.6,stop,-1009.6,same trade
+2024-08-16,09:47,SELL,19509.75,19535.5,19483.75,25,09:50,09:59,target,1269.0,target,1269.0,same trade
+2024-08-19,10:10,BUY,19591.25,19559.25,19623.5,20,10:16,10:17,stop,-1314.8,stop,-1314.8,same trade
+2024-08-20,10:13,SELL,19894.5,19926.0,19863.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-08-21,11:06,BUY,19833.75,19801.5,19866.0,20,11:49,12:02,stop,-1324.8,stop,-1324.8,same trade
+2024-08-22,09:57,BUY,19976.5,19943.25,20009.75,19,09:59,10:06,stop,-1296.56,stop,-1296.56,same trade
+2024-08-23,10:48,SELL,19813.0,19902.25,19723.75,7,11:40,11:45,target,1240.82,target,1240.82,same trade
+2024-08-26,10:49,BUY,19533.75,19504.5,19563.25,22,13:46,14:20,target,1270.72,target,1270.72,same trade
+2024-08-27,12:43,SELL,19633.25,19646.0,19620.25,40,12:50,12:51,stop,-1089.6,stop,-1089.6,same trade
+2024-08-28,10:21,BUY,19548.5,19512.25,19584.75,17,10:22,10:25,target,1211.42,target,1211.42,same trade
+2024-08-29,10:11,SELL,19647.25,19686.0,19608.25,16,10:43,10:50,stop,-1267.84,stop,-1267.84,same trade
+2024-08-30,10:18,SELL,19579.25,19629.75,19528.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-09-02,09:57,SELL,19636.25,19646.0,19626.5,40,10:35,10:36,stop,-849.6,stop,-849.6,same trade
+2024-09-03,10:27,BUY,19299.25,19282.0,19316.75,37,10:30,10:31,stop,-1340.88,stop,-1340.88,same trade
+2024-09-04,10:02,SELL,18900.25,18992.25,18808.0,7,10:02,10:10,stop,-1300.18,stop,-1300.18,same trade
+2024-09-05,12:05,BUY,18891.0,18850.25,18932.0,15,12:05,12:25,target,1211.4,target,1211.4,same trade
+2024-09-06,11:02,BUY,18522.75,18504.0,18541.5,34,11:17,11:17,stop,-1334.16,stop,-1334.16,same trade
+2024-09-09,10:22,SELL,18672.0,18721.75,18622.25,13,12:26,13:06,stop,-1316.12,stop,-1316.12,same trade
+2024-09-10,10:28,BUY,18725.5,18685.75,18765.25,16,10:44,10:51,stop,-1299.84,stop,-1299.84,same trade
+2024-09-11,12:46,SELL,18915.25,18941.25,18889.25,25,12:54,12:57,target,1269.0,target,1269.0,same trade
+2024-09-12,10:14,BUY,19263.5,19208.0,19319.25,11,10:35,10:40,target,1212.86,target,1212.86,same trade
+2024-09-13,10:01,SELL,19483.25,19502.5,19463.75,33,10:04,10:07,stop,-1327.92,stop,-1327.92,same trade
+2024-09-16,10:22,SELL,19446.5,19463.0,19429.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-09-17,10:12,BUY,19545.75,19474.25,19617.5,9,10:13,12:18,stop,-1302.66,stop,-1302.66,same trade
+2024-09-18,10:29,BUY,19663.25,19648.75,19677.75,40,11:13,11:22,stop,-1229.6,stop,-1229.6,same trade
+2024-09-19,10:05,BUY,20015.75,19963.0,20068.5,12,10:10,10:17,target,1251.12,target,1251.12,same trade
+2024-09-20,10:39,BUY,20000.75,19966.5,20035.0,18,10:40,10:48,stop,-1264.32,stop,-1264.32,same trade
+2024-09-23,10:16,SELL,20079.0,20106.0,20051.75,24,10:18,10:23,stop,-1337.76,stop,-1337.76,same trade
+2024-09-24,10:48,BUY,19994.75,19952.0,20037.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-09-25,10:28,SELL,20249.25,20272.0,20226.5,28,10:28,10:29,target,1239.28,target,1239.28,same trade
+2024-09-26,14:36,SELL,20339.5,20349.0,20330.0,40,14:39,14:42,target,710.4,target,710.4,same trade
+2024-09-27,09:51,BUY,20333.5,20309.5,20357.5,27,09:56,10:03,target,1262.52,target,1262.52,same trade
+2024-09-30,10:30,BUY,20149.5,20126.5,20172.75,28,14:15,14:17,stop,-1336.72,stop,-1336.72,same trade
+2024-10-01,11:28,BUY,19843.0,19820.0,19866.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-02,10:56,SELL,20017.25,20057.75,19976.5,16,11:02,11:15,stop,-1323.84,stop,-1323.84,same trade
+2024-10-03,12:06,SELL,20047.75,20060.5,20034.75,40,12:22,12:23,target,990.4,target,990.4,same trade
+2024-10-04,13:04,SELL,20156.5,20183.25,20129.5,24,13:14,13:36,target,1266.24,target,1266.24,same trade
+2024-10-07,10:06,BUY,20122.25,20087.5,20157.25,18,10:08,10:15,target,1237.68,target,1237.68,same trade
+2024-10-08,10:59,SELL,20250.0,20274.75,20225.25,26,10:59,11:11,target,1254.76,target,1254.76,same trade
+2024-10-09,12:03,SELL,20442.0,20449.25,20434.75,40,14:28,14:28,stop,-649.6,stop,-649.6,same trade
+2024-10-10,10:07,BUY,20355.0,20315.75,20394.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-11,10:08,BUY,20364.25,20324.5,20404.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-14,10:14,SELL,20651.75,20681.0,20622.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-15,09:52,SELL,20632.0,20660.25,20603.5,23,09:53,10:10,target,1282.48,target,1282.48,same trade
+2024-10-16,10:06,BUY,20235.5,20205.25,20265.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-17,10:16,BUY,20392.0,20365.5,20418.5,24,10:44,10:56,target,1242.24,target,1242.24,same trade
+2024-10-18,09:50,SELL,20484.25,20511.75,20456.5,23,09:54,10:08,stop,-1305.02,stop,-1305.02,same trade
+2024-10-21,10:32,SELL,20523.75,20550.75,20496.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-22,14:11,SELL,20586.5,20603.25,20569.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-10-23,10:30,BUY,20392.75,20345.0,20440.75,13,10:58,11:13,stop,-1264.12,stop,-1264.12,same trade
+2024-10-24,12:21,BUY,20323.5,20260.75,20386.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-10-25,10:40,SELL,20658.0,20708.25,20607.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-10-28,10:10,BUY,20562.25,20527.5,20597.25,18,10:11,10:21,target,1237.68,target,1237.68,same trade
+2024-10-29,11:10,SELL,20593.5,20607.75,20579.25,40,11:14,11:16,stop,-1209.6,stop,-1209.6,same trade
+2024-10-30,11:22,BUY,20626.25,20606.75,20645.75,33,13:27,13:34,stop,-1344.42,stop,-1344.42,same trade
+2024-10-31,10:19,BUY,20163.5,20118.0,20209.0,14,10:26,10:39,stop,-1298.36,stop,-1298.36,same trade
+2024-11-01,10:39,SELL,20255.5,20278.0,20233.0,28,11:14,11:21,target,1225.28,target,1225.28,same trade
+2024-11-04,11:23,SELL,20202.5,20227.75,20177.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-11-05,10:13,SELL,20279.25,20322.25,20236.0,15,10:13,11:01,target,1278.9,target,1278.9,same trade
+2024-11-06,10:44,SELL,20774.0,20810.25,20737.75,17,11:15,11:20,target,1211.42,target,1211.42,same trade
+2024-11-07,10:18,SELL,21111.5,21130.25,21092.5,34,10:18,10:33,target,1249.84,target,1249.84,same trade
+2024-11-08,10:19,BUY,21176.75,21160.25,21193.5,39,10:38,10:41,target,1258.14,target,1258.14,same trade
+2024-11-11,10:13,BUY,21189.25,21154.25,21224.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-11-12,09:51,BUY,21219.5,21181.0,21258.25,16,09:51,10:08,stop,-1259.84,stop,-1259.84,same trade
+2024-11-13,10:30,BUY,21098.25,21055.5,21141.0,15,10:30,11:20,target,1263.9,target,1263.9,same trade
+2024-11-14,10:09,BUY,21097.5,21063.0,21132.0,18,10:09,10:19,stop,-1273.32,stop,-1273.32,same trade
+2024-11-15,09:51,BUY,20714.0,20686.0,20742.25,23,09:54,09:58,stop,-1328.02,stop,-1328.02,same trade
+2024-11-18,10:01,BUY,20517.5,20500.0,20535.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-11-19,14:50,BUY,20717.0,20708.25,20725.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-11-20,12:05,SELL,20694.25,20710.0,20678.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-11-21,10:47,BUY,20564.75,20513.25,20616.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-11-22,09:52,SELL,20811.5,20874.0,20749.0,10,09:54,10:22,target,1237.6,target,1237.6,same trade
+2024-11-25,10:32,BUY,20911.0,20868.25,20953.75,15,10:32,11:31,target,1263.9,target,1263.9,same trade
+2024-11-26,09:58,SELL,20997.5,21025.75,20969.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-11-27,10:22,BUY,20852.5,20788.25,20917.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-11-28,11:22,SELL,20901.75,20910.5,20893.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-11-29,10:48,SELL,20969.25,20982.75,20955.5,40,11:01,11:11,stop,-1149.6,stop,-1149.6,same trade
+2024-12-02,10:52,SELL,21186.25,21205.5,21167.0,33,11:07,11:25,target,1229.58,target,1229.58,same trade
+2024-12-03,10:22,SELL,21207.5,21235.0,21180.0,23,10:35,10:46,target,1236.48,target,1236.48,same trade
+2024-12-04,11:12,SELL,21487.75,21497.75,21477.5,40,12:26,12:30,target,770.4,target,770.4,same trade
+2024-12-05,10:11,BUY,21523.0,21496.75,21549.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-12-06,10:47,SELL,21623.0,21646.25,21599.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-12-09,09:59,SELL,21628.75,21649.75,21607.5,30,10:00,10:11,target,1237.8,target,1237.8,same trade
+2024-12-10,10:28,SELL,21595.25,21607.75,21582.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-12-11,10:20,SELL,21723.25,21737.25,21709.0,40,10:34,10:42,target,1090.4,target,1090.4,same trade
+2024-12-12,10:25,BUY,21671.0,21623.75,21718.25,13,12:00,12:09,target,1212.38,target,1212.38,same trade
+2024-12-13,11:13,BUY,21684.0,21665.5,21702.5,35,11:13,11:16,target,1251.6,target,1251.6,same trade
+2024-12-16,10:54,SELL,22008.0,22025.25,21990.75,37,10:56,10:59,target,1230.62,target,1230.62,same trade
+2024-12-17,10:32,BUY,21992.5,21941.25,22044.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2024-12-18,10:07,BUY,21994.0,21948.0,22040.25,14,10:08,10:45,target,1277.64,target,1277.64,same trade
+2024-12-19,10:15,BUY,21595.75,21514.5,21677.25,8,10:21,10:28,stop,-1313.92,stop,-1313.92,same trade
+2024-12-20,10:03,BUY,21218.75,21164.25,21273.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-12-23,10:34,BUY,21512.75,21475.75,21550.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-12-24,10:22,SELL,21916.75,21942.25,21891.25,25,10:22,10:35,stop,-1318.5,stop,-1318.5,same trade
+2024-12-26,10:23,BUY,21946.75,21913.25,21980.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2024-12-27,10:53,BUY,21586.75,21506.0,21667.75,8,11:01,12:17,stop,-1305.92,stop,-1305.92,same trade
+2024-12-30,10:13,BUY,21294.75,21252.0,21337.75,15,10:17,10:39,target,1271.4,target,1271.4,same trade
+2024-12-31,10:16,BUY,21356.75,21332.5,21381.0,26,11:02,11:04,stop,-1306.24,stop,-1306.24,same trade
+2025-01-02,12:11,SELL,21303.0,21357.75,21248.0,,,,proxy_skip,0.0,target,1196.36,"book trade, port none (proxy_skip)"
+2025-01-03,09:53,SELL,21397.0,21435.5,21358.5,16,10:00,10:01,target,1212.16,target,1212.16,same trade
+2025-01-07,09:58,SELL,21766.0,21807.0,21724.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-01-08,09:51,BUY,21322.75,21288.75,21356.75,19,09:52,09:53,stop,-1325.06,stop,-1325.06,same trade
+2025-01-10,11:45,BUY,20933.0,20884.0,20982.25,13,11:48,12:38,target,1264.38,target,1264.38,same trade
+2025-01-13,10:16,SELL,20795.75,20856.5,20734.75,10,10:18,10:25,target,1207.6,target,1207.6,same trade
+2025-01-14,10:08,BUY,21002.75,20965.25,21040.25,17,10:33,10:38,stop,-1304.58,stop,-1304.58,same trade
+2025-01-15,10:53,SELL,21361.0,21401.75,21320.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-01-16,11:16,SELL,21454.5,21475.75,21433.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-01-17,10:07,BUY,21516.5,21486.0,21547.25,21,10:21,10:26,stop,-1317.54,stop,-1317.54,same trade
+2025-01-20,09:58,SELL,21756.75,21779.75,21733.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-01-21,10:30,BUY,21587.5,21524.75,21650.5,10,10:52,11:08,target,1247.6,target,1247.6,same trade
+2025-01-22,10:52,SELL,22034.5,22043.75,22025.25,40,11:19,11:20,target,690.4,target,690.4,same trade
+2025-01-23,11:10,SELL,21930.5,21948.0,21913.0,37,11:10,11:11,target,1249.12,target,1249.12,same trade
+2025-01-24,10:38,BUY,22001.0,21986.25,22015.75,40,10:38,10:39,stop,-1249.6,stop,-1249.6,same trade
+2025-01-27,10:06,SELL,21299.0,21342.0,21255.75,15,10:07,10:17,target,1278.9,target,1278.9,same trade
+2025-01-28,10:47,SELL,21431.5,21482.75,21380.25,12,10:47,12:00,stop,-1250.88,stop,-1250.88,same trade
+2025-01-29,10:52,BUY,21500.25,21455.0,21545.5,14,10:56,12:24,target,1249.64,target,1249.64,same trade
+2025-01-30,11:23,BUY,21479.75,21418.5,21541.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-01-31,11:09,SELL,21913.5,21967.0,21859.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-02-03,10:24,BUY,21152.75,21112.25,21193.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-02-04,10:55,SELL,21650.25,21681.0,21619.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-02-05,10:16,BUY,21529.75,21500.0,21559.5,21,10:16,10:25,target,1223.46,target,1223.46,same trade
+2025-02-06,10:00,SELL,21803.25,21824.75,21781.75,30,10:08,10:11,stop,-1342.2,stop,-1342.2,same trade
+2025-02-07,09:57,SELL,21948.0,21969.0,21927.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-02-10,09:53,SELL,21793.5,21810.0,21777.0,39,09:59,10:01,stop,-1354.86,stop,-1354.86,same trade
+2025-02-11,12:21,BUY,21739.0,21714.75,21763.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-02-12,11:08,SELL,21710.25,21754.75,21665.5,14,11:10,11:12,target,1235.64,target,1235.64,same trade
+2025-02-14,10:03,SELL,22131.0,22142.5,22119.5,40,10:06,10:07,stop,-989.6,stop,-989.6,same trade
+2025-02-17,11:36,SELL,22242.5,22252.75,22232.0,40,11:45,12:00,target,790.4,target,790.4,same trade
+2025-02-18,10:15,BUY,22181.75,22147.75,22215.75,19,10:16,10:27,stop,-1325.06,stop,-1325.06,same trade
+2025-02-19,12:17,SELL,22246.5,22254.5,22238.5,40,12:53,12:54,stop,-709.6,stop,-709.6,same trade
+2025-02-20,09:46,SELL,22202.25,22226.5,22177.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-02-21,11:01,BUY,21983.5,21939.75,22027.25,14,11:03,11:22,target,1207.64,target,1207.64,same trade
+2025-02-24,11:58,SELL,21596.0,21626.0,21566.0,21,12:02,12:18,stop,-1296.54,stop,-1296.54,same trade
+2025-02-25,11:39,BUY,21012.0,20989.0,21035.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-02-26,10:30,SELL,21322.0,21374.0,21269.75,12,10:32,11:01,stop,-1268.88,stop,-1268.88,same trade
+2025-02-27,10:13,BUY,20996.25,20895.25,21097.5,6,11:59,13:13,target,1207.56,target,1207.56,same trade
+2025-02-28,10:45,SELL,20712.75,20779.0,20646.5,9,10:45,11:16,target,1181.34,target,1181.34,same trade
+2025-03-03,10:22,BUY,20838.25,20759.0,20917.75,8,11:40,11:50,target,1262.08,target,1262.08,same trade
+2025-03-04,12:09,SELL,20318.0,20338.75,20297.0,31,12:11,12:13,target,1263.56,target,1263.56,same trade
+2025-03-05,09:44,BUY,20391.5,20373.5,20409.5,36,09:47,09:47,stop,-1358.64,stop,-1358.64,same trade
+2025-03-06,10:56,SELL,20454.25,20514.25,20394.0,10,11:00,11:22,target,1192.6,target,1192.6,same trade
+2025-03-07,10:00,SELL,20196.75,20243.0,20150.25,14,14:02,14:06,target,1284.64,target,1284.64,same trade
+2025-03-10,11:58,SELL,19616.0,19704.0,19527.75,7,12:02,12:23,target,1226.82,target,1226.82,same trade
+2025-03-11,10:04,SELL,19530.0,19615.0,19444.75,7,10:09,10:14,target,1184.82,target,1184.82,same trade
+2025-03-12,10:07,BUY,19651.25,19579.0,19723.5,8,10:12,10:31,stop,-1169.92,stop,-1169.92,same trade
+2025-03-13,10:05,BUY,19368.0,19323.5,19412.75,14,11:12,11:36,stop,-1270.36,stop,-1270.36,same trade
+2025-03-14,09:59,SELL,19565.5,19621.75,19509.25,11,10:06,10:09,target,1223.86,target,1223.86,same trade
+2025-03-17,10:45,BUY,19718.25,19675.0,19761.75,15,10:51,10:55,stop,-1323.6,stop,-1323.6,same trade
+2025-03-18,10:24,BUY,19475.0,19430.25,19520.0,14,10:26,10:39,target,1242.64,target,1242.64,same trade
+2025-03-19,12:12,SELL,19719.0,19732.5,19705.5,40,14:16,14:17,target,1030.4,target,1030.4,same trade
+2025-03-20,10:32,SELL,20059.0,20087.75,20030.0,22,10:33,10:35,target,1248.72,target,1248.72,same trade
+2025-03-21,10:11,SELL,19698.0,19753.25,19642.75,11,10:13,10:23,stop,-1234.64,stop,-1234.64,same trade
+2025-03-24,10:08,SELL,20276.0,20339.5,20212.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-03-25,09:57,BUY,20399.0,20360.75,20437.25,16,10:00,10:16,target,1204.16,target,1204.16,same trade
+2025-03-26,12:30,BUY,20181.75,20165.25,20198.5,39,12:43,12:52,stop,-1354.86,stop,-1354.86,same trade
+2025-03-27,12:08,BUY,20064.0,20038.0,20090.0,25,12:48,12:50,stop,-1343.5,stop,-1343.5,same trade
+2025-03-28,11:12,BUY,19633.0,19554.0,19712.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-03-31,09:55,BUY,19043.5,18975.75,19111.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-04-01,10:26,BUY,19299.75,19260.25,19339.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-04-02,10:12,SELL,19562.0,19621.75,19502.0,10,10:17,10:32,stop,-1212.4,stop,-1212.4,same trade
+2025-04-03,11:13,BUY,18753.25,18719.0,18787.75,18,15:17,15:29,stop,-1264.32,stop,-1264.32,same trade
+2025-04-04,09:59,BUY,18120.75,18004.5,18237.25,5,10:03,10:12,stop,-1171.2,stop,-1171.2,same trade
+2025-04-07,09:49,BUY,16791.5,16672.5,16910.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-04-08,11:22,BUY,18034.0,17997.0,18071.25,17,11:23,11:24,stop,-1287.58,stop,-1287.58,same trade
+2025-04-09,11:07,BUY,17275.75,17205.0,17346.5,9,11:42,11:47,target,1262.34,target,1262.34,same trade
+2025-04-10,13:09,SELL,18320.5,18438.75,18202.0,5,13:33,13:45,stop,-1191.2,stop,-1191.2,same trade
+2025-04-11,10:35,BUY,18327.5,18269.0,18386.0,11,11:18,11:21,target,1273.36,target,1273.36,same trade
+2025-04-14,11:02,SELL,19149.25,19194.0,19104.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-04-15,10:19,SELL,19109.0,19145.75,19072.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-04-16,10:09,BUY,18555.25,18508.25,18602.25,13,10:14,10:24,target,1205.88,target,1205.88,same trade
+2025-04-17,09:52,BUY,18428.0,18375.25,18481.0,12,10:03,10:19,stop,-1286.88,stop,-1286.88,same trade
+2025-04-21,14:42,SELL,17759.25,17782.25,17736.0,28,15:05,15:19,stop,-1336.72,stop,-1336.72,same trade
+2025-04-22,12:37,SELL,18488.75,18515.0,18462.5,24,13:09,13:10,target,1230.24,target,1230.24,same trade
+2025-04-23,09:57,SELL,19071.25,19123.25,19019.25,12,09:59,10:00,stop_ambiguous,-1268.88,stop_ambiguous,-1268.88,same trade
+2025-04-24,11:04,SELL,19104.25,19152.0,19056.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-04-25,10:35,BUY,19268.5,19232.75,19304.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-04-28,10:12,BUY,19484.5,19441.75,19527.25,15,10:23,10:24,target,1263.9,target,1263.9,same trade
+2025-04-29,10:18,SELL,19563.5,19602.25,19524.5,16,10:18,10:21,target,1228.16,target,1228.16,same trade
+2025-04-30,10:10,BUY,19144.75,19102.75,19186.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-05-01,09:49,BUY,19956.75,19887.25,20026.5,9,09:51,09:59,stop,-1266.66,stop,-1266.66,same trade
+2025-05-02,09:57,BUY,20066.5,20018.75,20114.5,13,09:57,10:03,target,1231.88,target,1231.88,same trade
+2025-05-05,10:35,SELL,20045.25,20097.25,19993.0,12,10:37,10:54,stop,-1268.88,stop,-1268.88,same trade
+2025-05-06,10:04,BUY,19771.25,19738.0,19804.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-05-07,12:21,BUY,19822.5,19786.0,19859.0,17,12:21,12:41,target,1219.92,target,1219.92,same trade
+2025-05-08,10:03,BUY,20096.0,20060.0,20132.25,18,10:05,10:08,stop,-1327.32,stop,-1327.32,same trade
+2025-05-09,10:00,BUY,20224.25,20203.75,20244.75,31,10:18,10:19,stop,-1324.94,stop,-1324.94,same trade
+2025-05-12,15:06,BUY,20903.0,20878.5,20927.5,26,15:14,15:27,stop,-1319.24,stop,-1319.24,same trade
+2025-05-13,11:52,SELL,21285.75,21305.75,21265.5,32,11:56,12:02,target,1256.32,target,1256.32,same trade
+2025-05-14,10:01,BUY,21303.5,21272.75,21334.5,21,10:06,10:07,target,1275.96,target,1275.96,same trade
+2025-05-15,10:02,BUY,21296.0,21246.75,21345.5,13,10:10,11:03,target,1270.88,target,1270.88,same trade
+2025-05-16,10:56,BUY,21378.5,21319.25,21437.75,10,10:58,11:41,target,1172.6,target,1172.6,same trade
+2025-05-19,14:37,BUY,21467.75,21448.75,21486.75,34,15:15,15:27,stop,-1351.16,stop,-1351.16,same trade
+2025-05-20,10:22,BUY,21417.0,21362.0,21472.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-05-21,10:02,SELL,21378.75,21405.75,21351.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-05-22,12:07,SELL,21266.75,21283.5,21249.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-05-23,11:52,SELL,20981.25,21006.75,20955.5,25,12:25,12:30,target,1256.5,target,1256.5,same trade
+2025-05-26,11:22,BUY,21235.25,21218.0,21252.5,37,11:23,11:29,target,1230.62,target,1230.62,same trade
+2025-05-27,10:58,SELL,21371.25,21389.25,21353.25,36,11:02,11:25,stop,-1358.64,stop,-1358.64,same trade
+2025-05-28,10:43,BUY,21446.25,21432.0,21460.5,40,10:43,10:58,stop,-1209.6,stop,-1209.6,same trade
+2025-05-29,10:17,BUY,21425.75,21394.25,21457.25,20,10:17,10:19,stop,-1294.8,stop,-1294.8,same trade
+2025-05-30,10:02,BUY,21254.75,21233.75,21276.0,30,12:22,12:27,stop,-1312.2,stop,-1312.2,same trade
+2025-06-02,10:09,BUY,21271.25,21245.75,21297.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-06-03,10:36,SELL,21600.5,21629.75,21571.25,22,10:36,10:47,stop,-1325.28,stop,-1325.28,same trade
+2025-06-04,10:17,BUY,21696.75,21640.0,21753.5,11,10:17,10:35,target,1234.86,target,1234.86,same trade
+2025-06-05,10:07,BUY,21733.75,21704.5,21763.25,22,10:07,10:10,stop,-1325.28,stop,-1325.28,same trade
+2025-06-06,10:52,BUY,21819.0,21761.75,21876.25,11,10:57,11:19,stop,-1278.64,stop,-1278.64,same trade
+2025-06-09,13:02,SELL,21872.5,21886.0,21858.75,40,13:02,13:11,target,1050.4,target,1050.4,same trade
+2025-06-10,10:10,SELL,21867.75,21894.25,21841.0,24,10:10,11:31,target,1254.24,target,1254.24,same trade
+2025-06-11,10:11,BUY,21983.0,21951.25,22014.75,20,11:48,11:54,target,1245.2,target,1245.2,same trade
+2025-06-12,09:57,SELL,21877.75,21893.5,21862.0,40,10:07,10:07,stop,-1329.6,stop,-1329.6,same trade
+2025-06-13,10:39,BUY,21660.75,21618.0,21703.75,15,14:31,14:38,stop,-1308.6,stop,-1308.6,same trade
+2025-06-16,11:00,SELL,21964.5,21982.5,21946.5,36,11:01,11:15,stop,-1358.64,stop,-1358.64,same trade
+2025-06-17,09:54,BUY,21841.5,21801.25,21881.75,16,09:55,10:00,target,1268.16,target,1268.16,same trade
+2025-06-18,10:02,SELL,22012.75,22027.0,21998.5,40,10:03,10:03,stop,-1209.6,stop,-1209.6,same trade
+2025-06-19,12:08,BUY,21705.25,21674.5,21736.25,21,12:58,12:59,time_exit,-131.04,time_exit,-131.04,"same trade, exit at 16:00:00 (timeexit)"
+2025-06-20,10:00,SELL,22060.0,22131.5,21988.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-06-23,10:57,SELL,21994.75,22019.0,21970.5,26,11:06,11:26,target,1228.76,target,1228.76,same trade
+2025-06-24,09:52,SELL,22321.0,22334.5,22307.25,40,10:18,10:23,target,1050.4,target,1050.4,same trade
+2025-06-25,10:28,BUY,22485.0,22462.75,22507.25,29,10:28,10:40,target,1254.54,target,1254.54,same trade
+2025-06-26,10:00,BUY,22523.0,22475.0,22571.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-06-27,11:05,BUY,22758.25,22744.0,22772.5,40,13:44,13:44,stop,-1209.6,stop,-1209.6,same trade
+2025-06-30,10:03,BUY,22819.0,22793.25,22845.0,25,10:06,10:11,target,1269.0,target,1269.0,same trade
+2025-07-01,10:05,SELL,22814.75,22835.25,22794.25,31,10:05,10:10,target,1232.56,target,1232.56,same trade
+2025-07-02,10:58,SELL,22815.5,22832.75,22798.25,37,11:00,11:01,stop,-1340.88,stop,-1340.88,same trade
+2025-07-03,11:55,SELL,23093.25,23103.5,23083.0,40,12:08,12:15,target,770.4,target,770.4,same trade
+2025-07-07,10:04,SELL,22931.5,22978.5,22884.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-07-08,10:33,BUY,22880.75,22848.0,22913.75,19,10:52,10:53,stop,-1277.56,stop,-1277.56,same trade
+2025-07-09,10:24,SELL,23096.75,23105.5,23087.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-07-10,10:17,BUY,22934.5,22900.25,22968.75,18,10:21,10:40,target,1210.68,target,1210.68,same trade
+2025-07-11,10:43,SELL,22989.25,23010.0,22968.5,31,10:44,10:52,target,1248.06,target,1248.06,same trade
+2025-07-14,10:16,BUY,22913.25,22841.25,22985.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-07-15,10:10,BUY,23143.0,23119.5,23166.75,27,10:43,10:52,stop,-1315.98,stop,-1315.98,same trade
+2025-07-16,10:12,BUY,22972.5,22949.25,22995.75,27,10:14,10:20,target,1222.02,target,1222.02,same trade
+2025-07-17,12:41,SELL,23265.5,23277.0,23254.0,40,13:55,14:00,stop,-989.6,stop,-989.6,same trade
+2025-07-18,10:46,BUY,23213.5,23185.75,23241.25,23,10:47,11:47,target,1247.98,target,1247.98,same trade
+2025-07-21,12:32,BUY,23373.75,23357.75,23389.75,40,15:09,15:43,stop,-1349.6,stop,-1349.6,same trade
+2025-07-22,10:11,BUY,23156.0,23107.0,23205.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-07-23,10:31,BUY,23177.25,23145.75,23208.75,20,10:31,11:00,target,1235.2,target,1235.2,same trade
+2025-07-24,10:05,SELL,23364.25,23402.0,23326.5,17,10:07,10:10,target,1262.42,target,1262.42,same trade
+2025-07-25,10:56,SELL,23412.75,23424.5,23400.75,40,11:19,11:30,stop,-1009.6,stop,-1009.6,same trade
+2025-07-28,10:13,SELL,23514.25,23530.0,23498.5,40,10:13,10:21,target,1210.4,target,1210.4,same trade
+2025-07-29,10:00,BUY,23581.0,23556.0,23606.25,26,10:01,10:06,stop,-1345.24,stop,-1345.24,same trade
+2025-07-30,09:53,SELL,23506.25,23527.25,23485.0,30,10:22,10:32,stop,-1312.2,stop,-1312.2,same trade
+2025-07-31,09:54,BUY,23639.5,23615.0,23664.25,26,10:21,10:35,stop,-1319.24,stop,-1319.24,same trade
+2025-08-01,12:32,SELL,23014.75,23046.5,22983.0,20,12:34,12:40,target,1245.2,target,1245.2,same trade
+2025-08-04,11:05,BUY,23212.75,23186.75,23238.75,25,11:05,11:54,target,1269.0,target,1269.0,same trade
+2025-08-05,10:02,SELL,23379.5,23398.25,23360.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-08-06,10:24,SELL,23217.25,23286.0,23148.25,9,10:35,10:56,stop,-1253.16,stop,-1253.16,same trade
+2025-08-07,09:47,SELL,23623.25,23649.0,23597.25,25,09:51,09:56,stop,-1331.0,stop,-1331.0,same trade
+2025-08-08,10:16,SELL,23654.0,23679.5,23628.25,25,10:18,10:27,stop,-1318.5,stop,-1318.5,same trade
+2025-08-11,09:59,BUY,23730.25,23688.0,23772.75,15,10:04,12:07,target,1256.4,target,1256.4,same trade
+2025-08-12,10:16,BUY,23695.5,23621.0,23770.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-08-13,11:21,BUY,23908.0,23891.25,23924.75,38,12:22,12:24,target,1225.88,target,1225.88,same trade
+2025-08-14,10:56,SELL,23983.5,24000.5,23966.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-08-15,14:53,BUY,23805.5,23799.75,23811.5,40,14:57,14:57,stop,-529.6,stop,-529.6,same trade
+2025-08-18,10:46,SELL,23781.25,23825.25,23737.0,14,10:57,11:31,target,1221.64,target,1221.64,same trade
+2025-08-19,10:06,BUY,23689.5,23651.25,23727.75,16,10:16,10:27,stop,-1251.84,stop,-1251.84,same trade
+2025-08-20,11:02,BUY,23049.5,23034.0,23065.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-08-21,09:47,SELL,23264.75,23291.25,23238.25,24,09:49,09:51,target,1242.24,target,1242.24,same trade
+2025-08-22,09:59,SELL,23300.0,23343.25,23256.5,15,10:00,10:00,stop,-1323.6,stop,-1323.6,same trade
+2025-08-25,09:58,BUY,23476.5,23442.25,23510.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-08-26,09:48,SELL,23501.75,23519.5,23483.75,36,09:55,09:56,target,1251.36,target,1251.36,same trade
+2025-08-27,09:56,BUY,23517.5,23486.5,23548.75,20,09:56,10:06,target,1225.2,target,1225.2,same trade
+2025-08-28,11:27,SELL,23717.5,23753.75,23681.0,17,11:34,11:45,target,1219.92,target,1219.92,same trade
+2025-08-29,11:09,BUY,23439.0,23414.25,23463.75,26,11:50,12:11,target,1254.76,target,1254.76,same trade
+2025-09-01,12:33,BUY,23486.5,23483.25,23489.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-09-02,12:02,BUY,23044.75,23026.0,23063.5,34,12:04,12:13,target,1232.84,target,1232.84,same trade
+2025-09-03,09:53,BUY,23407.5,23369.0,23446.25,16,09:53,10:04,target,1220.16,target,1220.16,same trade
+2025-09-04,10:26,BUY,23458.5,23409.0,23508.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-09-05,09:59,SELL,23849.75,23903.0,23796.5,12,09:59,10:06,target,1263.12,target,1263.12,same trade
+2025-09-08,10:18,SELL,23859.75,23877.25,23842.25,37,10:28,10:32,stop,-1359.38,stop,-1359.38,same trade
+2025-09-09,10:12,BUY,23825.5,23786.75,23864.25,16,10:15,10:32,stop,-1267.84,stop,-1267.84,same trade
+2025-09-11,10:16,SELL,23969.75,24005.0,23934.5,18,10:17,10:35,stop,-1300.32,stop,-1300.32,same trade
+2025-09-12,11:57,BUY,24086.0,24071.25,24101.0,40,12:00,12:15,target,1150.4,target,1150.4,same trade
+2025-09-15,10:14,SELL,24255.75,24266.25,24245.25,40,10:28,10:30,target,790.4,target,790.4,same trade
+2025-09-16,10:10,BUY,24294.0,24279.5,24308.5,40,10:10,10:12,stop,-1229.6,stop,-1229.6,same trade
+2025-09-17,10:03,SELL,24240.5,24294.5,24186.5,12,14:00,14:10,target,1281.12,target,1281.12,same trade
+2025-09-18,10:02,BUY,24687.5,24612.25,24763.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-09-19,10:12,SELL,24792.75,24808.5,24776.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-09-22,10:13,SELL,24873.25,24889.0,24857.25,40,10:17,10:21,stop,-1329.6,stop,-1329.6,same trade
+2025-09-23,13:11,BUY,24916.5,24913.25,24920.0,40,13:11,13:11,stop,-329.6,stop,-329.6,same trade
+2025-09-24,11:22,BUY,24789.0,24776.0,24802.25,40,11:30,11:33,stop,-1109.6,stop,-1109.6,same trade
+2025-09-25,10:03,BUY,24476.75,24421.5,24532.25,11,14:02,14:14,target,1207.36,target,1207.36,same trade
+2025-09-26,10:00,BUY,24694.25,24632.25,24756.25,10,10:03,10:07,stop,-1257.4,stop,-1257.4,same trade
+2025-09-29,10:04,SELL,24945.25,24960.25,24930.25,40,10:06,10:09,stop,-1269.6,stop,-1269.6,same trade
+2025-09-30,10:05,BUY,24797.25,24721.25,24873.25,8,10:05,15:31,target,1206.08,target,1206.08,same trade
+2025-10-01,10:06,BUY,24807.5,24725.0,24890.0,7,10:06,10:28,target,1146.32,target,1146.32,same trade
+2025-10-02,10:01,BUY,25043.0,25013.0,25073.0,21,10:11,10:16,target,1233.96,target,1233.96,same trade
+2025-10-03,09:56,SELL,25142.5,25169.0,25116.0,24,11:56,12:50,target,1242.24,target,1242.24,same trade
+2025-10-06,10:02,BUY,25157.5,25115.75,25199.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-10-07,10:12,BUY,25244.75,25213.0,25276.75,20,10:13,10:27,stop,-1304.8,stop,-1304.8,same trade
+2025-10-08,12:59,BUY,25240.5,25232.5,25248.75,40,13:12,13:14,target,610.4,target,610.4,same trade
+2025-10-09,09:50,BUY,25271.25,25252.75,25290.0,35,09:53,09:55,stop,-1355.9,stop,-1355.9,same trade
+2025-10-10,09:52,SELL,25363.0,25389.0,25336.75,25,09:59,10:01,target,1281.5,target,1281.5,same trade
+2025-10-13,11:10,BUY,24763.0,24743.0,24783.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-10-14,09:55,BUY,24494.0,24420.0,24568.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-10-15,09:57,BUY,24967.5,24907.5,25027.75,10,11:38,11:50,stop,-1217.4,stop,-1217.4,same trade
+2025-10-16,10:05,SELL,25059.0,25111.25,25006.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-10-17,10:35,SELL,24898.5,24961.75,24835.25,10,12:03,12:30,stop,-1282.4,stop,-1282.4,same trade
+2025-10-20,10:17,SELL,25242.5,25254.0,25231.0,40,10:22,10:25,stop,-989.6,stop,-989.6,same trade
+2025-10-21,10:08,BUY,25236.25,25210.5,25262.0,25,10:08,10:17,target,1256.5,target,1256.5,same trade
+2025-10-22,10:06,SELL,25264.0,25283.5,25244.5,33,10:08,10:10,target,1246.08,target,1246.08,same trade
+2025-10-23,11:14,SELL,25181.75,25199.5,25163.75,36,11:29,11:31,stop,-1340.64,stop,-1340.64,same trade
+2025-10-24,10:22,SELL,25531.25,25549.75,25512.75,35,10:43,10:49,target,1251.6,target,1251.6,same trade
+2025-10-27,10:12,SELL,25826.75,25876.75,25776.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-10-28,10:49,BUY,26037.25,26007.75,26066.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-10-29,10:05,SELL,26315.5,26327.5,26303.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-10-30,11:57,BUY,25985.25,25964.25,26006.25,30,14:25,14:30,target,1222.8,target,1222.8,same trade
+2025-10-31,10:10,BUY,26092.5,26061.5,26123.75,20,10:10,10:22,stop,-1274.8,stop,-1274.8,same trade
+2025-11-03,10:14,BUY,26110.0,26087.25,26132.75,28,10:15,10:16,stop,-1322.72,stop,-1322.72,same trade
+2025-11-04,10:49,SELL,25866.0,25894.5,25837.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-11-05,10:23,SELL,25684.5,25717.5,25651.25,19,10:24,10:28,stop,-1287.06,stop,-1287.06,same trade
+2025-11-06,10:20,BUY,25471.25,25403.5,25539.25,9,10:32,10:36,stop,-1235.16,stop,-1235.16,same trade
+2025-11-07,11:36,BUY,24811.75,24770.25,24853.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-11-10,10:16,SELL,25646.5,25662.25,25630.75,40,10:21,10:25,stop,-1329.6,stop,-1329.6,same trade
+2025-11-11,10:00,BUY,25595.75,25561.0,25630.5,18,10:04,10:06,stop,-1282.32,stop,-1282.32,same trade
+2025-11-12,11:59,BUY,25535.25,25487.75,25582.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-11-13,10:10,BUY,25388.25,25279.25,25497.25,5,10:23,10:45,stop,-1098.7,stop,-1098.7,same trade
+2025-11-14,10:14,SELL,24926.75,24984.5,24869.0,11,10:15,10:17,stop,-1289.64,stop,-1289.64,same trade
+2025-11-17,11:26,BUY,24976.0,24944.0,25008.0,20,13:02,13:10,target,1255.2,target,1255.2,same trade
+2025-11-18,10:22,BUY,24489.25,24429.0,24549.5,10,10:35,11:01,stop,-1222.4,stop,-1222.4,same trade
+2025-11-19,11:23,BUY,24733.25,24691.75,24774.75,15,11:23,11:24,stop,-1271.1,stop,-1271.1,same trade
+2025-11-20,10:10,SELL,25222.25,25300.75,25143.5,8,10:18,10:37,stop,-1269.92,stop,-1269.92,same trade
+2025-11-21,09:56,BUY,24212.5,24100.5,24324.75,5,09:56,10:02,stop,-1128.7,stop,-1128.7,same trade
+2025-11-24,12:59,SELL,24926.25,24940.75,24911.75,40,13:00,13:12,stop,-1229.6,stop,-1229.6,same trade
+2025-11-25,10:53,SELL,24791.0,24866.0,24716.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-11-26,10:00,SELL,25223.5,25281.25,25165.5,11,10:34,11:02,stop,-1289.64,stop,-1289.64,same trade
+2025-11-27,10:11,BUY,25293.0,25287.75,25298.5,40,10:34,10:41,target,390.4,target,390.4,same trade
+2025-11-28,10:07,SELL,25369.75,25423.0,25316.5,12,10:07,11:06,stop,-1298.88,premise_failed,0.0,"port trade, book none (book premise_failed)"
+2025-12-01,09:52,BUY,25295.0,25208.25,25381.75,7,10:34,10:52,target,1205.82,target,1205.82,same trade
+2025-12-02,11:02,SELL,25655.75,25662.75,25648.5,40,11:02,11:04,stop_ambiguous,-629.6,stop_ambiguous,-629.6,same trade
+2025-12-03,10:55,SELL,25582.0,25606.5,25557.5,26,11:01,11:09,target,1241.76,target,1241.76,same trade
+2025-12-04,10:24,BUY,25577.5,25539.25,25615.75,16,10:24,10:25,stop,-1251.84,premise_failed,0.0,"port trade, book none (book premise_failed)"
+2025-12-05,10:42,SELL,25840.75,25866.25,25815.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-12-08,10:34,BUY,25700.75,25656.0,25745.5,14,10:40,10:56,stop,-1277.36,stop,-1277.36,same trade
+2025-12-09,10:50,SELL,25653.75,25684.0,25623.25,21,10:50,10:55,stop,-1307.04,stop,-1307.04,same trade
+2025-12-10,09:47,BUY,25605.75,25566.0,25645.75,16,09:55,10:06,target,1260.16,target,1260.16,same trade
+2025-12-11,10:09,BUY,25479.0,25389.25,25569.0,7,10:50,11:42,target,1251.32,target,1251.32,same trade
+2025-12-12,10:46,BUY,25355.0,25294.25,25415.75,10,10:51,10:58,stop,-1232.4,stop,-1232.4,same trade
+2025-12-15,10:45,BUY,25122.25,25032.25,25212.25,7,10:53,11:16,target,1251.32,target,1251.32,same trade
+2025-12-16,09:52,BUY,25045.25,24960.0,25130.75,7,10:16,10:25,stop,-1205.68,stop,-1205.68,same trade
+2025-12-17,09:58,BUY,25283.25,25244.5,25322.25,16,10:12,10:14,target,1228.16,target,1228.16,same trade
+2025-12-18,10:49,SELL,25386.5,25408.25,25364.75,29,11:05,11:12,stop,-1311.96,stop,-1311.96,same trade
+2025-12-19,11:06,BUY,25485.75,25459.0,25512.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-12-22,10:02,SELL,25746.5,25795.25,25697.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-12-23,11:12,SELL,25739.75,25750.5,25728.75,40,11:19,11:28,stop,-929.6,stop,-929.6,same trade
+2025-12-24,10:26,SELL,25815.25,25841.75,25788.75,24,10:29,11:09,stop,-1313.76,stop,-1313.76,same trade
+2025-12-26,10:35,BUY,25873.75,25833.25,25914.5,16,11:12,16:00,time_exit,-99.84,time_exit,-99.84,"same trade, exit at 16:00:00 (timeexit)"
+2025-12-29,12:38,BUY,25669.25,25647.0,25691.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2025-12-30,11:36,SELL,25780.25,25794.75,25765.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2025-12-31,10:28,BUY,25592.0,25575.0,25609.0,38,10:28,10:40,stop,-1358.12,stop,-1358.12,same trade
+2026-01-02,09:49,BUY,25673.5,25637.25,25709.75,17,10:11,10:12,stop,-1262.08,stop,-1262.08,same trade
+2026-01-05,10:46,SELL,25662.75,25691.5,25633.75,22,10:53,11:09,stop,-1303.28,stop,-1303.28,same trade
+2026-01-06,10:46,SELL,25762.25,25776.5,25747.75,40,12:35,12:38,stop,-1209.6,stop,-1209.6,same trade
+2026-01-07,12:53,SELL,25979.25,25997.25,25961.0,36,12:56,13:04,target,1269.36,target,1269.36,same trade
+2026-01-08,10:11,BUY,25659.5,25568.0,25751.25,7,10:11,16:00,time_exit,533.82,time_exit,533.82,"same trade, exit at 16:00:00 (timeexit)"
+2026-01-09,10:24,BUY,25704.0,25638.25,25769.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-01-12,11:46,SELL,25941.25,25953.75,25928.75,40,11:46,11:47,target,950.4,target,950.4,same trade
+2026-01-13,10:55,BUY,25829.5,25808.25,25851.0,30,14:03,14:16,target,1252.8,target,1252.8,same trade
+2026-01-14,10:13,BUY,25563.75,25529.5,25598.25,18,10:43,10:46,stop,-1264.32,stop,-1264.32,same trade
+2026-01-15,10:09,SELL,25890.5,25953.75,25827.0,10,10:14,10:46,target,1257.6,target,1257.6,same trade
+2026-01-16,10:51,BUY,25709.75,25590.5,25829.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-01-19,12:39,SELL,25402.5,25414.75,25390.25,40,12:44,12:45,stop,-1049.6,stop,-1049.6,same trade
+2026-01-20,10:04,SELL,25319.0,25369.5,25268.25,12,10:05,10:08,target,1203.12,target,1203.12,same trade
+2026-01-21,11:23,SELL,25472.75,25492.5,25453.0,32,11:28,11:30,target,1224.32,target,1224.32,same trade
+2026-01-22,10:58,SELL,25623.0,25659.75,25586.25,17,11:00,11:14,stop,-1279.08,stop,-1279.08,same trade
+2026-01-23,11:09,SELL,25832.75,25845.25,25820.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-01-26,10:45,SELL,25858.75,25879.0,25838.5,32,10:45,10:50,stop,-1351.68,stop,-1351.68,same trade
+2026-01-27,10:27,SELL,26060.25,26075.75,26044.5,40,10:32,10:34,stop,-1309.6,stop,-1309.6,same trade
+2026-01-28,10:01,SELL,26255.25,26302.0,26208.5,13,10:01,10:15,target,1199.38,premise_failed,0.0,"port trade, book none (book premise_failed)"
+2026-01-29,12:44,SELL,25851.75,25879.75,25823.75,23,13:12,13:19,target,1259.48,target,1259.48,same trade
+2026-01-30,10:00,SELL,25897.25,25941.0,25853.5,14,10:06,10:23,target,1207.64,target,1207.64,same trade
+2026-02-02,10:49,SELL,25889.25,25907.5,25871.0,35,11:23,11:27,target,1234.1,target,1234.1,same trade
+2026-02-03,10:22,BUY,25588.75,25529.0,25648.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-02-04,10:25,BUY,25187.5,25107.0,25268.0,8,10:33,10:41,target,1278.08,target,1278.08,same trade
+2026-02-05,10:40,BUY,24591.0,24549.0,24633.0,15,10:46,10:51,target,1241.4,target,1241.4,same trade
+2026-02-06,09:57,SELL,24920.0,24985.0,24854.75,10,10:33,10:52,target,1292.6,target,1292.6,same trade
+2026-02-09,09:54,SELL,25150.75,25189.5,25112.0,16,10:01,10:02,target,1220.16,target,1220.16,same trade
+2026-02-10,09:52,BUY,25295.0,25254.75,25335.25,16,13:27,15:11,stop,-1315.84,stop,-1315.84,same trade
+2026-02-11,09:58,SELL,25392.25,25466.25,25318.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-02-12,10:18,BUY,25216.25,25168.75,25263.75,13,10:18,10:36,stop,-1257.62,stop,-1257.62,same trade
+2026-02-13,09:59,SELL,24720.75,24831.0,24610.25,5,10:00,10:11,stop,-1111.2,stop,-1111.2,same trade
+2026-02-16,10:50,BUY,24702.0,24677.5,24726.75,26,10:56,11:08,target,1254.76,target,1254.76,same trade
+2026-02-17,10:46,BUY,24473.5,24448.25,24499.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-02-18,09:56,BUY,24827.25,24762.75,24892.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-02-19,10:23,SELL,24912.0,24957.5,24866.25,14,10:24,10:28,target,1263.64,target,1263.64,same trade
+2026-02-20,10:30,SELL,24923.0,25038.75,24807.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-02-23,10:06,SELL,24919.5,24998.0,24841.0,8,10:21,10:35,target,1246.08,target,1246.08,same trade
+2026-02-24,10:55,SELL,25014.5,25032.0,24996.75,37,11:02,11:05,stop,-1359.38,stop,-1359.38,same trade
+2026-02-25,10:12,SELL,25327.5,25362.75,25292.0,18,10:28,10:35,target,1255.68,target,1255.68,same trade
+2026-02-26,10:41,BUY,24945.75,24870.0,25021.75,8,12:37,13:45,target,1206.08,target,1206.08,same trade
+2026-02-27,10:18,SELL,24901.75,24994.5,24808.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-03-02,10:02,SELL,24847.25,24899.5,24794.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-03-03,15:18,SELL,24794.25,24838.5,24750.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-03-04,10:41,SELL,25103.75,25149.5,25058.0,14,10:55,11:02,stop,-1305.36,stop,-1305.36,same trade
+2026-03-05,10:20,SELL,25150.5,25210.75,25090.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-03-06,10:04,BUY,24716.75,24607.75,24825.75,5,10:08,10:26,target,1083.8,target,1083.8,same trade
+2026-03-09,09:52,SELL,24388.5,24485.0,24291.75,6,09:56,10:36,stop,-1168.44,stop,-1168.44,same trade
+2026-03-10,09:56,SELL,25047.0,25070.5,25023.25,27,10:34,10:37,stop,-1315.98,stop,-1315.98,same trade
+2026-03-11,10:25,SELL,25068.25,25150.25,24986.0,7,10:58,11:12,target,1142.82,target,1142.82,same trade
+2026-03-12,10:46,BUY,24610.75,24571.5,24650.25,16,10:49,11:13,stop,-1283.84,stop,-1283.84,same trade
+2026-03-13,10:01,SELL,24748.0,24797.75,24698.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-03-16,10:31,SELL,24735.5,24765.5,24705.25,21,11:24,11:29,target,1244.46,target,1244.46,same trade
+2026-03-17,12:13,BUY,24762.25,24729.75,24794.75,20,12:14,12:18,target,1275.2,target,1275.2,same trade
+2026-03-18,10:04,SELL,24963.25,24997.25,24929.25,19,10:07,10:11,target,1268.44,target,1268.44,same trade
+2026-03-19,10:23,SELL,24483.25,24547.75,24418.75,10,10:32,11:05,stop,-1307.4,stop,-1307.4,same trade
+2026-03-20,10:32,BUY,24280.0,24239.5,24320.75,16,10:37,10:54,stop,-1323.84,stop,-1323.84,same trade
+2026-03-24,10:23,BUY,24220.0,24133.0,24307.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-03-25,11:31,BUY,24398.25,24368.0,24428.5,21,11:37,11:41,stop,-1307.04,stop,-1307.04,same trade
+2026-03-26,10:10,SELL,24194.25,24243.5,24144.75,13,10:12,10:41,target,1270.88,target,1270.88,same trade
+2026-03-27,09:52,SELL,23575.5,23665.0,23485.75,7,11:30,12:25,target,1247.82,target,1247.82,same trade
+2026-03-30,10:49,BUY,23295.75,23261.25,23330.5,18,10:50,10:54,target,1228.68,target,1228.68,same trade
+2026-03-31,10:10,SELL,23539.5,23581.75,23497.25,15,10:17,10:33,stop,-1293.6,stop,-1293.6,same trade
+2026-04-01,10:36,SELL,24184.75,24218.0,24151.25,19,10:39,10:39,stop,-1296.56,stop,-1296.56,same trade
+2026-04-02,10:51,SELL,24182.0,24267.75,24096.0,7,10:56,11:51,target,1195.32,target,1195.32,same trade
+2026-04-06,10:58,BUY,24300.75,24268.25,24333.5,20,10:59,11:02,target,1285.2,target,1285.2,same trade
+2026-04-07,11:17,BUY,24001.75,23940.5,24063.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-04-08,11:03,BUY,24997.5,24925.5,25069.5,9,11:09,11:46,target,1284.84,target,1284.84,same trade
+2026-04-09,09:53,SELL,25062.0,25112.5,25011.5,12,11:13,11:32,stop,-1232.88,stop,-1232.88,same trade
+2026-04-10,09:49,BUY,25322.25,25289.5,25355.25,19,09:49,10:01,stop,-1277.56,stop,-1277.56,same trade
+2026-04-13,13:10,SELL,25412.25,25436.0,25388.25,27,13:10,13:19,stop,-1329.48,stop,-1329.48,same trade
+2026-04-14,09:59,SELL,25744.5,25764.75,25724.0,32,10:07,10:11,stop,-1351.68,stop,-1351.68,same trade
+2026-04-15,09:46,SELL,26033.25,26060.75,26005.75,23,09:47,09:53,stop,-1305.02,stop,-1305.02,same trade
+2026-04-16,10:06,BUY,26309.0,26274.5,26343.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-04-17,12:10,BUY,26846.25,26790.5,26902.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-04-20,09:56,BUY,26752.5,26725.75,26779.5,24,10:02,10:13,target,1266.24,target,1266.24,same trade
+2026-04-21,10:22,SELL,26854.0,26886.25,26821.75,20,10:30,10:40,target,1265.2,target,1265.2,same trade
+2026-04-22,09:52,SELL,26852.75,26893.75,26811.75,15,09:54,10:01,stop,-1256.1,stop,-1256.1,same trade
+2026-04-23,09:57,SELL,27059.75,27103.75,27015.5,14,10:51,10:57,stop,-1256.36,stop,-1256.36,same trade
+2026-04-24,10:10,BUY,27165.5,27129.25,27202.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-04-27,09:56,BUY,27326.75,27297.5,27356.25,22,10:31,10:34,target,1270.72,target,1270.72,same trade
+2026-04-28,11:59,BUY,27040.0,27008.5,27071.5,20,11:59,12:05,target,1235.2,target,1235.2,same trade
+2026-04-29,13:11,BUY,27190.0,27169.0,27211.0,30,14:08,14:10,stop,-1312.2,stop,-1312.2,same trade
+2026-04-30,10:34,BUY,27251.0,27162.25,27339.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-05-01,12:07,SELL,27891.25,27918.0,27864.5,24,13:53,14:05,target,1254.24,target,1254.24,same trade
+2026-05-04,10:31,SELL,27902.75,27913.25,27892.0,40,10:32,10:33,target,810.4,target,810.4,same trade
+2026-05-05,10:13,SELL,28091.0,28113.0,28069.0,29,10:13,10:14,target,1240.04,target,1240.04,same trade
+2026-05-06,09:56,BUY,28457.75,28344.0,28571.75,5,10:01,11:18,target,1133.8,target,1133.8,same trade
+2026-05-07,09:46,SELL,28766.25,28783.5,28748.75,37,09:53,09:54,stop,-1340.88,stop,-1340.88,same trade
+2026-05-08,10:32,SELL,29118.5,29167.0,29070.0,13,10:32,10:58,stop,-1283.62,stop,-1283.62,same trade
+2026-05-11,10:49,BUY,29291.5,29245.75,29337.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-05-12,09:58,SELL,29213.25,29297.0,29129.25,7,10:19,10:28,target,1167.32,target,1167.32,same trade
+2026-05-13,10:15,BUY,29195.0,29111.0,29279.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-05-14,11:01,SELL,29688.25,29731.0,29645.25,15,11:01,11:14,stop,-1308.6,stop,-1308.6,same trade
+2026-05-15,09:56,BUY,29202.5,29088.75,29316.5,5,09:58,10:15,target,1133.8,target,1133.8,same trade
+2026-05-18,10:17,BUY,29195.25,29128.0,29262.75,9,10:25,10:30,stop,-1226.16,stop,-1226.16,same trade
+2026-05-19,09:44,SELL,28973.0,29069.0,28877.0,6,09:48,10:02,target,1144.56,target,1144.56,same trade
+2026-05-20,09:57,SELL,29108.25,29195.75,29020.5,7,10:00,10:12,target,1219.82,target,1219.82,same trade
+2026-05-21,10:15,SELL,29296.25,29341.0,29251.25,14,11:48,12:22,target,1242.64,target,1242.64,same trade
+2026-05-22,10:38,BUY,29584.0,29489.25,29678.75,6,15:16,16:00,time_exit,-352.44,time_exit,-352.44,"same trade, exit at 16:00:00 (timeexit)"
+2026-05-25,10:50,BUY,29920.25,29909.0,29931.5,40,11:53,12:13,target,850.4,target,850.4,same trade
+2026-05-26,12:50,SELL,29969.5,30013.0,29926.0,14,12:54,13:49,stop,-1242.36,stop,-1242.36,same trade
+2026-05-27,12:54,SELL,30033.25,30049.25,30017.25,40,14:23,14:27,stop,-1349.6,stop,-1349.6,same trade
+2026-05-28,11:45,SELL,30277.0,30294.0,30260.0,38,11:51,11:54,target,1244.88,target,1244.88,same trade
+2026-05-29,10:10,SELL,30517.25,30537.0,30497.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-06-01,11:42,SELL,30541.75,30555.25,30528.25,40,11:42,11:47,target,1030.4,target,1030.4,same trade
+2026-06-02,10:00,BUY,30528.0,30422.75,30633.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-06-03,10:04,BUY,30588.75,30495.0,30682.75,6,11:45,15:39,target,1120.56,target,1120.56,same trade
+2026-06-04,10:17,BUY,30276.5,30167.5,30385.5,5,10:17,11:05,target,1083.8,target,1083.8,same trade
+2026-06-05,10:10,BUY,29794.0,29757.0,29831.25,17,11:02,11:12,stop,-1287.58,stop,-1287.58,same trade
+2026-06-08,10:11,BUY,29385.0,29330.5,29439.75,11,10:15,10:20,target,1190.86,target,1190.86,same trade
+2026-06-09,10:02,SELL,29682.0,29784.75,29579.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-06-10,10:46,SELL,29167.0,29251.0,29082.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-06-11,10:11,SELL,28955.25,29050.5,28860.0,6,12:12,12:25,target,1135.56,target,1135.56,same trade
+2026-06-12,10:25,SELL,29573.5,29628.25,29518.75,11,10:35,10:40,target,1190.86,target,1190.86,same trade
+2026-06-15,10:15,SELL,30419.75,30463.0,30376.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-06-16,09:59,SELL,30557.75,30581.75,30533.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-06-17,09:44,BUY,30452.75,30397.25,30508.25,11,09:49,09:57,stop,-1240.14,stop,-1240.14,same trade
+2026-06-18,09:51,BUY,30436.25,30390.0,30482.5,14,09:57,10:00,target,1277.64,target,1277.64,same trade
+2026-06-19,10:04,SELL,30674.5,30696.75,30652.0,29,10:04,10:16,target,1269.04,target,1269.04,same trade
+2026-06-22,09:59,BUY,30879.0,30762.0,30996.0,5,10:16,10:27,stop,-1178.7,stop,-1178.7,same trade
+2026-06-23,12:22,SELL,29869.75,29916.75,29822.5,13,12:22,13:02,target,1212.38,target,1212.38,same trade
+2026-06-24,09:52,BUY,29656.25,29561.25,29751.5,6,10:00,10:20,stop,-1150.44,stop,-1150.44,same trade
+2026-06-25,12:33,SELL,29781.0,29873.0,29688.75,7,13:15,13:20,target,1282.82,target,1282.82,same trade
+2026-06-26,10:34,SELL,29562.75,29666.25,29459.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-06-29,09:57,SELL,29788.25,29841.0,29735.25,12,11:30,11:35,target,1257.12,target,1257.12,same trade
+2026-06-30,10:44,SELL,30393.75,30443.5,30344.0,13,10:44,10:52,target,1277.38,target,1277.38,same trade
+2026-07-01,11:49,SELL,30299.5,30357.5,30241.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-07-02,10:10,SELL,30252.0,30294.5,30209.25,15,10:13,10:15,target,1263.9,target,1263.9,same trade
+2026-07-03,10:12,SELL,29921.75,29947.25,29896.0,25,10:17,10:21,target,1256.5,target,1256.5,same trade
+2026-07-06,11:28,BUY,30010.0,29940.25,30080.0,9,12:38,13:30,stop,-1271.16,stop,-1271.16,same trade
+2026-07-07,12:35,SELL,29537.25,29559.25,29515.0,29,12:35,12:36,target,1254.54,target,1254.54,same trade
+2026-07-08,10:12,SELL,29333.0,29400.0,29266.0,9,10:21,10:27,target,1194.84,target,1194.84,same trade
+2026-07-09,10:08,SELL,29857.75,29932.25,29783.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-07-10,10:09,SELL,29938.5,29969.5,29907.5,20,10:09,10:19,target,1215.2,target,1215.2,same trade
+2026-07-13,10:00,BUY,29577.0,29517.0,29637.25,10,10:05,10:10,target,1192.6,target,1192.6,same trade
+2026-07-14,10:24,BUY,29664.5,29566.5,29762.75,6,10:24,10:34,target,1171.56,target,1171.56,same trade
+2026-07-15,10:08,BUY,29828.5,29753.5,29903.75,8,10:14,10:20,stop,-1213.92,stop,-1213.92,same trade
+2026-07-16,14:13,BUY,29248.75,29218.0,29279.75,21,14:13,14:15,stop,-1328.04,stop,-1328.04,same trade
+2026-07-17,10:53,SELL,28847.75,28897.0,28798.25,13,11:53,11:55,stop,-1303.12,stop,-1303.12,same trade
+2026-07-20,09:51,SELL,29165.0,29193.5,29136.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-07-21,10:20,BUY,29094.75,29063.25,29126.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-07-22,10:10,SELL,29248.75,29284.75,29212.75,18,10:11,10:15,target,1273.68,target,1273.68,same trade
+2026-07-23,12:47,SELL,28693.25,28735.25,28651.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-07-24,09:51,BUY,28546.5,28444.0,28649.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-07-27,12:37,SELL,28152.25,28197.75,28106.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-07-28,12:09,SELL,28036.75,28069.75,28003.75,19,12:20,12:23,target,1230.44,target,1230.44,same trade
+2026-07-29,10:06,BUY,27733.0,27666.75,27799.5,9,10:07,10:12,stop,-1208.16,stop,-1208.16,same trade
+2026-07-30,10:44,SELL,28224.75,28247.5,28201.75,28,15:07,15:09,stop,-1322.72,stop,-1322.72,same trade
+2026-07-31,10:20,BUY,28129.0,28078.75,28179.5,12,11:28,11:35,target,1197.12,target,1197.12,same trade
+2026-08-03,12:28,SELL,28840.0,28848.25,28831.75,40,12:30,12:32,target,610.4,target,610.4,same trade
+2026-08-04,10:22,SELL,29461.0,29549.25,29372.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-08-05,09:52,SELL,29969.25,30075.0,29863.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-08-06,10:29,SELL,29624.75,29668.0,29581.5,15,10:33,10:38,target,1278.9,target,1278.9,same trade
+2026-08-07,10:20,BUY,29635.5,29563.5,29707.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-08-10,09:57,SELL,29792.25,29842.75,29741.75,12,09:57,10:06,stop,-1232.88,stop,-1232.88,same trade
+2026-08-11,11:01,SELL,29787.5,29805.75,29769.25,35,11:01,11:05,target,1234.1,target,1234.1,same trade
+2026-08-12,09:58,SELL,29935.0,30002.75,29867.25,9,10:11,10:20,target,1208.34,target,1208.34,same trade
+2026-08-13,10:22,SELL,30198.75,30218.5,30178.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-08-14,11:59,BUY,30046.75,30027.5,30066.25,33,13:25,13:31,target,1246.08,target,1246.08,same trade
+2026-08-17,09:53,BUY,30202.5,30164.5,30240.75,17,10:02,10:08,stop,-1321.58,stop,-1321.58,same trade
+2026-08-18,09:48,SELL,29703.75,29770.75,29636.5,9,10:03,10:06,target,1199.34,target,1199.34,same trade
+2026-08-19,10:31,BUY,29452.25,29374.75,29530.0,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-08-20,10:41,BUY,29363.5,29304.0,29423.0,10,10:54,11:01,target,1177.6,target,1177.6,same trade
+2026-08-21,10:28,BUY,29246.75,29219.0,29274.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-08-24,10:00,BUY,28995.5,28945.75,29045.5,13,10:02,10:31,target,1283.88,target,1283.88,same trade
+2026-08-25,09:57,SELL,29385.75,29415.75,29355.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-08-26,10:09,SELL,29313.75,29333.75,29293.75,32,14:46,15:00,stop,-1335.68,stop,-1335.68,same trade
+2026-08-27,09:51,SELL,29530.75,29606.0,29455.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-08-28,10:22,BUY,29595.5,29504.0,29687.25,7,11:52,12:18,stop,-1293.18,stop,-1293.18,same trade
+2026-08-31,10:04,SELL,29428.25,29480.0,29376.5,12,10:18,10:24,target,1227.12,target,1227.12,same trade
+2026-09-01,09:58,SELL,29128.0,29159.0,29096.75,20,10:00,10:02,target,1225.2,target,1225.2,same trade
+2026-09-02,09:51,SELL,29100.5,29120.0,29081.0,33,10:07,10:10,stop,-1344.42,stop,-1344.42,same trade
+2026-09-03,11:39,SELL,29466.5,29543.5,29389.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-09-04,10:09,SELL,29672.25,29692.75,29651.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-09-07,09:59,SELL,29620.25,29632.5,29607.75,40,09:59,10:00,stop,-1049.6,stop,-1049.6,same trade
+2026-09-08,09:59,BUY,29507.0,29454.25,29560.0,12,09:59,10:02,stop,-1286.88,stop,-1286.88,same trade
+2026-09-09,10:17,SELL,29562.0,29594.75,29529.0,19,11:00,11:01,target,1230.44,target,1230.44,same trade
+2026-09-10,10:49,SELL,29238.75,29276.0,29201.25,17,10:52,11:21,target,1253.92,target,1253.92,same trade
+2026-09-11,11:05,BUY,29362.0,29333.0,29391.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-09-14,12:28,SELL,29210.75,29230.75,29190.5,32,12:43,12:47,stop,-1335.68,stop,-1335.68,same trade
+2026-09-15,13:04,SELL,28991.75,29015.25,28968.25,27,14:10,14:34,target,1235.52,target,1235.52,same trade
+2026-09-16,10:04,SELL,29466.75,29485.25,29448.25,35,10:09,10:11,target,1251.6,target,1251.6,same trade
+2026-09-17,10:46,SELL,29734.75,29749.0,29720.25,40,11:41,12:05,target,1110.4,target,1110.4,same trade
+2026-09-18,10:40,BUY,29733.0,29691.75,29774.25,15,10:40,12:23,stop,-1263.6,stop,-1263.6,same trade
+2026-09-21,10:45,SELL,30515.5,30523.5,30507.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-09-22,10:20,SELL,30927.75,30984.75,30870.75,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-09-23,13:11,BUY,30707.75,30645.5,30770.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-09-24,09:56,SELL,30594.5,30623.75,30565.0,22,10:00,10:17,target,1270.72,target,1270.72,same trade
+2026-09-25,10:03,SELL,30875.0,30927.5,30822.25,12,12:00,12:05,stop,-1280.88,stop,-1280.88,same trade
+2026-09-28,09:56,BUY,30625.75,30582.0,30669.5,14,10:02,10:05,stop,-1249.36,stop,-1249.36,same trade
+2026-09-29,11:02,SELL,30667.5,30707.25,30627.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-09-30,10:36,SELL,30814.0,30867.75,30760.0,12,10:38,10:54,stop,-1310.88,stop,-1310.88,same trade
+2026-10-01,09:54,BUY,30798.75,30699.5,30898.0,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-10-02,11:31,BUY,31022.25,30987.0,31057.75,18,13:24,13:51,target,1255.68,target,1255.68,same trade
+2026-10-05,12:25,BUY,31212.0,31199.5,31224.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-10-06,10:25,SELL,31556.75,31584.75,31528.5,23,10:42,10:53,stop,-1328.02,stop,-1328.02,same trade
+2026-10-07,09:56,BUY,31190.5,31142.0,31239.25,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-10-08,10:06,BUY,31210.75,31155.25,31266.25,11,11:35,12:17,target,1207.36,target,1207.36,same trade
+2026-10-09,10:09,BUY,31033.5,30994.5,31072.75,16,10:10,10:11,stop,-1275.84,stop,-1275.84,same trade
+2026-10-12,10:21,BUY,30895.0,30866.25,30923.75,22,10:21,10:26,stop,-1303.28,stop,-1303.28,same trade
+2026-10-13,11:52,BUY,30657.5,30634.5,30680.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-10-14,09:54,SELL,30609.75,30661.75,30557.5,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-10-15,09:54,SELL,29777.5,29860.5,29694.25,7,10:02,10:10,stop,-1174.18,stop,-1174.18,same trade
+2026-10-16,10:15,BUY,29833.0,29785.75,29880.5,13,10:21,10:22,target,1218.88,target,1218.88,same trade
+2026-10-19,10:12,BUY,29687.75,29652.75,29722.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-10-20,09:55,BUY,29482.75,29390.75,29574.75,,,,expired,0.0,expired,0.0,"no trade either (book expired, port expired)"
+2026-10-21,09:49,BUY,29833.5,29770.0,29897.25,10,09:53,09:58,target,1262.6,target,1262.6,same trade
+2026-10-22,09:57,BUY,29490.25,29435.0,29545.5,11,10:07,10:15,stop,-1234.64,stop,-1234.64,same trade
+2026-10-23,10:18,SELL,29173.0,29194.5,29151.5,30,10:31,10:31,stop,-1342.2,stop,-1342.2,same trade
+2026-10-26,09:55,BUY,29299.0,29212.75,29385.5,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-10-27,11:35,SELL,29765.25,29776.5,29753.75,40,11:37,11:37,stop,-969.6,stop,-969.6,same trade
+2026-10-28,14:49,SELL,29924.75,30010.0,29839.25,,,,proxy_skip,0.0,premise_failed,0.0,"no trade either (book premise_failed, port proxy_skip)"
+2026-10-29,11:47,SELL,29639.25,29651.25,29627.0,40,11:58,11:58,stop,-1029.6,stop,-1029.6,same trade
+2026-10-30,10:11,SELL,28789.0,28861.5,28716.25,8,10:38,11:13,target,1154.08,target,1154.08,same trade

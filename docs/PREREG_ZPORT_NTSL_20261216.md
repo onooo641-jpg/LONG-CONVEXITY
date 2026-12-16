@@ -40,3 +40,10 @@ items in `docs/ZPORT_NTSL_SPEC.md`. It cannot be compiled here (no NTSL compiler
   One stays out.
 
 No pass is declared from this file or the expected-trade file. Pass needs the BlackArrow export.
+
+## Result before the BlackArrow run (2026-12-16)
+- Expected trades written (`docs/jx_runs/zport_ntsl_expected.csv`): 541 port trades 2024-01..2026-10; 538 identical
+  to the late book; 1 book trade skipped and 3 extra trades from the close-for-open stand-in (net -$2,548).
+- Rev One on the port's trades (`uv run python -m scripts.zport_ntsl_revone`): $1,300, 2024-26 $39,220/yr, cash
+  $13,748, ROI 285% (upper bound, close-only breach). Unchanged verdict: survives, not a pass.
+- Waiting for the BlackArrow export; no pass declared.

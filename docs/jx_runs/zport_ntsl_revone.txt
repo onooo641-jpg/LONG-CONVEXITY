@@ -1,0 +1,8 @@
+ZPORT-NTSL: Rev One Flex 50K on the NTSL port's trades (LateMode=1, cap 40 micros), 5 accounts, close-only upper bound as Addendum G
+(G's figure, research book worse of on-time/late: $1,300 -> 2021-23 +$14,706, 2024-26 $38,799/yr, cash $13,582, ROI 286%)
+
+plan                                  risk  trades   2021-23   2024-26     cash    ROI
+Rev One Flex 50K (verdict basis)       900   2,091     5,417    26,893   21,088   128%
+Rev One, open-P&L breach (info)        900   2,091     6,320    23,216   18,338   127%
+Rev One Flex 50K (verdict basis)     1,300   2,091    14,316    39,220   13,748   285%
+Rev One, open-P&L breach (info)      1,300   2,091     9,469    31,238   27,311   114%
