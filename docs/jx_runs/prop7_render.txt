@@ -1,52 +1,17 @@
-cfd67 https://intercom.help/wsfunded/en/articles/8717472-what-is-leverage-and-what-is-it-in-wsfunded: 200, text 1863
-cfd67 https://intercom.help/wsfunded/en/: 200, text 523
-cfd67 https://wsfunded.com/en/faq: 200, text 6005
-cfd67 https://monevis.com/faq: 404, text 2134
-cfd67 https://monevis.com/: 200, text 5347
-cfd67 https://help.monevis.com/: 403, text 664
-cfd67 https://fxify.com/faq: 404, text 564
-cfd67 https://fxify.com/fxifys-prohibited-strategies/: 200, text 14759
-cfd67 https://help.fxify.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.fxify.com/
-Call log:
-  - navigating to "https://help.fxify.com/", waiting until "domcontentloaded"
-, text 0
-cfd67 https://atmosfunded.com/faq: 202, text 181
-cfd67 https://atmosfunded.com/: 202, text 50
-cfd67 https://help.atmosfunded.com/: 200, text 1002
-cfd67 https://support.funderpro.com/en/: 200, text 1934
-cfd67 https://funderpro.com/faq: 200, text 1934
-cfd67 https://funderpro.com/terms-conditions/: 200, text 47649
-cfd67 https://holaprime.com/faq: 429, text 133
-cfd67 https://holaprime.com/: 429, text 133
-cfd67 https://leveraged.com/faq: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://leveraged.com/faq", waiting until "domcontentloaded"
-, text 0
-cfd67 https://finotivefunding.com/faq: 200, text 3315
-cfd67 https://help.finotivefunding.com/en/: 200, text 3315
-cfd67 https://propfirmmatch.com/prop-firms/monevis/leverage: 404, text 902
-cfd67 https://propfirmmatch.com/prop-firms/wsfunded/leverage: 200, text 5245
-cfd67 https://propfirmmatch.com/prop-firms/fxify/leverage: 200, text 5120
-cfd67 https://propfirmmatch.com/prop-firms/atmos-funded/leverage: 200, text 5256
-cfd67 https://propfirmmatch.com/prop-firms/funderpro/leverage: 404, text 902
-cfd67 https://propfirmmatch.com/prop-firms/hola-prime/leverage: 200, text 5199
-cfd67 https://propfirmmatch.com/prop-firms/finotive-funding/leverage: 200, text 5323
-cfd67 https://propfirmmatch.com/prop-firms/leveraged/leverage: 200, text 5270
-cfd67 https://propfirmmatch.com/prop-firms/funded-squad/leverage: 404, text 902
-cfd67 https://help.atmosfunded.com/en/articles/12380567-compare-challenges-which-one-is-right-for-me: 200, text 2476
-cfd67 https://help.atmosfunded.com/en/articles/12380804-welcome-to-atmos-funded: 200, text 1691
-cfd67 https://help.atmosfunded.com/en/articles/12380811-how-to-sign-up-get-your-first-challenge: 200, text 1527
-cfd67 https://help.atmosfunded.com/en/collections/10873576-affiliates: 200, text 459
-cfd67 https://help.atmosfunded.com/en/collections/13814314-discount-codes: 200, text 257
-cfd67 https://help.atmosfunded.com/en/collections/15519919-getting-started-with-atmos-funded: 200, text 440
-cfd67 https://help.atmosfunded.com/en/collections/15519923-challenges-products: 200, text 507
-cfd67 https://help.atmosfunded.com/en/collections/15519934-rules-trading-conditions: 200, text 1015
-cfd67 https://help.atmosfunded.com/en/collections/15519935-funding-payouts: 200, text 461
-cfd67 https://help.atmosfunded.com/en/collections/15519948-payments-billing: 200, text 417
-cfd67 https://help.atmosfunded.com/en/collections/15520714-trading-platforms: 200, text 521
-cfd67 https://help.atmosfunded.com/en/articles/12380559-2-step-standard-challenge: 200, text 2499
-cfd67 https://help.atmosfunded.com/en/articles/12380563-instant-funding: 200, text 2572
-cfd67 https://help.atmosfunded.com/en/articles/12380596-how-to-pass-a-prop-firm-challenge: 200, text 1497
-cfd67 https://help.atmosfunded.com/en/articles/12380605-how-payouts-work: 200, text 1282
-cfd67 https://help.atmosfunded.com/en/articles/13959447-nova-challenge: 200, text 4871
-wrote prop7_render_cfd67.json.gz: 45 pages
+cfd68 https://intercom.help/wsfunded/en/collections/7469970-what-is-allowed-and-what-is-not-allowed: 200, text 640
+cfd68 https://intercom.help/fundedsquad/en/articles/17013649-one-step-lite-challenge-model: 200, text 7932
+cfd68 https://intercom.help/fundedsquad/en/articles/12303489-copy-trading: 404, text 473
+cfd68 https://intercom.help/fundedsquad/en/articles/12303165-expert-advisors-eas: 404, text 473
+cfd68 https://intercom.help/fundedsquad/en/articles/9903487-restricted-countries: 200, text 281
+cfd68 https://fxify.com/: error: TypeError: cannot use 'dict' as a set element (unhashable type: 'dict'), text 0
+cfd68 https://fxify.com/faqs: 200, text 3467
+cfd68 https://fxify.com/terms-and-conditions: 404, text 564
+cfd68 https://fxify.com/restricted-countries: 404, text 564
+cfd68 https://intercom.help/fxify-futures/en/articles/10235705-prohibited-country-and-restrictions: 200, text 1434
+cfd68 https://funderpro.com/restricted-countries/: 404, text 689
+cfd68 https://funderpro.com/: 200, text 8684
+cfd68 https://propvator.com/funder-pro/restrictions/: 200, text 1986
+cfd68 https://holaprime.com/rulebook: 429, text 133
+cfd68 https://holaprime.com/faqs: 429, text 133
+cfd68 https://holaprime.com/one-step-fly: 429, text 133
+wrote prop7_render_cfd68.json.gz: 16 pages
