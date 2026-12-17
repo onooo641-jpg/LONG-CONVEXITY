@@ -58,7 +58,7 @@ def build(ins, workers=3, start=START, end=END, out=None, weekdays=False):
     days = list(pd.date_range(start, end, freq="D"))
     if weekdays:  # US cash-session studies only need Monday-Friday UTC days (13:30-21:00 UTC)
         days = [d for d in days if d.dayofweek < 5]
-    out = {}
+    sides = {}
     for side in ("BID", "ASK"):
         t0, miss, got = time.time(), 0, []
         with ThreadPoolExecutor(workers) as ex:
@@ -70,9 +70,9 @@ def build(ins, workers=3, start=START, end=END, out=None, weekdays=False):
                 if i % 500 == 0:
                     print(f"  {ins} {side} {i}/{len(days)} {time.time() - t0:.0f}s missing {miss}", flush=True)
         a = np.concatenate(got)
-        out[side] = pd.DataFrame(a[:, :5], columns=["t", "open", "close", "low", "high"]).set_index("t")
+        sides[side] = pd.DataFrame(a[:, :5], columns=["t", "open", "close", "low", "high"]).set_index("t")
         print(f"  {ins} {side}: {len(a)} minutes, missing days {miss}", flush=True)
-    bid, ask = out["BID"], out["ASK"]
+    bid, ask = sides["BID"], sides["ASK"]
     df = bid.copy()
     df["spread"] = (ask["close"].reindex(df.index) - df["close"]).clip(lower=0)
     df["spread"] = df["spread"].fillna(df["spread"].median())

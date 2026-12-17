@@ -5,3 +5,4 @@ scale_oos
 steady
 # rerun 2026-12-17T11:27 resumable 6-month weekday chunks
 # rerun 2026-12-17T12:25 newest chunks first
+# rerun 2026-12-17T17:45 chunk-write fix (out shadowed by dict); day files resume from cache

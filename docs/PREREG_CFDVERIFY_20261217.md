@@ -113,3 +113,7 @@ The full Dukascopy fetch needs ~14 more hours (Dukascopy rate limits; 4 chunks a
 file covering part of the windows judges only full windows, so the finished chunks (2023-07..2026-10) are merged and
 `VMODE=steady` is run on them now (`.github/workflows/cfdverify_us100_partial.yml`). Only 2024-26 can be judged; it can
 only KILL (2024-26 at measured-spread cost < 50% of the NQ same-code figure). The full run still follows.
+Mechanical fix (17:45 UTC, before any result): `scripts/fetch_duka1m_20261215.py` build() reused the name `out` for its
+BID/ASK dict, so chunk mode never wrote its file (the first partial run failed on it; the main run would have ended with
+no chunks). Renamed; the main run was cancelled and restarted on the fixed code (finished day files resume from the
+Actions cache).
