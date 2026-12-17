@@ -2538,3 +2538,10 @@ confirmed book 68,427 / 143,013 / 98,379 (cash $8,527). Calendar years 2016-26 a
 $61K). VERDICT BETTER (129,105 >= 1.10 x 98,379). The gain is the $6K cash freed by dropping TFW spent on a second
 Funded Squad account (copying between own Funded Squad accounts is allowed). Runner-up with Finotive:
 FP x3 + FS + Goat + Finotive 134,650 in 2024-26 (worse in 2016-23).
+
+**FundingPips 1 Step Labs (help article, edited 2026-11-24).** Indices 1:20 on both Evaluation and Master (no dynamic
+leverage). 5% target, one phase; daily loss 1% including open losses; max loss 3% trailing on end-of-day balance/equity,
+locking at the start balance; Master: no overnight/weekend holding, profit from trades opened/closed within 5 min of
+high-impact news deducted; rewards daily at 85%, account must be 3% up, $1,000 max per request, 2% always stays in;
+up to 5 accounts; EAs per T&C, copy trading allowed. Needs its own model (1% daily cap means risk well under 1%) and its
+fee (render cfd66 requested). Next: pre-register and price it as a FundingPips alternative.
