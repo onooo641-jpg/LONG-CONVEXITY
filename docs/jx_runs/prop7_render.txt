@@ -1,15 +1,20 @@
-cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34501697434385.json: 200, text 87757
-cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/49580068780817.json: 200, text 30144
-cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/48636294148497.json: 200, text 27240
-cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34505029138449.json: 200, text 33672
-cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles.json?per_page=100: 200, text 200000
-cfd63 https://fundedsquad.com/: 200, text 16780
-cfd63 https://fundedsquad.com/1-step: 200, text 12926
-cfd63 https://fundedsquad.com/faqs: 200, text 9821
-cfd63 https://fundedsquad.com/terms: 404, text 6519
-cfd63 https://fundedsquad.com/aml-anti-money-laundering-policy: 200, text 13145
-cfd63 https://fundedsquad.com/cookie-policy: 200, text 15248
-cfd63 https://fundedsquad.com/privacy-policy: 200, text 28525
-cfd63 https://fundedsquad.com/refund-policy: 200, text 9184
-cfd63 https://fundedsquad.com/terms-of-service: 200, text 22263
-wrote prop7_render_cfd63.json.gz: 14 pages
+cfd64 https://intercom.help/fundedsquad/en/: 200, text 874
+cfd64 https://intercom.help/fundedsquad/en/articles/17013981: 200, text 12181
+cfd64 https://intercom.help/fundedsquad/en/articles/12302987: 200, text 2428
+cfd64 https://intercom.help/fundedsquad/en/articles/12303002: 200, text 1560
+cfd64 https://intercom.help/fundedsquad/en/articles/12303021: 200, text 2947
+cfd64 https://intercom.help/fundedsquad/en/articles/12303044: 200, text 2160
+cfd64 https://intercom.help/fundedsquad/en/articles/15428906: 200, text 2804
+cfd64 https://intercom.help/fundedsquad/en/articles/15495145: 200, text 1751
+cfd64 https://intercom.help/fundedsquad/en/articles/16450844: 200, text 2994
+cfd64 https://intercom.help/fundedsquad/en/articles/16832422: 200, text 1897
+cfd64 https://intercom.help/fundedsquad/en/articles/16881303: 200, text 4323
+cfd64 https://intercom.help/fundedsquad/en/articles/17015352: 200, text 4276
+cfd64 https://intercom.help/fundedsquad/en/articles/17015480: 200, text 11773
+cfd64 https://intercom.help/fundedsquad/en/articles/17135683: 200, text 4114
+cfd64 https://intercom.help/fundedsquad/en/articles/17139879: 200, text 2356
+cfd64 https://intercom.help/fundedsquad/en/articles/17675965: 200, text 4378
+cfd64 https://intercom.help/fundedsquad/en/articles/17703032: 200, text 2387
+cfd64 https://intercom.help/fundedsquad/en/articles/18970588: 200, text 2463
+cfd64 https://intercom.help/fundedsquad/en/articles/19003058: 200, text 5919
+wrote prop7_render_cfd64.json.gz: 19 pages
