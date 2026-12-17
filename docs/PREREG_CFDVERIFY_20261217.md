@@ -53,3 +53,14 @@ Settings per firm in a table. Plus `scripts/cfdverify_journal_check.py` to compa
 signal day by day. Demo forward test on an MT5 demo/free trial before any purchase.
 
 Costs, windows, gates and books are those of CFDDEEP4. Failures are recorded once; passes are re-run once.
+
+## Addendum A (2026-12-17, after V3 ran, before any re-run): the 2010-12 NQ file is incomplete
+V3 as written ran and printed KILL ($15K book -1,818 $/yr; $20K book -1,881). But the raw Databento file
+`NQ_v_0_1m_2010_2017.parquet` has 09:30-15:55 bars on only 33 days in 2010 (from June), 73 in 2011, 112 in 2012, then
+212 / 211 / 231 in 2013 / 2014 / 2015 (258 in 2016). Most 2010-12 days have evening bars only, so that V3 run mostly scored
+missing days, not the rule. It stays on record as run; it is not a valid test of the book. Replacement, fixed before running:
+- **V3a:** the same frozen book on NQ 2013-01-01 .. 2016-01-01 (the years with near-full coverage). Days with no 09:30 bar are
+  skipped (no trade), as everywhere else. **KILL** if either book's $/yr < 0.
+- **V3b:** the V4 Dukascopy fetch starts at 2012-01-01 instead of 2016-01-01, and the book is also run on US100 CFD prices
+  2012-01-01 .. 2016-01-01. **KILL** if either book's $/yr < 0 there. If the Dukascopy US100 history starts later than 2012,
+  the run uses what exists and says so.

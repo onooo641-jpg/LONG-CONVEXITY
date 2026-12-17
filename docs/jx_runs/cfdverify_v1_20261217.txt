@@ -1,0 +1,28 @@
+V1 independent replay vs CFDDEEP4 (per account, list fee, $/yr after split and FX). Pass: within max(2%, $300) and buys/pays within 0.5 a year.
+
+== FundingPips 1-Step Flex  OD0950 S20 k6 risk 1.00%
+  16-20: replay    11,798 $/yr cash  2,664 buys  2.6/yr pays  3.6/yr | CFDDEEP    11,798 cash  2,664 buys  2.6 pays  3.6 | published  11,798 -> match
+  21-23: replay    34,060 $/yr cash  3,330 buys  3.0/yr pays  6.3/yr | CFDDEEP    34,060 cash  3,330 buys  3.0 pays  6.3 | published  34,060 -> match
+  24-26: replay    37,515 $/yr cash  2,664 buys  4.6/yr pays  7.4/yr | CFDDEEP    37,515 cash  2,664 buys  4.6 pays  7.4 | published  37,515 -> match
+== Funded Squad 1-Step Lite  OD0950 S20 k6 risk 1.00%
+  16-20: replay     7,600 $/yr cash  8,019 buys  5.4/yr pays  2.6/yr | CFDDEEP     7,600 cash  8,019 buys  5.4 pays  2.6 | published   7,600 -> match
+  21-23: replay    36,836 $/yr cash  5,103 buys  9.3/yr pays  6.7/yr | CFDDEEP    36,836 cash  5,103 buys  9.3 pays  6.7 | published  36,836 -> match
+  24-26: replay    35,753 $/yr cash  5,094 buys  9.2/yr pays  7.1/yr | CFDDEEP    35,753 cash  5,094 buys  9.2 pays  7.1 | published  35,753 -> match
+== Goat Premium 2-Step  OD0945 S30 k6 risk 1.00%
+  16-20: replay     2,044 $/yr cash  4,182 buys  2.2/yr pays  1.0/yr | CFDDEEP     2,044 cash  4,182 buys  2.2 pays  1.0 | published   2,044 -> match
+  21-23: replay    29,589 $/yr cash  2,788 buys  2.7/yr pays  5.3/yr | CFDDEEP    29,589 cash  2,788 buys  2.7 pays  5.3 | published  29,589 -> match
+  24-26: replay    22,731 $/yr cash  4,879 buys  5.3/yr pays  2.8/yr | CFDDEEP    22,731 cash  4,879 buys  5.3 pays  2.8 | published  22,731 -> match
+== Finotive 2-Phase Pro  OD0950 S20 k6 risk 1.00%
+  16-20: replay     7,576 $/yr cash  4,464 buys  3.4/yr pays  4.6/yr | CFDDEEP     7,576 cash  4,464 buys  3.4 pays  4.6 | published   7,576 -> match
+  21-23: replay    32,630 $/yr cash  5,396 buys  5.7/yr pays 10.0/yr | CFDDEEP    32,630 cash  5,396 buys  5.7 pays 10.0 | published  32,630 -> match
+  24-26: replay    32,778 $/yr cash  4,464 buys  7.8/yr pays 11.0/yr | CFDDEEP    32,778 cash  4,464 buys  7.8 pays 11.0 | published  32,778 -> match
+== TFW Rapid PRO  OD0935 S20 k4 risk 0.75%
+  16-20: replay    13,213 $/yr cash  6,798 buys  9.0/yr pays  5.8/yr | CFDDEEP    13,213 cash  6,798 buys  9.0 pays  5.8 | published  13,213 -> match
+  21-23: replay    20,795 $/yr cash  6,798 buys 11.3/yr pays  7.7/yr | CFDDEEP    20,795 cash  6,798 buys 11.3 pays  7.7 | published  20,795 -> match
+  24-26: replay    23,253 $/yr cash  5,064 buys  9.9/yr pays  7.8/yr | CFDDEEP    23,253 cash  5,064 buys  9.9 pays  7.8 | published  23,253 -> match
+
+$15K book: 58,250 / 189,400 / 194,283 $/yr (published 58,250 / 189,400 / 194,283), 2024-26 cash 16,262
+
+$20K book: 63,782 / 192,441 / 204,329 $/yr (published 63,782 / 192,441 / 204,329), 2024-26 cash 17,630
+
+V1 verdict: PASS (independent replay matches)
