@@ -1,0 +1,48 @@
+Trading Policy — Purdia Capital Purdia Capital Instant Funding Evaluations Payouts Pilot Sign in Get Funded
+Legal
+Trading Policy
+Identity limits, prohibited conduct, and enforcement for Purdia Capital accounts. Read this together with the Terms & Conditions and Trading Rules .
+Terms & Conditions Privacy Policy Risk Disclosure Trading Policy
+On this page
+Purpose
+Rule Violations, Cheating, and Exploits
+Coordinated and Cross-Group Trading
+One Trader Per Household, Address, and IP
+Inactivity
+Enforcement
+Changes, Acceptance, and Contact
+Purpose
+This Trading Policy sets out identity limits, prohibited trading conduct, and enforcement actions for Purdia Capital accounts, evaluations, funded accounts, and related services.
+It is part of your agreement with Purdia Capital LLC, together with the Terms & Conditions. Program operating rules, such as profit targets, minimum trading days, and drawdown, are published on the Rules page.
+Rule Violations, Cheating, and Exploits
+Traders must follow all published trading rules, risk parameters, and this Policy. Cheating, exploiting, manipulating, or attempting to game the platform, accounts, payouts, or risk systems is prohibited.
+Prohibited conduct includes, without limitation, exploiting platform, broker, or data-feed behavior; manipulating fills, latency, or execution; using prohibited strategies to extract payouts without genuine trading risk; misrepresenting identity or location; and any other activity Purdia Capital determines is abusive or unfair.
+If Purdia Capital determines that a trader has violated trading rules, cheated, or exploited the system, Purdia Capital reserves the right to permanently ban that trader, cancel all unpaid and pending payouts, and close all of that trader's accounts.
+When Purdia Capital exercises that right, the trader will receive a refund of fees paid for any account that is still active and has not failed. No refund is provided for accounts that have already failed, been breached, been lost, or been closed because of trading activity, missed targets, or risk-parameter violations.
+Coordinated and Cross-Group Trading
+Organized or coordinated trading between multiple people is prohibited. This includes group copy trading, signal sharing used to trade in concert, and any arrangement where traders work together to pass accounts, manage risk across identities, or extract payouts as a group.
+Cross-trading between different traders, households, or identities is not allowed. Copying trades across a single trader's own accounts is permitted only within published product limits and remains subject to all other rules in this Policy.
+Purdia Capital may treat matching trade patterns, timing, devices, IPs, or other signals as evidence of coordinated or cross-group trading.
+One Trader Per Household, Address, and IP
+Unless Purdia Capital grants an exception in writing, only one trader may operate accounts from a given household, residential address, or IP address.
+Additional people in the same household, at the same address, or sharing the same IP may not each hold separate accounts. This identity limit is separate from any product cap on how many accounts a single trader may hold.
+Purdia Capital also enforces a one-account-per-device policy. Using VPNs, proxies, shared connections, or other methods to circumvent household, address, IP, or device limits is prohibited.
+Purdia Capital may determine, at its sole discretion, whether accounts are connected by household, address, IP, device, payment method, or other evidence, and may refuse, merge, suspend, or close accounts that violate this limit.
+Inactivity
+If a trader has no genuine trading activity for more than 30 days, the account will be marked inactive and the trader will receive a notice.
+Genuine trading activity means placing real, active orders in the ordinary course of trading. Logging in, holding idle positions, or placing token trades—such as flipping micro contracts solely to keep an account open—does not count. Purdia Capital determines, at its sole discretion, whether activity is genuine.
+After the notice, the trader has 30 days to request reactivation. If no reactivation request is received within that period, the account will be permanently disabled and cannot be used.
+Enforcement
+Purdia Capital may investigate suspected violations, request information, pause trading, withhold payouts during review, and take any of the actions described in this Policy.
+Enforcement decisions are made at Purdia Capital's sole discretion. A refund for an active, non-failed account under the cheating and exploits section does not restore access, reverse a ban, or create a right to new accounts.
+Changes, Acceptance, and Contact
+Purdia Capital may modify this Policy at any time. Updated versions are effective upon posting unless otherwise specified. Continued use of the website or services means you accept the revised Policy.
+By accessing and using the website or services, you acknowledge that you have read and agree to this Trading Policy.
+Questions about this Policy may be sent to support@purdia.com .
+This document was last updated on August 13, 2026.
+Purdia Capital Rules Knowledge base Terms Trading policy Risk disclosure Privacy Support
+Futures trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the investor's initial investment. Only risk capital—money that can be lost without jeopardizing one's financial security or lifestyle—should be used for trading. Only those individuals with sufficient risk capital should consider trading. Nothing contained herein is a solicitation or an offer to buy or sell futures, options, or forex. Past performance is not necessarily indicative of future results.
+All content published and distributed by Purdia Capital and its affiliates (collectively, the "Company") is to be treated as general information only. None of the information provided by the Company or contained herein is intended as investment advice, an offer or solicitation, or a recommendation, endorsement, or sponsorship of any security, company, or fund. Testimonials appearing on the Company's websites may not be representative of other clients or customers and are not a guarantee of future performance or success. Use of the information contained on the Company's websites is at your own risk. The Company and its partners, representatives, agents, employees, and contractors assume no responsibility or liability for any use or misuse of such information.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Since the trades have not been executed, the results may have under-or-over compensated for certain market factors, such as lack of liquidity. Simulated trading programs are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown or discussed within this site, support, and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own.
+This document was last updated on June 7, 2026.
+© 2026 Purdia Capital

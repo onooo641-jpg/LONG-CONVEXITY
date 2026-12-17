@@ -7,7 +7,7 @@ General Rules
 What is the Maximum Number of Accounts I Can Trade?
 What is the Maximum Number of Accounts I Can Trade?
 The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
-October 22, 2026
+Updated today
 Table of contents
 Each account category at Top One Futures has its own independent limit on the number of active funded accounts you can hold. This article lists the maximum per category, the total capacity, and the restrictions that apply to Live Funded accounts and copy trading .
 Maximum active accounts per category
@@ -34,6 +34,19 @@ LaunchPad accounts (X-Ultra, X-Daily Spark and future LaunchPad accounts)
 All 3 must be the exact same account size
 Note: the limits above are our standard account limits. During certain promotional periods, we may allow traders to hold more accounts than these standard limits. This applies only to accounts purchased during that promotion. Please check our homepage for the account limits currently in effect, or ask our support team for the current promotional limits.
 Total capacity: because each category has its own independent limit, you can hold a grand total of up to 38 active funded accounts at one time (when using the 25K/50K limits for the Instant Sim and Elite Sim categories), or up to 34 when using the 100K/150K limits for those categories.
+Purchase limits (rolling 30 days)
+Separately from the active funded account limits above, the number of purchases you can make within any rolling 30-day period is limited:
+Purchases
+Maximum within any rolling 30-day period
+All purchases, from any program and in any mix
+60
+Elite ACCESS evaluations (Elite ACCESS, Elite ACCESS Intraday and Elite ACCESS Static combined)
+40 (counts toward the 60)
+Elite DAILY evaluations
+10 (counts toward the 60)
+The 60 can be any mix of programs: Ignite, Elite, Instant, Launchpad accounts, Elite ACCESS, Elite DAILY and so on. Every purchase counts, including resets and accounts received through a BOGO promotion.
+Example: 30 Ignite + 20 Elite ACCESS + 10 resets = 60 purchases, which is allowed. One more purchase of any kind within the same 30 days would go over the limit.
+Your responsibility: our checkout does not automatically stop you from purchasing beyond these limits. It is your responsibility to keep track of your purchases within the rolling 30-day period. Exceeding the limits is a violation of our rules: accounts purchased beyond the limit may be closed and any profits on them forfeited, meaning no payouts will be approved on those accounts. Repeated violations may lead to permanent disqualification.
 The Live Funded account restriction
 There is one important exception to the limits above: if you have an active Top One Futures Live Funded account, you are not permitted to hold any additional Sim Funded accounts. This is strictly enforced. Once you transition to a Live Funded account, you may not activate or trade on any Sim Funded account.
 Copy trading restrictions

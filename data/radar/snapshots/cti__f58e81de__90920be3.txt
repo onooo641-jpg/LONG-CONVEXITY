@@ -71,7 +71,7 @@ Home › Blog
 › EA Trading Rules at CTI: What Your Expert Advisor Can Do
 Prop Trading
 EA Trading Rules at CTI: What Your Expert Advisor Can Do
-By Martin Najat
+By City Traders Imperium
 ·
 January 12, 2026
 ·
@@ -171,14 +171,6 @@ Can other traders use my EA?
 Your EA is for your own accounts. Each trader at CTI runs their own strategy, so the EA stays with you rather than being shared, rented or sold to other traders.
 Can my EA trade the news?
 Yes. Where the program allows news trading, it is allowed with no restrictions. Build the strategy around the market’s reaction to the release rather than gaps in the price feed, and it fits our rules on every program.
-Martin Najat
-Chief Executive Officer | CEO
-MBA, BSc Banking and Finance, 8+ years in prop firm operations.
-Martin Najat co-founded City Traders Imperium in 2018 and is the operational and strategic force behind its global trader ecosystem. With a background in banking and finance (BSc, ASCCB-accredited), an MBA, and a professional trading practice of his own, Martin built the systems that let CTI run with reliability, transparency and long-term stability.
-From payout infrastructure to risk controls and trader-support workflows, he shaped the operational backbone that grew CTI from a London startup into a respected international proprietary trading firm and continues to drive the technology that will power the next generation of prop trading. His leadership ensures traders experience a firm that is fast, fair and built to last.
-How we write and review our content: Editorial Policy
-X
-LinkedIn
 ← Previous
 CTI vs FTMO: 1-Step, 2-Step and Instant Funding Compared
 Next →

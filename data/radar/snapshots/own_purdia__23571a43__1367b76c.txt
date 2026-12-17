@@ -1,0 +1,119 @@
+Trading Days & Profitable Days — Purdia Knowledge Base Purdia Capital Knowledge base Accounts Payouts Support Get Funded
+Rules & Risk Management Search the knowledge base /
+Overview Getting Started Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Choosing the Right Account Type
+Setting Up Your Trading Account
+Max Drawdown Types
+What & When Can I Trade?
+How Many Accounts Can I Trade?
+Prohibited Countries
+Using the Purdia Dashboard
+Purdia Mobile App
+Funding Process Overview
+Funding Process Overview
+Evaluations vs. Instant Funded Accounts
+Evaluation Phase
+Sim Funded Account
+Temp Sim Funded Account
+Live Funded Account
+Live Funded Account Onboarding
+Live Funded Account Scaling Plan
+Account Types Overview
+Choosing the Right Account Type
+Pro Evaluation
+EOD Evaluations
+Beginner Evaluations
+EOD Instant Funded Accounts
+Static Instant Funded Accounts
+Rules & Risk Management Overview
+The Daily Loss Limit (DLL)
+The Max Drawdown
+Max Drawdown Types
+What & When Can I Trade?
+Position Size Limits
+News Trading
+Automated & Copy Trading
+Live Funded Account Scaling Plan
+Permitted and Prohibited Trading Practices
+Trading Days & Profitable Days
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Percentage-Based Consistency Rule
+Protected Buffer
+Payouts Overview
+Payouts Overview
+Payout Eligibility
+Payout Processing & Methods
+Temp Sim Funded Account Payouts
+Live Funded Account Payouts
+Funded Trader Tax Information
+Platforms & Technical Support Overview
+Setting Up Your Trading Account
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Using the Purdia Dashboard
+Common Platform Errors
+Purdia Mobile App
+Policies & Compliance Overview
+Account Ownership & Household Restrictions
+Refund Policy
+Terms & Conditions
+Privacy Policy
+Fraud Prevention & Payment Verification
+How Many Accounts Can I Trade?
+Live Brokerage Approval Policy
+Prohibited Countries
+Affiliate Program Policies
+Automated & Copy Trading
+Order Execution & Slippage
+Contract Expiration & Rollover
+Account Inactivity and Closure Policy
+Trader Education Overview
+Tradovate Setup Guide
+TradingView Setup Guide
+NinjaTrader Setup Guide
+Order Execution & Slippage
+Contract Expiration & Rollover
+Purdia Pilot Overview
+Purdia Pilot Overview
+Pilot #001 - Pioneer
+Purdia Pilot FAQ
+Knowledge base Rules & Risk Management Trading Days & Profitable Days
+3 min read Updated Jun 3, 2026
+Trading Days and Profitable Days are tracked based on calendar days using the US Eastern Time (ET) timezone. Purdia Capital counts these from midnight to midnight ET, even though futures trading sessions themselves operate on a different schedule. This can sometimes create confusion because a single futures trading session in Tradovate may span two separate Trading Days under Purdia Capital’s rules.
+Trading Days and Profitable Days are tracked using calendar days based on US Eastern Time (ET), from midnight to midnight ET. This is separate from the futures market trading session schedule, which can sometimes create confusion when reviewing trades in Tradovate or other futures platforms.
+How Trading Days Work
+Some account types at Purdia Capital require a minimum number of Trading Days, Profitable Days, or both before advancing to the next stage.
+For these calculations, Purdia Capital uses calendar days based on the US Eastern Time (ET) timezone. A Trading Day is any calendar day in which at least one trade is executed between 12:00 AM ET and 11:59:59 PM ET. Specifically, when the trade is closed is the time that counts.
+This is especially important for traders outside the United States, as overnight futures trading in their local timezone may cross midnight ET and therefore count toward two separate Trading Days or Profitable Days under Purdia Capital’s rules.
+A Profitable Day is any calendar day that meets the required profit threshold for that specific account type within that same midnight-to-midnight ET window.
+This is important because futures markets themselves do not operate on normal calendar-day schedules.
+Futures Trading Sessions vs Calendar Days
+Most futures products trade in sessions that span across two different calendar dates. For example, many futures markets reopen at 6:00 PM ET and continue trading overnight into the following day. Because of this, Tradovate and many other futures platforms often group trades according to the futures trading session rather than according to calendar days.
+This can create situations where trades that appear together inside a single Tradovate session may actually count as two different Trading Days or Profitable Days under Purdia Capital’s rules.
+For example, assume a trader places one trade at 8:00 PM ET and another trade at 10:00 AM ET the following morning. Tradovate may display both trades under the same futures session. However, under Purdia Capital’s Trading Day rules, the 8:00 PM trade belongs to one calendar day, while the 10:00 AM trade belongs to the next calendar day because midnight ET occurred between them.
+This can affect Trading Day counts, Profitable Day counts, and daily profit calculations.
+Daily Loss Limits vs Trading Days
+Another common source of confusion is that some other account risk parameters — such as Daily Loss Limits (DLLs) — follow the futures trading session schedule rather than calendar days. As a result, a DLL reset may occur at a different time than the reset for Trading Days or Profitable Days.
+Currently:
+Trading Days and Profitable Days reset at midnight ET
+DLLs reset according to the futures trading session schedule
+While this structure can occasionally create confusion, it is the current operational standard used for account tracking and progression.
+Final Notes
+Traders should pay close attention to overnight trading activity, especially around midnight ET, since trades placed during overnight futures sessions may count toward different Trading Days or Profitable Days than expected when reviewing the activity inside Tradovate.
+If you are unsure how trades were counted toward your Trading Days or Profitable Days, contact support for clarification.
+Previous Permitted and Prohibited Trading Practices Next Contract Expiration & Rollover
+On this page
+How Trading Days Work
+Futures Trading Sessions vs Calendar Days
+Daily Loss Limits vs Trading Days
+Final Notes
+Purdia Capital Rules Knowledge base Terms Trading policy Risk disclosure Privacy Support
+Futures trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the investor's initial investment. Only risk capital—money that can be lost without jeopardizing one's financial security or lifestyle—should be used for trading. Only those individuals with sufficient risk capital should consider trading. Nothing contained herein is a solicitation or an offer to buy or sell futures, options, or forex. Past performance is not necessarily indicative of future results.
+All content published and distributed by Purdia Capital and its affiliates (collectively, the "Company") is to be treated as general information only. None of the information provided by the Company or contained herein is intended as investment advice, an offer or solicitation, or a recommendation, endorsement, or sponsorship of any security, company, or fund. Testimonials appearing on the Company's websites may not be representative of other clients or customers and are not a guarantee of future performance or success. Use of the information contained on the Company's websites is at your own risk. The Company and its partners, representatives, agents, employees, and contractors assume no responsibility or liability for any use or misuse of such information.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Since the trades have not been executed, the results may have under-or-over compensated for certain market factors, such as lack of liquidity. Simulated trading programs are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown or discussed within this site, support, and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own.
+This document was last updated on June 7, 2026.
+© 2026 Purdia Capital

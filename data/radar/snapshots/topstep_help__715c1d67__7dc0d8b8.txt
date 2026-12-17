@@ -25,7 +25,7 @@ TopstepX™
 TopstepX™
 TopstepX™
 One platform. Everything you need. Here’s how TopstepX™ works.
-Updated over a week ago
+Updated today
 Table of contents
 The Basics
 TopstepX™ is Topstep’s trading platform built for execution, risk management, and performance tracking. Access it at topstepx.com/trade or directly from your Dashboard.
@@ -70,15 +70,25 @@ Contract Rollover
 Contract Rollover
 TopstepX auto-updates every futures product to the current front month — no need to track rollover dates or volume yourself.
 Contracts are automatically rolled over during the daily market close window (4:00 PM – 5:00 PM CST) based on an internal algorithm to determine the optimal time to roll active contracts prior to the next trading day based on volume, open interest, and expiration dates.
-Custom Layouts
+Layouts
+Essential Layout
+A streamlined workspace built to give new Traders a cleaner, simpler view right out of the box.
+Brand new Traders get Essentials by default after launch on Dec. 9, 2026. Existing Traders keep the Default layout and can switch Essentials on anytime.
+Switch layouts anytime from the top-right layout dropdown → Select Layout → choose LAYOUT | Essentials or the full layout ( LAYOUT | Default , or LAYOUT | Advanced for traders who joined after Dec. 9, 2026).
+Opens to a 5-minute Nasdaq chart with a simplified top toolbar to reduce clutter.
+Includes TopstepTV in the bottom left, a Positions & Orders tab, and an Order Book with Position Brackets enabled.
+Uses a simplified order card with Buy , Flatten All , and Cancel All buttons, plus Close Position once you're in a trade.
+Automatically links your order card to the chart so you don't have to set up color linking manually.
+Need the full setup while in Essentials ? Open the Essentials dropdown and select Show all tools to bring back Hotkeys, Join , Reverse , Bid , and Ask buttons, manual color linking, and the full chart toolbar.
+👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
 Custom Layouts
 Drag any component's header to rearrange your workspace. A yellow guide arrow shows where it'll land.
 Adjust your layout → "draft" appears next to the layout name.
 Click Save Layout to keep changes, or Save as New Layout to create a new one.
-Reset Layout restores the default setup.
+Reset Layout restores the selected layout's original setup (for example, resetting while in Essentials restores the default Essentials workspace).
+Built-in layouts: Switch between Essentials and the full layout ( Default , or Advanced for traders who joined after Dec. 9, 2026) anytime from the top-right layout dropdown → Select Layout .
 Delete Layout removes a saved layout you don't need anymore.
 Multiple windows: Pop out multiple windows by clicking the double-square icon in the top-right corner. Once a new window or tab opens, you can maximize individual components (Chart, DOM, Quotes, etc.) by clicking the square icon in the top-right corner of that section. There is no limit to the number of windows you can have open at once.
-👉 Important: Exchange rules limit live market data to one device or browser at a time. If you open TopstepX on a second device or in a second browser (such as Chrome and Edge), you stay signed in on both, but live market data streams only on the most recent one. You can have multiple tabs or windows open at once in a single browser.
 Extended and Regular Trading Hours Toggle
 Extended and Regular Trading Hours Toggle
 Switch between ETH and RTH charts for better context.
@@ -512,11 +522,19 @@ Fast — 50ms
 Chart lag does not affect trading and orders — order execution runs server-side, not through your browser. Traders are advised to monitor their Positions tab at all times.
 How to Flatten Your Trades
 How to Flatten Your Trades
-If you want to quickly exit all positions and cancel all working orders, use Flatten All.
-This will close all positions and cancel all working orders on the selected account
-It does not affect other accounts
-Flatten Your Trades
-Locate the Flatten All button (available on both the Order Ticket and DOM)
+There are two ways to Flatten All, depending on whether you want to exit one account or every account at once.
+Option 1: Flatten a Single Account
+Use this to close all positions and cancel all working orders on the account you've selected.
+This closes all positions and cancels all working orders on the selected account only
+Your other accounts are not affected
+Find the Flatten All button on the Order Ticket or the DOM
+Click Flatten All
+Click Confirm
+Option 2: Flatten All Accounts at Once
+Use this to exit pending and working orders across every account in a single step.
+This applies to all of your accounts at the same time
+Double-check before you use it
+Open the TopstepX Account drop-down
 Click Flatten All
 Click Confirm
 Daily Loss Limit Value Not Showing in Header
@@ -555,7 +573,7 @@ TopstepX offers a video library on YouTube with a variety of videos to help you 
 These videos are designed to provide quick, easy-to-follow guidance so you can find the information you need and learn at your own pace. Whether you’re just getting started or diving deeper into specific features, the library is a great place to find the information you’re looking for.
 You can access these videos anytime on YouTube .
 Related Articles
-Topstep Learning
+General Platform Troubleshooting
 Quantower Connection Instructions
 TopstepX™ Live Performance Bonus
 TopstepX™ API Access

@@ -69,16 +69,6 @@ Wrapped Token Gateway
 Swap Features
 Vaults
 View Contracts
-Aave V3 on Aptos Overview
-Smart Contracts Overview
-Pool
-Access Control Manager
-Pool Configurator
-Oracles
-Tokenization
-Aave Logic
-Incentives
-Periphery
 Umbrella
 Aave Horizon
 Vaults

@@ -99,6 +99,7 @@ Some things to remember
 ​ 👉 While Topstep Labs offers separate products with unique trading parameters, Express Funded Accounts earned through Labs remain subject to Topstep's overall funded account limits. Traders may have a maximum of five active Express Funded Accounts across standard and Labs offerings. Purchasing or passing a Labs Trading Combine does not guarantee immediate XFA activation eligibility.
 ​ 👉 All Payouts, whether earned through Labs accounts or not, are subject to the 90/10 Profit Split. Learn more here: Payout Policy
 👉 It may take up to 30 minutes for your Trading Combine status to reflect as passed in your dashboard.
+👉 Purchase Limits listed below cover limits applied at the time of the Labs release. Some Labs offerings (like certain Challenges ) have been moved to permanent offerings with new limits. You can check out the Purchase Limits page for more details.
 $25K Static Trading Combine Parameters
 The first program under Topstep Labs. A one-time-fee evaluation with $25,000 in buying power and a static Maximum Loss Limit — your drawdown floor never moves, so your effective room grows as your account does.
 Phase 1: Trading Combine®
@@ -1430,7 +1431,7 @@ Is there an expiration date?
 The Trading Combine expires and closes 90 days after purchase. The XFA has no set expiration date.
 Related Articles
 What is the Maximum Loss Limit?
-Risk Adjustments: High Risk/High Volatility
+Topstep Pricing and Payment Questions
 What is a Pro Account?
 Topstep Challenges
 Topstep Limited Products

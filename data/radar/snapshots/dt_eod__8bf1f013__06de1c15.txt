@@ -1,5 +1,5 @@
-Spark Pro Account | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Spark Pro Account | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -31,7 +31,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Pro Account Spark Pro Account
 The simulated funded account you unlock by passing a Spark evaluation
-Updated over a week ago
+Updated today
 Copy for LLM
 A Spark Pro Account is the simulated funded account you unlock by passing a Spark evaluation. It keeps the evaluation's drawdown type and Daily Loss Limit, and it includes one payout.
 At a glance
@@ -63,6 +63,10 @@ Payout amount
 $300
 $400
 $500
+Qualifying days needed
+8
+8
+8
 Payouts
 1 per trader, for life
 1 per trader, for life
@@ -79,6 +83,7 @@ One payout per trader
 Spark includes one payout per trader, for life, no matter how many Spark accounts you have. It counts as soon as you request it, even if the request is denied.
 After you request your Spark payout:
 Any other passed Spark evaluation can't be activated.
+Any other active Spark Pro Accounts are closed.
 You can't buy new Spark accounts.
 Regular evaluations and payouts aren't affected. To keep earning payouts, move up to one of our regular evaluations.
 When the account fails

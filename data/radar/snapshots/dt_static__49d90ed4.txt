@@ -1,5 +1,5 @@
-Static Drawdown | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Static Drawdown | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -44,8 +44,8 @@ $148,250
 Example (100K): the level is $98,500. Even if your balance grows to $106,000, it stays at $98,500.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Trail Drawdown
 Static Evaluation
 Static Pro Account
 EOD Drawdown
-S2F Drawdown
 Plan Comparison Overview

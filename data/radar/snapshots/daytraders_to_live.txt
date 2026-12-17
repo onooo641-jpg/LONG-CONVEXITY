@@ -1,5 +1,5 @@
-Moving from Pro or S2F to Live | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Moving from Pro or S2F to Live | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -43,10 +43,10 @@ Once you're live, your simulated accounts are closed. Excess simulated balances 
 Any Pro accounts that have not received a payout and are in good standing will be refunded along with their respective evaluations.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Trail Pro Account
 EOD Pro Account
 S2F Account
 S2F Payouts
-How to Request a Payout
 Payout Rules for All Accounts
 On this page
 Your live account

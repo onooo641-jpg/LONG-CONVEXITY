@@ -1,0 +1,71 @@
+Purchase Limits | Topstep Help Center Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Skip to main content
+Discord Topstep TopstepTV
+Discord Topstep TopstepTV
+Search for articles...
+All Collections
+Topstep Program
+Trading Combine®
+Purchase Limits
+Purchase Limits
+Understanding Topstep's Purchase Limits
+Updated today
+Table of contents
+☝️ Starting December 16, 2026 , you may purchase up to 20 new Trading Combines with Daily Loss Limits each month (see Responsible Trading Advantage ). You may purchase up to 5 new Trading Combines without Daily Loss Limits each month. Learn more here .
+Purchase Limits
+20 Trading Combines with Daily Loss Limits per calendar month
+5 Trading Combines without Daily Loss Limits per calendar moth
+2 Resets per account per calendar day
+20 Challenges, of each type, per calendar month
+👉 The $25K, $50K, $100K, and $150K Static Trading Combines, and $250K Freedom Trading Combine, all originally released as limited Topstep Labs offerings are now available all the time. Each of these accounts has a limit of 5 of each type, each month.
+👉 Limited release Labs offerings also have their own limits set per release. Details can be found here .
+Why Does Topstep Have Purchase Limits?
+The Trading Combine® is where you build and test your strategy. Limits exist to protect you from account churning — the kind of behavior that creates unhealthy habits and doesn't translate into Live market success.
+If you hit the limit, that's a signal. Step back. Reflect on what went well, what didn't, and what adjustments your trading plan needs. Slowing down is good for development.
+Purchase limits reinforce Responsible Trading by helping you recognize when to step away, build stronger risk management habits, and focus on long-term consistency over short-term emotional decisions.
+FAQs
+Why is Topstep limiting how many Trading Combines I can buy?
+The limits are there to support healthy trading habits. Buying account after account in a short window usually means a Trader is reacting to losses rather than following a plan. A monthly limit builds in time to reflect and adjust.
+​
+Does this limit how many accounts I can trade at the same time?
+No. The limit applies only to new purchases each month. There's no cap on how many Trading Combines a Trader can have active and trade at once.
+​
+Does this change the Challenge limit?
+No. Challenges remain at 20 per month.
+​
+Why do Daily Loss Limit (DLL) accounts have a higher limit?
+DLL accounts include a Daily Loss Limit, which adds a daily guardrail on risk. Because that structure already supports disciplined trading, those accounts carry a higher limit of 20 per month.
+​
+What should I do if I hit my Maximum Loss Limit ?
+Use it as a chance to step back. Review recent trades, look at what is and isn't working, and adjust the plan. Traders can keep trading any active accounts in the meantime.
+​
+​ Why am I being blocked after purchase 5 Challenges instead of 20?
+Traders in certain regions have additional restrictions, and are capped at 5 Challenges per type, per month. You can learn more here .
+How are Reset purchase limits communicated?
+When purchasing a Reset, the dashboard shows how many Resets you have remaining for the day. If you attempt to exceed a limit, a warning will appear showing when you can make new purchases again.
+Related Articles
+Topstep Learning
+Daily Loss Limit in the Trading Combine and Express Funded Account
+Topstep Labs
+Topstep Challenges
+Topstep Limited Products
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
+Your Privacy Choices

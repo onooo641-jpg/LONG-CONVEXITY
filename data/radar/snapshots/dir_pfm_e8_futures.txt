@@ -54,7 +54,7 @@ Leave a Review
 Buy
 E8
 E8 Futures
-2828
+2832
 CEO
 Dylan Elchami
 Country
@@ -69,7 +69,7 @@ Part of
 E8 Markets ( 5 years )
 E8
 E8 Futures
-2828
+2832
 United States
 Set as Favorite
 CEO
@@ -117,7 +117,7 @@ Overview Challenges 12 Reviews 22 Offers 2 Payouts New Discussions 0
 E8 Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 E8 Futures Firm AI Summary
-E8 Futures is a prop firm based in the United States, established in December 2024. The firm lists a 1 Step program type for traders. Supported trading platforms include TradingView and Tradovate. For reputation, E8 Futures has a review score of 4.7 out of 5, based on 22 reviews. Overall, E8 Futures is a United States-based firm founded in December 2024 with one listed program type, two supported platforms, and a 4.7/5 review score across 22 reviews.
+E8 Futures is a prop firm based in the United States, established in December 2024. The firm lists one program type, a 1 Step program. Supported trading platforms are TradingView and Tradovate. For reputation, E8 Futures has a review score of 4.7 out of 5 based on 22 reviews. Overall, E8 Futures is a United States-based firm founded in December 2024, with a 1 Step program, support for two platforms, and a 4.7 out of 5 rating across 22 reviews.
 Firm Overview
 Broker :
 NinjaTrader
@@ -334,7 +334,7 @@ The official E8 Futures website is http://e8markets.com/ . Buy challenges only f
 How do I get started with E8 Futures?
 Pick one of the E8 Futures evaluations by account size, pass it without breaching the drawdown, then move to a funded account and request payouts under the firm's rules. Some futures firms bill evaluations monthly or charge an activation fee once you pass, so check the full E8 Futures cost on the Challenges tab.
 Is E8 Futures legit?
-E8 Futures is a real prop firm listed on PropFirmMatch, operating since 2024 and based in United States. Traders rate it 4.7 from 22 reviews. It has paid traders $6,793,090 in payouts tracked by PropFirmMatch. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
+E8 Futures is a real prop firm listed on PropFirmMatch, operating since 2024 and based in United States. Traders rate it 4.7 from 22 reviews. It has paid traders $6,751,890 in payouts tracked by PropFirmMatch. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
 Help Center
 Additional Information
 Discover everything you need to know about E8 Futures. This page covers all the essentials in one place, including broker details, available trading platforms, payout structures, payment methods, supported instruments, leverage, commissions, and key firm rules.

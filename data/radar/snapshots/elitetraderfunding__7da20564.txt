@@ -69,8 +69,8 @@ Max position 14 minis or 140 micros
 Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
 End of Day evaluation prices
 End of Day evaluation prices in USD Account Price Billing Activation fee Reset fee
-50K EOD Eval $347 Every 30 days $87 monthly or $177 once $47
-100K EOD Eval $487 Every 30 days $87 monthly or $257 once $47
+50K EOD Eval $347 Monthly $87 monthly or $177 once $47
+100K EOD Eval $487 Monthly $87 monthly or $257 once $47
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
 How the End of Day plan works
 The rules below apply across both EOD account sizes. They are designed for traders who want intraday volatility to wash out without the floor following every spike.

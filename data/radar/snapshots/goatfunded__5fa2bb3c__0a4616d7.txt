@@ -44,9 +44,9 @@ PROFIT SPLIT
 We offer competitive profit splits across all account models. Traders can also opt for an upgrade to a 100% profit split during checkout. Below is a detailed breakdown of profit splits for each model:
 What is Payout Boost?
 Payout Boost raises your profit split from 80% to 90% on a payout. It's free and optional, and you never pay for it.
-To get it, complete 3 more minimum profitable days than your model requires before you request the payout. Each extra day needs at least 0.5% profit on the initial balance, the same as your other minimum profitable days. If you request the payout with only the normal minimum, that payout is paid at 80%.
-Example : a 1 Step funded account needs 4 minimum profitable days per payout. Complete 7 and that payout is paid at 90%. On a $5,000 profit you receive $4,500 instead of $4,000 .
-Payout Boost works one payout at a time. Your day count resets after each payout, so you need the 3 extra days again to get 90% on the next one.
+To get it, complete 4 more minimum profitable days than your model requires before you request the payout. Each extra day needs at least 0.5% profit on the initial balance, the same as your other minimum profitable days. If you request the payout with only the normal minimum, that payout is paid at 80%.
+Example : a 1 Step funded account needs 4 minimum profitable days per payout. Complete 8 and that payout is paid at 90%. On a $5,000 profit you receive $4,500 instead of $4,000 .
+Payout Boost works one payout at a time. Your day count resets after each payout, so you need the 4 extra days again to get 90% on the next one.
 Payout Boost is available on funded accounts from evaluations and on Instant accounts with the standard 80% split. It doesn't apply to Goat 1$ or Instant Daily. If you bought the 100% profit split add-on, every payout is already paid at 100%, so Payout Boost doesn't apply.
 1-Step Model
 Traders receive 80% of their profits. Example : If a trader earns a profit of $5,000 , they will receive $4,000 as their total reward.
@@ -69,7 +69,7 @@ Upon checkout, you have the option to upgrade with an add-on to: 100% PROFIT SPL
 Premium Model
 Traders receive 85% of their profits. Example : If a trader earns a profit of $5,000 , they will receive $4,250 as their total reward.
 Upon checkout, you have the option to upgrade with an add-on to: 100% PROFIT SPLIT
-Updated 12 December 2026
+Updated 16 December 2026
 Reward on Demand Eligibility Criteria
 First Reward on Demand is available as an add-on for all our 1-Step, 2-Steps and Goat Blitz challenges. It is not available on 2-Step Premium.
 To qualify for a Reward on Demand while trading on a funded account, traders must meet the following criteria:

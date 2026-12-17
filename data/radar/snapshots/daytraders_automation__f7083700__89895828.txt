@@ -1,5 +1,5 @@
-Supported Platforms | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Supported Platforms | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -34,7 +34,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms General Platform information Supported Platforms Supported Platforms
 Which trading platforms you can use on evaluations, Pro, S2F, S2L and live accounts, including Mac options.
-Updated today
+Updated yesterday
 Copy for LLM
 Evaluations, Pro Accounts, S2F and S2L evaluations all use the same platforms, connected through Rithmic.
 Simulated accounts

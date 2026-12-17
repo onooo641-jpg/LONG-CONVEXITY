@@ -34,7 +34,7 @@ Cost just to pass $355
 Typical run (median) 4 attempts · $465
 Unlucky run (worst 10%) 11 attempts · $794
 Total expected cost $512
-Educational estimate, not financial advice. It models each attempt as independent at the pass rate you enter and counts the eval once; the ETF eval is a monthly subscription ( $167 / 30 days), so attempts that span several months add a renewal per extra month. Pricing snapshot as of May 2026 . Check the live plan page for current fees. Futures trading carries a substantial risk of loss.
+Educational estimate, not financial advice. It models each attempt as independent at the pass rate you enter and counts the eval once; the ETF eval is a monthly subscription ( $167 / month), so attempts that span several months add a renewal per extra month. Pricing snapshot as of May 2026 . Check the live plan page for current fees. Futures trading carries a substantial risk of loss.
 How the math works
 Getting funded is a string of pass-or-fail attempts. Model each one at your pass rate and the number you'll need follows a simple, well-known distribution, so the expected cost is just arithmetic.
 1. Set a pass rate

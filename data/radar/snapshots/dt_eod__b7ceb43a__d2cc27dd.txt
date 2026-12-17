@@ -1,10 +1,13 @@
-How to Request a Payout | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+How to Request a Payout | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-ArcTrader
+Trading Platforms
+Evaluation Accounts
+Pro Accounts
 General
+DT-Games and Arcade Rules
 Getting Started: From Sign-Up to First Payout
 Logging In and Credentials
 Plan Comparison Overview
@@ -25,6 +28,8 @@ Holiday Calendar 2026
 Glossary
 About DayTraders
 Holiday Calendar 2027
+Payout Rules for All Accounts
+Canceled an account by mistake
 Intraday Trail Accounts
 Static Accounts
 EOD Trail Account
@@ -36,7 +41,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General How to Request a Payout How to Request a Payout
 Set up your Payout Method with Plane, request a payout from a Pro or S2F account, timing, and what voids a payout.
-Updated over 3 weeks ago
+October 29, 2026
 Copy for LLM
 Payouts from Pro and S2F accounts start at $500, in $50 increments. Your plan sets its own Qualifying Day, consistency and balance rules.
 1. Set up your Payout Method (one time)
@@ -68,10 +73,10 @@ Live & S2L: Live Payouts
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Trail Payouts
-Static Payouts
 EOD Payouts
 About DayTraders
 Getting Started: From Sign-Up to First Payout
+Payout Rules for All Accounts
 On this page
 1. Set up your Payout Method (one time)
 2. Request a payout

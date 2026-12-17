@@ -25,12 +25,11 @@ Getting Started
 How Identity Verification Works
 How Identity Verification Works
 One-time. Required. Fast.
-Updated over a month ago
+Updated today
 Table of contents
-Topstep works with third party verification software to verify all Topstep Traders. It's required before your second purchase and takes only minutes to complete. Your information is stored on an encrypted server with Topstep's verification partner.
-Additionally, identity verification is also required for requesting Payouts, ensuring compliance with Topstep’s policies.
+Topstep works with third party verification software to verify all Topstep Traders. It's required before your first or second purchase, depending on location, and takes only minutes to complete. Your information is stored on an encrypted server with Topstep's verification partner. Additionally, identity verification is also required for requesting Payouts, ensuring compliance with Topstep’s policies.
 When Is Identity Verification Required?
-After your first purchase, you'll receive an email when it's time to verify. You'll also see a banner on your Topstep Dashboard. You can still log in and trade during this time, but no additional purchases — new accounts, Resets, etc. — will be processed until verification is complete.
+Depending on your location, you may be asked to verify your identity before your first or second purchase. At that time, you'll receive an email when it's time to verify. You'll also see a banner on your Topstep Dashboard. You can still log in and trade during this time, but no additional purchases — new accounts, Resets, etc. — will be processed until verification is complete.
 What You Need
 A valid, unexpired original physical government-issued ID: Passport, Driver's License, or National ID card
 A device with a camera (phone or computer)
@@ -51,6 +50,9 @@ Confirm your ID is unexpired and a physical document (not a photocopy)
 Resubmit using the secure link or QR code from your email
 Avoid using VPNs or VPS — location discrepancies can cause verification issues
 Ensure your device's time zone and location settings are accurate
+Do not forward the link to another person or one of your other email addresses once you have received it. This will cause the link to expire.
+Complete the review in one session. Letting the session expire will result in an incomplete verification process and cause delays.
+If prompted, you must complete the phone code verification step. There are no exceptions to this requirement.
 FAQ
 Why am I being asked to verify again?
 Topstep may request re-verification if a prior submission needs clarification. Respond promptly and provide the required documents.
@@ -60,12 +62,14 @@ How long does verification take?
 It should take a few minutes if your ID is ready and in good condition.
 It says my account is locked. What do I do?
 If, after attempting to complete the identity verification process, you see a banner that says your account is fully locked and to contact Trader Support, please reach out here
+​
+​ Why do I have to verify before my first purchase instead of my second purchase?
+We’ve seen an increase in high risk activity from accounts in specific regions, including coordinated abuse of our programs. Rather than restricting access for a long list of new countries, we’re tightening our verification requirements for Traders in specific regions. If you're located in a region we identified as high risk, you will be asked to verify your Identity before your first purchase, rather than after your first purchase. You can learn more here .
 Related Articles
+Am I Eligible to Trade with Topstep?
 Prohibited Conduct
 Getting Started with the Topstep Dashboard
-Back2Funded: Rules, Guidelines, and How It Works
 Topstep Pricing and Payment Questions
-Topstep Challenges
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

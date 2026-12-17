@@ -278,8 +278,8 @@ Instant Standard 7 trading days. Any day with a closed position counts, no minim
 Good to know
 A trading day runs from 5 PM EST to 5 PM EST. A position closed after 5 PM EST counts toward the next day.
 The days don't have to be in a row.
-Want a 90% profit split? Complete 3 extra minimum profitable days before your payout with Payout Boost. It isn't available on Goat 1$, Instant Daily or accounts with the 100% split add-on. See All about Rewards and Profit Splits .
-Updated 4 December 2026
+Want a 90% profit split? Complete 4 extra minimum profitable days before your payout with Payout Boost. It isn't available on Goat 1$, Instant Daily or accounts with the 100% split add-on. See All about Rewards and Profit Splits .
+Updated 16 December 2026
 What Is the Consistency Rule?
 Why Do We Have a Consistency Rule?
 The Consistency Rule is designed to encourage steady and sustainable trading performance. It helps ensure that traders are not relying on one unusually large trading day.

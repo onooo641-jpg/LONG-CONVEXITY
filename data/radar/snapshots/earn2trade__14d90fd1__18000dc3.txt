@@ -1,5 +1,5 @@
-Reset Pricing for Earn2Trade Accounts | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+Reset Pricing for Earn2Trade Accounts | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Poppins".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 العربية English Français Português Español English
 العربية English Français Português Español English
@@ -10,7 +10,7 @@ Reset Pricing for Earn2Trade Accounts
 Reset Pricing for Earn2Trade Accounts
 Learn about Earn2Trade’s new flexible reset pricing structure
 Written by Orianna F.
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 Earn2Trade aligns reset pricing with each account’s size and program so resetting an active evaluation is always more affordable than purchasing a new subscription.
 1. Dynamic Reset Pricing ($25K–$50K)
@@ -57,9 +57,9 @@ What is Earn2Trade Access?
 Related Articles
 How Do I Reset My Evaluation?
 What is the Cost of your Packages?
-How to Connect Rithmic to Jigsaw Trading?
 Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 What Is the Difference Between TCP25, TCP50, and TCP100 (and the TCP Growth Plan)?
+How to Connect Rithmic to QuanTower?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The Trader Career Path

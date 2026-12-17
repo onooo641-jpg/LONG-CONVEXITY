@@ -85,6 +85,48 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 16, 2026
+Hieu N***
+$800
+18 Mins
+25k Trail ArcTrader
+Iowa City, USA
+Dec 16, 2026
+Artur M***
+$3,500
+19 Mins
+150k Trail ArcTrader
+Oeiras, Portugal
+Dec 16, 2026
+Olivier B***
+$850
+25 Mins
+25k Static ArcTrader
+BELLEFONTAINE, France
+Dec 16, 2026
+Kimberly W***
+$1,000
+1 Hours
+25k Trail Rithmic
+Pelham, USA
+Dec 16, 2026
+Roxanne G***
+$1,000
+1 Hours
+25k Trail Rithmic
+Shawnee, USA
+Dec 15, 2026
+Daniel W***
+$3,500
+16 Hours
+150k Static Rithmic
+Castle Hill, Australia
+Dec 15, 2026
+Biying X***
+$600
+16 Hours
+50k Trail Rithmic
+Simi Valley, USA
 Dec 15, 2026
 Cameron H***
 $1,000
@@ -193,48 +235,6 @@ $3,500
 4 Mins
 150k Static Rithmic
 Whitby, Canada
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
-Dec 11, 2026
-Fernando G***
-$1,000
-2 Days
-25k Trail Rithmic
-west valley city, USA
 1
 2
 3

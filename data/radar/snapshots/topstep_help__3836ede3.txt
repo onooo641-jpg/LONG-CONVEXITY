@@ -27,7 +27,7 @@ Live Funded Account®
 Live Funded Account Parameters
 Live Funded Account Parameters
 The XFA proved you belong here. Live is where it counts — real capital, real markets, no ceiling on what you can earn.
-Updated over a week ago
+Updated today
 Table of contents
 The Basics
 Real capital. Real markets. The Live Funded Account® (LFA) is the big leagues — Topstep's money behind you, no Payout caps, and unlimited growth potential. When the call-up comes, all Express Funded Accounts (XFA) close. This is what you've been working toward.
@@ -49,7 +49,7 @@ Reserve funds unlock in 25% increments each time you hit the Profit Target for y
 LFA Size
 Profit Target to Unlock Reserve Increment
 $25K
-$2,000
+$1,500
 $50K
 $3,000
 $100K
@@ -68,6 +68,7 @@ Important: If your LFA balance drops below $1,000 , the account may be immediate
 ​ Example: Account drops to $800 = auto liquidation and account closure at the end of that day. The remaining $800 is sent as a final Payout. Unlocked reserve is forfeited.
 Daily Loss Limit and Maximum Position Size
 Maximum Position Size: The maximum number of contracts you can hold open at one time, per account. Your Maximum Position Size is affected by your performance in the Live Funded Account. Learn more here: Dynamic Live Risk Expansion
+Please note: The micro to mini ratio functionality built into the Trading Combine and Express Funded Account is not available for the Live Funded Account.
 Live Funded Accounts start with a Daily Loss Limit (DLL) based on account size:
 LFA Size
 Standard DLL
@@ -81,19 +82,56 @@ $150K
 $4,500
 $250K
 $5,000
-Regardless of account size, if your tradable balance drops to lower thresholds, the DLL and Maximum Position Size automatically adjust:
+If your tradable balance drops to lower thresholds, the DLL and Maximum Position Size automatically adjust:
+Account Size
 Tradable Balance
 DLL
 Max Position Size
+$25K
 $10,000 or below
-$2,000
-5
 $5,000 or below
+$2,000
 $1,000
+5
+3
+$50K
+$10,000 or below
+$5,000 or below
+$2,000
+$1,000
+5
+3
+$100K
+$10,000 or below
+$5,000 or below
+$2,000
+$1,000
+5
+3
+$150K
+$15,000 or below
+$10,000 or below
+$5,000 or below
+$3,000
+$2,000
+$1,000
+10
+5
+3
+$250K
+$15,000 or below
+$10,000 or below
+$5,000 or below
+$3,000
+$2,000
+$1,000
+10
+5
 3
 ☝️ When limits change:
 Decreases: Any day of the week, usually by end of day (EOD).
 Increases: Fridays only. If your balance rose above a threshold that week, your DLL and Maximum Position Size are raised back up.
+Tier 1 News Events: If your balance is $3,000 or less, your limit will be capped at 1 mini/1 micro during news events. Please see affected timeframes here .
 Example: Your balance drops below a threshold on Tuesday. Your limits are lowered that day. Your balance recovers on Wednesday. Your limits stay lower until Friday.
 Shoulder Tap Express Funded Account
 A Shoulder Tap XFA is a simulated funded account created after a call down from Live. Part of the LFA risk framework — a structured path back to Live trading if needed. Call-back is discretionary, based on overall trading behavior. Learn more →
@@ -135,11 +173,11 @@ Can I have Trading Combines while I have a Live Funded Account?
 Yes. You can have Trading Combines while actively trading a Live Funded Account. The restriction is only on activation — a passed Trading Combine cannot be activated into an Express Funded Account while your Live Funded Account is active. That option becomes available again if the Live Funded Account is lost.
 Tip: You can duplicate trades across multiple accounts using a trade copier. Learn more here .
 Related Articles
-What is the Maximum Loss Limit?
 Express Funded Account™ Parameters
 Topstep Payout Policy
 Live Funded Account Call Up and Call Down Process
 What is a Pro Account?
+Topstep Labs
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

@@ -71,7 +71,7 @@ Home › Blog
 › What Is Drawdown In Prop Trading? | How Does it work?
 Prop School
 What Is Drawdown In Prop Trading? | How Does it work?
-By Martin Najat
+By City Traders Imperium
 ·
 July 3, 2025
 ·
@@ -252,14 +252,6 @@ Do prop firms reset your drawdown limit if you make a withdrawal?
 Some prop firms reset the drawdown limit based on your new, post-withdrawal balance or equity, while others keep it tied to your original funded amount. CTI’s drawdown is fixed and does not trail, so your limit remains constant.
 Can I pass a challenge if I briefly hit the drawdown limit but recover later?
 No. All Prop firms consider hitting the drawdown threshold a hard breach, even if your account later recovers. The violation usually results in disqualification the moment the limit is exceeded, not based on where you end the day.
-Martin Najat
-Chief Executive Officer | CEO
-MBA, BSc Banking and Finance, 8+ years in prop firm operations.
-Martin Najat co-founded City Traders Imperium in 2018 and is the operational and strategic force behind its global trader ecosystem. With a background in banking and finance (BSc, ASCCB-accredited), an MBA, and a professional trading practice of his own, Martin built the systems that let CTI run with reliability, transparency and long-term stability.
-From payout infrastructure to risk controls and trader-support workflows, he shaped the operational backbone that grew CTI from a London startup into a respected international proprietary trading firm and continues to drive the technology that will power the next generation of prop trading. His leadership ensures traders experience a firm that is fast, fair and built to last.
-How we write and review our content: Editorial Policy
-X
-LinkedIn
 ← Previous
 CTI vs Funded Trading Plus: 1-Step, 2-Step and Instant Funding Compared
 Next →

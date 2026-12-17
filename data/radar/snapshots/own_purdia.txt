@@ -1,6 +1,4 @@
-Purdia Capital — Transparent Proprietary Trading Purdia Capital Instant Funding Evaluations Payouts Pilot EN English
-Deutsch
-Sign in Get Funded
+Purdia Capital — Transparent Proprietary Trading Purdia Capital Instant Funding Evaluations Payouts Pilot Sign in Get Funded
 Evaluation Funded Payout Qualified
 Futures Prop Firm Code DEC40 applied at checkout → Trade our capital.
 Access futures trading accounts and earn a share of your trading profits.
@@ -129,8 +127,8 @@ Copy trading 3 accounts
 Select Static
 50k Static Instant Funded
 $50,000 Simulated Capital
-$539.40 Was $899.00 one-time
-DEC40 applied at checkout
+$359.60 Was $899.00 one-time
+STATIC60 applied at checkout
 Drawdown (Static) $1,300
 Payout qualification target $1,500
 Daily loss limit $500
@@ -143,12 +141,12 @@ Copy trading 3 accounts
 Select Static
 100k Static Instant Funded
 $100,000 Simulated Capital
-$899.40 Was $1,499.00 one-time
-DEC40 applied at checkout
+$599.60 Was $1,499.00 one-time
+STATIC60 applied at checkout
 Drawdown (Static) $3,000
 Payout qualification target $3,000
 Daily loss limit $1,000
-Min. days 10
+Min. days 7
 Min. profitable days 5 × $300+
 Contract size 3 Minis / 30 Micros
 Profit split 90%
@@ -157,8 +155,8 @@ Copy trading Allowed · 1 account
 Select Static
 150k Static Instant Funded
 $150,000 Simulated Capital
-$1,379.40 Was $2,299.00 one-time
-DEC40 applied at checkout
+$919.60 Was $2,299.00 one-time
+STATIC60 applied at checkout
 Drawdown (Static) $5,000
 Payout qualification target $5,000
 Daily loss limit $1,500
@@ -168,7 +166,7 @@ Contract size 5 Minis / 50 Micros
 Profit split 90%
 Payouts Daily
 Copy trading Allowed · 1 account
-See details
+Select
 Evaluations
 Pro
 100k Pro Evaluation
@@ -315,7 +313,5 @@ All content published and distributed by Purdia Capital and its affiliates (coll
 CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Since the trades have not been executed, the results may have under-or-over compensated for certain market factors, such as lack of liquidity. Simulated trading programs are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown or discussed within this site, support, and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own.
 This document was last updated on June 7, 2026.
 © 2026 Purdia Capital
-English English
-Deutsch
 Evaluations from $107.40
 Get Funded

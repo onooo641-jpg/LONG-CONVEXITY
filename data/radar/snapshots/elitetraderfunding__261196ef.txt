@@ -63,9 +63,9 @@ Evaluation prices
 Every plan and account size at list price, straight from checkout. The plan picker at the top of this page applies any promotion running today.
 1 Step
 1 Step evaluation prices in USD Account Price Billing Activation fee Reset fee
-50K Live Trailing Eval $207 Every 30 days $87 monthly or $177 once $47
-100K Live Trailing Eval $257 Every 30 days $87 monthly or $247 once $47
-150K Live Trailing Eval $347 Every 30 days $87 monthly or $247 once $47
+50K Live Trailing Eval $207 Monthly $87 monthly or $177 once $47
+100K Live Trailing Eval $257 Monthly $87 monthly or $247 once $47
+150K Live Trailing Eval $347 Monthly $87 monthly or $247 once $47
 Direct to Funded
 Direct to Funded evaluation prices in USD Account Price Billing Activation fee Reset fee
 10K Mini Inferno $357 One-time None $200
@@ -73,16 +73,16 @@ Direct to Funded evaluation prices in USD Account Price Billing Activation fee R
 100K DTF $997 One-time None $447
 Static
 Static evaluation prices in USD Account Price Billing Activation fee Reset fee
-10K Static Eval $147 Every 30 days $87 monthly or $177 once $47
-25K Static Eval $277 Every 30 days $87 monthly or $177 once $47
-50K Static Eval $497 Every 30 days $87 monthly or $177 once $47
+10K Static Eval $147 Monthly $87 monthly or $177 once $47
+25K Static Eval $277 Monthly $87 monthly or $177 once $47
+50K Static Eval $497 Monthly $87 monthly or $177 once $47
 Diamond Hands
 Diamond Hands evaluation prices in USD Account Price Billing Activation fee Reset fee
-100K DH Eval $397 Every 30 days $87 monthly or $307 once $47
+100K DH Eval $397 Monthly $87 monthly or $307 once $47
 End of Day
 End of Day evaluation prices in USD Account Price Billing Activation fee Reset fee
-50K EOD Eval $347 Every 30 days $87 monthly or $177 once $47
-100K EOD Eval $487 Every 30 days $87 monthly or $257 once $47
+50K EOD Eval $347 Monthly $87 monthly or $177 once $47
+100K EOD Eval $487 Monthly $87 monthly or $257 once $47
 Fast Track
 Fast Track evaluation prices in USD Account Price Billing Activation fee Reset fee
 10K EOD Eval $57 One-time $87 monthly Not available

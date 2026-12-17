@@ -14,7 +14,7 @@ Japanese (Current)
 Log in
 Start trading now
 Terms and Conditions
-Last updated: November 9, 2026
+Last updated: December 16, 2026
 Welcome to Top One Futures, a trade name of Top One Futures, LLC (the “Company”). The Company provides you (“you” or the “Trader”) with a limited license to use the services (the “Services”) offered by the Company subject to the terms and conditions contained herein (the “Agreement”).This Agreement is a legally binding contract, and you have a duty to read this Agreement before accessing or using the Services offered by the Company. By using the Services, you are agreeing to the terms and conditions contained within this Agreement.The Company reserves the right to suspend, replace, modify, amend, or terminate this Agreement at any time and within its sole and absolute discretion. In the event The Company replaces, modifies, or amends this Agreement, your continued use of the Services after a change in the Effective Date of said changes will constitute your agreement to any replacement, modification, or amendment to this Agreement.
 ‍
 Support@TopOneFutures.com
@@ -36,12 +36,14 @@ To maintain a fair trading environment, the following activities are strictly pr
 Exploiting platform errors or price discrepancies.
 Using inside information or engaging in front-running.
 High-frequency trading (HFT) or tick scalping (holding trades for less than 10 seconds).
-Hedging accounts against each other or arbitraging trades between accounts.
-Copy trading, signal-following, or group trading with external accounts.
+Hedging accounts against each other or arbitraging trades between accounts, including between a Top One Futures account and an external account.
+Signal-following or group trading, including copying trades from other traders, signal providers, or shared trading groups.
 Gambling or reckless trading, including excessive leverage, over-risking, or large position sizes relative to account norms.
-Using bots, Expert Advisors (EAs), or automated trading systems.
-Rolling or churning accounts—creating multiple accounts to pass some while letting others fail.
+Using bots, Expert Advisors (EAs), or automated trading systems. Trade copiers used for permitted copy trading are not considered automated trading systems.
+Rolling or churning accounts: creating multiple accounts to pass some while letting others fail, or exceeding the purchase limits published in our Help Center.
 Trading in a way that harms our relationships with brokers.
+Copy trading is permitted, including copying trades to or from external accounts, provided all copied accounts are registered in the name of and controlled by the same trader. Copied accounts at Top One Futures must be the same account type and the same account size. All other rules in these Terms continue to apply to every copied trade.
+Example: a trader may copy trades from their own account at another firm to two of their own $50,000 accounts of the same type at Top One Futures. Copying between different account types or sizes at Top One Futures, or copying trades from another person’s account, is not permitted.
 Violating these rules may result in account termination, forfeiture of profits, and removal from our platform without a refund.
 5. Withdrawals & Profit Sharing
 Withdrawals are processed through the available payment options, which may change over time.

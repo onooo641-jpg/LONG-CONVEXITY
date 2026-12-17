@@ -1,5 +1,5 @@
-Can't Login, Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Can't Login, Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -64,10 +64,10 @@ Congratulations you successfully logged in!
 ​
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
 Can't Login, Quantower
 Connecting Quantower to Rithmic
-Logging In and Credentials
 On this page
 Step 1: Get your username & password and sign your Rithmic agreements.Congratulations you have just bought your first account with DayTraders.com!The first thing we need to do is head to our member's area by logging in.

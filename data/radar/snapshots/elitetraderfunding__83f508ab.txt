@@ -69,9 +69,9 @@ Max position 4 minis or 40 micros
 Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
 Static drawdown evaluation prices
 Static evaluation prices in USD Account Price Billing Activation fee Reset fee
-10K Static Eval $147 Every 30 days $87 monthly or $177 once $47
-25K Static Eval $277 Every 30 days $87 monthly or $177 once $47
-50K Static Eval $497 Every 30 days $87 monthly or $177 once $47
+10K Static Eval $147 Monthly $87 monthly or $177 once $47
+25K Static Eval $277 Monthly $87 monthly or $177 once $47
+50K Static Eval $497 Monthly $87 monthly or $177 once $47
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
 How the static plan works
 The rules below apply across all three static account sizes. They are designed to let you trade with the discipline of a real cash account.

@@ -1,5 +1,5 @@
-How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account? | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Poppins".
+How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account? | Earn2Trade Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Poppins".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Poppins".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 العربية English Français Português Español English
 العربية English Français Português Español English
@@ -10,7 +10,7 @@ How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 Maximum standard and micro futures contract limits by account size ($25K–$400K) for TCP, Gauntlet Mini™, and Earn2Trade Access.
 Written by Orianna F.
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 These limits apply to Trader Career Path® , The Gauntlet Mini™ , and Earn2Trade Access ($25K–$150K) evaluation, LiveSim®, and Live accounts, according to account size.
 Account size
@@ -41,7 +41,7 @@ What is the Progression Ladder on the Trader Career Path®?
 What Assets Can I Trade?
 What Are Access Evaluation Rules?
 Related Articles
-What is the Cost of your Packages?
+What is the Fee Structure on the Live or LiveSim® Accounts?
 How Does "End of Day Drawdown" Work?
 Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 What is the Progression Ladder on the Trader Career Path®?

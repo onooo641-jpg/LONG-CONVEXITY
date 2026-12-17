@@ -1,5 +1,5 @@
-Spark Payouts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Spark Payouts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -31,7 +31,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Payouts Spark Payouts
 How and when you can request payouts from a Spark Pro Account
-Updated over a week ago
+Updated today
 Copy for LLM
 Spark includes one payout per trader, for life. You request it from your Spark Pro Account once you meet the requirements below.
 At a glance
@@ -74,6 +74,7 @@ Payouts can only be requested from your Spark Pro Account, through the normal pa
 After your Spark payout
 Your Spark payout counts as soon as you request it, even if the request is denied. After that:
 Any other passed Spark evaluation can't be activated.
+Any other active Spark Pro Accounts are closed.
 You can't buy new Spark accounts.
 Regular evaluations and payouts aren't affected. To keep earning payouts, move up to one of our regular evaluations.
 Related
@@ -83,7 +84,7 @@ Spark Consistency
 Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Payouts
+Static Payouts
 EOD Payouts
 Spark Evaluation
 Spark Pro Account

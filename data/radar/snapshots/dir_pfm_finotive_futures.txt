@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Fi
 Finotive Futures
-149
+150
 CEO
 Oliver Newland
 Country
@@ -69,7 +69,7 @@ Part of
 Finotive Funding ( 5 years )
 Fi
 Finotive Futures
-149
+150
 Dubai (UAE)
 Set as Favorite
 CEO
@@ -111,12 +111,11 @@ Less than 10 reviews
 45% OFF
 45% off on One Step accounts
 CODE N**** Copied to clipboard
-Overview Challenges 8 Reviews 3 Offers 2 Payouts New Discussions 0
+Overview Challenges 11 Reviews 3 Offers 2 Payouts New Discussions 0
 Finotive Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 Finotive Futures Firm AI Summary
-Finotive Futures is a prop firm based in the United Arab Emirates, established in March 2026. The firm lists futures as its instrument type and offers two program types: 1 Step and Instant. Supported trading platforms include TradingView, Quantower, Tradovate, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. In terms of reputation, Finotive Futures currently shows a review score of 5/5 based on 3 reviews. Overall, Finotive Futures is a newly established, futures-focused firm offering 1 Step...
-Show More
+Finotive Futures is a prop firm based in the United Arab Emirates, established in March 2026. The firm focuses on futures and offers two program types: 1 Step and Instant. Supported trading platforms include TradingView, Quantower, Tradovate, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. Finotive Futures currently holds a review score of 5/5 based on 3 reviews. Overall, it is a futures-focused prop firm offering 1 Step and Instant programs across six listed platforms.
 Firm Overview
 Broker :
 DXFeed
@@ -168,10 +167,12 @@ Learn More About Finotive Futures Leverage
 Commissions
 https://ninjatrader.com/pricing/commissions/
 Consistency Rules
-One Step:
+One Step
 The Consistency rule is 40%, and it applies to only Funded stage which means your single day profit can’t be greater than 40% of your overall profit.
-Instant:
+Instant
 The Consistency Rule on Instant Accounts is 20%, which means your single day profit can’t be greater than 20% of your overall profit.
+Flex
+The Consistency rule is 40%, and it applies to only evaluation stage which means your single day profit can’t be greater than 40% of your overall profit.
 Firm Rules
 News Rule
 One Step Accounts
@@ -221,6 +222,10 @@ Finotive Futures - Instant - 100k $359.60
 $899.00
 Finotive Futures - Instant - 150k $499.60
 $1,249.00
+Finotive Futures - Flex - 150k $458.15
+$833.00
+Finotive Futures - Flex - 100k $260.15
+$473.00
 Payout Policy
 Instant Accounts
 Profit Share
@@ -260,6 +265,19 @@ Max Payout Amount
 $25k: ($1,000), $50k: ($2,000),$100k: ($2,500),$150k: ($3,000)
 2nd Payout and onward:
 $25k: ($1,500), $50k: ($2,500),$100k: ($3,000),$150k: ($3,500)
+Flex
+Profit share
+90%
+Payout Frequency
+On-Demand (5 profitable days).
+Minimum Payout
+$250
+Minimum Profit Goal
+1% of the initial account balance, every Payout Cycle
+For Example:
+To request the first Payout, the trader also needs the Minimum Profit Goal on top of the Buffer, so for a $50K account, $2,000 + $500 = $2,500 .The $2,000 Buffer stays in the account, and the $500 above it becomes available to request. The trader requests $500 at a 90/10 Reward Split, they receive $450, and Finotive Futures retains $50.
+Max Payout Amount
+50% of profit up to: $50k:($1200),$100k:($2000), $150k:($3000)
 Restricted Countries
 Belarus
 Cuba
@@ -271,7 +289,7 @@ Syria
 Ukraine
 Frequently Asked Questions (FAQ)
 What is Finotive Futures?
-Finotive Futures is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. Finotive Futures currently lists 8 evaluations on PropFirmMatch.
+Finotive Futures is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. Finotive Futures currently lists 11 evaluations on PropFirmMatch.
 When was Finotive Futures founded and where is it based?
 Finotive Futures was founded in 2026 and is based in Dubai (UAE).
 What can I trade with Finotive Futures?

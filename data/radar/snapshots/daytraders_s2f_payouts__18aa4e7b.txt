@@ -1,5 +1,5 @@
-Payout Rules for All Accounts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Payout Rules for All Accounts | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -41,7 +41,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Payout Rules for All Accounts Payout Rules for All Accounts
 Compare payout eligibility, limits and timing for Pro Accounts, S2F and live accounts.
-Updated this week
+Updated over a week ago
 Copy for LLM
 This article compares payout rules across Pro Accounts, S2F and live accounts. For step-by-step details, see the payout article for your account type.
 Rules at a glance
