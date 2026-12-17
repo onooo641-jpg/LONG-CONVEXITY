@@ -2565,3 +2565,12 @@ helped 2016-22 and hurt 2024-25. The book stays as is: trade every day, the big 
   firms require anyway and HEDGELINK enforces), the all-Nasdaq book is $100,678 / $174,703 / $142,693 per year
   (2016-20 / 2021-23 / 2024-26), cash $13,662, vs $129,105 without the rule: the later account skips trades that go
   against an earlier open one. Planning figure for the book: ~$129-143K/yr 2024-26 on NQ prices.
+
+**Max allocation and per-firm ROI (context, `docs/jx_runs/cfdmix4_20261217.txt`).** Official pages: FundingPips $400K across
+all models except Labs (so 4 x 100K Flex); Funded Squad $800K (8 x 100K); Goat funded accounts up to $400K; Finotive
+up to $200K per account (total limit exists, number not read). Per 100K account 2024-26 $/yr and start-up cash:
+FundingPips 20,997 / 1,332 (best ROI, ~16x); Finotive 36,271 / 5,952 (~6x, leverage 1:20 modelled, not confirmed for
+Pro); Funded Squad 30,726 / 7,290 (~4x, steadiest across 2016-26); Goat 4,661 / 2,788 (weakest). With more cash the book
+scales: FP x4 + FS x2 + Goat 150,103 (cash 15,025); FP x4 + FS x2 + Goat + Finotive 186,373 (cash 20,282);
+FP x4 + FS x3 + Goat + Finotive 217,099 (cash 27,572). Not pre-registered as a pass; more copies of one strategy fail
+together, and firm/payout risk grows with size.
