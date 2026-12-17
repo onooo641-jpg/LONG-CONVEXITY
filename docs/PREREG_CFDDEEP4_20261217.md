@@ -42,3 +42,56 @@ addendum here before it is run.
 
 Every number from the day-by-day simulator (`scripts/cfddeep_firm_20261217.py`); re-run identical for PASS; ledger,
 CANDIDATES (CFDDEEP4), NOTES_JX.
+
+## Addendum C (written 2026-12-17 before any Part L or Part F output was read)
+**Part F programs at firms already cleared for bots and Malaysia** (rules from the PropFirmMatch challenge tables in render
+`cfd53`, 2026-12-17, third-party; list fee, EUR x1.10; unknown trailing lock = never locks; first-payout exceptions ignored;
+leverage as the firm's existing entry). Run through the CFDDEEP2 grid, selection, gates and neighbour check unchanged
+(`scripts/cfddeep4f_20261217.py`, which reuses `scripts/cfddeep2_20261217.py` the way cfddeep3 does):
+
+| Program | Fee | Eval(s): target/daily/max | Funded: daily/max, payout, split |
+|---|---|---|---|
+| AquaFunded Elite 2-Step | 393 | 8%,5% / 4% / 12% static | 4/12, 14 d, 90% |
+| AquaFunded Flex 1-Step | 481 | 10% / 3% / 12% static | 3/12, 14 d, 90% |
+| AquaFunded Shark 2-Step | 472 | 8%,5% / 5% / 8% static | 5/8, 14 d, 90% |
+| AquaFunded Shark 2-Step Pro | 279 | 10%,5% / 5% / 10% trailing equity | same trailing, 14 d, 90% |
+| AquaFunded Shark 1-Step | 453 | 9% / 3% / 6% trailing equity | same, 14 d, 90% |
+| AquaFunded Instant Standard | 505 | none | 3/5 trailing balance, 14 d, 90% |
+| FXIFY 1-Phase | 549 | 10% / 3% / 6% trailing balance | same, 30 d, 80% |
+| FXIFY 1-Phase Static | 659 | 10% / 3% / 6% static | 3/6, 10 d, 80% |
+| FXIFY Lightning | 399 | 5% / 3% / 4% trailing balance | same, 14 d, 80% |
+| FXIFY Pro 2-Step | 599 | 4%,8% / 4% / 8% static | 4/8, 10 d, 80% |
+| FXIFY Trailing 2-Step | 549 | 10%,5% / 4% / 10% trailing balance | same, 30 d, 80% |
+| FundingPips 1-Step Flex | 666 | 12% / 3% / 12% static | 3/12, 14 d, 80% |
+| FundingPips 2-Step Flex | 555 | 10%,8% / 4% / 12% static | 4/12, 14 d, 80% |
+| FundingPips 2-Step Pro | 466 | 6%,6% / 3% / 6% static | 3/6, 7 d, 80% |
+| FundingPips Zero (instant) | 444 | none | 3/5 trailing equity, 14 d, 95% |
+| FundingPips Lite 1-Step | 311 | 6% / 1% / 2% static | 1/2, daily (on demand), 80% |
+| Goat Premium 2-Step | 697 | 10%,5% / 4% / 10% static | 4/10, on demand after 7 days of +0.5%, 85% |
+| Goat HERO (instant) | 657 | none | 3/5 trailing equity, 14 d, 90% |
+| Goat Blitz 1-Step | 658 | 3% / 3% / 5% trailing equity | same, 14 d, 80% |
+| Hola Prime 1-Step Fly (+20% EA add-on) | 399 | 10% / 3% / 6% static | 3/6, on demand, 70% |
+| Hola Prime 2-Step Fly (+20%) | 299 | 8%,8% / 3% / 6% static | 3/6, on demand, 80% |
+| WSFunded Classic 2-Phase | 563 | 8%,5% / 5% / 8% static | 5/8, 10 d, 80% |
+| WSFunded Ultra 2-Phase | 529 | 10%,5% / 5% / 10% static | 5/10, 10 d, 80% |
+| WSFunded Instant Pro | 499 | none | 3/5 trailing balance, 10 d, 80% |
+| BrightFunded 2-Step Bright | 525 | 8%,5% / 4% / 8% static | 4/8, 14 d, 80% |
+| Tradeify FX Direct (instant) | 999 | none | 3/6 trailing balance locking at start, on demand, 20% consistency, Live rule as Classic |
+
+Not priced: activation/pay-later programs listed at $1-$10 (WSFunded Power, FT+ Activation, FundedElite Flash, Leveraged
+Turbo, AquaFunded Pay Later, Goat Promo $99, Atmos Nova $5): the second fee is not in the table. Programs with a 1%
+daily limit except FundingPips Lite (one probe of the shape), and instants above $1,000, are left out.
+**New firms** (Finotive, Blueberry, FundedElite, Crypto Fund Trader, Leveraged, Audacity): Stage 0 first from render
+`cfd54`; any that clear get a further addendum before pricing.
+
+**Part L implementation (fixed now):**
+1. Promo: every PASS program (CFDDEEP2 book, Addendum B, and Part F passes) at its PFM discount price; EUR x1.10.
+   A program with no discount shown keeps its list fee. Sensitivity only.
+2. Size: for programs with 50K and/or 200K rows in `cfd53`, the chosen config at that size, with all three sizes priced at
+   the PFM list price (so the comparison is like for like even where PFM's 100K list differs from the model fee).
+   Reported as $/yr per $ of cash and per account slot.
+3. Multi-account combinations over all PASS programs: per-program cap 3 for FTMO (EUR 400K allocation) and FundingPips
+   ($300K), 2 for every other firm (flagged "cap unknown"), at most 6 accounts in total. Screening on daily P&L sums;
+   the 30 best multisets per budget on 2016-23 are re-scored with the exact event-level line (`combo_line`) and the best
+   exact one is reported. Budgets $5K/$10K/$15K/$20K/$30K, chosen on 2016-23 (both windows >= 0, worst dip <= budget),
+   2024-26 read once.
