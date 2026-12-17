@@ -1,0 +1,118 @@
+# Headless MetaTrader 5 on a GitHub Windows machine: start the terminal (its own demo server), run mt5/ProbeExport.mq5,
+# and, if a Nasdaq-100 CFD symbol exists, run the CFD book on its 1-minute prices (docs/PREREG_CFDVERIFY_20261217.md
+# Addendum C, VMODE=steady). Broker price data moves between jobs only as a short-lived artifact and is never committed;
+# only the probe text and the analysis text are. Started by pushing .github/mt5_export_request.txt.
+name: mt5 export
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/mt5_export_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: mt5-export
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Install MetaTrader 5, start it, run the probe script
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\mt5_export_probe.txt"
+          function L($s) { $s | Tee-Object -FilePath $log -Append }
+          L "mt5 export run ${{ github.run_id }} $(Get-Date -Format o)"
+          $exe = "$env:RUNNER_TEMP\mt5setup.exe"
+          try { Invoke-WebRequest -Uri "https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe" -OutFile $exe -UseBasicParsing }
+          catch { L "download FAILED: $_"; exit 0 }
+          $p = Start-Process $exe -ArgumentList "/auto" -PassThru
+          $root = "C:\Program Files\MetaTrader 5"
+          for ($i = 0; $i -lt 60; $i++) { if (Test-Path "$root\metaeditor64.exe") { break }; Start-Sleep -Seconds 10 }
+          Start-Sleep -Seconds 30
+          Get-Process terminal64 -ErrorAction SilentlyContinue | Stop-Process -Force
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          L "first start (portable), 150 s, so the terminal can open its demo account and connect"
+          $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable" -PassThru
+          Start-Sleep -Seconds 150
+          Stop-Process -Id $t.Id -Force -ErrorAction SilentlyContinue
+          Start-Sleep -Seconds 5
+          L "config files: $((Get-ChildItem "$root\config" -ErrorAction SilentlyContinue | ForEach-Object { $_.Name }) -join ', ')"
+          $mql5 = "$root\MQL5"
+          Copy-Item "$env:GITHUB_WORKSPACE\mt5\ProbeExport.mq5" "$mql5\Scripts\ProbeExport.mq5" -Force
+          Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$mql5\Scripts\ProbeExport.mq5`" /log:`"$env:RUNNER_TEMP\pe.log`"" -Wait
+          L "compiled: $(Test-Path "$mql5\Scripts\ProbeExport.ex5")"
+          $ini = "[StartUp]`r`nScript=ProbeExport`r`nSymbol=EURUSD`r`nPeriod=H1`r`nShutdownTerminal=1`r`n"
+          Set-Content -Path "$root\start.ini" -Value $ini -Encoding Unicode
+          $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable /config:`"$root\start.ini`"" -PassThru
+          if (-not $t.WaitForExit(60 * 60 * 1000)) { L "terminal still running after 60 min; stopping it"; Stop-Process -Id $t.Id -Force }
+          $common = "$env:APPDATA\MetaQuotes\Terminal\Common\Files"
+          L "== probe"
+          Get-Content "$common\mt5_probe.txt" -ErrorAction SilentlyContinue | ForEach-Object { L $_ }
+          L "== terminal log (tail)"
+          Get-ChildItem "$root\logs\*.log" -ErrorAction SilentlyContinue | ForEach-Object { Get-Content $_.FullName -Encoding Unicode | Select-Object -Last 40 | ForEach-Object { L "  $_" } }
+          L "== MQL5 log (tail)"
+          Get-ChildItem "$mql5\Logs\*.log" -ErrorAction SilentlyContinue | ForEach-Object { Get-Content $_.FullName -Encoding Unicode | Select-Object -Last 40 | ForEach-Object { L "  $_" } }
+          New-Item -ItemType Directory -Force -Path "$env:GITHUB_WORKSPACE\export" | Out-Null
+          Get-ChildItem "$common\*_m1.csv" -ErrorAction SilentlyContinue | ForEach-Object {
+            L "csv $($_.Name) $($_.Length) bytes"
+            Compress-Archive -Path $_.FullName -DestinationPath "$env:GITHUB_WORKSPACE\export\$($_.BaseName).zip" -Force
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mt5-export
+          path: |
+            export/
+            mt5_export_probe.txt
+          retention-days: 2
+          if-no-files-found: ignore
+  analyse:
+    needs: export
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-export
+          path: got
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - name: Convert and run the steady book on each exported symbol
+        run: |
+          mkdir -p docs/jx_runs
+          out=docs/jx_runs/mt5_export_probe.txt
+          cp got/mt5_export_probe.txt $out 2>/dev/null || echo "no probe output" > $out
+          sed -i -E 's/(login )[0-9]+/\1<demo>/' $out
+          echo "run ${{ github.run_id }}" >> $out
+          shopt -s nullglob
+          zips=(got/export/*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "no export" >> $out; exit 0; fi
+          uv run python scripts/ingest.py | tail -2
+          res=docs/jx_runs/cfdverify_mt5_steady_20261217.txt
+          : > $res
+          for z in "${zips[@]}"; do
+            mkdir -p raw && unzip -o -q "$z" -d raw
+            for c in raw/*_m1.csv; do
+              name=$(basename $c _m1.csv)
+              echo "##### $name (MT5 demo server export, run ${{ github.run_id }})" >> $res
+              CSV=$c OUT=data/cache/duka1m/${name}_mt5_1m.parquet uv run python -m scripts.mt5_m1_to_parquet 2>&1 | grep -v '^warning:' >> $res
+              US100_PATH=data/cache/duka1m/${name}_mt5_1m.parquet VMODE=steady uv run python -m scripts.cfdverify_us100_20261217 2>&1 | grep -v -E '^warning:|UV_' >> $res
+              rm -f $c
+            done
+          done
+          cat $res
+      - name: Commit text only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/mt5_export_probe.txt docs/jx_runs/cfdverify_mt5_steady_20261217.txt 2>/dev/null || true
+          git commit -m "mt5 export: run ${{ github.run_id }} [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
