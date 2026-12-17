@@ -1,0 +1,137 @@
+CFDDEEP4 Part F: 20 more programs at cleared firms, CFDDEEP2 search (lines below are the CFDDEEP2 program's own output).
+  FXIFY 1-Phase 100K: leverage 20, risk cap None, PFM
+  FXIFY 1-Phase Static 100K: leverage 20, risk cap None, PFM
+  FXIFY Lightning 100K: leverage 20, risk cap None, PFM
+  FXIFY Pro 2-Step 100K: leverage 20, risk cap None, PFM
+  FXIFY Trailing 2-Step 100K: leverage 20, risk cap None, PFM
+  FundingPips 1-Step Flex 100K: leverage 20, risk cap None, PFM
+  FundingPips 2-Step Flex 100K: leverage 20, risk cap None, PFM
+  FundingPips 2-Step Pro 100K: leverage 20, risk cap None, PFM
+  FundingPips Zero 100K: leverage 20, risk cap None, PFM
+  FundingPips Lite 1-Step 100K: leverage 20, risk cap None, PFM; one probe of the 1% daily shape
+  Goat Premium 2-Step 100K: leverage 10, risk cap None, PFM; VPS banned
+  Goat HERO Instant 100K: leverage 10, risk cap None, PFM; VPS banned
+  Goat Blitz 1-Step 100K: leverage 10, risk cap None, PFM; VPS banned
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%): leverage 20, risk cap None, PFM
+  Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%): leverage 20, risk cap None, PFM
+  WSFunded Classic 2-Phase 100K: leverage 20, risk cap None, PFM
+  WSFunded Ultra 2-Phase 100K: leverage 20, risk cap None, PFM
+  WSFunded Instant Pro 100K: leverage 20, risk cap None, PFM
+  BrightFunded 2-Step Bright 100K: leverage 20, risk cap None, PFM EUR 477
+  Tradeify FX Direct 100K: leverage 30, risk cap None, official: 6% trailing with lock, 20% consistency; PFM fee
+
+CFDDEEP2: wider config search per CFD program (docs/PREREG_CFDDEEP2_20261217.md). Per account, list fee, $/yr after 80%-type split and FX; chosen on mean(2016-20, 2021-23), both >= 0; 2024-26 read once.
+
+== FXIFY 1-Phase 100K  (6804 configs, 156 eligible)
+  chosen OD1100 S60 k4 flat 15:55 risk 1.00%: 1,631 / 4,196 / 4,101, cash 6,039, ROI 68%, 2x 1,756, slip2 2,623, nbrs 329, buys 11.0/yr, pays 2.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 1,793; ODF best 2016-23 -> 2024-26 -4,866
+
+== FXIFY 1-Phase Static 100K  (6804 configs, 1542 eligible)
+  chosen OD0945 S30 k6 flat 15:55 risk 1.00%: 3,334 / 28,625 / 16,405, cash 10,190, ROI 161%, 2x 15,914, slip2 15,613, nbrs 10,217, buys 11.3/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,332; ODF best 2016-23 -> 2024-26 8,653
+
+== FXIFY Lightning 100K  (6804 configs, 712 eligible)
+  chosen OD0945 S45 k3 flat 13:30 risk 1.00%: 2,519 / 7,446 / -1,430, cash 14,045, ROI -10%, 2x -3,827, slip2 -2,316, nbrs 1,100, buys 26.9/yr, pays 2.8/yr -> fail
+  top-20 by 2016-23: median 2024-26 -1,440; ODF best 2016-23 -> 2024-26 -1,318
+
+== FXIFY Pro 2-Step 100K  (6804 configs, 1312 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,588 / 30,282 / 22,484, cash 5,990, ROI 375%, 2x 13,192, slip2 12,775, nbrs 13,985, buys 9.2/yr, pays 5.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 15,910; ODF best 2016-23 -> 2024-26 12,929
+
+== FXIFY Trailing 2-Step 100K  (6804 configs, 545 eligible)
+  chosen ORB30 S45 k6 flat 15:55 risk 0.75%: 490 / 10,215 / 1,781, cash 6,039, ROI 29%, 2x 2,365, slip2 2,421, nbrs 609, buys 4.2/yr, pays 0.7/yr -> fail
+  top-20 by 2016-23: median 2024-26 3,238; ODF best 2016-23 -> 2024-26 -1,480
+
+== FundingPips 1-Step Flex 100K  (6804 configs, 1656 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 11,798 / 34,060 / 37,515, cash 2,664, ROI 1408%, 2x 27,686, slip2 26,555, nbrs 17,692, buys 4.6/yr, pays 7.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 30,170; ODF best 2016-23 -> 2024-26 23,997
+
+== FundingPips 2-Step Flex 100K  (6804 configs, 801 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,846 / 29,838 / 25,323, cash 3,330, ROI 760%, 2x 18,377, slip2 9,949, nbrs 12,705, buys 5.0/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 14,577; ODF best 2016-23 -> 2024-26 22,123
+
+== FundingPips 2-Step Pro 100K  (6804 configs, 1111 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 0.75%: 4,359 / 19,375 / 14,143, cash 4,660, ROI 304%, 2x 3,441, slip2 6,924, nbrs 5,816, buys 9.9/yr, pays 9.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 8,564; ODF best 2016-23 -> 2024-26 4,789
+
+== FundingPips Zero 100K  (6804 configs, 5857 eligible)
+  chosen OD0945 S45 k3 flat 15:55 risk 1.00%: 21,826 / 47,995 / 40,281, cash 6,174, ROI 652%, 2x 39,294, slip2 40,401, nbrs 35,839, buys 28.7/yr, pays 9.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 31,576; ODF best 2016-23 -> 2024-26 21,626
+
+== FundingPips Lite 1-Step 100K  (6804 configs, 533 eligible)
+  chosen OD0945 S45 k6 flat 12:00 risk 0.75%: 1,013 / 8,799 / -1,154, cash 13,060, ROI -9%, 2x -547, slip2 -1,896, nbrs 1,444, buys 27.3/yr, pays 3.2/yr -> fail
+  top-20 by 2016-23: median 2024-26 136; ODF best 2016-23 -> 2024-26 3,982
+
+== Goat Premium 2-Step 100K  (6804 configs, 919 eligible)
+  chosen OD0945 S30 k6 flat 15:55 risk 1.00%: 2,044 / 29,589 / 22,731, cash 4,879, ROI 466%, 2x 18,360, slip2 18,217, nbrs 14,126, buys 5.3/yr, pays 2.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 11,377; ODF best 2016-23 -> 2024-26 12,888
+
+== Goat HERO Instant 100K  (6804 configs, 5596 eligible)
+  chosen OD0945 S45 k3 flat 15:55 risk 1.00%: 17,326 / 39,100 / 31,486, cash 9,395, ROI 335%, 2x 30,221, slip2 31,106, nbrs 28,430, buys 28.7/yr, pays 9.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 27,995; ODF best 2016-23 -> 2024-26 13,154
+
+== Goat Blitz 1-Step 100K  (6804 configs, 1250 eligible)
+  chosen OD0945 S45 k2 flat 12:00 risk 1.00%: 3,561 / 7,274 / -1,572, cash 14,238, ROI -11%, 2x -5,194, slip2 -7,094, nbrs 1,429, buys 18.4/yr, pays 5.0/yr -> fail
+  top-20 by 2016-23: median 2024-26 2,220; ODF best 2016-23 -> 2024-26 -2,866
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  (6804 configs, 1999 eligible)
+  chosen OD0935 S30 k6 flat 13:30 risk 1.00%: 8,266 / 20,584 / 26,267, cash 4,298, ROI 611%, 2x 21,449, slip2 21,738, nbrs 19,244, buys 11.0/yr, pays 13.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 19,344; ODF best 2016-23 -> 2024-26 13,427
+
+== Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)  (6804 configs, 785 eligible)
+  chosen OD0950 S20 k6 flat 13:30 risk 1.00%: 6,227 / 9,692 / 12,028, cash 5,382, ROI 223%, 2x 4,325, slip2 5,155, nbrs 2,702, buys 15.2/yr, pays 5.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 6,407; ODF best 2016-23 -> 2024-26 2,151
+
+== WSFunded Classic 2-Phase 100K  (6804 configs, 1188 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,742 / 29,325 / 24,469, cash 5,630, ROI 435%, 2x 4,193, slip2 11,168, nbrs 9,814, buys 9.6/yr, pays 5.3/yr -> PASS
+  top-20 by 2016-23: median 2024-26 9,735; ODF best 2016-23 -> 2024-26 15,686
+
+== WSFunded Ultra 2-Phase 100K  (6804 configs, 1091 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,661 / 24,388 / 33,766, cash 3,703, ROI 912%, 2x 22,067, slip2 21,948, nbrs 11,993, buys 6.0/yr, pays 7.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 18,753; ODF best 2016-23 -> 2024-26 15,440
+
+== WSFunded Instant Pro 100K  (6804 configs, 6203 eligible)
+  chosen OD0935 S20 k6 flat 15:55 risk 1.00%: 31,599 / 67,498 / 56,211, cash 5,049, ROI 1113%, 2x 38,517, slip2 38,775, nbrs 46,832, buys 35.4/yr, pays 14.5/yr -> PASS
+  top-20 by 2016-23: median 2024-26 60,540; ODF best 2016-23 -> 2024-26 48,380
+
+== BrightFunded 2-Step Bright 100K  (6804 configs, 1211 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 6,073 / 28,633 / 28,329, cash 4,722, ROI 600%, 2x 17,489, slip2 20,140, nbrs 11,152, buys 8.1/yr, pays 5.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 11,111; ODF best 2016-23 -> 2024-26 11,646
+
+== Tradeify FX Direct 100K  (6804 configs, 3083 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 13,486 / 29,285 / 40,011, cash 13,986, ROI 286%, 2x 38,280, slip2 38,600, nbrs 21,803, buys 14.5/yr, pays 2.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 31,045; ODF best 2016-23 -> 2024-26 31,252
+
+== One shared config for every PASS program (chosen on the summed 2016-23 mean, all >= 0)
+  FXIFY 1-Phase 100K               OD0945 S45 k3 flat 13:30 risk 1.00%: 1,441 / 124 / -3,162, cash 15,372, 2x -7,187, slip2 -6,010, nbrs -1,436 -> fail
+  FXIFY 1-Phase Static 100K        OD0945 S45 k3 flat 13:30 risk 1.00%: 3,601 / 16,189 / 12,670, cash 4,613, 2x 5,427, slip2 4,869, nbrs 7,923 -> PASS
+  FXIFY Pro 2-Step 100K            OD0945 S45 k3 flat 13:30 risk 1.00%: 2,890 / 12,657 / 10,159, cash 3,793, 2x 6,619, slip2 7,372, nbrs 9,280 -> PASS
+  FundingPips 1-Step Flex 100K     OD0945 S45 k3 flat 13:30 risk 1.00%: 3,825 / 19,176 / 17,226, cash 2,455, 2x 12,803, slip2 12,914, nbrs 12,277 -> PASS
+  FundingPips 2-Step Flex 100K     OD0945 S45 k3 flat 13:30 risk 1.00%: 1,057 / 12,171 / 15,086, cash 2,220, 2x 9,621, slip2 12,392, nbrs 10,188 -> PASS
+  FundingPips 2-Step Pro 100K      OD0945 S45 k3 flat 13:30 risk 1.00%: 3,498 / 6,212 / 5,812, cash 6,524, 2x 1,795, slip2 2,015, nbrs 4,377 -> PASS
+  FundingPips Zero 100K            OD0945 S45 k3 flat 13:30 risk 1.00%: 19,451 / 42,100 / 38,598, cash 6,660, 2x 37,467, slip2 35,218, nbrs 35,475 -> PASS
+  Goat Premium 2-Step 100K         OD0945 S45 k3 flat 13:30 risk 1.00%: 4,088 / 10,857 / 13,503, cash 5,576, 2x 12,514, slip2 13,440, nbrs 11,051 -> PASS
+  Goat HERO Instant 100K           OD0945 S45 k3 flat 13:30 risk 1.00%: 15,449 / 34,060 / 29,974, cash 9,903, 2x 28,573, slip2 26,361, nbrs 28,556 -> PASS
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%) OD0945 S45 k3 flat 13:30 risk 1.00%: 5,244 / 14,339 / 10,831, cash 2,815, 2x 2,942, slip2 3,213, nbrs 6,610 -> PASS
+  Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%) OD0945 S45 k3 flat 13:30 risk 1.00%: 1,902 / 5,342 / 828, cash 5,382, 2x 518, slip2 3,015, nbrs 2,632 -> fail
+  WSFunded Classic 2-Phase 100K    OD0945 S45 k3 flat 13:30 risk 1.00%: 2,806 / 10,328 / 7,380, cash 5,067, 2x 5,523, slip2 7,417, nbrs 7,737 -> PASS
+  WSFunded Ultra 2-Phase 100K      OD0945 S45 k3 flat 13:30 risk 1.00%: 2,432 / 11,241 / 14,403, cash 2,645, 2x 10,869, slip2 11,334, nbrs 9,874 -> PASS
+  WSFunded Instant Pro 100K        OD0945 S45 k3 flat 13:30 risk 1.00%: 16,374 / 44,870 / 39,583, cash 3,992, 2x 36,264, slip2 37,618, nbrs 33,028 -> PASS
+  BrightFunded 2-Step Bright 100K  OD0945 S45 k3 flat 13:30 risk 1.00%: 2,681 / 10,983 / 13,167, cash 4,198, 2x 5,832, slip2 7,834, nbrs 8,793 -> PASS
+  Tradeify FX Direct 100K          OD0945 S45 k3 flat 13:30 risk 1.00%: 7,452 / 23,212 / 19,804, cash 11,988, 2x 17,965, slip2 17,942, nbrs 15,952 -> PASS
+  sum 2024-26: $245,863/yr
+
+== Combinations (per-firm configs): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: FundingPips Zero 100K, WSFunded Instant Pro 100K -> 53,425 / 115,492 / 96,492 $/yr; 2024-26 cash 8,559, ROI 1127%
+  budget $10,000: FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Ultra 2-Phase 100K, WSFunded Instant Pro 100K -> 88,210 / 213,041 / 199,259 $/yr; 2024-26 cash 8,790, ROI 2267%
+  budget $15,000: FXIFY Pro 2-Step 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K, Tradeify FX Direct 100K -> 101,623 / 248,220 / 227,988 $/yr; 2024-26 cash 10,528, ROI 2166%
+  budget $20,000: FXIFY Pro 2-Step 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K, Tradeify FX Direct 100K -> 101,623 / 248,220 / 227,988 $/yr; 2024-26 cash 10,528, ROI 2166%
+  budget $30,000: FXIFY Pro 2-Step 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K, Tradeify FX Direct 100K -> 101,623 / 248,220 / 227,988 $/yr; 2024-26 cash 10,528, ROI 2166%
+
+== Combinations (shared config): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: FundingPips Zero 100K, WSFunded Instant Pro 100K -> 35,825 / 86,970 / 78,181 $/yr; 2024-26 cash 7,988, ROI 979%
+  budget $10,000: FXIFY Pro 2-Step 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K -> 57,989 / 152,863 / 135,540 $/yr; 2024-26 cash 17,030, ROI 796%
+  budget $15,000: FXIFY 1-Phase Static 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K, Tradeify FX Direct 100K -> 66,151 / 179,607 / 157,854 $/yr; 2024-26 cash 25,885, ROI 610%
+  budget $20,000: FXIFY 1-Phase Static 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K, Tradeify FX Direct 100K -> 66,151 / 179,607 / 157,854 $/yr; 2024-26 cash 25,885, ROI 610%
+  budget $30,000: FXIFY 1-Phase Static 100K, FundingPips 1-Step Flex 100K, FundingPips Zero 100K, Goat HERO Instant 100K, WSFunded Instant Pro 100K, Tradeify FX Direct 100K -> 66,151 / 179,607 / 157,854 $/yr; 2024-26 cash 25,885, ROI 610%
+

@@ -147,3 +147,31 @@ Passes join the Part L book (combinations), flagged ones marked in the output.
 **Instant-account caveat (fixed now, applies to the verdict text):** the PFM table lists no consistency rule, payout cap or
 minimum days for WSFunded Instant Pro, FundingPips Zero, Goat HERO and Leveraged Instant. Instant accounts usually have
 them. Their figures are reported as "rules incomplete" until official pages are read (render `cfd55`).
+
+## Results Part F, Addendum C (re-run identical; `docs/jx_runs/cfddeep4f_20261217.txt`)
+16 of 20 PASS. Per account $/yr 2016-20 / 2021-23 / 2024-26, cash (2024-26 worst dip), fade control (ODF) 2024-26:
+
+| Program | Config | $/yr | Cash | Buys/yr | Fade |
+|---|---|---|---|---|---|
+| WSFunded Instant Pro* | OD0935 S20 k6 | 31,599 / 67,498 / 56,211 | 5,049 | 35.4 | 48,380 |
+| FundingPips Zero* | OD0945 S45 k3 | 21,826 / 47,995 / 40,281 | 6,174 | 28.7 | 21,626 |
+| Tradeify FX Direct | OD0950 S20 k6 | 13,486 / 29,285 / 40,011 | 13,986 | 14.5 | 31,252 |
+| FundingPips 1-Step Flex | OD0950 S20 k6 | 11,798 / 34,060 / 37,515 | 2,664 | 4.6 | 23,997 |
+| WSFunded Ultra 2-Phase | OD0950 S20 k6 | 5,661 / 24,388 / 33,766 | 3,703 | 6.0 | 15,440 |
+| Goat HERO Instant* | OD0945 S45 k3 | 17,326 / 39,100 / 31,486 | 9,395 | 28.7 | 13,154 |
+| BrightFunded 2-Step | OD0950 S20 k6 | 6,073 / 28,633 / 28,329 | 4,722 | 8.1 | 11,646 |
+| Hola 1-Step Fly (+20% add-on) | OD0935 S30 k6 13:30 | 8,266 / 20,584 / 26,267 | 4,298 | 11.0 | 13,427 |
+| FundingPips 2-Step Flex | OD0950 S20 k6 | 5,846 / 29,838 / 25,323 | 3,330 | 5.0 | 22,123 |
+| WSFunded Classic 2-Phase | OD0950 S20 k6 | 5,742 / 29,325 / 24,469 | 5,630 | 9.6 | 15,686 |
+| Goat Premium 2-Step | OD0945 S30 k6 | 2,044 / 29,589 / 22,731 | 4,879 | 5.3 | 12,888 |
+| FXIFY Pro 2-Step | OD0950 S20 k6 | 5,588 / 30,282 / 22,484 | 5,990 | 9.2 | 12,929 |
+| FXIFY 1-Phase Static | OD0945 S30 k6 | 3,334 / 28,625 / 16,405 | 10,190 | 11.3 | 8,653 |
+| FundingPips 2-Step Pro (0.75%) | OD0950 S20 k6 | 4,359 / 19,375 / 14,143 | 4,660 | 9.9 | 4,789 |
+| Hola 2-Step Fly (+20%) | OD0950 S20 k6 13:30 | 6,227 / 9,692 / 12,028 | 5,382 | 15.2 | 2,151 |
+| FXIFY 1-Phase | OD1100 S60 k4 | 1,631 / 4,196 / 4,101 | 6,039 | 11.0 | -4,866 |
+
+Fail: FXIFY Lightning, FXIFY Trailing 2-Step, FundingPips Lite, Goat Blitz. *Instant with "rules incomplete" (Addendum D
+caveat): no consistency rule, payout cap or minimum days modelled; ~29-35 purchases a year. The fade control earns most of
+the figure again (WSFunded Instant Pro 48K of 56K): the money is the account structure, not the signal.
+Combinations among these 16 only (one account each): $15K budget -> $228K/yr 2024-26 on $10.5K cash; this depends on the
+three instants. The pre-registered union with all passes is Part L.
