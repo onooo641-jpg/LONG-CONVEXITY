@@ -208,3 +208,23 @@ superseded by this re-price (it is not in the rules-read book 3d).
 WSFunded Instant Pro, FundingPips Zero and Leveraged Instant stay "rules incomplete": their official instant pages did
 not render (`cfd55`, `cfd56`). Goat's case shows instants carry rules the PFM table omits, so their figures are not used
 in any recommendation.
+
+## Results Part L (run 2 after Addendum E; re-run identical; `docs/jx_runs/cfddeep4l_20261217.txt`)
+1. **Promo fees** (sensitivity): +3% to +30% per account in 2024-26, cash down 20-70%; biggest where the discount is deep
+   (Finotive 65% off: 2-Phase 37,710 -> 40,946, cash 3,570 -> 1,250; Goat 1-Step 21,434 -> 26,923; WSFunded Rapid 17,521 -> 21,101).
+2. **Account size**: 200K earns ~2x a 100K for ~2x the fee and ~2x the cash (ROI equal or a few points better); 50K is
+   worse per dollar at every firm. Size is not a lever beyond "two 100Ks = one 200K".
+3. **Several accounts per program** (3b vs 3a): helps at $10K-$15K (e.g. $15K: 258K vs 226K $/yr 2024-26), but those books
+   are built on the rules-incomplete instants and are not used.
+   **Rules-read book (3d)**, chosen on 2016-23, 2024-26 read once:
+
+| Budget | Book | $/yr 2016-20 / 2021-23 / 2024-26 | 2024-26 cash |
+|---|---|---|---|
+| $5K | FundingPips 1-Step Flex + Hola 1-Step Fly | 20,064 / 54,644 / 63,782 | 3,779 |
+| $10K | TFW + FundingPips 1-Step Flex x2 + Goat Premium | 38,853 / 118,504 / 121,015 | 10,619 |
+| $15K | Funded Squad + TFW + FundingPips 1-Step Flex x3 + Goat Premium | 58,250 / 189,400 / 194,283 | 16,262 |
+| $20K | Funded Squad + TFW + FundingPips 1-Step Flex x3 + Finotive 2-Phase Pro | 63,782 / 192,441 / 204,329 | 17,630 |
+| $30K | Funded Squad x2 + Atmos Instant + FundingPips 1-Step Flex x3 | 60,570 / 206,863 / 220,359 | 19,285 |
+
+   CFDDEEP2-U at $15K was 47,560 / - / 157,136 (cash 14,535): the rules-read book adds ~$37K/yr in 2024-26 and ~$11K/yr in
+   2016-20, mostly from FundingPips 1-Step Flex (12% static max loss, 3% daily).
