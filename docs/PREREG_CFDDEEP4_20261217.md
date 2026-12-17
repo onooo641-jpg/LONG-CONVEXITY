@@ -108,3 +108,42 @@ Context only (chosen after seeing data, not adopted): the stop as a % of price (
 much better 2016-20 figures than the CFDDEEP2 points stop at several firms, e.g. Funded Squad 20,318 / 31,512 / 35,324
 and Monevis 20,033 / 24,393 / 33,405 $/yr (CFDDEEP2: 7,600 and 8,778 in 2016-20), and at most firms the fade control is
 weaker (FundingPips 4,611, Goat 2-Step 3,446, FXIFY 1,078). A future test could pre-register the %-stop as the book.
+
+## Addendum D (written 2026-12-17 after reading render `cfd54`, before pricing these programs)
+Stage 0 of the new firms from their own pages (render `cfd54`, `data/public/prop7_render_cfd54.json.gz`):
+- **Finotive Funding: clears.** Terms 7.10: bans EAs "not genuinely developed, owned, and controlled by the Trader" (own EAs
+  allowed), except 2-Step Solo where all EAs are prohibited (Solo OUT). Malaysia: "Bank transfer Malaysia" is an official
+  payment method; not on the restricted list page.
+- **Audacity Capital:** homepage "EAs Allowed"; terms ban only third-party EAs, HFT and tick scalping (<2 min). Malaysia not
+  mentioned -> priced as if allowed, flagged.
+- **Crypto Fund Trader:** FAQ bans only HFT, tick-scalping, arbitrage and news EAs. Malaysia not mentioned; index CFD
+  availability assumed -> priced as if allowed, flagged.
+- **FundedElite:** terms ban third-party EAs/bots; own-EA answer not rendered -> priced as if allowed, flagged.
+- **Blueberry Funded:** FAQ rendered empty, terms 404 -> priced as if allowed, flagged.
+- **Leveraged:** no official page read (PFM only, <20 reviews) -> priced as if allowed, flagged.
+
+Programs (PFM table rules, list fee, conventions as Addendum C, leverage 20 assumed), run through the CFDDEEP2 grid
+unchanged (`scripts/cfddeep4g_20261217.py`):
+
+| Program | Fee | Eval(s) | Funded |
+|---|---|---|---|
+| Finotive 1-Phase | 650 | 10% / 4% / 7.5% static | 4/7.5, 7 d, 80% |
+| Finotive 1-Phase Pro | 914 | 10% / 4% / 8% static | 4/8, 7 d, 80% |
+| Finotive 2-Phase | 595 | 7.5%,5% / 4.5% / 9% static | 4.5/9, 7 d, 80% |
+| Finotive 2-Phase Pro | 744 | 7.5%,5% / 5% / 10% static | 5/10, 7 d, 80% |
+| Audacity Ability One 1-Step | 699 | 10% / 3% / 6% static | 3/6, 14 d, 75% |
+| Crypto Fund Trader 2-Phase | 660 | 8%,5% / 5% / 10% static | 5/10, 30 d, 80% |
+| Crypto Fund Trader 1-Phase | 949 | 10% / 3% / 6% static | 3/6, 10 d, 80% |
+| FundedElite 1-Step | 569 | 12% / 3% / 8% static | 3/8, 14 d, 80% |
+| FundedElite 2-Step | 519 | 8%,5% / 5% / 8% static | 5/8, 14 d, 80% |
+| Blueberry 1-Step Classic | 605 | 10% / 4% / 6% static | 4/6, 14 d, 80% |
+| Blueberry Prime 2-Step | 893 | 8%,6% / 4% / 10% static | 4/10, 14 d, 80% |
+| Leveraged ONE 1-Step | 188 | 6% / 3% / 6% trailing balance | same, 14 d, 80% |
+| Leveraged Instant | 499 | none | 3/6 trailing equity, 14 d, 80% |
+
+Left out: Audacity 2-Step (table row ambiguous), Finotive Instant (> $1,000), synthetic-index programs.
+Passes join the Part L book (combinations), flagged ones marked in the output.
+
+**Instant-account caveat (fixed now, applies to the verdict text):** the PFM table lists no consistency rule, payout cap or
+minimum days for WSFunded Instant Pro, FundingPips Zero, Goat HERO and Leveraged Instant. Instant accounts usually have
+them. Their figures are reported as "rules incomplete" until official pages are read (render `cfd55`).
