@@ -183,6 +183,8 @@ class Config:
     #: two markets ever hold opposite directions at once (the firms' cross-account
     #: hedging ban). None = off, which is the right setting for a single market.
     hedge_registry: str | None = None
+    #: Shared positions folder with the MT5 CFD bots (bridge/poslink.py). None = off.
+    poslink_dir: str | None = None
     #: Funded scaling plans step up with the ACCOUNT's profit (Lucid: 20 micros below +$1,000, 30 below +$2,000, then
     #: 40), which one session's realised P&L cannot see. BRIDGE_ACCOUNT_PROFIT = the profit the firm's dashboard shows
     #: at the last close; only the scaling ceiling reads it (never the target or loss checks).
@@ -290,6 +292,7 @@ class Config:
             strategy=_strategy(_env("BRIDGE_STRATEGY", "ltf_sweep")),
             market=market,
             hedge_registry=_env("BRIDGE_HEDGE_REGISTRY", None),
+            poslink_dir=_env("BRIDGE_POSLINK_DIR", None) or None,
             account_profit=_env("BRIDGE_ACCOUNT_PROFIT", 0.0, float),
             payout_alert=_env("BRIDGE_PAYOUT_ALERT", None) or None,
             news_file=_env("BRIDGE_NEWS_FILE", None),

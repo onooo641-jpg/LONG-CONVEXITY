@@ -70,6 +70,7 @@ from .config import Config
 from .execute import BLOCKED, ERROR, Decision, clamp_note, place_sized
 from .guards import AccountState
 from .hedge import HedgeRegistry, HedgeRegistryError
+from .poslink import PosLink, PosLinkError
 from .journal import DEFAULT_PATH, Journal
 from . import signals
 from .notify import Notifier
@@ -118,6 +119,9 @@ POLL_OFFSET_S = 2.0
 #: same minute rather than waiting for the next one -- which would be worse than
 #: never having tightened the offset at all.
 RETRY_AFTER_S = (3.0, 6.0)
+#: Seconds between shared-positions checks while Z has an order or position out (docs/PREREG_HEDGE2_20261217.md).
+#: The MT5 EA waits longer than this after its claim before it enters, so Z can answer the claim first.
+LINK_EVERY_S = 5.0
 
 #: Consecutive ticks that must agree the day is over before the engine believes
 #: it. One is not enough: for a few seconds after an order is accepted, the
@@ -143,7 +147,7 @@ INACTIVITY_WARN_DAYS = 18
 #: Alert when an order reaches the broker this long after its bar closed (#843 addendum B: 1 minute late ~ -30%).
 LATE_ORDER_S = 45.0
 
-RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge", "placed_unconfirmed",
+RECOVER_EVENTS = frozenset({"placed", "skipped", "blocked", "blocked_hedge", "blocked_link", "placed_unconfirmed",
                             "place_outcome_unknown"})
 
 
@@ -234,6 +238,11 @@ class LiveEngine:
     _position_noted: bool = False
     _news: list | None = None
     _news_noted: set = field(default_factory=set)
+    #: Shared positions folder with the CFD bots (bridge/poslink.py, HEDGE2 rule C). None = off.
+    poslink: PosLink | None = None
+    #: Direction of today's Z order/position (+1/-1), 0 when none; the state last published.
+    link_dir: int = 0
+    link_state: str = ""
 
     def recover(self, now: pd.Timestamp) -> dict:
         """Rebuild today's memory after a restart, from the journal and the broker.
@@ -265,13 +274,15 @@ class LiveEngine:
                 continue
             if ev in RECOVER_EVENTS:
                 handled.add(key)
+            if ev == "placed" and r.get("side") in ("buy", "sell"):
+                self.link_dir = 1 if r["side"] == "buy" else -1
             if ev == "placed":
                 oid = (r.get("broker") or {}).get("orderId") if isinstance(r.get("broker"), dict) else None
                 if oid is not None:
                     outstanding[key] = oid
             elif ev == "placed_unconfirmed" and r.get("order_id") is not None:
                 outstanding[key] = r["order_id"]
-            elif ev in ("cancelled", "no_longer_resting"):
+            elif ev in ("cancelled", "no_longer_resting", "cancelled_link"):
                 outstanding.pop(key, None)
         self.handled |= handled
         for k, v in outstanding.items():
@@ -424,6 +435,8 @@ class LiveEngine:
         # that is true well before noon -- median 11:16 ET over 2024-2026 --
         # which is why the engine can run the model's full session without
         # keeping the machine awake for all of it.
+        if self.poslink is not None:
+            self.link_sweep(now, refresh=True)
         if self.day_done(now):
             self.finish(now)
             return []
@@ -613,6 +626,8 @@ class LiveEngine:
         self.finished_clean = True
         if self.hedge is not None:
             self.hedge.release(self.cfg.market, engine=self.cfg.engine_id)
+        if self.poslink is not None:
+            self.link_publish("flat", now)
         self.payout_close(now)
         self.journal.write("session_done", at=now.isoformat(),
                            et_minute=et_minute(now),
@@ -703,6 +718,10 @@ class LiveEngine:
             blocked = self.hedge_check(row, key, now)
             if blocked is not None:
                 return blocked
+        if self.poslink is not None:
+            blocked = self.link_check(row, key, now)
+            if blocked is not None:
+                return blocked
 
         decision = place_sized(
             broker=self.broker, journal=self.journal, state=self.state, cfg=self.cfg,
@@ -719,6 +738,12 @@ class LiveEngine:
         if self.hedge is not None and not decision.ok:
             # Nothing is resting, so the claim must not block other markets.
             self.hedge.release(self.cfg.market, key, engine=self.cfg.engine_id)
+        if self.poslink is not None:
+            if decision.ok:
+                self.link_dir = 1 if row.direction > 0 else -1
+                self.link_publish("resting", now)
+            elif not self.link_dir:
+                self.link_publish("flat", now)
         if decision.ok and decision.order_id is not None:
             self.outstanding[key] = decision.order_id
             # Order timing (the risk docs/PREREG_FILL_BOUND_20261127.md ranks first): seconds from the signal's
@@ -806,6 +831,93 @@ class LiveEngine:
                            why="opposite direction open in another market")
         log.warning("not entering %s: %s holds the opposite direction", key, conflict["market"])
         return Decision(BLOCKED, f"opposite direction open in {conflict['market']}")
+
+    def _link_until(self, now: pd.Timestamp) -> pd.Timestamp:
+        flat = (now.tz_convert(NY).normalize() + pd.Timedelta(minutes=self.cfg.flat_minute)).tz_convert("UTC")
+        return flat + pd.Timedelta(days=1) if flat <= now else flat
+
+    def link_publish(self, state: str, now: pd.Timestamp) -> None:
+        """Tell the CFD bots what Z holds. A failed write is journalled, never fatal: the CFD side reads an old row
+        that expires at the flat time, and Z's own sweep still closes any opposite overlap."""
+        try:
+            self.poslink.publish(self.link_dir if state != "flat" else 0, state, day_start(now),
+                                 self._link_until(now), now)
+        except OSError as exc:
+            self.journal.write("link_write_failed", error=str(exc), state=state)
+            return
+        if state != self.link_state:
+            self.link_state = state
+            self.journal.write("link_state", state=state, direction=self.link_dir, at=now.isoformat())
+
+    def link_check(self, row, key: str, now: pd.Timestamp) -> Decision | None:
+        """HEDGE2 rule C, Z side: no Z order opposite a CFD position or claim. Unreadable folder = do not enter."""
+        try:
+            opp = self.poslink.opposite(int(row.direction), now)
+        except (PosLinkError, OSError) as exc:
+            self.handled.add(key)
+            self.journal.write("blocked_link", key=key, why=f"positions folder unreadable: {exc}")
+            return Decision(BLOCKED, "positions folder unreadable")
+        if not opp:
+            return None
+        self.handled.add(key)
+        self.journal.write("blocked_link", key=key, direction=int(row.direction),
+                           holders=[r.engine for r in opp], why="a CFD account holds the opposite side")
+        log.warning("not entering %s: %s holds the opposite side", key, opp[0].engine)
+        return Decision(BLOCKED, f"opposite side held by {opp[0].engine}")
+
+    def link_sweep(self, now: pd.Timestamp, refresh: bool = False) -> None:
+        """Keep Z off the side opposite a CFD position (HEDGE2 rule C).
+
+        Reads only the local folder unless something needs the broker: an opposite CFD claim/position while Z has an
+        order out (cancel it, or, if it already filled, publish "open" and close it when the CFD side is open), or the
+        once-a-minute ``refresh`` that turns "resting" into "open" after a fill.
+        """
+        if not self.link_dir or self.closed:
+            return
+        try:
+            opp = self.poslink.opposite(self.link_dir, now)
+        except (PosLinkError, OSError) as exc:
+            self.journal.write("link_read_failed", error=str(exc), at=now.isoformat())
+            opp = []
+        if not opp and not (refresh and self.outstanding):
+            return
+        try:
+            holding = self.ours(self.broker.open_positions())
+        except (BrokerError, KeyError, TypeError, ValueError) as exc:
+            self.journal.write("link_position_check_failed", error=str(exc))
+            holding = None
+        if holding:
+            self.link_publish("open", now)
+            if any(r.state == "open" for r in opp):
+                # An opposite CFD position is already open: the overlap is closed from the Z side at once.
+                try:
+                    result = self.broker.close_position()
+                    self.journal.write("flattened_link", at=now.isoformat(), broker=result,
+                                       holders=[r.engine for r in opp if r.state == "open"])
+                    log.warning("closed Z: a CFD account opened the opposite side")
+                except BrokerError as exc:
+                    self.journal.write("flatten_link_failed", error=str(exc))
+            return
+        if not opp:
+            return
+        try:
+            resting = {str(o["id"]) for o in self.broker.open_orders()}
+        except (BrokerError, KeyError, TypeError, ValueError):
+            resting = None                      # unreadable: cancel everything sent; a filled order only refuses
+        for key, order_id in list(self.outstanding.items()):
+            if resting is not None and str(order_id) not in resting:
+                continue
+            try:
+                result = self.broker.cancel(order_id)
+            except BrokerError as exc:
+                self.journal.write("cancel_link_failed", key=key, order_id=order_id, error=str(exc))
+                continue
+            self.outstanding.pop(key, None)
+            self.journal.write("cancelled_link", key=key, order_id=order_id, broker=result,
+                               holders=[r.engine for r in opp], why="a CFD account claimed the opposite side")
+        if holding is not None and not self.outstanding:
+            self.link_dir = 0
+            self.link_publish("flat", now)
 
     def close_out(self, now: pd.Timestamp) -> None:
         """Entry deadline: cancel what has not filled. A position may still be
@@ -907,6 +1019,15 @@ def run(engine: LiveEngine, *, sleep=time.sleep, now=None) -> None:
 
         retries = 0
         nxt = started.ceil("min") + pd.Timedelta(seconds=POLL_OFFSET_S)
+        while engine.poslink is not None and engine.link_dir and not engine.closed:
+            left = (nxt - clock()).total_seconds()
+            if left <= LINK_EVERY_S:
+                break
+            sleep(LINK_EVERY_S)
+            try:
+                engine.link_sweep(clock())
+            except Exception as exc:  # noqa: BLE001  the minute tick must still happen
+                engine.journal.write("link_sweep_error", error=f"{type(exc).__name__}: {exc}")
         sleep(max(1.0, (nxt - clock()).total_seconds()))
 
 
@@ -1065,7 +1186,8 @@ def main(argv=None) -> int:
                     cfg.account_id or cfg.account_name, cfg.contract_id)
     engine = LiveEngine(cfg=cfg, broker=broker, journal=journal,
                         risk_usd=args.risk, empty_proven=proven,
-                        hedge=HedgeRegistry(cfg.hedge_registry) if cfg.hedge_registry else None)
+                        hedge=HedgeRegistry(cfg.hedge_registry) if cfg.hedge_registry else None,
+                        poslink=PosLink(cfg.poslink_dir, cfg.engine_id) if cfg.poslink_dir else None)
     engine.announce()
     engine.payout_open(pd.Timestamp.now(tz="UTC"))
     engine.recover(pd.Timestamp.now(tz="UTC"))
