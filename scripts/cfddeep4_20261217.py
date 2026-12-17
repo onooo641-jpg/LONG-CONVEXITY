@@ -52,7 +52,8 @@ def load():
 
 def init_worker():
     FF.FIRMS.update(N.NEW)
-    load()
+    if not _M:
+        load()
 
 
 def exit_scan(A, ei0, last, dr, e, S, k):
@@ -202,7 +203,10 @@ def nbrs(val, n, cell, sub, rk):
 
 def main() -> int:
     cells = list(it.product(RULES, SP, KS, FLATS))
-    with mp.Pool(initializer=init_worker) as pool:
+    init_worker()                      # load once; forked workers share the arrays (memory limit)
+    import gc
+    gc.collect()
+    with mp.get_context("fork").Pool(3, initializer=init_worker) as pool:
         res = dict(pool.map(job, cells, chunksize=2))
     init_worker()
     print("CFDDEEP4 Part S: multi-market opening-drive book (NQ=US100, ES=US500, YM=US30) per CFD program; total risk"
