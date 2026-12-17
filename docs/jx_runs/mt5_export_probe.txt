@@ -1,115 +1,93 @@
-mt5 export run 50066015645 2026-12-17T13:39:59.5492555+00:00
+mt5 export run 50079889225 2026-12-17T14:48:10.7414601+00:00
 first start (portable), 150 s, so the terminal can open its demo account and connect
 config files: certificates, assistant.ini, common.ini, dnsperf.dat, hotkeys.ini, servers.dat, terminal.ini, terminal.lic
 compiled: True
-terminal still running after 60 min; stopping it
 == probe
+connected 0, login <demo>, server , company , trade mode 0, build 6411
+symbols on server: 10157
+  candidate ND100m | NASDAQ 100 Index | Indexes\ND100m | rank 100
+  ND100m: no M1 bars 2026.09.17 .. 2026.12.17 (error 4401)
+time limit reached
+EXPORTED ND100m -> ND100m_m1.csv: 0 bars, server offset now 0 min
+done
 == terminal log (tail)
-  PL	0	13:40:53.939	Terminal	updating C:\Program Files\MetaTrader 5\MQL5 folder
-  EJ	0	13:40:53.939	Terminal	453 files updated
-  GH	0	13:40:54.002	Terminal	MetaTrader 5 x64 build 6411 started for MetaQuotes Ltd.
-  DG	0	13:40:54.003	Terminal	Windows Server 2025 build 26100, 4 x INTEL XEON PLATINUM 8573C, AVX2, 13 / 15 Gb memory, 28 / 149 Gb disk, UAC, admin, GMT+0
-  HJ	0	13:40:54.003	Terminal	C:\Program Files\MetaTrader 5
-  DL	0	13:40:54.005	MCP	started on 127.0.0.1:22346
-  EF	0	13:40:54.005	Compiler	full recompilation has been started
-  GL	0	13:41:54.697	LiveUpdate	new version build 6410 (IDE: 6410, Tester: 6410) is available
-  DE	0	13:41:56.174	LiveUpdate	'mt5onnx64' downloaded and updated (43682 kb)
-  IM	0	13:41:56.176	LiveUpdate	downloaded successfully
-  CK	0	13:42:43.048	Compiler	full recompilation has been finished:  131 file(s) compiled
-  KD	0	13:43:30.997	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\start.ini"
-  IP	0	13:43:31.024	Terminal	MetaTrader 5 x64 build 6411 started for MetaQuotes Ltd.
-  FO	0	13:43:31.025	Terminal	Windows Server 2025 build 26100, 4 x INTEL XEON PLATINUM 8573C, AVX2, 13 / 15 Gb memory, 28 / 149 Gb disk, UAC, admin, GMT+0
-  FR	0	13:43:31.025	Terminal	C:\Program Files\MetaTrader 5
-  PE	0	13:43:31.025	Terminal	launched with C:\Program Files\MetaTrader 5\start.ini
-  IN	0	13:43:31.026	MCP	started on 127.0.0.1:22346
-  GJ	0	13:43:33.144	Scripts	script ProbeExport (EURUSD,H1) loaded successfully
-  CP	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud Asia 2: 10 gbit" found
-  KQ	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud USA 1: 10 gbit" found
-  KD	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud Europe 2: 10 gbit" found
-  LM	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud USA 2: 10 gbit" found
-  NK	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud Asia 1: 1 gbit" found
-  RF	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud Europe 3: 10 gbit" found
-  RL	0	13:44:03.157	Tester	MQL5 Cloud Server "MQL5 Cloud Europe 1: 10 gbit" found
-  0	2026.12.17 13:42:25.152	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\CanvasSample.mq5 - 0 errors, 0 warnings, 624 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:25.538	Compiler	compiled CanvasSample.mq5
-  0	2026.12.17 13:42:26.221	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\Charts\HistogramChartSample.mq5 - 0 errors, 0 warnings, 666 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:26.229	Compiler	compiled HistogramChartSample.mq5
-  0	2026.12.17 13:42:26.940	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\Charts\LineChartSample.mq5 - 0 errors, 0 warnings, 692 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:26.947	Compiler	compiled LineChartSample.mq5
-  0	2026.12.17 13:42:27.720	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\Charts\PieChartSample.mq5 - 0 errors, 0 warnings, 755 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:27.729	Compiler	compiled PieChartSample.mq5
-  0	2026.12.17 13:42:28.825	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\ObjectChart\ObjChartSample.mq5 - 0 errors, 0 warnings, 692 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:29.224	Compiler	compiled ObjChartSample.mq5
-  0	2026.12.17 13:42:30.139	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\ObjectSphere\SphereSample.mq5 - 0 errors, 0 warnings, 539 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:30.525	Compiler	compiled SphereSample.mq5
-  0	2026.12.17 13:42:31.029	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\BitonicSort.mq5 - 0 errors, 0 warnings, 486 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:31.041	Compiler	compiled BitonicSort.mq5
-  0	2026.12.17 13:42:31.616	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\FFT.mq5 - 0 errors, 0 warnings, 555 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:31.622	Compiler	compiled FFT.mq5
-  0	2026.12.17 13:42:32.167	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\MatrixMult.mq5 - 0 errors, 0 warnings, 528 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:32.174	Compiler	compiled MatrixMult.mq5
-  0	2026.12.17 13:42:33.157	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\Wavelet.mq5 - 0 errors, 0 warnings, 964 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:33.164	Compiler	compiled Wavelet.mq5
-  0	2026.12.17 13:42:33.694	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\BitonicSort.mq5 - 0 errors, 0 warnings, 511 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:33.700	Compiler	compiled BitonicSort.mq5
-  0	2026.12.17 13:42:34.291	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\FFT.mq5 - 0 errors, 0 warnings, 569 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:34.299	Compiler	compiled FFT.mq5
-  0	2026.12.17 13:42:34.846	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\MatrixMult.mq5 - 0 errors, 0 warnings, 525 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:34.854	Compiler	compiled MatrixMult.mq5
-  0	2026.12.17 13:42:35.856	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\Wavelet.mq5 - 0 errors, 0 warnings, 982 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:35.864	Compiler	compiled Wavelet.mq5
-  0	2026.12.17 13:42:36.572	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Seascape\Seascape.mqproj - 0 errors, 0 warnings, 686 ms elapsed, cpu='X64 Regular'
-  0	2026.12.17 13:42:36.586	Compiler	compiled Seascape.mqproj
-  0	2026.12.17 13:42:37.821	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OrderInfo\OrderInfoSample.mq5 - 0 errors, 0 warnings, 580 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:38.228	Compiler	compiled OrderInfoSample.mq5
-  0	2026.12.17 13:42:39.268	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\PositionInfo\PositionInfoSample.mq5 - 0 errors, 0 warnings, 547 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:39.803	Compiler	compiled PositionInfoSample.mq5
-  0	2026.12.17 13:42:40.900	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Remnant 3D\Remnant 3D.mqproj - 0 errors, 0 warnings, 693 ms elapsed, cpu='X64 Regular'
-  0	2026.12.17 13:42:41.357	Compiler	compiled Remnant 3D.mqproj
-  0	2026.12.17 13:42:42.593	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\SymbolInfo\SymbolInfoSample.mq5 - 0 errors, 0 warnings, 581 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.17 13:42:43.010	Compiler	compiled SymbolInfoSample.mq5
+  KL	0	14:49:04.192	Terminal	updating C:\Program Files\MetaTrader 5\MQL5 folder
+  JJ	0	14:49:04.192	Terminal	453 files updated
+  FH	0	14:49:04.248	Terminal	MetaTrader 5 x64 build 6411 started for MetaQuotes Ltd.
+  OG	0	14:49:04.248	Terminal	Windows Server 2025 build 26100, 4 x Intel Xeon Platinum 8370C  @ 2.80GHz, AVX2, 13 / 15 Gb memory, 27 / 149 Gb disk, UAC, admin, GMT+0
+  LI	0	14:49:04.248	Terminal	C:\Program Files\MetaTrader 5
+  CN	0	14:49:04.252	MCP	started on 127.0.0.1:22346
+  FH	0	14:49:04.252	Compiler	full recompilation has been started
+  FR	0	14:50:05.017	LiveUpdate	new version build 6410 (IDE: 6410, Tester: 6410) is available
+  ND	0	14:50:06.145	LiveUpdate	'mt5onnx64' downloaded and updated (43682 kb)
+  OK	0	14:50:06.147	LiveUpdate	downloaded successfully
+  OM	0	14:50:38.750	Compiler	full recompilation has been finished:  131 file(s) compiled
+  MF	0	14:51:42.178	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\start.ini"
+  DF	0	14:51:42.209	Terminal	MetaTrader 5 x64 build 6411 started for MetaQuotes Ltd.
+  QN	0	14:51:42.209	Terminal	Windows Server 2025 build 26100, 4 x Intel Xeon Platinum 8370C  @ 2.80GHz, AVX2, 13 / 15 Gb memory, 27 / 149 Gb disk, UAC, admin, GMT+0
+  NG	0	14:51:42.209	Terminal	C:\Program Files\MetaTrader 5
+  PF	0	14:51:42.209	Terminal	launched with C:\Program Files\MetaTrader 5\start.ini
+  HI	0	14:51:42.210	MCP	started on 127.0.0.1:22346
+  RH	0	14:51:44.367	Scripts	script ProbeExport (EURUSD,H1) loaded successfully
+  CG	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud Asia 2: 10 gbit" found
+  CR	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud USA 1: 10 gbit" found
+  KK	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud Europe 2: 10 gbit" found
+  DN	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud USA 2: 10 gbit" found
+  NL	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud Asia 1: 1 gbit" found
+  JD	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud Europe 3: 10 gbit" found
+  JR	0	14:52:14.537	Tester	MQL5 Cloud Server "MQL5 Cloud Europe 1: 10 gbit" found
+  GI	0	15:39:11.864	Scripts	script ProbeExport (EURUSD,H1) closes terminal with code 0
+  GJ	0	15:39:11.864	Scripts	script ProbeExport (EURUSD,H1) removed
+  GP	0	15:39:12.005	Terminal	exit with code 0
+  IQ	0	15:39:12.922	Terminal	stopped with 0
+  GE	0	15:39:13.032	Terminal	shutdown with 0
+  0	2026.12.17 14:50:27.755	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\CanvasSample.mq5 - 0 errors, 0 warnings, 541 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:27.762	Compiler	compiled CanvasSample.mq5
+  0	2026.12.17 14:50:28.419	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\Charts\HistogramChartSample.mq5 - 0 errors, 0 warnings, 640 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:28.427	Compiler	compiled HistogramChartSample.mq5
+  0	2026.12.17 14:50:29.089	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\Charts\LineChartSample.mq5 - 0 errors, 0 warnings, 645 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:29.098	Compiler	compiled LineChartSample.mq5
+  0	2026.12.17 14:50:29.842	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Canvas\Charts\PieChartSample.mq5 - 0 errors, 0 warnings, 725 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:29.849	Compiler	compiled PieChartSample.mq5
+  0	2026.12.17 14:50:30.487	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\ObjectChart\ObjChartSample.mq5 - 0 errors, 0 warnings, 628 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:30.493	Compiler	compiled ObjChartSample.mq5
+  0	2026.12.17 14:50:30.975	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\ObjectSphere\SphereSample.mq5 - 0 errors, 0 warnings, 469 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:30.981	Compiler	compiled SphereSample.mq5
+  0	2026.12.17 14:50:31.472	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\BitonicSort.mq5 - 0 errors, 0 warnings, 471 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:31.478	Compiler	compiled BitonicSort.mq5
+  0	2026.12.17 14:50:32.009	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\FFT.mq5 - 0 errors, 0 warnings, 511 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:32.015	Compiler	compiled FFT.mq5
+  0	2026.12.17 14:50:32.505	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\MatrixMult.mq5 - 0 errors, 0 warnings, 471 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:32.512	Compiler	compiled MatrixMult.mq5
+  0	2026.12.17 14:50:33.439	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Double\Wavelet.mq5 - 0 errors, 0 warnings, 910 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:33.446	Compiler	compiled Wavelet.mq5
+  0	2026.12.17 14:50:33.923	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\BitonicSort.mq5 - 0 errors, 0 warnings, 459 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:33.929	Compiler	compiled BitonicSort.mq5
+  0	2026.12.17 14:50:34.450	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\FFT.mq5 - 0 errors, 0 warnings, 503 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:34.458	Compiler	compiled FFT.mq5
+  0	2026.12.17 14:50:34.946	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\MatrixMult.mq5 - 0 errors, 0 warnings, 473 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:34.952	Compiler	compiled MatrixMult.mq5
+  0	2026.12.17 14:50:35.867	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\Wavelet.mq5 - 0 errors, 0 warnings, 898 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:35.875	Compiler	compiled Wavelet.mq5
+  0	2026.12.17 14:50:36.521	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Seascape\Seascape.mqproj - 0 errors, 0 warnings, 625 ms elapsed, cpu='X64 Regular'
+  0	2026.12.17 14:50:36.527	Compiler	compiled Seascape.mqproj
+  0	2026.12.17 14:50:37.036	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OrderInfo\OrderInfoSample.mq5 - 0 errors, 0 warnings, 498 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:37.042	Compiler	compiled OrderInfoSample.mq5
+  0	2026.12.17 14:50:37.517	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\PositionInfo\PositionInfoSample.mq5 - 0 errors, 0 warnings, 463 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:37.524	Compiler	compiled PositionInfoSample.mq5
+  0	2026.12.17 14:50:38.156	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Remnant 3D\Remnant 3D.mqproj - 0 errors, 0 warnings, 621 ms elapsed, cpu='X64 Regular'
+  0	2026.12.17 14:50:38.162	Compiler	compiled Remnant 3D.mqproj
+  0	2026.12.17 14:50:38.703	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\SymbolInfo\SymbolInfoSample.mq5 - 0 errors, 0 warnings, 529 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.17 14:50:38.709	Compiler	compiled SymbolInfoSample.mq5
   
-  0	2026.12.17 13:43:28.116	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\ProbeExport.mq5 - 0 errors, 0 warnings, 838 ms elapsed, cpu='X64 Regular'
+  0	2026.12.17 14:51:40.673	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\ProbeExport.mq5 - 0 errors, 0 warnings, 986 ms elapsed, cpu='X64 Regular'
 == MQL5 log (tail)
-  RI	0	13:45:33.849	ProbeExport (EURUSD,H1)	  RNST | Renasant Corporation | Nasdaq\Stock\RNST  <== Nasdaq-100
-  QP	0	13:45:33.850	ProbeExport (EURUSD,H1)	  SNDX | Syndax Pharmaceuticals Inc | Nasdaq\Stock\SNDX  <== Nasdaq-100
-  DQ	0	13:45:33.850	ProbeExport (EURUSD,H1)	  SPTN | SpartanNash Company | Nasdaq\Stock\SPTN  <== Nasdaq-100
-  KM	0	13:45:33.851	ProbeExport (EURUSD,H1)	  PNQI | Invesco Nasdaq Internet ETF | Nasdaq\ETF\PNQI  <== Nasdaq-100
-  HR	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QABA | First Trust NASDAQ ABA Community Bank Index Fund | Nasdaq\ETF\QABA  <== Nasdaq-100
-  RS	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QCLN | First Trust NASDAQ Clean Edge Green Energy Index Fund | Nasdaq\ETF\QCLN  <== Nasdaq-100
-  ML	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QCLR | Global X NASDAQ 100 Collar 95-110 ETF | Nasdaq\ETF\QCLR  <== Nasdaq-100
-  IP	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QDEC | FT Vest Nasdaq-100 Buffer ETF - December | Nasdaq\ETF\QDEC  <== Nasdaq-100
-  LM	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QFLR | Innovator ETFs Trust Innovator Nasdaq-100 Managed Floor ETF | Nasdaq\ETF\QFLR  <== Nasdaq-100
-  RN	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QJUN | FT Vest Nasdaq-100 Buffer ETF - June | Nasdaq\ETF\QJUN  <== Nasdaq-100
-  GO	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QMAR | FT Vest Nasdaq-100 Buffer ETF - March | Nasdaq\ETF\QMAR  <== Nasdaq-100
-  QS	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QOWZ | Invesco Nasdaq Free Cash Flow Achievers ETF | Nasdaq\ETF\QOWZ  <== Nasdaq-100
-  PO	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQEW | First Trust NASDAQ-100 Equal Weighted Index Fund | Nasdaq\ETF\QQEW  <== Nasdaq-100
-  OP	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQJG | Invesco ESG NASDAQ Next Gen 100 ETF | Nasdaq\ETF\QQJG  <== Nasdaq-100
-  NQ	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQMG | Invesco ESG NASDAQ 100 ETF | Nasdaq\ETF\QQMG  <== Nasdaq-100
-  CM	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQA | ProShares Nasdaq-100 Dorsey Wright Momentum ETF | Nasdaq\ETF\QQQA  <== Nasdaq-100
-  QN	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQE | Direxion NASDAQ-100 Equal Weighted Index Shares | Nasdaq\ETF\QQQE  <== Nasdaq-100
-  HQ	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQI | NEOS Nasdaq 100 High Income ETF | Nasdaq\ETF\QQQI  <== Nasdaq-100
-  NQ	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQJ | Invesco NASDAQ Next Gen 100 ETF | Nasdaq\ETF\QQQJ  <== Nasdaq-100
-  OM	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQM | Invesco NASDAQ 100 ETF | Nasdaq\ETF\QQQM  <== Nasdaq-100
-  OI	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQN | VictoryShares Nasdaq Next 50 ETF | Nasdaq\ETF\QQQN  <== Nasdaq-100
-  QF	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQS | Invesco NASDAQ Future Gen 200 ETF | Nasdaq\ETF\QQQS  <== Nasdaq-100
-  HJ	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQQY | Defiance Nasdaq 100 Enhanced Options Income ETF | Nasdaq\ETF\QQQY  <== Nasdaq-100
-  EG	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QQXT | First Trust NASDAQ-100 Ex-Technology Sector Index Fund | Nasdaq\ETF\QQXT  <== Nasdaq-100
-  JD	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QRMI | Global X NASDAQ 100 Risk Managed Income ETF | Nasdaq\ETF\QRMI  <== Nasdaq-100
-  OK	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QSPT | FT Vest Nasdaq-100 Buffer ETF - September | Nasdaq\ETF\QSPT  <== Nasdaq-100
-  DE	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QTEC | First Trust NASDAQ-100-Technology Sector Index Fund | Nasdaq\ETF\QTEC  <== Nasdaq-100
-  LM	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QTR | Global X NASDAQ 100 Tail Risk ETF | Nasdaq\ETF\QTR  <== Nasdaq-100
-  KD	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QYLD | Global X NASDAQ 100 Covered Call ETF | Nasdaq\ETF\QYLD  <== Nasdaq-100
-  FI	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QYLE | Global X Nasdaq 100 ESG Covered Call ETF | Nasdaq\ETF\QYLE  <== Nasdaq-100
-  FG	0	13:45:33.851	ProbeExport (EURUSD,H1)	  QYLG | Global X Nasdaq 100 Covered Call & Growth ETF | Nasdaq\ETF\QYLG  <== Nasdaq-100
-  NJ	0	13:45:33.851	ProbeExport (EURUSD,H1)	  ROBT | First Trust Nasdaq Artificial Intelligence and Robotics ETF | Nasdaq\ETF\ROBT  <== Nasdaq-100
-  IR	0	13:45:33.852	ProbeExport (EURUSD,H1)	  TDIV | First Trust NASDAQ Technology Dividend Index Fund | Nasdaq\ETF\TDIV  <== Nasdaq-100
-  EL	0	13:45:33.853	ProbeExport (EURUSD,H1)	  UCYB | ProShares Ultra Nasdaq Cybersecurity ETF | Nasdaq\ETF\UCYB  <== Nasdaq-100
-  CM	0	13:45:33.853	ProbeExport (EURUSD,H1)	  WOMN | Impact Shares Trust I ETF Impact Shares YWCA Womenas Empowermen | Nasdaq\ETF\WOMN  <== Nasdaq-100
-  PS	0	13:45:33.853	ProbeExport (EURUSD,H1)	  XCOR | FundX Investment Trust FundX ETF | Nasdaq\ETF\XCOR  <== Nasdaq-100
-  DM	0	13:45:33.854	ProbeExport (EURUSD,H1)	  XFLX | FundX Investment Trust FundX Flexible ETF | Nasdaq\ETF\XFLX  <== Nasdaq-100
-  KL	0	13:45:33.854	ProbeExport (EURUSD,H1)	  XNAV | FundX Investment Trust FundX Aggressive ETF | Nasdaq\ETF\XNAV  <== Nasdaq-100
-  JM	0	13:45:33.854	ProbeExport (EURUSD,H1)	  XRLX | FundX Investment Trust FundX Conservative ETF | Nasdaq\ETF\XRLX  <== Nasdaq-100
-  EQ	0	13:45:33.856	ProbeExport (EURUSD,H1)	  YNDX | Yandex N.V. - Class A | Nasdaq\Stock\YNDX  <== Nasdaq-100
-csv ND100m_m1.csv 0 bytes
-run 50066015645
+  IO	0	14:53:44.832	ProbeExport (EURUSD,H1)	connected 0, login <demo>, server , company , trade mode 0, build 6411
+  FH	0	14:53:44.833	ProbeExport (EURUSD,H1)	symbols on server: 10157
+  RS	0	14:53:44.833	ProbeExport (EURUSD,H1)	  candidate ND100m | NASDAQ 100 Index | Indexes\ND100m | rank 100
+  IM	0	15:39:11.864	ProbeExport (EURUSD,H1)	  ND100m: no M1 bars 2026.09.17 .. 2026.12.17 (error 4401)
+  RQ	0	15:39:11.864	ProbeExport (EURUSD,H1)	time limit reached
+  EE	0	15:39:11.864	ProbeExport (EURUSD,H1)	EXPORTED ND100m -> ND100m_m1.csv: 0 bars, server offset now 0 min
+  LN	0	15:39:11.864	ProbeExport (EURUSD,H1)	done
+csv ND100m_m1.csv 88 bytes
+run 50079889225
