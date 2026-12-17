@@ -1,4 +1,4 @@
-mt5 compile run 50061813150 2026-12-17T13:18:07.5539483+00:00
+mt5 compile run 50101254054 2026-12-17T16:29:12.2170216+00:00
 download size 23784536
 metaeditor present: True
 no MQL5 folder in the install dir; starting terminal once in portable mode
@@ -42,8 +42,8 @@ MQL5 folder: C:\Program Files\MetaTrader 5\MQL5
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 687 ms elapsed, cpu='X64 Regular'
-RESULT ExportM1.mq5: COMPILED (11940 bytes)
+  Result: 0 errors, 0 warnings, 607 ms elapsed, cpu='X64 Regular'
+RESULT ExportM1.mq5: COMPILED (11682 bytes)
 == OpeningDriveScaled.mq5
   
   
@@ -90,5 +90,46 @@ RESULT ExportM1.mq5: COMPILED (11940 bytes)
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 1303 ms elapsed, cpu='X64 Regular'
-RESULT OpeningDriveScaled.mq5: COMPILED (67582 bytes)
+  Result: 0 errors, 0 warnings, 1136 ms elapsed, cpu='X64 Regular'
+RESULT OpeningDriveScaled.mq5: COMPILED (71128 bytes)
+== ProbeExport.mq5
+  
+  
+  C:\Program Files\MetaTrader 5\MQL5\Experts\ProbeExport.mq5 : information: compiling C:\Program Files\MetaTrader 5\MQL5\Experts\ProbeExport.mq5
+   : information: generating code
+   : information: generating code 3%
+   : information: generating code 6%
+   : information: generating code 9%
+   : information: generating code 12%
+   : information: generating code 15%
+   : information: generating code 18%
+   : information: generating code 21%
+   : information: generating code 24%
+   : information: generating code 27%
+   : information: generating code 30%
+   : information: generating code 33%
+   : information: generating code 36%
+   : information: generating code 39%
+   : information: generating code 42%
+   : information: generating code 45%
+   : information: generating code 48%
+   : information: generating code 51%
+   : information: generating code 54%
+   : information: generating code 57%
+   : information: generating code 60%
+   : information: generating code 63%
+   : information: generating code 66%
+   : information: generating code 69%
+   : information: generating code 72%
+   : information: generating code 75%
+   : information: generating code 78%
+   : information: generating code 81%
+   : information: generating code 84%
+   : information: generating code 87%
+   : information: generating code 90%
+   : information: generating code 93%
+   : information: generating code 95%
+   : information: generating code 100%
+   : information: code generated
+  Result: 0 errors, 0 warnings, 767 ms elapsed, cpu='X64 Regular'
+RESULT ProbeExport.mq5: COMPILED (19242 bytes)
