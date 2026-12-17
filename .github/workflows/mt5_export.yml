@@ -47,7 +47,7 @@ jobs:
           Copy-Item "$env:GITHUB_WORKSPACE\mt5\ProbeExport.mq5" "$mql5\Scripts\ProbeExport.mq5" -Force
           Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$mql5\Scripts\ProbeExport.mq5`" /log:`"$env:RUNNER_TEMP\pe.log`"" -Wait
           L "compiled: $(Test-Path "$mql5\Scripts\ProbeExport.ex5")"
-          $ini = "[StartUp]`r`nScript=ProbeExport`r`nSymbol=EURUSD`r`nPeriod=H1`r`nShutdownTerminal=1`r`n"
+          $ini = "[Charts]`r`nMaxBars=50000000`r`n[StartUp]`r`nScript=ProbeExport`r`nSymbol=EURUSD`r`nPeriod=H1`r`nShutdownTerminal=1`r`n"
           Set-Content -Path "$root\start.ini" -Value $ini -Encoding Unicode
           $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable /config:`"$root\start.ini`"" -PassThru
           if (-not $t.WaitForExit(60 * 60 * 1000)) { L "terminal still running after 60 min; stopping it"; Stop-Process -Id $t.Id -Force }

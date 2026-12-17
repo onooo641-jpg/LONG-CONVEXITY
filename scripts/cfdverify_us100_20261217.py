@@ -117,9 +117,11 @@ def steady():
     """Addendum C: the CFDBEST steady per-account book on US100 vs NQ (same code)."""
     import scripts.cfdbest_20261217 as B
     import scripts.cfdscale_20261217 as SC
-    import scripts.hedge2_20261217 as H
     B.setup_rules()
-    choice = H.steady_choice()
+    choice = {}
+    for line in open("docs/jx_runs/cfdbest_steady_choice.txt"):
+        n, fam, T, f, k = line.strip().split("|")
+        choice[n] = ((fam, int(T)), float(f), int(k))
     b, sp = us100()
     lo_d, hi_d = b.ts.min(), b.ts.max()
     wins = {"12-15": ("2012-01-01", "2016-01-01"), **R.WIN}
@@ -136,12 +138,26 @@ def steady():
         out[lab] = r
         print(f"US100 steady $15K book, {lab}: " + " / ".join(
             f"{w} {r[w][0]:,.0f}{'' if full[w] else ' (partial)'}" for w in have))
-    nq = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
     nw = {w: v for w, v in R.WIN.items()}
-    rn, _ = B.book(B.mixed(nq, choice, 1.0), nw)
-    print("NQ steady $15K book (same code): " + " / ".join(f"{w} {rn[w][0]:,.0f}" for w in nw))
+    try:
+        nq = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
+        rn, _ = B.book(B.mixed(nq, choice, 1.0), nw)
+        print("NQ steady $15K book (same code): " + " / ".join(f"{w} {rn[w][0]:,.0f}" for w in nw))
+    except (FileNotFoundError, OSError, KeyError) as e:     # GitHub runner: no licensed NQ data; use the recorded same-code figures
+        nq = None
+        rn = {"16-20": (121141.0,), "21-23": (177863.0,), "24-26": (161503.0,)}
+        print(f"NQ data not on this machine ({type(e).__name__}); NQ steady book from docs/jx_runs/cfdbest_steady_20261217.txt: "
+              "16-20 121,141 / 21-23 177,863 / 24-26 161,503")
+    # context: book on the confirmed rules (FundingPips 1:5, TFW out, FP x3 + Funded Squad x2 + Goat; NQ 99,174 / 179,318 / 129,105)
+    p = R.PROGRAMS["FundingPips 1-Step Flex"]
+    R.PROGRAMS["FundingPips 1-Step Flex"] = (p[0], 5, p[2], p[3])
+    R.BOOKS["confirmed"] = {"FundingPips 1-Step Flex": 3, "Funded Squad 1-Step Lite": 2, "Goat Premium 2-Step": 1}
+    rc, _ = B.book(B.mixed(c_us, choice, c2), have, "confirmed")
+    R.PROGRAMS["FundingPips 1-Step Flex"] = p
+    print("context, confirmed-rules book (FP 1:5, FP x3 + FS x2 + Goat) at measured-spread cost: " + " / ".join(
+        f"{w} {rc[w][0]:,.0f}{'' if full[w] else ' (partial)'}" for w in have) + "   (NQ: 16-20 99,174 / 21-23 179,318 / 24-26 129,105)")
     du = {s["day"]: s["drive"] for st in c_us["st"].values() for s in st}
-    for fam in sorted({v[0] for v in choice.values()}):
+    for fam in (sorted({v[0] for v in choice.values()}) if nq is not None else []):
         a, n = {s["day"]: s["drive"] for s in c_us["st"].get(fam, [])}, {s["day"]: s["drive"] for s in nq["st"].get(fam, [])}
         both = [d for d in a if d in n]
         if both:

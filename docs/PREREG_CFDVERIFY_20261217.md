@@ -100,3 +100,10 @@ rule-based news calendar) and, for comparison, on NQ futures.
   the same code, or 2016-20 (when present) is below 0, or 2012-15 (when present) is below 0. A file that covers only part
   of a window reports that window as partial and judges only full windows. There is no PASS from this check alone: the
   demo (journal checker) is still required.
+
+### Addendum C note (2026-12-17, mechanical, before any US100 result)
+MT5 run 50066015645 produced no bars: the symbol filter also matched Nasdaq-listed stocks and the export (oldest first,
+unflushed) was killed at 60 min with an empty ND100m file; the analysis step also imported a module that needs the
+friend's files. Fixes: index symbols ranked first (ND100/NAS100/USTEC/US100...), newest data first in 91-day pieces,
+flushed per piece, 45-min self-stop, chart bar limit raised; NQ comparison falls back to the recorded same-code figures
+when NQ data is absent. One context line added: the confirmed-rules book (FP 1:5, FP x3 + FS x2 + Goat). Kill rules unchanged.
