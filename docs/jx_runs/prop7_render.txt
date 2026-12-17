@@ -1,7 +1,5 @@
-cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/53187088949777.json: 200, text 83688
-cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/53459210586769.json: 200, text 27215
-cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34502027344017.json: 200, text 93974
-cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/47835196271249.json: 200, text 101529
-cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34501809112081.json: 200, text 101255
-cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/48982278587665.json: 200, text 34305
-wrote prop7_render_cfd65.json.gz: 6 pages
+cfd66 https://fundingpips.com/1-step-labs001: 429, text 133
+cfd66 https://fundingpips.com/: 429, text 133
+cfd66 https://fundingpips.com/challenges: 429, text 133
+cfd66 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34505029138449.json: 200, text 18883
+wrote prop7_render_cfd66.json.gz: 4 pages
