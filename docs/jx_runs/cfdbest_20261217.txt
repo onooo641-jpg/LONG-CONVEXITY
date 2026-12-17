@@ -1,0 +1,59 @@
+CFDBEST: 650 settings, $15K book on official rules (FP 1:20, calendar news), $/yr after split and FX.
+
+Days per family (NQ 2015-26): OD575:3010, OD580:3009, OD585:3012, OD590:3012, OD600:3012, OD615:3016, OD630:3017, ODF575:3010, ODF580:3009, ODF585:3012, ODF590:3012, ODF600:3012, ODF615:3016, ODF630:3017, ODT575:1459, ODT580:1500, ODT585:1530, ODT590:1482, ODT600:1480, ODT615:1492, ODT630:1483, ORB585:2988, ORB600:2862, ORB615:2619, GAP575:3012, GAPF575:3012
+
+eligible cells (both in-sample windows >= 0): 475 of 650
+
+best cell per family/T by neighbourhood value (in-sample only):
+  OD   575: f 0.100 k 8  16-20   101,126  21-23    83,596  nbhd    98,811
+  OD   580: f 0.200 k 8  16-20    57,713  21-23   131,869  nbhd   104,479
+  OD   585: f 0.125 k 8  16-20    90,266  21-23   203,654  nbhd   125,166
+  OD   590: f 0.125 k 8  16-20   123,875  21-23   153,314  nbhd   125,045
+  OD   600: f 0.200 k 8  16-20    90,039  21-23   103,439  nbhd   112,870
+  OD   615: f 0.125 k 8  16-20    84,558  21-23   181,050  nbhd   106,111
+  OD   630: f 0.125 k 8  16-20    68,811  21-23   126,519  nbhd    92,839
+  ODF  575: f 0.125 k 6  16-20     6,752  21-23    62,843  nbhd    23,377
+  ODF  580: f 0.125 k 8  16-20    27,619  21-23    71,861  nbhd    58,335
+  ODF  585: f 0.075 k 8  16-20    42,328  21-23    78,286  nbhd    58,475
+  ODF  590: f 0.150 k 8  16-20    18,034  21-23    89,092  nbhd    51,774
+  ODF  600: f 0.125 k 8  16-20    18,437  21-23    50,888  nbhd    22,969
+  ODF  615: f 0.150 k 6  16-20    67,647  21-23   109,845  nbhd    78,694
+  ODF  630: f 0.125 k 8  16-20    33,799  21-23   152,062  nbhd    85,369
+  ODT  575: f 0.075 k 8  16-20    49,611  21-23    65,409  nbhd    62,056
+  ODT  580: f 0.150 k 8  16-20    41,467  21-23   132,112  nbhd    71,337
+  ODT  585: f 0.125 k 8  16-20    57,084  21-23   125,303  nbhd    90,835
+  ODT  590: f 0.125 k 8  16-20    46,532  21-23   104,629  nbhd    70,098
+  ODT  600: f 0.150 k 8  16-20    16,922  21-23   146,758  nbhd    79,977
+  ODT  615: f 0.125 k 8  16-20    66,468  21-23    94,178  nbhd    71,768
+  ODT  630: f 0.200 k 8  16-20    60,236  21-23   100,227  nbhd    78,253
+  ORB  585: f 0.150 k 8  16-20    77,061  21-23   194,927  nbhd   119,097
+  ORB  600: f 0.150 k 8  16-20    47,463  21-23   101,934  nbhd    71,111
+  ORB  615: f 0.150 k 8  16-20    49,953  21-23   121,782  nbhd    90,640
+  GAP  575: f 0.200 k 8  16-20    47,608  21-23    95,916  nbhd    72,301
+  GAPF 575: f 0.150 k 8  16-20    25,300  21-23   103,168  nbhd    57,158
+
+WINNER (chosen on 2016-23): OD T=09:45 f 0.125 k 8  in-sample 90,266 / 203,654  nbhd 125,166
+
+== NQ, $15K book $/yr (16-20 / 21-23 / 24-26), cash 24-26
+  FundingPips 1-Step Flex         22,089 /    45,799 /    23,537  cash 3,330
+  Funded Squad 1-Step Lite        20,495 /    47,182 /    28,172  cash 6,561
+  Goat Premium 2-Step             -1,511 /     4,133 /    -1,706  cash 11,152
+  Finotive 2-Phase Pro            12,730 /    43,736 /    20,250  cash 5,952
+  TFW Rapid PRO                    4,994 /    14,942 /     2,143  cash 12,394
+  WINNER book                     90,266 /   203,654 /    99,245  cash 33,292  | 2x cost 24-26 97,599
+  BASELINE book (CFDSCALE)        91,443 /   133,706 /   140,709  cash 16,959
+  never-used NQ 2013-15   winner    51,581 (cash  37,898)   baseline    18,160 (cash  41,774)
+  never-used ES 2010-15   winner    21,317 (cash  56,493)   baseline    30,052 (cash  73,789)
+  never-used YM 2010-15   winner     8,299 (cash  69,647)   baseline    35,598 (cash  63,596)
+  never-used RTY 2017-26  winner   114,442 (cash  43,396)   baseline    79,898 (cash  22,077)
+
+J1 2024-26 >= baseline: 99,245 vs 140,709 -> NOT met
+J2 never-used all >= 0 and sum >= baseline: 195,638 vs 163,708, min 8,299 -> met
+J3 2x cost 24-26 > 0: 97,599 -> met
+VERDICT: FAIL (baseline stays)
+
+context: FundingPips 1:5  winner 54,654 / 187,618 / 77,228   baseline 61,891 / 109,791 / 120,928
+context: by calendar year (fresh start each year)  winner 2016 136,238  2017 -44,247  2018 83,861  2019 101,158  2020 90,554  2021 298,379  2022 253,440  2023 -806  2024 261,719  2025 22,601  2026 -8,862
+                                                    baseline 2016 11,018  2017 49,865  2018 216,269  2019 56,157  2020 57,455  2021 205,412  2022 180,363  2023 -1,429  2024 210,777  2025 81,253  2026 106,210
+context: coin flip (200 runs, seed 1) 16-20 real 90,266 flip median 61,552 real pctile 78%; 21-23 real 203,654 flip median 137,984 real pctile 89%; 24-26 real 99,245 flip median 67,999 real pctile 72%
+context: with CFDHEDGE rule A (flat while Z is opposite) 33,327 / 76,722 / 73,122  (11 days skipped)

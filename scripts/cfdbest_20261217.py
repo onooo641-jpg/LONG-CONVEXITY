@@ -309,5 +309,115 @@ def rerun():
     judge((fam, int(T)), float(f), int(k), nq, (st, arrs, M))
 
 
+# ---------------------------------------------------------------- Addendum A: per-account steady choice
+YRS = {str(y): (f"{y}-01-01", f"{y + 1}-01-01") for y in range(2016, 2024)}
+
+
+def _steady(args):
+    fam, f, k = args
+    st, arrs, M = _G["st"], _G["arrs"], _G["M"]
+    _, res = book(size(walk(st.get(fam, []), arrs, M, f, k)), YRS)
+    return fam, f, k, {n: [res[n][y][0] for y in YRS] for n in R.PROGRAMS}
+
+
+def mixed(cache, choice, cost_mult=1.0, dirs=None, keep=None):
+    out = {}
+    for n, (fam, f, k) in choice.items():
+        st = cache["st"].get(fam, [])
+        if keep is not None:
+            st = keep(st)
+        out[n] = size(walk(st, cache["arrs"], cache["M"], f, k, dirs), cost_mult)[n]
+    return out
+
+
+def mcache(b):
+    st, arrs, M = family_setups(b)
+    return dict(b=b, st=st, arrs=arrs, M=M)
+
+
+def steady():
+    setup_rules()
+    nq = bars("NQ", "2015-01-01", "2026-10-29")
+    c = mcache(nq)
+    _G.update(st=c["st"], arrs=c["arrs"], M=c["M"])
+    jobs = [(fam, f, k) for fam in FAMS for f in FS for k in KS]
+    with mp.get_context("fork").Pool(int(os.environ.get("NPROC", os.cpu_count() or 4))) as p:
+        rows = p.map(_steady, jobs, chunksize=4)
+    print("CFDBEST Addendum A: each program picks its own setting by the mean of its 3 worst calendar years 2016-23.\n")
+    choice = {}
+    for n in R.PROGRAMS:
+        sc = {(fam, f, k): (np.mean(sorted(v[n])[:3]), np.mean(v[n])) for fam, f, k, v in rows}
+        best = max(sc, key=lambda x: sc[x])
+        choice[n] = best
+        yv = next(v[n] for fam, f, k, v in rows if (fam, f, k) == best)
+        print(f"  {n:28s} {best[0][0]}{best[0][1]} f {best[1]} k {best[2]}  worst-3 mean {sc[best][0]:>8,.0f}  "
+              f"8-yr mean {sc[best][1]:>8,.0f}  years " + " ".join(f"{x:,.0f}" for x in yv))
+    with open("docs/jx_runs/cfdbest_steady_choice.txt", "w") as fh:
+        for n, (fk, f, k) in choice.items():
+            fh.write(f"{n}|{fk[0]}|{fk[1]}|{f}|{k}\n")
+    judge_mixed(choice, c)
+
+
+def judge_mixed(choice, c):
+    wins = dict(R.WIN)
+    bk, res = book(mixed(c, choice), wins)
+    bk2, _ = book(mixed(c, choice, 2.0), wins)
+    base = baseline(c["b"], wins)
+    print("\n== NQ, $15K book $/yr (16-20 / 21-23 / 24-26), cash 24-26")
+    for n in R.PROGRAMS:
+        print(f"  {n:28s} " + " / ".join(f"{res[n][w][0]:>9,.0f}" for w in wins) + f"  cash {res[n]['24-26'][1]:,.0f}")
+    print(f"  {'STEADY book':28s} " + " / ".join(f"{bk[w][0]:>9,.0f}" for w in wins) + f"  cash {bk['24-26'][1]:,.0f}"
+          f"  | 2x cost 24-26 {bk2['24-26'][0]:,.0f}")
+    print(f"  {'BASELINE book (CFDSCALE)':28s} " + " / ".join(f"{base[w][0]:>9,.0f}" for w in wins) + f"  cash {base['24-26'][1]:,.0f}")
+    nv, bv = {}, {}
+    for name, (mk, lo, hi) in NEVER.items():
+        bb = bars(mk, str((pd.Timestamp(lo) - pd.Timedelta(days=60)).date()), hi)
+        w = {name: (lo, hi)}
+        nv[name] = book(mixed(mcache(bb), choice), w)[0][name]
+        bv[name] = baseline(bb, w)[name]
+        print(f"  never-used {name:12s} steady {nv[name][0]:>9,.0f} (cash {nv[name][1]:>7,.0f})   baseline {bv[name][0]:>9,.0f}"
+              f" (cash {bv[name][1]:>7,.0f})")
+    j1 = bk["24-26"][0] >= base["24-26"][0]
+    j2 = all(v[0] >= 0 for v in nv.values()) and sum(v[0] for v in nv.values()) >= sum(v[0] for v in bv.values())
+    j3 = bk2["24-26"][0] > 0
+    print(f"\nJ1 {bk['24-26'][0]:,.0f} vs {base['24-26'][0]:,.0f} -> {'met' if j1 else 'NOT met'}; J2 sum "
+          f"{sum(v[0] for v in nv.values()):,.0f} vs {sum(v[0] for v in bv.values()):,.0f}, min {min(v[0] for v in nv.values()):,.0f}"
+          f" -> {'met' if j2 else 'NOT met'}; J3 {bk2['24-26'][0]:,.0f} -> {'met' if j3 else 'NOT met'}")
+    print(f"VERDICT (Addendum A): {'BETTER (second look: weaker evidence)' if j1 and j2 and j3 else 'FAIL (baseline stays)'}")
+    yrs = {str(y): (f"{y}-01-01", f"{y + 1}-01-01" if y < 2026 else "2026-10-29") for y in range(2016, 2027)}
+    by, _ = book(mixed(c, choice), yrs)
+    ba = baseline(c["b"], yrs)
+    print("context: by calendar year  steady   " + "  ".join(f"{y} {by[y][0]:,.0f}" for y in yrs))
+    print("                           baseline " + "  ".join(f"{y} {ba[y][0]:,.0f}" for y in yrs))
+    p = R.PROGRAMS["FundingPips 1-Step Flex"]
+    R.PROGRAMS["FundingPips 1-Step Flex"] = (p[0], 5, p[2], p[3])
+    b5, _ = book(mixed(c, choice), wins)
+    a5 = baseline(c["b"], wins)
+    R.PROGRAMS["FundingPips 1-Step Flex"] = p
+    print("context: FundingPips 1:5 steady " + " / ".join(f"{b5[w][0]:,.0f}" for w in wins) + "  baseline "
+          + " / ".join(f"{a5[w][0]:,.0f}" for w in wins))
+    days = sorted({s["day"] for fk, *_ in choice.values() for s in c["st"].get(fk, [])})
+    rng = np.random.default_rng(1)
+    runs = {w: [] for w in wins}
+    for _ in range(200):
+        coin = dict(zip(days, np.where(rng.random(len(days)) < .5, 1, -1)))
+        bkc, _ = book(mixed(c, choice, dirs=coin), wins)
+        for w in wins:
+            runs[w].append(bkc[w][0])
+    print("context: coin flip (200 runs, seed 1, one coin per day) " + "; ".join(
+        f"{w} real {bk[w][0]:,.0f} flip median {np.median(runs[w]):,.0f} pctile {np.mean(np.array(runs[w]) < bk[w][0]):.0%}"
+        for w in wins))
+
+
+def rerun_steady():
+    setup_rules()
+    choice = {}
+    for line in open("docs/jx_runs/cfdbest_steady_choice.txt"):
+        n, fam, T, f, k = line.strip().split("|")
+        choice[n] = ((fam, int(T)), float(f), int(k))
+    print("RE-RUN steady choice")
+    judge_mixed(choice, mcache(bars("NQ", "2015-01-01", "2026-10-29")))
+
+
 if __name__ == "__main__":
-    {"search": search, "rerun": rerun}[os.environ.get("VMODE", "search")]()
+    {"search": search, "rerun": rerun, "steady": steady, "rerun_steady": rerun_steady}[os.environ.get("VMODE", "search")]()
