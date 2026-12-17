@@ -1,17 +1,15 @@
-cfd69 https://faq.wsfunded.com/en/articles/8717214-can-i-do-copy-trading: 200, text 2478
-cfd69 https://faq.wsfunded.com/en/articles/8717202-can-i-use-eas-cbots-or-indicators: 200, text 672
-cfd69 https://faq.wsfunded.com/en/articles/8772868-what-strategies-are-not-allowed: 200, text 713
-cfd69 https://intercom.help/fundedsquad/en/articles/12303029-which-countries-are-restricted: 200, text 1913
-cfd69 https://intercom.help/fundedsquad/en/articles/17013981-challenge-account-trading-rules: 200, text 12181
-cfd69 https://support.funderpro.com/en/articles/409950-how-can-i-join-funderpro: 200, text 877
-cfd69 https://funderpro.com/faqs/: 200, text 1934
-cfd69 https://funderpro.com/faq/: 200, text 1934
-cfd69 https://support.fxify.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://support.fxify.com/
-Call log:
-  - navigating to "https://support.fxify.com/", waiting until "domcontentloaded"
-, text 0
-cfd69 https://fxify.com/faqs/general: 200, text 4085
-cfd69 https://fxify.com/faq/general: 404, text 564
-cfd69 https://help.holaprime.com/: 404, text 292
-cfd69 https://holaprime.com/rulebook: 429, text 133
-wrote prop7_render_cfd69.json.gz: 13 pages
+cfd70 https://fxify.com/faqs/rules/: 200, text 4064
+cfd70 https://fxify.com/faqs/rules/page/2/: 200, text 3971
+cfd70 https://fxify.com/faqs/rules/page/3/: 200, text 3815
+cfd70 https://fxify.com/faqs/rules/page/4/: 404, text 564
+cfd70 https://fxify.com/faqs/rules/page/5/: 404, text 564
+cfd70 https://fxify.com/faqs/rules/page/6/: 404, text 564
+cfd70 https://fxify.com/faqs/trading/: 200, text 4078
+cfd70 https://fxify.com/faqs/trading/page/2/: 200, text 4009
+cfd70 https://fxify.com/faqs/trading/page/3/: 200, text 3881
+cfd70 https://fxify.com/faqs/trading/page/4/: 200, text 4041
+cfd70 https://fxify.com/faqs/two-phase-pro/: 200, text 3986
+cfd70 https://support.funderpro.com/en/collections/878817-legal-inquiries: 200, text 491
+cfd70 https://support.funderpro.com/en/collections/878831-trading-questions: 200, text 2241
+cfd70 https://support.funderpro.com/en/collections/861766-general: 200, text 565
+wrote prop7_render_cfd70.json.gz: 14 pages
