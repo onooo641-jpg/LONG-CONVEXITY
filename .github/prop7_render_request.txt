@@ -1,2 +1,2 @@
-# INSTMAP: The Funded Way help-centre articles (Intercom ids), Audacity FTP rules, Blue Guardian, Sway instant
-firm:inst48 wait:dom
+# CFDDEEP2: official pages for the top CFD passes (cfd49) and more firms/directories (cfd50)
+firm:cfd49 firm:cfd50 wait:dom
