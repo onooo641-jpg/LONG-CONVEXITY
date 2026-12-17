@@ -1,0 +1,139 @@
+CFDFIRMS3: 44 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: FTMO 1-Step 100K (lev 30, risk 1.00%); FundingPips 2-Step Std 100K (lev 5, risk 1.00%); FunderPro Classic 100K (lev 20, risk 1.00%); Ment 1-Step Static 100K (lev 20, risk 1.00%); WSFunded Rapid 100K (lev 20, risk 1.00%); Funded Squad 1-Step Lite 100K (lev 20, risk 1.00%); CTI 1-Step 100K (lev 20, risk 1.00%); CTI 2-Step 100K (lev 20, risk 1.00%); FXIFY 2-Phase Classic 100K (lev 20, risk 1.00%); Goat 1-Step 100K (lev 8, risk 1.00%); Goat 2-Step GOAT 100K (lev 8, risk 1.00%); Monevis 1-Step 100K (lev 20, risk 1.00%); Tradeify FX Classic 100K (lev 30, risk 1.00%); Atmos Standard 2-Step 100K (lev 8, risk 1.00%); Atmos Instant 100K (lev 8, risk 1.00%); Atmos Nova 1-Step 100K (fee assumed $549) (lev 8, risk 0.75%); Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%) (lev 20, risk 1.00%); Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%) (lev 20, risk 1.00%); Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) (lev 20, risk 1.00%); FXIFY 1-Phase 100K (lev 20, risk 1.00%); FXIFY 1-Phase Static 100K (lev 20, risk 1.00%); FXIFY Pro 2-Step 100K (lev 20, risk 1.00%); FundingPips 1-Step Flex 100K (lev 5, risk 1.00%); FundingPips 2-Step Flex 100K (lev 5, risk 1.00%); FundingPips 2-Step Pro 100K (lev 5, risk 1.00%); Goat Premium 2-Step 100K (lev 8, risk 1.00%); Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%) (lev 20, risk 1.00%); Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%) (lev 20, risk 1.00%); WSFunded Classic 2-Phase 100K (lev 20, risk 1.00%); WSFunded Ultra 2-Phase 100K (lev 20, risk 1.00%); BrightFunded 2-Step Bright 100K (lev 20, risk 1.00%); Tradeify FX Direct 100K (lev 30, risk 1.00%); Finotive 1-Phase 100K (lev 20, risk 1.00%); Finotive 1-Phase Pro 100K (lev 20, risk 1.00%); Finotive 2-Phase 100K (lev 20, risk 1.00%); Finotive 2-Phase Pro 100K (lev 20, risk 1.00%); Audacity Ability One 100K [flag: Malaysia unread] (lev 20, risk 1.00%); Crypto Fund Trader 2-Phase 100K [flag] (lev 20, risk 1.00%); Crypto Fund Trader 1-Phase 100K [flag] (lev 20, risk 1.00%); FundedElite 1-Step 100K [flag] (lev 20, risk 1.00%); FundedElite 2-Step 100K [flag] (lev 20, risk 1.00%); Blueberry 1-Step Classic 100K [flag] (lev 20, risk 1.00%); Blueberry Prime 2-Step 100K [flag] (lev 20, risk 1.00%); Leveraged ONE 1-Step 100K [flag] (lev 20, risk 1.00%)
+OUT before pricing: TFW Rapid PRO 100K: EA pre-approval + copy-trading clause; Goat HERO Instant 100K: fails on official rules; WSFunded Instant Pro 100K: EAs banned on instants; FundingPips Zero 100K: instant rules incomplete; Leveraged Instant 100K [flag]: instant rules incomplete
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FTMO 1-Step 100K                                             OD575 f0.125 k6  |   12,412   14,459    7,921   9,333    0.8    4,359    6,412 | FAIL C4 (rules read)
+FundingPips 2-Step Std 100K                                 ORB585 f0.2   k6  |    6,477   19,026    8,221   3,174    2.6      421    6,411 | FAIL C4 (rules read)
+FunderPro Classic 100K                                       OD575 f0.125 k8  |   20,950   27,933   27,291   3,773    7.2   12,631   21,353 | SIMILAR (rules read)
+Ment 1-Step Static 100K                                     ODT600 f0.2   k2  |     -374    5,104   -1,380   3,900   -0.4   -2,277   -2,070 | FAIL C1,C2,C3,C4 (rules read)
+WSFunded Rapid 100K                                          OD590 f0.1   k8  |   19,943   23,186   35,997   6,708    5.4    2,008   29,308 | SIMILAR (rules read)
+Funded Squad 1-Step Lite 100K                                OD590 f0.125 k8  |   30,747   36,305   30,726   7,290    4.2    6,792   28,677 | SIMILAR (rules read)
+CTI 1-Step 100K                                             ODT590 f0.15  k4  |     -721    2,582    5,400   6,286    0.9   -5,242    4,739 | FAIL C1,C2,C4 (rules read)
+CTI 2-Step 100K                                              OD575 f0.075 k6  |   11,160    9,663   12,613   6,039    2.1   -2,660    7,300 | FAIL C2 (rules read)
+FXIFY 2-Phase Classic 100K                                  ORB615 f0.15  k3  |    4,732   12,982    3,031   2,396    1.3    1,234   -1,484 | FAIL C3,C4 (rules read)
+Goat 1-Step 100K                                            ORB615 f0.15  k3  |    5,540   13,321    3,307   9,492    0.3      519    1,997 | FAIL C4 (rules read)
+Goat 2-Step GOAT 100K                                       ORB615 f0.15  k3  |    7,552   12,069    3,149   3,360    0.9    2,086     -452 | FAIL C3,C4 (rules read)
+Monevis 1-Step 100K                                          OD590 f0.1   k8  |   23,244   36,915   43,550   5,390    8.1    7,220   39,451 | SIMILAR (rules read)
+Tradeify FX Classic 100K                                    ORB615 f0.15  k3  |    4,835    6,818      469   6,405    0.1     -103   -1,057 | FAIL C2,C3,C4 (rules read)
+Atmos Standard 2-Step 100K                                   OD575 f0.1   k8  |   10,948   12,503   28,293   5,490    5.2    4,988   11,346 | SIMILAR (rules read)
+Atmos Instant 100K                                          ODF615 f0.2   k4  |   12,142    7,840       87  29,205    0.0   21,573   -6,532 | FAIL C3,C4 (rules read)
+Atmos Nova 1-Step 100K (fee assumed $549)                    OD575 f0.125 k6  |    5,943    8,030    5,056  12,627    0.4      800    4,169 | FAIL C4 (flagged)
+Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)        OD590 f0.1   k8  |   19,011   27,828   36,584   9,223    4.0   -1,854   27,706 | FAIL C2 (flagged)
+Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)       ORB615 f0.15  k3  |    8,292   12,110    2,693   4,360    0.6    2,885      782 | FAIL C4 (flagged)
+Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)         OD575 f0.125 k8  |   12,581   34,667   22,655   4,788    4.7   12,515   18,838 | SIMILAR (flagged)
+FXIFY 1-Phase 100K                                          ODT590 f0.15  k8  |      919    7,071    4,788   4,941    1.0   -5,128    3,827 | FAIL C2,C4 (rules read)
+FXIFY 1-Phase Static 100K                                    OD590 f0.1   k8  |   18,308   21,675   34,638   7,908    4.4      595   27,740 | SIMILAR (rules read)
+FXIFY Pro 2-Step 100K                                        OD575 f0.125 k8  |   13,813   30,465   27,868   5,970    4.7   12,454   23,593 | SIMILAR (rules read)
+FundingPips 1-Step Flex 100K                                 OD575 f0.125 k8  |   10,185   31,079   20,997   1,332   15.8   11,291   18,798 | SIMILAR (rules read)
+FundingPips 2-Step Flex 100K                                 OD575 f0.125 k8  |    4,390   13,291   13,627   1,110   12.3    8,612   14,191 | PASS (rules read)
+FundingPips 2-Step Pro 100K                                 ORB585 f0.15  k8  |    6,312   18,955    6,554   6,058    1.1   -2,312     -428 | FAIL C2,C3,C4 (rules read)
+Goat Premium 2-Step 100K                                    ORB615 f0.15  k3  |    7,125   13,470    4,661   2,788    1.7      138     -928 | FAIL C3,C4 (rules read)
+Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)          OD575 f0.125 k8  |   20,882   29,933   29,080   3,132    9.3   19,055   25,197 | SIMILAR (flagged)
+Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)         ORB615 f0.15  k3  |    3,062    7,731      132   5,382    0.0   -1,086     -114 | FAIL C2,C3,C4 (flagged)
+WSFunded Classic 2-Phase 100K                                OD575 f0.125 k8  |   16,152   28,009   22,062   5,610    3.9   10,654   15,869 | PASS (rules read)
+WSFunded Ultra 2-Phase 100K                                  OD575 f0.125 k8  |   14,490   24,074   33,830   2,645   12.8   12,594   22,068 | SIMILAR (rules read)
+BrightFunded 2-Step Bright 100K                              OD575 f0.075 k6  |   12,428    5,649   11,101   6,821    1.6   -6,301    4,610 | FAIL C2,C4 (rules read)
+Tradeify FX Direct 100K                                      OD575 f0.15  k8  |   20,180   35,189   17,604   8,991    2.0   22,499   14,736 | FAIL C4 (rules read)
+Finotive 1-Phase 100K                                        OD575 f0.125 k8  |   20,082   36,121   36,102   3,250   11.1   19,608   27,159 | SIMILAR (rules read)
+Finotive 1-Phase Pro 100K                                    OD575 f0.125 k8  |   21,491   35,664   39,709   3,656   10.9   15,925   25,248 | SIMILAR (rules read)
+Finotive 2-Phase 100K                                        OD575 f0.125 k8  |   15,778   28,356   24,017   4,760    5.0   11,117   21,427 | SIMILAR (rules read)
+Finotive 2-Phase Pro 100K                                    OD590 f0.1   k8  |   21,174   28,564   36,271   5,952    6.1    2,292   27,974 | SIMILAR (rules read)
+Audacity Ability One 100K [flag: Malaysia unread]            OD590 f0.1   k8  |   16,557   24,939   33,191   9,786    3.4   -3,149   24,755 | FAIL C2 (flagged)
+Crypto Fund Trader 2-Phase 100K [flag]                      ORB615 f0.15  k3  |    8,536   14,543    3,941   4,620    0.9    2,448      494 | FAIL C4 (flagged)
+Crypto Fund Trader 1-Phase 100K [flag]                       OD575 f0.15  k6  |    8,410   10,660   23,269  10,439    2.2    9,204   18,820 | PASS (flagged)
+FundedElite 1-Step 100K [flag]                               OD575 f0.075 k8  |   24,559   23,142   17,462   5,121    3.4   -1,928   13,008 | FAIL C2 (flagged)
+FundedElite 2-Step 100K [flag]                               OD575 f0.075 k6  |   12,474    5,711   11,157   6,747    1.7   -6,232    4,677 | FAIL C2,C4 (flagged)
+Blueberry 1-Step Classic 100K [flag]                         OD590 f0.1   k8  |   19,848   28,588   37,316   8,470    4.4     -921   28,513 | FAIL C2 (flagged)
+Blueberry Prime 2-Step 100K [flag]                          ORB615 f0.15  k3  |    7,112   11,254    1,710   6,251    0.3    1,577   -1,303 | FAIL C3,C4 (flagged)
+Leveraged ONE 1-Step 100K [flag]                             OD575 f0.125 k8  |   22,403   35,713   16,618   2,851    5.8   20,998   14,674 | SIMILAR (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+  FundingPips 1-Step Flex 100K       here   20,997  (replay-engine setting OD575 f0.125 k8)
+  Funded Squad 1-Step Lite 100K      here   30,726  (replay-engine setting OD590 f0.125 k8)
+  Goat Premium 2-Step 100K           here    4,661  (replay-engine setting ORB615 f0.15 k3)
+  Finotive 2-Phase Pro 100K          here   36,271  (replay-engine setting OD590 f0.1 k8)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  FunderPro Classic 100K                                      12.0  13.1  26.9  14.9  16.3  35.5  26.6  16.1  62.1  17.6  -4.6   losing years 1
+  WSFunded Rapid 100K                                          7.9  20.4  42.1  12.6  15.7  31.7  29.0  11.8  40.0  18.0  56.0   losing years 0
+  Funded Squad 1-Step Lite 100K                               13.4  18.4  79.1  16.2  18.6  46.7  48.4   8.5  40.2  22.4  33.1   losing years 0
+  Monevis 1-Step 100K                                         13.3   9.5  43.6  16.8  32.3  41.4  45.0  27.7  47.2  17.2  62.4   losing years 0
+  Atmos Standard 2-Step 100K                                  32.0   7.6  10.8   5.4  -3.3  10.2  22.3   4.0  45.7  13.0  -5.3   losing years 2
+  Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)         2.4  10.4  15.0   7.2   9.0  29.4  34.3  34.8  44.3   9.7  -5.8   losing years 1
+  FXIFY 1-Phase Static 100K                                    5.8  18.6  40.4  11.2  14.3  30.3  27.6  10.2  38.6  16.9  54.4   losing years 0
+  FXIFY Pro 2-Step 100K                                        5.2  12.8  22.1   3.2  13.0  31.9  18.5  34.1  64.5  13.8  -7.2   losing years 1
+  FundingPips 1-Step Flex 100K                                 6.8  -0.7   8.2   9.5  16.5  38.0  44.8  14.2  38.2  11.7  -1.6   losing years 2
+  FundingPips 2-Step Flex 100K                                 1.1  -0.6   7.9   1.8   9.0  17.4  24.2   3.3  26.8  -1.7  -1.3   losing years 3
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)         17.2  20.8  25.9  21.7  17.6  32.7  27.8  31.7  53.7  16.4   1.7   losing years 0
+  WSFunded Classic 2-Phase 100K                                5.1  13.9  19.4  11.9  13.9  25.9  15.3  28.9  48.1  13.6  -6.8   losing years 1
+  WSFunded Ultra 2-Phase 100K                                  1.0   1.6  24.2  12.7  15.9  29.0  33.3  14.3  64.5  15.4  -4.5   losing years 1
+  Finotive 1-Phase 100K                                       17.4  18.6  34.8  11.1  17.0  40.2  35.4  27.3  60.1  18.9   0.2   losing years 0
+  Finotive 1-Phase Pro 100K                                   14.5  30.0  32.4  12.9  15.0  42.4  32.6  25.3  58.7  26.9   6.7   losing years 0
+  Finotive 2-Phase 100K                                       10.4  12.8  25.9  14.3  13.7  40.6  29.0  21.5  47.4  12.9  -6.5   losing years 1
+  Finotive 2-Phase Pro 100K                                    7.9  18.6  39.4  11.4  16.2  29.8  33.2   8.6  42.6  18.7  54.5   losing years 0
+  Crypto Fund Trader 1-Phase 100K [flag]                      17.0  15.4  13.7   0.4  10.3  13.1  13.0   5.8  46.3  10.3  -7.5   losing years 1
+  Leveraged ONE 1-Step 100K [flag]                            13.6  30.3  11.1  28.0  20.3  24.1  29.8  53.1  37.1   5.2   4.7   losing years 0
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  FunderPro Classic 100K                                     f0.125 k8 13,331; f0.1 k8 3,234; f0.15 k8 2,352; f0.125 k6 5,739
+  WSFunded Rapid 100K                                        f0.1 k8 10,767; f0.075 k8 3,219; f0.125 k8 4,602; f0.1 k6 2,676
+  Funded Squad 1-Step Lite 100K                              f0.125 k8 12,698; f0.1 k8 9,927; f0.15 k8 9,377; f0.125 k6 2,735
+  Monevis 1-Step 100K                                        f0.1 k8 13,205; f0.075 k8 5,574; f0.125 k8 6,099; f0.1 k6 9,523
+  Atmos Standard 2-Step 100K                                 f0.1 k8 2,017; f0.075 k8 -154; f0.125 k8 1,746; f0.1 k6 -494
+  Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)       f0.125 k8 6,226; f0.1 k8 3,849; f0.15 k8 1,261; f0.125 k6 1,244
+  FXIFY 1-Phase Static 100K                                  f0.1 k8 9,061; f0.075 k8 1,378; f0.125 k8 3,088; f0.1 k6 1,096
+  FXIFY Pro 2-Step 100K                                      f0.125 k8 7,108; f0.1 k8 4,465; f0.15 k8 4,408; f0.125 k6 -744
+  FundingPips 1-Step Flex 100K                               f0.125 k8 4,754; f0.1 k8 3,534; f0.15 k8 595; f0.125 k6 -451
+  FundingPips 2-Step Flex 100K                               f0.125 k8 787; f0.1 k8 -469; f0.15 k8 -2,220; f0.125 k6 -1,839
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)        f0.125 k8 18,524; f0.1 k8 3,818; f0.15 k8 7,375; f0.125 k6 10,502
+  WSFunded Classic 2-Phase 100K                              f0.125 k8 10,275; f0.1 k8 4,470; f0.15 k8 468; f0.125 k6 393
+  WSFunded Ultra 2-Phase 100K                                f0.125 k8 5,100; f0.1 k8 2,107; f0.15 k8 840; f0.125 k6 2,046
+  Finotive 1-Phase 100K                                      f0.125 k8 15,134; f0.1 k8 9,097; f0.15 k8 6,987; f0.125 k6 10,347
+  Finotive 1-Phase Pro 100K                                  f0.125 k8 14,130; f0.1 k8 11,053; f0.15 k8 2,523; f0.125 k6 5,368
+  Finotive 2-Phase 100K                                      f0.125 k8 12,290; f0.1 k8 7,589; f0.15 k8 577; f0.125 k6 5,997
+  Finotive 2-Phase Pro 100K                                  f0.1 k8 9,291; f0.075 k8 -2,886; f0.125 k8 3,447; f0.1 k6 -2,850
+  Crypto Fund Trader 1-Phase 100K [flag]                     f0.15 k6 5,497; f0.125 k6 2,731; f0.2 k6 -1,014; f0.15 k4 -4,756; f0.15 k8 455
+  Leveraged ONE 1-Step 100K [flag]                           f0.125 k8 15,011; f0.1 k8 13,887; f0.15 k8 11,577; f0.125 k6 14,167
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  FunderPro Classic 100K                                     real   27,291  flip median   12,329  real pctile 96%
+  WSFunded Rapid 100K                                        real   35,997  flip median   27,090  real pctile 80%
+  Funded Squad 1-Step Lite 100K                              real   30,726  flip median   21,650  real pctile 80%
+  Monevis 1-Step 100K                                        real   43,550  flip median   33,158  real pctile 81%
+  Atmos Standard 2-Step 100K                                 real   28,293  flip median    8,174  real pctile 100%
+  Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)       real   22,655  flip median    9,700  real pctile 93%
+  FXIFY 1-Phase Static 100K                                  real   34,638  flip median   25,626  real pctile 80%
+  FXIFY Pro 2-Step 100K                                      real   27,868  flip median    9,321  real pctile 98%
+  FundingPips 1-Step Flex 100K                               real   20,997  flip median    8,200  real pctile 95%
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)        real   29,080  flip median   13,584  real pctile 99%
+  WSFunded Ultra 2-Phase 100K                                real   33,830  flip median    9,937  real pctile 99%
+  Finotive 1-Phase 100K                                      real   36,102  flip median   16,383  real pctile 98%
+  Finotive 1-Phase Pro 100K                                  real   39,709  flip median   14,542  real pctile 100%
+  Finotive 2-Phase 100K                                      real   24,017  flip median   11,398  real pctile 90%
+  Finotive 2-Phase Pro 100K                                  real   36,271  flip median   23,788  real pctile 84%
+  Leveraged ONE 1-Step 100K [flag]                           real   16,618  flip median   12,934  real pctile 72%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Monevis 1-Step 100K                                          43,550 cash  5,390 ratio   8.1 fee   385  rules read
+  SIMILAR Finotive 1-Phase Pro 100K                                    39,709 cash  3,656 ratio  10.9 fee   914  rules read
+  SIMILAR Finotive 2-Phase Pro 100K                                    36,271 cash  5,952 ratio   6.1 fee   744  rules read  [current]
+  SIMILAR Finotive 1-Phase 100K                                        36,102 cash  3,250 ratio  11.1 fee   650  rules read
+  SIMILAR WSFunded Rapid 100K                                          35,997 cash  6,708 ratio   5.4 fee   559  rules read
+  SIMILAR FXIFY 1-Phase Static 100K                                    34,638 cash  7,908 ratio   4.4 fee   659  rules read
+  SIMILAR WSFunded Ultra 2-Phase 100K                                  33,830 cash  2,645 ratio  12.8 fee   529  rules read
+  SIMILAR Funded Squad 1-Step Lite 100K                                30,726 cash  7,290 ratio   4.2 fee   729  rules read  [current]
+  SIMILAR Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)          29,080 cash  3,132 ratio   9.3 fee   479  flagged
+  SIMILAR Atmos Standard 2-Step 100K                                   28,293 cash  5,490 ratio   5.2 fee   549  rules read
+  SIMILAR FXIFY Pro 2-Step 100K                                        27,868 cash  5,970 ratio   4.7 fee   599  rules read
+  SIMILAR FunderPro Classic 100K                                       27,291 cash  3,773 ratio   7.2 fee   539  rules read
+  SIMILAR Finotive 2-Phase 100K                                        24,017 cash  4,760 ratio   5.0 fee   595  rules read
+  PASS    Crypto Fund Trader 1-Phase 100K [flag]                       23,269 cash 10,439 ratio   2.2 fee   949  flagged
+  SIMILAR Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)         22,655 cash  4,788 ratio   4.7 fee   479  flagged
+  PASS    WSFunded Classic 2-Phase 100K                                22,062 cash  5,610 ratio   3.9 fee   563  rules read
+  SIMILAR FundingPips 1-Step Flex 100K                                 20,997 cash  1,332 ratio  15.8 fee   666  rules read  [current]
+  SIMILAR Leveraged ONE 1-Step 100K [flag]                             16,618 cash  2,851 ratio   5.8 fee   188  flagged
+  PASS    FundingPips 2-Step Flex 100K                                 13,627 cash  1,110 ratio  12.3 fee   555  rules read
+  FAIL (25): Blueberry 1-Step Classic 100K [flag] C2; Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%) C2; Audacity Ability One 100K [flag: Malaysia unread] C2; Tradeify FX Direct 100K C4; FundedElite 1-Step 100K [flag] C2; CTI 2-Step 100K C2; FundedElite 2-Step 100K [flag] C2,C4; BrightFunded 2-Step Bright 100K C2,C4; FundingPips 2-Step Std 100K C4; FTMO 1-Step 100K C4; FundingPips 2-Step Pro 100K C2,C3,C4; CTI 1-Step 100K C1,C2,C4; Atmos Nova 1-Step 100K (fee assumed $549) C4; FXIFY 1-Phase 100K C2,C4; Goat Premium 2-Step 100K C3,C4; Crypto Fund Trader 2-Phase 100K [flag] C4; Goat 1-Step 100K C4; Goat 2-Step GOAT 100K C3,C4; FXIFY 2-Phase Classic 100K C3,C4; Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%) C4; Blueberry Prime 2-Step 100K [flag] C3,C4; Tradeify FX Classic 100K C2,C3,C4; Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%) C2,C3,C4; Atmos Instant 100K C3,C4; Ment 1-Step Static 100K C1,C2,C3,C4
+
+Counts: SIMILAR 16, PASS 3, FAIL 25 of 44

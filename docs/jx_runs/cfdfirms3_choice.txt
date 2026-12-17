@@ -1,0 +1,44 @@
+FTMO 1-Step 100K|OD|575|0.125|6
+FundingPips 2-Step Std 100K|ORB|585|0.2|6
+FunderPro Classic 100K|OD|575|0.125|8
+Ment 1-Step Static 100K|ODT|600|0.2|2
+WSFunded Rapid 100K|OD|590|0.1|8
+Funded Squad 1-Step Lite 100K|OD|590|0.125|8
+CTI 1-Step 100K|ODT|590|0.15|4
+CTI 2-Step 100K|OD|575|0.075|6
+FXIFY 2-Phase Classic 100K|ORB|615|0.15|3
+Goat 1-Step 100K|ORB|615|0.15|3
+Goat 2-Step GOAT 100K|ORB|615|0.15|3
+Monevis 1-Step 100K|OD|590|0.1|8
+Tradeify FX Classic 100K|ORB|615|0.15|3
+Atmos Standard 2-Step 100K|OD|575|0.1|8
+Atmos Instant 100K|ODF|615|0.2|4
+Atmos Nova 1-Step 100K (fee assumed $549)|OD|575|0.125|6
+Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)|OD|590|0.1|8
+Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)|ORB|615|0.15|3
+Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)|OD|575|0.125|8
+FXIFY 1-Phase 100K|ODT|590|0.15|8
+FXIFY 1-Phase Static 100K|OD|590|0.1|8
+FXIFY Pro 2-Step 100K|OD|575|0.125|8
+FundingPips 1-Step Flex 100K|OD|575|0.125|8
+FundingPips 2-Step Flex 100K|OD|575|0.125|8
+FundingPips 2-Step Pro 100K|ORB|585|0.15|8
+Goat Premium 2-Step 100K|ORB|615|0.15|3
+Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)|OD|575|0.125|8
+Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)|ORB|615|0.15|3
+WSFunded Classic 2-Phase 100K|OD|575|0.125|8
+WSFunded Ultra 2-Phase 100K|OD|575|0.125|8
+BrightFunded 2-Step Bright 100K|OD|575|0.075|6
+Tradeify FX Direct 100K|OD|575|0.15|8
+Finotive 1-Phase 100K|OD|575|0.125|8
+Finotive 1-Phase Pro 100K|OD|575|0.125|8
+Finotive 2-Phase 100K|OD|575|0.125|8
+Finotive 2-Phase Pro 100K|OD|590|0.1|8
+Audacity Ability One 100K [flag: Malaysia unread]|OD|590|0.1|8
+Crypto Fund Trader 2-Phase 100K [flag]|ORB|615|0.15|3
+Crypto Fund Trader 1-Phase 100K [flag]|OD|575|0.15|6
+FundedElite 1-Step 100K [flag]|OD|575|0.075|8
+FundedElite 2-Step 100K [flag]|OD|575|0.075|6
+Blueberry 1-Step Classic 100K [flag]|OD|590|0.1|8
+Blueberry Prime 2-Step 100K [flag]|ORB|615|0.15|3
+Leveraged ONE 1-Step 100K [flag]|OD|575|0.125|8

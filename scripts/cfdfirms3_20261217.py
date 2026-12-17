@@ -250,4 +250,32 @@ def rerun():
 
 
 if __name__ == "__main__":
-    {"run": run, "rerun": rerun}[os.environ.get("VMODE", "run")]()
+    {"run": run, "rerun": rerun, "lev": levctx}[os.environ.get("VMODE", "run")]()
+
+
+def levctx():
+    """Addendum A: SIMILAR/PASS programs at index leverage min(modelled, 10) and min(modelled, 5), saved choice."""
+    setup()
+    choice = {}
+    for line in open(CHOICE_FILE):
+        n, fam, T, f, k = line.strip().split("|")
+        choice[n] = ((fam, int(T)), float(f), int(k))
+    c = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
+    c13 = B.mcache(B.bars("NQ", "2012-11-01", "2016-01-01"))
+    base, _ = judge(choice, c, c13)
+    keep = {n: choice[n] for n in base if base[n]["verdict"] in ("PASS", "SIMILAR")}
+    orig = dict(P)
+    print("\nAddendum A: leverage sensitivity, 2024-26 $/yr / cash / ratio -> verdict")
+    out = {}
+    for cap in (10, 5):
+        for n in keep:
+            r, lev, risk, note = orig[n]
+            P[n] = (r, min(lev, cap), risk, note)
+        print(f"\n-- index leverage capped at 1:{cap}")
+        out[cap], _ = judge(keep, c, c13)
+    P.update(orig)
+    print("\nSUMMARY leverage: program | modelled lev: 24-26 $/yr cash verdict | 1:10 | 1:5")
+    for n in keep:
+        cells = [base[n]] + [out[cap][n] for cap in (10, 5)]
+        print(f"  {n:58s} lev {orig[n][1]:>2d}: " + " | ".join(
+            f"{x['r']['24-26'][0]:>8,.0f} {x['r']['24-26'][1]:>6,.0f} {x['verdict'][:7]:7s}" for x in cells))

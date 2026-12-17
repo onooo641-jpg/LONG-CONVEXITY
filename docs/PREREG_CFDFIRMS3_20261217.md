@@ -50,3 +50,11 @@ pages are read; if they differ from the model, it is re-priced once by an addend
 years 2016-26. All programs share one signal family, so more firms add accounts, not diversification.
 
 **Repeat run.** Programs that PASS are re-run once and must match; failures are recorded once (Jx, 2026-12-15).
+
+## Addendum A (2026-12-17, after the run, before this check): index leverage sensitivity (context, not gating)
+Most SIMILAR firms' index leverage is from PFM/third-party pages (1:20-1:30 modelled); FundingPips turned out to be 1:5
+on its own page, and one third-party page gives WSFunded Rapid 1:10 on indices. With 1% risk and a stop of ~0.1 x the
+day range, the leverage cap binds below about 1:7, so the figures depend on it. Check: every SIMILAR and PASS program
+re-priced with its saved choice at index leverage min(modelled, 10) and min(modelled, 5); report 2024-26 $/yr, cash,
+ratio and whether C1-C4 still hold. Verdicts above are not changed by this context; a program's official leverage, once
+read (render cfd67), decides which column applies.
