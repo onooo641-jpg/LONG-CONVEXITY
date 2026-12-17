@@ -1,6 +1,6 @@
 """PREREG ZCLEAN1315: Z on one LucidFlex 50K, clean NQ 2013-01-01..2016-01-01 (same path as fwdswitch_score.replay).
 
-Mechanical fix: C875._bars() starts at 2015-12-01, so it is widened to start 10 days before the window.
+Mechanical fixes: C875._bars() starts at 2015-12-01 (widened to lo-10d); M._filled() keeps only entries in M.LO..M.HI (widened).
 Env ZW = comma list of windows lo:hi (default all four).
 """
 import os
@@ -15,6 +15,7 @@ from ict import data as D
 
 P877, C850, C875, M = P879.P877, P879.C850, P879.C875, P879.M
 ALL = D.load("1m")
+M.LO, M.HI = "2010-01-01", "2027-01-01"  # mechanical: helper _filled() hard-filters entries to its own LO..HI
 
 
 def z(lo, hi):

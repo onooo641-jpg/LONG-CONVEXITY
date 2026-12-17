@@ -1,0 +1,12 @@
+  2013-01-01..2016-01-01 late=False trades=481 $/yr=-291
+  2013-01-01..2016-01-01 late=True trades=468 $/yr=-372
+Z 2013-01-01..2016-01-01: days with 10:00 NY bar=657  worse of on-time/late $/yr = -372
+  2016-01-01..2021-01-01 late=False trades=981 $/yr=1,325
+  2016-01-01..2021-01-01 late=True trades=952 $/yr=1,769
+Z 2016-01-01..2021-01-01: days with 10:00 NY bar=1296  worse of on-time/late $/yr = 1,325
+  2021-01-01..2024-01-01 late=False trades=624 $/yr=3,525
+  2021-01-01..2024-01-01 late=True trades=596 $/yr=2,981
+Z 2021-01-01..2024-01-01: days with 10:00 NY bar=782  worse of on-time/late $/yr = 2,981
+  2024-01-01..2026-10-29 late=False trades=573 $/yr=5,794
+  2024-01-01..2026-10-29 late=True trades=537 $/yr=7,063
+Z 2024-01-01..2026-10-29: days with 10:00 NY bar=736  worse of on-time/late $/yr = 5,794
