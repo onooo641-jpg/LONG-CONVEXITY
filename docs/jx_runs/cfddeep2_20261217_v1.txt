@@ -1,0 +1,131 @@
+CFDDEEP2: wider config search per CFD program (docs/PREREG_CFDDEEP2_20261217.md). Per account, list fee, $/yr after 80%-type split and FX; chosen on mean(2016-20, 2021-23), both >= 0; 2024-26 read once.
+
+== FTMO 2-Step 100K  (6804 configs, 1090 eligible)
+  chosen OD1000 S20 k6 flat 15:55 risk 1.00%: 9,310 / 19,932 / 1,236, cash 7,722, ROI 16%, 2x -1,266, slip2 -1,497, nbrs -1,492, buys 8.1/yr, pays 0.7/yr -> fail
+  top-20 by 2016-23: median 2024-26 17,255; ODF best 2016-23 -> 2024-26 12,690
+
+== FTMO 1-Step 100K  (6804 configs, 1585 eligible)
+  chosen OD0945 S30 k6 flat 15:55 risk 1.00%: 1,727 / 25,895 / 21,695, cash 7,137, ROI 304%, 2x 20,198, slip2 20,137, nbrs 6,148, buys 9.9/yr, pays 1.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 16,438; ODF best 2016-23 -> 2024-26 8,722
+
+== FundingPips 2-Step Std 100K  (6804 configs, 1370 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 7,705 / 28,534 / 32,198, cash 2,116, ROI 1522%, 2x 17,917, slip2 12,706, nbrs 15,811, buys 6.7/yr, pays 6.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 23,611; ODF best 2016-23 -> 2024-26 14,256
+
+== E8 One 100K  (6804 configs, 232 eligible)
+  chosen ORB30 S45 k6 flat 15:55 risk 1.00%: 382 / 19,979 / -2,522, cash 27,909, ROI -9%, 2x -3,211, slip2 -3,565, nbrs -2,937, buys 26.5/yr, pays 0.7/yr -> fail
+  top-20 by 2016-23: median 2024-26 1,572; ODF best 2016-23 -> 2024-26 740
+
+== E8 Pro 100K  (6804 configs, 2717 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 12,189 / 36,175 / 37,250, cash 2,388, ROI 1560%, 2x 26,904, slip2 35,529, nbrs 20,884, buys 9.9/yr, pays 29.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 28,438; ODF best 2016-23 -> 2024-26 24,747
+
+== BrightFunded 1-Step Daily 100K  (6804 configs, 648 eligible)
+  chosen OD0945 S45 k3 flat 13:30 risk 1.00%: 3,517 / 9,797 / 2,219, cash 10,104, ROI 22%, 2x 151, slip2 -691, nbrs 3,082, buys 14.5/yr, pays 9.9/yr -> fail
+  top-20 by 2016-23: median 2024-26 4,332; ODF best 2016-23 -> 2024-26 -940
+
+== FunderPro Classic 100K  (6804 configs, 1284 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 6,609 / 28,106 / 19,242, cash 4,851, ROI 397%, 2x 15,464, slip2 13,240, nbrs 13,197, buys 7.4/yr, pays 6.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 16,643; ODF best 2016-23 -> 2024-26 13,563
+
+== Ment 1-Step Static 100K  (6804 configs, 268 eligible)
+  chosen OD0935 S30 k6 flat 15:55 risk 1.00%: 8,065 / 11,980 / 26,157, cash 8,775, ROI 298%, 2x 20,784, slip2 21,181, nbrs 17,539, buys 6.7/yr, pays 1.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 9,856; ODF best 2016-23 -> 2024-26 -8,282
+
+== WSFunded Rapid 100K  (6804 configs, 1783 eligible)
+  chosen OD0945 S30 k6 flat 15:55 risk 1.00%: 3,846 / 29,347 / 17,521, cash 7,898, ROI 222%, 2x 17,169, slip2 16,937, nbrs 10,810, buys 11.3/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,359; ODF best 2016-23 -> 2024-26 10,047
+
+== Funded Squad 1-Step Lite 100K  (6804 configs, 1736 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 7,600 / 36,836 / 35,753, cash 5,094, ROI 702%, 2x 20,083, slip2 20,098, nbrs 16,377, buys 9.2/yr, pays 7.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 23,385; ODF best 2016-23 -> 2024-26 20,213
+
+== ThinkCapital Bolt 100K  (6804 configs, 2218 eligible)
+  chosen OD0950 S30 k4 flat 15:55 risk 1.00%: 5,938 / 30,714 / 19,003, cash 11,687, ROI 163%, 2x 15,142, slip2 16,155, nbrs 21,316, buys 15.6/yr, pays 1.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 19,425; ODF best 2016-23 -> 2024-26 3,602
+
+== CTI 1-Step 100K  (6804 configs, 151 eligible)
+  chosen OD1030 S60 k4 flat 15:55 risk 0.75%: 60 / 5,073 / 4,545, cash 5,837, ROI 78%, 2x 3,523, slip2 4,998, nbrs 3,620, buys 8.8/yr, pays 1.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 -31; ODF best 2016-23 -> 2024-26 -2,201
+
+== CTI 2-Step 100K  (6804 configs, 942 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 4,438 / 30,199 / 28,309, cash 3,294, ROI 859%, 2x 17,050, slip2 16,695, nbrs 12,780, buys 5.0/yr, pays 4.2/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,533; ODF best 2016-23 -> 2024-26 11,802
+
+== The5ers High Stakes 100K  (6804 configs, 1256 eligible)
+  chosen ORB30 S45 k6 flat 15:55 risk 1.00%: 3,143 / 18,952 / 2,525, cash 5,115, ROI 49%, 2x 3,837, slip2 3,927, nbrs 1,977, buys 4.2/yr, pays 2.1/yr -> fail
+  top-20 by 2016-23: median 2024-26 10,663; ODF best 2016-23 -> 2024-26 331
+
+== FXIFY 2-Phase Classic 100K  (6804 configs, 570 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 2,671 / 31,477 / 21,356, cash 2,995, ROI 713%, 2x 23,048, slip2 22,658, nbrs 8,743, buys 3.5/yr, pays 1.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,613; ODF best 2016-23 -> 2024-26 13,017
+
+== Goat 1-Step 100K  (6804 configs, 1461 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 8,652 / 22,086 / 21,434, cash 6,780, ROI 316%, 2x 16,403, slip2 16,903, nbrs 8,630, buys 11.3/yr, pays 4.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 16,416; ODF best 2016-23 -> 2024-26 12,424
+
+== Goat 2-Step GOAT 100K  (6804 configs, 1266 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,555 / 28,775 / 28,351, cash 1,920, ROI 1477%, 2x 23,521, slip2 15,630, nbrs 11,835, buys 5.0/yr, pays 5.3/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,527; ODF best 2016-23 -> 2024-26 20,569
+
+== Lark 1-Step Max 100K  (4536 configs, 804 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 0.75%: 8,832 / 24,307 / 28,251, cash 1,198, ROI 2358%, 2x 19,124, slip2 19,751, nbrs 12,905, buys 3.2/yr, pays 6.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 19,122; ODF best 2016-23 -> 2024-26 18,992
+
+== Monevis 1-Step 100K  (6804 configs, 2305 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 8,778 / 29,164 / 29,064, cash 3,850, ROI 755%, 2x 21,050, slip2 19,805, nbrs 17,703, buys 15.6/yr, pays 7.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 25,407; ODF best 2016-23 -> 2024-26 17,101
+
+== PipFarm Classic 100K  (6804 configs, 1157 eligible)
+  chosen OD1000 S20 k6 flat 15:55 risk 1.00%: 8,944 / 17,741 / -427, cash 9,310, ROI -5%, 2x -1,932, slip2 -1,895, nbrs -861, buys 13.4/yr, pays 0.7/yr -> fail
+  top-20 by 2016-23: median 2024-26 17,712; ODF best 2016-23 -> 2024-26 8,941
+
+== Atlas Instant 100K  (6804 configs, 2406 eligible)
+  chosen OD0945 S45 k2 flat 13:30 risk 1.00%: 8,022 / 18,005 / 2,370, cash 13,970, ROI 17%, 2x -4,118, slip2 -3,977, nbrs 5,348, buys 13.4/yr, pays 1.1/yr -> fail
+  top-20 by 2016-23: median 2024-26 3,681; ODF best 2016-23 -> 2024-26 4,483
+
+== AquaFunded Instant Pro 50K  (6804 configs, 2740 eligible)
+  chosen OD0945 S45 k2 flat 13:30 risk 1.00%: 4,528 / 12,325 / 273, cash 6,405, ROI 4%, 2x -1,767, slip2 -1,811, nbrs 3,268, buys 11.0/yr, pays 0.7/yr -> fail
+  top-20 by 2016-23: median 2024-26 3,724; ODF best 2016-23 -> 2024-26 -589
+
+== TFW Rapid PRO 100K  (4536 configs, 2230 eligible)
+  chosen OD0935 S20 k4 flat 15:55 risk 0.75%: 13,213 / 20,795 / 23,253, cash 5,064, ROI 459%, 2x 13,768, slip2 14,887, nbrs 15,314, buys 9.9/yr, pays 7.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 19,296; ODF best 2016-23 -> 2024-26 8,906
+
+== One shared config for every PASS program (chosen on the summed 2016-23 mean, all >= 0)
+  FTMO 1-Step 100K                 OD0935 S30 k4 flat 13:30 risk 0.75%: 3,944 / 3,246 / 13,273, cash 2,196, 2x 10,191, slip2 10,332, nbrs 9,928 -> PASS
+  FundingPips 2-Step Std 100K      OD0935 S30 k4 flat 13:30 risk 0.75%: 5,252 / 14,427 / 27,258, cash 1,058, 2x 20,886, slip2 21,102, nbrs 16,890 -> PASS
+  E8 Pro 100K                      OD0935 S30 k4 flat 13:30 risk 0.75%: 7,909 / 16,306 / 26,844, cash 2,272, 2x 19,694, slip2 20,489, nbrs 19,173 -> PASS
+  FunderPro Classic 100K           OD0935 S30 k4 flat 13:30 risk 0.75%: 4,898 / 10,288 / 26,972, cash 1,078, 2x 17,126, slip2 17,304, nbrs 15,471 -> PASS
+  Ment 1-Step Static 100K          OD0935 S30 k4 flat 13:30 risk 0.75%: 2,810 / 4,522 / 23,363, cash 3,900, 2x 18,958, slip2 19,180, nbrs 12,843 -> PASS
+  WSFunded Rapid 100K              OD0935 S30 k4 flat 13:30 risk 0.75%: 4,563 / 10,278 / 21,694, cash 2,236, 2x 16,309, slip2 15,870, nbrs 15,592 -> PASS
+  Funded Squad 1-Step Lite 100K    OD0935 S30 k4 flat 13:30 risk 0.75%: 7,926 / 9,843 / 28,371, cash 2,187, 2x 20,056, slip2 20,311, nbrs 19,797 -> PASS
+  ThinkCapital Bolt 100K           OD0935 S30 k4 flat 13:30 risk 0.75%: 6,998 / 18,303 / 23,855, cash 5,394, 2x 18,014, slip2 20,695, nbrs 14,979 -> PASS
+  CTI 1-Step 100K                  OD0935 S30 k4 flat 13:30 risk 0.75%: 335 / 290 / 7,322, cash 5,388, 2x 2,080, slip2 2,164, nbrs 1,283 -> PASS
+  CTI 2-Step 100K                  OD0935 S30 k4 flat 13:30 risk 0.75%: 5,896 / 13,088 / 26,331, cash 1,098, 2x 21,119, slip2 21,342, nbrs 14,874 -> PASS
+  FXIFY 2-Phase Classic 100K       OD0935 S30 k4 flat 13:30 risk 0.75%: 5,981 / 12,493 / 23,527, cash 1,198, 2x 18,863, slip2 19,051, nbrs 14,791 -> PASS
+  Goat 1-Step 100K                 OD0935 S30 k4 flat 13:30 risk 0.75%: 5,456 / 7,927 / 25,982, cash 2,712, 2x 18,446, slip2 18,436, nbrs 15,614 -> PASS
+  Goat 2-Step GOAT 100K            OD0935 S30 k4 flat 13:30 risk 0.75%: 4,119 / 10,041 / 27,431, cash 960, 2x 20,988, slip2 21,205, nbrs 16,217 -> PASS
+  Lark 1-Step Max 100K             OD0935 S30 k4 flat 13:30 risk 0.75%: 8,052 / 12,173 / 25,487, cash 1,198, 2x 22,830, slip2 23,061, nbrs 15,806 -> PASS
+  Monevis 1-Step 100K              OD0935 S30 k4 flat 13:30 risk 0.75%: 7,426 / 9,520 / 22,049, cash 1,925, 2x 17,980, slip2 18,962, nbrs 17,730 -> PASS
+  TFW Rapid PRO 100K               OD0935 S30 k4 flat 13:30 risk 0.75%: 10,232 / 21,501 / 30,373, cash 6,197, 2x 25,642, slip2 25,977, nbrs 16,268 -> PASS
+  sum 2024-26: $380,131/yr
+
+== Combinations (per-firm configs): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: CTI 1-Step 100K, Lark 1-Step Max 100K -> 8,892 / 29,380 / 32,797 $/yr; 2024-26 cash 4,038, ROI 812%
+  budget $10,000: WSFunded Rapid 100K, Lark 1-Step Max 100K, Monevis 1-Step 100K, TFW Rapid PRO 100K -> 34,669 / 103,613 / 98,090 $/yr; 2024-26 cash 10,661, ROI 920%
+  budget $15,000: E8 Pro 100K, FunderPro Classic 100K, CTI 2-Step 100K, Lark 1-Step Max 100K, Monevis 1-Step 100K, TFW Rapid PRO 100K -> 54,058 / 168,746 / 165,370 $/yr; 2024-26 cash 13,961, ROI 1185%
+  budget $20,000: FundingPips 2-Step Std 100K, E8 Pro 100K, FunderPro Classic 100K, Funded Squad 1-Step Lite 100K, Monevis 1-Step 100K, TFW Rapid PRO 100K -> 56,093 / 179,610 / 176,760 $/yr; 2024-26 cash 17,143, ROI 1031%
+  budget $30,000: FundingPips 2-Step Std 100K, E8 Pro 100K, FunderPro Classic 100K, Funded Squad 1-Step Lite 100K, ThinkCapital Bolt 100K, Monevis 1-Step 100K -> 48,819 / 189,529 / 172,511 $/yr; 2024-26 cash 23,335, ROI 739%
+
+== Combinations (shared config): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: FundingPips 2-Step Std 100K, E8 Pro 100K, Goat 2-Step GOAT 100K, Lark 1-Step Max 100K -> 25,331 / 52,947 / 107,020 $/yr; 2024-26 cash 5,488, ROI 1950%
+  budget $10,000: FundingPips 2-Step Std 100K, E8 Pro 100K, Funded Squad 1-Step Lite 100K, CTI 2-Step 100K, FXIFY 2-Phase Classic 100K, Lark 1-Step Max 100K -> 41,017 / 78,331 / 157,818 $/yr; 2024-26 cash 8,412, ROI 1876%
+  budget $15,000: FundingPips 2-Step Std 100K, E8 Pro 100K, CTI 2-Step 100K, FXIFY 2-Phase Classic 100K, Lark 1-Step Max 100K, TFW Rapid PRO 100K -> 43,322 / 89,988 / 159,820 $/yr; 2024-26 cash 10,721, ROI 1491%
+  budget $20,000: FundingPips 2-Step Std 100K, E8 Pro 100K, ThinkCapital Bolt 100K, CTI 2-Step 100K, Lark 1-Step Max 100K, TFW Rapid PRO 100K -> 44,338 / 95,797 / 160,148 $/yr; 2024-26 cash 14,617, ROI 1096%
+  budget $30,000: FundingPips 2-Step Std 100K, E8 Pro 100K, ThinkCapital Bolt 100K, CTI 2-Step 100K, Lark 1-Step Max 100K, TFW Rapid PRO 100K -> 44,338 / 95,797 / 160,148 $/yr; 2024-26 cash 14,617, ROI 1096%
+
+
+real	6m30.863s
+user	21m59.180s
+sys	0m4.625s

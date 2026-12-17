@@ -1,2 +1,1 @@
-# CFDDEEP2: official pages for the top CFD passes (cfd49) and more firms/directories (cfd50)
-firm:cfd49 firm:cfd50 wait:dom
+firm:cfd51 wait:dom pause:3
