@@ -234,3 +234,12 @@ Goat HERO on official rules: chosen OD0945 S45 k2 13:30 risk 0.75% -> 6,401 / 15
 (was 31,486 on the PFM row). The 1% floating-loss cap and 15% consistency remove almost all of it. Consequence: every
 instant priced from the PFM table alone (WSFunded Instant Pro, FundingPips Zero, Leveraged Instant) is treated as
 unpriced until its official rules are read; none appears in the recommendation.
+
+## Rule facts read after the runs (render `cfd59`, FundingPips help, official)
+- Own EA: "If the EA is your own, developed by you, full automation is permitted with proof of ownership" (source code etc.).
+- VPN/VPS: "Make sure your VPN/VPS is disabled to access your trading account"; IP region must stay consistent -> run the
+  bot on a home PC in Malaysia, not a VPS.
+- Payout cycles: Weekly 60%, Bi-Weekly 80%, On Demand 100% (on demand needs profitable days + consistency score). The
+  model uses bi-weekly 80% with no consistency, which matches.
+- 1 Step Flex, 2 Step Flex, 2 Step Pro and Zero get no 4th-reward fee refund (the model never assumed one).
+- Not confirmed on an official page: 1 Step Flex's 12% target / 3% daily / 12% max loss (PFM table only).
