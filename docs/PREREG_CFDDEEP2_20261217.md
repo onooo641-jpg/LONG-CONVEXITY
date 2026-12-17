@@ -131,3 +131,38 @@ pages; official help pages where they rendered):
     +20% of the fee**, flagged); 2% max risk per idea (our ≤1% fits). 1-Step Prime 100K $549 (10%, 3% daily, 6%
     static), 2-Step Prime 100K $519 (8%/5%, 5%, 10%), 2-Step Lite 100K $399 (8%/4%, 3%, 8%); bi-weekly, 3 profitable days.
 Combinations are formed among these 9 only (the earlier 13 are not re-run).
+
+## Results, Addendum B (2026-12-17)
+Output `docs/jx_runs/cfddeep3_20261217.txt`; command `uv run python -m scripts.cfddeep3_20261217`.
+
+| Program (100K) | Chosen config | 2016-20 | 2021-23 | 2024-26 | Cash | ROI | Fade control 2024-26 | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| Atmos Instant ($649) | OD 09:35 S30 k4 flat 13:30, 1% | 9,978 | 31,011 | 36,307 | 9,086 | 400% | -5,262 | PASS |
+| Hola Prime 2-Step Prime (fee +20% assumed) | OD 09:50 S20 k6, 1% | 7,409 | 27,867 | 35,858 | 4,982 | 720% | 25,690 | PASS |
+| Hola Prime 2-Step Lite (fee +20% assumed) | OD 09:50 S20 k6, 1% | 6,844 | 29,025 | 32,762 | 2,873 | 1140% | 11,572 | PASS |
+| Tradeify FX Classic ($915) | OD 09:50 S20 k6, 1% | 4,106 | 20,764 | 24,173 | 4,720 | 512% | 10,192 | PASS |
+| Hola Prime 1-Step Prime (fee +20% assumed) | OD 09:50 S20 k6, 1% | 8,758 | 22,306 | 23,964 | 6,623 | 362% | 9,002 | PASS |
+| Atmos Standard 2-Step ($549) | OD 09:50 S20 k6, 1% | 5,432 | 23,744 | 20,688 | 1,647 | 1256% | 12,157 | PASS |
+| Atmos Nova (fee assumed $549) | OD 09:50 S20 k6 flat 12:00, 0.75% | 911 | 9,759 | 11,112 | 4,392 | 253% | 5,908 | PASS |
+| Tradeify FX 2-Step Lite ($332) | OD 10:30 S60 k2, 1% | 764 | 5,692 | 2,631 | 2,324 | 113% | | fail (< $3K) |
+| Tradeify FX 1-Step Daily ($429) | ORB30 S45 k6, 1% | 2,085 | 10,021 | -1,081 | 12,128 | | | fail |
+
+The 4% static floor kills Tradeify's cheap plans. Atmos Instant is the only firm so far where the fade control loses
+(trailing floor + 20% consistency punish a random signal), so there the signal itself matters. Shared config among
+these (ORB30 S45 k6): 5 of 7 pass, $39,494/yr; the per-firm configs are much better. Combinations (per-firm
+configs): $15K budget -> Atmos Instant + Hola 2-Step Prime $72,166/yr 2024-26 (cash $8,227); $30K -> 5 firms
+$149,580/yr (cash $18,142). Flags: Hola add-on price and Atmos Nova fee are assumptions; Tradeify FX is 3 months old
+and forces a move to Live after 5 payouts; news windows (±2-5 min) are not modelled.
+
+## Combinations over all 20 PASS programs (run 2 + Addendum B; same pre-registered method; re-run identical)
+`uv run python -m scripts.cfddeep2_union_20261217` -> `docs/jx_runs/cfddeep2_union_20261217.txt`.
+
+| Cash budget | Firms (one 100K account each) | 2016-20 | 2021-23 | 2024-26 | Cash used | ROI |
+|---|---|---|---|---|---|---|
+| $5K | FundingPips | 7,705 | 28,534 | 32,198 | 2,116 | 1522% |
+| $10K | WSFunded, CTI 1-Step, Goat 2-Step, TFW | 22,674 | 83,990 | 73,670 | 9,555 | 771% |
+| $15K | FundingPips, FunderPro, WSFunded, Monevis, TFW, Hola 2-Step Prime* | 47,560 | 163,813 | 157,136 | 14,535 | 1081% |
+| $20K | FundingPips, Funded Squad, Monevis, TFW, Hola 2-Step Prime*, Hola 2-Step Lite* | 51,548 | 172,220 | 188,889 | 18,502 | 1021% |
+| $30K | FundingPips, Funded Squad, Monevis, Atmos Instant, Hola 2-Step Prime*, Hola 2-Step Lite* | 48,313 | 182,437 | 201,944 | 20,247 | 997% |
+
+*Hola Prime EA add-on price assumed (+20%).

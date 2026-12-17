@@ -1,0 +1,73 @@
+CFDDEEP2 Addendum B: 9 new programs, same search (lines below are the CFDDEEP2 program's own output).
+  Tradeify FX 2-Step Lite 100K: leverage 30, risk cap None, official: no daily limit, 4% static, 50% best day in evals; daily payouts, 3% buffer, max 3%/payout, +1% new profit
+  Tradeify FX 1-Step Daily 100K: leverage 30, risk cap None, official: no daily, 4% static; 4% buffer, max 3%/payout
+  Tradeify FX Classic 100K: leverage 30, risk cap None, official: 3% daily, 10% static; targets 5%/10% as listed by PropFirmMatch; biweekly modelled
+  Atmos Standard 2-Step 100K: leverage 8, risk cap None, PFM table; leverage 1:10 indices, 85% margin cap -> 8x; 3 days of 0.5% approximated by 3 days
+  Atmos Instant 100K: leverage 8, risk cap None, PFM: 3% daily, 5% trailing equity locking at start, 20% consistency, bi-weekly
+  Atmos Nova 1-Step 100K (fee assumed $549): leverage 8, risk cap 0.01, PFM lists $5 (promo; real fee unknown, priced at Standard list); 1% per-symbol daily risk cap; payout locks floor
+  Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%): leverage 20, risk cap None, EA add-on price unknown (assumed +20%); 2% max risk per idea
+  Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%): leverage 20, risk cap None, as above
+  Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%): leverage 20, risk cap None, as above
+
+CFDDEEP2: wider config search per CFD program (docs/PREREG_CFDDEEP2_20261217.md). Per account, list fee, $/yr after 80%-type split and FX; chosen on mean(2016-20, 2021-23), both >= 0; 2024-26 read once.
+
+== Tradeify FX 2-Step Lite 100K  (6804 configs, 220 eligible)
+  chosen OD1030 S60 k2 flat 15:55 risk 1.00%: 764 / 5,692 / 2,631, cash 2,324, ROI 113%, 2x 2,168, slip2 1,305, nbrs 4,263, buys 5.7/yr, pays 3.2/yr -> fail
+  top-20 by 2016-23: median 2024-26 1,196; ODF best 2016-23 -> 2024-26 -1,318
+
+== Tradeify FX 1-Step Daily 100K  (6804 configs, 734 eligible)
+  chosen ORB30 S45 k6 flat 15:55 risk 1.00%: 2,085 / 10,021 / -1,081, cash 12,128, ROI -9%, 2x -1,371, slip2 -1,113, nbrs 803, buys 13.4/yr, pays 2.5/yr -> fail
+  top-20 by 2016-23: median 2024-26 4,048; ODF best 2016-23 -> 2024-26 3,623
+
+== Tradeify FX Classic 100K  (6804 configs, 743 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 4,106 / 20,764 / 24,173, cash 4,720, ROI 512%, 2x 9,984, slip2 12,196, nbrs 9,691, buys 6.4/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 15,759; ODF best 2016-23 -> 2024-26 10,192
+
+== Atmos Standard 2-Step 100K  (6804 configs, 1042 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,432 / 23,744 / 20,688, cash 1,647, ROI 1256%, 2x 11,739, slip2 12,274, nbrs 9,982, buys 2.8/yr, pays 5.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 11,044; ODF best 2016-23 -> 2024-26 12,157
+
+== Atmos Instant 100K  (6804 configs, 3043 eligible)
+  chosen OD0935 S30 k4 flat 13:30 risk 1.00%: 9,978 / 31,011 / 36,307, cash 9,086, ROI 400%, 2x 22,044, slip2 24,176, nbrs 13,953, buys 13.1/yr, pays 2.5/yr -> PASS
+  top-20 by 2016-23: median 2024-26 13,640; ODF best 2016-23 -> 2024-26 -5,262
+
+== Atmos Nova 1-Step 100K (fee assumed $549)  (4536 configs, 171 eligible)
+  chosen OD0950 S20 k6 flat 12:00 risk 0.75%: 911 / 9,759 / 11,112, cash 4,392, ROI 253%, 2x 3,390, slip2 3,052, nbrs 3,875, buys 10.3/yr, pays 2.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 3,475; ODF best 2016-23 -> 2024-26 5,908
+
+== Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)  (6804 configs, 1501 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 8,758 / 22,306 / 23,964, cash 6,623, ROI 362%, 2x 17,107, slip2 13,719, nbrs 12,719, buys 14.5/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,047; ODF best 2016-23 -> 2024-26 9,002
+
+== Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)  (6804 configs, 1271 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 7,409 / 27,867 / 35,858, cash 4,982, ROI 720%, 2x 24,483, slip2 16,902, nbrs 15,109, buys 6.4/yr, pays 6.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 24,000; ODF best 2016-23 -> 2024-26 25,690
+
+== Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)  (6804 configs, 1458 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 6,844 / 29,025 / 32,762, cash 2,873, ROI 1140%, 2x 19,691, slip2 23,347, nbrs 10,254, buys 8.5/yr, pays 6.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 14,241; ODF best 2016-23 -> 2024-26 11,572
+
+== One shared config for every PASS program (chosen on the summed 2016-23 mean, all >= 0)
+  Tradeify FX Classic 100K         ORB30 S45 k6 flat 15:55 risk 1.00%: 1,956 / 15,579 / 5,921, cash 6,405, 2x 4,568, slip2 4,704, nbrs 3,604 -> PASS
+  Atmos Standard 2-Step 100K       ORB30 S45 k6 flat 15:55 risk 1.00%: 5,160 / 20,316 / 5,334, cash 7,137, 2x 5,079, slip2 6,760, nbrs 4,040 -> PASS
+  Atmos Instant 100K               ORB30 S45 k6 flat 15:55 risk 1.00%: 937 / 12,917 / 3,716, cash 27,907, 2x -9,322, slip2 -669, nbrs 2,939 -> fail
+  Atmos Nova 1-Step 100K (fee assumed $549) ORB30 S45 k6 flat 15:55 risk 0.75%: 1,097 / 5,476 / -347, cash 5,985, 2x 51, slip2 174, nbrs 33 -> fail
+  Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%) ORB30 S45 k6 flat 15:55 risk 1.00%: 4,491 / 20,774 / 8,226, cash 7,906, 2x 6,829, slip2 6,853, nbrs 5,246 -> PASS
+  Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%) ORB30 S45 k6 flat 15:55 risk 1.00%: 5,102 / 26,131 / 7,025, cash 4,982, 2x 6,307, slip2 6,468, nbrs 3,887 -> PASS
+  Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) ORB30 S45 k6 flat 15:55 risk 1.00%: 5,215 / 22,300 / 9,619, cash 5,746, 2x 7,624, slip2 8,387, nbrs 4,601 -> PASS
+  sum 2024-26: $39,494/yr
+
+== Combinations (per-firm configs): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: Atmos Standard 2-Step 100K -> 5,432 / 23,744 / 20,688 $/yr; 2024-26 cash 1,647, ROI 1256%
+  budget $10,000: Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 6,844 / 29,025 / 32,762 $/yr; 2024-26 cash 2,873, ROI 1140%
+  budget $15,000: Atmos Instant 100K, Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%) -> 17,387 / 58,878 / 72,166 $/yr; 2024-26 cash 8,227, ROI 877%
+  budget $20,000: Atmos Instant 100K, Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 24,231 / 87,903 / 104,928 $/yr; 2024-26 cash 10,894, ROI 963%
+  budget $30,000: Atmos Standard 2-Step 100K, Atmos Instant 100K, Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 38,421 / 133,953 / 149,580 $/yr; 2024-26 cash 18,142, ROI 824%
+
+== Combinations (shared config): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 10,317 / 48,431 / 16,644 $/yr; 2024-26 cash 7,567, ROI 220%
+  budget $10,000: Atmos Standard 2-Step 100K, Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 15,477 / 68,747 / 21,978 $/yr; 2024-26 cash 13,906, ROI 158%
+  budget $15,000: Atmos Standard 2-Step 100K, Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 19,968 / 89,521 / 30,204 $/yr; 2024-26 cash 20,779, ROI 145%
+  budget $20,000: Tradeify FX Classic 100K, Atmos Standard 2-Step 100K, Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 21,924 / 105,100 / 36,125 $/yr; 2024-26 cash 26,377, ROI 137%
+  budget $30,000: Tradeify FX Classic 100K, Atmos Standard 2-Step 100K, Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%), Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%) -> 21,924 / 105,100 / 36,125 $/yr; 2024-26 cash 26,377, ROI 137%
+
