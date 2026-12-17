@@ -1,16 +1,9 @@
-cfd71 https://fxify.com/faqs/all-faqs/what-are-the-rules-for-the-funded-account/: 200, text 3651
-cfd71 https://fxify.com/faqs/all-faqs/what-are-the-rules-for-the-assessment-account/: 200, text 6059
-cfd71 https://fxify.com/faqs/all-faqs/is-copy-trading-allowed/: 200, text 5199
-cfd71 https://fxify.com/faqs/all-faqs/can-i-register-multiple-profiles-with-fxify/: 200, text 3777
-cfd71 https://fxify.com/faqs/all-faqs/two-phase-pro/2-phase-pro-how-do-the-trading-work-is-there-a-minimum-target/: 200, text 4330
-cfd71 https://fxify.com/faqs/all-faqs/two-phase-pro/2-phase-pro-what-is-the-max-profit-i-can-make-in-a-day/: 200, text 3420
-cfd71 https://fxify.com/faqs/all-faqs/two-phase-pro/2-phase-pro-what-is-the-max-profit-on-my-account/: 200, text 3874
-cfd71 https://fxify.com/faqs/all-faqs/two-phase-pro/2-phase-pro-whats-the-max-allocation-on-2-phase-pro/: 200, text 3572
-cfd71 https://fxify.com/faqs/all-faqs/two-phase-pro/2-phase-pro-whats-the-min-days-in-order-to-request-a-payout/: 200, text 3600
-cfd71 https://support.funderpro.com/en/articles/378023-are-news-holding-and-news-trading-allowed: 200, text 2215
-cfd71 https://support.funderpro.com/en/articles/378005-are-vpn-and-vps-allowed: 200, text 1791
-cfd71 https://support.funderpro.com/en/articles/422676-leverage-on-funderpro-challenges: 200, text 2582
-cfd71 https://support.funderpro.com/en/articles/378021-can-i-use-eas-or-bots-while-participating-in-the-funded-account-challenge: 200, text 1527
-cfd71 https://support.funderpro.com/en/articles/378022-is-copy-trading-allowed: 200, text 1461
-cfd71 https://support.funderpro.com/en/articles/378003-is-hft-allowed-during-challenges: 200, text 1314
-wrote prop7_render_cfd71.json.gz: 15 pages
+cfd72 https://support.funderpro.com/en/articles/412020-what-add-ons-can-i-choose-with-my-challenge: 200, text 3042
+cfd72 https://support.funderpro.com/en/articles/418449-leverage-with-the-swing-account-add-on-margin-reductions: 200, text 1876
+cfd72 https://support.funderpro.com/en/articles/376945-sign-up-age-limits-and-country-restrictions: 200, text 1618
+cfd72 https://support.funderpro.com/en/articles/421458-is-there-a-margin-rule-on-funded-accounts: 200, text 3033
+cfd72 https://funderpro.com/economic-calendar/: 200, text 11760
+cfd72 https://funderpro.com/challenge/: 404, text 689
+cfd72 https://funderpro.com/trading-rules/: 200, text 4626
+cfd72 https://holaprime.com/: 429, text 133
+wrote prop7_render_cfd72.json.gz: 8 pages
