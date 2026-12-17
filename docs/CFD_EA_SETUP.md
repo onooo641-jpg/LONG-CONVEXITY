@@ -65,6 +65,23 @@ folder, and the rule is: **the CFD side goes first, and nothing is ever held opp
 ### Old single setting (reference only)
 09:50 OD (09:35 for TFW), K 6 (4 TFW), F 0.125, M 1 (1.5 Goat, 09:45), risk 1% (0.75% TFW): $140,709/yr in 2024-26.
 
+## Fast checks on the firm's own prices (an afternoon instead of weeks)
+Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker with US100:
+1. **Export the price history (5-10 minutes).** Copy `mt5/ExportM1.mq5` into `MQL5\Scripts`, compile it in MetaEditor
+   (F7), open a US100 chart, drag the script onto it, press OK. It writes
+   `%APPDATA%\MetaQuotes\Terminal\Common\Files\<SYMBOL>_m1.csv` (every 1-minute bar plus the broker's spread). Zip it and
+   send it. I convert it (`scripts/mt5_m1_to_parquet.py`) and run the whole book on it (`VMODE=steady`,
+   `docs/PREREG_CFDVERIFY_20261217.md` Addendum C): the answer to "does it hold on CFD prices" within the hour.
+2. **Strategy Tester (about 1 hour).** View > Strategy Tester. Expert: OpeningDriveScaled; symbol US100; period M1;
+   dates 2024.01.01 to today; model "Every tick based on real ticks" (or "1 minute OHLC" if the broker has no ticks);
+   deposit 100000; inputs as in the table above, plus `InpServerGmtOffsetMin` = 120 (the server's winter offset; GMT+2/+3
+   servers) and `InpLinkOn` = false. One run per account setting (3 settings: OD 935 K8, OD 950 K8, ORB 1015 K3/K4).
+   Send the report (right-click > Report > HTML) and the journal from
+   `MQL5\Tester\Agent-*\MQL5\Files\opening_drive_journal.csv`. This checks the bot itself on the broker's prices and
+   fills, not only the rule.
+3. Then the forward demo below can be shorter: 1 week signals only, then 1-2 weeks trading (with the link and Z's bridge
+   in dry-run), mainly to check timing, restarts and the link on a live clock.
+
 ## Before any purchase (in order)
 1. Demo: any MT5 demo with US100 (or the FundingPips free trial). Run with `InpTradeEnabled=false` for 1 week (signals
    only), then `true` for 2-4 weeks. Run the journal checker each week: every row must follow the rule, and direction
