@@ -1,10 +1,14 @@
-cfd59 https://help.fundingpips.com/hc/en-us/articles/48368490585105-Compare-Account-Types: 403, text 268
-cfd59 https://help.fundingpips.com/hc/en-us/articles/34447233911953: 403, text 268
-cfd59 https://help.fundingpips.com/hc/en-us/articles/34447107645841: 200, text 11233
-cfd59 https://help.fundingpips.com/hc/en-us/articles/52074915619217: 200, text 10090
-cfd59 https://help.fundingpips.com/hc/en-us/articles/34504564970385-Your-Rewards-Your-Way: 200, text 20013
-cfd59 https://help.fundingpips.com/hc/en-us/articles/47328410434065-Responsible-Trading-Policy: 200, text 7989
-cfd59 https://help.fundingpips.com/hc/en-us/articles/34505029138449-Trading-Conduct-and-Security-Standards: 200, text 18245
-cfd59 https://help.fundingpips.com/hc/en-us/search?query=1+Step+Flex: 200, text 5495
-cfd59 https://help.fundingpips.com/hc/en-us/search?query=Zero: 200, text 5522
-wrote prop7_render_cfd59.json.gz: 9 pages
+cfd60 https://help.fundingpips.com/hc/en-us/articles/34501697434385-1-Step-Flex: 200, text 6784
+cfd60 https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding: 200, text 11066
+cfd60 https://help.fundingpips.com/hc/en-us/articles/34447233911953-Level-Up-Your-Trading: 200, text 8601
+cfd60 https://help.fundingpips.com/hc/en-us/articles/48368490585105-Compare-Account-Models: 200, text 6240
+cfd60 https://help.fundingpips.com/hc/en-us/articles/51307058233361-FundingPips-Legacy-Rules: 200, text 7916
+cfd60 https://help.fundingpips.com/hc/en-us/articles/34505029138449-Trading-Conduct-and-Security-Standards: 200, text 8953
+cfd60 https://help.goatfundedtrader.com/2-step-premium.html: 200, text 3460
+cfd60 https://help.goatfundedtrader.com/trading-rules.html: 200, text 16753
+cfd60 https://help.goatfundedtrader.com/en/articles/18469543-how-does-the-80-margin-rule-work: 200, text 6181
+cfd60 https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices: 200, text 5716
+cfd60 https://help.goatfundedtrader.com/rewards.html: 200, text 14418
+cfd60 https://fundedsquad.com/1-step: 200, text 12922
+cfd60 https://finotivefunding.com/faq: 200, text 3315
+wrote prop7_render_cfd60.json.gz: 13 pages
