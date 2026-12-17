@@ -1,4 +1,4 @@
-mt5 compile run 50012414435 2026-12-17T08:41:16.3255258+00:00
+mt5 compile run 50041471009 2026-12-17T11:24:23.0706945+00:00
 download size 23784536
 metaeditor present: True
 no MQL5 folder in the install dir; starting terminal once in portable mode
@@ -49,5 +49,5 @@ MQL5 folder: C:\Program Files\MetaTrader 5\MQL5
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 1026 ms elapsed, cpu='X64 Regular'
-RESULT OpeningDriveScaled.mq5: COMPILED (48470 bytes)
+  Result: 0 errors, 0 warnings, 1357 ms elapsed, cpu='X64 Regular'
+RESULT OpeningDriveScaled.mq5: COMPILED (66018 bytes)
