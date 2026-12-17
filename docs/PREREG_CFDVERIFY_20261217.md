@@ -1,0 +1,55 @@
+# PREREG CFDVERIFY (2026-12-17): verify the CFD numbers before trading
+
+**Question (Jx: "how can we verify CFD numbers, random, make it nearly ready to trade").** Do the CFDDEEP4 rules-read
+books hold up under (V1) an independent replay, (V2) random-direction trades, (V3) years never used for selection,
+(V4) real US100 CFD prices instead of NQ futures, (V5) the firms' own rule pages? And (V6) build the MT5 bot.
+
+**Book under test** (CFDDEEP4 Part L, 3d; configs as chosen there, risk per trade % of 100K):
+- $15K book: FundingPips 1-Step Flex x3 (OD0950 S20 k6, 1%), Funded Squad 1-Step Lite (OD0950 S20 k6, 1%),
+  TFW Rapid PRO (OD0935 S20 k4, 0.75%), Goat Premium 2-Step (OD0945 S30 k6, 1%).
+- $20K book: same, Finotive 2-Phase Pro (OD0950 S20 k6, 1%) instead of Goat Premium.
+Rule ODhhmm Sxx kK: at the close of the bar stamped hh:mm New York time, go in the direction of (that close - open of the
+09:30 bar); stop S NQ points, target K x S, else flat at the close of the 15:55 bar. One trade a day. Risk $ = risk% x
+100K over S points; notional capped at leverage x 100K; cost 1.5 points round trip; FX 1.5% off yearly profit.
+
+**Decision times:** direction and entry at the close of the hh:mm bar (known then); stop/target fixed at entry; exit at
+first touch (stop first if both in one bar); account state (breach, pass, payout) updated only from trades already closed;
+payout reviews on fixed calendar dates. No selection or merging by later outcomes. Program configs were chosen on
+2016-23 in CFDDEEP2/4 and are frozen here.
+
+## V1 Independent replay (`scripts/cfdverify_replay_20261217.py`)
+New code that does not import any cfddeep/cfdnew module: reads NQ 1m bars through `ict.data`, builds each day's trade
+from the rule above, and runs each firm's account day by day from that firm's written rules (FundingPips 1-Step Flex,
+Funded Squad 1-Step Lite, Goat Premium 2-Step, Finotive 2-Phase Pro; TFW already has an independent match in the
+firm-simulator self-test). **Pass:** each program's $/yr in 2016-20, 2021-23 and 2024-26 within max(2%, $300) of the
+CFDDEEP4 figure, and buys/payouts per year within 0.5. A mismatch is investigated and reported; the CFDDEEP figures are not
+adopted until it is resolved.
+
+## V2 Random direction (coin flip)
+Same days, entry times, stops and targets, direction drawn at random (200 runs, seed 1), exits re-simulated, each program
+through its firm model, book summed. Report, per window: median book $/yr, share of runs > 0, and the real book's
+percentile. **Reading (fixed now):** coin-flip median > 0 means the firms' structure pays by itself (expected);
+real percentile >= 90 means the signal adds on top. Neither result kills the plan; a real book below the coin-flip
+median in 2024-26 is reported as "signal hurts" and the plan's figure is then quoted at the coin-flip median.
+
+## V3 Years never used (2010-06 .. 2015-12)
+The frozen book on NQ 2010-06-07 .. 2015-12-31 (never used for any choice). **KILL** if the book's $/yr < 0 there.
+Reported with each program's figure.
+
+## V4 Real US100 CFD prices (Dukascopy USATECHIDXUSD 1m, via GitHub Actions; raw data not committed)
+Same frozen book on Dukascopy US100 BID 1m bars 2016-01 .. 2026-10 (New York time). Cost 1.5 points; also run with cost =
+median measured ASK-BID spread at 09:30-10:00 + 0.5 point if that is larger. Report trade-level agreement with the NQ
+book (same direction share, same exit type share). **KILL** if 2024-26 book $/yr < 50% of the NQ figure or 2016-20 < 0.
+
+## V5 Rules from the firms' own pages
+FundingPips 1-Step Flex (target, daily, max loss, payout cycle), Funded Squad Lite, Goat 2-Step Premium, Finotive 2-Phase
+Pro, TFW Rapid PRO: render their official pages. Any rule that differs from the model gets an addendum and a re-price
+before the book is quoted again.
+
+## V6 MT5 bot (no result to score; build only)
+`mt5/OpeningDrive.mq5`: the rule above for one account, with guards (risk % of initial balance, one trade a day, no new
+trade if today's loss limit or max loss would be within one stop, flat 15:55 NY, news blackout list, journal CSV).
+Settings per firm in a table. Plus `scripts/cfdverify_journal_check.py` to compare a demo journal with the replay
+signal day by day. Demo forward test on an MT5 demo/free trial before any purchase.
+
+Costs, windows, gates and books are those of CFDDEEP4. Failures are recorded once; passes are re-run once.
