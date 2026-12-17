@@ -15,7 +15,7 @@ import pandas as pd
 FX = 0.015
 
 
-def firm_sim(t, F, lo, hi, cm=1.0):
+def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     """F keys: size, fee, refund_after (payouts, or None), evals [dict(target, daily, dd, trail, lock, min_days)],
     funded dict(daily, dd, trail, lock, split, mode ('every', days) | ('ondemand', qual_days, qual_pct, threshold),
     min_pay (fraction of size), min_days, cons (None|c), caps (list of $ caps for payouts 1..n), risk_cap, float_cap,
@@ -123,6 +123,8 @@ def firm_sim(t, F, lo, hi, cm=1.0):
     s = np.concatenate([[0.0], np.cumsum([a for _, a in ev])])
     dip = max(-float((s - np.maximum.accumulate(np.maximum(s, 0))).min()), 0.0)
     yr = s[-1] / yrs
+    if events:
+        return (yr * (1 - FX) if yr > 0 else yr), dip, buys, pays, ev
     return (yr * (1 - FX) if yr > 0 else yr), dip, buys, pays
 
 
