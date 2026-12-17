@@ -2432,3 +2432,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
   Sway Funded fixed add-on stays unpriced (no official fee page captured). Open decisions for Jx unchanged (OFP probe, TFW 100K).
 - 2026-12-16 20:24 check-in: no new forward_822 rows (last 02:38), no live journal, no radar run; nothing to score. Open: OFP probe, TFW 100K decision (Jx).
 - 2026-12-16 22:24 check-in: no new forward_822 rows (log window ended 15 Dec; last run 02:38), no live journal, no radar run since 13:43; nothing to score.
+- 2026-12-17 00:24 check-in: unchanged (no forward rows, no live journal, no radar run); nothing to score.
