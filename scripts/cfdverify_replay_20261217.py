@@ -201,11 +201,12 @@ def run_program(trades, R, lo, hi):
             bought += 1
             a.reset()
             continue
-        a.bal += t["net"]
+        nv = min(t["net"], P["day_cap"] * K) if P.get("day_cap") else t["net"]   # profit above a daily cap does not count
+        a.bal += nv
         a.peak = max(a.peak, a.bal)
         a.check_lock(P)
         a.days += 1
-        a.best = max(a.best, t["net"])
+        a.best = max(a.best, nv)
         if not a.funded:
             if a.bal >= P["target"] * K and a.days >= P["min_days"]:
                 a.ph += 1
@@ -213,7 +214,7 @@ def run_program(trades, R, lo, hi):
             continue
         if F["mode"][0] == "ondemand":
             _, need_days, day_pct, thr = F["mode"]
-            if t["net"] >= day_pct * K:
+            if nv >= day_pct * K:
                 a.qd += 1
             if a.qd >= need_days and a.bal >= max(thr, F.get("min_pay", 0.0)) * K:
                 payout(ex)

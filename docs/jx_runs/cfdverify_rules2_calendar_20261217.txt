@@ -1,0 +1,24 @@
+CFDVERIFY Addendum B re-price (CFDSCALE f = 0.125): Goat lev 8, $4,000 daily profit cap, 3 profitable days per step; winning exits 09:55-10:05 NY get zero; FundingPips index leverage 20 vs 5.
+
+(context: news days from the rule-based calendar, not every weekday)
+
+== FundingPips index leverage 1:20
+  FundingPips 1-Step Flex         20,951 /    27,861 /    27,821  cash 24-26 2,664
+  Funded Squad 1-Step Lite        18,467 /    25,507 /    35,815  cash 24-26 5,832
+  Goat Premium 2-Step               -469 /    10,257 /     5,037  cash 24-26 6,273
+  Finotive 2-Phase Pro            14,342 /    22,801 /    24,012  cash 24-26 4,464
+  TFW Rapid PRO                   10,585 /    14,360 /    16,395  cash 24-26 6,798
+  $15K book                       91,443 /   133,706 /   140,709  cash 24-26 16,959
+  $20K book                      106,247 /   146,250 /   159,684  cash 24-26 19,628
+  never-used, $15K book: NQ 2013-15 18,160 (cash 41,774); ES 2010-15 30,052 (cash 73,789); YM 2010-15 35,598 (cash 63,596); RTY 2017-26 79,898 (cash 22,077)
+
+== FundingPips index leverage 1:5
+  FundingPips 1-Step Flex         11,100 /    19,889 /    21,227  cash 24-26 1,998
+  Funded Squad 1-Step Lite        18,467 /    25,507 /    35,815  cash 24-26 5,832
+  Goat Premium 2-Step               -469 /    10,257 /     5,037  cash 24-26 6,273
+  Finotive 2-Phase Pro            14,342 /    22,801 /    24,012  cash 24-26 4,464
+  TFW Rapid PRO                   10,585 /    14,360 /    16,395  cash 24-26 6,798
+  $15K book                       61,891 /   109,791 /   120,928  cash 24-26 14,961
+  $20K book                       76,694 /   122,334 /   139,903  cash 24-26 15,893
+  never-used, $15K book: NQ 2013-15 429 (cash 42,050); ES 2010-15 10,794 (cash 55,373); YM 2010-15 16,368 (cash 47,612); RTY 2017-26 63,084 (cash 22,077)
+

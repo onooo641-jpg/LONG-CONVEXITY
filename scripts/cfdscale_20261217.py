@@ -29,6 +29,33 @@ def prior_range(b):
     return {pd.Timestamp(k): v for k, v in med.items()}
 
 
+NEWS = False   # CFDVERIFY Addendum B: winning trades exiting 09:55-10:05 New York get zero profit
+
+
+NEWS_DAYS = None  # None = every weekday (upper bound); else a set of New York dates with a 10:00 high-impact release
+
+
+def calendar_days(y0=2010, y1=2026):
+    """Context estimate of 10:00 ET high-impact US releases: ISM Manufacturing (1st business day), ISM Services (3rd business
+    day), JOLTS (1st Tuesday), Conference Board confidence (last Tuesday), UMich sentiment (2nd and last Friday)."""
+    out = set()
+    for y in range(y0, y1 + 1):
+        for mo in range(1, 13):
+            days = pd.date_range(f"{y}-{mo:02d}-01", periods=pd.Period(f"{y}-{mo:02d}").days_in_month)
+            bd = [d for d in days if d.weekday() < 5]
+            tue = [d for d in days if d.weekday() == 1]
+            fri = [d for d in days if d.weekday() == 4]
+            for d in (bd[0], bd[2], tue[0], tue[-1], fri[1], fri[-1]):
+                out.add(d.date())
+    return out
+
+
+def _news_hit(ex):
+    t = pd.Timestamp(ex).tz_localize("UTC").tz_convert("America/New_York")
+    m = t.hour * 60 + t.minute
+    return 595 <= m <= 605 and (NEWS_DAYS is None or t.date() in NEWS_DAYS)
+
+
 def book_trades(b, f, cost_mult=1.0, dirs=None, cache=None):
     """-> {program: sized trades}. dirs: optional {day: +1/-1} coin."""
     cache = {} if cache is None else cache
@@ -50,8 +77,10 @@ def book_trades(b, f, cost_mult=1.0, dirs=None, cache=None):
             t = R.one_trade(s, arrs, d, S, k)
             n_ = min(risk * R.K / (S * 2.0), lev * R.K / (t["px"] * 2.0))
             cost = n_ * 2.0 * COST_FRAC * t["px"] * cost_mult
-            tr.append(dict(ent=t["ent"], ex=t["ex"], net=n_ * 2.0 * t["pts"] - cost, mae=n_ * 2.0 * t["mae"],
-                           mfe=n_ * 2.0 * t["mfe"], cost=cost))
+            net = n_ * 2.0 * t["pts"] - cost
+            if NEWS and net > 0 and _news_hit(t["ex"]):
+                net = 0.0
+            tr.append(dict(ent=t["ent"], ex=t["ex"], net=net, mae=n_ * 2.0 * t["mae"], mfe=n_ * 2.0 * t["mfe"], cost=cost))
         out[n] = tr
     return out, cache
 
@@ -165,5 +194,49 @@ def years():
         print(f"{mk}: " + "  ".join(f"{w} {bk['$15K book'][w][0]:,.0f}" for w in wins))
 
 
+def official(fp_lev):
+    """CFDVERIFY Addendum B: book re-priced on the official rules read in render cfd60."""
+    global NEWS
+    g = R.PROGRAMS["Goat Premium 2-Step"]
+    gr = dict(g[0], evals=[dict(e, min_days=3) for e in g[0]["evals"]], funded=dict(g[0]["funded"], day_cap=.04))
+    R.PROGRAMS["Goat Premium 2-Step"] = (gr, 8, g[2], g[3])
+    p = R.PROGRAMS["FundingPips 1-Step Flex"]
+    R.PROGRAMS["FundingPips 1-Step Flex"] = (p[0], fp_lev, p[2], p[3])
+    NEWS = True
+
+
+def rules2():
+    f = float(open(CHOSEN_FILE).read().strip())
+    print(f"CFDVERIFY Addendum B re-price (CFDSCALE f = {f}): Goat lev 8, $4,000 daily profit cap, 3 profitable days per step;"
+          " winning exits 09:55-10:05 NY get zero; FundingPips index leverage 20 vs 5.\n")
+    sets = {"NQ 2013-15": ("NQ", "2013-01-01", "2016-01-01"), "ES 2010-15": ("ES", "2010-06-07", "2016-01-01"),
+            "YM 2010-15": ("YM", "2010-06-07", "2016-01-01"), "RTY 2017-26": ("RTY", "2017-07-10", "2026-10-29")}
+    data = {"NQ": R.nq_bars("2012-10-01", "2026-10-29")}
+    for mk in ("ES", "YM", "RTY"):
+        b = D.add_time_columns(D.load_raw(f"{mk}_v_0_1m_*.parquet"))
+        data[mk] = b[["ts", "open", "high", "low", "close", "trading_date", "minutes_from_midnight"]].reset_index(drop=True)
+    global NEWS_DAYS
+    if os.environ.get("NEWSCAL"):
+        NEWS_DAYS = calendar_days()
+        print("(context: news days from the rule-based calendar, not every weekday)\n")
+    base = {n: v for n, v in R.PROGRAMS.items()}
+    for lev in (20, 5):
+        R.PROGRAMS.clear(); R.PROGRAMS.update(base)
+        official(lev)
+        res, bk, cache = books(data["NQ"], f, R.WIN)
+        print(f"== FundingPips index leverage 1:{lev}")
+        for n in R.PROGRAMS:
+            print(f"  {n:28s} " + " / ".join(f"{res[n][w][0]:>9,.0f}" for w in R.WIN) + f"  cash 24-26 {res[n]['24-26'][1]:,.0f}")
+        for k_ in R.BOOKS:
+            print(f"  {k_:28s} " + " / ".join(f"{bk[k_][w][0]:>9,.0f}" for w in R.WIN) + f"  cash 24-26 {bk[k_]['24-26'][1]:,.0f}")
+        line = []
+        for name, (mk, lo, hi) in sets.items():
+            _, bko, _ = books(data[mk], f, {name: (lo, hi)})
+            line.append(f"{name} {bko['$15K book'][name][0]:,.0f} (cash {bko['$15K book'][name][1]:,.0f})")
+        print("  never-used, $15K book: " + "; ".join(line) + "\n")
+    R.PROGRAMS.clear(); R.PROGRAMS.update(base)
+    NEWS = False
+
+
 if __name__ == "__main__":
-    {"nq": nq, "oos": oos, "years": years}[os.environ.get("VMODE", "nq")]()
+    {"nq": nq, "oos": oos, "years": years, "rules2": rules2}[os.environ.get("VMODE", "nq")]()
