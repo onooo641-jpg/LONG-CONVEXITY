@@ -197,3 +197,14 @@ All 13 PASS. Per account $/yr 2016-20 / 2021-23 / 2024-26, cash, fade control 20
 - Flagged (priced as if allowed): FundedElite 1-Step 34,158 (cash 3,414), Crypto Fund Trader 2-Phase 30,912 (4,620; fade
   -2,555), Blueberry Prime 29,787, FundedElite 2-Step 28,375, Leveraged Instant 24,931 (rules incomplete), Blueberry 1-Step
   24,733, Leveraged ONE 21,556 (cash 1,880), Audacity Ability One 21,303, Crypto Fund Trader 1-Phase 13,170.
+
+## Addendum F (2026-12-17, before running): Goat HERO re-priced on its official rules
+Render `cfd57` (help.goatfundedtrader.com, Compare all models, Instant tab): HERO = 3% daily, 5% trailing, minimum 6
+profitable days at +0.5% each, **1% maximum floating loss**, **15% consistency**, 90% split, 14-day cycle. The Addendum C
+row missed the last three. Re-price with float_cap 1% (risk capped at 0.75% as for TFW), consistency 15%, 14-day cycle
+with at least 6 trading days (6 profitable days approximated by 6 days; optimistic). Same grid and gates
+(`scripts/cfddeep4h_20261217.py`). The Addendum C figure for Goat HERO is withdrawn; Part L figures that include it are
+superseded by this re-price (it is not in the rules-read book 3d).
+WSFunded Instant Pro, FundingPips Zero and Leveraged Instant stay "rules incomplete": their official instant pages did
+not render (`cfd55`, `cfd56`). Goat's case shows instants carry rules the PFM table omits, so their figures are not used
+in any recommendation.
