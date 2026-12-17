@@ -1,0 +1,49 @@
+# PREREG CFDDEEP (2026-12-17): CFD prop firms in depth — more firms, and the best config per firm
+
+Why (Jx, 2026-12-17): "Find more cfd and do in depth like the futures prop firms ... find better setups and configs
+because we used 900 initially for futures then found that 1300 was better; maybe the same for CFD, just another number."
+So far: The Funded Way (TFW) Rapid PRO 100K passes with one config (opening drive at 10:00, 60-pt stop, 4:1 target,
+0.9% risk, flat 15:55: 2024-26 $6,812/yr at list $1,133; `docs/jx_runs/tfw_rules_20261216.txt`); OFP Classic/Plus pass
+on paper (`docs/PREREG_CFDNEW_20261216.md`, payout-denial record flagged). The strategy loses money on own capital; the
+profit is the firm's rule structure (static/locked floor + on-demand payouts). Searched configs so far were few.
+
+## Stage 0 — firm screen (~45 firms, official pages first)
+Groups A–D (FTMO, The5ers, FundingPips, E8, FXIFY, Funding Traders, Maven, Instant Funding, Hola Prime, Atlas,
+BrightFunded, AquaFunded, Finotive, FunderPro, CTI, Lark, Fintokei, Funded Trading Plus, FTUK, Blueberry, Ment, QT
+Funded, Seacrest, PipFarm, Nordic Funder, ThinkCapital, Fundora, Bespoke, Monevis, Smart Prop Trader, For Traders, Wall
+Street Funded, DNA Funded, Top Tier Trader, Funded Squad, ATFunded, Pip Funding, Alpha Capital, Goat, FundedNext, plus
+up to 5 new 2025-26 instant firms found by search). Raw notes: `docs/jx_runs/cfddeep_stage0_group{A..D}.md`.
+OUT if: Malaysia restricted (official list), own EA banned on the funded account, no index CFD, or only a 3rd-party
+source for the rule shape (rule shape must be official). Risk flags kept, priced "as if allowed" per CLAUDE.md:
+EA pre-approval, "gambling"/max-risk clauses, payout-denial record (PropFirmMatch warnings).
+
+## Stage 1 — price each IN program on its own rules (one config, kill-only)
+Simulator: `scripts/cfddeep_20261217.py` `firm_sim` (independent, no recycle()). Phases: evaluation (target, daily,
+max loss; fee paid at purchase; activation fee if any) → funded (floor type: static from start / trailing equity peak /
+trailing that locks at start or +x%; daily loss; consistency = best day ≤ c × total profit at request; min days; payout
+on demand with N qualifying days or every D days; min payout; first-payouts cap; split; what the floor does after a
+payout). Breach checked on the trade's MAE (pessimistic: MFE raises a trailing floor before MAE is checked). Firm caps
+on risk per trade / floating loss are enforced as account loss. Fee refunds not modelled (favourable).
+Trades: NQ 1-minute bars as US100, cost 1.5 pts per round trip (2x check), leverage cap per firm, one trade per day.
+Stage-1 config (fixed, not tuned): opening drive at 10:00, S=60, k=4, flat 15:55, risk = min(0.9%, firm cap).
+KILL if 2016-23 and 2024-26 are both ≤ 0 at the list fee (loose: a real option survives noise). Survivors go to Stage 2.
+
+## Stage 2 — config search per program (the "900 → 1,300" step)
+Grid (all decisions knowable at the time they are made):
+- Entry rule: OD(t) opening drive (sign of close at t minus the 09:30 open), t ∈ {09:45, 10:00, 10:30, 11:00};
+  PD prior-day direction (sign of prior RTH close − open) at 09:45; ODF (fade of OD at 10:00, symmetric control).
+  Direction and entry known at the entry bar's close; prior-day input known at the prior close.
+- Stop S ∈ {20, 30, 45, 60, 90, 120} pts; target k·S, k ∈ {1, 2, 3, 4, 6}; flat at 12:00 or 15:55 NY.
+- Risk per trade: {0.25, 0.5, 0.75, 0.9}% where the firm caps risk at 1%; else {0.5, 0.75, 1, 1.5, 2, 3}% below the
+  daily limit. Size set at entry from risk and S, capped by leverage.
+- Payout taken the first moment the rules allow (state known at that close).
+Windows: 2016-20, 2021-23 (selection), 2024-26 (read once). Fee judged at list price; live code price reported.
+Selection: the cell with the highest mean of the 2016-20 and 2021-23 $/yr, with both ≥ 0 (ODF excluded from the choice;
+it is a control). 2024-26 then read once for that cell.
+PASS (per account): 2021-23 ≥ 0, 2024-26 ≥ $3,000/yr, ROI ≥ 49% (2024-26 $/yr ÷ cash; cash = worst dip of cumulative
+cash flow), 2x cost 2024-26 > 0, and the median 2024-26 $/yr of the cell's grid neighbours (±1 step in S, k, risk) > 0.
+Also reported (context, not a gate): selection haircut (median 2024-26 of the top-20 cells by 2016-23), the in-sample
+best 2024-26 cell (ceiling only), the 2024-26 change vs the current TFW config, and the ODF control.
+Executable replay: the simulator walks trades in time order and sees only closed information at each decision.
+Re-run identical for any PASS. Ledger rows, CANDIDATES row CFDDEEP, NOTES_JX line.
+Not modelled: slippage beyond the cost (2x row), spread widening at news, firm discretion (flagged per firm), fee refunds.
