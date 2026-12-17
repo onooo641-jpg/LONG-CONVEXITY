@@ -20,7 +20,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.10"
+#property version   "1.11"
 
 
 #include <Trade/Trade.mqh>
@@ -40,6 +40,7 @@ input int    InpLateMinutes    = 3;      // no entry if the terminal reaches the
 input double InpMaxSpreadPts   = 6.0;    // skip the day if the spread (index points) is wider at entry
 input double InpPriceToIndex   = 1.0;    // index points per 1.0 of the broker's price (1 for US100 quoted in points)
 input bool   InpServerUsDst    = true;   // broker server clock shifts with US daylight saving (most GMT+2/+3 servers)
+input int    InpServerGmtOffsetMin = -1; // -1 = read it live. Strategy Tester: the server's WINTER offset (120 for GMT+2/+3)
 input bool   InpTradeEnabled   = true;   // false = journal the signal only (paper mode)
 input string InpNewsFile       = "";     // optional MQL5/Files csv: "YYYY.MM.DD HH:MM" New York time per line
 input int    InpNewsMinutes    = 0;      // skip entry if a news time is within this many minutes of entry
@@ -77,8 +78,26 @@ bool UsDst(datetime utc)
 
 datetime UtcToNy(datetime utc) { return utc - (UsDst(utc) ? 4 : 5) * 3600; }
 
+// The tester has no real GMT clock (TimeGMT() there follows the server clock), so a fixed offset is used there.
+bool FixedOffset() { return InpServerGmtOffsetMin >= 0 || MQLInfoInteger(MQL_TESTER) != 0; }
+
+int FixedOffsetAt(datetime server)
+  {
+   int base = (InpServerGmtOffsetMin >= 0 ? InpServerGmtOffsetMin : 120) * 60;
+   if(InpServerUsDst && UsDst(server - base)) base += 3600;
+   return base;
+  }
+
+datetime NowUtc()
+  {
+   if(!FixedOffset()) return TimeGMT();
+   datetime srv = TimeCurrent();
+   return srv - FixedOffsetAt(srv);
+  }
+
 int ServerOffsetNow()
   {
+   if(FixedOffset()) return FixedOffsetAt(TimeCurrent());
    long d = (long)(TimeTradeServer() - TimeGMT());
    return (int)(MathRound(d / 1800.0) * 1800);        // round to 30 minutes
   }
@@ -86,11 +105,12 @@ int ServerOffsetNow()
 // server time of a bar -> UTC, assuming the server keeps today's offset, shifted by US DST if InpServerUsDst
 datetime BarUtc(datetime server)
   {
+   if(FixedOffset()) return server - FixedOffsetAt(server);
    int off = ServerOffsetNow();
    datetime utc = server - off;
    if(InpServerUsDst)
      {
-      bool nowDst = UsDst(TimeGMT());
+      bool nowDst = UsDst(NowUtc());
       bool thenDst = UsDst(utc);
       if(nowDst && !thenDst) utc += 3600;
       if(!nowDst && thenDst) utc -= 3600;
@@ -111,7 +131,7 @@ void Journal(string what, string a = "", string b = "", string c = "", string d 
    if(FileSize(fh) == 0)
       FileWrite(fh, "utc", "ny", "program", "event", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j");
    FileSeek(fh, 0, SEEK_END);
-   datetime utc = TimeGMT();
+   datetime utc = NowUtc();
    FileWrite(fh, TimeToString(utc, TIME_DATE | TIME_SECONDS), TimeToString(UtcToNy(utc), TIME_DATE | TIME_SECONDS),
              InpProgram, what, a, b, c, d, e, f, g, h, i, j);
    FileClose(fh);
@@ -122,7 +142,7 @@ void Journal(string what, string a = "", string b = "", string c = "", string d 
 int RthRanges(int lookbackDays, string &days[], double &ranges[], double &open930[], double &sigClose[], int sigMin)
   {
    MqlRates r[];
-   datetime to = TimeTradeServer();
+   datetime to = FixedOffset() ? TimeCurrent() : TimeTradeServer();
    datetime from = to - (datetime)(lookbackDays * 86400);
    int n = CopyRates(_Symbol, PERIOD_M1, from, to, r);
    if(n <= 0) return 0;
@@ -227,7 +247,7 @@ long NyTodayAtUtc(datetime nyNow, int hhmm)
   {
    datetime nyMid = StringToTime(NyDay(nyNow));
    datetime ny = nyMid + (datetime)(HhmmToMin(hhmm) * 60);
-   return (long)(ny + (UsDst(TimeGMT()) ? 4 : 5) * 3600);
+   return (long)(ny + (UsDst(NowUtc()) ? 4 : 5) * 3600);
   }
 
 bool LinkPublish(int dir, string state, long since)
@@ -235,9 +255,9 @@ bool LinkPublish(int dir, string state, long since)
    if(!InpLinkOn) return true;
    string base = InpLinkFolder + "\\" + LinkName(InpEngineId);
    string tmp = base + ".tmp", dst = base + ".csv";
-   datetime ny = UtcToNy(TimeGMT());
+   datetime ny = UtcToNy(NowUtc());
    string line = InpEngineId + "," + IntegerToString(state == "flat" ? 0 : dir) + "," + state + "," + IntegerToString(since) + ","
-                 + IntegerToString(NyTodayAtUtc(ny, 1600)) + "," + IntegerToString((long)TimeGMT()) + "\n";
+                 + IntegerToString(NyTodayAtUtc(ny, 1600)) + "," + IntegerToString((long)NowUtc()) + "\n";
    int fh = FileOpen(tmp, FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_COMMON);
    if(fh == INVALID_HANDLE) { Journal("link", "write failed", IntegerToString(GetLastError())); return false; }
    FileWriteString(fh, line);
@@ -257,7 +277,7 @@ int LinkOpposite(int dir, string states, string &whoOut, long &sinceOut)
    long h = FileFindFirst(InpLinkFolder + "\\*.csv", name, FILE_COMMON);
    if(h == INVALID_HANDLE) return 0;                       // empty folder
    int found = 0;
-   long now = (long)TimeGMT();
+   long now = (long)NowUtc();
    do
      {
       if(name == LinkName(InpEngineId) + ".csv") continue;
@@ -299,7 +319,7 @@ bool LinkClear(int dir)
    if(!InpTradeEnabled) return true;                       // paper mode reads but never claims
    string zWho; long zSince;
    int resting = LinkOpposite(dir, "resting", zWho, zSince);
-   long mine = (long)TimeGMT();
+   long mine = (long)NowUtc();
    if(!LinkPublish(dir, "claim", mine)) { Journal("skip", "link: claim not written"); return false; }
    int wait = (resting > 0) ? MathMax(InpZWaitSec, InpClaimWaitSec) : InpClaimWaitSec;
    Sleep(wait * 1000);
@@ -327,7 +347,7 @@ int PositionDir()
 int TodayBars(datetime nyNow, MqlRates &out[], int &mins[])
   {
    MqlRates r[];
-   datetime to = TimeTradeServer();
+   datetime to = FixedOffset() ? TimeCurrent() : TimeTradeServer();
    int n = CopyRates(_Symbol, PERIOD_M1, to - 8 * 3600, to, r);
    ArrayResize(out, 0); ArrayResize(mins, 0);
    string today = NyDay(nyNow);
@@ -436,7 +456,7 @@ void TryEntry(datetime nyNow)
    trade.SetDeviationInPoints(50);
    bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl, tp, (InpMode == 1 ? "ORB " : "OD ") + today)
                   : trade.Sell(lots, _Symbol, 0, sl, tp, (InpMode == 1 ? "ORB " : "OD ") + today);
-   if(InpLinkOn) LinkPublish(dir, ok ? "open" : "flat", (long)TimeGMT());
+   if(InpLinkOn) LinkPublish(dir, ok ? "open" : "flat", (long)NowUtc());
    Journal("entry", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(trade.ResultPrice(), _Digits),
            DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), DoubleToString(lots, 2));
   }
@@ -449,7 +469,7 @@ int OnInit()
    if(InpLinkOn)
      {
       int pd = PositionDir();                                 // after a restart: say what this account holds
-      LinkPublish(pd, pd != 0 ? "open" : "flat", (long)TimeGMT());
+      LinkPublish(pd, pd != 0 ? "open" : "flat", (long)NowUtc());
      }
    EventSetTimer(1);
    Journal("start", _Symbol, "server offset " + IntegerToString(ServerOffsetNow() / 60) + " min",
@@ -463,11 +483,11 @@ void OnDeinit(const int reason) { EventKillTimer(); }
 
 void OnTimer()
   {
-   datetime ny = UtcToNy(TimeGMT());
+   datetime ny = UtcToNy(NowUtc());
    MqlDateTime t; TimeToStruct(ny, t);
    if(t.day_of_week == 0 || t.day_of_week == 6) return;
    int m = NyMinutes(ny);
-   if(InpLinkOn && linkState == "open" && !HavePosition()) LinkPublish(0, "flat", (long)TimeGMT());
+   if(InpLinkOn && linkState == "open" && !HavePosition()) LinkPublish(0, "flat", (long)NowUtc());
    if(HavePosition() && m >= HhmmToMin(InpFlatHHMM) + 1) { CloseAll("15:55 flat"); return; }
    if(m >= 570 && m < HhmmToMin(InpFlatHHMM)) TryEntry(ny);
   }
