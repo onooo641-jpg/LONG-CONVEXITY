@@ -189,3 +189,11 @@ Addendum E (2026-12-17, after Part L run 1; mechanical fix + one added view, wri
 2. Added view 3d (as 3b) excluding the flagged firms (Addendum D) and the four instants with incomplete rules
    (WSFunded Instant Pro, FundingPips Zero, Goat HERO, Leveraged Instant): the "rules read" book.
 Run 1 output is kept as `docs/jx_runs/cfddeep4l_run1_20261217.txt`.
+
+## Results Part F, Addendum D (re-run identical; `docs/jx_runs/cfddeep4g_20261217.txt`)
+All 13 PASS. Per account $/yr 2016-20 / 2021-23 / 2024-26, cash, fade control 2024-26:
+- Finotive (cleared): 2-Phase 6,637 / 30,599 / 37,710 (cash 3,570; fade 15,784); 2-Phase Pro 7,576 / 32,630 / 32,778 (4,464);
+  1-Phase 9,537 / 27,027 / 30,040 (3,900); 1-Phase Pro 9,814 / 24,629 / 7,384 (7,840).
+- Flagged (priced as if allowed): FundedElite 1-Step 34,158 (cash 3,414), Crypto Fund Trader 2-Phase 30,912 (4,620; fade
+  -2,555), Blueberry Prime 29,787, FundedElite 2-Step 28,375, Leveraged Instant 24,931 (rules incomplete), Blueberry 1-Step
+  24,733, Leveraged ONE 21,556 (cash 1,880), Audacity Ability One 21,303, Crypto Fund Trader 1-Phase 13,170.

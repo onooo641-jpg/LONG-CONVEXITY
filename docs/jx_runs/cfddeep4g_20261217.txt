@@ -1,0 +1,99 @@
+CFDDEEP4 Part F Addendum D: 13 programs at new firms, CFDDEEP2 search (lines below are the CFDDEEP2 program's own output).
+  Finotive 1-Phase 100K: leverage 20, risk cap None, cleared
+  Finotive 1-Phase Pro 100K: leverage 20, risk cap None, cleared
+  Finotive 2-Phase 100K: leverage 20, risk cap None, cleared
+  Finotive 2-Phase Pro 100K: leverage 20, risk cap None, cleared
+  Audacity Ability One 100K [flag: Malaysia unread]: leverage 20, risk cap None, flagged
+  Crypto Fund Trader 2-Phase 100K [flag]: leverage 20, risk cap None, flagged
+  Crypto Fund Trader 1-Phase 100K [flag]: leverage 20, risk cap None, flagged
+  FundedElite 1-Step 100K [flag]: leverage 20, risk cap None, flagged
+  FundedElite 2-Step 100K [flag]: leverage 20, risk cap None, flagged
+  Blueberry 1-Step Classic 100K [flag]: leverage 20, risk cap None, flagged
+  Blueberry Prime 2-Step 100K [flag]: leverage 20, risk cap None, flagged
+  Leveraged ONE 1-Step 100K [flag]: leverage 20, risk cap None, flagged
+  Leveraged Instant 100K [flag]: leverage 20, risk cap None, flagged; rules incomplete
+
+CFDDEEP2: wider config search per CFD program (docs/PREREG_CFDDEEP2_20261217.md). Per account, list fee, $/yr after 80%-type split and FX; chosen on mean(2016-20, 2021-23), both >= 0; 2024-26 read once.
+
+== Finotive 1-Phase 100K  (6804 configs, 1933 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 9,537 / 27,027 / 30,040, cash 3,900, ROI 770%, 2x 22,887, slip2 19,136, nbrs 14,027, buys 10.6/yr, pays 10.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,771; ODF best 2016-23 -> 2024-26 19,191
+
+== Finotive 1-Phase Pro 100K  (6804 configs, 1585 eligible)
+  chosen OD1000 S20 k6 flat 15:55 risk 1.00%: 9,814 / 24,629 / 7,384, cash 7,840, ROI 94%, 2x 5,436, slip2 4,639, nbrs 4,208, buys 10.6/yr, pays 4.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 22,430; ODF best 2016-23 -> 2024-26 14,705
+
+== Finotive 2-Phase 100K  (6804 configs, 1385 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 6,637 / 30,599 / 37,710, cash 3,570, ROI 1056%, 2x 21,253, slip2 21,370, nbrs 11,443, buys 8.5/yr, pays 11.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,165; ODF best 2016-23 -> 2024-26 15,784
+
+== Finotive 2-Phase Pro 100K  (6804 configs, 1311 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 7,576 / 32,630 / 32,778, cash 4,464, ROI 734%, 2x 26,946, slip2 17,698, nbrs 15,150, buys 7.8/yr, pays 11.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 23,965; ODF best 2016-23 -> 2024-26 16,864
+
+== Audacity Ability One 100K [flag: Malaysia unread]  (6804 configs, 1328 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 7,762 / 19,977 / 21,303, cash 7,348, ROI 290%, 2x 14,563, slip2 11,358, nbrs 10,733, buys 14.5/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 18,042; ODF best 2016-23 -> 2024-26 7,418
+
+== Crypto Fund Trader 2-Phase 100K [flag]  (6804 configs, 1122 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 5,149 / 25,766 / 30,912, cash 4,620, ROI 669%, 2x 22,496, slip2 15,078, nbrs 15,318, buys 5.7/yr, pays 4.2/yr -> PASS
+  top-20 by 2016-23: median 2024-26 28,750; ODF best 2016-23 -> 2024-26 -2,555
+
+== Crypto Fund Trader 1-Phase 100K [flag]  (6804 configs, 1031 eligible)
+  chosen OD0945 S30 k6 flat 15:55 risk 1.00%: 1,850 / 26,528 / 13,170, cash 16,860, ROI 78%, 2x 12,275, slip2 11,771, nbrs 7,953, buys 11.3/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,754; ODF best 2016-23 -> 2024-26 4,609
+
+== FundedElite 1-Step 100K [flag]  (6804 configs, 1565 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 8,534 / 33,444 / 34,158, cash 3,414, ROI 1001%, 2x 24,895, slip2 22,873, nbrs 15,578, buys 8.1/yr, pays 7.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,268; ODF best 2016-23 -> 2024-26 15,228
+
+== FundedElite 2-Step 100K [flag]  (6804 configs, 1220 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 6,097 / 28,682 / 28,375, cash 4,671, ROI 607%, 2x 17,541, slip2 20,207, nbrs 11,168, buys 8.1/yr, pays 5.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 11,150; ODF best 2016-23 -> 2024-26 11,698
+
+== Blueberry 1-Step Classic 100K [flag]  (6804 configs, 1612 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 9,054 / 22,925 / 24,733, cash 6,050, ROI 409%, 2x 18,083, slip2 14,713, nbrs 13,061, buys 14.5/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 20,544; ODF best 2016-23 -> 2024-26 9,678
+
+== Blueberry Prime 2-Step 100K [flag]  (6804 configs, 896 eligible)
+  chosen OD0950 S20 k6 flat 15:55 risk 1.00%: 4,173 / 26,740 / 29,787, cash 4,544, ROI 656%, 2x 26,489, slip2 19,029, nbrs 12,861, buys 6.7/yr, pays 6.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 23,764; ODF best 2016-23 -> 2024-26 19,256
+
+== Leveraged ONE 1-Step 100K [flag]  (6804 configs, 3939 eligible)
+  chosen OD1100 S15 k6 flat 15:55 risk 1.00%: 12,012 / 16,318 / 21,556, cash 1,880, ROI 1147%, 2x 15,933, slip2 11,078, nbrs 12,956, buys 23.0/yr, pays 4.2/yr -> PASS
+  top-20 by 2016-23: median 2024-26 15,060; ODF best 2016-23 -> 2024-26 6,903
+
+== Leveraged Instant 100K [flag]  (6804 configs, 5993 eligible)
+  chosen OD1100 S15 k3 flat 15:55 risk 1.00%: 27,813 / 41,772 / 24,931, cash 6,180, ROI 403%, 2x 11,042, slip2 12,784, nbrs 27,986, buys 28.3/yr, pays 11.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 29,785; ODF best 2016-23 -> 2024-26 28,289
+
+== One shared config for every PASS program (chosen on the summed 2016-23 mean, all >= 0)
+  Finotive 1-Phase 100K            OD1100 S15 k4 flat 15:55 risk 1.00%: 11,286 / 20,656 / 13,300, cash 4,550, 2x 2,689, slip2 8,412, nbrs 10,291 -> PASS
+  Finotive 1-Phase Pro 100K        OD1100 S15 k4 flat 15:55 risk 1.00%: 10,426 / 17,788 / 15,177, cash 5,484, 2x 2,806, slip2 4,545, nbrs 11,959 -> PASS
+  Finotive 2-Phase 100K            OD1100 S15 k4 flat 15:55 risk 1.00%: 7,698 / 15,959 / 3,251, cash 4,165, 2x 2,886, slip2 3,090, nbrs 8,586 -> PASS
+  Finotive 2-Phase Pro 100K        OD1100 S15 k4 flat 15:55 risk 1.00%: 9,163 / 17,825 / 13,654, cash 2,976, 2x -3,764, slip2 -2,791, nbrs 12,531 -> fail
+  Audacity Ability One 100K [flag: Malaysia unread] OD1100 S15 k4 flat 15:55 risk 1.00%: 6,887 / 7,767 / 10,957, cash 5,592, 2x -3,006, slip2 3,942, nbrs 5,691 -> fail
+  Crypto Fund Trader 2-Phase 100K [flag] OD1100 S15 k4 flat 15:55 risk 1.00%: 3,895 / 16,003 / 13,430, cash 3,960, 2x -2,338, slip2 -3,440, nbrs 9,970 -> fail
+  Crypto Fund Trader 1-Phase 100K [flag] OD1100 S15 k4 flat 15:55 risk 1.00%: 6,637 / 11,559 / 8,402, cash 4,745, 2x -2,376, slip2 -190, nbrs 3,394 -> fail
+  FundedElite 1-Step 100K [flag]   OD1100 S15 k4 flat 15:55 risk 1.00%: 7,725 / 20,755 / 14,842, cash 4,552, 2x -218, slip2 476, nbrs 9,151 -> fail
+  FundedElite 2-Step 100K [flag]   OD1100 S15 k4 flat 15:55 risk 1.00%: 5,966 / 17,281 / 5,933, cash 4,671, 2x -948, slip2 -826, nbrs 7,964 -> fail
+  Blueberry 1-Step Classic 100K [flag] OD1100 S15 k4 flat 15:55 risk 1.00%: 8,399 / 9,579 / 12,815, cash 4,840, 2x -1,664, slip2 5,773, nbrs 7,100 -> fail
+  Blueberry Prime 2-Step 100K [flag] OD1100 S15 k4 flat 15:55 risk 1.00%: 2,514 / 15,339 / 10,047, cash 5,358, 2x -3,084, slip2 -4,273, nbrs 9,804 -> fail
+  Leveraged ONE 1-Step 100K [flag] OD1100 S15 k4 flat 15:55 risk 1.00%: 8,737 / 13,975 / 14,070, cash 1,880, 2x 8,648, slip2 6,571, nbrs 11,687 -> PASS
+  Leveraged Instant 100K [flag]    OD1100 S15 k4 flat 15:55 risk 1.00%: 28,041 / 38,785 / 19,863, cash 5,782, 2x 8,799, slip2 9,195, nbrs 32,454 -> PASS
+  sum 2024-26: $155,743/yr
+
+== Combinations (per-firm configs): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: Leveraged Instant 100K [flag] -> 27,813 / 41,772 / 24,931 $/yr; 2024-26 cash 6,180, ROI 403%
+  budget $10,000: Finotive 2-Phase Pro 100K, Crypto Fund Trader 1-Phase 100K [flag], FundedElite 1-Step 100K [flag], Leveraged ONE 1-Step 100K [flag], Leveraged Instant 100K [flag] -> 57,784 / 150,691 / 126,593 $/yr; 2024-26 cash 12,892, ROI 982%
+  budget $15,000: Finotive 1-Phase 100K, Finotive 2-Phase 100K, Finotive 2-Phase Pro 100K, FundedElite 1-Step 100K [flag], FundedElite 2-Step 100K [flag], Leveraged Instant 100K [flag] -> 66,193 / 194,153 / 187,992 $/yr; 2024-26 cash 17,852, ROI 1053%
+  budget $20,000: Finotive 1-Phase 100K, Finotive 2-Phase 100K, Finotive 2-Phase Pro 100K, FundedElite 1-Step 100K [flag], FundedElite 2-Step 100K [flag], Leveraged Instant 100K [flag] -> 66,193 / 194,153 / 187,992 $/yr; 2024-26 cash 17,852, ROI 1053%
+  budget $30,000: Finotive 1-Phase 100K, Finotive 2-Phase 100K, Finotive 2-Phase Pro 100K, FundedElite 1-Step 100K [flag], FundedElite 2-Step 100K [flag], Leveraged Instant 100K [flag] -> 66,193 / 194,153 / 187,992 $/yr; 2024-26 cash 17,852, ROI 1053%
+
+== Combinations (shared config): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: Finotive 1-Phase 100K -> 11,286 / 20,656 / 13,300 $/yr; 2024-26 cash 4,550, ROI 292%
+  budget $10,000: Finotive 1-Phase 100K, Leveraged ONE 1-Step 100K [flag], Leveraged Instant 100K [flag] -> 48,064 / 73,416 / 47,233 $/yr; 2024-26 cash 6,553, ROI 721%
+  budget $15,000: Finotive 1-Phase 100K, Finotive 1-Phase Pro 100K, Finotive 2-Phase 100K, Leveraged ONE 1-Step 100K [flag], Leveraged Instant 100K [flag] -> 66,188 / 107,163 / 65,661 $/yr; 2024-26 cash 12,270, ROI 535%
+  budget $20,000: Finotive 1-Phase 100K, Finotive 1-Phase Pro 100K, Finotive 2-Phase 100K, Leveraged ONE 1-Step 100K [flag], Leveraged Instant 100K [flag] -> 66,188 / 107,163 / 65,661 $/yr; 2024-26 cash 12,270, ROI 535%
+  budget $30,000: Finotive 1-Phase 100K, Finotive 1-Phase Pro 100K, Finotive 2-Phase 100K, Leveraged ONE 1-Step 100K [flag], Leveraged Instant 100K [flag] -> 66,188 / 107,163 / 65,661 $/yr; 2024-26 cash 12,270, ROI 535%
+
