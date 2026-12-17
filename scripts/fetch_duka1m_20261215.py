@@ -53,9 +53,11 @@ def day(ins, side, dd):
     return rows
 
 
-def build(ins, workers=3, start=START, end=END, out=None):
+def build(ins, workers=3, start=START, end=END, out=None, weekdays=False):
     CACHE.mkdir(parents=True, exist_ok=True)
     days = list(pd.date_range(start, end, freq="D"))
+    if weekdays:  # US cash-session studies only need Monday-Friday UTC days (13:30-21:00 UTC)
+        days = [d for d in days if d.dayofweek < 5]
     out = {}
     for side in ("BID", "ASK"):
         t0, miss, got = time.time(), 0, []
@@ -92,8 +94,14 @@ if __name__ == "__main__":
     # chunk mode: --chunk INS START END OUTFILE ; merge mode: --merge INS FILE...
     if sys.argv[1] == "--chunk":
         ins, s0, s1, out = sys.argv[2:6]
+        wk = len(sys.argv) > 6 and sys.argv[6] == "weekdays"
         for _ in range(3):  # extra passes pick up days that failed (not cached)
-            build(ins, workers=3, start=s0, end=s1, out=Path(out))
+            build(ins, workers=2 if wk else 3, start=s0, end=s1, out=Path(out), weekdays=wk)
+    elif sys.argv[1] == "--weekdays":
+        # sequential, weekdays only: for a single machine that Dukascopy rate-limits (429). --weekdays INS START END
+        ins, s0, s1 = sys.argv[2:5]
+        for _ in range(3):
+            build(ins, workers=1, start=s0, end=s1, weekdays=True)
     elif sys.argv[1] == "--merge":
         merge(sys.argv[2], sys.argv[3:])
     else:

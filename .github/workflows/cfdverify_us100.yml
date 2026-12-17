@@ -26,24 +26,48 @@ jobs:
           key: us100-1m-2012-2026-v1
           lookup-only: true
   fetch:
+    # 2026-12-17: ten 18-month chunks in parallel all hit the 150-minute limit (Dukascopy answers 429 when many jobs ask
+    # at once). Now: 6-month chunks, weekdays only (the cash session never falls on a UTC weekend), at most 4 jobs at
+    # a time, and each chunk's day files kept in an Actions cache so a re-run resumes instead of starting again.
     needs: probe
     if: needs.probe.outputs.hit != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 300
     strategy:
       fail-fast: false
+      max-parallel: 4
       matrix:
         rng:
-          - "2012-01-01 2013-06-30"
-          - "2013-07-01 2014-12-31"
-          - "2015-01-01 2016-06-30"
-          - "2016-07-01 2017-12-31"
-          - "2018-01-01 2019-06-30"
-          - "2019-07-01 2020-12-31"
-          - "2021-01-01 2022-06-30"
-          - "2022-07-01 2023-12-31"
-          - "2024-01-01 2025-06-30"
-          - "2025-07-01 2026-10-31"
+          - "2012-01-01 2012-06-30"
+          - "2012-07-01 2012-12-31"
+          - "2013-01-01 2013-06-30"
+          - "2013-07-01 2013-12-31"
+          - "2014-01-01 2014-06-30"
+          - "2014-07-01 2014-12-31"
+          - "2015-01-01 2015-06-30"
+          - "2015-07-01 2015-12-31"
+          - "2016-01-01 2016-06-30"
+          - "2016-07-01 2016-12-31"
+          - "2017-01-01 2017-06-30"
+          - "2017-07-01 2017-12-31"
+          - "2018-01-01 2018-06-30"
+          - "2018-07-01 2018-12-31"
+          - "2019-01-01 2019-06-30"
+          - "2019-07-01 2019-12-31"
+          - "2020-01-01 2020-06-30"
+          - "2020-07-01 2020-12-31"
+          - "2021-01-01 2021-06-30"
+          - "2021-07-01 2021-12-31"
+          - "2022-01-01 2022-06-30"
+          - "2022-07-01 2022-12-31"
+          - "2023-01-01 2023-06-30"
+          - "2023-07-01 2023-12-31"
+          - "2024-01-01 2024-06-30"
+          - "2024-07-01 2024-12-31"
+          - "2025-01-01 2025-06-30"
+          - "2025-07-01 2025-12-31"
+          - "2026-01-01 2026-06-30"
+          - "2026-07-01 2026-10-31"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -53,15 +77,29 @@ jobs:
             uv.lock
       - uses: astral-sh/setup-uv@v5
       - run: uv sync
+      - id: days
+        run: echo "k=us100-days-$(echo '${{ matrix.rng }}' | tr ' ' '_')" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: ${{ steps.days.outputs.k }}-${{ github.run_id }}
+          restore-keys: ${{ steps.days.outputs.k }}-
       - run: |
           set -- ${{ matrix.rng }}
           mkdir -p chunks
-          uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet 2>&1 | grep -E "missing days|wrote|Traceback|Error"
+          timeout 270m uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet weekdays 2>&1 | grep -E "missing days|wrote|Traceback|Error" || true
+          ls data/cache/duka1m | wc -l
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/cache/duka1m
+          key: ${{ steps.days.outputs.k }}-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         with:
           name: us100-chunk-${{ strategy.job-index }}
           path: chunks/
           retention-days: 2
+          if-no-files-found: ignore
   merge:
     needs: [probe, fetch]
     if: always() && needs.probe.outputs.hit != 'true'
@@ -80,14 +118,18 @@ jobs:
           pattern: us100-chunk-*
           path: chunks
           merge-multiple: true
-      - run: uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
+      - run: |
+          n=$(ls chunks/USATECHIDXUSD_*.parquet 2>/dev/null | wc -l)
+          echo "chunks: $n of 30"
+          test "$n" -eq 30 || { echo "incomplete: re-run the workflow (finished chunks resume from cache)"; exit 1; }
+          uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
       - uses: actions/cache/save@v4
         with:
           path: data/cache/duka1m/USATECHIDXUSD_1m.parquet
           key: us100-1m-2012-2026-v1
   analyse:
     needs: [probe, merge]
-    if: always()
+    if: always() && (needs.probe.outputs.hit == 'true' || needs.merge.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -121,7 +163,7 @@ jobs:
           retention-days: 2
   commit:
     needs: analyse
-    if: always()
+    if: always() && needs.analyse.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
