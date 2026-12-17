@@ -1,20 +1,7 @@
-cfd64 https://intercom.help/fundedsquad/en/: 200, text 874
-cfd64 https://intercom.help/fundedsquad/en/articles/17013981: 200, text 12181
-cfd64 https://intercom.help/fundedsquad/en/articles/12302987: 200, text 2428
-cfd64 https://intercom.help/fundedsquad/en/articles/12303002: 200, text 1560
-cfd64 https://intercom.help/fundedsquad/en/articles/12303021: 200, text 2947
-cfd64 https://intercom.help/fundedsquad/en/articles/12303044: 200, text 2160
-cfd64 https://intercom.help/fundedsquad/en/articles/15428906: 200, text 2804
-cfd64 https://intercom.help/fundedsquad/en/articles/15495145: 200, text 1751
-cfd64 https://intercom.help/fundedsquad/en/articles/16450844: 200, text 2994
-cfd64 https://intercom.help/fundedsquad/en/articles/16832422: 200, text 1897
-cfd64 https://intercom.help/fundedsquad/en/articles/16881303: 200, text 4323
-cfd64 https://intercom.help/fundedsquad/en/articles/17015352: 200, text 4276
-cfd64 https://intercom.help/fundedsquad/en/articles/17015480: 200, text 11773
-cfd64 https://intercom.help/fundedsquad/en/articles/17135683: 200, text 4114
-cfd64 https://intercom.help/fundedsquad/en/articles/17139879: 200, text 2356
-cfd64 https://intercom.help/fundedsquad/en/articles/17675965: 200, text 4378
-cfd64 https://intercom.help/fundedsquad/en/articles/17703032: 200, text 2387
-cfd64 https://intercom.help/fundedsquad/en/articles/18970588: 200, text 2463
-cfd64 https://intercom.help/fundedsquad/en/articles/19003058: 200, text 5919
-wrote prop7_render_cfd64.json.gz: 19 pages
+cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/53187088949777.json: 200, text 83688
+cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/53459210586769.json: 200, text 27215
+cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34502027344017.json: 200, text 93974
+cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/47835196271249.json: 200, text 101529
+cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34501809112081.json: 200, text 101255
+cfd65 https://help.fundingpips.com/api/v2/help_center/en-us/articles/48982278587665.json: 200, text 34305
+wrote prop7_render_cfd65.json.gz: 6 pages
