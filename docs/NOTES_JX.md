@@ -2550,3 +2550,9 @@ fee (render cfd66 requested). Next: pre-register and price it as a FundingPips a
 max loss do not fit a strategy that loses ~80% of trades: best setting on 2016-23 earns about $0-1,400/yr per account
 (fee $99-500). Book with Labs instead of Flex: $66K vs $129K in 2024-26. Keep FundingPips 1-Step Flex at ~1:5.
 Also read: FundingPips max allocation $400K across all models except Labs (Labs has its own $500K), so Flex x3 ($300K) fits.
+
+**CFDTREND FAIL: trend days can't be picked in advance with simple day filters.** Tested: recent trend-day share
+(20/60 days), recent volatility vs the year, strength of the morning drive, overnight gap size, and fading in choppy
+spells. Chosen only from past years, the filters earned $121K/yr vs $129K without (2019-26), and 2024-26 was lower
+($106K vs $114K). Only one filter ever got picked for FundingPips (fade when the last 20 days had < 30% trend days); it
+helped 2016-22 and hurt 2024-25. The book stays as is: trade every day, the big days pay for the small losses.

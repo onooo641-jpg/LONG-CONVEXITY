@@ -1,0 +1,26 @@
+CFDTREND: per program, 2016-23 worst-3 / mean of yearly $/yr for each filter (top 6 + NONE)
+  FundingPips 1-Step Flex: NONE 4,754 / 17,146; SW(20,0.3) 6,862 / 21,275; NONE 4,754 / 17,146; DRV(0.1) 4,276 / 17,589; TS(60,0.3) 3,798 / 16,791; SW(60,0.3) 2,607 / 16,704; GAPHI(0.1) 2,192 / 16,397
+  Funded Squad 1-Step Lite: NONE 12,698 / 31,158; NONE 12,698 / 31,158; DRV(0.05) 4,205 / 29,413; DRV(0.2) 3,375 / 20,603; SW(60,0.3) 3,281 / 25,324; DRV(0.1) 3,240 / 24,905; GAPHI(0.1) 363 / 26,349
+  Goat Premium 2-Step: NONE 2,244 / 6,159; NONE 2,244 / 6,159; DRV(0.1) 292 / 6,514; DRV(0.05) -537 / 5,830; TS(20,0.3) -722 / 3,162; DRV(0.15) -923 / 5,565; SW(60,0.35) -1,091 / 5,871
+
+1. Walk-forward (fresh accounts each year)
+  year  WF filters   WF none   picks
+  2019      32,509    70,877   FundingPips:GAPHI(0.1)  Funded:NONE  Goat:SW(60,0.35)
+  2020      73,091    92,998   FundingPips:SW(20,0.3)  Funded:GAPHI(0.5)  Goat:DRV(0.1)
+  2021     205,390   211,252   FundingPips:SW(20,0.3)  Funded:NONE  Goat:NONE
+  2022     267,679   241,969   FundingPips:SW(20,0.3)  Funded:NONE  Goat:NONE
+  2023      71,536    69,079   FundingPips:SW(20,0.3)  Funded:NONE  Goat:NONE
+  2024     184,573   193,391   FundingPips:SW(20,0.3)  Funded:NONE  Goat:NONE
+  2025      72,355    88,757   FundingPips:SW(20,0.3)  Funded:NONE  Goat:NONE
+  2026      60,566    60,566   FundingPips:NONE  Funded:NONE  Goat:NONE
+average 2019-26: filters 120,962  none 128,611  ratio 0.94; 2024-26: 105,831 vs 114,238
+
+2. Fixed pick on 2016-23, continuous windows
+  NONE (current book)    FundingPips:NONE, Funded:NONE, Goat:NONE
+                            99,174 /   179,318 /   129,105  cash 24-26 14,359
+                         years 16:53K 17:32K 18:188K 19:71K 20:93K 21:211K 22:242K 23:69K 24:193K 25:89K 26:61K
+  FIXED filters          FundingPips:SW(20,0.3), Funded:NONE, Goat:NONE
+                           113,498 /   191,575 /   121,674  cash 24-26 14,359
+                         years 16:75K 17:30K 18:187K 19:104K 20:118K 21:205K 22:268K 23:72K 24:185K 25:72K 26:73K
+
+VERDICT: (a) WF 120,962 vs 1.10 x 128,611 -> NOT met; (b) fixed 24-26 121,674 vs 142,016, cash 14,359 -> NOT met => no change
