@@ -1,13 +1,15 @@
-cfd62 https://help.fundingpips.com/hc/en-us/search?query=leverage: 200, text 5612
-cfd62 https://help.fundingpips.com/hc/en-us/search?query=Commission+Leverage: 200, text 5419
-cfd62 https://help.fundingpips.com/hc/en-us/search?query=Master+Account+leverage: 200, text 5752
-cfd62 https://help.fundingpips.com/hc/en-us/search?query=Expert+Advisor: 200, text 5467
-cfd62 https://help.fundingpips.com/hc/en-us/search?query=copy+trading: 200, text 5598
-cfd62 https://fundedsquad.com/faq: 404, text 6519
-cfd62 https://fundedsquad.com/terms-and-conditions: 404, text 6519
-cfd62 https://help.fundedsquad.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://help.fundedsquad.com/
-Call log:
-  - navigating to "https://help.fundedsquad.com/", waiting until "domcontentloaded"
-, text 0
-cfd62 https://finotivefunding.com/terms-and-conditions: 200, text 121867
-wrote prop7_render_cfd62.json.gz: 9 pages
+cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34501697434385.json: 200, text 87757
+cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/49580068780817.json: 200, text 30144
+cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/48636294148497.json: 200, text 27240
+cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles/34505029138449.json: 200, text 33672
+cfd63 https://help.fundingpips.com/api/v2/help_center/en-us/articles.json?per_page=100: 200, text 200000
+cfd63 https://fundedsquad.com/: 200, text 16780
+cfd63 https://fundedsquad.com/1-step: 200, text 12926
+cfd63 https://fundedsquad.com/faqs: 200, text 9821
+cfd63 https://fundedsquad.com/terms: 404, text 6519
+cfd63 https://fundedsquad.com/aml-anti-money-laundering-policy: 200, text 13145
+cfd63 https://fundedsquad.com/cookie-policy: 200, text 15248
+cfd63 https://fundedsquad.com/privacy-policy: 200, text 28525
+cfd63 https://fundedsquad.com/refund-policy: 200, text 9184
+cfd63 https://fundedsquad.com/terms-of-service: 200, text 22263
+wrote prop7_render_cfd63.json.gz: 14 pages
