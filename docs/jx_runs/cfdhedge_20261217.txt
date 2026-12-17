@@ -1,0 +1,21 @@
+CFDHEDGE: CFD $15K book (CFDSCALE f 0.125) kept flat against Z's opposite orders/positions. Z fills 2010-26: 2813.
+
+== CFDSCALE rules  ($/yr 2016-20 / 2021-23 / 2024-26, cash 2024-26)
+  none    105,538 /   148,706 /   159,088  cash 16,959
+  A        81,470 /    50,533 /   108,120  cash 12,294   [OD0950: closed early (if not stopped first) 1976, skipped 58; OD0945: closed early (if not stopped first) 1939, skipped 11; OD0935: closed early (if not stopped first) 1776]
+  B        79,268 /    42,772 /   110,969  cash 13,246   [OD0950: closed early (if not stopped first) 1976, followed Z 58; OD0945: closed early (if not stopped first) 1939, followed Z 11; OD0935: closed early (if not stopped first) 1776]
+  reading: A keeps 68% of 2024-26 -> run both (rule A)
+
+== official rules, news calendar, FP 1:20  ($/yr 2016-20 / 2021-23 / 2024-26, cash 2024-26)
+  none     91,443 /   133,706 /   140,709  cash 16,959
+  A        67,369 /    41,983 /   100,982  cash 12,294   [OD0950: closed early (if not stopped first) 1976, skipped 58; OD0945: closed early (if not stopped first) 1939, skipped 11; OD0935: closed early (if not stopped first) 1776]
+  B        65,895 /    33,158 /   102,944  cash 11,705   [OD0950: closed early (if not stopped first) 1976, followed Z 58; OD0945: closed early (if not stopped first) 1939, followed Z 11; OD0935: closed early (if not stopped first) 1776]
+  reading: A keeps 72% of 2024-26 -> run both (rule A)
+
+== official rules, news calendar, FP 1:5  ($/yr 2016-20 / 2021-23 / 2024-26, cash 2024-26)
+  none     61,891 /   109,791 /   120,928  cash 14,961
+  A        36,162 /    22,520 /    72,578  cash 10,296   [OD0950: closed early (if not stopped first) 1976, skipped 58; OD0945: closed early (if not stopped first) 1939, skipped 11; OD0935: closed early (if not stopped first) 1776]
+  B        34,655 /    18,364 /    77,368  cash 11,705   [OD0950: closed early (if not stopped first) 1976, followed Z 58; OD0945: closed early (if not stopped first) 1939, followed Z 11; OD0935: closed early (if not stopped first) 1776]
+  reading: A keeps 60% of 2024-26 -> run both (rule A)
+
+RE-RUN: identical
