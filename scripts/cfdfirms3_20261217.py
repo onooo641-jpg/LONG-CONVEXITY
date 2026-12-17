@@ -249,9 +249,6 @@ def rerun():
     summary(rows)
 
 
-if __name__ == "__main__":
-    {"run": run, "rerun": rerun, "lev": levctx}[os.environ.get("VMODE", "run")]()
-
 
 def levctx():
     """Addendum A: SIMILAR/PASS programs at index leverage min(modelled, 10) and min(modelled, 5), saved choice."""
@@ -279,3 +276,7 @@ def levctx():
         cells = [base[n]] + [out[cap][n] for cap in (10, 5)]
         print(f"  {n:58s} lev {orig[n][1]:>2d}: " + " | ".join(
             f"{x['r']['24-26'][0]:>8,.0f} {x['r']['24-26'][1]:>6,.0f} {x['verdict'][:7]:7s}" for x in cells))
+
+
+if __name__ == "__main__":
+    {"run": run, "rerun": rerun, "lev": levctx}[os.environ.get("VMODE", "run")]()
