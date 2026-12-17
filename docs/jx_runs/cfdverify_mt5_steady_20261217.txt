@@ -1,0 +1,78 @@
+##### ND100m (MT5 demo server export, run 50066015645)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/mt5_m1_to_parquet.py", line 53, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/mt5_m1_to_parquet.py", line 34, in main
+    d = pd.read_csv(src)
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1922, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 95, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 575, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdverify_us100_20261217.py", line 166, in <module>
+    {"v4": v4, "v3b": v3b, "steady": steady}[mode]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdverify_us100_20261217.py", line 120, in steady
+    import scripts.hedge2_20261217 as H
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/hedge2_20261217.py", line 14, in <module>
+    import scripts.compare_892_20261208 as C
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/compare_892_20261208.py", line 13, in <module>
+    import scripts.lucid_levers_879_20261208 as P879
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/lucid_levers_879_20261208.py", line 15, in <module>
+    import scripts.profit_levers_877_20261208 as P877  # noqa: I001  (sets the AUDITW/#875 model flags first)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/profit_levers_877_20261208.py", line 11, in <module>
+    import scripts.dt_activity_847_20261202 as DT
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/dt_activity_847_20261202.py", line 13, in <module>
+    import scripts.own_portfolio_822_20261201 as M  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/own_portfolio_822_20261201.py", line 26, in <module>
+    from scripts.marketmix_corrected_20261126 import LF, TS_CONS, R, capped
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/marketmix_corrected_20261126.py", line 25, in <module>
+    from scripts.manual_my_20261123 import m
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/manual_my_20261123.py", line 16, in <module>
+    T = trades(pd.read_parquet(D.PROCESSED_DIR / "ideas_orders_NQ.parquet"), D.load("1m"), 3)
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parquet.py", line 671, in read_parquet
+    return impl.read(
+           ~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parquet.py", line 253, in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ~~~~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<2 lines>...
+        mode="rb",
+        ^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/parquet.py", line 141, in _get_path_or_handle
+    handles = get_handle(
+        path_or_handle, mode, is_text=False, storage_options=storage_options
+    )
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/io/common.py", line 939, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/data/processed/ideas_orders_NQ.parquet'
