@@ -1,0 +1,51 @@
+NQ RTH by year: median range %, mean trend-ness |close-open|/range, share of trend days (>0.6)
+  2016  range 0.95%  trend 0.45  trend-days 32%  n 258
+  2017  range 0.66%  trend 0.45  trend-days 30%  n 257
+  2018  range 1.31%  trend 0.48  trend-days 37%  n 257
+  2019  range 0.94%  trend 0.45  trend-days 33%  n 258
+  2020  range 1.75%  trend 0.49  trend-days 36%  n 259
+  2021  range 1.22%  trend 0.51  trend-days 43%  n 258
+  2022  range 2.20%  trend 0.54  trend-days 45%  n 258
+  2023  range 1.28%  trend 0.49  trend-days 40%  n 257
+  2024  range 1.15%  trend 0.47  trend-days 37%  n 259
+  2025  range 1.15%  trend 0.48  trend-days 34%  n 257
+  2026  range 1.28%  trend 0.46  trend-days 32%  n 213
+
+FundingPips OD575 f.125 k8: per year trades, win %, avg R, total R, best-5 trades share of total R, total R without best 5
+  2016  n 254  win 19%  avgR +0.194  totR   +49.2  best5   40.0  rest    +9.2
+  2017  n 256  win 20%  avgR +0.237  totR   +60.6  best5   40.0  rest   +20.6
+  2018  n 256  win 16%  avgR +0.093  totR   +23.9  best5   40.0  rest   -16.1
+  2019  n 256  win 20%  avgR +0.303  totR   +77.6  best5   40.0  rest   +37.6
+  2020  n 259  win 18%  avgR +0.054  totR   +14.0  best5   40.0  rest   -26.0
+  2021  n 257  win 22%  avgR +0.349  totR   +89.7  best5   40.0  rest   +49.7
+  2022  n 258  win 21%  avgR +0.254  totR   +65.5  best5   40.0  rest   +25.5
+  2023  n 257  win 18%  avgR +0.125  totR   +32.1  best5   40.0  rest    -7.9
+  2024  n 257  win 22%  avgR +0.503  totR  +129.3  best5   40.0  rest   +89.3
+  2025  n 257  win 21%  avgR +0.200  totR   +51.3  best5   40.0  rest   +11.3
+  2026  n 213  win 19%  avgR +0.103  totR   +21.9  best5   40.0  rest   -18.1
+
+Funded Squad OD590 f.125 k8: per year trades, win %, avg R, total R, best-5 trades share of total R, total R without best 5
+  2016  n 257  win 17%  avgR +0.047  totR   +12.2  best5   40.0  rest   -27.8
+  2017  n 255  win 19%  avgR +0.092  totR   +23.6  best5   40.0  rest   -16.4
+  2018  n 254  win 20%  avgR +0.376  totR   +95.6  best5   40.0  rest   +55.6
+  2019  n 257  win 21%  avgR +0.120  totR   +30.9  best5   40.0  rest    -9.1
+  2020  n 259  win 20%  avgR +0.099  totR   +25.6  best5   40.0  rest   -14.4
+  2021  n 258  win 23%  avgR +0.330  totR   +85.2  best5   40.0  rest   +45.2
+  2022  n 258  win 21%  avgR +0.300  totR   +77.4  best5   40.0  rest   +37.4
+  2023  n 257  win 16%  avgR -0.000  totR    -0.0  best5   40.0  rest   -40.0
+  2024  n 259  win 21%  avgR +0.258  totR   +66.8  best5   40.0  rest   +26.8
+  2025  n 257  win 21%  avgR +0.061  totR   +15.8  best5   40.0  rest   -24.2
+  2026  n 213  win 18%  avgR -0.030  totR    -6.4  best5   40.0  rest   -46.4
+
+Goat ORB615 f.15 k3: per year trades, win %, avg R, total R, best-5 trades share of total R, total R without best 5
+  2016  n 228  win 29%  avgR +0.035  totR    +8.0  best5   15.0  rest    -7.0
+  2017  n 220  win 26%  avgR -0.038  totR    -8.4  best5   15.0  rest   -23.4
+  2018  n 234  win 29%  avgR +0.021  totR    +4.8  best5   15.0  rest   -10.2
+  2019  n 203  win 32%  avgR +0.169  totR   +34.4  best5   15.0  rest   +19.4
+  2020  n 225  win 31%  avgR +0.093  totR   +20.9  best5   15.0  rest    +5.9
+  2021  n 221  win 31%  avgR +0.100  totR   +22.1  best5   15.0  rest    +7.1
+  2022  n 226  win 32%  avgR +0.126  totR   +28.4  best5   15.0  rest   +13.4
+  2023  n 225  win 32%  avgR +0.156  totR   +35.1  best5   15.0  rest   +20.1
+  2024  n 227  win 29%  avgR +0.056  totR   +12.8  best5   15.0  rest    -2.2
+  2025  n 220  win 33%  avgR +0.049  totR   +10.8  best5   15.0  rest    -4.2
+  2026  n 190  win 29%  avgR +0.090  totR   +17.1  best5   15.0  rest    +2.1
