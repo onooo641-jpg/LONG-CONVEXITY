@@ -125,7 +125,7 @@ def daily(evs, lo, hi):
     if not evs:
         return np.zeros(len(idx), dtype=np.float32)
     t = pd.DatetimeIndex([pd.Timestamp(x).tz_localize(None) if pd.Timestamp(x).tzinfo else pd.Timestamp(x) for x, _ in evs])
-    t = t.clip(idx[0], idx[-1]).normalize()
+    t = pd.DatetimeIndex(np.clip(t.values, idx[0].to_datetime64(), idx[-1].to_datetime64())).normalize()
     e = pd.Series([a for _, a in evs], index=t).groupby(level=0).sum().reindex(idx, fill_value=0.0)
     return e.values.astype(np.float32)
 
