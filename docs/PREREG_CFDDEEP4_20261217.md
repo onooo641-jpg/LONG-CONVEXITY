@@ -175,3 +175,9 @@ caveat): no consistency rule, payout cap or minimum days modelled; ~29-35 purcha
 the figure again (WSFunded Instant Pro 48K of 56K): the money is the account structure, not the signal.
 Combinations among these 16 only (one account each): $15K budget -> $228K/yr 2024-26 on $10.5K cash; this depends on the
 three instants. The pre-registered union with all passes is Part L.
+
+Addendum D note on Part L (before running Part L): with 49 PASS programs the full multiset enumeration (~26M books) is
+too large, so the screen is a beam search per budget: start from single accounts, add one account at a time up to 6
+(caps as Addendum C), keep the 3,000 best books by summed 2016-20 + 2021-23 $/yr among those with worst dip <= 1.05 x
+budget, and collect every book meeting the full rule (both windows >= 0) into the top 30, which are re-scored exactly
+(`combo_line`). Several programs of one firm may be combined (as in CFDDEEP2-U); the per-program caps still apply.

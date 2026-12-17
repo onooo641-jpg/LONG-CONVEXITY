@@ -17,6 +17,7 @@ import scripts.cfddeep2_20261217 as D2
 import scripts.cfddeep2_union_20261217 as U
 import scripts.cfddeep3_20261217 as N
 import scripts.cfddeep4f_20261217 as F
+import scripts.cfddeep4g_20261217 as G
 import scripts.cfddeep_firms_20261217 as FF
 
 WIN = D2.WIN
@@ -41,7 +42,23 @@ PF = {
     "BrightFunded 2-Step Bright 100K": (("OD0950", 20, 6, 955), .01),
     "Tradeify FX Direct 100K": (("OD0950", 20, 6, 955), .01),
 }
-BOOK = {**U.P, **PF}
+# Addendum D passes (cfddeep4g output)
+PG = {
+    "Finotive 1-Phase 100K": (("OD0950", 20, 6, 955), .01),
+    "Finotive 1-Phase Pro 100K": (("OD1000", 20, 6, 955), .01),
+    "Finotive 2-Phase 100K": (("OD0950", 20, 6, 955), .01),
+    "Finotive 2-Phase Pro 100K": (("OD0950", 20, 6, 955), .01),
+    "Audacity Ability One 100K [flag: Malaysia unread]": (("OD0950", 20, 6, 955), .01),
+    "Crypto Fund Trader 2-Phase 100K [flag]": (("OD0950", 20, 6, 955), .01),
+    "Crypto Fund Trader 1-Phase 100K [flag]": (("OD0945", 30, 6, 955), .01),
+    "FundedElite 1-Step 100K [flag]": (("OD0950", 20, 6, 955), .01),
+    "FundedElite 2-Step 100K [flag]": (("OD0950", 20, 6, 955), .01),
+    "Blueberry 1-Step Classic 100K [flag]": (("OD0950", 20, 6, 955), .01),
+    "Blueberry Prime 2-Step 100K [flag]": (("OD0950", 20, 6, 955), .01),
+    "Leveraged ONE 1-Step 100K [flag]": (("OD1100", 15, 6, 955), .01),
+    "Leveraged Instant 100K [flag]": (("OD1100", 15, 3, 955), .01),
+}
+BOOK = {**U.P, **PF, **PG}
 
 # PFM discount price on 2026-12-17 (None = no discount shown -> list fee kept)
 PROMO = {
@@ -55,6 +72,10 @@ PROMO = {
     "Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)": 359.10 * H, "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": 269.10 * H,
     "WSFunded Classic 2-Phase 100K": 253.35, "WSFunded Ultra 2-Phase 100K": 238.05, "WSFunded Instant Pro 100K": 224.55,
     "Tradeify FX Direct 100K": 499.50,
+    "Finotive 1-Phase 100K": 227.50, "Finotive 1-Phase Pro 100K": 319.90, "Finotive 2-Phase 100K": 208.25, "Finotive 2-Phase Pro 100K": 260.40,
+    "Audacity Ability One 100K [flag: Malaysia unread]": 559.20, "Crypto Fund Trader 2-Phase 100K [flag]": 528.00,
+    "Crypto Fund Trader 1-Phase 100K [flag]": 759.20, "Blueberry 1-Step Classic 100K [flag]": 423.50, "Blueberry Prime 2-Step 100K [flag]": 625.10,
+    "Leveraged ONE 1-Step 100K [flag]": 150.40, "Leveraged Instant 100K [flag]": 399.20,
 }
 # PFM list price by size (50K, 100K, 200K; None = not listed)
 SIZES = {
@@ -72,6 +93,12 @@ SIZES = {
     "Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)": (229 * H, 399 * H, None),
     "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (179 * H, 299 * H, None), "Tradeify FX Direct 100K": (579, 999, None),
     "WSFunded Classic 2-Phase 100K": (319, 563, None), "WSFunded Instant Pro 100K": (299, 499, None), "WSFunded Ultra 2-Phase 100K": (299, 529, None),
+    "Finotive 1-Phase 100K": (450, 650, 1160), "Finotive 1-Phase Pro 100K": (514, 914, 1799), "Finotive 2-Phase 100K": (440, 595, 995),
+    "Finotive 2-Phase Pro 100K": (469, 744, 1484), "Audacity Ability One 100K [flag: Malaysia unread]": (399, 699, None),
+    "Crypto Fund Trader 2-Phase 100K [flag]": (389, 660, 1250), "Crypto Fund Trader 1-Phase 100K [flag]": (495, 949, 1999),
+    "FundedElite 1-Step 100K [flag]": (329, 569, 1085), "FundedElite 2-Step 100K [flag]": (329, 519, 989),
+    "Blueberry 1-Step Classic 100K [flag]": (340, 605, 1210), "Blueberry Prime 2-Step 100K [flag]": (434, 893, None),
+    "Leveraged ONE 1-Step 100K [flag]": (99, 188, 399), "Leveraged Instant 100K [flag]": (299, 499, None),
 }
 CAP3 = ("FTMO", "FundingPips")
 BUDGETS = (5000, 10000, 15000, 20000, 30000)
@@ -109,44 +136,40 @@ def screen(M, A, yrs):
     return P[:, -1] / yrs, np.maximum((pk - P).max(axis=1), 0)
 
 
-def chunks(m, caps, tot=6, size=100_000):
-    buf = []
-    for r in range(1, tot + 1):
-        for c in it.combinations_with_replacement(range(m), r):
-            v = np.bincount(c, minlength=m)
-            if (v > caps).any():
-                continue
-            buf.append(v)
-            if len(buf) == size:
-                yield np.array(buf, dtype=np.float32)
-                buf = []
-    if buf:
-        yield np.array(buf, dtype=np.float32)
+BEAM = 3000
 
 
 def combos(book, names, caps, label):
     caps = np.array(caps)
+    m = len(names)
     mats, yrs = {}, {}
     for w in SEL:
         lo, hi = WIN[w]
         mats[w] = np.stack([daily(book[n][w][4], lo, hi) for n in names])
         yrs[w] = (pd.Timestamp(hi) - pd.Timestamp(lo)).days / 365.25
-    top = {b: [] for b in BUDGETS}
-    total = 0
-    for M in chunks(len(names), caps):
-        total += len(M)
-        s1, s2 = screen(M, mats["16-20"], yrs["16-20"]), screen(M, mats["21-23"], yrs["21-23"])
-        fit = s1[0] + s2[0]
-        dip = np.maximum(s1[1], s2[1])
-        base = (s1[0] >= 0) & (s2[0] >= 0)
-        for bud in BUDGETS:
-            idx = np.where(base & (dip <= bud * 1.05))[0]
-            idx = idx[np.argsort(-fit[idx])][:30]
-            top[bud] = sorted(top[bud] + [(float(fit[i]), tuple(int(x) for x in M[i])) for i in idx], key=lambda x: -x[0])[:30]
-    print(f"\n== {label}: {total:,} multisets of {len(names)} programs (<= 6 accounts); chosen on 2016-23, 2024-26 read once")
+    print(f"\n== {label}: beam search over {m} programs (<= 6 accounts, beam {BEAM}); chosen on 2016-23, 2024-26 read once")
+    eye = np.eye(m, dtype=np.float32)
     for bud in BUDGETS:
+        beam = np.zeros((1, m), dtype=np.float32)
+        top = {}
+        for _ in range(6):
+            M = (beam[:, None, :] + eye[None, :, :]).reshape(-1, m)
+            M = M[(M <= caps).all(axis=1)]
+            M = np.unique(M, axis=0)
+            s1, s2 = screen(M, mats["16-20"], yrs["16-20"]), screen(M, mats["21-23"], yrs["21-23"])
+            fit = s1[0] + s2[0]
+            keep = np.maximum(s1[1], s2[1]) <= bud * 1.05
+            full = keep & (s1[0] >= 0) & (s2[0] >= 0)
+            for i in np.where(full)[0]:
+                top[tuple(int(x) for x in M[i])] = float(fit[i])
+            if len(top) > 300:
+                top = dict(sorted(top.items(), key=lambda kv: -kv[1])[:30])
+            idx = np.where(keep)[0]
+            beam = M[idx[np.argsort(-fit[idx])][:BEAM]]
+            if not len(beam):
+                break
         best = None
-        for _, cnt in top[bud]:
+        for cnt, _ in sorted(top.items(), key=lambda kv: -kv[1])[:30]:
             sub = [(names[j], c) for j, c in enumerate(cnt) if c]
             st = {w: D2.combo_line([book[n][w][4] for n, c in sub for _ in range(c)], *WIN[w]) for w in WIN}
             if st["16-20"][0] < 0 or st["21-23"][0] < 0 or max(st["16-20"][1], st["21-23"][1]) > bud:
@@ -166,6 +189,7 @@ def combos(book, names, caps, label):
 def main() -> int:
     FF.FIRMS.update(N.NEW)
     FF.FIRMS.update(F.NEWF)
+    FF.FIRMS.update(G.NEWG)
     D2.C.init()
     print("CFDDEEP4 Part L: setup levers on the PASS book. Per account $/yr 2016-20 / 2021-23 / 2024-26, cash = 2024-26 worst dip.\n")
     book = {n: D2.detail(n, c, rk, events=True) for n, (c, rk) in BOOK.items()}
