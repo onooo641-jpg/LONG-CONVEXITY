@@ -1,10 +1,32 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.10: OD + ORB modes, never-opposite link). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.20: OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
-## Current settings (2026-12-17): steady per-account choice + never-opposite link
+## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
+Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from
+`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125, `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0.
+Set `InpIsFunded` = false on the challenge, true once funded. `InpMinHoldSec` = 60 only where the firm bans trades closed
+inside 60 s; then the bot places no stop/target for 60 s (a broker stop at 5 x the stop distance stays on as a crash
+guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or target, else places them.
+
+| Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
+|---|---|---|---|---|---|
+| Finotive 1-Phase Pro | 935 | 0 (= 1.0) | 0 | 39,806 | 3,656 |
+| WSFunded Ultra 2-Phase | 935 | 1.5 | 60 | 37,646 | 3,174 |
+| Finotive 1-Phase | 935 | 0 (= 1.0) | 0 | 36,102 | 3,250 |
+| FXIFY Pro 2-Step | 935 | 1.25 | 0 | 30,916 | 5,391 |
+| FunderPro Classic | 935 | 1.5 | 0 | 29,233 | 4,583 |
+| Hola Prime 1-Step Fly | 935 | 0 (= 1.0) | 0 | 29,080 | 3,132 |
+| FundingPips 1-Step Flex | 935 | 1.5 | 0 | 22,896 | 1,332 |
+| Funded Squad 1-Step Lite (low priority) | 950 | 0 (= 1.0) | 60 | 20,220 | 8,019 |
+
+Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With the hold on, the journal shows a
+"hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.
+Open rule points before buying are in `docs/NOTES_JX.md` (render cfd68).
+
+## Earlier settings (2026-12-17 morning): steady per-account choice + never-opposite link
 The $15K book is 6 accounts: FundingPips x3, Funded Squad, TFW, Goat (Finotive is priced but not in it).
 Source: `docs/PREREG_CFDBEST_20261217.md` Addendum A (each account's own setting, chosen on 2016-23 by the mean of its
 3 worst years; re-run identical) and `docs/PREREG_HEDGE2_20261217.md` rule C (PASS, re-run identical): $15K book +

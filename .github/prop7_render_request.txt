@@ -1,1 +1,1 @@
-firm:cfd68 wait:dom pause:6
+firm:cfd69 wait:dom pause:10
