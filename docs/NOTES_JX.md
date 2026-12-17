@@ -2482,3 +2482,29 @@ Haircut: 29% over 2019-26, 45% in 2019-23, none in 2024-26 (the rule had already
 One losing walk-forward year (2020, -$9K). Planning figure: ~$95K-128K/yr instead of $161K (the $161K uses accounts that
 carry over across the whole 2024-26 window; yearly fresh accounts give $127K for the same picks).
 Raw: `docs/jx_runs/cfdwf_20261217.txt`.
+
+**5. Unconfirmed rules (official pages, renders cfd62/cfd63, read 2026-12-17).**
+- FundingPips 1 Step Flex (help article, edited 2026-12-15): indices 1:20 on Standard accounts (1:5 Swing/Swap-free),
+  BUT since 16 Mar 2026 Master (funded) accounts use "temporary Dynamic Leverage" on indices: 0-0.05 lots 1:50 ... 0.25-0.50
+  lots 1:10, above 0.50 lots 1:5, tiers cumulative. Our positions are many lots, so the funded account is effectively 1:5.
+  Re-priced with FundingPips at 1:5 (evaluation also at 1:5: slightly conservative): FundingPips $37,949 -> $20,997 per
+  account 2024-26 (16-20: $10,185). Own EA allowed; copying between own FP accounts allowed (Trade Copier article).
+- TFW Rapid PRO: EA needs pre-approval from TFW before use on a funded account, and "identical trade patterns across
+  multiple accounts" counts as copy trading (banned on funded). Needs contact with TFW, so per the no-email rule: OUT.
+- Funded Squad: 1-Step Lite official table confirmed (8% target, 3% daily, 7% static, EAs allowed, on demand, no
+  consistency). Terms 4.4 ban "arbitraging between challenge accounts or other accounts" and "using different strategies
+  for assessments and funded accounts" (we use one strategy: fine). Help-centre max-risk, lot-limit and 60-second rules
+  requested (render cfd64).
+- Goat: own EA only (proof of ownership), $4K daily profit cap already in the model.
+
+Book under confirmed rules ($/yr 2016-20 / 2021-23 / 2024-26, cash 2024-26):
+
+| book | 16-20 | 21-23 | 24-26 | cash |
+|---|---|---|---|---|
+| as modelled before (FP 1:20, with TFW) | 121,141 | 177,863 | 161,503 | 17,055 |
+| FP 1:5, with TFW | 81,519 | 161,985 | 110,650 | 13,059 |
+| FP 1:5, no TFW (confirmed rules) | 68,427 | 143,013 | 98,379 | 8,527 |
+| FP 1:20, no TFW | 108,049 | 158,891 | 149,233 | 12,523 |
+
+Together with the walk-forward haircut (none in 2024-26, ~29% over 2019-26), the planning figure for the CFD book on
+NQ prices is roughly $70K-100K/yr, before real CFD prices (test 1, running) and payout risk.
