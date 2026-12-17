@@ -58,3 +58,19 @@ day range, the leverage cap binds below about 1:7, so the figures depend on it. 
 re-priced with its saved choice at index leverage min(modelled, 10) and min(modelled, 5); report 2024-26 $/yr, cash,
 ratio and whether C1-C4 still hold. Verdicts above are not changed by this context; a program's official leverage, once
 read (render cfd67), decides which column applies.
+
+## Rule facts read after the run (render cfd67, `data/public/prop7_render_cfd67.json.gz`)
+- WSFunded (official help article, 10 Nov 2026): indices 1:10 on all 1-phase plans (RAPID, FLASH, POWER), 1:20 on CLASSIC
+  (2-phase); ULTRA row cut off in the render (PFM: 2-step 1:20). -> WSFunded Rapid at its official 1:10 FAILS C2.
+- Atmos (official help): indices 1:10 on 2-Step Standard and Instant; "EAs are allowed". Modelled at 1:8, so conservative.
+- FXIFY (PFM leverage table): indices 1:10 on 1-step and 2-step -> FXIFY 1-Phase Static FAILS C2 at 1:10; Pro 2-Step stays
+  SIMILAR. EA pre-approval still open (Stage 0).
+- Finotive (PFM leverage table): indices 1:10 on 1-step and 2-step (1:5 instant). At 1:10, 1-Phase and 1-Phase Pro stay
+  SIMILAR; **2-Phase Pro (in the current book) misses C2 by $186/yr** (NQ 2013-15 -186) -> swap it for 1-Phase Pro.
+- Hola Prime (PFM): indices 1:20 on 1-step/2-step (official site 429 again; EA add-on price still unknown).
+- Leveraged (PFM): indices 1:8 (between the 1:10 SIMILAR and 1:5 PASS columns). Official site timed out.
+- Monevis: homepage shows 1:6 only for the $3K Instant plan; 1-Step index leverage not on an official page (third-party
+  1:20). At 1:10 it stays SIMILAR ($36.0K), at 1:5 too ($20.0K).
+- FunderPro T&C: bans EAs that replicate trades among multiple clients and third-party tick/HFT EAs (own EA not banned);
+  Malaysia status is broker-decided (unknown-current). No index leverage found (1:10 column: $24.9K SIMILAR).
+These use the Addendum A columns already computed; no re-pricing was needed.
