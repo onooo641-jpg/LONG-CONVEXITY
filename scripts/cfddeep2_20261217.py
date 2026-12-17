@@ -24,7 +24,8 @@ KS = (1, 1.5, 2, 3, 4, 6)
 FLATS = (660, 720, 810, 955)
 R_FREE = (.005, .0075, .01)
 R_CAP = (.005, .0075)
-PROGS = [n for n in FF.FIRMS if n not in ("FT+ 1-Step Express 100K",)]
+# Addendum A: ThinkCapital Bolt OUT (official ToS: EAs cannot be deployed on any account); Lark OUT (no MT4/MT5/API)
+PROGS = [n for n in FF.FIRMS if n not in ("FT+ 1-Step Express 100K", "ThinkCapital Bolt 100K", "Lark 1-Step Max 100K")]
 
 
 def risks(n):

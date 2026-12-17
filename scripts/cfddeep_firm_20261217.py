@@ -43,6 +43,8 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     phases = F["evals"] + [fu]
 
     def floor(P):
+        if P is fu and fu.get("floor_after_pay") is not None and st["npay"] >= 1:
+            return fu["floor_after_pay"] * size      # e.g. E8 Pro: static floor moves to the start after the 1st payout
         if not P.get("trail", False):
             return -P["dd"] * size
         if st["locked"]:
@@ -98,11 +100,12 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
             buys += 1
             new_account()
             continue
-        st["bal"] += net[i]
+        nv = min(net[i], P["day_cap"] * size) if P.get("day_cap") else net[i]   # only day_cap of a day's profit counts
+        st["bal"] += nv
         st["peak"] = max(st["peak"], st["bal"])
         maybe_lock(P)
         st["days"] += 1
-        st["best"] = max(st["best"], net[i])
+        st["best"] = max(st["best"], nv)
         if not funded:
             if st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0):
                 st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0)
@@ -111,7 +114,7 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
             continue
         if fu["mode"][0] == "ondemand":
             _, qdays, qpct, thr = fu["mode"]
-            if net[i] >= qpct * size:
+            if nv >= qpct * size:
                 st["qd"] += 1
             if (st["qd"] >= qdays and st["bal"] >= max(thr, fu.get("min_pay", 0.0)) * size
                     and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"])):

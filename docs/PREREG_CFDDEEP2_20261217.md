@@ -44,3 +44,16 @@ elsewhere are flagged, not modelled.
 
 Executable replay: every number comes from the day-by-day simulator (`scripts/cfddeep_firm_20261217.py`, self-tested
 against the TFW and OFP simulators). Re-run identical for any PASS. Ledger, CANDIDATES (CFDDEEP2), NOTES_JX.
+
+## Addendum A (2026-12-17, after the first run `docs/jx_runs/cfddeep2_20261217_v1.txt`, from the official renders `cfd49`/`cfd50`)
+Official pages read after run 1 change three inputs; the run is repeated with them (grid, selection, gates unchanged):
+1. **ThinkCapital Bolt OUT**: ToS (i): "Expert advisors are allowed in principle but cannot currently be deployed on any
+   account, because the ThinkMarkets app does not support automated trading".
+2. **Lark 1-Step Max OUT**: no MT4/MT5 and no public API (Stage 0 notes); an own bot cannot run.
+3. **E8 Pro rules** (help article 15274219): only 2% of the initial balance per day counts toward the target and the
+   profit (modelled: a day's counted profit = min(net, 2%)); the 8% static floor moves to the initial balance after the
+   first payout (modelled); each payout pays 50% of the profit, 50% stays as buffer (already modelled); copy trading
+   across one's own accounts is allowed; one strategy per user; EAs allowed.
+Also confirmed (official): FTMO 1-Step 100K €499 list (€399 promo), 10% target, 3% daily, 10% max loss, best day 50%,
+90%; FTMO "risk management rules" ask for consistent position sizes (constant-risk bot fits). The5ers T&C ban one-sided
+bets and EAs whose source the trader does not own (own EA fits); one $100K High Stakes account per trader.
