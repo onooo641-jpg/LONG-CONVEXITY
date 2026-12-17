@@ -1,22 +1,4 @@
-cfd55 https://propfirmmatch.com/prop-firm-challenges/wsfunded-instant-funded-pro-100k: 200, text 2616
-cfd55 https://propfirmmatch.com/prop-firm-challenges/funding-pips-zero-instant-100k: 404, text 1007
-cfd55 https://propfirmmatch.com/prop-firm-challenges/fundingpips-zero-instant-100k: 200, text 2162
-cfd55 https://propfirmmatch.com/prop-firm-challenges/goat-funded-trader-hero-no-evaluation-100k: 200, text 2474
-cfd55 https://propfirmmatch.com/prop-firm-challenges/leveraged-instant-instant-funding-100k: 200, text 2440
-cfd55 https://propfirmmatch.com/prop-firm-challenges/finotive-funding-1-phase-challenge-1-step-100k: 200, text 2356
-cfd55 https://propfirmmatch.com/prop-firm-challenges/finotive-funding-2-phase-challenge-2-step-100k: 200, text 2357
-cfd55 https://propfirmmatch.com/prop-firm-challenges/tradeify-fx-direct-instant-funding-100k: 200, text 2463
-cfd55 https://propfirmmatch.com/prop-firm-challenges/funding-pips-flex-1-step-100k: 404, text 1007
-cfd55 https://propfirmmatch.com/prop-firm-challenges/goat-funded-trader-goat-2-steps-100k: 200, text 2451
-cfd55 https://wsfunded.com/en/faq: 200, text 6005
-cfd55 https://wsfunded.com/en/: 200, text 13565
-cfd55 https://wsfunded.com/en/instant-funding: 404, text 4471
-cfd55 https://fundingpips.com/zero: 429, text 133
-cfd55 https://fundingpips.com/: 429, text 133
-cfd55 https://help.fundingpips.com/en/: 404, text 4133
-cfd55 https://help.fundingpips.com/en/collections/zero: 404, text 4133
-cfd55 https://goatfundedtrader.com/hero: 404, text 612
-cfd55 https://help.goatfundedtrader.com/en/: 200, text 1824
-cfd55 https://finotivefunding.com/instant-funding: 200, text 6711
-cfd55 https://finotivefunding.com/challenge: 200, text 7121
-wrote prop7_render_cfd55.json.gz: 21 pages
+cfd56a https://wsfunded.com/en/faq: 200, text 6560
+cfd56b https://wsfunded.com/en/: 200, text 18667
+cfd56c https://help.goatfundedtrader.com/en/: 200, text 35700
+wrote prop7_render_cfd56a_cfd56b_cfd56c.json.gz: 3 pages
