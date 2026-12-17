@@ -2603,3 +2603,8 @@ together, and firm/payout risk grows with size.
 - 2026-12-17 Bot v1.20/1.21 (compiled clean): first-minute hold (`InpMinHoldSec`), challenge/funded risk
   (`InpEvalRiskPct`, `InpIsFunded`), firm leverage cap (`InpMaxLev`), skip days with news inside the holding window
   (`InpNewsHold`). Settings table in `docs/CFD_EA_SETUP.md`.
+- 2026-12-17 US100 real-price check (CFDVERIFY Addendum C, kill-only, on the finished Dukascopy chunks 2023-07..2026-10):
+  **survives**. 2024-26 steady $15K book at measured spread + 0.5 pts: US100 $167,189/yr vs NQ $161,503 same code (104%);
+  measured 09:30-10:00 spread 1.1-1.5 points; trade direction same as NQ on 97.8-99.6% of days. Only 2024-26 could be
+  judged; 2012-23 follow when the restarted full fetch ends (a chunk-write bug in the fetcher was found and fixed; the
+  first run would have produced no file). No pass from this alone: the demo is still required.
