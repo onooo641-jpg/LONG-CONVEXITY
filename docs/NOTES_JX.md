@@ -2556,3 +2556,12 @@ Also read: FundingPips max allocation $400K across all models except Labs (Labs 
 spells. Chosen only from past years, the filters earned $121K/yr vs $129K without (2019-26), and 2024-26 was lower
 ($106K vs $114K). Only one filter ever got picked for FundingPips (fade when the last 20 days had < 30% trend days); it
 helped 2016-22 and hurt 2024-25. The book stays as is: trade every day, the big days pay for the small losses.
+
+**CFDMORE (exits, markets) FAIL, one useful side result.**
+- Exits: break-even and trailing stops cut the big trend days and lose money; a midday time stop changes little; adding a
+  second unit to winners raised the 2019-26 walk-forward 12% but made 2024-26 lower ($121K vs $129K) and needs $24K cash.
+- Markets: putting some accounts on S&P 500 / Dow instead of Nasdaq gave 0.83x on walk-forward and a losing 2026.
+- Side result (not the pre-registered question): with the never-opposite rule between the 6 CFD accounts (which the
+  firms require anyway and HEDGELINK enforces), the all-Nasdaq book is $100,678 / $174,703 / $142,693 per year
+  (2016-20 / 2021-23 / 2024-26), cash $13,662, vs $129,105 without the rule: the later account skips trades that go
+  against an earlier open one. Planning figure for the book: ~$129-143K/yr 2024-26 on NQ prices.

@@ -1,0 +1,32 @@
+B. settings per market (steady rule, 2016-23):
+  NQ: FundingPips OD575 f 0.125 k 8; Funded OD590 f 0.125 k 8; Goat ORB615 f 0.15 k 3
+  ES: FundingPips OD590 f 0.2 k 8; Funded ORB615 f 0.125 k 8; Goat ODT630 f 0.2 k 2
+  YM: FundingPips ORB615 f 0.125 k 4; Funded ODF590 f 0.1 k 8; Goat ORB615 f 0.125 k 2
+
+top assignments by 2016-23 worst-3 / mean (with never-opposite rule), 24-26, cash 24-26:
+  FP:NQ/NQ/ES FS:ES/ES GT:YM            46,229 /    96,753  24-26   129,482  cash   9,859
+  FP:NQ/NQ/ES FS:ES/ES GT:NQ            45,576 /    95,038  24-26   125,461  cash  11,253
+  FP:NQ/NQ/NQ FS:NQ/NQ GT:NQ            44,872 /   117,333  24-26   142,693  cash  13,662
+  FP:NQ/NQ/NQ FS:NQ/ES GT:NQ            43,767 /   110,619  24-26   137,283  cash  11,443
+  FP:NQ/NQ/NQ FS:NQ/ES GT:YM            43,437 /   110,022  24-26   142,184  cash  11,443
+  FP:NQ/ES/ES FS:ES/ES GT:YM            42,971 /    93,377  24-26   116,273  cash  11,191
+  FP:NQ/NQ/ES FS:NQ/ES GT:NQ            42,494 /   100,138  24-26   107,245  cash  12,743
+  FP:NQ/ES/ES FS:ES/ES GT:NQ            42,318 /    91,662  24-26   112,251  cash  12,585
+  FP:NQ/NQ/NQ FS:NQ/NQ GT:NQ            44,872 /   117,333  24-26   142,693  cash  13,662
+
+walk-forward:
+  2019     38,011 vs all-NQ     75,371   FP:YM/YM/YM FS:NQ/NQ GT:YM
+  2020    128,567 vs all-NQ     98,749   FP:NQ/NQ/ES FS:ES/ES GT:NQ
+  2021    142,843 vs all-NQ    211,252   FP:NQ/NQ/ES FS:ES/ES GT:NQ
+  2022    165,183 vs all-NQ    241,856   FP:NQ/NQ/ES FS:ES/ES GT:NQ
+  2023     51,034 vs all-NQ     46,421   FP:NQ/NQ/ES FS:ES/ES GT:NQ
+  2024    176,817 vs all-NQ    226,318   FP:NQ/NQ/ES FS:ES/ES GT:YM
+  2025    150,631 vs all-NQ     58,373   FP:NQ/NQ/ES FS:ES/ES GT:YM
+  2026    -12,029 vs all-NQ     49,859   FP:NQ/NQ/ES FS:ES/ES GT:YM
+
+WF 2019-26 105,132 vs all-NQ 126,025 (0.83x)
+  all-NQ: 100,678 / 174,703 / 142,693  cash 24-26 13,662
+     years 16:53K 17:35K 18:177K 19:75K 20:99K 21:211K 22:242K 23:46K 24:226K 25:58K 26:50K
+  FIXED FP:NQ/NQ/ES FS:ES/ES GT:YM: 84,555 / 131,898 / 129,482  cash 24-26 9,859
+     years 16:31K 17:48K 18:116K 19:72K 20:135K 21:154K 22:158K 23:60K 24:177K 25:151K 26:-12K
+VERDICT B: no change
