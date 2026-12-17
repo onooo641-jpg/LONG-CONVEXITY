@@ -1,0 +1,52 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+CFDDEEP Stage 2: config search per CFD program (docs/PREREG_CFDDEEP_20261217.md).
+Per account, $/yr after fees and 80% split, FX 1.5%; chosen on mean(2016-20, 2021-23) with both >= 0 (ODF excluded); 2024-26 read once.
+
+== TFW Rapid PRO 100K  (1440 cells, 807 with 2016-20 and 2021-23 >= 0)
+  chosen: OD1000 S=45 k=3 flat 12:00 risk 0.90%   (2963 trades, own capital $-3,842/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  list $1,133    1x    7,948   18,112    5,964  11,261   53%
+  list $1,133    2x    4,969   13,861    4,823  12,394   39%
+  code $679      1x   11,882   23,632   12,928   5,432  238%
+  code $679      2x    8,813   19,977   12,103   6,111  198%
+  neighbours (17) median 2024-26: $7,204; top-20 by 2016-23, median 2024-26: $7,028
+  in-sample ceiling (2024-26 best, context only): ('PD0945', 45, 3, 955) risk 0.90%: $28,791
+  ODF control best on 2016-23: ('ODF1000', 45, 3, 720) risk 0.90%: $7,948 / $18,112 / $5,964
+  top 5 by 2016-23: OD1000 S45 k3 f720 r0.90% -> 24-26 $5,964; OD1030 S45 k3 f720 r0.90% -> 24-26 $5,964; OD0945 S45 k3 f720 r0.90% -> 24-26 $6,964; OD1100 S30 k2 f720 r0.90% -> 24-26 $8,994; OD1100 S45 k3 f720 r0.90% -> 24-26 $5,964
+  VERDICT: PASS
+
+== TFW Rapid PRO 50K  (1440 cells, 742 with 2016-20 and 2021-23 >= 0)
+  chosen: OD1030 S=30 k=4 flat 12:00 risk 0.90%   (2963 trades, own capital $-1,679/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  list $733      1x    4,433   13,618    6,548  10,262   64%
+  list $733      2x    1,664   11,302    4,259  10,995   39%
+  code $439      1x    7,444   17,965   12,082   6,146  197%
+  code $439      2x    5,137   16,228   10,101   6,585  153%
+  neighbours (17) median 2024-26: $4,411; top-20 by 2016-23, median 2024-26: $5,521
+  in-sample ceiling (2024-26 best, context only): ('PD0945', 45, 6, 720) risk 0.75%: $20,914
+  ODF control best on 2016-23: ('ODF1000', 30, 6, 720) risk 0.90%: $6,796 / $11,159 / $1,718
+  top 5 by 2016-23: OD1030 S30 k4 f720 r0.90% -> 24-26 $6,548; OD0945 S30 k6 f720 r0.90% -> 24-26 $1,973; OD1000 S30 k6 f720 r0.90% -> 24-26 $1,718; OD1100 S30 k6 f720 r0.90% -> 24-26 $1,718; OD1100 S30 k4 f720 r0.90% -> 24-26 $6,548
+  VERDICT: PASS
+
+== OFP Classic 100K  (2160 cells, 1389 with 2016-20 and 2021-23 >= 0)
+  chosen: OD0945 S=30 k=6 flat 15:55 risk 2.00%   (2963 trades, own capital $-64/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  $335           1x   37,587   79,001   20,670   6,030  343%
+  $335           2x   27,693   36,087   35,497   7,035  505%
+  neighbours (17) median 2024-26: $32,485; top-20 by 2016-23, median 2024-26: $36,904
+  in-sample ceiling (2024-26 best, context only): ('PD0945', 45, 6, 720) risk 2.00%: $111,297
+  ODF control best on 2016-23: ('ODF1000', 30, 6, 955) risk 2.00%: $37,587 / $79,001 / $36,904
+  top 5 by 2016-23: OD0945 S30 k6 f955 r2.00% -> 24-26 $20,670; OD1000 S30 k6 f955 r2.00% -> 24-26 $36,904; OD1030 S30 k6 f955 r2.00% -> 24-26 $36,904; OD1100 S30 k6 f955 r2.00% -> 24-26 $36,904; OD1100 S30 k4 f720 r2.00% -> 24-26 $51,586
+  VERDICT: PASS
+
+== OFP Plus 100K  (2160 cells, 1453 with 2016-20 and 2021-23 >= 0)
+  chosen: OD1030 S=20 k=6 flat 12:00 risk 2.00%   (2963 trades, own capital $-18,563/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  $670           1x   83,222  134,637  107,415  12,730  844%
+  $670           2x   68,601  119,283   85,483  22,110  387%
+  neighbours (11) median 2024-26: $68,789; top-20 by 2016-23, median 2024-26: $112,909
+  in-sample ceiling (2024-26 best, context only): ('PD0945', 45, 6, 720) risk 2.00%: $177,878
+  ODF control best on 2016-23: ('ODF1000', 20, 6, 720) risk 2.00%: $82,056 / $133,802 / $107,417
+  top 5 by 2016-23: OD1030 S20 k6 f720 r2.00% -> 24-26 $107,415; OD1100 S20 k6 f720 r2.00% -> 24-26 $107,416; OD0945 S20 k6 f720 r2.00% -> 24-26 $110,401; OD1000 S20 k6 f720 r2.00% -> 24-26 $107,417; OD1100 S30 k6 f955 r2.00% -> 24-26 $113,309
+  VERDICT: PASS
+

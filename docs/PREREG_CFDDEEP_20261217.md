@@ -47,3 +47,32 @@ best 2024-26 cell (ceiling only), the 2024-26 change vs the current TFW config, 
 Executable replay: the simulator walks trades in time order and sees only closed information at each decision.
 Re-run identical for any PASS. Ledger rows, CANDIDATES row CFDDEEP, NOTES_JX line.
 Not modelled: slippage beyond the cost (2x row), spread widening at news, firm discretion (flagged per firm), fee refunds.
+
+## Addendum A (2026-12-17, before any result was reported): first Stage-2 run VOID
+`rows()` took the first bar with minutes ≥ 570 / ≥ entry minute, which is the **18:00 NY evening-session open** (evening
+bars have minutes ≥ 1080), so every "opening drive" entered at 18:00 and was held to 15:55 next day; and "ODF1000"
+matched the "OD" branch first, so the control was identical to OD. Fixed mechanically (RTH bars only: 570 ≤ m < 1080;
+ODF tested before OD). Void output kept: `docs/jx_runs/cfddeep_20261217_void.txt`. Grid, selection and gates unchanged.
+The same bug is in `scripts/tfw_rules_20261216.py` (TFWPRICE Addendum B): see the erratum there.
+
+## Result (Stage 2, TFW and OFP) — `docs/jx_runs/cfddeep_20261217.txt` (re-run identical)
+Per account, judged fee, chosen on 2016-23, 2024-26 read once:
+| Program | Chosen cell | 16-20 | 21-23 | 24-26 | cash | ROI | 2x cost 24-26 | neighbours | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| TFW Rapid PRO 100K, list $1,133 | OD 09:45, S 30, k 3, flat 15:55, 0.9% | 9,847 | 23,064 | 20,338 | 5,665 | 359% | 14,925 | 13,373 | PASS |
+| (same, code $679) | | 13,691 | 29,031 | 26,668 | 3,395 | 786% | 22,205 | | |
+| TFW Rapid PRO 50K, list $733 | same | 5,060 | 15,919 | 14,248 | 3,665 | 389% | 11,218 | 8,863 | PASS |
+| OFP Classic 100K, $335 | OD 09:45, S 20, k 6, 2% | 28,357 | 89,618 | 50,595 | 3,015 | 1678% | 36,714 | 37,569 | PASS |
+| OFP Plus 100K, $670 | OD 10:00, S 20, k 6, 2% | 84,476 | 130,398 | 101,189 | 8,710 | 1162% | 80,605 | 81,202 | PASS |
+The real 09:45-10:00 opening drive has a small edge on own capital (TFW cell +$4.6K/yr on 100K at 0.9%; the ODF fade
+control loses: TFW −$1.3K / +$14.3K / −$2.9K), unlike the CFDNEW strategies. ODF > 0 at OFP Plus (+$80K in 2024-26)
+shows how much of OFP's number is structure alone.
+
+## Robustness on the executable book (context) — `docs/jx_runs/cfddeep_robust_20261217.txt` (re-run identical)
+- **TFW at 0.9% is fragile:** +2 pts slippage on stop exits pushes every stopped trade past TFW's 1% floating-loss cap →
+  account lost each time (−$203K/yr). At **0.75%** (S 30, k 3): 24-26 $19,605 (no slip), $13,855 (+2 pts), $6,907 (+5
+  pts) at list; 50K $11,685 / $8,704 / $4,177. **Live setting if Jx goes ahead: 0.75%, not 0.9%.**
+- TFW 100K by year (0.9%): 2016 −2.8K, 2017 +2.3K, 2018 +18.0K, 2019 +10.8K, 2020 +13.7K, 2021 +18.1K, 2022 +37.4K,
+  2023 +8.0K, 2024 +33.2K, 2025 +22.9K, 2026 (to Oct) +3.5K. ~14 accounts bought and ~9 rewards a year in 2024-26.
+- OFP Classic is lumpy (1 payout a year, 6 accounts bought; years from −3.4K to +107K). OFP Plus buys ~35 accounts a
+  year for ~10 payouts: the "gambling" pattern OFP is reported to deny payouts for (PropFirmMatch). Both stay flagged.

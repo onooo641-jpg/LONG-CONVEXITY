@@ -78,3 +78,10 @@ RB1 is the steadier (all windows positive at list and 2x cost); RB2's 2024-26 is
 Open risks: TFW's discretion (EA pre-approval can be refused; "highly correlated activity" review), the first two
 rewards capped at $5,000, one account at a time, slippage through the stop could breach the 1% floating cap (soft
 breach first).
+
+## Erratum (2026-12-17): Addendum B's rules were not what they were called
+`scripts/tfw_rules_20261216.py` took the first bar with minutes ≥ 570/585/600, which is the 18:00 NY evening-session open.
+"RB1 opening drive at 10:00" actually traded the direction of the first 18:00 bar and held to 15:55 next day (RB2/RB3 the
+same timing). The Addendum B figures ($6,812/yr at list etc.) describe that overnight rule, not an opening drive. The
+random-bracket result (Addendum A, entries 09:35-14:30) is unaffected. The real opening drive is priced in
+`docs/PREREG_CFDDEEP_20261217.md` (TFW 100K OD 09:45 S30 k3: 2024-26 $20,338/yr at list; $13,855 at 0.75% with +2 pts slip).

@@ -1,0 +1,66 @@
+CFDDEEP robustness (context): chosen cells from docs/jx_runs/cfddeep_20261217.txt. $/yr per account, judged fee.
+
+== TFW Rapid PRO 100K: OD0945 S=30 k=3 flat 15:55, fee list $1,133
+  variant                       16-20    21-23    24-26    cash
+  risk 0.90% stop slip +0 pts    9,847   23,064   20,338   5,665
+  risk 0.90% stop slip +2 pts -123,539 -201,812 -203,281 574,362
+  risk 0.90% stop slip +5 pts -123,539 -201,812 -203,281 574,362
+  risk 0.75% stop slip +0 pts    7,101   18,641   19,605   4,532
+  risk 0.75% stop slip +2 pts    4,897   13,862   13,855   4,532
+  risk 0.75% stop slip +5 pts    1,315    8,766    6,907   7,862
+  risk 0.50% stop slip +0 pts    4,426   12,335   10,259   4,532
+  risk 0.50% stop slip +2 pts    2,627   10,384    8,834   6,798
+  risk 0.50% stop slip +5 pts      159    5,325    5,727   5,064
+  by calendar year ($ that year, chosen risk, no extra slip): 2016 -2,798, 2017 2,300, 2018 17,985, 2019 10,772, 2020 13,664, 2021 18,128, 2022 37,353, 2023 8,016, 2024 33,170, 2025 22,862, 2026* 3,484
+  16-20: accounts bought 8.6/yr, rewards 4.8/yr
+  21-23: accounts bought 13.3/yr, rewards 9.0/yr
+  24-26: accounts bought 14.2/yr, rewards 8.8/yr
+
+== TFW Rapid PRO 50K: OD0945 S=30 k=3 flat 15:55, fee list $733
+  variant                       16-20    21-23    24-26    cash
+  risk 0.90% stop slip +0 pts    5,060   15,919   14,248   3,665
+  risk 0.90% stop slip +2 pts  -79,671 -130,563 -130,514 368,762
+  risk 0.90% stop slip +5 pts  -79,671 -130,563 -130,514 368,762
+  risk 0.75% stop slip +0 pts    3,523    9,908   11,685   2,932
+  risk 0.75% stop slip +2 pts    1,956    7,307    8,704   3,051
+  risk 0.75% stop slip +5 pts      269    5,454    4,177   4,882
+  risk 0.50% stop slip +0 pts    1,980    5,789    4,983   2,932
+  risk 0.50% stop slip +2 pts      897    4,980    4,409   4,477
+  risk 0.50% stop slip +5 pts     -487    2,362    2,428   4,025
+  by calendar year ($ that year, chosen risk, no extra slip): 2016 -2,337, 2017 474, 2018 10,072, 2019 5,296, 2020 6,813, 2021 12,530, 2022 22,789, 2023 6,685, 2024 23,578, 2025 12,419, 2026* 2,714
+  16-20: accounts bought 8.6/yr, rewards 4.8/yr
+  21-23: accounts bought 13.3/yr, rewards 9.0/yr
+  24-26: accounts bought 14.2/yr, rewards 8.8/yr
+
+== OFP Classic 100K: OD0945 S=20 k=6 flat 15:55, fee $335
+  variant                       16-20    21-23    24-26    cash
+  risk 2.00% stop slip +0 pts   28,357   89,618   50,595   3,015
+  risk 2.00% stop slip +2 pts   16,650   45,244   36,215   3,350
+  risk 2.00% stop slip +5 pts   -4,554   28,111   12,775  10,050
+  risk 1.50% stop slip +0 pts   20,988   55,912   37,569   2,680
+  risk 1.50% stop slip +2 pts    5,591   33,906   26,681   4,020
+  risk 1.50% stop slip +5 pts   -3,148    9,508   11,135   7,370
+  risk 1.00% stop slip +0 pts    9,192   38,019   36,720   1,675
+  risk 1.00% stop slip +2 pts    3,468   23,648   18,557   2,010
+  risk 1.00% stop slip +5 pts    2,579    5,725    7,112   5,695
+  by calendar year ($ that year, chosen risk, no extra slip): 2016 -3,015, 2017 -3,350, 2018 46,497, 2019 -335, 2020 47,113, 2021 105,070, 2022 106,897, 2023 -1,340, 2024 97,690, 2025 44,933, 2026* -2,010
+  16-20: accounts bought 7.4/yr, payouts 0.6/yr
+  21-23: accounts bought 14.7/yr, payouts 1.7/yr
+  24-26: accounts bought 5.7/yr, payouts 1.1/yr
+
+== OFP Plus 100K: OD1000 S=20 k=6 flat 15:55, fee $670
+  variant                       16-20    21-23    24-26    cash
+  risk 2.00% stop slip +0 pts   84,476  130,398  101,189   8,710
+  risk 2.00% stop slip +2 pts   65,535   98,101   86,121  10,050
+  risk 2.00% stop slip +5 pts   63,428   89,890   70,508  10,050
+  risk 1.50% stop slip +0 pts   61,514   89,915   81,202   7,370
+  risk 1.50% stop slip +2 pts   51,527   77,619   81,562   8,710
+  risk 1.50% stop slip +5 pts   37,878   53,842   45,995   9,380
+  risk 1.00% stop slip +0 pts   35,615   52,582   54,105   6,030
+  risk 1.00% stop slip +2 pts   29,932   41,911   45,941   5,360
+  risk 1.00% stop slip +5 pts   21,567   37,262   34,914   6,700
+  by calendar year ($ that year, chosen risk, no extra slip): 2016 31,303, 2017 51,171, 2018 97,397, 2019 46,393, 2020 173,360, 2021 160,043, 2022 104,587, 2023 94,678, 2024 117,325, 2025 68,361, 2026* 72,144
+  16-20: accounts bought 23.0/yr, payouts 9.0/yr
+  21-23: accounts bought 31.4/yr, payouts 12.0/yr
+  24-26: accounts bought 35.4/yr, payouts 9.6/yr
+

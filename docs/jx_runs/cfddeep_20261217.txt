@@ -1,0 +1,51 @@
+CFDDEEP Stage 2: config search per CFD program (docs/PREREG_CFDDEEP_20261217.md).
+Per account, $/yr after fees and 80% split, FX 1.5%; chosen on mean(2016-20, 2021-23) with both >= 0 (ODF excluded); 2024-26 read once.
+
+== TFW Rapid PRO 100K  (1440 cells, 594 with 2016-20 and 2021-23 >= 0)
+  chosen: OD0945 S=30 k=3 flat 15:55 risk 0.90%   (3012 trades, own capital $4,581/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  list $1,133    1x    9,847   23,064   20,338   5,665  359%
+  list $1,133    2x    4,283   21,755   14,925   9,527  157%
+  code $679      1x   13,691   29,031   26,668   3,395  786%
+  code $679      2x    8,574   27,573   22,205   4,074  545%
+  neighbours (17) median 2024-26: $13,373; top-20 by 2016-23, median 2024-26: $19,503
+  in-sample ceiling (2024-26 best, context only): ('OD1030', 30, 3, 955) risk 0.90%: $33,908
+  ODF control best on 2016-23: ('ODF1000', 45, 6, 955) risk 0.75%: $-1,318 / $14,273 / $-2,898
+  top 5 by 2016-23: OD0945 S30 k3 f955 r0.90% -> 24-26 $20,338; OD0945 S45 k3 f955 r0.90% -> 24-26 $18,248; OD1030 S45 k2 f955 r0.90% -> 24-26 $26,074; OD1100 S20 k3 f955 r0.90% -> 24-26 $20,709; OD0945 S30 k2 f955 r0.90% -> 24-26 $16,838
+  VERDICT: PASS
+
+== TFW Rapid PRO 50K  (1440 cells, 519 with 2016-20 and 2021-23 >= 0)
+  chosen: OD0945 S=30 k=3 flat 15:55 risk 0.90%   (3012 trades, own capital $2,291/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  list $733      1x    5,060   15,919   14,248   3,665  389%
+  list $733      2x    2,097   13,293   11,218   5,773  194%
+  code $439      1x    7,549   19,782   18,348   2,195  836%
+  code $439      2x    4,876   17,060   15,933   2,634  605%
+  neighbours (17) median 2024-26: $8,863; top-20 by 2016-23, median 2024-26: $13,178
+  in-sample ceiling (2024-26 best, context only): ('OD1030', 30, 3, 955) risk 0.90%: $20,431
+  ODF control best on 2016-23: ('ODF1000', 45, 6, 955) risk 0.75%: $-660 / $9,176 / $-529
+  top 5 by 2016-23: OD0945 S30 k3 f955 r0.90% -> 24-26 $14,248; OD0945 S30 k6 f955 r0.90% -> 24-26 $12,551; OD1100 S20 k3 f955 r0.90% -> 24-26 $12,984; OD0945 S30 k6 f955 r0.75% -> 24-26 $10,340; OD0945 S20 k4 f955 r0.90% -> 24-26 $7,764
+  VERDICT: PASS
+
+== OFP Classic 100K  (2160 cells, 1103 with 2016-20 and 2021-23 >= 0)
+  chosen: OD0945 S=20 k=6 flat 15:55 risk 2.00%   (3012 trades, own capital $15,261/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  $335           1x   28,357   89,618   50,595   3,015 1678%
+  $335           2x    6,221   47,467   36,714   3,015 1218%
+  neighbours (11) median 2024-26: $37,569; top-20 by 2016-23, median 2024-26: $51,921
+  in-sample ceiling (2024-26 best, context only): ('OD1030', 30, 6, 955) risk 2.00%: $110,677
+  ODF control best on 2016-23: ('ODF1000', 45, 6, 955) risk 2.00%: $-2,277 / $50,982 / $-3,557
+  top 5 by 2016-23: OD0945 S20 k6 f955 r2.00% -> 24-26 $50,595; OD0945 S30 k6 f955 r2.00% -> 24-26 $89,554; OD0945 S20 k4 f955 r2.00% -> 24-26 $34,256; OD0945 S30 k2 f955 r2.00% -> 24-26 $45,648; OD0945 S30 k4 f955 r2.00% -> 24-26 $73,590
+  VERDICT: PASS
+
+== OFP Plus 100K  (2160 cells, 1292 with 2016-20 and 2021-23 >= 0)
+  chosen: OD1000 S=20 k=6 flat 15:55 risk 2.00%   (3012 trades, own capital $7,103/yr 2016-26)
+  fee          cost    16-20    21-23    24-26    cash   ROI
+  $670           1x   84,476  130,398  101,189   8,710 1162%
+  $670           2x   68,593  113,251   80,605  10,050  802%
+  neighbours (11) median 2024-26: $81,202; top-20 by 2016-23, median 2024-26: $112,202
+  in-sample ceiling (2024-26 best, context only): ('OD1030', 30, 6, 955) risk 2.00%: $175,634
+  ODF control best on 2016-23: ('ODF1000', 45, 6, 955) risk 2.00%: $19,820 / $107,314 / $79,696
+  top 5 by 2016-23: OD1000 S20 k6 f955 r2.00% -> 24-26 $101,189; OD0945 S20 k6 f955 r2.00% -> 24-26 $147,278; OD0945 S30 k6 f955 r2.00% -> 24-26 $164,028; OD0945 S20 k6 f720 r2.00% -> 24-26 $145,887; OD1100 S20 k6 f955 r2.00% -> 24-26 $111,407
+  VERDICT: PASS
+
