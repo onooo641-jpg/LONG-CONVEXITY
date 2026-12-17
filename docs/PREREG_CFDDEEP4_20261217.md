@@ -228,3 +228,9 @@ in any recommendation.
 
    CFDDEEP2-U at $15K was 47,560 / - / 157,136 (cash 14,535): the rules-read book adds ~$37K/yr in 2024-26 and ~$11K/yr in
    2016-20, mostly from FundingPips 1-Step Flex (12% static max loss, 3% daily).
+
+## Results Addendum F (`docs/jx_runs/cfddeep4h_20261217.txt`; failed, so no repeat run)
+Goat HERO on official rules: chosen OD0945 S45 k2 13:30 risk 0.75% -> 6,401 / 15,848 / 645 $/yr, cash 12,483 -> **FAIL**
+(was 31,486 on the PFM row). The 1% floating-loss cap and 15% consistency remove almost all of it. Consequence: every
+instant priced from the PFM table alone (WSFunded Instant Pro, FundingPips Zero, Leveraged Instant) is treated as
+unpriced until its official rules are read; none appears in the recommendation.

@@ -1,0 +1,25 @@
+CFDDEEP4 Addendum F: Goat HERO on official rules, CFDDEEP2 search (lines below are the CFDDEEP2 program's own output).
+
+CFDDEEP2: wider config search per CFD program (docs/PREREG_CFDDEEP2_20261217.md). Per account, list fee, $/yr after 80%-type split and FX; chosen on mean(2016-20, 2021-23), both >= 0; 2024-26 read once.
+
+== Goat HERO Instant 100K (official rules)  (4536 configs, 1025 eligible)
+  chosen OD0945 S45 k2 flat 13:30 risk 0.75%: 6,401 / 15,848 / 645, cash 12,483, ROI 5%, 2x -2,974, slip2 -2,873, nbrs 3,751, buys 9.9/yr, pays 0.7/yr -> fail
+  top-20 by 2016-23: median 2024-26 6,210; ODF best 2016-23 -> 2024-26 -5,631
+
+== One shared config for every PASS program (chosen on the summed 2016-23 mean, all >= 0)
+  none
+
+== Combinations (per-firm configs): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: none
+  budget $10,000: none
+  budget $15,000: none
+  budget $20,000: none
+  budget $30,000: none
+
+== Combinations (shared config): one account at each firm, summed cash line; subset chosen on 2016-23 per budget
+  budget $5,000: none
+  budget $10,000: none
+  budget $15,000: none
+  budget $20,000: none
+  budget $30,000: none
+
