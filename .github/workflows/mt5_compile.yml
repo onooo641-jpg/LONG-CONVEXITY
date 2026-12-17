@@ -1,0 +1,71 @@
+# Compile mt5/*.mq5 with the real MetaEditor (official MetaTrader 5 installer) on a GitHub-hosted Windows machine.
+# Only the compile log is committed; nothing from the MetaTrader install is stored. Started by pushing
+# .github/mt5_compile_request.txt.
+name: mt5 compile
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/mt5_compile_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: mt5-compile
+  cancel-in-progress: false
+jobs:
+  compile:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Install MetaTrader 5 and compile
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\mt5_compile.txt"
+          function L($s) { $s | Tee-Object -FilePath $log -Append }
+          L "mt5 compile run ${{ github.run_id }} $(Get-Date -Format o)"
+          $exe = "$env:RUNNER_TEMP\mt5setup.exe"
+          try {
+            Invoke-WebRequest -Uri "https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe" -OutFile $exe -UseBasicParsing
+            L "download size $((Get-Item $exe).Length)"
+          } catch { L "download FAILED: $_"; exit 0 }
+          $p = Start-Process $exe -ArgumentList "/auto" -PassThru
+          $root = "C:\Program Files\MetaTrader 5"
+          for ($i = 0; $i -lt 60; $i++) { if (Test-Path "$root\metaeditor64.exe") { break }; Start-Sleep -Seconds 10 }
+          Start-Sleep -Seconds 30
+          Get-Process terminal64 -ErrorAction SilentlyContinue | Stop-Process -Force
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          L "metaeditor present: $(Test-Path "$root\metaeditor64.exe")"
+          if (-not (Test-Path "$root\MQL5\Include\Trade\Trade.mqh")) {
+            L "no MQL5 folder in the install dir; starting terminal once in portable mode"
+            $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable" -PassThru
+            Start-Sleep -Seconds 90
+            Stop-Process -Id $t.Id -Force -ErrorAction SilentlyContinue
+          }
+          $inc = Get-ChildItem @("$root", "$env:APPDATA\MetaQuotes") -Recurse -Filter Trade.mqh -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $inc) { L "RESULT: Trade.mqh not found; cannot compile"; exit 0 }
+          $mql5 = $inc.Directory.Parent.Parent.FullName
+          L "MQL5 folder: $mql5"
+          foreach ($f in Get-ChildItem "$env:GITHUB_WORKSPACE\mt5\*.mq5") {
+            $dst = "$mql5\Experts\$($f.Name)"
+            Copy-Item $f.FullName $dst -Force
+            $clog = "$env:RUNNER_TEMP\$($f.BaseName).log"
+            Start-Process "$root\metaeditor64.exe" -ArgumentList "/compile:`"$dst`" /log:`"$clog`" /inc:`"$mql5`"" -Wait
+            L "== $($f.Name)"
+            Get-Content $clog -Encoding Unicode -ErrorAction SilentlyContinue | ForEach-Object { L "  $_" }
+            $ex5 = [IO.Path]::ChangeExtension($dst, ".ex5")
+            if (Test-Path $ex5) { L "RESULT $($f.Name): COMPILED ($((Get-Item $ex5).Length) bytes)" } else { L "RESULT $($f.Name): NOT COMPILED" }
+          }
+      - name: Commit log
+        shell: bash
+        run: |
+          mkdir -p docs/jx_runs
+          cp mt5_compile.txt docs/jx_runs/mt5_compile.txt 2>/dev/null || echo "no log" > docs/jx_runs/mt5_compile.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/mt5_compile.txt
+          git commit -m "mt5 compile: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
