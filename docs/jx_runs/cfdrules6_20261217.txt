@@ -1,0 +1,34 @@
+CFDRULES6: $/yr 16-20 / 21-23 / 24-26 (after split and FX), cash 24-26, NQ 2013-15, 2x cost, worst-3-year mean 2016-23.
+
+    control: CFDIMPROVE FXIFY 1.25% (expect 30,916)   12,479 /   37,619 /   30,916  cash  5,391  ratio   5.7  13-15   12,907  2x   30,335  worst3    5,207  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+
+== FXIFY Pro 2-Step 100K  (CFDIMPROVE: 30,916/yr on 5,391 at 1.25% challenge risk)
+  A: + $4K day cap, first two payouts capped at 5%, 3 profitable days
+    eval risk 1.00%          -6,054 /   -4,129 /   -1,437  cash 11,381  ratio  -0.1  13-15   -6,594  2x   -3,648  worst3   -8,096  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    eval risk 1.25%          -8,263 /   -7,998 /   -3,133  cash 14,975  ratio  -0.2  13-15   -8,592  2x   -4,285  worst3  -11,179  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    eval risk 1.50%          -9,820 /  -11,189 /   -6,632  cash 19,767  ratio  -0.3  13-15   -8,192  2x   -6,193  worst3  -12,976  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    choice: eval risk 1.00% -> -1,437/yr on 11,381 cash: FAIL
+
+== FunderPro Classic 100K  (CFDIMPROVE: 29,233/yr on 4,583 at 1.50% challenge risk)
+  B1: no Swing (funded: skip ISM/FOMC days, leverage 6)
+    eval risk 1.00%          14,680 /   24,008 /   24,839  cash  3,773  ratio   6.6  13-15    9,447  2x   19,765  worst3    8,449  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok  funded days skipped 24-26: 86
+    eval risk 1.25%          16,099 /   30,490 /   26,991  cash  3,234  ratio   8.3  13-15   11,272  2x   21,117  worst3   12,401  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok  funded days skipped 24-26: 86
+    eval risk 1.50%          19,979 /   37,649 /   32,810  cash  2,695  ratio  12.2  13-15   12,521  2x   26,310  worst3   13,885  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok  funded days skipped 24-26: 86
+    choice: eval risk 1.50% -> 32,810/yr on 2,695 cash: SIMILAR
+  B2: Swing, fee +0% (challenge leverage 10, funded leverage 2)
+    eval risk 1.00%           4,322 /   15,525 /   10,120  cash  1,617  ratio   6.3  13-15    4,797  2x    8,123  worst3    2,956  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    eval risk 1.25%           5,045 /   17,117 /    9,935  cash  3,773  ratio   2.6  13-15    3,893  2x    8,183  worst3    2,780  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    eval risk 1.50%           6,419 /   16,960 /   10,519  cash  1,078  ratio   9.8  13-15    3,539  2x    8,183  worst3    3,088  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    choice: eval risk 1.50% -> 10,519/yr on 1,078 cash: PASS
+  B2: Swing, fee +30%
+    eval risk 1.00%           4,131 /   15,472 /    9,782  cash  2,102  ratio   4.7  13-15    4,319  2x    7,672  worst3    2,531  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    eval risk 1.25%           4,790 /   16,958 /    9,427  cash  4,905  ratio   1.9  13-15    3,308  2x    7,732  worst3    2,302  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    eval risk 1.50%           6,260 /   16,641 /   10,350  cash  1,401  ratio   7.4  13-15    2,848  2x    7,732  worst3    2,496  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    choice: eval risk 1.00% -> 9,782/yr on 2,102 cash: FAIL
+
+SUMMARY (2024-26 $/yr, cash, verdict)
+  FXIFY A              -1,437 / 11,381  challenge risk 1.00%  FAIL
+  FunderPro B1         32,810 /  2,695  challenge risk 1.50%  SIMILAR
+  FunderPro B2         10,519 /  1,078  challenge risk 1.50%  PASS
+  FunderPro B2+30       9,782 /  2,102  challenge risk 1.00%  FAIL
+  FunderPro figure: B1 32,810/yr

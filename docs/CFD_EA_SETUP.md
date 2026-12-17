@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.20: OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.21: OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -14,17 +14,16 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
 | Finotive 1-Phase Pro | 935 | 0 (= 1.0) | 0 | 39,806 | 3,656 |
-| WSFunded Ultra 2-Phase | 935 | 1.5 | 60 | 37,646 | 3,174 |
+| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule) | 935 | 1.5 | 60 | 37,646 | 3,174 |
 | Finotive 1-Phase | 935 | 0 (= 1.0) | 0 | 36,102 | 3,250 |
-| FXIFY Pro 2-Step | 935 | 1.25 | 0 | 30,916 | 5,391 |
-| FunderPro Classic | 935 | 1.5 | 0 | 29,233 | 4,583 |
+| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file) | 935 | 1.5 | 0 | 32,810 | 2,695 |
 | Hola Prime 1-Step Fly | 935 | 0 (= 1.0) | 0 | 29,080 | 3,132 |
 | FundingPips 1-Step Flex | 935 | 1.5 | 0 | 22,896 | 1,332 |
 | Funded Squad 1-Step Lite (low priority) | 950 | 0 (= 1.0) | 60 | 20,220 | 8,019 |
 
 Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With the hold on, the journal shows a
 "hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.
-Open rule points before buying are in `docs/NOTES_JX.md` (render cfd68).
+FXIFY Pro 2-Step is out (CFDRULES6: its $4,000 daily profit cap). Rule facts: `docs/NOTES_JX.md` (renders cfd68-cfd72).
 
 ## Earlier settings (2026-12-17 morning): steady per-account choice + never-opposite link
 The $15K book is 6 accounts: FundingPips x3, Funded Squad, TFW, Goat (Finotive is priced but not in it).

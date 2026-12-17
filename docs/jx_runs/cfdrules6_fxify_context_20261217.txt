@@ -1,0 +1,5 @@
+CFDRULES6 context (not a verdict): FXIFY Pro 2-Step, one rule at a time, challenge risk 1.00%
+  model: evals [{'target': 0.04, 'daily': 0.04, 'dd': 0.08, 'trail': False, 'lock': 0.0, 'min_days': 0, 'basis': 'equity'}, {'target': 0.08, 'daily': 0.04, 'dd': 0.08, 'trail': False, 'lock': 0.0, 'min_days': 0, 'basis': 'equity'}] funded {'daily': 0.04, 'dd': 0.08, 'trail': False, 'lock': 0.0, 'basis': 'equity', 'mode': ('every', 10), 'split': 0.8}
+    day cap $4K only         -6,711 /   -4,304 /    1,273  cash  9,584  ratio   0.1  13-15   -7,393  2x   -2,528  worst3   -8,178  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 FAIL
+    payout caps 5% x2 only    6,739 /   18,800 /   17,090  cash  5,970  ratio   2.9  13-15    3,783  2x   15,730  worst3    1,441  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    3 profitable days only    3,746 /   25,115 /   22,466  cash  4,193  ratio   5.4  13-15    9,907  2x   18,136  worst3   -3,665  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok

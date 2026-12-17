@@ -2580,3 +2580,26 @@ together, and firm/payout risk grows with size.
 - 2026-12-17 Reviews check (Jx's Claude-in-Chrome sweep of Trustpilot/FPA/PFM; Reddit itself blocked): payout-time denials are the common pattern (device/IP links, copy trading, short trades, margin, news). Monevis: unpaid payouts for months in 2025 and an apparent rebrand to "Zentro Funding" -> treat as OUT until it pays reliably. Atmos: payouts refused after "risk interviews", Trustpilot rating hidden this month -> OUT for now. Context measured (not a test): on 2024-26 the steady CFD trades exit within the first minute after entry in 4.8% (FundingPips setting) / 3.5% (Funded Squad setting) of trades and within 2 minutes in 11.9% / 10.7% (stop hits on fast opens). That clashes with Funded Squad's and WSFunded's 60-second minimum hold and with Funded Squad's reported "sub-2-minute trade" denials; the backtest does not model it.
 - 2026-12-17 CFDIMPROVE (pre-registered; Jx approved the hold-time change): (1) Phase risk (1.25-1.5% risk while in the evaluation, 1% funded) ADOPTED at FundingPips (2024-26 $21.0K -> $22.9K per account, cash $1.3K same), FXIFY Pro 2-Step ($27.9K -> $30.9K, cash $5.4K), FunderPro Classic ($24.9K -> $29.2K, cash $4.6K), WSFunded Ultra (see 3). No change at Finotive 1-Phase/1-Phase Pro and Hola (cash or 2024-26 bar). (2) Stop-and-reverse: no gain anywhere (worse 2016-23). (3) 60-second hold: the emergency-stop version (H1) still closed 3-6 trades a year inside 60 s -> FAIL; Addendum A (H2: no exit at all in the first minute, firm loss limits still enforced) PASSES: WSFunded Ultra $35.7K (with phase risk $37.6K) on $3.2K cash, zero sub-60 s exits -> back on the list. Funded Squad under H2 drops to $20.2K on $8.0K (its 1.5% floating cap trips on fast first minutes) -> low priority. All adopted results re-run identical.
 - 2026-12-17 16:25 check-in: no new forward_822 rows since the 03:00 run (already scored), no live journal, no prop rule-page changes (only this session's CFD render cfd67). US100 price fetch: 2024H2-2026 chunks done, 2022H2-2024H1 running, 2012-2022H1 queued. Since 10:30: CFDFIRMS3 (16 CFD programs similar to FundingPips), rule check cfd67 (leverage per firm), reviews check (Monevis/Atmos out), CFDIMPROVE (challenge-phase risk adopted at 4 firms; no-exit-in-first-minute fix brings WSFunded Ultra back at $37.6K/yr; stop-and-reverse fails).
+- 2026-12-17 Open CFD rule points, read on official pages (renders cfd68-cfd72; Hola's site answered 429 every time):
+  * **WSFunded**: EAs allowed except Instant plans; trades < 60 s banned (bot v1.20 hold mode handles it). **Copy trading
+    (same entries/exits on several accounts, also "manually", also between different clients) is banned on funded accounts
+    and onto $100K accounts** -> run ONE WSFunded account only. Unread: whether the same public-style strategy at other
+    firms counts (WSFunded cannot see other firms' accounts).
+  * **Funded Squad** (1-Step Lite): indices 1:20; EAs allowed (no HFT, no gold arbitrage); copying between your own Funded
+    Squad accounts allowed in any direction; VPN/VPS banned; restricted countries only Iran, Syria, Myanmar, North Korea
+    (Malaysia OK); 60-second minimum hold on funded only; 1.5% floating loss = soft breach first (split cut to 20%), hard
+    breach second; funded: no new trades 4 min either side of news, profit closed in the window removed.
+  * **FXIFY**: Malaysia not on its restricted list (FXIFY Futures, a separate product, does ban Malaysia); EAs: no
+    approval rule found on its pages (its FAQ points EA users to MT5); copying between own FXIFY accounts allowed but not
+    on 2 Phase Pro (unless master); one active 2 Phase Pro per size. **2 Phase Pro has a $4,000/day profit cap, first two
+    payouts capped at 5%, and 3 profitable days (>= 0.5%) per stage -> CFDRULES6: FAIL (the day cap kills it). FXIFY Pro
+    is out.**
+  * **FunderPro**: EAs allowed if you own them; copying between own accounts allowed; Malaysia not on its official
+    restricted list (support article 376945); VPN/VPS allowed outside restricted countries. Funded accounts: no holding
+    through listed news (ISM 10:00, FOMC 14:00 matter for us) unless Swing add-on; 20% margin cap per asset class.
+    CFDRULES6: no-Swing setup skipping ISM/FOMC days on funded = **$32,810/yr on $2,695 (SIMILAR, re-run identical)**.
+  * **Hola Prime**: official pages blocked (429). Third-party: EAs allowed with a paid EA add-on, 10% or 20% of fee
+    (sources disagree); our price already assumes +20%. Stays "risk" until its page can be read.
+- 2026-12-17 Bot v1.20/1.21 (compiled clean): first-minute hold (`InpMinHoldSec`), challenge/funded risk
+  (`InpEvalRiskPct`, `InpIsFunded`), firm leverage cap (`InpMaxLev`), skip days with news inside the holding window
+  (`InpNewsHold`). Settings table in `docs/CFD_EA_SETUP.md`.

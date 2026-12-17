@@ -47,3 +47,17 @@ to closed results in time order. No selection by later outcomes.
 C1-C4 as CFDFIRMS3 (2016-20 >= 0 and 2021-23 >= 0; NQ 2013-15 >= 0; 2x cost 2024-26 > 0; 2024-26 >= $10K/yr and $/yr
 per cash >= 2). SIMILAR = PASS and >= $15K/yr and ratio >= 4. FunderPro's figure = the better passing of B1 and B2 (+30%).
 Results replace the CFDIMPROVE figures for these two programs; a pass is re-run once and must be identical.
+
+## Result (`docs/jx_runs/cfdrules6_20261217.txt`, re-run identical `cfdrules6_rerun_20261217.txt`)
+Control reproduced CFDIMPROVE FXIFY 1.25% exactly (30,916 / 5,391).
+- **FXIFY Pro 2-Step: FAIL** at every challenge risk (1.0%: 2024-26 -$1,437/yr, cash $11,381; 2016-20 and 2021-23
+  negative). Context, one rule at a time (`cfdrules6_fxify_context_20261217.txt`): the $4,000 daily profit cap alone
+  turns it negative (2024-26 $1,273, 2016-20 -$6,711); payout caps alone $17,090; 3 profitable days alone $22,466.
+  The strategy's money is in a few days that win 6-8%; a 4% day cap halves them.
+- **FunderPro Classic B1 (no Swing; funded skips ISM/FOMC days, funded leverage 6): SIMILAR**, challenge risk 1.50%:
+  19,979 / 37,649 / **32,810** a year, cash **$2,695**, ratio 12.2, 2013-15 $12,521, 2x cost $26,310; 86 funded days
+  skipped in 2024-26. Higher than CFDIMPROVE's $29,233 because the challenge's 1:30 leverage (official) lets the 1.5%
+  challenge risk size fully.
+- B2 (Swing; funded leverage 2 from the 20% margin cap): $10,519 PASS at +0% fee, $9,782 FAIL at +30%. Not used.
+- FunderPro figure: **B1, $32,810/yr on $2,695**. EA: news file with ISM (10:00) and FOMC (14:00) times plus
+  `InpNewsHold`=true and `InpMaxLev`=6 on the funded account (v1.21).

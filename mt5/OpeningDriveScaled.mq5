@@ -27,7 +27,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.20"
+#property version   "1.21"
 
 
 #include <Trade/Trade.mqh>
@@ -43,6 +43,7 @@ input double InpRiskPct        = 1.0;    // FUNDED: % of InpAccountSize lost at 
 input double InpEvalRiskPct    = 1.5;    // CHALLENGE: % lost at the stop while InpIsFunded=false (0 = same as InpRiskPct)
 input bool   InpIsFunded       = false;  // set true on the funded account
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
+input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
 input double InpCatStopMult    = 5.0;    // with the hold: broker stop at this x S during the hold (crash guard); 0 = none
 input double InpAccountSize    = 100000; // the account's starting size
 input int    InpFlatHHMM       = 1555;   // close after this New York bar closes
@@ -55,6 +56,8 @@ input int    InpServerGmtOffsetMin = -1; // -1 = read it live. Strategy Tester: 
 input bool   InpTradeEnabled   = true;   // false = journal the signal only (paper mode)
 input string InpNewsFile       = "";     // optional MQL5/Files csv: "YYYY.MM.DD HH:MM" New York time per line
 input int    InpNewsMinutes    = 0;      // skip entry if a news time is within this many minutes of entry
+input bool   InpNewsHold       = false;  // true = skip the day if any news time falls between entry-2 min and the flat time+2 min
+                                         //   (FunderPro funded without Swing: file with ISM 10:00 and FOMC 14:00 times)
 input long   InpMagic          = 6020950;
 input string InpJournal        = "opening_drive_journal.csv";
 input bool   InpLinkOn         = false;  // shared positions folder on (needed when Z or other CFD bots run on this PC)
@@ -194,6 +197,12 @@ double Median(double &v[])
 
 bool NewsNear(datetime nyEntry)
   {
+   if(InpNewsHold)
+     {
+      datetime flat = StringToTime(NyDay(nyEntry)) + (datetime)(HhmmToMin(InpFlatHHMM) * 60 + 60);
+      for(int i = 0; i < ArraySize(newsTimes); i++)
+         if(newsTimes[i] >= nyEntry - 120 && newsTimes[i] <= flat + 120) return true;
+     }
    if(InpNewsMinutes <= 0) return false;
    for(int i = 0; i < ArraySize(newsTimes); i++)
       if(MathAbs((long)(newsTimes[i] - nyEntry)) <= InpNewsMinutes * 60) return true;
@@ -488,6 +497,12 @@ void TryEntry(datetime nyNow)
          && margin > AccountInfoDouble(ACCOUNT_MARGIN_FREE) * 0.95)
       lots -= step;                                                  // leverage cap
    lots = MathMin(lots, vmax);
+   if(InpMaxLev > 0)                                                 // firm margin cap (e.g. 20% of balance x leverage)
+     {
+      double notionalPerLot = price * tickVal / tickSize;
+      if(notionalPerLot > 0)
+         lots = MathMin(lots, MathFloor(InpMaxLev * InpAccountSize / notionalPerLot / step) * step);
+     }
    Journal("signal", today, DoubleToString(o930, _Digits), DoubleToString(sClose, _Digits), IntegerToString(dir),
            DoubleToString(med, 2), DoubleToString(S, 2), DoubleToString(lots, 2), DoubleToString(spreadPts, 2),
            DoubleToString(perPointPerLot, 4));
