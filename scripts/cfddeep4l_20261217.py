@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import itertools as it
 import sys
 
 import numpy as np
@@ -22,7 +23,24 @@ WIN = D2.WIN
 E = 1.10
 H = 1.2  # Hola EA add-on assumption
 # Part F passes (cfddeep4f output): program -> (cell, risk)
-PF: dict = {}
+PF = {
+    "FXIFY 1-Phase 100K": (("OD1100", 60, 4, 955), .01),
+    "FXIFY 1-Phase Static 100K": (("OD0945", 30, 6, 955), .01),
+    "FXIFY Pro 2-Step 100K": (("OD0950", 20, 6, 955), .01),
+    "FundingPips 1-Step Flex 100K": (("OD0950", 20, 6, 955), .01),
+    "FundingPips 2-Step Flex 100K": (("OD0950", 20, 6, 955), .01),
+    "FundingPips 2-Step Pro 100K": (("OD0950", 20, 6, 955), .0075),
+    "FundingPips Zero 100K": (("OD0945", 45, 3, 955), .01),
+    "Goat Premium 2-Step 100K": (("OD0945", 30, 6, 955), .01),
+    "Goat HERO Instant 100K": (("OD0945", 45, 3, 955), .01),
+    "Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)": (("OD0935", 30, 6, 810), .01),
+    "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (("OD0950", 20, 6, 810), .01),
+    "WSFunded Classic 2-Phase 100K": (("OD0950", 20, 6, 955), .01),
+    "WSFunded Ultra 2-Phase 100K": (("OD0950", 20, 6, 955), .01),
+    "WSFunded Instant Pro 100K": (("OD0935", 20, 6, 955), .01),
+    "BrightFunded 2-Step Bright 100K": (("OD0950", 20, 6, 955), .01),
+    "Tradeify FX Direct 100K": (("OD0950", 20, 6, 955), .01),
+}
 BOOK = {**U.P, **PF}
 
 # PFM discount price on 2026-12-17 (None = no discount shown -> list fee kept)
@@ -47,6 +65,13 @@ SIZES = {
     "Atmos Instant 100K": (374, 649, None), "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (329 * H, 549 * H, 1109 * H),
     "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (309 * H, 519 * H, 1039 * H),
     "Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)": (239 * H, 399 * H, None),
+    "BrightFunded 2-Step Bright 100K": (277 * E, 477 * E, 947 * E), "FXIFY 1-Phase 100K": (379, 549, 1049),
+    "FXIFY 1-Phase Static 100K": (459, 659, None), "FXIFY Pro 2-Step 100K": (375, 599, 1099), "FundingPips 1-Step Flex 100K": (353, 666, None),
+    "FundingPips 2-Step Flex 100K": (299, 555, None), "FundingPips 2-Step Pro 100K": (249, 466, 919), "FundingPips Zero 100K": (244, 444, 888),
+    "Goat HERO Instant 100K": (356.67, 656.67, 1156.67), "Goat Premium 2-Step 100K": (430, 696.67, 1246.67),
+    "Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)": (229 * H, 399 * H, None),
+    "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (179 * H, 299 * H, None), "Tradeify FX Direct 100K": (579, 999, None),
+    "WSFunded Classic 2-Phase 100K": (319, 563, None), "WSFunded Instant Pro 100K": (299, 499, None), "WSFunded Ultra 2-Phase 100K": (299, 529, None),
 }
 CAP3 = ("FTMO", "FundingPips")
 BUDGETS = (5000, 10000, 15000, 20000, 30000)
@@ -67,58 +92,62 @@ def fmt(d):
     return " / ".join(f"{d[w][0]:,.0f}" for w in WIN) + f", cash {d['24-26'][1]:,.0f}"
 
 
-def multisets(m, caps, tot):
-    out = []
-
-    def rec(i, cur, left):
-        if i == m:
-            if sum(cur):
-                out.append(tuple(cur))
-            return
-        for c in range(0, min(caps[i], left) + 1):
-            cur.append(c)
-            rec(i + 1, cur, left - c)
-            cur.pop()
-    rec(0, [], tot)
-    return np.array(out, dtype=np.float32)
-
-
 def daily(evs, lo, hi):
-    idx = pd.date_range(pd.Timestamp(lo), pd.Timestamp(hi), freq="D")
-    s = pd.Series(0.0, index=idx)
-    if evs:
-        e = pd.Series([a for _, a in evs], index=pd.DatetimeIndex([pd.Timestamp(t).tz_localize(None) if pd.Timestamp(t).tzinfo
-                                                                   else pd.Timestamp(t) for t, _ in evs]).normalize())
-        s = s.add(e.groupby(level=0).sum(), fill_value=0.0)
-    return s.values.astype(np.float32)
+    lo, hi = pd.Timestamp(lo), pd.Timestamp(hi)
+    idx = pd.date_range(lo.normalize(), hi.normalize(), freq="D")
+    if not evs:
+        return np.zeros(len(idx), dtype=np.float32)
+    t = pd.DatetimeIndex([pd.Timestamp(x).tz_localize(None) if pd.Timestamp(x).tzinfo else pd.Timestamp(x) for x, _ in evs])
+    t = t.clip(idx[0], idx[-1]).normalize()
+    e = pd.Series([a for _, a in evs], index=t).groupby(level=0).sum().reindex(idx, fill_value=0.0)
+    return e.values.astype(np.float32)
 
 
-def screen(M, mats, w):
-    lo, hi = WIN[w]
-    yrs = (pd.Timestamp(hi) - pd.Timestamp(lo)).days / 365.25
-    A = mats[w]
-    yr, dip = np.empty(len(M)), np.empty(len(M))
-    for a in range(0, len(M), 20000):
-        P = np.cumsum(M[a:a + 20000] @ A, axis=1)
-        pk = np.maximum.accumulate(np.maximum(P, 0), axis=1)
-        dip[a:a + 20000] = np.maximum((pk - P).max(axis=1), 0)
-        yr[a:a + 20000] = P[:, -1] / yrs
-    return yr, dip
+def screen(M, A, yrs):
+    P = np.cumsum(M @ A, axis=1)
+    pk = np.maximum.accumulate(np.maximum(P, 0), axis=1)
+    return P[:, -1] / yrs, np.maximum((pk - P).max(axis=1), 0)
+
+
+def chunks(m, caps, tot=6, size=100_000):
+    buf = []
+    for r in range(1, tot + 1):
+        for c in it.combinations_with_replacement(range(m), r):
+            v = np.bincount(c, minlength=m)
+            if (v > caps).any():
+                continue
+            buf.append(v)
+            if len(buf) == size:
+                yield np.array(buf, dtype=np.float32)
+                buf = []
+    if buf:
+        yield np.array(buf, dtype=np.float32)
 
 
 def combos(book, names, caps, label):
-    M = multisets(len(names), caps, 6)
-    mats = {w: np.stack([daily(book[n][w][4], *WIN[w]) for n in names]) for w in WIN}
-    sc = {w: screen(M, mats, w) for w in SEL}
-    fit = sc["16-20"][0] + sc["21-23"][0]
-    print(f"\n== {label}: {len(M):,} multisets of {len(names)} programs (<= 6 accounts); chosen on 2016-23, 2024-26 read once")
+    caps = np.array(caps)
+    mats, yrs = {}, {}
+    for w in SEL:
+        lo, hi = WIN[w]
+        mats[w] = np.stack([daily(book[n][w][4], lo, hi) for n in names])
+        yrs[w] = (pd.Timestamp(hi) - pd.Timestamp(lo)).days / 365.25
+    top = {b: [] for b in BUDGETS}
+    total = 0
+    for M in chunks(len(names), caps):
+        total += len(M)
+        s1, s2 = screen(M, mats["16-20"], yrs["16-20"]), screen(M, mats["21-23"], yrs["21-23"])
+        fit = s1[0] + s2[0]
+        dip = np.maximum(s1[1], s2[1])
+        base = (s1[0] >= 0) & (s2[0] >= 0)
+        for bud in BUDGETS:
+            idx = np.where(base & (dip <= bud * 1.05))[0]
+            idx = idx[np.argsort(-fit[idx])][:30]
+            top[bud] = sorted(top[bud] + [(float(fit[i]), tuple(int(x) for x in M[i])) for i in idx], key=lambda x: -x[0])[:30]
+    print(f"\n== {label}: {total:,} multisets of {len(names)} programs (<= 6 accounts); chosen on 2016-23, 2024-26 read once")
     for bud in BUDGETS:
-        ok = (sc["16-20"][0] >= 0) & (sc["21-23"][0] >= 0) & (np.maximum(sc["16-20"][1], sc["21-23"][1]) <= bud * 1.05)
-        cand = np.where(ok)[0]
-        cand = cand[np.argsort(-fit[cand])][:30]
         best = None
-        for i in cand:
-            sub = [(names[j], int(c)) for j, c in enumerate(M[i]) if c]
+        for _, cnt in top[bud]:
+            sub = [(names[j], c) for j, c in enumerate(cnt) if c]
             st = {w: D2.combo_line([book[n][w][4] for n, c in sub for _ in range(c)], *WIN[w]) for w in WIN}
             if st["16-20"][0] < 0 or st["21-23"][0] < 0 or max(st["16-20"][1], st["21-23"][1]) > bud:
                 continue
