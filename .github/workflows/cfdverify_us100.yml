@@ -1,0 +1,146 @@
+# CFDVERIFY V4/V3b (docs/PREREG_CFDVERIFY_20261217.md): fetch Dukascopy US100 (USATECHIDXUSD) 1m BID/ASK 2012-01..2026-10
+# (blocked from the sandbox), run the CFD book on it twice, commit only the text output. Raw data moves between jobs as
+# short-lived artifacts and an Actions cache; it is never committed. Started by pushing .github/cfdverify_request.txt
+# (its lines are the analysis modes to run, e.g. "v4").
+name: cfdverify us100
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/cfdverify_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: cfdverify-us100
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    outputs:
+      hit: ${{ steps.c.outputs.cache-hit }}
+    steps:
+      - id: c
+        uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m/USATECHIDXUSD_1m.parquet
+          key: us100-1m-2012-2026-v1
+          lookup-only: true
+  fetch:
+    needs: probe
+    if: needs.probe.outputs.hit != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        rng:
+          - "2012-01-01 2013-06-30"
+          - "2013-07-01 2014-12-31"
+          - "2015-01-01 2016-06-30"
+          - "2016-07-01 2017-12-31"
+          - "2018-01-01 2019-06-30"
+          - "2019-07-01 2020-12-31"
+          - "2021-01-01 2022-06-30"
+          - "2022-07-01 2023-12-31"
+          - "2024-01-01 2025-06-30"
+          - "2025-07-01 2026-10-31"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            pyproject.toml
+            uv.lock
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: |
+          set -- ${{ matrix.rng }}
+          mkdir -p chunks
+          uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet 2>&1 | grep -E "missing days|wrote|Traceback|Error"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: us100-chunk-${{ strategy.job-index }}
+          path: chunks/
+          retention-days: 2
+  merge:
+    needs: [probe, fetch]
+    if: always() && needs.probe.outputs.hit != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            pyproject.toml
+            uv.lock
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: us100-chunk-*
+          path: chunks
+          merge-multiple: true
+      - run: uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
+      - uses: actions/cache/save@v4
+        with:
+          path: data/cache/duka1m/USATECHIDXUSD_1m.parquet
+          key: us100-1m-2012-2026-v1
+  analyse:
+    needs: [probe, merge]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        run: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m/USATECHIDXUSD_1m.parquet
+          key: us100-1m-2012-2026-v1
+          fail-on-cache-miss: true
+      - run: |
+          uv run python scripts/ingest.py | tail -2
+          : > out_${{ matrix.run }}.txt
+          for m in $(grep -v '^#' .github/cfdverify_request.txt); do
+            echo "##### mode $m" >> out_${{ matrix.run }}.txt
+            VMODE=$m uv run python -m scripts.cfdverify_us100_20261217 >> out_${{ matrix.run }}.txt 2>&1
+          done
+          grep -v -E '^warning:|UV_' out_${{ matrix.run }}.txt > o.txt; mv o.txt out_${{ matrix.run }}.txt
+          cat out_${{ matrix.run }}.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cfdverify-out-${{ matrix.run }}
+          path: out_${{ matrix.run }}.txt
+          retention-days: 2
+  commit:
+    needs: analyse
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cfdverify-out-*
+          path: outs
+          merge-multiple: true
+      - run: |
+          mkdir -p docs/jx_runs
+          f=docs/jx_runs/cfdverify_us100_$(grep -v '^#' .github/cfdverify_request.txt | tr '\n' ' ' | xargs | tr ' ' '_')_20261217.txt
+          cp outs/out_1.txt $f 2>/dev/null || echo "missing" > $f
+          if cmp -s outs/out_1.txt outs/out_2.txt; then echo "RE-RUN: identical" >> $f; else echo "RE-RUN: DIFFERS or missing" >> $f; fi
+          echo "run ${{ github.run_id }}" >> $f
+          cat $f
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs
+          git commit -m "cfdverify us100: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done

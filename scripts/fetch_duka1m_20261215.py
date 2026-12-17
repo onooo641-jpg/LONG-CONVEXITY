@@ -18,7 +18,7 @@ import pandas as pd
 
 CACHE = Path("data/cache/duka1m")
 UA = {"User-Agent": "Mozilla/5.0"}
-DIV = {"XAUUSD": 1000.0, "LIGHTCMDUSD": 1000.0}
+DIV = {"XAUUSD": 1000.0, "LIGHTCMDUSD": 1000.0, "USATECHIDXUSD": 1000.0}  # US100: checked by the CFDVERIFY price sanity print
 START, END = "2016-01-01", "2026-11-30"
 
 
