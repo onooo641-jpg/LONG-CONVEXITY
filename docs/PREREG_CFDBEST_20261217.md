@@ -45,3 +45,15 @@ cash need, the best cell per family, and the winner with CFDHEDGE rule A (flat w
 
 **Executable.** `scripts/cfdbest_20261217.py` (day by day, trade by trade on `scripts/cfdverify_replay_20261217.py`).
 Failures recorded once; a BETTER result is re-run once and must match.
+
+## Result of the registered search (`docs/jx_runs/cfdbest_20261217.txt`): FAIL, baseline stays
+Winner OD 09:45 f 0.125 k 8 (shared): 2024-26 $99,245/yr vs baseline $140,709 (J1 not met); never-used sum 195,638 vs
+163,708, all >= 0 (J2 met); 2x cost 97,599 (J3 met). Lumpy: calendar years 2017 -44K, 2026 -9K. 475 of 650 cells
+positive in both in-sample windows; every family's best cell uses k 6-8.
+
+## Addendum A (written before running): second attempt, per-account steady choice
+Lesson from the result: the shared k 8 choice is lumpy and the in-sample mean rewards one big window. Second (last) attempt:
+each program chooses its OWN setting from the same 650 (the EA takes per-account inputs) by **steadiness**: the highest mean
+of its 3 worst calendar years in 2016-2023 (each year a fresh start), ties by the 8-year mean. Same rules, book, baseline,
+J1-J3 and BETTER bar as above. This is the second look at the never-used sets for this question (third overall): a BETTER
+here counts as weaker evidence and is reported as such. Mode `VMODE=steady`.
