@@ -131,9 +131,13 @@ def daily(evs, lo, hi):
 
 
 def screen(M, A, yrs):
-    P = np.cumsum(M @ A, axis=1)
-    pk = np.maximum.accumulate(np.maximum(P, 0), axis=1)
-    return P[:, -1] / yrs, np.maximum((pk - P).max(axis=1), 0)
+    yr, dip = np.empty(len(M)), np.empty(len(M))
+    for a in range(0, len(M), 20000):
+        P = np.cumsum(M[a:a + 20000] @ A, axis=1)
+        pk = np.maximum.accumulate(np.maximum(P, 0), axis=1)
+        dip[a:a + 20000] = np.maximum((pk - P).max(axis=1), 0)
+        yr[a:a + 20000] = P[:, -1] / yrs
+    return yr, dip
 
 
 BEAM = 3000
