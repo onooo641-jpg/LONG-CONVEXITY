@@ -1,0 +1,18 @@
+chunks: USATECHIDXUSD_2023-07-01.parquet USATECHIDXUSD_2024-01-01.parquet USATECHIDXUSD_2024-07-01.parquet USATECHIDXUSD_2025-01-01.parquet USATECHIDXUSD_2025-07-01.parquet USATECHIDXUSD_2026-01-01.parquet USATECHIDXUSD_2026-07-01.parquet 
+##### mode steady
+US100 rows 1,121,345, 2023-07-03 00:00:00+00:00 .. 2026-10-30 20:14:00+00:00, price scale x1
+sanity (median close / days with 09:30-15:55 bars / median spread 09:30-10:00 in points):
+  2023:  15,315.3  days  128  spread  1.45
+  2024:  19,011.3  days  259  spread  1.46
+  2025:  22,656.6  days  257  spread  1.40
+  2026:  28,986.9  days  215  spread  1.10
+US100 steady $15K book, CFDBEST cost (0.0075% of price): 21-23 24,316 (partial) / 24-26 168,090
+US100 steady $15K book, measured spread + 0.5 pts (x1.04 of the CFDBEST cost): 21-23 24,274 (partial) / 24-26 167,189
+NQ steady $15K book (same code): 16-20 121,141 / 21-23 177,863 / 24-26 161,503
+context, confirmed-rules book (FP 1:5, FP x3 + FS x2 + Goat) at measured-spread cost: 21-23 15,149 (partial) / 24-26 148,656   (NQ: 16-20 99,174 / 21-23 179,318 / 24-26 129,105)
+  OD575: days in both 854, same direction 99.2%, days only on US100 4, only on NQ (in US100 span) 2
+  OD590: days in both 856, same direction 97.8%, days only on US100 2, only on NQ (in US100 span) 2
+  ORB615: days in both 747, same direction 99.6%, days only on US100 13, only on NQ (in US100 span) 3
+
+Addendum C at measured-spread cost, judged windows ['24-26']: survives (no pass from this check alone; demo still required)
+run 50114019693 (chunks from run )
