@@ -2493,8 +2493,15 @@ Raw: `docs/jx_runs/cfdwf_20261217.txt`.
   multiple accounts" counts as copy trading (banned on funded). Needs contact with TFW, so per the no-email rule: OUT.
 - Funded Squad: 1-Step Lite official table confirmed (8% target, 3% daily, 7% static, EAs allowed, on demand, no
   consistency). Terms 4.4 ban "arbitraging between challenge accounts or other accounts" and "using different strategies
-  for assessments and funded accounts" (we use one strategy: fine). Help-centre max-risk, lot-limit and 60-second rules
-  requested (render cfd64).
+  for assessments and funded accounts" (we use one strategy: fine). Help centre (render cfd64, "Challenge Account Trading
+  Rules", updated 2026-12-16): own EAs allowed (no HFT/gold-arb EAs); copying only between own Funded Squad accounts;
+  **VPN and VPS not allowed** (trade from your own device: fine, the plan is Jx's PC); **Max Risk Rule: floating loss of
+  1.5% of the initial balance at any time = violation** (1st: split cut to 20%, 2nd: account closed). Our stop risks 1%
+  and the model's worst open loss over 2,993 trades 2016-26 is exactly 1.00%, so 0 trades reach 1.5% on 1-min bars
+  (a gap through the stop could; the EA must keep risk at 1%). Funded stage: no new trades 4 min either side of news
+  (our entries 09:35/09:50 NY are outside the 10:00 window), profit closed inside a news window removed (modelled);
+  60-second minimum hold on funded (our trades last minutes to hours); lot limits listed only for forex and gold;
+  70% margin rule. Model is conservative vs the page (10% target modelled vs 8%, 90% split vs up to 100%).
 - Goat: own EA only (proof of ownership), $4K daily profit cap already in the model.
 
 Book under confirmed rules ($/yr 2016-20 / 2021-23 / 2024-26, cash 2024-26):
