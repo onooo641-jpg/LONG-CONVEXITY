@@ -27,3 +27,8 @@ selection optimism is large and the book should be planned on WF. Not repeated i
 measurement, re-run once if adopted as the planning figure).
 
 Command: `uv run python -u -m scripts.cfdwf_20261217` -> docs/jx_runs/cfdwf_20261217.txt
+
+## Addendum A (2026-12-17, before running): same walk-forward on the confirmed rules
+After the rules check (FundingPips Master effectively 1:5, TFW out), re-run the identical walk-forward with
+`RULES=confirmed`: FundingPips leverage 5 in every year, book = FundingPips x3 + Funded Squad + Goat. Same choice rule,
+years, scoring and outputs. Measurement only.

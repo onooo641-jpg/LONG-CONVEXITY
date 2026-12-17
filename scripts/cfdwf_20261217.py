@@ -23,6 +23,11 @@ def _cell(args):
 
 def main():
     B.setup_rules()
+    if os.environ.get("RULES") == "confirmed":
+        p = R.PROGRAMS["FundingPips 1-Step Flex"]
+        R.PROGRAMS["FundingPips 1-Step Flex"] = (p[0], 5, p[2], p[3])
+        R.BOOKS["$15K book"].pop("TFW Rapid PRO")
+        print("RULES=confirmed: FundingPips leverage 5, TFW out")
     c = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
     _G.update(st=c["st"], arrs=c["arrs"], M=c["M"])
     jobs = [(fam, f, k) for fam in B.FAMS for f in B.FS for k in B.KS]
