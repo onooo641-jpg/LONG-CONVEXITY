@@ -2545,3 +2545,8 @@ locking at the start balance; Master: no overnight/weekend holding, profit from 
 high-impact news deducted; rewards daily at 85%, account must be 3% up, $1,000 max per request, 2% always stays in;
 up to 5 accounts; EAs per T&C, copy trading allowed. Needs its own model (1% daily cap means risk well under 1%) and its
 fee (render cfd66 requested). Next: pre-register and price it as a FundingPips alternative.
+
+**CFDLABS: FundingPips 1 Step Labs FAIL.** Keeps 1:20, but its 1% daily loss limit (open losses count) and 3% trailing
+max loss do not fit a strategy that loses ~80% of trades: best setting on 2016-23 earns about $0-1,400/yr per account
+(fee $99-500). Book with Labs instead of Flex: $66K vs $129K in 2024-26. Keep FundingPips 1-Step Flex at ~1:5.
+Also read: FundingPips max allocation $400K across all models except Labs (Labs has its own $500K), so Flex x3 ($300K) fits.

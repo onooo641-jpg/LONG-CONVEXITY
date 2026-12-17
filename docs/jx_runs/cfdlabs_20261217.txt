@@ -1,0 +1,38 @@
+CFDLABS: chosen on 2016-23 (fee $500): ODT630 f 0.2 k 3 risk 0.40%  worst-3 -2,665  mean -1,299
+  best at risk 0.40%: ODT630 f 0.2 k 3  worst-3 -2,665 mean -1,299
+  best at risk 0.50%: ODT630 f 0.2 k 3  worst-3 -3,547 mean -258
+  best at risk 0.60%: ODT630 f 0.2 k 2  worst-3 -4,664 mean -2,736
+  best at risk 0.75%: ODT600 f 0.2 k 2  worst-3 -5,926 mean -4,023
+
+One Labs account, chosen setting ($/yr 16-20 / 21-23 / 24-26, cash 24-26):
+  fee $   99:       389 /     2,812 /     1,433  cash 495  accounts bought 24-26 10  payouts 6
+  fee $  300:      -530 /     2,283 /       732  cash 1,500  accounts bought 24-26 10  payouts 6
+  fee $  500:    -1,449 /     1,758 /        35  cash 2,500  accounts bought 24-26 10  payouts 6
+
+Books at Labs fee $99:
+  (a) Labs x3 + FS x2 + Goat            69,784 /    94,515 /    70,411  cash 24-26  12,955  (16-20 16,801, 21-23 9,575)
+                                     years 16:30K 17:33K 18:163K 19:41K 20:47K 21:96K 22:121K 23:28K 24:88K 25:57K 26:64K
+  (b) Labs x5 + FS x2 + Goat            70,561 /   100,139 /    73,277  cash 24-26  13,351  (16-20 17,395, 21-23 10,169)
+                                     years 16:29K 17:32K 18:162K 19:41K 20:50K 21:96K 22:131K 23:29K 24:94K 25:60K 26:63K
+  Labs x5 alone                          1,943 /    14,059 /     7,164  cash 24-26   2,475  (16-20 5,940, 21-23 1,485)
+                                     years 16:-4K 17:-2K 18:-2K 19:-2K 20:6K 21:-1K 22:23K 23:2K 24:15K 25:6K 26:-2K
+
+Books at Labs fee $300:
+  (a) Labs x3 + FS x2 + Goat            67,053 /    92,930 /    68,309  cash 24-26  14,161  (16-20 18,610, 21-23 11,384)
+                                     years 16:25K 17:31K 18:160K 19:39K 20:44K 21:95K 22:119K 23:26K 24:85K 25:55K 26:61K
+  (b) Labs x5 + FS x2 + Goat            66,010 /    97,497 /    69,773  cash 24-26  15,361  (16-20 20,692, 21-23 13,184)
+                                     years 16:21K 17:28K 18:158K 19:37K 20:45K 21:93K 22:127K 23:25K 24:90K 25:56K 26:58K
+  Labs x5 alone                         -2,649 /    11,417 /     3,660  cash 24-26   7,500  (16-20 18,000, 21-23 4,500)
+                                     years 16:-12K 17:-6K 18:-6K 19:-6K 20:1K 21:-5K 22:19K 23:-2K 24:11K 25:2K 26:-7K
+
+Books at Labs fee $500:
+  CURRENT FP Flex x3 + FS x2 + Goat     99,174 /   179,318 /   129,105  cash 24-26  14,359  (16-20 13,755, 21-23 10,682)
+                                     years 16:53K 17:32K 18:188K 19:71K 20:93K 21:211K 22:242K 23:69K 24:193K 25:89K 26:61K
+  (a) Labs x3 + FS x2 + Goat            64,336 /    91,353 /    66,217  cash 24-26  15,361  (16-20 20,692, 21-23 13,184)
+                                     years 16:21K 17:28K 18:158K 19:37K 20:41K 21:93K 22:117K 23:23K 24:83K 25:53K 26:58K
+  (b) Labs x5 + FS x2 + Goat            61,480 /    94,869 /    66,287  cash 24-26  17,361  (16-20 26,692, 21-23 16,184)
+                                     years 16:13K 17:24K 18:154K 19:33K 20:40K 21:90K 22:123K 23:21K 24:86K 25:52K 26:53K
+  Labs x5 alone                         -7,247 /     8,789 /       174  cash 24-26  12,500  (16-20 37,250, 21-23 7,500)
+                                     years 16:-20K 17:-10K 18:-10K 19:-10K 20:-4K 21:-8K 22:15K 23:-6K 24:7K 25:-2K 26:-12K
+
+VERDICT (fee $500): book (a) 24-26 66,217 vs 1.10 x current 142,016, cash 15,361 -> current book stays
