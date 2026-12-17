@@ -1,0 +1,38 @@
+CFDSCALE never-used data, f = 0.125 (chosen on NQ 2016-23). $/yr after split and FX; cost 0.0075% of price.
+
+== NQ 2013-15
+  FundingPips 1-Step Flex          4,379 $/yr  cash  4,570  buys 15  pays 6
+  Funded Squad 1-Step Lite         3,239 $/yr  cash 17,250  buys 32  pays 7
+  Goat Premium 2-Step              8,189 $/yr  cash  4,182  buys 16  pays 4
+  Finotive 2-Phase Pro             1,080 $/yr  cash 11,904  buys 22  pays 6
+  TFW Rapid PRO                    5,123 $/yr  cash 10,197  buys 34  pays 13
+  $15K book                       29,687 $/yr  cash 26,743  | 2x cost 15,191
+  $20K book                       22,578 $/yr  cash 39,107  | 2x cost 12,664
+== ES 2010-15
+  FundingPips 1-Step Flex          8,842 $/yr  cash 11,988  buys 34  pays 16
+  Funded Squad 1-Step Lite         6,915 $/yr  cash 22,599  buys 67  pays 15
+  Goat Premium 2-Step             -1,481 $/yr  cash 11,930  buys 30  pays 3
+  Finotive 2-Phase Pro             4,825 $/yr  cash 17,856  buys 48  pays 18
+  TFW Rapid PRO                    2,457 $/yr  cash 11,330  buys 76  pays 25
+  $15K book                       34,440 $/yr  cash 69,954  | 2x cost 19,154
+  $20K book                       40,723 $/yr  cash 80,143  | 2x cost 26,070
+== YM 2010-15
+  FundingPips 1-Step Flex         13,363 $/yr  cash 11,322  buys 33  pays 18
+  Funded Squad 1-Step Lite         6,973 $/yr  cash 22,599  buys 71  pays 15
+  Goat Premium 2-Step              1,316 $/yr  cash 10,455  buys 32  pays 5
+  Finotive 2-Phase Pro             9,603 $/yr  cash 16,801  buys 49  pays 28
+  TFW Rapid PRO                    7,573 $/yr  cash  9,596  buys 66  pays 28
+  $15K book                       55,951 $/yr  cash 59,128  | 2x cost 25,681
+  $20K book                       64,238 $/yr  cash 65,333  | 2x cost 30,400
+== RTY 2017-26
+  FundingPips 1-Step Flex         15,433 $/yr  cash  3,996  buys 39  pays 28
+  Funded Squad 1-Step Lite        12,474 $/yr  cash 10,206  buys 91  pays 30
+  Goat Premium 2-Step             14,281 $/yr  cash  8,364  buys 40  pays 28
+  Finotive 2-Phase Pro             8,653 $/yr  cash  7,446  buys 67  pays 33
+  TFW Rapid PRO                   17,896 $/yr  cash  7,931  buys 103  pays 68
+  $15K book                       90,949 $/yr  cash 19,261  | 2x cost 78,185
+  $20K book                       85,321 $/yr  cash 22,079  | 2x cost 71,650
+
+$15K book: NQ 2013-15 29,687, ES 2010-15 34,440, YM 2010-15 55,951, RTY 2017-26 90,949
+Judge 2: no kill; all four >= 0: yes
+RE-RUN: identical

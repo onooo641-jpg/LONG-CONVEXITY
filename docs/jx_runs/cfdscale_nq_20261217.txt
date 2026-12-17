@@ -1,0 +1,22 @@
+CFDSCALE: stop = f x m x median range of the 20 previous days; cost 0.0075% of price. $/yr after split and FX.
+
+Choice on NQ 2016-23 ($15K book):
+  f 0.050: 2016-20    42,558  2021-23   103,343  mean    72,950
+  f 0.075: 2016-20    96,306  2021-23   110,643  mean   103,474
+  f 0.100: 2016-20   129,151  2021-23   114,824  mean   121,988
+  f 0.125: 2016-20   105,538  2021-23   148,706  mean   127,122
+  f 0.150: 2016-20    81,181  2021-23   125,469  mean   103,325
+
+chosen f = 0.125
+  FundingPips 1-Step Flex         21,673 /    27,861 /    27,821  cash 24-26 2,664
+  Funded Squad 1-Step Lite        19,947 /    25,507 /    35,815  cash 24-26 5,832
+  Goat Premium 2-Step              5,662 /    22,049 /    19,696  cash 24-26 2,788
+  Finotive 2-Phase Pro            12,599 /    22,801 /    24,012  cash 24-26 4,464
+  TFW Rapid PRO                   14,909 /    17,567 /    20,115  cash 24-26 4,532
+  $15K book                      105,538 /   148,706 /   159,088  cash 24-26 16,959  | 2x cost 24-26 143,877
+  $20K book                      112,475 /   149,458 /   163,404  cash 24-26 18,495  | 2x cost 24-26 146,017
+
+coin flip ($15K book, 200 runs, seed 1): 16-20 real 105,538 flip median 81,511 >0 100% real pctile 80%; 21-23 real 148,706 flip median 109,519 >0 100% real pctile 80%; 24-26 real 159,088 flip median 98,186 >0 99% real pctile 91%
+
+Judge 1 (NQ 2024-26 >= 50,000 and > 0 at 2x cost): 159,088 / 143,877 -> met
+RE-RUN: identical
