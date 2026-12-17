@@ -99,3 +99,12 @@ daily limit except FundingPips Lite (one probe of the shape), and instants above
 Addendum C note (before running): the AquaFunded rows are dropped. The earlier Stage 0 (`cfddeep_firms_20261217.py`)
 found AquaFunded offers Malaysia only instant accounts capped at $50K, so its challenge programs and the 100K Instant
 Standard are not open to Jx.
+
+## Results Part S (run 2026-12-17; re-run identical; `docs/jx_runs/cfddeep4_20261217.txt`)
+All 20 programs pass the gates, but no program picks a multi-market config: 19 choose NQ alone, WSFunded chooses ES
+alone. By the decision rule Part S improves no program and the CFDDEEP2 book stays. Multi-market sets are 0-13 of the
+top 50 configs per program.
+Context only (chosen after seeing data, not adopted): the stop as a % of price (NQ OD0950, stop 0.15%, k6, 1%) gives
+much better 2016-20 figures than the CFDDEEP2 points stop at several firms, e.g. Funded Squad 20,318 / 31,512 / 35,324
+and Monevis 20,033 / 24,393 / 33,405 $/yr (CFDDEEP2: 7,600 and 8,778 in 2016-20), and at most firms the fade control is
+weaker (FundingPips 4,611, Goat 2-Step 3,446, FXIFY 1,078). A future test could pre-register the %-stop as the book.

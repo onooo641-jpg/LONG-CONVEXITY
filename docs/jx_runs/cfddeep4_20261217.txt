@@ -1,0 +1,102 @@
+CFDDEEP4 Part S: multi-market opening-drive book (NQ=US100, ES=US500, YM=US30) per CFD program; total risk per day split across markets; chosen on mean(2016-20, 2021-23), both >= 0; 2024-26 read once.
+
+== FTMO 1-Step 100K  (8400 configs, 1484 eligible)
+  chosen NQ OD0950 stop 0.20% k6 flat 15:55 risk 1.00%: 7,516 / 16,985 / 11,150, cash 4,941, ROI 226%, 2x 10,351, slip 12,632, nbrs 13,698, buys 9.2/yr, pays 1.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 11,968; best NQ-only NQ OD0950 stop 0.20% k6 flat 15:55 risk 1.00% -> 11,150; fade control best -> 5,312
+  market sets in the top 50: NQ 29, ES 8, YM 6, NQ+ES 4, ES+YM 2, NQ+YM 1
+
+== FundingPips 2-Step Std 100K  (8400 configs, 1685 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 8,519 / 25,305 / 33,156, cash 4,232, ROI 783%, 2x 24,709, slip 22,379, nbrs 18,719, buys 6.4/yr, pays 6.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,659; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 33,156; fade control best -> 4,611
+  market sets in the top 50: NQ 30, ES 10, YM 5, NQ+ES 3, ES+YM 2
+
+== FunderPro Classic 100K  (8400 configs, 1677 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 11,142 / 22,714 / 23,345, cash 2,695, ROI 866%, 2x 24,819, slip 24,797, nbrs 17,622, buys 6.4/yr, pays 8.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 15,132; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 23,345; fade control best -> 5,366
+  market sets in the top 50: NQ 27, ES 13, YM 4, NQ+ES 3, ES+YM 3
+
+== Ment 1-Step Static 100K  (8400 configs, 159 eligible)
+  chosen NQ ORB15 stop 0.30% k6 flat 15:55 risk 1.00%: 3,787 / 15,722 / 9,875, cash 6,825, ROI 145%, 2x 7,284, slip 8,498, nbrs 8,280, buys 2.8/yr, pays 0.7/yr -> PASS
+  top-20 by 2016-23: median 2024-26 7,639; best NQ-only NQ ORB15 stop 0.30% k6 flat 15:55 risk 1.00% -> 9,875; fade control best -> -6,556
+  market sets in the top 50: NQ 36, NQ+ES 6, YM 3, ES 2, NQ+YM 2, ES+YM 1
+
+== WSFunded Rapid 100K  (8400 configs, 1833 eligible)
+  chosen ES OD1000 stop 0.10% k6 flat 15:55 risk 1.00%: 7,472 / 31,975 / 19,178, cash 5,836, ROI 329%, 2x 12,263, slip 10,594, nbrs 11,408, buys 10.6/yr, pays 6.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 14,180; best NQ-only NQ OD0950 stop 0.20% k6 flat 15:55 risk 1.00% -> 25,245; fade control best -> 13,706
+  market sets in the top 50: NQ 30, ES 9, YM 6, ES+YM 3, NQ+ES 2
+
+== Funded Squad 1-Step Lite 100K  (8400 configs, 1892 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 20,318 / 31,512 / 35,324, cash 5,103, ROI 692%, 2x 26,065, slip 24,867, nbrs 24,365, buys 8.5/yr, pays 4.6/yr -> PASS
+  top-20 by 2016-23: median 2024-26 23,329; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 35,324; fade control best -> 13,697
+  market sets in the top 50: NQ 30, ES 10, YM 4, ES+YM 4, NQ+ES 2
+
+== CTI 1-Step 100K  (8400 configs, 22 eligible)
+  chosen NQ OD0950 stop 0.20% k6 flat 15:55 risk 0.75%: 2,597 / 656 / 5,651, cash 6,286, ROI 90%, 2x 2,317, slip 2,783, nbrs 1,813, buys 14.2/yr, pays 1.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 681; best NQ-only NQ OD0950 stop 0.20% k6 flat 15:55 risk 0.75% -> 5,651; fade control best -> -1,659
+  market sets in the top 50: NQ 10, NQ+YM 5, NQ+ES 3, NQ+ES+YM 2, ES 1, YM 1
+
+== CTI 2-Step 100K  (8400 configs, 1054 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 8,377 / 21,538 / 21,513, cash 2,745, ROI 784%, 2x 21,369, slip 19,630, nbrs 18,778, buys 5.7/yr, pays 2.8/yr -> PASS
+  top-20 by 2016-23: median 2024-26 18,955; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 21,513; fade control best -> 7,551
+  market sets in the top 50: NQ 37, YM 4, NQ+ES 4, ES 3, ES+YM 2
+
+== FXIFY 2-Phase Classic 100K  (8400 configs, 527 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 5,464 / 25,221 / 27,931, cash 2,995, ROI 933%, 2x 26,719, slip 26,323, nbrs 17,687, buys 3.9/yr, pays 1.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 13,520; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 27,931; fade control best -> 1,078
+  market sets in the top 50: NQ 38, ES 5, NQ+ES 4, YM 3
+
+== Goat 1-Step 100K  (8400 configs, 1315 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 14,994 / 20,993 / 25,191, cash 6,780, ROI 372%, 2x 22,682, slip 22,373, nbrs 18,782, buys 9.9/yr, pays 4.2/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,069; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 25,191; fade control best -> 8,431
+  market sets in the top 50: NQ 34, ES 6, YM 5, NQ+ES 4, ES+YM 1
+
+== Goat 2-Step GOAT 100K  (8400 configs, 1570 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 8,326 / 24,775 / 33,616, cash 3,840, ROI 875%, 2x 22,678, slip 22,604, nbrs 19,728, buys 6.4/yr, pays 6.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 15,859; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 33,616; fade control best -> 3,446
+  market sets in the top 50: NQ 33, ES 7, ES+YM 4, NQ+ES 4, YM 2
+
+== Monevis 1-Step 100K  (8400 configs, 3010 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 20,033 / 24,393 / 33,405, cash 3,850, ROI 868%, 2x 24,920, slip 25,119, nbrs 20,393, buys 9.9/yr, pays 8.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 19,600; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 33,405; fade control best -> 18,974
+  market sets in the top 50: NQ 28, ES 13, YM 5, ES+YM 2, NQ+ES 2
+
+== TFW Rapid PRO 100K  (5600 configs, 2260 eligible)
+  chosen NQ ORB15 stop 0.30% k4 flat 15:55 risk 0.75%: 12,549 / 21,431 / 15,731, cash 5,064, ROI 311%, 2x 13,399, slip 11,307, nbrs 11,863, buys 8.1/yr, pays 6.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 14,176; best NQ-only NQ ORB15 stop 0.30% k4 flat 15:55 risk 0.75% -> 15,731; fade control best -> 846
+  market sets in the top 50: NQ 34, NQ+ES 10, ES 5, YM 1
+
+== Tradeify FX Classic 100K  (8400 configs, 613 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 6,926 / 14,969 / 23,431, cash 5,490, ROI 427%, 2x 19,529, slip 15,720, nbrs 12,754, buys 4.6/yr, pays 4.2/yr -> PASS
+  top-20 by 2016-23: median 2024-26 7,281; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 23,431; fade control best -> 7,635
+  market sets in the top 50: NQ 29, YM 9, ES 6, NQ+ES 4, ES+YM 2
+
+== Atmos Standard 2-Step 100K  (8400 configs, 1168 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 8,617 / 22,313 / 19,313, cash 3,294, ROI 586%, 2x 19,549, slip 19,442, nbrs 17,130, buys 6.4/yr, pays 3.9/yr -> PASS
+  top-20 by 2016-23: median 2024-26 16,391; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 19,313; fade control best -> 1,712
+  market sets in the top 50: NQ 35, ES 7, NQ+ES 4, YM 2, NQ+YM 1, ES+YM 1
+
+== Atmos Instant 100K  (8400 configs, 1605 eligible)
+  chosen NQ ORB15 stop 0.30% k4 flat 15:55 risk 1.00%: 10,974 / 22,649 / 11,848, cash 15,576, ROI 76%, 2x 11,724, slip 10,498, nbrs 10,935, buys 10.6/yr, pays 1.1/yr -> PASS
+  top-20 by 2016-23: median 2024-26 16,403; best NQ-only NQ ORB15 stop 0.30% k4 flat 15:55 risk 1.00% -> 11,848; fade control best -> 2,352
+  market sets in the top 50: NQ 33, YM 9, ES 4, NQ+ES 4
+
+== Atmos Nova 1-Step 100K (fee assumed $549)  (5600 configs, 116 eligible)
+  chosen NQ OD0950 stop 0.20% k6 flat 15:55 risk 0.75%: 2,278 / 8,816 / 7,600, cash 5,490, ROI 138%, 2x 7,876, slip 7,619, nbrs 4,357, buys 10.3/yr, pays 1.4/yr -> PASS
+  top-20 by 2016-23: median 2024-26 2,981; best NQ-only NQ OD0950 stop 0.20% k6 flat 15:55 risk 0.75% -> 7,600; fade control best -> 2,845
+  market sets in the top 50: NQ 35, ES 5, NQ+YM 3, YM 2, NQ+ES 2, ES+YM 2, NQ+ES+YM 1
+
+== Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)  (8400 configs, 1385 eligible)
+  chosen NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00%: 15,221 / 21,195 / 25,378, cash 6,588, ROI 385%, 2x 22,896, slip 22,594, nbrs 18,930, buys 9.9/yr, pays 4.2/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,226; best NQ-only NQ OD0950 stop 0.15% k6 flat 15:55 risk 1.00% -> 25,378; fade control best -> 11,509
+  market sets in the top 50: NQ 32, ES 6, YM 6, NQ+ES 4, ES+YM 2
+
+== Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)  (8400 configs, 1478 eligible)
+  chosen NQ OD0935 stop 0.15% k6 flat 15:55 risk 1.00%: 6,117 / 27,407 / 31,740, cash 2,491, ROI 1274%, 2x 26,193, slip 25,113, nbrs 24,601, buys 4.6/yr, pays 5.0/yr -> PASS
+  top-20 by 2016-23: median 2024-26 17,503; best NQ-only NQ OD0935 stop 0.15% k6 flat 15:55 risk 1.00% -> 31,740; fade control best -> 3,273
+  market sets in the top 50: NQ 31, ES 11, YM 4, NQ+ES 2, ES+YM 2
+
+== Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)  (8400 configs, 1602 eligible)
+  chosen NQ OD0950 stop 0.20% k6 flat 15:55 risk 1.00%: 10,389 / 22,847 / 18,463, cash 3,830, ROI 482%, 2x 16,320, slip 16,337, nbrs 15,428, buys 7.8/yr, pays 3.5/yr -> PASS
+  top-20 by 2016-23: median 2024-26 13,981; best NQ-only NQ OD0950 stop 0.20% k6 flat 15:55 risk 1.00% -> 18,463; fade control best -> 10,265
+  market sets in the top 50: NQ 27, ES 10, YM 7, NQ+ES 3, ES+YM 3
+
