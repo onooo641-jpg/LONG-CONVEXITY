@@ -17,10 +17,17 @@
 //|   PC (docs/PREREG_HEDGE2_20261217.md rule C): never opposite     |
 //|   another account's open position; bridge/poslink.py is the      |
 //|   futures side.                                                  |
+//| InpMinHoldSec (docs/PREREG_CFDIMPROVE_20261217.md Addendum A,    |
+//|   "H2"): no stop/target in the first N seconds after the fill;   |
+//|   at N s it closes if price is beyond the stop or target, else   |
+//|   it places them. Optional wide broker stop (InpCatStopMult x S) |
+//|   for crashes only (0 = none).                                   |
+//| InpEvalRiskPct: risk while in the challenge (InpIsFunded=false); |
+//|   InpRiskPct once funded (CFDIMPROVE part P).                    |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.11"
+#property version   "1.20"
 
 
 #include <Trade/Trade.mqh>
@@ -32,7 +39,11 @@ input int    InpOrbLastHHMM    = 1159;   // ORB: last bar that may trigger an en
 input double InpK              = 6.0;    // target = K x stop (4 for TFW)
 input double InpF              = 0.125;  // stop = F x M x 20-day median range (frozen by CFDSCALE)
 input double InpM              = 1.0;    // 1.0 for 20-pt programs, 1.5 for Goat Premium
-input double InpRiskPct        = 1.0;    // % of InpAccountSize lost at the stop (0.75 for TFW)
+input double InpRiskPct        = 1.0;    // FUNDED: % of InpAccountSize lost at the stop
+input double InpEvalRiskPct    = 1.5;    // CHALLENGE: % lost at the stop while InpIsFunded=false (0 = same as InpRiskPct)
+input bool   InpIsFunded       = false;  // set true on the funded account
+input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
+input double InpCatStopMult    = 5.0;    // with the hold: broker stop at this x S during the hold (crash guard); 0 = none
 input double InpAccountSize    = 100000; // the account's starting size
 input int    InpFlatHHMM       = 1555;   // close after this New York bar closes
 input int    InpRangeDays      = 20;     // days in the median range
@@ -386,6 +397,43 @@ int OrbSignal(datetime nyNow, int &barMin, double &rHi, double &rLo)
    return now > last + 1 ? 9 : 0;
   }
 
+double RiskPctNow() { return (InpIsFunded || InpEvalRiskPct <= 0) ? InpRiskPct : InpEvalRiskPct; }
+
+//---------------------------------------------------------------- first-minute hold (H2)
+// Global variables (survive restarts): HOLD_SL / HOLD_TP = the real stop/target prices, HOLD_ON = 1 while pending.
+string gvHoldOn, gvHoldSl, gvHoldTp;
+
+void HoldCheck()
+  {
+   if(InpMinHoldSec <= 0 || !GlobalVariableCheck(gvHoldOn) || GlobalVariableGet(gvHoldOn) < 0.5) return;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(!PositionSelectByTicket(t) || PositionGetInteger(POSITION_MAGIC) != InpMagic || PositionGetString(POSITION_SYMBOL) != _Symbol)
+         continue;
+      long opened = PositionGetInteger(POSITION_TIME_MSC) / 1000;      // server time of the fill
+      datetime srv = FixedOffset() ? TimeCurrent() : TimeTradeServer();
+      if((long)srv - opened < InpMinHoldSec) return;
+      int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
+      double sl = GlobalVariableGet(gvHoldSl), tp = GlobalVariableGet(gvHoldTp);
+      double px = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
+      GlobalVariableSet(gvHoldOn, 0);
+      if(dir * (px - sl) <= 0 || dir * (px - tp) >= 0)
+        {
+         bool ok = trade.PositionClose(t);
+         Journal("flat", dir * (px - sl) <= 0 ? "hold end: beyond stop" : "hold end: beyond target", ok ? "ok" : "FAILED",
+                 IntegerToString(trade.ResultRetcode()), DoubleToString(px, _Digits));
+         return;
+        }
+      bool ok = trade.PositionModify(t, NormalizeDouble(sl, _Digits), NormalizeDouble(tp, _Digits));
+      Journal("hold", "stop/target placed", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()),
+              DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), IntegerToString((int)((long)srv - opened)));
+      if(!ok) GlobalVariableSet(gvHoldOn, 1);                  // try again next second
+      return;
+     }
+   GlobalVariableSet(gvHoldOn, 0);                            // no position (closed elsewhere)
+  }
+
 //---------------------------------------------------------------- the day's decision
 void TryEntry(datetime nyNow)
   {
@@ -430,7 +478,7 @@ void TryEntry(datetime nyNow)
    double tickVal = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE);
    double tickSize = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE);
    double perPointPerLot = tickVal / tickSize / InpPriceToIndex;     // account currency per index point per 1.0 lot
-   double wantPerPoint = InpRiskPct / 100.0 * InpAccountSize / S;
+   double wantPerPoint = RiskPctNow() / 100.0 * InpAccountSize / S;
    double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP);
    double vmin = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), vmax = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
    double lots = MathFloor(wantPerPoint / perPointPerLot / step) * step;
@@ -454,8 +502,22 @@ void TryEntry(datetime nyNow)
    double tp = NormalizeDouble(price + dir * InpK * pDist, _Digits);
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(50);
-   bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl, tp, (InpMode == 1 ? "ORB " : "OD ") + today)
-                  : trade.Sell(lots, _Symbol, 0, sl, tp, (InpMode == 1 ? "ORB " : "OD ") + today);
+   double sl0 = sl, tp0 = tp;
+   if(InpMinHoldSec > 0)                                      // hold: no target, at most the crash stop, until N s
+     {
+      sl0 = InpCatStopMult > 0 ? NormalizeDouble(price - dir * InpCatStopMult * pDist, _Digits) : 0;
+      tp0 = 0;
+      GlobalVariableSet(gvHoldSl, sl); GlobalVariableSet(gvHoldTp, tp); GlobalVariableSet(gvHoldOn, 1);
+     }
+   bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today)
+                  : trade.Sell(lots, _Symbol, 0, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today);
+   if(ok && InpMinHoldSec > 0)                                // keep the planned distances from the actual fill
+     {
+      double f = trade.ResultPrice() > 0 ? trade.ResultPrice() : price;
+      GlobalVariableSet(gvHoldSl, NormalizeDouble(f - dir * pDist, _Digits));
+      GlobalVariableSet(gvHoldTp, NormalizeDouble(f + dir * InpK * pDist, _Digits));
+     }
+   if(!ok && InpMinHoldSec > 0) GlobalVariableSet(gvHoldOn, 0);
    if(InpLinkOn) LinkPublish(dir, ok ? "open" : "flat", (long)NowUtc());
    Journal("entry", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(trade.ResultPrice(), _Digits),
            DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), DoubleToString(lots, 2));
@@ -465,6 +527,7 @@ void TryEntry(datetime nyNow)
 int OnInit()
   {
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
+   gvHoldOn = gvDay + "_HOLD_ON"; gvHoldSl = gvDay + "_HOLD_SL"; gvHoldTp = gvDay + "_HOLD_TP";
    LoadNews();
    if(InpLinkOn)
      {
@@ -474,7 +537,7 @@ int OnInit()
    EventSetTimer(1);
    Journal("start", _Symbol, "server offset " + IntegerToString(ServerOffsetNow() / 60) + " min",
            "entry " + IntegerToString(InpEntryHHMM), "K " + DoubleToString(InpK, 2), "F " + DoubleToString(InpF, 3),
-           "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(InpRiskPct, 2), "size " + DoubleToString(InpAccountSize, 0),
+           "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(RiskPctNow(), 2) + (InpIsFunded ? " funded" : " challenge") + " hold " + IntegerToString(InpMinHoldSec), "size " + DoubleToString(InpAccountSize, 0),
            "mode " + (InpMode == 1 ? "ORB" : "OD"), InpLinkOn ? "link " + InpEngineId : "link off");
    return INIT_SUCCEEDED;
   }
@@ -487,6 +550,7 @@ void OnTimer()
    MqlDateTime t; TimeToStruct(ny, t);
    if(t.day_of_week == 0 || t.day_of_week == 6) return;
    int m = NyMinutes(ny);
+   HoldCheck();
    if(InpLinkOn && linkState == "open" && !HavePosition()) LinkPublish(0, "flat", (long)NowUtc());
    if(HavePosition() && m >= HhmmToMin(InpFlatHHMM) + 1) { CloseAll("15:55 flat"); return; }
    if(m >= 570 && m < HhmmToMin(InpFlatHHMM)) TryEntry(ny);
