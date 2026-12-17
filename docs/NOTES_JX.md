@@ -2515,3 +2515,5 @@ Book under confirmed rules ($/yr 2016-20 / 2021-23 / 2024-26, cash 2024-26):
 
 Together with the walk-forward haircut (none in 2024-26, ~29% over 2019-26), the planning figure for the CFD book on
 NQ prices is roughly $70K-100K/yr, before real CFD prices (test 1, running) and payout risk.
+
+- Check-in 14:23 UTC 17 Dec: forward_822 log unchanged (last row 2026-12-16), no live journals, no rule-page change; CFD tests 2 and 5 recorded above, test 1 (MT5 US100 export) still running.
