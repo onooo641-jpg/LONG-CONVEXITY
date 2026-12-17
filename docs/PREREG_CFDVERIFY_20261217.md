@@ -64,3 +64,24 @@ missing days, not the rule. It stays on record as run; it is not a valid test of
 - **V3b:** the V4 Dukascopy fetch starts at 2012-01-01 instead of 2016-01-01, and the book is also run on US100 CFD prices
   2012-01-01 .. 2016-01-01. **KILL** if either book's $/yr < 0 there. If the Dukascopy US100 history starts later than 2012,
   the run uses what exists and says so.
+
+## Addendum B (2026-12-17, V5 rules read from official pages, render cfd60; written before the re-price)
+Differences from the model, and how the book is re-priced (CFDSCALE rule, f = 0.125; nothing re-chosen):
+1. **Goat 2-Step Premium** (help.goatfundedtrader.com/2-step-premium.html, 80% margin article): funded indices leverage 1:10
+   and margin use <= 80% of equity -> leverage cap 8 (was 10); funded "Max Daily Profit $4,000" on 100K -> only 4% of a
+   day's profit counts (day_cap .04); 3 profitable days per evaluation step (model had none: adds min_days 3 to both
+   steps); funded 7 profitable days of >= 0.5% (as modelled). "Goat Guard" applies on funded and is not explained on the
+   pages read -> flagged. Own EAs only (proof of ownership), VPS/VPN banned, copying only between own Goat accounts.
+2. **FundingPips 1 Step Flex** (official Compare and 1 Step Flex articles): 12% target, daily 2% or 3%, 12% static, 80%
+   bi-weekly / 100% on demand, no minimum days, $400K max allocation (3 x 100K fits), copying between own accounts
+   allowed, own EA with proof, VPS restricted: as modelled. Index leverage not shown on the pages read (a search snippet
+   shows "Indices 1:20 1:5") -> priced both ways; the 1:5 figure is the one quoted.
+3. **News (FundingPips Master, ±5 min of high-impact news and speeches):** profit from trades opened or closed in the
+   window may be deducted. No calendar is used here, so the upper bound is priced: for every program, every winning trade
+   that exits 09:55-10:05 New York time on any weekday gets zero profit (losses stay).
+4. **Funded Squad 1 Step Lite** (fundedsquad.com/1-step): official target 8% (model 10%), 100% split (model 90%), on-demand
+   rewards (model 14-day), fees refundable: the model is more conservative; kept as is.
+5. **Finotive 2-Phase Pro**: the pages read list "floating drawdown", "notional volume" and "one-sided position
+   concentration" controls without numbers -> flagged; the $15K book (no Finotive) is the one quoted.
+The re-priced book is reported on NQ 2016-26 and on the four never-used sets. It is a re-price on stricter rules, not a
+test: no pass/kill is attached beyond CFDSCALE's own judge, which is re-applied to the re-priced figures for information.
