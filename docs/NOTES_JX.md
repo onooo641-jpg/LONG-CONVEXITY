@@ -2463,3 +2463,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - `docs/CFD_EA_SETUP.md` now lists the steady per-account settings and the link settings.
 - US100 check: first run timed out (all ten 18-month download jobs hit 150 min; Dukascopy rate limit). Workflow now
   downloads 6-month weekday chunks, 4 at a time, resumable from cache (run 50042244884).
+- Check-in 2026-12-17 12:25 UTC: no new forward_822 rows (last 2026-12-16), no live journal, no prop rule-page change commits since the 10:30 check. HEDGELINK done (bridge + EA v1.10, compiled). US100 run 50042244884: 4 chunks downloading, 0 of 30 finished after ~55 min.
