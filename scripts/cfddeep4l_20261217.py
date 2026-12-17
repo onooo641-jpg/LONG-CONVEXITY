@@ -166,18 +166,21 @@ def combos(book, names, caps, label):
             full = keep & (s1[0] >= 0) & (s2[0] >= 0)
             for i in np.where(full)[0]:
                 top[tuple(int(x) for x in M[i])] = float(fit[i])
-            if len(top) > 300:
-                top = dict(sorted(top.items(), key=lambda kv: -kv[1])[:30])
+            if len(top) > 6000:
+                top = dict(sorted(top.items(), key=lambda kv: -kv[1])[:3000])
             idx = np.where(keep)[0]
             beam = M[idx[np.argsort(-fit[idx])][:BEAM]]
             if not len(beam):
                 break
-        best = None
-        for cnt, _ in sorted(top.items(), key=lambda kv: -kv[1])[:30]:
+        best, found = None, 0
+        for cnt, _ in sorted(top.items(), key=lambda kv: -kv[1])[:3000]:
+            if found >= 30:
+                break
             sub = [(names[j], c) for j, c in enumerate(cnt) if c]
             st = {w: D2.combo_line([book[n][w][4] for n, c in sub for _ in range(c)], *WIN[w]) for w in WIN}
             if st["16-20"][0] < 0 or st["21-23"][0] < 0 or max(st["16-20"][1], st["21-23"][1]) > bud:
                 continue
+            found += 1
             f = st["16-20"][0] + st["21-23"][0]
             if best is None or f > best[0]:
                 best = (f, sub, st)
@@ -226,6 +229,9 @@ def main() -> int:
     combos(book, names, [1] * len(names), "3a. One account per program (reference, same screening)")
     combos(book, names, caps3, "3b. Up to 3 (FTMO, FundingPips) / 2 (others, cap unknown) accounts per program")
     combos(promo, names, caps3, "3c. Sensitivity: as 3b at promo fees")
+    inc = ("WSFunded Instant Pro", "FundingPips Zero", "Goat HERO", "Leveraged Instant")
+    rd = [n for n in names if "[flag" not in n and not n.startswith(inc)]
+    combos(book, rd, [3 if n.startswith(CAP3) else 2 for n in rd], "3d. As 3b, rules-read programs only (no flagged firms, no incomplete instants)")
     return 0
 
 

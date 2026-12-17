@@ -181,3 +181,11 @@ too large, so the screen is a beam search per budget: start from single accounts
 (caps as Addendum C), keep the 3,000 best books by summed 2016-20 + 2021-23 $/yr among those with worst dip <= 1.05 x
 budget, and collect every book meeting the full rule (both windows >= 0) into the top 30, which are re-scored exactly
 (`combo_line`). Several programs of one firm may be combined (as in CFDDEEP2-U); the per-program caps still apply.
+
+Addendum E (2026-12-17, after Part L run 1; mechanical fix + one added view, written before run 2):
+1. Run 1's exact re-score looked only at the 30 best screened books; at $5K and $10K none of them stayed under budget on
+   the exact line, so it printed "none" although single accounts fit (CFDDEEP2-U found FundingPips alone at $5K). Fix:
+   the exact re-score walks down the screened list (top 3,000 kept) until it has 30 books that meet the rule exactly.
+2. Added view 3d (as 3b) excluding the flagged firms (Addendum D) and the four instants with incomplete rules
+   (WSFunded Instant Pro, FundingPips Zero, Goat HERO, Leveraged Instant): the "rules read" book.
+Run 1 output is kept as `docs/jx_runs/cfddeep4l_run1_20261217.txt`.
