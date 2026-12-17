@@ -40,3 +40,19 @@ here (same signal), per-year table for adopted variants.
 
 **Executable.** `scripts/cfdimprove_20261217.py`, day by day and trade by trade (firm_sim with per-phase trade sizes).
 Adopted results are re-run once and must match; failures recorded once.
+
+## Result of the registered run (`docs/jx_runs/cfdimprove_20261217.txt`)
+- H1 FAILS everywhere on the emergency count: the 1.4 x stop is hit in the first minute 6.0 times a year (2.8 at Funded
+  Squad's 09:50 setting), above the 1/yr limit. Funded Squad and WSFunded stay out under H1.
+- P ADOPT: FundingPips 1.50% eval risk (20,997 -> 22,896, cash 1,332 unchanged; 1:5 leverage caps the size), FXIFY Pro
+  2-Step 1.25% (27,868 -> 30,916, cash 5,970 -> 5,391), FunderPro Classic 1.50% (24,891 -> 29,233, cash 3,773 -> 4,583).
+  No change at Hola, Finotive 1-Phase, Finotive 1-Phase Pro (cash bar or 2024-26 bar).
+- S (stop-and-reverse) adopted nowhere: its 2016-23 worst-3 mean is below BASE at every program.
+
+## Addendum A (2026-12-17, after the run, before this check): H2 for Funded Squad and WSFunded only
+H2 = no exit of any kind during the first minute after entry (no emergency stop); at that minute's close, exit if
+beyond the stop or target, else normal stop/target. The whole first-minute adverse move counts in MAE and in the floating
+loss, so the firm's daily loss, max loss and Funded Squad's 1.5% floating cap breach the account in the replay when hit.
+Exits within 60 s are zero by construction. **H2 PASS** = C1-C4. On an H2 PASS, Parts P and S run on the H2 base with
+the registered rules. Reported: the largest first-minute adverse move in stop units, and float-cap breaches per year.
+This is a second attempt at the hold fix (weaker evidence than a first pass).

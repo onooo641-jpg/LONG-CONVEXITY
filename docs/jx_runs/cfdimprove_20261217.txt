@@ -1,0 +1,79 @@
+CFDIMPROVE: per account $/yr 16-20 / 21-23 / 24-26 (after split and FX), cash 24-26, NQ 2013-15, 2x cost, worst-3-year mean 2016-23, exits <60 s per year 2024-26.
+
+== FunderPro Classic 100K  OD575 f0.125 k8  lev 10
+    BASE (no hold rule)      13,892 /   27,933 /   24,891  cash  3,773  ratio   6.6  13-15   14,647  2x   21,458  worst3   10,042  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           10,793 /   26,725 /   29,473  cash  3,773  ratio   7.8  13-15   11,617  2x   22,954  worst3    9,356  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL (not required here)
+    P eval risk 1.25%        15,018 /   35,881 /   26,041  cash  3,773  ratio   6.9  13-15   10,565  2x   25,737  worst3    9,544  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        16,038 /   35,006 /   29,233  cash  4,583  ratio   6.4  13-15   11,333  2x   28,683  worst3   12,124  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.50% -> ADOPT
+    S stop-and-reverse       13,027 /   34,871 /   30,274  cash  4,851  ratio   6.2  13-15    8,809  2x   31,895  worst3     -960  <60s/yr 30.1  emerg/yr 0.0  sar/yr 193  C1-C4 ok
+    S verdict: no change
+
+== Funded Squad 1-Step Lite 100K  OD590 f0.125 k8  lev 10  (60 s hold required)
+    BASE (no hold rule)      26,749 /   36,305 /   30,726  cash  7,290  ratio   4.2  13-15    4,813  2x   28,677  worst3    9,365  <60s/yr 8.8  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           27,856 /   39,270 /   30,284  cash  7,290  ratio   4.2  13-15    2,066  2x   25,235  worst3    7,818  <60s/yr 2.8  emerg/yr 2.8  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL
+== FXIFY Pro 2-Step 100K  OD575 f0.125 k8  lev 10
+    BASE (no hold rule)      11,229 /   30,465 /   27,868  cash  5,970  ratio   4.7  13-15   11,412  2x   23,593  worst3    3,285  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           14,102 /   30,101 /   30,134  cash  5,990  ratio   5.0  13-15   11,297  2x   23,232  worst3    2,970  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL (not required here)
+    P eval risk 1.25%        12,479 /   37,619 /   30,916  cash  5,391  ratio   5.7  13-15   12,907  2x   30,335  worst3    5,207  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        12,600 /   30,118 /   32,889  cash  6,589  ratio   5.0  13-15   12,710  2x   28,029  worst3    3,930  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.25% -> ADOPT
+    S stop-and-reverse        7,485 /   27,679 /   31,067  cash 14,376  ratio   2.2  13-15    9,740  2x   13,971  worst3   -2,655  <60s/yr 30.1  emerg/yr 0.0  sar/yr 193  C1-C4 ok
+    S verdict: no change
+
+== FundingPips 1-Step Flex 100K  OD575 f0.125 k8  lev 5
+    BASE (no hold rule)      10,185 /   31,079 /   20,997  cash  1,332  ratio  15.8  13-15   11,291  2x   18,818  worst3    4,754  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)            8,256 /   29,103 /   19,281  cash  1,998  ratio   9.7  13-15   12,458  2x   18,294  worst3    4,618  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL (not required here)
+    P eval risk 1.25%        10,185 /   31,915 /   22,896  cash  1,332  ratio  17.2  13-15   11,291  2x   18,818  worst3    4,754  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        10,539 /   31,915 /   22,896  cash  1,332  ratio  17.2  13-15   11,291  2x   18,818  worst3    4,754  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.50% -> ADOPT
+    S stop-and-reverse       15,912 /   27,848 /   29,948  cash  1,998  ratio  15.0  13-15    4,122  2x   20,199  worst3    7,677  <60s/yr 30.1  emerg/yr 0.0  sar/yr 193  C1-C4 ok
+    S verdict: no change
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  OD575 f0.125 k8  lev 20
+    BASE (no hold rule)      20,882 /   29,933 /   29,080  cash  3,132  ratio   9.3  13-15   19,055  2x   25,197  worst3   18,524  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           19,657 /   30,650 /   32,475  cash  2,873  ratio  11.3  13-15   19,055  2x   26,666  worst3   18,079  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL (not required here)
+    P eval risk 1.25%        23,494 /   34,530 /   27,380  cash  4,309  ratio   6.4  13-15   19,167  2x   26,807  worst3   18,323  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        28,420 /   42,284 /   40,457  cash  4,138  ratio   9.8  13-15   27,134  2x   33,935  worst3   24,004  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.50% -> no change
+    S stop-and-reverse       22,281 /   39,528 /   33,722  cash  3,830  ratio   8.8  13-15   21,343  2x   18,509  worst3    5,077  <60s/yr 30.1  emerg/yr 0.0  sar/yr 193  C1-C4 ok
+    S verdict: no change
+
+== WSFunded Ultra 2-Phase 100K  OD575 f0.125 k8  lev 20  (60 s hold required)
+    BASE (no hold rule)      14,490 /   24,074 /   33,830  cash  2,645  ratio  12.8  13-15   12,594  2x   22,068  worst3    5,100  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           12,319 /   19,941 /   35,833  cash  2,645  ratio  13.5  13-15   15,063  2x   24,132  worst3    4,082  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL
+== Finotive 1-Phase 100K  OD575 f0.125 k8  lev 10
+    BASE (no hold rule)      18,917 /   36,580 /   36,102  cash  3,250  ratio  11.1  13-15   19,095  2x   27,174  worst3   14,450  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           15,444 /   35,487 /   35,830  cash  5,200  ratio   6.9  13-15   18,809  2x   29,350  worst3    8,952  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL (not required here)
+    P eval risk 1.25%        18,769 /   41,993 /   36,539  cash  3,900  ratio   9.4  13-15   17,334  2x   29,798  worst3   15,491  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        21,219 /   47,007 /   41,206  cash  5,200  ratio   7.9  13-15   17,035  2x   29,539  worst3   16,551  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.50% -> no change
+    S stop-and-reverse       20,879 /   43,524 /   36,710  cash  4,608  ratio   8.0  13-15   22,503  2x   22,727  worst3   10,528  <60s/yr 30.1  emerg/yr 0.0  sar/yr 193  C1-C4 ok
+    S verdict: no change
+
+== Finotive 1-Phase Pro 100K  OD575 f0.125 k8  lev 10
+    BASE (no hold rule)      18,665 /   35,667 /   39,806  cash  3,656  ratio  10.9  13-15   14,861  2x   25,264  worst3   13,477  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H1 (60 s hold)           14,533 /   35,961 /   37,613  cash  4,570  ratio   8.2  13-15   15,076  2x   27,091  worst3    9,348  <60s/yr 6.0  emerg/yr 6.0  sar/yr 0  C1-C4 ok
+    H1 verdict: FAIL (not required here)
+    P eval risk 1.25%        19,244 /   34,314 /   39,795  cash  5,484  ratio   7.3  13-15   15,580  2x   32,750  worst3   14,870  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        18,934 /   42,379 /   38,526  cash  6,398  ratio   6.0  13-15   16,360  2x   29,178  worst3   13,387  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.25% -> no change
+    S stop-and-reverse       19,433 /   38,869 /   41,372  cash  5,484  ratio   7.5  13-15   18,840  2x   23,213  worst3    2,355  <60s/yr 30.1  emerg/yr 0.0  sar/yr 193  C1-C4 ok
+    S verdict: no change
+
+SUMMARY (2024-26 $/yr, cash): base -> adopted
+  FunderPro Classic 100K                                     24,891 /  3,773 ->   29,233 /  4,583   [eval 1.50%]
+  Funded Squad 1-Step Lite 100K                            OUT (H1 fails)
+  FXIFY Pro 2-Step 100K                                      27,868 /  5,970 ->   30,916 /  5,391   [eval 1.25%]
+  FundingPips 1-Step Flex 100K                               20,997 /  1,332 ->   22,896 /  1,332   [eval 1.50%]
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)        29,080 /  3,132 ->   29,080 /  3,132   [no change]
+  WSFunded Ultra 2-Phase 100K                              OUT (H1 fails)
+  Finotive 1-Phase 100K                                      36,102 /  3,250 ->   36,102 /  3,250   [no change]
+  Finotive 1-Phase Pro 100K                                  39,806 /  3,656 ->   39,806 /  3,656   [no change]
