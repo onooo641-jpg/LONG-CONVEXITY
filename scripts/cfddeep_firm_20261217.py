@@ -1,0 +1,160 @@
+"""CFDDEEP Stage 1/2 generic firm simulator (docs/PREREG_CFDDEEP_20261217.md). Independent of recycle().
+
+firm_sim(t, F, lo, hi) walks trades (one per day) in time order: evaluation phases -> funded -> payouts; buys a new
+account after any breach. Validated against tfw_price.sim and cfdnew_indep.indep (see `selftest`).
+
+    uv run python -m scripts.cfddeep_firm_20261217 selftest
+"""
+from __future__ import annotations
+
+import sys
+
+import numpy as np
+import pandas as pd
+
+FX = 0.015
+
+
+def firm_sim(t, F, lo, hi, cm=1.0):
+    """F keys: size, fee, refund_after (payouts, or None), evals [dict(target, daily, dd, trail, lock, min_days)],
+    funded dict(daily, dd, trail, lock, split, mode ('every', days) | ('ondemand', qual_days, qual_pct, threshold),
+    min_pay (fraction of size), min_days, cons (None|c), caps (list of $ caps for payouts 1..n), risk_cap, float_cap,
+    after ('keep'|'reset')). dd/daily/target/lock are fractions of size; lock = level the trailing floor stops at
+    (relative to start, e.g. 0.0 = start, -0.03); trail False = static floor at -dd.
+    Returns ($/yr after FX if > 0, worst dip of cumulative cash, accounts bought, payouts)."""
+    lo, hi = pd.Timestamp(lo, tz="UTC"), pd.Timestamp(hi, tz="UTC")
+    t = t[(t.entry_ts >= lo) & (t.entry_ts < hi)]
+    ent, ex = t.entry_ts.dt.tz_convert(None).to_numpy(), t.exit_ts.dt.tz_convert(None).to_numpy()
+    mae, mfe = t.mae_usd.to_numpy(), t.mfe_usd.to_numpy()
+    cost = (t.gross_pnl - t.net_pnl).to_numpy()
+    net = t.net_pnl.to_numpy() - (cm - 1.0) * cost
+    fl = mae + cm * cost
+    risk = t.get("risk_usd", pd.Series(np.zeros(len(t)))).to_numpy()
+    size = F["size"]
+    fu = F["funded"]
+    ev = [(np.datetime64(lo.tz_convert(None)), -F["fee"])]
+    st = {}
+
+    def new_account():
+        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, start=None, rev=None)
+
+    new_account()
+    buys, pays = 1, 0
+    phases = F["evals"] + [fu]
+
+    def floor(P):
+        if not P.get("trail", False):
+            return -P["dd"] * size
+        if st["locked"]:
+            return P.get("lock", 0.0) * size
+        return max(-P["dd"] * size, st["peak"] - P["dd"] * size)
+
+    def maybe_lock(P):
+        if P.get("trail", False) and st["peak"] - P["dd"] * size >= P.get("lock", 0.0) * size:
+            st["locked"] = True
+
+    def pay(when):
+        nonlocal pays
+        b = (st["bal"] - fu.get("buffer", 0.0) * size) * fu.get("pay_frac", 1.0)
+        caps = fu.get("caps", [])
+        amt = min(b, caps[st["npay"]]) if st["npay"] < len(caps) else b
+        ev.append((when, fu["split"] * amt))
+        pays += 1
+        st["npay"] += 1
+        if F.get("refund_after") and st["npay"] == F["refund_after"]:
+            ev.append((when, F["fee"]))
+        st["bal"] -= b          # buffer and the unpaid share stay; profit above a cap is removed
+        st["qd"] = 0
+        st["best"] = 0.0
+        st["days"] = 0
+        if fu.get("after", "keep") == "reset":
+            st["peak"] = 0.0
+            st["locked"] = False
+
+    def every_review(now):
+        while st["rev"] is not None and st["rev"] <= now:
+            ok = (st["bal"] >= max(fu.get("min_pay", 0.0) * size, 1e-9) and st["days"] >= fu.get("min_days", 0)
+                  and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"]))
+            if ok:
+                pay(st["rev"])
+            st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")
+
+    for i in range(len(ex)):
+        P = phases[st["phase"]]
+        funded = st["phase"] == len(phases) - 1
+        if funded and fu["mode"][0] == "every":
+            every_review(ent[i])
+            if st["rev"] is None:
+                st["rev"] = ent[i] + np.timedelta64(int(fu["mode"][1]), "D")
+        if P.get("basis", "equity") == "equity":
+            st["peak"] = max(st["peak"], st["bal"] + mfe[i])     # pessimistic: MFE raises a trailing floor first
+        maybe_lock(P)
+        f = floor(P)
+        lost = st["bal"] - mae[i] <= f or mae[i] >= P["daily"] * size
+        if funded and (fu.get("float_cap") and fl[i] >= fu["float_cap"] * size):
+            lost = True
+        if lost:
+            ev.append((ex[i], -F["fee"]))
+            buys += 1
+            new_account()
+            continue
+        st["bal"] += net[i]
+        st["peak"] = max(st["peak"], st["bal"])
+        maybe_lock(P)
+        st["days"] += 1
+        st["best"] = max(st["best"], net[i])
+        if not funded:
+            if st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0):
+                st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0)
+                if F.get("activation"):
+                    ev.append((ex[i], -F["activation"]))
+            continue
+        if fu["mode"][0] == "ondemand":
+            _, qdays, qpct, thr = fu["mode"]
+            if net[i] >= qpct * size:
+                st["qd"] += 1
+            if (st["qd"] >= qdays and st["bal"] >= max(thr, fu.get("min_pay", 0.0)) * size
+                    and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"])):
+                pay(ex[i])
+    if phases[st["phase"]] is fu and fu["mode"][0] == "every":
+        every_review(np.datetime64(hi.tz_convert(None)))
+    yrs = (hi - lo).days / 365.25
+    ev.sort(key=lambda x: x[0])
+    s = np.concatenate([[0.0], np.cumsum([a for _, a in ev])])
+    dip = max(-float((s - np.maximum.accumulate(np.maximum(s, 0))).min()), 0.0)
+    yr = s[-1] / yrs
+    return (yr * (1 - FX) if yr > 0 else yr), dip, buys, pays
+
+
+TFW100 = dict(size=100_000, fee=1133.0, evals=[], funded=dict(
+    daily=.03, dd=.06, trail=True, lock=-.03, split=.8, mode=("ondemand", 5, .005, .05), min_pay=.01,
+    caps=[5000.0, 5000.0], float_cap=.01, after="keep"))
+OFPPLUS = dict(size=100_000, fee=670.0, evals=[], funded=dict(
+    daily=.03, dd=.05, trail=False, split=.8, mode=("every", 14), min_pay=.05, min_days=5, after="keep"))
+
+
+def selftest() -> int:
+    import scripts.cfddeep_20261217 as X
+    X.C.init()
+    b = X.C.base(X.rows("OD0945", 30, 3, 955))
+    ok = True
+    for rk in (.0075, .009):
+        t = X.trades(b, 100_000, 10, rk, 30)
+        for w, (lo, hi) in X.WIN.items():
+            a = X.T.sim(t, 100_000, 1133.0, lo, hi, "lock", "pessimistic", 1.0)
+            g = firm_sim(t, TFW100, lo, hi)
+            print("TFW", rk, w, [round(x) for x in a], [round(x) for x in g])
+            ok &= np.allclose(a, g)
+    b = X.C.base(X.rows("OD1000", 20, 6, 955))
+    t = X.trades(b, 100_000, 20, .02, 20)
+    for w, (lo, hi) in X.WIN.items():
+        a = X.G.indep(t, 670.0, .05, .03, None, 5, 5000.0, lo, hi)
+        g = firm_sim(t, OFPPLUS, lo, hi)
+        print("OFP+", w, [round(x) for x in a], [round(x) for x in g])
+        ok &= np.allclose(a, g)
+    print("SELFTEST", "OK" if ok else "MISMATCH")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(selftest() if sys.argv[1:] == ["selftest"] else 0)

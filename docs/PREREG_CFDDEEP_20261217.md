@@ -76,3 +76,19 @@ shows how much of OFP's number is structure alone.
   2023 +8.0K, 2024 +33.2K, 2025 +22.9K, 2026 (to Oct) +3.5K. ~14 accounts bought and ~9 rewards a year in 2024-26.
 - OFP Classic is lumpy (1 payout a year, 6 accounts bought; years from −3.4K to +107K). OFP Plus buys ~35 accounts a
   year for ~10 payouts: the "gambling" pattern OFP is reported to deny payouts for (PropFirmMatch). Both stay flagged.
+
+## Addendum B (2026-12-17, before Stage 1/2 on the new firms): Stage 0 outcome and the programs priced
+Stage 0 notes: `docs/jx_runs/cfddeep_stage0_group{A,B,C,D}.md` (4 researchers; firm sites were not reachable from the
+sandbox, so "official" mostly means an official-page search extract or an earlier repo render; fees often 3P).
+OUT: Funding Traders, Maven, For Traders, Top Tier/TX3, Alpha Capital (EAs banned); FundedNext (Malaysia restricted,
+manual ≥ $50K); Fintokei (no new Malaysian purchases); AquaFunded challenges (Malaysia); ThinkCapital non-instant
+(Malaysia); WSFunded/DNA/Monevis/FXIFY instant (EAs banned); Seacrest, Smart Prop Trader, Bespoke, ATFunded (closed);
+Pip Funding (not found). Unresolved: Hola Prime (pages 429). Not priced (no fee known): BrightFunded 2-Step Bright, The
+Trading Pit, Instant Funding, QT Funded, Nordic Funder/TradeXProp, Fundora, DNA, Finotive, FTUK, Blueberry (needs email).
+Priced: 24 programs coded in `scripts/cfddeep_firms_20261217.py` (`FIRMS`, with the source note per program), using the
+generic simulator `scripts/cfddeep_firm_20261217.py` (self-test: reproduces `tfw_price.sim` and `cfdnew_indep.indep`
+exactly). Approximations fixed in advance: EUR fees x 1.10; trailing "balance/EOD" floors move on closed balance only,
+"equity" floors pessimistically on MFE; "no lock found" = never locks; payout caps remove the excess (conservative);
+daily-profit caps, minimum hold, news windows, time limits and fee refunds beyond those coded are not modelled.
+Stage 1 config, KILL rule, Stage 2 grid, selection and PASS bar as above. A PASS on a 3P fee or rule needs an official
+render before money.
