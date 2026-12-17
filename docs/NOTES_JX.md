@@ -2522,3 +2522,19 @@ NQ prices is roughly $70K-100K/yr, before real CFD prices (test 1, running) and 
 $87K/yr over 2019-26 (fixed pick $99K, haircut 12%), $82K/yr over 2024-26 (no haircut). Big swings by year:
 2021-22 ~$190K, 2024 $153K, 2025 $66K, 2026 (to October) $26K; 2019 and 2023 ~$17-20K. The last two years are falling.
 Planning figure on NQ prices: ~$80-90K/yr. Raw: `docs/jx_runs/cfdwf_confirmed_20261217.txt`.
+
+**Why some years are weak (CFDYEARS, descriptive, `docs/jx_runs/cfdyears_20261217.txt`).** The opening-drive settings
+win only ~20% of trades and earn on a few days when the morning direction runs to the close (k=8 target, flat 15:55):
+in every year the best 5 trades bring +40R, about the whole year's total. A year is weak when there are few such
+trend days. Share of NQ trend days (|close-open| > 60% of the day's range): 2021 43%, 2022 45%, 2023 40%, 2024 37%,
+2025 34%, 2026 32% (2016-19 30-37%). Funded Squad's setting (09:50 entry) made ~0R in 2023, +16R in 2025 and -6R in 2026;
+FundingPips' (09:35) +32R, +51R, +22R. A second cause at FundingPips: at 1:5 the position cap binds when the day range is
+small (2019, 2025-26), cutting size. It is the market regime (choppier, fewer clean trend days), not a bug.
+
+**CFDBEST2 (re-search on confirmed rules, prereg `docs/PREREG_CFDBEST2_20261217.md`).** Settings: the same rule picks the
+same settings for all four programs at FP 1:5 (no better setting). Mix (cash <= $15K, chosen on 2016-23): FundingPips x3
++ Funded Squad x2 + Goat x1 -> 99,174 / 179,318 / 129,105 $/yr (16-20 / 21-23 / 24-26), cash $14,359, vs the current
+confirmed book 68,427 / 143,013 / 98,379 (cash $8,527). Calendar years 2016-26 all positive (2017 $32K, 2026 to Oct
+$61K). VERDICT BETTER (129,105 >= 1.10 x 98,379). The gain is the $6K cash freed by dropping TFW spent on a second
+Funded Squad account (copying between own Funded Squad accounts is allowed). Runner-up with Finotive:
+FP x3 + FS + Goat + Finotive 134,650 in 2024-26 (worse in 2016-23).

@@ -1,0 +1,31 @@
+CFDBEST2 (FundingPips leverage 5, TFW out)
+
+A. setting per program (3 worst years 2016-23)
+  FundingPips 1-Step Flex    OD575 f 0.125 k 8  worst-3    4,754 mean   17,146  | current OD575 f 0.125 k 8 worst-3    4,754 mean   17,146
+  Funded Squad 1-Step Lite   OD590 f 0.125 k 8  worst-3   12,698 mean   31,158  | current OD590 f 0.125 k 8 worst-3   12,698 mean   31,158
+  Goat Premium 2-Step        ORB615 f 0.15 k 3  worst-3    2,244 mean    6,159  | current ORB615 f 0.15 k 3 worst-3    2,244 mean    6,159
+  Finotive 2-Phase Pro       OD590 f 0.1 k 8  worst-3    9,291 mean   20,626  | current OD590 f 0.1 k 8 worst-3    9,291 mean   20,626
+
+B. mix search (cash <= 15,000 in 16-20 and 21-23; score = mean of 3 worst years 2016-23)
+  worst-3    51,298 mean   119,923  cash  13,755  24-26   129,105  FundingPips x3, Funded x2, Goat x1
+  worst-3    48,504 mean   109,390  cash  13,131  24-26   134,650  FundingPips x3, Funded x1, Goat x1, Finotive x1
+  worst-3    47,147 mean   113,758  cash  13,662  24-26   124,444  FundingPips x3, Funded x2
+  worst-3    45,110 mean    98,858  cash  12,507  24-26   140,195  FundingPips x3, Goat x1, Finotive x2
+  worst-3    44,540 mean   102,775  cash  13,755  24-26   108,108  FundingPips x2, Funded x2, Goat x1
+  worst-3    44,214 mean   103,226  cash  11,550  24-26   129,989  FundingPips x3, Funded x1, Finotive x1
+  worst-3    42,785 mean    92,243  cash  13,131  24-26   113,653  FundingPips x2, Funded x1, Goat x1, Finotive x1
+  worst-3    40,821 mean    92,694  cash  11,436  24-26   135,534  FundingPips x3, Finotive x2
+
+CURRENT confirmed book (FP x3 + FS + Goat, current settings): FundingPips x3, Funded x1, Goat x1
+  windows    68,427 /   143,013 /    98,379  cash 24-26 8,527  (16-20 8,338, 21-23 7,037)
+  years   2016 39,266  2017 13,692  2018 109,299  2019 54,682  2020 74,373  2021 164,575  2022 193,603  2023 60,626  2024 153,260  2025 66,380  2026 27,521
+
+CURRENT mix, new settings: FundingPips x3, Funded x1, Goat x1
+  windows    68,427 /   143,013 /    98,379  cash 24-26 8,527  (16-20 8,338, 21-23 7,037)
+  years   2016 39,266  2017 13,692  2018 109,299  2019 54,682  2020 74,373  2021 164,575  2022 193,603  2023 60,626  2024 153,260  2025 66,380  2026 27,521
+
+CHOSEN (new settings, chosen mix): FundingPips x3, Funded x2, Goat x1
+  windows    99,174 /   179,318 /   129,105  cash 24-26 14,359  (16-20 13,755, 21-23 10,682)
+  years   2016 52,712  2017 32,102  2018 188,392  2019 70,877  2020 92,998  2021 211,252  2022 241,969  2023 69,079  2024 193,412  2025 88,757  2026 60,651
+
+VERDICT: chosen 24-26 129,105 vs 1.10 x current 108,217, cash 14,359 -> BETTER
