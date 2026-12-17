@@ -1,4 +1,2 @@
-cfd56a https://wsfunded.com/en/faq: 200, text 6560
-cfd56b https://wsfunded.com/en/: 200, text 18667
-cfd56c https://help.goatfundedtrader.com/en/: 200, text 35700
-wrote prop7_render_cfd56a_cfd56b_cfd56c.json.gz: 3 pages
+cfd57 https://help.goatfundedtrader.com/en/: 200, text 56931
+wrote prop7_render_cfd57.json.gz: 1 pages
