@@ -1,0 +1,11 @@
+V3 2013-01-01 .. 2015-12-31 (never used for any choice): NQ 1m, same frozen configs and rules. Days with a trade: OD0950 643, OD0945 647, OD0935 643
+
+  FundingPips 1-Step Flex           -471 $/yr  cash  2,664  buys  2.3/yr  pays  0.7/yr
+  Funded Squad 1-Step Lite           183 $/yr  cash  5,103  buys  4.0/yr  pays  1.7/yr
+  Goat Premium 2-Step             -1,162 $/yr  cash  3,485  buys  1.7/yr  pays  0.0/yr
+  Finotive 2-Phase Pro            -1,985 $/yr  cash  5,952  buys  2.7/yr  pays  0.0/yr
+  TFW Rapid PRO                      243 $/yr  cash  9,064  buys  5.7/yr  pays  1.7/yr
+
+$15K book: -2,144 $/yr, cash 23,649 -> KILL (< 0)
+
+$20K book: -2,966 $/yr, cash 25,278 -> KILL (< 0)

@@ -1,0 +1,16 @@
+V2 coin flip: 200 runs, seed 1, one random direction per day for the whole book; same entry time, stop, target, flat time, sizing and firm rules. $/yr after split and FX.
+
+program                                                   16-20                               21-23                               24-26
+                                  real  flip med    >0  pctile       real  flip med    >0  pctile       real  flip med    >0  pctile
+FundingPips 1-Step Flex         11,798     6,001   94%     85%     34,060    20,983  100%     86%     37,515    27,302  100%     80%
+Funded Squad 1-Step Lite         7,600     5,757   90%     62%     36,836    21,905  100%     90%     35,753    27,018  100%     78%
+Goat Premium 2-Step              2,044       798   62%     64%     29,589    12,675   95%     94%     22,731    13,276   92%     80%
+Finotive 2-Phase Pro             7,576     4,268   86%     78%     32,630    16,231   98%     90%     32,778    20,713  100%     84%
+TFW Rapid PRO                   13,213     2,570   80%    100%     20,795    13,040  100%     92%     23,253     7,859   94%    100%
+$15K book                       58,250    27,373   94%     89%    189,400   112,673  100%     90%    194,283   131,072  100%     86%
+$20K book                       63,782    30,421   94%     89%    192,441   111,915  100%     90%    204,329   138,224  100%     87%
+
+$15K book 2024-26: real 194,283, coin-flip median 131,072, real at 86% -> structure carries it; signal not proven
+
+$20K book 2024-26: real 204,329, coin-flip median 138,224, real at 87% -> structure carries it; signal not proven
+

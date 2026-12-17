@@ -359,5 +359,28 @@ def v3():
         print(f"\n{bk}: {y:,.0f} $/yr, cash {dip:,.0f} -> {'KILL (< 0)' if y < 0 else 'survives (>= 0)'}")
 
 
+
+
+def years():
+    """Context only (not a test): book $/yr per calendar year 2013-2026 and the median 09:30-15:55 range in points."""
+    global WINS_NOW
+    b = nq_bars("2013-01-01", "2026-10-29")
+    trs, _ = all_trades(b)
+    rth = b[(b.minutes_from_midnight >= 570) & (b.minutes_from_midnight <= 955)]
+    g = rth.groupby("trading_date")
+    rng = (g.high.max() - g.low.min())
+    px = g.close.last()
+    yrs = pd.to_datetime(rng.index).year
+    print("Context (not a test): $15K book by calendar year, with the median daily 09:30-15:55 range\n")
+    print(f"{'year':6s} {'days':>5s} {'NQ':>7s} {'range pts':>9s} {'range %':>8s} {'20pt stop / range':>17s} {'$15K book $/yr':>15s}")
+    for y in range(2013, 2027):
+        lo, hi = f"{y}-01-01", (f"{y + 1}-01-01" if y < 2026 else "2026-10-29")
+        WINS_NOW = {"y": (lo, hi)}
+        res = {n: {"y": run_program(trs[n], PROGRAMS[n][0], lo, hi)} for n in PROGRAMS}
+        m = yrs == y
+        print(f"{y:<6d} {m.sum():>5d} {px[m].median():>7,.0f} {rng[m].median():>9.0f} {(rng[m] / px[m]).median():>8.2%} "
+              f"{20 / rng[m].median():>17.0%} {book_line(res, '$15K book', 'y')[0]:>15,.0f}")
+
+
 if __name__ == "__main__":
-    {"v1": v1, "v2": v2, "v3": v3}[os.environ.get("VMODE", "v1")]()
+    {"v1": v1, "v2": v2, "v3": v3, "years": lambda: years()}[os.environ.get("VMODE", "v1")]()
