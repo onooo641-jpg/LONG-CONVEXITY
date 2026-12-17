@@ -27,3 +27,11 @@ be 0. Same for CFD internal pairs in the blocked variant.
 PASS if total 2024-01..2026-10 >= $150,000/yr, 2016-20 and 2021-23 totals > 0, and the checker shows 0 opposite overlaps.
 Reported: each part, skips and cancellations per year, the allowed variant, the CFDSCALE book, Z unfiltered.
 Executable: `scripts/hedge2_20261217.py`. Fail recorded once; a PASS is re-run once and must match.
+
+## Result (`docs/jx_runs/hedge2_20261217.txt`, re-run identical): PASS
+Primary (steady book, CFD internal opposite blocked), TOTAL worse of Z on time / late: 122,446 / 180,274 / 191,409 $/yr
+(16-20 / 21-23 / 24-26); 2024-26 = CFD 165,232 + Z 26,178. Checker: 0 Z-CFD and 0 CFD-CFD opposite overlaps.
+Per year: ~120 Z orders cancelled, 2-3 CFD entries skipped for an open Z position, ~12 CFD entries skipped for another CFD
+account. Unfiltered for reference: Z 31,321 + steady CFD 161,503. Blocking CFD-CFD opposites raised the CFD book
+(165,232 vs 159,155 allowed). Context: the CFDSCALE book under the same rule 162,354 in 2024-26 but 65,474 in 2016-20.
+Cash 2024-26: CFD 12,326, Z 2,808. Not modelled: delays between the bots (file polling), partial fills.

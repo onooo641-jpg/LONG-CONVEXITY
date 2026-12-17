@@ -1,0 +1,22 @@
+HEDGE2: CFD first, positions never opposite. $/yr 16-20 / 21-23 / 24-26 after split/FX/CrossTrade.
+
+Z unfiltered, 5 LucidFlex (on time): 8,979 / 19,976 / 31,321   (reproduction target on time 2024-26: 31,321)
+Z unfiltered, 5 LucidFlex (1 min late): 11,198 / 17,257 / 37,668   (reproduction target on time 2024-26: 31,321)
+
+== STEADY (primary) book, unfiltered: 121,141 / 177,863 / 161,503
+  internal blocked, Z on time: CFD 115,829 / 172,783 / 165,232  Z 6,617 / 13,538 / 26,178  TOTAL 122,446 / 186,321 / 191,409  | cash CFD 12,326 Z 2,808  | per yr: cfd internal opposite 12, Z orders cancelled 120, cfd skipped: Z opposite position open 3  | checker Z-CFD opposite 0, CFD-CFD opposite 0
+  internal blocked, Z late: CFD 115,646 / 172,783 / 165,232  Z 7,429 / 7,492 / 27,419  TOTAL 123,076 / 180,274 / 192,650  | cash CFD 12,326 Z 2,808  | per yr: cfd internal opposite 12, Z orders cancelled 110, cfd skipped: Z opposite position open 2  | checker Z-CFD opposite 0, CFD-CFD opposite 0
+  -> internal blocked: TOTAL worse of on time/late 122,446 / 180,274 / 191,409
+  JUDGE (primary): 2024-26 191,409 >= 150,000 and earlier windows > 0 and checker 0 -> PASS (if checker 0 above)
+  internal allowed, Z on time: CFD 119,492 / 176,473 / 159,155  Z 6,617 / 13,538 / 26,619  TOTAL 126,110 / 190,011 / 185,774  | cash CFD 15,193 Z 2,802  | per yr: cfd internal opposite 13, Z orders cancelled 122, cfd skipped: Z opposite position open 3  | checker Z-CFD opposite 0, CFD-CFD opposite 169
+  internal allowed, Z late: CFD 119,310 / 176,473 / 159,155  Z 7,429 / 7,587 / 23,663  TOTAL 126,739 / 184,060 / 182,818  | cash CFD 15,193 Z 2,808  | per yr: cfd internal opposite 13, Z orders cancelled 112, cfd skipped: Z opposite position open 2  | checker Z-CFD opposite 0, CFD-CFD opposite 169
+  -> internal allowed: TOTAL worse of on time/late 126,110 / 184,060 / 182,818
+
+== CURRENT CFDSCALE (context) book, unfiltered: 91,443 / 133,706 / 140,709
+  internal blocked, Z on time: CFD 60,716 / 148,172 / 155,972  Z 7,358 / 1,498 / 6,382  TOTAL 68,074 / 149,670 / 162,354  | cash CFD 16,230 Z 4,812  | per yr: cfd internal opposite 52, Z orders cancelled 113, cfd skipped: Z opposite position open 1  | checker Z-CFD opposite 0, CFD-CFD opposite 0
+  internal blocked, Z late: CFD 60,716 / 148,172 / 155,464  Z 4,758 / 9,285 / 7,759  TOTAL 65,474 / 157,457 / 163,223  | cash CFD 16,664 Z 6,010  | per yr: cfd internal opposite 52, Z orders cancelled 104, cfd skipped: Z opposite position open 1  | checker Z-CFD opposite 0, CFD-CFD opposite 0
+  -> internal blocked: TOTAL worse of on time/late 65,474 / 149,670 / 162,354
+  internal allowed, Z on time: CFD 92,516 / 133,706 / 136,252  Z 8,012 / 805 / 16,428  TOTAL 100,529 / 134,511 / 152,680  | cash CFD 16,959 Z 3,602  | per yr: cfd internal opposite 56, Z orders cancelled 120, cfd skipped: Z opposite position open 1  | checker Z-CFD opposite 0, CFD-CFD opposite 656
+  internal allowed, Z late: CFD 92,516 / 133,706 / 136,252  Z 9,948 / 6,687 / 11,765  TOTAL 102,464 / 140,394 / 148,017  | cash CFD 16,959 Z 3,602  | per yr: cfd internal opposite 56, Z orders cancelled 111, cfd skipped: Z opposite position open 1  | checker Z-CFD opposite 0, CFD-CFD opposite 656
+  -> internal allowed: TOTAL worse of on time/late 100,529 / 134,511 / 148,017
+RE-RUN: identical (diff empty)
