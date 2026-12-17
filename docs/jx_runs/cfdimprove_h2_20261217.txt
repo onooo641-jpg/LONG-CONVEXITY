@@ -1,0 +1,27 @@
+CFDIMPROVE: per account $/yr 16-20 / 21-23 / 24-26 (after split and FX), cash 24-26, NQ 2013-15, 2x cost, worst-3-year mean 2016-23, exits <60 s per year 2024-26.
+
+== Funded Squad 1-Step Lite 100K  OD590 f0.125 k8  lev 10  (60 s hold required)
+    BASE (no hold rule)      26,749 /   36,305 /   30,726  cash  7,290  ratio   4.2  13-15    4,813  2x   28,677  worst3    9,365  <60s/yr 8.8  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H2 (no exit 1st min)     27,913 /   28,458 /   20,220  cash  8,019  ratio   2.5  13-15    2,066  2x    7,159  worst3    5,149  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    largest first-trade MAE 2.99 stops; MAE > 1.5 stops on 20 of 2993 days
+    H1 verdict: PASS
+    P eval risk 1.25%        27,327 /   40,981 /   20,932  cash  8,748  ratio   2.4  13-15    7,983  2x   18,779  worst3    5,564  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        31,699 /   45,157 /   19,916  cash  9,477  ratio   2.1  13-15    7,024  2x   13,736  worst3    6,151  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.50% -> no change
+    S stop-and-reverse       25,718 /   52,282 /   10,266  cash 11,744  ratio   0.9  13-15  -10,124  2x    7,558  worst3   11,846  <60s/yr 0.0  emerg/yr 0.0  sar/yr 185  C1-C4 FAIL
+    S verdict: no change
+
+== WSFunded Ultra 2-Phase 100K  OD575 f0.125 k8  lev 20  (60 s hold required)
+    BASE (no hold rule)      14,490 /   24,074 /   33,830  cash  2,645  ratio  12.8  13-15   12,594  2x   22,068  worst3    5,100  <60s/yr 12.7  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    H2 (no exit 1st min)     10,864 /   19,768 /   35,686  cash  2,645  ratio  13.5  13-15   15,053  2x   24,322  worst3    2,991  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    largest first-trade MAE 4.58 stops; MAE > 1.5 stops on 49 of 2990 days
+    H1 verdict: PASS
+    P eval risk 1.25%        13,522 /   35,341 /   32,135  cash  4,232  ratio   7.6  13-15   10,403  2x   26,547  worst3    9,499  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P eval risk 1.50%        15,888 /   37,056 /   37,646  cash  3,174  ratio  11.9  13-15   17,240  2x   30,656  worst3   11,284  <60s/yr 0.0  emerg/yr 0.0  sar/yr 0  C1-C4 ok
+    P choice (2016-23 worst-3): eval risk 1.50% -> ADOPT
+    S stop-and-reverse        8,696 /   29,480 /   39,013  cash  6,348  ratio   6.1  13-15    5,572  2x   36,094  worst3    1,505  <60s/yr 0.0  emerg/yr 0.0  sar/yr 184  C1-C4 ok
+    S verdict: no change
+
+SUMMARY (2024-26 $/yr, cash): base -> adopted
+  Funded Squad 1-Step Lite 100K                              20,220 /  8,019 ->   20,220 /  8,019   [H1]
+  WSFunded Ultra 2-Phase 100K                                35,686 /  2,645 ->   37,646 /  3,174   [H1 eval 1.50%]

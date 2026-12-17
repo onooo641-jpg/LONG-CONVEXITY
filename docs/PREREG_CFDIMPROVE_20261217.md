@@ -56,3 +56,9 @@ loss, so the firm's daily loss, max loss and Funded Squad's 1.5% floating cap br
 Exits within 60 s are zero by construction. **H2 PASS** = C1-C4. On an H2 PASS, Parts P and S run on the H2 base with
 the registered rules. Reported: the largest first-minute adverse move in stop units, and float-cap breaches per year.
 This is a second attempt at the hold fix (weaker evidence than a first pass).
+
+## Result of Addendum A (`docs/jx_runs/cfdimprove_h2_20261217.txt`, re-run identical; the printout's "H1 verdict" line reads H2)
+- WSFunded Ultra: H2 PASS (10,864 / 19,768 / 35,686, cash 2,645, 13-15 15,053, no exits < 60 s); P ADOPT 1.50% eval risk
+  -> 37,646 / cash 3,174. Back on the shortlist. Largest first-minute move 4.6 stops; > 1.5 stops on 49 of 2,990 days.
+- Funded Squad: H2 PASS but weak: 2024-26 30,726 -> 20,220, cash 8,019 (ratio 2.5; below the SIMILAR bar of 4), 2x cost
+  7,159. The 1.5% floating cap breaches on fast first minutes. P and S: no change. Kept only as a low-priority extra.
