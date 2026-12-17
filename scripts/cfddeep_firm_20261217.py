@@ -19,7 +19,10 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     """F keys: size, fee, refund_after (payouts, or None), evals [dict(target, daily, dd, trail, lock, min_days)],
     funded dict(daily, dd, trail, lock, split, mode ('every', days) | ('ondemand', qual_days, qual_pct, threshold),
     min_pay (fraction of size), min_days, cons (None|c), caps (list of $ caps for payouts 1..n), risk_cap, float_cap,
-    after ('keep'|'reset')). dd/daily/target/lock are fractions of size; lock = level the trailing floor stops at
+    after ('keep'|'reset'), cap_keep (profit above a cap stays in the account), pay_frac, buffer, day_cap, floor_after_pay);
+    evals may carry cons (best-day share at pass). F['live'] = dict(after=N, cooldown=days, funded=dict(...)): after N
+    payouts the funded account becomes a fresh Live account with its own rules; no purchases while Live; a Live breach
+    starts a cooldown before the next purchase (CFDDEEP2 Addendum B, Tradeify FX). dd/daily/target/lock are fractions of size; lock = level the trailing floor stops at
     (relative to start, e.g. 0.0 = start, -0.03); trail False = static floor at -dd.
     Returns ($/yr after FX if > 0, worst dip of cumulative cash, accounts bought, payouts)."""
     lo, hi = pd.Timestamp(lo, tz="UTC"), pd.Timestamp(hi, tz="UTC")
@@ -32,15 +35,18 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     risk = t.get("risk_usd", pd.Series(np.zeros(len(t)))).to_numpy()
     size = F["size"]
     fu = F["funded"]
+    fu0 = fu
+    live = F.get("live")
     ev = [(np.datetime64(lo.tz_convert(None)), -F["fee"])]
     st = {}
 
     def new_account():
-        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, start=None, rev=None)
+        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, start=None, rev=None, live=False)
 
     new_account()
     buys, pays = 1, 0
     phases = F["evals"] + [fu]
+    cool = None
 
     def floor(P):
         if P is fu and fu.get("floor_after_pay") is not None and st["npay"] >= 1:
@@ -65,13 +71,21 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         st["npay"] += 1
         if F.get("refund_after") and st["npay"] == F["refund_after"]:
             ev.append((when, F["fee"]))
-        st["bal"] -= b          # buffer and the unpaid share stay; profit above a cap is removed
+        st["bal"] -= amt if fu.get("cap_keep") else b   # buffer and unpaid share stay; above a cap removed unless cap_keep
         st["qd"] = 0
         st["best"] = 0.0
         st["days"] = 0
         if fu.get("after", "keep") == "reset":
             st["peak"] = 0.0
             st["locked"] = False
+        if live and not st["live"] and st["npay"] >= live["after"]:
+            go_live()
+
+    def go_live():
+        nonlocal fu, phases
+        fu = live["funded"]
+        phases = F["evals"] + [fu]
+        st.update(phase=len(phases) - 1, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, rev=None, live=True)
 
     def every_review(now):
         while st["rev"] is not None and st["rev"] <= now:
@@ -79,9 +93,17 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
                   and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"]))
             if ok:
                 pay(st["rev"])
+                if st["rev"] is None:      # went Live (fresh account, no review date yet)
+                    break
             st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")
 
     for i in range(len(ex)):
+        if cool is not None:
+            if ent[i] < cool:
+                continue
+            ev.append((cool, -F["fee"]))
+            buys += 1
+            cool = None
         P = phases[st["phase"]]
         funded = st["phase"] == len(phases) - 1
         if funded and fu["mode"][0] == "every":
@@ -96,6 +118,12 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         if funded and (fu.get("float_cap") and fl[i] >= fu["float_cap"] * size):
             lost = True
         if lost:
+            if st["live"]:
+                fu = fu0
+                phases = F["evals"] + [fu]
+                new_account()
+                cool = ex[i] + np.timedelta64(int(live["cooldown"]), "D")
+                continue
             ev.append((ex[i], -F["fee"]))
             buys += 1
             new_account()
@@ -107,7 +135,8 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         st["days"] += 1
         st["best"] = max(st["best"], nv)
         if not funded:
-            if st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0):
+            if (st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0)
+                    and (P.get("cons") is None or st["best"] <= P["cons"] * st["bal"])):
                 st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0)
                 if F.get("activation"):
                     ev.append((ex[i], -F["activation"]))

@@ -104,3 +104,30 @@ Flags: 2016-20 is 4-5x weaker than 2021-26 for every firm. Fees are at list pric
 VPN/VPS (bot must run on Jx's own PC/IP); Goat bans VPS from 6 Oct 2026; Ment bans EAs used to copy trades;
 same-strategy-at-several-firms clauses are not modelled; all firm facts are official renders or third-party as noted
 in Stage 0 notes.
+
+## Addendum B (2026-12-17, before running; new programs from renders `cfd51`/`cfd52`)
+Jx asked for more firms. Stage 0 on the firms not yet screened (sources: PropFirmMatch firm, rules and challenge
+pages; official help pages where they rendered):
+- **OUT:** RZR Funded / Hantec Trader (Malaysia restricted); Top One Trader (EAs only in the challenge, not funded;
+  external API banned); Orion Funded (autonomous systems banned); Alpha Capital (autonomous EAs banned); BEM Funding
+  (automated/non-discretionary execution banned); Instant Funding (PFM rules text says EAs/bots not permitted);
+  QT Funded (delisted by PropFirmMatch for payout complaints, CFDDEEP Stage 0); Moneta, Monevis site and Evercrest
+  (Cloudflare, not worked around; Monevis already priced).
+- **IN (priced with the same grid, selection and gates; script `scripts/cfddeep3_20261217.py`):**
+  - Tradeify FX (founded Sep 2026, Saint Lucia; official help "Trading rules overview" and "The Live Program"; Malaysia
+    not restricted): own-coded EAs allowed (source may be requested); 2-Step Lite 100K $332 list (8%/5%, no daily
+    limit, 4% static, 50% best day in evaluations; funded daily payouts, 3% buffer, max 3% per payout, +1% new profit);
+    1-Step Daily 100K $429 (10%, 4% static, 4% buffer); Classic 100K $915 (5%/10% as listed, 3% daily, 10% static,
+    biweekly modelled). **Live Program (all plans):** after 5 payouts the funded account becomes a Live account (5% static
+    floor that moves to the start at the first Live payout, 3% daily, 1% buffer, 90%, daily payouts); no purchases while
+    Live; a Live breach starts a 3-month cooldown. Modelled as written (simulator extended: `live`, `cap_keep`, evaluation
+    consistency; existing programs unchanged, self-test OK). News window ±5 min (funded) is not modelled.
+  - Atmos Funded (Cyprus, 2024; Malaysia accepted, MYR/FPX payments): own EAs allowed; 85% margin cap on one asset ->
+    leverage 8x (indices 1:10). Standard 2-Step 100K $549 (10%/5%, 5% daily, 10% static, bi-weekly, 3 profitable days);
+    Instant 100K $649 (3% daily, 5% trailing equity locking at start, 20% consistency, bi-weekly); Nova 1-Step 100K
+    (5% target, 4% daily, 8% trailing locking at start; on-demand after 7 days of +0.5%; per-symbol 1% daily risk ->
+    risk capped at 0.75%): PFM shows $5 (promo; real fee unknown), **priced at an assumed $549** and flagged.
+  - Hola Prime (Hong Kong, 2024; Malaysia not restricted): EAs only with a paid MT5 add-on (price unknown, **assumed
+    +20% of the fee**, flagged); 2% max risk per idea (our ≤1% fits). 1-Step Prime 100K $549 (10%, 3% daily, 6%
+    static), 2-Step Prime 100K $519 (8%/5%, 5%, 10%), 2-Step Lite 100K $399 (8%/4%, 3%, 8%); bi-weekly, 3 profitable days.
+Combinations are formed among these 9 only (the earlier 13 are not re-run).
