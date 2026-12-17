@@ -1,0 +1,14 @@
+FP lev 20
+  Funded Squad 1-Step Lite       30,747 /    36,305 /    30,726  cash 7,290
+  TFW Rapid PRO                  13,092 /    18,972 /    12,270  cash 6,197
+  FundingPips 1-Step Flex        23,392 /    36,372 /    37,949  cash 1,998
+  Goat Premium 2-Step             7,125 /    13,470 /     4,661  cash 2,788
+  book  121,141 /   177,863 /   161,503 cash 17,055
+FP lev 5
+  Funded Squad 1-Step Lite       30,747 /    36,305 /    30,726  cash 7,290
+  TFW Rapid PRO                  13,092 /    18,972 /    12,270  cash 6,197
+  FundingPips 1-Step Flex        10,185 /    31,079 /    20,997  cash 1,332
+  Goat Premium 2-Step             7,125 /    13,470 /     4,661  cash 2,788
+  book   81,519 /   161,985 /   110,650 cash 13,059
+NO TFW, FP lev 20  book   108,049 /   158,891 /   149,233 cash 12,523
+NO TFW, FP lev 5  book    68,427 /   143,013 /    98,379 cash 8,527
