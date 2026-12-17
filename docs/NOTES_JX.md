@@ -2464,3 +2464,4 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - US100 check: first run timed out (all ten 18-month download jobs hit 150 min; Dukascopy rate limit). Workflow now
   downloads 6-month weekday chunks, 4 at a time, resumable from cache (run 50042244884).
 - Check-in 2026-12-17 12:25 UTC: no new forward_822 rows (last 2026-12-16), no live journal, no prop rule-page change commits since the 10:30 check. HEDGELINK done (bridge + EA v1.10, compiled). US100 run 50042244884: 4 chunks downloading, 0 of 30 finished after ~55 min.
+- 2026-12-17 per-account 2024-26 (worse of on-time/late Z; steady CFD): LucidFlex 50K Z $5,794/yr cash $1,843 (314%); FundingPips 1-Step Flex 100K $37,949/yr cash $1,998 (1,899%); Finotive $36,271 / $5,952; Funded Squad $30,726 / $7,290; TFW $12,270 / $6,197; Goat $4,661 / $2,788. Lucid figures: C.lucid HOLDOUT with 1 and 5 accounts (5 = $31,321 / $9,213). Correction: the $15K book is 6 accounts (FP x3, FS, TFW, Goat), not 7.

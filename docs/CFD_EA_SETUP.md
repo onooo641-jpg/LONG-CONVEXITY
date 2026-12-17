@@ -5,6 +5,7 @@ Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.10: OD + ORB modes, never-op
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
 ## Current settings (2026-12-17): steady per-account choice + never-opposite link
+The $15K book is 6 accounts: FundingPips x3, Funded Squad, TFW, Goat (Finotive is priced but not in it).
 Source: `docs/PREREG_CFDBEST_20261217.md` Addendum A (each account's own setting, chosen on 2016-23 by the mean of its
 3 worst years; re-run identical) and `docs/PREREG_HEDGE2_20261217.md` rule C (PASS, re-run identical): $15K book +
 Z on 5 LucidFlex = $122,446 / $180,274 / $191,409 a year (2016-20 / 2021-23 / 2024-26), 0 opposite overlaps.
@@ -25,7 +26,7 @@ The older single setting (09:50, K 6) is kept below the table for reference only
 |---|---|---|---|---|---|---|---|
 | FundingPips 1 Step Flex 100K (x3) | 0 (OD) | 935 | 8 | 0.125 | 1 | 1.0 | cfd:fundingpips1 / 2 / 3 |
 | Funded Squad 1 Step Lite 100K | 0 (OD) | 950 | 8 | 0.125 | 1 | 1.0 | cfd:fundedsquad1 |
-| Finotive 2-Phase Pro 100K | 0 (OD) | 950 | 8 | 0.10 | 1 | 1.0 | cfd:finotive1 |
+| Finotive 2-Phase Pro 100K (optional, **not** in the $15K book) | 0 (OD) | 950 | 8 | 0.10 | 1 | 1.0 | cfd:finotive1 |
 | TFW Rapid PRO 100K | 1 (ORB) | 1015 | 4 | 0.15 | 1 | 0.75 | cfd:tfw1 |
 | Goat Premium 2-Step 100K | 1 (ORB) | 1015 | 3 | 0.15 | 1 | 1.0 | cfd:goat1 |
 
