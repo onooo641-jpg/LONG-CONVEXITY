@@ -1,0 +1,19 @@
+CFDWF: 650 cells, $15K book {'Funded Squad 1-Step Lite': 1, 'TFW Rapid PRO': 1, 'FundingPips 1-Step Flex': 3, 'Goat Premium 2-Step': 1}
+
+  year         WF      FIXED   NO SKILL   WF picks
+  2019     21,429     93,422     12,005   Funded:OD590 f0.125 k8  TFW:ODF630 f0.2 k6  FundingPips:OD590 f0.15 k8  Goat:ODF630 f0.2 k4
+  2020     -8,954     92,809     14,573   Funded:OD575 f0.1 k8  TFW:ODF615 f0.15 k2  FundingPips:OD575 f0.075 k8  Goat:GAPF575 f0.15 k3
+  2021    169,848    197,686     27,046   Funded:OD615 f0.075 k8  TFW:ODF615 f0.15 k3  FundingPips:OD590 f0.1 k8  Goat:ORB615 f0.2 k4
+  2022    163,424    210,437     39,007   Funded:OD615 f0.075 k8  TFW:OD575 f0.15 k3  FundingPips:OD590 f0.1 k8  Goat:ORB615 f0.15 k3
+  2023     29,350     89,781      7,945   Funded:OD590 f0.125 k8  TFW:ODF615 f0.15 k3  FundingPips:OD590 f0.1 k8  Goat:ORB615 f0.15 k3
+  2024    235,965    235,965     28,979   Funded:OD590 f0.125 k8  TFW:ORB615 f0.15 k4  FundingPips:OD575 f0.125 k8  Goat:ORB615 f0.15 k3
+  2025    120,365    112,243     16,562   Funded:OD590 f0.125 k8  TFW:ORB615 f0.15 k6  FundingPips:OD575 f0.125 k8  Goat:ORB615 f0.2 k4
+  2026     28,932     32,696    -11,448   Funded:OD590 f0.125 k8  TFW:ORB615 f0.15 k6  FundingPips:OD575 f0.125 k8  Goat:ORB615 f0.2 k4
+
+average 2019-23: WF 75,019  FIXED 136,827  NO SKILL 20,115  haircut 1-WF/FIXED 45%
+
+average 2024-26: WF 128,421  FIXED 126,968  NO SKILL 11,364  haircut 1-WF/FIXED -1%
+
+average 2019-26: WF 95,045  FIXED 133,130  NO SKILL 16,834  haircut 1-WF/FIXED 29%
+
+Planning figure (prereg): WF 2024-26 = 128,421  (WF >= 50% of FIXED)

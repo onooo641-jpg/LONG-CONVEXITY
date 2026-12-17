@@ -2466,3 +2466,19 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - Check-in 2026-12-17 12:25 UTC: no new forward_822 rows (last 2026-12-16), no live journal, no prop rule-page change commits since the 10:30 check. HEDGELINK done (bridge + EA v1.10, compiled). US100 run 50042244884: 4 chunks downloading, 0 of 30 finished after ~55 min.
 - 2026-12-17 per-account 2024-26 (worse of on-time/late Z; steady CFD): LucidFlex 50K Z $5,794/yr cash $1,843 (314%); FundingPips 1-Step Flex 100K $37,949/yr cash $1,998 (1,899%); Finotive $36,271 / $5,952; Funded Squad $30,726 / $7,290; TFW $12,270 / $6,197; Goat $4,661 / $2,788. Lucid figures: C.lucid HOLDOUT with 1 and 5 accounts (5 = $31,321 / $9,213). Correction: the $15K book is 6 accounts (FP x3, FS, TFW, Goat), not 7.
 - 2026-12-17 13:30: faster CFD checks built: mt5/ExportM1.mq5 (broker US100 M1 + spread export) and EA v1.11 (Strategy Tester clock); both compiled 0/0 (run 50061813150). Converter scripts/mt5_m1_to_parquet.py; CFDVERIFY Addendum C (steady book on US100, kill rules) pre-registered, steady mode reproduces NQ 161,503. Dukascopy US100 run 50052456510 still downloading (4 chunks >1 h). Databento: futures only, no CFD prices, so it cannot answer the US100 question.
+
+## CFD concerns 1, 2, 5 tested (2026-12-17, Jx: "Test 1 2 5 now")
+
+**2. Backtest optimism (CFDWF, walk-forward).** Each year the setting for each account is picked using only the years
+already over (same "3 worst years" rule), then traded the next year. $15K book, fresh accounts each year:
+
+| | walk-forward | fixed pick (today's) | random pick (grid median) |
+|---|---|---|---|
+| 2019-23 avg | $75,019 | $136,827 (in-sample) | $20,115 |
+| 2024-26 avg | $128,421 | $126,968 | $11,364 |
+| 2019-26 avg | $95,045 | $133,130 | $16,834 |
+
+Haircut: 29% over 2019-26, 45% in 2019-23, none in 2024-26 (the rule had already settled on today's settings by 2023).
+One losing walk-forward year (2020, -$9K). Planning figure: ~$95K-128K/yr instead of $161K (the $161K uses accounts that
+carry over across the whole 2024-26 window; yearly fresh accounts give $127K for the same picks).
+Raw: `docs/jx_runs/cfdwf_20261217.txt`.
