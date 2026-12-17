@@ -1,2 +1,7 @@
-cfd57 https://help.goatfundedtrader.com/en/: 200, text 56931
-wrote prop7_render_cfd57.json.gz: 1 pages
+cfd58 https://propfirmmatch.com/prop-firm-challenges/fundingpips-flex-1-step-100k: 404, text 1007
+cfd58 https://help.fundingpips.com/: 200, text 8528
+cfd58 https://fundingpips.com/flex: 429, text 133
+cfd58 https://fundingpips.com/faq: 429, text 133
+cfd58 https://fundingpips.com/challenges: 429, text 133
+cfd58 https://fundingpips.com/zero: 429, text 133
+wrote prop7_render_cfd58.json.gz: 6 pages
