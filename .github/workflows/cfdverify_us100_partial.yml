@@ -1,0 +1,51 @@
+# CFDVERIFY Addendum C, kill-only on the US100 chunks already fetched by the main run (docs/PREREG_CFDVERIFY_20261217.md,
+# Addendum C partial note). Downloads the finished chunk artifacts of the running "cfdverify us100" run named in
+# .github/cfdverify_partial_request.txt (line "run <id>"), merges them, runs the listed modes, commits only the text output.
+name: cfdverify us100 partial
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/cfdverify_partial_request.txt]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: cfdverify-us100-partial
+  cancel-in-progress: false
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - id: req
+        run: echo "run=$(grep '^run ' .github/cfdverify_partial_request.txt | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: us100-chunk-*
+          path: chunks
+          merge-multiple: true
+          run-id: ${{ steps.req.outputs.run }}
+          github-token: ${{ github.token }}
+      - run: |
+          ls chunks
+          uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
+          uv run python scripts/ingest.py | tail -2 || true
+          f=docs/jx_runs/cfdverify_us100_partial_20261217.txt
+          echo "chunks: $(ls chunks | tr '\n' ' ')" > $f
+          for m in $(grep -v -E '^#|^run ' .github/cfdverify_partial_request.txt); do
+            echo "##### mode $m" >> $f
+            VMODE=$m uv run python -m scripts.cfdverify_us100_20261217 2>&1 | grep -v -E '^warning:|UV_' >> $f
+          done
+          echo "run ${{ github.run_id }} (chunks from run ${{ steps.req.outputs.run }})" >> $f
+          cat $f
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $f
+          git commit -m "cfdverify us100 partial: run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done

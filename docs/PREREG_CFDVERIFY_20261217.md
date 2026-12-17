@@ -107,3 +107,9 @@ unflushed) was killed at 60 min with an empty ND100m file; the analysis step als
 friend's files. Fixes: index symbols ranked first (ND100/NAS100/USTEC/US100...), newest data first in 91-day pieces,
 flushed per piece, 45-min self-stop, chart bar limit raised; NQ comparison falls back to the recorded same-code figures
 when NQ data is absent. One context line added: the confirmed-rules book (FP 1:5, FP x3 + FS x2 + Goat). Kill rules unchanged.
+
+### Addendum C partial run (2026-12-17 ~17:30 UTC, before any US100 result is seen)
+The full Dukascopy fetch needs ~14 more hours (Dukascopy rate limits; 4 chunks at a time). Addendum C already says a
+file covering part of the windows judges only full windows, so the finished chunks (2023-07..2026-10) are merged and
+`VMODE=steady` is run on them now (`.github/workflows/cfdverify_us100_partial.yml`). Only 2024-26 can be judged; it can
+only KILL (2024-26 at measured-spread cost < 50% of the NQ same-code figure). The full run still follows.
