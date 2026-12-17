@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import os
 import pathlib
+import time
 from dataclasses import dataclass
 
 import pandas as pd
@@ -72,10 +73,18 @@ class PosLink:
         for p in sorted(self.folder.glob("*.csv")):
             if p == self._file(self.engine):
                 continue
-            try:
-                text = p.read_text(encoding="ascii").strip()
-            except OSError as exc:
-                raise PosLinkError(f"{p.name}: {exc}") from exc
+            text = None
+            for attempt in range(5):               # Windows: a file the EA is renaming can refuse for a moment
+                try:
+                    text = p.read_text(encoding="ascii").strip()
+                    break
+                except FileNotFoundError:
+                    text = ""                      # renamed away between the listing and the read
+                    break
+                except OSError as exc:
+                    if attempt == 4:
+                        raise PosLinkError(f"{p.name}: {exc}") from exc
+                    time.sleep(0.1)
             if not text:
                 continue
             parts = text.splitlines()[0].split(",")

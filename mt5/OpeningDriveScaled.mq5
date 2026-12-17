@@ -10,16 +10,25 @@
 //|   size: RiskPct % of AccountSize lost at the stop.               |
 //| It mirrors the backtest: no extra skip rules except the spread   |
 //| guard and the optional news file (both logged).                  |
+//| InpMode 1 = ORB (docs/PREREG_CFDBEST_20261217.md Addendum A):    |
+//|   range = 09:30 .. HH:MM-1 bars; enter at the close of the first |
+//|   bar from HH:MM to 11:59 whose close is beyond the range.       |
+//| InpLinkOn = shared positions folder with the other bots on this  |
+//|   PC (docs/PREREG_HEDGE2_20261217.md rule C): never opposite     |
+//|   another account's open position; bridge/poslink.py is the      |
+//|   futures side.                                                  |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.00"
+#property version   "1.10"
 
 
 #include <Trade/Trade.mqh>
 
 input string InpProgram        = "FundingPips 1-Step Flex"; // label written to the journal
-input int    InpEntryHHMM      = 950;    // New York time of the signal bar (950 = 09:50 bar; 945 Goat; 935 TFW)
+input int    InpMode           = 0;      // 0 = opening drive (OD), 1 = range breakout (ORB)
+input int    InpEntryHHMM      = 950;    // OD: New York time of the signal bar (950 = 09:50 bar). ORB: range end (1015)
+input int    InpOrbLastHHMM    = 1159;   // ORB: last bar that may trigger an entry
 input double InpK              = 6.0;    // target = K x stop (4 for TFW)
 input double InpF              = 0.125;  // stop = F x M x 20-day median range (frozen by CFDSCALE)
 input double InpM              = 1.0;    // 1.0 for 20-pt programs, 1.5 for Goat Premium
@@ -36,9 +45,15 @@ input string InpNewsFile       = "";     // optional MQL5/Files csv: "YYYY.MM.DD
 input int    InpNewsMinutes    = 0;      // skip entry if a news time is within this many minutes of entry
 input long   InpMagic          = 6020950;
 input string InpJournal        = "opening_drive_journal.csv";
+input bool   InpLinkOn         = false;  // shared positions folder on (needed when Z or other CFD bots run on this PC)
+input string InpLinkFolder     = "lc_positions";   // under the terminals' common Files folder (FILE_COMMON)
+input string InpEngineId       = "cfd:account1";   // unique per account, e.g. cfd:fundingpips1
+input int    InpClaimWaitSec   = 2;      // wait after the claim before re-reading (all bots)
+input int    InpZWaitSec       = 10;     // wait instead when a futures order rests on the opposite side
 
 CTrade trade;
 string gvDay;           // last New York day traded (survives restarts)
+string linkState = "";
 datetime newsTimes[];
 
 //---------------------------------------------------------------- time helpers (UTC <-> New York)
@@ -194,6 +209,163 @@ void CloseAll(string why)
      }
   }
 
+//---------------------------------------------------------------- shared positions folder (bridge/poslink.py format)
+// One file per engine: engine,direction,state,since_epoch,until_epoch,updated_epoch (UTC). States: flat|resting|claim|open.
+string LinkName(string engine)
+  {
+   string out = "";
+   for(int i = 0; i < StringLen(engine); i++)
+     {
+      ushort ch = StringGetCharacter(engine, i);
+      bool ok = (ch >= '0' && ch <= '9') || (ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z') || ch == '-' || ch == '_' || ch == '.';
+      out += ok ? ShortToString(ch) : "_";
+     }
+   return out;
+  }
+
+long NyTodayAtUtc(datetime nyNow, int hhmm)
+  {
+   datetime nyMid = StringToTime(NyDay(nyNow));
+   datetime ny = nyMid + (datetime)(HhmmToMin(hhmm) * 60);
+   return (long)(ny + (UsDst(TimeGMT()) ? 4 : 5) * 3600);
+  }
+
+bool LinkPublish(int dir, string state, long since)
+  {
+   if(!InpLinkOn) return true;
+   string base = InpLinkFolder + "\\" + LinkName(InpEngineId);
+   string tmp = base + ".tmp", dst = base + ".csv";
+   datetime ny = UtcToNy(TimeGMT());
+   string line = InpEngineId + "," + IntegerToString(state == "flat" ? 0 : dir) + "," + state + "," + IntegerToString(since) + ","
+                 + IntegerToString(NyTodayAtUtc(ny, 1600)) + "," + IntegerToString((long)TimeGMT()) + "\n";
+   int fh = FileOpen(tmp, FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_COMMON);
+   if(fh == INVALID_HANDLE) { Journal("link", "write failed", IntegerToString(GetLastError())); return false; }
+   FileWriteString(fh, line);
+   FileClose(fh);
+   if(!FileMove(tmp, FILE_COMMON, dst, FILE_REWRITE | FILE_COMMON))
+     { Journal("link", "rename failed", IntegerToString(GetLastError())); return false; }
+   if(state != linkState) { linkState = state; Journal("link", "state", state, IntegerToString(dir)); }
+   return true;
+  }
+
+// Other engines' live rows opposite `dir` in one of `states` (e.g. "open,claim"). Returns -1 if a file is unreadable.
+// whoOut: first such engine; sinceOut: its since.
+int LinkOpposite(int dir, string states, string &whoOut, long &sinceOut)
+  {
+   whoOut = ""; sinceOut = 0;
+   string name;
+   long h = FileFindFirst(InpLinkFolder + "\\*.csv", name, FILE_COMMON);
+   if(h == INVALID_HANDLE) return 0;                       // empty folder
+   int found = 0;
+   long now = (long)TimeGMT();
+   do
+     {
+      if(name == LinkName(InpEngineId) + ".csv") continue;
+      string line = "";
+      bool ok = false;
+      for(int tries = 0; tries < 5 && !ok; tries++)
+        {
+         int fh = FileOpen(InpLinkFolder + "\\" + name, FILE_READ | FILE_TXT | FILE_ANSI | FILE_COMMON | FILE_SHARE_READ | FILE_SHARE_WRITE);
+         if(fh != INVALID_HANDLE) { line = FileReadString(fh); FileClose(fh); ok = true; }
+         else Sleep(100);
+        }
+      if(!ok) { FileFindClose(h); Journal("link", "unreadable", name); return -1; }
+      string f[];
+      if(StringLen(line) == 0) continue;
+      if(StringSplit(line, ',', f) < 6) { FileFindClose(h); Journal("link", "bad line", name, line); return -1; }
+      int d = (int)StringToInteger(f[1]);
+      long until = StringToInteger(f[4]);
+      if(f[0] == InpEngineId || until <= now) continue;
+      if(d == -dir && StringFind("," + states + ",", "," + f[2] + ",") >= 0)
+        {
+         found++;
+         long since = StringToInteger(f[3]);
+         if(whoOut == "" || since < sinceOut || (since == sinceOut && f[0] < whoOut)) { whoOut = f[0]; sinceOut = since; }
+        }
+     }
+   while(FileFindNext(h, name));
+   FileFindClose(h);
+   return found;
+  }
+
+// HEDGE2 rule C, CFD side. true = this bot may enter `dir` now (its claim is written).
+bool LinkClear(int dir)
+  {
+   if(!InpLinkOn) return true;
+   string who; long since;
+   int n = LinkOpposite(dir, "open,claim", who, since);
+   if(n < 0) { Journal("skip", "link: positions folder unreadable"); return false; }
+   if(n > 0) { Journal("skip", "link: opposite side held", who); return false; }
+   if(!InpTradeEnabled) return true;                       // paper mode reads but never claims
+   string zWho; long zSince;
+   int resting = LinkOpposite(dir, "resting", zWho, zSince);
+   long mine = (long)TimeGMT();
+   if(!LinkPublish(dir, "claim", mine)) { Journal("skip", "link: claim not written"); return false; }
+   int wait = (resting > 0) ? MathMax(InpZWaitSec, InpClaimWaitSec) : InpClaimWaitSec;
+   Sleep(wait * 1000);
+   if(LinkOpposite(dir, "open", who, since) != 0) { LinkPublish(0, "flat", mine); Journal("skip", "link: opposite opened during claim", who); return false; }
+   n = LinkOpposite(dir, "claim", who, since);
+   if(n < 0) { LinkPublish(0, "flat", mine); Journal("skip", "link: positions folder unreadable"); return false; }
+   if(n > 0 && (since < mine || (since == mine && who < InpEngineId)))
+     { LinkPublish(0, "flat", mine); Journal("skip", "link: earlier opposite claim", who); return false; }
+   if(resting > 0) Journal("link", "futures order rested opposite; claimed first", zWho, IntegerToString(wait));
+   return true;
+  }
+
+int PositionDir()
+  {
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(PositionSelectByTicket(t) && PositionGetInteger(POSITION_MAGIC) == InpMagic && PositionGetString(POSITION_SYMBOL) == _Symbol)
+         return PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
+     }
+   return 0;
+  }
+
+// Today's New York bars from 09:30 (closed or forming), oldest first.
+int TodayBars(datetime nyNow, MqlRates &out[], int &mins[])
+  {
+   MqlRates r[];
+   datetime to = TimeTradeServer();
+   int n = CopyRates(_Symbol, PERIOD_M1, to - 8 * 3600, to, r);
+   ArrayResize(out, 0); ArrayResize(mins, 0);
+   string today = NyDay(nyNow);
+   int k = 0;
+   for(int i = 0; i < n; i++)
+     {
+      datetime ny = UtcToNy(BarUtc(r[i].time));
+      if(NyDay(ny) != today) continue;
+      int m = NyMinutes(ny);
+      if(m < 570 || m > 955) continue;
+      ArrayResize(out, k + 1); ArrayResize(mins, k + 1);
+      out[k] = r[i]; mins[k] = m; k++;
+     }
+   return k;
+  }
+
+// ORB: 0 = keep waiting, +1/-1 = breakout direction (barMin set), 9 = no breakout today.
+int OrbSignal(datetime nyNow, int &barMin, double &rHi, double &rLo)
+  {
+   int T = HhmmToMin(InpEntryHHMM), last = HhmmToMin(InpOrbLastHHMM);
+   int now = NyMinutes(nyNow);
+   MqlRates b[]; int mins[];
+   int n = TodayBars(nyNow, b, mins);
+   if(n == 0 || mins[0] != 570) return now > last + 1 ? 9 : 0;
+   bool have = false; rHi = 0; rLo = 0;
+   for(int i = 0; i < n; i++)
+      if(mins[i] < T) { if(!have) { rHi = b[i].high; rLo = b[i].low; have = true; } rHi = MathMax(rHi, b[i].high); rLo = MathMin(rLo, b[i].low); }
+   if(!have) return 0;
+   for(int i = 0; i < n; i++)
+     {
+      if(mins[i] < T || mins[i] > last || mins[i] >= now) continue;   // closed bars of the scan window only
+      barMin = mins[i];
+      if(b[i].close > rHi) return 1;
+      if(b[i].close < rLo) return -1;
+     }
+   return now > last + 1 ? 9 : 0;
+  }
+
 //---------------------------------------------------------------- the day's decision
 void TryEntry(datetime nyNow)
   {
@@ -201,9 +373,21 @@ void TryEntry(datetime nyNow)
    if(GlobalVariableCheck(gvDay) && TimeToString((datetime)GlobalVariableGet(gvDay), TIME_DATE) == today) return;
    int sigMin = HhmmToMin(InpEntryHHMM);
    int m = NyMinutes(nyNow);
-   if(m < sigMin + 1) return;                                 // signal bar not closed yet
-   GlobalVariableSet(gvDay, (double)StringToTime(today));     // one decision per day, whatever happens below
-   if(m > sigMin + 1 + InpLateMinutes) { Journal("skip", "late", IntegerToString(m)); return; }
+   if(m < sigMin + 1) return;                                 // signal (OD) or first scan (ORB) bar not closed yet
+   int orbDir = 0, orbBar = 0; double rHi = 0, rLo = 0;
+   if(InpMode == 1)
+     {
+      orbDir = OrbSignal(nyNow, orbBar, rHi, rLo);
+      if(orbDir == 0) return;                                 // no breakout yet: look again next second
+      GlobalVariableSet(gvDay, (double)StringToTime(today));
+      if(orbDir == 9) { Journal("skip", "no breakout by " + IntegerToString(InpOrbLastHHMM)); return; }
+      if(m > orbBar + 1 + InpLateMinutes) { Journal("skip", "late", IntegerToString(m), "breakout bar " + IntegerToString(orbBar)); return; }
+     }
+   else
+     {
+      GlobalVariableSet(gvDay, (double)StringToTime(today));  // one decision per day, whatever happens below
+      if(m > sigMin + 1 + InpLateMinutes) { Journal("skip", "late", IntegerToString(m)); return; }
+     }
 
    string days[]; double rng[], op[], sc[];
    int n = RthRanges(InpRangeDays * 2 + 15, days, rng, op, sc, sigMin);
@@ -213,8 +397,9 @@ void TryEntry(datetime nyNow)
    for(int i = 0; i < InpRangeDays; i++) prev[i] = rng[n - 1 - InpRangeDays + i];
    double med = Median(prev);
    double o930 = op[n - 1], sClose = sc[n - 1];
-   if(sClose == 0) { Journal("skip", "no signal bar"); return; }
+   if(InpMode == 0 && sClose == 0) { Journal("skip", "no signal bar"); return; }
    int dir = (sClose > o930) ? 1 : (sClose < o930 ? -1 : 0);
+   if(InpMode == 1) { dir = orbDir; o930 = rHi; sClose = rLo; }  // journal shows the range for ORB
    double S = InpF * InpM * med;                              // index points
    if(dir == 0 || S <= 0) { Journal("skip", "flat drive or zero range"); return; }
 
@@ -239,14 +424,19 @@ void TryEntry(datetime nyNow)
            DoubleToString(med, 2), DoubleToString(S, 2), DoubleToString(lots, 2), DoubleToString(spreadPts, 2),
            DoubleToString(perPointPerLot, 4));
    if(lots < vmin) { Journal("skip", "size below minimum lot"); return; }
+   if(!LinkClear(dir)) return;
    if(!InpTradeEnabled) { Journal("paper", "trading disabled"); return; }
 
+   if(InpLinkOn)                                              // the claim wait moved the market: re-quote
+      price = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_ASK) : SymbolInfoDouble(_Symbol, SYMBOL_BID);
    double pDist = S / InpPriceToIndex;
    double sl = NormalizeDouble(price - dir * pDist, _Digits);
    double tp = NormalizeDouble(price + dir * InpK * pDist, _Digits);
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(50);
-   bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl, tp, "OD " + today) : trade.Sell(lots, _Symbol, 0, sl, tp, "OD " + today);
+   bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl, tp, (InpMode == 1 ? "ORB " : "OD ") + today)
+                  : trade.Sell(lots, _Symbol, 0, sl, tp, (InpMode == 1 ? "ORB " : "OD ") + today);
+   if(InpLinkOn) LinkPublish(dir, ok ? "open" : "flat", (long)TimeGMT());
    Journal("entry", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(trade.ResultPrice(), _Digits),
            DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), DoubleToString(lots, 2));
   }
@@ -256,10 +446,16 @@ int OnInit()
   {
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
    LoadNews();
+   if(InpLinkOn)
+     {
+      int pd = PositionDir();                                 // after a restart: say what this account holds
+      LinkPublish(pd, pd != 0 ? "open" : "flat", (long)TimeGMT());
+     }
    EventSetTimer(1);
    Journal("start", _Symbol, "server offset " + IntegerToString(ServerOffsetNow() / 60) + " min",
            "entry " + IntegerToString(InpEntryHHMM), "K " + DoubleToString(InpK, 2), "F " + DoubleToString(InpF, 3),
-           "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(InpRiskPct, 2), "size " + DoubleToString(InpAccountSize, 0));
+           "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(InpRiskPct, 2), "size " + DoubleToString(InpAccountSize, 0),
+           "mode " + (InpMode == 1 ? "ORB" : "OD"), InpLinkOn ? "link " + InpEngineId : "link off");
    return INIT_SUCCEEDED;
   }
 
@@ -271,6 +467,7 @@ void OnTimer()
    MqlDateTime t; TimeToStruct(ny, t);
    if(t.day_of_week == 0 || t.day_of_week == 6) return;
    int m = NyMinutes(ny);
+   if(InpLinkOn && linkState == "open" && !HavePosition()) LinkPublish(0, "flat", (long)TimeGMT());
    if(HavePosition() && m >= HhmmToMin(InpFlatHHMM) + 1) { CloseAll("15:55 flat"); return; }
    if(m >= 570 && m < HhmmToMin(InpFlatHHMM)) TryEntry(ny);
   }
