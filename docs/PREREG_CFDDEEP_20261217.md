@@ -92,3 +92,11 @@ exactly). Approximations fixed in advance: EUR fees x 1.10; trailing "balance/EO
 daily-profit caps, minimum hold, news windows, time limits and fee refunds beyond those coded are not modelled.
 Stage 1 config, KILL rule, Stage 2 grid, selection and PASS bar as above. A PASS on a 3P fee or rule needs an official
 render before money.
+
+## Addendum C (2026-12-17, after the Stage 2 firm run, before this variant was run): discretion-safe variant
+The Stage 2 firm passes (`docs/jx_runs/cfddeep_firms_20261217.txt`) mostly use 2-3% risk with 6:1 targets and buy 15-35
+accounts a year: the all-or-nothing pattern several firms deny payouts for (E8 "all-or-nothing" clause, CTI "one-sided
+bets", OFP "gambling"). Added as a separate, stricter variant (it can only remove passes; the Stage 2 verdicts stand
+as recorded): same grid, selection and PASS bar, but risk ≤ 1% per trade (grid {0.5, 0.75, 1}% where no cap applies),
+plus for the chosen cell the 2024-26 $/yr with +2 pts slippage on every stop exit (context). Output:
+`docs/jx_runs/cfddeep_firms_safe_20261217.txt`. Recommendation to Jx uses this variant.

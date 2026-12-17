@@ -87,6 +87,7 @@ FIRMS = {
 S1 = ("OD1000", 60, 4, 955)
 R_CAP = (.0025, .005, .0075, .009)
 R_FREE = (.005, .0075, .01, .015, .02, .03)
+SAFE = "--safe" in sys.argv          # Addendum C: risk <= 1% per trade
 
 
 def risks(name):
@@ -94,7 +95,7 @@ def risks(name):
     if cap is not None:
         return R_CAP
     lim = min([rules["funded"]["daily"]] + [e["daily"] for e in rules["evals"]])
-    return tuple(r for r in R_FREE if r < lim)
+    return tuple(r for r in R_FREE if r < lim and (not SAFE or r <= .01))
 
 
 def job(cell):
@@ -117,6 +118,8 @@ def main() -> int:
     with mp.Pool(initializer=init_worker) as pool:
         res = dict(pool.map(job, cells, chunksize=2))
     C.init()
+    if SAFE:
+        print("Addendum C discretion-safe variant: risk <= 1% per trade.")
     print("CFDDEEP firms: Stage 1 (fixed config OD 10:00, S 60, k 4, flat 15:55, risk min(0.9%, cap)) and Stage 2 (grid,"
           " chosen on mean(2016-20, 2021-23) with both >= 0, ODF excluded; 2024-26 read once). $/yr per account, list fee.\n")
     print(f"{'program':<32}{'S1 16-20':>9}{'21-23':>8}{'24-26':>8}  S1 | S2 chosen cell -> 16-20 / 21-23 / 24-26, cash, ROI,"
@@ -150,9 +153,12 @@ def main() -> int:
         nbm = float(np.median(nb))
         y, dip = j["24-26"][0], j["24-26"][1]
         ok = j["21-23"][0] >= 0 and y >= 3000 and dip > 0 and y / dip >= .49 and j2[0] > 0 and nbm > 0
+        import scripts.cfddeep_robust_20261217 as RB
+        b0 = C.base(X.rows(rule, S, k, flat))
+        sl = firm_sim(RB.slip(X.trades(b0, rules["size"], lev, rk, S), b0, 2, S), rules, *X.WIN["24-26"])[0]
         bu, pa = j["24-26"][2] / X.YRS["24-26"], j["24-26"][3] / X.YRS["24-26"]
         print(line + f" | {rule} S{S} k{k} f{flat // 60}:{flat % 60:02d} r{rk:.2%} -> " + " / ".join(f"{j[w][0]:,.0f}" for w in X.WIN)
-              + f", cash {dip:,.0f}, ROI {y / dip if dip else 0:.0%}, 2x {j2[0]:,.0f}, nbrs {nbm:,.0f}, buys {bu:.1f}/yr, pays {pa:.1f}/yr"
+              + f", cash {dip:,.0f}, ROI {y / dip if dip else 0:.0%}, 2x {j2[0]:,.0f}, slip2 {sl:,.0f}, nbrs {nbm:,.0f}, buys {bu:.1f}/yr, pays {pa:.1f}/yr"
               + f" -> {'PASS' if ok else 'fail'}  ({note})")
         rows_out.append((n, y, dip, ok))
     print("\nPASS list by 2024-26 $/yr: " + "; ".join(f"{n} ${y:,.0f} (cash ${d:,.0f})"
