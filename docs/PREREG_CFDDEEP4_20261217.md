@@ -95,3 +95,7 @@ daily limit except FundingPips Lite (one probe of the shape), and instants above
    the 30 best multisets per budget on 2016-23 are re-scored with the exact event-level line (`combo_line`) and the best
    exact one is reported. Budgets $5K/$10K/$15K/$20K/$30K, chosen on 2016-23 (both windows >= 0, worst dip <= budget),
    2024-26 read once.
+
+Addendum C note (before running): the AquaFunded rows are dropped. The earlier Stage 0 (`cfddeep_firms_20261217.py`)
+found AquaFunded offers Malaysia only instant accounts capped at $50K, so its challenge programs and the 100K Instant
+Standard are not open to Jx.
