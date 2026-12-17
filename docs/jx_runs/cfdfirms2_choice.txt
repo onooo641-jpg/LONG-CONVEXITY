@@ -1,0 +1,4 @@
+TTT Markets 2-Step|OD|575|0.075|6
+SpiceProp 2-Step|ORB|615|0.15|3
+FTM 2-Step|ORB|615|0.15|3
+IC Funded 2-Step Pro|ORB|615|0.15|3

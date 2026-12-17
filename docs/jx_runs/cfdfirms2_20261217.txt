@@ -1,0 +1,18 @@
+check: CFDSCALE baseline book 2024-26 140,709 (must be 140,709 with the engine additions)
+
+Steady choice per new program (mean of 3 worst calendar years 2016-23):
+  TTT Markets 2-Step       OD575 f 0.075 k 6  worst-3    6,679  8-yr   10,362
+  SpiceProp 2-Step         ORB615 f 0.15 k 3  worst-3    7,063  8-yr    8,417
+  FTM 2-Step               ORB615 f 0.15 k 3  worst-3    4,202  8-yr    5,666
+  IC Funded 2-Step Pro     ORB615 f 0.15 k 3  worst-3    5,502  8-yr    8,432
+
+Per account, $/yr after split, refunds and FX (16-20 / 21-23 / 24-26); cash; buys/pays per yr 24-26; never-used NQ 13-15
+  TTT Markets 2-Step         12,761 /    5,373 /   11,229  cash  6,487  buys  9.9 pays  3.5  | 2x cost    5,221  | NQ13-15   -5,992  -> FAIL
+  SpiceProp 2-Step            9,762 /   16,375 /    5,839  cash  3,294  buys  2.1 pays  0.7  | 2x cost    2,185  | NQ13-15    2,402  -> FAIL
+  FTM 2-Step                  5,738 /    9,703 /      777  cash  6,986  buys  3.5 pays  2.8  | 2x cost     -909  | NQ13-15      887  -> FAIL
+  IC Funded 2-Step Pro        6,129 /   11,637 /    4,127  cash  1,996  buys  1.8 pays  2.5  | 2x cost      264  | NQ13-15    1,593  -> FAIL
+  context: FTM 2-Step at $399                  7,744 /   10,884 /    2,866
+  context: TTT funded floor trails, locks at start   -3,387 /    1,266 /     -525
+
+steady $15K book              121,141 /   177,863 /   161,503  cash 17,055
+steady book + 0 new pass(es)   121,141 /   177,863 /   161,503  cash 17,055  (added: none)

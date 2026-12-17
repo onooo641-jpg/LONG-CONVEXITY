@@ -170,7 +170,10 @@ def run_program(trades, R, lo, hi):
         avail = a.bal
         caps = F.get("caps", [])
         amt = min(avail, caps[a.npay]) if a.npay < len(caps) else avail
-        cash.append((when, F["split"] * amt))
+        split = F.get("split_first", F["split"]) if a.npay == 0 else F["split"]
+        cash.append((when, split * amt))
+        if F.get("refund_n") and a.npay + 1 == F["refund_n"]:
+            cash.append((when, R["fee"]))      # fee refunded with the n-th payout (once per funded account)
         paid += 1
         a.npay += 1
         a.bal -= avail                       # the whole balance leaves the account (conservative for capped payouts)
@@ -178,7 +181,8 @@ def run_program(trades, R, lo, hi):
 
     def reviews_until(now):
         while a.review is not None and a.review <= now:
-            if a.bal >= max(F.get("min_pay", 0.0) * K, 1e-9) and a.days >= F.get("min_days", 0):
+            if (a.bal >= max(F.get("min_pay", 0.0) * K, 1e-9) and a.days >= F.get("min_days", 0)
+                    and a.qd >= F.get("qd_need", 0) and (not F.get("cons") or a.best <= F["cons"] * a.bal)):
                 payout(a.review)
             a.review = a.review + np.timedelta64(int(F["mode"][1]), "D")
 
@@ -212,6 +216,8 @@ def run_program(trades, R, lo, hi):
                 a.ph += 1
                 a.bal, a.peak, a.locked, a.days, a.best = 0., 0., False, 0, 0.
             continue
+        if F["mode"][0] == "every" and F.get("qd_need") and nv >= F["qd_pct"] * K:
+            a.qd += 1
         if F["mode"][0] == "ondemand":
             _, need_days, day_pct, thr = F["mode"]
             if nv >= day_pct * K:

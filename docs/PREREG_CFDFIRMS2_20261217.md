@@ -27,3 +27,10 @@ at 2x cost. A PASS with any UNKNOWN/"risk" item is a priced candidate only (rule
 Reported: the steady $15K book plus each passing program (one account each), and with CFDHEDGE rule A.
 
 Executable: `scripts/cfdfirms2_20261217.py`. Failures recorded once; passes re-run once and must match.
+
+## Result (`docs/jx_runs/cfdfirms2_20261217.txt`): all four FAIL
+Per account, $/yr 16-20 / 21-23 / 24-26 (NQ 2013-15): TTT 12,761 / 5,373 / 11,229 (-5,992: fails the never-used check);
+SpiceProp 9,762 / 16,375 / 5,839 (2,402); FTM 9,703 in 21-23 but 777 in 24-26 (887); IC Funded 6,129 / 11,637 / 4,127
+(1,593). None reaches $10K/yr in 2024-26 with the never-used window >= 0. Context: FTM at $399 2,866; TTT with a funded
+floor that trails -525. The steady $15K book stays as it is (no additions). Engine additions left the baseline unchanged
+(140,709).
