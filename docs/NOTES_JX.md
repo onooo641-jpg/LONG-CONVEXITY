@@ -2517,3 +2517,8 @@ Together with the walk-forward haircut (none in 2024-26, ~29% over 2019-26), the
 NQ prices is roughly $70K-100K/yr, before real CFD prices (test 1, running) and payout risk.
 
 - Check-in 14:23 UTC 17 Dec: forward_822 log unchanged (last row 2026-12-16), no live journals, no rule-page change; CFD tests 2 and 5 recorded above, test 1 (MT5 US100 export) still running.
+
+**Walk-forward on the confirmed rules (CFDWF Addendum A).** FP 1:5, no TFW, fresh accounts each year: walk-forward
+$87K/yr over 2019-26 (fixed pick $99K, haircut 12%), $82K/yr over 2024-26 (no haircut). Big swings by year:
+2021-22 ~$190K, 2024 $153K, 2025 $66K, 2026 (to October) $26K; 2019 and 2023 ~$17-20K. The last two years are falling.
+Planning figure on NQ prices: ~$80-90K/yr. Raw: `docs/jx_runs/cfdwf_confirmed_20261217.txt`.
