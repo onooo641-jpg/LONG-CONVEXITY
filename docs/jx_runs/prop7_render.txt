@@ -1,17 +1,17 @@
-cfd68 https://intercom.help/wsfunded/en/collections/7469970-what-is-allowed-and-what-is-not-allowed: 200, text 640
-cfd68 https://intercom.help/fundedsquad/en/articles/17013649-one-step-lite-challenge-model: 200, text 7932
-cfd68 https://intercom.help/fundedsquad/en/articles/12303489-copy-trading: 404, text 473
-cfd68 https://intercom.help/fundedsquad/en/articles/12303165-expert-advisors-eas: 404, text 473
-cfd68 https://intercom.help/fundedsquad/en/articles/9903487-restricted-countries: 200, text 281
-cfd68 https://fxify.com/: error: TypeError: cannot use 'dict' as a set element (unhashable type: 'dict'), text 0
-cfd68 https://fxify.com/faqs: 200, text 3467
-cfd68 https://fxify.com/terms-and-conditions: 404, text 564
-cfd68 https://fxify.com/restricted-countries: 404, text 564
-cfd68 https://intercom.help/fxify-futures/en/articles/10235705-prohibited-country-and-restrictions: 200, text 1434
-cfd68 https://funderpro.com/restricted-countries/: 404, text 689
-cfd68 https://funderpro.com/: 200, text 8684
-cfd68 https://propvator.com/funder-pro/restrictions/: 200, text 1986
-cfd68 https://holaprime.com/rulebook: 429, text 133
-cfd68 https://holaprime.com/faqs: 429, text 133
-cfd68 https://holaprime.com/one-step-fly: 429, text 133
-wrote prop7_render_cfd68.json.gz: 16 pages
+cfd69 https://faq.wsfunded.com/en/articles/8717214-can-i-do-copy-trading: 200, text 2478
+cfd69 https://faq.wsfunded.com/en/articles/8717202-can-i-use-eas-cbots-or-indicators: 200, text 672
+cfd69 https://faq.wsfunded.com/en/articles/8772868-what-strategies-are-not-allowed: 200, text 713
+cfd69 https://intercom.help/fundedsquad/en/articles/12303029-which-countries-are-restricted: 200, text 1913
+cfd69 https://intercom.help/fundedsquad/en/articles/17013981-challenge-account-trading-rules: 200, text 12181
+cfd69 https://support.funderpro.com/en/articles/409950-how-can-i-join-funderpro: 200, text 877
+cfd69 https://funderpro.com/faqs/: 200, text 1934
+cfd69 https://funderpro.com/faq/: 200, text 1934
+cfd69 https://support.fxify.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://support.fxify.com/
+Call log:
+  - navigating to "https://support.fxify.com/", waiting until "domcontentloaded"
+, text 0
+cfd69 https://fxify.com/faqs/general: 200, text 4085
+cfd69 https://fxify.com/faq/general: 404, text 564
+cfd69 https://help.holaprime.com/: 404, text 292
+cfd69 https://holaprime.com/rulebook: 429, text 133
+wrote prop7_render_cfd69.json.gz: 13 pages
