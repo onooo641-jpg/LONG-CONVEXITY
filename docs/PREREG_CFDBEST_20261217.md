@@ -57,3 +57,14 @@ each program chooses its OWN setting from the same 650 (the EA takes per-account
 of its 3 worst calendar years in 2016-2023 (each year a fresh start), ties by the 8-year mean. Same rules, book, baseline,
 J1-J3 and BETTER bar as above. This is the second look at the never-used sets for this question (third overall): a BETTER
 here counts as weaker evidence and is reported as such. Mode `VMODE=steady`.
+
+## Result of Addendum A (`docs/jx_runs/cfdbest_steady_20261217.txt`, re-run identical; context `..._steady_ctx_20261217.txt`)
+**BETTER (second look, weaker evidence).** Choices: FundingPips OD 09:35 f .125 k 8; Funded Squad OD 09:50 f .125 k 8;
+Finotive OD 09:50 f .10 k 8; TFW ORB 10:15 f .15 k 4; Goat ORB 10:15 f .15 k 3.
+$15K book 121,141 / 177,863 / 161,503 $/yr (baseline 91,443 / 133,706 / 140,709); 2x cost 134,051; never-used NQ 13-15
+75,962, ES 37,660, YM 61,143, RTY 127,885 (baseline 18,160 / 30,052 / 35,598 / 79,898). Every calendar year 2016-26 > 0
+(baseline 2023 -1,429). Coin flip percentile 96 / 84 / 95%. FundingPips 1:5: 110,650 in 2024-26 (baseline 120,928: worse).
+Caveats: neighbour cells are much lower (Goat and Finotive picks are isolated peaks; FundingPips/Funded Squad/TFW neighbours
+keep 30-100%), so the in-sample figures are inflated by the pick; the out-of-sample sets are the evidence. With CFDHEDGE
+rule A (needed if Z runs at Lucid) the steady book keeps 59%: 94,534 in 2024-26 vs the baseline's 100,982 -> no gain
+while Z runs. The EA needs an ORB mode for TFW (not built yet).

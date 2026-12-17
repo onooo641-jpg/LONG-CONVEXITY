@@ -1,0 +1,5 @@
+FundingPips 1-Step Flex|OD|575|0.125|8
+Funded Squad 1-Step Lite|OD|590|0.125|8
+Goat Premium 2-Step|ORB|615|0.15|3
+Finotive 2-Phase Pro|OD|590|0.1|8
+TFW Rapid PRO|ORB|615|0.15|4

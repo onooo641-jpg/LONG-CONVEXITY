@@ -419,5 +419,54 @@ def rerun_steady():
     judge_mixed(choice, mcache(bars("NQ", "2015-01-01", "2026-10-29")))
 
 
+def steady_ctx():
+    """Context for the Addendum A choice: CFDHEDGE rule A, and each program's neighbour cells (worst-3 mean, 2016-23)."""
+    import scripts.cfdhedge_20261217 as H
+    setup_rules()
+    choice = {}
+    for line in open("docs/jx_runs/cfdbest_steady_choice.txt"):
+        n, fam, T, f, k = line.strip().split("|")
+        choice[n] = ((fam, int(T)), float(f), int(k))
+    c = mcache(bars("NQ", "2015-01-01", "2026-10-29"))
+    Z, _ = H.z_intervals()
+    MIN = np.timedelta64(60, "s")
+    ts = c["arrs"][3]
+
+    def keep(st):
+        out = []
+        for s in st:
+            t0 = s["ent"] + MIN
+            ivs = Z.get(pd.Timestamp(s["ent"]).date(), [])
+            if any(iv[2] != s["drive"] and iv[0] <= t0 < iv[1] for iv in ivs):
+                continue
+            later = [iv[0] for iv in ivs if t0 < iv[0] <= ts[s["last"]] + MIN and iv[2] != s["drive"]]
+            if later:
+                j = int(np.searchsorted(ts, min(later) - MIN, side="right")) - 1
+                if j <= s["e"]:
+                    continue
+                if j < s["last"]:
+                    s = dict(s, last=j)
+            out.append(s)
+        return out
+
+    wins = dict(R.WIN)
+    a, _ = book(mixed(c, choice), wins)
+    h, _ = book(mixed(c, choice, keep=keep), wins)
+    print("STEADY book with CFDHEDGE rule A (flat while Z has an opposite order resting or open):")
+    print("  unfiltered " + " / ".join(f"{a[w][0]:,.0f}" for w in wins) + "   rule A " + " / ".join(f"{h[w][0]:,.0f}" for w in wins)
+          + f"  (kept {h['24-26'][0] / a['24-26'][0]:.0%} of 2024-26)")
+    print("\nneighbour cells (adjacent f or k, same family/T), worst-3 calendar-year mean 2016-23 per program:")
+    for n, (fk, f, k) in choice.items():
+        i, j = FS.index(f), KS.index(k)
+        cells = [(FS[x], KS[y]) for x, y in ((i, j), (i - 1, j), (i + 1, j), (i, j - 1), (i, j + 1))
+                 if 0 <= x < len(FS) and 0 <= y < len(KS)]
+        vals = []
+        for ff, kk in cells:
+            _, res = book(size(walk(c["st"][fk], c["arrs"], c["M"], ff, kk)), YRS)
+            v = [res[n][y][0] for y in YRS]
+            vals.append(f"f{ff} k{kk}: {np.mean(sorted(v)[:3]):,.0f}")
+        print(f"  {n:28s} {fk[0]}{fk[1]}  " + "; ".join(vals))
+
+
 if __name__ == "__main__":
-    {"search": search, "rerun": rerun, "steady": steady, "rerun_steady": rerun_steady}[os.environ.get("VMODE", "search")]()
+    {"search": search, "rerun": rerun, "steady": steady, "rerun_steady": rerun_steady, "steady_ctx": steady_ctx}[os.environ.get("VMODE", "search")]()

@@ -1,0 +1,9 @@
+STEADY book with CFDHEDGE rule A (flat while Z has an opposite order resting or open):
+  unfiltered 121,141 / 177,863 / 161,503   rule A 55,578 / 61,888 / 94,534  (kept 59% of 2024-26)
+
+neighbour cells (adjacent f or k, same family/T), worst-3 calendar-year mean 2016-23 per program:
+  FundingPips 1-Step Flex      OD575  f0.125 k8: 16,733; f0.1 k8: 10,870; f0.15 k8: 5,400; f0.125 k6: 7,221
+  Funded Squad 1-Step Lite     OD590  f0.125 k8: 12,698; f0.1 k8: 9,927; f0.15 k8: 9,377; f0.125 k6: 2,735
+  Goat Premium 2-Step          ORB615  f0.15 k3: 2,244; f0.125 k3: -2,233; f0.2 k3: -3,019; f0.15 k2: -2,555; f0.15 k4: -1,842
+  Finotive 2-Phase Pro         OD590  f0.1 k8: 9,291; f0.075 k8: -2,886; f0.125 k8: 3,447; f0.1 k6: -2,850
+  TFW Rapid PRO                ORB615  f0.15 k4: 8,604; f0.125 k4: 4,990; f0.2 k4: 6,659; f0.15 k3: 5,203; f0.15 k6: 8,362

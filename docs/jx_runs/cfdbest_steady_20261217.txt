@@ -1,0 +1,28 @@
+CFDBEST Addendum A: each program picks its own setting by the mean of its 3 worst calendar years 2016-23.
+
+  FundingPips 1-Step Flex      OD575 f 0.125 k 8  worst-3 mean   16,733  8-yr mean   26,029  years 17,710 21,337 28,930 15,583 17,527 45,209 44,849 17,089
+  Funded Squad 1-Step Lite     OD590 f 0.125 k 8  worst-3 mean   12,698  8-yr mean   31,158  years 13,446 18,410 79,093 16,195 18,625 46,677 48,366 8,453
+  Goat Premium 2-Step          ORB615 f 0.15 k 3  worst-3 mean    2,244  8-yr mean    6,159  years 5,513 -2,790 5,727 10,104 6,330 4,010 10,689 9,688
+  Finotive 2-Phase Pro         OD590 f 0.1 k 8  worst-3 mean    9,291  8-yr mean   20,626  years 7,914 18,565 39,447 11,393 16,150 29,800 33,171 8,567
+  TFW Rapid PRO                ORB615 f 0.15 k 4  worst-3 mean    8,604  8-yr mean   13,755  years 9,769 6,905 9,138 20,374 15,273 11,372 16,834 20,374
+
+== NQ, $15K book $/yr (16-20 / 21-23 / 24-26), cash 24-26
+  FundingPips 1-Step Flex         23,392 /    36,372 /    37,949  cash 1,998
+  Funded Squad 1-Step Lite        30,747 /    36,305 /    30,726  cash 7,290
+  Goat Premium 2-Step              7,125 /    13,470 /     4,661  cash 2,788
+  Finotive 2-Phase Pro            21,174 /    28,564 /    36,271  cash 5,952
+  TFW Rapid PRO                   13,092 /    18,972 /    12,270  cash 6,197
+  STEADY book                    121,141 /   177,863 /   161,503  cash 17,055  | 2x cost 24-26 134,051
+  BASELINE book (CFDSCALE)        91,443 /   133,706 /   140,709  cash 16,959
+  never-used NQ 2013-15   steady    75,962 (cash  30,678)   baseline    18,160 (cash  41,774)
+  never-used ES 2010-15   steady    37,660 (cash  32,193)   baseline    30,052 (cash  73,789)
+  never-used YM 2010-15   steady    61,143 (cash  25,246)   baseline    35,598 (cash  63,596)
+  never-used RTY 2017-26  steady   127,885 (cash  25,972)   baseline    79,898 (cash  22,077)
+
+J1 161,503 vs 140,709 -> met; J2 sum 302,649 vs 163,708, min 37,660 -> met; J3 134,051 -> met
+VERDICT (Addendum A): BETTER (second look: weaker evidence)
+context: by calendar year  steady   2016 81,858  2017 86,577  2018 180,749  2019 93,422  2020 92,809  2021 197,686  2022 210,437  2023 89,781  2024 235,986  2025 112,243  2026 32,879
+                           baseline 2016 11,018  2017 49,865  2018 216,269  2019 56,157  2020 57,455  2021 205,412  2022 180,363  2023 -1,429  2024 210,777  2025 81,253  2026 106,210
+context: FundingPips 1:5 steady 81,519 / 161,985 / 110,650  baseline 61,891 / 109,791 / 120,928
+context: coin flip (200 runs, seed 1, one coin per day) 16-20 real 121,141 flip median 80,783 pctile 96%; 21-23 real 177,863 flip median 130,525 pctile 84%; 24-26 real 161,503 flip median 86,911 pctile 95%
+RE-RUN (VMODE=rerun_steady): identical from the per-program table on
