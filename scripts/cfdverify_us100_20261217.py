@@ -17,7 +17,7 @@ import pandas as pd
 import scripts.cfdverify_replay_20261217 as R
 from ict import data as D
 
-PATH = "data/cache/duka1m/USATECHIDXUSD_1m.parquet"
+PATH = os.environ.get("US100_PATH", "data/cache/duka1m/USATECHIDXUSD_1m.parquet")
 
 
 def us100():
@@ -113,10 +113,57 @@ def v3b():
         print(f"  {bk}: {v[0][0]:,.0f} $/yr -> {'KILL (< 0)' if v[0][0] < 0 else 'survives (>= 0)'}")
 
 
+def steady():
+    """Addendum C: the CFDBEST steady per-account book on US100 vs NQ (same code)."""
+    import scripts.cfdbest_20261217 as B
+    import scripts.cfdscale_20261217 as SC
+    import scripts.hedge2_20261217 as H
+    B.setup_rules()
+    choice = H.steady_choice()
+    b, sp = us100()
+    lo_d, hi_d = b.ts.min(), b.ts.max()
+    wins = {"12-15": ("2012-01-01", "2016-01-01"), **R.WIN}
+    full = {w: lo_d <= pd.Timestamp(lo, tz="UTC") + pd.Timedelta(days=7) and hi_d >= pd.Timestamp(hi, tz="UTC") - pd.Timedelta(days=7)
+            for w, (lo, hi) in wins.items()}
+    have = {w: (lo, hi) for w, (lo, hi) in wins.items() if hi_d > pd.Timestamp(lo, tz="UTC") and lo_d < pd.Timestamp(hi, tz="UTC")}
+    yrs = sp[sp.index >= max(2016, lo_d.year)]
+    px = b[b.ts >= b.ts.max() - pd.Timedelta(days=730)].close.median()
+    c2 = max(1.0, (float(yrs.median()) + 0.5) / (SC.COST_FRAC * px))
+    c_us = B.mcache(b)
+    out = {}
+    for mult, lab in ((1.0, "CFDBEST cost (0.0075% of price)"), (c2, f"measured spread + 0.5 pts (x{c2:.2f} of the CFDBEST cost)")):
+        r, _ = B.book(B.mixed(c_us, choice, mult), have)
+        out[lab] = r
+        print(f"US100 steady $15K book, {lab}: " + " / ".join(
+            f"{w} {r[w][0]:,.0f}{'' if full[w] else ' (partial)'}" for w in have))
+    nq = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
+    nw = {w: v for w, v in R.WIN.items()}
+    rn, _ = B.book(B.mixed(nq, choice, 1.0), nw)
+    print("NQ steady $15K book (same code): " + " / ".join(f"{w} {rn[w][0]:,.0f}" for w in nw))
+    du = {s["day"]: s["drive"] for st in c_us["st"].values() for s in st}
+    for fam in sorted({v[0] for v in choice.values()}):
+        a, n = {s["day"]: s["drive"] for s in c_us["st"].get(fam, [])}, {s["day"]: s["drive"] for s in nq["st"].get(fam, [])}
+        both = [d for d in a if d in n]
+        if both:
+            print(f"  {fam[0]}{fam[1]}: days in both {len(both)}, same direction {np.mean([a[d] == n[d] for d in both]):.1%}, "
+                  f"days only on US100 {len(set(a) - set(n))}, only on NQ (in US100 span) "
+                  f"{len([d for d in n if d not in a and lo_d.tz_convert(None) <= pd.Timestamp(d) <= hi_d.tz_convert(None)])}")
+    r = list(out.values())[1]
+    why = []
+    if "24-26" in have and full["24-26"] and r["24-26"][0] < .5 * rn["24-26"][0]:
+        why.append(f"2024-26 {r['24-26'][0]:,.0f} < 50% of NQ {rn['24-26'][0]:,.0f}")
+    for w in ("16-20", "12-15"):
+        if w in have and full[w] and r[w][0] < 0:
+            why.append(f"{w} {r[w][0]:,.0f} < 0")
+    judged = [w for w in ("24-26", "16-20", "12-15") if w in have and full[w]]
+    print(f"\nAddendum C at measured-spread cost, judged windows {judged}: " + ("KILL: " + "; ".join(why) if why else
+          ("survives (no pass from this check alone; demo still required)" if judged else "nothing judged: no full window")))
+
+
 if __name__ == "__main__":
     mode = os.environ.get("VMODE", "v4")
-    if mode in ("v4", "v3b"):
-        {"v4": v4, "v3b": v3b}[mode]()
+    if mode in ("v4", "v3b", "steady"):
+        {"v4": v4, "v3b": v3b, "steady": steady}[mode]()
     else:
         import scripts.cfdscale_20261217 as SC
         SC.us100_mode(mode, us100)

@@ -85,3 +85,18 @@ Differences from the model, and how the book is re-priced (CFDSCALE rule, f = 0.
    concentration" controls without numbers -> flagged; the $15K book (no Finotive) is the one quoted.
 The re-priced book is reported on NQ 2016-26 and on the four never-used sets. It is a re-price on stricter rules, not a
 test: no pass/kill is attached beyond CFDSCALE's own judge, which is re-applied to the re-priced figures for information.
+
+## Addendum C (2026-12-17, before any US100 data is seen): the steady book on real CFD prices
+The book now proposed is the CFDBEST steady per-account choice (`docs/jx_runs/cfdbest_steady_choice.txt`, $15K book =
+FundingPips x3, Funded Squad, TFW, Goat). `VMODE=steady` of `scripts/cfdverify_us100_20261217.py` runs it on any US100
+1-minute file with the same code (`scripts/cfdbest_20261217.py` family_setups / walk / size / book, official rules,
+rule-based news calendar) and, for comparison, on NQ futures.
+- Data: Dukascopy USATECHIDXUSD (workflow), or a broker/firm MT5 export (`mt5/ExportM1.mq5` ->
+  `scripts/mt5_m1_to_parquet.py`, `US100_PATH=...`). Both are reported separately if both arrive.
+- Costs: the CFDBEST cost (0.0075% of price) and a second run with cost = the larger of that and the median measured 09:30-10:00 spread
+  (2016-26, or the years the file has) + 0.5 points, expressed as a multiple of the first.
+- Windows: 2016-20, 2021-23, 2024-26 where the file has data; 2012-15 when present.
+- KILL (the CFD plan is not bought) if, at the measured-spread cost: the 2024-26 book is below 50% of the NQ figure from
+  the same code, or 2016-20 (when present) is below 0, or 2012-15 (when present) is below 0. A file that covers only part
+  of a window reports that window as partial and judges only full windows. There is no PASS from this check alone: the
+  demo (journal checker) is still required.

@@ -2,5 +2,6 @@ v4
 v3b
 scale
 scale_oos
+steady
 # rerun 2026-12-17T11:27 resumable 6-month weekday chunks
 # rerun 2026-12-17T12:25 newest chunks first
