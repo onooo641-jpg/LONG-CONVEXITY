@@ -100,3 +100,28 @@ bets", OFP "gambling"). Added as a separate, stricter variant (it can only remov
 as recorded): same grid, selection and PASS bar, but risk ≤ 1% per trade (grid {0.5, 0.75, 1}% where no cap applies),
 plus for the chosen cell the 2024-26 $/yr with +2 pts slippage on every stop exit (context). Output:
 `docs/jx_runs/cfddeep_firms_safe_20261217.txt`. Recommendation to Jx uses this variant.
+
+## Result: firms (Stage 1/2 and Addendum C) — `docs/jx_runs/cfddeep_firms_20261217.txt`, `..._safe_20261217.txt` (re-runs identical)
+Stage 1: 23 of 24 programs survive the kill check (FT+ 1-Step Express KILL). Stage 2 (risk up to 3%): 18 PASS, but
+mostly with 2-3% risk, 6:1 targets and 15-35 accounts bought a year (lottery pattern). **Addendum C (risk ≤ 1%, the
+variant used for advice), per account, list fee, 2024-26 $/yr (cash; +2 pts stop slippage):**
+| Program | 24-26 $/yr | cash | +2 pts slip | 16-20 / 21-23 | main flag |
+|---|---|---|---|---|---|
+| ThinkCapital Bolt 100K ($899) | 29,078 | 11,687 | 23,167 | 4,164 / 29,461 | own EA on Bolt's platform unconfirmed |
+| Monevis 1-Step 100K (~$385 3P) | 25,706 | 3,850 | 26,282 | 6,614 / 29,564 | 11 PFM warnings, rebranding (Zentro) |
+| E8 Pro 100K ($568) | 22,184 | 2,840 | 12,849 | 17,285 / 29,397 | "all-or-nothing" clause; one strategy per user |
+| FTMO 1-Step 100K (EUR 499) | 21,695 | 7,137 | 20,137 | 1,727 / 25,895 | EOD trailing lock at start assumed; 2-min news window |
+| Ment 1-Step Static 100K (~$975 3P) | 20,763 | 2,925 | 18,052 | 775 / 12,881 | young firm; fee/target conflicting |
+| TFW Rapid PRO 100K ($1,133) | 20,338 (0.9%) / 19,605 (0.75%) | 5,665 | −203K at 0.9% / 13,855 at 0.75% | 9,847 / 23,064 | 1% floating cap: run 0.75% |
+| Goat 1-Step 100K (~$678) | 17,615 | 6,780 | 18,282 | 4,451 / 23,826 | VPS/VPN banned; denial reputation |
+| WSFunded Rapid 100K (~$559 3P) | 17,521 | 7,898 | 16,937 | 3,846 / 29,347 | payout timing 3P/conflicting |
+| The5ers High Stakes 100K ($545 3P) | 14,318 | 2,180 | 13,084 | 2,045 / 13,184 | written EA pre-approval |
+| Funded Squad 1-Step Lite ($729 3P) | 11,061 | 5,832 | 3,974 | 9,818 / 26,598 | target assumed 10% |
+| FunderPro Classic ($539 3P) | 8,583 | 3,773 | 2,394 | 7,009 / 18,131 | 2026 denial wave (3P) |
+| CTI 1-Step ($449) | 4,545 | 5,837 | 4,998 | 60 / 5,073 | "one-sided bets" clause |
+| BrightFunded 1-Step Daily (EUR 497) | 4,381 | 6,459 | 1,451 | 2,264 / 9,539 | — |
+Fail at ≤ 1%: FTMO 2-Step, FundingPips 2-Step, E8 One, CTI 2-Step, FXIFY, Goat 2-Step, Lark, PipFarm, Atlas Instant,
+AquaFunded. OFP (CFDDEEP Stage 2) is not in the ≤ 1% table; it stays flagged for payout denials.
+All passes share one signal (NQ/US100 opening drive), so losing streaks hit every account together; cash needs add up.
+Before money on any program: official render of its fee and rules (most fees here are 3P or search extracts), and the
+bot/strategy clauses read in full.

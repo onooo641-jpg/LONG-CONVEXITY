@@ -3,11 +3,13 @@ Rule shapes from docs/jx_runs/cfddeep_stage0_group{A..D}.md (official page or of
 3P). EUR fees converted at 1.10 (assumed). Programs with no known price are not priced.
 
     uv run python -m scripts.cfddeep_firms_20261217 | tee docs/jx_runs/cfddeep_firms_20261217.txt
+    CFDDEEP_SAFE=1 uv run python -m scripts.cfddeep_firms_20261217 | tee docs/jx_runs/cfddeep_firms_safe_20261217.txt
 """
 from __future__ import annotations
 
 import itertools as it
 import multiprocessing as mp
+import os
 import sys
 
 import numpy as np
@@ -87,7 +89,7 @@ FIRMS = {
 S1 = ("OD1000", 60, 4, 955)
 R_CAP = (.0025, .005, .0075, .009)
 R_FREE = (.005, .0075, .01, .015, .02, .03)
-SAFE = "--safe" in sys.argv          # Addendum C: risk <= 1% per trade
+SAFE = os.environ.get("CFDDEEP_SAFE") == "1"   # Addendum C: risk <= 1% per trade (sys.argv is reset by an import)
 
 
 def risks(name):
