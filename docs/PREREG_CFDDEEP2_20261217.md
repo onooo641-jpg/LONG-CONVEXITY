@@ -57,3 +57,50 @@ Official pages read after run 1 change three inputs; the run is repeated with th
 Also confirmed (official): FTMO 1-Step 100K €499 list (€399 promo), 10% target, 3% daily, 10% max loss, best day 50%,
 90%; FTMO "risk management rules" ask for consistent position sizes (constant-risk bot fits). The5ers T&C ban one-sided
 bets and EAs whose source the trader does not own (own EA fits); one $100K High Stakes account per trader.
+
+## Results (run 2 under Addendum A, 2026-12-17; re-run identical)
+Output: `docs/jx_runs/cfddeep2_20261217.txt` (run 1, superseded: `docs/jx_runs/cfddeep2_20261217_v1.txt`).
+Command: `uv run python -m scripts.cfddeep2_20261217`. 6,804 configs per program (TFW 4,536: risk capped at 0.75%).
+Per account, $/yr 2016-20 / 2021-23 / 2024-26 (holdout), at list fee, after split and FX.
+
+| Program (100K) | Chosen config | 2016-20 | 2021-23 | 2024-26 | Cash | ROI | Verdict |
+|---|---|---|---|---|---|---|---|
+| FundingPips 2-Step Std | OD 09:50 S20 k6, 1% | 7,705 | 28,534 | 32,198 | 2,116 | 1522% | PASS |
+| Funded Squad 1-Step Lite | OD 09:50 S20 k6, 1% | 7,600 | 36,836 | 35,753 | 5,094 | 702% | PASS |
+| Monevis 1-Step | OD 09:50 S20 k6, 1% | 8,778 | 29,164 | 29,064 | 3,850 | 755% | PASS |
+| Goat 2-Step GOAT | OD 09:50 S20 k6, 1% | 5,555 | 28,775 | 28,351 | 1,920 | 1477% | PASS |
+| CTI 2-Step | OD 09:50 S20 k6, 1% | 4,438 | 30,199 | 28,309 | 3,294 | 859% | PASS |
+| Ment 1-Step Static | OD 09:35 S30 k6, 1% | 8,065 | 11,980 | 26,157 | 8,775 | 298% | PASS |
+| TFW Rapid PRO | OD 09:35 S20 k4, 0.75% | 13,213 | 20,795 | 23,253 | 5,064 | 459% | PASS |
+| FTMO 1-Step | OD 09:45 S30 k6, 1% | 1,727 | 25,895 | 21,695 | 7,137 | 304% | PASS |
+| Goat 1-Step | OD 09:50 S20 k6, 1% | 8,652 | 22,086 | 21,434 | 6,780 | 316% | PASS |
+| FXIFY 2-Phase Classic | OD 09:50 S20 k6, 1% | 2,671 | 31,477 | 21,356 | 2,995 | 713% | PASS |
+| FunderPro Classic | OD 09:50 S20 k6, 1% | 6,609 | 28,106 | 19,242 | 4,851 | 397% | PASS |
+| WSFunded Rapid | OD 09:45 S30 k6, 1% | 3,846 | 29,347 | 17,521 | 7,898 | 222% | PASS |
+| CTI 1-Step | OD 10:30 S60 k4, 0.75% | 60 | 5,073 | 4,545 | 5,837 | 78% | PASS |
+| E8 Pro (daily cap, floor move) | OD 09:45 S45 k3, 1% | 3,517 | 9,797 | 2,219 | 10,104 | 22% | fail |
+| FTMO 2-Step, E8 One, BrightFunded, The5ers HS, PipFarm, Atlas, AquaFunded | | | | | | | fail |
+
+**Control:** the fade of the opening drive (ODF, which loses on own capital) chosen the same way earns 2024-26
+$8.7K-20.6K/yr at most passing firms (Goat 2-Step $20,569, Funded Squad $20,213, Monevis $17,101, FundingPips $14,256).
+Most of the money is the firms' payout structure (static floor + frequent payouts), not the signal; the signal adds
+roughly 30-130% on top. The risk is therefore firm behaviour (rule changes, payout denials, "gambling" reviews), which
+is not modelled.
+
+**One shared config:** OD 09:45 S45 k3, flat 13:30, risk 1% (TFW 0.75%): 12 of 13 PASS (CTI 1-Step fails);
+2024-26 sum $153,800/yr for one account at each firm.
+
+**Combinations (one account per firm, per-firm configs, subset chosen on 2016-23):**
+
+| Cash budget | Firms | 2016-20 | 2021-23 | 2024-26 | Cash used | ROI |
+|---|---|---|---|---|---|---|
+| $5K | FundingPips | 7,705 | 28,534 | 32,198 | 2,116 | 1522% |
+| $10K | WSFunded, CTI 1-Step, Goat 2-Step, TFW | 22,674 | 83,990 | 73,670 | 9,555 | 771% |
+| $15K | FundingPips, FunderPro, WSFunded, CTI 2-Step, Monevis, TFW | 44,589 | 166,145 | 149,587 | 14,314 | 1045% |
+| $20K | FundingPips, FunderPro, Funded Squad, CTI 2-Step, Monevis, TFW | 48,342 | 173,633 | 167,819 | 16,402 | 1023% |
+| $30K | FundingPips, FunderPro, Funded Squad, CTI 2-Step, Goat 2-Step, Monevis | 40,684 | 181,614 | 172,917 | 15,524 | 1114% |
+
+Flags: 2016-20 is 4-5x weaker than 2021-26 for every firm. Fees are at list price (promos are cheaper). FundingPips bans
+VPN/VPS (bot must run on Jx's own PC/IP); Goat bans VPS from 6 Oct 2026; Ment bans EAs used to copy trades;
+same-strategy-at-several-firms clauses are not modelled; all firm facts are official renders or third-party as noted
+in Stage 0 notes.
