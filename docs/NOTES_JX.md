@@ -2451,3 +2451,15 @@ $38,034; bar: real ≥ $19,017, dip ≥ −$5,794.
 - 2026-12-17 CFDFIRMS2 (pre-registered): screened 27 CFD prop firms never looked at before; 15 out (EA bans, closed sites), 9 unclear (no EA/Malaysia/fee info), 4 priced on their own pages with the steady setting: TTT Markets $11.2K/yr per account 2024-26 but loses on 2013-15; SpiceProp $5.8K, IC Funded $4.1K, Funded Trader Markets $0.8K. All fail; the current firms (FundingPips, Funded Squad, Finotive, TFW) stay the best known. No new firm to buy.
 - 2026-12-17 10:30 check-in: no new forward_822 rows since the 03:00 run (already scored), no live journal, no prop rule-page changes (only this session's CFD renders cfd61). Since 08:53: Z on clean NQ 2013-15 = -$372/yr (ZCLEAN1315); CFDBEST shared setting FAIL, per-account steady setting BETTER ($161.5K/yr 2024-26, re-run identical, no gain beside Z at Lucid); CFDFIRMS2 4 new CFD firms all FAIL. US100 price fetch (Actions) still running.
 - 2026-12-17 HEDGE2 (pre-registered, re-run identical): Z at Lucid and the CFD book together with NO opposite positions, CFD side first (Z cancels orders opposite an open CFD trade; a CFD entry is skipped if Z or another CFD account holds the opposite side). $191.4K/yr 2024-26 (CFD $165.2K + Z $26.2K), $180K 2021-23, $122K 2016-20, checker 0 opposite overlaps. That is about what both make unfiltered ($192.8K), so the hedging rule costs almost nothing this way. Next: build the shared positions file (bridge + EA) and the EA ORB mode for TFW.
+
+## 2026-12-17 HEDGELINK built (never-opposite link + ORB mode)
+- Z bridge: `bridge/poslink.py` + `LiveEngine` (`BRIDGE_POSLINK_DIR`): no Z order opposite a CFD position/claim; resting Z
+  order cancelled (not re-placed) when a CFD claims the other side; filled Z publishes "open" so the CFD backs off; Z closes
+  itself if a CFD position opens opposite anyway; checks every 5 s while Z has an order or position. 11 tests
+  (`tests/test_poslink.py`), full suite passes.
+- EA `mt5/OpeningDriveScaled.mq5` v1.10: `InpMode` 1 = ORB (needed for TFW and Goat's steady settings) and the link
+  (claim, 2 s wait / 10 s when a Z order rests opposite, earlier claim wins, publish open/flat). Compiled 0 errors,
+  0 warnings (run 50041471009). Journal checker takes `MODE=ORB`.
+- `docs/CFD_EA_SETUP.md` now lists the steady per-account settings and the link settings.
+- US100 check: first run timed out (all ten 18-month download jobs hit 150 min; Dukascopy rate limit). Workflow now
+  downloads 6-month weekday chunks, 4 at a time, resumable from cache (run 50042244884).

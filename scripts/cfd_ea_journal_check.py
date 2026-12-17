@@ -7,6 +7,9 @@ the stop and target distances. If NQ bars for that day exist locally, it also co
 
     JOURNAL=path/to/opening_drive_journal.csv F=0.125 M=1 K=6 RISK=1 SIZE=100000 ENTRY=950 \
         uv run python -m scripts.cfd_ea_journal_check
+
+MODE=ORB (EA InpMode=1): the signal row logs the range high/low instead of the 09:30 open and signal close, so the
+direction is checked only against NQ (scripts/cfdbest_20261217.py family ORB, range end = ENTRY).
 """
 from __future__ import annotations
 
@@ -20,6 +23,7 @@ def main() -> int:
     path = os.environ.get("JOURNAL", "opening_drive_journal.csv")
     F, M, K = float(os.environ.get("F", .125)), float(os.environ.get("M", 1)), float(os.environ.get("K", 6))
     risk, size, entry = float(os.environ.get("RISK", 1)), float(os.environ.get("SIZE", 100000)), int(os.environ.get("ENTRY", 950))
+    mode = os.environ.get("MODE", "OD").upper()
     j = pd.read_csv(path)
     sig = j[j.event == "signal"].copy()
     ent = j[j.event == "entry"].copy()
@@ -32,7 +36,7 @@ def main() -> int:
         want_S = F * M * med
         want_lots = risk / 100 * size / want_S / vpp
         msgs = []
-        if want_d != int(d):
+        if mode == "OD" and want_d != int(d):
             msgs.append(f"direction {int(d)} vs {want_d}")
         if abs(S - want_S) > 0.01 * want_S + 0.02:
             msgs.append(f"stop {S:.2f} vs {want_S:.2f}")
@@ -55,8 +59,9 @@ def main() -> int:
         days = pd.to_datetime(sig["a"], format="%Y.%m.%d", errors="coerce").dropna()
         if len(days):
             b = R.nq_bars(str(days.min().date() - pd.Timedelta(days=3)), str(days.max().date() + pd.Timedelta(days=2)))
-            rule = {950: "OD0950", 945: "OD0945", 935: "OD0935"}[entry]
-            st, _ = R.day_setups(b, rule)
+            import scripts.cfdbest_20261217 as B
+            fams, _, _ = B.family_setups(b)
+            st = fams.get((mode, (entry // 100) * 60 + entry % 100), [])
             nq = {pd.Timestamp(s["day"]).date(): s["drive"] for s in st}
             same = [(int(float(r["d"])) == nq[pd.Timestamp(dd).date()])
                     for dd, (_, r) in zip(pd.to_datetime(sig["a"], format="%Y.%m.%d"), sig.iterrows())

@@ -1,29 +1,68 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.10: OD + ORB modes, never-opposite link). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
-## What it does (one trade a day, New York time)
-1. At the close of the signal bar (09:50, or 09:35 for TFW), it compares the price with the 09:30 open. Up -> buy; down -> sell.
-2. Stop = 0.125 x the median 09:30-15:55 range of the last 20 days (about 30-45 US100 points in late 2026). Target = 6 x stop (4 for TFW).
-3. Size: loses 1% of the account size at the stop (0.75% for TFW).
+## Current settings (2026-12-17): steady per-account choice + never-opposite link
+Source: `docs/PREREG_CFDBEST_20261217.md` Addendum A (each account's own setting, chosen on 2016-23 by the mean of its
+3 worst years; re-run identical) and `docs/PREREG_HEDGE2_20261217.md` rule C (PASS, re-run identical): $15K book +
+Z on 5 LucidFlex = $122,446 / $180,274 / $191,409 a year (2016-20 / 2021-23 / 2024-26), 0 opposite overlaps.
+The older single setting (09:50, K 6) is kept below the table for reference only.
+
+### What it does (one trade a day, New York time)
+1. **OD mode** (`InpMode=0`): at the close of the signal bar it compares the price with the 09:30 open. Up -> buy; down -> sell.
+   **ORB mode** (`InpMode=1`): range = the 09:30 bar up to the bar before `InpEntryHHMM`; it enters at the close of the
+   first bar from `InpEntryHHMM` to 11:59 whose close is above the range (buy) or below it (sell). No breakout: no trade.
+2. Stop = F x the median 09:30-15:55 range of the last 20 days. Target = K x stop.
+3. Size: loses `InpRiskPct`% of the account size at the stop (capped by the account's leverage / free margin).
 4. Closes anything still open after the 15:55 bar.
 5. Writes every decision to `MQL5/Files/opening_drive_journal.csv`. Check it with
-   `JOURNAL=... uv run python -m scripts.cfd_ea_journal_check`.
+   `JOURNAL=... MODE=OD|ORB ENTRY=... F=... K=... RISK=... uv run python -m scripts.cfd_ea_journal_check`.
 
-## Settings per account (inputs)
-| Account | InpEntryHHMM | InpK | InpF | InpM | InpRiskPct | Notes from the official pages |
-|---|---|---|---|---|---|---|
-| FundingPips 1 Step Flex 100K (x3) | 950 | 6 | 0.125 | 1 | 1.0 | Own EA allowed with proof of ownership; VPN/VPS not allowed; same IP region; copying between your own accounts allowed; $400K max allocation; Master: profit from trades opened/closed within 5 min of high-impact news may be deducted; index leverage on Master not confirmed (1:5 assumed in the quoted figure) |
-| Funded Squad 1 Step Lite 100K | 950 | 6 | 0.125 | 1 | 1.0 | EAs allowed (official table); 8% target, 3% daily, 7% static, on-demand payouts |
-| TFW Rapid PRO 100K | 935 | 4 | 0.125 | 1 | 0.75 | Instant account; 1% max floating loss; payouts capped $5K for the first two |
-| Goat Premium 2-Step 100K | 945 | 6 | 0.125 | 1.5 | 1.0 | **Leave out**: $4,000 max daily profit on funded cuts it to ~$5K/yr; own EA only; no VPS |
-| Finotive 2-Phase Pro 100K | 950 | 6 | 0.125 | 1 | 1.0 | Flagged: floating-drawdown / notional / concentration limits not stated in numbers |
+### Settings per account (inputs)
+| Account | InpMode | InpEntryHHMM | InpK | InpF | InpM | InpRiskPct | InpEngineId |
+|---|---|---|---|---|---|---|---|
+| FundingPips 1 Step Flex 100K (x3) | 0 (OD) | 935 | 8 | 0.125 | 1 | 1.0 | cfd:fundingpips1 / 2 / 3 |
+| Funded Squad 1 Step Lite 100K | 0 (OD) | 950 | 8 | 0.125 | 1 | 1.0 | cfd:fundedsquad1 |
+| Finotive 2-Phase Pro 100K | 0 (OD) | 950 | 8 | 0.10 | 1 | 1.0 | cfd:finotive1 |
+| TFW Rapid PRO 100K | 1 (ORB) | 1015 | 4 | 0.15 | 1 | 0.75 | cfd:tfw1 |
+| Goat Premium 2-Step 100K | 1 (ORB) | 1015 | 3 | 0.15 | 1 | 1.0 | cfd:goat1 |
 
-Other inputs: `InpAccountSize` = 100000, `InpFlatHHMM` = 1555, `InpMaxSpreadPts` = 6, `InpServerUsDst` = true for
-GMT+2/+3 servers (check the "server offset" in the first journal line: it should be 420 or 480 minutes ahead of New York).
-Use a different `InpMagic` per chart.
+Notes from the official pages (unchanged): FundingPips: own EA allowed with proof of ownership, no VPN/VPS, copying between
+your own accounts allowed, profit within 5 min of high-impact news may be deducted on Master, funded index leverage not
+confirmed (1:5 cuts the book to $110,650 in 2024-26). Funded Squad: EAs allowed, 8% target, 3% daily, 7% static, on-demand
+payouts. TFW: instant account, 1% max floating loss, first two payouts capped at $5K. Goat: $4,000 max daily profit on
+funded, own EA only, no VPS; the smallest earner in the book (steady choice: 3-worst-year mean $2,244). Finotive:
+floating-drawdown / notional / concentration limits not stated in numbers.
+
+Other inputs: `InpAccountSize` = 100000, `InpFlatHHMM` = 1555, `InpOrbLastHHMM` = 1159, `InpMaxSpreadPts` = 6,
+`InpServerUsDst` = true for GMT+2/+3 servers (check the "server offset" in the first journal line: it should be 420 or
+480 minutes ahead of New York). Use a different `InpMagic` per chart.
+
+### Never-opposite link (Z at Lucid + the CFD accounts on one PC)
+Lucid bans opposite positions across a trader's accounts and firms, whatever the reason. All bots on the PC share one
+folder, and the rule is: **the CFD side goes first, and nothing is ever held opposite another account.**
+- Every MT5 chart: `InpLinkOn` = true, `InpLinkFolder` = `lc_positions`, `InpEngineId` as in the table (unique per account).
+  The folder is MT5's common folder, `%APPDATA%\MetaQuotes\Terminal\Common\Files\lc_positions`, so every terminal sees it.
+- Z bridge (each Lucid account): set `BRIDGE_POSLINK_DIR` to the same folder, written out in full, e.g.
+  `C:\Users\<you>\AppData\Roaming\MetaQuotes\Terminal\Common\Files\lc_positions`.
+- What happens:
+  1. A CFD bot does not enter if any other account holds (or has just claimed) the opposite side.
+  2. Before entering it writes a claim and waits 2 s (10 s when a Z order rests on the opposite side), then re-reads.
+     Two CFD claims at once: the earlier one wins.
+  3. Z does not place an order opposite a CFD position/claim; it cancels its resting order when a CFD claim appears
+     (and does not re-place it); if its order filled first, it publishes "open" and the CFD bot backs off.
+  4. Safety net: if a CFD position opens opposite a filled Z position anyway, Z closes its own position at once.
+  5. A file nobody can read means "do not enter" on both sides. Rows expire at 16:00 New York, so a crashed bot
+     cannot block the next day.
+- Cost (modelled in HEDGE2): ~120 Z orders cancelled a year, 2-3 CFD entries skipped for an open Z position,
+  ~12 CFD entries skipped for another CFD account. Not modelled: the 2-10 s claim delay at entry, Z's ~5 s reaction time.
+- Tested: `tests/test_poslink.py` (Python side). EA compiled 0 errors, 0 warnings (`docs/jx_runs/mt5_compile.txt`);
+  the EA side is checked on the demo (step 1 below: run two charts on one demo with opposite settings and read both journals).
+
+### Old single setting (reference only)
+09:50 OD (09:35 for TFW), K 6 (4 TFW), F 0.125, M 1 (1.5 Goat, 09:45), risk 1% (0.75% TFW): $140,709/yr in 2024-26.
 
 ## Before any purchase (in order)
 1. Demo: any MT5 demo with US100 (or the FundingPips free trial). Run with `InpTradeEnabled=false` for 1 week (signals
