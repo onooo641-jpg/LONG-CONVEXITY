@@ -146,3 +146,34 @@ has no setup that day; cause not checked) and 2025-08-27 in the hold run (EA sho
 likely a missing 09:50 bar). **PASS: items 3 (EA logic on a broker-style server clock) and 6 (EU-DST) are closed for the
 EA's logic.** Not covered: real fills, broker rejections and contract size (first live week).
 Outputs: `docs/jx_runs/cfdfills_harness_run3_20261218.txt`, `docs/jx_runs/cfdfills_harness_rerun_20261218.txt`.
+
+## Part 1 result: tick replay and firm pricing (2026-12-18, run 50247543835; re-run of the pricing identical)
+- Tick replay, Dukascopy US100 2024-01..2026-10, 726 of 730 days per rule (4-5 days without tick files):
+  - OD575 at 1 s latency: mean R +0.205 on ticks vs +0.285 bar model (mean dR -0.080, median -0.011); exit kind same
+    98.5%.
+  - OD590 H2 at 1 s: +0.097 vs +0.124.
+  - Entry spread median 1.38 pts (p90 1.51).
+  - Stop fill beyond the stop: median 0.40 pts, p90 1.6, p99 6.2, max 88 pts (one gap).
+  - The loss is spread plus a few large stop gaps, spread evenly across 2024, 2025 and 2026.
+- Per account, TK (ticks + model cost, spread counted twice) 2024-26 $/yr vs adopted, with the verdict:
+
+| Account | Adopted | TK | Share kept | Verdict |
+|---|---|---|---|---|
+| Finotive 1-Phase Pro | 39,806 | 28,125 | 71% | robust |
+| Finotive 1-Phase | 36,102 | 26,021 | 72% | robust |
+| Hola Prime 1-Step Fly | 29,080 | 21,370 | 73% | robust |
+| FundingPips 1-Step Flex | 22,896 (1:5 basis) | 13,220 | **58%** | **fill-sensitive** |
+| FunderPro Classic | 29,233 | 25,556 | 87% | robust |
+| WSFunded Ultra (H2) | 37,646 | 29,344 | 78% | robust |
+| Funded Squad 1-Step Lite (OD590 H2) | 20,220 | 17,595 | 87% | robust |
+
+  - 2016-20 is unchanged (the tick table covers only 2024-26) and positive for every account.
+  - TX (tick spread as the only cost) keeps 77-110%.
+  - FundingPips at its adopted 1:20 figure (31,583) was not re-priced on ticks. Scaling by the same 58% gives about
+    $18K/yr. That is an assumption, not a run.
+  - Fill-sensitive rule for FundingPips: start with the smallest account and compare its first 20 live fills with
+    `data/public/cfdfills_us100_ticks.csv`.
+- Outputs:
+  - `docs/jx_runs/cfdfills_ticks_20261218.txt`
+  - `docs/jx_runs/cfdfills_firms_20261218.txt`
+  - command: `VMODE=ticks uv run python -u -m scripts.cfdaudit_20261218`

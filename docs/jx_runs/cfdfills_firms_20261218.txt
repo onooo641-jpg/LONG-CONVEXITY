@@ -1,0 +1,39 @@
+CFDFILLS: per account $/yr 16-20 / 21-23 / 24-26 after split and FX. Tick table covers 2024-01..2026-10 only,
+so only 24-26 moves. TK = bar trade + (tick - bar) x S at 1 s latency, model cost kept (spread counted twice);
+TX = same, model cost removed (tick spread is the cost). NQ trade adjusted only when the US100 day has the same side.
+
+== Finotive 1-Phase Pro 100K  OD575
+    A0 bar model               18,665 /   35,667 /   39,806  cash 24-26  3,656  vs A0  100%
+    TK ticks + model cost      18,665 /   35,667 /   28,125  cash 24-26  5,484  vs A0   71%  (legs adjusted 716/3641)
+    TX ticks, no model cost    24,293 /   41,485 /   30,635  cash 24-26  5,769  vs A0   77%  (legs adjusted 716/3641)
+
+== Finotive 1-Phase 100K  OD575
+    A0 bar model               18,917 /   36,580 /   36,102  cash 24-26  3,250  vs A0  100%
+    TK ticks + model cost      18,917 /   36,580 /   26,021  cash 24-26  4,550  vs A0   72%  (legs adjusted 716/3641)
+    TX ticks, no model cost    24,533 /   43,038 /   33,898  cash 24-26  3,900  vs A0   94%  (legs adjusted 716/3641)
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  OD575
+    A0 bar model               20,882 /   29,933 /   29,080  cash 24-26  3,132  vs A0  100%
+    TK ticks + model cost      20,882 /   29,933 /   21,370  cash 24-26  3,352  vs A0   73%  (legs adjusted 716/3641)
+    TX ticks, no model cost    21,271 /   36,786 /   24,789  cash 24-26  3,830  vs A0   85%  (legs adjusted 716/3641)
+
+== FundingPips 1-Step Flex 100K  OD575
+    A0 bar model               10,539 /   31,915 /   22,896  cash 24-26  1,332  vs A0  100%
+    TK ticks + model cost      10,539 /   31,915 /   13,220  cash 24-26  2,019  vs A0   58%  (legs adjusted 716/3641)
+    TX ticks, no model cost    19,950 /   38,074 /   18,792  cash 24-26  1,332  vs A0   82%  (legs adjusted 716/3641)
+
+== FunderPro Classic 100K  OD575
+    A0 bar model               16,038 /   35,006 /   29,233  cash 24-26  4,583  vs A0  100%
+    TK ticks + model cost      16,038 /   35,006 /   25,556  cash 24-26  5,219  vs A0   87%  (legs adjusted 716/3641)
+    TX ticks, no model cost    22,428 /   37,817 /   32,031  cash 24-26  4,078  vs A0  110%  (legs adjusted 716/3641)
+
+== WSFunded Ultra 2-Phase 100K  OD575  H2 hold
+    A0 bar model               15,888 /   37,056 /   37,646  cash 24-26  3,174  vs A0  100%
+    TK ticks + model cost      15,888 /   37,056 /   29,344  cash 24-26  5,290  vs A0   78%  (legs adjusted 716/3641)
+    TX ticks, no model cost    26,578 /   38,183 /   30,860  cash 24-26  4,232  vs A0   82%  (legs adjusted 716/3641)
+
+== Funded Squad 1-Step Lite 100K  OD590  H2 hold
+    A0 bar model               27,913 /   28,458 /   20,220  cash 24-26  8,019  vs A0  100%
+    TK ticks + model cost      27,913 /   28,458 /   17,595  cash 24-26  7,290  vs A0   87%  (legs adjusted 709/3644)
+    TX ticks, no model cost    30,879 /   37,580 /   18,511  cash 24-26  8,019  vs A0   92%  (legs adjusted 709/3644)
+

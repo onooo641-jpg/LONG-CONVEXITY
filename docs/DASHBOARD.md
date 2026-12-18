@@ -16,19 +16,19 @@ reproducible command in [`FIGURES_LEDGER.md`](FIGURES_LEDGER.md).
 - **CFD firms** run the opening-drive bot (`mt5/OpeningDriveScaled.mq5`) on a 100K account.
 - **Futures firms** run Z, the friend's strategy, at $1,300 risk on a 50K account.
 
-| Firm | Type | $/yr (2024-26) | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
-|---|---|---|---|---|---|---|---|---|
-| Finotive 1-Phase Pro | CFD | 39,806 | 7,243 | 5.5x | 64 / 181 | 1,828 | 3,015 | 0% |
-| WSFunded Ultra (1 account max) | CFD | 37,646 | 5,246 | 7.2x | 73 / 218 | 1,058 | 2,125 | 0% |
-| Finotive 1-Phase | CFD | 36,102 | 5,903 | 6.1x | 62 / 174 | 1,300 | 3,040 | 0% |
-| **FundingPips 1-Step Flex** | CFD | 31,583 | **1,998** | **15.8x** | 106 / 232 | 666 | 1,647 | 17% |
-| FunderPro Classic | CFD | 29,233 | 6,468 | 4.5x | 76 / 203 | 1,078 | 2,028 | 0% |
-| Hola Prime 1-Step Fly ⚠ | CFD | 29,080 | 3,352 | 8.7x | **54** / 170 | 958 | 2,826 | 0% |
-| Funded Squad 1-Step Lite | CFD | 20,220 | 10,935 | 1.8x | 92 / 198 | 2,916 | 9,730 | 3% |
-| Lucid Flex 50K | Futures | 5,794 | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
-| Elevate X Standard 50K | Futures | 3,877 | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
-| TTP Prime 50K | Futures | 3,291 | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
-| Topstep 50K (baseline) | Futures | 2,197 | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
+| Firm | Type | $/yr (2024-26) | On real ticks | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
+|---|---|---|---|---|---|---|---|---|---|
+| Finotive 1-Phase Pro | CFD | 39,806 | 28,125 | 7,243 | 5.5x | 64 / 181 | 1,828 | 3,015 | 0% |
+| WSFunded Ultra (1 account max) | CFD | 37,646 | 29,344 | 5,246 | 7.2x | 73 / 218 | 1,058 | 2,125 | 0% |
+| Finotive 1-Phase | CFD | 36,102 | 26,021 | 5,903 | 6.1x | 62 / 174 | 1,300 | 3,040 | 0% |
+| **FundingPips 1-Step Flex** | CFD | 31,583 | ~18,000 ⚠ | **1,998** | **15.8x** | 106 / 232 | 666 | 1,647 | 17% |
+| FunderPro Classic | CFD | 29,233 | 25,556 | 6,468 | 4.5x | 76 / 203 | 1,078 | 2,028 | 0% |
+| Hola Prime 1-Step Fly ⚠ | CFD | 29,080 | 21,370 | 3,352 | 8.7x | **54** / 170 | 958 | 2,826 | 0% |
+| Funded Squad 1-Step Lite | CFD | 20,220 | 17,595 | 10,935 | 1.8x | 92 / 198 | 2,916 | 9,730 | 3% |
+| Lucid Flex 50K | Futures | 5,794 | n/a | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
+| Elevate X Standard 50K | Futures | 3,877 | n/a | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
+| TTP Prime 50K | Futures | 3,291 | n/a | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
+| Topstep 50K (baseline) | Futures | 2,197 | n/a | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -36,6 +36,9 @@ reproducible command in [`FIGURES_LEDGER.md`](FIGURES_LEDGER.md).
 - **Never paid:** the share of starts still unpaid by October 2026.
 
 **Notes**
+- **"On real ticks"** reprices the same trades using real US100 tick prices, spread and stop slippage. Six of the
+  seven CFD firms keep 71-87% of their profit (robust). **FundingPips keeps 58%, which counts as fill-sensitive**: its
+  ~18K is an estimate scaled from a run at 1:5 leverage. Start it with one account and compare its first 20 trades.
 - ⚠ **Hola Prime is unverified.** Its official site blocks automated reads (429).
 - **Possible Hola commission:** one third-party site lists $8 per lot round trip on indices. If that is true at a $1 per
   point contract, the funded edge is gone. Check at checkout: Malaysia in the country list, the EA add-on price, MT5,
@@ -59,13 +62,13 @@ short.
 
 ---
 
-## 2. Checks before real money (the last three)
+## 2. Checks before real money (all three done, 18 Dec)
 
 | Check | What it answers | Status |
 |---|---|---|
 | **Bot logic** | Does the MT5 bot take the same trades as the backtest? | ✅ **PASS.** 99.7-99.9% same days, same total R; re-run identical. It found and fixed a real bug: on US half-days the bot used to hold the position overnight. Fixed in v1.23, which needs `early_close_2026_27.csv` in `MQL5\Files`. |
 | **Spread** | Are real US100 spreads close to what the model charges (~1.9 points)? | ✅ **Close enough** (third-party source): FundingPips 2.4, Hola 2.3, Finotive 2.0 points. Slightly above the model, but well inside the 2x-cost stress test. WSFunded, FunderPro and Funded Squad are not listed anywhere readable. |
-| **Real tick fills** | Do profits survive real tick-by-tick fills? | ⏳ **Running** on GitHub (14 of 21 jobs done at 09:30 UTC, 18 Dec). Each account gets judged: robust (≥60% of the quoted profit kept), fill-sensitive (30-60%), or out (<30%). |
+| **Real tick fills** | Do profits survive real tick-by-tick fills? | ✅ **Survives.** Six of 7 CFD accounts keep 71-87% (robust). FundingPips keeps 58% (fill-sensitive: start small). The cost is the spread plus rare stop gaps. Re-run identical. |
 
 Earlier checks already passed:
 - no bug in the CFD figures (CFDAUDIT);
