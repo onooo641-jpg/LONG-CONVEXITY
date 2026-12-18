@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.21: OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.22: OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -18,12 +18,32 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | Finotive 1-Phase | 935 | 0 (= 1.0) | 0 | 36,102 | 3,250 |
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file) | 935 | 1.5 | 0 | 32,810 | 2,695 |
 | Hola Prime 1-Step Fly | 935 | 0 (= 1.0) | 0 | 29,080 | 3,132 |
-| FundingPips 1-Step Flex | 935 | 1.5 | 0 | 22,896 | 1,332 |
+| FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 31,583 | 1,998 |
 | Funded Squad 1-Step Lite (low priority) | 950 | 0 (= 1.0) | 60 | 20,220 | 8,019 |
 
 Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With the hold on, the journal shows a
 "hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.
 FXIFY Pro 2-Step is out (CFDRULES6: its $4,000 daily profit cap). Rule facts: `docs/NOTES_JX.md` (renders cfd68-cfd72).
+
+## Gap items closed 2026-12-18 (docs/PREREG_CFDFILLS_20261218.md)
+- **FunderPro news file:** copy `mt5/news_funderpro_2027.csv` into the terminal's `MQL5/Files`, set `InpNewsFile` =
+  `news_funderpro_2027.csv` and `InpNewsHold` = true on the funded account only (the challenge allows news). 32 times for
+  2027 (ISM Mfg/Services 10:00, FOMC 14:00, New York time). Regenerate yearly with `scripts/news_file_2027.py`
+  (update the holiday and FOMC lists from the Fed's calendar page).
+- **Server clock:** `InpServerUsDst` = true for a GMT+2/+3 server that changes with US daylight saving (most);
+  `InpServerEuDst` = true if it changes on the European dates instead. Check on the demo: the journal's "start" row
+  shows the server offset; it must be 120 in winter and 180 in summer.
+- **FundingPips bot permission:** own EA allowed only with proof of ownership. Accepted proof: the uncompiled .mq5,
+  version-control history, development evidence, or explaining the logic on a call. Keep this repo's history; Jx must be
+  able to explain the rule (one trade a day at 09:36 New York in the direction of the first 5 minutes, stop 1/8 of the
+  usual daily range, target 8x, flat 15:55). Copying between your own FundingPips accounts is allowed; copying from
+  outside sources, hedging, opposite-account trading, HFT and the Monthly Competition (no EAs) are not.
+- **FundingPips leverage:** challenge indices 1:20; Master (funded) dynamic 1:50 down to 1:5 at 0.50 lots and above
+  (our size is above that). The bot's margin check uses the broker's own leverage, so no input changes.
+- **Hola Prime:** official site blocks automated reads (429). Third-party sources (FXEmpire, Forex Prop Reviews): EAs
+  are a paid add-on, +20% on Fly, MT5 only, for accounts bought from 25 Sep 2026; matches the +20% priced. Malaysia
+  not confirmed; check the checkout country list when buying.
+- **Finotive Malaysia:** official homepage lists local bank transfer for Malaysia, so Malaysia is served.
 
 ## Earlier settings (2026-12-17 morning): steady per-account choice + never-opposite link
 The $15K book is 6 accounts: FundingPips x3, Funded Squad, TFW, Goat (Finotive is priced but not in it).

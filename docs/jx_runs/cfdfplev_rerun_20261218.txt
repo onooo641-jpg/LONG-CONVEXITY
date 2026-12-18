@@ -1,0 +1,5 @@
+FundingPips 1-Step Flex 100K: (('OD', 575), 0.125, 8), challenge risk 1.5%; $/yr 16-20 / 21-23 / 24-26, 2013-15, cash 24-26
+
+  challenge 1:5, funded 1:5  (model so far)      10,539 /   31,915 /   22,896   13-15   11,291   cash  1,332
+  challenge 1:20, funded 1:5  (official)         18,515 /   41,110 /   31,583   13-15   13,472   cash  1,998
+  challenge 1:20, funded 1:10  (context: funded tier 1:10)   29,646 /   45,383 /   41,199   13-15   26,530   cash  1,998
