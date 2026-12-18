@@ -1,0 +1,133 @@
+# CFDTICK2 (docs/PREREG_CFDTICK2_20261218.md): SL/TP anchoring and close-based stop variants on Dukascopy US100 ticks.
+# prep: rebuild US100 1m from the cached day files, build the bar-model trades. ticks: 20 slices download the hourly tick
+# files and replay each trade EA-style. summary: merge, commit the per-trade derived table and the text output only.
+name: cfdtick2
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/cfdtick2_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: cfdtick2
+  cancel-in-progress: false
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2023-07-01_2023-12-31-none
+          restore-keys: us100-days-2023-07-01_2023-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2024-01-01_2024-06-30-none
+          restore-keys: us100-days-2024-01-01_2024-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2024-07-01_2024-12-31-none
+          restore-keys: us100-days-2024-07-01_2024-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2025-01-01_2025-06-30-none
+          restore-keys: us100-days-2025-01-01_2025-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2025-07-01_2025-12-31-none
+          restore-keys: us100-days-2025-07-01_2025-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2026-01-01_2026-06-30-none
+          restore-keys: us100-days-2026-01-01_2026-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2026-07-01_2026-10-31-none
+          restore-keys: us100-days-2026-07-01_2026-10-31-
+      - run: |
+          mkdir -p chunks
+          ls data/cache/duka1m | wc -l
+          for r in "2023-07-01 2023-12-31" "2024-01-01 2024-06-30" "2024-07-01 2024-12-31" "2025-01-01 2025-06-30" "2025-07-01 2025-12-31" "2026-01-01 2026-06-30" "2026-07-01 2026-10-31"; do
+            set -- $r
+            timeout 25m uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet weekdays 2>&1 | grep -E "missing days|wrote|Traceback|Error" || true
+          done
+          uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
+          uv run python -u -m scripts.cfdfills_20261218 --trades cfdfills_trades.csv 2>&1 | grep -v '^warning:'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cfdtick2-trades
+          path: cfdfills_trades.csv
+          retention-days: 3
+  ticks:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        slice: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          name: cfdtick2-trades
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/dukatick
+          key: us100-ticks-s${{ matrix.slice }}of20-${{ github.run_id }}
+          restore-keys: us100-ticks-s${{ matrix.slice }}of20-
+      - run: |
+          timeout 310m uv run python -u -m scripts.cfdtick2_20261218 --ticks cfdfills_trades.csv ${{ matrix.slice }} 20 part_${{ matrix.slice }}.csv 2>&1 | grep -v '^warning:' || true
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/cache/dukatick
+          key: us100-ticks-s${{ matrix.slice }}of20-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cfdtick2-part-${{ matrix.slice }}
+          path: part_${{ matrix.slice }}.csv
+          retention-days: 3
+  summary:
+    needs: ticks
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cfdtick2-part-*
+          merge-multiple: true
+      - run: |
+          f=docs/jx_runs/cfdtick2_ticks_20261218.txt
+          uv run python -u -m scripts.cfdtick2_20261218 --summary data/public/cfdtick2_us100.csv part_*.csv 2>&1 | grep -v '^warning:' > $f
+          echo "run ${{ github.run_id }}, parts: $(ls part_*.csv | tr '\n' ' ')" >> $f
+          cat $f
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $f data/public/cfdtick2_us100.csv
+          git commit -m "cfdtick2: run ${{ github.run_id }} [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
