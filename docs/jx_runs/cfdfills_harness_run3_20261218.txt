@@ -1,0 +1,120 @@
+== harness log
+mt5 harness run 50261506111 2026-12-18T09:00:04.1538051+00:00
+compile us -> True
+  Result: 0 errors, 0 warnings, 1080 ms elapsed, cpu='X64 Regular'
+== run us start 2026-12-18T09:02:33.1065055+00:00
+   end 2026-12-18T09:02:42.6494682+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: opens 775, closes 775, balance 342554.49
+   journal 261427 bytes
+compile eu -> True
+  Result: 0 errors, 0 warnings, 1106 ms elapsed, cpu='X64 Regular'
+== run eu start 2026-12-18T09:02:44.1797214+00:00
+   end 2026-12-18T09:02:53.4529020+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 22:14
+   done: opens 775, closes 775, balance 342554.49
+   journal 261427 bytes
+compile h2 -> True
+  Result: 0 errors, 0 warnings, 1065 ms elapsed, cpu='X64 Regular'
+== run h2 start 2026-12-18T09:02:54.9316087+00:00
+   end 2026-12-18T09:03:04.2651815+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: opens 775, closes 775, balance 171192.26
+   journal 344831 bytes
+== terminal log (tail)
+  KI	0	09:02:42.626	Terminal	shutdown with 37
+  FP	0	09:02:45.212	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_eu.ini"
+  QI	0	09:02:45.244	Terminal	MetaTrader 5 x64 build 6414 started for MetaQuotes Ltd.
+  LF	0	09:02:45.244	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V45 96-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
+  RK	0	09:02:45.244	Terminal	C:\Program Files\MetaTrader 5
+  IO	0	09:02:45.244	Terminal	launched with C:\Program Files\MetaTrader 5\harness_eu.ini
+  DF	0	09:02:45.246	MCP	started on 127.0.0.1:22346
+  PN	0	09:02:46.250	Scripts	script EaHarness_eu (EURUSD,H1) loaded successfully
+  QF	0	09:02:52.698	Scripts	script EaHarness_eu (EURUSD,H1) closes terminal with code 37
+  IG	0	09:02:52.698	Scripts	script EaHarness_eu (EURUSD,H1) removed
+  NP	0	09:02:52.775	Terminal	exit with code 37
+  IQ	0	09:02:53.324	Terminal	stopped with 0
+  NG	0	09:02:53.430	Terminal	shutdown with 37
+  LN	0	09:02:56.032	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_h2.ini"
+  FN	0	09:02:56.056	Terminal	MetaTrader 5 x64 build 6414 started for MetaQuotes Ltd.
+  GD	0	09:02:56.056	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V45 96-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
+  QI	0	09:02:56.056	Terminal	C:\Program Files\MetaTrader 5
+  PM	0	09:02:56.056	Terminal	launched with C:\Program Files\MetaTrader 5\harness_h2.ini
+  JP	0	09:02:56.057	MCP	started on 127.0.0.1:22346
+  OP	0	09:02:57.002	Scripts	script EaHarness_h2 (EURUSD,H1) loaded successfully
+  KL	0	09:03:03.408	Scripts	script EaHarness_h2 (EURUSD,H1) closes terminal with code 37
+  CI	0	09:03:03.408	Scripts	script EaHarness_h2 (EURUSD,H1) removed
+  FR	0	09:03:03.482	Terminal	exit with code 37
+  LG	0	09:03:04.117	Terminal	stopped with 0
+  LE	0	09:03:04.242	Terminal	shutdown with 37
+  0	2026.12.18 09:02:13.265	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\MatrixMult.mq5 - 0 errors, 0 warnings, 554 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:13.269	Compiler	compiled MatrixMult.mq5
+  0	2026.12.18 09:02:14.166	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Float\Wavelet.mq5 - 0 errors, 0 warnings, 890 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:14.170	Compiler	compiled Wavelet.mq5
+  0	2026.12.18 09:02:14.808	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OpenCL\Seascape\Seascape.mqproj - 0 errors, 0 warnings, 630 ms elapsed, cpu='X64 Regular'
+  0	2026.12.18 09:02:14.811	Compiler	compiled Seascape.mqproj
+  0	2026.12.18 09:02:15.374	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\OrderInfo\OrderInfoSample.mq5 - 0 errors, 0 warnings, 556 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:15.382	Compiler	compiled OrderInfoSample.mq5
+  0	2026.12.18 09:02:15.947	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\PositionInfo\PositionInfoSample.mq5 - 0 errors, 0 warnings, 558 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:15.951	Compiler	compiled PositionInfoSample.mq5
+  0	2026.12.18 09:02:16.598	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\Remnant 3D\Remnant 3D.mqproj - 0 errors, 0 warnings, 640 ms elapsed, cpu='X64 Regular'
+  0	2026.12.18 09:02:16.602	Compiler	compiled Remnant 3D.mqproj
+  0	2026.12.18 09:02:17.165	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\SymbolInfo\SymbolInfoSample.mq5 - 0 errors, 0 warnings, 556 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:17.169	Compiler	compiled SymbolInfoSample.mq5
+  
+  0	2026.12.18 09:02:33.061	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_us.mq5 - 0 errors, 0 warnings, 1080 ms elapsed, cpu='X64 Regular'
+  
+  0	2026.12.18 09:02:35.774	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 941 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:35.779	Compiler	compiled EaHarness_eu.mq5
+  0	2026.12.18 09:02:36.523	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 738 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.18 09:02:36.527	Compiler	compiled EaHarness_h2.mq5
+  
+  0	2026.12.18 09:02:44.153	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 1106 ms elapsed, cpu='X64 Regular'
+  
+  0	2026.12.18 09:02:54.894	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 1065 ms elapsed, cpu='X64 Regular'
+  MO	0	09:02:36.474	EaHarness_us (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+  LF	0	09:02:41.856	EaHarness_us (EURUSD,H1)	done: opens 775, closes 775, balance 342554.49
+  PQ	0	09:02:47.117	EaHarness_eu (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 22:14
+  DO	0	09:02:52.696	EaHarness_eu (EURUSD,H1)	done: opens 775, closes 775, balance 342554.49
+  MD	0	09:02:57.877	EaHarness_h2 (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+  EJ	0	09:03:03.406	EaHarness_h2 (EURUSD,H1)	done: opens 775, closes 775, balance 171192.26
+
+== comparison
+
+== US-DST server clock (InpServerUsDst=true)
+  days: python 730, EA 731, both 730, python only 0, EA only 1
+  same trade, side and exit kind: 730/731 = 99.86%  (bar: 98%)
+  DST-change weeks: 168/168 = 100.00%  (bar: 98%)
+  stop S: median |EA/py - 1| 0.00676% (bar < 0.1%), max 0.0234%
+  entry price: |EA - py| <= 0.01 on 100.00% of 730 trades; max 0.0050
+  lots = floor(1000/S/0.01)x0.01: 73.56% (bar 98%); median lots 31.20
+  exit R: |EA - py| <= 0.01 on 100.00% (bar 98%); sum R EA 207.54 vs py 207.54
+  day mismatches (1):
+    2026-04-28 python d=nan nan S=nan | EA d=1 stop S=39.98 at 09:36
+  exit-R mismatches (0):
+
+== EU-DST server clock (InpServerEuDst=true)
+  days: python 730, EA 731, both 730, python only 0, EA only 1
+  same trade, side and exit kind: 730/731 = 99.86%  (bar: 98%)
+  DST-change weeks: 168/168 = 100.00%  (bar: 98%)
+  stop S: median |EA/py - 1| 0.00676% (bar < 0.1%), max 0.0234%
+  entry price: |EA - py| <= 0.01 on 100.00% of 730 trades; max 0.0050
+  lots = floor(1000/S/0.01)x0.01: 73.56% (bar 98%); median lots 31.20
+  exit R: |EA - py| <= 0.01 on 100.00% (bar 98%); sum R EA 207.54 vs py 207.54
+  day mismatches (1):
+    2026-04-28 python d=nan nan S=nan | EA d=1 stop S=39.98 at 09:36
+  exit-R mismatches (0):
+
+== First-minute hold: OD 09:50, InpMinHoldSec=60, US-DST clock
+  days: python 730, EA 731, both 730, python only 0, EA only 1
+  same trade, side and exit kind: 729/731 = 99.73%  (bar: 98%)
+  DST-change weeks: 168/168 = 100.00%  (bar: 98%)
+  stop S: median |EA/py - 1| 0.00674% (bar < 0.1%), max 0.0234%
+  entry price: |EA - py| <= 0.01 on 100.00% of 729 trades; max 0.0050
+  lots = floor(1000/S/0.01)x0.01: 73.53% (bar 98%); median lots 31.19
+  exit R: |EA - py| <= 0.01 on 100.00% (bar 98%); sum R EA 89.98 vs py 89.98
+  day mismatches (2):
+    2025-08-27 python d=1.0 close S=28.6147 | EA d=-1 stop S=28.62 at 09:54
+    2026-04-28 python d=nan nan S=nan | EA d=1 stop S=39.98 at 09:51
+  exit-R mismatches (0):
+run 50261506111

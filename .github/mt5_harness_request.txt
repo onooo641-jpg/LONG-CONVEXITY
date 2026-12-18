@@ -1,1 +1,1 @@
-run 3 (EA v1.23 early-close file) 2026-12-18T08:57:28Z
+run 4 (repeat of run 3 for identical output) 2026-12-18T09:05:10Z
