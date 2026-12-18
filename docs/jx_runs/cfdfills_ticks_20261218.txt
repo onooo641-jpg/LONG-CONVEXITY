@@ -1,0 +1,86 @@
+CFDFILLS tick replay, Dukascopy US100, 2024-01-02 .. 2026-10-30, trades 2190
+
+OD575 plain, latency 0s: replayed 726/730, exit kind same as bar model 98.9%
+  mean R: bar model +0.285  ticks +0.207  mean dR -0.078  (median -0.013)
+  entry spread pts: median 1.26 p90 1.51 p99 1.57
+  entry vs bar close, adverse pts (incl. spread for buys): median +0.59 p90 +1.92; as R: mean +0.019
+  stop fills beyond stop, pts: n 573 median 0.40 p90 1.49 p99 5.16 max 88.07; mean as % of price 0.0037
+  bar-model kind (rows) vs tick kind (cols):
+    kind_L0  close  stop  target
+    m_kind                      
+    close       94     7       0
+    stop         0   565       0
+    target       0     1      59
+  mean dR by year: 2024 -0.095  2025 -0.082  2026 -0.054
+
+OD575 plain, latency 1s: replayed 726/730, exit kind same as bar model 98.5%
+  mean R: bar model +0.285  ticks +0.205  mean dR -0.080  (median -0.011)
+  entry spread pts: median 1.38 p90 1.51 p99 1.57
+  entry vs bar close, adverse pts (incl. spread for buys): median +0.70 p90 +4.13; as R: mean +0.024
+  stop fills beyond stop, pts: n 572 median 0.40 p90 1.59 p99 6.21 max 84.64; mean as % of price 0.0037
+  bar-model kind (rows) vs tick kind (cols):
+    kind_L1  close  stop  target
+    m_kind                      
+    close       94     7       0
+    stop         0   564       1
+    target       2     1      57
+  mean dR by year: 2024 -0.084  2025 -0.097  2026 -0.054
+
+OD575 H2, latency 0s: replayed 726/730, exit kind same as bar model 98.8%
+  mean R: bar model +0.285  ticks +0.207  mean dR -0.078  (median -0.013)
+  entry spread pts: median 1.26 p90 1.51 p99 1.57
+  entry vs bar close, adverse pts (incl. spread for buys): median +0.59 p90 +1.92; as R: mean +0.019
+  stop fills beyond stop, pts: n 547 median 0.40 p90 1.52 p99 5.27 max 88.07; mean as % of price 0.0038
+  bar-model kind (rows) vs tick kind (cols):
+    kind_L0  close  min1  stop  target
+    m_kind                            
+    close       95     0     6       0
+    min1         0    23     1       0
+    stop         0     1   539       0
+    target       0     0     1      60
+  mean dR by year: 2024 -0.097  2025 -0.083  2026 -0.049
+
+OD575 H2, latency 1s: replayed 726/730, exit kind same as bar model 97.1%
+  mean R: bar model +0.285  ticks +0.204  mean dR -0.081  (median -0.011)
+  entry spread pts: median 1.38 p90 1.51 p99 1.57
+  entry vs bar close, adverse pts (incl. spread for buys): median +0.70 p90 +4.13; as R: mean +0.024
+  stop fills beyond stop, pts: n 547 median 0.41 p90 1.61 p99 6.23 max 84.64; mean as % of price 0.0038
+  bar-model kind (rows) vs tick kind (cols):
+    kind_L1  close  min1  stop  target
+    m_kind                            
+    close       94     0     7       0
+    min1         0    19     5       0
+    stop         0     5   534       1
+    target       2     0     1      58
+  mean dR by year: 2024 -0.084  2025 -0.099  2026 -0.056
+
+OD590 H2, latency 0s: replayed 725/730, exit kind same as bar model 99.0%
+  mean R: bar model +0.124  ticks +0.074  mean dR -0.049  (median -0.014)
+  entry spread pts: median 1.26 p90 1.51 p99 1.56
+  entry vs bar close, adverse pts (incl. spread for buys): median +0.73 p90 +1.94; as R: mean +0.022
+  stop fills beyond stop, pts: n 556 median 0.40 p90 1.65 p99 4.10 max 17.35; mean as % of price 0.0033
+  bar-model kind (rows) vs tick kind (cols):
+    kind_L0  close  min1  stop  target
+    m_kind                            
+    close      115     0     4       0
+    min1         0    14     0       0
+    stop         0     2   551       0
+    target       0     0     1      38
+  mean dR by year: 2024 -0.094  2025 -0.028  2026 -0.019
+
+OD590 H2, latency 1s: replayed 725/730, exit kind same as bar model 97.5%
+  mean R: bar model +0.124  ticks +0.097  mean dR -0.027  (median -0.013)
+  entry spread pts: median 1.28 p90 1.51 p99 1.57
+  entry vs bar close, adverse pts (incl. spread for buys): median +0.67 p90 +3.52; as R: mean +0.021
+  stop fills beyond stop, pts: n 555 median 0.41 p90 1.66 p99 5.25 max 17.08; mean as % of price 0.0033
+  bar-model kind (rows) vs tick kind (cols):
+    kind_L1  close  min1  stop  target
+    m_kind                            
+    close      110     0     9       0
+    min1         0    14     0       0
+    stop         2     5   545       1
+    target       0     0     1      38
+  mean dR by year: 2024 -0.089  2025 -0.018  2026 +0.038
+
+wrote data/public/cfdfills_us100_ticks.csv
+run 50247543835, parts: part_0.csv part_1.csv part_10.csv part_11.csv part_12.csv part_13.csv part_14.csv part_15.csv part_16.csv part_17.csv part_18.csv part_19.csv part_2.csv part_3.csv part_4.csv part_5.csv part_6.csv part_7.csv part_8.csv part_9.csv 
