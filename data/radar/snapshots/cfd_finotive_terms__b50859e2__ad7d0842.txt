@@ -117,7 +117,7 @@ En Finotive Funding, priorizamos ofrecer a nuestros traders
 una experiencia de pagos confiable y eficiente.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,635,214.85'
+$refs.odometer.textContent = '24,637,896.87'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24635214.85)
+odometer.update(24637896.87)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >

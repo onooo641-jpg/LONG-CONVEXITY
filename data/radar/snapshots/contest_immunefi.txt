@@ -74,7 +74,7 @@ Program Type
 Project Type
 Language
 Select to limit results
-Clear Filters View 150 Bounties
+Clear Filters View 149 Bounties
 Arbitration
 Immunefi Standard
 KYC Not Required
@@ -87,8 +87,8 @@ Primacy of Impact
 Safe Harbor
 Triaged by Immunefi
 Vaults
-Clear Filters View 150 Bounties
-Showing all 150 bounty programs
+Clear Filters View 149 Bounties
+Showing all 149 bounty programs
 NAME
 VAULT TVL
 MAX BOUNTY
@@ -118,7 +118,7 @@ Private
 Hedera Triaged by Immunefi
 $21.5k $30k Private
 Private
-24/11/2026 View bounty
+18/12/2026 View bounty
 The Graph Triaged by Immunefi
 $13.4k $50k $1.6M 1 day 8/12/2026 View bounty
 Ethena Triaged by Immunefi

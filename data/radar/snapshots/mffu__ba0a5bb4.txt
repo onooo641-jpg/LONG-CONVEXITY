@@ -102,14 +102,14 @@ OTHER PLANS Other ways to get funded.
 No DLL. No consistency rule. No ceiling.
 Real Recent Payouts
 Pro Payout auto-approved
-558 ms
-$2,632.80
+848 ms
+$1,540.80
 Payout auto-approved
-597 ms
-$2,632.80
+457 ms
+$1,588.80
 Payout auto-approved
-1.5s
-$2,147.99
+331 ms
+$2,088.10
 Sample only. Not all payouts shown. Updates every 4 hours.
 Max payout $100K
 DLL or consistency in funded None

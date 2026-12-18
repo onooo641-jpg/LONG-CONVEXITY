@@ -69,10 +69,6 @@ Aq
 AquaFunded
 4.4
 30% OFF MATCH Copied
-E8
-E8 Markets
-4.8
-30% OFF MATCH Copied
 Ma
 Maven
 4.2
@@ -170,10 +166,10 @@ Aq
 AquaFunded
 4.4
 30% OFF MATCH Copied
-E8
-E8 Markets
-4.8
-30% OFF MATCH Copied
+Ma
+Maven
+4.2
+10% OFF + Free Account at Payout MATCH Copied
 Welcome Bonus 200
 See All Offers
 Firms Challenges Offers Reviews Perps Firms Trending
@@ -205,7 +201,7 @@ Actions
 1
 Th
 The5ers
-101,751 likes
+101,757 likes
 4.7 1,498 reviews
 GB United Kingdom
 10+ years
@@ -215,7 +211,7 @@ $1.33M
 2
 Aq
 AquaFunded
-17,974 likes
+17,976 likes
 4.4 350 reviews
 AE Dubai (UAE)
 3 years
@@ -225,18 +221,17 @@ $400K
 3
 E8
 E8 Markets
-39,998 likes
+40,000 likes
 4.8 514 reviews
 US United States
 5 years
 FX, Indices, Metals, Energy, Crypto FX, Indices, Metals, Energy + 1
 + 2
 $1.1M
-30% OFF MATCH Copied
 4
 Ma
 Maven
-49,396 likes
+49,404 likes
 4.2 813 reviews
 AE Dubai (UAE)
 4 years
@@ -246,7 +241,7 @@ $200K
 5
 FT
 FTMO
-44,781 likes
+44,784 likes
 4.5 222 reviews
 CZ Czechia
 10+ years
@@ -276,7 +271,7 @@ $600K
 8
 Cr
 Crypto Fund Trader
-41,181 likes
+41,189 likes
 4.1 115 reviews
 CH Switzerland
 4 years
@@ -287,7 +282,7 @@ $300K
 9
 Bl
 Blueberry Funded
-26,344 likes
+26,343 likes
 4.1 637 reviews
 VU Vanuatu
 2 years
@@ -339,7 +334,7 @@ $2M
 14
 In
 Instant Funding
-9,269 likes
+9,270 likes
 4.0 375 reviews
 GB United Kingdom
 4 years
@@ -369,7 +364,7 @@ $2.2M
 17
 Au
 Audacity Capital
-7,014 likes
+7,016 likes
 4.1 121 reviews
 GB United Kingdom
 10+ years
@@ -488,7 +483,7 @@ $1M
 29
 Fo
 For Traders
-14,069 likes
+14,070 likes
 4.5 315 reviews
 AE Dubai (UAE)
 3 years
