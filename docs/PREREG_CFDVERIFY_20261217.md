@@ -117,3 +117,9 @@ Mechanical fix (17:45 UTC, before any result): `scripts/fetch_duka1m_20261215.py
 BID/ASK dict, so chunk mode never wrote its file (the first partial run failed on it; the main run would have ended with
 no chunks). Renamed; the main run was cancelled and restarted on the fixed code (finished day files resume from the
 Actions cache).
+
+### Addendum C full result (run 50114019814, `docs/jx_runs/cfdverify_us100_v4_v3b_scale_scale_oos_steady_20261217.txt`, re-run identical)
+Dukascopy US100 2012-01..2026-10, steady $15K book at measured spread + 0.5 pts: 12-15 113,400 (partial) / 16-20 131,676 /
+21-23 174,434 / 24-26 167,414 (NQ same code 16-20 121,141 / 21-23 177,863 / 24-26 161,503). Same direction as NQ 98.4-99.5%.
+**Survives** every kill rule (2024-26 104% of NQ, 2016-20 > 0, 2012-15 > 0). Context: the old fixed-20-point book loses on
+US100 2012-15 (-2,206/yr, as on NQ; already replaced by the scaled stop, which makes +27,213 there).
