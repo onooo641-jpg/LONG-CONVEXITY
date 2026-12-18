@@ -1,0 +1,67 @@
+# PREREG CFDFILLS 2026-12-18: real-tick fills and the EA's clock for the CFD shortlist
+
+Written before any tick file is read. Closes CFD gap items 4 (fills/slippage) and, as far as possible without a firm
+login, 3 and 6 (EA run, time zones). Item 5 (each firm's own price feed) needs a login at the firm and is not covered.
+
+## Part 1: tick replay (item 4)
+
+**Question.** The CFDIMPROVE figures use 1-minute bars: entry at the bar close, stop and target filled exactly at their
+price, cost 0.015% of price per round trip. How much of each account's $/yr survives when the same trades are filled
+the way the MT5 EA fills them, on real ticks?
+
+**Data.** Dukascopy US100 CFD (USATECHIDXUSD), free public: 1-minute BID bars (cached on Actions since CFDVERIFY) to
+build the trades; hourly tick files (ask, bid, millisecond time) for every hour from entry to the 15:55 flat, every
+trading day 2024-01-02 .. 2026-10-30. Run on GitHub runners (Dukascopy rate-limits the sandbox). Only the per-trade
+derived table and text output are committed (`data/public/cfdfills_us100_ticks.csv`, `docs/jx_runs/cfdfills_ticks_20261218.txt`).
+
+**Trades.** OD575 plain (Finotive x2, Hola, FundingPips, FunderPro), OD575 H2 (WSFunded), OD590 H2 (Funded Squad), built
+on US100's own bars with the forward-log code (`scripts/forward_cfd.py`, proven equal to the backtest legs 21/21):
+stop S = 0.125 x median 09:30-15:55 range of the 20 previous sessions, target 8 x S, flat 15:55 close.
+
+**Tick fill rule (the EA's behaviour, `mt5/OpeningDriveScaled.mq5` v1.21).**
+- Entry: market order sent at the entry bar's close (09:36:00 / 09:51:00 NY) plus latency L; fill = first tick at or after
+  that time, at ASK for buys and BID for sells. SL and TP are set from that fill price.
+- Stop (server-side): long triggers on the first tick with BID <= SL, short on ASK >= SL; fill = that tick's price
+  (so gaps through the stop are paid in full).
+- Target (limit): long when BID >= TP, short when ASK <= TP; fill at TP.
+- H2: no SL/TP for the first 60 s; at the first tick 60 s after entry, close at market if beyond SL or TP, else set them.
+- Flat: first tick at or after the 15:55 bar close plus L, at BID for longs and ASK for shorts.
+- L = 0 s and 1 s. Headline L = 1 s.
+
+**Timing of inputs.** Direction and S: known at the entry bar's close (prior 20 sessions + the 09:30..entry bars). Fill,
+stop, target, flat: each uses only ticks at or after its own trigger time. No selection or exclusion by outcome; a day
+whose tick files Dukascopy never answers is dropped from the tick statistics and listed.
+
+**Pricing the accounts (executable book).** The CFDAUDIT harness (`scripts/cfdaudit_20261218.py`, day-by-day legs and
+`firm_sim2`) gets one more variant: on each NQ trade whose date and rule exist in the tick table with the same side,
+add dR x S_NQ to the trade's points, where dR = (tick pts - bar-model pts) / S_US100 at L = 1 s; open loss is
+widened to at least the new loss. Days without a match keep dR = 0. Two versions:
+- **TK (headline):** dR added and the model cost (0.015% round trip) kept. This double counts the spread (the ticks
+  already pay it), so it is deliberately conservative.
+- **TX (context):** dR added, model cost removed (the tick spread is the only cost).
+
+**Reading (same scale as CFDAUDIT), per account, on TK 2024-26 $/yr vs the adopted figure:** >= 60% and 2016-20 not
+negative = robust to real fills; 30-60% = fill-sensitive (start with the smallest account and compare the first 20 live
+fills with this table); < 30% = OUT until a demo shows better fills. Also reported: entry spread, stop slippage
+distribution (median/p90/p99/max), share of trades whose exit kind changes, mean dR by year.
+
+## Part 2: EA in MT5's Strategy Tester on the same prices (items 3 and 6, attempt)
+
+**Question.** Does the compiled EA, inside MetaTrader 5, take the same trades as the Python replay, across US DST
+changes and with a server clock that is not New York time?
+
+**Method.** On a GitHub Windows runner (no broker login): create a custom symbol `US100DK` from the Dukascopy 1m bars
+(BID, spread from the ask) shifted to broker server time = UTC+2, UTC+3 while US daylight saving is on (the common
+"New York close = midnight" server clock). Run the EA in the Strategy Tester (1-minute OHLC model, OD575 plain, fixed
+risk, `InpServerGmtOffsetMin` = 120, `InpServerUsDst` = true) over 2024-01..2026-10, then once more with the bars shifted
+on the EU DST calendar instead (UTC+3 during EU summer time) and `InpServerUsDst` = false, which is the other server
+convention brokers use. Export the EA's trades and compare with the Python replay of the same bars.
+
+**Pass criteria.** Per day: same trade/no-trade, same side, same exit kind on >= 98% of days, and every mismatch
+explained (listed by date). Separately, the days within the two weeks around each US and EU DST change must match at
+>= 98% (this is the time-zone check). If the tester cannot run without a broker login, Part 2 is recorded as
+**not possible headless** and items 3 and 6 stay open until Jx's MT5 demo.
+
+## Not covered
+- Item 5: the firm's own feed (spread, server clock, symbol specs) needs the firm's MT5 login.
+- Real execution at the firm (requotes, partial fills, max-deviation rejects): only a demo or live account shows it.
