@@ -1,0 +1,52 @@
+DISCOUNTED fees (promo prices listed on propfirmmatch 2026-12-18; temporary).
+CFDSIZE: per account, 2024-26 $/yr after split, cash = max hole 2021-26, ROI = $/yr / cash.
+
+== Finotive 1-Phase Pro 100K
+       5K  no list price
+      10K  no list price
+      25K  no list price
+      50K  fee    180  24-26   21,739/yr  cash    900  ROI  24.2x  ( 88% of 100K)  16-20   11,679  13-15   10,435  SIMILAR
+     100K  fee    320  24-26   43,741/yr  cash  1,599  ROI  27.3x  (100% of 100K)  16-20   23,696  13-15   21,303  SIMILAR
+
+== Finotive 1-Phase 100K
+       5K  fee     24  24-26    1,869/yr  cash    199  ROI   9.4x  ( 38% of 100K)  16-20    1,023  13-15    1,034  -
+      10K  fee     38  24-26    3,823/yr  cash    272  ROI  14.0x  ( 57% of 100K)  16-20    2,147  13-15    2,171  -
+      25K  fee     88  24-26    9,627/yr  cash    612  ROI  15.7x  ( 63% of 100K)  16-20    5,453  13-15    5,513  -
+      50K  fee    158  24-26   19,394/yr  cash  1,102  ROI  17.6x  ( 71% of 100K)  16-20   11,074  13-15   11,199  -
+     100K  fee    228  24-26   39,490/yr  cash  1,592  ROI  24.8x  (100% of 100K)  16-20   22,993  13-15   23,260  SIMILAR
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)
+       5K  no list price
+      10K  fee     64  24-26    2,720/yr  cash    456  ROI   6.0x  ( 61% of 100K)  16-20    1,832  13-15    1,671  -
+      25K  fee    150  24-26    6,909/yr  cash  1,057  ROI   6.5x  ( 67% of 100K)  16-20    4,729  13-15    4,314  -
+      50K  fee    247  24-26   14,446/yr  cash  1,731  ROI   8.3x  ( 85% of 100K)  16-20   10,313  13-15    9,410  SIMILAR
+     100K  fee    431  24-26   29,647/yr  cash  3,016  ROI   9.8x  (100% of 100K)  16-20   21,655  13-15   19,763  SIMILAR
+
+== FundingPips 1-Step Flex 100K  (challenge 1:20, funded 1:5, $500 min payout)
+       5K  no list price
+      10K  no list price
+      25K  no list price
+      50K  no list price
+     100K  no list price
+
+== FunderPro Classic 100K
+       5K  no list price
+      10K  no list price
+      25K  no list price
+      50K  no list price
+     100K  no list price
+
+== WSFunded Ultra 2-Phase 100K
+       5K  fee     22  24-26    1,918/yr  cash    214  ROI   9.0x  ( 46% of 100K)  16-20      850  13-15      916  -
+      10K  fee     36  24-26    3,904/yr  cash    334  ROI  11.7x  ( 60% of 100K)  16-20    1,807  13-15    1,935  -
+      25K  fee     85  24-26    9,790/yr  cash    792  ROI  12.4x  ( 63% of 100K)  16-20    4,567  13-15    4,884  -
+      50K  fee    135  24-26   19,865/yr  cash  1,193  ROI  16.6x  ( 85% of 100K)  16-20    9,582  13-15   10,200  SIMILAR
+     100K  fee    238  24-26   39,978/yr  cash  2,045  ROI  19.5x  (100% of 100K)  16-20   19,555  13-15   20,777  SIMILAR
+
+== Funded Squad 1-Step Lite 100K
+       5K  no list price
+      10K  no list price
+      25K  no list price
+      50K  no list price
+     100K  no list price
+

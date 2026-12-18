@@ -18,7 +18,8 @@ import scripts.cfdfirms3_20261217 as F3
 import scripts.cfdimprove_20261217 as CI
 
 SIZES = (5_000, 10_000, 25_000, 50_000, 100_000)
-FEES = json.load(open("docs/jx_runs/cfdsize_fees.json"))
+DISC = os.environ.get("VMODE") == "disc"
+FEES = json.load(open("docs/jx_runs/cfdsize_fees_disc.json" if DISC else "docs/jx_runs/cfdsize_fees.json"))
 _G = {}
 
 
@@ -29,7 +30,9 @@ def one(n):
     base, lev, _, _ = F3.P[n]
     fp = n.startswith("FundingPips")
     lev_f, lev_e = (5, 20) if fp else (CI.LEV[n], CI.LEV[n])
-    lst = {int(k): v for k, v in FEES.get(n, {}).items()}
+    raw = dict(FEES.get(n, {}))
+    l100 = raw.pop("list100", None)
+    lst = {int(k): v for k, v in raw.items()}
     out = [f"== {n}" + ("  (challenge 1:20, funded 1:5, $500 min payout)" if fp else "")]
     rows = []
     recs = CI.days(c, choice, h2, False)
@@ -38,7 +41,7 @@ def one(n):
         if size not in lst or 100_000 not in lst:
             out.append(f"    {size // 1000:>4}K  no list price")
             continue
-        fee = base["fee"] * lst[size] / lst[100_000]
+        fee = base["fee"] * lst[size] / (l100 or lst[100_000])
         rules = dict(base, size=size, fee=fee, evals=[dict(e) for e in base["evals"]], funded=dict(base["funded"]))
         if fp:
             rules["funded"]["min_pay"] = max(rules["funded"].get("min_pay", 0.0), 500.0 / size, .01)
@@ -66,6 +69,8 @@ def main():
     c = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
     c13 = B.mcache(B.bars("NQ", "2012-11-01", "2016-01-01"))
     _G.update(c=c, c13=c13)
+    if DISC:
+        print("DISCOUNTED fees (promo prices listed on propfirmmatch 2026-12-18; temporary).")
     print("CFDSIZE: per account, 2024-26 $/yr after split, cash = max hole 2021-26, ROI = $/yr / cash.\n")
     with mp.get_context("fork").Pool(min(len(A.SET), os.cpu_count() or 4)) as p:
         for o in p.map(one, list(A.SET)):

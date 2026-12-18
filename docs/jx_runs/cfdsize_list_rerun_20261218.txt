@@ -1,0 +1,51 @@
+CFDSIZE: per account, 2024-26 $/yr after split, cash = max hole 2021-26, ROI = $/yr / cash.
+
+== Finotive 1-Phase Pro 100K
+       5K  no list price
+      10K  no list price
+      25K  no list price
+      50K  fee    514  24-26   19,526/yr  cash  4,191  ROI   4.7x  ( 85% of 100K)  16-20    8,850  13-15    6,813  SIMILAR
+     100K  fee    914  24-26   39,806/yr  cash  7,243  ROI   5.5x  (100% of 100K)  16-20   18,665  13-15   14,861  SIMILAR
+
+== Finotive 1-Phase 100K
+       5K  fee     70  24-26    1,504/yr  cash    745  ROI   2.0x  ( 33% of 100K)  16-20      584  13-15      585  -
+      10K  fee    110  24-26    3,249/yr  cash  1,130  ROI   2.9x  ( 47% of 100K)  16-20    1,457  13-15    1,466  -
+      25K  fee    250  24-26    8,324/yr  cash  2,526  ROI   3.3x  ( 54% of 100K)  16-20    3,885  13-15    3,911  -
+      50K  fee    450  24-26   17,049/yr  cash  4,451  ROI   3.8x  ( 63% of 100K)  16-20    8,252  13-15    8,315  -
+     100K  fee    650  24-26   36,102/yr  cash  5,903  ROI   6.1x  (100% of 100K)  16-20   18,917  13-15   19,095  SIMILAR
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)
+       5K  no list price
+      10K  fee     71  24-26    2,636/yr  cash    519  ROI   5.1x  ( 58% of 100K)  16-20    1,718  13-15    1,567  -
+      25K  fee    167  24-26    6,712/yr  cash  1,207  ROI   5.6x  ( 64% of 100K)  16-20    4,460  13-15    4,067  -
+      50K  fee    275  24-26   14,120/yr  cash  1,924  ROI   7.3x  ( 85% of 100K)  16-20    9,869  13-15    9,004  SIMILAR
+     100K  fee    479  24-26   29,080/yr  cash  3,352  ROI   8.7x  (100% of 100K)  16-20   20,882  13-15   19,055  SIMILAR
+
+== FundingPips 1-Step Flex 100K  (challenge 1:20, funded 1:5, $500 min payout)
+       5K  fee     74  24-26    1,236/yr  cash    222  ROI   5.6x  ( 46% of 100K)  16-20      632  13-15      441  -
+      10K  fee    111  24-26    2,809/yr  cash    444  ROI   6.3x  ( 52% of 100K)  16-20    1,547  13-15    1,040  -
+      25K  fee    255  24-26    7,758/yr  cash  1,020  ROI   7.6x  ( 63% of 100K)  16-20    4,300  13-15    2,928  -
+      50K  fee    353  24-26   16,008/yr  cash  1,412  ROI  11.3x  ( 94% of 100K)  16-20    9,156  13-15    6,578  SIMILAR
+     100K  fee    666  24-26   32,141/yr  cash  2,664  ROI  12.1x  (100% of 100K)  16-20   18,454  13-15   13,339  SIMILAR
+
+== FunderPro Classic 100K
+       5K  fee     69  24-26    1,139/yr  cash    828  ROI   1.4x  ( 30% of 100K)  16-20      496  13-15      166  -
+      10K  fee    109  24-26    2,501/yr  cash  1,308  ROI   1.9x  ( 42% of 100K)  16-20    1,202  13-15      608  -
+      25K  fee    219  24-26    6,662/yr  cash  2,628  ROI   2.5x  ( 56% of 100K)  16-20    3,396  13-15    2,030  -
+      50K  fee    319  24-26   14,237/yr  cash  3,828  ROI   3.7x  ( 82% of 100K)  16-20    7,658  13-15    5,195  SIMILAR
+     100K  fee    539  24-26   29,233/yr  cash  6,468  ROI   4.5x  (100% of 100K)  16-20   16,038  13-15   11,333  SIMILAR
+
+== WSFunded Ultra 2-Phase 100K
+       5K  fee     49  24-26    1,701/yr  cash    510  ROI   3.3x  ( 46% of 100K)  16-20      510  13-15      588  -
+      10K  fee     79  24-26    3,555/yr  cash    812  ROI   4.4x  ( 61% of 100K)  16-20    1,260  13-15    1,407  -
+      25K  fee    189  24-26    8,956/yr  cash  1,936  ROI   4.6x  ( 64% of 100K)  16-20    3,257  13-15    3,620  -
+      50K  fee    299  24-26   18,546/yr  cash  3,002  ROI   6.2x  ( 86% of 100K)  16-20    7,509  13-15    8,201  SIMILAR
+     100K  fee    529  24-26   37,646/yr  cash  5,246  ROI   7.2x  (100% of 100K)  16-20   15,888  13-15   17,240  SIMILAR
+
+== Funded Squad 1-Step Lite 100K
+       5K  fee     89  24-26      297/yr  cash  1,732  ROI   0.2x  (  9% of 100K)  16-20      920  13-15     -526  -
+      10K  fee    139  24-26    1,123/yr  cash  2,566  ROI   0.4x  ( 24% of 100K)  16-20    2,193  13-15     -584  -
+      25K  fee    289  24-26    3,604/yr  cash  5,070  ROI   0.7x  ( 38% of 100K)  16-20    6,011  13-15     -758  -
+      50K  fee    469  24-26    8,689/yr  cash  7,632  ROI   1.1x  ( 62% of 100K)  16-20   13,010  13-15     -206  -
+     100K  fee    729  24-26   20,220/yr  cash 10,935  ROI   1.8x  (100% of 100K)  16-20   27,913  13-15    2,066  SIMILAR
+
