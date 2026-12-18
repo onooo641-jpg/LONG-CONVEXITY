@@ -35,3 +35,21 @@ The same scale as CFDFILLS, on the 2024-26 $/yr with commission against the adop
 The account Jx should buy at Hola is the one with the higher tick-fill $/yr after commission.
 
 Command: `uv run python -u -m scripts.holacomm_20261218 | tee docs/jx_runs/holacomm_20261218.txt`
+
+## Result (2026-12-18, not re-run: Hola is demoted, not adopted)
+Tick-fill $/yr for 2024-26 (2016-20 in brackets), against the adopted 29,080:
+
+| Account | 2024-26 $/yr on ticks | 2016-20 | Share of adopted | Reading |
+|---|---|---|---|---|
+| 1-Step Fly, no commission (old basis) | 21,370 | 20,882 | 73% | in |
+| 1-Step Fly, $8/lot, $1/pt lot | 13,499 | 1,359 | 46% | weak |
+| 1-Step Fly, $8/lot, $10/pt lot | 20,872 | 18,155 | 72% | in |
+| 1-Step Fly, $8/lot on both phases (context) | 9,831 | -12,914 | 34% | |
+| 2-Step Lite, $0 commission | 12,313 | 12,581 | 42% | weak (two phases; it loses more to tick fills) |
+
+**Verdict.** Hola is no longer a top pick:
+- If US100 is $1 per point per lot (MT5 symbol spec: contract size 1), both Hola accounts fall to about $12-13K/yr.
+  That is well below Finotive ($26-28K), WSFunded ($29K) and FunderPro ($26K) on ticks.
+- Only if the contract is $10 per point per lot does 1-Step Fly keep about $21K.
+- The 2-Step Lite figure is a quote-fill basis; its tick figure is below Fly's.
+- Output: `docs/jx_runs/holacomm_20261218.txt`.

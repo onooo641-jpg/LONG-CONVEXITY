@@ -23,7 +23,7 @@ reproducible command in [`FIGURES_LEDGER.md`](FIGURES_LEDGER.md).
 | Finotive 1-Phase | CFD | 36,102 | 26,021 | 5,903 | 6.1x | 62 / 174 | 1,300 | 3,040 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 31,583 | ~18,000 ⚠ | **1,998** | **15.8x** | 106 / 232 | 666 | 1,647 | 17% |
 | FunderPro Classic | CFD | 29,233 | 25,556 | 6,468 | 4.5x | 76 / 203 | 1,078 | 2,028 | 0% |
-| Hola Prime 1-Step Fly ⚠ | CFD | 29,080 | 21,370 | 3,352 | 8.7x | **54** / 170 | 958 | 2,826 | 0% |
+| Hola Prime 1-Step Fly ⚠ (demoted) | CFD | 29,080 | 13,499 ($8/lot comm.) | 3,352 | 8.7x | **54** / 170 | 958 | 2,826 | 0% |
 | Funded Squad 1-Step Lite | CFD | 20,220 | 17,595 | 10,935 | 1.8x | 92 / 198 | 2,916 | 9,730 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | n/a | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | n/a | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
@@ -39,10 +39,13 @@ reproducible command in [`FIGURES_LEDGER.md`](FIGURES_LEDGER.md).
 - **"On real ticks"** reprices the same trades using real US100 tick prices, spread and stop slippage. Six of the
   seven CFD firms keep 71-87% of their profit (robust). **FundingPips keeps 58%, which counts as fill-sensitive**: its
   ~18K is an estimate scaled from a run at 1:5 leverage. Start it with one account and compare its first 20 trades.
-- ⚠ **Hola Prime is unverified.** Its official site blocks automated reads (429).
-- **Possible Hola commission:** one third-party site lists $8 per lot round trip on indices. If that is true at a $1 per
-  point contract, the funded edge is gone. Check at checkout: Malaysia in the country list, the EA add-on price, MT5,
-  the index commission, and the US100 contract size.
+- ⚠ **Hola Prime has been demoted.** Its official rulebook (read by Jx) charges $8 per lot round trip on Fly funded
+  accounts:
+  - With that charge, 1-Step Fly makes about **$13.5K/yr on real ticks** if a US100 lot is $1 per point, and about $21K
+    only if a lot is $10 per point.
+  - The 2-Step Lite account (no commission) makes about $12.3K.
+  - Either way it is below Finotive, WSFunded and FunderPro. Malaysia access and the EA add-on are also still
+    unconfirmed.
 - **Also passing:**
   - FundedHero, with Jx's own session strategies: $7.2K/yr on $4.2K cash.
   - TradeDay passes only when you hold 5 accounts.
@@ -83,7 +86,7 @@ Earlier checks already passed:
 1. **Choose the first firm.**
    - Verified options: FundingPips Flex (least cash) or Finotive 1-Phase. Finotive is 65% off until 23 Dec. Before
      buying Finotive, read its Notional Volume Strike and Floating Drawdown Strike rules.
-   - Hola needs the checkout checks listed in section 1.
+   - Hola is demoted (commission), so skip it.
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
    during US summer time).
    Options:

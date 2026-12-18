@@ -1,0 +1,17 @@
+HOLACOMM: $/yr 16-20 / 21-23 / 24-26 after split and FX, cash 24-26; vs adopted Fly 29,080 (2024-26).
+
+  Hola Prime 1-Step Fly 100K C0 no commission         bars    20,882 /   29,933 /   29,080  cash  3,132  vs adopted  100%  avg $/pt 87.1
+  Hola Prime 1-Step Fly 100K C0 no commission         ticks   20,882 /   29,933 /   21,370  cash  3,352  vs adopted   73%  avg $/pt 87.1
+
+  Hola Prime 1-Step Fly 100K V1 $8/lot, $1/pt lot     bars     1,359 /   12,213 /   15,561  cash  5,724  vs adopted   54%  avg $/pt 87.1
+  Hola Prime 1-Step Fly 100K V1 $8/lot, $1/pt lot     ticks    1,359 /   12,213 /   13,499  cash  4,309  vs adopted   46%  avg $/pt 87.1
+
+  Hola Prime 1-Step Fly 100K V10 $8/lot, $10/pt lot   bars    18,155 /   25,448 /   25,765  cash  3,630  vs adopted   89%  avg $/pt 87.1
+  Hola Prime 1-Step Fly 100K V10 $8/lot, $10/pt lot   ticks   18,155 /   25,448 /   20,872  cash  3,352  vs adopted   72%  avg $/pt 87.1
+
+  Hola Prime 1-Step Fly 100K VB V1 both phases        bars   -12,914 /    6,075 /   12,837  cash  7,160  vs adopted   44%  avg $/pt 87.1
+  Hola Prime 1-Step Fly 100K VB V1 both phases        ticks  -12,914 /    6,075 /    9,831  cash  6,224  vs adopted   34%  avg $/pt 87.1
+
+  Hola Prime 2-Step Lite 100 Lite, $0 commission      bars    12,581 /   34,667 /   22,655  cash  4,788  vs adopted   78%  avg $/pt 87.1
+  Hola Prime 2-Step Lite 100 Lite, $0 commission      ticks   12,581 /   34,667 /   12,313  cash  5,488  vs adopted   42%  avg $/pt 87.1
+
