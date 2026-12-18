@@ -120,3 +120,19 @@ Python px within 0.01, lots = floor(1000 / S / 0.01) x 0.01 on >= 98% of days, a
   Funded Squad), US-DST bars, vs the Python OD590 H2 leg (a hold-end exit counts as kind "close", since the EA closes it
   itself). Same criteria. The simulated catastrophe stop (5 x S) during the hold is not in the Python leg; any day it
   fires is listed as a mismatch.
+
+## Part 2b result (run 50254122429) and Addendum E (written after the result, before the fix is run)
+Result, US-DST / EU-DST / hold runs: same trade, side and exit kind 99.32% / 99.32% / 98.77% (bar 98%); DST-change weeks
+100% / 100% / 99.40%; S median |EA/py - 1| 0.0068%; entry price within 0.01 on 100%; exit R within 0.01 on 99.45% /
+99.45% / 99.18%. Lots: 73.6% on the exact formula with the journal's S, which is printed to 2 decimals; with that rounding
+(any S within +-0.005 of the printed value) 775/775 = 100% (checked on `data/public/cfdfills_harness_journal_us.csv`).
+**All Part 2b criteria pass.** Mismatches: 4-5 days per run are US half-day / holiday sessions (2024-11-29, 2024-12-24,
+2025-11-28, 2025-12-24, 2026-06-19, 2026-07-03): the market stops near 13:00-13:15 New York, the Python leg closes at the
+last bar, but the EA's 15:56 flat never comes that day, so it **held the position into the next session (over the
+weekend after Fridays)**. 2026-04-28 (EA-only trade), 2024-04-09 and 2025-08-27 (hold run) are missing-bar days in the
+data (EA used the next bar; live the timer runs every second).
+**Addendum E (mechanical fix, EA v1.23):** input `InpEarlyCloseFile` (MQL5/Files csv, "YYYY.MM.DD HH:MM" New York): on a
+listed date the EA flattens at that minute instead of 15:56 and takes no entry at or after it. Live file
+`mt5/early_close_2026_27.csv` (US holiday sessions and half days, flatten 12:55). Re-check: the harness re-runs with a
+file built from the data (each day whose last RTH bar is before 15:50, flatten at that bar + 1 minute, which equals the
+Python leg's last-bar close); pass = the same Part 2b criteria with the half-day mismatches gone.
