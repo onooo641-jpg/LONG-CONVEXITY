@@ -1,0 +1,2 @@
+rows forward 21 backtest 21 matched 21 pts equal 21 exit kind equal 21
+median range 5m vs 1m: mean +1.20%, max abs 4.32% over 88 days

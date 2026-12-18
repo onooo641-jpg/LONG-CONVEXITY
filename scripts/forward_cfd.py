@@ -2,7 +2,8 @@
 
 Each weekday after the close: fetch NQ 1-minute bars (Yahoo NQ=F, last 7 days) and 5-minute bars (last 60 days, for the
 20-day median 09:30-16:00 range), build each finished session's trade with the same code as the backtest
-(`cfdbest.family_setups` for the entry, `cfdimprove.leg` for the exit), and append one row per rule to
+(standalone copies of `cfdbest.family_setups` (OD entry) and `cfdimprove.leg` (exit, H2 hold); the check script
+`scripts/forward_cfd_check.py` confirms they reproduce the backtest trades), and append one row per rule to
 data/forward/cfd_log.csv. Paper only: nothing is sent anywhere. A date already logged is skipped.
 
 Rules logged (CFDIMPROVE settings, stop = 0.125 x median range of the 20 previous sessions, target 8 x stop):
@@ -23,8 +24,6 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import scripts.cfdbest_20261217 as B  # noqa: E402
-import scripts.cfdimprove_20261217 as CI  # noqa: E402
 from ict import data as D  # noqa: E402
 
 NY = "America/New_York"
@@ -60,10 +59,57 @@ def prior_median(rng: pd.Series) -> dict:
     return {pd.Timestamp(k): v for k, v in med.items()}
 
 
+def od_setups(b):
+    """Copy of the OD part of cfdbest.family_setups: {("OD", T): [setups]}, arrs."""
+    o, h, l, c = (b[x].to_numpy(float) for x in ("open", "high", "low", "close"))
+    mins = b.minutes_from_midnight.to_numpy()
+    ts = b.ts.dt.tz_convert(None).to_numpy()
+    td = pd.to_datetime(b.trading_date).to_numpy()
+    cut = np.flatnonzero(td[1:] != td[:-1]) + 1
+    out = {}
+    for a, z in zip(np.r_[0, cut], np.r_[cut, len(b)]):
+        m = mins[a:z]
+        in_rth = np.flatnonzero((m >= 570) & (m <= 955))
+        if not len(in_rth) or m[in_rth[0]] != 570:
+            continue
+        first, last = a + in_rth[0], a + in_rth[-1]
+        for T in {r[1] for r in RULES}:
+            cand = np.flatnonzero((m >= T) & (m < 1080))
+            if not len(cand):
+                continue
+            e = a + cand[0]
+            d = int(np.sign(c[e] - o[first]))
+            if e < last and d != 0:
+                out.setdefault(("OD", T), []).append(dict(e=e, last=last, px=c[e], drive=d, ent=ts[e], day=td[first]))
+    return out, (h, l, c, ts)
+
+
+def leg(arrs, e0, last, px, d, S, k, h2):
+    """Copy of cfdimprove.leg with EMERG = inf (H2: no exit inside the first minute; at its close exit if beyond)."""
+    h, l, c, ts = arrs
+    stop, tgt = px - d * S, px + d * k * S
+    worst = best = 0.0
+    j = e0 + 1
+    if j > last:
+        return dict(x=e0, pts=0.0, kind="none")
+    if h2:
+        r = (c[j] - px) * d
+        if r <= -S or r >= k * S or j == last:
+            return dict(x=j, pts=r, kind="min1")
+        j += 1
+    while j <= last:
+        if (l[j] <= stop) if d > 0 else (h[j] >= stop):
+            return dict(x=j, pts=-S, kind="stop")
+        if (h[j] >= tgt) if d > 0 else (l[j] <= tgt):
+            return dict(x=j, pts=k * S, kind="target")
+        j += 1
+    return dict(x=last, pts=(c[last] - px) * d, kind="close")
+
+
 def trades(b1: pd.DataFrame, M: dict, days: set) -> list[dict]:
-    """Same entry and exit code as the backtest; b1 = 1-minute bars with time columns."""
+    """b1 = 1-minute bars with time columns."""
     b1 = b1.reset_index(drop=True)
-    st, arrs, _ = B.family_setups(b1)
+    st, arrs = od_setups(b1)
     rows = []
     for fam, T, h2 in RULES:
         for s in st.get((fam, T), []):
@@ -74,8 +120,7 @@ def trades(b1: pd.DataFrame, M: dict, days: set) -> list[dict]:
             if not np.isfinite(m) or m <= 0:
                 continue
             S = F * m
-            CI.EMERG = float("inf")
-            g = CI.leg(arrs, s["e"], s["last"], s["px"], s["drive"], S, K, h2)
+            g = leg(arrs, s["e"], s["last"], s["px"], s["drive"], S, K, h2)
             ex = pd.Timestamp(arrs[3][g["x"]]).tz_localize("UTC").tz_convert(NY)
             d = s["drive"]
             rows.append(dict(date=str(day.date()), rule=f"{fam}{T}", hold="H2" if h2 else "plain",
