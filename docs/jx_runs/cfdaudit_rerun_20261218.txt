@@ -1,0 +1,86 @@
+CFDAUDIT: per account $/yr 16-20 / 21-23 / 24-26 after split and FX; each variant adds to the one above.
+
+== Finotive 1-Phase Pro 100K  OD575 f0.125 k8  lev 10  eval risk 1.00%
+    A0 control               18,665 /   35,667 /   39,806  13-15   14,861  cash  3,656  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+        S1 own $100K at 1% (no firm) $/yr:   15,935 /   51,639 /   52,386   worst drawdown 47,792
+        S2 2024-26: accounts bought 6.7/yr, payouts 11.0/yr, average payout 4,244, fees 6,146/yr; (payouts/split) / own-money profit = 1.11
+    A1 stop gaps             18,665 /   35,667 /   39,806  13-15   14,852  cash  3,656  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+    A2 +stop slip .01%       12,582 /   27,645 /   24,099  13-15   12,269  cash  8,226  vs A0   61%  24-26 exits: stop 568 close 97 target 62
+    A3 +target through       12,582 /   27,645 /   24,099  13-15   12,269  cash  8,226  vs A0   61%  24-26 exits: stop 568 close 97 target 62
+    A4 +entry slip .005%     10,536 /   27,999 /   21,476  13-15    7,623  cash  8,226  vs A0   54%  24-26 exits: stop 570 close 97 target 60
+    A5 +bad-tick rule         9,634 /   27,999 /   21,476  13-15    7,623  cash  8,226  vs A0   54%  24-26 exits: stop 570 close 97 target 60
+        S1 own $100K at 1% (no firm) $/yr:   -6,717 /   37,185 /   30,608   worst drawdown 87,738
+        S2 2024-26: accounts bought 8.1/yr, payouts 7.1/yr, average payout 4,131, fees 7,440/yr; (payouts/split) / own-money profit = 1.19
+
+== Finotive 1-Phase 100K  OD575 f0.125 k8  lev 10  eval risk 1.00%
+    A0 control               18,917 /   36,580 /   36,102  13-15   19,095  cash  3,250  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+        S1 own $100K at 1% (no firm) $/yr:   15,935 /   51,639 /   52,386   worst drawdown 47,792
+        S2 2024-26: accounts bought 8.1/yr, payouts 8.5/yr, average payout 4,938, fees 5,291/yr; (payouts/split) / own-money profit = 1.00
+    A1 stop gaps             18,917 /   36,580 /   36,102  13-15   19,086  cash  3,250  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+    A2 +stop slip .01%       13,167 /   32,573 /   27,302  13-15   14,284  cash  5,850  vs A0   76%  24-26 exits: stop 568 close 97 target 62
+    A3 +target through       13,039 /   32,573 /   27,302  13-15   14,284  cash  5,850  vs A0   76%  24-26 exits: stop 568 close 97 target 62
+    A4 +entry slip .005%     10,026 /   31,633 /   23,488  13-15    8,903  cash  5,850  vs A0   65%  24-26 exits: stop 570 close 97 target 60
+    A5 +bad-tick rule         9,228 /   31,633 /   23,488  13-15    8,903  cash  5,850  vs A0   65%  24-26 exits: stop 570 close 97 target 60
+        S1 own $100K at 1% (no firm) $/yr:   -6,717 /   37,185 /   30,608   worst drawdown 87,738
+        S2 2024-26: accounts bought 8.5/yr, payouts 7.4/yr, average payout 3,951, fees 5,521/yr; (payouts/split) / own-money profit = 1.20
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  OD575 f0.125 k8  lev 20  eval risk 1.00%
+    A0 control               20,882 /   29,933 /   29,080  13-15   19,055  cash  3,132  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+        S1 own $100K at 1% (no firm) $/yr:   17,916 /   51,619 /   52,627   worst drawdown 47,792
+        S2 2024-26: accounts bought 12.0/yr, payouts 11.7/yr, average payout 3,021, fees 5,762/yr; (payouts/split) / own-money profit = 0.96
+    A1 stop gaps             20,882 /   29,933 /   29,080  13-15   19,055  cash  3,132  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+    A2 +stop slip .01%       13,881 /   28,210 /   24,550  13-15   12,818  cash  4,788  vs A0   84%  24-26 exits: stop 568 close 97 target 62
+    A3 +target through       13,881 /   28,210 /   24,550  13-15   12,818  cash  4,788  vs A0   84%  24-26 exits: stop 568 close 97 target 62
+    A4 +entry slip .005%     13,025 /   26,244 /   22,979  13-15   11,601  cash  3,830  vs A0   79%  24-26 exits: stop 570 close 97 target 60
+    A5 +bad-tick rule        11,844 /   26,244 /   22,979  13-15   11,601  cash  3,830  vs A0   79%  24-26 exits: stop 570 close 97 target 60
+        S1 own $100K at 1% (no firm) $/yr:   -7,080 /   37,163 /   30,833   worst drawdown 92,509
+        S2 2024-26: accounts bought 13.1/yr, payouts 9.2/yr, average payout 3,217, fees 6,270/yr; (payouts/split) / own-money profit = 1.37
+
+== FundingPips 1-Step Flex 100K  OD575 f0.125 k8  lev 5  eval risk 1.50%
+    A0 control               10,539 /   31,915 /   22,896  13-15   11,291  cash  1,332  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+        S1 own $100K at 1% (no firm) $/yr:    8,415 /   41,877 /   30,801   worst drawdown 37,286
+        S2 2024-26: accounts bought 1.8/yr, payouts 5.3/yr, average payout 4,600, fees 1,179/yr; (payouts/split) / own-money profit = 0.99
+    A1 stop gaps             10,539 /   31,915 /   22,896  13-15   11,291  cash  1,332  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+    A2 +stop slip .01%        7,631 /   25,254 /   16,973  13-15    8,045  cash  1,998  vs A0   74%  24-26 exits: stop 568 close 97 target 62
+    A3 +target through        7,631 /   25,254 /   16,973  13-15    8,045  cash  1,998  vs A0   74%  24-26 exits: stop 568 close 97 target 62
+    A4 +entry slip .005%      6,827 /   23,508 /   13,082  13-15    5,710  cash  1,998  vs A0   57%  24-26 exits: stop 570 close 97 target 60
+    A5 +bad-tick rule         7,849 /   23,508 /   13,082  13-15    5,710  cash  1,998  vs A0   57%  24-26 exits: stop 570 close 97 target 60
+        S1 own $100K at 1% (no firm) $/yr:   -5,795 /   30,032 /   16,121   worst drawdown 65,326
+        S2 2024-26: accounts bought 2.8/yr, payouts 4.2/yr, average payout 3,571, fees 1,886/yr; (payouts/split) / own-money profit = 1.18
+
+== FunderPro Classic 100K  OD575 f0.125 k8  lev 10  eval risk 1.50%
+    A0 control               16,038 /   35,006 /   29,233  13-15   11,333  cash  4,583  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+        S1 own $100K at 1% (no firm) $/yr:   15,935 /   51,639 /   52,386   worst drawdown 47,792
+        S2 2024-26: accounts bought 10.3/yr, payouts 9.9/yr, average payout 3,553, fees 5,532/yr; (payouts/split) / own-money profit = 0.84
+    A1 stop gaps             16,038 /   35,006 /   29,233  13-15   11,333  cash  4,583  vs A0  100%  24-26 exits: stop 568 close 97 target 62
+    A2 +stop slip .01%       10,509 /   32,495 /   27,703  13-15    6,899  cash  5,704  vs A0   95%  24-26 exits: stop 568 close 97 target 62
+    A3 +target through       10,509 /   32,495 /   27,703  13-15    6,899  cash  5,704  vs A0   95%  24-26 exits: stop 568 close 97 target 62
+    A4 +entry slip .005%      8,503 /   27,333 /   23,192  13-15    6,861  cash  6,263  vs A0   79%  24-26 exits: stop 570 close 97 target 60
+    A5 +bad-tick rule         8,397 /   27,333 /   23,192  13-15    6,861  cash  6,263  vs A0   79%  24-26 exits: stop 570 close 97 target 60
+        S1 own $100K at 1% (no firm) $/yr:   -6,717 /   37,185 /   30,608   worst drawdown 87,738
+        S2 2024-26: accounts bought 11.0/yr, payouts 8.5/yr, average payout 3,468, fees 5,914/yr; (payouts/split) / own-money profit = 1.20
+
+== WSFunded Ultra 2-Phase 100K  OD575 f0.125 k8  lev 20  eval risk 1.50%  H2 hold
+    A0 control               15,888 /   37,056 /   37,646  13-15   17,240  cash  3,174  vs A0  100%  24-26 exits: stop 544 close 97 target 64 min1 22
+        S1 own $100K at 1% (no firm) $/yr:   14,415 /   55,735 /   56,039   worst drawdown 48,925
+        S2 2024-26: accounts bought 8.1/yr, payouts 9.2/yr, average payout 4,621, fees 4,306/yr; (payouts/split) / own-money profit = 0.95
+    A1 stop gaps             15,888 /   37,056 /   37,646  13-15   17,240  cash  3,174  vs A0  100%  24-26 exits: stop 544 close 97 target 64 min1 22
+    A2 +stop slip .01%        9,693 /   32,923 /   31,119  13-15    7,573  cash  6,348  vs A0   83%  24-26 exits: stop 544 close 97 target 64 min1 22
+    A3 +target through       10,909 /   32,923 /   31,119  13-15    7,573  cash  6,348  vs A0   83%  24-26 exits: stop 544 close 97 target 64 min1 22
+    A4 +entry slip .005%     14,654 /   31,544 /   24,361  13-15    5,642  cash  7,406  vs A0   65%  24-26 exits: stop 545 close 97 target 61 min1 24
+    A5 +bad-tick rule        11,649 /   31,544 /   24,361  13-15    5,642  cash  7,406  vs A0   65%  24-26 exits: stop 545 close 97 target 61 min1 24
+        S1 own $100K at 1% (no firm) $/yr:   -7,414 /   41,084 /   30,815   worst drawdown 86,482
+        S2 2024-26: accounts bought 11.7/yr, payouts 6.4/yr, average payout 4,852, fees 6,178/yr; (payouts/split) / own-money profit = 1.25
+
+== Funded Squad 1-Step Lite 100K  OD590 f0.125 k8  lev 10  eval risk 1.00%  H2 hold
+    A0 control               27,913 /   28,458 /   20,220  13-15    2,066  cash  8,019  vs A0  100%  24-26 exits: stop 564 close 112 target 39 min1 14
+        S1 own $100K at 1% (no firm) $/yr:   20,899 /   45,232 /   11,580   worst drawdown 70,945
+        S2 2024-26: accounts bought 13.8/yr, payouts 3.2/yr, average payout 9,603, fees 10,062/yr; (payouts/split) / own-money profit = 2.94
+    A1 stop gaps             27,912 /   28,458 /   20,220  13-15    2,066  cash  8,019  vs A0  100%  24-26 exits: stop 564 close 112 target 39 min1 14
+    A2 +stop slip .01%       23,401 /   29,797 /   11,827  13-15    6,888  cash  9,477  vs A0   58%  24-26 exits: stop 564 close 112 target 39 min1 14
+    A3 +target through       23,401 /   28,986 /   11,827  13-15    6,888  cash  9,477  vs A0   58%  24-26 exits: stop 564 close 112 target 39 min1 14
+    A4 +entry slip .005%     22,855 /   24,087 /   10,567  13-15    2,780  cash  9,477  vs A0   52%  24-26 exits: stop 564 close 111 target 39 min1 15
+    A5 +bad-tick rule        20,412 /   24,087 /    7,827  13-15    2,780  cash 16,038  vs A0   39%  24-26 exits: stop 564 close 111 target 38 min1 15 spike 1
+        S1 own $100K at 1% (no firm) $/yr:   -5,041 /   27,589 /   -8,254   worst drawdown 93,215
+        S2 2024-26: accounts bought 14.9/yr, payouts 1.4/yr, average payout 13,267, fees 10,836/yr; (payouts/split) / own-money profit = 20869.57
+

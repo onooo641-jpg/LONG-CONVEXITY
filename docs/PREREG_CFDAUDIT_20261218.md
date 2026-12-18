@@ -47,3 +47,32 @@ Per program, 2024-26 $/yr under A5 vs A0:
 No program is promoted by this test; it can only lower or remove.
 
 Costs, windows and firm rules are those of CFDIMPROVE. Failures recorded once; the figure set adopted afterwards is re-run once.
+
+## Result (`docs/jx_runs/cfdaudit_20261218.txt`, re-run identical)
+- **A0 reproduces all 7 CFDIMPROVE figures exactly**, so there is no hidden difference between the audited engine and the
+  quoted figures.
+- **A1 stop gaps:** almost no effect (NQ 1-minute bars rarely open beyond a stop; 13-15 changes by < $10).
+- **Bad ticks (A5):** 1 target hit in 2024-26 across all 7 programs has a spiky bar (Funded Squad). The profit does not
+  come from bad prints.
+- **Biggest sensitivity: stop slippage.** About 78% of trades end at the stop, so 2 points of slippage on each stop costs
+  ~0.07 R a trade. Together with 1 point of entry slippage, 2024-26 $/yr falls to 39-79% of the quoted figure:
+
+| Program | Quoted (A0) 2024-26 | Everything pessimistic (A5) | A5 / A0 | A5 13-15 | Reading |
+|---|---|---|---|---|---|
+| Finotive 1-Phase Pro | 39,806 | 21,476 | 54% | 7,623 | fill-sensitive |
+| Finotive 1-Phase | 36,102 | 23,488 | 65% | 8,903 | robust |
+| Hola Prime 1-Step Fly | 29,080 | 22,979 | 79% | 11,601 | robust |
+| FundingPips 1-Step Flex | 22,896 | 13,082 | 57% | 5,710 | fill-sensitive |
+| FunderPro Classic | 29,233 | 23,192 | 79% | 6,861 | robust |
+| WSFunded Ultra | 37,646 | 24,361 | 65% | 5,642 | robust |
+| Funded Squad 1-Step Lite | 20,220 | 7,827 | 39% | 2,780 | fill-sensitive (cash 16,038) |
+| **Sum, one account each** | **214,983** | **136,405** | **63%** | | |
+
+- **S1 where the money comes from:** the same trades on your own $100K at 1% risk make about $52K/yr in 2024-26
+  (quoted fills) or ~$31K (pessimistic), but $16K / -$7K in 2016-20 and the worst drawdown is $48-88K. S2: the firm pays
+  out about 1.0-1.2x what the strategy earns on an own account (payouts / split vs own-money profit); Funded Squad's ratio
+  is meaningless because own-money profit is negative under A5. So the high ROI is not a simulator artefact: it is a
+  strategy that earns ~30-50% a year on $100K in the recent regime, where the firm carries the $48-88K drawdowns and you
+  only pay ~$4-11K/yr in fees.
+- **Verdict:** no bug found; no program OUT. Quote the A5 figures as the cautious case. Before buying more than one
+  account at a fill-sensitive firm, the demo must show average stop slippage below ~1 point.
