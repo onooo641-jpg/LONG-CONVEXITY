@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.22: OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.23: early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -132,3 +132,9 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
 4. Proof of ownership: keep `mt5/OpeningDriveScaled.mq5` and the repo history; FundingPips and Goat may ask for source code.
 5. Only then buy, smallest first (one FundingPips 1 Step Flex 100K), and add accounts only after the first payout.
+
+## Early-close file (v1.23, required)
+Copy `mt5/early_close_2026_27.csv` into the terminal's `MQL5/Files` and set `InpEarlyCloseFile` = `early_close_2026_27.csv`
+on every chart. On those dates (US holiday sessions and half days) the bot closes at 12:55 New York instead of 15:56,
+because the market stops around 13:00-13:15 and the 15:56 close would never fill (the trade would be held into the next
+session). Check the dates against the holiday emails the firm sends. Verified in the MT5 harness (CFDHARNESS).

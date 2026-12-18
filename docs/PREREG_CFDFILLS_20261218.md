@@ -137,3 +137,12 @@ listed date the EA flattens at that minute instead of 15:56 and takes no entry a
 file built from the data (each day whose last RTH bar is before 15:50, flatten at that bar + 1 minute, which equals the
 Python leg's last-bar close); pass = the same Part 2b criteria with the half-day mismatches gone.
 - Addendum E harness detail (before the re-run): when bars have a gap, the harness also fires one timer call 60 s after the last bar (quote = its close), as the live 1-second timer would; nothing else changes.
+
+## Addendum E result (run 3 = 50261506111, repeat run 4 = 50262717064: IDENTICAL)
+EA v1.23 with the early-close file: same trade, side and exit kind 99.86% (US-DST), 99.86% (EU-DST), 99.73% (hold);
+DST weeks 100% / 100% / 100%; exit R within 0.01 on 100%; total R EA 207.54 = Python 207.54 (hold 89.98 = 89.98);
+lots 100% once the journal's 2-decimal S is allowed for. Remaining mismatches: 2026-04-28 (EA trades, Python reference
+has no setup that day; cause not checked) and 2025-08-27 in the hold run (EA short vs Python long; cause not checked,
+likely a missing 09:50 bar). **PASS: items 3 (EA logic on a broker-style server clock) and 6 (EU-DST) are closed for the
+EA's logic.** Not covered: real fills, broker rejections and contract size (first live week).
+Outputs: `docs/jx_runs/cfdfills_harness_run3_20261218.txt`, `docs/jx_runs/cfdfills_harness_rerun_20261218.txt`.
