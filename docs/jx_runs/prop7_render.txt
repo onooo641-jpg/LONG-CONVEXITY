@@ -1,3 +1,13 @@
-cfd74 https://fundedsquad.com/1-step: 200, text 77659
-cfd74 https://funderpro.com/: 200, text 70083
-wrote prop7_render_cfd74.json.gz: 2 pages
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=server+time: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=trading+hours: 200, text 6332
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=NDX100: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=commission: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=spread: 200, text 5199
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=contract+size: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=symbols: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=instruments: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=free+trial: 200, text 125
+cfd75 https://help.fundingpips.com/hc/en-us/search?query=swap: 200, text 125
+cfd75 https://fundingpips.com/free-trial: 429, text 133
+cfd75 https://www.fundingpips.com/free-trial: 429, text 133
+wrote prop7_render_cfd75.json.gz: 12 pages
