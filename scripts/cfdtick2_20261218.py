@@ -236,6 +236,50 @@ def _tick_on(base, arrs, e0, last, px, d, S, k, h1):
         g["mae"] = max(g["mae"], -g["pts"])
     return g
 
+FINAL = {"Finotive 1-Phase 100K": "C1.25", "FunderPro Classic 100K": "C1.5"}   # CFDTICK2 step-2 adoptions; others A1
+
+
+def final_one(n):
+    """Dashboard row at the adopted v1.24 settings: real fills + first-payout stats (same as CFDREAL)."""
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdimprove_20261217 as CI
+    g = _G["best"].get(n, (.01, A.SET[n][1], "none"))
+    ticks_ok = n != BO.FSQ
+    _G["H"] = None
+    A.DR.clear()
+    if ticks_ok:
+        A.DR.update(_G["dr"][FINAL.get(n, "A1")])
+    tf, te, rules = BO.frames(n, *g, 1.0 if ticks_ok else 2.0)
+    win = {w: CI.firm_sim2(tf, rules, lo, hi, te=te)[0] for w, (lo, hi) in CI.WINS.items()}
+    dip = CI.firm_sim2(tf, rules, "2021-01-01", CI.WINS["24-26"][1], te=te)[1]
+    fp = BO.first_pay(tf, te, rules)
+    lab = n.replace(" 100K", "").replace(" (+EA add-on assumed 20%)", "") + f" [{FINAL.get(n, 'A1')}]"
+    return (f"  {lab:46s} {win['24-26']:>8,.0f} {win['16-20']:>8,.0f} {dip:>7,.0f} {win['24-26'] / dip:>6.1f}x"
+            f" {fp[0]:>5.0f} {fp[1]:>5.0f} {fp[2]:>7,.0f} {fp[3]:>7,.0f} {fp[4]:>6.0%}")
+
+
+def final():
+    import ast
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdimprove_20261217 as CI
+    BO.setup()
+    t = pd.read_csv(OUT_CSV)
+    t["T"] = t.rule.str[2:].astype(int)
+    _G["dr"] = {v: {(r.date, int(r.T), int(r.h2)): (int(r.d), float((getattr(r, f"pts_{v.replace('.', '_')}") - r.m_pts) / r.S))
+                    for r in t.rename(columns=lambda c: c.replace(".", "_")).itertuples()} for v in VAR}
+    CI.leg = lambda *a: _tick_on(leg_cs, *a)
+    _G["best"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                  for ln in open("docs/jx_runs/cfdboost_20261218.txt") if ln.strip().startswith("BEST|")}
+    print("CFDFINAL: every CFD account at its adopted v1.24 settings on real fills (Funded Squad: cost x2, no ticks).")
+    print("First payout: starts every 2nd trading day 2024-01..2026-04 (as CFDREAL).\n")
+    print(f"  {'account [stop]':46s} {'24-26':>8s} {'16-20':>8s} {'cash':>7s} {'ratio':>7s} {'d50':>5s} {'d90':>5s}"
+          f" {'fees':>7s} {'1stpay':>7s} {'unpaid':>6s}")
+    with mp.get_context("fork").Pool(len(A.SET)) as p:
+        for o in p.map(final_one, list(A.SET)):
+            print(o)
+
 
 if __name__ == "__main__":
     a = sys.argv[1:]
@@ -247,3 +291,5 @@ if __name__ == "__main__":
         summary(a[1], a[2:])
     elif a[0] == "--price":
         price()
+    elif a[0] == "--final":
+        final()

@@ -25,20 +25,20 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 
 | Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| **WSFunded Ultra** (1 account max) ⬆ | CFD | **39,735** | 24,248 | 8,464 | 4.7x | 62 / 157 | 2,116 | 2,732 | 0% |
-| **Finotive 1-Phase Pro** ⬆ | CFD | **34,321** | 25,211 | 13,710 | 2.5x | 50 / 168 | 1,828 | 3,702 | 0% |
-| Hola Prime 1-Step Fly ⬆ ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 37 / 153 | 2,873 | 7,946 | 0% |
-| **Finotive 1-Phase** ⬆ | CFD | **36,040** | 14,085* | 5,903 | **6.1x** | 58 / 175 | 1,300 | 2,944 | 9% |
-| FunderPro Classic ⬆ | CFD | 31,282 | 11,722* | 6,468 | 4.8x | 102 / 224 | 1,617 | 2,770 | 0% |
-| **FundingPips 1-Step Flex** ⬆ | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 69 / 182 | 1,332 | 1,977 | 3% |
+| **WSFunded Ultra** (1 account max) ⬆ | CFD | **39,735** | 24,248 | 8,464 | 4.7x | 54 / 141 | 1,587 | 2,466 | 10% |
+| **Finotive 1-Phase** ⬆ | CFD | **36,040** | 18,917 | 5,903 | 6.1x | 63 / 179 | 1,300 | 2,285 | 0% |
+| **Finotive 1-Phase Pro** ⬆ | CFD | **34,321** | 25,211 | 13,710 | 2.5x | 55 / 168 | 1,828 | 3,936 | 0% |
+| FunderPro Classic ⬆ | CFD | 31,282 | 16,038 | 6,468 | 4.8x | 72 / 184 | 1,617 | 3,085 | 4% |
+| Hola Prime 1-Step Fly ⬆ ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 36 / 125 | 2,394 | 6,611 | 0% |
+| **FundingPips 1-Step Flex** ⬆ | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 65 / 212 | 1,332 | 3,066 | 0% |
 | Funded Squad 1-Step Lite ⬆ | CFD | 21,829 | 20,567 | 7,290 | 3.0x | 88 / 200 | 2,187 | 6,596 | 6% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
 | Topstep 50K (baseline) | Futures | 2,197 | | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
 
-⬆ = settings improved today. * = close-based stop, 2016-20 on NQ bars at double cost (stricter than the other rows).
-Days to payout, fees and payout size are from before today's stop change (v1.24); they move little.
+⬆ = settings improved today. CFD rows are sorted by $/yr and are all at the bot v1.24 settings (every column
+re-run 18 Dec, re-run identical). Best for least cash: FundingPips. Most profit: WSFunded (one account only), then Finotive 1-Phase.
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -115,7 +115,7 @@ short.
 |---|---|---|
 | **Bot logic** | Does the MT5 bot take the same trades as the backtest? | ✅ **PASS.** 99.7-99.9% same days, same total R; re-run identical. It found and fixed a real bug: on US half-days the bot used to hold the position overnight. Fixed in v1.23, which needs `early_close_2026_27.csv` in `MQL5\Files`. |
 | **Spread** | Are real US100 spreads close to what the model charges (~1.9 points)? | ✅ **Close enough** (third-party source): FundingPips 2.4, Hola 2.3, Finotive 2.0 points. Slightly above the model, but well inside the 2x-cost stress test. WSFunded, FunderPro and Funded Squad are not listed anywhere readable. |
-| **Real tick fills** | Do profits survive real tick-by-tick fills? | ✅ **Survives.** Every CFD account stays at $21-34K/yr on real fills (table above). FundingPips keeps the least of its quoted figure (70%), so start it small and compare its first 20 trades. The cost is the spread plus rare stop gaps. Re-run identical. |
+| **Real tick fills** | Do profits survive real tick-by-tick fills? | ✅ **Survives.** Every CFD account stays at $22-40K/yr on real fills (bot v1.24) (table above). FundingPips keeps the least of its quoted figure (70%), so start it small and compare its first 20 trades. The cost is the spread plus rare stop gaps. Re-run identical. |
 
 Earlier checks already passed:
 - no bug in the CFD figures (CFDAUDIT);
