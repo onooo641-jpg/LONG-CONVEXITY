@@ -85,3 +85,10 @@ and adopted settings (OD575, challenge risk 1.5%), challenge leverage 20, funded
 above 0.50 lots, so 1:5 applies). Report 16-20 / 21-23 / 24-26 / 2013-15 $/yr and cash vs the adopted 22,896.
 Adopt if 2016-20 and 2013-15 stay >= 0 (the CFDIMPROVE bar); it is a rule-fact correction, not a parameter search.
 `scripts/cfdfplev_20261218.py`.
+
+## Part 2 result (run 50230375807): NOT POSSIBLE HEADLESS
+The custom symbols imported (1,037,856 bars each, US and EU server clocks) and EA v1.22 compiled with 0 errors and
+0 warnings on MetaTrader build 6414, but the Strategy Tester refuses to start: "tester not started because the account
+is not specified". MT5 needs a logged-in account even to test on a custom symbol. Items 3 and 6 stay open until Jx's
+MT5 demo login exists. With it, the same workflow runs unchanged (add the login to the tester ini).
+Output: `docs/jx_runs/cfdfills_mt5_20261218.txt`.
