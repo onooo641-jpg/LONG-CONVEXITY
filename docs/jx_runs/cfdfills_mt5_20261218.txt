@@ -1,0 +1,69 @@
+== tester log
+mt5 tester run 50230375807 2026-12-18T05:14:39.1060004+00:00
+compile C:\Program Files\MetaTrader 5\MQL5\Scripts\ImportUS100.mq5 -> True
+   : information: generating code 100%
+   : information: code generated
+  Result: 0 errors, 0 warnings, 879 ms elapsed, cpu='X64 Regular'
+compile C:\Program Files\MetaTrader 5\MQL5\Experts\OpeningDriveScaled.mq5 -> True
+   : information: generating code 100%
+   : information: code generated
+  Result: 0 errors, 0 warnings, 1541 ms elapsed, cpu='X64 Regular'
+== import US100DK
+  imported US100DK: 1037856 bars 2023.10.02 03:00 .. 2026.10.30 23:14; CopyRates back 100000
+== import US100EU
+  imported US100EU: 1037856 bars 2023.10.02 03:00 .. 2026.10.30 22:14; CopyRates back 100000
+== tester us (US100DK) start 2026-12-18T05:18:36.8691480+00:00
+   end 2026-12-18T05:18:54.8924346+00:00
+   no journal found
+== tester eu (US100EU) start 2026-12-18T05:18:54.9318567+00:00
+   end 2026-12-18T05:19:15.0643552+00:00
+   no journal found
+== tester logs (tail)
+-- C:\Program Files\MetaTrader 5\Tester\logs\20261218.log
+  ML	0	05:18:26.287	Tester	Cloud servers switched off
+  OR	0	05:18:47.398	Tester	Cloud servers switched off
+  LH	2	05:18:53.135	Tester	tester not started because the account is not specified
+  MS	0	05:19:10.133	Tester	Cloud servers switched off
+  GK	2	05:19:13.490	Tester	tester not started because the account is not specified
+== terminal log (tail)
+  PJ	0	05:18:24.948	Terminal	launched with C:\Program Files\MetaTrader 5\import.ini
+  JO	0	05:18:24.949	MCP	started on 127.0.0.1:22346
+  QD	0	05:18:30.122	Scripts	script ImportUS100 (EURUSD,H1) loaded successfully
+  FO	0	05:18:35.638	Scripts	script ImportUS100 (EURUSD,H1) closes terminal with code 0
+  FL	0	05:18:35.638	Scripts	script ImportUS100 (EURUSD,H1) removed
+  FH	0	05:18:35.757	Terminal	exit with code 0
+  PI	0	05:18:36.633	Terminal	stopped with 0
+  NM	0	05:18:36.830	Terminal	shutdown with 0
+  OD	0	05:18:45.354	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\tester_us.ini"
+  FF	0	05:18:45.879	Terminal	MetaTrader 5 x64 build 6414 started for MetaQuotes Ltd.
+  PN	0	05:18:45.879	Terminal	Windows Server 2025 build 26100, 4 x INTEL XEON PLATINUM 8573C, AVX2, 13 / 15 Gb memory, 27 / 149 Gb disk, UAC, admin, GMT+0
+  IQ	0	05:18:45.879	Terminal	C:\Program Files\MetaTrader 5
+  KG	0	05:18:45.879	Terminal	launched with C:\Program Files\MetaTrader 5\tester_us.ini
+  RH	0	05:18:45.881	MCP	started on 127.0.0.1:22346
+  DK	2	05:18:53.135	Tester	tester not started because the account is not specified
+  NI	2	05:18:53.135	Terminal	tester didn't start
+  OD	0	05:18:53.417	Terminal	exit with code -1000012353
+  CP	0	05:18:54.603	Terminal	stopped with 0
+  HF	0	05:18:54.864	Terminal	shutdown with -1000012353 (tester not started because the account is not specified)
+  HF	0	05:19:07.271	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\tester_eu.ini"
+  IP	0	05:19:08.234	Terminal	MetaTrader 5 x64 build 6414 started for MetaQuotes Ltd.
+  LO	0	05:19:08.235	Terminal	Windows Server 2025 build 26100, 4 x INTEL XEON PLATINUM 8573C, AVX2, 13 / 15 Gb memory, 27 / 149 Gb disk, UAC, admin, GMT+0
+  QR	0	05:19:08.235	Terminal	C:\Program Files\MetaTrader 5
+  IG	0	05:19:08.235	Terminal	launched with C:\Program Files\MetaTrader 5\tester_eu.ini
+  EO	0	05:19:08.237	MCP	started on 127.0.0.1:22346
+  OH	2	05:19:13.490	Tester	tester not started because the account is not specified
+  IH	2	05:19:13.490	Terminal	tester didn't start
+  OE	0	05:19:13.674	Terminal	exit with code -1000012353
+  CR	0	05:19:14.824	Terminal	stopped with 0
+  EG	0	05:19:15.038	Terminal	shutdown with -1000012353 (tester not started because the account is not specified)
+  
+  
+
+== comparison
+
+== US-DST server clock (US100DK, InpServerUsDst=true)
+  no journal
+
+== EU-DST server clock (US100EU, InpServerEuDst=true)
+  no journal
+run 50230375807
