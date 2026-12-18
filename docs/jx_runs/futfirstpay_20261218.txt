@@ -1,0 +1,8 @@
+Futures first payout, one account, Z $1,300 (worse-of-late not applied: on-time fills), starts every 2nd
+trading day 2024-01..2026-04 (239 starts), USD before FX and platform fees.
+
+firm                       days50 days90   fees50   fees90  1st pay  unpaid  errors
+Lucid Flex 50K                 74    175      482    1,522    1,431      0%  0
+TTP Prime 50K                 136    300      851    1,819      947      0%  0
+Elevate X Standard 50K        141    281    1,121    2,353    1,776      0%  0
+Topstep 50K (baseline)        112    241    1,184    2,674    1,822      0%  0
