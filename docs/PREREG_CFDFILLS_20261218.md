@@ -136,3 +136,4 @@ listed date the EA flattens at that minute instead of 15:56 and takes no entry a
 `mt5/early_close_2026_27.csv` (US holiday sessions and half days, flatten 12:55). Re-check: the harness re-runs with a
 file built from the data (each day whose last RTH bar is before 15:50, flatten at that bar + 1 minute, which equals the
 Python leg's last-bar close); pass = the same Part 2b criteria with the half-day mismatches gone.
+- Addendum E harness detail (before the re-run): when bars have a gap, the harness also fires one timer call 60 s after the last bar (quote = its close), as the live 1-second timer would; nothing else changes.

@@ -44,7 +44,7 @@ int H_CopyRates(string sym, ENUM_TIMEFRAMES tf, datetime from, datetime to, MqlR
    if(cnt <= 0) return 0;
    ArrayResize(r, cnt);
    for(int k = 0; k < cnt; k++) r[k] = H_bars[lo + k];
-   if(hi == H_i) { r[cnt - 1].open = H_px; r[cnt - 1].high = H_px; r[cnt - 1].low = H_px; r[cnt - 1].close = H_px; }
+   if(hi == H_i && H_bars[hi].time == H_now) { r[cnt - 1].open = H_px; r[cnt - 1].high = H_px; r[cnt - 1].low = H_px; r[cnt - 1].close = H_px; }
    return cnt;
   }
 

@@ -27,7 +27,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.22"
+#property version   "1.23"
 
 
 #include <Trade/Trade.mqh>
@@ -57,6 +57,8 @@ input int    InpServerGmtOffsetMin = -1; // -1 = read it live. Strategy Tester: 
 input bool   InpTradeEnabled   = true;   // false = journal the signal only (paper mode)
 input string InpNewsFile       = "";     // optional MQL5/Files csv: "YYYY.MM.DD HH:MM" New York time per line
 input int    InpNewsMinutes    = 0;      // skip entry if a news time is within this many minutes of entry
+input string InpEarlyCloseFile = "";     // optional MQL5/Files csv "YYYY.MM.DD HH:MM" New York: on that date flatten at
+                                         //   that minute instead of InpFlatHHMM (US holiday sessions / half days)
 input bool   InpNewsHold       = false;  // true = skip the day if any news time falls between entry-2 min and the flat time+2 min
                                          //   (FunderPro funded without Swing: file with ISM 10:00 and FOMC 14:00 times)
 input long   InpMagic          = 6020950;
@@ -71,6 +73,8 @@ CTrade trade;
 string gvDay;           // last New York day traded (survives restarts)
 string linkState = "";
 datetime newsTimes[];
+string   earlyDays[];
+int      earlyMins[];
 
 //---------------------------------------------------------------- time helpers (UTC <-> New York)
 datetime NthSunday(int year, int mon, int n)
@@ -235,6 +239,32 @@ void LoadNews()
       newsTimes[k] = StringToTime(s);
      }
    FileClose(fh);
+  }
+
+void LoadEarly()
+  {
+   ArrayResize(earlyDays, 0); ArrayResize(earlyMins, 0);
+   if(InpEarlyCloseFile == "") return;
+   int fh = FileOpen(InpEarlyCloseFile, FILE_READ | FILE_TXT | FILE_ANSI);
+   if(fh == INVALID_HANDLE) { Print("early-close file not found: ", InpEarlyCloseFile); return; }
+   while(!FileIsEnding(fh))
+     {
+      string s = FileReadString(fh);
+      if(StringLen(s) < 16) continue;
+      datetime t = StringToTime(s);
+      int k = ArraySize(earlyDays); ArrayResize(earlyDays, k + 1); ArrayResize(earlyMins, k + 1);
+      earlyDays[k] = TimeToString(t, TIME_DATE); earlyMins[k] = NyMinutes(t);
+     }
+   FileClose(fh);
+  }
+
+// New York minute from which the position is closed today (default: after the InpFlatHHMM bar closes)
+int FlatAtMin(datetime ny)
+  {
+   string d = NyDay(ny);
+   for(int i = 0; i < ArraySize(earlyDays); i++)
+      if(earlyDays[i] == d) return MathMin(earlyMins[i], HhmmToMin(InpFlatHHMM) + 1);
+   return HhmmToMin(InpFlatHHMM) + 1;
   }
 
 bool HavePosition()
@@ -556,6 +586,7 @@ int OnInit()
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
    gvHoldOn = gvDay + "_HOLD_ON"; gvHoldSl = gvDay + "_HOLD_SL"; gvHoldTp = gvDay + "_HOLD_TP";
    LoadNews();
+   LoadEarly();
    if(InpLinkOn)
      {
       int pd = PositionDir();                                 // after a restart: say what this account holds
@@ -579,8 +610,9 @@ void OnTimer()
    int m = NyMinutes(ny);
    HoldCheck();
    if(InpLinkOn && linkState == "open" && !HavePosition()) LinkPublish(0, "flat", (long)NowUtc());
-   if(HavePosition() && m >= HhmmToMin(InpFlatHHMM) + 1) { CloseAll("15:55 flat"); return; }
-   if(m >= 570 && m < HhmmToMin(InpFlatHHMM)) TryEntry(ny);
+   int flatAt = FlatAtMin(ny);
+   if(HavePosition() && m >= flatAt) { CloseAll(flatAt <= HhmmToMin(InpFlatHHMM) ? "early-close flat" : "15:55 flat"); return; }
+   if(m >= 570 && m < MathMin(HhmmToMin(InpFlatHHMM), flatAt)) TryEntry(ny);
   }
 
 void OnTradeTransaction(const MqlTradeTransaction &tx, const MqlTradeRequest &rq, const MqlTradeResult &rs)

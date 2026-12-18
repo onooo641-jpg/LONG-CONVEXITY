@@ -16,7 +16,8 @@ COMMON = dict(InpProgram='"harness"', InpMode="0", InpEntryHHMM="935", InpK="8.0
               InpRiskPct="1.0", InpEvalRiskPct="0", InpIsFunded="true", InpMinHoldSec="0", InpMaxLev="0",
               InpCatStopMult="5.0", InpAccountSize="100000", InpFlatHHMM="1555", InpRangeDays="20",
               InpLateMinutes="3", InpMaxSpreadPts="1000.0", InpPriceToIndex="1.0", InpServerGmtOffsetMin="120",
-              InpTradeEnabled="true", InpNewsFile='""', InpLinkOn="false")
+              InpTradeEnabled="true", InpNewsFile='""', InpLinkOn="false",
+              InpEarlyCloseFile='"early_close_test.csv"')
 RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_us.csv"'),
         "eu": dict(InpServerUsDst="false", InpServerEuDst="true", InpJournal='"journal_eu.csv"'),
         # first-minute hold (WSFunded, Funded Squad): OD590 H2, US-DST bars

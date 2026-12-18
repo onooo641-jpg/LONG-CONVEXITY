@@ -110,6 +110,8 @@ jobs:
           Copy-Item "$env:GITHUB_WORKSPACE\mt5\SimBroker.mqh" "$mql5\Scripts\" -Force
           Copy-Item "$env:GITHUB_WORKSPACE\mt5\HarnessMain.mqh" "$mql5\Scripts\" -Force
           Copy-Item "$env:GITHUB_WORKSPACE\bars\harness\*" "$mql5\Scripts\" -Force
+          New-Item -ItemType Directory -Force -Path "$mql5\Files" | Out-Null
+          Copy-Item "$env:GITHUB_WORKSPACE\bars\early_close_test.csv" "$mql5\Files\" -Force
           New-Item -ItemType Directory -Force -Path "$env:GITHUB_WORKSPACE\out" | Out-Null
           foreach ($tag in @("us", "eu", "h2")) {
             $f = "$mql5\Scripts\EaHarness_$tag.mq5"

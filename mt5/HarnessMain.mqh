@@ -46,6 +46,12 @@ void OnStart()
    EA_OnInit();
    for(int i = 1; i < H_n; i++)
      {
+      if(H_bars[i].time - H_bars[i - 1].time > 60)          // gap: the live timer still fires once the last bar closed
+        {
+         H_i = i - 1; H_now = H_bars[i - 1].time + 60; H_px = H_bars[i - 1].close;
+         EA_OnTimer();
+         H_Flush();
+        }
       H_i = i; H_now = H_bars[i].time; H_px = H_bars[i - 1].close;
       EA_OnTimer();
       H_Flush();

@@ -50,6 +50,13 @@ def make_csv(outdir: str) -> None:
                           "l": b.low.round(2), "c": b.close.round(2), "s": 0})
         f.to_csv(out / f"us100dk_{rule}_m1.csv", index=False, header=False)
         print(f"{rule}: {len(f)} bars {f.t.iloc[0]} .. {f.t.iloc[-1]}")
+    ny = b.ts.dt.tz_convert("America/New_York")                 # early-close test file (Addendum E)
+    rth = ny[(ny.dt.hour * 60 + ny.dt.minute >= 570) & (ny.dt.hour * 60 + ny.dt.minute <= 955) & (ny.dt.weekday < 5)]
+    last = rth.groupby(rth.dt.date).max()
+    early = last[(last.dt.hour * 60 + last.dt.minute) < 950]
+    lines = [(t + pd.Timedelta(minutes=1)).strftime("%Y.%m.%d %H:%M") for t in early]
+    (out / "early_close_test.csv").write_text("\n".join(lines) + "\n")
+    print(f"early-close test days {len(lines)}: {lines[:3]} ...")
     bt = D.add_time_columns(b.copy())
     M = FC.prior_median(FC.rth_ranges(bt))
     st, arrs = FC.od_setups(bt)
