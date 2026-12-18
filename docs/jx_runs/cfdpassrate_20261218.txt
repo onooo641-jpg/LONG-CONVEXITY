@@ -1,0 +1,17 @@
+Challenge pass rate per attempt, and fees paid until funded, over every start day (quoted fills).
+
+program                        window     fee pass/attempt  50%: fees  90%: fees median days
+Finotive 1-Phase Pro 100K      2016-26    914         55%      1,828      2,742          25
+Finotive 1-Phase Pro 100K      2024-26    914         60%        914      2,742          25
+Finotive 1-Phase 100K          2016-26    650         53%      1,300      1,950          25
+Finotive 1-Phase 100K          2024-26    650         58%      1,300      1,950          24
+Hola Prime 1-Step Fly 100K (+E 2016-26    479         46%        958      1,915          23
+Hola Prime 1-Step Fly 100K (+E 2024-26    479         51%        958      1,436          23
+FundingPips 1-Step Flex 100K   2016-26    666         73%        666      1,332          52
+FundingPips 1-Step Flex 100K   2024-26    666         75%        666      1,332          53
+FunderPro Classic 100K         2016-26    539         38%      1,078      2,695          40
+FunderPro Classic 100K         2024-26    539         41%      1,078      2,695          39
+WSFunded Ultra 2-Phase 100K    2016-26    529         34%      1,058      3,174          32
+WSFunded Ultra 2-Phase 100K    2024-26    529         38%      1,058      2,645          32
+Funded Squad 1-Step Lite 100K  2016-26    729         45%      1,458      3,645          26
+Funded Squad 1-Step Lite 100K  2024-26    729         39%      1,458      3,645          27
