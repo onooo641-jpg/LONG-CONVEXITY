@@ -1,4 +1,4 @@
-> **Outdated (7 Dec). The current front page is [`DASHBOARD.md`](DASHBOARD.md).**
+> **Outdated (7 Dec). The current front page is [`00_JX_START_HERE/1_DASHBOARD.md`](../00_JX_START_HERE/1_DASHBOARD.md).**
 
 # Everything else: side tests, prop firms checked, ideas that failed (updated 2026-12-03)
 

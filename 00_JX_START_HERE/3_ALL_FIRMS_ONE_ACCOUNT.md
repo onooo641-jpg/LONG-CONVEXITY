@@ -1,0 +1,35 @@
+# Every passing firm, one account each: profit, cash and first payout (2026-12-18)
+
+CFD firms run the CFD opening-drive bot on a 100K account; futures firms run Z at $1,300 risk on a 50K account.
+Figures are backtests: 2024-26 $/yr and the most cash needed (deepest hole 2021-26); first-payout stats start the
+account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days from the first purchase.
+
+| Firm | Type | $/yr 2024-26 | Most cash needed 2021-26 | $/yr ÷ cash | Days to 1st payout (median) | Unlucky (90%) | Fees paid by then (median) | Typical 1st payout | Never paid by Oct-26 |
+|---|---|---|---|---|---|---|---|---|---|
+| Finotive 1-Phase Pro | CFD | 39,806 | 7,243 | 5.5x | 64 | 181 | 1,828 | 3,015 | 0% |
+| WSFunded Ultra (1 account max) | CFD | 37,646 | 5,246 | 7.2x | 73 | 218 | 1,058 | 2,125 | 0% |
+| Finotive 1-Phase | CFD | 36,102 | 5,903 | 6.1x | 62 | 174 | 1,300 | 3,040 | 0% |
+| FundingPips 1-Step Flex | CFD | 31,583 | 1,998 | 15.8x | 106 | 232 | 666 | 1,647 | 17% |
+| FunderPro Classic | CFD | 29,233 | 6,468 | 4.5x | 76 | 203 | 1,078 | 2,028 | 0% |
+| Hola Prime 1-Step Fly | CFD | 29,080 | 3,352 | 8.7x | 54 | 170 | 958 | 2,826 | 0% |
+| Funded Squad 1-Step Lite | CFD | 20,220 | 10,935 | 1.8x | 92 | 198 | 2,916 | 9,730 | 3% |
+| Lucid Flex 50K | Futures | 5,794 | 2,084 | 2.8x | 74 | 175 | 482 | 1,431 | 0% |
+| Elevate X Standard 50K | Futures | 3,877 | 7,551 | 0.5x | 141 | 281 | 1,121 | 1,776 | 0% |
+| TTP Prime 50K | Futures | 3,291 | 5,135 | 0.6x | 136 | 300 | 851 | 947 | 0% |
+| Topstep 50K (baseline) | Futures | 2,197 | 4,786 | 0.5x | 112 | 241 | 1,184 | 1,822 | 0% |
+
+Notes
+- CFD $/yr are quoted fills; the real-tick re-price (CFDFILLS) is running. FundingPips $/yr and cash use the official
+  1:20 challenge leverage (CFDFPLEV); its first-payout columns were computed at 1:5 (conservative). FunderPro's $/yr here
+  is the CFDAUDIT basis (29,233); with the ISM/FOMC news rule and no Swing (CFDRULES6) it is 32,810.
+- Futures $/yr are after FX and platform fees, worse of on-time and 1-minute-late fills; the first-payout columns use
+  on-time fills, USD before FX and platform subscriptions.
+- Not in the table: TradeDay passes only at 5 accounts (one account loses: -$2,065/yr); FundedHero passes with Jx's own
+  session strategies ($7.2K/yr on $4.2K, one strategy per account), first payout not computed.
+
+Sources (all reproducible):
+- CFD first payout: `uv run python -u -m scripts.cfdfirstpay_20261218` -> `docs/jx_runs/cfdfirstpay_20261218.txt`
+- CFD cash and $/yr: `VMODE=cash uv run python -u -m scripts.cfdaudit_20261218` -> `docs/jx_runs/cfdaudit_cash_20261218.txt`;
+  FundingPips leverage: `docs/jx_runs/cfdfplev_20261218.txt`; settings: `00_JX_START_HERE/2_BOT_SETUP.md`
+- Futures first payout: `uv run python -u -m scripts.futfirstpay_20261218` -> `docs/jx_runs/futfirstpay_20261218.txt`
+- Futures $/yr and cash: `uv run python -m scripts.propsearch10_20261215` -> `docs/jx_runs/propsearch10_20261215.txt`

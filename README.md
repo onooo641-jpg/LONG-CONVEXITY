@@ -1,13 +1,16 @@
 # LONG-CONVEXITY
 
-**Open [`docs/DASHBOARD.md`](docs/DASHBOARD.md) first.** It shows what works, the numbers, the last checks before real
-money, and what is waiting on Jx (updated 2026-12-18).
+## Jx: open [`00_JX_START_HERE/`](00_JX_START_HERE/) and nothing else
 
-- What failed, and why: [`docs/WHAT_FAILED.md`](docs/WHAT_FAILED.md)
-- Which folder is which: [`docs/REPO_MAP.md`](docs/REPO_MAP.md)
+| Page | |
+|---|---|
+| [Dashboard](00_JX_START_HERE/1_DASHBOARD.md) | What works, the numbers, what is waiting on you |
+| [Bot setup](00_JX_START_HERE/2_BOT_SETUP.md) | Installing the CFD bot in MT5 |
+| [All firms, one account each](00_JX_START_HERE/3_ALL_FIRMS_ONE_ACCOUNT.md) | Profit, cash and first payout per firm |
+| [What failed](00_JX_START_HERE/4_WHAT_FAILED.md) | Tested ideas that didn't work |
+| [Repo map](00_JX_START_HERE/5_REPO_MAP.md) | What the other folders are |
 
-In one line: the opening-drive bot on CFD prop firms is the lead (FundingPips, Finotive, WSFunded, FunderPro, Funded
-Squad; Hola unverified). The friend's strategy Z on Lucid is the futures line. Nothing is live yet.
+Every other folder is working space for Claude and the GitHub bots: tests, simulations, data and logs.
 
 Everything below is the November background on how prop-firm recycling works. Its figures are out of date.
 

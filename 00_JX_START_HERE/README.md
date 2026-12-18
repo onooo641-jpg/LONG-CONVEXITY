@@ -1,0 +1,18 @@
+# Jx's folder: read only this
+
+Everything you need is in this folder. The rest of the repo is working space for Claude and the GitHub bots: tests,
+simulations, raw data and logs. You never need to open it.
+
+| # | Page | What it answers |
+|---|---|---|
+| 1 | [Dashboard](1_DASHBOARD.md) | What works, how much it makes, the checks before real money, and what is waiting on you |
+| 2 | [Bot setup](2_BOT_SETUP.md) | How to install the CFD bot in MT5, and the settings for each firm |
+| 3 | [All firms, one account each](3_ALL_FIRMS_ONE_ACCOUNT.md) | Profit, cash needed and first payout for every firm that passes |
+| 4 | [What failed](4_WHAT_FAILED.md) | Everything that was tested and didn't work, and why |
+| 5 | [Repo map](5_REPO_MAP.md) | What the other folders are, if you ever want to check a number |
+
+**Bot files to download.** They stay in `mt5/` because the GitHub jobs build and test them from there:
+- [`OpeningDriveScaled.mq5`](../mt5/OpeningDriveScaled.mq5): the bot (v1.23).
+- [`early_close_2026_27.csv`](../mt5/early_close_2026_27.csv): US half-days. Put it in `MQL5\Files`.
+
+These pages are kept up to date after every result.

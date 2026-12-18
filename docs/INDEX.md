@@ -1,4 +1,4 @@
-> **Outdated (7 Dec). The current front page is [`DASHBOARD.md`](DASHBOARD.md).**
+> **Outdated (7 Dec). The current front page is [`00_JX_START_HERE/1_DASHBOARD.md`](../00_JX_START_HERE/1_DASHBOARD.md).**
 
 # Map of this repo, by workstream
 

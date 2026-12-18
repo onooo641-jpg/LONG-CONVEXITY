@@ -62,6 +62,11 @@ strategy, plus a search for other structural edges. README.md explains the busin
   Other periods may appear as context only.
   "#829 session streams" are Jx's session ORB streams. Never call W the friend's strategy.
 
+- **Jx's folder (Jx, 2026-12-18): `00_JX_START_HERE/` is the only part of the repo Jx reads.** It holds the dashboard, bot setup,
+  the all-firms table, what failed and the repo map. After every result that changes a figure, status, setting or
+  next step, update `00_JX_START_HERE/1_DASHBOARD.md` (and the other pages there if they are affected) in the same push.
+  Everything else (scripts, data, logs, preregs, ledger) is the working side; never move it, because paths are load-bearing.
+
 ## Benchmark every idea against
 **Corrected 2026-11-26 (`docs/AUDIT_PRE_LIVE_20261126.md`): the loss limit is checked on OPEN P&L in real time.**
 `recycle()` now does this by default (`realtime_mll=True`, needs the `mae_usd` column `simulate` adds); figures made before
