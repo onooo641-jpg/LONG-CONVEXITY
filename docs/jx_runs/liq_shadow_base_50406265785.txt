@@ -11,3 +11,7 @@ base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'b
 base: head 72226141 cycles 480 debtors 17904 cand 255 last_cycle 238 ms rpc ok/err 3144/107
 base: head 72227642 cycles 1149 debtors 17904 cand 256 last_cycle 262 ms rpc ok/err 7290/122
 base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 72228610, head 72228609'}
+base: head 72228986 cycles 1734 debtors 17903 cand 256 last_cycle 74452 ms rpc ok/err 10928/185
+base: head 72230852 cycles 2138 debtors 17903 cand 257 last_cycle 4841 ms rpc ok/err 13468/226
+base: head 72232375 cycles 2236 debtors 17902 cand 258 last_cycle 284 ms rpc ok/err 14171/285
+base: head 72233875 cycles 2338 debtors 17900 cand 257 last_cycle 4818 ms rpc ok/err 14878/345
