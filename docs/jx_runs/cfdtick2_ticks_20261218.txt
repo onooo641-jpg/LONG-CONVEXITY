@@ -1,0 +1,24 @@
+CFDTICK2 tick replay, Dukascopy US100, 2024-01-02 .. 2026-10-30, trades 2190, latency 1 s
+
+OD575 h2=0: n 730  bar-model mean R +0.284
+   A0     mean R +0.205  vs bar -0.079  kinds {'stop': 574, 'close': 98, 'target': 58}
+   A1     mean R +0.206  vs bar -0.079  kinds {'stop': 568, 'close': 104, 'target': 58}
+   C1.25  mean R +0.205  vs bar -0.079  kinds {'hard': 369, 'soft': 181, 'close': 115, 'target': 65}
+   C1.5   mean R +0.213  vs bar -0.071  kinds {'soft': 393, 'hard': 152, 'close': 118, 'target': 67}
+   C2     mean R +0.222  vs bar -0.062  kinds {'soft': 518, 'close': 118, 'target': 68, 'hard': 26}
+
+OD575 h2=1: n 730  bar-model mean R +0.284
+   A0     mean R +0.204  vs bar -0.080  kinds {'stop': 549, 'close': 98, 'target': 59, 'min1': 24}
+   A1     mean R +0.206  vs bar -0.078  kinds {'stop': 544, 'close': 104, 'target': 59, 'min1': 23}
+   C1.25  mean R +0.200  vs bar -0.085  kinds {'hard': 350, 'soft': 177, 'close': 115, 'target': 65, 'min1': 23}
+   C1.5   mean R +0.213  vs bar -0.071  kinds {'soft': 386, 'hard': 136, 'close': 118, 'target': 67, 'min1': 23}
+   C2     mean R +0.222  vs bar -0.063  kinds {'soft': 497, 'close': 118, 'target': 68, 'hard': 24, 'min1': 23}
+
+OD590 h2=1: n 730  bar-model mean R +0.128
+   A0     mean R +0.091  vs bar -0.027  kinds {'stop': 559, 'close': 112, 'target': 39, 'min1': 19, 'no_ticks': 1}
+   A1     mean R +0.101  vs bar -0.016  kinds {'stop': 552, 'close': 118, 'target': 41, 'min1': 18, 'no_ticks': 1}
+   C1.25  mean R +0.081  vs bar -0.036  kinds {'hard': 344, 'soft': 190, 'close': 132, 'target': 45, 'min1': 18, 'no_ticks': 1}
+   C1.5   mean R +0.089  vs bar -0.028  kinds {'soft': 409, 'close': 136, 'hard': 121, 'target': 45, 'min1': 18, 'no_ticks': 1}
+   C2     mean R +0.080  vs bar -0.037  kinds {'soft': 510, 'close': 136, 'target': 45, 'hard': 20, 'min1': 18, 'no_ticks': 1}
+
+run 50279980321, parts: part_0.csv part_1.csv part_10.csv part_11.csv part_12.csv part_13.csv part_14.csv part_15.csv part_16.csv part_17.csv part_18.csv part_19.csv part_2.csv part_3.csv part_4.csv part_5.csv part_6.csv part_7.csv part_8.csv part_9.csv 
