@@ -98,3 +98,21 @@ Run 1 (8 slices) hit the 150-minute job limit (Dukascopy rate-limits each machin
 Mechanical change only: 20 slices; tick hours fetched per day from the entry hour onward and only until every trade of
 the day has exited on ticks (a trade still open at the end of the fetched hours is never scored early); progress written
 as it goes; tick cache saved even when a job stops. The fill rule, trades and reading are unchanged.
+
+## Addendum D (2026-12-18, before running): Part 2b, the EA's own code with a simulated broker (no login)
+Jx asked for a way that needs no login from him. MT5 runs **scripts** without a login (the import script ran in run
+50230375807), so the EA's unchanged source is compiled into a script (`mt5/EaHarness.mq5`) that replays the same
+server-time bars as Part 2 and drives the EA's own `OnInit`, `OnTimer` and `OnTradeTransaction`. Only the broker is
+simulated (`mt5/SimBroker.mqh`, via `#define` of the platform calls the EA makes): clock = the bar's server time, quote
+(bid = ask, spread 0) = the previous bar's close at the start of each minute (the Python replay's entry price), one
+timer call per minute, stop checked before target on each bar's low/high from the entry minute on (the Python leg's
+order), flat at the EA's own 15:56 timer call at the last close. Symbol spec: tick size 0.01, tick value 0.01 ($1 per
+point per lot), lot step 0.01, leverage 1:20. Inputs as Part 2 (OD 935, K 8, F 0.125, risk 1% funded, offset 120,
+US-DST then EU-DST run); they are set by writing a copy of the EA with those input defaults (each replacement asserted),
+the repo file is not changed.
+What it checks: signal, side, 20-day median stop S, size, entry/stop/target prices, server-clock and DST handling,
+flat timing, and the journal. What it does not check: real fills, spreads, broker rejections (Part 1 and Jx's demo).
+**Pass criteria (unchanged from Part 2, plus):** same trade/no-trade, side and exit kind on >= 98% of days and on >= 98%
+of DST-change-week days, every mismatch listed; and on shared days median |S_EA/S_py - 1| < 0.1%, entry price equal to the
+Python px within 0.01, lots = floor(1000 / S / 0.01) x 0.01 on >= 98% of days, and exit R equal to the Python R within
+0.01 on >= 98% of days.
