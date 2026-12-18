@@ -92,3 +92,9 @@ The custom symbols imported (1,037,856 bars each, US and EU server clocks) and E
 is not specified". MT5 needs a logged-in account even to test on a custom symbol. Items 3 and 6 stay open until Jx's
 MT5 demo login exists. With it, the same workflow runs unchanged (add the login to the tester ini).
 Output: `docs/jx_runs/cfdfills_mt5_20261218.txt`.
+
+## Addendum C (2026-12-18, before any tick result was seen)
+Run 1 (8 slices) hit the 150-minute job limit (Dukascopy rate-limits each machine) and was cancelled with no output.
+Mechanical change only: 20 slices; tick hours fetched per day from the entry hour onward and only until every trade of
+the day has exited on ticks (a trade still open at the end of the fetched hours is never scored early); progress written
+as it goes; tick cache saved even when a job stops. The fill rule, trades and reading are unchanged.

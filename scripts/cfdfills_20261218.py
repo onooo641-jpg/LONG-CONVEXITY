@@ -145,45 +145,55 @@ def replay(tr: dict, tk: np.ndarray, lat: float) -> dict:
 
 
 def ticks_slice(trades_csv: str, i: int, n: int, out: str) -> None:
+    """Hours are fetched lazily per trade day: from the entry hour on, one more hour at a time, only until every trade
+    of the day has exited on ticks (a trade still open at the end of the fetched ticks is never scored early)."""
     f = pd.read_csv(trades_csv)
     days = sorted(f.date.unique())
     mine = days[i * len(days) // n:(i + 1) * len(days) // n]
     f = f[f.date.isin(mine)]
-    hours = set()
-    for r in f.itertuples():
-        a = pd.Timestamp(r.ent_utc).floor("h")
-        z = (pd.Timestamp(r.flat_utc) + pd.Timedelta(seconds=5)).floor("h")
-        while a <= z:
-            hours.add(a)
-            a += pd.Timedelta(hours=1)
-    hours = sorted(hours)
     t0 = time.time()
-    with ThreadPoolExecutor(3) as ex:
-        got = dict(zip(hours, ex.map(fetch_hour, hours)))
-    miss = sum(v is None for v in got.values())
-    print(f"slice {i}/{n}: days {len(mine)} hours {len(hours)} unanswered {miss} in {time.time() - t0:.0f}s", flush=True)
-    rows = []
-    for r in f.to_dict("records"):
-        a = pd.Timestamp(r["ent_utc"]).floor("h")
-        z = (pd.Timestamp(r["flat_utc"]) + pd.Timedelta(seconds=5)).floor("h")
-        hs, ok = [], True
-        while a <= z:
-            v = got.get(a)
+    rows, nh, miss = [], 0, 0
+    for day, g in f.groupby("date"):
+        recs = g.to_dict("records")
+        a = min(pd.Timestamp(r["ent_utc"]) for r in recs).floor("h")
+        z = (max(pd.Timestamp(r["flat_utc"]) for r in recs) + pd.Timedelta(seconds=5)).floor("h")
+        hs, ok, h = [], True, a
+        res = {}
+        while True:
+            v = fetch_hour(h)
+            nh += 1
             if v is None:
                 ok = False
-            else:
-                hs.append(v)
-            a += pd.Timedelta(hours=1)
-        tk = np.vstack(hs) if hs else np.zeros((0, 3))
-        row = dict(r)
-        for lat in LATS:
-            res = replay(r, tk, lat) if ok and len(tk) else dict(pts=np.nan, kind="no_ticks", spr=np.nan,
-                                                                    eslip=np.nan, sslip=np.nan)
-            for k2, v2 in res.items():
-                row[f"{k2}_L{int(lat)}"] = v2
-        rows.append(row)
+                miss += 1
+                break
+            hs.append(v)
+            tk = np.vstack(hs)
+            covered = (h + pd.Timedelta(hours=1)).timestamp()
+            done = True
+            for k, r in enumerate(recs):
+                for lat in LATS:
+                    rr = replay(r, tk, lat)
+                    # an exit found before the end of the fetched hours is final; "close" needs the flat tick inside them
+                    final = rr["kind"] in ("stop", "target", "min1", "no_ticks") or \
+                        pd.Timestamp(r["flat_utc"]).timestamp() + lat < covered
+                    if rr["kind"] == "close" and not final:
+                        done = False
+                    res[(k, lat)] = rr
+            if done or h >= z:
+                break
+            h += pd.Timedelta(hours=1)
+        for k, r in enumerate(recs):
+            row = dict(r)
+            for lat in LATS:
+                rr = res.get((k, lat)) if ok else None
+                rr = rr or dict(pts=np.nan, kind="no_ticks", spr=np.nan, eslip=np.nan, sslip=np.nan)
+                for k2, v2 in rr.items():
+                    row[f"{k2}_L{int(lat)}"] = v2
+            rows.append(row)
+        if len(rows) % 50 < len(recs):
+            pd.DataFrame(rows).to_csv(out, index=False)     # progress kept if the job is stopped
     pd.DataFrame(rows).to_csv(out, index=False)
-    print(f"wrote {out} rows {len(rows)}")
+    print(f"slice {i}/{n}: days {len(mine)} hour files {nh} unanswered {miss} in {time.time() - t0:.0f}s; wrote {out} rows {len(rows)}")
 
 
 def q(x, p):
