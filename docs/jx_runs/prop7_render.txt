@@ -1,9 +1,9 @@
-cfd78 https://holaprime.com/: 429, text 133
-cfd78 https://holaprime.com/rulebook: 429, text 133
-cfd78 https://holaprime.com/faq: 429, text 133
-cfd78 https://holaprime.com/1-step: 429, text 133
-cfd78 https://holaprime.com/pricing: 429, text 133
-cfd78 https://help.holaprime.com/: 404, text 292
-cfd78 https://holaprime.com/restricted-countries: 429, text 133
-cfd78 https://holaprime.com/terms-and-conditions: 429, text 133
-wrote prop7_render_cfd78.json.gz: 8 pages
+cfd77 https://myfxbook.com/prop-firms-spreads: 403, text 260
+cfd77 https://www.myfxbook.com/prop-firms-spreads: 403, text 264
+cfd77 https://thetrustedprop.com/tools/live-spreads: 200, text 3718
+cfd77 https://propfirmmatch.com/prop-firm-spreads: 200, text 4677
+cfd77 https://propfirmmatch.com/prop-firms/funding-pips: 200, text 18935
+cfd77 https://propfirmmatch.com/prop-firms/funding-pips/spreads: 404, text 902
+cfd77 https://fundingpips.com/: 429, text 133
+cfd77 https://fundingpips.com/trading-instruments: 429, text 133
+wrote prop7_render_cfd77.json.gz: 8 pages
