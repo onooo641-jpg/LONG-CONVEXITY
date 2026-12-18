@@ -18,25 +18,27 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 - the model's cost on top;
 - Hola's $8/lot commission;
 - FundingPips' official leverage;
-- today's improved risk settings.
+- today's improved risk settings;
+- the bot's new stop handling (v1.24, see below).
 
 Futures figures already use the worse of on-time and 1-minute-late fills.
 
 | Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| **WSFunded Ultra** (1 account max) ⬆ | CFD | **33,977** | 24,248 | 5,025 | 6.8x | 62 / 157 | 2,116 | 2,732 | 0% |
-| **Finotive 1-Phase Pro** ⬆ | CFD | **31,208** | 25,211 | 13,710 | 2.3x | 50 / 168 | 1,828 | 3,702 | 0% |
-| Hola Prime 1-Step Fly ⬆ ⚠ | CFD | 26,771 | 9,047 | 13,534 | 2.0x | 37 / 153 | 2,873 | 7,946 | 0% |
-| Finotive 1-Phase | CFD | 26,021 | 18,917 | 5,903 | 4.4x | 58 / 175 | 1,300 | 2,944 | 9% |
-| FunderPro Classic | CFD | 25,556 | 16,038 | 6,468 | 4.0x | 102 / 224 | 1,617 | 2,770 | 0% |
-| **FundingPips 1-Step Flex** | CFD | 22,032 | 18,515 | **2,664** | **8.3x** | 69 / 182 | 1,332 | 1,977 | 3% |
+| **WSFunded Ultra** (1 account max) ⬆ | CFD | **39,735** | 24,248 | 8,464 | 4.7x | 62 / 157 | 2,116 | 2,732 | 0% |
+| **Finotive 1-Phase Pro** ⬆ | CFD | **34,321** | 25,211 | 13,710 | 2.5x | 50 / 168 | 1,828 | 3,702 | 0% |
+| Hola Prime 1-Step Fly ⬆ ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 37 / 153 | 2,873 | 7,946 | 0% |
+| **Finotive 1-Phase** ⬆ | CFD | **36,040** | 14,085* | 5,903 | **6.1x** | 58 / 175 | 1,300 | 2,944 | 9% |
+| FunderPro Classic ⬆ | CFD | 31,282 | 11,722* | 6,468 | 4.8x | 102 / 224 | 1,617 | 2,770 | 0% |
+| **FundingPips 1-Step Flex** ⬆ | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 69 / 182 | 1,332 | 1,977 | 3% |
 | Funded Squad 1-Step Lite ⬆ | CFD | 21,829 | 20,567 | 7,290 | 3.0x | 88 / 200 | 2,187 | 6,596 | 6% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
 | Topstep 50K (baseline) | Futures | 2,197 | | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
 
-⬆ = settings improved today.
+⬆ = settings improved today. * = close-based stop, 2016-20 on NQ bars at double cost (stricter than the other rows).
+Days to payout, fees and payout size are from before today's stop change (v1.24); they move little.
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -44,6 +46,18 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 - **Never paid:** the share of starts still unpaid by October 2026.
 
 **What changed today**
+- **Bot v1.24: stop handling fixed using real ticks (CFDTICK2).** Most of the real-tick drop came from how the bot placed
+  its stop. It measured stop and target from the price it paid (ask for a buy), but the broker triggers a buy's stop on
+  the bid, so the stop sat one spread too close and a few winning days a year got stopped out.
+  - Fix (all accounts): stop and target are measured from the side that triggers them (`InpAnchorTrigger` true).
+    Real-fill $/yr rises 3-17% per account.
+  - **Caveat:** the gain comes from about 5-9 saved trades in 3 years. Per trade the average barely moves, because the
+    spread is now paid in full on every trade. Treat it as "removes a known leak", not as a reliable +15%.
+  - Close-based stop, chosen on 2016-23 and confirmed on 2024-26 ticks: the stop only acts if a 1-minute bar
+    closes beyond it, with a hard broker stop further out as a backstop. Adopted at **Finotive 1-Phase** (backstop
+    1.25x, `InpSoftStopH` 1.25: $30.1K → $36.0K) and **FunderPro** (1.5x: $26.3K → $31.3K). Rejected elsewhere.
+  - WSFunded's most cash needed rises from $5.0K to $8.5K with the fix (one bad stretch got deeper).
+  - Pricing re-run gave identical results. Compiles on MetaTrader's compiler (see bot setup).
 - **More risk per trade where it pays (CFDBOOST):** the settings were chosen on 2016-23 and checked on 2024-26 at real
   cost; both runs gave identical results.
 

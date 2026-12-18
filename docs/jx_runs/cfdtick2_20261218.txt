@@ -1,0 +1,70 @@
+CFDTICK2 pricing: step 1 trigger-side anchoring (A1) vs current (A0) on real fills; step 2 close-based stop,
+chosen on NQ bars 2016-23 at cost x2, judged on real fills 2024-26 (Funded Squad: cost x2, no tick coverage).
+
+== Finotive 1-Phase Pro 100K  risk funded 1.25% challenge 2.00%
+    A0     real fills 24-26   31,204  16-20   25,211  cash  13,710  ratio 2.3x
+    A1     real fills 24-26   34,321  16-20   25,211  cash  13,710  ratio 2.5x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23   13,088  16-20   19,803
+    select C1.25    NQ bars cost x2: worst3 16-23    8,440  16-20   18,040
+    select C1.5     NQ bars cost x2: worst3 16-23    7,516  16-20   19,721
+    step 2: intrabar stop kept (selection on 2016-23)
+
+== Finotive 1-Phase 100K  risk funded 1.00% challenge 1.00%
+    A0     real fills 24-26   26,021  16-20   18,917  cash   5,903  ratio 4.4x
+    A1     real fills 24-26   30,061  16-20   18,917  cash   5,903  ratio 5.1x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23    7,805  16-20   14,437
+    select C1.25    NQ bars cost x2: worst3 16-23    9,113  16-20   14,085
+    select C1.5     NQ bars cost x2: worst3 16-23    4,577  16-20   10,816
+    select C2.0     NQ bars cost x2: worst3 16-23    8,356  16-20   13,785
+    step 2: chosen C1.25: real fills 24-26 36,040 vs baseline 30,061 (1.20x), cash 5,903 -> ADOPT
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  risk funded 1.50% challenge 2.00%
+    A0     real fills 24-26   26,771  16-20    9,047  cash  13,534  ratio 2.0x
+    A1     real fills 24-26   30,996  16-20    9,047  cash  14,569  ratio 2.1x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23      857  16-20    6,171
+    select C1.25    NQ bars cost x2: worst3 16-23   -1,085  16-20    6,539
+    select C1.5     NQ bars cost x2: worst3 16-23   -7,819  16-20   -1,469
+    select C2.0     NQ bars cost x2: worst3 16-23  -10,293  16-20   -4,316
+    step 2: intrabar stop kept (selection on 2016-23)
+
+== FundingPips 1-Step Flex 100K  risk funded 1.00% challenge 1.50%
+    A0     real fills 24-26   22,028  16-20   18,515  cash   2,664  ratio 8.3x
+    A1     real fills 24-26   26,104  16-20   18,515  cash   2,664  ratio 9.8x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23   10,727  16-20   15,005
+    select C1.25    NQ bars cost x2: worst3 16-23   10,185  16-20   15,529
+    select C1.5     NQ bars cost x2: worst3 16-23    8,825  16-20   15,262
+    select C2.0     NQ bars cost x2: worst3 16-23    7,559  16-20   14,014
+    step 2: intrabar stop kept (selection on 2016-23)
+
+== FunderPro Classic 100K  risk funded 1.00% challenge 1.50%
+    A0     real fills 24-26   25,556  16-20   16,038  cash   6,468  ratio 4.0x
+    A1     real fills 24-26   26,274  16-20   16,038  cash   6,468  ratio 4.1x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23    1,194  16-20   11,211
+    select C1.25    NQ bars cost x2: worst3 16-23    3,754  16-20   11,542
+    select C1.5     NQ bars cost x2: worst3 16-23    4,412  16-20   11,722
+    select C2.0     NQ bars cost x2: worst3 16-23    3,859  16-20   11,741
+    step 2: chosen C1.5: real fills 24-26 31,282 vs baseline 26,274 (1.19x), cash 6,468 -> ADOPT
+
+== WSFunded Ultra 2-Phase 100K  risk funded 1.25% challenge 2.00%
+    A0     real fills 24-26   33,984  16-20   24,248  cash   5,025  ratio 6.8x
+    A1     real fills 24-26   39,735  16-20   24,248  cash   8,464  ratio 4.7x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23    5,987  16-20   10,993
+    select C1.25    NQ bars cost x2: worst3 16-23    8,948  16-20   19,342
+    select C1.5     NQ bars cost x2: worst3 16-23    9,250  16-20   22,070
+    select C2.0     NQ bars cost x2: worst3 16-23   13,172  16-20   21,807
+    step 2: chosen C2: real fills 24-26 39,722 vs baseline 39,735 (1.00x), cash 8,464 -> not adopted
+
+== Funded Squad 1-Step Lite 100K  risk funded 1.00% challenge 1.00%
+    A0     real fills 24-26   21,829  16-20   20,567  cash   7,290  ratio 3.0x
+    A1     real fills 24-26   21,829  16-20   20,567  cash   7,290  ratio 3.0x
+    step 1: A1 ADOPTED (baseline A1)
+    select intrabar NQ bars cost x2: worst3 16-23    6,514  16-20   20,567
+    select C1.25    NQ bars cost x2: worst3 16-23       83  16-20   24,355
+    step 2: intrabar stop kept (selection on 2016-23)
+

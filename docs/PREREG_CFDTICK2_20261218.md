@@ -54,3 +54,25 @@ Same engine as CFDREAL: current settings, real-fill basis. On each NQ leg of the
 - `docs/jx_runs/cfdtick2_20261218.txt`, from `uv run python -u -m scripts.cfdtick2_20261218 --price`
 
 Tick hours are reused from the CFDFILLS Actions cache.
+
+## Result (2026-12-18, run after the push above)
+
+Tick summary (`docs/jx_runs/cfdtick2_ticks_20261218.txt`, R per trade on US100 ticks 2024-26): OD575 plain A0 +0.205,
+A1 +0.206, C1.25 +0.205, C1.5 +0.213, C2 +0.222; OD590 H2 A0 +0.091, A1 +0.101, C1.25 +0.081, C1.5 +0.089, C2 +0.080.
+A1 saves 5-7 stop-then-close trades but pays the full spread on every trade, so per trade it is about flat; the firm-level
+gain rests on a handful of trades.
+
+Pricing (`docs/jx_runs/cfdtick2_20261218.txt`, re-run IDENTICAL), real-fill $/yr 2024-26, A0 → A1, then step 2:
+
+| Account | A0 | A1 | Step 2 |
+|---|---|---|---|
+| Finotive 1-Phase Pro | 31,204 | 34,321 | intrabar kept |
+| Finotive 1-Phase | 26,021 | 30,061 | **C1.25 adopted: 36,040 (1.20x), cash 5,903, 2016-20 bars x2 14,085** |
+| Hola 1-Step Fly | 26,771 | 30,996 (cash 14,569) | intrabar kept |
+| FundingPips 1-Step Flex | 22,028 | 26,104 | intrabar kept |
+| FunderPro Classic | 25,556 | 26,274 | **C1.5 adopted: 31,282 (1.19x), cash 6,468, 2016-20 bars x2 11,722** |
+| WSFunded Ultra | 33,984 | 39,735 (cash 8,464) | C2 chosen, 1.00x: not adopted |
+| Funded Squad 1-Step Lite | 21,829 | 21,829 (no tick coverage) | intrabar kept |
+
+Verdict: A1 adopted on all accounts (mechanical). Close-based stop adopted at Finotive 1-Phase (H 1.25) and FunderPro
+(H 1.5). Implemented in `mt5/OpeningDriveScaled.mq5` v1.24 (`InpAnchorTrigger`, `InpSoftStopH`).
