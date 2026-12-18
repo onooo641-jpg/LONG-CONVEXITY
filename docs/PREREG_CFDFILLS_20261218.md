@@ -65,3 +65,14 @@ explained (listed by date). Separately, the days within the two weeks around eac
 ## Not covered
 - Item 5: the firm's own feed (spread, server clock, symbol specs) needs the firm's MT5 login.
 - Real execution at the firm (requotes, partial fills, max-deviation rejects): only a demo or live account shows it.
+
+## Addendum A (before Part 2 runs, 2026-12-18)
+- The custom-symbol bars carry **spread 0**: Part 2 checks the EA's logic and clock, and spread effects are measured
+  by Part 1 on ticks. With spread 0 the EA and the Python BID replay see the same prices.
+- The EA had no setting for a server on the EU summer-time calendar (it could only follow US DST or none, so an EU-DST
+  server would be read 1 hour wrong from late March to the US change and from late October to early November, and
+  its historical bars would be misdated in the 20-day range). Mechanical fix before the run: v1.22 adds
+  `InpServerEuDst` (true = the server shifts on the EU dates). The EU run uses it; the US run is unchanged v1.21 logic.
+- Tester settings: OD575 plain (`InpEntryHHMM` 935, K 8, F 0.125), funded risk 1%, `InpMaxSpreadPts` 1000 (off),
+  1-minute OHLC model, 2024-01-01 .. 2026-10-31, deposit 100,000, leverage 1:100. Mismatches from the 1-minute OHLC
+  model's own tick order inside a bar (stop and target in the same bar) are listed, not excused, in the 98% count.

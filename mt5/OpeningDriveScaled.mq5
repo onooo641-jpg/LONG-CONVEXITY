@@ -27,7 +27,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.21"
+#property version   "1.22"
 
 
 #include <Trade/Trade.mqh>
@@ -52,6 +52,7 @@ input int    InpLateMinutes    = 3;      // no entry if the terminal reaches the
 input double InpMaxSpreadPts   = 6.0;    // skip the day if the spread (index points) is wider at entry
 input double InpPriceToIndex   = 1.0;    // index points per 1.0 of the broker's price (1 for US100 quoted in points)
 input bool   InpServerUsDst    = true;   // broker server clock shifts with US daylight saving (most GMT+2/+3 servers)
+input bool   InpServerEuDst    = false;  // server clock shifts with EU summer time instead (last Sun Mar .. last Sun Oct)
 input int    InpServerGmtOffsetMin = -1; // -1 = read it live. Strategy Tester: the server's WINTER offset (120 for GMT+2/+3)
 input bool   InpTradeEnabled   = true;   // false = journal the signal only (paper mode)
 input string InpNewsFile       = "";     // optional MQL5/Files csv: "YYYY.MM.DD HH:MM" New York time per line
@@ -90,6 +91,17 @@ bool UsDst(datetime utc)
    return utc >= s && utc < e;
   }
 
+bool EuDst(datetime utc)
+  {
+   MqlDateTime u; TimeToStruct(utc, u);
+   datetime s = NthSunday(u.year, 4, 1) - 7 * 86400 + 3600;    // last Sunday of March 01:00 UTC
+   datetime e = NthSunday(u.year, 11, 1) - 7 * 86400 + 3600;   // last Sunday of October 01:00 UTC
+   return utc >= s && utc < e;
+  }
+
+// does the broker server clock run on summer time at this UTC instant
+bool SrvDst(datetime utc) { return InpServerEuDst ? EuDst(utc) : (InpServerUsDst && UsDst(utc)); }
+
 datetime UtcToNy(datetime utc) { return utc - (UsDst(utc) ? 4 : 5) * 3600; }
 
 // The tester has no real GMT clock (TimeGMT() there follows the server clock), so a fixed offset is used there.
@@ -98,7 +110,7 @@ bool FixedOffset() { return InpServerGmtOffsetMin >= 0 || MQLInfoInteger(MQL_TES
 int FixedOffsetAt(datetime server)
   {
    int base = (InpServerGmtOffsetMin >= 0 ? InpServerGmtOffsetMin : 120) * 60;
-   if(InpServerUsDst && UsDst(server - base)) base += 3600;
+   if(SrvDst(server - base)) base += 3600;
    return base;
   }
 
@@ -116,16 +128,16 @@ int ServerOffsetNow()
    return (int)(MathRound(d / 1800.0) * 1800);        // round to 30 minutes
   }
 
-// server time of a bar -> UTC, assuming the server keeps today's offset, shifted by US DST if InpServerUsDst
+// server time of a bar -> UTC, assuming the server keeps today's offset, shifted by the server's DST calendar
 datetime BarUtc(datetime server)
   {
    if(FixedOffset()) return server - FixedOffsetAt(server);
    int off = ServerOffsetNow();
    datetime utc = server - off;
-   if(InpServerUsDst)
+   if(InpServerUsDst || InpServerEuDst)
      {
-      bool nowDst = UsDst(NowUtc());
-      bool thenDst = UsDst(utc);
+      bool nowDst = SrvDst(NowUtc());
+      bool thenDst = SrvDst(utc);
       if(nowDst && !thenDst) utc += 3600;
       if(!nowDst && thenDst) utc -= 3600;
      }

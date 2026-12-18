@@ -1,0 +1,181 @@
+# CFDFILLS Part 2 (docs/PREREG_CFDFILLS_20261218.md): run the EA in MT5's Strategy Tester on a custom symbol built from
+# Dukascopy US100 1m bars in broker server time (US-DST and EU-DST clocks), compare with the Python replay.
+# Price data moves between jobs only as a short-lived artifact; only text output is committed.
+name: mt5 tester
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/mt5_tester_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: mt5-tester
+  cancel-in-progress: false
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2023-07-01_2023-12-31-none
+          restore-keys: us100-days-2023-07-01_2023-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2024-01-01_2024-06-30-none
+          restore-keys: us100-days-2024-01-01_2024-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2024-07-01_2024-12-31-none
+          restore-keys: us100-days-2024-07-01_2024-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2025-01-01_2025-06-30-none
+          restore-keys: us100-days-2025-01-01_2025-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2025-07-01_2025-12-31-none
+          restore-keys: us100-days-2025-07-01_2025-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2026-01-01_2026-06-30-none
+          restore-keys: us100-days-2026-01-01_2026-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2026-07-01_2026-10-31-none
+          restore-keys: us100-days-2026-07-01_2026-10-31-
+      - run: |
+          mkdir -p chunks
+          for r in "2023-07-01 2023-12-31" "2024-01-01 2024-06-30" "2024-07-01 2024-12-31" "2025-01-01 2025-06-30" "2025-07-01 2025-12-31" "2026-01-01 2026-06-30" "2026-07-01 2026-10-31"; do
+            set -- $r
+            timeout 25m uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet weekdays 2>&1 | grep -E "missing days|wrote|Traceback|Error" || true
+          done
+          uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
+          uv run python -u -m scripts.cfdfills_mt5_20261218 --csv bars 2>&1 | grep -v '^warning:'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mt5-tester-bars
+          path: bars/
+          retention-days: 2
+  tester:
+    needs: prep
+    runs-on: windows-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-tester-bars
+          path: bars
+      - name: Install MT5, import the custom symbols, run the EA in the Strategy Tester
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\mt5_tester_log.txt"
+          function L($s) { $s | Tee-Object -FilePath $log -Append }
+          L "mt5 tester run ${{ github.run_id }} $(Get-Date -Format o)"
+          $exe = "$env:RUNNER_TEMP\mt5setup.exe"
+          try { Invoke-WebRequest -Uri "https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe" -OutFile $exe -UseBasicParsing }
+          catch { L "download FAILED: $_"; exit 0 }
+          $p = Start-Process $exe -ArgumentList "/auto" -PassThru
+          $root = "C:\Program Files\MetaTrader 5"
+          for ($i = 0; $i -lt 60; $i++) { if (Test-Path "$root\metaeditor64.exe") { break }; Start-Sleep -Seconds 10 }
+          Start-Sleep -Seconds 30
+          Get-Process terminal64 -ErrorAction SilentlyContinue | Stop-Process -Force
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable" -PassThru
+          Start-Sleep -Seconds 150
+          Stop-Process -Id $t.Id -Force -ErrorAction SilentlyContinue
+          Start-Sleep -Seconds 5
+          $mql5 = "$root\MQL5"
+          $common = "$env:APPDATA\MetaQuotes\Terminal\Common\Files"
+          New-Item -ItemType Directory -Force -Path $common | Out-Null
+          Copy-Item "$env:GITHUB_WORKSPACE\bars\us100dk_us_m1.csv" "$common\" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\bars\us100dk_eu_m1.csv" "$common\" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\mt5\ImportUS100.mq5" "$mql5\Scripts\ImportUS100.mq5" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\mt5\OpeningDriveScaled.mq5" "$mql5\Experts\OpeningDriveScaled.mq5" -Force
+          foreach ($f in @("$mql5\Scripts\ImportUS100.mq5", "$mql5\Experts\OpeningDriveScaled.mq5")) {
+            Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$f`" /log:`"$env:RUNNER_TEMP\c.log`"" -Wait
+            L "compile $f -> $(Test-Path ($f -replace '\.mq5$', '.ex5'))"
+            Get-Content "$env:RUNNER_TEMP\c.log" -Encoding Unicode -ErrorAction SilentlyContinue | Select-Object -Last 3 | ForEach-Object { L "  $_" }
+          }
+          $ini = "[StartUp]`r`nScript=ImportUS100`r`nSymbol=EURUSD`r`nPeriod=H1`r`nShutdownTerminal=1`r`n"
+          Set-Content -Path "$root\import.ini" -Value $ini -Encoding Unicode
+          $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable /config:`"$root\import.ini`"" -PassThru
+          if (-not $t.WaitForExit(40 * 60 * 1000)) { L "import still running after 40 min; stopping"; Stop-Process -Id $t.Id -Force }
+          foreach ($s in @("US100DK", "US100EU")) { L "== import $s"; Get-Content "$common\${s}_import.txt" -ErrorAction SilentlyContinue | ForEach-Object { L "  $_" } }
+          New-Item -ItemType Directory -Force -Path "$mql5\Profiles\Tester" | Out-Null
+          New-Item -ItemType Directory -Force -Path "$env:GITHUB_WORKSPACE\out" | Out-Null
+          foreach ($run in @(@("US100DK", "true", "false", "us"), @("US100EU", "false", "true", "eu"))) {
+            $sym, $usd, $eud, $tag = $run
+            $set = "InpProgram=tester $tag`r`nInpMode=0`r`nInpEntryHHMM=935`r`nInpK=8`r`nInpF=0.125`r`nInpM=1`r`nInpRiskPct=1`r`nInpEvalRiskPct=0`r`nInpIsFunded=true`r`nInpMinHoldSec=0`r`nInpMaxLev=0`r`nInpCatStopMult=5`r`nInpAccountSize=100000`r`nInpFlatHHMM=1555`r`nInpRangeDays=20`r`nInpLateMinutes=3`r`nInpMaxSpreadPts=1000`r`nInpPriceToIndex=1`r`nInpServerUsDst=$usd`r`nInpServerEuDst=$eud`r`nInpServerGmtOffsetMin=120`r`nInpTradeEnabled=true`r`nInpNewsFile=`r`nInpJournal=journal_$tag.csv`r`nInpLinkOn=false`r`n"
+            Set-Content -Path "$mql5\Profiles\Tester\od_$tag.set" -Value $set -Encoding Unicode
+            $ti = "[Tester]`r`nExpert=OpeningDriveScaled.ex5`r`nExpertParameters=od_$tag.set`r`nSymbol=$sym`r`nPeriod=M1`r`nModel=1`r`nExecutionMode=0`r`nOptimization=0`r`nFromDate=2024.01.01`r`nToDate=2026.10.31`r`nForwardMode=0`r`nDeposit=100000`r`nCurrency=USD`r`nLeverage=1:100`r`nUseLocal=1`r`nUseRemote=0`r`nUseCloud=0`r`nVisual=0`r`nReport=reports\od_$tag`r`nReplaceReport=1`r`nShutdownTerminal=1`r`n"
+            Set-Content -Path "$root\tester_$tag.ini" -Value $ti -Encoding Unicode
+            L "== tester $tag ($sym) start $(Get-Date -Format o)"
+            $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable /config:`"$root\tester_$tag.ini`"" -PassThru
+            if (-not $t.WaitForExit(45 * 60 * 1000)) { L "tester still running after 45 min; stopping"; Stop-Process -Id $t.Id -Force }
+            L "   end $(Get-Date -Format o)"
+            $j = Get-ChildItem -Path $root -Recurse -Filter "journal_$tag.csv" -ErrorAction SilentlyContinue | Select-Object -First 1
+            if (-not $j) { $j = Get-ChildItem -Path "$env:APPDATA\MetaQuotes" -Recurse -Filter "journal_$tag.csv" -ErrorAction SilentlyContinue | Select-Object -First 1 }
+            if ($j) { Copy-Item $j.FullName "$env:GITHUB_WORKSPACE\out\journal_$tag.csv"; L "   journal $($j.FullName) $($j.Length) bytes" } else { L "   no journal found" }
+            Get-ChildItem "$root\reports\od_$tag*" -ErrorAction SilentlyContinue | ForEach-Object { L "   report $($_.Name) $($_.Length) bytes" }
+          }
+          L "== tester logs (tail)"
+          Get-ChildItem "$root\Tester\logs\*.log", "$root\Tester\Agent-*\logs\*.log" -ErrorAction SilentlyContinue | ForEach-Object { L "-- $($_.FullName)"; Get-Content $_.FullName -Encoding Unicode | Select-Object -Last 40 | ForEach-Object { L "  $_" } }
+          L "== terminal log (tail)"
+          Get-ChildItem "$root\logs\*.log" -ErrorAction SilentlyContinue | ForEach-Object { Get-Content $_.FullName -Encoding Unicode | Select-Object -Last 30 | ForEach-Object { L "  $_" } }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mt5-tester-out
+          path: |
+            out/
+            mt5_tester_log.txt
+          retention-days: 3
+          if-no-files-found: ignore
+  analyse:
+    needs: [prep, tester]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-tester-bars
+          path: bars
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-tester-out
+          path: got
+        continue-on-error: true
+      - run: |
+          f=docs/jx_runs/cfdfills_mt5_20261218.txt
+          { echo "== tester log"; cat got/mt5_tester_log.txt 2>/dev/null | grep -v -E 'Compile\s|compiled ' | sed -E 's/(login )[0-9]+/\1<demo>/' | tail -150; echo; echo "== comparison";
+            uv run python -u -m scripts.cfdfills_mt5_20261218 --compare bars/ref_trades.csv got/out/journal_us.csv got/out/journal_eu.csv 2>&1 | grep -v '^warning:';
+            echo "run ${{ github.run_id }}"; } > $f
+          cat $f
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $f
+          git commit -m "mt5 tester: run ${{ github.run_id }} [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
