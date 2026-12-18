@@ -76,3 +76,4 @@
 {"block_seen": 532766348, "chain": "arbitrum", "detect_ms": 26149, "hf": 0.3165481392195269, "n_ready": 532766439, "sim": null, "user": "0x558b449a8dac6eb3ffcb5eaa61c47f3185e78a9b", "ver": 2, "wall": 1797108416.1586082}
 {"block_seen": 532766439, "chain": "arbitrum", "detect_ms": 173362, "hf": 0.8948922176460571, "n_ready": 532766965, "sim": null, "user": "0x0d46de67f54645cb4d3f5562534fb6efcd2eb403", "ver": 2, "wall": 1797108589.5234249}
 {"block_seen": 532766439, "chain": "arbitrum", "detect_ms": 173675, "hf": 0.9258846449197349, "n_ready": 532766967, "sim": null, "user": "0x0ded4a9cccf818b6c200cc53a15842c2c0933bd1", "ver": 2, "wall": 1797108589.836895}
+{"block_seen": 534345276, "chain": "arbitrum", "detect_ms": 466, "hf": 0.9999871256966706, "n_ready": 534345278, "sim": null, "user": "0x091c9d05efc035103bca58c8b1436cba7031c96e", "ver": 2, "wall": 1797562928.6753702}
