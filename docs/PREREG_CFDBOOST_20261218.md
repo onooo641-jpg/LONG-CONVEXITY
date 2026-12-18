@@ -57,3 +57,36 @@ For each account at its final settings, the full dashboard row:
 Commands:
 - `uv run python -u -m scripts.cfdboost_20261218 | tee docs/jx_runs/cfdboost_20261218.txt`
 - `VMODE=real uv run python -u -m scripts.cfdboost_20261218 | tee docs/jx_runs/cfdreal_20261218.txt`
+
+## Result (2026-12-18; both parts re-run identical)
+
+**Part A, CFDBOOST.** Settings chosen on 2016-23 at cost x2. The second index was never chosen for any account.
+
+| Account | Chosen funded / challenge risk | 2024-26 at cost x2 (adopted → chosen) | Cash | At cost x1 | Verdict |
+|---|---|---|---|---|---|
+| Finotive Pro | 1.25 / 2.0% | 25,264 → 37,593 (1.49x) | 12,796 | 39,806 → 44,869 | ADOPT |
+| WSFunded | 1.25 / 2.0% | 30,656 → 39,510 (1.29x) | 8,464 | 37,646 → 47,467 | ADOPT |
+| Hola Fly with commission | 1.5 / 2.0% | 11,254 → 30,819 (2.74x) | 13,499 | 15,561 → 33,013 | ADOPT |
+| Finotive | 0.75 / 2.0% | 1.02x | | | KEEP |
+| FundingPips | 1.0 / 2.0% | 1.07x, and lower at cost x1 | | | KEEP |
+| FunderPro | 1.0 / 2.0% | 0.96x | | | KEEP |
+| Funded Squad | 1.0 / 1.5% | 1.06x | | | KEEP |
+
+Rule fit at Finotive (official page, render cfd49/50/54):
+- floating-drawdown strike at 2% on funded accounts only (1.25% risk fits; a rare gap could reach it);
+- no floating penalty in the challenge;
+- notional limit 5,000% of the account (our maximum is about 14x).
+
+**Part B, CFDREAL.** Full rows on real fills: `docs/jx_runs/cfdreal_20261218.txt`.
+
+| Account | 2024-26 $/yr | Cash |
+|---|---|---|
+| WSFunded | 33,977 | 5,025 |
+| Finotive Pro | 31,208 | 13,710 |
+| Hola Fly ($1/pt) | 26,771 | 13,534 |
+| Finotive | 26,021 | 5,903 |
+| FunderPro | 25,556 | 6,468 |
+| FundingPips | 22,032 | 2,664 |
+| Funded Squad | 21,829 | 7,290 |
+
+The first-payout columns are in the file.

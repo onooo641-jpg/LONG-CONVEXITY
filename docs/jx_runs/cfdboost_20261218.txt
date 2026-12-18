@@ -1,0 +1,91 @@
+CFDBOOST: funded risk x challenge risk x second index; chosen on worst-3 years 2016-23 at cost x2; judged 2024-26.
+
+== Finotive 1-Phase Pro 100K  adopted rf 1.00% er 1.00% none  ->  chosen rf 1.25% er 2.00% none
+    rf 1.25% er 2.00% none      worst3   13,088  $/yr   19,803 /   53,913 /   37,593  cash  12,796  <chosen
+    rf 0.75% er 2.00% none      worst3    9,963  $/yr   14,676 /   36,134 /   27,185  cash   6,398
+    rf 1.50% er 2.00% none      worst3    8,920  $/yr   21,133 /   50,172 /   43,320  cash   9,595
+    rf 1.25% er 1.50% none      worst3    8,461  $/yr   16,432 /   49,441 /   38,962  cash   9,140
+    rf 0.75% er 1.50% none      worst3    7,662  $/yr   12,078 /   28,433 /   26,437  cash   6,398
+    rf 0.75% er 1.25% none      worst3    6,966  $/yr   11,516 /   27,383 /   26,959  cash   5,484
+    rf 1.00% er 2.00% none      worst3    6,903  $/yr   12,786 /   49,683 /   32,466  cash   8,226
+    rf 1.50% er 1.50% none      worst3    6,536  $/yr   14,228 /   41,266 /   42,841  cash  11,882
+    rf 1.00% er 1.00% none      worst3    4,053  $/yr   10,696 /   27,857 /   25,264  cash   8,226  <adopted
+    cost x2 24-26: adopted 25,264 (cash 8,226)  chosen 37,593 (cash 12,796)  1.49x;  cost x1 24-26: adopted 39,806 chosen 44,869  -> ADOPT
+    BEST|Finotive 1-Phase Pro 100K|(0.0125, 0.02, 'none')
+
+== Finotive 1-Phase 100K  adopted rf 1.00% er 1.00% none  ->  chosen rf 0.75% er 2.00% none
+    rf 0.75% er 2.00% none      worst3   13,199  $/yr   16,077 /   38,682 /   27,687  cash   6,500  <chosen
+    rf 1.25% er 2.00% none      worst3   12,633  $/yr   25,125 /   57,181 /   42,730  cash   9,750
+    rf 1.50% er 2.00% none      worst3   12,419  $/yr   19,254 /   52,775 /   46,265  cash   7,800
+    rf 1.50% er 1.50% none      worst3   11,657  $/yr   17,807 /   41,093 /   43,246  cash   7,158
+    rf 1.00% er 2.00% none      worst3   10,893  $/yr   18,356 /   49,258 /   32,108  cash   5,850
+    rf 0.75% er 1.50% none      worst3   10,496  $/yr   13,255 /   35,220 /   27,101  cash   5,200
+    rf 1.50% er 1.00% none      worst3   10,158  $/yr   15,698 /   36,588 /   32,007  cash   6,500
+    rf 0.75% er 1.25% none      worst3   10,053  $/yr   13,374 /   32,129 /   29,381  cash   3,900
+    rf 1.00% er 1.00% none      worst3    7,805  $/yr   14,437 /   29,867 /   27,174  cash   6,722  <adopted
+    cost x2 24-26: adopted 27,174 (cash 6,722)  chosen 27,687 (cash 6,500)  1.02x;  cost x1 24-26: adopted 36,102 chosen 34,153  -> KEEP adopted
+    BEST|Finotive 1-Phase 100K|(0.01, 0.01, 'none')
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  adopted rf 1.00% er 1.00% none  ->  chosen rf 1.50% er 2.00% none
+    rf 1.50% er 2.00% none      worst3      857  $/yr    6,171 /   26,901 /   30,819  cash  13,499  <chosen
+    rf 1.25% er 2.00% none      worst3      439  $/yr    5,456 /   25,226 /   32,655  cash   9,731
+    rf 1.50% er 1.50% none      worst3   -1,051  $/yr    7,174 /   20,310 /   19,658  cash  16,758
+    rf 1.25% er 1.50% none      worst3   -1,637  $/yr    5,054 /   22,020 /   28,525  cash   9,576
+    rf 1.50% er 1.25% none      worst3   -2,210  $/yr    5,797 /   18,306 /   17,010  cash   9,576
+    rf 1.25% er 1.25% none      worst3   -2,594  $/yr    1,642 /   19,159 /   20,856  cash   6,703
+    rf 1.00% er 2.00% none      worst3   -3,199  $/yr      251 /   21,891 /   23,089  cash  11,012
+    rf 1.25% er 1.00% YM full   worst3   -3,213  $/yr    3,455 /    7,774 /   20,563  cash  14,864
+    rf 1.00% er 1.00% none      worst3   -5,083  $/yr   -2,029 /    5,950 /   11,254  cash   6,224  <adopted
+    cost x2 24-26: adopted 11,254 (cash 6,224)  chosen 30,819 (cash 13,499)  2.74x;  cost x1 24-26: adopted 15,561 chosen 33,013  -> ADOPT
+    BEST|Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)|(0.015, 0.02, 'none')
+
+== FundingPips 1-Step Flex 100K  adopted rf 1.00% er 1.50% none  ->  chosen rf 1.00% er 2.00% none
+    rf 1.00% er 2.00% none      worst3   12,596  $/yr   16,213 /   43,189 /   28,599  cash   3,330  <chosen
+    rf 1.25% er 2.00% none      worst3   12,409  $/yr   17,157 /   46,643 /   28,762  cash   3,330
+    rf 1.50% er 2.00% none      worst3   12,027  $/yr   17,973 /   48,294 /   28,762  cash   3,330
+    rf 0.75% er 1.50% none      worst3   10,824  $/yr   14,034 /   30,707 /   26,022  cash   2,664
+    rf 1.00% er 1.50% none      worst3   10,727  $/yr   15,005 /   35,503 /   26,660  cash   2,664  <adopted
+    rf 1.25% er 1.50% none      worst3   10,661  $/yr   15,377 /   39,296 /   27,504  cash   2,664
+    rf 0.75% er 2.00% none      worst3   10,392  $/yr   16,694 /   34,128 /   26,249  cash   3,330
+    rf 1.00% er 1.25% none      worst3   10,069  $/yr   15,653 /   35,612 /   26,892  cash   2,664
+    cost x2 24-26: adopted 26,660 (cash 2,664)  chosen 28,599 (cash 3,330)  1.07x;  cost x1 24-26: adopted 31,583 chosen 30,607  -> KEEP adopted
+    BEST|FundingPips 1-Step Flex 100K|(0.01, 0.015, 'none')
+
+== FunderPro Classic 100K  adopted rf 1.00% er 1.50% none  ->  chosen rf 1.00% er 2.00% none
+    rf 1.00% er 2.00% none      worst3    3,407  $/yr   12,538 /   33,064 /   27,556  cash   9,163  <chosen
+    rf 1.50% er 2.00% YM split  worst3    3,193  $/yr    9,906 /   17,838 /   28,358  cash   8,624
+    rf 1.50% er 1.25% none      worst3    3,135  $/yr   12,082 /   38,357 /   35,255  cash   7,007
+    rf 1.50% er 1.50% none      worst3    3,135  $/yr   13,173 /   40,720 /   37,841  cash   8,085
+    rf 0.75% er 2.00% none      worst3    2,908  $/yr    8,133 /   24,418 /   21,146  cash   7,546
+    rf 1.50% er 2.00% none      worst3    2,596  $/yr   12,005 /   36,656 /   42,306  cash   9,702
+    rf 1.25% er 2.00% ES split  worst3    2,462  $/yr    4,264 /   41,987 /   20,588  cash   8,085
+    rf 1.50% er 1.00% none      worst3    2,084  $/yr   11,888 /   18,579 /   30,944  cash   4,312
+    rf 1.00% er 1.50% none      worst3    1,194  $/yr   11,211 /   32,685 /   28,683  cash   7,546  <adopted
+    cost x2 24-26: adopted 28,683 (cash 7,546)  chosen 27,556 (cash 9,163)  0.96x;  cost x1 24-26: adopted 29,233 chosen 27,917  -> KEEP adopted
+    BEST|FunderPro Classic 100K|(0.01, 0.015, 'none')
+
+== WSFunded Ultra 2-Phase 100K  adopted rf 1.00% er 1.50% none  ->  chosen rf 1.25% er 2.00% none
+    rf 1.25% er 2.00% none      worst3    5,987  $/yr   10,993 /   36,861 /   39,510  cash   8,464  <chosen
+    rf 1.00% er 2.00% none      worst3    5,672  $/yr   12,892 /   40,435 /   32,734  cash   6,348
+    rf 1.50% er 2.00% none      worst3    5,477  $/yr   12,894 /   43,856 /   45,533  cash  10,589
+    rf 0.75% er 2.00% none      worst3    4,838  $/yr    9,633 /   28,627 /   25,694  cash   6,348
+    rf 1.50% er 1.50% none      worst3    3,804  $/yr   17,395 /   44,651 /   32,791  cash   6,357
+    rf 1.25% er 1.50% none      worst3    2,957  $/yr   14,336 /   47,210 /   27,227  cash   6,348
+    rf 1.00% er 1.25% none      worst3    2,465  $/yr    7,314 /   25,081 /   26,547  cash   5,819
+    rf 0.75% er 1.25% none      worst3    2,330  $/yr    6,640 /   23,593 /   20,960  cash   3,703
+    rf 1.00% er 1.50% none      worst3     -607  $/yr   10,150 /   32,431 /   30,656  cash   6,877  <adopted
+    cost x2 24-26: adopted 30,656 (cash 6,877)  chosen 39,510 (cash 8,464)  1.29x;  cost x1 24-26: adopted 37,646 chosen 47,467  -> ADOPT
+    BEST|WSFunded Ultra 2-Phase 100K|(0.0125, 0.02, 'none')
+
+== Funded Squad 1-Step Lite 100K  adopted rf 1.00% er 1.00% none  ->  chosen rf 1.00% er 1.50% none
+    rf 1.00% er 1.50% none      worst3    9,101  $/yr   23,054 /   35,278 /   23,090  cash  10,706  <chosen
+    rf 1.00% er 2.00% none      worst3    8,949  $/yr   26,464 /   33,479 /   22,717  cash   9,541
+    rf 1.00% er 1.00% none      worst3    6,514  $/yr   20,567 /   21,653 /   21,829  cash   7,290  <adopted
+    rf 1.00% er 1.25% none      worst3    6,260  $/yr   20,962 /   33,122 /   22,277  cash   8,748
+    rf 0.75% er 2.00% none      worst3    5,840  $/yr   22,926 /   22,814 /   19,782  cash  10,034
+    rf 1.25% er 1.25% none      worst3    5,796  $/yr   23,723 /   23,890 /   15,752  cash   9,919
+    rf 1.25% er 1.00% none      worst3    4,452  $/yr   23,198 /   17,679 /   11,757  cash  10,206
+    rf 1.25% er 1.50% none      worst3    3,488  $/yr   20,709 /   30,260 /   19,846  cash  13,290
+    cost x2 24-26: adopted 21,829 (cash 7,290)  chosen 23,090 (cash 10,706)  1.06x;  cost x1 24-26: adopted 28,295 chosen 29,013  -> KEEP adopted
+    BEST|Funded Squad 1-Step Lite 100K|(0.01, 0.01, 'none')
+

@@ -6,18 +6,18 @@ rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
 ## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
 Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from
-`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125, `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0.
+`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec).
 Set `InpIsFunded` = false on the challenge, true once funded. `InpMinHoldSec` = 60 only where the firm bans trades closed
 inside 60 s; then the bot places no stop/target for 60 s (a broker stop at 5 x the stop distance stays on as a crash
 guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or target, else places them.
 
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
-| Finotive 1-Phase Pro | 935 | 0 (= 1.0) | 0 | 39,806 | 3,656 |
-| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule) | 935 | 1.5 | 60 | 37,646 | 3,174 |
+| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST) | 935 | **2.0** | 0 | 31,208 (real fills) | 13,710 |
+| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST) | 935 | **2.0** | 60 | 33,977 (real fills) | 5,025 |
 | Finotive 1-Phase | 935 | 0 (= 1.0) | 0 | 36,102 | 3,250 |
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file) | 935 | 1.5 | 0 | 32,810 | 2,695 |
-| Hola Prime 1-Step Fly | 935 | 0 (= 1.0) | 0 | 29,080 | 3,132 |
+| Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 26,771 (real fills) | 13,534 |
 | FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 31,583 | 1,998 |
 | Funded Squad 1-Step Lite (**`InpF` 0.15 since CFDCOST2, 18 Dec**) | 950 | 0 (= 1.0) | 60 | 28,295 | 5,832 |
 

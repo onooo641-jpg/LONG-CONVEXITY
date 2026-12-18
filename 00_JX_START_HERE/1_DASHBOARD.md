@@ -13,43 +13,73 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ## 1. What works: one account at each firm that passes
 
-- **CFD firms** run the opening-drive bot (`mt5/OpeningDriveScaled.mq5`) on a 100K account.
-- **Futures firms** run Z, the friend's strategy, at $1,300 risk on a 50K account.
+**All CFD figures are on real fills** (updated 18 Dec):
+- real US100 tick prices, spread and stop slippage;
+- the model's cost on top;
+- Hola's $8/lot commission;
+- FundingPips' official leverage;
+- today's improved risk settings.
 
-| Firm | Type | $/yr (2024-26) | On real ticks | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
+Futures figures already use the worse of on-time and 1-minute-late fills.
+
+| Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| Finotive 1-Phase Pro | CFD | 39,806 | 28,125 | 7,243 | 5.5x | 64 / 181 | 1,828 | 3,015 | 0% |
-| WSFunded Ultra (1 account max) | CFD | 37,646 | 29,344 | 5,246 | 7.2x | 73 / 218 | 1,058 | 2,125 | 0% |
-| Finotive 1-Phase | CFD | 36,102 | 26,021 | 5,903 | 6.1x | 62 / 174 | 1,300 | 3,040 | 0% |
-| **FundingPips 1-Step Flex** | CFD | 31,583 | ~18,000 ⚠ | **1,998** | **15.8x** | 106 / 232 | 666 | 1,647 | 17% |
-| FunderPro Classic | CFD | 29,233 | 25,556 | 6,468 | 4.5x | 76 / 203 | 1,078 | 2,028 | 0% |
-| Hola Prime 1-Step Fly ⚠ (demoted) | CFD | 29,080 | 13,499 ($8/lot comm.) | 3,352 | 8.7x | **54** / 170 | 958 | 2,826 | 0% |
-| Funded Squad 1-Step Lite (new stop setting, 18 Dec) | CFD | 28,295 | ~21,800 (2x cost) | 5,832 | 4.9x | 92 / 198 (old setting) | 2,916 (old) | 9,730 (old) | 3% (old) |
-| Lucid Flex 50K | Futures | 5,794 | n/a | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
-| Elevate X Standard 50K | Futures | 3,877 | n/a | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
-| TTP Prime 50K | Futures | 3,291 | n/a | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
-| Topstep 50K (baseline) | Futures | 2,197 | n/a | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
+| **WSFunded Ultra** (1 account max) ⬆ | CFD | **33,977** | 24,248 | 5,025 | 6.8x | 62 / 157 | 2,116 | 2,732 | 0% |
+| **Finotive 1-Phase Pro** ⬆ | CFD | **31,208** | 25,211 | 13,710 | 2.3x | 50 / 168 | 1,828 | 3,702 | 0% |
+| Hola Prime 1-Step Fly ⬆ ⚠ | CFD | 26,771 | 9,047 | 13,534 | 2.0x | 37 / 153 | 2,873 | 7,946 | 0% |
+| Finotive 1-Phase | CFD | 26,021 | 18,917 | 5,903 | 4.4x | 58 / 175 | 1,300 | 2,944 | 9% |
+| FunderPro Classic | CFD | 25,556 | 16,038 | 6,468 | 4.0x | 102 / 224 | 1,617 | 2,770 | 0% |
+| **FundingPips 1-Step Flex** | CFD | 22,032 | 18,515 | **2,664** | **8.3x** | 69 / 182 | 1,332 | 1,977 | 3% |
+| Funded Squad 1-Step Lite ⬆ | CFD | 21,829 | 20,567 | 7,290 | 3.0x | 88 / 200 | 2,187 | 6,596 | 6% |
+| Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
+| Elevate X Standard 50K | Futures | 3,877 | | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
+| TTP Prime 50K | Futures | 3,291 | | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
+| Topstep 50K (baseline) | Futures | 2,197 | | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
+
+⬆ = settings improved today.
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
 - **Typical / unlucky:** the median start and the 90th-percentile start.
 - **Never paid:** the share of starts still unpaid by October 2026.
 
+**What changed today**
+- **More risk per trade where it pays (CFDBOOST):** the settings were chosen on 2016-23 and checked on 2024-26 at real
+  cost; both runs gave identical results.
+
+  | Firm | Challenge risk | Funded risk |
+  |---|---|---|
+  | WSFunded | 2% | 1.25% |
+  | Finotive Pro | 2% | 1.25% |
+  | Hola | 2% | 1.5% |
+
+  - In real-fill terms, WSFunded goes from $29.3K to $34.0K and Finotive Pro from $28.1K to $31.2K. Hola's gain (from
+    $13.5K) is the largest of the three.
+  - Higher challenge risk mostly means passing sooner, and a failed challenge only costs the fee.
+  - **Trade-off: more cash is needed.** Finotive Pro rises from $7.2K to $13.7K and Hola from $3.4K to $13.5K.
+  - These settings fit Finotive's official rules: the funded floating-drawdown strike is at 2%, the challenge has no
+    floating limit, and the notional limit is 5,000%.
+- **Funded Squad:** wider stop (`InpF` 0.15). Its figure uses double cost, because the tick data covers only the old
+  stop.
+- **Tested and rejected:** adding a second index (S&P or Dow) on the same account, at full or split risk. It never won
+  on 2016-23.
+- **Buying challenges at 50% off** (sales such as Finotive's HOLIDAY65) adds about $1-10K/yr per account. Hola gains
+  the most, because its fees are highest.
+
 **Notes**
-- **"On real ticks"** reprices the same trades using real US100 tick prices, spread and stop slippage. Six of the
-  seven CFD firms keep 71-87% of their profit (robust). **FundingPips keeps 58%, which counts as fill-sensitive**: its
-  ~18K is an estimate scaled from a run at 1:5 leverage. Start it with one account and compare its first 20 trades.
-- ⚠ **Hola Prime has been demoted.** Its official rulebook (read by Jx) charges $8 per lot round trip on Fly funded
-  accounts:
-  - With that charge, 1-Step Fly makes about **$13.5K/yr on real ticks** if a US100 lot is $1 per point, and about $21K
-    only if a lot is $10 per point.
-  - The 2-Step Lite account (no commission) makes about $12.3K.
-  - Either way it is below Finotive, WSFunded and FunderPro. Malaysia access and the EA add-on are also still
-    unconfirmed.
+- **FundingPips** now has a real run instead of an estimate: $22.0K/yr on just $2.7K cash, still the best return on
+  cash.
+- ⚠ **Hola is still unverified.** Malaysia access and the EA add-on price are unknown.
+  - Its figures assume a US100 lot is $1 per point. If MT5 shows contract size 10 ($10 per point), Hola 1-Step Fly
+    makes about $48.8K on real fills.
+  - Hola 2-Step Lite (no commission) makes only $12.3K.
 - **Also passing:**
   - FundedHero, with Jx's own session strategies: $7.2K/yr on $4.2K cash.
   - TradeDay passes only when you hold 5 accounts.
-- **Full table with sources:** [`FIRST_PAYOUT_ALL_20261218.md`](3_ALL_FIRMS_ONE_ACCOUNT.md).
+- **Sources:**
+  - `docs/jx_runs/cfdreal_20261218.txt`
+  - `docs/jx_runs/cfdboost_20261218.txt`
+  - older quoted-fill table: [All firms, one account each](3_ALL_FIRMS_ONE_ACCOUNT.md)
 
 **Whole CFD book (several CFD accounts together, about $14K cash)**
 - The backtest gives about $129-143K/yr for 2024-26.
@@ -71,7 +101,7 @@ short.
 |---|---|---|
 | **Bot logic** | Does the MT5 bot take the same trades as the backtest? | ✅ **PASS.** 99.7-99.9% same days, same total R; re-run identical. It found and fixed a real bug: on US half-days the bot used to hold the position overnight. Fixed in v1.23, which needs `early_close_2026_27.csv` in `MQL5\Files`. |
 | **Spread** | Are real US100 spreads close to what the model charges (~1.9 points)? | ✅ **Close enough** (third-party source): FundingPips 2.4, Hola 2.3, Finotive 2.0 points. Slightly above the model, but well inside the 2x-cost stress test. WSFunded, FunderPro and Funded Squad are not listed anywhere readable. |
-| **Real tick fills** | Do profits survive real tick-by-tick fills? | ✅ **Survives.** Six of 7 CFD accounts keep 71-87% (robust). FundingPips keeps 58% (fill-sensitive: start small). The cost is the spread plus rare stop gaps. Re-run identical. |
+| **Real tick fills** | Do profits survive real tick-by-tick fills? | ✅ **Survives.** Every CFD account stays at $21-34K/yr on real fills (table above). FundingPips keeps the least of its quoted figure (70%), so start it small and compare its first 20 trades. The cost is the spread plus rare stop gaps. Re-run identical. |
 
 Earlier checks already passed:
 - no bug in the CFD figures (CFDAUDIT);
@@ -84,9 +114,12 @@ Earlier checks already passed:
 ## 3. Waiting on Jx (only he can do these)
 
 1. **Choose the first firm.**
-   - Verified options: FundingPips Flex (least cash) or Finotive 1-Phase. Finotive is 65% off until 23 Dec. Before
-     buying Finotive, read its Notional Volume Strike and Floating Drawdown Strike rules.
-   - Hola is demoted (commission), so skip it.
+   - Verified options, by profit on real fills:
+     - **WSFunded Ultra:** $34K/yr on $5.0K cash. One account only.
+     - **Finotive 1-Phase Pro:** $31K on $13.7K. Finotive 1-Phase is $26K on $5.9K. Both are 65% off with HOLIDAY65
+       until 23 Dec, and their strike rules are now read and fit the settings.
+     - **FundingPips Flex:** $22K on only $2.7K.
+   - Hola: only if the checkout shows Malaysia and a US100 contract size of 10 (MT5 symbol spec). Otherwise skip it.
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
    during US summer time).
    Options:
