@@ -19,7 +19,7 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file) | 935 | 1.5 | 0 | 32,810 | 2,695 |
 | Hola Prime 1-Step Fly | 935 | 0 (= 1.0) | 0 | 29,080 | 3,132 |
 | FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 31,583 | 1,998 |
-| Funded Squad 1-Step Lite (low priority) | 950 | 0 (= 1.0) | 60 | 20,220 | 8,019 |
+| Funded Squad 1-Step Lite (**`InpF` 0.15 since CFDCOST2, 18 Dec**) | 950 | 0 (= 1.0) | 60 | 28,295 | 5,832 |
 
 Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With the hold on, the journal shows a
 "hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.
@@ -66,7 +66,7 @@ The older single setting (09:50, K 6) is kept below the table for reference only
 | Account | InpMode | InpEntryHHMM | InpK | InpF | InpM | InpRiskPct | InpEngineId |
 |---|---|---|---|---|---|---|---|
 | FundingPips 1 Step Flex 100K (x3) | 0 (OD) | 935 | 8 | 0.125 | 1 | 1.0 | cfd:fundingpips1 / 2 / 3 |
-| Funded Squad 1 Step Lite 100K | 0 (OD) | 950 | 8 | 0.125 | 1 | 1.0 | cfd:fundedsquad1 |
+| Funded Squad 1 Step Lite 100K | 0 (OD) | 950 | 8 | **0.15** (CFDCOST2) | 1 | 1.0 | cfd:fundedsquad1 |
 | Finotive 2-Phase Pro 100K (optional, **not** in the $15K book) | 0 (OD) | 950 | 8 | 0.10 | 1 | 1.0 | cfd:finotive1 |
 | TFW Rapid PRO 100K | 1 (ORB) | 1015 | 4 | 0.15 | 1 | 0.75 | cfd:tfw1 |
 | Goat Premium 2-Step 100K | 1 (ORB) | 1015 | 3 | 0.15 | 1 | 1.0 | cfd:goat1 |

@@ -24,7 +24,7 @@ reproducible command in [`FIGURES_LEDGER.md`](FIGURES_LEDGER.md).
 | **FundingPips 1-Step Flex** | CFD | 31,583 | ~18,000 ⚠ | **1,998** | **15.8x** | 106 / 232 | 666 | 1,647 | 17% |
 | FunderPro Classic | CFD | 29,233 | 25,556 | 6,468 | 4.5x | 76 / 203 | 1,078 | 2,028 | 0% |
 | Hola Prime 1-Step Fly ⚠ (demoted) | CFD | 29,080 | 13,499 ($8/lot comm.) | 3,352 | 8.7x | **54** / 170 | 958 | 2,826 | 0% |
-| Funded Squad 1-Step Lite | CFD | 20,220 | 17,595 | 10,935 | 1.8x | 92 / 198 | 2,916 | 9,730 | 3% |
+| Funded Squad 1-Step Lite (new stop setting, 18 Dec) | CFD | 28,295 | ~21,800 (2x cost) | 5,832 | 4.9x | 92 / 198 (old setting) | 2,916 (old) | 9,730 (old) | 3% (old) |
 | Lucid Flex 50K | Futures | 5,794 | n/a | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | n/a | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | n/a | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |

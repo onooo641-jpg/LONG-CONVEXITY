@@ -36,3 +36,27 @@ Days where the CFD price touches the stop but NQ does not. These were about 60% 
 on NQ bars.
 
 Command: `uv run python -u -m scripts.cfdcost2_20261218 | tee docs/jx_runs/cfdcost2_20261218.txt`
+
+## Result (2026-12-18, re-run identical)
+
+| Account | Chosen on 2016-23 | 2024-26 at 2x cost, adopted → chosen | Verdict |
+|---|---|---|---|
+| Finotive Pro | f0.125 k8 | 25,264 (same as adopted) | KEEP |
+| Finotive | f0.125 k8 | 27,174 (same as adopted) | KEEP |
+| Hola Fly | f0.125 k10 | 25,197 → 21,556 | KEEP |
+| FundingPips | f0.10 k10 | 18,818 → 14,557 | KEEP |
+| FunderPro | f0.10 k10 | 28,683 → 20,359 | KEEP |
+| WSFunded | f0.10 k10 | 30,656 → 29,600 | KEEP |
+| **Funded Squad** (OD590 H2) | **f0.15 k8** | **7,159 → 21,829 (3.05x)** | **ADOPT** |
+
+Funded Squad's chosen setting at 1x cost:
+- 2024-26: 28,295 vs 20,220;
+- 2016-20: 20,567 at 2x cost;
+- cash (max hole 2021-26): 5,832 vs 10,935, ratio 4.9x vs 1.8x.
+
+Caution: the Funded Squad grid is noisy. The adopted cell is a dip among its neighbours at 2x cost.
+
+The new setting has no tick replay; the tick table covers f 0.125 only. The EA setting changes to `InpF` 0.15 for
+Funded Squad only (`docs/CFD_EA_SETUP.md`).
+
+Outputs: `docs/jx_runs/cfdcost2_20261218.txt`; the cash figures come from the same engine (cash_one pattern).
