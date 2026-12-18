@@ -1,0 +1,9 @@
+CFDAUDIT cash context: 2024-26 $/yr, cash = max hole 2021-26, ROI; quoted fills (A0) then pessimistic (A5).
+
+  Finotive 1-Phase Pro 100K                                39,806   7,243    5.5x     21,476   8,226    2.6x
+  Finotive 1-Phase 100K                                    36,102   5,903    6.1x     23,488   5,850    4.0x
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)      29,080   3,352    8.7x     22,979   3,830    6.0x
+  FundingPips 1-Step Flex 100K                             22,896   1,998   11.5x     13,082   2,664    4.9x
+  FunderPro Classic 100K                                   29,233   6,468    4.5x     23,192   7,546    3.1x
+  WSFunded Ultra 2-Phase 100K                              37,646   5,246    7.2x     24,361   7,406    3.3x
+  Funded Squad 1-Step Lite 100K                            20,220  10,935    1.8x      7,827  16,038    0.5x

@@ -159,5 +159,38 @@ def main():
             print(out + "\n")
 
 
+def cash_one(n):
+    """Context for the CFD vs futures table: cash = max hole 2021-26 (the futures tables' basis), A0 and A5."""
+    c = _G["c"]
+    h2, er, _ = SET[n]
+    choice = CI.choices()[n]
+    rules, _, _, _ = F3.P[n]
+    lev = CI.LEV[n]
+    out = []
+    for tag in ("A0 control", "A5 +bad-tick rule"):
+        gap, ss, th, es, spike = VARS[tag]
+        AUD.update(gap=gap, ss=ss, th=th, es=es, spike=spike)
+        recs = CI.days(c, choice, h2, False)
+        tf = CI.frame(recs, rules, lev, .01)
+        te = CI.frame(recs, rules, lev, er) if er != .01 else None
+        y24 = CI.firm_sim2(tf, rules, *CI.WINS["24-26"], te=te)[0]
+        y21, dip = CI.firm_sim2(tf, rules, "2021-01-01", CI.WINS["24-26"][1], te=te)[:2]
+        out.append(f"{y24:>8,.0f} {dip:>7,.0f} {y24 / dip:>6.1f}x")
+    return f"  {n:54s} " + "   ".join(out)
+
+
+def cash_main():
+    F3.setup()
+    CI.EMERG = float("inf")
+    CI.leg = leg_audit
+    c = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
+    OPEN[id(c["arrs"][0])] = c["b"]["open"].to_numpy(float)
+    _G.update(c=c)
+    print("CFDAUDIT cash context: 2024-26 $/yr, cash = max hole 2021-26, ROI; quoted fills (A0) then pessimistic (A5).\n")
+    with mp.get_context("fork").Pool(min(len(SET), os.cpu_count() or 4)) as p:
+        for out in p.map(cash_one, list(SET)):
+            print(out)
+
+
 if __name__ == "__main__":
-    main()
+    cash_main() if os.environ.get("VMODE") == "cash" else main()
