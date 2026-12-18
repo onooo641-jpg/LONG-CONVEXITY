@@ -18,7 +18,11 @@ COMMON = dict(InpProgram='"harness"', InpMode="0", InpEntryHHMM="935", InpK="8.0
               InpLateMinutes="3", InpMaxSpreadPts="1000.0", InpPriceToIndex="1.0", InpServerGmtOffsetMin="120",
               InpTradeEnabled="true", InpNewsFile='""', InpLinkOn="false")
 RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_us.csv"'),
-        "eu": dict(InpServerUsDst="false", InpServerEuDst="true", InpJournal='"journal_eu.csv"')}
+        "eu": dict(InpServerUsDst="false", InpServerEuDst="true", InpJournal='"journal_eu.csv"'),
+        # first-minute hold (WSFunded, Funded Squad): OD590 H2, US-DST bars
+        "h2": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_h2.csv"', InpEntryHHMM="950",
+                   InpMinHoldSec="60")}
+BARS = {"us": "us", "eu": "eu", "h2": "us"}
 
 
 def main(outdir: str) -> None:
@@ -36,7 +40,7 @@ def main(outdir: str) -> None:
             assert n == 1, (name, n)
         (out / f"EaUnderTest_{tag}.mqh").write_text(s, encoding="utf-8")
         (out / f"EaHarness_{tag}.mq5").write_text(
-            f'#define BARS_FILE "us100dk_{tag}_m1.csv"\n'
+            f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
             f'#include "SimBroker.mqh"\n#include "EaUnderTest_{tag}.mqh"\n#include "HarnessMain.mqh"\n',
             encoding="utf-8")
         print(f"wrote EaHarness_{tag}.mq5 + EaUnderTest_{tag}.mqh")

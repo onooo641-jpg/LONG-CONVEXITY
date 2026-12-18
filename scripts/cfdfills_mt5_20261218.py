@@ -66,6 +66,21 @@ def make_csv(outdir: str) -> None:
         rows.append(dict(date=str(day.date()), d=s["drive"], S=round(S, 4), kind=g["kind"], R=round(g["pts"] / S, 4),
                          px=round(float(s["px"]), 4)))
     pd.DataFrame(rows).to_csv(out / "ref_trades.csv", index=False)
+    rows2 = []                                          # OD590 with the first-minute hold (H2)
+    for s in st.get(("OD", 590), []):
+        day = pd.Timestamp(s["day"])
+        if not (pd.Timestamp(T0) <= day <= pd.Timestamp(T1)):
+            continue
+        m = M.get(day, np.nan)
+        if not np.isfinite(m) or m <= 0:
+            continue
+        S = FC.F * m
+        g = FC.leg(arrs, s["e"], s["last"], s["px"], s["drive"], S, FC.K, True)
+        kind = "close" if g["kind"] == "min1" else g["kind"]   # the EA closes a hold-end exit itself ("flat/other")
+        rows2.append(dict(date=str(day.date()), d=s["drive"], S=round(S, 4), kind=kind, R=round(g["pts"] / S, 4),
+                          px=round(float(s["px"]), 4), raw=g["kind"]))
+    pd.DataFrame(rows2).to_csv(out / "ref_trades_h2.csv", index=False)
+    print(f"ref trades h2 {len(rows2)}")
     print(f"ref trades {len(rows)}")
 
 
@@ -153,10 +168,13 @@ def journal2(path: str) -> pd.DataFrame:
     return pd.DataFrame(list(out.values()))
 
 
-def compare2(ref: str, jus: str, jeu: str) -> None:
+def compare2(ref: str, jus: str, jeu: str, refh2: str = "", jh2: str = "") -> None:
     """Addendum D criteria: day/side/kind >= 98% (all days and DST weeks); S, entry px, lots, exit R."""
-    rf = pd.read_csv(ref)
-    for name, jp in (("US-DST server clock (InpServerUsDst=true)", jus), ("EU-DST server clock (InpServerEuDst=true)", jeu)):
+    runs = [("US-DST server clock (InpServerUsDst=true)", ref, jus), ("EU-DST server clock (InpServerEuDst=true)", ref, jeu)]
+    if jh2:
+        runs.append(("First-minute hold: OD 09:50, InpMinHoldSec=60, US-DST clock", refh2, jh2))
+    for name, rpath, jp in runs:
+        rf = pd.read_csv(rpath)
         print(f"\n== {name}")
         if not Path(jp).exists():
             print("  no journal")
@@ -206,4 +224,4 @@ if __name__ == "__main__":
     elif a[0] == "--compare":
         compare(a[1], a[2], a[3])
     elif a[0] == "--compare2":
-        compare2(a[1], a[2], a[3])
+        compare2(*a[1:6])

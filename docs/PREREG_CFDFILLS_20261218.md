@@ -116,3 +116,7 @@ flat timing, and the journal. What it does not check: real fills, spreads, broke
 of DST-change-week days, every mismatch listed; and on shared days median |S_EA/S_py - 1| < 0.1%, entry price equal to the
 Python px within 0.01, lots = floor(1000 / S / 0.01) x 0.01 on >= 98% of days, and exit R equal to the Python R within
 0.01 on >= 98% of days.
+- Addendum D, extra run (added before any harness output): **h2** = OD 09:50 with `InpMinHoldSec` = 60 (WSFunded,
+  Funded Squad), US-DST bars, vs the Python OD590 H2 leg (a hold-end exit counts as kind "close", since the EA closes it
+  itself). Same criteria. The simulated catastrophe stop (5 x S) during the hold is not in the Python leg; any day it
+  fires is listed as a mismatch.
