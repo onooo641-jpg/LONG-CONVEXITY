@@ -1,0 +1,20 @@
+Dashboard, Metrics & Rule Visibility | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility
+Dashboard, Metrics & Rule Visibility
+How to read the Dashboard, key metrics, Challenge Phase Progression Reports, warnings, red metrics, and manual review visibility.
+What is the Dashboard used for?
+Is the Dashboard adding new restrictions?
+Are all Dashboard metrics updated in real time?
+What is a Challenge Phase Progression Report?
+Why do I not see real-time warnings during Challenge or Pro Challenge?
+Which rules still matter immediately during Challenge or Pro Challenge?
+What does a red metric mean?
+What should I do if a metric is red?
+Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+What is the Notional Volume Calculator?
+What is Most-Exposed Direction?
+What is a manual review flag?
+Do Dashboard tooltips override the Terms?
+Can the Dashboard change over time?

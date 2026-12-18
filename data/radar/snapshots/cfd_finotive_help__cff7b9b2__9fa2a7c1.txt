@@ -1,0 +1,10 @@
+Can I use an interpreter for a verification call? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trader Agreement, KYC & Verification Can I use an interpreter for a verification call?
+Can I use an interpreter for a verification call?
+Explains interpreter request timing.
+Copy for LLM
+If you need an interpreter, you must request this when booking the call and no later than 48 hours before the scheduled call. Finotive may refuse late interpreter requests.
+Failing to request an interpreter in time, failing to attend, failing to screen share, third-party presence, or refusing reasonable questions may result in failed verification or account action.
+Related Terms: Section 5.5

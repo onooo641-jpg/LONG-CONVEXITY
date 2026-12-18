@@ -1,0 +1,108 @@
+Cookies Notice | FunderPro: Prop Trading Firm
+How It Works
+FAQs Trading
+Affiliates About
+CFD Futures Login / Register EN
+Get Started
+General Terms of Use Challenge T&Cs Instant Account T&Cs Privacy Notice Cookies Notice Risk Disclaimer
+General Terms of Use Challenge T&Cs Instant Account T&Cs Privacy Notice Cookies Notice Risk Disclaimer
+Cookie Notice
+Last updated: Aug 2024
+1. Cookies Notice
+1.1. When you access the Site , your browser is prompted to store a small data file, known as a cookie, on your device. This file serves to retain information about your preferences, such as language settings or login details. These cookies, set directly by us, are referred to as first-party cookies. Additionally, we employ third-party cookies—originating from domains distinct from the website you are visiting—for purposes related to our advertising and marketing initiatives. Specifically, we utilize cookies and other tracking technologies for the following purposes.
+2. Strictly Necessary Cookies
+2.1. These cookies are essential for the operation of our website and cannot be disabled through our systems. They are typically set in response to your actions that constitute a request for services, such as setting privacy preferences, logging in, or completing forms. You may configure your browser to block or alert you about these cookies; however, this may result in certain parts of the website becoming non-functional. These cookies do not collect or store any personally identifiable information.
+Cookies Subgroup Cookies Cookies Used
+Cookie li_gc (.linkedin.com, /, Third-party, 6 months) Used to store guest consent to the use of cookies for non-essential purposes. 1
+Cookie _tt_enable_cookie (.funderpro.com, /, First-party, 1 year) This cookie is used to remember the user’s preferences regarding the use of cookies on the website. 1
+Storage https://www.ion.gr/sites/default/files/EKE_ion_2018/GR/index.html (local) 1
+Storage https://www.ion.gr/sites/default/files/EKE_ion_2022/index.html (local) 1
+Storage lastExternalReferrerTime (local) 1
+Storage _grecaptcha (local) 1
+Storage https://ion.gr/sites/default/files/EKE_ion_2018/GR/index.html (local) 1
+Storage https://ion.gr/sites/default/files/EKE_ion_2020/index.html (local) 1
+Storage https://ion.gr/sites/default/files/EKE_ion_2022/index.html (local) 1
+Storage elementor (session) 1
+Storage lastExternalReferrer (local) 1
+Storage wpEmojiSettingsSupports (session) 1
+Storage _boomr_akamaiXhrRetry (local) 1
+Storage https://www.ion.gr/sites/default/files/EKE_ion_2020/index.html (local) 1
+Storage elementor (local) 1
+3. Performance Cookies
+3.1. FunderPro utilizes performance cookies, specifically Google Analytics, to conduct statistical analyses of page usage, user interactions, and navigation paths on our website. This process, known as ‘digital analytics’, enables us to enhance our website’s performance by identifying the most and least popular content and understanding overall user interaction and movement throughout the site. Importantly, the data collected through these cookies is not linked to any identifiable individual by FunderPro.
+3.2. For an overview of Google Analytics cookies, please visit Google Analytics Cookie Overview .
+3.3. If you wish to opt-out of Google Analytics tracking, you can install the Google Analytics opt-out browser add-on available here .
+Cookies Subgroup Cookies Cookies Used
+Cookie _ga_RKQNFLEJXR .funderpro.com, /, First-party, 1 year 1 month) This cookie is used by Google Analytics to persist session state. 1
+Cookie _clck (.funderpro.com, /, First-party, 1 year) This cookie is used to track user interactions and engagement on the website to improve user experience and website functionality. 1
+Cookie _ttp (.tiktok.com, /, Third-party, 1 year) This cookie is used to track user interaction and behavior on the website for site performance and usage analysis. 1
+Cookie _ga (.funderpro.com, /, First-party, 1 year 1 month) This cookie name is associated with Google Universal Analytics. 1
+Cookie _ttp (.funderpro.com, /, First-party, 1 year) This cookie is used to track user interaction and behavior on the website for site performance and usage analysis. 1
+Cookie _clsk (.funderpro.com, /, First-party, 1 day) This cookie is associated with Microsoft Clarity analytics software. 1
+Cookie __mh_tt_s 185877.t.hyros.com, /v1/lst, Third-party, 1 year 1 month) This cookie is used to track user interaction and behavior on the website for performance and analytics purposes. 1
+4. Marketing Cookies
+4.1. We utilize a marketing database management program which deploys a cookie upon user interaction with our marketing communications. These interactions include actions such as engaging with a marketing email or accessing a marketing-related landing page on our website. The deployed cookie gathers personal information, including but not limited to your name, the specific pages you visit on our website, the manner in which you arrived at our website, and details of your purchases. The information collected via this cookie is utilized to assess the effectiveness of our marketing campaigns and to enhance the precision of our marketing targeting efforts.
+4.2. It should be noted that, occasionally, cookies set by third parties may be classified under this “Marketing” category. However, FunderPro does not exert control over these third-party cookies and does not share any personal data collected through these cookies with such third parties.
+Cookies Subgroup Cookies Cookies Used
+Cookie bcookie (.linkedin.com, /, Third-party, 1 year) This is a Microsoft MSN 1st party cookie for sharing the content of the website via social media. 1
+Cookie IDE .doubleclick.net, /, Third-party, 1 year) This cookie is set by Doubleclick and carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website. 1
+Cookie CLID (www.clarity.ms, /, Third-party, 1 year) This cookie is usually set by Dstillery to enable sharing media content to social media. 1
+Cookie MUID .bing.com, /, Third-party, 1 year) This cookie is widely used my Microsoft as a unique user identifier. 1
+Cookie muc_ads (.t.co, /, Third-party, 1 year 1 month) This cookie is used for targeting and advertising purposes. 1
+Cookie _fbp (.funderpro.com, /, First-party, 3 months) Used by Meta to deliver a series of advertisement products such as real time bidding from third party advertisers. 1
+Cookie MR .c.clarity.ms, /, Third-party, 7 days) This is a Microsoft MSN 1st party cookie which we use to measure the use of the website for internal analytics. 1
+Cookie ANONCHK .c.clarity.ms, /, Third-party, 10 minutes) This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website. 1
+Cookie guest_id_ads (.twitter.com, /, Third-party, 1 year 1 month) This cookie is associated with Twitter’s advertising services. 1
+Cookie guest_id_marketing (.twitter.com, /, Third-party, 1 year 1 month) This cookie is used to identify a visitor across visits and devices. 1
+Cookie personalization_id (.twitter.com, /, Third-party, 1 year 1 month) This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website. 1
+Cookie guest_id (.twitter.com, /, Third-party, 1 year 1 month) This cookie is set by Twitter to identify and track the website visitor. 1
+Cookie _uetvid (.funderpro.com, /, First-party, 1 year) This is a cookie utilised by Microsoft Bing Ads and is a tracking cookie. 1
+Cookie MR .c.bing.com, /, Third-party, 7 days) This is a Microsoft MSN 1st party cookie which we use to measure the use of the website for internal analytics. 1
+Cookie SM .c.clarity.ms, /, Third-party, Session) This is a Microsoft MSN 1st party cookie which we use to measure the use of the website for internal analytics. 1
+Cookie lidc (.linkedin.com, /, Third-party, 1 day) This is a Microsoft MSN 1st party cookie that ensures the proper functioning of this website. 1
+Cookie test_cookie (.doubleclick.net, /, Third-party, 15 minutes) This cookie is set by DoubleClick to determine if the website visitor’s browser supports cookies. 1
+Cookie _uetsid (.funderpro.com, /, First-party, 1 day) This cookie is used by Bing to determine what ads should be shown that may be relevant to the end user perusing the site. 1
+Cookie _gcl_au (.funderpro.com, /, First-party, 3 months) Used by Google AdSense for experimenting with advertisement efficiency across websites using their services. 1
+Cookie SRM_B .c.bing.com, /, Third-party, 1 year) This is a Microsoft MSN cookie used by Bing as a unique user identifier. It helps in delivering more relevant ads to users and tracking user interaction with Bing search ads across websites. 1
+5. Third Party Website Cookies
+5.1. When accessing our website, you may be redirected to external websites for various purposes, including but not limited to participating in surveys, processing payments in currencies other than Euros, U.S. dollars, submitting job applications, and viewing content hosted on external platforms such as embedded videos or news articles.
+5.2. Please be advised that these external websites may utilize their own cookies. We do not exercise control over the placement or management of cookies by these third-party websites, even if you are directed to them via links from our website. As such, we disclaim any responsibility for the cookie practices of these external entities.
+6. Cookies Consent Setting
+6.1. The FunderPro Cookie Consent Setting (the “Setting”) enables users to tailor their cookie preferences. This tool will log your consent to our cookie policy, ensuring that users are informed of any updates to our cookie and privacy policies. The Setting allows for the management of marketing and performance cookies used on our primary public website. Please note that strictly necessary cookies cannot be disabled through this Setting, nor can it be employed to block cookies on third-party websites linked from our website.
+7. Cookies Set in the Past
+7.1. We acknowledge that data collection from our analytics cookies can be discontinued. Upon the deletion of these cookies, any information previously collected may still be utilized. However, we will cease the use of the disabled cookie for any future data collection related to your user experience.
+7.2. Regarding our marketing cookies, when a user opts out of tracking, we implement a new cookie to ensure no further tracking occurs.
+Powered by
+HOW IT WORKS
+The Challenge
+Features
+Trading Rules
+Fast Rewards
+Buy a Challenge
+ABOUT
+FAQs
+Careers
+Affiliate Program
+Contact Us
+TRADING
+Trading Platforms
+Tools for Traders
+Spreads
+Economic Calendar
+LEGAL
+General Terms of Use
+Challenge T&Cs
+Instant Account T&Cs
+Privacy Notice
+Cookies Notice
+Risk Disclaimer
+Affiliate T&Cs
+AND MORE
+FunderPro Futures ↗
+User Dashboard
+Sitemap
+Live Chat
+FunderPro Saint Lucia Ltd, a Saint Lucia Corporation, located at The Sotheby Building, Ground Floor, Rodney Bay, Gros-Islet, Saint Lucia P.O. Box 838, Castries with company registration number. 2025-00393, provides the simulated trading services advertised on www.funderpro.com. For more information on the simulated trading services provided by FunderPro please contact [email protected] . Metatrader 5 "MT5" services and information on this site are not intended for U.S. citizens/residents and should not be used in jurisdictions where such use would violate applicable laws or regulations. See the full list of restricted countries.
+FunderPro Ltd. is a company registered under the laws of the Republic of Malta with registration number C 104558 and registered address at Cali House, Level 3, Vjal ir-Riħan, San Gwann, SGN 9020, Malta, ("the Company"). The Company provides simulated trading. The Company does not provide any of the investment services listed in the First Schedule of the Investment Services Act, Chapter 370 of the laws of Malta, is not a broker, and does not accept deposits.
+Only 7.35% of traders who purchase a challenge successfully pass to the funded phase. This percentage is based on data from the Company's inception to the present. Past performance is not an accurate indicator of future results and the success rate of traders advancing through the challenge reflects historical performance and does not guarantee or predict future outcomes. Read the full Risk Disclaimer.
+© 2023 – 2026 FunderPro Ltd. All Rights Reserved.

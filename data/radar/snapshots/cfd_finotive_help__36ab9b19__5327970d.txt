@@ -1,0 +1,10 @@
+What is the Notional Volume Limit? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What is the Notional Volume Limit?
+What is the Notional Volume Limit?
+Explains notional exposure rule.
+Copy for LLM
+The Notional Volume Limit controls the maximum permitted open notional exposure for the account. It is separate from platform leverage, margin usage, and buying power.
+A trade may be permitted by margin but still exceed the Notional Volume Limit. The Dashboard Notional Volume Calculator should be checked before opening trades.
+Related Terms: Sections 6.4 and 7.6

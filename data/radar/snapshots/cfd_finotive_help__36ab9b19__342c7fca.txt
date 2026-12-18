@@ -1,0 +1,10 @@
+What are the main risk rules? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What are the main risk rules?
+What are the main risk rules?
+Lists core risk rules.
+Copy for LLM
+The main risk rules include Daily Drawdown, Maximum Drawdown, Floating Drawdown, Notional Volume Limit, Weekend Holding where applicable, Minimum Profitable Days, and account-specific payout and progression requirements.
+Some rules create immediate account closure, some create Strikes, some create Reward Payment reductions, and some create review or reporting only.
+Related Terms: Section 7

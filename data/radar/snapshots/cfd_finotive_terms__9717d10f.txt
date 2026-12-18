@@ -1,0 +1,1054 @@
+Terms and Conditions | Finotive Funding
+{
+$nextTick(() => {
+const navigationHeight =
+document.getElementById('navigation').clientHeight
+$watch('mobileOpen', () => {
+const promoBanner = document.getElementById('promoBanner')
+$refs.mobileMenu.style.maxHeight = `calc(100vh - ${navigationHeight}px - ${promoBanner?.clientHeight || 0}px)`
+})
+})
+}
+"
+>
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Akaun
+Rumusan
+Semua jenis akaun sepintas lalu.
+Bandingkan
+Bandingkan akaun sebelah-menyebelah.
+Pelan
+Cabaran
+Berdagang untuk meraih pembiayaan.
+Solo FX
+Baharu
+Forex sahaja. 3 peraturan dimatikan.
+Instant
+Mula berdagang serta-merta.
+Pro
+Akaun lanjutan untuk profesional.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Ketelusan
+Pembayaran
+Pembayaran pedagang yang disahkan.
+Ulasan
+Ulasan pedagang sebenar.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Dagangan
+Rumusan
+Asas dagangan.
+Peraturan Dagangan
+Peraturan dagangan akaun.
+Launchpad
+Afiliasi
+Simbol
+Soalan Lazim
+MS
+العربية
+English
+Español
+Log Masuk
+Dapatkan Pembiayaan
+MS
+العربية
+English
+Español
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Akaun
+Rumusan
+Semua jenis akaun sepintas lalu.
+Bandingkan
+Bandingkan akaun sebelah-menyebelah.
+Pelan
+Cabaran
+Berdagang untuk meraih pembiayaan.
+Solo FX
+Baharu
+Forex sahaja. 3 peraturan dimatikan.
+Instant
+Mula berdagang serta-merta.
+Pro
+Akaun lanjutan untuk profesional.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Ketelusan
+Pembayaran
+Pembayaran pedagang yang disahkan.
+Ulasan
+Ulasan pedagang sebenar.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Dagangan
+Rumusan
+Asas dagangan.
+Peraturan Dagangan
+Peraturan dagangan akaun.
+Launchpad
+Afiliasi
+Simbol
+Soalan Lazim
+Log Masuk
+Dapatkan Pembiayaan
+Terms and Conditions
+FINOTIVE FUNDING
+1. Introduction, Legal Status, and Acceptance
+2. Definitions and Interpretation
+3. Eligibility, Restricted Jurisdictions, and Account Access
+4. Programmes Offered
+5. Registration, KYC, Enhanced Due Diligence, and Compliance
+6. Trading Platforms, Simulated Accounts, and Market-Like Conditions
+7. Trading Rules and Account Conduct
+8. Challenge Accounts
+9. Instant Funding Accounts
+10. Pro Accounts
+10A. LaunchPad Product Experiments
+11. Account Limits and Allocation
+12. Reward Payments, Finotive Pay, and Payments
+13. Pricing, Promotions, Affiliates, and Separate Agreements
+14. Refund and Cancellation Policy
+15. Data Protection, Privacy, Monitoring, and Certificates
+16. Fraud, Chargebacks, Prohibited Payments, and Sanctions
+17. Intellectual Property and Website Use
+18. Suspension, Termination, Manual Review, and Permanent Exclusion
+19. Complaints, Appeals, and Support
+20. Disclaimers, Limitation of Liability, and Indemnity
+21. Service Changes, Force Majeure, and Third Parties
+22. Governing Law, DIFC Courts, and Miscellaneous
+Terms and Conditions
+FINOTIVE FUNDING
+Terms and Conditions
+1. Introduction, Legal Status, and Acceptance
+1.1 Parties and application
+These Terms and Conditions (the "Terms") apply to and govern the relationship between the person using the Website or Services (the "Trader", "you" or "your") and Finotive Funding, a trading name of Finotive Funding Technologies Limited, registered in the Dubai International Financial Centre ("DIFC"), Dubai, United Arab Emirates, with registered office at Innovation One Building, Level 2, DIFC, Dubai, United Arab Emirates and Company Registration Number 11088 ("Finotive Funding", "Finotive", "we", "us" or "our"). These Terms apply to the Website, Dashboard, simulated trading accounts, evaluation accounts, simulated funded accounts, Finotive Pay reward payment flows, account monitoring tools, help centre content, support interactions, and any related services made available by Finotive Funding from time to time (together, the "Services").
+1.2 Acceptance
+By registering, accessing the Website, purchasing any account, using the Dashboard, using a Trading Platform credential issued through Finotive Funding, submitting KYC, requesting a Reward Payment, or otherwise using the Services, you agree to be bound by these Terms. If you do not agree to these Terms, you must not register for, purchase, access, or use any Services. If you have already registered and do not agree to these Terms, you must immediately stop using the Services and contact Finotive Funding Support.
+1.3 Simulated and non-executable nature of Services
+All accounts provided by Finotive Funding are demo, simulated, notional, and non-executable accounts. Trading activity on such accounts is not placed into live financial markets by Finotive Funding and does not involve the Trader trading with, depositing, or controlling live capital. While execution is simulated, the environment is designed to resemble market conditions and may reflect spreads, slippage, order delay, latency, liquidity limitations, price gaps, market closures, platform interruptions, and other market-like characteristics. These features do not convert the account into a live trading account. All balances, allocations, profits, losses, drawdowns, account sizes, scaling amounts, and related figures displayed in any account are notional and are used solely for evaluation, programme administration, reward calculation, risk control, and simulated performance measurement.
+1.4 No financial services, no brokerage, no deposit-taking
+The Services are evaluation, educational, simulation, and contractual reward services. Finotive Funding does not provide brokerage services, investment services, investment advice, portfolio management, discretionary trading, execution services, custody services, deposit-taking, credit, collective investment fund services, or any other Financial Service requiring authorisation by the Dubai Financial Services Authority ("DFSA") in respect of the Services. Nothing in these Terms, the Website, Dashboard, FAQ, marketing materials, support communications, chatbot responses, or any other communication should be construed as investment advice, a recommendation to trade, a solicitation to trade live financial instruments, or an offer to accept deposits or manage capital. A Trader may separately choose to access services provided by a Finotive Markets entity, including live trading services, where available and subject to separate onboarding, eligibility, legal terms, regulatory disclosures, KYC/KYB, and risk warnings. Such services are separate from these Finotive Funding Services.
+1.5 Group structure and related entities
+Finotive Funding Technologies Limited forms part of the Finotive One group structure. Finotive Markets LLC (SVG) may provide or facilitate MT5 infrastructure and platform access. Finotive Markets (MU) Limited holds regulatory permissions from the Financial Services Commission of Mauritius. Both entities sit within the wider Finotive One Limited group structure. Use of a Trading Platform, Finotive Markets service, Finotive Pay service, Finotive Futures service, or any other group service may be subject to separate terms and conditions. These Terms govern Finotive Funding's simulated evaluation and reward services only.
+1.6 Legal hierarchy
+These Terms, together with any Funded Trader Agreement, Privacy Policy, Refund Policy, Finotive Pay terms, Affiliate Agreement where applicable, account rules, and other policies expressly incorporated by reference, form the agreement between you and Finotive Funding. Where there is any inconsistency between these Terms and any FAQ, help centre article, chatbot response, support message, dashboard tooltip, marketing page, blog post, archived content, social media post, email, promotional page, or third-party description, these Terms prevail. Section 7 prevails over all other trader-facing rule explanations in the event of inconsistency.
+1.7 Amendments
+Finotive may amend these Terms, the Website, Dashboard, account types, rules, fees, eligibility criteria, Reward Splits, Reward Payment conditions, risk controls, account limits, or any aspect of the Services at any time. Unless a later effective date is specified, changes take effect when published on the Website, Dashboard, or other official Finotive channel. Compliance, risk, security, fraud, prohibited strategy, and platform-integrity updates may apply immediately to existing accounts where Finotive considers this necessary to protect the integrity of the Services, comply with law, prevent abuse, or reduce risk. It is your responsibility to review the Terms regularly. Continued use of the Services after amended Terms are published constitutes acceptance of the amended Terms.
+1.8 Governing law and jurisdiction
+These Terms, any non-contractual obligations arising out of or in connection with them, and the relationship between the Trader and Finotive Funding are governed by the laws of the Dubai International Financial Centre. Subject to any mandatory law that cannot be excluded, the courts of the Dubai International Financial Centre shall have exclusive jurisdiction to hear and determine any dispute, claim, controversy, or proceedings arising out of or in connection with these Terms, the Services, the Website, the Dashboard, any account, any Reward Payment, or any related matter.
+2. Definitions and Interpretation
+In these Terms, the following expressions have the meanings set out below unless the context requires otherwise.
+Term
+Meaning
+2-Step Solo Account
+a Two-Step Challenge Account limited to permitted FX instruments, with the trading conditions, risk limits, Reward Payment terms and rule modifications set out in Section 8.8.
+Account
+any simulated account purchased, created, maintained, evaluated, or administered under the Services, including a Trial, Challenge, 2-Step Solo, Pro, Instant Funding Standard, Instant Funding Lite, or Simulated Funded Account.
+Account Balance
+the notional simulated balance displayed in an Account for evaluation, reward calculation, and rule-monitoring purposes. It is not client money, a deposit, or funds held on behalf of the Trader.
+Account Downgrade
+the conversion of a Pro Account into the equivalent standard Simulated Funded Challenge Account following a Pro-specific breach, with permanent removal of Pro-specific benefits.
+Account Refresh
+a paid optional feature that may allow an eligible Simulated Funded Challenge or Pro Account to restart under fresh account conditions, subject to these Terms and Dashboard availability.
+Account Reset
+an enforcement consequence that restarts the Account from the Initial Account Balance and resets relevant performance metrics. It is not a bonus. Where a Reset is triggered while the Account is below break-even, the Reset may be placed on hold until the Trader recovers the Account Balance to at least break-even.
+Rapid Reset
+Rapid Reset means a separately priced, optional and time-limited feature that Finotive may offer after an eligible Two-Step Challenge Account, Phase 2 Account or corresponding Simulated Funded Account has failed, breached or been closed. A Rapid Reset reactivates and resets the same Account from the applicable stage identified in the Dashboard offer. Depending on the stage reached, the Account may be reset from Phase 1, Phase 2 or Simulated Funded Status. The Trader will continue using the same Account and Trading Platform login credentials. No separate replacement Account is created as part of a Rapid Reset. Finotive may change login credentials where reasonably required for security, technical or platform-operational reasons. Any such credential change does not mean that a separate Account has been created.
+Affiliate Agreement
+the separate agreement governing participation in the Finotive affiliate programme. It applies only to approved affiliates and does not modify trader account rules unless expressly stated.
+Business Day
+a day other than a Saturday, Sunday, public holiday in the DIFC or UAE, or any other day on which banks in the DIFC are generally closed.
+Challenge
+a one-step or two-step simulated evaluation account that must be completed before eligibility for a Simulated Funded Account.
+Challenge Phase
+any stage of a Challenge or Pro Challenge before Simulated Funded Status is granted.
+Challenge Phase Progression Report
+a report or Dashboard summary provided to a Trader when the Trader successfully completes a Challenge or Pro Challenge stage and progresses to the next stage. It may include performance metrics, rule observations, risk findings, and educational guidance. A finding in such a report does not itself create a Strike, payout reduction, Account Reset, or termination unless the applicable rule expressly provides otherwise.
+Compliance Review
+a review conducted by Finotive's Compliance team in connection with identity, payments, KYC, location, account control, policy compliance, fraud prevention, sanctions, or legal obligations.
+Dashboard
+the secure online portal provided by Finotive for registration, account management, rule visibility, account metrics, credentials, KYC, Finotive Pay access, Reward Payment Requests, and related features.
+Daily Drawdown
+the maximum permitted loss within a trading day, as set out for each account type. The trading day begins at 17:00:00 New York Time and ends at 16:59:59 New York Time the following day.
+Enhanced KYC
+any additional identity, address, payment, location, account-control, device, call, or due diligence process requested by Finotive.
+Finotive Pay
+the Finotive ecosystem payment layer through which approved Reward Payments may be credited or made available, subject to separate Finotive Pay terms, eligibility, KYC, compliance, and available methods.
+Hard Breach
+a breach or event that results in immediate account termination upon confirmation or upon the relevant review outcome. The principal Hard Breach events under the trading rules include Daily Drawdown breach, Maximum Drawdown breach, and accumulation of five cumulative Strikes. Additional conduct may result in a Hard Breach where stated in these Terms or determined following Risk or Compliance review.
+Initial Account Balance
+the notional starting account balance assigned to the Account when it is created or reset.
+Instant Funding Account
+a simulated direct-access funded account product that does not require completion of a Challenge Phase before trading begins.
+Manual Review
+a temporary review state during which Finotive may restrict trading, pause Reward Payment processing, request information, or refer the account to Risk or Compliance. During Manual Review, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+Maximum Drawdown
+the maximum cumulative loss permitted from the Initial Account Balance, as set out for each account type. It is static and does not trail upward with profits.
+Minimum Profitable Day
+a completed Trading Day during which the net profit from all fully closed trades is at least 0.5% of the Initial Account Balance.
+Notional Volume Limit
+the maximum permitted notional exposure of open positions expressed as a percentage of Account Balance or by reference to the account size and applicable exposure limit.
+Open Position Breach Carryover Rule
+the rule that breaches caused or triggered by open positions at or around the time of a Reward Payment Request may still affect that Reward Payment Request even if the request has already been submitted.
+Payout
+a commonly used trader-facing term for a Reward Payment. It does not mean a withdrawal of client money or deposit funds.
+Payout Cycle
+the calendar period or account period in respect of which eligible simulated profits and rule compliance are assessed for a Reward Payment Request.
+Pro Account
+a one-step or two-step simulated evaluation account with enhanced Pro benefits, including an initial 80% Reward Split that may increase to 100% after 30 funded days while Pro status is retained, Pro salary eligibility, lower execution commission, and Pro-specific consistency and profitability rules.
+Prohibited Behaviour / Strategy
+conduct, trading behaviour, account usage, or promotional activity that is abusive, non-reproducible, manipulative, deceptive, non-compliant, or otherwise prohibited. Such conduct may be referred to Risk or Compliance review and may result in account clearance, conditions, payout delay, payout rejection, account closure, forfeiture, permanent ban, or another outcome based on the findings of the review.
+Restricted Jurisdiction
+a country, territory, region, or location from which Finotive prohibits purchases, KYC, platform access, Finotive Pay access, Reward Payments, withdrawals, continued account access, or any other use of Services.
+Reward Payment
+a contractual payment from eligible simulated profits in a Simulated Funded Account, subject to these Terms, KYC, compliance, account rules, Finotive Pay terms, and Finotive approval. A Reward Payment may also be referred to as a payout in trader-facing materials.
+Reward Payment Request
+a request submitted by a Trader to receive a Reward Payment from eligible simulated profits.
+Reward Split
+the percentage of eligible simulated profits allocated to the Trader as a contractual reward from a Simulated Funded Account, subject to these Terms. It may also be referred to as a profit split in trader-facing materials. It is not a share of live market profit, investment return, client money, or trading revenue from financial markets.
+Risk Review
+a review by Finotive's Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+Simulated Funded Account
+a simulated account allocated after Challenge completion or through an Instant Funding product, under which eligible simulated profits may be subject to Reward Split and Reward Payment rules. It does not involve live capital.
+Simulated Trading
+non-live trading activity where orders are not executed in actual financial markets by Finotive Funding and results exist solely for evaluation, account administration, and reward calculation purposes.
+Soft Breach
+a rule violation that does not necessarily result in immediate account closure but may result in an Early Soft Warning, Formal Warning, Strike, Account Reset, Reward Payment reduction, downgrade, review, or other consequence depending on the rule and account type.
+Soft Breach - Immediate Strike
+a Soft Breach category where no warning stage applies. Once the breach is confirmed, a Strike is recorded immediately. Examples include a Notional Volume breach and, for Instant Funding accounts, weekend holding without the required add-on.
+Soft Breach - Warning-Based Strike
+a Soft Breach category where a warning stage may apply before a Strike is recorded. During Challenge and Pro Challenge phases, findings for relevant rules are reported through the Challenge Phase Progression Report rather than real-time warnings.
+Soft Breach - Conditional Strike
+a Soft Breach category where a condition is identified, but a Strike is recorded only if the Trader submits a Reward Payment Request while the condition remains unresolved.
+Strike
+a recorded consequence for a confirmed Soft Breach. Five cumulative Strikes result in permanent account closure and no Reward Payment, reduced Reward Payment, pending withdrawal, or Reward Split for that cycle.
+Trade Reset
+the removal of specified trades, and the simulated profit or loss they generated, from the Account Balance and from any Reward Payment calculation, under Section 7.16. A Trade Reset is not an Account Reset, a breach or a Strike.
+Trading Platform
+MT5, Match-Trader, or any other electronic trading platform made available by Finotive or a related Finotive entity from time to time for simulated trading or related account access.
+Trading Day
+the period from 17:00:00 New York Time to 16:59:59 New York Time the following day.
+2.1 Interpretation
+References to "including" or "includes" are illustrative and do not limit the generality of the words that precede them. References to a Section include all subsections within that Section. Headings are for convenience only and do not affect interpretation. Where a provision gives Finotive discretion, that discretion must be exercised in good faith for a legitimate business, risk, compliance, operational, legal, fraud-prevention, or platform-integrity purpose.
+3. Eligibility, Restricted Jurisdictions, and Account Access
+3.1 Age and capacity
+The Services are available only to individuals who are at least eighteen (18) years old and legally capable of entering into a binding contract in their country or place of residence. Finotive currently does not onboard companies, corporate entities, partnerships, trusts, or other legal persons as Traders, and does not process Reward Payments to corporate accounts. Finotive may introduce corporate or KYB onboarding in the future under separate terms.
+3.2 Refusal and restrictions
+Finotive may refuse, restrict, suspend, or terminate access to the Services at its discretion where it considers this necessary or appropriate for legal, sanctions, risk, compliance, fraud-prevention, payment, platform-integrity, or business reasons. Finotive is not required to provide detailed reasons where doing so may compromise security, fraud prevention, sanctions controls, or internal monitoring.
+3.3 Restricted Jurisdictions
+The Services are not available to residents, citizens where legally restricted, persons located in, persons ordinarily operating from, or persons attempting to access or use the Services from any Restricted Jurisdiction. The restrictions apply to registration, purchases, KYC, platform access, Dashboard access, Finotive Pay access, Reward Payment Requests, withdrawals, continued account access, and any other use of Services.
+Restricted jurisdiction / territory
+Code / note
+Iran / Islamic Republic of Iran
+IR
+Crimea
+UA - territory of Ukraine
+Sevastopol
+UA - territory of Ukraine
+Luhansk People's Republic
+UA - territory of Ukraine
+Donetsk People's Republic
+UA - territory of Ukraine
+Zaporizhzhia
+UA - territory of Ukraine
+Kherson
+UA - territory of Ukraine
+Abkhazia
+GE
+South Ossetia
+OS
+Turkish Republic
+of Northern Cyprus
+Somaliland
+AF
+Transnistrian
+MD - Moldavian Republic
+Nagorno-Karabakh Republic
+AM - Armenia
+North Korea / Democratic People's Republic of Korea
+KP
+Palestinian Territories
+Finotive may add, remove, or update Restricted Jurisdictions at any time without prior notice based on sanctions, payment-provider requirements, regulatory obligations, legal risk, fraud risk, risk appetite, operational limitations, or internal compliance requirements. If your location becomes restricted, Finotive may suspend or terminate access and may refuse or delay any pending purchase, KYC, account access, Finotive Pay access, or Reward Payment Request.
+3.4 One profile only
+Each Trader may maintain only one registered Finotive Funding profile unless Finotive provides express written approval. Creating, maintaining, using, or benefiting from multiple profiles, altered details, third-party details, shared identities, or corporate structures to bypass account limits, affiliate rules, payment controls, discounts, eligibility restrictions, or compliance controls is prohibited and may result in Risk or Compliance review. Possible outcomes include account closure, Reward Payment rejection, forfeiture of unpaid simulated profits, cancellation of associated accounts, refusal of future services, or a Hard Breach outcome.
+4. Programmes Offered
+Finotive offers simulated trading programmes. Each programme has distinct objectives, risk limits, Reward Payment conditions, Reward Split terms, eligibility criteria, and rule consequences. All programmes remain subject to Section 7 and all other applicable provisions of these Terms.
+Programme / feature
+Summary
+One-Step Challenge Account
+A simulated evaluation account requiring achievement of a single profit target and compliance with applicable rules before eligibility for Simulated Funded Status.
+Two-Step Challenge Account
+A simulated evaluation account requiring completion of two sequential evaluation phases before eligibility for Simulated Funded Status.
+2-Step Solo Account
+A Two-Step Challenge Account limited to permitted FX instruments, with raw spreads, 1:33 leverage, a 10% Maximum Drawdown, weekly Reward Payments, and fewer behavioural rules, as set out in Section 8.8.
+Finotive Pro Account
+A simulated one-step or two-step evaluation account with Pro-specific benefits, including initial 80% Reward Split, potential 100% Reward Split after 30 funded days, Pro salary eligibility, lower execution commission, and Pro-specific consistency and profitability rules.
+Instant Funding Standard
+A simulated direct-access funded account with no Challenge Phase, Standard drawdown settings, 75% starting Reward Split, 7-day cooldown after the first eligible Reward Payment, and scaling up to 90% Reward Split.
+Instant Funding Lite
+A simulated direct-access funded account with different drawdown parameters, 5 Minimum Profitable Days where applicable, 70% starting Reward Split, 14-day cooldown after the first eligible Reward Payment, and scaling up to 85% Reward Split.
+Swap-Free Add-On
+An optional add-on available where eligible, subject to religious compliance purpose, account rules, swap-free misuse monitoring, and Section 7.12.
+Weekend Holding Add-On
+An optional add-on available where eligible for Instant Funding accounts that permits non-crypto weekend holding subject to all other rules.
+Rapid Reset
+An optional, separately priced and time-limited post-breach feature that may allow an eligible Two-Step Challenge Account to be reactivated and reset from Phase 1, Phase 2 or Simulated Funded Status. The same Account and login credentials are retained, subject to Dashboard availability, eligibility, payment of the displayed fee and these Terms.
+Finotive may amend, suspend, withdraw, rename, replace, or discontinue any Programme or feature at any time, provided this does not retrospectively remove a benefit that has already been validly earned and approved unless fraud, breach, error, prohibited conduct, or retrospective enforcement applies.
+5. Registration, KYC, Enhanced Due Diligence, and Compliance
+5.1 Registration and information accuracy
+To use the Services, the Trader must register through the Dashboard and provide all information requested by Finotive. All information provided during registration, purchase, KYC, account use, Reward Payment Requests, support interactions, and compliance checks must be complete, accurate, truthful, current, and not misleading. The Trader must promptly notify Finotive from the registered email address if any information changes. Finotive may request supporting documents at any time.
+5.2 KYC and payment ownership
+Finotive may require KYC, payment ownership checks, sanctions screening, location verification, address verification, and other onboarding checks before enabling account access, processing Reward Payments, or allowing continued use of the Services. Payment methods must be owned and controlled by the Trader. Third-party payments are prohibited unless expressly approved in writing by Finotive. Suspected third-party payments may result in account suspension, Compliance review, Reward Payment delay, Reward Payment rejection, refund refusal, account closure, or a Hard Breach outcome depending on the circumstances.
+5.3 Enhanced KYC and due diligence
+Finotive may require Enhanced KYC or additional due diligence at any time. This may include re-completing KYC, submitting additional identity or address documents, confirming payment method ownership, confirming device or location, providing source-of-device information, explaining account access, explaining trading activity, attending a Compliance or Risk Verification Call, completing screen sharing, or providing other information reasonably required by Finotive. If Enhanced KYC is requested, the Trader must complete it within seventy-two (72) hours of the request unless a different written deadline is provided. Failure to complete Enhanced KYC, failure to cooperate, failure to attend a required call, or failure to provide satisfactory information may result in access restriction, Reward Payment rejection, account closure, permanent exclusion, or another compliance outcome.
+5.4 VPN, proxy, remote access, and location masking
+KYC, Enhanced KYC, Risk Verification Calls, and ordinary account use must take place through stable, consistent, and unmasked network conditions. Use of VPNs, iCloud Private Relay, proxies, remote desktops, anonymisers, IP masking, rapidly changing IPs, or geographically inconsistent connections is prohibited where it prevents or impairs Finotive's ability to verify identity, location, account control, or compliance. If KYC or Enhanced KYC is submitted through a masked or misleading connection, Finotive may fail the verification process, close the account, reject Reward Payments, and refuse refunds.
+5.5 Compliance and Risk Verification Calls
+A Compliance or Risk Verification Call may be required as part of KYC, Enhanced KYC, Manual Review, Risk Review, Prohibited Behaviour review, or account-control review. Calls may be recorded. The Trader must attend personally, must not receive third-party assistance, must use a device capable of screen sharing, and must comply with all call instructions. If the Trader requires an interpreter, the Trader must request this when booking the call and no later than forty-eight (48) hours before the scheduled call. Finotive may refuse late interpreter requests. Compliance or Risk Verification Calls may only be rescheduled before the scheduled call time. If a Trader fails to attend a scheduled call, no second Compliance or Risk Verification Call will be offered. Finotive may wait a maximum of five (5) minutes after the scheduled start time. Failure to attend, failure to screen share, third-party presence, late interpreter requests, or refusal to answer reasonable questions may result in failed verification, account suspension, Reward Payment rejection, or account closure.
+6. Trading Platforms, Simulated Accounts, and Market-Like Conditions
+6.1 Platform access
+Finotive Funding may provide access to MT5, Match-Trader, or any other Trading Platform supported by Finotive from time to time. Trading Platform access may be facilitated by Finotive Markets LLC (SVG), Finotive Markets (MU) Limited, another Finotive One group entity, or another approved provider. Finotive Funding itself is not a brokerage and does not provide live execution services through the Finotive Funding Services. Where a Trader separately opens a live account with Finotive Markets or another Finotive group entity, that relationship is separate and subject to separate terms, eligibility, KYC, risk warnings, and regulatory disclosures.
+6.2 Login credentials and account security
+Dashboard and Trading Platform credentials are personal to the Trader, non-transferable, and must not be shared. The Trader is responsible for safeguarding credentials, devices, email accounts, two-factor authentication, payment methods, and all activity conducted through the account. If credentials are compromised, the Trader must notify Finotive immediately. Finotive may suspend, restrict, reset, or review the account to protect the account and investigate potential unauthorised use.
+6.3 Market-like trading conditions
+Although all Finotive Funding accounts are simulated, the trading environment may reflect market-like conditions, including spreads, commissions, slippage, latency, execution delays, gaps, quote absence, market closure, liquidity constraints, technical interruption, or platform maintenance. Finotive is not liable for losses, failed objectives, missed Reward Payments, or account consequences arising from such conditions except to the extent liability cannot lawfully be excluded.
+6.4 Leverage, margin, and buying power
+Maximum platform leverage and margin rates are applied at Programme level and may vary by instrument, platform, market conditions, liquidity, volatility, account type, or risk controls. The indicative maximum leverage settings are:
+Programme
+FX
+Metals
+Indices
+Crypto
+Instant Funding Standard
+1:200
+1:15
+1:30
+1:10
+Instant Funding Lite
+1:200
+1:15
+1:30
+1:10
+1-Step Challenge
+1:400
+1:20
+1:40
+1:10
+2-Step Challenge
+1:400
+1:20
+1:40
+1:10
+2-Step Solo
+1:400
+N/A (FX only)
+N/A (FX only)
+N/A (FX only)
+1-Step Funded
+1:400
+1:20
+1:40
+1:10
+2-Step Funded
+1:400
+1:20
+1:40
+1:10
+Pro Accounts
+1:400
+1:20
+1:40
+1:10
+Buying power, margin usage, and effective exposure may be affected by margin rates, platform leverage, Notional Volume Limits, open positions, account equity, instrument specifications, and internal risk controls. Platform leverage does not override Notional Volume Limits, drawdown limits, exposure limits, or any other rule. Finotive may amend leverage, margin, symbol availability, commissions, or trading conditions at any time in response to market, liquidity, operational, compliance, or risk requirements.
+6.5 Internal risk management
+Finotive or a Finotive group entity may, at its sole discretion, hedge, offset, aggregate, analyse, or otherwise manage exposure related to simulated trading activity for internal risk management. The Trader has no right, interest, entitlement, or claim in respect of any such internal activity, and Reward Payments remain limited to those expressly provided under these Terms.
+7. Trading Rules and Account Conduct
+7.1 General rule hierarchy
+This Section 7 governs all trading activity, account conduct, risk management obligations, dashboard rule monitoring, manual review triggers, and enforcement consequences applicable to Finotive Funding accounts. Where any provision of this Section 7 conflicts with any FAQ, Dashboard tooltip, chatbot response, support message, marketing page, or platform notification, this Section 7 prevails. All trading must reflect responsible, risk-managed, and market-aligned behaviour. Finotive may assess individual trades, groups of trades, open positions, closed positions, account patterns, device/IP activity, payment activity, and the Trader's overall conduct when determining compliance.
+7.2 General prohibited and restricted conduct
+The following conduct is restricted or prohibited and may result in warnings, findings in a Challenge Phase Progression Report, Manual Review, Risk Review, Compliance Review, Reward Payment reduction, Reward Payment rejection, Account Reset, Account Downgrade, account closure, forfeiture, permanent exclusion, or another outcome under these Terms:
+Bypassing allocation limits using multiple profiles, false details, third parties, corporate structures, shared accounts, or other circumvention methods.
+Coordinating, hedging, offsetting, or copying positions across accounts or between users, as set out in Section 7.18.
+Using unauthorised third-party services, account managers, signal providers, trade managers, challenge-passing services, Expert Advisors, or copy-trading tools not genuinely owned and controlled by the Trader.
+Engaging in latency arbitrage, execution abuse, stale-price trading, toxic flow, delayed-price exploitation, feed discrepancy exploitation, or other infrastructure manipulation.
+News straddling or volatility exploitation around Red or Amber events, earnings events, or geopolitical events where the strategy is designed to exploit short-term price spikes rather than express a genuine directional market view.
+Swap-Free account misuse where the strategy materially depends on avoiding swap costs rather than genuine market direction.
+Systematically targeting low-liquidity conditions, widened spreads, or execution inefficiencies.
+High-frequency trading where the threshold in Section 7.14 is met.
+Revenge trading, as set out in Section 7.13, and Gambling Behaviour, as set out in Section 7.26.
+Trading activity, or profit, that could not realistically be achieved or replicated in live market conditions, as set out in Section 7.25.
+Account access anomalies, shared access, device overlaps, IP overlaps, location anomalies, or any activity that raises concerns about account control, identity, collusion, or fraud.
+Inactivity for thirty (30) consecutive calendar days.
+7.3 Challenge and Pro Challenge reporting
+During the Challenge and Pro Challenge phases, Finotive will not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise. Relevant findings relating to those rules may instead be included in a Challenge Phase Progression Report when the Trader successfully completes the applicable stage and progresses to the next stage. Such findings are educational and risk-management guidance. They do not create a Strike, Reward Payment reduction, Account Reset, or termination during the completed Challenge or Pro Challenge stage unless the applicable rule expressly provides an immediate Challenge-phase consequence. This restriction does not apply to Daily Drawdown, Maximum Drawdown, Notional Volume, profit targets, Minimum Profitable Days, Hard Breaches, Risk or Compliance reviews, Enhanced KYC, account-security reviews, identity reviews, payment reviews, or any provision that expressly requires immediate review, notification, restriction, or enforcement. Key performance and risk metrics may remain visible in the Dashboard.
+7.4 Daily Drawdown
+Daily Drawdown limits restrict the maximum permitted loss in a Trading Day. A Trading Day begins at 17:00:00 New York Time and ends at 16:59:59 New York Time the following day. At 17:00:00 New York Time, the Daily Drawdown threshold is recalculated by reference to the previous Trading Day's closing balance. Open equity and floating losses are included. A Daily Drawdown breach is a Hard Breach and results in immediate account closure. There is no warning and no Strike.
+Account type
+Daily Drawdown limit
+1-Step Challenge
+4.0%
+2-Step Challenge
+4.5%
+2-Step Solo
+5.0%
+Instant Funding Standard
+3.5%
+Instant Funding Lite
+3.0%
+1-Step Pro
+4.0%
+2-Step Pro
+5.0%
+7.5 Maximum Drawdown
+Maximum Drawdown restricts cumulative losses from the Initial Account Balance. It is static and does not trail upward with profits. Open equity and floating losses are included. A Maximum Drawdown breach is a Hard Breach and results in immediate and permanent account closure. There is no warning and no Strike.
+Account type
+Maximum Drawdown limit
+1-Step Challenge
+7.5%
+2-Step Challenge
+9.0%
+2-Step Solo
+10.0%
+Instant Funding Standard
+7.0%
+Instant Funding Lite
+6.0%
+1-Step Pro
+8.0%
+2-Step Pro
+10.0%
+7.6 Notional Volume Limit
+The Notional Volume Limit controls the maximum permitted open notional exposure for the Account. It is separate from platform leverage, margin usage, and buying power. A trade may be permitted by margin but still exceed the Notional Volume Limit. The Dashboard Notional Volume Calculator provides real-time guidance on maximum position size, taking into account account size, balance, open positions, and other relevant risk parameters. The Trader is responsible for checking exposure before opening trades.
+Account size
+Notional Volume Limit
+Maximum open notional exposure
+$2,500
+5,000%
+$125,000
+$5,000
+4,000%
+$200,000
+$10,000
+3,000%
+$300,000
+$25,000
+2,500%
+$625,000
+$50,000
+2,000%
+$1,000,000
+$100,000
+1,250%
+$1,250,000
+$200,000
+1,000%
+$2,000,000
+Platform leverage, margin settings, and effective buying power may differ from the above exposure limits. The Notional Volume Limit is an additional risk-control rule and does not represent platform leverage. A Notional Volume breach is a Soft Breach - Immediate Strike with no warning stage. In the Challenge or Pro Challenge phase, it results in one (1) Strike and an Account Reset. If the Account Balance is below break-even, the Reset is placed on hold until the Trader returns the Account Balance to at least break-even. In a Simulated Funded Challenge, Simulated Funded Pro, or Instant Funding Account, it results in one (1) Strike and Reward Payment reduction to 10% for the relevant Payout Cycle. Five cumulative Strikes result in permanent account closure.
+7.7 Weekend Holding
+This rule applies to Instant Funding accounts only. Weekend holding on Instant Funding accounts is not permitted by default for non-crypto positions unless the Weekend Holding Add-On is active. Traders without the Weekend Holding Add-On must close all non-crypto positions before the Friday market close at 17:00:00 New York Time. Finotive may send an automatic reminder, but the Trader remains solely responsible for closing positions in time. Finotive recommends closing non-crypto positions at least ten (10) minutes before the cutoff. A breach is a Soft Breach - Immediate Strike. Each confirmed breach results in one (1) Strike and Reward Payment reduction to 10% for the relevant Payout Cycle. Five cumulative Strikes result in permanent account closure.
+7.8 Floating Drawdown
+Floating Drawdown is the unrealised loss on one or more open positions on the same symbol, measured as a percentage of the Initial Account Balance and assessed on a combined basis per symbol.
+7.8.1 Instant Funding
+On Instant Funding accounts, the Floating Drawdown threshold is 1.5% of the Initial Account Balance. A Dashboard or platform reminder may appear at 1.0%. The first confirmed Floating Drawdown breach results in a Formal Warning only. From the second confirmed breach onward, each separate qualifying event results in one (1) Strike and Reward Payment reduction to 10% for the relevant Payout Cycle. Only one Strike may be issued per trade or instrument event. Continued drawdown on the same open position does not create additional Strikes.
+7.8.2 Challenge and Pro Challenge
+During Challenge and Pro Challenge phases, the Floating Drawdown threshold is 2.0% of the Initial Account Balance. Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure. Relevant findings may be included in the Challenge Phase Progression Report.
+7.8.3 Funded Challenge and Funded Pro
+Once a Challenge or Pro account reaches Simulated Funded Status, the 2.0% Floating Drawdown threshold is enforced. A reminder may appear at 1.5%. A confirmed breach results in one (1) Strike and Reward Payment reduction to 10% for the relevant Payout Cycle. Only one Strike may be issued per trade and instrument combination. Five cumulative Strikes result in permanent account closure.
+7.8.4 2-Step Solo
+Floating Drawdown does not apply during the 2-Step Solo Challenge Phases. Once a 2-Step Solo Account reaches Simulated Funded Status, the Floating Drawdown threshold is 2.50% of the Initial Account Balance. A confirmed breach results in one (1) Strike and Reward Payment reduction to 10% for the relevant Payout Cycle. Only one Strike may be issued per trade and instrument combination, and continued drawdown on the same open position does not create an additional Strike. Five cumulative Strikes result in permanent account closure.
+7.9 News Straddling
+Trading during high-impact news is permitted if the trade reflects a genuine directional market view and is not designed solely to exploit volatility, short-term price spikes, execution delay, or market inefficiency. The Trader must not place straddled, offsetting, or equivalent hedged exposure on the same or correlated instruments within fifteen (15) minutes before or after Red or Amber events on the Forex Factory Calendar, earnings events, or geopolitical news events where the purpose is to capture volatility rather than express a genuine directional view. News straddling is Prohibited Behaviour / Strategy and may be referred to Risk and Compliance review.
+7.10 Third-party tools, signal services, trade copiers, and Expert Advisors
+The Trader may use commercial trade copier tools to copy the Trader's own trades between accounts, including from an external broker or prop firm account into a Finotive Funding account, provided the master account, trading strategy, and trading decisions are genuinely owned and controlled by the Trader. The following are Prohibited Behaviour / Strategy: copying trades from third-party accounts or shared master accounts; using signal providers, account managers, challenge-passing services, or third-party trading groups; allowing any external person or service to direct trading; using trade-copying arrangements where ownership and control cannot be proven; and using Expert Advisors or automated strategies not genuinely developed, owned, and controlled by the Trader. Finotive may request verification, Enhanced KYC, a compliance interview, a live demonstration, or evidence of ownership and control at any time. Failure to cooperate or failure to prove ownership and control may result in account closure and Reward Payment rejection.
+7.11 Latency arbitrage and execution abuse
+Trading activity that exploits delayed prices, stale quotes, out-of-sync prices, price-feed discrepancies, order-processing delays, execution latency, system timing, quote absence, or infrastructure inefficiencies is prohibited. Assessment may include execution timestamps, prevailing market quotes, price deviation, slippage asymmetry, frequency, and profitability during quote absence or delayed-price conditions. Latency arbitrage and execution abuse are Prohibited Behaviour / Strategy and may be referred to Risk and Compliance review.
+7.12 Swap-Free account misuse
+Swap-Free accounts are available only where eligible and must be used for genuine trading purposes. They must not be used primarily to benefit from the absence of overnight financing costs, avoid negative swaps, or run a strategy that materially depends on swap-free conditions rather than genuine market direction.
+This rule applies only where Swap-Free status is active on the Account. Swap-Free misuse is identified where more than 50% of realised profit in a Payout Cycle or review period comes from trades that are profitable only because no swap is charged. Examples include:
+opening positions within four (4) hours before 22:00 UTC and closing them at least four (4) hours after 22:00 UTC, where more than 50% of realised Payout Cycle profit comes from such rollover-crossing trades; and
+holding a position on a strongly trending instrument for more than one (1) calendar week, accumulating profit without the swap that would otherwise apply.
+Swap-Free misuse is referred to Risk and Compliance review and may result in a Hard Breach outcome, account closure, Reward Payment rejection, forfeiture of unpaid simulated profits, or removal of Swap-Free status depending on the findings.
+7.13 Revenge Trading
+Revenge trading is identified where, after closing a losing position, the Trader opens a subsequent position on any instrument:
+within sixty (60) seconds of closing the losing position; or
+with a position size of at least twice (2x) the size of the prior losing position.
+Positions on the same instrument and in the same direction that overlap as part of the same trading sequence are treated as one combined position. Where positions are opened or closed in multiple parts, their volumes and realised results are calculated cumulatively. A partial closure does not create a separate position.
+Revenge trading is Prohibited Behaviour / Strategy and is assessed as a pattern across the Account's trading. Where a pattern is identified, Finotive's Risk team will review the relevant trading activity. If no action is required, the review may be closed with no further action. If there is cause for concern, possible outcomes include trading-style guidance by email or Dashboard notice, account pause, Risk call, account active subject to conditions, Reward Payment approval, Reward Payment reduction, Reward Payment delay, Reward Payment rejection, permanent account closure, forfeiture of unpaid simulated profits, or another decision based on the findings.
+7.14 High-Frequency Trading
+Prohibited High-Frequency Trading is identified where 20% or more of total positive realised profit in a Payout Cycle is generated from trades held for less than 120 seconds. At least ten (10) closed trades are required before assessment. Holding time runs from the opening of a position to its close.
+During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued. Relevant findings may be included in the Challenge Phase Progression Report. During Funded Challenge, Funded Pro, and Instant Funding Payout Cycles, the Dashboard may display a warning and a pop-up confirmation may appear at the Reward Payment Request stage if the condition remains active. The Trader may continue trading to reverse the condition before submitting a Reward Payment Request. If the Trader submits a Reward Payment Request while the condition remains active, one (1) Conditional Strike is recorded and the Reward Payment for that Payout Cycle is reduced to 10%. Five cumulative Strikes result in permanent account closure.
+Finotive may provide Dashboard visibility, warnings, countdown timers, or other UI elements to help Traders understand the metric, but such UI does not limit Finotive's right to conduct review.
+7.15 Profit Concentration
+This rule applies to Instant Funding Standard and Instant Funding Lite only. Profit Concentration is identified where, within a Payout Cycle, 60% or more of total positive realised profit comes from a single closed position.
+Positions on the same instrument and in the same direction that overlap as part of the same trading sequence are treated as one combined position. Where positions are opened or closed in multiple parts, their volumes and realised results are calculated cumulatively. A partial closure does not create a separate position.
+The rule is assessed at Reward Payment Request stage, although a Dashboard indicator may appear earlier. Trading a single instrument, or trading in one direction, is not automatically prohibited; however, a Reward Payment cycle must not be materially dependent on the profit of a single position. If the Trader submits a Reward Payment Request while the condition remains active, one (1) Conditional Strike is recorded and the Reward Payment for that Payout Cycle is reduced to 10%. Five cumulative Strikes result in permanent account closure.
+7.16 Trade Reset During Heightened Volatility
+This Section applies to all Accounts.
+During periods of heightened market volatility, Finotive reserves the right to reset trades where a disproportionate amount of trading volume, trade quantity, or profit is concentrated in the same symbol and direction. This measure is intended to promote trading behaviour consistent with fair and orderly trading conditions.
+A Trade Reset removes the affected trades, and the simulated profit or loss they generated, from the Account Balance and from any Reward Payment calculation. A Trade Reset is not a breach, does not record a Strike, and does not by itself result in account closure. Finotive will notify the Trader of any trades reset under this Section.
+7.17 Liquidity Abuse
+Liquidity Abuse means systematically targeting low-liquidity conditions, widened spreads, or execution inefficiencies. A condition may be identified where at least 20% of total realised profit in a review period or Payout Cycle is generated from trades opened and closed within the low-liquidity window of 21:00:00 - 22:59:59 UTC. The window applies to all instruments. During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued. Relevant findings may be included in the Challenge Phase Progression Report. During Funded Challenge, Funded Pro, and Instant Funding Payout Cycles, if the Trader submits a Reward Payment Request while the condition remains active, one (1) Conditional Strike is recorded and the Reward Payment for that Payout Cycle is reduced to 10%. Five cumulative Strikes result in permanent account closure.
+7.18 Account Co-ordination
+The Trader must not coordinate positions between accounts, or copy positions between users, where more than 80% of positions are hedged between accounts, or copied between users, across correlated instruments over at least five (5) trades. This applies whether the accounts are held by the same Trader or by different Traders, and whether the arrangement is designed to manipulate drawdown, equity, exposure, performance metrics, or Reward Payment eligibility.
+Finotive may assess account relationships, timing, direction, size, instruments, ownership indicators, device and IP data, and other relevant evidence. Account Co-ordination is Prohibited Behaviour / Strategy and may be referred to Risk and Compliance review. Outcomes may apply to all linked Accounts.
+7.19 IP, device, login, location monitoring, and Enhanced KYC
+Finotive may monitor IP addresses, device identifiers, login timestamps, location data, payment data, browser/device fingerprints, platform access, and account activity to detect account sharing, identity issues, coordinated trading, cross-account abuse, payment concerns, fraud, and suspicious access. Where account access patterns raise reasonable concerns, Finotive may request Enhanced KYC, restrict access, pause Reward Payments, or place the account under Manual Review. Failure to complete required checks may result in account closure and Reward Payment rejection.
+7.20 Inactivity
+Inactivity means thirty (30) consecutive calendar days without executing any trade on the relevant Account. Inactivity is Prohibited Behaviour / Strategy. When the inactivity threshold is reached, Finotive may notify the Trader and permanently close the Account. Any linked Reward Payment Request may be rejected.
+7.21 Minimum Profitable Days
+To progress through a Challenge stage, request a Reward Payment or qualify for Account scaling, where applicable, the Trader must complete the required number of Minimum Profitable Days for the relevant Account type and stage.
+A Minimum Profitable Day is calculated at 17:00:00 New York Time based on the combined net profit and loss of all trades fully closed during that Trading Day. The resulting net profit must be at least 0.5% of the Initial Account Balance.
+Where a trade is partially closed, its entire net profit or loss is attributed to the Trading Day on which the remaining position is fully closed. A single trade may therefore contribute towards a maximum of one Minimum Profitable Day.
+Account / stage
+Minimum Profitable Days
+1-Step Challenge - Challenge stage
+3
+2-Step Challenge - Phase 1
+2
+2-Step Challenge - Phase 2
+2
+2-Step Solo - Phase 1
+4
+2-Step Solo - Phase 2
+4
+1-Step Pro - Pro Challenge stage
+3
+2-Step Pro - Phase 1
+2
+2-Step Pro - Phase 2
+2
+Instant Funding Lite
+5
+Instant Funding Standard
+0
+Minimum Profitable Days do not shorten any Reward Payment cooldown or Payout Cycle. If Minimum Profitable Days are completed before a cooldown expires, the Trader may pause trading and return when eligible.
+7.22 Strike system
+The Strike system tracks cumulative Soft Breach consequences on each Account. Five cumulative Strikes result in permanent account closure and no Reward Payment, reduced Reward Payment, pending withdrawal, or Reward Split for that cycle. Where any Strike would become the fifth cumulative Strike, the five-Strike Hard Breach outcome applies instead of a 10% reduced Reward Payment. Strike history is cleared when a Challenge or Pro account reaches Simulated Funded Status, provided five Strikes have not already been accumulated.
+Strike category
+Challenge / Pro Challenge
+Funded Challenge / Funded Pro
+Instant Funding
+Immediate Strike
+Account Reset where applicable, such as Notional Volume breach
+1 Strike + Reward Payment reduced to 10%
+1 Strike + Reward Payment reduced to 10%
+Warning-Based Strike
+No real-time alert; findings may appear in Challenge Phase Progression Report
+1 Strike + Reward Payment reduced to 10% from first funded breach
+Formal Warning on first breach; from second breach 1 Strike + Reward Payment reduced to 10%
+Conditional Strike
+No real-time alert; findings may appear in Challenge Phase Progression Report
+If unresolved at Reward Payment Request: 1 Strike + Reward Payment reduced to 10%
+If unresolved at Reward Payment Request: 1 Strike + Reward Payment reduced to 10%
+7.23 Account Refresh and Account Reset
+An Account Refresh is a paid option that may allow an eligible funded Challenge or funded Pro Account to restart under fresh conditions where the Account is active and within the relevant drawdown conditions. A Refresh is subject to Dashboard availability, payment of the applicable fee, and Finotive approval. An Account Reset returns the Account to its Initial Account Balance and resets relevant performance metrics. Under these Terms, a Reset is primarily used where the Notional Volume Limit is breached during Challenge or Pro Challenge phases. If the Account Balance is below break-even at the time a Reset would otherwise apply, the Reset is placed on hold until the Trader recovers to at least break-even. Finotive may refuse, delay, or suspend a Reset or Refresh where repeated activity indicates abusive, highly speculative, non-replicable, or manipulative behaviour. An Account Refresh is separate from a Rapid Reset. An Account Refresh may be available while an eligible funded Account remains active and within the applicable drawdown conditions. A Rapid Reset may be offered after an eligible Account has already failed, breached or closed. A Rapid Reset reactivates and resets the same Account from the applicable stage rather than creating a separate replacement Account. The Trader will ordinarily continue using the same Account identifier and Trading Platform login credentials. The availability or purchase of a Rapid Reset does not reverse, cancel or invalidate the breach that previously ended the Account. The breach remains recorded as part of the Account's historical trading and compliance record, notwithstanding the subsequent reactivation of the Account.
+7.24 Enforcement, retrospective review, and manual review outcomes
+Breaches, prohibited conduct, review triggers, or risk concerns may be enforced retrospectively if discovered after the relevant event, including after a Reward Payment has been processed. Finotive may reverse a Reward Payment, reclaim scaling benefits, adjust Reward Splits, or take other action if the benefit arose from breached or non-compliant activity. During Manual Review, Finotive may restrict account access, pause Reward Payment processing, request additional information, or require a Risk or Compliance Verification Call. During the Manual Review period, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise. Possible outcomes from Risk or Compliance review include the account being cleared, the account remaining active subject to conditions, Reward Payment approval, Reward Payment delay, Reward Payment rejection, permanent account closure, forfeiture of unpaid simulated profits, permanent exclusion, or another decision reasonably determined by Finotive based on the findings.
+7.25 Trading Not Reflective of Live Market Conditions
+Accounts are simulated, but they are provided on the basis that the Trader trades as they would in live financial markets with their own capital. Finotive may treat trading as Prohibited Behaviour / Strategy where, in its reasonable assessment, the trading activity, or the simulated profit it produced, could not realistically have been achieved or replicated in live market conditions. This Section applies whether or not the activity also breaches another provision of these Terms.
+Examples include trading that:
+depends on prices, fills, liquidity, or execution speed that would not be available in a live market;
+uses position sizes, trade frequency, or exposure that a live liquidity provider would not accept or fill at the prices shown;
+takes risk at a scale or in a pattern that a prudent trader would not take with their own capital, including all-or-nothing position sizing relative to the Account Balance;
+exploits features, errors, delays, or limitations of the simulated environment, Trading Platform, or price feed; or
+otherwise uses the simulated nature of the Account to achieve an outcome that would not be possible with live capital.
+Where this Section applies, Finotive may place the Account under Manual Review and, acting in accordance with Section 2.1, may remove the affected trades and their simulated profit from the Account record, reduce or reject a Reward Payment, apply an Account Reset, close the Account, or apply the same measures to related Accounts.
+Finotive will normally rely on this Section only where the specific rules in this Section 7 do not adequately address the conduct. Before making a final decision on a Reward Payment under this Section, Finotive will identify to the Trader the trading activity it has assessed and give the Trader an opportunity to respond, save where doing so would compromise fraud prevention, sanctions controls, or internal monitoring.
+7.26 Gambling Behaviour
+Accounts are intended for structured trading with viable risk management. Finotive may treat trading as Gambling Behaviour where, in its reasonable assessment, the Trader's activity resembles gambling rather than the execution of a trading strategy. This Section applies whether or not the activity also meets the criteria of another provision of these Terms, including Section 7.13.
+Indicators of Gambling Behaviour may include:
+reversing direction after a loss, without a change in market conditions, in an attempt to catch the right direction;
+repeatedly re-entering the same instrument in the same direction after successive losses, without evident strategy structure;
+switching between instruments after a loss with volume that is high relative to the Account Balance;
+increasing volume after a loss; and
+any other pattern indicating that trading decisions are driven by recovering losses rather than by a defined strategy and risk management.
+Gambling Behaviour is Prohibited Behaviour / Strategy. Where Finotive identifies it, Finotive may place the Account under Manual Review, and any of the outcomes in Section 7.24 may apply, including Reward Payment reduction, Reward Payment rejection, and account closure.
+8. Challenge Accounts
+8.1 Fees and access
+Challenge Accounts are available in one-step or two-step formats and may be denominated in USD, EUR, GBP, or any other currency Finotive introduces. Fees are published on the Website, checkout, or Dashboard at the time of purchase and must be paid in full before access is granted. Fees are non-refundable except where expressly stated in these Terms.
+8.2 Objectives and progression
+The Trader's objective is to achieve the applicable profit target, complete the applicable Minimum Profitable Days, close all open positions, and comply with Section 7.
+Challenge type
+Phase 1 target
+Phase 2 target
+1-Step Challenge
+10%
+Not applicable
+2-Step Challenge
+7.5%
+5.0%
+2-Step Solo
+10%
+5.0%
+When the objective is met, the Trader may request progression through the Dashboard. Finotive may review the Account for compliance before granting progression or Simulated Funded Status. Failure to achieve a profit target is not a breach and does not of itself result in account closure, a Strike, or an Account Reset.
+8.3 Reward Payments on Challenge-Funded Accounts
+A Trader who has achieved Simulated Funded Status may submit a Reward Payment Request from eligible simulated profits if all conditions are met. The first Reward Payment Request is available on demand once the Account is in Simulated Funded Status and eligible under these Terms. After the first approved Reward Payment, a seven (7) calendar day cooldown applies between subsequent Reward Payment Requests unless the Dashboard specifies otherwise. The minimum Reward Payment Request amount is 1% of the Initial Account Balance. No USD cap applies. All open positions must be closed before submitting a Reward Payment Request. KYC, compliance review, Section 7 compliance, and applicable Minimum Profitable Days must be satisfied. Section 8.8.6 modifies the timing of Reward Payment Requests for 2-Step Solo Accounts.
+8.4 Reward Split
+The standard initial Reward Split for Challenge-Funded Accounts, including 2-Step Solo Accounts, is eighty percent (80%). The Reward Split may increase through scaling up to a maximum of ninety-five percent (95%), subject to eligibility, account status, promotions, and these Terms.
+8.5 Refund
+A Challenge account fee refund is available only where the Trader achieves Simulated Funded Status and the Account remains in net profit on the thirtieth (30th) day after Simulated Funded Status is granted. The refund is automatic where eligibility is met and is returned to the original payment method. The refund is not contingent on the Trader requesting or receiving a Reward Payment. No refund is available if a Hard Breach, fraud, prohibited conduct, false information, chargeback, or other breach occurs before the refund date. For avoidance of doubt, a Rapid Reset fee is a separate continuation-service fee and is not eligible for the Challenge account fee refund under this Section unless the applicable Rapid Reset offer expressly states otherwise. This Section 8.5 does not apply to 2-Step Solo Accounts, which are governed by Section 8.8.8.
+8.6 Scaling and Refresh
+Challenge-Funded Accounts may be eligible for scaling on a rolling ninety (90) day Scaling Cycle. Requirements include at least fifty (50) trades, no more than 7.5% of total net profit from any single trade, achievement of the applicable 90-day target, at least two (2) out of three (3) profitable months, and full compliance with Section 7. The 90-day scaling targets are 12% for 1-Step Challenge and 10% for 2-Step Challenge. Balance progression increases by 30% per successful Scaling Cycle, subject to the published Dashboard schedule and a maximum per-account scaled balance of USD 680,000 unless amended by Finotive. Eligible funded Challenge Accounts may request up to three Account Refreshes per funded account where the Account is active and within 10% of the Maximum Drawdown threshold, subject to Dashboard availability, the published refresh fee, and Finotive approval.
+8.7 Rapid Reset
+8.7.1 Availability and discretionary nature
+Finotive may make a Rapid Reset available to an eligible Trader following the failure, breach or closure of a Two-Step Challenge Account, Phase 2 Account or corresponding Simulated Funded Account.
+Rapid Resets are optional, account-specific, non-transferable and subject to Dashboard availability. A Trader has no automatic or contractual entitlement to receive a Rapid Reset offer merely because an Account has failed, breached or closed.
+Finotive may determine eligibility by reference to the Account type, Account size, stage reached, nature of the breach, trading history, account conduct, payment history, compliance status, allocation limits, previous Rapid Reset use and any other legitimate risk, compliance, operational or commercial consideration.
+Where a Rapid Reset is purchased and approved, Finotive will reactivate and reset the same Account from the applicable stage shown in the Dashboard offer.
+8.7.2 Types of Rapid Reset
+Where offered, the applicable Dashboard offer will identify the type of Rapid Reset being made available.
+Phase 1 Rapid Rebuy
+A Phase 1 Rapid Rebuy allows an eligible Trader whose Two-Step Challenge ended during Phase 1 to reactivate and reset the same Account from the beginning of Phase 1.
+The Account will be restored to its applicable Initial Account Balance with fresh Phase 1 performance metrics and restored applicable drawdown limits.
+The Trader will continue using the same Account and Trading Platform login credentials. All previous Phase 1 trading results, profits, losses, Minimum Profitable Days, objective progress, open or closed positions and other performance metrics will be cleared as part of the reset.
+Phase 2 Continuation
+A Phase 2 Continuation allows an eligible Trader whose Two-Step Challenge ended during Phase 2 to reactivate and reset the same Account from the beginning of Phase 2 without completing Phase 1 again.
+Phase 1 will remain recorded as completed. The Trader must still complete the applicable Phase 2 profit target, Minimum Profitable Days and all other Phase 2 requirements before becoming eligible for Simulated Funded Status.
+The Account will be restored to its applicable Initial Account Balance with fresh Phase 2 performance metrics and restored applicable drawdown limits.
+The Trader will continue using the same Account and Trading Platform login credentials.
+All previous Phase 2 profits, losses, trading days, Minimum Profitable Days, target progress, open or closed positions and other Phase 2 performance metrics will be cleared as part of the reset.
+Funded Recovery
+A Funded Recovery allows an eligible Trader whose Two-Step Challenge-Funded Account has ended to reactivate and reset the same Account directly from Simulated Funded Status without completing Phase 1 or Phase 2 again.
+The Trader will continue using the same Account and Trading Platform login credentials.
+The Account will be restored to its applicable Initial Account Balance with fresh funded performance metrics and restored applicable drawdown limits.
+Unless the Dashboard expressly states otherwise, the following will be cleared or reset:
+simulated profits and losses;
+pending or previously eligible Reward Payments;
+Reward Payment cycle or cooldown progress;
+funded Account age;
+Minimum Profitable Days;
+scaling progress;
+any previously increased Account Balance;
+any previously increased Reward Split;
+open or closed positions;
+trading statistics and performance metrics; and
+any other accumulated benefit, progress or entitlement connected with the previous funded trading period.
+The Account will remain the same Account notwithstanding the resetting of these balances, metrics and benefits.
+8.7.3 Account continuity and conditions following reset
+A Rapid Reset does not create a separate replacement Account. It reactivates and resets the same Account from the applicable stage identified in the Dashboard offer.
+The Account identifier and Trading Platform login credentials will remain the same unless Finotive changes the credentials for a legitimate security, technical or platform-operational reason.
+Following the Rapid Reset, the Account will be subject to the Terms, account rules, prices, trading conditions, Reward Split, Reward Payment conditions, risk limits and programme settings in effect when the Rapid Reset is completed, unless the Dashboard expressly confirms otherwise.
+The rules and conditions that applied when the Account was originally purchased do not automatically become permanently fixed merely because the same Account identifier and login credentials are retained.
+A Rapid Reset does not guarantee Challenge completion, progression to another stage, Simulated Funded Status, simulated profitability, a Reward Payment or any other trading outcome.
+8.7.4 Previous breaches and account history
+The purchase of a Rapid Reset does not remove, amend, reverse or invalidate the breach, failure or closure previously recorded against the Account.
+The Account may be reactivated for future trading while the previous breach remains recorded as part of its historical trading, risk and compliance record.
+Finotive may retain and consider previous trading, risk, compliance, device, payment and account-control history when monitoring the reactivated Account or determining future eligibility.
+A Rapid Reset does not prevent Finotive from investigating previous conduct or applying retrospective enforcement where fraud, Prohibited Behaviour or Strategy, account sharing, manipulation, payment abuse or another breach is subsequently identified.
+8.7.5 Excluded breaches and conduct
+Rapid Resets will ordinarily be considered only following eligible trading-related failures or drawdown breaches.
+A Rapid Reset will not normally be available where the Account was suspended, restricted or closed due to:
+fraud or suspected fraud;
+Prohibited Behaviour or Strategy;
+account sharing or third-party account management;
+identity, KYC or account-control concerns;
+chargebacks or payment disputes;
+sanctions or Restricted Jurisdiction concerns;
+multiple-profile abuse;
+manipulation of promotions or affiliate benefits;
+failure to cooperate with Risk or Compliance;
+permanent exclusion; or
+any other material breach that Finotive considers incompatible with continued access.
+Finotive may cancel a Rapid Reset offer, refuse to reactivate the Account, or suspend or close the reactivated Account if any such conduct is discovered before or after the Rapid Reset is completed.
+8.7.6 Limits
+Finotive may impose limits on the number of Rapid Resets available per Account, account stage, Trader profile, Account size or period of time.
+Rapid Resets are separate from Account Refreshes under Sections 7.23 and 8.6 and are subject to any separate limits displayed in the Dashboard.
+The availability of one Rapid Reset does not guarantee that another Rapid Reset will be offered following any later failure or breach of the same Account.
+8.8 2-Step Solo Accounts
+2-Step Solo is a Two-Step Challenge limited to FX instruments. In exchange for the narrower instrument universe, certain provisions of Section 7 do not apply, as set out in Section 8.8.9. All other provisions of these Terms apply to a 2-Step Solo Account. Where this Section 8.8 conflicts with another provision of these Terms, this Section 8.8 prevails in respect of 2-Step Solo Accounts only.
+8.8.1 Permitted instruments
+Trading on a 2-Step Solo Account is permitted only on the FX instruments made available on the Account and identified as permitted in the Dashboard. Metals (including XAUUSD), indices, energies, commodities, single stocks, and cryptocurrencies are outside the permitted trading universe.
+8.8.2 Account sizes and fees
+Account size
+Fee
+USD 2,500
+USD 12.50
+USD 5,000
+USD 22.50
+USD 10,000
+USD 40.00
+USD 25,000
+USD 100.00
+USD 50,000
+USD 175.00
+USD 100,000
+USD 325.00
+USD 200,000
+USD 600.00
+Fees are subject to Section 13 and to any promotion or discount displayed at checkout.
+8.8.3 Trading conditions
+Condition
+2-Step Solo
+Instruments
+FX only
+Execution commission
+USD 2.50 round turn
+Spreads
+Raw
+Maximum platform leverage
+1:33
+Expert Advisors
+Prohibited
+Stop loss
+Not required
+8.8.4 Objectives and risk limits
+The profit targets are 10% of the Initial Account Balance in Phase 1 and 5% in Phase 2, as set out in Section 8.2. The Daily Drawdown (5.0%) and Maximum Drawdown (10.0%) limits in Sections 7.4 and 7.5 apply in Phase 1, Phase 2 and Simulated Funded Status. Floating Drawdown applies in Simulated Funded Status only, under Section 7.8.4. Minimum Profitable Days apply under Section 7.21.
+8.8.5 Strikes
+Section 7.22 applies. Five cumulative Strikes result in permanent account closure and no Reward Payment for that cycle. Strike history is cleared when the Account reaches Simulated Funded Status, provided five Strikes have not already been accumulated.
+8.8.6 Reward Payments
+Reward Payments on a 2-Step Solo Account follow a weekly cycle. The first Reward Payment Request is not available until fourteen (14) calendar days have elapsed from the date Simulated Funded Status is granted. Subsequent Reward Payment Requests may be made weekly. All open positions must be closed before submitting a Reward Payment Request. Section 12.2 applies in full. There is no maximum cumulative cap on Reward Payments from a 2-Step Solo Account.
+8.8.7 Reward Split
+The Reward Split is set out in Section 8.4.
+8.8.8 Refund of account fee
+The fee paid for a 2-Step Solo Account is refunded to the original payment method upon approval of the Trader's first Reward Payment Request on that Account. This refund replaces and disapplies the refund provided under Sections 8.5 and 14.2 in respect of a 2-Step Solo Account. No refund is payable where a Hard Breach, fraud, prohibited conduct, false information, chargeback, account misuse, or other breach occurs before the refund becomes due.
+8.8.9 Provisions of Section 7 disapplied or modified
+The following provisions do not apply to a 2-Step Solo Account:
+Provision
+Subject
+7.9
+News Straddling
+7.15
+Profit Concentration
+7.17
+Liquidity Abuse
+The corresponding entries in the list of restricted and prohibited conduct at Section 7.2 do not apply to a 2-Step Solo Account to the extent, and only to the extent, that the provision listed above is disapplied.
+Section 7.10 is modified in respect of a 2-Step Solo Account so that all Expert Advisors and automated execution tools are prohibited, whether or not genuinely developed, owned, and controlled by the Trader.
+For the avoidance of doubt, all other provisions of Section 7 continue to apply in full to a 2-Step Solo Account, including Sections 7.11 (latency arbitrage and execution abuse), 7.12 (Swap-Free account misuse), 7.13 (Revenge Trading), 7.14 (High-Frequency Trading), 7.16 (Trade Reset During Heightened Volatility), 7.18 (Account Co-ordination), 7.19, 7.20, 7.24, 7.25 (Trading Not Reflective of Live Market Conditions) and 7.26 (Gambling Behaviour).
+8.8.10 Scaling, Account Refresh and Rapid Reset
+Scaling under Section 8.6, Account Refresh, and Rapid Reset under Section 8.7 are available for 2-Step Solo Accounts only where the Dashboard offers them.
+9. Instant Funding Accounts
+9.1 Fees and access
+Instant Funding Accounts are available in Standard and Lite variants and may be denominated in USD, EUR, GBP, or any other currency Finotive introduces. Fees are published on the Website, checkout, or Dashboard at the time of purchase and are non-refundable except where Finotive's own cooling-off conditions apply.
+9.2 Objectives
+Instant Funding Accounts have no Challenge Phase and no staged profit target. The Trader may trade once the Account is enabled after purchase and required KYC, subject to all account rules, risk limits, Reward Payment conditions, and compliance requirements.
+9.3 Reward Payments
+The first Reward Payment Request is available on demand once the Instant Funding Account has generated eligible simulated profits and all Reward Payment conditions are met. After the first approved Reward Payment, the cooldown between subsequent Reward Payment Requests is seven (7) calendar days for Instant Funding Standard and fourteen (14) calendar days for Instant Funding Lite unless the Dashboard specifies otherwise. All Instant Funding variants, including Instant Funding Standard and Instant Funding Lite, require a minimum Reward Payment Request of 1% of the Initial Account Balance. No USD cap applies. All open positions must be closed before submitting a Reward Payment Request. KYC, compliance review, Section 7 compliance, and applicable Minimum Profitable Days must be satisfied. Instant Funding Standard has zero (0) Minimum Profitable Days. Instant Funding Lite has five (5) Minimum Profitable Days.
+9.4 Reward Split
+Instant Funding type
+Initial Reward Split
+Maximum Reward Split
+Instant Funding Standard
+75%
+90% through scaling
+Instant Funding Lite
+70%
+85% through scaling
+Instant Funding Standard may scale 75% to 80% to 85% to 90%. Instant Funding Lite may scale 70% to 75% to 80% to 85%. Reward Split changes are subject to scaling eligibility, account status, promotions, and these Terms.
+9.5 Scaling
+Instant Funding Accounts may be eligible for scaling on a rolling ninety (90) day Scaling Cycle. Requirements include at least fifty (50) trades, no more than 5% of net profit from a single trade, achievement of the 15% 90-day scaling target, all three months of the Scaling Cycle being profitable, no Hard Breach, and full compliance with Section 7. Balance progression increases by 30% per successful Scaling Cycle, subject to the published Dashboard schedule and a maximum per-account scaled balance of USD 340,000 unless amended by Finotive.
+10. Pro Accounts
+10.1 Fees and access
+Pro Accounts are available in one-step and two-step formats. Fees are published on the Website, checkout, or Dashboard at the time of purchase and must be paid before access is granted. Fees are non-refundable except where expressly stated in these Terms.
+10.2 Objectives and progression
+Pro account type
+Phase 1 target
+Phase 2 target
+1-Step Pro
+10%
+Not applicable
+2-Step Pro
+7.5%
+5.0%
+To progress, the Trader must reach the applicable target, complete the applicable Minimum Profitable Days, close all open positions, and comply with Section 7.
+10.3 Pro Reward Payments
+A Pro Trader may submit a Reward Payment Request after achieving Simulated Funded Status and meeting all payout conditions. The first Reward Payment Request is available on demand once the Account is in Simulated Funded Status and eligible under these Terms. After the first approved Reward Payment, a seven (7) calendar day cooldown applies between subsequent Reward Payment Requests unless the Dashboard specifies otherwise. The minimum Reward Payment Request amount is 1% of the Initial Account Balance. No USD cap applies. All open positions must be closed before submitting a Reward Payment Request. KYC, compliance review, Section 7 compliance, and applicable Minimum Profitable Days must be satisfied.
+10.4 Pro Reward Split and execution commission
+The initial Reward Split for Pro Accounts is eighty percent (80%). The Reward Split increases to one hundred percent (100%) after thirty (30) funded days, provided the Account retains Pro status and remains compliant. Pro Accounts receive a twenty-five percent (25%) lower trade execution commission compared with the equivalent standard settings, subject to platform availability, instrument settings, and any changes published by Finotive or shown in the Dashboard.
+10.5 Pro salary
+Pro Accounts include a salary entitlement equal to one percent (1%) of purchased capital for each rolling thirty (30) calendar day period, accruing daily from the date the Trader achieves Simulated Funded Status and payable monthly while Pro status is retained. If a Pro Account is lost solely because of Daily Drawdown, Maximum Drawdown, or accumulation of Strikes, salary already accrued before closure remains payable, subject to KYC, compliance, payment availability, and these Terms. If the Account is closed, suspended, or terminated due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary and any related Reward Payment.
+10.6 Pro consistency and profitability
+Pro Accounts are subject to Pro-specific consistency and profitability rules from the thirty-first (31st) funded day. Weekly trade count and instrument volume must remain within +/-25% of the averages recorded during both the Pro Challenge phase and the first thirty (30) funded days. Top five instruments by traded volume and "Other" instruments must remain within +/-25% of historical allocation. Within each rolling ninety (90) day period, the Trader must generate a combined realised and unrealised profit of at least five percent (5%) of the Initial Account Balance, including Reward Payments already made and unrealised profit or loss. Breach of the Pro consistency rule or quarterly profitability rule results in Account Downgrade to the equivalent standard Simulated Funded Challenge Account. All Pro benefits, including 100% Reward Split, Pro salary entitlement, Pro commission benefit, and other Pro perks, are permanently removed from that Account.
+10.7 Trading breaks
+A Pro Trader may schedule one Trading Break per rolling ninety (90) day cycle. Each Trading Break lasts seven (7) calendar days, cannot be stacked, and cannot be carried forward. During a Trading Break, trading is disabled and Pro consistency rules are not enforced. Requests must be submitted to [email protected] at least seventy-two (72) hours in advance.
+10.8 Pro scaling
+Funded Pro Accounts may be eligible for scaling on a rolling ninety (90) day Scaling Cycle. Requirements include at least fifty (50) trades, no more than 5% of net profit from a single trade, the applicable 90-day Pro scaling target, all three months of the Scaling Cycle being profitable, no Hard Breach, and full compliance with Section 7. The 90-day scaling targets are 12% for 1-Step Pro and 10% for 2-Step Pro. Balance progression increases by 30% per successful Scaling Cycle, subject to the published Dashboard schedule and a maximum per-account scaled balance of USD 680,000 unless amended by Finotive. The Pro Reward Split follows Section 10.4 and remains subject to Pro status.
+10A. LaunchPad Product Experiments
+10A.1 Purpose and nature of LaunchPad
+LaunchPad is Finotive's limited product experimentation framework. Under LaunchPad, Finotive may offer simulated account programmes ("LaunchPad Products") on a limited and time-bound basis for the purpose of testing product concepts, rules, pricing structures, instrument universes, and trading environments before determining whether to expand, revise, incorporate, or discontinue them.
+A LaunchPad Product is a simulated account programme. An account purchased under a LaunchPad Product (a "LaunchPad Account") is an Account for the purposes of these Terms, and Sections 1.3, 1.4, 6, and 12 apply to it in full. The experimental character of a LaunchPad Product relates to its product design and does not alter the simulated, notional, and non-executable nature of the Account.
+No LaunchPad Product is currently in an active purchase state. LaunchPad-1 (Solo) has been incorporated into the standard programme catalogue as the 2-Step Solo Account under Section 8.8.
+10A.2 LaunchPad Product Rules and rule hierarchy
+Each LaunchPad Product has its own product rules (the "LaunchPad Product Rules"), which are published in the Dashboard and set out in the Schedule to this Section 10A applicable to that LaunchPad Product.
+Where the LaunchPad Product Rules conflict with Section 4, Section 7, Section 8, Section 9, Section 10, or Section 12, the LaunchPad Product Rules prevail in respect of that LaunchPad Account only. A provision of these Terms is disapplied in respect of a LaunchPad Account only where the applicable Schedule expressly states that it is disapplied. All other provisions of these Terms continue to apply without modification, including Sections 1, 2, 3, 5, 6, 11, and 13 to 22.
+Section 1.6 continues to apply, so where there is any inconsistency between the LaunchPad Product Rules and any FAQ, help centre article, chatbot response, support message, Dashboard tooltip, marketing page, or LaunchPad product page, these Terms and the applicable Schedule prevail.
+10A.3 One active experiment
+Only one LaunchPad Product may be in an active purchase state at any time. Finotive may continue to display previous LaunchPad Products in the Dashboard marked as completed, closed, archived, or forthcoming, but such display does not make them available for purchase.
+10A.4 Availability, purchase window, and capital allocation cap
+Each LaunchPad Product is subject to a defined purchase window and a maximum aggregate capital allocation, each specified in the applicable Schedule.
+Purchases close on the earlier of the expiry of the purchase window and the distribution of the full capital allocation. Where the capital allocation is exhausted before the purchase window expires, the capital allocation cap prevails and checkout is disabled.
+Any indication of remaining availability, remaining allocation, or remaining time displayed in the Dashboard is indicative only and is provided for convenience. Finotive's server-side records determine whether a purchase is made within the purchase window and within the available capital allocation. Finotive may cancel and refund a purchase that is recorded after the applicable cap or window has been reached.
+Closure of purchases does not affect a LaunchPad Account already purchased. Such an Account continues in accordance with the applicable LaunchPad Product Rules.
+10A.5 Purchase limits
+A Trader may purchase no more than the maximum number of LaunchPad Accounts specified in the applicable Schedule for that LaunchPad Product.
+LaunchPad Accounts count towards the maximum purchased capital and maximum scaled allocation limits in Section 11 unless the applicable Schedule states otherwise. Section 3.4 applies in full, and the use of additional profiles, altered details, third parties, or related persons to exceed a LaunchPad purchase limit is prohibited and may result in Risk or Compliance review with a possible Hard Breach outcome.
+10A.6 No entitlement to future availability
+Purchase of a LaunchPad Account does not create any entitlement to purchase the same or any other LaunchPad Product in the future, to any particular price, to the continuation of the LaunchPad Product, or to the adoption of the LaunchPad Product or any of its rules into Finotive's standard programme catalogue.
+Finotive may determine, following review of commercial performance, risk performance, trading behaviour, operational impact, and trader feedback, to expand, revise, incorporate, or discontinue a LaunchPad Product. Such determination affects future availability only.
+10A.7 Continuity of purchased LaunchPad Accounts
+A LaunchPad Account continues to be governed by the LaunchPad Product Rules that applied to it at the time of purchase. The experimental nature of a LaunchPad Product does not entitle Finotive to apply a different profit target, drawdown limit, Reward Split, payout condition, or breach consequence retrospectively to an Account already purchased.
+This Section 10A.7 does not limit:
+Section 1.7, to the extent an amendment is required for compliance, legal, sanctions, security, fraud-prevention, prohibited strategy, or platform-integrity reasons;
+Section 7.24, in respect of retrospective enforcement of a breach, prohibited conduct, or review outcome;
+Section 13.1, in respect of pricing errors, system errors, chargebacks, or abuse; or
+the correction of a manifest error in the published LaunchPad Product Rules, where Finotive notifies affected Traders and, where the correction is materially adverse to a Trader, offers that Trader a refund of the fee paid.
+10A.8 Trader feedback
+Structured trader feedback is a component of each LaunchPad Product. Finotive may invite a Trader who has purchased a LaunchPad Account to submit feedback through the LaunchPad area of the Dashboard.
+Submission of feedback is voluntary. A Trader is not required to submit feedback in order to trade a LaunchPad Account, progress through a Challenge Phase, achieve Simulated Funded Status, or request a Reward Payment, and the content of any feedback submitted has no effect on the assessment of an Account under Section 7.
+By submitting feedback, the Trader grants Finotive a perpetual, irrevocable, royalty-free, worldwide licence to use, reproduce, adapt, and incorporate that feedback for product development, research, reporting, and internal purposes, and to use it in anonymised form for promotional, educational, and statistical purposes. The Trader is not entitled to any payment, royalty, attribution, or interest in any product, feature, or improvement developed following feedback.
+10A.9 Feedback Reward Coupon
+Where the applicable Schedule provides for a feedback reward, a Trader who has purchased the relevant LaunchPad Account and submits feedback that Finotive determines to be genuine and substantive is eligible to receive the coupon specified in that Schedule (a "Feedback Reward Coupon").
+Finotive reviews each submission and may reject a submission that is duplicated, automated, incomplete, materially non-responsive, abusive, or otherwise not a genuine attempt to answer the questions asked. Finotive's determination is final, subject to Section 19.
+A Feedback Reward Coupon is a promotional coupon for the purposes of Section 13.2. Unless the applicable Schedule or the coupon terms expressly state otherwise, a Feedback Reward Coupon is single-use, non-transferable, non-stackable with any other coupon, affiliate discount, account credit, or promotion, subject to the expiry date stated when it is issued, and has no cash value.
+10A.10 Experiment monitoring and data
+Finotive may monitor, record, aggregate, and analyse trading activity, account metrics, purchase behaviour, and feedback relating to LaunchPad Accounts for the purpose of evaluating the experiment. Sections 15.1, 15.2, and 15.3 apply. Analysis under this Section 10A.10 is conducted for product evaluation purposes and does not limit or replace any Risk Review, Compliance Review, or Manual Review under these Terms.
+10A.11 Pricing and coupons
+LaunchPad Product pricing, including any list price, launch price, and dedicated coupon code, is as displayed in the Dashboard at the time of purchase. Section 13.1 and Section 13.2 apply.
+A LaunchPad launch price or LaunchPad coupon code may be excluded from combination with any other coupon, affiliate discount, account credit, promotion, or special offer unless the Dashboard or checkout expressly permits the combination.
+10A.12 Refunds
+Fees paid for a LaunchPad Account are final and non-refundable except where a refund is expressly provided in the applicable Schedule, where Section 14.4 applies, where Section 10A.4 or Section 10A.7 applies, or where mandatory law that cannot be excluded requires otherwise. Sections 14.5 and 14.6 apply in full.
+Where the applicable Schedule provides for a refund of the account fee, that refund replaces and disapplies the refund provided under Sections 8.5 and 14.2 in respect of that Account.
+11. Account Limits and Allocation
+Finotive imposes limits on purchased capital and scaled allocations to protect systemic integrity and risk management. Traders may hold multiple Accounts only through their single approved profile and only within the applicable limits.
+Programme
+Maximum purchased capital
+Maximum scaled allocation
+Challenge Accounts (including 2-Step Solo)
+USD 600,000
+USD 2,040,000
+Pro Accounts
+USD 600,000
+USD 2,040,000
+Instant Funding Standard
+USD 200,000
+USD 680,000
+Instant Funding Lite
+USD 200,000
+USD 680,000
+Finotive may impose lower limits for a Trader based on risk profile, breach history, payment behaviour, jurisdiction, account behaviour, or compliance concerns. Attempts to bypass account limits through multiple profiles, false details, third parties, corporate structures, shared accounts, or related persons are prohibited and may result in Risk or Compliance review with possible Hard Breach outcome.
+12. Reward Payments, Finotive Pay, and Payments
+12.1 Finotive Pay
+All approved Reward Payments are credited to the Trader's Finotive Pay balance or otherwise made available through an approved payment method. Finotive Pay is the payment layer of the Finotive ecosystem and is subject to its own separate terms, eligibility, KYC, compliance, jurisdiction, and operational requirements. Finotive Pay availability, withdrawal methods, currencies, transfer options, fees, processing times, and supported jurisdictions may change from time to time. Finotive Funding is not responsible for any delay, rejection, restriction, fee, conversion, or limitation arising from Finotive Pay terms, payment-provider requirements, sanctions controls, or compliance obligations.
+12.2 Reward Payment conditions
+A Reward Payment Request is eligible only where all applicable conditions are satisfied. These may include eligible simulated profits, minimum Reward Payment Request amount, Payout Cycle/cooldown, Minimum Profitable Days where applicable, KYC, Enhanced KYC, compliance checks, Finotive Pay eligibility, open positions being closed, Section 7 compliance, and absence of unresolved review, breach, fraud, payment, sanctions, or account-control concerns. Finotive may withhold, delay, adjust, reduce, reject, reverse, or reclaim any Reward Payment where it reasonably suspects fraud, breach, prohibited conduct, non-compliance, payment issues, account-control concerns, sanctions issues, system error, pricing error, or where Risk or Compliance review is pending.
+12.3 Minimum Reward Payment Request rules
+Account type
+Minimum Reward Payment Request
+Instant Funding Standard, Instant Funding Lite, and any Instant Funding variant
+1% of Initial Account Balance. No USD cap applies.
+2-Step Challenge-Funded, including 2-Step Solo
+1% of Initial Account Balance. No USD cap applies.
+2-Step Pro
+1% of Initial Account Balance. No USD cap applies.
+1-Step Challenge-Funded
+1% of Initial Account Balance. No USD cap applies.
+1-Step Pro
+1% of Initial Account Balance. No USD cap applies.
+12.4 Payment methods and currencies
+Fees may be paid using the approved payment methods displayed at checkout or otherwise made available by Finotive. Payment methods may include card, cryptocurrency, Finotive Pay, local payment methods, or other providers from time to time. Finotive may add, remove, suspend, restrict, decline, or reverse payment methods at any time. Fees are payable in the currencies displayed at checkout. Where payment or Reward Payment involves currency conversion, exchange rates, banking charges, crypto network fees, wallet fees, payment-provider fees, or intermediary fees, these are the Trader's responsibility unless Finotive expressly states otherwise.
+12.5 Taxes
+The Trader is solely responsible for determining, reporting, and paying any tax, levy, charge, or reporting obligation arising from the Trader's use of the Services, Reward Payments, affiliate commissions, salary benefits, refunds, or any other benefit. Finotive does not provide tax advice.
+12.6 Mandatory Reward Payment
+Finotive may require a Trader to request or accept a mandatory Reward Payment of all eligible simulated profits. Following such payment, Finotive may reset, suspend, restrict, close, or review the Account depending on the circumstances. Any applicable Strike, reduction, breach consequence, or review outcome may apply to the mandatory Reward Payment.
+13. Pricing, Promotions, Affiliates, and Separate Agreements
+13.1 Fees and pricing
+Fees are determined by account type, size, add-ons, promotions, checkout selections, currency, and other parameters shown at the time of purchase. Finotive may amend pricing at any time. Changes apply prospectively and do not affect purchases already completed unless fraud, system error, pricing error, abuse, chargeback, or breach applies.
+13.2 Promotions and coupons
+Promotional discounts, vouchers, coupon codes, affiliate discounts, special offers, or event offers may be provided from time to time. They are non-transferable, may not be combined unless expressly permitted, may be withdrawn at any time, and do not modify account rules, Reward Split terms, Reward Payment rules, refund rules, breach consequences, or eligibility requirements.
+13.3 Affiliate benefits used by customers
+Each customer may use one affiliate relationship and that affiliate's related discount or coupon codes on purchases made under the customer's single registered profile. Creating additional profiles, using altered details, or attempting to obtain additional affiliate benefits is prohibited and may result in Risk or Compliance review with possible Hard Breach outcome.
+13.4 Becoming an affiliate
+Participation as an affiliate is governed by a separate Affiliate Agreement. Approval as an affiliate is not automatic. Affiliate commissions, tracking, recurring commissions, tier status, dashboard access, promotional conduct, PPC rules, intellectual property use, termination, and affiliate payout rules are governed by the Affiliate Agreement. Where a person is both a Trader and an affiliate, these Terms govern trader accounts and the Affiliate Agreement governs affiliate participation. Finotive may require compliance with both.
+13.5 Rapid Reset pricing, discounts and expiry
+Rapid Reset prices are determined by the Account type, Account size, stage reached, currency, applicable programme conditions and the specific offer displayed in the Dashboard. A Rapid Reset fee is paid for the reactivation and resetting of the same Account from the applicable stage. Payment of the fee does not result in the creation or purchase of a separate replacement Account.
+The price displayed in the applicable Rapid Reset offer is the price payable for that offer. Rapid Reset pricing may be different from:
+the price originally paid for the failed Account;
+the current price of a new Phase 1 Challenge;
+an affiliate-discounted price;
+a promotional or sale price;
+an Instant Funding price; or
+an Account Refresh price.
+Where a Phase 1 Rapid Rebuy is advertised as providing a forty percent (40%) discount, the discount is calculated against Finotive's standard undiscounted price for the same Two-Step Challenge Account size at the time the Rapid Reset offer is generated. It is not necessarily calculated against the amount originally paid by the Trader or another promotional, affiliate or discounted price.
+A Rapid Reset discount may not be combined with another coupon, affiliate discount, account credit, promotion or special offer unless the Dashboard or checkout expressly permits the combination.
+Rapid Reset offers may be subject to a countdown timer. The Trader must complete payment before the offer expires. Starting checkout or initiating a payment before expiry does not reserve the offer where payment is not successfully received and confirmed before the expiry time.
+Finotive's server-side records determine the applicable expiry time. Closing, refreshing or reopening the Dashboard will not extend or restart the offer unless Finotive expressly generates a new offer.
+Once the displayed timer expires, the Rapid Reset price and the right to purchase the relevant continuation stage may be withdrawn. Finotive is not required to extend, recreate or honour an expired offer.
+Where payment has been captured but Finotive cannot complete the Rapid Reset solely because of an error within Finotive's reasonable control, Finotive may complete the reset, restore the Account to the appropriate stage, issue an equivalent account credit or refund the amount paid.
+14. Refund and Cancellation Policy
+14.1 General rule
+All fees are final and non-refundable except where a refund is expressly provided under these Terms or required by mandatory law that cannot be excluded. Fees are paid for access to the selected Services, not for any trading outcome, account progression, Reward Payment, Reward Split, or performance result.
+14.2 Challenge and Pro refund
+For Challenge and Pro Accounts, a fee refund is available only where the Trader achieves Simulated Funded Status and the Account remains in net profit on the thirtieth (30th) day after Simulated Funded Status is granted. The refund is automatic where eligibility is met, returned to the original payment method, and not dependent on the Trader requesting or receiving a Reward Payment. No refund is available if a Hard Breach, fraud, prohibited conduct, false information, chargeback, account misuse, or other breach occurs before the refund date. For 2-Step Solo Accounts, Section 8.8.8 applies instead of this Section 14.2.
+14.3 Instant Funding
+Instant Funding fees are generally final and non-refundable. A refund may be available only where Finotive's own cooling-off conditions are met or where mandatory law requires otherwise.
+14.4 Cooling-off requests
+A Trader may request cancellation within fourteen (14) calendar days of purchase only if no trades have been placed, the Trader has not accessed the Dashboard or Trading Platform beyond registration and account-viewing steps reasonably necessary to request cancellation, and KYC has been completed to Finotive's satisfaction. Requests must be submitted from the registered email address to [email protected] . Where the Trader has placed a trade, used the Dashboard or Trading Platform beyond registration and reasonable cancellation steps, failed KYC, or failed to satisfy the conditions, the right to cancel under Finotive's cooling-off policy expires or may be refused at Finotive's discretion.
+14.5 Refund exclusions
+Refunds are not available where the Trader has placed trades, failed account objectives, breached these Terms, had an Account suspended or terminated, voluntarily cancelled after service delivery, failed refund conditions, used a third-party payment, initiated an unjustified chargeback, failed KYC, failed compliance checks, or has a negative Account Refresh balance, unless Finotive determines otherwise or mandatory law requires otherwise.
+14.6 Defective services
+If the Services are defective due to a technical failure within Finotive's reasonable control, the Trader must notify Finotive within thirty (30) days with evidence. Finotive may remedy the defect by restoring access, correcting the issue, or providing equivalent replacement access. Technical issues caused by third-party providers, market-like conditions, slippage, latency, connectivity, device issues, platform limitations, or trading losses do not constitute defective services.
+14.7 Rapid Reset fees
+Subject to Section 14.4 and any mandatory law that cannot be excluded, Rapid Reset fees are final and non-refundable once the Rapid Reset has been applied, the Account has been reactivated, or the Trader has accessed or traded the reset Account.
+A Rapid Reset fee is paid for the reactivation and resetting of the same Account from the specific stage identified in the Dashboard. It is not paid in exchange for any guaranteed trading result, Challenge completion, Simulated Funded Status, Reward Payment or other performance outcome.
+Unless the applicable Rapid Reset offer expressly states otherwise, Rapid Reset fees do not qualify for the Challenge fee refund described in Sections 8.5 or 14.2.
+No refund will be available because the Trader subsequently breaches, fails or loses the reset Account, does not complete the applicable objective, does not generate a Reward Payment, changes their mind after the reset has been applied, or disagrees with the Rapid Reset price.
+Where the Rapid Reset has not yet been applied and the Account has not been reactivated or accessed, any cancellation request remains subject to Section 14.4 and Finotive's applicable cooling-off conditions.
+15. Data Protection, Privacy, Monitoring, and Certificates
+15.1 Privacy Policy
+Finotive processes personal data in accordance with its Privacy Policy, the DIFC Data Protection Law where applicable, and other applicable data protection requirements. The Privacy Policy forms part of the contractual framework and should be read together with these Terms. The Privacy Policy should be interpreted to cover KYC and Enhanced KYC, payment ownership checks, SumSub or other identity vendors, Finotive Pay, IP/device/location monitoring, trading behaviour analytics, automated and manual risk metrics, recorded Compliance/Risk calls, account-control reviews, payment-provider sharing, group-company sharing, law enforcement disclosures, sanctions screening, data retention, and cross-border data transfers.
+15.2 Monitoring
+Finotive may monitor and process account information, trading activity, platform activity, login activity, IP addresses, device identifiers, location data, payment details, KYC data, support interactions, Dashboard metrics, and risk flags for account administration, fraud prevention, sanctions compliance, AML controls, platform integrity, risk management, enforcement, customer support, and legal purposes.
+15.3 Use of certificates and performance data
+By agreeing to these Terms, the Trader grants Finotive permission to use Progression, Simulated Funded Status, Reward Payment, and performance certificates, screenshots, payout-style announcements, anonymised results, account statistics, and similar materials for reporting, promotional, educational, statistical, and marketing purposes. Where such materials include personal data, Finotive will handle that data in accordance with applicable data protection requirements. If a Trader objects or withdraws consent where applicable, Finotive may anonymise or remove the relevant certificate or material from future use. Finotive may continue to use anonymised performance data for reporting, promotional, educational, and statistical purposes.
+16. Fraud, Chargebacks, Prohibited Payments, and Sanctions
+16.1 Fraudulent use
+If Finotive reasonably suspects fraud, false information, impersonation, document manipulation, payment fraud, money laundering, terrorist financing, sanctions violation, identity misuse, account sharing, chargeback abuse, or other unlawful activity, Finotive may suspend or terminate the Account without prior notice, withhold or reject Reward Payments, forfeit fees and unpaid simulated profits, permanently exclude the Trader, and cooperate with payment providers, financial institutions, regulators, and law enforcement.
+16.2 Chargebacks
+Unjustified chargebacks, payment disputes, or reversals are prohibited. A chargeback may result in immediate suspension or termination of affected Accounts and, depending on the circumstances, all accounts held by the Trader. Finotive may forfeit fees, reject Reward Payments, permanently exclude the Trader, recover losses and fees, and report the matter to payment processors or authorities.
+16.3 Third-party payments
+Payments must be made by the Trader using payment methods owned and controlled by the Trader. Third-party payments are prohibited unless Finotive expressly approves otherwise in writing. Suspected third-party payments may be reviewed and may result in account suspension, Reward Payment rejection, refund refusal, account closure, or Hard Breach outcome.
+17. Intellectual Property and Website Use
+17.1 Ownership
+All content, materials, software, dashboards, data compilations, designs, logos, trade names, trademarks, graphics, methodologies, tools, and intellectual property made available through the Website, Dashboard, Trading Platform access, help centre, or Services are owned by Finotive, its group entities, or licensors. The Trader obtains no ownership rights by using the Services.
+17.2 Limited licence
+Finotive grants the Trader a limited, revocable, non-exclusive, non-transferable licence to access and use the Website, Dashboard, and Services solely for personal use in connection with Finotive Funding programmes. The Trader must not copy, reproduce, sell, resell, distribute, scrape, reverse engineer, frame, mirror, commercially exploit, or create competing services from Finotive materials.
+17.3 Website conduct
+When using the Website or Services, the Trader must not impersonate any person, provide false details, abuse staff, use unlawful or offensive content, upload malware, attack the Website, scrape data, use bots, circumvent rules, manipulate payouts, share access, create multiple profiles, make false claims, or otherwise undermine the integrity of the Services. Breach may result in account restriction, termination, forfeiture, legal action, or other enforcement.
+18. Suspension, Termination, Manual Review, and Permanent Exclusion
+18.1 Suspension and restriction
+Finotive may suspend, restrict, place into close-only mode, pause Reward Payments, or limit access to any Account or Service for operational, technical, security, fraud, risk, compliance, payment, sanctions, regulatory, or investigation reasons. Suspension may continue for as long as reasonably necessary.
+18.2 Termination
+Finotive may terminate an Account or the Trader's access immediately where the Trader commits a Hard Breach, suspected fraud or unlawful activity exists, required checks are failed, payment issues arise, sanctions concerns exist, a manual review outcome requires closure, or Finotive reasonably determines that continuation presents material risk. Upon termination for breach, fraud, Hard Breach, or prohibited conduct, the Trader is not entitled to any refund or unpaid Reward Payment unless Finotive determines otherwise or mandatory law requires otherwise.
+18.3 Permanent exclusion
+Finotive may permanently exclude a Trader from Finotive Funding and, depending on severity and group risk assessment, may extend the exclusion to the wider Finotive One ecosystem, including Finotive Pay, Finotive Markets, Finotive Futures, and related services. Such decisions are made case-by-case.
+18.4 Trader cancellation
+The Trader may request cancellation of an account by contacting [email protected] . Cancellation does not create a refund entitlement, does not restore forfeited simulated profits, and does not bypass pending compliance, risk, payment, fraud, or breach investigations.
+19. Complaints, Appeals, and Support
+19.1 Support
+General questions, account issues, technical issues, payout queries, and service issues should first be raised with [email protected] or through the support channels made available by Finotive.
+19.2 Complaints
+If a matter is not resolved through Support, the Trader may request escalation to [email protected] . A complaint should include the Trader's registered email address, account number, relevant dates, a clear description of the issue, supporting evidence, and the remedy requested. Finotive will review complaints in good faith and may request further information. Submitting a complaint does not suspend the application of these Terms, reverse any breach, extend any deadline, or guarantee a different outcome.
+19.3 Trading-rule appeals
+Appeals against trading-rule enforcement must be submitted within forty-eight (48) hours of the enforcement action unless Finotive expressly allows a longer period. Appeals are limited to clear and demonstrable data, calculation, pricing, or platform-error issues. Disagreement with the rule itself, the commercial model, or the existence of a rule is not a valid appeal ground. Risk Review, Compliance Review, fraud, payment, KYC, or account-control outcomes may be reviewed through the complaint or review process where Finotive considers it appropriate, but Finotive is not required to disclose sensitive monitoring, fraud, sanctions, or risk-detection information.
+20. Disclaimers, Limitation of Liability, and Indemnity
+20.1 General disclaimer
+The Website, Dashboard, Services, Trading Platform access, simulated accounts, tools, metrics, reports, support materials, and help centre content are provided on an "as is" and "as available" basis. Finotive does not guarantee uninterrupted access, compatibility, error-free operation, profitable outcomes, account progression, Reward Payments, scaling, or trading success.
+20.2 No advice and no guarantees
+Finotive does not provide investment, financial, tax, legal, trading, or professional advice. Any information shown on the Website, Dashboard, FAQ, chatbot, platform, or by support is general information about the Services and rules. The Trader is responsible for all trading decisions and for understanding the rules of the selected Account. Past performance, testimonials, certificates, statistics, examples, marketing content, public results, payout-style announcements, or trader stories are illustrative only and do not guarantee future performance.
+20.3 Limitation of liability
+To the maximum extent permitted by law, Finotive, its group entities, affiliates, officers, directors, employees, agents, service providers, licensors, and successors shall not be liable for indirect, incidental, consequential, special, punitive, exemplary, or loss-of-profit damages; loss of opportunity; business interruption; data loss; reputational damage; trading losses; account closure; Reward Payment rejection; scaling loss; or reliance on marketing or support content. Except where liability cannot be excluded by law, Finotive's total aggregate liability to any Trader across all claims shall be limited to the lesser of: (a) the total fees actually paid by the Trader to Finotive Funding in the twelve (12) months preceding the event giving rise to the claim; or (b) EUR 1,000. Simulated profits, notional balances, scaling benefits, expected Reward Payments, Pro salary expectations, and expected future benefits are excluded from recoverable loss.
+20.4 Indemnity
+The Trader indemnifies and holds harmless Finotive, its group entities, affiliates, officers, directors, employees, agents, service providers, licensors, and successors from claims, losses, costs, liabilities, fines, penalties, chargebacks, legal fees, investigations, and expenses arising from the Trader's breach of these Terms, unlawful activity, fraud, payment misuse, sanctions breach, intellectual property misuse, account sharing, third-party claims, or misuse of the Services.
+21. Service Changes, Force Majeure, and Third Parties
+21.1 Service modification
+Finotive may amend, suspend, limit, withdraw, replace, or modify any aspect of the Website, Dashboard, Services, account types, Trading Platform access, rules, pricing, fees, Reward Splits, Reward Payment terms, account metrics, monitoring, or features at any time. Changes apply prospectively unless compliance, legal, risk, fraud, system integrity, or security reasons require immediate application.
+21.2 Force majeure
+Finotive is not liable for failure or delay caused by events beyond its reasonable control, including market interruption, platform failure, internet outage, cyberattack, government action, sanctions, war, terrorism, pandemic, natural disaster, payment-provider failure, regulatory action, liquidity disruption, trading halt, banking disruption, or utility failure.
+21.3 Third-party providers and links
+The Services may involve third-party providers, including payment providers, identity verification providers, KYC providers, trading platforms, hosting providers, communications providers, and Finotive group entities. Finotive is not liable for third-party acts, omissions, failures, delays, breaches, terms, security incidents, or service limitations except to the extent liability cannot lawfully be excluded. Links to third-party websites are provided for convenience only.
+22. Governing Law, DIFC Courts, and Miscellaneous
+22.1 Governing law
+These Terms, and any non-contractual obligations arising out of or in connection with them, are governed by the laws of the Dubai International Financial Centre.
+22.2 DIFC Courts
+The courts of the Dubai International Financial Centre shall have exclusive jurisdiction to hear and determine any dispute, claim, controversy, or proceedings arising out of or in connection with these Terms, the Website, the Dashboard, the Services, any Account, any Reward Payment, any account closure, or any related matter. The Trader irrevocably submits to the jurisdiction of the DIFC Courts.
+22.3 Class actions
+To the maximum extent permitted by law, disputes must be brought individually and not as a class, collective, representative, or group action.
+22.4 No waiver
+No failure, delay, or omission by Finotive to exercise any right or remedy operates as a waiver. Any waiver must be in writing and applies only to the specific matter for which it is given.
+22.5 Severability
+If any provision is held invalid, illegal, or unenforceable, it shall be severed to the minimum extent necessary and the remaining provisions remain in full force. Finotive may replace the affected provision with a valid provision that most closely reflects the original commercial intent.
+22.6 Entire agreement
+These Terms, together with the Privacy Policy, Refund Policy, Finotive Pay terms, Funded Trader Agreement where applicable, Affiliate Agreement where applicable, and any policy expressly incorporated by reference, constitute the entire agreement between Finotive Funding and the Trader. They supersede all prior statements, discussions, representations, marketing claims, FAQs, support messages, and earlier terms relating to the subject matter.
+22.7 Notices
+Finotive may deliver notices through the Dashboard, the registered email address, the Website, Finotive Pay, or any other official channel. Notices to Finotive should be sent to [email protected] unless these Terms specify another email address.
+Trade Backed. Trade Confident. Trade Finotive.
+Whether you're refining your edge or chasing bigger funding, Finotive gives you the capital and tools to grow.
+Start Trading Now
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+x-show="contactModal"
+x-transition
+x-cloak
+x-trap.noscroll="contactModal"
+@keydown.escape.window="contactModal = false"
+x-on:open-contact-modal.window="contactModal = true"
+x-on:close-contact-modal.window="contactModal = false"
+style="will-change: transform, opacity; transform: translateZ(0); backface-visibility: hidden; isolation: isolate"
+>
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+>
+Kami Akan Menghubungi Anda
+Terima kasih.
+Permintaan panggilan semula anda telah berjaya dihantar.
+Ahli pasukan kami akan menghubungi anda tidak lama lagi.
+Minta panggilan semula
+Alamat
+Ibu Pejabat
+Finotive Funding Technologies Limited
+Innovation One Building, Level 2
+DIFC, Dubai, Emiriah Arab Bersatu
+Hubungi kami di
+[email protected]
+Saya bersetuju dengan Dasar Privasi
+Maklumat anda dirahsiakan dan hanya akan digunakan untuk menghubungi anda.
+Minta Panggilan Semula
+Menghantar…
+Dagang Bijak.
+Dagang Bersama Finotive .
+Alamat
+Finotive Funding Technologies Limited Innovation One Building, Level 2 DIFC, Dubai, Emiriah Arab Bersatu
+Terokai
+Akaun
+Pembayaran
+Ulasan
+Soalan Lazim
+Kerjaya
+Undang-undang
+Terma dan Syarat
+Dasar Privasi
+Dasar Kuki
+Minta panggilan semula
+[email protected]
+Finotive Funding is a trading name of Finotive Funding Technologies Limited (Company Number: 11088), having its registered office at Innovation One Building, Level 2, DIFC, Dubai, UAE, and VAT Registration Number 105195257800003. Finotive Funding Technologies Limited forms part of the Finotive One group of companies.
+Finotive Funding is a proprietary trading firm and does not provide investment services, investment advice, brokerage accounts, or accept capital deposits. Finotive Funding does not provide any of the investment services listed under the Capital Market Undertakings Act No. 256/2004 Coll. Trading platforms are powered by Finotive Markets LLC . By signing up to Finotive Funding, you agree to the terms and conditions of Finotive Funding , as well as the terms and conditions of the brokerage, Finotive Markets LLC .
+All information made available on this site is intended solely for educational and evaluative purposes in relation to trading on financial markets and does not constitute, and should not be construed as, investment advice, investment recommendations, business recommendations, analysis of investment opportunities, or any similar general recommendation in relation to the trading of financial instruments. Trading in financial markets is a high-risk activity, and you should never risk more than you can afford to lose.
+Payments relating to services provided by Finotive One entities may be received, administered, and processed by Finotive Pay (CY) Limited (Company Number: HE475209), having its registered office at 228 Archbishop Makarios III Ave, Agios Pavlos Court, Block A, Office 113, 3030 Limassol, Cyprus, in its capacity as payment agent acting for and on behalf of Finotive One group companies, including, without limitation, Finotive Funding Technologies Limited.
+The services offered on this site are not intended for residents of the Iran, or North Korea (officially, the Democratic People's Republic of Korea), or for use by any person in any country or jurisdiction where such distribution or use would be contrary to applicable local law or regulation.
+© Finotive Funding 2026 | All rights reserved.
+Pembayaran Baru Diproses  💸
+baru menerima
+$
+daripada akaun .
+Semak Semua Pembayaran Disahkan
+Disahkan oleh
+Kami menggunakan kuki
+Kuki membantu kami memberikan pengalaman terbaik di laman web kami. Dengan menggunakan laman web kami, anda bersetuju dengan penggunaan kuki.
+Ketahui cara kami menggunakan kuki.
+Terima semua
+Tolak

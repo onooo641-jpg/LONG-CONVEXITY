@@ -1,0 +1,10 @@
+Can I hold trades over the weekend? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Starting to Trade Can I hold trades over the weekend?
+Can I hold trades over the weekend?
+Explains weekend holding by account type.
+Copy for LLM
+Instant Funding accounts cannot hold non-crypto positions over the weekend by default unless the Weekend Holding Add-On is active. Non-crypto positions must be closed before the Friday market close at 17:00:00 New York Time.
+If the Weekend Holding Add-On is active, weekend holding is allowed subject to all other rules. For other account types, traders should still consider market closure, gaps, slippage, liquidity, and rule consequences.
+Related Terms: Section 7.7

@@ -1,8 +1,9 @@
-Connecting Finamark to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connecting Finamark to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -32,7 +33,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Finamark Connecting Finamark to Rithmic Connecting Finamark to Rithmic
 Learn how to connect Finamark to Rithmic and ensure smooth trading.
-October 22, 2026
+Updated this week
 Copy for LLM
 Complete the following steps to complete your connection to Rithmic so that your platform will have access to Rithmic data and trading:
 The first field specific to RIthmic is System Name. Click here for a dropdown box to select which Rithmic system: DayTraders.com .
@@ -42,11 +43,11 @@ Click the Password field and type in the password you were given via email for y
 Your connection is now configured with Rithmic.
 To connect Finamark to Rithmic, follow the detailed instructions in the Finamark/Rithmic Connection Guide .
 Before starting with RTrader Pro , ensure that you sign both mandatory agreements and select NON-PROFESSIONAL during setup. For the system, choose DayTraders.com —avoid selecting Rithmic Paper Trading .
-DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Disclaimer: Finamark is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from Finamark. For setup, feature or billing questions, please contact Finamark's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Connect BookMap to Rithmic
 Connect BookMap to Rithmic
 Connect WealthCharts to Rithmic
 Can't Login, Rithmic
 Connecting Quantower to Rithmic
-Supported Platforms

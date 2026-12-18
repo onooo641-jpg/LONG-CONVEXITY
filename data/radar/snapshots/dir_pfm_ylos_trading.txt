@@ -1,4 +1,4 @@
-Ylos Trading Prop Firm | Prop Firm Match
+Ylos Trading Prop Firm | 90% OFF | Prop Firm Match
 LIVE
 LIVE Futures Trading
 New York Session
@@ -11,7 +11,7 @@ Prop Firm Marketplace Find vetted providers. Reach prop firms
 Join prop trading's global event series
 Forex Futures Crypto Perps
 En En Es
-Log in Sign Up Sign Up
+Log in Sign Up
 En En Es
 Log in
 All Firms
@@ -54,26 +54,26 @@ Leave a Review
 Buy
 Yl
 Ylos Trading
-118
+119
 CEO
 Jefferson Alexandre da Silva
 Country
 United States
 Trustpilot
-4.8
+4.7
 Date Created
 Sep 2024
 Years in Operation
 2
 Yl
 Ylos Trading
-118
+119
 United States
 Set as Favorite
 CEO
 Jefferson Alexandre da Silva
 Trustpilot
-4.8
+4.7
 Date Created
 Sep 2024
 Years in Operation
@@ -94,27 +94,28 @@ total reviews
 Yl
 Ylos Trading
 4.9 9
-Y****
-70% OFF
+M****
+90% OFF
 Yl
 Ylos Trading
 Less than 10 reviews
-70% off on Freedom 2.0 accounts (unlimited use)
-CODE Y**** Copied to clipboard
+90% off on Standard & Static Prime accounts
+CODE M**** Copied to clipboard
 Yl
 Ylos Trading
 Less than 10 reviews
-70% OFF
-70% off on Freedom 2.0 accounts (unlimited use)
-CODE Y**** Copied to clipboard
-Overview Challenges 18 Reviews 9 Offers 3 Payouts New Discussions 0
+90% OFF
+90% off on Standard & Static Prime accounts
+CODE M**** Copied to clipboard
+Overview Challenges 19 Reviews 9 Offers 1 Payouts New Discussions 0
 Ylos Trading - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 Ylos Trading Firm AI Summary
-Ylos Trading is a proprietary trading firm based in the United States, established in September 2024. The firm offers futures trading through two program types: Instant and 1 Step. Traders can use the BlackArrow Pro platform. On the review side, Ylos Trading holds a score of 4.9 out of 5 based on 9 reviews. Overall, Ylos Trading is a recently established, US-based futures prop firm with Instant and 1 Step programs and a single supported platform.
+Ylos Trading is a prop firm based in the United States, established in September 2024. It offers futures trading through two program types: Instant and 1 Step. Supported platforms are BlackArrow Pro and WealthCharts. The firm holds a review score of 4.9 out of 5 based on 9 reviews. Overall, Ylos Trading is a recently established, futures-focused firm with Instant and 1 Step programs and a small number of published reviews.
 Firm Overview
 Platform :
 BlackArrow Pro
+WealthCharts
 Payment Methods :
 Credit/Debit Card
 Pix
@@ -133,7 +134,7 @@ Crypto
 Bonds
 Agricultural Products
 Leverage
-All accounts except Freedom 2.0:
+Standard, No Activation Fee and Instant Funding accounts:
 25K - 4 mini or 40 micros
 50K - 10 minis or 100 micros
 100K - 14 minis or 140 micros
@@ -144,13 +145,12 @@ For Freedom 2.0 accounts:
 50K - 5 minis or 50 micros
 For Static Prime accounts:
 25K - 2 minis or 20 micros
+50K - 4 minis or 40 micros
 Learn More About Ylos Trading Leverage
 Commissions
 https://help.ylostrading.com/portal/en/kb/articles/what-are-the-brokerage-fees-charged-by-a-funded-firm-for-trading-mini-and-micro-contracts
 Consistency Rules
-40% for Standard and No Activation and Instant Funding (funded phase only)
-40% for Freedom 2.0 evaluations
-40% for Static Prime (funded stage)
+40% for Standard and No Activation (funded phase only.); 40% for Freedom 2.0 evaluations, 30% for Instant Funding
 Firm Rules
 We do not allow any strategy that exploits the demo environment, guarantees profits with little risk, or that cannot be consistently replicated in real markets.
 The most common prohibited practices are:
@@ -174,26 +174,16 @@ News Trading
 Allowed during the Challenge phase. In the Funded account, it is strictly forbidden to be positioned at the time of news releases.
 You must close your positions before the event, but you have complete freedom to resume trading immediately after the announcement, respecting your risk management.
 Challenges
-Ylos Trading - Static Prime - 1-step - 25K $396.00
-$495.00
-Ylos Trading - Instant Funding - 300K $999.00
-$1,665.00
-Ylos Trading - Instant Funding - 150K $599.00
-$998.33
-Ylos Trading - Instant Funding - 100K $499.00
-$831.66
-Ylos Trading - Instant Funding - 50K $349.00
-$581.66
-Ylos Trading - Instant Funding - 25K $199.00
-$331.66
-Ylos Trading - Freedom - 1-step - 50K $129.00
-$430.00
-Ylos Trading - Freedom 2.0 - 1-step - 25K $89.00
-$296.66
-Ylos Trading - No Activation - 1-step - 300K $448.50
-$747.50
-Ylos Trading - No Activation - 1-step - 150K $298.50
-$497.50
+Ylos Trading - Static Prime - 1-step - 50K $1,490.00
+Ylos Trading - Static Prime - 1-step - 25K $990.00
+Ylos Trading - Instant Funding - 300K $1,665.00
+Ylos Trading - Instant Funding - 150K $998.33
+Ylos Trading - Instant Funding - 100K $665.00
+Ylos Trading - Instant Funding - 50K $498.33
+Ylos Trading - Instant Funding - 25K $331.66
+Ylos Trading - Freedom - 1-step - 50K $430.00
+Ylos Trading - Freedom 2.0 - 1-step - 25K $296.66
+Ylos Trading - No Activation - 1-step - 300K $747.50
 Payout Policy
 You can withdraw up to 50% of the mattress or buffer from your Funded account, and the other 50% must remain in the account.
 Minimum balance for withdrawal:
@@ -202,8 +192,8 @@ US$ 50k account: US$ 52,600;
 US$ 100k account: US$ 103,100;
 US$ 150k account: US$ 155,100;
 US$ 300k account: US$ 307,600.
-The minimum withdrawal for any account size is $500 for all accounts except Freedom 2.0. For Freedom 2.0 accounts the minimum withdrawal is $250.
-For all accounts except Freedom 2.0:
+The minimum withdrawal for any account size is $500 for all accounts except Freedom 2.0 and Static Prime. For Freedom 2.0 accounts the minimum withdrawal is $250.
+For all accounts except Freedom 2.0 and Static Prime:
 25K account: Maximum of $1,500
 50K account: Maximum of $2,000
 100K account: Maximum of $2,500
@@ -213,20 +203,20 @@ For Freedom 2.0 accounts:
 25K account: Maximum of $1,000
 50K account: Maximum of $1,500
 These limits are till the 4th withdrawal, after which the trader would be moved to Live.
+For Static Prime Accounts:
+Payout can be requested upon reaching the $1,500 target in the funded phase, only the balance exceeding this amount applies.
+Only one withdrawal per day, provided that a profit of at least $100 has been made on the account between the previous payout requested and the next one.
+The minimum amount is $200.
+Maximum payout request per cycle is $1000.
 Winnings days:
 Standard and No activation fee challenges
 7 days with min profit $50
 Instant Funding accounts
 5 days with min profit $200
 Freedom 2.0 accounts
-Daily
+Daily withdrawals
 Only the balance above the buffer can be withdrawn from the Freedom 2.0 account.
-Minimum profit between withdrawal requests: $100 for the 25k account or $150 for the 50k account.
-Static Prime Accounts
-Payout can be requested upon reaching the $1,500 target in the funded phase, only the balance exceeding this amount applies.
-Only one withdrawal per day, provided that a profit of at least $100 has been made on the account between the previous payout requested and the next one.
-The minimum amount is $200.
-Maximum payout request per cycle is $1000.
+Minimum profit between withdrawal requests: $100 for the 25k account or $150 for the 50k account."
 Restricted Countries
 Afghanistan
 Albania
@@ -247,17 +237,17 @@ Turkey
 Yugoslavia
 Frequently Asked Questions (FAQ)
 What is Ylos Trading?
-Ylos Trading is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. Ylos Trading currently lists 18 evaluations on PropFirmMatch.
+Ylos Trading is a futures prop firm. Traders pass an evaluation trading exchange-listed futures contracts, then trade a funded account and keep a share of the profits. Ylos Trading currently lists 19 evaluations on PropFirmMatch.
 When was Ylos Trading founded and where is it based?
 Ylos Trading was founded in 2024 and is based in United States.
 What can I trade with Ylos Trading?
-Ylos Trading lets traders trade Agricultural Products, Bonds, Crypto, Energy, Futures, Forex, Indices, Metals futures on BlackArrow Pro. Futures accounts limit position size by the number of contracts rather than by leverage, so check the contract limit for your account size.
+Ylos Trading lets traders trade Agricultural Products, Bonds, Crypto, Energy, Futures, Forex, Indices, Metals futures on BlackArrow Pro, WealthCharts. Futures accounts limit position size by the number of contracts rather than by leverage, so check the contract limit for your account size.
 What is the official Ylos Trading website?
 The official Ylos Trading website is https://www.ylostrading.com/ . Buy challenges only from the official site, and check the address before you enter payment details, to avoid look-alike sites.
 How do I get started with Ylos Trading?
 Pick one of the Ylos Trading evaluations by account size, pass it without breaching the drawdown, then move to a funded account and request payouts under the firm's rules. Some futures firms bill evaluations monthly or charge an activation fee once you pass, so check the full Ylos Trading cost on the Challenges tab.
 Is Ylos Trading legit?
-Ylos Trading is a real prop firm listed on PropFirmMatch, operating since 2024 and based in United States. Traders rate it 4.9 from 9 reviews. It has paid traders $9,484,567 in payouts tracked by PropFirmMatch. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
+Ylos Trading is a real prop firm listed on PropFirmMatch, operating since 2024 and based in United States. Traders rate it 4.9 from 9 reviews. It has paid traders $9,490,913 in payouts tracked by PropFirmMatch. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
 Help Center
 Additional Information
 Discover everything you need to know about Ylos Trading. This page covers all the essentials in one place, including broker details, available trading platforms, payout structures, payment methods, supported instruments, leverage, commissions, and key firm rules.

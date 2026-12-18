@@ -1,0 +1,10 @@
+What is the Notional Volume Calculator? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility What is the Notional Volume Calculator?
+What is the Notional Volume Calculator?
+Explains dashboard tool for exposure.
+Copy for LLM
+The Notional Volume Calculator provides real-time guidance on maximum position size, taking into account account size, account balance, open positions, and other relevant risk parameters.
+You are responsible for checking exposure before opening trades. Margin availability does not mean the trade is allowed under the Notional Volume Limit.
+Related Terms: Sections 6.4 and 7.6

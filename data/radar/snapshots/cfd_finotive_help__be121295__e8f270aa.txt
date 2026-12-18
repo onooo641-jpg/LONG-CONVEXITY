@@ -1,0 +1,10 @@
+How do I know if my feedback has been approved? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad How do I know if my feedback has been approved?
+How do I know if my feedback has been approved?
+Explains feedback status tracking.
+Copy for LLM
+Your submission has a status you can see in the LaunchPad area. The statuses are Not Submitted, Submitted, Under Review, Approved, Rejected, and Reward Issued.
+Review is carried out by the Finotive product team. Once your submission is approved, the reward coupon is issued and the status updates to Reward Issued.
+Related Terms: LaunchPad product terms

@@ -1,0 +1,128 @@
+Trade Copier – Onyx | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Trading Platforms
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ATAS
+Bookmap
+Finamark
+Onyx
+Connect to Onyx: Step-by-Step Setup
+How to Log In to Onyx v3
+Accessing Onyx from Your Phone
+Onyx Support for macOS
+Connection Quality Monitor in Onyx
+Optimizing Onyx Performance on Slow Connections (Latency & Upload Speed)
+Troubleshooting Issues with Onyx
+Onyx Platform FAQ (Rithmic-Powered)
+Order Entry in Onyx
+How to Place a Market Order in Onyx
+Onyx – Bracket Orders and Bracket Templates
+Risk and Profit Bracket Setup Guide – Onyx
+Opening Multiple Charts in Onyx
+Saving Your Chart Layout in Onyx
+Onyx DOM (Depth of Market)
+Explore the Features of Onyx
+Journaling System – Quick Start Guide
+Market Data and Performance – Onyx
+Performance Stats – Onyx
+Trade Copier – Onyx
+Trading Lockout Feature for Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms Onyx Trade Copier – Onyx Trade Copier – Onyx
+October 22, 2026
+Copy for LLM
+The Trade Copier in Onyx allows you to place trades once and replicate them automatically across multiple accounts using a Lead and Follower model.
+This feature helps maintain consistency across accounts and removes the need for manual trade replication.
+​
+What is Trade Copier?
+Trade Copier allows a single Lead Account to send orders to one or more Children Accounts automatically.
+When you trade from the Lead Account, those orders are copied to all assigned Children Accounts in real time.
+This is ideal for:
+Managing multiple funded accounts
+Keeping accounts synchronized
+Reducing operational errors
+Speeding up execution
+How to Set Up Trade Copier
+To enable copying:
+Click on the Copy Trader section on the menu on the left.
+Select your Lead Account .
+Choose one or more Children Accounts .
+Save your configuration.
+Confirm status in:
+The Header bar
+The Account Selector
+Once active, all orders placed on the Lead are automatically transmitted to Followers.
+Important Requirements
+Follower accounts must meet the following conditions:
+Equal or greater margin than the Lead
+Equal or greater position size limits
+If a follower does not meet these requirements, execution may be rejected.
+Trading Behavior During Copy Mode
+When Trade Copier is active:
+You cannot manually trade from Follower accounts.
+All trading must be done from the Lead account only.
+This applies to:
+Order Entry
+DOM
+Charts
+Follower accounts are execution targets only.
+Execution Differences
+Only orders are copied, not fills.
+Due to latency, liquidity, and execution timing:
+Fills may occur at slightly different prices
+PnL may vary between accounts
+Slippage can differ
+This is normal behavior.
+Best Practices
+Verify the correct Lead is selected
+Confirm follower status before trading
+Maintain identical risk profiles
+Avoid switching leads mid-session
+Test with small size before scaling
+Summary
+Trade Copier streamlines multi-account trading by:
+Eliminating manual duplication
+Increasing execution consistency
+Reducing errors
+Saving time
+When used correctly, it becomes an essential scaling tool.
+Important: The Trade Copier is provided as a convenience and does not guarantee identical execution or results across accounts. DayTraders is not responsible for differences caused by latency, slippage, rejected or missed orders, or other execution-related factors. Traders remain responsible for monitoring their accounts and managing their own risk.
+​
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Performance Stats – Onyx
+rTrader Pro Copier
+NinjaTrader Trade Copier – Complete Setup Guide
+No High-Frequency Trading
+Automation, AI and Trade Copiers
+On this page
+What is Trade Copier?
+How to Set Up Trade Copier
+Important Requirements
+Trading Behavior During Copy Mode
+Execution Differences
+Best Practices
+Summary

@@ -1,0 +1,11 @@
+What is a Simulated Funded Account? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding What is a Simulated Funded Account?
+What is a Simulated Funded Account?
+Explains funded status without implying live capital.
+Copy for LLM
+A Simulated Funded Account is still a simulated account. It may be allocated after completing a Challenge or through an Instant Funding product.
+A Simulated Funded Account may allow eligible simulated profits to be subject to Reward Split and Reward Payment rules. It does not give the trader live capital, client money, deposits, custody, or market execution from Finotive Funding.
+The word funded is product language. Under the Terms, the account remains simulated and notional.
+Related Terms: Sections 1.3, 2, 4, 8, 9, 10, and 12

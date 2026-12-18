@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-17)
+# Prop-firm automation / country sentences (2026-12-18)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1356,6 +1356,13 @@
 - COUNTRY: This also applies to restricted countries.
 - COUNTRY: This also applies to restricted countries.
 
+## BrightFunded — https://help.brightfunded.com/en/articles/12000749-the-most-frequently-asked-general-questions
+- AUTO: However, tick scalping is not allowed.
+- AUTO: Can I use Copy Trading?
+- AUTO: Yes, copy trading is allowed only between accounts owned by the same person.
+- COUNTRY: Is my country restricted to buy a challenge?
+- COUNTRY: You are eligible to buy a challenge unless you reside in one of the following restricted countries: Cuba, Iran, North Korea, Pakistan, Syria, or Vietnam.
+
 ## BrightFunded — https://help.brightfunded.com/en/articles/18450308-what-is-1-step-daily
 - AUTO: After the check, your Trader Contract is sent automatically and your Funded Account is activated as soon as you sign it.
 
@@ -1622,6 +1629,67 @@
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
 
+## Crypto Fund Trader — https://cryptofundtrader.com/faq
+- AUTO: high-frequency trading, tick scalping, latency arbitrage, or any strategy that does not reflect real market
+- AUTO: may be manually closed.
+- AUTO: Disconnecting or modifying the API
+- AUTO: Disconnecting, modifying, altering, or interfering with the assigned API connection is strictly prohibited.
+- AUTO: Any attempt to disconnect or modify the API connection may result in immediate account suspension.
+- AUTO: High-Frequency Trading
+- AUTO: High-frequency trading is not allowed.
+- AUTO: This includes using programs, algorithms, bots, or automated systems
+- AUTO: Tick scalping is not allowed.
+- AUTO: Tick scalping is prohibited whether performed manually or through an Expert Advisor, bot, script, or
+- AUTO: This includes the use of bots, Expert Advisors, or automated systems
+- AUTO: Prohibited strategies include, but are not limited to, news scalping EAs, arbitrage EAs, multi-account
+- AUTO: reverse trading EAs, or any similar system designed to exploit the platform or data feed.
+- AUTO: How to create an account and connect the API key
+- AUTO: API Key must be generated and connected to the Crypto Fund Trader dashboard.
+- AUTO: The API Key must remain active and unchanged throughout the entire evaluation period.
+- AUTO: Important information about API keys
+- AUTO: Once an API Key and sub-account are connected to the evaluation, they must not be edited, deleted, or
+- AUTO: Doing so will result in the automatic invalidation of the evaluation account.
+- AUTO: If any trades remain open, they may be manually closed.
+- AUTO: activity will be manually reviewed by our team.
+- AUTO: may be manually closed.
+- AUTO: Is copy trading allowed in Break accounts?
+- AUTO: Copy trading between different traders, third parties, groups, or unrelated accounts is prohibited.
+- AUTO: Copy trading or coordinated activity is not allowed in the Final Stage.
+- AUTO: Is copy trading allowed in Ascend accounts?
+- AUTO: Copy trading between Ascend accounts is prohibited.
+- AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
+- AUTO: may be manually closed.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
+- AUTO: Automatically collected information.
+- AUTO: will automatically retain and store such information.
+- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/refund-policy/
+- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
+
+## Crypto Fund Trader — https://cryptofundtrader.com/terms-and-conditions/
+- AUTO: API Key and Subaccount Setup on Bybit Evaluations
+- AUTO: 3.3.1 Clients taking evaluations via Bybit must provide a dedicated API Key and Subaccount at the time of
+- AUTO: This API Key and Subaccount must remain unchanged throughout the entire evaluation process.
+- AUTO: 3.3.2 If the user deletes, modifies, or replaces their API Key or Subaccount at any time, the evaluation account
+- AUTO: will be automatically invalidated and closed.
+- AUTO: 3.3.3 If the API Key expires, the evaluation account will be marked as pending activation until a new valid API
+- AUTO: 3.3.5 The same API Key or Subaccount may not be reused across multiple evaluations.
+- AUTO: linked to a unique and exclusive Subaccount and API Key.
+- AUTO: these activities are carried out automatically without any kind of consent, consultation, or approval on your
+- AUTO: or symbol bans, prohibitions or limitations on VPS/VPN or remote access and anti-copy-trading controls.
+- AUTO: other things, copying ideas from other traders and analysts and copying trade signals from any type of trading
+- AUTO: IN ASCEND ACCOUNTS, copy trading is strictly prohibited, whether between a
+- AUTO: manually, via signals, or through automation.
+- AUTO: IN BREAK ACCOUNTS, copy trading is permitted only during the Evaluation phase and
+- AUTO: Copy trading, coordinated trading, mirrored trading, or substantially similar trading activity
+- AUTO: Copy trading or coordinated trading activity is not permitted on Break Final Stage accounts,
+- AUTO: If prohibited copy trading or coordinated activity is detected, the Provider reserves the right
+- AUTO: Once you complete the Break Evaluation without breaching any applicable rules, your account and trading activity will be manually reviewed by our team.
+- AUTO: normally automatically renewed each year.
+- COUNTRY: country or in any manner prohibited by applicable laws, restrictions, or regulations.
+
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -1703,13 +1771,36 @@
 - AUTO: ⚠️ Note: Auto liquidation times do not adjust automatically for daylight saving or standard time.
 - AUTO: You must update it manually as needed.
 
+## DayTraders — https://daytraders.com/help/articles/17703965-arctrader-platform-overview
+- AUTO: Copier : copy trades from a leader account to follower accounts.
+
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17703978-onyx-platform-faq-rithmic-powered
+- AUTO: Access will restore automatically once maintenance is complete.
+- AUTO: When your connection is unstable, your browser struggles to send command signals to the Rithmic servers.
+- AUTO: Manual Trade Management: If a refresh doesn't resolve the visual lag, we recommend closing the trade manually via the positions tab to avoid unintended losses due to price discrepancies.
+
+## DayTraders — https://daytraders.com/help/articles/17703981-trade-copier-onyx
+- AUTO: The Trade Copier in Onyx allows you to place trades once and replicate them automatically across multiple accounts using a Lead and Follower model.
+- AUTO: This feature helps maintain consistency across accounts and removes the need for manual trade replication.
+- AUTO: Trade Copier allows a single Lead Account to send orders to one or more Children Accounts automatically.
+- AUTO: Click on the Copy Trader section on the menu on the left.
+- AUTO: Once active, all orders placed on the Lead are automatically transmitted to Followers.
+- AUTO: You cannot manually trade from Follower accounts.
+- AUTO: Eliminating manual duplication
+- AUTO: No High-Frequency Trading
+- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17703991-rtrader-pro-copier
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 - AUTO: Learn how to use the rTrader Pro Copier provided by Rithmic to efficiently copy trades across multiple accounts while avoiding potential issues.
 - AUTO: If you need to cancel orders manually within rTrader Pro:
+
+## DayTraders — https://daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
 
 ## DayTraders — https://daytraders.com/help/articles/17704026-privacy-policy
 - AUTO: Automatic Data Collection
@@ -1723,6 +1814,12 @@
 
 ## DayTraders — https://daytraders.com/help/articles/17704030-rtrader-pro-mobile-app
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17704037-ninjatrader-trade-copier-complete-setup-guide
+- AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
+- AUTO: Change limit, stop, or quantity — followers update automatically
+- AUTO: Select a leader account — the leader is automatically excluded from the follower list.
+- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
@@ -1897,6 +1994,18 @@
 ## DayTraders — https://daytraders.com/why-traders-fail-prop-firm-evaluations
 - AUTO: Best Firms for Scalpers
 - AUTO: A trader starts the evaluation scalping ES.
+
+## DayTraders — https://help.daytraders.com/help/articles/17703921-connecting-sierra-chart-to-rithmic
+- AUTO: If the symbol you need is missing from the list, you can manually enter it by looking it up in the Rithmic R|Trader software.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704014-connecting-atas-to-rithmic
+- AUTO: Auto-Connect : Enable this if you want the connection to automatically occur when the platform starts.
+- AUTO: Connect/Disconnect : To manually connect or disconnect.
+- AUTO: Order Confirmation After Alerts :
 
 ## E8 Futures — https://help.e8markets.com/en/articles/11769446-daily-drawdown
 - AUTO: Coach Play: Never let your manual risk reach the 4% limit.
@@ -2466,6 +2575,11 @@
 - AUTO: Việc sử dụng EA của bên thứ ba có thể khiến bạn đối mặt với nguy cơ bị từ chối cấp Tài khoản FTMO nếu vi phạm quy định về hạn mức phân bổ vốn tối đa .
 - AUTO: Nếu EA của bạn gây ra tình trạng quá tải cho máy chủ nền tảng, chúng tôi có thể sẽ thông báo và yêu cầu bạn điều chỉnh logic hoặc thông số của EA trong chiến lược của bạn.
 
+## FXIFY — https://fxify.com/faqs/all-faqs
+- AUTO: If you have trades open, they will automatically closed.
+- AUTO: [Pass Now, Pay Later Plan] Can I use an EA or do copy trading?
+- AUTO: It is allowed to use an EA and do copy trading with the 1-Step ” Pass Now, Pay Later ” plan.
+
 ## FXIFY — https://fxify.com/faqs/dxtrade
 - AUTO: Where can I view all my previously set Alerts?
 - AUTO: To see all your alerts, navigate to [Tools] > [Alerts].
@@ -2479,6 +2593,424 @@
 
 ## FXIFY — https://fxify.com/faqs/educational-course
 - AUTO: Prohibited strategies are the same as FXIFY challenges, with the exception that on Instant Funded, no EA’s, bots or copytraders are allowed.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/ar/terms-and-conditions
+- AUTO: Suspension, Termination, Manual Review, and Permanent Exclusion
+- AUTO: During Manual Review, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: a review by Finotive's Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+- AUTO: A Compliance or Risk Verification Call may be required as part of KYC, Enhanced KYC, Manual Review, Risk Review, Prohibited Behaviour review, or account-control review.
+- AUTO: This Section 7 governs all trading activity, account conduct, risk management obligations, dashboard rule monitoring, manual review triggers, and enforcement consequences applicable to Finotive Funding accounts.
+- AUTO: The following conduct is restricted or prohibited and may result in warnings, findings in a Challenge Phase Progression Report, Manual Review, Risk Review, Compliance Review, Reward Payment reduction, Reward Payment rejection, Account Reset, Account Downgrade, account closure, forfeiture, permanent exclusion, or another outcome under these Terms:
+- AUTO: Using unauthorised third-party services, account managers, signal providers, trade managers, challenge-passing services, Expert Advisors, or copy-trading tools not genuinely owned and controlled by the Trader.
+- AUTO: High-frequency trading where the threshold in Section 7.14 is met.
+- AUTO: During the Challenge and Pro Challenge phases, Finotive will not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
+- AUTO: Finotive may send an automatic reminder, but the Trader remains solely responsible for closing positions in time.
+- AUTO: Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure.
+- AUTO: 7.10 Third-party tools, signal services, trade copiers, and Expert Advisors
+- AUTO: 7.14 High-Frequency Trading
+- AUTO: Prohibited High-Frequency Trading is identified where 20% or more of total positive realised profit in a Payout Cycle is generated from trades held for less than 120 seconds.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Trading a single instrument, or trading in one direction, is not automatically prohibited; however, a Reward Payment cycle must not be materially dependent on the profit of a single position.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Where account access patterns raise reasonable concerns, Finotive may request Enhanced KYC, restrict access, pause Reward Payments, or place the account under Manual Review.
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: 7.24 Enforcement, retrospective review, and manual review outcomes
+- AUTO: During Manual Review, Finotive may restrict account access, pause Reward Payment processing, request additional information, or require a Risk or Compliance Verification Call.
+- AUTO: During the Manual Review period, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: Where this Section applies, Finotive may place the Account under Manual Review and, acting in accordance with Section 2.1, may remove the affected trades and their simulated profit from the Account record, reduce or reject a Reward Payment, apply an Account Reset, close the Account, or apply the same measures to related Accounts.
+- AUTO: Where Finotive identifies it, Finotive may place the Account under Manual Review, and any of the outcomes in Section 7.24 may apply, including Reward Payment reduction, Reward Payment rejection, and account closure.
+- AUTO: The refund is automatic where eligibility is met and is returned to the original payment method.
+- AUTO: A Trader has no automatic or contractual entitlement to receive a Rapid Reset offer merely because an Account has failed, breached or closed.
+- AUTO: The rules and conditions that applied when the Account was originally purchased do not automatically become permanently fixed merely because the same Account identifier and login credentials are retained.
+- AUTO: Section 7.10 is modified in respect of a 2-Step Solo Account so that all Expert Advisors and automated execution tools are prohibited, whether or not genuinely developed, owned, and controlled by the Trader.
+- AUTO: If the Account is closed, suspended, or terminated due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary and any related Reward Payment.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/es/terms-and-conditions
+- AUTO: Suspension, Termination, Manual Review, and Permanent Exclusion
+- AUTO: During Manual Review, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: a review by Finotive's Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+- AUTO: A Compliance or Risk Verification Call may be required as part of KYC, Enhanced KYC, Manual Review, Risk Review, Prohibited Behaviour review, or account-control review.
+- AUTO: This Section 7 governs all trading activity, account conduct, risk management obligations, dashboard rule monitoring, manual review triggers, and enforcement consequences applicable to Finotive Funding accounts.
+- AUTO: The following conduct is restricted or prohibited and may result in warnings, findings in a Challenge Phase Progression Report, Manual Review, Risk Review, Compliance Review, Reward Payment reduction, Reward Payment rejection, Account Reset, Account Downgrade, account closure, forfeiture, permanent exclusion, or another outcome under these Terms:
+- AUTO: Using unauthorised third-party services, account managers, signal providers, trade managers, challenge-passing services, Expert Advisors, or copy-trading tools not genuinely owned and controlled by the Trader.
+- AUTO: High-frequency trading where the threshold in Section 7.14 is met.
+- AUTO: During the Challenge and Pro Challenge phases, Finotive will not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
+- AUTO: Finotive may send an automatic reminder, but the Trader remains solely responsible for closing positions in time.
+- AUTO: Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure.
+- AUTO: 7.10 Third-party tools, signal services, trade copiers, and Expert Advisors
+- AUTO: 7.14 High-Frequency Trading
+- AUTO: Prohibited High-Frequency Trading is identified where 20% or more of total positive realised profit in a Payout Cycle is generated from trades held for less than 120 seconds.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Trading a single instrument, or trading in one direction, is not automatically prohibited; however, a Reward Payment cycle must not be materially dependent on the profit of a single position.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Where account access patterns raise reasonable concerns, Finotive may request Enhanced KYC, restrict access, pause Reward Payments, or place the account under Manual Review.
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: 7.24 Enforcement, retrospective review, and manual review outcomes
+- AUTO: During Manual Review, Finotive may restrict account access, pause Reward Payment processing, request additional information, or require a Risk or Compliance Verification Call.
+- AUTO: During the Manual Review period, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: Where this Section applies, Finotive may place the Account under Manual Review and, acting in accordance with Section 2.1, may remove the affected trades and their simulated profit from the Account record, reduce or reject a Reward Payment, apply an Account Reset, close the Account, or apply the same measures to related Accounts.
+- AUTO: Where Finotive identifies it, Finotive may place the Account under Manual Review, and any of the outcomes in Section 7.24 may apply, including Reward Payment reduction, Reward Payment rejection, and account closure.
+- AUTO: The refund is automatic where eligibility is met and is returned to the original payment method.
+- AUTO: A Trader has no automatic or contractual entitlement to receive a Rapid Reset offer merely because an Account has failed, breached or closed.
+- AUTO: The rules and conditions that applied when the Account was originally purchased do not automatically become permanently fixed merely because the same Account identifier and login credentials are retained.
+- AUTO: Section 7.10 is modified in respect of a 2-Step Solo Account so that all Expert Advisors and automated execution tools are prohibited, whether or not genuinely developed, owned, and controlled by the Trader.
+- AUTO: If the Account is closed, suspended, or terminated due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary and any related Reward Payment.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/faq
+- AUTO: How to read the Dashboard, key metrics, Challenge Phase Progression Reports, warnings, red metrics, and manual review visibility.
+- AUTO: Scalping, HFT, one-sided position concentration, liquidity abuse, news straddling, EAs, trade copiers, coordination, and recovery over-sizing.
+- AUTO: Manual reviews, Risk reviews, Compliance reviews, appeals, complaints, account closures, and support routes.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/ms/rules
+- AUTO: Setiap peraturan ada dalam papan pemuka anda, dikemas kini dalam masa nyata dan disemak secara automatik, jadi semakan cabaran dan pembayaran adalah pantas.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/ms/terms-and-conditions
+- AUTO: Suspension, Termination, Manual Review, and Permanent Exclusion
+- AUTO: During Manual Review, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: a review by Finotive's Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+- AUTO: A Compliance or Risk Verification Call may be required as part of KYC, Enhanced KYC, Manual Review, Risk Review, Prohibited Behaviour review, or account-control review.
+- AUTO: This Section 7 governs all trading activity, account conduct, risk management obligations, dashboard rule monitoring, manual review triggers, and enforcement consequences applicable to Finotive Funding accounts.
+- AUTO: The following conduct is restricted or prohibited and may result in warnings, findings in a Challenge Phase Progression Report, Manual Review, Risk Review, Compliance Review, Reward Payment reduction, Reward Payment rejection, Account Reset, Account Downgrade, account closure, forfeiture, permanent exclusion, or another outcome under these Terms:
+- AUTO: Using unauthorised third-party services, account managers, signal providers, trade managers, challenge-passing services, Expert Advisors, or copy-trading tools not genuinely owned and controlled by the Trader.
+- AUTO: High-frequency trading where the threshold in Section 7.14 is met.
+- AUTO: During the Challenge and Pro Challenge phases, Finotive will not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
+- AUTO: Finotive may send an automatic reminder, but the Trader remains solely responsible for closing positions in time.
+- AUTO: Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure.
+- AUTO: 7.10 Third-party tools, signal services, trade copiers, and Expert Advisors
+- AUTO: 7.14 High-Frequency Trading
+- AUTO: Prohibited High-Frequency Trading is identified where 20% or more of total positive realised profit in a Payout Cycle is generated from trades held for less than 120 seconds.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Trading a single instrument, or trading in one direction, is not automatically prohibited; however, a Reward Payment cycle must not be materially dependent on the profit of a single position.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Where account access patterns raise reasonable concerns, Finotive may request Enhanced KYC, restrict access, pause Reward Payments, or place the account under Manual Review.
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: 7.24 Enforcement, retrospective review, and manual review outcomes
+- AUTO: During Manual Review, Finotive may restrict account access, pause Reward Payment processing, request additional information, or require a Risk or Compliance Verification Call.
+- AUTO: During the Manual Review period, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: Where this Section applies, Finotive may place the Account under Manual Review and, acting in accordance with Section 2.1, may remove the affected trades and their simulated profit from the Account record, reduce or reject a Reward Payment, apply an Account Reset, close the Account, or apply the same measures to related Accounts.
+- AUTO: Where Finotive identifies it, Finotive may place the Account under Manual Review, and any of the outcomes in Section 7.24 may apply, including Reward Payment reduction, Reward Payment rejection, and account closure.
+- AUTO: The refund is automatic where eligibility is met and is returned to the original payment method.
+- AUTO: A Trader has no automatic or contractual entitlement to receive a Rapid Reset offer merely because an Account has failed, breached or closed.
+- AUTO: The rules and conditions that applied when the Account was originally purchased do not automatically become permanently fixed merely because the same Account identifier and login credentials are retained.
+- AUTO: Section 7.10 is modified in respect of a 2-Step Solo Account so that all Expert Advisors and automated execution tools are prohibited, whether or not genuinely developed, owned, and controlled by the Trader.
+- AUTO: If the Account is closed, suspended, or terminated due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary and any related Reward Payment.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/rules
+- AUTO: Every rule is in your dashboard, updated in real time and checked automatically, so challenge and payout reviews are fast.
+- AUTO: High Frequency Trading
+- AUTO: High Frequency Trading
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/solo-fx
+- AUTO: Scalp, trade the rollover, or trade as often as you like.
+- AUTO: High Frequency Trading
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/terms-and-conditions
+- AUTO: Suspension, Termination, Manual Review, and Permanent Exclusion
+- AUTO: During Manual Review, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: a review by Finotive's Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+- AUTO: A Compliance or Risk Verification Call may be required as part of KYC, Enhanced KYC, Manual Review, Risk Review, Prohibited Behaviour review, or account-control review.
+- AUTO: This Section 7 governs all trading activity, account conduct, risk management obligations, dashboard rule monitoring, manual review triggers, and enforcement consequences applicable to Finotive Funding accounts.
+- AUTO: The following conduct is restricted or prohibited and may result in warnings, findings in a Challenge Phase Progression Report, Manual Review, Risk Review, Compliance Review, Reward Payment reduction, Reward Payment rejection, Account Reset, Account Downgrade, account closure, forfeiture, permanent exclusion, or another outcome under these Terms:
+- AUTO: Using unauthorised third-party services, account managers, signal providers, trade managers, challenge-passing services, Expert Advisors, or copy-trading tools not genuinely owned and controlled by the Trader.
+- AUTO: High-frequency trading where the threshold in Section 7.14 is met.
+- AUTO: During the Challenge and Pro Challenge phases, Finotive will not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
+- AUTO: Finotive may send an automatic reminder, but the Trader remains solely responsible for closing positions in time.
+- AUTO: Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure.
+- AUTO: 7.10 Third-party tools, signal services, trade copiers, and Expert Advisors
+- AUTO: 7.14 High-Frequency Trading
+- AUTO: Prohibited High-Frequency Trading is identified where 20% or more of total positive realised profit in a Payout Cycle is generated from trades held for less than 120 seconds.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Trading a single instrument, or trading in one direction, is not automatically prohibited; however, a Reward Payment cycle must not be materially dependent on the profit of a single position.
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+- AUTO: Where account access patterns raise reasonable concerns, Finotive may request Enhanced KYC, restrict access, pause Reward Payments, or place the account under Manual Review.
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: No real-time alert; findings may appear in Challenge Phase Progression Report
+- AUTO: 7.24 Enforcement, retrospective review, and manual review outcomes
+- AUTO: During Manual Review, Finotive may restrict account access, pause Reward Payment processing, request additional information, or require a Risk or Compliance Verification Call.
+- AUTO: During the Manual Review period, the Trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+- AUTO: Where this Section applies, Finotive may place the Account under Manual Review and, acting in accordance with Section 2.1, may remove the affected trades and their simulated profit from the Account record, reduce or reject a Reward Payment, apply an Account Reset, close the Account, or apply the same measures to related Accounts.
+- AUTO: Where Finotive identifies it, Finotive may place the Account under Manual Review, and any of the outcomes in Section 7.24 may apply, including Reward Payment reduction, Reward Payment rejection, and account closure.
+- AUTO: The refund is automatic where eligibility is met and is returned to the original payment method.
+- AUTO: A Trader has no automatic or contractual entitlement to receive a Rapid Reset offer merely because an Account has failed, breached or closed.
+- AUTO: The rules and conditions that applied when the Account was originally purchased do not automatically become permanently fixed merely because the same Account identifier and login credentials are retained.
+- AUTO: Section 7.10 is modified in respect of a 2-Step Solo Account so that all Expert Advisors and automated execution tools are prohibited, whether or not genuinely developed, owned, and controlled by the Trader.
+- AUTO: If the Account is closed, suspended, or terminated due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary and any related Reward Payment.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en
+- AUTO: How to read the Dashboard, key metrics, Challenge Phase Progression Reports, warnings, red metrics, and manual review visibility.
+- AUTO: Scalping, HFT, one-sided position concentration, liquidity abuse, news straddling, EAs, trade copiers, coordination, and recovery over-sizing.
+- AUTO: Manual reviews, Risk reviews, Compliance reviews, appeals, complaints, account closures, and support routes.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/
+- AUTO: How to read the Dashboard, key metrics, Challenge Phase Progression Reports, warnings, red metrics, and manual review visibility.
+- AUTO: Scalping, HFT, one-sided position concentration, liquidity abuse, news straddling, EAs, trade copiers, coordination, and recovery over-sizing.
+- AUTO: Manual reviews, Risk reviews, Compliance reviews, appeals, complaints, account closures, and support routes.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1002-what-is-account-scaling
+- AUTO: Scaling is not automatic.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1011-how-do-i-become-a-finotive-affiliate
+- AUTO: Approval is not automatic.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1016-what-affiliate-tiers-does-finotive-use
+- AUTO: For existing partners migrating to the new programme, the Existing Partner Agreement states they are automatically promoted to Diamond / Tier 1 status on execution of that agreement.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1020-what-marketing-rules-do-affiliates-need-to-follow
+- AUTO: Affiliates must not impersonate Finotive, misrepresent their relationship with Finotive, use spam, bots, deceptive promotional tactics, or make misleading promises of financial gain to referrals.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1030-what-is-a-manual-review
+- AUTO: What is a Manual Review?
+- AUTO: All collections Reviews, Appeals, Complaints & Support What is a Manual Review?
+- AUTO: What is a Manual Review?
+- AUTO: Defines manual review.
+- AUTO: Manual Review is a temporary review state where Finotive may restrict trading, pause Reward Payment processing, request information, or refer the account to Risk or Compliance.
+- AUTO: During Manual Review, the trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1031-what-happens-during-a-manual-review
+- AUTO: What happens during a Manual Review?
+- AUTO: All collections Reviews, Appeals, Complaints & Support What happens during a Manual Review?
+- AUTO: What happens during a Manual Review?
+- AUTO: Detailed manual review answer.
+- AUTO: During Manual Review, Finotive may restrict account access, place the account in close-only mode, pause Reward Payment processing, request additional information, or require a Risk or Compliance Verification Call.
+- AUTO: Being placed under review does not automatically mean a breach has been confirmed.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1032-why-has-my-account-been-placed-under-review
+- AUTO: An account may be reviewed because of trading behaviour, prohibited strategy concerns, account-control concerns, IP/device/location anomalies, payment issues, KYC issues, fraud indicators, sanctions concerns, Realised-Loss Recovery Over-Sizing flags, HFT, third-party tool concerns, or other risk or compliance issues.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1033-can-i-trade-while-under-review
+- AUTO: During Manual Review, you may close and manage existing open positions but you may not open new positions unless Finotive confirms otherwise.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1035-what-is-a-risk-review
+- AUTO: Risk Review is a review by Finotive’s Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+- AUTO: Realised-Loss Recovery Over-Sizing, HFT, news straddling, latency abuse, coordination, and other prohibited behaviour may be referred to Risk Review.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1059-why-can-t-i-see-a-rapid-reset-offer
+- AUTO: A Rapid Reset is not automatically available following every account breach or closure.
+- AUTO: Customer Support cannot guarantee, manually create, or extend an offer unless Finotive expressly approves it.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1076-what-do-i-get-for-submitting-feedback
+- AUTO: It is not issued automatically on submission.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1082-what-is-solo
+- AUTO: There is no consistency rule, no profit concentration rule, no mandatory stop loss, no low-liquidity restriction, and no HFT restriction.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1086-what-are-the-trading-conditions-on-solo
+- AUTO: Expert Advisors (EAs)
+- AUTO: High-frequency trading
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1087-which-rules-has-solo-removed
+- AUTO: On Solo there is no consistency requirement, no profit concentration rule, no mandatory stop loss, no restriction on trading during low-liquidity hours, and no restriction on high-frequency trading.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1088-can-i-use-an-expert-advisor-or-a-vpn-on-solo
+- AUTO: Can I use an Expert Advisor or a VPN on Solo?
+- AUTO: All collections LaunchPad-1: Solo Can I use an Expert Advisor or a VPN on Solo?
+- AUTO: Can I use an Expert Advisor or a VPN on Solo?
+- AUTO: Expert Advisors are prohibited on Solo accounts, and have been turned off on MT5.
+- AUTO: Manual high-frequency trading is permitted, so the restriction is on automated execution rather than on trading quickly.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/1117-what-happened-to-the-scalping-single-trade-profit-dependency-one-sided-concentration-and-recovery-over-sizing-rules
+- AUTO: What happened to the Scalping, Single-Trade Profit Dependency, One-Sided Concentration and Recovery Over-Sizing rules?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies What happened to the Scalping, Single-Trade Profit Dependency, One-Sided Concentration and Recovery Over-Sizing rules?
+- AUTO: What happened to the Scalping, Single-Trade Profit Dependency, One-Sided Concentration and Recovery Over-Sizing rules?
+- AUTO: Scalping and the previous HFT rule
+- AUTO: One HFT rule for all accounts: 20% or more of total positive realised profit from trades held under 120 seconds, minimum 10 closed trades (Section 7.14)
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/836-what-countries-or-regions-are-restricted
+- COUNTRY: What countries or regions are restricted?
+- COUNTRY: All collections Registering & Account Setup What countries or regions are restricted?
+- COUNTRY: What countries or regions are restricted?
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/839-can-i-share-my-account-with-someone-else
+- AUTO: Shared access, device overlap, IP overlap, or account-control concerns may result in Enhanced KYC, Manual Review, Reward Payment delay, account restriction, or account closure.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/850-which-account-has-pro-salary
+- AUTO: If the account is closed due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/851-which-accounts-can-scale
+- AUTO: Scaling is not automatic.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/852-do-all-accounts-have-the-same-rules
+- AUTO: For example, HFT applies specifically to Instant Funding Standard and Lite.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/864-can-i-change-account-type-after-purchase
+- AUTO: Account type changes after purchase are not automatically available.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/873-what-is-a-compliance-or-risk-verification-call
+- AUTO: A Compliance or Risk Verification Call may be required as part of KYC, Enhanced KYC, Manual Review, Risk Review, Prohibited Behaviour review, or account-control review.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/877-can-finotive-request-kyc-after-i-start-trading
+- AUTO: This may happen because of Reward Payment Requests, account activity, login patterns, payment activity, jurisdiction, risk profile, compliance requirements, or manual review.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/884-can-i-change-from-mt5-to-match-trader-after-purchase
+- AUTO: Platform changes are not automatically guaranteed after purchase.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/890-can-platform-access-be-restricted-during-review
+- AUTO: During Manual Review, Risk Review, Compliance Review, technical suspension, fraud review, or account-control review, Finotive may restrict account access or place the account into close-only mode.
+- AUTO: During Manual Review, you may close and manage existing open positions, but you may not open new positions unless Finotive confirms otherwise.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/892-what-should-i-check-before-placing-my-first-trade
+- AUTO: Trading behaviour rules such as scalping, HFT, liquidity abuse, and one-sided concentration.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/895-why-did-i-experience-slippage-spreads-gaps-or-delay
+- AUTO: They also do not automatically create a defect or refund entitlement.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/900-can-i-use-an-ea-or-trade-copier
+- AUTO: Can I use an EA or trade copier?
+- AUTO: All collections Starting to Trade Can I use an EA or trade copier?
+- AUTO: Can I use an EA or trade copier?
+- AUTO: You may use Expert Advisors only where they are genuinely developed, owned, and controlled by you.
+- AUTO: Copying from third-party accounts, signal providers, shared masters, account managers, challenge-passing services, or third-party groups is prohibited.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/901-can-i-open-trades-during-a-manual-review
+- AUTO: Can I open trades during a manual review?
+- AUTO: All collections Starting to Trade Can I open trades during a manual review?
+- AUTO: Can I open trades during a manual review?
+- AUTO: During Manual Review, you may close and manage existing open positions, but you may not open new positions.
+- AUTO: Manual Review may pause Reward Payment processing and may involve Risk or Compliance requests.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/904-is-the-dashboard-adding-new-restrictions
+- AUTO: Other metrics may be manual review indicators, progression report findings, or payout-stage checks.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/905-are-all-dashboard-metrics-updated-in-real-time
+- AUTO: Key metrics may be visible in real time or near real time, but manual review rules, Risk Review flags, Challenge Phase Progression Report findings, and some payout-stage checks may not operate as real-time enforcement metrics.
+- AUTO: For example, during Challenge and Pro Challenge phases, Warning-Based and Conditional Strike findings are not issued as real-time dashboard alerts.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/907-why-do-i-not-see-real-time-warnings-during-challenge-or-pro-challenge
+- AUTO: During Challenge and Pro Challenge phases, Finotive does not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/908-which-rules-still-matter-immediately-during-challenge-or-pro-challenge
+- AUTO: Explains exceptions to no-real-time alerts.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/909-what-does-a-red-metric-mean
+- AUTO: Some may be manual review triggers.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/910-what-should-i-do-if-a-metric-is-red
+- AUTO: First, read the related FAQ article, check the Dashboard explanation, and understand whether the issue is a real-time breach, a payout-stage condition, or a manual review indicator.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/911-will-my-reward-payment-automatically-be-reduced-just-because-i-see-a-dashboard-warning
+- AUTO: Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+- AUTO: All collections Dashboard, Metrics & Rule Visibility Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+- AUTO: Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+- AUTO: A Dashboard warning or metric does not automatically mean a Reward Payment is reduced.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/914-what-is-a-manual-review-flag
+- AUTO: What is a manual review flag?
+- AUTO: All collections Dashboard, Metrics & Rule Visibility What is a manual review flag?
+- AUTO: What is a manual review flag?
+- AUTO: Explains non-automatic review indicators.
+- AUTO: A manual review flag means Finotive may need Risk or Compliance to review something before deciding whether action is needed.
+- AUTO: A flag does not automatically mean a breach has been confirmed.
+- AUTO: Realised-Loss Recovery Over-Sizing is an example of a rule that may place the account under internal Risk Review rather than automatically issuing a Strike or reducing a Reward Payment.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/924-how-does-floating-drawdown-work-during-challenge-or-pro-challenge
+- AUTO: Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/929-what-is-a-minimum-profitable-day
+- AUTO: Opening trades or trading for a certain number of days does not automatically satisfy the rule.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/936-is-scalping-allowed
+- AUTO: Is scalping allowed?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies Is scalping allowed?
+- AUTO: Is scalping allowed?
+- AUTO: Explains scalping threshold.
+- AUTO: Short-duration trading is not automatically prohibited.
+- AUTO: Prohibited scalping is identified by Finotive thresholds.
+- AUTO: A scalping condition is identified where 40% or more of closed trades in a Payout Cycle have a holding time of 120 seconds or less, or 20% or more of total positive realised profit in the Payout Cycle is generated from trades held for 120 seconds or less.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/937-what-happens-if-my-scalping-condition-is-active
+- AUTO: What happens if my scalping condition is active?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies What happens if my scalping condition is active?
+- AUTO: What happens if my scalping condition is active?
+- AUTO: During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/938-what-is-high-frequency-trading
+- AUTO: What is high-frequency trading?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies What is high-frequency trading?
+- AUTO: What is high-frequency trading?
+- AUTO: High-Frequency Trading (HFT) refers to trading activity where positions are opened or managed at a frequency that meets the HFT thresholds defined by Finotive Funding.
+- AUTO: The specific HFT rule applies to Instant Funding Standard and Instant Funding Lite accounts.
+- AUTO: When is HFT considered a violation?
+- AUTO: High-Frequency Trading is prohibited where either of the following conditions is met:
+- AUTO: HFT may be identified where:
+- AUTO: HFT may also be identified where:
+- AUTO: Therefore, the total time between the first and fifth trade may exceed 10 seconds while the trading activity can still meet the HFT criteria, provided that each consecutive trade in the five-trade sequence was opened within 10 seconds of the preceding trade.
+- AUTO: Does the rule apply to manual trading?
+- AUTO: The HFT assessment is based on the trading activity and execution pattern, not on the method used to place the trades.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/939-does-hft-apply-to-challenge-or-pro-accounts
+- AUTO: Does HFT apply to Challenge or Pro accounts?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies Does HFT apply to Challenge or Pro accounts?
+- AUTO: Does HFT apply to Challenge or Pro accounts?
+- AUTO: The specific HFT rule in the Terms applies to Instant Funding Standard and Instant Funding Lite only.
+- AUTO: Challenge and Pro traders must still avoid other prohibited or abusive strategies, including latency arbitrage, execution abuse, toxic flow, scalping thresholds, unauthorised third-party tools, coordination, and other prohibited behaviour.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/940-what-is-realised-loss-recovery-over-sizing
+- AUTO: Explains manual review trigger.
+- AUTO: This is a Risk Review trigger, not an automatic Strike, Conditional Strike, Formal Warning, or automatic Reward Payment reduction.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/945-what-is-disproportionate-single-trade-profit-dependency
+- AUTO: A single large winning trade is not automatically prohibited, but a Reward Payment cycle must not be materially dependent on one winning trade.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/955-can-i-copy-trades-from-another-person
+- AUTO: Can I copy trades from another person?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies Can I copy trades from another person?
+- AUTO: Can I copy trades from another person?
+- AUTO: Copying trades from third-party accounts, shared master accounts, signal providers, account managers, challenge-passing services, or third-party trading groups is prohibited.
+- AUTO: If you cannot prove ownership and control of the strategy, master account, EA, or copier setup, Finotive may close the account and reject Reward Payments.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/956-can-i-use-an-expert-advisor
+- AUTO: Can I use an Expert Advisor?
+- AUTO: All collections Trading Behaviour & Prohibited Strategies Can I use an Expert Advisor?
+- AUTO: Can I use an Expert Advisor?
+- AUTO: Yes, but only if the Expert Advisor is genuinely developed, owned, and controlled by you.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/971-how-does-pro-salary-work
+- AUTO: If the account is closed for fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/990-what-happens-if-i-request-a-reward-payment-while-a-conditional-rule-is-active
+- AUTO: Examples include scalping, single-trade dependency, one-sided position concentration, and liquidity abuse.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/991-do-reward-payments-affect-scaling
+- AUTO: Reward Payments do not automatically remove scaling eligibility.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/996-when-can-i-get-a-refund-on-a-challenge-account
+- AUTO: The refund is automatic where eligibility is met, returned to the original payment method, and not dependent on the trader requesting or receiving a Reward Payment.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/997-when-can-i-get-a-refund-on-a-pro-account
+- AUTO: The refund is automatic where eligibility is met, returned to the original payment method, and not dependent on requesting or receiving a Reward Payment.
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/collections/155-registering-and-account-setup
+- COUNTRY: What countries or regions are restricted?
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/collections/160-starting-to-trade
+- AUTO: Can I use an EA or trade copier?
+- AUTO: Can I open trades during a manual review?
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/collections/161-dashboard-metrics-and-rule-visibility
+- AUTO: How to read the Dashboard, key metrics, Challenge Phase Progression Reports, warnings, red metrics, and manual review visibility.
+- AUTO: Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+- AUTO: What is a manual review flag?
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/collections/163-trading-behaviour-and-prohibited-strategies
+- AUTO: Scalping, HFT, one-sided position concentration, liquidity abuse, news straddling, EAs, trade copiers, coordination, and recovery over-sizing.
+- AUTO: Is scalping allowed?
+- AUTO: What happens if my scalping condition is active?
+- AUTO: What is high-frequency trading?
+- AUTO: Does HFT apply to Challenge or Pro accounts?
+- AUTO: Can I copy trades from another person?
+- AUTO: Can I use an Expert Advisor?
+- AUTO: What happened to the Scalping, Single-Trade Profit Dependency, One-Sided Concentration and Recovery Over-Sizing rules?
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/collections/168-reviews-appeals-complaints-and-support
+- AUTO: Manual reviews, Risk reviews, Compliance reviews, appeals, complaints, account closures, and support routes.
+- AUTO: What is a Manual Review?
+- AUTO: What happens during a Manual Review?
+
+## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/collections/174-launchpad-1-solo
+- AUTO: Can I use an Expert Advisor or a VPN on Solo?
 
 ## Finotive Futures — https://help.finotivefutures.com/en/articles/10-permitted-times-to-trade
 - AUTO: On Finotive Futures accounts, all open positions are automatically closed 5 minutes before the actual daily close, at 15:55:00 CT, so you never carry a position into the maintenance break, overnight, or into the weekend.
@@ -2709,6 +3241,61 @@
 - COUNTRY: Which Countries Are Restricted?
 - COUNTRY: For the full list of restricted countries and available trading products, see our Country Restrictions & Product List article.
 
+## FundedNext — https://fundednext.com/usa/aml-policy
+- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
+- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
+- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
+
+## FundedNext — https://fundednext.com/usa/cookie-policy
+- AUTO: Most browsers automatically accept cookies by default.
+- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
+- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
+- AUTO: Right not to be the subject of automated decision-making
+- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
+
+## FundedNext — https://fundednext.com/usa/privacy-policy
+- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: 5.2 Automatically Through Your Use of the Services
+- AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
+- AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
+- AUTO: 6.12 Phone-Based, SMS and Automated Outreach
+- AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
+- AUTO: timing patterns, behavioural indicators and usage signals;
+- AUTO: suspicious, irregular, prohibited or escalated activity signals; and
+- AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
+- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
+- AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
+- AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
+- AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
+
+## FundedNext — https://fundednext.com/usa/terms-of-service
+- AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
+- AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
+- AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
+- AUTO: The Provider may supplement, detail and clarify the Trading Rules through FAQs, guides, manuals, operational notices and communications on the Platform, provided that such supplements do not contradict the contractual core of the purchased product.
+- AUTO: (h) Copy Trading; Mirroring; Signal Following (Without Authorisation).
+- AUTO: Copy trading, mirroring, signal following, trade replication or any substantially similar activity (whether manual or automated) is prohibited unless expressly authorised in writing by the Provider and permitted under the applicable programme rules.
+- AUTO: For the avoidance of doubt, any replication of another person's trading activity, or systematic execution of trades based primarily on external signals, shared instructions, or third-party trade streams, may be treated as prohibited copying/mirroring.
+- AUTO: The User must not sell, assign, lease, sublicense, share credentials, grant remote access, permit use by third parties, or use account management services, unauthorised copy trading, "passing services", or any third-party management arrangement (whether paid or unpaid).
+- AUTO: This includes use of VPNs, proxies, emulators, device spoofing, automation intended to circumvent controls, or any similar method.
+- AUTO: (m) Unauthorised Automation; HFT; Mass-Order Behaviour; Platform Overload.
+- AUTO: The User must not use bots, scripts, algorithms, software, AI agents, or automated methods not expressly authorised by the Provider.
+- AUTO: Even where certain tools may be permitted under programme rules, the User must not use automation, high-frequency execution, mass-order behaviour, or mass data entry intended to manipulate platform behaviour, overload systems, interfere with monitoring, degrade performance, or create an unfair advantage.
+- AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
+- AUTO: The User must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
+- AUTO: In making such determinations, the Provider may take into account, without limitation, trading records, account activity, device and access data, payment records, technical indicators, compliance findings, antifraud signals, account linkage analysis, behavioural patterns and any other information the Provider reasonably considers relevant.
+- AUTO: The mere achievement of numerical targets, performance parameters or positive results in Simulated Trading does not, in itself, create an automatic entitlement to any Performance Reward.
+- AUTO: (c) engaging in scraping, crawling, harvesting, data mining or using robots, scripts or automated systems to access the Website/Services, extract data, circumvent rules, test limits, exploit latencies or manipulate evaluations — except for the use of automation (EAs/algorithms) only when expressly permitted by the Trading Rules and within the authorised platform;
+- AUTO: Such changes shall not create an automatic right to indemnification, refund or compensation for the User, except where mandatory laws provide otherwise.
+- AUTO: (e) application of enforcement measures, automatic blocks, invalidations, restrictions, corrections or adjustments arising from breach of these Terms, the Trading Rules, the Programme Parameters, compliance policies or legal requirements;
+- AUTO: (e) exploitation of technical failures, latency, feed inconsistencies, prohibited automation, prohibited arbitrage or any Prohibited Conduct;
+- AUTO: The Provider may adopt cumulative and progressive measures, including partial suspension, automatic blocks, functional restrictions and permanent termination.
+- AUTO: Termination alone shall not create any automatic right to refund, compensation or Performance Reward payment, unless expressly provided in an applicable specific policy or required by mandatory law.
+- AUTO: The User understands and accepts that the Provider may use automated systems and tools incorporating artificial intelligence to support the operation, monitoring, and technical support of the Services.
+- AUTO: Unless unequivocally proven otherwise, Formal Notices sent by e-mail shall be deemed received on the date and time of sending, according to the sender's electronic records, provided that no automatic permanent delivery failure message ("hard bounce") is generated.
+- COUNTRY: "Restricted Jurisdictions" means any country, territory, jurisdiction, locality or category of persons in respect of which the Provider does not offer or restricts access to one or more Services (including specifically CFDs and/or Futures products), for regulatory, compliance, sanctions, risk mitigation, Third Party requirements (including PSPs), or commercial decision reasons.
+
 ## FundedNext — https://help.fundednext.com
 - AUTO: Most Viewed Articles What Is The Copy Trading Rule at FundedNext?
 
@@ -2799,13 +3386,6 @@
 - AUTO: The Customer must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
 - AUTO: The Provider may apply measures, including through automated or manual systems, it deems appropriate to protect programme integrity, including warnings, restrictions, suspensions, profit adjustments, disqualification, termination, denial of progression, and permanent bans, and/or the withholding, suspension, adjustment, reversal, denial, or set-off of any Performance Reward.
 
-## FundedNext Futures — https://fundednext.com/cookie-policy
-- AUTO: Most browsers automatically accept cookies by default.
-- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
-- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
-- AUTO: Right not to be the subject of automated decision-making
-- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
-
 ## FundedNext Futures — https://fundednext.com/futures-challenge-terms
 - AUTO: Upon reaching or exceeding the applicable Maximum Loss Limit (MLL) or Daily Loss Limit (DLL), FundedNext reserves the right to automatically restrict trading activity on the affected account for a certain period of time or indefinitely.
 - AUTO: These restrictions are implemented as part of FundedNext's automated risk management and platform integrity controls and may occur immediately upon detection of a loss limit breach, without prior notice.
@@ -2859,6 +3439,33 @@
 - AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
 - AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
 
+## FundedNext Futures — https://fundednext.com/terms-of-service
+- AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
+- AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
+- AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
+- AUTO: The Provider may supplement, detail and clarify the Trading Rules through FAQs, guides, manuals, operational notices and communications on the Platform, provided that such supplements do not contradict the contractual core of the purchased product.
+- AUTO: (h) Copy Trading; Mirroring; Signal Following (Without Authorisation).
+- AUTO: Copy trading, mirroring, signal following, trade replication or any substantially similar activity (whether manual or automated) is prohibited unless expressly authorised in writing by the Provider and permitted under the applicable programme rules.
+- AUTO: For the avoidance of doubt, any replication of another person's trading activity, or systematic execution of trades based primarily on external signals, shared instructions, or third-party trade streams, may be treated as prohibited copying/mirroring.
+- AUTO: The User must not sell, assign, lease, sublicense, share credentials, grant remote access, permit use by third parties, or use account management services, unauthorised copy trading, "passing services", or any third-party management arrangement (whether paid or unpaid).
+- AUTO: This includes use of VPNs, proxies, emulators, device spoofing, automation intended to circumvent controls, or any similar method.
+- AUTO: (m) Unauthorised Automation; HFT; Mass-Order Behaviour; Platform Overload.
+- AUTO: The User must not use bots, scripts, algorithms, software, AI agents, or automated methods not expressly authorised by the Provider.
+- AUTO: Even where certain tools may be permitted under programme rules, the User must not use automation, high-frequency execution, mass-order behaviour, or mass data entry intended to manipulate platform behaviour, overload systems, interfere with monitoring, degrade performance, or create an unfair advantage.
+- AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
+- AUTO: The User must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
+- AUTO: In making such determinations, the Provider may take into account, without limitation, trading records, account activity, device and access data, payment records, technical indicators, compliance findings, antifraud signals, account linkage analysis, behavioural patterns and any other information the Provider reasonably considers relevant.
+- AUTO: The mere achievement of numerical targets, performance parameters or positive results in Simulated Trading does not, in itself, create an automatic entitlement to any Performance Reward.
+- AUTO: (c) engaging in scraping, crawling, harvesting, data mining or using robots, scripts or automated systems to access the Website/Services, extract data, circumvent rules, test limits, exploit latencies or manipulate evaluations — except for the use of automation (EAs/algorithms) only when expressly permitted by the Trading Rules and within the authorised platform;
+- AUTO: Such changes shall not create an automatic right to indemnification, refund or compensation for the User, except where mandatory laws provide otherwise.
+- AUTO: (e) application of enforcement measures, automatic blocks, invalidations, restrictions, corrections or adjustments arising from breach of these Terms, the Trading Rules, the Programme Parameters, compliance policies or legal requirements;
+- AUTO: (e) exploitation of technical failures, latency, feed inconsistencies, prohibited automation, prohibited arbitrage or any Prohibited Conduct;
+- AUTO: The Provider may adopt cumulative and progressive measures, including partial suspension, automatic blocks, functional restrictions and permanent termination.
+- AUTO: Termination alone shall not create any automatic right to refund, compensation or Performance Reward payment, unless expressly provided in an applicable specific policy or required by mandatory law.
+- AUTO: The User understands and accepts that the Provider may use automated systems and tools incorporating artificial intelligence to support the operation, monitoring, and technical support of the Services.
+- AUTO: Unless unequivocally proven otherwise, Formal Notices sent by e-mail shall be deemed received on the date and time of sending, according to the sender's electronic records, provided that no automatic permanent delivery failure message ("hard bounce") is generated.
+- COUNTRY: "Restricted Jurisdictions" means any country, territory, jurisdiction, locality or category of persons in respect of which the Provider does not offer or restricts access to one or more Services (including specifically CFDs and/or Futures products), for regulatory, compliance, sanctions, risk mitigation, Third Party requirements (including PSPs), or commercial decision reasons.
+
 ## FundedNext Futures — https://helpfutures.fundednext.com/en/collections/19234504-fundednext-futures-trading-platform-faq
 - AUTO: How to use ATM (Automated Trading Module)?
 
@@ -2875,6 +3482,71 @@
 - AUTO: The Provider may deploy monitoring tools, fraud-detection systems, behavioural analytics, and manual or automated reviews to verify tracking, referrals, conversions, and Commission entitlement.
 - AUTO: This licence terminates automatically on expiry or termination.
 - COUNTRY: Restricted Jurisdiction Any country or state subject to comprehensive trade sanctions or embargoes, or to which the Provider does not provide its services.
+
+## FunderPro (CFD plan) — https://funderpro.com/affiliate-terms-and-conditions/
+- AUTO: (c) All rights licensed to the Affiliate will automatically be revoked.
+- COUNTRY: 2.19 “Restricted Jurisdictions” means countries determined as such by us at our discretion and which are included on our list published on the Company’s Website in the FAQ section.
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://funderpro.com/cookies-policy/
+- AUTO: You may configure your browser to block or alert you about these cookies; however, this may result in certain parts of the website becoming non-functional.
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://funderpro.com/general-terms-of-use/
+- AUTO: c) use automated scraping, bots, or data extraction tools except where expressly permitted in writing;
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://funderpro.com/instant-account-terms-and-conditions/
+- AUTO: 4.2 The Company does not provide trading recommendations, signals, or instructions.
+- AUTO: 7.4 Automation, Technology, and Execution Abuse
+- AUTO: a) Use of automated trading systems, artificial intelligence, high-frequency strategies, or mass order execution designed to manipulate, disrupt, or gain an unfair advantage;
+- AUTO: b) Grid trading, tick scalping, Account cycling, or similar unrealistic strategies;
+- AUTO: 7.6 Copy Trading, Account Sharing, and Third-Party Access
+- AUTO: a) Copy trading or signal replication without the Company’s prior written authorization;
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://funderpro.com/terms-conditions/
+- AUTO: You acknowledge and agree that these actions may be carried out automatically, without requiring further consent, consultation, or approval from you.
+- AUTO: (a) Successful completion of the Evaluation Phase does not automatically entitle the Client to a funded account;
+- AUTO: 12.5.6 to use automated means to view, display or collect information available through the Website or Services; and
+- AUTO: Clients must not use high-frequency trading (“ HFT ”) systems, AI-driven tools, or any mass data entry methods that manipulate or exploit inefficiencies in the system.
+- AUTO: Arbitrage trading, including latency arbitrage, hedge arbitrage, reverse arbitrage, or rollover scalping arbitrage, is prohibited.
+- AUTO: Clients are prohibited from engaging in high-frequency trading, or gap trading (taking advantage of market closures and re-openings).
+- AUTO: Copy trading, mirror trading, or using third-party tools like expert advisors (“ EAs ”) to replicate trades among multiple Clients is strictly forbidden.
+- AUTO: The use of third-party EAs designed for tick scalping, rollover scalping, or high-frequency trading strategies is prohibited.
+- AUTO: Clients using third-party EAs must own the source code of the software.
+- COUNTRY: The Client is strictly prohibited from misrepresenting their country of residence or using tools such as VPNs, proxies, or other means to conceal their actual location in order to obtain pricing advantages or bypass geographic restrictions.
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://funderpro.com/the-challenge/
+- AUTO: Can I use EAs and Trading Bots?
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://funderpro.com/trading-rules/
+- AUTO: Is high-frequency trading permitted?
+- AUTO: Is copy trading allowed?
+- AUTO: Is high-frequency trading permitted?
+- AUTO: Is copy trading allowed?
+- COUNTRY: See the full list of restricted countries.
+
+## FunderPro (CFD plan) — https://support.funderpro.com/en/articles/409950-how-can-i-join-funderpro
+- COUNTRY: Please check our FAQ , or Terms & Conditions for the latest list of eligible and restricted countries.
+
+## FunderPro (CFD plan) — https://support.funderpro.com/en/articles/530597-fraud-alert-beware-of-fake-websites-impersonating-funderpro
+- AUTO: ⚠️ Fraud Alert: Beware of Fake Websites Impersonating FunderPro | FunderPro Help Center Skip to main content
+- AUTO: ⚠️ Fraud Alert: Beware of Fake Websites Impersonating FunderPro
+- AUTO: ⚠️ Fraud Alert: Beware of Fake Websites Impersonating FunderPro
+
+## FunderPro (CFD plan) — https://support.funderpro.com/en/collections/861766-general
+- AUTO: ⚠️ Fraud Alert: Beware of Fake Websites Impersonating FunderPro We want to make our community aware of fraudulent websites and online messages that falsely claim to be associated with FunderPro.
+
+## FunderPro (CFD plan) — https://support.funderpro.com/en/collections/878831-trading-questions
+- AUTO: Is HFT allowed during challenges?
+- AUTO: HFT is allowed with limits.
+- AUTO: Is scalping allowed?
+- AUTO: Can I use EAs or bots while participating in the Funded Account Challenge?
+- AUTO: Yes, automated tools like EAs and bots are allowed if used ethically and don’t exploit unfair platform advantages.
+- AUTO: Is copy trading allowed?
 
 ## FuturesElite — https://faq.futureselite.com/en/articles/17584128-how-many-accounts-can-i-have
 - AUTO: Accounts can't be merged, but you can trade several at once with our in-house copy trader.
@@ -4769,14 +5441,6 @@
 - AUTO: Pre-trade requirement: it is crucial that you test and verify your copy trading settings thoroughly in a simulated environment before active trading to ensure accurate replication and alignment with your risk management strategy.
 - AUTO: Can I Use EA's/Bots?
 
-## Top One Futures — https://help.toponefutures.com/en/articles/12671168-ignite-accounts-overview
-- AUTO: Overnight trading and EAs
-- AUTO: Overnight trading and expert advisors or bots are not allowed .
-- AUTO: You may hold and copy trade up to 10 Ignite accounts of the same size .
-- AUTO: Violating copy trading or group trading policies may result in account termination and forfeiture of payouts.
-- AUTO: Can I copy trade Ignite with other plan types?
-- AUTO: Copy trading is allowed only between Ignite accounts of the same size.
-
 ## Top One Futures — https://help.toponefutures.com/en/collections/12160208-general-rules
 - AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
 - AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
@@ -4929,7 +5593,7 @@
 
 ## Topstep — https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
 - AUTO: Moving to the Live Funded Account® (LFA) isn't automatic — it's earned.
-- AUTO: Moving to the Live Funded Account® (LFA) isn’t automatic.
+- AUTO: Moving to the Live Funded Account® (LFA) isn't automatic.
 - AUTO: It is never automatic.
 
 ## Topstep — https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions
@@ -5474,6 +6138,46 @@
 - AUTO: Automatic settlement has no minimum or 24-hour restriction.
 - AUTO: For hedging, copy trading, gaming the simulation, duplicate accounts and fraud we name the rule, not how we found it.
 - COUNTRY: We do not serve residents of the countries and regions listed on the rules page (Restricted countries).
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/
+- AUTO: Can I use EAs/cBots or Indicators?
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/13609936-new-dashboard-update-softbreach-suspensions-and-breach
+- AUTO: A softbreach is an automatic warning generated when a user violates certain operational rules.
+- AUTO: If you only have 1 news softbreach and your trade reaches Take Profit or is manually closed in profit, the profit will be deducted from your earnings.
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8717202-can-i-use-eas-cbots-or-indicators
+- AUTO: Can I use EAs/cBots or Indicators?
+- AUTO: Can I use EAs/cBots or Indicators?
+- AUTO: Can I use EAs/cBots or Indicators?
+- AUTO: Yes, we allow the use of Expert Advisors (EAs)/cBots and indicators, as long as they follow a strategy permitted by WSFunded.
+- AUTO: However, we recommend that you verify the source of these EAs and indicators.
+- AUTO: ​ EA or cBots cannot be used on Instant plans (Standard / Pro).
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8717214-can-i-do-copy-trading
+- AUTO: Can I do Copy trading?
+- AUTO: Can I do Copy trading?
+- AUTO: Can I do Copy trading?
+- AUTO: Is copy trading allowed?
+- AUTO: We would like to explain what constitutes Copy Trading under our rules.
+- AUTO: Copy Trading occurs when two or more accounts replicate, copy, or coordinate their trading activity—whether automatically via copying tools or software, or manually.
+- AUTO: Copy Trading can occur between accounts belonging to the same trader or between accounts belonging to different clients.
+- AUTO: The fact that trading is performed manually does not preclude it from being classified as Copy Trading if a pattern of replication or coordination exists between the accounts.
+- AUTO: Therefore, it is the responsibility of each trader to ensure that their strategy, signals, Expert Advisors (EAs), or any other tools used do not result in trading activity that is replicated or coordinated with other accounts.
+- AUTO: • Copying trades manually between your own accounts ONLY IF THEY ARE IN THE EVALUATION PHASE, as long as the balances are NOT $100,000.
+- AUTO: • For example, you may manually copy trades if one of your accounts has a balance of 2.5K and the other 50K.
+- AUTO: • For example, you may manually copy trades if one of your accounts has a balance of 50K and the other 50K.
+- AUTO: • Copying trades (automatic or manual) between Funded accounts (either between two funded accounts or between a challenge account and a funded account)
+- AUTO: • Using external copy trading tools such as Trader-Copier, Social Trader Tools, among others
+- AUTO: If we detect improper use of copy trading on any account, it will be considered a violation of the rules and may result in corrective actions, including but not limited to account termination and removal from the program.
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8772868-what-strategies-are-not-allowed
+- AUTO: Hight-Frequency trading ( HFT )
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/collections/7469970-what-is-allowed-and-what-is-not-allowed
+- AUTO: Can I use EAs/cBots or Indicators?
+- AUTO: Can I do Copy trading?
 
 ## aquafunded-futures (via propfirmmatch) — https://propfirmmatch.com/futures/prop-firms/aquafunded-futures
 - AUTO: Expert Advisors, HFTs, Automation

@@ -1,0 +1,11 @@
+What is a Reward Split? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding What is a Reward Split?
+What is a Reward Split?
+Explains the Terms wording for profit split.
+Copy for LLM
+A Reward Split is the percentage of eligible simulated profits allocated to the trader as a contractual reward from a Simulated Funded Account. It may also be called a profit split in trader-facing materials.
+A Reward Split is not a share of live market profit, investment return, client money, or revenue from live financial market activity.
+Reward Splits depend on account type, funded status, Pro status, scaling, promotions, and compliance with the Terms.
+Related Terms: Sections 2, 8.4, 9.4, 10.4, and 12

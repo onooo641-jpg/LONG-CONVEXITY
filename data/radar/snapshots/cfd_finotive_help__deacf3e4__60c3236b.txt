@@ -1,0 +1,10 @@
+How do I progress to the next phase? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Challenge & Pro Progression How do I progress to the next phase?
+How do I progress to the next phase?
+Explains progression flow.
+Copy for LLM
+When the target and Minimum Profitable Days are met, and all positions are closed, you can request progression through the Dashboard.
+Finotive may review the account for compliance before granting progression or Simulated Funded Status. Relevant findings may be included in the Challenge Phase Progression Report.
+Related Terms: Sections 7.3 and 8.2

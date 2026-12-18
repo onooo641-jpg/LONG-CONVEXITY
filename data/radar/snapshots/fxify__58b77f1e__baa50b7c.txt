@@ -118,20 +118,20 @@ Orders & Billing
 Do you still need help?
 Everything you need to know about our platform, evaluations and how to set up your FXIFY™ account.
 S p e a k t o u s
-[2 Phase Pro] What’s the max allocation on 2 Phase Pro?
-You are permitted to hold a maximum of one active account per account size at any given time. If you max out your allocation, you…
+[Pass Now, Pay Later Plan] Can I hold trades over the weekend?
+No, your positions will be flattened over the weekend. If you have trades open, they will automatically closed. All positions must be closed before 3:45…
 Read More
-[2 Phase Pro] What’s the min days in order to request a payout?
-The minimum trading days required in order to request a payout is 3 profitable days (0.5% profit of the initial balance, in case there is…
+[Pass Now, Pay Later Plan] How does this plan work?
+This is a 1-step challenge account. No matter the balance you select, the cost is 5 USD for the Challenge Phase. This gives the opportunity…
 Read More
-[2 Phase Pro] How do the trading work? Is there a minimum target?
-In order for a day to be qualified as a profitable trading day, a profit of 0.5% of the initial balance must be achieved by…
+[Pass Now, Pay Later Plan] What are the rules?
+The MAX and Daily Drawdown apply to both: Challenge and Funded Phase: The MAX Drawdown is a Trailing Type of 8%: It works the same…
 Read More
-[2 Phase Pro] What is the max profit that I can withdraw on my account?
-For the first two withdrawals on your account, there is a cap, which is maximum 5% of the initial balance. For accounts with balance of…
+[Pass Now, Pay Later Plan] When can I withdraw
+Payouts are on demand on this plan. The minimum amount that can be withdrawn is 50 USD. Eligibility to request payout: The 7 minimum profitable…
 Read More
-[2 Phase Pro] What is the max profit I can make in a day?
-You can make up to $4000 profit in 1 trading day. Once this profit limit is reached, you will be closed out and unable to…
+[Pass Now, Pay Later Plan] Can I use an EA or do copy trading?
+It is allowed to use an EA and do copy trading with the 1-Step ” Pass Now, Pay Later ” plan. Both require pre-approval. We…
 Read More
 Posts pagination
 1
@@ -206,6 +206,8 @@ Posts pagination
 70
 71
 72
+73
+74
 Next
 Do you still need help?
 Everything you need to know about our platform, evaluations and how to set up your FXIFY™ account.

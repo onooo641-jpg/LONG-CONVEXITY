@@ -1,0 +1,10 @@
+How does Pro salary work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Challenge & Pro Progression How does Pro salary work?
+How does Pro salary work?
+Explains salary accrual and payment.
+Copy for LLM
+Pro Accounts include a salary entitlement equal to 1% of purchased capital for each rolling 30-calendar-day period. It accrues daily from the date the trader achieves Simulated Funded Status and is payable monthly while Pro status is retained.
+If a Pro Account is lost solely because of Daily Drawdown, Maximum Drawdown, or accumulation of Strikes, salary already accrued before closure remains payable, subject to KYC, compliance, payment availability, and the Terms. If the account is closed for fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary.
+Related Terms: Section 10.5

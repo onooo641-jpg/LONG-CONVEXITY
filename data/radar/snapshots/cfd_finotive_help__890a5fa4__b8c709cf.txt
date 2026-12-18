@@ -1,0 +1,10 @@
+How are combined positions assessed for Realised-Loss Recovery Over-Sizing? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies How are combined positions assessed for Realised-Loss Recovery Over-Sizing?
+How are combined positions assessed for Realised-Loss Recovery Over-Sizing?
+Explains combined positions.
+Copy for LLM
+Positions on the same instrument and in the same direction that overlap as part of the same trading sequence are treated as one combined position. Where positions are opened or closed in multiple parts, their volumes and realised results are calculated cumulatively.
+A combined position remains active until all positions forming part of the trading sequence have been closed. A partial closure does not create a separate position or separate recovery sequence.
+Related Terms: Section 7.13.1

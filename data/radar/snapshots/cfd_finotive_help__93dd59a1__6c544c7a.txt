@@ -1,0 +1,10 @@
+Can a company or corporate entity register? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Registering & Account Setup Can a company or corporate entity register?
+Can a company or corporate entity register?
+Clarifies individual-only onboarding.
+Copy for LLM
+Finotive currently does not onboard companies, corporate entities, partnerships, trusts, or other legal persons as traders. Finotive also does not process Reward Payments to corporate accounts.
+If corporate or KYB onboarding is introduced in the future, it will be made available under separate terms or updated requirements.
+Related Terms: Section 3.1

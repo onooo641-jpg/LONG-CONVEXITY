@@ -1,0 +1,10 @@
+Which platforms can I trade on? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Platform Access & Login Credentials Which platforms can I trade on?
+Which platforms can I trade on?
+Explains supported platforms.
+Copy for LLM
+Finotive may provide access to MT5, Match-Trader, or any other Trading Platform supported by Finotive from time to time.
+Trading Platform access may be facilitated by Finotive Markets LLC (SVG), Finotive Markets (MU) Limited, another Finotive One group entity, or another approved provider.
+Related Terms: Sections 2 and 6.1

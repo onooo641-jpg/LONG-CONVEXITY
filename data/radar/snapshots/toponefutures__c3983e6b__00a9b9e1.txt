@@ -44,9 +44,7 @@ To support disciplined trading and maintain fair participation across the platfo
 Limit
 Rule
 Evaluation purchases
-Up to 10 evaluation accounts within any rolling 30-day period starting from the initial purchase date.
-Resets
-Each evaluation account may be reset a maximum of 12 times within a 30-day window.
+Up to 10 evaluation accounts within any rolling 30-day period.
 Active funded accounts
 No more than 5 active funded accounts at any given time.
 Overall purchase limit
@@ -59,9 +57,9 @@ Maximum Accounts Explained
 Household Rule
 Related Articles
 Elite Daily V2 – Daily Loss Limit (DLL) - Funded Phase
+Elite Daily V2 – Max Loss Limit (MLL)
 Elite Daily V2 – Contract Scaling Plan
 Elite Daily V2 – News Trading Rule (funded only)
-Elite ACCESS Accounts – Overview
 Elite DAILY V2 - Overview
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

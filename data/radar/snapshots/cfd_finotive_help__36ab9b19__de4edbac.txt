@@ -1,0 +1,21 @@
+What are the Daily Drawdown limits? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What are the Daily Drawdown limits?
+What are the Daily Drawdown limits?
+Table of daily drawdown limits.
+Copy for LLM
+Account typeDaily Drawdown limit
+1-Step Challenge
+4.0%
+2-Step Challenge
+4.5%
+Instant Funding Standard
+3.5%
+Instant Funding Lite
+3.0%
+1-Step Pro
+4.0%
+2-Step Pro
+5.0%
+Related Terms: Section 7.4

@@ -1,0 +1,10 @@
+What is Daily Drawdown? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What is Daily Drawdown?
+What is Daily Drawdown?
+Explains daily loss rule.
+Copy for LLM
+Daily Drawdown is the maximum permitted loss within a Trading Day. A Trading Day runs from 17:00:00 New York Time to 16:59:59 New York Time the following day.
+Open equity and floating losses are included. A Daily Drawdown breach is a Hard Breach and results in immediate account closure. There is no warning and no Strike.
+Related Terms: Sections 2 and 7.4

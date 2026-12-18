@@ -1,0 +1,20 @@
+What are the minimum Reward Payment Request amounts? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay What are the minimum Reward Payment Request amounts?
+What are the minimum Reward Payment Request amounts?
+Important minimum table.
+Copy for LLM
+Minimum Reward Payment Request rules depend on account type. Account-specific sections of the Terms state the following rules.
+Account typeMinimum Reward Payment Request
+Instant Funding Standard, Instant Funding Lite, and any Instant Funding variant
+1% of Initial Account balance
+2-Step Challenge-Funded
+1% of initial account balance
+2-Step Pro
+1% of initial account balance
+1-Step Challenge-Funded
+1% of Initial Account Balance
+1-Step Pro
+1% of Initial Account Balance,
+Related Terms: Sections 8.3, 9.3, 10.3, and 12.3

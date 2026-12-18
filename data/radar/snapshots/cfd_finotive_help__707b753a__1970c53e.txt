@@ -1,0 +1,18 @@
+What conditions must be met before a Reward Payment can be approved? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay What conditions must be met before a Reward Payment can be approved?
+What conditions must be met before a Reward Payment can be approved?
+Complete payout checklist.
+Copy for LLM
+Eligible simulated profits.
+Minimum Reward Payment Request amount where applicable.
+Payout Cycle or cooldown met.
+Minimum Profitable Days where applicable.
+KYC and any Enhanced KYC completed.
+Compliance checks complete.
+Finotive Pay eligibility.
+All open positions closed.
+Section 7 compliance.
+No unresolved review, breach, fraud, payment, sanctions, or account-control concerns.
+Related Terms: Section 12.2

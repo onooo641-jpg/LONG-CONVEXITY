@@ -1,0 +1,10 @@
+What is the difference between leverage, margin, buying power, and Notional Volume? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Starting to Trade What is the difference between leverage, margin, buying power, and Notional Volume?
+What is the difference between leverage, margin, buying power, and Notional Volume?
+Clarifies common exposure terms.
+Copy for LLM
+Platform leverage and margin determine how much margin is required on the Trading Platform. Buying power and effective exposure may be affected by platform leverage, margin rates, account equity, open positions, symbol settings, and internal risk controls.
+Notional Volume is a separate exposure rule. A trade can be permitted by margin but still exceed the Notional Volume Limit. Platform leverage does not override Notional Volume, drawdown, or exposure limits.
+Related Terms: Sections 6.4 and 7.6

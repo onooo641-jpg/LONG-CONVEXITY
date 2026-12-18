@@ -1,0 +1,10 @@
+What is a Manual Review? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reviews, Appeals, Complaints & Support What is a Manual Review?
+What is a Manual Review?
+Defines manual review.
+Copy for LLM
+Manual Review is a temporary review state where Finotive may restrict trading, pause Reward Payment processing, request information, or refer the account to Risk or Compliance.
+During Manual Review, the trader may close and manage existing open positions but may not open new positions unless Finotive confirms otherwise.
+Related Terms: Sections 2, 7.24, and 18.1

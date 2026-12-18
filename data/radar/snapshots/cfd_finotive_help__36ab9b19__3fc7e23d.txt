@@ -1,0 +1,21 @@
+What are the Maximum Drawdown limits? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What are the Maximum Drawdown limits?
+What are the Maximum Drawdown limits?
+Table of maximum drawdown limits.
+Copy for LLM
+Account typeMaximum Drawdown limit
+1-Step Challenge
+7.5%
+2-Step Challenge
+9.0%
+Instant Funding Standard
+7.0%
+Instant Funding Lite
+6.0%
+1-Step Pro
+8.0%
+2-Step Pro
+10.0%
+Related Terms: Section 7.5

@@ -1,0 +1,11 @@
+What is Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo What is Solo?
+What is Solo?
+Plain-English overview of LaunchPad-1.
+Copy for LLM
+Solo is the first LaunchPad experiment, released as LaunchPad-1. It is an FX-only two-phase simulated evaluation account.
+Solo removes every non-FX asset class and, in exchange, removes many of the behavioural restrictions found on traditional prop firm products. There is no consistency rule, no profit concentration rule, no mandatory stop loss, no low-liquidity restriction, and no HFT restriction.
+Account-level risk controls are retained. Solo keeps a static maximum drawdown, a static daily drawdown, margin-based position limits, a funded floating drawdown, strike progression, and minimum profitable day requirements.
+Related Terms: LaunchPad product terms

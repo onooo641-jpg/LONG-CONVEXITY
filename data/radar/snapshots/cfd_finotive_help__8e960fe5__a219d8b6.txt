@@ -1,0 +1,19 @@
+How does the Finotive customer journey work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding How does the Finotive customer journey work?
+How does the Finotive customer journey work?
+A step-by-step overview from registration to trading and Reward Payments.
+Copy for LLM
+The journey usually begins with registration. You create one Finotive profile, choose an account type, purchase the account, complete the required agreement and KYC, receive your trading credentials, and then begin trading once the account is enabled.
+If you are on a Challenge or Pro account, you must complete the required phase or phases before becoming eligible for Simulated Funded Status. If you are on Instant Funding Standard or Lite, there is no Challenge Phase, but you must still follow all account rules from the start.
+Once eligible, you may request a Reward Payment from eligible simulated profits through Finotive Pay, subject to KYC, compliance, account rules, cooldowns, Minimum Profitable Days where applicable, and all open positions being closed.
+Register and create your single profile.
+Choose the right account.
+Purchase the account.
+Complete the Trader Agreement and KYC.
+Find your platform credentials in the Dashboard.
+Trade within the rules.
+Use the Dashboard to monitor key metrics.
+Request a Reward Payment when eligible.
+Related Terms: Sections 1, 3, 4, 5, 6, 7, and 12

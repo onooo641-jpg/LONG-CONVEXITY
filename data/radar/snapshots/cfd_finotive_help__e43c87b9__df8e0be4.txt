@@ -1,0 +1,10 @@
+Where do I find my trading login credentials? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Platform Access & Login Credentials Where do I find my trading login credentials?
+Where do I find my trading login credentials?
+Explains Dashboard credential location.
+Copy for LLM
+Trading credentials are normally made available inside the Finotive Dashboard after purchase and account creation. Your trading account may remain disabled until required KYC, agreement, and compliance steps are complete.
+If credentials are not visible, check whether payment has cleared and whether KYC or account setup is still pending.
+Related Terms: Sections 5, 6.1, and 6.2

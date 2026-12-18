@@ -1,0 +1,10 @@
+Do all accounts have the same rules? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account Do all accounts have the same rules?
+Do all accounts have the same rules?
+Explains account-specific applicability.
+Copy for LLM
+No. All accounts are subject to the general Terms and Section 7, but some rules apply differently depending on account type and stage.
+For example, HFT applies specifically to Instant Funding Standard and Lite. Single-Trade Profit Dependency applies to Instant Funding Standard and Lite. Pro consistency and profitability rules apply to Pro accounts from the 31st funded day. Challenge and Pro Challenge reporting also differs from funded-stage monitoring.
+Related Terms: Sections 7, 8, 9, and 10

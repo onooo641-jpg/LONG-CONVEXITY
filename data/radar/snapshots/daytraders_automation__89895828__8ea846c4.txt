@@ -1,0 +1,135 @@
+How to Sign into ArcTrader | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Trading Platforms
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ArcTrader Platform Overview
+How to Sign into ArcTrader
+Multiple-Chart Layouts in ArcTrader
+Buy/Sell Buttons and Bid/Ask Lines
+Chart Trading
+Depth of Market
+Market, Limit, and Stop Orders
+Order Ticket
+Take Profit and Stop Loss
+Account Manager
+Details Widget
+News Widget
+ArcTrader Crypto Demo Account
+Using ArcTrader on Your Phone
+Hotkeys in ArcTrader
+Chart Tools in ArcTrader
+Settings: Display and Order Confirmations
+Settings: Streamer Mode
+Signal in ArcTrader
+Stats in ArcTrader
+Trade Copier in ArcTrader
+ArcTrader on Phone and Tablet
+ArcTrader Troubleshooting and FAQ
+Contract Rolls in ArcTrader
+Managing Orders and Positions in ArcTrader
+Settings: Risk Limits and Position Brackets
+NQ Basics: Ticks, Points and Dollars
+How to Add ArcTrader to Your Home Screen
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms ArcTrader How to Sign into ArcTrader How to Sign into ArcTrader
+ArcTrader can be accessed directly through the ArcTrader platform link using your Rithmic login credentials from your DayTraders member dashboard.
+Updated over 2 weeks ago
+Copy for LLM
+Before You Start
+Make sure you have:
+An active DayTraders account
+Your Rithmic username
+Your Rithmic password
+Your Rithmic agreements signed, with Non-Professional selected
+Where to Find Your Rithmic Credentials
+Your Rithmic credentials can be found in your DayTraders member dashboard.
+To locate them:
+Go to: https://daytraders.com/member/dashboard
+Log in to your DayTraders account
+Locate the account you want to trade
+Copy or note your Rithmic username and password
+These credentials are required to sign in to ArcTrader through the Rithmic connection.
+Sign Your Rithmic Agreements
+Before your first login, sign your Rithmic market data agreements. Without them, you won't get market data.
+Open the Rithmic agreements link in your member dashboard.
+Sign in with the same Rithmic username and password.
+Sign all required agreements.
+When asked, choose Non-Professional .
+How to Sign In to ArcTrader
+To sign in:
+Go to: https://arctrader.com/platform/
+On the login screen, select Rithmic
+Enter your Rithmic username
+Enter your Rithmic password
+Click Connect
+Once connected, ArcTrader will load your trading workspace.
+Which System to Select
+The login screen lists more than one system. Select the one that matches your account:
+ArcTrader : accounts created on ArcTrader.com. Sign in with your DT account number (for example, DT-12345-01) and your password.
+Rithmic : accounts that show Rithmic credentials in your member dashboard. Sign in with your Rithmic username and password.
+Crypto : the free ArcTrader Crypto Demo Account. See ArcTrader Crypto Demo Account .
+ArcTrader remembers the last system you used in each browser.
+Important Notes
+Please keep the following in mind:
+Make sure the right system is selected before logging in.
+Use the Rithmic credentials provided inside your member dashboard.
+Enter the username and password exactly as shown.
+Passwords are case-sensitive.
+If your credentials were recently created, allow a few moments before trying again.
+You may not be able to log in during market maintenance: weekends (Friday 5:00 PM to Sunday 6:00 PM ET) and the daily break (5:00 to 6:00 PM ET, Monday to Friday). Access comes back on its own when the market reopens.
+If You Cannot Log In
+If you are unable to connect:
+Confirm that you selected the right system
+Recheck your Rithmic username and password
+Make sure there are no extra spaces when copying your credentials
+Refresh the ArcTrader page
+Try logging out of the DayTraders dashboard and back in
+Confirm your account is active in your dashboard
+If the issue continues, contact support with:
+Your account number
+A screenshot of the login issue
+The system selected on the ArcTrader login screen
+Any error message shown
+​
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Connecting to Rithmic Services
+Can't Login, Rithmic
+ArcTrader Crypto Demo Account
+Connecting VolFix to Rithmic
+Logging In and Credentials
+On this page
+Before You Start
+Where to Find Your Rithmic Credentials
+Sign Your Rithmic Agreements
+How to Sign In to ArcTrader
+Which System to Select
+Important Notes
+If You Cannot Log In

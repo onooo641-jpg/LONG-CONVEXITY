@@ -1,0 +1,11 @@
+Which rules has Solo removed? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo Which rules has Solo removed?
+Which rules has Solo removed?
+Summarises the simplifications for comparison shoppers.
+Copy for LLM
+Solo removes several restrictions that apply on traditional prop firm products. On Solo there is no consistency requirement, no profit concentration rule, no mandatory stop loss, no restriction on trading during low-liquidity hours, and no restriction on high-frequency trading. News trading is permitted with no restrictions.
+This is the trade being tested. The instrument universe is narrower, and in exchange the behavioural ruleset is considerably simpler.
+Account-level risk controls are not removed. Static maximum drawdown, static daily drawdown, margin-based position limits, funded floating drawdown, strike progression, and minimum profitable days all still apply.
+Related Terms: LaunchPad product terms

@@ -1,0 +1,10 @@
+What is Disproportionate Single-Trade Profit Dependency? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies What is Disproportionate Single-Trade Profit Dependency?
+What is Disproportionate Single-Trade Profit Dependency?
+Explains single-trade dependency.
+Copy for LLM
+This rule applies to Instant Funding Standard and Instant Funding Lite only. A condition is identified where, within a Payout Cycle, the single most profitable closed trade contributes 60% or more of the trader’s total positive realised profit.
+It is assessed at Reward Payment Request stage, although a Dashboard indicator may appear earlier. A single large winning trade is not automatically prohibited, but a Reward Payment cycle must not be materially dependent on one winning trade.
+Related Terms: Section 7.15

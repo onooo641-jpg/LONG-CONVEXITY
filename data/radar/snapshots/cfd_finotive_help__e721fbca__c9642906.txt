@@ -1,0 +1,19 @@
+How many Rapid Resets can I purchase? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets How many Rapid Resets can I purchase?
+How many Rapid Resets can I purchase?
+Explains how Rapid Reset usage limits may vary by account, stage and trader profile.
+Copy for LLM
+Rapid Reset limits may vary by trader, account, and account stage.
+Finotive may limit the number of Rapid Resets available by reference to:
+Account.
+Account stage.
+Account size.
+Trader profile.
+Period of time.
+Total active allocation.
+Previous Rapid Reset usage.
+Receiving one Rapid Reset offer does not guarantee that another offer will be made if the new account later ends.
+Any applicable limit will be displayed in your Dashboard or communicated before purchase. Rapid Reset limits are separate from the limits that apply to Account Refreshes.
+Related Terms: Section 8.7.6

@@ -1,0 +1,10 @@
+When do I receive account access after purchase? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Purchasing Your Account When do I receive account access after purchase?
+When do I receive account access after purchase?
+Explains post-checkout access path.
+Copy for LLM
+After successful purchase, your account and trading credentials may become available in the Dashboard. However, the trading account may remain disabled until the Trader Agreement and required KYC or verification steps are complete.
+If KYC, payment ownership, sanctions screening, or compliance review is required, access may be delayed until those checks are complete.
+Related Terms: Sections 5, 6.1, and 6.2

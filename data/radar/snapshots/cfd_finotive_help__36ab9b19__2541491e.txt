@@ -1,0 +1,25 @@
+How many Minimum Profitable Days do I need? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls How many Minimum Profitable Days do I need?
+How many Minimum Profitable Days do I need?
+Table of MPDs.
+Copy for LLM
+Account / stageMinimum Profitable Days
+1-Step Challenge - Challenge stage
+3
+2-Step Challenge - Phase 1
+2
+2-Step Challenge - Phase 2
+2
+1-Step Pro - Pro Challenge stage
+3
+2-Step Pro - Phase 1
+2
+2-Step Pro - Phase 2
+2
+Instant Funding Lite
+5
+Instant Funding Standard
+0
+Related Terms: Section 7.21

@@ -1,4 +1,4 @@
-Alpha Futures Plans Compared: Zero vs Standard vs Advanced vs Direct (2026 Update) | Alpha Futures
+Alpha Futures Plans Compared (2026): Which Plan Fits You?
 OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · DIRECTBOGO 25K Direct: buy 1, get 1 free + 50% off 25K Direct BOGO
 Home
 About
@@ -51,17 +51,19 @@ Contact Us
 Help Center
 Start Evaluation
 Sign In
-Alpha Futures Plans Compared: Zero vs Standard vs Advanced vs Direct (2026 Update)
-By the Alpha Futures Team · Updated September 28, 2026
-Updated September 28, 2026: The active lineup is Zero, Standard, Advanced, and Direct. Premium was discontinued in July 2026. Confirm live prices and rules on the pricing page before checkout.
-All Alpha Futures accounts use simulated funds. Zero, Standard, and Advanced start with a one-step evaluation; Direct starts on a Qualified Account without an evaluation. Each plan has different consistency and risk rules, so compare the stage you are buying as well as the headline account size.
+Alpha Futures Plans Compared (2026): Which Plan Fits You?
+By the Alpha Futures Team · Updated December 17, 2026
+Choose Zero for the lowest monthly price and no evaluation consistency rule, Standard for the cheapest 50K and 100K evaluations, or Advanced for no consistency rule once Qualified. Choose Direct to skip the evaluation, or Static for a one-time fee and a drawdown that does not trail while that limited release is open.
+Updated December 17, 2026: The active lineup is Zero, Standard, Advanced, Direct, and Static. Static is a limited release (OPS 003), sold while it is open. Premium was discontinued in July 2026. Confirm live prices and rules on the pricing page before checkout.
+All Alpha Futures accounts use simulated funds. Zero, Standard, Advanced, and Static start with a one-step evaluation; Direct starts on a Qualified Account without an evaluation. Each plan has different consistency and risk rules, so compare the stage you are buying as well as the headline account size.
 Active Alpha Futures plans
 Plan Starting price shown on site Evaluation consistency Qualified consistency
 Zero $89/month for 25K None 40% between performance fee requests
 Standard $129/month for 50K 50% 40% between performance fee requests
 Advanced $209/month for 50K 40% None
 Direct $349 for 25K Qualified No evaluation 20% for performance fee eligibility
-These are entry prices displayed on the Alpha Futures pricing page when this article was updated. Other sizes cost more. Check the live plan card and checkout for the current fee and limits.
+Static $70 one-time for 5K None None
+These are entry prices displayed on the Alpha Futures pricing page when this article was updated. Static is sold on the OPS 003 page while it is open. Other sizes cost more. Check the live plan card and checkout for the current fee and limits.
 How to choose
 Zero: simplest evaluation consistency
 Zero has no evaluation consistency rule, so one strong session may meet the profit target if all other rules are satisfied. Zero has a Daily Loss Guard and a 40% consistency rule on the Qualified Account. Since December 2026 you can remove the Daily Loss Guard with the optional No DLL add-on . See the Zero plan .
@@ -70,14 +72,16 @@ Standard has a 50% evaluation consistency rule and 40% Qualified consistency. Th
 Advanced: no qualified consistency rule
 Advanced has a 40% evaluation consistency rule and no consistency rule once Qualified. It has no preset Daily Loss Guard and a higher performance fee cap than the lower-priced plans. See the Advanced plan .
 Direct: skip the evaluation
-Direct begins with a Qualified Account. It has a 20% consistency rule for performance fee eligibility and its own profit targets, loss limits, and payout caps. It is a different purchase path from an evaluation; review the Direct plan before choosing.
+Direct begins with a Qualified Account. It has a 20% consistency rule for performance fee eligibility and its own profit targets, loss limits, and performance fee caps. It is a different purchase path from an evaluation; review the Direct plan before choosing.
+Static: one-time fee and a fixed drawdown
+Static is a limited Alpha OPS release (OPS 003), sold while it is open. You pay once: $70, $110, or $190 for 5K, 10K, or 15K, or $35, $55, or $95 with the code STATIC. It has a one-step evaluation, then a Qualified Account. The Maximum Loss Limit is $200, $400, or $600 and does not trail. There is no Daily Loss Guard, no consistency rule, and no news trading rule. Read our Static plan guide .
 Frequently asked questions
 Which Alpha Futures plans are currently available?
-Zero, Standard, Advanced, and Direct are shown on the current pricing page. Premium was discontinued in July 2026.
+Zero, Standard, Advanced, and Direct are shown on the current pricing page. Static is a limited release (OPS 003), sold on its own page while it is open. Premium was discontinued in July 2026.
 Which plan has no evaluation consistency rule?
-Zero has no evaluation consistency rule. Direct has no evaluation stage. Standard evaluations use 50%, and Advanced evaluations use 40%.
+Zero and Static have no evaluation consistency rule. Direct has no evaluation stage. Standard evaluations use 50%, and Advanced evaluations use 40%.
 Which Qualified Account has no consistency rule?
-Advanced has no Qualified consistency rule. Zero and Standard use 40% between performance fee requests, and Direct uses 20% for performance fee eligibility.
+Advanced and Static have no Qualified consistency rule. Zero and Standard use 40% between performance fee requests, and Direct uses 20% for performance fee eligibility.
 Are these live brokerage accounts?
 No. Evaluation and Qualified Accounts use simulated funds; eligible performance fees are based on simulated results. Outcomes are not guaranteed.
 Read each plan card before purchasing.
@@ -87,11 +91,11 @@ Exclusive Welcome Offer
 Subscribe to Alpha Futures emails for an exclusive welcome offer, trader insights, product updates and discounts. Enter your email to stay one step ahead. You can unsubscribe at any time.
 Thank you for signing up to our newsletter
 Oops! Something went wrong while submitting the form.
-315,329
+325,816
 Qualified Analysts
 1.1Million+
 Traders
-$110M
+$120M
 Performance Fees Paid
 Quick Links
 Home About How it works

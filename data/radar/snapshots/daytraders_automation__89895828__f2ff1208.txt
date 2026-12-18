@@ -1,8 +1,9 @@
-Connecting to Rithmic Services | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connecting to Rithmic Services | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -33,7 +34,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms General Platform information Connecting to Rithmic Services Connecting to Rithmic Services
 Getting connected to your trading accounts with the various 3rd Party Trading Platforms that connect to the Rithmic DMA.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Copy for LLM
 Rithmic accounts are designed to work exclusively with the Rithmic DMA broker that enables a variety of 3rd party trading platforms. To log in and start trading, follow these steps:
 Ensure that you have a Rithmic account type.
@@ -50,9 +51,9 @@ Please note these methods are not officially supported by our platform and shoul
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connect BookMap to Rithmic
+Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
-How to Sign into ArcTrader
-Connecting VolFix to Rithmic
+Onyx Platform FAQ (Rithmic-Powered)
 Supported Platforms
 On this page
 Connecting on a Mac:

@@ -1,0 +1,24 @@
+Core Risk Rules & Exposure Controls | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls
+Core Risk Rules & Exposure Controls
+Daily Drawdown, Maximum Drawdown, Floating Drawdown, Notional Volume, Minimum Profitable Days, weekend holding, and resets.
+What are the main risk rules?
+What is Daily Drawdown?
+What are the Daily Drawdown limits?
+What is Maximum Drawdown?
+What are the Maximum Drawdown limits?
+What is Floating Drawdown?
+How does Floating Drawdown work on Instant Funding?
+How does Floating Drawdown work during Challenge or Pro Challenge?
+How does Floating Drawdown work on Funded Challenge and Funded Pro?
+What is the Notional Volume Limit?
+What are the Notional Volume limits?
+What happens if I breach Notional Volume?
+What is a Minimum Profitable Day?
+How many Minimum Profitable Days do I need?
+Do Minimum Profitable Days shorten my payout cooldown?
+What is the Weekend Holding rule?
+What is an Account Reset?
+What is an Account Refresh?

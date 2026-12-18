@@ -1,0 +1,10 @@
+Can I use an EA or trade copier? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Starting to Trade Can I use an EA or trade copier?
+Can I use an EA or trade copier?
+Introduces tool use early in journey.
+Copy for LLM
+You may use commercial trade copier tools to copy your own trades between accounts if you genuinely own and control the master account, strategy, and trading decisions.
+You may use Expert Advisors only where they are genuinely developed, owned, and controlled by you. Copying from third-party accounts, signal providers, shared masters, account managers, challenge-passing services, or third-party groups is prohibited.
+Related Terms: Section 7.10

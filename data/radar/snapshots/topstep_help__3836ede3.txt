@@ -137,7 +137,9 @@ Shoulder Tap Express Funded Account
 A Shoulder Tap XFA is a simulated funded account created after a call down from Live. Part of the LFA risk framework — a structured path back to Live trading if needed. Call-back is discretionary, based on overall trading behavior. Learn more →
 Live Funded Account FAQs
 Can I decline the invitation to move to Live and stay in my XFA?
-No. Once the Live Team determines you're ready, your options are to move to Live or close your Express Funded Account.
+Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage or Final Payout to Cash Out. Learn more here !
+​
+Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
 How long does it take to create a Live Funded Account?
 7 to 10 business days. Topstep will notify you as soon as it's ready.
 How is my Live Funded Account size determined if I haven't received any Payouts yet?
@@ -173,11 +175,11 @@ Can I have Trading Combines while I have a Live Funded Account?
 Yes. You can have Trading Combines while actively trading a Live Funded Account. The restriction is only on activation — a passed Trading Combine cannot be activated into an Express Funded Account while your Live Funded Account is active. That option becomes available again if the Live Funded Account is lost.
 Tip: You can duplicate trades across multiple accounts using a trade copier. Learn more here .
 Related Articles
+What is the Maximum Loss Limit?
 Express Funded Account™ Parameters
 Topstep Payout Policy
 Live Funded Account Call Up and Call Down Process
 What is a Pro Account?
-Topstep Labs
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

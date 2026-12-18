@@ -1,0 +1,10 @@
+What is the Dashboard used for? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility What is the Dashboard used for?
+What is the Dashboard used for?
+Explains Dashboard purpose.
+Copy for LLM
+The Dashboard is the main account management portal. It may show account status, credentials, KYC, Finotive Pay access, Reward Payment Requests, rule visibility, key metrics, account performance, and relevant account tools.
+The Dashboard is designed to help traders understand where they stand before progression or Reward Payment review. However, the Terms remain the controlling document.
+Related Terms: Sections 1.6, 2, and 7.1

@@ -1,0 +1,49 @@
+New Dashboard Update: Softbreach, Suspensions, and Breach | WSFunded Skip to main content
+Discord Instagram Twitter English Français Italiano Português Español English
+Discord Instagram Twitter English Français Italiano Português Español English
+Search for articles...
+All Collections
+What is allowed and what is not allowed
+New Dashboard Update: Softbreach, Suspensions, and Breach
+New Dashboard Update: Softbreach, Suspensions, and Breach
+Updated over 2 weeks ago
+New Dashboard Update: Softbreach, Suspensions, and Breach
+What is a softbreach?
+A softbreach is an automatic warning generated when a user violates certain operational rules.
+​
+It does not imply immediate disqualification or a breach, but it may trigger temporary suspensions or, if repeated, escalate into a breach.
+​
+Can a softbreach lead to a breach?
+Yes.
+​
+The repetition of softbreaches may result in your account being considered in breach according to internal policies.
+​
+In other words, although a single softbreach is not a breach, the accumulation of several can affect your account status.
+⚠️ News-related softbreach (funded accounts only)
+​
+When is a news softbreach generated?
+​
+It is generated when trading during restricted news events that are not allowed for funded accounts.
+​
+What happens if I accumulate news softbreaches?
+​
+If you only have 1 news softbreach and your trade reaches Take Profit or is manually closed in profit, the profit will be deducted from your earnings.
+​
+However, when requesting your payout, you WILL still be able to withdraw.
+(Only the affected trade is deducted, not your total profits or your eligibility for payout.)
+📏 Operational rule softbreaches
+​
+1️⃣ 2-minute Stop Loss rule
+You must place a Stop Loss within the first two minutes after opening a trade.
+If you do not, you will receive a warning.
+In evaluation phase: only a warning.
+2️⃣ Trading idea 50% daily drawdown risk rule
+The trade must follow the trading idea risk rule of not exceeding 50% of the daily drawdown.
+​
+If this rule is violated, you will receive a warning:
+In evaluation phase: only a warning.
+In funded accounts: the first softbreach cancels the payout & the account if it directly violates the 50% daily drawdown risk rule. This applies to Classic, Ultra, Rapid, Elite & Stellar accounts. For Instant accounts, the rule is 1% risk per trading idea or failure to follow trading idea criteria.
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+WSFunded
+By WSFunded
+We run on Intercom

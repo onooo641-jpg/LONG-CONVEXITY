@@ -15,8 +15,6 @@ ES
 VI
 Log in to FTMO
 Don't have a profile yet? Create a profile
-Recaptcha Error
-There was a problem loading the reCAPTCHA widget, possibly due to network issues. Please try again later.
 Security check
 The security check could not be loaded, possibly due to network issues or a content blocker. Please reload the page and try again.
 Email

@@ -1,0 +1,11 @@
+What is the maximum drawdown on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo What is the maximum drawdown on Solo?
+What is the maximum drawdown on Solo?
+Explains the 10% static max drawdown and hard breach consequence.
+Copy for LLM
+Solo has a 10% Static Maximum Drawdown. It is static, not trailing, and it applies in Phase 1, Phase 2, and funded status.
+Breaching the Static Maximum Drawdown is a Hard Breach. The account is closed immediately.
+Hard drawdown breaches sit outside the strike system. They do not receive a strike-based restart.
+Related Terms: LaunchPad product terms

@@ -19,15 +19,15 @@ FAQ
 Elite
 Elite drawdown, daily loss limit and contracts
 How the Max Loss Limit trails and locks, and how contract scaling works.
-Updated October 18, 2026
+Updated December 18, 2026
 End of Day trailing
 Balance
 Max Loss Limit (floor)
 Example: 50K Elite, $2,000 Max Loss Limit. The floor moves only at the daily close, never on a losing day, and locks at $50,100. End of Day trailing drawdown
 The Max Loss Limit is based on your closed balance at the end of each trading day.
 A profitable day can move it up. A losing day leaves it where it is. Intraday swings and open profit never move it.
-25K: once the account has made $1,000 of profit, the floor locks at $25,000 and stops trailing.
-50K, 100K, 150K: the floor locks at $100 above the starting balance.
+Evaluation: on every size the floor keeps following your best end-of-day close. It never stops trailing.
+Elite Account (funded): the floor stops trailing at $25,100 (25K), $50,100 (50K), $100,000 (100K) or $150,000 (150K).
 Close a day at or below the Max Loss Limit and the account is breached. A breach is final: reset the account or start a new challenge.
 Daily loss limit
 You choose at checkout, on every size: no daily loss limit (the default), or a soft-lock daily loss limit of $600 (25K), $1,200 (50K), $1,800 (100K) or $2,700 (150K). Choosing it lowers the price.

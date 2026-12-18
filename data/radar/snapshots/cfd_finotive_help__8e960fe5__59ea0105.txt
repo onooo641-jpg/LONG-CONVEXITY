@@ -1,0 +1,10 @@
+Can I use the Free Trial Account to test the Dashboard rules? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding Can I use the Free Trial Account to test the Dashboard rules?
+Can I use the Free Trial Account to test the Dashboard rules?
+Explains trial usefulness and limits.
+Copy for LLM
+Yes, where available, the trial can help you understand the Dashboard layout, trading platform, simulated conditions, and how key account metrics may be displayed.
+The trial may not include every paid account feature, every rule setting, every account type, Reward Payment functionality, or the exact conditions of your chosen paid account. Always check the rules of the paid account you purchase.
+Related Terms: Sections 1.6, 6, and 7

@@ -1,0 +1,10 @@
+What instruments can I trade? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Starting to Trade What instruments can I trade?
+What instruments can I trade?
+General explanation of instrument availability.
+Copy for LLM
+Available instruments depend on the Trading Platform, account type, symbol availability, market hours, liquidity, platform settings, and Finotive risk controls.
+Finotive may amend symbol availability, margin, commissions, leverage, or trading conditions at any time for market, liquidity, operational, compliance, or risk reasons.
+Related Terms: Sections 6.1, 6.3, 6.4, and 21.1

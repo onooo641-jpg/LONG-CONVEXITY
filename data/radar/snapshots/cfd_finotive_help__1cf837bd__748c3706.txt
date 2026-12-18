@@ -1,0 +1,10 @@
+What is the daily drawdown on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo What is the daily drawdown on Solo?
+What is the daily drawdown on Solo?
+Explains the 5% static daily drawdown and hard breach consequence.
+Copy for LLM
+Solo has a 5% Static Daily Drawdown. It applies in Phase 1, Phase 2, and funded status.
+Breaching the Static Daily Drawdown is a Hard Breach. The account is closed immediately, and like the Static Maximum Drawdown it sits outside the strike system.
+Related Terms: LaunchPad product terms

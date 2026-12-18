@@ -1,0 +1,11 @@
+Can I share my account with someone else? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Registering & Account Setup Can I share my account with someone else?
+Can I share my account with someone else?
+Explains access sharing and account security.
+Copy for LLM
+No. Dashboard and Trading Platform credentials are personal, non-transferable, and must not be shared.
+You are responsible for safeguarding your email, password, devices, two-factor authentication, payment methods, and all activity on the account. If credentials are compromised, you must notify Finotive immediately.
+Shared access, device overlap, IP overlap, or account-control concerns may result in Enhanced KYC, Manual Review, Reward Payment delay, account restriction, or account closure.
+Related Terms: Sections 6.2, 7.19, 16, and 18.1

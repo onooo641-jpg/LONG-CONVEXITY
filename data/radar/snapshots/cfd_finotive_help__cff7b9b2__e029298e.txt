@@ -1,0 +1,10 @@
+What data does Finotive process for verification and monitoring? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trader Agreement, KYC & Verification What data does Finotive process for verification and monitoring?
+What data does Finotive process for verification and monitoring?
+Summarises privacy-related processing.
+Copy for LLM
+Finotive may process KYC data, payment ownership checks, identity documents, IP/device/location data, browser/device fingerprints, platform access, account activity, support interactions, Dashboard metrics, and risk flags.
+This may be used for account administration, fraud prevention, sanctions compliance, AML controls, platform integrity, risk management, enforcement, customer support, and legal purposes.
+Related Terms: Sections 15.1 and 15.2

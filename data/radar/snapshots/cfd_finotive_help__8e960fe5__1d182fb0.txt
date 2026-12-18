@@ -1,0 +1,11 @@
+What is a Reward Payment? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding What is a Reward Payment?
+What is a Reward Payment?
+Explains the Terms wording for payouts.
+Copy for LLM
+A Reward Payment is a contractual payment from eligible simulated profits in a Simulated Funded Account. In trader-facing conversations, this may still be called a payout.
+A Reward Payment is not a withdrawal of client money, not a return from live trading, and not a deposit repayment. It is subject to the Terms, account rules, KYC, compliance review, Finotive Pay terms, open-position requirements, and Finotive approval.
+If a trader or support article says payout, it should be understood as a Reward Payment under the Terms.
+Related Terms: Sections 2 and 12

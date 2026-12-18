@@ -1,0 +1,10 @@
+Why is only one LaunchPad product available at a time? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad Why is only one LaunchPad product available at a time?
+Why is only one LaunchPad product available at a time?
+Explains the single active experiment rule.
+Copy for LLM
+Only one LaunchPad product can be in an active purchase state at any time. Running a single experiment at a time keeps the data clean, keeps the rules easy to communicate, and keeps Finotive's exposure to any one untested concept controlled.
+Previous experiments may still be visible in the LaunchPad area marked as completed, closed, archived, or coming soon, but they cannot be purchased.
+Related Terms: LaunchPad product terms

@@ -1,0 +1,10 @@
+What is the difference between Challenge and Instant Funding? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account What is the difference between Challenge and Instant Funding?
+What is the difference between Challenge and Instant Funding?
+Compares evaluation vs direct-access funded accounts.
+Copy for LLM
+Challenge accounts require the trader to complete one or two evaluation phases before becoming eligible for Simulated Funded Status. Instant Funding accounts do not have a Challenge Phase or staged profit target.
+Instant Funding accounts are still simulated accounts and remain subject to all account rules, risk limits, Reward Payment requirements, prohibited strategy rules, and compliance checks.
+Related Terms: Sections 4, 8, and 9

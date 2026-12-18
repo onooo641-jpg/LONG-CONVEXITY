@@ -2,7 +2,7 @@ Zero-fee Equities, FX, Commodities, and Crypto Trading | Paradex | Documentation
 Search /
 Ask AI
 Join Community Start Trading
-Home Overview $DIME Trading Risk & Liquidations VTFs Paradex Chain Ecosystem REST API WebSocket API Agentic AI Hub Release Notes
+Home Overview $DIME Trading Risk & Liquidations VTFs Paradex Chain Ecosystem Builders REST API WebSocket API Agentic AI Hub Release Notes
 Skip to navigation
 Zero-fee Equities FX Commodities Crypto
 Trade perps, options and spot from a unified account with zero fees and full privacy. Open 24/7.
@@ -32,8 +32,8 @@ Trade on Paradex Get started trading perps, spot, options, and vaults.
 Privacy Spot Options VTFs
 Getting started → Bridges and on-ramps → Placing orders → Margin and risk → Trading fees →
 Build on Paradex Integrate with the API, build bots, or deploy on Paradex Chain.
-Python SDK REST API WebSocket API CLI MCP
-API authentication → API quick start → Paradex Chain RPC → Testnet guide → Code samples →
+Python SDK REST API WebSocket API CLI MCP Builder Codes
+Builder Codes: earn fees on your users’ orders → API authentication → API quick start → Paradex Chain RPC → Testnet guide → Code samples →
 Explore more
 Risk and Liquidations
 Margin system, funding, price bands, and deleveraging mechanics.
@@ -48,6 +48,6 @@ Community content, wallets, cross-chain bridges, and price oracles.
 Paradex Chain
 Paradex’s own appchain on Starknet. Explore the architecture and RPC access.
 Built with
-Home Overview $DIME Trading Risk & Liquidations VTFs Paradex Chain Ecosystem REST API WebSocket API Agentic AI Hub Release Notes
+Home Overview $DIME Trading Risk & Liquidations VTFs Paradex Chain Ecosystem Builders REST API WebSocket API Agentic AI Hub Release Notes
 What is Paradex?
 What is Paradex?

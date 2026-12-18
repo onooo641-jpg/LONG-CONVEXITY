@@ -118,6 +118,8 @@ Premium programme
 Join the top performers
 Scaling plan
 Grow up to $2M
+Refer & Save
+Invite friends and save together
 Start FTMO Challenge
 Start now
 = 1024) && activeItem === 'futures'"
@@ -240,6 +242,7 @@ Grow
 Trading Psychology
 Premium programme
 Scaling plan
+Refer & Save
 Futures
 New
 Get Started
@@ -416,6 +419,7 @@ The Profit Target is calculated as a percentage of your Initial Simulated Capita
 10% for the FTMO Challenge
 5% for the Verification
 This rule applies to both phases (FTMO Challenge and Verification) of the FTMO Challenge: 2-Step . There is no Profit Target on the subsequent FTMO Account (2-Step).
+For the FTMO Challenge: 2-Step, Swing account type, purchased on 17/12/26 or later by traders from selected countries, as shown in the order form at checkout, the Profit Target is 10% in the FTMO Challenge and 6% in Verification.
 Example
 Example for a $100,000 account:
 FTMO Challenge:
@@ -432,6 +436,7 @@ the Maximum Daily Loss Amount , which is 5% of the Initial Simulated Capital.
 On the first day of trading, the account balance used for this calculation is the Initial Simulated Capital.
 This calculated limit remains in effect until the next recalculation at 00:00 CE(S)T of the following day.
 This rule applies to both phases (FTMO Challenge and Verification) of the FTMO Challenge: 2-Step as well as the subsequent FTMO Account (2-Step) .
+For the FTMO Challenge: 2-Step, Swing account type, purchased on 17/12/26 or later by traders from selected countries, as shown in the order form at checkout, the Max Daily Loss is 3% in the FTMO Challenge, Verification and the subsequent FTMO Account (2-Step).
 Example
 Example for a $100,000 account:
 Limit for Day 1 :

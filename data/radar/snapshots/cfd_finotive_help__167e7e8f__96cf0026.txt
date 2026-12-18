@@ -1,0 +1,10 @@
+Can Finotive reverse or decline a payment? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Purchasing Your Account Can Finotive reverse or decline a payment?
+Can Finotive reverse or decline a payment?
+Explains fraud/payment controls.
+Copy for LLM
+Yes. Finotive may decline, reverse, restrict, or review a payment where it suspects fraud, unauthorised use, third-party payment, chargeback risk, sanctions issues, payment-provider concerns, or other compliance concerns.
+Payment issues may also affect Reward Payments, account access, refunds, and continued use of Services.
+Related Terms: Sections 5.2, 12.2, 12.4, 16.1, 16.2, and 16.3

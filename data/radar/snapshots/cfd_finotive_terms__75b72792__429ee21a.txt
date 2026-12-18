@@ -1,0 +1,398 @@
+Reglas y objetivos de trading | Límites de drawdown de Finotive Funding
+{
+$nextTick(() => {
+const navigationHeight =
+document.getElementById('navigation').clientHeight
+$watch('mobileOpen', () => {
+const promoBanner = document.getElementById('promoBanner')
+$refs.mobileMenu.style.maxHeight = `calc(100vh - ${navigationHeight}px - ${promoBanner?.clientHeight || 0}px)`
+})
+})
+}
+"
+>
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Cuentas
+Descripción general
+Todos los tipos de cuenta de un vistazo.
+Comparar
+Compara cuentas lado a lado.
+Planes
+Reto
+Opera para obtener financiamiento.
+Solo FX
+Nuevo
+Solo Forex. 3 reglas desactivadas.
+Instantáneo
+Comienza a operar al instante.
+Pro
+Cuentas avanzadas para profesionales.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Transparencia
+Pagos
+Pagos verificados de traders.
+Reseñas
+Reseñas reales de traders.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Trading
+Descripción general
+Elementos esenciales del trading.
+Reglas de Trading
+Reglas de trading de cuentas.
+Lanzamientos
+Afiliados
+Símbolos
+Preguntas
+ES
+العربية
+English
+Bahasa Melayu
+Iniciar sesión
+Obtén fondeo
+ES
+العربية
+English
+Bahasa Melayu
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Cuentas
+Descripción general
+Todos los tipos de cuenta de un vistazo.
+Comparar
+Compara cuentas lado a lado.
+Planes
+Reto
+Opera para obtener financiamiento.
+Solo FX
+Nuevo
+Solo Forex. 3 reglas desactivadas.
+Instantáneo
+Comienza a operar al instante.
+Pro
+Cuentas avanzadas para profesionales.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Transparencia
+Pagos
+Pagos verificados de traders.
+Reseñas
+Reseñas reales de traders.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Trading
+Descripción general
+Elementos esenciales del trading.
+Reglas de Trading
+Reglas de trading de cuentas.
+Lanzamientos
+Afiliados
+Símbolos
+Preguntas
+Iniciar sesión
+Obtén fondeo
+Reglas de trading
+Nuestras reglas siguen un trading profesional y responsable. Todas las reglas están en tu panel, se actualizan en tiempo real y se comprueban automáticamente, así que las revisiones del reto y de los pagos son rápidas.
+Reto
+Una evaluación sencilla con objetivos de beneficio claros y reglas de riesgo definidas.
+Un Paso
+Dos Pasos
+Solo FX
+Un Paso Solo
+Instant Funding
+Sáltate la evaluación y recibe tus beneficios a las pocas horas de abrir una cuenta.
+Standard
+Lite
+Standard Solo
+Pro
+Supera nuestro reto clásico y recibe además un salario mensual por operar con consistencia.
+Un Paso
+Dos Pasos
+Objetivos Dos Pasos
+Supera la Fase Uno y la Fase Dos y luego opera la cuenta fondeada.
+Mostrar importes para
+$2.5K
+$5K
+$10K
+$25K
+$50K
+$100K
+$200K
+1
+Fase Uno
+Paso 1 de 2
+Objetivo de beneficio
++7.5%
+$7,500 de beneficio
+Para superar
+2 días con beneficio
+No recibir ninguna falta
+Límites
+Drawdown diario
+4.5%
+$4,500 al día
+Drawdown máximo
+9%
+Mínimo $91,000
+Superar
+2
+Fase Dos
+Paso 2 de 2
+Objetivo de beneficio
++5%
+$5,000 de beneficio
+Para superar
+2 días con beneficio
+No recibir ninguna falta
+Límites
+Drawdown diario
+4.5%
+$4,500 al día
+Drawdown máximo
+9%
+Mínimo $91,000
+Superar
+Fondeada
+Cuando quieras · reparto hasta el 95%
+Objetivo de beneficio
+N/D
+Pago mínimo del 1%
+Pagos
+2 días con beneficio
+No recibir ninguna falta
+Límites
+Drawdown diario
+4.5%
+$4,500 al día
+Drawdown máximo
+9%
+Mínimo $91,000
+Reglas de faltas
+2
+Reglas recuperables
+2
+5 faltas = cierre de la cuenta
+Corrígelo antes de pedir un pago
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Drawdown flotante
+El beneficio flotante combinado de cada símbolo puede caer hasta −2% del balance inicial de la cuenta en las cuentas Reto, o −1.5% en las cuentas Instant. En las cuentas Instant, la primera vez es solo un aviso.
+2%
+$2,000 por símbolo
+Cómo se mide
+Drawdown flotante
+XAU/USD
+Incumplimiento
+P&L abierto
+−$2,000
+Drawdown flotante
+2%
+Límite
+−$2,000
+Margen restante
+$0
+$0
+Incumplimiento
+Límite −$2,000
+P&L abierto, todas las operaciones de XAU/USD
+Límite, 2% del balance inicial
+Por ejemplo
+En una cuenta de $100K con un balance inicial de $100,000, tienes 2 posiciones abiertas en XAUUSD con un P&L flotante combinado de −$3,000. Eso equivale a un drawdown flotante del 3% en las posiciones de XAUUSD combinadas. Supera el límite de cualquier cuenta (2% en Reto, 1.5% en Instant), así que sería un incumplimiento.
+Qué ocurre
+En estado fondeado, si la cuenta sufre más de un 2% de drawdown flotante en cualquier símbolo, se emite una falta y el siguiente pago se reduce a un reparto del 10%.
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Volumen nocional
+El volumen abierto total de todas las posiciones abiertas no debe superar el 1,250% del balance de la cuenta.
+1,250%
+$1,250,000 abiertos a la vez
+En tu panel
+Volumen nocional
+Seguro
+500%
+/1,250%
+750% disponible
+XAU/USD
+225%
+GBP/JPY
+150%
+EUR/USD
+125%
+Por ejemplo
+En una cuenta de $100K tus operaciones abiertas pueden sumar hasta $1,250,000. Una nueva operación que lleve el total a $1,300,000 es un incumplimiento, aunque el margen lo permita.
+Qué ocurre
+Durante el reto, superar el límite de volumen nocional supone una falta y un reinicio de la cuenta si está en beneficio. Si la cuenta no está en beneficio, no se reinicia hasta que alcance el balance inicial. En estado fondeado, si superas el límite de volumen nocional, se emite una falta y el siguiente pago se reduce a un reparto del 10%.
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Trading de alta frecuencia
+Menos del 20% de tu beneficio puede venir de operaciones mantenidas menos de 2 minutos.
+20%
+del beneficio, menos de 2 minutos
+En tu panel
+Trading de alta frecuencia
+Aviso
+12%
+/ 20% máx.
+Operaciones de menos de 2 minutos
+12%
+$960
+Operaciones más largas
+88%
+$7,040
+Por ejemplo
+Has ganado $3,500 en este ciclo y $1,050 (30%) vienen de operaciones mantenidas menos de 2 minutos. Gana más con operaciones más largas para bajar del 20%.
+Qué ocurre
+Si pides un pago mientras está activa, recibes una falta y ese pago baja al 10%. En la Fase Uno y Dos solo aparece en tu informe de progreso.
+Conviene saber
+Se comprueba cuando tienes 10 o más operaciones cerradas en el ciclo.
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Abuso de liquidez
+Menos del 20% de tu beneficio puede venir de operaciones abiertas y cerradas de 21:00 a 22:59 UTC.
+20%
+del beneficio, de 21:00 a 22:59 UTC
+En tu panel
+Abuso de liquidez
+Seguro
+Franja de baja liquidez
+21:00
+→
+22:59
+UTC
+Todos los instrumentos
+21:00
+22:59
+00:00
+03:00
+06:00
+09:00
+12:00
+15:00
+18:00
+21:00
+24:00
+Beneficio obtenido en la franja · $640 / $8,000
+8% · Límite máximo 20%
+Por ejemplo
+Has ganado $2,000 en este ciclo y $600 (30%) vienen de operaciones abiertas y cerradas entre las 21:00 y las 22:59 UTC. Operar la sesión asiática en sí está permitido.
+Qué ocurre
+Si pides un pago mientras está activa, recibes una falta y ese pago baja al 10%.
+Una sola franja
+La misma franja se aplica a todos los instrumentos, incluidos los índices asiáticos.
+Conviene saber
+Dos formas de seguir
+Reinicio de la cuenta
+Solo reto
+¿Has incumplido una regla de faltas en tu reto? Vuelve a empezar desde el balance inicial en lugar de perder la cuenta.
+Cuándo
+Tras incumplir una regla de faltas
+Recibes
+De vuelta a $100,000
+Renovación de la cuenta
+Solo fondeada
+De pago
+¿Estás cerca de tu drawdown máximo en una cuenta fondeada? Paga una vez para reiniciarla con condiciones nuevas.
+Cuándo
+A menos del 10% del drawdown máximo
+Recibes
+Un nuevo comienzo, el mismo plan
+Comienza a operar con Finotive hoy
+Ya sea que estés empezando o escalando tu carrera de trading, la prueba está aquí. ¡Finotive cumple!
+Comienza a operar ahora
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+x-show="contactModal"
+x-transition
+x-cloak
+x-trap.noscroll="contactModal"
+@keydown.escape.window="contactModal = false"
+x-on:open-contact-modal.window="contactModal = true"
+x-on:close-contact-modal.window="contactModal = false"
+style="will-change: transform, opacity; transform: translateZ(0); backface-visibility: hidden; isolation: isolate"
+>
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+>
+Nos pondremos en contacto
+Gracias.
+Tu solicitud de llamada se ha enviado correctamente.
+Un miembro de nuestro equipo se pondrá en contacto contigo en breve.
+Solicita una llamada
+Dirección
+Sede central
+Finotive Funding Technologies Limited
+Innovation One Building, Nivel 2
+DIFC, Dubái, Emiratos Árabes Unidos
+Contáctanos:
+[email protected]
+Acepto la Política de privacidad
+Tu información se mantiene confidencial y solo se utilizará para contactarte.
+Solicitar llamada
+Enviando...
+Opera de forma inteligente.
+Opera con Finotive .
+Dirección
+Finotive Funding Technologies Limited Innovation One Building, Nivel 2 DIFC, Dubái, Emiratos Árabes Unidos
+Explorar
+Cuentas
+Pagos
+Reseñas
+Preguntas
+Empleo
+Legal
+Términos y Condiciones
+Política de privacidad
+Política de cookies
+Solicita una llamada
+[email protected]
+Finotive Funding is a trading name of Finotive Funding Technologies Limited (Company Number: 11088), having its registered office at Innovation One Building, Level 2, DIFC, Dubai, UAE, and VAT Registration Number 105195257800003. Finotive Funding Technologies Limited forms part of the Finotive One group of companies.
+Finotive Funding is a proprietary trading firm and does not provide investment services, investment advice, brokerage accounts, or accept capital deposits. Finotive Funding does not provide any of the investment services listed under the Capital Market Undertakings Act No. 256/2004 Coll. Trading platforms are powered by Finotive Markets LLC . By signing up to Finotive Funding, you agree to the terms and conditions of Finotive Funding , as well as the terms and conditions of the brokerage, Finotive Markets LLC .
+All information made available on this site is intended solely for educational and evaluative purposes in relation to trading on financial markets and does not constitute, and should not be construed as, investment advice, investment recommendations, business recommendations, analysis of investment opportunities, or any similar general recommendation in relation to the trading of financial instruments. Trading in financial markets is a high-risk activity, and you should never risk more than you can afford to lose.
+Payments relating to services provided by Finotive One entities may be received, administered, and processed by Finotive Pay (CY) Limited (Company Number: HE475209), having its registered office at 228 Archbishop Makarios III Ave, Agios Pavlos Court, Block A, Office 113, 3030 Limassol, Cyprus, in its capacity as payment agent acting for and on behalf of Finotive One group companies, including, without limitation, Finotive Funding Technologies Limited.
+The services offered on this site are not intended for residents of the Iran, or North Korea (officially, the Democratic People's Republic of Korea), or for use by any person in any country or jurisdiction where such distribution or use would be contrary to applicable local law or regulation.
+© Finotive Funding 2026 | All rights reserved.
+Pago procesado  💸
+acaba de recibir
+$
+de una cuenta .
+Ver todos los pagos verificados
+Verificado por
+Usamos cookies
+Las cookies nos ayudan a ofrecer la mejor experiencia en nuestro sitio web. Al usar nuestro sitio web, aceptas el uso de cookies.
+Descubre cómo usamos las cookies.
+Aceptar todas
+Rechazar

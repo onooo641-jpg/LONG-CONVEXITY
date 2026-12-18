@@ -1,0 +1,10 @@
+Are all Dashboard metrics updated in real time? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility Are all Dashboard metrics updated in real time?
+Are all Dashboard metrics updated in real time?
+Explains real-time vs non-real-time.
+Copy for LLM
+No. Key metrics may be visible in real time or near real time, but manual review rules, Risk Review flags, Challenge Phase Progression Report findings, and some payout-stage checks may not operate as real-time enforcement metrics.
+For example, during Challenge and Pro Challenge phases, Warning-Based and Conditional Strike findings are not issued as real-time dashboard alerts. They may appear in the Challenge Phase Progression Report after successful progression.
+Related Terms: Sections 7.3 and 7.24

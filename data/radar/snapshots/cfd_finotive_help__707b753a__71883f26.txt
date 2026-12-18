@@ -1,0 +1,10 @@
+Do Reward Payments affect scaling? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay Do Reward Payments affect scaling?
+Do Reward Payments affect scaling?
+Explains scaling and withdrawals.
+Copy for LLM
+Reward Payments do not automatically remove scaling eligibility. However, scaling requirements still need to be met and Finotive may review account activity before approving scaling.
+Reward Payments already made can be included in calculations where the Terms require overall profitability or rolling-period performance.
+Related Terms: Sections 8.6, 9.5, 10.6, and 10.8

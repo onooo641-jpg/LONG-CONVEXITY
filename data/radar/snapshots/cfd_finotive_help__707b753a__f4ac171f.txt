@@ -1,0 +1,10 @@
+Can my Reward Payment be reduced to 10%? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay Can my Reward Payment be reduced to 10%?
+Can my Reward Payment be reduced to 10%?
+Explains 10% reduction.
+Copy for LLM
+Yes. Some Soft Breaches result in Reward Payment reduction to 10% for the relevant Payout Cycle. This can happen when a Strike is recorded on a funded or Instant account, or when a Conditional Strike condition remains unresolved at Reward Payment Request stage.
+If the Strike would become the fifth cumulative Strike, the 10% reduced Reward Payment does not apply. The account is permanently closed and no Reward Payment, reduced Reward Payment, pending withdrawal, or Reward Split is issued for that cycle.
+Related Terms: Sections 7.22 and 12.2

@@ -1,0 +1,11 @@
+What is the Funded Floating Drawdown on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo What is the Funded Floating Drawdown on Solo?
+What is the Funded Floating Drawdown on Solo?
+Explains the 2.5% floating drawdown, funded accounts only.
+Copy for LLM
+Solo funded accounts have a 2.50% Maximum Floating Drawdown. It applies to funded accounts only and does not apply during Phase 1 or Phase 2.
+Breaching it is not an immediate account closure. It results in one strike and a 10% reduction to your Reward Payment.
+Funded strike progression then applies as normal, with account closure occurring on the fifth funded strike.
+Related Terms: LaunchPad product terms

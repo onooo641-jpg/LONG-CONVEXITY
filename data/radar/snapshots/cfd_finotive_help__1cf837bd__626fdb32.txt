@@ -1,0 +1,10 @@
+Can I trade the news on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo Can I trade the news on Solo?
+Can I trade the news on Solo?
+Clarifies the news permission and the straddling exception.
+Copy for LLM
+Yes. News trading is permitted on Solo with no restrictions. There is no blackout window around scheduled releases, no minimum holding time, and no restriction on the order types you use.
+This is one of the restrictions the experiment deliberately removes. Account-level risk controls are unchanged during news events, so the Static Daily Drawdown and Static Maximum Drawdown apply exactly as they do at any other time, and fast markets can move a position through your intended exit.
+Related Terms: LaunchPad product terms

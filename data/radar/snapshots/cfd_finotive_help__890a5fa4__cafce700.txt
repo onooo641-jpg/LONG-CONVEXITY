@@ -1,0 +1,10 @@
+Does HFT apply to Challenge or Pro accounts? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies Does HFT apply to Challenge or Pro accounts?
+Does HFT apply to Challenge or Pro accounts?
+Clarifies account applicability.
+Copy for LLM
+The specific HFT rule in the Terms applies to Instant Funding Standard and Instant Funding Lite only.
+Challenge and Pro traders must still avoid other prohibited or abusive strategies, including latency arbitrage, execution abuse, toxic flow, scalping thresholds, unauthorised third-party tools, coordination, and other prohibited behaviour.
+Related Terms: Sections 7.2, 7.11, 7.14, and 7.18

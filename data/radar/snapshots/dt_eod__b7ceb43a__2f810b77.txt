@@ -41,7 +41,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Billing Billing
 Monthly vs Lifetime billing, rebills, canceling an account, refunds and chargebacks.
-October 22, 2026
+Updated today
 Copy for LLM
 All purchases are final, so check your plan, size and billing before you buy.
 Monthly or Lifetime
@@ -49,7 +49,7 @@ When you buy an account individually, you choose Monthly or Lifetime billing at 
 Monthly : rebills at the original price every 30 days.
 Lifetime : one payment, with no rebills.
 Bulk purchases are always one-time, with no rebill. S2F and S2L can't be bought in bulk.
-Pro Accounts : you choose Monthly or Lifetime at the activation checkout. A Monthly Pro Account rebills the $5 activation fee every 30 days.
+Pro Accounts : the $5 activation fee is a one-time charge. There is no monthly option and no rebill.
 Your receipt email and Dashboard show your billing details and rebill date. Every account must also meet the minimum activity requirement in each rolling 30 days to stay active.
 Canceling and stopping rebills
 Log in to your Dashboard.
@@ -64,9 +64,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Billing Terms
 Minimum Activity Policy
-About DayTraders
 Getting Started: From Sign-Up to First Payout
 Paying for Your Order
+Glossary
 On this page
 Monthly or Lifetime
 Canceling and stopping rebills

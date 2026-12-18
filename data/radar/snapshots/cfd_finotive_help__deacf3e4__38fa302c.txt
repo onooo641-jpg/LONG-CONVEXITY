@@ -1,0 +1,10 @@
+When can I request a Reward Payment on a Challenge-Funded account? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Challenge & Pro Progression When can I request a Reward Payment on a Challenge-Funded account?
+When can I request a Reward Payment on a Challenge-Funded account?
+Explains Challenge payout timing.
+Copy for LLM
+The first Reward Payment Request is available on demand once the account is in Simulated Funded Status and eligible under the Terms.
+After the first approved Reward Payment, a 7-calendar-day cooldown applies between subsequent Reward Payment Requests unless the Dashboard specifies otherwise. All positions must be closed, and KYC, compliance, Section 7, and applicable Minimum Profitable Days must be satisfied.
+Related Terms: Section 8.3

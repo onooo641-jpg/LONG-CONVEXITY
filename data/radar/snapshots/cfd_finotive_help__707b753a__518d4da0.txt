@@ -1,0 +1,21 @@
+What Reward Split applies to each account? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay What Reward Split applies to each account?
+What Reward Split applies to each account?
+Reward split table.
+Copy for LLM
+Account typeInitial Reward SplitMaximum Reward Split
+Challenge-Funded Accounts
+80%
+95% through scaling
+Pro Accounts
+80%
+100% after 30 funded days while Pro status is retained
+Instant Funding Standard
+75%
+90% through scaling
+Instant Funding Lite
+70%
+85% through scaling
+Related Terms: Sections 8.4, 9.4, and 10.4

@@ -11,7 +11,7 @@ Prop Firm Marketplace Find vetted providers. Reach prop firms
 Join prop trading's global event series
 Forex Futures Crypto Perps
 En En Es
-Log in Sign Up Sign Up
+Log in Sign Up
 En En Es
 Log in
 All Firms
@@ -163,6 +163,11 @@ $25k : 2 Minis | 20 Micros
 $50k : 4 Minis | 40 Micros
 $100k : 6 Minis | 60 Micros
 $150k: 8 Minis | 80 Micros
+Flex Accounts:
+Max Contracts allowed:
+$50k : 3 Minis | 30 Micros
+$100k : 5 Minis | 50 Micros
+$150k: 8 Minis | 80 Micros
 Learn More About Finotive Futures Leverage
 Commissions
 https://ninjatrader.com/pricing/commissions/
@@ -274,8 +279,6 @@ Minimum Payout
 $250
 Minimum Profit Goal
 1% of the initial account balance, every Payout Cycle
-For Example:
-To request the first Payout, the trader also needs the Minimum Profit Goal on top of the Buffer, so for a $50K account, $2,000 + $500 = $2,500 .The $2,000 Buffer stays in the account, and the $500 above it becomes available to request. The trader requests $500 at a 90/10 Reward Split, they receive $450, and Finotive Futures retains $50.
 Max Payout Amount
 50% of profit up to: $50k:($1200),$100k:($2000), $150k:($3000)
 Restricted Countries

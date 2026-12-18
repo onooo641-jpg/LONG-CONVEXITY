@@ -1,0 +1,10 @@
+What is a Challenge Phase Progression Report? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility What is a Challenge Phase Progression Report?
+What is a Challenge Phase Progression Report?
+Explains the report for Challenge/Pro Challenge findings.
+Copy for LLM
+A Challenge Phase Progression Report is a report or Dashboard summary provided when a trader successfully completes a Challenge or Pro Challenge stage and progresses to the next stage.
+It may include performance metrics, rule observations, risk findings, and educational guidance. A finding in the report does not itself create a Strike, Reward Payment reduction, Account Reset, or termination unless the applicable rule expressly provides otherwise.
+Related Terms: Sections 2 and 7.3

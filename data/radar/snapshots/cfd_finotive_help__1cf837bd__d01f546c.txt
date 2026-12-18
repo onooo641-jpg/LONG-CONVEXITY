@@ -1,0 +1,12 @@
+Can I use an Expert Advisor or a VPN on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo Can I use an Expert Advisor or a VPN on Solo?
+Can I use an Expert Advisor or a VPN on Solo?
+Covers the two prohibited tools in one article.
+Copy for LLM
+No. Expert Advisors are prohibited on Solo accounts, and have been turned off on MT5.
+Connecting through a VPN is prohibited.
+Manual high-frequency trading is permitted, so the restriction is on automated execution rather than on trading quickly.
+Using a VPN will be considered a HARD BREACH
+Related Terms: LaunchPad product terms

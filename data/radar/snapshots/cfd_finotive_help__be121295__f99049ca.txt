@@ -1,0 +1,11 @@
+How many LaunchPad accounts are available? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad How many LaunchPad accounts are available?
+How many LaunchPad accounts are available?
+Explains the capital allocation cap and Sold Out state.
+Copy for LLM
+Each LaunchPad experiment is capped by a total capital allocation rather than being open-ended. LaunchPad-1: Solo is limited to a total allocation of $20,000,000 of simulated account capital across all purchases.
+Remaining availability is displayed dynamically in the LaunchPad area, for example as the amount of capital still available out of the total allocation.
+When the allocation is fully distributed, checkout is disabled and the product is shown as Sold Out. The capital allocation cap takes priority over the purchase window, so a product can sell out before the 14 days have elapsed.
+Related Terms: LaunchPad product terms

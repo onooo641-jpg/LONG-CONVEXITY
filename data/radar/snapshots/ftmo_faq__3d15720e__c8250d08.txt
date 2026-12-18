@@ -118,6 +118,8 @@ Programa Premium
 Para traders com maior desempenho
 Scaling Plan
 Progrida para Recompensas maiores
+Refer & Save
+Convide amigos e poupem juntos
 Iniciar FTMO Challenge
 Começar agora
 = 1024) && activeItem === 'futures'"
@@ -241,6 +243,7 @@ Conquiste Mais
 Psicologia de Trading
 Programa Premium
 Scaling Plan
+Refer & Save
 Futures
 New
 Get Started

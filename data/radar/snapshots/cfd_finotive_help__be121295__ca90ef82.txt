@@ -1,0 +1,11 @@
+What is LaunchPad? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad What is LaunchPad?
+What is LaunchPad?
+Explains the LaunchPad experimentation programme in plain English.
+Copy for LLM
+LaunchPad is Finotive Funding's product experimentation programme. It is where Finotive releases new funding concepts, rules, and trading environments to a limited group of traders before deciding whether to expand them, change them, move them into the main product range, or retire them.
+Every LaunchPad release is a limited experiment. It has its own product name, its own ruleset, a defined purchase window, and a capped amount of capital available. When either limit is reached, the product stops being available to buy.
+LaunchPad accounts are simulated accounts in the same way as all other Finotive Funding accounts. The experiment is in the product design, not in the nature of the account.
+Related Terms: LaunchPad product terms

@@ -1,0 +1,10 @@
+What is Finotive Pay? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay What is Finotive Pay?
+What is Finotive Pay?
+Explains Finotive Pay as ecosystem payment layer.
+Copy for LLM
+Finotive Pay is the Finotive ecosystem payment layer through which approved Reward Payments may be credited or made available, subject to separate Finotive Pay terms, eligibility, KYC, compliance, jurisdiction, and available methods.
+Finotive Pay availability, withdrawal methods, currencies, transfer options, fees, processing times, and supported jurisdictions may change from time to time.
+Related Terms: Sections 2 and 12.1

@@ -1,0 +1,21 @@
+What are the account allocation limits? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Refunds, Cancellations, Scaling & Account Refresh What are the account allocation limits?
+What are the account allocation limits?
+Allocation table.
+Copy for LLM
+ProgrammeMaximum purchased capitalMaximum scaled allocation
+Challenge Accounts
+USD 600,000
+USD 2,040,000
+Pro Accounts
+USD 600,000
+USD 2,040,000
+Instant Funding Standard
+USD 200,000
+USD 680,000
+Instant Funding Lite
+USD 200,000
+USD 680,000
+Related Terms: Section 11

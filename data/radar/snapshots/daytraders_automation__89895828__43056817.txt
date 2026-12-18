@@ -1,8 +1,9 @@
-Connect to Onyx: Step-by-Step Setup | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connect to Onyx: Step-by-Step Setup | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -52,10 +53,11 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Onyx Connect to Onyx: Step-by-Step Setup Connect to Onyx: Step-by-Step Setup
 A step-by-step guide to connecting and setting up Onyx with real-time data.
-October 22, 2026
+Updated this week
 Copy for LLM
 Getting started with Onyx is simple and takes only a few minutes. Follow the steps below to connect your account to Onyx and start trading.
 Before accessing the trading platform, you must first create an Onyx profile and connect your Rithmic credentials.
+Disclaimer: Onyx is a third-party platform. The license included with your DayTraders account covers the base platform, but some advanced features may require a paid add-on purchased directly from Onyx. DayTraders does not develop the platform and access is not guaranteed. For feature or billing questions, please contact Onyx's support.
 Go to: https://app.onyx-trader.com/login
 Step 1: Create Your Onyx Profile
 Go to the Onyx website and create your Onyx profile:
@@ -90,13 +92,14 @@ Trading and order management features are available
 If everything appears active and up to date, you are ready to trade.
 Need Help?
 If you experience any issues during setup, refer to the official documentation or contact the support team for assistance.
+Verify that your trading plan is active and linked to your Onyx profile.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
 Onyx Platform FAQ (Rithmic-Powered)
-Accessing Onyx from Your Phone
 How to Log In to Onyx v3
+Connecting VolFix to Rithmic
 On this page
 Step 1: Create Your Onyx Profile
 Step 2: Add Your Rithmic Connection

@@ -1,0 +1,11 @@
+How do I give feedback on a LaunchPad product? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad How do I give feedback on a LaunchPad product?
+How do I give feedback on a LaunchPad product?
+Explains the structured feedback mechanism.
+Copy for LLM
+Feedback is submitted through the LaunchPad area of the Dashboard. It is a structured form rather than a free-form message, and it is a core part of the experiment rather than an optional survey.
+The form asks for an overall rating, what you liked, what you disliked, which rules you would change, how the product compares with Finotive's standard plans, whether you would buy it again, and what you would like to see in a future LaunchPad experiment.
+Feedback is prompted at the end of the purchase window, and the feedback area remains open after sales close.
+Related Terms: LaunchPad product terms

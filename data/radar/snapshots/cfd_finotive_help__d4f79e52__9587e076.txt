@@ -1,0 +1,10 @@
+Do Strikes reset? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reviews, Appeals, Complaints & Support Do Strikes reset?
+Do Strikes reset?
+Explains strike history.
+Copy for LLM
+Strike history is cleared when a Challenge or Pro account reaches Simulated Funded Status, provided five Strikes have not already been accumulated.
+For funded and Instant accounts, Strike count carries forward across Payout Cycles unless the Terms expressly state otherwise. Per-cycle calculations may reset, but Strike history does not simply reset because a new Payout Cycle begins.
+Related Terms: Sections 7.22 and 7.24

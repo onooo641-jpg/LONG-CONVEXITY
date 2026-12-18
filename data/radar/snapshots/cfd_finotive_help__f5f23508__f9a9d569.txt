@@ -1,0 +1,10 @@
+Will my Reward Payment automatically be reduced just because I see a Dashboard warning? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+Will my Reward Payment automatically be reduced just because I see a Dashboard warning?
+Explains warning vs consequence.
+Copy for LLM
+Not always. A Dashboard warning or metric does not automatically mean a Reward Payment is reduced. The consequence depends on the rule, account stage, whether the condition is still active at Reward Payment Request, and whether a Strike is recorded.
+For Conditional Strike rules, the trader may be able to continue trading and reverse the condition before submitting a Reward Payment Request.
+Related Terms: Sections 7.14, 7.15, 7.16, 7.17, 7.22, and 12.2

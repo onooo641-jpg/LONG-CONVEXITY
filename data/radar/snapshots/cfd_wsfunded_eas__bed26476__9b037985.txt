@@ -1,0 +1,207 @@
+Trading Idea | WSFunded Skip to main content
+Discord Instagram Twitter English Français Italiano Português Español English
+Discord Instagram Twitter English Français Italiano Português Español English
+Search for articles...
+All Collections
+What is allowed and what is not allowed
+Trading Idea
+Trading Idea
+Risk Description per Trading Idea
+November 10, 2026
+For Classic, Ultra and Rapid accounts:
+​
+A trader may not risk more than 50% of the daily drawdown on a single trading idea. In order for the risk team to accurately calculate the risk, a Stop Loss (SL) must be added to the trade within a maximum of two minutes after opening the position. That is:
+​
+If a client wants to open a buy position on XAUUSD risking 3% with 30 lots, this is considered one trading idea. If those 30 lots are split into 3 positions of 10 lots each, the risk per trade will be lower than 3%; however, the total risk of the trading idea will exceed 3%, therefore this practice will be considered gambling for violating the 50% rule.
+For Instant Standard / Pro, Power,Flash & Prime accounts:
+​
+A trader may not risk more than 1% on a trading idea. A Stop Loss (SL) must be added within a maximum of two minutes after opening the trade so the risk team can properly calculate the risk.
+For Elite New:
+​
+A trader may not risk more than 2.50% on a trading idea. A Stop Loss (SL) must be added within a maximum of two minutes after opening the trade so the risk team can properly calculate the risk.
+​
+For Futures Simulation accounts:
+​
+A trader may not risk more than 2% on a single trading idea. To allow the risk management team to accurately calculate their risk, the Stop Loss (SL) must be added to the trade no later than two minutes after the trade is opened.
+​
+A trading idea refers to a group of trades that share a common logic or intention applied to the same financial asset. These trades may be opened simultaneously or within a few minutes, as long as they are aligned in the same direction (buy or sell) and follow the same analysis or strategy.
+​
+Multiple trades will be considered part of the same trading idea if:
+• They are opened on the same asset
+• They have the same direction (buy or sell)
+• They are executed within a time interval of no more than 30 minutes between each other
+​
+After 30 minutes from the closing of the last trade, new trades on the same asset and in the same direction will be considered a new trading idea, unless there is a valid technical justification.
+​
+Trades at BE (Break Even) and TP (Take Profit) will not count towards risk, allowing the trader to continue trading without adding risk from previous trades.
+​
+The trading idea and its risk will always be measured based on the highest risk defined by the stop loss. The initial stop loss will be the first valid reference for risk calculation. If later modifications increase the risk, the highest stop loss value will be used.
+​
+If a trade has, for example, a 2% stop loss and closes in profit, and the trader opens a new trade on the same asset and direction within 30 minutes, it will still be considered the same trading idea, maintaining the initial 2% stop loss as the reference for risk measurement.
+​
+In other words, a trading idea may consist of one or multiple positions opened on the same instrument, aiming to capitalize on a specific market opportunity identified by the trader, whether through technical, fundamental, or quantitative analysis.
+Example 1: Trading Idea (Classic, Ultra and Rapid Plans)
+Asset
+Direction
+Lot
+Opening Time
+Closing Time
+Risk
+Idea
+EURUSD
+BUY
+1
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+2% Riesgo
+Trading Idea 1
+XAUUSD
+BUY
+0.5
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+1% Riesgo
+Trading Idea 2
+TOTAL RISK
+EURUSD
+2%
+XAUUSD
+1%
+Example 2: Trading Idea (Classic, Ultra and Rapid Plans)
+Asset
+Direction
+Lot
+Opening Time
+Closing Time
+Risk
+Idea
+EURUSD
+BUY
+1
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+1,5% Risk
+Trading Idea 1
+EURUSD
+BUY
+0.5
+01/05/2025 0:16:24
+01/05/2025 4:38:12
+0,5% Risk
+Trading Idea 1
+XAUUSD
+SELL
+0.5
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+1% Risk
+Trading Idea 2
+TOTAL RISK
+EURUSD
+2%
+XAUUSD
+1%
+Example 3: Trading Idea (Classic, Ultra and Rapid Plans)
+Asset
+Direction
+Lot
+Opening Time
+Closing Time
+Risk
+Idea
+EURUSD
+BUY
+1
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+0,5% Risk
+Trading Idea 1
+EURUSD
+BUY
+0.5
+01/05/2025 4:38:15
+01/05/2025 5:02:54
+0,5% Risk
+Trading Idea 1
+EURUSD
+BUY
+0.5
+01/05/2025 5:30:01
+01/05/2025 6:10:41
+1% Risk
+Trading Idea 1
+EURUSD
+BUY
+1
+01/05/2025 5:55:20
+01/05/2025 6:10:41
+0,5% Risk
+Trading Idea 1
+XAUUSD
+SELL
+0.5
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+1% Risk
+Trading Idea 2
+XAUUSD
+BUY
+0.5
+01/05/2025 4:37:12
+01/05/2025 5:45:14
+0,5% Risk
+Trading Idea 3
+TOTAL RISK
+EURUSD Idea 1
+2,5%
+XAUUSD Idea 2
+1%
+XAUUSD Idea 3
+0.5%
+Example 4: Trading Idea (Classic, Ultra and Rapid Plans)
+Asset
+Direction
+Lot
+Opening Time
+Closing Time
+Risk
+Idea
+EURUSD
+(negative close)
+BUY
+1
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+2% Risk
+Trading Idea 1
+EURUSD (TP)
+BUY
+1
+01/05/2025 4:15:30
+01/05/2025 5:15:30
+0.40% Risk
+Trading Idea 1
+EURUSD
+(Manual close)
+BUY
+1
+01/05/2025 5:15:30
+01/05/2025 6:15:30
+0.30% Risk
+Trading Idea 1
+XAUUSD
+BUY
+0.5
+01/05/2025 0:15:30
+01/05/2025 4:35:00
+1% Risk
+Trading Idea 2
+TOTAL RISK
+EURUSD
+2.30%
+XAUUSD
+1%
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+WSFunded
+By WSFunded
+We run on Intercom

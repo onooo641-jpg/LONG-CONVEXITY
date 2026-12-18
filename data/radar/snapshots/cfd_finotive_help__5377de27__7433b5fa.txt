@@ -1,0 +1,11 @@
+What can I see inside the Affiliate Dashboard? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Affiliates & Becoming an Affiliate What can I see inside the Affiliate Dashboard?
+What can I see inside the Affiliate Dashboard?
+Explains affiliate dashboard reporting.
+Copy for LLM
+Approved affiliates may receive access to a private Affiliate Dashboard. The dashboard is designed to help affiliates monitor performance, earnings, referred users, and compliance warnings.
+The Affiliate Dashboard may show performance metrics such as referred leads, new clients, link clicks, and coupon usage. It may also show earnings data split between first purchase and recurring earnings, total earnings, last paid date, total paid, and total unpaid.
+The dashboard may also include order information, obfuscated customer email addresses, commission types, eligible purchase dates, PPC warnings, self-referral flags, and status-window countdowns. Finotive may update, enhance, or restrict dashboard functionality at its discretion.
+Related Terms: New Joining Affiliate Agreement clause 6 and Existing Partner Affiliate Agreement clause 6.

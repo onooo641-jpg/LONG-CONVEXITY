@@ -1,0 +1,35 @@
+Trading Behaviour & Prohibited Strategies | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies
+Trading Behaviour & Prohibited Strategies
+Scalping, HFT, one-sided position concentration, liquidity abuse, news straddling, EAs, trade copiers, coordination, and recovery over-sizing.
+Is scalping allowed?
+What happens if my scalping condition is active?
+What is high-frequency trading?
+Does HFT apply to Challenge or Pro accounts?
+What is Realised-Loss Recovery Over-Sizing?
+How are combined positions assessed for Realised-Loss Recovery Over-Sizing?
+What is confirmed losing reference volume?
+When does Realised-Loss Recovery Over-Sizing reset?
+What happens if Realised-Loss Recovery Over-Sizing is flagged?
+What is Disproportionate Single-Trade Profit Dependency?
+How can I reduce single-trade dependency before requesting a Reward Payment?
+What is Excessive One-Sided Position Concentration?
+Can I trade only one instrument like XAUUSD?
+What happens if Excessive One-Sided Position Concentration is active?
+What is Liquidity Abuse?
+Is Asian session trading banned?
+What is news straddling?
+What is latency arbitrage or execution abuse?
+Can I use a trade copier?
+Can I copy trades from another person?
+Can I use an Expert Advisor?
+Can I hedge or offset positions across accounts?
+Can I coordinate trades with another trader?
+What is Swap-Free account misuse?
+What is Profit Concentration?
+How can I resolve Profit Concentration before requesting a Reward Payment?
+What is Account Co-ordination?
+What happened to the Scalping, Single-Trade Profit Dependency, One-Sided Concentration and Recovery Over-Sizing rules?
+Do the updated rules apply to my existing account?

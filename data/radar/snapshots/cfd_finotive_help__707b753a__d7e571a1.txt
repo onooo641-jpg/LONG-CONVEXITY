@@ -1,0 +1,10 @@
+What happens if I request a Reward Payment while a conditional rule is active? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay What happens if I request a Reward Payment while a conditional rule is active?
+What happens if I request a Reward Payment while a conditional rule is active?
+Conditional strike payout warning.
+Copy for LLM
+If a Conditional Strike rule is still active when you submit a Reward Payment Request, one Conditional Strike may be recorded and the Reward Payment for that Payout Cycle may be reduced to 10%.
+Where possible, traders may continue trading to reverse the condition before submitting the Reward Payment Request. Examples include scalping, single-trade dependency, one-sided position concentration, and liquidity abuse.
+Related Terms: Sections 7.14, 7.15, 7.16, 7.17, and 7.22

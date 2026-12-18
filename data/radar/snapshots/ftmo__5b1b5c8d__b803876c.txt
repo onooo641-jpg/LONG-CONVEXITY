@@ -118,6 +118,8 @@ Premium programme
 Join the top performers
 Scaling plan
 Grow up to $2M
+Refer & Save
+Invite friends and save together
 Start FTMO Challenge
 Start now
 = 1024) && activeItem === 'futures'"
@@ -240,6 +242,7 @@ Grow
 Trading Psychology
 Premium programme
 Scaling plan
+Refer & Save
 Futures
 New
 Get Started

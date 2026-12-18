@@ -1,0 +1,10 @@
+Which rules still matter immediately during Challenge or Pro Challenge? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility Which rules still matter immediately during Challenge or Pro Challenge?
+Which rules still matter immediately during Challenge or Pro Challenge?
+Explains exceptions to no-real-time alerts.
+Copy for LLM
+The Challenge reporting approach does not remove rules that require immediate review, restriction, or enforcement. Daily Drawdown, Maximum Drawdown, Notional Volume, profit targets, Minimum Profitable Days, Hard Breaches, Risk or Compliance reviews, Enhanced KYC, account-security reviews, identity reviews, and payment reviews still apply.
+Key performance and risk metrics may also remain visible in the Dashboard.
+Related Terms: Sections 7.3, 7.4, 7.5, 7.6, 7.21, and 7.24

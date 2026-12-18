@@ -1,0 +1,10 @@
+Do I need to close trades before requesting a Reward Payment? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay Do I need to close trades before requesting a Reward Payment?
+Do I need to close trades before requesting a Reward Payment?
+Open positions before payout.
+Copy for LLM
+Yes. All open positions must be closed before submitting a Reward Payment Request.
+If open positions remain active around the time of a request, the Open Position Breach Carryover Rule may apply. Breaches caused or triggered by open positions at or around the time of a Reward Payment Request may still affect that request.
+Related Terms: Sections 2, 8.3, 9.3, 10.3, and 12.2

@@ -1,8 +1,9 @@
-Connecting VolFix to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connecting VolFix to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -32,7 +33,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms VolFix Connecting VolFix to Rithmic Connecting VolFix to Rithmic
 Learn how to connect VolFix to Rithmic with this easy guide.
-October 22, 2026
+Updated this week
 Copy for LLM
 For updated instructions on how to connect VolFix to Rithmic, please visit their connection guide .
 The platform offers full functionality for sending orders through Rithmic. Follow these steps to set up the connection.
@@ -65,14 +66,14 @@ Avoid Trading on Multiple Platforms
 Do not trade the same account on both VolFix and another platform simultaneously.
 Account Security
 Your login information is securely stored on the VolFix servers. All credentials are encrypted during storage and transmission. VolFix staff cannot access your login or password information.
-DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Disclaimer: VolFix is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from VolFix. For setup, feature or billing questions, please contact VolFix's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connect BookMap to Rithmic
+Connect BookMap to Rithmic
 Connecting Sierra Chart to Rithmic
-Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
-Connecting MotiveWave to Rithmic
+Connecting Quantower to Rithmic
 On this page
 Instructions for Connecting to Rithmic:
 Key Features:

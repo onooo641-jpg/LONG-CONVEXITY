@@ -1,0 +1,189 @@
+Cookie Policy | Finotive Funding
+{
+$nextTick(() => {
+const navigationHeight =
+document.getElementById('navigation').clientHeight
+$watch('mobileOpen', () => {
+const promoBanner = document.getElementById('promoBanner')
+$refs.mobileMenu.style.maxHeight = `calc(100vh - ${navigationHeight}px - ${promoBanner?.clientHeight || 0}px)`
+})
+})
+}
+"
+>
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Cuentas
+Descripción general
+Todos los tipos de cuenta de un vistazo.
+Comparar
+Compara cuentas lado a lado.
+Planes
+Reto
+Opera para obtener financiamiento.
+Solo FX
+Nuevo
+Solo Forex. 3 reglas desactivadas.
+Instantáneo
+Comienza a operar al instante.
+Pro
+Cuentas avanzadas para profesionales.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Transparencia
+Pagos
+Pagos verificados de traders.
+Reseñas
+Reseñas reales de traders.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Trading
+Descripción general
+Elementos esenciales del trading.
+Reglas de Trading
+Reglas de trading de cuentas.
+Lanzamientos
+Afiliados
+Símbolos
+Preguntas
+ES
+العربية
+English
+Bahasa Melayu
+Iniciar sesión
+Obtén fondeo
+ES
+العربية
+English
+Bahasa Melayu
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Cuentas
+Descripción general
+Todos los tipos de cuenta de un vistazo.
+Comparar
+Compara cuentas lado a lado.
+Planes
+Reto
+Opera para obtener financiamiento.
+Solo FX
+Nuevo
+Solo Forex. 3 reglas desactivadas.
+Instantáneo
+Comienza a operar al instante.
+Pro
+Cuentas avanzadas para profesionales.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Transparencia
+Pagos
+Pagos verificados de traders.
+Reseñas
+Reseñas reales de traders.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Trading
+Descripción general
+Elementos esenciales del trading.
+Reglas de Trading
+Reglas de trading de cuentas.
+Lanzamientos
+Afiliados
+Símbolos
+Preguntas
+Iniciar sesión
+Obtén fondeo
+Cookie policy
+Cookie policy
+We may use cookies on this website to provide you with better user experience. We do this by placing a small text file on your device/computer hard drive to track how you use the website, to record or log whether you have seen particular messages that we display, to keep you logged into the website where applicable, to display relevant adverts or content, refer you to a third-party website. Some cookies are required to enjoy and use the full functionality of this website. We use a cookie control system which allows you to accept the use of cookies and control which cookies are saved to your device/computer. Some cookies will be saved for specific time periods, where others may last indefinitely. Your web browser should provide you with the controls to manage and delete cookies from your device, please see your web browser options. Finotive Funding uses cookies to help us identify and track visitors, their usage of www.finotivefunding.com and their website access preferences. www.finotivefunding.com visitors who do not wish to have cookies placed on their computers should set their browsers to refuse cookies before using our website, with the drawback that certain features of www.finotivefunding.com may not function properly without the aid of cookies. By continuing to navigate our website without changing your cookie settings, you hereby acknowledge and agree to our use of cookies.
+Please note that third parties (including, for example, advertising networks and providers of external services like the trading platform) may also use cookies. These cookies are likely to be analytical/performance cookies or targeting cookies. Please refer to the cookies policy of such third party for more information.
+Trade Backed. Trade Confident. Trade Finotive.
+Whether you're refining your edge or chasing bigger funding, Finotive gives you the capital and tools to grow.
+Start Trading Now
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+x-show="contactModal"
+x-transition
+x-cloak
+x-trap.noscroll="contactModal"
+@keydown.escape.window="contactModal = false"
+x-on:open-contact-modal.window="contactModal = true"
+x-on:close-contact-modal.window="contactModal = false"
+style="will-change: transform, opacity; transform: translateZ(0); backface-visibility: hidden; isolation: isolate"
+>
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+>
+Nos pondremos en contacto
+Gracias.
+Tu solicitud de llamada se ha enviado correctamente.
+Un miembro de nuestro equipo se pondrá en contacto contigo en breve.
+Solicita una llamada
+Dirección
+Sede central
+Finotive Funding Technologies Limited
+Innovation One Building, Nivel 2
+DIFC, Dubái, Emiratos Árabes Unidos
+Contáctanos:
+[email protected]
+Acepto la Política de privacidad
+Tu información se mantiene confidencial y solo se utilizará para contactarte.
+Solicitar llamada
+Enviando...
+Opera de forma inteligente.
+Opera con Finotive .
+Dirección
+Finotive Funding Technologies Limited Innovation One Building, Nivel 2 DIFC, Dubái, Emiratos Árabes Unidos
+Explorar
+Cuentas
+Pagos
+Reseñas
+Preguntas
+Empleo
+Legal
+Términos y Condiciones
+Política de privacidad
+Política de cookies
+Solicita una llamada
+[email protected]
+Finotive Funding is a trading name of Finotive Funding Technologies Limited (Company Number: 11088), having its registered office at Innovation One Building, Level 2, DIFC, Dubai, UAE, and VAT Registration Number 105195257800003. Finotive Funding Technologies Limited forms part of the Finotive One group of companies.
+Finotive Funding is a proprietary trading firm and does not provide investment services, investment advice, brokerage accounts, or accept capital deposits. Finotive Funding does not provide any of the investment services listed under the Capital Market Undertakings Act No. 256/2004 Coll. Trading platforms are powered by Finotive Markets LLC . By signing up to Finotive Funding, you agree to the terms and conditions of Finotive Funding , as well as the terms and conditions of the brokerage, Finotive Markets LLC .
+All information made available on this site is intended solely for educational and evaluative purposes in relation to trading on financial markets and does not constitute, and should not be construed as, investment advice, investment recommendations, business recommendations, analysis of investment opportunities, or any similar general recommendation in relation to the trading of financial instruments. Trading in financial markets is a high-risk activity, and you should never risk more than you can afford to lose.
+Payments relating to services provided by Finotive One entities may be received, administered, and processed by Finotive Pay (CY) Limited (Company Number: HE475209), having its registered office at 228 Archbishop Makarios III Ave, Agios Pavlos Court, Block A, Office 113, 3030 Limassol, Cyprus, in its capacity as payment agent acting for and on behalf of Finotive One group companies, including, without limitation, Finotive Funding Technologies Limited.
+The services offered on this site are not intended for residents of the Iran, or North Korea (officially, the Democratic People's Republic of Korea), or for use by any person in any country or jurisdiction where such distribution or use would be contrary to applicable local law or regulation.
+© Finotive Funding 2026 | All rights reserved.
+Pago procesado  💸
+acaba de recibir
+$
+de una cuenta .
+Ver todos los pagos verificados
+Verificado por
+Usamos cookies
+Las cookies nos ayudan a ofrecer la mejor experiencia en nuestro sitio web. Al usar nuestro sitio web, aceptas el uso de cookies.
+Descubre cómo usamos las cookies.
+Aceptar todas
+Rechazar

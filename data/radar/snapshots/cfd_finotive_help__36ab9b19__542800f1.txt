@@ -1,0 +1,10 @@
+What is a Minimum Profitable Day? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What is a Minimum Profitable Day?
+What is a Minimum Profitable Day?
+Defines MPD.
+Copy for LLM
+A Minimum Profitable Day is a Trading Day where the Account Balance at 17:00:00 New York Time exceeds the previous Trading Day’s closing balance by at least 0.5% of the Initial Account Balance.
+The Trading Day runs from 17:00:00 New York Time to 16:59:59 New York Time the following day. Opening trades or trading for a certain number of days does not automatically satisfy the rule.
+Related Terms: Sections 2 and 7.21

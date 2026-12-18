@@ -1,0 +1,10 @@
+What is a manual review flag? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility What is a manual review flag?
+What is a manual review flag?
+Explains non-automatic review indicators.
+Copy for LLM
+A manual review flag means Finotive may need Risk or Compliance to review something before deciding whether action is needed. A flag does not automatically mean a breach has been confirmed.
+Realised-Loss Recovery Over-Sizing is an example of a rule that may place the account under internal Risk Review rather than automatically issuing a Strike or reducing a Reward Payment.
+Related Terms: Sections 7.13 and 7.24

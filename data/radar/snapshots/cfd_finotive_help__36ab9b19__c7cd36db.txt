@@ -1,0 +1,10 @@
+How does Floating Drawdown work during Challenge or Pro Challenge? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls How does Floating Drawdown work during Challenge or Pro Challenge?
+How does Floating Drawdown work during Challenge or Pro Challenge?
+Explains challenge reporting for floating drawdown.
+Copy for LLM
+During Challenge and Pro Challenge phases, the Floating Drawdown threshold is 2.0% of the Initial Account Balance.
+Reaching the threshold does not result in a real-time alert, email alert, platform notification, soft warning, Strike, Account Reset, Reward Payment reduction, or account closure. Relevant findings may be included in the Challenge Phase Progression Report.
+Related Terms: Sections 7.3 and 7.8.2

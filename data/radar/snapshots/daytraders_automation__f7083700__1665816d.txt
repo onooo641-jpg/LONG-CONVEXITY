@@ -33,7 +33,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Wealthcharts Connect WealthCharts to Rithmic Connect WealthCharts to Rithmic
 Follow this step-by-step guide to connect WealthCharts to Rithmic for Day Traders Evaluation or Pro Accounts.
-Updated yesterday
+Updated this week
 Copy for LLM
 Step 1: Connect to Rithmic RTrader Pro
 Install Rithmic RTrader Pro

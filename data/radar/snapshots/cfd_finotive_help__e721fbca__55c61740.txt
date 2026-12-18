@@ -1,0 +1,18 @@
+How does Funded Recovery work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets How does Funded Recovery work?
+How does Funded Recovery work?
+Explains how an eligible trader can return directly to a new 2-Step Challenge-Funded account.
+Copy for LLM
+If an eligible 2-Step Challenge-Funded account ends, you may receive a Funded Recovery offer.
+Funded Recovery may allow you to:
+Skip Phase 1.
+Skip Phase 2.
+Return directly to a new 2-Step Challenge-Funded account.
+Receive a fresh starting balance.
+Begin with restored applicable Daily Drawdown and Maximum Drawdown limits.
+The original funded account is reopened. New Trading Platform credentials and a new account identifier are NOT issued.
+Unless the Dashboard expressly states otherwise, previous simulated profits, Reward Payment cycle progress, account age, scaling progress, increased account balance, increased Reward Split, and other accumulated benefits do not transfer.
+Example: If an eligible $100,000 2-Step Challenge-Funded account ends, the trader may be offered a fresh $100,000 2-Step Challenge-Funded account without completing either Challenge phase again.
+Related Terms: Sections 8.7.2 and 13.5

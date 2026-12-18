@@ -1,0 +1,15 @@
+What are the Strike categories? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reviews, Appeals, Complaints & Support What are the Strike categories?
+What are the Strike categories?
+Table of strike categories.
+Copy for LLM
+Strike categoryMeaning
+Immediate Strike
+No warning stage. Once confirmed, a Strike is recorded immediately.
+Warning-Based Strike
+A warning stage may apply before a Strike is recorded. In Challenge/Pro Challenge, findings may appear in the progression report instead of real-time warnings.
+Conditional Strike
+A condition is identified, but a Strike is recorded only if the trader submits a Reward Payment Request while the condition remains unresolved.
+Related Terms: Sections 2 and 7.22

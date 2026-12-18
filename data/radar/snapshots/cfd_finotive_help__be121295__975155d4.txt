@@ -1,0 +1,11 @@
+How long is a LaunchPad product available to buy? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad How long is a LaunchPad product available to buy?
+How long is a LaunchPad product available to buy?
+Explains the limited purchase window.
+Copy for LLM
+Each LaunchPad experiment has a defined purchase window. For LaunchPad-1: Solo, the purchase window is 14 days from launch. Sales close after 14 days or once the full capital allocation has been distributed, whichever happens first.
+The countdown and remaining availability are displayed in the LaunchPad area of the Dashboard. When the window closes, new purchases are disabled.
+Closing the purchase window does not affect accounts that have already been purchased. Those accounts continue under their own rules.
+Related Terms: LaunchPad product terms

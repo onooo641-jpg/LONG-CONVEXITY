@@ -1,0 +1,10 @@
+What is Floating Drawdown? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What is Floating Drawdown?
+What is Floating Drawdown?
+Explains floating drawdown.
+Copy for LLM
+Floating Drawdown is the unrealised loss on one or more open positions on the same symbol, measured as a percentage of the Initial Account Balance and assessed on a combined basis per symbol.
+Because the trade is still open, the loss can recover or worsen before closing. Once closed, the loss is realised.
+Related Terms: Section 7.8

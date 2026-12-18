@@ -1,0 +1,10 @@
+What is Most-Exposed Direction? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility What is Most-Exposed Direction?
+What is Most-Exposed Direction?
+Explains dashboard name for concentration metric.
+Copy for LLM
+Most-Exposed Direction is the Dashboard metric connected to Excessive One-Sided Position Concentration. It helps show whether too much trading activity or exposure is concentrated on the same symbol in the same direction.
+It does not ban trading one instrument and does not require a 50/50 buy/sell balance. It helps traders monitor same-symbol and same-direction concentration.
+Related Terms: Section 7.16

@@ -1,0 +1,10 @@
+What payment methods are available? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Purchasing Your Account What payment methods are available?
+What payment methods are available?
+Explains that payment methods may change.
+Copy for LLM
+Payment methods are the approved methods displayed at checkout or otherwise made available by Finotive. These may include card, cryptocurrency, Finotive Pay, local payment methods, or other providers from time to time.
+Finotive may add, remove, suspend, restrict, decline, or reverse payment methods at any time. A payment is only treated as completed once cleared and confirmed by the relevant provider or Finotive system.
+Related Terms: Section 12.4

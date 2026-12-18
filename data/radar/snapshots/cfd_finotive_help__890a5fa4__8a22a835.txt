@@ -1,0 +1,11 @@
+Is scalping allowed? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies Is scalping allowed?
+Is scalping allowed?
+Explains scalping threshold.
+Copy for LLM
+Short-duration trading is not automatically prohibited. Prohibited scalping is identified by Finotive thresholds.
+A scalping condition is identified where 40% or more of closed trades in a Payout Cycle have a holding time of 120 seconds or less, or 20% or more of total positive realised profit in the Payout Cycle is generated from trades held for 120 seconds or less.
+Accounts purchased from the 1st of October onward, Profit from trades held for 2 minutes or less, as part of the trading cycle. It is checked only when the cycle has 10 closed trades. With 20% or more of all profits made come from closed positions under 2 minutes
+Related Terms: Section 7.14

@@ -1,0 +1,10 @@
+Which account has Pro salary? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account Which account has Pro salary?
+Which account has Pro salary?
+Explains salary eligibility.
+Copy for LLM
+Only Pro Accounts include the Pro salary entitlement. The salary is equal to 1% of purchased capital for each rolling 30-calendar-day period, accruing daily from the date the trader achieves Simulated Funded Status and payable monthly while Pro status is retained.
+If a Pro Account is lost solely because of Daily Drawdown, Maximum Drawdown, or accumulation of Strikes, salary already accrued before closure remains payable, subject to KYC, compliance, payment availability, and the Terms. If the account is closed due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary.
+Related Terms: Section 10.5

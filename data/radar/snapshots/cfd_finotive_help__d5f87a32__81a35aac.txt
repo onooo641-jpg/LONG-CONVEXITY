@@ -1,0 +1,11 @@
+What is Instant Funding Standard? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account What is Instant Funding Standard?
+What is Instant Funding Standard?
+Overview of Standard direct-access account.
+Copy for LLM
+Instant Funding Standard is a simulated direct-access funded account with no Challenge Phase and no staged profit target.
+It has a 75% initial Reward Split, can scale up to 90%, has zero Minimum Profitable Days, and has a 7-day cooldown after the first approved Reward Payment Request.
+It remains subject to all account rules, including Daily Drawdown, Maximum Drawdown, Floating Drawdown, Notional Volume, prohibited strategies, and Reward Payment conditions.
+Related Terms: Sections 4, 9, and 12

@@ -1,0 +1,19 @@
+MT5 | FunderPro Help Center Skip to main content
+Login Trading Rules Beware of Scams
+Login Trading Rules Beware of Scams
+Search for articles...
+All Collections
+MT5
+MT5
+Guides, tutorials and FAQs related to MetaTrader5
+8 articles
+How can I add an instrument to favourites on MT5? In MetaTrader, add instruments to Market Watch to keep them easily accessible.
+How can I change the chart time zone on MT5? MetaTrader charts use a fixed time zone. Here’s what you can (and can’t) do.
+How can I check the spread on MT5? View the spread by enabling the spread column in Market Watch.
+How can I close or partially close an open position on MT5? Learn how to fully or partially close a position in MetaTrader.
+How can I place a pending order on MT5? Set a pending order in MetaTrader by choosing entry price, order type, and lot size.
+How can I place a trade on MT5? Open the order panel in MetaTrader to select volume and execute a trade.
+How can I view more details about an instrument on MT5? Right-click an instrument in Market Watch to view specs like leverage and swap.
+How can I view my trade history on MT5? Check the History tab in MT5 to see all your closed trades and past activity.
+FunderPro Help Center
+All trading activity takes place in a simulated trading environment. Funds allocated are fictitious.

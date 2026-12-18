@@ -1,0 +1,10 @@
+What is account scaling? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Refunds, Cancellations, Scaling & Account Refresh What is account scaling?
+What is account scaling?
+General scaling explanation.
+Copy for LLM
+Scaling is the process where eligible accounts may increase notional balance and, for some account types, Reward Split, after meeting the relevant scaling requirements.
+Scaling is not automatic. It is subject to account type, the Scaling Cycle, trading requirements, profit targets, profitability consistency, full rule compliance, Dashboard schedule, and Finotive approval.
+Related Terms: Sections 8.6, 9.5, 10.8, and 11

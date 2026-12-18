@@ -1,0 +1,160 @@
+Elite ACCESS Accounts – Overview | Top One Futures Help Center Skip to main content
+Top One Futures Home
+Top One Futures Home
+Search for articles...
+All Collections
+Elite ACCESS Accounts
+Elite ACCESS Accounts – Overview
+Elite ACCESS Accounts – Overview
+Everything you need to know about the Elite ACCESS account in one place.
+Updated today
+Table of contents
+The Elite ACCESS account is a fast-track evaluation with simple rules: a one-time entry fee of $39 , no daily loss limit during the evaluation and consistent payout opportunities once funded. You have 30 days to qualify for a funded account.
+Account sizes
+Elite ACCESS is available in $25,000, $50,000, $100,000 and $150,000 .
+Rules at a glance
+Rule
+$25K
+$50K
+$100K
+$150K
+Evaluation
+Profit target (6%)
+$1,500
+$3,000
+$6,000
+$9,000
+Max drawdown (EOD trailing)
+$1,000
+$2,000
+$3,000
+$4,000
+Daily loss limit
+None
+None
+None
+None
+Max contracts
+1 mini
+3 minis
+5 minis
+7 minis
+Funded
+Max drawdown (EOD trailing)
+$1,000
+$2,000
+$3,000
+$3,500
+Daily loss limit (soft breach)
+$500
+$1,000
+$1,250
+$1,750
+Max contracts (fully scaled)
+1 mini
+3 minis
+5 minis
+7 minis
+Consistency rule
+40%
+40%
+40%
+40%
+Payouts
+Min profit for a profitable day
+$200
+$250
+$300
+$350
+Payout buffer
+$1,500
+$2,000
+$3,000
+$4,500
+Max per payout
+$1,000
+$1,500
+$2,000
+$2,500
+Same for every account size
+One-time evaluation fee of $39 . 30 days to pass. Minimum of 1 trading day , so you can pass the evaluation in a single day.
+No consistency rule on the evaluation. 40% consistency rule on the funded account.
+Activation fee from $139 to $359 , depending on account size.
+Resets: $35 on the evaluation (all sizes), $299 to $1,349 on the funded account, depending on size.
+5 profitable days before each payout, minimum payout request of $500 , 90% / 10% profit split.
+Maximum of 10 accounts .
+Why traders pick Elite ACCESS: a low entry cost, a fast evaluation (1-day minimum), no daily loss limit in the evaluation and on-demand payouts.
+Evaluation phase
+To pass the evaluation, reach the 6% profit target within 30 days while respecting the EOD trailing drawdown . No daily loss limit applies , and you can pass in 1 day .
+The drawdown level moves up at end-of-day (EOD) . The breach level is checked in real time. If your equity goes at or below it at any moment, the account is breached.
+No consistency rule applies during the evaluation.
+Payouts
+Elite ACCESS funded accounts offer flexible payout conditions. To request a payout, you need:
+Minimum 5 profitable days .
+A day counts as profitable when it reaches the minimum daily profit: $200 ($25K), $250 ($50K), $300 ($100K) or $350 ($150K).
+A minimum payout request of $500 .
+A balance above the payout buffer + $500 .
+The profit split is 90% to the trader . Each account size has a payout cap per request:
+Account size
+Payout buffer
+Max payout per request
+$25,000
+$1,500
+$1,000
+$50,000
+$2,000
+$1,500
+$100,000
+$3,000
+$2,000
+$150,000
+$4,500
+$2,500
+Before withdrawing profits, your account must first build the safety buffer. You can only withdraw profits above the buffer + $500 threshold .
+Daily progression rule
+For each payout, at least 50% of the profits must be generated after your previous payout . This prevents reliance on a single trading day.
+Path to Live
+Elite ACCESS traders can progress from a simulated funded account to a live funded account .
+3 successful payouts are required before you become eligible for the transition.
+Once you reach this milestone, a risk manager reviews your trading performance.
+If approved, your account is transitioned to live, where you trade with real capital.
+Only one account transitions to live. If you hold multiple accounts, the account with the highest profit is the one that moves over, and your remaining accounts are closed at that point.
+For full details on how the transition works, see the Path to Trading Live article.
+News trading rule (funded only)
+Trading is restricted around high-impact news: no trades 2 minutes before and 2 minutes after the event. This includes opening trades, closing trades and TP/SL execution.
+Contract scaling
+Contract scaling depends on account growth and consistency. See the Contract Scaling Plan article for full details per account size.
+Resets
+Phase
+Reset cost
+Evaluation
+$35 (all account sizes)
+Funded
+From $299 to $1,349, depending on size
+Purchase guidelines
+To support disciplined trading and maintain fair participation across the platform, the following limits apply to evaluations, resets and sim funded accounts:
+Traders may purchase up to 40 Elite ACCESS evaluation accounts within any rolling 30-day period. This limit is shared across Elite ACCESS, Elite ACCESS Intraday and Elite ACCESS Static.
+All purchases across all programs count toward an overall limit of 60 within any rolling 30-day period, including resets and accounts received through a BOGO promotion. Purchases beyond these limits are not blocked at checkout, but they are a violation: accounts purchased beyond the limit may be closed and any profits on them forfeited, meaning no payouts will be approved on those accounts.
+A trader may maintain no more than 10 active funded accounts at any given time.
+Related articles
+Elite ACCESS – Evaluation Profit Target
+Elite ACCESS – Daily Loss Limit (DLL)
+Elite ACCESS – Maximum Loss Limit (MLL) (EOD)
+Elite ACCESS – Contract Scaling Plan
+Elite ACCESS – Buffer + Profit target
+Elite ACCESS – Minimum Profitable Trading Days (Funded Only)
+Elite ACCESS – Funded Consistency Rule (40%)
+Elite ACCESS – Daily Progression Rule (50%)
+Elite ACCESS – Payout Requirements
+Elite ACCESS – News Trading Rule
+Elite Access Activation Fees Explained
+Elite ACCESS - Reset Fees
+Related Articles
+Elite ACCESS – Payout Requirements
+Elite ACCESS Intraday Accounts - Overview
+Elite ACCESS Intraday - Payout Requirements
+Elite ACCESS Static Accounts - Overview
+Elite ACCESS Static - Payout Requirements
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents
+We run on Intercom

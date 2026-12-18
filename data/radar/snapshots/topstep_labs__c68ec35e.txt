@@ -69,9 +69,9 @@ From your Risk Settings page, use Contract Limits to set a per-product max
 Where do I see my current contract limits?
 TopstepX Risk Settings page. It shows the contracts available for your next session.
 Related Articles
-Topstep Learning
 Trading Combine® Parameters
 Risk Adjustments: High Risk/High Volatility
+What is a Pro Account?
 Topstep Labs
 Topstep Limited Products
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

@@ -1,0 +1,21 @@
+Why can’t I see a Rapid Reset offer? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets Why can’t I see a Rapid Reset offer?
+Why can’t I see a Rapid Reset offer?
+Explains account-specific Rapid Reset eligibility and common reasons an offer may not appear.
+Copy for LLM
+A Rapid Reset is not automatically available following every account breach or closure.
+Eligibility may depend on:
+Account type
+Whether the account ended during Phase 1, Phase 2, or Funded Status.
+The reason the account ended.
+Trading and risk history.
+Payment history.
+Previous Rapid Reset use.
+KYC and compliance status.
+Allocation limits or additional active accounts.
+Account ownership or control concerns.
+A Rapid Reset will not normally be available where an account was closed because of fraud, account sharing, Prohibited Behaviour or Strategy, chargeback activity, identity concerns, payment abuse, if you have other active 2 step challenges or another material breach.
+Where you are eligible, the Rapid Reset option will appear directly in your Dashboard. Customer Support cannot guarantee, manually create, or extend an offer unless Finotive expressly approves it.
+Related Terms: Sections 8.7.1 and 8.7.5

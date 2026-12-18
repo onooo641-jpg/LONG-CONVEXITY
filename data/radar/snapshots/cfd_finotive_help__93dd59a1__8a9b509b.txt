@@ -1,0 +1,27 @@
+What countries or regions are restricted? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Registering & Account Setup What countries or regions are restricted?
+What countries or regions are restricted?
+Lists restricted jurisdictions from the Terms.
+Copy for LLM
+The Services are not available to residents, persons located in, persons ordinarily operating from, or persons attempting to access or use the Services from a Restricted Jurisdiction. Restrictions apply to purchases, KYC, platform access, Dashboard access, Finotive Pay, Reward Payments, withdrawals, and continued account access.
+Finotive may update the restricted list at any time based on sanctions, payment-provider requirements, legal risk, fraud risk, compliance requirements, operational limitations, or internal risk appetite.
+Restricted jurisdiction
+/ territoryCode / note
+Luhansk People’s Republic
+Iran / Islamic Republic of Iran
+IR
+Donetsk People’s Republic
+Crimea
+UA - territory of Ukraine
+Sevastopol
+UA - territory of Ukraine
+Luhansk People's Republic
+UA - territory of Ukraine
+Donetsk People's Republic
+UA - territory of Ukraine
+North Korea / Democratic People's Republic of Korea
+KP
+Palestinian Territory
+Related Terms: Section 3.3

@@ -1,0 +1,27 @@
+What is the difference between Instant Funding Standard and Lite? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account What is the difference between Instant Funding Standard and Lite?
+What is the difference between Instant Funding Standard and Lite?
+Compares Standard and Lite features.
+Copy for LLM
+FeatureInstant Funding StandardInstant Funding Lite
+Challenge Phase
+No
+No
+Minimum Profitable Days
+0
+5
+Initial Reward Split
+75%
+70%
+Maximum Reward Split through scaling
+90%
+85%
+Cooldown after first approved Reward Payment
+7 calendar days
+14 calendar days
+Minimum Reward Payment Request
+1% of Initial Account Balance, no USD cap
+1% of Initial Account Balance, no USD cap
+Related Terms: Sections 4, 9, 12, and 7.21

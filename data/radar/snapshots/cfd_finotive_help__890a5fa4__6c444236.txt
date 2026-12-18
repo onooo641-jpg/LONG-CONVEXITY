@@ -1,0 +1,11 @@
+What happens if my scalping condition is active? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies What happens if my scalping condition is active?
+What happens if my scalping condition is active?
+Explains consequences by stage.
+Copy for LLM
+During Challenge and Pro Challenge phases, no real-time alert or Conditional Strike indicator is issued. Relevant findings may be included in the Challenge Phase Progression Report.
+During Funded Challenge, Funded Pro, and Instant Funding Payout Cycles, the Dashboard may display a warning and a pop-up confirmation may appear at Reward Payment Request stage if the condition remains active. You may continue trading to reverse the condition before submitting the request.
+If you submit a Reward Payment Request while the condition remains active, one Conditional Strike is recorded and the Reward Payment for that Payout Cycle is reduced to 10%. Five cumulative Strikes result in permanent account closure.
+Related Terms: Sections 7.14 and 7.22

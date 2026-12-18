@@ -1,0 +1,10 @@
+Can my Reward Split increase? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay Can my Reward Split increase?
+Can my Reward Split increase?
+Scaling split increases.
+Copy for LLM
+Yes, some accounts can increase Reward Split through scaling. Challenge-Funded accounts may scale up to 95%. Instant Funding Standard may scale to 90%. Instant Funding Lite may scale to 85%. Pro accounts can reach 100% after 30 funded days while Pro status is retained.
+Reward Split changes are subject to account type, account status, scaling eligibility, promotions, and the Terms.
+Related Terms: Sections 8.4, 9.4, 10.4, 8.6, 9.5, and 10.8

@@ -1,0 +1,10 @@
+Can I use a VPN, proxy, iCloud Private Relay, or remote desktop? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trader Agreement, KYC & Verification Can I use a VPN, proxy, iCloud Private Relay, or remote desktop?
+Can I use a VPN, proxy, iCloud Private Relay, or remote desktop?
+Explains masked connection rules.
+Copy for LLM
+No, not where it prevents or impairs Finotive’s ability to verify identity, location, account control, or compliance. KYC, Enhanced KYC, Risk Verification Calls, and ordinary account use must take place through stable, consistent, and unmasked network conditions.
+Use of VPNs, iCloud Private Relay, proxies, remote desktops, anonymisers, IP masking, rapidly changing IPs, or geographically inconsistent connections may lead to failed verification, account closure, Reward Payment rejection, and refund refusal.
+Related Terms: Section 5.4

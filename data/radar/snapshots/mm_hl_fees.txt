@@ -395,7 +395,7 @@ Outcome trading does not support rebates. Users who would receive rebates for sp
 Fee formula for developers
 Previous Trading
 Next Sub-accounts
-Last updated 3 months ago
+Last updated 4 months ago
 Perps fee tiers
 Spot fee tiers
 Staking tiers

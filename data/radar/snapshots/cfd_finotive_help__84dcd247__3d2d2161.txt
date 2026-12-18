@@ -1,0 +1,10 @@
+What are Challenge scaling requirements? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Refunds, Cancellations, Scaling & Account Refresh What are Challenge scaling requirements?
+What are Challenge scaling requirements?
+Challenge scaling.
+Copy for LLM
+Challenge-Funded accounts may be eligible for scaling on a rolling 90-day Scaling Cycle. Requirements include at least 50 trades, no more than 7.5% of total net profit from any single trade, the applicable 90-day target, at least two out of three profitable months, and full compliance with Section 7.
+The 90-day scaling targets are 12% for 1-Step Challenge and 10% for 2-Step Challenge. Balance progression increases by 30% per successful Scaling Cycle, subject to the Dashboard schedule and a maximum per-account scaled balance of USD 680,000 unless amended by Finotive.
+Related Terms: Section 8.6

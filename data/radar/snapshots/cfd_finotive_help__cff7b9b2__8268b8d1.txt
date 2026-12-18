@@ -1,0 +1,10 @@
+What does KYC check? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trader Agreement, KYC & Verification What does KYC check?
+What does KYC check?
+Explains purpose of KYC.
+Copy for LLM
+KYC helps Finotive verify identity, age, location, account control, payment ownership, sanctions status, and eligibility. It also helps protect the integrity of the Services and meet compliance obligations.
+Finotive may use third-party verification providers and may require additional documents or checks if information is unclear, incomplete, inconsistent, or high risk.
+Related Terms: Sections 5.2, 5.3, and 15.1

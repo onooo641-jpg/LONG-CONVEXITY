@@ -1,0 +1,10 @@
+What happens if my payment fails? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Purchasing Your Account What happens if my payment fails?
+What happens if my payment fails?
+Explains failed or pending payment issues.
+Copy for LLM
+If payment fails, the account may not be created or enabled. If payment is pending, account access may remain unavailable until payment clears and is confirmed.
+If you believe payment was taken but the account was not created, contact Support with your registered email, payment reference, date, amount, currency, and screenshots or receipts.
+Related Terms: Sections 5, 12.4, and 19.1

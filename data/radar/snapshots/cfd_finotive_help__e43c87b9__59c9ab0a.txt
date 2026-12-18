@@ -1,0 +1,10 @@
+What should I do if my platform login does not work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Platform Access & Login Credentials What should I do if my platform login does not work?
+What should I do if my platform login does not work?
+Support guidance for login issues.
+Copy for LLM
+First, confirm that your account is enabled, KYC is complete, you are using the correct platform, server, login, and password, and that you have copied credentials correctly.
+If the issue continues, contact Support with your account number, platform, screenshots, error message, device type, and approximate time of the issue.
+Related Terms: Sections 6.1, 6.2, and 19.1

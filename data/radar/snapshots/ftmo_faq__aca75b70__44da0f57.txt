@@ -118,6 +118,8 @@ Premium Program
 Pro ty nejlepší
 Plán navyšování účtu
 Postupujte k vyšším odměnám
+Doporučte a ušetřete
+Pozvěte známé a ušetřete společně
 Start FTMO Challenge
 Start now
 = 1024) && activeItem === 'futures'"
@@ -240,6 +242,7 @@ Získejte víc
 Psychologie tradingu
 Premium Program
 Plán navyšování účtu
+Doporučte a ušetřete
 Futures
 New
 Get Started

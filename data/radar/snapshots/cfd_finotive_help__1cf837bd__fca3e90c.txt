@@ -1,0 +1,16 @@
+How does the Solo evaluation work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo How does the Solo evaluation work?
+How does the Solo evaluation work?
+Explains the two-phase structure and targets.
+Copy for LLM
+Solo uses a two-phase evaluation. You must reach the profit target for the phase you are in, together with all other required conditions, before progressing.
+Phase
+Profit target
+Phase 1
+10%
+Phase 2
+5%
+The same static maximum drawdown and static daily drawdown apply in Phase 1, Phase 2, and funded status.
+Related Terms: LaunchPad product terms

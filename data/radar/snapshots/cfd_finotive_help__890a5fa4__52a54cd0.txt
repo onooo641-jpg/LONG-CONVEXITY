@@ -1,0 +1,10 @@
+How can I reduce single-trade dependency before requesting a Reward Payment? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies How can I reduce single-trade dependency before requesting a Reward Payment?
+How can I reduce single-trade dependency before requesting a Reward Payment?
+Provides practical example.
+Copy for LLM
+Because the calculation is based on total positive realised profit, losing trades do not reduce the percentage. To reduce the dependency, the trader needs additional positive realised profit from other closed trades before submitting the Reward Payment Request.
+Example: if total positive realised profit is $1,000 and the largest winning trade is $650, that trade is 65% and the condition is active. If additional winning trades increase total positive realised profit to $1,500 while the largest win remains $650, the percentage falls to 43.33%.
+Related Terms: Section 7.15

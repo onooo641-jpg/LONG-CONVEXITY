@@ -1,0 +1,10 @@
+Do I need KYC for a Free Trial Account? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding Do I need KYC for a Free Trial Account?
+Do I need KYC for a Free Trial Account?
+Explains KYC may differ for trial and paid accounts.
+Copy for LLM
+KYC requirements may differ depending on what Finotive makes available in the Dashboard. However, KYC or Enhanced KYC will be required before paid account access, Reward Payment eligibility, Finotive Pay access, or continued use where required by Finotive.
+Passing any trial registration step does not remove the need to complete KYC for paid products.
+Related Terms: Sections 5.2 and 5.3

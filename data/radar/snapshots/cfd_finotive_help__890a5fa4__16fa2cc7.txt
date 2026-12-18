@@ -1,0 +1,10 @@
+Can I copy trades from another person? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies Can I copy trades from another person?
+Can I copy trades from another person?
+Explains prohibited third-party use.
+Copy for LLM
+No. Copying trades from third-party accounts, shared master accounts, signal providers, account managers, challenge-passing services, or third-party trading groups is prohibited.
+If you cannot prove ownership and control of the strategy, master account, EA, or copier setup, Finotive may close the account and reject Reward Payments.
+Related Terms: Section 7.10

@@ -31,7 +31,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Payouts Spark Payouts
 How and when you can request payouts from a Spark Pro Account
-Updated today
+Updated yesterday
 Copy for LLM
 Spark includes one payout per trader, for life. You request it from your Spark Pro Account once you meet the requirements below.
 At a glance
@@ -84,8 +84,8 @@ Spark Consistency
 Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Static Payouts
-EOD Payouts
+Trail Pro Account
+EOD Pro Account
 Spark Evaluation
 Spark Pro Account
 Spark Consistency

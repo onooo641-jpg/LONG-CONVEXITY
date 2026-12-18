@@ -1,0 +1,19 @@
+TradeLocker | FunderPro Help Center Skip to main content
+Login Trading Rules Beware of Scams
+Login Trading Rules Beware of Scams
+Search for articles...
+All Collections
+TradeLocker
+TradeLocker
+Guides, tutorials and FAQs related to TradeLocker
+8 articles
+How can I add an instrument to favourites in TradeLocker? Use the search bar in TradeLocker to favourite instruments for quick access.
+How can I change the chart time zone in TradeLocker? Change the chart time zone in TradeLocker by selecting your preference from the chart footer.
+How can I check the spread in TradeLocker? View real-time spread info in TradeLocker by selecting any instrument in the left panel.
+How can I close or partially close an open position in TradeLocker? Close or reduce a position directly from the Positions tab in TradeLocker.
+How can I place a pending order in TradeLocker? Choose “Pending Order” in TradeLocker to set your entry price before execution.
+How can I place a trade in TradeLocker? Select an instrument, set your lot size, and choose Buy or Sell to place a trade.
+How can I view more details about an instrument in TradeLocker? Right-click any asset in TradeLocker to view specs like margin, spread, and leverage.
+How can I view my trade history in TradeLocker? Check the Closed tab in TradeLocker to view your past trade history.
+FunderPro Help Center
+All trading activity takes place in a simulated trading environment. Funds allocated are fictitious.

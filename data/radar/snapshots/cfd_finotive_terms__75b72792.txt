@@ -1,0 +1,398 @@
+Trading Rules & Objectives | Finotive Funding Drawdown Limits
+{
+$nextTick(() => {
+const navigationHeight =
+document.getElementById('navigation').clientHeight
+$watch('mobileOpen', () => {
+const promoBanner = document.getElementById('promoBanner')
+$refs.mobileMenu.style.maxHeight = `calc(100vh - ${navigationHeight}px - ${promoBanner?.clientHeight || 0}px)`
+})
+})
+}
+"
+>
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Accounts
+Overview
+All account types at a glance.
+Compare
+Compare accounts side by side.
+Plans
+Challenge
+Trade to earn funding.
+Solo FX
+New
+Forex only. 3 rules off.
+Instant
+Start trading instantly.
+Pro
+Advanced accounts for professionals.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Transparency
+Payouts
+Verified trader payouts.
+Reviews
+Real trader reviews.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Trading
+Overview
+Trading essentials.
+Trading Rules
+Account trading rules.
+Launchpad
+Affiliate
+Symbols
+FAQ
+EN
+العربية
+Español
+Bahasa Melayu
+Log In
+Get Funded
+EN
+العربية
+Español
+Bahasa Melayu
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Accounts
+Overview
+All account types at a glance.
+Compare
+Compare accounts side by side.
+Plans
+Challenge
+Trade to earn funding.
+Solo FX
+New
+Forex only. 3 rules off.
+Instant
+Start trading instantly.
+Pro
+Advanced accounts for professionals.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Transparency
+Payouts
+Verified trader payouts.
+Reviews
+Real trader reviews.
+= 1280) isOpen = true"
+@mouseleave="if (window.innerWidth >= 1280) close()"
+@focusin="if (window.innerWidth >= 1280) isOpen = true"
+@focusout="if (window.innerWidth >= 1280) close($event)"
+>
+Trading
+Overview
+Trading essentials.
+Trading Rules
+Account trading rules.
+Launchpad
+Affiliate
+Symbols
+FAQ
+Log In
+Get Funded
+Trading Rules
+Our rules follow professional and responsible trading. Every rule is in your dashboard, updated in real time and checked automatically, so challenge and payout reviews are fast.
+Challenge
+A streamlined evaluation with clear profit targets and defined risk rules.
+One Step
+Two Step
+Solo FX
+1-Step Solo
+Instant Funding
+Skip the evaluation and get your profits within hours of opening an account.
+Standard
+Lite
+Standard Solo
+Pro
+Pass our classic challenge and get a monthly salary on top for trading with consistency.
+One Step
+Two Step
+Two Step objectives
+Pass Stage One and Stage Two, then trade the funded account.
+Show amounts for
+$2.5K
+$5K
+$10K
+$25K
+$50K
+$100K
+$200K
+1
+Stage One
+Step 1 of 2
+Profit target
++7.5%
+$7,500 profit
+To pass
+2 profitable days
+Don't get any strikes
+Limits
+Daily drawdown
+4.5%
+$4,500 a day
+Max drawdown
+9%
+Floor $91,000
+Pass
+2
+Stage Two
+Step 2 of 2
+Profit target
++5%
+$5,000 profit
+To pass
+2 profitable days
+Don't get any strikes
+Limits
+Daily drawdown
+4.5%
+$4,500 a day
+Max drawdown
+9%
+Floor $91,000
+Pass
+Funded
+On demand · up to 95% split
+Profit target
+N/A
+Minimum payout 1%
+Payouts
+2 profitable days
+Don't get any strikes
+Limits
+Daily drawdown
+4.5%
+$4,500 a day
+Max drawdown
+9%
+Floor $91,000
+Strike rules
+2
+Recoverable rules
+2
+5 Strikes = Account Closure
+Fix it before you ask for a payout
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Floating drawdown
+The combined floating profit on each symbol may drop to −2% of the initial account balance on Challenge accounts, or −1.5% on Instant accounts. On Instant accounts, the first time is only a warning.
+2%
+$2,000 per symbol
+How it is measured
+Floating drawdown
+XAU/USD
+Breach
+Open P&L
+−$2,000
+Floating drawdown
+2%
+Limit
+−$2,000
+Room left
+$0
+$0
+Breach
+Limit −$2,000
+Open P&L, all XAU/USD trades
+Limit, 2% of the initial balance
+For example
+On a $100K account with an initial balance of $100,000, you have 2 open positions on XAUUSD with a combined floating P&L of −$3,000. This equates to a floating drawdown of 3% on XAUUSD positions combined. That is over the limit on every account (2% on Challenge, 1.5% on Instant), so it would be a breach.
+What happens
+During Funded Status, if the account experiences more than 2% floating drawdown on any symbol, a Strike will be issued, and the next payout reduced to a 10% profit split.
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Notional volume
+The total open volume across all open positions should not exceed 1,250% of the account balance.
+1,250%
+$1,250,000 open at once
+On your dashboard
+Notional volume
+Safe
+500%
+/1,250%
+750% available
+XAU/USD
+225%
+GBP/JPY
+150%
+EUR/USD
+125%
+For example
+On a $100K account your open trades can add up to $1,250,000. A new trade that takes the total to $1,300,000 is a breach, even if margin allows it.
+What happens
+During the challenge, exceeding the Notional Volume limit will result in a Strike, plus an account reset if in profit. If the account is not in profit, then no reset will occur until the account reaches the initial balance. During Funded Status, if you exceed the Notional Volume limit, a Strike will be issued and the next payout reduced to a 10% profit split.
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+High Frequency Trading
+Under 20% of your profit may come from trades held less than 2 minutes.
+20%
+of profit, under 2 minutes
+On your dashboard
+High Frequency Trading
+Warning
+12%
+/ 20% max
+Trades under 2 minutes
+12%
+$960
+Longer trades
+88%
+$7,040
+For example
+You made $3,500 this cycle and $1,050 of it (30%) came from trades held under 2 minutes. Make more on longer trades to get under 20%.
+What happens
+Request a payout while it is active and you get one strike, and that payout drops to 10%. In Stage One and Two it only shows in your progression report.
+Good to know
+Checked once you have 10 or more closed trades in the cycle.
+$el.scrollIntoView({ block: 'start' }))"
+x-bind:data-open="open"
+class="group/row scroll-mt-24 rounded-2xl border border-white/8 bg-v4-card-top transition-colors duration-200 data-[open=true]:border-white/14"
+>
+Liquidity Abuse
+Under 20% of your profit may come from trades opened and closed 21:00 to 22:59 UTC.
+20%
+of profit, 21:00 to 22:59 UTC
+On your dashboard
+Liquidity abuse
+Safe
+Thin-liquidity window
+21:00
+→
+22:59
+UTC
+All instruments
+21:00
+22:59
+00:00
+03:00
+06:00
+09:00
+12:00
+15:00
+18:00
+21:00
+24:00
+Profit made in the window · $640 / $8,000
+8% · Max limit 20%
+For example
+You made $2,000 this cycle and $600 (30%) came from trades opened and closed between 21:00 and 22:59 UTC. Trading the Asian session itself is fine.
+What happens
+Request a payout while it is active and you get one strike, and that payout drops to 10%.
+One window
+The same window covers every instrument, Asian indices included.
+Good to know
+Two ways to keep going
+Account reset
+Challenge only
+Broke a strike rule in your challenge? Start again from the starting balance instead of losing the account.
+When
+After a strike rule breach
+You get
+Back to $100,000
+Account refresh
+Funded only
+Paid
+Close to your max drawdown on a funded account? Pay once to restart it on fresh conditions.
+When
+Within 10% of max drawdown
+You get
+A fresh start, same plan
+Start Trading with Finotive Today
+Whether you're just starting out or scaling up your trading career, the proof is here. Finotive delivers!
+Start Trading Now
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+x-show="contactModal"
+x-transition
+x-cloak
+x-trap.noscroll="contactModal"
+@keydown.escape.window="contactModal = false"
+x-on:open-contact-modal.window="contactModal = true"
+x-on:close-contact-modal.window="contactModal = false"
+style="will-change: transform, opacity; transform: translateZ(0); backface-visibility: hidden; isolation: isolate"
+>
+{
+if (window.location.hash === '#contact') {
+$dispatch('open-contact-modal');
+}
+}"
+>
+We'll Be in Touch
+Thank you.
+Your callback request has been successfully submitted.
+A member of our team will contact you shortly.
+Get a callback
+Address
+Headquarters
+Finotive Funding Technologies Limited
+Innovation One Building, Level 2
+DIFC, Dubai, United Arab Emirates
+Reach us at
+[email protected]
+I agree to the Privacy Policy
+Your information is kept confidential and will only be used to contact you.
+Request Call Back
+Sending...
+Trade Smart.
+Trade Finotive .
+Address
+Finotive Funding Technologies Limited Innovation One Building, Level 2 DIFC, Dubai, United Arab Emirates
+Explore
+Accounts
+Payouts
+Reviews
+FAQ
+Careers
+Legal
+Terms and Conditions
+Privacy Policy
+Cookie Policy
+Get a callback
+[email protected]
+Finotive Funding is a trading name of Finotive Funding Technologies Limited (Company Number: 11088), having its registered office at Innovation One Building, Level 2, DIFC, Dubai, UAE, and VAT Registration Number 105195257800003. Finotive Funding Technologies Limited forms part of the Finotive One group of companies.
+Finotive Funding is a proprietary trading firm and does not provide investment services, investment advice, brokerage accounts, or accept capital deposits. Finotive Funding does not provide any of the investment services listed under the Capital Market Undertakings Act No. 256/2004 Coll. Trading platforms are powered by Finotive Markets LLC . By signing up to Finotive Funding, you agree to the terms and conditions of Finotive Funding , as well as the terms and conditions of the brokerage, Finotive Markets LLC .
+All information made available on this site is intended solely for educational and evaluative purposes in relation to trading on financial markets and does not constitute, and should not be construed as, investment advice, investment recommendations, business recommendations, analysis of investment opportunities, or any similar general recommendation in relation to the trading of financial instruments. Trading in financial markets is a high-risk activity, and you should never risk more than you can afford to lose.
+Payments relating to services provided by Finotive One entities may be received, administered, and processed by Finotive Pay (CY) Limited (Company Number: HE475209), having its registered office at 228 Archbishop Makarios III Ave, Agios Pavlos Court, Block A, Office 113, 3030 Limassol, Cyprus, in its capacity as payment agent acting for and on behalf of Finotive One group companies, including, without limitation, Finotive Funding Technologies Limited.
+The services offered on this site are not intended for residents of the Iran, or North Korea (officially, the Democratic People's Republic of Korea), or for use by any person in any country or jurisdiction where such distribution or use would be contrary to applicable local law or regulation.
+© Finotive Funding 2026 | All rights reserved.
+Payout Just Processed  💸
+just received
+$
+from an account.
+Check All Verified Payouts
+Verified by
+We use cookies
+Cookies help us deliver the best experience on our website. By using our website, you agree to the use of cookies.
+Find out how we use cookies.
+Accept all
+Reject

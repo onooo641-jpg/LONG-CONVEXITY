@@ -1,8 +1,9 @@
-Connecting MotiveWave to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connecting MotiveWave to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -32,7 +33,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms MotiveWave Connecting MotiveWave to Rithmic Connecting MotiveWave to Rithmic
 Follow this simple guide to download, install, and configure MotiveWave to start trading efficiently with DayTraders.
-October 22, 2026
+Updated this week
 Copy for LLM
 Some MotiveWave users may want to connect multiple trading platforms to their Rithmic account. In order to avoid paying multiple platform fees you can use Rithmic R|Trader Pro to feed data to your trading platforms (including MotiveWave). Here are the instructions:
 Step 1: Download and Install MotiveWave
@@ -76,7 +77,7 @@ Remember My Password : On
 Click Connect to access your trading environment.
 Your MotiveWave client is now fully configured and ready for trading. If you encounter any issues, refer to the support documentation or contact the DayTraders support team for assistance.
 With this guide, you’ve successfully downloaded, set up MotiveWave, and connected it to Rithmic. Whether you’re placing your first trade or integrating multiple platforms, you’re now ready to leverage MotiveWave’s powerful tools. Happy trading!
-DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Disclaimer: MotiveWave is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from MotiveWave. For setup, feature or billing questions, please contact MotiveWave's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connecting Finamark to Rithmic

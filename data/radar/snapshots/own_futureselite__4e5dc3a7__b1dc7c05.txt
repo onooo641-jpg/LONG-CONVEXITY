@@ -7,7 +7,7 @@ Nitro accounts
 Maximum Daily Profit and the move to Live
 Maximum Daily Profit and the move to Live
 What happens when you reach the daily threshold.
-Updated this week
+Updated over a week ago
 Table of contents
 Maximum Daily Profit
 The moment your net simulated profit for the day reaches the cap, your Elite Account goes dormant and the Risk Team may invite you to a Live account. Simulated profit above the cap on that day does not count towards a Programme Payment. An invitation to Live under this rule does not, by itself, authorise real-market execution on your behalf; any such arrangement would require a separate written agreement and would require us to hold any authorisation necessary for it.

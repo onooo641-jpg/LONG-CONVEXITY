@@ -1,0 +1,10 @@
+Can platform access be restricted during review? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Platform Access & Login Credentials Can platform access be restricted during review?
+Can platform access be restricted during review?
+Explains close-only mode.
+Copy for LLM
+Yes. During Manual Review, Risk Review, Compliance Review, technical suspension, fraud review, or account-control review, Finotive may restrict account access or place the account into close-only mode.
+During Manual Review, you may close and manage existing open positions, but you may not open new positions unless Finotive confirms otherwise.
+Related Terms: Sections 2, 7.24, and 18.1

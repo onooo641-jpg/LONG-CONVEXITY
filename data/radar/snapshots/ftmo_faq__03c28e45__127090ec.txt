@@ -118,6 +118,8 @@ Premium Programm
 Werden Sie Teil der Spitzenperformer
 Skalierungsplan
 Wachsen Sie auf bis zu 2 Mio. $
+Refer & Save
+Freunde einladen und gemeinsam sparen
 FTMO Challenge starten
 Jetzt starten
 = 1024) && activeItem === 'futures'"
@@ -240,6 +242,7 @@ Mehr erreichen
 Trading-Psychologie
 Premium Programm
 Skalierungsplan
+Refer & Save
 Futures
 New
 Get Started

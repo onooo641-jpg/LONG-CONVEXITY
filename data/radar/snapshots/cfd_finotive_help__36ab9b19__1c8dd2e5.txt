@@ -1,0 +1,10 @@
+What is Maximum Drawdown? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls What is Maximum Drawdown?
+What is Maximum Drawdown?
+Explains static drawdown.
+Copy for LLM
+Maximum Drawdown restricts cumulative losses from the Initial Account Balance. It is static and does not trail upward with profits.
+Open equity and floating losses are included. A Maximum Drawdown breach is a Hard Breach and results in immediate and permanent account closure. There is no warning and no Strike.
+Related Terms: Section 7.5

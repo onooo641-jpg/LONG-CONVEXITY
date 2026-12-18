@@ -1,8 +1,9 @@
-Connecting Sierra Chart to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connecting Sierra Chart to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
+Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -32,7 +33,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Sierra Charts Connecting Sierra Chart to Rithmic Connecting Sierra Chart to Rithmic
 Learn how to connect Sierra Chart to Rithmic with this easy guide.
-October 22, 2026
+Updated this week
 Copy for LLM
 For updated instructions on how to connect Sierra Chart to Rithmic, please visit their connection guide .
 Sierra Chart offers full support for the Rithmic trading platform, allowing access to the exchanges that Rithmic provides.
@@ -109,10 +110,10 @@ If you encounter a "Permission Denied" error, review your connection settings ca
 Ensure your Trading Username and Password are correct.
 Check if the credentials are too long (greater than 31 characters).
 Ensure you’ve signed all necessary agreements with Rithmic by logging into the R-Trader software.
-DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Disclaimer: Sierra Chart is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from Sierra Chart. For setup, feature or billing questions, please contact Sierra Chart's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connecting Finamark to Rithmic
+Connect BookMap to Rithmic
 Connecting to Rithmic Services
 Connecting Quantower to Rithmic
 Connecting ATAS to Rithmic

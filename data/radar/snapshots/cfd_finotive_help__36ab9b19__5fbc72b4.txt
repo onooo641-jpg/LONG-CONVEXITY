@@ -1,0 +1,10 @@
+Do Minimum Profitable Days shorten my payout cooldown? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Core Risk Rules & Exposure Controls Do Minimum Profitable Days shorten my payout cooldown?
+Do Minimum Profitable Days shorten my payout cooldown?
+Clarifies MPDs and cooldowns.
+Copy for LLM
+No. Minimum Profitable Days do not shorten any Reward Payment cooldown or Payout Cycle.
+If you complete Minimum Profitable Days before the cooldown expires, you may pause trading and return when eligible.
+Related Terms: Section 7.21

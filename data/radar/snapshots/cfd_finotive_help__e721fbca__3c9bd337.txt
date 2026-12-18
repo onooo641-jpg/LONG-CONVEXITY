@@ -1,0 +1,18 @@
+How does a Phase 2 Continuation work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets How does a Phase 2 Continuation work?
+How does a Phase 2 Continuation work?
+Explains how an eligible trader can keep Phase 1 completed and restart directly from Phase 2.
+Copy for LLM
+If your eligible 2-Step Challenge ends during Phase 2, you may receive an offer to purchase a new account beginning directly from Phase 2.
+This means:
+You do not need to complete Phase 1 again.
+Phase 1 is treated as completed for the newly issued account.
+You receive a fresh Phase 2 starting balance.
+Your Phase 2 drawdown limits are fully restored.
+You remain one successful phase away from 2-Step Challenge-Funded Status.
+Your previous Phase 2 profits, losses, Minimum Profitable Days, and target progress do not transfer. The new account begins Phase 2 from the start.
+The applicable Phase 2 target, Minimum Profitable Days, drawdown limits, and all other account rules are those shown for the newly issued account in your Dashboard and the Terms.
+Example: If a $100,000 account ends during Phase 2, the trader may be offered a fresh $100,000 account beginning directly from Phase 2. Phase 1 remains completed, but all Phase 2 metrics begin again from zero.
+Related Terms: Sections 8.7.2 and 13.5

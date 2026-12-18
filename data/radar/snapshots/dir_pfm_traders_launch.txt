@@ -11,7 +11,7 @@ Prop Firm Marketplace Find vetted providers. Reach prop firms
 Join prop trading's global event series
 Forex Futures Crypto Perps
 En En Es
-Log in Sign Up Sign Up
+Log in Sign Up
 En En Es
 Log in
 All Firms
@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Tr
 Traders Launch
-3540
+3551
 CEO
 Max Thomas
 Country
@@ -67,7 +67,7 @@ Years in Operation
 4
 Tr
 Traders Launch
-3540
+3551
 United States
 Set as Favorite
 CEO

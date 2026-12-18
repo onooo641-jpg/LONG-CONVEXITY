@@ -1,0 +1,19 @@
+How does a Phase 1 Rapid Rebuy work? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets How does a Phase 1 Rapid Rebuy work?
+How does a Phase 1 Rapid Rebuy work?
+Explains how traders can restart an eligible Phase 1 account with a 40% discount.
+Copy for LLM
+If an eligible 2-Step Challenge ends during Phase 1, you may receive a Phase 1 Rapid Rebuy offer.
+A Phase 1 Rapid Rebuy provides:
+A account reset with the same nominal account size.
+A fresh starting balance.
+Fully restored Phase 1 drawdown limits.
+Fresh Phase 1 performance metrics.
+A 40% discount against the applicable standard undiscounted price.
+Your previous trades, profits, losses, Minimum Profitable Days, and target progress do not transfer to the new account.
+The discount is calculated against the standard undiscounted price for the same 2-Step Challenge account size when the Rapid Rebuy offer is generated. It is not necessarily calculated against an affiliate price, promotional price, or the amount originally paid.
+Example: If the standard price of a $100,000 2-Step Challenge is $555, the Phase 1 Rapid Rebuy price would be $333, creating a saving of $222.
+Rapid Rebuy discounts cannot be combined with another promotional or affiliate code unless the checkout expressly permits it.
+Related Terms: Sections 8.7.2 and 13.5

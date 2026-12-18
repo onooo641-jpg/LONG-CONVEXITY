@@ -1,0 +1,10 @@
+What is Realised-Loss Recovery Over-Sizing? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trading Behaviour & Prohibited Strategies What is Realised-Loss Recovery Over-Sizing?
+What is Realised-Loss Recovery Over-Sizing?
+Explains manual review trigger.
+Copy for LLM
+Realised-Loss Recovery Over-Sizing may be flagged where, after a position or group of positions on an instrument closes with a cumulative realised loss, the trader opens a new position or group of positions on the same instrument and any direction with cumulative volume of at least twice the confirmed losing reference volume.
+This is a Risk Review trigger, not an automatic Strike, Conditional Strike, Formal Warning, or automatic Reward Payment reduction.
+Related Terms: Section 7.13

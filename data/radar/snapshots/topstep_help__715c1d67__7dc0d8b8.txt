@@ -537,6 +537,7 @@ Double-check before you use it
 Open the TopstepX Account drop-down
 Click Flatten All
 Click Confirm
+⚠️ Sim and Live accounts are separate: flattening your Sim accounts does not affect your Live Funded Account. On a Live Funded Account, positions close as the closing orders fill.
 Daily Loss Limit Value Not Showing in Header
 If the Daily Loss Limit value isn't visible in your account header, try these steps:
 Set your browser zoom to 100% and make sure the window is fully maximized — header values can disappear when the window is too narrow.
@@ -573,8 +574,8 @@ TopstepX offers a video library on YouTube with a variety of videos to help you 
 These videos are designed to provide quick, easy-to-follow guidance so you can find the information you need and learn at your own pace. Whether you’re just getting started or diving deeper into specific features, the library is a great place to find the information you’re looking for.
 You can access these videos anytime on YouTube .
 Related Articles
-General Platform Troubleshooting
 Quantower Connection Instructions
+What is Responsible Trading?
 TopstepX™ Live Performance Bonus
 TopstepX™ API Access
 TopstepX: Price Alerts

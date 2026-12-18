@@ -7,7 +7,7 @@ Elite Packs
 Using cards
 Using cards
 Where cards can be used and how many times.
-Updated this week
+Updated over a week ago
 Open your Inventory, choose a card and press Use card. Cards that act on an account ask which account first; the apply screen only lists accounts the card can be used on. Read the card's scope first so you pick the right one.
 If a card changes an account rule, only the change shown for that card applies, on the account or accounts and for the period specified. All other rules continue to apply.
 Scope on the card

@@ -1,0 +1,41 @@
+What are the trading conditions on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo What are the trading conditions on Solo?
+What are the trading conditions on Solo?
+Full table of Solo trading conditions.
+Copy for LLM
+The table below sets out the trading conditions and permissions that apply to Solo accounts.
+Condition
+Solo
+Instruments
+FX only
+Commission
+$2.50 round turn
+Spreads
+Raw
+Leverage
+1:33
+Notional volume
+Based on account size
+Account profit cap
+$50,000
+Expert Advisors (EAs)
+Prohibited
+VPN
+Prohibited
+News trading
+No restrictions
+Low liquidity hours
+No restrictions
+High-frequency trading
+No restrictions
+Profit concentration
+No restrictions
+Stop loss
+Not required
+Consistency
+No consistency rule
+Profit Split
+80%
+Related Terms: LaunchPad product terms

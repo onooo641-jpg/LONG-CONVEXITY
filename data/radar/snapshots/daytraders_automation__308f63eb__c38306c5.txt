@@ -1,0 +1,111 @@
+ArcTrader Platform Overview | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Trading Platforms
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ArcTrader Platform Overview
+How to Sign into ArcTrader
+Multiple-Chart Layouts in ArcTrader
+Buy/Sell Buttons and Bid/Ask Lines
+Chart Trading
+Depth of Market
+Market, Limit, and Stop Orders
+Order Ticket
+Take Profit and Stop Loss
+Account Manager
+Details Widget
+News Widget
+ArcTrader Crypto Demo Account
+Using ArcTrader on Your Phone
+Hotkeys in ArcTrader
+Chart Tools in ArcTrader
+Settings: Display and Order Confirmations
+Settings: Streamer Mode
+Signal in ArcTrader
+Stats in ArcTrader
+Trade Copier in ArcTrader
+ArcTrader on Phone and Tablet
+ArcTrader Troubleshooting and FAQ
+Contract Rolls in ArcTrader
+Managing Orders and Positions in ArcTrader
+Settings: Risk Limits and Position Brackets
+NQ Basics: Ticks, Points and Dollars
+How to Add ArcTrader to Your Home Screen
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms ArcTrader ArcTrader Platform Overview ArcTrader Platform Overview
+ArcTrader is DayTraders’ in-house trading platform built to give traders access to charting, order placement, account management, and market monitoring tools in one workspace.
+Updated over 2 weeks ago
+Copy for LLM
+ArcTrader is DayTraders' main, fully supported platform.
+With ArcTrader, traders can view charts, monitor symbols, manage orders, track positions, use Depth of Market, access watchlists, and manage account activity directly from the platform.
+ArcTrader includes many advanced charting features, including multiple chart layouts, chart trading tools, order tickets, bid/ask lines, Japanese chart types, drawing tools, and more.
+What is ArcTrader?
+ArcTrader allows traders to:
+View live charts
+Search and select symbols
+Place trades
+Manage open positions
+Review working orders
+Monitor account status
+View account balance and P&L
+Access order entry tools
+Use Depth of Market
+Organize symbols and layouts
+Use drawing tools and indicators
+Main Platform Areas
+The left menu takes you to each area of ArcTrader:
+Trade : your main workspace, with charts, the order panel and Account Manager.
+Copier : copy trades from a leader account to follower accounts.
+Stats : review your results, including a monthly profit and loss calendar and analysis by how long you held each trade.
+News : market news and an economic calendar.
+Settings : your own display options, privacy (streamer) mode, hotkeys and personal risk limits.
+The Trade screen has three parts:
+Chart area : the selected symbol and price, with drawing tools, indicators, Buy and Sell buttons, and up to 8 charts in one layout.
+Order and DOM panel (right): the Order tab to place Market, Limit and Stop orders, and the DOM tab to see depth of market and trade from it.
+Account Manager (bottom): balance, P&L, loss limits, positions, orders, order history and trades.
+What Can You Do in ArcTrader?
+In ArcTrader you can:
+Select a trading account and a market symbol
+Change the chart timeframe, add indicators and use drawing tools
+Place Buy or Sell orders: Market, Limit and Stop
+Add take profit and stop loss exits
+View open positions, working orders, order history and closed trades
+See your account status, balance, open P&L, day P&L and loss limits
+Flatten all open positions with one click
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Account Manager
+Chart Trading
+Onyx Platform FAQ (Rithmic-Powered)
+Multiple-Chart Layouts in ArcTrader
+Supported Platforms
+On this page
+What is ArcTrader?
+Main Platform Areas
+What Can You Do in ArcTrader?

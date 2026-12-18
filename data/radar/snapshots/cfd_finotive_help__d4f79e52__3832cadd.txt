@@ -1,0 +1,10 @@
+What is a Risk Review? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reviews, Appeals, Complaints & Support What is a Risk Review?
+What is a Risk Review?
+Explains risk review.
+Copy for LLM
+Risk Review is a review by Finotive’s Risk team of trading behaviour, trading strategy, account activity, dashboard metrics, platform activity, manual flags, or conduct that may require assessment.
+Realised-Loss Recovery Over-Sizing, HFT, news straddling, latency abuse, coordination, and other prohibited behaviour may be referred to Risk Review.
+Related Terms: Sections 2, 7.2, 7.13, 7.18, and 7.24

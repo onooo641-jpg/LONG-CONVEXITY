@@ -1,0 +1,22 @@
+What account types does Finotive offer? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account What account types does Finotive offer?
+What account types does Finotive offer?
+High-level table of account products.
+Copy for LLM
+Finotive offers several simulated account programmes. Each has its own objectives, risk limits, Reward Payment conditions, Reward Split terms, and rule consequences.
+Account typeSummary
+1-Step Challenge
+One evaluation stage before eligibility for Simulated Funded Status.
+2-Step Challenge
+Two evaluation phases before eligibility for Simulated Funded Status.
+1-Step Pro
+One Pro evaluation stage with Pro benefits after funded status, subject to Pro rules.
+2-Step Pro
+Two Pro evaluation phases with Pro benefits after funded status, subject to Pro rules.
+Instant Funding Standard
+Direct-access simulated funded account with no Challenge Phase and Standard conditions.
+Instant Funding Lite
+Direct-access simulated funded account with Lite conditions, 5 Minimum Profitable Days, and 14-day cooldown after first Reward Payment.
+Related Terms: Section 4

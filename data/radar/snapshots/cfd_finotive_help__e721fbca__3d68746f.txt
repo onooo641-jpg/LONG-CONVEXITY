@@ -1,0 +1,16 @@
+How long do I have to purchase a Rapid Reset? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets How long do I have to purchase a Rapid Reset?
+How long do I have to purchase a Rapid Reset?
+Explains how the Rapid Reset countdown timer and offer expiry work.
+Copy for LLM
+Rapid Reset offers are available only while the countdown displayed in your Dashboard remains active.
+To secure the offer, payment must be successfully completed before the timer reaches zero.
+Starting checkout does not reserve the offer.
+Initiating a payment does not extend the timer.
+Closing or refreshing the Dashboard does not restart the timer.
+The expiry time is determined by Finotive's system records.
+An expired offer is not guaranteed to be extended or recreated.
+Once the timer expires, the displayed price or the ability to continue from that account stage may be withdrawn.
+Related Terms: Section 13.5

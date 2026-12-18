@@ -1,0 +1,10 @@
+Which account has no Challenge Phase? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Choosing the Right Account Which account has no Challenge Phase?
+Which account has no Challenge Phase?
+Clarifies direct-access account types.
+Copy for LLM
+Instant Funding Standard and Instant Funding Lite have no Challenge Phase. Once purchased, KYC is completed, and the account is enabled, the trader may trade under the applicable Instant Funding rules.
+No Challenge Phase does not mean no rules. Instant accounts still have drawdown limits, Notional Volume limits, Reward Payment conditions, and prohibited strategy rules.
+Related Terms: Sections 4 and 9

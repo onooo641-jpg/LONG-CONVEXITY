@@ -118,6 +118,8 @@ Premium Programme
 Únase a los mejores
 Scaling Plan
 Crezca hasta $2M
+Refer & Save
+Invite a sus amigos y ahorren juntos
 Comenzar FTMO Challenge
 Empiece ahora
 = 1024) && activeItem === 'futures'"
@@ -241,6 +243,7 @@ Logra Más
 Psicología de Trading
 Premium Programme
 Scaling Plan
+Refer & Save
 Futures
 New
 Get Started

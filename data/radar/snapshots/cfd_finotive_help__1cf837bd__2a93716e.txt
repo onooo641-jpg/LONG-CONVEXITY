@@ -1,0 +1,15 @@
+Which instruments can I trade on Solo? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo Which instruments can I trade on Solo?
+Which instruments can I trade on Solo?
+Explains the permitted trading universe.
+Copy for LLM
+Solo permits trading on supported FX instruments only. The permitted instruments are shown on the Solo product page and in the trading platform.
+The following are not part of the Solo trading universe.
+Metals, including Gold (XAUUSD)
+Indices
+Energies
+Commodities
+Single stocks
+Related Terms: LaunchPad product terms

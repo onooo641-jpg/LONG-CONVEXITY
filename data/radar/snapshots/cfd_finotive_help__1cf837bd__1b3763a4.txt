@@ -1,0 +1,10 @@
+Do my strikes reset when I become funded? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections LaunchPad-1: Solo Do my strikes reset when I become funded?
+Do my strikes reset when I become funded?
+Answers a specific and easily misunderstood point.
+Copy for LLM
+Yes. The strike count resets to zero at the point you achieve Simulated Funded Status.
+Strikes do not reset between Phase 1 and Phase 2, or on a challenge restart. They carry through the whole challenge.
+Related Terms: LaunchPad product terms

@@ -1,0 +1,11 @@
+What is Finotive Funding? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Getting Started with Finotive Funding What is Finotive Funding?
+What is Finotive Funding?
+A plain-English overview of Finotive Funding and simulated funded accounts.
+Copy for LLM
+Finotive Funding provides simulated trading programmes where traders can demonstrate trading performance, discipline, and risk management. The programmes are designed for evaluation, education, simulation, account administration, and contractual reward calculation.
+All Finotive Funding accounts are demo, simulated, notional, and non-executable. Trades are not placed into live financial markets by Finotive Funding and the account balance shown is not client money, a deposit, or live capital held for the trader.
+Where a trader becomes eligible, Finotive may make a contractual Reward Payment from eligible simulated profits. Trader-facing materials may still use the word payout, but under the Terms this is a Reward Payment from eligible simulated profits.
+Related Terms: Sections 1.1, 1.3, 1.4, 2, and 12

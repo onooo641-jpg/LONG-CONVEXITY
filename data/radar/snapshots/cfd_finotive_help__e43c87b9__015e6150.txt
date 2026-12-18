@@ -1,0 +1,10 @@
+Why can I see credentials but not trade? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Platform Access & Login Credentials Why can I see credentials but not trade?
+Why can I see credentials but not trade?
+Explains disabled account pending KYC/enabling.
+Copy for LLM
+Credentials may be visible before the account is fully enabled. If KYC, agreement acceptance, payment confirmation, platform provisioning, or compliance checks are still pending, the account may be disabled or unavailable for trading.
+Check the Dashboard for outstanding tasks. If nothing is shown and you still cannot trade, contact Support.
+Related Terms: Sections 5 and 6.1

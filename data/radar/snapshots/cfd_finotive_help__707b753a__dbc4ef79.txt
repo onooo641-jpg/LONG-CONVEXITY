@@ -1,0 +1,10 @@
+When can I request my first Reward Payment? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay When can I request my first Reward Payment?
+When can I request my first Reward Payment?
+Explains on-demand first request.
+Copy for LLM
+The first Reward Payment Request is available on demand once the account is eligible under the Terms.
+For Challenge-Funded and Pro accounts, the account must first reach Simulated Funded Status. For Instant Funding, the account must generate eligible simulated profits and satisfy all Reward Payment conditions. KYC, compliance, Section 7, open-position closure, Finotive Pay eligibility, and Minimum Profitable Days where applicable must also be satisfied.
+Related Terms: Sections 8.3, 9.3, 10.3, and 12.2

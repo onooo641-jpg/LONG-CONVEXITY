@@ -1,0 +1,10 @@
+Why do I not see real-time warnings during Challenge or Pro Challenge? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Dashboard, Metrics & Rule Visibility Why do I not see real-time warnings during Challenge or Pro Challenge?
+Why do I not see real-time warnings during Challenge or Pro Challenge?
+Explains new Challenge reporting design.
+Copy for LLM
+During Challenge and Pro Challenge phases, Finotive does not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
+Instead, relevant findings may be included in the Challenge Phase Progression Report when the trader successfully completes the applicable stage and progresses to the next stage.
+Related Terms: Section 7.3

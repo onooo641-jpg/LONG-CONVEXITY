@@ -1,0 +1,10 @@
+Can Finotive delay, reduce, reject, reverse, or reclaim a Reward Payment? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Reward Payments, Reward Splits & Finotive Pay Can Finotive delay, reduce, reject, reverse, or reclaim a Reward Payment?
+Can Finotive delay, reduce, reject, reverse, or reclaim a Reward Payment?
+Explains Finotive rights.
+Copy for LLM
+Yes. Finotive may withhold, delay, adjust, reduce, reject, reverse, or reclaim any Reward Payment where it reasonably suspects fraud, breach, prohibited conduct, non-compliance, payment issues, account-control concerns, sanctions issues, system error, pricing error, or where Risk or Compliance review is pending.
+Breaches or review triggers may also be enforced retrospectively if discovered after a Reward Payment has been processed.
+Related Terms: Sections 7.24 and 12.2

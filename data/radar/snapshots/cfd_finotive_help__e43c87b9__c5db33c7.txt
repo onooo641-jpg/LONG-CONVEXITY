@@ -1,0 +1,38 @@
+Are platform commissions the same on every account? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Platform Access & Login Credentials Are platform commissions the same on every account?
+Are platform commissions the same on every account?
+Explains commissions and Pro benefit.
+Copy for LLM
+No. Trading commissions may vary depending on the account type and instrument being traded.
+The commission rates currently applied are as follows:
+Standard Accounts, Challenge Accounts, Instant Funding Accounts, and Instant Lite Accounts
+Instrument Type
+Commission
+Forex
+USD 5 per lot
+Energies
+USD 6 per lot
+Metals
+USD 6 per lot
+Indices
+No commission
+Crypto
+0.06%
+PRO Accounts
+PRO Accounts benefit from reduced commission rates on selected instruments.
+Instrument Type
+Commission
+Forex
+USD 4 per lot
+Energies
+USD 6 per lot
+Metals
+USD 5 per lot
+Indices
+No commission
+Crypto
+0.045%
+Please note that commissions, spreads, symbol specifications, and execution conditions may be updated from time to time. The latest applicable trading conditions are always reflected on the trading platform and within the Finotive Dashboard.
+Related Terms: Sections 6.4 and 10.4

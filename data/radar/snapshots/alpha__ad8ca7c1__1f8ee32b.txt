@@ -52,23 +52,24 @@ Help Center
 Start Evaluation
 Sign In
 What is the Consistency Rule? (2026)
-By the Alpha Futures Team · Updated November 22, 2026
+By the Alpha Futures Team · Updated December 17, 2026
 A consistency rule limits how much of your total profit can come from your single best trading day.
 It is written as a share of net profit. With a 50% rule and $3,000 of net profit, your best day can be no more than $1,500. If one day is too large, you keep trading until profit on other days brings that share back under the limit.
-At Alpha Futures it is 50% on Standard evaluations, 40% on Advanced evaluations and on Zero and Standard Qualified Accounts, 20% on Direct, and none on Zero evaluations or Advanced Qualified Accounts.
+At Alpha Futures it is 50% on Standard evaluations, 40% on Advanced evaluations and on Zero and Standard Qualified Accounts, 20% on Direct, and none on Zero evaluations or Advanced Qualified Accounts. Static (OPS 003), a limited release, has none on the evaluation or the Qualified Account.
 Key fact At Alpha Futures
 What it measures Your best day's profit as a share of your net profit
-Evaluations Standard 50%, Advanced 40%, Zero none. You pass only when you reach the profit target and meet the rule.
-Qualified Accounts Zero and Standard 40%, Direct 20%, Advanced none. Measured on profit since your last request.
+Evaluations Standard 50%, Advanced 40%, Zero and Static none. You pass only when you reach the profit target and meet the rule.
+Qualified Accounts Zero and Standard 40%, Direct 20%, Advanced and Static none. Measured on profit since your last request.
 Going over it on a Qualified Account The account is not breached. You keep trading until the rule is met.
 Futures trading involves substantial risk. Alpha Futures evaluations and Qualified Accounts are simulated; past simulated results do not guarantee future results.
-Updated October 23, 2026: Current plans are Zero, Standard, Advanced, and Direct. Premium was discontinued in July 2026.
+Updated December 17, 2026: Current plans are Zero, Standard, Advanced and Direct, plus Static (OPS 003), a limited release. Premium was discontinued in July 2026.
 Current Alpha Futures consistency rules
 Plan Evaluation Qualified Account
 Zero None 40% between performance fee requests
 Standard 50% 40% between performance fee requests
 Advanced 40% None
 Direct No evaluation 20% for performance fee eligibility
+Static (OPS 003) None None
 On the Standard Plan, the optional No Consistency in Qualified add-on removes the 40% consistency rule from your simulated Standard Qualified Account; the Standard Evaluation keeps its 50% rule. See No Consistency in Qualified: the Standard Plan add-on .
 What is the 50% consistency rule?
 The 50% consistency rule means no single trading day can be more than 50% of your net profit. At Alpha Futures it applies to Standard evaluations. On a simulated $50K Standard evaluation with a $3,000 profit target, keep your best day at $1,500 or less so you can pass as soon as you reach the target. If your best day is $2,000, you need at least $4,000 of net profit before you pass, even though the target is $3,000.
@@ -81,7 +82,7 @@ Suppose your best day is $2,500 and your net profit is $4,000. That day accounts
 What happens if you break the consistency rule?
 On a Qualified Account, breaking the consistency rule does not breach the account. You just can't request a performance fee while your best day is 40% or more of your net profit (20% or more on Direct). It drops back under the limit as you add net profit on other days. The ratio counts profit since your last request and resets after each request. In an evaluation, you don't pass until the rule is met. To check your numbers, use the consistency rule calculator .
 Evaluation and Qualified rules are different
-Zero has no evaluation consistency rule, but its Qualified Account uses 40% between performance fee requests. Advanced uses 40% during evaluation and none after qualification. Standard uses 50% during evaluation and 40% after qualification. Direct skips evaluation but uses 20% for performance fee eligibility.
+Zero has no evaluation consistency rule, but its Qualified Account uses 40% between performance fee requests. Advanced uses 40% during evaluation and none after qualification. Standard uses 50% during evaluation and 40% after qualification. Direct skips evaluation but uses 20% for performance fee eligibility. Static (OPS 003) has no consistency rule at either stage.
 Consistency versus other rules
 Profit target: the net profit you must reach to pass an evaluation.
 Consistency: the allowed concentration of profit in your best day.
@@ -98,6 +99,8 @@ What is the Standard evaluation consistency rule?
 Standard evaluations use 50%; Standard Qualified Accounts use 40% between performance fee requests.
 Does Direct have an evaluation consistency rule?
 Direct has no evaluation. Its Qualified Account has a 20% consistency rule for performance fee eligibility.
+Does Static (OPS 003) have a consistency rule?
+No. Static, a limited release, has no consistency rule on the evaluation or the Qualified Account.
 Alpha Futures accounts use simulated funds. Performance fees are based on eligible simulated results and are not guaranteed.
 More Articles
 Sign Up for an
@@ -105,11 +108,11 @@ Exclusive Welcome Offer
 Subscribe to Alpha Futures emails for an exclusive welcome offer, trader insights, product updates and discounts. Enter your email to stay one step ahead. You can unsubscribe at any time.
 Thank you for signing up to our newsletter
 Oops! Something went wrong while submitting the form.
-315,329
+325,816
 Qualified Analysts
 1.1Million+
 Traders
-$110M
+$120M
 Performance Fees Paid
 Quick Links
 Home About How it works

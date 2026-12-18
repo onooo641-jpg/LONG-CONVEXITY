@@ -1,0 +1,24 @@
+What carries over after a Rapid Reset? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Rapid Resets What carries over after a Rapid Reset?
+What carries over after a Rapid Reset?
+Clarifies which progress and account benefits transfer for each Rapid Reset type.
+Copy for LLM
+What carries over depends on the type of Rapid Reset purchased.
+Phase 1 Rapid Rebuy
+Nothing transfers from the failed Phase 1 account. The account resets Phase 1 from the start.
+Phase 2 Continuation
+Phase 1 is treated as completed for the new account. Previous Phase 2 profit or loss, target progress, Minimum Profitable Days, positions, and performance metrics do not transfer.
+Funded Recovery
+The trader may return directly to their 2-Step Challenge-Funded account. Unless the offer expressly states otherwise, the following do not transfer:
+Simulated profits or losses.
+Pending or previously eligible Reward Payments.
+Reward Payment cooldown or cycle progress.
+Funded account age.
+Scaling progress or an increased account balance.
+An increased Reward Split.
+Minimum Profitable Days.
+Open positions or previous trading statistics.
+Each Rapid Reset begins with a fresh account balance and fresh applicable drawdown limits.
+Related Terms: Sections 8.7.2 and 8.7.3

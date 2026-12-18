@@ -1,0 +1,10 @@
+What happens after I purchase? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Trader Agreement, KYC & Verification What happens after I purchase?
+What happens after I purchase?
+Explains agreement/KYC journey.
+Copy for LLM
+After purchase, you may need to sign or accept the applicable Trader Agreement, complete KYC, and satisfy payment ownership, sanctions, location, or compliance checks before trading is enabled.
+Your trading credentials may be visible in the Dashboard, but access can remain disabled until required onboarding is complete.
+Related Terms: Sections 1.2, 5, and 6.1

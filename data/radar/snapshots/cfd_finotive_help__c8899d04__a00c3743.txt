@@ -1,0 +1,10 @@
+Can I open trades during a manual review? | Finotive Funding
+Frequently Asked Questions
+Go to Finotive Funding
+All collections Starting to Trade Can I open trades during a manual review?
+Can I open trades during a manual review?
+Sets expectations.
+Copy for LLM
+No, not unless Finotive confirms otherwise. During Manual Review, you may close and manage existing open positions, but you may not open new positions.
+Manual Review may pause Reward Payment processing and may involve Risk or Compliance requests.
+Related Terms: Sections 2, 7.24, and 18.1
