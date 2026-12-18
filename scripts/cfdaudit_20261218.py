@@ -192,5 +192,70 @@ def cash_main():
             print(out)
 
 
+# ---- CFDFILLS (docs/PREREG_CFDFILLS_20261218.md): tick-replay adjustment, VMODE=ticks
+TICKS = "data/public/cfdfills_us100_ticks.csv"
+DR = {}
+_HIT = {"n": 0, "used": 0}
+
+
+def leg_tick(arrs, e0, last, px, d, S, k, h1):
+    g = leg_audit(arrs, e0, last, px, d, S, k, h1)
+    if not DR:
+        return g
+    t = pd.Timestamp(arrs[3][e0]).tz_localize("UTC").tz_convert("America/New_York")
+    key = (str(t.date()), t.hour * 60 + t.minute, int(bool(h1)))
+    _HIT["n"] += 1
+    v = DR.get(key)
+    if v is not None and v[0] == d and np.isfinite(v[1]):
+        _HIT["used"] += 1
+        g = dict(g)
+        g["pts"] = g["pts"] + v[1] * S
+        g["xp"] = px + d * g["pts"]
+        g["mae"] = max(g["mae"], -g["pts"])
+    return g
+
+
+def ticks_one(n):
+    c, c13 = _G["c"], _G["c13"]
+    h2, er, exp = SET[n]
+    choice = CI.choices()[n]
+    AUD.update(gap=False, ss=0.0, th=0.0, es=0.0, spike=False)
+    out = [f"== {n}  {choice[0][0]}{choice[0][1]}" + ("  H2 hold" if h2 else "")]
+    base = None
+    for tag, use, cm in (("A0 bar model", False, 1.0), ("TK ticks + model cost", True, 1.0),
+                         ("TX ticks, no model cost", True, 0.0)):
+        DR.clear()
+        if use:
+            DR.update(_G["dr"])
+        _HIT.update(n=0, used=0)
+        r = CI.score(n, c, c13, choice, h2, False, er, cm)
+        y = r["24-26"][0]
+        base = y if base is None else base
+        out.append(f"    {tag:24s} " + " / ".join(f"{r[w][0]:>8,.0f}" for w in CI.WINS)
+                   + f"  cash 24-26 {r['24-26'][1]:>6,.0f}  vs A0 {y / base:>5.0%}"
+                   + (f"  (legs adjusted {_HIT['used']}/{_HIT['n']})" if use else ""))
+    return "\n".join(out)
+
+
+def ticks_main():
+    F3.setup()
+    CI.EMERG = float("inf")
+    CI.leg = leg_tick
+    t = pd.read_csv(TICKS)
+    t["T"] = t.rule.str[2:].astype(int)
+    _G["dr"] = {(r.date, int(r.T), int(r.h2)): (int(r.d), float(r.dR_L1)) for r in t.itertuples()}
+    c = B.mcache(B.bars("NQ", "2015-01-01", "2026-10-29"))
+    c13 = B.mcache(B.bars("NQ", "2012-11-01", "2016-01-01"))
+    for cc in (c, c13):
+        OPEN[id(cc["arrs"][0])] = cc["b"]["open"].to_numpy(float)
+    _G.update(c=c, c13=c13)
+    print("CFDFILLS: per account $/yr 16-20 / 21-23 / 24-26 after split and FX. Tick table covers 2024-01..2026-10 only,")
+    print("so only 24-26 moves. TK = bar trade + (tick - bar) x S at 1 s latency, model cost kept (spread counted twice);")
+    print("TX = same, model cost removed (tick spread is the cost). NQ trade adjusted only when the US100 day has the same side.\n")
+    with mp.get_context("fork").Pool(min(len(SET), os.cpu_count() or 4)) as p:
+        for o in p.map(ticks_one, list(SET)):
+            print(o + "\n")
+
+
 if __name__ == "__main__":
-    cash_main() if os.environ.get("VMODE") == "cash" else main()
+    {"cash": cash_main, "ticks": ticks_main}.get(os.environ.get("VMODE"), main)()

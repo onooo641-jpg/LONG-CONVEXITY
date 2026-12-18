@@ -76,3 +76,12 @@ explained (listed by date). Separately, the days within the two weeks around eac
 - Tester settings: OD575 plain (`InpEntryHHMM` 935, K 8, F 0.125), funded risk 1%, `InpMaxSpreadPts` 1000 (off),
   1-minute OHLC model, 2024-01-01 .. 2026-10-31, deposit 100,000, leverage 1:100. Mismatches from the 1-minute OHLC
   model's own tick order inside a bar (stop and target in the same bar) are listed, not excused, in the 98% count.
+
+## Addendum B (item 12, before running, 2026-12-18): FundingPips leverage from the official page
+FundingPips' 1-Step Flex article (help.fundingpips.com, render cfd63) gives indices 1:20 on the Standard challenge
+account; Master (funded) accounts have temporary dynamic leverage by lot size since 16 Mar 2026, down to 1:5 at
+0.50 lots and above. The model used 1:5 in both phases. Re-price FundingPips 1-Step Flex 100K with the CFDIMPROVE engine
+and adopted settings (OD575, challenge risk 1.5%), challenge leverage 20, funded leverage 5 (our funded size is far
+above 0.50 lots, so 1:5 applies). Report 16-20 / 21-23 / 24-26 / 2013-15 $/yr and cash vs the adopted 22,896.
+Adopt if 2016-20 and 2013-15 stay >= 0 (the CFDIMPROVE bar); it is a rule-fact correction, not a parameter search.
+`scripts/cfdfplev_20261218.py`.
