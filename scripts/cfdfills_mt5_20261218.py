@@ -63,7 +63,8 @@ def make_csv(outdir: str) -> None:
             continue
         S = FC.F * m
         g = FC.leg(arrs, s["e"], s["last"], s["px"], s["drive"], S, FC.K, False)
-        rows.append(dict(date=str(day.date()), d=s["drive"], S=round(S, 4), kind=g["kind"], R=round(g["pts"] / S, 4)))
+        rows.append(dict(date=str(day.date()), d=s["drive"], S=round(S, 4), kind=g["kind"], R=round(g["pts"] / S, 4),
+                         px=round(float(s["px"]), 4)))
     pd.DataFrame(rows).to_csv(out / "ref_trades.csv", index=False)
     print(f"ref trades {len(rows)}")
 
@@ -126,9 +127,83 @@ def compare(ref: str, jus: str, jeu: str) -> None:
             print(f"    {r.date} python d={r.d} {r.kind} S={r.S} | EA d={r.ea_d} {r.ea_kind} S={r.ea_S} at {r.ea_entry_ny}")
 
 
+def journal2(path: str) -> pd.DataFrame:
+    """Harness journal: per NY day the signal (side, S, lots), entry price, exit kind and price."""
+    rows = []
+    for ln in Path(path).read_text(encoding="latin-1").splitlines()[1:]:
+        f = ln.split(",")
+        if len(f) >= 4:
+            rows.append(f + [""] * (14 - len(f)))
+    j = pd.DataFrame(rows).iloc[:, :14]
+    j.columns = ["utc", "ny", "program", "event", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j"]
+    j["day"] = j.ny.str[:10].str.replace(".", "-", regex=False)
+    out = {}
+    for r in j.itertuples():
+        if r.event == "signal":
+            out[r.day] = dict(date=r.day, ea_d=int(r.d), ea_S=float(r.f), ea_lots=float(r.g), ea_entry_ny=r.ny[11:16],
+                              ea_px=np.nan, ea_kind=None, ea_xpx=np.nan)
+        elif r.event == "skip" and r.day not in out:
+            out[r.day] = dict(date=r.day, ea_d=0, ea_S=np.nan, ea_lots=np.nan, ea_entry_ny=r.ny[11:16], ea_px=np.nan,
+                              ea_kind="skip:" + r.a, ea_xpx=np.nan)
+        elif r.event == "entry" and r.day in out and r.a == "ok":
+            out[r.day]["ea_px"] = float(r.c)
+        elif r.event == "exit" and r.day in out and out[r.day]["ea_kind"] is None:
+            out[r.day]["ea_kind"] = {"stop": "stop", "target": "target"}.get(r.a, "close")
+            out[r.day]["ea_xpx"] = float(r.b)
+    return pd.DataFrame(list(out.values()))
+
+
+def compare2(ref: str, jus: str, jeu: str) -> None:
+    """Addendum D criteria: day/side/kind >= 98% (all days and DST weeks); S, entry px, lots, exit R."""
+    rf = pd.read_csv(ref)
+    for name, jp in (("US-DST server clock (InpServerUsDst=true)", jus), ("EU-DST server clock (InpServerEuDst=true)", jeu)):
+        print(f"\n== {name}")
+        if not Path(jp).exists():
+            print("  no journal")
+            continue
+        ea = journal2(jp)
+        ea = ea[(ea.date >= T0) & (ea.date <= T1)]
+        m = rf.merge(ea, on="date", how="outer", indicator=True)
+        both = m[m._merge == "both"].copy()
+        ok = (m._merge == "both") & (m.d == m.ea_d) & (m.kind == m.ea_kind)
+        n = len(m)
+        print(f"  days: python {len(rf)}, EA {len(ea)}, both {len(both)}, python only {int((m._merge == 'left_only').sum())},"
+              f" EA only {int((m._merge == 'right_only').sum())}")
+        print(f"  same trade, side and exit kind: {ok.sum()}/{n} = {ok.sum() / n:.2%}  (bar: 98%)")
+        dd = pd.to_datetime(m.date)
+        near = np.zeros(len(m), bool)
+        for y in dd.dt.year.unique():
+            for c in (nth_sun(y, 3, 2), nth_sun(y, 11, 1), nth_sun(y, 4, 1) - pd.Timedelta(days=7),
+                      nth_sun(y, 11, 1) - pd.Timedelta(days=7)):
+                c = c.tz_localize(None)
+                near |= ((dd >= c - pd.Timedelta(days=14)) & (dd <= c + pd.Timedelta(days=14))).to_numpy()
+        print(f"  DST-change weeks: {ok[near].sum()}/{near.sum()} = {ok[near].sum() / max(near.sum(), 1):.2%}  (bar: 98%)")
+        t = both[(both.d == both.ea_d) & both.ea_px.notna()].copy()
+        sd = (t.ea_S / t.S - 1).abs()
+        print(f"  stop S: median |EA/py - 1| {sd.median():.5%} (bar < 0.1%), max {sd.max():.4%}")
+        pxd = (t.ea_px - t.px).abs()
+        print(f"  entry price: |EA - py| <= 0.01 on {(pxd <= 0.01).mean():.2%} of {len(t)} trades; max {pxd.max():.4f}")
+        want = np.floor(1000.0 / t.ea_S / 0.01 + 1e-9) * 0.01
+        lok = (t.ea_lots - want).abs() < 0.005
+        print(f"  lots = floor(1000/S/0.01)x0.01: {lok.mean():.2%} (bar 98%); median lots {t.ea_lots.median():.2f}")
+        t["ea_R"] = (t.ea_xpx - t.ea_px) * t.d / t.ea_S
+        rd = (t.ea_R - t.R).abs()
+        print(f"  exit R: |EA - py| <= 0.01 on {(rd <= 0.01).mean():.2%} (bar 98%); sum R EA {t.ea_R.sum():.2f} vs py {t.R.sum():.2f}")
+        bad = m[~ok]
+        print(f"  day mismatches ({len(bad)}):")
+        for r in bad.head(40).itertuples():
+            print(f"    {r.date} python d={r.d} {r.kind} S={r.S} | EA d={r.ea_d} {r.ea_kind} S={r.ea_S} at {r.ea_entry_ny}")
+        badr = t[rd > 0.01]
+        print(f"  exit-R mismatches ({len(badr)}):")
+        for r in badr.head(20).itertuples():
+            print(f"    {r.date} d={r.d} py {r.kind} R={r.R:.3f} | EA {r.ea_kind} R={r.ea_R:.3f} px {r.px}/{r.ea_px}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
         make_csv(a[1])
     elif a[0] == "--compare":
         compare(a[1], a[2], a[3])
+    elif a[0] == "--compare2":
+        compare2(a[1], a[2], a[3])

@@ -1,0 +1,172 @@
+# CFDFILLS Addendum D (docs/PREREG_CFDFILLS_20261218.md): the EA's unchanged source compiled into a script with a
+# simulated broker (mt5/SimBroker.mqh), replayed on the same server-time bars as Part 2. Scripts run without a login.
+name: mt5 harness
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/mt5_harness_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: mt5-harness
+  cancel-in-progress: false
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2023-07-01_2023-12-31-none
+          restore-keys: us100-days-2023-07-01_2023-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2024-01-01_2024-06-30-none
+          restore-keys: us100-days-2024-01-01_2024-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2024-07-01_2024-12-31-none
+          restore-keys: us100-days-2024-07-01_2024-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2025-01-01_2025-06-30-none
+          restore-keys: us100-days-2025-01-01_2025-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2025-07-01_2025-12-31-none
+          restore-keys: us100-days-2025-07-01_2025-12-31-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2026-01-01_2026-06-30-none
+          restore-keys: us100-days-2026-01-01_2026-06-30-
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/duka1m
+          key: us100-days-2026-07-01_2026-10-31-none
+          restore-keys: us100-days-2026-07-01_2026-10-31-
+      - run: |
+          mkdir -p chunks
+          for r in "2023-07-01 2023-12-31" "2024-01-01 2024-06-30" "2024-07-01 2024-12-31" "2025-01-01 2025-06-30" "2025-07-01 2025-12-31" "2026-01-01 2026-06-30" "2026-07-01 2026-10-31"; do
+            set -- $r
+            timeout 25m uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet weekdays 2>&1 | grep -E "missing days|wrote|Traceback|Error" || true
+          done
+          uv run python -m scripts.fetch_duka1m_20261215 --merge USATECHIDXUSD chunks/USATECHIDXUSD_*.parquet
+          uv run python -u -m scripts.cfdfills_mt5_20261218 --csv bars 2>&1 | grep -v '^warning:'
+          uv run python -m scripts.cfdfills_harness_gen bars/harness 2>&1 | grep -v '^warning:'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mt5-harness-bars
+          path: bars/
+          retention-days: 2
+  harness:
+    needs: prep
+    runs-on: windows-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-harness-bars
+          path: bars
+      - name: Install MT5, compile the harness, run it on US- and EU-DST bars
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\mt5_harness_log.txt"
+          function L($s) { $s | Tee-Object -FilePath $log -Append }
+          L "mt5 harness run ${{ github.run_id }} $(Get-Date -Format o)"
+          $exe = "$env:RUNNER_TEMP\mt5setup.exe"
+          try { Invoke-WebRequest -Uri "https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe" -OutFile $exe -UseBasicParsing }
+          catch { L "download FAILED: $_"; exit 0 }
+          $p = Start-Process $exe -ArgumentList "/auto" -PassThru
+          $root = "C:\Program Files\MetaTrader 5"
+          for ($i = 0; $i -lt 60; $i++) { if (Test-Path "$root\metaeditor64.exe") { break }; Start-Sleep -Seconds 10 }
+          Start-Sleep -Seconds 30
+          Get-Process terminal64 -ErrorAction SilentlyContinue | Stop-Process -Force
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable" -PassThru
+          Start-Sleep -Seconds 90
+          Stop-Process -Id $t.Id -Force -ErrorAction SilentlyContinue
+          Start-Sleep -Seconds 5
+          $mql5 = "$root\MQL5"
+          $common = "$env:APPDATA\MetaQuotes\Terminal\Common\Files"
+          New-Item -ItemType Directory -Force -Path $common | Out-Null
+          Copy-Item "$env:GITHUB_WORKSPACE\bars\us100dk_us_m1.csv" "$common\" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\bars\us100dk_eu_m1.csv" "$common\" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\mt5\SimBroker.mqh" "$mql5\Scripts\" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\mt5\HarnessMain.mqh" "$mql5\Scripts\" -Force
+          Copy-Item "$env:GITHUB_WORKSPACE\bars\harness\*" "$mql5\Scripts\" -Force
+          New-Item -ItemType Directory -Force -Path "$env:GITHUB_WORKSPACE\out" | Out-Null
+          foreach ($tag in @("us", "eu")) {
+            $f = "$mql5\Scripts\EaHarness_$tag.mq5"
+            Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$f`" /log:`"$env:RUNNER_TEMP\c_$tag.log`"" -Wait
+            $ok = Test-Path ($f -replace '\.mq5$', '.ex5')
+            L "compile $tag -> $ok"
+            Get-Content "$env:RUNNER_TEMP\c_$tag.log" -Encoding Unicode -ErrorAction SilentlyContinue | Select-String -Pattern "error|warning|Result" | Select-Object -First 40 | ForEach-Object { L "  $_" }
+            if (-not $ok) { continue }
+            $ini = "[StartUp]`r`nScript=EaHarness_$tag`r`nSymbol=EURUSD`r`nPeriod=H1`r`nShutdownTerminal=1`r`n"
+            Set-Content -Path "$root\harness_$tag.ini" -Value $ini -Encoding Unicode
+            L "== run $tag start $(Get-Date -Format o)"
+            $t = Start-Process "$root\terminal64.exe" -ArgumentList "/portable /config:`"$root\harness_$tag.ini`"" -PassThru
+            if (-not $t.WaitForExit(40 * 60 * 1000)) { L "still running after 40 min; stopping"; Stop-Process -Id $t.Id -Force }
+            L "   end $(Get-Date -Format o)"
+            Get-Content "$common\journal_$tag.csv.harness.txt" -ErrorAction SilentlyContinue | ForEach-Object { L "   $_" }
+            $j = Get-ChildItem -Path $root -Recurse -Filter "journal_$tag.csv" -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($j) { Copy-Item $j.FullName "$env:GITHUB_WORKSPACE\out\journal_$tag.csv"; L "   journal $($j.Length) bytes" } else { L "   no journal found" }
+          }
+          L "== terminal log (tail)"
+          Get-ChildItem "$root\logs\*.log", "$mql5\Logs\*.log" -ErrorAction SilentlyContinue | ForEach-Object { Get-Content $_.FullName -Encoding Unicode | Select-Object -Last 25 | ForEach-Object { L "  $_" } }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mt5-harness-out
+          path: |
+            out/
+            mt5_harness_log.txt
+          retention-days: 3
+          if-no-files-found: ignore
+  analyse:
+    needs: [prep, harness]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-harness-bars
+          path: bars
+      - uses: actions/download-artifact@v4
+        with:
+          name: mt5-harness-out
+          path: got
+        continue-on-error: true
+      - run: |
+          f=docs/jx_runs/cfdfills_harness_20261218.txt
+          { echo "== harness log"; cat got/mt5_harness_log.txt 2>/dev/null | tail -120; echo; echo "== comparison";
+            uv run python -u -m scripts.cfdfills_mt5_20261218 --compare2 bars/ref_trades.csv got/out/journal_us.csv got/out/journal_eu.csv 2>&1 | grep -v '^warning:';
+            echo "run ${{ github.run_id }}"; } > $f
+          cat $f
+          mkdir -p data/public && cp got/out/journal_us.csv data/public/cfdfills_harness_journal_us.csv 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $f data/public/cfdfills_harness_journal_us.csv 2>/dev/null || git add $f
+          git commit -m "mt5 harness: run ${{ github.run_id }} [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
