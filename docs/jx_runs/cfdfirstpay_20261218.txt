@@ -1,0 +1,10 @@
+First payout from the first challenge purchase, starts 2024-01..2026-04 (every 2nd trading day), quoted fills.
+
+program                        payout rule                  days50 days90   fees50   fees90  1st pay  unpaid
+Finotive 1-Phase Pro 100K      ('every', 7)                     64    181    1,828    4,570    3,015      0%
+Finotive 1-Phase 100K          ('every', 7)                     62    174    1,300    3,250    3,040      0%
+Hola Prime 1-Step Fly 100K (+E ('ondemand', 0, 0, 0.005)        54    170      958    2,873    2,826      0%
+FundingPips 1-Step Flex 100K   ('every', 14)                   106    232      666    1,332    1,647     17%
+FunderPro Classic 100K         ('ondemand', 0, 0, 0.01)         76    203    1,078    3,773    2,028      0%
+WSFunded Ultra 2-Phase 100K    ('every', 10)                    73    218    1,058    4,232    2,125      0%
+Funded Squad 1-Step Lite 100K  ('every', 14)                    92    198    2,916    4,374    9,730      3%
