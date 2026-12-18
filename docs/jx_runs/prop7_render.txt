@@ -1,13 +1,18 @@
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=server+time: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=trading+hours: 200, text 6332
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=NDX100: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=commission: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=spread: 200, text 5199
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=contract+size: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=symbols: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=instruments: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=free+trial: 200, text 125
-cfd75 https://help.fundingpips.com/hc/en-us/search?query=swap: 200, text 125
-cfd75 https://fundingpips.com/free-trial: 429, text 133
-cfd75 https://www.fundingpips.com/free-trial: 429, text 133
-wrote prop7_render_cfd75.json.gz: 12 pages
+cfd76 https://help.fundingpips.com/hc/en-us/articles/34447233911953: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/34501697434385: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/34501809112081: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/34502027344017: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/34504137479441: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/43468639481105: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/44559256768529: 403, text 268
+cfd76 https://help.fundingpips.com/hc/en-us/articles/45363484760209: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/46800669451153: 403, text 268
+cfd76 https://help.fundingpips.com/hc/en-us/articles/47328410434065: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/47835196271249: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/48368490585105: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/48636294148497: 403, text 268
+cfd76 https://help.fundingpips.com/hc/en-us/articles/51668688081297: 200, text 6121
+cfd76 https://help.fundingpips.com/hc/en-us/articles/53187088949777: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/54054359324945: 200, text 289
+cfd76 https://help.fundingpips.com/hc/en-us/articles/54054618470929: 200, text 289
+wrote prop7_render_cfd76.json.gz: 17 pages
