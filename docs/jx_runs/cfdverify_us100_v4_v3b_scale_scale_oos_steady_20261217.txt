@@ -1,0 +1,157 @@
+##### mode v4
+US100 rows 4,204,935, 2012-01-19 16:15:00+00:00 .. 2026-10-30 20:14:00+00:00, price scale x1
+sanity (median close / days with 09:30-15:55 bars / median spread 09:30-10:00 in points):
+  2012:   2,648.5  days  239  spread  0.00
+  2013:   3,084.4  days  188  spread  2.14
+  2014:   3,849.8  days  256  spread  2.15
+  2015:   4,442.0  days  258  spread  1.08
+  2016:   4,540.6  days  258  spread  1.02
+  2017:   5,793.1  days  257  spread  1.06
+  2018:   6,955.2  days  257  spread  1.07
+  2019:   7,669.9  days  258  spread  1.07
+  2020:  10,344.3  days  259  spread  1.43
+  2021:  14,554.5  days  258  spread  1.44
+  2022:  12,402.3  days  258  spread  1.44
+  2023:  14,691.3  days  256  spread  1.45
+  2024:  19,011.3  days  259  spread  1.46
+  2025:  22,656.6  days  257  spread  1.40
+  2026:  28,986.9  days  215  spread  1.10
+
+US100 CFD prices, cost 1.5 pts ($/yr 2016-20 / 2021-23 / 2024-26, per account, list fee):
+  FundingPips 1-Step Flex         15,959 /    29,038 /    37,370  cash 24-26 1,998
+  Funded Squad 1-Step Lite        12,016 /    23,482 /    36,003  cash 24-26 5,094
+  Goat Premium 2-Step              3,218 /    24,706 /    19,609  cash 24-26 3,485
+  Finotive 2-Phase Pro             9,239 /    24,551 /    32,842  cash 24-26 5,952
+  TFW Rapid PRO                   12,271 /    24,787 /    22,616  cash 24-26 5,665
+  $15K book                       75,382 /   160,089 /   190,337  cash 15,533
+  $20K book                       81,402 /   159,934 /   203,570  cash 16,418
+
+US100 CFD prices, cost 1.90 pts (median measured spread 2016-26 + 0.5):
+  FundingPips 1-Step Flex         12,212 /    30,934 /    35,802  cash 24-26 3,996
+  Funded Squad 1-Step Lite         8,426 /    30,955 /    32,435  cash 24-26 4,374
+  Goat Premium 2-Step              1,997 /    23,438 /    18,608  cash 24-26 3,485
+  Finotive 2-Phase Pro             8,114 /    23,277 /    31,705  cash 24-26 5,952
+  TFW Rapid PRO                   10,908 /    21,472 /    18,291  cash 24-26 5,665
+  $15K book                       57,967 /   168,668 /   176,741  cash 15,741
+  $20K book                       64,084 /   168,507 /   189,838  cash 15,674
+
+NQ futures (same code) for comparison: $15K book 58,250 / 189,400 / 194,283; $20K book 63,782 / 192,441 / 204,329
+  OD0950 S20 k6: days in both 2781, same direction 98.3%, same exit type 98.7%
+  OD0945 S30 k6: days in both 2782, same direction 98.9%, same exit type 98.8%
+  OD0935 S20 k4: days in both 2777, same direction 98.4%, same exit type 97.6%
+
+$15K book: US100 2024-26 190,337 vs NQ 194,283 (98%); 2016-20 75,382 -> survives V4
+
+$20K book: US100 2024-26 203,570 vs NQ 204,329 (100%); 2016-20 81,402 -> survives V4
+##### mode v3b
+US100 rows 4,204,935, 2012-01-19 16:15:00+00:00 .. 2026-10-30 20:14:00+00:00, price scale x1
+sanity (median close / days with 09:30-15:55 bars / median spread 09:30-10:00 in points):
+  2012:   2,648.5  days  239  spread  0.00
+  2013:   3,084.4  days  188  spread  2.14
+  2014:   3,849.8  days  256  spread  2.15
+  2015:   4,442.0  days  258  spread  1.08
+  2016:   4,540.6  days  258  spread  1.02
+  2017:   5,793.1  days  257  spread  1.06
+  2018:   6,955.2  days  257  spread  1.07
+  2019:   7,669.9  days  258  spread  1.07
+  2020:  10,344.3  days  259  spread  1.43
+  2021:  14,554.5  days  258  spread  1.44
+  2022:  12,402.3  days  258  spread  1.44
+  2023:  14,691.3  days  256  spread  1.45
+  2024:  19,011.3  days  259  spread  1.46
+  2025:  22,656.6  days  257  spread  1.40
+  2026:  28,986.9  days  215  spread  1.10
+
+US100 CFD prices 2012-01-01 .. 2015-12-31 (Addendum A V3b), cost 1.5 pts:
+  FundingPips 1-Step Flex           -832  cash 24-26 -
+  Funded Squad 1-Step Lite          -565  cash 24-26 -
+  Goat Premium 2-Step             -1,046  cash 24-26 -
+  Finotive 2-Phase Pro            -1,488  cash 24-26 -
+  TFW Rapid PRO                    1,873  cash 24-26 -
+  $15K book                       -2,206  cash 26,380
+  $20K book                       -2,649  cash 28,009
+  $15K book: -2,206 $/yr -> KILL (< 0)
+  $20K book: -2,649 $/yr -> KILL (< 0)
+##### mode scale
+US100 rows 4,204,935, 2012-01-19 16:15:00+00:00 .. 2026-10-30 20:14:00+00:00, price scale x1
+sanity (median close / days with 09:30-15:55 bars / median spread 09:30-10:00 in points):
+  2012:   2,648.5  days  239  spread  0.00
+  2013:   3,084.4  days  188  spread  2.14
+  2014:   3,849.8  days  256  spread  2.15
+  2015:   4,442.0  days  258  spread  1.08
+  2016:   4,540.6  days  258  spread  1.02
+  2017:   5,793.1  days  257  spread  1.06
+  2018:   6,955.2  days  257  spread  1.07
+  2019:   7,669.9  days  258  spread  1.07
+  2020:  10,344.3  days  259  spread  1.43
+  2021:  14,554.5  days  258  spread  1.44
+  2022:  12,402.3  days  258  spread  1.44
+  2023:  14,691.3  days  256  spread  1.45
+  2024:  19,011.3  days  259  spread  1.46
+  2025:  22,656.6  days  257  spread  1.40
+  2026:  28,986.9  days  215  spread  1.10
+
+CFDSCALE on US100 CFD prices, f = 0.125, 2016-26:
+  FundingPips 1-Step Flex         20,730 /    30,056 /    35,308
+  Funded Squad 1-Step Lite        14,531 /    28,991 /    37,307
+  Goat Premium 2-Step              3,435 /    23,281 /    17,831
+  Finotive 2-Phase Pro            12,955 /    23,076 /    27,636
+  TFW Rapid PRO                   15,990 /    19,280 /    28,036
+  $15K book                       96,146 /   161,719 /   189,098  cash 15,238
+  $20K book                      105,666 /   161,514 /   198,904  cash 16,217
+##### mode scale_oos
+US100 rows 4,204,935, 2012-01-19 16:15:00+00:00 .. 2026-10-30 20:14:00+00:00, price scale x1
+sanity (median close / days with 09:30-15:55 bars / median spread 09:30-10:00 in points):
+  2012:   2,648.5  days  239  spread  0.00
+  2013:   3,084.4  days  188  spread  2.14
+  2014:   3,849.8  days  256  spread  2.15
+  2015:   4,442.0  days  258  spread  1.08
+  2016:   4,540.6  days  258  spread  1.02
+  2017:   5,793.1  days  257  spread  1.06
+  2018:   6,955.2  days  257  spread  1.07
+  2019:   7,669.9  days  258  spread  1.07
+  2020:  10,344.3  days  259  spread  1.43
+  2021:  14,554.5  days  258  spread  1.44
+  2022:  12,402.3  days  258  spread  1.44
+  2023:  14,691.3  days  256  spread  1.45
+  2024:  19,011.3  days  259  spread  1.46
+  2025:  22,656.6  days  257  spread  1.40
+  2026:  28,986.9  days  215  spread  1.10
+
+CFDSCALE on US100 CFD prices, f = 0.125, 2012-15:
+  FundingPips 1-Step Flex          3,693
+  Funded Squad 1-Step Lite           616
+  Goat Premium 2-Step              4,632
+  Finotive 2-Phase Pro            -1,039
+  TFW Rapid PRO                   10,888
+  $15K book                       27,213  cash 41,753
+  $20K book                       21,558  cash 46,425
+##### mode steady
+US100 rows 4,204,935, 2012-01-19 16:15:00+00:00 .. 2026-10-30 20:14:00+00:00, price scale x1
+sanity (median close / days with 09:30-15:55 bars / median spread 09:30-10:00 in points):
+  2012:   2,648.5  days  239  spread  0.00
+  2013:   3,084.4  days  188  spread  2.14
+  2014:   3,849.8  days  256  spread  2.15
+  2015:   4,442.0  days  258  spread  1.08
+  2016:   4,540.6  days  258  spread  1.02
+  2017:   5,793.1  days  257  spread  1.06
+  2018:   6,955.2  days  257  spread  1.07
+  2019:   7,669.9  days  258  spread  1.07
+  2020:  10,344.3  days  259  spread  1.43
+  2021:  14,554.5  days  258  spread  1.44
+  2022:  12,402.3  days  258  spread  1.44
+  2023:  14,691.3  days  256  spread  1.45
+  2024:  19,011.3  days  259  spread  1.46
+  2025:  22,656.6  days  257  spread  1.40
+  2026:  28,986.9  days  215  spread  1.10
+US100 steady $15K book, CFDBEST cost (0.0075% of price): 12-15 109,903 (partial) / 16-20 132,223 / 21-23 167,776 / 24-26 168,090
+US100 steady $15K book, measured spread + 0.5 pts (x1.03 of the CFDBEST cost): 12-15 113,400 (partial) / 16-20 131,676 / 21-23 174,434 / 24-26 167,414
+NQ steady $15K book (same code): 16-20 121,141 / 21-23 177,863 / 24-26 161,503
+context, confirmed-rules book (FP 1:5, FP x3 + FS x2 + Goat) at measured-spread cost: 12-15 68,215 (partial) / 16-20 98,803 / 21-23 181,475 / 24-26 148,865   (NQ: 16-20 99,174 / 21-23 179,318 / 24-26 129,105)
+  OD575: days in both 3002, same direction 98.4%, days only on US100 701, only on NQ (in US100 span) 8
+  OD590: days in both 3004, same direction 98.4%, days only on US100 696, only on NQ (in US100 span) 8
+  ORB615: days in both 2603, same direction 99.5%, days only on US100 630, only on NQ (in US100 span) 16
+
+Addendum C at measured-spread cost, judged windows ['24-26', '16-20']: survives (no pass from this check alone; demo still required)
+RE-RUN: identical
+run 50114019814
