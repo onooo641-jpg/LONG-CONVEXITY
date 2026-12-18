@@ -1,3 +1,5 @@
+> **Outdated (7 Dec). The current front page is [`DASHBOARD.md`](DASHBOARD.md).**
+
 # Everything else: side tests, prop firms checked, ideas that failed (updated 2026-12-03)
 
 The three things that matter are on [`START_HERE.md`](START_HERE.md). This page holds the rest, in short.

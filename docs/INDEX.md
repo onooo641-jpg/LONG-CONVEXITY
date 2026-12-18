@@ -1,3 +1,5 @@
+> **Outdated (7 Dec). The current front page is [`DASHBOARD.md`](DASHBOARD.md).**
+
 # Map of this repo, by workstream
 
 **New readers: open `docs/START_HERE.md` first** (the three things that matter: the friend's strategy and W, #820 UniswapX,

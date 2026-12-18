@@ -1,3 +1,5 @@
+> **Outdated (7 Dec). The current front page is [`DASHBOARD.md`](DASHBOARD.md).**
+
 # START HERE: what matters (updated 2026-12-07)
 
 Three things matter. Everything else (small open items, every prop firm checked, every failed idea) is on
