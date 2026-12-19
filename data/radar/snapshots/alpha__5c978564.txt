@@ -231,7 +231,7 @@ These Terms are governed by English law and a User may bring claims against Alph
 Schedule 1: Analyst Account
 Standard Evaluation
 Minimum Virtual Trading Days Virtual Profit Target Maximum Loss Limit Maximum Position Size Analyst Performance Fee Resets Daily Loss Guard Consistency Rule
-2 6% 3-4% 50k = 5 contracts/50 micros, 100k =10 contracts/100 micros, 150k = 15 contracts/150 micros None starting at $109 None 50% — One trading day cannot amount to more than 50% of your overall profit before passing. This is tracked on your dashboard.
+2 6% 3-4% 50k = 5 contracts/50 micros, 100k =10 contracts/100 micros, 150k = 15 contracts/150 micros None starting at $129 None 50% — One trading day cannot amount to more than 50% of your overall profit before passing. This is tracked on your dashboard.
 Advanced Evaluation
 Minimum Virtual Trading Days Virtual Profit Target Maximum Loss Limit Maximum Position Size Analyst Performance Fee Resets Daily Loss Guard Consistency Rule
 2 8% 3.5% 50k = 5 contracts/50 micros, 100k = 10 contracts/100 micros, 150k = 15 contracts/150 micros None starting at $189 None 40% — One trading day cannot amount to more than 40% of your overall profit before passing. This is tracked on your dashboard.

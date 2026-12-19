@@ -1,4 +1,4 @@
-Was ist eine Futures Prop-Bewertung? (2026) | Alpha Futures
+Was ist eine Futures Prop Evaluierung? (2026) | Alpha Futures
 OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · DIRECTBOGO 25K Direct: buy 1, get 1 free + 50% off 25K Direct BOGO
 Startseite
 Über uns
@@ -15,7 +15,7 @@ Alle ansehen
 Rangliste
 Lebenslange Auszahlungen
 Mehr erfahren
-Wöchentliches Auszahlen
+Wöchentliche Auszahlungen
 Mehr erfahren
 Erträge des Monats
 Mehr erfahren
@@ -31,11 +31,11 @@ Krypto
 Mehr erfahren
 Alle ansehen
 AlphaTrader
-Gestartet AlphaTrader — die nächste Evolution der Plattform. Früher Zugang erhalten
+AlphaTrader ist gestartet — die nächste Evolution der Plattform. Frühen Zugang erhalten
 Ressourcen
 Kontaktieren Sie uns
-Hilfestellung
-Beginn der Bewertung
+Hilfecenter
+Evaluierung starten
 Anmelden
 Startseite
 Über uns
@@ -45,86 +45,86 @@ Plattformen
 Rangliste
 Markt
 AlphaTrader
-Gestartet AlphaTrader — die nächste Evolution der Plattform. Früher Zugang erhalten
+AlphaTrader ist gestartet — die nächste Evolution der Plattform. Frühen Zugang erhalten
 Ressourcen
 Kontaktieren Sie uns
-Hilfestellung
-Beginn der Bewertung
+Hilfecenter
+Evaluierung starten
 Anmelden
-Was ist eine Futures-Prop-Bewertung? (2026)
+Was ist eine Futures Prop Evaluierung? (2026)
 Vom Alpha Futures Team · Aktualisiert am 4. September 2026
-Update — 4. September 2026: TradingView ist zurück Alpha Futures. Konnektivität wird bereitgestellt durch Plus500 und verfügbar bei der Bestellung. Nutzen Sie Alpha Trader Anmeldedaten von Kontoinformationen zum Verbinden. Vollständige Einrichtung: TradingView Ist Live Alpha Futures . Live-Optionen bestätigen Plattformen .
-Update — 12. Juli 2026: Alpha Futures und NinjaTrader (einschließlich Tradovate und TradingView, die miteinander verbunden sind Tradovate) haben sich getrennt, und der Premium-Plan wurde eingestellt (alle aktiven Premium-Konten werden automatisch zurückerstattet). Bestehende Zero-, Advanced- und Direct-Konten auf NinjaTrader/Tradovate/TradingView werden migriert zu AlphaTrader. Referenzen unten sind aus historischer Genauigkeit erhalten geblieben.
-Schnelle Antwort: A Futures-Prop-Bewertung ist Alpha Futures strukturierte Beurteilung auf simulierte Fonds Sie müssen ein Gewinnziel erreichen, ohne die maximale Verlustgrenze (MLL) oder die täglichen Regeln zu überschreiten. Viele Trader bezeichnen den gleichen Schritt als Futures-Prop-Herausforderung — die Mechanismen sind identisch.
-Teil unserer Futures-Prop-Serie. Beginnen Sie mit Was ist ein futures prop firm? , dann entdecken Sie: Plattformen · Best futures prop firms (2026) · Alpha Futures Rezension (2026) · Performance-Gebührenregelungen erklärt (2026) · Alpha Group · Futures vs. Forex prop firms (2026) · Best futures prop firms für Anfänger (2026) · Schnellste Auszahlung futures prop firms (2026) .
-Was ist eine Futures-Prop-Bewertung?
-A Futures-Prop-Bewertung ist die Beurteilungsphase, die ein proprietäres Trading-Unternehmen verwendet, um disziplinierte Trader zu identifizieren, bevor es ihnen Zugang gewährt. simulierte Futures-Fonds auf einem qualifizierten Konto. Bei Alpha Futures, Die bestandene Evaluierung ist der Schlüssel, um zu werden. qualifizierter Futures-Trader und verdienen Leistungsgebühr auf qualifizierten simulierten Gewinnen.
-Alpha Futures verwendet den Begriff „Evaluation“ für die Bewertungsphase. Viele Trader bezeichnen den gleichen Schritt als Futures-Prop-Challenge. — Alpha Futures verwendet Bewertungs-Sprache, aber die Gewinnziele, maximaler Verlustlimit (MLL) Regeln und die simulierte Umgebung sind identisch. Für das vollständige Modell beginnen Sie mit unserem Was ist ein Futures Prop Firm? (2026 Leitfaden .
-Wie eine Futures-Prop-Bewertung funktioniert
-Gewinnziel — ein prozentualer Gewinn, den Sie erreichen müssen, um zu bestehen; er variiert je nach Plan und Kontogröße.
-Maximale Verlustgrenze (MVL) — die Schwelle, die zum Konto-Sperren führt, falls unterschritten. Alpha Futures verwendet End-of-Day Trailing MLL auf allen Plänen, keine intraday Trailing.
-Konsistenzregel — begrenzt, wie viel vom Gesamtgewinn aus einer einzigen Sitzung stammen kann: 50 % bei Standard-Bewertungen, 40 % bei Advanced-Bewertungen und 0 % bei Zero-Bewertungen.
-Mindest-Handels-Tage und Kontraktlimits gelten je nach Plan — überprüfen Sie im Hilfecenter.
-Nur simulierte Fonds — Sie handeln in einer simulierten Futures-Umgebung; Ihr persönliches Kapital ist über die Gebühr hinaus nicht gefährdet.
-Futures-Prop-Herausforderung vs. -Bewertung
-"Futures prop challenge" ist in der Branche ein gängiger Ausdruck für den gleichen Bewertungs-Schritt. Der Unterschied liegt in der Terminologie, nicht in der Funktionsweise.. Alpha Futures läuft Ein-Schritt-Bewertungen Auf Zero, Advanced und Premium — es gibt keine mehrstufige Kombination, es sei denn, die Regeln ändern sich. Auf Zero gibt es keine Konsistenzregel bei der Bewertung, daher kann eine starke einzelne Sitzung Sie qualifizieren, vorausgesetzt, die MLL wird eingehalten.
-Wie Alpha Futures passt hinein
-Alpha Futures Bewertungen beginnen bei $89/Monat bei Zero mit $25K und reichen bis zu $150K simulierter Größen bei Standard und Advanced, alles mit einem veröffentlichten Performance-Split von 90%. Plattformen umfassen AlphaTrader, TradingView (über Plus500), WealthCharts, DeepChart, und Quantower. Siehe wie geförderte Futures-Konten funktionieren für das, was nach Ihrem Bestehen passiert.
+Update – 4. September 2026: TradingView ist bei Alpha Futures zurück. Die Anbindung wird von Plus500 bereitgestellt und ist an der Kasse verfügbar. Verwenden Sie zur Verbindung Ihre Alpha Trader Zugangsdaten aus den Kontoinformationen. Vollständige Einrichtung: TradingView ist bei Alpha Futures live . Aktuelle Optionen prüfen Sie unter Plattformen .
+Update – 12. Juli 2026: Alpha Futures und NinjaTrader (einschließlich Tradovate und TradingView, die über Tradovate angebunden waren) haben ihre Zusammenarbeit beendet, und der Premium Plan wurde eingestellt (alle aktiven Premium Accounts werden automatisch erstattet). Bestehende Zero, Advanced und Direct Konten bei NinjaTrader/Tradovate/TradingView werden zu AlphaTrader migriert. Die folgenden Verweise bleiben aus Gründen der historischen Genauigkeit erhalten.
+Kurze Antwort: Eine Futures Prop Evaluierung ist die strukturierte Prüfung von Alpha Futures mit simulierten Mitteln . Sie müssen ein Gewinnziel erreichen, ohne das Maximum Loss Limit (MLL) oder die Tagesregeln zu verletzen. Viele Trader nennen denselben Schritt eine Futures Prop Challenge – die Mechanik ist identisch.
+Teil unserer Reihe zu Futures Prop Firms. Beginnen Sie mit Was ist eine Futures Prop Firm? , und lesen Sie dann weiter: Plattformen · Die besten Futures Prop Firms (2026) · Alpha Futures Erfahrungen (2026) · Regeln zur Leistungsgebühr erklärt (2026) · Alpha Group · Futures vs. Forex Prop Firms (2026) · Die besten Futures Prop Firms für Einsteiger (2026) · Futures Prop Firms mit den schnellsten Auszahlungen (2026) . · CFD vs. Futures · Futures-Preislimit-Regel · My Alpha Journal
+Was ist eine Futures Prop Evaluierung?
+Eine Futures Prop Evaluierung ist die Prüfphase, mit der eine Proprietary-Trading-Firma disziplinierte Trader erkennt, bevor sie ihnen Zugang zu simulierten Futures-Mitteln in einem Qualified Account gibt. Bei Alpha Futures ist das Bestehen der Evaluierung der Weg zum qualifizierten Futures-Trader und zu Leistungsgebühren aus berechtigten simulierten Gewinnen.
+Alpha Futures nennt diese Prüfphase Evaluierung. Viele Trader sprechen von einer Futures Prop Challenge – Alpha Futures verwendet den Begriff Evaluierung, doch Gewinnziele, Maximum Loss Limit (MLL) -Regeln und simulierte Umgebung sind identisch. Das ganze Modell erklärt unser Was ist eine Futures Prop Firm? (Leitfaden 2026) .
+So funktioniert eine Futures Prop Evaluierung
+Gewinnziel – ein prozentualer Gewinn, den Sie zum Bestehen erreichen müssen; er variiert je nach Plan und Kontogröße.
+Maximum Loss Limit (MLL) – die Untergrenze, bei deren Verletzung das Konto geschlossen wird. Alpha Futures verwendet bei allen Plänen ein am Tagesende nachziehendes MLL, kein Intraday-Trailing.
+Konsistenzregel – begrenzt, wie viel des Gesamtgewinns aus einer einzigen Sitzung stammen darf: 50% bei Standard-Evaluierungen, 40% bei Advanced-Evaluierungen und keine bei Zero-Evaluierungen.
+Mindesthandelstage und Kontraktlimits gelten je nach Plan – prüfen Sie sie im Help Center.
+Nur simulierte Mittel – Sie handeln in einer simulierten Futures-Umgebung; Ihr persönliches Erspartes ist über die Gebühr hinaus nicht gefährdet.
+Futures Prop Challenge vs. Evaluierung
+„Futures Prop Challenge“ ist Branchenjargon für denselben Evaluierungsschritt. Der Unterschied liegt in der Begrifflichkeit, nicht in der Mechanik. Alpha Futures arbeitet mit einstufigen Evaluierungen bei Zero, Advanced und Premium – es gibt keine mehrstufige Combine, solange sich die Regeln nicht ändern. Bei Zero gibt es in der Evaluierung keine Konsistenzregel, sodass eine starke einzelne Sitzung zur Qualifizierung reichen kann, sofern das MLL gehalten wird.
+Wo Alpha Futures einzuordnen ist
+Evaluierungen bei Alpha Futures beginnen ab $89/Monat bei Zero $25K und reichen bis zu simulierten Kontogrößen von $150K bei Standard und Advanced, jeweils mit einem veröffentlichten Leistungsanteil von 90%. Zu den Plattformen zählen AlphaTrader, TradingView (über Plus500), WealthCharts, DeepChart und Quantower. Lesen Sie wie Funded-Futures-Konten funktionieren , um zu erfahren, was nach dem Bestehen passiert.
 Häufig gestellte Fragen
-Was ist eine Futures-Prop-Bewertung?
-Eine strukturierte Bewertung auf simulierten Futures-Fonds. Sie müssen ein Gewinnziel erreichen, ohne die maximale Verlustgrenze (MLL) oder die täglichen Regeln zu überschreiten. Bestehen Sie die Prüfung, erhalten Sie Zugang zu einem qualifizierten Konto, auf dem Sie Performance-Gebühren verdienen können.
-Was ist eine Futures-Prop-Herausforderung?
-Branchenjargon für den gleichen Bewertungs-Schritt. Alpha Futures verwendet die gleiche Bewertungs-Sprache; die Gewinnziele, MLL-Regeln und die simulierte Umgebung sind identisch.
-Was passiert, wenn Sie eine Futures-Prop-Bewertung nicht bestehen?
-Wenn Sie die MLL, die täglichen Regeln oder andere Bedingungen verletzen, wird das simulierte Konto geschlossen. Sie verlieren die Evaluierungsgebühr und müssen eine neue Bewertung erwerben oder zurücksetzen. Ihre persönlichen Ersparnisse über die Gebühr hinaus sind nicht gefährdet.
-Ist eine Futures-Prop-Bewertung mit echtem Geld?
-Der Handel erfolgt mit simuliertem Kapital in einer simulierten Futures-Umgebung. Performance-Gebühren, die an qualifizierte Trader gezahlt werden, sind in Echtzeit auf veröffentlichten Bedingungen, aber das Bewertungsguthaben selbst ist simuliert.
-Wie kann ich eine Futures-Prop-Evaluation bestehen bei Alpha Futures?
-Erreichen Sie das Gewinnziel, ohne die trailing MLL am Ende des Tages zu überschreiten. Bei Standard-Bewertungen darf der größte Tag innerhalb von 50 % des Nettogewinns liegen; bei Advanced innerhalb von 40 %. Bei Null-Bewertungen gibt es keine Konsistenzregel.
-Ist die Alpha Futures Bewertung einstufig oder zweistufig?
-Alpha Futures Führt Einzelbewertungen in den Stufen Zero, Standard und Advanced durch — es gibt keine mehrstufige Kombination, es sei denn, die Regeln ändern sich.
-Bereit für Ihre Evaluierung?
-Vergleichen Alpha Futures Evaluations-Pläne — simulierte Konten von $25K bis $150K mit einem veröffentlichten Performance-Split von 90%.
-Ansicht Alpha Futures Evaluations-Pläne
-Verwandt: Futures-Prop-Guide · simulierte Futures-Fonds · Bewertungen
-Verwandte Inhalte
+Was ist eine Futures Prop Evaluierung?
+Eine strukturierte Prüfung mit simulierten Futures-Mitteln. Sie müssen ein Gewinnziel erreichen, ohne das Maximum Loss Limit (MLL) oder die Tagesregeln zu verletzen. Mit dem Bestehen qualifizieren Sie sich für einen Qualified Account, in dem Sie Leistungsgebühren verdienen können.
+Was ist eine Futures Prop Challenge?
+Branchenjargon für denselben Evaluierungsschritt. Alpha Futures verwendet den Begriff Evaluierung; Gewinnziele, MLL-Regeln und simulierte Umgebung sind identisch.
+Was passiert, wenn man eine Futures Prop Evaluierung nicht besteht?
+Wenn Sie das MLL, die Tagesregeln oder andere Bedingungen verletzen, wird das simulierte Konto geschlossen. Die Evaluierungsgebühr ist dann verloren, und Sie müssen eine neue Evaluierung kaufen oder einen Reset durchführen. Ihr persönliches Erspartes ist über die Gebühr hinaus nicht gefährdet.
+Läuft eine Futures Prop Evaluierung mit echtem Geld?
+Nein. Gehandelt wird mit simulierten Mitteln in einer simulierten Futures-Umgebung. Leistungsgebühren, die an Qualified Traders gezahlt werden, sind nach den veröffentlichten Bedingungen echtes Geld, das Guthaben der Evaluierung selbst ist jedoch simuliert.
+Wie bestehe ich eine Futures Prop Evaluierung bei Alpha Futures?
+Erreichen Sie das Gewinnziel, ohne das am Tagesende nachziehende MLL zu verletzen. Bei Standard-Evaluierungen darf der größte Tag höchstens 50% des Nettogewinns ausmachen, bei Advanced höchstens 40%. Zero-Evaluierungen haben keine Konsistenzregel.
+Ist die Evaluierung bei Alpha Futures ein- oder zweistufig?
+Alpha Futures arbeitet bei Zero, Standard und Advanced mit einstufigen Evaluierungen – es gibt keine mehrstufige Combine, solange sich die Regeln nicht ändern.
+Bereit, Ihre Evaluierung zu starten?
+Vergleichen Sie die Evaluierungspläne von Alpha Futures – simulierte Konten von $25K bis $150K mit einem veröffentlichten Leistungsanteil von 90%.
+Alpha Futures Evaluierungspläne ansehen
+Verwandt: Leitfaden zu Futures Prop · simulierten Futures-Mitteln · Evaluierungen
+Weiterführende Artikel
 Was ist ein Reset? (Futures Prop, 2026)
-Was ist eine tägliche Verlustgrenze (Daily Loss Guard)? (2026)
+Was ist ein tägliches Verlustlimit (Daily Loss Guard)? (2026)
 Was ist die Konsistenzregel? (2026)
-Allgemeine Informationen, keine Finanzberatung. Simulierte Futures-Trading. Performance-Gebühren sind leistungsbasiert; Ergebnisse nicht garantiert.
+Nur allgemeine Informationen, keine Anlageberatung. Simuliertes Futures-Trading. Leistungsgebühren sind leistungsabhängig; Ergebnisse sind nicht garantiert.
 Mehr Artikel
-Melden Sie sich an für ein
-Exklusiv Willkommensangebot
-Abonnieren Sie Alpha Futures E-Mails für ein exklusives Willkommensangebot, Trader-Einblicke, Produkt-Updates und Rabatte. Geben Sie Ihre E-Mail ein, um einen Schritt voraus zu sein. Sie können sich jederzeit abmelden.
-Vielen Dank für Ihre Anmeldung zu unserem Newsletter.
+Jetzt anmelden für ein
+exklusives Willkommensangebot
+Abonnieren Sie die E-Mails von Alpha Futures für ein exklusives Willkommensangebot, Trader-Einblicke, Produkt-Updates und Rabatte. Geben Sie Ihre E-Mail-Adresse ein, um immer einen Schritt voraus zu sein. Sie können sich jederzeit abmelden.
+Vielen Dank für Ihre Anmeldung zu unserem Newsletter
 Ups! Beim Absenden des Formulars ist etwas schiefgelaufen.
 325,816
 Qualifizierte Analysten
-1,1 Millionen+
-Händler
+1.1 Millionen+
+Trader
 $120M
-Leistungsgebühren bezahlt
-Schnelle Links
-Startseite Über uns Wie es funktioniert
+Gezahlte Leistungsgebühren
+Schnelllinks
+Startseite Über uns So funktioniert es
 Trading
 Plattformen Markt Rangliste
-Andere
+Sonstiges
 Ressourcen Kontaktieren Sie uns Promo Codes
 2026 © Alpha Futures - Alle Rechte vorbehalten.
 Nutzungsbedingungen
-Geschäftsbedingungen
+Allgemeine Geschäftsbedingungen
 Allgemeine Dienstleistungsvereinbarung
 Datenschutzrichtlinie
-Rückgaberecht
-ALPHA FUTURES BEGRÄNZT
-Firmennummer 15655643
-Registrierte Geschäftsstelle
+Rückgaberichtlinie
+ALPHA FUTURES LIMITED
+Unternehmensnummer 15655643
+Eingetragener Firmensitz
 1 Allied Business Centre, Coldharbour Lane, Harpenden, England, AL5 4UT
-Alle Verweise auf Handel, Analysten, Umsatz und Gewinn auf der gesamten Website beziehen sich auf virtuellen Handel, Umsätze und Gewinne.
+„Alle Verweise auf Trading, Analysten, Umsatz und Gewinn auf der gesamten Website beziehen sich jeweils auf virtuelles Trading, virtuelle Umsätze und virtuelle Gewinne.“
 Alpha Futures Risikohinweis:
-Der Handel mit Futures birgt ein hohes Risiko und ist nicht für jeden Investor geeignet. Ein Investor könnte möglicherweise das gesamte oder sogar mehr als die ursprüngliche Investition verlieren. Risikokapital sind Gelder, die verloren gehen können, ohne die finanzielle Sicherheit oder den Lebensstil zu gefährden. Nur Risikokapital sollte für den Handel verwendet werden und nur Personen mit ausreichend Risikokapital sollten den Handel in Betracht ziehen. Die Wertentwicklung in der Vergangenheit ist nicht unbedingt ein Indikator für zukünftige Ergebnisse.
-Hypothetische Performance-Offenlegung:
-Hypothetische Performanceergebnisse weisen viele bedeutende Leistungs- und andere Einschränkungen auf, einige davon werden unten beschrieben. Es wird keine Darstellung abgegeben, dass ein Konto Gewinne oder Verluste erzielen oder wahrscheinlich erzielen wird, die denen ähneln, die auf der Website oder in Werbematerialien gezeigt werden.
+Der Handel mit Futures birgt erhebliche Risiken und ist nicht für jeden Anleger geeignet. Ein Anleger könnte möglicherweise seine gesamte Anfangsinvestition oder mehr verlieren. Risikokapital ist Geld, das verloren werden kann, ohne Ihre finanzielle Sicherheit oder Ihren Lebensstil zu gefährden. Nur Risikokapital sollte für den Handel verwendet werden, und nur Personen mit ausreichend Risikokapital sollten den Handel in Betracht ziehen. Die Wertentwicklung in der Vergangenheit ist nicht unbedingt ein Hinweis auf zukünftige Ergebnisse.
+Offenlegung zur hypothetischen Performance:
+Hypothetische Performance-Ergebnisse unterliegen vielen erheblichen leistungsbezogenen und sonstigen Einschränkungen, von denen einige unten beschrieben werden. Es wird nicht behauptet, dass ein Konto Gewinne oder Verluste erzielen wird oder wahrscheinlich erzielen wird, die den auf der Website oder in Werbematerialien gezeigten ähnlich sind.
 CFTC-Regel 4.41:
-Hypothetische oder simulierte Performanceergebnisse haben bestimmte Einschränkungen. Im Gegensatz zu einem tatsächlichen Performance-Verlauf stellen simulierte Ergebnisse keinen tatsächlichen Handel dar. Da die Trades nicht tatsächlich ausgeführt wurden, könnten die Ergebnisse die Auswirkungen bestimmter Marktfaktoren, wie z. B. fehlende Liquidität, entweder unterschätzt oder überschätzt haben. Im Allgemeinen sind simulierte Handels-Programme auch der Tatsache ausgesetzt, dass sie mit dem Vorteil von Nachhinein entwickelt wurden. Es wird keine Aussage darüber getroffen, dass ein Konto Gewinne oder Verluste erzielen wird oder wahrscheinlich ähnliche Gewinne oder Verluste erzielen wird, wie in den dargestellten Ergebnissen.
+Hypothetische oder simulierte Performance-Ergebnisse unterliegen bestimmten Einschränkungen. Anders als eine tatsächliche Performance-Historie stellen simulierte Ergebnisse keinen tatsächlichen Handel dar. Da die Trades nicht tatsächlich ausgeführt wurden, können die Ergebnisse zudem die Auswirkungen bestimmter Marktfaktoren, sofern vorhanden, wie etwa fehlender Liquidität, unter- oder überkompensiert haben. Simulierte Handelsprogramme unterliegen im Allgemeinen außerdem dem Umstand, dass sie mit dem Vorteil der Rückschau entwickelt werden. Es wird nicht behauptet, dass ein Konto Gewinne oder Verluste erzielen wird oder wahrscheinlich erzielen wird, die den gezeigten ähnlich sind.
 English Deutsch Español Français Italiano

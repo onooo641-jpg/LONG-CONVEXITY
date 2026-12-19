@@ -103,7 +103,7 @@ Chọn Thử thách FTMO của bạn
 Quy trình hoạt động
 Trở thành Nhà giao dịch FTMO
 Bảng so sánh
-2-bước, 1-bước và Instant đặt cạnh nhau
+So sánh 2-Step, 1-Step và Instant
 Bản dùng thử miễn phí
 Luyện tập chiến lược không giới hạn
 Mục tiêu giao dịch
@@ -115,8 +115,6 @@ Chương trình Premium
 Dành cho những người xuất sắc
 Kế hoạch nâng cấp vốn
 Tăng trưởng lên đến $2 triệu
-Các nền tảng giao dịch
-Chọn nền tảng hợp nhất với bạn
 Bắt đầu Thử thách FTMO
 Bắt đầu ngay
 = 1024) && activeItem === 'futures'"
@@ -240,7 +238,6 @@ Tăng trưởng
 Tâm lý giao dịch
 Chương trình Premium
 Kế hoạch nâng cấp vốn
-Các nền tảng giao dịch
 Futures
 New
 Get Started

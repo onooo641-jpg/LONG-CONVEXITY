@@ -25,10 +25,10 @@ Topstep FAQs
 Level 1 and Level 2 Market Data
 Level 1 and Level 2 Market Data
 Level 1 is free. Level 2 costs more. Here's the breakdown.
-Updated over 2 weeks ago
+Updated today
 Table of contents
 The Basics
-Topstep covers Level 1 market data (Top of Book) for all 4 exchanges on Trading Combine® and Express Funded Account® (XFA) accounts at no cost. Level 2 (Depth of Market) is available as an upgrade for $38/month.
+Topstep covers Level 1 market data (Top of Book) for all 4 exchanges on Trading Combine® and Express Funded Account® (XFA) accounts at no cost. Level 2 (Depth of Market) is available as an upgrade for $44/month.
 Level 1 vs. Level 2 Data
 Level 1 (Top of Book)
 Level 2 (Depth of Market)
@@ -40,8 +40,9 @@ Chart trading
 DOM / Matrix trading
 Cost
 Free (Topstep covers it)
-$38/month
+$44/month + tax
 The CME requires payment for all market data on simulated accounts. Topstep covers Level 1 for all 4 exchanges at no cost to you.
+⚠️ Starting with your December 31, 2026 renewal, your Level 2 subscription will renew at $44 per month (excl. tax) because CME Group is increasing its Depth of Market data fee on January 1, 2027. No action is needed to keep your data. To stop, cancel from your Billing page at least one day before the end of the month to avoid the next charge.
 What Is CME Agreement and why do I need to sign it?
 The CME Market Data Agreement is a legally binding document that lets you access real-time exchange data. As part of signing, you must declare whether you're a professional or non-professional user.
 ⚠️ Topstep Traders must always select non-professional status.
@@ -57,16 +58,16 @@ How to Purchase Level 2 Data
 Go to the Accounts tab in your Topstep Dashboard.
 Click Add Ons .
 Select Depth of Market Bundle .
-👉 Important: You'll be charged immediately and Rebilled on the 28th of each month. Data is not pro-rated — you pay the full amount regardless of when you sign up.
+👉 Important: You'll be charged immediately and Rebilled on the last day of each month. Data is not pro-rated — you pay the full amount regardless of when you sign up.
 FAQs
 Why is Level 2 Data not free?
-The CME charges for all market data on simulated accounts. Topstep covers Level 1 for everyone. Level 2 requires an upgrade at $38/month.
+The CME charges for all market data on simulated accounts. Topstep covers Level 1 for everyone. Level 2 requires an upgrade at $44/month.
 Can I cancel Level 2 Data?
-Yes, cancel anytime from your Billing page. Cancellation takes effect immediately — you lose access right away. Cancel on the last day you want access.
+Yes, cancel anytime from your Billing page. You'll still have access through the end of the billing period.
 Is Level 2 Data pro-rated?
-No. You'll be charged the full $38 regardless of when you sign up. Billing renews on the 28th of each month.
+No. You'll be charged the full $44 regardless of when you sign up. Billing renews on the last day of each month.
 Can I get a refund for Level 2 Data?
-No. Once billing is processed, refunds are not issued. Cancel by the 27th to avoid the next charge. You'll automatically move back to Level 1 after cancellation.
+No. Once billing is processed, refunds are not issued. To stop, cancel from your Billing page before the last day of the month to avoid the next charge. You'll automatically move back to Level 1 after cancellation.
 Do I need to pay for data in an Express Funded Account®?
 Level 1 is free for all simulated accounts including the XFA. Level 2 requires an upgrade — you can do it anytime from your dashboard.
 If I already have Level 2 Data, does it carry over to new accounts?

@@ -8,7 +8,7 @@ STOCKS
 Stocks Rules
 Stocks Rules
 Everything that applies to your Stocks account, in one place — what to hit to pass, the limits you can’t breach, and what counts.
-Updated yesterday
+Updated today
 Table of contents
 These are the rules for your Stocks account. We group them into two types:
 Hard rules — breaking one breaches the account: it fails and is disabled.
@@ -18,7 +18,7 @@ At A Glance
 Rule
 Applies In
 Type
-Profit Target (7%)
+Profit Target (6%)
 Challenge
 Objective To Pass
 Minimum 3 Trading Days
@@ -56,7 +56,7 @@ Challenge & Earning
 Prohibited / Reviewed
 What You Must Do To Pass (Objectives)
 Profit Target (Objective)
-Reach the Profit Target for your account size — 7% ($1,750 on $25K, $3,500 on $50K) — without breaking any rules. There is no time limit.
+Reach the Profit Target for your account size — 6% ($1,750 on $25K, $3,500 on $50K) — without breaking any rules. There is no time limit.
 Minimum Trading Days (Soft — No Breach)
 You must trade on at least 3 days to complete the Challenge.
 40% Consistency Rule (Soft — Adjusts Target)

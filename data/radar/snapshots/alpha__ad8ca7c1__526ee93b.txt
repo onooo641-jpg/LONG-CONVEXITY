@@ -59,7 +59,7 @@ At Alpha Futures this is called a Qualified Account: on Zero, Standard and Advan
 Item
 Value
 Evaluation price
-From $89 a month (Zero, 25K simulated); Standard from $129 and Advanced from $209 a month (50K simulated)
+From $89 a month (Zero, 25K simulated); Standard from $149 and Advanced from $209 a month (50K simulated)
 Maximum Loss Limit
 End-of-day trailing on every account; stops trailing at the starting balance
 Performance fee requests

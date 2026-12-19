@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -70,10 +69,10 @@ Disclaimer: VolFix is a third-party platform. You can connect it to your DayTrad
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connect BookMap to Rithmic
-Connect BookMap to Rithmic
 Connecting Sierra Chart to Rithmic
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
+Connecting MotiveWave to Rithmic
 On this page
 Instructions for Connecting to Rithmic:
 Key Features:

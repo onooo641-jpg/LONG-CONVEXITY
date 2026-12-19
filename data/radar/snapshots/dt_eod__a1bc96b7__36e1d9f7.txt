@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -107,9 +106,9 @@ Day Traders LLC
 Las Vegas, Nevada 89102
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connect BookMap to Rithmic
 Billing Terms
 Data Disclaimer
+Connecting Sierra Chart to Rithmic
 Our Policies at DayTraders.com: What You Need to Know
 Terms of Use
 On this page

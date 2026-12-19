@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -123,7 +122,7 @@ Related Articles
 Connecting to Rithmic Services
 Can't Login, Rithmic
 ArcTrader Crypto Demo Account
-Connecting VolFix to Rithmic
+Supported Platforms
 Logging In and Credentials
 On this page
 Before You Start

@@ -1,0 +1,114 @@
+Breakout Updates December: Single Stocks, iOS Redesign, & More - Breakout
+Pricing
+How It Works
+FAQ
+Learn
+Intro to Trading Course
+Drawdown Rules
+More
+Newsletter
+Blog
+Symbols
+Kraken
+Affiliates
+Merch
+Advanced Charts
+Contact
+Log in
+Cart
+Cart
+Blog
+Breakout Updates December: Single Stocks, iOS Redesign, & More
+Single stocks (unavailable in the U.S.), redesigned iOS app w/ single-screen checkout, live web chart updates, and persistent drawing tools
+December 18, 2026
+·
+2 min read
+On this page
+The big stuff
+Cleaner charts and workflows on Web and Portal
+We’re always listening: keep speaking up
+T’was the week before Christmas and all through Breakout, not an engineer was resting: they were shipping stuff out.
+Here’s everything that shipped from December 1 through December 15, including our first wave of single stocks, a redesigned iOS app, and web chart fixes so you stop having to hit refresh.
+The big stuff
+Single stocks are live (Web + App, not available in the U.S.)
+Our first 16 single-stock markets went live on December 15, including NVDA, META, GOOGL, AAPL, TSLA, and SpaceX (SPCX), with 24/7 access and no news restrictions across every Breakout account type.
+You can find them under a new “Stocks” category in market search (the old “TradFi” category is now “RWAs”).
+Read the full single-stocks announcement for the full ticker list and trading specs.
+Legal bits:
+Single-stock markets on Breakout are not available in the US or US territories.
+Trade signals and positions are simulated, with no share ownership or dividends, and payouts are real based on your simulated performance.
+Redesigned iOS app and single-screen checkout (iOS)
+The Breakout iOS app has a completely new look, plus a single-screen checkout so picking and starting a new evaluation takes fewer taps.
+Quick note: this update is live on iOS only for now, while Android remains on the previous version. That’ll change with time; let us cook.
+Get Breakout updates in your inbox
+Platform releases, trader interviews, and product updates from the Breakout team. No spam, unsubscribe anytime.
+Leave this field blank
+Continue
+I agree to receive marketing emails. You can unsubscribe at any time.
+Subscribe
+Cleaner charts and workflows on Web and Portal
+Live chart updates without refreshing (Web): New orders, open positions, and P&L now show up straight on the chart without reloading the page.
+Drawing tools and favorites stick (Web): Your chart drawing settings and favorite tools now stay saved after a reload, so you don’t have to rebuild your setup every session.
+Account-aware market search (Web): Market search now only shows markets available on the account you currently have selected, keeping out markets you can’t trade on that account.
+Updated stop-loss checks and clearer trailing-stop notices (Web): Limit orders that fill at the market price now check your stop-loss against that price, so it can’t close the trade right after the fill. Which is nice.
+Easier account selection on Payouts (Portal): Picking the account you want on the Payouts page is cleaner and easier to navigate.
+We’re always listening: keep speaking up
+We’ll be keeping these product updates coming on an ongoing basis so you always know what changed and where it’s live.
+If something in the terminal, app, or portal slows you down or frustrates you, drop it in the Breakout Discord or ping support. And if there’s a change you LOVE, spread the word: it’ll feel like getting a warm hug for an over-caffeinated developer/engineer somewhere.
+Thanks for trading with us and keeping the feedback honest.
+On this page
+The big stuff
+Cleaner charts and workflows on Web and Portal
+We’re always listening: keep speaking up
+Share this article
+Copy link
+Keep reading
+View all articles →
+Breakout After Hours: Santa Came Early, Bitcoin Got Coal
+Stocks bounced off their broadest selloff since April 2025, Bitcoin lagged near $45,000, and Breakout's December leaderboard is running hot.
+2 minutes read
+18. 12. 2026
+Read post
+Single Stocks Now on Breakout: Nvidia, SpaceX and 14 More
+Breakout now lists 16 single stocks, including Nvidia, Tesla and SpaceX. Trade 24/7 with no news restrictions. Not available in the U.S.
+3 minutes read
+15. 12. 2026
+Read post
+Breakout Updates in November: Trailing Stops, Reduce-Only, & More
+In-terminal agreements, trailing stops, reduce-only orders, faster web charts, and mobile layout controls all shipped on Breakout in November 2026.
+3 minutes read
+9. 12. 2026
+Read post
+Become a Crypto Prop Trader
+Start trading with Breakout’s capital today.
+Choose an Evaluation
+Trade crypto without depositing your own money.
+[email protected]
+Product
+Pricing
+FAQ
+Contact
+Learn
+How To Trade Market Structure Like a Pro
+10 Years of Crypto Trading Knowledge in 10 Minutes
+Smart Money Concepts
+Breakers Explained
+Legal
+Terms and Conditions
+Privacy Policy
+Cookie Settings
+Refer-a-friend: Terms and Conditions
+Join Our Mailing List
+Leave this field blank
+Continue
+I agree to receive marketing emails. You can unsubscribe at any time.
+Get Free Access
+Kraken
+Kraken Pro
+Krak
+xStocks
+NinjaTrader
+CF Benchmarks
+Reap
+Payward Services
+© 2026 BREAKOUT TRADING GROUP, LLC.

@@ -48,7 +48,7 @@ This prevents non-critical activity from degrading matching engine performance.F
 State & Security
 All parallel execution results converge into a single State Root Commitment. Using Parallel Merklization , edge Stack computes state tree hashes concurrently within a block, producing a deterministic State Root and Block Hash.These commitments settle to the underlying rollup layer and inherit Ethereum security. Any participant can independently replay the same transaction batch to verify correctness, ensuring full transparency, verifiability, and Ethereum-grade finality - without compromising performance.
 Next edgeX V1
-Last updated 8 months ago
+Last updated 9 months ago
 EDGE Stack: Deterministic Parallel and Modular Execution for Trading Engine
 Background: Structural Contradictions in DeFi Infrastructure
 EDGE Stack: Modular Execution Environment for Trading Engines

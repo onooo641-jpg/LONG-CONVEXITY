@@ -34,6 +34,7 @@ Ecosystem Builder Support
 Governance
 Subgraphs
 Stream
+Searchers
 Research
 Overview
 Copy Markdown Open in...

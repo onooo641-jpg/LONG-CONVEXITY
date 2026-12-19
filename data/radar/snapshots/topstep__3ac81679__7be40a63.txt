@@ -26,7 +26,7 @@ Trading Combine®
 Trading Combine® Parameters
 Trading Combine® Parameters
 Pass the Trading Combine. Get funded. Here's how.
-Updated over a month ago
+Updated today
 Table of contents
 Overview
 The Trading Combine® is a simulated account where you prove your trading ability without risking your own capital. Follow 1 rule, hit 2 objectives, and you earn an Express Funded Account® (XFA) .
@@ -100,6 +100,7 @@ Minis and micros share the same limit at a 10:1 ratio. 1 mini = 10 micros.
 Example: $50K account, 5 mini limit. Hold 2 minis and you have room for 30 micros.
 Hint: You're never required to trade the maximum. Fewer contracts is always allowed.
 Position limits can tighten temporarily during high volatility and Tier 1 News Events. See Risk Adjustments: High Risk/High Volatility .
+Once you move to an XFA, your maximum position size is determined by the Scaling Plan. Review the Scaling Plan for details.
 ⚠️ Please note: The Micro to Mini ratio functionality is available for the Trading Combine and Express Funded Account. It is not currently available for the Live Funded Account® (LFA).
 Daily Loss Limit
 Optional. Add it at checkout when you purchase a Trading Combine.
@@ -136,6 +137,7 @@ When a 50K, 100K, or 150K Trading Combine® (account prefix: 50KTC, 100KTC, or 1
 Passed on a Friday? You can pay the Activation Fee immediately, but your XFA won't be available to trade until markets reopen at 5 PM CT Sunday.
 Trading day hours: The trading day runs from 5:00 PM CT through 3:10 PM CT the next calendar day. Trades placed after 5:00 PM CT (e.g., 6:30 PM CT Tuesday) count toward Wednesday's activity.
 Profits don't transfer. Money made in the Trading Combine does not carry over to your Express Funded Account.
+XFA parameters differ. Rules like the Scaling Plan apply once you're funded—review the Express Funded Account™ Parameters before trading your XFA.
 Can I change my account size?
 No. Account sizes can't be changed after purchase. If your purchase was made within the last 28 days and your account has had no trading activity, contact Trader Support to review your account for a refund so you can purchase the correct size. After 28 days or if any trading has occurred, refunds are not available.
 Can I use automated trading strategies?
@@ -151,10 +153,10 @@ Consistency Target
 Permitted Products and Trading Hours
 Related Articles
 Topstep Learning
-When and What Products Can I Trade?
 Express Funded Account™ Parameters
 Topstep Payout Policy
-Starter Challenge
+Live Funded Account Parameters
+Topstep Limited Products
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

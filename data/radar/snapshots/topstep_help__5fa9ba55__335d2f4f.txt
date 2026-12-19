@@ -43,6 +43,7 @@ Payout history and previous call-ups to Live
 All Live transitions occur at the discretion of the Topstep Live Accounts Team.
 Your Call Up Options
 Starting December 17, 2026, Traders who are called up get to choose from 3 options :
+⚠️ Please note: Choosing Option 2 (Final Payout to Brokerage) or Option 3 (Final Payout to Cash Out) forfeits your move to the Live Funded Account® (LFA) for this Call Up.
 Option
 What It Is
 What You Get
@@ -57,9 +58,8 @@ Same-day** transfer to Brokerage. Final Payout is a percentage of your eligible 
 3. Final Payout to Cash Out
 Take the win and cash out
 Final Payout is a percentage of your eligible LFA starting balance. All standard Payout options available. 14-day XFA activation cooldown (no XFA activation for 14 days).
-* Except the $25K Live Funded Account, which has a minimum starting balance of $5,00
-​
-**Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
+* Except the $25K Live Funded Account, which has a minimum starting balance of $5,000
+​ **Transfers requested before noon CT on a business day are processed the same day. Timing quoted is for existing Brokerage accounts and is not guaranteed. New accounts typically take 24 hours or less to open.
 👉 Traders who are not eligible for an LFA due to location restrictions will be Called Up to a Pro Account. These Traders are not given a Call Up choice at this time and cannot decline the Call Up or choose a Final Payout to Cash Out. Learn more about Pro Accounts and their starting balance in What is a Pro Account?
 Are the funds earned in my Express Funded Account (XFA) forfeited when I move to Live?
 No. If you choose to move to Live, the funds you earned during your XFA trading are used to determine your Live starting balance up to the 20% of the account size, with the other 80% in reserve.
@@ -97,7 +97,7 @@ No. All decisions are based on overall performance and Live Account team review.
 Can I decline a call up to Live?
 Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the LFA, you can choose Final Payout to Brokerage or Final Payout to Cash Out.
 When is my Call Up choice final?
-A Live Funded Account is final once you confirm it. A Final Payout (to Cash Out or Brokerage) is final once you submit your Payout request, and your other Call Up options close.
+A Live Funded Account is final once you confirm it. A Final Payout (to Cash Out or Brokerage) is final once you submit your Payout request— you forfeit your move to Live , and your other Call Up options close.
 Can I decline a call up to a Pro Account
 No, there is no call up choice for Traders in Pro Accounts at this time.
 What's the difference between Final Payout to Brokerage and Final payout to Cash Out?

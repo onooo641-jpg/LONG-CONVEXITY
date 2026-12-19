@@ -198,6 +198,7 @@ Where is my Reward?
 What are the Reward rules?
 What Reward methods can I use? Can I get paid in crypto?
 On which days are Rewards processed?
+What is the profit split?
 Related articles
 Safety Net Requirements The table below defines the minimum balance and safety net requirements for 1-Step, Static, End of Day and Diamond Hands Elite accounts. For DTF accounts, including the 10K Mini Inferno, see How the DTF Plan Works. Minimum Balance: The lowest allowable equity before a breach occurs. Once you earn your…
 Reward Withdrawal Options Learn how ETF rewards move through Rise, your bank, crypto wallet, and exchange withdrawal options, and what to do before requesting a reward.

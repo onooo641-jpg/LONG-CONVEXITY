@@ -1,5 +1,5 @@
 SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets Classic Markets (Forex, Commodities, Indices, Energies) Futures Market NQ, ES, GC and more Perpetuals 24/7 (Hyperliquid) BTC, Gold, Oil, Nasdaq, Nvidia
-Products How it works Payouts FAQ Black Friday
+Products How it works Payouts FAQ Christmas
 Log in Get Started
 Stop gambling. Get paid to trade with discipline.
 Trade 300+ markets — crypto, stocks, futures, commodities, indices and forex. Simple guardrails, transparent payouts.
@@ -10,48 +10,48 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.07207 +0.04%
-GBPUSD 1.27873 −0.00%
-USDJPY 161.322 +0.03%
-USDCHF 0.86684 +0.08%
-AUDUSD 0.64742 +0.05%
-USDCAD 1.44278 −0.01%
-NZDUSD 0.53558 +0.05%
-BTCUSD 44,650.28 −0.37%
-ETHUSD 1,432.06 −0.05%
-BNBUSD 432.42 −0.19%
-XRPUSD 0.7586 −0.17%
-SOLUSD 55.41 −0.32%
-ADAUSD 0.12681 −0.24%
-DOGEUSD 0.046 +0.20%
-WTI 80.762 −0.15%
-BRENT 89.854 −0.02%
-SP 7,171.60 +0.09%
-NSDQ 27,223.84 +0.10%
-DOW 48,928.89 +0.11%
-DAX 25,225.38 +0.08%
-NIKKEI 60,733.00 +0.17%
-EURUSD 1.07207 +0.04%
-GBPUSD 1.27873 −0.00%
-USDJPY 161.322 +0.03%
-USDCHF 0.86684 +0.08%
-AUDUSD 0.64742 +0.05%
-USDCAD 1.44278 −0.01%
-NZDUSD 0.53558 +0.05%
-BTCUSD 44,650.28 −0.37%
-ETHUSD 1,432.06 −0.05%
-BNBUSD 432.42 −0.19%
-XRPUSD 0.7586 −0.17%
-SOLUSD 55.41 −0.32%
-ADAUSD 0.12681 −0.24%
-DOGEUSD 0.046 +0.20%
-WTI 80.762 −0.15%
-BRENT 89.854 −0.02%
-SP 7,171.60 +0.09%
-NSDQ 27,223.84 +0.10%
-DOW 48,928.89 +0.11%
-DAX 25,225.38 +0.08%
-NIKKEI 60,733.00 +0.17%
+EURUSD 1.06657 +0.00%
+GBPUSD 1.2771 +0.00%
+USDJPY 161.819 +0.00%
+USDCHF 0.8695 +0.00%
+AUDUSD 0.64631 +0.00%
+USDCAD 1.44206 +0.00%
+NZDUSD 0.53548 +0.00%
+BTCUSD 47,224.31 +0.39%
+ETHUSD 1,575.23 +0.63%
+BNBUSD 456.92 +0.37%
+XRPUSD 0.7984 +0.55%
+SOLUSD 60.16 +0.08%
+ADAUSD 0.13501 −0.44%
+DOGEUSD 0.04999 −0.04%
+WTI 81.467 +0.00%
+BRENT 91.263 +0.00%
+SP 7,306.70 +0.00%
+NSDQ 27,840.54 +0.00%
+DOW 49,620.44 +0.00%
+DAX 25,487.43 +0.00%
+NIKKEI 61,290.00 +0.00%
+EURUSD 1.06657 +0.00%
+GBPUSD 1.2771 +0.00%
+USDJPY 161.819 +0.00%
+USDCHF 0.8695 +0.00%
+AUDUSD 0.64631 +0.00%
+USDCAD 1.44206 +0.00%
+NZDUSD 0.53548 +0.00%
+BTCUSD 47,224.31 +0.39%
+ETHUSD 1,575.23 +0.63%
+BNBUSD 456.92 +0.37%
+XRPUSD 0.7984 +0.55%
+SOLUSD 60.16 +0.08%
+ADAUSD 0.13501 −0.44%
+DOGEUSD 0.04999 −0.04%
+WTI 81.467 +0.00%
+BRENT 91.263 +0.00%
+SP 7,306.70 +0.00%
+NSDQ 27,840.54 +0.00%
+DOW 49,620.44 +0.00%
+DAX 25,487.43 +0.00%
+NIKKEI 61,290.00 +0.00%
 Over $82M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
@@ -67,7 +67,7 @@ Account configurator
 Configure Your Account in Seconds
 Classic Markets Perpetual
 E8 One Most customizable product · Pass in one day · Uncapped earnings E8 Pro Daily payouts · Static drawdown · No payout caps E8 Classic Daily payouts · 4% static drawdown · Pick your daily drawdown
-30% OFF $5K $48 $34 30% OFF $10K $88 $62 30% OFF $25K $188 $132 30% OFF $50K $288 $202 30% OFF $100K Recommended $488 $342 30% OFF $200K $798 $559 30% OFF $400K $1,598 $1,119 30% OFF $500K $1,998 $1,399
+35% OFF $5K $48 $32 35% OFF $10K $88 $58 35% OFF $25K $188 $123 35% OFF $50K $288 $188 35% OFF $100K Recommended $488 $318 35% OFF $200K $798 $519 35% OFF $400K $1,598 $1,039 35% OFF $500K $1,998 $1,299
 $5K
 $10K
 $25K
@@ -79,13 +79,13 @@ $500K
 $100K selected
 E8 One · Account · $100K
 One phase
-$488 $342
-Save $146 with code E8BF
+$488 $318
+Save $170 with code SANTA
 Configure account:
 Drawdown 6% Max
 Payout 80%
-$488 $342
-Save $146 with code E8BF
+$488 $318
+Save $170 with code SANTA
 GET STARTED Pay with
 Challenge Performance
 $ %
@@ -102,8 +102,8 @@ Rewards
 Payout 80%
 First payout in as little as 3 Days
 Activation fee No Activation Fee
-Average First Payout $5,850
-Save with code E8BF Copy
+Average First Payout $5,842
+Save with code SANTA Copy
 Turn reactive trading into controlled execution, Train under real market conditions with SimFi™. Turn reactive trading into controlled execution, and get paid.
 Start Your Training
 A/C AUD/CAD AUDCAD
@@ -256,8 +256,8 @@ Take your shot at $100K. Pass the challenge. Start earning real payouts.
 $2,000,000+ paid out to traders on this tier
 Not sure yet? Ask 40,000+ traders in our Discord community
 $100K Challenge
-30% off
-$279 $398 one-time
+35% off
+$259 $398 one-time
 $100,000 simulated capital
 100% real cash and crypto payouts
 Take the $100K Challenge Configure Challenge
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,566+ traders is open - ask anyone who has been through the process.
+$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,619+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

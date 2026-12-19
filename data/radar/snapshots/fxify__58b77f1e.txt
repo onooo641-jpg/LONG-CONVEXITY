@@ -68,7 +68,6 @@ One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning Challenge
 Become a Partner
 Resources
 Blog Fast Payouts Backed By A Broker How It Works Newsroom
@@ -80,7 +79,6 @@ One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning Challenge
 Crypto
 Support
 Support Hub
@@ -143,7 +141,6 @@ One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning Challenge
 Community
 Official Discord Community
 Official Twitter Community

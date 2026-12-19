@@ -42,11 +42,9 @@ One Phase Assessment
 Two Phase Assessment
 Three Phase Assessment
 Instant Funding
-Lightning Assessment
+Pass Now, Pay Later
 Crypto One Phase Assessment
 Crypto Instant Funding
-Activation Fee
-Pass Now Pay Later
 Product Category Type
 Select your product category type.
 Classic - Static

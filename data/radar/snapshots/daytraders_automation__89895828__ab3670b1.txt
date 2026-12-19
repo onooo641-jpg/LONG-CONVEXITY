@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -33,9 +32,9 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Bookmap Connect BookMap to Rithmic Connect BookMap to Rithmic
 A step-by-step guide to connecting BookMap to the Rithmic platform for Day traders.
-Updated this week
+Updated today
 Copy for LLM
-Before You Begin: Make sure you’ve updated to the latest version of BookMap (7.4 or higher) for seamless connection to the Day Traders server. Without the update, you won't be able to connect properly. You must also have an active Global or Global Plus plan directly from Bookmap, or have Level 2 data add-on from us to use it.
+Before You Begin: Make sure you’ve updated to the latest version of BookMap (7.4 or higher) for seamless connection to the Day Traders server. Without the update, you won't be able to connect properly. You must also have an active Global or Global Plus plan directly from Bookmap, and have Rithmic Level 2 data add-on from us to use it.
 ​
 ​
 Steps to Connect BookMap to Rithmic:
@@ -51,8 +50,8 @@ Follow these steps, and you'll be ready to start trading on BookMap with Rithmic
 Disclaimer: Bookmap is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from Bookmap. For setup, feature or billing questions, please contact Bookmap's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
+Connecting VolFix to Rithmic
 Supported Platforms

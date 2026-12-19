@@ -68,7 +68,6 @@ One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning Challenge
 Become a Partner
 Resources
 Blog Fast Payouts Backed By A Broker How It Works Newsroom
@@ -80,7 +79,6 @@ One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning Challenge
 Crypto
 Support
 Support Hub
@@ -204,12 +202,10 @@ Get started with our available funded trader programs and start trading up to $4
 3
 4
 5
-6
 One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning
 Pass Now, Pay Later
 For beginners and advanced traders
 One Phase, 3 phases
@@ -245,7 +241,6 @@ One Phase
 Two Phase
 Three Phase
 Instant Funding
-Lightning Challenge
 Community
 Official Discord Community
 Official Twitter Community

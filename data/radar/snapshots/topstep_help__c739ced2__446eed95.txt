@@ -96,8 +96,8 @@ Position sizing must assume worst-case fills, not ideal execution
 Chasing price immediately after a Velocity Logic Event increases risk
 Related Articles
 General Platform Troubleshooting
-When and What Products Can I Trade?
 Economic Releases
+Staying Outside the 2% Price Limit Zone
 Order Types, Fills, and Slippage
 Risk Adjustments: High Risk/High Volatility
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

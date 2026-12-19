@@ -24,7 +24,7 @@ Alisa Ambrukova
 ·
 December 1, 2026
 ·
-Updated December 15, 2026
+Updated December 18, 2026
 ·
 7 min read
 Last verified: December 2026
@@ -112,7 +112,7 @@ No. Earn2Trade Access has no separate daily loss limit during either the evaluat
 How much does Earn2Trade Access cost, and how do resets work?
 Regular one-time pricing for 60 calendar days is $109 ($25K), $165 ($50K), $265 ($100K), and $369 ($150K) with no recurring monthly billing. Every reset restores your starting balance, starts a fresh 60-day period, and is locked at checkout at your initial price paid minus $5 ($104–$364 regular).
 How long do I have to pass the Access evaluation?
-A single one-time payment gives you 60 calendar days to reach your profit target while keeping your best day at 40% or less of total profit to pass and placing at least one trade per trading week.
+A single one-time payment gives you 60 calendar days to reach your profit target while keeping your best day at 40% or less of total profit to pass and placing at least one trade every 7 calendar days.
 What account sizes and contract limits are available on Access?
 Access is available in four account sizes: $25,000* (2 minis / 20 micros), $50,000* (4 minis / 40 micros), $100,000* (8 minis / 80 micros), and $150,000* (12 minis / 120 micros), with all contract limits enforced at the system level.
 How do LiveSim® withdrawals and the 90% profit split work on Access?

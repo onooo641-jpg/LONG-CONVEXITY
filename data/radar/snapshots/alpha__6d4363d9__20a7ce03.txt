@@ -59,7 +59,7 @@ All Alpha Futures accounts use simulated funds. Zero, Standard, Advanced, and St
 Active Alpha Futures plans
 Plan Starting price shown on site Evaluation consistency Qualified consistency
 Zero $89/month for 25K None 40% between performance fee requests
-Standard $129/month for 50K 50% 40% between performance fee requests
+Standard $149/month for 50K 50% 40% between performance fee requests
 Advanced $209/month for 50K 40% None
 Direct $349 for 25K Qualified No evaluation 20% for performance fee eligibility
 Static $70 one-time for 5K None None

@@ -1,5 +1,5 @@
-Connecting Quantower to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Connecting Quantower to Rithmic | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -34,7 +34,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Quantower Connecting Quantower to Rithmic Connecting Quantower to Rithmic
 Learn how to connect Quantower to Rithmic for smooth trading.
-October 22, 2026
+Updated this week
 Copy for LLM
 QUANTOWER LICENSE
 Your Quantower license is linked to your Rithmic account with us, so there's no need to enter a License number anywhere. Just sign into our "DayTraders.com" server in Quantower with the Rithmic account we created for you, and you will get access to the license features.
@@ -99,7 +99,7 @@ New to RTrader Pro?
 Sign the mandatory agreements upon logging in.
 Select NON-PROFESSIONAL .
 Choose Day Traders as your system setting (avoid "Rithmic Paper Trading").
-DayTraders only offers limited support for platform related issues. If you experience any issues with your platform, please contact their platform support directly.
+Disclaimer: Quantower is a third-party platform. The license included with your DayTraders account covers the base platform, but some advanced features may require a paid add-on purchased directly from Quantower. DayTraders does not develop the platform and access is not guaranteed. For feature or billing questions, please contact Quantower's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Connecting Finamark to Rithmic

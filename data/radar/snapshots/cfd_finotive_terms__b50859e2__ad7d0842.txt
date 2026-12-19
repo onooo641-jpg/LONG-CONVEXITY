@@ -117,7 +117,7 @@ En Finotive Funding, priorizamos ofrecer a nuestros traders
 una experiencia de pagos confiable y eficiente.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,637,896.87'
+$refs.odometer.textContent = '24,641,711.01'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24637896.87)
+odometer.update(24641711.01)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,22 @@ $
 Pagos totales
 actualizados diariamente
 Verificado por
+$7,861.50
+Ali N.
+🇳🇴
+100k Instant Funding
+$7,765.00
+Ali N.
+🇳🇴
+100k Instant Funding
+$1,065.03
+Sohail A.
+🇬🇧
+100k Challenge
+$2,507.41
+Terae E.
+🇬🇧
+100k Instant Funding
 $1,274.44
 Stefan H.
 🇦🇹
@@ -236,22 +252,6 @@ LIN W.
 $1,488.46
 Emily Jusbeli R.
 🇨🇱
-50k Instant Funding
-$1,057.31
-Haris Y.
-🇵🇰
-50k Instant Funding
-$1,872.06
-Courtney W.
-🇬🇧
-50k Instant Funding
-$1,266.41
-flavio s.
-🇮🇹
-100k Instant Funding
-$1,908.83
-Tuan T.
-🇻🇳
 50k Instant Funding
 Crece con nosotros
 Proceso de pagos
