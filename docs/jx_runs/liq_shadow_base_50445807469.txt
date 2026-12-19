@@ -15,3 +15,10 @@ base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'b
 base: head 72333209 cycles 52 debtors 17902 cand 323 last_cycle 13272 ms rpc ok/err 601/9
 base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 72333721, head 72333673'}
 base: head 72334755 cycles 81 debtors 17902 cand 323 last_cycle 6684 ms rpc ok/err 860/10
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 72335744, head 72335642'}
+base: head 72336264 cycles 111 debtors 17902 cand 323 last_cycle 13500 ms rpc ok/err 1122/11
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 72337479, head 72337478'}
+base: head 72337816 cycles 140 debtors 17902 cand 323 last_cycle 9220 ms rpc ok/err 1386/12
+base: head 72339307 cycles 169 debtors 17902 cand 323 last_cycle 12615 ms rpc ok/err 1645/12
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 72340045, head 72340042'}
+base: head 72340845 cycles 199 debtors 17902 cand 322 last_cycle 12918 ms rpc ok/err 1914/13
