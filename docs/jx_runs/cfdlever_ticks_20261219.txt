@@ -1,0 +1,22 @@
+CFDLEVER L4 limit-entry tick replay, Dukascopy US100, 2024-01-02 .. 2026-10-30, trades 2190, latency 1 s
+
+OD575 h2=0: n 730  (2024 n 5150)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdlever_20261219.py", line 395, in <module>
+    summary(a[1], a[2:])
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdlever_20261219.py", line 128, in summary
+    print(f"   {nm:10s} mean R all {np.nanmean(x):+.4f}  2024 {np.nanmean(x[y == '2024']):+.4f}"
+                                                                          ~^^^^^^^^^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/series.py", line 989, in __getitem__
+    return self._get_rows_with_mask(key)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/series.py", line 1026, in _get_rows_with_mask
+    new_mgr = self._mgr.get_rows_with_mask(indexer)
+  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/internals/managers.py", line 2159, in get_rows_with_mask
+    array = blk.values[indexer]
+            ~~~~~~~~~~^^^^^^^^^
+IndexError: boolean index did not match indexed array along axis 0; size of axis is 730 but size of corresponding boolean axis is 289000
+run 50416843027, parts: part_0.csv part_1.csv part_10.csv part_11.csv part_12.csv part_13.csv part_14.csv part_15.csv part_16.csv part_17.csv part_18.csv part_19.csv part_2.csv part_3.csv part_4.csv part_5.csv part_6.csv part_7.csv part_8.csv part_9.csv 
