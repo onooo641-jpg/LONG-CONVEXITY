@@ -1,0 +1,11 @@
+CFDFINAL2: every CFD account at its adopted settings after CFDLEVER, real fills (Funded Squad: cost x2, no ticks).
+First payout: starts every 2nd trading day 2024-01..2026-04 (as CFDREAL).
+
+  account [entry/stop]                                  24-26    16-20    cash   ratio   d50   d90    fees  1stpay unpaid
+  Finotive 1-Phase Pro [LB60]                          39,424   25,211  13,710    2.9x    55   167   1,828   4,541     0%
+  Finotive 1-Phase [A1_C1.25]                          36,040   18,917   5,903    6.1x    63   179   1,300   2,285     0%
+  Hola Prime 1-Step Fly [A1]                           30,996    9,047  14,569    2.1x    36   125   2,394   6,611     0%
+  FundingPips 1-Step Flex [A1]                         26,104   18,515   2,664    9.8x    65   212   1,332   3,066     0%
+  FunderPro Classic [LB30_C1.5]                        32,950   16,038   6,468    5.1x    72   181   1,617   4,185     0%
+  WSFunded Ultra 2-Phase [LB60]                        42,050   24,248   7,935    5.3x    60   182   1,587   2,529     0%
+  Funded Squad 1-Step Lite [A1 ch2.5%]                 24,533   26,251   9,541    2.6x    61   157   2,552   6,302     0%

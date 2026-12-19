@@ -27,7 +27,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.24"
+#property version   "1.25"
 
 
 #include <Trade/Trade.mqh>
@@ -44,6 +44,8 @@ input double InpEvalRiskPct    = 1.5;    // CHALLENGE: % lost at the stop while 
 input bool   InpIsFunded       = false;  // set true on the funded account
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
 input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
+input int    InpLimitSec       = 0;      // v1.25: >0 = enter with a limit at the signal-time bid (buy) / ask (sell), market after this many seconds unfilled; 0 = market
+input bool   InpLimitAtMid     = false;  // v1.25: limit at the mid instead of bid/ask
 input bool   InpAnchorTrigger  = true;   // v1.24: stop/target measured from the quote that triggers them (bid for buys, ask for sells), as in the backtest
 input double InpSoftStopH      = 0;      // v1.24: >0 = stop acted on at a 1-minute close beyond S (soft); broker stop at this x S (hard). 0 = off
 input double InpCatStopMult    = 5.0;    // with the hold: broker stop at this x S during the hold (crash guard); 0 = none
@@ -452,13 +454,17 @@ int OrbSignal(datetime nyNow, int &barMin, double &rHi, double &rLo)
 
 double RiskPctNow() { return (InpIsFunded || InpEvalRiskPct <= 0) ? InpRiskPct : InpEvalRiskPct; }
 
+bool LimitPending();
+
 //---------------------------------------------------------------- first-minute hold (H2)
 // Global variables (survive restarts): HOLD_SL / HOLD_TP = the real stop/target prices, HOLD_ON = 1 while pending.
 string gvHoldOn, gvHoldSl, gvHoldTp, gvSoft, gvHard;
+string gvLimT, gvLimUntil, gvLimDir, gvLimLots, gvLimDist, gvLimSoft;   // v1.25 limit entry (survive restarts)
 
 void HoldCheck()
   {
    if(InpMinHoldSec <= 0 || !GlobalVariableCheck(gvHoldOn) || GlobalVariableGet(gvHoldOn) < 0.5) return;
+   if(LimitPending()) return;                                 // v1.25: the hold starts at the limit fill
    for(int i = PositionsTotal() - 1; i >= 0; i--)
      {
       ulong t = PositionGetTicket(i);
@@ -515,6 +521,65 @@ void SoftCheck()
       GlobalVariableSet(gvSoft, 0);
       CloseAll("soft stop: 1-minute close beyond the stop");
      }
+  }
+
+//---------------------------------------------------------------- limit entry, v1.25
+// TryEntry places the limit (stop/target already set from the signal-time trigger quote, as the backtest). LimitCheck,
+// every second: filled -> arm the soft stop; still pending after InpLimitSec -> delete it and send a market order,
+// stop/target re-measured from the quote at that moment; cancelled/rejected by the broker -> market at once.
+datetime SrvNow() { return FixedOffset() ? TimeCurrent() : TimeTradeServer(); }
+
+bool LimitPending() { return GlobalVariableCheck(gvLimT) && GlobalVariableGet(gvLimT) > 0; }
+
+bool SendMarket(int dir, double lots, double pDist, string why)
+  {
+   double price = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_ASK) : SymbolInfoDouble(_Symbol, SYMBOL_BID);
+   double anchor = InpAnchorTrigger ? (dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK)) : price;
+   double sl = NormalizeDouble(anchor - dir * pDist, _Digits);
+   double tp = NormalizeDouble(anchor + dir * InpK * pDist, _Digits);
+   double hard = InpSoftStopH > 0 ? NormalizeDouble(anchor - dir * InpSoftStopH * pDist, _Digits) : sl;
+   double sl0 = hard, tp0 = tp;
+   if(InpMinHoldSec > 0)
+     {
+      sl0 = InpCatStopMult > 0 ? NormalizeDouble(price - dir * InpCatStopMult * pDist, _Digits) : 0;
+      tp0 = 0;
+      GlobalVariableSet(gvHoldSl, sl); GlobalVariableSet(gvHoldTp, tp); GlobalVariableSet(gvHoldOn, 1);
+      GlobalVariableSet(gvHard, hard);
+     }
+   bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl0, tp0, why) : trade.Sell(lots, _Symbol, 0, sl0, tp0, why);
+   if(ok && InpSoftStopH > 0) GlobalVariableSet(gvSoft, sl);
+   if(!ok && InpMinHoldSec > 0) GlobalVariableSet(gvHoldOn, 0);
+   Journal("entry", ok ? "ok" : "FAILED", why, IntegerToString(trade.ResultRetcode()), DoubleToString(trade.ResultPrice(), _Digits),
+           DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), DoubleToString(lots, 2));
+   return ok;
+  }
+
+void LimitCheck()
+  {
+   if(!GlobalVariableCheck(gvLimT) || GlobalVariableGet(gvLimT) <= 0) return;
+   ulong tk = (ulong)GlobalVariableGet(gvLimT);
+   int dir = (int)GlobalVariableGet(gvLimDir);
+   double lots = GlobalVariableGet(gvLimLots), pDist = GlobalVariableGet(gvLimDist);
+   if(OrderSelect(tk))                                        // still pending
+     {
+      if((long)SrvNow() < (long)GlobalVariableGet(gvLimUntil)) return;
+      bool del = trade.OrderDelete(tk);
+      if(!del && OrderSelect(tk)) { Journal("limit", "delete FAILED", IntegerToString(trade.ResultRetcode())); return; }
+      GlobalVariableSet(gvLimT, 0);
+      if(HavePosition()) { Journal("limit", "filled while expiring"); if(InpSoftStopH > 0) GlobalVariableSet(gvSoft, GlobalVariableGet(gvLimSoft)); return; }
+      SendMarket(dir, lots, pDist, "limit unfilled after " + IntegerToString(InpLimitSec) + " s: market");
+      return;
+     }
+   GlobalVariableSet(gvLimT, 0);
+   if(HavePosition())
+     {
+      Journal("limit", "filled");
+      if(InpSoftStopH > 0) GlobalVariableSet(gvSoft, GlobalVariableGet(gvLimSoft));
+      return;
+     }
+   long state = HistoryOrderSelect(tk) ? HistoryOrderGetInteger(tk, ORDER_STATE) : -1;
+   if(state == ORDER_STATE_FILLED || state == ORDER_STATE_PARTIAL) { Journal("limit", "filled and already closed"); return; }
+   SendMarket(dir, lots, pDist, "limit gone (state " + IntegerToString((int)state) + "): market");
   }
 
 //---------------------------------------------------------------- the day's decision
@@ -595,12 +660,41 @@ void TryEntry(datetime nyNow)
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(50);
    double sl0 = hard, tp0 = tp;
+   double lim = 0;
+   if(InpLimitSec > 0)                                        // v1.25: limit at the signal-time quote
+     {
+      double a0 = SymbolInfoDouble(_Symbol, SYMBOL_ASK), b0 = SymbolInfoDouble(_Symbol, SYMBOL_BID);
+      lim = NormalizeDouble(InpLimitAtMid ? 0.5 * (a0 + b0) : (dir > 0 ? b0 : a0), _Digits);
+     }
    if(InpMinHoldSec > 0)                                      // hold: no target, at most the crash stop, until N s
      {
-      sl0 = InpCatStopMult > 0 ? NormalizeDouble(price - dir * InpCatStopMult * pDist, _Digits) : 0;
+      double ref = lim > 0 ? lim : price;
+      sl0 = InpCatStopMult > 0 ? NormalizeDouble(ref - dir * InpCatStopMult * pDist, _Digits) : 0;
       tp0 = 0;
       GlobalVariableSet(gvHoldSl, sl); GlobalVariableSet(gvHoldTp, tp); GlobalVariableSet(gvHoldOn, 1);
       GlobalVariableSet(gvHard, hard);
+     }
+   if(lim > 0)
+     {
+      string cm = (InpMode == 1 ? "ORB L " : "OD L ") + today;
+      bool lok = dir > 0 ? trade.BuyLimit(lots, lim, _Symbol, sl0, tp0, ORDER_TIME_GTC, 0, cm)
+                         : trade.SellLimit(lots, lim, _Symbol, sl0, tp0, ORDER_TIME_GTC, 0, cm);
+      ulong otk = trade.ResultOrder();
+      Journal("limit", lok ? "placed" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(lim, _Digits),
+              DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), DoubleToString(lots, 2));
+      if(lok && otk > 0)
+        {
+         GlobalVariableSet(gvLimT, (double)otk);
+         GlobalVariableSet(gvLimUntil, (double)((long)SrvNow() + InpLimitSec));
+         GlobalVariableSet(gvLimDir, dir); GlobalVariableSet(gvLimLots, lots); GlobalVariableSet(gvLimDist, pDist);
+         GlobalVariableSet(gvLimSoft, sl);
+         if(InpLinkOn) LinkPublish(dir, "open", (long)NowUtc());
+         return;
+        }
+      if(InpMinHoldSec > 0) GlobalVariableSet(gvHoldOn, 0);
+      bool mok = SendMarket(dir, lots, pDist, "limit refused: market");
+      if(InpLinkOn) LinkPublish(dir, mok ? "open" : "flat", (long)NowUtc());
+      return;
      }
    bool ok = dir > 0 ? trade.Buy(lots, _Symbol, 0, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today)
                   : trade.Sell(lots, _Symbol, 0, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today);
@@ -623,6 +717,8 @@ int OnInit()
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
    gvHoldOn = gvDay + "_HOLD_ON"; gvHoldSl = gvDay + "_HOLD_SL"; gvHoldTp = gvDay + "_HOLD_TP";
    gvSoft = gvDay + "_SOFT"; gvHard = gvDay + "_HARD";
+   gvLimT = gvDay + "_LIM_T"; gvLimUntil = gvDay + "_LIM_UNTIL"; gvLimDir = gvDay + "_LIM_DIR";
+   gvLimLots = gvDay + "_LIM_LOTS"; gvLimDist = gvDay + "_LIM_DIST"; gvLimSoft = gvDay + "_LIM_SOFT";
    LoadNews();
    LoadEarly();
    if(InpLinkOn)
@@ -634,7 +730,7 @@ int OnInit()
    Journal("start", _Symbol, "server offset " + IntegerToString(ServerOffsetNow() / 60) + " min",
            "entry " + IntegerToString(InpEntryHHMM), "K " + DoubleToString(InpK, 2), "F " + DoubleToString(InpF, 3),
            "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(RiskPctNow(), 2) + (InpIsFunded ? " funded" : " challenge") + " hold " + IntegerToString(InpMinHoldSec), "size " + DoubleToString(InpAccountSize, 0),
-           "mode " + (InpMode == 1 ? "ORB" : "OD") + (InpAnchorTrigger ? " anchor trigger" : " anchor fill") + (InpSoftStopH > 0 ? " soft H " + DoubleToString(InpSoftStopH, 2) : ""), InpLinkOn ? "link " + InpEngineId : "link off");
+           "mode " + (InpMode == 1 ? "ORB" : "OD") + (InpAnchorTrigger ? " anchor trigger" : " anchor fill") + (InpSoftStopH > 0 ? " soft H " + DoubleToString(InpSoftStopH, 2) : "") + (InpLimitSec > 0 ? " limit " + IntegerToString(InpLimitSec) + " s" + (InpLimitAtMid ? " mid" : "") : ""), InpLinkOn ? "link " + InpEngineId : "link off");
    return INIT_SUCCEEDED;
   }
 
@@ -646,9 +742,10 @@ void OnTimer()
    MqlDateTime t; TimeToStruct(ny, t);
    if(t.day_of_week == 0 || t.day_of_week == 6) return;
    int m = NyMinutes(ny);
+   LimitCheck();
    HoldCheck();
    SoftCheck();
-   if(InpLinkOn && linkState == "open" && !HavePosition()) LinkPublish(0, "flat", (long)NowUtc());
+   if(InpLinkOn && linkState == "open" && !HavePosition() && !LimitPending()) LinkPublish(0, "flat", (long)NowUtc());
    int flatAt = FlatAtMin(ny);
    if(HavePosition() && m >= flatAt) { CloseAll(flatAt <= HhmmToMin(InpFlatHHMM) ? "early-close flat" : "15:55 flat"); return; }
    if(m >= 570 && m < MathMin(HhmmToMin(InpFlatHHMM), flatAt)) TryEntry(ny);

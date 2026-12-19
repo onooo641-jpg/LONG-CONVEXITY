@@ -1,22 +1,54 @@
 CFDLEVER L4 limit-entry tick replay, Dukascopy US100, 2024-01-02 .. 2026-10-30, trades 2190, latency 1 s
 
-OD575 h2=0: n 730  (2024 n 5150)
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdlever_20261219.py", line 395, in <module>
-    summary(a[1], a[2:])
-    ~~~~~~~^^^^^^^^^^^^^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdlever_20261219.py", line 128, in summary
-    print(f"   {nm:10s} mean R all {np.nanmean(x):+.4f}  2024 {np.nanmean(x[y == '2024']):+.4f}"
-                                                                          ~^^^^^^^^^^^^^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/series.py", line 989, in __getitem__
-    return self._get_rows_with_mask(key)
-           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/series.py", line 1026, in _get_rows_with_mask
-    new_mgr = self._mgr.get_rows_with_mask(indexer)
-  File "/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/lib/python3.14/site-packages/pandas/core/internals/managers.py", line 2159, in get_rows_with_mask
-    array = blk.values[indexer]
-            ~~~~~~~~~~^^^^^^^^^
-IndexError: boolean index did not match indexed array along axis 0; size of axis is 730 but size of corresponding boolean axis is 289000
-run 50416843027, parts: part_0.csv part_1.csv part_10.csv part_11.csv part_12.csv part_13.csv part_14.csv part_15.csv part_16.csv part_17.csv part_18.csv part_19.csv part_2.csv part_3.csv part_4.csv part_5.csv part_6.csv part_7.csv part_8.csv part_9.csv 
+OD575 h2=0: n 730  (2024 n 259)
+   A1         mean R all +0.2058  2024 +0.4195  2025-26 +0.0883  limit filled 100%
+   LB30       mean R all +0.2077  2024 +0.4253  2025-26 +0.0880  limit filled 88%
+   LB60       mean R all +0.2272  2024 +0.4390  2025-26 +0.1107  limit filled 91%
+   LM30       mean R all +0.1972  2024 +0.4078  2025-26 +0.0814  limit filled 93%
+   LM60       mean R all +0.2110  2024 +0.4187  2025-26 +0.0969  limit filled 95%
+   A1_C1.25   mean R all +0.2049  2024 +0.3880  2025-26 +0.1042  limit filled 100%
+   LB30_C1.25 mean R all +0.2131  2024 +0.3868  2025-26 +0.1176  limit filled 88%
+   LB60_C1.25 mean R all +0.2088  2024 +0.3741  2025-26 +0.1179  limit filled 91%
+   LM30_C1.25 mean R all +0.2040  2024 +0.3664  2025-26 +0.1147  limit filled 93%
+   LM60_C1.25 mean R all +0.1949  2024 +0.3525  2025-26 +0.1082  limit filled 95%
+   A1_C1.5    mean R all +0.2133  2024 +0.4221  2025-26 +0.0984  limit filled 100%
+   LB30_C1.5  mean R all +0.2327  2024 +0.4579  2025-26 +0.1088  limit filled 88%
+   LB60_C1.5  mean R all +0.2255  2024 +0.4261  2025-26 +0.1151  limit filled 91%
+   LM30_C1.5  mean R all +0.2244  2024 +0.4377  2025-26 +0.1071  limit filled 93%
+   LM60_C1.5  mean R all +0.2111  2024 +0.4039  2025-26 +0.1052  limit filled 95%
+
+OD575 h2=1: n 730  (2024 n 259)
+   A1         mean R all +0.2062  2024 +0.4123  2025-26 +0.0929  limit filled 100%
+   LB30       mean R all +0.2080  2024 +0.4200  2025-26 +0.0914  limit filled 88%
+   LB60       mean R all +0.2273  2024 +0.4340  2025-26 +0.1136  limit filled 91%
+   LM30       mean R all +0.1974  2024 +0.4012  2025-26 +0.0854  limit filled 93%
+   LM60       mean R all +0.2109  2024 +0.4121  2025-26 +0.1002  limit filled 95%
+   A1_C1.25   mean R all +0.1997  2024 +0.3852  2025-26 +0.0977  limit filled 100%
+   LB30_C1.25 mean R all +0.2083  2024 +0.3873  2025-26 +0.1099  limit filled 88%
+   LB60_C1.25 mean R all +0.2037  2024 +0.3739  2025-26 +0.1101  limit filled 91%
+   LM30_C1.25 mean R all +0.1989  2024 +0.3650  2025-26 +0.1075  limit filled 93%
+   LM60_C1.25 mean R all +0.1897  2024 +0.3512  2025-26 +0.1009  limit filled 95%
+   A1_C1.5    mean R all +0.2133  2024 +0.4234  2025-26 +0.0978  limit filled 100%
+   LB30_C1.5  mean R all +0.2335  2024 +0.4637  2025-26 +0.1070  limit filled 88%
+   LB60_C1.5  mean R all +0.2258  2024 +0.4303  2025-26 +0.1133  limit filled 91%
+   LM30_C1.5  mean R all +0.2246  2024 +0.4407  2025-26 +0.1058  limit filled 93%
+   LM60_C1.5  mean R all +0.2113  2024 +0.4069  2025-26 +0.1038  limit filled 95%
+
+OD590 h2=1: n 730  (2024 n 259)
+   A1         mean R all +0.1011  2024 +0.2668  2025-26 +0.0104  limit filled 100%
+   LB30       mean R all +0.0836  2024 +0.1971  2025-26 +0.0214  limit filled 85%
+   LB60       mean R all +0.0608  2024 +0.1739  2025-26 -0.0012  limit filled 89%
+   LM30       mean R all +0.0919  2024 +0.2370  2025-26 +0.0124  limit filled 91%
+   LM60       mean R all +0.0780  2024 +0.2190  2025-26 +0.0007  limit filled 93%
+   A1_C1.25   mean R all +0.0811  2024 +0.1991  2025-26 +0.0165  limit filled 100%
+   LB30_C1.25 mean R all +0.0511  2024 +0.1251  2025-26 +0.0105  limit filled 85%
+   LB60_C1.25 mean R all +0.0662  2024 +0.1570  2025-26 +0.0164  limit filled 89%
+   LM30_C1.25 mean R all +0.0582  2024 +0.1642  2025-26 +0.0002  limit filled 91%
+   LM60_C1.25 mean R all +0.0736  2024 +0.1759  2025-26 +0.0175  limit filled 93%
+   A1_C1.5    mean R all +0.0894  2024 +0.2305  2025-26 +0.0120  limit filled 100%
+   LB30_C1.5  mean R all +0.0503  2024 +0.1559  2025-26 -0.0075  limit filled 85%
+   LB60_C1.5  mean R all +0.0839  2024 +0.2182  2025-26 +0.0103  limit filled 89%
+   LM30_C1.5  mean R all +0.0775  2024 +0.2270  2025-26 -0.0044  limit filled 91%
+   LM60_C1.5  mean R all +0.0920  2024 +0.2393  2025-26 +0.0114  limit filled 93%
+
+run 50416843027 (summary re-printed locally from data/public/cfdlever_us100.csv after an index fix)

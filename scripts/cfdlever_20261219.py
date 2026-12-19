@@ -114,8 +114,13 @@ def summary(out: str, parts: list[str]) -> None:
         cols[f"pts_L{k}"] = f"pts_{vname(v)}"
         cols[f"kind_L{k}"] = f"kind_{vname(v)}"
         cols[f"lim_L{k}"] = f"lim_{vname(v)}"
-    f = f[keep + list(cols)].rename(columns=cols)
+    f = f[keep + list(cols)].rename(columns=cols).reset_index(drop=True)
     f.to_csv(out, index=False)
+    stats(f)
+
+
+def stats(f: pd.DataFrame) -> None:
+    f = f.reset_index(drop=True)
     print(f"CFDLEVER L4 limit-entry tick replay, Dukascopy US100, {f.date.min()} .. {f.date.max()}, trades {len(f)}, latency 1 s\n")
     yr = f.date.str[:4]
     for (r, h), g in f.groupby(["rule", "h2"]):
@@ -385,6 +390,131 @@ def bars():
             print(o + "\n")
 
 
+# ------------------------------------------------------------------ L4 pricing (local)
+L4PICK = {}   # filled from the tick table by the pre-registered 2024 rule
+
+
+def l4_pick(f):
+    """Per (rule, h2) and stop type: entry with the highest 2024 mean R; kept only if its 2025-26 mean R beats A1's."""
+    f = f.reset_index(drop=True)
+    y = f.date.str[:4]
+    out = {}
+    for (r, h), g in f.groupby(["rule", "h2"]):
+        yy = y[g.index]
+        for H in STOPS:
+            names = [vname((e, H)) for e in ENTRIES]
+            m24 = {nm: np.nanmean((g[f"pts_{nm}"] / g.S)[yy == "2024"]) for nm in names}
+            m25 = {nm: np.nanmean((g[f"pts_{nm}"] / g.S)[yy >= "2025"]) for nm in names}
+            best = max(names, key=lambda nm: (round(m24[nm], 9), nm == names[0]))
+            ok = best != names[0] and m25[best] > m25[names[0]]
+            out[(r, int(h), H)] = (names[0], best if ok else names[0], m24[best], m25[best], m25[names[0]])
+    return out
+
+
+def l4_one(job):
+    n, base_v, cand_v = job
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdimprove_20261217 as CI
+    res = {}
+    for v in (base_v, cand_v):
+        _G["dr"] = {FINAL.get(n, "A1"): _G["dr4"][v]}
+        lever = _G["lever"].get(n, (None, None, "flat", "none"))
+        res[v] = evaluate(n, lever, 1.0, True)
+    b, c = res[base_v], res[cand_v]
+    ok = c[1]["24-26"] >= 1.05 * b[1]["24-26"]
+    return (f"  {n:52s} {base_v:>9s} {b[1]['24-26']:>8,.0f} (cash {b[2]:>6,.0f})  {cand_v:>10s} {c[1]['24-26']:>8,.0f}"
+            f" (cash {c[2]:>6,.0f})  {c[1]['24-26'] / b[1]['24-26']:.2f}x  16-20 {c[1]['16-20']:>7,.0f}  -> {'ADOPT' if ok else 'keep market'}")
+
+
+def l4():
+    import ast
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdimprove_20261217 as CI
+    import scripts.cfdtick2_20261218 as T2
+    BO.setup()
+    t = pd.read_csv(OUT_CSV)
+    picks = l4_pick(t)
+    t["T"] = t.rule.str[2:].astype(int)
+    _G["dr4"] = {vname(v): {(r.date, int(r.T), int(r.h2)): (int(r.d), float((getattr(r, f"pts_{vname(v).replace('.', '_')}") - r.m_pts) / r.S))
+                            for r in t.rename(columns=lambda c: c.replace(".", "_")).itertuples()} for v in VAR}
+    T2._G["H"] = None
+    CI.leg = lambda *a: T2._tick_on(T2.leg_cs, *a)
+    _G["best"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                  for ln in open("docs/jx_runs/cfdboost_20261218.txt") if ln.strip().startswith("BEST|")}
+    _G["lever"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                   for ln in open("docs/jx_runs/cfdlever_20261219.txt") if ln.strip().startswith("LEVER|")}
+    _G["sim"] = build_sim()
+    print("CFDLEVER L4 limit entry: pick per rule and stop type on 2024 ticks, kept only if 2025-26 mean R beats market (A1);")
+    print("account adopts it if real-fill 2024-26 $/yr >= 1.05x market entry at the adopted settings.\n")
+    for k, (a1, pick, m24, m25, m25a) in sorted(picks.items(), key=str):
+        print(f"  {k[0]} h2={k[1]} stop {'intrabar' if k[2] is None else 'C' + format(k[2], 'g'):8s}: pick {pick:11s}"
+              f" (2024 {m24:+.4f}; 2025-26 {m25:+.4f} vs market {m25a:+.4f})")
+    print()
+    jobs = []
+    for n in A.SET:
+        if n == BO.FSQ:
+            continue
+        fam, f, k = BO.choice(n)
+        H = float(FINAL[n][1:]) if n in FINAL else None
+        a1, pick, *_ = picks[(f"OD{fam[1]}", int(A.SET[n][0]), H)]
+        if pick != a1:
+            jobs.append((n, a1, pick))
+        else:
+            print(f"  {n:52s} market entry kept (no limit variant chosen for its rule)")
+    with mp.get_context("fork").Pool(max(len(jobs), 1)) as p:
+        for o in p.map(l4_one, jobs):
+            print(o)
+
+
+ENTRY = {"Finotive 1-Phase Pro 100K": "LB60", "FunderPro Classic 100K": "LB30_C1.5", "WSFunded Ultra 2-Phase 100K": "LB60"}
+
+
+def final_one(n):
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdimprove_20261217 as CI
+    ticks = n != BO.FSQ
+    v = ENTRY.get(n, FINAL.get(n, "A1").replace("C", "A1_C") if n in FINAL else "A1")
+    _G["dr"] = {FINAL.get(n, "A1"): _G["dr4"][v]}
+    lever = _G["lever"].get(n, (None, None, "flat", "none"))
+    er, payx, sizer, orb = lever
+    tf, te, rules = frames_lever(n, er, orb, 1.0 if ticks else 2.0, ticks)
+    R = rules_with(rules, payx, sizer, _G["best"].get(n, (.01,))[0], RF_CAP.get(n))
+    win = {w: CI.firm_sim2(tf, R, lo, hi, te=te)[0] for w, (lo, hi) in CI.WINS.items()}
+    dip = CI.firm_sim2(tf, R, "2021-01-01", CI.WINS["24-26"][1], te=te)[1]
+    fp = BO.first_pay(tf, te, R)
+    lab = n.replace(" 100K", "").replace(" (+EA add-on assumed 20%)", "") + f" [{v}{'' if er is None else f' ch{er:.1%}'}]"
+    return (f"  {lab:50s} {win['24-26']:>8,.0f} {win['16-20']:>8,.0f} {dip:>7,.0f} {win['24-26'] / dip:>6.1f}x"
+            f" {fp[0]:>5.0f} {fp[1]:>5.0f} {fp[2]:>7,.0f} {fp[3]:>7,.0f} {fp[4]:>6.0%}")
+
+
+def final():
+    import ast
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdimprove_20261217 as CI
+    import scripts.cfdtick2_20261218 as T2
+    BO.setup()
+    t = pd.read_csv(OUT_CSV)
+    t["T"] = t.rule.str[2:].astype(int)
+    _G["dr4"] = {vname(v): {(r.date, int(r.T), int(r.h2)): (int(r.d), float((getattr(r, f"pts_{vname(v).replace('.', '_')}") - r.m_pts) / r.S))
+                            for r in t.rename(columns=lambda c: c.replace(".", "_")).itertuples()} for v in VAR}
+    T2._G["H"] = None
+    CI.leg = lambda *a: T2._tick_on(T2.leg_cs, *a)
+    _G["best"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                  for ln in open("docs/jx_runs/cfdboost_20261218.txt") if ln.strip().startswith("BEST|")}
+    _G["lever"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                   for ln in open("docs/jx_runs/cfdlever_20261219.txt") if ln.strip().startswith("LEVER|")}
+    print("CFDFINAL2: every CFD account at its adopted settings after CFDLEVER, real fills (Funded Squad: cost x2, no ticks).")
+    print("First payout: starts every 2nd trading day 2024-01..2026-04 (as CFDREAL).\n")
+    print(f"  {'account [entry/stop]':50s} {'24-26':>8s} {'16-20':>8s} {'cash':>7s} {'ratio':>7s} {'d50':>5s} {'d90':>5s}"
+          f" {'fees':>7s} {'1stpay':>7s} {'unpaid':>6s}")
+    with mp.get_context("fork").Pool(len(A.SET)) as p:
+        for o in p.map(final_one, list(A.SET)):
+            print(o)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--ticks":
@@ -393,5 +523,11 @@ if __name__ == "__main__":
         C.ticks_slice(a[1], int(a[2]), int(a[3]), a[4])
     elif a[0] == "--summary":
         summary(a[1], a[2:])
+    elif a[0] == "--final":
+        final()
+    elif a[0] == "--l4":
+        l4()
+    elif a[0] == "--stats":
+        stats(pd.read_csv(OUT_CSV))
     elif a[0] == "--bars":
         bars()
