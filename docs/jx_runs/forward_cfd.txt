@@ -16,3 +16,6 @@ forward_cfd 2026-12-14 OD590 H2    buy  entry 26695.5 stop 66.97 pts -> stop 09:
 forward_cfd 2026-12-15 OD590 H2    sell entry 26402.25 stop 63.08 pts -> close 15:55 +4.92R
 forward_cfd 2026-12-16 OD590 H2    sell entry 26232.5 stop 63.08 pts -> stop 10:05 -1.00R
 forward_cfd 2026-12-17 OD590 H2    buy  entry 27263.0 stop 63.08 pts -> close 15:55 +6.28R
+forward_cfd 2026-12-18 OD575 plain buy  entry 27590.0 stop 66.97 pts -> target 15:55 +8.00R
+forward_cfd 2026-12-18 OD575 H2    buy  entry 27590.0 stop 66.97 pts -> target 15:55 +8.00R
+forward_cfd 2026-12-18 OD590 H2    buy  entry 27742.5 stop 66.97 pts -> stop 09:55 -1.00R
