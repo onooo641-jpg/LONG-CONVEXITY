@@ -1,0 +1,180 @@
+CFDLEVER bar levers: L3 challenge risk -> L2 payout threshold -> L1 funded sizing -> L5 ORB second trade,
+each chosen on NQ bars 2016-23 at cost x2 (worst-3 years); bundle judged on real fills 2024-26 vs CFDFINAL.
+
+== Finotive 1-Phase Pro 100K
+    L3 challenge risk    None       worst3 16-23   13,088  16-20   19,803  24-26   37,593  cash  12,796
+    L3 challenge risk    0.025      worst3 16-23   12,188  16-20   19,531  24-26   37,911  cash  12,796
+    L3 challenge risk    0.03       worst3 16-23   13,144  16-20   19,807  24-26   37,638  cash  12,796  <chosen
+    L2 payout threshold  None       worst3 16-23   13,144  16-20   19,807  24-26   37,638  cash  12,796  <chosen
+    L2 payout threshold  0.01       worst3 16-23   13,081  16-20   19,726  24-26   37,472  cash  12,796
+    L2 payout threshold  0.02       worst3 16-23   12,600  16-20   18,510  24-26   37,397  cash  12,796
+    L2 payout threshold  0.04       worst3 16-23   11,326  16-20   20,103  24-26   37,397  cash  12,796
+    L1 funded sizing     flat       worst3 16-23   13,144  16-20   19,807  24-26   37,638  cash  12,796
+    L1 funded sizing     press      worst3 16-23   11,083  16-20   19,051  24-26   38,011  cash  12,796
+    L1 funded sizing     protect    worst3 16-23    7,863  16-20   12,465  24-26   25,015  cash   6,398
+    L1 funded sizing     recover    worst3 16-23   13,855  16-20   21,010  24-26   41,175  cash  10,968  <chosen
+    L1 funded sizing     cushion6   worst3 16-23    4,316  16-20   11,638  24-26   24,258  cash   6,398
+    L1 funded sizing     cushion8   worst3 16-23    5,793  16-20   12,503  24-26   23,305  cash   4,716
+    L5 ORB second trade  none       worst3 16-23   13,855  16-20   21,010  24-26   41,175  cash  10,968  <chosen
+    L5 ORB second trade  600 full   worst3 16-23    2,044  16-20   12,039  24-26   18,985  cash  46,902
+    L5 ORB second trade  600 split  worst3 16-23    3,782  16-20    9,500  24-26   23,458  cash   8,226
+    L5 ORB second trade  615 full   worst3 16-23   -4,716  16-20    8,676  24-26   30,559  cash  25,873
+    L5 ORB second trade  615 split  worst3 16-23   11,402  16-20   15,576  24-26   35,631  cash   8,226
+    baseline (CFDFINAL settings) real fills 24-26 34,321  cash 13,710
+    bundle (0.03, None, 'recover', 'none'): real fills 24-26 35,477 (1.03x)  cash 12,796  16-20 x2 21,010  -> fail
+    single (0.03, None, 'flat', 'none'): real fills 24-26 33,684 (0.98x)  cash 13,710  16-20 x2 19,807  -> fail
+    single (None, None, 'recover', 'none'): real fills 24-26 38,164 (1.11x)  cash 12,796  16-20 x2 23,784  -> pass
+    ADOPTED (None, None, 'recover', 'none'): real fills 24-26 38,164  16-20 31,526  cash 12,796
+    LEVER|Finotive 1-Phase Pro 100K|(None, None, 'recover', 'none')
+
+== Finotive 1-Phase 100K
+    L3 challenge risk    None       worst3 16-23    9,113  16-20   14,085  24-26   31,274  cash   8,450
+    L3 challenge risk    0.025      worst3 16-23   16,456  16-20   21,614  24-26   38,050  cash   7,255  <chosen
+    L3 challenge risk    0.03       worst3 16-23   16,456  16-20   23,179  24-26   39,014  cash   6,605
+    L2 payout threshold  None       worst3 16-23   16,456  16-20   21,614  24-26   38,050  cash   7,255  <chosen
+    L2 payout threshold  0.01       worst3 16-23   16,456  16-20   22,076  24-26   37,776  cash   7,255
+    L2 payout threshold  0.02       worst3 16-23   16,456  16-20   21,685  24-26   37,776  cash   7,255
+    L2 payout threshold  0.04       worst3 16-23   12,994  16-20   20,349  24-26   35,733  cash  10,400
+    L1 funded sizing     flat       worst3 16-23   16,456  16-20   21,614  24-26   38,050  cash   7,255
+    L1 funded sizing     press      worst3 16-23   14,344  16-20   23,201  24-26   40,733  cash  10,353
+    L1 funded sizing     protect    worst3 16-23    6,884  16-20   12,718  24-26   24,937  cash   4,369
+    L1 funded sizing     recover    worst3 16-23   19,691  16-20   27,958  24-26   42,734  cash   8,450  <chosen
+    L1 funded sizing     cushion6   worst3 16-23    4,180  16-20   18,654  24-26   36,201  cash   7,800
+    L1 funded sizing     cushion8   worst3 16-23    5,413  16-20   11,605  24-26   30,187  cash   4,348
+    L5 ORB second trade  none       worst3 16-23   19,691  16-20   27,958  24-26   42,734  cash   8,450  <chosen
+    L5 ORB second trade  600 full   worst3 16-23    1,953  16-20   17,921  24-26   48,123  cash  38,120
+    L5 ORB second trade  600 split  worst3 16-23    7,920  16-20   15,159  24-26   32,855  cash   5,378
+    L5 ORB second trade  615 full   worst3 16-23   11,540  16-20   16,067  24-26   39,076  cash  24,700
+    L5 ORB second trade  615 split  worst3 16-23   10,659  16-20   16,428  24-26   29,992  cash   7,150
+    baseline (CFDFINAL settings) real fills 24-26 36,040  cash 5,903
+    bundle (0.025, None, 'recover', 'none'): real fills 24-26 41,835 (1.16x)  cash 9,100  16-20 x2 27,958  -> fail
+    single (0.025, None, 'flat', 'none'): real fills 24-26 38,835 (1.08x)  cash 6,500  16-20 x2 21,614  -> fail
+    single (None, None, 'recover', 'none'): real fills 24-26 42,582 (1.18x)  cash 6,500  16-20 x2 17,103  -> pass
+    ADOPTED (None, None, 'recover', 'none'): real fills 24-26 42,582  16-20 18,383  cash 6,500
+    LEVER|Finotive 1-Phase 100K|(None, None, 'recover', 'none')
+
+== Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)
+    L3 challenge risk    None       worst3 16-23      857  16-20    6,171  24-26   30,819  cash  13,499  <chosen
+    L3 challenge risk    0.025      worst3 16-23   -1,702  16-20    3,792  24-26   33,688  cash  11,970
+    L3 challenge risk    0.03       worst3 16-23  -14,234  16-20   -8,145  24-26   16,814  cash  33,907
+    L2 payout threshold  None       worst3 16-23      857  16-20    6,171  24-26   30,819  cash  13,499
+    L2 payout threshold  0.01       worst3 16-23    1,182  16-20    6,171  24-26   30,619  cash  13,499  <chosen
+    L2 payout threshold  0.02       worst3 16-23      787  16-20    5,938  24-26   29,440  cash  14,364
+    L2 payout threshold  0.04       worst3 16-23     -831  16-20    4,976  24-26   28,713  cash  14,364
+    L1 funded sizing     flat       worst3 16-23    1,182  16-20    6,171  24-26   30,619  cash  13,499
+    L1 funded sizing     press      worst3 16-23    1,182  16-20    6,171  24-26   30,613  cash  13,499
+    L1 funded sizing     protect    worst3 16-23   -4,266  16-20      399  24-26   21,228  cash  11,491
+    L1 funded sizing     recover    worst3 16-23    5,447  16-20   11,426  24-26   26,147  cash  12,633  <chosen
+    L1 funded sizing     cushion6   worst3 16-23   -6,945  16-20   -2,345  24-26   18,490  cash   7,661
+    L1 funded sizing     cushion8   worst3 16-23   -8,524  16-20   -3,617  24-26   12,549  cash   7,353
+    L5 ORB second trade  none       worst3 16-23    5,447  16-20   11,426  24-26   26,147  cash  12,633  <chosen
+    L5 ORB second trade  600 full   worst3 16-23  -33,959  16-20  -26,853  24-26  -29,840  cash 174,941
+    L5 ORB second trade  600 split  worst3 16-23  -12,156  16-20   -4,786  24-26   12,614  cash   6,817
+    L5 ORB second trade  615 full   worst3 16-23  -32,967  16-20  -27,622  24-26  -14,331  cash 112,047
+    L5 ORB second trade  615 split  worst3 16-23   -8,206  16-20   -5,130  24-26   11,315  cash   8,618
+    baseline (CFDFINAL settings) real fills 24-26 30,996  cash 14,569
+    bundle (None, 0.01, 'recover', 'none'): real fills 24-26 26,151 (0.84x)  cash 14,843  16-20 x2 11,426  -> fail
+    single (None, 0.01, 'flat', 'none'): real fills 24-26 30,810 (0.99x)  cash 14,569  16-20 x2 6,171  -> fail
+    single (None, None, 'recover', 'none'): real fills 24-26 26,338 (0.85x)  cash 14,843  16-20 x2 11,426  -> fail
+    LEVER|Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)|(None, None, 'flat', 'none')
+
+== FundingPips 1-Step Flex 100K
+    L3 challenge risk    None       worst3 16-23   10,727  16-20   15,005  24-26   26,660  cash   2,664
+    L3 challenge risk    0.025      worst3 16-23   10,932  16-20   17,713  24-26   29,938  cash   3,381  <chosen
+    L3 challenge risk    0.03       worst3 16-23    5,448  16-20   10,412  24-26   29,009  cash  10,656
+    L2 payout threshold  None       worst3 16-23   10,932  16-20   17,713  24-26   29,938  cash   3,381  <chosen
+    L2 payout threshold  0.01       worst3 16-23   10,704  16-20   17,598  24-26   29,938  cash   3,381
+    L2 payout threshold  0.02       worst3 16-23   10,268  16-20   17,598  24-26   27,099  cash   4,662
+    L2 payout threshold  0.04       worst3 16-23    7,485  16-20   17,353  24-26   27,099  cash   4,662
+    L1 funded sizing     flat       worst3 16-23   10,932  16-20   17,713  24-26   29,938  cash   3,381
+    L1 funded sizing     press      worst3 16-23   10,876  16-20   17,719  24-26   29,938  cash   4,662
+    L1 funded sizing     protect    worst3 16-23    3,860  16-20   10,351  24-26   13,080  cash   1,998
+    L1 funded sizing     recover    worst3 16-23   11,089  16-20   19,145  24-26   32,029  cash   3,188  <chosen
+    L1 funded sizing     cushion6   worst3 16-23    4,097  16-20   13,187  24-26   22,128  cash   3,330
+    L1 funded sizing     cushion8   worst3 16-23    3,866  16-20   10,106  24-26   18,858  cash   2,573
+    L5 ORB second trade  none       worst3 16-23   11,089  16-20   19,145  24-26   32,029  cash   3,188  <chosen
+    L5 ORB second trade  600 full   worst3 16-23    2,783  16-20   10,831  24-26   17,724  cash  26,617
+    L5 ORB second trade  600 split  worst3 16-23   11,013  16-20   16,818  24-26   22,132  cash   1,998
+    L5 ORB second trade  615 full   worst3 16-23    5,276  16-20   10,510  24-26   34,140  cash  13,491
+    L5 ORB second trade  615 split  worst3 16-23    6,461  16-20   15,506  24-26   32,022  cash   1,998
+    baseline (CFDFINAL settings) real fills 24-26 26,104  cash 2,664
+    bundle (0.025, None, 'recover', 'none'): real fills 24-26 30,403 (1.16x)  cash 3,330  16-20 x2 19,145  -> ADOPT
+    ADOPTED (0.025, None, 'recover', 'none'): real fills 24-26 30,403  16-20 21,974  cash 3,330
+    LEVER|FundingPips 1-Step Flex 100K|(0.025, None, 'recover', 'none')
+
+== FunderPro Classic 100K
+    L3 challenge risk    None       worst3 16-23    4,412  16-20   11,722  24-26   28,694  cash   7,741
+    L3 challenge risk    0.025      worst3 16-23    9,904  16-20   15,195  24-26   30,165  cash   6,468  <chosen
+    L3 challenge risk    0.03       worst3 16-23    8,598  16-20   13,954  24-26   29,789  cash   6,468
+    L2 payout threshold  None       worst3 16-23    9,904  16-20   15,195  24-26   30,165  cash   6,468  <chosen
+    L2 payout threshold  0.01       worst3 16-23    9,904  16-20   15,195  24-26   30,165  cash   6,468
+    L2 payout threshold  0.02       worst3 16-23    8,904  16-20   16,248  24-26   29,313  cash   6,468
+    L2 payout threshold  0.04       worst3 16-23    7,298  16-20   14,778  24-26   29,313  cash   6,468
+    L1 funded sizing     flat       worst3 16-23    9,904  16-20   15,195  24-26   30,165  cash   6,468
+    L1 funded sizing     press      worst3 16-23    9,894  16-20   15,184  24-26   30,230  cash   6,468
+    L1 funded sizing     protect    worst3 16-23    8,761  16-20   12,476  24-26   25,602  cash   5,390
+    L1 funded sizing     recover    worst3 16-23   11,859  16-20   21,009  24-26   34,476  cash   7,007  <chosen
+    L1 funded sizing     cushion6   worst3 16-23    6,109  16-20   12,578  24-26   34,521  cash   8,801
+    L1 funded sizing     cushion8   worst3 16-23    6,784  16-20   12,529  24-26   26,948  cash   5,390
+    L5 ORB second trade  none       worst3 16-23   11,859  16-20   21,009  24-26   34,476  cash   7,007  <chosen
+    L5 ORB second trade  600 full   worst3 16-23   -5,620  16-20   11,212  24-26   23,784  cash  46,913
+    L5 ORB second trade  600 split  worst3 16-23    5,888  16-20   14,162  24-26   25,432  cash   7,007
+    L5 ORB second trade  615 full   worst3 16-23   -2,592  16-20    4,492  24-26   34,866  cash  15,092
+    L5 ORB second trade  615 split  worst3 16-23    9,814  16-20   14,725  24-26   26,383  cash   5,390
+    baseline (CFDFINAL settings) real fills 24-26 31,282  cash 6,468
+    bundle (0.025, None, 'recover', 'none'): real fills 24-26 40,318 (1.29x)  cash 9,163  16-20 x2 21,009  -> ADOPT
+    ADOPTED (0.025, None, 'recover', 'none'): real fills 24-26 40,318  16-20 17,425  cash 9,163
+    LEVER|FunderPro Classic 100K|(0.025, None, 'recover', 'none')
+
+== WSFunded Ultra 2-Phase 100K
+    L3 challenge risk    None       worst3 16-23    5,987  16-20   10,993  24-26   39,510  cash   8,464
+    L3 challenge risk    0.025      worst3 16-23    7,024  16-20   13,786  24-26   38,050  cash   9,522  <chosen
+    L3 challenge risk    0.03       worst3 16-23    3,347  16-20   10,195  24-26   33,692  cash  16,928
+    L2 payout threshold  None       worst3 16-23    7,024  16-20   13,786  24-26   38,050  cash   9,522
+    L2 payout threshold  0.01       worst3 16-23    8,402  16-20   13,668  24-26   37,731  cash   9,522
+    L2 payout threshold  0.02       worst3 16-23    9,151  16-20   16,394  24-26   37,731  cash   9,522  <chosen
+    L2 payout threshold  0.04       worst3 16-23    3,919  16-20   10,575  24-26   37,731  cash   9,522
+    L1 funded sizing     flat       worst3 16-23    9,151  16-20   16,394  24-26   37,731  cash   9,522  <chosen
+    L1 funded sizing     press      worst3 16-23    1,548  16-20   15,664  24-26   33,196  cash  13,754
+    L1 funded sizing     protect    worst3 16-23    2,396  16-20   10,303  24-26   21,687  cash  11,638
+    L1 funded sizing     recover    worst3 16-23    5,911  16-20   14,757  24-26   44,434  cash  15,341
+    L1 funded sizing     cushion6   worst3 16-23   -1,652  16-20   12,253  24-26   26,014  cash  14,071
+    L1 funded sizing     cushion8   worst3 16-23     -384  16-20   12,705  24-26   30,609  cash   8,993
+    L5 ORB second trade  none       worst3 16-23    9,151  16-20   16,394  24-26   37,731  cash   9,522  <chosen
+    L5 ORB second trade  600 full   worst3 16-23  -10,802  16-20    3,721  24-26    3,168  cash  55,737
+    L5 ORB second trade  600 split  worst3 16-23     -481  16-20    7,165  24-26   13,633  cash   9,360
+    L5 ORB second trade  615 full   worst3 16-23  -10,398  16-20    7,835  24-26   22,322  cash  35,565
+    L5 ORB second trade  615 split  worst3 16-23    4,407  16-20    7,152  24-26   24,006  cash   5,290
+    baseline (CFDFINAL settings) real fills 24-26 39,735  cash 8,464
+    bundle (0.025, 0.02, 'flat', 'none'): real fills 24-26 37,793 (0.95x)  cash 11,109  16-20 x2 16,394  -> fail
+    single (0.025, None, 'flat', 'none'): real fills 24-26 32,212 (0.81x)  cash 10,619  16-20 x2 13,786  -> fail
+    single (None, 0.02, 'flat', 'none'): real fills 24-26 35,965 (0.91x)  cash 6,877  16-20 x2 15,793  -> fail
+    LEVER|WSFunded Ultra 2-Phase 100K|(None, None, 'flat', 'none')
+
+== Funded Squad 1-Step Lite 100K
+    L3 challenge risk    None       worst3 16-23    6,514  16-20   20,567  24-26   21,829  cash   7,290
+    L3 challenge risk    0.025      worst3 16-23    8,757  16-20   26,251  24-26   24,533  cash   9,541  <chosen
+    L3 challenge risk    0.03       worst3 16-23    6,971  16-20   24,385  24-26   24,299  cash   9,541
+    L2 payout threshold  None       worst3 16-23    8,757  16-20   26,251  24-26   24,533  cash   9,541  <chosen
+    L2 payout threshold  0.01       worst3 16-23    8,757  16-20   26,251  24-26   24,360  cash   9,541
+    L2 payout threshold  0.02       worst3 16-23    8,757  16-20   25,890  24-26   24,360  cash   9,541
+    L2 payout threshold  0.04       worst3 16-23    8,515  16-20   29,021  24-26   22,778  cash  10,935
+    L1 funded sizing     flat       worst3 16-23    8,757  16-20   26,251  24-26   24,533  cash   9,541  <chosen
+    L1 funded sizing     press      worst3 16-23    5,360  16-20   26,796  24-26   17,296  cash   9,399
+    L1 funded sizing     protect    worst3 16-23    4,593  16-20   18,810  24-26   18,587  cash  10,206
+    L1 funded sizing     recover    worst3 16-23    4,560  16-20   25,473  24-26   27,817  cash  12,393
+    L1 funded sizing     cushion6   worst3 16-23    1,038  16-20   18,539  24-26   10,981  cash  11,640
+    L1 funded sizing     cushion8   worst3 16-23    4,277  16-20   17,576  24-26    9,936  cash  11,237
+    L5 ORB second trade  none       worst3 16-23    8,757  16-20   26,251  24-26   24,533  cash   9,541
+    L5 ORB second trade  600 full   worst3 16-23  -88,922  16-20  -52,123  24-26  -65,793  cash 427,194
+    L5 ORB second trade  600 split  worst3 16-23    5,415  16-20   15,821  24-26   13,853  cash   8,748
+    L5 ORB second trade  615 full   worst3 16-23  -73,321  16-20  -48,240  24-26  -58,310  cash 365,785
+    L5 ORB second trade  615 split  worst3 16-23   11,215  16-20   19,003  24-26   15,341  cash   7,290  <chosen
+    baseline (CFDFINAL settings) real fills 24-26 21,829  cash 7,290
+    bundle (0.025, None, 'flat', '615 split'): real fills 24-26 15,341 (0.70x)  cash 7,290  16-20 x2 19,003  -> fail
+    single (0.025, None, 'flat', 'none'): real fills 24-26 24,533 (1.12x)  cash 9,541  16-20 x2 26,251  -> pass
+    single (None, None, 'flat', '615 split'): real fills 24-26 5,385 (0.25x)  cash 2,916  16-20 x2 8,211  -> fail
+    ADOPTED (0.025, None, 'flat', 'none'): real fills 24-26 24,533  16-20 26,251  cash 9,541
+    LEVER|Funded Squad 1-Step Lite 100K|(0.025, None, 'flat', 'none')
+
+done

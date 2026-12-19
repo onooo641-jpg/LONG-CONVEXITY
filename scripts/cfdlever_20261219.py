@@ -136,7 +136,7 @@ RF_CAP = {"Finotive 1-Phase Pro 100K": .016, "Finotive 1-Phase 100K": .016, "Fun
 FINAL = {"Finotive 1-Phase 100K": "C1.25", "FunderPro Classic 100K": "C1.5"}
 ER3 = (None, .025, .03)
 PAYX = (None, .01, .02, .04)
-SIZER = ("flat", "press", "protect", "recover", "cushion6", "cushion8")
+SIZER = ("flat", "press", "protect", "cushion6", "cushion8")   # "recover" removed: Addendum A (compliance)
 ORB = ("none", "600 full", "600 split", "615 full", "615 split")
 
 

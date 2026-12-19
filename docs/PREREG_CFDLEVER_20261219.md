@@ -94,3 +94,20 @@ quote, then send a market order if it is unfilled after W seconds.
 - `docs/jx_runs/cfdlever_ticks_20261219.txt`
 - `data/public/cfdlever_us100.csv`
 - Re-run of any adopted result; identical output required.
+
+## Addendum A (2026-12-19, compliance; added after the first bar run, before any adoption)
+The first run chose "recover" (more size after losses) at 5 accounts. Before adopting it I read the firms' own rules.
+- **Finotive** Terms §7.26, "Gambling Behaviour" (official, render cfd49/50): the listed indicators include "increasing
+  volume after a loss". This can lead to payout rejection and account closure.
+- **FunderPro** (official support article 378021): martingale and grid are banned.
+- **WSFunded** (third-party listing of its T&C): martingale is banned.
+- **FundingPips** Responsible Trading Policy (official, render cfd59): "as a guideline, keep the risk on each trade idea
+  within 1%". It does not close the account, but the team may reduce leverage or impose trade limits.
+
+"recover" is therefore **removed at every account**. This only narrows the options; no other rule changes. The bar run is
+repeated without it; the first run stays on file as `docs/jx_runs/cfdlever_20261219_with_recover.txt`.
+
+The other L1 variants are allowed: they lower size after losses ("protect", "cushion") or raise it only after gains
+("press").
+
+FundingPips risk above 1% (current challenge 1.5%, candidate 2.5%) stays a flagged risk under its guideline, not a ban.
