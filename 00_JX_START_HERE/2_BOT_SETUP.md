@@ -1,25 +1,29 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
 ## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
 Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from
-`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except Finotive 1-Phase 1.25 and FunderPro 1.5 (CFDTICK2, 18 Dec).
+`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except Finotive 1-Phase 1.25 and FunderPro 1.5 (CFDTICK2, 18 Dec). `InpLimitSec` 0 (market entry) except WSFunded 60, Finotive Pro 60, FunderPro 30; `InpLimitAtMid` false (CFDLEVER, 19 Dec).
 Set `InpIsFunded` = false on the challenge, true once funded. `InpMinHoldSec` = 60 only where the firm bans trades closed
 inside 60 s; then the bot places no stop/target for 60 s (a broker stop at 5 x the stop distance stays on as a crash
 guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or target, else places them.
 
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
-| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST) | 935 | **2.0** | 0 | 34,321 (real fills) | 13,710 |
-| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST) | 935 | **2.0** | 60 | 39,735 (real fills) | 8,464 |
+| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 0 | 39,424 (real fills) | 13,710 |
+| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 60 | 42,050 (real fills) | 7,935 |
 | Finotive 1-Phase (**`InpSoftStopH` 1.25**, CFDTICK2) | 935 | 0 (= 1.0) | 0 | 36,040 (real fills) | 5,903 |
-| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2) | 935 | 1.5 | 0 | 31,282 (real fills) | 6,468 |
+| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; **`InpLimitSec` 30**, CFDLEVER) | 935 | 1.5 | 0 | 32,950 (real fills) | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 30,996 (real fills) | 14,569 |
-| FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 31,583 | 1,998 |
-| Funded Squad 1-Step Lite (**`InpF` 0.15 since CFDCOST2, 18 Dec**) | 950 | 0 (= 1.0) | 60 | 21,829 (real cost x2) | 7,290 |
+| FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,104 (real fills) | 2,664 |
+| Funded Squad 1-Step Lite (**`InpF` 0.15 since CFDCOST2, 18 Dec**) | 950 | **2.5** (CFDLEVER) | 60 | 24,533 (real cost x2) | 9,541 |
+
+Never add size after losses: Finotive (§7.26), FunderPro and WSFunded treat it as gambling/martingale (CFDLEVER
+Addendum A). With `InpLimitSec` on, the journal shows "limit placed", then "limit filled" or "limit unfilled after N s:
+market".
 
 Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With the hold on, the journal shows a
 "hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.

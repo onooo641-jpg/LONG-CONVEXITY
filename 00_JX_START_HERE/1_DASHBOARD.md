@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 2026-12-18)
+# DASHBOARD: start here (updated 2026-12-19)
 
 This is the one page to open first. It shows what works, the numbers, what still has to be checked before real money,
 and what is waiting on Jx. Everything else in the repo is supporting detail or history.
@@ -13,39 +13,68 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ## 1. What works: one account at each firm that passes
 
-**All CFD figures are on real fills** (updated 18 Dec):
+**All CFD figures are on real fills** (updated 19 Dec):
 - real US100 tick prices, spread and stop slippage;
 - the model's cost on top;
 - Hola's $8/lot commission;
 - FundingPips' official leverage;
 - today's improved risk settings;
-- the bot's new stop handling (v1.24, see below).
+- the bot's stop handling (v1.24) and limit-order entry (v1.25), see below.
 
 Futures figures already use the worse of on-time and 1-minute-late fills.
 
 | Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| **WSFunded Ultra** (1 account max) ⬆ | CFD | **39,735** | 24,248 | 8,464 | 4.7x | 54 / 141 | 1,587 | 2,466 | 10% |
-| **Finotive 1-Phase** ⬆ | CFD | **36,040** | 18,917 | 5,903 | 6.1x | 63 / 179 | 1,300 | 2,285 | 0% |
-| **Finotive 1-Phase Pro** ⬆ | CFD | **34,321** | 25,211 | 13,710 | 2.5x | 55 / 168 | 1,828 | 3,936 | 0% |
-| FunderPro Classic ⬆ | CFD | 31,282 | 16,038 | 6,468 | 4.8x | 72 / 184 | 1,617 | 3,085 | 4% |
-| Hola Prime 1-Step Fly ⬆ ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 36 / 125 | 2,394 | 6,611 | 0% |
-| **FundingPips 1-Step Flex** ⬆ | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 65 / 212 | 1,332 | 3,066 | 0% |
-| Funded Squad 1-Step Lite ⬆ | CFD | 21,829 | 20,567 | 7,290 | 3.0x | 88 / 200 | 2,187 | 6,596 | 6% |
+| **WSFunded Ultra** (1 account max) ⬆ | CFD | **42,050** | 24,248 | 7,935 | 5.3x | 60 / 182 | 1,587 | 2,529 | 0% |
+| **Finotive 1-Phase Pro** ⬆ | CFD | **39,424** | 25,211 | 13,710 | 2.9x | 55 / 167 | 1,828 | 4,541 | 0% |
+| **Finotive 1-Phase** | CFD | **36,040** | 18,917 | 5,903 | 6.1x | 63 / 179 | 1,300 | 2,285 | 0% |
+| FunderPro Classic ⬆ | CFD | 32,950 | 16,038 | 6,468 | 5.1x | 72 / 181 | 1,617 | 4,185 | 0% |
+| Hola Prime 1-Step Fly ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 36 / 125 | 2,394 | 6,611 | 0% |
+| **FundingPips 1-Step Flex** | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 65 / 212 | 1,332 | 3,066 | 0% |
+| Funded Squad 1-Step Lite ⬆ | CFD | 24,533 | 26,251 | 9,541 | 2.6x | 61 / 157 | 2,552 | 6,302 | 0% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
 | Topstep 50K (baseline) | Futures | 2,197 | | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
 
-⬆ = settings improved today. CFD rows are sorted by $/yr and are all at the bot v1.24 settings (every column
-re-run 18 Dec, re-run identical). Best for least cash: FundingPips. Most profit: WSFunded (one account only), then Finotive 1-Phase.
+⬆ = settings improved 19 Dec. CFD rows are sorted by $/yr and are all at the bot v1.25 settings (every column
+re-run 19 Dec, re-run identical). Best for least cash: FundingPips. Most profit: WSFunded (one account only), then
+Finotive Pro; Finotive 1-Phase is the best profit for its cash.
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
 - **Typical / unlucky:** the median start and the 90th-percentile start.
 - **Never paid:** the share of starts still unpaid by October 2026.
 
-**What changed today**
+**What changed on 19 Dec (CFDLEVER: every lever left that does not change the signal)**
+- **Limit-order entry (bot v1.25), adopted at WSFunded, Finotive Pro and FunderPro.** Instead of buying at the ask, the
+  bot places a limit at the bid (sell: at the ask) for 60 s (FunderPro 30 s), then buys at market if unfilled. About 9 in
+  10 fill, saving the spread.
+  - Picked on 2024 ticks; it also beat market entry on 2025-26 ticks, which it never saw: +0.02R per trade, about +20%
+    of the edge in 2025-26. This is a sturdier gain than the stop fix of 18 Dec, because it shows up per trade in both
+    periods, not just in a few trades.
+  - $/yr: WSFunded $39.7K → $42.1K (and its "never paid" drops from 10% to 0%), Finotive Pro $34.3K → $39.4K,
+    FunderPro $31.3K → $33.0K.
+  - Not adopted at Hola (0.82x at firm level, although per trade it is better) or FundingPips (1.01x). Finotive
+    1-Phase's rule picked market entry.
+- **Funded Squad: challenge risk 2.5% (was 1%).** $21.8K → $24.5K. It passes sooner, and a failed challenge only costs
+  the fee. Most cash needed rises from $7.3K to $9.5K.
+- **Tested and rejected:**
+  - asking for payouts only above 1/2/4% profit;
+  - risk that scales with the account's cushion, or "press" after wins;
+  - a second, ORB trade at 10:00/10:15 on the same account (much worse: Funded Squad drops to 0.25x);
+  - higher challenge risk elsewhere.
+- **Found but not allowed: bigger size after losses ("recover").** It would have added 11-29% at 5 firms, but it breaks
+  the rules:
+  - Finotive's terms (§7.26) list "increasing volume after a loss" as gambling, which risks payout rejection;
+  - FunderPro and WSFunded ban martingale;
+  - FundingPips asks for at most 1% risk per trade idea.
+
+  Dropped everywhere. Do not add it.
+- Total for one account at each of the 7 CFD firms: about $220K → $232K a year (+5%). The settings were already close to
+  the best the rules allow; the remaining gains are small.
+
+**What changed on 18 Dec**
 - **Bot v1.24: stop handling fixed using real ticks (CFDTICK2).** Most of the real-tick drop came from how the bot placed
   its stop. It measured stop and target from the price it paid (ask for a buy), but the broker triggers a buy's stop on
   the bid, so the stop sat one spread too close and a few winning days a year got stopped out.

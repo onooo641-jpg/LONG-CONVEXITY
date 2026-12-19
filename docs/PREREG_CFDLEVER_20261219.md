@@ -111,3 +111,48 @@ The other L1 variants are allowed: they lower size after losses ("protect", "cus
 ("press").
 
 FundingPips risk above 1% (current challenge 1.5%, candidate 2.5%) stays a flagged risk under its guideline, not a ban.
+
+## Result (2026-12-19)
+
+**Bar levers** (`docs/jx_runs/cfdlever_20261219.txt`, without "recover"; re-run IDENTICAL):
+- Only Funded Squad passes: challenge risk 2.5%, real cost x2 2024-26 $24,533 (1.12x), 2016-20 $26,251, cash $9,541.
+- Everything else fails the bar:
+  - higher challenge risk (Finotive Pro 0.98x, Finotive 1.08x, FundingPips 0.98x, FunderPro 1.03x, WSFunded 0.81x);
+  - payout threshold (Hola 0.99x, WSFunded 0.91x);
+  - press / protect / cushion sizing (never chosen on 2016-23);
+  - ORB second trade (chosen only at Funded Squad; 0.25x on real fills).
+- With "recover" (first run, `docs/jx_runs/cfdlever_20261219_with_recover.txt`), adoption would have been at
+  Finotive Pro 1.11x, Finotive 1.18x, FundingPips 1.16x and FunderPro 1.29x. All are excluded by Addendum A.
+
+**L4 limit entry** (`docs/jx_runs/cfdlever_ticks_20261219.txt`, `docs/jx_runs/cfdlever_l4_20261219.txt`; re-run
+IDENTICAL):
+
+| Rule and stop | 2024 pick | 2025-26 mean R (vs market) |
+|---|---|---|
+| OD575 plain, intrabar | LB60 | +0.111 (vs +0.088) |
+| OD575 plain, C1.5 | LB30 | +0.109 (vs +0.098) |
+| OD575 hold, intrabar | LB60 | +0.114 (vs +0.093) |
+| OD575 plain, C1.25 | market | |
+| OD590 | market | |
+
+| Account | Market | Limit | Change | Verdict |
+|---|---|---|---|---|
+| Finotive Pro | 34,321 | 39,424 | 1.15x | ADOPT |
+| WSFunded | 39,735 | 42,050 | 1.06x | ADOPT |
+| FunderPro | 31,282 | 32,950 | 1.05x | ADOPT |
+| Hola | 30,996 | 25,428 | 0.82x | keep market |
+| FundingPips | 26,104 | 26,385 | 1.01x | keep market |
+
+**Final table** (CFDFINAL2, `docs/jx_runs/cfdfinal2_20261219.txt`, re-run IDENTICAL), real-fill 2024-26 $/yr, cash:
+
+| Account | $/yr | Cash |
+|---|---|---|
+| WSFunded | 42,050 | 7,935 |
+| Finotive Pro | 39,424 | 13,710 |
+| Finotive | 36,040 | 5,903 |
+| FunderPro | 32,950 | 6,468 |
+| Hola | 30,996 | 14,569 |
+| FundingPips | 26,104 | 2,664 |
+| Funded Squad | 24,533 | 9,541 |
+
+EA v1.25 adds `InpLimitSec` and `InpLimitAtMid`.

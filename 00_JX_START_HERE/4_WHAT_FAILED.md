@@ -1,4 +1,4 @@
-# What failed, and why (updated 2026-12-18)
+# What failed, and why (updated 2026-12-19)
 
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
@@ -12,6 +12,8 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | Z before 2021 (#869) | No edge in 2010-15 | Z's edge exists only from 2021 on. The forward log is the guard. |
 | Jx's own session ORB streams | Pass only at FundedHero | Fail elsewhere because of consistency, activity or stacking rules (#822-#847). |
 | CFD bot extras: trend-day filters (CFDTREND), break-even/trailing exits and other markets (CFDMORE) | Fail | Trend days can't be picked in advance. Cutting trend days short loses the big winners. S&P/Dow were worse than Nasdaq. |
+| CFD levers, 19 Dec (CFDLEVER): withholding payouts until bigger, risk that follows the account's cushion, more risk after wins, an ORB second trade on the same account, higher challenge risk (except Funded Squad) | Fail | Each either lowered profit on real fills or needed much more cash. The ORB second trade doubled losing days. |
+| More size after losses ("recover") | **Banned, not used** | It would add 11-29%, but Finotive's terms (§7.26) call "increasing volume after a loss" gambling, FunderPro and WSFunded ban martingale, and FundingPips asks for at most 1% risk per trade idea. |
 | FundingPips 1-Step Labs (CFDLABS) | Fail | A 1% daily loss limit that counts open losses doesn't fit a strategy that loses about 80% of its trades. |
 
 ## Prop firms that are out
