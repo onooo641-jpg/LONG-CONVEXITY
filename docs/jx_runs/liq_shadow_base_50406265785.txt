@@ -15,3 +15,8 @@ base: head 72228986 cycles 1734 debtors 17903 cand 256 last_cycle 74452 ms rpc o
 base: head 72230852 cycles 2138 debtors 17903 cand 257 last_cycle 4841 ms rpc ok/err 13468/226
 base: head 72232375 cycles 2236 debtors 17902 cand 258 last_cycle 284 ms rpc ok/err 14171/285
 base: head 72233875 cycles 2338 debtors 17900 cand 257 last_cycle 4818 ms rpc ok/err 14878/345
+base: head 72235377 cycles 2433 debtors 17901 cand 257 last_cycle 4790 ms rpc ok/err 15575/404
+base: head 72236878 cycles 2530 debtors 17902 cand 257 last_cycle 4851 ms rpc ok/err 16262/463
+base: head 72238399 cycles 2626 debtors 17902 cand 257 last_cycle 4890 ms rpc ok/err 16946/523
+base: head 72239924 cycles 2726 debtors 17902 cand 258 last_cycle 255 ms rpc ok/err 17663/582
+base: head 72241424 cycles 2821 debtors 17902 cand 258 last_cycle 353 ms rpc ok/err 18356/641
