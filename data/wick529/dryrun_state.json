@@ -2,1261 +2,8 @@
  "lots": [],
  "start_equity": 0.0,
  "killed": false,
- "last_day": "2026-12-18",
+ "last_day": "2026-12-19",
  "placed": {
-  "0xab3d187f663d5599e3df6cabd36da9c2": {
-   "coin": "BTC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0xf966d2cde3a9686515ffc542026e51f6": {
-   "coin": "ETH",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.92,
-   "oid": null
-  },
-  "0x71553723159f99daef52b0f97295f293": {
-   "coin": "ATOM",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xb899c9f410587e286c35ac8a8bcfd3a6": {
-   "coin": "DYDX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 711.91,
-   "oid": null
-  },
-  "0xfa0329a899633b66cfbc555ae25badf1": {
-   "coin": "SOL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.63,
-   "oid": null
-  },
-  "0xb65e629a316fbdc96ac940719584f57e": {
-   "coin": "AVAX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0xa44aa5cfd98b50a0b5abe6049fc87c70": {
-   "coin": "BNB",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.7,
-   "oid": null
-  },
-  "0xa5b49eb484ef627e960930073c0e5650": {
-   "coin": "APE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xb13b74a93de7db203d7db6b365318316": {
-   "coin": "OP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x0f86b03a751e84bcb31731f67a5c5a01": {
-   "coin": "LTC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.8,
-   "oid": null
-  },
-  "0x848d6b327e565a61e95f196759de4b48": {
-   "coin": "ARB",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x48a4e27c7caf5a31c6236d1a16c0075f": {
-   "coin": "DOGE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x3766ee712cc6592929e4e715fa621464": {
-   "coin": "INJ",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.64,
-   "oid": null
-  },
-  "0x10ba51339e4a565e93131a16f2a30b4d": {
-   "coin": "SUI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xa129d6189845a8e1e88831c9a7760c59": {
-   "coin": "kPEPE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x5ed7ec539010423cb8eb718de0749b3c": {
-   "coin": "CRV",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x5453676d036e22d2ed4e822b3d8f6ffb": {
-   "coin": "LDO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x08f9fc0f1cb7a30de0d7027e59683633": {
-   "coin": "LINK",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.89,
-   "oid": null
-  },
-  "0x0644c7d0d34afe45e4a860a888ae627b": {
-   "coin": "STX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x4dfae5a048b5f0fc81af1397d5762613": {
-   "coin": "CFX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x0b64e4baef383b2a428003315067c551": {
-   "coin": "GMX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x5bf9cf0661a3a6f57f30f5336d4ac765": {
-   "coin": "SNX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 942.36,
-   "oid": null
-  },
-  "0xc3001c6ee5bcdb5083fe8babdc967200": {
-   "coin": "XRP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.59,
-   "oid": null
-  },
-  "0x35b2e271e6e7df46b9d442eedc662ebc": {
-   "coin": "BCH",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.89,
-   "oid": null
-  },
-  "0xb76a50d2d82ce2fb49cb8c7ab1390306": {
-   "coin": "APT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x0462730cdc73fcdcfd7c0abe82ef0d1b": {
-   "coin": "AAVE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xd3241cf6056e7f29101e1466594c8c08": {
-   "coin": "COMP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0x7184daf4aea8cc13ae5285392db4cea8": {
-   "coin": "WLD",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x82c6335eff7c52a7e690591ed978eb07": {
-   "coin": "YGG",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 355.56,
-   "oid": null
-  },
-  "0x52ab01b2bf8f258bc6a79c16dc3e866d": {
-   "coin": "TRX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x16f906c657da25a5746588183055ff20": {
-   "coin": "kSHIB",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x345f77ad3eead037abc06ebbdc3d3524": {
-   "coin": "UNI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.84,
-   "oid": null
-  },
-  "0x758f270bf07c79481de9eee59671cd2b": {
-   "coin": "SEI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xbb96f493687923ac06fba3349b1f8249": {
-   "coin": "RUNE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0x2fe0c7a5e7f83966529eef4219787e85": {
-   "coin": "ZRO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x96d25400bdcd701815ac70faa3afe8b5": {
-   "coin": "DOT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0x9f60bd87ece78168e4e670e795f01959": {
-   "coin": "BANANA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 255.45,
-   "oid": null
-  },
-  "0x03a09e3fa9b66e447aa600ff3198ef92": {
-   "coin": "TRB",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 411.87,
-   "oid": null
-  },
-  "0xc5dcc46cafffc96266085f303514ce80": {
-   "coin": "BIGTIME",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1077.37,
-   "oid": null
-  },
-  "0xb46dea11cad26f65023d3a5da88a5f32": {
-   "coin": "KAS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xadeacf43e127133bbe3639f71250971e": {
-   "coin": "BLUR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 882.61,
-   "oid": null
-  },
-  "0xc906673d2e7daa24cdbb42b96b7b402f": {
-   "coin": "TIA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xbc691eea1ba09d642a7050a3179705b5": {
-   "coin": "BSV",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x91b9584bbeceb5c58aadc20f14c170f2": {
-   "coin": "ADA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.95,
-   "oid": null
-  },
-  "0x77da94ae5ea94e482677d882614a952d": {
-   "coin": "MINA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1125.79,
-   "oid": null
-  },
-  "0xfd3b457a6fed97bf0997bb36c09128cd": {
-   "coin": "POLYX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 395.31,
-   "oid": null
-  },
-  "0x8d3be1cc40c01cfb05c4032680d0e50f": {
-   "coin": "GAS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 323.12,
-   "oid": null
-  },
-  "0x5fd97661c552049e31cf58871e622328": {
-   "coin": "PENDLE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0xb6cc3ee64266a1844ddc4e88600b4704": {
-   "coin": "FET",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0xed3e1613eb97fc4291fcbd100acde687": {
-   "coin": "NEAR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.9,
-   "oid": null
-  },
-  "0x7541a1519df7bc854e922125e4897722": {
-   "coin": "MEME",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xddb0d7668d82f13335daff67a18f4928": {
-   "coin": "ORDI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 266.95,
-   "oid": null
-  },
-  "0x3e0de6c57a836c67e34f01d71a22846b": {
-   "coin": "NEO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 266.72,
-   "oid": null
-  },
-  "0x45bcda9ed93b1902c824ddd11d7c59c9": {
-   "coin": "ZEN",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 969.68,
-   "oid": null
-  },
-  "0xf7c4636b39630f476994a0669c7c97a3": {
-   "coin": "FIL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0xc30ff359b1f67e90bd7f3f3a095f6dc8": {
-   "coin": "PYTH",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x3246bc97f989890d97f187d99f864f58": {
-   "coin": "SUSHI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 812.74,
-   "oid": null
-  },
-  "0x48f6240170afa289d53882e9b36510d8": {
-   "coin": "IMX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 699.66,
-   "oid": null
-  },
-  "0xd2657f3d4b46c8356e058193a86586b6": {
-   "coin": "kBONK",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xbcc453f9423205f13bc90e7b88f72676": {
-   "coin": "GMT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x306520059f816eea51f9dc2f4b30f246": {
-   "coin": "SUPER",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 813.49,
-   "oid": null
-  },
-  "0xd9b2919b1e3ec888c1ee334e09661be2": {
-   "coin": "JUP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0x97c178bbf68c17b60512bcd3da7075d4": {
-   "coin": "kLUNC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x686404a051db9b80193ab9563ae4aaac": {
-   "coin": "RSR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 337.73,
-   "oid": null
-  },
-  "0xb8d4e1b90be631e60ca2a3aaa9ea1631": {
-   "coin": "GALA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x4cad2d9ee62ad0bcdbc64a586c4b71f3": {
-   "coin": "JTO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0x833697e0eac2d3dc09c0b50c6b0ab0e6": {
-   "coin": "ACE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 964.62,
-   "oid": null
-  },
-  "0x11b553b3d811faee421506d021fef7e2": {
-   "coin": "WIF",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.92,
-   "oid": null
-  },
-  "0xcb8143fe055bab72ead21f2f4bacf687": {
-   "coin": "CAKE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.9,
-   "oid": null
-  },
-  "0xf396b06e85127ba7a165fd85b3d4480e": {
-   "coin": "PEOPLE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 319.02,
-   "oid": null
-  },
-  "0x2e6d0716cce711b849c7dde0bb6853ff": {
-   "coin": "ENS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xc9dc688da11a8eff5719f81e72b1e8f7": {
-   "coin": "ETC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0xf08fbed92d3a12671172a9592ea2969b": {
-   "coin": "XAI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 179.34,
-   "oid": null
-  },
-  "0x463f6360d800cb3568785e6eb70a8b32": {
-   "coin": "MANTA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 216.27,
-   "oid": null
-  },
-  "0x2ae9cbe7a2187a0ee3c2d47539a00a1c": {
-   "coin": "UMA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xb92ea45085a31dd722d8b302725b8485": {
-   "coin": "ONDO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x6638ac091803727b0215766beaf2b0d4": {
-   "coin": "ALT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 471.08,
-   "oid": null
-  },
-  "0xf5cdda41806aeae2a36821b981dc8fa6": {
-   "coin": "ZETA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x01de4e7ea3ca09204b2ed13c60c74957": {
-   "coin": "DYM",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x7a3d376b54bc86ef615a517bc567d13c": {
-   "coin": "W",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x0cc0fdd2a6d9e7906b8b3c184c6f3b09": {
-   "coin": "STRK",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x5ff5336885db7aee551ea94afb8a1f5f": {
-   "coin": "TAO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.94,
-   "oid": null
-  },
-  "0x88ba862f80740eb35f2f8aad7e2f2de8": {
-   "coin": "AR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1135.02,
-   "oid": null
-  },
-  "0x77b8ddeb0418350354796ccb5f49667c": {
-   "coin": "kFLOKI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1461.48,
-   "oid": null
-  },
-  "0xde71b86fa245b166608884c774932dda": {
-   "coin": "BOME",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 679.35,
-   "oid": null
-  },
-  "0x9ffd2fb3fba36fc2784ec5fe783177d8": {
-   "coin": "ETHFI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0x4e6385dce32ee4b246cab1ea2e2b0e93": {
-   "coin": "ENA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0x7336c3ac8f7541ac8e08be2617f16202": {
-   "coin": "MNT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xe5ed6c7a2ba03ab1f4dc12e42ef5fb9e": {
-   "coin": "TNSR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x09bbddc1ce580312f29532ace267ef4c": {
-   "coin": "SAGA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 906.08,
-   "oid": null
-  },
-  "0x81023f586681e1b73fe13c399eb78cdd": {
-   "coin": "MERL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 389.08,
-   "oid": null
-  },
-  "0xa1c43309280b57bf337fdd8f7186d053": {
-   "coin": "HBAR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x5d19ef520da3345c3255dfdb512c6de1": {
-   "coin": "POPCAT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 750.88,
-   "oid": null
-  },
-  "0xc712c1693d411846381b70e58c0e472a": {
-   "coin": "EIGEN",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x49619f727a54930519bb629d788fda25": {
-   "coin": "REZ",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1371.03,
-   "oid": null
-  },
-  "0x90131afaa5b79d6b47df77d9ed19947e": {
-   "coin": "NOT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 591.52,
-   "oid": null
-  },
-  "0x98d4f729e284466b298c6ee7971b1013": {
-   "coin": "TURBO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 296.0,
-   "oid": null
-  },
-  "0xed44b8bab37bfc7ba5637c4fe1538460": {
-   "coin": "BRETT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 377.88,
-   "oid": null
-  },
-  "0x19debe34a2a7b11bbbad0c85cd7fbdc7": {
-   "coin": "IO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1202.69,
-   "oid": null
-  },
-  "0x582690c6c653b7f40da3ebfd61a32afd": {
-   "coin": "ZK",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xf7a7e6ed64fdf9660fbe71cbd2440850": {
-   "coin": "RENDER",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0xbcdd8512b7d1f9fadb155256d537faf3": {
-   "coin": "POL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.95,
-   "oid": null
-  },
-  "0xa034bfb33d67fa15f1095e4288c79a42": {
-   "coin": "CELO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 241.12,
-   "oid": null
-  },
-  "0x78a6b590e3726c97fe54ec66f2d8786a": {
-   "coin": "HMSTR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 113.75,
-   "oid": null
-  },
-  "0xef8133e5c6f7a878710f0c967043afa9": {
-   "coin": "kNEIRO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 232.99,
-   "oid": null
-  },
-  "0x60bcdd5333a407ec0f4857d5a45327ae": {
-   "coin": "GOAT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 713.89,
-   "oid": null
-  },
-  "0x0423b855c117263e2b483adeb012b782": {
-   "coin": "MOODENG",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 850.57,
-   "oid": null
-  },
-  "0xbb81f44e17f74bb971e8470939af2191": {
-   "coin": "GRASS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0x1bada920c62c8bb203068189b1f88c0b": {
-   "coin": "PURR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xc76a6cb0dbcac82ec95780fba4eb2c3b": {
-   "coin": "PNUT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xfaa80469b076f4c15ac1f9df0454e37e": {
-   "coin": "XLM",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0x61b3116f7a18f0261dae45a629e327e8": {
-   "coin": "SAND",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1143.58,
-   "oid": null
-  },
-  "0x6c8d96cd1fb163901b75f414f1e24a34": {
-   "coin": "IOTA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 624.28,
-   "oid": null
-  },
-  "0x10cf60b29303aadfc2ecd9331e2c7d67": {
-   "coin": "ALGO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.94,
-   "oid": null
-  },
-  "0x7038a78dbf082c8aff069657c2e171c0": {
-   "coin": "HYPE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.74,
-   "oid": null
-  },
-  "0xa6c7fed48b54cfb8cb4c3041fb02fa6a": {
-   "coin": "ME",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 715.4,
-   "oid": null
-  },
-  "0xfc1e637ab0de370eea063f305d6abbfb": {
-   "coin": "MOVE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 402.68,
-   "oid": null
-  },
-  "0xfd40feba583558d996787bd3d6277f6a": {
-   "coin": "VIRTUAL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x28d07ec2b07a1bc07feb47e1e11e2c7d": {
-   "coin": "PENGU",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x036862636308a575f4e761e8b8360dcd": {
-   "coin": "USUAL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xd14c86b01a0e3adcc5778462b4b0074c": {
-   "coin": "FARTCOIN",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x8304e73489b715a4b445bb022b02f258": {
-   "coin": "AIXBT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1190.45,
-   "oid": null
-  },
-  "0x86fbc4b89a4a7382e71985f049c290d5": {
-   "coin": "BIO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1086.29,
-   "oid": null
-  },
-  "0xaecf3b0ed192ad1369c284a3805a7e72": {
-   "coin": "GRIFFAIN",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 187.54,
-   "oid": null
-  },
-  "0x5ce2a43f2182ca4024c2263eebaba334": {
-   "coin": "SPX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x83e6f6c653297f9b860c53f95808d2f0": {
-   "coin": "S",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1426.97,
-   "oid": null
-  },
-  "0xad0266721febd545a59e4d11051a707d": {
-   "coin": "MORPHO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0xbbe10285099789e6e5690d9ffca86ee4": {
-   "coin": "TRUMP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xc590521475b80591a86068a8a2eff618": {
-   "coin": "MELANIA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x92ba12cf1f08f4f0c49c972321cb07a3": {
-   "coin": "ANIME",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 910.56,
-   "oid": null
-  },
-  "0x37a283c8442cd65627889102c141054a": {
-   "coin": "VVV",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0x94bd12d0df2e32d6bc2b17b3707c0fd1": {
-   "coin": "BERA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x44459688ed0d84b308f53cf15d95bb11": {
-   "coin": "LAYER",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 298.38,
-   "oid": null
-  },
-  "0x6c3be4f9c0fd60f569dd2114b65c61fc": {
-   "coin": "KAITO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.94,
-   "oid": null
-  },
-  "0xbdc5e34b3e586adf2e71f23538c8e17b": {
-   "coin": "NIL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0xd539c3eb6f36c3a18c53a274c2b1a573": {
-   "coin": "PAXG",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1498.69,
-   "oid": null
-  },
-  "0x268a6c5d28b58a01cbd7cdc691fe78f2": {
-   "coin": "BABY",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x64696a01b8a8e5c154690772649f2733": {
-   "coin": "WCT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 354.56,
-   "oid": null
-  },
-  "0x4017874f0f9e4a274561e4f3ad5a7775": {
-   "coin": "HYPER",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 300.94,
-   "oid": null
-  },
-  "0x45c96503868e817b3a84444b32725601": {
-   "coin": "ZORA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 762.25,
-   "oid": null
-  },
-  "0xf4ba6636dd61b898e71de3cfbf5c005b": {
-   "coin": "INIT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xfd1bc84dd0c9db6bcecd9649e21945d7": {
-   "coin": "NXPC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 434.13,
-   "oid": null
-  },
-  "0x0a34077c7cc2ed455efee49a9f19f97a": {
-   "coin": "SOPH",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 984.38,
-   "oid": null
-  },
-  "0xd9fbad23abf5c65e7b5df460be35851e": {
-   "coin": "RESOLV",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 781.73,
-   "oid": null
-  },
-  "0xd29d59878bea8c4ca2c8bcecb95cfa90": {
-   "coin": "SYRUP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1353.73,
-   "oid": null
-  },
-  "0xae7a9a734ba051b4093249051ac0ef60": {
-   "coin": "PUMP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xca7a4b49a653e36761ae47cca024b408": {
-   "coin": "PROVE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 788.38,
-   "oid": null
-  },
-  "0xca965abf67b9f9316deb1ffe11033fac": {
-   "coin": "XPL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x96af3b970a65f52f885647623fbbf0fd": {
-   "coin": "WLFI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x946936032a4623d9e216ed2d15efc524": {
-   "coin": "LINEA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xf4e35be86c86a464f292e2d8c29ca0ae": {
-   "coin": "SKY",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0x1edd148bbcf508a7ff1ff9b1a69112e0": {
-   "coin": "ASTER",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.85,
-   "oid": null
-  },
-  "0x844f6e6b1af696b64b70639e6f0f0e84": {
-   "coin": "AVNT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1100.87,
-   "oid": null
-  },
-  "0xfac4a712646b070697edd3b1de4479cc": {
-   "coin": "STBL",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 980.12,
-   "oid": null
-  },
-  "0x3e57963ec43d0d2c335e083df8873e66": {
-   "coin": "0G",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0xba82cfa37323f3a7a736d1ffb6bff867": {
-   "coin": "HEMI",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1279.05,
-   "oid": null
-  },
-  "0xd29567a53000853093f08d83872a0a5f": {
-   "coin": "APEX",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 565.82,
-   "oid": null
-  },
-  "0xb6d16b405e22319988e3c4467e736ce3": {
-   "coin": "2Z",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x9712ab09561eab04f9ae60657f31da2e": {
-   "coin": "ZEC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1497.88,
-   "oid": null
-  },
-  "0xb1384c84cc41fd91ad139573ac441e88": {
-   "coin": "MON",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xb729dc033cf5e075e9082e699215d649": {
-   "coin": "MET",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0xc660a23fbabbcc347f0b4c76e85de101": {
-   "coin": "MEGA",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0x2c7de944b5aa1e40f892b26631526577": {
-   "coin": "CC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.96,
-   "oid": null
-  },
-  "0x4d96b4cb25f7e747ba56ed1df69119fa": {
-   "coin": "ICP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.94,
-   "oid": null
-  },
-  "0x66b4d97c2a607d99eac3298fdcb87c84": {
-   "coin": "AERO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.91,
-   "oid": null
-  },
-  "0x9a62fe490cc0f203a03ef11661ff2f3e": {
-   "coin": "STABLE",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1091.26,
-   "oid": null
-  },
-  "0xca565de6b697980f41391fc6e97cd44c": {
-   "coin": "FOGO",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0xcfd0162976f791310561a44666eb7cb8": {
-   "coin": "LIT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1498.77,
-   "oid": null
-  },
-  "0xf3acb4056ee7af6c950e5e9bbbeb75b0": {
-   "coin": "XMR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.78,
-   "oid": null
-  },
-  "0xaad148577709e5336392478b90375627": {
-   "coin": "AXS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1073.92,
-   "oid": null
-  },
-  "0x42eb79f7dce2c85c1ac88819dfa754cd": {
-   "coin": "DASH",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.87,
-   "oid": null
-  },
-  "0x68409ec62406a856709c0dd993892408": {
-   "coin": "SKR",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1500.0,
-   "oid": null
-  },
-  "0x1d1a6f8c7aad6c9f5a4c174138e0816e": {
-   "coin": "AZTEC",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1227.72,
-   "oid": null
-  },
-  "0x241ce5f0d750b27bd58ba63b8f42d8db": {
-   "coin": "CHIP",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.99,
-   "oid": null
-  },
-  "0x74654fb9973f77085e99e1866b7a91c2": {
-   "coin": "GRAM",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.66,
-   "oid": null
-  },
-  "0x2d9331d67c414117bdc77f21161fc98c": {
-   "coin": "CASHCAT",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
-  "0xaf67750f689472d9a5e5c9f8a2c12228": {
-   "coin": "PONS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0x13b468086d5a9bbc9c97c4999fb4a10c": {
-   "coin": "USELESS",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.97,
-   "oid": null
-  },
-  "0x00a017f475f10747d6fc084a6ea69818": {
-   "coin": "XTEN",
-   "rule": "522",
-   "day": "2026-12-15",
-   "usd": 1499.98,
-   "oid": null
-  },
   "0x82c0cbe2a5ff1303be7868b92b496757": {
    "coin": "BTC",
    "rule": "522",
@@ -5008,7 +3755,1246 @@
    "day": "2026-12-18",
    "usd": 1499.9,
    "oid": null
+  },
+  "0xb287417ab06f754e48f026becebb7db1": {
+   "coin": "BTC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0x5c444105b90a55c91929b59c60db756c": {
+   "coin": "ETH",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0x2841acc7b91f2e89682435d34b6888cc": {
+   "coin": "ATOM",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x38082cfba01fa738359206ad41ed4b8a": {
+   "coin": "DYDX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 493.16,
+   "oid": null
+  },
+  "0xa5cab55c76e8b007e7de816dd77ad59c": {
+   "coin": "SOL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.56,
+   "oid": null
+  },
+  "0x6078eed5a0928b6c76f2c5e273ee0bf0": {
+   "coin": "AVAX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x3c14a85a148698e00e3acd0003df01ef": {
+   "coin": "BNB",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.81,
+   "oid": null
+  },
+  "0x50a49e141e4e01a2205ee0977882b558": {
+   "coin": "APE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xea3ed9138860d5ef66308667a0f8f00f": {
+   "coin": "OP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x91d783629690bfc8f911a8ad810e1025": {
+   "coin": "LTC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.71,
+   "oid": null
+  },
+  "0x5f3e48eeec44cbb66023a61024e7f64c": {
+   "coin": "ARB",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xecfd27f8ea220a818f4988741051116d": {
+   "coin": "DOGE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0xe45357a7747da2d5f6e2d845606d2244": {
+   "coin": "INJ",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.64,
+   "oid": null
+  },
+  "0x75c75477150b7ed5ebf99bd43ab3073e": {
+   "coin": "SUI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xea8d042c13b40a9bad40510966052979": {
+   "coin": "kPEPE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x892be0b54a1543b3e7d88968d8e84484": {
+   "coin": "CRV",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x685927c42b15b0ca1dfbd11f8c2deb62": {
+   "coin": "LDO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x8daf2dd9c834a5a791fbf2c76e576cdf": {
+   "coin": "LINK",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.89,
+   "oid": null
+  },
+  "0xca54612ac52232bcece4e85ab760460a": {
+   "coin": "STX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x19fac1641918627db16f34f928811f46": {
+   "coin": "CFX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x5e1ff6ff7e2fe60b90c4175c2bd199f3": {
+   "coin": "GMX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1188.82,
+   "oid": null
+  },
+  "0x0ed01ee7a49d504de91f41507d9c57b5": {
+   "coin": "SNX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 641.24,
+   "oid": null
+  },
+  "0x7e5d006db4f26ccaf334a416d8192289": {
+   "coin": "XRP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.95,
+   "oid": null
+  },
+  "0xf09b26b13df2d4e0ddc1562749a9a801": {
+   "coin": "BCH",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x1346de0692555b1402b5c2301e63bd89": {
+   "coin": "APT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xb31e15ff4eb73c291a15237d9429ae3d": {
+   "coin": "AAVE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.36,
+   "oid": null
+  },
+  "0x5f39b11a5455f88a974a9a709b04fc64": {
+   "coin": "COMP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.94,
+   "oid": null
+  },
+  "0x622a8deb821bc381446f775aa5b446ba": {
+   "coin": "WLD",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x020d296901b97cc63c0486b78973e2fe": {
+   "coin": "YGG",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 179.93,
+   "oid": null
+  },
+  "0xf68cc299a0dfae1bb06abd6e306cf03f": {
+   "coin": "TRX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0xa8c23e4439a2dac848c8b76c28729652": {
+   "coin": "kSHIB",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x595fb5e229d63adb67d2444020fd30ea": {
+   "coin": "UNI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.68,
+   "oid": null
+  },
+  "0xea6811a995aef8abd64e0d8a0aa3aef4": {
+   "coin": "SEI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xa621e2ad75c426e1ae3c49927d234853": {
+   "coin": "RUNE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x0af85efc52074dca481d6634b6e3b8b0": {
+   "coin": "ZRO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.96,
+   "oid": null
+  },
+  "0x7960638e1b82ec7521d0b4b99bfa7d4d": {
+   "coin": "DOT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xa97f527a3826f0ddea12e49dc5fda0b2": {
+   "coin": "BANANA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 422.11,
+   "oid": null
+  },
+  "0xdaa16be98ed9dc6f0a059c73968c3117": {
+   "coin": "TRB",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 279.93,
+   "oid": null
+  },
+  "0x678f14a32ec103022f0c1c9ca2295b6e": {
+   "coin": "BIGTIME",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 638.35,
+   "oid": null
+  },
+  "0xbbea6ca60918fad4c150a42158e882d7": {
+   "coin": "KAS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0xaf686cec725ed94ff2af7c69626a8f14": {
+   "coin": "BLUR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 821.35,
+   "oid": null
+  },
+  "0x4c5eac3acc8c65f6d11b096f27120460": {
+   "coin": "TIA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x79023f980b100cec6cc0e9393d909843": {
+   "coin": "BSV",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 712.43,
+   "oid": null
+  },
+  "0x72bb80cbe254d9499bf7b192ef4819e2": {
+   "coin": "ADA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x1c050f22c5686c42cccd64ee25cea803": {
+   "coin": "MINA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 911.71,
+   "oid": null
+  },
+  "0x1ee2414c3561ff040a834cc4e9e80716": {
+   "coin": "POLYX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 508.02,
+   "oid": null
+  },
+  "0x2b1ac0456ce2e539720c2cbbdc03d530": {
+   "coin": "GAS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 402.8,
+   "oid": null
+  },
+  "0xd41be1e5e38154881921f7e9285fd05b": {
+   "coin": "PENDLE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.51,
+   "oid": null
+  },
+  "0x1fc11a13369dbd4cddfa7a895c06e1a2": {
+   "coin": "FET",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x550624553c080965ca6fdea43a68fd23": {
+   "coin": "NEAR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.85,
+   "oid": null
+  },
+  "0x96e5db66a944190b6e7f63a7352c67e6": {
+   "coin": "MEME",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x6a53d4386a234a62adef87d8588be0fd": {
+   "coin": "ORDI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 231.57,
+   "oid": null
+  },
+  "0xd906ecef16a2176cd090112a8b137846": {
+   "coin": "NEO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 255.22,
+   "oid": null
+  },
+  "0xd2a0978e76e5ce27060972238feb9c34": {
+   "coin": "ZEN",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 538.84,
+   "oid": null
+  },
+  "0x47261e70cf3030fe209e8cb57a714f92": {
+   "coin": "FIL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0x2cc9e610324964be2ae87d6938d7b1a1": {
+   "coin": "PYTH",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x1181b75ad3249857bbecf38042a26c8f": {
+   "coin": "SUSHI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xbb38a1bce1359d0943130f0c6e8bb96e": {
+   "coin": "IMX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x79b233ff67bd9d1d8590fa1594b35e10": {
+   "coin": "kBONK",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x757d8177d4519b635374c9e0d6b66eb5": {
+   "coin": "GMT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 816.7,
+   "oid": null
+  },
+  "0x58c8ba9450d4ee4bebf76ac8076a2384": {
+   "coin": "SUPER",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 211.28,
+   "oid": null
+  },
+  "0x0d1b58cb7b339f9aa1a42e41d7acb611": {
+   "coin": "JUP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.92,
+   "oid": null
+  },
+  "0x0b90edf10d4e42733b1e82d931602753": {
+   "coin": "kLUNC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x4274e06515272c250c8fbe85add9f089": {
+   "coin": "RSR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 476.75,
+   "oid": null
+  },
+  "0x450a040ef4b0136e01aef04f37595f74": {
+   "coin": "GALA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xa9fc97c79fc762315af196c0a7b3c6e7": {
+   "coin": "JTO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.94,
+   "oid": null
+  },
+  "0x7a591d5b72af9260bc47c66f16041bf3": {
+   "coin": "ACE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1389.85,
+   "oid": null
+  },
+  "0x081fc1c777fdc68e1be97cc964736601": {
+   "coin": "WIF",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0x5c4253128bdc81aa74e8dce3b4ee218f": {
+   "coin": "CAKE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 819.64,
+   "oid": null
+  },
+  "0x09c0bb877d300352f1b29202a9386b0b": {
+   "coin": "PEOPLE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 333.25,
+   "oid": null
+  },
+  "0x53a5d12e409f73d7b176c3b4b3690229": {
+   "coin": "ENS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0xf4c849d7fe4ecb7647f587429f0cc92b": {
+   "coin": "ETC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xc796a5972f329c7899cbb79788c3bf00": {
+   "coin": "XAI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 253.01,
+   "oid": null
+  },
+  "0x91bc59a5af81b8841656aa71ca1f0263": {
+   "coin": "MANTA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 668.22,
+   "oid": null
+  },
+  "0x6ada4f8f45d287eb2cf3e5ff7144a96e": {
+   "coin": "UMA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 752.85,
+   "oid": null
+  },
+  "0x762e3bfd6dd122301af23096fc35c515": {
+   "coin": "ONDO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.95,
+   "oid": null
+  },
+  "0x7fff1ee463d9a27f20512bbc193dd4d3": {
+   "coin": "ALT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 453.81,
+   "oid": null
+  },
+  "0x6ddaa9805f8971fa36c7eb8a9948572a": {
+   "coin": "ZETA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xc1342feecd586305420361a39c818829": {
+   "coin": "DYM",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xe9867725fab04901e91798c978fa261e": {
+   "coin": "W",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xfa22972d027573464dc16778ee380a16": {
+   "coin": "STRK",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x9f2f796b4e0adcf24a6db44772f3c3d5": {
+   "coin": "TAO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0xe02acdd898ad9f7b6bb87d19464d469e": {
+   "coin": "AR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xa1f79c372c6ad3476e2f873bca191f50": {
+   "coin": "kFLOKI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xb9dc93b3b3f7b3e1ec956026a6039e5f": {
+   "coin": "BOME",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 363.75,
+   "oid": null
+  },
+  "0xa2335af47985308ca0c0915165b05906": {
+   "coin": "ETHFI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x506b9185d0889ebebc48536f9c79c184": {
+   "coin": "ENA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.92,
+   "oid": null
+  },
+  "0x7f6d9e2b15855093040f2e66afeec1ef": {
+   "coin": "MNT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x87c7221aa50e5d395cf74a9ff88d1562": {
+   "coin": "TNSR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 298.07,
+   "oid": null
+  },
+  "0xc5498c616d22841c37fb1cad35d66d9e": {
+   "coin": "SAGA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x700f7a3a87d480e1efc70ba768612522": {
+   "coin": "MERL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 435.31,
+   "oid": null
+  },
+  "0xa4bba2dd3c92fc2f4aa1edbca3657686": {
+   "coin": "HBAR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.96,
+   "oid": null
+  },
+  "0xd05a55008fdd9404aff8844ea8f0e870": {
+   "coin": "POPCAT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 910.99,
+   "oid": null
+  },
+  "0x6c9d4bee543e6532f03bb957ef9d8648": {
+   "coin": "EIGEN",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x2df0b7f97e381243307d88fe122e3495": {
+   "coin": "REZ",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 552.89,
+   "oid": null
+  },
+  "0xf2e27c2d6f960a6ea0f560f5a9e92cec": {
+   "coin": "NOT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xeaa0b548818e9bee26641cf1bd719cf0": {
+   "coin": "TURBO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 456.74,
+   "oid": null
+  },
+  "0xd95159070013de5aa39f293917cc1cf3": {
+   "coin": "BRETT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 440.23,
+   "oid": null
+  },
+  "0x0f29108e913e5a8a302465aff6ef400a": {
+   "coin": "IO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x5fb7cac1a66478f7a3273026f700a41a": {
+   "coin": "ZK",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x572834b87e863250d29e84b0d210d99a": {
+   "coin": "RENDER",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.95,
+   "oid": null
+  },
+  "0xe9f2ee32e9a551415c8116dad3903f1a": {
+   "coin": "POL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x87d755166599620348e410bc9ff66c78": {
+   "coin": "CELO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 239.83,
+   "oid": null
+  },
+  "0xb83ab6ee77a00cc17ac60050ee5a5525": {
+   "coin": "HMSTR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 33.08,
+   "oid": null
+  },
+  "0x4d82053ed845972ba462d7eb364c2749": {
+   "coin": "kNEIRO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 99.21,
+   "oid": null
+  },
+  "0xedef80546a3c13ad2952820ffa1f5c56": {
+   "coin": "GOAT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 648.66,
+   "oid": null
+  },
+  "0xff3522e012b6ba364bd1efab1912e434": {
+   "coin": "MOODENG",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 531.3,
+   "oid": null
+  },
+  "0x33431570fa0a879ea509bc4551a9ef64": {
+   "coin": "GRASS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x45f50f29d66182dfd9bbaa378f967d9b": {
+   "coin": "PURR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.96,
+   "oid": null
+  },
+  "0x3f2ec1d87db2f93e99f3a4f0c3c5ff2a": {
+   "coin": "XLM",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.92,
+   "oid": null
+  },
+  "0x56f7d9b679118189508d60cd2c685db1": {
+   "coin": "SAND",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xc567413bc7370dcf421e293065ff7da0": {
+   "coin": "IOTA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x6e442f5067e214f05dd064a6514242e7": {
+   "coin": "ALGO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.94,
+   "oid": null
+  },
+  "0x71e350a6b8d8904c6b7185297ca3bc14": {
+   "coin": "HYPE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.69,
+   "oid": null
+  },
+  "0x2e393e4862617f832ed22193cd5820f2": {
+   "coin": "ME",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 407.35,
+   "oid": null
+  },
+  "0xb3332ac1d1629ddc67565850d20e63a5": {
+   "coin": "MOVE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 286.14,
+   "oid": null
+  },
+  "0x8ebc5a40009cde99d715c1ed7beb735a": {
+   "coin": "VIRTUAL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x5999dd607347d97622558fe0adeb8c2d": {
+   "coin": "PENGU",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x7fbb6483ae0f9ab7d52f298a443f1648": {
+   "coin": "USUAL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1491.35,
+   "oid": null
+  },
+  "0x64d0a9ceb83354a828db0ca20b69166d": {
+   "coin": "FARTCOIN",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x4ba7f4c6337d5271b1a4a78dae89f5f4": {
+   "coin": "AIXBT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 535.88,
+   "oid": null
+  },
+  "0xafa7fc082095f0fe7bf95e278752671b": {
+   "coin": "BIO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xe23cd1ee5fb70708356b18f155b31ca1": {
+   "coin": "GRIFFAIN",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xc93e5746d4b736e448790d0e4ffb40fd": {
+   "coin": "SPX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xed116dd1c46ef2848f58ea55ad2d06ab": {
+   "coin": "S",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1361.34,
+   "oid": null
+  },
+  "0xc7cfead712ed4a5d6c24277945831efd": {
+   "coin": "MORPHO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.92,
+   "oid": null
+  },
+  "0xd161e95978272397aadc27f4c94e5f27": {
+   "coin": "TRUMP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x7a3806b9c9e8bed66ea4e511971351b1": {
+   "coin": "MELANIA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x8f777f828512464e88bf78551ac2ed64": {
+   "coin": "ANIME",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1395.73,
+   "oid": null
+  },
+  "0x5af65f63820b16f718783d54a4482c6a": {
+   "coin": "VVV",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.83,
+   "oid": null
+  },
+  "0xa45007faf761d78870c52ec680a3eb7f": {
+   "coin": "BERA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xf037b675ed93673386e9b1e2588b863e": {
+   "coin": "KAITO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0x1b479ebe5f0677d9c79ffecb0ca9c9e4": {
+   "coin": "NIL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 533.38,
+   "oid": null
+  },
+  "0xb5d60c3117d70c785bd4aabfd2ce9028": {
+   "coin": "PAXG",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1497.67,
+   "oid": null
+  },
+  "0xf27aafda37a31f1b8417b8bcfa660d5c": {
+   "coin": "BABY",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1496.82,
+   "oid": null
+  },
+  "0x8ce36b18cfae475e6ba32e811a07d2ee": {
+   "coin": "WCT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1417.58,
+   "oid": null
+  },
+  "0xa1200fde18fd9d610ab0630bec1f6ad3": {
+   "coin": "HYPER",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 241.75,
+   "oid": null
+  },
+  "0xf0b10aec2ae1eadbf672c8f9a0c974c8": {
+   "coin": "ZORA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 103.19,
+   "oid": null
+  },
+  "0x1343045e470367820cd57b0fe78d04a7": {
+   "coin": "INIT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xed583234a4bb3c35234ad051da5465ca": {
+   "coin": "NXPC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 229.29,
+   "oid": null
+  },
+  "0x4cb3f9171f42a9e5e443836efa97009a": {
+   "coin": "SOPH",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 979.69,
+   "oid": null
+  },
+  "0x340c1f9d976e729a029abc88a3db8a28": {
+   "coin": "RESOLV",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 974.99,
+   "oid": null
+  },
+  "0x3060fa192c66f4b4035370351d5f425d": {
+   "coin": "SYRUP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1458.37,
+   "oid": null
+  },
+  "0xd58f82e430d30e8690639a66c00e48da": {
+   "coin": "PUMP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x35d21262f240577bae3b8dc6ca086a13": {
+   "coin": "PROVE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 304.64,
+   "oid": null
+  },
+  "0xb2718286d0778e8c0a144ee15f94ae2b": {
+   "coin": "XPL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x742ec0fae4f5d035d665758b9a2f0bb1": {
+   "coin": "WLFI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xf93f9e7603c4e1e3583b8ff608d0434a": {
+   "coin": "LINEA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xf7e0e691cbf3d5ca969a594e710c500b": {
+   "coin": "SKY",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x37ed4f71d88a6ee9f8d1c3b1b1ff52f0": {
+   "coin": "ASTER",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.89,
+   "oid": null
+  },
+  "0xd9af6475d9ce233fd12ad0716b0a503b": {
+   "coin": "AVNT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.96,
+   "oid": null
+  },
+  "0xf52bce78dd58a14c4338317ab90b278a": {
+   "coin": "STBL",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1047.61,
+   "oid": null
+  },
+  "0xf28bf471aa324f12bc07bedecc1b3d87": {
+   "coin": "0G",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x56f0c5aa0ccffb08ddef26e1df622566": {
+   "coin": "HEMI",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xaf18b5da3ef3c7e8f80f69b899f483c4": {
+   "coin": "APEX",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 485.08,
+   "oid": null
+  },
+  "0x52950fa5e7cb840c951fad2565d327d3": {
+   "coin": "2Z",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x65a8295ac45f93c79bf28d0f55d6bb80": {
+   "coin": "ZEC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1498.3,
+   "oid": null
+  },
+  "0x29666b45f4fee389681bc1e896734d4f": {
+   "coin": "MON",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0xf4dda25658696947e25612a15b1a043e": {
+   "coin": "MET",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.95,
+   "oid": null
+  },
+  "0x6940f9a917ec9dd0e1ef7d48f323504c": {
+   "coin": "MEGA",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x95d7b4d3cab3ee5f6d179d0b87b55c22": {
+   "coin": "CC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.97,
+   "oid": null
+  },
+  "0xbfcb5e5016fe8835c6a0d319611c3c09": {
+   "coin": "ICP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.91,
+   "oid": null
+  },
+  "0x00d1d9863f4b569d17d8b9970da1e548": {
+   "coin": "AERO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x561b29f3d8f352e3a602e44859c51add": {
+   "coin": "STABLE",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 952.82,
+   "oid": null
+  },
+  "0x37767d004961c0bdc0667304377f20b4": {
+   "coin": "FOGO",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1500.0,
+   "oid": null
+  },
+  "0x0a75281f84250b8156e1037e4c5a479a": {
+   "coin": "LIT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.72,
+   "oid": null
+  },
+  "0x0be19ecc63fbb5e2b665744d875e33e5": {
+   "coin": "XMR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x3bebb369df9efd3942dafddb82dd8166": {
+   "coin": "AXS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 976.65,
+   "oid": null
+  },
+  "0x09b88759387d730900cf5d71870e1649": {
+   "coin": "DASH",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.77,
+   "oid": null
+  },
+  "0xac4a0e97189fd0e9a551d79cfb52ef74": {
+   "coin": "SKR",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0xe6249712cef4b0e21736ae0f58405644": {
+   "coin": "AZTEC",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 183.7,
+   "oid": null
+  },
+  "0xdea2d3369a44f4b922774e46aa3a1c0c": {
+   "coin": "CHIP",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x627b80c33863e451755acd7eaecb308f": {
+   "coin": "GRAM",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.46,
+   "oid": null
+  },
+  "0xbf4c85993c52f55ac5e10d13929eff0b": {
+   "coin": "CASHCAT",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.99,
+   "oid": null
+  },
+  "0x1bd8943ebd25f9f99c1ed53e664104d2": {
+   "coin": "PONS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.94,
+   "oid": null
+  },
+  "0x9a98335b3dbc5e6d966853e8b42ec7dd": {
+   "coin": "USELESS",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.98,
+   "oid": null
+  },
+  "0x54cb91a8d9107b265b38305fce13c513": {
+   "coin": "XTEN",
+   "rule": "522",
+   "day": "2026-12-19",
+   "usd": 1499.9,
+   "oid": null
   }
  },
- "recorded_until": 1797552000000
+ "recorded_until": 1797638400000
 }
