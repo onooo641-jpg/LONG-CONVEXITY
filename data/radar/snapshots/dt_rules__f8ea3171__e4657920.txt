@@ -1,5 +1,5 @@
-Depth of Market | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Depth of Market | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
@@ -59,7 +59,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader Depth of Market Depth of Market
 Depth of Market, also known as DOM, allows traders to view market liquidity at different price levels.
-Updated over a week ago
+Updated over 2 weeks ago
 Copy for LLM
 This feature is commonly used by traders who want a more detailed view of price levels and available volume.
 What is Depth of Market?

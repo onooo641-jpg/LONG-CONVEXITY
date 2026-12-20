@@ -151,7 +151,7 @@ Eligibility
 You can't hold a Real Live account if you have felony convictions or financial crimes on record, have been banned or sanctioned by regulators, owe money to a clearing firm or broker, or have used fraudulent payment methods or filed chargebacks.
 Express Live is a simulated trading program: the balance is simulated capital, not a deposit. Payouts follow these rules and the terms you accept before activation.
 Related Articles
-Prime funded stage and payouts
+How FuturesElite works
 The Live Trading Program
 Live accounts: loss floor, cushion and reserve
 Live account rules and costs

@@ -1,0 +1,80 @@
+Legend Capital Review: Prices, Rules and Payouts | LegendsTrading
+Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded
+Funded accounts How to start Review Referral code FAQ Home / Legend Capital review Review
+Legend Capital review
+Legend Capital is the funded-account program inside Legend, a trading app built on Hyperliquid and run by Many Labs Inc. You pay a one-time fee, trade a simulated balance, and Legend pays you a share of eligible profit in USDC. Here's what it costs, how the rules work, and where it falls short.
+Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 19, 2026 . Contains affiliate links .
+The short version
+Good for traders outside the US and UK who want a cheap way to trade a funded account on crypto, index, FX, commodity and stock markets, and who are comfortable paying and getting paid in USDC.
+Not for anyone in the US or UK, anyone who needs card payments and bank payouts, or anyone expecting the $10 account to forgive a bad first trade: its loss allowance is also $10 .
+The three programs
+Program Fee from Split Evaluation Max loss
+Instant $10 95 % None — the account starts funded Fixed loss allowance equal to the fee ($10 on a $500 account)
+Flex $13 90 % 5% profit target with a 40% consistency rule 4% end-of-day trailing
+Classic $60 80 % 10% profit target, no time limit 6% static — it never trails your profits
+Full price tables for every size are on our funded accounts comparison , and every rule is explained in Legend Capital rules .
+What we like
+A very low entry price. $500 Instant for $10 , $1,000 for $25 , $2,500 for $100 . Flex gives you $50,000 to trade for $130 .
+No evaluation on Instant. The account starts funded, with no profit target, no daily loss limit and no minimum number of profitable days before you can claim.
+High profit splits: 95% on Instant, 90% on Flex, 80% on Classic.
+Classic's drawdown is static. The 6% max loss is measured from your starting balance and never trails your profits, and there's no time limit to pass.
+Published, specific rules. Legend documents its loss limits, leverage caps, weekend locks and trading-conduct rules. Fast trading and short holding periods aren't banned on their own, and automated trading is allowed through Legend's supported Capital API.
+Many markets. Beyond crypto perps, funded accounts can trade listed index, FX, commodity and stock markets, with leverage caps set per market.
+What to watch out for
+Country restrictions. Not available in the US, the UK (we don't send UK visitors) or sanctioned countries.
+Tiny loss allowance on Instant. The $500 account fails if equity falls below $490 . That's a 2% buffer, so position sizing matters from the first trade.
+Crypto rails. Fees are paid in USDC and payouts arrive in USDC. Legend's deposit flow shows the funding options available where you live.
+Payout limits. Across all accounts you can take out at most $5,000 of gross profit per rolling 24 hours. Flex payouts need five profitable days each, are capped per request, and the account settles after its fifth payout.
+Non-refundable fees. Once an account is active, the fee is gone, even if the account fails on the first day.
+Weekend locks. Funded non-crypto markets don't allow new positions over the weekend.
+A young program. There's little independent payout history yet, and Legend doesn't guarantee payout times.
+Which program to pick
+Instant if you want to start today and keep the cost tiny. Size positions for the loss allowance.
+Flex if you trade steadily and want a big balance for a small fee. Watch the 40% consistency rule and the trailing drawdown.
+Classic if you want room: a 6% static drawdown, no time limit and no cap on the number of payouts. The $100,000 account costs $1,000 .
+Still unsure? Our account picker asks two questions, and the payout calculator shows what you'd keep after the split and the fee.
+How payouts work
+Close all open positions on the account.
+Request a payout from the Capital dashboard.
+Legend checks the request for rule breaks and abuse. Most are meant to clear quickly; flagged ones go to manual review.
+Your share of the approved profit is paid in USDC to your primary Legend wallet.
+Our verdict
+Legend Capital is a cheap way into a funded account, and its rules are published in unusual detail. The catch is in the small print you'd expect: a tight loss allowance on the cheapest account, payout caps, crypto-only payments and no access from the US or UK. If those don't rule you out, start with an Instant account you can afford to lose, learn the rules on it, then move up.
+Here's how to sign up, step by step .
+Questions
+Is Legend Capital legit? + Legend Capital is run by Many Labs Inc., the company behind the Legend trading app, and it publishes its prices, loss limits, trading-conduct rules and payout process in its documentation. Accounts trade simulated balances and fees are not refundable once an account is active, so treat the fee as the price of access, not a deposit. We can't verify individual traders' payout experiences.
+Does Legend Capital actually pay out? + Legend says it pays approved payouts in USDC to your primary Legend wallet. You close your positions, request a payout from the Capital dashboard, and Legend checks every request. Its stated goal is near-instant payment after the check, but it doesn't guarantee a payment time, and flagged requests go to manual review.
+What's the cheapest Legend Capital account? + The $500 Instant account for a $10 one-time fee. With our referral link it's 5% less on your first Capital purchase made on the web. The cheapest evaluation is Flex at $5,000 for $13.
+Is Legend Capital available in the US or UK? + No. Legend's terms restrict people in the United States and its territories, and in sanctioned countries, from trading. We also don't send UK visitors to Legend because of UK rules on crypto derivatives. Don't use a VPN to get around this: it breaks Legend's terms and can cost you your account and payouts.
+Can I lose more than the fee? + No. Capital accounts trade a simulated balance, so the most you spend is the one-time fee, plus any resets you choose to buy. If you break a loss limit, the account fails and you lose access to it.
+Ready to try it?
+Open Legend through our link for 5% off your first Capital account. Instant accounts start at $10.
+Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Legend Capital
+Funded accounts from $10
+Code WZEE9PTM : 5% off your first account.
+Get funded on Legend
+Related guides
+Legend Capital rules explained Every loss limit, target and payout rule, with worked examples.
+Hyperliquid funded accounts How to trade Hyperliquid markets with a funded account through Legend.
+Crypto prop firm with no evaluation How instant funding works, what it costs, and what to check first.
+Legends Trading An independent guide to Legend Capital funded accounts .
+Site
+Compare funded accounts
+How to get started
+Legend referral code
+FAQ
+About this site
+Guides
+Legend Capital review
+Legend Capital rules explained
+Hyperliquid funded accounts
+Crypto prop firm with no evaluation
+Legal
+Affiliate disclosure
+Risk disclosure
+Privacy
+Terms
+Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Nothing here is financial, investment, legal or tax advice. Legend is not available in the United States, the United Kingdom or sanctioned countries. 18+ only.
+© legendstrading.com

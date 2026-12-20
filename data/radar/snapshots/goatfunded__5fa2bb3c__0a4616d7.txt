@@ -8,6 +8,7 @@ Reward on Demand Eligibility Criteria
 What is the "Triple Payday" reward schedule?
 GFT Monthly Competitions: how they work
 Do I need to pay with a payment method in my own name?
+Can I change the name on my account?
 All about Rewards and Profit Splits
 REWARD
 At Goat Funded Trader, we offer multiple reward structures tailored to different account models, ensuring traders have flexibility in withdrawing their profits. Below is a breakdown of how rewards work for each model:
@@ -164,6 +165,30 @@ Make sure the name on your GFT profile is your full legal name, as it appears on
 Pay with a card or account in that same name.
 Not sure? Contact support before you pay, not after.
 Updated 6 December 2026
+Can I change the name on my account?
+No. Sign up with your full legal name, exactly as it appears on your ID. We can correct a typo later, but we can't change it to a different name.
+What your name has to match
+The name on your GFT account must match the name on:
+The ID you use for identity verification (KYC)
+Your payout account
+The card or account you pay with
+What we can and can't change
+These names are made up, to show the difference.
+Name on your account Name on your ID Can we change it?
+Jonh Smith John Smith Yes. Two letters are swapped.
+Maria Gonzales Maria Gonzalez Yes. One letter is wrong.
+John Smith Peter Smith No. It's a different person, even with the same last name.
+John Smith David Brown No. It's a completely different name.
+How to fix a typo
+Contact our support team from the live chat on your dashboard before you verify your identity or request your first payout. Send us:
+Your trading account number, if you have one
+The correct spelling of your name
+A photo of your ID showing that spelling
+We can correct it if your other details still match your ID.
+Why we can't change it to a different name
+Your profile is tied to the identity and payment details it was created with.
+For the payment rule, see " Do I need to pay with a payment method in my own name? " . For the identity check, see " Identity verification (KYC) - what to expect " .
+Updated 19 December 2026
 In this tab
 How payouts work: eligibility, request, processing and arrival
 How long does it take to receive my reward?
@@ -214,7 +239,7 @@ Traders on funded accounts can generate a maximum profit of $4,000 per trading d
 Any profits exceeding this limit will be deducted from the account.
 This is not considered a breach; the deduction is only to maintain a controlled and sustainable trading system.
 Profit Withdrawal Limits for Initial Rewards
-For the first two reward requests, traders can withdraw a maximum of 6% of the initial account balance or $10,000, whichever is lower.
+For the first two reward requests, traders can withdraw a maximum of 6% of the initial account balance or $10,000, whichever is lower. Goat Stride follows this 6% cap, which is $150 on the $2,500 account.
 Exception: For $5k Two-Step accounts (Goat, Goat 1% Floating and Standard), the cap is 4% of the initial account balance instead of 6%. This applies only to accounts purchased from July 25th, 2026 onward. For $5K Instant HERO accounts purchased from 6 October 2026 onward, the cap is also 4%. This cap does not apply to Goat 1$ accounts.
 Any profits beyond this limit will be deducted from the account balance.
 After the first two rewards, this restriction is removed, and there are no further withdrawal limits.
@@ -226,7 +251,7 @@ Reward Processing Fee
 All rewards are subject to a 3% processing fee. The fee is calculated on the final reward amount after applying the applicable profit split and any deductions, if applicable. The remaining amount is then paid to the trader.
 Why Are These Limits Necessary?
 These limits help create a stable and secure trading environment while allowing us to properly assess each trader's performance. The period between purchasing the program and receiving the first rewards is often too short for a full evaluation of trading behavior. By implementing these temporary restrictions, we ensure fairness, sustainability, and long-term opportunities for all traders. If you have any questions or need further clarification, please contact our support team.
-Updated 12 December 2026
+Updated 19 December 2026
 How long does it take to receive my reward?
 Once you submit your reward request, you can expect to receive your payout within 2 business days. This means weekends and public holidays are not counted toward the 2-day period.
 You can only submit a payout request from Monday to Friday. Requests can't be made on Saturday or Sunday.
@@ -248,15 +273,16 @@ Traders on funded accounts can generate a maximum profit of $4,000 per trading d
 Any profits exceeding this limit will be deducted from the account.
 This is not considered a breach; the deduction is only to maintain a controlled and sustainable trading system.
 Profit Withdrawal Limits for Initial Rewards
-For the first two reward requests, traders can withdraw a maximum of 6% of the initial account balance or $10,000, whichever is lower. For $5K Two-Step accounts (Goat, Goat 1% Floating and Standard) purchased from 25 July 2026 onward, the cap is 4% of the initial account balance. The same 4% cap applies to $5K Instant HERO accounts purchased from 6 October 2026 onward. This cap does not apply to Goat 1$ accounts.
+For the first two reward requests, traders can withdraw a maximum of 6% of the initial account balance or $10,000, whichever is lower. Goat Stride follows this 6% cap, which is $150 on the $2,500 account. For $5K Two-Step accounts (Goat, Goat 1% Floating and Standard) purchased from 25 July 2026 onward, the cap is 4% of the initial account balance. The same 4% cap applies to $5K Instant HERO accounts purchased from 6 October 2026 onward. This cap does not apply to Goat 1$ accounts.
 Any profits beyond this limit will be deducted from the account balance.
 After the first two rewards, this restriction is removed, and there are no further withdrawal limits.
 Why Are These Limits Necessary?
 These limits help create a stable and secure trading environment while allowing us to properly assess each trader’s performance. The period between purchasing the program and receiving the first rewards is often too short for a full evaluation of trading behavior. By implementing these temporary restrictions, we ensure fairness, sustainability, and long-term opportunities for all traders.
 If you have any questions or need further clarification, please contact our support team. We are committed to transparency and efficiency in serving our traders.
-Updated 30 November 2026
+Updated 19 December 2026
 Identity verification (KYC) - what to expect
 You need to pass identity verification (KYC) before you can request a payout . We send you the invite ahead of your payout date, so you can get it done before you want to withdraw.
+The name on your GFT account must match your ID, your payout account and the card or account you paid with. We can fix a typo, but we can't change it to a different name. See " Can I change the name on my account? " .
 When you get the invite
 We email you once these are true on your funded account:
 Your next payout date is 2 days away or less.
@@ -273,9 +299,8 @@ Rise runs its own identity check on top of ours. It doesn't replace ours, so you
 If your verification is declined
 Contact our support team from the live chat on your dashboard and we'll tell you what to do next.
 Tips
-The name on your GFT account must match your ID, your payout account and the card or account you paid with.
 Use a clear photo of a valid ID, not a scan of a copy.
 Do the check as soon as the email arrives, so nothing holds up your request on payout day.
 For payout methods, limits and the payout-method lock, see " How payouts work: eligibility, request, processing and arrival " .
-Updated 12 December 2026
+Updated 19 December 2026
 Back to top

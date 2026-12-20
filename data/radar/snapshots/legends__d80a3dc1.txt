@@ -1,0 +1,106 @@
+Legend Capital Rules: Drawdown, Consistency, Payouts | LegendsTrading
+Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded
+Funded accounts How to start Review Referral code FAQ Home / Legend Capital rules explained Rules
+Legend Capital rules explained
+Most failed funded accounts fail on a rule, not a bad market. These are Legend Capital's rules for Instant, Flex and Classic, with worked examples. Your checkout screen always shows the final terms for the account you buy.
+Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 19, 2026 . Contains affiliate links .
+Rules for every account
+All Capital accounts trade a simulated balance . You can't withdraw the starting balance, only your share of eligible profit.
+Payouts are paid in USDC to your primary Legend wallet. Close all open positions before you request one.
+$5,000 of gross profit per rolling 24 hours , across all your accounts. It's measured before the profit split, rolls continuously rather than resetting at midnight, and pending requests count.
+Up to five active accounts. Evaluation and funded accounts count; failed and settled ones don't.
+Fees are one-time and non-refundable once the account is activated.
+Every payout request is checked. Legend aims to pay quickly after the check but doesn't guarantee a time.
+Instant rules
+Instant starts funded: no profit target, no daily loss limit, 95% split. The one rule that matters is the loss allowance , which equals the fee.
+Example: the $1,000 Instant account costs $25 and has a $25 loss allowance, so its floor is $975 . The account fails only if equity falls below $975 ; sitting exactly on it doesn't fail it.
+No minimum number of profitable days and no lifetime payout cap.
+No fixed wait between claims, and a claim can be as small as $0.01.
+The shared $5,000-per-24-hours cap still applies.
+Flex rules
+Evaluation
+Profit target: 5% of the starting balance ($500 on a $10,000 account).
+Consistency rule: 40%. Your best day can be at most 40% of your total evaluation profit. Breaking it doesn't fail you; you just can't pass yet.
+Max loss: 4% end-of-day trailing. The floor is set from your highest end-of-day equity, updates at midnight UTC, and stops rising at 100.4% of the starting balance. The account fails at or below the floor.
+Soft daily loss limit: 2.4%. Hit it and your positions close and new exposure is blocked until the next daily reset. It doesn't fail the account.
+Resets: one reset within 30 days of failing, for the same plan. The replacement can't be reset, and the $100,000 plan has no reset.
+Consistency example: on a $10,000 account you hit the $500 target, but your best day made $250. That's 50% of your profit, so you can't pass yet. You pass once total profit reaches $625, because $250 is 40% of $625.
+Funded
+90% profit split.
+Each payout needs five profitable days , each worth at least 0.4% of the starting balance.
+A request must be at least 2% of the starting balance (gross). The most you can request is the lowest of 50% of available profit, 4% of the starting balance, and your unused 24-hour allowance.
+The account settles after its fifth payout : that payout is paid, and the account stops trading.
+Classic rules
+Evaluation
+Profit target: 10% , with no time limit.
+Daily loss limit: 3% of your day-start realized balance. At checkout you can pay more to drop it (available up to the $50,000 account).
+Max loss: 6% static. On a $50,000 account the floor is $47,000 and it never moves. The account fails at or below it.
+When you pass, open positions close and the balance and loss limits reset to the original size. Evaluation profit doesn't carry over. There's no second phase.
+Funded
+80% profit split.
+Request a payout whenever you're above the starting balance. Partial withdrawals need at least $10 of gross profit.
+Turbo and Pro variants
+Variant Target Static max loss Daily limit
+Classic 10% 6% 3% (optional)
+Turbo 9% 3% 3%
+Pro 12% 5% 3%
+Turbo and Pro are listed at $5,000 to $50,000 with an 80% split. Legend shows their prices at checkout.
+Leverage caps
+Caps are set per market and are sometimes lower during evaluations. A few examples:
+Market Evaluation Funded
+BTC 25x 25x
+ETH 15x 15x
+SOL 10x 10x
+HYPE 5x 5x
+Other crypto perps 2x 2x
+S&P 500 50x 75x
+EUR, JPY 50x 100x
+Gold 25x 25x
+NVDA, TSLA 10x 10x
+Most other stocks 4–5x 5x
+Exchange limits can lower these, and Legend cuts some caps temporarily around major data releases such as CPI, payrolls and FOMC, and over weekends.
+Weekend locks
+On funded accounts, index, FX and commodity markets accept no new positions from Friday 20:00 ET until Sunday evening; stocks reopen at Sunday 20:00 ET. Positions you already hold stay open. Crypto trades all weekend.
+What gets trades voided or payouts refused
+Offsetting or coordinated hedging : opposite positions across Capital accounts or with outside accounts, including correlated positions used to get around limits.
+Exploiting errors : stale quotes, fills that shouldn't have happened, mistakes in risk limits or payout calculations.
+Latency arbitrage.
+Legend can void trades, reverse simulated profit, and refuse or recover payouts when it finds these. Fast trading, short holds and outside information sources aren't abuse on their own. Some markets may have a minimum hold time.
+Ready to pick an account? See the Legend Capital review or compare every account .
+Questions
+What is the consistency rule on Legend Capital Flex? + During a Flex evaluation, your best single day can be at most 40% of your total evaluation profit. Breaking it doesn't fail the account; it just stops you passing until your total profit grows enough that your best day is 40% or less of it.
+Is Legend Capital's drawdown trailing or static? + It depends on the program. Flex uses a 4% end-of-day trailing max loss. Classic uses a 6% static max loss measured from the starting balance. Instant uses a fixed loss allowance equal to the fee.
+Can I hold trades over the weekend? + Crypto markets trade all weekend. On funded accounts, index, FX and commodity markets lock new positions from Friday 20:00 ET until Sunday evening, and stocks until Sunday 20:00 ET. The lock blocks new positions; it doesn't close the ones you have.
+Can I use bots or automated trading? + Yes, through Legend's supported Capital API endpoints, under the same limits as manual trading. Fast trading and short holding periods aren't treated as abuse on their own.
+Is there a time limit to pass? + Classic has no time limit. Legend's documentation doesn't state a time limit or minimum trading days for Flex evaluations. Instant has no evaluation to pass.
+Ready to try it?
+Open Legend through our link for 5% off your first Capital account. Instant accounts start at $10.
+Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Legend Capital
+Funded accounts from $10
+Code WZEE9PTM : 5% off your first account.
+Get funded on Legend
+Related guides
+Legend Capital review Prices, rules, payouts, and who it suits, with the downsides up front.
+Hyperliquid funded accounts How to trade Hyperliquid markets with a funded account through Legend.
+Crypto prop firm with no evaluation How instant funding works, what it costs, and what to check first.
+Legends Trading An independent guide to Legend Capital funded accounts .
+Site
+Compare funded accounts
+How to get started
+Legend referral code
+FAQ
+About this site
+Guides
+Legend Capital review
+Legend Capital rules explained
+Hyperliquid funded accounts
+Crypto prop firm with no evaluation
+Legal
+Affiliate disclosure
+Risk disclosure
+Privacy
+Terms
+Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Nothing here is financial, investment, legal or tax advice. Legend is not available in the United States, the United Kingdom or sanctioned countries. 18+ only.
+© legendstrading.com

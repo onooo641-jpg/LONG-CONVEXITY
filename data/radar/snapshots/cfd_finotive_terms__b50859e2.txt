@@ -117,7 +117,7 @@ At Finotive Funding, we prioritise providing our traders
 with a reliable and efficient payout experience.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,641,711.01'
+$refs.odometer.textContent = '24,641,815.31'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24641711.01)
+odometer.update(24641815.31)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,30 @@ $
 total payouts
 updated daily
 Verified by
+$2,811.64
+MOHAMMAD A H A A.
+🇰🇼
+200k Finotive Pro
+$2,809.80
+Dennis K.
+🇨🇦
+100k Instant Funding
+$1,090.63
+İLYAS BARAN T.
+🇹🇷
+100k Instant Funding
+$1,920.21
+Ahmed A.
+🇮🇶
+50k Instant Funding
+$1,019.27
+Julio Cesar S.
+🇧🇴
+100k Instant Funding
+$2,817.54
+Majed M.
+🇩🇪
+100k Instant Funding
 $7,861.50
 Ali N.
 🇳🇴
@@ -229,30 +253,6 @@ $1,225.41
 Jimmy N.
 🇨🇦
 100k Instant Funding
-$1,329.67
-Andrii C.
-🇺🇦
-100k Instant Funding
-$1,029.18
-Samuel S.
-🇨🇿
-25k Challenge
-$1,783.50
-Raul P.
-🇲🇽
-100k Instant Funding
-$1,108.30
-Thulang R.
-🇿🇦
-100k Finotive Pro
-$3,654.00
-LIN W.
-🇹🇼
-100k Challenge
-$1,488.46
-Emily Jusbeli R.
-🇨🇱
-50k Instant Funding
 Grow With Us
 Payout Process
 Finotive Pay allows you to choose how you want to receive your payouts, whether it's crypto or fiat. Pick any of the following methods and we will take care of the rest!

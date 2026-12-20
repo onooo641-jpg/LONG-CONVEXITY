@@ -49,10 +49,10 @@ Repeatedly doubling size on new trades after losses is Martingale, even if each 
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 S2F Account
+Depth of Market
 No Martingale
 Contract Limits
 Glossary
-Plan Comparison Overview
 On this page
 What DCA is
 DCA vs Martingale

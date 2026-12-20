@@ -35,7 +35,6 @@ Card payments must be made with a card in your name.
 Google Pay and Apple Pay are available at certain states only.
 Check your Stats tab for the credentials after making a purchase.
 Related Articles
-Can I use someone else's card?
 KYC/AML Policies
 Dispute & Chargeback Abuse Policy
 MyFundedClub - Membership Perks and Rewards
