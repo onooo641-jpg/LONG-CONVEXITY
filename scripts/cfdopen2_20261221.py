@@ -79,5 +79,128 @@ def stage1():
         print(f"  -> {name}: {'KILLED' if (mu < 0.03 or not tt >= 1.0) else 'SURVIVES to Stage 2'}", flush=True)
 
 
+# ------------------------------------------------------------------ Stage 2 (local)
+_G = {"add": ()}
+FP, FP_FUNDED_RISK, FP_FUNDED_LEV = "FunderPro Classic 100K", 0.01, 6.0
+
+
+def frame_cap(recs, rules, lev, risk, cost_mult=1.0):
+    """US100 frame at x1 (CFDREGIME frame_m) with FunderPro's funded 20% margin cap (CFDREGIME Addendum A)."""
+    import scripts.cfdregime_20261221 as RG
+    if _G["firm"] == FP and abs(risk - FP_FUNDED_RISK) < 1e-12:
+        lev = FP_FUNDED_LEV
+    return RG.frame_m(recs, rules, lev, risk, cost_mult)
+
+
+def idx_rows(lo, hi, rules, lev, risk, cm, cv):
+    """The added indices' trades, sized like the US100 trade (risk over the stop S, leverage cap on notional)."""
+    t = _G["T"]
+    t = t[t["index"].isin(_G["add"]) & (t.ent >= lo) & (t.ent < hi)]
+    size = rules["size"]
+    n_r, n_l = risk * size / (t.S * 2.0), lev * size / (t.px * 2.0)
+    n = np.minimum(n_r, n_l)
+    cst = n * 2.0 * t.cost * cm
+    com = 8.0 * n * 2.0 / cv if cv else 0.0        # per-lot commission as BO.comm (one leg)
+    net = n * 2.0 * t.pts - cst - com
+    return pd.DataFrame({"entry_ts": t.ent.dt.tz_localize("UTC"), "exit_ts": t.ex.dt.tz_localize("UTC"),
+                         "mae_usd": n * 2.0 * t.mae, "mfe_usd": n * 2.0 * t.mfe, "gross_pnl": net + cst + com,
+                         "net_pnl": net, "fl_usd": n * 2.0 * t.mae + com, "mmax": n_l / n})
+
+
+def frames_open(n, er, orb, cm, ticks):
+    """CFDLEVER frames_lever, then each index trade joins its New York date's row (L.merge_mm, as the ORB second trade:
+    adverse excursions are summed, so the open-loss checks see both trades)."""
+    import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdlever_20261219 as L
+    tf, te, rules = _G["orig_frames"](n, er, orb, cm, ticks)
+    if not _G["add"] or not len(tf):
+        return tf, te, rules
+    rf, er0, _ = L._G["best"].get(n, (.01, A.SET[n][1], "none"))
+    er = er0 if er is None else er
+    le, lf = BO.levs(n)
+    if n == FP:
+        lf = FP_FUNDED_LEV
+    cv = BO.COMM.get(n, 0.0)
+    lo = tf.entry_ts.min().tz_convert(None).normalize() - pd.Timedelta(days=1)
+    hi = tf.entry_ts.max().tz_convert(None).normalize() + pd.Timedelta(days=1)
+    tf = L.merge_mm(tf, idx_rows(lo, hi, rules, lf, rf, cm, cv))
+    te = L.merge_mm(te, idx_rows(lo, hi, rules, le, er, cm, 0.0))
+    return tf, te, rules
+
+
+def one2(job):
+    import scripts.cfdregime_20261221 as RG
+    n, add = job
+    _G["add"], _G["firm"] = add, n
+    RG.X._G["var"] = ("BASE",)
+    RG._G["mult"], RG._G["cap"] = {}, 9.9
+    r = RG.X.one((n, ("BASE",)))
+    return (n, "+".join(add) or "BASE") + r[2:]
+
+
+def stage2():
+    import ast
+    import multiprocessing as mp
+    import scripts.cfdboost_20261218 as BO
+    import scripts.cfdimprove_20261217 as CI
+    import scripts.cfdlever_20261219 as L
+    import scripts.cfdregime_20261221 as RG
+    import scripts.cfdtick2_20261218 as T2
+    X = RG.X
+    s1 = open("docs/jx_runs/cfdopen2_stage1.txt").read()
+    surv = [nm for nm in IDX if f"-> {nm}: SURVIVES" in s1]
+    print(f"CFDOPEN2 Stage 2: indices surviving Stage 1: {surv or 'none'}")
+    if not surv:
+        return
+    t = pd.read_csv(TRADES, parse_dates=["ent", "ex"])
+    _G["T"] = t
+    BO.setup()
+    L.FINAL.clear()
+    L.FINAL[FP] = "C1.5"
+    CI.leg = lambda *a: T2._tick_on(T2.leg_cs, *a)
+    L._G["best"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                    for ln in open("docs/jx_runs/cfdboost_20261218.txt") if ln.strip().startswith("BEST|")}
+    L._G["lever"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
+                     for ln in open("docs/jx_runs/cfdlever_20261219.txt") if ln.strip().startswith("LEVER|")}
+    L._G["sim"] = L.build_sim()
+    X._G["orig_days"] = CI.days
+    CI.days = X.days_v
+    CI.frame = frame_cap
+    _G["orig_frames"] = L.frames_lever
+    L.frames_lever = frames_open
+    adds = [()] + [(x,) for x in surv] + ([tuple(surv)] if len(surv) > 1 else [])
+    jobs = [(n, a) for n in X.ACCTS for a in adds]
+    with mp.get_context("fork").Pool(4) as p:
+        res = p.map(one2, jobs)
+    R = {}
+    for n, vn, yr, win, cash in res:
+        R.setdefault(n, {})[vn] = (yr, win, cash)
+    train = [str(y) for y in range(2016, 2024)]
+    print("US100 + index trades, NQ 1m bars + Dukascopy 1m, cost x2; choice = best mean of the 3 worst years 2016-23;"
+          " PASS needs 24-26 >= 1.10x BASE, walk-forward 2019-26 >= 1.05x, cash <= 1.25x\n")
+    for n in X.ACCTS:
+        r = R[n]
+        print(n)
+        print(f"   {'variant':18s} {'w3 16-23':>9s} {'16-20':>8s} {'24-26':>8s} {'cash':>7s}   " +
+              " ".join(f"{y[2:]:>6s}" for y in X.YW))
+        for vn, (yr, win, cash) in r.items():
+            print(f"   {vn:18s} {X.w3(yr, train):>9,.0f} {win['16-20']:>8,.0f} {win['24-26']:>8,.0f} {cash:>7,.0f}   " +
+                  " ".join(f"{yr[y] / 1000:>6.1f}" for y in X.YW))
+        ch = max(r, key=lambda vn: (round(X.w3(r[vn][0], train), 6), vn == "BASE"))
+        wf, wb = [], []
+        for y in range(2019, 2027):
+            past = [str(z) for z in range(2016, y)]
+            pick = max(r, key=lambda vn: (round(X.w3(r[vn][0], past), 6), vn == "BASE"))
+            wf.append(r[pick][0][str(y)])
+            wb.append(r["BASE"][0][str(y)])
+        b24, c24 = r["BASE"][1]["24-26"], r[ch][1]["24-26"]
+        ok = (ch != "BASE" and c24 >= 1.10 * b24 and np.mean(wf) >= 1.05 * np.mean(wb)
+              and r[ch][2] <= 1.25 * r["BASE"][2])
+        print(f"   choice {ch}: 24-26 {c24:,.0f} vs BASE {b24:,.0f} ({c24 / b24:.2f}x); walk-forward 2019-26 "
+              f"{np.mean(wf):,.0f} vs {np.mean(wb):,.0f} ({np.mean(wf) / np.mean(wb):.2f}x); cash {r[ch][2]:,.0f} vs "
+              f"{r['BASE'][2]:,.0f} -> {'STAGE 2 PASS' if ok else 'FAIL'}\n")
+
+
 if __name__ == "__main__":
-    {"stage1": stage1}[sys.argv[1]]()
+    {"stage1": stage1, "stage2": stage2}[sys.argv[1]]()
