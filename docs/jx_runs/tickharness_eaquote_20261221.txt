@@ -1,4 +1,4 @@
-TICKHARNESS Addendum B1: harness run 50802444556 EA outputs vs the Python replay with the EA quote rule
+TICKHARNESS Addendum B1: harness run 50808795510 EA outputs vs the Python replay with the EA quote rule
 == a1 (Python A1, h2=0): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 0.0% (EA limit 0.0%, Python 100.0%)  -> ok
@@ -42,29 +42,24 @@ TICKHARNESS Addendum B1: harness run 50802444556 EA outputs vs the Python replay
 == lb60h2 (Python LB60, h2=1): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 100.0% (EA limit 88.0%, Python 88.0%)  -> ok
-  3 exit kind same 93.0%  -> FAIL
-  4 mean R EA +0.3070 vs Python +0.3084: diff -0.0014 (mean |diff| 0.0045)  -> ok
+  3 exit kind same 99.0%  -> ok
+  4 mean R EA +0.3080 vs Python +0.3084: diff -0.0004 (mean |diff| 0.0028)  -> ok
   5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
-  journal events: limit:placed x100; hold:stop/target placed x93; limit:filled x88; flat:hold end: beyond stop x7
+  journal events: limit:placed x100; hold:stop/target placed x94; limit:filled x88; flat:hold end: beyond stop x6
   exit kinds EA (rows) x Python (cols):
     kind_py  close  min1  stop  target
     kind                              
     close       10     0     0       0
-    soft         0     7     0       0
-    stop         0     0    72       0
+    min1         0     6     0       0
+    stop         0     1    72       0
     target       0     0     0      11
-    2024-06-04 d-1 S 19.52 EA limit/soft R -1.266 | py lim 1/min1 R -1.284
-    2024-08-06 d+1 S 37.19 EA limit/soft R -1.114 | py lim 1/min1 R -1.216
-    2025-03-04 d-1 S 34.72 EA limit/soft R -1.757 | py lim 1/min1 R -1.546
-    2025-11-04 d-1 S 34.80 EA limit/soft R -1.327 | py lim 1/min1 R -1.338
-    2026-03-09 d+1 S 49.67 EA limit/soft R -1.006 | py lim 1/min1 R -1.033
-    2026-07-06 d+1 S 68.11 EA limit/soft R -1.125 | py lim 1/min1 R -1.065
-    2026-08-07 d+1 S 56.34 EA limit/soft R -1.200 | py lim 1/min1 R -1.175
+    2026-03-09 d+1 S 49.67 EA limit/stop R -1.007 | py lim 1/min1 R -1.033
+    2026-08-07 d+1 S 56.34 EA limit/min1 R -1.265 | py lim 1/min1 R -1.175
 == lb60h2f (Python LB60, h2=1, #define FAULTS): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 100.0% (EA limit 88.0%, Python 88.0%)  -> ok
   3 exit kind same 99.0%  -> ok
-  4 mean R EA +0.3030 vs Python +0.3084: diff -0.0053 (mean |diff| 0.0123)  -> ok
+  4 mean R EA +0.2998 vs Python +0.3084: diff -0.0085 (mean |diff| 0.0149)  -> ok
   5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
   journal events: hold:stop/target placed x185; limit:placed x100; limit:filled x88; flat:hold end: beyond stop x16; limit:delete FAILED x12
   exit kinds EA (rows) x Python (cols):
@@ -75,8 +70,12 @@ TICKHARNESS Addendum B1: harness run 50802444556 EA outputs vs the Python replay
     stop         0     0    71       0
     target       0     0     0      11
     2024-05-30 d-1 S 18.88 EA market/min1 R -1.611 | py lim 0/stop R -1.102
+    2024-06-04 d-1 S 19.52 EA limit/min1 R -1.368 | py lim 1/min1 R -1.284
+    2024-08-06 d+1 S 37.19 EA limit/min1 R -1.278 | py lim 1/min1 R -1.216
+    2025-03-04 d-1 S 34.72 EA limit/min1 R -1.738 | py lim 1/min1 R -1.546
+    2025-11-04 d-1 S 34.80 EA limit/min1 R -1.284 | py lim 1/min1 R -1.338
     2026-05-05 d+1 S 38.75 EA limit/close R +2.012 | py lim 1/close R +1.934
-    2026-08-07 d+1 S 56.34 EA limit/min1 R -1.265 | py lim 1/min1 R -1.175
+    2026-08-07 d+1 S 56.34 EA limit/min1 R -1.268 | py lim 1/min1 R -1.175
 == lb30c15f (Python LB30_C1.5, h2=0, #define FAULTS): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 98.0% (EA limit 80.0%, Python 78.0%)  -> ok
@@ -125,24 +124,19 @@ TICKHARNESS Addendum B1: harness run 50802444556 EA outputs vs the Python replay
 == lb60h2r (Python LB60, h2=1, #define RESTART_SEC 20): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 100.0% (EA limit 88.0%, Python 88.0%)  -> ok
-  3 exit kind same 93.0%  -> FAIL
-  4 mean R EA +0.3070 vs Python +0.3084: diff -0.0014 (mean |diff| 0.0045)  -> ok
+  3 exit kind same 99.0%  -> ok
+  4 mean R EA +0.3080 vs Python +0.3084: diff -0.0004 (mean |diff| 0.0028)  -> ok
   5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
-  journal events: limit:placed x100; hold:stop/target placed x93; limit:filled x88; flat:hold end: beyond stop x7
+  journal events: limit:placed x100; hold:stop/target placed x94; limit:filled x88; flat:hold end: beyond stop x6
   exit kinds EA (rows) x Python (cols):
     kind_py  close  min1  stop  target
     kind                              
     close       10     0     0       0
-    soft         0     7     0       0
-    stop         0     0    72       0
+    min1         0     6     0       0
+    stop         0     1    72       0
     target       0     0     0      11
-    2024-06-04 d-1 S 19.52 EA limit/soft R -1.266 | py lim 1/min1 R -1.284
-    2024-08-06 d+1 S 37.19 EA limit/soft R -1.114 | py lim 1/min1 R -1.216
-    2025-03-04 d-1 S 34.72 EA limit/soft R -1.757 | py lim 1/min1 R -1.546
-    2025-11-04 d-1 S 34.80 EA limit/soft R -1.327 | py lim 1/min1 R -1.338
-    2026-03-09 d+1 S 49.67 EA limit/soft R -1.006 | py lim 1/min1 R -1.033
-    2026-07-06 d+1 S 68.11 EA limit/soft R -1.125 | py lim 1/min1 R -1.065
-    2026-08-07 d+1 S 56.34 EA limit/soft R -1.200 | py lim 1/min1 R -1.175
+    2026-03-09 d+1 S 49.67 EA limit/stop R -1.007 | py lim 1/min1 R -1.033
+    2026-08-07 d+1 S 56.34 EA limit/min1 R -1.265 | py lim 1/min1 R -1.175
 == a1p (Python A1, h2=0, #define PHASE_MS 1000): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 0.0% (EA limit 0.0%, Python 100.0%)  -> ok
@@ -267,32 +261,31 @@ TICKHARNESS Addendum B1: harness run 50802444556 EA outputs vs the Python replay
 == lb60h2p (Python LB60, h2=1, #define PHASE_MS 1000): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 93.0% (EA limit 89.0%, Python 88.0%)  -> FAIL
-  3 exit kind same 92.0%  -> FAIL
-  4 mean R EA +0.3066 vs Python +0.3084: diff -0.0018 (mean |diff| 0.0438)  -> ok
+  3 exit kind same 97.0%  -> ok
+  4 mean R EA +0.3095 vs Python +0.3084: diff +0.0011 (mean |diff| 0.0418)  -> ok
   5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
   journal events: limit:placed x100; hold:stop/target placed x94; limit:filled x89; flat:hold end: beyond stop x6
   exit kinds EA (rows) x Python (cols):
     kind_py  close  min1  stop  target
     kind                              
     close       10     0     0       0
-    min1         0     0     1       0
-    soft         0     5     0       0
+    min1         0     5     1       0
     stop         0     2    71       0
     target       0     0     0      11
     2024-02-08 d+1 S 23.44 EA market/stop R -1.070 | py lim 1/stop R -1.012
     2024-03-19 d-1 S 24.94 EA limit/stop R -1.019 | py lim 0/stop R -1.120
     2024-05-03 d-1 S 33.72 EA limit/stop R -1.096 | py lim 1/stop R -1.020
     2024-05-30 d-1 S 18.88 EA market/min1 R -1.484 | py lim 0/stop R -1.102
-    2024-06-04 d-1 S 19.52 EA limit/soft R -1.592 | py lim 1/min1 R -1.284
-    2024-08-06 d+1 S 37.19 EA limit/soft R -1.187 | py lim 1/min1 R -1.216
+    2024-06-04 d-1 S 19.52 EA limit/min1 R -1.461 | py lim 1/min1 R -1.284
+    2024-08-06 d+1 S 37.19 EA limit/min1 R -1.113 | py lim 1/min1 R -1.216
     2024-09-19 d-1 S 37.27 EA market/stop R -1.047 | py lim 1/stop R -1.007
     2025-03-03 d+1 S 34.72 EA limit/stop R -1.011 | py lim 1/stop R -1.105
-    2025-03-04 d-1 S 34.72 EA limit/soft R -2.084 | py lim 1/min1 R -1.546
+    2025-03-04 d-1 S 34.72 EA limit/min1 R -1.984 | py lim 1/min1 R -1.546
     2025-04-07 d-1 S 47.84 EA market/stop R -1.067 | py lim 1/stop R -1.017
     2025-04-21 d-1 S 63.72 EA limit/close R +3.272 | py lim 1/close R +3.217
     2025-06-05 d-1 S 32.24 EA limit/stop R -1.150 | py lim 1/stop R -1.051
     2025-09-02 d+1 S 27.45 EA limit/stop R -1.011 | py lim 0/stop R -1.051
-    2025-11-04 d-1 S 34.80 EA limit/soft R -1.221 | py lim 1/min1 R -1.338
+    2025-11-04 d-1 S 34.80 EA limit/min1 R -1.249 | py lim 1/min1 R -1.338
     2026-01-26 d+1 S 29.19 EA limit/close R +2.200 | py lim 1/close R +2.149
     2026-02-20 d+1 S 50.63 EA limit/close R +3.969 | py lim 1/close R +4.033
     2026-03-09 d+1 S 49.67 EA limit/stop R -1.050 | py lim 1/min1 R -1.033
@@ -301,16 +294,16 @@ TICKHARNESS Addendum B1: harness run 50802444556 EA outputs vs the Python replay
     2026-05-06 d+1 S 38.03 EA limit/stop R -1.004 | py lim 0/stop R -1.046
     2026-07-06 d+1 S 68.11 EA limit/stop R -1.016 | py lim 1/min1 R -1.065
     2026-08-06 d+1 S 56.15 EA limit/close R +2.747 | py lim 0/close R +1.932
-    2026-08-07 d+1 S 56.34 EA limit/soft R -1.290 | py lim 1/min1 R -1.175
+    2026-08-07 d+1 S 56.34 EA limit/min1 R -1.275 | py lim 1/min1 R -1.175
 report: limit gain lb60 - a1 per trade: EA +0.0189 R, Python +0.0189 R
-VERDICT (original criteria, 7 runs): FAIL
+VERDICT (original criteria, 7 runs): PASS
 
 == Addendum A
   A1 a1p: criteria 1-5 vs the Python model at equal (1 s) timing -> ok
   A1 lb60p: criteria 1-5 vs the Python model at equal (1 s) timing -> FAIL
   A1 lb30c15p: criteria 1-5 vs the Python model at equal (1 s) timing -> FAIL
   A1 lb60h2p: criteria 1-5 vs the Python model at equal (1 s) timing -> FAIL
-  A2 lb60h2f vs lb60h2: same days and side True, mean R diff -0.0040 (|diff| mean 0.0156), magic/one-a-day True -> ok
+  A2 lb60h2f vs lb60h2: same days and side True, mean R diff -0.0081 (|diff| mean 0.0129), magic/one-a-day True -> ok
   A2 lb30c15f vs lb30c15: same days and side True, mean R diff -0.0129 (|diff| mean 0.0433), magic/one-a-day True -> ok
   A2 lb60h2r vs lb60h2: same days and side True, mean R diff +0.0000 (|diff| mean 0.0000), magic/one-a-day True -> ok
   A3 positions left open at any window end, all runs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> ok
@@ -318,7 +311,7 @@ VERDICT (original criteria, 7 runs): FAIL
     a1       +0.2151 vs +0.2140: +0.0011
     lb60     +0.2340 vs +0.2413: -0.0073
     lb30c15  +0.1944 vs +0.2001: -0.0057
-    lb60h2   +0.3070 vs +0.3066: +0.0004
+    lb60h2   +0.3080 vs +0.3095: -0.0015
   report: limit gain at +1 s, lb60p - a1p: EA +0.0272 R, Python +0.0189 R
 VERDICT (Addendum A): FAIL
-run 50805963778
+run 50808795510
