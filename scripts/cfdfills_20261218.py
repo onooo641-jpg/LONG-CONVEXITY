@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import lzma
 import struct
+import os
 import sys
 import time
 import urllib.error
@@ -34,7 +35,7 @@ NY = "America/New_York"
 US100 = "data/cache/duka1m/USATECHIDXUSD_1m.parquet"
 TCACHE = Path("data/cache/dukatick")
 URL = "https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/{y}/{m:02d}/{d:02d}/{h:02d}h_ticks.bi5"
-START, END = "2024-01-01", "2026-10-31"
+START, END = os.environ.get("CFDFILLS_START", "2024-01-01"), os.environ.get("CFDFILLS_END", "2026-10-31")   # CFDOOS: env override
 LATS = (0.0, 1.0)
 
 
