@@ -70,6 +70,8 @@ Finotive Pro; Finotive 1-Phase is the best profit for its cash.
   Typical firms charge 10-25% of the fee for a split upgrade ($53-132 at WSFunded/FunderPro), well under the limits, so
   these are likely worth taking. Not worth it: FundingPips "On Demand 100%" instead of Bi-Weekly 80% (worse in weak
   years), Funded Squad weekly/on-demand/no-hold add-ons.
+- **Total, one account at each CFD firm:** about $214K/yr (was $232K; Funded Squad's correction), plus about $11K if
+  the WSFunded and FunderPro split add-ons are bought.
 - **Forward paper log:** the CFD rule hit its target on 18 Dec (+8R) and closed +6.3R on 17 Dec (09:50 hold version).
 
 **What changed on 19 Dec (CFDLEVER: every lever left that does not change the signal)**
@@ -183,11 +185,13 @@ Earlier checks already passed:
 ## 3. Waiting on Jx (only he can do these)
 
 1. **Choose the first firm.**
-   - Verified options, by profit on real fills:
-     - **WSFunded Ultra:** $34K/yr on $5.0K cash. One account only.
-     - **Finotive 1-Phase Pro:** $31K on $13.7K. Finotive 1-Phase is $26K on $5.9K. Both are 65% off with HOLIDAY65
-       until 23 Dec, and their strike rules are now read and fit the settings.
-     - **FundingPips Flex:** $22K on only $2.7K.
+   - Verified options, by profit on real fills (2024-26, bot v1.26 settings):
+     - **WSFunded Ultra:** $42K/yr on $7.9K cash ($48K with the 90% split add-on). One account only.
+     - **Finotive 1-Phase Pro:** $39K on $13.7K. Finotive 1-Phase is $36K on $5.9K (best profit for its cash). Both
+       are 65% off with HOLIDAY65 until 23 Dec; their strike rules are read and fit the settings.
+     - **FunderPro Classic:** $33K on $6.5K ($38K with the 90/10 split add-on). The only one that allows a VPS.
+     - **FundingPips Flex:** $26K on only $2.7K.
+   - Skip Funded Squad (now $6.4K/yr after its real rules).
    - Hola: only if the checkout shows Malaysia and a US100 contract size of 10 (MT5 symbol spec). Otherwise skip it.
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
    during US summer time).
