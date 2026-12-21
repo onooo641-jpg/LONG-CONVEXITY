@@ -1,8 +1,15 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
+
+## Ready-made settings files (new 21 Dec)
+`00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
+`wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100
+M1 chart, Inputs tab, **Load**, pick the file. Check the symbol's contract size first (Hola: see the note in the
+dashboard). If Z or another CFD bot runs on the same PC, set `InpLinkOn` = true. Regenerate with
+`uv run python -m scripts.cfd_presets` after any setting change.
 
 ## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
 Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from

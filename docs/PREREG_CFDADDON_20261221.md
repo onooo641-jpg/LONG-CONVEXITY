@@ -47,3 +47,22 @@ Adopted results are re-run once and must be identical.
 ## Outputs
 `docs/jx_runs/cfdaddon_20261221.txt`, ledger row CFDADDON, CANDIDATES/NOTES_JX, `00_JX_START_HERE` dashboard and
 bot-setup pages. Code: `scripts/cfdaddon_20261221.py`.
+
+## Addendum A (2026-12-21, after run 1, before any Funded Squad re-run): Funded Squad rules corrected from its official page
+Run 1 (`docs/jx_runs/cfdaddon_20261221_run1.txt`) priced Funded Squad on the old model. The official One-Step Lite page
+(render cfd80, intercom article 17013649, "updated over 3 weeks ago") shows the model was wrong on five points:
+1. Profit split **80%** (100% with add-on); the model had 90%.
+2. **Daily Profit Limit: $3,000 per trading day on funded accounts; profit above it is deducted** (not a breach). The
+   model had no cap. At 1% risk a target day makes 8% = $8,000.
+3. Minimum 3 trading days of >= 0.5% profit each: in Phase 1 before passing, and before each reward.
+4. Fee refunded after the **second** approved payout (model: no refund).
+5. Minimum payout $100.
+Unchanged and already modelled: 8% target, 3% daily, 7% static, 1.5% funded floating-risk rule, 60 s hold.
+Fix: the simulator counts qualifying days (>= 0.5%) for the challenge pass and for bi-weekly/weekly rewards (it already
+did for on-demand); Funded Squad rules = split 0.8, funded day cap 3%, 3 qualifying days in both phases, refund after 2
+payouts, minimum payout 0.1%. The other six accounts use the same simulator and must reproduce CFDFINAL2 exactly.
+Because the cap changes what funded size is sensible, Funded Squad's **funded risk** is re-chosen the CFDBOOST way:
+{0.25, 0.375, 0.5, 0.75, 1.0}% (challenge risk stays 2.5%, which has no cap), picked on the mean of the 3 worst years
+2016-23 at cost x2 on bars, then reported on 2024-26 and 2016-20. Funded Squad's add-ons are re-priced at the chosen
+funded risk with the corrected rules; Rewards on Demand = 3 qualifying days and $100 minimum (now from the page, no
+longer assumed). The dashboard row for Funded Squad is replaced by the corrected figure.
