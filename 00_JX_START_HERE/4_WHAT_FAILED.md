@@ -54,3 +54,5 @@ More detail on the non-prop ideas:
 - [`HANDOFF_NONPROP.md`](../docs/HANDOFF_NONPROP.md)
 - [`RADAR_RESULTS_SUMMARY.md`](../docs/RADAR_RESULTS_SUMMARY.md)
 - [`NOTES_NONPROP.md`](../docs/NOTES_NONPROP.md)
+
+| Partial profit-taking and an extra last-half-hour trade (21 Dec, from your pasted list) | Both lose at every CFD firm: taking part of the profit early cuts the big trend days the bot lives on; the afternoon trade adds losses and needs more cash. Every version below today's settings in 2024-26. |
