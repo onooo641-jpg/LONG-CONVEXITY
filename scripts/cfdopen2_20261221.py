@@ -35,12 +35,26 @@ def pseudo_bars(df, tz, open_m, flat_m):
     return b.reset_index(drop=True)
 
 
+COVER = {}
+
+
 def stage1():
     import scripts.cfdbest_20261217 as B
     import scripts.cfdscale_20261217 as SC
     rows = []
     for name, (ins, tz, om, fm) in IDX.items():
-        df = pd.read_parquet(f"{os.environ.get('CFDOPEN2_CACHE', 'data/cache/duka1m')}/{ins}_1m.parquet")
+        try:
+            df = pd.read_parquet(f"{os.environ.get('CFDOPEN2_CACHE', 'data/cache/duka1m')}/{ins}_1m.parquet")
+        except FileNotFoundError:
+            print(f"  {name}: no data file", flush=True)
+            continue
+        # data-coverage guard (mechanical): share of Monday-Friday dates with data, per year 2016-23
+        have = set(df.ts.dt.tz_convert(tz).dt.date) if df.ts.dt.tz is not None else set(df.ts.dt.date)
+        cov = {}
+        for y in range(2016, 2024):
+            wd = pd.bdate_range(f"{y}-01-01", f"{y}-12-31").date
+            cov[y] = sum(d in have for d in wd) / len(wd)
+        COVER[name] = cov
         b = pseudo_bars(df, tz, om, fm)
         st, arrs, M = B.family_setups(b)
         spread = b.spread.to_numpy(float)
@@ -76,6 +90,12 @@ def stage1():
               f"  median cost/S {np.median(ins.cost / ins.S):.3f}   | 2024-26 n {len(oos)} mean R x2 {oos.R2.mean():+.3f}")
         out.append("  per year (cost x2): " + "  ".join(f"{y}:{v:+.2f}" for y, v in g.groupby("yr").R2.mean().items()))
         print("\n".join(out))
+        cov = COVER.get(name, {})
+        low = {y: c for y, c in cov.items() if c < 0.90}
+        print("  data coverage 2016-23 (weekdays with data): " + "  ".join(f"{y}:{c:.0%}" for y, c in cov.items()))
+        if low or len(cov) < 8:
+            print(f"  -> {name}: INCOMPLETE DATA (years under 90%: {sorted(low)}); no verdict, fetch again", flush=True)
+            continue
         print(f"  -> {name}: {'KILLED' if (mu < 0.03 or not tt >= 1.0) else 'SURVIVES to Stage 2'}", flush=True)
 
 

@@ -7,6 +7,7 @@ Run: uv run python -m scripts.fetch_duka1m_20261215 XAUUSD LIGHTCMDUSD
 import lzma
 import struct
 import sys
+import os
 import time
 import urllib.error
 import urllib.request
@@ -21,12 +22,15 @@ UA = {"User-Agent": "Mozilla/5.0"}
 DIV = {"XAUUSD": 1000.0, "LIGHTCMDUSD": 1000.0, "USATECHIDXUSD": 1000.0,
        "DEUIDXEUR": 1000.0, "GBRIDXGBP": 1000.0, "JPNIDXJPY": 1000.0}  # CFDOPEN2 probe: GBR 7,745.7, JPN 38,636.5  # US100: checked by the CFDVERIFY price sanity print
 START, END = "2016-01-01", "2026-11-30"
+DEADLINE = float(os.environ.get("DUKA_DEADLINE", "inf"))  # epoch seconds; set by Actions jobs with a time limit
 
 
 def day(ins, side, dd):
     f = CACHE / f"{ins}_{side}_{dd:%Y%m%d}.npy"
     if f.exists():
         return np.load(f)
+    if time.time() > DEADLINE:  # past the job's deadline: stop fetching so the partial table is still written
+        return None
     url = f"https://datafeed.dukascopy.com/datafeed/{ins}/{dd.year}/{dd.month - 1:02d}/{dd.day:02d}/{side}_candles_min_1.bi5"
     raw, st = b"", None
     for k in range(10):
@@ -70,7 +74,7 @@ def build(ins, workers=3, start=START, end=END, out=None, weekdays=False):
                     got.append(r)
                 if i % 500 == 0:
                     print(f"  {ins} {side} {i}/{len(days)} {time.time() - t0:.0f}s missing {miss}", flush=True)
-        a = np.concatenate(got)
+        a = np.concatenate(got) if got else np.zeros((0, 6))
         sides[side] = pd.DataFrame(a[:, :5], columns=["t", "open", "close", "low", "high"]).set_index("t")
         print(f"  {ins} {side}: {len(a)} minutes, missing days {miss}", flush=True)
     bid, ask = sides["BID"], sides["ASK"]

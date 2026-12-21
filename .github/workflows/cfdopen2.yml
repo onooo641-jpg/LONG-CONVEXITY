@@ -38,6 +38,7 @@ jobs:
       - run: |
           set -- ${{ matrix.span }}
           mkdir -p chunks
+          export DUKA_DEADLINE=$(( $(date +%s) + 245*60 ))  # stop fetching new days before the limit; partial table is written
           timeout 270m uv run python -m scripts.fetch_duka1m_20261215 --chunk ${{ matrix.ins }} $1 $2 chunks/${{ steps.tag.outputs.t }}.parquet weekdays 2>&1 | grep -v '^warning:' | grep -E "missing days|wrote|Traceback|Error|/" | tail -40 || true
           ls -la chunks
       - uses: actions/cache/save@v4

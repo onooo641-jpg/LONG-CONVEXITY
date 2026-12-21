@@ -64,3 +64,10 @@ choice is not BASE and 2024-26 >= 1.10x BASE, walk-forward 2019-26 >= 1.05x BASE
 
 **Runs:** Stage 1 by `.github/workflows/cfdopen2.yml` (`uv run python -u -m scripts.cfdopen2_20261221 stage1`);
 Stage 2 `uv run python -u -m scripts.cfdopen2_20261221 stage2` -> `docs/jx_runs/cfdopen2_stage2.txt`.
+
+## Addendum (2026-12-21, mechanical, before any Stage 1 result)
+The first fetch run hit Dukascopy rate limits (HTTP 429) and every slice ran into the 270-minute limit before writing its
+table. Fixes, no rule change: each fetch job now stops requesting new days at 245 minutes and writes what it has (days
+already fetched are cached and resumed by the next run); Stage 1 prints, per index, the share of Monday-Friday dates with
+data for each year 2016-23 and gives **no verdict** for an index with any year under 90% coverage ("INCOMPLETE DATA, fetch
+again"). The kill rule, costs and Stage 2 are unchanged.
