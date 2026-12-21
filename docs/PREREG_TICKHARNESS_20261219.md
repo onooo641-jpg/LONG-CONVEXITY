@@ -116,3 +116,36 @@ the limit gain lb60p - a1p. If FunderPro's limit + soft stop loses more than 0.0
 its figure depends on order timing and that the demo's first 20 fills decide it.
 
 If A1 fails, the gap is not only timing: the limit and soft-stop settings go back to market entry until it is found.
+
+## Addendum B (2026-12-21, written after run 50802444556, before CFDQUOTE runs)
+
+**Run 2 (Addendum A) result, kept on record: FAIL.** Market entry at +1 s matches the model (a1p diff -0.001 R). The
+limit runs at +1 s match the model's money for LB60 (diff -0.003 / -0.006 R) but miss criterion 2 by one day (94%)
+and lb60h2p misses 3 (93%). FunderPro's lb30c15p is still -0.030 R/trade (criteria 2-4 fail). A2 (fault and
+restart runs vs their twins) and A3 (nothing ever left open, all 11 runs) pass.
+
+**Cause found:** the +1 s timer still is not the model's quote rule. The model takes the FIRST tick at or after each
+decision time (+1 s); the EA (and a real terminal) uses the LAST tick at or before it. A Python replay with the EA's rule
+(`CFDLEVER_QUOTE=prev`: 0 s delay, last tick at or before every decision: entry quote, limit expiry, hold end, soft
+exit, flat) reproduces the MT5 EA exactly on the days traced by hand: 2024-01-26 FunderPro setting -1.004 R (EA
+-1.004), 2024-03-19 LB60 market fallback -1.120 (EA -1.120) and FunderPro setting -1.071 (EA -1.071). With a stop that
+acts on a 1-minute close, a one-tick anchor difference flips knife-edge days (2026-10-05: model +4.16 R, EA -0.98 R).
+
+**CFDQUOTE (new run):** the CFDLEVER tick replay (all 15 variants, 2024-26, same trades, same tick cache) with the EA
+quote rule -> `data/public/cfdlever_us100_eaquote.csv`, `docs/jx_runs/cfdquote_ticks_20261221.txt`.
+
+**Decisions (fixed now):**
+- **B1, logic check:** the run-2 EA outputs at the EA's own timing (a1, lb60, lb30c15, lb60h2) against the EA-rule
+  replay on the same 100 days pass the original criteria 1-5
+  (`docs/jx_runs/tickharness_eaquote_20261221.txt`). If B1 fails, every limit and soft-stop setting goes back to plain
+  market entry until the cause is found.
+- **B2, limit entry:** the CFDLEVER L4 selection (`l4()`, rule unchanged: pick on 2024, keep only if it beats market
+  in 2025-26, account adopts at >= 1.05x real-fill $/yr) is re-run on the EA-rule replay
+  (`CFDLEVER_OUT=data/public/cfdlever_us100_eaquote.csv uv run python -u -m scripts.cfdlever_20261219 --l4`). An account
+  keeps `InpLimitSec` only if it is adopted again; otherwise its preset goes to 0.
+- **B3, soft stop (FunderPro C1.5, Finotive 1-Phase C1.25):** on the EA-rule replay, the market-entry soft-stop
+  variant's 2024-26 mean R per trade for the firm's rule and hold must be >= the intrabar-stop A1's. Otherwise
+  `InpSoftStopH` goes to 0 for that firm. (Weaker than the original 1.10x $/yr bar; it only asks whether the soft stop
+  still does not lose under the EA's quote rule.)
+- Changed settings are re-priced with the same firm simulator before the dashboard changes; re-run once for
+  identical output.
