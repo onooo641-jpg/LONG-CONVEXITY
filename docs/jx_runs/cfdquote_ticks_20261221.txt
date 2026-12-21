@@ -1,0 +1,54 @@
+CFDLEVER L4 limit-entry tick replay, Dukascopy US100, 2024-01-02 .. 2026-10-30, trades 2190, latency 1 s
+
+OD575 h2=0: n 730  (2024 n 259)
+   A1         mean R all +0.2234  2024 +0.4127  2025-26 +0.1193  limit filled 100%
+   LB30       mean R all +0.2268  2024 +0.4208  2025-26 +0.1201  limit filled 84%
+   LB60       mean R all +0.2520  2024 +0.4607  2025-26 +0.1372  limit filled 89%
+   LM30       mean R all +0.2265  2024 +0.4339  2025-26 +0.1124  limit filled 91%
+   LM60       mean R all +0.2382  2024 +0.4368  2025-26 +0.1290  limit filled 94%
+   A1_C1.25   mean R all +0.1999  2024 +0.3741  2025-26 +0.1041  limit filled 100%
+   LB30_C1.25 mean R all +0.1889  2024 +0.3807  2025-26 +0.0835  limit filled 84%
+   LB60_C1.25 mean R all +0.2019  2024 +0.3875  2025-26 +0.0998  limit filled 89%
+   LM30_C1.25 mean R all +0.2006  2024 +0.3935  2025-26 +0.0945  limit filled 91%
+   LM60_C1.25 mean R all +0.2136  2024 +0.3993  2025-26 +0.1115  limit filled 94%
+   A1_C1.5    mean R all +0.2351  2024 +0.4610  2025-26 +0.1108  limit filled 100%
+   LB30_C1.5  mean R all +0.2336  2024 +0.4997  2025-26 +0.0873  limit filled 84%
+   LB60_C1.5  mean R all +0.2354  2024 +0.4742  2025-26 +0.1041  limit filled 89%
+   LM30_C1.5  mean R all +0.2353  2024 +0.4772  2025-26 +0.1024  limit filled 91%
+   LM60_C1.5  mean R all +0.2492  2024 +0.4851  2025-26 +0.1195  limit filled 94%
+
+OD575 h2=1: n 730  (2024 n 259)
+   A1         mean R all +0.2245  2024 +0.4048  2025-26 +0.1254  limit filled 100%
+   LB30       mean R all +0.2274  2024 +0.4117  2025-26 +0.1260  limit filled 84%
+   LB60       mean R all +0.2520  2024 +0.4527  2025-26 +0.1416  limit filled 89%
+   LM30       mean R all +0.2272  2024 +0.4249  2025-26 +0.1185  limit filled 91%
+   LM60       mean R all +0.2393  2024 +0.4287  2025-26 +0.1351  limit filled 94%
+   A1_C1.25   mean R all +0.2089  2024 +0.3719  2025-26 +0.1193  limit filled 100%
+   LB30_C1.25 mean R all +0.1996  2024 +0.3818  2025-26 +0.0994  limit filled 84%
+   LB60_C1.25 mean R all +0.2120  2024 +0.3886  2025-26 +0.1148  limit filled 89%
+   LM30_C1.25 mean R all +0.2107  2024 +0.3927  2025-26 +0.1106  limit filled 91%
+   LM60_C1.25 mean R all +0.2237  2024 +0.3983  2025-26 +0.1277  limit filled 94%
+   A1_C1.5    mean R all +0.2344  2024 +0.4596  2025-26 +0.1106  limit filled 100%
+   LB30_C1.5  mean R all +0.2359  2024 +0.5032  2025-26 +0.0889  limit filled 84%
+   LB60_C1.5  mean R all +0.2365  2024 +0.4771  2025-26 +0.1042  limit filled 89%
+   LM30_C1.5  mean R all +0.2371  2024 +0.4788  2025-26 +0.1042  limit filled 91%
+   LM60_C1.5  mean R all +0.2500  2024 +0.4860  2025-26 +0.1203  limit filled 94%
+
+OD590 h2=1: n 730  (2024 n 259)
+   A1         mean R all +0.0706  2024 +0.2762  2025-26 -0.0425  limit filled 100%
+   LB30       mean R all +0.0571  2024 +0.2091  2025-26 -0.0264  limit filled 86%
+   LB60       mean R all +0.0414  2024 +0.1891  2025-26 -0.0398  limit filled 90%
+   LM30       mean R all +0.0551  2024 +0.2100  2025-26 -0.0301  limit filled 92%
+   LM60       mean R all +0.0395  2024 +0.1880  2025-26 -0.0421  limit filled 94%
+   A1_C1.25   mean R all +0.0773  2024 +0.2526  2025-26 -0.0191  limit filled 100%
+   LB30_C1.25 mean R all +0.0618  2024 +0.1829  2025-26 -0.0048  limit filled 86%
+   LB60_C1.25 mean R all +0.0626  2024 +0.2049  2025-26 -0.0156  limit filled 90%
+   LM30_C1.25 mean R all +0.0529  2024 +0.1642  2025-26 -0.0083  limit filled 92%
+   LM60_C1.25 mean R all +0.0531  2024 +0.1849  2025-26 -0.0193  limit filled 94%
+   A1_C1.5    mean R all +0.0773  2024 +0.2598  2025-26 -0.0231  limit filled 100%
+   LB30_C1.5  mean R all +0.0722  2024 +0.2240  2025-26 -0.0113  limit filled 86%
+   LB60_C1.5  mean R all +0.0794  2024 +0.2411  2025-26 -0.0095  limit filled 90%
+   LM30_C1.5  mean R all +0.0644  2024 +0.2055  2025-26 -0.0132  limit filled 92%
+   LM60_C1.5  mean R all +0.0713  2024 +0.2226  2025-26 -0.0119  limit filled 94%
+
+run 50805963778, quote rule prev, parts: part_0.csv part_1.csv part_10.csv part_11.csv part_12.csv part_13.csv part_14.csv part_15.csv part_16.csv part_17.csv part_18.csv part_19.csv part_2.csv part_3.csv part_4.csv part_5.csv part_6.csv part_7.csv part_8.csv part_9.csv 
