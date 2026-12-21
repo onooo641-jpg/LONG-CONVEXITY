@@ -1,4 +1,4 @@
-# What failed, and why (updated 2026-12-19)
+# What failed, and why (updated 2026-12-21)
 
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
@@ -13,6 +13,9 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | Jx's own session ORB streams | Pass only at FundedHero | Fail elsewhere because of consistency, activity or stacking rules (#822-#847). |
 | CFD bot extras: trend-day filters (CFDTREND), break-even/trailing exits and other markets (CFDMORE) | Fail | Trend days can't be picked in advance. Cutting trend days short loses the big winners. S&P/Dow were worse than Nasdaq. |
 | CFD levers, 19 Dec (CFDLEVER): withholding payouts until bigger, risk that follows the account's cushion, more risk after wins, an ORB second trade on the same account, higher challenge risk (except Funded Squad) | Fail | Each either lowered profit on real fills or needed much more cash. The ORB second trade doubled losing days. |
+| FundingPips "On Demand 100%" reward cycle instead of Bi-Weekly 80% (CFDADDON, 21 Dec) | Fail | Same profit in 2024-26 (1.01x) but much worse in 2016-20 ($13.6K vs $18.5K) and slower first payouts: its 35% consistency rule blocks payouts after a big target day. Weekly 60% is worse still. |
+| **Funded Squad at $24.5K/yr** (CFDADDON Addendum A, 21 Dec) | Corrected to $6.4K | Its official page (read 21 Dec) shows an 80% split (the model had 90%) and a $3,000/day profit cap on funded accounts: our target days make $8,000 at 1% risk, the rest is deducted. Re-priced on its real rules with funded risk 0.375%: $6.4K/yr ($9.5K with the 100% split add-on). Now the weakest CFD firm. |
+| Funded Squad add-ons other than the 100% split (weekly rewards, rewards on demand, no-hold alone) | Not worth buying | Weekly/on-demand add almost nothing under the $3K cap; removing the hold helps 2024-26 but loses money in 2016-20. |
 | More size after losses ("recover") | **Banned, not used** | It would add 11-29%, but Finotive's terms (§7.26) call "increasing volume after a loss" gambling, FunderPro and WSFunded ban martingale, and FundingPips asks for at most 1% risk per trade idea. |
 | FundingPips 1-Step Labs (CFDLABS) | Fail | A 1% daily loss limit that counts open losses doesn't fit a strategy that loses about 80% of its trades. |
 

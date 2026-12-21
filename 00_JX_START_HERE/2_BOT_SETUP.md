@@ -26,7 +26,9 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; **`InpLimitSec` 30**, CFDLEVER) | 935 | 1.5 | 0 | 32,950 (real fills) | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 30,996 (real fills) | 14,569 |
 | FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,104 (real fills) | 2,664 |
-| Funded Squad 1-Step Lite (**`InpF` 0.15 since CFDCOST2, 18 Dec**) | 950 | **2.5** (CFDLEVER) | 60 | 24,533 (real cost x2) | 9,541 |
+| Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |
+
+**Add-ons at checkout (CFDADDON, 21 Dec):** FunderPro 90/10 split: buy if it costs under $270 per account; WSFunded 90% split: under $235. FundingPips: keep the Bi-Weekly 80% reward cycle (On Demand 100% is worse in weak years). Funded Squad 100% split (official: 20% of the fee, ~$146): worth it if you use Funded Squad at all.
 
 Never add size after losses: Finotive (§7.26), FunderPro and WSFunded treat it as gambling/martingale (CFDLEVER
 Addendum A). With `InpLimitSec` on, the journal shows "limit placed", then "limit filled" or "limit unfilled after N s:

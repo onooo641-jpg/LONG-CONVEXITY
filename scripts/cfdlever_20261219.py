@@ -164,12 +164,13 @@ def sizer_fn(kind, rf, cap):
     return m
 
 
-def build_sim():
-    """firm_sim2 copy with a per-trade funded multiplier (F['sizer'], capped by the trade's leverage room 'mmax')."""
+def build_sim(fsrc=None):
+    """firm_sim2 copy with a per-trade funded multiplier (F['sizer'], capped by the trade's leverage room 'mmax').
+    fsrc: optional patched firm_sim source (CFDADDON Addendum A); default = the engine's own."""
     import inspect
     import scripts.cfddeep_firm_20261217 as FM
     import scripts.cfdimprove_20261217 as CI
-    src = inspect.getsource(FM.firm_sim)
+    src = fsrc or inspect.getsource(FM.firm_sim)
     src = src.replace("def firm_sim(t, F, lo, hi, cm=1.0, events=False):",
                       "def firm_sim3(t, F, lo, hi, cm=1.0, events=False, te=None):")
     old = "    fl = mae + cm * cost\n"

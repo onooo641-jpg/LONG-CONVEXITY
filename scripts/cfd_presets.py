@@ -24,7 +24,7 @@ FIRMS = {
                   {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),
     "hola": ("Hola Prime 1-Step Fly", 935, 1.5, 2.0, 0, 0, 0.0, 0.125, {}, 6020005),
     "fundingpips": ("FundingPips 1-Step Flex", 935, 1.0, 1.5, 0, 0, 0.0, 0.125, {}, 6020006),
-    "fundedsquad": ("Funded Squad 1-Step Lite", 950, 1.0, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),
+    "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",

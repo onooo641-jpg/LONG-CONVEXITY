@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 2026-12-19)
+# DASHBOARD: start here (updated 2026-12-21)
 
 This is the one page to open first. It shows what works, the numbers, what still has to be checked before real money,
 and what is waiting on Jx. Everything else in the repo is supporting detail or history.
@@ -31,13 +31,13 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | FunderPro Classic ⬆ | CFD | 32,950 | 16,038 | 6,468 | 5.1x | 72 / 181 | 1,617 | 4,185 | 0% |
 | Hola Prime 1-Step Fly ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 65 / 212 | 1,332 | 3,066 | 0% |
-| Funded Squad 1-Step Lite ⬆ | CFD | 24,533 | 26,251 | 9,541 | 2.6x | 61 / 157 | 2,552 | 6,302 | 0% |
+| Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
 | Topstep 50K (baseline) | Futures | 2,197 | | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
 
-⬆ = settings improved 19 Dec. CFD rows are sorted by $/yr and are all at the bot v1.25 settings (every column
+⬇ = corrected down 21 Dec (Funded Squad's official $3,000/day profit cap and 80% split, see below). ⬆ = settings improved 19 Dec. CFD rows are sorted by $/yr and are all at the bot v1.25 settings (every column
 re-run 19 Dec, re-run identical). Best for least cash: FundingPips. Most profit: WSFunded (one account only), then
 Finotive Pro; Finotive 1-Phase is the best profit for its cash.
 
@@ -45,6 +45,32 @@ Finotive Pro; Finotive 1-Phase is the best profit for its cash.
 - **Most cash needed:** the deepest hole between 2021 and 2026.
 - **Typical / unlucky:** the median start and the 90th-percentile start.
 - **Never paid:** the share of starts still unpaid by October 2026.
+
+**What changed on 21 Dec**
+- **Bot v1.26 (safer order handling).** An outside review you pasted listed 7 failure paths in v1.25; all 7 were real
+  and are fixed: every trade call now checks the server's answer and retries (stop/target placement, hold-end close,
+  soft-stop close, limit cancel); after a restart the bot keeps its magic number (before, a restart during the limit's
+  60 s could have left a position the bot did not manage) and tells the link a resting limit is open; a failed margin
+  check skips the day; the spread is re-checked after the link wait. No rule change. Compiles 0 errors, 0 warnings.
+- **Ready-made settings files:** `00_JX_START_HERE/presets/` has a challenge and a funded `.set` file for each firm
+  (MT5 Inputs tab -> Load). See the bot setup page.
+- **Funded Squad corrected down: $24.5K -> $6.4K/yr.** Its official page shows an 80% split (the model had 90%) and a
+  $3,000/day profit cap on funded accounts (our target days make $8,000 at 1% risk; the excess is deducted). Re-priced on
+  its real rules (funded risk 0.375%). It is now the weakest CFD firm; skip it. The other six rows are unchanged
+  (reproduced exactly).
+- **Add-ons worth buying at checkout (CFDADDON).** Prices are only shown at checkout, so here is the most each is worth
+  per account bought (the lower of 2024-26 and 2016-20):
+
+  | Firm | Add-on | $/yr with it | Buy if it costs under |
+  |---|---|---|---|
+  | WSFunded Ultra | 90% split (third-party source) | 42,050 -> **48,297** (+15%) | $235 |
+  | FunderPro Classic | 90/10 split (official) | 32,950 -> **37,773** (+15%) | $270 |
+  | Funded Squad | 100% split (official, ~20% of fee = ~$146) | 6,418 -> 9,484 | $338 |
+
+  Typical firms charge 10-25% of the fee for a split upgrade ($53-132 at WSFunded/FunderPro), well under the limits, so
+  these are likely worth taking. Not worth it: FundingPips "On Demand 100%" instead of Bi-Weekly 80% (worse in weak
+  years), Funded Squad weekly/on-demand/no-hold add-ons.
+- **Forward paper log:** the CFD rule hit its target on 18 Dec (+8R) and closed +6.3R on 17 Dec (09:50 hold version).
 
 **What changed on 19 Dec (CFDLEVER: every lever left that does not change the signal)**
 - **Limit-order entry (bot v1.25), adopted at WSFunded, Finotive Pro and FunderPro.** Instead of buying at the ask, the
