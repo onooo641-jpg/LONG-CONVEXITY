@@ -1,0 +1,8 @@
+base: v2 start, head 73392265
+base: loaded 64205 cached positions
+base: recalibrated 950 cached positions
+base: positions ready: 64205 users, 17988 with debt
+base: reopened 294 recorded unhealthy episodes
+base: head 73394328 cycles 36 debtors 17992 cand 333 last_cycle 11601 ms rpc ok/err 397/None
+base: head 73395869 cycles 72 debtors 17993 cand 332 last_cycle 6781 ms rpc ok/err 697/1
+base: head 73397375 cycles 108 debtors 17994 cand 332 last_cycle 11862 ms rpc ok/err 1000/2
