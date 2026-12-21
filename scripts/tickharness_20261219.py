@@ -77,6 +77,29 @@ def write_sources(out: Path) -> None:
     print("wrote sources for", ", ".join(RUNS))
 
 
+def day_hours(day: str) -> list[pd.Timestamp]:
+    a = pd.Timestamp(f"{day} 09:29:00", tz=NY).tz_convert("UTC")
+    z = pd.Timestamp(f"{day} 16:00:30", tz=NY).tz_convert("UTC")
+    return list(pd.date_range(a.floor("h"), z.floor("h"), freq="h"))
+
+
+def fetch_slice(i: int, n: int, days_csv: str, outdir: str) -> None:
+    """Parallel fetch job i of n: download its days' tick hours (CFDFILLS cache) and copy them to outdir."""
+    import shutil
+    days = sorted(pd.read_csv(days_csv).date)[i::n]
+    out = Path(outdir)
+    out.mkdir(parents=True, exist_ok=True)
+    miss = 0
+    for day in days:
+        for h in day_hours(day):
+            if C.fetch_hour(h) is None:
+                miss += 1
+                continue
+            f = C.TCACHE / f"US100_{h:%Y%m%d%H}.npy"
+            shutil.copy(f, out / f.name)
+    print(f"slice {i}/{n}: days {len(days)}, unanswered hours {miss}")
+
+
 def prep(outdir: str) -> None:
     out = Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -87,6 +110,14 @@ def prep(outdir: str) -> None:
             early.add(ln.replace(".", "-"))
     days = sample_days(early)
     pd.DataFrame({"date": days}).to_csv(out / "days.csv", index=False)
+    write_sources(out / "src")
+    print(f"days {len(days)} {days[0]} .. {days[-1]}")
+
+
+def pack(outdir: str) -> None:
+    """Binary tick file for the harness from the tick cache (filled by the fetch jobs)."""
+    out = Path(outdir)
+    days = sorted(pd.read_csv(out / "days.csv").date)
     blocks, nt, miss = [], 0, 0
     for day in days:
         a = pd.Timestamp(f"{day} 09:29:00", tz=NY).tz_convert("UTC")
@@ -113,8 +144,7 @@ def prep(outdir: str) -> None:
         blocks.append(np.r_[np.array([-1, start, end, len(tk)], np.int32), body.ravel()])
         nt += len(tk)
     np.concatenate(blocks).astype("<i4").tofile(out / "us100_ticks.bin")
-    print(f"days {len(days)} {days[0]} .. {days[-1]}; ticks {nt}; unanswered hours {miss}")
-    write_sources(out / "src")
+    print(f"packed days {len(days)}; ticks {nt}; unanswered hours {miss}")
 
 
 def srv_ms_to_ny(ms: pd.Series) -> pd.Series:
@@ -199,6 +229,10 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--prep":
         prep(a[1])
+    elif a[0] == "--fetch":
+        fetch_slice(int(a[1]), int(a[2]), a[3], a[4])
+    elif a[0] == "--pack":
+        pack(a[1])
     elif a[0] == "--sources":
         write_sources(Path(a[1]))
     elif a[0] == "--compare":

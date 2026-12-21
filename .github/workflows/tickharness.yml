@@ -15,7 +15,7 @@ concurrency:
 jobs:
   prep:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,109 +57,8 @@ jobs:
           path: data/cache/duka1m
           key: us100-days-2026-07-01_2026-10-31-none
           restore-keys: us100-days-2026-07-01_2026-10-31-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s0of20-none
-          restore-keys: us100-ticks-s0of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s1of20-none
-          restore-keys: us100-ticks-s1of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s2of20-none
-          restore-keys: us100-ticks-s2of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s3of20-none
-          restore-keys: us100-ticks-s3of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s4of20-none
-          restore-keys: us100-ticks-s4of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s5of20-none
-          restore-keys: us100-ticks-s5of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s6of20-none
-          restore-keys: us100-ticks-s6of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s7of20-none
-          restore-keys: us100-ticks-s7of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s8of20-none
-          restore-keys: us100-ticks-s8of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s9of20-none
-          restore-keys: us100-ticks-s9of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s10of20-none
-          restore-keys: us100-ticks-s10of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s11of20-none
-          restore-keys: us100-ticks-s11of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s12of20-none
-          restore-keys: us100-ticks-s12of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s13of20-none
-          restore-keys: us100-ticks-s13of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s14of20-none
-          restore-keys: us100-ticks-s14of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s15of20-none
-          restore-keys: us100-ticks-s15of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s16of20-none
-          restore-keys: us100-ticks-s16of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s17of20-none
-          restore-keys: us100-ticks-s17of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s18of20-none
-          restore-keys: us100-ticks-s18of20-
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/cache/dukatick
-          key: us100-ticks-s19of20-none
-          restore-keys: us100-ticks-s19of20-
       - run: |
           mkdir -p chunks
-          ls data/cache/dukatick | wc -l
           for r in "2023-07-01 2023-12-31" "2024-01-01 2024-06-30" "2024-07-01 2024-12-31" "2025-01-01 2025-06-30" "2025-07-01 2025-12-31" "2026-01-01 2026-06-30" "2026-07-01 2026-10-31"; do
             set -- $r
             timeout 25m uv run python -m scripts.fetch_duka1m_20261215 --chunk USATECHIDXUSD $1 $2 chunks/USATECHIDXUSD_$1.parquet weekdays 2>&1 | grep -E "missing days|wrote|Traceback|Error" || true
@@ -172,8 +71,73 @@ jobs:
           name: tickharness-in
           path: th/
           retention-days: 2
-  harness:
+  fetch:
     needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        slice: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          name: tickharness-in
+          path: th
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/cache/dukatick
+          key: us100-ticks-th${{ matrix.slice }}of20-${{ github.run_id }}
+          restore-keys: us100-ticks-th${{ matrix.slice }}of20-
+      - run: |
+          ls data/cache/dukatick | wc -l
+          timeout 140m uv run python -u -m scripts.tickharness_20261219 --fetch ${{ matrix.slice }} 20 th/days.csv hours 2>&1 | grep -v '^warning:' || true
+          ls hours | wc -l
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/cache/dukatick
+          key: us100-ticks-th${{ matrix.slice }}of20-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tickharness-hours-${{ matrix.slice }}
+          path: hours/
+          retention-days: 2
+  pack:
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --extra data
+      - uses: actions/download-artifact@v4
+        with:
+          name: tickharness-in
+          path: th
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tickharness-hours-*
+          merge-multiple: true
+          path: data/cache/dukatick
+      - run: |
+          ls data/cache/dukatick | wc -l
+          uv run python -u -m scripts.tickharness_20261219 --pack th 2>&1 | grep -v '^warning:'
+          ls -la th
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tickharness-packed
+          path: th/
+          retention-days: 2
+  harness:
+    needs: pack
     runs-on: windows-latest
     timeout-minutes: 120
     steps:
@@ -182,7 +146,7 @@ jobs:
           ref: ${{ github.ref_name }}
       - uses: actions/download-artifact@v4
         with:
-          name: tickharness-in
+          name: tickharness-packed
           path: th
       - name: Install MT5, compile the EA and each harness run, run them
         shell: pwsh
@@ -249,7 +213,7 @@ jobs:
           retention-days: 3
           if-no-files-found: ignore
   analyse:
-    needs: [prep, harness]
+    needs: [prep, pack, harness]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 20
