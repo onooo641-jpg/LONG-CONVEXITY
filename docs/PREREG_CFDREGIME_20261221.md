@@ -57,3 +57,7 @@ Terms and support). Size jumps measured on the Stage 1 book, 2024-26, 727 trades
   setting and cash <= 1.25x. The re-priced current figure replaces 31,875 on the dashboard either way.
   Run: `CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote.csv uv run python -u -m
   scripts.cfdregime_ticks2_20261221` -> `docs/jx_runs/cfdregime_ticks2_20261221.txt`.
+
+**Addendum A result (re-run identical, `docs/jx_runs/cfdregime_ticks2_20261221.txt`):** with the funded margin cap,
+FunderPro current setting $29,828 (cash 6,468), T_down $27,986 (0.94x) -> FAIL. **CFDREGIME adopts nothing.** The
+FunderPro headline is corrected to $29,828 (the bot already enforced the cap; only the backtest was high).

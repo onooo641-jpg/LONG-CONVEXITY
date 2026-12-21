@@ -56,3 +56,4 @@ More detail on the non-prop ideas:
 - [`NOTES_NONPROP.md`](../docs/NOTES_NONPROP.md)
 
 | Partial profit-taking and an extra last-half-hour trade (21 Dec, from your pasted list) | Both lose at every CFD firm: taking part of the profit early cuts the big trend days the bot lives on; the afternoon trade adds losses and needs more cash. Every version below today's settings in 2024-26. |
+| Bigger/smaller size by market mood (21 Dec, your research plan) | Trading 0.5x-1.5x size by volatility, trend or the morning move helped at 2 of 6 firms in the tests, but Finotive treats a trade 2x the size of a losing one as revenge trading (would happen on 15% of trades), and FunderPro's 20% margin cap cuts the big days so it loses there. |

@@ -1,0 +1,5 @@
+CFDREGIME Stage 2: 2024-26 real-fill $/yr on the US100 tick replay, bot quote rule; PASS needs >= 1.05x the current setting
+
+  FunderPro Classic 100K       current   29,828 (cash  6,468)   T_down    27,986 (cash  7,546)  0.94x  16-20 bars  15,007  -> FAIL
+
+  (funded leverage 6 = FunderPro 20% margin cap x 30; challenge leverage unchanged; adopt T_down only at >= 1.05x the re-priced current and cash <= 1.25x)

@@ -23,7 +23,7 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 0 | 37,553 (real fills, bot quote rule) | 12,796 |
 | WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 60 | 40,985 (real fills, bot quote rule) | 8,464 |
 | Finotive 1-Phase (`InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 26,561 (real fills, bot quote rule) | 6,500 |
-| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | 31,875 (real fills, bot quote rule) | 7,007 |
+| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | 29,828 (real fills, bot quote rule, funded 20% margin cap) | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 30,762 (real fills, bot quote rule) | 12,929 |
 | FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,836 (real fills, bot quote rule) | 2,664 |
 | Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |

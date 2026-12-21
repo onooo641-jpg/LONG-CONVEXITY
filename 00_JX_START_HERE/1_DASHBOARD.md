@@ -27,7 +27,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 |---|---|---|---|---|---|---|---|---|---|
 | **WSFunded Ultra** (1 account max) ⬇ | CFD | **40,985** | 24,248 | 8,464 | 4.8x | 60 / 182 | 1,587 | 2,529 | 0% |
 | **Finotive 1-Phase Pro** ⬇ | CFD | **37,553** | 25,211 | 12,796 | 2.9x | 55 / 167 | 1,828 | 4,541 | 0% |
-| **FunderPro Classic** ⬇ | CFD | **31,875** | 16,038 | 7,007 | 4.5x | 72 / 181 | 1,617 | 4,185 | 0% |
+| **FunderPro Classic** ⬇ | CFD | **29,828** | ≤16,038 | 6,468 | 4.6x | 72 / 181 | 1,617 | 4,185 | 0% |
 | Hola Prime 1-Step Fly ⚠ | CFD | 30,762 | 9,047 | 12,929 | 2.4x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** ⬆ | CFD | 26,836 | 18,515 | **2,664** | **10.1x** | 65 / 212 | 1,332 | 3,066 | 0% |
 | Finotive 1-Phase ⬇ | CFD | 26,561 | 18,917 | 6,500 | 4.1x | 63 / 179 | 1,300 | 2,285 | 0% |
@@ -55,14 +55,24 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
 - **What that changed:** every CFD figure is now on the bot's quote rule (1-4% lower for most firms; FundingPips +3%).
   - WSFunded and Finotive Pro keep the limit-order entry (still +6% and +15%).
   - FunderPro: limit entry off. Under the bot's quote rule it no longer helps; FunderPro is $31.9K with plain entry
-    (vs $30.3K if the limit stayed on).
+    (vs $30.3K if the limit stayed on); $29.8K after the margin-cap fix below.
   - Finotive 1-Phase: close-based stop off. The rule set before the test said a trade must not lose on average, and it
     did (-0.02R). Now $26.6K (it would be ~$30.5K with it on: the money test still liked it, but the rule was fixed in
     advance, so it stays off).
 - **Bot v1.27:** the harness found that the 60 s hold (WSFunded, Funded Squad) could end up to 1 s early (59.x s), which
   would count as a trade under 60 s. Fixed: it now waits a full 60 s.
-- **Total, one account at each CFD firm:** about $201K/yr (was $214K this morning, $232K on 19 Dec), plus about $11K
+- **Total, one account at each CFD firm:** about $199K/yr (was $214K this morning, $232K on 19 Dec), plus about $10K
   from the WSFunded and FunderPro split add-ons.
+- **Regime sizing tested (your research plan, step 2): not adopted.** Idea: trade 0.5x/1x/1.5x the risk depending on
+  the market's state before entry (volatility, 20-day trend, strength of the 09:30-09:35 move). It passed the backtest
+  and the tick replay at Finotive 1-Phase (+10%) and FunderPro (+20%), and failed at the other four firms. Then the
+  rules check killed both:
+  - Finotive calls it revenge trading when a trade is at least 2x the size of a losing one; the regime rule would do
+    that on 15% of trades. Not worth the payout risk.
+  - FunderPro's funded accounts cap margin at 20% (6x leverage), which the bot already obeys; the test had used 10x.
+    With the real cap the big-size days get cut and regime sizing loses (0.94x).
+- **FunderPro figure corrected:** that margin cap also trims the normal setup: $31.9K → **$29.8K/yr** (cash $6.5K).
+  The bot was always obeying the cap; only the backtest number was ~$2K too high. No setting changes.
 - **Bot v1.26 (safer order handling).** An outside review you pasted listed 7 failure paths in v1.25; all 7 were real
   and are fixed: every trade call now checks the server's answer and retries (stop/target placement, hold-end close,
   soft-stop close, limit cancel); after a restart the bot keeps its magic number (before, a restart during the limit's
@@ -80,7 +90,7 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
   | Firm | Add-on | $/yr with it | Buy if it costs under |
   |---|---|---|---|
   | WSFunded Ultra | 90% split (third-party source) | 42,050 -> **48,297** (+15%; ~47K on the bot's quote rule) | $235 |
-  | FunderPro Classic | 90/10 split (official) | 32,950 -> **37,773** (+15%; ~36.5K on the bot's quote rule) | $270 |
+  | FunderPro Classic | 90/10 split (official) | 32,950 -> **37,773** (+15%; ~34K on the bot's quote rule with the margin cap) | $270 |
   | Funded Squad | 100% split (official, ~20% of fee = ~$146) | 6,418 -> 9,484 | $338 |
 
   Typical firms charge 10-25% of the fee for a split upgrade ($53-132 at WSFunded/FunderPro), well under the limits, so
@@ -204,7 +214,7 @@ Earlier checks already passed:
      - **WSFunded Ultra:** $41K/yr on $8.5K cash (~$47K with the 90% split add-on). One account only.
      - **Finotive 1-Phase Pro:** $38K on $12.8K. Finotive 1-Phase is $27K on $6.5K. Both are 65% off with HOLIDAY65
        until 23 Dec; their strike rules are read and fit the settings.
-     - **FunderPro Classic:** $32K on $7.0K (~$36.5K with the 90/10 split add-on). The only one that allows a VPS.
+     - **FunderPro Classic:** $30K on $6.5K (~$34K with the 90/10 split add-on). The only one that allows a VPS.
      - **FundingPips Flex:** $27K on only $2.7K.
    - Skip Funded Squad (now $6.4K/yr after its real rules).
    - Hola: only if the checkout shows Malaysia and a US100 contract size of 10 (MT5 symbol spec). Otherwise skip it.
