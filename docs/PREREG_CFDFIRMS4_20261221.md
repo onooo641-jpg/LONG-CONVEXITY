@@ -86,3 +86,24 @@ $11,241, cash 898. Same engine: FunderPro 29,828 / 6,468, FundingPips 26,836 / 2
 Not bought until Jx decides (money). Before money, read once more on aifo.com: (1) the 2-Step funded leverage (1:50+
 vs 1:10: $27.7K vs $11.2K); (2) the EA "same strategy across different accounts" line; (3) the account-cycling clause.
 Payout record not checked (no third-party payout data read). AIFO 1-Step fails.
+
+## Addendum B (2026-12-21, before any batch-2 pricing): batch-2 desk screen (third-party review pages)
+Render `data/public/prop7_render_cfd84a_cfd84b.json.gz` (79 review pages; propfirmreviews.net, dailyforex, yourfunding,
+fundedenigma, bestprops). The bot is MQL5, so a firm must offer MT5.
+- **Out (third-party says no bots or bots need approval):** EagleTrader, Elites Funding, One Stop Prop, Axis Funded,
+  Rebels Funding, FundedFast, Lionheart (live), SageFX, Tiger Funded (banned when funded), Noctorial (approved list),
+  Dolvero (compliance review), TopTier Trader (approval), SabioTrade (written permission), Funded Academy (batch 1).
+- **Out (no MT5):** The Concept Trading (TradeLocker), Quantum Funding (cTrader), The Nomad Trader, Upside Funding,
+  MeritFunded (own terminal), TradeXProp, VeloTrade (DXtrade), Pipster (Match-Trader).
+- **Out (rules not public / site dead / not sold):** Global Forex Funds, MFA Traders, Prop Nimbus, CK Capital, Get Funded
+  Now (help site gone), DNA Funded (domain dead), Upcomers (challenges removed 22 Nov 2026), Pipcy (funded account
+  agreement not published: 404), AquaFunded (review 404; earlier Malaysia out).
+- **Official sites rendered next (batch 3a, EA allowed per reviews):** Amadeux, FundedVerse (EA banned only on funded
+  Ultra/Instant), Investabl, Next Level Funded, Octofunded, Pipstone Capital, Plutus Trade, Prop Number One (payout
+  complaints), SFX Funded (closure complaints), Space Funded (2-min minimum hold), NYS Markets, Quant Tekel, WeMasterTrade,
+  Eightcap Challenges, FTUK, FundYourFX, Funded Trader Markets, Clickfunded, WeGetFunded, Hantec Trader, Vest Markets,
+  Top Trader Prime (EAs must be declared), OspreyFX, Pip Traders Funding.
+- **Batch 3b (EA status unknown):** Alpine, Capital Mint, Firewood, Forexive, Trio Funded, Prime Bullwaves, Day One Funded,
+  FunderBlu, Funded by Elevate, Pinex, Papaya, Atlas Funded, Hydra, Propvator (Funded-X).
+Each firm that passes Stage 0 on its official pages (MT5, EAs on funded, Malaysia, rules complete, price) is added to
+`BATCH` in `scripts/cfdfirms4_20261221.py` with its sources in a later addendum before it is priced.
