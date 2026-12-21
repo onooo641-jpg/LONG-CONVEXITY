@@ -1,0 +1,21 @@
+CFDADDON: payout cycles (free) and checkout add-ons (break-even price per account bought), CFDFINAL2 engine.
+Break-even = gain in $/yr before FX / accounts bought per year; add-on never refunded.
+
+  account / variant                               24-26    16-20    cash  ratio  d50  d90 buys/yr  BE 24-26  BE 16-20  verdict
+  FundingPips 1-Step Flex / current              26,104   18,515   2,664    9.8   65  212    4.25
+  FundingPips 1-Step Flex / ondemand100          26,344   13,593   3,330    7.9  169  352    4.25        57    -3,571  1.01x -> keep current
+  FundingPips 1-Step Flex / weekly60             18,744   12,096   3,330    5.6   56  182    4.60    -1,624    -1,482  0.72x -> keep current
+
+  FunderPro Classic / current                    32,950   16,038   6,468    5.1   72  181   13.10
+  FunderPro Classic / split90                    37,773   18,534   6,468    5.8   72  181   13.10       374       270  1.15x -> buy only if add-on < $270 per account
+
+  WSFunded Ultra 2-Phase / current               42,050   24,248   7,935    5.3   60  182   15.22
+  WSFunded Ultra 2-Phase / split90               48,297   28,463   7,935    6.1   60  182   15.22       417       235  1.15x -> buy only if add-on < $235 per account
+
+  Funded Squad 1-Step Lite / current             24,533   26,251   9,541    2.6   61  157   17.70
+  Funded Squad 1-Step Lite / split100            28,670   30,284   9,224    3.1   61  157   17.70       237       293  1.17x -> buy only if add-on < $237 per account
+  Funded Squad 1-Step Lite / weekly              29,414   29,340  10,270    2.9   46  120   19.47       255       204  1.20x -> buy only if add-on < $204 per account
+  Funded Squad 1-Step Lite / ondemand            29,659   30,356   8,019    3.7   39  111   21.59       241       222  1.21x -> buy only if add-on < $222 per account
+  Funded Squad 1-Step Lite / nohold              35,099   19,103   9,494    3.7   68  168   14.51       739      -471  1.43x -> do not buy (a window gains nothing)
+  Funded Squad 1-Step Lite / all4                50,071   32,241   8,748    5.7   42  139   18.05     1,436       331  2.04x -> buy only if add-on < $331 per account
+
