@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [claude/ict-trading-resources-ugh07b]
-    paths: [.github/tickharness_request.txt]
+    paths: [.github/tickharness_request.txt, mt5/OpeningDriveScaled.mq5, mt5/SimBrokerTick.mqh, mt5/HarnessTickMain.mqh]   # regression gate: every bot change re-runs the tick harness
 permissions:
   contents: write
 concurrency:
