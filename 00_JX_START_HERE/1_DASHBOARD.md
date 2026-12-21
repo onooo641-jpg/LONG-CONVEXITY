@@ -49,13 +49,16 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
 - **Never paid:** the share of starts still unpaid by October 2026.
 
 **Running now (21-22 Dec, results go here when done)**
-- Second trade a day on DAX, FTSE and Nikkei at their own opens (same rule, closed before the US trade): data downloading.
+- Second trade a day on DAX, FTSE and Nikkei at their own opens (same rule, closed before the US trade): the data site is
+  rate-limiting the download, so it runs in several passes (each pass keeps what it got). No verdict until 2016-23 is
+  at least 90% complete for each index.
 - New CFD firms, round 1 done: **AIFO 2-Step passes** ($27.7K/yr on $3.1K cash, real ticks; new row above, not bought).
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
-- New CFD firms, round 2: about 70 more never-checked firms' rule pages queued (plus Pipcy and SabioTrade, which need one
-  more page each).
+- New CFD firms, round 2: ~70 firms screened from review pages; 23 out (bots banned or need approval, no MT5, rules not
+  public, dead). The official sites of the 24 that allow bots are being read now (first try timed out, re-running),
+  then 14 more firms with unknown bot rules. Firms that pass get priced like AIFO.
 
 **What changed late on 21 Dec**
 - **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back
