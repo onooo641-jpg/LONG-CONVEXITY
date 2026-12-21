@@ -2642,3 +2642,14 @@ together, and firm/payout risk grows with size.
 
 - 2026-12-21 Jx pasted a research plan (portfolio risk allocation, regime risk, other instruments, capital efficiency, payout optimisation, new firms). Already done: per-account risk (CFDBOOST/CFDLEVER), loss-based sizing (banned), US500/US30 (never chosen), sizes/leverage (CFDSIZE), payouts/add-ons (CFDADDON), ~100 firm programs screened. New test CFDREGIME (regime risk x0.5/1/1.5 by V/T/D terciles): Stage 1+2 passes at Finotive 1-Phase (D_up 1.10x ticks) and FunderPro (T_down 1.20x); compliance read: Finotive D_up would be >=2x a losing trade on 109/727 trades (Finotive's revenge-trading definition) -> out; FunderPro's funded 20% margin cap (lev 6, the bot's InpMaxLev) was missing from the engine (lev 10): re-priced, T_down 0.94x -> FAIL. FunderPro headline corrected 31,875 -> 29,828 (cash 6,468); CFD total ~$199K. Lesson: run the margin/leverage cap the bot enforces in every pricing frame (only FunderPro differs: CI.LEV 10 vs funded 6).
 - 2026-12-21 CFDBOOK (measurement, pre-registered): six CFD accounts together need ~$37.3K cash (any start month 2021-25: 37.3-38.4K) vs $49.8K summed; 2024-26 $192.5K/yr for the six (+Funded Squad 6.4K = the dashboard's ~$199K). FunderPro 16-20 corrected to $13,725 (margin cap). CFDOPEN2 (DAX/FTSE/Nikkei opening drive at their own opens) pre-registered; Stage 1 workflow 50831305837 queued behind CFDOOS.
+
+## 2026-12-21 CFDFIRMS4 batch 1: AIFO 2-Step is a new SIMILAR CFD firm
+- Discovery: 273 firm names from directories; ~75 never screened. Seven official sites read first. Texaris and Moneta
+  (403), Equity Edge (empty) and Funded Academy (bots only with written approval) are out; Pipcy and SabioTrade wait for
+  the second render (Pipcy's funded rules sit in a separate agreement; SabioTrade has no EA statement).
+- AIFO (Hong Kong/Comoros; EAs allowed on 1-Step/2-Step and funded; Malaysia not restricted; static loss; no
+  consistency): **2-Step 100K ($449) $27.7K/yr 2024-26 on real ticks, cash $3.1K**; old-engine SIMILAR 34.9K / 1.8K.
+  1-Step fails (1:10 indices x 40% margin rule = lev 4).
+- Open before money: funded leverage on 2-Step (1:50+ per the 2-Step page vs "other accounts 1:10": $27.7K vs $11.2K);
+  "do not use identical strategies across different accounts"; account-cycling clause; payout record unchecked.
+- Second render (about 70 more firms' review pages) queued behind the index-data download.

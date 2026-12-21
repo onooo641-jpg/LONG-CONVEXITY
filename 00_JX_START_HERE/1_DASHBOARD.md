@@ -30,6 +30,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | **FunderPro Classic** ⬇ | CFD | **29,828** | 13,725 | 6,468 | 4.6x | 72 / 181 | 1,617 | 4,185 | 0% |
 | Hola Prime 1-Step Fly ⚠ | CFD | 30,762 | 9,047 | 12,929 | 2.4x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** ⬆ | CFD | 26,836 | 18,515 | **2,664** | **10.1x** | 65 / 212 | 1,332 | 3,066 | 0% |
+| **AIFO 2-Step** 🆕 ⚠ | CFD | 27,679 | 14,485 | 3,143 | 8.8x | | 449 (fee) | | |
 | Finotive 1-Phase ⬇ | CFD | 26,561 | 18,917 | 6,500 | 4.1x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
@@ -50,8 +51,12 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
 **Running now (21-22 Dec, results go here when done)**
 - 2021-23 check on unseen ticks of two setting changes (Finotive 1-Phase, FundingPips): up to +$11K/yr if they hold.
 - Second trade a day on DAX, FTSE and Nikkei at their own opens (same rule, closed before the US trade): data downloading.
-- New CFD firms: 7 never-checked firms (Texaris, Pipcy, AIFO, Moneta Funded, Funded Academy, SabioTrade, Equity Edge)
-  plus firm directories (Malaysia + EA lists) being read; anything that passes is priced the same way as the firms above.
+- New CFD firms, round 1 done: **AIFO 2-Step passes** ($27.7K/yr on $3.1K cash, real ticks; new row above, not bought).
+  ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
+  the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
+  Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
+- New CFD firms, round 2: about 70 more never-checked firms' rule pages queued (plus Pipcy and SabioTrade, which need one
+  more page each).
 
 **What changed on 21 Dec**
 - **The bot's own code was run on 100 real US100 tick days (tick harness, the "demo" check).** It never left a position

@@ -1,0 +1,11 @@
+RE-RUN of the saved CFDFIRMS3 choice
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+AIFO 2-Step 100K                                             OD575 f0.125 k8  |   14,485   28,724   34,853   1,796   19.4   15,090   28,471 | SIMILAR (rules read)
+AIFO 1-Step 100K                                            ORB585 f0.15  k6  |    9,754   26,583    1,597   4,244    0.4    3,810    2,268 | FAIL C4 (rules read)
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR AIFO 2-Step 100K                                             34,853 cash  1,796 ratio  19.4 fee   449  rules read
+  FAIL (1): AIFO 1-Step 100K C4
+
+Counts: SIMILAR 1, PASS 0, FAIL 1 of 2

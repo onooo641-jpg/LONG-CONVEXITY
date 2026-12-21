@@ -63,3 +63,26 @@ Whether it joins the book is Jx's choice (money); it is reported, not adopted, b
 
 **Outputs:** `docs/jx_runs/cfdfirms4_b1_20261221.txt`, choice file `docs/jx_runs/cfdfirms4_b1_choice.txt`; ledger,
 CANDIDATES, NOTES_JX, dashboard and `00_JX_START_HERE/3_ALL_FIRMS_ONE_ACCOUNT.md`.
+
+## Result, batch 1 (run 2026-12-21, after this file was pushed)
+
+Stage A (CFDFIRMS3 executable, `docs/jx_runs/cfdfirms4_b1_20261221.txt`; re-run of the saved choice identical,
+`cfdfirms4_b1_rerun_20261221.txt`):
+
+| Program | Setting | 16-20 | 21-23 | 24-26 | cash | ratio | NQ13-15 | 2x cost | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| AIFO 2-Step 100K (lev 20) | OD575 f0.125 k8 | 14,485 | 28,724 | 34,853 | 1,796 | 19.4 | 15,090 | 28,471 | **SIMILAR (rules read)** |
+| AIFO 1-Step 100K (lev 4) | ORB585 f0.15 k6 | 9,754 | 26,583 | 1,597 | 4,244 | 0.4 | 3,810 | 2,268 | FAIL C4 |
+
+Context: AIFO 2-Step coin flip median 12,093 (real at the 100th percentile); losing calendar years 2 of 11 (2016 −0.3K,
+2026 −3.8K to 29 Oct); neighbour cells weaker (f0.125 k6 3,563; f0.1/f0.15 near 0); at lev 4 (the "other account
+types" reading) PASS at 12,944 / cash 2,245.
+
+Stage B (current engine, `scripts/cfdfirms4b_20261221.py`, `docs/jx_runs/cfdfirms4b_b1_20261221.txt`, re-run identical):
+AIFO 2-Step 100K **$27,679/yr 2024-26 on real ticks, cash $3,143** (2021-23 28,724; 2016-20 14,485 on bars). At lev 4:
+$11,241, cash 898. Same engine: FunderPro 29,828 / 6,468, FundingPips 26,836 / 2,664.
+
+**Verdict:** AIFO 2-Step is SIMILAR and the cheapest-cash new CFD account after FundingPips (8.8x $/yr per cash dollar).
+Not bought until Jx decides (money). Before money, read once more on aifo.com: (1) the 2-Step funded leverage (1:50+
+vs 1:10: $27.7K vs $11.2K); (2) the EA "same strategy across different accounts" line; (3) the account-cycling clause.
+Payout record not checked (no third-party payout data read). AIFO 1-Step fails.
