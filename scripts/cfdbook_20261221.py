@@ -64,6 +64,8 @@ def main():
     L._G["lever"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])
                      for ln in open("docs/jx_runs/cfdlever_20261219.txt") if ln.strip().startswith("LEVER|")}
     L._G["sim"] = L.build_sim()
+    import scripts.cfdregime_20261221 as RG
+    RG._G["mult"], RG._G["cap"] = {}, 9.9           # regime multiplier off (x1)
     CI.frame = O.frame_cap                      # FunderPro funded margin cap
     with mp.get_context("fork").Pool(4) as p:
         res = dict(p.map(acct, list(Q.AFTER)))

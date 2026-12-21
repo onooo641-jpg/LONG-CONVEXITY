@@ -27,7 +27,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 |---|---|---|---|---|---|---|---|---|---|
 | **WSFunded Ultra** (1 account max) ⬇ | CFD | **40,985** | 24,248 | 8,464 | 4.8x | 60 / 182 | 1,587 | 2,529 | 0% |
 | **Finotive 1-Phase Pro** ⬇ | CFD | **37,553** | 25,211 | 12,796 | 2.9x | 55 / 167 | 1,828 | 4,541 | 0% |
-| **FunderPro Classic** ⬇ | CFD | **29,828** | ≤16,038 | 6,468 | 4.6x | 72 / 181 | 1,617 | 4,185 | 0% |
+| **FunderPro Classic** ⬇ | CFD | **29,828** | 13,725 | 6,468 | 4.6x | 72 / 181 | 1,617 | 4,185 | 0% |
 | Hola Prime 1-Step Fly ⚠ | CFD | 30,762 | 9,047 | 12,929 | 2.4x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** ⬆ | CFD | 26,836 | 18,515 | **2,664** | **10.1x** | 65 / 212 | 1,332 | 3,066 | 0% |
 | Finotive 1-Phase ⬇ | CFD | 26,561 | 18,917 | 6,500 | 4.1x | 63 / 179 | 1,300 | 2,285 | 0% |
@@ -63,6 +63,9 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
   would count as a trade under 60 s. Fixed: it now waits a full 60 s.
 - **Total, one account at each CFD firm:** about $199K/yr (was $214K this morning, $232K on 19 Dec), plus about $10K
   from the WSFunded and FunderPro split add-ons.
+- **Cash if you run all of them at once (measured, 21 Dec):** about **$37K** for the six main CFD accounts (+$8K if
+  you add Funded Squad), not the ~$50K you get by adding up the column. Their bad stretches overlap but not fully, and
+  payouts from one account pay another's fees. Same answer (~$37-38K) for any start month 2021-2025.
 - **Regime sizing tested (your research plan, step 2): not adopted.** Idea: trade 0.5x/1x/1.5x the risk depending on
   the market's state before entry (volatility, 20-day trend, strength of the 09:30-09:35 move). It passed the backtest
   and the tick replay at Finotive 1-Phase (+10%) and FunderPro (+20%), and failed at the other four firms. Then the
