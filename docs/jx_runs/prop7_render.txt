@@ -1,2 +1,14 @@
-cfd79 https://propfirmmatch.com/prop-firm-spreads: 200, text 9381
-wrote prop7_render_cfd79.json.gz: 1 pages
+cfd80 https://intercom.help/fundedsquad/en/articles/15012588-100-reward-split-add-on: 404, text 473
+cfd80 https://intercom.help/fundedsquad/en/articles/12304430-100-reward-splits: 404, text 473
+cfd80 https://intercom.help/fundedsquad/en/articles/12304440-weekly-rewards: 404, text 473
+cfd80 https://intercom.help/fundedsquad/en/articles/15880539-no-2-minute-rule-add-on-one-step-accounts: 404, text 473
+cfd80 https://intercom.help/fundedsquad/en/articles/17013649: 200, text 7932
+cfd80 https://intercom.help/fundedsquad/en/?q=add-on: 200, text 2709
+cfd80 https://intercom.help/fundedsquad/en/?q=rewards%20on%20demand: 200, text 2617
+cfd80 https://support.funderpro.com/en/articles/412020-what-add-ons-can-i-choose-with-my-challenge: 200, text 3042
+cfd80 https://support.funderpro.com/en/?q=add-on: 200, text 3606
+cfd80 https://support.funderpro.com/en/?q=profit%20split: 200, text 3469
+cfd80 https://funderpro.com/challenge/: 404, text 689
+cfd80 https://wsfunded.com/en/: 200, text 13509
+cfd80 https://wsfunded.com/en/faq: 200, text 6005
+wrote prop7_render_cfd80.json.gz: 13 pages
