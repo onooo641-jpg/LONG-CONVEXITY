@@ -83,3 +83,36 @@ an addendum before re-running), re-run all runs; both results kept. A pass is re
 Code: `scripts/tickharness_20261219.py`, `mt5/SimBrokerTick.mqh`, `mt5/HarnessTickMain.mqh`,
 `.github/workflows/tickharness.yml` (trigger `.github/tickharness_request.txt`). Presets: `scripts/cfd_presets.py` ->
 `00_JX_START_HERE/presets/*.set`.
+
+## Addendum A (2026-12-21, written after run 50786228403, before the re-run)
+
+**Run 1 result (kept on record): FAIL on the original criteria.** Market entry (a1) passes every criterion (mean R
+diff +0.0001). The limit runs miss criterion 2 (fill type same 84-91%, need 95%) and some miss 3 (exit kind 92-93%);
+FunderPro's limit + soft stop (lb30c15) also misses 4 (EA -0.036 R/trade vs the model). Safety: no position left open
+in any run, one trade a day, every position carries the magic; the fault runs (123 and 92 injected faults) and the
+restart run (100 restarts) finish every day.
+
+**Diagnosis (traced by hand on 2024-01-26, `lb30c15`):** the harness fires the EA's timer exactly on the second, so it
+decides at 09:36:00 on the quote then; the Python model (`replay3`, LAT = 1 s) uses the first tick at or after
+09:36:01. On that day the anchors differ by 0.135 points; the 10:27 minute closed at 17457.002, just beyond the EA's
+soft stop (17456.914) and just inside the model's (17457.049), so the EA exits at 10:28 (-1.00 R) and the model a minute
+later (-1.43 R). That is timing, not a code fault. Live, the timer fires at a random point inside each second and
+the order reaches the broker some 0.1-0.5 s later, so both timings are plausible.
+
+**Added runs (same EA source, same 100 days):** `a1p`, `lb60p`, `lb30c15p`, `lb60h2p` = a1, lb60, lb30c15, lb60h2 with
+`#define PHASE_MS 1000` (harness: the timer fires 1 s into each second; ticks up to s + 1 s are applied first; the
+EA's clock still reads s). Mechanical harness option; the EA is unchanged.
+
+**Addendum A pass criteria (all must hold):**
+- A1: each of the four +1 s runs passes the original criteria 1-5 against the Python model (EA logic = model when the
+  timing is the same).
+- A2: each fault/restart run against its no-fault twin (lb60h2f and lb60h2r vs lb60h2; lb30c15f vs lb30c15): same days
+  and side, |mean R diff| <= 0.02, criteria 1 and 5. (These twin numbers were already visible in run 1; A2 is stated
+  here so that the safety part has an explicit bar, and is not counted as new evidence.)
+- A3: no position left open at any window end in any run.
+
+**Reported, not pass/fail:** the timing sensitivity (EA at +0 s minus EA at +1 s, mean R per trade, per variant) and
+the limit gain lb60p - a1p. If FunderPro's limit + soft stop loses more than 0.02 R/trade at +0 s, the dashboard says
+its figure depends on order timing and that the demo's first 20 fills decide it.
+
+If A1 fails, the gap is not only timing: the limit and soft-stop settings go back to market entry until it is found.
