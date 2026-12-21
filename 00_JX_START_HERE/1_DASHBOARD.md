@@ -47,6 +47,12 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
 - **Typical / unlucky:** the median start and the 90th-percentile start.
 - **Never paid:** the share of starts still unpaid by October 2026.
 
+**Running now (21-22 Dec, results go here when done)**
+- 2021-23 check on unseen ticks of two setting changes (Finotive 1-Phase, FundingPips): up to +$11K/yr if they hold.
+- Second trade a day on DAX, FTSE and Nikkei at their own opens (same rule, closed before the US trade): data downloading.
+- New CFD firms: 7 never-checked firms (Texaris, Pipcy, AIFO, Moneta Funded, Funded Academy, SabioTrade, Equity Edge)
+  plus firm directories (Malaysia + EA lists) being read; anything that passes is priced the same way as the firms above.
+
 **What changed on 21 Dec**
 - **The bot's own code was run on 100 real US100 tick days (tick harness, the "demo" check).** It never left a position
   open; with injected broker errors (failed close, ignored stop change, failed cancel) and a restart in the middle of
