@@ -59,6 +59,6 @@ Trail Drawdown
 EOD Drawdown
 S2F Drawdown
 S2L Evaluation
-Live Accounts
+Pro Account and S2F Rules (Simulated Funded)
 On this page
 How it works

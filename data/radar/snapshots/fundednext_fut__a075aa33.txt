@@ -78,26 +78,28 @@ Stellar Instant Stellar Instant
 No Daily Loss Limit | No Consistency Rule
 FNL:007 Unbound Unbound
 Daily Rewards | No DLL | 100% News Trading Profits
-Account
+BOGO Account
 $ 6K
 $49.99
-Account
+BOGO Account
 $ 15K
 $109.99
-Account
+BOGO Account
 $ 25K
 $189.99
-Account
+BOGO Account
 $ 50K
 $269.99
-Account
+BOGO Account
 $ 100K
 $529.99
-Account
+BOGO Account
 $ 200K
 $1,049.99
 Stellar 2-Step $6K
 $49.99
+BOGO DEAL WITH CODE
+FNCBOGO
 Challenge Rules Funded & Reward Rules
 Phase 1 Profit Target 8%
 Phase 2 Profit Target 5%
@@ -132,6 +134,8 @@ Reward Condition N/A
 Consistency N/A
 Stellar 2-Step $6K
 $49.99
+BOGO DEAL WITH CODE
+FNCBOGO
 Quantity
 1
 Start Challenge

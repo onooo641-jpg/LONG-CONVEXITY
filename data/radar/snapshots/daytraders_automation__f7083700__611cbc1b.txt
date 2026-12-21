@@ -104,9 +104,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
+Can't Login, Rithmic
 Can't Login, Quantower
 Connecting ATAS to Rithmic
-Supported Platforms
 On this page
 Before setting up your connection, please ensure you are using the latest Quantower version.
 Step 1: Download and Install Quantower

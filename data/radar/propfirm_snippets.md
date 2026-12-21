@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-20)
+# Prop-firm automation / country sentences (2026-12-21)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1622,6 +1622,45 @@
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
 
+## Crypto Fund Trader — https://cryptofundtrader.com/faq
+- AUTO: high-frequency trading, tick scalping, latency arbitrage, or any strategy that does not reflect real market
+- AUTO: may be manually closed.
+- AUTO: Disconnecting or modifying the API
+- AUTO: Disconnecting, modifying, altering, or interfering with the assigned API connection is strictly prohibited.
+- AUTO: Any attempt to disconnect or modify the API connection may result in immediate account suspension.
+- AUTO: High-Frequency Trading
+- AUTO: High-frequency trading is not allowed.
+- AUTO: This includes using programs, algorithms, bots, or automated systems
+- AUTO: Tick scalping is not allowed.
+- AUTO: Tick scalping is prohibited whether performed manually or through an Expert Advisor, bot, script, or
+- AUTO: This includes the use of bots, Expert Advisors, or automated systems
+- AUTO: Prohibited strategies include, but are not limited to, news scalping EAs, arbitrage EAs, multi-account
+- AUTO: reverse trading EAs, or any similar system designed to exploit the platform or data feed.
+- AUTO: How to create an account and connect the API key
+- AUTO: API Key must be generated and connected to the Crypto Fund Trader dashboard.
+- AUTO: The API Key must remain active and unchanged throughout the entire evaluation period.
+- AUTO: Important information about API keys
+- AUTO: Once an API Key and sub-account are connected to the evaluation, they must not be edited, deleted, or
+- AUTO: Doing so will result in the automatic invalidation of the evaluation account.
+- AUTO: If any trades remain open, they may be manually closed.
+- AUTO: activity will be manually reviewed by our team.
+- AUTO: may be manually closed.
+- AUTO: Is copy trading allowed in Break accounts?
+- AUTO: Copy trading between different traders, third parties, groups, or unrelated accounts is prohibited.
+- AUTO: Copy trading or coordinated activity is not allowed in the Final Stage.
+- AUTO: Is copy trading allowed in Ascend accounts?
+- AUTO: Copy trading between Ascend accounts is prohibited.
+- AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
+- AUTO: may be manually closed.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
+- AUTO: Automatically collected information.
+- AUTO: will automatically retain and store such information.
+- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/refund-policy/
+- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
+
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -1702,6 +1741,9 @@
 - AUTO: To manually set your account's auto liquidation time:
 - AUTO: ⚠️ Note: Auto liquidation times do not adjust automatically for daylight saving or standard time.
 - AUTO: You must update it manually as needed.
+
+## DayTraders — https://daytraders.com/help/articles/17703965-arctrader-platform-overview
+- AUTO: Copier : copy trades from a leader account to follower accounts.
 
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
@@ -2506,8 +2548,6 @@
 
 ## FXIFY — https://fxify.com/faqs/all-faqs
 - AUTO: If you have trades open, they will automatically closed.
-- AUTO: [Pass Now, Pay Later Plan] Can I use an EA or do copy trading?
-- AUTO: It is allowed to use an EA and do copy trading with the 1-Step ” Pass Now, Pay Later ” plan.
 
 ## FXIFY — https://fxify.com/faqs/dxtrade
 - AUTO: Where can I view all my previously set Alerts?
@@ -3292,7 +3332,19 @@
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
 
-## FundedNext Futures — https://fundednext.com/privacy-policy
+## FundedNext Futures — https://fundednext.com/usa/aml-policy
+- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
+- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
+- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
+
+## FundedNext Futures — https://fundednext.com/usa/cookie-policy
+- AUTO: Most browsers automatically accept cookies by default.
+- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
+- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
+- AUTO: Right not to be the subject of automated decision-making
+- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
+
+## FundedNext Futures — https://fundednext.com/usa/privacy-policy
 - AUTO: Automated Processing, Profiling and Significant Decisions
 - AUTO: 5.2 Automatically Through Your Use of the Services
 - AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
@@ -3308,7 +3360,7 @@
 - AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
 - AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
 
-## FundedNext Futures — https://fundednext.com/terms-of-service
+## FundedNext Futures — https://fundednext.com/usa/terms-of-service
 - AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
 - AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
 - AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
@@ -5278,6 +5330,7 @@
 - AUTO: Neither the Company nor the payment service provider will undertake investigation, tracing, or manual processing for any mismatched or erroneous manual crypto transfer below such threshold.
 - AUTO: Users acknowledge and accept that any uncoordinated or mismatched manual crypto transfer below the applicable threshold will be deemed unrecoverable and irrevocably forfeited.
 - AUTO: Payments sent from crypto exchanges or service providers established in Russia, or from platforms, exchanges, or payment agents listed under EU restrictive measures (including Annex XLV to Regulation (EU) No 833/2014, as amended from time to time), or any other sanctioned entities, cannot be processed and will be automatically placed on hold by the payment processor.
+- AUTO: Updated or ongoing Exchange & Market Data Fees shall not be automatically deducted from the User’s account balance.
 - AUTO: High-frequency trading in which the majority of trades duration span is measured within a few seconds or less;
 - AUTO: Trade coordination or copy trading with other traders or accounts;
 - AUTO: Expert advisors which scalp during the rollover-night to take advantage of the price feed;
@@ -5828,6 +5881,7 @@
 - AUTO: Neither the Company nor the payment service provider will undertake investigation, tracing, or manual processing for any mismatched or erroneous manual crypto transfer below such threshold.
 - AUTO: Users acknowledge and accept that any uncoordinated or mismatched manual crypto transfer below the applicable threshold will be deemed unrecoverable and irrevocably forfeited.
 - AUTO: Payments sent from crypto exchanges or service providers established in Russia, or from platforms, exchanges, or payment agents listed under EU restrictive measures (including Annex XLV to Regulation (EU) No 833/2014, as amended from time to time), or any other sanctioned entities, cannot be processed and will be automatically placed on hold by the payment processor.
+- AUTO: Updated or ongoing Exchange & Market Data Fees shall not be automatically deducted from the User’s account balance.
 - AUTO: High-frequency trading in which the majority of trades duration span is measured within a few seconds or less;
 - AUTO: Trade coordination or copy trading with other traders or accounts;
 - AUTO: Expert advisors which scalp during the rollover-night to take advantage of the price feed;
@@ -6045,44 +6099,34 @@
 - AUTO: For hedging, copy trading, gaming the simulation, duplicate accounts and fraud we name the rule, not how we found it.
 - COUNTRY: We do not serve residents of the countries and regions listed on the rules page (Restricted countries).
 
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/
-- AUTO: Can I use EAs/cBots or Indicators?
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/1-phase-wall-street-rapid-jjcqay/
 - AUTO: Can I do Copy trading?
 
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/13609936-new-dashboard-update-softbreach-suspensions-and-breach
-- AUTO: A softbreach is an automatic warning generated when a user violates certain operational rules.
-- AUTO: If you only have 1 news softbreach and your trade reaches Take Profit or is manually closed in profit, the profit will be deducted from your earnings.
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/at-what-time-does-the-daily-drawdown-balance-reset-1i9lkys/
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/can-i-do-copy-trading-183u0mz/
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/trading-idea-g6pgxx/
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/what-instruments-can-i-trade-on-the-broker-gsqooc/
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/what-prohibition-can-i-receive-for-an-unauthorized-strategy-in-wsf-t8wit1/
+- AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8717202-can-i-use-eas-cbots-or-indicators
-- AUTO: Can I use EAs/cBots or Indicators?
-- AUTO: Can I use EAs/cBots or Indicators?
-- AUTO: Can I use EAs/cBots or Indicators?
-- AUTO: Yes, we allow the use of Expert Advisors (EAs)/cBots and indicators, as long as they follow a strategy permitted by WSFunded.
-- AUTO: However, we recommend that you verify the source of these EAs and indicators.
-- AUTO: ​ EA or cBots cannot be used on Instant plans (Standard / Pro).
+- AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8717214-can-i-do-copy-trading
 - AUTO: Can I do Copy trading?
-- AUTO: Can I do Copy trading?
-- AUTO: Can I do Copy trading?
-- AUTO: Is copy trading allowed?
-- AUTO: We would like to explain what constitutes Copy Trading under our rules.
-- AUTO: Copy Trading occurs when two or more accounts replicate, copy, or coordinate their trading activity—whether automatically via copying tools or software, or manually.
-- AUTO: Copy Trading can occur between accounts belonging to the same trader or between accounts belonging to different clients.
-- AUTO: The fact that trading is performed manually does not preclude it from being classified as Copy Trading if a pattern of replication or coordination exists between the accounts.
-- AUTO: Therefore, it is the responsibility of each trader to ensure that their strategy, signals, Expert Advisors (EAs), or any other tools used do not result in trading activity that is replicated or coordinated with other accounts.
-- AUTO: • Copying trades manually between your own accounts ONLY IF THEY ARE IN THE EVALUATION PHASE, as long as the balances are NOT $100,000.
-- AUTO: • For example, you may manually copy trades if one of your accounts has a balance of 2.5K and the other 50K.
-- AUTO: • For example, you may manually copy trades if one of your accounts has a balance of 50K and the other 50K.
-- AUTO: • Copying trades (automatic or manual) between Funded accounts (either between two funded accounts or between a challenge account and a funded account)
-- AUTO: • Using external copy trading tools such as Trader-Copier, Social Trader Tools, among others
-- AUTO: If we detect improper use of copy trading on any account, it will be considered a violation of the rules and may result in corrective actions, including but not limited to account termination and removal from the program.
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8772868-what-strategies-are-not-allowed
-- AUTO: Hight-Frequency trading ( HFT )
+- AUTO: Can I do Copy trading?
 
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/collections/7469970-what-is-allowed-and-what-is-not-allowed
-- AUTO: Can I use EAs/cBots or Indicators?
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/category/what-is-allowed-and-what-is-not-allowed-9m50ev/
 - AUTO: Can I do Copy trading?
 
 ## aquafunded-futures (via propfirmmatch) — https://propfirmmatch.com/futures/prop-firms/aquafunded-futures

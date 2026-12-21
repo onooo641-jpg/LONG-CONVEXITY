@@ -117,7 +117,7 @@ At Finotive Funding, we prioritise providing our traders
 with a reliable and efficient payout experience.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,641,815.31'
+$refs.odometer.textContent = '24,643,926.92'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24641815.31)
+odometer.update(24643926.92)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,34 @@ $
 total payouts
 updated daily
 Verified by
+$2,359.96
+Aldair A.
+🇪🇨
+100k Instant Funding
+$2,218.78
+AHMAD R.
+🇰🇼
+100k Finotive Pro
+$1,499.80
+Dave M.
+🇮🇩
+50k Challenge
+$1,119.81
+Thulang R.
+🇿🇦
+100k Finotive Pro
+$1,244.00
+Ayman H.
+🇧🇭
+100k Challenge
+$7,498.65
+Mohan D.
+🇮🇳
+100k Instant Funding
+$2,878.05
+Rosella P.
+🇮🇹
+100k Instant Funding
 $2,811.64
 MOHAMMAD A H A A.
 🇰🇼
@@ -224,34 +252,6 @@ Dharmik G.
 $1,146.30
 JALAL KHALFAN NASSER A.
 🇴🇲
-100k Instant Funding
-$1,064.52
-Amira H.
-🇪🇬
-25k Instant Funding
-$1,195.00
-NAVEEN R.
-🇮🇳
-100k Instant Funding
-$1,020.44
-Loh V.
-🇸🇬
-100k Instant Funding
-$1,307.40
-Dharmik G.
-🇦🇪
-50k Instant Funding
-$10,368.91
-George H.
-🇬🇧
-200k Challenge
-$1,023.25
-chukwudi antonio O.
-🇨🇦
-100k Instant Funding
-$1,225.41
-Jimmy N.
-🇨🇦
 100k Instant Funding
 Grow With Us
 Payout Process

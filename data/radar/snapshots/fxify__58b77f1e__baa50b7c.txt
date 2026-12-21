@@ -116,6 +116,9 @@ Orders & Billing
 Do you still need help?
 Everything you need to know about our platform, evaluations and how to set up your FXIFY™ account.
 S p e a k t o u s
+[Pass Now, Pay Later Plan] What is the MAX allocation?
+You can hold up to 1 account of each balance at any given time. This means, you can have up to 5 accounts, each with…
+Read More
 [Pass Now, Pay Later Plan] Can I hold trades over the weekend?
 No, your positions will be flattened over the weekend. If you have trades open, they will automatically closed. All positions must be closed before 3:45…
 Read More
@@ -127,9 +130,6 @@ The MAX and Daily Drawdown apply to both: Challenge and Funded Phase: The MAX Dr
 Read More
 [Pass Now, Pay Later Plan] When can I withdraw
 Payouts are on demand on this plan. The minimum amount that can be withdrawn is 50 USD. Eligibility to request payout: The 7 minimum profitable…
-Read More
-[Pass Now, Pay Later Plan] Can I use an EA or do copy trading?
-It is allowed to use an EA and do copy trading with the 1-Step ” Pass Now, Pay Later ” plan. Both require pre-approval. We…
 Read More
 Posts pagination
 1

@@ -3,7 +3,6 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Cop
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Home About Products English Español English
 Search ⌘ K
-Trading Platforms
 Evaluation Accounts
 Pro Accounts
 General
@@ -100,11 +99,11 @@ See your account status, balance, open P&L, day P&L and loss limits
 Flatten all open positions with one click
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Rithmic/rTrader Pro: How to place a Trade
 Account Manager
 Chart Trading
 Onyx Platform FAQ (Rithmic-Powered)
 Multiple-Chart Layouts in ArcTrader
-Supported Platforms
 On this page
 What is ArcTrader?
 Main Platform Areas

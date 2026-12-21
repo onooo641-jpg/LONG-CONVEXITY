@@ -46,5 +46,5 @@ Related Articles
 Static Evaluation
 Static Pro Account
 EOD Drawdown
-S2F Drawdown
 Plan Comparison Overview
+Pro Account and S2F Rules (Simulated Funded)

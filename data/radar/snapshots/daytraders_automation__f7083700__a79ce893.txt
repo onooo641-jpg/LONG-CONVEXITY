@@ -77,7 +77,7 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Handling Technical Issues and Managing Positions in rTrader Pro
 Connect WealthCharts to Rithmic
-Connecting Quantower to Rithmic
+rTrader Pro Copier
 Connecting ATAS to Rithmic
 How to Manage Risk with Rithmic's Auto Liquidate Criteria
 On this page

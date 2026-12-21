@@ -7,7 +7,7 @@ Standard Account Overview
 Alpha Futures Standard Account Rules & Parameters
 B
 Written by Benjamin Chaffee
-Updated over a week ago
+Updated today
 Standard Account is back with some upgrades!.
 ​
 In order to pass a Standard Evaluation: there are two conditions to be met, the trader must reach (+ maintain) the profit target, and satisfy the 50% consistency rule .
@@ -40,13 +40,13 @@ $1,000
 $2,000
 $3,000
 Price
-$129/month
-$239/month
+$149/month
+$249/month
 $349/month
 Evaluation Reset
-$109
-$199
-$289
+$129
+$209
+$299
 Max Position
 5 minis, 50 micros
 10 minis, 100 micros

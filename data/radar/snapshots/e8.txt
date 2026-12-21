@@ -10,48 +10,48 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.06657 +0.00%
-GBPUSD 1.2771 +0.00%
-USDJPY 161.819 +0.00%
-USDCHF 0.8695 +0.00%
-AUDUSD 0.64631 +0.00%
-USDCAD 1.44206 +0.00%
-NZDUSD 0.53548 +0.00%
-BTCUSD 46,605.60 +0.17%
-ETHUSD 1,551.76 +0.02%
-BNBUSD 452.20 +0.07%
-XRPUSD 0.7829 −0.09%
-SOLUSD 59.74 +0.07%
-ADAUSD 0.13221 +0.15%
-DOGEUSD 0.05007 +0.34%
-WTI 81.467 +0.00%
-BRENT 91.263 +0.00%
-SP 7,306.70 +0.00%
-NSDQ 27,840.54 +0.00%
-DOW 49,620.44 +0.00%
-DAX 25,487.43 +0.00%
-NIKKEI 61,290.00 +0.00%
-EURUSD 1.06657 +0.00%
-GBPUSD 1.2771 +0.00%
-USDJPY 161.819 +0.00%
-USDCHF 0.8695 +0.00%
-AUDUSD 0.64631 +0.00%
-USDCAD 1.44206 +0.00%
-NZDUSD 0.53548 +0.00%
-BTCUSD 46,605.60 +0.17%
-ETHUSD 1,551.76 +0.02%
-BNBUSD 452.20 +0.07%
-XRPUSD 0.7829 −0.09%
-SOLUSD 59.74 +0.07%
-ADAUSD 0.13221 +0.15%
-DOGEUSD 0.05007 +0.34%
-WTI 81.467 +0.00%
-BRENT 91.263 +0.00%
-SP 7,306.70 +0.00%
-NSDQ 27,840.54 +0.00%
-DOW 49,620.44 +0.00%
-DAX 25,487.43 +0.00%
-NIKKEI 61,290.00 +0.00%
+EURUSD 1.06897 +0.12%
+GBPUSD 1.27718 +0.06%
+USDJPY 161.619 −0.02%
+USDCHF 0.86835 −0.07%
+AUDUSD 0.64778 −0.02%
+USDCAD 1.44223 +0.06%
+NZDUSD 0.53548 −0.01%
+BTCUSD 45,382.16 −0.35%
+ETHUSD 1,497.83 −0.60%
+BNBUSD 444.33 +0.03%
+XRPUSD 0.7621 −0.38%
+SOLUSD 58.00 −0.62%
+ADAUSD 0.12791 −1.08%
+DOGEUSD 0.04814 +0.06%
+WTI 81.081 +0.19%
+BRENT 90.321 +0.00%
+SP 7,331.40 +0.05%
+NSDQ 28,019.44 +0.14%
+DOW 49,616.94 −0.02%
+DAX 25,680.58 +0.12%
+NIKKEI 61,597.00 +0.19%
+EURUSD 1.06897 +0.12%
+GBPUSD 1.27718 +0.06%
+USDJPY 161.619 −0.02%
+USDCHF 0.86835 −0.07%
+AUDUSD 0.64778 −0.02%
+USDCAD 1.44223 +0.06%
+NZDUSD 0.53548 −0.01%
+BTCUSD 45,382.16 −0.35%
+ETHUSD 1,497.83 −0.60%
+BNBUSD 444.33 +0.03%
+XRPUSD 0.7621 −0.38%
+SOLUSD 58.00 −0.62%
+ADAUSD 0.12791 −1.08%
+DOGEUSD 0.04814 +0.06%
+WTI 81.081 +0.19%
+BRENT 90.321 +0.00%
+SP 7,331.40 +0.05%
+NSDQ 28,019.44 +0.14%
+DOW 49,616.94 −0.02%
+DAX 25,680.58 +0.12%
+NIKKEI 61,597.00 +0.19%
 Over $82M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,637+ traders is open - ask anyone who has been through the process.
+$82M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,657+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

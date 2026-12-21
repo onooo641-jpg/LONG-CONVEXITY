@@ -7,7 +7,7 @@ Reset
 Reset Evaluation or Qualified Account
 B
 Written by Benjamin Chaffee
-October 28, 2026
+Updated today
 A Reset allows you to return your trading account to the default settings. This includes starting Account Balance, Maximum Loss Limit, and Trading Days.
 Evaluation Reset
 Traders may purchase a Reset at any point during their Evaluation subscription. You can purchase Evaluation Resets directly on your dashboard.
@@ -25,19 +25,19 @@ $189
 25k Evaluation
 $79
 50k Evaluation
-$109
+$129
 100k Evaluation
 $319
 50k Evaluation
 $149
 100k Evaluation
-$199
+$209
 150k Evaluation
 $449
 100k Evaluation
 $249
 150k Evaluation
-$289
+$299
 Qualified Account Reset *NEW*
 Qualified Resets are only available on Zero and Standard Accounts.
 ​

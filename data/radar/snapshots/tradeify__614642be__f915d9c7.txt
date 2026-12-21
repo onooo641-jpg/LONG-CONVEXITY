@@ -53,159 +53,141 @@ Request a payout, get paid in minutes. Daily payouts available on Select plans
 Get funded - 30% OFF
 Over $500 million in verified payouts
 Choose Your Account
-Growth Pass in 1 day
-Quick evaluation • 5 day payouts
-Select Pass in 3 days
+Growth Gauntlet
+Challenge
+5-payout challenge
+SOLD OUT
+Select
+Daily payouts
+SOLD OUT
+Lightning
+Instant funding
+SOLD OUT
+Miami
+Static drawdown
+SOLD OUT
 Daily payouts • Flexible funded rules
-Lightning Instant
-Instant funding • 5 day payouts
-Miami Static drawdown • Daily payouts
-1 step Evaluation
-80% profit split + 10% to Live Funds
-Live account after $12,000 in payouts
-Learn more
-Tradeify Terminal
-Sold out
-Tradeify Terminal
+Platforms (vary by plan)
 Tradovate
+SOLD OUT
 WealthCharts
+SOLD OUT
 Rithmic / Tradesea
-Thank you! Your submission has been received!
-Oops! Something went wrong while submitting the form.
-MOST POPULAR
-25K Evaluation
-$359
-$251
-one time payment
-Profit Target
+SOLD OUT
+tdfy
+Tradeify Terminal
+SOLD OUT
+Account size
+$50,000
+$10K
+$25K
+$50K
+$100K
+$150K
+$300K
+Profit target
+5%
+6%
+7%
 $1,500
-Trailing Max Drawdown (EOD)
-$1,000
-Daily Loss Limit
-$600
+Daily loss limit
+None
+Soft
+Your profit split
+70%
+80%
+90%
+Select
+1-step evaluation
+$50,000
+Daily
+Payouts
+$1,250
+Max daily payout
+$109
+Reset fee
+40%
 Consistency
 None
+Rule
+None
+Rule
+None
+Rule
+None
+Rule
+None
+Rule
+None
+Rule
+None
+Rule
+None
+Rule
+None
+Rule
+View funded rules ↻ Funded rules
 View Funded Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-25K Funded
-$359
-$251
-one time payment
-Payout Frequency
-5 Days
-Max Accounts
-5
-Consistency
-35%
-Daily Loss Limit
-$600
-View Evaluation Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-50K Evaluation
-$359
-$251
-one time payment
+$99
+$165
+40% off
+Code SEP ⧉
+Code
+SEP
+One-time
+Add bundle
++$371
+Buy 5 accounts, save 5%
+Start 50K Select
+Pick Daily or Flex payouts once you're funded. Closes after payout 5.
+1
+Pass the evaluation
 Profit Target
 $3,000
 Trailing Max Drawdown (EOD)
-$1,000
+$2,000
 Daily Loss Limit
-$600
-Consistency
 None
-View Funded Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-50K Funded
-$359
-$251
-one time payment
-Profit Target
+Reset Fee
+$109
+Consistency
+40%
+30%
+40%
+50%
+Activation Fee
+None
+Max Contracts
+4 minis / 40 micros
+2
+Get funded
+Funded path
 Daily
 Flex
 Payout Frequency
 Daily
 5 days
 Max Payout
-$600
 $1,250
-Daily Loss Limit
-$500
+$2,500
+Consistency
 None
-View Evaluation Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-100K Evaluation
-$359
-$251
-one time payment
-Profit Target
-$6,000
-Trailing Max Drawdown (EOD)
+None
+Daily Loss Limit
 $1,000
-Daily Loss Limit
-$600
-Consistency
 None
-View Funded Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-100K Funded
-$359
-$251
-one time payment
-Payout Frequency
-5 Days
-Max Accounts
-5
-Consistency
-35%
-Daily Loss Limit
-$600
-View Evaluation Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-150K Evaluation
-$359
-$251
-one time payment
-Profit Target
-$9,000
-Trailing Max Drawdown (EOD)
-$1,000
-Daily Loss Limit
-$600
-Consistency
-None
-View Funded Rules
-Start with 25k
-Save $X with code DASH
-MOST POPULAR
-150K Funded
-$359
-$251
-one time payment
-Payout Frequency
-5 Days
-Max Accounts
-5
-Consistency
-35%
-Daily Loss Limit
-$600
-View Evaluation Rules
-Start with 25k
-Save $X with code DASH
-Buy 5 accounts in a bundle and save 5%
-Activate the bundle at checkout
+Max Drawdown (EOD)
+$2,000
+$2,000
+VISA
+Mastercard
+AMEX
+PayPal
+Apple Pay
+Google Pay
+₿
+ETH
+USDC
 1 hour payouts
 24/7 support
 Crypto payments

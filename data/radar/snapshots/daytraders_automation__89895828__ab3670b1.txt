@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Bookmap Connect BookMap to Rithmic Connect BookMap to Rithmic
 A step-by-step guide to connecting BookMap to the Rithmic platform for Day traders.
-Updated yesterday
+Updated this week
 Copy for LLM
 Before You Begin: Make sure you’ve updated to the latest version of BookMap (7.4 or higher) for seamless connection to the Day Traders server. Without the update, you won't be able to connect properly. You must also have an active Global or Global Plus plan directly from Bookmap, and have Rithmic Level 2 data add-on from us to use it.
 ​

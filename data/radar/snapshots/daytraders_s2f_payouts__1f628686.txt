@@ -35,7 +35,7 @@ Related Articles
 Trail Consistency
 Static Consistency
 EOD Consistency
-S2F Payouts
+S2L Consistency
 Payout Rules for All Accounts
 On this page
 How it's calculated

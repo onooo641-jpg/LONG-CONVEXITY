@@ -56,11 +56,11 @@ Pro Accounts keep the same limits as their evaluation.
 Any attempt to get around these limits, for example by splitting positions across platforms or tools, leads to account closure.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-EOD Daily Loss Limit
 S2F Account
 Qualifying Days (QDays)
 Plan Comparison Overview
 Instruments and Commissions
+Pro Account and S2F Rules (Simulated Funded)
 On this page
 How it's counted
 Max contracts by plan

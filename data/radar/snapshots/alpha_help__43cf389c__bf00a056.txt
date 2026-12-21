@@ -7,7 +7,7 @@ Static Account Overview
 OPS #003 - Static
 B
 Written by Benjamin Chaffee
-Updated this week
+Updated today
 For a limited time only, the Static Account is available in the Alpha Ops portal.
 Alpha Ops is a way for Alpha to test limited release plans based on trader feedback with potential to become a permanent product.
 ​
@@ -20,9 +20,6 @@ This drop includes our lowest entry to market accounts and static drawdown in bo
 4.) No News Trading Rule
 5.) 90% profit split
 6.) One time fee, no subscription
-7.) No buffer zone or 50% of profit withdrawal rule
-​
-​
 Parameters
 Static 5k
 Static 10k
@@ -64,10 +61,10 @@ News Trading
 No restrictions
 No restrictions
 No restrictions
-Qualification for Payouts
-Withdraw every 5 winning days of $100 or more.
-Withdraw every 5 winning days of $100 or more.
-Withdraw every 5 winning days of $100 or more.
+Withdrawal Details
+Withdraw up to 50% of your profits every 5 winning days of $100 or more.
+Withdraw up to 50% of your profits every 5 winning days of $100 or more.
+Withdraw up to 50% of your profits every 5 winning days of $100 or more.
 Withdrawal Limit
 $200 minimum $2,000 maximum
 $200 minimum $2,500 maximum
