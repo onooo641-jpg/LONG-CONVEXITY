@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -13,19 +13,19 @@ dashboard). If Z or another CFD bot runs on the same PC, set `InpLinkOn` = true.
 
 ## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
 Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from
-`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except Finotive 1-Phase 1.25 and FunderPro 1.5 (CFDTICK2, 18 Dec). `InpLimitSec` 0 (market entry) except WSFunded 60, Finotive Pro 60, FunderPro 30; `InpLimitAtMid` false (CFDLEVER, 19 Dec).
+`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except FunderPro 1.5 (CFDTICK2; Finotive 1-Phase's 1.25 switched off 21 Dec). `InpLimitSec` 0 (market entry) except WSFunded 60 and Finotive Pro 60 (FunderPro's 30 switched off 21 Dec); `InpLimitAtMid` false. **21 Dec tick harness:** the bot's own code on real ticks takes the same trades, fills and exits as the backtest once the backtest uses the bot's quote rule (last tick at or before each second); the $/yr below are on that rule.
 Set `InpIsFunded` = false on the challenge, true once funded. `InpMinHoldSec` = 60 only where the firm bans trades closed
 inside 60 s; then the bot places no stop/target for 60 s (a broker stop at 5 x the stop distance stays on as a crash
 guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or target, else places them.
 
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
-| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 0 | 39,424 (real fills) | 13,710 |
-| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 60 | 42,050 (real fills) | 7,935 |
-| Finotive 1-Phase (**`InpSoftStopH` 1.25**, CFDTICK2) | 935 | 0 (= 1.0) | 0 | 36,040 (real fills) | 5,903 |
-| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; **`InpLimitSec` 30**, CFDLEVER) | 935 | 1.5 | 0 | 32,950 (real fills) | 6,468 |
-| Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 30,996 (real fills) | 14,569 |
-| FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,104 (real fills) | 2,664 |
+| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 0 | 37,553 (real fills, bot quote rule) | 12,796 |
+| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 60 | 40,985 (real fills, bot quote rule) | 8,464 |
+| Finotive 1-Phase (`InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 26,561 (real fills, bot quote rule) | 6,500 |
+| FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | 31,875 (real fills, bot quote rule) | 7,007 |
+| Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 30,762 (real fills, bot quote rule) | 12,929 |
+| FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,836 (real fills, bot quote rule) | 2,664 |
 | Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |
 
 **Add-ons at checkout (CFDADDON, 21 Dec):** FunderPro 90/10 split: buy if it costs under $270 per account; WSFunded 90% split: under $235. FundingPips: keep the Bi-Weekly 80% reward cycle (On Demand 100% is worse in weak years). Funded Squad 100% split (official: 20% of the fee, ~$146): worth it if you use Funded Squad at all.

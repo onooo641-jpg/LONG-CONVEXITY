@@ -13,33 +13,34 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ## 1. What works: one account at each firm that passes
 
-**All CFD figures are on real fills** (updated 19 Dec):
+**All CFD figures are on real fills** (updated 21 Dec, on the bot's own quote rule):
 - real US100 tick prices, spread and stop slippage;
 - the model's cost on top;
 - Hola's $8/lot commission;
 - FundingPips' official leverage;
 - today's improved risk settings;
-- the bot's stop handling (v1.24) and limit-order entry (v1.25), see below.
+- the bot's stop handling (v1.24), limit-order entry (v1.25) and v1.27 settings, see below.
 
 Futures figures already use the worse of on-time and 1-minute-late fills.
 
 | Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| **WSFunded Ultra** (1 account max) ⬆ | CFD | **42,050** | 24,248 | 7,935 | 5.3x | 60 / 182 | 1,587 | 2,529 | 0% |
-| **Finotive 1-Phase Pro** ⬆ | CFD | **39,424** | 25,211 | 13,710 | 2.9x | 55 / 167 | 1,828 | 4,541 | 0% |
-| **Finotive 1-Phase** | CFD | **36,040** | 18,917 | 5,903 | 6.1x | 63 / 179 | 1,300 | 2,285 | 0% |
-| FunderPro Classic ⬆ | CFD | 32,950 | 16,038 | 6,468 | 5.1x | 72 / 181 | 1,617 | 4,185 | 0% |
-| Hola Prime 1-Step Fly ⚠ | CFD | 30,996 | 9,047 | 14,569 | 2.1x | 36 / 125 | 2,394 | 6,611 | 0% |
-| **FundingPips 1-Step Flex** | CFD | 26,104 | 18,515 | **2,664** | **9.8x** | 65 / 212 | 1,332 | 3,066 | 0% |
+| **WSFunded Ultra** (1 account max) ⬇ | CFD | **40,985** | 24,248 | 8,464 | 4.8x | 60 / 182 | 1,587 | 2,529 | 0% |
+| **Finotive 1-Phase Pro** ⬇ | CFD | **37,553** | 25,211 | 12,796 | 2.9x | 55 / 167 | 1,828 | 4,541 | 0% |
+| **FunderPro Classic** ⬇ | CFD | **31,875** | 16,038 | 7,007 | 4.5x | 72 / 181 | 1,617 | 4,185 | 0% |
+| Hola Prime 1-Step Fly ⚠ | CFD | 30,762 | 9,047 | 12,929 | 2.4x | 36 / 125 | 2,394 | 6,611 | 0% |
+| **FundingPips 1-Step Flex** ⬆ | CFD | 26,836 | 18,515 | **2,664** | **10.1x** | 65 / 212 | 1,332 | 3,066 | 0% |
+| Finotive 1-Phase ⬇ | CFD | 26,561 | 18,917 | 6,500 | 4.1x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | | 7,551 | 0.5x | 141 / 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | | 5,135 | 0.6x | 136 / 300 | 851 | 947 | 0% |
 | Topstep 50K (baseline) | Futures | 2,197 | | 4,786 | 0.5x | 112 / 241 | 1,184 | 1,822 | 0% |
 
-⬇ = corrected down 21 Dec (Funded Squad's official $3,000/day profit cap and 80% split, see below). ⬆ = settings improved 19 Dec. CFD rows are sorted by $/yr and are all at the bot v1.25 settings (every column
-re-run 19 Dec, re-run identical). Best for least cash: FundingPips. Most profit: WSFunded (one account only), then
-Finotive Pro; Finotive 1-Phase is the best profit for its cash.
+⬇/⬆ = changed 21 Dec. The CFD $/yr and cash columns now use **the bot's own quote rule** (the tick harness showed the
+bot uses the last price at or before each second; the old model used the first price 1 s later), at the bot v1.27
+settings (re-run identical). Funded Squad is down for its official $3,000/day cap and 80% split. The payout-timing columns
+are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (one account only), then Finotive Pro.
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -47,6 +48,21 @@ Finotive Pro; Finotive 1-Phase is the best profit for its cash.
 - **Never paid:** the share of starts still unpaid by October 2026.
 
 **What changed on 21 Dec**
+- **The bot's own code was run on 100 real US100 tick days (tick harness, the "demo" check).** It never left a position
+  open; with injected broker errors (failed close, ignored stop change, failed cancel) and a restart in the middle of
+  every trade it still finished every day correctly. Its trades, fills and exits are **identical** to the backtest once
+  the backtest uses the bot's quote rule (last price at or before each second).
+- **What that changed:** every CFD figure is now on the bot's quote rule (1-4% lower for most firms; FundingPips +3%).
+  - WSFunded and Finotive Pro keep the limit-order entry (still +6% and +15%).
+  - FunderPro: limit entry off. Under the bot's quote rule it no longer helps; FunderPro is $31.9K with plain entry
+    (vs $30.3K if the limit stayed on).
+  - Finotive 1-Phase: close-based stop off. The rule set before the test said a trade must not lose on average, and it
+    did (-0.02R). Now $26.6K (it would be ~$30.5K with it on: the money test still liked it, but the rule was fixed in
+    advance, so it stays off).
+- **Bot v1.27:** the harness found that the 60 s hold (WSFunded, Funded Squad) could end up to 1 s early (59.x s), which
+  would count as a trade under 60 s. Fixed: it now waits a full 60 s.
+- **Total, one account at each CFD firm:** about $201K/yr (was $214K this morning, $232K on 19 Dec), plus about $11K
+  from the WSFunded and FunderPro split add-ons.
 - **Bot v1.26 (safer order handling).** An outside review you pasted listed 7 failure paths in v1.25; all 7 were real
   and are fixed: every trade call now checks the server's answer and retries (stop/target placement, hold-end close,
   soft-stop close, limit cancel); after a restart the bot keeps its magic number (before, a restart during the limit's
@@ -63,19 +79,17 @@ Finotive Pro; Finotive 1-Phase is the best profit for its cash.
 
   | Firm | Add-on | $/yr with it | Buy if it costs under |
   |---|---|---|---|
-  | WSFunded Ultra | 90% split (third-party source) | 42,050 -> **48,297** (+15%) | $235 |
-  | FunderPro Classic | 90/10 split (official) | 32,950 -> **37,773** (+15%) | $270 |
+  | WSFunded Ultra | 90% split (third-party source) | 42,050 -> **48,297** (+15%; ~47K on the bot's quote rule) | $235 |
+  | FunderPro Classic | 90/10 split (official) | 32,950 -> **37,773** (+15%; ~36.5K on the bot's quote rule) | $270 |
   | Funded Squad | 100% split (official, ~20% of fee = ~$146) | 6,418 -> 9,484 | $338 |
 
   Typical firms charge 10-25% of the fee for a split upgrade ($53-132 at WSFunded/FunderPro), well under the limits, so
   these are likely worth taking. Not worth it: FundingPips "On Demand 100%" instead of Bi-Weekly 80% (worse in weak
   years), Funded Squad weekly/on-demand/no-hold add-ons.
-- **Total, one account at each CFD firm:** about $214K/yr (was $232K; Funded Squad's correction), plus about $11K if
-  the WSFunded and FunderPro split add-ons are bought.
 - **Forward paper log:** the CFD rule hit its target on 18 Dec (+8R) and closed +6.3R on 17 Dec (09:50 hold version).
 
 **What changed on 19 Dec (CFDLEVER: every lever left that does not change the signal)**
-- **Limit-order entry (bot v1.25), adopted at WSFunded, Finotive Pro and FunderPro.** Instead of buying at the ask, the
+- **Limit-order entry (bot v1.25), adopted at WSFunded, Finotive Pro and FunderPro** (FunderPro's switched off 21 Dec). Instead of buying at the ask, the
   bot places a limit at the bid (sell: at the ask) for 60 s (FunderPro 30 s), then buys at market if unfilled. About 9 in
   10 fill, saving the spread.
   - Picked on 2024 ticks; it also beat market entry on 2025-26 ticks, which it never saw: +0.02R per trade, about +20%
@@ -166,11 +180,12 @@ short.
 
 ---
 
-## 2. Checks before real money (all three done, 18 Dec)
+## 2. Checks before real money (all done; tick harness added 21 Dec)
 
 | Check | What it answers | Status |
 |---|---|---|
 | **Bot logic** | Does the MT5 bot take the same trades as the backtest? | ✅ **PASS.** 99.7-99.9% same days, same total R; re-run identical. It found and fixed a real bug: on US half-days the bot used to hold the position overnight. Fixed in v1.23, which needs `early_close_2026_27.csv` in `MQL5\Files`. |
+| **Bot on real ticks (demo check)** | Do limit orders fill as modelled, and does the bot survive broker errors and restarts? | ✅ **Yes (21 Dec).** 100 tick days, 11 runs: identical trades/fills/exits to the backtest on the bot's quote rule; nothing ever left open; errors and restarts handled. Found and fixed the 1 s-short hold (v1.27); FunderPro limit and Finotive 1-Phase soft stop switched off. A live broker demo is still worth a week before real money (your step: MT5 demo login). |
 | **Spread** | Are real US100 spreads close to what the model charges (~1.9 points)? | ✅ **Close enough** (third-party source): FundingPips 2.4, Hola 2.3, Finotive 2.0 points. Slightly above the model, but well inside the 2x-cost stress test. WSFunded, FunderPro and Funded Squad are not listed anywhere readable. |
 | **Real tick fills** | Do profits survive real tick-by-tick fills? | ✅ **Survives.** Every CFD account stays at $22-40K/yr on real fills (bot v1.24) (table above). FundingPips keeps the least of its quoted figure (70%), so start it small and compare its first 20 trades. The cost is the spread plus rare stop gaps. Re-run identical. |
 
@@ -185,12 +200,12 @@ Earlier checks already passed:
 ## 3. Waiting on Jx (only he can do these)
 
 1. **Choose the first firm.**
-   - Verified options, by profit on real fills (2024-26, bot v1.26 settings):
-     - **WSFunded Ultra:** $42K/yr on $7.9K cash ($48K with the 90% split add-on). One account only.
-     - **Finotive 1-Phase Pro:** $39K on $13.7K. Finotive 1-Phase is $36K on $5.9K (best profit for its cash). Both
-       are 65% off with HOLIDAY65 until 23 Dec; their strike rules are read and fit the settings.
-     - **FunderPro Classic:** $33K on $6.5K ($38K with the 90/10 split add-on). The only one that allows a VPS.
-     - **FundingPips Flex:** $26K on only $2.7K.
+   - Verified options, by profit on real fills (2024-26, bot v1.27 settings, bot's quote rule):
+     - **WSFunded Ultra:** $41K/yr on $8.5K cash (~$47K with the 90% split add-on). One account only.
+     - **Finotive 1-Phase Pro:** $38K on $12.8K. Finotive 1-Phase is $27K on $6.5K. Both are 65% off with HOLIDAY65
+       until 23 Dec; their strike rules are read and fit the settings.
+     - **FunderPro Classic:** $32K on $7.0K (~$36.5K with the 90/10 split add-on). The only one that allows a VPS.
+     - **FundingPips Flex:** $27K on only $2.7K.
    - Skip Funded Squad (now $6.4K/yr after its real rules).
    - Hola: only if the checkout shows Malaysia and a US100 contract size of 10 (MT5 symbol spec). Otherwise skip it.
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
