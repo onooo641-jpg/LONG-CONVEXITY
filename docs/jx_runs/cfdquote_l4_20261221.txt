@@ -1,0 +1,19 @@
+CFDLEVER L4 limit entry: pick per rule and stop type on 2024 ticks, kept only if 2025-26 mean R beats market (A1);
+account adopts it if real-fill 2024-26 $/yr >= 1.05x market entry at the adopted settings.
+
+  OD575 h2=0 stop C1.25   : pick LM60_C1.25  (2024 +0.3993; 2025-26 +0.1115 vs market +0.1041)
+  OD575 h2=0 stop C1.5    : pick A1_C1.5     (2024 +0.4997; 2025-26 +0.0873 vs market +0.1108)
+  OD575 h2=0 stop intrabar: pick LB60        (2024 +0.4607; 2025-26 +0.1372 vs market +0.1193)
+  OD575 h2=1 stop C1.25   : pick LM60_C1.25  (2024 +0.3983; 2025-26 +0.1277 vs market +0.1193)
+  OD575 h2=1 stop C1.5    : pick A1_C1.5     (2024 +0.5032; 2025-26 +0.0889 vs market +0.1106)
+  OD575 h2=1 stop intrabar: pick LB60        (2024 +0.4527; 2025-26 +0.1416 vs market +0.1254)
+  OD590 h2=1 stop C1.25   : pick A1_C1.25    (2024 +0.2526; 2025-26 -0.0191 vs market -0.0191)
+  OD590 h2=1 stop C1.5    : pick A1_C1.5     (2024 +0.2598; 2025-26 -0.0231 vs market -0.0231)
+  OD590 h2=1 stop intrabar: pick A1          (2024 +0.2762; 2025-26 -0.0425 vs market -0.0425)
+
+  FunderPro Classic 100K                               market entry kept (no limit variant chosen for its rule)
+  Finotive 1-Phase Pro 100K                                   A1   32,589 (cash 13,710)        LB60   37,553 (cash 12,796)  1.15x  16-20  25,211  -> ADOPT
+  Finotive 1-Phase 100K                                 A1_C1.25   30,533 (cash  5,903)  LM60_C1.25   35,609 (cash  8,450)  1.17x  16-20  18,917  -> ADOPT
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)         A1   30,762 (cash 12,929)        LB60   30,819 (cash 13,387)  1.00x  16-20   9,047  -> keep market
+  FundingPips 1-Step Flex 100K                                A1   26,836 (cash  2,664)        LB60   28,602 (cash  2,664)  1.07x  16-20  18,515  -> ADOPT
+  WSFunded Ultra 2-Phase 100K                                 A1   38,572 (cash  7,935)        LB60   40,985 (cash  8,464)  1.06x  16-20  24,248  -> ADOPT

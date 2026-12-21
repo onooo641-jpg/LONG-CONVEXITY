@@ -149,3 +149,20 @@ quote rule -> `data/public/cfdlever_us100_eaquote.csv`, `docs/jx_runs/cfdquote_t
   still does not lose under the EA's quote rule.)
 - Changed settings are re-priced with the same firm simulator before the dashboard changes; re-run once for
   identical output.
+
+### Addendum B results (CFDQUOTE run 50805963778, written before the v1.27 harness re-run)
+- **B1:** the MT5 EA (run 50802444556, the EA's own timing) equals the EA-rule replay: a1, lb60, lb30c15 100% same fill
+  type and exit, mean R diff 0.0000; lb60h2 fills 100%, R diff -0.0014, exit kind 93%: the 7 differing days are the
+  60 s hold end, where v1.26 compared whole seconds and could end the hold up to 1 s early (59.x s after the fill).
+  **Bug fixed in v1.27** (milliseconds; the hold now lasts a full 60 s, which is what WSFunded/Funded Squad's rule needs).
+  The v1.27 harness re-run must show lb60h2 >= 95% exit kind against the EA-rule replay.
+- **B2 (`docs/jx_runs/cfdquote_l4_20261221.txt`):** LB60 re-adopted at WSFunded (1.06x) and Finotive Pro (1.15x).
+  FunderPro: no limit variant chosen for C1.5 (LB30_C1.5 2025-26 +0.087 vs market +0.111) -> `InpLimitSec` 0.
+  The same rule would now also adopt LB60 at FundingPips (1.07x) and LM60_C1.25 at Finotive 1-Phase (1.17x); B2 only
+  allowed keeping or dropping, so these are NOT adopted (candidates for a later pre-registered test).
+- **B3:** OD575 h2=0 on the EA-rule replay: A1 +0.2234, A1_C1.5 +0.2351 (FunderPro keeps C1.5), A1_C1.25 +0.1999
+  (Finotive 1-Phase: soft stop off). Note: by the original CFDTICK2 measure ($/yr) C1.25 would still be 1.15x
+  (30,533 vs 26,561); the pre-registered proxy decides, and the cost is stated.
+- **Prices (`docs/jx_runs/cfdquote_20261221.txt`, re-run identical):** EA-rule real-fill $/yr 2024-26 at the final
+  settings: WSFunded 40,985, Finotive Pro 37,553, FunderPro 31,875, Hola 30,762, FundingPips 26,836, Finotive 1-Phase
+  26,561.

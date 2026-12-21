@@ -237,9 +237,13 @@ jobs:
           { echo "== harness log"; grep -v "^  [A-Z][A-Z]\s" got/tickharness_log.txt 2>/dev/null | head -150; echo; echo "== comparison";
             uv run python -u -m scripts.tickharness_20261219 --compare th got/out 2>&1 | grep -v '^warning:';
             echo "run ${{ github.run_id }}"; } > $f
-          cat $f
+          g=docs/jx_runs/tickharness_eaquote_20261221.txt
+          { echo "TICKHARNESS Addendum B1: harness run ${{ github.run_id }} EA outputs vs the Python replay with the EA quote rule";
+            TICKHARNESS_LEVER=data/public/cfdlever_us100_eaquote.csv uv run python -u -m scripts.tickharness_20261219 --compare th got/out 2>&1 | grep -v '^warning:';
+            echo "run ${{ github.run_id }}"; } > $g
+          cat $f $g
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add $f
+          git add $f $g
           git commit -m "tickharness: run ${{ github.run_id }} [skip ci]" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done

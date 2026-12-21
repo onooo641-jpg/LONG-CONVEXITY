@@ -19,8 +19,8 @@ COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, In
 FIRMS = {
     "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 60, 0.0, 0.125, {}, 6020001),
     "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 60, 0.0, 0.125, {}, 6020002),
-    "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 1.0, 0, 0, 1.25, 0.125, {}, 6020003),
-    "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 30, 1.5, 0.125,
+    "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {}, 6020003),   # soft stop off (TICKHARNESS B3)
+    "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
                   {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),
     "hola": ("Hola Prime 1-Step Fly", 935, 1.5, 2.0, 0, 0, 0.0, 0.125, {}, 6020005),
     "fundingpips": ("FundingPips 1-Step Flex", 935, 1.0, 1.5, 0, 0, 0.0, 0.125, {}, 6020006),
@@ -50,7 +50,7 @@ def preset(key, funded):
     if funded:
         p.update(extra)
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
-    head = [f"; OpeningDriveScaled v1.26 preset: {label}, {'funded' if funded else 'challenge'} "
+    head = [f"; OpeningDriveScaled v1.27 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
     return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"

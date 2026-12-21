@@ -1,0 +1,9 @@
+CFDQUOTE: real-fill $/yr on the tick replay with the EA's own quote rule (0 s delay, last tick at or before each decision), firm simulator as CFDLEVER L4
+
+  account                                                v1.25 settings    24-26   after Addendum B    24-26    16-20    cash
+  WSFunded Ultra 2-Phase 100K                                      LB60   40,985               LB60   40,985   24,248   8,464
+  Finotive 1-Phase Pro 100K                                        LB60   37,553               LB60   37,553   25,211  12,796
+  Finotive 1-Phase 100K                                        A1_C1.25   30,533                 A1   26,561   18,917   6,500
+  FunderPro Classic 100K                                      LB30_C1.5   30,348            A1_C1.5   31,875   16,038   7,007
+  Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)                A1   30,762                 A1   30,762    9,047  12,929
+  FundingPips 1-Step Flex 100K                                       A1   26,836                 A1   26,836   18,515   2,664

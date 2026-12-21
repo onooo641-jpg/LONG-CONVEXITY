@@ -27,7 +27,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.26"
+#property version   "1.27"
 
 
 #include <Trade/Trade.mqh>
@@ -476,9 +476,9 @@ void HoldCheck()
       ulong t = PositionGetTicket(i);
       if(!PositionSelectByTicket(t) || PositionGetInteger(POSITION_MAGIC) != InpMagic || PositionGetString(POSITION_SYMBOL) != _Symbol)
          continue;
-      long opened = PositionGetInteger(POSITION_TIME_MSC) / 1000;      // server time of the fill
+      long openedMs = PositionGetInteger(POSITION_TIME_MSC);           // server time of the fill, ms
       datetime srv = FixedOffset() ? TimeCurrent() : TimeTradeServer();
-      if((long)srv - opened < InpMinHoldSec) return;
+      if((long)srv * 1000 < openedMs + (long)InpMinHoldSec * 1000) return;   // v1.27: a full N s (was up to 1 s short)
       int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
       double sl = GlobalVariableGet(gvHoldSl), tp = GlobalVariableGet(gvHoldTp);
       double px = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
@@ -494,7 +494,7 @@ void HoldCheck()
       double slPlace = (InpSoftStopH > 0 && GlobalVariableCheck(gvHard)) ? GlobalVariableGet(gvHard) : sl;
       bool ok = TradeDone(trade.PositionModify(t, NormalizeDouble(slPlace, _Digits), NormalizeDouble(tp, _Digits)));
       Journal("hold", "stop/target placed", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()),
-              DoubleToString(slPlace, _Digits), DoubleToString(tp, _Digits), IntegerToString((int)((long)srv - opened)));
+              DoubleToString(slPlace, _Digits), DoubleToString(tp, _Digits), IntegerToString((int)((long)srv - openedMs / 1000)));
       if(!ok) GlobalVariableSet(gvHoldOn, 1);                  // try again next second
       return;
      }
