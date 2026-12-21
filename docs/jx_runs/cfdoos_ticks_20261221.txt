@@ -1,0 +1,58 @@
+CFDLEVER L4 limit-entry tick replay, Dukascopy US100, 2021-01-04 .. 2023-12-29, trades 2316, latency 1 s
+
+OD575 h2=0: n 772  (2024 n 0)
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdlever_20261219.py:145: RuntimeWarning: Mean of empty slice
+  print(f"   {nm:10s} mean R all {np.nanmean(x):+.4f}  2024 {np.nanmean(x[y == '2024']):+.4f}"
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/scripts/cfdlever_20261219.py:146: RuntimeWarning: Mean of empty slice
+  f"  2025-26 {np.nanmean(x[y >= '2025']):+.4f}  limit filled {np.nanmean(lim):.0%}")
+   A1         mean R all +0.1430  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30       mean R all +0.0962  2024 +nan  2025-26 +nan  limit filled 77%
+   LB60       mean R all +0.1081  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30       mean R all +0.1103  2024 +nan  2025-26 +nan  limit filled 85%
+   LM60       mean R all +0.1075  2024 +nan  2025-26 +nan  limit filled 90%
+   A1_C1.25   mean R all +0.1332  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30_C1.25 mean R all +0.0914  2024 +nan  2025-26 +nan  limit filled 77%
+   LB60_C1.25 mean R all +0.1131  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30_C1.25 mean R all +0.0996  2024 +nan  2025-26 +nan  limit filled 85%
+   LM60_C1.25 mean R all +0.1171  2024 +nan  2025-26 +nan  limit filled 90%
+   A1_C1.5    mean R all +0.1359  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30_C1.5  mean R all +0.1072  2024 +nan  2025-26 +nan  limit filled 77%
+   LB60_C1.5  mean R all +0.1166  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30_C1.5  mean R all +0.1162  2024 +nan  2025-26 +nan  limit filled 85%
+   LM60_C1.5  mean R all +0.1210  2024 +nan  2025-26 +nan  limit filled 90%
+
+OD575 h2=1: n 772  (2024 n 0)
+   A1         mean R all +0.1598  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30       mean R all +0.1098  2024 +nan  2025-26 +nan  limit filled 77%
+   LB60       mean R all +0.1210  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30       mean R all +0.1251  2024 +nan  2025-26 +nan  limit filled 85%
+   LM60       mean R all +0.1215  2024 +nan  2025-26 +nan  limit filled 90%
+   A1_C1.25   mean R all +0.1433  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30_C1.25 mean R all +0.0998  2024 +nan  2025-26 +nan  limit filled 77%
+   LB60_C1.25 mean R all +0.1209  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30_C1.25 mean R all +0.1086  2024 +nan  2025-26 +nan  limit filled 85%
+   LM60_C1.25 mean R all +0.1256  2024 +nan  2025-26 +nan  limit filled 90%
+   A1_C1.5    mean R all +0.1478  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30_C1.5  mean R all +0.1186  2024 +nan  2025-26 +nan  limit filled 77%
+   LB60_C1.5  mean R all +0.1274  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30_C1.5  mean R all +0.1277  2024 +nan  2025-26 +nan  limit filled 85%
+   LM60_C1.5  mean R all +0.1322  2024 +nan  2025-26 +nan  limit filled 90%
+
+OD590 h2=1: n 772  (2024 n 0)
+   A1         mean R all +0.1446  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30       mean R all +0.1530  2024 +nan  2025-26 +nan  limit filled 79%
+   LB60       mean R all +0.1257  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30       mean R all +0.1359  2024 +nan  2025-26 +nan  limit filled 87%
+   LM60       mean R all +0.1307  2024 +nan  2025-26 +nan  limit filled 91%
+   A1_C1.25   mean R all +0.1315  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30_C1.25 mean R all +0.1397  2024 +nan  2025-26 +nan  limit filled 79%
+   LB60_C1.25 mean R all +0.1454  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30_C1.25 mean R all +0.1246  2024 +nan  2025-26 +nan  limit filled 87%
+   LM60_C1.25 mean R all +0.1307  2024 +nan  2025-26 +nan  limit filled 91%
+   A1_C1.5    mean R all +0.1367  2024 +nan  2025-26 +nan  limit filled 100%
+   LB30_C1.5  mean R all +0.1407  2024 +nan  2025-26 +nan  limit filled 79%
+   LB60_C1.5  mean R all +0.1484  2024 +nan  2025-26 +nan  limit filled 84%
+   LM30_C1.5  mean R all +0.1249  2024 +nan  2025-26 +nan  limit filled 87%
+   LM60_C1.5  mean R all +0.1342  2024 +nan  2025-26 +nan  limit filled 91%
+
+run 50815591136, quote rule prev, 2021-01-01 .. 2023-12-31, parts: part_0.csv part_1.csv part_10.csv part_11.csv part_12.csv part_13.csv part_14.csv part_15.csv part_16.csv part_17.csv part_18.csv part_19.csv part_2.csv part_3.csv part_4.csv part_5.csv part_6.csv part_7.csv part_8.csv part_9.csv 
