@@ -1,4 +1,4 @@
-mt5 compile run 50428765020 2026-12-19T02:00:48.9385848+00:00
+mt5 compile run 50777887592 2026-12-21T10:14:01.1696479+00:00
 download size 23784536
 metaeditor present: True
 no MQL5 folder in the install dir; starting terminal once in portable mode
@@ -42,8 +42,8 @@ MQL5 folder: C:\Program Files\MetaTrader 5\MQL5
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 711 ms elapsed, cpu='X64 Regular'
-RESULT ExportM1.mq5: COMPILED (12480 bytes)
+  Result: 0 errors, 0 warnings, 590 ms elapsed, cpu='X64 Regular'
+RESULT ExportM1.mq5: COMPILED (12580 bytes)
 == ImportUS100.mq5
   
   
@@ -83,8 +83,8 @@ RESULT ExportM1.mq5: COMPILED (12480 bytes)
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 751 ms elapsed, cpu='X64 Regular'
-RESULT ImportUS100.mq5: COMPILED (12528 bytes)
+  Result: 0 errors, 0 warnings, 609 ms elapsed, cpu='X64 Regular'
+RESULT ImportUS100.mq5: COMPILED (12324 bytes)
 == OpeningDriveScaled.mq5
   
   
@@ -131,8 +131,8 @@ RESULT ImportUS100.mq5: COMPILED (12528 bytes)
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 1331 ms elapsed, cpu='X64 Regular'
-RESULT OpeningDriveScaled.mq5: COMPILED (87312 bytes)
+  Result: 0 errors, 0 warnings, 1128 ms elapsed, cpu='X64 Regular'
+RESULT OpeningDriveScaled.mq5: COMPILED (89366 bytes)
 == ProbeExport.mq5
   
   
@@ -172,5 +172,5 @@ RESULT OpeningDriveScaled.mq5: COMPILED (87312 bytes)
    : information: generating code 95%
    : information: generating code 100%
    : information: code generated
-  Result: 0 errors, 0 warnings, 856 ms elapsed, cpu='X64 Regular'
-RESULT ProbeExport.mq5: COMPILED (19052 bytes)
+  Result: 0 errors, 0 warnings, 719 ms elapsed, cpu='X64 Regular'
+RESULT ProbeExport.mq5: COMPILED (18530 bytes)
