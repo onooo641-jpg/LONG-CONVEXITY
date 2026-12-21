@@ -1,0 +1,69 @@
+"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.26 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
+
+uv run python -m scripts.cfd_presets  -> 00_JX_START_HERE/presets/<firm>_<challenge|funded>.set (UTF-16LE, as MT5 saves them)
+"""
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parents[1] / "00_JX_START_HERE" / "presets"
+
+COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, InpAnchorTrigger="true",
+              InpSoftStopH=0.0, InpLimitSec=0, InpLimitAtMid="false", InpMinHoldSec=0, InpMaxLev=0.0,
+              InpCatStopMult=5.0, InpAccountSize=100000.0, InpFlatHHMM=1555, InpRangeDays=20, InpLateMinutes=3,
+              InpMaxSpreadPts=6.0, InpPriceToIndex=1.0, InpServerUsDst="true", InpServerEuDst="false",
+              InpServerGmtOffsetMin=-1, InpTradeEnabled="true", InpNewsFile="", InpNewsMinutes=0,
+              InpEarlyCloseFile="early_close_2026_27.csv", InpNewsHold="false",
+              InpJournal="opening_drive_journal.csv", InpLinkOn="false", InpLinkFolder="lc_positions",
+              InpClaimWaitSec=2, InpZWaitSec=10)
+
+# key: (label, entry, funded risk, challenge risk, hold s, limit s, soft H, InpF, extra on funded, magic)
+FIRMS = {
+    "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 60, 0.0, 0.125, {}, 6020001),
+    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 60, 0.0, 0.125, {}, 6020002),
+    "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 1.0, 0, 0, 1.25, 0.125, {}, 6020003),
+    "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 30, 1.5, 0.125,
+                  {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),
+    "hola": ("Hola Prime 1-Step Fly", 935, 1.5, 2.0, 0, 0, 0.0, 0.125, {}, 6020005),
+    "fundingpips": ("FundingPips 1-Step Flex", 935, 1.0, 1.5, 0, 0, 0.0, 0.125, {}, 6020006),
+    "fundedsquad": ("Funded Squad 1-Step Lite", 950, 1.0, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),
+}
+ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
+         "InpEvalRiskPct", "InpIsFunded", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
+         "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
+         "InpLateMinutes", "InpMaxSpreadPts", "InpPriceToIndex", "InpServerUsDst", "InpServerEuDst",
+         "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
+         "InpNewsHold", "InpMagic", "InpJournal", "InpLinkOn", "InpLinkFolder", "InpEngineId", "InpClaimWaitSec",
+         "InpZWaitSec"]
+
+
+def fmt(v):
+    if isinstance(v, float):
+        return f"{v:.1f}" if v == int(v) else f"{v:g}"
+    return str(v)
+
+
+def preset(key, funded):
+    label, entry, rf, rc, hold, lim, soft, f, extra, magic = FIRMS[key]
+    p = dict(COMMON)
+    p.update(InpProgram=f"{label} {'funded' if funded else 'challenge'}", InpEntryHHMM=entry, InpF=f,
+             InpRiskPct=rf, InpEvalRiskPct=rc, InpIsFunded="true" if funded else "false", InpMinHoldSec=hold,
+             InpLimitSec=lim, InpSoftStopH=soft, InpMagic=magic, InpEngineId=f"cfd:{key}1")
+    if funded:
+        p.update(extra)
+    assert set(ORDER) == set(p), set(ORDER) ^ set(p)
+    head = [f"; OpeningDriveScaled v1.26 preset: {label}, {'funded' if funded else 'challenge'} "
+            "(00_JX_START_HERE/2_BOT_SETUP.md)",
+            "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
+    return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    for key in FIRMS:
+        for funded in (False, True):
+            path = OUT / f"{key}_{'funded' if funded else 'challenge'}.set"
+            path.write_bytes(b"\xff\xfe" + preset(key, funded).encode("utf-16-le"))
+            print(path.name)
+
+
+if __name__ == "__main__":
+    main()
