@@ -1,0 +1,4 @@
+CFDREGIME Stage 2: 2024-26 real-fill $/yr on the US100 tick replay, bot quote rule; PASS needs >= 1.05x the current setting
+
+  Finotive 1-Phase 100K        current   26,561 (cash  6,500)   D_up      29,153 (cash  7,278)  1.10x  16-20 bars  23,207  -> STAGE 2 PASS
+  FunderPro Classic 100K       current   31,875 (cash  7,007)   T_down    38,132 (cash  9,163)  1.20x  16-20 bars  16,925  -> STAGE 2 PASS
