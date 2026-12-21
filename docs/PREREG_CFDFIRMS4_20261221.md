@@ -1,0 +1,65 @@
+# PREREG CFDFIRMS4 (2026-12-21): more CFD firms, priced like CFDFIRMS3
+
+**Why (Jx, 2026-12-21):** "Find more firms then" / "Find even more firms too as much as possible."
+
+**Discovery (done before this file).** Render runs of 2026-12-21 (`scripts/prop7_render.py` keys cfd81, cfd83, cfd82*):
+directory pages (propfirmmap news, propfirmmatch new list, propfirmreviews, dailyforex, bestprops, yourfunding,
+fundedenigma, PFM Malaysia + EA list) gave 273 firm names; about 75 were never screened in this repo. Official sites of
+seven were rendered first (Texaris, Pipcy, AIFO, Moneta Funded, Funded Academy, SabioTrade, Equity Edge).
+
+**Stage 0 desk screen, batch 1 (official pages, render file
+`data/public/prop7_render_cfd82tex_cfd82pip_cfd82aifo_cfd82mon_cfd82fa_cfd82sab_cfd82ee_cfd83_cfd81.json.gz`):**
+
+| Firm | Result | Reason (official page) |
+|---|---|---|
+| Texaris | out | every page 403 (not worked around) |
+| Moneta Funded | out | every page 403 |
+| Equity Edge | out | site returns an empty shell (no rules readable) |
+| Funded Academy | out | terms 14.3: automated trading "only with prior written approval" (no support emails rule) |
+| SabioTrade | waits for batch 2 | rules read (10% target, 5% daily, 6% trailing, 55% best-day rule, 1:30) but no EA policy found |
+| Pipcy | waits for batch 2 | funded rules live in a separate Pipcy Account Agreement (not yet read); EA status not stated (terms 14.1.4 bans "software ... that could manipulate or abuse"); company registered 2026; funded loss rules changed 6 Dec 2026 |
+| **AIFO** | **priced** | EAs allowed on 1-Step and 2-Step and their funded accounts; Malaysia not on the restricted list; static max loss; no consistency score |
+
+AIFO rule risks (priced as if allowed, per the CLAUDE.md "unclear firm" rule; named here so they are read before money):
+1. EA FAQ: "Each EA must use a unique trading strategy ... do not use ... identical or substantially similar strategies
+   across different accounts." Read as: one AIFO account at a time. The same bot also runs at other firms.
+2. "Account Cycling" ban (buying several evaluations in a short period and sacrificing some). The model buys one at a time
+   and re-buys only after a breach.
+3. "Gambling behaviour": more than 40% of margin in one instrument, or repeatedly reaching 90% of the daily loss limit.
+   Sizing leverage is therefore 0.4 x the instrument leverage.
+4. Leverage page: 2-Step challenge indices 1:50; "other account types" 1:10. The 2-Step page says funded leverage "up to
+   1:100", so the 2-Step funded account is modelled at 1:50 x 0.4 = 20; the 1:10 reading (x 0.4 = 4) is reported as
+   context.
+5. Static max loss does not move up after payouts (modelled: floor stays at the start).
+
+**Programs, batch 1** (`scripts/cfdfirms4_20261221.py`, `BATCH["1"]`):
+- AIFO 2-Step 100K: fee $449 (list, no multi-buy discount), 8% then 5%, 5% daily, 10% static, 3 days per phase; funded
+  5%/10% static, payout every 14 days, 80% split; sizing leverage 20.
+- AIFO 1-Step 100K: fee $489, 10% target, 3% daily, 6% static, 2 days; funded same limits, every 14 days, 80%; sizing
+  leverage 4.
+
+Batch 2 (firms from the second render, `cfd84a`/`cfd84b`) is added as an addendum to this file, with its rules and
+sources, **before** it is priced.
+
+**Method: identical to CFDFIRMS3** (`docs/PREREG_CFDFIRMS3_20261217.md`), run by `scripts/cfdfirms4_20261221.py`, which
+imports `scripts/cfdfirms3_20261217.py` and replaces only the program list:
+- 650-setting CFDBEST grid; each program picks its setting by the best mean of its 3 worst calendar years 2016-23
+  (fresh account each year), ties by the 8-year mean. 2024-26 is read once after the choice.
+- Risk 1% per trade, size min(risk / stop, leverage x account / price); cost 0.0075% of price round trip; 10:00 news rule.
+- Decision times as CFDFIRMS3: entry at the signal bar close (bars up to it, 20-day range known at the previous close),
+  size at entry, exit by stop/target/15:55 as bars arrive, buy/pass/payout/breach by account state at each trade. No trade
+  is dropped or chosen by a later outcome.
+
+**Pass criteria (one account, $/yr after split and 1.5% FX, cash = worst dip of cumulative cash):**
+- C1: 2016-20 >= 0 and 2021-23 >= 0. C2: NQ 2013-15 >= 0. C3: 2024-26 at 2x cost > 0.
+- C4: 2024-26 >= $10,000/yr and ratio ($/yr / cash) >= 2.
+- PASS = C1-C4. SIMILAR = PASS and 2024-26 >= $15,000/yr and ratio >= 4. Labels: "rules read" / "flagged".
+
+**Stage B (only for SIMILAR "rules read" programs):** price on the current engine (the bot's OD575 f0.125 k8 setting,
+EA v1.27 inputs, tick-quote rule as the current book), report 2024-26 $/yr and cash next to the six current accounts.
+Whether it joins the book is Jx's choice (money); it is reported, not adopted, by this test.
+
+**Re-run:** PASS programs re-run from the saved choice (`VMODE=rerun`) and must match. Fails are not re-run (Jx 2026-12-15).
+
+**Outputs:** `docs/jx_runs/cfdfirms4_b1_20261221.txt`, choice file `docs/jx_runs/cfdfirms4_b1_choice.txt`; ledger,
+CANDIDATES, NOTES_JX, dashboard and `00_JX_START_HERE/3_ALL_FIRMS_ONE_ACCOUNT.md`.
