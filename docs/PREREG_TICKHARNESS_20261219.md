@@ -166,3 +166,10 @@ quote rule -> `data/public/cfdlever_us100_eaquote.csv`, `docs/jx_runs/cfdquote_t
 - **Prices (`docs/jx_runs/cfdquote_20261221.txt`, re-run identical):** EA-rule real-fill $/yr 2024-26 at the final
   settings: WSFunded 40,985, Finotive Pro 37,553, FunderPro 31,875, Hola 30,762, FundingPips 26,836, Finotive 1-Phase
   26,561.
+- **v1.27 re-run (harness run 50808795510), B1 final: PASS.** Against the EA-rule replay, every run at the EA's own
+  timing passes criteria 1-5: a1, lb60, lb30c15 identical; lb60h2 exit kind 99% (was 93% on v1.26), R diff -0.0004;
+  fault runs and the restart run also pass; nothing left open in any of the 11 runs; the live EA compiles 0/0. (The +1 s
+  runs differ from a 0 s replay by design and are not part of B1.)
+
+**Overall verdict:** the bot's logic equals the backtest on real ticks (on the bot's quote rule) and survives broker
+errors and restarts. Settings changed by Addendum B: FunderPro `InpLimitSec` 0, Finotive 1-Phase `InpSoftStopH` 0.
