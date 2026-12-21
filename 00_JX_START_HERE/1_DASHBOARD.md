@@ -25,8 +25,8 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 
 | Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| **WSFunded Ultra** (1 account max) ⬇ | CFD | **40,985** | 24,248 | 8,464 | 4.8x | 60 / 182 | 1,587 | 2,529 | 0% |
-| **Finotive 1-Phase Pro** ⬇ | CFD | **37,553** | 25,211 | 12,796 | 2.9x | 55 / 167 | 1,828 | 4,541 | 0% |
+| **WSFunded Ultra** (1 account max) ⬇ | CFD | **38,572** | 24,248 | 7,935 | 4.9x | 60 / 182 | 1,587 | 2,529 | 0% |
+| **Finotive 1-Phase Pro** ⬇ | CFD | **32,589** | 25,211 | 13,710 | 2.4x | 55 / 167 | 1,828 | 4,541 | 0% |
 | **FunderPro Classic** ⬇ | CFD | **29,828** | 13,725 | 6,468 | 4.6x | 72 / 181 | 1,617 | 4,185 | 0% |
 | Hola Prime 1-Step Fly ⚠ | CFD | 30,762 | 9,047 | 12,929 | 2.4x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** ⬆ | CFD | 26,836 | 18,515 | **2,664** | **10.1x** | 65 / 212 | 1,332 | 3,066 | 0% |
@@ -49,7 +49,6 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
 - **Never paid:** the share of starts still unpaid by October 2026.
 
 **Running now (21-22 Dec, results go here when done)**
-- 2021-23 check on unseen ticks of two setting changes (Finotive 1-Phase, FundingPips): up to +$11K/yr if they hold.
 - Second trade a day on DAX, FTSE and Nikkei at their own opens (same rule, closed before the US trade): data downloading.
 - New CFD firms, round 1 done: **AIFO 2-Step passes** ($27.7K/yr on $3.1K cash, real ticks; new row above, not bought).
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
@@ -57,6 +56,15 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
 - New CFD firms, round 2: about 70 more never-checked firms' rule pages queued (plus Pipcy and SabioTrade, which need one
   more page each).
+
+**What changed late on 21 Dec**
+- **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back
+  (Finotive 1-Phase soft stop, FundingPips limit entry: both worse than market entry). The limit-order entry also lost at
+  WSFunded and Finotive Pro, so both go back to **market entry** (`InpLimitSec` 0, presets regenerated):
+  WSFunded 40,985 -> **38,572**, Finotive Pro 37,553 -> **32,589**. Six CFD accounts: **$185K/yr** (2024-26), about
+  **$192K with Funded Squad** (was ~$199K); cash for all six together ~$38K. The strategy itself held on the unseen years
+  (+0.14 R per trade, every year positive).
+- New firm: AIFO 2-Step (+$27.7K/yr if bought, see the table).
 
 **What changed on 21 Dec**
 - **The bot's own code was run on 100 real US100 tick days (tick harness, the "demo" check).** It never left a position
@@ -72,9 +80,10 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
     advance, so it stays off).
 - **Bot v1.27:** the harness found that the 60 s hold (WSFunded, Funded Squad) could end up to 1 s early (59.x s), which
   would count as a trade under 60 s. Fixed: it now waits a full 60 s.
-- **Total, one account at each CFD firm:** about $199K/yr (was $214K this morning, $232K on 19 Dec), plus about $10K
+- **Total, one account at each CFD firm:** about $199K/yr at that point (**now ~$192K** after the late change above;
+  was $214K this morning, $232K on 19 Dec), plus about $10K
   from the WSFunded and FunderPro split add-ons.
-- **Cash if you run all of them at once (measured, 21 Dec):** about **$37K** for the six main CFD accounts (+$8K if
+- **Cash if you run all of them at once (measured, 21 Dec):** about **$37K** (now ~$38K with market entry) for the six main CFD accounts (+$8K if
   you add Funded Squad), not the ~$50K you get by adding up the column. Their bad stretches overlap but not fully, and
   payouts from one account pay another's fees. Same answer (~$37-38K) for any start month 2021-2025.
 - **Regime sizing tested (your research plan, step 2): not adopted.** Idea: trade 0.5x/1x/1.5x the risk depending on

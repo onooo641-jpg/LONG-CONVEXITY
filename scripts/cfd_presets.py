@@ -17,8 +17,8 @@ COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, In
 
 # key: (label, entry, funded risk, challenge risk, hold s, limit s, soft H, InpF, extra on funded, magic)
 FIRMS = {
-    "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 60, 0.0, 0.125, {}, 6020001),
-    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 60, 0.0, 0.125, {}, 6020002),
+    "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 0, 0.0, 0.125, {}, 6020001),   # limit off (CFDOOS)
+    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 0, 0.0, 0.125, {}, 6020002),   # limit off (CFDOOS)
     "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {}, 6020003),   # soft stop off (TICKHARNESS B3)
     "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
                   {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),

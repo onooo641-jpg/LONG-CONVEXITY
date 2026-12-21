@@ -13,15 +13,15 @@ dashboard). If Z or another CFD bot runs on the same PC, set `InpLinkOn` = true.
 
 ## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
 Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from
-`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except FunderPro 1.5 (CFDTICK2; Finotive 1-Phase's 1.25 switched off 21 Dec). `InpLimitSec` 0 (market entry) except WSFunded 60 and Finotive Pro 60 (FunderPro's 30 switched off 21 Dec); `InpLimitAtMid` false. **21 Dec tick harness:** the bot's own code on real ticks takes the same trades, fills and exits as the backtest once the backtest uses the bot's quote rule (last tick at or before each second); the $/yr below are on that rule.
+`docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except FunderPro 1.5 (CFDTICK2; Finotive 1-Phase's 1.25 switched off 21 Dec). `InpLimitSec` 0 (market entry) at every firm (FunderPro's 30 switched off 21 Dec; WSFunded's and Finotive Pro's 60 switched off 21 Dec after losing on unseen 2021-23 ticks); `InpLimitAtMid` false. **21 Dec tick harness:** the bot's own code on real ticks takes the same trades, fills and exits as the backtest once the backtest uses the bot's quote rule (last tick at or before each second); the $/yr below are on that rule.
 Set `InpIsFunded` = false on the challenge, true once funded. `InpMinHoldSec` = 60 only where the firm bans trades closed
 inside 60 s; then the bot places no stop/target for 60 s (a broker stop at 5 x the stop distance stays on as a crash
 guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or target, else places them.
 
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
-| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 0 | 37,553 (real fills, bot quote rule) | 12,796 |
-| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; **`InpLimitSec` 60**, CFDLEVER) | 935 | **2.0** | 60 | 40,985 (real fills, bot quote rule) | 8,464 |
+| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 0 | 32,589 (real fills, bot quote rule) | 13,710 |
+| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 60 | 38,572 (real fills, bot quote rule) | 7,935 |
 | Finotive 1-Phase (`InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 26,561 (real fills, bot quote rule) | 6,500 |
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | 29,828 (real fills, bot quote rule, funded 20% margin cap) | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | 30,762 (real fills, bot quote rule) | 12,929 |

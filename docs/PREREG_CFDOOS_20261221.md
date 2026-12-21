@@ -30,3 +30,13 @@ qualify, take the one with the higher 2021-23 mean R. Its $/yr is then the 2024-
 **Outputs.** `data/public/cfdoos_us100_eaquote.csv`, `docs/jx_runs/cfdoos_ticks_20261221.txt` (workflow `cfdoos.yml`),
 decision `uv run python -u -m scripts.cfdoos_20261221` -> `docs/jx_runs/cfdoos_20261221.txt`. Kill-only: none (single
 stage). A failed candidate is recorded and not re-tested on these years.
+
+## Result (run 2026-12-21, workflow run 50815591136; decision re-run identical)
+2021-23 US100 ticks, bot quote rule, OD575, mean R per trade (`docs/jx_runs/cfdoos_20261221.txt`):
+- Finotive 1-Phase: A1 +0.1430; A1_C1.25 +0.1332 (beats A1 1/3 years); LM60_C1.25 +0.1171 (1/3) -> **keep A1**.
+- FundingPips: A1 +0.1430; LB60 +0.1081 (1/3) -> **keep A1**.
+- WSFunded (h2=1): A1 +0.1598; LB60 +0.1210, below A1 overall and in 2 of 3 years -> **REVERT to market entry**.
+- Finotive Pro: A1 +0.1430; LB60 +0.1081, below in 2 of 3 years -> **REVERT to market entry**.
+Action applied (`scripts/cfdoos_book_20261221.py`, `docs/jx_runs/cfdoos_book_20261221.txt`, re-run identical): 2024-26
+WSFunded 40,985 -> 38,572 (cash 7,935), Finotive Pro 37,553 -> 32,589 (cash 13,710); six accounts 192,525 -> 185,148
+(cash together 38,208). `InpLimitSec` 0 at both; presets regenerated. A1 is positive in every unseen year.

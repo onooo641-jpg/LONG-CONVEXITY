@@ -2653,3 +2653,9 @@ together, and firm/payout risk grows with size.
 - Open before money: funded leverage on 2-Step (1:50+ per the 2-Step page vs "other accounts 1:10": $27.7K vs $11.2K);
   "do not use identical strategies across different accounts"; account-cycling clause; payout record unchecked.
 - Second render (about 70 more firms' review pages) queued behind the index-data download.
+
+## 2026-12-21 CFDOOS: unseen 2021-23 ticks reject every limit/soft-stop setting
+- On US100 ticks 2021-23 (never used for choices), market entry A1 beats every limit and soft-stop variant: +0.143 R/trade
+  vs 0.108-0.133. Finotive 1-Phase and FundingPips stay A1. Pre-registered action: WSFunded and Finotive Pro go back to
+  market entry (LB60 below A1 overall and 2 of 3 years). Book 2024-26: $185.1K/yr for six (was 192.5K), ~$191.6K with
+  Funded Squad. Presets regenerated (`InpLimitSec` 0 everywhere). The 2024-26 limit gains were in-sample luck.
