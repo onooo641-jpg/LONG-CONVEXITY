@@ -36,7 +36,14 @@ RUNS = {"a1": (dict(), "A1", 0, None, ""),
         "lb60h2": (LB60H2, "LB60", 1, None, ""),
         "lb60h2f": (LB60H2, "LB60", 1, None, "#define FAULTS\n"),
         "lb30c15f": (LB30C, "LB30_C1.5", 0, 1.5, "#define FAULTS\n"),
-        "lb60h2r": (LB60H2, "LB60", 1, None, "#define RESTART_SEC 20\n")}
+        "lb60h2r": (LB60H2, "LB60", 1, None, "#define RESTART_SEC 20\n"),
+        # Addendum A (2026-12-21): the same EA with its timer firing 1 s into each second, the Python model's latency
+        "a1p": (dict(), "A1", 0, None, "#define PHASE_MS 1000\n"),
+        "lb60p": (dict(InpLimitSec="60"), "LB60", 0, None, "#define PHASE_MS 1000\n"),
+        "lb30c15p": (LB30C, "LB30_C1.5", 0, 1.5, "#define PHASE_MS 1000\n"),
+        "lb60h2p": (LB60H2, "LB60", 1, None, "#define PHASE_MS 1000\n")}
+TWIN = {"lb60h2f": "lb60h2", "lb30c15f": "lb30c15", "lb60h2r": "lb60h2"}   # Addendum A safety runs vs their twin
+ORIG = ("a1", "lb60", "lb30c15", "lb60h2", "lb60h2f", "lb30c15f", "lb60h2r")
 SOFT_LINE = "CopyRates(_Symbol, PERIOD_M1, 1, 1, r)"
 
 
@@ -176,7 +183,7 @@ def compare(outdir: str, gotdir: str) -> None:
     days = set(pd.read_csv(out / "days.csv").date)
     lever = pd.read_csv(LEVER)
     lever = lever[(lever.rule == "OD575") & lever.date.isin(days)]
-    allpass, means = True, {}
+    allpass, means, oks, eas = True, {}, {}, {}
     for tag, (_e, v, h2, H, defs) in RUNS.items():
         py = lever[lever.h2 == h2][["date", "d", "S", f"pts_{v}", f"kind_{v}", f"lim_{v}"]].copy()
         py.columns = ["date", "d", "S", "pts_py", "kind_py", "lim_py"]
@@ -200,7 +207,10 @@ def compare(outdir: str, gotdir: str) -> None:
         magic_ok = bool((ea.magic == MAGIC).all())
         ok = [cov >= 0.97, side == 1.0 and sdev < 0.001, v == "A1" or fill >= 0.95, kind >= 0.95, abs(dR) <= 0.02,
               dup == 0 and magic_ok]
-        allpass &= all(ok)
+        if tag in ORIG:
+            allpass &= all(ok)
+        oks[tag] = ok
+        eas[tag] = sh.set_index("date")[["d", "R_ea", "kind", "lim"]]
         means[tag] = (sh.R_ea.mean(), sh.R_py.mean())
         ev = jr.event.fillna("") + ":" + jr.a.fillna("").str.slice(0, 32)
         notable = ev[ev.str.contains("FAILED|still resting|limit:|hold:|flat:soft|flat:hold", regex=True)].value_counts()
@@ -222,7 +232,36 @@ def compare(outdir: str, gotdir: str) -> None:
     if "a1" in means and "lb60" in means:
         print(f"report: limit gain lb60 - a1 per trade: EA {means['lb60'][0] - means['a1'][0]:+.4f} R, "
               f"Python {means['lb60'][1] - means['a1'][1]:+.4f} R")
-    print("VERDICT:", "PASS" if allpass else "FAIL")
+    print("VERDICT (original criteria, 7 runs):", "PASS" if allpass else "FAIL")
+    print("\n== Addendum A")
+    a_ok = True
+    for tag in ("a1p", "lb60p", "lb30c15p", "lb60h2p"):
+        k = tag in oks and all(oks[tag])
+        a_ok &= k
+        print(f"  A1 {tag}: criteria 1-5 vs the Python model at equal (1 s) timing -> {'ok' if k else 'FAIL'}")
+    log = Path(gotdir).parent / "tickharness_log.txt"
+    lefts = [int(x) for x in re.findall(r"left open (\d+)", log.read_text(errors="ignore"))] if log.exists() else []
+    for tag, tw in TWIN.items():
+        if tag not in eas or tw not in eas:
+            print(f"  A2 {tag}: missing output -> FAIL"); a_ok = False; continue
+        j = eas[tw].join(eas[tag], rsuffix="_x", how="outer")
+        same = j.R_ea_x.notna().all() and j.R_ea.notna().all() and (j.d == j.d_x).all()
+        dR = (j.R_ea_x - j.R_ea).mean()
+        k = bool(same and abs(dR) <= 0.02 and all(oks[tag][i] for i in (0, 1, 5)))
+        a_ok &= k
+        print(f"  A2 {tag} vs {tw}: same days and side {same}, mean R diff {dR:+.4f} (|diff| mean "
+              f"{(j.R_ea_x - j.R_ea).abs().mean():.4f}), magic/one-a-day {oks[tag][5]} -> {'ok' if k else 'FAIL'}")
+    k = len(lefts) > 0 and max(lefts) == 0
+    a_ok &= k
+    print(f"  A3 positions left open at any window end, all runs: {lefts} -> {'ok' if k else 'FAIL'}")
+    print("  report, timing sensitivity (EA timer at +0 s minus at +1 s, mean R per trade):")
+    for t0, t1 in (("a1", "a1p"), ("lb60", "lb60p"), ("lb30c15", "lb30c15p"), ("lb60h2", "lb60h2p")):
+        if t0 in means and t1 in means:
+            print(f"    {t0:8s} {means[t0][0]:+.4f} vs {means[t1][0]:+.4f}: {means[t0][0] - means[t1][0]:+.4f}")
+    if "a1p" in means and "lb60p" in means:
+        print(f"  report: limit gain at +1 s, lb60p - a1p: EA {means['lb60p'][0] - means['a1p'][0]:+.4f} R, "
+              f"Python {means['lb60p'][1] - means['a1p'][1]:+.4f} R")
+    print("VERDICT (Addendum A):", "PASS" if a_ok else "FAIL")
 
 
 if __name__ == "__main__":

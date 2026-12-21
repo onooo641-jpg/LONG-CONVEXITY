@@ -184,7 +184,7 @@ jobs:
           Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$f`" /log:`"$env:RUNNER_TEMP\c_ea.log`"" -Wait
           L "compile EA (live file) -> $(Test-Path ($f -replace '\.mq5$', '.ex5'))"
           Get-Content "$env:RUNNER_TEMP\c_ea.log" -Encoding Unicode -ErrorAction SilentlyContinue | Select-String -Pattern "error|warning|Result" | Select-Object -First 40 | ForEach-Object { L "  $_" }
-          foreach ($tag in @("a1", "lb60", "lb30c15", "lb60h2", "lb60h2f", "lb30c15f", "lb60h2r")) {
+          foreach ($tag in @("a1", "lb60", "lb30c15", "lb60h2", "lb60h2f", "lb30c15f", "lb60h2r", "a1p", "lb60p", "lb30c15p", "lb60h2p")) {
             $f = "$mql5\Scripts\EaTick_$tag.mq5"
             Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$f`" /log:`"$env:RUNNER_TEMP\c_$tag.log`"" -Wait
             $ok = Test-Path ($f -replace '\.mq5$', '.ex5')

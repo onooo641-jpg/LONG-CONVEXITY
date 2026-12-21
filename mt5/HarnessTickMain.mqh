@@ -6,7 +6,12 @@
 //| #define RESTART_SEC n: n s after the day's entry order, the EA   |
 //| is restarted (OnDeinit, a fresh trade object, OnInit), as when  |
 //| the terminal or PC restarts; global variables survive.          |
+//| #define PHASE_MS n: the EA's 1-second timer fires n ms after the |
+//| second starts (ticks up to s+n applied first; TimeCurrent = s). |
 //+------------------------------------------------------------------+
+#ifndef PHASE_MS
+#define PHASE_MS 0
+#endif
 void H_Flush()
   {
    if(!H_dealPending) return;
@@ -68,7 +73,7 @@ void OnStart()
       ulong tkBefore = H_nextTk;
       for(long s = start; s <= end; s++)
         {
-         while(ti < n && base + tk[3 * ti] <= s * 1000)
+         while(ti < n && base + tk[3 * ti] <= s * 1000 + PHASE_MS)
            {
             H_ApplyTick(base + tk[3 * ti], tk[3 * ti + 1] / 1000.0, tk[3 * ti + 2] / 1000.0);
             ti++;
