@@ -1,82 +1,110 @@
 == harness log
-tickharness run 50786228403 2026-12-21T12:12:22.0888690+00:00
+tickharness run 50802444556 2026-12-21T12:45:26.8882175+00:00
 compile EA (live file) -> True
-  Result: 0 errors, 0 warnings, 1043 ms elapsed, cpu='X64 Regular'
+  Result: 0 errors, 0 warnings, 1655 ms elapsed, cpu='X64 Regular'
 compile a1 -> True
-  Result: 0 errors, 0 warnings, 1119 ms elapsed, cpu='X64 Regular'
-== run a1 start 2026-12-21T12:14:51.5927830+00:00
-   end 2026-12-21T12:14:59.5286773+00:00
+  Result: 0 errors, 0 warnings, 1693 ms elapsed, cpu='X64 Regular'
+== run a1 start 2026-12-21T12:47:57.9030309+00:00
+   end 2026-12-21T12:48:08.3736756+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121509.12, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121509.12, 4 s
    journal 35038 bytes
 compile lb60 -> True
-  Result: 0 errors, 0 warnings, 1098 ms elapsed, cpu='X64 Regular'
-== run lb60 start 2026-12-21T12:15:01.0798876+00:00
-   end 2026-12-21T12:15:06.9818082+00:00
+  Result: 0 errors, 0 warnings, 1679 ms elapsed, cpu='X64 Regular'
+== run lb60 start 2026-12-21T12:48:10.7143067+00:00
+   end 2026-12-21T12:48:21.1530393+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 123396.79, 2 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 123396.79, 5 s
    journal 43742 bytes
 compile lb30c15 -> True
-  Result: 0 errors, 0 warnings, 1096 ms elapsed, cpu='X64 Regular'
-== run lb30c15 start 2026-12-21T12:15:08.4999863+00:00
-   end 2026-12-21T12:15:14.4426536+00:00
+  Result: 0 errors, 0 warnings, 2124 ms elapsed, cpu='X64 Regular'
+== run lb30c15 start 2026-12-21T12:48:23.9251008+00:00
+   end 2026-12-21T12:48:35.3384844+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 78), closes 100, left open 0, faults 0, restarts 0, balance 119439.95, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 78), closes 100, left open 0, faults 0, restarts 0, balance 119439.95, 5 s
    journal 51547 bytes
 compile lb60h2 -> True
-  Result: 0 errors, 0 warnings, 1104 ms elapsed, cpu='X64 Regular'
-== run lb60h2 start 2026-12-21T12:15:15.9807845+00:00
-   end 2026-12-21T12:15:21.8864024+00:00
+  Result: 0 errors, 0 warnings, 1775 ms elapsed, cpu='X64 Regular'
+== run lb60h2 start 2026-12-21T12:48:37.7917335+00:00
+   end 2026-12-21T12:48:50.3405090+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 130694.72, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 130694.72, 6 s
    journal 55036 bytes
 compile lb60h2f -> True
-  Result: 0 errors, 0 warnings, 1144 ms elapsed, cpu='X64 Regular'
-== run lb60h2f start 2026-12-21T12:15:23.4457411+00:00
-   end 2026-12-21T12:15:29.3656966+00:00
+  Result: 0 errors, 0 warnings, 1692 ms elapsed, cpu='X64 Regular'
+== run lb60h2f start 2026-12-21T12:48:52.6844212+00:00
+   end 2026-12-21T12:49:03.0981929+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 123, restarts 0, balance 130297.43, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 123, restarts 0, balance 130297.43, 5 s
    journal 68721 bytes
 compile lb30c15f -> True
-  Result: 0 errors, 0 warnings, 1106 ms elapsed, cpu='X64 Regular'
-== run lb30c15f start 2026-12-21T12:15:30.8740112+00:00
-   end 2026-12-21T12:15:37.7860953+00:00
+  Result: 0 errors, 0 warnings, 1696 ms elapsed, cpu='X64 Regular'
+== run lb30c15f start 2026-12-21T12:49:05.4586861+00:00
+   end 2026-12-21T12:49:15.9236621+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 80), closes 100, left open 0, faults 92, restarts 0, balance 118151.29, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 80), closes 100, left open 0, faults 92, restarts 0, balance 118151.29, 5 s
    journal 61354 bytes
 compile lb60h2r -> True
-  Result: 0 errors, 0 warnings, 1099 ms elapsed, cpu='X64 Regular'
-== run lb60h2r start 2026-12-21T12:15:39.3097821+00:00
-   end 2026-12-21T12:15:45.2132996+00:00
+  Result: 0 errors, 0 warnings, 1631 ms elapsed, cpu='X64 Regular'
+== run lb60h2r start 2026-12-21T12:49:18.2167733+00:00
+   end 2026-12-21T12:49:28.6464368+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 100, balance 130694.72, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 100, balance 130694.72, 5 s
    journal 75036 bytes
+compile a1p -> True
+  Result: 0 errors, 0 warnings, 1686 ms elapsed, cpu='X64 Regular'
+== run a1p start 2026-12-21T12:49:30.9773395+00:00
+   end 2026-12-21T12:49:40.3832841+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121399.83, 4 s
+   journal 35038 bytes
+compile lb60p -> True
+  Result: 0 errors, 0 warnings, 1693 ms elapsed, cpu='X64 Regular'
+== run lb60p start 2026-12-21T12:49:42.7235047+00:00
+   end 2026-12-21T12:49:52.1331414+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: days 100, ticks 13006933, opens 100 (limit fills 89), closes 100, left open 0, faults 0, restarts 0, balance 124122.47, 4 s
+   journal 43675 bytes
+compile lb30c15p -> True
+  Result: 0 errors, 0 warnings, 1709 ms elapsed, cpu='X64 Regular'
+== run lb30c15p start 2026-12-21T12:49:54.4939379+00:00
+   end 2026-12-21T12:50:04.9569358+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: days 100, ticks 13006933, opens 100 (limit fills 83), closes 100, left open 0, faults 0, restarts 0, balance 120007.03, 5 s
+   journal 51243 bytes
+compile lb60h2p -> True
+  Result: 0 errors, 0 warnings, 1688 ms elapsed, cpu='X64 Regular'
+== run lb60h2p start 2026-12-21T12:50:07.3141090+00:00
+   end 2026-12-21T12:50:17.7304478+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: days 100, ticks 13006933, opens 100 (limit fills 89), closes 100, left open 0, faults 0, restarts 0, balance 130649.98, 5 s
+   journal 54969 bytes
 == terminal log (tail)
+  0	2026.12.21 12:48:13.706	Compiler	compiled EaTick_lb60h2f.mq5
+  0	2026.12.21 12:48:14.793	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2p.mq5 - 0 errors, 0 warnings, 1074 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.21 12:48:14.801	Compiler	compiled EaTick_lb60h2p.mq5
+  0	2026.12.21 12:48:15.890	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1076 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.21 12:48:15.898	Compiler	compiled EaTick_lb60h2r.mq5
+  0	2026.12.21 12:48:16.979	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60p.mq5 - 0 errors, 0 warnings, 1068 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.21 12:48:16.987	Compiler	compiled EaTick_lb60p.mq5
   
-  0	2026.12.21 12:14:53.878	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15.mq5 - 0 errors, 0 warnings, 1179 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.21 12:14:53.885	Compiler	compiled EaTick_lb30c15.mq5
-  0	2026.12.21 12:14:54.733	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15f.mq5 - 0 errors, 0 warnings, 840 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.21 12:14:54.738	Compiler	compiled EaTick_lb30c15f.mq5
-  0	2026.12.21 12:14:55.666	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60.mq5 - 0 errors, 0 warnings, 919 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.21 12:14:55.671	Compiler	compiled EaTick_lb60.mq5
-  0	2026.12.21 12:14:56.585	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2.mq5 - 0 errors, 0 warnings, 905 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.21 12:14:56.591	Compiler	compiled EaTick_lb60h2.mq5
-  0	2026.12.21 12:14:57.510	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2f.mq5 - 0 errors, 0 warnings, 910 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.21 12:14:57.516	Compiler	compiled EaTick_lb60h2f.mq5
-  0	2026.12.21 12:14:58.286	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 764 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.21 12:14:58.292	Compiler	compiled EaTick_lb60h2r.mq5
+  0	2026.12.21 12:48:23.887	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15.mq5 - 0 errors, 0 warnings, 2124 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.21 12:15:01.036	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60.mq5 - 0 errors, 0 warnings, 1098 ms elapsed, cpu='X64 Regular'
+  0	2026.12.21 12:48:37.755	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2.mq5 - 0 errors, 0 warnings, 1775 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.21 12:15:08.466	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15.mq5 - 0 errors, 0 warnings, 1096 ms elapsed, cpu='X64 Regular'
+  0	2026.12.21 12:48:52.648	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2f.mq5 - 0 errors, 0 warnings, 1692 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.21 12:15:15.946	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2.mq5 - 0 errors, 0 warnings, 1104 ms elapsed, cpu='X64 Regular'
+  0	2026.12.21 12:49:05.413	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15f.mq5 - 0 errors, 0 warnings, 1696 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.21 12:15:23.417	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2f.mq5 - 0 errors, 0 warnings, 1144 ms elapsed, cpu='X64 Regular'
+  0	2026.12.21 12:49:18.172	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1631 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.21 12:15:30.847	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15f.mq5 - 0 errors, 0 warnings, 1106 ms elapsed, cpu='X64 Regular'
+  0	2026.12.21 12:49:30.941	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_a1p.mq5 - 0 errors, 0 warnings, 1686 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.21 12:15:39.268	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1099 ms elapsed, cpu='X64 Regular'
+  0	2026.12.21 12:49:42.686	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60p.mq5 - 0 errors, 0 warnings, 1693 ms elapsed, cpu='X64 Regular'
+  
+  0	2026.12.21 12:49:54.453	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15p.mq5 - 0 errors, 0 warnings, 1709 ms elapsed, cpu='X64 Regular'
+  
+  0	2026.12.21 12:50:07.252	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2p.mq5 - 0 errors, 0 warnings, 1688 ms elapsed, cpu='X64 Regular'
 
 == comparison
 == a1 (Python A1, h2=0): days 100, EA trades 100, shared 100
@@ -378,6 +406,126 @@ compile lb60h2r -> True
     2026-08-06 d+1 S 56.15 EA market/close R +1.932 | py lim 1/close R +2.758
     2026-08-07 d+1 S 56.34 EA limit/soft R -1.200 | py lim 1/min1 R -1.279
     2026-10-30 d-1 S 41.71 EA limit/stop R -1.009 | py lim 1/stop R -1.065
+== a1p (Python A1, h2=0, #define PHASE_MS 1000): days 100, EA trades 100, shared 100
+  1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
+  2 fill type same 0.0% (EA limit 0.0%, Python 100.0%)  -> ok
+  3 exit kind same 99.0%  -> ok
+  4 mean R EA +0.2140 vs Python +0.2150: diff -0.0010 (mean |diff| 0.0130)  -> ok
+  5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
+  journal events: 
+  exit kinds EA (rows) x Python (cols):
+    kind_py  close  stop  target
+    kind                        
+    close       10     0       0
+    stop         0    80       0
+    target       1     0       9
+    2025-10-08 d+1 S 26.72 EA market/target R +7.956 | py lim 1/close R +7.887
+    2026-05-01 d+1 S 38.98 EA market/close R +2.573 | py lim 1/close R +2.640
+== lb60p (Python LB60, h2=0, #define PHASE_MS 1000): days 100, EA trades 100, shared 100
+  1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
+  2 fill type same 94.0% (EA limit 89.0%, Python 93.0%)  -> FAIL
+  3 exit kind same 99.0%  -> ok
+  4 mean R EA +0.2413 vs Python +0.2447: diff -0.0034 (mean |diff| 0.0177)  -> ok
+  5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
+  journal events: limit:placed x100; limit:filled x89
+  exit kinds EA (rows) x Python (cols):
+    kind_py  close  stop  target
+    kind                        
+    close       10     0       0
+    stop         0    80       0
+    target       1     0       9
+    2024-02-08 d+1 S 23.44 EA market/stop R -1.070 | py lim 1/stop R -1.007
+    2024-05-30 d-1 S 18.88 EA market/stop R -1.289 | py lim 1/stop R -1.010
+    2025-02-25 d-1 S 33.59 EA limit/stop R -1.058 | py lim 1/stop R -1.004
+    2025-02-27 d+1 S 34.72 EA limit/stop R -1.012 | py lim 0/stop R -1.086
+    2025-04-07 d-1 S 47.84 EA market/stop R -1.067 | py lim 1/stop R -1.004
+    2025-10-08 d+1 S 26.72 EA limit/target R +8.000 | py lim 1/close R +7.929
+    2025-12-12 d+1 S 39.23 EA market/stop R -1.030 | py lim 1/stop R -1.005
+    2025-12-17 d-1 S 36.26 EA market/target R +7.967 | py lim 1/target R +8.000
+    2026-05-01 d+1 S 38.98 EA limit/close R +2.602 | py lim 1/close R +2.670
+== lb30c15p (Python LB30_C1.5, h2=0, #define PHASE_MS 1000): days 100, EA trades 100, shared 100
+  1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
+  2 fill type same 91.0% (EA limit 83.0%, Python 90.0%)  -> FAIL
+  3 exit kind same 93.0%  -> FAIL
+  4 mean R EA +0.2001 vs Python +0.2305: diff -0.0304 (mean |diff| 0.1011)  -> FAIL
+  5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
+  journal events: limit:placed x100; limit:filled x83; flat:soft stop: 1-minute close beyond x58
+  exit kinds EA (rows) x Python (cols):
+    kind_py  close  hard  soft  target
+    kind                              
+    close       11     0     0       0
+    hard         0    20     0       0
+    soft         1     5    52       0
+    target       1     0     0      10
+    2024-01-19 d-1 S 21.39 EA limit/soft R -1.065 | py lim 1/soft R -0.857
+    2024-01-26 d-1 S 22.35 EA limit/soft R -1.064 | py lim 1/soft R -1.434
+    2024-02-01 d+1 S 22.70 EA limit/soft R -1.060 | py lim 1/soft R -1.115
+    2024-02-08 d+1 S 23.44 EA market/soft R -1.459 | py lim 1/soft R -1.344
+    2024-03-28 d-1 S 24.82 EA market/soft R -1.419 | py lim 1/soft R -1.141
+    2024-04-23 d+1 S 26.49 EA market/target R +7.947 | py lim 1/target R +8.000
+    2024-05-03 d-1 S 33.72 EA limit/soft R -1.332 | py lim 1/hard R -1.507
+    2024-05-30 d-1 S 18.88 EA market/soft R -1.211 | py lim 1/hard R -1.505
+    2024-06-04 d-1 S 19.52 EA limit/hard R -1.555 | py lim 1/hard R -1.504
+    2024-08-06 d+1 S 37.19 EA limit/soft R -1.152 | py lim 1/hard R -1.504
+    2024-10-07 d+1 S 29.52 EA market/soft R -1.188 | py lim 0/soft R -1.126
+    2025-02-26 d-1 S 33.59 EA limit/soft R -1.097 | py lim 1/soft R -1.150
+    2025-04-07 d-1 S 47.84 EA market/soft R -1.208 | py lim 1/hard R -1.506
+    2025-04-22 d-1 S 63.72 EA market/soft R -1.066 | py lim 1/soft R -1.140
+    2025-08-12 d+1 S 26.51 EA market/soft R -1.143 | py lim 0/hard R -1.731
+    2025-09-02 d+1 S 27.45 EA limit/soft R -0.948 | py lim 1/soft R -1.066
+    2025-10-08 d+1 S 26.72 EA limit/target R +8.000 | py lim 1/close R +7.929
+    2025-11-04 d-1 S 34.80 EA limit/soft R -1.256 | py lim 1/soft R -1.315
+    2025-12-12 d+1 S 39.23 EA market/soft R -1.157 | py lim 1/soft R -1.404
+    2025-12-17 d-1 S 36.26 EA market/target R +7.968 | py lim 1/target R +8.000
+    2026-05-01 d+1 S 38.98 EA limit/close R +2.602 | py lim 1/close R +2.670
+    2026-05-06 d+1 S 38.03 EA limit/soft R -1.149 | py lim 1/soft R -1.306
+    2026-07-08 d+1 S 66.16 EA limit/soft R -1.123 | py lim 0/soft R -1.159
+    2026-10-05 d+1 S 33.29 EA limit/soft R -0.984 | py lim 1/close R +4.164
+== lb60h2p (Python LB60, h2=1, #define PHASE_MS 1000): days 100, EA trades 100, shared 100
+  1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
+  2 fill type same 94.0% (EA limit 89.0%, Python 93.0%)  -> FAIL
+  3 exit kind same 93.0%  -> FAIL
+  4 mean R EA +0.3066 vs Python +0.3129: diff -0.0063 (mean |diff| 0.0231)  -> ok
+  5 one trade a day (duplicates 0), every position carries the EA's magic True  -> ok
+  journal events: limit:placed x100; hold:stop/target placed x94; limit:filled x89; flat:hold end: beyond stop x6
+  exit kinds EA (rows) x Python (cols):
+    kind_py  close  min1  stop  target
+    kind                              
+    close       10     0     0       0
+    min1         0     0     1       0
+    soft         0     5     0       0
+    stop         0     0    73       0
+    target       1     0     0      10
+    2024-02-08 d+1 S 23.44 EA market/stop R -1.070 | py lim 1/stop R -1.007
+    2024-05-30 d-1 S 18.88 EA market/min1 R -1.484 | py lim 1/stop R -1.010
+    2024-06-04 d-1 S 19.52 EA limit/soft R -1.592 | py lim 1/min1 R -1.343
+    2024-08-06 d+1 S 37.19 EA limit/soft R -1.187 | py lim 1/min1 R -1.137
+    2025-02-27 d+1 S 34.72 EA limit/stop R -1.012 | py lim 0/stop R -1.086
+    2025-03-04 d-1 S 34.72 EA limit/soft R -2.084 | py lim 1/min1 R -2.200
+    2025-04-07 d-1 S 47.84 EA market/stop R -1.067 | py lim 1/stop R -1.004
+    2025-10-08 d+1 S 26.72 EA limit/target R +8.000 | py lim 1/close R +7.929
+    2025-11-04 d-1 S 34.80 EA limit/soft R -1.221 | py lim 1/min1 R -1.290
+    2025-12-12 d+1 S 39.23 EA market/stop R -1.030 | py lim 1/stop R -1.005
+    2025-12-17 d-1 S 36.26 EA market/target R +7.967 | py lim 1/target R +8.000
+    2026-05-01 d+1 S 38.98 EA limit/close R +2.602 | py lim 1/close R +2.670
+    2026-08-07 d+1 S 56.34 EA limit/soft R -1.290 | py lim 1/min1 R -1.279
 report: limit gain lb60 - a1 per trade: EA +0.0189 R, Python +0.0296 R
-VERDICT: FAIL
-run 50786228403
+VERDICT (original criteria, 7 runs): FAIL
+
+== Addendum A
+  A1 a1p: criteria 1-5 vs the Python model at equal (1 s) timing -> ok
+  A1 lb60p: criteria 1-5 vs the Python model at equal (1 s) timing -> FAIL
+  A1 lb30c15p: criteria 1-5 vs the Python model at equal (1 s) timing -> FAIL
+  A1 lb60h2p: criteria 1-5 vs the Python model at equal (1 s) timing -> FAIL
+  A2 lb60h2f vs lb60h2: same days and side True, mean R diff -0.0040 (|diff| mean 0.0156), magic/one-a-day True -> ok
+  A2 lb30c15f vs lb30c15: same days and side True, mean R diff -0.0129 (|diff| mean 0.0433), magic/one-a-day True -> ok
+  A2 lb60h2r vs lb60h2: same days and side True, mean R diff +0.0000 (|diff| mean 0.0000), magic/one-a-day True -> ok
+  A3 positions left open at any window end, all runs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> ok
+  report, timing sensitivity (EA timer at +0 s minus at +1 s, mean R per trade):
+    a1       +0.2151 vs +0.2140: +0.0011
+    lb60     +0.2340 vs +0.2413: -0.0073
+    lb30c15  +0.1944 vs +0.2001: -0.0057
+    lb60h2   +0.3070 vs +0.3066: +0.0004
+  report: limit gain at +1 s, lb60p - a1p: EA +0.0272 R, Python +0.0296 R
+VERDICT (Addendum A): FAIL
+run 50802444556
