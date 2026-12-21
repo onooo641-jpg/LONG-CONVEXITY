@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import itertools
 import multiprocessing as mp
+import os
 import sys
 from pathlib import Path
 
@@ -20,8 +21,19 @@ import scripts.cfdfills_20261218 as C  # noqa: E402
 ENTRIES = ("A1", "LB30", "LB60", "LM30", "LM60")
 STOPS = (None, 1.25, 1.5)
 VAR = tuple((e, h) for h in STOPS for e in ENTRIES)
-LAT = 1.0
-OUT_CSV = "data/public/cfdlever_us100.csv"
+# TICKHARNESS Addendum B: CFDLEVER_QUOTE=prev replays with the EA's own quote rule (0 s delay; every decision uses the
+# last tick at or before its second) instead of the model's (first tick at or after the second + 1 s).
+QUOTE = os.environ.get("CFDLEVER_QUOTE", "next")
+LAT = 0.0 if QUOTE == "prev" else 1.0
+OUT_CSV = os.environ.get("CFDLEVER_OUT", "data/public/cfdlever_us100.csv")
+
+
+def at(tk, t):
+    """Index of the quote used for a decision at time t (model: first tick >= t; EA: last tick <= t)."""
+    if QUOTE != "prev":
+        return C.first_at(tk, t)
+    i = int(np.searchsorted(tk[:, 0], t, side="right")) - 1
+    return i if i >= 0 else None
 
 
 def vname(v):
@@ -33,8 +45,8 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
     d, S, K = tr["d"], tr["S"], C.FC.K
     t0 = pd.Timestamp(tr["ent_utc"]).timestamp() + LAT
     tf = pd.Timestamp(tr["flat_utc"]).timestamp() + LAT
-    i = C.first_at(tk, t0)
-    if i is None or tk[i, 0] > t0 + 120:
+    i = at(tk, t0)
+    if i is None or abs(tk[i, 0] - t0) > 120:
         return dict(pts=np.nan, kind="no_ticks", lim=np.nan)
     ask0, bid0 = tk[i, 1], tk[i, 2]
     filled = 1.0
@@ -50,7 +62,7 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
         if len(hit):
             fi, px = i + 1 + hit[0], L
         else:                                         # market fallback, re-anchored on the quote then
-            fi = C.first_at(tk, t0 + W)
+            fi = at(tk, t0 + W)
             if fi is None or tk[fi, 0] >= tf:
                 return dict(pts=0.0, kind="unfilled", lim=0.0)
             px, q0 = (tk[fi, 1], tk[fi, 2]) if d > 0 else (tk[fi, 2], tk[fi, 1])
@@ -60,9 +72,9 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
     j = fi + 1
     if tr["h2"]:
         th = tk[fi, 0] + 60.0
-        jh = C.first_at(tk, th)
+        jh = at(tk, th)
         if jh is None or tk[jh, 0] >= tf:
-            jf = C.first_at(tk, tf)
+            jf = at(tk, tf)
             k = jf if jf is not None else len(tk) - 1
             qq = tk[k, 2] if d > 0 else tk[k, 1]
             return dict(pts=(qq - px) * d, kind="close", lim=filled)
@@ -88,7 +100,7 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
         beyond = np.flatnonzero((cl <= sl) if d > 0 else (cl >= sl))
         for kk in beyond:
             te = (mi[last[kk]] + 1) * 60.0 + LAT
-            jx = C.first_at(tk, te)
+            jx = at(tk, te)
             if jx is None or tk[jx, 0] >= tf:
                 break
             ev.append((tk[jx, 0], tk[jx, 2] if d > 0 else tk[jx, 1], "soft"))
@@ -96,7 +108,7 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
     if ev:
         _, pr, kind = min(ev, key=lambda x: (x[0], x[2] != "hard"))
         return dict(pts=(pr - px) * d, kind=kind, lim=filled)
-    jf = C.first_at(tk, tf)
+    jf = at(tk, tf)
     k = jf if jf is not None else len(tk) - 1
     qq = tk[k, 2] if d > 0 else tk[k, 1]
     return dict(pts=(qq - px) * d, kind="close", lim=filled)

@@ -5,6 +5,7 @@
 """
 from __future__ import annotations
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -16,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import scripts.cfdfills_20261218 as C  # noqa: E402
 import scripts.cfdfills_mt5_20261218 as M  # noqa: E402
 
-LEVER = "data/public/cfdlever_us100.csv"
+LEVER = os.environ.get("TICKHARNESS_LEVER", "data/public/cfdlever_us100.csv")   # Addendum B: EA-quote replay
 EA = Path(__file__).resolve().parent.parent / "mt5" / "OpeningDriveScaled.mq5"
 NY = "America/New_York"
 NDAYS, SEED, MAGIC = 100, 1, 6020950
