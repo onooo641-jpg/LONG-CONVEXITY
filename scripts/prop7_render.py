@@ -577,11 +577,17 @@ def main() -> int:
             WAIT = "domcontentloaded"
         m = re.search(r"pause:(\d+)", req)
         PAUSE = float(m.group(1)) if m else 0.0
+        mc = re.search(r"cap:(\d+)", req)  # optional pages-per-firm cap for long batches
+        per_firm = int(mc.group(1)) if mc else PER_FIRM
+        name = "_".join(only)
+        if len(name) > 120:  # long batches: keep the file name under the OS limit
+            name = f"{only[0]}_n{len(only)}"
+        path = OUT.with_name(f"prop7_render_{name}.json.gz") if only else OUT
         for firm, (seeds, doms) in FIRMS.items():
             if only and firm not in only:
                 continue
             queue, seen, n = list(seeds), set(), 0
-            cap = max(PER_FIRM, len(seeds))
+            cap = max(per_firm, len(seeds))
             while queue and n < cap:
                 u = queue.pop(0).split("#")[0]
                 if u in seen:
@@ -598,8 +604,8 @@ def main() -> int:
                     host = urlparse(l).netloc.lower()
                     if any(x in host for x in doms) and KW.search(urlparse(l).path) and l.split("#")[0] not in seen:
                         queue.append(l)
+            path.write_bytes(gzip.compress(json.dumps(out).encode()))  # save after each firm (a timeout keeps the rest)
         b.close()
-    path = OUT.with_name(f"prop7_render_{'_'.join(only)}.json.gz") if only else OUT
     path.write_bytes(gzip.compress(json.dumps(out).encode()))
     print(f"wrote {path.name}: {len(out)} pages")
     return 0
