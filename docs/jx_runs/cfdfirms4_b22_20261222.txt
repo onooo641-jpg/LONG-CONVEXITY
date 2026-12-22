@@ -1,0 +1,43 @@
+CFDFIRMS3: 7 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: FXIFY PNPL 1-Step 100K official lev4 buf2 (lev 4, risk 1.00%); FXIFY PNPL 1-Step 100K official lev4 buf4 (lev 4, risk 1.00%); FXIFY PNPL 1-Step 100K official lev4 buf6 (lev 4, risk 1.00%); FXIFY PNPL 1-Step 100K official lev8 buf2 (lev 8, risk 1.00%); FXIFY PNPL 1-Step 100K official lev8 buf4 (lev 8, risk 1.00%); FXIFY PNPL 1-Step 100K official lev8 buf6 (lev 8, risk 1.00%); Blueberry 1-Step Classic 100K official lev8 pd (lev 8, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FXIFY PNPL 1-Step 100K official lev4 buf2                    OD600 f0.15  k8  |    8,222   20,014    5,192   2,885    1.8      498    3,736 | FAIL C4 (rules read)
+FXIFY PNPL 1-Step 100K official lev4 buf4                    OD600 f0.15  k8  |    9,997   18,916    7,638   3,521    2.2      570    7,992 | FAIL C4 (rules read)
+FXIFY PNPL 1-Step 100K official lev4 buf6                   ORB585 f0.2   k6  |    6,808   20,887   13,702   1,752    7.8    2,578   11,473 | PASS (rules read)
+FXIFY PNPL 1-Step 100K official lev8 buf2                    OD575 f0.125 k8  |   17,781   44,946   33,145   4,043    8.2   13,764   25,499 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev8 buf4                    OD585 f0.1   k8  |   16,028   44,465   24,879   4,043    6.2   12,984   17,580 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev8 buf6                    OD575 f0.15  k6  |   16,037   21,870   26,580   2,880    9.2   23,522   26,348 | SIMILAR (rules read)
+Blueberry 1-Step Classic 100K official lev8 pd              ORB585 f0.15  k6  |   14,122   32,755   10,047   4,235    2.4    8,815    7,309 | PASS (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  FXIFY PNPL 1-Step 100K official lev4 buf6                   -1.2  -0.6  12.4   6.1  19.2  11.0  20.8   8.4  17.6  22.9  -1.4   losing years 3
+  FXIFY PNPL 1-Step 100K official lev8 buf2                    9.3  17.3  26.7  10.5  13.4  46.6  36.9  50.3  64.6  13.7  -5.6   losing years 1
+  FXIFY PNPL 1-Step 100K official lev8 buf4                   24.5  -0.6  13.2  24.2  18.7  33.4  55.9  13.9  39.4  21.6   4.1   losing years 1
+  FXIFY PNPL 1-Step 100K official lev8 buf6                   31.4  13.0  13.6   5.1  16.5  28.2  29.6   7.8  45.3   8.3  -4.2   losing years 1
+  Blueberry 1-Step Classic 100K official lev8 pd              12.5   0.3  11.8  11.4  41.8  23.6  25.6  39.4  12.8  11.9   6.7   losing years 0
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  FXIFY PNPL 1-Step 100K official lev4 buf6                  f0.2 k6 1,439; f0.15 k6 1,229; f0.2 k4 -199; f0.2 k8 243
+  FXIFY PNPL 1-Step 100K official lev8 buf2                  f0.125 k8 11,064; f0.1 k8 5,510; f0.15 k8 8,199; f0.125 k6 3,560
+  FXIFY PNPL 1-Step 100K official lev8 buf4                  f0.1 k8 8,851; f0.075 k8 510; f0.125 k8 2,943; f0.1 k6 1,256
+  FXIFY PNPL 1-Step 100K official lev8 buf6                  f0.15 k6 8,623; f0.125 k6 2,845; f0.2 k6 6,607; f0.15 k4 1,708; f0.15 k8 5,838
+  Blueberry 1-Step Classic 100K official lev8 pd             f0.15 k6 7,859; f0.125 k6 -2,746; f0.2 k6 -327; f0.15 k4 1,748; f0.15 k8 1,154
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  FXIFY PNPL 1-Step 100K official lev8 buf2                  real   33,145  flip median   17,561  real pctile 96%
+  FXIFY PNPL 1-Step 100K official lev8 buf4                  real   24,879  flip median   19,458  real pctile 70%
+  FXIFY PNPL 1-Step 100K official lev8 buf6                  real   26,580  flip median   11,528  real pctile 94%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR FXIFY PNPL 1-Step 100K official lev8 buf2                    33,145 cash  4,043 ratio   8.2 fee     5  rules read
+  SIMILAR FXIFY PNPL 1-Step 100K official lev8 buf6                    26,580 cash  2,880 ratio   9.2 fee     5  rules read
+  SIMILAR FXIFY PNPL 1-Step 100K official lev8 buf4                    24,879 cash  4,043 ratio   6.2 fee     5  rules read
+  PASS    FXIFY PNPL 1-Step 100K official lev4 buf6                    13,702 cash  1,752 ratio   7.8 fee     5  rules read
+  PASS    Blueberry 1-Step Classic 100K official lev8 pd               10,047 cash  4,235 ratio   2.4 fee   605  rules read
+  FAIL (2): FXIFY PNPL 1-Step 100K official lev4 buf4 C4; FXIFY PNPL 1-Step 100K official lev4 buf2 C4
+
+Counts: SIMILAR 3, PASS 2, FAIL 2 of 7

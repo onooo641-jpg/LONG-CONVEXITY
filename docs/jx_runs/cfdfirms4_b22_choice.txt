@@ -1,0 +1,7 @@
+FXIFY PNPL 1-Step 100K official lev4 buf2|OD|600|0.15|8
+FXIFY PNPL 1-Step 100K official lev4 buf4|OD|600|0.15|8
+FXIFY PNPL 1-Step 100K official lev4 buf6|ORB|585|0.2|6
+FXIFY PNPL 1-Step 100K official lev8 buf2|OD|575|0.125|8
+FXIFY PNPL 1-Step 100K official lev8 buf4|OD|585|0.1|8
+FXIFY PNPL 1-Step 100K official lev8 buf6|OD|575|0.15|6
+Blueberry 1-Step Classic 100K official lev8 pd|ORB|585|0.15|6

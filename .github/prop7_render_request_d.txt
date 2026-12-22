@@ -1,1 +1,1 @@
-firm:rsc3 pause:3 cap:30 wait:dom
+firm:rsc4 pause:3 cap:45 wait:dom

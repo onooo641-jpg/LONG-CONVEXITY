@@ -169,6 +169,10 @@ def main():
         st = "rules read" if (n.startswith(F3.RULES_READ) and "[flag" not in n and "assumed" not in n and "3rd-party" not in n) else "flagged"
         print(f"{n:62s} {base:.2%} -> {best[0]:.2%}/{best[1]:.2%} | " + " ".join(f"{j['r'][w][0]:>8,.0f}" for w in ("16-20", "21-23", "24-26"))
               + f" {j['cash']:>7,.0f} {j['ratio']:>6.1f} {j['r13'][0]:>8,.0f} {j['r2'][0]:>8,.0f} | {j['verdict']} ({st})")
+    print("\nChosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):")
+    for n in res:
+        b_ = res[n][0]
+        print(f"  {n:62s} {sc[(n, b_[0], b_[1])]:>9,.0f}")
     keep = [n for n in res if not res[n][1]["verdict"].startswith("FAIL")]
     if keep:
         print("\nContext: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr")

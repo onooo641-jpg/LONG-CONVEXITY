@@ -1,0 +1,35 @@
+NOTE: FXIFY PNPL 1-Step 100K official lev4 buf2: Stage A choice OD600 f0.15 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FXIFY PNPL 1-Step 100K official lev4 buf4: Stage A choice OD600 f0.15 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FXIFY PNPL 1-Step 100K official lev4 buf6: Stage A choice ORB585 f0.2 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FXIFY PNPL 1-Step 100K official lev8 buf4: Stage A choice OD585 f0.1 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Blueberry 1-Step Classic 100K official lev8 pd: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Part A: 7 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FXIFY PNPL 1-Step 100K official lev4 buf2                      1.00% -> 0.75%/0.50% |    5,389   13,176   16,526   1,732    9.5    6,490   12,792 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev4 buf4                      1.00% -> 1.00%/0.50% |    6,471   15,046   15,144   2,301    6.6    6,046   13,369 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev4 buf6                      1.00% -> 0.75%/0.50% |    4,138   12,816   15,512   1,727    9.0    4,169   12,971 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev8 buf2                      1.00% -> 2.00%/0.75% |   15,914   36,893   21,742   4,023    5.4    8,679   20,199 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev8 buf4                      1.00% -> 1.00%/0.75% |   12,586   31,882   27,833   2,880    9.7    9,626   20,615 | SIMILAR (rules read)
+FXIFY PNPL 1-Step 100K official lev8 buf6                      1.00% -> 1.50%/0.75% |   11,460   14,729   20,853   2,885    7.2   15,254   17,564 | SIMILAR (rules read)
+Blueberry 1-Step Classic 100K official lev8 pd                 1.00% -> 0.75%/0.75% |   10,881   21,930   20,740   3,025    6.9    7,210   16,510 | SIMILAR (rules read)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  FXIFY PNPL 1-Step 100K official lev4 buf2                          1,927
+  FXIFY PNPL 1-Step 100K official lev4 buf4                          1,299
+  FXIFY PNPL 1-Step 100K official lev4 buf6                            228
+  FXIFY PNPL 1-Step 100K official lev8 buf2                         10,247
+  FXIFY PNPL 1-Step 100K official lev8 buf4                          6,456
+  FXIFY PNPL 1-Step 100K official lev8 buf6                          5,578
+  Blueberry 1-Step Classic 100K official lev8 pd                     5,414
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  FXIFY PNPL 1-Step 100K official lev4 buf2                      real   16,526  flip median    6,088  real pctile 98%
+  FXIFY PNPL 1-Step 100K official lev4 buf4                      real   15,144  flip median    5,533  real pctile 96%
+  FXIFY PNPL 1-Step 100K official lev4 buf6                      real   15,512  flip median    4,857  real pctile 96%
+  FXIFY PNPL 1-Step 100K official lev8 buf2                      real   21,742  flip median   14,781  real pctile 82%
+  FXIFY PNPL 1-Step 100K official lev8 buf4                      real   27,833  flip median   13,227  real pctile 98%
+  FXIFY PNPL 1-Step 100K official lev8 buf6                      real   20,853  flip median   10,259  real pctile 92%
+  Blueberry 1-Step Classic 100K official lev8 pd                 real   20,740  flip median    6,977  real pctile 96%
+
+SUMMARY: SIMILAR FXIFY PNPL 1-Step 100K official lev4 buf2 ER 0.75% RF 0.50% 16,526/yr, SIMILAR FXIFY PNPL 1-Step 100K official lev4 buf4 ER 1.00% RF 0.50% 15,144/yr, SIMILAR FXIFY PNPL 1-Step 100K official lev4 buf6 ER 0.75% RF 0.50% 15,512/yr, SIMILAR FXIFY PNPL 1-Step 100K official lev8 buf2 ER 2.00% RF 0.75% 21,742/yr, SIMILAR FXIFY PNPL 1-Step 100K official lev8 buf4 ER 1.00% RF 0.75% 27,833/yr, SIMILAR FXIFY PNPL 1-Step 100K official lev8 buf6 ER 1.50% RF 0.75% 20,853/yr, SIMILAR Blueberry 1-Step Classic 100K official lev8 pd ER 0.75% RF 0.75% 20,740/yr  (7 programs, 175 cells searched)
