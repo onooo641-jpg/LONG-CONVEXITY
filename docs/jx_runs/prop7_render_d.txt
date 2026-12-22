@@ -1,32 +1,14 @@
-c4ngen https://thenextgenfunding.com/: 200, text 5775
-c4ngen https://thenextgenfunding.com/faq: 200, text 16993
-c4ngen https://thenextgenfunding.com/rules: 404, text 1510
-c4ngen https://thenextgenfunding.com/trading-rules: 404, text 1510
-c4ngen https://thenextgenfunding.com/terms: 200, text 39426
-c4ngen https://thenextgenfunding.com/pricing: 404, text 1510
-c4ngen https://nextgenfunding.com/: error: Error: Page.goto: net::ERR_CONNECTION_RESET at https://nextgenfunding.com/
-Call log:
-  - navigating to "https://nextgenfunding.com/", waiting until "networkidle"
-, text 0
-c4ngen https://nextgenfunding.com/faq: error: Error: Page.goto: net::ERR_CONNECTION_RESET at https://nextgenfunding.com/faq
-Call log:
-  - navigating to "https://nextgenfunding.com/faq", waiting until "networkidle"
-, text 0
-c4ngen https://thenextgenfunding.com/challenges/: 200, text 6431
-c4ngen https://thenextgenfunding.com/cookie-policy/: 200, text 10350
-c4ngen https://thenextgenfunding.com/help-center/: 200, text 16993
-c4ngen https://thenextgenfunding.com/privacy-policy/: 200, text 16795
-c4ngen https://thenextgenfunding.com/refund-cancellation-policy/: 200, text 2504
-c4ngen https://thenextgenfunding.com/terms-conditions/: 200, text 39426
-c4ngen https://thenextgenfunding.com/trading/platforms/: 200, text 2655
-c4ngen https://thenextgenfunding.com/trading/scaling-plan/: 200, text 3968
-c4ngen https://thenextgenfunding.com/fa/help-center/: 200, text 11782
-c4ngen https://thenextgenfunding.com/th/help-center/: 200, text 12696
-c4ngen https://thenextgenfunding.com/fa/terms-conditions/: 200, text 33272
-c4ngen https://thenextgenfunding.com/th/terms-conditions/: 200, text 33277
-c4ngen https://thenextgenfunding.com/fa/challenges/: 200, text 6360
-c4ngen https://thenextgenfunding.com/th/challenges/: 200, text 5783
-c4ngen https://thenextgenfunding.com/fa/cookie-policy/: 200, text 8526
-c4ngen https://thenextgenfunding.com/th/cookie-policy/: 200, text 8576
-c4ngen https://thenextgenfunding.com/fa/privacy-policy/: 200, text 14389
-wrote prop7_render_c4ngen.json.gz: 25 pages
+c4afc2 https://alphaforexcapital.com/funding/: 200, text 2301
+c4afc2 https://alphaforexcapital.com/acceptable-use/: 200, text 1394
+c4afc2 https://alphaforexcapital.com/about/: 200, text 1933
+c4afc2 https://alphaforexcapital.com/risk-disclosure/: 200, text 1555
+c4afc2 https://alphaforexcapital.com/refunds/: 200, text 2734
+c4afc2 https://alphaforexcapital.com/contact/: 200, text 1310
+c4afc2 https://alphaforexcapital.com/login/: 200, text 344
+c4afc2 https://www.trustpilot.com/review/alphaforexcapital.com: 403, text 13233
+c4afc2 https://propfirmmap.com/firms/alphaforexcapital: 200, text 13341
+c4afc2 https://alphaforexcapital.com/aml-policy/: 200, text 1505
+c4afc2 https://alphaforexcapital.com/faq/: 200, text 4187
+c4afc2 https://alphaforexcapital.com/privacy-policy/: 200, text 2619
+c4afc2 https://alphaforexcapital.com/terms/: 200, text 3836
+wrote prop7_render_c4afc2.json.gz: 13 pages
