@@ -355,7 +355,7 @@ CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other a
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

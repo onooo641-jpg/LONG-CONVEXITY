@@ -79,6 +79,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   1:10 it is $5.8K: out for now. **Model fixes on the way** (both made old figures too high, no dashboard firm used
   them): funded "minimum days" now counts only +0.5% days where a firm says so; 09:50-entry programs traded nothing on
   real ticks (FundingRock really ~$19.7K/yr but cTrader/TradeLocker only: out).
+- New CFD firms, round 5 **done (22 Dec)**: 19 firms never seen before. **No new pass.** Closest: TenTrade Instant 100K ($3,200, no challenge) makes $13.2K/yr but needs $7.8K cash, too much for what it earns; Shark Funded $11.5K only if its index leverage is 1:30 (unpublished; $7.1K at 1:10); The Prop Trade ($9.99 pay-after-pass) $7.3K. Out: EZE (bots banned), Eightcap (rules unreadable), Now Trade (own platform, weak), 3 on consistency rules (see 4_WHAT_FAILED).
 - New CFD firms, round 4 **done (22 Dec)**: 33 firms never seen before. No clean new pass. Alpha Forex Capital prices at
   $39.4K/yr on real ticks (rules on its own site), but Trustpilot removed fake reviews and hides its rating, recent reviews
   say funded payouts went unpaid for months, and PropFirmMap rates payout reliability F: **not recommended**. FXC

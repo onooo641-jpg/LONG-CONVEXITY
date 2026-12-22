@@ -2734,3 +2734,10 @@ FAQs: floor locks at start on payout, keep 2%; 0.75%/0.5% risk) and Blueberry 1-
 0.8 x 1:10 sizing allowed under its post-March rules). Audacity 2-Step fails at 1:10 ($5.8K). Engine gained opt-in
 funded profitable-day counting (`min_pd`/`pd_pct` on the funded dict) and `lock_on_pay`; existing outputs unchanged.
 Details: docs/PREREG_CFDRESCUE2_20261222.md.
+
+## 2026-12-22 CFDFIRMS6 (round 5, "Find more firms cfd")
+19 never-seen CFD firms. No new buyable pass on real ticks. Near misses: TenTrade TenEdge Instant 100K ($3,200; EAs
+allowed on Instant only) $13.2K/yr but needs $7.8K cash (ratio 1.7); Shark Funded Lite $11.5K only if index leverage is
+1:30+ (unread; $7.1K at 1:10); The Prop Trade PayFlex Edge ($9.99 entry) $7.3K. Out: EZE (bots banned), Eightcap (rules
+PDFs refuse download), Now Trade (LaserTrader only, weak), Blaze/Clarity/Direct Funded (consistency), Alpha Trader Firm
+(EAs banned), others unreadable. Details: docs/PREREG_CFDFIRMS6_20261222.md.

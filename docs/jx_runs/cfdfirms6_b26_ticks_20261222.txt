@@ -1,0 +1,11 @@
+NOTE: The Prop Trade PayFlex Edge 100K TPT30: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: The Prop Trade PayFlex Edge 100K TPT15: Stage A choice ODT615 f0.075 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  The Prop Trade PayFlex Edge 100K TPT30                     1.00%/1.00%     7,273    23,905     4,810      2,165
+  The Prop Trade PayFlex Edge 100K TPT15                     0.50%/0.50%     6,997    13,271     3,772      1,756
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  The Prop Trade PayFlex Edge 100K TPT30                       241   370     898  12,251    33%
+  The Prop Trade PayFlex Edge 100K TPT15                       227   349   1,297  22,706    61%

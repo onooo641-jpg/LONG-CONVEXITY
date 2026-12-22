@@ -58,3 +58,19 @@ best day <= 15%; **verdict = lower of the two.** Same Stage A → risk grid (cap
 → ticks chain. Risks recorded, not modelled: 120 s holding guideline (stop-outs as risk management are allowed), news
 ±5 min on USD red-folder releases (profit removed), ban on copying from accounts at other firms (the bot runs on each
 account itself), "own original work" EA condition.
+
+## Result (22 Dec 2026): no new buyable pass
+Verdict figure = Stage B ticks 2024-26 (the bot's own trades) against C4 ($10K/yr and $/yr ÷ cash >= 2), lower of the
+leverage sizings where index leverage is unread.
+- **TenTrade TenEdge Instant 100K ($3,200): FAIL (C4 ratio).** Ticks $13,211/yr at sizing 4 (cash $7,770, ratio 1.7);
+  $14,779 at sizing 12 (cash $7,746, 1.9). Bars passed (SIMILAR, $19.5K, coin flip 99th pct). Repeat run identical.
+  Rules gate 5 modelled / 13 ok / 4 risk / 0 unknown (risks: commission, 1-minute scalping clause, one-or-few-trades
+  payout clause, device policy). TenEdge 1-Step challenge OUT: EAs banned on evaluation accounts.
+- **The Prop Trade PayFlex Edge 100K ($9.99 + $419): FAIL.** Ticks $7,273 (TPT 30% model) / $6,997 (15%); 33-61% never paid.
+- **Shark Funded Lite 2-Step 100K: FAIL (lower-of).** Ticks $7,081 at sizing 4; $11,463 (cash $3,204) only if index
+  leverage is 1:30+ (unread); EA policy not stated in its terms.
+- **Now Trade Funded: FAIL** (LaserTrader only; best $7,547 Standard at sizing 12, $4,059 at sizing 4 on bars).
+- **Eightcap Challenges: OUT** (rules only in PDFs that refuse automated download, 403; no workaround). **EZE Funded: OUT**
+  (bots prohibited). FundedHive / The Funded Room: not priced (cTrader / TradeLocker, bot port needed).
+Outputs: docs/jx_runs/cfdfirms4_b24/b25/b26_20261222.txt, cfdfirms6_b24/b25/b26_grid_20261222.txt,
+cfdfirms6_b24/b25/b26_ticks_20261222.txt.

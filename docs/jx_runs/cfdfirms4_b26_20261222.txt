@@ -1,0 +1,18 @@
+CFDFIRMS3: 2 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: The Prop Trade PayFlex Edge 100K TPT30 (lev 4, risk 1.00%); The Prop Trade PayFlex Edge 100K TPT15 (lev 4, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+The Prop Trade PayFlex Edge 100K TPT30                      ORB615 f0.15  k3  |    4,280    6,719      805   2,225    0.4    1,628    1,472 | FAIL C4 (flagged)
+The Prop Trade PayFlex Edge 100K TPT15                      ODT615 f0.075 k2  |     -100      -33     -159     449   -0.4      -10      -11 | FAIL C1,C2,C3,C4 (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (2): The Prop Trade PayFlex Edge 100K TPT30 C4; The Prop Trade PayFlex Edge 100K TPT15 C1,C2,C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 2 of 2
