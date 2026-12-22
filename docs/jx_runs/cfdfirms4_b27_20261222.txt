@@ -1,0 +1,24 @@
+CFDFIRMS3: 8 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Foxx 1-Step 100K [flag] guard (lev 8, risk 1.00%); NextGen Standard 2-Phase 100K [flag] guard (lev 4, risk 1.00%); Propify 2-Step Flex 100K [fee assumed] guard (lev 20, risk 0.80%); XPIPS 2-Step 100K [fee assumed] guard (lev 12, risk 1.00%); Audacity Ability One 100K official guard (lev 8, risk 1.00%); The Prop Trade PayFlex Edge 100K TPT30 guard (lev 4, risk 1.00%); The Prop Trade PayFlex Edge 100K TPT15 guard (lev 4, risk 1.00%); Audacity Ability One 100K official lev4 guard (lev 4, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Foxx 1-Step 100K [flag] guard                               ODF615 f0.125 k2  |    6,240      212   -4,742  13,398   -0.4    6,786   -5,388 | FAIL C3,C4 (flagged)
+NextGen Standard 2-Phase 100K [flag] guard                   OD575 f0.075 k2  |     -317      526     -562   1,587   -0.4     -529     -936 | FAIL C1,C2,C3,C4 (flagged)
+Propify 2-Step Flex 100K [fee assumed] guard                ODT600 f0.2   k2  |    1,220    3,803    2,164     499    4.3     -666    1,050 | FAIL C2,C4 (flagged)
+XPIPS 2-Step 100K [fee assumed] guard                       ODT575 f0.2   k2  |     -599     -666     -706   1,996   -0.4     -666   -1,060 | FAIL C1,C2,C3,C4 (flagged)
+Audacity Ability One 100K official guard                    ORB615 f0.15  k3  |    5,227   12,283    2,317   7,686    0.3    1,702    1,609 | FAIL C4 (rules read)
+The Prop Trade PayFlex Edge 100K TPT30 guard                ORB615 f0.2   k2  |    4,455    5,353     -968   2,734   -0.4     -762      714 | FAIL C2,C4 (rules read)
+The Prop Trade PayFlex Edge 100K TPT15 guard                ODT615 f0.075 k2  |     -100      -33     -159     449   -0.4      -10      -11 | FAIL C1,C2,C3,C4 (rules read)
+Audacity Ability One 100K official lev4 guard               ORB615 f0.15  k3  |    3,990    9,401       80   3,843    0.0      970   -1,749 | FAIL C3,C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (8): Audacity Ability One 100K official guard C4; Propify 2-Step Flex 100K [fee assumed] guard C2,C4; Audacity Ability One 100K official lev4 guard C3,C4; The Prop Trade PayFlex Edge 100K TPT15 guard C1,C2,C3,C4; NextGen Standard 2-Phase 100K [flag] guard C1,C2,C3,C4; XPIPS 2-Step 100K [fee assumed] guard C1,C2,C3,C4; The Prop Trade PayFlex Edge 100K TPT30 guard C2,C4; Foxx 1-Step 100K [flag] guard C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 8 of 8

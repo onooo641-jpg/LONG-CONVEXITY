@@ -1,0 +1,16 @@
+NOTE: Foxx 1-Step 100K [flag] guard: Stage A choice ODF615 f0.125 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Propify 2-Step Flex 100K [fee assumed] guard: Stage A choice ODT600 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: XPIPS 2-Step 100K [fee assumed] guard: Stage A choice ODT575 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Audacity Ability One 100K official guard: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: The Prop Trade PayFlex Edge 100K TPT30 guard: Stage A choice ORB615 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: The Prop Trade PayFlex Edge 100K TPT15 guard: Stage A choice ODT615 f0.075 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Audacity Ability One 100K official lev4 guard: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  Audacity Ability One 100K official guard                   1.50%/0.50%    13,618    22,298     8,863      3,294
+  Audacity Ability One 100K official lev4 guard              1.00%/0.50%     9,295    11,348     3,718      2,196
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  Audacity Ability One 100K official guard                     134   240   1,098   7,386    25%
+  Audacity Ability One 100K official lev4 guard                203   318   1,098   7,349    26%

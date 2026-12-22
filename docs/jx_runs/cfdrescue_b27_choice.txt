@@ -1,0 +1,8 @@
+Foxx 1-Step 100K [flag] guard|0.005|0.005
+NextGen Standard 2-Phase 100K [flag] guard|0.01|0.01
+Propify 2-Step Flex 100K [fee assumed] guard|0.005|0.005
+XPIPS 2-Step 100K [fee assumed] guard|0.005|0.0075
+Audacity Ability One 100K official guard|0.015|0.005
+The Prop Trade PayFlex Edge 100K TPT30 guard|0.005|0.005
+The Prop Trade PayFlex Edge 100K TPT15 guard|0.005|0.005
+Audacity Ability One 100K official lev4 guard|0.01|0.005

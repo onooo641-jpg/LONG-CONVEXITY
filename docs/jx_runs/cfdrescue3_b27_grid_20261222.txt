@@ -1,0 +1,34 @@
+NOTE: Foxx 1-Step 100K [flag] guard: Stage A choice ODF615 f0.125 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Propify 2-Step Flex 100K [fee assumed] guard: Stage A choice ODT600 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: XPIPS 2-Step 100K [fee assumed] guard: Stage A choice ODT575 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Audacity Ability One 100K official guard: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: The Prop Trade PayFlex Edge 100K TPT30 guard: Stage A choice ORB615 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: The Prop Trade PayFlex Edge 100K TPT15 guard: Stage A choice ODT615 f0.075 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Audacity Ability One 100K official lev4 guard: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Part A: 8 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Foxx 1-Step 100K [flag] guard                                  1.00% -> 0.50%/0.50% |   -3,287   -2,844   -2,586   7,308   -0.4   -2,844   -3,018 | FAIL C1,C2,C3,C4 (flagged)
+NextGen Standard 2-Phase 100K [flag] guard                     1.00% -> 1.00%/1.00% |     -317      526     -562   1,587   -0.4     -529     -936 | FAIL C1,C2,C3,C4 (flagged)
+Propify 2-Step Flex 100K [fee assumed] guard                   0.80% -> 0.50%/0.50% |   -1,097   -1,165      804     998    0.8   -1,498    1,187 | FAIL C1,C2,C4 (flagged)
+XPIPS 2-Step 100K [fee assumed] guard                          1.00% -> 0.50%/0.75% |   -1,197   -1,332   -1,236   3,493   -0.4   -1,332   -1,060 | FAIL C1,C2,C3,C4 (flagged)
+Audacity Ability One 100K official guard                       1.00% -> 1.50%/0.50% |    8,863   22,298   16,688   2,745    6.1    6,814   14,722 | SIMILAR (rules read)
+The Prop Trade PayFlex Edge 100K TPT30 guard                   1.00% -> 0.50%/0.50% |   -1,067       -9    1,582   3,043    0.5   -1,181     -138 | FAIL C1,C2,C3,C4 (rules read)
+The Prop Trade PayFlex Edge 100K TPT15 guard                   1.00% -> 0.50%/0.50% |   -1,326   -1,897   -1,850   5,228   -0.4   -1,331   -1,854 | FAIL C1,C2,C3,C4 (rules read)
+Audacity Ability One 100K official lev4 guard                  1.00% -> 1.00%/0.50% |    3,718   11,348   14,220   1,098   13.0    6,884   12,546 | PASS (rules read)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  Foxx 1-Step 100K [flag] guard                                     -4,063
+  NextGen Standard 2-Phase 100K [flag] guard                          -706
+  Propify 2-Step Flex 100K [fee assumed] guard                      -1,831
+  XPIPS 2-Step 100K [fee assumed] guard                             -1,997
+  Audacity Ability One 100K official guard                           3,255
+  The Prop Trade PayFlex Edge 100K TPT30 guard                      -1,902
+  The Prop Trade PayFlex Edge 100K TPT15 guard                      -1,912
+  Audacity Ability One 100K official lev4 guard                        -83
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  Audacity Ability One 100K official guard                       real   16,688  flip median    5,610  real pctile 98%
+  Audacity Ability One 100K official lev4 guard                  real   14,220  flip median    2,817  real pctile 99%
+
+SUMMARY: SIMILAR Audacity Ability One 100K official guard ER 1.50% RF 0.50% 16,688/yr, PASS Audacity Ability One 100K official lev4 guard ER 1.00% RF 0.50% 14,220/yr  (8 programs, 200 cells searched)

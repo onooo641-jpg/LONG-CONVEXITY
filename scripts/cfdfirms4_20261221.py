@@ -350,11 +350,7 @@ BATCH["26"] = {
             "of eval profit at the 3rd payout ignored") for c in (.30, .15)},
 }
 BATCH["23"] = {"Audacity Ability Challenge 2-Step 100K official lev4": (_a[0], 4, _a[2], _a[3] + "; sensitivity sizing 4")}
-CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
-b = os.environ.get("CFDF4_BATCH", "1")
-F3.P.clear()
-F3.P.update(BATCH[b])
 def _guard(F):
     """CFDRESCUE3 Part A: day cap = c x target in every phase with a consistency share c (funded: last eval target)."""
     import copy
@@ -373,6 +369,12 @@ _src = {**BATCH["19"], "Audacity Ability One 100K official": BATCH["20"]["Audaci
 BATCH["27"] = {k + " guard": (_guard(v[0]), v[1], v[2], v[3] + "; consistency guard day cap = c x target") for k, v in _src.items()}
 _a1 = BATCH["27"]["Audacity Ability One 100K official guard"]
 BATCH["27"]["Audacity Ability One 100K official lev4 guard"] = (_a1[0], 4, _a1[2], _a1[3] + "; sizing 4 (leverage unread, lower-of)")
+
+CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
+
+b = os.environ.get("CFDF4_BATCH", "1")
+F3.P.clear()
+F3.P.update(BATCH[b])
 
 
 F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade")

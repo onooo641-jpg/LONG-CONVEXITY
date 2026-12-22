@@ -1,1 +1,1 @@
-firm:r5tpt pause:3 cap:45 wait:dom
+firm:r3port pause:2 cap:260 wait:dom
