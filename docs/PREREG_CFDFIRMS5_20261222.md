@@ -240,3 +240,10 @@ fee comes from Jx before anything else.
 (static) / −$2,828 (EOD trailing), Moneta $3,572. All FAIL. The fee does not decide it: Propanium also loses in 2016-20
 and 2021-23 (tight 4%/7% limits plus the 5% daily profit cap); Moneta's ratio is 0.7 and would need a fee far below
 any 100K 2-Step price to reach $10K. Both OUT whatever the real price. No repeat run (fail).
+
+## Addendum K (22 Dec): third outside review (pasted by Jx), before running
+New third-party rules: Hyper Funding Downforce Pro 2-Step 100K $499, 8%/5%, daily 4%, 10% static, 85%, up to 1:100
+(indices unknown: sizing 8), payout 14 days assumed, own-EA rule unknown. FundingRock 2-Step 100K $245 promo ($350
+list), 6%/6%, daily 3%, 6% static, indices 1:100, 80%, payouts every 14 days, TradeLocker/cTrader (rewrite needed).
+Also noted: the review says CMC charges commission on both opening and closing (rate unknown), so CMC's $0 case is
+less likely. Priced as `CFDF4_BATCH=14`, same grid, choice and gates; pass = "on paper, third-party".

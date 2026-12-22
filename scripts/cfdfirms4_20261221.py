@@ -204,6 +204,17 @@ BATCH = {
                                                               funded=fu(.04, .08, ("every", 14), split=.88)), 10, .01,
                                                          "indices 1:25 and $0 index commission per fxempire; EA rule third-party"),
     },
+    "14": {
+        # CFDFIRMS5 Addendum K (22 Dec): third outside review (pasted by Jx); third-party rules, not official reads.
+        "Hyper Funding Downforce Pro 2-Step 100K [3rd-party]": (dict(size=K, fee=499.0, evals=[ev(.08, .04, .10), ev(.05, .04, .10)],
+                                                                      funded=fu(.04, .10, ("every", 14), split=.85)), 8, .01,
+                                                                 "indices leverage unknown (sizing 8 = 0.4 x 1:20); payout 14 days assumed; EA rule unknown"),
+        "FundingRock 2-Step 100K [3rd-party]": (dict(size=K, fee=245.0, evals=[ev(.06, .03, .06), ev(.06, .03, .06)],
+                                                      funded=fu(.03, .06, ("every", 14))), 20, .01,
+                                                 "promo $245 (list $350); indices 1:100; TradeLocker/cTrader (bot rewrite); EA rule unclear"),
+        "FundingRock 2-Step 100K list price [3rd-party]": (dict(size=K, fee=350.0, evals=[ev(.06, .03, .06), ev(.06, .03, .06)],
+                                                      funded=fu(.03, .06, ("every", 14))), 20, .01, "list price $350"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
