@@ -133,3 +133,9 @@ limits leave too little. Failed idea: no repeat run.
 ## Round 3 conclusion (22 Dec)
 71 new firms read. One new pass: **Venus Funded 1-Step 100K** ($50.3K/yr on $1.35K cash; $26.4K if $8/lot). AIFO 2-Step
 stays on hold for its commission. Everything else out (platform, bot ban, trust, rules or too small).
+
+## Addendum F (22 Dec, Jx asked): blocked sites retried, non-MT5 firms that allow bots
+18 firms whose sites returned nothing are rendered again with the default full-load wait (no blocking is bypassed; a
+site that refuses stays out). 9 non-MT5 firms (cTrader / DXtrade / TradeLocker / Match-Trader) whose pages allow EAs or
+did not say are read in full. A non-MT5 firm can only be priced once the bot exists on that platform (port of
+OpeningDriveScaled to a cTrader cBot is the cheapest); same pricing and gates.
