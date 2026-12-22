@@ -40,3 +40,21 @@ FAQ); funded max 1% per symbol per day. Re-model (batch 22, engine keys `min_pd`
 - Blueberry lev8 with funded min_pd 3 at 0.5%.
 Then Stage B ticks. Batch 21 figures for FXIFY and Blueberry are superseded.
 News: FXIFY restricts trading 2 minutes around news; 10:00 releases can hit the bot's stop/target: listed as a risk.
+
+**Sensitivity (context, before running):** Audacity's index leverage is unread (Knowledge Center answers collapsed);
+batch 23 re-runs the 2-Step at sizing 4 (as if 1:10). The verdict uses the lower of sizing 8 and sizing 4.
+
+## Result (22 Dec)
+Ticks 2024-26, bot setting OD575 f0.125 k8 (bars for 2016-23), outputs `docs/jx_runs/cfdrescue2_b22_20261222.txt`,
+`cfdrescue2b_b22_us100_20261222.txt` (repeat run identical), `cfdrescue2b_b23_us100_20261222.txt`, `cfdrescue2b_us100_20261222.txt`:
+- **FXIFY PNPL 1-Step 100K (official FAQs), sizing 4, buffer 2% (chosen), ER 0.75% / RF 0.5%: PASS** - $12,384/yr
+  2024-26 ticks, cash $2,296 (5.4x), 2021-23 $13,176, 2016-20 $5,389, NQ 2013-15 $6,490, 2x cost $12,792 (bars);
+  coin-flip median $6,088, real at the 98th percentile; first payout 107/229 days; 16% never paid. Sizing 8 (context):
+  $19,936. Rules gate: 6 modelled, 13 ok, 3 risk (commission, news 2-min window, device/IP), 0 unknown.
+- **Blueberry 1-Step Classic 100K (official), sizing 8, funded 3 days >= 0.5%, ER/RF 0.75%: PASS** - $11,436/yr ticks,
+  cash $5,445 (2.1x), 2021-23 $21,930, 2016-20 $10,881; flip median $6,977 (96th pct); 114/229 days; 18% never paid.
+  Rules gate: 7 modelled, 10 ok, 5 risk (self-built EA + prior approval, fee not re-read, commission, news "No",
+  tick-scalping wording), 0 unknown.
+- **Audacity Ability Challenge 2-Step 100K: FAIL** by the lower-of rule: $14,607 at sizing 8, $5,783 at sizing 4.
+- Batch 21 FXIFY ($21,889) and Blueberry ($21,630) superseded (assumed drawdown rule; funded days counted any day).
+Hold-time check (2024-26 bars, OD575): 11.9% of trades close within 2 minutes, all losers, 0% of profit.

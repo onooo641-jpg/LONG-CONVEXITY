@@ -10,6 +10,9 @@ A screenshot is enough for every item. Each firm is priced the same day. No supp
 | 2 | **AIFO** (aifo.com) | Free-trial MT5: Market Watch → right-click **US100** → **Specification** | Commission line, contract size | $25.9K/yr at $0. Out at $8/lot. EAs: allowed on its EA page, homepage and rules page (the "automated means" line in its terms is about scraping the website). |
 | 3 | **Venus Funded** (venusfunded.com) | Free trial or MT5 after checkout (same steps) | 1. US100 commission 2. US100 margin/leverage | $50.3K/yr at $0, $26.4K at $8/lot. Passes either way. Run the bot on your own PC there (its rule: one household / one IP per trader). |
 
+| 4 | **FXIFY** Pay Later (fxify.com) | After the $5 sign-up: MT5 → US100 → **Specification** | US100 commission and leverage (we priced 1:10, $0 commission) | $12.4K/yr. Low priority: only $5 to start |
+| 5 | **Audacity** (audacity.capital) | Knowledge Center: "What is the available leverage?" and the restricted-country list | Index leverage; is Malaysia allowed | $14.6K/yr on the 2-Step if indices are 1:20 or more; out at 1:10. Low priority |
+
 ## B. Only if its website comes back
 
 | Firm | Site | Status |

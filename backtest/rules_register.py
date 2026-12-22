@@ -1297,3 +1297,78 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
                       "to hide the country is."),
     "stacking_gambling_rolling": ("ok", CMC, "Recovery sequences monitored; the bot uses fixed 1% risk, no martingale."),
 }
+
+
+# CFDRESCUE2 (2026-12-22): FXIFY Pass Now Pay Later and Blueberry 1-Step Classic, official pages (renders cfdr4new, cfd70,
+# cfd71, rsc1-rsc4). Run settings: FXIFY sizing 4, challenge 0.75% / funded 0.5%, keep 2% in the account at payouts;
+# Blueberry sizing 8, challenge 0.75% / funded 0.75%.
+FXF = "fxify.com/faqs/all-faqs/"
+REGISTER["FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", "fxify.com/pass-now-pay-later (footer)", "Restricted list (US, Vietnam, Kenya, ...) omits Malaysia."),
+    "bots_own_strategy": ("ok", "fxify.com/pass-now-pay-later", "'EAs Permitted: use Expert Advisors within FXIFY's trading "
+                          "rules'. 'Pass your challenge' services banned (prohibited-strategies page); bot is Jx's own."),
+    "coordination_other_people": ("ok", "fxify.com/fxifys-prohibited-strategies", "Group hedging / third-party passing banned; only Jx."),
+    "hedging_cross_account_firm_user": ("ok", "fxify.com/fxifys-prohibited-strategies", "Bans offsetting positions across "
+        "accounts (reverse/group hedging). Same direction everywhere is not offsetting."),
+    "account_caps": ("ok", FXF + "pass-now-pay-later-plan-what-is-the-max-allocation", "1 account per size, up to 5; book uses one 100K."),
+    "purchase_limits_availability": ("ok", "fxify.com/pass-now-pay-later", "On sale: $5 entry, $569 activation at pass (100K)."),
+    "fees_price_reset_activation": ("modelled", FXF + "pass-now-pay-later-plan-how-does-this-plan-work", "$5 + $569 on pass."),
+    "commission": ("risk", "not read", "Index commission not published on the pages read; model cost only. $8/lot would cut it."),
+    "eval_target_drawdown": ("modelled", FXF + "pass-now-pay-later-plan-what-are-the-rules", "5% target; 8% trailing on the "
+                             "closed-balance high-water mark, locks at start at +8%."),
+    "eval_consistency_min_days_time_limit": ("ok", "fxify.com/pass-now-pay-later", "No minimum days, no time limit, no consistency rule."),
+    "daily_loss_limit": ("modelled", FXF + "pass-now-pay-later-plan-what-are-the-rules", "4% of previous day's 17:00 EST balance."),
+    "funded_drawdown_lock": ("modelled", FXF + "how-do-withdrawals-affect-drawdown-on-1-2-phase-standard-and-pass-now-pay-later-plans",
+        "Locks at the starting balance at +8% or when a payout is processed; full withdrawal forfeits: keep 2% (modelled)."),
+    "payout_rules": ("modelled", FXF + "pass-now-pay-later-plan-when-can-i-withdraw", "On demand after 7 days >= 0.5% each "
+                     "payout; min $50; 90% split; KYC + Rise account + contract."),
+    "scaling_plan_contract_caps": ("modelled", FXF + "what-are-the-rules-for-the-assessment-account", "Indices 10:1 (assessment "
+        "FAQ; PNPL page says 30:1 generic): sizing 4. Funded 1% max risk per symbol per day incl. floating: funded risk 0.5%."),
+    "move_to_live_or_callup": ("ok", "fxify.com/pass-now-pay-later", "None stated."),
+    "activity_inactivity": ("ok", "fxify.com/faqs/rules/page/3", "60 days without a trade breaches; bot trades daily."),
+    "trading_hours_flat": ("ok", FXF + "pass-now-pay-later-plan-can-i-hold-trades-over-the-weekend", "No weekend holding; "
+        "Friday auto-close 15:45 EST. Bot flat 15:55: set the EA's Friday flat time to 15:44 at FXIFY (mechanical)."),
+    "news_rules": ("risk", "fxify.com/pass-now-pay-later", "'News trading restricted two minutes before and after applicable "
+        "news releases'. 10:00 releases and FOMC 14:00 can fall inside an open bot trade: not modelled."),
+    "hold_time_microscalping_hft": ("ok", "fxify.com/fxifys-prohibited-strategies", "HFT banned; one trade a day. 12% of "
+        "trades stop out within 2 min (2024-26 bars), all losers, 0% of profit."),
+    "copy_trading_limits": ("ok", FXF + "is-copy-trading-allowed", "Copying between own FXIFY accounts and out to other accounts allowed."),
+    "device_ip_vps": ("risk", "not read", "Device/IP/VPS policy not read. Run on Jx's own PC."),
+    "stacking_gambling_rolling": ("ok", "fxify.com/fxifys-prohibited-strategies", "'YOLO'/high-risk gambling banned "
+        "(discretionary). Fixed 0.5-0.75% risk, 0.4 x leverage, no size-up after losses."),
+}
+BBH = "help.blueberryfunded.com/en/articles/"
+REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", BBH + "9550574", "Restricted list (Australia, US, Russia, ...) omits Malaysia."),
+    "bots_own_strategy": ("risk", BBH + "9550892", "EA must be self-built ('you wrote the code yourself... not commissioned'), "
+        "run your own strategy, AND be disclosed to support and approved before the first trade. Jx's EA was written with "
+        "an AI assistant to his spec: whether that is 'self-built' is Jx's call; disclosure is mandatory."),
+    "coordination_other_people": ("ok", BBH + "9714626", "Third-party copy trading/account management banned; only Jx."),
+    "hedging_cross_account_firm_user": ("ok", BBH + "9714626", "Bans opposing positions across accounts/platforms; the bot "
+                                        "is one direction everywhere."),
+    "account_caps": ("ok", BBH + "9774387", "One account per household IP; book uses one 100K."),
+    "purchase_limits_availability": ("risk", "blueberryfunded.com/challenges (404 on 22 Dec)", "Fee $605 from the 17 Dec "
+                                     "listing, not re-read."),
+    "fees_price_reset_activation": ("modelled", "17 Dec listing", "$605."),
+    "commission": ("risk", "not read", "Index commission not read; model cost only."),
+    "eval_target_drawdown": ("modelled", BBH + "12076313", "10% target, 6% static max."),
+    "eval_consistency_min_days_time_limit": ("modelled", BBH + "12076313/12076437", "3 active days >= 0.5% equity profit; no "
+                                             "consistency rule; no time limit."),
+    "daily_loss_limit": ("modelled", BBH + "12076313", "4%, higher of end-of-day equity or balance."),
+    "funded_drawdown_lock": ("modelled", BBH + "12076313", "6% static."),
+    "payout_rules": ("modelled", BBH + "9550911", "First reward 14 days after the first funded trade, then 14 days after each "
+                     "approval; 80%; 3 active days >= 0.5% per cycle (engine min_pd)."),
+    "scaling_plan_contract_caps": ("modelled", BBH + "12076313/14072474", "Indices 1:10, sizing 8 (no lot-size or margin-share "
+        "rule on post-12-Mar accounts). Funded 1.5% per trade idea, live floating, hard breach: funded risk 0.75%."),
+    "move_to_live_or_callup": ("ok", BBH + "12076313", "None stated."),
+    "activity_inactivity": ("ok", BBH + "12076313", "30 inactivity days; bot trades daily."),
+    "trading_hours_flat": ("ok", BBH + "12076313", "Weekend trading allowed; bot flat 15:55 daily."),
+    "news_rules": ("risk", BBH + "12076313", "1-Step table: 'High Impact News Trading: No' (both phases); window and "
+        "penalty not read. 10:00 releases / FOMC 14:00 can fall inside an open bot trade: not modelled."),
+    "hold_time_microscalping_hft": ("risk", BBH + "9714626", "Tick scalping banned (no time given). 12% of trades stop out "
+        "within 2 min, all losers, 0% of profit."),
+    "copy_trading_limits": ("ok", BBH + "12076313", "Copying between own accounts allowed; third-party copying banned."),
+    "device_ip_vps": ("ok", BBH + "9774387", "Static VPN/VPS allowed; one household per IP; run from Jx's PC."),
+    "stacking_gambling_rolling": ("ok", BBH + "9714626", "All-in trading, one-sided betting, lot-size limits removed from "
+                                  "the prohibited list for accounts bought from 12 Mar 2026."),
+}

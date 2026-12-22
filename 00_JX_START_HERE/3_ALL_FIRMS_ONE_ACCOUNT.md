@@ -14,6 +14,8 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $26.4K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
 | CMC Funded Direct 100K (new 22 Dec; needs Trader API bot port; commission unread, $13.6K if $8/lot) | CFD | 29,465 | 4,792 | 6.1x | | | | | |
 | AIFO 2-Step (re-run 22 Dec on audited model; on hold: index commission unread, $8.4K if $8/lot) | CFD | 25,941 | 3,143 | 8.8x | | | | | |
+| FXIFY Pay Later 1-Step (new 22 Dec, rescue round 2; $5 entry + $569 at pass; commission unread) | CFD | 12,384 | 2,296 | 5.4x | 107 | 229 | 579 | 3,800 | 16% |
+| Blueberry 1-Step Classic (new 22 Dec, rescue round 2; bot must be self-built + approved) | CFD | 11,436 | 5,445 | 2.1x | 114 | 229 | 1,815 | 2,884 | 18% |
 | Hola Prime 1-Step Fly | CFD | 29,080 | 3,352 | 8.7x | 54 | 170 | 958 | 2,826 | 0% |
 | Funded Squad 1-Step Lite | CFD | 20,220 | 10,935 | 1.8x | 92 | 198 | 2,916 | 9,730 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | 2,084 | 2.8x | 74 | 175 | 482 | 1,431 | 0% |

@@ -37,6 +37,8 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | **CMC Funded Direct 100K** 🆕 (22 Dec, official $549) ⚠ needs a bot port (Trader API) | CFD | **29,971** ($14.3K if $8/lot commission: fails) | 24,734 | 4,392 | 6.8x | 58 / 188 | 1,647 | 4,500 | 0% |
 | Alpha Forex Capital 1-Phase 🆕 ⛔ payout-risk warning signs, not recommended | CFD | 39,418 | 25,767 | 3,294 | 12x | 69 / 190 | 1,098 | 4,207 | 2% |
 | **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot; EAs allowed on all its own pages) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
+| **FXIFY Pay Later 1-Step** 🆕 (22 Dec; **$5 to start**, $569 only if you pass) | CFD | 12,384 | 5,389 | 2,296 | 5.4x | 107 / 229 | 579 | 3,800 | 16% |
+| Blueberry 1-Step Classic 🆕 (22 Dec) ⚠ bot must be self-built and approved by its support first | CFD | 11,436 | 10,881 | 5,445 | 2.1x | 114 / 229 | 1,815 | 2,884 | 18% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
@@ -49,7 +51,7 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order: Finotive Pro, FundingPips (least cash), Finotive 1-Phase, WSFunded (one account). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's version makes it ~$4K/yr).**
+**Buy, in order: Finotive Pro, FundingPips (least cash), Finotive 1-Phase, WSFunded (one account); optional extra: FXIFY Pay Later ($5 per try). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's version makes it ~$4K/yr).**
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -63,17 +65,24 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
-- **Rescue test for failed CFD firms (22 Dec, your idea): no firm rescued.** Tried other risk sizes (0.5–2%, separately
-  for challenge and funded) on all 53 failed programs, and priced the 4 firms skipped for best-day rules. Best-day firms
-  all fail. Five looked rescued ($22–48K/yr on ticks), but each fell over on the firm's own current rules: Lark caps risk
-  at 1%; Blueberry gives indices only 1:10 ($0.8K/yr); Audacity has a 50% consistency rule ($3.4K/yr); FundedElite no
-  longer sells that account; Hola's rules are unreadable. Both Blueberry and Audacity also allow only bots you coded
-  yourself. **Bug fixed on the way:** 09:50-entry programs traded nothing on the real-tick test; FundingRock was wrongly
-  failed (really ~$19.7K/yr) but runs on cTrader/TradeLocker, not MT5, so it stays out. No dashboard firm was affected.
+- **Rescue test for failed CFD firms (22 Dec, your idea), two rounds: 2 small passes.** Round 1 (other risk sizes on
+  all 53 failed programs, plus the 4 best-day firms) rescued nothing once each firm's current rules were read. Round 2
+  ("try again") used three new levers and found **FXIFY Pay Later** ($12.4K/yr, $2.3K cash, real ticks) and
+  **Blueberry 1-Step** ($11.4K/yr, $5.4K cash): new rows above. Both pass the 22-point rules check (0 unknown); the repeat
+  run was identical. What did it: FXIFY was failing because the model got its drawdown rule wrong (its official FAQ:
+  the floor locks at your start balance once you are paid, so keep 2% in the account; payouts every 7 days of +0.5%,
+  risk 0.75% challenge / 0.5% funded). Blueberry passes once sizing uses 80% of its 1:10 leverage (its new rules dropped
+  the lot-size and "all-in" limits) at 0.75% risk. Small next to Venus/Finotive, but FXIFY costs only $5 per try.
+  ⚠ FXIFY: index commission and VPS/IP policy unread; no trading 2 min around news; set the bot's Friday flat time to
+  15:44 there. ⚠ Blueberry: bot must be "self-built" and approved by support before the first trade, and its 1-Step
+  table says no high-impact news trading. Audacity 2-Step: $14.6K/yr only if its index leverage is 1:20+ (unread); at
+  1:10 it is $5.8K: out for now. **Model fixes on the way** (both made old figures too high, no dashboard firm used
+  them): funded "minimum days" now counts only +0.5% days where a firm says so; 09:50-entry programs traded nothing on
+  real ticks (FundingRock really ~$19.7K/yr but cTrader/TradeLocker only: out).
 - New CFD firms, round 4 **done (22 Dec)**: 33 firms never seen before. No clean new pass. Alpha Forex Capital prices at
   $39.4K/yr on real ticks (rules on its own site), but Trustpilot removed fake reviews and hides its rating, recent reviews
   say funded payouts went unpaid for months, and PropFirmMap rates payout reliability F: **not recommended**. FXC
-  ($8.2K), Lark Beta and FXIFY Pay Later fail; six more are out on consistency rules or Malaysia (see 4_WHAT_FAILED).
+  ($8.2K) and Lark Beta fail (FXIFY Pay Later passes after the rescue re-model); six more are out on consistency rules or Malaysia (see 4_WHAT_FAILED).
 - New CFD firms, round 3 **done (22 Dec)**: all 71 new firms read. 1 new pass: **Venus Funded 1-Step passes** ($50.3K/yr on
   $1.35K cash, all three periods positive, 22-point rules check 0 unknown). ⚠ young firm (2024), jurisdiction not named,
   its terms page is dead, commission unread: start with ONE account. Out: Falcon (bots banned), Funded Traders Pro

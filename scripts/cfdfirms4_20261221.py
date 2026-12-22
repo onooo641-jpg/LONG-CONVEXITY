@@ -305,6 +305,9 @@ BATCH = {
     },
 }
 BATCH["21"]["FXIFY Pass Now Pay Later 1-Step 100K"] = BATCH["16"]["FXIFY Pass Now Pay Later 1-Step 100K"]
+# CFDRESCUE2 sensitivity (context, not a verdict): Audacity 2-Step if its index leverage is 1:10 (sizing 4).
+_a = BATCH["21"]["Audacity Ability Challenge 2-Step 100K official"]
+BATCH["23"] = {"Audacity Ability Challenge 2-Step 100K official lev4": (_a[0], 4, _a[2], _a[3] + "; sensitivity sizing 4")}
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")

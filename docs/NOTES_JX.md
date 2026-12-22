@@ -2727,3 +2727,10 @@ commission is $8/lot. Classic 100K fails on the current engine ($8.7K). PropHeli
 (crypto/futures/prediction-market firms, bot bans, own platforms with no API, Yodoya brand new with $0 ever paid).
 Open before money: country list, Direct price, commission, reward-stage limits (render queued), and a port of the bot
 to CMC's Trader API. Figures: FIGURES_LEDGER row "CFDFIRMS5 CMC Funded Direct 100K".
+
+## 2026-12-22 CFDRESCUE2 (rescue round 2, "try again")
+Two small CFD passes on real ticks: FXIFY Pass Now Pay Later 1-Step 100K $12.4K/yr ($2.3K cash; official drawdown
+FAQs: floor locks at start on payout, keep 2%; 0.75%/0.5% risk) and Blueberry 1-Step Classic $11.4K/yr ($5.4K cash;
+0.8 x 1:10 sizing allowed under its post-March rules). Audacity 2-Step fails at 1:10 ($5.8K). Engine gained opt-in
+funded profitable-day counting (`min_pd`/`pd_pct` on the funded dict) and `lock_on_pay`; existing outputs unchanged.
+Details: docs/PREREG_CFDRESCUE2_20261222.md.
