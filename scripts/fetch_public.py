@@ -3040,6 +3040,42 @@ def job_untsl():
 JOBS["untsl"] = job_untsl
 
 
+def job_ucmcpdf():
+    """CFDFIRMS5 Addendum H: CMC Markets Funded legal PDFs (Programme Rules, General Terms, Payout Policy) -> text (gz)."""
+    import gzip
+    import io
+    import subprocess
+    import sys
+    base = "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/"
+    names = ["01_CMC_Markets_Funded_General_Terms_and_Conditions.pdf", "02_CMC_Markets_Funded_Programme_Rules.pdf",
+             "03_CMC_Markets_Funded_Payout_Policy.pdf", "07_CMC_Markets_Funded_Risk_Warning_Notice.pdf"]
+    try:
+        import pypdf  # noqa: F401
+    except ImportError:
+        subprocess.run(["uv", "pip", "install", "--python", sys.executable, "pypdf"], check=False)
+        subprocess.run([sys.executable, "-m", "pip", "install", "pypdf"], check=False)
+    import pypdf
+    out = []
+    for n in names:
+        try:
+            req = urllib.request.Request(base + n, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                pdf = r.read()
+            rd = pypdf.PdfReader(io.BytesIO(pdf))
+            out.append(f"\n########## {n} ({len(rd.pages)} pages)\n"
+                       + "".join(f"\n===== page {i + 1}\n{(pg.extract_text() or '')}" for i, pg in enumerate(rd.pages)))
+            print(f"ucmcpdf: {n} {len(pdf):,} bytes, {len(rd.pages)} pages")
+        except Exception as e:  # noqa: BLE001
+            out.append(f"\n########## {n} FAILED {e!r}\n")
+            print(f"ucmcpdf: {n} failed {e!r}")
+    OUT.mkdir(parents=True, exist_ok=True)
+    with gzip.open(OUT / "cmc_funded_pdfs.txt.gz", "wt", encoding="utf-8") as f:
+        f.write("".join(out))
+
+
+JOBS["ucmcpdf"] = job_ucmcpdf
+
+
 def main(argv):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv:
