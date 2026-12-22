@@ -351,6 +351,24 @@ BATCH["26"] = {
 }
 BATCH["23"] = {"Audacity Ability Challenge 2-Step 100K official lev4": (_a[0], 4, _a[2], _a[3] + "; sensitivity sizing 4")}
 
+BATCH["28"] = {
+    # CFDRESCUE3 Part B (render r3port / r3price, official pages + propfirmmap price tables).
+    **{f"Paid To Trade 2-Step 80K lev{lv} [EA needs written OK]": (dict(size=80000.0, fee=659.0,
+            evals=[ev(.10, .04, .08, min_days=4), ev(.05, .04, .08, min_days=4)],
+            funded=fu(.04, .08, ("ondemand", 7, 0.0, .01), split=.8)), lv, .01,
+            "paidtotrade.net/funded: $659, 10%/5%, 4% daily / 8% max static, 4 min days, 80%, payout every 7 days from +1%, "
+            "no consistency; index leverage unread (lower-of 4/12); news trades' profit removed (not modelled)") for lv in (4, 12)},
+    "Gemscend 2-Step 100K [needs port]": (dict(size=K, fee=660.0, evals=[ev(.08, .05, .08), ev(.05, .05, .08)],
+            funded=fu(.05, .08, ("every", 30), split=.8)), 4, .01,
+            "Prop Account white-label: $660, 8%/5%, 5% daily, 8% max, 80%, indices 1:10; payout cycle 30 days assumed (Investiqa wording)"),
+    "Axiqon 2-Step 100K [needs port]": (dict(size=K, fee=585.0, evals=[ev(.08, .05, .07), ev(.05, .05, .07)],
+            funded=fu(.05, .07, ("every", 30), split=.8)), 4, .01,
+            "Prop Account white-label: $585, 8%/5%, 5% daily, 7% max (configurator says 4%/8%), 80%, indices 1:10; 30-day cycle assumed"),
+    "ATS 1-Step 100K [needs port]": (dict(size=K, fee=1000.0, evals=[ev(.10, .05, .06)],
+            funded=fu(.05, .06, ("every", 30), split=.75)), 4, .01,
+            "Prop Account white-label: $1,000, 10%, 5% daily, 6% max, 75%, indices 1:10; 30-day cycle assumed"),
+}
+
 def _guard(F):
     """CFDRESCUE3 Part A: day cap = c x target in every phase with a consistency share c (funded: last eval target)."""
     import copy
@@ -377,7 +395,7 @@ F3.P.clear()
 F3.P.update(BATCH[b])
 
 
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

@@ -52,3 +52,9 @@ Failed ideas: no repeat run.
   **Prop Account white-label family** (Funded Trader Network, Gemscend, Axiqon, ATS, Investiqa, TradeForFund, Get Funded
   Pro: DXtrade/cTrader, EAs allowed except copy-trading EAs, all countries except OFAC, indices 1:10, no consistency).
   Prices from render r3price.
+
+## Addendum (before running batch 28): Part B pricing
+Paid To Trade 2-Step 80K ($659; sizing 4 and 12, lower-of), Gemscend 2-Step 100K ($660), Axiqon 2-Step 100K ($585),
+ATS 1-Step 100K ($1,000), all three at sizing 4 (indices 1:10 per the white-label FAQ). Rules in the batch notes;
+payout cycle of the white-label family assumed 30 days (flag). Propanium not priced: only 5K/10K Boost prices are
+published, and a 10K account cannot reach $10K/yr (lifetime payouts capped at 50% of size). Same chain and verdict as Part A.
