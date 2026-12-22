@@ -1,29 +1,7 @@
-cfd99hyp https://thehyperfunding.com/: 402, text 77
-cfd99hyp https://thehyperfunding.com/faq: 402, text 77
-cfd99hyp https://thehyperfunding.com/rules: 402, text 77
-cfd99hyp https://thehyperfunding.com/challenges: 402, text 77
-cfd99hyp https://help.thehyperfunding.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.thehyperfunding.com/
-Call log:
-  - navigating to "https://help.thehyperfunding.com/", waiting until "networkidle"
-, text 0
-cfd99rock https://www.fundingrock.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.fundingrock.com/", waiting until "networkidle"
-, text 0
-cfd99rock https://www.fundingrock.com/faq: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.fundingrock.com/faq", waiting until "networkidle"
-, text 0
-cfd99rock https://www.fundingrock.com/rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.fundingrock.com/rules", waiting until "networkidle"
-, text 0
-cfd99rock https://www.fundingrock.com/terms: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.fundingrock.com/terms", waiting until "networkidle"
-, text 0
-cfd99rock https://www.fundingrock.com/trading-rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.fundingrock.com/trading-rules", waiting until "networkidle"
-, text 0
-wrote prop7_render_cfd99hyp_cfd99rock.json.gz: 10 pages
+cfd99hypw https://www.thehyperfunding.com/: 402, text 77
+cfd99hypw https://www.thehyperfunding.com/faq: 402, text 77
+cfd99hypw https://www.thehyperfunding.com/rules: 402, text 77
+cfd99hypw https://www.thehyperfunding.com/challenges: 402, text 77
+cfd99hypw https://www.thehyperfunding.com/terms: 402, text 77
+cfd99hypw https://www.thehyperfunding.com/trading-rules: 402, text 77
+wrote prop7_render_cfd99hypw.json.gz: 6 pages
