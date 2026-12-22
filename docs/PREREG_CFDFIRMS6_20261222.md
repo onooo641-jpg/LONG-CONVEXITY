@@ -49,3 +49,12 @@ TenTrade's Funded-Trader PDFs (fetch job `r5pdf`) say EAs are allowed on Instant
 accounts, so the TenEdge 1-Step challenge (batch 24) is OUT for the bot whatever its figures. TenEdge Instant 100K ($3,200)
 and 50K ($1,900) are priced as batch 25 with the same Stage A → risk grid → ticks chain and the lower-of-sizings verdict.
 Malaysia is not on TenTrade's or Shark Funded's prohibited lists read so far.
+
+## Addendum E (before running batch 26): The Prop Trade PayFlex Edge 100K
+Knowledge base (render `r5tpt`): $9.99 entry, $419 activation after passing; own original EAs allowed (commercial/third-party
+EAs banned); Malaysia not on the restricted list; indices 1:10 (sizing 4). Rules as written in batch 26 (notes per
+program). TPT Score <= 30% is modelled as best day <= 30% of profit and, as a stricter stand-in for "one or two days",
+best day <= 15%; **verdict = lower of the two.** Same Stage A → risk grid (caps: trade idea < 3%, 3% equity protector)
+→ ticks chain. Risks recorded, not modelled: 120 s holding guideline (stop-outs as risk management are allowed), news
+±5 min on USD red-folder releases (profit removed), ban on copying from accounts at other firms (the bot runs on each
+account itself), "own original work" EA condition.

@@ -338,6 +338,17 @@ BATCH["25"] = {
             "forfeited and account reset after payout, 5 open positions") for n, fee, md in ((100, 3200.0, 10), (50, 1900.0, 5))
        for lv in (4, 12)},
 }
+BATCH["26"] = {
+    # CFDFIRMS6 Addendum E: The Prop Trade PayFlex Edge 100K (knowledge base, render r5tpt). Indices 1:10 official -> sizing 4.
+    **{f"The Prop Trade PayFlex Edge 100K TPT{int(c * 100)}": (dict(size=K, fee=9.99, activation=419.0,
+            evals=[ev(.06, .03, .06, trail=True, lock=0.0, basis="balance", min_days=3)],
+            funded=fu(.03, .06, ("ondemand", 1, 0.0, .001), split=.8, trail=True, lock=0.0, basis="balance", cons=c,
+                      lock_on_pay=True)), 4, .01,
+            "KB: $9.99 + $419 at pass; 6% target (builder; one FAQ says 3%), 3% daily of prior EOD balance (builder 4%), 6% "
+            "trailing on closing balance locking at start at +6% or at the 1st payout, 3 min days; funded on demand, TPT "
+            "Score <= 30% (modelled as best day <= c of profit; c=.15 approximates 'one or two days'), $100 min, 80%; 50% "
+            "of eval profit at the 3rd payout ignored") for c in (.30, .15)},
+}
 BATCH["23"] = {"Audacity Ability Challenge 2-Step 100K official lev4": (_a[0], 4, _a[2], _a[3] + "; sensitivity sizing 4")}
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 

@@ -1372,3 +1372,38 @@ REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"] = {
     "stacking_gambling_rolling": ("ok", BBH + "9714626", "All-in trading, one-sided betting, lot-size limits removed from "
                                   "the prohibited list for accounts bought from 12 Mar 2026."),
 }
+TTP = "tentrade.com/wp-content/uploads/2026/06/funded-trader-2026.pdf"
+REGISTER["TenTrade TenEdge Instant 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", "tentrade.com/wp-content/uploads/2026/11/Banned-Jurisdictions-2026-4.pdf", "Banned list (USA, "
+                        "Russia, Iran, Myanmar, ...) omits Malaysia."),
+    "bots_own_strategy": ("ok", TTP, "'EAs are allowed on Instant/Live accounts but not on evaluation accounts.' Instant only."),
+    "coordination_other_people": ("ok", "tentrade.com/wp-content/uploads/2026/04/Funded-Terms-2026.pdf", "Hedging between "
+        "accounts of any participant banned; only Jx trades; no offsetting positions."),
+    "hedging_cross_account_firm_user": ("ok", "tentrade.com/wp-content/uploads/2026/04/Funded-Terms-2026.pdf", "Bans offsetting "
+        "positions across TenTrade or other brokers' accounts, own or others'. Bot trades the same direction everywhere."),
+    "account_caps": ("ok", TTP, "No account cap stated; book uses one 100K."),
+    "purchase_limits_availability": ("ok", "tentrade.com/en/trade/funded-accounts/tenedge-instant/", "On sale: Legend 100K $3,200."),
+    "fees_price_reset_activation": ("modelled", "tentrade.com/en/trade/funded-accounts/tenedge-instant/", "$3,200 one-time; a "
+        "breached account is lost, a new one is bought."),
+    "commission": ("risk", "not read", "Funded-account index commission/spread not published on the pages read; model cost only."),
+    "eval_target_drawdown": ("ok", TTP, "No evaluation (instant). Overall drawdown 7% of starting balance (static)."),
+    "eval_consistency_min_days_time_limit": ("ok", TTP, "No consistency, profit-score or 3-minute rule; no time limit."),
+    "daily_loss_limit": ("modelled", TTP, "3% from starting equity at the 00:00 GMT+3 rollover."),
+    "funded_drawdown_lock": ("modelled", TTP, "7% static from starting balance; account reset to start after each payout (modelled)."),
+    "payout_rules": ("modelled", TTP, "Every 15 days (early at +10% after 5 active days); 10 minimum trading days at 100K; 70% "
+        "split; payout capped at 10% of size, profit above forfeited and account reset."),
+    "scaling_plan_contract_caps": ("modelled", "tentrade.com/en/trade/funded-accounts/tenedge-instant/", "Leverage 1:100 stated "
+        "for forex/oil/gold only; index leverage unread: verdict = lower of sizing 4 and 12. Max 5 open positions (bot uses 1)."),
+    "move_to_live_or_callup": ("ok", TTP, "Optional scaling instead of a payout; not used."),
+    "activity_inactivity": ("ok", TTP, "30 days inactivity breaches; bot trades daily."),
+    "trading_hours_flat": ("ok", TTP, "Overnight and weekend holding allowed; bot is flat by 15:55 NY."),
+    "news_rules": ("ok", TTP, "'Permitted to engage in news trading without any restrictions.'"),
+    "hold_time_microscalping_hft": ("risk", TTP, "'Ultra-fast scalping (1 minute)' prohibited (no minimum holding time "
+        "otherwise). About 12% of bot trades stop out within 2 minutes, all losers: the EA's InpMinHoldSec=60 mode avoids them but was not priced for TenTrade "
+        "(figures here are without it)."),
+    "copy_trading_limits": ("ok", TTP, "Copy trading restrictions apply to 2-Phase accounts; the bot runs on each account directly."),
+    "device_ip_vps": ("risk", "not read", "Device/IP/VPS policy not stated in the PDFs read. Run on Jx's own PC."),
+    "stacking_gambling_rolling": ("risk", TTP, "No payout 'where profit targets are achieved primarily through one or a few "
+        "oversized ... trades'; all-in and abnormal lot increases banned (discretionary). Fixed 0.5% risk, 0.4 x leverage, no "
+        "size-up; the strategy's profits do come from a minority of large winners."),
+}
