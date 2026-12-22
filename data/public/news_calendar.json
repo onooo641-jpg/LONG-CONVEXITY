@@ -2221,6 +2221,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-22T05:00:00+00:00",
+"title": "BOJ Core CPI y/y",
+"country": "JPY",
+"impact": "Low"
+},
+{
 "time_utc": "2026-12-22T07:00:00+00:00",
 "title": "Current Account",
 "country": "GBP",
@@ -2290,6 +2296,12 @@
 "time_utc": "2026-12-22T23:50:00+00:00",
 "title": "Monetary Policy Meeting Minutes",
 "country": "JPY",
+"impact": "Low"
+},
+{
+"time_utc": "2026-12-23T07:02:00+00:00",
+"title": "Foreign Direct Investment ytd/y",
+"country": "CNY",
 "impact": "Low"
 },
 {

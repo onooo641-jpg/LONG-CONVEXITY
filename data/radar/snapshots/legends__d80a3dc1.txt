@@ -1,9 +1,9 @@
-Legend Capital Rules: Drawdown, Consistency, Payouts | LegendsTrading
-Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded
-Funded accounts How to start Review Referral code FAQ Home / Legend Capital rules explained Rules
+Legend Capital Rules: Drawdown, Consistency, Payouts
+Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded Funded accounts How to start Review Referral code FAQ
+Home / Legend Capital rules explained Rules
 Legend Capital rules explained
 Most failed funded accounts fail on a rule, not a bad market. These are Legend Capital's rules for Instant, Flex and Classic, with worked examples. Your checkout screen always shows the final terms for the account you buy.
-Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 19, 2026 . Contains affiliate links .
+Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 21, 2026. Contains affiliate links .
 Rules for every account
 All Capital accounts trade a simulated balance . You can't withdraw the starting balance, only your share of eligible profit.
 Payouts are paid in USDC to your primary Legend wallet. Close all open positions before you request one.
@@ -39,12 +39,14 @@ When you pass, open positions close and the balance and loss limits reset to the
 Funded
 80% profit split.
 Request a payout whenever you're above the starting balance. Partial withdrawals need at least $10 of gross profit.
-Turbo and Pro variants
+Turbo vs Pro vs Classic
 Variant Target Static max loss Daily limit
 Classic 10% 6% 3% (optional)
 Turbo 9% 3% 3%
 Pro 12% 5% 3%
-Turbo and Pro are listed at $5,000 to $50,000 with an 80% split. Legend shows their prices at checkout.
+Turbo and Pro are listed at $5,000 to $50,000 with an 80% split. Legend shows their prices at checkout. Turbo has the smallest target, but on a $10,000 account it fails after a $300 loss, where Classic allows $600.
+Get funded up to $200K Keep 80% to 95% of the profit.
+Get funded on Legend
 Leverage caps
 Caps are set per market and are sometimes lower during evaluations. A few examples:
 Market Evaluation Funded
@@ -66,7 +68,7 @@ Offsetting or coordinated hedging : opposite positions across Capital accounts o
 Exploiting errors : stale quotes, fills that shouldn't have happened, mistakes in risk limits or payout calculations.
 Latency arbitrage.
 Legend can void trades, reverse simulated profit, and refuse or recover payouts when it finds these. Fast trading, short holds and outside information sources aren't abuse on their own. Some markets may have a minimum hold time.
-Ready to pick an account? See the Legend Capital review or compare every account .
+How many people pass, and how much has been paid out? See is Legend Capital legit . Ready to pick an account? Read the Legend Capital review or compare every account .
 Questions
 What is the consistency rule on Legend Capital Flex? + During a Flex evaluation, your best single day can be at most 40% of your total evaluation profit. Breaking it doesn't fail the account; it just stops you passing until your total profit grows enough that your best day is 40% or less of it.
 Is Legend Capital's drawdown trailing or static? + It depends on the program. Flex uses a 4% end-of-day trailing max loss. Classic uses a 6% static max loss measured from the starting balance. Instant uses a fixed loss allowance equal to the fee.
@@ -74,16 +76,17 @@ Can I hold trades over the weekend? + Crypto markets trade all weekend. On funde
 Can I use bots or automated trading? + Yes, through Legend's supported Capital API endpoints, under the same limits as manual trading. Fast trading and short holding periods aren't treated as abuse on their own.
 Is there a time limit to pass? + Classic has no time limit. Legend's documentation doesn't state a time limit or minimum trading days for Flex evaluations. Instant has no evaluation to pass.
 Ready to try it?
-Open Legend through our link for 5% off your first Capital account. Instant accounts start at $10.
+Funded accounts up to $200K. Keep 80% to 95% of the profit.
 Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
 Legend Capital
-Funded accounts from $10
-Code WZEE9PTM : 5% off your first account.
+Get funded up to $200K
+Keep 80% to 95% of the profit.
 Get funded on Legend
 Related guides
-Legend Capital review Prices, rules, payouts, and who it suits, with the downsides up front.
+Hyperliquid prop firms compared Legend Capital, Propr, Hypernova, SizeProp and Vanta side by side.
 Hyperliquid funded accounts How to trade Hyperliquid markets with a funded account through Legend.
 Crypto prop firm with no evaluation How instant funding works, what it costs, and what to check first.
+How to get started From our link to your first payout, step by step.
 Legends Trading An independent guide to Legend Capital funded accounts .
 Site
 Compare funded accounts
@@ -93,7 +96,9 @@ FAQ
 About this site
 Guides
 Legend Capital review
+Is Legend Capital legit?
 Legend Capital rules explained
+Hyperliquid prop firms compared
 Hyperliquid funded accounts
 Crypto prop firm with no evaluation
 Legal
@@ -102,5 +107,5 @@ Risk disclosure
 Privacy
 Terms
 Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
-Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Nothing here is financial, investment, legal or tax advice. Legend is not available in the United States, the United Kingdom or sanctioned countries. 18+ only.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 21, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
 © legendstrading.com

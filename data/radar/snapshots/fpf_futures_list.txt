@@ -62,7 +62,7 @@ BrightFunded Futures
 2026 Active Get funded
 Take Profit Trader
 2022 Active
-T Topstep
+Topstep
 2020 Active
 Earn2Trade
 2021 Active
@@ -288,7 +288,7 @@ Risk disclosure
 Futures trading and prop firm evaluations carry a substantial risk of loss and aren't right for everyone. Nothing on this site is financial or investment advice. Funded Program Finder earns affiliate commissions from some firms we link to, at no extra cost to you.
 © 2026 Funded Program Finder Affiliate disclosure General disclosure Risk disclaimer Earnings disclaimer Privacy Terms Cookies
 Never miss a prop firm sale.
-Flash sales, limited-time deals and industry news from futures prop firms, straight to your inbox.
+Flash sales, new plans and industry news from futures prop firms, straight to your inbox.
 Email address
 Get daily deals
 Free. No spam. Unsubscribe in one click.

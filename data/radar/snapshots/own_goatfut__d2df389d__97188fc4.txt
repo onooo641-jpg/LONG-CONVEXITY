@@ -16,6 +16,7 @@ The Flex Challenge is a one-phase evaluation with no time limit, an optional dai
 Key benefits
 No time limit to pass the evaluation
 Optional daily drawdown, chosen at checkout. Hitting it is a hard breach
+Choose your evaluation consistency rule at checkout: 40% or 50%
 No consistency rule on the funded account
 No per-trade holding deduction: the 1 minute rule is checked only at payout
 End of day trailing max drawdown, which locks once it reaches your starting balance
@@ -23,7 +24,7 @@ End of day trailing max drawdown, which locks once it reaches your starting bala
 $0 activation fee, so your funded account is activated at no extra cost
 Pricing & Targets
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
-Two resets are available per challenge. You can hold up to 5 funded accounts in total across all plans. If your account has the daily loss limit option, the reset account keeps it.
+Two resets are available per challenge. You can hold up to 5 funded accounts in total across all plans. A reset keeps the options you chose at checkout: the consistency rule and the daily loss limit.
 How to pass
 Reach the profit target of 6% of your starting balance.
 Stay within the trading rules and loss limits below.
@@ -55,7 +56,9 @@ The top limit is 4 mini on a 50K, 6 mini on a 100K and 10 mini on a 150K. Profit
 Example on a funded 100K. You start at 3 mini / 30 micro. Once your simulated profit reaches $1,000 you can trade 4 mini, and from $3,000 you can trade 6 mini, the most a 100K allows.
 Consistency rule: evaluation only
 The consistency rule limits how much of your total profit can come from a single trading day, so that profits are steady and sustainable.
-During the evaluation, no single day may account for more than 50% of your total profit. If you go over, you cannot complete the evaluation until your best day falls back to 50% or below. Keep trading and building profit until it does.
+You choose 40% or 50% at checkout. During the evaluation, no single day may account for more than that share of your total profit. If you go over, you cannot complete the evaluation until your best day falls back to your limit or below. Keep trading and building profit until it does.
+Example on a Flex 50K. Your best day is $1,500. With 50%, your total profit needs to reach $3,000. With 40%, it needs to reach $3,750, and your profit has to be spread across at least three trading days.
+The option changes the evaluation only. Profit target, drawdown, contract limits, funded rules and payouts are the same with both. You can combine either one with the daily drawdown on or off, and you can't change it after purchase. Flex accounts bought before the 40% option was added keep 50%.
 On a funded account there is no consistency percentage.
 Payouts
 Eligibility: every 5 winning days.
@@ -109,5 +112,5 @@ Weekend holding is not permitted.
 Inactivity
 Place at least one trade every 14 days. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. If you are going to be away, tell support in advance.
 Please monitor our website and Discord for announcements about trading parameters, updates, or system changes.
-Updated 7 December 2026
+Updated 21 December 2026
 Back to top

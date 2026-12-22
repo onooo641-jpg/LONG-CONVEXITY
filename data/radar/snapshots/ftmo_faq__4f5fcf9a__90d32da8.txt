@@ -346,7 +346,7 @@ All FAQ
 Futures
 How does your Consistency Rule work?
 How does your Consistency Rule work?
-The Consistency Rule applies during the Evaluation only, ensuring that no single trading day may account for too large a share of your total profit. This prevents one outsized day from carrying the whole result.
+The Consistency Rule applies during the Evaluation and on Sim-Funded Accounts, ensuring that no single trading day may account for too large a share of your total profit. This prevents one outsized day from carrying the whole result. On a Sim-Funded Account, the rule decides when you can request a payout. It is measured on the total profit made since your last payout, or since the account started if you haven’t had one, and starts again after each payout.
 To find more information about the Consistency Rule, please visit the Trading Objectives and Rules page.
 How does the FTMO Refer & Save program work?
 Why should I join FTMO?

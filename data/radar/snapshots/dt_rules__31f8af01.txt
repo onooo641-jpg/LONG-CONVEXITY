@@ -71,11 +71,11 @@ Related articles
 Trail Consistency · Static Consistency · EOD Consistency · S2F Consistency · S2L Consistency · Qualifying Days (QDays)
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Consistency
 S2L Consistency
 Maximum Number of Accounts
 Plan Comparison Overview
 Payout Rules for All Accounts
+Evaluation Rules for All Accounts
 On this page
 How it's calculated
 Limits by account type

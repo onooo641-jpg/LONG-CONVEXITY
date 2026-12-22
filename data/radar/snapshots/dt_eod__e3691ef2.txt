@@ -45,7 +45,7 @@ Related Articles
 Trail Consistency
 Static Consistency
 S2F Consistency
-Spark Evaluation
+Evaluation Rules for All Accounts
 Spark Consistency
 On this page
 How it's calculated

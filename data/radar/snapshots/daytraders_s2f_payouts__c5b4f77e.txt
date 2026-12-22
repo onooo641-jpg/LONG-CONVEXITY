@@ -39,7 +39,7 @@ The DLL is measured from your balance at the start of the day. It doesn't trail 
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 EOD Daily Loss Limit
-S2F Drawdown
+S2F Account
 S2L Daily Loss Limit
 Plan Comparison Overview
 Pro Account and S2F Rules (Simulated Funded)

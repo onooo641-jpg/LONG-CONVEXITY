@@ -46,6 +46,6 @@ EOD Daily Loss Limit
 S2F Daily Loss Limit
 S2L Evaluation
 Live Accounts
-Plan Comparison Overview
+Evaluation Rules for All Accounts
 On this page
 If you hit it

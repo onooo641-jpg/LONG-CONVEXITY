@@ -7,7 +7,7 @@ Getting started
 How FuturesElite works
 How FuturesElite works
 What you buy and how the programme works
-Updated this week
+Updated over a week ago
 Table of contents
 Quantum SRL, trading as FuturesElite, is your contractual seller. The Product consists of limited rights of access to the third-party Trading Platform and associated Simulated Account environment. Quantum acquires these rights from Suppliers and resells them to you online in its own name. The single purchase price includes the Educational Service and associated support. Quantum operates the Evaluation and is responsible for any Programme Payment due. The steps below describe the usual route, the direct-entry option for Instant accounts and the separate Live invitation.
 The five stages
@@ -22,8 +22,8 @@ Trading in the Evaluation and Elite Account stages is simulated. See “ Moving 
 Your dashboard shows each account’s remaining loss allowance, daily loss limit, distance from the target and consistency figure.
 If an outage or data feed problem occurs during your Evaluation, contact Support straight away.
 Related Articles
+Elite checkout options
 Scalping rules
-How we assess minimum trading days
 The Live Trading Program
 Live account rules and costs
 Credits and pack rules

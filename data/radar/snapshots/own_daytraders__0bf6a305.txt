@@ -85,6 +85,54 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 21, 2026
+Minh B***
+$1,000
+2 Hours
+25k Trail ArcTrader
+ON, Canada
+Dec 21, 2026
+Minh B***
+$1,000
+2 Hours
+25k Trail ArcTrader
+ON, Canada
+Dec 21, 2026
+HeeChang K***
+$1,000
+2 Hours
+50k Static Rithmic
+KR-11, South Korea
+Dec 21, 2026
+Hyeonwoo K***
+$500
+19 Mins
+Live Account
+KR-41, South Korea
+Dec 21, 2026
+Jason L***
+$1,000
+16 Mins
+25k Static ArcTrader
+ON, Canada
+Dec 21, 2026
+Daniel W***
+$3,500
+46 Mins
+150k Static Rithmic
+AU-NSW, Australia
+Dec 21, 2026
+Jay M***
+$2,000
+2 Hours
+50k Trail Rithmic
+CA, USA
+Dec 21, 2026
+Jay M***
+$2,000
+2 Hours
+50k Trail Rithmic
+CA, USA
 Dec 18, 2026
 Yasser V***
 $2,000
@@ -122,6 +170,18 @@ $2,000
 50k Static Rithmic
 PA, USA
 Dec 18, 2026
+Jonathan W***
+$500
+2 Days
+Live Account
+CA, USA
+Dec 18, 2026
+Serigne K***
+$2,000
+2 Days
+50k Static ArcTrader
+NY, USA
+Dec 18, 2026
 Hyeonwoo K***
 $500
 3 Mins
@@ -139,6 +199,18 @@ $700
 22 Mins
 25k Trail Rithmic
 TX, USA
+Dec 17, 2026
+Bobby K***
+$1,000
+4 Days
+25k Trail Rithmic
+IL, USA
+Dec 17, 2026
+Bobby K***
+$1,000
+4 Days
+25k Trail Rithmic
+IL, USA
 Dec 17, 2026
 Thi V***
 $3,000
@@ -163,78 +235,6 @@ $1,000
 1 Days
 25k Trail ArcTrader
 CA, USA
-Dec 17, 2026
-Alex N***
-$1,000
-1 Days
-25k Trail ArcTrader
-CA, USA
-Dec 17, 2026
-Alex N***
-$1,000
-1 Days
-25k Trail ArcTrader
-CA, USA
-Dec 17, 2026
-Alex N***
-$1,000
-1 Days
-25k Trail ArcTrader
-CA, USA
-Dec 17, 2026
-Christian F***
-$3,000
-4 Hours
-100k Static Rithmic
-AZ, USA
-Dec 17, 2026
-Christian F***
-$3,000
-4 Hours
-100k Static Rithmic
-AZ, USA
-Dec 17, 2026
-Jose C***
-$1,400
-2 Hours
-50k Trail Rithmic
-ES-AC, Spain
-Dec 17, 2026
-Hussein Z***
-$2,000
-2 Hours
-50k Trail Rithmic
-NZ-AUK, New Zealand
-Dec 17, 2026
-Hussein Z***
-$2,000
-2 Hours
-50k Trail Rithmic
-NZ-AUK, New Zealand
-Dec 17, 2026
-Hussein Z***
-$2,000
-2 Hours
-50k Trail Rithmic
-NZ-AUK, New Zealand
-Dec 17, 2026
-Hussein Z***
-$2,000
-2 Hours
-50k Trail Rithmic
-NZ-AUK, New Zealand
-Dec 17, 2026
-Hussein Z***
-$2,000
-2 Hours
-50k Trail Rithmic
-NZ-AUK, New Zealand
-Dec 17, 2026
-Hussein Z***
-$2,000
-2 Hours
-50k Trail Rithmic
-NZ-AUK, New Zealand
 1
 2
 3

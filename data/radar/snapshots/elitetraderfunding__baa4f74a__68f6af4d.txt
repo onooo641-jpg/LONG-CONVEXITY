@@ -39,7 +39,7 @@ Overnights/weekends allowed — swing trading permitted.
 One-time fee — no monthly charge. Your subscription renews at $0 every 30 days and must stay active.
 Up to 5 active DTF accounts per trader
 If your evaluations fall under the 20-account limit (purchased on or after September 17, 2025), your active DTF accounts count toward the 20.
-Up to 10 resets per DTF account.
+Unlimited paid resets per DTF account.
 Only trade copiers on ETF's approved list can be used. Before you connect any accounts, check the approved trade copier list and rules .
 Direct to Funded (DTF) – Elite Sim-Funded Rules
 1. EOD Trailing Drawdown & Safety Net
@@ -122,8 +122,8 @@ Trade performance will be closely assessed, and ETF may transition traders from 
 Allowed — swing trading is permitted on DTF accounts. Manage risk across sessions and be mindful of gaps.
 6. 1:1 Mini–Micro Relationship
 In DTF, 1 mini = 1 position and 1 micro = 1 position (not 10 micros = 1 position). Check your specific account’s position limits.
-7. Up to 10 resets for DTF accounts.
-Direct to Funded accounts can be reset up to ten times .
+7. Unlimited paid resets for DTF accounts.
+Direct to Funded accounts can also be reset as many times as you need .
 8. Details on Trading Days
 Q: What qualifies as a trading day on an Elite Sim-Funded account?
 Any day you place a trade counts as a trading day, but only Active Trade Days count toward your reward. A day is an Active Trade Day when it meets your plan’s profit minimum and best-day percentage (see the ATD section above). Trades held under 10 seconds and scratch trades don’t count.

@@ -82,7 +82,7 @@ Shield Mode: A simplified, AMM-style trading interface with built-in order and p
 Spot : Spot trading via an order book interface with deep liquidity, extremely low trading fees, and advanced trading tools.
 Aster also provides yield products under Aster Earn, including the BNB liquid staking derivative asBNB and the yield-bearing stablecoin, USDF.
 Next Roadmap
-Last updated 8 months ago
+Last updated 9 months ago
 Was this helpful?
 Why Aster?
 Explore Aster

@@ -25,9 +25,9 @@ Topstep FAQs
 When and What Products Can I Trade?
 When and What Products Can I Trade?
 Every tradeable CME Group product, with permitted hours for the Trading Combine and Funded Accounts.
-October 28, 2026
+Updated today
 Table of contents
-Know what you can trade and when. Topstep is a day trading program. All positions must be closed by 3:10 PM CT every weekday. You can resume trading at 5:00 PM CT. No swing trading. No Forex.
+Know what you can trade and when. Topstep is a day trading program. All positions must be closed before 3:10 PM CT every weekday. You can resume trading at 5:00 PM CT. No swing trading. No Forex.
 Trading Hours
 Session
 Hours
@@ -39,7 +39,7 @@ Weekday reopen
 5:00 PM CT
 Friday close
 3:10 PM CT (closed till Sunday at 5:00 PM)
-All open positions and pending orders begin to automatically cancel at 3:10 PM CST. Avoid opening new positions after 3:08 PM CT — Risk Managers begin flattening at that time. It's still your responsibility to be flat by 3:10 PM CT.
+All open positions and pending orders begin to automatically cancel at 3:10 PM CST. Avoid opening new positions after 3:08 PM CT — Risk Managers begin flattening at that time. It's still your responsibility to be flat before 3:10 PM CT.
 If you're trading a product with an earlier daily close than 3:10 PM CT, you must exit before that product's close.
 Special Trading Hours
 CBOT Commodity Products (Corn, Wheat, Soybeans, Soybean Meal, Soybean Oil):
@@ -124,13 +124,13 @@ Open
 Closed
 FAQ
 Can I swing trade or hold positions overnight?
-No. All positions must be closed by 3:10 PM CT each weekday. Topstep does not permit holding positions from one session to the next.
+No. All positions must be closed before 3:10 PM CT each weekday. Topstep does not permit holding positions from one session to the next.
 Can I trade Forex?
 No. Topstep is a Futures-only program. If you have a Forex background, check out FX Futures as an alternative.
 Related Articles
+Can I trade Forex with You?
 Trading Combine® Parameters
 TopstepX™ — Commissions and Fees
-What are the costs in the Live Funded Account?
 Risk Adjustments: High Risk/High Volatility
 Starter Challenge
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

@@ -23,7 +23,7 @@ Elite rules at a glance
 Elite drawdown, daily loss limit and contracts
 Elite payouts
 Prime drawdown and Daily Loss Limit
-Prime funded stage and payouts
+Instant Max Loss Limit and Daily Loss Limit
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 FuturesElite FAQ

@@ -14,6 +14,7 @@ What plans do you offer?
 4. Flex Challenge. One-phase evaluation built for flexibility. 50K / 100K / 150K.
 No time limit to pass
 Optional daily drawdown, chosen at checkout: $1,000 (50K), $1,500 (100K), $2,500 (150K). Hitting it is a hard breach
+40% or 50% consistency rule during the evaluation (your choice at checkout), none once funded
 The 1 minute holding rule applies at payout, as on every plan, see the holding time article
 End of day trailing drawdown
 80/20 split. The 90/10 add-on, for 20% of the challenge price, is only available when the daily drawdown is on
@@ -33,7 +34,7 @@ Daily payouts once funded, after at least 1 profitable trading day. 90% profit s
 See the Static specifications for the full rules.
 All six are a one-time fee. There is no monthly subscription on any GFF product.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules.
-Updated 14 December 2026
+Updated 21 December 2026
 What is the difference between our plans?
 We offer several paths to funding, each with different rules and trading mechanics.
 Here is a comparison at a glance based on the 50K account. Static comes in 5K, 10K and 25K only, so it has its own notes below the table.
@@ -44,7 +45,7 @@ Max drawdown $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%)
 Drawdown lock point Starting balance Starting balance Starting balance + $100 Starting balance Starting balance + $100
 Daily loss limit, evaluation None Optional $1,000 at checkout, closes the account if hit N/A Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit
 Daily loss limit, funded $1,250 Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit
-Consistency, evaluation 50% None N/A 50% 40% or 50%
+Consistency, evaluation 50% None N/A 40% or 50% 40% or 50%
 Consistency, funded 30% 35% 15% or 20% (your choice) None None
 Profit split 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20. 90/10 add-on only with the daily drawdown on Up to 90%: 80/20, 90/10 add-on
 Winning days to payout 7 5 None. First reward at 6%, then 5% per cycle 5 None
@@ -80,7 +81,7 @@ News trading is unrestricted during the evaluation phase on EOD, 1-Day-Pass (arc
 One holding time rule on every plan: the 1 minute rule, checked when you pass an evaluation and at each payout request: at least 70% of your closed trades and at least 70% of your net profit must come from trades held longer than 1 minute.
 No time limit to pass the evaluation on EOD, 1-Day-Pass (archived), Flex, GOAT Daily and Static.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules: see the Instant Classic and Instant Lite articles.
-Updated 14 December 2026
+Updated 21 December 2026
 GOAT Daily or Flex Challenge: which should I choose?
 Both are one-phase evaluations with a 6% profit target, no time limit and the same drawdown percentages. They are built for different things.
 Flex is the freedom plan. An optional daily drawdown chosen at checkout, no news restriction during the evaluation, and larger payouts when they come.
@@ -93,7 +94,7 @@ Drawdown, evaluation End of day trailing End of day trailing
 Drawdown, funded Intraday trailing End of day trailing
 Drawdown lock point Starting balance + $100 Starting balance
 Daily loss limit Optional $1,000 at checkout, one hit closes the account Optional $1,000 at checkout, one hit closes the account
-Consistency, evaluation 40% or 50% 50%
+Consistency, evaluation 40% or 50% 40% or 50%
 Consistency, funded None None
 News, evaluation 2 minute buffer No restriction
 News, funded 2 minute buffer 2 minute buffer
@@ -117,10 +118,10 @@ You prefer fewer, larger payouts
 You want your funded drawdown to trail end of day rather than in real time
 Can I hold both?
 Yes. Both count toward the 5 funded accounts you can hold in total across all plans.
-Updated 7 December 2026
+Updated 21 December 2026
 Can I upgrade or switch from one plan to another?
 Plans cannot be converted or upgraded after purchase. Each account type is a separate product with its own rules and drawdown mechanics. If you'd like to try a different plan, you would need to purchase a new account.
-The same goes for the daily loss limit option on Flex. You choose it at checkout, and it can't be added or removed afterwards.
+The same goes for the options you choose at checkout, such as the consistency rule and the daily loss limit on Flex. They can't be changed afterwards.
 This includes moving between Flex and GOAT Daily. You can hold both at the same time, within the 5 funded accounts you can hold in total across all plans. If you are weighing the two up, see GOAT Daily or Flex Challenge: which should I choose?
 What are the specifications of each Type and Account Size?
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
@@ -208,7 +209,7 @@ Challenge Type: One Evaluation Phase
 Profit Target: 6%
 Drawdown Type: End of Day Trailing (locks at starting balance)
 Daily Drawdown: optional and chosen at checkout. $1,000 (50K), $1,500 (100K), $2,500 (150K). Hitting it is a hard breach in both phases, see Is the daily drawdown on Flex optional?
-Consistency Rule (Challenge): 50%
+Consistency Rule (Challenge): 40% or 50%, chosen at checkout
 Consistency Rule (Funded): None
 Profit Split: 80/20 by default. The 90/10 add-on, for an additional 20% of the challenge price, is only available when the daily drawdown is on. Without a daily drawdown, the split is 80/20
 Activation Fee: None
@@ -297,7 +298,7 @@ Funded phase: restricted on all plans. 2 minute buffer before and after high imp
 Platforms
 NinjaTrader, Tradovate, TradingView (via Tradovate), TickBlaze, DeepCharts, ATAS, Quantower, TradeSea.
 TradeSea costs an extra $15 per account on every plan, because the platform costs more to run. It's added to your total at checkout when you select TradeSea.
-Updated 14 December 2026
+Updated 21 December 2026
 What are the profit targets for each plan?
 EOD Challenge
 Account Size Profit Target
@@ -333,6 +334,6 @@ Account Size Profit Target
 5K $500 (10%)
 10K $1,000 (10%)
 25K $2,500 (10%)
-There is no time limit on reaching the target. On GOAT Daily the consistency rule during the evaluation is 40% or 50%, chosen at checkout. With 40%, your profit needs to be spread across at least three trading days.
-Updated 14 December 2026
+There is no time limit on reaching the target. On GOAT Daily and Flex the consistency rule during the evaluation is 40% or 50%, chosen at checkout. With 40%, your profit needs to be spread across at least three trading days.
+Updated 21 December 2026
 Back to top

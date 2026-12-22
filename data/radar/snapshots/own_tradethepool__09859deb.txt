@@ -295,24 +295,6 @@ During extended trading (pre-/after-market), a User may open or add to a positio
 Example:
 ABC ticker has a volume of 15,000 at 08:50 ET – must not open/add
 ABC ticker has a volume of 23,000 at 08:53 ET – may open/add
-Special Case – Threshold Reached During the Entry Minute
-If an order is opened in an instrument during a minute when its daily trading volume had not yet met the required threshold but the threshold was reached during that same minute, the following calculation is applied:
-Take the total trading volume of that instrument in the one-minute candle.
-Divide the total candle volume by 60 seconds (per-second average).
-Multiply the per-second average by the number of seconds elapsed in the candle at the time of entry.
-Add this to the instrument’s daily volume at the start of the candle.
-If the calculated daily volume for that instrument at the entry time meets or exceeds the required minimum (400k in regular trading hours, 40k in extended hours), the trade is valid. Otherwise, it is invalid.
-Example:
-Valid trade:
-Daily volume before candle = 398,000.
-Entry at 20 seconds into the candle.
-Candle adds 12,000 shares → 200 shares/second.
-200 × 20 = 4,000 → 398,000 + 4,000 = 402,000.
-Trade valid (threshold met).
-Invalid Trade:
-Same candle, entry at 10 seconds.
-200 × 10 = 2,000 → 398,000 + 2,000 = 400,000 (still below threshold).
-Trade invalid.
 Swing Trading Accounts
 In swing trading accounts, in order to open a position to hold overnight, there must be an average of at least 500,000 shares/day traded over previous 14 calendar days.
 Accumulated Buying Power

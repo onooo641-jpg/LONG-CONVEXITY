@@ -117,7 +117,7 @@ Pro
 موثوقة وفعّالة لمتداولينا.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,643,926.92'
+$refs.odometer.textContent = '24,653,377.95'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24643926.92)
+odometer.update(24653377.95)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,50 @@ $
 إجمالي السحوبات
 يتم تحديثه يوميًا
 موثق من قبل
+$1,027.73
+Andrew G.
+🇬🇧
+25k Instant Funding
+$1,052.46
+Irfan K.
+🇮🇳
+100k Instant Funding
+$1,319.24
+Khwairakpam Manitomba S.
+🇮🇳
+50k Instant Funding
+$2,003.08
+Raul P.
+🇲🇽
+100k Instant Funding
+$1,776.49
+Mohamed Z.
+🇲🇷
+50k Instant Funding
+$2,204.20
+MEHMET K.
+🇹🇷
+100k Instant Funding
+$1,462.43
+Wonderful A.
+🇹🇬
+25k Instant Funding
+$1,039.31
+Ajay k.
+🇮🇳
+50k Instant Funding
+$1,006.40
+Majed M.
+🇩🇪
+100k Instant Funding
+$2,729.39
+AHMAD R.
+🇰🇼
+100k Finotive Pro
+$3,027.47
+Zakaria C.
+🇮🇹
+100k Instant Funding
 $2,359.96
 Aldair A.
 🇪🇨
@@ -208,50 +252,6 @@ Sohail A.
 $2,507.41
 Terae E.
 🇬🇧
-100k Instant Funding
-$1,274.44
-Stefan H.
-🇦🇹
-50k Instant Funding
-$1,364.35
-BOUGUEROUMA A.
-🇩🇿
-50k Instant Funding
-$1,965.20
-Rochelle B.
-🇬🇧
-100k Instant Funding
-$1,591.32
-Efren Jr A.
-🇵🇭
-100k Instant Funding
-$1,957.79
-JAY S.
-🇮🇳
-50k Instant Funding
-$2,634.17
-MOHAMMED SALEH ABDULLAH A.
-🇸🇦
-100k Instant Funding
-$2,587.42
-MOHAMMED SALEH ABDULLAH A.
-🇸🇦
-100k Instant Funding
-$2,683.91
-Hussein D.
-🇱🇧
-50k Challenge
-$2,584.00
-Anwar n.
-🇺🇸
-100k Instant Funding
-$1,033.72
-Dharmik G.
-🇦🇪
-100k Challenge
-$1,146.30
-JALAL KHALFAN NASSER A.
-🇴🇲
 100k Instant Funding
 انمُ معنا
 عملية السحب

@@ -7,7 +7,7 @@ Live accounts
 Live accounts: loss floor, cushion and reserve
 Live accounts: loss floor, cushion and reserve
 How a live account protects capital and pays you.
-Updated this week
+Updated over a week ago
 Table of contents
 These rules apply to Real Live accounts on Plus500 (with GFF Brokers). Every trader moved to Live goes straight to Express Live and moves to Plus500 after at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days. See “ Moving to Live: Express Live, then Real Live on Plus500 ”.
 Loss floor

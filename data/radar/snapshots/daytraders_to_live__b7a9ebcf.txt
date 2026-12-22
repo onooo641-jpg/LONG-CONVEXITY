@@ -37,4 +37,4 @@ EOD Daily Loss Limit
 S2F Daily Loss Limit
 S2L Daily Loss Limit
 Live Accounts
-Pro Account and S2F Rules (Simulated Funded)
+Evaluation Rules for All Accounts

@@ -163,11 +163,11 @@ Related articles
 Trail Pro Account · Static Pro Account · EOD Pro Account · S2F Account · Moving from Pro or S2F to Live · Contract Limits
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Pro Account
-Static Pro Account
 EOD Pro Account
+S2F Account
 Plan Comparison Overview
 Payout Rules for All Accounts
+Evaluation Rules for All Accounts
 On this page
 Rules at a glance
 Drawdown levels by size

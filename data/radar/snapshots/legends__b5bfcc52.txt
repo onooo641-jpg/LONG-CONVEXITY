@@ -1,12 +1,15 @@
-Legend Capital FAQ: Funded Accounts, Payouts, Referral Code | LegendsTrading
-Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded
-Funded accounts How to start Review Referral code FAQ FAQ
-Questions about Legend funded accounts
+Legend Capital FAQ: Payouts, Fees, Rules, US Access
+Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded Funded accounts How to start Review Referral code FAQ
+FAQ
+Legend Capital FAQ
 The things worth knowing before you pay for a Legend Capital account.
 Is the $10 account real money? + No. All Legend Capital accounts trade simulated balances. You pay a one-time fee for access, and when you make eligible profit Legend pays you a reward in USDC to your Legend wallet. You can't withdraw the starting balance itself.
 What's the catch with the $500 Instant account? + The loss allowance is small. On the $500 account it equals the $10 fee, so the account fails if your equity drops more than $10 below where it started. That keeps your worst case at $10, but it means you need tight risk control from the first trade.
 What do I get by using referral code WZEE9PTM? + 5% off your first Legend Capital account when you buy it with your Legend wallet on the web, plus 10% cashback on Legend's platform fee for trades that close at a loss. The discount doesn't stack with other coupons; Legend applies whichever is better. Legend sets referrals through the link, so open our link before you create your account. If you're already signed in to Legend, the link can't set the referral.
-Can I use Legend from the United States or the UK? + No. Legend's Terms of Service bar people in the United States and its territories, and in sanctioned countries, from trading. We also don't send UK visitors to Legend, because UK rules restrict crypto derivatives for retail customers. Please don't use a VPN to get around this: it breaks Legend's terms and can get your account closed and payouts withheld.
+Can I use Legend from the United States? + Yes. Legend has told us that US traders can join, including for Legend Capital accounts. Its published Terms of Service, dated November 28, 2026, still list the United States as restricted, so read the terms you're shown at sign-up before you pay. Fees aren't refundable.
+How hard is it to pass an evaluation? + Hard. Legend's own figures show 12% of completed evaluations passed (December 21, 2026). On Classic you need a 10% gain without losing 6% overall or 3% in a day. Your fee isn't refunded if you fail.
+Is Legend Capital legit? + It's a real program run by Many Labs Inc., which has raised more than $5 million, and it publishes its payouts and the wallet it pays from. It's also new: it had paid out $16,744 in total by December 21, 2026. Our "Is Legend Capital legit?" guide shows how to check it yourself.
+Which countries can't use Legend? + Legend's Terms of Service bar people in sanctioned countries from trading. We also don't send UK visitors to Legend, because UK rules restrict crypto derivatives for retail customers. Please don't use a VPN to get around this: it breaks Legend's terms and can get your account closed and payouts withheld.
 Do I need a crypto wallet to sign up? + No. You can sign up to Legend with Google, X, Telegram, email or a passkey, and Legend creates a wallet for you automatically. You can also connect a wallet you already have.
 How do I pay for a Capital account? + Capital fees are one-time payments in USDC. Tap Deposit in Legend to add funds; its funding flow shows the payment options available where you live. Legend's mobile apps also sell accounts through the app store at fixed prices, but the 5% referral discount only applies when you buy on the web with your Legend wallet.
 How do payouts work? + Close your positions, then request a payout from your Capital dashboard. Approved payouts are paid in USDC. Across all your accounts you can take out up to $5,000 of gross profit in any rolling 24 hours. Instant has no profitable-day minimum; Flex needs five profitable days per payout; Classic pays any profit above the starting balance.
@@ -26,7 +29,9 @@ FAQ
 About this site
 Guides
 Legend Capital review
+Is Legend Capital legit?
 Legend Capital rules explained
+Hyperliquid prop firms compared
 Hyperliquid funded accounts
 Crypto prop firm with no evaluation
 Legal
@@ -35,5 +40,5 @@ Risk disclosure
 Privacy
 Terms
 Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
-Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Nothing here is financial, investment, legal or tax advice. Legend is not available in the United States, the United Kingdom or sanctioned countries. 18+ only.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 21, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
 © legendstrading.com

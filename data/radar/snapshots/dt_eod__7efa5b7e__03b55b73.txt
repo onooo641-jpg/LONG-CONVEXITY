@@ -18,7 +18,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Evaluation Accounts Evaluation Rules for All Accounts Evaluation Rules for All Accounts
 Compare Trail, Static, EOD and S2L evaluations: profit targets, drawdown, daily loss limit, QDays and consistency.
-Updated over 2 weeks ago
+Updated today
 Copy for LLM
 Evaluations are simulated accounts. Reach the profit target while following the rules to unlock a Pro Account (Trail, Static, EOD) or a live account (S2L). This article compares all evaluation types.
 Rules at a glance
@@ -177,7 +177,7 @@ Keep your best day within the consistency limit (50%, or 25% for S2L).
 Never touch the drawdown level or exceed the Daily Loss Limit where one applies.
 Drawdown in the evaluation
 Trail and S2L: intraday trailing. Follows your highest balance in real time, including open profit, and stops trailing once it reaches your profit-target balance.
-EOD: moves only after each trading day closes, based on your closing balance, and stops at your starting balance.
+EOD: moves only after each trading day closes, based on your closing balance. In the evaluation it keeps trailing your best end-of-day balance and does not stop at your starting balance. It stops at your starting balance only in the EOD Pro Account.
 Static: fixed; never moves.
 Touching the drawdown fails the account. Hitting the Daily Loss Limit only pauses it until the next trading day (6:00 PM ET).
 After you pass

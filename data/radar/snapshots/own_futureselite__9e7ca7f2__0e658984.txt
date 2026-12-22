@@ -7,7 +7,7 @@ Live accounts
 Live account rules and costs
 Live account rules and costs
 What you agree to when trading live.
-Updated this week
+Updated over a week ago
 Table of contents
 Every trader moved to Live goes straight to Express Live (see “ Moving to Live: Express Live, then Real Live on Plus500 ”). The rules below apply to Real Live accounts on Plus500 (with GFF Brokers), which you move to after at least 4 consecutive payouts on the same Express Live account and at least 15 profitable trading days.
 Attach a stop order to every open position, without exception.

@@ -110,7 +110,7 @@ EOD Challenge 50% or none (your checkout choice) 30%
 1-Day-Pass (archived) No consistency rule 35%
 Instant Not applicable 15% or 20%, chosen at checkout and fixed on every reward
 Instant Classic (bought before 18 November 2026) Not applicable 20%
-Flex Challenge 50% No consistency percentage
+Flex Challenge 40% or 50%, chosen at checkout No consistency percentage
 GOAT Daily 40% No consistency rule
 Static No consistency rule No consistency rule
 Can I trade the EOD evaluation without a consistency rule?
@@ -130,7 +130,7 @@ Does Flex have a funded consistency rule?
 Flex funded accounts do not have a numerical consistency percentage. However, all trading must still comply with GFF trading rules and must reflect genuine trading activity. Having no funded consistency percentage does not override prohibited-strategy or anti-gaming rules.
 Does GOAT Daily have a funded consistency rule?
 No. GOAT Daily has no consistency rule on the funded account, so it places no limit on your payouts. The 40% consistency rule applies during the evaluation only, and in practice it means spreading your profit across at least three trading days.
-Updated 14 December 2026
+Updated 21 December 2026
 What is the daily progression rule on GOAT Daily?
 On GOAT Daily, at least 50% of every payout request must be profit generated since your last approved payout.
 Turn that around and it is easier to use: you can request up to twice the profit you have made since your last payout. The minimum of $500 and the maximum for your account size still apply on top.

@@ -97,7 +97,7 @@ Trail Evaluation
 Static Pro Account
 EOD Pro Account
 S2F Account
-Live Accounts
+Pro Account and S2F Rules (Simulated Funded)
 On this page
 At a glance
 How to activate

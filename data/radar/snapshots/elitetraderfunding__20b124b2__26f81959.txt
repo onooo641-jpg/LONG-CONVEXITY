@@ -32,8 +32,8 @@ The free automatic reset at subscription renewal applies to evaluations only. Re
 Prerequisites
 You must have an Elite Sim-Funded account that is eligible for reset (not archived or permanently closed).
 Eligibility is dependent on your subscription end date. If you have any questions, please open a support ticket via the Boomeo AI chat.
-You have not exceeded the maximum of ten resets per account.
-Direct to Funded accounts can be reset up to ten times .
+There is no limit on the number of resets per account.
+Direct to Funded accounts can also be reset as many times as you need .
 Elite Reset Cost
 Account Type
 Size
@@ -98,7 +98,7 @@ Limit Per Account: Eligible Elite Sim-Funded accounts can take advantage of deep
 Fast Track accounts with End of Day and Static drawdowns are excluded and cannot benefit from discounted pricing.
 FAQ
 How many times can I reset my Elite account?
-Each Elite Sim-Funded and Direct to Funded (DTF) account can be reset up to 10 times.
+Each Elite Sim-Funded and Direct to Funded (DTF) account can be reset as many times as you need, for a fee each time.
 Do I need to pass the evaluation again after a reset?
 No, resetting an Elite account skips the evaluation process. You resume trading towards reward with your Elite Sim-Funded account.
 Share Article

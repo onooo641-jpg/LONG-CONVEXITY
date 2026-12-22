@@ -25,7 +25,7 @@ Topstep FAQs
 Am I Eligible to Trade with Topstep?
 Am I Eligible to Trade with Topstep?
 We fund Traders worldwide. Where you're from — and where you live — both matter.
-Updated this week
+Updated today
 Table of contents
 Overview
 Eligibility is based on both citizenship and permanent residency . OFAC sanctions and partner restrictions apply. Some countries can access Express Funded Accounts® (XFA) but not Live Funded Accounts® (LFA). New Traders in some countries are limited to Challenges only.
@@ -144,7 +144,7 @@ Malaysia
 Saint Vincent and the Grenadines
 Bahrain
 Colombia
-Nepal*
+Nepal
 Taiwan
 Bangladesh
 Gabon
@@ -154,20 +154,19 @@ Benin
 Georgia
 Northern Mariana Islands
 Trinidad and Tobago*
-Bolivia*
-Hong Kong*
+Bolivia
+Hong Kong
 Palestinian Territories
 Uruguay
 Bonaire, Sint Eustatius and Saba
 Indonesia
 Paraguay
-Vietnam*
+Vietnam
 Brazil
 Peru
-British Virgin Islands*
+British Virgin Islands
 Philippines
 Brunei
-*If you signed up before December 15, 2026, you're still eligible to purchase Trading Combines and activate Express Funded Accounts. However, if you joined Topstep after December 15, 2026, you will be limited to purchasing Challenges only, following the Elevated Business Risk Regions guidelines outlined above.
 ⚠️ This list can change at any time based on updates from brokerages and other circumstances.
 Eligibility FAQs
 I'm Canadian — can I earn a Funded Account?
@@ -209,8 +208,8 @@ It keeps trading until it expires under its usual terms or the cutoff, whichever
 What about Level 2 Data?
 Level 2 Data will also be canceled on December 31st. You will have access through the end of the subscription period.
 Related Articles
-Topstep® Refund Policies
-New to Topstep? Start here.
+Trading Combine® Parameters
+Professional Behavior at Topstep
 Topstep Pricing and Payment Questions
 Topstep Labs
 Topstep Challenges

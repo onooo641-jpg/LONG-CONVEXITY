@@ -187,9 +187,9 @@ Min Trade Days to Pass Eval
 5
 None
 5
-10
 5
 5
+3
 Min ATDs to 1st Reward
 8
 As Low as 5
@@ -217,21 +217,17 @@ Up to $5,000
 Up to $2,000
 Up to $2,500
 Up to $3,000
-Up to $1,500
+Up to $1,250
 Activation Fee
-As Low As $47 Paid Once,
-$87 Monthly
+$87 monthly, or first month $47 with 3D
 None
-As Low As $47 Paid Once,
-$87 Monthly
-As Low As $47 Paid Once,
-$87 Monthly
-As Low As $47 Paid Once,
-$87 Monthly
+$87 monthly, or first month $47 with 3D
+$87 monthly, or first month $47 with 3D
+$87 monthly, or first month $47 with 3D
 Free for 1st Month,
 Then $87 Monthly
 One-Time Activation Fee
-As Low as $157
+As Low as $177
 None
 $177
 $307
@@ -245,12 +241,12 @@ $47
 $47
 Ineligible
 Funded Reset
-Unlimited resets (limited time)
-Unlimited resets (limited time)
-Unlimited resets (limited time)
-Unlimited resets (limited time)
-Unlimited resets (limited time)
-Unlimited resets (limited time)
+Unlimited resets
+Unlimited resets
+Unlimited resets
+Unlimited resets
+Unlimited resets
+Unlimited resets
 Trader Level
 Expert
 Master
@@ -286,33 +282,18 @@ Potential for over-cautious trading
 Choose this plan : End of Day
 Insights Latest Blog Posts
 View All
+Market Analysis December 21, 2026
+Quad Witching Week: December Green, March Red | ELITE Tape
+In quad witching week, ELITE trades in expiring December index futures finished green. The loss came in March contracts. December 14 to 18, 2026.
 Market Analysis December 15, 2026
 Fed Rate Hike: Losses Came Before the Decision | ELITE Tape
 In the day and a half before the Fed rate hike, ELITE accounts took about 70% of the week's loss. FOMC week, hour by hour, December 7 to 11, 2026.
 Market Analysis December 13, 2026
 Risk Reward Ratio: November's Trades Cost More | ELITE Tape
 ELITE trades lost about 40% more each in November than in October. The win rate barely moved; the risk reward ratio is where the month slipped.
-Platform Updates December 8, 2026
-Prop Trading Challenge: Most Traders Beat the JINGLE Beast
-86.6% of graded JINGLE accounts that traded hit $1,000 in our one-day prop trading challenge, and the median winner got there 5.3 minutes after its first fill.
 Sign In Sign Up
 Sign Up
 Real Feedback Trusted by Our Traders
-Quick Payout. Nice that there's still firms out there that honor their commitment Steve
-They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
-Solid Firm. Drake Langum
-Good Companyi Olumide Kumapayi
-The promos and all the practice I put in to get here. Tranika Randolph
-Amazing customer service. No delays to give you a personalized answer to your questions!!! Rudyard Gonzalez
-Great prop firm Shane Bennett
-Outstanding Customer Service and Support!
-Throughout my trading journey with Elite Trader Funding, I have made several mistakes that required assistance from their support team. Each time, they have been understanding, accommodating, and willing to help resolve the situation.
-Having worked with several other proprietary trading firms, I can say from personal experience that not all companies provide this level of customer service or flexibility.
-Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with their traders rather than simply dismiss their concerns speaks volumes about the company.
-I genuinely appreciate their professionalism, understanding, and commitment to customer satisfaction. I would highly recommend Elite Trader Funding to anyone looking for a prop firm that truly supports its traders. wesley burnett
-The kind of firm that let's you get in cheap. Gregory Connell
-Easy to use and pay outs are smooth. Omar Mayen
-Quick Payout. Nice that there's still firms out there that honor their commitment Steve
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi
@@ -327,9 +308,23 @@ I genuinely appreciate their professionalism, understanding, and commitment to c
 The kind of firm that let's you get in cheap. Gregory Connell
 Easy to use and pay outs are smooth. Omar Mayen
 Always quick with responses to queries Van Gend Botha
-I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊
-NAEEM
-Great communication and support MontyZ
+They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
+Solid Firm. Drake Langum
+Good Companyi Olumide Kumapayi
+The promos and all the practice I put in to get here. Tranika Randolph
+Amazing customer service. No delays to give you a personalized answer to your questions!!! Rudyard Gonzalez
+Great prop firm Shane Bennett
+Outstanding Customer Service and Support!
+Throughout my trading journey with Elite Trader Funding, I have made several mistakes that required assistance from their support team. Each time, they have been understanding, accommodating, and willing to help resolve the situation.
+Having worked with several other proprietary trading firms, I can say from personal experience that not all companies provide this level of customer service or flexibility.
+Elite Trader Funding has consistently accommodated my requests, even when the mistakes were entirely my own. Their willingness to work with their traders rather than simply dismiss their concerns speaks volumes about the company.
+I genuinely appreciate their professionalism, understanding, and commitment to customer satisfaction. I would highly recommend Elite Trader Funding to anyone looking for a prop firm that truly supports its traders. wesley burnett
+The kind of firm that let's you get in cheap. Gregory Connell
+Easy to use and pay outs are smooth. Omar Mayen
+Always quick with responses to queries Van Gend Botha
+I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
+Great communication and support
+MontyZ
 Price if evaluation Anita Hampton
 Top Funding. Jan E
 Elite Trader Funding has serious top-5 prop firm potential. The customer bot solves problems fast, and email support is incredibly quick and on point.
@@ -341,7 +336,7 @@ Payment
 Response time
 Customer service Mohamed Benchaaira
 Good company, clear rules and fast execution! Leonardo Baptista
-Always quick with responses to queries Van Gend Botha
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE
 I been with elite for over 3 years but never got a payout, I been close so many times but just couldn't cross over to 8th day,once when I did get to 8th day and waited after market closed to finally see a payout button but i found out that my account was liquidated ,reason I left a trade open ,anyway I have good experience with elite n I will continue to try and get a payout, 👊 NAEEM
 Great communication and support MontyZ
 Price if evaluation Anita Hampton
@@ -355,3 +350,4 @@ Payment
 Response time
 Customer service Mohamed Benchaaira
 Good company, clear rules and fast execution! Leonardo Baptista
+Easy to use and nice dashboard and straight forward clear rules BILLINCI CODE

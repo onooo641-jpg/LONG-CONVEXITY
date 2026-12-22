@@ -24,17 +24,17 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account EOD Drawdown EOD Drawdown
 How the EOD trailing drawdown works and where it stops, by size.
-October 22, 2026
+Updated today
 Copy for LLM
 EOD accounts use an end-of-day trailing drawdown : the level only moves after each trading day closes, based on your closing balance. Your balance must stay above it at all times, including intraday.
 How it works
 It starts at your starting balance minus the max drawdown.
 After a day closes at a new high, it moves up to that balance minus the max drawdown. It never moves down.
-It stops at your starting balance, in the evaluation and in the Pro Account.
+In the evaluation, it keeps trailing your best end-of-day balance and does not stop. In the Pro Account, it stops at your starting balance.
 Size
 Max drawdown
 Starts at
-Stops at
+Stops at (Pro Account)
 25K
 $1,000
 $24,000

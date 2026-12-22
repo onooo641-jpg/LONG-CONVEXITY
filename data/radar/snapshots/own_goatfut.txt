@@ -155,7 +155,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$121
+$122
 View Funded Rules
 Choose Plan
 60% OFF
@@ -311,7 +311,7 @@ Consistency
 Activation Fee
 None
 Reset Fee
-$121
+$122
 View Funded Rules
 Choose Plan
 60% OFF
@@ -442,7 +442,7 @@ Activation fee after passing $0 on all plans
 Whether you pay again to activate a funded account
 Instant funding Instant plan, with no evaluation
 Whether a no-evaluation route exists, and what it costs
-Drawdown End-of-day trailing on most plans; intraday trailing on GOAT Daily funded accounts
+Drawdown End-of-day trailing drawdown
 Whether the drawdown trails intraday or at the close
 Profit split 80/20 by default on all plans, GOAT Daily included, with a 90/10 paid add-on. A 3% processing fee is deducted from every reward.
 When the split applies, whether it changes over time, and which fees are deducted
