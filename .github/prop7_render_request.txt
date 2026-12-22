@@ -1,1 +1,1 @@
-firm:cfd88fp firm:cfd88wsf firm:cfd88hola wait:dom pause:6 cap:25
+firm:cfd89dir wait:dom pause:4 cap:30

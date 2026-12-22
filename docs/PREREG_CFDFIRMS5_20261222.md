@@ -1,0 +1,36 @@
+# PREREG CFDFIRMS5 (2026-12-22): CFD firm search, round 3
+
+**Why (Jx, 2026-12-22):** "Find more cfd firms like you said you would."
+
+**Lesson from CFDAUDIT4 (same day):** two outside audits found firm rules the CFD model had missed (FunderPro commission,
+Finotive profitable days/strikes, WSFunded payout timing). So in this round **no firm gets a figure on the dashboard
+until its entry in `backtest/rules_register.py` shows 0 unknown in `uv run python -m scripts.rule_gate`.**
+
+## Discovery (Stage 0a)
+Directory pages not used in rounds 1-2, rendered by `scripts/prop7_render.py` key `cfd89dir` (GitHub Actions):
+track360.io directory (63 firms), thetrustedprop EA list, propfirmsdata EA list, brokeranalysis EA list, h2tfunding EA
+list, fundedtrading EA lists, PFM UK/US EA lists (to catch firms PFM lists outside its Malaysia filter), propfirmmap
+weekly reports 2026 weeks 44-51, PFM "new" tab. Every firm name not already in `docs/PREREG_CFD*.md`,
+`docs/jx_runs/cfddeep_stage0_group*.md` or `docs/jx_runs/cfdfirms2_stage0_20261217.md` goes to Stage 0b.
+
+## Stage 0b desk screen (official pages only, render keys `cfd90*`)
+In order: MT5 offered; own EA allowed on funded accounts without approval; Malaysia not restricted; US100/NAS100 CFD
+offered; rules and 100K (or largest) price shown. Any fail = out, with the reason and page in an addendum.
+
+## Stage 0c rules gate
+Each survivor gets a full 22-category `REGISTER` entry from its own pages before pricing. "unknown" = out (no support
+emails rule). "risk" items are listed with the result.
+
+## Pricing (Stage 1 and B): identical to CFDFIRMS4
+`scripts/cfdfirms4_20261221.py` with a new `BATCH`: 650-setting grid, choice by best mean of the 3 worst calendar years
+2016-23, 2024-26 read once after the choice; costs, 10:00 news rule, decision times and gates C1-C4 / SIMILAR as
+CFDFIRMS4. Stage B for SIMILAR "rules read" programs on the current engine (US100 trades as the bot takes them,
+`CFDUS100=1`, official rules), reported next to the four current CFD accounts. Joining the book is Jx's choice (money).
+
+## AIFO 2-Step (from round 2)
+Its three open points (2-Step funded leverage; "unique strategy per account"; account cycling) are read again from
+its own pages in the same render and it goes through Stage 0c like any new firm; then Stage B on the current engine.
+
+## Re-run
+PASS programs re-run from the saved choice (`VMODE=rerun`) and must match; fails are not re-run (Jx 2026-12-15).
+Outputs: `docs/jx_runs/cfdfirms5_*.txt`; ledger, CANDIDATES, NOTES_JX, dashboard, `3_ALL_FIRMS_ONE_ACCOUNT.md`.
