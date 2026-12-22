@@ -1,0 +1,12 @@
+=== r5pdf
+Resolved 1 package in 75ms
+Prepared 1 package in 29ms
+Installed 1 package in 0.73ms
+ + pypdf==7.4.2
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python: No module named pip
+r5pdf eightcap_rules: FAILED <HTTPError 403: 'Forbidden'>
+r5pdf eightcap_terms: FAILED <HTTPError 403: 'Forbidden'>
+r5pdf eightcap_instruments: FAILED <HTTPError 403: 'Forbidden'>
+r5pdf tentrade_funded_terms: 41 pages
+r5pdf tentrade_funded_trader: 19 pages
+=== r5pdf done in 2s  ok 0 fail 0
