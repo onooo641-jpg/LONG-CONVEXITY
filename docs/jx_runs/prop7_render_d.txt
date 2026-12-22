@@ -1,7 +1,10 @@
-cfd99hypw https://www.thehyperfunding.com/: 402, text 77
-cfd99hypw https://www.thehyperfunding.com/faq: 402, text 77
-cfd99hypw https://www.thehyperfunding.com/rules: 402, text 77
-cfd99hypw https://www.thehyperfunding.com/challenges: 402, text 77
-cfd99hypw https://www.thehyperfunding.com/terms: 402, text 77
-cfd99hypw https://www.thehyperfunding.com/trading-rules: 402, text 77
-wrote prop7_render_cfd99hypw.json.gz: 6 pages
+cfdr4pfm https://propfirmmap.com/firms/alphadogfunding: 200, text 9952
+cfdr4pfm https://propfirmmap.com/firms/atscapitalpartners: 200, text 11698
+cfdr4pfm https://propfirmmap.com/firms/fill88: 200, text 23467
+cfdr4pfm https://propfirmmap.com/firms/gemscend: 200, text 10694
+cfdr4pfm https://propfirmmap.com/firms/goldforexfunds: 200, text 16154
+cfdr4pfm https://propfirmmap.com/firms/hyperpnl: 200, text 9873
+cfdr4pfm https://propfirmmap.com/firms/propify: 200, text 11638
+cfdr4pfm https://propfirmmap.com/firms/takecap: 200, text 14443
+cfdr4pfm https://propfirmmap.com/firms/wefundyoutrade: 200, text 11441
+wrote prop7_render_cfdr4pfm.json.gz: 9 pages
