@@ -156,3 +156,9 @@ any purchase. Same grid, choice and gates.
 (`docs/jx_runs/cfdfirms4_b8_20261222.txt`, `_b9_`). Cause: indices leverage 1:10 caps the position at a fraction of the
 size the strategy needs, and the floor moving to the start at the first payout. No cTrader port is worth building for
 them. Failed ideas: no repeat run.
+
+## Correction (22 Dec): "Platform 5" firms
+Four sites name their platform "Platform 5" (MT5 under another name, to avoid the MetaTrader trademark); they had been
+filed as "no MT5". Re-read on the same pages: Bloom Funded (personal EAs allowed, but synthetic indices only, no US100,
+regular accounts "coming soon 2027"), Funded Forex (EAs strictly prohibited), ProPips (35% funded consistency, 3
+profitable days), FundedCove (35% funded consistency; EA clauses contradict) all stay out. No result changes.

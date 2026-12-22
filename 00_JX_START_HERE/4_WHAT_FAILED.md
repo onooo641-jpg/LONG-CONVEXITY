@@ -66,3 +66,12 @@ More detail on the non-prop ideas:
 | Second daily trade on DAX / FTSE / Nikkei opens (CFD) | 22 Dec 2026 | Same opening-drive rule at each index's own open, 2016-23 (97-100% data coverage): every index loses (−0.26 / −0.36 / −0.33 R a trade at double cost, most years negative). The edge is specific to the US open. |
 | Round 3 CFD firms (70 of 71) | 22 Dec 2026 | Read all 71 new firms: no MT5 or site blocked (~45), bots banned or limited (Falcon, Fondeo, Funded Cobra, OneTraders, Legion, FundedTick, ForexFundsFlow), trust (Funded Traders Pro looks fake, Zeno rated F), no US100 (NEOM), too small (iFunds), EverFunded priced and failed (35% best-day payout rule). Only Venus Funded passed. |
 | Non-MT5 CFD firms + blocked-site retry | 22 Dec 2026 | Funded Right and Wilson Blanc (cTrader) priced: lose ~$900/yr (indices only 1:10 leverage, floor jumps to start at first payout). Kudo, Volt (best-day rules), Pivex, Core (Match-Trader), Nova, Flagship, Vanquish, Stealth out on rules. 13 sites still blocked/empty. Propanium not yet priced (prices hidden in a configurator). |
+
+## CFD firms we could not read (their sites block automated readers or show nothing)
+Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of these can be priced the same day.
+- Round 1: Texaris, Moneta, Equity Edge.
+- Round 2: Top Trader Prime, OspreyFX, Pip Traders, Prop Number One, Trio, RZR, Plutus.
+- Round 3 (tried twice): Living Off 4x, Traderscale, WeFund Traders, Hyper Funding, Minta Capital, Prestige Funded,
+  TrueFund, Funded Guru, Rhodium FX, The Funded Pro, Warbux, Primetime Funding, OnePass Trader, Funding Rock (2nd try).
+- Partly read: Hola Prime (own pages return "too many requests"; priced from the outside audit's rules, ~$4K/yr),
+  Propanium (100K price and limits only inside its configurator).
