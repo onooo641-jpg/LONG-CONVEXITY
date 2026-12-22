@@ -29,3 +29,26 @@ Network, FX2 Funding, Get Funded Pro, Investiqa, Jasper, Master Funders, Paid To
 Program). Stage 0b on official pages (EAs/bots allowed on that platform with an API or EA host, Malaysia, US100,
 rules readable). Survivors priced with the same chain, flagged "needs port". A port is built only for a pass.
 - Audacity Ability One's index leverage is unread: priced at sizing 8 (as batch 20) and sizing 4; verdict = lower-of.
+
+## Part A result (guard, batch 27)
+Ticks 2024-26 at the chosen risks (`docs/jx_runs/cfdrescue3_b27_ticks_20261222.txt`):
+- **Audacity Ability One 100K + guard: FAIL by lower-of, conditional.** $13,618/yr (cash $3,294) at sizing 8 (1:20
+  leverage); **$9,295 (cash $2,196) at sizing 4 (1:10)**, just under $10K. Without the guard it was $3.4K. Passes only if
+  Audacity's index leverage is 1:20 or more (unread; already on Jx's question list).
+- Foxx, NextGen, Propify, XPIPS, The Prop Trade (both TPT models): still FAIL with the guard at every risk in the grid
+  (best: Prop Trade TPT30 $1.6K on bars; Foxx, XPIPS and NextGen lose money).
+Failed ideas: no repeat run.
+
+## Part B Stage 0b (render r3port, official pages)
+- Out: The Funded Room (bans trading the same instrument at other prop firms, "considered arbitrage"; EAs only for trade
+  and risk management), AI Prop (Trustpilot profile restricted; same red flag as Alpha Forex), FundedFX and MasterFunders
+  (Match-Trader, no API), Blink and Jasper (sites empty), TakeCap (only the CEO's robots named as allowed; best-day rule),
+  FX2 Funding and FundedHive (EA answers not readable on the page: treated as unclear, not priced), Trader Funding Program
+  (no site).
+- To pricing: **Propanium Boost** (cTrader, pay after pass; EAs allowed; Malaysia allowed; no consistency; 5% target, 3%
+  daily equity EOD, 10% max, 3% buffer, 4% funded daily profit cap, 90%, payouts on demand, lifetime payouts capped at
+  50% of size, Smart Exit at 1.5% floating), **Paid To Trade** (Platform 5 = MT5, no port; no consistency; Malaysian
+  traders on its public payout ledger; automated trading needs written permission: priced as if allowed, "risk"),
+  **Prop Account white-label family** (Funded Trader Network, Gemscend, Axiqon, ATS, Investiqa, TradeForFund, Get Funded
+  Pro: DXtrade/cTrader, EAs allowed except copy-trading EAs, all countries except OFAC, indices 1:10, no consistency).
+  Prices from render r3price.
