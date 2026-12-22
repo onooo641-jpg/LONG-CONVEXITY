@@ -388,6 +388,15 @@ BATCH["27"] = {k + " guard": (_guard(v[0]), v[1], v[2], v[3] + "; consistency gu
 _a1 = BATCH["27"]["Audacity Ability One 100K official guard"]
 BATCH["27"]["Audacity Ability One 100K official lev4 guard"] = (_a1[0], 4, _a1[2], _a1[3] + "; sizing 4 (leverage unread, lower-of)")
 
+BATCH["29"] = {
+    # CFDRESCUE3 Addendum L (Jx, 22 Dec: Audacity Knowledge Center lists indices 1:100 on Ability One and Ability Challenge,
+    # challenge and funded): sizing 0.4 x 100 = 40 (T&C bans lot-size abuse).
+    "Audacity Ability One 100K official lev40 guard": (BATCH["27"]["Audacity Ability One 100K official guard"][0], 40, .01,
+        "Ability One + consistency guard; indices 1:100 (Jx, Knowledge Center)"),
+    "Audacity Ability Challenge 2-Step 100K official lev40": (BATCH["21"]["Audacity Ability Challenge 2-Step 100K official"][0], 40, .01,
+        "Ability Challenge 2-Step; indices 1:100 (Jx, Knowledge Center)"),
+}
+
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")

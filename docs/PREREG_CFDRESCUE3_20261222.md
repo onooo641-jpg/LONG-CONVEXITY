@@ -70,3 +70,10 @@ Cause: 1:10 index leverage and 8%-or-less loss limits keep the position small; 2
 **No new buyable pass.** One conditional: Audacity Ability One 100K with the consistency guard makes $13.6K/yr on ticks
 ($3.3K cash) if Audacity's index leverage is 1:20+, $9.3K at 1:10 (just under the bar). The leverage question is
 already on Jx's list. No cTrader/DXtrade port is worth building on these results.
+
+## Addendum L (before running batch 29): Audacity leverage answered
+Jx read Audacity's Knowledge Center ("What is the available leverage?"): indices 1:100 on Ability One and Ability
+Challenge, challenge and funded stages. Sizing = 0.4 × 100 = 40 (Audacity's T&C bans lot-size abuse, so the 0.4 factor).
+Batch 29 re-prices Ability One + consistency guard and the Ability Challenge 2-Step at sizing 40 with the same chain
+(Stage A, risk grid, ticks 2024-26; C4 on ticks). Sizing 4/8 results stay as recorded. Verification of the page (render
+`r3auda`), Malaysia and the EA clauses go into the rules gate before any pass is reported as buyable; a pass is re-run once.

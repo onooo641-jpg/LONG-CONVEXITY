@@ -1,1 +1,1 @@
-firm:r3price pause:3 cap:25 wait:dom
+firm:r3auda pause:3 cap:60 wait:dom
