@@ -1,1 +1,1 @@
-firm:c95livingoff4 firm:c95rindertrad firm:c95traderscal firm:c95wefundtrad firm:c95hyperfundi firm:c95kudofunded firm:c95mintacapit firm:c95prestigefu firm:c95truefund firm:c95fundedguru firm:c95primetimef firm:c95rhodiumfx firm:c95thefundedp firm:c95warbux pause:3 cap:14
+firm:c4cyber firm:c4foxx firm:c4fxc pause:3 cap:25

@@ -270,3 +270,16 @@ $2,793, flip median $12,542, real at 97th pct). Stage B ticks, context (`docs/jx
 www.thehyperfunding.com re-rendered from US servers: all six pages still **HTTP 402 "deployment paused"**. The outside
 review's "website loads" may come from a cached copy; unverified. Status unchanged: on paper only, on hold until Jx sees
 the live site and its EA rule and indices leverage pass the rules gate.
+
+## Round 4 (22 Dec, Jx: "Find more cfd firms"): Stage 0 search
+Sources: propfirmmap firm-page links and its MT5 / Match-Trader / cTrader platform lists (renders cfdr4pfm, cfdr4dir,
+cfdr4a, cfdr4b), the Prop Firm Match llms file, and web search. Strict name diff against every doc, run log and script in
+the repo: 33 firms never mentioned. Out at Stage 0 (propfirmmap summary): futures (Alpha Dog), crypto (HyperPNL),
+fixed payout cap (Gold Forex Funds), own platform (We Fund You Trade), brokers not fee-funded prop firms (AvaTrade, Axi
+Select, Darwinex Zero, FP Markets, Plus500, Purple Trading, FN Markets), Bullwaves Prime (already screened: pre-approved
+EAs only). Non-MT5 (bot rewrite; parked unless an MT5 list runs dry): ATS Capital Partners, Gemscend, TakeCap,
+AI Prop, Axiqon, Blink, FNC, FundedBull, FundedFX, Funded Trader Network, FX2, Get Funded Pro, Investiqa, Jasper,
+Master Funders, Paid To Trade, TradeForFund, Trader Funding Program. **MT5, official pages queued** (renders c4*):
+Cyber Funded, Foxx Funded, FXC Funded, The Proven Trader, XPIPS, Propify, Fill88, Alpha Forex Capital, NextGen Funding;
+plus Velaris Markets, Lark Beta and FXIFY Pass Now Pay Later (render cfdr4new). Same Stage 0 filter (bots allowed,
+Malaysia, indices ≥1:10, no best-day rule ≤40% on funded payouts), then the CFDFIRMS4 pipeline unchanged.

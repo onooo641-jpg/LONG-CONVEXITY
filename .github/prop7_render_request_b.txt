@@ -1,1 +1,1 @@
-firm:cfdr4b pause:3 cap:20
+firm:c4ptrd firm:c4xpips firm:c4prpfy pause:3 cap:25
