@@ -1,0 +1,13 @@
+NOTE: TenTrade TenEdge Instant 100K lev4: Stage A choice ORB585 f0.15 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge Instant 100K lev12: Stage A choice OD590 f0.1 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge Instant 50K lev4: Stage A choice ORB585 f0.15 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge Instant 50K lev12: Stage A choice OD590 f0.1 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  TenTrade TenEdge Instant 100K lev4                         0.50%/0.50%    13,211    19,930    10,570      7,770
+  TenTrade TenEdge Instant 100K lev12                        0.50%/0.50%    14,779    20,449    11,959      7,746
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  TenTrade TenEdge Instant 100K lev4                            15    75   3,200   1,980     0%
+  TenTrade TenEdge Instant 100K lev12                           15    75   3,200   2,115     0%

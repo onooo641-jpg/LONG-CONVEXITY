@@ -3102,6 +3102,9 @@ def job_r5pdf():
         "eightcap_instruments": "https://challenges.eightcap.com/wp-content/uploads/2026/08/Eightcap-Challenges-Trading-Instrument-List.pdf",
         "tentrade_funded_terms": "https://tentrade.com/wp-content/uploads/2026/04/Funded-Terms-2026.pdf",
         "tentrade_funded_trader": "https://tentrade.com/wp-content/uploads/2026/06/funded-trader-2026.pdf",
+        "tentrade_banned": "https://tentrade.com/wp-content/uploads/2026/11/Banned-Jurisdictions-2026-4.pdf",
+        "tentrade_terms_nov": "https://tentrade.com/wp-content/uploads/2026/11/Terms-and-Conditions-Nov-2026-1.pdf",
+        "tentrade_payout": "https://tentrade.com/wp-content/uploads/2026/04/Withdrawal-and-Payout-Policy-1.pdf",
     }
     try:
         import pypdf  # noqa: F401

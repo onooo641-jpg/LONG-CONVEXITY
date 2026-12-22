@@ -1,0 +1,20 @@
+CFDFIRMS3: 4 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: TenTrade TenEdge Instant 100K lev4 (lev 4, risk 1.00%); TenTrade TenEdge Instant 100K lev12 (lev 12, risk 1.00%); TenTrade TenEdge Instant 50K lev4 (lev 4, risk 1.00%); TenTrade TenEdge Instant 50K lev12 (lev 12, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+TenTrade TenEdge Instant 100K lev4                          ORB585 f0.15  k8  |   14,068   26,030   11,478  13,968    0.8      -51    5,819 | FAIL C2,C4 (rules read)
+TenTrade TenEdge Instant 100K lev12                          OD590 f0.1   k8  |   18,050   19,776   19,292  18,600    1.0   -1,837   13,697 | FAIL C2,C4 (rules read)
+TenTrade TenEdge Instant 50K lev4                           ORB585 f0.15  k8  |    6,148   13,354    3,647   9,084    0.4   -1,227    1,132 | FAIL C2,C4 (rules read)
+TenTrade TenEdge Instant 50K lev12                           OD590 f0.1   k8  |    6,071    7,434    6,404  11,888    0.5   -3,615    3,397 | FAIL C2,C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (4): TenTrade TenEdge Instant 100K lev12 C2,C4; TenTrade TenEdge Instant 100K lev4 C2,C4; TenTrade TenEdge Instant 50K lev12 C2,C4; TenTrade TenEdge Instant 50K lev4 C2,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 4 of 4

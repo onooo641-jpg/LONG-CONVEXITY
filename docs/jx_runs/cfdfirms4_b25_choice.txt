@@ -1,0 +1,4 @@
+TenTrade TenEdge Instant 100K lev4|ORB|585|0.15|8
+TenTrade TenEdge Instant 100K lev12|OD|590|0.1|8
+TenTrade TenEdge Instant 50K lev4|ORB|585|0.15|8
+TenTrade TenEdge Instant 50K lev12|OD|590|0.1|8
