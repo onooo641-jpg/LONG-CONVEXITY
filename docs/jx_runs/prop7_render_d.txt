@@ -1,31 +1,61 @@
-rsc3 https://fxify.com/faqs/all-faqs/how-do-withdrawals-affect-drawdown-on-1-2-phase-standard-and-pass-now-pay-later-plans/: 200, text 6086
-rsc3 https://fxify.com/faqs/all-faqs/how-do-you-calculate-the-max-trailing-drawdown-1-2-standard-phase-and-pass-now-pay-later/: 200, text 5161
-rsc3 https://fxify.com/faqs/all-faqs/how-do-withdrawals-affect-drawdown-on-1-and-2-phase-accounts/: 200, text 6086
-rsc3 https://fxify.com/faqs/payouts/: 200, text 3995
-rsc3 https://fxify.com/pass-now-pay-later/: 200, text 6498
-rsc3 https://fxify.com/faqs/?s=pass+now+pay+later: 404, text 564
-rsc3 https://fxify.com/faqs/?s=leverage: 404, text 564
-rsc3 https://fxify.com/faqs/?s=index+leverage: 404, text 564
-rsc3 https://audacity.capital/faq/: 404, text 4410
-rsc3 https://audacity.capital/faqs/: 404, text 4410
-rsc3 https://audacity.capital/trading-rules/: 404, text 4410
-rsc3 https://fxify.com/faqs: 200, text 3447
-rsc3 https://fxify.com/faqs/: 200, text 3447
-rsc3 https://fxify.com/faqs/all-faqs: 200, text 4140
-rsc3 https://fxify.com/faqs/all-faqs/: 200, text 4140
-rsc3 https://fxify.com/faqs/crypto-accounts/: 200, text 3959
-rsc3 https://fxify.com/faqs/dxtrade/: 200, text 3909
-rsc3 https://fxify.com/faqs/educational-course/: 200, text 4038
-rsc3 https://fxify.com/faqs/general/: 200, text 4065
-rsc3 https://fxify.com/faqs/getting-started/: 200, text 4023
-rsc3 https://fxify.com/faqs/instant-funded-faq/: 200, text 4053
-rsc3 https://fxify.com/faqs/instant-funding-lite-faq/: 200, text 3928
-rsc3 https://fxify.com/faqs/lightning-plan/: 200, text 4002
-rsc3 https://fxify.com/faqs/orders-billing/: 200, text 3836
-rsc3 https://fxify.com/faqs/platforms/: 200, text 3972
-rsc3 https://fxify.com/faqs/rules/: 200, text 4044
-rsc3 https://fxify.com/faqs/trading-view/: 200, text 3976
-rsc3 https://fxify.com/faqs/trading/: 200, text 4058
-rsc3 https://fxify.com/faqs/two-phase-pro/: 200, text 3966
-rsc3 https://fxify.com/fast-payouts: 200, text 7284
-wrote prop7_render_rsc3.json.gz: 30 pages
+rsc4 https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-what-are-the-rules/: 200, text 5518
+rsc4 https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-when-can-i-withdraw/: 200, text 3845
+rsc4 https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-what-is-the-max-allocation/: 200, text 3412
+rsc4 https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-how-does-this-plan-work/: 200, text 3984
+rsc4 https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-can-i-hold-trades-over-the-weekend/: 200, text 3910
+rsc4 https://fxify.com/faqs/rules/: 200, text 4044
+rsc4 https://fxify.com/faqs/rules/page/2/: 200, text 3951
+rsc4 https://fxify.com/faqs/rules/page/3/: 200, text 3795
+rsc4 https://fxify.com/faqs/rules/page/4/: 404, text 564
+rsc4 https://fxify.com/faqs/trading/: 200, text 4058
+rsc4 https://fxify.com/faqs/trading/page/2/: 200, text 3989
+rsc4 https://fxify.com/faqs/general/: 200, text 4065
+rsc4 https://audacity.capital/knowledge-center/: 200, text 5300
+rsc4 https://audacity.capital/knowledge-center/trading-guidelines/: 200, text 5703
+rsc4 https://blueberryfunded.com/challenges: 404, text 2534
+rsc4 https://fxify.com/faqs: 200, text 3447
+rsc4 https://fxify.com/faqs/: 200, text 3447
+rsc4 https://fxify.com/faqs/all-faqs: 200, text 4140
+rsc4 https://fxify.com/faqs/all-faqs/: 200, text 4140
+rsc4 https://fxify.com/faqs/crypto-accounts/: 200, text 3959
+rsc4 https://fxify.com/faqs/dxtrade/: 200, text 3909
+rsc4 https://fxify.com/faqs/educational-course/: 200, text 4038
+rsc4 https://fxify.com/faqs/getting-started/: 200, text 4023
+rsc4 https://fxify.com/faqs/instant-funded-faq/: 200, text 4053
+rsc4 https://fxify.com/faqs/instant-funding-lite-faq/: 200, text 3928
+rsc4 https://fxify.com/faqs/lightning-plan/: 200, text 4002
+rsc4 https://fxify.com/faqs/orders-billing/: 200, text 3836
+rsc4 https://fxify.com/faqs/payouts/: 200, text 3995
+rsc4 https://fxify.com/faqs/platforms/: 200, text 3972
+rsc4 https://fxify.com/faqs/trading-view/: 200, text 3976
+rsc4 https://fxify.com/faqs/two-phase-pro/: 200, text 3966
+rsc4 https://fxify.com/fast-payouts: 200, text 7284
+rsc4 https://fxify.com/fast-payouts/: 200, text 7284
+rsc4 https://fxify.com/newsroom: 200, text 4412
+rsc4 https://fxify.com/programs/three-phase-challenge/: 200, text 7294
+rsc4 https://fxify.com/support: 200, text 4257
+rsc4 https://fxify.com/support/: 200, text 4257
+rsc4 https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-CANADA-FXIFY.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-CANADA-FXIFY.pdf", waiting until "domcontentloaded"
+, text 0
+rsc4 https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-EU-FXIFY.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-EU-FXIFY.pdf", waiting until "domcontentloaded"
+, text 0
+rsc4 https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-UK-FXIFY.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-UK-FXIFY.pdf", waiting until "domcontentloaded"
+, text 0
+rsc4 https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-US-FXIFY.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://fxify.com/wp-content/uploads/2024/12/PRIVACY-POLICY-US-FXIFY.pdf", waiting until "domcontentloaded"
+, text 0
+rsc4 https://fxify.com/wp-content/uploads/2025/11/Privacy-Policy_AU.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://fxify.com/wp-content/uploads/2025/11/Privacy-Policy_AU.pdf", waiting until "domcontentloaded"
+, text 0
+rsc4 https://trader.fxify.com/purchasechallenge: 200, text 9095
+rsc4 https://trader.fxify.com/purchasechallenge/: 200, text 9095
+rsc4 https://fxify.com/faqs/all-faqs/can-i-register-multiple-profiles-with-fxify/: 200, text 3757
+wrote prop7_render_rsc4.json.gz: 45 pages
