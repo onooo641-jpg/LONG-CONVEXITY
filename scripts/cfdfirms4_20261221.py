@@ -94,6 +94,19 @@ BATCH = {
                                                    funded=fu(.04, .08, ("ondemand", 3, .005, .01), split=.8 * .97, cons=.4)),
                                               20, .01, "official; funded best day assumed"),
     },
+    "5": {
+        # Addendum H. atlasfunded.com Forex Instant (render data/public/prop7_render_cfd87atl_cfd87hyd.json.gz and
+        # cfd85alp_n14): no evaluation; 50K card 3% daily ($1,500), 5% max trailing (EOD; read: locks at the start
+        # balance); 5 trading days per payout, every 14 days, 90%; EAs allowed on funded; $100K list $635 ($349 with
+        # the 45% code). The card's consistency is 20% on Instant Standard and none on Instant Zero; which of the two
+        # the $635 card is was not readable, so both are priced. Index leverage not read (20 assumed). Countries not read.
+        "Atlas Instant Zero 100K": (dict(size=K, fee=635.0, evals=[],
+                                         funded=fu(.03, .05, ("every", 14), split=.9, trail=True, basis="balance",
+                                                   min_days=5)), 20, .01, "flagged"),
+        "Atlas Instant Standard 100K": (dict(size=K, fee=635.0, evals=[],
+                                             funded=fu(.03, .05, ("every", 14), split=.9, trail=True, basis="balance",
+                                                       min_days=5, cons=.2)), 20, .01, "flagged"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 

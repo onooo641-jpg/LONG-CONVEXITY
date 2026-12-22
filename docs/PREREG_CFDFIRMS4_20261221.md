@@ -176,3 +176,11 @@ engine's evaluation phases already accept `cons` (best day <= share of profit at
 (the page does not state a funded best-day rule; conservative context). Same grid, choice, gates and costs; the batch-3
 number without the rule is superseded. Stage B (with first-payout timing) follows only if the challenge-only version is
 SIMILAR.
+
+## Addendum H (2026-12-22, before pricing): batch 5 (Atlas Funded, Hydra)
+Render `data/public/prop7_render_cfd87atl_cfd87hyd.json.gz`. The 1-Step / 2-Step / Access cards did not render (clicks
+failed), so only Atlas Forex Instant is priced: `BATCH["5"]`, Instant Zero (no consistency) and Instant Standard (20%)
+at the $635 list price for 100K, both flagged (which model the card shows, index leverage and the country list were
+not readable). **Hydra out:** prices not shown on any rendered page; withdrawals once every 30 days after the first;
+75% split; 4% trailing on equity; its own country table shows payouts in 34 countries since 2022, $282K in its top
+country. Same grid, choice, gates and costs.
