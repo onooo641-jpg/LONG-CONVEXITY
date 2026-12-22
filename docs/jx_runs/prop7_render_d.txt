@@ -1,11 +1,32 @@
-cfdr4new https://velarismarkets.com/: 200, text 7386
-cfdr4new https://www.velarismarkets.com/: 200, text 7386
-cfdr4new https://velarismarkets.com/faq: 200, text 7377
-cfdr4new https://velarismarkets.com/prop-trading: 200, text 7386
-cfdr4new https://larkfunding.com/beta: 200, text 7884
-cfdr4new https://larkfunding.com/: 200, text 10375
-cfdr4new https://larkfunding.com/faq: 200, text 1078
-cfdr4new https://fxify.com/pass-now-pay-later: 200, text 6651
-cfdr4new https://fxify.com/: error: TypeError: cannot use 'dict' as a set element (unhashable type: 'dict'), text 0
-cfdr4new https://fxify.com/faq: 404, text 564
-wrote prop7_render_cfdr4new.json.gz: 10 pages
+c4ngen https://thenextgenfunding.com/: 200, text 5775
+c4ngen https://thenextgenfunding.com/faq: 200, text 16993
+c4ngen https://thenextgenfunding.com/rules: 404, text 1510
+c4ngen https://thenextgenfunding.com/trading-rules: 404, text 1510
+c4ngen https://thenextgenfunding.com/terms: 200, text 39426
+c4ngen https://thenextgenfunding.com/pricing: 404, text 1510
+c4ngen https://nextgenfunding.com/: error: Error: Page.goto: net::ERR_CONNECTION_RESET at https://nextgenfunding.com/
+Call log:
+  - navigating to "https://nextgenfunding.com/", waiting until "networkidle"
+, text 0
+c4ngen https://nextgenfunding.com/faq: error: Error: Page.goto: net::ERR_CONNECTION_RESET at https://nextgenfunding.com/faq
+Call log:
+  - navigating to "https://nextgenfunding.com/faq", waiting until "networkidle"
+, text 0
+c4ngen https://thenextgenfunding.com/challenges/: 200, text 6431
+c4ngen https://thenextgenfunding.com/cookie-policy/: 200, text 10350
+c4ngen https://thenextgenfunding.com/help-center/: 200, text 16993
+c4ngen https://thenextgenfunding.com/privacy-policy/: 200, text 16795
+c4ngen https://thenextgenfunding.com/refund-cancellation-policy/: 200, text 2504
+c4ngen https://thenextgenfunding.com/terms-conditions/: 200, text 39426
+c4ngen https://thenextgenfunding.com/trading/platforms/: 200, text 2655
+c4ngen https://thenextgenfunding.com/trading/scaling-plan/: 200, text 3968
+c4ngen https://thenextgenfunding.com/fa/help-center/: 200, text 11782
+c4ngen https://thenextgenfunding.com/th/help-center/: 200, text 12696
+c4ngen https://thenextgenfunding.com/fa/terms-conditions/: 200, text 33272
+c4ngen https://thenextgenfunding.com/th/terms-conditions/: 200, text 33277
+c4ngen https://thenextgenfunding.com/fa/challenges/: 200, text 6360
+c4ngen https://thenextgenfunding.com/th/challenges/: 200, text 5783
+c4ngen https://thenextgenfunding.com/fa/cookie-policy/: 200, text 8526
+c4ngen https://thenextgenfunding.com/th/cookie-policy/: 200, text 8576
+c4ngen https://thenextgenfunding.com/fa/privacy-policy/: 200, text 14389
+wrote prop7_render_c4ngen.json.gz: 25 pages
