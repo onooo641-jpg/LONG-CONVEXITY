@@ -34,3 +34,10 @@ its own pages in the same render and it goes through Stage 0c like any new firm;
 ## Re-run
 PASS programs re-run from the saved choice (`VMODE=rerun`) and must match; fails are not re-run (Jx 2026-12-15).
 Outputs: `docs/jx_runs/cfdfirms5_*.txt`; ledger, CANDIDATES, NOTES_JX, dashboard, `3_ALL_FIRMS_ONE_ACCOUNT.md`.
+
+## Addendum A (2026-12-22, before any screening verdict): discovery result
+Render `data/public/prop7_render_cfd89dir.json.gz` (24 pages; quantvps blocked). 94 names not found in any earlier CFD
+doc; 23 dropped as non-firms (comparison/aggregator sites) or crypto/futures-only (coinprop, cointracts, cryptostreet,
+fundedbit, primeperps, tradeify crypto, wencrypto, hashhedge, lumen futures, fx2futures, fundingpredicts). EverFunded is
+kept. The remaining 71 get a fast third-party screen from their propfirmmap.com profiles (render `cfd90pfm`, with the
+AIFO pages still unread: VPN/VPS, violation policy, platform/commission); survivors' official sites are read next.

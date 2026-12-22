@@ -1,1 +1,1 @@
-firm:cfd89dir wait:dom pause:4 cap:30
+firm:cfd90pfm wait:dom pause:3 cap:40
