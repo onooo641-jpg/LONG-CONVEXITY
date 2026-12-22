@@ -29,3 +29,12 @@ cause. `max` is context. Re-run once; must be identical.
 **Wording (adopted now, no test needed):** "real fills" on the dashboard means: tick-replayed fills (each trade replayed
 on Dukascopy US100 ticks with the bot's quote rule), not broker statements. Broker behaviour is checked only by a live
 MT5 demo.
+
+## Result (2026-12-22, run 50957837227; book runs after this file was pushed)
+Tick table check: 2,190 trades, every `pts_` and `kind_` column equal to the quote table; tick MAE coverage 100%;
+worst open loss median 1.05 S (spread at entry included). Book (`docs/jx_runs/cfdtickpath_book_replace_20261222.txt`,
+re-run identical; `max` identical to `replace`): only FunderPro changes, 2024-26 $29,828 -> $30,148, cash alone 6,468 ->
+5,550; every other account unchanged; six accounts 2024-26 $192,525 -> $192,845; cash together 37,294 -> 37,833.
+**Decision (as pre-registered):** dashboard keeps the lower $/yr (current figures) and the higher cash (37,833, shown as
+~$38K, unchanged). No account moves more than 10%: the bar-based MAE/MFE was not a material error. The audit's point is
+closed for profit and survival; broker fills remain for the live demo.

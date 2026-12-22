@@ -2684,3 +2684,11 @@ Protector" loss limit and a floating-loss cap whose values are not public, and t
 whole Protector limit, three or more times in a payout cycle" gambling-style. The cheapest way to read those values is
 the agreement of the smallest Instant account ($5K, $34 with the current code, $61 list): Jx's call (money).
 Round 2 is complete: ~110 firms screened, 38 official sites, 13 programs priced; no new "rules read" pass.
+
+## 2026-12-22 CFDTICKPATH: audit point on bar-based floating loss closed
+Outside audit (pasted by Jx) said worst floating loss came from NQ bars, not the CFD tick path. Re-ran the tick replay
+recording each trade's worst/best open P&L and fed it to the book: only FunderPro changes (+$320/yr), book total
+$192.5K -> $192.8K, cash together $37.3K -> $37.8K. Dashboard figures kept. Other audit points: contract size does not
+change risk (the EA sizes from the broker's tick value; only per-lot commissions depend on it, Hola flagged already);
+entry timing fixed 21 Dec (bot quote rule); data reuse on 2024-26 is a real limit, partly covered by the 2016-20 and NQ
+2013-15 gates; live demo remains the only broker check.

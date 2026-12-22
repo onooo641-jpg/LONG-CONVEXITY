@@ -15,8 +15,8 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 **All CFD figures are on tick-replayed fills** ("real fills" below means this): every trade is replayed on real
 Dukascopy US100 tick prices with the bot's own quote rule. They are not broker statements; only a live MT5 demo shows
-the broker's own fills. ⏳ 22 Dec: a check is running that also takes each trade's worst/best floating P&L from the
-ticks (today it comes from NQ 1-minute bars); figures here are replaced if they come out lower. Updated 21 Dec:
+the broker's own fills. 22 Dec check: taking each trade's worst/best floating P&L from the ticks too changes the
+book by +0.2%, so the figures stand. Updated 21 Dec:
 - real US100 tick prices, spread and stop slippage;
 - the model's cost on top;
 - Hola's $8/lot commission;
@@ -65,8 +65,8 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
   gambling. This bot's fixed 1% stop could trigger that. The only way to read them: buy its smallest instant account
   ($34 with today's code) and read the contract (your call). The other 10 priced fail (under $5K/yr, or lose on
   older data). Hydra: no prices shown.
-- ⏳ Checking the "worst floating loss" of every trade on real ticks (outside audit, 22 Dec): figures above are
-  replaced if they come out lower.
+- ✅ Outside audit (22 Dec): each trade's worst floating loss re-measured on real ticks instead of 1-minute futures
+  bars. Book total $192.5K → $192.8K (only FunderPro moved, +$320). Figures kept; that audit point is closed.
 
 **What changed late on 21 Dec**
 - **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back
