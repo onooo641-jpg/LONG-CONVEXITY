@@ -1,13 +1,12 @@
-cfdr4dir https://propfirmmap.com/firms-by-platform/mt5: 200, text 17933
-cfdr4dir https://propfirmmap.com/firms-by-platform/metatrader-5: 404, text 1870
-cfdr4dir https://propfirmmap.com/firms-by-platform/match-trader: 200, text 16172
-cfdr4dir https://propfirmmap.com/firms-by-platform/ctrader: 200, text 15328
-cfdr4dir https://propfirmmap.com/new-prop-firms: 404, text 1870
-cfdr4dir https://propfirmmap.com/prop-firms: 404, text 1870
-cfdr4dir https://propfirmmatch.com/: 200, text 18707
-cfdr4dir https://propfirmmatch.com/prop-firms: 200, text 18707
-cfdr4dir https://propfirmmatch.com/forex: 200, text 18725
-cfdr4dir https://thetrustedprop.com/prop-firms: 200, text 4746
-cfdr4dir https://www.forexpropreviews.com/prop-firms/: 200, text 8756
-cfdr4dir https://propfirmsdata.pages.dev/: 200, text 3654
-wrote prop7_render_cfdr4dir.json.gz: 12 pages
+cfdr4a https://propfirmmap.com/firms/alphaforexcapital: 200, text 13341
+cfdr4a https://propfirmmap.com/firms/cyberfunded: 200, text 13519
+cfdr4a https://propfirmmap.com/firms/foxxfunded: 200, text 14697
+cfdr4a https://propfirmmap.com/firms/fundedfxc: 200, text 12409
+cfdr4a https://propfirmmap.com/firms/thenextgenfunding: 200, text 15073
+cfdr4a https://propfirmmap.com/firms/theproventrader: 200, text 13558
+cfdr4a https://propfirmmap.com/firms/xpips: 200, text 16048
+cfdr4a https://propfirmmap.com/firms/bullwavesprime: 200, text 12504
+cfdr4a https://propfirmmap.com/firms/aiprop: 200, text 12533
+cfdr4a https://propfirmmap.com/firms/axiqon: 200, text 14308
+cfdr4a https://propfirmmap.com/firms/blinkfunding: 200, text 13690
+wrote prop7_render_cfdr4a.json.gz: 11 pages
