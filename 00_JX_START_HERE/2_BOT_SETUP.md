@@ -21,7 +21,7 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
 | Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 0 | 39,563 (22 Dec audit: US100 trades, 3 profitable days, 2% strike) | 10,054 |
-| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 60 | 39,409 (22 Dec audit; 24,509 if a review site's payout rules are right) | 7,935 |
+| WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 60 | 24,509 (22 Dec: official Ultra rules, 4 days per phase, payouts 15 then every 10 days) | 7,935 |
 | Finotive 1-Phase (`InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 23,599 (22 Dec audit) | 5,850 |
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | **OUT 22 Dec**: $7/lot index commission (official) -> 2,616 | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | ~~30,762~~ don't buy: rules unreadable (22 Dec audit: ~4K/yr if 1:10 funded + 50% best day) | 12,427 |

@@ -1045,3 +1045,141 @@ REGISTER["Rev One Flex 50K (Z)"] = {
     "stacking_gambling_rolling": ("risk", REV1 + "legal/terms 15.x", "'gaming ... not a viable trading strategy' at the "
                                   "firm's sole discretion; firm is young (~$12K paid in total by Nov 2026, third-party)."),
 }
+
+
+# ---------------------------------------------------------------- CFD side (OD575 bot, `mt5/OpeningDriveScaled.mq5`)
+# Added 2026-12-22 after two outside audits found rules the CFD model had missed: the CFD firms had never been put
+# through this gate. Sources: renders under data/public/prop7_render_*.json.gz (Finotive terms: cfd54; FundingPips help
+# centre API: cfd62/cfd63/cfd65; WSFunded: cfd56/cfd69/cfd80/cfd88; FunderPro: cfd71/cfd72/cfd88).
+FT = "finotivefunding.com/terms-and-conditions"
+FPH = "help.fundingpips.com/hc/en-us/articles/"
+WSF = "wsfunded.com/en/faq"
+_FIN_COMMON = {
+    "malaysia_access": ("ok", FT + " s3.3", "Restricted list: Iran, occupied Ukraine regions, Abkhazia, S. Ossetia, N. Cyprus, "
+                        "Somaliland, Transnistria, Nagorno-Karabakh, N. Korea, Palestinian Territories. Malaysia not listed."),
+    "bots_own_strategy": ("risk", FT + " s7.10", "Own EA allowed; must be 'genuinely developed, owned and controlled by the "
+                          "Trader'; may demand a live demonstration. The OD575 EA was written for Jx in this repo: keep source "
+                          "+ git history as proof."),
+    "coordination_other_people": ("ok", FT + " s7.10/7.18", "Only Jx trades; no signal service or other person."),
+    "hedging_cross_account_firm_user": ("ok", FT + " s7.18", "Banned: >80% of positions hedged between accounts or copied "
+        "between users. Same EA, same direction on Jx's own accounts (Pro + 1-Phase) is not hedging; s7.10 allows copying "
+        "own trades between own accounts incl. other firms."),
+    "account_caps": ("ok", FT + " s3.4/s11", "One profile; allocation limits in s11 (not reached by 2 x 100K)."),
+    "purchase_limits_availability": ("risk", "finotivefunding.com", "Fees modelled at HOLIDAY65 promo (ends 23 Dec); list "
+                                     "price is ~2.9x. Model's 'cash' figures assume the promo."),
+    "commission": ("ok", "propfirmmatch.com/prop-firms/finotive-funding", "Indices $0 (third-party; s6.4 says commissions "
+                   "can change; terms give no index figure). Modelled: model cost only."),
+    "daily_loss_limit": ("modelled", FT + " s7.4", "1-Step 4.0% / 1-Step Pro 4.0% of previous day's closing balance, "
+                         "floating included, hard breach."),
+    "funded_drawdown_lock": ("modelled", FT + " s7.5", "Static max DD from initial balance: 1-Step 7.5%, 1-Step Pro 8.0%; "
+                             "floating included."),
+    "scaling_plan_contract_caps": ("modelled", FT + " s6.4/s7.6", "Notional Volume Limit 1,250% of 100K ($1.25M) = 12.5x; "
+        "breach = strike + reset (challenge). Model caps notional at 10x (stricter). Leverage 1:40 does not bind."),
+    "move_to_live_or_callup": ("ok", FT + " s12.6", "Finotive may require a mandatory payout of all profits; no live move."),
+    "activity_inactivity": ("ok", FT + " s7.20", "30 calendar days without a trade closes; bot trades every US day."),
+    "trading_hours_flat": ("ok", FT + " s7.7/7.17", "Weekend rule only on Instant accounts; 21:00-22:59 UTC low-liquidity "
+                           "window: bot is flat by 15:55 NY (19:55/20:55 UTC)."),
+    "news_rules": ("ok", FT + " s7.9", "Only straddling/offsetting around news banned; one directional trade allowed."),
+    "hold_time_microscalping_hft": ("ok", FT + " s7.14/7.13", "HFT: >=20% of positive profit from trades <120 s. Profit "
+        "only comes from target hits (8 x stop = 1x the 20-day median daily range) or the 15:55 close: a full day's range "
+        "in under 2 min does not happen in 2016-26. Revenge (<60 s after a loss or >=2x size): one trade a day; size after "
+        "a losing day was at most 1.25x the previous day's (2013-26, `S` column of the tick table)."),
+    "copy_trading_limits": ("ok", FT + " s7.10", "Copying own trades between own accounts allowed."),
+    "device_ip_vps": ("risk", FT + " s5.4/7.19", "VPN, proxy, remote desktop banned where they impair verification; IP/"
+                      "device monitored. Run from Jx's own PC/network; no VPS."),
+    "stacking_gambling_rolling": ("risk", FT + " s7.25/7.26", "All-or-nothing sizing and 'increasing volume after a loss' "
+        "are gambling indicators. Fixed 1-2% risk; lot size moves with volatility (1/S), up on 14.5% of post-loss days, "
+        "never >1.25x. 7.16: trades may be reset in heightened volatility if profit is concentrated in one symbol and "
+        "direction (discretionary; not modelled)."),
+}
+REGISTER["Finotive 1-Phase Pro 100K (CFD bot)"] = {**_FIN_COMMON,
+    "fees_price_reset_activation": ("modelled", "finotivefunding.com", "$914 list in model sweeps; HOLIDAY65 $319.90."),
+    "eval_target_drawdown": ("modelled", FT + " s10.2/7.5", "10% target, 8% static max DD."),
+    "eval_consistency_min_days_time_limit": ("modelled", FT + " s7.21", "3 profitable days (>=0.5% closed at 17:00 NY); "
+                                             "no time limit (CFDAUDIT4 min_pd)."),
+    "payout_rules": ("modelled", FT + " s10.3/10.4/10.6/7.8.3", "First payout on demand, then 7-day cooldown; min 1%; "
+        "2% floating loss per symbol = strike, payout cut to 10%, 5 strikes close (CFDAUDIT4). Split modelled at 80% and "
+        "salary NOT modelled: s10.6 (from day 31, weekly trade count and volume within +/-25% of the challenge and first "
+        "30 days) is broken by design because funded risk 1.25% < challenge 2.0%, so the account is downgraded and loses "
+        "100% split, salary and Pro perks. Model never counted them."),
+}
+REGISTER["Finotive 1-Phase 100K (CFD bot)"] = {**_FIN_COMMON,
+    "fees_price_reset_activation": ("modelled", "finotivefunding.com", "$650 list in sweeps; HOLIDAY65 $227.50."),
+    "eval_target_drawdown": ("modelled", FT + " s8.2/7.5", "10% target, 7.5% static max DD."),
+    "eval_consistency_min_days_time_limit": ("modelled", FT + " s7.21", "3 profitable days (>=0.5%); no time limit."),
+    "payout_rules": ("modelled", FT + " s8.3/8.4/7.8.3", "First on demand, then 7 days; min 1%; 80% split (scaling to "
+                     "95% not modelled); 2% floating strike (CFDAUDIT4)."),
+}
+REGISTER["FundingPips 1-Step Flex 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", "FundingPips dashboard", "Jx opened a FundingPips free-trial account from Malaysia (2026-12)."),
+    "bots_own_strategy": ("risk", FPH + "34505029138449", "Personal EA: full automation allowed with proof of ownership "
+        "(uncompiled .mq5, version history, dev evidence or a live call); compiled file alone is not proof. Keep source + git."),
+    "coordination_other_people": ("ok", FPH + "34505029138449", "Third-party management and inbound copying banned; only Jx."),
+    "hedging_cross_account_firm_user": ("ok", FPH + "34505029138449", "'Trading the same directional strategy across your "
+                                        "own personal accounts is not considered opposite account trading.'"),
+    "account_caps": ("ok", FPH + "34501697434385", "Book uses one Flex 100K."),
+    "purchase_limits_availability": ("ok", "fundingpips.com", "On sale."),
+    "fees_price_reset_activation": ("risk", FPH + "34501697434385", "Fee modelled $666. Daily loss is '2% or 3% based on "
+        "the configuration you purchased': the model uses 3%, so buy the 3% option; its price was not read separately."),
+    "commission": ("ok", FPH + "34501697434385", "Indices: no commission (challenge and Master)."),
+    "eval_target_drawdown": ("modelled", FPH + "34501697434385", "12% target, 12% static max loss incl. floating."),
+    "eval_consistency_min_days_time_limit": ("ok", FPH + "34501697434385", "No minimum days, no time limit."),
+    "daily_loss_limit": ("modelled", FPH + "34501697434385", "3% of the higher of opening balance/equity, floating "
+                         "included; resets 00:00 platform time."),
+    "funded_drawdown_lock": ("modelled", FPH + "34501697434385", "Same 12% static on Master."),
+    "payout_rules": ("modelled", FPH + "34501697434385", "Bi-Weekly 80%, min 1% ($1,000). On Demand 100% (35% consistency, "
+                     "7 profitable days, 1% strike) not used."),
+    "scaling_plan_contract_caps": ("modelled", "CFDFPLEV", "Leverage challenge 1:20, Master dynamic down to 1:5 (modelled 5)."),
+    "move_to_live_or_callup": ("ok", FPH + "34501697434385", "None stated for Flex."),
+    "activity_inactivity": ("ok", FPH + "34501697434385", "30 days without a closed trade breaches; bot trades daily."),
+    "trading_hours_flat": ("ok", FPH + "34501697434385", "Master auto-close 20:45-21:00 UTC (summer) / 21:45-22:00 "
+                           "(winter); bot flat 15:55 NY = 19:55/20:55 UTC."),
+    "news_rules": ("risk", FPH + "34501697434385", "Master: profit from trades opened or closed within 5 min of high-impact "
+        "USD news, or from 5 min before a high-impact speech to 5 min after it ends, may be deducted (trades opened <5 h "
+        "before). Model zeroes winning exits 09:55-10:05 every day (upper bound for 10:00 releases); FOMC 14:00 and the "
+        "14:30 press conference (8 days/yr) and Fed-chair speeches are NOT modelled. Dec 2026 calendar sample: the only "
+        "high-impact USD items in 09:35-15:55 were FOMC. 'Purposely trading during news' = closure; the bot does not."),
+    "hold_time_microscalping_hft": ("ok", FPH + "34505029138449", "HFT, tick scalping, server spamming banned; one trade "
+                                    "a day held minutes to hours."),
+    "copy_trading_limits": ("ok", FPH + "34505029138449", "Copying between own FundingPips accounts allowed; inbound copy "
+                            "banned (bot runs natively, not copied)."),
+    "device_ip_vps": ("risk", FPH + "34505029138449", "VPN and VPS banned; IP region must stay consistent. Run on Jx's PC."),
+    "stacking_gambling_rolling": ("ok", FPH + "47328410434065", "Responsible Trading Policy: discretionary review; fixed "
+                                  "1-1.5% risk, no size-up after losses."),
+}
+WU = "wsfunded.com/en/faq (Wall Street ULTRA section; render cfd56a raw, 2026-12-17)"
+REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", WSF, "Restricted: US, Singapore, Russia, UAE, FATF-listed and sanctioned. Malaysia not listed."),
+    "bots_own_strategy": ("ok", "faq.wsfunded.com/en/articles/8717202", "EAs allowed if the strategy is permitted; not on "
+                          "Instant plans. Ultra spec: 'EAs Allowed'."),
+    "coordination_other_people": ("ok", "faq.wsfunded.com/en/articles/8717214", "Only Jx."),
+    "hedging_cross_account_firm_user": ("risk", "faq.wsfunded.com/en/articles/8717214", "Copy trading = systematic "
+        "similarity in instrument, direction, entry/exit and timing between accounts of the same or different traders; "
+        "never between funded accounts or to $100K accounts. Hence ONE WSF account only; the same EA at other firms is "
+        "outside WSF's accounts."),
+    "account_caps": ("modelled", "faq.wsfunded.com/en/articles/8717214", "One account."),
+    "purchase_limits_availability": ("ok", "wsfunded.com/en/", "On sale; 100K Ultra $529 list (site JS tiers)."),
+    "fees_price_reset_activation": ("modelled", "wsfunded.com/en/", "$529 list / promo codes."),
+    "commission": ("ok", "propfirmmatch.com/prop-firms/wsfunded (third-party)", "Indices no commission."),
+    "eval_target_drawdown": ("modelled", WU, "Phase 1 10%, phase 2 5%; max DD 10% static incl. floating."),
+    "eval_consistency_min_days_time_limit": ("modelled", WU, "4 minimum trading days per phase; no time limit "
+        "(CFDAUDIT4 CTX 'wsf'). The plan box on wsfunded.com says 'Minimum profitable days 4': if profitable days, "
+        "slightly worse."),
+    "daily_loss_limit": ("modelled", WU, "5% of floating equity with a trade open, else start-of-day closed balance."),
+    "funded_drawdown_lock": ("modelled", WU, "10% static."),
+    "payout_rules": ("modelled", WU, "First payout after 15 days, then every 10 days; 80%; min $100; account read-only "
+                     "until paid (close trades first). Model: first 15, every 10, 4 days per payout (CTX 'wsf')."),
+    "scaling_plan_contract_caps": ("modelled", "intercom.help/wsfunded/en/articles/8717472 + " + WU, "Ultra indices "
+        "1:20. Max risk per trading idea 50% of daily DD (2.5%): bot risk 2.0% challenge / 1.25% funded, measured on the "
+        "stop. SL required within 2 min of opening: bot places stop/target at the 60 s hold end."),
+    "move_to_live_or_callup": ("ok", WU, "None in the Ultra spec."),
+    "activity_inactivity": ("ok", WU, "Inactivity period 30 days; bot trades every US day."),
+    "trading_hours_flat": ("ok", WSF, "Bot is intraday, flat 15:55 NY."),
+    "news_rules": ("risk", WSF, "'News Trading (for funded accounts only)': answer did not load. Third-party: 4-minute "
+                   "window on funded. Not modelled beyond the 10:00 window."),
+    "hold_time_microscalping_hft": ("modelled", "faq.wsfunded.com/en/articles/8772868", "Banned: HFT, trades <60 s, grid, "
+        "arbitrage, hedge, latency, reverse, tick scalping, hyperactivity. Bot holds 60 s (InpMinHoldSec 60, v1.27 full 60 s)."),
+    "copy_trading_limits": ("modelled", "faq.wsfunded.com/en/articles/8717214", "External copiers banned; bot runs natively."),
+    "device_ip_vps": ("ok", WSF, "VPN/VPS allowed but discouraged; counts against you if harmful activity is found."),
+    "stacking_gambling_rolling": ("ok", "faq.wsfunded.com/en/articles/8772868", "Banned list read; none applies."),
+}

@@ -75,3 +75,19 @@ itself needs a multi-position broker (live demo): the harness broker holds one p
 EA v1.28 regression (tick harness run 50974633109): compiles 0 errors / 0 warnings; the comparison section of
 `docs/jx_runs/tickharness_20261219.txt` is identical to v1.27's (run 50808795510) except the run id, and the bot-quote
 comparison (`tickharness_eaquote_20261221.txt`) still reads PASS (original criteria). With no split, v1.28 trades exactly as v1.27.
+
+## Addendum (2026-12-22, after the result): rules gate for the CFD firms
+The CFD firms had never been entered in `backtest/rules_register.py` (the 22-category gate required before any prop
+test since 2026-12-02). Entered now for Finotive 1-Phase Pro, Finotive 1-Phase, FundingPips 1-Step Flex and WSFunded
+Ultra (`uv run python -m scripts.rule_gate`: 0 unknown for all four). New facts from pages already rendered:
+- **WSFunded Ultra (official, wsfunded.com/en/faq, render cfd56a raw, 17 Dec):** 4 minimum trading days, first payout
+  after 15 days then every 10, 80%, max risk per idea 50% of daily DD, SL within 2 min, inactivity 30 days. These are
+  the CTX "wsf" settings, so the official WSFunded figure is the context run: **$24,509/yr** (cash 11,109). Four-account
+  book with it: **$113,915/yr**, cash together median 15,087 / worst 22,166 (`cfdaudit4_book4_ctx_20261222.txt`,
+  re-run identical). Adopted as the headline.
+- FundingPips Master news rule: profit from trades opened/closed within 5 min of high-impact USD news, or during a
+  high-impact speech (+/-5 min), may be deducted. Model zeroes winning 09:55-10:05 exits daily; FOMC 14:00/14:30 press
+  conference (~8 days/yr) not modelled (risk, small).
+- Finotive Pro s10.6: weekly volume within +/-25% from day 31 is broken by design (funded 1.25% vs challenge 2.0%) ->
+  downgrade to standard; the model never counted the Pro perks (80% split, no salary), so no change.
+- Finotive notional limit 12.5x (model caps at 10x); HFT/revenge rules not triggered (checked).

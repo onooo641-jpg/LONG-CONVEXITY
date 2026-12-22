@@ -28,7 +28,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 
 | Firm | Type | $/yr 2024-26 (real fills) | $/yr 2016-20 | Most cash needed | $/yr ÷ cash | Days to 1st payout (typical / unlucky) | Fees paid by then | Typical 1st payout | Never paid |
 |---|---|---|---|---|---|---|---|---|---|
-| **WSFunded Ultra** (1 account max) ⚠ | CFD | **39,409** (24,509 if a review site's payout rules are right) | 24,248 | 7,406 | 5.3x | 60 / 182 | 1,587 | 2,529 | 0% |
+| **WSFunded Ultra** (1 account max) ⬇ | CFD | **24,509** (official rules) | 14,034 | 11,109 | 2.2x | 60 / 182 | 1,587 | 2,529 | 0% |
 | **Finotive 1-Phase Pro** ⬆ | CFD | **39,563** | 16,138 | 10,054 | 3.9x | 55 / 167 | 1,828 | 4,541 | 0% |
 | ~~FunderPro Classic~~ ❌ | CFD | 2,616 ($7/lot commission) | -6,034 | 12,397 | 0.2x | | | | |
 | Hola Prime 1-Step Fly ❌⚠ | CFD | 28,198 (4,117 if the audit's rules are right) | 9,047 | 12,427 | 2.3x | 36 / 125 | 2,394 | 6,611 | 0% |
@@ -46,8 +46,7 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order: Finotive Pro, FundingPips (least cash), Finotive 1-Phase, WSFunded (one account, rules partly
-unconfirmed). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's version makes it ~$4K/yr).**
+**Buy, in order: Finotive Pro, FundingPips (least cash), Finotive 1-Phase, WSFunded (one account). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's version makes it ~$4K/yr).**
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -81,19 +80,24 @@ unconfirmed). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's v
     to v1.27 when no split is needed; the split itself gets checked on the live demo.
   - **Not confirmed (pages unreadable):** Hola's own pages block us (429). The audit says Hola allows only 1:10 funded
     and a 50% best-day rule in the challenge: if true Hola makes ~$4K/yr. WSFunded's payout timing and minimum days
-    come only from a review site: if right, WSFunded is $24.5K, not $39.4K.
+    first came only from a review site; WSFunded's own FAQ confirms them (see the checklist line below).
   - **Wrong or already covered:** FundingPips rules match; Hola's commission was already in; the 28 May loss (2.9x the
     stop) was already in the figures.
-  - **Four best accounts together** (WSFunded, Finotive Pro, Finotive 1-Phase, FundingPips): **$128.8K/yr** 2024-26
-    ($113.9K if the review site is right about WSFunded), cash for all four together ~$16K typical, $23.6K worst.
-    Was $185K for six. AIFO not yet re-run this way.
+  - **Rules checklist (22 Dec, after this audit):** the CFD firms had never been put through the 22-point rules
+    checklist the futures firms go through. Done now for the four to buy. It found WSFunded's official rules on its
+    own FAQ (an older page capture we already had): 4 trading days per phase, first payout after 15 days then every
+    10. **WSFunded is $24.5K, not $39.4K.** Also read: FundingPips takes away profit from trades closed within 5 min
+    of big US news or during a Fed speech (only partly modelled: FOMC days, ~8 a year, are not); Finotive Pro's perks
+    (100% split, salary) are lost after day 30 because the bot trades smaller once funded (never counted, no change).
+  - **Four accounts together** (WSFunded, Finotive Pro, Finotive 1-Phase, FundingPips): **$113.9K/yr** 2024-26,
+    cash for all four together ~$15K typical start, $22.2K worst. Was $185K for six. AIFO not yet re-run this way.
 
 **What changed late on 21 Dec**
 - **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back
   (Finotive 1-Phase soft stop, FundingPips limit entry: both worse than market entry). The limit-order entry also lost at
   WSFunded and Finotive Pro, so both go back to **market entry** (`InpLimitSec` 0, presets regenerated):
   WSFunded 40,985 -> **38,572**, Finotive Pro 37,553 -> **32,589**. Six CFD accounts: $185K/yr (2024-26) at the time;
-  **superseded 22 Dec by the second audit (four accounts $128.8K)**. The strategy itself held on the unseen years
+  **superseded 22 Dec by the second audit (four accounts $113.9K)**. The strategy itself held on the unseen years
   (+0.14 R per trade, every year positive).
 - New firm: AIFO 2-Step (+$27.7K/yr if bought, see the table).
 
@@ -111,10 +115,10 @@ unconfirmed). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's v
     advance, so it stays off).
 - **Bot v1.27:** the harness found that the 60 s hold (WSFunded, Funded Squad) could end up to 1 s early (59.x s), which
   would count as a trade under 60 s. Fixed: it now waits a full 60 s.
-- **Total, one account at each CFD firm:** was ~$192K/yr (21 Dec). **22 Dec, after the second audit: $128.8K/yr for
-  the four that remain** (WSFunded, Finotive Pro, Finotive 1-Phase, FundingPips); FunderPro out, Hola unconfirmed.
-- **Cash if you run the four at once (22 Dec):** ~$16K typical start, $23.6K worst start 2021-2025 (the six-account
-  figure of ~$38K is replaced).
+- **Total, one account at each CFD firm:** was ~$192K/yr (21 Dec). **22 Dec, after the second audit and the rules
+  checklist: $113.9K/yr for the four that remain** (WSFunded, Finotive Pro, Finotive 1-Phase, FundingPips); FunderPro
+  out, Hola unconfirmed.
+- **Cash if you run the four at once (22 Dec):** ~$15K typical start, $22.2K worst start 2021-2025.
 - **Regime sizing tested (your research plan, step 2): not adopted.** Idea: trade 0.5x/1x/1.5x the risk depending on
   the market's state before entry (volatility, 20-day trend, strength of the 09:30-09:35 move). It passed the backtest
   and the tick replay at Finotive 1-Phase (+10%) and FunderPro (+20%), and failed at the other four firms. Then the
@@ -266,8 +270,8 @@ Earlier checks already passed:
      - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash. Finotive 1-Phase is $23.6K on $5.9K. 65% off with
        HOLIDAY65 until 23 Dec; profitable-day and strike rules now modelled.
      - **FundingPips Flex:** $26.2K on only $2.7K.
-     - **WSFunded Ultra:** $39.4K on $7.4K, one account only; drops to $24.5K if a review site's payout rules (first
-       payout after 15 days, 4 trading days per phase and per payout) are right. Its own FAQ did not load.
+     - **WSFunded Ultra:** $24.5K on $11.1K, one account only (official rules: 4 days per phase, first payout
+       after 15 days, then every 10).
      - ~~FunderPro Classic~~: out ($7/lot index commission, official).
    - Skip Funded Squad ($6.4K/yr) and Hola (own pages blocked; the audit's version of its rules gives ~$4K/yr).
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier

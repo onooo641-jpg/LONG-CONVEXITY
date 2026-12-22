@@ -2702,3 +2702,7 @@ missing (modelled; small effect); EA cut oversized orders to the per-order max s
 confirmed: Hola (pages 429; audit's 1:10 funded + 50% best day would make it ~$4K) and WSFunded payout timing
 (third-party only; $24.5K instead of $39.4K if right). Wrong/covered: FundingPips matches, Hola commission already in,
 28 May -2.9R loss already in. Book: four accounts $128.8K/yr (2024-26), cash together ~$16K (worst $23.6K).
+- Rules gate (same day): the CFD firms were never in `backtest/rules_register.py`. Entered for the four to buy. WSFunded's
+  own FAQ (render cfd56a, already in the repo since 17 Dec) gives Ultra 4 trading days per phase, first payout 15 days
+  then every 10: WSFunded $24.5K (not $39.4K); four accounts **$113.9K/yr**, cash ~$15K (worst $22.2K). FundingPips
+  news deduction (FOMC days) and Finotive Pro downgrade noted as risks, not modelled.
