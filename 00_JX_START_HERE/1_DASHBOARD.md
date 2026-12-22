@@ -59,10 +59,10 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
 - New CFD firms, round 2: ~110 firms screened. Official sites of 38 read: **26 more out** (bots banned or need
   approval: NYS, FTUK, Clickfunded, Alpine, Bullwaves, PineX; no MT5: SFX, FundYourFX, Space, Next Level, Vest, Capital
   Mint, Forexive, Firewood, Day One, Elevate, Papaya; site unreadable: Top Trader Prime, OspreyFX, Pip Traders, Prop
-  Number One, Trio; too small: Pipstone, WeMasterTrade, FunderBlu; Propvator was a review site). **12 still in play**,
+  Number One, Trio; too small: Pipstone, WeMasterTrade, FunderBlu; Propvator was a review site). **11 still in play**,
   prices or a few rules missing, being read now: Investabl, WeGetFunded, FundedVerse, Funded Trader Markets, Amadeux,
-  Eightcap, OctoFunded (⚠ bots may need its own platform), RZR, QT Funded, Plutus, Atlas Funded, Hydra. Each that passes
-  gets priced like AIFO.
+  Eightcap, RZR, QT Funded, Plutus, Atlas Funded, Hydra. Each that passes gets priced like AIFO.
+  OctoFunded priced: **fails** ($3.9K/yr, loses money at double costs).
 
 **What changed late on 21 Dec**
 - **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back

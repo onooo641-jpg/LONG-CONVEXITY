@@ -2659,3 +2659,9 @@ together, and firm/payout risk grows with size.
   vs 0.108-0.133. Finotive 1-Phase and FundingPips stay A1. Pre-registered action: WSFunded and Finotive Pro go back to
   market entry (LB60 below A1 overall and 2 of 3 years). Book 2024-26: $185.1K/yr for six (was 192.5K), ~$191.6K with
   Funded Squad. Presets regenerated (`InpLimitSec` 0 everywhere). The 2024-26 limit gains were in-sample luck.
+
+## 2026-12-22 CFDFIRMS4 round 2: official-site screen and OctoFunded
+38 official sites read (Addendum C): 26 out (bots banned or need approval, no MT5, site unreadable, too small). OctoFunded
+2-Step 100K priced as flagged (Addendum D): best setting ORB615 f0.15 k3, $3,863/yr 2024-26, cash $2,752, ratio 1.4,
+negative at double cost: **FAIL**. Still to read and price: Investabl, WeGetFunded, FundedVerse, Funded Trader Markets,
+Amadeux, Eightcap, RZR, QT Funded, Plutus (batch-4 render) and Atlas Funded, Hydra (batch-5 render).
