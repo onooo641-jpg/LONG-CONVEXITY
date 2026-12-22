@@ -77,3 +77,6 @@ Jx's check: 2-Step challenge and funded indices leverage 1:50. Context run with 
 of 20x (`CFDF5_LEV=50`), with and without $8/lot commission. Note before running: AIFO's gambling clause (>40% of margin
 in one instrument) equals a 20x notional cap at 1:50, so 50x is reported as context only; the verdict uses whichever
 cap keeps margin ≤40%.
+**Result (Addendum C):** identical at 50x: $25,941/yr (no commission), $8,432 ($8/lot); 2016-20 14,485 / −2,670; cash
+3,143 / 4,041. The notional cap never binds above 20x (risk 1% on the stop gives ~5-10x), so 1:50 vs 1:20 changes nothing.
+Outputs `docs/jx_runs/cfdfirms5_aifo_lev50_20261222.txt`, `..._lev50_comm8_...`.
