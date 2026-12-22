@@ -34,7 +34,8 @@ WINS = {"2024-26": ("2024-01-01", BK.END), "2021-23": ("2021-01-01", "2024-01-01
 def similar(b):
     fn = f"docs/jx_runs/cfdfirms4_b{b}_20261221.txt"
     txt = open(fn if os.path.exists(fn) else fn.replace("20261221", "20261222")).read()
-    return [n for n in F4.BATCH[b] if f"SIMILAR {n} " in txt and "rules read" in txt.split(f"SIMILAR {n} ")[1].split("\n")[0]]
+    ok = ("rules read", "flagged") if os.environ.get("CFDF5_ALLOW_FLAGGED") else ("rules read",)   # context only for flagged
+    return [n for n in F4.BATCH[b] if f"SIMILAR {n} " in txt and any(o in txt.split(f"SIMILAR {n} ")[1].split("\n")[0] for o in ok)]
 
 
 def one(job):

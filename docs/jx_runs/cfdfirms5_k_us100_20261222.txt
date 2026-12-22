@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/LONG-CONVEXITY/scripts/cfdfirms4b_20261221.py", line 121, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/LONG-CONVEXITY/scripts/cfdfirms4b_20261221.py", line 78, in main
+    with mp.get_context("fork").Pool(min(4, len(jobs))) as p:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/context.py", line 119, in Pool
+    return Pool(processes, initializer, initargs, maxtasksperchild,
+                context=self.get_context())
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 205, in __init__
+    raise ValueError("Number of processes must be at least 1")
+ValueError: Number of processes must be at least 1

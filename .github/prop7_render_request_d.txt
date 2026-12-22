@@ -1,1 +1,1 @@
-firm:cfd98mon firm:cfd98pan firm:cfd98trio pause:3 cap:25
+firm:cfd99hyp firm:cfd99rock pause:3 cap:30

@@ -1,0 +1,33 @@
+CFDFIRMS3: 3 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Hyper Funding Downforce Pro 2-Step 100K [3rd-party] (lev 8, risk 1.00%); FundingRock 2-Step 100K [3rd-party] (lev 20, risk 1.00%); FundingRock 2-Step 100K list price [3rd-party] (lev 20, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Hyper Funding Downforce Pro 2-Step 100K [3rd-party]          OD575 f0.125 k8  |   12,972   28,761   29,615   3,493    8.5   18,119   25,374 | SIMILAR (flagged)
+FundingRock 2-Step 100K [3rd-party]                          OD590 f0.125 k8  |   21,604   19,092   28,282   3,185    8.9    5,877   21,723 | SIMILAR (flagged)
+FundingRock 2-Step 100K list price [3rd-party]               OD590 f0.125 k8  |   20,032   17,747   26,781   4,550    5.9    4,186   20,003 | SIMILAR (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Hyper Funding Downforce Pro 2-Step 100K [3rd-party]          1.2  12.0  16.9   7.0  18.9  32.4  38.7  16.9  55.4  18.3  -4.2   losing years 1
+  FundingRock 2-Step 100K [3rd-party]                         10.7  15.5  54.5  17.6   8.7  22.3  34.8  -0.8  41.9   9.4  34.4   losing years 1
+  FundingRock 2-Step 100K list price [3rd-party]               8.6  13.8  53.0  16.3   7.2  21.1  33.4  -2.8  40.4   8.1  32.5   losing years 1
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Hyper Funding Downforce Pro 2-Step 100K [3rd-party]        f0.125 k8 6,705; f0.1 k8 2,561; f0.15 k8 -1,589; f0.125 k6 671
+  FundingRock 2-Step 100K [3rd-party]                        f0.125 k8 6,237; f0.1 k8 -1,761; f0.15 k8 494; f0.125 k6 -4,081
+  FundingRock 2-Step 100K list price [3rd-party]             f0.125 k8 4,333; f0.1 k8 -4,034; f0.15 k8 -1,073; f0.125 k6 -5,831
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Hyper Funding Downforce Pro 2-Step 100K [3rd-party]        real   29,615  flip median   12,770  real pctile 96%
+  FundingRock 2-Step 100K [3rd-party]                        real   28,282  flip median   12,615  real pctile 96%
+  FundingRock 2-Step 100K list price [3rd-party]             real   26,781  flip median   10,931  real pctile 96%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Hyper Funding Downforce Pro 2-Step 100K [3rd-party]          29,615 cash  3,493 ratio   8.5 fee   499  flagged
+  SIMILAR FundingRock 2-Step 100K [3rd-party]                          28,282 cash  3,185 ratio   8.9 fee   245  flagged
+  SIMILAR FundingRock 2-Step 100K list price [3rd-party]               26,781 cash  4,550 ratio   5.9 fee   350  flagged
+  FAIL (0): 
+
+Counts: SIMILAR 3, PASS 0, FAIL 0 of 3
