@@ -249,6 +249,12 @@ BATCH = {
                                       "official challenge: 10%, 5% daily, 10% max, EAs allowed, weekly payouts, 90%; funded rules "
                                       "('stricter risk controls') and index leverage not published (sizing 8); Malaysia not stated"),
     },
+    "18": {
+        # CFDFIRMS5 (22 Dec): CMC Funded Direct at its official 100K fee ($549, cmcmarketsfunded.com/challenges, render
+        # cfd96cmc); batch 10 assumed $599. Everything else as batch 10.
+        "CMC Funded Direct 100K $549": (dict(size=K, fee=549.0, refund_after=1, evals=[ev(.10, .04, .06, min_days=3)],
+                                        funded=fu(.04, .06, ("every", 1))), 20, .01, "official"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 

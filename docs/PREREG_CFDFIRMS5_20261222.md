@@ -309,3 +309,10 @@ fake reviews, and the newest reviews say funded payouts went unpaid for weeks to
 payout reliability F, "high risk"; its own terms say payouts are discretionary and fees non-refundable; it says
 "registered in Geneva" while Trustpilot lists the United States. Verdict: priced pass, **not recommended** (payout risk);
 listed for Jx as a your-call item only.
+
+**Batch 18 (pre-registered 22 Dec, before running): CMC Funded Direct at its official fee.** The challenges page lists
+Direct at $149/$249/$349/$549 for 10K/25K/50K/100K; batch 10 assumed $599. Same rules (10% target, 4% daily, 6% static,
+3 days, fee refunded at first reward). Stage A then Stage B ticks at $0 and $8/lot (`CFDF5_COMM_USD=8`), same pass bar.
+Also checked on official pages after Jx's fifth outside review: AIFO's EA page, homepage and rules page all say EAs are
+allowed on 1-Step and 2-Step and their funded accounts; the "automated means" clause in its T&C (8.5.6) is about scraping
+the website, not trading. No conflict. Its "no identical strategies across different accounts" line stands (one account).
