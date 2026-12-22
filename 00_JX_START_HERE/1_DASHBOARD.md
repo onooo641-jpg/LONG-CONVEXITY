@@ -92,7 +92,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
     of big US news or during a Fed speech (only partly modelled: FOMC days, ~8 a year, are not); Finotive Pro's perks
     (100% split, salary) are lost after day 30 because the bot trades smaller once funded (never counted, no change).
   - **Four accounts together** (WSFunded, Finotive Pro, Finotive 1-Phase, FundingPips): **$113.9K/yr** 2024-26,
-    cash for all four together ~$15K typical start, $22.2K worst. Was $185K for six. AIFO not yet re-run this way.
+    cash for all four together ~$15K typical start, $22.2K worst. Was $185K for six. AIFO re-run: $25.9K if no index commission (on hold).
 
 **What changed late on 21 Dec**
 - **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back
