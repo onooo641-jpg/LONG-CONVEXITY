@@ -150,3 +150,21 @@ Jx asked for faster payouts. Stage B now also prints, with `CFDF4_FIRSTPAY=1`, t
 (`scripts/cfdboost_20261218.first_pay`: starts every 2nd trading day 2024-01..2026-04; days to first payout median / 90%,
 fees paid by then, median first payout, share never paid). Context only: no gate, choice or $/yr changes. Re-run for
 batch 1 (AIFO) to fill its dashboard row.
+
+## Addendum F (2026-12-22, before pricing): batch 3 from the batch-4 render
+Render `data/public/prop7_render_cfd86ftm_cfd86amx_cfd86e8c_cfd86inv_cfd86wgf_cfd86fv_cfd86rzr_cfd86qt_cfd86plu.json.gz`.
+Nine programs in `BATCH["3"]` of `scripts/cfdfirms4_20261221.py`, each with its rules, sources and every assumption in
+the comment above it. Fees at list price (no sale codes); EUR at 1.15 USD. Rules the engine cannot model are named and
+are optimistic for the firm: challenge-phase consistency / best-day rules (FTM Nitro 50%, Investabl Pro 40%, WGF 40%,
+FundedVerse 30%) and first-payout delays longer than the cycle (Amadeux 28 d, FundedVerse 21 business days).
+Floating-loss rules at 1% of the account (FTM 2-Step Plus "Shield", QT Two) are run at risk 0.8% with a 1% floating
+loss counted as a lost account (pessimistic: the firms cut the split or soft-breach instead).
+Label "rules read": FTM 1-Step Nitro, FTM 2-Step Plus, Investabl Ultra, FundedVerse EA 1-Step (official pages: MT5,
+bots allowed on funded, Malaysia not restricted; FTM's public ledger shows $421K paid to Malaysia). Flagged: Investabl
+Pro (best day not modelled), WGF (eval consistency), Amadeux (phase-2 target assumed 5%, countries unread), Eightcap
+(EA rule and payout cycle unread), QT Two (EA rule unread).
+**Out at this step:** RZR (every rules page 404), Plutus (bot answer did not render; MT5 entity only for some plans;
+sizes/prices not readable), QT One (70%, 6% trailing, 1% floating), QT Power (rules page ambiguous: "2 steps" with
+one target), WGF 1-Step (drawdown type and daily limit not shown), Investabl Instant (max $8K).
+Grid, choice, gates, costs and Stage B as batch 1; Stage B also prints first-payout timing (Addendum E).
+Run: `CFDF4_BATCH=3 uv run python -u -m scripts.cfdfirms4_20261221 | tee docs/jx_runs/cfdfirms4_b3_20261221.txt`.

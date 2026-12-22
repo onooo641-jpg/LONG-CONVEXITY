@@ -35,13 +35,63 @@ BATCH = {
                                   evals=[ev(.10, .05, .10, min_days=3), ev(.05, .05, .10, min_days=3)],
                                   funded=fu(.05, .10, ("every", 7))), 20, .01, "official; flagged (platform, Malaysia)"),
     },
+    "3": {
+        # Addendum F (render data/public/prop7_render_cfd86ftm_..._cfd86plu.json.gz, 2026-12-22). Fees at list price.
+        # FTM 1-Step Nitro 100K: $622 list, 10% target, 4% daily, 6% "trailing lock" (read: trails, locks at the start
+        # balance), funded 45% consistency, 5 days, on-demand, min reward 1%, fee bonus with the 3rd reward, funded
+        # leverage 1:20 (2nd column), 80% (up to 90%) less Rise 2%. Eval 50% consistency NOT modelled (optimistic).
+        "FTM 1-Step Nitro 100K": (dict(size=K, fee=622.0, refund_after=3, evals=[ev(.10, .04, .06, trail=True, min_days=0)],
+                                       funded=fu(.04, .06, ("ondemand", 5, 0.0, .01), split=.8 * .98, trail=True,
+                                                 cons=.45, min_pay=.01)), 20, .01, "official; eval consistency not modelled"),
+        # FTM 2-Step Plus 100K: $998, 8% then 5%, 4% daily, 10% static, 3 days per phase, funded 5 profitable days
+        # >= 0.5%, on demand, 70% less Rise 2%; Shield: floating loss over 1% cuts the split -> risk 0.8% and a 1%
+        # floating loss counted as a lost account (pessimistic).
+        "FTM 2-Step Plus 100K": (dict(size=K, fee=998.0, refund_after=3,
+                                      evals=[ev(.08, .04, .10, min_days=3), ev(.05, .04, .10, min_days=3)],
+                                      funded=fu(.04, .10, ("ondemand", 5, .005, .01), split=.7 * .98, float_cap=.01)),
+                                 20, .008, "official; Shield 1% floating rule -> risk 0.8%"),
+        # Investabl 1-Step Ultra 50K: $559 list, 10%, 3% daily (day-start equity), 6% max, no best-day limit, 3 days,
+        # payouts on demand after 3 profitable days, 80% less 3% payout fee, no refund, indices 1:20.
+        "Investabl Ultra 50K": (dict(size=50_000, fee=559.0, evals=[ev(.10, .03, .06, min_days=3)],
+                                     funded=fu(.03, .06, ("ondemand", 3, .005, .01), split=.8 * .97)), 20, .01, "official"),
+        # Investabl 1-Step Pro 50K: $549, 8%, 4% daily, 8% max, best day 40% (eval; NOT modelled), rest as Ultra.
+        "Investabl Pro 50K": (dict(size=50_000, fee=549.0, evals=[ev(.08, .04, .08, min_days=3)],
+                                   funded=fu(.04, .08, ("ondemand", 3, .005, .01), split=.8 * .97)), 20, .01,
+                              "official; eval 40% best day not modelled"),
+        # WeGetFunded 2 Etapes 100K: EUR 498 + EUR 199 activation (x1.15 USD), 8% then 5%, 5% daily, 10% static,
+        # 5 days, funded 30% consistency, payouts once a month (16th to month end) after >= 7 days, at most 50% of
+        # profit, caps $2.5K / 3K / 3.5K (3.5K assumed after). Eval 40% consistency NOT modelled.
+        "WGF 2-Step 100K": (dict(size=K, fee=573.0, activation=229.0,
+                                 evals=[ev(.08, .05, .10, min_days=5), ev(.05, .05, .10, min_days=5)],
+                                 funded=fu(.05, .10, ("every", 30), cons=.3, min_days=7, pay_frac=.5,
+                                           caps=[2500.0, 3000.0] + [3500.0] * 200)), 20, .01, "flagged"),
+        # Amadeux 2 Etapas 100K: EUR 449 (x1.15), phase 1 8% (phase 2 5% ASSUMED), 5% daily, 8% static, 4 days,
+        # 80%, payouts 28 days then 14 (modelled every 14), 100% refund on the 1st, 1:100. Countries not read.
+        "Amadeux 2-Step 100K": (dict(size=K, fee=516.0, refund_after=1,
+                                     evals=[ev(.08, .05, .08, min_days=4), ev(.05, .05, .08, min_days=4)],
+                                     funded=fu(.05, .08, ("every", 14))), 20, .01, "flagged"),
+        # Eightcap One Phase 100K: $659, 10%, 4% daily (previous-day balance), 8% static, 5 days, 30% profit
+        # distribution, 80%, 1:100. EA rule and payout cycle NOT read (14 days assumed).
+        "Eightcap 1-Phase 100K": (dict(size=K, fee=659.0, evals=[ev(.10, .04, .08, min_days=5)],
+                                       funded=fu(.04, .08, ("every", 14), cons=.3)), 20, .01, "flagged"),
+        # QT Two 100K: $675 list, 8% then 5%, 4% daily, 8% max, funded 80% every 14 days, 4 days at +0.5%, 1% max
+        # floating loss (risk 0.8%; breach counted as lost, pessimistic). EA rule NOT read.
+        "QT Two 100K": (dict(size=K, fee=675.0, evals=[ev(.08, .04, .08), ev(.05, .04, .08)],
+                             funded=fu(.04, .08, ("every", 14), min_days=4, float_cap=.01)), 20, .008, "flagged"),
+        # FundedVerse EA 1-Step 25K (only size priced on the page): $227, 10%, 3% daily, 8% trailing on equity locking
+        # at 96%, 30% consistency and 8 days (eval and each cycle; eval consistency NOT modelled), payout 21 business
+        # days then every 14 (modelled 14), at most 3% of the account per cycle, 80%, no refund, margin <= 30% at 1:30.
+        "FundedVerse EA 1-Step 25K": (dict(size=25_000, fee=227.0, evals=[ev(.10, .03, .08, trail=True, lock=-.04, min_days=8)],
+                                           funded=fu(.03, .08, ("every", 14), trail=True, lock=-.04, cons=.3, min_days=8,
+                                                     caps=[750.0] * 300)), 9, .01, "official"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO",)
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
