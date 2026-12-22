@@ -114,3 +114,16 @@ terms page 404, VPS not stated), 0 unknown. Stage B re-run byte-identical. **Ver
 Caveats: firm trust middling (PropFirmMap C 58/100, est. 2024, jurisdiction not disclosed, 26 Trustpilot reviews); much
 of the profit is structural (coin flip $29.5K: the 15% static loss limit and 95% split carry it), which is also what a
 firm is most likely to change. Start with one account.
+
+## Stage 0b, groups a and b (46 firms) and Addendum E (before running)
+Out: no MT5 / platform unreadable or site blocked (Athena Edge, Core Funded [Match-Trader only], Flagship, Forge of
+Traders, Funded Forex, Funded Right, Funding Rock, Hyper Funding, Kudo, LivX, MyPropCapital, Prestige, PropExOne, Tiaris,
+TrueFund, Volt, Wilson Blanc, Zonex, Bloom, Daycano, Funded Guru, FundMyTrading, Minta, Nova, Pivex, Primetime,
+PropHelix, Rhodium, Siegpath, TheFundedPro, TradeApp, Vanquish, Warbux, Yodoya); bots banned or limited (Fondeo, Funded
+Cobra [also Malaysia restricted], OneTraders "unless explicitly permitted", Legion "trade-management only", FundedTick
+"trading EAs once approved"); Shark Funded and T4T Capital (EA policy not stated; Shark also 1% floating-loss cap and
+3%/6% limits); NairaFunded (Naira/PalmPay only); Quant Tekel (already priced as QT, round 2); NEOM Funded (current
+programmes forex and metals only, US100 not confirmed; also no VPN and 1:15 indices); iFunds (instant only, $700 for
+$10K at 50%: under the $10K/yr bar). To pricing: **EverFunded 1-Step 100K** as `CFDF4_BATCH=7` (rules in the batch
+comment; list $915; funded best day ≤35% at payout modelled with `cons=.35`; Malaysia unread → rules gate "risk" if it
+passes). Same grid, choice and gates.

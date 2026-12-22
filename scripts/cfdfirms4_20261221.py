@@ -117,13 +117,22 @@ BATCH = {
         "Venus 1-Step 100K": (dict(size=K, fee=450.0, evals=[ev(.08, .06, .15)],
                                    funded=fu(.06, .15, ("every", 14), split=.95, min_days=5)), 20, .01, "official; commission unread"),
     },
+    "7": {
+        # CFDFIRMS5 Addendum E. everfunded.com/challenges and /challenges/1-step (render c91bloomfunde_n23): 1-Step 100K
+        # $915 list (site-wide 70% code -> $274.50, not used), 10%, 3% daily (00:00 server equity snapshot), 6% static,
+        # 3 min days, funded 3% / 6% static, 80%, payouts every 14 days (first after 14), best day <= 35% of profit at
+        # payout (payout gate, not a breach), fee refund after the 4th payout (not modelled), FX 1:30 (indices not
+        # stated: sizing cap 12 = 0.4 x 30). Malaysia (Terms 13.2) and commission not read.
+        "EverFunded 1-Step 100K": (dict(size=K, fee=915.0, evals=[ev(.10, .03, .06, min_days=3)],
+                                        funded=fu(.03, .06, ("every", 14), cons=.35)), 12, .01, "official; Malaysia unread"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
