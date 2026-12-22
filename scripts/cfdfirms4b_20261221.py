@@ -41,6 +41,9 @@ def one(job):
     import scripts.cfdaudit_20261218 as A
     import scripts.cfdimprove_20261217 as CI
     CI.LEV[n] = lev
+    if os.environ.get("CFDF5_COMM_USD"):          # CFDFIRMS5: commission context ($ per lot round trip, $1/pt lot)
+        import scripts.cfdboost_20261218 as BO
+        BO.COMM[n], BO.COMM_USD[n] = 1.0, float(os.environ["CFDF5_COMM_USD"])
     v = L.vname(("A1", None))
     L.FINAL.pop(n, None)
     L._G["dr"] = {"A1": L._G["dr4"][v]}

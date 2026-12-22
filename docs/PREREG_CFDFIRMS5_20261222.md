@@ -47,3 +47,20 @@ Render `cfd90pfm` profiles gave each firm's official domain (and market: Carrot 
 crypto-only and QATS is US-only: out). The 68 others' official sites (home, FAQ, terms, rules, help centre; up to 14
 pages each, following rule/FAQ links on the same domain) are rendered as keys `c91*`, split across three parallel
 workflow runs (`prop7_render.yml`, `prop7_render_b.yml`, `prop7_render_c.yml`) to save time. Stage 0b tests unchanged.
+
+## AIFO 2-Step 100K: Stage B on the corrected engine (US100-own signals, official rules)
+Command: `CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv CFDF4_BATCH=1 CFDF4_FIRSTPAY=1 uv run python -u -m scripts.cfdfirms4b_20261221`
+(add `CFDF5_COMM_USD=8` for the commission context). Output `docs/jx_runs/cfdfirms5_aifo_us100_20261222.txt` and `..._comm8_...`.
+
+| lev 20 | 2024-26 $/yr | 2021-23 | 2016-20 | cash | 1st payout median days |
+|---|---|---|---|---|---|
+| no commission | 25,941 | 28,724 | 14,485 | 3,143 | 100 |
+| $8/lot RT | 8,432 | 9,745 | −2,670 | 4,041 | |
+
+Official pages read (render cfd90pfm): VPN/VPS allowed (fixed IP, paid VPN); bots allowed "where permitted under the
+selected account rules"; stop loss not required; US-index news blackout ±5 min around Fed rate/FOMC minutes, NFP, advance
+GDP, CPI (open or close blocked; 1st violation = excess profit confiscated). Only FOMC (14:00 NY) falls in the bot's
+hours: not modelled (risk). "No trading within 30 minutes before market close": the CFD closes 17:00 NY, the bot is flat
+15:55 (ok, but wording is loose: risk). Index commission: still not on any rendered AIFO page.
+**Verdict: not adopted yet.** It clears the bar ($25.9K, ratio 8) only if indices carry no commission; at $8/lot it fails
+(2016-20 negative). The commission is the one fact left; it shows on the MT5 contract spec of AIFO's free trial.
