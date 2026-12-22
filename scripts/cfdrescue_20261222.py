@@ -27,7 +27,8 @@ _G = {}
 # (challenge max, funded max). Live floating-loss caps get one step of margin below the cap (slippage/spread).
 CAPS = {
     "Lark Beta Build 001 100K": (.01, .01),                                      # 1% max risk per trade, all stages
-    "Blueberry 1-Step Classic 100K [flag]": (.02, .0125),                        # funded 1.5% per trade idea, live hard breach
+    "Blueberry 1-Step Classic 100K [flag]": (.02, .0125),
+    "Blueberry 1-Step Classic 100K official": (.02, .0125),                        # funded 1.5% per trade idea, live hard breach
     "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),       # 2% max risk per idea
     "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),
     "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (.015, .015),
@@ -37,7 +38,15 @@ CAPS = {
 
 
 def fails():
-    """(name -> (rules, lev, risk, note), name -> saved choice) for every program whose Stage A verdict is FAIL."""
+    """(name -> (rules, lev, risk, note), name -> saved choice) for every program whose Stage A verdict is FAIL.
+    CFDRESCUE_BATCH=<k>: instead every program of CFDFIRMS4 batch k (addendum 2), with that batch's saved choice."""
+    b = os.environ.get("CFDRESCUE_BATCH")
+    if b:
+        ch = {}
+        for ln in open(f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"):
+            n, fam, T, f, k = ln.rstrip("\n").split("|")
+            ch[n] = ((fam, int(T)), float(f), int(k))
+        return {n: F4.BATCH[b][n] for n in ch}, ch
     allp = dict(P0)
     for k, d in F4.BATCH.items():
         if k != "16d":
@@ -160,7 +169,7 @@ def main():
     print("\nSUMMARY: " + (", ".join(f"{res[n][1]['verdict']} {n} ER {res[n][0][0]:.2%} RF {res[n][0][1]:.2%} "
                                     f"{res[n][1]['r']['24-26'][0]:,.0f}/yr" for n in keep) or "no program rescued")
           + f"  ({len(prog)} programs, {len(jobs)} cells searched)")
-    with open("docs/jx_runs/cfdrescue_choice.txt", "w") as fh:
+    with open(os.environ.get("CFDRESCUE_CHOICE", "docs/jx_runs/cfdrescue_choice.txt"), "w") as fh:
         for n, (b, _) in res.items():
             fh.write(f"{n}|{b[0]}|{b[1]}\n")
 

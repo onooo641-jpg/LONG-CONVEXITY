@@ -73,3 +73,13 @@ stays out. CMC Classic (reward 5/10, context variant) −$883 → $21,775. No ad
 Official max-risk rules now limit the cells (challenge max / funded max): Lark 1%/1%; Blueberry 2%/1.25% (funded 1.5% per
 trade idea, live floating loss, hard breach: one step of margin); Hola Prime products 1.5%/1.5% (2% per idea); FXC 2%/1.5%;
 Propify 2%/0.75%. Same choice rule within the allowed cells. Output `docs/jx_runs/cfdrescue_caps_20261222.txt`.
+
+**Addendum 2 (before running): re-price the two remaining rescued firms on official rules** (renders rsc1/rsc2), as
+`CFDF4_BATCH=20` Stage A, then the same risk grid with caps (`CFDRESCUE_BATCH=20`), then Stage B ticks.
+Blueberry 1-Step Classic: 10% / 4% daily / 6% static, 3 active days >= 0.5% profit, **indices 1:10** (sizing 4), 80%,
+14-day rewards, funded 1.5% per idea (cap 2% / 1.25%). Audacity Ability One: $549, 10% / 3% / 6% static, **50%
+consistency on the live stage**, bi-weekly, 75%, index leverage unread (sizing 8). FundedElite 1-Step is no longer sold
+(current line-up: Catalyst, Instant, Flash, Lite, Free Retry): dropped. Hola: not adoptable (rules unreadable).
+Compliance found (both): **EAs only if self-built.** Blueberry: "you wrote the code yourself... not commissioned", and
+disclosed to support and approved before the first trade. Audacity: "EAs that they have personally developed".
+Malaysia: not on Blueberry's restricted list; Audacity's list page 404.
