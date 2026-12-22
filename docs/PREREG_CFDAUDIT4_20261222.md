@@ -72,3 +72,6 @@ Finotive Pro rose because 3 profitable days delays some passes past bad stretche
 `docs/jx_runs/cfdbook_20261221.txt`; headline A+B+C re-run identical. Note: the raw output label says "six accounts" for
 the four-account subset. EA v1.28 (order splitting) compiled/regressed by the tick harness run on push; the split path
 itself needs a multi-position broker (live demo): the harness broker holds one position.
+EA v1.28 regression (tick harness run 50974633109): compiles 0 errors / 0 warnings; the comparison section of
+`docs/jx_runs/tickharness_20261219.txt` is identical to v1.27's (run 50808795510) except the run id, and the bot-quote
+comparison (`tickharness_eaquote_20261221.txt`) still reads PASS (original criteria). With no split, v1.28 trades exactly as v1.27.

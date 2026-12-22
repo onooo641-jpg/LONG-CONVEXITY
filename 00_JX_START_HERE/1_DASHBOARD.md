@@ -77,7 +77,8 @@ unconfirmed). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's v
     (worse reading: $7 each side) or $6.7K ($7 round trip) -> **out**; FunderPro also needs 4 trading days per phase
     and pays every 14 days; (d) Finotive needs 3 profitable days (>= 0.5%) to pass and gives a "strike" (that payout
     cut to 10%) for any trade losing 2% while open: modelled (only 28 May 2026 hit it); (e) **bot v1.28:** if an order
-    is above the per-order lot cap, the bot now splits it (v1.27 silently cut the size).
+    is above the per-order lot cap, the bot now splits it (v1.27 silently cut the size). Tick harness: v1.28 trades identically
+    to v1.27 when no split is needed; the split itself gets checked on the live demo.
   - **Not confirmed (pages unreadable):** Hola's own pages block us (429). The audit says Hola allows only 1:10 funded
     and a 50% best-day rule in the challenge: if true Hola makes ~$4K/yr. WSFunded's payout timing and minimum days
     come only from a review site: if right, WSFunded is $24.5K, not $39.4K.
