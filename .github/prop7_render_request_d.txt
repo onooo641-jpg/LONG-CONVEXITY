@@ -1,1 +1,1 @@
-firm:r5more pause:3 cap:40 wait:dom
+firm:r5tpt pause:3 cap:45 wait:dom
