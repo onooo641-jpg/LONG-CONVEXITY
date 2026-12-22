@@ -297,3 +297,15 @@ not published: flagged). Batch 16 result: Lark Beta FAIL C4 ($11,884, ratio 1.9)
 (−$11, a pipeline bug, now guarded); at the pre-registered Stage B setting (bot OD575 f0.125 k8) it makes $1,237 on ticks
 (2021-23 $707, 2016-20 $1,712, 61% never paid). Not usable with the bot as built; an OD615 bot setting would need its own
 tick data and test. Earlier Stage B runs all used OD575/OD590 and are unaffected.
+
+**Batch 17 result (22 Dec).** FXC Funded Two Phase 100K: FAIL C4 ($8,189/yr 2024-26 at OD600 f0.15 k8; ratio 1.5; the 5%
+first-payout cap with reset and 14-day cycles eat it). Alpha Forex Capital Pro One Phase 100K: Stage A SIMILAR $45,005
+(2016-20 $25,767, 2021-23 $43,346, cash $2,745, ratio 16.4, flip median $23,114, real at the 98th percentile); Stage B
+ticks (context) $39,418, cash $3,294, first payout median 69 days (90%: 190), 2% never paid. A second render of its
+/funding page then showed the funded rules officially: 5% daily, 10% max, 1:100 max, rewards every 7 days, split up to
+100% (we priced 90%), so the "assumed" funded rules are now read. Not published: index leverage (sized at 8), a
+restricted-country list. **Credibility red flags (third-party, 22 Dec):** Trustpilot withholds its rating after removing
+fake reviews, and the newest reviews say funded payouts went unpaid for weeks to months; PropFirmMap trust score 0/100,
+payout reliability F, "high risk"; its own terms say payouts are discretionary and fees non-refundable; it says
+"registered in Geneva" while Trustpilot lists the United States. Verdict: priced pass, **not recommended** (payout risk);
+listed for Jx as a your-call item only.

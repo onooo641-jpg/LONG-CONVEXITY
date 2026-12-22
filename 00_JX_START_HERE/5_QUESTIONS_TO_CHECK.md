@@ -17,8 +17,15 @@ A screenshot is enough for every item. Each firm is priced the same day. No supp
 | Hyper Funding | thehyperfunding.com | **$25K/yr on paper** at the $399 Pro price (third-party rules: 8%/5%, 4% daily, 10% max, 5 min days). From our servers the site still shows **"deployment paused"** (22 Dec, twice). Open it yourself: if it loads, screenshot the **EA/bot rule** and **indices (US100) leverage**. Do not buy before that. |
 | Trio Funded | triofunded.triomarkets.com | 100K price, targets, daily and max loss (MT5 and own EAs allowed) |
 
+## C. Your call (warning signs)
+
+| Firm | Status |
+|---|---|
+| Alpha Forex Capital (alphaforexcapital.com) | **$39.4K/yr on real ticks** at $549 per 100K (its own rules: 10% target, 5% daily, 10% max, weekly payouts, EAs allowed). But Trustpilot removed fake reviews and hides its rating, the newest reviews say payouts unpaid for months, PropFirmMap payout reliability F. I would not buy. If you still want to: in its MT5, US100 → Specification (leverage/margin), and check Malaysia is accepted at sign-up. |
+
 ## Settled (no need to check)
 
+- **Out (round 4):** Cyber Funded, Foxx, The Proven Trader, XPIPS, NextGen, Propify, FXC Funded, Lark Beta, FXIFY Pay Later.
 - **Out:** Living Off 4x ($600, indices only 1:10).
 - **Priced and failed:** FundingRock 2-Step (never pays on ticks: 6% max with 3% daily), Propanium Two-Step Prime (loses money even before the fee: 4%/7% limits plus a 5% daily
   profit cap), Moneta 2-Step ($3.6K/yr), Plutus Two-Step and Freedom, Minta 2-Step, The Funded Pro 2-Step.
