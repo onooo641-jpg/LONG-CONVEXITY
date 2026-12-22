@@ -213,3 +213,15 @@ Funded Pro, Texaris, Living Off 4x).
 **Addendum I result** (`docs/jx_runs/cfdfirms4_b12_20261222.txt`), 2024-26 $/yr: Plutus Two-Step $1,025, Plutus Freedom
 $11,700 but −$1,874 / −$2,919 in 2016-20 / 2021-23, Minta 2-Step −$2,721, The Funded Pro 2-Step −$2,794. All FAIL (C1–C4).
 Failed ideas: no repeat run.
+**Addendum I official-page check** (renders `data/public/prop7_render_cfd97*.json.gz`, 22 Dec):
+- Texaris (texaris.com, academy rules): own terminal, leverage **1:5** on 1-/2-Step (1:2 Instant), **40% best day** at payout
+  (25% Instant), 5 profitable days (≥0.4%) per 14-day cycle, payout cap 10% / $8K, auto-close at 2% combined open loss,
+  indices $0 commission. OUT (leverage cap 2 and best day).
+- Plutus (plutustradebase.com T&C §22–24, §29): EAs allowed on Lightning, Freedom, Two-Step and the Adventure challenge
+  (≤50 trades/day); banned on Adventure funded and Instant; hedging banned across accounts; MT5 for Malaysia (not on the
+  MT5 exclusion list, not on the 11-country ban list). Two-Step has a Best Day Rule (§29), which the third-party review
+  missed. Freedom official: 7 profitable days to pass, funded 4% trailing with **no** daily limit, Skill Score caps
+  withdrawals, positions closed at session end unless add-on (the bot is flat by 15:55 anyway). Correction to the batch:
+  the assumed funded 3% daily limit never binds at 1% risk with one trade a day, so the FAIL stands; no re-run.
+- Minta, Trio, Moneta, Equity Edge, The Funded Pro, Living Off 4x: pages loaded without rules (cookie walls or
+  collapsed answers). Minta and The Funded Pro already fail on the third-party rules; the rest stay unpriced.
