@@ -232,13 +232,30 @@ BATCH = {
                                                  "official: $5 + $569 on pass, 5% target, 4% daily, 8% trailing (lock unknown: never), 1:30, "
                                                  "EAs permitted; funded 7 profitable days >=0.5% (modelled as 7 days: optimistic), 1% per symbol per day"),
     },
+    "16d": {
+        # DIAGNOSTIC ONLY (not a verdict): FXIFY PNPL with the 8% max static instead of trailing, to locate the tick failure.
+        "FXIFY Pass Now Pay Later 1-Step 100K": (dict(size=K, fee=5.0, activation=569.0, evals=[ev(.05, .04, .08)],
+                                                      funded=fu(.04, .08, ("every", 1), split=.9, min_days=7)), 12, .01, "diagnostic: static 8%"),
+    },
+    "17": {
+        # CFDFIRMS5 round 4 (22 Dec): official pages (renders c4fxc, c4afc).
+        "FXC Funded Two Phase 100K": (dict(size=K, fee=324.0, evals=[ev(.10, .05, .10, min_days=2), ev(.08, .05, .10, min_days=2)],
+                                           funded=fu(.05, .08, ("every", 14), first=3, caps=[5000.0], min_days=2)), 20, .01,
+                                      "official: 10%/8%, 5% daily, 10% static (8% funded), 1:100, EAs and news allowed, Malaysia not "
+                                      "restricted; first payout after 2 qualifying days capped at 5% (excess lost), account resets "
+                                      "after every payout, then every 14 days; 80%; weekend flat; max open risk 3% funded"),
+        "Alpha Forex Capital Pro One Phase 100K [funded rules assumed]": (dict(size=K, fee=549.0, evals=[ev(.10, .05, .10)],
+                                           funded=fu(.05, .10, ("every", 7), split=.9)), 8, .01,
+                                      "official challenge: 10%, 5% daily, 10% max, EAs allowed, weekly payouts, 90%; funded rules "
+                                      "('stricter risk controls') and index leverage not published (sizing 8); Malaysia not stated"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

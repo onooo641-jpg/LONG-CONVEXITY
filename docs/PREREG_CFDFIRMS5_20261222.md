@@ -287,3 +287,13 @@ Malaysia, indices ≥1:10, no best-day rule ≤40% on funded payouts), then the 
 1% max per trade, weekly rewards, EAs allowed, 200 keys) and FXIFY Pass Now Pay Later 1-Step 100K ($5 + $569
 activation on pass, official page: 5%, 4% daily, 8% trailing, 1:30, EAs permitted; funded 7 profitable days ≥0.5% and
 1% risk per symbol per day). Velaris Markets is a broker (out). `CFDF4_BATCH=16`, same grid and gates.
+**Round 4 official reads (renders c4*), before batch 17:** Cyber Funded OUT (Malaysia on its "no-go" list); Foxx OUT (25%
+consistency); The Proven Trader OUT (challenges unavailable online, 50% consistency); XPIPS OUT (20% funded consistency
+rule plus 5% cycle cap until the 4th reward); NextGen Funding OUT (30% best day, indices 1:10); Propify OUT (35% funded
+consistency, 1% per instrument incl. slippage); Fill88 unreadable. Priced as `CFDF4_BATCH=17`: **FXC Funded Two Phase 100K**
+(official, rules read) and **Alpha Forex Capital Pro One Phase 100K** (challenge official, funded rules and index leverage
+not published: flagged). Batch 16 result: Lark Beta FAIL C4 ($11,884, ratio 1.9); FXIFY Pass Now Pay Later PASS on Stage A
+($17,343 at OD615 f0.1 k6), but Stage B (context) found OD615 has no tick data: the old code ran it on near-empty frames
+(−$11, a pipeline bug, now guarded); at the pre-registered Stage B setting (bot OD575 f0.125 k8) it makes $1,237 on ticks
+(2021-23 $707, 2016-20 $1,712, 61% never paid). Not usable with the bot as built; an OD615 bot setting would need its own
+tick data and test. Earlier Stage B runs all used OD575/OD590 and are unaffected.

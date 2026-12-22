@@ -35,7 +35,15 @@ def similar(b):
     fn = f"docs/jx_runs/cfdfirms4_b{b}_20261221.txt"
     txt = open(fn if os.path.exists(fn) else fn.replace("20261221", "20261222")).read()
     ok = ("rules read", "flagged") if os.environ.get("CFDF5_ALLOW_FLAGGED") else ("rules read",)   # context only for flagged
-    return [n for n in F4.BATCH[b] if f"SIMILAR {n} " in txt and any(o in txt.split(f"SIMILAR {n} ")[1].split("\n")[0] for o in ok)]
+    tags = ("SIMILAR", "PASS   ") if os.environ.get("CFDF5_INCLUDE_PASS") else ("SIMILAR",)   # context only for PASS
+    out = []
+    for n in F4.BATCH[b]:
+        for t in tags:
+            key = f"{t} {n} "
+            if key in txt and any(o in txt.split(key)[1].split("\n")[0] for o in ok):
+                out.append(n)
+                break
+    return out
 
 
 def one(job):
@@ -67,6 +75,15 @@ def main():
     for ln in open(f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"):
         n, fam, T, f, k = ln.strip().split("|")
         ch[n] = ((fam, int(T)), float(f), int(k))
+    # CFDFIRMS5 guard (22 Dec): the tick path file only has some entry variants; a choice without ticks used to run
+    # silently on near-empty frames (FXIFY PNPL OD615). Use the pre-registered Stage B setting (the bot's OD575 f0.125 k8).
+    import pandas as pd
+    tick_rules = set(pd.read_csv(os.environ.get("CFDLEVER_OUT", "data/public/cfdlever_us100_eaquote_path.csv"), usecols=["rule"]).rule)
+    for n in names:
+        (fam, T), f, k = ch[n]
+        if f"{fam}{T}" not in tick_rules:
+            print(f"NOTE: {n}: chosen {fam}{T} f{f} k{k} has no tick data; Stage B uses the bot setting OD575 f0.125 k8")
+            ch[n] = (("OD", 575), 0.125, 8)
     base = CI.choices
     CI.choices = lambda: {**base(), **{n: ch[n] for n in names}}
     for n in names:
