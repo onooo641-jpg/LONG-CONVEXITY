@@ -22,3 +22,21 @@ A pass is reported as on paper until its 22-point rules gate is clean.
 **Compliance flag known before running:** Audacity and Blueberry allow only EAs the trader developed himself (Blueberry
 also wants it disclosed and approved before the first trade). Jx's EA was written with an AI assistant to his spec; whether
 that counts as "self-developed" is Jx's judgment, listed as a rules-gate risk, never worked around.
+
+## Addendum 3 (before running batch 22): official FXIFY FAQs and Blueberry funded days
+First results (batch 21; `docs/jx_runs/cfdfirms4_b21_20261222.txt`, `cfdrescue2_b21_20261222.txt`, ticks
+`cfdrescue2b_us100_20261222.txt`): Audacity 2-Step $14,607 on ticks at 2%/1.25% (cash $3,843, 26% never paid);
+Blueberry lev8 $21,630 (1%/1.25%, cash $7,260); FXIFY $21,889 at 0.75%/0.75% but $1,237 at 1%/1%: a cliff. Cause: the
+engine kept FXIFY's trailing high-water mark after payouts, so at 1% one +8% win put the floor at the start balance.
+Two modelling gaps found, both making figures too high: funded "min_days" counted any traded day (Blueberry needs 3 days
+>= 0.5% per cycle, FXIFY 7), and FXIFY's trailing/withdrawal rules were assumed. Official FXIFY FAQs (render rsc3):
+8% trailing on the closed-balance high-water mark, locks at the starting balance once +8% **or once a payout is
+processed**; withdrawing all profit forfeits the account at the next trade; index leverage 10:1 (assessment-account
+FAQ); funded max 1% per symbol per day. Re-model (batch 22, engine keys `min_pd`/`pd_pct` on the funded dict and
+`lock_on_pay`, both opt-in; batch 18 output re-checked identical):
+- FXIFY PNPL: balance basis, lock 0, lock_on_pay, on-demand after 7 days >= 0.5%, withdraw down to a kept buffer b.
+  b in {2, 4, 6}% (one choice, by the same worst-3-years score on 2016-23 at each variant's chosen cell). Sizing 4
+  (0.4 x 10, primary: FXIFY's prohibited-practices page is unread) and 8 (context). Grid cap funded 0.75%.
+- Blueberry lev8 with funded min_pd 3 at 0.5%.
+Then Stage B ticks. Batch 21 figures for FXIFY and Blueberry are superseded.
+News: FXIFY restricts trading 2 minutes around news; 10:00 releases can hit the bot's stop/target: listed as a risk.

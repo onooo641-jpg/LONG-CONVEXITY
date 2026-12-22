@@ -70,6 +70,8 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         amt = min(b, caps[st["npay"]]) if st["npay"] < len(caps) else b
         ev.append((when, (fu["strike"][2] if st.get("struck") else fu["split"]) * amt))   # strike: cycle paid at reduced share
         st["struck"] = False
+        if fu.get("lock_on_pay"):      # CFDRESCUE2 (FXIFY FAQ): the max drawdown locks at the start level once a payout is processed
+            st["locked"] = True
         pays += 1
         st["npay"] += 1
         if F.get("refund_after") and st["npay"] == F["refund_after"]:

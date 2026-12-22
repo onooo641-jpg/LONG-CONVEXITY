@@ -290,6 +290,19 @@ BATCH = {
                                          "official; sizing 0.8 x 1:10; EAs self-built + approval"),
         # + FXIFY Pass Now Pay Later 1-Step 100K (batch 16 rules), added below
     },
+    "22": {
+        # CFDRESCUE2 addendum 3: official FXIFY FAQs (render rsc3) and Blueberry funded profitable days.
+        **{f"FXIFY PNPL 1-Step 100K official lev{lv} buf{int(b * 100)}": (dict(size=K, fee=5.0, activation=569.0,
+                evals=[ev(.05, .04, .08, trail=True, lock=0.0, basis="balance")],
+                funded=fu(.04, .08, ("ondemand", 7, .005, b + .005), split=.9, trail=True, lock=0.0, basis="balance",
+                          buffer=b, lock_on_pay=True)), lv, .01,
+                "official FAQs: 8% trailing on closed balance, locks at start at +8% or at first payout; on-demand after 7 days "
+                ">= 0.5%; 90%; indices 10:1 (assessment FAQ); 1% per symbol per day funded (grid cap)")
+           for lv in (4, 8) for b in (.02, .04, .06)},
+        "Blueberry 1-Step Classic 100K official lev8 pd": (dict(size=K, fee=605.0, evals=[{**ev(.10, .04, .06, min_days=3), "min_pd": 3, "pd_pct": .005}],
+                                         funded=fu(.04, .06, ("every", 14), min_days=3, min_pd=3, pd_pct=.005)), 8, .01,
+                                         "official; 3 active days >= 0.5% per funded cycle; sizing 0.8 x 1:10"),
+    },
 }
 BATCH["21"]["FXIFY Pass Now Pay Later 1-Step 100K"] = BATCH["16"]["FXIFY Pass Now Pay Later 1-Step 100K"]
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
@@ -297,7 +310,7 @@ CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other a
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

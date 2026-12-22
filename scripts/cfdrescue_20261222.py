@@ -29,7 +29,9 @@ CAPS = {
     "Lark Beta Build 001 100K": (.01, .01),                                      # 1% max risk per trade, all stages
     "Blueberry 1-Step Classic 100K [flag]": (.02, .0125),
     "Blueberry 1-Step Classic 100K official": (.02, .0125),
-    "Blueberry 1-Step Classic 100K official lev8": (.02, .0125),                        # funded 1.5% per trade idea, live hard breach
+    "Blueberry 1-Step Classic 100K official lev8": (.02, .0125),
+    "Blueberry 1-Step Classic 100K official lev8 pd": (.02, .0125),
+    **{f"FXIFY PNPL 1-Step 100K official lev{lv} buf{b}": (.02, .0075) for lv in (4, 8) for b in (2, 4, 6)},  # 1% per symbol/day                        # funded 1.5% per trade idea, live hard breach
     "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),       # 2% max risk per idea
     "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),
     "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (.015, .015),
