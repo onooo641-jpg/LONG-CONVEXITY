@@ -1,1 +1,1 @@
-firm:r3port pause:2 cap:260 wait:dom
+firm:r3price pause:3 cap:25 wait:dom
