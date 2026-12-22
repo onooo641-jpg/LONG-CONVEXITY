@@ -31,6 +31,7 @@ CAPS = {
     "Blueberry 1-Step Classic 100K official": (.02, .0125),
     "Blueberry 1-Step Classic 100K official lev8": (.02, .0125),
     "Blueberry 1-Step Classic 100K official lev8 pd": (.02, .0125),
+    **{f"Shark Funded Lite 2-Step 100K lev{lv} [EA policy unread]": (.0075, .0075) for lv in (4, 12)},   # 1% max floating
     **{f"FXIFY PNPL 1-Step 100K official lev{lv} buf{b}": (.02, .0075) for lv in (4, 8) for b in (2, 4, 6)},  # 1% per symbol/day                        # funded 1.5% per trade idea, live hard breach
     "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),       # 2% max risk per idea
     "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),

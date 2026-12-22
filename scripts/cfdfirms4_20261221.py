@@ -307,13 +307,35 @@ BATCH = {
 BATCH["21"]["FXIFY Pass Now Pay Later 1-Step 100K"] = BATCH["16"]["FXIFY Pass Now Pay Later 1-Step 100K"]
 # CFDRESCUE2 sensitivity (context, not a verdict): Audacity 2-Step if its index leverage is 1:10 (sizing 4).
 _a = BATCH["21"]["Audacity Ability Challenge 2-Step 100K official"]
+_ntcap = [3125.0] + [6250.0] * 300     # post-split caps 2.5% then 5% of 100K, at 80% (first payout's 50% folded into the cap)
+BATCH["24"] = {
+    # CFDFIRMS6 Addendum C (official pages, render r5rules). Index leverage unread everywhere: sizing 4 (1:10) primary, 12 context.
+    **{f"Now Trade Progressive 1-Step 100K lev{lv} [needs LaserTrader port]": (dict(size=K, fee=40.0, refund_after=1,
+            evals=[ev(.10, 1.0, .06, trail=True, lock=1e9, min_days=1)],
+            funded=fu(1.0, .06, ("every", 14), first=30, split=.8, trail=True, lock=1e9, caps=_ntcap, min_days=10, after="reset")), lv, .01,
+            "SOA: $40, 10%, 6% trailing on highest equity (no lock), no daily; funded 1st payout after 30 days then 14, "
+            "10 min days, 50% then 80%, caps 2.5% then 5% post-split; HWM after a payout not stated (reset assumed)") for lv in (4, 12)},
+    **{f"Now Trade Standard 2-Step 100K lev{lv} [needs LaserTrader port]": (dict(size=K, fee=450.0, refund_after=1,
+            evals=[ev(.10, .05, .10, min_days=1), ev(.07, .05, .10, min_days=1)],
+            funded=fu(.05, .10, ("every", 14), first=30, split=.8, caps=_ntcap, min_days=10)), lv, .01,
+            "SOA: $450 refunded at 1st withdrawal; 10%/7%, 5% daily, 10% static; funded as Progressive payouts") for lv in (4, 12)},
+    **{f"TenTrade TenEdge 1-Step 100K lev{lv} [EA policy unread]": (dict(size=K, fee=585.0,
+            evals=[ev(.10, .03, .07, min_days=10)],
+            funded=fu(.03, .07, ("every", 15), split=.7, caps=[10000.0] * 300, min_days=5)), lv, .01,
+            "official: $585, 10%, 3% daily, 7% overall (static per propradar), 10 min days, 5 open positions, no consistency, "
+            "70%, every 15 days with 5 active days, 10% cap per payout (instant table; assumed)") for lv in (4, 12)},
+    **{f"Shark Funded Lite 2-Step 100K lev{lv} [EA policy unread]": (dict(size=K, fee=356.0,
+            evals=[ev(.06, .03, .06), ev(.06, .03, .06)],
+            funded=fu(.03, .06, ("every", 7), split=.8)), lv, .01,
+            "official homepage: $356 list ($214 promo), 6%/6%, 3% daily, 6% max, weekly, no consistency, 1% max floating (grid cap 0.75%)") for lv in (4, 12)},
+}
 BATCH["23"] = {"Audacity Ability Challenge 2-Step 100K official lev4": (_a[0], 4, _a[2], _a[3] + "; sensitivity sizing 4")}
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

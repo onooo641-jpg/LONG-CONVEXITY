@@ -35,3 +35,11 @@ refusal; markets unread). Needs a bot port (not MT5): The Funded Room (TradeLock
 no consistency, Malaysia allowed: noted), the 18 parked firms (DXtrade/Match-Trader/cTrader/TradeLocker).
 MT5 candidates, rules pages rendered as `r5rules`: EZE Funded, Eightcap Challenges, Now Trade Funded, TenTrade, Shark
 Funded, The Prop Trade.
+
+## Addendum C (before running): screen results and pricing of batch 24
+Out (official): EZE Funded (terms: EAs, bots and automated execution prohibited). Now Trade Funded trades only on
+LaserTrader (no MT5; "EAs: Yes" in its schedule): priced as needs-port. TenTrade (TenEdge) and Shark Funded (Lite 2-Step)
+priced while their EA policies are read (FAQ answers collapsed; PDFs via fetch job `r5pdf`). Eightcap Challenges: rules
+only in PDFs (`r5pdf`). The Prop Trade: indices 1:10, own EAs not banned (only shared third-party EAs); challenge rules
+not readable yet. Batch 24 rules are written in `scripts/cfdfirms4_20261221.py` (notes per program); index leverage
+unread for all: sizing 4 primary (verdict), 12 context. Then the CFDRESCUE risk grid (Shark capped 0.75%) and ticks.
