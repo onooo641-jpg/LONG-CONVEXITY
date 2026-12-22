@@ -2665,3 +2665,7 @@ together, and firm/payout risk grows with size.
 2-Step 100K priced as flagged (Addendum D): best setting ORB615 f0.15 k3, $3,863/yr 2024-26, cash $2,752, ratio 1.4,
 negative at double cost: **FAIL**. Still to read and price: Investabl, WeGetFunded, FundedVerse, Funded Trader Markets,
 Amadeux, Eightcap, RZR, QT Funded, Plutus (batch-4 render) and Atlas Funded, Hydra (batch-5 render).
+
+AIFO 2-Step first-payout timing (Addendum E, context): median 106 days, 90% 213, 19% of 2024-26 starts unpaid by the end of
+the data; slower than every current CFD account (55-72 days median). Good $/yr per cash dollar, slow first money.
+New firms now report this timing in Stage B (Jx 2026-12-22: wants shorter time to payout).

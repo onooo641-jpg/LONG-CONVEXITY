@@ -30,7 +30,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | **FunderPro Classic** ⬇ | CFD | **29,828** | 13,725 | 6,468 | 4.6x | 72 / 181 | 1,617 | 4,185 | 0% |
 | Hola Prime 1-Step Fly ⚠ | CFD | 30,762 | 9,047 | 12,929 | 2.4x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** ⬆ | CFD | 26,836 | 18,515 | **2,664** | **10.1x** | 65 / 212 | 1,332 | 3,066 | 0% |
-| **AIFO 2-Step** 🆕 ⚠ | CFD | 27,679 | 14,485 | 3,143 | 8.8x | | 449 (fee) | | |
+| **AIFO 2-Step** 🆕 ⚠ | CFD | 27,679 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
 | Finotive 1-Phase ⬇ | CFD | 26,561 | 18,917 | 6,500 | 4.1x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
