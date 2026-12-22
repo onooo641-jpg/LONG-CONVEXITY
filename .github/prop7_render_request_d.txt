@@ -1,1 +1,1 @@
-firm:cfd93det wait:dom pause:2 cap:40
+firm:cfd94ven pause:2
