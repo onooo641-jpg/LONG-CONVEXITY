@@ -80,3 +80,17 @@ cap keeps margin ≤40%.
 **Result (Addendum C):** identical at 50x: $25,941/yr (no commission), $8,432 ($8/lot); 2016-20 14,485 / −2,670; cash
 3,143 / 4,041. The notional cap never binds above 20x (risk 1% on the stop gives ~5-10x), so 1:50 vs 1:20 changes nothing.
 Outputs `docs/jx_runs/cfdfirms5_aifo_lev50_20261222.txt`, `..._lev50_comm8_...`.
+
+## Stage 0b, group c (render c91cmcfunded_n22, 22 firms)
+Out: no MT5 / no readable platform (CMC Funded, Funded Cove, Funded Mission [cTrader], JoinX, Living Off 4x [blocked],
+Monetro [cTrader], Nedoxe, OnePass [empty], Planet4 Funded, Propanium [cTrader], Propips, Rindertrade [blocked], Stealth
+Trader [DXTrade/cTrader], The Trademakers, Traderscale [blocked], WeFund Traders [blocked]); bots banned (ForexFundsFlow:
+"EAs have temporarily been disabled by our broker"); GoldFunding (MatchTrader, 40% best-day rule); Zeno Traders (trust F
+34/100, crypto-first). To Stage 0b detail: **Venus Funded** (MT5, EAs + own-account copiers allowed, "We accept all
+countries", 2-Step 8%/5%, 15% static max loss, daily 6% of initial from the higher of balance/equity (FAQ; site table
+says 7%: use 6%), no consistency, 0 min days in challenge, 5 days funded, 95%, payouts 14 days, 1:200, funded news
+±5 min margin ≤25%); **Falcon Funded** (MT5, Regular 2-Step 7.5%/6%, 11% / 10% funded, daily 4% of start balance,
+4 min days, funded 1:30, funded best day ≤45% until 3rd payout (delays payout only), Malaysia not restricted; EA and news
+pages unread); **Funded Traders Pro** (MT5, 1-Step 10%, daily 5% with a floor that ratchets up from the best reset,
+10% static, EAs allowed, weekly payouts 90%, $550; jurisdiction undisclosed and terms contradict the rules page on
+third-party trading: trust flag).
