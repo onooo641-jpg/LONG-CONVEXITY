@@ -20,3 +20,4 @@
 2026-12-19: 177 bids, $214,764 resting notional; 0 exits; journal data/wick529/dryrun_journal_2026-12.jsonl
 2026-12-20: 178 bids, $202,415 resting notional; 0 exits; journal data/wick529/dryrun_journal_2026-12.jsonl
 2026-12-21: 178 bids, $207,802 resting notional; 0 exits; journal data/wick529/dryrun_journal_2026-12.jsonl
+2026-12-22: 178 bids, $197,141 resting notional; 0 exits; journal data/wick529/dryrun_journal_2026-12.jsonl
