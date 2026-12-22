@@ -1,248 +1,52 @@
-c95livingoff4 https://livingoff4x.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/
-Call log:
-  - navigating to "https://livingoff4x.com/", waiting until "networkidle"
-, text 0
-c95livingoff4 https://www.livingoff4x.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.livingoff4x.com/
-Call log:
-  - navigating to "https://www.livingoff4x.com/", waiting until "networkidle"
-, text 0
-c95livingoff4 https://livingoff4x.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/faq
-Call log:
-  - navigating to "https://livingoff4x.com/faq", waiting until "networkidle"
-, text 0
-c95livingoff4 https://livingoff4x.com/rules: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/rules
-Call log:
-  - navigating to "https://livingoff4x.com/rules", waiting until "networkidle"
-, text 0
-c95livingoff4 https://livingoff4x.com/trading-rules: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/trading-rules
-Call log:
-  - navigating to "https://livingoff4x.com/trading-rules", waiting until "networkidle"
-, text 0
-c95livingoff4 https://livingoff4x.com/terms: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/terms
-Call log:
-  - navigating to "https://livingoff4x.com/terms", waiting until "networkidle"
-, text 0
-c95rindertrad https://rindertrade.com/: 200, text 6518
-c95rindertrad https://www.rindertrade.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.rindertrade.com/", waiting until "networkidle"
-, text 0
-c95rindertrad https://rindertrade.com/faq: 404, text 67
-c95rindertrad https://rindertrade.com/rules: 404, text 67
-c95rindertrad https://rindertrade.com/trading-rules: 404, text 67
-c95rindertrad https://rindertrade.com/terms: 404, text 67
-c95rindertrad https://www.rindertrade.com/automation: 200, text 88
-c95rindertrad https://www.rindertrade.com/feedback: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.rindertrade.com/feedback", waiting until "networkidle"
-, text 0
-c95rindertrad https://www.rindertrade.com/funded: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.rindertrade.com/funded", waiting until "networkidle"
-, text 0
-c95rindertrad https://www.rindertrade.com/news: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.rindertrade.com/news", waiting until "networkidle"
-, text 0
-c95rindertrad https://www.rindertrade.com/pipvalues: 200, text 1863
-c95rindertrad https://www.rindertrade.com/terms-conditions: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.rindertrade.com/terms-conditions", waiting until "networkidle"
-, text 0
-c95traderscal https://traderscale.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://traderscale.com/", waiting until "networkidle"
-, text 0
-c95traderscal https://www.traderscale.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.traderscale.com/", waiting until "networkidle"
-, text 0
-c95traderscal https://traderscale.com/faq: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://traderscale.com/faq", waiting until "networkidle"
-, text 0
-c95traderscal https://traderscale.com/rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://traderscale.com/rules", waiting until "networkidle"
-, text 0
-c95traderscal https://traderscale.com/trading-rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://traderscale.com/trading-rules", waiting until "networkidle"
-, text 0
-c95traderscal https://traderscale.com/terms: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://traderscale.com/terms", waiting until "networkidle"
-, text 0
-c95traderscal https://help.traderscale.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://help.traderscale.com/", waiting until "networkidle"
-, text 0
-c95wefundtrad https://wefundtraders.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/
-Call log:
-  - navigating to "https://wefundtraders.com/", waiting until "networkidle"
-, text 0
-c95wefundtrad https://www.wefundtraders.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.wefundtraders.com/
-Call log:
-  - navigating to "https://www.wefundtraders.com/", waiting until "networkidle"
-, text 0
-c95wefundtrad https://wefundtraders.com/faq: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/faq
-Call log:
-  - navigating to "https://wefundtraders.com/faq", waiting until "networkidle"
-, text 0
-c95wefundtrad https://wefundtraders.com/rules: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/rules
-Call log:
-  - navigating to "https://wefundtraders.com/rules", waiting until "networkidle"
-, text 0
-c95wefundtrad https://wefundtraders.com/trading-rules: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/trading-rules
-Call log:
-  - navigating to "https://wefundtraders.com/trading-rules", waiting until "networkidle"
-, text 0
-c95wefundtrad https://wefundtraders.com/terms: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/terms
-Call log:
-  - navigating to "https://wefundtraders.com/terms", waiting until "networkidle"
-, text 0
-c95hyperfundi https://thehyperfunding.com/: 402, text 77
-c95hyperfundi https://www.thehyperfunding.com/: 402, text 77
-c95hyperfundi https://thehyperfunding.com/faq: 402, text 77
-c95hyperfundi https://thehyperfunding.com/rules: 402, text 77
-c95hyperfundi https://thehyperfunding.com/trading-rules: 402, text 77
-c95hyperfundi https://thehyperfunding.com/terms: 402, text 77
-c95kudofunded https://kudofunded.com/: 200, text 8600
-c95kudofunded https://www.kudofunded.com/: 200, text 8600
-c95kudofunded https://kudofunded.com/faq: 404, text 2659
-c95kudofunded https://kudofunded.com/rules: 200, text 0
-c95kudofunded https://kudofunded.com/trading-rules: 404, text 2659
-c95kudofunded https://kudofunded.com/terms: 404, text 2659
-c95kudofunded https://support.kudofunded.com/: 200, text 3154
-c95kudofunded https://kudofunded.com/challenges/: 200, text 5983
-c95kudofunded https://kudofunded.com/legal-documents/: 200, text 3698
-c95kudofunded https://kudofunded.com/wp-content/uploads/2026/07/KUDO-FUNDED-REFUND-POLICY_V1.1.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://kudofunded.com/wp-content/uploads/2026/07/KUDO-FUNDED-REFUND-POLICY_V1.1.pdf", waiting until "networkidle"
-, text 0
-c95kudofunded https://kudofunded.com/wp-content/uploads/2026/07/TERMS-OF-USE_V1.1.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://kudofunded.com/wp-content/uploads/2026/07/TERMS-OF-USE_V1.1.pdf", waiting until "networkidle"
-, text 0
-c95kudofunded https://kudofunded.com/wp-content/uploads/2026/06/Privacy-Policy-Kudo-Funded-June-2026.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://kudofunded.com/wp-content/uploads/2026/06/Privacy-Policy-Kudo-Funded-June-2026.pdf", waiting until "networkidle"
-, text 0
-c95kudofunded https://kudofunded.com/wp-content/uploads/2026/06/Refund-Policy-Kudo-Funded-June-2026.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://kudofunded.com/wp-content/uploads/2026/06/Refund-Policy-Kudo-Funded-June-2026.pdf", waiting until "networkidle"
-, text 0
-c95kudofunded https://kudofunded.com/wp-content/uploads/2026/06/Terms-of-Use-Kudo-Funded-June-2026.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://kudofunded.com/wp-content/uploads/2026/06/Terms-of-Use-Kudo-Funded-June-2026.pdf", waiting until "networkidle"
-, text 0
-c95mintacapit https://mintacapital.com/: 402, text 77
-c95mintacapit https://www.mintacapital.com/: 402, text 77
-c95mintacapit https://mintacapital.com/faq: 402, text 77
-c95mintacapit https://mintacapital.com/rules: 402, text 77
-c95mintacapit https://mintacapital.com/trading-rules: 402, text 77
-c95mintacapit https://mintacapital.com/terms: 402, text 77
-c95prestigefu https://prestigefunded.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prestigefunded.com/", waiting until "networkidle"
-, text 0
-c95prestigefu https://www.prestigefunded.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.prestigefunded.com/", waiting until "networkidle"
-, text 0
-c95prestigefu https://prestigefunded.com/faq: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prestigefunded.com/faq", waiting until "networkidle"
-, text 0
-c95prestigefu https://prestigefunded.com/rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prestigefunded.com/rules", waiting until "networkidle"
-, text 0
-c95prestigefu https://prestigefunded.com/trading-rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prestigefunded.com/trading-rules", waiting until "networkidle"
-, text 0
-c95prestigefu https://prestigefunded.com/terms: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://prestigefunded.com/terms", waiting until "networkidle"
-, text 0
-c95truefund https://truefund.io/: 200, text 320
-c95truefund https://www.truefund.io/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.truefund.io/
-Call log:
-  - navigating to "https://www.truefund.io/", waiting until "networkidle"
-, text 0
-c95truefund https://truefund.io/faq: 404, text 257
-c95truefund https://truefund.io/rules: 404, text 257
-c95truefund https://truefund.io/trading-rules: 404, text 257
-c95truefund https://truefund.io/terms: 404, text 257
-c95fundedguru https://funded.guru/: 404, text 0
-c95fundedguru https://www.funded.guru/: 404, text 0
-c95fundedguru https://funded.guru/faq: 404, text 28
-c95fundedguru https://funded.guru/rules: 404, text 28
-c95fundedguru https://funded.guru/trading-rules: 404, text 0
-c95fundedguru https://funded.guru/terms: 404, text 28
-c95primetimef https://primetimefunding.com/: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/
-Call log:
-  - navigating to "https://primetimefunding.com/", waiting until "networkidle"
-, text 0
-c95primetimef https://www.primetimefunding.com/: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.primetimefunding.com/
-Call log:
-  - navigating to "https://www.primetimefunding.com/", waiting until "networkidle"
-, text 0
-c95primetimef https://primetimefunding.com/faq: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/faq
-Call log:
-  - navigating to "https://primetimefunding.com/faq", waiting until "networkidle"
-, text 0
-c95primetimef https://primetimefunding.com/rules: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/rules
-Call log:
-  - navigating to "https://primetimefunding.com/rules", waiting until "networkidle"
-, text 0
-c95primetimef https://primetimefunding.com/trading-rules: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/trading-rules
-Call log:
-  - navigating to "https://primetimefunding.com/trading-rules", waiting until "networkidle"
-, text 0
-c95primetimef https://primetimefunding.com/terms: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/terms
-Call log:
-  - navigating to "https://primetimefunding.com/terms", waiting until "networkidle"
-, text 0
-c95primetimef https://intercom.help/: 200, text 7738
-c95rhodiumfx https://rhodiumfx.com/: 503, text 256
-c95rhodiumfx https://www.rhodiumfx.com/: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/faq: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/rules: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/trading-rules: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/terms: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/privacy-policy/: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/faq/: 503, text 256
-c95rhodiumfx https://rhodiumfx.com/terms-of-use/: 503, text 256
-c95thefundedp https://thefundedpro.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/
-Call log:
-  - navigating to "https://thefundedpro.com/", waiting until "networkidle"
-, text 0
-c95thefundedp https://www.thefundedpro.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.thefundedpro.com/
-Call log:
-  - navigating to "https://www.thefundedpro.com/", waiting until "networkidle"
-, text 0
-c95thefundedp https://thefundedpro.com/faq: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/faq
-Call log:
-  - navigating to "https://thefundedpro.com/faq", waiting until "networkidle"
-, text 0
-c95thefundedp https://thefundedpro.com/rules: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/rules
-Call log:
-  - navigating to "https://thefundedpro.com/rules", waiting until "networkidle"
-, text 0
-c95thefundedp https://thefundedpro.com/trading-rules: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/trading-rules
-Call log:
-  - navigating to "https://thefundedpro.com/trading-rules", waiting until "networkidle"
-, text 0
-c95thefundedp https://thefundedpro.com/terms: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/terms
-Call log:
-  - navigating to "https://thefundedpro.com/terms", waiting until "networkidle"
-, text 0
-c95warbux https://warbux.com/: 200, text 334
-c95warbux https://www.warbux.com/: 200, text 334
-c95warbux https://warbux.com/faq: 200, text 334
-c95warbux https://warbux.com/rules: 200, text 334
-c95warbux https://warbux.com/trading-rules: 200, text 334
-c95warbux https://warbux.com/terms: 200, text 334
-wrote prop7_render_c95livingoff4_n14.json.gz: 103 pages
+c4cyber https://cyberfunded.com/: 200, text 6433
+c4cyber https://cyberfunded.com/faq: 200, text 3484
+c4cyber https://cyberfunded.com/rules: 404, text 968
+c4cyber https://cyberfunded.com/trading-rules: 404, text 968
+c4cyber https://cyberfunded.com/terms: 200, text 59821
+c4cyber https://cyberfunded.com/pricing: 404, text 968
+c4cyber http://cyberfunded.com/faq/: 200, text 3484
+c4cyber https://cyberfunded.com/challenges: 200, text 3886
+c4cyber https://cyberfunded.com/complaints-policy/: 200, text 2934
+c4cyber https://cyberfunded.com/faq/: 200, text 3484
+c4cyber https://cyberfunded.com/legal-notice/: 200, text 3380
+c4cyber https://cyberfunded.com/privacy-policy/: 200, text 6799
+c4cyber https://cyberfunded.com/support: 200, text 2574
+c4cyber https://cyberfunded.com/terms-and-conditions/: 200, text 59821
+c4cyber http://cyberfunded.com/challenges: 200, text 3886
+c4cyber http://cyberfunded.com/complaints-policy/: 200, text 2934
+c4cyber http://cyberfunded.com/legal-notice/: 200, text 3380
+c4cyber http://cyberfunded.com/privacy-policy/: 200, text 6799
+c4cyber http://cyberfunded.com/support: 200, text 2574
+c4cyber http://cyberfunded.com/terms-and-conditions/: 200, text 59821
+c4cyber https://cyberfunded.com/challenges/: 200, text 3886
+c4cyber http://cyberfunded.com/challenges/: 200, text 3886
+c4cyber http://cyberfunded.com/faq: 200, text 3484
+c4foxx https://foxx-funded.com/: 200, text 9813
+c4foxx https://foxx-funded.com/faq: 200, text 6137
+c4foxx https://foxx-funded.com/rules: 200, text 6137
+c4foxx https://foxx-funded.com/trading-rules: 200, text 6137
+c4foxx https://foxx-funded.com/terms: 200, text 6137
+c4foxx https://foxx-funded.com/pricing: 200, text 6137
+c4foxx https://www.foxx-funded.com/aml-kyc-policy/: 200, text 2109
+c4foxx https://www.foxx-funded.com/faqs/: 200, text 14558
+c4foxx https://www.foxx-funded.com/fr/funded-account/: 200, text 9080
+c4foxx https://www.foxx-funded.com/payout/: 200, text 4192
+c4foxx https://www.foxx-funded.com/privacy-policy/: 200, text 4810
+c4foxx https://www.foxx-funded.com/refund-policy/: 200, text 2012
+c4foxx https://www.foxx-funded.com/terms-and-conditions/: 200, text 12031
+c4foxx https://www.foxx-funded.com/faq/: 200, text 6137
+c4foxx https://www.foxx-funded.com/rules/: 200, text 6137
+c4foxx https://www.foxx-funded.com/trading-rules/: 200, text 6137
+c4foxx https://www.foxx-funded.com/terms/: 200, text 6137
+c4foxx https://www.foxx-funded.com/pricing/: 200, text 6137
+c4foxx https://www.foxx-funded.com/fr/faqs/: 200, text 14817
+c4foxx https://www.foxx-funded.com/fr/payout/: 200, text 4642
+c4fxc https://fxcfunded.com/: 200, text 15372
+c4fxc https://fxcfunded.com/faq: 404, text 2098
+c4fxc https://fxcfunded.com/rules: 200, text 15014
+c4fxc https://fxcfunded.com/trading-rules: 200, text 15372
+c4fxc https://fxcfunded.com/terms: 404, text 2098
+c4fxc https://fxcfunded.com/pricing: 404, text 1951
+c4fxc https://fxcfunded.com/legal-documents/: 200, text 1927
+c4fxc https://fxcfunded.com/rules/: 200, text 15161
+wrote prop7_render_c4cyber_c4foxx_c4fxc.json.gz: 51 pages
