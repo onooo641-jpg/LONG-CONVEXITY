@@ -1,1 +1,1 @@
-firm:cfd99hypw pause:3 cap:40
+firm:cfdr4pfm pause:3 cap:20

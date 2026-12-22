@@ -1,1 +1,1 @@
-firm:cfd97ee firm:cfd97tfp firm:cfd97tex firm:cfd97lo4 pause:3 cap:25
+firm:cfdr4dir pause:3 cap:20
