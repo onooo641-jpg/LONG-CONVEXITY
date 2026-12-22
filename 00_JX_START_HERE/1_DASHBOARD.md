@@ -293,6 +293,14 @@ Earlier checks already passed:
    - **AIFO check (5 min):** in its free-trial MT5, Market Watch → right-click US100 → Specification → commission.
      $0 = AIFO adopted (~$25.9K/yr); $8/lot = out.
    - Skip Funded Squad ($6.4K/yr) and Hola (own pages blocked; the audit's version of its rules gives ~$4K/yr).
+   - **Checks only Jx can do (one batch, 22 Dec), with what each is worth:**
+     | Firm | What to look at | Why |
+     |---|---|---|
+     | CMC Funded | Free trial / sign-up: is Malaysia in the country list? US 100 (NDAQ100.cmc) commission | $29.5K/yr if allowed and $0; $13.6K (fails) at $8/lot |
+     | AIFO | Free-trial MT5: Market Watch → US100 → Specification → commission | $25.9K/yr at $0; out at $8/lot |
+     | Venus Funded | Free trial or checkout MT5: US100 commission; any VPS/VPN rule in its terms | $50.3K at $0, $26.4K at $8/lot (passes either way) |
+     | Propanium | propanium.com configurator set to $100K: price, profit target, max/daily drawdown, payout terms | only unpriced bot-friendly firm left |
+     | Optional | Rules page of any blocked MT5 firm (Traderscale, Hyper Funding, Minta, The Funded Pro) | unknown: priced same day if pasted |
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
    during US summer time).
    Options:
