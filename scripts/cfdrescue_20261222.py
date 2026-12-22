@@ -28,7 +28,8 @@ _G = {}
 CAPS = {
     "Lark Beta Build 001 100K": (.01, .01),                                      # 1% max risk per trade, all stages
     "Blueberry 1-Step Classic 100K [flag]": (.02, .0125),
-    "Blueberry 1-Step Classic 100K official": (.02, .0125),                        # funded 1.5% per trade idea, live hard breach
+    "Blueberry 1-Step Classic 100K official": (.02, .0125),
+    "Blueberry 1-Step Classic 100K official lev8": (.02, .0125),                        # funded 1.5% per trade idea, live hard breach
     "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),       # 2% max risk per idea
     "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),
     "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (.015, .015),
@@ -46,6 +47,13 @@ def fails():
         for ln in open(f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"):
             n, fam, T, f, k = ln.rstrip("\n").split("|")
             ch[n] = ((fam, int(T)), float(f), int(k))
+        import pandas as pd
+        _tf = pd.read_csv("data/public/cfdlever_us100_eaquote_path.csv", usecols=["rule", "h2"])
+        ok = set(_tf.rule[_tf.h2 == 0])
+        for n, ((fam, T), f, k) in list(ch.items()):    # CFDRESCUE2 setting rule: no tick data -> bot setting
+            if f"{fam}{T}" not in ok:
+                print(f"NOTE: {n}: Stage A choice {fam}{T} f{f} k{k} has no tick data; grid at the bot setting OD575 f0.125 k8")
+                ch[n] = (("OD", 575), 0.125, 8)
         return {n: F4.BATCH[b][n] for n in ch}, ch
     allp = dict(P0)
     for k, d in F4.BATCH.items():

@@ -279,13 +279,25 @@ BATCH = {
         "Audacity Ability One 100K official": (dict(size=K, fee=549.0, evals=[ev(.10, .03, .06)],
                                          funded=fu(.03, .06, ("every", 14), split=.75, cons=.5)), 8, .01, "official; index leverage unread"),
     },
+    "21": {
+        # CFDRESCUE2 (docs/PREREG_CFDRESCUE2_20261222.md).
+        "Audacity Ability Challenge 2-Step 100K official": (dict(size=K, fee=549.0, refund_after=1,
+                                         evals=[ev(.10, .075, .15, min_days=4), ev(.05, .05, .10, min_days=4)],
+                                         funded=fu(.05, .10, ("every", 14), first=14, split=.75)), 8, .01,
+                                         "official; index leverage unread (sizing 8); EAs self-developed only"),
+        "Blueberry 1-Step Classic 100K official lev8": (dict(size=K, fee=605.0, evals=[{**ev(.10, .04, .06, min_days=3), "min_pd": 3, "pd_pct": .005}],
+                                         funded=fu(.04, .06, ("every", 14), min_days=3)), 8, .01,
+                                         "official; sizing 0.8 x 1:10; EAs self-built + approval"),
+        # + FXIFY Pass Now Pay Later 1-Step 100K (batch 16 rules), added below
+    },
 }
+BATCH["21"]["FXIFY Pass Now Pay Later 1-Step 100K"] = BATCH["16"]["FXIFY Pass Now Pay Later 1-Step 100K"]
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
