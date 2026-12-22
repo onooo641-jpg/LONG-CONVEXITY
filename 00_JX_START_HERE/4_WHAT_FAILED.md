@@ -75,3 +75,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
   TrueFund, Funded Guru, Rhodium FX, The Funded Pro, Warbux, Primetime Funding, OnePass Trader, Funding Rock (2nd try).
 - Partly read: Hola Prime (own pages return "too many requests"; priced from the outside audit's rules, ~$4K/yr),
   Propanium (100K price and limits only inside its configurator).
+| In-house / non-MT5 platform CFD firms | 22 Dec 2026 | PropHelix Odyssey priced: loses. CMC Funded Classic: $8.7K/yr (under the bar). Out unpriced: Zonex (crypto), The Trade Market (futures), PropExOne (prediction markets), Falcon, Funded Mission, Monetro, Forge (bots banned), Core and Pivex (Match-Trader, no API stated), TradeApp, JoinX, LivX, Athena, Siegpath, Nedoxe, Planet4Fun (own platform, no API), Yodoya (brand new, $0 ever paid, 0.09% fee), FundMyTrading and Daycano (40% best-day rule), MyPropCapital (no API stated). |

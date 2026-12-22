@@ -176,3 +176,15 @@ only if its platform has an API (or EA host) AND its rules allow automation.
   account; identical trades, shared EA and VPS not breaches; rules in the batch comment) and **PropHelix Odyssey**
   (`CFDF4_BATCH=11`; TradeLocker; automation "where the product rules allow it" = risk). Same grid, choice and gates.
   CMC context runs: reward-stage limits 5/10, and `CFDF5_COMM_USD=8` in Stage B if it passes.
+**Addendum H result.** Stage A (`docs/jx_runs/cfdfirms4_b10_20261222.txt`): CMC Classic 100K SIMILAR $18,064 (flip
+median $8,632, real 92nd pct), Classic with reward 5/10 $38,229 (context), **Direct 100K SIMILAR $35,107 on $3,594, flip
+median $16,309, real 100th pct**. PropHelix Odyssey FAIL (−$333/yr, `_b11_`).
+Stage B, current engine (`docs/jx_runs/cfdfirms5_cmc_us100_20261222.txt`, re-run identical):
+- **CMC Funded Direct 100K: 2024-26 $29,465, 2021-23 $36,561, 2016-20 $24,114, cash $4,792; first payout median 58
+  days (90%: 188), fees by then $1,797, median first payout $4,500, never paid 0%. PASS on paper (≥$10K, ratio 6.1).**
+- Classic 100K: $8,711 (2024-26) → below the $10K bar on the current engine: FAIL.
+- Classic with reward 5/10 (context): no pass in 2024-26 on ticks with its chosen setting (OD590), only fees.
+At $8/lot commission (`..._comm8_...`): Direct $13,641 / $15,370 / $2,610, cash $9,649 (ratio 1.4: fails the ratio).
+Rules gate: 6 modelled, 12 ok, 4 risk (country list, Direct price, commission, reward-stage limits), 0 unknown.
+Mechanical fix: `cfdboost.first_pay` returned a crash on a program that never pays; now returns NaN / 100% unpaid.
+Before money: the bot must be ported to CMC's Trader API (Match-Trader platform), and the four risks read.

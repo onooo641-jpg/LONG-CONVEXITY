@@ -34,6 +34,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | Hola Prime 1-Step Fly ❌⚠ | CFD | 28,198 (4,117 if the audit's rules are right) | 9,047 | 12,427 | 2.3x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 26,243 | 18,515 | **2,664** | **9.9x** | 65 / 212 | 1,332 | 3,066 | 0% |
 | **Venus Funded 1-Step** 🆕 (22 Dec) | CFD | **50,308** ($26.4K if $8/lot commission) | 39,670 | **1,350** | **37x** | 65 / 195 | 450 | 5,662 | 2% |
+| **CMC Funded Direct 100K** 🆕 (22 Dec) ⚠ needs a bot port (Trader API) | CFD | **29,465** ($13.6K if $8/lot commission) | 24,114 | 4,792 | 6.1x | 58 / 188 | 599 | 4,500 | 0% |
 | **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
@@ -66,7 +67,9 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   its terms page is dead, commission unread: start with ONE account. Out: Falcon (bots banned), Funded Traders Pro
   (looks fake), EverFunded (35% best-day rule, too little), NEOM (no US100), iFunds (too small), and ~60 more on
   platform (no MT5), bot bans or blocked sites. Non-MT5 retry (22 Dec): Funded Right and Wilson Blanc (cTrader) fail
-  (−$900/yr: indices only 1:10); no cTrader bot needed for now.
+  (−$900/yr: indices only 1:10); no cTrader bot needed for now. In-house platforms (22 Dec): **CMC Funded Direct passes on
+  paper** ($29.5K/yr on $4.8K; API and bots allowed in writing; needs a bot port to its Trader API; country list,
+  price, commission and funded limits being read). PropHelix fails; the rest have no API, ban bots or are not CFD.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
   paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses
@@ -283,6 +286,8 @@ Earlier checks already passed:
      - ~~FunderPro Classic~~: out ($7/lot index commission, official).
      - **Venus Funded 1-Step 100K (new, 22 Dec):** $50.3K/yr on $1.35K cash ($26.4K if $8/lot), $450. Highest $/yr per
        dollar of cash, but young firm (2024), jurisdiction undisclosed: one account only to start.
+     - **CMC Funded Direct 100K (new, 22 Dec):** $29.5K/yr on $4.8K, first payout ~58 days. Not buyable yet: the bot has
+       to be rewritten for its Trader API first (I do that once its open rules are read).
    - **AIFO check (5 min):** in its free-trial MT5, Market Watch → right-click US100 → Specification → commission.
      $0 = AIFO adopted (~$25.9K/yr); $8/lot = out.
    - Skip Funded Squad ($6.4K/yr) and Hola (own pages blocked; the audit's version of its rules gives ~$4K/yr).

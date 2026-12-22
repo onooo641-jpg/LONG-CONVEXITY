@@ -2716,3 +2716,14 @@ FTSE −0.364, Nikkei −0.330, nearly every year negative. Not a second daily t
 loss, 95%, payouts every 14 days, no consistency, EAs allowed, all countries. Current engine: $50.3K/yr 2024-26 on $1.35K
 cash, positive in 2016-20 and 2021-23 too; $26.4K if indices carry $8/lot. Rules gate 0 unknown, 3 risk. Firm is young
 (2024) with an unnamed jurisdiction and a dead terms page: start with one account. Re-run identical.
+
+## CFDFIRMS5 Addendum H: in-house / non-MT5 platform firms (22 Dec 2026)
+Jx asked to check the ~30 firms set aside for platform. A firm qualifies only if its platform can run the bot (API or EA
+host) and its rules allow automation. **CMC Funded** (operated by True North Tech, Dubai, "in conjunction with CMC
+Markets"; Match-Trader with a Trader API; API, EAs, bots, copiers, VPS, identical trades all allowed in writing; no
+consistency or best-day rule; rewards every 24 h): **Direct 100K passes on paper, $29.5K/yr (2024-26) on $4.8K cash,
+$36.6K in 2021-23, $24.1K in 2016-20, first payout median 58 days, never paid 0%.** $13.6K if its unpublished index
+commission is $8/lot. Classic 100K fails on the current engine ($8.7K). PropHelix Odyssey fails. The rest are out
+(crypto/futures/prediction-market firms, bot bans, own platforms with no API, Yodoya brand new with $0 ever paid).
+Open before money: country list, Direct price, commission, reward-stage limits (render queued), and a port of the bot
+to CMC's Trader API. Figures: FIGURES_LEDGER row "CFDFIRMS5 CMC Funded Direct 100K".
