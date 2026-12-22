@@ -77,10 +77,10 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
             jf = at(tk, tf)
             k = jf if jf is not None else len(tk) - 1
             qq = tk[k, 2] if d > 0 else tk[k, 1]
-            return dict(pts=(qq - px) * d, kind="close", lim=filled)
+            return dict(pts=(qq - px) * d, kind="close", lim=filled, _fi=fi, _px=px, _xt=tk[k, 0])
         qq = tk[jh, 2] if d > 0 else tk[jh, 1]
         if d * (qq - sl) <= 0 or d * (qq - tp) >= 0:
-            return dict(pts=(qq - px) * d, kind="min1", lim=filled)
+            return dict(pts=(qq - px) * d, kind="min1", lim=filled, _fi=fi, _px=px, _xt=tk[jh, 0])
         j = jh + 1
     t, a, b = tk[j:, 0], tk[j:, 1], tk[j:, 2]
     trig = b if d > 0 else a
@@ -106,16 +106,47 @@ def replay3(tr: dict, tk: np.ndarray, entry: str, H) -> dict:
             ev.append((tk[jx, 0], tk[jx, 2] if d > 0 else tk[jx, 1], "soft"))
             break
     if ev:
-        _, pr, kind = min(ev, key=lambda x: (x[0], x[2] != "hard"))
-        return dict(pts=(pr - px) * d, kind=kind, lim=filled)
+        tx, pr, kind = min(ev, key=lambda x: (x[0], x[2] != "hard"))
+        return dict(pts=(pr - px) * d, kind=kind, lim=filled, _fi=fi, _px=px, _xt=tx)
     jf = at(tk, tf)
     k = jf if jf is not None else len(tk) - 1
     qq = tk[k, 2] if d > 0 else tk[k, 1]
-    return dict(pts=(qq - px) * d, kind="close", lim=filled)
+    return dict(pts=(qq - px) * d, kind="close", lim=filled, _fi=fi, _px=px, _xt=tk[k, 0])
+
+
+def path_ext(tr, tk, r):
+    """CFDTICKPATH: worst and best open P&L (points, closing-side quote: BID for a long, ASK for a short) from the fill
+    tick to the exit tick inclusive, as the platform shows floating P&L. NaN when the trade has no tick fill."""
+    if "_fi" not in r:
+        return np.nan, np.nan
+    d, fi, px, xt = tr["d"], r["_fi"], r["_px"], r["_xt"]
+    j = int(np.searchsorted(tk[:, 0], xt, side="right"))
+    q = tk[fi:max(j, fi + 1), 2] if d > 0 else tk[fi:max(j, fi + 1), 1]
+    pl = (q - px) * d
+    return float(max(-pl.min(), 0.0)), float(max(pl.max(), 0.0))
 
 
 def _replay_as_lat(tr, tk, lat):
-    return replay3(tr, tk, *VAR[int(lat)])
+    r = replay3(tr, tk, *VAR[int(lat)])
+    if os.environ.get("CFDTICKPATH"):
+        r["mae"], r["mfe"] = path_ext(tr, tk, r)
+    return {k: v for k, v in r.items() if not k.startswith("_")}
+
+
+def load_dr4(t):
+    """Per variant: (date, T, h2) -> (d, tick-minus-bar R[, tick worst open R, tick best open R]). The last two only with
+    CFDTICKPATH set and a table that has the mae_/mfe_ columns (docs/PREREG_CFDTICKPATH_20261222.md)."""
+    t = t.rename(columns=lambda c: c.replace(".", "_"))
+    path = bool(os.environ.get("CFDTICKPATH"))
+    out = {}
+    for v in VAR:
+        nm = vname(v).replace(".", "_")
+        has = path and f"mae_{nm}" in t
+        out[vname(v)] = {(r.date, int(r.T), int(r.h2)):
+                         ((int(r.d), float((getattr(r, f"pts_{nm}") - r.m_pts) / r.S))
+                          + ((float(getattr(r, f"mae_{nm}") / r.S), float(getattr(r, f"mfe_{nm}") / r.S)) if has else ()))
+                         for r in t.itertuples()}
+    return out
 
 
 def summary(out: str, parts: list[str]) -> None:
@@ -126,6 +157,9 @@ def summary(out: str, parts: list[str]) -> None:
         cols[f"pts_L{k}"] = f"pts_{vname(v)}"
         cols[f"kind_L{k}"] = f"kind_{vname(v)}"
         cols[f"lim_L{k}"] = f"lim_{vname(v)}"
+        if f"mae_L{k}" in f:
+            cols[f"mae_L{k}"] = f"mae_{vname(v)}"
+            cols[f"mfe_L{k}"] = f"mfe_{vname(v)}"
     f = f[keep + list(cols)].rename(columns=cols).reset_index(drop=True)
     f.to_csv(out, index=False)
     stats(f)

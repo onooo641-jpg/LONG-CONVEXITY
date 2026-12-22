@@ -55,8 +55,7 @@ def main():
     BO.setup()
     t = pd.read_csv(L.OUT_CSV)
     t["T"] = t.rule.str[2:].astype(int)
-    L._G["dr4"] = {L.vname(v): {(r.date, int(r.T), int(r.h2)): (int(r.d), float((getattr(r, f"pts_{L.vname(v).replace('.', '_')}") - r.m_pts) / r.S))
-                                for r in t.rename(columns=lambda c: c.replace(".", "_")).itertuples()} for v in L.VAR}
+    L._G["dr4"] = L.load_dr4(t)
     T2._G["H"] = None
     CI.leg = lambda *a: T2._tick_on(T2.leg_cs, *a)
     L._G["best"] = {ln.strip().split("|")[1]: ast.literal_eval(ln.strip().split("|")[2])

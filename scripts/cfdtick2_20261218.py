@@ -11,6 +11,8 @@ import multiprocessing as mp
 import sys
 from pathlib import Path
 
+import os
+
 import numpy as np
 import pandas as pd
 
@@ -234,6 +236,13 @@ def _tick_on(base, arrs, e0, last, px, d, S, k, h1):
         g["pts"] = g["pts"] + v[1] * S
         g["xp"] = px + d * g["pts"]
         g["mae"] = max(g["mae"], -g["pts"])
+        if len(v) > 2 and np.isfinite(v[2]):          # CFDTICKPATH: open P&L extremes from the tick path
+            mode = os.environ.get("CFDTICKPATH")
+            tm, tb = v[2] * S, v[3] * S
+            if mode == "replace":
+                g["mae"], g["mfe"] = max(tm, -g["pts"], 0.0), max(tb, g["pts"], 0.0)
+            elif mode == "max":
+                g["mae"], g["mfe"] = max(g["mae"], tm), max(g["mfe"], tb)
     return g
 
 FINAL = {"Finotive 1-Phase 100K": "C1.25", "FunderPro Classic 100K": "C1.5"}   # CFDTICK2 step-2 adoptions; others A1

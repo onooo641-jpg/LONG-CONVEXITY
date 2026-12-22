@@ -1,0 +1,31 @@
+# PREREG CFDTICKPATH (2026-12-22): open-P&L extremes from the tick path, not from NQ bars
+
+**Question (from an outside audit Jx pasted, 2026-12-22):** the CFD book engine takes each trade's P&L from the US100
+tick replay (bot quote rule), but its worst and best open P&L during the trade (MAE/MFE) still come from NQ 1-minute
+bars (`cfdtick2._tick_on` only widens MAE when the tick loss is bigger). Firm rules on floating loss, daily loss on
+equity and equity-trailing drawdowns read MAE/MFE. Do the account figures change when MAE/MFE come from the ticks?
+
+**Data:** the CFDQUOTE tick replay again (Dukascopy US100 ticks 2024-01..2026-10, same trades, quote rule `prev`),
+workflow `.github/workflows/cfdtickpath.yml`, which also writes, per trade and entry variant, `mae_`/`mfe_` = worst and
+best open P&L in points on the closing-side quote (BID long, ASK short) from the fill tick to the exit tick inclusive
+(`cfdlever.path_ext`). Output `data/public/cfdlever_us100_eaquote_path.csv` (derived per-trade table only).
+Check: its `pts_A1` must equal the current quote table (same trades, same exits); else no verdict.
+
+**Decision times:** unchanged from CFDBOOK. MAE/MFE are only read by the account simulator for breaches and trailing
+floors of that same trade; nothing selects, sizes or merges trades on them.
+
+**Rule:** `CFDTICKPATH=replace`: for a trade with tick coverage, MAE = max(tick worst, loss), MFE = max(tick best, gain)
+(times the trade's S ratio, as the P&L adjustment). `CFDTICKPATH=max`: max of bar and tick extremes (conservative).
+Trades without tick coverage keep the bar values. Costs, settings, windows: as CFDBOOK (cost x1, current settings).
+
+**Runs:** `CFDTICKPATH=replace` and `=max` with `CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv
+uv run python -u -m scripts.cfdbook_20261221`, plus the unchanged run (no CFDTICKPATH; regression: must equal
+`docs/jx_runs/cfdbook_20261221.txt`, verified identical before this file).
+
+**Decision:** per account, the dashboard figure becomes the lower of the current and the `replace` 2024-26 $/yr (cash:
+the higher). A change of more than 10% in any account's 2024-26 $/yr is reported to Jx as a model error, with the
+cause. `max` is context. Re-run once; must be identical.
+
+**Wording (adopted now, no test needed):** "real fills" on the dashboard means: tick-replayed fills (each trade replayed
+on Dukascopy US100 ticks with the bot's quote rule), not broker statements. Broker behaviour is checked only by a live
+MT5 demo.
