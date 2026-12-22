@@ -1,0 +1,24 @@
+CFDFIRMS3: 2 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: FXC Funded Two Phase 100K (lev 20, risk 1.00%); Alpha Forex Capital Pro One Phase 100K [funded rules assumed] (lev 8, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FXC Funded Two Phase 100K                                    OD600 f0.15  k8  |    5,377   23,534    8,189   5,508    1.5      786    7,612 | FAIL C4 (rules read)
+Alpha Forex Capital Pro One Phase 100K [funded rules assumed]   OD575 f0.125 k8  |   25,767   43,346   45,005   2,745   16.4   20,909   32,961 | SIMILAR (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Alpha Forex Capital Pro One Phase 100K [funded rules assumed]  31.9  16.1  35.6  19.4  31.1  50.6  48.3  37.5  76.0  31.0  -4.0   losing years 1
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Alpha Forex Capital Pro One Phase 100K [funded rules assumed] f0.125 k8 22,228; f0.1 k8 13,436; f0.15 k8 7,207; f0.125 k6 9,850
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Alpha Forex Capital Pro One Phase 100K [funded rules assumed] real   45,005  flip median   23,114  real pctile 98%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Alpha Forex Capital Pro One Phase 100K [funded rules assumed]   45,005 cash  2,745 ratio  16.4 fee   549  flagged
+  FAIL (1): FXC Funded Two Phase 100K C4
+
+Counts: SIMILAR 1, PASS 0, FAIL 1 of 2

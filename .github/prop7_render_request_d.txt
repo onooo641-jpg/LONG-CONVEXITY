@@ -1,1 +1,1 @@
-firm:c4ngen pause:3 cap:25
+firm:c4afc2 pause:3 cap:20
