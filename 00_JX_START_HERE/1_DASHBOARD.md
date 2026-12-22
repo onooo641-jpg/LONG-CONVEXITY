@@ -34,9 +34,9 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | Hola Prime 1-Step Fly ❌⚠ | CFD | 28,198 (4,117 if the audit's rules are right) | 9,047 | 12,427 | 2.3x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 26,243 | 18,515 | **2,664** | **9.9x** | 65 / 212 | 1,332 | 3,066 | 0% |
 | **Venus Funded 1-Step** 🆕 (22 Dec) | CFD | **50,308** ($26.4K if $8/lot commission) | 39,670 | **1,350** | **37x** | 65 / 195 | 450 | 5,662 | 2% |
-| **CMC Funded Direct 100K** 🆕 (22 Dec) ⚠ needs a bot port (Trader API) | CFD | **29,465** ($13.6K if $8/lot commission) | 24,114 | 4,792 | 6.1x | 58 / 188 | 599 | 4,500 | 0% |
+| **CMC Funded Direct 100K** 🆕 (22 Dec, official $549) ⚠ needs a bot port (Trader API) | CFD | **29,971** ($14.3K if $8/lot commission: fails) | 24,734 | 4,392 | 6.8x | 58 / 188 | 1,647 | 4,500 | 0% |
 | Alpha Forex Capital 1-Phase 🆕 ⛔ payout-risk warning signs, not recommended | CFD | 39,418 | 25,767 | 3,294 | 12x | 69 / 190 | 1,098 | 4,207 | 2% |
-| **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
+| **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot; EAs allowed on all its own pages) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |

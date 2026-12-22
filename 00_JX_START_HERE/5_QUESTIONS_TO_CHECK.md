@@ -6,8 +6,8 @@ A screenshot is enough for every item. Each firm is priced the same day. No supp
 
 | # | Firm | Where | What to look at | What it's worth |
 |---|---|---|---|---|
-| 1 | **CMC Funded** (cmcmarketsfunded.com) | Sign-up country list; Match-Trader demo → **US100cash** → instrument info | 1. Is **Malaysia** allowed? 2. US100cash **commission** (per side or round trip) and contract size | $29.5K/yr if allowed and $0. Fails at $8/lot ($13.6K). |
-| 2 | **AIFO** (aifo.com) | Free-trial MT5: Market Watch → right-click **US100** → **Specification** | Commission line, contract size | $25.9K/yr at $0. Out at $8/lot. |
+| 1 | **CMC Funded** (cmcmarketsfunded.com) | Sign-up country list; Match-Trader demo → **US100cash** → instrument info | 1. Is **Malaysia** allowed? 2. US100cash **commission** (per side or round trip) and contract size | $30.0K/yr (official $549 fee) if allowed and $0. Fails at $8/lot ($14.3K). Hint: its privacy policy says it runs support desks in Malaysia. |
+| 2 | **AIFO** (aifo.com) | Free-trial MT5: Market Watch → right-click **US100** → **Specification** | Commission line, contract size | $25.9K/yr at $0. Out at $8/lot. EAs: allowed on its EA page, homepage and rules page (the "automated means" line in its terms is about scraping the website). |
 | 3 | **Venus Funded** (venusfunded.com) | Free trial or MT5 after checkout (same steps) | 1. US100 commission 2. US100 margin/leverage | $50.3K/yr at $0, $26.4K at $8/lot. Passes either way. Run the bot on your own PC there (its rule: one household / one IP per trader). |
 
 ## B. Only if its website comes back

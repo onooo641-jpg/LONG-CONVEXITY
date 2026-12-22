@@ -1,0 +1,23 @@
+CFDFIRMS3: 1 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: CMC Funded Direct 100K $549 (lev 20, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+CMC Funded Direct 100K $549                                  OD575 f0.125 k8  |   24,734   36,988   35,508   3,294   10.8   23,735   30,805 | SIMILAR (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  CMC Funded Direct 100K $549                                 21.8  26.4  24.0  27.7  22.2  42.0  33.9  37.9  59.2  19.9   3.3   losing years 0
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  CMC Funded Direct 100K $549                                f0.125 k8 22,670; f0.1 k8 6,034; f0.15 k8 10,026; f0.125 k6 12,441
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  CMC Funded Direct 100K $549                                real   35,508  flip median   16,945  real pctile 100%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR CMC Funded Direct 100K $549                                  35,508 cash  3,294 ratio  10.8 fee   549  rules read
+  FAIL (0): 
+
+Counts: SIMILAR 1, PASS 0, FAIL 0 of 1

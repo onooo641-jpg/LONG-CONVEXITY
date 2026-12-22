@@ -316,3 +316,9 @@ Direct at $149/$249/$349/$549 for 10K/25K/50K/100K; batch 10 assumed $599. Same 
 Also checked on official pages after Jx's fifth outside review: AIFO's EA page, homepage and rules page all say EAs are
 allowed on 1-Step and 2-Step and their funded accounts; the "automated means" clause in its T&C (8.5.6) is about scraping
 the website, not trading. No conflict. Its "no identical strategies across different accounts" line stands (one account).
+
+**Batch 18 result.** CMC Funded Direct 100K at $549: Stage A $35,508 (cash $3,294, ratio 10.8, SIMILAR). Stage B ticks
+$0 commission: 2024-26 $29,971, 2021-23 $36,988, 2016-20 $24,734, cash $4,392, first payout 58 / 188 days, 0% never paid
+(re-run identical). At $8/lot: $14,268 / $15,961 / $3,319, cash $8,749 (ratio 1.6: fails the bar). Unchanged open points:
+Malaysia (no restricted list readable; its privacy policy names support desks in Malaysia, which points to yes but is not
+proof), US100 commission, and a bot port to its Trader API.
