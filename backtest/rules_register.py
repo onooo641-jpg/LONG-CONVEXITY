@@ -1271,18 +1271,18 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
     "coordination_other_people": ("ok", CMC, "Only Jx trades; giving another person the login or API token is banned."),
     "hedging_cross_account_firm_user": ("ok", CMC, "Banned only as a scheme where one side's loss buys the other's pass; "
         "'positions that happen to be opposite is not enough'. The bot never trades opposite (poslink)."),
-    "account_caps": ("modelled", CMC, "One account priced; identical trades, shared EA, shared IP are 'never a breach on "
-                     "their own' (8.5)."),
+    "account_caps": ("modelled", CMC, "One account priced. Terms 3.12-3.13: more than one account allowed, no limit on "
+                     "number or total size at present; identical trades, shared EA, shared IP 'never a breach on their own' (8.5)."),
     "purchase_limits_availability": ("ok", CMC, "On sale; Classic $99-$499 shown."),
-    "fees_price_reset_activation": ("risk", CMC, "Direct 100K price not captured: $599 assumed (Classic 100K $499). Fee "
-                                    "refunded at pass (modelled at the 1st payout)."),
+    "fees_price_reset_activation": ("modelled", CMC + " /articles", "Direct 100K $549 official ($599 used in the run: "
+                                    "conservative). Fee refunded at pass (modelled at the 1st payout)."),
     "commission": ("risk", CMC, "'Commission, a price markup on some symbols and holding costs apply', amounts not "
                    "published: $0 $29.5K/yr; $8/lot RT $13.6K (ratio under 2)."),
     "eval_target_drawdown": ("modelled", CMC, "Direct: 10% target, 6% fixed max loss."),
     "eval_consistency_min_days_time_limit": ("modelled", CMC, "3 minimum trading days; no time limit; no consistency."),
     "daily_loss_limit": ("modelled", CMC, "4% of start-of-day equity, on equity (open loss counts)."),
-    "funded_drawdown_lock": ("risk", CMC, "Both routes 'lead to the same reward stage'; its limits are not stated. "
-                             "Modelled 4% / 6% (Direct's own)."),
+    "funded_drawdown_lock": ("modelled", "Programme Rules PDF s.7 (data/public/cmc_funded_pdfs.txt.gz)", "'The same daily "
+                             "and maximum loss limits apply in the Reward Stage': Direct 4% daily / 6% fixed, never moves."),
     "payout_rules": ("modelled", CMC, "Reward request from $50 once every rolling 24 h, 80%; no consistency, best-day, "
                      "profitable-day or win-rate test; 'gambling' is not a reason to refuse (11.9)."),
     "scaling_plan_contract_caps": ("modelled", CMC, "Leverage 1:10-1:500 same price; positions ≤70% of capacity "

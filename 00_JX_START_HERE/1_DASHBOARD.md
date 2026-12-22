@@ -69,7 +69,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   platform (no MT5), bot bans or blocked sites. Non-MT5 retry (22 Dec): Funded Right and Wilson Blanc (cTrader) fail
   (−$900/yr: indices only 1:10); no cTrader bot needed for now. In-house platforms (22 Dec): **CMC Funded Direct passes on
   paper** ($29.5K/yr on $4.8K; API and bots allowed in writing; needs a bot port to its Trader API; country list,
-  price, commission and funded limits being read). PropHelix fails; the rest have no API, ban bots or are not CFD.
+  its PDFs confirm the funded limits, $549 price, no account limit;
+  open: country list and index commission, both visible in its free trial). PropHelix fails; the rest have no API, ban bots or are not CFD.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
   paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses
@@ -287,7 +288,8 @@ Earlier checks already passed:
      - **Venus Funded 1-Step 100K (new, 22 Dec):** $50.3K/yr on $1.35K cash ($26.4K if $8/lot), $450. Highest $/yr per
        dollar of cash, but young firm (2024), jurisdiction undisclosed: one account only to start.
      - **CMC Funded Direct 100K (new, 22 Dec):** $29.5K/yr on $4.8K, first payout ~58 days. Not buyable yet: the bot has
-       to be rewritten for its Trader API first (I do that once its open rules are read).
+       to be rewritten for its Trader API first. Open: is Malaysia on its country list, and the US 100 (NDAQ100.cmc)
+       commission. Both show in its free trial / sign-up. No limit on accounts.
    - **AIFO check (5 min):** in its free-trial MT5, Market Watch → right-click US100 → Specification → commission.
      $0 = AIFO adopted (~$25.9K/yr); $8/lot = out.
    - Skip Funded Squad ($6.4K/yr) and Hola (own pages blocked; the audit's version of its rules gives ~$4K/yr).

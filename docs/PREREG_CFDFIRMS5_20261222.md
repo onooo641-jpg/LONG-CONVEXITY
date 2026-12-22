@@ -188,3 +188,10 @@ At $8/lot commission (`..._comm8_...`): Direct $13,641 / $15,370 / $2,610, cash 
 Rules gate: 6 modelled, 12 ok, 4 risk (country list, Direct price, commission, reward-stage limits), 0 unknown.
 Mechanical fix: `cfdboost.first_pay` returned a crash on a program that never pays; now returns NaN / 100% unpaid.
 Before money: the bot must be ported to CMC's Trader API (Match-Trader platform), and the four risks read.
+**CMC legal PDFs read (fetch job `ucmcpdf`, `data/public/cmc_funded_pdfs.txt.gz`):** Programme Rules s.7 "The same
+daily and maximum loss limits apply in the Reward Stage" (Direct 4% / 6%: as modelled; Classic 5% / 10%: the context row,
+which on the current engine never passed in 2024-26 with its pre-registered setting OD590 — tick R of OD590 is +0.28 /
++0.04 / −0.14 a trade in 2024 / 25 / 26, so not a bug; Classic stays FAIL). Direct 100K costs $549 (run used $599:
+conservative). No limit on number of accounts or total size (Terms 3.12-3.13); no maximum Reward; no scaling plan.
+Commission "as shown on the Platform"; Restricted Jurisdictions list "published on the Website" (not at the URLs tried).
+Rules gate now: 8 modelled, 12 ok, 2 risk (country list, commission), 0 unknown.
