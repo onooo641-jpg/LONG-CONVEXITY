@@ -1,0 +1,20 @@
+CFDFIRMS3: 4 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Plutus Two-Step 100K [3rd-party] (lev 8, risk 1.00%); Plutus Freedom 100K [3rd-party] (lev 8, risk 1.00%); Minta 2-Step 100K [3rd-party] (lev 8, risk 1.00%); The Funded Pro 2-Step 100K [3rd-party] (lev 8, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Plutus Two-Step 100K [3rd-party]                            ORB615 f0.15  k3  |    4,513    7,265    1,025   3,850    0.3     -978     -714 | FAIL C2,C3,C4 (flagged)
+Plutus Freedom 100K [3rd-party]                             ODT630 f0.125 k2  |   -1,874   -2,919   11,700  11,997    1.0    1,285    6,838 | FAIL C1,C4 (flagged)
+Minta 2-Step 100K [3rd-party]                               ODF615 f0.15  k6  |    9,733   21,220   -2,721  13,692   -0.2   20,249   -1,184 | FAIL C3,C4 (flagged)
+The Funded Pro 2-Step 100K [3rd-party]                      ODF615 f0.125 k6  |    7,041   15,298   -2,794   9,750   -0.3   14,604   -2,601 | FAIL C3,C4 (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (4): Plutus Freedom 100K [3rd-party] C1,C4; Plutus Two-Step 100K [3rd-party] C2,C3,C4; Minta 2-Step 100K [3rd-party] C3,C4; The Funded Pro 2-Step 100K [3rd-party] C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 4 of 4

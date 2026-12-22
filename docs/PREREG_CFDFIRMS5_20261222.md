@@ -210,3 +210,6 @@ Priced now as `CFDF4_BATCH=12`, all flagged third-party, index leverage unverifi
 $5/lot runs as `CFDF5_COMM_USD=5` in Stage B. Same grid, choice and gates. A pass here is "on paper, third-party": no
 purchase before the official pages pass the rules gate (render queued for Plutus, Trio, Minta, Moneta, Equity Edge, The
 Funded Pro, Texaris, Living Off 4x).
+**Addendum I result** (`docs/jx_runs/cfdfirms4_b12_20261222.txt`), 2024-26 $/yr: Plutus Two-Step $1,025, Plutus Freedom
+$11,700 but −$1,874 / −$2,919 in 2016-20 / 2021-23, Minta 2-Step −$2,721, The Funded Pro 2-Step −$2,794. All FAIL (C1–C4).
+Failed ideas: no repeat run.

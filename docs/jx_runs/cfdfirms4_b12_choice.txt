@@ -1,0 +1,4 @@
+Plutus Two-Step 100K [3rd-party]|ORB|615|0.15|3
+Plutus Freedom 100K [3rd-party]|ODT|630|0.125|2
+Minta 2-Step 100K [3rd-party]|ODF|615|0.15|6
+The Funded Pro 2-Step 100K [3rd-party]|ODF|615|0.125|6
