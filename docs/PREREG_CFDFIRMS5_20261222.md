@@ -103,3 +103,14 @@ locked behind a key, live-visitor counters, "established 2020" vs founding not d
 goes through Stage A as `CFDF4_BATCH=6` (CFDFIRMS4 grid, choice and gates unchanged), then Stage B on the current
 engine if SIMILAR, with `CFDF5_COMM_USD=8` as commission context. Venus terms-of-service page returns "not found": the
 rules gate entry records that as risk.
+
+## Venus Funded 1-Step 100K: result (re-run identical)
+Stage A (`CFDF4_BATCH=6`, `docs/jx_runs/cfdfirms4_b6_20261222.txt`): SIMILAR, f0.125 k8, 2024-26 $54,963, cash $1,350,
+ratio 40.7; coin flip median $29,519 (real at 99th pct). Stage B, current engine, US100-own signals
+(`docs/jx_runs/cfdfirms5_venus_us100_20261222.txt`): **2024-26 $50,308/yr, 2021-23 $56,208, 2016-20 $39,670, cash
+$1,350**; first payout median 65 days (90%: 195), fees by then $450, median first payout $5,662, never paid 2%. With
+$8/lot commission: $26,384 / $22,165 / $1,235, cash $1,800. Rules register: 8 modelled, 11 ok, 3 risk (commission,
+terms page 404, VPS not stated), 0 unknown. Stage B re-run byte-identical. **Verdict: PASS on paper, one account priced.**
+Caveats: firm trust middling (PropFirmMap C 58/100, est. 2024, jurisdiction not disclosed, 26 Trustpilot reviews); much
+of the profit is structural (coin flip $29.5K: the 15% static loss limit and 95% split carry it), which is also what a
+firm is most likely to change. Start with one account.

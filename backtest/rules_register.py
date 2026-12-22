@@ -1226,3 +1226,38 @@ REGISTER["AIFO 2-Step 100K (CFD bot)"] = {
         "(model caps notional at 20x balance = 40% margin at 1:50, so never above; the EA must keep the same cap); one-sided betting ≥10 small positions "
         "(v1.28 split sends ≤ a few orders); account cycling banned (one account)."),
 }
+
+VF = "venusfunded.com/faq"
+REGISTER["Venus Funded 1-Step 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", VF, "'We accept all countries.'"),
+    "bots_own_strategy": ("ok", VF, "'EAs are allowed. You may use EAs that you set up to suit your own strategy.'"),
+    "coordination_other_people": ("ok", VF, "Only Jx trades; group trading and account management services banned."),
+    "hedging_cross_account_firm_user": ("risk", VF, "Bans hedging different accounts with other evaluation firms and "
+        "opposite positions; the bot trades one direction everywhere (never opposite), so not triggered. Terms of Service "
+        "page returns 'not found' (unread)."),
+    "account_caps": ("modelled", VF, "One account priced. Multiple evaluations at once allowed; copiers between own "
+                     "accounts allowed; merge up to $5M; one household/IP = one trader."),
+    "purchase_limits_availability": ("ok", "venusfunded.com/ (configurator)", "On sale; 100K 1-Step $450 list."),
+    "fees_price_reset_activation": ("modelled", "venusfunded.com/ + /offer", "$450 list (15% code not used); fee "
+                                    "refund at first scale-up not modelled."),
+    "commission": ("risk", "not on any public page", "$0: $50.3K/yr; $8/lot RT: $26.4K (still above the bar)."),
+    "eval_target_drawdown": ("modelled", VF, "8% target; max loss 15% of initial on equity, static."),
+    "eval_consistency_min_days_time_limit": ("modelled", VF, "'No, we do not have any consistency rules or hidden rules'; "
+                                             "0 minimum days; unlimited time."),
+    "daily_loss_limit": ("modelled", VF, "6% of initial below the higher of balance/equity at 17:00 NY (site table says "
+                         "7%: stricter used)."),
+    "funded_drawdown_lock": ("modelled", VF, "15% static from initial."),
+    "payout_rules": ("modelled", VF, "First 14 days after the first funded trade, then every 14 days; 95%; min $100; "
+                     "flat to request; 5 minimum trading days on funded (modelled per cycle)."),
+    "scaling_plan_contract_caps": ("modelled", VF, "1:200; no lot limit; sizing cap 20x. Scaling +30% after 15% in 3 "
+                                   "months not modelled (upside)."),
+    "move_to_live_or_callup": ("ok", VF, "All accounts simulated."),
+    "activity_inactivity": ("ok", VF, "One trade every 30 days; bot trades daily."),
+    "trading_hours_flat": ("ok", VF, "Overnight/weekend holding allowed; bot flat 15:55 NY."),
+    "news_rules": ("ok", VF, "Funded ±5 min red news: margin ≤25% of balance or profit removable (no breach). Bot "
+                   "margin at 1:200 with a 20x notional cap ≤10%."),
+    "hold_time_microscalping_hft": ("ok", VF, "HFT and tick scalping banned; bot holds ≥60 s, one trade a day."),
+    "copy_trading_limits": ("ok", VF, "Copiers between own accounts allowed; bot runs natively."),
+    "device_ip_vps": ("risk", VF, "No VPS/VPN statement found; one household/IP per trader. Run from one fixed machine."),
+    "stacking_gambling_rolling": ("ok", VF, "Martingale/layering banned (bot uses neither); no lot limit monitored."),
+}

@@ -11,6 +11,7 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | Finotive 1-Phase | CFD | 36,102 | 5,903 | 6.1x | 62 | 174 | 1,300 | 3,040 | 0% |
 | FundingPips 1-Step Flex | CFD | 31,583 | 1,998 | 15.8x | 106 | 232 | 666 | 1,647 | 17% |
 | FunderPro Classic | CFD | 29,233 | 6,468 | 4.5x | 76 | 203 | 1,078 | 2,028 | 0% |
+| Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $26.4K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
 | AIFO 2-Step (re-run 22 Dec on audited model; on hold: index commission unread, $8.4K if $8/lot) | CFD | 25,941 | 3,143 | 8.8x | | | | | |
 | Hola Prime 1-Step Fly | CFD | 29,080 | 3,352 | 8.7x | 54 | 170 | 958 | 2,826 | 0% |
 | Funded Squad 1-Step Lite | CFD | 20,220 | 10,935 | 1.8x | 92 | 198 | 2,916 | 9,730 | 3% |

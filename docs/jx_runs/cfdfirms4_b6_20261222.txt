@@ -1,10 +1,23 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 194, in _run_module_as_main
-  File "<frozen runpy>", line 164, in _get_module_details
-  File "<frozen importlib._bootstrap_external>", line 1161, in get_code
-  File "<frozen importlib._bootstrap_external>", line 1091, in source_to_code
-  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
-  File "/home/user/LONG-CONVEXITY/scripts/cfdfirms4_20261221.py", line 15
-    BATCH = {
-            ^
-SyntaxError: '{' was never closed
+CFDFIRMS3: 1 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Venus 1-Step 100K (lev 20, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Venus 1-Step 100K                                            OD575 f0.125 k8  |   39,670   56,208   54,963   1,350   40.7   32,508   46,287 | SIMILAR (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Venus 1-Step 100K                                           25.0  45.5  57.1  33.2  33.6  64.1  54.5  45.7  80.7  26.0   7.1   losing years 0
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Venus 1-Step 100K                                          f0.125 k8 30,597; f0.1 k8 23,795; f0.15 k8 18,639; f0.125 k6 22,116
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Venus 1-Step 100K                                          real   54,963  flip median   29,519  real pctile 99%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Venus 1-Step 100K                                            54,963 cash  1,350 ratio  40.7 fee   450  rules read
+  FAIL (0): 
+
+Counts: SIMILAR 1, PASS 0, FAIL 0 of 1

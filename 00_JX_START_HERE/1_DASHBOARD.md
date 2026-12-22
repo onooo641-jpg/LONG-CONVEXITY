@@ -33,6 +33,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | ~~FunderPro Classic~~ ❌ | CFD | 2,616 ($7/lot commission) | -6,034 | 12,397 | 0.2x | | | | |
 | Hola Prime 1-Step Fly ❌⚠ | CFD | 28,198 (4,117 if the audit's rules are right) | 9,047 | 12,427 | 2.3x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 26,243 | 18,515 | **2,664** | **9.9x** | 65 / 212 | 1,332 | 3,066 | 0% |
+| **Venus Funded 1-Step** 🆕 (22 Dec) | CFD | **50,308** ($26.4K if $8/lot commission) | 39,670 | **1,350** | **37x** | 65 / 195 | 450 | 5,662 | 2% |
 | **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
@@ -60,8 +61,10 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
-- New CFD firms, round 3 **running (22 Dec)**: 94 new names found, 71 real firms, official sites of 68 being read in 3
-  parallel runs; then rules check and pricing.
+- New CFD firms, round 3 **running (22 Dec)**: 71 new firms. First 22 read: **Venus Funded 1-Step passes** ($50.3K/yr on
+  $1.35K cash, all three periods positive, 22-point rules check 0 unknown). ⚠ young firm (2024), jurisdiction not named,
+  its terms page is dead, commission unread: start with ONE account. Out: Falcon (bots banned), Funded Traders Pro
+  (looks fake), ForexFundsFlow (bots off), GoldFunding (no MT5), Zeno (trust F). 46 firms still being read.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
   paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses

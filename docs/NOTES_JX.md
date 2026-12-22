@@ -2710,3 +2710,9 @@ confirmed: Hola (pages 429; audit's 1:10 funded + 50% best day would make it ~$4
 ## 2026-12-22 CFDOPEN2 Stage 1: DAX/FTSE/Nikkei opens killed
 Full data (97-100% of weekdays 2016-23). The US-open rule loses at every other index open: mean R at cost x2 DAX −0.255,
 FTSE −0.364, Nikkei −0.330, nearly every year negative. Not a second daily trade. Failed idea: no repeat run.
+
+## 2026-12-22 CFDFIRMS5 (round 3): Venus Funded passes on paper
+71 new firm names; group c (22) screened first. Venus Funded 1-Step 100K ($450): 8% target, 6% daily, 15% static max
+loss, 95%, payouts every 14 days, no consistency, EAs allowed, all countries. Current engine: $50.3K/yr 2024-26 on $1.35K
+cash, positive in 2016-20 and 2021-23 too; $26.4K if indices carry $8/lot. Rules gate 0 unknown, 3 risk. Firm is young
+(2024) with an unnamed jurisdiction and a dead terms page: start with one account. Re-run identical.
