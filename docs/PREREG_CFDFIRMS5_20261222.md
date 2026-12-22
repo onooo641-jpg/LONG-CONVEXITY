@@ -225,3 +225,14 @@ Failed ideas: no repeat run.
   the assumed funded 3% daily limit never binds at 1% risk with one trade a day, so the FAIL stands; no re-run.
 - Minta, Trio, Moneta, Equity Edge, The Funded Pro, Living Off 4x: pages loaded without rules (cookie walls or
   collapsed answers). Minta and The Funded Pro already fail on the third-party rules; the rest stay unpriced.
+
+## Addendum J (22 Dec): second outside review (pasted by Jx), before running
+Equity Edge: official EA policy "The use of Expert Advisors is not permitted" (quoted by the review): OUT. Propanium
+Two-Step Prime rules read on its official page (render cfd98): 5%/5%, daily 4% equity, max 7% ("Equity, EoD reset"),
+4% buffer, 90%, funded 5% daily profit cap (purchases after 27 Nov 2026), Smart Exit at 2% floating loss, 1:100,
+Malaysia not on its 22-country ban list; price only in a configurator. Moneta 2-Step (review citing its official MY
+page): 5%/10%, daily 4%, 8% static, 3 profitable days ≥0.5%, 88%, 14 days; indices 1:25, $0 index commission
+(fxempire). Trio: no targets or loss limits published, not priceable. Priced as `CFDF4_BATCH=12`'s sibling
+`CFDF4_BATCH=13` with **fee assumed $499** for both; same grid, choice and gates. Propanium run twice (7% static and
+7% EOD-trailing) since the page is ambiguous; the trailing row decides. A pass is "on paper, fee assumed": the real
+fee comes from Jx before anything else.

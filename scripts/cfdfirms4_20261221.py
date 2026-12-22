@@ -188,6 +188,22 @@ BATCH = {
                                                          funded=fu(.05, .10, ("every", 14), first=21)), 8, .01,
                                                     "3rd-party: EA policy unknown; split 70-80% (80% used)"),
     },
+    "13": {
+        # CFDFIRMS5 Addendum J (22 Dec): fee ASSUMED $499 for both (no published 100K price); Propanium rules from its
+        # official TWO_STEP_PRIME page; Moneta from the second outside review (official MY 2-Step page + fxempire).
+        "Propanium Two-Step Prime 100K [fee assumed]": (dict(size=K, fee=499.0, evals=[ev(.05, .04, .07), ev(.05, .04, .07)],
+                                                              funded=fu(.04, .07, ("every", 1), split=.9, buffer=.04, day_cap=.05,
+                                                                        float_cap=.02, min_days=3)), 20, .01,
+                                                         "official rules; 7% max modelled static; 3 profitable days assumed"),
+        "Propanium Two-Step Prime 100K EOD trail [fee assumed]": (dict(size=K, fee=499.0,
+                                                              evals=[ev(.05, .04, .07, trail=True, lock=1e9), ev(.05, .04, .07, trail=True, lock=1e9)],
+                                                              funded=fu(.04, .07, ("every", 1), split=.9, trail=True, lock=1e9, buffer=.04,
+                                                                        day_cap=.05, float_cap=.02, min_days=3)), 20, .01,
+                                                         "if 'Equity, EoD reset' means the 7% trails end-of-day equity"),
+        "Moneta 2-Step 100K [fee assumed, 3rd-party]": (dict(size=K, fee=499.0, evals=[ev(.05, .04, .08, min_days=3), ev(.10, .04, .08, min_days=3)],
+                                                              funded=fu(.04, .08, ("every", 14), split=.88)), 10, .01,
+                                                         "indices 1:25 and $0 index commission per fxempire; EA rule third-party"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
