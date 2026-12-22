@@ -30,7 +30,7 @@ def main():
     import scripts.cfdimprove_20261217 as CI
     prog, ch = RS.fails()
     F3.P.update(prog)
-    txt = open("docs/jx_runs/cfdrescue_20261222.txt").read().split("Context:")[0]
+    txt = open(os.environ.get("CFDRESCUE_OUT", "docs/jx_runs/cfdrescue_20261222.txt")).read().split("Context:")[0]
     names = [n for n in prog if any(f"{n} " in ln and ("| SIMILAR" in ln or "| PASS" in ln) for ln in txt.splitlines())]
     for ln in open("docs/jx_runs/cfdrescue_choice.txt"):
         n, er, rf = ln.rstrip("\n").split("|")

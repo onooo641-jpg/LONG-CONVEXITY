@@ -1,5 +1,5 @@
-Blueberry 1-Step Classic 100K [flag]|0.02|0.015
-Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)|0.02|0.015
+Blueberry 1-Step Classic 100K [flag]|0.02|0.01
+Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)|0.015|0.015
 Audacity Ability One 100K [flag: Malaysia unread]|0.02|0.015
 Tradeify FX Direct 100K|0.005|0.015
 FundedElite 1-Step 100K [flag]|0.02|0.01
@@ -17,10 +17,10 @@ Crypto Fund Trader 2-Phase 100K [flag]|0.02|0.015
 Goat 1-Step 100K|0.02|0.01
 Goat 2-Step GOAT 100K|0.015|0.015
 FXIFY 2-Phase Classic 100K|0.02|0.0125
-Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)|0.02|0.0125
+Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)|0.015|0.015
 Blueberry Prime 2-Step 100K [flag]|0.015|0.015
 Tradeify FX Classic 100K|0.015|0.0125
-Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)|0.02|0.0125
+Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)|0.015|0.0075
 Atmos Instant 100K|0.01|0.01
 Ment 1-Step Static 100K|0.005|0.005
 PropHelix Odyssey (to $1M)|0.005|0.005
@@ -31,7 +31,7 @@ The Funded Pro 2-Step 100K [3rd-party]|0.01|0.0125
 Moneta 2-Step 100K [fee assumed, 3rd-party]|0.02|0.0125
 Propanium Two-Step Prime 100K EOD trail [fee assumed]|0.005|0.005
 Propanium Two-Step Prime 100K [fee assumed]|0.005|0.015
-Lark Beta Build 001 100K|0.02|0.01
+Lark Beta Build 001 100K|0.01|0.01
 FXC Funded Two Phase 100K|0.01|0.015
 Propify 2-Step Flex 100K [fee assumed]|0.005|0.005
 NextGen Standard 2-Phase 100K [flag]|0.01|0.01
