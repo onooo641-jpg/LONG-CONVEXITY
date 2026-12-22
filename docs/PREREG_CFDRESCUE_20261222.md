@@ -68,3 +68,8 @@ cash $3,675, 15% never paid — but its official site says platforms are **Trade
 ban automated systems "that provide an unfair advantage" while the homepage says "EAs allowed": it needs a bot port and
 stays out. CMC Classic (reward 5/10, context variant) −$883 → $21,775. No adopted or dashboard figure used OD590 on ticks
 (Funded Squad runs on bars).
+
+**Addendum (after the first run, before re-running): firm risk caps.** The first run let every program use up to 2%.
+Official max-risk rules now limit the cells (challenge max / funded max): Lark 1%/1%; Blueberry 2%/1.25% (funded 1.5% per
+trade idea, live floating loss, hard breach: one step of margin); Hola Prime products 1.5%/1.5% (2% per idea); FXC 2%/1.5%;
+Propify 2%/0.75%. Same choice rule within the allowed cells. Output `docs/jx_runs/cfdrescue_caps_20261222.txt`.

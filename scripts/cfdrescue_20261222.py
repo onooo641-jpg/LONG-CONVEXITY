@@ -23,6 +23,17 @@ ER = (.005, .0075, .01, .015, .02)
 RF = (.005, .0075, .01, .0125, .015)
 B = F3.B
 _G = {}
+# Addendum (22 Dec, after the first run): the firms' own max-risk rules, read on official pages, limit the cells
+# (challenge max, funded max). Live floating-loss caps get one step of margin below the cap (slippage/spread).
+CAPS = {
+    "Lark Beta Build 001 100K": (.01, .01),                                      # 1% max risk per trade, all stages
+    "Blueberry 1-Step Classic 100K [flag]": (.02, .0125),                        # funded 1.5% per trade idea, live hard breach
+    "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),       # 2% max risk per idea
+    "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),
+    "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (.015, .015),
+    "FXC Funded Two Phase 100K": (.02, .015),                                    # 3% max risk per trade (not binding)
+    "Propify 2-Step Flex 100K [fee assumed]": (.02, .0075),                      # funded 1% per instrument incl. slippage
+}
 
 
 def fails():
@@ -130,7 +141,8 @@ def main():
     res = {}
     for n in prog:
         base = prog[n][2]
-        cells = {(er, rf): sc[(n, er, rf)] for er, rf in it.product(ER, RF)}
+        cm, cf = CAPS.get(n, (1.0, 1.0))
+        cells = {(er, rf): sc[(n, er, rf)] for er, rf in it.product(ER, RF) if er <= cm + 1e-12 and rf <= cf + 1e-12}
         bkey = (base, base) if (base, base) in cells else None
         best = max(cells, key=lambda g: (round(cells[g], 6), g == bkey))
         j = judge(n, *best)
