@@ -221,13 +221,24 @@ BATCH = {
                                                                       funded=fu(.04, .10, ("every", 14), split=.85)), 8, .01,
                                                                  "indices leverage unknown (sizing 8); payout 14 days and 85% assumed; EA rule unknown"),
     },
+    "16": {
+        # CFDFIRMS5 round 4 (22 Dec): official pages read (render cfdr4new). Malaysia unread for both (rules gate: risk).
+        "Lark Beta Build 001 100K": (dict(size=K, fee=329.0, evals=[ev(.09, 1.0, .04)],
+                                          funded=fu(1.0, .04, ("every", 7))), 8, .01,
+                                     "official: 9% target, 4% static, no daily, max 1% per trade, weekly rewards, EAs allowed; "
+                                     "200 keys only; split unknown (80% kept); index leverage unknown (sizing 8)"),
+        "FXIFY Pass Now Pay Later 1-Step 100K": (dict(size=K, fee=5.0, activation=569.0, evals=[ev(.05, .04, .08, trail=True, lock=1e9)],
+                                                      funded=fu(.04, .08, ("every", 1), split=.9, trail=True, lock=1e9, min_days=7)), 12, .01,
+                                                 "official: $5 + $569 on pass, 5% target, 4% daily, 8% trailing (lock unknown: never), 1:30, "
+                                                 "EAs permitted; funded 7 profitable days >=0.5% (modelled as 7 days: optimistic), 1% per symbol per day"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

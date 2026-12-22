@@ -283,3 +283,7 @@ Master Funders, Paid To Trade, TradeForFund, Trader Funding Program. **MT5, offi
 Cyber Funded, Foxx Funded, FXC Funded, The Proven Trader, XPIPS, Propify, Fill88, Alpha Forex Capital, NextGen Funding;
 plus Velaris Markets, Lark Beta and FXIFY Pass Now Pay Later (render cfdr4new). Same Stage 0 filter (bots allowed,
 Malaysia, indices ≥1:10, no best-day rule ≤40% on funded payouts), then the CFDFIRMS4 pipeline unchanged.
+**Round 4, batch 16 (before running):** Lark Beta Build 001 100K ($329, official page: 9% target, 4% static, no daily,
+1% max per trade, weekly rewards, EAs allowed, 200 keys) and FXIFY Pass Now Pay Later 1-Step 100K ($5 + $569
+activation on pass, official page: 5%, 4% daily, 8% trailing, 1:30, EAs permitted; funded 7 profitable days ≥0.5% and
+1% risk per symbol per day). Velaris Markets is a broker (out). `CFDF4_BATCH=16`, same grid and gates.
