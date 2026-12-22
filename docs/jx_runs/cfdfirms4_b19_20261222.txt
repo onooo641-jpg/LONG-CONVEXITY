@@ -1,0 +1,20 @@
+CFDFIRMS3: 4 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Foxx 1-Step 100K [flag] (lev 8, risk 1.00%); NextGen Standard 2-Phase 100K [flag] (lev 4, risk 1.00%); Propify 2-Step Flex 100K [fee assumed] (lev 20, risk 0.80%); XPIPS 2-Step 100K [fee assumed] (lev 12, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Foxx 1-Step 100K [flag]                                     ODF615 f0.125 k2  |   10,937    3,614   -4,311  12,180   -0.4    7,397   -4,526 | FAIL C3,C4 (flagged)
+NextGen Standard 2-Phase 100K [flag]                         OD575 f0.075 k2  |     -317      526     -562   1,587   -0.4     -529     -936 | FAIL C1,C2,C3,C4 (flagged)
+Propify 2-Step Flex 100K [fee assumed]                      ODT600 f0.2   k2  |    1,220    3,803    2,164     499    4.3     -666    1,050 | FAIL C2,C4 (flagged)
+XPIPS 2-Step 100K [fee assumed]                             ODT575 f0.2   k2  |     -599      494     -706   1,996   -0.4     -666     -883 | FAIL C1,C2,C3,C4 (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (4): Propify 2-Step Flex 100K [fee assumed] C2,C4; NextGen Standard 2-Phase 100K [flag] C1,C2,C3,C4; XPIPS 2-Step 100K [fee assumed] C1,C2,C3,C4; Foxx 1-Step 100K [flag] C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 4 of 4

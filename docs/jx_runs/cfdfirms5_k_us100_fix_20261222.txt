@@ -1,0 +1,15 @@
+NOTE: FundingRock 2-Step 100K [3rd-party]: chosen OD590 f0.125 k8 has no tick data; Stage B uses the bot setting OD575 f0.125 k8
+NOTE: FundingRock 2-Step 100K list price [3rd-party]: chosen OD590 f0.125 k8 has no tick data; Stage B uses the bot setting OD575 f0.125 k8
+CFDFIRMS4 Stage B: current engine (2024-26 tick replay, bot quote rule, plain entry, risk 1%, cost x1)
+
+  program                                   lev   2024-26   2021-23   2016-20 cash 24-26
+  Hyper Funding Downforce Pro 2-Step 100K [3rd-party]    8    24,425    28,761    12,972      2,994
+  FundingRock 2-Step 100K [3rd-party]        20    19,655    18,644     8,749      3,675
+  FundingRock 2-Step 100K list price [3rd-party]   20    18,081    17,333     7,157      5,250
+
+First payout (context; starts every 2nd trading day 2024-01..2026-04, as CFDFINAL2): days median / 90%, fees paid by then (median), median 1st payout, share never paid
+  Hyper Funding Downforce Pro 2-Step 100K [3rd-party]    8   108   224     998   5,975    20%
+  FundingRock 2-Step 100K [3rd-party]        20    94   238     735   5,624    15%
+  FundingRock 2-Step 100K list price [3rd-party]   20    94   238   1,050   5,624    15%
+
+Reference, same engine (CFDBOOK 2024-26 $/yr): Finotive 1-Phase Pro, Finotive 1-Phase, WSFunded Ultra, FunderPro 29,828, Hola Prime, FundingPips (see docs/jx_runs/cfdbook_20261221.txt)

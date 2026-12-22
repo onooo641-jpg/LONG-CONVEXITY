@@ -1,0 +1,14 @@
+NOTE: CMC Funded Classic 100K (reward 5/10): chosen OD590 f0.1 k8 has no tick data; Stage B uses the bot setting OD575 f0.125 k8
+CFDFIRMS4 Stage B: current engine (2024-26 tick replay, bot quote rule, plain entry, risk 1%, cost x1)
+
+  program                                   lev   2024-26   2021-23   2016-20 cash 24-26
+  CMC Funded Classic 100K                    20     8,711    17,213    10,769      5,489
+  CMC Funded Classic 100K (reward 5/10)      20    21,775    33,031    19,448      4,491
+  CMC Funded Direct 100K                     20    29,465    36,561    24,114      4,792
+
+First payout (context; starts every 2nd trading day 2024-01..2026-04, as CFDFINAL2): days median / 90%, fees paid by then (median), median 1st payout, share never paid
+  CMC Funded Classic 100K                    20   127   283   1,497   3,708    19%
+  CMC Funded Classic 100K (reward 5/10)      20    86   188     998   2,652    19%
+  CMC Funded Direct 100K                     20    58   188   1,797   4,500     0%
+
+Reference, same engine (CFDBOOK 2024-26 $/yr): Finotive 1-Phase Pro, Finotive 1-Phase, WSFunded Ultra, FunderPro 29,828, Hola Prime, FundingPips (see docs/jx_runs/cfdbook_20261221.txt)

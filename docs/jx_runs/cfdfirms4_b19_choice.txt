@@ -1,0 +1,4 @@
+Foxx 1-Step 100K [flag]|ODF|615|0.125|2
+NextGen Standard 2-Phase 100K [flag]|OD|575|0.075|2
+Propify 2-Step Flex 100K [fee assumed]|ODT|600|0.2|2
+XPIPS 2-Step 100K [fee assumed]|ODT|575|0.2|2

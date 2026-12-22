@@ -78,7 +78,8 @@ def main():
     # CFDFIRMS5 guard (22 Dec): the tick path file only has some entry variants; a choice without ticks used to run
     # silently on near-empty frames (FXIFY PNPL OD615). Use the pre-registered Stage B setting (the bot's OD575 f0.125 k8).
     import pandas as pd
-    tick_rules = set(pd.read_csv(os.environ.get("CFDLEVER_OUT", "data/public/cfdlever_us100_eaquote_path.csv"), usecols=["rule"]).rule)
+    _tf = pd.read_csv(os.environ.get("CFDLEVER_OUT", "data/public/cfdlever_us100_eaquote_path.csv"), usecols=["rule", "h2"])
+    tick_rules = set(_tf.rule[_tf.h2 == 0])   # CFDRESCUE fix (22 Dec): Stage B runs h2=False; OD590 has only h2=1 rows
     for n in names:
         (fam, T), f, k = ch[n]
         if f"{fam}{T}" not in tick_rules:

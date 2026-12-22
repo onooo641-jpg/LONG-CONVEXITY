@@ -1,0 +1,53 @@
+Blueberry 1-Step Classic 100K [flag]|0.02|0.015
+Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)|0.02|0.015
+Audacity Ability One 100K [flag: Malaysia unread]|0.02|0.015
+Tradeify FX Direct 100K|0.005|0.015
+FundedElite 1-Step 100K [flag]|0.02|0.01
+CTI 2-Step 100K|0.02|0.0125
+FundedElite 2-Step 100K [flag]|0.01|0.01
+BrightFunded 2-Step Bright 100K|0.01|0.01
+FundingPips 2-Step Std 100K|0.01|0.01
+FTMO 1-Step 100K|0.02|0.0125
+FundingPips 2-Step Pro 100K|0.015|0.01
+CTI 1-Step 100K|0.015|0.005
+Atmos Nova 1-Step 100K (fee assumed $549)|0.01|0.0075
+FXIFY 1-Phase 100K|0.01|0.0075
+Goat Premium 2-Step 100K|0.01|0.0125
+Crypto Fund Trader 2-Phase 100K [flag]|0.02|0.015
+Goat 1-Step 100K|0.02|0.01
+Goat 2-Step GOAT 100K|0.015|0.015
+FXIFY 2-Phase Classic 100K|0.02|0.0125
+Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)|0.02|0.0125
+Blueberry Prime 2-Step 100K [flag]|0.015|0.015
+Tradeify FX Classic 100K|0.015|0.0125
+Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)|0.02|0.0125
+Atmos Instant 100K|0.01|0.01
+Ment 1-Step Static 100K|0.005|0.005
+PropHelix Odyssey (to $1M)|0.005|0.005
+Plutus Freedom 100K [3rd-party]|0.005|0.0125
+Plutus Two-Step 100K [3rd-party]|0.01|0.0125
+Minta 2-Step 100K [3rd-party]|0.01|0.01
+The Funded Pro 2-Step 100K [3rd-party]|0.01|0.0125
+Moneta 2-Step 100K [fee assumed, 3rd-party]|0.02|0.0125
+Propanium Two-Step Prime 100K EOD trail [fee assumed]|0.005|0.005
+Propanium Two-Step Prime 100K [fee assumed]|0.005|0.015
+Lark Beta Build 001 100K|0.02|0.01
+FXC Funded Two Phase 100K|0.01|0.015
+Propify 2-Step Flex 100K [fee assumed]|0.005|0.005
+NextGen Standard 2-Phase 100K [flag]|0.01|0.01
+XPIPS 2-Step 100K [fee assumed]|0.005|0.005
+Foxx 1-Step 100K [flag]|0.01|0.01
+Octo 2-Step 100K|0.02|0.015
+Investabl Ultra 50K|0.02|0.015
+Eightcap 1-Phase 100K|0.02|0.015
+QT Two 100K|0.02|0.0075
+FTM 2-Step Plus 100K|0.01|0.0075
+Amadeux 2-Step 100K|0.02|0.015
+FTM 1-Step Nitro 100K|0.005|0.005
+FundedVerse EA 1-Step 25K|0.005|0.005
+WGF 2-Step 100K|0.005|0.005
+Investabl Pro 50K bd40|0.01|0.01
+Investabl Pro 50K bd40 funded too|0.01|0.01
+EverFunded 1-Step 100K|0.015|0.0125
+Funded Right Two-Step 100K|0.01|0.01
+Wilson Blanc Two Step 100K|0.01|0.01
