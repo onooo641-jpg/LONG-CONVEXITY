@@ -1,0 +1,17 @@
+CFDFIRMS3: 1 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Wilson Blanc Two Step 100K (lev 4, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Wilson Blanc Two Step 100K                                  ODT575 f0.075 k3  |    1,551     -951     -672   1,900   -0.4     -475     -841 | FAIL C1,C2,C3,C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (1): Wilson Blanc Two Step 100K C1,C2,C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 1 of 1

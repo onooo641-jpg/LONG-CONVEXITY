@@ -65,7 +65,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   $1.35K cash, all three periods positive, 22-point rules check 0 unknown). ⚠ young firm (2024), jurisdiction not named,
   its terms page is dead, commission unread: start with ONE account. Out: Falcon (bots banned), Funded Traders Pro
   (looks fake), EverFunded (35% best-day rule, too little), NEOM (no US100), iFunds (too small), and ~60 more on
-  platform (no MT5), bot bans or blocked sites.
+  platform (no MT5), bot bans or blocked sites. Non-MT5 retry (22 Dec): Funded Right and Wilson Blanc (cTrader) fail
+  (−$900/yr: indices only 1:10); no cTrader bot needed for now.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
   paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses

@@ -152,3 +152,7 @@ mentorship). Non-MT5: Nova (EA clause bans EAs "that facilitate copy trading", p
 and **Wilson Blanc Two Step 100K** (`CFDF4_BATCH=9`), rules in the batch comments; lock-upon-payout modelled as floor at
 start after the 1st payout with 3% kept in the account; sizing cap 4 (0.4 × 1:10). Both need a cTrader cBot port before
 any purchase. Same grid, choice and gates.
+**Addendum G result:** Funded Right −$901/yr and Wilson Blanc −$951/yr (2024-26), both FAIL C1–C4
+(`docs/jx_runs/cfdfirms4_b8_20261222.txt`, `_b9_`). Cause: indices leverage 1:10 caps the position at a fraction of the
+size the strategy needs, and the floor moving to the start at the first payout. No cTrader port is worth building for
+them. Failed ideas: no repeat run.
