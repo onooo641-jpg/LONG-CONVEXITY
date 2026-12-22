@@ -64,3 +64,10 @@ hours: not modelled (risk). "No trading within 30 minutes before market close": 
 15:55 (ok, but wording is loose: risk). Index commission: still not on any rendered AIFO page.
 **Verdict: not adopted yet.** It clears the bar ($25.9K, ratio 8) only if indices carry no commission; at $8/lot it fails
 (2016-20 negative). The commission is the one fact left; it shows on the MT5 contract spec of AIFO's free trial.
+
+## AIFO Stage 0c (render cfd92aifo, official pages, 22 Dec)
+Register entry added: 8 modelled, 9 ok, 5 risk, 0 unknown. New from the pages: "Step accounts do not have a Consistency
+Score requirement" (2-Step page: "Consistency Rule None" for challenge and funded; leverage "up to 1:100"); scaling plan
+doubles the account after 4 months and 4 payouts without violation (not modelled, upside); one MT5 login at a time;
+idle 21 days frozen. Spread page gives no numbers; commission still on no public page. Verdict unchanged: on hold until
+the free-trial MT5 shows the US100 commission ($0 → $25.9K/yr; $8/lot → fails).

@@ -1183,3 +1183,46 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
     "device_ip_vps": ("ok", WSF, "VPN/VPS allowed but discouraged; counts against you if harmful activity is found."),
     "stacking_gambling_rolling": ("ok", "faq.wsfunded.com/en/articles/8772868", "Banned list read; none applies."),
 }
+
+AF = "aifo.com/faq/"
+AF2 = "aifo.com/challenges/two-step-challenge/"
+REGISTER["AIFO 2-Step 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", "aifo.com/restricted-countries/", "Restricted list (US, Bangladesh, N. Korea, Syria, Grenada, "
+                        "Chad, Belize, Antigua, Cape Verde, Tuvalu, Bouvet, Burundi, Cook Is., Eritrea, Sri Lanka, Fiji): no Malaysia."),
+    "bots_own_strategy": ("ok", AF + "are-expert-advisors-allowed-at-aifo/ + aifo.com/trading-platform/", "EAs allowed if "
+                          "private/custom; no public third-party EAs. Bot is Jx's own code."),
+    "coordination_other_people": ("ok", AF + "what-trading-behaviors-are-prohibited/", "Only Jx; no account sharing."),
+    "hedging_cross_account_firm_user": ("risk", AF + "are-expert-advisors-allowed-at-aifo/", "'No identical or substantially "
+        "similar strategies across different accounts': ONE AIFO account only. Same EA at other firms is outside AIFO's accounts."),
+    "account_caps": ("modelled", AF + "what-is-the-maximum-allocation-at-aifo/", "One account (above); firm cap $2M."),
+    "purchase_limits_availability": ("ok", AF2, "On sale; 100K $449 (2nd account 10% off, not used)."),
+    "fees_price_reset_activation": ("modelled", AF2, "$449, no activation fee; add-ons optional (not modelled)."),
+    "commission": ("risk", "aifo.com (no public page states it)", "Index commission unread. $0: $25.9K/yr; $8/lot RT: $8.4K "
+                   "(fails). Read on the free-trial MT5 contract spec before buying."),
+    "eval_target_drawdown": ("modelled", AF2, "8% then 5%; max loss 10% static."),
+    "eval_consistency_min_days_time_limit": ("modelled", AF2 + " + " + AF + "how-do-consistency-scores-work-at-aifo/",
+        "3 minimum trading days; 'Step accounts do not have a Consistency Score requirement'; no time limit."),
+    "daily_loss_limit": ("modelled", AF + "what-is-the-aifo-daily-loss-limit/", "5% of the higher of previous close balance "
+                         "or equity, incl. commission/swap."),
+    "funded_drawdown_lock": ("modelled", AF2, "10% static on funded."),
+    "payout_rules": ("modelled", AF2 + " + " + AF + "what-is-the-aifo-payout-buffer/", "First after 14 days, then biweekly, "
+                     "80%; min $100; max $10,000 per request (not modelled; risk only in very big fortnights); trading "
+                     "disabled during payout review; payout method = purchase method."),
+    "scaling_plan_contract_caps": ("modelled", AF2, "Indices leverage up to 1:50 (2-Step page 'up to 1:100'); model sizes at "
+        "1:20 (40% of 1:50, margin headroom). Scaling plan (x2 after 4 months + 4 payouts) not modelled (upside)."),
+    "move_to_live_or_callup": ("ok", AF + "what-is-the-aifo-evaluation-account/", "All accounts simulated; none found."),
+    "activity_inactivity": ("ok", AF + "why-can-my-aifo-account-be-frozen/", "21 days idle frozen, 30 closed; bot trades daily."),
+    "trading_hours_flat": ("risk", AF + "what-trading-behaviors-are-prohibited/", "No trading within 30 min before market "
+        "close: CFD closes 17:00 NY, bot flat 15:55 (ok on reading; wording loose). Weekend holding allowed."),
+    "news_rules": ("risk", AF + "what-trading-behaviors-are-prohibited/", "US indices: no open/close ±5 min around Fed rate, "
+        "FOMC minutes, NFP, advance GDP, CPI; 1st violation = excess profit confiscated. In bot hours only FOMC (14:00 NY): "
+        "not modelled."),
+    "hold_time_microscalping_hft": ("ok", "aifo.com challenges terms (render cfd82aifo)", "Scalping <1 min ≥50% of trades "
+        "banned: bot holds ≥60 s and usually hours."),
+    "copy_trading_limits": ("ok", AF + "are-expert-advisors-allowed-at-aifo/", "No copier; bot runs natively."),
+    "device_ip_vps": ("ok", AF + "can-i-use-vpn-or-vps-at-aifo/", "VPN/VPS allowed with a fixed IP; personal device; "
+                      "one MT5 login at a time."),
+    "stacking_gambling_rolling": ("risk", "aifo.com terms (render cfd82aifo)", "Gambling = >40% margin in one instrument "
+        "(model caps notional at 20x balance = 40% margin at 1:50, so never above; the EA must keep the same cap); one-sided betting ≥10 small positions "
+        "(v1.28 split sends ≤ a few orders); account cycling banned (one account)."),
+}
