@@ -266,3 +266,4 @@ TypeError: Invalid value '2026-12-01' for dtype 'float64'
 #804b forward log 2026-12-17: new filings 1; open 2; closed 0; skipped 3
 #804b forward log 2026-12-18: new filings 0; open 2; closed 0; skipped 3
 #804b forward log 2026-12-19: new filings 2; open 3; closed 0; skipped 4
+#804b forward log 2026-12-22: new filings 0; open 4; closed 0; skipped 4
