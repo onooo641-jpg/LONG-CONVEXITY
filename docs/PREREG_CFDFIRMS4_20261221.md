@@ -133,3 +133,14 @@ not restricted; rules complete; price shown.
 OctoFunded is priced as **flagged** (EAs run "on the platform or through the OctoFunded Robot API"; MT5 only under "other
 platforms"), not "rules read". Every firm that clears Stage 0 is added to `BATCH["2"]` with sources in Addendum D before
 it is priced; grid, choice rule, gates and costs are unchanged from the batch-1 rules above.
+
+## Addendum D (2026-12-22, before pricing): batch 2 = OctoFunded 2-Step 100K (flagged)
+Source: octofunded.com 2-Step table and rulebook in `data/public/prop7_render_cfd85amx_n24.json.gz`. Rules: step 1 10%,
+step 2 5%, 5% daily, 10% static floor (90% of initial, never moves), 3 days per phase, no consistency; funded: first
+payout after 14 days then weekly, 80%, fee refunded with the 1st payout; leverage 1:100 on every program. Fee: list
+$688 (holiday sale $529 not used). Sizing leverage 20 (as AIFO 2-Step; Octo margin rule not found).
+Engine limit: `('every', 7)` reviews from the first funded trade, so the first payout can come one week earlier than
+the 14-day rule (slightly optimistic; stated with the result). Label **flagged**: bots run "on the platform or through
+the OctoFunded Robot API" and MT5 appears only under "other platforms"; Malaysia list (Terms) not read.
+Run: `CFDF4_BATCH=2 uv run python -u -m scripts.cfdfirms4_20261221 | tee docs/jx_runs/cfdfirms4_b2_20261221.txt`.
+Grid, choice, gates and costs as batch 1. Remaining batch-3a/3b firms go in batch 3 (Addendum E) once their rules are read.
