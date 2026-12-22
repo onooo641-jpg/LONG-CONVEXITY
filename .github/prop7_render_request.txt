@@ -1,1 +1,1 @@
-firm:cfd90pfm wait:dom pause:3 cap:40
+firm:c91athenaedge firm:c91corefunded firm:c91flagshipfu firm:c91forgeoftra firm:c91fundedfore firm:c91fundedrigh firm:c91fundingroc firm:c91hyperfundi firm:c91kudofunded firm:c91livxcapita firm:c91mypropcapi firm:c91neomaaafun firm:c91onetraders firm:c91prestigefu firm:c91propexone firm:c91quanttekel firm:c91sharkfunde firm:c91t4tcapital firm:c91tiaris firm:c91truefund firm:c91voltfunded firm:c91wilsonblan firm:c91zonex wait:dom pause:2 cap:14

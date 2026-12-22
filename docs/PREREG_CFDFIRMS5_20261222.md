@@ -41,3 +41,9 @@ doc; 23 dropped as non-firms (comparison/aggregator sites) or crypto/futures-onl
 fundedbit, primeperps, tradeify crypto, wencrypto, hashhedge, lumen futures, fx2futures, fundingpredicts). EverFunded is
 kept. The remaining 71 get a fast third-party screen from their propfirmmap.com profiles (render `cfd90pfm`, with the
 AIFO pages still unread: VPN/VPS, violation policy, platform/commission); survivors' official sites are read next.
+
+## Addendum B (2026-12-22, before any verdict): official sites of the 68 remaining firms
+Render `cfd90pfm` profiles gave each firm's official domain (and market: Carrot Funding, Prop Hub, Prop.Market are
+crypto-only and QATS is US-only: out). The 68 others' official sites (home, FAQ, terms, rules, help centre; up to 14
+pages each, following rule/FAQ links on the same domain) are rendered as keys `c91*`, split across three parallel
+workflow runs (`prop7_render.yml`, `prop7_render_b.yml`, `prop7_render_c.yml`) to save time. Stage 0b tests unchanged.
