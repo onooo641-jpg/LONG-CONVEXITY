@@ -1,0 +1,11 @@
+=== ucmcpdf
+Resolved 1 package in 65ms
+Prepared 1 package in 11ms
+Installed 1 package in 1ms
+ + pypdf==7.4.2
+/home/runner/work/LONG-CONVEXITY/LONG-CONVEXITY/.venv/bin/python: No module named pip
+ucmcpdf: 01_CMC_Markets_Funded_General_Terms_and_Conditions.pdf 304,869 bytes, 19 pages
+ucmcpdf: 02_CMC_Markets_Funded_Programme_Rules.pdf 193,514 bytes, 6 pages
+ucmcpdf: 03_CMC_Markets_Funded_Payout_Policy.pdf 294,874 bytes, 13 pages
+ucmcpdf: 07_CMC_Markets_Funded_Risk_Warning_Notice.pdf 168,531 bytes, 6 pages
+=== ucmcpdf done in 6s  ok 0 fail 0
