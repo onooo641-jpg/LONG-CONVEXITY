@@ -144,3 +144,9 @@ the 14-day rule (slightly optimistic; stated with the result). Label **flagged**
 the OctoFunded Robot API" and MT5 appears only under "other platforms"; Malaysia list (Terms) not read.
 Run: `CFDF4_BATCH=2 uv run python -u -m scripts.cfdfirms4_20261221 | tee docs/jx_runs/cfdfirms4_b2_20261221.txt`.
 Grid, choice, gates and costs as batch 1. Remaining batch-3a/3b firms go in batch 3 (Addendum E) once their rules are read.
+
+## Addendum E (2026-12-22, reporting only): days to first payout for Stage B programs
+Jx asked for faster payouts. Stage B now also prints, with `CFDF4_FIRSTPAY=1`, the CFDFINAL2 first-payout context
+(`scripts/cfdboost_20261218.first_pay`: starts every 2nd trading day 2024-01..2026-04; days to first payout median / 90%,
+fees paid by then, median first payout, share never paid). Context only: no gate, choice or $/yr changes. Re-run for
+batch 1 (AIFO) to fill its dashboard row.

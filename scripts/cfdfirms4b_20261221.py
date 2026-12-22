@@ -48,7 +48,9 @@ def one(job):
     tf, te, rules = L.frames_lever(n, None, "none", 1.0, True)
     R = L.rules_with(rules, None, "flat", .01, None)
     out = {w: L._G["sim"](tf, R, lo, hi, events=True, te=te) for w, (lo, hi) in WINS.items()}
-    return (n, lev), {w: (r[0], r[1]) for w, r in out.items()}
+    import scripts.cfdboost_20261218 as BO
+    fp = BO.first_pay(tf, te, R) if os.environ.get("CFDF4_FIRSTPAY") else None   # context: as CFDFINAL2's d50/d90 columns
+    return (n, lev), {**{w: (r[0], r[1]) for w, r in out.items()}, "fp": fp}
 
 
 def main():
@@ -74,6 +76,12 @@ def main():
     for (n, lev), o in res.items():
         print(f"  {n:40s} {lev:>4d} " + " ".join(f"{o[w][0]:>9,.0f}" for w in WINS) + f" {o['2024-26'][1]:>10,.0f}"
               + ("   (context lev)" if lev != F3.P[n][1] else ""))
+    if os.environ.get("CFDF4_FIRSTPAY"):
+        print("\nFirst payout (context; starts every 2nd trading day 2024-01..2026-04, as CFDFINAL2): days median / 90%,"
+              " fees paid by then (median), median 1st payout, share never paid")
+        for (n, lev), o in res.items():
+            d50, d90, fee, first, unpaid = o["fp"]
+            print(f"  {n:40s} {lev:>4d} {d50:>5.0f} {d90:>5.0f} {fee:>7,.0f} {first:>7,.0f} {unpaid:>6.0%}")
     print("\nReference, same engine (CFDBOOK 2024-26 $/yr): Finotive 1-Phase Pro, Finotive 1-Phase, WSFunded Ultra, "
           "FunderPro 29,828, Hola Prime, FundingPips (see docs/jx_runs/cfdbook_20261221.txt)")
 
