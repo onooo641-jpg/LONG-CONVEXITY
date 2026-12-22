@@ -299,7 +299,7 @@ Earlier checks already passed:
      | CMC Funded | Free trial / sign-up: is Malaysia in the country list? US100 commission (symbol may be US100cash) | $29.5K/yr if allowed and $0; $13.6K (fails) at $8/lot |
      | AIFO | Free-trial MT5: Market Watch → US100 → Specification → commission | $25.9K/yr at $0; out at $8/lot |
      | Venus Funded | Free trial or checkout MT5: US100 commission; any VPS/VPN rule in its terms | $50.3K at $0, $26.4K at $8/lot (passes either way) |
-     | Hyper Funding | Only if thehyperfunding.com loads for you (it showed "deployment paused" on 22 Dec): EA rule, 2-Step 100K rules, indices leverage | $24.4K/yr on paper (third-party rules) |
+     | Hyper Funding | Only if thehyperfunding.com loads for you (it showed "deployment paused" on 22 Dec): EA rule, 2-Step 100K rules, indices leverage | $25K/yr on paper at $399 (third-party rules) |
      | Trio | 100K price, targets, loss limits | unknown: priced same day |
      Full list: [`5_QUESTIONS_TO_CHECK.md`](5_QUESTIONS_TO_CHECK.md). An outside review of the 26 unreadable firms (22 Dec) settled
      23 of them: all out or failed (FundingRock, Propanium, Moneta, Plutus, Minta, The Funded Pro priced and lose; Equity Edge bans EAs).

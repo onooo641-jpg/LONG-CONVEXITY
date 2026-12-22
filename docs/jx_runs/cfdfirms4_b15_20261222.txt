@@ -1,0 +1,23 @@
+CFDFIRMS3: 1 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party] (lev 8, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]     OD575 f0.125 k8  |   11,457   26,899   30,069   2,793   10.8   11,670   25,932 | SIMILAR (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]     1.8  12.5  17.6   7.6  12.0  31.8  39.2   8.8  55.9  18.9  -3.4   losing years 1
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]   f0.125 k8 6,061; f0.1 k8 1,417; f0.15 k8 -863; f0.125 k6 753
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]   real   30,069  flip median   12,542  real pctile 97%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]     30,069 cash  2,793 ratio  10.8 fee   399  flagged
+  FAIL (0): 
+
+Counts: SIMILAR 1, PASS 0, FAIL 0 of 1

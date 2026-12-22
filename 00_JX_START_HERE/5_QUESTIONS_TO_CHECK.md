@@ -14,12 +14,12 @@ A screenshot is enough for every item. Each firm is priced the same day. No supp
 
 | Firm | Site | Status |
 |---|---|---|
-| Hyper Funding | thehyperfunding.com | **$24.4K/yr on paper** (third-party rules: $499, 8%/5%, 4% daily, 10% static, 85%). But on 22 Dec every page showed **"This deployment is temporarily paused"** (hosting paused). If it loads for you: screenshot the EA/bot rule, the Downforce Pro 2-Step 100K rules and indices leverage. Do not buy before that. |
+| Hyper Funding | thehyperfunding.com | **$25K/yr on paper** at the $399 Pro price (third-party rules: 8%/5%, 4% daily, 10% max, 5 min days). From our servers the site still shows **"deployment paused"** (22 Dec, twice). Open it yourself: if it loads, screenshot the **EA/bot rule** and **indices (US100) leverage**. Do not buy before that. |
 | Trio Funded | triofunded.triomarkets.com | 100K price, targets, daily and max loss (MT5 and own EAs allowed) |
-| Living Off 4x | livingoff4x.com | 2-Step 100K price (bot rewrite needed) |
 
 ## Settled (no need to check)
 
+- **Out:** Living Off 4x ($600, indices only 1:10).
 - **Priced and failed:** FundingRock 2-Step (never pays on ticks: 6% max with 3% daily), Propanium Two-Step Prime (loses money even before the fee: 4%/7% limits plus a 5% daily
   profit cap), Moneta 2-Step ($3.6K/yr), Plutus Two-Step and Freedom, Minta 2-Step, The Funded Pro 2-Step.
 - **Out:** Equity Edge (EAs banned), Traderscale (all automation banned), TrueFund and Rhodium FX (EAs banned), RZR

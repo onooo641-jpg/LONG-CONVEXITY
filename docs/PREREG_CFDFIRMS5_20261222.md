@@ -264,3 +264,9 @@ paused"); re-render the www pages. Hyper Funding Downforce Pro 2-Step 100K now $
 4% daily, 10% max, 5 minimum trading days, up to 90% (85% kept). Priced as `CFDF4_BATCH=15`, same grid and gates;
 Stage B as context. Living Off 4x 2-Step 100K is $600 with indices 1:10: OUT without pricing (both 1:10 firms priced in
 round 3 lost money). Trio still has no targets or loss limits.
+**Addendum L result.** Stage A (`docs/jx_runs/cfdfirms4_b15_20261222.txt`): Hyper Funding at $399 SIMILAR $30,069 (cash
+$2,793, flip median $12,542, real at 97th pct). Stage B ticks, context (`docs/jx_runs/cfdfirms5_l_us100_20261222.txt`):
+**$25,044** (2021-23 $26,899, 2016-20 $11,457, cash $2,394; first payout median 111 days, 90% 224, 19% never paid).
+www.thehyperfunding.com re-rendered from US servers: all six pages still **HTTP 402 "deployment paused"**. The outside
+review's "website loads" may come from a cached copy; unverified. Status unchanged: on paper only, on hold until Jx sees
+the live site and its EA rule and indices leverage pass the rules gate.
