@@ -107,3 +107,29 @@ fundedenigma, bestprops). The bot is MQL5, so a firm must offer MT5.
   FunderBlu, Funded by Elevate, Pinex, Papaya, Atlas Funded, Hydra, Propvator (Funded-X).
 Each firm that passes Stage 0 on its official pages (MT5, EAs on funded, Malaysia, rules complete, price) is added to
 `BATCH` in `scripts/cfdfirms4_20261221.py` with its sources in a later addendum before it is priced.
+
+## Addendum C (2026-12-22, before any batch-2 pricing): official-site screen of batches 3a and 3b
+Renders `data/public/prop7_render_cfd85amx_n24.json.gz` (3a, 450 pages) and `data/public/prop7_render_cfd85alp_n14.json.gz`
+(3b, 302 pages). Stage 0 tests, in order: MT5 offered; our own EA allowed on funded accounts without approval; Malaysia
+not restricted; rules complete; price shown.
+- **Out, bots need approval or are banned:** NYS Markets (approval), FTUK (no bots), Clickfunded (verified bots only),
+  Alpine Funded ("EAs that place trades by themselves" not allowed), Prime Bullwaves (pre-approved EAs only),
+  PineX Capital (help article: EAs, bots and copiers not allowed on any account).
+- **Out, no MT5:** SFX Funded, FundYourFX, Space Funded, Next Level Funded (Match-Trader / Platform 5 / DashTrade),
+  Vest (own perps), Capital Mint (Match-Trader / Platform 5), Forexive (Platform 5 on every model), Firewood (own
+  FireTrader browser platform), Day One Funded, Funded by Elevate, Papaya (DXtrade / MatchTrader / cTrader / PropX).
+- **Out, site unreadable or not a firm:** Top Trader Prime (404), OspreyFX, Pip Traders Funding (403), Prop Number One,
+  Trio Funded (bot-check page only), Propvator (the rendered domain is a review site, not Funded-X).
+- **Out, too small or wrong model:** Pipstone (max $20K, bots only "human-like"), WeMasterTrade (copy-trading model,
+  max $50K), FunderBlu (terms: "You will not use automated tools or bots"; platform not shown).
+- **Still in play, rules or price incomplete (batch-4 render `cfd86*` queued 2026-12-22):** Investabl, WeGetFunded,
+  FundedVerse EA 1-Step, Funded Trader Markets 2-Step Plus, Amadeux 2 Etapas, Eightcap One Phase, OctoFunded 2-Step,
+  RZR (Hantec), QT Funded, Plutus.
+- **Still in play, batch-5 render (`cfd87*`):** Atlas Funded (MT5, "EAs & copiers allowed" on evaluation and funded;
+  Instant 50K $210 sale / $381: 3% daily, 5% EOD trailing, 20% consistency, 14-day payouts, 90%; 1-/2-Step rules not
+  rendered; country list not read) and Hydra (instant only; MT5 for forex/CFD; 3% daily, 4% trailing on equity capped at
+  the initial balance, best day 15/50/25% by tier, buffer 5/8/0%, 75% split; index leverage 5x; restricted list
+  excludes Malaysia; EAs banned only where they copy trades; prices not rendered).
+OctoFunded is priced as **flagged** (EAs run "on the platform or through the OctoFunded Robot API"; MT5 only under "other
+platforms"), not "rules read". Every firm that clears Stage 0 is added to `BATCH["2"]` with sources in Addendum D before
+it is priced; grid, choice rule, gates and costs are unchanged from the batch-1 rules above.
