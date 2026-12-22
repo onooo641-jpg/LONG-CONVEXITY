@@ -1,20 +1,2 @@
-cfd93det https://falconfunded.com/faqs/can-i-use-automated-trading-systems-eas/: 200, text 4828
-cfd93det https://falconfunded.com/what-are-the-restricted-or-prohibited-trading-strategies-at-falcon-funded/: 200, text 20139
-cfd93det https://falconfunded.com/what-are-the-payout-rules-for-the-falcon-funded-trader/: 200, text 6482
-cfd93det https://falconfunded.com/risk-to-reward-loss-efficiency-rule/: 200, text 5486
-cfd93det https://falconfunded.com/faq-categories/trading/: 200, text 5011
-cfd93det https://falconfunded.com/faq-categories/funded-account-challenge/: 200, text 4905
-cfd93det https://falconfunded.com/faq-categories/payment-withdrawal-info/: 200, text 5044
-cfd93det https://falconfunded.com/how-it-works/: 200, text 5334
-cfd93det https://falconfunded.com/faqs/how-often-can-i-withdraw-profits/: 200, text 5587
-cfd93det https://falconfunded.com/faqs/can-i-use-martingale-and-other-indicators/: 200, text 4515
-cfd93det https://falconfunded.com/terms-of-service/: 200, text 49783
-cfd93det https://www.venusfunded.com/offer: 200, text 2026
-cfd93det https://www.venusfunded.com/terms-of-service: 404, text 14
-cfd93det https://www.venusfunded.com/terms: 404, text 14
-cfd93det https://www.venusfunded.com/risk-disclosure: 404, text 14
-cfd93det https://www.venusfunded.com/index.html: 404, text 14
-cfd93det https://fundedtraderspro.com/about/: 200, text 2432
-cfd93det https://fundedtraderspro.com/independence-disclosure/: 200, text 1336
-cfd93det https://fundedtraderspro.com/contact/: 200, text 2106
-wrote prop7_render_cfd93det.json.gz: 19 pages
+cfd94ven https://venusfunded.com/: 200, text 57792
+wrote prop7_render_cfd94ven.json.gz: 1 pages
