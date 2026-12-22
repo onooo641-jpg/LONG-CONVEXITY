@@ -1,0 +1,27 @@
+CFDFIRMS3: 8 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port] (lev 4, risk 1.00%); Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port] (lev 12, risk 1.00%); Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port] (lev 4, risk 1.00%); Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port] (lev 12, risk 1.00%); TenTrade TenEdge 1-Step 100K lev4 [EA policy unread] (lev 4, risk 1.00%); TenTrade TenEdge 1-Step 100K lev12 [EA policy unread] (lev 12, risk 1.00%); Shark Funded Lite 2-Step 100K lev4 [EA policy unread] (lev 4, risk 1.00%); Shark Funded Lite 2-Step 100K lev12 [EA policy unread] (lev 12, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port]   OD630 f0.2   k3  |    3,164    4,954    3,275     800    4.1    6,970    3,068 | FAIL C4 (rules read)
+Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]  ODT575 f0.2   k2  |     -248     -267    1,413     400    3.5     -240      607 | FAIL C1,C2,C4 (rules read)
+Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]  ORB585 f0.2   k6  |    1,347   10,991    3,988   2,700    1.5   -1,351    3,661 | FAIL C2,C4 (rules read)
+Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]  ORB615 f0.15  k3  |    1,735   10,607    3,816   1,800    2.1    1,743     -549 | FAIL C3,C4 (rules read)
+TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]        ORB585 f0.15  k6  |    7,198   25,117    4,121   4,680    0.9      805    2,401 | FAIL C4 (rules read)
+TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]       ODF615 f0.125 k6  |   10,991    9,133   -2,388  11,868   -0.2   18,206   -3,913 | FAIL C3,C4 (rules read)
+Shark Funded Lite 2-Step 100K lev4 [EA policy unread]       ORB615 f0.15  k3  |    3,159    6,562    1,148   2,848    0.4     -950       32 | FAIL C2,C4 (rules read)
+Shark Funded Lite 2-Step 100K lev12 [EA policy unread]       OD575 f0.125 k8  |   12,629   21,316   20,645   6,312    3.3    6,108   17,884 | PASS (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]      14.7  -1.7  16.8  10.7   4.5  13.1  28.6  15.4  56.6  -4.8  -7.8   losing years 3
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]     f0.125 k8 4,508; f0.1 k8 1,428; f0.15 k8 2,205; f0.125 k6 391
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  PASS    Shark Funded Lite 2-Step 100K lev12 [EA policy unread]       20,645 cash  6,312 ratio   3.3 fee   356  rules read
+  FAIL (7): TenTrade TenEdge 1-Step 100K lev4 [EA policy unread] C4; Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port] C2,C4; Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port] C3,C4; Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port] C4; Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port] C1,C2,C4; Shark Funded Lite 2-Step 100K lev4 [EA policy unread] C2,C4; TenTrade TenEdge 1-Step 100K lev12 [EA policy unread] C3,C4
+
+Counts: SIMILAR 0, PASS 1, FAIL 7 of 8

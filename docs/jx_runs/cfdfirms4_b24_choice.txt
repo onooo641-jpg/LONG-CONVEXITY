@@ -1,0 +1,8 @@
+Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port]|OD|630|0.2|3
+Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]|ODT|575|0.2|2
+Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]|ORB|585|0.2|6
+Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]|ORB|615|0.15|3
+TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]|ORB|585|0.15|6
+TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]|ODF|615|0.125|6
+Shark Funded Lite 2-Step 100K lev4 [EA policy unread]|ORB|615|0.15|3
+Shark Funded Lite 2-Step 100K lev12 [EA policy unread]|OD|575|0.125|8

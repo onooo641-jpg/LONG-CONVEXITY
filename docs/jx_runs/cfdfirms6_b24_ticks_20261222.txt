@@ -1,0 +1,22 @@
+NOTE: Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port]: Stage A choice OD630 f0.2 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]: Stage A choice ODT575 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]: Stage A choice ORB585 f0.2 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]: Stage A choice ODF615 f0.125 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Shark Funded Lite 2-Step 100K lev4 [EA policy unread]: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port] 1.00%/0.50%     7,547    13,058     3,096      2,250
+  TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]       0.75%/0.50%     6,930    12,517     5,090      1,319
+  TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]      1.50%/0.50%    13,354    18,423    11,401      3,510
+  Shark Funded Lite 2-Step 100K lev4 [EA policy unread]      0.75%/0.75%     7,081    12,956       660      2,492
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]     0.75%/0.75%    11,463    14,902     6,872      3,204
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]   121   248     900   2,500    23%
+  TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]         144   272   1,170   1,544     3%
+  TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]         58   142   1,170   1,679     5%
+  Shark Funded Lite 2-Step 100K lev4 [EA policy unread]        140   282     712   2,117    26%
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]       114   240   1,068   2,089    25%

@@ -3089,9 +3089,6 @@ def main(argv):
     return 0
 
 
-if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
-
 
 def job_r5pdf():
     """CFDFIRMS6: firm rule PDFs (Eightcap Challenges, TenTrade, Now Trade) -> text (gz), one file per PDF."""
@@ -3128,3 +3125,7 @@ def job_r5pdf():
 
 
 JOBS["r5pdf"] = job_r5pdf
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

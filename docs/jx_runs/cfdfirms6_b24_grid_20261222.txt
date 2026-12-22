@@ -1,0 +1,37 @@
+NOTE: Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port]: Stage A choice OD630 f0.2 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]: Stage A choice ODT575 f0.2 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]: Stage A choice ORB585 f0.2 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]: Stage A choice ODF615 f0.125 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Shark Funded Lite 2-Step 100K lev4 [EA policy unread]: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Part A: 8 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port] 1.00% -> 0.50%/0.50% |    1,241    3,950    4,543     400   11.4    1,490    4,435 | FAIL C4 (rules read)
+Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port] 1.00% -> 0.50%/0.50% |    2,114    3,950    5,730     440   13.0    1,334    3,500 | FAIL C4 (rules read)
+Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]   1.00% -> 1.50%/0.50% |    4,059   11,530    7,133     900    7.9    5,186    9,332 | FAIL C4 (rules read)
+Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]  1.00% -> 1.00%/0.50% |    3,096   13,058   16,515   1,800    9.2    9,575   13,444 | SIMILAR (rules read)
+TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]           1.00% -> 0.75%/0.50% |    5,090   12,517   13,699   1,826    7.5    4,568    9,907 | PASS (rules read)
+TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]          1.00% -> 1.50%/0.50% |   11,401   18,423   18,673   3,510    5.3    7,985   13,235 | SIMILAR (rules read)
+Shark Funded Lite 2-Step 100K lev4 [EA policy unread]          1.00% -> 0.75%/0.75% |      660   12,956   11,024   2,136    5.2    2,938    9,046 | PASS (rules read)
+Shark Funded Lite 2-Step 100K lev12 [EA policy unread]         1.00% -> 0.75%/0.75% |    6,872   14,902   14,798   3,560    4.2    3,841   13,309 | PASS (rules read)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port]      -453
+  Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]      -493
+  Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]          78
+  Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]        392
+  TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]               2,019
+  TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]              8,981
+  Shark Funded Lite 2-Step 100K lev4 [EA policy unread]             -1,362
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]             1,464
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]  real   16,515  flip median    4,298  real pctile 98%
+  TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]           real   13,699  flip median    3,761  real pctile 99%
+  TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]          real   18,673  flip median    6,649  real pctile 100%
+  Shark Funded Lite 2-Step 100K lev4 [EA policy unread]          real   11,024  flip median    2,991  real pctile 98%
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]         real   14,798  flip median    5,342  real pctile 96%
+
+SUMMARY: SIMILAR Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port] ER 1.00% RF 0.50% 16,515/yr, PASS TenTrade TenEdge 1-Step 100K lev4 [EA policy unread] ER 0.75% RF 0.50% 13,699/yr, SIMILAR TenTrade TenEdge 1-Step 100K lev12 [EA policy unread] ER 1.50% RF 0.50% 18,673/yr, PASS Shark Funded Lite 2-Step 100K lev4 [EA policy unread] ER 0.75% RF 0.75% 11,024/yr, PASS Shark Funded Lite 2-Step 100K lev12 [EA policy unread] ER 0.75% RF 0.75% 14,798/yr  (8 programs, 200 cells searched)
