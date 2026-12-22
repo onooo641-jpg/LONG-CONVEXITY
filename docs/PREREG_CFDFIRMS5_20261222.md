@@ -71,3 +71,9 @@ Score requirement" (2-Step page: "Consistency Rule None" for challenge and funde
 doubles the account after 4 months and 4 payouts without violation (not modelled, upside); one MT5 login at a time;
 idle 21 days frozen. Spread page gives no numbers; commission still on no public page. Verdict unchanged: on hold until
 the free-trial MT5 shows the US100 commission ($0 → $25.9K/yr; $8/lot → fails).
+
+## Addendum C (before running): AIFO at sizing leverage 1:50 (Jx, 22 Dec)
+Jx's check: 2-Step challenge and funded indices leverage 1:50. Context run with the notional cap at 50x balance instead
+of 20x (`CFDF5_LEV=50`), with and without $8/lot commission. Note before running: AIFO's gambling clause (>40% of margin
+in one instrument) equals a 20x notional cap at 1:50, so 50x is reported as context only; the verdict uses whichever
+cap keeps margin ≤40%.

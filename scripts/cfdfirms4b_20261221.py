@@ -72,6 +72,8 @@ def main():
         CI.LEV[n] = F3.P[n][1]
     BK_main_setup()
     jobs = [(n, F3.P[n][1]) for n in names] + [(n, F4.CONTEXT_LEV[n]) for n in names if n in F4.CONTEXT_LEV]
+    if os.environ.get("CFDF5_LEV"):                 # CFDFIRMS5 context: one sizing leverage only
+        jobs = [(n, int(os.environ["CFDF5_LEV"])) for n in names]
     with mp.get_context("fork").Pool(min(4, len(jobs))) as p:
         res = dict(p.map(one, jobs))
     print("CFDFIRMS4 Stage B: current engine (2024-26 tick replay, bot quote rule, plain entry, risk 1%, cost x1)\n")
