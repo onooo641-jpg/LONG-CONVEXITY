@@ -63,13 +63,13 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
-- **Rescue test for failed CFD firms (22 Dec, your idea):** different risk sizes on all 53 failed programs, plus the 4
-  firms skipped for best-day rules. Best-day firms: all 4 fail. Risk sizes: 5 come back on paper (bigger challenge bets
-  help because a failed challenge only costs the fee; a coin flip earns most of it too). On real ticks: Blueberry $47.9K,
-  Hola Prime $46.3K, Audacity $40.9K, FundedElite $22.2K (cash $13-15K, $5.7K). None is buyable yet: Lark caps risk at 1%
-  (stays failed), Hola's rules are unreadable, the other three need their current official rules read (in progress).
-  **Bug fixed on the way:** 09:50-entry programs traded nothing on the real-tick test. FundingRock was wrongly failed
-  (really $19.7K/yr), but it runs on cTrader/TradeLocker, not MT5, so it stays out. No dashboard firm was affected.
+- **Rescue test for failed CFD firms (22 Dec, your idea): no firm rescued.** Tried other risk sizes (0.5–2%, separately
+  for challenge and funded) on all 53 failed programs, and priced the 4 firms skipped for best-day rules. Best-day firms
+  all fail. Five looked rescued ($22–48K/yr on ticks), but each fell over on the firm's own current rules: Lark caps risk
+  at 1%; Blueberry gives indices only 1:10 ($0.8K/yr); Audacity has a 50% consistency rule ($3.4K/yr); FundedElite no
+  longer sells that account; Hola's rules are unreadable. Both Blueberry and Audacity also allow only bots you coded
+  yourself. **Bug fixed on the way:** 09:50-entry programs traded nothing on the real-tick test; FundingRock was wrongly
+  failed (really ~$19.7K/yr) but runs on cTrader/TradeLocker, not MT5, so it stays out. No dashboard firm was affected.
 - New CFD firms, round 4 **done (22 Dec)**: 33 firms never seen before. No clean new pass. Alpha Forex Capital prices at
   $39.4K/yr on real ticks (rules on its own site), but Trustpilot removed fake reviews and hides its rating, recent reviews
   say funded payouts went unpaid for months, and PropFirmMap rates payout reliability F: **not recommended**. FXC

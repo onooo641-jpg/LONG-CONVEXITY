@@ -83,3 +83,13 @@ consistency on the live stage**, bi-weekly, 75%, index leverage unread (sizing 8
 Compliance found (both): **EAs only if self-built.** Blueberry: "you wrote the code yourself... not commissioned", and
 disclosed to support and approved before the first trade. Audacity: "EAs that they have personally developed".
 Malaysia: not on Blueberry's restricted list; Audacity's list page 404.
+
+## Final result (22 Dec)
+Capped re-run (`docs/jx_runs/cfdrescue_caps_20261222.txt`, ticks `docs/jx_runs/cfdrescueb_caps_us100_20261222.txt`):
+Blueberry 2%/1% $37.1K, Hola Prime 1.5%/1.5% $37.1K, Audacity $40.9K, FundedElite $22.2K on ticks; Lark back to FAIL.
+**On the official rules (addendum 2, `docs/jx_runs/cfdfirms4_b20_20261222.txt`, `docs/jx_runs/cfdrescue_b20_20261222.txt`)
+both remaining firms FAIL at every allowed risk:** Blueberry 1-Step $829/yr (indices 1:10, 3 days >= 0.5%), Audacity
+Ability One $3,385/yr (50% live consistency). The rescues came from stale third-party rules (17 Dec), not from risk size.
+**Verdict: no CFD firm rescued.** Higher challenge risk helps only where it is allowed and the firm already nearly passes
+(as CFDBOOST found for the adopted firms). Lasting outputs: the firm-cap mechanism, and the OD590 tick-data fix
+(FundingRock really ~$19.7K/yr on ticks, but cTrader/TradeLocker only and conflicting EA terms: out).

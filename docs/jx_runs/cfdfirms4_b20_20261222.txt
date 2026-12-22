@@ -1,0 +1,18 @@
+CFDFIRMS3: 2 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Blueberry 1-Step Classic 100K official (lev 4, risk 1.00%); Audacity Ability One 100K official (lev 8, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Blueberry 1-Step Classic 100K official                      ORB585 f0.15  k6  |    9,366   26,011      829   5,288    0.2    3,238    1,459 | FAIL C4 (rules read)
+Audacity Ability One 100K official                          ORB615 f0.15  k3  |    5,227   12,283    2,317   7,686    0.3    1,702    1,609 | FAIL C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (2): Audacity Ability One 100K official C4; Blueberry 1-Step Classic 100K official C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 2 of 2
