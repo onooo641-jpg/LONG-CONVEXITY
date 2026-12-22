@@ -106,6 +106,15 @@ BATCH = {
         "Atlas Instant Standard 100K": (dict(size=K, fee=635.0, evals=[],
                                              funded=fu(.03, .05, ("every", 14), split=.9, trail=True, basis="balance",
                                                        min_days=5, cons=.2)), 20, .01, "flagged"),
+    "6": {
+        # CFDFIRMS5 Addendum D. venusfunded.com home configurator ($100K 1-Step $450 list; render
+        # data/public/prop7_render_cfd94ven.json.gz) and /faq (render c91cmcfunded_n22): 1-Step target 8%, daily 6% of
+        # the initial balance below the higher of balance/equity at 17:00 NY (FAQ; site table says 7%, stricter used),
+        # max loss 15% static on equity, no minimum days in the challenge, funded 5 trading days (per payout cycle,
+        # conservative), payouts 14 days after the first funded trade then every 14 days, 95%, no consistency, 1:200
+        # (sizing cap 20 as every firm). Fee refund at first scale-up not modelled. Commission not read ($0 here).
+        "Venus 1-Step 100K": (dict(size=K, fee=450.0, evals=[ev(.08, .06, .15)],
+                                   funded=fu(.06, .15, ("every", 14), split=.95, min_days=5)), 20, .01, "official; commission unread"),
     },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
@@ -113,7 +122,7 @@ CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other a
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
