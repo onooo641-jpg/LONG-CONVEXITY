@@ -1,57 +1,29 @@
-cfd97plu https://plutustradebase.com/faq/: 404, text 7104
-cfd97plu https://plutustradebase.com/two-step-rules/: 404, text 7104
-cfd97plu https://plutustradebase.com/freedom-rules/: 200, text 14010
-cfd97plu https://plutustradebase.com/pricing/: 404, text 7104
-cfd97plu https://plutustradebase.com/adventure-rules: 200, text 13201
-cfd97plu https://plutustradebase.com/affiliates-terms/: 200, text 24322
-cfd97plu https://plutustradebase.com/aml-policy/: 200, text 49348
-cfd97plu https://plutustradebase.com/ar/faq/: 404, text 6738
-cfd97plu https://plutustradebase.com/cookie-policy/: 200, text 26721
-cfd97plu https://plutustradebase.com/de/faq/: 404, text 8264
-cfd97plu https://plutustradebase.com/es/faq/: 404, text 8226
-cfd97plu https://plutustradebase.com/faqs/: 200, text 25139
-cfd97plu https://plutustradebase.com/feedbacks/: 404, text 7104
-cfd97plu https://plutustradebase.com/fr/faq/: 404, text 8666
-cfd97plu https://plutustradebase.com/freedom-rules: 200, text 14010
-cfd97plu https://plutustradebase.com/id/faq/: 404, text 7991
-cfd97plu https://plutustradebase.com/instant-funding-rules: 200, text 14302
-cfd97plu https://plutustradebase.com/it/faq/: 404, text 8251
-cfd97plu https://plutustradebase.com/lightning-rules: 200, text 12858
-cfd97plu https://plutustradebase.com/lightning-rules/: 200, text 12858
-cfd97plu https://plutustradebase.com/nl/faq/: 404, text 8292
-cfd97plu https://plutustradebase.com/privacy-policy: 200, text 36640
-cfd97plu https://plutustradebase.com/privacy-policy/: 200, text 36640
-cfd97plu https://plutustradebase.com/pt/faq/: 404, text 8115
-cfd97plu https://plutustradebase.com/termsconditions/: 200, text 184008
-cfd97trio https://triofunded.triomarkets.com/: 200, text 4237
-cfd97trio https://triofunded.triomarkets.com/faq/: 200, text 1951
-cfd97trio https://triofunded.triomarkets.com/faq: 429, text 41
-cfd97trio https://triofunded.triomarkets.com/fr/imunify-bot-check: 429, text 41
-cfd97trio https://triofunded.triomarkets.com/pricing: 429, text 41
-cfd97trio https://triofunded.triomarkets.com/wp-content/uploads/2025/12/TrioFunded-Privacy-Policy-v.1.pdf: error: Error: Page.goto: Download is starting
+cfd98mon https://www.monetafunded.com/my/two-step/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://triofunded.triomarkets.com/wp-content/uploads/2025/12/TrioFunded-Privacy-Policy-v.1.pdf", waiting until "networkidle"
+  - navigating to "https://www.monetafunded.com/my/two-step/", waiting until "networkidle"
 , text 0
-cfd97trio https://triofunded.triomarkets.com/wp-content/uploads/2025/12/TrioFunded-TC-v.1.pdf: error: Error: Page.goto: Download is starting
+cfd98mon https://www.monetafunded.com/two-step/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://triofunded.triomarkets.com/wp-content/uploads/2025/12/TrioFunded-TC-v.1.pdf", waiting until "networkidle"
+  - navigating to "https://www.monetafunded.com/two-step/", waiting until "networkidle"
 , text 0
-cfd97trio https://triofunded.triomarkets.com/fr/faq/: 429, text 41
-cfd97mint https://mintacapital.com/: 200, text 10389
-cfd97mint https://mintacapital.com/faq/: 404, text 1691
-cfd97mint https://mintacapital.com/rules/: 404, text 1691
-cfd97mint https://app.mintacapital.com/accounts/new?productId=two-step-100k&coupon=CHRISTMAS26: 200, text 538
-cfd97mint https://www.mintacapital.com/help: 200, text 2270
-cfd97mon https://monetafunded.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+cfd98mon https://www.monetafunded.com/pricing/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://monetafunded.com/", waiting until "networkidle"
+  - navigating to "https://www.monetafunded.com/pricing/", waiting until "networkidle"
 , text 0
-cfd97mon https://monetafunded.com/faq/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://monetafunded.com/faq/", waiting until "networkidle"
-, text 0
-cfd97mon https://monetafunded.com/trading-rules/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://monetafunded.com/trading-rules/", waiting until "networkidle"
-, text 0
-wrote prop7_render_cfd97plu_cfd97trio_cfd97mint_cfd97mon.json.gz: 41 pages
+cfd98pan https://propanium.com/challenge-rules/TWO_STEP_PRIME: 200, text 2531
+cfd98pan https://propanium.com/: 200, text 6301
+cfd98pan https://propanium.com/pricing: 404, text 842
+cfd98pan https://propanium.com/challenge-rules: 200, text 12584
+cfd98pan https://propanium.com/legal/privacy-policy: 200, text 17263
+cfd98pan https://propanium.com/legal/terms-conditions: 200, text 38495
+cfd98pan https://propanium.com/challenge-rules/BOOST_PRIME: 200, text 2794
+cfd98pan https://propanium.com/challenge-rules/FLASH_v4: 200, text 2538
+cfd98pan https://propanium.com/challenge-rules/INSTANT_CLASSIC: 200, text 2752
+cfd98pan https://propanium.com/challenge-rules/INSTANT_PRIME: 200, text 3651
+cfd98pan https://propanium.com/challenge-rules/ONE_STEP_PRIME_v2: 200, text 2484
+cfd98pan https://propanium.com/challenge-rules/STARTER_v2: 200, text 3393
+cfd98trio https://triofunded.triomarkets.com/pricing/: 200, text 51
+cfd98trio https://triofunded.triomarkets.com/en/pricing/: 200, text 51
+cfd98trio https://triofunded.triomarkets.com/en/: 200, text 51
+cfd98trio https://triofunded.triomarkets.com/en/faq/: 200, text 51
+wrote prop7_render_cfd98mon_cfd98pan_cfd98trio.json.gz: 19 pages
