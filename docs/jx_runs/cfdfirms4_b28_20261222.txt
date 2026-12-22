@@ -1,0 +1,21 @@
+CFDFIRMS3: 5 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Paid To Trade 2-Step 80K lev4 [EA needs written OK] (lev 4, risk 1.00%); Paid To Trade 2-Step 80K lev12 [EA needs written OK] (lev 12, risk 1.00%); Gemscend 2-Step 100K [needs port] (lev 4, risk 1.00%); Axiqon 2-Step 100K [needs port] (lev 4, risk 1.00%); ATS 1-Step 100K [needs port] (lev 4, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Paid To Trade 2-Step 80K lev4 [EA needs written OK]         ORB585 f0.2   k8  |    3,380   13,038     -592   5,931   -0.1      664     -973 | FAIL C3,C4 (rules read)
+Paid To Trade 2-Step 80K lev12 [EA needs written OK]        ODT575 f0.15  k2  |      987   -1,099     -353   3,954   -0.1   -1,539   -2,145 | FAIL C1,C2,C3,C4 (rules read)
+Gemscend 2-Step 100K [needs port]                           ODT600 f0.2   k3  |      665   12,146    3,564   1,320    2.7   -1,321    2,806 | FAIL C2,C4 (rules read)
+Axiqon 2-Step 100K [needs port]                             ODT575 f0.075 k3  |    1,964   -1,171     -828   2,340   -0.4     -585   -1,035 | FAIL C1,C2,C3,C4 (rules read)
+ATS 1-Step 100K [needs port]                                ORB585 f0.15  k6  |    5,736   26,970   -1,323  10,000   -0.1       -7     -963 | FAIL C2,C3,C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (5): Gemscend 2-Step 100K [needs port] C2,C4; Paid To Trade 2-Step 80K lev12 [EA needs written OK] C1,C2,C3,C4; Paid To Trade 2-Step 80K lev4 [EA needs written OK] C3,C4; Axiqon 2-Step 100K [needs port] C1,C2,C3,C4; ATS 1-Step 100K [needs port] C2,C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 5 of 5

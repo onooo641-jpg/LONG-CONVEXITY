@@ -11,7 +11,7 @@ A screenshot is enough for every item. Each firm is priced the same day. No supp
 | 3 | **Venus Funded** (venusfunded.com) | Free trial or MT5 after checkout (same steps) | 1. US100 commission 2. US100 margin/leverage | $50.3K/yr at $0, $26.4K at $8/lot. Passes either way. Run the bot on your own PC there (its rule: one household / one IP per trader). |
 
 | 4 | **FXIFY** Pay Later (fxify.com) | After the $5 sign-up: MT5 → US100 → **Specification** | US100 commission and leverage (we priced 1:10, $0 commission) | $12.4K/yr. Low priority: only $5 to start |
-| 5 | **Audacity** (audacity.capital) | Knowledge Center: "What is the available leverage?" and the restricted-country list | Index leverage; is Malaysia allowed | $14.6K/yr on the 2-Step if indices are 1:20 or more; out at 1:10. Low priority |
+| 5 | **Audacity** (audacity.capital) | Knowledge Center: "What is the available leverage?" and the restricted-country list | Index leverage; is Malaysia allowed | If indices are 1:20 or more: 2-Step $14.6K/yr, and Ability One with the consistency guard $13.6K/yr ($3.3K cash). Both out at 1:10. Low priority |
 
 ## B. Only if its website comes back
 

@@ -58,3 +58,15 @@ Paid To Trade 2-Step 80K ($659; sizing 4 and 12, lower-of), Gemscend 2-Step 100K
 ATS 1-Step 100K ($1,000), all three at sizing 4 (indices 1:10 per the white-label FAQ). Rules in the batch notes;
 payout cycle of the white-label family assumed 30 days (flag). Propanium not priced: only 5K/10K Boost prices are
 published, and a 10K account cannot reach $10K/yr (lifetime payouts capped at 50% of size). Same chain and verdict as Part A.
+
+## Part B result (batch 28, ticks 2024-26: `docs/jx_runs/cfdrescue3_b28_ticks_20261222.txt`)
+- Paid To Trade 2-Step 80K: FAIL. $5,497 on bars at sizing 4 (lower-of); $7,818 on ticks even at sizing 12.
+- Gemscend 2-Step 100K: FAIL, $6,286 on ticks (bars passed at $11,038).
+- ATS 1-Step 100K: FAIL, $4,887 on ticks (bars $13,127).
+- Axiqon 2-Step 100K: FAIL on bars ($8,249).
+Cause: 1:10 index leverage and 8%-or-less loss limits keep the position small; 2024-26 ticks are weaker than bars.
+
+## Final result
+**No new buyable pass.** One conditional: Audacity Ability One 100K with the consistency guard makes $13.6K/yr on ticks
+($3.3K cash) if Audacity's index leverage is 1:20+, $9.3K at 1:10 (just under the bar). The leverage question is
+already on Jx's list. No cTrader/DXtrade port is worth building on these results.

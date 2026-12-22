@@ -1,0 +1,16 @@
+NOTE: Paid To Trade 2-Step 80K lev4 [EA needs written OK]: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Paid To Trade 2-Step 80K lev12 [EA needs written OK]: Stage A choice ODT575 f0.15 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Gemscend 2-Step 100K [needs port]: Stage A choice ODT600 f0.2 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Axiqon 2-Step 100K [needs port]: Stage A choice ODT575 f0.075 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ATS 1-Step 100K [needs port]: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  Paid To Trade 2-Step 80K lev12 [EA needs written OK]       1.50%/0.50%     7,818    11,257     3,754      5,931
+  Gemscend 2-Step 100K [needs port]                          0.50%/0.75%     6,286     8,975     1,377      1,980
+  ATS 1-Step 100K [needs port]                               1.00%/1.25%     4,887    17,060     1,637      6,000
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  Paid To Trade 2-Step 80K lev12 [EA needs written OK]          99   182   1,977   2,001    18%
+  Gemscend 2-Step 100K [needs port]                            206   334   1,320  10,943    35%
+  ATS 1-Step 100K [needs port]                                 180   308   2,000   3,216    18%

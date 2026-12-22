@@ -1,0 +1,5 @@
+Paid To Trade 2-Step 80K lev4 [EA needs written OK]|ORB|585|0.2|8
+Paid To Trade 2-Step 80K lev12 [EA needs written OK]|ODT|575|0.15|2
+Gemscend 2-Step 100K [needs port]|ODT|600|0.2|3
+Axiqon 2-Step 100K [needs port]|ODT|575|0.075|3
+ATS 1-Step 100K [needs port]|ORB|585|0.15|6

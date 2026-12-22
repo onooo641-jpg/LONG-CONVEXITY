@@ -1,0 +1,27 @@
+NOTE: Paid To Trade 2-Step 80K lev4 [EA needs written OK]: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Paid To Trade 2-Step 80K lev12 [EA needs written OK]: Stage A choice ODT575 f0.15 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Gemscend 2-Step 100K [needs port]: Stage A choice ODT600 f0.2 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Axiqon 2-Step 100K [needs port]: Stage A choice ODT575 f0.075 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ATS 1-Step 100K [needs port]: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Part A: 5 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Paid To Trade 2-Step 80K lev4 [EA needs written OK]            1.00% -> 1.00%/1.00% |      393    5,561    5,497   3,954    1.4    2,317    9,281 | FAIL C4 (rules read)
+Paid To Trade 2-Step 80K lev12 [EA needs written OK]           1.00% -> 1.50%/0.50% |    3,754   11,257   12,805   4,613    2.8    2,506    7,872 | PASS (rules read)
+Gemscend 2-Step 100K [needs port]                              1.00% -> 0.50%/0.75% |    1,377    8,975   11,038   1,320    8.4    8,619    5,864 | PASS (rules read)
+Axiqon 2-Step 100K [needs port]                                1.00% -> 1.00%/1.00% |      118   11,945    8,249   3,510    2.4    4,454    8,405 | FAIL C4 (rules read)
+ATS 1-Step 100K [needs port]                                   1.00% -> 1.00%/1.25% |    1,637   17,060   13,127   5,000    2.6    2,557    9,948 | PASS (rules read)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  Paid To Trade 2-Step 80K lev4 [EA needs written OK]               -1,757
+  Paid To Trade 2-Step 80K lev12 [EA needs written OK]              -1,103
+  Gemscend 2-Step 100K [needs port]                                 -1,758
+  Axiqon 2-Step 100K [needs port]                                   -2,144
+  ATS 1-Step 100K [needs port]                                      -1,801
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  Paid To Trade 2-Step 80K lev12 [EA needs written OK]           real   12,805  flip median    1,031  real pctile 98%
+  Gemscend 2-Step 100K [needs port]                              real   11,038  flip median    1,603  real pctile 97%
+  ATS 1-Step 100K [needs port]                                   real   13,127  flip median       75  real pctile 98%
+
+SUMMARY: PASS Paid To Trade 2-Step 80K lev12 [EA needs written OK] ER 1.50% RF 0.50% 12,805/yr, PASS Gemscend 2-Step 100K [needs port] ER 0.50% RF 0.75% 11,038/yr, PASS ATS 1-Step 100K [needs port] ER 1.00% RF 1.25% 13,127/yr  (5 programs, 125 cells searched)

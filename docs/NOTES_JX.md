@@ -2741,3 +2741,10 @@ allowed on Instant only) $13.2K/yr but needs $7.8K cash (ratio 1.7); Shark Funde
 1:30+ (unread; $7.1K at 1:10); The Prop Trade PayFlex Edge ($9.99 entry) $7.3K. Out: EZE (bots banned), Eightcap (rules
 PDFs refuse download), Now Trade (LaserTrader only, weak), Blaze/Clarity/Direct Funded (consistency), Alpha Trader Firm
 (EAs banned), others unreadable. Details: docs/PREREG_CFDFIRMS6_20261222.md.
+
+## 2026-12-22 CFDRESCUE3 ("make the failed CFD firms work by any means")
+Consistency guard (bot stops taking profit for the day at the firm's share x target) on Foxx, NextGen, Propify, XPIPS,
+Audacity One, The Prop Trade: only Audacity One improves ($3.4K -> $13.6K/yr on ticks at 1:20 leverage, $9.3K at 1:10).
+Non-MT5 / port firms read (r3port): Funded Room out (bans same instrument at other firms), AI Prop out (Trustpilot
+restricted), Match-Trader firms out (no API); priced Paid To Trade 80K (MT5, EA needs written OK) $7.8K, Gemscend $6.3K,
+ATS $4.9K, Axiqon fail: 1:10 index leverage caps them. No port worth building. Details: docs/PREREG_CFDRESCUE3_20261222.md.
