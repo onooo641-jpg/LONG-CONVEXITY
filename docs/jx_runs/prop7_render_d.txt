@@ -1,58 +1,87 @@
-r5off https://ezefunded.com/: 200, text 15857
-r5off https://ezefunded.com/faq: 200, text 4357
-r5off https://blazefunded.com/: 200, text 7923
-r5off https://claritytraders.com/: 200, text 11498
-r5off https://challenges.eightcap.com/: 200, text 9223
-r5off https://nowtradefunded.com/: 200, text 5478
-r5off https://acidfirm.com/: 522, text 883
-r5off https://acidfirm.com/help/all-the-rules: 522, text 882
-r5off https://tentrade.com/: 200, text 4211
-r5off https://sharkfunded.com/: 200, text 53362
-r5off https://veilontrading.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://veilontrading.com/
+r5rules https://ezefunded.com/challenge?model=1step: 200, text 12987
+r5rules https://ezefunded.com/challenge?model=1step-pro: 200, text 13443
+r5rules https://ezefunded.com/challenge?model=2step: 200, text 13024
+r5rules https://ezefunded.com/challenge?model=2step-pro: 200, text 13420
+r5rules https://ezefunded.com/challenge?model=direct: 200, text 13196
+r5rules https://ezefunded.com/terms: 200, text 38194
+r5rules https://challenges.eightcap.com/day-trader-challenges/: 200, text 8230
+r5rules https://challenges.eightcap.com/wp-content/uploads/2026/10/Eightcap-Challenges-Rules-and-Conditions-V2.3-22.10.26.pdf: error: Error: Page.goto: Download is starting
 Call log:
-  - navigating to "https://veilontrading.com/", waiting until "domcontentloaded"
-, text 0
-r5off https://alphatraderfirm.com/: 200, text 14472
-r5off https://thefundedroom.com/: 200, text 3664
-r5off https://thefundedroom.com/rules: 200, text 10529
-r5off https://fundedhive.com/: 200, text 6586
-r5off https://directfundedtrader.com/: 200, text 6292
-r5off https://theproptrade.com/: 200, text 1584
-r5off https://propfunding.com/: error: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://propfunding.com/
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2026/10/Eightcap-Challenges-Rules-and-Conditions-V2.3-22.10.26.pdf", waiting until "domc, text 0
+r5rules https://challenges.eightcap.com/wp-content/uploads/2026/01/Eightcap-Challenges-General-Terms-and-Conditions.pdf: error: Error: Page.goto: Download is starting
 Call log:
-  - navigating to "https://propfunding.com/", waiting until "domcontentloaded"
-, text 0
-r5off https://fundingfrontier.com/: error: Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://fundingfrontier.com/
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2026/01/Eightcap-Challenges-General-Terms-and-Conditions.pdf", waiting until "domcontent, text 0
+r5rules https://nowtradefunded.com/faqs/: 200, text 1396
+r5rules https://nowtradefunded.com/schedule-of-programs: 200, text 10805
+r5rules https://nowtradefunded.com/challenges/: 200, text 1880
+r5rules https://nowtradefunded.com/terms-and-conditions: 200, text 46221
+r5rules https://sharkfunded.com/terms-and-conditions: 200, text 9644
+r5rules https://askly.co.in/help/sharkfunded: 200, text 937
+r5rules https://tentrade.com/en/prop-funded-trading/: 200, text 7541
+r5rules https://tentrade.com/en/trade/funded-accounts/tenedge-challenge/: 200, text 2529
+r5rules https://tentrade.com/en/trade/funded-accounts/funded-trader/: 200, text 5807
+r5rules https://tentrade.com/en/trade/funded-accounts/evaluation-tenexpress-challenge/: 200, text 2762
+r5rules https://tentrade.com/wp-content/uploads/2026/04/Funded-Terms-2026.pdf: error: Error: Page.goto: Download is starting
 Call log:
-  - navigating to "https://fundingfrontier.com/", waiting until "domcontentloaded"
+  - navigating to "https://tentrade.com/wp-content/uploads/2026/04/Funded-Terms-2026.pdf", waiting until "domcontentloaded"
 , text 0
-r5off https://stayfunded.com/: 200, text 224
-r5off https://www.propradar.tech/firm/now-trade-funded: 200, text 11334
-r5off https://www.propradar.tech/firm/tentrade: 200, text 12535
-r5off https://www.propradar.tech/firm/ultimate-traders: 200, text 11133
-r5off https://www.propradar.tech/firm/gerchik-co: 200, text 12715
-r5off https://www.propradar.tech/firm/directfundedtrader: 200, text 13764
-r5off https://www.propradar.tech/firm/clarity-traders: 200, text 12309
-r5off https://propfirmstats.com/prop-firms/alpha-trader-firm: 200, text 31061
-r5off https://www.consistry.com/prop-firm-rules/the-funded-room: 200, text 18569
-r5off https://propfirmstop.com/reviews/fundedhive/: 200, text 13127
-r5off https://propfirmmap.com/firms/tentrade: 200, text 9574
-r5off https://propfirmmap.com/firms/ats-capital-partners: 200, text 9022
-r5off https://propfirmmap.com/firms/gemscend: 200, text 8118
-r5off https://propfirmmap.com/firms/takecap: 200, text 11367
-r5off https://propfirmmap.com/firms/ai-prop: 200, text 9505
-r5off https://propfirmmap.com/firms/axiqon: 200, text 10740
-r5off https://propfirmmap.com/firms/blink: 404, text 1096
-r5off https://propfirmmap.com/firms/fnc: 404, text 1096
-r5off https://propfirmmap.com/firms/fundedbull: 200, text 10488
-r5off https://propfirmmap.com/firms/fundedfx: 200, text 9611
-r5off https://propfirmmap.com/firms/funded-trader-network: 200, text 9001
-r5off https://propfirmmap.com/firms/fx2-funding: 200, text 8424
-r5off https://propfirmmap.com/firms/get-funded-pro: 200, text 10159
-r5off https://propfirmmap.com/firms/investiqa: 200, text 8290
-r5off https://propfirmmap.com/firms/jasper: 404, text 1096
-r5off https://propfirmmap.com/firms/master-funders: 200, text 11791
-r5off https://propfirmmap.com/firms/paid-to-trade: 200, text 13702
-r5off https://propfirmmap.com/firms/tradeforfund: 200, text 10015
-r5off https://propfirmmap.com/firms/trader-funding-program: 200, text 11143
-wrote prop7_render_r5off.json.gz: 48 pages
+r5rules https://tentrade.com/en/help-centre/faq/: 200, text 3695
+r5rules https://theproptrade.com/terms-and-conditions/: 200, text 35432
+r5rules https://theproptrade.com/symbols-spreads/: 200, text 1356
+r5rules https://theproptrade.com/faq/: 404, text 2423
+r5rules https://theproptrade.com/pricing/: 404, text 2423
+r5rules https://fundedhive.com/faq: 200, text 2761
+r5rules https://ezefunded.com/challenge: 200, text 13023
+r5rules https://ezefunded.com/challenge?model=2step-prime: 200, text 13037
+r5rules https://ezefunded.com/challenge?model=3step: 200, text 13345
+r5rules https://ezefunded.com/challenge?model=exclusive: 200, text 13484
+r5rules https://ezefunded.com/faq: 200, text 4357
+r5rules https://ezefunded.com/legal: 200, text 4281
+r5rules https://ezefunded.com/payouts: 200, text 7977
+r5rules https://challenges.eightcap.com/de/day-trader-challenges/: 200, text 9970
+r5rules https://challenges.eightcap.com/es/day-trader-challenges/: 200, text 9433
+r5rules https://challenges.eightcap.com/hi/day-trader-challenges/: 200, text 8552
+r5rules https://challenges.eightcap.com/id/day-trader-challenges/: 200, text 9577
+r5rules https://challenges.eightcap.com/it/day-trader-challenges/: 200, text 9396
+r5rules https://challenges.eightcap.com/ja/day-trader-challenges/: 200, text 5604
+r5rules https://challenges.eightcap.com/pt-br/day-trader-challenges/: 200, text 9163
+r5rules https://challenges.eightcap.com/wp-content/uploads/2025/11/20251010-Eightcap-International-SYC-Privacy-Policy-V1.2.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2025/11/20251010-Eightcap-International-SYC-Privacy-Policy-V1.2.pdf", waiting until "dom, text 0
+r5rules https://challenges.eightcap.com/wp-content/uploads/2025/11/Eightcap-Challenges-Complaint-Management-Policy-V1.1.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2025/11/Eightcap-Challenges-Complaint-Management-Policy-V1.1.pdf", waiting until "domcon, text 0
+r5rules https://challenges.eightcap.com/wp-content/uploads/2025/11/Eightcap-Challenges-Participant-Verification-Policy-V1.1.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2025/11/Eightcap-Challenges-Participant-Verification-Policy-V1.1.pdf", waiting until "do, text 0
+r5rules https://challenges.eightcap.com/wp-content/uploads/2025/11/eightcap-global-website-terms-of-use.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2025/11/eightcap-global-website-terms-of-use.pdf", waiting until "domcontentloaded"
+, text 0
+r5rules https://challenges.eightcap.com/wp-content/uploads/2026/01/Eightcap-Challenges-Trading-Instrument-List.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2026/01/Eightcap-Challenges-Trading-Instrument-List.pdf", waiting until "domcontentloade, text 0
+r5rules https://challenges.eightcap.com/wp-content/uploads/2026/08/Eightcap-Challenges-Trading-Instrument-List.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://challenges.eightcap.com/wp-content/uploads/2026/08/Eightcap-Challenges-Trading-Instrument-List.pdf", waiting until "domcontentloade, text 0
+r5rules https://challenges.eightcap.com/zh/day-trader-challenges/: 200, text 3627
+r5rules https://webtrader.eightcapglobal.com/terminal: 200, text 245
+r5rules https://www.eightcap.com/en/legal-documents-disclosures: 200, text 7582
+r5rules https://nowtradefunded.com/challenges: 200, text 1880
+r5rules https://nowtradefunded.com/faqs: 200, text 1396
+r5rules https://nowtradefunded.com/privacy-policy: 200, text 11627
+r5rules https://nowtradefunded.com/legal/soa.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://nowtradefunded.com/legal/soa.pdf", waiting until "domcontentloaded"
+, text 0
+r5rules https://nowtradefunded.com/legal/terms-and-conditions.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://nowtradefunded.com/legal/terms-and-conditions.pdf", waiting until "domcontentloaded"
+, text 0
+r5rules https://sharkfunded.com/privacy-policy: 200, text 6200
+r5rules https://tentrade.com/ar/prop-funded-trading/: 200, text 6891
+r5rules https://tentrade.com/en/category/articles/: 200, text 6455
+r5rules https://tentrade.com/en/company/legal-documentations/: 200, text 4411
+r5rules https://tentrade.com/en/funded-trader/: 200, text 5807
+r5rules https://tentrade.com/en/help-centre/contact-us/: 200, text 3189
+wrote prop7_render_r5rules.json.gz: 60 pages
