@@ -1,2 +1,62 @@
-cfd94ven https://venusfunded.com/: 200, text 57792
-wrote prop7_render_cfd94ven.json.gz: 1 pages
+cfd96cmc https://cmcmarketsfunded.com/challenges/: 200, text 6736
+cfd96cmc https://cmcmarketsfunded.com/restricted-jurisdictions/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/restricted-countries/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/programme-rules/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/instruments/: 200, text 88657
+cfd96cmc https://cmcmarketsfunded.com/markets/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/trading-platform/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/trader-api/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/trust-and-security/: 404, text 1618
+cfd96cmc https://cmcmarketsfunded.com/how-it-works/: 200, text 7104
+cfd96cmc https://cmcmarketsfunded.com/support/: 200, text 4583
+cfd96cmc https://cmcmarketsfunded.com/about/: 200, text 3825
+cfd96cmc https://cmcmarketsfunded.com/articles/: 200, text 2843
+cfd96cmc https://cmcmarketsfunded.com/cookie-policy/: 200, text 12220
+cfd96cmc https://cmcmarketsfunded.com/legal/: 200, text 2851
+cfd96cmc https://cmcmarketsfunded.com/payout-policy/: 200, text 50858
+cfd96cmc https://cmcmarketsfunded.com/privacy-policy/: 200, text 25650
+cfd96cmc https://cmcmarketsfunded.com/refund-policy/: 200, text 13975
+cfd96cmc https://cmcmarketsfunded.com/rules/: 200, text 5849
+cfd96cmc https://cmcmarketsfunded.com/terms-conditions/: 200, text 75499
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/07_CMC_Markets_Funded_Risk_Warning_Notice.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/07_CMC_Markets_Funded_Risk_Warning_Notice.pdf", waiting until "networkidle"
+, text 0
+cfd96cmc https://cmcmarketsfunded.com/articles/classic-or-direct/: 200, text 5071
+cfd96cmc https://cmcmarketsfunded.com/articles/how-the-daily-loss-limit-works/: 200, text 5504
+cfd96cmc https://cmcmarketsfunded.com/articles/what-simulated-trading-is/: 200, text 4912
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/06_CMC_Markets_Funded_Cookie_Policy.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/06_CMC_Markets_Funded_Cookie_Policy.pdf", waiting until "networkidle"
+, text 0
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/01_CMC_Markets_Funded_General_Terms_and_Conditions.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/01_CMC_Markets_Funded_General_Terms_and_Conditions.pdf", waiting until "networkidle, text 0
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/02_CMC_Markets_Funded_Programme_Rules.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/02_CMC_Markets_Funded_Programme_Rules.pdf", waiting until "networkidle"
+, text 0
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/03_CMC_Markets_Funded_Payout_Policy.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/03_CMC_Markets_Funded_Payout_Policy.pdf", waiting until "networkidle"
+, text 0
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/04_CMC_Markets_Funded_Refund_Policy.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/04_CMC_Markets_Funded_Refund_Policy.pdf", waiting until "networkidle"
+, text 0
+cfd96cmc https://cmcmarketsfunded.com/wp-content/uploads/2026/09/05_CMC_Markets_Funded_Privacy_Policy.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://cmcmarketsfunded.com/wp-content/uploads/2026/09/05_CMC_Markets_Funded_Privacy_Policy.pdf", waiting until "networkidle"
+, text 0
+cfd96cmc https://cmcmarketsfunded.com/learn/prop-firm-challenge-mistakes/: 200, text 16986
+cfd96cmc https://cmcmarketsfunded.com/academy/risk-management/trading-plan/: 200, text 9194
+cfd96cmc https://cmcmarketsfunded.com/learn/drawdown/: 200, text 16490
+cfd96cmc https://cmcmarketsfunded.com/learn/funded-trading-account/: 200, text 14205
+cfd96cmc https://cmcmarketsfunded.com/learn/how-to-pass-a-prop-firm-challenge/: 200, text 16390
+cfd96cmc https://cmcmarketsfunded.com/academy/technical-analysis/support-and-resistance/: 200, text 7856
+cfd96cmc https://cmcmarketsfunded.com/tools/drawdown-calculator/: 200, text 3879
+cfd96cmc https://cmcmarketsfunded.com/academy/risk-management/how-a-challenge-works/: 200, text 7661
+cfd96cmc https://cmcmarketsfunded.com/academy/risk-management/from-challenge-to-reward-stage/: 200, text 7519
+cfd96cmc https://cmcmarketsfunded.com/challenges/?route=classic&size=10k: 200, text 6736
+cfd96cmcd https://cmcmarketsfunded.com/challenges/: 200, text 18652
+wrote prop7_render_cfd96cmc_cfd96cmcd.json.gz: 40 pages
