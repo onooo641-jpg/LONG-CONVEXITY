@@ -1,0 +1,17 @@
+CFDFIRMS3: 1 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: EverFunded 1-Step 100K (lev 12, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+EverFunded 1-Step 100K                                       OD575 f0.125 k6  |   12,845    7,734   13,389  13,725    1.0   10,323   10,071 | FAIL C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (1): EverFunded 1-Step 100K C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 1 of 1

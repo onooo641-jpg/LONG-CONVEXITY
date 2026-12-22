@@ -61,10 +61,11 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
-- New CFD firms, round 3 **running (22 Dec)**: 71 new firms. First 22 read: **Venus Funded 1-Step passes** ($50.3K/yr on
+- New CFD firms, round 3 **done (22 Dec)**: all 71 new firms read. 1 new pass: **Venus Funded 1-Step passes** ($50.3K/yr on
   $1.35K cash, all three periods positive, 22-point rules check 0 unknown). ⚠ young firm (2024), jurisdiction not named,
   its terms page is dead, commission unread: start with ONE account. Out: Falcon (bots banned), Funded Traders Pro
-  (looks fake), ForexFundsFlow (bots off), GoldFunding (no MT5), Zeno (trust F). 46 firms still being read.
+  (looks fake), EverFunded (35% best-day rule, too little), NEOM (no US100), iFunds (too small), and ~60 more on
+  platform (no MT5), bot bans or blocked sites.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
   paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses

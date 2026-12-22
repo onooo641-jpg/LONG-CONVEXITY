@@ -127,3 +127,9 @@ programmes forex and metals only, US100 not confirmed; also no VPN and 1:15 indi
 $10K at 50%: under the $10K/yr bar). To pricing: **EverFunded 1-Step 100K** as `CFDF4_BATCH=7` (rules in the batch
 comment; list $915; funded best day ≤35% at payout modelled with `cons=.35`; Malaysia unread → rules gate "risk" if it
 passes). Same grid, choice and gates.
+**EverFunded result:** FAIL C4 (see `docs/jx_runs/cfdfirms4_b7_20261222.txt`); the 35% best-day payout gate and 3%/6%
+limits leave too little. Failed idea: no repeat run.
+
+## Round 3 conclusion (22 Dec)
+71 new firms read. One new pass: **Venus Funded 1-Step 100K** ($50.3K/yr on $1.35K cash; $26.4K if $8/lot). AIFO 2-Step
+stays on hold for its commission. Everything else out (platform, bot ban, trust, rules or too small).
