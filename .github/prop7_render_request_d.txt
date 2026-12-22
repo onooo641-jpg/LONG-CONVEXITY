@@ -1,1 +1,1 @@
-firm:cfd94ven pause:2
+firm:cfd96cmc firm:cfd96cmcd pause:3 cap:40

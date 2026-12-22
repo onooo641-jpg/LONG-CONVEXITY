@@ -1,0 +1,33 @@
+CFDFIRMS3: 3 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: CMC Funded Classic 100K (lev 20, risk 1.00%); CMC Funded Classic 100K (reward 5/10) (lev 20, risk 1.00%); CMC Funded Direct 100K (lev 20, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+CMC Funded Classic 100K                                      OD575 f0.125 k8  |   10,769   17,213   18,064   3,493    5.2   12,128   11,822 | SIMILAR (rules read)
+CMC Funded Classic 100K (reward 5/10)                        OD590 f0.1   k8  |   22,899   27,920   38,229   3,493   10.9    5,631   26,584 | SIMILAR (rules read)
+CMC Funded Direct 100K                                       OD575 f0.125 k8  |   24,114   36,561   35,107   3,594    9.8   23,176   30,317 | SIMILAR (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  CMC Funded Classic 100K                                      3.8   9.2   9.1   8.9   8.4  12.3  22.3  15.9  37.0  10.0  -4.2   losing years 1
+  CMC Funded Classic 100K (reward 5/10)                       11.6  20.4  41.8  14.9  17.3  32.7  32.4   3.6  48.0  21.4  52.2   losing years 0
+  CMC Funded Direct 100K                                      21.1  25.8  23.2  27.3  21.6  41.7  33.6  37.2  58.8  19.5   2.7   losing years 0
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  CMC Funded Classic 100K                                    f0.125 k8 7,047; f0.1 k8 -1,036; f0.15 k8 3,282; f0.125 k6 614
+  CMC Funded Classic 100K (reward 5/10)                      f0.1 k8 10,036; f0.075 k8 540; f0.125 k8 3,588; f0.1 k6 609
+  CMC Funded Direct 100K                                     f0.125 k8 21,965; f0.1 k8 5,328; f0.15 k8 9,535; f0.125 k6 11,883
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  CMC Funded Classic 100K                                    real   18,064  flip median    8,632  real pctile 92%
+  CMC Funded Classic 100K (reward 5/10)                      real   38,229  flip median   27,019  real pctile 87%
+  CMC Funded Direct 100K                                     real   35,107  flip median   16,309  real pctile 100%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR CMC Funded Classic 100K (reward 5/10)                        38,229 cash  3,493 ratio  10.9 fee   499  rules read
+  SIMILAR CMC Funded Direct 100K                                       35,107 cash  3,594 ratio   9.8 fee   599  rules read
+  SIMILAR CMC Funded Classic 100K                                      18,064 cash  3,493 ratio   5.2 fee   499  rules read
+  FAIL (0): 
+
+Counts: SIMILAR 3, PASS 0, FAIL 0 of 3

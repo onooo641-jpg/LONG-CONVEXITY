@@ -1,0 +1,3 @@
+CMC Funded Classic 100K|OD|575|0.125|8
+CMC Funded Classic 100K (reward 5/10)|OD|590|0.1|8
+CMC Funded Direct 100K|OD|575|0.125|8

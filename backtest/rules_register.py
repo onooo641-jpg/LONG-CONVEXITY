@@ -1261,3 +1261,39 @@ REGISTER["Venus Funded 1-Step 100K (CFD bot)"] = {
     "device_ip_vps": ("risk", VF, "No VPS/VPN statement found; one household/IP per trader. Run from one fixed machine."),
     "stacking_gambling_rolling": ("ok", VF, "Martingale/layering banned (bot uses neither); no lot limit monitored."),
 }
+
+CMC = "cmcmarketsfunded.com/rules + /terms-conditions + /payout-policy (render c91cmcfunded_n23)"
+REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
+    "malaysia_access": ("risk", CMC, "Restricted Jurisdictions list 'published on the Website' was not captured; data is "
+                        "processed in Malaysia among others. Check the list before buying."),
+    "bots_own_strategy": ("ok", CMC, "'The Trader API, the MCP server, Expert Advisors, bots ... are allowed on every "
+                          "account (General Terms 7.10).' Platform is Match-Trader: the bot needs a Trader API port."),
+    "coordination_other_people": ("ok", CMC, "Only Jx trades; giving another person the login or API token is banned."),
+    "hedging_cross_account_firm_user": ("ok", CMC, "Banned only as a scheme where one side's loss buys the other's pass; "
+        "'positions that happen to be opposite is not enough'. The bot never trades opposite (poslink)."),
+    "account_caps": ("modelled", CMC, "One account priced; identical trades, shared EA, shared IP are 'never a breach on "
+                     "their own' (8.5)."),
+    "purchase_limits_availability": ("ok", CMC, "On sale; Classic $99-$499 shown."),
+    "fees_price_reset_activation": ("risk", CMC, "Direct 100K price not captured: $599 assumed (Classic 100K $499). Fee "
+                                    "refunded at pass (modelled at the 1st payout)."),
+    "commission": ("risk", CMC, "'Commission, a price markup on some symbols and holding costs apply', amounts not "
+                   "published: $0 $29.5K/yr; $8/lot RT $13.6K (ratio under 2)."),
+    "eval_target_drawdown": ("modelled", CMC, "Direct: 10% target, 6% fixed max loss."),
+    "eval_consistency_min_days_time_limit": ("modelled", CMC, "3 minimum trading days; no time limit; no consistency."),
+    "daily_loss_limit": ("modelled", CMC, "4% of start-of-day equity, on equity (open loss counts)."),
+    "funded_drawdown_lock": ("risk", CMC, "Both routes 'lead to the same reward stage'; its limits are not stated. "
+                             "Modelled 4% / 6% (Direct's own)."),
+    "payout_rules": ("modelled", CMC, "Reward request from $50 once every rolling 24 h, 80%; no consistency, best-day, "
+                     "profitable-day or win-rate test; 'gambling' is not a reason to refuse (11.9)."),
+    "scaling_plan_contract_caps": ("modelled", CMC, "Leverage 1:10-1:500 same price; positions ≤70% of capacity "
+                                   "(equity x leverage), ≤50% per market group; sizing cap 20x stays far inside."),
+    "move_to_live_or_callup": ("ok", CMC, "Simulated only."),
+    "activity_inactivity": ("ok", CMC, "'We do not close accounts for inactivity' (15.4)."),
+    "trading_hours_flat": ("ok", CMC, "Overnight and weekend holding allowed; bot flat 15:55 NY."),
+    "news_rules": ("ok", CMC, "News trading allowed (5.10)."),
+    "hold_time_microscalping_hft": ("ok", CMC, "Latency/price-error abuse banned; bot holds ≥60 s, one trade a day."),
+    "copy_trading_limits": ("ok", CMC, "Copy trading allowed."),
+    "device_ip_vps": ("ok", CMC, "'Running your own Trading Tools on a server or VPS you control is not a breach'; VPN "
+                      "to hide the country is."),
+    "stacking_gambling_rolling": ("ok", CMC, "Recovery sequences monitored; the bot uses fixed 1% risk, no martingale."),
+}

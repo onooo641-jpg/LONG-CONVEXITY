@@ -1,0 +1,8 @@
+CFDFIRMS4 Stage B: current engine (2024-26 tick replay, bot quote rule, plain entry, risk 1%, cost x1)
+
+  program                                   lev   2024-26   2021-23   2016-20 cash 24-26
+  CMC Funded Classic 100K                    20     5,957     4,680      -642      3,992
+  CMC Funded Classic 100K (reward 5/10)      20      -883    10,220      -584      2,495
+  CMC Funded Direct 100K                     20    13,641    15,370     2,610      9,649
+
+Reference, same engine (CFDBOOK 2024-26 $/yr): Finotive 1-Phase Pro, Finotive 1-Phase, WSFunded Ultra, FunderPro 29,828, Hola Prime, FundingPips (see docs/jx_runs/cfdbook_20261221.txt)

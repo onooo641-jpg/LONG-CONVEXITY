@@ -164,6 +164,8 @@ def first_pay(tf, te, rules):
         days.append((t1 - ev[0][0]) / np.timedelta64(1, "D"))
         fees.append(-sum(a for t, a in ev if a < 0 and t <= t1))
         first.append(a1)
+    if not days:                                   # CFDFIRMS5: a program that never pays (no crash on empty lists)
+        return np.nan, np.nan, np.nan, np.nan, 1.0
     return np.median(days), np.percentile(days, 90), np.median(fees), np.median(first), unpaid / len(starts)
 
 
