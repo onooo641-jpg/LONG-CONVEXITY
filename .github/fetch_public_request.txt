@@ -1,2 +1,1 @@
-# CFDFIRMS5: CMC Markets Funded legal PDFs (2026-12-22)
-ucmcpdf
+r5pdf

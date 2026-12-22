@@ -3091,3 +3091,40 @@ def main(argv):
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:]))
+
+
+def job_r5pdf():
+    """CFDFIRMS6: firm rule PDFs (Eightcap Challenges, TenTrade, Now Trade) -> text (gz), one file per PDF."""
+    import gzip
+    import io
+    import subprocess
+    import sys
+    urls = {
+        "eightcap_rules": "https://challenges.eightcap.com/wp-content/uploads/2026/10/Eightcap-Challenges-Rules-and-Conditions-V2.3-22.10.26.pdf",
+        "eightcap_terms": "https://challenges.eightcap.com/wp-content/uploads/2026/01/Eightcap-Challenges-General-Terms-and-Conditions.pdf",
+        "eightcap_instruments": "https://challenges.eightcap.com/wp-content/uploads/2026/08/Eightcap-Challenges-Trading-Instrument-List.pdf",
+        "tentrade_funded_terms": "https://tentrade.com/wp-content/uploads/2026/04/Funded-Terms-2026.pdf",
+        "tentrade_funded_trader": "https://tentrade.com/wp-content/uploads/2026/06/funded-trader-2026.pdf",
+    }
+    try:
+        import pypdf  # noqa: F401
+    except ImportError:
+        subprocess.run(["uv", "pip", "install", "--python", sys.executable, "pypdf"], check=False)
+        subprocess.run([sys.executable, "-m", "pip", "install", "pypdf"], check=False)
+    import pypdf
+    OUT.mkdir(parents=True, exist_ok=True)
+    for k, url in urls.items():
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                pdf = r.read()
+            rd = pypdf.PdfReader(io.BytesIO(pdf))
+            txt = "".join(f"\n===== page {i + 1}\n{(pg.extract_text() or '')}" for i, pg in enumerate(rd.pages))
+            with gzip.open(OUT / f"r5pdf_{k}.txt.gz", "wt", encoding="utf-8") as f:
+                f.write(txt)
+            print(f"r5pdf {k}: {len(rd.pages)} pages")
+        except Exception as e:  # noqa: BLE001
+            print(f"r5pdf {k}: FAILED {e!r}")
+
+
+JOBS["r5pdf"] = job_r5pdf
