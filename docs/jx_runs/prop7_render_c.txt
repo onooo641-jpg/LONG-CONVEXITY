@@ -1,238 +1,38 @@
-c91cmcfunded https://cmcfunded.com/: 200, text 15116
-c91cmcfunded https://cmcfunded.com/faq: 404, text 28
-c91cmcfunded https://cmcfunded.com/terms-and-conditions: 404, text 0
-c91cmcfunded https://cmcfunded.com/rules: 404, text 28
-c91cmcfunded https://cmcmarketsfunded.com/articles/: 200, text 2843
-c91cmcfunded https://cmcmarketsfunded.com/challenges/: 200, text 6736
-c91cmcfunded https://cmcmarketsfunded.com/cookie-policy/: 200, text 12067
-c91cmcfunded https://cmcmarketsfunded.com/legal/: 200, text 2698
-c91cmcfunded https://cmcmarketsfunded.com/payout-policy/: 200, text 50705
-c91cmcfunded https://cmcmarketsfunded.com/privacy-policy/: 200, text 25497
-c91cmcfunded https://cmcmarketsfunded.com/refund-policy/: 200, text 13822
-c91cmcfunded https://cmcmarketsfunded.com/rules/: 200, text 5849
-c91cmcfunded https://cmcmarketsfunded.com/support/: 200, text 4583
-c91cmcfunded https://cmcmarketsfunded.com/terms-conditions/: 200, text 75346
-c91falconfund https://falconfunded.com/: 200, text 13171
-c91falconfund https://falconfunded.com/faq: 404, text 4307
-c91falconfund https://falconfunded.com/terms-and-conditions: 404, text 4307
-c91falconfund https://falconfunded.com/rules: 404, text 4307
-c91falconfund https://falconfunded.com/affiliate-terms-conditions/: 200, text 41821
-c91falconfund https://falconfunded.com/aml-policy/: 200, text 16197
-c91falconfund https://falconfunded.com/daily-drawdown-on-falcon-funded/: 200, text 6792
-c91falconfund https://falconfunded.com/faqs/: 200, text 4382
-c91falconfund https://falconfunded.com/privacy-policy/: 200, text 19593
-c91falconfund https://falconfunded.com/terms-of-service/: 200, text 50489
-c91falconfund https://falconfunded.com/are-any-countries-restricted-on-falcon-funded/: 200, text 5143
-c91falconfund https://falconfunded.com/consistency-rule-for-live-funded-accounts/: 200, text 5891
-c91falconfund https://falconfunded.com/faqs/stop-loss-sl-requirement-policy/: 200, text 5730
-c91falconfund https://falconfunded.com/overall-drawdown-on-falcon-funded/: 200, text 6901
-c91forexfunds https://forexfundsflow.com/: 200, text 3317
-c91forexfunds https://forexfundsflow.com/faq: 200, text 27515
-c91forexfunds https://forexfundsflow.com/terms-and-conditions: 404, text 33
-c91forexfunds https://forexfundsflow.com/rules: 404, text 33
-c91forexfunds https://forexfundsflow.com/aml-policy: 200, text 6535
-c91forexfunds https://forexfundsflow.com/challenge: 200, text 2066
-c91forexfunds https://forexfundsflow.com/cookie-policy: 200, text 8263
-c91forexfunds https://forexfundsflow.com/privacy-policy: 200, text 9536
-c91forexfunds https://forexfundsflow.com/return-policy: 200, text 2569
-c91forexfunds https://forexfundsflow.com/terms-conditions: 200, text 18874
-c91forexfunds https://forexfundsflow.com/vip: 200, text 4329
-c91fundedcove https://fundedcove.com/: 200, text 8678
-c91fundedcove https://fundedcove.com/faq: 200, text 0
-c91fundedcove https://fundedcove.com/terms-and-conditions: 200, text 1368
-c91fundedcove https://fundedcove.com/rules: 200, text 4290
-c91fundedcove https://dashboard.fundedcove.com/server/v2/embed/privacy-policy?tenant=fundedcove: 200, text 53713
-c91fundedcove https://fundedcove.com/aml-policy: 200, text 2699
-c91fundedcove https://fundedcove.com/challenges: 200, text 3225
-c91fundedcove https://fundedcove.com/cookie-policy: 200, text 2684
-c91fundedcove https://fundedcove.com/refund-policy: 200, text 6007
-c91fundedcove https://fundedcove.com/rules?plan=one-step: 200, text 4290
-c91fundedcove https://fundedcove.com/support: 200, text 2118
-c91fundedcove https://fundedcove.com/terms: 200, text 81044
-c91fundedcove https://fundedcove.com/challenges?plan=one-step: 200, text 3225
-c91fundedcove https://dashboard.fundedcove.com/server/v2/embed/aml-policy?company=FundedCove&website=https%3A%2F%2Ffundedcove.com&tenant=fundedcove: 200, text 1342
-c91fundedmiss https://fundedmission.com/: 200, text 4895
-c91fundedmiss https://fundedmission.com/faq: 200, text 6462
-c91fundedmiss https://fundedmission.com/terms-and-conditions: 404, text 1065
-c91fundedmiss https://fundedmission.com/rules: 404, text 1065
-c91fundedmiss https://dashboard.fundedmission.com/en-US/challenges?category=3&broker=ThinkMarkets: 200, text 755
-c91fundedmiss https://fundedmission.com/partnership: 200, text 2016
-c91fundedmiss https://fundedmission.com/terms: 200, text 16910
-c91fundedtrad https://fundedtraderspro.com/: 200, text 8868
-c91fundedtrad https://fundedtraderspro.com/faq: 200, text 3210
-c91fundedtrad https://fundedtraderspro.com/terms-and-conditions: 404, text 1308
-c91fundedtrad https://fundedtraderspro.com/rules: 404, text 1308
-c91fundedtrad https://fundedtraderspro.com/cookie-policy/: 200, text 5014
-c91fundedtrad https://fundedtraderspro.com/faq/: 200, text 3210
-c91fundedtrad https://fundedtraderspro.com/payouts/: 200, text 6207
-c91fundedtrad https://fundedtraderspro.com/terms/: 200, text 8544
-c91fundedtrad https://fundedtraderspro.com/trading-rules/: 200, text 9093
-c91goldfundin https://goldfunding.io/: 200, text 11766
-c91goldfundin https://goldfunding.io/faq: 200, text 19550
-c91goldfundin https://goldfunding.io/terms-and-conditions: 200, text 41
-c91goldfundin https://goldfunding.io/rules: 200, text 41
-c91goldfundin https://goldfunding.io/privacy-policy: 200, text 6985
-c91goldfundin https://goldfunding.io/refund-policy: 200, text 2761
-c91goldfundin https://goldfunding.io/terms-of-service: 200, text 9377
-c91joinxcapit https://joinx.capital/: 200, text 10613
-c91joinxcapit https://joinx.capital/faq: 200, text 10631
-c91joinxcapit https://joinx.capital/terms-and-conditions: 200, text 10631
-c91joinxcapit https://joinx.capital/rules: 404, text 40
-c91joinxcapit https://joinx.capital/faq/: 200, text 10930
-c91joinxcapit https://joinx.capital/general-terms-and-conditions/: 200, text 10631
-c91joinxcapit https://joinx.capital/passthechallenge/: 200, text 10557
-c91joinxcapit https://joinx.capital/privacy-policy/: 200, text 7138
-c91joinxcapit https://joinx.capital/start-free-challenge/: 200, text 10613
-c91livingoff4 https://livingoff4x.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/
+cfd97ee https://equityedge.io/: 200, text 421
+cfd97ee https://equityedge.io/faq/: 200, text 421
+cfd97ee https://equityedge.io/challenges.html: 404, text 421
+cfd97ee https://equityedge.io/faq.html: 404, text 421
+cfd97ee https://equityedge.io/faq: 200, text 421
+cfd97tfp https://thefundedpro.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/
 Call log:
-  - navigating to "https://livingoff4x.com/", waiting until "domcontentloaded"
+  - navigating to "https://thefundedpro.com/", waiting until "networkidle"
 , text 0
-c91livingoff4 https://livingoff4x.com/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/faq
+cfd97tfp https://thefundedpro.com/faq/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/faq/
 Call log:
-  - navigating to "https://livingoff4x.com/faq", waiting until "domcontentloaded"
+  - navigating to "https://thefundedpro.com/faq/", waiting until "networkidle"
 , text 0
-c91livingoff4 https://livingoff4x.com/terms-and-conditions: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/terms-and-conditions
+cfd97tex https://texaris.com/: 200, text 11544
+cfd97tex https://texaris.com/faq/: 200, text 924
+cfd97tex https://academy.texaris.com/en/faq: 200, text 9966
+cfd97tex https://academy.texaris.com/en/rules: 200, text 4038
+cfd97tex https://texaris.com/wp-content/uploads/2026/07/Texaris_Privacy_Policy.pdf: error: Error: Page.goto: Download is starting
 Call log:
-  - navigating to "https://livingoff4x.com/terms-and-conditions", waiting until "domcontentloaded"
+  - navigating to "https://texaris.com/wp-content/uploads/2026/07/Texaris_Privacy_Policy.pdf", waiting until "networkidle"
 , text 0
-c91livingoff4 https://livingoff4x.com/rules: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/rules
+cfd97tex https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf: error: Error: Page.goto: Download is starting
 Call log:
-  - navigating to "https://livingoff4x.com/rules", waiting until "domcontentloaded"
+  - navigating to "https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf", waiting until "networkidle"
 , text 0
-c91monetro https://monetro.com/: 200, text 16308
-c91monetro https://monetro.com/faq: 200, text 31173
-c91monetro https://monetro.com/terms-and-conditions: 200, text 6534
-c91monetro https://monetro.com/rules: 200, text 50140
-c91monetro https://monetro.com/affiliate-rules: 200, text 11351
-c91monetro https://monetro.com/faqs: 200, text 31173
-c91monetro https://monetro.com/giveaway-rules: 200, text 7107
-c91monetro https://monetro.com/terms: 200, text 6534
-c91nedoxe https://nedoxe.com/: 200, text 2704
-c91nedoxe https://nedoxe.com/faq: 200, text 4629
-c91nedoxe https://nedoxe.com/terms-and-conditions: 404, text 39
-c91nedoxe https://nedoxe.com/rules: 200, text 10108
-c91nedoxe https://nedoxe.com/legal-notice: 200, text 2513
-c91nedoxe https://nedoxe.com/pricing: 200, text 1815
-c91nedoxe https://nedoxe.com/privacy-policy: 200, text 11721
-c91nedoxe https://nedoxe.com/refund-policy: 200, text 5231
-c91nedoxe https://nedoxe.com/terms: 200, text 8613
-c91nedoxe https://nedoxe.com/es/aviso-legal: 200, text 2841
-c91nedoxe https://nedoxe.com/fr/mentions-legales: 200, text 2618
-c91onepasstra https://onepasstraderfunding.com/: 530, text 704
-c91onepasstra https://onepasstraderfunding.com/faq: 530, text 704
-c91onepasstra https://onepasstraderfunding.com/terms-and-conditions: 530, text 704
-c91onepasstra https://onepasstraderfunding.com/rules: 530, text 704
-c91planet4fun https://planet4funded.com/: error: Error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://planet4funded.com/
+cfd97tex https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf?v=2.7: error: Error: Page.goto: Download is starting
 Call log:
-  - navigating to "https://planet4funded.com/", waiting until "domcontentloaded"
+  - navigating to "https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf?v=2.7", waiting until "networkidle"
 , text 0
-c91planet4fun https://planet4funded.com/faq: 200, text 43
-c91planet4fun https://planet4funded.com/terms-and-conditions: error: Error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://planet4funded.com/terms-and-conditions
+cfd97lo4 https://livingoff4x.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/
 Call log:
-  - navigating to "https://planet4funded.com/terms-and-conditions", waiting until "domcontentloaded"
+  - navigating to "https://livingoff4x.com/", waiting until "networkidle"
 , text 0
-c91planet4fun https://planet4funded.com/rules: 200, text 8069
-c91planet4fun https://planet4funded.com/plans: error: Error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://planet4funded.com/plans
+cfd97lo4 https://livingoff4x.com/faq/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/faq/
 Call log:
-  - navigating to "https://planet4funded.com/plans", waiting until "domcontentloaded"
+  - navigating to "https://livingoff4x.com/faq/", waiting until "networkidle"
 , text 0
-c91planet4fun https://planet4funded.com/terms: 200, text 7665
-c91propanium https://propanium.com/: 200, text 6301
-c91propanium https://propanium.com/faq: 404, text 842
-c91propanium https://propanium.com/terms-and-conditions: 404, text 842
-c91propanium https://propanium.com/rules: 404, text 842
-c91propanium https://propanium.com/challenge-rules: 200, text 12584
-c91propanium https://propanium.com/legal/privacy-policy: 200, text 17263
-c91propanium https://propanium.com/legal/terms-conditions: 200, text 38495
-c91propanium https://propanium.com/challenge-rules/BOOST_PRIME: 200, text 2794
-c91propanium https://propanium.com/challenge-rules/FLASH_v4: 200, text 2538
-c91propanium https://propanium.com/challenge-rules/INSTANT_CLASSIC: 200, text 2752
-c91propanium https://propanium.com/challenge-rules/INSTANT_PRIME: 200, text 3651
-c91propanium https://propanium.com/challenge-rules/ONE_STEP_PRIME_v2: 200, text 2484
-c91propanium https://propanium.com/challenge-rules/STARTER_v2: 200, text 3393
-c91propanium https://propanium.com/challenge-rules/TWO_STEP_PRIME: 200, text 2531
-c91propips https://propips.uk/: 200, text 24757
-c91propips https://propips.uk/faq: 404, text 11965
-c91propips https://propips.uk/terms-and-conditions: 404, text 11965
-c91propips https://propips.uk/rules: 404, text 11965
-c91propips https://propips.uk/aml-policy: 200, text 11650
-c91propips https://propips.uk/compare-challenges: 200, text 23314
-c91propips https://propips.uk/cookie-policy: 200, text 11616
-c91propips https://propips.uk/faq-common-questions: 200, text 14535
-c91propips https://propips.uk/help-centre: 200, text 15703
-c91propips https://propips.uk/payouts: 200, text 17943
-c91propips https://propips.uk/privacy-policy: 200, text 11471
-c91propips https://propips.uk/refund-policy: 200, text 11443
-c91propips https://propips.uk/terms-conditions: 200, text 11455
-c91propips https://dashboard.propips.uk/server/v2/embed/aml-policy?tenant=propips&company=Propips&website=propips.uk: 200, text 1324
-c91rindertrad https://rindertrade.com/: 200, text 0
-c91rindertrad https://rindertrade.com/faq: 404, text 67
-c91rindertrad https://rindertrade.com/terms-and-conditions: 404, text 67
-c91rindertrad https://rindertrade.com/rules: 404, text 67
-c91stealthtra https://stealthtrader.com/: 200, text 5743
-c91stealthtra https://stealthtrader.com/faq: 404, text 2844
-c91stealthtra https://stealthtrader.com/terms-and-conditions: 404, text 2844
-c91stealthtra https://stealthtrader.com/rules: 404, text 2844
-c91stealthtra https://stealthtrader.com/brokers/AMP%20Futures: 200, text 3751
-c91stealthtra https://stealthtrader.com/brokers/Phillip%20Capital: 200, text 3771
-c91stealthtra https://stealthtrader.com/terms-conditions: 200, text 40535
-c91stealthtra https://support.stealthtrader.com/help: 200, text 2573
-c91stealthtra https://support.stealthtrader.com/help/who-you-can-trade-through: 200, text 2217
-c91stealthtra https://support.stealthtrader.com/help/connecting-with-your-broker: 200, text 2195
-c91stealthtra https://support.stealthtrader.com/help/how-to-contact-the-stealth-trader-support-team: 200, text 2566
-c91stealthtra https://support.stealthtrader.com/help/introducing-stealth-trader: 200, text 2187
-c91stealthtra https://support.stealthtrader.com/help/stealth-trader-user-guide: 200, text 2411
-c91stealthtra https://support.stealthtrader.com/help/technical-support-2: 200, text 2563
-c91thetradema https://thetrademakers.com/: 200, text 12606
-c91thetradema https://thetrademakers.com/faq: 404, text 3712
-c91thetradema https://thetrademakers.com/terms-and-conditions: 404, text 3712
-c91thetradema https://thetrademakers.com/rules: 404, text 3712
-c91thetradema https://thetrademakers.com/futures-cup: 200, text 10098
-c91thetradema https://thetrademakers.com/futures-evaluation: 200, text 12192
-c91thetradema https://thetrademakers.com/futures-prop-firm: 200, text 12957
-c91thetradema https://thetrademakers.com/knowledge/payouts/payouts-challenge-equities-payouts: 200, text 5752
-c91thetradema https://thetrademakers.com/knowledge/payouts/payouts-challenge-futures-payouts: 200, text 5726
-c91thetradema https://thetrademakers.com/knowledge/payouts/payouts-instant-equities-payouts: 200, text 6087
-c91thetradema https://thetrademakers.com/knowledge/payouts/payouts-instant-futures-payouts: 200, text 5608
-c91thetradema https://thetrademakers.com/platforms: 200, text 5835
-c91thetradema https://thetrademakers.com/platforms/blackarrow: 200, text 5724
-c91thetradema https://thetrademakers.com/platforms/wealthcharts: 200, text 6534
-c91traderscal https://traderscale.com/: 403, text 263
-c91traderscal https://traderscale.com/faq: 403, text 263
-c91traderscal https://traderscale.com/terms-and-conditions: 403, text 263
-c91traderscal https://traderscale.com/rules: 403, text 263
-c91traderscal https://help.traderscale.com/: 403, text 268
-c91venusfunde https://venusfunded.com/: 200, text 8009
-c91venusfunde https://venusfunded.com/faq: 200, text 31503
-c91venusfunde https://venusfunded.com/terms-and-conditions: 404, text 14
-c91venusfunde https://venusfunded.com/rules: 404, text 14
-c91venusfunde https://www.venusfunded.com/faq: 200, text 31503
-c91venusfunde https://www.venusfunded.com/scaling-plan: 200, text 2882
-c91wefundtrad https://wefundtraders.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/
-Call log:
-  - navigating to "https://wefundtraders.com/", waiting until "domcontentloaded"
-, text 0
-c91wefundtrad https://wefundtraders.com/faq: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/faq
-Call log:
-  - navigating to "https://wefundtraders.com/faq", waiting until "domcontentloaded"
-, text 0
-c91wefundtrad https://wefundtraders.com/terms-and-conditions: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/terms-and-conditions
-Call log:
-  - navigating to "https://wefundtraders.com/terms-and-conditions", waiting until "domcontentlo, text 0
-c91wefundtrad https://wefundtraders.com/rules: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://wefundtraders.com/rules
-Call log:
-  - navigating to "https://wefundtraders.com/rules", waiting until "domcontentloaded"
-, text 0
-c91zenotrader https://zenotraders.com/: 200, text 20539
-c91zenotrader https://zenotraders.com/faq: 200, text 100
-c91zenotrader https://zenotraders.com/terms-and-conditions: 200, text 2591
-c91zenotrader https://zenotraders.com/rules: 200, text 18008
-c91zenotrader https://zenotraders.com/create-challenge?plan=6b2993886140e9480fbe957c: 200, text 127
-c91zenotrader https://zenotraders.com/privacy-policy: 200, text 2727
-c91zenotrader https://zenotraders.com/refund-policy: 200, text 2736
-c91zenotrader https://zenotraders.com/terms-and-condition: 200, text 2591
-c91zenotrader https://zenotraders.com/trading-rules: 200, text 18008
-c91zenotrader https://zenotraders.com/terms-and-condition/www.zenotraders.com: 200, text 100
-c91zenotrader https://zenotraders.com/privacy-policy/www.zenotraders.com: 200, text 100
-c91zenotrader https://zenotraders.com/refund-policy/www.zenotraders.com: 200, text 100
-wrote prop7_render_c91cmcfunded_n22.json.gz: 205 pages
+wrote prop7_render_cfd97ee_cfd97tfp_cfd97tex_cfd97lo4.json.gz: 16 pages
