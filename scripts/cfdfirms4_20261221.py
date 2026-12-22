@@ -329,6 +329,15 @@ BATCH["24"] = {
             funded=fu(.03, .06, ("every", 7), split=.8)), lv, .01,
             "official homepage: $356 list ($214 promo), 6%/6%, 3% daily, 6% max, weekly, no consistency, 1% max floating (grid cap 0.75%)") for lv in (4, 12)},
 }
+BATCH["25"] = {
+    # CFDFIRMS6 Addendum D: TenTrade bans EAs on evaluations ("EAs are allowed on Instant/Live accounts but not on evaluation
+    # accounts", Funded-Trader PDF 2026), so only TenEdge Instant can run the bot.
+    **{f"TenTrade TenEdge Instant {n}K lev{lv}": (dict(size=n * 1000.0, fee=fee, evals=[],
+            funded=fu(.03, .07, ("every", 15), split=.7, caps=[n * 100.0] * 300, min_days=md, after="reset")), lv, .01,
+            "TenEdge PDF: no target, 3% daily, 7% overall, 70%, every 15 days, payout capped at 10% of size, profit above "
+            "forfeited and account reset after payout, 5 open positions") for n, fee, md in ((100, 3200.0, 10), (50, 1900.0, 5))
+       for lv in (4, 12)},
+}
 BATCH["23"] = {"Audacity Ability Challenge 2-Step 100K official lev4": (_a[0], 4, _a[2], _a[3] + "; sensitivity sizing 4")}
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 

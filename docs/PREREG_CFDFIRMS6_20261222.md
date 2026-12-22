@@ -43,3 +43,9 @@ priced while their EA policies are read (FAQ answers collapsed; PDFs via fetch j
 only in PDFs (`r5pdf`). The Prop Trade: indices 1:10, own EAs not banned (only shared third-party EAs); challenge rules
 not readable yet. Batch 24 rules are written in `scripts/cfdfirms4_20261221.py` (notes per program); index leverage
 unread for all: sizing 4 primary (verdict), 12 context. Then the CFDRESCUE risk grid (Shark capped 0.75%) and ticks.
+
+## Addendum D (before running batch 25): TenTrade Instant
+TenTrade's Funded-Trader PDFs (fetch job `r5pdf`) say EAs are allowed on Instant/Live accounts but not on evaluation
+accounts, so the TenEdge 1-Step challenge (batch 24) is OUT for the bot whatever its figures. TenEdge Instant 100K ($3,200)
+and 50K ($1,900) are priced as batch 25 with the same Stage A → risk grid → ticks chain and the lower-of-sizings verdict.
+Malaysia is not on TenTrade's or Shark Funded's prohibited lists read so far.
