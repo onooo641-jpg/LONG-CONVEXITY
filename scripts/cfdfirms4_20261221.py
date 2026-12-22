@@ -126,13 +126,31 @@ BATCH = {
         "EverFunded 1-Step 100K": (dict(size=K, fee=915.0, evals=[ev(.10, .03, .06, min_days=3)],
                                         funded=fu(.03, .06, ("every", 14), cons=.35)), 12, .01, "official; Malaysia unread"),
     },
+    "8": {
+        # CFDFIRMS5 Addendum G. fundedright.com (render c95fundedrigh_n14): Two-Step 100K $450 RRP, 8% / 5%, 5% daily (vs prior
+        # close, live equity), 7% static, indices 1:10 (sizing cap 4), 80%, no consistency (FX/CFD), EAs allowed on Two-Step.
+        # Lock upon payout: floor moves to the starting balance at the 1st payout (floor_after_pay=0), so 3% is left in the
+        # account at every payout (buffer=.03, pre-registered). Payout cycle not read: 14 days assumed. Platform cTrader/DXtrade.
+        "Funded Right Two-Step 100K": (dict(size=K, fee=450.0, evals=[ev(.08, .05, .07), ev(.05, .05, .07)],
+                                            funded=fu(.05, .07, ("every", 14), floor_after_pay=0.0, buffer=.03)), 4, .01,
+                                       "official; cTrader port needed; payout cycle assumed"),
+    },
+    "9": {
+        # CFDFIRMS5 Addendum G. wilsonblanccapital.com (render c95wilsonblan_n14): Two Step $100k ELITE $475, 8% / 5%, 5% static
+        # daily, 7% static (8% option not used), indices 1:10 (cap 4), 80%, no consistency on funded, automation allowed
+        # subject to the prohibited-trading policy, Malaysia listed among served countries. First payout on demand, then
+        # bi-weekly: modelled as every 14 days. Lock upon payout as Funded Right (floor_after_pay=0, buffer=.03).
+        "Wilson Blanc Two Step 100K": (dict(size=K, fee=475.0, evals=[ev(.08, .05, .07), ev(.05, .05, .07)],
+                                            funded=fu(.05, .07, ("every", 14), floor_after_pay=0.0, buffer=.03)), 4, .01,
+                                       "official; cTrader port needed"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

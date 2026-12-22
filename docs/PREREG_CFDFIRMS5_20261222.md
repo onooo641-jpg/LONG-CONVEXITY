@@ -139,3 +139,16 @@ stays on hold for its commission. Everything else out (platform, bot ban, trust,
 site that refuses stays out). 9 non-MT5 firms (cTrader / DXtrade / TradeLocker / Match-Trader) whose pages allow EAs or
 did not say are read in full. A non-MT5 firm can only be priced once the bot exists on that platform (port of
 OpeningDriveScaled to a cTrader cBot is the cheapest); same pricing and gates.
+
+## Addendum F screen and Addendum G (before running)
+Blocked sites retried (18): still empty or blocked: Living Off 4x, Traderscale, WeFund, Hyper Funding, Minta, Prestige,
+TrueFund, Funded Guru, Rhodium, The Funded Pro, Warbux, Primetime, OnePass. Loaded but out: Kudo Funded (35% best day in
+challenge and funded, high-risk exposure under 25% of balance), Volt Funded (best day 40%, 3% daily; EA policy unread),
+Pivex (Match-Trader, 50% daily-profit consistency), Tiaris (a broker, Vellouris, not a prop firm), Rindertrade (a
+mentorship). Non-MT5: Nova (EA clause bans EAs "that facilitate copy trading", programme rules unread), Core Funded
+(Match-Trader only, no way to run the bot), Stealth (nothing), Flagship (EA add-on fee, FDR score, $5/lot), Vanquish
+(DXtrade options firm, 30% best trade) out; Propanium (cTrader, EAs allowed, no consistency) kept for a later read: its
+100K price and drawdown are in a configurator not captured. Priced now: **Funded Right Two-Step 100K** (`CFDF4_BATCH=8`)
+and **Wilson Blanc Two Step 100K** (`CFDF4_BATCH=9`), rules in the batch comments; lock-upon-payout modelled as floor at
+start after the 1st payout with 3% kept in the account; sizing cap 4 (0.4 × 1:10). Both need a cTrader cBot port before
+any purchase. Same grid, choice and gates.
