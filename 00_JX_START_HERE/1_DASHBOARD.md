@@ -102,7 +102,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   **superseded 22 Dec by the second audit (four accounts $113.9K)**. The strategy itself held on the unseen years
   (+0.14 R per trade, every year positive).
 - New firm: AIFO 2-Step, re-run on the audited model: $25.9K/yr if indices are commission-free, $8.4K (fail) at $8/lot.
-  Leverage, Malaysia, VPN/VPS all fine on its own pages; the index commission is on no public page (its free-trial MT5 shows it).
+  Checked (your check + its pages): no consistency rule, 1:50 leverage (same result as 1:20), one account only, no EA fee,
+  Malaysia/VPN fine, 22-point rules check 0 unknown. **Only open fact: US100 commission** (free-trial MT5 → Specification).
 
 **What changed on 21 Dec**
 - **The bot's own code was run on 100 real US100 tick days (tick harness, the "demo" check).** It never left a position
