@@ -10468,3 +10468,7 @@
 {"block_seen": 73911401, "chain": "base", "healed": true, "user": "0x3a355aec2c7f2ed954e3c051a1697f59df3906f0", "ver": 2, "wall": 1797972668.3921068}
 {"block_seen": 73911745, "chain": "base", "healed": true, "user": "0xbd424edea616e72a79f403f0c2d92d02233cff44", "ver": 2, "wall": 1797972734.3034534}
 {"block_seen": 73922394, "chain": "base", "healed": true, "user": "0x5586dc517ede7d769a14c8a4bca9b231513b1230", "ver": 2, "wall": 1797974858.1486502}
+{"block_seen": 73929723, "chain": "base", "healed": true, "user": "0x1670729dde352bf2f2feb64cc843d90d1a224b07", "ver": 2, "wall": 1797976320.461181}
+{"block_seen": 73929723, "chain": "base", "healed": true, "user": "0x16f39726df91488503c4781cdb669e001f709d57", "ver": 2, "wall": 1797976320.4613533}
+{"block_seen": 73929723, "chain": "base", "healed": true, "user": "0x3a613c9f0235d6566b9281c028ba9ca525102456", "ver": 2, "wall": 1797976320.4614105}
+{"block_seen": 73929723, "chain": "base", "healed": true, "user": "0xebb9b520efcfa479e2d9bf4aee74c3b1c2607ced", "ver": 2, "wall": 1797976320.4614437}

@@ -7,3 +7,17 @@ base: head 73922098 cycles 44 debtors 18036 cand 324 last_cycle 4000 ms rpc ok/e
 base: head 73923611 cycles 87 debtors 18036 cand 322 last_cycle 3897 ms rpc ok/err 799/46
 base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73924838, head 73924782'}
 base: head 73925112 cycles 128 debtors 18035 cand 322 last_cycle 16934 ms rpc ok/err 1142/74
+base: head 73926678 cycles 171 debtors 18037 cand 322 last_cycle 20081 ms rpc ok/err 1493/100
+base: head 73928235 cycles 214 debtors 18037 cand 323 last_cycle 11048 ms rpc ok/err 1837/124
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73929495, head 73929493'}
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73929557, head 73929546'}
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73929583, head 73929546'}
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73929601, head 73929548'}
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73929636, head 73929612'}
+base: head 73929772 cycles 688 debtors 18037 cand 323 last_cycle 319 ms rpc ok/err 4809/139
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73929925, head 73929892'}
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73930189, head 73930188'}
+base: head 73931272 cycles 1396 debtors 18038 cand 323 last_cycle 382 ms rpc ok/err 9214/144
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73931885, head 73931881'}
+base: loop error https://base-rpc.publicnode.com: {'code': -32602, 'message': 'block range extends beyond current head block: requested 73932027, head 73931992'}
+base: head 73932771 cycles 2071 debtors 18038 cand 323 last_cycle 6493 ms rpc ok/err 13394/154
