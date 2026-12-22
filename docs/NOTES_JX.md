@@ -2676,3 +2676,11 @@ $1.4K (the bot's profit comes from a few large days, which a best-day rule block
 NQ 2013-15. FTM, WGF, Amadeux, Eightcap, QT, FundedVerse all under $5K/yr. Lesson kept: any best-day / consistency rule
 in the challenge must be modelled before a firm is reported; the engine supports it (`cons` on an eval phase).
 Left: Atlas Funded and Hydra (batch-5 render).
+
+## 2026-12-22 CFDFIRMS4 batch 5: Atlas Instant on paper, blocked by unpublished rules
+Atlas Instant Standard 100K ($635 list, no challenge, 3% daily, 5% EOD trailing, 20% consistency, 90%, payouts every 14
+days): $30.0K/yr on $7.0K cash, SIMILAR on paper. Not adopted: the per-account trader agreement holds an "Atlas
+Protector" loss limit and a floating-loss cap whose values are not public, and the terms call "one loss using about the
+whole Protector limit, three or more times in a payout cycle" gambling-style. The cheapest way to read those values is
+the agreement of the smallest Instant account ($5K, $34 with the current code, $61 list): Jx's call (money).
+Round 2 is complete: ~110 firms screened, 38 official sites, 13 programs priced; no new "rules read" pass.

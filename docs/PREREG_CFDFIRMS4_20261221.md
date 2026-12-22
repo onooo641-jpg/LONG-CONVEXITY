@@ -184,3 +184,15 @@ at the $635 list price for 100K, both flagged (which model the card shows, index
 not readable). **Hydra out:** prices not shown on any rendered page; withdrawals once every 30 days after the first;
 75% split; 4% trailing on equity; its own country table shows payouts in 34 countries since 2022, $282K in its top
 country. Same grid, choice, gates and costs.
+
+### Result, batch 5 (Atlas Instant; `docs/jx_runs/cfdfirms4_b5_20261221.txt`)
+Atlas Instant Zero 100K at $635: $61.1K/yr 2024-26, cash 5,080, SIMILAR (flagged); coin flip median $45.0K (real at the
+90th percentile): mostly the product's structure, and $635 is probably not its price (the FAQ says Instant Zero has no
+consistency rule, while the $635 card shows 20%, so the card is Instant Standard). Atlas Instant Standard 100K at
+$635: $30.0K/yr, cash 6,985, ratio 4.3, SIMILAR (flagged); coin flip median $13.9K (89th pct); neighbour cells weak
+(f0.125 k6 9.7K, f0.2 k6 -5.9K); one losing year (2026, -6.9K).
+**Not "rules read", Stage B not run.** The Atlas terms say every funded account also has a per-account trader agreement
+with clauses 4.5 "Atlas Protector" (a loss limit) and 4.15 "floating loss cap", values not public; and clause 5.6:
+"Sizing trades so that one loss uses about the whole Atlas Protector limit, three or more times in a payout cycle" is a
+gambling-style strategy (review, payout held, account may be closed). The bot's fixed 1% stop could be exactly that.
+Country list not found on any rendered page. Hydra out (prices not shown).

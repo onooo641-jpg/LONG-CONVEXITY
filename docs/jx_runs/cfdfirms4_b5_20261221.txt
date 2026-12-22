@@ -1,0 +1,28 @@
+CFDFIRMS3: 2 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Atlas Instant Zero 100K (lev 20, risk 1.00%); Atlas Instant Standard 100K (lev 20, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Atlas Instant Zero 100K                                      OD615 f0.075 k8  |   71,652   80,981   61,086   5,080   12.0   54,146   50,266 | SIMILAR (flagged)
+Atlas Instant Standard 100K                                  OD575 f0.15  k6  |   32,563   28,765   30,028   6,985    4.3   19,736   27,841 | SIMILAR (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Atlas Instant Zero 100K                                     68.3  72.0  69.0  74.7  65.7  72.0  83.5  75.6 104.3  47.5  24.5   losing years 0
+  Atlas Instant Standard 100K                                 20.3  19.9  14.1  21.5  24.2  29.5  28.7  18.0  60.3  28.8  -6.9   losing years 1
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Atlas Instant Zero 100K                                    f0.075 k8 67,673; f0.1 k8 47,895; f0.075 k6 45,380
+  Atlas Instant Standard 100K                                f0.15 k6 17,326; f0.125 k6 9,663; f0.2 k6 -5,918; f0.15 k4 2,556; f0.15 k8 -6,976
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Atlas Instant Zero 100K                                    real   61,086  flip median   44,999  real pctile 90%
+  Atlas Instant Standard 100K                                real   30,028  flip median   13,854  real pctile 89%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Atlas Instant Zero 100K                                      61,086 cash  5,080 ratio  12.0 fee   635  flagged
+  SIMILAR Atlas Instant Standard 100K                                  30,028 cash  6,985 ratio   4.3 fee   635  flagged
+  FAIL (0): 
+
+Counts: SIMILAR 2, PASS 0, FAIL 0 of 2
