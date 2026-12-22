@@ -1,0 +1,23 @@
+cfd92aifo https://aifo.com/faq/what-spreads-does-aifo-offer/: 200, text 4650
+cfd92aifo https://aifo.com/faq/how-do-consistency-scores-work-at-aifo/: 200, text 4794
+cfd92aifo https://aifo.com/faq/is-there-a-maximum-risk-per-trade-at-aifo/: 200, text 4723
+cfd92aifo https://aifo.com/faq/what-is-a-critical-violation-at-aifo/: 200, text 4733
+cfd92aifo https://aifo.com/faq/can-i-log-in-to-multiple-aifo-mt5-accounts-at-the-same-time/: 200, text 4554
+cfd92aifo https://aifo.com/faq/what-is-the-maximum-allocation-at-aifo/: 200, text 4879
+cfd92aifo https://aifo.com/faq/what-is-the-aifo-payout-buffer/: 200, text 5741
+cfd92aifo https://aifo.com/faq/how-does-aifo-handle-extreme-market-conditions/: 200, text 5019
+cfd92aifo https://aifo.com/faq/what-is-trading-according-to-a-real-market/: 200, text 7301
+cfd92aifo https://aifo.com/trading-rules/: 404, text 3453
+cfd92aifo https://aifo.com/faq/what-is-an-aifo-funded-account/: 200, text 4885
+cfd92aifo https://aifo.com/faq/free-trial-account/: 200, text 5521
+cfd92aifo https://aifo.com/faq/what-are-aifo-payouts/: 200, text 4681
+cfd92aifo https://aifo.com/faq/how-do-traders-receive-profit-split/: 200, text 5643
+cfd92aifo https://aifo.com/buffer-withdrawal/: 200, text 1285
+cfd92aifo https://aifo.com/risk-disclosure/: 200, text 1913
+cfd92aifo https://aifo.com/faq/what-is-the-aifo-scaling-plan/: 200, text 7267
+cfd92aifo https://aifo.com/faq/why-can-my-aifo-account-be-frozen/: 200, text 4729
+cfd92aifo https://aifo.com/faq/what-add-ons-are-available-for-aifo-challenges/: 200, text 5746
+cfd92aifo https://aifo.com/faq/what-is-the-aifo-evaluation-account/: 200, text 5760
+cfd92aifo https://aifo.com/challenges/two-step-challenge/: 200, text 7850
+cfd92aifo https://aifo.com/rules/: 404, text 3453
+wrote prop7_render_cfd92aifo.json.gz: 22 pages
