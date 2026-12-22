@@ -42,7 +42,7 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     st = {}
 
     def new_account():
-        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, start=None, rev=None, live=False,
+        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, fpd=0, npay=0, best=0.0, start=None, rev=None, live=False,
                   pd=0, strikes=0, struck=False)
 
     new_account()
@@ -76,6 +76,7 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
             ev.append((when, F["fee"]))
         st["bal"] -= amt if fu.get("cap_keep") else b   # buffer and unpaid share stay; above a cap removed unless cap_keep
         st["qd"] = 0
+        st["fpd"] = 0
         st["best"] = 0.0
         st["days"] = 0
         if fu.get("after", "keep") == "reset":
@@ -88,11 +89,12 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         nonlocal fu, phases
         fu = live["funded"]
         phases = F["evals"] + [fu]
-        st.update(phase=len(phases) - 1, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, rev=None, live=True)
+        st.update(phase=len(phases) - 1, bal=0.0, peak=0.0, locked=False, days=0, qd=0, fpd=0, npay=0, best=0.0, rev=None, live=True)
 
     def every_review(now):
         while st["rev"] is not None and st["rev"] <= now:
             ok = (st["bal"] >= max(fu.get("min_pay", 0.0) * size, 1e-9) and st["days"] >= fu.get("min_days", 0)
+                  and st.get("fpd", 0) >= fu.get("min_pd", 0)      # CFDRESCUE2: funded profitable days (opt-in)
                   and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"]))
             if ok:
                 pay(st["rev"])
@@ -142,12 +144,14 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         maybe_lock(P)
         st["days"] += 1
         st["best"] = max(st["best"], nv)
+        if funded and fu.get("min_pd") and nv >= fu.get("pd_pct", .005) * size:
+            st["fpd"] = st.get("fpd", 0) + 1
         if not funded:
             if nv >= P.get("pd_pct", .005) * size:
                 st["pd"] += 1
             if (st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0) and st["pd"] >= P.get("min_pd", 0)
                     and (P.get("cons") is None or st["best"] <= P["cons"] * st["bal"])):
-                st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0, pd=0)
+                st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0, pd=0, fpd=0)
                 if F.get("activation"):
                     ev.append((ex[i], -F["activation"]))
             continue
