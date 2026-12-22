@@ -1,29 +1,29 @@
-cfd98mon https://www.monetafunded.com/my/two-step/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+cfd99hyp https://thehyperfunding.com/: 402, text 77
+cfd99hyp https://thehyperfunding.com/faq: 402, text 77
+cfd99hyp https://thehyperfunding.com/rules: 402, text 77
+cfd99hyp https://thehyperfunding.com/challenges: 402, text 77
+cfd99hyp https://help.thehyperfunding.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://help.thehyperfunding.com/
 Call log:
-  - navigating to "https://www.monetafunded.com/my/two-step/", waiting until "networkidle"
+  - navigating to "https://help.thehyperfunding.com/", waiting until "networkidle"
 , text 0
-cfd98mon https://www.monetafunded.com/two-step/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+cfd99rock https://www.fundingrock.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.monetafunded.com/two-step/", waiting until "networkidle"
+  - navigating to "https://www.fundingrock.com/", waiting until "networkidle"
 , text 0
-cfd98mon https://www.monetafunded.com/pricing/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+cfd99rock https://www.fundingrock.com/faq: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.monetafunded.com/pricing/", waiting until "networkidle"
+  - navigating to "https://www.fundingrock.com/faq", waiting until "networkidle"
 , text 0
-cfd98pan https://propanium.com/challenge-rules/TWO_STEP_PRIME: 200, text 2531
-cfd98pan https://propanium.com/: 200, text 6301
-cfd98pan https://propanium.com/pricing: 404, text 842
-cfd98pan https://propanium.com/challenge-rules: 200, text 12584
-cfd98pan https://propanium.com/legal/privacy-policy: 200, text 17263
-cfd98pan https://propanium.com/legal/terms-conditions: 200, text 38495
-cfd98pan https://propanium.com/challenge-rules/BOOST_PRIME: 200, text 2794
-cfd98pan https://propanium.com/challenge-rules/FLASH_v4: 200, text 2538
-cfd98pan https://propanium.com/challenge-rules/INSTANT_CLASSIC: 200, text 2752
-cfd98pan https://propanium.com/challenge-rules/INSTANT_PRIME: 200, text 3651
-cfd98pan https://propanium.com/challenge-rules/ONE_STEP_PRIME_v2: 200, text 2484
-cfd98pan https://propanium.com/challenge-rules/STARTER_v2: 200, text 3393
-cfd98trio https://triofunded.triomarkets.com/pricing/: 200, text 51
-cfd98trio https://triofunded.triomarkets.com/en/pricing/: 200, text 51
-cfd98trio https://triofunded.triomarkets.com/en/: 200, text 51
-cfd98trio https://triofunded.triomarkets.com/en/faq/: 200, text 51
-wrote prop7_render_cfd98mon_cfd98pan_cfd98trio.json.gz: 19 pages
+cfd99rock https://www.fundingrock.com/rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.fundingrock.com/rules", waiting until "networkidle"
+, text 0
+cfd99rock https://www.fundingrock.com/terms: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.fundingrock.com/terms", waiting until "networkidle"
+, text 0
+cfd99rock https://www.fundingrock.com/trading-rules: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.fundingrock.com/trading-rules", waiting until "networkidle"
+, text 0
+wrote prop7_render_cfd99hyp_cfd99rock.json.gz: 10 pages
