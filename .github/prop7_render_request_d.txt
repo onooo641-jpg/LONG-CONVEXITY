@@ -1,1 +1,1 @@
-firm:rsc4 pause:3 cap:45 wait:dom
+firm:r5dir pause:3 cap:60 wait:dom
