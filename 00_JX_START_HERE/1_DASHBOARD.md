@@ -13,7 +13,10 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ## 1. What works: one account at each firm that passes
 
-**All CFD figures are on real fills** (updated 21 Dec, on the bot's own quote rule):
+**All CFD figures are on tick-replayed fills** ("real fills" below means this): every trade is replayed on real
+Dukascopy US100 tick prices with the bot's own quote rule. They are not broker statements; only a live MT5 demo shows
+the broker's own fills. ⏳ 22 Dec: a check is running that also takes each trade's worst/best floating P&L from the
+ticks (today it comes from NQ 1-minute bars); figures here are replaced if they come out lower. Updated 21 Dec:
 - real US100 tick prices, spread and stop slippage;
 - the model's cost on top;
 - Hola's $8/lot commission;
