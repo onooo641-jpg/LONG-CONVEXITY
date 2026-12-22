@@ -1,14 +1,49 @@
-c4afc2 https://alphaforexcapital.com/funding/: 200, text 2301
-c4afc2 https://alphaforexcapital.com/acceptable-use/: 200, text 1394
-c4afc2 https://alphaforexcapital.com/about/: 200, text 1933
-c4afc2 https://alphaforexcapital.com/risk-disclosure/: 200, text 1555
-c4afc2 https://alphaforexcapital.com/refunds/: 200, text 2734
-c4afc2 https://alphaforexcapital.com/contact/: 200, text 1310
-c4afc2 https://alphaforexcapital.com/login/: 200, text 344
-c4afc2 https://www.trustpilot.com/review/alphaforexcapital.com: 403, text 13233
-c4afc2 https://propfirmmap.com/firms/alphaforexcapital: 200, text 13341
-c4afc2 https://alphaforexcapital.com/aml-policy/: 200, text 1505
-c4afc2 https://alphaforexcapital.com/faq/: 200, text 4187
-c4afc2 https://alphaforexcapital.com/privacy-policy/: 200, text 2619
-c4afc2 https://alphaforexcapital.com/terms/: 200, text 3836
-wrote prop7_render_c4afc2.json.gz: 13 pages
+rsc1 https://blueberryfunded.com/: 200, text 7792
+rsc1 https://blueberryfunded.com/faq: 200, text 2799
+rsc1 https://blueberryfunded.com/rules: 404, text 2534
+rsc1 https://blueberryfunded.com/challenges: 404, text 2534
+rsc1 https://blueberryfunded.com/restricted-countries: 404, text 2534
+rsc1 https://help.blueberryfunded.com/: 200, text 10984
+rsc1 https://fundedelite.com/: 200, text 3447
+rsc1 https://fundedelite.com/faq: 200, text 6994
+rsc1 https://fundedelite.com/challenges: 200, text 2996
+rsc1 https://fundedelite.com/restricted-countries: 404, text 1779
+rsc1 https://audacity.capital/ability-one/: 200, text 23820
+rsc1 https://audacity.capital/one-step-prop-firm-ability-one/: 200, text 23820
+rsc1 https://audacity.capital/restricted-countries/: 404, text 6369
+rsc1 https://audacity.capital/faq/ability-challenge/: 404, text 6369
+rsc1 https://propfirmmap.com/firms/blueberry-funded: 200, text 14688
+rsc1 https://propfirmmap.com/firms/funded-elite: 200, text 2005
+rsc1 https://propfirmmap.com/firms/audacity-capital: 404, text 1870
+rsc1 https://blueberryfunded.com/faq/: 200, text 2799
+rsc1 https://blueberryfunded.com/wp-content/uploads/2024/08/BBF-Privacy-Policy.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://blueberryfunded.com/wp-content/uploads/2024/08/BBF-Privacy-Policy.pdf", waiting until "domcontentloaded"
+, text 0
+rsc1 https://blueberryfunded.com/wp-content/uploads/2024/08/BBF-Technology-Access-and-Trader-Assessment-Program-Terms-and-Conditions.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://blueberryfunded.com/wp-content/uploads/2024/08/BBF-Technology-Access-and-Trader-Assessment-Program-Terms-and-Conditions.pdf", waiti, text 0
+rsc1 https://blueberryfunded.com/wp-content/uploads/2026/10/bbf-outline-and-fees.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://blueberryfunded.com/wp-content/uploads/2026/10/bbf-outline-and-fees.pdf", waiting until "domcontentloaded"
+, text 0
+rsc1 https://help.blueberryfunded.com/en/articles/14072474-1-5-risk-per-trade-idea-rule: 200, text 16636
+rsc1 https://help.blueberryfunded.com/en/articles/15285827-account-resets: 200, text 19776
+rsc1 https://blueberryfunded.com/de/faq/: 200, text 3403
+rsc1 https://blueberryfunded.com/es/faq/: 200, text 3586
+rsc1 https://blueberryfunded.com/hi/faq/: 200, text 3162
+rsc1 https://blueberryfunded.com/ja/faq/: 200, text 1982
+rsc1 https://blueberryfunded.com/th/faq/: 200, text 3182
+rsc1 https://blueberryfunded.com/de/rules: 404, text 3047
+rsc1 https://blueberryfunded.com/es/rules: 404, text 3235
+rsc1 https://blueberryfunded.com/hi/rules: 404, text 2827
+rsc1 https://blueberryfunded.com/ja/rules: 404, text 1827
+rsc1 https://blueberryfunded.com/th/rules: 404, text 2891
+rsc1 https://blueberryfunded.com/de/challenges: 404, text 3047
+rsc1 https://blueberryfunded.com/es/challenges: 404, text 3235
+rsc1 https://blueberryfunded.com/hi/challenges: 404, text 2827
+rsc1 https://blueberryfunded.com/ja/challenges: 404, text 1827
+rsc1 https://blueberryfunded.com/th/challenges: 404, text 2891
+rsc1 https://blueberryfunded.com/de/restricted-countries: 404, text 3047
+rsc1 https://blueberryfunded.com/es/restricted-countries: 404, text 3235
+wrote prop7_render_rsc1.json.gz: 40 pages
