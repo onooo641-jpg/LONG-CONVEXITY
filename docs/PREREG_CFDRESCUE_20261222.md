@@ -37,3 +37,34 @@ From official pages (renders c4foxx, c4ngen, c4prpfy, c4xpips; 22 Dec):
 Not re-priced: Texaris (indices 1:5), The Proven Trader (not selling), EverFunded and Investabl bd40 (already priced: Part A).
 
 Stages: Part B Stage A runs first (cheap), then Part A on all FAILs. No early pass.
+
+## Results (22 Dec)
+**Part B** (`docs/jx_runs/cfdfirms4_b19_20261222.txt`): all four consistency-rule firms FAIL (Foxx −$4.3K, NextGen −$0.6K,
+Propify $2.2K, XPIPS −$0.7K a year 2024-26). With one trade a day, best-day rules of 20-35% leave almost nothing.
+
+**Part A** (`docs/jx_runs/cfdrescue_20261222.txt`, 53 programs x 25 cells = 1,325 cells; baseline cell reproduces Stage A
+exactly, e.g. Blueberry 37,316, FXC 8,189, Lark 11,884): 48 stay FAIL. Rescued on bars: Blueberry 1-Step Classic
+(2%/1.5%, $73.9K), Hola Prime 1-Step Prime (2%/1.5%, $72.2K), Audacity Ability One (2%/1.5%, $65.1K), FundedElite 1-Step
+(2%/1%, $28.7K), Lark Beta (2%/1%, $18.2K). Coin flip at the chosen cell: median $51K / $49K / $43K / $15K / $13K, real at
+the 86-92nd percentile: **most of the gain from higher risk is the firm structure (a capped loss rewards bigger bets), not the
+strategy.** Higher challenge risk wins almost everywhere it is allowed; that matches CFDBOOST.
+
+**Stage B ticks** (`docs/jx_runs/cfdrescueb_us100_20261222.txt`, 2024-26): Blueberry $47.9K (cash $13.3K), Hola Prime
+$46.3K ($14.5K), Audacity $40.9K ($15.4K), FundedElite $22.2K ($5.7K), Lark $20.3K ($7.2K); first payout median 49-65 days,
+0% never paid. Blueberry/Hola/Audacity run at the bot setting OD575 f0.125 k8 (see the bug below).
+
+**Rules check (official pages):** Lark Beta caps risk at **1% per trade** → the 2% cell is not allowed; at 1% it stays FAIL
+($11.9K, ratio 1.9). Hola: "2% max risk per idea" (2% sits exactly at the cap; slippage would breach), EA add-on price
+unknown, rules otherwise unreadable since the audit: not adoptable. Audacity: EAs allowed on MT5 if self-developed; the
+priced "Ability One" 1-Step rules and Malaysia not yet read on the current site. FundedElite: has a funded per-instrument
+risk cap (value not read) and a clause against switching to a "high-risk strategy" to pass a phase (a 2% challenge / 1%
+funded split may fall under it). Blueberry: site pages empty in our renders. Re-render queued (rsc1).
+
+**Pipeline bug found and fixed (important):** the US100 tick file has OD590 (09:50 entry) rows only for the H2-hold
+variant; Stage B runs without H2, so every OD590 day was read as "US100 did not trade" and the program traded nothing
+(−fees only). The guard now requires the non-H2 variant and otherwise uses the bot setting. **Earlier results this
+changed:** FundingRock 2-Step was reported as −$607/yr, never paid; corrected Stage B $19,655/yr (list price $18,081),
+cash $3,675, 15% never paid — but its official site says platforms are **TradeLocker and cTrader** (not MT5) and its T&C
+ban automated systems "that provide an unfair advantage" while the homepage says "EAs allowed": it needs a bot port and
+stays out. CMC Classic (reward 5/10, context variant) −$883 → $21,775. No adopted or dashboard figure used OD590 on ticks
+(Funded Squad runs on bars).
