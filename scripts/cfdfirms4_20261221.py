@@ -255,6 +255,18 @@ BATCH = {
         "CMC Funded Direct 100K $549": (dict(size=K, fee=549.0, refund_after=1, evals=[ev(.10, .04, .06, min_days=3)],
                                         funded=fu(.04, .06, ("every", 1))), 20, .01, "official"),
     },
+    "19": {
+        # CFDRESCUE Part B (docs/PREREG_CFDRESCUE_20261222.md): consistency-rule firms, official pages (renders c4*).
+        "Foxx 1-Step 100K [flag]": (dict(size=K, fee=609.0, evals=[{**ev(.07, .04, .08, min_days=1), "cons": .25}],
+                                         funded=fu(.04, .08, ("every", 7), cons=.25)), 8, .01, "flagged: payout rules partly read"),
+        "NextGen Standard 2-Phase 100K [flag]": (dict(size=K, fee=529.0, evals=[ev(.10, .05, .10, min_days=3), ev(.05, .05, .10, min_days=3)],
+                                         funded=fu(.05, .10, ("every", 14), cons=.30)), 4, .01, "flagged: payout cycle assumed"),
+        "Propify 2-Step Flex 100K [fee assumed]": (dict(size=K, fee=499.0, evals=[{**ev(.08, .05, .10, min_days=5), "min_pd": 5, "pd_pct": .001}, {**ev(.05, .05, .10, min_days=5), "min_pd": 5, "pd_pct": .001}],
+                                         funded=fu(.05, .10, ("every", 14), cons=.35, min_days=5)), 20, .008, "flagged: price not read"),
+        "XPIPS 2-Step 100K [fee assumed]": (dict(size=K, fee=499.0, evals=[ev(.08, .04, .10, min_days=3), ev(.05, .04, .10, min_days=3)],
+                                         funded=fu(.04, .10, ("every", 14), first=30, cons=.20, min_days=3, caps=[5000.0] * 3)), 12, .01,
+                                         "flagged: price not read; 20% rule approximated"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
