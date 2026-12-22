@@ -2748,3 +2748,5 @@ Audacity One, The Prop Trade: only Audacity One improves ($3.4K -> $13.6K/yr on 
 Non-MT5 / port firms read (r3port): Funded Room out (bans same instrument at other firms), AI Prop out (Trustpilot
 restricted), Match-Trader firms out (no API); priced Paid To Trade 80K (MT5, EA needs written OK) $7.8K, Gemscend $6.3K,
 ATS $4.9K, Axiqon fail: 1:10 index leverage caps them. No port worth building. Details: docs/PREREG_CFDRESCUE3_20261222.md.
+- Addendum L (22 Dec): Jx confirmed Audacity indices 1:100. Ability One at sizing 40 passes: $15.7K/yr on ticks, $4.4K cash
+  (repeat identical, gate 0 unknown). Open: Malaysia list, US100 commission. 2-Step still fails C2.

@@ -1407,3 +1407,41 @@ REGISTER["TenTrade TenEdge Instant 100K (CFD bot)"] = {
         "oversized ... trades'; all-in and abnormal lot increases banned (discretionary). Fixed 0.5% risk, 0.4 x leverage, no "
         "size-up; the strategy's profits do come from a minority of large winners."),
 }
+
+AUD = "audacity.capital/terms-and-conditions/"
+AUD1 = "audacity.capital/ability-one/"
+AUDKC = "audacity.capital/knowledge-center/trading-guidelines/"
+REGISTER["Audacity Ability One 100K (CFD bot)"] = {
+    "malaysia_access": ("risk", "not read", "T&C reserve the right to limit sales by region; no restricted-country list found on "
+                        "the pages read (Knowledge Center answer collapsed). Priced as allowed."),
+    "bots_own_strategy": ("risk", AUD, "Ability One page: 'EAs Allowed'. T&C ban 'Third-party Expert Advisors: running an EA, "
+        "bot or algorithm that you did not personally build'. The EA is Jx's own build (written for him), not bought or shared."),
+    "coordination_other_people": ("ok", AUD, "Copy trading and third-party account management banned; only Jx trades."),
+    "hedging_cross_account_firm_user": ("ok", AUD, "Bans opposing positions on the same instrument within or across accounts; "
+        "the bot trades the same direction everywhere."),
+    "account_caps": ("ok", AUD1, "Funded purchase up to $100,000; book uses one 100K."),
+    "purchase_limits_availability": ("ok", AUD1, "On sale: Ability One 100K $549 list ($439 at the current 20% offer)."),
+    "fees_price_reset_activation": ("modelled", AUD1, "$549 one-time (list price modelled); a breached account is lost."),
+    "commission": ("risk", "not read", "Index commission/spread on Audacity's MT5 not read; model cost only."),
+    "eval_target_drawdown": ("modelled", AUD1, "10% target, 6% static maximum drawdown."),
+    "eval_consistency_min_days_time_limit": ("modelled", AUD, "No consistency in the evaluation; no minimum days; no time limit."),
+    "daily_loss_limit": ("modelled", AUD1, "3% static daily drawdown."),
+    "funded_drawdown_lock": ("modelled", AUD1, "Funded 3% daily / 6% static from initial balance."),
+    "payout_rules": ("modelled", AUD, "Bi-weekly payouts; consistency score (best day / profit) <= 50% in the funded stage; "
+        "split up to 90% (75% modelled). Funded risk 0.5% keeps a day under the 5%-of-size guard."),
+    "scaling_plan_contract_caps": ("modelled", AUDKC, "Indices 1:100 on Ability One challenge and funded (read by Jx on the "
+        "Knowledge Center, 22 Dec); sizing 0.4 x 100 = 40 because of the lot-size-abuse clause."),
+    "move_to_live_or_callup": ("ok", "audacity.capital/knowledge-center/general/", "Scaling doubles the account; no trading "
+        "while doubling/payout is processed (bot pauses; not modelled, minor)."),
+    "activity_inactivity": ("ok", AUD, "30 consecutive days without trading ends the account; bot trades daily."),
+    "trading_hours_flat": ("ok", AUD1, "Weekend holding allowed; bot is flat by 15:55 NY. Weekend-gap exploitation banned (n/a)."),
+    "news_rules": ("ok", AUD1, "News trading allowed; 'one-sided bets placed ahead of news purely for the spike' banned; the bot "
+        "enters at 09:35 by a fixed rule, not ahead of releases."),
+    "hold_time_microscalping_hft": ("risk", AUDKC, "Trades of two minutes or less 'or resembling arbitrage' are reviewed by the "
+        "Risk Team; T&C define tick scalping as repeated <=2-minute trades for tiny moves. About 12% of bot trades stop out "
+        "inside 2 minutes (losers, one trade a day, 8S target). EA hold mode is 60 s, not 120 s."),
+    "copy_trading_limits": ("ok", AUD, "Copy trading banned; the bot runs on the account directly, no trade copier."),
+    "device_ip_vps": ("risk", AUDKC, "'Are VPN and VPS permitted?' answer collapsed on the page read. Run on Jx's own PC."),
+    "stacking_gambling_rolling": ("risk", AUD, "Lot-size abuse, 'uncritical directional trading' and 'gambling behaviour' are "
+        "discretionary bans. Fixed risk, 0.4 x leverage, no size-up."),
+}

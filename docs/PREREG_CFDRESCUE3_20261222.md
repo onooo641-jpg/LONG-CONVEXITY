@@ -77,3 +77,12 @@ Challenge, challenge and funded stages. Sizing = 0.4 × 100 = 40 (Audacity's T&C
 Batch 29 re-prices Ability One + consistency guard and the Ability Challenge 2-Step at sizing 40 with the same chain
 (Stage A, risk grid, ticks 2024-26; C4 on ticks). Sizing 4/8 results stay as recorded. Verification of the page (render
 `r3auda`), Malaysia and the EA clauses go into the rules gate before any pass is reported as buyable; a pass is re-run once.
+
+## Addendum L result (batch 29)
+- **Audacity Ability One 100K + guard, sizing 40: PASS.** Ticks 2024-26 **$15,694/yr**, cash $4,392 (ratio 3.6), at ER 2% /
+  RF 0.5%; bars 2021-23 $22,057, 2016-20 $13,604; coin flip: real at the 100th percentile (flip median $7,733); first payout
+  median 106 days, 21% never paid. Repeat run (grid + ticks) identical. Rules gate: 0 unknown, 6 risks (Malaysia list,
+  own-EA clause, commission, <=2-minute trade review, VPS answer, discretionary lot-size clause).
+  At RF 0.5% a winning day is about 4% of size, under the 5% guard, so the EA needs no new day-cap code.
+- Audacity Ability Challenge 2-Step, sizing 40: FAIL C2 (NQ 2013-15 −$505) at the grid's best cell.
+- Context (not the verdict): a flat 1%/1% risk gives $2,958 on ticks; the pass depends on the 2%/0.5% split.

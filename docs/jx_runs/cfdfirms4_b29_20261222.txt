@@ -1,0 +1,24 @@
+CFDFIRMS3: 2 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Audacity Ability One 100K official lev40 guard (lev 40, risk 1.00%); Audacity Ability Challenge 2-Step 100K official lev40 (lev 40, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Audacity Ability One 100K official lev40 guard              ORB615 f0.15  k3  |    8,439   12,316    2,394   7,686    0.3    1,333    1,609 | FAIL C4 (rules read)
+Audacity Ability Challenge 2-Step 100K official lev40        OD575 f0.1   k6  |    8,957    8,576   15,348   2,745    5.6    2,016    5,901 | SIMILAR (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Audacity Ability Challenge 2-Step 100K official lev40       13.4  10.7   5.5  23.2  -3.3  12.8   6.8   6.1  14.0  21.5  -3.3   losing years 2
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Audacity Ability Challenge 2-Step 100K official lev40      f0.1 k6 2,760; f0.075 k6 1,310; f0.125 k6 -44; f0.1 k4 -2,559; f0.1 k8 941
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Audacity Ability Challenge 2-Step 100K official lev40      real   15,348  flip median    4,591  real pctile 94%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Audacity Ability Challenge 2-Step 100K official lev40        15,348 cash  2,745 ratio   5.6 fee   549  rules read
+  FAIL (1): Audacity Ability One 100K official lev40 guard C4
+
+Counts: SIMILAR 1, PASS 0, FAIL 1 of 2
