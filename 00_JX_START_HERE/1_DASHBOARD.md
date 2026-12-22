@@ -281,6 +281,10 @@ Earlier checks already passed:
      - **WSFunded Ultra:** $24.5K on $11.1K, one account only (official rules: 4 days per phase, first payout
        after 15 days, then every 10).
      - ~~FunderPro Classic~~: out ($7/lot index commission, official).
+     - **Venus Funded 1-Step 100K (new, 22 Dec):** $50.3K/yr on $1.35K cash ($26.4K if $8/lot), $450. Highest $/yr per
+       dollar of cash, but young firm (2024), jurisdiction undisclosed: one account only to start.
+   - **AIFO check (5 min):** in its free-trial MT5, Market Watch → right-click US100 → Specification → commission.
+     $0 = AIFO adopted (~$25.9K/yr); $8/lot = out.
    - Skip Funded Squad ($6.4K/yr) and Hola (own pages blocked; the audit's version of its rules gives ~$4K/yr).
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
    during US summer time).
