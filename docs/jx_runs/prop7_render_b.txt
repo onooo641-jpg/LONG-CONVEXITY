@@ -1,13 +1,26 @@
-cfdr4b https://propfirmmap.com/firms/fncfunding: 200, text 11958
-cfdr4b https://propfirmmap.com/firms/fundedbull: 200, text 14764
-cfdr4b https://propfirmmap.com/firms/fundedfx: 200, text 12911
-cfdr4b https://propfirmmap.com/firms/fundedtradernetwork: 200, text 12063
-cfdr4b https://propfirmmap.com/firms/fx2funding: 200, text 11492
-cfdr4b https://propfirmmap.com/firms/getfundedpro: 200, text 13653
-cfdr4b https://propfirmmap.com/firms/investiqa: 200, text 10962
-cfdr4b https://propfirmmap.com/firms/jasperforex: 200, text 13636
-cfdr4b https://propfirmmap.com/firms/masterfunders: 200, text 14745
-cfdr4b https://propfirmmap.com/firms/paidtotrade: 200, text 17344
-cfdr4b https://propfirmmap.com/firms/tradeforfund: 200, text 13305
-cfdr4b https://propfirmmap.com/firms/traderfundingprogram: 200, text 14995
-wrote prop7_render_cfdr4b.json.gz: 12 pages
+c4ptrd https://theproventrader.com/: 200, text 33144
+c4ptrd https://theproventrader.com/faq: 200, text 10502
+c4ptrd https://theproventrader.com/rules: 200, text 3553
+c4ptrd https://theproventrader.com/trading-rules: 200, text 95
+c4ptrd https://theproventrader.com/terms: 200, text 21282
+c4ptrd https://theproventrader.com/pricing: 200, text 95
+c4xpips https://xpips.com/: 200, text 23267
+c4xpips https://xpips.com/faq: 200, text 3680
+c4xpips https://xpips.com/rules: 404, text 134
+c4xpips https://xpips.com/trading-rules: 200, text 5572
+c4xpips https://xpips.com/terms: 200, text 7254
+c4xpips https://xpips.com/pricing: 404, text 134
+c4xpips https://xpips.com/1-step-challenge: 200, text 4106
+c4xpips https://xpips.com/2-step-challenge: 200, text 3972
+c4xpips https://xpips.com/refund-policy: 200, text 8228
+c4xpips https://xpips.com/scaling-plans: 200, text 4272
+c4prpfy https://propifyfunded.com/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://propifyfunded.com/", waiting until "networkidle"
+, text 0
+c4prpfy https://propifyfunded.com/faq: 200, text 3019
+c4prpfy https://propifyfunded.com/rules: 404, text 168
+c4prpfy https://propifyfunded.com/trading-rules: 404, text 168
+c4prpfy https://propifyfunded.com/terms: 200, text 22502
+c4prpfy https://propifyfunded.com/pricing: 404, text 168
+wrote prop7_render_c4ptrd_c4xpips_c4prpfy.json.gz: 22 pages
