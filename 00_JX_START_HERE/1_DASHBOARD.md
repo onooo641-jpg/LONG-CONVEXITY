@@ -33,7 +33,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | ~~FunderPro Classic~~ ❌ | CFD | 2,616 ($7/lot commission) | -6,034 | 12,397 | 0.2x | | | | |
 | Hola Prime 1-Step Fly ❌⚠ | CFD | 28,198 (4,117 if the audit's rules are right) | 9,047 | 12,427 | 2.3x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 26,243 | 18,515 | **2,664** | **9.9x** | 65 / 212 | 1,332 | 3,066 | 0% |
-| **AIFO 2-Step** 🆕 ⚠ | CFD | 27,679 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
+| **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
@@ -61,6 +61,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
+- New CFD firms, round 3 **running (22 Dec)**: 94 new names found, 71 real firms, official sites of 68 being read in 3
+  parallel runs; then rules check and pricing.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
   paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses
@@ -99,7 +101,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   WSFunded 40,985 -> **38,572**, Finotive Pro 37,553 -> **32,589**. Six CFD accounts: $185K/yr (2024-26) at the time;
   **superseded 22 Dec by the second audit (four accounts $113.9K)**. The strategy itself held on the unseen years
   (+0.14 R per trade, every year positive).
-- New firm: AIFO 2-Step (+$27.7K/yr if bought, see the table).
+- New firm: AIFO 2-Step, re-run on the audited model: $25.9K/yr if indices are commission-free, $8.4K (fail) at $8/lot.
+  Leverage, Malaysia, VPN/VPS all fine on its own pages; the index commission is on no public page (its free-trial MT5 shows it).
 
 **What changed on 21 Dec**
 - **The bot's own code was run on 100 real US100 tick days (tick harness, the "demo" check).** It never left a position
