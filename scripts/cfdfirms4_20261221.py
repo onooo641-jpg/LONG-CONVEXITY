@@ -215,6 +215,12 @@ BATCH = {
         "FundingRock 2-Step 100K list price [3rd-party]": (dict(size=K, fee=350.0, evals=[ev(.06, .03, .06), ev(.06, .03, .06)],
                                                       funded=fu(.03, .06, ("every", 14))), 20, .01, "list price $350"),
     },
+    "15": {
+        # CFDFIRMS5 Addendum L (22 Dec): fourth outside review: Downforce Pro 2-Step 100K $399 (Standard $279), 5 min days, up to 90%.
+        "Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]": (dict(size=K, fee=399.0, evals=[ev(.08, .04, .10, min_days=5), ev(.05, .04, .10, min_days=5)],
+                                                                      funded=fu(.04, .10, ("every", 14), split=.85)), 8, .01,
+                                                                 "indices leverage unknown (sizing 8); payout 14 days and 85% assumed; EA rule unknown"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 

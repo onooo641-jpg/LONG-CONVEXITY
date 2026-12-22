@@ -257,3 +257,10 @@ deployment is temporarily paused"** (a paused hosting deployment) and help.thehy
 fundingrock.com timed out. Verdict: Hyper Funding passes on paper on third-party rules only, with no readable official
 site, unknown indices leverage and unknown EA rule: NOT a candidate until its site is up and the rules gate passes.
 No repeat run (not adopted).
+
+## Addendum L (22 Dec): fourth outside review (pasted by Jx), before running
+The review reports www.thehyperfunding.com loads (our render used the bare domain, which returned 402 "deployment
+paused"); re-render the www pages. Hyper Funding Downforce Pro 2-Step 100K now $399 Pro ($279 Standard, HYPER30), 8%/5%,
+4% daily, 10% max, 5 minimum trading days, up to 90% (85% kept). Priced as `CFDF4_BATCH=15`, same grid and gates;
+Stage B as context. Living Off 4x 2-Step 100K is $600 with indices 1:10: OUT without pricing (both 1:10 firms priced in
+round 3 lost money). Trio still has no targets or loss limits.

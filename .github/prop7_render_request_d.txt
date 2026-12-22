@@ -1,1 +1,1 @@
-firm:cfd99hyp firm:cfd99rock pause:3 cap:30
+firm:cfd99hypw pause:3 cap:40
