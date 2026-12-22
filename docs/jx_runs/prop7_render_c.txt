@@ -1,38 +1,13 @@
-cfd97ee https://equityedge.io/: 200, text 421
-cfd97ee https://equityedge.io/faq/: 200, text 421
-cfd97ee https://equityedge.io/challenges.html: 404, text 421
-cfd97ee https://equityedge.io/faq.html: 404, text 421
-cfd97ee https://equityedge.io/faq: 200, text 421
-cfd97tfp https://thefundedpro.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/
-Call log:
-  - navigating to "https://thefundedpro.com/", waiting until "networkidle"
-, text 0
-cfd97tfp https://thefundedpro.com/faq/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/faq/
-Call log:
-  - navigating to "https://thefundedpro.com/faq/", waiting until "networkidle"
-, text 0
-cfd97tex https://texaris.com/: 200, text 11544
-cfd97tex https://texaris.com/faq/: 200, text 924
-cfd97tex https://academy.texaris.com/en/faq: 200, text 9966
-cfd97tex https://academy.texaris.com/en/rules: 200, text 4038
-cfd97tex https://texaris.com/wp-content/uploads/2026/07/Texaris_Privacy_Policy.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://texaris.com/wp-content/uploads/2026/07/Texaris_Privacy_Policy.pdf", waiting until "networkidle"
-, text 0
-cfd97tex https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf", waiting until "networkidle"
-, text 0
-cfd97tex https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf?v=2.7: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://texaris.com/wp-content/uploads/2026/07/Texaris_Terms_and_Conditions.pdf?v=2.7", waiting until "networkidle"
-, text 0
-cfd97lo4 https://livingoff4x.com/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/
-Call log:
-  - navigating to "https://livingoff4x.com/", waiting until "networkidle"
-, text 0
-cfd97lo4 https://livingoff4x.com/faq/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://livingoff4x.com/faq/
-Call log:
-  - navigating to "https://livingoff4x.com/faq/", waiting until "networkidle"
-, text 0
-wrote prop7_render_cfd97ee_cfd97tfp_cfd97tex_cfd97lo4.json.gz: 16 pages
+cfdr4dir https://propfirmmap.com/firms-by-platform/mt5: 200, text 17933
+cfdr4dir https://propfirmmap.com/firms-by-platform/metatrader-5: 404, text 1870
+cfdr4dir https://propfirmmap.com/firms-by-platform/match-trader: 200, text 16172
+cfdr4dir https://propfirmmap.com/firms-by-platform/ctrader: 200, text 15328
+cfdr4dir https://propfirmmap.com/new-prop-firms: 404, text 1870
+cfdr4dir https://propfirmmap.com/prop-firms: 404, text 1870
+cfdr4dir https://propfirmmatch.com/: 200, text 18707
+cfdr4dir https://propfirmmatch.com/prop-firms: 200, text 18707
+cfdr4dir https://propfirmmatch.com/forex: 200, text 18725
+cfdr4dir https://thetrustedprop.com/prop-firms: 200, text 4746
+cfdr4dir https://www.forexpropreviews.com/prop-firms/: 200, text 8756
+cfdr4dir https://propfirmsdata.pages.dev/: 200, text 3654
+wrote prop7_render_cfdr4dir.json.gz: 12 pages
