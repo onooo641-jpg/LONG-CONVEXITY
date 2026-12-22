@@ -162,3 +162,17 @@ Four sites name their platform "Platform 5" (MT5 under another name, to avoid th
 filed as "no MT5". Re-read on the same pages: Bloom Funded (personal EAs allowed, but synthetic indices only, no US100,
 regular accounts "coming soon 2027"), Funded Forex (EAs strictly prohibited), ProPips (35% funded consistency, 3
 profitable days), FundedCove (35% funded consistency; EA clauses contradict) all stay out. No result changes.
+
+## Addendum H (22 Dec, Jx: "investigate the in-house platform firms first"), before running
+22 firms on non-MT5 or in-house platforms re-read for platform, API/bot policy, US100 and rules. A firm can run the bot
+only if its platform has an API (or EA host) AND its rules allow automation.
+- Out: Zonex (crypto only), The Trade Market (futures), PropExOne (prediction markets), Falcon, Funded Mission,
+  Monetro, Forge (bots banned), Core Funded and Pivex (Match-Trader without a stated API), TradeApp, JoinX, LivX,
+  Athena, Siegpath, Nedoxe, Planet4Fun (own platform, no API or bot statement), Yodoya (API and bots allowed, NAS100,
+  no consistency, but brand new with $0 ever paid out, and 0.09% round-trip fee), FundMyTrading (40% best day on
+  funded, 4% / 6%, web terminal without stated API), Daycano (Leverate platform, 40% best day, EA answer not captured),
+  MyPropCapital (Hyperliquid-based terminal, API not stated).
+- To pricing: **CMC Funded** Classic and Direct 100K (`CFDF4_BATCH=10`; Trader API, EAs and bots allowed on every
+  account; identical trades, shared EA and VPS not breaches; rules in the batch comment) and **PropHelix Odyssey**
+  (`CFDF4_BATCH=11`; TradeLocker; automation "where the product rules allow it" = risk). Same grid, choice and gates.
+  CMC context runs: reward-stage limits 5/10, and `CFDF5_COMM_USD=8` in Stage B if it passes.

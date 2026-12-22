@@ -144,13 +144,35 @@ BATCH = {
                                             funded=fu(.05, .07, ("every", 14), floor_after_pay=0.0, buffer=.03)), 4, .01,
                                        "official; cTrader port needed"),
     },
+    "10": {
+        # CFDFIRMS5 Addendum H. cmcmarketsfunded.com (render c91cmcfunded_n23): Classic 100K $499 (8% / 5%, 5% daily on equity,
+        # 10% fixed, 3 days per phase); Direct 100K price not captured, $599 assumed (10%, 4% daily, 6% fixed, 3 days).
+        # Fee refunded at pass (modelled at the 1st payout). Rewards from $50 once every rolling 24 h, 80%, no consistency,
+        # no best day, no profitable days; leverage 1:10-1:500 same price (sizing cap 20); Trader API, EAs and bots allowed.
+        # Both routes "lead to the same reward stage", whose limits are not stated: primary = the tighter 4% / 6%,
+        # context = 5% / 10%. Commission "applies" but is not published; restricted list not captured.
+        "CMC Funded Classic 100K": (dict(size=K, fee=499.0, refund_after=1, evals=[ev(.08, .05, .10, min_days=3), ev(.05, .05, .10, min_days=3)],
+                                         funded=fu(.04, .06, ("every", 1))), 20, .01, "official; commission unread; reward-stage limits assumed 4/6"),
+        "CMC Funded Classic 100K (reward 5/10)": (dict(size=K, fee=499.0, refund_after=1, evals=[ev(.08, .05, .10, min_days=3), ev(.05, .05, .10, min_days=3)],
+                                         funded=fu(.05, .10, ("every", 1))), 20, .01, "context: reward-stage limits 5/10"),
+        "CMC Funded Direct 100K": (dict(size=K, fee=599.0, refund_after=1, evals=[ev(.10, .04, .06, min_days=3)],
+                                        funded=fu(.04, .06, ("every", 1))), 20, .01, "official; fee assumed"),
+    },
+    "11": {
+        # CFDFIRMS5 Addendum H. prophelix.com (render c91prophelix_n23): Odyssey $139, six evaluation stages ($10K..$500K) of 6%
+        # target, 4% daily, 8% max, no minimum days, 1:30 (cap 12), funded $1M, rewards 100%, on request. Stages modelled at
+        # one size (all limits are % of balance and risk is 1%). Milestone rewards and refund ignored. Own automation only
+        # "where the product rules allow it": rules gate risk. TradeLocker (public API).
+        "PropHelix Odyssey (to $1M)": (dict(size=1_000_000, fee=139.0, evals=[ev(.06, .04, .08) for _ in range(6)],
+                                            funded=fu(.04, .08, ("every", 1), split=1.0)), 12, .01, "official; automation unclear"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
