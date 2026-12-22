@@ -1,1 +1,1 @@
-firm:c91cmcfunded firm:c91falconfund firm:c91forexfunds firm:c91fundedcove firm:c91fundedmiss firm:c91fundedtrad firm:c91goldfundin firm:c91joinxcapit firm:c91livingoff4 firm:c91monetro firm:c91nedoxe firm:c91onepasstra firm:c91planet4fun firm:c91propanium firm:c91propips firm:c91rindertrad firm:c91stealthtra firm:c91thetradema firm:c91traderscal firm:c91venusfunde firm:c91wefundtrad firm:c91zenotrader wait:dom pause:2 cap:14
+firm:cfd97ee firm:cfd97tfp firm:cfd97tex firm:cfd97lo4 pause:3 cap:25

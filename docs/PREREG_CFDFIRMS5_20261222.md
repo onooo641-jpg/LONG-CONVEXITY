@@ -195,3 +195,18 @@ which on the current engine never passed in 2024-26 with its pre-registered sett
 conservative). No limit on number of accounts or total size (Terms 3.12-3.13); no maximum Reward; no scaling plan.
 Commission "as shown on the Platform"; Restricted Jurisdictions list "published on the Website" (not at the URLs tried).
 Rules gate now: 8 modelled, 12 ok, 2 risk (country list, commission), 0 unknown.
+
+## Addendum I (22 Dec): outside AI review of the 26 unreadable firms (pasted by Jx), before running
+Treated as third-party leads, not official reads. Out on its findings (each would also need an official check to
+reverse): Traderscale (all automation banned), TrueFund and Rhodium FX (EAs banned), RZR (Malaysia restricted on its
+help centre), Funded Guru (indices 1:5), Prestige (no indices), Top Trader Prime (25% best day), Prop Number One (50% best
+day, $15K per 21 days cap, FIX automation banned), OspreyFX (reported closing), WeFund ($700, 6% trailing), Primetime,
+Warbux, OnePass, Pip Traders (nothing found). Not priceable yet (no 100K price): Trio (MT5, EAs allowed, 10 days per
+phase, monthly payouts after the first), Moneta and Equity Edge (MT5, EA policy unknown), Texaris and Funding Rock
+(TradeLocker, custom EAs allowed), Living Off 4x 2-Step (cTrader/DXtrade, 1:30), Hyper Funding (EA approval unclear),
+Propanium Two-Step Prime (no price; Smart Exit at 2% floating loss does not trigger on a 1% stop).
+Priced now as `CFDF4_BATCH=12`, all flagged third-party, index leverage unverified (sizing cap 8): **Plutus Two-Step
+100K, Plutus Freedom 100K, Minta 2-Step 100K, The Funded Pro 2-Step 100K** (rules in the batch comments). Minta's
+$5/lot runs as `CFDF5_COMM_USD=5` in Stage B. Same grid, choice and gates. A pass here is "on paper, third-party": no
+purchase before the official pages pass the rules gate (render queued for Plutus, Trio, Minta, Moneta, Equity Edge, The
+Funded Pro, Texaris, Living Off 4x).

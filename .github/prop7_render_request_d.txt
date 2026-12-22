@@ -1,1 +1,1 @@
-firm:cfd96cmc firm:cfd96cmcd pause:3 cap:40
+firm:cfd97plu firm:cfd97trio firm:cfd97mint firm:cfd97mon pause:3 cap:25

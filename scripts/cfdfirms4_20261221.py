@@ -166,6 +166,28 @@ BATCH = {
         "PropHelix Odyssey (to $1M)": (dict(size=1_000_000, fee=139.0, evals=[ev(.06, .04, .08) for _ in range(6)],
                                             funded=fu(.04, .08, ("every", 1), split=1.0)), 12, .01, "official; automation unclear"),
     },
+    "12": {
+        # CFDFIRMS5 Addendum I: rules from an outside AI review Jx pasted (22 Dec), citing plutustradebase.com FAQ and
+        # PropFirmMap; NOT official reads (rules status stays "third-party" until the official pages are read).
+        # Index leverage unverified for all four: sizing cap 8 (0.4 x 1:20). EUR at 1.17.
+        "Plutus Two-Step 100K [3rd-party]": (dict(size=K, fee=350.0, evals=[ev(.08, .05, .10, trail=True, lock=1e9, min_days=4),
+                                                                              ev(.06, .05, .10, trail=True, lock=1e9, min_days=4)],
+                                                   funded=fu(.05, .10, ("every", 14), trail=True, lock=1e9)), 8, .01,
+                                              "3rd-party: EUR 299; 10% trailing (lock unknown: never); 80% assumed (up to 95%)"),
+        "Plutus Freedom 100K [3rd-party]": (dict(size=K, fee=700.0, evals=[ev(.10, .03, .10)],
+                                                  funded=fu(.03, .04, ("every", 1), trail=True, lock=1e9, buffer=.03)), 8, .01,
+                                             "3rd-party: EUR 598; funded 4% trailing, 3% buffer, daily payouts; funded daily 3% "
+                                             "assumed; Skill Score withdrawal cap not modelled"),
+        "Minta 2-Step 100K [3rd-party]": (dict(size=K, fee=489.0, refund_after=3, evals=[ev(.10, .05, .10, min_days=3),
+                                                                                            ev(.05, .05, .10, min_days=3)],
+                                                funded=fu(.05, .10, ("every", 14), first=21)), 8, .01,
+                                           "3rd-party: indices 1:20, $5/lot RT (Stage B context), EA add-on price unknown, "
+                                           "2% combined open risk (bot 1%)"),
+        "The Funded Pro 2-Step 100K [3rd-party]": (dict(size=K, fee=375.0, evals=[ev(.08, .05, .10, min_days=3),
+                                                                                    ev(.05, .05, .10, min_days=3)],
+                                                         funded=fu(.05, .10, ("every", 14), first=21)), 8, .01,
+                                                    "3rd-party: EA policy unknown; split 70-80% (80% used)"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
