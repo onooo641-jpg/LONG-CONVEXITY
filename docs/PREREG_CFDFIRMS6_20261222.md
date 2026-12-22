@@ -25,3 +25,13 @@ Funding Frontier, Gerchik & Co. Crypto-only names dropped (Klein Funding Crypto,
 Pay-after-pass products at firms already screened: For Traders (bots banned), FTUK Flex (no bots), AquaFunded Pay Later
 (Malaysia: instant only), Atlas $1 Access (funded agreement's unpublished loss limits, as round 2): all out on earlier
 official reads. Official sites + summaries rendered as `r5off`, with propfirmmap pages of the 18 parked non-MT5 firms.
+
+## Addendum B: Stage 0b first screen (render r5off, official homepages + summaries)
+Out: Blaze Funded (20% consistency, 2-3% max floating loss), Clarity Traders (10% funded consistency), Alpha Trader Firm
+(EAs banned, propfirmstats), Direct Funded Trader (30% consistency), Acid (site 522), Veilon (certificate error),
+PropFunding (refused), Funding Frontier (redirect loop), Stay Funded (domain for sale), Gerchik & Co (discretionary
+prohibition + Bank of Russia warning list, propradar; daily profit caps), Ultimate Traders (trailing, discretionary payout
+refusal; markets unread). Needs a bot port (not MT5): The Funded Room (TradeLocker), FundedHive (cTrader; pay after pass,
+no consistency, Malaysia allowed: noted), the 18 parked firms (DXtrade/Match-Trader/cTrader/TradeLocker).
+MT5 candidates, rules pages rendered as `r5rules`: EZE Funded, Eightcap Challenges, Now Trade Funded, TenTrade, Shark
+Funded, The Prop Trade.
