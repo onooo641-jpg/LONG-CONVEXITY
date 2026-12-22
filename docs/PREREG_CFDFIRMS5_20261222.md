@@ -94,3 +94,12 @@ says 7%: use 6%), no consistency, 0 min days in challenge, 5 days funded, 95%, p
 pages unread); **Funded Traders Pro** (MT5, 1-Step 10%, daily 5% with a floor that ratchets up from the best reset,
 10% static, EAs allowed, weekly payouts 90%, $550; jurisdiction undisclosed and terms contradict the rules page on
 third-party trading: trust flag).
+
+## Addendum D (before running): Venus Funded 1-Step 100K priced
+Detail pages (render cfd93det, cfd94ven): Falcon Funded OUT ("The use of automated trading systems ... is strictly
+prohibited"); Funded Traders Pro OUT on trust (no company or jurisdiction named, "Compliance & Independence Disclosure"
+locked behind a key, live-visitor counters, "established 2020" vs founding not disclosed on PFM). Venus Funded 1-Step
+100K ($450 list, 8%, daily 6% of initial below higher of balance/equity, 15% static, funded 5 days, every 14 days, 95%)
+goes through Stage A as `CFDF4_BATCH=6` (CFDFIRMS4 grid, choice and gates unchanged), then Stage B on the current
+engine if SIMILAR, with `CFDF5_COMM_USD=8` as commission context. Venus terms-of-service page returns "not found": the
+rules gate entry records that as risk.

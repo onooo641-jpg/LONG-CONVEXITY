@@ -106,6 +106,7 @@ BATCH = {
         "Atlas Instant Standard 100K": (dict(size=K, fee=635.0, evals=[],
                                              funded=fu(.03, .05, ("every", 14), split=.9, trail=True, basis="balance",
                                                        min_days=5, cons=.2)), 20, .01, "flagged"),
+    },
     "6": {
         # CFDFIRMS5 Addendum D. venusfunded.com home configurator ($100K 1-Step $450 list; render
         # data/public/prop7_render_cfd94ven.json.gz) and /faq (render c91cmcfunded_n22): 1-Step target 8%, daily 6% of
