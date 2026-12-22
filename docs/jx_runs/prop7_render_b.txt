@@ -1,0 +1,261 @@
+c91bloomfunde https://bloomfunded.com/: 200, text 26857
+c91bloomfunde https://bloomfunded.com/faq: 200, text 4232
+c91bloomfunde https://bloomfunded.com/terms-and-conditions: 200, text 7379
+c91bloomfunde https://bloomfunded.com/rules: 404, text 4059
+c91bloomfunde https://bloomfunded.com/affiliate-terms: 200, text 5787
+c91bloomfunde https://bloomfunded.com/challenges: 200, text 5534
+c91bloomfunde https://bloomfunded.com/cookie-policy: 200, text 7826
+c91bloomfunde https://bloomfunded.com/instant-account-terms: 200, text 27208
+c91bloomfunde https://bloomfunded.com/payouts: 200, text 6162
+c91bloomfunde https://bloomfunded.com/privacy-policy: 200, text 9319
+c91bloomfunde https://bloomfunded.com/refund-policy: 200, text 6179
+c91bloomfunde https://bloomfunded.com/synthetic-challenge-terms: 200, text 36104
+c91daycano https://daycano.com/: 200, text 10125
+c91daycano https://daycano.com/faq: 200, text 9435
+c91daycano https://daycano.com/terms-and-conditions: 404, text 3107
+c91daycano https://daycano.com/rules: 200, text 42672
+c91daycano https://daycano.com/en/help: 200, text 9435
+c91daycano https://daycano.com/en/help/rules-document: 200, text 42672
+c91daycano https://daycano.com/en/legal: 200, text 8137
+c91daycano https://daycano.com/en/refund-policy: 200, text 10395
+c91daycano https://daycano.com/en/restricted-countries: 200, text 9670
+c91daycano https://daycano.com/en/help/challenge-rules/best-day-rule: 200, text 4414
+c91daycano https://daycano.com/en/help/challenge-rules/daily-loss: 200, text 4079
+c91daycano https://daycano.com/en/help/challenge-rules/two-step-vs-one-step: 200, text 3953
+c91daycano https://daycano.com/en/help/getting-started/how-do-i-start: 200, text 3457
+c91daycano https://daycano.com/en/help/payouts-and-fee/fee-refund: 200, text 3691
+c91fondeo https://fondeo.xyz/: 200, text 15112
+c91fondeo https://fondeo.xyz/faq: 404, text 1129
+c91fondeo https://fondeo.xyz/terms-and-conditions: 404, text 1129
+c91fondeo https://fondeo.xyz/rules: 404, text 1129
+c91fondeo https://fondeo.xyz/en/blog/fondeo-terminal-trade-directly-no-external-platforms: 200, text 7583
+c91fondeo https://fondeo.xyz/en/docs/trading-rules: 200, text 13183
+c91fondeo https://fondeo.xyz/en/faq: 200, text 2830
+c91fondeo https://fondeo.xyz/en/privacy-policy: 200, text 2809
+c91fondeo https://fondeo.xyz/en/terms-and-conditions: 200, text 22223
+c91fondeo https://fondeo.xyz/en/blog/daily-trade-cap-prop-traders-consistent-pnl: 200, text 16031
+c91fondeo https://fondeo.xyz/en/blog/memecoin-fee-spikes-robinhood-chain-prop-trading-playbook: 200, text 16798
+c91fondeo https://fondeo.xyz/en/blog/tag/fondeo-terminal: 200, text 1765
+c91fondeo https://fondeo.xyz/en/blog/tag/trading-platform: 200, text 1766
+c91fondeo https://fondeo.xyz/en/cookies-policy: 200, text 7814
+c91fundedcobr https://fundedcobra.com/: 200, text 24614
+c91fundedcobr https://fundedcobra.com/faq: 200, text 16985
+c91fundedcobr https://fundedcobra.com/terms-and-conditions: 404, text 190
+c91fundedcobr https://fundedcobra.com/rules: 200, text 3875
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=EASY20&pkg=b01a5f7b-9267-4f46-f097-53d771296857&fc_vid=fcv_1496fca3-1d99-42d2-9c93-3e50511a6996&fc_sid=fcs_80c15bb8-8684-41a2-87b4-adbaa8a8b3e5&fc_ref=direct&fc_land=%2F: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=39d044ca-9e64-b2c1-50f4-954715d4b451: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=400773cd-9eb1-e0be-65fb-41b401773a49: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=4671fc2e-00c9-5787-6605-b3c043a2d873: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=6e0b4f8e-5013-ac96-ac39-0e42df67db27: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=965a5e16-de40-419a-e4ab-57ff81159fa7: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=c0412761-624e-dbc2-cb60-3a052e691bd6: 200, text 1949
+c91fundedcobr https://account.fundedcobra.com/buy-account?code=KING40&pkg=c0e94a8f-13c0-42cf-2264-d4f8d38633d9: 200, text 1949
+c91fundedcobr https://fundedcobra.com/accounts: 200, text 5239
+c91fundedcobr https://fundedcobra.com/accounts/: 200, text 5239
+c91fundedguru https://funded.guru/: 404, text 0
+c91fundedguru https://funded.guru/faq: 404, text 28
+c91fundedguru https://funded.guru/terms-and-conditions: 404, text 0
+c91fundedguru https://funded.guru/rules: 404, text 28
+c91fundedtick https://fundedtick.com/: 200, text 10550
+c91fundedtick https://fundedtick.com/faq: 200, text 10913
+c91fundedtick https://fundedtick.com/terms-and-conditions: 200, text 17488
+c91fundedtick https://fundedtick.com/rules: 200, text 17396
+c91fundedtick https://fundedtick.com/challenges/: 200, text 14727
+c91fundedtick https://fundedtick.com/faq/: 200, text 10913
+c91fundedtick https://fundedtick.com/payouts/: 200, text 10337
+c91fundedtick https://fundedtick.com/rules/: 200, text 17396
+c91fundedtick https://fundedtick.com/rules/balance-vs-equity/: 200, text 4868
+c91fundedtick https://fundedtick.com/rules/daily-drawdown/: 200, text 9224
+c91fundedtick https://fundedtick.com/rules/trailing-vs-static-drawdown/: 200, text 6388
+c91fundedtick https://fundedtick.com/terms/: 200, text 17488
+c91fundedtick https://fundedtick.com/es/faq/: 200, text 12524
+c91fundedtick https://fundedtick.com/fa/faq/: 200, text 10963
+c91fundmytrad https://fundmytrading.eu/: 200, text 17109
+c91fundmytrad https://fundmytrading.eu/faq: 200, text 19946
+c91fundmytrad https://fundmytrading.eu/terms-and-conditions: 404, text 2749
+c91fundmytrad https://fundmytrading.eu/rules: 404, text 2749
+c91fundmytrad https://fundmytrading.eu/challenges: 200, text 15672
+c91fundmytrad https://fundmytrading.eu/challenges/1-step: 200, text 5058
+c91fundmytrad https://fundmytrading.eu/challenges/2-step: 200, text 4933
+c91fundmytrad https://fundmytrading.eu/editorial-policy: 200, text 5024
+c91fundmytrad https://fundmytrading.eu/legal/aml: 200, text 13885
+c91fundmytrad https://fundmytrading.eu/legal/cookies: 200, text 9691
+c91fundmytrad https://fundmytrading.eu/legal/privacy: 200, text 17534
+c91fundmytrad https://fundmytrading.eu/legal/restricted-countries: 200, text 3183
+c91fundmytrad https://fundmytrading.eu/legal/risk-disclosure: 200, text 12346
+c91fundmytrad https://fundmytrading.eu/legal/terms: 200, text 63044
+c91ifundsio https://ifunds.io/: 200, text 11726
+c91ifundsio https://ifunds.io/faq: 200, text 1612
+c91ifundsio https://ifunds.io/terms-and-conditions: 200, text 47371
+c91ifundsio https://ifunds.io/rules: 200, text 1612
+c91ifundsio https://ifunds.io/payouts: 200, text 4034
+c91ifundsio https://ifunds.io/privacy-policy: 200, text 4990
+c91ifundsio https://ifunds.io/scaling: 200, text 4427
+c91ifundsio https://ifunds.io/support: 200, text 1974
+c91ifundsio https://ifunds.io/ar/faq: 200, text 1482
+c91ifundsio https://ifunds.io/es/faq: 200, text 1824
+c91ifundsio https://ifunds.io/fa/faq: 200, text 1477
+c91ifundsio https://ifunds.io/it/faq: 200, text 1851
+c91ifundsio https://ifunds.io/pt/faq: 200, text 1843
+c91ifundsio https://ifunds.io/zh/faq: 200, text 705
+c91legionfund https://legionfunding.com/: 200, text 10591
+c91legionfund https://legionfunding.com/faq: 404, text 33
+c91legionfund https://legionfunding.com/terms-and-conditions: 200, text 25521
+c91legionfund https://legionfunding.com/rules: 404, text 33
+c91legionfund https://help.legionfunding.com/: 200, text 551
+c91legionfund https://checkout.legionfunding.com/get-funded/?plan=Instant%20Flash&size=2K: 200, text 2088
+c91legionfund https://checkout.legionfunding.com/get-funded/?plan=Two-Step&size=5K: 200, text 2001
+c91legionfund https://legionfunding.com/payouts.html: 200, text 6005
+c91legionfund https://legionfunding.com/privacy-policy: 200, text 3748
+c91legionfund https://legionfunding.com/privacy-policy.html: 200, text 3748
+c91legionfund https://legionfunding.com/terms-and-conditions.html: 200, text 25521
+c91legionfund https://checkout.legionfunding.com/get-funded/: 200, text 2001
+c91legionfund https://help.legionfunding.com/en/collections/19571082-general: 200, text 744
+c91legionfund https://help.legionfunding.com/en/collections/19650496-evaluation-models: 200, text 345
+c91mintacapit https://mintacapital.com/: 402, text 77
+c91mintacapit https://mintacapital.com/faq: 402, text 77
+c91mintacapit https://mintacapital.com/terms-and-conditions: 402, text 77
+c91mintacapit https://mintacapital.com/rules: 402, text 77
+c91nairafunde https://nairafunded.com/: 200, text 8768
+c91nairafunde https://nairafunded.com/faq: 200, text 5848
+c91nairafunde https://nairafunded.com/terms-and-conditions: 404, text 807
+c91nairafunde https://nairafunded.com/rules: 200, text 4600
+c91nairafunde https://app.nairafunded.com/trader/challenges: 200, text 174
+c91nairafunde https://nairafunded.com/ng/faq: 200, text 5848
+c91nairafunde https://nairafunded.com/ng/rules: 200, text 4600
+c91nairafunde https://nairafunded.com/ng/terms: 200, text 4038
+c91novafunded https://novafunded.com/: 200, text 2559
+c91novafunded https://novafunded.com/faq: 200, text 16418
+c91novafunded https://novafunded.com/terms-and-conditions: 404, text 2563
+c91novafunded https://novafunded.com/rules: 404, text 2563
+c91novafunded https://app.novafunded.com/en/challenges?coupon=NEW25: 200, text 1381
+c91novafunded https://novafunded.com/faq/: 200, text 16418
+c91novafunded https://novafunded.com/privacy-policy/: 200, text 9315
+c91pivexfunde https://pivex.freshdesk.com/: 200, text 8256
+c91pivexfunde https://pivex.freshdesk.com/faq: 404, text 50
+c91pivexfunde https://pivex.freshdesk.com/terms-and-conditions: 404, text 50
+c91pivexfunde https://pivex.freshdesk.com/rules: 404, text 50
+c91primetimef https://primetimefunding.com/: error: Error: Page.goto: net::ERR_CONNECTION_RESET at https://primetimefunding.com/
+Call log:
+  - navigating to "https://primetimefunding.com/", waiting until "domcontentloaded"
+, text 0
+c91primetimef https://primetimefunding.com/faq: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/faq
+Call log:
+  - navigating to "https://primetimefunding.com/faq", waiting until "domcontentloaded"
+, text 0
+c91primetimef https://primetimefunding.com/terms-and-conditions: error: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://primetimefunding.com/terms-and-conditions
+Call log:
+  - navigating to "https://primetimefunding.com/terms-and-conditions", waiting until "domcontentloa, text 0
+c91primetimef https://primetimefunding.com/rules: error: Error: Page.goto: net::ERR_CONNECTION_RESET at https://primetimefunding.com/rules
+Call log:
+  - navigating to "https://primetimefunding.com/rules", waiting until "domcontentloaded"
+, text 0
+c91prophelix https://prophelix.com/: 200, text 11086
+c91prophelix https://prophelix.com/faq: 200, text 5228
+c91prophelix https://prophelix.com/terms-and-conditions: 200, text 27998
+c91prophelix https://prophelix.com/rules: 200, text 15289
+c91prophelix https://www.prophelix.com/en/affiliate-terms: 200, text 5873
+c91prophelix https://www.prophelix.com/en/anti-money-laundering-policy: 200, text 8284
+c91prophelix https://www.prophelix.com/en/cookies-policy: 200, text 5085
+c91prophelix https://www.prophelix.com/en/faq: 200, text 5228
+c91prophelix https://www.prophelix.com/en/legal-imprint: 200, text 4190
+c91prophelix https://www.prophelix.com/en/privacy-policy: 200, text 7502
+c91prophelix https://www.prophelix.com/en/rules: 200, text 15289
+c91prophelix https://www.prophelix.com/en/terms-and-conditions: 200, text 27998
+c91prophelix https://www.prophelix.com/en/trading-platforms: 200, text 4924
+c91rhodiumfx https://rhodiumfx.com/: 503, text 256
+c91rhodiumfx https://rhodiumfx.com/faq: 503, text 256
+c91rhodiumfx https://rhodiumfx.com/terms-and-conditions: 503, text 256
+c91rhodiumfx https://rhodiumfx.com/rules: 503, text 256
+c91rhodiumfx https://rhodiumfx.com/privacy-policy/: 503, text 256
+c91rhodiumfx https://rhodiumfx.com/faq/: 503, text 256
+c91siegpath https://siegpath.com/: 200, text 8890
+c91siegpath https://siegpath.com/faq: 404, text 129
+c91siegpath https://siegpath.com/terms-and-conditions: 404, text 129
+c91siegpath https://siegpath.com/rules: 404, text 129
+c91siegpath https://client.siegpath.com/evaluation: 200, text 8624
+c91siegpath https://client.siegpath.com/evaluation?planID=123: 200, text 8624
+c91siegpath https://client.siegpath.com/evaluation?planID=124: 200, text 8626
+c91siegpath https://client.siegpath.com/evaluation?planID=125: 200, text 8631
+c91siegpath https://client.siegpath.com/evaluation?planID=126: 200, text 8631
+c91siegpath https://client.siegpath.com/evaluation?planID=127: 200, text 8617
+c91siegpath https://client.siegpath.com/evaluation?planID=128: 200, text 8624
+c91siegpath https://client.siegpath.com/evaluation?planID=129: 200, text 8624
+c91siegpath https://client.siegpath.com/evaluation?planID=144: 200, text 8626
+c91siegpath https://client.siegpath.com/evaluation?planID=145: 200, text 8630
+c91thefundedp https://thefundedpro.com/: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/
+Call log:
+  - navigating to "https://thefundedpro.com/", waiting until "domcontentloaded"
+, text 0
+c91thefundedp https://thefundedpro.com/faq: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/faq
+Call log:
+  - navigating to "https://thefundedpro.com/faq", waiting until "domcontentloaded"
+, text 0
+c91thefundedp https://thefundedpro.com/terms-and-conditions: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/terms-and-conditions
+Call log:
+  - navigating to "https://thefundedpro.com/terms-and-conditions", waiting until "domcontentload, text 0
+c91thefundedp https://thefundedpro.com/rules: error: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thefundedpro.com/rules
+Call log:
+  - navigating to "https://thefundedpro.com/rules", waiting until "domcontentloaded"
+, text 0
+c91tradeapp https://tradeapp.com/: 200, text 15002
+c91tradeapp https://tradeapp.com/faq: 404, text 336
+c91tradeapp https://tradeapp.com/terms-and-conditions: 404, text 373
+c91tradeapp https://tradeapp.com/rules: 200, text 7831
+c91tradeapp https://support.tradeapp.com/: 200, text 265
+c91tradeapp https://tradeapp.com/about-us/legal-documents/: 200, text 31052
+c91tradeapp https://es.tradeapp.com/rules/: 200, text 8863
+c91tradeapp https://pt.tradeapp.com/rules/: 200, text 8525
+c91tradeapp https://tradeapp.com/rules/: 200, text 7831
+c91tradeapp https://support.tradeapp.com/hc/en-us/categories/31703918514717-TradeApp-FAQ: 200, text 2823
+c91tradeapp https://es.tradeapp.com/about-us/legal-documents/: 200, text 34631
+c91tradeapp https://pt.tradeapp.com/about-us/legal-documents/: 200, text 33060
+c91tradeapp https://es.tradeapp.com/rules: 200, text 8863
+c91tradeapp https://pt.tradeapp.com/rules: 200, text 8525
+c91vanquishtr https://vanquishtrader.com/: 200, text 8231
+c91vanquishtr https://vanquishtrader.com/faq: 404, text 1259
+c91vanquishtr https://vanquishtrader.com/terms-and-conditions: 404, text 1259
+c91vanquishtr https://vanquishtrader.com/rules: 200, text 3269
+c91vanquishtr https://www.vanquishtrader.com/plans: 200, text 790
+c91vanquishtr https://www.vanquishtrader.com/plans?fromHome=true: 200, text 790
+c91vanquishtr https://www.vanquishtrader.com/terms: 200, text 26913
+c91vanquishtr https://www.vanquishtrader.com/faq: 404, text 1259
+c91vanquishtr https://www.vanquishtrader.com/terms-and-conditions: 404, text 1259
+c91vanquishtr https://www.vanquishtrader.com/consistency-rule: 200, text 10867
+c91vanquishtr https://www.vanquishtrader.com/evaluation-vs-performance-account: 200, text 9918
+c91vanquishtr https://www.vanquishtrader.com/no-hidden-rules-prop-firm: 200, text 9819
+c91vanquishtr https://www.vanquishtrader.com/prop-firm-buffer-rule: 200, text 9600
+c91vanquishtr https://www.vanquishtrader.com/rapid-elite-plan-rules: 200, text 11375
+c91warbux https://warbux.com/: 200, text 334
+c91warbux https://warbux.com/faq: 200, text 334
+c91warbux https://warbux.com/terms-and-conditions: 200, text 334
+c91warbux https://warbux.com/rules: 200, text 334
+c91yodoya https://yodoya.xyz/: 200, text 17640
+c91yodoya https://yodoya.xyz/faq: 404, text 2205
+c91yodoya https://yodoya.xyz/terms-and-conditions: 404, text 2205
+c91yodoya https://yodoya.xyz/rules: 200, text 30542
+c91yodoya https://yodoya.xyz/pricing/: 200, text 9842
+c91yodoya https://yodoya.xyz/pricing/?code=FREE20: 200, text 9842
+c91yodoya https://yodoya.xyz/rules/: 200, text 30542
+c91yodoya https://yodoya.xyz/rules/payouts/: 200, text 5839
+c91yodoya https://yodoya.xyz/terms/: 200, text 71702
+c91yodoya https://yodoya.xyz/rules/daily-loss-limit/: 200, text 6049
+c91yodoya https://yodoya.xyz/rules/leverage/: 200, text 4569
+c91yodoya https://yodoya.xyz/rules/max-drawdown/: 200, text 4677
+c91yodoya https://yodoya.xyz/rules/profit-target/: 200, text 4489
+c91yodoya https://yodoya.xyz/rules/time-limit/: 200, text 3931
+c91everfunded https://everfunded.com/: 200, text 10826
+c91everfunded https://everfunded.com/faq: 200, text 5020
+c91everfunded https://everfunded.com/terms-and-conditions: 404, text 767
+c91everfunded https://everfunded.com/rules: 404, text 767
+c91everfunded https://everfunded.com/blog/best-trading-platforms-for-prop-firms: 200, text 12305
+c91everfunded https://everfunded.com/blog/ninjatrader-funded-account-provider-platform: 200, text 13048
+c91everfunded https://everfunded.com/challenges: 200, text 11253
+c91everfunded https://everfunded.com/challenges/1-step: 200, text 10317
+c91everfunded https://everfunded.com/challenges/1-step-daily: 200, text 8973
+c91everfunded https://everfunded.com/challenges/instant: 200, text 10203
+c91everfunded https://everfunded.com/glossary/prohibited-strategies: 200, text 7067
+c91everfunded https://everfunded.com/glossary/scaling-plan: 200, text 6607
+c91everfunded https://everfunded.com/legal/aml-kyc: 200, text 21400
+c91everfunded https://everfunded.com/legal/complaints: 200, text 17416
+wrote prop7_render_c91bloomfunde_n23.json.gz: 238 pages
