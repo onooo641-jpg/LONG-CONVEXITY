@@ -2706,3 +2706,7 @@ confirmed: Hola (pages 429; audit's 1:10 funded + 50% best day would make it ~$4
   own FAQ (render cfd56a, already in the repo since 17 Dec) gives Ultra 4 trading days per phase, first payout 15 days
   then every 10: WSFunded $24.5K (not $39.4K); four accounts **$113.9K/yr**, cash ~$15K (worst $22.2K). FundingPips
   news deduction (FOMC days) and Finotive Pro downgrade noted as risks, not modelled.
+
+## 2026-12-22 CFDOPEN2 Stage 1: DAX/FTSE/Nikkei opens killed
+Full data (97-100% of weekdays 2016-23). The US-open rule loses at every other index open: mean R at cost x2 DAX −0.255,
+FTSE −0.364, Nikkei −0.330, nearly every year negative. Not a second daily trade. Failed idea: no repeat run.

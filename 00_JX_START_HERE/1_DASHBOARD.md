@@ -54,9 +54,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
 - **Never paid:** the share of starts still unpaid by October 2026.
 
 **Running now (21-22 Dec, results go here when done)**
-- Second trade a day on DAX, FTSE and Nikkei at their own opens (same rule, closed before the US trade): the data site is
-  rate-limiting the download, so it runs in several passes (each pass keeps what it got). No verdict until 2016-23 is
-  at least 90% complete for each index.
+- Second trade a day on DAX, FTSE and Nikkei at their own opens: **failed (22 Dec), all three lose** on 2016-23 with
+  97-100% of days in the data (DAX −0.26 R a trade, FTSE −0.36, Nikkei −0.33 at double cost). The rule only works on the US open.
 - New CFD firms, round 1 done: **AIFO 2-Step passes** ($27.7K/yr on $3.1K cash, real ticks; new row above, not bought).
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
