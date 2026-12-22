@@ -1,0 +1,32 @@
+CFDBOOK: six CFD accounts (current settings, 2024-26 tick replay with the bot's quote rule, cost x1) run together; cash = deepest hole of the merged fee/payout stream
+
+2021-26 (dashboard cash window)
+   WSFunded Ultra 2-Phase 100K                          $/yr   46,775   cash alone   7,406
+   Finotive 1-Phase Pro 100K                            $/yr   46,453   cash alone  10,054
+   Finotive 1-Phase 100K                                $/yr   32,127   cash alone   5,850
+   FunderPro Classic 100K                               $/yr    3,206   cash alone  12,397
+   Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  $/yr   27,783   cash alone  12,427
+   FundingPips 1-Step Flex 100K                         $/yr   34,552   cash alone   2,664
+   six accounts                                         $/yr  190,897   cash: sum of single  50,798, together  29,861   (+ Funded Squad 8,019 if used)
+
+2024-26
+   WSFunded Ultra 2-Phase 100K                          $/yr   39,409   cash alone   7,406
+   Finotive 1-Phase Pro 100K                            $/yr   39,563   cash alone   6,398
+   Finotive 1-Phase 100K                                $/yr   23,599   cash alone   5,850
+   FunderPro Classic 100K                               $/yr    2,616   cash alone  12,397
+   Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  $/yr   28,198   cash alone  11,948
+   FundingPips 1-Step Flex 100K                         $/yr   26,243   cash alone   2,664
+   six accounts                                         $/yr  159,629   cash: sum of single  46,663, together  29,787   (+ Funded Squad 8,019 if used)
+
+2016-20
+   WSFunded Ultra 2-Phase 100K                          $/yr   24,248   cash alone   7,406
+   Finotive 1-Phase Pro 100K                            $/yr   16,138   cash alone   8,428
+   Finotive 1-Phase 100K                                $/yr   17,389   cash alone   3,981
+   FunderPro Classic 100K                               $/yr   -6,034   cash alone  30,184
+   Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)  $/yr    9,047   cash alone  16,553
+   FundingPips 1-Step Flex 100K                         $/yr   18,515   cash alone   2,664
+   six accounts                                         $/yr   79,302   cash: sum of single  69,216, together  34,410   (+ Funded Squad 8,019 if used)
+
+All six started together on the 1st of each month 2021-01..2025-12 (60 starts), run to 2026-10-29:
+   cash together: median 29,787, 90th pct 29,861, worst 35,864 (start 2022-11-01)
+   sum of single-account cash: median 47,142, worst 51,464

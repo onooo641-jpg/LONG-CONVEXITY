@@ -54,8 +54,20 @@ def patch4(n, R):
     return R
 
 
+CTX4 = os.environ.get("CFDAUDIT4_CTX", "")  # context only (third-party / audit-claimed rules, not official): "wsf", "hola"
+
+
 def acct(n):
     import scripts.cfdaudit_20261218 as A
+    import scripts.cfdboost_20261218 as BO
+    if "C" in AUD4:
+        # FunderPro help centre "Where to View Live Spreads & Commissions per Lot": indices $7/lot, funded accounts
+        # only; per side vs round trip and the US100 contract size are not stated -> worse reading: $7 per side
+        # ($14 round trip) on a $1-per-point lot.
+        BO.COMM["FunderPro Classic 100K"] = 1.0
+        BO.COMM_USD["FunderPro Classic 100K"] = float(os.environ.get("FP_USD", 14.0))
+    if "hola" in CTX4:
+        BO.LEV_EF[BO.HOLA] = (20, 10)          # audit claim: funded index leverage 1:10
     e, H = (NOW if "A" in AUD4 else Q.AFTER)[n]
     v = L.vname((e, H))
     L.FINAL.clear()
@@ -67,6 +79,11 @@ def acct(n):
     tf, te, rules = L.frames_lever(n, er, orb, 1.0, True)
     rf = L._G["best"].get(n, (.01, A.SET[n][1], "none"))[0]
     R = patch4(n, L.rules_with(rules, payx, sizer, rf, L.RF_CAP.get(n)))
+    if "wsf" in CTX4 and n.startswith("WSFunded"):     # PropFirmMatch (third-party): 4 days eval and funded, 15 then 10
+        R = {**R, "evals": [{**e, "min_days": 4} for e in R["evals"]],
+             "funded": {**R["funded"], "min_days": 4, "first": 15, "mode": ("every", 10)}}
+    if "hola" in CTX4 and n.startswith("Hola"):        # audit claim: challenge best day <= 50% of profit
+        R = {**R, "evals": [{**e, "cons": .5} for e in R["evals"]]}
     out = {}
     for w, (lo, hi) in WINS.items():
         r = L._G["sim"](tf, R, lo, hi, events=True, te=te)
@@ -94,7 +111,9 @@ def main():
     RG._G["mult"], RG._G["cap"] = {}, 9.9           # regime multiplier off (x1)
     CI.frame = O.frame_cap                      # FunderPro funded margin cap
     with mp.get_context("fork").Pool(4) as p:
-        res = dict(p.map(acct, list(Q.AFTER)))
+        keep = os.environ.get("CFDBOOK_ONLY")          # CFDAUDIT4: optional subset (comma-separated name prefixes)
+        names = [n for n in Q.AFTER if not keep or any(n.startswith(k) for k in keep.split(","))]
+        res = dict(p.map(acct, names))
     print("CFDBOOK: six CFD accounts (current settings, 2024-26 tick replay with the bot's quote rule, cost x1) run "
           "together; cash = deepest hole of the merged fee/payout stream\n")
     for w in WINS:

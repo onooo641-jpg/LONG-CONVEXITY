@@ -2693,3 +2693,12 @@ change risk (the EA sizes from the broker's tick value; only per-lot commissions
 entry timing fixed 21 Dec (bot quote rule); data reuse on 2024-26 is a real limit, partly covered by the 2016-20 and NQ
 2013-15 gates; live demo remains the only broker check.
 - 2026-12-22 04:25 check-in: forward_822 21 Dec rows (ES London 30 target +$1,325.2 strict and certain; NQ gap target +$796.6; ES NY 15 time exit −$385.0). FWDSWITCH: Z 7/80 fills, gate not open, report only (Z +0.89R, W −0.65R, 872i +2.05R; nothing significant). CFD forward log 21 Dec: OD575 sell held to the close +1.38R. No live journals; no prop rule-page change found. Done today: CFDFIRMS4 round 2 finished (13 programs priced, no new rules-read pass; Atlas Instant flagged for unpublished loss limits), CFDTICKPATH audit check (book +0.2%, figures kept), AIFO first-payout timing (106 / 213 days). DAX/FTSE/Nikkei data pass 2 still running.
+
+## 2026-12-22 CFDAUDIT4: second outside audit (Jx pasted)
+Checked point by point (`docs/PREREG_CFDAUDIT4_20261222.md`). Real errors: book cash still on the 60 s limit entry;
+signals from NQ instead of US100 (6/726 days opposite, -3%); FunderPro's official $7/lot index commission (funded) and
+4 min days / 14-day payouts missing -> FunderPro $2.6K-6.7K/yr, OUT; Finotive 3 profitable days + 2% floating strike
+missing (modelled; small effect); EA cut oversized orders to the per-order max silently -> v1.28 splits them. Not
+confirmed: Hola (pages 429; audit's 1:10 funded + 50% best day would make it ~$4K) and WSFunded payout timing
+(third-party only; $24.5K instead of $39.4K if right). Wrong/covered: FundingPips matches, Hola commission already in,
+28 May -2.9R loss already in. Book: four accounts $128.8K/yr (2024-26), cash together ~$16K (worst $23.6K).

@@ -44,11 +44,14 @@ def levs(n):
     return LEV_EF.get(n, (lv, lv))
 
 
-def comm(df, recs, rules, lev, risk, cv):
+COMM_USD = {}                                  # $ per lot per round trip where not Hola's $8 (CFDAUDIT4: FunderPro)
+
+
+def comm(df, recs, rules, lev, risk, cv, usd=8.0):
     if not cv:
         return df
     size = rules["size"]
-    c = [8.0 * min(risk * size / (S * 2.0), lev * size / (px * 2.0)) * 2.0 / cv * len(legs) for _, S, px, legs, _ in recs]
+    c = [usd * min(risk * size / (S * 2.0), lev * size / (px * 2.0)) * 2.0 / cv * len(legs) for _, S, px, legs, _ in recs]
     df = df.copy()
     c = pd.Series(c, index=df.index)
     df["net_pnl"], df["fl_usd"] = df.net_pnl - c, df.fl_usd + c

@@ -285,7 +285,7 @@ def frames_lever(n, er, orb, cm, ticks):
         A.DR.update(_G["dr"][FINAL.get(n, "A1")])
     if orb == "none":
         recs = CI.days(c, (fam, f, k), h2, False)
-        tf = BO.comm(frame_mm(recs, rules, lf, rf, cm), recs, rules, lf, rf, cv)
+        tf = BO.comm(frame_mm(recs, rules, lf, rf, cm), recs, rules, lf, rf, cv, BO.COMM_USD.get(n, 8.0))
         te = frame_mm(recs, rules, le, er, cm)
         return tf, te, rules
     T, how = orb.split()
@@ -299,7 +299,7 @@ def frames_lever(n, er, orb, cm, ticks):
     ord_ = {s["ent"]: s["drive"] for s in c["st"][("ORB", int(T))]}
     if ticks:
         A.DR.update(_G["dr"][FINAL.get(n, "A1")])
-    a_f = BO.comm(frame_mm(recs, rules, lf, rf * rs, cm), recs, rules, lf, rf * rs, cv)
+    a_f = BO.comm(frame_mm(recs, rules, lf, rf * rs, cm), recs, rules, lf, rf * rs, cv, BO.COMM_USD.get(n, 8.0))
     a_e = frame_mm(recs, rules, le, er * rs, cm)
     keep = []
     for r in orecs:

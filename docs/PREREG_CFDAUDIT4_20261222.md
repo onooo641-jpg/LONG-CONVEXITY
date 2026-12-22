@@ -45,3 +45,30 @@ D. Each firm then re-priced with its current (unchanged) strategy settings; then
 The dashboard takes the corrected figures (A+B+C), whatever their direction. Any account whose 2024-26 $/yr falls by
 more than 25% or below $10K is reported as a material model error. Re-run the corrected book once; identical required.
 No strategy parameter is re-chosen in this test (a re-choice would need its own pre-registration).
+
+## Result (2026-12-22; render cfd88 read after this file was pushed)
+Official pages read (render `data/public/prop7_render_cfd88fp_cfd88wsf_cfd88hola.json.gz`): FunderPro help centre: indices
+$7/lot on funded accounts only (per side vs round trip and contract size not stated -> $7 per side on a $1/pt lot);
+Classic: no consistency rule, rewards every 14 days, $100 minimum, indices 1:30, funded 20% margin cap. WSFunded: Ultra
+indices 1:20 (as modelled); FAQ collection pages did not load (474 chars), so its min days / payout timing stay
+third-party (PropFirmMatch: 4 trading days eval and funded, first payout 15 days then 10). Hola: every page 429.
+Finotive index commission: not in its terms; PropFirmMatch lists $0 on indices (as modelled).
+
+2024-26 $/yr (cash alone 2021-26), `docs/jx_runs/cfdaudit4_*_20261222.txt`:
+| Account | Before (21 Dec) | A entry map | A+B US100 | A+B+C official rules | context (third-party / audit claims) |
+|---|---|---|---|---|---|
+| WSFunded Ultra | 38,572 | 38,572 | 39,409 | **39,409** (7,406) | 24,509 (PFM payout rules) |
+| Finotive 1-Phase Pro | 32,589 | 32,589 | 35,877 | **39,563** (10,054) | |
+| Finotive 1-Phase | 26,561 | 26,561 | 25,124 | **23,599** (5,850) | |
+| FunderPro Classic | 29,828 | 30,148 | 25,316 | **2,616** (12,397) | 6,727 at $7 round trip |
+| Hola 1-Step Fly | 30,762 | 30,762 | 28,198 | **28,198** (12,427) unverified | 4,117 (1:10 funded + 50% best day) |
+| FundingPips Flex | 26,836 | 26,836 | 26,243 | **26,243** (2,664) | |
+| Six together | 185,148 / cash 37,833 | 185,468 / 38,747 | 180,167 / 39,694 | 159,629 / 29,787 | 120,648 |
+Four accounts (WSFunded, Finotive Pro, Finotive 1-Phase, FundingPips; `cfdaudit4_book4_20261222.txt`, re-run identical):
+**$128,815/yr**, cash together median 16,407, worst start 23,565; with PFM WSFunded rules $113,915.
+Material model errors under the decision rule: FunderPro (out, <$10K). Hola and WSFunded flagged (rules not readable).
+Finotive Pro rose because 3 profitable days delays some passes past bad stretches (path effect, not an edge); only one
+2024-26 trade (28 May 2026, -2.9 R) reaches the 2% strike. Regression: default book output byte-identical to
+`docs/jx_runs/cfdbook_20261221.txt`; headline A+B+C re-run identical. Note: the raw output label says "six accounts" for
+the four-account subset. EA v1.28 (order splitting) compiled/regressed by the tick harness run on push; the split path
+itself needs a multi-position broker (live demo): the harness broker holds one position.
