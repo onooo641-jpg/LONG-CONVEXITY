@@ -2669,3 +2669,10 @@ Amadeux, Eightcap, RZR, QT Funded, Plutus (batch-4 render) and Atlas Funded, Hyd
 AIFO 2-Step first-payout timing (Addendum E, context): median 106 days, 90% 213, 19% of 2024-26 starts unpaid by the end of
 the data; slower than every current CFD account (55-72 days median). Good $/yr per cash dollar, slow first money.
 New firms now report this timing in Stage B (Jx 2026-12-22: wants shorter time to payout).
+
+## 2026-12-22 CFDFIRMS4 batch 3: nine more programs, all fail
+Addenda F/G. Investabl Pro 50K showed $21.1K/yr on $2.7K cash until its 40% challenge best-day rule was modelled; with it,
+$1.4K (the bot's profit comes from a few large days, which a best-day rule blocks). Investabl Ultra $13.2K but loses on
+NQ 2013-15. FTM, WGF, Amadeux, Eightcap, QT, FundedVerse all under $5K/yr. Lesson kept: any best-day / consistency rule
+in the challenge must be modelled before a firm is reported; the engine supports it (`cons` on an eval phase).
+Left: Atlas Funded and Hydra (batch-5 render).

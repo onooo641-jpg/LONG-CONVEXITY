@@ -1,0 +1,18 @@
+CFDFIRMS3: 2 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Investabl Pro 50K bd40 (lev 20, risk 1.00%); Investabl Pro 50K bd40 funded too (lev 20, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Investabl Pro 50K bd40                                      ORB615 f0.15  k3  |    5,058    7,696    1,413   4,941    0.3      616     -518 | FAIL C3,C4 (rules read)
+Investabl Pro 50K bd40 funded too                           ORB615 f0.15  k3  |    5,009    8,787      992   4,941    0.2      666       59 | FAIL C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (2): Investabl Pro 50K bd40 C3,C4; Investabl Pro 50K bd40 funded too C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 2 of 2

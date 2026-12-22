@@ -32,8 +32,9 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | Breakout, Trade The Pool, BrightFunded, E8, Legends, BluSky, Purdia, Phidias, NexGen | No API, ban bots, or Malaysia problems. |
 | FFN, Bulenox, Traders Launch, Blueberry, Topstep Static and $3K Challenge, LucidDirect/LucidDaily as a second set | Lose, near zero, or blocked by stacking or account caps. |
 | OctoFunded 2-Step (CFD bot) | About $3.9K/yr and loses at double costs; bots may also need its own platform. |
+| Funded Trader Markets, Investabl, WeGetFunded, Amadeux, Eightcap, QT Funded, FundedVerse (CFD bot, Dec 2026) | Under $5K/yr, or losing on older data. Investabl Pro: $21K/yr until its 40% best-day challenge rule was modelled, then $1.4K. |
 | AIFO 1-Step (CFD bot) | Too little ($1.6K/yr). |
-| 26 CFD firms read in round 2 (Dec 2026) | Bots banned or need approval (NYS, FTUK, Clickfunded, Alpine, Bullwaves, PineX, Funded Academy); no MT5 (SFX, FundYourFX, Space, Next Level, Vest, Capital Mint, Forexive, Firewood, Day One, Elevate, Papaya); site unreadable (Top Trader Prime, OspreyFX, Pip Traders, Prop Number One, Trio); too small (Pipstone, WeMasterTrade, FunderBlu). |
+| 26 CFD firms read in round 2 (Dec 2026) | Bots banned or need approval (NYS, FTUK, Clickfunded, Alpine, Bullwaves, PineX, Funded Academy); no MT5 (SFX, FundYourFX, Space, Next Level, Vest, Capital Mint, Forexive, Firewood, Day One, Elevate, Papaya); site unreadable (Top Trader Prime, OspreyFX, Pip Traders, Prop Number One, Trio, RZR, Plutus); too small (Pipstone, WeMasterTrade, FunderBlu). |
 | FTMO and other CFD firms **with Z** (#862) | Z doesn't fit CFD rules. *(Different from the CFD opening-drive bot, which passes: see the dashboard.)* |
 
 ## Non-prop (about 800 ideas)

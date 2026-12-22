@@ -59,13 +59,13 @@ are still from 19 Dec. Best for least cash: FundingPips. Most profit: WSFunded (
   ⚠ three AIFO rules to read once more before money: 2-Step funded leverage (if it is 1:10, $11.2K instead), "don't run
   the same EA on different accounts", no buying many challenges at once. Out: Texaris, Moneta (sites block us), Equity
   Edge (no rules readable), Funded Academy (bots need written approval), AIFO 1-Step (too little).
-- New CFD firms, round 2: ~110 firms screened. Official sites of 38 read: **26 more out** (bots banned or need
-  approval: NYS, FTUK, Clickfunded, Alpine, Bullwaves, PineX; no MT5: SFX, FundYourFX, Space, Next Level, Vest, Capital
-  Mint, Forexive, Firewood, Day One, Elevate, Papaya; site unreadable: Top Trader Prime, OspreyFX, Pip Traders, Prop
-  Number One, Trio; too small: Pipstone, WeMasterTrade, FunderBlu; Propvator was a review site). **11 still in play**,
-  prices or a few rules missing, being read now: Investabl, WeGetFunded, FundedVerse, Funded Trader Markets, Amadeux,
-  Eightcap, RZR, QT Funded, Plutus, Atlas Funded, Hydra. Each that passes gets priced like AIFO.
-  OctoFunded priced: **fails** ($3.9K/yr, loses money at double costs).
+- New CFD firms, round 2: ~110 firms screened, 38 official sites read, 26 out at the rules check (bots banned or need
+  approval, no MT5, site unreadable, too small). **10 priced, all fail:** OctoFunded, Funded Trader Markets (two
+  programs), Investabl (two), WeGetFunded, Amadeux, Eightcap, QT Funded, FundedVerse: each under $5K/yr, or losing on
+  older data. Investabl Pro looked like $21K/yr until its "best day ≤ 40% of profit" challenge rule was included: then
+  $1.4K (this bot earns on a few big days, which such rules block). Last two being read: Atlas Funded, Hydra.
+- ⏳ Checking the "worst floating loss" of every trade on real ticks (outside audit, 22 Dec): figures above are
+  replaced if they come out lower.
 
 **What changed late on 21 Dec**
 - **Unseen-data check (US100 ticks 2021-23, never used to choose anything):** none of the switched-off settings came back
