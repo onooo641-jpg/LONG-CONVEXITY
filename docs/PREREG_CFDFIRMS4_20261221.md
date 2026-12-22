@@ -168,3 +168,11 @@ sizes/prices not readable), QT One (70%, 6% trailing, 1% floating), QT Power (ru
 one target), WGF 1-Step (drawdown type and daily limit not shown), Investabl Instant (max $8K).
 Grid, choice, gates, costs and Stage B as batch 1; Stage B also prints first-payout timing (Addendum E).
 Run: `CFDF4_BATCH=3 uv run python -u -m scripts.cfdfirms4_20261221 | tee docs/jx_runs/cfdfirms4_b3_20261221.txt`.
+
+## Addendum G (2026-12-22, after batch 3): Investabl Pro with its best-day rule
+Batch 3 gave Investabl Pro 50K SIMILAR but flagged, because its 40% challenge best-day limit was not modelled. The
+engine's evaluation phases already accept `cons` (best day <= share of profit at pass); `ev()` did not pass it. Batch
+`3g` re-prices Investabl Pro with `cons=.4` in the challenge ("rules read"), and with `cons=.4` also on funded payouts
+(the page does not state a funded best-day rule; conservative context). Same grid, choice, gates and costs; the batch-3
+number without the rule is superseded. Stage B (with first-payout timing) follows only if the challenge-only version is
+SIMILAR.

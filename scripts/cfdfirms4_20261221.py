@@ -85,13 +85,22 @@ BATCH = {
                                            funded=fu(.03, .08, ("every", 14), trail=True, lock=-.04, cons=.3, min_days=8,
                                                      caps=[750.0] * 300)), 9, .01, "official"),
     },
+    "3g": {
+        # Addendum G: Investabl Pro 50K with its 40% best-day rule modelled (engine evals take "cons"): in the
+        # challenge only, and in challenge + funded (funded best-day rule not stated on the page; conservative).
+        "Investabl Pro 50K bd40": (dict(size=50_000, fee=549.0, evals=[{**ev(.08, .04, .08, min_days=3), "cons": .4}],
+                                        funded=fu(.04, .08, ("ondemand", 3, .005, .01), split=.8 * .97)), 20, .01, "official"),
+        "Investabl Pro 50K bd40 funded too": (dict(size=50_000, fee=549.0, evals=[{**ev(.08, .04, .08, min_days=3), "cons": .4}],
+                                                   funded=fu(.04, .08, ("ondemand", 3, .005, .01), split=.8 * .97, cons=.4)),
+                                              20, .01, "official; funded best day assumed"),
+    },
 }
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

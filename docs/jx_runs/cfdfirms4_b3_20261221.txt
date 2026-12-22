@@ -1,0 +1,31 @@
+CFDFIRMS3: 9 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: FTM 1-Step Nitro 100K (lev 20, risk 1.00%); FTM 2-Step Plus 100K (lev 20, risk 0.80%); Investabl Ultra 50K (lev 20, risk 1.00%); Investabl Pro 50K (lev 20, risk 1.00%); WGF 2-Step 100K (lev 20, risk 1.00%); Amadeux 2-Step 100K (lev 20, risk 1.00%); Eightcap 1-Phase 100K (lev 20, risk 1.00%); QT Two 100K (lev 20, risk 0.80%); FundedVerse EA 1-Step 25K (lev 9, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FTM 1-Step Nitro 100K                                       ODT630 f0.2   k3  |   -1,419    4,872      754   4,354    0.2   -1,861      781 | FAIL C1,C2,C4 (rules read)
+FTM 2-Step Plus 100K                                        ORB615 f0.15  k3  |    4,887    6,821    2,319   3,992    0.6    1,403     -564 | FAIL C3,C4 (rules read)
+Investabl Ultra 50K                                          OD590 f0.1   k8  |    6,782   12,539   13,221   6,708    2.0   -4,675   11,678 | FAIL C2,C4 (rules read)
+Investabl Pro 50K                                            OD575 f0.125 k8  |   13,004   20,805   21,083   2,745    7.7    7,344   15,133 | SIMILAR (flagged)
+WGF 2-Step 100K                                             ODT575 f0.2   k2  |     -779     -747     -973   2,750   -0.4     -765   -1,176 | FAIL C1,C2,C3,C4 (flagged)
+Amadeux 2-Step 100K                                         ORB615 f0.15  k3  |    7,324   13,486    1,983   4,644    0.4     -363    1,155 | FAIL C2,C4 (flagged)
+Eightcap 1-Phase 100K                                       ORB615 f0.15  k3  |    9,450   15,132    4,390   5,272    0.8    3,904    1,606 | FAIL C4 (flagged)
+QT Two 100K                                                 ORB615 f0.15  k3  |    3,585    7,848    2,682   2,700    1.0      953   -1,391 | FAIL C3,C4 (flagged)
+FundedVerse EA 1-Step 25K                                   ODT615 f0.2   k2  |     -515     -406      362     908    0.4      266     -138 | FAIL C1,C3,C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Investabl Pro 50K                                           10.1  17.1  12.5   7.1  10.8  22.4  16.9  20.3  38.7  13.7   0.6   losing years 0
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Investabl Pro 50K                                          f0.125 k8 9,341; f0.1 k8 7,246; f0.15 k8 1,419; f0.125 k6 4,575
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Investabl Pro 50K                                          real   21,083  flip median    6,874  real pctile 100%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Investabl Pro 50K                                            21,083 cash  2,745 ratio   7.7 fee   549  flagged
+  FAIL (8): Investabl Ultra 50K C2,C4; Eightcap 1-Phase 100K C4; QT Two 100K C3,C4; FTM 2-Step Plus 100K C3,C4; Amadeux 2-Step 100K C2,C4; FTM 1-Step Nitro 100K C1,C2,C4; FundedVerse EA 1-Step 25K C1,C3,C4; WGF 2-Step 100K C1,C2,C3,C4
+
+Counts: SIMILAR 1, PASS 0, FAIL 8 of 9

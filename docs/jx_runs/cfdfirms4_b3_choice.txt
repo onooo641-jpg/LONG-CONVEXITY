@@ -1,0 +1,9 @@
+FTM 1-Step Nitro 100K|ODT|630|0.2|3
+FTM 2-Step Plus 100K|ORB|615|0.15|3
+Investabl Ultra 50K|OD|590|0.1|8
+Investabl Pro 50K|OD|575|0.125|8
+WGF 2-Step 100K|ODT|575|0.2|2
+Amadeux 2-Step 100K|ORB|615|0.15|3
+Eightcap 1-Phase 100K|ORB|615|0.15|3
+QT Two 100K|ORB|615|0.15|3
+FundedVerse EA 1-Step 25K|ODT|615|0.2|2
