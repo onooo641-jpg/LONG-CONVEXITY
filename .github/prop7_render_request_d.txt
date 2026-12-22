@@ -1,0 +1,1 @@
+firm:cfd92aifo wait:dom pause:2 cap:30
