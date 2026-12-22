@@ -1,0 +1,3 @@
+Propanium Two-Step Prime 100K [fee assumed]|ODT|575|0.2|2
+Propanium Two-Step Prime 100K EOD trail [fee assumed]|ODT|585|0.2|2
+Moneta 2-Step 100K [fee assumed, 3rd-party]|ORB|615|0.15|3

@@ -1,0 +1,19 @@
+CFDFIRMS3: 3 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Propanium Two-Step Prime 100K [fee assumed] (lev 20, risk 1.00%); Propanium Two-Step Prime 100K EOD trail [fee assumed] (lev 20, risk 1.00%); Moneta 2-Step 100K [fee assumed, 3rd-party] (lev 10, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Propanium Two-Step Prime 100K [fee assumed]                 ODT575 f0.2   k2  |   -2,421     -222   -6,033  20,091   -0.3   -1,831   -8,208 | FAIL C1,C2,C3,C4 (flagged)
+Propanium Two-Step Prime 100K EOD trail [fee assumed]       ODT585 f0.2   k2  |   -4,063   -3,519   -2,828   7,992   -0.4   -3,040   -4,223 | FAIL C1,C2,C3,C4 (flagged)
+Moneta 2-Step 100K [fee assumed, 3rd-party]                 ORB615 f0.15  k3  |    7,852   11,282    3,572   4,990    0.7     -894      653 | FAIL C2,C4 (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (3): Moneta 2-Step 100K [fee assumed, 3rd-party] C2,C4; Propanium Two-Step Prime 100K EOD trail [fee assumed] C1,C2,C3,C4; Propanium Two-Step Prime 100K [fee assumed] C1,C2,C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 3 of 3

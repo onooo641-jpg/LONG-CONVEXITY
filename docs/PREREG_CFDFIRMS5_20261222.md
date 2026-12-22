@@ -236,3 +236,7 @@ page): 5%/10%, daily 4%, 8% static, 3 profitable days ≥0.5%, 88%, 14 days; ind
 `CFDF4_BATCH=13` with **fee assumed $499** for both; same grid, choice and gates. Propanium run twice (7% static and
 7% EOD-trailing) since the page is ambiguous; the trailing row decides. A pass is "on paper, fee assumed": the real
 fee comes from Jx before anything else.
+**Addendum J result** (`docs/jx_runs/cfdfirms4_b13_20261222.txt`), 2024-26 $/yr at the assumed $499: Propanium −$6,033
+(static) / −$2,828 (EOD trailing), Moneta $3,572. All FAIL. The fee does not decide it: Propanium also loses in 2016-20
+and 2021-23 (tight 4%/7% limits plus the 5% daily profit cap); Moneta's ratio is 0.7 and would need a fee far below
+any 100K 2-Step price to reach $10K. Both OUT whatever the real price. No repeat run (fail).
