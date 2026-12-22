@@ -247,3 +247,13 @@ New third-party rules: Hyper Funding Downforce Pro 2-Step 100K $499, 8%/5%, dail
 list), 6%/6%, daily 3%, 6% static, indices 1:100, 80%, payouts every 14 days, TradeLocker/cTrader (rewrite needed).
 Also noted: the review says CMC charges commission on both opening and closing (rate unknown), so CMC's $0 case is
 less likely. Priced as `CFDF4_BATCH=14`, same grid, choice and gates; pass = "on paper, third-party".
+**Addendum K result.** Stage A (`docs/jx_runs/cfdfirms4_b14_20261222.txt`): Hyper Funding SIMILAR $29,615 (cash $3,493,
+flip median $12,770, real at 96th pct); FundingRock SIMILAR $28,282 promo / $26,781 list. Stage B on ticks, run as
+context because the rules are third-party (`CFDF5_ALLOW_FLAGGED=1`, `docs/jx_runs/cfdfirms5_k_us100_20261222.txt`):
+**Hyper Funding $24,425** (2021-23 $28,761, 2016-20 $12,972, cash $2,994; first payout median 108 days, 90% 224, 20% never
+paid); **FundingRock −$607 / −$867, never pays on ticks** (6% static with 3% daily is too tight): FAIL.
+Official-page check (render cfd99, 22 Dec, US servers): every thehyperfunding.com page returns **HTTP 402 "This
+deployment is temporarily paused"** (a paused hosting deployment) and help.thehyperfunding.com does not resolve.
+fundingrock.com timed out. Verdict: Hyper Funding passes on paper on third-party rules only, with no readable official
+site, unknown indices leverage and unknown EA rule: NOT a candidate until its site is up and the rules gate passes.
+No repeat run (not adopted).

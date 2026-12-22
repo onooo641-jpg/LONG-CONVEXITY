@@ -299,9 +299,10 @@ Earlier checks already passed:
      | CMC Funded | Free trial / sign-up: is Malaysia in the country list? US100 commission (symbol may be US100cash) | $29.5K/yr if allowed and $0; $13.6K (fails) at $8/lot |
      | AIFO | Free-trial MT5: Market Watch → US100 → Specification → commission | $25.9K/yr at $0; out at $8/lot |
      | Venus Funded | Free trial or checkout MT5: US100 commission; any VPS/VPN rule in its terms | $50.3K at $0, $26.4K at $8/lot (passes either way) |
-     | Trio, Hyper Funding | Trio: 100K price, targets, loss limits. Hyper: own EA allowed? | unknown: priced same day |
+     | Hyper Funding | Only if thehyperfunding.com loads for you (it showed "deployment paused" on 22 Dec): EA rule, 2-Step 100K rules, indices leverage | $24.4K/yr on paper (third-party rules) |
+     | Trio | 100K price, targets, loss limits | unknown: priced same day |
      Full list: [`5_QUESTIONS_TO_CHECK.md`](5_QUESTIONS_TO_CHECK.md). An outside review of the 26 unreadable firms (22 Dec) settled
-     22 of them: all out or failed (Propanium, Moneta, Plutus, Minta, The Funded Pro priced and lose; Equity Edge bans EAs).
+     23 of them: all out or failed (FundingRock, Propanium, Moneta, Plutus, Minta, The Funded Pro priced and lose; Equity Edge bans EAs).
 2. **Decide how the PC runs the bot.** It must be on from about 22:20 to 05:00 Malaysia time on US trading days (one hour earlier
    during US summer time).
    Options:
