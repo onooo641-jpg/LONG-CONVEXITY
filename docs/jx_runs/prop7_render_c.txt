@@ -1,12 +1,25 @@
-cfdr4a https://propfirmmap.com/firms/alphaforexcapital: 200, text 13341
-cfdr4a https://propfirmmap.com/firms/cyberfunded: 200, text 13519
-cfdr4a https://propfirmmap.com/firms/foxxfunded: 200, text 14697
-cfdr4a https://propfirmmap.com/firms/fundedfxc: 200, text 12409
-cfdr4a https://propfirmmap.com/firms/thenextgenfunding: 200, text 15073
-cfdr4a https://propfirmmap.com/firms/theproventrader: 200, text 13558
-cfdr4a https://propfirmmap.com/firms/xpips: 200, text 16048
-cfdr4a https://propfirmmap.com/firms/bullwavesprime: 200, text 12504
-cfdr4a https://propfirmmap.com/firms/aiprop: 200, text 12533
-cfdr4a https://propfirmmap.com/firms/axiqon: 200, text 14308
-cfdr4a https://propfirmmap.com/firms/blinkfunding: 200, text 13690
-wrote prop7_render_cfdr4a.json.gz: 11 pages
+c4fill https://fill88.com/: 503, text 27
+c4fill https://fill88.com/faq: 503, text 27
+c4fill https://fill88.com/rules: 503, text 27
+c4fill https://fill88.com/trading-rules: 503, text 27
+c4fill https://fill88.com/terms: 503, text 27
+c4fill https://fill88.com/pricing: 503, text 27
+c4afc https://alphaforexcapital.com/: 200, text 10829
+c4afc https://alphaforexcapital.com/faq: 200, text 4187
+c4afc https://alphaforexcapital.com/rules: 404, text 72
+c4afc https://alphaforexcapital.com/trading-rules: 404, text 72
+c4afc https://alphaforexcapital.com/terms: 200, text 3836
+c4afc https://alphaforexcapital.com/pricing: 404, text 72
+c4afc https://alphaforexcapital.ch/: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://alphaforexcapital.ch/
+Call log:
+  - navigating to "https://alphaforexcapital.ch/", waiting until "networkidle"
+, text 0
+c4afc https://alphaforexcapital.ch/faq: error: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://alphaforexcapital.ch/faq
+Call log:
+  - navigating to "https://alphaforexcapital.ch/faq", waiting until "networkidle"
+, text 0
+c4afc https://alphaforexcapital.com/aml-policy/: 200, text 1505
+c4afc https://alphaforexcapital.com/faq/: 200, text 4187
+c4afc https://alphaforexcapital.com/privacy-policy/: 200, text 2619
+c4afc https://alphaforexcapital.com/terms/: 200, text 3836
+wrote prop7_render_c4fill_c4afc.json.gz: 18 pages
