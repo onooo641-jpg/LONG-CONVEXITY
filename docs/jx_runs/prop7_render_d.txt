@@ -1,10 +1,11 @@
-cfdr4pfm https://propfirmmap.com/firms/alphadogfunding: 200, text 9952
-cfdr4pfm https://propfirmmap.com/firms/atscapitalpartners: 200, text 11698
-cfdr4pfm https://propfirmmap.com/firms/fill88: 200, text 23467
-cfdr4pfm https://propfirmmap.com/firms/gemscend: 200, text 10694
-cfdr4pfm https://propfirmmap.com/firms/goldforexfunds: 200, text 16154
-cfdr4pfm https://propfirmmap.com/firms/hyperpnl: 200, text 9873
-cfdr4pfm https://propfirmmap.com/firms/propify: 200, text 11638
-cfdr4pfm https://propfirmmap.com/firms/takecap: 200, text 14443
-cfdr4pfm https://propfirmmap.com/firms/wefundyoutrade: 200, text 11441
-wrote prop7_render_cfdr4pfm.json.gz: 9 pages
+cfdr4new https://velarismarkets.com/: 200, text 7386
+cfdr4new https://www.velarismarkets.com/: 200, text 7386
+cfdr4new https://velarismarkets.com/faq: 200, text 7377
+cfdr4new https://velarismarkets.com/prop-trading: 200, text 7386
+cfdr4new https://larkfunding.com/beta: 200, text 7884
+cfdr4new https://larkfunding.com/: 200, text 10375
+cfdr4new https://larkfunding.com/faq: 200, text 1078
+cfdr4new https://fxify.com/pass-now-pay-later: 200, text 6651
+cfdr4new https://fxify.com/: error: TypeError: cannot use 'dict' as a set element (unhashable type: 'dict'), text 0
+cfdr4new https://fxify.com/faq: 404, text 564
+wrote prop7_render_cfdr4new.json.gz: 10 pages
