@@ -16,3 +16,12 @@ Same method as CFDFIRMS5 (docs/PREREG_CFDFIRMS5_20261222.md), unchanged:
   chosen setting has no tick data. Index leverage: official figure x 0.4 (x 0.8 only where the firm's rules have no lot-size,
   margin-share or all-in limit). Funded profitable-day rules use the engine's funded `min_pd`.
 - **Rules gate** (22 categories, 0 unknown) before any pass is reported as buyable; repeat run identical for passes.
+
+## Addendum A (discovery result, before any screening verdict)
+Name diff of render `r5dir` (links and table text) plus searches: new to the repo: EZE Funded, Blaze Funded, Clarity
+Traders, Eightcap Challenges, Now Trade Funded, Stay Funded, Acid (acidfirm), TenTrade, Ultimate Traders, Shark Funded,
+Veilon Trading, Alpha Trader Firm, The Funded Room, FundedHive, Direct Funded Trader, The Prop Trade, PropFunding,
+Funding Frontier, Gerchik & Co. Crypto-only names dropped (Klein Funding Crypto, Get Leveraged, Kraken Prop).
+Pay-after-pass products at firms already screened: For Traders (bots banned), FTUK Flex (no bots), AquaFunded Pay Later
+(Malaysia: instant only), Atlas $1 Access (funded agreement's unpublished loss limits, as round 2): all out on earlier
+official reads. Official sites + summaries rendered as `r5off`, with propfirmmap pages of the 18 parked non-MT5 firms.
