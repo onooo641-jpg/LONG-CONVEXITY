@@ -20,7 +20,8 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     funded dict(daily, dd, trail, lock, split, mode ('every', days) | ('ondemand', qual_days, qual_pct, threshold),
     min_pay (fraction of size), min_days, cons (None|c), caps (list of $ caps for payouts 1..n), risk_cap, float_cap,
     after ('keep'|'reset'), cap_keep (profit above a cap stays in the account), pay_frac, buffer, day_cap, floor_after_pay);
-    evals may carry cons (best-day share at pass). F['live'] = dict(after=N, cooldown=days, funded=dict(...)): after N
+    evals may carry cons (best-day share at pass), min_pd/pd_pct (profitable days); funded may carry first (days to the
+    first 'every' review) and strike=(thr, n, share) (CFDAUDIT4). F['live'] = dict(after=N, cooldown=days, funded=dict(...)): after N
     payouts the funded account becomes a fresh Live account with its own rules; no purchases while Live; a Live breach
     starts a cooldown before the next purchase (CFDDEEP2 Addendum B, Tradeify FX). dd/daily/target/lock are fractions of size; lock = level the trailing floor stops at
     (relative to start, e.g. 0.0 = start, -0.03); trail False = static floor at -dd.
@@ -41,7 +42,8 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
     st = {}
 
     def new_account():
-        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, start=None, rev=None, live=False)
+        st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, npay=0, best=0.0, start=None, rev=None, live=False,
+                  pd=0, strikes=0, struck=False)
 
     new_account()
     buys, pays = 1, 0
@@ -66,7 +68,8 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         b = (st["bal"] - fu.get("buffer", 0.0) * size) * fu.get("pay_frac", 1.0)
         caps = fu.get("caps", [])
         amt = min(b, caps[st["npay"]]) if st["npay"] < len(caps) else b
-        ev.append((when, fu["split"] * amt))
+        ev.append((when, (fu["strike"][2] if st.get("struck") else fu["split"]) * amt))   # strike: cycle paid at reduced share
+        st["struck"] = False
         pays += 1
         st["npay"] += 1
         if F.get("refund_after") and st["npay"] == F["refund_after"]:
@@ -109,7 +112,7 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         if funded and fu["mode"][0] == "every":
             every_review(ent[i])
             if st["rev"] is None:
-                st["rev"] = ent[i] + np.timedelta64(int(fu["mode"][1]), "D")
+                st["rev"] = ent[i] + np.timedelta64(int(fu.get("first", fu["mode"][1])), "D")
         if P.get("basis", "equity") == "equity":
             st["peak"] = max(st["peak"], st["bal"] + mfe[i])     # pessimistic: MFE raises a trailing floor first
         maybe_lock(P)
@@ -117,6 +120,11 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         lost = st["bal"] - mae[i] <= f or mae[i] >= P["daily"] * size
         if funded and (fu.get("float_cap") and fl[i] >= fu["float_cap"] * size):
             lost = True
+        if funded and fu.get("strike") and not lost and fl[i] >= fu["strike"][0] * size:   # (thr, n, share): CFDAUDIT4
+            st["strikes"] += 1
+            st["struck"] = True
+            if st["strikes"] >= fu["strike"][1]:
+                lost = True
         if lost:
             if st["live"]:
                 fu = fu0
@@ -135,9 +143,11 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         st["days"] += 1
         st["best"] = max(st["best"], nv)
         if not funded:
-            if (st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0)
+            if nv >= P.get("pd_pct", .005) * size:
+                st["pd"] += 1
+            if (st["bal"] >= P["target"] * size and st["days"] >= P.get("min_days", 0) and st["pd"] >= P.get("min_pd", 0)
                     and (P.get("cons") is None or st["best"] <= P["cons"] * st["bal"])):
-                st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0)
+                st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0, pd=0)
                 if F.get("activation"):
                     ev.append((ex[i], -F["activation"]))
             continue

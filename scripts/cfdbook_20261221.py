@@ -5,6 +5,7 @@ Run: CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote.csv uv 
 from __future__ import annotations
 
 import ast
+import os
 import multiprocessing as mp
 
 import numpy as np
@@ -27,9 +28,35 @@ def dip(ev):
     return max(-float((s - np.maximum.accumulate(np.maximum(s, 0))).min()), 0.0)
 
 
+AUD4 = os.environ.get("CFDAUDIT4", "")      # letters A/C of docs/PREREG_CFDAUDIT4_20261222.md (B = env CFDUS100=1)
+NOW = {**Q.AFTER, "WSFunded Ultra 2-Phase 100K": ("A1", None), "Finotive 1-Phase Pro 100K": ("A1", None)}   # A
+RULES4 = {                                   # C: per firm, {"evals": [dict updates per phase], "funded": dict updates}
+    # Finotive terms 7.8.3 / 7.21 / 7.22 (render cfd54): 3 profitable days >= 0.5% in the 1-Step (Pro) challenge;
+    # funded: open loss >= 2% of size -> strike, that cycle paid at 10%; 5 strikes close the account.
+    "Finotive 1-Phase Pro 100K": {"evals": [dict(min_pd=3, pd_pct=.005)], "funded": dict(strike=(.02, 5, .10))},
+    "Finotive 1-Phase 100K": {"evals": [dict(min_pd=3, pd_pct=.005)], "funded": dict(strike=(.02, 5, .10))},
+    # FunderPro Classic card (render cfd68/74): 4 min trading days per phase; rewards bi-weekly, first after 14 days
+    # (no-min-days and 7-day first reward are paid add-ons, render cfd72).
+    "FunderPro Classic 100K": {"evals": [dict(min_days=4), dict(min_days=4)], "funded": dict(mode=("every", 14))},
+}
+
+
+def patch4(n, R):
+    p = RULES4.get(n)
+    if "C" not in AUD4 or not p:
+        return R
+    R = dict(R)
+    R["evals"] = [{**ev, **(p.get("evals") or [{}] * len(R["evals"]))[k]} for k, ev in enumerate(R["evals"])]
+    R["funded"] = {**R["funded"], **p.get("funded", {})}
+    for k in ("fee", "refund_after"):
+        if k in p:
+            R[k] = p[k]
+    return R
+
+
 def acct(n):
     import scripts.cfdaudit_20261218 as A
-    e, H = Q.AFTER[n]
+    e, H = (NOW if "A" in AUD4 else Q.AFTER)[n]
     v = L.vname((e, H))
     L.FINAL.clear()
     if H is not None:
@@ -39,7 +66,7 @@ def acct(n):
     er, payx, sizer, orb = L._G["lever"].get(n, (None, None, "flat", "none"))
     tf, te, rules = L.frames_lever(n, er, orb, 1.0, True)
     rf = L._G["best"].get(n, (.01, A.SET[n][1], "none"))[0]
-    R = L.rules_with(rules, payx, sizer, rf, L.RF_CAP.get(n))
+    R = patch4(n, L.rules_with(rules, payx, sizer, rf, L.RF_CAP.get(n)))
     out = {}
     for w, (lo, hi) in WINS.items():
         r = L._G["sim"](tf, R, lo, hi, events=True, te=te)

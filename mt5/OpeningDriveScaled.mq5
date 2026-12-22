@@ -27,7 +27,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.27"
+#property version   "1.28"
 
 
 #include <Trade/Trade.mqh>
@@ -66,6 +66,7 @@ input string InpEarlyCloseFile = "";     // optional MQL5/Files csv "YYYY.MM.DD 
 input bool   InpNewsHold       = false;  // true = skip the day if any news time falls between entry-2 min and the flat time+2 min
                                          //   (FunderPro funded without Swing: file with ISM 10:00 and FOMC 14:00 times)
 input long   InpMagic          = 6020950;
+input double InpMaxLotsPerOrder = 0;     // v1.28: firm per-order lot cap (e.g. Hola 5); 0 = broker maximum. Larger sizes are split
 input string InpJournal        = "opening_drive_journal.csv";
 input bool   InpLinkOn         = false;  // shared positions folder on (needed when Z or other CFD bots run on this PC)
 input string InpLinkFolder     = "lc_positions";   // under the terminals' common Files folder (FILE_COMMON)
@@ -538,6 +539,34 @@ datetime SrvNow() { return FixedOffset() ? TimeCurrent() : TimeTradeServer(); }
 
 bool LimitPending() { return GlobalVariableCheck(gvLimT) && GlobalVariableGet(gvLimT) > 0; }
 
+double PerOrderMax()
+  {
+   double vmax = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
+   return (InpMaxLotsPerOrder > 0 && (vmax <= 0 || InpMaxLotsPerOrder < vmax)) ? InpMaxLotsPerOrder : vmax;
+  }
+
+// v1.28: one market order per chunk of at most PerOrderMax() lots, same stop/target on each (an outside audit found
+// v1.27 cut the size to the per-order maximum instead). Every exit routine already loops over all positions with the
+// magic number. True if any chunk filled; the journal shows chunks sent and filled.
+bool SendSplit(int dir, double lots, double sl0, double tp0, string cm)
+  {
+   double per = PerOrderMax(), step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP), vmin = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN);
+   if(per <= 0) per = lots;
+   int sent = 0, filled = 0;
+   double left = lots, done = 0;
+   while(left >= vmin - 1e-9 && sent < 100)
+     {
+      double q = MathMin(left, per);
+      q = MathFloor(q / step + 1e-9) * step;
+      if(q < vmin) break;
+      sent++;
+      if(TradeDone(dir > 0 ? trade.Buy(q, _Symbol, 0, sl0, tp0, cm) : trade.Sell(q, _Symbol, 0, sl0, tp0, cm))) { filled++; done += q; }
+      left -= q;
+     }
+   if(sent > 1) Journal("split", IntegerToString(sent), IntegerToString(filled), DoubleToString(done, 2), DoubleToString(lots, 2));
+   return filled > 0;
+  }
+
 bool SendMarket(int dir, double lots, double pDist, string why)
   {
    double price = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_ASK) : SymbolInfoDouble(_Symbol, SYMBOL_BID);
@@ -555,7 +584,7 @@ bool SendMarket(int dir, double lots, double pDist, string why)
      }
    trade.SetExpertMagicNumber(InpMagic);                      // v1.26: also right after a restart
    trade.SetDeviationInPoints(50);
-   bool ok = TradeDone(dir > 0 ? trade.Buy(lots, _Symbol, 0, sl0, tp0, why) : trade.Sell(lots, _Symbol, 0, sl0, tp0, why));
+   bool ok = SendSplit(dir, lots, sl0, tp0, why);
    if(ok && InpSoftStopH > 0) GlobalVariableSet(gvSoft, sl);
    if(!ok && InpMinHoldSec > 0) GlobalVariableSet(gvHoldOn, 0);
    Journal("entry", ok ? "ok" : "FAILED", why, IntegerToString(trade.ResultRetcode()), DoubleToString(trade.ResultPrice(), _Digits),
@@ -649,7 +678,7 @@ void TryEntry(datetime nyNow)
       lots -= step;
      }
    if(!marginOk) { Journal("skip", "margin check failed", IntegerToString(GetLastError())); return; }   // v1.26: fail closed
-   lots = MathMin(lots, vmax);
+   if(lots > vmax && vmax > 0) Journal("info", "size above one order: split", DoubleToString(lots, 2), DoubleToString(PerOrderMax(), 2));   // v1.28 (was a silent cut)
    if(InpMaxLev > 0)                                                 // firm margin cap (e.g. 20% of balance x leverage)
      {
       double notionalPerLot = price * tickVal / tickSize;
@@ -692,6 +721,7 @@ void TryEntry(datetime nyNow)
       GlobalVariableSet(gvHoldSl, sl); GlobalVariableSet(gvHoldTp, tp); GlobalVariableSet(gvHoldOn, 1);
       GlobalVariableSet(gvHard, hard);
      }
+   if(lim > 0 && lots > PerOrderMax() && PerOrderMax() > 0) { Journal("info", "limit too large for one order: market"); lim = 0; }   // v1.28
    if(lim > 0)
      {
       string cm = (InpMode == 1 ? "ORB L " : "OD L ") + today;
@@ -714,8 +744,7 @@ void TryEntry(datetime nyNow)
       if(InpLinkOn) LinkPublish(dir, mok ? "open" : "flat", (long)NowUtc());
       return;
      }
-   bool ok = TradeDone(dir > 0 ? trade.Buy(lots, _Symbol, 0, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today)
-                            : trade.Sell(lots, _Symbol, 0, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today));
+   bool ok = SendSplit(dir, lots, sl0, tp0, (InpMode == 1 ? "ORB " : "OD ") + today);   // v1.28: split above the per-order cap
    if(ok && InpSoftStopH > 0) GlobalVariableSet(gvSoft, sl);
    if(ok && InpMinHoldSec > 0 && !InpAnchorTrigger)           // keep the planned distances from the actual fill
      {

@@ -231,6 +231,22 @@ def _tick_on(base, arrs, e0, last, px, d, S, k, h1):
         return g
     t = pd.Timestamp(arrs[3][e0]).tz_localize("UTC").tz_convert("America/New_York")
     v = A.DR.get((str(t.date()), t.hour * 60 + t.minute, int(bool(h1))))
+    if os.environ.get("CFDUS100"):   # CFDAUDIT4 B: the US100 trade itself (direction, stop, tick fills, tick path)
+        rng = _G.get("us_rng")
+        if v is None:
+            if rng and rng[0] <= str(t.date()) <= rng[1]:      # NQ traded, US100 did not: no trade
+                g = dict(g)
+                g["pts"], g["mae"], g["mfe"] = 0.0, 0.0, 0.0
+                g["xp"] = px
+            return g
+        if len(v) > 4 and np.isfinite(v[4]):
+            g = dict(g)
+            g["pts"] = v[4] * S
+            g["xp"] = px + d * g["pts"]
+            tm = v[2] * S if np.isfinite(v[2]) else g["mae"]
+            tb = v[3] * S if np.isfinite(v[3]) else g["mfe"]
+            g["mae"], g["mfe"] = max(tm, -g["pts"], 0.0), max(tb, g["pts"], 0.0)
+        return g
     if v is not None and v[0] == d and np.isfinite(v[1]):
         g = dict(g)
         g["pts"] = g["pts"] + v[1] * S

@@ -138,7 +138,21 @@ def load_dr4(t):
     CFDTICKPATH set and a table that has the mae_/mfe_ columns (docs/PREREG_CFDTICKPATH_20261222.md)."""
     t = t.rename(columns=lambda c: c.replace(".", "_"))
     path = bool(os.environ.get("CFDTICKPATH"))
+    us = bool(os.environ.get("CFDUS100"))
     out = {}
+    if us:   # CFDAUDIT4 B: (d, dR, maeR, mfeR, tick R) per row; the book uses the US100 trade as it stands
+        import scripts.cfdtick2_20261218 as T2
+        T2._G["us_rng"] = (str(t.date.min()), str(t.date.max()))
+        for v in VAR:
+            nm = vname(v).replace(".", "_")
+            hm = f"mae_{nm}" in t
+            out[vname(v)] = {(r.date, int(r.T), int(r.h2)):
+                             (int(r.d), float((getattr(r, f"pts_{nm}") - r.m_pts) / r.S),
+                              float(getattr(r, f"mae_{nm}") / r.S) if hm else np.nan,
+                              float(getattr(r, f"mfe_{nm}") / r.S) if hm else np.nan,
+                              float(getattr(r, f"pts_{nm}") / r.S))
+                             for r in t.itertuples()}
+        return out
     for v in VAR:
         nm = vname(v).replace(".", "_")
         has = path and f"mae_{nm}" in t
