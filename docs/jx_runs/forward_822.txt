@@ -479,3 +479,34 @@ ModuleNotFoundError: No module named 'pytest'
 2026-12-21 session_orb_ES_NY_15@1.5 sent 1 generator 1 same sell filled True time_exit $-385
 2026-12-21 session_orb_ES_LONDON_30@1.5 sent 1 generator 1 same buy filled True target $+1,325
 2026-12-21 gap_nq_886       sent 1 generator 1 same sell filled True target $+797
+2026-12-22 ltf_sweep        sent 1 generator 1 same buy filled True target $+842
+2026-12-22 ltf_sweep#868W   sent 1 generator 1 same buy filled True target $+625
+2026-12-22 ltf_sweep#868a   sent 1 generator 1 same buy filled True target $+622
+2026-12-22 ltf_sweep#868c   sent 1 generator 1 same buy filled True target $+622
+2026-12-22 ltf_sweep#872i   sent 1 generator 1 same buy filled True target $+539
+2026-12-22 silver_bullet    sent 1 generator 1 same sell filled True target $+1,760
+2026-12-22 turtle_soup      sent 0 generator 0 same  filled   $+0
+2026-12-22 ob_retest        sent 1 generator 1 same sell filled True stop $-959
+2026-12-22 breaker_retest   sent 1 generator 1 same buy filled True stop_ambiguous $-959
+2026-12-22 sfp_reversal     sent 1 generator 1 same buy filled True target $+1,793
+2026-12-22 silver_bullet@1.0 sent 1 generator 1 same sell filled True target $+859
+2026-12-22 turtle_soup@1.0  sent 0 generator 0 same  filled   $+0
+2026-12-22 ob_retest@1.0    sent 1 generator 1 same sell filled True target $+846
+2026-12-22 breaker_retest@1.0 sent 1 generator 1 same buy filled True stop_ambiguous $-959
+2026-12-22 sfp_reversal@1.0 sent 1 generator 1 same buy filled True target $+878
+2026-12-22 silver_bullet@1.25 sent 1 generator 1 same sell filled True target $+1,080
+2026-12-22 turtle_soup@1.25 sent 0 generator 0 same  filled   $+0
+2026-12-22 ob_retest@1.25   sent 1 generator 1 same sell filled True target $+1,074
+2026-12-22 breaker_retest@1.25 sent 1 generator 1 same buy filled True stop_ambiguous $-959
+2026-12-22 sfp_reversal@1.25 sent 1 generator 1 same buy filled True target $+1,103
+2026-12-22 session_orb_ASIA_30 sent 1 generator 1 same buy filled True stop $-745
+2026-12-22 session_orb_LONDON_30 sent 1 generator 1 same sell filled True stop $-898
+2026-12-22 session_orb_NY_15 sent 0 generator 0 same  filled   $+0
+2026-12-22 session_orb_ES_NY_15 sent 1 generator 1 same sell filled True time_exit $-780
+2026-12-22 session_orb_ES_LONDON_30 sent 1 generator 1 same sell filled True target $+1,088
+2026-12-22 session_orb_ASIA_30@1.5 sent 1 generator 1 same buy filled True stop $-745
+2026-12-22 session_orb_LONDON_30@1.5 sent 1 generator 1 same sell filled True stop $-898
+2026-12-22 session_orb_NY_15@1.5 sent 0 generator 0 same  filled   $+0
+2026-12-22 session_orb_ES_NY_15@1.5 sent 1 generator 1 same sell filled True time_exit $-780
+2026-12-22 session_orb_ES_LONDON_30@1.5 sent 1 generator 1 same sell filled True target $+1,294
+2026-12-22 gap_nq_886       sent 1 generator 1 same buy filled True stop $-653
