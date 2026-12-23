@@ -1,0 +1,14 @@
+UZO One Step 100K lev4|0.005|0.005
+UZO One Step 100K lev4 guard|0.005|0.005
+UZO One Step 100K lev24|0.005|0.005
+UZO One Step 100K lev24 guard|0.005|0.005
+UZO Two Step 100K lev4|0.005|0.005
+UZO Two Step 100K lev4 guard|0.005|0.005
+UZO Two Step 100K lev24|0.005|0.005
+UZO Two Step 100K lev24 guard|0.005|0.005
+UZO One Step Flex 100K lev4|0.005|0.005
+UZO One Step Flex 100K lev24|0.005|0.005
+UZO Two Step Flex 100K lev4|0.005|0.005
+UZO Two Step Flex 100K lev24|0.005|0.005
+Carrot 1-Phase 100K [by hand]|0.02|0.0075
+Carrot 2-Phase 100K [by hand]|0.005|0.0075

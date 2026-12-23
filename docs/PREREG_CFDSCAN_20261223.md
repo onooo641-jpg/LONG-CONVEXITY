@@ -20,3 +20,18 @@ Carrot 100K (rulebook): 1-Phase $799, 10%, 4% daily / 8% static; 2-Phase $699, 5
 ## Test
 As CFDPAP: setting on 2016-23, risk grid on 2016-23, then 2024-26 ticks. Pass: ticks >= $10K/yr, ratio >= 2, 2016-20 and 2021-23 >= 0. A UZO pass must also hold at +2 points in both phases and at the list price (5x, "80% off" may end).
 UZO trust flags to report with any result: several payout-refusal reviews, a cap one reviewer says was not disclosed, terms that call it a simulation service and not a prop firm.
+
+## Results A (23 Dec)
+UZO: all 12 cells lose or earn < $2K/yr even after the risk search (payout ladder starts at $1,500). Carrot: best $2,293/yr on $7,215, 2016-20 negative. **Both FAIL.** No ticks needed.
+
+## Addendum B (written before running): four firms never seen before
+Found by comparing 294 names in saved directories with this repo. Sites can't be opened from here (network block), so rules come from web search quoting the firms' pages (O) or reviewers (R). Everything below is "rules from search": a pass is only provisional.
+| Plan | Fee | Targets | Daily / max static | Funded | Open points |
+|---|---|---|---|---|---|
+| Eleonex Static Flex 2-Step 100K | $429 (O) | 10% + 5% (O; a second table on the page says otherwise) | 5% / 10% (O) | every 14 days, 80%, no best-day rule on 2-step (R), fee back with first payout, 5 profitable days in phase 1 and 3 per payout at >= 0.5% (R) | bot needs prior approval (R); cTrader/TradeLocker; index commission 0 (R) |
+| Eleonex Static Prime 2-Step 75K | $380 assumed | 8% + 5% (R) | 6% / 12% (R) | same; no news trades when funded | same |
+| Hex 2-Step Classic 200K | $921 list, ~$368 on sale (R) | 6% + 4% (O) | 4% / 8% (O) | every 14 days, 90%, no best-day rule (R); closing at 2% floating loss, so funded risk <= 1.25% | site and review disagree on targets: 8% + 4% also priced; PropFirmMap grade D |
+| Institutional Funding 2-Step 100K | $420 (R) | 10% + 8% | 5% assumed / 10% | every 14 days, 80% assumed | bot and best-day policy unread |
+| Institutional Funding 1-Step 100K | $620 (R) | 10% | 4% / 6% | same | same |
+| First Fund Club Two Step 100K | $500 assumed | 10% + 5% (O) | 4% / 8% (O) | first any time then every 30 days (R), 75% (R) | own strategies allowed (R); cap unpublished |
+Sizing 4 and 12. Same pass bar. Ticks then the stress S0-S10 of `scripts/cfdpap_20261223.py` for any candidate.

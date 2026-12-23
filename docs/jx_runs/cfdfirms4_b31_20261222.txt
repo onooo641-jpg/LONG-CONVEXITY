@@ -1,0 +1,30 @@
+CFDFIRMS3: 14 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: UZO One Step 100K lev4 (lev 4, risk 1.00%); UZO One Step 100K lev4 guard (lev 4, risk 1.00%); UZO One Step 100K lev24 (lev 24, risk 1.00%); UZO One Step 100K lev24 guard (lev 24, risk 1.00%); UZO Two Step 100K lev4 (lev 4, risk 1.00%); UZO Two Step 100K lev4 guard (lev 4, risk 1.00%); UZO Two Step 100K lev24 (lev 24, risk 1.00%); UZO Two Step 100K lev24 guard (lev 24, risk 1.00%); UZO One Step Flex 100K lev4 (lev 4, risk 1.00%); UZO One Step Flex 100K lev24 (lev 24, risk 1.00%); UZO Two Step Flex 100K lev4 (lev 4, risk 1.00%); UZO Two Step Flex 100K lev24 (lev 24, risk 1.00%); Carrot 1-Phase 100K [by hand] (lev 5, risk 1.00%); Carrot 2-Phase 100K [by hand] (lev 5, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+UZO One Step 100K lev4                                      ODT585 f0.075 k2  |     -360     -600     -425   1,200   -0.4     -267     -566 | FAIL C1,C2,C3,C4 (rules read)
+UZO One Step 100K lev4 guard                                ODT585 f0.075 k2  |     -360     -600     -425   1,200   -0.4     -267     -566 | FAIL C1,C2,C3,C4 (rules read)
+UZO One Step 100K lev24                                     ODT575 f0.2   k2  |   -1,160   -1,334     -867   2,450   -0.4   -1,201   -1,009 | FAIL C1,C2,C3,C4 (rules read)
+UZO One Step 100K lev24 guard                               ODT630 f0.2   k2  |   -1,319     -684     -584   1,800   -0.3   -1,001     -726 | FAIL C1,C2,C3,C4 (rules read)
+UZO Two Step 100K lev4                                      ODT575 f0.075 k6  |     -119     -199     -141     398   -0.4     -199     -211 | FAIL C1,C2,C3,C4 (rules read)
+UZO Two Step 100K lev4 guard                                ODF615 f0.075 k2  |     -159     -199     -282     796   -0.4     -266     -423 | FAIL C1,C2,C3,C4 (rules read)
+UZO Two Step 100K lev24                                     ORB615 f0.15  k3  |       14    1,836     -297   2,189   -0.1      375     -916 | FAIL C3,C4 (rules read)
+UZO Two Step 100K lev24 guard                               ODT575 f0.2   k2  |     -278     -465     -423   1,194   -0.4     -398     -634 | FAIL C1,C2,C3,C4 (rules read)
+UZO One Step Flex 100K lev4                                  OD575 f0.075 k2  |     -614   -1,265   -1,223   3,456   -0.4   -1,025   -1,767 | FAIL C1,C2,C3,C4 (rules read)
+UZO One Step Flex 100K lev24                                ODT600 f0.2   k2  |   -1,660     -448   -1,461   4,944   -0.3   -2,161   -1,461 | FAIL C1,C2,C3,C4 (rules read)
+UZO Two Step Flex 100K lev4                                 ODT585 f0.075 k2  |     -641   -1,069     -756   2,136   -0.4     -475   -1,008 | FAIL C1,C2,C3,C4 (rules read)
+UZO Two Step Flex 100K lev24                                ODT575 f0.2   k2  |   -2,064   -2,375   -1,969   5,564   -0.4   -2,137   -2,095 | FAIL C1,C2,C3,C4 (rules read)
+Carrot 1-Phase 100K [by hand]                               ODT575 f0.1   k4  |     -389       73   -2,364   6,679   -0.4   -1,000   -1,958 | FAIL C1,C2,C3,C4 (rules read)
+Carrot 2-Phase 100K [by hand]                               ODT600 f0.075 k8  |     -143     -788     -991   2,799   -0.4   -1,399   -1,012 | FAIL C1,C2,C3,C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  FAIL (14): UZO Two Step 100K lev4 C1,C2,C3,C4; UZO Two Step 100K lev4 guard C1,C2,C3,C4; UZO Two Step 100K lev24 C3,C4; UZO Two Step 100K lev24 guard C1,C2,C3,C4; UZO One Step 100K lev4 C1,C2,C3,C4; UZO One Step 100K lev4 guard C1,C2,C3,C4; UZO One Step 100K lev24 guard C1,C2,C3,C4; UZO Two Step Flex 100K lev4 C1,C2,C3,C4; UZO One Step 100K lev24 C1,C2,C3,C4; Carrot 2-Phase 100K [by hand] C1,C2,C3,C4; UZO One Step Flex 100K lev4 C1,C2,C3,C4; UZO One Step Flex 100K lev24 C1,C2,C3,C4; UZO Two Step Flex 100K lev24 C1,C2,C3,C4; Carrot 1-Phase 100K [by hand] C1,C2,C3,C4
+
+Counts: SIMILAR 0, PASS 0, FAIL 14 of 14

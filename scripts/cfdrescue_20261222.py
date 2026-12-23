@@ -34,6 +34,8 @@ CAPS = {
     **{f"The Prop Trade PayFlex Edge 100K TPT{c}{g}": (.02, .015) for c in (30, 15) for g in ("", " guard")},   # trade-idea risk < 3%, equity protector 3%
     **{f"Shark Funded Lite 2-Step 100K lev{lv} [EA policy unread]": (.0075, .0075) for lv in (4, 12)},   # 1% max floating
     **{f"FXIFY PNPL 1-Step 100K official lev{lv} buf{b}": (.02, .0075) for lv in (4, 8) for b in (2, 4, 6)},  # 1% per symbol/day                        # funded 1.5% per trade idea, live hard breach
+    **{f"UZO {s} Step Flex 100K lev{lv}": (.02, .0125) for s in ("One", "Two") for lv in (4, 24)},     # funded 1.5% single-trade loss limit
+    **{f"Hex 2-Step Classic 200K lev{x}": (.02, .0125) for x in ("4", "12", "4 8+4", "12 8+4", "12 list price")},   # all positions closed at 2% floating loss
     "Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),       # 2% max risk per idea
     "Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)": (.015, .015),
     "Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)": (.015, .015),

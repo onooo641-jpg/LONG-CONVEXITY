@@ -1,0 +1,14 @@
+UZO One Step 100K lev4|ODT|585|0.075|2
+UZO One Step 100K lev4 guard|ODT|585|0.075|2
+UZO One Step 100K lev24|ODT|575|0.2|2
+UZO One Step 100K lev24 guard|ODT|630|0.2|2
+UZO Two Step 100K lev4|ODT|575|0.075|6
+UZO Two Step 100K lev4 guard|ODF|615|0.075|2
+UZO Two Step 100K lev24|ORB|615|0.15|3
+UZO Two Step 100K lev24 guard|ODT|575|0.2|2
+UZO One Step Flex 100K lev4|OD|575|0.075|2
+UZO One Step Flex 100K lev24|ODT|600|0.2|2
+UZO Two Step Flex 100K lev4|ODT|585|0.075|2
+UZO Two Step Flex 100K lev24|ODT|575|0.2|2
+Carrot 1-Phase 100K [by hand]|ODT|575|0.1|4
+Carrot 2-Phase 100K [by hand]|ODT|600|0.075|8

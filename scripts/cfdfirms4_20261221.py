@@ -438,6 +438,22 @@ BATCH["31"] = {     # CFDSCAN (docs/PREREG_CFDSCAN_20261223.md)
     "Carrot 1-Phase 100K [by hand]": _carrot(799.0, (.10,)), "Carrot 2-Phase 100K [by hand]": _carrot(699.0, (.05, .10)),
 }
 
+def _new4(size, fee, tg, d, m, split=.8, every=14, refund=0, pd1=0, pdf=0, lv=4, first=None):
+    e = [{**ev(t, d, m, min_days=3), **({"min_pd": n, "pd_pct": .005} if n else {})} for t, n in zip(tg, (pd1, 0))]
+    f = fu(d, m, ("every", every), split=split, **({"min_pd": pdf, "pd_pct": .005} if pdf else {}), **({"first": first} if first is not None else {}))
+    return dict(size=size, fee=fee, evals=e, funded=f, **({"refund_after": refund} if refund else {})), lv, .01, "rules from web search (site blocked here)"
+
+
+BATCH["32"] = {     # CFDSCAN Addendum B (docs/PREREG_CFDSCAN_20261223.md)
+    **{f"Eleonex Static Flex 2-Step 100K lev{lv}": _new4(K, 429.0, (.10, .05), .05, .10, refund=1, pd1=5, pdf=3, lv=lv) for lv in (4, 12)},
+    **{f"Eleonex Static Prime 2-Step 75K lev{lv}": _new4(75000.0, 380.0, (.08, .05), .06, .12, refund=1, pd1=5, pdf=3, lv=lv) for lv in (4, 12)},
+    **{f"Hex 2-Step Classic 200K lev{lv}{t}": _new4(200000.0, 368.0, tg, .04, .08, split=.9, lv=lv) for lv in (4, 12) for t, tg in (("", (.06, .04)), (" 8+4", (.08, .04)))},
+    "Hex 2-Step Classic 200K lev12 list price": _new4(200000.0, 921.0, (.06, .04), .04, .08, split=.9, lv=12),
+    **{f"InstFunding 2-Step 100K lev{lv}": _new4(K, 420.0, (.10, .08), .05, .10, lv=lv) for lv in (4, 12)},
+    **{f"InstFunding 1-Step 100K lev{lv}": _new4(K, 620.0, (.10,), .04, .06, lv=lv) for lv in (4, 12)},
+    **{f"FirstFundClub Two Step 100K lev{lv}": _new4(K, 500.0, (.10, .05), .04, .08, split=.75, every=30, lv=lv) for lv in (4, 12)},
+}
+
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
