@@ -28,7 +28,7 @@ A screenshot is enough for every item. Each firm is priced the same day. No supp
 
 ## Settled (no need to check)
 
-- **Out (round 4):** Cyber Funded, Foxx, The Proven Trader, XPIPS, NextGen, Propify, FXC Funded, Lark Beta, FXIFY Pay Later.
+- **Out (round 4):** Cyber Funded, Foxx, The Proven Trader, XPIPS, NextGen, Propify, FXC Funded, Lark Beta (FXIFY Pay Later was out here but passed after the rescue re-model: item 4).
 - **Out:** Living Off 4x ($600, indices only 1:10).
 - **Priced and failed:** FundingRock 2-Step (never pays on ticks: 6% max with 3% daily), Propanium Two-Step Prime (loses money even before the fee: 4%/7% limits plus a 5% daily
   profit cap), Moneta 2-Step ($3.6K/yr), Plutus Two-Step and Freedom, Minta 2-Step, The Funded Pro 2-Step.
