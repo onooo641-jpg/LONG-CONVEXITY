@@ -2750,3 +2750,4 @@ restricted), Match-Trader firms out (no API); priced Paid To Trade 80K (MT5, EA 
 ATS $4.9K, Axiqon fail: 1:10 index leverage caps them. No port worth building. Details: docs/PREREG_CFDRESCUE3_20261222.md.
 - Addendum L (22 Dec): Jx confirmed Audacity indices 1:100. Ability One at sizing 40 passes: $15.7K/yr on ticks, $4.4K cash
   (repeat identical, gate 0 unknown). Open: Malaysia list, US100 commission. 2-Step still fails C2.
+- Addendum M (23 Dec): Audacity indices $10/lot (third-party). At $10 per $1/pt lot Ability One loses money; passes ($13.9K) only if the US100 contract is $10/pt. On hold for the MT5 contract size.

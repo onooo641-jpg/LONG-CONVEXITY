@@ -91,3 +91,17 @@ Batch 29 re-prices Ability One + consistency guard and the Ability Challenge 2-S
 Jx found $10/lot round trip for indices on Ability One (PropFirmMatch profile, third-party; two other third-party sites say
 $6; Audacity's own schedule unread). Re-run the batch 29 Stage B at the same risks (ER 2% / RF 0.5%) with
 `CFDF5_COMM_USD=10` (verdict, conservative) and `CFDF5_COMM_USD=6` (context). Bar C4 on ticks ($10K, ratio 2).
+Addendum M2 (before running): the engine counts a lot as $1 per index point. If Audacity's US100 lot is $10/point, $10/lot
+equals $1 per $1-point lot: context run `CFDF5_COMM_USD=1` (and 2 for a $5/pt lot).
+
+## Addendum M result (ticks 2024-26, ER 2% / RF 0.5%; files `docs/jx_runs/cfdrescue3_b29_ticks_comm*_20261222.txt`)
+| Commission per $1/point lot | 2024-26 ticks | 2021-23 | 2016-20 | cash | never paid |
+|---|---|---|---|---|---|
+| $0 | 15,694 | 22,057 | 13,604 | 4,392 | 21% |
+| $1 (= $10/lot on a $10/pt contract) | 13,923 | 19,776 | 6,119 | 4,392 | 22% |
+| $2 (= $10/lot on a $5/pt contract) | 12,552 | 18,134 | −1,104 | 4,392 | 24% |
+| $6 | 7,718 | 7,674 | −11,294 | 7,137 | 26% |
+| **$10 (verdict)** | **−164** | 1,552 | −15,951 | 8,235 | 56% |
+**Verdict: Ability One is ON HOLD.** At $10 per $1/point lot it fails (loses money). It passes only if Audacity's US100
+contract is $10 per point or larger (then $10/lot is ~1 point, $13.9K/yr). The contract size decides it; read MT5 → US100 →
+Specification (contract size and commission). Commission source is third-party (PropFirmMatch $10; two sites say $6).

@@ -1,0 +1,8 @@
+NOTE: Audacity Ability One 100K official lev40 guard: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  Audacity Ability One 100K official lev40 guard             2.00%/0.50%      -164     1,552   -15,951      8,235
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  Audacity Ability One 100K official lev40 guard               127   217   2,196   5,994    56%
