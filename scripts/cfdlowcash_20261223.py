@@ -30,6 +30,9 @@ OLD = ["fpips", "fxify", "fin1", "flex"]
 SMALL = {"fpips": 50, "fxify": 50}
 PLANS = {"P0 adopted": None, "P0x eight firms": None}
 PLANS.update({f"B {n} {f:.0%} {'top-up' if t else 'one each'}": (o, f, t) for n, o in (("cheap", CHEAP), ("fast", FAST)) for f in (.15, .25, .40) for t in (0, 1)})
+FIRST = [("fpips", 10), ("fpips", 25), ("fpips", 100), ("flex", 25), ("flex", 50), ("prime", 25), ("prime", 50), ("wsf", 25), ("wsf", 50), ("ftmo", 25), ("ftmo", 50),
+         ("fxify", 50), ("fin1", 25), ("fin1", 50), ("bright", 50)]
+PLANS.update({f"S {k} {z}K": (k, z) for k, z in FIRST})
 STARTS = (500., 1000., 1500., 3000., 5000.)
 
 
@@ -128,13 +131,20 @@ def grow(lv, cash0, plan):
             due.remove(e)
         op = [o for o in op if o[2] is None or o[2] >= d]
         owed = lambda: sum(o[5] for o in op if o[3] > d)
-        if PLANS[plan] is None:
-            for k in OLD + (["prime", "wsf", "ftmo", "bright"] if "x" in plan.split()[0] else []):
+        first = PLANS[plan] if plan[0] == "S" else None
+        if first and not npay:
+            if not op:
+                z = [z for z, c in F[first[0]][1].items() if z <= first[1] and sum(c) <= cash]
+                if z:
+                    buy(first[0], max(z), d)
+        elif PLANS[plan] is None or first:
+            sm = {**SMALL, **({first[0]: first[1]} if first else {})}
+            for k in ([first[0]] + [k for k in OLD if k != first[0]] if first else OLD) + (["prime", "wsf", "ftmo", "bright"] if "x" in plan.split()[0] else []):
                 if any(o[0] == k for o in op):
                     continue
                 if len(op) >= 1 + npay:
                     break
-                z = SMALL.get(k, FULL[k]) if cash < 1e4 else FULL[k]
+                z = sm.get(k, FULL[k]) if cash < 1e4 else FULL[k]
                 fee, act = F[k][1][z]
                 if cash - fee - act - owed() >= 2. * sum(o[4] for o in op):
                     buy(k, z, d)
@@ -174,7 +184,8 @@ def table(p, q, x, n, plans):
             v = a[:, i, s]
             print(f"      ${c:>5,.0f}: {np.mean(v[:, 1] < -.5 * c):>4.0%} | {np.mean(v[:, 0] < 0):>4.0%} {np.mean(v[:, 1] < 0):>4.0%} | {np.median(v[:, 0]):>9,.0f} {np.median(v[:, 1]):>9,.0f}")
     big = np.mean(a[:, :, :, 1] < -.5 * np.array(STARTS), axis=0)
-    return big[:, 1:4], np.median(a[:, :, 1:4, 0], axis=0), np.median(a[:, :, 1:4, 1], axis=0)
+    k = slice(0, 4) if os.environ.get('LC') == 'first' else slice(1, 4)
+    return big[:, k], np.median(a[:, :, k, 0], axis=0), np.median(a[:, :, k, 1], axis=0)
 
 
 def main():
@@ -185,14 +196,31 @@ def main():
     G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     BK = A.book()
     m = os.environ.get("LC", "sizes")
+    if os.environ.get("LC_CODES"):                                        # information: discount codes on every purchase
+        for k, q in (("fpips", .78), ("fxify", .8), ("flex", .7)):
+            F[k] = (F[k][0], {z: (c[0] * (q if k != "fxify" else 1), c[1] * q) for z, c in F[k][1].items()}, F[k][2])
     with mp.get_context("fork").Pool(4) as p:
         if m == "sizes":
             return sizes(p)
         if m == "pick":
-            pl = list(PLANS)
+            pl = [k for k in PLANS if k[0] != "S"]
             big, y1, _ = table(p, "16-23", 1., int(os.environ.get("LC_N", 100)), pl)
             ok = [i for i in range(2, len(pl)) if (big[i] <= big[0] + 1e-9).all()]
             print("\nallowed:", [pl[i] for i in ok], "\nchosen:", pl[max(ok, key=lambda i: y1[i].mean())] if ok else "none (P0 stays)")
+            return
+        if m == "first":
+            pl = ["P0 adopted"] + [k for k in PLANS if k[0] == "S"]
+            b, y, _ = table(p, "16-23", 1., 200, pl)
+            fine = lambda y, i, s: y[i, s] >= (.8 * y[0, s] if y[0, s] > 0 else y[0, s])
+            pick = {}
+            for s in range(4):
+                ok = [i for i in range(1, len(pl)) if fine(y, i, s)]
+                pick[s] = min(ok, key=lambda i: (b[i, s], -y[i, s])) if ok else 0
+            b2, y2, _ = table(p, "24-26", 1., 200, pl)
+            print()
+            for s, i in pick.items():
+                good = i and b[i, s] <= b[0, s] - .05 and b2[i, s] <= b2[0, s] and fine(y2, i, s)
+                print(f"  start ${STARTS[s]:,.0f}: {pl[i]}: big loss {b[0, s]:.0%} -> {b[i, s]:.0%} (2016-23), {b2[0, s]:.0%} -> {b2[i, s]:.0%} (2024-26); 1y {y[0, s]:,.0f} -> {y[i, s]:,.0f}, {y2[0, s]:,.0f} -> {y2[i, s]:,.0f}: {'ADOPT' if good else 'keep P0'}")
             return
         pl = ["P0 adopted", os.environ["LC_PLAN"]]
         for q, x in (("24-26", 1.), ("16-23", 1.), ("24-26", 0.)):

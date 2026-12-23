@@ -47,3 +47,19 @@ Known at each decision: cash in hand, open accounts, payouts already received. N
 Finotive 1-Phase also has list prices at $110 / $250 / $450 / $650 (10K/25K/50K/100K; `docs/jx_runs/cfdsize_fees.json`, third-party, 18 Dec). They were
 overlooked; they are added to Part 1 and to the B plans. P0 keeps buying Finotive at 100K, as adopted. No rule changes. The timing run showed
 4 histories only and picked a plan by chance; it decides nothing.
+
+## Result Part 2 (`docs/jx_runs/cfdlowcash_pick_20261223.txt`): FAIL, P0 stays
+All 12 spread-out plans lose the start far more often than the adopted one-at-a-time plan (2016-23 at +1, big loss: $1,500 start 27% for P0 against 55-80%; $3,000 17% against
+40-65%). Adding four more firms to P0 (P0x) is also slightly worse. Reason: every account takes the same trade, so small accounts fail together, and fees go out before any payout comes in.
+
+## Part 3 (written after Part 2, before running): which account to buy FIRST with a small start
+**Rule S(first).** Until the first payout has arrived, buy only the account `first`, again after each failure; if the cash no longer covers it, the largest affordable size of
+the same account. After the first payout: exactly P0 (one at a time, its order and sizes), with `first` kept in front of the list (its small size while cash < $10K, full size after).
+P0 itself is S(FundingPips 50K). Candidates: FundingPips 10K / 25K / 100K; Blueberry Flex 25K / 50K; Prime 25K / 50K; WSFunded 25K / 50K; FTMO 25K / 50K;
+FXIFY 50K; Finotive 1-Phase 25K / 50K; BrightFunded 50K. Same data, fees, loss measure; inputs known at each decision as in Part 2.
+- **Choice, separately for each start ($500, $1,000, $1,500, $3,000)** on 2016-23 at +1, 200 histories: lowest big-loss share among accounts whose median 1-year profit is at
+  least 80% of P0's (or above P0's where P0's is negative).
+- **Adopt for that start** if its big-loss share is at least 5 points below P0's there, and on 2024-26 at +1 it is not above P0's and the median 1-year
+  profit is at least 80% of P0's (above P0's where negative). Repeat run identical.
+- **Information only:** P0 with the discount codes seen on 23 Dec (third-party, may end any day: FundingPips 22%, FXIFY 20%, Blueberry Flex 30%; Finotive at list) on every purchase, and
+  on the first purchase only... not modelled: the every-purchase case is the upper bound.
