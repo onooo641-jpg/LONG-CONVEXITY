@@ -2786,3 +2786,5 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-23 OTHERTYPES (Jx: "other types of firms, not cfd or futures"):** Velotrade, DojiFunded, TradoVault searched on five markets, Darwinex Zero estimated, Axi Select ruled out (SC alert list): no pass. docs/PREREG_OTHERTYPES_20261223.md.
 
 - **2026-12-23 "all types of prop firms":** Atlas Funded 2-Step 200K passes on numbers, not adopted. E8 perps passed stage 1 and failed the exact-rule replay (best-day rule, loss level not reset after payouts). HyroTrader fails. Desk outs: MyFundedCapital (no bot connection), PropW, Thaurus Guru, Maven, Sure Leverage Pay Later, FTUK Flex (bots), BrightFunded free $1K (too small), synthetic-index firms (random-number markets, no edge possible).
+
+- **2026-12-23 PERPBOOK (Jx: "maybe it's because of you doing it sloppily"):** the earlier crypto/perp tests did skip things the CFD tests had (books of coins, yearly re-choice, daily profit cap, separate risks). All added; 0 of 14 programs pass. Nearest: Velotrade 2-Step, $18.4K/yr on $12.3K under exact rules, all of it earned in 2025.

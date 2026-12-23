@@ -46,3 +46,8 @@ Separate risks and the daily stop change little (Velotrade 2-Step picks the same
 Why: the only program positive in every window. Its settings are frozen from the walk-forward: at 01:00 UTC fade each coin's 00:00-01:00 move, stop 0.7 x 20-day median range, target 2 x stop (2024, 2025) / 20 x (2026), out after 24 h, 0.4% risk per coin in both stages.
 Rules as in OTHERTYPES C (day starts 00:30 UTC, daily limit 5% from the higher of balance and equity, 10% static, 5 days >= 0.8% per phase and payout, 14 days then weekly, first two payouts <= 20 x fee, taker + slippage 4 bp a side, +1 bp a side for coins other than BTC/ETH, funding 3 bp a day). All open coins are valued at their worst price of the same 5-minute bar.
 Verdict at the list fee $769 with C1 (>= $10K, >= 2x cash), C3 (2x cost > 0) and C5 (random directions, 200 runs, 95%). The firm's own 20% code ($615) is reported; if only that passes it is "conditional", not a pass. Settings were chosen without 2024-26 data for 2024, but this firm was singled out after seeing 2024-26.
+
+## Result, Addendum B (23 Dec): FAIL (C1), and the profit is one year
+List $769: $18,436/yr on $12,304 (1.5x), 27 accounts, 10 payouts, 2x cost $4,514, random directions beaten 200 of 200 (median -$4,086). Own 20% code $615: $18,594 on $9,840 (1.9x).
+Diagnostics run afterwards (cannot create a pass): over 18 start months the ratio is 1.3 at the median and never reaches 2; $/yr $4.5-23.4K. Book R per day after costs: 2024 -0.01, **2025 +0.63 (t 2.0)**, 2026 -0.31, unseen November 2026 +0.16 (33 days, t 0.2). The whole gain is 2025. Not worth a paper record ahead of the CFD accounts.
+Perp / crypto firms are now closed for this data: 1,260 rules, 14 programs, 10 coins plus Nasdaq, walk-forward.

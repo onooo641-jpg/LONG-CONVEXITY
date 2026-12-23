@@ -32,7 +32,8 @@ def replay(o, h, l, c, r, mn, day, yr, start, sg, fee, cm, S, risk, f, out):
     n, K = o.shape
     cash, top, dip, buys, pays, big = -fee, 0.0, fee, 1, 0, 0.0
     ph, bal, base, dayp, good, first, last, npay = 0, 0.0, 0.0, 0.0, 0, -1, -1, 0
-    pos, px, q, sl, tp, t0, op, lastc = (np.zeros(K) for _ in range(8))
+    B = np.zeros((8, K))
+    pos, px, q, sl, tp, t0, op, lastc = B[0], B[1], B[2], B[3], B[4], B[5], B[6], B[7]
     tg = (.10 * S, .05 * S)
     for i in range(start, n):
         u = 0.0
