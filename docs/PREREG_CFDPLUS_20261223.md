@@ -32,3 +32,7 @@ Reset: after the breach. Payout request: closed balance and best day so far. New
 
 ## Costs of being wrong
 Bars overstate fills against ticks; Part A therefore compares bars with bars. Results go to `docs/jx_runs/cfdplus_20261223.txt`.
+
+## Addendum 1 (23 Dec, after Part B/C's first run, before this one)
+Blueberry Prime 100K at sizing 8 passed with every reset policy; "funded reset" is best on 2016-23 (+1). Added: the same account at $200K ($1,462; resets $1,023 / $1,462 / $2,924), same bar,
+resets none and funded; first-payout statistics (information only) for Prime and Flex with the funded reset. FTMO Instant buffer variants (0/5/10%) were added while coding, before any result.
