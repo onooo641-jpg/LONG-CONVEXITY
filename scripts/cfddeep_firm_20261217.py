@@ -43,7 +43,7 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
 
     def new_account():
         st.update(phase=0, bal=0.0, peak=0.0, locked=False, days=0, qd=0, fpd=0, npay=0, best=0.0, start=None, rev=None, live=False,
-                  pd=0, strikes=0, struck=False)
+                  pd=0, strikes=0, struck=False, paid=0.0)
 
     new_account()
     buys, pays = 1, 0
@@ -65,6 +65,14 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
 
     def pay(when):
         nonlocal pays
+        if fu.get("paid_hwm"):         # CFDOTHER (Vanta): a reward never reduces equity; the same profit is never paid twice
+            amt = st["bal"] - st["paid"]
+            ev.append((when, fu["split"] * amt))
+            st["paid"] = st["bal"]
+            pays += 1
+            st["npay"] += 1
+            st["days"] = 0
+            return
         b = (st["bal"] - fu.get("buffer", 0.0) * size) * fu.get("pay_frac", 1.0)
         caps = fu.get("caps", [])
         amt = min(b, caps[st["npay"]]) if st["npay"] < len(caps) else b
@@ -91,11 +99,11 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
         nonlocal fu, phases
         fu = live["funded"]
         phases = F["evals"] + [fu]
-        st.update(phase=len(phases) - 1, bal=0.0, peak=0.0, locked=False, days=0, qd=0, fpd=0, npay=0, best=0.0, rev=None, live=True)
+        st.update(phase=len(phases) - 1, bal=0.0, peak=0.0, locked=False, days=0, qd=0, fpd=0, npay=0, best=0.0, rev=None, live=True, paid=0.0)
 
     def every_review(now):
         while st["rev"] is not None and st["rev"] <= now:
-            ok = (st["bal"] >= max(fu.get("min_pay", 0.0) * size, 1e-9) and st["days"] >= fu.get("min_days", 0)
+            ok = (st["bal"] - (st["paid"] if fu.get("paid_hwm") else 0.0) >= max(fu.get("min_pay", 0.0) * size, 1e-9) and st["days"] >= fu.get("min_days", 0)
                   and st.get("fpd", 0) >= fu.get("min_pd", 0)      # CFDRESCUE2: funded profitable days (opt-in)
                   and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"]))
             if ok:
@@ -156,6 +164,11 @@ def firm_sim(t, F, lo, hi, cm=1.0, events=False):
                 st.update(phase=st["phase"] + 1, bal=0.0, peak=0.0, locked=False, days=0, best=0.0, pd=0, fpd=0)
                 if F.get("activation"):
                     ev.append((ex[i], -F["activation"]))
+            continue
+        if live and live.get("bal") and not st["live"] and st["bal"] >= live["bal"] * size:   # CFDOTHER: promotion at a profit level
+            if st["bal"] - st["paid"] > 0:
+                pay(ex[i])
+            go_live()
             continue
         if fu["mode"][0] == "ondemand":
             _, qdays, qpct, thr = fu["mode"]
