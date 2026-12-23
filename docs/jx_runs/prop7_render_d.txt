@@ -1,5 +1,9 @@
-r3ind https://finotivefunding.com/trading-symbols: 200, text 18691
-r3ind https://audacity.capital/symbols/: 200, text 10123
-r3wsq https://wsfunded.com/en/faq: 200, text 6307
-r3cmcg https://cmcmarketsfunded.com/get-started/?plan=direct&size=100k&leverage=10: 200, text 744
-wrote prop7_render_r3ind_r3wsq_r3cmcg.json.gz: 4 pages
+bbnews https://help.blueberryfunded.com/en/articles/9715375-do-you-allow-news-trading: 200, text 5241
+bbnews https://help.blueberryfunded.com/en/articles/14070623-1-step-challenge-complete-guide: 200, text 8989
+bbnews https://help.blueberryfunded.com/en/articles/16387829-how-do-payouts-work-on-a-1-step-account: 200, text 3208
+bbnews https://help.blueberryfunded.com/en/collections/15062035-news-compliance: 200, text 908
+fxnews https://fxify.com/faqs/?s=news: 404, text 564
+fxnews https://fxify.com/faqs/all-faqs/can-i-trade-during-news/: 404, text 564
+fxnews https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-can-i-trade-news/: 404, text 564
+fxnews https://fxify.com/pass-now-pay-later/: 200, text 6498
+wrote prop7_render_bbnews_fxnews.json.gz: 8 pages
