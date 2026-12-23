@@ -86,3 +86,8 @@ Batch 29 re-prices Ability One + consistency guard and the Ability Challenge 2-S
   At RF 0.5% a winning day is about 4% of size, under the 5% guard, so the EA needs no new day-cap code.
 - Audacity Ability Challenge 2-Step, sizing 40: FAIL C2 (NQ 2013-15 −$505) at the grid's best cell.
 - Context (not the verdict): a flat 1%/1% risk gives $2,958 on ticks; the pass depends on the 2%/0.5% split.
+
+## Addendum M (before running): Audacity index commission
+Jx found $10/lot round trip for indices on Ability One (PropFirmMatch profile, third-party; two other third-party sites say
+$6; Audacity's own schedule unread). Re-run the batch 29 Stage B at the same risks (ER 2% / RF 0.5%) with
+`CFDF5_COMM_USD=10` (verdict, conservative) and `CFDF5_COMM_USD=6` (context). Bar C4 on ticks ($10K, ratio 2).
