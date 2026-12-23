@@ -1,0 +1,51 @@
+CFDRESCUE Part A: 15 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Eleonex Static Flex 2-Step 100K lev4                           1.00% -> 0.50%/0.50% |    3,037   12,248   14,101     429   32.9    7,208    9,892 | PASS (flagged)
+Eleonex Static Flex 2-Step 100K lev12                          1.00% -> 1.00%/0.50% |    4,479   14,849   19,055   1,287   14.8    7,248   14,325 | SIMILAR (flagged)
+Eleonex Static Prime 2-Step 75K lev4                           1.00% -> 1.00%/0.50% |    3,261   12,219   11,940     380   31.4    6,510    7,843 | PASS (flagged)
+Eleonex Static Prime 2-Step 75K lev12                          1.00% -> 2.00%/0.50% |    7,181   14,205   15,791   1,140   13.9    8,700   13,388 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev4                                   1.00% -> 1.50%/0.50% |   10,981   25,606   29,137   1,472   19.8   16,516   22,665 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev4 8+4                               1.00% -> 1.50%/0.50% |   17,530   20,045   30,175   1,104   27.3   12,969   23,994 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev12                                  1.00% -> 1.50%/0.75% |   31,772   71,385   67,475   3,312   20.4   36,440   62,435 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev12 8+4                              1.00% -> 1.50%/0.75% |   32,686   61,442   54,822   6,256    8.8   29,446   57,116 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev12 list price                       1.00% -> 1.50%/0.75% |   25,238   66,843   63,041   8,289    7.6   30,080   57,037 | SIMILAR (flagged)
+InstFunding 2-Step 100K lev4                                   1.00% -> 1.50%/0.50% |      971   13,761    9,201     840   11.0    5,989   11,530 | FAIL C4 (flagged)
+InstFunding 2-Step 100K lev12                                  1.00% -> 1.00%/1.00% |    9,342   26,039   28,285   1,680   16.8    9,761   20,725 | SIMILAR (flagged)
+InstFunding 1-Step 100K lev4                                   1.00% -> 0.75%/1.25% |    5,316   14,911   12,459   3,100    4.0    2,531    9,865 | PASS (flagged)
+InstFunding 1-Step 100K lev12                                  1.00% -> 2.00%/1.25% |   28,623   52,290   46,044  10,158    4.5   15,686   26,518 | SIMILAR (flagged)
+FirstFundClub Two Step 100K lev4                               1.00% -> 1.00%/0.75% |    1,142   13,014    6,075   2,500    2.4    4,885   10,330 | FAIL C4 (flagged)
+FirstFundClub Two Step 100K lev12                              1.00% -> 1.50%/0.50% |   10,017    6,587   12,851   3,500    3.7     -952   10,125 | FAIL C2 (flagged)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  Eleonex Static Flex 2-Step 100K lev4                              -1,144
+  Eleonex Static Flex 2-Step 100K lev12                                953
+  Eleonex Static Prime 2-Step 75K lev4                                 749
+  Eleonex Static Prime 2-Step 75K lev12                              3,933
+  Hex 2-Step Classic 200K lev4                                       6,035
+  Hex 2-Step Classic 200K lev4 8+4                                   5,609
+  Hex 2-Step Classic 200K lev12                                     27,381
+  Hex 2-Step Classic 200K lev12 8+4                                 15,454
+  Hex 2-Step Classic 200K lev12 list price                          21,574
+  InstFunding 2-Step 100K lev4                                        -589
+  InstFunding 2-Step 100K lev12                                      4,894
+  InstFunding 1-Step 100K lev4                                         840
+  InstFunding 1-Step 100K lev12                                     19,423
+  FirstFundClub Two Step 100K lev4                                  -1,333
+  FirstFundClub Two Step 100K lev12                                  1,547
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  Eleonex Static Flex 2-Step 100K lev4                           real   14,101  flip median    2,579  real pctile 98%
+  Eleonex Static Flex 2-Step 100K lev12                          real   19,055  flip median    6,131  real pctile 99%
+  Eleonex Static Prime 2-Step 75K lev4                           real   11,940  flip median    3,177  real pctile 99%
+  Eleonex Static Prime 2-Step 75K lev12                          real   15,791  flip median    4,995  real pctile 100%
+  Hex 2-Step Classic 200K lev4                                   real   29,137  flip median   12,025  real pctile 94%
+  Hex 2-Step Classic 200K lev4 8+4                               real   30,175  flip median    8,848  real pctile 98%
+  Hex 2-Step Classic 200K lev12                                  real   67,475  flip median   38,102  real pctile 97%
+  Hex 2-Step Classic 200K lev12 8+4                              real   54,822  flip median   33,127  real pctile 91%
+  Hex 2-Step Classic 200K lev12 list price                       real   63,041  flip median   29,769  real pctile 98%
+  InstFunding 2-Step 100K lev12                                  real   28,285  flip median    8,459  real pctile 98%
+  InstFunding 1-Step 100K lev4                                   real   12,459  flip median    3,203  real pctile 95%
+  InstFunding 1-Step 100K lev12                                  real   46,044  flip median   17,503  real pctile 98%
+
+SUMMARY: PASS Eleonex Static Flex 2-Step 100K lev4 ER 0.50% RF 0.50% 14,101/yr, SIMILAR Eleonex Static Flex 2-Step 100K lev12 ER 1.00% RF 0.50% 19,055/yr, PASS Eleonex Static Prime 2-Step 75K lev4 ER 1.00% RF 0.50% 11,940/yr, SIMILAR Eleonex Static Prime 2-Step 75K lev12 ER 2.00% RF 0.50% 15,791/yr, SIMILAR Hex 2-Step Classic 200K lev4 ER 1.50% RF 0.50% 29,137/yr, SIMILAR Hex 2-Step Classic 200K lev4 8+4 ER 1.50% RF 0.50% 30,175/yr, SIMILAR Hex 2-Step Classic 200K lev12 ER 1.50% RF 0.75% 67,475/yr, SIMILAR Hex 2-Step Classic 200K lev12 8+4 ER 1.50% RF 0.75% 54,822/yr, SIMILAR Hex 2-Step Classic 200K lev12 list price ER 1.50% RF 0.75% 63,041/yr, SIMILAR InstFunding 2-Step 100K lev12 ER 1.00% RF 1.00% 28,285/yr, PASS InstFunding 1-Step 100K lev4 ER 0.75% RF 1.25% 12,459/yr, SIMILAR InstFunding 1-Step 100K lev12 ER 2.00% RF 1.25% 46,044/yr  (15 programs, 375 cells searched)

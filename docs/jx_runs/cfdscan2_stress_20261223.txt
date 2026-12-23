@@ -1,0 +1,110 @@
+  Eleonex Static Flex 2-Step 100K lev4     S0 none                  10,966   12,248    3,037  cash    858  bought  4 payouts 11 biggest   8,669 (26%)  pass
+  Eleonex Static Flex 2-Step 100K lev4     S1 +1 pt                  6,126    6,547     -686  cash  1,287  bought  6 payouts  7 biggest   7,005 (35%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S2 +2 pt                  5,526    3,839   -1,086  cash  1,287  bought  5 payouts  4 biggest   6,856 (38%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S3 $6/lot                   605   -1,002   -3,345  cash  1,716  bought  8 payouts  2 biggest   4,737 (92%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S4 payout <= 10%         10,733   12,248    3,037  cash    858  bought  4 payouts 11 biggest   8,000 (25%)  pass
+  Eleonex Static Flex 2-Step 100K lev4     S5 payout <= 5%           7,947   10,088    2,252  cash    858  bought  4 payouts 11 biggest   4,000 (16%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S6 payout <= $10K        10,733   12,248    3,037  cash    858  bought  4 payouts 11 biggest   8,000 (25%)  pass
+  Eleonex Static Flex 2-Step 100K lev4     S7 80% split              9,558   10,664    2,615  cash    858  bought  4 payouts 11 biggest   7,585 (26%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S8 funded 3% trailing      -911   -1,288   -1,029  cash  2,574  bought  6 payouts  0 biggest       0 (0%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S9 one payout only        2,051    2,514    1,307  cash  1,287  bought  7 payouts  6 biggest   5,718 (64%)  fail
+  Eleonex Static Flex 2-Step 100K lev4     S10 +2 pt and <= 5%       3,585    3,601   -1,086  cash  1,287  bought  5 payouts  4 biggest   4,000 (32%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S0 none                   9,033   14,849    4,479  cash  2,574  bought 13 payouts 10 biggest   7,180 (23%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S1 +1 pt                 13,394   12,387      738  cash  2,145  bought 11 payouts 14 biggest   8,141 (19%)  pass
+  Eleonex Static Flex 2-Step 100K lev12    S2 +2 pt                 10,040    8,511     -450  cash  2,145  bought 11 payouts 13 biggest   7,991 (24%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S3 $6/lot                 1,606    1,736   -7,092  cash  5,577  bought 22 payouts  5 biggest   5,107 (36%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S4 payout <= 10%          9,033   14,849    4,062  cash  2,574  bought 13 payouts 10 biggest   7,180 (23%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S5 payout <= 5%           6,833   12,759    3,275  cash  2,574  bought 13 payouts 10 biggest   4,000 (16%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S6 payout <= $10K         9,033   14,849    4,062  cash  2,574  bought 13 payouts 10 biggest   7,180 (23%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S7 80% split              7,699   12,887    3,771  cash  2,574  bought 13 payouts 10 biggest   6,282 (23%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S8 funded 3% trailing    -3,492   -3,434   -3,345  cash  9,867  bought 23 payouts  0 biggest       0 (0%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S9 one payout only        1,623    1,979    1,975  cash  3,003  bought 18 payouts  6 biggest   5,993 (48%)  fail
+  Eleonex Static Flex 2-Step 100K lev12    S10 +2 pt and <= 5%       8,260    7,228   -1,762  cash  2,145  bought 11 payouts 13 biggest   4,000 (14%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S0 none                   9,778   12,219    3,261  cash    760  bought  4 payouts 17 biggest   5,762 (19%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S1 +1 pt                  7,742    8,834      442  cash    760  bought  4 payouts 10 biggest   5,823 (25%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S2 +2 pt                  6,438    6,672     -288  cash    760  bought  4 payouts  9 biggest   6,067 (30%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S3 $6/lot                 1,305    1,234   -2,963  cash  1,900  bought 10 payouts  3 biggest   4,413 (58%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S4 payout <= 10%          9,778   12,219    3,261  cash    760  bought  4 payouts 17 biggest   5,762 (19%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S5 payout <= 5%           8,213   10,034    2,455  cash    760  bought  4 payouts 17 biggest   3,000 (12%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S6 payout <= $10K         9,778   12,219    3,261  cash    760  bought  4 payouts 17 biggest   5,762 (19%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S7 80% split              8,522   10,676    2,826  cash    760  bought  4 payouts 17 biggest   5,042 (19%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S8 funded 3% trailing    -1,076   -1,901     -586  cash  3,040  bought  8 payouts  0 biggest       0 (0%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S9 one payout only        2,039    3,637    2,015  cash    760  bought  7 payouts  6 biggest   3,414 (40%)  fail
+  Eleonex Static Prime 2-Step 75K lev4     S10 +2 pt and <= 5%       5,004    5,814     -389  cash    760  bought  4 payouts  9 biggest   3,000 (19%)  fail
+  Eleonex Static Prime 2-Step 75K lev12    S0 none                  13,559   14,205    7,181  cash  1,520  bought  8 payouts 18 biggest   6,531 (16%)  pass
+  Eleonex Static Prime 2-Step 75K lev12    S1 +1 pt                 10,260   10,937      739  cash  1,520  bought  8 payouts 14 biggest   6,106 (19%)  pass
+  Eleonex Static Prime 2-Step 75K lev12    S2 +2 pt                  9,516   10,196   -1,183  cash  2,280  bought 12 payouts 14 biggest   5,993 (19%)  fail
+  Eleonex Static Prime 2-Step 75K lev12    S3 $6/lot                 3,033     -813   -7,659  cash  3,040  bought 20 payouts  8 biggest   4,809 (29%)  fail
+  Eleonex Static Prime 2-Step 75K lev12    S4 payout <= 10%         13,374   14,023    7,181  cash  1,520  bought  8 payouts 18 biggest   6,000 (14%)  pass
+  Eleonex Static Prime 2-Step 75K lev12    S5 payout <= 5%           9,122   10,816    5,220  cash  1,520  bought  8 payouts 18 biggest   3,000 (10%)  fail
+  Eleonex Static Prime 2-Step 75K lev12    S6 payout <= $10K        13,559   14,205    7,181  cash  1,520  bought  8 payouts 18 biggest   6,531 (16%)  pass
+  Eleonex Static Prime 2-Step 75K lev12    S7 80% split             11,765   12,398    6,208  cash  1,520  bought  8 payouts 18 biggest   5,714 (16%)  pass
+  Eleonex Static Prime 2-Step 75K lev12    S8 funded 3% trailing    -4,707   -4,563   -4,102  cash 13,300  bought 35 payouts  0 biggest       0 (0%)  fail
+  Eleonex Static Prime 2-Step 75K lev12    S9 one payout only        4,226    3,794    1,862  cash  3,420  bought 21 payouts 12 biggest   5,625 (28%)  fail
+  Eleonex Static Prime 2-Step 75K lev12    S10 +2 pt and <= 5%       7,341    8,582   -2,303  cash  2,280  bought 12 payouts 14 biggest   3,000 (12%)  fail
+  Hex 2-Step Classic 200K lev4             S0 none                  23,336   30,342    9,642  cash  1,472  bought  9 payouts  9 biggest  17,286 (25%)  pass
+  Hex 2-Step Classic 200K lev4             S1 +1 pt                 16,779   26,699    4,255  cash  1,472  bought 10 payouts  6 biggest  13,011 (25%)  pass
+  Hex 2-Step Classic 200K lev4             S2 +2 pt                 21,442   24,714    2,207  cash  1,104  bought  9 payouts  8 biggest  17,637 (27%)  pass
+  Hex 2-Step Classic 200K lev4             S3 $6/lot                 8,703   10,338   -3,088  cash  2,208  bought 15 payouts  4 biggest  14,491 (48%)  fail
+  Hex 2-Step Classic 200K lev4             S4 payout <= 10%         23,336   30,342    9,642  cash  1,472  bought  9 payouts  9 biggest  17,286 (25%)  pass
+  Hex 2-Step Classic 200K lev4             S5 payout <= 5%          20,319   26,714    8,187  cash  1,472  bought  9 payouts  9 biggest   9,000 (15%)  pass
+  Hex 2-Step Classic 200K lev4             S6 payout <= $10K        20,319   26,714    8,187  cash  1,472  bought  9 payouts  9 biggest   9,000 (15%)  pass
+  Hex 2-Step Classic 200K lev4             S7 80% split             17,893   23,277    7,225  cash  1,472  bought  9 payouts  9 biggest  13,444 (25%)  pass
+  Hex 2-Step Classic 200K lev4             S8 funded 3% trailing    -2,475   -3,805   -1,075  cash  6,992  bought 19 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev4             S9 one payout only        5,121   13,270    3,025  cash  1,840  bought 13 payouts  4 biggest   7,950 (41%)  fail
+  Hex 2-Step Classic 200K lev4             S10 +2 pt and <= 5%      18,414   23,148    1,945  cash  1,104  bought  9 payouts  8 biggest   9,000 (16%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S0 none                  14,341   31,126   10,938  cash  2,208  bought 12 payouts  5 biggest  16,016 (35%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S1 +1 pt                 19,702   21,179    4,472  cash  1,840  bought 12 payouts 11 biggest  13,011 (21%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S2 +2 pt                 13,594   20,854      694  cash  1,472  bought 11 payouts  9 biggest  15,507 (36%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S3 $6/lot                 5,441   10,385   -4,203  cash  4,048  bought 16 payouts  2 biggest  13,240 (62%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S4 payout <= 10%         14,341   31,126   10,938  cash  2,208  bought 12 payouts  5 biggest  16,016 (35%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S5 payout <= 5%          11,357   28,004   10,134  cash  2,208  bought 12 payouts  5 biggest   9,000 (24%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S6 payout <= $10K        11,357   28,004   10,134  cash  2,208  bought 12 payouts  5 biggest   9,000 (24%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S7 80% split             10,812   23,914    8,217  cash  2,208  bought 12 payouts  5 biggest  12,457 (35%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S8 funded 3% trailing    -2,475   -3,314   -1,766  cash  6,992  bought 19 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S9 one payout only        1,944    4,676    1,984  cash  1,840  bought 12 payouts  2 biggest   7,950 (80%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S10 +2 pt and <= 5%      11,091   19,792      694  cash  1,472  bought 11 payouts  9 biggest   9,000 (25%)  pass
+  Hex 2-Step Classic 200K lev12            S0 none                  63,936   71,385   31,772  cash  3,312  bought 26 payouts 21 biggest  24,648 (13%)  pass
+  Hex 2-Step Classic 200K lev12            S1 +1 pt                 52,249   75,724   25,341  cash  5,152  bought 32 payouts 17 biggest  23,619 (15%)  pass
+  Hex 2-Step Classic 200K lev12            S2 +2 pt                 49,833   45,115    9,440  cash  5,520  bought 37 payouts 19 biggest  23,645 (15%)  pass
+  Hex 2-Step Classic 200K lev12            S3 $6/lot                24,906   38,594   -3,927  cash  7,728  bought 54 payouts  6 biggest  21,219 (23%)  fail
+  Hex 2-Step Classic 200K lev12            S4 payout <= 10%         60,342   71,213   28,141  cash  3,312  bought 26 payouts 21 biggest  18,000 (10%)  pass
+  Hex 2-Step Classic 200K lev12            S5 payout <= 5%          43,440   53,521   16,013  cash  3,312  bought 26 payouts 21 biggest   9,000 (7%)  pass
+  Hex 2-Step Classic 200K lev12            S6 payout <= $10K        43,440   53,521   16,013  cash  3,312  bought 26 payouts 21 biggest   9,000 (7%)  pass
+  Hex 2-Step Classic 200K lev12            S7 80% split             48,987   54,850   23,745  cash  3,312  bought 26 payouts 21 biggest  19,170 (13%)  pass
+  Hex 2-Step Classic 200K lev12            S8 funded 3% trailing    -9,117   -8,838   -8,387  cash 25,760  bought 70 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev12            S9 one payout only       20,508   24,516   26,415  cash  4,416  bought 47 payouts 10 biggest  19,593 (26%)  pass
+  Hex 2-Step Classic 200K lev12            S10 +2 pt and <= 5%      34,094   37,785    3,322  cash  5,520  bought 37 payouts 19 biggest   9,000 (8%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S0 none                  50,190   61,442   32,686  cash  6,256  bought 35 payouts 15 biggest  24,099 (15%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S1 +1 pt                 46,886   42,589   20,665  cash  7,360  bought 35 payouts 14 biggest  23,619 (16%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S2 +2 pt                 43,428   45,093   11,730  cash  6,992  bought 38 payouts 11 biggest  23,139 (17%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S3 $6/lot                24,649   24,674   -6,969  cash  8,464  bought 56 payouts  6 biggest  21,219 (23%)  fail
+  Hex 2-Step Classic 200K lev12 8+4        S4 payout <= 10%         45,153   59,989   28,213  cash  6,256  bought 35 payouts 15 biggest  18,000 (13%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S5 payout <= 5%          28,056   43,276   16,725  cash  6,256  bought 35 payouts 15 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S6 payout <= $10K        28,056   43,276   16,725  cash  6,256  bought 35 payouts 15 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S7 80% split             38,038   47,009   24,537  cash  6,256  bought 35 payouts 15 biggest  18,744 (15%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S8 funded 3% trailing    -8,857   -8,470   -7,872  cash 25,024  bought 68 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev12 8+4        S9 one payout only       17,443   32,951   13,089  cash  6,992  bought 54 payouts  9 biggest  19,593 (28%)  pass
+  Hex 2-Step Classic 200K lev12 8+4        S10 +2 pt and <= 5%      23,379   34,801    3,173  cash  6,992  bought 38 payouts 11 biggest   9,000 (11%)  pass
+  Hex 2-Step Classic 200K lev12 list price S0 none                  58,923   66,843   25,238  cash  8,289  bought 26 payouts 21 biggest  24,648 (13%)  pass
+  Hex 2-Step Classic 200K lev12 list price S1 +1 pt                 46,080   70,273   17,392  cash 12,894  bought 32 payouts 17 biggest  23,619 (15%)  pass
+  Hex 2-Step Classic 200K lev12 list price S2 +2 pt                 42,699   38,937     -808  cash 13,815  bought 37 payouts 19 biggest  23,645 (15%)  fail
+  Hex 2-Step Classic 200K lev12 list price S3 $6/lot                14,496   30,236  -20,953  cash 19,341  bought 54 payouts  6 biggest  21,219 (23%)  fail
+  Hex 2-Step Classic 200K lev12 list price S4 payout <= 10%         55,329   66,670   21,607  cash  8,289  bought 26 payouts 21 biggest  18,000 (10%)  pass
+  Hex 2-Step Classic 200K lev12 list price S5 payout <= 5%          38,427   48,978    9,479  cash  8,289  bought 26 payouts 21 biggest   9,000 (7%)  pass
+  Hex 2-Step Classic 200K lev12 list price S6 payout <= $10K        38,427   48,978    9,479  cash  8,289  bought 26 payouts 21 biggest   9,000 (7%)  pass
+  Hex 2-Step Classic 200K lev12 list price S7 80% split             43,974   50,308   17,212  cash  8,289  bought 26 payouts 21 biggest  19,170 (13%)  pass
+  Hex 2-Step Classic 200K lev12 list price S8 funded 3% trailing   -22,818  -22,119  -20,990  cash 64,470  bought 70 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev12 list price S9 one payout only       11,447   15,795   17,159  cash 11,684  bought 47 payouts 10 biggest  19,593 (26%)  fail
+  Hex 2-Step Classic 200K lev12 list price S10 +2 pt and <= 5%      26,960   31,608   -7,020  cash 13,815  bought 37 payouts 19 biggest   9,000 (8%)  fail
+  InstFunding 2-Step 100K lev12            S0 none                  18,330   26,039    9,342  cash  3,360  bought 19 payouts  9 biggest  11,947 (20%)  pass
+  InstFunding 2-Step 100K lev12            S1 +1 pt                 16,280   16,256    1,998  cash  2,520  bought 19 payouts 10 biggest  14,133 (26%)  pass
+  InstFunding 2-Step 100K lev12            S2 +2 pt                 15,804    9,089   -1,163  cash  3,780  bought 21 payouts 10 biggest  15,983 (30%)  fail
+  InstFunding 2-Step 100K lev12            S3 $6/lot                 9,429    5,240   -6,537  cash  5,880  bought 24 payouts  5 biggest  14,787 (40%)  fail
+  InstFunding 2-Step 100K lev12            S4 payout <= 10%         15,697   23,685    7,668  cash  3,360  bought 19 payouts  9 biggest   8,000 (15%)  pass
+  InstFunding 2-Step 100K lev12            S5 payout <= 5%           8,436   16,263    4,757  cash  3,360  bought 19 payouts  9 biggest   4,000 (12%)  fail
+  InstFunding 2-Step 100K lev12            S6 payout <= $10K        15,697   23,685    7,668  cash  3,360  bought 19 payouts  9 biggest   8,000 (15%)  pass
+  InstFunding 2-Step 100K lev12            S7 80% split             15,691   22,542    7,844  cash  3,360  bought 19 payouts  9 biggest  10,454 (20%)  pass
+  InstFunding 2-Step 100K lev12            S8 funded 3% trailing    -3,865   -3,222   -3,694  cash 10,920  bought 26 payouts  0 biggest       0 (0%)  fail
+  InstFunding 2-Step 100K lev12            S9 one payout only        5,088    6,863    4,047  cash  3,780  bought 23 payouts  4 biggest   6,967 (29%)  fail
+  InstFunding 2-Step 100K lev12            S10 +2 pt and <= 5%       6,622    5,386   -3,019  cash  3,780  bought 21 payouts 10 biggest   4,000 (14%)  fail

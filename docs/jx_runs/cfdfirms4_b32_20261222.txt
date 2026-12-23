@@ -1,0 +1,45 @@
+CFDFIRMS3: 15 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: Eleonex Static Flex 2-Step 100K lev4 (lev 4, risk 1.00%); Eleonex Static Flex 2-Step 100K lev12 (lev 12, risk 1.00%); Eleonex Static Prime 2-Step 75K lev4 (lev 4, risk 1.00%); Eleonex Static Prime 2-Step 75K lev12 (lev 12, risk 1.00%); Hex 2-Step Classic 200K lev4 (lev 4, risk 1.00%); Hex 2-Step Classic 200K lev4 8+4 (lev 4, risk 1.00%); Hex 2-Step Classic 200K lev12 (lev 12, risk 1.00%); Hex 2-Step Classic 200K lev12 8+4 (lev 12, risk 1.00%); Hex 2-Step Classic 200K lev12 list price (lev 12, risk 1.00%); InstFunding 2-Step 100K lev4 (lev 4, risk 1.00%); InstFunding 2-Step 100K lev12 (lev 12, risk 1.00%); InstFunding 1-Step 100K lev4 (lev 4, risk 1.00%); InstFunding 1-Step 100K lev12 (lev 12, risk 1.00%); FirstFundClub Two Step 100K lev4 (lev 4, risk 1.00%); FirstFundClub Two Step 100K lev12 (lev 12, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Eleonex Static Flex 2-Step 100K lev4                        ORB585 f0.2   k8  |    3,522   17,918    8,086   2,145    3.8       17    3,608 | FAIL C4 (flagged)
+Eleonex Static Flex 2-Step 100K lev12                       ORB615 f0.15  k3  |    6,603   12,034    4,225   1,716    2.5    1,777    1,777 | FAIL C4 (flagged)
+Eleonex Static Prime 2-Step 75K lev4                        ORB585 f0.15  k8  |   10,936   26,648    5,278   2,280    2.3      679    4,416 | FAIL C4 (flagged)
+Eleonex Static Prime 2-Step 75K lev12                       ORB615 f0.15  k3  |    7,467   12,951    4,912   1,520    3.2    3,230    1,553 | FAIL C4 (flagged)
+Hex 2-Step Classic 200K lev4                                 OD575 f0.15  k6  |   15,623   26,803   30,233   2,208   13.7   18,496   24,840 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev4 8+4                             OD575 f0.1   k8  |   18,521   16,900   30,493   1,104   27.6   12,928   19,313 | SIMILAR (flagged)
+Hex 2-Step Classic 200K lev12                               ODF615 f0.1   k8  |   38,367   36,831    9,997   6,624    1.5   48,456    7,285 | FAIL C4 (flagged)
+Hex 2-Step Classic 200K lev12 8+4                           ODF615 f0.125 k6  |   26,328   31,550   -3,264  12,440   -0.3   41,774    5,200 | FAIL C4 (flagged)
+Hex 2-Step Classic 200K lev12 list price                    ORB615 f0.15  k3  |   18,401   30,830    7,117   9,210    0.8    3,793    3,887 | FAIL C4 (flagged)
+InstFunding 2-Step 100K lev4                                ORB585 f0.2   k6  |    2,540   17,356    3,521   2,520    1.4   -1,401    2,850 | FAIL C2,C4 (flagged)
+InstFunding 2-Step 100K lev12                                OD575 f0.125 k8  |    9,342   26,039   28,285   1,680   16.8    9,761   20,725 | SIMILAR (flagged)
+InstFunding 1-Step 100K lev4                                ORB585 f0.15  k6  |    9,316   25,937      729   5,423    0.1    3,164    1,355 | FAIL C4 (flagged)
+InstFunding 1-Step 100K lev12                                OD615 f0.075 k8  |   11,536   15,767    4,053  11,160    0.4   17,019     -821 | FAIL C3,C4 (flagged)
+FirstFundClub Two Step 100K lev4                            ORB585 f0.2   k8  |    5,341   12,264    2,543   4,500    0.6     -401    2,388 | FAIL C2,C4 (flagged)
+FirstFundClub Two Step 100K lev12                            OD575 f0.1   k6  |    6,082    5,704   12,599   3,000    4.2   -1,824    2,248 | FAIL C2 (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  Hex 2-Step Classic 200K lev4                                28.7   6.7   5.4   5.1  14.8  28.7  17.3  17.3  49.3  -1.5  -1.8   losing years 2
+  Hex 2-Step Classic 200K lev4 8+4                            41.5  -0.4  15.0  29.3   6.4  14.0  44.3   8.0  36.0   4.4  -0.9   losing years 2
+  InstFunding 2-Step 100K lev12                               -0.5  11.4  16.9   4.1  15.5  35.4  24.3  11.2  40.4  12.0  -3.6   losing years 2
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  Hex 2-Step Classic 200K lev4                               f0.15 k6 5,720; f0.125 k6 577; f0.2 k6 -2,082; f0.15 k4 -1,520; f0.15 k8 -1,807
+  Hex 2-Step Classic 200K lev4 8+4                           f0.1 k8 4,673; f0.075 k8 -1,103; f0.125 k8 3,317; f0.1 k6 -213
+  InstFunding 2-Step 100K lev12                              f0.125 k8 4,894; f0.1 k8 3,386; f0.15 k8 -1,387; f0.125 k6 -921
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  Hex 2-Step Classic 200K lev4                               real   30,233  flip median   14,505  real pctile 89%
+  Hex 2-Step Classic 200K lev4 8+4                           real   30,493  flip median    8,481  real pctile 98%
+  InstFunding 2-Step 100K lev12                              real   28,285  flip median    8,459  real pctile 98%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR Hex 2-Step Classic 200K lev4 8+4                             30,493 cash  1,104 ratio  27.6 fee   368  flagged
+  SIMILAR Hex 2-Step Classic 200K lev4                                 30,233 cash  2,208 ratio  13.7 fee   368  flagged
+  SIMILAR InstFunding 2-Step 100K lev12                                28,285 cash  1,680 ratio  16.8 fee   420  flagged
+  FAIL (12): FirstFundClub Two Step 100K lev12 C2; Hex 2-Step Classic 200K lev12 C4; Eleonex Static Flex 2-Step 100K lev4 C4; Hex 2-Step Classic 200K lev12 list price C4; Eleonex Static Prime 2-Step 75K lev4 C4; Eleonex Static Prime 2-Step 75K lev12 C4; Eleonex Static Flex 2-Step 100K lev12 C4; InstFunding 1-Step 100K lev12 C3,C4; InstFunding 2-Step 100K lev4 C2,C4; FirstFundClub Two Step 100K lev4 C2,C4; InstFunding 1-Step 100K lev4 C4; Hex 2-Step Classic 200K lev12 8+4 C4
+
+Counts: SIMILAR 3, PASS 0, FAIL 12 of 15

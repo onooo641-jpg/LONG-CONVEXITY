@@ -1,0 +1,15 @@
+Eleonex Static Flex 2-Step 100K lev4|0.005|0.005
+Eleonex Static Flex 2-Step 100K lev12|0.01|0.005
+Eleonex Static Prime 2-Step 75K lev4|0.01|0.005
+Eleonex Static Prime 2-Step 75K lev12|0.02|0.005
+Hex 2-Step Classic 200K lev4|0.015|0.005
+Hex 2-Step Classic 200K lev4 8+4|0.015|0.005
+Hex 2-Step Classic 200K lev12|0.015|0.0075
+Hex 2-Step Classic 200K lev12 8+4|0.015|0.0075
+Hex 2-Step Classic 200K lev12 list price|0.015|0.0075
+InstFunding 2-Step 100K lev4|0.015|0.005
+InstFunding 2-Step 100K lev12|0.01|0.01
+InstFunding 1-Step 100K lev4|0.0075|0.0125
+InstFunding 1-Step 100K lev12|0.02|0.0125
+FirstFundClub Two Step 100K lev4|0.01|0.0075
+FirstFundClub Two Step 100K lev12|0.015|0.005

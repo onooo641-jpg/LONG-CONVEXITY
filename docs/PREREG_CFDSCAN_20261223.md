@@ -35,3 +35,6 @@ Found by comparing 294 names in saved directories with this repo. Sites can't be
 | Institutional Funding 1-Step 100K | $620 (R) | 10% | 4% / 6% | same | same |
 | First Fund Club Two Step 100K | $500 assumed | 10% + 5% (O) | 4% / 8% (O) | first any time then every 30 days (R), 75% (R) | own strategies allowed (R); cap unpublished |
 Sizing 4 and 12. Same pass bar. Ticks then the stress S0-S10 of `scripts/cfdpap_20261223.py` for any candidate.
+
+## Addendum C (written before running): Hex at its real index leverage
+PropFirmMap: Hex indices 1:20 in the challenge, **1:10 funded**, $0 index commission. So sizing 8 (challenge) / 4 (funded). The lev12 rows are void for Hex. Risks: 1.5% challenge; funded 0.5% (as lev4) and 0.75%. Setting: the bot's (OD575 f0.125 k8). Prices $368 and $921; targets 6+4 and 8+4. Stress S0-S10 as before; the decision row is S10 (+2 points and payouts <= 5%).

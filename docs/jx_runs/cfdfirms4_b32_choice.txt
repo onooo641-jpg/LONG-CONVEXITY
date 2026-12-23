@@ -1,0 +1,15 @@
+Eleonex Static Flex 2-Step 100K lev4|ORB|585|0.2|8
+Eleonex Static Flex 2-Step 100K lev12|ORB|615|0.15|3
+Eleonex Static Prime 2-Step 75K lev4|ORB|585|0.15|8
+Eleonex Static Prime 2-Step 75K lev12|ORB|615|0.15|3
+Hex 2-Step Classic 200K lev4|OD|575|0.15|6
+Hex 2-Step Classic 200K lev4 8+4|OD|575|0.1|8
+Hex 2-Step Classic 200K lev12|ODF|615|0.1|8
+Hex 2-Step Classic 200K lev12 8+4|ODF|615|0.125|6
+Hex 2-Step Classic 200K lev12 list price|ORB|615|0.15|3
+InstFunding 2-Step 100K lev4|ORB|585|0.2|6
+InstFunding 2-Step 100K lev12|OD|575|0.125|8
+InstFunding 1-Step 100K lev4|ORB|585|0.15|6
+InstFunding 1-Step 100K lev12|OD|615|0.075|8
+FirstFundClub Two Step 100K lev4|ORB|585|0.2|8
+FirstFundClub Two Step 100K lev12|OD|575|0.1|6
