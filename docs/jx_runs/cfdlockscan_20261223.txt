@@ -1,0 +1,121 @@
+programs 170; not simulated 0; dropped at Stage 1 53; alive 117
+  dropped: E8 Pro 100K -15,745; BrightFunded 1-Step Daily 100K -56,460; FT+ 1-Step Express 100K -57,055; ThinkCapital Bolt 100K -22,976; CTI 1-Step 100K -8,417; Lark 1-Step Max 100K -13,088; Atlas Instant 100K -16,393; AquaFunded Instant Pro 50K -19,927; TFW Rapid PRO 100K -227,833; FTM 1-Step Nitro 100K -64,714; FTM 2-Step Plus 100K -23,842; WGF 2-Step 100K 2,930; QT Two 100K -22,226; FundedVerse EA 1-Step 25K -2,597; Funded Right Two-Step 100K 2,273; Wilson Blanc Two Step 100K 2,122; Plutus Two-Step 100K [3rd-party] 2,053; Plutus Freedom 100K [3rd-party] -13,949; Propanium Two-Step Prime 100K [fee assumed] -23,551; Propanium Two-Step Prime 100K EOD trail [fee assumed] -44,847; FXIFY Pass Now Pay Later 1-Step 100K -2,174; Foxx 1-Step 100K [flag] -323; XPIPS 2-Step 100K [fee assumed] 3,193; Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port] 1,491; Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port] -4,089; Foxx 1-Step 100K [flag] guard -12,702; NextGen Standard 2-Phase 100K [flag] guard -1,805; Propify 2-Step Flex 100K [fee assumed] guard -5,310; XPIPS 2-Step 100K [fee assumed] guard -7,212; The Prop Trade PayFlex Edge 100K TPT30 guard -1,255; The Prop Trade PayFlex Edge 100K TPT15 guard -2,856; Audacity Ability One 100K official lev40 guard 4,793; ForReal PAP 1-Step 100K lev4 guard -4,489; ForReal PAP 1-Step 100K lev12 guard -11,837; ForReal PAP 1-Step 200K lev4 guard -8,306; ForReal PAP 1-Step 200K lev12 guard -21,897; FundingRock PAYP 200K lev4 guard [needs port] -11,274; FundingRock PAYP 200K lev12 guard [needs port] -17,077; UZO One Step 100K lev4 -2,442; UZO One Step 100K lev4 guard -4,318; UZO One Step 100K lev24 -19,993; UZO One Step 100K lev24 guard -20,860; UZO Two Step 100K lev4 298; UZO Two Step 100K lev4 guard -1,188; UZO Two Step 100K lev24 509; UZO Two Step 100K lev24 guard -3,381; UZO One Step Flex 100K lev4 -6,365; UZO One Step Flex 100K lev24 -39,538; UZO Two Step Flex 100K lev4 -5,955; UZO Two Step Flex 100K lev24 -37,371; Carrot 1-Phase 100K [by hand] -229; Carrot 2-Phase 100K [by hand] -2,167; Atlas Access 200K lev8 4,741
+
+program | risk challenge/funded | 24-26 mean +0 / +1 / +2 (+1 without lock) | lose | cash 50%/90% | 16-23 +1 (without lock) | verdict
+  Hex 2-Step Classic 200K lev12                                  2.0%/1.25% 125,081 113,295 105,269 ( 71,308)   0%  4,134/ 6,992  87,625 ( 49,666)  PASS
+  Hex 2-Step Classic 200K lev12 list price                       2.0%/1.25% 116,997 104,703  96,276 ( 60,026)   0% 11,052/18,916  77,548 ( 37,592)  PASS
+  Atlas Instant Zero 100K                                        1.0%/1.50% 108,369 104,078  99,485 (104,078)   0%  8,615/13,335  92,645 ( 92,645)  PASS
+  Hex 2-Step Classic 200K lev12 8+4                              2.0%/1.25% 113,210 104,017  95,106 ( 63,139)   0%  4,784/ 8,096  79,492 ( 44,532)  PASS
+  Venus 1-Step 100K                                              2.0%/1.50% 100,757  94,395  88,515 ( 85,886)   0%  2,250/ 3,195  81,771 ( 71,669)  PASS
+  ForReal PAP 1-Step 200K lev12                                  2.0%/1.25%  96,914  87,171  74,106 ( 74,229)   2% 12,365/23,567  57,363 ( 47,854)  PASS
+  Monevis 1-Step 100K                                            2.0%/1.50%  77,635  72,482  63,176 ( 57,690)   0%  6,930/11,093  61,161 ( 46,698)  PASS
+  Atlas 2-Step 200K promo lev8                                   2.0%/1.50%  77,809  69,496  59,873 ( 42,383)   0%  4,041/ 7,229  56,960 ( 28,404)  PASS
+  FunderPro Classic 100K                                         2.0%/1.50%  75,897  68,838  60,205 ( 37,095)   0%  5,929/ 9,217  51,184 ( 27,496)  PASS
+  CMC Funded Classic 100K (reward 5/10)                          2.0%/1.50%  73,849  67,262  62,098 ( 34,724)   0%  4,990/ 7,984  54,764 ( 26,990)  PASS
+  Atlas 2-Step 200K list lev8                                    2.0%/1.50%  75,336  66,819  56,900 ( 39,458)   0%  7,344/13,138  53,608 ( 24,818)  PASS
+  CMC Funded Direct 100K $549                                    2.0%/1.50%  71,674  66,561  59,500 ( 44,076)   0%  8,235/12,627  61,865 ( 44,806)  PASS
+  Funded Squad 1-Step Lite 100K                                  2.0%/1.50%  74,042  65,863  61,567 ( 50,048)   0% 11,664/19,933  52,315 ( 40,062)  PASS
+  CMC Funded Direct 100K                                         2.0%/1.50%  70,188  65,030  57,895 ( 42,422)   0%  8,985/14,108  60,135 ( 43,018)  PASS
+  WSFunded Rapid 100K                                            2.0%/1.50%  65,721  58,527  49,290 ( 45,840)   0% 11,180/17,408  46,197 ( 33,371)  PASS
+  AIFO 2-Step 100K                                               2.0%/1.50%  61,505  56,075  51,702 ( 32,754)   0%  5,462/ 9,025  43,023 ( 23,190)  PASS
+  FundingPips 2-Step Std 100K                                    2.0%/1.50%  60,345  54,849  50,403 ( 31,247)   0%  6,502/10,633  41,562 ( 21,523)  PASS
+  Octo 2-Step 100K                                               2.0%/1.50%  58,043  53,087  48,151 ( 25,821)   0%  8,535/14,124  40,594 ( 18,249)  PASS
+  FTMO 2-Step 100K                                               2.0%/1.50%  57,119  52,898  46,629 ( 26,057)   0%  7,128/11,728  36,196 ( 15,565)  PASS
+  Amadeux 2-Step 100K                                            2.0%/1.50%  55,962  50,901  46,161 ( 22,527)   0%  8,109/13,896  32,424 ( 11,702)  PASS
+  CTI 2-Step 100K                                                2.0%/1.50%  56,848  50,713  43,885 ( 32,739)   0%  7,412/13,725  33,466 ( 19,289)  PASS
+  Alpha Forex Capital Pro One Phase 100K [funded rules assumed]  2.0%/1.50%  54,148  49,911  45,874 ( 40,887)   0%  3,843/ 5,805  48,619 ( 37,811)  PASS
+  Atlas Instant Standard 100K                                    1.0%/1.50%  56,965  49,690  42,065 ( 49,690)   4% 13,335/23,558  31,166 ( 31,166)  PASS
+  Audacity Ability Challenge 2-Step 100K official lev40          2.0%/1.50%  52,531  47,297  42,759 ( 25,255)   0%  5,490/ 8,789  34,187 ( 15,517)  PASS
+  FTMO 1-Step 100K                                               2.0%/1.50%  53,566  46,447  39,619 ( 36,080)   2% 10,980/18,117  35,860 ( 28,767)  PASS
+  FundingRock 2-Step 100K [3rd-party]                            2.0%/1.50%  50,113  45,486  39,419 ( 17,628)   0%  7,105/11,062  34,022 ( 14,297)  PASS
+  FundedChartstead Elite One-Step 100K lev8                      2.0%/1.50%  48,548  45,055  40,720 ( 36,480)   0%  4,200/ 6,600  42,467 ( 33,085)  PASS
+  ForReal PAP 1-Step 100K lev12                                  2.0%/1.25%  48,148  43,247  36,695 ( 36,777)   2%  6,684/12,743  28,346 ( 23,612)  PASS
+  Eightcap 1-Phase 100K                                          2.0%/1.50%  48,951  42,637  36,235 ( 34,326)   2% 11,203/20,495  27,873 ( 18,877)  PASS
+  InstFunding 1-Step 100K lev12                                  2.0%/1.50%  47,616  42,262  35,477 ( 26,218)   2% 12,735/21,700  35,938 ( 24,925)  PASS
+  FundingRock 2-Step 100K list price [3rd-party]                 2.0%/1.50%  46,443  41,712  35,458 ( 13,089)   0% 10,406/16,829  29,767 (  9,426)  PASS
+  Eleonex Static Flex 2-Step 100K lev12                          2.0%/1.50%  47,713  41,640  36,441 ( 20,843)   0%  4,854/ 8,194  27,218 ( 10,336)  PASS
+  Goat 2-Step GOAT 100K                                          2.0%/1.50%  45,135  41,080  36,680 ( 27,417)   0%  5,760/ 8,923  32,970 ( 20,080)  PASS
+  PipFarm Classic 100K                                           2.0%/1.50%  45,229  39,151  32,865 ( 30,950)   0% 12,258/19,649  27,308 ( 19,925)  PASS
+  InstFunding 2-Step 100K lev12                                  2.0%/1.50%  44,304  38,053  34,410 ( 25,039)   0%  5,895/10,601  27,059 ( 14,328)  PASS
+  CMC Funded Classic 100K                                        2.0%/1.50%  38,872  37,151  33,001 ( 13,869)   0%  7,984/12,532  35,237 ( 12,577)  PASS
+  Eleonex Static Prime 2-Step 75K lev12                          2.0%/1.50%  40,378  36,722  33,145 ( 19,774)   0%  3,040/ 5,320  25,098 ( 11,399)  PASS
+  FXIFY 2-Phase Classic 100K                                     2.0%/1.50%  42,901  36,524  29,543 ( 22,455)   4%  9,284/17,970  18,407 (  7,951)  PASS
+  Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]       2.0%/1.50%  40,218  36,466  32,552 ( 21,687)   1%  3,192/ 5,187  29,682 ( 16,191)  PASS
+  Hyper Funding Downforce Pro 2-Step 100K [3rd-party]            2.0%/1.50%  38,273  36,039  32,058 ( 23,894)   0%  4,491/ 7,984  31,713 ( 19,059)  PASS
+  Moneta 2-Step 100K [fee assumed, 3rd-party]                    2.0%/1.25%  39,419  35,202  31,477 ( 21,921)   1%  6,986/13,232  24,212 ( 12,260)  PASS
+  Goat 1-Step 100K                                               2.0%/1.25%  39,846  34,668  29,307 ( 25,054)   1% 11,912/19,079  29,152 ( 19,951)  PASS
+  Atlas 2-Step 100K promo lev8                                   2.0%/1.50%  38,773  34,606  29,779 ( 21,036)   0%  2,196/ 3,928  28,302 ( 14,012)  PASS
+  InstFunding Standard 2-Step 100K lev12                         2.0%/1.50%  38,585  34,019  29,972 ( 17,818)   0%  6,050/11,368  22,761 (  8,156)  PASS
+  Atlas 1-Step 100K lev8                                         2.0%/1.50%  38,205  33,919  30,310 ( 27,492)   2%  6,202/10,189  32,313 ( 21,535)  PASS
+  Atlas 2-Step 100K list lev8                                    2.0%/1.50%  37,432  33,154  28,166 ( 19,450)   0%  3,987/ 7,132  26,484 ( 12,067)  PASS
+  The Funded Pro 2-Step 100K [3rd-party]                         2.0%/1.50%  36,433  33,020  29,132 ( 21,609)   1%  3,375/ 6,000  28,490 ( 16,350)  PASS
+  Investabl Pro 50K                                              2.0%/1.50%  34,462  32,673  29,883 ( 22,831)   0%  6,588/10,455  22,859 ( 17,115)  PASS
+  Hex 2-Step Classic 200K lev4                                   2.0%/1.25%  37,567  32,557  28,146 ( 23,826)   1%  2,208/ 3,680  32,266 ( 21,453)  PASS
+  FirstFundClub Two Step 100K lev12                              2.0%/1.50%  37,125  32,132  27,120 ( 16,971)   4%  9,500/18,100  20,843 (  7,673)  PASS
+  InstFunding Institutional 2-Step 100K lev12                    2.0%/1.50%  34,898  31,253  28,150 ( 18,022)   1%  5,460/ 9,652  21,974 (  9,213)  PASS
+  Minta 2-Step 100K [3rd-party]                                  2.0%/1.50%  32,859  29,125  25,224 ( 18,161)   0%  4,890/ 8,313  24,422 ( 12,844)  PASS
+  FXC Funded Two Phase 100K                                      2.0%/1.25%  32,219  28,453  24,892 ( 16,640)   1%  5,184/ 8,748  19,785 ( 11,769)  PASS
+  Dolvero 2-Step 100K lev8                                       1.5%/1.50%  32,449  28,294  25,079 ( 17,332)   1%  4,941/ 8,627  22,587 ( 11,641)  PASS
+  Audacity Ability Challenge 2-Step 100K official                2.0%/1.50%  30,205  26,342  23,246 ( 16,450)   1%  4,392/ 6,588  21,872 ( 11,271)  PASS
+  Blueberry 1-Step Classic 100K official lev8                    2.0%/1.25%  29,433  26,301  22,922 ( 19,155)   2%  9,604/15,132  24,633 ( 13,555)  PASS
+  Hex 2-Step Classic 200K lev4 8+4                               1.5%/1.25%  30,630  26,119  22,395 ( 19,755)   2%  2,208/ 4,085  26,412 ( 18,060)  PASS
+  Blueberry 1-Step Classic 100K official lev8 pd                 2.0%/1.25%  28,534  25,908  22,297 ( 19,025)   2%  9,680/15,470  24,040 ( 13,035)  PASS
+  Atlas 2-Step 200K promo lev4                                   1.5%/1.50%  30,223  25,676  21,758 ( 20,886)   3%  2,245/ 3,637  24,350 ( 17,059)  PASS
+  Atlas 2-Step 200K list lev4                                    1.5%/1.50%  29,411  24,753  20,730 ( 19,989)   6%  4,080/ 6,610  22,950 ( 15,666)  PASS
+  ForexFundsFlow 2-Step 100K lev8                                2.0%/1.50%  27,975  24,399  22,201 ( 16,465)   1%  3,850/ 7,150  21,720 ( 12,509)  PASS
+  TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]          2.0%/1.00%  26,760  24,222  21,884 ( 16,340)   0%  5,850/ 9,368  15,050 (  8,816)  PASS
+  FXIFY PNPL 1-Step 100K official lev8 buf4                      2.0%/0.75%  26,918  23,855  21,457 ( 21,570)   1%  4,018/ 6,344  18,015 ( 15,655)  PASS
+  FXIFY PNPL 1-Step 100K official lev8 buf2                      2.0%/0.75%  26,140  23,629  21,156 ( 21,067)   0%  4,023/ 6,344  19,772 ( 16,968)  PASS
+  FXIFY PNPL 1-Step 100K official lev8 buf6                      2.0%/0.75%  25,599  22,717  20,129 ( 20,989)   1%  4,018/ 6,346  16,065 ( 14,337)  PASS
+  Paid To Trade 2-Step 80K lev12 [EA needs written OK]           1.5%/1.25%  25,207  21,995  18,194 ( 12,169)   6%  9,885/19,342   9,931 (  2,350)  PASS
+  Audacity Ability One 100K official                             2.0%/1.00%  25,459  21,874  18,650 ( 19,625)   3%  9,333/15,579  16,978 ( 12,421)  PASS
+  Atlas Access 200K lev4                                         2.0%/0.50%  25,142  20,969  17,611 ( 19,247)  10%  8,085/14,255  12,346 ( 10,155)  PASS
+  Lark Beta Build 001 100K                                       1.0%/1.00%  22,896  20,393  18,693 ( 14,764)   2%  5,922/ 9,790  17,488 ( 11,771)  PASS
+  Propify 2-Step Flex 100K [fee assumed]                         2.0%/0.75%  24,485  20,390  17,698 (  9,297)   3%  3,992/ 7,984  10,572 (    198)  PASS
+  FundedChartstead Elite One-Step 100K lev4                      2.0%/1.50%  18,114  15,806  13,861 ( 14,083)   1%  2,400/ 3,815  16,691 ( 14,073)  PASS
+  The5ers High Stakes 100K                                       2.0%/0.75%  17,003  15,618  14,055 (  9,430)   0%  3,653/ 6,594  10,166 (  4,940)  PASS
+  Shark Funded Lite 2-Step 100K lev12 [EA policy unread]         0.8%/0.75%  15,921  14,554  11,986 ( 10,529)   4%  3,916/ 6,764   9,948 (  5,684)  PASS
+  Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]  2.0%/0.50%  15,966  14,234  12,390 ( 11,469)   0%  2,700/ 5,400   9,172 (  6,289)  PASS
+  Audacity Ability One 100K official guard                       2.0%/0.50%  16,171  14,089  12,380 ( 12,509)   2%  4,392/ 8,235   9,511 (  7,702)  PASS
+  Atlas 1-Step 100K lev4                                         2.0%/1.25%  15,151  13,005  11,080 ( 11,607)   4%  2,658/ 4,889  13,319 ( 10,671)  PASS
+  Atlas 2-Step 100K promo lev4                                   1.5%/1.50%  15,069  12,789  10,825 ( 10,395)   4%  1,220/ 1,976  12,100 (  8,456)  PASS
+  FXIFY PNPL 1-Step 100K official lev4 buf4                      2.0%/0.75%  14,815  12,738  10,774 ( 10,989)   3%  2,880/ 4,622  10,770 (  8,828)  PASS
+  FXIFY PNPL 1-Step 100K official lev4 buf2                      2.0%/0.75%  14,123  12,427  10,836 ( 10,661)   2%  2,880/ 4,612  11,652 (  9,437)  PASS
+  Atlas 2-Step 100K list lev4                                    1.5%/1.50%  14,628  12,289  10,267 (  9,909)   6%  2,215/ 3,588  11,342 (  7,700)  PASS
+  FXIFY PNPL 1-Step 100K official lev4 buf6                      2.0%/0.75%  14,044  11,890   9,925 ( 10,530)   2%  2,880/ 4,663   9,954 (  8,279)  PASS
+  AIFO 1-Step 100K                                               2.0%/1.25%  12,410  10,458   8,612 (  9,123)   4%  3,859/ 6,357  11,014 (  8,420)  PASS
+  PropHelix Odyssey (to $1M)                                     1.5%/1.50% 112,004  99,453  86,499 ( 31,017)  12%  5,768/ 8,771  51,300 (  7,082)  fail lose>10%
+  FundingRock PAYP 200K lev12 [needs port]                       1.0%/0.75%  39,808  34,100  27,682 ( 24,069)  12%  8,084/15,180  17,378 ( 11,360)  fail lose>10%
+  EverFunded 1-Step 100K                                         2.0%/1.50%  34,457  28,454  21,800 ( 18,438)   7% 23,790/41,266  17,388 ( 11,141)  fail cash
+  ForReal PAP 1-Step 200K lev4                                   2.0%/1.25%  30,388  25,209  20,682 ( 22,374)  16%  5,210/11,700  19,547 ( 17,002)  fail lose>10%
+  TenTrade TenEdge Instant 100K lev12                            1.0%/0.75%  22,638  19,700  16,773 ( 19,700)   2% 12,800/21,824   9,192 (  9,192)  fail cash
+  FundingRock PAYP 200K lev4 [needs port]                        1.5%/0.75%  22,811  18,301  13,834 ( 16,318)  26%  7,056/13,092  11,202 (  9,049)  fail lose>10%
+  E8 One 100K                                                    2.0%/1.50%  26,235  18,202  14,459 (  4,640)  18% 30,567/49,280  19,565 (  7,911)  fail cash,lose>10%
+  Investabl Ultra 50K                                            2.0%/1.50%  21,273  18,055  14,251 (  8,788)   3% 11,985/19,568  11,656 (  6,197)  fail cash
+  Ment 1-Step Static 100K                                        2.0%/0.75%  18,422  14,518  10,456 ( 12,092)   8% 13,650/30,225   2,969 (    372)  fail cash
+  TenTrade TenEdge Instant 100K lev4                             1.0%/1.50%  14,698  12,613  10,106 ( 12,613)   8% 11,731/20,038   9,188 (  9,188)  fail cash
+  ForReal PAP 1-Step 100K lev4                                   2.0%/1.25%  15,074  12,482  10,200 ( 11,080)  16%  2,818/ 6,318   9,639 (  8,373)  fail lose>10%
+  Blueberry 1-Step Classic 100K official                         1.5%/1.25%  11,819   9,835   7,880 (  8,456)   8%  4,673/ 7,865   9,777 (  7,055)  fail <10K
+  InstFunding 1-Step 100K lev4                                   2.0%/1.25%  11,747   9,735   7,868 (  8,419)   8%  4,960/ 8,060   9,853 (  7,287)  fail <10K,cash
+  Dolvero 2-Step 100K lev4                                       1.5%/1.25%  11,714   9,607   7,816 (  7,795)   8%  2,339/ 4,392   9,286 (  6,145)  fail <10K
+  Audacity Ability One 100K official lev4 guard                  1.5%/0.50%  11,210   9,587   7,646 (  8,274)   8%  3,294/ 6,588   5,861 (  4,777)  fail <10K
+  Eleonex Static Flex 2-Step 100K lev4                           2.0%/1.25%  11,650   9,581   8,091 (  7,989)   8%  2,145/ 3,476   8,937 (  6,108)  fail <10K
+  TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]           1.5%/1.50%  10,682   9,191   7,615 (  7,755)   4%  3,510/ 6,051   8,665 (  5,848)  fail <10K
+  The Prop Trade PayFlex Edge 100K TPT30                         2.0%/1.25%  10,536   9,062   7,565 (  7,933)   9%  3,492/ 5,722   8,526 (  6,470)  fail <10K
+  Shark Funded Lite 2-Step 100K lev4 [EA policy unread]          0.8%/0.75%  10,140   9,017   7,296 (  6,269)   5%  3,204/ 5,340   6,354 (  3,857)  fail <10K
+  Eleonex Static Prime 2-Step 75K lev4                           2.0%/1.25%  10,636   9,009   7,477 (  7,262)   4%  1,520/ 2,318   8,344 (  5,791)  fail <10K
+  The Prop Trade PayFlex Edge 100K TPT15                         1.0%/0.50%  10,661   8,695   6,941 (  7,915)  16%  2,584/ 4,392   3,978 (  3,568)  fail <10K,lose>10%
+  Audacity Ability Challenge 2-Step 100K official lev4           2.0%/1.00%  10,479   8,602   7,146 (  7,070)   7%  1,647/ 3,294   8,233 (  5,149)  fail <10K
+  InstFunding 2-Step 100K lev4                                   2.0%/0.75%  10,305   8,433   6,731 (  6,817)  10%  2,100/ 3,780   6,936 (  4,813)  fail <10K,lose>10%
+  Gemscend 2-Step 100K [needs port]                              1.5%/1.25%  10,528   8,060   6,395 (  6,139)  12%  4,620/ 7,920   6,778 (  4,447)  fail <10K,cash,lose>10%
+  ForexFundsFlow 2-Step 100K lev4                                2.0%/1.25%   9,581   7,994   6,677 (  6,606)   8%  2,200/ 3,300   7,672 (  5,449)  fail <10K
+  Axiqon 2-Step 100K [needs port]                                1.5%/0.75%   9,773   7,992   6,264 (  5,606)  13%  4,250/ 8,190   5,565 (  3,234)  fail <10K,cash,lose>10%
+  Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]   2.0%/0.50%   9,398   7,660   6,044 (  6,206)   8%  1,800/ 3,150   4,842 (  3,376)  fail <10K
+  InstFunding Standard 2-Step 100K lev4                          2.0%/1.00%   9,220   7,551   6,007 (  5,713)   9%  2,750/ 4,400   6,974 (  4,365)  fail <10K
+  NextGen Standard 2-Phase 100K [flag]                           2.0%/1.25%   9,721   7,295   5,614 (  6,296)  28%  2,645/ 4,761   5,646 (  3,752)  fail <10K,lose>10%
+  InstFunding Institutional 2-Step 100K lev4                     2.0%/0.75%   8,868   7,248   5,769 (  5,845)  10%  2,100/ 3,360   5,886 (  3,786)  fail <10K
+  FirstFundClub Two Step 100K lev4                               1.5%/1.00%   8,744   6,719   5,202 (  5,285)  16%  3,500/ 6,008   5,917 (  3,525)  fail <10K,cash,lose>10%
+  ATS 1-Step 100K [needs port]                                   2.0%/1.00%   8,782   6,579   4,639 (  5,444)  18%  8,000/14,000   5,074 (  3,325)  fail <10K,cash,lose>10%
+  TenTrade TenEdge Instant 50K lev12                             1.0%/0.50%   7,040   5,852   4,675 (  5,852)   6%  5,700/ 9,075   2,015 (  2,015)  fail <10K,cash
+  TenTrade TenEdge Instant 50K lev4                              1.0%/1.50%   6,002   4,875   3,493 (  4,875)  12%  7,600/13,521   2,561 (  2,561)  fail <10K,cash,lose>10%
+  Paid To Trade 2-Step 80K lev4 [EA needs written OK]            1.5%/1.00%   6,736   4,797   3,511 (  3,705)  22%  4,613/ 7,908   3,938 (  1,704)  fail <10K,cash,lose>10%

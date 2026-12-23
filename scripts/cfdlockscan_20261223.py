@@ -3,6 +3,7 @@
 CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdlockscan_20261223
 """
 import copy
+import os
 import multiprocessing as mp
 
 import numpy as np
@@ -16,9 +17,10 @@ import scripts.cfdfirms4_20261221 as F4
 import scripts.cfdrescue_20261222 as RS
 
 G = C._G
+SAFE = bool(os.environ.get("LOCK_SAFE"))                        # Correction A: at most 1% risk in every phase
 ER, RF = (.01, .015, .02), (.005, .0075, .01, .0125, .015)
 P = {}
-for src in (D.FIRMS, F3.P, *[v for k, v in F4.BATCH.items() if k not in ("16d", "3g")]):
+for src in (D.FIRMS, F3.programs(), *[v for k, v in F4.BATCH.items() if k not in ("16d", "3g")]):
     for n, v in src.items():
         P[n] = (v[0], v[1])
 
@@ -43,6 +45,8 @@ def main():
     G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     B.engine()
     cap = {n: RS.CAPS.get(n, (.02, .015)) for n in P}
+    if SAFE:
+        cap = {n: (min(a, .01), min(b, .01)) for n, (a, b) in cap.items()}
     with mp.get_context("fork").Pool(4) as p:
         s1 = dict(p.imap_unordered(job, [(n, "24-26", min(.015, cap[n][0]), min(.01, cap[n][1]), 0.0, 30, k) for n in P for k in (False, True)], chunksize=2))
         key = lambda n, k: (n, "24-26", min(.015, cap[n][0]), min(.01, cap[n][1]), 0.0, 30, k)

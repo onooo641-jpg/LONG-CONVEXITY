@@ -17,3 +17,15 @@ Kill only on bars: chosen of the 6 by 2016-23 mean R after 0.0075% cost + 1 poin
 **Part 3, ODFUT: the CFD opening bot on MNQ at the futures firms** (only Z, W and session streams were tried there). LucidFlex, Topstep Consistency, Elevate X, TTP Prime, DayTraders EOD where the engine and
 the firm allow an own strategy. Same signal on NQ bars, commissions as FIRMFIT, one tick of slippage each way. Risk {300, 600, 900, 1300}, target {4, 8} S, with and without a daily take-profit at the largest day that still counts under the
 firm's best-day rule (challenge) and at the target. Chosen on 2021-23; bar as FIRMFIT (2024-26 >= $3,000/yr per firm, 2021-23 >= 0, cash <= $15,000) and better than the current best strategy at that firm on both.
+
+## Correction A (23 Dec, after the first LOCKSCAN run)
+The first run took the CFDDEEP firms at their leverage from before their rules were read, and missed the 44 CFDFIRMS3 programs (that module replaces its list on import). Both favour a wrong answer, so its rows for those firms are void.
+Re-run with the corrected 44 (cfdrescue P0; FundingPips 5x, Goat 8x, Finotive and FXIFY 4x sizing where official) replacing the CFDDEEP entries of the same name. **Verdicts now use at most 1% risk in every phase** (several firms ask for it; stricter than the plan), funded risk
+{0.5, 0.75, 1%} chosen on 2016-23 at +1 point; the bigger-risk figures are context. Same bars.
+
+## Addendum B (23 Dec, after Part 3 stage 1 and its checks; before this run): ODFUT on resampled histories, one account
+Stage 1 passed Lucid and TTP on one history, but (1) the coin flip is also positive at Lucid (median $28.6K for 5 accounts), so the profit is mostly the firm's structure and the cash take-profit, (2) a $45 worse win turns three wins into four, so one history
+cannot judge it, (3) with $1,300 risk the model closes losers at exactly the $1,200 daily limit, without slippage: a small gift.
+So: ONE account per firm; risk at most $1,150 (the bot's stop comes before the firm's daily limit); order prices set from the real fill; 2 ticks of slippage on every market order. Cells: risk {600, 900, 1150} x daily take-profit {750, 1000, 1200, 1500, none},
+target 4 S. Histories: 2016-23 and 2024-26 trading days resampled in 5-day blocks onto the 2024-26 calendar. Chosen per firm on 2016-23 (40 histories), judged on 120 new ones, next to W $1,300 and Z $1,300 (same resampling, only their usual costs).
+ADOPT at a firm: 2024-26 mean >= $3,000/yr and median cash <= $3,000 ($15,000 / 5), 2016-23 mean >= 0, <= 20% losing histories in 2024-26, and mean >= 1.2x the best of W / Z on both pools; plus the 2024-26 pool on real US100 ticks (entry 3 ticks worse) >= $3,000/yr.

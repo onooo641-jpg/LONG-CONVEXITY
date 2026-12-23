@@ -1,0 +1,7 @@
+trades 2780 per year 2024-26 at $900: 53853 2021-23: 47071
+5 accounts per firm, net $/yr, worse of on time and 1 minute late. choice by 2021-23
+  Lucid            risk $1300 target 4S daily cap 1000.0: 2016-20   -1,081 | 2021-23   39,567 | 2024-26   43,485 | cash  10,810 -> PASS   (cells > 0 on 2021-23: 69%)
+  Topstep          risk $1300 target 4S daily cap 1500.0: 2016-20      999 | 2021-23   26,543 | 2024-26   30,000 | cash  27,630 -> fail   (cells > 0 on 2021-23: 56%)
+  DayTraders $105  risk $1300 target 4S daily cap 1000.0: 2016-20  -11,592 | 2021-23   10,862 | 2024-26   17,096 | cash  20,325 -> fail   (cells > 0 on 2021-23: 28%)
+  Elevate X        risk $1300 target 4S daily cap 1000.0: 2016-20   -1,442 | 2021-23   32,986 | 2024-26   23,211 | cash  16,848 -> fail   (cells > 0 on 2021-23: 50%)
+  TTP Prime        risk $900 target 4S daily cap 1000.0: 2016-20   -6,553 | 2021-23   16,621 | 2024-26   21,345 | cash  10,916 -> PASS   (cells > 0 on 2021-23: 31%)
