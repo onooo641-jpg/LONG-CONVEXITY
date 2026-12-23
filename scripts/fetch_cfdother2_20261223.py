@@ -50,7 +50,7 @@ def bn_month(a):
 
 def bn():
     ms = [str(p) for p in pd.period_range("2017-08", "2026-11", freq="M")]
-    for s in ("BTCUSDT", "ETHUSDT"):
+    for s in (sys.argv[2:] or ("BTCUSDT", "ETHUSDT")):
         with cf.ThreadPoolExecutor(8) as p:
             r = [x for x in p.map(bn_month, [(s, m) for m in ms]) if x is not None]
         d = pd.concat(r).drop_duplicates("ts").sort_values("ts").reset_index(drop=True)

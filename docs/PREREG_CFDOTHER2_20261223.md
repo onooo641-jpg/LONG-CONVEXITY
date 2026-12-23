@@ -49,3 +49,10 @@ All 28 cells failed. The ETH Propr cells earn $32-48K/yr in 2024-26 but at $/yr 
   worst losses added, holds up to 3 days. New program: Vanta 60/40 100K (crypto cost 3 bp a side + 1.5 bp spread, leverage 10; Grow model of CFDOTHER, Pro not credited).
 - **Limit on the evidence:** 2024-26 results of related ETH cells have now been seen, so a 2024-26 pass on crypto is weaker proof than planned. A Stage 1 pass must also hold in
   2024, 2025 and 2026 separately at Stage 2 (each year's $/yr reported, 2 of 3 positive) and on forward days after 28 Oct 2026 (Binance data to 30 Nov) with positive mean net R.
+
+## Addendum B (written before its run): two trades a day in one account, and a gold pilot
+- **COMBO**: one Nasdaq trade (DRIVE0930 +5/15/30/60, follow, f .1/.2/.35, k 5/8/20, flat after 6.5h) and one crypto trade (fade of the first 30/60/120 minutes after 00:00 UTC,
+  f .1/.2/.35/.5, k 5/8/20, flat after 11h, so the two never overlap) on ETH or on BTC+ETH at half risk each. 36 x 36 x 2 = 2,592 combinations x the risk cells. Each trade
+  pays its own market's cost and leverage cap. Same score, windows (choice 2018-23) and pass rule. Nothing about 2024-26 enters the choice.
+- **Gold pilot**: Dukascopy rate-limits this machine (HTTP 429), so the download was stopped. Pilot on Binance PAXGUSDT (gold token, from 2020-09), kill-only: gold is dropped if no
+  program's top-20 median reaches $5K/yr in 2024-26; otherwise real gold bars are fetched and the search is repeated on them.

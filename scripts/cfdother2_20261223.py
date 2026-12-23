@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 from numba import njit
 
-MK = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("NQ", "ES", "BTC", "ETH", "XAU", "PAIR") else os.environ.get("MK", "NQ")
+MK = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("NQ", "ES", "BTC", "ETH", "XAU", "PAIR", "PAXG") else os.environ.get("MK", "NQ")
 END = pd.Timestamp("2026-10-28", tz="UTC")
 FS, KS = (.1, .2, .35, .5, .75, 1., 1.5), (1., 2., 3., 5., 8., 20.)
 HOLD = (390, 1440, 4320, 14400, 43200)          # minutes
@@ -31,7 +31,7 @@ PAY = {"van": ((7, 0., 0),), "od": ((0, .02, 0), (0, .05, 0)), "ev30": ((30, 0.,
 
 
 def costlev(n, mk):
-    idx, cry = mk in ("NQ", "ES"), mk in ("BTC", "ETH", "PAIR")
+    idx, cry = mk in ("NQ", "ES"), mk in ("BTC", "ETH", "PAIR")   # gold and PAXG: neither
     if n.startswith("Vanta"):
         return (7.5e-4 if cry else 2.5e-4), (10. if cry else 8. if idx else 6.)
     if n.startswith("CFT"):
@@ -268,7 +268,7 @@ def tmin(s):
     return float(pd.Timestamp(s, tz="UTC").value // 60_000_000_000)
 
 
-Y0 = 2018 if MK in ("BTC", "ETH", "PAIR") else 2016
+Y0 = 2020 if MK == "PAXG" else 2018 if MK in ("BTC", "ETH", "PAIR") else 2016
 YRS = [(tmin(f"{y}-01-01"), tmin(f"{y + 1}-01-01")) for y in range(Y0, 2024)]
 WIN = {"24-26": (tmin("2024-01-01"), tmin("2026-10-28")), "21-23": (tmin("2021-01-01"), tmin("2024-01-01")), "early": (tmin(f"{Y0}-01-01"), tmin("2021-01-01"))}
 _G = {}
