@@ -72,3 +72,13 @@ FXIFY 50K; Finotive 1-Phase 25K / 50K; BrightFunded 50K. Same data, fees, loss m
 ## Part 4 (written before running): confirm the $5,000 observation on new shuffles
 S(FundingPips 100K) against P0, $5,000 start, 200 histories drawn with seed 2 (same weeks, new order), +1 point, both pools. **Adopt for $5,000 starts** if in both pools the big-loss
 share is at most 1 point above P0's and the median 1-year profit is at least 10% higher. New shuffles test shuffle luck only; the underlying weeks are the same.
+
+## Result Part 4 (`docs/jx_runs/cfdlowcash_seed2_20261223.txt`, repeat identical): ADOPTED for $5,000 starts
+$5,000, +1 point, seed 2: big loss 4.5% -> 4.0% (2024-26) and 4.5% -> 5.0% (2016-23); median first year $33.6K -> $46.8K (+39%) and $26.8K -> $38.3K (+43%). Both inside the rule.
+(The program's own "GATE" line belongs to Part 2's three starts and does not apply here.) Part 3 was re-run: identical.
+
+## Information: discount codes on every purchase (`docs/jx_runs/cfdlowcash_codes_20261223.txt`)
+P0 at $1,000, +1 point: big loss 40% -> 26% (2024-26), 52% -> 36% (2016-23); first year $7.2K -> $18.0K, -$0.7K -> $9.9K. Codes are third-party and may end any day; not used in any headline figure.
+
+## Part 1 (`docs/jx_runs/cfdlowcash_sizes_20261223.txt`, before Amendment 1, so Finotive small sizes are not listed)
+$50K keeps 77-104% of the $100K profit per dollar of cash at every firm; $10K and $25K keep 44-64% (Prime $25K is the exception, 111%, but on a weak ratio of 3.3x). FXIFY $50K keeps 69% of the $200K.

@@ -171,7 +171,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
 4. Proof of ownership: keep `mt5/OpeningDriveScaled.mq5` and the repo history; FundingPips and Goat may ask for source code.
-5. Only then buy: one FundingPips 1 Step Flex **50K**, then one more account after each payout (plan at the top of the dashboard).
+5. Only then buy: one FundingPips 1 Step Flex **50K** (100K if you start with $5,000; 10K if you start with $500, file `fundingpips10k`), then one more account after each payout (plan at the top of the dashboard).
 
 ## Early-close file (v1.23, required)
 Copy `mt5/early_close_2026_27.csv` into the terminal's `MQL5/Files` and set `InpEarlyCloseFile` = `early_close_2026_27.csv`

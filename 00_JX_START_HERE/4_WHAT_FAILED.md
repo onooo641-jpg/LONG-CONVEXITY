@@ -120,3 +120,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | FTMO 1-Step $100K | 23 Dec 2026 | Passes ($17.1K/yr) but needs twice the cash of FTMO Swing for less profit |
 | Eightcap Challenges Two Phase $100K ($599) | 23 Dec 2026 | Bots allowed, regulated broker, but one day may be at most half of the target and of each payout: $0.8-2.7K/yr |
 | NYS Markets, OneFunded, FundedX, FunderBlu, Upscale, Hash Hedge, Propanium Boost, The Funded Room (92-firm list) | 23 Dec 2026 | NYS: payout complaints. OneFunded and FunderBlu: no automatic bots. Upscale, Hash Hedge: crypto. Propanium: 3% daily profit cap. Funded Room: no MT5. FundedX: 1% risk cap, loss limit type not published |
+| Tradeify FX, SpiceProp, Funding Traders | 23 Dec 2026 | Tradeify FX: Malaysia is on its newest restricted list. SpiceProp: delays payouts at its own judgement, pays only in crypto. Funding Traders: no automatic trading bots |
+| Spreading a small start over many cheap accounts | 23 Dec 2026 | With $1,500 it loses more than half the money in 55-80% of histories; one account at a time 27%. Every account takes the same trade, so they fail together |

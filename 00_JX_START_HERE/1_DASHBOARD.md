@@ -165,12 +165,45 @@ Finotive also says it watches for "stacking correlated trades", so copies there 
 
 ---
 
+## How much cash do I need? (23 Dec)
+
+| You start with | First account | Chance of losing more than half after 2 years (2024-26 / 2016-23 market) | Typical first-year profit (2024-26 / 2016-23) |
+|---|---|---|---|
+| $500 | FundingPips $10K ($111) **new** | 31% / 46% | $200 / -$90 |
+| $1,000 | FundingPips $50K ($353) | 40% / 52% | $7,200 / -$700 |
+| $1,500 | FundingPips $50K | 20% / 32% | $23,000 / $12,700 |
+| **$3,000** | FundingPips $50K | **8% / 16%** | $31,500 / $18,100 |
+| **$5,000** | FundingPips **$100K** ($666) **new** | **4% / 8%** | $43,800 / $31,300 |
+
+- Then one more account after each payout, as in the plan below. Paper results, spreads 1 point worse, every payout paid, without Venus and Finotive Pro.
+- **$1,500 is the least I would start with; $3,000 is much safer.** With $1,000 you can start on the $10K account instead: the chance of losing drops to 16% / 34%, but the first year makes only about $1,200 / $0.
+- With $5,000, starting on $100K makes about 40% more in the first year than starting on $50K, at the same risk.
+- **Don't spread a small start over many cheap accounts.** All of them take the same trade and fail together.
+- **A discount code matters most when you start small.** With $1,000 and codes on every purchase, the chance of losing drops from 40% to 26% (2016-23: 52% to 36%). Codes seen on propfirmtrader.com on 23 Dec (not the firms' own pages, may end any day): FundingPips `PFT` 22%, FXIFY `PFT` 20%, Blueberry Flex `PFT30` 30%.
+
+**Cheapest accounts, one at a time (list prices, 2024-26 average, spreads as quoted):**
+
+| Account | Fee | Cash needed (typical / bad) | Profit $/yr |
+|---|---|---|---|
+| FundingPips $10K | $111 | $444 / $888 | 2,600 |
+| FundingPips $25K | $255 | $1,020 / $1,785 | 6,700 |
+| **FundingPips $50K** | $353 | $1,412 / $2,471 | **14,200** |
+| FXIFY Pay Later $50K | $5, then $345 | $1,400 / $2,116 | 6,000 |
+| Blueberry Flex $50K | $490 | $1,470 / $2,450 | 10,300 |
+| FTMO Swing $50K | about $380 | $1,518 / $3,036 | 10,400 |
+| WSFunded Ultra $25K | $193 | $1,737 / $3,088 | 7,600 |
+| WSFunded Ultra $50K | $299 | $2,691 / $4,784 | 15,900 |
+
+$50K sizes keep most of the profit per dollar of the big accounts; $10K and $25K sizes lose about half of it, because small accounts cost more per dollar.
+
+---
+
 ## Start here: the buying plan (23 Dec)
 
 **Start with $3,000 to $5,000 and open accounts one at a time.** I compared six ways of buying on 200 made-up 2-year histories, each
 shuffled together from real weeks. This one lost the starting money least often:
 
-1. **FundingPips 1-Step Flex $50K** ($353). If it fails, buy it again. Open nothing else until it pays you.
+1. **FundingPips 1-Step Flex $50K** ($353; **with $5,000 or more buy the $100K, $666**). If it fails, buy it again. Open nothing else until it pays you.
 2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.
    **FTMO Swing $100K** (€540) can go second instead of FXIFY: slower, but the firm most likely to really pay.
 3. Venus ($450) is optional, and only once a payout has covered it. It has the best numbers but the weakest proof (below).
@@ -541,7 +574,7 @@ Earlier checks already passed:
 
 ## 3. Waiting on Jx (only he can do these)
 
-1. **Buy the first account: FundingPips Flex $50K, $353** (plan at the top of this page; after the demo check). The list below is background.
+1. **Buy the first account: FundingPips Flex $50K, $353 ($100K, $666, if you start with $5,000)** (plan at the top of this page; after the demo check). The list below is background.
    - Options after the 22 Dec audit (2024-26, US100 trades as the bot takes them, official rules):
      - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash (US100 commission 0%, confirmed on its own page). Finotive 1-Phase is $23.6K on $5.9K. 65% off with
        HOLIDAY65 until 23 Dec; profitable-day and strike rules now modelled.
