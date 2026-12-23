@@ -1,1 +1,1 @@
-firm:r3comm pause:1 cap:60 wait:dom
+firm:r3ind firm:r3wsq firm:r3cmcg pause:1 cap:5 wait:dom
