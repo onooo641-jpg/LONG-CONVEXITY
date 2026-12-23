@@ -1,0 +1,8 @@
+Part F: ticks 2024-26, extra round-trip spread in points, both phases (2024-26 / 2021-23 / 2016-20 $/yr, cash 2024-26)
+  Blueberry 1-Step Classic 100K official lev8 pd   +0 pt    11,436    21,930    10,881  cash   5,445  1st pay 114/229 d, fees 1,815, never 18%
+  FXIFY PNPL 1-Step 100K official lev4 buf2        +0 pt    12,384    13,176     5,389  cash   2,296  1st pay 107/229 d, fees 579, never 16%
+  FXIFY PNPL 1-Step 200K official lev4 buf2        +0 pt    25,212    26,849    11,144  cash   4,136  1st pay 107/229 d, fees 1,039, never 16%
+  FXIFY PNPL 1-Step 200K official lev4 buf2        +1 pt    18,463    26,855     6,871  cash   3,112  1st pay 114/235 d, fees 1,039, never 16%
+  FXIFY PNPL 1-Step 200K official lev4 buf2        +2 pt    19,007    15,838     1,684  cash   5,175  1st pay 118/242 d, fees 1,044, never 18%
+  FXIFY PNPL 1-Step 200K official lev4 buf2        +3 pt    19,897     7,619     2,766  cash   5,180  1st pay 120/242 d, fees 1,044, never 18%
+  FXIFY PNPL 1-Step 200K official lev4 buf2        +6 pt    14,434    13,628     2,811  cash   4,151  1st pay 130/267 d, fees 1,044, never 19%

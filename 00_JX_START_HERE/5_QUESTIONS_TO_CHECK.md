@@ -13,10 +13,12 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 | 3 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100; does sign-up accept Malaysia? | Commission is $10/lot. $13.9K/yr if a lot is $10 per point; loses money at $1 |
 | 4 | **CMC Funded** | cmcmarketsfunded.com, sign up with an email code | Does it accept Malaysia? Symbol Info of US100 (NDAQ100.cmc) | $30.0K/yr at $0; fails at $5/lot |
 
-Optional: **Venus** (passes at every commission tested up to $10/lot) and **FXIFY** ($5; choose the "All-In (Commission Free)" price feed).
+Optional: **Venus** (passes at every commission tested up to $10/lot).
 
-Settled from the firms' own pages (23 Dec): **Finotive** US100 commission is 0%. **Blueberry** charges no index commission, but bans bots someone else built for you and
-needs its consent first, so it stays out.
+**FXIFY needs no check:** the $200K Pay Later account passes even at $6/lot. If checkout offers the "All-In (Commission Free)" price feed, pick it.
+
+Settled from the firms' own pages (23 Dec): **Finotive** US100 commission is 0%. **Blueberry** charges no index commission, but the bot needs its
+written approval first. Optional, $11.4K/yr at stake: ask in its live chat whether a bot whose code was written with an AI assistant, to your own strategy, is allowed. Say it exactly like that. Don't buy before a yes.
 
 ## B. Only if its website comes back
 

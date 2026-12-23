@@ -1,0 +1,8 @@
+Part B: Blueberry 1-Step 100K by hand, 1-minute bars (2024-26 / 2021-23 / 2016-20 $/yr, cash 2024-26)
+  entry +0 min, flat 15:55     20,740    21,930    10,881  cash   3,025  1st pay 104/233 d, never 15%  trades 3010, shifted 0
+  entry +1 min, flat 15:55     10,588    13,533     6,051  cash   3,630  1st pay 124/259 d, never 0%  trades 3010, shifted 1
+  entry +2 min, flat 15:55      3,534    11,100     8,953  cash   3,025  1st pay 147/259 d, never 0%  trades 3010, shifted 2
+  entry +3 min, flat 15:55     17,376    11,155    10,605  cash   3,025  1st pay 91/169 d, never 0%  trades 3010, shifted 2
+  entry +1 min, flat 12:00      6,723     5,799     5,103  cash   3,025  1st pay 116/227 d, never 11%  trades 3010, shifted 1
+  entry +2 min, flat 12:00      6,960     9,072     8,890  cash   4,235  1st pay 155/318 d, never 0%  trades 3010, shifted 2
+  entry +3 min, flat 12:00     16,839     8,762     9,149  cash   1,815  1st pay 117/184 d, never 0%  trades 3010, shifted 2

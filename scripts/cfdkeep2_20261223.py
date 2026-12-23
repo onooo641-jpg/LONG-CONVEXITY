@@ -1,13 +1,13 @@
 """CFDKEEP2 (docs/PREREG_CFDKEEP2_20261223.md): Blueberry traded by hand (Part B, bars) and FXIFY Pay Later 200K (Part F, ticks).
 
-    CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv CFDF4_FIRSTPAY=1 CFDCOMM_EVAL=1 \
-        uv run python -u -m scripts.cfdkeep2_20261223 [B|F]
+    CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv CFDF4_FIRSTPAY=1 CFDCOMM_EVAL=1 [KEEP2=B|F] \
+        uv run python -u -m scripts.cfdkeep2_20261223
 """
 from __future__ import annotations
 
 import copy
 import multiprocessing as mp
-import sys
+import os
 
 import numpy as np
 
@@ -47,7 +47,8 @@ def hand(job):
     h, l, cl, ts = c["arrs"]
     mins = c["b"].minutes_from_midnight.to_numpy()
     out, late = [], 0
-    for s in c["st"][("OD", 575)]:
+    orig = c.setdefault("st0", c["st"])          # a pool worker runs several jobs: always start from the untouched signals
+    for s in orig[("OD", 575)]:
         e = s["e"] + D
         last = s["last"]
         if end is not None:
@@ -57,7 +58,9 @@ def hand(job):
             continue
         late += mins[e] != mins[s["e"]] + D          # a missing minute bar shifts the entry; counted, kept
         out.append({**s, "e": e, "px": cl[e], "last": last, "ent": ts[e] if D else s["ent"]})
-    c["st"] = {**c["st"], ("OD", 575): out}
+    c["st"] = {**orig, ("OD", 575): out}
+    SB.BK.O._G["firm"], SB.BK.O._G["add"] = BB, ()
+    L.FINAL.pop(BB, None)
     tf, te, rules = L.frames_lever(BB, None, "none", 1.0, False)
     R = L.rules_with(rules, None, "flat", .01, None)
     r = {w: L._G["sim"](tf, R, lo, hi, events=True, te=te) for w, (lo, hi) in SB.WINS.items()}
@@ -73,7 +76,7 @@ def fx(job):
 
 
 def main():
-    part = (sys.argv[1:] or ["BF"])[0]
+    part = os.environ.get("KEEP2", "BF")          # not sys.argv: an imported module rewrites it
     setup()
     ctx = mp.get_context("fork")
     if "B" in part:
@@ -84,7 +87,7 @@ def main():
                 print(f"  entry +{d} min, flat {'15:55' if e is None else '12:00'}  " + " ".join(f"{o[w][0]:>9,.0f}" for w in SB.WINS)
                       + f"  cash {o['2024-26'][1]:>7,.0f}  1st pay {fp[0]:.0f}/{fp[1]:.0f} d, never {fp[4]:.0%}  trades {n}, shifted {late}")
     if "F" in part:
-        jobs = [(BB, 0), (FX, 0)] + [(FX2, s) for s in (0, 1, 2, 3)]
+        jobs = [(BB, 0), (FX, 0)] + [(FX2, s) for s in (0, 1, 2, 3, 6)]      # 6 = raw feed at $6/lot (third-party), context
         print("Part F: ticks 2024-26, extra round-trip spread in points, both phases (2024-26 / 2021-23 / 2016-20 $/yr, cash 2024-26)")
         with ctx.Pool(4) as p:
             for (n, s), o in p.map(fx, jobs, chunksize=1):

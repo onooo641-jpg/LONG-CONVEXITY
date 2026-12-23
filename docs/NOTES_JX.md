@@ -2757,3 +2757,6 @@ ATS $4.9K, Axiqon fail: 1:10 index leverage caps them. No port worth building. D
 `CFDCOMM_EVAL=1`; $0 figures unchanged. Commission is the largest open risk in the CFD book: $2 per $1/pt lot already costs 10-36%
 of the $/yr and $5 turns 2016-20 negative nearly everywhere. Only FundingPips has an official $0. Buy order now FundingPips first.
 - 23 Dec: official pages read: Finotive US100 commission 0% (both plans stand), Audacity $10/lot RT, Blueberry none on indices (but bans EAs built by others). Left for Jx: WSFunded, AIFO, Audacity contract size, CMC.
+
+## CFDKEEP2 (23 Dec 2026)
+Jx: don't skip Blueberry or FXIFY. FXIFY Pay Later at the $200K size passes at $25.2K/yr on ticks and survives 3 points extra spread and $6/lot; replaces the 100K. Blueberry by hand (entry +2 min) fails; the bot itself needs Blueberry's written consent after full disclosure (code written with an AI assistant). See docs/PREREG_CFDKEEP2_20261223.md.

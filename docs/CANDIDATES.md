@@ -564,3 +564,4 @@ Not a separate idea, so not numbered.
 | CFDRESCUE3 Addendum L (22 Dec) | Audacity Ability One at Jx-confirmed 1:100 index leverage (sizing 40), ER 2% / RF 0.5% | PASS: $15.7K/yr ticks, $4.4K cash; gate 0 unknown / 6 risk (Malaysia unread). 2-Step FAIL C2. |
 | CFDRESCUE3 Addendum M (23 Dec) | Audacity Ability One with Jx-found $10/lot index commission | ON HOLD: −$164/yr at $10 per $1/pt lot; $13.9K if the US100 contract is $10/pt. Needs MT5 contract size. |
 | CFDCOMMFIX (23 Dec) | Commission charged in challenge too; $2-10/lot sensitivity on all 10 CFD firms | Bug fix. FundingPips only official $0; Finotive x2 and WSFunded back to "read US100 spec first". docs/PREREG_CFDCOMMFIX_20261223.md |
+| CFDKEEP2 (23 Dec) | FXIFY Pay Later 200K; Blueberry traded by hand | FXIFY 200K PASS ($25.2K/yr, robust to +3 pt and $6/lot). Blueberry by hand KILLED; only open route is its written consent. docs/PREREG_CFDKEEP2_20261223.md |

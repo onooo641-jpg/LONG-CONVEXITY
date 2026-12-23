@@ -1448,3 +1448,14 @@ REGISTER["Audacity Ability One 100K (CFD bot)"] = {
     "stacking_gambling_rolling": ("risk", AUD, "Lot-size abuse, 'uncritical directional trading' and 'gambling behaviour' are "
         "discretionary bans. Fixed risk, 0.4 x leverage, no size-up."),
 }
+
+# CFDKEEP2 (23 Dec): the $200K size has the same page, percentages and rules as the 100K; only the price differs.
+_FX1 = "FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"
+_FX2 = "FXIFY Pass Now Pay Later 1-Step 200K (CFD bot)"
+REGISTER[_FX2] = dict(REGISTER[_FX1])
+for _c, _st, _tx in (
+    ("fees_price_reset_activation", "modelled", "$5 + $1,029 on pass (official PNPL page and FAQ)."),
+    ("purchase_limits_availability", "ok", "On sale: $5 entry, $1,029 activation at pass (200K)."),
+    ("commission", "modelled", "Passes at 0-3 points extra round-trip spread and at $6/lot (raw feed, third-party figure): CFDKEEP2."),
+):
+    REGISTER[_FX2][_c] = (_st, REGISTER[_FX1][_c][1], _tx)
