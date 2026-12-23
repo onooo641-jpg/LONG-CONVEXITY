@@ -1,4 +1,4 @@
-EOD Drawdown Evaluation: End of Day Trailing Rules | Elite Trader Funding
+EOD Drawdown Evaluation: End of Day Trailing Rules | ETF
 Plans
 Resources
 Rewards
@@ -6,54 +6,22 @@ Testimonials
 Blog
 About
 Contact
-End of Day Drawdown
 End of Day Funded Trading Evaluation
-An end-of-day trailing drawdown that only moves on realized profit, plus a hard-breach daily loss limit. 50K and 100K sizes, no consistency rule.
-Trader level: Standard
-Drawdown Type End of Day Realized Profit
-Daily Loss Limit Hard Breach
-Micro Scaling 1 mini = 10 micros
-Tailored for someone new to trading and is designed to assess trading performance by focusing on daily risk management. In order to fail, you would need to trigger either the daily loss limit, or the max drawdown, whichever comes first.
+On Elite Trader Funding's End of Day plan, your drawdown moves up only at the session close, so it suits traders who let winners pull back during the day and can stay inside a daily loss limit.
+Browse EOD evaluations See prices
+drawdown at 50K $ 2,000
+target at 50K $ 3,000
+standard minimum 5 days
+Drawdown Trails at session close
+Daily loss limit $1,100 or $2,200 by size
+Trading days to pass 5, or 1 with an add-on
+Active Trading Days to 1st payout 8
+Profit split 100% in sim, 80% in LIVE ELITE
+Sim payout limit $25,000 per SIM round, $150,000 lifetime
+Max payout per cycle $2,500 (100K, 4th cycle on)
 Trader level Standard
-Min trading days (eval) 5
-Min trading days (One Day to Pass add-on) 1
-Min qualified days (1st payout) 8
-Profit split Up to 100%
-Max withdrawal / payout cycle Up to $3,000
-What is an end-of-day drawdown?
-End-of-day drawdown is a maximum loss limit whose upward ratchet updates once, at the close of each trading session, based on your realized P&L. The floor never moves up intraday: open profit does not ratchet it, only a higher realized balance at session close does. Open losses are different: an intraday dip that touches your trailing floor or your daily loss limit fails the account immediately, even on an open position.
-Picture a $50,000 EOD account with a $2,000 trailing drawdown. On day one your floor sits $2,000 below your starting balance:
-Starting balance $50,000 Day-one account balance.
-EOD drawdown $2,000 The trailing drawdown amount.
-Day-one floor $48,000 Starting balance minus the drawdown.
-How the floor moves over two days
-You take a trade and your unrealized P&L spikes to +$1,800. Your floor is still $48,000, because open profit does not move it. You close the day flat at $50,000, so the floor stays at $48,000. The next day you close at $51,200; the floor ratchets up to $49,200.
-That is the core difference between EOD and live trailing drawdown: live trailing chases every profit spike up, EOD waits until you have actually realized the gain. For traders who scale into winners without wanting every spike to lift the floor, EOD is a less stressful model. Just remember the floor and the daily loss limit are still live intraday on open losses.
-End of Day vs Live Trailing
-EOD and Live Trailing are the two trailing-drawdown styles on the market. The difference is when the floor moves.
-Rule End of Day (this plan) Live Trailing (1 Step)
-When the drawdown moves At session close. Only realized profit moves the floor up. Continuously. Every spike in unrealized profit moves the floor up.
-Can open profit cost me the account? No. Floor only updates after positions are closed. Yes. A spike on an open trade can push the floor up, then giving it back fails the account.
-Daily loss limit Yes, a hard breach, per account size. No daily loss limit.
-Best for which trader? Traders who scale into winners and don’t want every profit spike to ratchet their floor. Experienced traders who can hit targets quickly without giving back open profit.
-EOD trades the live trailing's aggressive floor for a daily loss limit. Whether that is a fair trade for your trading style is the decision the comparison above is built to help you make.
-What you'll like, and what to watch out for
-The same pros and cons we show on the homepage plan picker, in one place.
-Pros
-Fresh start each day
-Encourages daily discipline
-More forgiving during volatile days
-Simpler to track and monitor
-Supports recovery after losses
-Aligns with real-world trading
-Flexibility for growing account
-Cons
-Strict daily loss limit
-Vulnerable to end of day volatility
-Learning curve for risk management
-Potential for over-cautious trading
 End of Day account sizes
-Two evaluation sizes. Each pairs an end-of-day trailing drawdown with a hard-breach daily loss limit and a clear profit target.
+Two sizes, each with an end-of-day trailing drawdown, a daily loss limit and one profit target.
 50K End of Day
 Balance $50,000
 EOD trailing drawdown $2,000
@@ -66,89 +34,125 @@ EOD trailing drawdown $3,500
 Daily loss limit $2,200
 Profit target $6,000
 Max position 14 minis or 140 micros
-Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
 End of Day evaluation prices
 End of Day evaluation prices in USD Account Price Billing Activation fee Reset fee
 50K EOD Eval $347 Monthly $87 monthly or $177 once $47
 100K EOD Eval $487 Monthly $87 monthly or $257 once $47
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+Evaluations renew every 30 days until you activate your funded account or cancel, even after you pass. Compare every plan and price on the evaluations page .
+What is an end-of-day drawdown?
+End-of-day drawdown is a maximum loss limit that moves up only at the close of each trading session, based on your highest closing balance. Open profit does not move it. Open losses are different: if your balance touches the floor during the session, the account fails, even on an open position. Touching the daily loss limit fails it too, unless you have the TradeShield add-on.
+Picture a $50,000 EOD account with a $2,000 trailing drawdown. On day one your floor sits $2,000 below your starting balance:
+Starting balance $50,000 Your balance on day one
+EOD drawdown $2,000 The trailing amount
+Day-one floor $48,000 Starting balance minus the drawdown
+How the floor moves over two days
+On day one a trade runs to +$1,800 while open, and you finish the day flat at $50,000. Your floor stays at $48,000, because open profit does not move it. The next day you close at $51,200, and the floor moves up to $49,200.
+End of Day vs Live Trailing
+Live trailing is the drawdown on our 1 Step plan . The main difference is when the floor moves. End of Day waits for the close, and adds a daily loss limit in return.
+Rule End of Day (this plan) Live Trailing (1 Step)
+When the drawdown moves At the session close, on realized profit. The whole time a trade is open, with your highest open profit.
+Can giving back open profit fail you? Not by itself. Open profit does not move the floor. Yes. The floor has already moved up.
+Daily loss limit Yes: $1,100 at 50K, $2,200 at 100K. None.
+Best for Traders who let winners pull back during the day. Traders who take profits quickly.
+What you'll like, and what to watch out for
+Pros
+Open profit never raises your floor during the session
+Same 50K profit target and contracts as 1 Step
+Larger drawdown than 1 Step at 100K: $3,500, against $3,000
+No consistency rule
+Cons
+Daily loss limit: $1,100 at 50K, $2,200 at 100K
+Open losses count against both limits during the session
+Higher list price at 50K than 1 Step
+No overnight or weekend holds
 How the End of Day plan works
-The rules below apply across both EOD account sizes. They are designed for traders who want intraday volatility to wash out without the floor following every spike.
+These rules apply to both End of Day sizes.
 Drawdown
 End-of-day trailing drawdown
-The maximum allowed loss trails your highest end-of-day realized balance. Open profit never moves the floor up; only a higher closed balance at session close does. Open losses still count: an intraday dip that touches the floor or the daily loss limit fails the account.
-The floor ratchets up only on a new closed-balance high.
+Your floor moves up only at the session close, when you finish the day at a new high. Open profit never moves it. Open losses still count: touch the floor during the session and the account fails.
 How the EOD floor works
 Loss limit
 Hard-breach daily loss limit
-Each size has a per-day loss cap ($1,100 at 50K, $2,200 at 100K). Touch it and the account is failed immediately, even if your trailing drawdown is fine. The TradeShield add-on converts this hard breach into a soft breach, so touching the daily loss limit does not instantly fail you and you can trade out of it the next session.
-Add TradeShield to soften this hard breach into a recoverable one.
-Loss limit rule explained
+Each size has a daily loss limit: $1,100 at 50K and $2,200 at 100K. Touch it and the account fails, even if you are above your floor. The TradeShield add-on turns this into a soft breach, so you can trade again the next session.
+End of Day rules
+Timing
+5 trading day minimum
+Reach the profit target and trade on at least 5 days. There is no deadline to pass. The One Day to Pass add-on, sold at checkout, cuts the minimum to 1 day.
+How to pass
 Targets
 No consistency rule
-You are not required to spread profits evenly across days. One strong session does not penalize the next one.
-One strong day will not penalize the next.
-Activity
-5 trading day minimum
-Pass the evaluation after a minimum of 5 trading days plus reaching the profit target. The One Day to Pass add-on can lift the 5-day requirement.
-Counts trading days, not calendar days.
-EOD pass requirements
+Your best day can be any share of your profit. Once you are funded, a bigger best day does raise the bar for an Active Trading Day: a day counts when it makes at least $250 and at least 30% of your best day.
+How Active Trading Days work
 Resets
 Resets at $47
-If you breach the drawdown or daily loss limit, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
-Reset instead of rebuying; subscription date is unchanged.
-How resets work
+If you fail, reset from your dashboard for $47 and trade again right away, as many times as you need. Or wait: with an active subscription, a failed evaluation resets for free when it renews. Resetting a funded account costs more.
+What happens if you fail
 Positions
 Maximum position limits
-Hard caps on contracts per account size: 8 minis at 50K, 14 at 100K. 1 mini equals 10 micros for position math. Going over the cap fails the account.
-Going over the cap fails the account.
-How max positions work
+8 minis at 50K and 14 at 100K. 10 micros count as 1 mini. Going over the limit fails the account.
+Maximum positions
 Sessions
 Flatten one minute before close
-All trades must be closed one minute before market close on the instrument you are trading. EOD plans do not allow overnight positions. For that, see Diamond Hands.
-No overnight positions on EOD plans.
-EOD session rules
+Close every trade one minute before the market closes for the instrument you are trading. End of Day plans do not allow overnight positions.
+Session rules
+Activity
+One trade every week
+Place at least one trade per account every calendar week, evaluations included, and log in at least once every 30 days. Miss either one and the account is deactivated and its profits are forfeited.
+Login and trade policy
 Payouts
 Safety net for payouts
-Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
-Hitting the safety net removes the drawdown for good.
-Safety net requirements
-Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the End of Day Plan help article .
+On your funded account, earn realized profit equal to your max drawdown plus $100. The floor then locks at your starting balance plus $100 and the daily loss limit is removed. You also need 8 Active Trading Days for your first payout.
+Safety net amounts
+Funded
+35% give-back rule
+Once your funded account is up 20%, giving back 35% or more of your peak profit can remove it from the sim-funded program and from LIVE ELITE, even if you are still above your floor. We check at payout requests and risk audits.
+Loss limit rule
+Payout cycles, hedging rules and the move to LIVE ELITE are covered in the End of Day Plan help article .
 Worked example: passing a 50K EOD evaluation
-Your starting balance is $50,000, your EOD trailing drawdown is $2,000, your daily loss limit is $1,100, and your profit target is $3,000.
+Your starting balance is $50,000, your EOD trailing drawdown is $2,000, your daily loss limit is $1,100, and your profit target is $3,000. The chart shows the limits in force during each day.
 Account value EOD trailing floor Daily loss limit ($1,100) Pass target Starting balance
-The daily loss limit fails you before the trailing drawdown does
-Day 1 your floor is $48,000. You close +$600 realized. Day 2 opens with the floor still at $48,000 (the trail only ratchets up from a new closed-balance high).
-Day 2 you close +$1,400 realized, for a total balance of $52,000. The floor now ratchets up to $50,000 because $52,000 − $2,000 is the new trailing floor.
-Day 3 you have a rough session and close −$1,000. It stings, but it stays just inside the $1,100 daily loss limit, so the account survives. Touch −$1,100 instead and the account is failed on the spot, even though your trailing floor at $50,000 is still well below your balance.
-From there you close +$1,000 each remaining day and reach the $3,000 profit target on or after your fifth trading day. The evaluation is passed.
-On an EOD plan, the daily loss limit is usually the rule that fails you, not the trailing drawdown. Risk per day matters more than risk per trade.
+Two limits, and the higher one stops you first
+Day 1: your floor is $48,000 and your daily limit is $48,900. You close up $600, at $50,600.
+Day 2: the floor opens at $48,600 and the daily limit at $49,500. You close up $1,400, at $52,000.
+Day 3: the floor opens at $50,000 and the daily limit at $50,900. You close down $1,000, at $51,000, just inside the limit. Without TradeShield, losing $1,100 would have failed the account, even though you were still above the floor.
+Day 4: the floor is still $50,000, but the daily limit is now $49,900. This time the floor is higher, so it would stop you first.
+You close up $1,000 on Day 4 and again on Day 5, reaching $53,000. The evaluation is passed.
+Allow up to 72 hours for your dashboard to show the pass. You then pay the activation fee and, once approved, trade a sim-funded account that can earn payouts.
 Is End of Day right for you?
-Choose an EOD account if you scale into winners, sit through intraday noise, and want a floor that ignores open P&L. The daily loss limit is the trade-off: if you tend to revenge-trade after a bad morning, EOD is going to punish that habit hard.
-If you want a drawdown that does not move at all, see the static drawdown plan . If you want to hold positions overnight or through the weekend, see the Diamond Hands plan .
+Pick End of Day if you let winners pull back during the day and can stop before a daily loss limit.
+Pick Static if you want a floor that never moves and no daily loss limit.
+Pick 1 Step if you take profits quickly and want no daily loss limit.
+Pick Diamond Hands or Direct to Funded if you hold positions overnight or through the weekend.
+Test your own numbers in the drawdown calculator , see recent payouts , or read our guide to end of day drawdown .
 Frequently asked questions
 What is an end-of-day drawdown?
-End-of-day drawdown is a maximum loss limit whose upward ratchet only updates at the close of each trading session, based on realized P&L. Unlike live trailing drawdown (which moves up with every spike in open profit), EOD does not ratchet the floor up on unrealized profit; it recalculates once, at session close, from your highest closed-balance high-water mark. Open losses still count intraday, though: a dip that touches your floor or daily loss limit fails the account.
+End-of-day drawdown is a maximum loss limit that moves up only at the close of each trading session, based on your highest closing balance. Open profit during the day does not move it. Open losses still count, though: if your balance touches the floor during the session, the account fails. Touching the daily loss limit fails it too, unless you have the TradeShield add-on.
 How is EOD different from live trailing drawdown?
+EOD drawdown moves up once a day, at the session close, on realized profit. Live trailing drawdown moves up the whole time a trade is open, so a spike you give back can fail the account. With EOD, a pullback on a winning trade does not raise your floor, but open losses still count during the session.
 What account sizes does Elite Trader Funding offer for EOD?
+Two sizes: 50K ($2,000 drawdown, $1,100 daily loss limit, $3,000 target, 8 minis or 80 micros) and 100K ($3,500 drawdown, $2,200 daily loss limit, $6,000 target, 14 minis or 140 micros).
 Is there a daily loss limit on EOD accounts?
+Yes: $1,100 at 50K and $2,200 at 100K. Touching it fails the account. The optional TradeShield add-on turns that hard breach into a soft breach, so you can trade again the next session.
 Can I hold positions overnight on an EOD plan?
+No. Close every trade one minute before the market closes for the instrument you are trading. To hold overnight or through the weekend, see our Diamond Hands or Direct to Funded plans.
 Can I reset a failed EOD evaluation?
+Yes. A reset costs $47 from your trader dashboard, and you can reset as many times as you need. You can also wait: with an active subscription, a failed evaluation resets for free when it renews. A paid reset does not change your renewal date.
 What is the safety net requirement for payouts?
-Ready to trade
-A floor that waits for the close.
-Browse End of Day evaluations and pick the size that matches your daily risk budget. Most EOD traders start with the 50K.
-Browse EOD evaluations
+The safety net is realized profit equal to your max drawdown plus $100: $2,100 on 50K and $3,600 on 100K. You need it, plus 8 Active Trading Days, before your first payout. Once you reach it, your floor locks at your starting balance plus $100 and the daily loss limit is removed. Falling below that floor still fails the account, and payouts can only come from profit above the safety net.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can't earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -181,6 +185,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -203,7 +208,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -219,7 +224,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

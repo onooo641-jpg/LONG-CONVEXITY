@@ -1,0 +1,66 @@
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+This policy aims to prevent potential conflicts of interest and market abuse that may arise from hedging against oneself using the same or correlated instrument on one or multiple accounts. It ensures fair and transparent trading practices for all users.
+Purpose
+The purpose of this policy is to prohibit the practice of hedging against oneself using the same or correlated instrument on one or multiple accounts. This policy seeks to prevent conflicts of interest and protect the market from manipulative behaviors.
+Only trade copiers on ETF's approved list can be used. Before you connect any accounts, check the approved trade copier list and rules .
+Scope
+This policy applies to all clients engaging in trading activities on the Elite Trader Funding (ETF) platform.
+Policy Guidelines
+For which instruments count as correlated, see Correlated and Substantially Similar Instruments .
+Prohibition on Self-Hedge: Hedging against oneself using the same or correlated instrument across the same or multiple accounts is strictly prohibited. Traders cannot open opposite positions on the same instrument, or correlated instrument (e.g. NQ and MNQ, or ES and NQ), in a single account or across two or more accounts they own. This includes accounts at other firms. Going long at ETF and short in the same or a correlated instrument at another firm, broker or trading venue, or the reverse, is hedging and is not allowed. We get reports that match trades across firms, and we may deny or void Rewards and close accounts based on them.
+Rationale for the Policy: Self-hedging can create conflicts of interest and potential market abuse . This practice can be used to manipulate the market and generate artificial price movements, misleading other market participants. It undermines market integrity and is therefore not allowed on the ETF platform.
+Enforcement
+Violations of this policy will result in serious consequences, including immediate suspension or termination of the user’s account and all gains accrued to be null and void.
+Share Article
+Previous Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services Next Policy: Trading for Another User
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration

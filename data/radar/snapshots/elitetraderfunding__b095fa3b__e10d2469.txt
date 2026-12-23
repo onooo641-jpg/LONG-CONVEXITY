@@ -1,0 +1,73 @@
+Tracking Real-Time Drawdown Made Easy | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Tracking Real-Time Drawdown Made Easy
+Tracking Real-Time Drawdown Made Easy
+Monitoring your real-time drawdown and other account information is essential for effective trading. This article explains how to track your drawdown using both Rithmic’s RTraderPro and Tradovate platforms.
+Tracking Real-Time Drawdown with RTraderPro
+If you trade using NinjaTrader8, Quantower, or Sierra Charts, RTraderPro makes it easy to track your real-time drawdown. Follow these steps:
+Log in to RTraderPro: Access the Trader Dashboard module.
+Add Key Fields: To track your real-time drawdown, add these fields:
+Auto Liquidate Threshold Value: Displays the real-time balance that will trigger account failure.
+Auto Liquidate Threshold: Shows the maximum drawdown amount.
+Auto Liquidate Peak Balance: Calculates the liquidation threshold by subtracting your drawdown from the peak balance.
+Note: Daily maintenance occurs after the NY market closes at 4:00 PM CST and around Globex opens. You can also verify your account status on your ETF Trader Dashboard.
+https://elitetraderfunding.app/dashboard
+Tracking Real-Time Drawdown with Tradovate
+Tradovate offers live tracking of your account values. Here’s how to set it up:
+Launch Tradovate: Open the web interface or desktop app.
+2. Add the Accounts Module: Click the Plus button to bring up the module selection window, then drag the Accounts module into your setup.
+3. Customize Columns: Click the settings cog and select the columns you want to track.
+Select the columns that you wish to track. Select the column from the left side and drag it to the right under the Visible section:
+Share Article
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Previous Rithmic Account not showing in NinjaTrader Next NinjaTrader Connection Guide

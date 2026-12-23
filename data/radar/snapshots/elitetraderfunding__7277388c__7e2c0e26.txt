@@ -1,0 +1,74 @@
+Reward Withdrawal Options | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Reward Withdrawal Options
+Reward Withdrawal Options
+Learn how ETF rewards move through Rise, your bank, crypto wallet, and exchange withdrawal options, and what to do before requesting a reward.
+Withdrawal Methods: Bank, Crypto Wallet or Exchange
+When you earn a reward with ETF, your funds are sent through our reward partner, Rise.
+Once your reward is available in Rise, you can withdraw it to:
+Your bank account (local currency or USD, depending on your location)
+A crypto wallet (for example USDC or USDT on supported networks)
+An exchange account (to trade or cash out)
+What You Need to Do
+Request your reward with ETF first. Don't create a Rise account on your own ahead of time: once your reward is requested, ETF will guide you through setting up (or logging in to) Rise.
+Add a withdrawal method in Rise (bank, crypto wallet, or exchange).
+Withdraw your available balance.
+Good to Know
+Already have a Rise account? Don't create a second one. Wait for ETF to guide you.
+The account or wallet you use should be in your own name.
+If you convert currency, use one conversion path only (either convert inside Rise, or let the withdrawal convert) so you don't pay FX fees twice.
+For crypto, always double-check that your wallet supports the exact network you select.
+Latest Reward Information
+Rise manages the withdrawal experience and keeps the details up to date (methods, currencies, timing, and fees).
+For the most current instructions, always check Rise directly:
+Partner site: riseworks.io
+Withdrawal guide: How to Withdraw Funds on New Rise
+If your reward hasn't appeared in Rise yet, open a support ticket via the Boomeo AI chat. If your funds are already in Rise and you need help withdrawing, contact Rise support.
+Share Article
+Next 48-Hour Reward Guarantee
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards Reward Withdrawal Options
+48-Hour Reward Guarantee
+KYC Policy and Registering as a Business
+How Do Rewards Work?
+Rise Sign Up: Create Your Rise Account for Payouts
+Reward Audit FAQ
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies

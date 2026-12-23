@@ -1,6 +1,7 @@
 How do the FTMO and FTMO US Affiliate Programmes differ? | FTMO.com
-20% Off
-Special deal on $100K 1-Step Challenge
+FTMO Refer & Save:
+Give 20%. Get 20%.
+Learn more
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -117,6 +118,8 @@ Premium programme
 Join the top performers
 Scaling plan
 Grow up to $2M
+Refer & Save
+Invite friends and save together
 Start FTMO Challenge
 Start now
 = 1024) && activeItem === 'futures'"
@@ -238,6 +241,7 @@ Grow
 Trading Psychology
 Premium programme
 Scaling plan
+Refer & Save
 Futures
 New
 Get Started
@@ -330,6 +334,8 @@ How do I log in to MT5?
 How do I log in to cTrader?
 How do I log in to TradingView?
 Applications & other Services
+Who can participate in FTMO Refer & Save program?
+How does the FTMO Refer & Save program work?
 Besides an FTMO Account, do you provide any other value for traders?
 Do you offer a Free Trial?
 How about trading psychology? Any help here?
@@ -373,6 +379,7 @@ Each programme runs its own level, calculated in its own currency, from its own 
 Because FTMO tracks in EUR and converts Futures orders from USD while FTMO US tracks natively in USD, equivalent sales can show slightly different figures in the two dashboard views.
 Eligibility and restricted countries
 Country restrictions differ between FTMO and FTMO US, and some apply to affiliates as well as to the clients they refer. See Are there countries where I cannot refer clients or receive payouts?  for the full rules.
+How does the FTMO Refer & Save program work?
 Why should I join FTMO?
 Why is there a fee?
 Who is an FTMO Trader, and how do I become one?

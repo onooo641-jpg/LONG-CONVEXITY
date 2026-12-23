@@ -1,0 +1,169 @@
+EOD vs Intraday Trailing Drawdown: Key Differences | Elite Trader Funding
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+elitetraderfunding
+Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
+See our reviews on Trustpilot
+Quick Links
+Plans
+Rewards
+Affiliates
+Blog
+Help Center
+About Us
+Contact Us
+Purchase Guarantee
+Plans & Products
+Tools
+Quick Links
+Legal
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+Plans & Products
+All Plans
+1 Step
+Static Drawdown
+End of Day
+Diamond Hands
+Fast Track
+Direct to Funded
+Elite Sim-Funded
+LIVE ELITE
+Payouts
+Tools
+ATD Calculator
+Consistency Calculator
+Drawdown Calculator
+Position Size Calculator
+Futures Profit Calculator
+Expectancy Calculator
+Risk of Ruin Calculator
+Cost to Get Funded
+Futures Contract Specs
+Legal
+Privacy Policy
+Delete Account
+Risk Disclosure
+Performance Disclosure
+Trading Disclaimer
+Trade Copier Disclaimer
+Terms of Service
+Data Disclaimer
+Beat the Beast Rules
+Boomeo AI Data Sharing
+Socials
+Discord
+X
+Instagram
+Facebook
+YouTube
+TikTok
+© 2026 Elite Trader Funding LLC.
+Light Dark
+Developed by Quick14
+Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
+Commodity Futures Trading Commission: Futures and Options trading has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the futures markets. Don't trade with money you can't afford to lose. This is neither a solicitation nor an offer to Buy/Sell futures, stocks or options on the same. No representation is being made that any account will or is likely to achieve profits or losses similar to those discussed on this web site. The past performance of any trading system or methodology is not necessarily indicative of future results.
+CFTC RULE 4.41 - Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown. No representation is being made that any account will, or is likely to achieve profits or losses similar to those discussed within this site, support and texts. Our course(s), products and services should be used as learning aids only and should not be used to invest real money. If you decide to invest real money, all trading decisions should be your own
+Testimonials Disclosure: Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Plans
+Resources
+Rewards
+Testimonials
+Blog
+About
+Contact
+Home
+Blog
+Education
+EOD vs Intraday Trailing Drawdown: Key Differences
+Back to Education Education May 24, 2026
+ETF Editorial Team
+EOD vs Intraday Trailing Drawdown: Key Differences
+EOD drawdown moves once a day, on your closing balance. Intraday trailing moves with every new high. See how each works, with a worked example.
+Every prop firm evaluation lives or dies by one rule: the drawdown. Two accounts with the same headline size and the same dollar drawdown can feel completely different to trade, and the reason is usually how that drawdown is measured. End of day drawdown is one of the more trader-friendly versions, and also one of the most misunderstood.
+Ready to trade an EOD account? See the End of Day evaluation for sizes, rules, and pricing.
+This guide explains what end of day drawdown is, how it differs from intraday trailing and static drawdown, and exactly how Elite Trader Funding's EOD accounts work in 2026. Elite Trader Funding is a futures prop firm that has paid out more than $13 million to traders , and we run EOD, static, and trailing evaluations side by side, so the comparisons below come from production rather than theory.
+What Is End of Day Drawdown?
+End of day drawdown is a trailing maximum loss limit that only updates based on your end-of-day balance. Your minimum allowed balance trails your highest closing balance, not the highest point your account touches during the session. Intraday spikes do not lock in a higher floor, because the rule only looks at where you finish each day.
+Picture a $50,000 EOD account with a $2,000 drawdown. You start with a minimum allowed balance of $48,000. If you close a day up $1,000 at $51,000, your minimum rises to $49,000. If the next day you spike to $52,500 intraday but close at $51,000, your floor stays at $49,000, because only the closing balance counts.
+The drawdown trails your highest end-of-day balance, recalculated at each daily close.
+Intraday highs do not move the floor, so a single volatile candle does not tighten your limit.
+It pairs with a daily loss limit measured from the prior day's closing balance.
+On the funded stage the trail stops once your realized profit clears the drawdown, and the floor locks permanently.
+End of Day vs Intraday Trailing Drawdown
+The most important comparison for most traders is end of day versus intraday trailing drawdown, because they punish very different mistakes.
+An intraday trailing drawdown follows the highest point your balance or equity reaches at any moment during the session. Run a $50,000 account up to $52,000 intraday and your floor often trails up immediately, even if you give most of it back before the close. An end of day trailing drawdown ignores those intraday peaks and only ratchets up when you actually close a day higher.
+Intraday trailing: the floor chases your highest intraday equity, so unrealized peaks you never banked can still raise your minimum balance.
+End of day trailing: the floor only moves when you close a day higher, so intraday noise does not count against you.
+That single difference is why traders search specifically for end of day drawdown prop firms. It removes the feeling of being punished for a good intraday run that did not stick to the close.
+End of Day vs Static Drawdown
+End of day drawdown sits between intraday trailing and static drawdown on the forgiveness scale. A static drawdown never moves at all, so the floor is fixed for the life of the evaluation. An end of day drawdown still trails, but only on closing balances, so it tightens more slowly than intraday trailing and faster than static. Many traders run a static account for maximum predictability and an EOD account when they want a larger headline size with a gentler trail than intraday.
+For a full breakdown of the fixed-floor model, see our guide to static drawdown prop firms .
+The Daily Loss Limit on EOD Accounts
+End of day accounts are more forgiving on the trail, but they add a rule that static accounts do not have: a daily loss limit. On Elite Trader Funding EOD evaluations the daily loss limit is calculated from your prior day's closing balance, and intraday losses count toward it. If your balance drops below the daily threshold during the session, the evaluation ends immediately.
+On the 50K EOD account the daily loss limit is $1,100, and on the 100K EOD account it is $2,200. Treat it as a hard intraday stop and size your risk so a single session cannot breach it.
+Elite Trader Funding's End of Day Accounts
+Elite Trader Funding offers two end of day evaluation sizes . Neither carries a consistency rule, and both can be reset if you breach.
+50K EOD: $50,000 starting balance, $2,000 end-of-day trailing drawdown, $1,100 daily loss limit, $3,000 profit target, up to 8 minis or 80 micros.
+100K EOD: $100,000 starting balance, $3,500 end-of-day trailing drawdown, $2,200 daily loss limit, $6,000 profit target, up to 14 minis or 140 micros.
+Both require a minimum of 5 trading days to pass, resets cost $47 if you breach, and repeat traders can lower costs through the rewards program . The exact mechanics are documented in the Elite Trader Funding help center .
+Once you pass and activate your funded account, the end of day drawdown keeps trailing your closing balance until your realized simulated profits equal the maximum drawdown plus $100. At that point the drawdown locks and never moves again, becoming a permanent minimum allowed balance. From there you earn rewards on your simulated profits, and on Live Elite you keep 80% of your profits.
+The same end-of-day model also powers our Diamond Hands account, one of only two Elite Trader Funding accounts that allow swing trading and overnight holds.
+Like most Elite Trader Funding accounts, the end of day accounts use a one step evaluation with a single profit target rather than a two phase challenge.
+How End of Day Drawdown Works: A Worked Example
+Take the 50K EOD evaluation. You start at $50,000 with a $2,000 end-of-day drawdown, so your opening minimum balance is $48,000, plus a $1,100 daily loss limit.
+Day one you close up $1,200 at $51,200. Your end-of-day floor trails up to $49,200, and the next day's loss limit is measured from $51,200.
+Day two you spike to $52,000 intraday but close flat at $51,200. Your floor stays at $49,200, because intraday highs do not count.
+You keep closing higher and reach the $3,000 profit target at $53,000 on or after your fifth trading day. The evaluation is passed.
+You activate your funded account, and the floor keeps trailing your closing balance until your realized simulated profits reach $2,100, then it locks permanently.
+On an intraday trailing account, that day-two spike to $52,000 could have dragged your floor up toward $50,000, leaving far less room. End of day drawdown is what protects you from intraday noise.
+Which Prop Firms Offer End of Day Drawdown?
+End of day drawdown is still less common than intraday trailing, which is the default at many futures prop firms. A growing number of firms now offer an EOD option because traders specifically ask for it. Names like Topstep come up in these searches; their rules vary and change over time, so confirm the current terms on their own sites. Elite Trader Funding offers end of day drawdown as a dedicated evaluation track alongside our static and trailing accounts.
+How to Pass an End of Day Evaluation
+Respect the daily loss limit as a hard intraday stop, since breaching it ends the evaluation on the spot.
+Bank profits by closing days higher, because only your closing balance ratchets the floor in your favor.
+Do not give back a strong intraday run right before the close, since your end-of-day number is what locks in.
+Respect the 5-day minimum and avoid forcing the profit target in a single session.
+Our full guide on how to pass a prop firm evaluation covers risk sizing and discipline in more depth.
+Is an End of Day Account Right for You?
+Choose an end of day account if you want a larger headline account size with a trail that ignores intraday noise, and you are comfortable managing a daily loss limit. Choose a static account if you want a floor that never moves at all and no daily limit. Choose intraday trailing only if you want the cheapest entry and you rarely give back intraday gains. Many Elite Trader Funding traders hold both an EOD and a static account for different strategies.
+If you want to test your edge with stakes attached, Elite Trader Funding also runs trading competitions with cash prizes.
+Ready to Trade an End of Day Account?
+Elite Trader Funding offers 50K and 100K end of day evaluations with no consistency rule and a drawdown that only trails your closing balance. Browse the end of day evaluations , pick your size, and trade with a gentler trail. Most EOD traders start with the 50K End of Day evaluation .
+Once you are funded, you can also earn by referring other traders through the Elite Trader Funding affiliate program .
+Related Articles
+How to get a futures funded account in 2026
+How prop firm rewards actually work
+How to pass a prop firm evaluation
+Cheapest prop firms: price vs value
+Static drawdown: the closest thing to a real cash account
+Swing trading prop firms: which allow overnight holds
+One step prop firms: how single phase evaluations work
+Pricing, promotions, and product details referenced in this article reflect information available at the time of publication and may have changed. Visit elitetraderfunding.app/evaluations for current pricing.
+Frequently Asked Questions
+What is end of day drawdown in a prop firm?
+End of day drawdown is a trailing maximum loss limit that only updates based on your end-of-day balance. Your minimum allowed balance trails your highest closing balance rather than the highest point your account reaches intraday, so intraday spikes do not lock in a higher floor. It is more forgiving than an intraday trailing drawdown.
+How is end of day drawdown different from intraday trailing drawdown?
+Does end of day drawdown have a daily loss limit?
+Which prop firms offer end of day drawdown?
+Does Elite Trader Funding offer end of day accounts?
+What happens to the end of day drawdown after I get funded?
+Is end of day or static drawdown better?
+Ready to get funded?
+Prove your edge in an ETF evaluation, then trade an Elite Sim-Funded account toward real payouts. Trading futures involves substantial risk of loss.
+Start your evaluation Skip the eval — Direct to Funded
+On this page
+What Is End of Day Drawdown? End of Day vs Intraday Trailing Drawdown End of Day vs Static Drawdown The Daily Loss Limit on EOD Accounts Elite Trader Funding's End of Day Accounts How End of Day Drawdown Works: A Worked Example Which Prop Firms Offer End of Day Drawdown? How to Pass an End of Day Evaluation Is an End of Day Account Right for You? Ready to Trade an End of Day Account? Related Articles FAQ
+Share Article
+Sign In Sign Up
+Sign Up

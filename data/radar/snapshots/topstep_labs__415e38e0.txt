@@ -25,7 +25,7 @@ Getting Started
 Topstep Pricing and Payment Questions
 Topstep Pricing and Payment Questions
 Everything about costs, pricing, and payments in one place.
-Updated over a week ago
+Updated today
 Table of contents
 Topstep accepts Visa, Mastercard, American Express, and Discover. You may also choose to pay via Google Wallet or Apple Pay. PayPal is not supported. Sales tax may be added at checkout where applicable.
 Trading Combine
@@ -45,6 +45,7 @@ $229/month
 The Details:
 Standard Path: Lower monthly cost. $149 Activation Fee charged once per Express Funded Account (XFA) earned. Best for Traders still building consistency.
 No Activation Fee Path: Higher monthly cost. No fee when you pass. Best for Traders confident they’ll pass in 1–2 attempts.
+Please note: Starting December 16, 2026, you may purchase up to 20 Trading Combines with Daily Loss Limits each month (see Responsible Trading Advantage below). You may purchase up to 5 Trading Combines without Daily Loss Limits each month. Learn more here .
 Reset Pricing
 Account Size
 Standard Path
@@ -78,7 +79,7 @@ $399
 $9K Challenge
 $599
 Challenges are one-time purchases. There is no subscription, and no Rebills. There is no fee to activate the Payout Round.
-Challenges don’t offer Resets. The Starter and Launchpad Challenges are the exception. The Starter Challenge has 2 free Resets in the Challenge Round and the Launchpad Challenge can be Reset once in the Challenge Round for $10.
+Most Challenges don’t offer Resets. The Starter and Launchpad Challenges are the exception. The Starter Challenge has 2 free Resets in the Challenge Round and the Launchpad Challenge can be Reset once in the Challenge Round for $10.
 Some Challenges are limited to eligible Traders. Learn more in Topstep Challenges .
 Express Funded Account Activation & Reactivation
 ☝️ Activation
@@ -116,8 +117,8 @@ Best bid/ask; required for chart trading
 Included
 Level 2 (DOM)
 Multiple bid/ask levels; required for DOM/Matrix trading
-$38/month
-Level 2 is billed on the 28th of each month and is not prorated.
+$44/month
+Level 2 data is billed on the last day of each month and is not prorated.
 To add it: Dashboard → Accounts → Add-Ons → Depth of Market Bundle.
 ☝ Live Funded Account® (LFA) Traders are subject to Professional Data fees. See the LFA Costs article for details.
 Commissions and Fees
@@ -200,7 +201,7 @@ Already filed one? You can still contact Trader Support to discuss your options.
 What If You Want to Dispute a Charge?
 Contact Trader Support first. We’ll review your situation and let you know what’s available under our refund policies .
 Related Articles
-Professional Behavior at Topstep
+Am I Eligible to Trade with Topstep?
 Getting Started with the Topstep Dashboard
 Topstep Labs
 Topstep Challenges

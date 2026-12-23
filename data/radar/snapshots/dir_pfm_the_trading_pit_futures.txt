@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Th
 The Trading Pit Futures
-2297
+2296
 CEO
 Daniela Egli
 Country
@@ -69,7 +69,7 @@ Part of
 The Trading Pit ( 4 years )
 Th
 The Trading Pit Futures
-2297
+2296
 Liechtenstein
 Set as Favorite
 CEO
@@ -82,8 +82,8 @@ Years in Operation
 4 years in futures
 Part of
 The Trading Pit ( 4 years )
-4.5
-11
+4.3
+12
 total reviews
 5
 9
@@ -94,30 +94,30 @@ total reviews
 2
 0
 1
-1
+2
 Th
 The Trading Pit Futures
-4.5 11
+4.3 12
 MATCH
 New Offer
 10% OFF
 Th
 The Trading Pit Futures
-4.5 11
+4.3 12
 10% off all accounts
 CODE MATCH Copied to clipboard
 Th
 The Trading Pit Futures
-4.5 11
+4.3 12
 New Offer
 10% OFF
 10% off all accounts
 CODE MATCH Copied to clipboard
-Overview Challenges 5 Reviews 11 Offers 1 Payouts New Discussions 0
+Overview Challenges 5 Reviews 12 Offers 1 Payouts New Discussions 0
 The Trading Pit Futures - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 The Trading Pit Futures Firm AI Summary
-The Trading Pit Futures is a prop firm based in Liechtenstein, established in February 2022. It offers futures trading with 1 Step and 2 Steps program types, with account sizes from $10,000 to $100,000. Supported platforms include Sierra Chart, MotiveWave, TradingView, Quantower, NinjaTrader, Tradovate, and ATAS Orderflow Trading, among others. Tradable assets include forex, indices, commodities, cryptocurrencies, shares, and futures. Leverage varies by asset class and broker; on MT4 with GBE...
+The Trading Pit Futures is based in Liechtenstein and was established in February 2022. It offers futures programs in 1 Step and 2 Steps formats, with account sizes from $10,000 to $100,000. Supported platforms include Sierra Chart, MotiveWave, TradingView, Jigsaw Daytradr, Quantower, R Trader Pro, VolFix, R Trader, Volsys, Tradovate, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. Listed tradable assets are Forex, indices, commodities, cryptocurrencies, shares, and futures; leverage...
 Show More
 Firm Overview
 Broker :
@@ -297,7 +297,7 @@ The official The Trading Pit Futures website is https://www.thetradingpit.com/fu
 How do I get started with The Trading Pit Futures?
 Pick one of the The Trading Pit Futures evaluations by account size, pass it without breaching the drawdown, then move to a funded account and request payouts under the firm's rules. Some futures firms bill evaluations monthly or charge an activation fee once you pass, so check the full The Trading Pit Futures cost on the Challenges tab.
 Is The Trading Pit Futures legit?
-The Trading Pit Futures is a real prop firm listed on PropFirmMatch, operating since 2022 and based in Liechtenstein. Traders rate it 4.5 from 11 reviews. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
+The Trading Pit Futures is a real prop firm listed on PropFirmMatch, operating since 2022 and based in Liechtenstein. Traders rate it 4.3 from 12 reviews. A listing is not an endorsement: read the rules and recent reviews before you buy a challenge.
 Help Center
 Additional Information
 Discover everything you need to know about The Trading Pit Futures. This page covers all the essentials in one place, including broker details, available trading platforms, payout structures, payment methods, supported instruments, leverage, commissions, and key firm rules.

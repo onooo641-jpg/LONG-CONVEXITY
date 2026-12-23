@@ -10,7 +10,7 @@ Sign in
 Sign in
 Get funded
 Privacy Notice
-Last modified: August 10, 2026
+Last modified: December 22, 2026
 I. Introduction
 Tradeify Holdings, Corp. and its affiliates, successors and/or assigns (collectively, the “ Company ,” “ we ,” “ our ” or “ us ”) respect your privacy and are committed to protecting it through our compliance with this policy.
 This Privacy Policy (this “ Policy ”) describes the types of information we may collect from you or that you may provide when you visit www.tradeify.co and www.app-f.tradeify.co (collectively, our  “Website” ), as well as our social media pages, and our products and services (collectively, the “ Services ”), and our practices for collecting, using, maintaining, protecting, and disclosing that information.
@@ -125,6 +125,9 @@ We currently store your personal information in the United States, but your pers
 If you make a request under sections (A) – (E) above, requests can be emailed directly to support@tradeify.co . Please try to provide us with as much detail as possible as to what you are seeking. The GDPR and UK GDPR allow us one (1) calendar month to respond to requests from the date we receive your request.
 The legal basis for processing your personal information is: You have given us consent by agreeing to abide by our Privacy Policy and Terms of Use and continuing to access the Services; and
 Processing is necessary in order for us to provide the Services and comply with legal obligations.
+We have appointed representatives in the UK and EU in accordance with Article 27 of the UK GDPR and Article 27 of the EU GDPR. If you have any questions or comments about the processing of your personal data, including questions about this privacy notice or the exercise of your privacy rights, you may email us at legal@tradeify.co or contact Tradeify’s Article 27 representatives using the information listed below:
+If you are located in the EU please contact our EU representative: Fieldfisher Tech Rechtsanwaltsgesellschaft mbH, Amerigo-Vespucci-Platz 1 20457 Hamburg, Germany, art27.EUrep@tradeify.co
+If you are located in the UK please contact our UK representative: Condor ALS ALP, Riverbank House, 2 Swan Lane, London EC4R 3TT United Kingdom, art27.UKrep@tradeify.co
 b. Your California Privacy Rights
 California’s “Shine the Light” law, permits our users who are California residents to request and obtain from us a list of what personal data (if any) we disclosed to third parties for their own direct marketing purposes in the previous calendar year and the names and addresses of those third parties. Requests may be made only once per year per person, must be sent to the email address below, and are free of charge. To make such a request, please send an email to support@tradeify.co.
 California Notice of Collection and Use of Personal Data
@@ -199,6 +202,7 @@ It is our policy to post any changes we make to this Policy on this page. If we 
 XII. Contact Information
 To ask questions or comment about this Policy and our privacy practices, contact us at:
 support@tradeify.co .
+If you are located in the EU or UK, you can also contact our Article 27 representatives. Their details are in Section IX.a.
 Be the first to get limited time deals
 Get one email per week filled with deals, insights and tips.
 Please enter valid email

@@ -1,4 +1,4 @@
-Direct to Funded (DTF): Skip the Evaluation | Elite Trader Funding
+Direct to Funded Futures Account: No Evaluation | Elite Trader Funding
 Plans
 Resources
 Rewards
@@ -6,40 +6,34 @@ Testimonials
 Blog
 About
 Contact
-Direct to Funded
 Direct to Funded (DTF) Trading Account
-Skip the evaluation phase. Pay once, trade immediately in a sim-funded environment, and start earning payouts. 10K Mini Inferno, 50K and 100K sizes, no monthly subscription.
-Trader level: Master
+Direct to Funded is Elite Trader Funding's no-evaluation futures account. You pay once, start in a simulated funded account, and trade toward real payouts.
+Get Direct to Funded See prices
+monthly or activation fees $ 0
+Active Trade Days to a payout (10K) 5
+account sizes 3
 Drawdown Type End of Day or Static (varies by size)
 Daily Loss Limit None
 Micro Scaling 1 mini = 1 micro
-This plan is built for traders who want to skip the normal evaluation phase and prove themselves immediately in a Sim-Funded environment. There's no challenge to pass, once you sign up, you can trade towards earning a payout and real capital invested in Live markets.
 Trader level Master
-Min trading days (eval) None (skip phase)
-Min qualified days (per cycle) Varies by size (as few as 5 on 10K)
+Evaluation None
+Overnight and weekend holds Allowed
 Profit split Up to 100%
-Max withdrawal / payout cycle Up to $5,000 (varies by size & cycle)
+Max per payout $1,200 to $5,000 by size
+Accounts per trader Up to 5 active
 What is Direct to Funded?
-Pay once, skip the eval
-One payment unlocks a sim-funded account immediately. No Phase 1 target to pass and no monthly evaluation subscription.
-The most expensive path
-DTF is the priciest way to start at ETF. You are paying upfront for the shortcut past the evaluation grind.
-Built for proven traders
-Designed for experienced, edge-proven traders who would rather pay once to trade tomorrow than spend a month in an evaluation.
-Direct to Funded (DTF for short) is a one-time-payment sim-funded futures account. There is no evaluation to pass. You pay once at purchase and start trading immediately in the same sim-funded environment a passing evaluation would have unlocked. Your goal is no longer to pass a target. Your goal is to earn a payout.
-The trade-off is upfront cost. DTF is the most expensive way to start trading at ETF, because you are paying for the shortcut. In exchange, you skip every part of the evaluation grind: no monthly subscription, no Phase 1 target, no resets to plan around.
-DTF is built for experienced traders who already know their edge works and would rather pay once to be in a sim-funded account tomorrow than spend a month proving the edge in an evaluation first.
-DTF vs a standard evaluation
-The two paths to a funded ETF account differ on three big axes: the evaluation phase, the billing model, and how micros scale.
+Direct to Funded, or DTF, skips the evaluation. You start in the same kind of sim-funded account that traders on our other plans have to pass an evaluation to reach, so every qualifying day counts toward a payout.
+You pay more upfront than for an evaluation of the same size, and micros count the same as minis. It suits experienced traders who already know their strategy works. New to the idea? Read what instant funding actually means .
+Direct to Funded vs an evaluation
 Rule Direct to Funded Standard evaluation
-Evaluation phase None. Start trading immediately in a sim-funded account. Yes. Pass a profit target without breaching the drawdown before activation.
-Billing model One-time payment. No monthly subscription on the trader account. Monthly evaluation subscription + monthly activation fee on the funded account.
-Micro scaling 1 mini = 1 micro. No micro size advantage. 1 mini = 10 micros. Micros offer 10× the position headroom.
-Daily loss limit None. Depends on plan. EOD and Diamond Hands enforce a hard-breach daily loss limit.
-Best for which trader? Experienced traders who want to skip evaluation entirely and pay once for a shortcut to payouts. Most traders. Lower upfront cost, proves edge before activation, smaller resets.
-For most traders the standard evaluation route is more cost-efficient: the resets are cheap, the subscriptions are small, and the upside is the same once you are funded. DTF is the shortcut for traders who would rather pay more upfront than spend time in the evaluation.
+Evaluation None. You start in a sim-funded account. Reach a profit target without breaking the rules first.
+What you pay One payment. No activation fee and no monthly charge. Most renew monthly until you activate or cancel. Activation is a monthly or one-time fee. Fast Track is paid once.
+Micros 1 micro counts the same as 1 mini. 10 micros count as 1 mini.
+Daily loss limit None. On End of Day and Diamond Hands only.
+Overnight holds Allowed, weekends included. On Diamond Hands only.
+Best for which trader? Experienced traders who would rather pay more to start now. Traders who want a lower upfront cost or full use of micros.
+For most traders an evaluation costs less to start. Payout limits and qualifying days also differ by plan, so compare those before you choose.
 What you'll like, and what to watch out for
-The same pros and cons we show on the homepage plan picker, in one place.
 Pros
 Skip Evaluation Process
 Hold Trades through overnight and the weekends
@@ -54,91 +48,108 @@ Cons
 High stakes for beginners
 Limited contract sizes
 Less forgiveness for errors
-DTF account sizes
-Three sizes. The drawdown style differs between sizes: the 10K Mini Inferno and 50K run an EOD trailing drawdown, 100K runs a fixed floor.
+Direct to Funded account sizes
 10K Mini Inferno
-Balance $10,000
-Drawdown $1,500 EOD trailing
-Profit target $1,600
+Drawdown $1,500 end-of-day trailing
+Safety net $1,600 profit
 Max position 2 minis or 2 micros
+Active Trade Days per payout 5
+A day counts at $150 and 50% of best day
+Payout range $500 to $1,200
 50K Direct to Funded
-Balance $50,000
-Drawdown $5,000 EOD trailing
-Profit target $5,100
+Drawdown $5,000 end-of-day trailing
+Safety net $5,100 profit
 Max position 5 minis or 5 micros
+Active Trade Days per payout 15
+A day counts at $600 and 62% of best day
+Payout range $1,000 to $2,500, later $5,000
 100K Direct to Funded
-Balance $100,000
 Drawdown $5,000 fixed
-Profit target $5,100
+Safety net $5,100 profit
 Max position 3 minis or 3 micros
-DTF is sold one-time. Check the live evaluations page for current pricing and active promotions.
+Active Trade Days per payout 20
+A day counts at $500 and 50% of best day
+Payout range $500 to $1,500, later $5,000
 Direct to Funded prices
-Direct to Funded evaluation prices in USD Account Price Billing Activation fee Reset fee
+Direct to Funded prices in USD Account Price Billing Activation fee Reset fee
 10K Mini Inferno $357 One-time None $200
 50K DTF $747 One-time None $297
 100K DTF $997 One-time None $447
 List prices in USD. Promotions and coupon codes can lower the price at checkout.
-How the DTF plan works
-The rules below apply to all three DTF account sizes. The drawdown style differs between sizes. Everything else is the same.
-Skip the evaluation phase
-DTF starts in a sim-funded account. There is no Phase 1 and no profit target to unlock activation. The activation is immediate at purchase.
-One-time payment
-You pay once for the DTF account. There is no monthly evaluation subscription. Funded activation fees on the trader account follow standard ETF rules once you start earning payouts.
+See today's prices and promotions on the evaluations page .
+How Direct to Funded works
+One payment
+There is no evaluation subscription, no activation fee and no monthly charge. The account renews at $0 every 30 days.
+Keep that $0 renewal active. The account depends on it.
 No daily loss limit
-You are governed only by the drawdown style for the size you bought. The 10K Mini Inferno and 50K use an end-of-day trailing drawdown; 100K uses a $5,000 fixed drawdown.
-No daily ceiling means one bad session can breach the drawdown and end the account.
-1 mini = 1 micro (no micro headroom)
-DTF is the only ETF plan where micros do not multiply your position headroom. The cap on the 50K is 5 minis or 5 micros, and micros do not give you 10× the size.
-Sizing up with micros is not an option here, so plan position size around the mini cap.
-First payout after qualifying days
-You can earn your first payout once you complete the qualifying trading days for your account size (as few as 5 on the 10K Mini Inferno) and meet the safety net (as little as $1,600 on the 10K), without breaching the drawdown.
+Your drawdown is the loss limit. It trails your highest end-of-day balance on the 10K and 50K, and is fixed at $5,000 on the 100K.
+Without a daily limit, one bad session can end the account.
+1 micro counts as 1 mini
+On our evaluations, 10 micros count as 1 mini. Here they count one for one, so the 50K cap is 5 contracts whether you trade minis or micros.
+Going over the cap can fail the account and forfeit its profits.
 Hold overnight and through the weekend
-DTF permits swing trading, so you can carry open positions across the overnight session and the weekend, with no flatten-before-close requirement. Manage gap risk across sessions.
-One trade per week to stay active
-At least one placed trade per week is required to keep your DTF account in good standing.
-Miss a week and the account is closed and any pending payouts are voided.
-Safety net for payouts
-Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
+You can keep positions open past the close and across the weekend.
+Gap risk is yours when the market reopens.
+Safety net
+Earn your max drawdown plus $100 before you can request a payout. The floor then stops trailing and locks at $10,100 on the 10K or $50,100 on the 50K. On the 100K it always stays at $95,000.
+Falling to the floor still fails the account.
+What counts toward a payout
+A day counts when it clears a minimum profit and a share of your best day, both set by account size. You need 5, 15 or 20 of them for each payout.
+Payouts are capped at $25,000 per trader per SIM round and $150,000 lifetime.
+Paid resets, no limit
+If you fail, you can reset the account for a fee instead of buying a new one. The price table shows the fee for each size.
+Trade at least once a week
+Place one trade a week to keep the account active, or tell us you need a break with the trading-break form.
+Miss a week and the account is closed and pending payouts are voided.
+One more to know: once a funded account is up 20%, losing more than 35% of its total profit removes it from the Elite Sim-Funded program. See how the loss limit rule works .
 Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the Direct to Funded help article .
-Worked example: first payout on a 10K Mini Inferno DTF
-The 10K Mini Inferno is the quickest path to a payout in the DTF lineup: just 5 Active Trade Days and a $1,600 safety net, versus 15 on the 50K and 20 on the 100K. Your starting balance is $10,000, your EOD trailing drawdown is $1,500, and your safety net to first payout is $1,600.
-Starting balance $10,000 Sim-funded from day one
-EOD trailing drawdown $1,500 Trails your highest end-of-day balance
-Safety net $1,600 Realized profit to first payout
-Account value EOD trailing floor Safety net Starting balance
-At purchase your floor is $8,500. There is no evaluation phase, so you are trading sim-funded from day one.
-You trade within the 2-mini cap. After your 5 Active Trade Days you have closed +$1,700 realized. Your balance is $11,700; the floor has trailed to $10,200.
-You have cleared the $1,600 safety net (your $1,500 max drawdown + $100) with the minimum qualifying days satisfied, so you are eligible for your first payout, up to $1,200 per cycle on the 10K.
-Because the safety net is cleared, the drawdown is permanently removed for payout eligibility and standard payout cycles continue from there.
-The math that makes the Mini Inferno interesting is speed: 5 Active Trade Days and a $1,600 safety net put a payout within reach faster than any other DTF size. Whether that quicker path is worth the tighter 2-mini cap is the call the comparison above is built to help you make.
-Is DTF right for you?
+Worked example: first payout on a 10K Mini Inferno
+You start at $10,000 with a floor of $8,500. To request a payout you need 5 Active Trade Days and a balance above the $11,600 safety net.
+Account value End-of-day trailing floor Safety net Starting balance
+Days 1 and 2: you make $560 a day. Your balance is $11,120 and the floor has trailed up to $9,620.
+Day 3: another $560 takes you to $11,680, past the safety net. The floor locks at $10,100 and stops trailing.
+Day 5: two more $560 days bring you to $12,800, with 5 Active Trade Days done.
+Payout: you have $1,200 above the safety net, so you can request from $500 to $1,200.
+The safety net itself cannot be paid out. With 5 qualifying days but a balance of $11,700, only $100 would sit above it, which is below the $500 minimum.
+Is Direct to Funded right for you?
 Quick decision guide
-Choose DTF if your edge is proven, you would rather pay once than spend a month in an evaluation, and the tighter position cap (1 mini = 1 micro) is acceptable for the size you bought.
-Choose a standard evaluation if you want the cheapest path in or you want micros to multiply your position headroom.
-If you want the cheapest possible entry, see Fast Track . If you want a drawdown that does not move at all, see the static drawdown plan .
+Choose Direct to Funded if your strategy is proven and you would rather pay more now than trade an evaluation first.
+Choose an evaluation if you want a lower upfront cost or full use of micros.
+For our lowest-priced evaluation, see Fast Track . To hold overnight with a lower upfront price than the 50K or 100K, see Diamond Hands . For a floor that never moves, see the Static plan .
 Frequently asked questions
-What is Direct to Funded (DTF)?
-DTF is a one-time-payment sim-funded futures account that lets you skip the evaluation phase entirely. There is no Phase 1 and no profit target to unlock activation. You pay once and start trading toward a payout immediately.
-How is DTF different from a normal evaluation?
-What account sizes does Elite Trader Funding offer for DTF?
-Why are micros not 10× the position size like other plans?
-Is there a daily loss limit on DTF?
-Can I hold positions overnight on DTF?
-When can I take my first payout on DTF?
+Can I get a funded futures account without an evaluation?
+Yes. Direct to Funded, or DTF, is Elite Trader Funding’s no-evaluation account. You pay once and start in a simulated funded account, where you can trade toward real payouts.
+Is Direct to Funded real money?
+The account is simulated and the payouts are real money. ETF can later move you to LIVE ELITE, where you trade our real capital.
+Are there monthly or activation fees?
+No. Direct to Funded is one payment, with no activation fee and no monthly charge. Resets and optional extras, such as the Rithmic data feed, cost more.
+When can I request my first payout?
+After 5 Active Trade Days on the 10K Mini Inferno, 15 on the 50K or 20 on the 100K. You also need to clear the safety net, $1,600 on the 10K and $5,100 on the others, plus the minimum payout: $500 on the 10K and 100K, or $1,000 on the 50K.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can’t earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
+How much can I be paid?
+Up to $1,200 per payout on the 10K. The 50K starts at up to $2,500 and the 100K at up to $1,500, and both rise to $5,000. The total is capped at $25,000 per trader per SIM round and $150,000 lifetime.
+Can I hold positions overnight?
+Yes. You can hold overnight and through the weekend. Gap risk is yours to manage when the market reopens.
+Can I reset a Direct to Funded account?
+Yes. You can reset it for a fee, as many times as you need. The fee depends on the account size and is in the price table on this page.
+Why do micros count the same as minis?
+It is part of the trade-off for skipping the evaluation. On our evaluations 10 micros count as 1 mini, but on Direct to Funded each micro uses one full position.
 Ready to trade
 Skip the evaluation. Start sim-funded.
-Pay once for a DTF account and trade toward your first payout from day one. Three sizes available, no monthly subscription on the trader account.
+Pay once and trade toward your first payout from day one. Three sizes, no monthly or activation fees.
 Browse DTF accounts
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -171,6 +182,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -193,7 +205,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -209,7 +221,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

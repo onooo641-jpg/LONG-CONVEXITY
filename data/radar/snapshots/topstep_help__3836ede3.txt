@@ -27,10 +27,10 @@ Live Funded Account®
 Live Funded Account Parameters
 Live Funded Account Parameters
 The XFA proved you belong here. Live is where it counts — real capital, real markets, no ceiling on what you can earn.
-Updated this week
+Updated today
 Table of contents
 The Basics
-Real capital. Real markets. The Live Funded Account® (LFA) is the big leagues — Topstep's money behind you, no Payout caps, and unlimited growth potential. When the call-up comes, all Express Funded Accounts (XFA) close. This is what you've been working toward.
+Real capital. Real markets. The Live Funded Account® (LFA) is the big leagues — Topstep's money behind you, no Payout caps, and unlimited growth potential. When the call-up comes, Express Funded Accounts (XFA) close. This is what you've been working toward.
 Live Account Size
 Your LFA size is based on the average account size (the funded tier of each XFA — $50K, $100K, or $150K — not the current balance) of all active, eligible XFAs with at least 1 Payout. If you haven't requested any Payouts yet, all XFAs are averaged together. The average is rounded up to the nearest tier ($50K, $100K, or $150K).
 Example: Four 50K XFAs + one 150K XFA = 70K average → rounds up to $100K LFA .
@@ -137,15 +137,15 @@ Shoulder Tap Express Funded Account
 A Shoulder Tap XFA is a simulated funded account created after a call down from Live. Part of the LFA risk framework — a structured path back to Live trading if needed. Call-back is discretionary, based on overall trading behavior. Learn more →
 Live Funded Account FAQs
 Can I decline the invitation to move to Live and stay in my XFA?
-Yes. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage or Final Payout to Cash Out. Learn more here !
+You can decline the call up to live, but your Express Funded Account will close regardless. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage (US Traders only) or Final Payout to Cash Out. Learn more here .
 ​
-Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
+​ Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
 How long does it take to create a Live Funded Account?
 7 to 10 business days. Topstep will notify you as soon as it's ready.
 How is my Live Funded Account size determined if I haven't received any Payouts yet?
 In most cases, only Express Funded Accounts with at least 1 Payout are used to calculate your LFA size. However, if you haven't received any Payouts at the time you're called up, all of your active, eligible Express Funded Accounts will be averaged together instead.
 Can I have more than one Live Funded Account?
-You can only have one (1) Live Funded Account active. When you receive a Live Funded Account, all Express Funded Accounts are closed.
+You can only have one (1) Live Funded Account active. When you receive a Live Funded Account, all Express Funded Accounts are closed. ​ Exception: Best Trading Combines , purchased through Labs, do not have a path to Live and therefore those Express Funded Accounts stay open.
 If I lose my LFA, can I go straight back to an XFA without a Trading Combine?
 No. You must pass a Trading Combine first. From there, demonstrate consistency in an XFA before being called back up to Live.
 Can I take Payouts before unlocking all my Reserve?
@@ -175,11 +175,11 @@ Can I have Trading Combines while I have a Live Funded Account?
 Yes. You can have Trading Combines while actively trading a Live Funded Account. The restriction is only on activation — a passed Trading Combine cannot be activated into an Express Funded Account while your Live Funded Account is active. That option becomes available again if the Live Funded Account is lost.
 Tip: You can duplicate trades across multiple accounts using a trade copier. Learn more here .
 Related Articles
+Trading Combine® Parameters
 Express Funded Account™ Parameters
 Topstep Payout Policy
 Live Funded Account Call Up and Call Down Process
 What is a Pro Account?
-Topstep Labs
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

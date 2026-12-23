@@ -1,11 +1,11 @@
 Práticas comerciais proibidas e restrições comerciais | Audacity Capital
-Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis. Código: XMAS Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis.
-Código: XMAS Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis.
-Código: XMAS Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis.
-Código: XMAS Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis.
-Código: XMAS Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis.
-Código: XMAS Oferta de Natal — 20% DE DESCONTO em todos os programas. Na compra de um desafio selecionado, ganhe outro grátis.
-Código: XMAS
+Celebrando 14 anos, 14% de desconto Para todos os programas Código: 14th Celebrando 14 anos, 14% de desconto Para todos os programas
+Código: 14th Celebrando 14 anos, 14% de desconto Para todos os programas
+Código: 14th Celebrando 14 anos, 14% de desconto Para todos os programas
+Código: 14th Celebrando 14 anos, 14% de desconto Para todos os programas
+Código: 14th Celebrando 14 anos, 14% de desconto Para todos os programas
+Código: 14th Celebrando 14 anos, 14% de desconto Para todos os programas
+Código: 14th
 🎓 Junte-se à Trader University
 Sobre
 Financiamento
@@ -16,7 +16,7 @@ Recursos
 PT English Türkçe Español Français Italiano Português Deutsch Filippino Русский العربية हिन्दी 日本語
 Login
 Guia completo de práticas comerciais proibidas
-Na Audacity Capital, espera-se que os traders tomem decisões comerciais independentes e informadas e gerenciem os riscos com responsabilidade. Para promover um ambiente de negociação justo e consistente, as práticas abaixo são proibidas. Este guia explica cada restrição, por que ela se aplica e como reconhecer exemplos comuns.
+Na AudaCity Capital, espera-se que os traders tomem decisões comerciais independentes e informadas e gerenciem os riscos com responsabilidade. Para promover um ambiente de negociação justo e consistente, as práticas abaixo são proibidas. Este guia explica cada restrição, por que ela se aplica e como reconhecer exemplos comuns.
 Se você não tiver certeza se uma estratégia de negociação ou uma ferramenta automatizada é permitida, entre em contato com nossa equipe de suporte antes de usá-la em sua conta.
 Descrição
 Negociação de alta frequência (HFT)
@@ -78,7 +78,7 @@ Depois de uma negociação de ouro perdida, um trader entra repetidamente na mes
 Esclarecimento importante A proibição diz respeito a aumentos de exposição causados por perdas. Descrever uma estratégia como “planejada” não isenta um aumento no estilo martingale após uma perda.
 Uso de consultores especializados (EAs) terceirizados
 O que é: Usando um Expert Advisor (EA), bot de negociação ou algoritmo de negociação automatizado que você não desenvolveu pessoalmente. Isso inclui EAs comprados comercialmente, EAs alugados, bots baixados, algoritmos compartilhados ou sistemas de negociação automatizados criados por outro indivíduo ou empresa.
-Por que não é permitido: Na Audacity Capital, os comerciantes só podem usar EAs que eles desenvolveram pessoalmente. Isso garante que os negociantes mantenham total propriedade e controle sobre suas estratégias de negociação e que sua atividade de negociação reflita suas próprias decisões e metodologia de negociação.
+Por que não é permitido: Na AudaCity Capital, os comerciantes só podem usar EAs que eles desenvolveram pessoalmente. Isso garante que os negociantes mantenham total propriedade e controle sobre suas estratégias de negociação e que sua atividade de negociação reflita suas próprias decisões e metodologia de negociação.
 EAs vendidos comercialmente, EAs codificados por terceiros, bots de negociação baseados em sinais ou qualquer software de negociação automatizado obtido de fontes externas não são permitidos, independentemente de o software ser gratuito ou pago.
 Exemplos de atividades proibidas:
 Comprar um EA de um mercado on-line ou de um fornecedor terceirizado e usá-lo em sua conta.
@@ -88,7 +88,7 @@ Usando sistemas de negociação automatizados alugados, compartilhados ou basead
 Executar um EA que executa negociações com base em sinais ou estratégias fornecidos por um serviço externo ou por terceiros.
 Usando um EA desenvolvido por outro trader, amigo, desenvolvedor ou grupo de negociação, independentemente de você ter pago por ele.
 Exemplo: Um trader compra um EA de scalping disponível comercialmente em um site de terceiros e o instala em sua conta financiada. Embora o trader opere pessoalmente o software e controle suas configurações, o EA não foi desenvolvido por ele. Portanto, usá-lo viola essa regra.
-O que é permitido? Os comerciantes podem usar seus próprios EAs desenvolvidos pessoalmente, desde que o EA cumpra todas as outras regras de negociação da Audacity Capital e práticas comerciais proibidas. O fato de um EA ser desenvolvido pessoalmente não o isenta de restrições sobre estratégias proibidas ou comportamento comercial.
+O que é permitido? Os comerciantes podem usar seus próprios EAs desenvolvidos pessoalmente, desde que o EA cumpra todas as outras regras de negociação da AudaCity Capital e práticas comerciais proibidas. O fato de um EA ser desenvolvido pessoalmente não o isenta de restrições sobre estratégias proibidas ou comportamento comercial.
 Média de custo em dólares (DCA)
 O que é Aumento de uma posição perdedora existente à medida que o preço se move ainda mais em relação à entrada original, independentemente de as posições adicionadas usarem tamanhos de lote iguais ou diferentes, na esperança de uma reversão.
 Por que não é permitido A exposição adicional a uma posição perdedora aumenta o risco de redução se o mercado não reverter e pode substituir a esperança por um plano de saída definido.
@@ -171,7 +171,7 @@ Um trader define pedidos pendentes pouco antes do fechamento semanal, especifica
 Esclarecimento importante Manter uma posição aberta durante o fim de semana não é automaticamente descrito como proibido. A regra visa a exploração intencional de lacunas. Após a análise, as violações identificadas podem resultar na remoção dos lucros associados, na rejeição do pagamento ou no encerramento da conta.
 Apostas direcionais únicas
 Single Directional Betting refers to trading behaviour where a trader relies excessively on one market direction or a particular trading idea, resulting in concentrated exposure or trading performance that depends disproportionately on a single market movement.
-A Audacity Capital reconhece que os traders podem ter um viés direcional com base em suas estratégias individuais. No entanto, as decisões de negociação devem permanecer estruturadas, disciplinadas e apoiadas por um gerenciamento de risco apropriado.
+A AudaCity Capital reconhece que os traders podem ter um viés direcional com base em suas estratégias individuais. No entanto, as decisões de negociação devem permanecer estruturadas, disciplinadas e apoiadas por um gerenciamento de risco apropriado.
 Por que monitoramos esse comportamento
 A dependência excessiva de uma direção do mercado pode criar exposição concentrada e tornar o desempenho geral de uma conta dependente de um único movimento do mercado.
 Nosso objetivo não é restringir estratégias de negociação legítimas ou convicções direcionais do mercado. Em vez disso, nosso objetivo é garantir que os negociantes mantenham uma exposição responsável ao risco, tomem decisões comerciais estruturadas e demonstrem práticas sustentáveis de gerenciamento de risco.
@@ -180,11 +180,11 @@ Durante os estágios de Desafio e Verificação, os negociadores identificados p
 Por exemplo, se um trader continuar construindo várias posições na mesma direção após receber um aviso, uma restrição máxima de risco por negociação de 1% poderá ser aplicada ao atingir o estágio Financiado. Um comportamento semelhante contínuo, apesar do aviso e da restrição, pode resultar em ações adicionais, incluindo o encerramento da conta.
 Para contas de FTP, os negociadores identificados para apostas direcionais únicas podem ser colocados diretamente sob a regra mais rígida de risco por negociação de 1%.
 Os negociadores podem melhorar sua abordagem mantendo uma exposição controlada ao mercado, garantindo que as posições sejam apoiadas por uma lógica de negociação clara e gerenciando o risco combinado de várias posições, em vez de se concentrar apenas em negociações individuais.
-A Audacity Capital se reserva o direito de revisar a atividade de negociação e tomar as medidas apropriadas de acordo com as regras aplicáveis e os Termos e Condições.
+A AudaCity Capital se reserva o direito de revisar a atividade de negociação e tomar as medidas apropriadas de acordo com as regras aplicáveis e os Termos e Condições.
 Por que essas regras existem
 O princípio comum é que o desempenho comercial deve refletir análises independentes, gerenciamento disciplinado de riscos e participação genuína no mercado. Práticas que exploram fraquezas técnicas, fabricam resultados compensatórios, dependem da escalada descontrolada de riscos ou delegam decisões comerciais a terceiros minam esse princípio.
 Antes de usar uma nova estratégia
-Analise como a estratégia gera negócios, como ela gerencia a exposição, se ela depende da automação de outra pessoa ou de terceiros e se ela pode se enquadrar em mais de uma restrição. Entre em contato com o Audacity Capital Support se alguma parte da abordagem não estiver clara.
+Analise como a estratégia gera negócios, como ela gerencia a exposição, se ela depende da automação de outra pessoa ou de terceiros e se ela pode se enquadrar em mais de uma restrição. Entre em contato com o AudaCity Capital Support se alguma parte da abordagem não estiver clara.
 Este é um rascunho do conteúdo do site baseado nas perguntas frequentes atuais. Os termos e condições aplicáveis da conta permanecem relevantes; os exemplos são explicativos e não criam exceções independentes ou limites numéricos.
 Companhia
 Termos de uso Entre em contato conosco Programa de afiliados Sobre nós Política de AML Práticas comerciais proibidas Código de conduta
@@ -199,7 +199,7 @@ Junte-se ao nosso boletim informativo para se manter atualizado sobre os recurso
 Inscrever-se
 Ao se inscrever, você concorda com nossa Política de Privacidade
 e concorda em receber atualizações de nossa empresa.
-© 2012—2026 Audacity Capital. Todos os direitos reservados.
+© 2012—2026 AudaCity Capital. Todos os direitos reservados.
 Política de privacidade Termos e condições Cookies Settings
 Isenção de responsabilidade legal e de conformidade
 O AudaCity International FZCO, registrado sob a licença DSO-FZCO 38282 no Dubai Silicon Oasis, DDP, Building A1/A2, Dubai, Emirados Árabes Unidos, atua exclusivamente como facilitador de pagamento. Todas as atividades relacionadas à negociação são operadas pela AudaCity Global LTD (número de registro: 15850), licenciada sob a Licença Internacional de Corretagem e Câmara de Compensação (L15850/WL) emitida pela União das Comores, com sede em Hamchako, Mutsamudu, Anjouan, União das Comores. Também operamos um escritório no Reino Unido em 25 Cabot Square, Level 11, Londres, E14 4QZ, e mantemos uma parceria com a Propmetry Limited (número da empresa: HE469039), com sede em Limassol, Chipre, que atua como um parceiro de pagamento adicional.

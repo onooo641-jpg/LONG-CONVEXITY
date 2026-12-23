@@ -101,12 +101,12 @@ Start Rapid Evaluation
 No activation fee. No surprise unlocks. Cancel anytime.
 Real Recent Payouts
 Payout auto-approved
-360 ms
-$6,161.49
+362 ms
+$4,192.00
 Payout auto-approved
-468 ms
-$3,330.40
+1.6s
+$3,180.00
 Payout auto-approved
 1.4s
-$2,661.60
+$3,852.93
 Sample only. Not all payouts shown. Updates every 4 hours.

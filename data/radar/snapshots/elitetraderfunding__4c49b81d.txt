@@ -1,4 +1,4 @@
-Fast Track Evaluation: $10K Funded, Lowest Cost | Elite Trader Funding
+Fast Track Evaluation: $10K Futures Account | Elite Trader Funding
 Plans
 Resources
 Rewards
@@ -6,36 +6,34 @@ Testimonials
 Blog
 About
 Contact
-Fast Track Evaluation
 Fast Track Funded Trading Evaluation
-The lowest-cost path to a funded futures account. 10K balance, two drawdown styles (EOD or Static), no daily loss limit, one free month of funded activation included.
-Trader level: Intermediate
+Fast Track is Elite Trader Funding's lowest-priced futures evaluation. Reach a $2,000 target on a simulated $10K account in as few as 3 trading days, within 10 calendar days.
+Get Fast Track See prices
+profit target $ 2,000
+trading days minimum 3
+calendar days to pass 10
 Drawdown Type Varies by plan
 Daily Loss Limit None
 Micro Scaling 1 mini = 10 micros
-Do you want the opportunity to earn nearly 40 times more than what you spend, while receiving one free month of funded activation? Look no further than our Fast Track plans, which allow you to refine your edge, maintain low upfront cost, and have a high upside.
 Trader level Intermediate
-Min trading days (eval) 3
-Min qualified days (1st payout) 8
+Time limit to pass 10 calendar days
+Min trading days 3
+Best-day cap (evaluation) 40% of total profit
+Best-day cap (at payout) 30% of total profit
+First payout After 8 Active Trade Days
+Max per payout $1,000 End of Day, $1,250 Static
 Profit split Up to 100%
-Max withdrawal / payout cycle Up to $1,500
 What is the Fast Track evaluation?
-Fast Track is the cheapest entry point into ETF's funded account program. You pay a small evaluation fee, trade a 10K balance toward a $2,000 profit target, and after at least 3 trading days without breaching your drawdown, you activate a funded account. The first month of funded activation is included in the Fast Track price.
-The plan is built for traders who want to refine an edge cheaply before scaling into a larger account. The position cap is the tightest in the ETF lineup (1 mini or 10 micros), which is the point: keep upfront cost low, keep risk small, and prove the strategy works before you size up.
-Two drawdown variants are sold under the same name. The EOD variant uses an end-of-day trailing floor. The Static variant uses a $500 fixed floor that never moves. Pick the one that matches the way you trade.
-Starting balance $10,000 Single 10K account size.
-Max drawdown $500 EOD trailing or Static fixed floor.
-Profit target $2,000 Reach it to pass the evaluation.
-Fast Track EOD vs Fast Track Static
-Both variants share the same 10K balance, $500 drawdown, $2,000 profit target, and 1-mini position cap. The only difference is when the floor moves.
-Rule Fast Track EOD Fast Track Static
-Drawdown behavior Trails at session close, so only realized profit moves the floor. Fixed at $500 from day one. It never moves.
-When the floor moves At end of session, based on closed P&L. Open profit ignored intraday. Never. Every dollar of profit becomes permanent cushion.
-Best for which trader? Traders who scale into winners and want intraday volatility to wash out. Conservative traders who want one fixed number to plan risk against.
-Profit target $2,000 (same across variants). $2,000 (same across variants).
-The Static variant costs a little more upfront because the fixed floor is friendlier to discretionary traders who scale into winners. The EOD variant is the cheapest way into a funded account, full stop.
+Fast Track is a short, low-cost way to find out if your strategy holds up. You pay once, trade a simulated $10K account toward a $2,000 target, and activate a funded account if you pass. Your first funded month is included.
+The low price comes with stricter terms than our other plans: a 10-day limit, a consistency rule, no resets, and a cap of 1 mini or 10 micros. If you would rather take your time, our other evaluations have no deadline.
+Fast Track End of Day vs Fast Track Static
+Both have a $10,000 balance, a $500 drawdown, a $2,000 target and the same position cap. The drawdown style, price and payout limits differ.
+Rule Fast Track End of Day Fast Track Static
+Drawdown $500, trailing your highest end-of-day balance. $500, fixed. The floor stays at $9,500.
+Payout limits, cycles 1 to 3 $500, $750, then $1,000. $750, $1,000, then $1,250.
+Price Our lowest evaluation price. A little more upfront.
+Best for which trader? Traders who want the lowest cost to start. Traders who want one fixed number to plan risk against.
 What you'll like, and what to watch out for
-The same pros and cons we show on the homepage plan picker, in one place.
 Pros
 Pass your eval in as few as 3 trading days (vs the standard 5)
 Encourages early profit protection
@@ -48,11 +46,10 @@ Risk of early failure
 Pressure to maintain account highs
 Requires constant account monitoring
 Difficult to manage drawdown in volatile market conditions
-Fast Track variants
-Two flavors of the same 10K Fast Track evaluation. Pick the drawdown style that suits the way you trade.
-10K Fast Track EOD
+Fast Track accounts
+10K Fast Track End of Day
 Balance $10,000
-Drawdown $500 EOD trailing
+Drawdown $500 end-of-day trailing
 Daily loss limit None
 Profit target $2,000
 Max position 1 mini or 10 micros
@@ -62,91 +59,106 @@ Drawdown $500 fixed
 Daily loss limit None
 Profit target $2,000
 Max position 1 mini or 10 micros
-Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
+You pay once. Fast Track does not renew. You can hold up to 5 active evaluations of each version.
 Fast Track evaluation prices
 Fast Track evaluation prices in USD Account Price Billing Activation fee Reset fee
 10K EOD Eval $57 One-time $87 monthly Not available
 10K Static Eval $77 One-time $87 monthly Not available
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+See today's prices and promotions on the evaluations page .
 How the Fast Track plan works
-The rules below apply across both Fast Track variants. They are designed to keep upfront cost low while still requiring a real trading edge to pass.
-Drawdown
-Two drawdown variants
-Pick the 10K EOD variant (end-of-day trailing) or the 10K Static variant (fixed-dollar floor). Same balance and same target, with a different drawdown rule.
-The variant you pick is the only loss limit on the account.
-How the loss limit works
+Time limit
+Pass within 10 calendar days
+The clock starts when you buy and includes weekends. If you have not met every requirement by then, the evaluation fails and cannot be reset.
+Buy when you know you can trade that week.
+View Fast Track details
+Passing
+At least 3 trading days
+Any day you place a trade counts. Sunday evening and Monday count as one day. The One Day to Pass add-on is not available on Fast Track.
+View Fast Track details
+Consistency
+Consistency rule: 40% to pass, 30% at payout
+Your best day cannot exceed 40% of your total profit to pass the evaluation. At payout it cannot be more than 30% of your total profit, counted over the whole life of your Elite Sim-Funded account.
+Going over the cap does not fail the account. More profit on other days brings the share down.
+Open the Consistency Rule Calculator
 Loss limit
 No daily loss limit
-Fast Track does not impose a separate per-day cap. You are governed only by the drawdown style you picked.
-Breach the drawdown floor and the evaluation ends.
-How the loss limit works
-Activation
-One free month of funded activation
-The first month of funded activation is included in the Fast Track price, so the upfront cost of getting paid is partially covered.
-Month one of funded activation is on the house.
+The $500 drawdown is the loss limit on the evaluation. Open losses count, so touching the floor at any time fails the account.
 View Fast Track details
-Activity
-3 trading day minimum
-Pass after a minimum of 3 trading days plus reaching the $2,000 profit target. The One Day to Pass add-on is not available on Fast Track.
-A valid trade each calendar week keeps the account active.
-Login and weekly-trade policy
 Resets
-No resets: start a new evaluation
-Fast Track evaluations cannot be reset. If you breach the drawdown, you purchase a new evaluation to try again. Reward points you have earned can offset the cost of the new account.
-No reset path on the eval; buy a fresh evaluation to retry.
+No resets
+A failed Fast Track evaluation cannot be reset. To try again, you buy a new one. Reward points can go toward it.
+Funded accounts can be reset for a fee.
 View Fast Track details
+Activation
+First funded month included
+There is no activation fee when you pass. From the second month, a funded account costs $87 a month. A one-time activation fee is not available on Fast Track.
+Funded account fees
 Positions
-Position cap: 1 mini / 10 micros
-Fast Track accounts are 10K balances with a single-mini cap (or 10 micros). Going over the cap fails the account. This is the tightest position cap in the ETF lineup.
-Exceeding the cap fails the account.
+Position cap: 1 mini or 10 micros
+This is one of the smallest position caps we offer. Going over it at any time fails the account.
 How maximum positions work
 Risk
-Flatten one minute before close
-All trades must be closed one minute before market close on the instrument you are trading.
-Open positions into the close are not allowed.
+Flat one minute before the close
+Close every trade one minute before market close. Overnight and weekend holds are not allowed.
 View Fast Track details
 Payouts
-Safety net for payouts
-Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
-Hit drawdown + $100 in profit to clear the floor.
+Safety net: $600 in realized profit
+You can request a payout only from what sits above $10,600. On the End of Day version, the floor stops trailing there and locks at $10,100. On Static it stays at $9,500.
+Falling to the floor still fails the account.
 Safety net requirements
-Full rules, including payout cycles, the consistency rule, position limits, hedging restrictions, and LIVE ELITE transition criteria, are documented in the Fast Track Plan help article .
+Loss limit
+The 35% giveback rule
+Once a funded account is up 20%, losing more than 35% of its total profit removes it from the Elite Sim-Funded program.
+How the loss limit rule works
+Full rules, including payout cycles, hedging and the move to LIVE ELITE, are in the Fast Track Plan help article .
 Worked example: passing a 10K Fast Track Static
-Your starting balance is $10,000, your fixed drawdown is $500, and your profit target is $2,000.
+You start at $10,000 with a fixed floor of $9,500. You need $2,000 in profit within 10 calendar days, and no single day can be more than 40% of it.
 Account value Static drawdown floor Pass target Starting balance
-Your account can never close at or below $9,500. That floor is set on day one and never moves, even if you grow the account to $11,500.
-You trade with the 1-mini cap for several days and reach $11,500. Your floor is still $9,500, so you now have $2,000 of cushion beneath you, not $500.
-You hit the $2,000 profit target at a $12,000 balance on or after your third trading day. The evaluation is passed.
-You activate your funded account, the first month of activation is included in the Fast Track price, and you start earning payouts from realized profits.
-The math that makes Fast Track interesting is upfront cost vs funded upside: a sub-$100 evaluation against payouts that can run into the thousands once you are activated. It is not a guarantee. It is the cheapest way to test whether your edge is real.
+Day 1: you make $800. That is the most a single day can be in a $2,000 total.
+Day 2: you make $700 and reach $11,500. The floor is still $9,500, so you now have $2,000 of room beneath you.
+Day 3: you make $500 and reach $12,000. Your best day is exactly 40% of your profit, so you pass.
+If you had made $1,200 on day 1, you would need $3,000 in total profit before the 10 days run out. And if your balance touches $9,500 at any time, even on an open trade, the evaluation fails.
 Is Fast Track right for you?
 Quick decision guide
-Want the cheapest entry? Choose the EOD variant. It is the lowest-cost test of a strategy if you are comfortable with the 1-mini position cap.
-Want a fixed floor that never moves? Choose the Static variant, or step up to the static drawdown plan when you want more size on a fixed floor.
-Need more size or a daily loss limit? See the 1 Step evaluation or the End of Day evaluation instead.
+Want the lowest price? Choose Fast Track End of Day, if you are comfortable with the 1-mini cap and the 10-day limit.
+Want a fixed floor that never moves? Choose Fast Track Static, or step up to the Static plan for more size and no deadline.
+Need more size? See the 1 Step evaluation or the End of Day evaluation .
+Want to skip the evaluation? See Direct to Funded .
 Frequently asked questions
 What is a Fast Track evaluation?
-Fast Track is ETF’s lowest-cost path to a funded futures account. You buy a 10K evaluation, hit a $2,000 profit target without breaching the drawdown, and activate a funded account with one free month included. There is no Phase 2 and no separate verification round.
-What is the difference between the Fast Track EOD and Static variants?
-How fast can I get funded?
-Is there a daily loss limit on Fast Track accounts?
-What does “one free month of funded activation” mean?
-What account sizes are available?
+Fast Track is Elite Trader Funding’s lowest-priced futures evaluation. You reach a $2,000 profit target on a simulated $10K account within 10 calendar days, then trade a sim-funded account toward payouts. There is one phase.
+How long do I have to pass Fast Track?
+10 calendar days from purchase, including weekends. You need at least 3 trading days. If time runs out, the evaluation fails and cannot be reset.
+Does Fast Track have a consistency rule?
+Yes. Your best day cannot exceed 40% of your total profit to pass the evaluation. At payout it cannot be more than 30% of your total profit, counted over the whole life of your Elite Sim-Funded account. Losing days lower your total profit, so they count.
+Is Fast Track a monthly subscription?
+No. You pay for the evaluation once and it does not renew. After you pass, your first funded month is included, then the funded account is $87 a month.
+What is the difference between Fast Track End of Day and Static?
+The drawdown, the price and the payout limits. End of Day trails your highest end-of-day balance and costs less. Static keeps its floor at $9,500 and allows larger payouts: up to $1,250, against $1,000 on End of Day.
+When can I request my first payout?
+After 8 Active Trade Days of at least $100 in realized profit each, once you have at least $700 in total profit and no single day is more than 30% of it. The first payout can be up to $500 on End of Day or $750 on Static.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from activating your funded account. After that, the account can’t earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
+Is there a daily loss limit on Fast Track?
+No. The $500 drawdown is the loss limit on the evaluation, and open losses count toward it.
 Can I reset a failed Fast Track evaluation?
+No. If you fail, you buy a new evaluation. Reward points can go toward it. Once you are funded, a Fast Track account can be reset for a fee.
 Ready to trade
-The cheapest way to a funded account.
-Browse Fast Track evaluations and pick the drawdown style that matches the way you trade. Both variants come with one free month of funded activation.
+Pay once. Pass within 10 days.
+Pick End of Day or Static. You pay once, and both include your first funded month.
 Browse Fast Track evaluations
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -179,6 +191,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -201,7 +214,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -217,7 +230,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

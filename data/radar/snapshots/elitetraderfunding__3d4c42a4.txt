@@ -61,24 +61,30 @@ Frequently asked questions
 How much does it really cost to get funded?
 It depends almost entirely on your pass rate. The advertised eval price is only the cost of your first attempt; if you do not pass, you pay a reset fee to try again, and most traders need several attempts. The true expected cost is the eval price plus the reset fee times the number of extra attempts you should expect, plus the one-time fee to activate the funded account. For an ETF 1-Step 50K eval ($167 eval, $47 reset, $157 funding fee), a 20% pass rate works out to roughly $500 on average, and a 10% pass rate to roughly $750, several times the sticker price. The calculator above runs this for whatever pass rate and fees you enter.
 How is the expected cost calculated?
+Each attempt is treated as an independent pass-or-fail event at the pass rate you enter, which makes the number of attempts until your first pass a geometric distribution. The expected number of attempts is simply 1 divided by the pass rate. A 20% pass rate means 5 attempts on average, a 10% rate means 10. The cost is then the eval price (paid once) plus the reset fee for every attempt after the first, plus the optional one-time funding fee. The tool also reports the median run and the 90th-percentile "unlucky" run so you can see the spread around the average, because the average alone hides how expensive a bad streak can get.
 What is a reset and why does it dominate the cost?
+A reset restarts your evaluation account after you have failed it, typically by breaching the drawdown, without buying a brand-new eval. Because the reset fee ($47 on ETF 1-Step) is much lower than a fresh eval, it is the natural way to retry, and it is what you pay over and over at a low pass rate. That is why the reset fee, multiplied by the number of failed attempts, is usually the largest part of the true cost. Lowering how often you reset, by trading well inside the drawdown, is the most direct way to cut the total.
 Why is the true cost higher than the eval price?
+The eval price is a single attempt; getting funded usually is not. Funded-account evaluations are designed to be challenging, so most traders fail at least once, and every failed attempt adds a reset fee. On top of that, passing the eval and activating the funded account carries a separate one-time fee. None of that is hidden. It is just not captured by the headline price, which is exactly what this calculator makes visible. Seeing the real number up front helps you decide on a pass rate you can realistically hit and a risk level that keeps you out of resets.
 Does ETF charge a reset or funding fee, and what are they?
+Yes, and they are straightforward. On the 1-Step (Live Trailing) plans the eval price ranges from $167 for the 50K up to $517 for the 250K, the reset fee is a flat $47, and the one-time funding (activation) fee is $157 on the 50K and $227 on the larger accounts. The eval itself is a monthly subscription, so an attempt that drags across several months adds a renewal for each extra month. The calculator is preloaded with these figures (a snapshot; always confirm current pricing on the plans page) and lets you edit any of them.
 Is this calculator financial advice?
+No. It is an educational tool that does arithmetic on the numbers you enter: your estimated pass rate and the fees. It assumes every attempt is independent and that your pass rate holds, which real trading does not perfectly obey, and it does not predict whether you will pass or how long it will take. It counts the eval once and notes, but does not model, monthly renewals. Use it to understand the range of likely costs, not as a guarantee. Futures trading carries a substantial risk of loss.
 Know the real number
 No hidden math. Pick a plan and go.
 Now that you can see the true cost of getting funded, choose the evaluation that matches how you trade. The prices in the calculator are the prices on the plan page.
 Browse evaluations
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -111,6 +117,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -133,7 +140,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -149,7 +156,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

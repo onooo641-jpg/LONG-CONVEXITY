@@ -71,11 +71,11 @@ Home › Blog
 › CTI Payout Proof: Real Trader Success Stories & Timeline
 Prop Trading
 CTI Payout Proof: Real Trader Success Stories & Timeline
-By City Traders Imperium
+By Martin Najat
 ·
 March 24, 2026
 ·
-Updated October 27, 2026
+Updated December 22, 2026
 ·
 8 min read
 Reading mode
@@ -92,7 +92,7 @@ Conclusion: Our Transparency Sets Us Apart
 “Show me the money.” That’s what skeptical traders ask on Reddit and Telegram when evaluating prop firms. Fair enough—you’ve seen the horror stories of firms that delay, deny, or disappear when withdrawal time comes. Traders want undeniable payout proof before risking their time and capital. At CTI, we don’t just talk about paying traders; we provide the verifiable payout proof you need, and we’ve built our entire reputation on it.
 How Our Payout Pipeline Works
 We operate a straightforward 4-step payout process: profit qualification, internal transfer to your Dashboard Wallet within two business days, withdrawal request processing within one business day, and final transfer to your bank or crypto wallet.
-We process withdrawal requests within 24 hours, faster than most prop firms. We offer multiple payout methods, including bank transfers and cryptocurrency wallets.
+We pay withdrawals within 24 hours of approval, faster than most prop firms. We offer multiple payout methods, including bank transfers and cryptocurrency wallets.
 Our Requirements:
 – Minimum 10 active trading days.
 – Minimum $100 profit (or 2% of account balance).
@@ -115,13 +115,13 @@ Profitable Trading Days Logged
 You trade consistently, close at least 0.5% profit per day, and reach a total profit of 2% (or $100 minimum).
 Day 5
 Payout Requested
-You submit your withdrawal through the dashboard wallet, choosing crypto for same-day speed.
+You submit your withdrawal through the dashboard wallet, choosing crypto for an instant transfer.
 Same Day or Next
 Funds Received
-We process approved payouts within 24 hours. Crypto often lands the same day.
+We process approved payouts within 24 hours. Crypto and e-wallets are instant.
 Is 5 Days to Payout Really Possible?
 Yes — and it has been done.
-We’ve had traders use Instant Funding, log five profitable days in a row, and receive their payout within 24 hours of their request.
+We’ve had traders use Instant Funding, log five profitable days in a row, and receive their payout within 24 hours of approval.
 But understand this is the fastest possible timeline. It requires immediate KYC completion, consistent profitable trading from day one, and selecting crypto as your withdrawal method .
 It’s not typical, but it is achievable.
 What’s a More Typical Timeline?
@@ -207,6 +207,14 @@ For detailed information about payout processing times, methods, and requirement
 Conclusion: Our Transparency Sets Us Apart
 Our Trustpilot reviews and verified payouts are proof of real results.
 Our combination of 5-day qualification periods, 24-hour processing, and up to 100% profit splits creates an industry-leading proposition for serious traders.
+Martin Najat
+Co-Founder & Chief Executive Officer
+7+ years in prop-firm operations, MBA, BSc Banking and Finance
+Martin Najat co-founded City Traders Imperium in 2018 and is the operational and strategic force behind its global trader ecosystem. With a background in banking and finance (BSc, ASCCB-accredited), an MBA, and a professional trading practice of his own, Martin built the systems that let CTI run with reliability, transparency and long-term stability.
+From payout infrastructure to risk controls and trader-support workflows, he shaped the operational backbone that grew CTI from a London startup into a respected international proprietary trading firm, and continues to drive the technology that will power the next generation of prop trading. His leadership ensures traders experience a firm that is fast, fair and built to last.
+How we write and review our content: Editorial Policy
+X
+LinkedIn
 ← Previous
 Balance-Based Drawdown Explained: Why CTI’s Risk Model Gives You More Breathing Room
 Next →
@@ -241,6 +249,11 @@ Why Drawdown Rules Make or Break Your Challenge Many prop firm challenge failure
 10 min read
 Keep reading
 Market News
+Weekly Market Sentiment – 20 December 2026
+Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
+7 min read
+Read More →
+Market News
 Weekly Market Sentiment – 13 December 2026
 The Fed hiked again and signaled more for 2027, driving the dollar to a seventh straight weekly gain.…
 7 min read
@@ -248,11 +261,6 @@ Read More →
 Market News
 Weekly Market Sentiment – 6 December 2026
 US payrolls unexpectedly fell in November, yet the dollar booked a sixth straight weekly gain. Stocks ended flat…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 29 November 2026
-US stocks posted their best week since 2022 as the AI trade rebounded, while the dollar held firm…
 7 min read
 Read More →
 Exit reading mode

@@ -30,7 +30,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account Spark Accounts Spark Pro Account Spark Pro Account
 The simulated funded account you unlock by passing a Spark evaluation
-Updated this week
+Updated today
 Copy for LLM
 A Spark Pro Account is the simulated funded account you unlock by passing a Spark evaluation. It keeps the evaluation's drawdown type and Daily Loss Limit, and it includes one payout.
 At a glance
@@ -62,6 +62,10 @@ Payout amount
 $300
 $400
 $500
+Min. daily profit (each qualifying day)
+$100
+$200
+$300
 Qualifying days needed
 8
 8
@@ -98,7 +102,7 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 EOD Evaluation
 EOD Pro Account
-Evaluation Rules for All Accounts
+Pro Account and S2F Rules (Simulated Funded)
 Spark Evaluation
 Spark Payouts
 On this page

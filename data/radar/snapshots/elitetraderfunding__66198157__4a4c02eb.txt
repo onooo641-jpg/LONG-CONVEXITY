@@ -1,0 +1,97 @@
+Our Bug Bounty Program: Responsible Disclosure Policy | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Our Bug Bounty Program: Responsible Disclosure Policy
+Our Bug Bounty Program: Responsible Disclosure Policy
+Unauthorized security testing or extortion attempts will be treated as illegal intrusions. Follow our responsible bug bounty disclosure process to report vulnerabilities ethically.
+At Elite Trader Funding (ETF), we take security seriously and appreciate the efforts of ethical security researchers who help us keep our platform safe. However, we have strict guidelines in place to ensure responsible disclosure and legal compliance.
+Bug Bounty Rules
+No Unauthorized Testing or Discovery
+Security testing, vulnerability discovery, or any form of probing into our systems without prior written approval from us is strictly prohibited.
+Legal Compliance
+Unauthorized attempts to access, probe, or exploit vulnerabilities in our systems without consent are a violation of international laws. We will pursue all legal options against individuals or entities engaging in such activities.
+No Extortion or Ransom Demands
+Any attempt to demand payment, threaten disclosure, or otherwise extort money before responsibly reporting a security issue will be considered a criminal act. We will take legal action against individuals attempting to coerce us.
+Responsible Disclosure Process
+Submit all findings to our official security team at security@elitetraderfunding.com.
+Do not publicly disclose any vulnerabilities until we have verified and addressed them.
+Provide us with a reasonable timeframe to investigate and respond.
+Eligibility for Rewards
+Only researchers who follow our responsible disclosure process and receive explicit permission for testing may qualify for rewards.
+All reports must be detailed, reproducible, and demonstrate a valid security impact.
+How to Apply
+To apply for the bug bounty program, please fill the following form and then reach out.
+Final Warning
+If you attempt to probe, exploit, or withhold vulnerability information in an attempt to force us into payment, we will consider this an illegal act and take immediate legal action. We encourage ethical disclosure, but we will not tolerate unauthorized activities under any circumstances.
+For inquiries regarding our bug bounty program, please contact us at security@elitetraderfunding.com.
+Share Article
+Previous Phone Number Opt-In: Simple & Secure Next Routine Maintenance Every Weekday Between 4-5 PM CST
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies

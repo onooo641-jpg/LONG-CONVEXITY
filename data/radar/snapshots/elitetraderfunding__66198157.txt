@@ -1,0 +1,96 @@
+Countries Restricted and Supported | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Countries Restricted and Supported
+Countries Restricted and Supported
+Elite Trader Funding (ETF) supports a global community of traders. However, due to regulatory restrictions imposed by our U.S. FCMs (Futures Commission Merchants), clearing firms, and brokers, we are unable to accept traders from certain countries. Additionally, Office of Foreign Assets Control (OFA
+Who Can Trade with Us?
+If you live in a restricted country, you cannot purchase, obtain funding, or receive rewards through Elite Trader Funding. Eligibility is based on your country of residence, not your citizenship. Please check the list of restricted countries below regularly, as it can change with regulatory updates and restrictions from our brokerage and clearing partners.
+Live Broker, FCMs, and Clearing Firms:  Please be aware that citizens or residents of countries listed on OFAC's Sanctioned Countries list cannot be approved for an account with our live broker, so they can't move to LIVE ELITE. Purchases, funding and Rewards are based on your country of residence, as described above. Because sanctions change often, additional countries not listed below may also be restricted from joining LIVE ELITE.
+Countries and Payment Services:  Elite Trader Funding uses Rise and our payment processor to process payments. In order to trade with ETF, your country must be supported by both Rise and our payment processor .
+Identity verification: To receive rewards, you'll complete KYC and sign up with Rise. The name, email address, and personal details on your ETF account must match what you give Rise and our KYC provider.
+Countries Supported and Restricted by Rise: Refer to Rise’s official list of supported and restricted countries for payments.
+Countries Supported by Our Payment Processor: See the current list of supported countries in the Country Status by Payment Provider section below.
+Countries Restricted by Live Broker but Supported by Rise and Our Payment Processor:  Since we cannot transition you to LIVE Elite through our live broker, you will receive a partial refund for your Elite Sim-Funded accounts.
+Note: As the user/trader, you are responsible for understanding and adhering to the laws of your country.
+Country Status by Payment Provider (auto-updated)
+Last verified against Rise and our payment processor on 2026-11-16. This section is refreshed automatically every week.
+Countries restricted by Rise (payout provider):
+Afghanistan, Central African Republic, Congo (Brazzaville), Cuba, Democratic Republic of the Congo, Guam, Guinea, Haiti, Iran, Iraq, Libya, Mali, Myanmar (Burma), North Korea, Puerto Rico, Russian Federation, Somalia, South Sudan, Sudan, Syria, Ukraine, United States Virgin Islands, Venezuela, Yemen.
+US states currently not supported by Rise:
+Alaska, Georgia, Idaho, Indiana, Maine, Mississippi, New Jersey, Oklahoma, Tennessee, Utah, Vermont, Washington.
+Countries supported by our payment processor (payments):
+Australia, Austria, Belgium, Brazil, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Hong Kong, Hungary, Ireland, Italy, Japan, Latvia, Liechtenstein, Lithuania, Luxembourg, Malaysia, Malta, Mexico, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Singapore, Slovakia, Slovenia, Spain, Sweden, Switzerland, Thailand, United Arab Emirates, United Kingdom, United States.
+Available through our payment processor with limitations (extended network / preview): Canada, Ghana, India, Kenya, Nigeria, South Africa.
+If your country appears on Rise's restricted list, or is not serviceable by our payment partners, you cannot purchase, obtain funding, or receive payouts through Elite Trader Funding.
+Share Article
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Previous Restrictions on Who Can Join ETF? Next Is CME Market Depth a One-Time Payment or a Monthly Subscription?

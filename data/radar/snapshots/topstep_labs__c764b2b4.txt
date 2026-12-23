@@ -26,7 +26,7 @@ Topstep Challenges
 Topstep Challenges
 Topstep Challenges
 Hit the target. Do it again. Earn the Payout.
-Updated over a week ago
+Updated today
 Table of contents
 The Basics
 Topstep Challenges give you a chance to put your futures trading skills to the test and work toward a fixed cash payout. Pay a one-time fee, hit the Profit Target in two rounds, and keep 100 percent of your Challenge payout when you pass.
@@ -105,7 +105,7 @@ Payout Round activation fee
 Free
 Lifespan
 90 days per round
-*Except the Starter Challenge and Launchpad Challenge, which both include 2 free Resets.
+*Except the Starter Challenge which includes 2 free Resets. The Launchpad Challenge allows you to purchase 1 Reset for $10.
 FAQs
 Where do I find Challenges?
 Head to the Challenges page in your Dashboard to purchase!
@@ -114,7 +114,7 @@ Launchpad Challenge is only available to Traders who have never passed a Trading
 Who can buy a Challenge?
 All Traders, new and existing, can purchase most of our Challenges. However, only Traders who have never purchased with Topstep can purchase the Starter Challenge.
 Can I buy more than 1 Challenge?
-For all Challenges except the Starter Challenge, yes. While the Starter Challenge can only be purchased once, you can buy up to 20 of each other type of Challenge per month.
+For all Challenges except the Starter and Launchpad Challenges, yes. While the Starter Challenge and Launchpad Challenge can only be purchased once, you can buy up to 20 of each other type of Challenge per month.
 How many Challenges can be in the Payout Round at once?
 Up to 5. That's separate from the 5 Express Funded Account® (XFA) limit. There's no limit on Challenges in the Challenge Round.
 What's the difference between a Topstep Challenge and a Trading Combine?
@@ -131,7 +131,7 @@ A static Maximum Loss Limit is a fixed loss floor. It does not trail up with the
 What happens if I fail a Challenge?
 If you hit your Maximum Loss Limit, your Challenge ends. Challenges don't offer Resets, so you'll need to purchase a new one to try again.
 ​
-The Starter Challenge and Launchpad Challenge are the exception. They both include 2 free Resets.
+The Starter Challenge and Launchpad Challenge are the exception. The Launchpad offers 1 Reset for purchase at $10. The Starter Challenge includes 2 free Resets.
 What happens if I want a refund?
 Our standard Topstep Refund Policies apply.
 What are minis and micros?

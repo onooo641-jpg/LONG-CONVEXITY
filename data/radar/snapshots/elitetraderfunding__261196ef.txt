@@ -67,7 +67,7 @@ Every plan and account size at list price, straight from checkout. The plan pick
 100K Live Trailing Eval $257 Monthly $87 monthly or $247 once $47
 150K Live Trailing Eval $347 Monthly $87 monthly or $247 once $47
 Direct to Funded
-Direct to Funded evaluation prices in USD Account Price Billing Activation fee Reset fee
+Direct to Funded prices in USD Account Price Billing Activation fee Reset fee
 10K Mini Inferno $357 One-time None $200
 50K DTF $747 One-time None $297
 100K DTF $997 One-time None $447
@@ -99,12 +99,19 @@ Evaluation FAQ
 What is a futures prop firm evaluation?
 It is a paid test in a simulated futures account. You trade live market data with no real money at risk, reach a profit target without breaching your account drawdown, and follow a few simple rules. Pass and Elite Trader Funding gives you a funded account, with a clear path to trading our real capital on LIVE ELITE.
 Which Elite Trader Funding evaluation is right for me?
+Start from how you trade. 1-Step funds experienced day traders fastest. Fast Track is the cheapest entry. End of Day suits traders who scale into winners and want intraday spikes ignored. Static Drawdown gives newer traders a fixed loss limit that never moves. Diamond Hands is for swing traders who hold overnight. Direct to Funded skips the evaluation entirely.
 What is the difference between trailing, end-of-day, and static drawdown?
+Live trailing drawdown follows your highest unrealized profit, including open positions, so it rewards banking profit quickly (used on 1-Step). End-of-day trailing drawdown only ratchets up at the session close on realized profit, so intraday spikes never move your floor (End of Day and Diamond Hands). Static drawdown is a fixed dollar floor set on day one that never trails, so every dollar of profit becomes permanent cushion (Static Drawdown).
 How much does an ETF evaluation cost?
+It depends on the plan and account size, and pricing changes with active promotions, so the plan picker at the top of this page always shows current prices. Fast Track is the cheapest entry, available under $100 on the End of Day variant. To see your true all-in cost including resets and the activation fee, use our cost to get funded calculator.
 Is there a time limit to pass an evaluation?
+There is a minimum number of trading days to pass (5 on most plans, 3 on Fast Track), and no deadline on standard evaluations, which are billed monthly and simply renew until you pass or stop. Fast Track is the exception: it must be passed within 10 calendar days of purchase. You can also reset a failed attempt for $47 on most evaluations rather than buying a new one (Fast Track is the exception, with no resets).
 Can I skip the evaluation and get funded instantly?
+Yes. Direct to Funded is our instant funding route: there is no evaluation phase, so a one-time payment unlocks a funded account immediately and you trade straight toward your first payout. It is the priciest way to start, built for proven traders who would rather not grind an evaluation.
 What happens after I pass an evaluation?
+You unlock an Elite Sim-Funded account and keep up to 100% of your simulated profits, requesting a payout each cycle once you meet your Active Trade Days. Our 48-hour guarantee covers approval of eligible Elite Sim-Funded Rewards and the start of eligible LIVE ELITE transitions, with exceptions (see the Terms). Sim payouts are capped at $25,000 per trader per SIM round. Traders qualify for LIVE ELITE consideration after 1 Reward, 5 Active Trade Days, or $1,000 in total Rewards, with promotion at our discretion. On LIVE ELITE you trade our real capital on an 80/20 split with uncapped withdrawals you can request every trading day. Because we are always looking for solid traders, Elite Trader Funding also reserves the right to promote you to LIVE ELITE at any point. That includes during the evaluation stage, while you are Elite Sim-Funded, and before, during, or after a payout request, in line with our terms and conditions.
 Do ETF evaluations have a daily loss limit?
+Only some. The End of Day plan has a daily loss limit of $1,100 to $2,200 by size, and Diamond Hands has a $1,500 daily loss limit. 1-Step, Static Drawdown, Fast Track, and Direct to Funded have no daily loss limit, so your drawdown is the only thing that can fail the account.
 Choose your evaluation
 Ready to get funded?
 Use the plan picker at the top of this page for live pricing, or jump straight to the fit: 1-Step for the fastest funding, Fast Track for the cheapest entry, Static Drawdown if you are newer, or Direct to Funded to skip the test.
@@ -115,6 +122,7 @@ See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -147,6 +155,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -169,7 +178,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.

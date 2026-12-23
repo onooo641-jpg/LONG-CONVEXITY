@@ -85,6 +85,36 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 22, 2026
+Jonathan W***
+$900
+4 Hours
+Live Account
+CA, USA
+Dec 22, 2026
+LEROGNON L***
+$1,000
+1 Hours
+25k Static ArcTrader
+FR-A67, France
+Dec 22, 2026
+Isaac R***
+$2,000
+2 Hours
+50K EOD Rithmic
+ES-VZ, Spain
+Dec 22, 2026
+Hani S***
+$3,000
+3 Hours
+150k Straight to Sim Funded EOD Rithmic
+IL-N, Israel
+Dec 22, 2026
+Douglas S***
+$1,950
+5 Mins
+50k Trail Rithmic
+OH, USA
 Dec 21, 2026
 Minh B***
 $1,000
@@ -104,11 +134,35 @@ $1,000
 50k Static Rithmic
 KR-11, South Korea
 Dec 21, 2026
+Mustaf M***
+$2,000
+18 Hours
+50k Trail ArcTrader
+OR, USA
+Dec 21, 2026
+Mustaf M***
+$2,000
+18 Hours
+50k Trail ArcTrader
+OR, USA
+Dec 21, 2026
+Mustaf M***
+$2,000
+18 Hours
+50k Trail ArcTrader
+OR, USA
+Dec 21, 2026
 Hyeonwoo K***
 $500
 19 Mins
 Live Account
 KR-41, South Korea
+Dec 21, 2026
+Julien G***
+$1,800
+19 Hours
+50k Trail Rithmic
+FR-N31, France
 Dec 21, 2026
 Jason L***
 $1,000
@@ -181,60 +235,6 @@ $2,000
 2 Days
 50k Static ArcTrader
 NY, USA
-Dec 18, 2026
-Hyeonwoo K***
-$500
-3 Mins
-Live Account
-KR-41, South Korea
-Dec 18, 2026
-Lawal B***
-$500
-2 Hours
-25k Trail Rithmic
-WA, USA
-Dec 17, 2026
-Colton W***
-$700
-22 Mins
-25k Trail Rithmic
-TX, USA
-Dec 17, 2026
-Bobby K***
-$1,000
-4 Days
-25k Trail Rithmic
-IL, USA
-Dec 17, 2026
-Bobby K***
-$1,000
-4 Days
-25k Trail Rithmic
-IL, USA
-Dec 17, 2026
-Thi V***
-$3,000
-19 Hours
-150k Straight to Sim Funded EOD ArcTrader
-WA, USA
-Dec 17, 2026
-Alex N***
-$1,000
-1 Days
-25k Trail ArcTrader
-CA, USA
-Dec 17, 2026
-Alex N***
-$1,000
-1 Days
-25k Trail ArcTrader
-CA, USA
-Dec 17, 2026
-Alex N***
-$1,000
-1 Days
-25k Trail ArcTrader
-CA, USA
 1
 2
 3

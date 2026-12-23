@@ -21,12 +21,12 @@ Every completed trader payout, straight from our payout ledger. Names are masked
 Accounts
 300,000+
 Total payouts
-2,957
+2,962
 Total paid
-$5,454,082
-Live ledger Updated Dec 17, 2026 Identities masked
+$5,460,282
+Live ledger Updated Dec 22, 2026 Identities masked
 Total paid over time
-Dec 26 $5,454,082 paid to date
+Dec 26 $5,460,282 paid to date
 Payout history
 Trader
 Paid date
@@ -34,6 +34,36 @@ Method
 Requested
 Paid
 Receipt
+I•••• Y•••••
+22 Dec 2026
+Rise
+Requested $800
+$800
+View receipt
+F••••• P••••
+22 Dec 2026
+Rise
+Requested $675
+$675
+View receipt
+C••••• D•••••
+22 Dec 2026
+Rise
+Requested $2,025
+$2,025
+View receipt
+E••••• M•••••
+22 Dec 2026
+Rise
+Requested $2,025
+$2,025
+View receipt
+M••••• R•••••
+22 Dec 2026
+Rise
+Requested $675
+$675
+View receipt
 R•••• Z•••••
 17 Dec 2026
 Rise
@@ -64,38 +94,8 @@ Rise
 Requested $900
 $900
 View receipt
-L••••• L•••••
-17 Dec 2026
-Rise
-Requested $900
-$900
-View receipt
-R••••• L•••••
-17 Dec 2026
-Rise
-Requested $485
-$485
-View receipt
-S•••• T•••••
-17 Dec 2026
-Rise
-Requested $675
-$675
-View receipt
-I•••• S•••••
-17 Dec 2026
-Rise
-Requested $585
-$585
-View receipt
-S••••• R•••
-17 Dec 2026
-Rise
-Requested $675
-$675
-View receipt
 Newer
-Page 1 of 296
+Page 1 of 297
 Older
 Choose Your Account
 Account Type

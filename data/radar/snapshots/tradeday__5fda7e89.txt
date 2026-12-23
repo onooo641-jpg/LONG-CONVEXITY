@@ -1,0 +1,113 @@
+TradeDay Rules and Fees | Futures Prop Firm Pricing, Payouts and Limits
+NEW
+No subscription required - one-time fee only
+Sale Extended
+60% off + no activation fee
+00d
+00h
+00m
+00s
+Use code
+SALE60
+2027-01-01 6:00
+About Us How It Works Pricing Blog FAQs Contact Log In Get Funded
+English
+Português (Brasil)
+TradeDay rules and fees
+TradeDay is a futures prop firm founded in 2020 and based in Chicago. You pay a one-time fee for an evaluation account, pass it by reaching the profit target within the rules, then trade a funded account and keep up to 90% of profits. This page lists every fee, rule and payout term.
+Last updated: 22 December 2026
+At a glance
+No monthly subscription and no activation fee. You pay once per evaluation.
+Two programs: Quick Pay and Fast Pass.
+Four account sizes: $25k, $50k, $100k and $150k. Evaluations currently start at $39.
+$250 minimum payout. Quick Pay has day-one payouts and no payout buffer.
+Most payout requests are processed within 24 hours.
+Up to a 90/10 profit split in Funded Live.
+Up to 50 micro contracts on Quick Pay $50k, $100k and $150k accounts.
+Run up to 10 accounts at once, counted across all account types, with up to 5 in Funded Sim and 5 in Funded Live.
+Fees
+Each evaluation is a one-time fee. There is no monthly subscription, and no activation fee when you pass. CoPilot, an optional trading tool in the members area, is a separate subscription at $24 a month. Trading commissions are charged per side at the broker's rate with no TradeDay markup, for example $2.88 for ES and $0.95 for MES. Funded Live accounts pay CME professional market data fees of $156 per exchange per month. There is no reset fee: to retry a failed evaluation, you buy a new one.
+Account size Program Drawdown Current price
+$25k Quick Pay Intraday trailing $39
+$25k Quick Pay End of day $49
+$25k Fast Pass End of day $69
+$50k Quick Pay Intraday trailing $49
+$50k Quick Pay End of day $69
+$50k Fast Pass End of day $99
+$100k Quick Pay Intraday trailing $99
+$100k Quick Pay End of day $119
+$100k Fast Pass End of day $199
+$150k Quick Pay Intraday trailing $159
+$150k Quick Pay End of day $176
+$150k Fast Pass End of day $290
+Prices shown are current as of the Last updated date and are subject to change.
+Evaluation rules
+You pass the evaluation by reaching the profit target without breaching the maximum drawdown, while meeting the minimum trading days and the consistency rule.
+Rule $25k $50k $100k $150k
+Profit target $1,500 $3,000 $6,000 $9,000
+Maximum trailing drawdown $1,000 $2,000 $3,000 $4,500
+Minimum trading days: 5 on Quick Pay, 3 on Fast Pass.
+Consistency rule: in the evaluation, no single day can make up more than 30% of your total profit on Quick Pay, or 45% on Fast Pass. A bigger day doesn't fail you: the profit target rises to that day's profit divided by the percentage. Fast Pass Funded Sim accounts opened from 26 July 2026 also apply the 45% limit to gross profit before each payout.
+Drawdown type: trailing, and it stops rising once it reaches your starting balance. In the evaluation, Quick Pay accounts are intraday or end of day depending on the account you buy, and Fast Pass is end of day. Once funded, Quick Pay Funded Sim accounts use an intraday drawdown, whatever the evaluation type, and Fast Pass stays end of day.
+Daily loss limit and time limit: neither. The maximum drawdown is the only loss limit, and there is no time limit to pass.
+News and overnight positions: trading is not allowed around tier 1 data releases: FOMC, US CPI and Non-Farm Payrolls for all products, plus EIA inventories and crop reports for the related contracts. Open positions close automatically 2 minutes before each release, and trading reopens 2 minutes after. You can trade during the night within a session, but must close all positions 10 minutes before the market closes (3:50 pm CT for most CME products), so nothing is held over the close or the weekend.
+Pass rate: 36% of evaluations were passed from January to September 2026.
+Funded accounts and payouts
+Once you pass, you trade a funded account and request payouts from your profits.
+Term Quick Pay Fast Pass
+Profit split 50/50 up to $4,000 net profit, then 80/20; 90/10 in Funded Live 80/20 in Funded Sim; 90/10 in Funded Live
+Minimum payout $250 $250
+Time to first payout Day one (minimum 1 day) 5 profitable days, not necessarily in a row, each above $100 to $250 depending on account size
+Payout buffer None None
+Maximum payout per cycle No maximum payout $750 ($25k), $1,500 ($50k), $1,875 ($100k), $2,250 ($150k)
+Processing time Most requests within 24 hours Most requests within 24 hours
+The 90/10 split starts in Funded Live. Quick Pay: each Funded Sim account is reviewed when its gross profit (profit plus payouts taken) reaches $10,000. Trading pauses, profit above $10,000 is removed, and in most cases the trader moves to Funded Live, which can take up to 10 business days. Fast Pass: TradeDay may move a trader who shows consistency to Funded Live before their 5th payout request. Funded Live accounts carry the market data fee listed under Fees, and traders in Germany, or in Canada outside Ontario, can trade Funded Sim only.
+Payouts are paid through Riseworks, by bank wire (free in the US, $15 international) or crypto ($2.50 plus gas on L1, free on L2). Funded Sim traders request a payout from the dashboard, and Funded Live traders email fundedtrader@tradeday.com . Requests before 5:30 pm CT are processed within 24 hours on business days. Fast Pass needs 5 qualifying profitable days before each request, and each request is capped at 50% of the account balance as well as the amounts above. The Quick Pay 50/50 and 80/20 tiers are worked out per account.
+Position limits
+Limits are set by account size and program.
+Account size Quick Pay Fast Pass (starting size)
+$25k 2 minis or 20 micros 1 mini
+$50k 5 minis or 50 micros 2 minis
+$100k 10 minis or 50 micros 3 minis
+$150k 15 minis or 50 micros 4 minis
+Fast Pass accounts add one contract for every $2,000 of profit at end of day, up to the Quick Pay limit for that account size. Micros count 10 to 1 against minis, up to a maximum of 50 micros on any account, which is why the micro limit stays at 50 on larger accounts.
+Trading platforms
+TradeDay accounts connect through Tradovate (CQG data) or Rithmic, and you choose which at checkout. On Tradovate you can use Tradovate and NinjaTrader 8 free, or TradingView and Jigsaw with your own license. On Rithmic you can use R|Trader Pro and ATAS free, or Bookmap, Quantower, MotiveWave, Sierra Chart, Jigsaw and others with your own license. NinjaTrader isn't supported on Rithmic accounts, and Bookmap Lite costs $39 a month plus level 2 market data.
+Who can trade
+Traders in most countries, including the United States and the United Kingdom, can trade with TradeDay. Citizens and residents of about 80 restricted countries can't open an account (the full list is in the Help Center ), new traders from Ukraine can't currently join, and traders in Germany or in Canada outside Ontario can trade Funded Sim but not Funded Live. Funded traders pass KYC and AML checks with a government ID and proof of address. Minimum age is 18.
+About TradeDay
+Traders rate TradeDay 4.6 on Trustpilot, and TradeDay has paid out more than $18M to funded traders. Common questions are answered on the TradeDay FAQ page and in the Help Center .
+Support
+support@tradeday.com Available 24/7
+Address
+Tradeday LLC
+2nd Floor, 412 S. Wells
+Chicago, Illinois  60607
+Legal
+›
+Rules and Fees
+›
+Affiliate Program
+›
+Terms and Conditions
+›
+Privacy Policy
+›
+Cookie Policy
+›
+Accessibilty Statement
+Follow Us
+Excellent
+Based on 1000s of reviews
+4.6
+4.6
+4.8
+© 2026 TradeDay LLC. All rights reserved.  |  Terms of Use: By accessing TradeDay you agree to our Terms and Conditions.
+Permitted Products: Clients may only trade the permitted products listed on our website. TradeDay reserves the right to update this list at any time.
+‍
+Risk Disclosure: Futures trading involves substantial risk of loss and is not appropriate for all investors. Past performance is not necessarily indicative of future results. The risk of loss in trading can be substantial and you should carefully consider whether such trading is suitable for you in light of your financial condition.
+‍
+Evaluation Challenge Disclaimer: The trader pass rate of the evaluation program was 36% between Januaury 2026 and June 2026. The evaluation is a realistic simulation of trading under actual market conditions and is difficult to pass even for experienced traders. Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Simulated Trading – CFTC Rule 4.41: Simulated or hypothetical trading programmes are subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will achieve profits or losses similar to those shown.
+Refund Policy: All subscription fees are non-refundable except where required by law. Please review our full Refund Policy on our website.
+TradeDay LLC is not registered with the SEC or CFTC as a broker-dealer, investment advisor, futures commission merchant, or commodity trading advisor.

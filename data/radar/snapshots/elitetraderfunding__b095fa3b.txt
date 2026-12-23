@@ -1,0 +1,68 @@
+Rithmic Data Feed Pricing Update | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Rithmic Data Feed Pricing Update
+Rithmic Data Feed Pricing Update
+This article is to go over new fees associated to the data provided by Rithmic.
+Overview
+Due to recent policy updates from the CME Group affecting data feed providers, starting January 28, 2026 , new accounts that select a Rithmic data feed will incur an additional separate monthly connection cost of $45 per account . This charge is applied per active Rithmic account and will automatically renew as part of your monthly subscription.
+Existing Rithmic Accounts
+For existing Rithmic accounts (those purchased before January 28, 2026), the additional cost will not apply until March 1, 2026 . On that date, the charge will be automatically added to your monthly subscription for each active Rithmic account.
+Any account labeled "NinjaTrader" or "Other" that utilizes a Rithmic data feed will be subject to this charge.
+Available Options
+If you prefer to avoid the additional monthly connection cost:
+Cancel your Rithmic data feed directly from your Trader Dashboard .
+Choosing the Tradovate Bundle at checkout allows you to execute trades from TradingView, Tradovate, and NinjaTrader and does NOT include any additional fees at this time.
+Note: all prices, fees, and connection details are subject to change in accordance with regulatory requirements and data provider policies.
+Share Article
+Next Error 1001. InstallUtilLib.dll: Unknown error.
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic Rithmic Data Feed Pricing Update
+Error 1001. InstallUtilLib.dll: Unknown error.
+Rithmic not available during weekends
+Routine Maintenance every weekday between 4-5pm (CST)
+Rithmic Routine Weekend Maintenance
+Connecting your Rithmic account to QuanTower
+Rithmic Account not showing in NinjaTrader
+Tracking Real-Time Drawdown Made Easy
+NinjaTrader Connection Guide
+Rithmic Connection Guide
+Troubleshooting Rithmic Login Issues
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies

@@ -62,24 +62,30 @@ Frequently asked questions
 What is risk of ruin?
 Risk of ruin is the probability that a string of losses wipes out your account, or, on a funded account, hits the maximum drawdown that ends it, before your edge has time to pay off. It depends on four things: how often you win, how big your wins are versus your losses, how much you risk per trade, and how far the account can fall before it is gone. Even a profitable system has a non-zero risk of ruin, and risking too much per trade can push it surprisingly high. This calculator estimates it with a Monte Carlo simulation rather than a single formula, so it can handle the trailing drawdown that funded evaluations use.
 How is the risk of ruin calculated here?
+It runs a Monte Carlo simulation: twenty thousand independent sequences of trades. Each trade is a random win or loss weighted by your win rate, sized as a fixed fraction of your current balance, paying your average win or costing your average loss in R. After every trade it measures the drawdown (from your highest balance if you choose trailing, or from your starting balance if you choose static), and if that drawdown reaches your maximum, that run counts as ruin. The reported percentage is the share of all runs that hit the drawdown before the trade count ran out. The same inputs always produce the same number, because the simulation uses a fixed random seed.
 What is a trailing drawdown and why does it matter so much?
+A trailing (or trailing maximum) drawdown moves up with your highest balance instead of staying at a fixed dollar level. If your $50,000 account climbs to $52,000, a $2,000 trailing drawdown now sits at $50,000, so giving back the gain can end the account even though you never lost your own money. This is how most funded-account evaluations work, and it is much stricter than a static floor: the same system that almost never hits a fixed $2,000 floor can hit a $2,000 trailing drawdown in most runs, because the floor keeps catching up to your peak. The toggle in the calculator lets you compare the two directly.
 How can a profitable system still have a high risk of ruin?
+Because profit is a long-run average and ruin is a short-run event. A system with positive expectancy makes money over hundreds of trades, but along the way it strings together losing trades, and a tight drawdown can be hit during one of those streaks before the edge ever compounds. Risk per trade is the lever: at the same win rate and reward-to-risk, doubling your risk per trade can take a system from surviving most runs to ruining nearly all of them. That is exactly why the calculator also shows what happens at half your chosen risk.
 What risk per trade should I use on a funded account?
+There is no single right number, but the tighter the drawdown, the smaller it has to be. Funded evaluations with a trailing drawdown are unforgiving, so many traders keep per-trade risk well under 1% of the account (often closer to a quarter or a half of a percent) to keep the risk of ruin low enough to survive variance. This tool does not tell you what to pick; you set the win rate, reward-to-risk and risk per trade, and it shows the odds so you can choose a level you can live with. Use it together with the position size calculator to turn that risk into a contract count.
 Is this calculator trading advice?
+No. It is an educational simulation that runs arithmetic on the numbers you enter: your win rate and your average win, loss and risk. It assumes every trade is independent and that those averages hold, and it ignores fees, slippage, changing market conditions, and the streaky, non-random way real edges behave. It does not predict your results or tell you what or how to trade. Real trading outcomes vary and past performance never guarantees future performance. Futures trading carries a substantial risk of loss.
 Size it to survive
 Know your odds, then trade them.
 Once you've found a risk per trade you can actually survive, pick the evaluation that matches how you trade and put the plan to work on our capital.
 Browse evaluations
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -112,6 +118,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -134,7 +141,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -150,7 +157,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

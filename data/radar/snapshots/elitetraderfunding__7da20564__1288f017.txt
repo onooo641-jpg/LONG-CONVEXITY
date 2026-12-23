@@ -93,7 +93,7 @@ No. All trades must be closed one minute before market close. Times vary by inst
 7. Weekly Trading Requirement
 Traders must execute at least one trade per week to keep their account active. If you cannot trade, notify ETF via the self‑serve form . Missing a week will result in account closure and voided rewards.
 8. Loss Limit Rule
-Once a trader earns 20% profit on their Elite Sim‑Funded account, a new loss limit applies. If you lose more than 35% of total accumulated profit after reaching 20% growth, the account will be removed from the Elite Sim-Funded program. This overrides the initial max drawdown and disqualifies you from the Live Elite program.
+Once a trader earns 20% profit on their Elite Sim‑Funded account, a new loss limit applies. If you lose 35% or more of total accumulated profit after reaching 20% growth, the account will be removed from the Elite Sim-Funded program. This overrides the initial max drawdown and disqualifies you from the Live Elite program.
 9. Elite Reset
 All ETF Elite Sim-Funded accounts can be reset as many times as you need , for a fee each time (DTF included).
 Please visit here to review your reset pricing options.

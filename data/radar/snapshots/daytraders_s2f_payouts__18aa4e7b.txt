@@ -40,7 +40,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Payout Rules for All Accounts Payout Rules for All Accounts
 Compare payout eligibility, limits and timing for Pro Accounts, S2F and live accounts.
-Updated over a week ago
+Updated over 2 weeks ago
 Copy for LLM
 This article compares payout rules across Pro Accounts, S2F and live accounts. For step-by-step details, see the payout article for your account type.
 Rules at a glance
@@ -150,9 +150,9 @@ Related articles
 Trail Payouts · Static Payouts · EOD Payouts · S2F Payouts · Live Payouts
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Payouts
 Static Payouts
 EOD Payouts
+S2F Payouts
 How to Request a Payout
 Pro Account and S2F Rules (Simulated Funded)
 On this page

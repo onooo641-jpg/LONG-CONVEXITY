@@ -3,7 +3,7 @@ Skip to content Legends Trading Funded accounts How to start Review Referral cod
 Home / Legend Capital rules explained Rules
 Legend Capital rules explained
 Most failed funded accounts fail on a rule, not a bad market. These are Legend Capital's rules for Instant, Flex and Classic, with worked examples. Your checkout screen always shows the final terms for the account you buy.
-Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 21, 2026. Contains affiliate links .
+Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 22, 2026. Contains affiliate links .
 Rules for every account
 All Capital accounts trade a simulated balance . You can't withdraw the starting balance, only your share of eligible profit.
 Payouts are paid in USDC to your primary Legend wallet. Close all open positions before you request one.
@@ -13,7 +13,7 @@ Fees are one-time and non-refundable once the account is activated.
 Every payout request is checked. Legend aims to pay quickly after the check but doesn't guarantee a time.
 Instant rules
 Instant starts funded: no profit target, no daily loss limit, 95% split. The one rule that matters is the loss allowance , which equals the fee.
-Example: the $1,000 Instant account costs $25 and has a $25 loss allowance, so its floor is $975 . The account fails only if equity falls below $975 ; sitting exactly on it doesn't fail it.
+Example: the $2,500 Instant account costs $100 and has a $100 loss allowance, so its floor is $2,400 . The account fails only if equity falls below $2,400 ; sitting exactly on it doesn't fail it.
 No minimum number of profitable days and no lifetime payout cap.
 No fixed wait between claims, and a claim can be as small as $0.01.
 The shared $5,000-per-24-hours cap still applies.
@@ -107,5 +107,5 @@ Risk disclosure
 Privacy
 Terms
 Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
-Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 21, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
 © legendstrading.com

@@ -3,20 +3,22 @@ Skip to content Legends Trading Funded accounts How to start Review Referral cod
 Home / Crypto prop firm with no evaluation Instant funding
 Crypto prop firm with no evaluation
 Most prop firms make you pass an evaluation before they fund you. Instant funding skips that: you pay once and start on a funded account. Here's how it works, what it really costs, and how Legend Capital's Instant accounts compare with its own evaluations.
-Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 21, 2026. Contains affiliate links .
+Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 22, 2026. Contains affiliate links .
 How instant funding works
 With an evaluation, you trade a practice account until you hit a profit target without breaking a loss limit, then you get a funded account. With instant funding, the account you buy is already funded. There's no target to hit before you can claim profit.
 The catch is usually risk room. Instant accounts tend to be smaller or have a tighter loss limit, because the firm hasn't seen you trade yet.
 Legend Capital Instant
 Account One-time fee Loss allowance Fails below
 $500 $10 $10 $490
-$1,000 $25 $25 $975
 $2,500 $100 $100 $2,400
+$5,000 $200 $200 $4,800
+$10,000 $400 $400 $9,600
+$25,000 $1,000 $1,000 $24,000
 95% profit split , paid in USDC.
 No evaluation, no daily loss limit and no minimum number of profitable days.
 Claims can be as small as $0.01, with no fixed wait between them and no lifetime cap.
 Like every Capital account, payouts are capped at $5,000 of gross profit per rolling 24 hours.
-Legend's Capital page also lists $5,000 for $200, $10,000 for $400 and $25,000 for $1,000, each with a loss allowance equal to the fee. Its documentation still calls those sizes previews, so check they're available at checkout.
+Legend's Capital page also lists $50,000 for $2,000 as coming soon.
 Get funded up to $200K Keep 80% to 95% of the profit.
 Get funded on Legend
 Instant vs an evaluation: what the fee buys
@@ -39,7 +41,7 @@ Questions
 What is a no-evaluation prop firm? + A prop firm that sells accounts that start funded, so you don't have to hit a profit target first. You pay a fee, trade a funded (usually simulated) balance straight away, and keep a share of eligible profit. The trade-off is usually a smaller account or a tighter loss limit.
 Is instant funding worth it? + It's worth it if you want to skip the evaluation and can trade inside a tight loss limit. If you'd rather have more room to be wrong, an evaluation account usually gives you more balance and a wider drawdown for the fee.
 What's the cheapest instant funded account on Legend? + The $500 Instant account for a $10 one-time fee, with a 95% split. Our referral link takes 5% off your first Capital purchase on the web.
-Can an Instant account grow? + Legend's documentation doesn't describe a scaling plan; accounts keep their original size. You can hold up to five active Capital accounts, and larger Instant sizes are listed on its Capital page.
+Can an Instant account grow? + Legend's documentation doesn't describe a scaling plan; accounts keep their original size. You can hold up to five active Capital accounts, and Instant comes in sizes from $500 to $25,000.
 Ready to try it?
 Funded accounts up to $200K. Keep 80% to 95% of the profit.
 Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
@@ -72,5 +74,5 @@ Risk disclosure
 Privacy
 Terms
 Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
-Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 21, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
 © legendstrading.com

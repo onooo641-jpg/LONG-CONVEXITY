@@ -71,11 +71,11 @@ Home › Blog
 › Optimizing Payouts and Scaling with the 1-Step Challenge
 Prop School
 Optimizing Payouts and Scaling with the 1-Step Challenge
-By City Traders Imperium
+By Martin Najat
 ·
 December 2, 2025
 ·
-Updated October 27, 2026
+Updated December 22, 2026
 ·
 9 min read
 Reading mode
@@ -91,7 +91,7 @@ Scaling & Advanced Perks
 Getting paid from a prop firm should be straightforward, but the details matter. When can you request your first payout at CTI? What happens to your drawdown limit after a withdrawal? How do you qualify for weekly payouts instead of monthly?
 These aren’t minor details when you’re managing cash flow and planning your trading career. This guide walks through CTI’s 1-Step Challenge payout system, from your first withdrawal to scaling up to $400k in total allocation.
 Why This Matters
-Predictable payouts improve cash-flow planning. When you know you can request your first payout after 7 profitable trading days and 2% profit, you can plan ahead instead of waiting indefinitely. Monthly payouts become weekly at the Bronze tier, then on-demand at the Silver tier in the CTI VIP Program.
+Predictable payouts improve cash-flow planning. When you know you can request your first payout after 7 profitable trading days, you can plan ahead instead of waiting indefinitely. Monthly payouts become weekly at the Bronze tier, then on-demand at the Silver tier in the CTI VIP Program.
 Balance-based trailing drawdown stays consistent. Your 5% MTD is calculated from your balance, not equity. This means intraday fluctuations won’t trigger violations. Withdrawals do not affect your stop-out level (SOL).
 Strategy freedom reduces friction. News trading, weekend holds, overnight positions, and Expert Advisors (including martingale) are all permitted on the 1-Step Challenge. You trade your way without worrying about EA restrictions.
 How the 1-Step Challenge Works
@@ -126,7 +126,7 @@ Stop-loss requirements (60 seconds)
 No daily drawdown limits
 What’s New:
 Profit share starts at 80%
-First payout available after 7 PTDs and 2% profit
+First payout available after 7 PTDs
 Monthly payout schedule (last 5 days)
 Eligible for VIP program progression
 Profitable Trading Days Explained
@@ -153,7 +153,7 @@ On-Demand
 VIP Gold
 On-Demand
 100% + 1-year salary opportunity
-Payouts are usually processed within ~24 hours, depending on your withdrawal method.
+Payouts are paid within 24 hours of approval, depending on your withdrawal method.
 Trading Costs and Conditions
 All 1-Step funded accounts trade with 1:30 leverage and a $5 per lot commission on standard forex pairs. These are fixed, transparent conditions to keep trading costs predictable while maintaining institutional-grade execution.
 Understanding the Math: Example on a $100,000 Account
@@ -226,7 +226,7 @@ Myth: “You have to finish the challenge in a set time.”
 Fact: Nope. Unlimited time for evaluation. Take it slow if needed.
 Reality Check: Quality beats speed — the market will still be there tomorrow.
 Myth: “Payouts take forever.”
-Fact: Usually processed within ~24 hours ; banks just move more slowly than traders.
+Fact: Paid within 24 hours of approval ; banks just move more slowly than traders.
 Reality Check: If your payment provider drags its feet, it’s not CTI, it’s the banking system doing what it does best: queue.
 Scaling & Advanced Perks
 Once you’re trading consistently, you can grow your allocation without having to restart. The rules are simple and based on rolling 4-month reviews :
@@ -236,6 +236,14 @@ Caps: $200k per account, up to $400k total allocation.
 Account count: Up to two accounts (e.g., 2×$100k) at once.
 Each increase adds 50% of your original balance , giving you more capital while maintaining the same 5% trailing drawdown structure.
 💡 Pro tip: You don’t need to rush scaling as it’s reviewed automatically when you meet the criteria. Focus on consistency; the numbers follow.
+Martin Najat
+Co-Founder & Chief Executive Officer
+7+ years in prop-firm operations, MBA, BSc Banking and Finance
+Martin Najat co-founded City Traders Imperium in 2018 and is the operational and strategic force behind its global trader ecosystem. With a background in banking and finance (BSc, ASCCB-accredited), an MBA, and a professional trading practice of his own, Martin built the systems that let CTI run with reliability, transparency and long-term stability.
+From payout infrastructure to risk controls and trader-support workflows, he shaped the operational backbone that grew CTI from a London startup into a respected international proprietary trading firm, and continues to drive the technology that will power the next generation of prop trading. His leadership ensures traders experience a firm that is fast, fair and built to last.
+How we write and review our content: Editorial Policy
+X
+LinkedIn
 ← Previous
 Weekly Market Sentiment – 30 November 2025
 Next →
@@ -269,6 +277,11 @@ Introduction Drawdowns can make or break your journey with City Traders Imperium
 12 min read
 Keep reading
 Market News
+Weekly Market Sentiment – 20 December 2026
+Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
+7 min read
+Read More →
+Market News
 Weekly Market Sentiment – 13 December 2026
 The Fed hiked again and signaled more for 2027, driving the dollar to a seventh straight weekly gain.…
 7 min read
@@ -276,11 +289,6 @@ Read More →
 Market News
 Weekly Market Sentiment – 6 December 2026
 US payrolls unexpectedly fell in November, yet the dollar booked a sixth straight weekly gain. Stocks ended flat…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 29 November 2026
-US stocks posted their best week since 2022 as the AI trade rebounded, while the dollar held firm…
 7 min read
 Read More →
 Exit reading mode

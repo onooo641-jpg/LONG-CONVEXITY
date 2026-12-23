@@ -1,0 +1,232 @@
+How the Static Account Plan Works | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+How the Static Account Plan Works
+How the Static Account Plan Works
+This article explains the rules of the Static Plan, from the Evaluation stage through to the Elite reward.
+Watch: How the Static Account Plan Works
+Download video Prefer reading? The complete plan rules are explained below.
+How to Pass the Evaluation
+Trade a minimum of 5 days.
+Hit your profit target.
+Follow the rules in this article.
+If you do that, you’ll be assigned an Elite account within 72 hours and be on your way to Live Funding.
+Static Evaluation Plan Rules
+1. Reach the Profit Target
+Each Static Evaluation has its own Profit Target and Static (non‑trailing) Drawdown . The goal is to reach the Profit Target without hitting the Static Drawdown.
+Q: How does the minimum allowed balance work in Evaluations?
+Example: You start with an account balance of $50,000, and your max loss is $2,000 (minimum account balance $48,000). If you make a trade and close for a profit of $1,000, your minimum account balance stays at $48,000.
+If you hit your minimum at any time, your Evaluation account will fail. If that happens, you can reset your Evaluation and try again.
+2. Minimum Trade Day Requirement
+You must trade for a minimum of 5 days and reach your profit target to qualify for an Elite account. You can purchase the Add‑On ODTP to skip the 5‑day minimum.
+Details on Trading Days
+Q: What qualifies as a trading day?
+Any day you place a trade qualifies.
+Q: Does Sunday count?
+No. Sunday evening and Monday are counted as the same trading day.
+Q: Is there a maximum number of days to hit my profit target?
+No. You may take as many days as you need to hit your profit target. Simply pay the Evaluation subscription every 30 days until you pass and activate.
+Q: What contract can I trade?
+You must trade the most current contract with the highest volume.
+Note: If you have not failed your Evaluation, your current profit and remaining drawdown will carry over when your renewal is processed.
+Q: Can I trade on holidays and during news?
+Yes, but volatility can be very low or extremely high. Manage risk carefully.
+Note : Elite Trader Funding is not responsible for your account during times of very low or extremely high volatility.
+3. Evaluation Resets
+If you fail the Evaluation, you can reset your account anytime from your Trader Dashboard.
+You may reset as many times as needed to pass.
+Resets for failed evaluation accounts occur immediately upon monthly renewal, allowing traders to continue without significant interruption.
+Note: Resetting your Evaluation does not change your monthly subscription renewal.
+Billing Policy Overview
+Post-Oct 1, 2024 Accounts: Billing continues for passed evaluations qualified on or after October 1, 2024, ensuring account validity for activation.
+Pre-Oct 1, 2024 Accounts: Evaluations qualified before October 1 are grandfathered, with no charges for passed evaluations.
+Recommendation: Activating passed evaluations is recommended to make full use of trading opportunities, though activation is optional.
+Static Elite Sim-Funded Plan Rules
+In this section, we’ll cover the rules for trading your Static Elite account and the requirements you must meet to qualify for a reward.
+1. Minimum Allowed Balance (Static)
+Q: How does the minimum allowed balance work in Static Elite Sim-Funded accounts?
+How it works: The minimum allowed balance is static —it does not trail or move with unrealized profit.
+Safety Net: You must earn realized profits equal to the account max drawdown + $100 to satisfy the safety‑net requirement for rewards. (This does not change the static nature of the drawdown.)
+Example: Starting with $50,000 and a $2,000 max loss (minimum balance $48,000), your minimum stays fixed at $48,000 no matter how much profit you make. Once you’ve earned $2,100 in realized profits (max loss $2,000 + $100), you’ve met the safety requirement. If your balance falls to $48,000 at any time, the account fails.
+Safety net by size: 10K, $600 of realized profit ($500 max drawdown + $100); 25K, $1,100 ($1,000 + $100); 50K, $2,100 ($2,000 + $100).
+2. No Hedging
+Traders are not allowed to hedge against themselves with the same or correlated instruments across one or multiple accounts. This prevents conflicts of interest and market manipulation. Learn more .
+3. Maximum Account Position Limits
+Each account type and size has maximum position limits for minis and micros.
+Q: How do the maximum account positions work?
+You are not allowed to exceed the maximum allowed positions at any time. Doing so will result in account failure. In Elite accounts, going over the limit will also forfeit profits with account closure.
+Legend: 1 mini = 1 position, 10 micro = 1 position.
+Example: Max open positions = 3 minis (or 30 micros). Allowed: 2 mini + 10 micro. Not allowed: 2 mini + 20 micro (equivalent to 4 positions). Not allowed: 3 mini + 60 micro (9 positions).
+4. Household Trading Rule
+Traders from the same household are not allowed to participate at ETF under any circumstances. Learn more .
+5. Trading for Others
+Trading for another user, whether within the same household or remotely, is strictly prohibited. Learn more .
+6. Flatten Trades
+Q: Am I allowed to hold trades overnight? No. All trades must be closed one minute before market close. Times vary by instrument. Check CME Market Hours for details.
+Example: ES traders must close all positions before 3:59 p.m. CST on a normal trading day. New trades may be opened at 5:00 p.m. CST. Holiday hours vary.
+7. Weekly Trading Requirement
+Traders must execute at least one trade per week to keep their account active. If you cannot trade, notify ETF via the self‑serve form . Missing a week will result in account closure and void rewards. Applies to all account types.
+8. Loss Limit Rule
+Once a trader earns 20% profit on their Elite Sim‑Funded account, a new loss limit applies. If you lose 35% or more of your total profit from that point, ETF may remove your account from the Elite Sim program. This overrides the initial max drawdown and disqualifies you from the Live Elite program. This rule promotes risk management and capital protection.
+This assessment occurs during audits or reward requests, where accounts are checked for stability.
+9. Elite Reset
+All ETF Elite Sim-Funded accounts can be reset as many times as you need , for a fee each time (DTF included).
+Please visit here to review your reset pricing options.
+10. Details on Trading Days
+Q: What qualifies as a trading day on an Elite Sim-Funded account?
+Any day you place a trade counts as a trading day, but only Active Trade Days count toward your reward. A day is an Active Trade Day when it meets your plan’s profit minimum and best-day percentage (see the Active Trade Day section below). Trades held under 10 seconds and scratch trades don’t count.
+Q: Does Sunday count?
+No. Sunday evening and Monday are counted as the same trading day.
+Q: Can I trade on holidays and during news?
+Yes, but volatility can be very low or extremely high. Manage risk carefully.
+Q: What contract can I trade?
+You must trade the most current contract with the highest volume.
+Note : Elite Trader Funding is not responsible for your account during times of very low or extremely high volatility.
+Elite Reward Requirements
+For each reward cycle, you must maintain the safety net and achieve the required number of Active Trade Days.
+1. Meet the Active Trade Day Requirement
+Traders must complete 8 Active Trading Days (ATDs) for Reward Cycle 1. For Reward Cycles 2–4, 10 ATDs are required.
+Q: What qualifies as an ATD? Any day you place a trade that results in at least $250 realized profit and at least 30% of your best ATD P&L, for evaluations purchased on or after October 2, 2026 at 2:00 PM PT. Evaluations purchased before then need at least $200 realized profit and at least 23% of your best ATD P&L.
+For evaluations purchased on or after October 2, 2026 at 2:00 PM PT, 10K and 25K Static Elite accounts use a $125 minimum instead of $250. For evaluations purchased before then, 10K, 25K and 100K Static Elite accounts use a $100 minimum instead of $200.
+If both criteria are not met, the day will not qualify as an ATD, but profits still count toward your balance. Continue trading until you meet the ATD requirements.
+30% Rule: You must earn at least 30% of your best trading day’s profit for the day to qualify. For example, if your best day’s profit is $1,000, you must earn at least $300 on other days for them to count as ATDs. Evaluations purchased before October 2, 2026 at 2:00 PM PT use 23% ($230 in the same example).
+Check out the example below:
+Note: Your best trading day P&L does not reset after a reward. It only resets if you establish a new best day with a higher realized profit.
+2. Achieve the Safety Net
+You must reach your safety net to meet the first reward requirement. Once you earn realized profits equal to the account max drawdown + $100, the max drawdown and daily loss limit (if applicable) are removed permanently. You cannot withdraw from the safety net during any reward cycles.
+A Reward can never take your balance below the safety net. You can request only the amount above it, up to your cycle's maximum.
+Reward Steps
+Meet Requirements: Ensure you’ve met the safety net and ATDs. Once you have, your Request Reward button becomes available.
+Request a Reward: Visit your Trader Dashboard and request a reward .
+Trade Activity Audited: Your activity will be audited for compliance.
+Subscription Active: Keep your subscription active during the reward process.
+KYC & Rise Onboarding: Complete KYC and onboard with Rise to receive payments. Residents of restricted countries are not eligible.
+Use this table to see the reward ranges for each funding amount and how they increase across cycles until reaching the $25,000 cap.
+The $25,000 Reward cap is per trader, across all of your Elite Sim-Funded accounts combined, for each SIM round, with a $150,000 lifetime total across all SIM-funded Rewards.
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+Reward Cap
+$10,000
+$100 – $500
+$100 – $500
+$100 – $500
+$100 – $1,000
+$25,000
+$25,000
+$100 – $750
+$100 – $1,000
+$100 – $1,250
+$100 – $1,500
+$25,000
+$50,000
+$100 – $1,250
+$100 – $1,500
+$100 – $1,750
+$100 – $2,000
+$25,000
+Reward Requests Timing
+Approval Timeline: Rewards are approved daily, Mon–Fri, from 3 PM Eastern (excluding holidays).
+Cut‑Off Time: The cut-off time for approved reward requests to be included in Monday’s batch is Friday at 5 PM EST and the cut-off time for the Wednesday batch is Tuesday at 5 PM EST. Requests after this time will be rolled over to next week.
+Elite Sim Rewards: Processed twice weekly, Mondays and Wednesdays.
+Live Elite Rewards: Processed daily.
+Once you request a Reward, stop trading on that account until your Reward is approved and you receive the Reward approval email.
+Once you receive email confirmation that your reward is approved, funds are deducted from your account and you may immediately resume trading. Your Trader Dashboard will update with your next trade. You must still meet the weekly trading requirement, or your account may be closed, and rewards will be voided.
+Profit Split
+Once approved, traders keep up to 100% of simulation profits, up to the $25,000 reward cap per trader per SIM round ($150,000 lifetime total across all SIM-funded rewards).
+Reward Structure
+You can request withdrawals once you’ve met the reward requirements and are in a Reward Cycle.
+Withdrawals can be as little as $100, up to the cycle maximum.
+In any Reward Cycle, you may withdraw a minimum of $100 until reaching the Reward Cycle maximum cap. (New requests can only be made once the reward has been processed.)
+⚠️ If you qualify for Reward Cycle 2 before fully withdrawing Reward Cycle 1, unused funds from Reward Cycle 1 are forfeited.
+The day your reward is approved does not count toward your ATD requirement, but the funds will be added to your account balance.
+This same structure applies to each Reward Cycle.
+Example: On a 50K Static account, the Reward Cycle 1 maximum is $1,250. You can withdraw from $100 up to $1,250. If you qualify for Reward Cycle 2 after withdrawing $1,000, the remaining $250 is forfeited. In Reward Cycle 2, your new reward maximum applies with the same rules.
+LIVE ELITE Transition
+ETF may transition traders from their Elite Sim-Funded account to a LIVE ELITE account at our discretion — this can happen before, during, or after a reward request.
+For full details on eligibility, transition criteria, starting balances, onboarding, withdrawals, risk parameters, market data fees, contract limits, supported platforms, and the 34 CME Rules requirement, see LIVE ELITE Program Information .
+Static Accounts bought before September 17, 2025, will continue under the previous reward/LIVE ELITE policies.
+Legacy Static Reward Structure
+Funding Amount
+1st Reward Cycle (8 ATD)
+2nd Reward Cycle (10 ATD)
+3rd Reward Cycle (10 ATD)
+4th+ Reward Cycle (10 ATD)
+$10,000
+$100 – $1,000
+$100 – $1,750
+$100 – $2,000
+No Min/Max
+$25,000
+$100 – $1,750
+$100 – $2,000
+$100 – $2,250
+No Min/Max
+$50,000
+$100 – $2,000
+$100 – $2,250
+$100 – $2,500
+No Min/Max
+NOTE : ETF may transition traders from their Elite Sim-Funded account to a LIVE ELITE account at our discretion—this can happen before, during, or after a reward request.
+Active Elite Sim-Funded Accounts bought before September 17, 2025, will continue under the previous reward/LIVE ELITE policies. Total Active Funded Accounts:  For evaluations purchased on or after September 17, 2025, traders can have a maximum of 20 active Elite Sim-Funded accounts at one time. Accounts from passed Fast Track evaluations count toward the 20. Evaluations purchased before September 17, 2025 are grandfathered and may hold up to 20 active Elite Sim-Funded accounts.
+Fast Track Account Restriction:  Under the grandfathered 20-account limit, only 5 accounts can be from passed Fast Track evaluations. This limit is designed to balance trading potential with risk management across different evaluation types.
+Direct to Funded Account Restriction (DTF):  Limit of 5 active DTF accounts per trader. Under the 20-account limit, active DTF accounts count toward the 20.
+Only trade copiers on ETF's approved list can be used. Before you connect any accounts, check the approved trade copier list and rules .
+Ready to trade this plan? See the Static Drawdown Evaluation .
+Frequently asked questions
+What is the minimum realized profit for an Active Trade Day on a 100K Static account?
+Do all Static accounts use the $200 ATD minimum?
+Share Article
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ Consistency Rule and Active Trade Days (ATD) Explained
+Contract Limits
+How the Revamped EOD Plan Works
+How the Revamped Diamond Hands Plan Works
+How the Revamped Fast-Track Plan Works
+How the Legacy Fast-Track Plan Works
+How the Legacy Diamond Hands Plan Works
+How the Static Account Plan Works
+How the 1-Step Plan Works
+How The Legacy End Of Day Plan Works
+How the DTF Plan Works
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Previous How the Legacy Diamond Hands Plan Works Next How the 1-Step Plan Works

@@ -1,4 +1,4 @@
-1 Step Evaluation Funded Accounts | Elite Trader Funding
+One Step Prop Firm Evaluation: 1 Step Funded Accounts | ETF
 Plans
 Resources
 Rewards
@@ -6,45 +6,22 @@ Testimonials
 Blog
 About
 Contact
-1 Step Evaluation
 1 Step Funded Trading Evaluation
-Pass a single futures evaluation phase to earn an Elite Sim-Funded account. Live trailing drawdown, no daily loss limit, 50K, 100K, and 150K sizes.
-Trader level: Expert
-Drawdown Type Live Trailing, Open and Realized Profit
-Daily Loss Limit None
-Micro Scaling 1 mini = 10 micros
-This product is best suited for traders who have the ability to trade profitably while quickly controlling their risk. The max drawdown trails your highest unrealized profit which means you can fail even if you have an open profitable position.
+Elite Trader Funding's 1 Step evaluation uses a live trailing drawdown that rises with your highest open profit and never moves back down, so it suits traders who take profits quickly.
+Browse 1 Step evaluations See prices
+drawdown at 50K $ 2,000
+target at 50K $ 3,000
+standard minimum 5 days
+Drawdown Live trailing
+Daily loss limit None
+Trading days to pass 5, or 1 with an add-on
+Active Trading Days to 1st payout 8
+Profit split 100% in sim, 80% in LIVE ELITE
+Sim payout limit $25,000 per SIM round, $150,000 lifetime
+Max payout per cycle $2,250 (150K, 4th cycle on)
 Trader level Expert
-Min trading days (eval) 5
-Min trading days (One Day to Pass add-on) 1
-Min qualified days (1st payout) 8
-Profit split Up to 100%
-Max withdrawal / payout cycle Up to $3,000
-What is a 1 step evaluation?
-A 1 step evaluation is a single-phase funded trading challenge. You buy an evaluation, trade futures for a minimum number of days, hit the profit target without breaching the maximum drawdown, and you activate a funded account. There is no Phase 2, no separate verification round, no second target to chase.
-Most prop firms run a two-step model: a Phase 1 with a high target, a Phase 2 with a softer target, then verification. That can stretch to three or four weeks of trading just to reach activation. The 1 step model is the shortcut: pass once, activate, start earning.
-The trade-off is the drawdown style. ETF's 1 Step plan uses a live trailing maximum drawdown that follows your highest unrealized profit. That is the most aggressive trailing style on the market, which is why this plan sits at the experienced end of the trader spectrum.
-1 Step vs 2 Step evaluations
-The biggest decision before buying a funded evaluation is how many phases you are willing to trade through, and how aggressive a drawdown you can manage in exchange for speed.
-Rule 1 Step (this plan) 2 Step (most firms)
-Number of evaluation phases One phase: pass the target once and activate. Two phases: pass a Phase 1 target, then a Phase 2 with a lower target, then activate.
-How fast you can be funded As quickly as 5 trading days. Typically 2 to 4 weeks across both phases plus verification.
-Drawdown style on this plan Live trailing: moves with your highest unrealized P&L, including open positions. Usually end-of-day trailing: only moves once trades are closed.
-Best for which trader? Experienced day traders who can hit targets quickly without giving back open profit. Traders who want a longer runway to prove a slower edge.
-Neither model is automatically better. 2 Step plans give you more runway to prove a slower edge. 1 Step plans get you funded faster but punish giving back open profit. Pick the model that matches the way you actually trade, not the model that sounds easier on paper.
-What you'll like, and what to watch out for
-The same pros and cons we show on the homepage plan picker, in one place.
-Pros
-Encourages early profit protection
-Encourages risk management
-Promotes consistency over aggressive trading
-Generous max drawdown percentage
-Cons
-Pressure to maintain account highs
-Requires constant account monitoring
-Difficult to manage drawdown in volatile market conditions
 1 Step account sizes
-Three evaluation sizes. Each pairs a live trailing drawdown with a clear profit target. None carry a daily loss limit.
+Three sizes, each with a live trailing drawdown, one profit target and no daily loss limit.
 50K 1 Step
 Balance $50,000
 Live trailing drawdown $2,000
@@ -60,90 +37,120 @@ Balance $150,000
 Live trailing drawdown $5,000
 Profit target $9,000
 Max position 18 minis or 180 micros
-Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
 1 Step evaluation prices
 1 Step evaluation prices in USD Account Price Billing Activation fee Reset fee
 50K Live Trailing Eval $207 Monthly $87 monthly or $177 once $47
 100K Live Trailing Eval $257 Monthly $87 monthly or $247 once $47
 150K Live Trailing Eval $347 Monthly $87 monthly or $247 once $47
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+Evaluations renew every 30 days until you activate your funded account or cancel, even after you pass. Compare every plan and price on the evaluations page .
+What is a 1 step evaluation?
+A 1 step evaluation is a single-phase funded trading test. You buy an evaluation, trade futures for a minimum number of days, hit the profit target without touching the drawdown, and activate a funded account. There is no second phase and no second target.
+The trade-off is the drawdown. ETF's 1 Step plan uses a live trailing drawdown, which follows your highest open profit instead of waiting for you to close the trade. That is why we rate it for experienced traders.
+1 Step vs End of Day and Static
+All three plans have one evaluation phase. The main difference is how the drawdown behaves while you trade.
+Rule 1 Step (this plan) End of Day and Static
+When the drawdown moves Live, with your highest open profit. End of Day: at the session close. Static: never.
+Can giving back open profit fail you? Yes. The floor has already moved up. Not by itself. Open profit does not move the floor.
+Daily loss limit None. End of Day: $1,100 at 50K, $2,200 at 100K. Static: none.
+Profit target at 50K $3,000. End of Day: $3,000. Static: $4,000.
+Max position at 50K 8 minis. End of Day: 8 minis. Static: 4 minis.
+Best for Traders who take profits quickly. End of Day: letting winners pull back. Static: one fixed number to manage.
+What you'll like, and what to watch out for
+Pros
+One phase: hit the target once, then activate
+No daily loss limit
+Lower list price at 50K than End of Day or Static
+Sizes up to 150K
+Cons
+Open profit raises your floor, so giving it back can fail the account
+The floor never moves back down
+You have to watch the floor while a trade is open
+No overnight or weekend holds
 How the 1 Step plan works
-The rules below apply across all three 1 Step account sizes. They are designed for experienced traders who can hit a profit target quickly without surrendering open P&L on the way there.
+These rules apply to all three 1 Step sizes.
 Drawdown
 Live trailing drawdown
-The maximum allowed loss trails your highest unrealized profit during the day. If your open P&L spikes and then gives back, the floor can have moved against you, even before the trade closes.
-Giving back open profit can breach you before the trade ever closes.
-Loss limit rule
+Your floor follows your highest open profit during the day and never moves back down. If a trade spikes and then gives it back, you can touch the floor before the trade even closes.
+How the floor moves
 Risk
 No daily loss limit
-You are governed only by the live trailing drawdown. There is no separate per-day cap forcing you to stop trading early.
-No per-day cap forces you to stop trading early.
-Loss limit rule
+There is no separate cap on what you can lose in a day. During the evaluation, the live trailing drawdown is your only loss limit.
+1 Step rules
 Timing
 5 trading day minimum
-Pass the evaluation after a minimum of 5 trading days plus reaching the profit target. The One Day to Pass add-on can lift the 5-day requirement.
-The One Day to Pass add-on can lift the 5-day requirement.
-1 Step Plan
+Reach the profit target and trade on at least 5 days. There is no deadline to pass. The One Day to Pass add-on, sold at checkout, cuts the minimum to 1 day.
+How to pass
+Targets
+No consistency rule
+Your best day can be any share of your profit. Once you are funded, a bigger best day does raise the bar for an Active Trading Day: a day counts when it makes at least $250 and at least 30% of your best day.
+How Active Trading Days work
 Resets
 Resets at $47
-If you breach the drawdown, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
-Unlimited resets allowed during the evaluation.
-Reset procedure
+If you fail, reset from your dashboard for $47 and trade again right away, as many times as you need. Or wait: with an active subscription, a failed evaluation resets for free when it renews. Resetting a funded account costs more.
+What happens if you fail
 Positions
 Maximum position limits
-Hard caps on contracts per account size: 8 minis at 50K, 14 at 100K, 18 at 150K. 1 mini equals 10 micros for position math. Going over the cap fails the account.
-Going over the cap fails the account.
+8 minis at 50K, 14 at 100K and 18 at 150K. 10 micros count as 1 mini. Going over the limit fails the account.
 Maximum positions
-Timing
+Sessions
 Flatten one minute before close
-All trades must be closed one minute before market close on the instrument you are trading.
-Close every trade one minute before the instrument closes.
-1 Step Plan
+Close every trade one minute before the market closes for the instrument you are trading.
+Session rules
 Activity
-One trade per week to stay active
-At least one placed trade per week is required to keep your funded account in good standing.
-Miss a trade week and the account falls out of good standing.
+One trade every week
+Place at least one trade per account every calendar week, evaluations included, and log in at least once every 30 days. Miss either one and the account is deactivated and its profits are forfeited.
 Login and trade policy
 Payouts
 Safety net for payouts
-Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
-Hit it and the drawdown is permanently removed for payout eligibility.
-Safety net requirements
-Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the 1 Step Plan help article .
+On your funded account, earn realized profit equal to your max drawdown plus $100. The floor then stops trailing and locks at your starting balance plus $100. You also need 8 Active Trading Days for your first payout.
+Safety net amounts
+Funded
+35% give-back rule
+Once your funded account is up 20%, giving back 35% or more of your peak profit can remove it from the sim-funded program and from LIVE ELITE, even if you are still above your floor. We check at payout requests and risk audits.
+Loss limit rule
+Payout cycles, hedging rules and the move to LIVE ELITE are covered in the 1 Step Plan help article .
 Worked example: passing a 50K 1 Step evaluation
 Your starting balance is $50,000, your live trailing drawdown is $2,000, and your profit target is $3,000.
 Account value Live trailing floor Pass target Starting balance
-At the moment you open the account, your floor is $48,000. The floor will move up as your highest unrealized P&L moves up.
-You take a trade and your unrealized P&L spikes to +$1,500. Your floor has now moved to $49,500. If you give back $1,000 of that open profit, you are at $49,000, still above the floor.
-You close winners and your realized balance reaches $53,000 on or after your fifth trading day. The evaluation is passed.
-You activate your funded account, earn payouts on simulated profits, and keep 80% of profits once you reach LIVE ELITE.
-The lesson the worked example teaches is simple: on a 1 Step plan, open profit is not free profit. Treat unrealized P&L like cash that is already being measured against your floor, and the live trailing drawdown becomes a tool, not a trap.
+When you open the account, your floor is $48,000. It moves up as your highest open profit moves up.
+A trade runs to +$1,500 while still open, so your floor moves to $49,500. You give back $1,000 and sit at $50,500, now only $1,000 above the floor.
+You close winners and reach $53,000 on or after your fifth trading day. The evaluation is passed.
+Allow up to 72 hours for your dashboard to show the pass. You then pay the activation fee and, once approved, trade a sim-funded account that can earn payouts.
+On a 1 Step plan, open profit already counts against you. Decide where you will take it before the trade starts.
 Is a 1 Step evaluation right for you?
-Choose a 1 Step account if you can hit a profit target in a small number of trading days, you do not regularly let open winners give back significant unrealized P&L, and you want to be funded fast. Choose a static or end-of-day plan if you prefer a drawdown that does not chase your open trades.
-Most traders who blow 1 Step accounts do it the same way: they watch a +$2,000 spike turn into +$200, and the floor that climbed to chase the spike does not climb back down. If that pattern describes you, start on End of Day or Static instead. The static drawdown plan is the lowest-stress option ETF offers.
+Pick 1 Step if you take profits quickly and rarely let an open winner give back a large part of its gain.
+Pick End of Day if you let winners pull back during the day and can stay inside a daily loss limit.
+Pick Static if you want a floor that never moves.
+Test your own numbers in the drawdown calculator , see recent payouts , or read our guide to one step prop firms .
 Frequently asked questions
 What is a 1 step prop firm evaluation?
-A 1 step evaluation is a single-phase funded trading challenge: you reach the profit target once, within the minimum trading day requirement, without breaching the drawdown, and you activate a funded account. Most other prop firms require two phases plus a separate verification, which can take weeks. The 1 step model collapses that into a single test.
+A 1 step evaluation is a single-phase trading test: you reach one profit target, trade the minimum number of days and stay above the drawdown, then activate a funded account. There is no second phase. At Elite Trader Funding, the 1 Step plan needs at least 5 trading days, or 1 with the One Day to Pass add-on.
 How is live trailing drawdown different from end-of-day or static?
+Live trailing drawdown moves up with your highest open profit, so a spike you give back can fail the account before you close the trade. End-of-day drawdown moves up only at the session close, on realized profit. Static drawdown never moves.
 What account sizes does Elite Trader Funding offer for 1 Step?
+Three sizes: 50K ($2,000 drawdown, $3,000 target, 8 minis or 80 micros), 100K ($3,000 drawdown, $6,000 target, 14 minis or 140 micros), and 150K ($5,000 drawdown, $9,000 target, 18 minis or 180 micros). None has a daily loss limit.
 Is there a daily loss limit on 1 Step accounts?
+No. During the evaluation, the live trailing drawdown is the only loss limit. Once you are funded and up 20%, a second rule applies: giving back 35% or more of your peak profit can end the account.
 Can I reset a failed 1 Step evaluation?
-How fast can I actually get funded on a 1 Step plan?
+Yes. A reset costs $47 from your trader dashboard, and you can reset as many times as you need. You can also wait: with an active subscription, a failed evaluation resets for free when it renews. A paid reset does not change your renewal date.
+How fast can I get funded on a 1 Step plan?
+You can pass in as few as 5 trading days, or 1 with the One Day to Pass add-on, which you buy at checkout. After you pass, allow up to 72 hours for your dashboard to update. You then pay the activation fee, and your funded account opens once it is approved.
 What is the safety net requirement for payouts?
-Ready to trade
-One evaluation. Skip the second phase.
-Browse 1 Step evaluations and pick the size that matches the way you trade. Most 1 Step traders start with the 50K.
-Browse 1 Step evaluations
+The safety net is realized profit equal to your max drawdown plus $100, for example $2,100 on a 50K account. You need it, plus 8 Active Trading Days, before your first payout. Once you reach it, your floor stops trailing and locks at your starting balance plus $100. Falling below that still fails the account, and payouts can only come from profit above the safety net.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can't earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -176,6 +183,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -198,7 +206,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -214,7 +222,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

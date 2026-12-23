@@ -18,17 +18,20 @@ Three programs. Different ways to get there.
 Step by step
 Trader Career Path®
 Choose a $25K, $50K, or $100K evaluation and grow your funded trading account up to $400K as you hit profit targets and withdraw your profits.
-From $75 / month
+From $75
+One payment · 60 calendar days
 Choose TCP
 Fast track
 The Gauntlet Mini™
 Pick your preferred account size, from $50K to $200K, pass the evaluation, and go straight to a funded account of the same size.
-From $85 / month
+From $85
+One payment · 60 calendar days
 Choose Gauntlet Mini™
 New Straightforward
 Access
 Choose an evaluation from $25K to $150K, get 60 days of access with a single payment, and trade under simpler rules with no daily loss limit.
-From $65.40 one-time
+From $65.40
+One payment · 60 calendar days
 Choose Access
 Which program fits me? Trader Career Path®
 Choose a $25K, $50K, or $100K evaluation and grow your funded trading account up to $400K as you hit profit targets and withdraw your profits.
@@ -97,15 +100,15 @@ Once funded, you can trade simulated or real capital, depending on your account 
 New to funded trading? Read how funded trading accounts work .
 How do I get a funded trading account? Choose an evaluation program: the Trader Career Path®, The Gauntlet Mini™ or Access. Trade a simulated account and reach the profit target while following the program's rules. Once you pass, choose a LiveSim® or Live funded trading account and start withdrawing a share of your profits. LiveSim® accounts are available within 24 hours of passing, and Live accounts take 7 to 14 days to set up.
 Do I risk my own money? No. You don't put your own trading capital at risk in the markets. During the evaluation, you trade on a simulated account. Once funded, you trade simulated capital in a LiveSim® account or the funding partner's capital in a Live account. In either case, you are not personally liable for trading losses. You only pay the applicable program and service fees.
-What fees does Earn2Trade® charge? Your initial cost is a monthly subscription fee with the Trader Career Path® and The Gauntlet Mini™, or a one-time evaluation fee with Access. Additional fees may apply for evaluation resets, professional market data, and optional market depth (DOM) data. Standard market data for non-professional traders, a trading platform, and access to our Beginner Crash Course are included at no extra cost throughout your evaluation.
+What fees does Earn2Trade® charge? Your initial cost is a one-time evaluation fee. With all three programs, a single payment gives you 60 calendar days to pass your evaluation. Additional fees may apply for evaluation resets, professional market data, and optional market depth (DOM) data. Standard market data for non-professional traders, a trading platform, and access to our Beginner Crash Course are included at no extra cost throughout your evaluation.
 Once funded, there are no recurring subscription fees. Across all three programs, professional LiveSim® traders and all Live traders are subject to monthly market data fees.
 Not all fees are paid out of pocket. Trading commissions, exchange fees, and regulatory fees are deducted directly from your trading account balance. The one-time $139 activation fee for non-professional LiveSim® traders on the Trader Career Path® and The Gauntlet Mini™ is deducted from the first withdrawal. Access has no activation fee. Applicable withdrawal fees are deducted from your withdrawals.
-How much does an evaluation cost? At our current promotional rates, monthly subscriptions start at $75 for the Trader Career Path® and $85 for The Gauntlet Mini™.
-Access starts at $65.40 for 60 calendar days of evaluation access, with no recurring payments or activation fee.
+How much does an evaluation cost? At our current promotional rates, evaluations start at $65.40 for Access, $75 for the Trader Career Path® and $85 for The Gauntlet Mini™.
+With all three programs, a single payment gives you 60 calendar days to pass your evaluation, with no monthly renewals.
 Which markets can I trade? You can trade futures contracts, including micro futures, listed on the CME, COMEX, NYMEX, and CBOT exchanges, with the exception of Bitcoin and Ether futures. Stocks, options, forex, cryptocurrencies, and CFDs are not available.
 How does the evaluation work? You trade a simulated account with a profit target, a consistency requirement, and clear risk limits. Hit the target while respecting the rules, and you qualify for a funded trading account.
-The Trader Career Path® and The Gauntlet Mini™ are subscription-based and have no time limit, while Access has a 60-day evaluation period with no recurring subscription fees. Access also asks for at least one trade every 7 calendar days.
-If you want to restart your evaluation, you can reset your account for an additional fee. Resetting does not restart the billing cycle for the Trader Career Path® or The Gauntlet Mini™, but it starts a new 60-day access period for Access.
+With all three programs, a single payment gives you 60 calendar days to pass your evaluation. Access also asks for at least one trade every 7 calendar days.
+If you want to restart your evaluation, you can reset your account for an additional fee. A reset starts a new 60-day evaluation period.
 How quickly can I pass the evaluation? None of the three programs has a separate minimum trading day requirement. However, to pass the evaluation, you must meet the consistency rule in addition to reaching your profit target.
 To pass Access, your best trading day's profit must account for no more than 40% of your total profit. With the Trader Career Path® and The Gauntlet Mini™, this limit is 30%.
 This means you need at least three profitable trading days to pass Access and at least four to pass the Trader Career Path® or The Gauntlet Mini™.
@@ -135,14 +138,14 @@ With The Gauntlet Mini™, your funded trading account matches your evaluation s
 With Access, your funded trading account also matches your evaluation size: $25K, $50K, $100K, or $150K. Rather than increasing your account size, Access increases your LiveSim® withdrawal request cap after two approved payouts.
 Why choose Earn2Trade® over other futures prop firms? Earn2Trade® has been in business for 10 years, with a focus on trader education, transparent rules, and sustainable funding.
 With the Trader Career Path® and The Gauntlet Mini™, you can withdraw profits starting from $100 net, with no profit buffer and a profit share of up to 80%. The Trader Career Path® also offers a structured growth plan that allows you to progress to funded trading accounts of up to $400K.
-Access offers a different funding model, with a one-time evaluation fee, no daily loss limit during the evaluation or on LiveSim®, and a 90% profit share on LiveSim® accounts.
+Access offers a different funding model, with no daily loss limit during the evaluation or on LiveSim®, a 40% consistency rule during the evaluation, and a 90% profit share on LiveSim® accounts.
 Across all three programs, you benefit from weekly withdrawals, no restrictions around news trading, and no consistency rule or subscription fees once funded. There is no upfront activation fee on the Trader Career Path® and The Gauntlet Mini™, while Access has no activation fee at all.
 You also have the flexibility to choose from four market data providers and a wide range of trading platforms, including NinjaTrader, TradingView, Tradovate, DeepCharts, and ATAS.
 What is the difference between the Trader Career Path® and The Gauntlet Mini™? The main difference is the opportunity to grow your funded trading account.
 The Trader Career Path® is designed for traders looking to build a long-term trading career. Choose a $25K, $50K, or $100K evaluation and progress to larger funded trading accounts of up to $400K as you reach profit targets and withdraw your profits.
 The Gauntlet Mini™ allows you to start with a larger funded trading account of up to $200K without progressing through a structured growth plan.
-Both programs are subscription-based and have no evaluation time limit. Once funded, you benefit from weekly withdrawals starting from $100 net, a profit share of up to 80%, no upfront activation fee, and no profit buffer or consistency rule.
-What is Access? Access is a futures trader evaluation program with a one-time payment and no daily loss limit. Choose from four account sizes ($25K, $50K, $100K, and $150K) and get 60 calendar days to pass your evaluation, with no monthly subscription or automatic renewal.
+With both programs, a single payment gives you 60 calendar days to pass your evaluation. Once funded, you benefit from weekly withdrawals starting from $100 net, a profit share of up to 80%, no upfront activation fee, and no profit buffer requirement or consistency rule.
+What is Access? Access is a futures trader evaluation program with no daily loss limit and a 40% consistency rule. Choose from four account sizes ($25K, $50K, $100K, and $150K) and get 60 calendar days to pass your evaluation, with at least one trade every 7 calendar days.
 Once you pass, you can choose a LiveSim® or Live funded trading account through one of our funding partners. Neither account type has an activation fee. With LiveSim®, you benefit from no daily loss limit or consistency rule and a 90% profit share. Live account rules and withdrawal terms are determined by the funding partner.
 See all rules and payout details on the Access page .
 Show all 18 questions

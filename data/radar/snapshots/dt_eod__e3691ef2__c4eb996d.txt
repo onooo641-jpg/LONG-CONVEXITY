@@ -52,8 +52,8 @@ Consistency is checked at the end of every trading day. You can't pass or reques
 Disclaimer: All DayTraders.com accounts are simulated. See our General Disclaimers for the full terms.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Trail Consistency
 Static Consistency
+EOD Consistency
 Spark Evaluation
 Spark Pro Account
 Spark Payouts

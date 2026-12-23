@@ -1,0 +1,230 @@
+IP, VPS, VPN, & Max Number Of Devices Allowed To Use | CTI
+Home
+Funding Programs
+1-Step Challenge
+2-Step Challenge
+Instant Funding
+Direct Funding
+FAQs
+Academy
+Resources
+Join Community
+Blog
+Market News
+Symbols Live Feed
+Economic Calendar
+Trading Platforms
+MetaTrader 5
+Match Trader
+Calculators
+Challenge Drawdown Calculator
+Margin Calculator
+Swap Calculator
+Pip Calculator
+Position Size Calculator
+Risk Of Ruin Calculator
+MT5 Trade Manager
+More
+Become an Affiliate
+Partners
+About Us
+Shop
+Start a Prop Firm
+LOG IN
+FREE TRIAL
+LOGIN
+Home
+Funding Programs
+1-Step Challenge
+2-Step Challenge
+Instant Funding
+Direct Funding
+FAQs
+Academy
+Resources
+Join Community
+Blog
+Market News
+Symbols Live Feed
+Economic Calendar
+Trading Platforms
+MetaTrader 5
+Match Trader
+Calculators
+All Calculators
+Challenge Drawdown Calculator
+Margin Calculator
+Swap Calculator
+Pip Calculator
+Position Size Calculator
+Risk Of Ruin Calculator
+MT5 Trade Manager
+More
+Become an Affiliate
+Partners
+About Us
+Shop
+Start a Prop Firm
+Skip to content
+Search articles
+All programs
+1-Step
+2-Step
+Instant Funding
+Direct Funding
+Help Center › Essential Rules & Guidelines › IP, VPS, VPN, & Max Number of Devices Allowed to Use
+IP, VPS, VPN, & Max Number of Devices Allowed to Use
+Learn everything about usage of IP, VPS, VPN, and max number of devices allowed to trade on CTI Accounts.
+Created 19 November 2025 · Updated 5 June 2026
+We want to keep CTI a safe, fair, and secure trading environment while still giving traders the flexibility they need — whether you’re at home, travelling, or using trading tools like EAs, VPNs, or VPS systems.
+This policy explains how IP tracking, device usage, and VPN/VPS rules work at CTI, and what you must do to stay compliant.
+🔷 IP Address Rules
+Ask about this
+We understand that your IP address can change, especially if you:
+Travel.
+Switch networks (WiFi → mobile data).
+Trade from different locations.
+✅ We do NOT ban accounts just for IP changes. But we do monitor for suspicious patterns to prevent fraud, account sharing, or coordinated trading.
+What You MUST Know About IP Usage
+Only one account per household may use a single IP address.
+If multiple people in the same home/office want to trade with CTI, only one may register and trade — no exceptions.
+No IP masking or trade masking allowed.
+Using tech to disguise the real device, region, or trade source is strictly prohibited. Examples of prohibited behaviour:
+Using tools that make VPS trades appear as mobile trades.
+Routing trades through software designed to hide the real trading source.
+IP changes that occur in ways that are geographically impossible.
+​
+🔷 Travelling & International IP Changes
+Ask about this
+Trading while travelling is allowed — just keep CTI informed.
+If you trade from a different country than the one you signed up with:
+You must email CTI about your travel for validation with the following details:
+Your travel dates.
+Destination country.
+Proof of flight or accommodation (ticket, boarding pass, hotel booking).
+This helps us verify IP changes and avoid account interruptions.
+🔷 Device Limits: Max 2 Devices Per Trader
+Ask about this
+To protect against account sharing or fraudulent activity:
+The same devices must be used across all phases of the same challenge.
+You may trade on up to 2 devices. No exceptions.
+1 PC or Laptop, and/or
+1 Mobile Phone.
+🔷 Can I use a VPN or VPS?
+Ask about this
+VPN
+VPNs, proxies, and IP-masking services are not permitted under our trading rules. Such tools can be used to disguise a trader’s true location, enable account sharing, or bypass security and program restrictions. For this reason, any trading activity associated with VPN usage may lead to investigation, disqualification, or account termination.
+​ ​
+VPS
+Yes, VPS usage is permitted only under the following conditions:
+You may use a VPS to run an Expert Advisor (EA), provided the EA fully complies with our EA Rules ; or
+You may use a VPS for copy-trading between accounts, provided it complies with our Copy Trading Policy .
+Important Notes:
+The VPS must not use a VPN, proxy, or any IP-masking service.
+Manual trading from a VPS is not permitted unless explicitly approved by CTI.
+VPS Remote Desktop Connection logins must be provided to CTI team once requested
+Any VPS usage outside these conditions, or any attempt to obscure the true trading environment, may be treated as a breach of program rules.
+✅ VPS Pre-Approval
+If you wish to use a VPS, you must request pre-approval before trading. Please email support@citytradersimperium.com for more info for approval.
+Trading from an unapproved VPS may result in account review or breach.
+✅ Acceptable Behaviours
+Ask about this
+Normal IP changes from switching networks as long as the device remains the same.
+Trading while travelling (with prior notification).
+Using a VPS with a static IP for running your EA or local copy trader.
+Using 1 PC + 1 mobile device.
+The same device is used across all phases of the same challenge/instant funding.
+❌ Prohibited Behaviours
+Ask about this
+Multiple traders using CTI accounts from the same IP.
+Using the same device by multiple traders.
+IP masking, device masking, or trade-source masking.
+Rapid IP jumps between different countries without travel notification.
+Trading from more than 2 devices on the same accounts or a sequence of accounts of the same program. E.g. using a device for Phase 1, and then changing devices for Phase 2 or when funded.
+Using a VPN.
+Trading from different countries while travelling without proof of travel.
+🔷 Consequences of Non-Compliance
+Ask about this
+Failing to follow CTI’s IP and device security rules may trigger an account review, temporary suspension, or— in more serious cases—account closure.
+This includes behaviour such as unexplained or fraudulent IP changes, sudden location switches that do not match your travel history, sharing VPS access with others, or attempts to bypass CTI’s security framework.
+These measures protect all traders and maintain a fair trading environment.
+If you plan to travel internationally, please notify us before you begin trading from a new country by emailing your travel itinerary to support@citytradersimperium.com .
+This helps our risk team verify your IP changes smoothly and prevents any disruption to your account.
+⁉️ Got More Questions? ⁉️
+If you’re in trouble, please contact support@citytradersimperium.com . We’re here to help keep your trading secure and compliant.
+Did this answer your question?
+Sorry about that. What was missing?
+Unclear
+Out of date
+Not my question
+Missing information
+Thanks, your feedback goes straight to our team.
+Related articles
+Stop Loss Rule Copy Trading Policy Prohibited Trading Methods Other Things You Should Know
+Still need help?
+Support is online · usually replies in under 10 minutes
+Chat with us
+On this page
+Overview
+IP Address Rules
+What You MUST Know About IP Usage
+Travelling & International IP Changes
+Device Limits: Max 2 Devices Per Trader
+Can I use a VPN or VPS?
+VPN
+VPS
+Acceptable Behaviours
+Prohibited Behaviours
+Consequences of Non-Compliance
+Related articles
+Still need help?
+Follow Us
+Funding Programs
+1-Step Challenge
+2-Step Challenge
+Instant Funding
+Direct Funding
+Success Stories
+FAQs
+Free Trial
+Resources
+CTI Academy
+Join Community
+Blog
+Market News
+Symbols Live Feed
+Calculators
+MT5 Trade Manager
+More
+Become an Affiliate
+Partners
+About Us
+Shop
+Start a Prop Firm
+Contact Us
+Contact Support
+Email: support@citytradersimperium.com
+Live Chat: available on the website
+Discord: Join Community
+Terms & Conditions
+Privacy Policy
+Refund Policy
+AML Policy
+Affiliate Agreement
+Conduct Policy
+Editorial Policy
+Sitemap
+Cookie Settings
+Skill assessment programs and simulated demo trading services are provided exclusively by City Traders Imperium Limited, a company incorporated under the laws of Comoros Union with company number 15969 (License No. L15969/CTI), registered address at Hamchako, Mutsamudu, Autonomous Island of Anjouan, Comoros Union, with operating address at Edificio Faro, Oficina 4, Avenidas 12 y 14, Calle 12, Barrio Luján, San José, Costa Rica. City Traders Imperium Academy educational courses are provided by CTI FZCO (Company No. DSO-FZCO-21340), registered at Dubai Silicon Oasis, DDP, Building A1, Dubai, United Arab Emirates.
+Legal Disclosure: City Traders Imperium Limited provides access to simulated trading skill assessment programs designed solely for the evaluation of trading proficiency and risk-management skills. City Traders Imperium Academy provides structured educational courses. All trading activity occurs in a demo environment using virtual capital.
+No Client Funds / No Live Trading: Neither CTI FZCO nor City Traders Imperium Limited is a broker, dealer, exchange, or investment adviser, and neither accepts nor manages client deposits. Participants do not trade real assets or place live market orders. Any rewards are performance-based and derived from skill assessment results only.
+Evaluation & Educational Use Only: All content, tools, and services are provided for educational and evaluation purposes only and shall not be construed as investment advice, solicitation, or an offer to buy or sell any financial product, cryptocurrency, or derivative. Participants are encouraged to consult independent financial, legal, or tax advisors before engaging in any trading activity outside of these services.
+Platforms: MetaTrader 5 & Match-Trader platforms are used exclusively in connection with the simulated skill assessment environment operated by City Traders Imperium Limited.
+Hypothetical Performance Disclosure: Simulated or hypothetical trading results have inherent limitations. Unlike actual performance records, they do not represent real trading activity and may be designed with the benefit of hindsight. No representation is being made that any account will, or is likely to, achieve profits or losses similar to those shown or implied.
+Payments & Refunds: All fees paid are educational service fees for access to courses or skill assessment programs. All fees are non-refundable except as outlined in our Refund Policy .
+Jurisdictional Restrictions: Neither entity offers services to nationals or residents of the following jurisdictions: North Korea (DPRK), Iran, Syria, Cuba, Russia, or to any individual under international sanctions.
+Non-Targeted Reach: Information on these websites is not directed to residents of any country where such distribution or use would be contrary to local law or regulation. It is the user's responsibility to ensure that any use of the websites or services adheres to their local laws or regulations.
+Beware of Impersonators: This is our only official website.
+© 2026 Copyright
+City Traders Imperium & City Traders Imperium Academy.
+All Rights Reserved.

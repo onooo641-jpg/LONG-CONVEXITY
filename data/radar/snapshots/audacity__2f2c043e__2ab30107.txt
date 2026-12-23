@@ -1,11 +1,11 @@
 Pratiques commerciales interdites et restrictions commerciales | Audacity Capital
-Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges. Code : XMAS Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges.
-Code : XMAS Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges.
-Code : XMAS Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges.
-Code : XMAS Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges.
-Code : XMAS Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges.
-Code : XMAS Offre de Noël — 20 % DE RÉDUCTION sur tous les programmes. Un challenge acheté, un offert sur une sélection de challenges.
-Code : XMAS
+Célébrant 14 ans, 14 % de réduction Pour tous les programmes Code : 14th Célébrant 14 ans, 14 % de réduction Pour tous les programmes
+Code : 14th Célébrant 14 ans, 14 % de réduction Pour tous les programmes
+Code : 14th Célébrant 14 ans, 14 % de réduction Pour tous les programmes
+Code : 14th Célébrant 14 ans, 14 % de réduction Pour tous les programmes
+Code : 14th Célébrant 14 ans, 14 % de réduction Pour tous les programmes
+Code : 14th Célébrant 14 ans, 14 % de réduction Pour tous les programmes
+Code : 14th
 🎓 Rejoignez Trader University
 À propos
 Financement
@@ -16,7 +16,7 @@ Ressources
 FR English Türkçe Español Français Italiano Português Deutsch Filippino Русский العربية हिन्दी 日本語
 Se connecter
 Guide complet des pratiques commerciales interdites
-Chez Audacity Capital, les traders sont tenus de prendre des décisions de trading indépendantes et éclairées et de gérer les risques de manière responsable. Afin de promouvoir un environnement commercial équitable et cohérent, les pratiques ci-dessous sont interdites. Ce guide explique chaque restriction, pourquoi elle s'applique et comment identifier les exemples courants.
+Chez AudaCity Capital, les traders sont tenus de prendre des décisions de trading indépendantes et éclairées et de gérer les risques de manière responsable. Afin de promouvoir un environnement commercial équitable et cohérent, les pratiques ci-dessous sont interdites. Ce guide explique chaque restriction, pourquoi elle s'applique et comment identifier les exemples courants.
 Si vous ne savez pas si une stratégie de trading ou un outil automatisé est autorisé, contactez notre équipe d'assistance avant de l'utiliser sur votre compte.
 Descriptif
 Trading à haute fréquence (HFT)
@@ -78,7 +78,7 @@ Après une transaction sur l'or perdante, un trader revient à plusieurs reprise
 Précision importante L'interdiction concerne les augmentations d'exposition entraînées par les pertes. Le fait de qualifier une stratégie de « planifiée » n'exempte pas une augmentation de type martingale après une perte.
 Recours à des conseillers experts (EA) tiers
 Qu'est-ce que c'est : À l'aide d'un Expert Advisor (EA), d'un bot de trading ou d'un algorithme de trading automatisé que vous n'avez pas développé personnellement. Cela inclut les EA achetés dans le commerce, les EA loués, les robots téléchargés, les algorithmes partagés ou les systèmes de trading automatisés créés par une autre personne ou une autre entreprise.
-Pourquoi ce n'est pas autorisé : Chez Audacity Capital, les traders ne sont autorisés à utiliser que les EA qu'ils ont personnellement développés. Cela garantit que les traders conservent la propriété et le contrôle complets de leurs stratégies de trading et que leur activité de trading reflète leurs propres décisions et méthodologies de trading.
+Pourquoi ce n'est pas autorisé : Chez AudaCity Capital, les traders ne sont autorisés à utiliser que les EA qu'ils ont personnellement développés. Cela garantit que les traders conservent la propriété et le contrôle complets de leurs stratégies de trading et que leur activité de trading reflète leurs propres décisions et méthodologies de trading.
 Les EA vendus dans le commerce, les EA codés par des tiers, les robots de trading basés sur des signaux ou tout autre logiciel de trading automatisé obtenu auprès de sources externes ne sont pas autorisés, que le logiciel soit gratuit ou payant.
 Exemples d'activités interdites :
 Acheter un appareil EA sur un site de vente en ligne ou auprès d'un fournisseur tiers et l'utiliser sur votre compte.
@@ -88,7 +88,7 @@ Utilisation de systèmes de trading automatisés loués, partagés ou par abonne
 Gérer un EA qui exécute des transactions en fonction de signaux ou de stratégies fournis par un service externe ou un tiers.
 En utilisant un EA développé par un autre trader, un ami, un développeur ou un groupe commercial, que vous ayez payé ou non.
 Exemple : Un trader achète un scalping EA disponible dans le commerce sur un site Web tiers et l'installe sur son compte approvisionné. Bien que le commerçant exploite personnellement le logiciel et contrôle ses paramètres, l'EA n'a pas été développé par lui. Par conséquent, son utilisation enfreint cette règle.
-Qu'est-ce qui est autorisé ? Les traders peuvent utiliser leurs propres EA développés personnellement, à condition que l'EA soit conforme à toutes les autres règles de trading d'Audacity Capital et aux pratiques commerciales interdites. Le fait qu'un EA soit développé personnellement ne l'exempte pas des restrictions relatives aux stratégies ou aux comportements commerciaux interdits.
+Qu'est-ce qui est autorisé ? Les traders peuvent utiliser leurs propres EA développés personnellement, à condition que l'EA soit conforme à toutes les autres règles de trading d'AudaCity Capital et aux pratiques commerciales interdites. Le fait qu'un EA soit développé personnellement ne l'exempte pas des restrictions relatives aux stratégies ou aux comportements commerciaux interdits.
 Moyenne des coûts en dollars (DCA)
 Qu'est-ce que c'est Ajouter à une position perdante existante à mesure que le prix évolue par rapport à l'entrée initiale, que les positions ajoutées utilisent des tailles de lots identiques ou différentes, dans l'espoir d'un renversement.
 Pourquoi ce n'est pas autorisé Une exposition supplémentaire à une position perdante augmente le risque de baisse si le marché ne s'inverse pas et peut remplacer l'espoir par un plan de sortie défini.
@@ -171,7 +171,7 @@ Un trader fixe des ordres en attente peu de temps avant la clôture hebdomadaire
 Précision importante Le maintien d'un poste ouvert pendant le week-end n'est pas automatiquement considéré comme interdit. La règle cible l'exploitation intentionnelle des lacunes. Après examen, les violations identifiées peuvent entraîner la suppression des bénéfices associés, le rejet du versement ou la résiliation du compte.
 Pari unidirectionnel
 Les paris unidirectionnels font référence au comportement de trading dans lequel un trader s'appuie excessivement sur une direction du marché ou sur une idée de trading particulière, ce qui se traduit par une exposition concentrée ou une performance commerciale qui dépend de manière disproportionnée d'un mouvement de marché unique.
-Audacity Capital recognises that traders may have a directional bias based on their individual strategies. However, trading decisions must remain structured, disciplined, and supported by appropriate risk management.
+AudaCity Capital recognises that traders may have a directional bias based on their individual strategies. However, trading decisions must remain structured, disciplined, and supported by appropriate risk management.
 Pourquoi surveillons-nous ce comportement
 Une dépendance excessive à l'égard d'une seule direction du marché peut créer une exposition concentrée et faire dépendre la performance globale d'un compte d'un seul mouvement du marché.
 Notre objectif n'est pas de restreindre les stratégies de trading légitimes ou les convictions directionnelles du marché. Nous visons plutôt à faire en sorte que les traders maintiennent une exposition responsable au risque, prennent des décisions commerciales structurées et adoptent des pratiques de gestion des risques durables.
@@ -180,11 +180,11 @@ Au cours des étapes de challenge et de vérification, les traders identifiés p
 Par exemple, si un trader continue de créer plusieurs positions dans la même direction après avoir reçu un avertissement, une restriction de risque par transaction maximale de 1 % peut être appliquée lorsqu'il atteint le stade Financé. La poursuite d'un comportement similaire malgré l'avertissement et la restriction peut entraîner d'autres mesures, y compris la résiliation du compte.
 Pour les comptes FTP, les traders identifiés pour les paris unidirectionnels peuvent être placés directement sous la règle plus stricte de 1 % de risque par transaction.
 Les traders peuvent améliorer leur approche en maintenant une exposition contrôlée au marché, en s'assurant que les positions sont soutenues par une logique de négociation claire et en gérant le risque combiné de plusieurs positions plutôt que de se concentrer uniquement sur des transactions individuelles.
-Audacity Capital se réserve le droit de revoir l'activité de trading et de prendre les mesures appropriées conformément à ses règles et conditions générales applicables.
+AudaCity Capital se réserve le droit de revoir l'activité de trading et de prendre les mesures appropriées conformément à ses règles et conditions générales applicables.
 Pourquoi ces règles existent
 Le principe commun est que les performances commerciales doivent refléter une analyse indépendante, une gestion rigoureuse des risques et une véritable participation au marché. Les pratiques qui exploitent les faiblesses techniques, produisent des résultats compensateurs, s'appuient sur une escalade incontrôlée des risques ou délèguent les décisions commerciales à des tiers portent atteinte à ce principe.
 Avant d'utiliser une nouvelle stratégie
-Examinez comment la stratégie génère des transactions, comment elle gère l'exposition, si elle dépend d'une autre personne ou d'une automatisation tierce, et si elle peut relever de plusieurs restrictions. Contactez le support d'Audacity Capital si une partie de l'approche n'est pas claire.
+Examinez comment la stratégie génère des transactions, comment elle gère l'exposition, si elle dépend d'une autre personne ou d'une automatisation tierce, et si elle peut relever de plusieurs restrictions. Contactez le support d'AudaCity Capital si une partie de l'approche n'est pas claire.
 Il s'agit d'un brouillon de contenu de site Web basé sur la FAQ actuelle. Les conditions générales de compte applicables restent pertinentes ; les exemples sont explicatifs et ne créent pas d'exceptions indépendantes ni de limites numériques.
 L'entreprise
 Conditions d'utilisation Nous contacter Programme d'affiliation À propos de nous Politique AML Pratiques commerciales interdites Code de conduite
@@ -199,12 +199,12 @@ Inscrivez-vous à notre newsletter pour rester au courant des fonctionnalités e
 Souscrire
 En vous inscrivant, vous acceptez notre Politique de confidentialité
 et vous consentez à recevoir des mises à jour de la part de notre société.
-© 2012—2026 Audacity Capital. Tous droits réservés.
+© 2012—2026 AudaCity Capital. Tous droits réservés.
 Politique de confidentialité Termes et conditions Cookies Settings
 Avertissement légal et de conformité
 AudaCity International FZCO, enregistrée sous licence DSO-FZCO 38282 à Dubai Silicon Oasis, DDP, Building A1/A2, Dubaï, Émirats arabes unis, agit uniquement en tant que facilitateur de paiement. Toutes les activités liées au commerce sont opérées par l'intermédiaire d'AudaCity Global LTD (numéro d'enregistrement : 15850), agréée en vertu de la licence internationale de courtage et de chambre de compensation (L15850/WL) délivrée par l'Union des Comores, avec un siège social à Hamchako, Mutsamudu, Anjouan, Union des Comores. Nous exploitons également un bureau britannique au 25 Cabot Square, Level 11, Londres, E14 4QZ, et entretenons un partenariat avec Propmetry Limited (numéro d'entreprise : HE469039), basée à Limassol, à Chypre, qui agit en tant que partenaire de paiement supplémentaire.
-Ce site Web et tous les services sont proposés via notre domaine unique à l'adresse https://audacity.capital et via notre tableau de bord à l'adresse https://trade.audacity.capital ; tout autre domaine, profil de réseau social ou individu prétendant nous représenter en dehors de ce site Web doit être considéré comme frauduleux et signalé. Assurez-vous toujours d'interagir avec le site Web légitime d'Audacity Capital et contactez notre équipe directement via nos canaux vérifiés en cas de doute.
-Depuis 2012, Audacity Capital s'engage à développer les talents commerciaux grâce à une évaluation structurée et à une formation au sein d'une infrastructure de trading simulée de niveau professionnel axée sur le renforcement des compétences et non sur la spéculation. Cela permet de trouver et de développer de véritables talents pour échanger avec du capital réel.
+Ce site Web et tous les services sont proposés via notre domaine unique à l'adresse https://audacity.capital et via notre tableau de bord à l'adresse https://trade.audacity.capital ; tout autre domaine, profil de réseau social ou individu prétendant nous représenter en dehors de ce site Web doit être considéré comme frauduleux et signalé. Assurez-vous toujours d'interagir avec le site Web légitime d'AudaCity Capital et contactez notre équipe directement via nos canaux vérifiés en cas de doute.
+Depuis 2012, AudaCity Capital s'engage à développer les talents commerciaux grâce à une évaluation structurée et à une formation au sein d'une infrastructure de trading simulée de niveau professionnel axée sur le renforcement des compétences et non sur la spéculation. Cela permet de trouver et de développer de véritables talents pour échanger avec du capital réel.
 Aucune déclaration sur ce site Web ne constitue un conseil d'investissement, financier, juridique ou fiscal, et nous n'offrons pas de services de courtage, de conservation ou de gestion de portefeuille. Tout le contenu est fourni à titre d'information générale uniquement et ne doit pas être interprété comme une sollicitation d'investissement ou de transaction.
 L'utilisation de ce site Web et la participation à nos programmes sont soumises aux lois locales, et nos services ne sont pas disponibles dans les juridictions où de telles activités sont restreintes ou interdites, notamment en Syrie, en Iran, au Venezuela et en Corée du Nord. Les résidents américains ne peuvent participer via la plateforme DX Trade que lorsque cela est autorisé. Les utilisateurs sont tenus de veiller au respect de leurs réglementations locales.
 Les transactions, réelles ou simulées, comportent des risques importants, et les performances hypothétiques ne permettent pas de prédire les résultats réels. Ne participez que si vous comprenez parfaitement les risques encourus.

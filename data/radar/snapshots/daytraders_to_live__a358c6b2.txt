@@ -56,7 +56,7 @@ EOD Pro Account
 EOD Payouts
 How to Request a Payout
 Payout Rules for All Accounts
-Spark Evaluation
+Spark Pro Account
 On this page
 When you can request
 How it's processed

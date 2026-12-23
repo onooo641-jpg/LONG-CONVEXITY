@@ -52,7 +52,7 @@ S2F Account
 Depth of Market
 No Martingale
 Contract Limits
-Glossary
+Pro Account and S2F Rules (Simulated Funded)
 On this page
 What DCA is
 DCA vs Martingale

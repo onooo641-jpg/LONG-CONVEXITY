@@ -6,36 +6,35 @@ Testimonials
 Blog
 About
 Contact
-Diamond Hands
 Diamond Hands Funded Trading Evaluation
-The only ETF evaluation that lets you hold futures positions across the overnight session and through the weekend. End-of-day trailing drawdown, daily loss limit, 100K balance.
-Trader level: Standard+
+Diamond Hands is Elite Trader Funding's $100K futures evaluation for swing traders. It is our only evaluation that lets you hold positions overnight and through the weekend.
+Get Diamond Hands See prices
+simulated account $ 100,000
+profit target $ 5,000
+max drawdown $ 3,500
 Drawdown Type End of Day
 Daily Loss Limit Hard Breach
 Micro Scaling 1 mini = 10 micros
-Tailored for someone looking to hold positions longer through multiple sessions. The Diamond Hands account tracks how well you manage risk on positions held overnight or longer. You only fail if you breach either the end-of-day trailing drawdown or the overall max drawdown, whichever comes first, giving your winners room to run while keeping total risk contained.
 Trader level Standard+
-Min trading days (eval) 5
-Min trading days (One Day to Pass add-on) 1
-Min qualified days (1st payout) 8
+Time limit to pass None
+Min trading days 5, or 1 with One Day to Pass
+First payout After 8 Active Trade Days
+Max per payout $1,750, rising to $2,500
 Profit split Up to 100%
-Max withdrawal / payout cycle Up to $2,500
 What is the Diamond Hands plan?
-Diamond Hands is the only ETF evaluation that permits holding open futures positions across the overnight session and the weekend. Every other evaluation (1 Step, Static, EOD, Fast Track) requires you to flatten one minute before the instrument close on every trading day.
-Overnight & weekend holds Permitted The only ETF evaluation that holds open positions across the overnight session and the weekend. No flatten-before-close on any trading day.
-Drawdown style EOD trailing The floor only moves at session close, on realized P&L. While you hold an overnight position the floor does not chase you; when you close, the realized P&L updates it as normal.
-The plan is built for traders whose edge needs more than one session. If your strategy is multi-day or you want to ride a scheduled release through to settlement, this is the plan. If you are an intraday-only trader, the regular End of Day plan is cheaper and tighter.
+Diamond Hands is built for traders whose edge needs more than one session. Every other evaluation (1-Step, Static, End of Day and Fast Track) requires you to close all positions one minute before market close. Here you can keep them open.
+The trade-off is size. You get 2 minis or 20 micros, because a position held past the close carries gap risk. For more on how overnight rules differ between firms, read our guide to swing trading prop firms .
 Diamond Hands vs standard End of Day
-The two plans share the same end-of-day trailing drawdown mechanic. The two things that differ are when you have to flatten and the daily loss limit.
+Both plans use an end-of-day trailing drawdown. Holds, daily loss limit, position cap, target and price all differ.
 Rule Diamond Hands (this plan) End of Day (standard)
-Hold positions overnight? Yes. Positions can stay open across the overnight session. No. All positions must be flat one minute before instrument close.
-Hold positions through the weekend? Yes. Positions can stay open across the weekend. No. Weekend holds not permitted.
-Drawdown style End-of-day trailing. Floor only updates after positions are closed. End-of-day trailing, an identical mechanic.
-Daily loss limit Yes. $1,500 hard breach. Yes. Varies by size ($1,100 at 50K, $2,200 at 100K).
-Best for which trader? Swing-style traders who want to hold winners through the close or across the weekend. Intraday traders who scale into winners and want to flatten by close.
-Diamond Hands trades a tighter position cap for the right to hold positions overnight. Whether that is a fair trade depends entirely on whether your strategy actually needs the multi-day hold.
+Hold positions overnight? Yes. Positions can stay open across the overnight session. No. Close everything one minute before market close.
+Hold positions through the weekend? Yes. Positions can stay open across the weekend. No.
+Drawdown style End-of-day trailing, $3,500. End-of-day trailing, $2,000 at 50K or $3,500 at 100K.
+Daily loss limit $1,500. $1,100 at 50K or $2,200 at 100K.
+Profit target $5,000. $3,000 at 50K or $6,000 at 100K.
+Position cap 2 minis or 20 micros. 8 minis at 50K or 14 minis at 100K.
+Best for which trader? Swing traders who hold winners past the close or across the weekend. Day traders who want more size and are flat by the close.
 What you'll like, and what to watch out for
-The same pros and cons we show on the homepage plan picker, in one place.
 Pros
 Hold Trades through overnight and the weekends
 Fresh start each day
@@ -51,90 +50,99 @@ Vulnerable to end of day volatility
 Learning curve for risk management
 Potential for over-cautious trading
 Diamond Hands account
-One evaluation size. End-of-day trailing drawdown plus a hard-breach daily loss limit, with overnight and weekend holds permitted.
+One size, with overnight and weekend holds included.
 100K Diamond Hands
 Balance $100,000
-EOD trailing drawdown $3,500
+End-of-day trailing drawdown $3,500
 Daily loss limit $1,500
 Profit target $5,000
 Max position 2 minis or 20 micros
-Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
+The evaluation renews every 30 days until you activate or cancel. After you pass, activation is a monthly fee or a one-time fee, your choice.
 Diamond Hands evaluation prices
 Diamond Hands evaluation prices in USD Account Price Billing Activation fee Reset fee
 100K DH Eval $397 Monthly $87 monthly or $307 once $47
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
+See today's prices and promotions on the evaluations page .
 How the Diamond Hands plan works
-The rules below describe how an overnight-permitted plan behaves in practice. The drawdown mechanic is standard EOD trailing. The difference is that flatten-before-close does not apply.
-Hold rules
-Hold positions overnight
-Diamond Hands is the only ETF evaluation that permits open positions across the overnight session. You do not need to flatten before close.
-Gap risk on the next session open is yours.
-Hold rules
-Hold positions through the weekend
-Open positions can also stay live across the weekend. Plan accordingly, because gap risk is yours.
-Weekend gaps are assessed at Monday open.
+Holds
+Hold overnight and through the weekend
+You do not need to flatten before the close. Futures reopen on Sunday evening, which counts as Monday for your trading days and your daily loss limit.
+Gap risk is yours when the market reopens.
 Drawdown
 End-of-day trailing drawdown
-The maximum allowed loss trails your highest end-of-day realized balance. Open profit never moves the floor up. Only a higher closed balance at session close does. Open losses still count: an intraday dip that touches the floor or the daily loss limit fails the account, even on a position held overnight.
-Open losses can still breach the floor intraday.
-Drawdown
-Hard-breach daily loss limit
-A $1,500 per-day loss cap measured from the prior day’s close. Open losses count intraday: touch it on an open or closed position and the account is failed immediately, even if your trailing drawdown is fine. The TradeShield add-on converts this hard breach into a soft breach, so touching the daily loss limit does not instantly fail you and you can trade out of it the next session.
-Add TradeShield to soften this hard breach into a recoverable one.
+Your $3,500 max drawdown trails your highest end-of-day balance. Open profit does not raise the floor during the session.
+Open losses count. Touching the floor at any time fails the account.
+Loss limit
+$1,500 daily loss limit
+Measured from the prior day’s ending balance. Open losses count, so touching it at any point fails the account, unless you have TradeShield, even if your drawdown is fine.
+With the TradeShield add-on you can trade again the next session.
 Passing
-5 trading day minimum
-Pass the evaluation after a minimum of 5 trading days plus reaching the $5,000 profit target. The One Day to Pass add-on can lift the 5-day requirement.
-One Day to Pass add-on can lift the 5-day rule.
+At least 5 trading days
+Trade on 5 days and reach the $5,000 target to pass. There is no deadline: your progress carries over each time the subscription renews.
+The One Day to Pass add-on lifts the 5-day minimum.
 Resets
-Resets at $47
-If you breach the drawdown or daily loss limit, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
-Unlimited resets during the evaluation.
+Resets for $47, or free on renewal
+If you fail the evaluation, reset it from your dashboard for $47 as often as you need. Or wait: it also resets at no extra charge when your subscription renews.
+A reset does not change your renewal date.
 Positions
-Position cap: 2 minis / 20 micros
-The position cap is tighter than the same-balance EOD plan to reflect the overnight risk. 1 mini equals 10 micros for position math.
-Tighter than the same-balance EOD plan.
+Position cap: 2 minis or 20 micros
+1 mini equals 10 micros, and you can mix them up to the cap. Going over it at any time fails the account.
+Much smaller than the 14 minis on the 100K End of Day plan.
 Payouts
-Safety net for payouts
-Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
-Drawdown is removed once the safety net is met.
+Safety net: $3,600 in realized profit
+Once a funded account earns its max drawdown plus $100, the floor stops trailing and locks at $100,100, and the daily loss limit is removed. You can request only what sits above $103,600.
+Falling to the locked floor still fails the account.
+Payouts
+What counts toward a payout
+An Active Trade Day needs at least $250 in realized profit and at least 30% of your best day. You need 8 for the first payout and 10 for each one after.
+Payouts are capped at $25,000 per trader per SIM round and $150,000 lifetime.
+One more to know: once a funded account is up 20%, losing more than 35% of its total profit removes it from the Elite Sim-Funded program. See how the loss limit rule works .
 Full rules (including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria) are documented in the Diamond Hands Plan help article .
 Worked example: holding a position through the weekend
-Your starting balance is $100,000, your EOD trailing drawdown is $3,500, your daily loss limit is $1,500, and your profit target is $5,000.
-Starting balance $100,000
-EOD drawdown $3,500 End-of-day trailing floor.
-Daily loss limit $1,500 Hard breach, counts open losses intraday.
-Account value EOD trailing floor Daily loss limit ($1,500) Pass target Starting balance
-Friday afternoon you are long 2 minis and the position is +$800 unrealized. You decide to hold it through the weekend instead of flattening. The floor stays at the end-of-day high-water mark from Thursday's close. Open P&L does not move it.
-Monday opens with a gap in your direction. You close out at +$1,800 realized. Your daily realized P&L for Monday is now +$1,800, well clear of the daily loss limit.
-Monday's session close updates the trailing floor based on your new realized balance high.
-If Monday had opened with a gap against you, the open position would have failed the account the moment its unrealized loss touched the −$1,500 daily loss limit, at or just after the gap open, before you ever closed.
-The lesson is simple: holding overnight on Diamond Hands removes the flatten-before-close rule, but it does not remove the daily loss limit, and that limit counts open losses intraday. An adverse overnight gap can fail the account at the next session open, before you have a chance to close.
+You start at $100,000 with a floor of $96,500 and a daily loss limit of $1,500. You need $5,000 to pass.
+Account value End-of-day trailing floor Daily loss limit ($1,500) Pass target Starting balance
+Friday: you are long 2 minis and up $800 on the open position. You hold it through the weekend. Your realized balance is still $100,000, so the floor stays at $96,500.
+Monday: the market opens in your favor and you close for $1,800. At the close your balance is $101,800 and the floor moves up to $98,300.
+Tuesday: you make $800. Your balance is $102,600 and the floor is $99,100.
+Wednesday: you make $2,400 on your fifth trading day and reach $105,000. You pass.
+Now the other side. If the market had reopened on Sunday evening with your position down $1,500, the account would have failed right there, before you could close, unless you had TradeShield. You can hold past the close, but the daily loss limit still applies.
 Is Diamond Hands right for you?
-Choose Diamond Hands if your trading edge actually needs multi-session holds: swing setups, overnight gaps, scheduled releases, or strategies that work through Asia / London sessions. For intraday-only strategies, the standard EOD plan is cheaper and comes with a larger position cap.
-If you want to flatten by close but keep the EOD drawdown mechanic, see the End of Day plan . If you want a drawdown that does not move at all, see the static drawdown plan .
+Choose it if your strategy needs multi-session holds: swing setups, overnight moves, or trades that work through the Asia and London sessions.
+If you are flat by the close, the End of Day plan gives you far more contracts with the same style of drawdown. If you want a floor that never moves, see the Static plan . If you want to hold overnight without an evaluation, see Direct to Funded .
 Frequently asked questions
-What makes the Diamond Hands plan different?
-Diamond Hands is the only ETF evaluation that lets you hold open futures positions through the overnight session and across the weekend. Every other evaluation requires you to flatten one minute before the instrument close.
-How is the drawdown calculated on overnight positions?
-Is there a daily loss limit on Diamond Hands?
-What account sizes does Elite Trader Funding offer for Diamond Hands?
-Can I hold a position through an economic release or earnings?
+Can I hold futures overnight and over the weekend?
+Yes. Diamond Hands lets you hold open futures positions overnight and through the weekend. It is the only Elite Trader Funding evaluation that does. Direct to Funded also allows it, but that plan has no evaluation.
+How does the drawdown work on an overnight position?
+The $3,500 drawdown trails your highest end-of-day balance, so open profit does not raise the floor during the session. Open losses do count: if they take you to the floor or the daily loss limit at any point, the account fails. The TradeShield add-on covers the daily loss limit only: you can trade again the next session.
+What happens if the market gaps against me?
+The loss counts as soon as the market reopens, which is Sunday evening after a weekend. If the gap takes you to the $1,500 daily loss limit or the drawdown floor, the account can fail before you have a chance to close.
+Can I hold through news and economic releases?
+Yes. We place no restrictions on trading news. Volatility and slippage are yours to manage, and the position cap, daily loss limit and drawdown still apply.
+Is there a time limit to pass Diamond Hands?
+No. Take as long as you need, as long as the subscription renews every 30 days. You need at least 5 trading days to pass, or 1 with the One Day to Pass add-on.
+Is there an activation fee after I pass?
+Yes. You choose either a monthly activation fee or a one-time fee, never both. The price table on this page shows the current amounts.
+When can I request my first payout?
+After 8 Active Trade Days and at least $3,700 in realized profit on your funded account. A day counts when you make at least $250 and at least 30% of your best day. The first payout can be up to $1,750, and later ones rise to $2,500.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can’t earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
 Can I reset a failed Diamond Hands evaluation?
-What is the safety net requirement for payouts?
+Yes. Reset it for $47 from your dashboard, as many times as you need, or wait for your subscription to renew and it resets at no extra charge.
 Ready to trade
 Hold the trade. Hold it through the weekend.
-Diamond Hands is the only ETF evaluation built for multi-day holds. Hit the $5,000 target on a 100K balance and activate a funded account.
+Reach the $5,000 target on a $100K account, then activate your Elite Sim-Funded account.
 Browse Diamond Hands evaluations
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -167,6 +175,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -189,7 +198,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -205,7 +214,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

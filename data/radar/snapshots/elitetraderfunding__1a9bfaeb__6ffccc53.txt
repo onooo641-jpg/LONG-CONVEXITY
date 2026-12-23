@@ -1,0 +1,72 @@
+Can I Use a VPN or IP-Masking Technology? | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Can I Use a VPN or IP-Masking Technology?
+Can I Use a VPN or IP-Masking Technology?
+Elite Trader Funding prohibits VPNs, proxies, and any IP-masking technology on trading accounts. The only exception is ETF-approved partner services operating within an approved IP range.
+On this page 01 · What is prohibited
+The journey
+01 What is prohibited 02 The only exception: ETF-approved services within an approved IP range 03 Why this policy exists
+Elite Trader Funding (ETF) does not permit the use of VPNs, proxies, or any IP-masking technology on your trading account. Masking, changing, or spoofing your IP address hides your true location and is treated as a violation of ETF's Terms of Service.
+What is prohibited
+Connecting to your ETF account through a VPN, VPS, proxy, or any service that hides, changes, or spoofs your real IP address or physical location.
+Using IP-masking technology to bypass country, regional, or geographic restrictions.
+Using IP masking to access, share, or trade an account on behalf of another person.
+Engaging in any of the above can result in an account reset, forfeiture of profits, account failure, and a permanent ban from ETF.
+The only exception: ETF-approved services within an approved IP range
+The sole exception is an ETF-approved partner service operating within an approved IP range. For example, an approved trade copier (such as Tradesyncer) runs on cloud infrastructure whose IP ranges are published by the provider; connections that originate from an approved partner's approved IP range are permitted.
+If you are unsure whether a service, tool, or IP range is approved - including if you are traveling - open a support ticket via the Boomeo AI chat before you connect. The responsibility to confirm that your setup is approved rests with you.
+Why this policy exists
+IP masking is one of the most common ways bad actors attempt to circumvent our evaluation and reward rules, share accounts, or trade from restricted regions. Prohibiting it protects the integrity of the program and the traders who follow the rules.
+Frequently asked questions
+Can I use a VPN or VPS on my ETF account?
+I'm traveling - can I use a VPN to access my account?
+Share Article
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies Can I Use a VPN or IP-Masking Technology?
+Correlated and Substantially Similar Instruments
+Account Closure for Non-Productive Trading Activity
+Ensuring Security: Our Policy on Address Verification and Prohibition of Malicious Services
+Policy: Hedging against yourself using the same or correlated instrument on one or multiple accounts
+Policy: Trading for Another User
+Policy: Trading for Another User in the Same Household
+Policy: One Account per User for ETF Registration
+Next Correlated and Substantially Similar Instruments

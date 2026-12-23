@@ -1,0 +1,86 @@
+Automatic Reset on Subscription Renewal | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+Automatic Reset on Subscription Renewal
+Automatic Reset on Subscription Renewal
+At Elite Trader Funding (ETF), we offer an automatic reset for your evaluation if it’s in a failed state when your subscription renews. This policy helps traders continue their journey without any additional cost for resets.
+How It Works
+If you have an active subscription and your evaluation enters a failed state , ETF will automatically reset your evaluation once your renewal payment is processed.
+This reset comes at no additional charge  after your subscription renewal, allowing you to retry without incurring any extra fees.
+Important: This policy applies only to evaluation accounts and does not apply to Elite accounts .
+If your subscription payment is not successful, your subscription will be voided, and your account will be revoked.
+Learn More
+ETF provides helpful resources to understand more about account statuses and resets:
+Difference Between a Failed, Archived, and Canceled Account: Learn about the different stages your account might go through and what each status means for your ability to reactivate or continue trading. Watch video
+To learn more, check out the videos on these topics available on Elite Trader Funding YouTube channel.
+Share Article
+Previous What are Reward Points? Next Supported Platforms & Data Feed
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies

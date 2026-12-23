@@ -25,7 +25,7 @@ Getting Started
 Topstep® Refund Policies
 Topstep® Refund Policies
 Refund eligibility, timelines, and chargeback policies explained
-Updated over a month ago
+Updated today
 Table of contents
 The Trading Combine® gives you instant access to live data and a trading account. Because of that, refunds are generally not available once a purchase is made.
 Refunds are issued to the original payment method only. Processing takes 7–10 business days. If it's been longer, check with your bank first, then contact Trader Support. When contacting Trader Support for a refund, provide your Trading Combine or Express Funded Account Number, the last four digits of the charged card, the charge date, and any relevant screenshots or recordings.
@@ -56,7 +56,7 @@ Once you earn funding, the subscription and all fees are considered used in full
 Resets
 No refunds on Reset purchases — including accidentally resetting the wrong account or resetting the same account twice. Double-check your account number before resetting.
 Level 2 Depth of Market Data
-Depth of Market Data activates immediately upon purchase and Rebills monthly on the 28th day of the month for $38. Nonrefundable. Cancel anytime from your dashboard.
+Depth of Market Data activates immediately upon purchase and rebills monthly on the last day of the month for $44. Nonrefundable. Cancel anytime from your dashboard.
 Activation Fee
 No refunds on Activation Fee purchases, including accidental activations. Confirm the account name before paying.
 Back2Funded

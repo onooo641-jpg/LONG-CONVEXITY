@@ -34,7 +34,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Quantower Connecting Quantower to Rithmic Connecting Quantower to Rithmic
 Learn how to connect Quantower to Rithmic for smooth trading.
-Updated this week
+Updated over a week ago
 Copy for LLM
 QUANTOWER LICENSE
 Your Quantower license is linked to your Rithmic account with us, so there's no need to enter a License number anywhere. Just sign into our "DayTraders.com" server in Quantower with the Rithmic account we created for you, and you will get access to the license features.
@@ -104,9 +104,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
-Can't Login, Rithmic
 Can't Login, Quantower
 Connecting ATAS to Rithmic
+Supported Platforms
 On this page
 Before setting up your connection, please ensure you are using the latest Quantower version.
 Step 1: Download and Install Quantower

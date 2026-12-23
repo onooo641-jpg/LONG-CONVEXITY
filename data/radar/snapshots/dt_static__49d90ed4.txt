@@ -44,7 +44,7 @@ Example (100K): the level is $98,500. Even if your balance grows to $106,000, it
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 Static Evaluation
-Static Pro Account
 EOD Drawdown
+Plan Comparison Overview
 Pro Account and S2F Rules (Simulated Funded)
 Evaluation Rules for All Accounts

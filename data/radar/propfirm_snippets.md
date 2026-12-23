@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-22)
+# Prop-firm automation / country sentences (2026-12-23)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -255,7 +255,7 @@
 - AUTO: استخدام المستشارين الخبراء الخارجيين (EAs)
 - AUTO: ما هي: استخدام Expert Advisor (EA) أو روبوت التداول أو خوارزمية التداول الآلي التي لم تقم بتطويرها شخصيًا.
 - AUTO: يتضمن ذلك أجهزة EA التي تم شراؤها تجاريًا أو EAs المستأجرة أو الروبوتات التي تم تنزيلها أو الخوارزميات المشتركة أو أنظمة التداول الآلية التي تم إنشاؤها بواسطة فرد أو شركة أخرى.
-- AUTO: لماذا لا يُسمح بذلك: في Audacity Capital، يُسمح للمتداولين فقط باستخدام EAs التي قاموا بتطويرها شخصيًا.
+- AUTO: لماذا لا يُسمح بذلك: في AudaCity Capital، يُسمح للمتداولين فقط باستخدام EAs التي قاموا بتطويرها شخصيًا.
 - AUTO: لا يُسمح بـ EAs المباعة تجاريًا أو EAs المشفرة من طرف ثالث أو روبوتات التداول القائمة على الإشارات أو أي برنامج تداول آلي تم الحصول عليه من مصادر خارجية، بغض النظر عما إذا كان البرنامج مجانيًا أو مدفوعًا.
 - AUTO: شراء EA من سوق عبر الإنترنت أو بائع تابع لجهة خارجية واستخدامها في حسابك.
 - AUTO: استخدام EA تم تطويره أو ترميزه بواسطة شخص آخر، حتى لو تم تخصيصه لتفضيلات التداول الخاصة بك.
@@ -264,7 +264,7 @@
 - AUTO: استخدام EA تم تطويره بواسطة متداول آخر أو صديق أو مطور أو مجموعة تداول، بغض النظر عما إذا كنت قد دفعت مقابل ذلك أم لا.
 - AUTO: مثال: يشتري المتداول أداة Scalping EA المتاحة تجاريًا من موقع ويب تابع لجهة خارجية ويقوم بتثبيتها على حسابه الممول.
 - AUTO: على الرغم من أن المتداول يقوم شخصيًا بتشغيل البرنامج والتحكم في إعداداته، إلا أن EA لم يتم تطويره من قبله.
-- AUTO: ما هو المسموح به؟ يمكن للمتداولين استخدام EAs المطورة شخصيًا، بشرط أن تمتثل EA لجميع قواعد تداول Audacity Capital الأخرى وممارسات التداول المحظورة.
+- AUTO: ما هو المسموح به؟ يمكن للمتداولين استخدام EAs المطورة شخصيًا، بشرط أن تمتثل EA لجميع قواعد تداول AudaCity Capital الأخرى وممارسات التداول المحظورة.
 - AUTO: حقيقة أن EA تم تطويرها شخصيًا لا تعفيها من القيود المفروضة على الاستراتيجيات المحظورة أو سلوك التداول.
 - AUTO: تقوم EA تلقائيًا بوضع أوامر إضافية في كل فترة زمنية ثابتة مع تحرك السوق صعودًا وهبوطًا.
 - AUTO: يستمر تطبيق جميع قيود EA والتداول الأخرى.
@@ -326,7 +326,7 @@
 - AUTO: Einsatz von Expertenberatern (EAs) von Drittanbietern
 - AUTO: Was es ist: Verwenden Sie einen Expert Advisor (EA), einen Handelsbot oder einen automatisierten Handelsalgorithmus, den Sie nicht persönlich entwickelt haben.
 - AUTO: Dazu gehören kommerziell gekaufte EAs, gemietete EAs, heruntergeladene Bots, gemeinsam genutzte Algorithmen oder automatisierte Handelssysteme, die von einer anderen Person oder einem anderen Unternehmen erstellt wurden.
-- AUTO: Warum es nicht erlaubt ist: Bei Audacity Capital dürfen Händler nur EAs verwenden, die sie persönlich entwickelt haben.
+- AUTO: Warum es nicht erlaubt ist: Bei AudaCity Capital dürfen Händler nur EAs verwenden, die sie persönlich entwickelt haben.
 - AUTO: Kommerziell verkaufte EAs, von Drittanbietern codierte EAs, signalbasierte Handelsbots oder jegliche automatisierte Handelssoftware, die aus externen Quellen bezogen wurde, sind nicht zulässig, unabhängig davon, ob die Software kostenlos oder kostenpflichtig ist.
 - AUTO: Du kaufst einen EA auf einem Online-Marktplatz oder einem Drittanbieter und verwendest ihn für dein Konto.
 - AUTO: Verwenden Sie einen EA, der von einer anderen Person entwickelt oder codiert wurde, auch wenn er an Ihre Handelspräferenzen angepasst wurde.
@@ -336,7 +336,7 @@
 - AUTO: Verwenden Sie einen EA, der von einem anderen Händler, Freund, Entwickler oder einer Handelsgruppe entwickelt wurde, unabhängig davon, ob Sie dafür bezahlt haben.
 - AUTO: Beispiel: Ein Händler kauft einen kommerziell erhältlichen Scalping-EA von einer Website eines Drittanbieters und installiert ihn auf seinem Konto mit Guthaben.
 - AUTO: Obwohl der Händler die Software persönlich bedient und ihre Einstellungen kontrolliert, wurde der EA nicht von ihm entwickelt.
-- AUTO: Händler können ihre eigenen, persönlich entwickelten EAs verwenden, sofern die EA alle anderen Handelsregeln und verbotenen Handelspraktiken von Audacity Capital einhält.
+- AUTO: Händler können ihre eigenen, persönlich entwickelten EAs verwenden, sofern die EA alle anderen Handelsregeln und verbotenen Handelspraktiken von AudaCity Capital einhält.
 - AUTO: Die Tatsache, dass ein EA persönlich entwickelt wurde, befreit ihn nicht von Beschränkungen in Bezug auf verbotene Strategien oder Handelsverhalten.
 
 ## Audacity Capital — https://audacitycapital.co.uk/de/terms-and-conditions/
@@ -400,7 +400,7 @@
 - AUTO: Uso de asesores expertos (EA) de terceros
 - AUTO: Qué es: Utilizar un asesor experto (EA), un robot de negociación o un algoritmo de negociación automatizado que no hayas desarrollado personalmente.
 - AUTO: Esto incluye los EA adquiridos comercialmente, los EA alquilados, los bots descargados, los algoritmos compartidos o los sistemas de negociación automatizados creados por otra persona o empresa.
-- AUTO: Por qué no está permitido: En Audacity Capital, los operadores solo pueden usar EA que hayan desarrollado personalmente.
+- AUTO: Por qué no está permitido: En AudaCity Capital, los operadores solo pueden usar EA que hayan desarrollado personalmente.
 - AUTO: No se permiten los EA vendidos comercialmente, los EA codificados de terceros, los bots comerciales basados en señales ni ningún software comercial automatizado obtenido de fuentes externas, independientemente de si el software es gratuito o de pago.
 - AUTO: Comprar un EA en un mercado online o en un proveedor externo y usarlo en tu cuenta.
 - AUTO: Usar un EA desarrollado o codificado por otra persona, incluso si se ha personalizado según tus preferencias comerciales.
@@ -410,7 +410,7 @@
 - AUTO: Usar un EA desarrollado por otro comerciante, amigo, desarrollador o grupo comercial, independientemente de si has pagado por él.
 - AUTO: Ejemplo: Un comerciante compra un EA de scalping disponible en el mercado en un sitio web de terceros y lo instala en su cuenta con fondos.
 - AUTO: Aunque el comerciante maneja personalmente el software y controla su configuración, el EA no fue desarrollado por él.
-- AUTO: Los operadores pueden usar sus propios EA desarrollados personalmente, siempre que el EA cumpla con todas las demás reglas de negociación y prácticas comerciales prohibidas de Audacity Capital.
+- AUTO: Los operadores pueden usar sus propios EA desarrollados personalmente, siempre que el EA cumpla con todas las demás reglas de negociación y prácticas comerciales prohibidas de AudaCity Capital.
 - AUTO: El hecho de que un EA se desarrolle personalmente no lo exime de las restricciones sobre las estrategias o el comportamiento bursátil prohibidos.
 
 ## Audacity Capital — https://audacitycapital.co.uk/es/terms-and-conditions/
@@ -480,7 +480,7 @@
 - AUTO: Recours à des conseillers experts (EA) tiers
 - AUTO: Qu'est-ce que c'est : À l'aide d'un Expert Advisor (EA), d'un bot de trading ou d'un algorithme de trading automatisé que vous n'avez pas développé personnellement.
 - AUTO: Cela inclut les EA achetés dans le commerce, les EA loués, les robots téléchargés, les algorithmes partagés ou les systèmes de trading automatisés créés par une autre personne ou une autre entreprise.
-- AUTO: Pourquoi ce n'est pas autorisé : Chez Audacity Capital, les traders ne sont autorisés à utiliser que les EA qu'ils ont personnellement développés.
+- AUTO: Pourquoi ce n'est pas autorisé : Chez AudaCity Capital, les traders ne sont autorisés à utiliser que les EA qu'ils ont personnellement développés.
 - AUTO: Les EA vendus dans le commerce, les EA codés par des tiers, les robots de trading basés sur des signaux ou tout autre logiciel de trading automatisé obtenu auprès de sources externes ne sont pas autorisés, que le logiciel soit gratuit ou payant.
 - AUTO: Acheter un appareil EA sur un site de vente en ligne ou auprès d'un fournisseur tiers et l'utiliser sur votre compte.
 - AUTO: Utiliser un EA développé ou codé par une autre personne, même s'il a été personnalisé en fonction de vos préférences de trading.
@@ -490,13 +490,13 @@
 - AUTO: En utilisant un EA développé par un autre trader, un ami, un développeur ou un groupe commercial, que vous ayez payé ou non.
 - AUTO: Exemple : Un trader achète un scalping EA disponible dans le commerce sur un site Web tiers et l'installe sur son compte approvisionné.
 - AUTO: Bien que le commerçant exploite personnellement le logiciel et contrôle ses paramètres, l'EA n'a pas été développé par lui.
-- AUTO: Les traders peuvent utiliser leurs propres EA développés personnellement, à condition que l'EA soit conforme à toutes les autres règles de trading d'Audacity Capital et aux pratiques commerciales interdites.
+- AUTO: Les traders peuvent utiliser leurs propres EA développés personnellement, à condition que l'EA soit conforme à toutes les autres règles de trading d'AudaCity Capital et aux pratiques commerciales interdites.
 - AUTO: Le fait qu'un EA soit développé personnellement ne l'exempte pas des restrictions relatives aux stratégies ou aux comportements commerciaux interdits.
 
 ## Audacity Capital — https://audacitycapital.co.uk/fr/terms-and-conditions/
 - AUTO: Prise de décision et profilage automatisés
 - AUTO: AudaCity Capital peut utiliser des systèmes automatisés et des outils de surveillance pour analyser l'activité de trading, identifier les violations potentielles des règles de trading, détecter les comportements suspects des comptes et soutenir la gestion interne des risques et la prévention des fraudes.
-- AUTO: Lorsque le traitement automatisé aboutit à une décision qui produit des effets juridiques ou similaires importants pour un trader, Audacity Capital fournira les informations, les opportunités d'examen et les garanties requises par les lois applicables en matière de protection des données, y compris la possibilité de demander une intervention humaine et de contester la décision le cas échéant.
+- AUTO: Lorsque le traitement automatisé aboutit à une décision qui produit des effets juridiques ou similaires importants pour un trader, AudaCity Capital fournira les informations, les opportunités d'examen et les garanties requises par les lois applicables en matière de protection des données, y compris la possibilité de demander une intervention humaine et de contester la décision le cas échéant.
 - AUTO: Le simple fait de cesser de visiter le site Web ne met pas automatiquement fin à un compte de trading actif.
 - AUTO: (a) High-frequency trading (HFT): using Expert Advisors (EAs), bots or algorithms to open and close large volumes of trades within fractions of a second;
 - AUTO: (b) Tick scalping: opening and closing trades within a very short window (2 minutes or below) to capture small price fluctuations;
@@ -548,8 +548,6 @@
 - AUTO: हाई-फ़्रीक्वेंसी ट्रेडिंग (HFT)
 - AUTO: किसी भी परिस्थिति में हमारे प्लेटफॉर्म पर हाई-फ़्रीक्वेंसी ट्रेडिंग (HFT) बॉट्स, एक्सपर्ट एडवाइजर्स (EA) और HFT एल्गोरिदम का उपयोग करने की अनुमति नहीं है।
 - AUTO: HFT में जटिल ट्रेडिंग रणनीतियाँ शामिल हैं जो बहुत कम समय में कई ऑर्डर निष्पादित करती हैं। एक निषिद्ध HFT रणनीति लेटेंसी आर्बिट्रेज है, जो ट्रेड किए जाने और बाजार डेटा प्राप्त होने के बीच के समय की देरी का फायदा उठाती है।
-- COUNTRY: सू ची एन। Malaysia 1 DAYS AGO
-- COUNTRY: सू ची एन। Malaysia 1 DAYS AGO
 
 ## Audacity Capital — https://audacitycapital.co.uk/hi/prohibited-trading-practices/
 - AUTO: हाई-फ़्रीक्वेंसी ट्रेडिंग (HFT)
@@ -622,7 +620,7 @@
 - AUTO: Utilizzo di Expert Advisors (EA) di terze parti
 - AUTO: Che cos'è: Utilizzando un Expert Advisor (EA), un bot di trading o un algoritmo di trading automatico che non hai sviluppato personalmente.
 - AUTO: Ciò include EA acquistati commercialmente, EA noleggiati, bot scaricati, algoritmi condivisi o sistemi di trading automatizzati creati da un altro individuo o azienda.
-- AUTO: Perché non è consentito: In Audacity Capital, i trader possono utilizzare solo EA che hanno sviluppato personalmente.
+- AUTO: Perché non è consentito: In AudaCity Capital, i trader possono utilizzare solo EA che hanno sviluppato personalmente.
 - AUTO: Gli EA venduti in commercio, gli EA codificati di terze parti, i bot di trading basati su segnali o qualsiasi software di trading automatico ottenuto da fonti esterne non sono consentiti, indipendentemente dal fatto che il software sia gratuito o a pagamento.
 - AUTO: Acquistare un EA da un marketplace online o da un fornitore terzo e utilizzarlo sul tuo account.
 - AUTO: Utilizzando un EA sviluppato o codificato da un'altra persona, anche se è stato personalizzato in base alle tue preferenze di trading.
@@ -656,8 +654,6 @@
 - AUTO: 逆に、VPSの使用は許可されます。ただし、サーバーの悪用を招かない方法でエキスパートアドバイザー（EA）が使用される場合に限ります。
 - AUTO: 他のWiFiネットワークを使用して取引することができます。ただし、リスクチームはトレーダーの口座を綿密に監視していることにご注意ください。アービトラージ、HFT、DCA、その他禁止されているストラテジーの使用によるサーバーの悪用を発見した場合、そのアカウントを即時かつ永久に無効にします。ご理解のほどよろしくお願いします。
 - AUTO: 高頻度取引（HFT）ボット、エキスパートアドバイザー（EA）、およびHFTアルゴリズムの使用は、いかなる状況においても当社のプラットフォームでは許可されていません。
-- COUNTRY: スー・チ・ン Malaysia 1 DAYS AGO
-- COUNTRY: スー・チ・ン Malaysia 1 DAYS AGO
 
 ## Audacity Capital — https://audacitycapital.co.uk/ja/prohibited-trading-practices/
 - AUTO: 第三者エキスパートアドバイザー (EA) の使用
@@ -695,7 +691,7 @@
 - AUTO: Use of Third-Party Expert Advisors (EAs)
 - AUTO: What it is: Using an Expert Advisor (EA), trading bot, or automated trading algorithm that you did not personally develop.
 - AUTO: This includes commercially purchased EAs, rented EAs, downloaded bots, shared algorithms, or automated trading systems created by another individual or company.
-- AUTO: Why it's not allowed: At Audacity Capital, traders are only permitted to use EAs that they have personally developed.
+- AUTO: Why it's not allowed: At AudaCity Capital, traders are only permitted to use EAs that they have personally developed.
 - AUTO: Commercially sold EAs, third-party coded EAs, signal-based trading bots, or any automated trading software obtained from external sources are not permitted, regardless of whether the software is free or paid.
 - AUTO: Purchasing an EA from an online marketplace or third-party vendor and using it on your account.
 - AUTO: Using an EA developed or coded by another person, even if it has been customised for your trading preferences.
@@ -705,7 +701,7 @@
 - AUTO: Using an EA developed by another trader, friend, developer, or trading group, regardless of whether you paid for it.
 - AUTO: Example: A trader purchases a commercially available scalping EA from a third-party website and installs it on their funded account.
 - AUTO: Although the trader personally operates the software and controls its settings, the EA was not developed by them.
-- AUTO: Traders may use their own personally developed EAs, provided that the EA complies with all other Audacity Capital trading rules and prohibited trading practices.
+- AUTO: Traders may use their own personally developed EAs, provided that the EA complies with all other AudaCity Capital trading rules and prohibited trading practices.
 - AUTO: The fact that an EA is personally developed does not exempt it from restrictions on prohibited strategies or trading behaviour.
 
 ## Audacity Capital — https://audacitycapital.co.uk/pt/fake-review-policy/
@@ -752,7 +748,7 @@
 - AUTO: Uso de consultores especializados (EAs) terceirizados
 - AUTO: O que é: Usando um Expert Advisor (EA), bot de negociação ou algoritmo de negociação automatizado que você não desenvolveu pessoalmente.
 - AUTO: Isso inclui EAs comprados comercialmente, EAs alugados, bots baixados, algoritmos compartilhados ou sistemas de negociação automatizados criados por outro indivíduo ou empresa.
-- AUTO: Por que não é permitido: Na Audacity Capital, os comerciantes só podem usar EAs que eles desenvolveram pessoalmente.
+- AUTO: Por que não é permitido: Na AudaCity Capital, os comerciantes só podem usar EAs que eles desenvolveram pessoalmente.
 - AUTO: EAs vendidos comercialmente, EAs codificados por terceiros, bots de negociação baseados em sinais ou qualquer software de negociação automatizado obtido de fontes externas não são permitidos, independentemente de o software ser gratuito ou pago.
 - AUTO: Comprar um EA de um mercado on-line ou de um fornecedor terceirizado e usá-lo em sua conta.
 - AUTO: Usando um EA desenvolvido ou codificado por outra pessoa, mesmo que tenha sido personalizado de acordo com suas preferências de negociação.
@@ -762,7 +758,7 @@
 - AUTO: Usando um EA desenvolvido por outro trader, amigo, desenvolvedor ou grupo de negociação, independentemente de você ter pago por ele.
 - AUTO: Exemplo: Um trader compra um EA de scalping disponível comercialmente em um site de terceiros e o instala em sua conta financiada.
 - AUTO: Embora o trader opere pessoalmente o software e controle suas configurações, o EA não foi desenvolvido por ele.
-- AUTO: Os comerciantes podem usar seus próprios EAs desenvolvidos pessoalmente, desde que o EA cumpra todas as outras regras de negociação da Audacity Capital e práticas comerciais proibidas.
+- AUTO: Os comerciantes podem usar seus próprios EAs desenvolvidos pessoalmente, desde que o EA cumpra todas as outras regras de negociação da AudaCity Capital e práticas comerciais proibidas.
 - AUTO: O fato de um EA ser desenvolvido pessoalmente não o isenta de restrições sobre estratégias proibidas ou comportamento comercial.
 - AUTO: O que é Permitir que outra pessoa, equipe, serviço pago, amigo ou serviço automatizado atuando de acordo com as decisões de outra pessoa negocie a conta em nome do titular.
 - AUTO: O que é Espelhar ou duplicar as posições de outro trader em uma conta, manualmente ou por meio de software de negociação de cópias ou de uma ferramenta automatizada.
@@ -770,8 +766,8 @@
 
 ## Audacity Capital — https://audacitycapital.co.uk/pt/terms-and-conditions/
 - AUTO: Tomada de decisão e definição de perfil automatizadas
-- AUTO: A Audacity Capital pode usar sistemas automatizados e ferramentas de monitoramento para analisar a atividade de negociação, identificar possíveis violações das regras de negociação, detectar comportamentos suspeitos na conta e apoiar o gerenciamento interno de riscos e a prevenção de fraudes.
-- AUTO: Quando o processamento automatizado resultar em uma decisão que produz efeitos legais ou similarmente significativos em um comerciante, a Audacity Capital fornecerá as informações, oportunidades de análise e salvaguardas exigidas pelas leis de proteção de dados aplicáveis, incluindo a capacidade de solicitar intervenção humana e contestar a decisão, quando aplicável.
+- AUTO: A AudaCity Capital pode usar sistemas automatizados e ferramentas de monitoramento para analisar a atividade de negociação, identificar possíveis violações das regras de negociação, detectar comportamentos suspeitos na conta e apoiar o gerenciamento interno de riscos e a prevenção de fraudes.
+- AUTO: Quando o processamento automatizado resultar em uma decisão que produz efeitos legais ou similarmente significativos em um comerciante, a AudaCity Capital fornecerá as informações, oportunidades de análise e salvaguardas exigidas pelas leis de proteção de dados aplicáveis, incluindo a capacidade de solicitar intervenção humana e contestar a decisão, quando aplicável.
 - AUTO: O simples fato de deixar de visitar o site não encerrará automaticamente uma conta de negociação ativa.
 - AUTO: (a) Negociação de alta frequência (HFT): usando Expert Advisors (EAs), bots ou algoritmos para abrir e fechar grandes volumes de negociações em frações de segundo;
 - AUTO: (b) Tick scalping: opening and closing trades within a very short window (2 minutes or below) to capture small price fluctuations;
@@ -810,7 +806,7 @@
 - AUTO: Важное уточнение Изолированная сделка, которая закрывается необычно быстро, сама по себе не является основой стратегии HFT.
 - AUTO: Использование сторонних экспертных консультантов (EA)
 - AUTO: Что это такое: Использование советника (EA), торгового бота или алгоритма автоматической торговли, который вы не разрабатывали лично.
-- AUTO: Почему это запрещено: В Audacity Capital трейдерам разрешено использовать только те EA, которые они разработали лично.
+- AUTO: Почему это запрещено: В AudaCity Capital трейдерам разрешено использовать только те EA, которые они разработали лично.
 - AUTO: Коммерчески продаваемые EA, сторонние программисты, торговые боты на основе сигналов или любое программное обеспечение для автоматической торговли, полученное из внешних источников, запрещены, независимо от того, является ли программное обеспечение бесплатным или платным.
 - AUTO: Приобретите продукт EA в онлайн-магазине или у стороннего поставщика и используйте его в своей учетной записи.
 - AUTO: Использование EA, разработанного или закодированного другим человеком, даже если оно было настроено в соответствии с вашими торговыми предпочтениями.
@@ -906,7 +902,7 @@
 - AUTO: Paggamit ng Third-Party Expert Advisors (EA)
 - AUTO: Ano ito: Paggamit ng isang Expert Advisor (EA), trading bot, o awtomatikong algorithm ng pangangalakal na hindi mo personal na binuo.
 - AUTO: Kabilang dito ang mga EA na binili sa komersyal, inuupahan na mga EA, na-download na bot, ibinahaging algorithm, o mga awtomatikong sistema ng pangangalakal na nilikha ng isa pang indibidwal
-- AUTO: Bakit hindi ito pinapayagan: Sa Audacity Capital, pinahihintulutan lamang ng mga mangangalakal na gumamit ng mga EA na personal nilang binuo.
+- AUTO: Bakit hindi ito pinapayagan: Sa AudaCity Capital, pinahihintulutan lamang ng mga mangangalakal na gumamit ng mga EA na personal nilang binuo.
 - AUTO: Hindi pinapayagan ang mga ibinebenta sa komersyal na mga EA, third-party na naka-code na mga EA, signal based trading bots, o anumang awtomatikong software sa pangangalakal na nakuha mula sa mga panlabas na mapagkukunan, anuman kung ang software ay libre o binayaran.
 - AUTO: Pagbili ng isang EA mula sa isang online marketplace o third-party vendor at paggamit nito sa iyong account.
 - AUTO: Paggamit ng isang EA na binuo o naka-code ng ibang tao, kahit na na-customize ito para sa iyong mga kagustuhan sa pangangalakal.
@@ -915,14 +911,14 @@
 - AUTO: Paggamit ng isang EA na binuo ng isa pang negosyante, kaibigan, developer, o pangkat ng pangangalakal, anuman kung binayaran mo ito.
 - AUTO: Halimbawa: Ang isang negosyante ay bumili ng isang komersyal na magagamit na scalping EA mula sa isang website ng third-party at i-install ito sa kanilang pinondohan na account.
 - AUTO: Bagaman personal na pinapatakbo ng negosyante ang software at kinokontrol ang mga setting nito, ang EA ay hindi binuo ng mga ito.
-- AUTO: Maaaring gamitin ng mga mangangalakal ang kanilang sariling personal na binuo na mga EA, sa kondisyon na sumusunod ang EA sa lahat ng iba pang mga patakaran sa pangangalakal ng Audacity Capital at ipinagbabawal na mga Ang katotohanan na ang isang EA ay personal na binuo ay hindi ito inilalabas mula sa mga paghihigpit sa mga ipinagbabawal na diskarte o pag-uugali sa kalak
+- AUTO: Maaaring gamitin ng mga mangangalakal ang kanilang sariling personal na binuo na mga EA, sa kondisyon na sumusunod ang EA sa lahat ng iba pang mga patakaran sa pangangalakal ng AudaCity Capital at ipinagbabawal na mga Ang katotohanan na ang isang EA ay personal na binuo ay hindi ito inilalabas mula sa mga paghihigpit sa mga ipinagbabawal na diskarte o pag-uugali sa kalak
 - AUTO: Ano ito Pag-mirror o pag-double ng mga posisyon ng ibang negosyante sa isang account, manu-mano o sa pamamagitan ng software ng copy-trading o isang awtomatikong tool.
 - AUTO: Paggamit ng mga serbisyo sa pagkopya ng master-account o signal-provider.
 - AUTO: Ikinokonekta ng isang negosyante ang account sa isang copy-trading platform na awtomatikong nagdukopya ng mga posisyon ng isang signal provider.
 - AUTO: Awtomatikong naglalagay ng isang EA ang mga karagdagang order sa bawat nakapirming agwat habang gumagalaw pataas at pababa ang merkad
 - AUTO: Mga awtomatikong script na naglalagay ng maraming mga kalakalan sa pagtanggap ng isang signal.
 - AUTO: Mahalagang paglilinaw Ang paggamit ng awtomatiko para sa isang indibidwal na kalakalan ay hindi awtomatikong nagtatatag ng paglabag na ito; ang pag-aalala ay awtomatiko, sabay-sabay na aktibidad ng multi-trade nang walang aktib Ang lahat ng iba pang mga paghihigpit sa EA at pangangalakal ay patuloy na
-- AUTO: Suriin kung paano bumubuo ng kalakalan ang diskarte, kung paano nito pinamamamahalaan ang pagkakalantad, nakasalalay kung ito sa ibang tao o sa pag-automate ng third-party, at kung maaari itong mahulog sa ilalim ng higit sa isang paghihi Makipag-ugnay sa Audacity Capital Support kung ang anumang bahagi ng diskarte ay hindi malinaw.
+- AUTO: Suriin kung paano bumubuo ng kalakalan ang diskarte, kung paano nito pinamamamahalaan ang pagkakalantad, nakasalalay kung ito sa ibang tao o sa pag-automate ng third-party, at kung maaari itong mahulog sa ilalim ng higit sa isang paghihi Makipag-ugnay sa AudaCity Capital Support kung ang anumang bahagi ng diskarte ay hindi malinaw.
 
 ## Audacity Capital — https://audacitycapital.co.uk/tl/terms-and-conditions/
 - AUTO: Merely ceasing to visit the Website shall not automatically terminate an active trading account.
@@ -974,7 +970,7 @@
 - AUTO: Üçüncü Taraf Uzman Danışmanların (EA) Kullanımı
 - AUTO: Bu nedir: Kişisel olarak geliştirmediğiniz bir Uzman Danışman (EA), ticaret botu veya otomatik ticaret algoritması kullanmak.
 - AUTO: Bu, ticari olarak satın alınan EA'ları, kiralık EA'ları, indirilen botları, paylaşılan algoritmaları veya başka bir kişi veya şirket tarafından oluşturulan otomatik ticaret sistemlerini içerir.
-- AUTO: Neden izin verilmiyor: Audacity Capital'de, tüccarların yalnızca kişisel olarak geliştirdikleri EA'ları kullanmalarına izin verilir.
+- AUTO: Neden izin verilmiyor: AudaCity Capital'de, tüccarların yalnızca kişisel olarak geliştirdikleri EA'ları kullanmalarına izin verilir.
 - AUTO: Ticari olarak satılan EA'lar, üçüncü taraf kodlu EA'lar, sinyal tabanlı ticaret botları veya harici kaynaklardan elde edilen herhangi bir otomatik ticaret yazılımına, yazılımın ücretsiz veya ücretli olmasına bakılmaksızın izin verilmez.
 - AUTO: Bir çevrimiçi pazardan veya üçüncü taraf satıcıdan bir EA satın almak ve hesabınızda kullanmak.
 - AUTO: İşlem tercihleriniz için özelleştirilmiş olsa bile, başka bir kişi tarafından geliştirilen veya kodlanmış bir EA kullanmak.
@@ -983,7 +979,7 @@
 - AUTO: Başka bir tüccar, arkadaş, geliştirici veya ticaret grubu tarafından geliştirilen bir EA'yı kullanmak, bunun için ödeme yapıp yapmadığınıza bakılmaksızın.
 - AUTO: Örnek: Bir tüccar, üçüncü taraf bir web sitesinden ticari olarak temin edilebilen bir scalping EA satın alır ve finanse edilen hesabına yükler.
 - AUTO: Tüccar yazılımı kişisel olarak çalıştırsa ve ayarlarını kontrol etse de, EA onlar tarafından geliştirilmemiştir.
-- AUTO: Yatırımcılar, EA'nın diğer tüm Audacity Capital ticaret kurallarına ve yasaklanmış ticaret uygulamalarına uyması koşuluyla, kendi kişisel olarak geliştirilmiş EA'larını kullanabilirler.
+- AUTO: Yatırımcılar, EA'nın diğer tüm AudaCity Capital ticaret kurallarına ve yasaklanmış ticaret uygulamalarına uyması koşuluyla, kendi kişisel olarak geliştirilmiş EA'larını kullanabilirler.
 - AUTO: Bir EA'nın kişisel olarak geliştirilmiş olması, onu yasaklanmış stratejiler veya ticaret davranışları üzerindeki kısıtlamalardan muaf tutmaz.
 - AUTO: Piyasa yukarı ve aşağı hareket ettikçe EA, her sabit aralıkta otomatik olarak ek siparişler verir.
 - AUTO: Diğer tüm EA ve ticaret kısıtlamaları geçerli olmaya devam ediyor.
@@ -1531,6 +1527,14 @@
 - AUTO: It won’t terminate your account, but our system automatically closes the trade after 1 minute if no stop loss is placed.
 - AUTO: Copy Trading Policy IP, VPS, VPN, & Max Number of Devices Allowed to Use Prohibited Trading Methods Other Things You Should Know
 
+## City Traders Imperium — https://citytradersimperium.com/helpcenter/articles/12879311-ip-vps-vpn-max-number-of-devices-allowed-to-use/
+- AUTO: We want to keep CTI a safe, fair, and secure trading environment while still giving traders the flexibility they need — whether you’re at home, travelling, or using trading tools like EAs, VPNs, or VPS systems.
+- AUTO: You may use a VPS to run an Expert Advisor (EA), provided the EA fully complies with our EA Rules ; or
+- AUTO: You may use a VPS for copy-trading between accounts, provided it complies with our Copy Trading Policy .
+- AUTO: Manual trading from a VPS is not permitted unless explicitly approved by CTI.
+- AUTO: Using a VPS with a static IP for running your EA or local copy trader.
+- AUTO: Stop Loss Rule Copy Trading Policy Prohibited Trading Methods Other Things You Should Know
+
 ## City Traders Imperium — https://citytradersimperium.com/helpcenter/articles/12879492-prohibited-trading-methods/
 - AUTO: EAs that exploit price feed or price feed errors, HTF, etc., on all programs.
 - AUTO: ​ Click here for more info on the prohibited use of EAs.
@@ -1657,6 +1661,17 @@
 - AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
 - AUTO: may be manually closed.
 
+## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
+- AUTO: Automatically collected information.
+- AUTO: will automatically retain and store such information.
+- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
+
+## Crypto Fund Trader — https://cryptofundtrader.com/refund-policy/
+- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
+
+## Crypto Fund Trader — https://cryptofundtrader.com/terms-and-conditions/
+- AUTO: �G�9oM#� ��|��@ yȳ�ó��ǿ�G+��S%�1����9�S[��q���xt�b�ٺ�ea��U�A���8F=�1;w�1*dЦ�z��{�W�+6�EqTv����?f�� p4��\*k�;��)1�D�C�H!
+
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -1745,6 +1760,10 @@
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 - AUTO: Learn how to use the rTrader Pro Copier provided by Rithmic to efficiently copy trades across multiple accounts while avoiding potential issues.
 - AUTO: If you need to cancel orders manually within rTrader Pro:
+
+## DayTraders — https://daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
 
 ## DayTraders — https://daytraders.com/help/articles/17704026-privacy-policy
 - AUTO: Automatic Data Collection
@@ -2081,7 +2100,6 @@
 
 ## Earn2Trade — https://www.earn2trade.com/
 - AUTO: Every account has a contract limit, which is enforced automatically by the system.
-- AUTO: Choose from four account sizes ($25K, $50K, $100K, and $150K) and get 60 calendar days to pass your evaluation, with no monthly subscription or automatic renewal.
 
 ## Earn2Trade — https://www.earn2trade.com/access
 - AUTO: * These rules are monitored automatically by the system and do not cause account failure.
@@ -2089,7 +2107,7 @@
 - AUTO: If you transition to a Live account, any remaining simulated profits will not carry over or be automatically paid out.
 - AUTO: Retained simulated profits do not transfer and are not automatically paid out.
 - AUTO: Three approved LiveSim® payouts make you eligible for a Live review, not an automatic transition; the move is subject to review and the partner's terms.
-- AUTO: There is no monthly subscription or automatic renewal.
+- AUTO: There is no automatic renewal.
 - AUTO: Open positions are automatically flattened at the cutoff.
 - AUTO: Market data is cancelled automatically when you have no active evaluation or LiveSim® account.
 - AUTO: A reset or a new evaluation purchase reinstates it automatically.
@@ -2107,6 +2125,10 @@
 - AUTO: Your Access reset price is locked at checkout as your initial amount paid minus $5 ($104–$364 at regular pricing), so any initial checkout discount carries over automatically (separate reset coupon codes do not apply).
 - AUTO: If you request a withdrawal before the threshold reaches this level, it automatically locks at the starting balance plus $100.
 - AUTO: If you move to a Live account, your LiveSim® account is closed, and any remaining simulated profits will not carry over or be automatically paid out.
+
+## Earn2Trade — https://www.earn2trade.com/blog/earn2trade-one-time-payment-model/
+- AUTO: There are no automatic renewals, no recurring subscription fees, and no subscriptions to manage or cancel.
+- AUTO: All new Earn2Trade ® evaluations are available as one-time purchases covering 60 calendar days, with no monthly subscription fees or automatic renewals.
 
 ## Earn2Trade — https://www.earn2trade.com/blog/how-funded-trading-accounts-work/
 - AUTO: Some firms treat this as an automatic trigger for account failure, while others make you stop trading for the day and allow the evaluation to continue.
@@ -2135,17 +2157,18 @@
 - AUTO: Unless expressly agreed otherwise in writing by Earn2Trade®, Complimentary Accounts do not confer any automatic entitlement to funding, compensation, withdrawals or other financial benefits.
 
 ## Elite Trader Funding — https://elitetraderfunding.com/
+- AUTO: Bots and algos need our written approval first.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
-- AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
+- AUTO: Using a bot, algo or trade copier we have not approved
+- AUTO: Bots and algos: only with our written approval first.
+- COUNTRY: Please check the supported and restricted countries before you buy, because residents of restricted countries cannot purchase or be paid.
 
 ## Elite Trader Funding — https://elitetraderfunding.com/1-step-evaluation
-- AUTO: Neither model is automatically better.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 
-## Elite Trader Funding — https://elitetraderfunding.com/active-trade-days
-- AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
-- AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
+## Elite Trader Funding — https://elitetraderfunding.com/blog/one-step-prop-firms-how-single-phase-evaluations-work-2026
+- AUTO: Neither model is automatically better; they suit different traders.
 
 ## Elite Trader Funding — https://elitetraderfunding.com/blog/static-drawdown-prop-firms-what-it-means-and-which-offer-it-2026
 - AUTO: Neither model is automatically better.
@@ -2165,6 +2188,7 @@
 ## Elite Trader Funding — https://elitetraderfunding.com/drawdown-calculator
 - AUTO: Floor locks automatically
 - AUTO: The 10K and 50K use an End of Day floor and the 100K a Static floor; once you bank the safety net (max drawdown + $100) the floor locks automatically at your starting balance + $100.
+- AUTO: On a Direct to Funded account this lock is automatic.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 
@@ -2180,18 +2204,71 @@
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 
+## Elite Trader Funding — https://elitetraderfunding.com/help/automatic-reset-on-subscription-renewal
+- AUTO: Automatic Reset on Subscription Renewal | ETF Help
+- AUTO: Automatic Reset on Subscription Renewal
+- AUTO: Automatic Reset on Subscription Renewal
+- AUTO: At Elite Trader Funding (ETF), we offer an automatic reset for your evaluation if it’s in a failed state when your subscription renews.
+- AUTO: If you have an active subscription and your evaluation enters a failed state , ETF will automatically reset your evaluation once your renewal payment is processed.
+- AUTO: Automatic Reset on Subscription Renewal
+- COUNTRY: Countries Restricted and Supported
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/countries-restricted-and-supported
+- AUTO: This section is refreshed automatically every week.
+- AUTO: Automatic Reset on Subscription Renewal
+- COUNTRY: Countries Restricted and Supported | ETF Help
+- COUNTRY: Countries Restricted and Supported
+- COUNTRY: Countries Restricted and Supported
+- COUNTRY: If you live in a restricted country, you cannot purchase, obtain funding, or receive rewards through Elite Trader Funding.
+- COUNTRY: Please check the list of restricted countries below regularly, as it can change with regulatory updates and restrictions from our brokerage and clearing partners.
+- COUNTRY: Because sanctions change often, additional countries not listed below may also be restricted from joining LIVE ELITE.
+
 ## Elite Trader Funding — https://elitetraderfunding.com/help/elite-account-reset-procedure
 - AUTO: The free automatic reset at subscription renewal applies to evaluations only.
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/how-the-1-step-plan-works
+- COUNTRY: Residents of restricted countries are not eligible.
 
 ## Elite Trader Funding — https://elitetraderfunding.com/help/how-the-dtf-plan-works
 - AUTO: Reaching the cap doesn't automatically stop trading on your account.
 - COUNTRY: Residents of restricted countries are not eligible.
 
+## Elite Trader Funding — https://elitetraderfunding.com/help/how-the-static-account-plan-works
+- COUNTRY: Residents of restricted countries are not eligible.
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/kyc-policy-and-registering-as-a-business
+- AUTO: Understand Who You Are : Verifying your identity helps us ensure that we’re working with real people, not bots or bad actors.
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/our-bug-bounty-program-responsible-disclosure-policy
+- AUTO: Automatic Reset on Subscription Renewal
+- COUNTRY: Countries Restricted and Supported
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/refund-policy
+- AUTO: Automatic Reset on Subscription Renewal
+- COUNTRY: Countries Restricted and Supported
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/rise-sign-up-procedure
+- AUTO: Verification Process: The system will verify your identity automatically.
+- AUTO: If manual verification is needed, the compliance team will contact you with further instructions.
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/rithmic-data-feed-pricing-update
+- AUTO: This charge is applied per active Rithmic account and will automatically renew as part of your monthly subscription.
+- AUTO: On that date, the charge will be automatically added to your monthly subscription for each active Rithmic account.
+
 ## Elite Trader Funding — https://elitetraderfunding.com/help/what-are-the-elite-funded-account-fees
 - AUTO: Note: If traders do not wish to reset a failed account, they must cancel their subscription manually to avoid further billing , as the subscription remains active even if the account is in a failed state .
 
+## Elite Trader Funding — https://elitetraderfunding.com/help/what-if-i-fail-the-evaluation
+- AUTO: As long as your subscription is active , failed non-Fast Track evaluations receive an automatic reset at the time of monthly subscription renewal .
+- AUTO: This reset occurs automatically around the original evaluation purchase date.
+
+## Elite Trader Funding — https://elitetraderfunding.com/help/what-s-included-with-my-evaluation
+- AUTO: Automatic Reset on Subscription Renewal
+- COUNTRY: Countries Restricted and Supported
+
 ## Elite Trader Funding — https://elitetraderfunding.com/payouts
-- AUTO: It is easy to blame the news, the broker, the algo, but the one person responsible for that loss is you.
+- AUTO: Using a bot, algo or trade copier we have not approved
+- AUTO: Usually for a mistake you can avoid: trading the account while a request is pending, using a bot, algo or trade copier we have not approved, hedging against yourself, breaking the loss limit rule by giving back 35% or more of your peak profit once you are up 20%, chasing losses, or not finishing KYC and Rise verification.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 
@@ -2205,7 +2282,6 @@
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 
 ## Elite Trader Funding — https://elitetraderfunding.com/static-drawdown
-- AUTO: Neither model is automatically better.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 - AUTO: The customer bot solves problems fast, and email support is incredibly quick and on point.
 
@@ -3232,6 +3308,11 @@
 - AUTO: Is tick scalping legal?
 - COUNTRY: Are any countries restricted on FundedNext CFDs?
 
+## FundedNext Futures — https://fundednext.com/aml-policy
+- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
+- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
+- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
+
 ## FundedNext Futures — https://fundednext.com/cfd-challenge-terms
 - AUTO: Risk Controls; Automatic Restrictions; Platform Integrity
 - AUTO: The Customer acknowledges that risk controls and enforcement measures may be applied automatically, including restricting trading and/or disabling functions when loss limits are reached.
@@ -3286,6 +3367,49 @@
 - AUTO: They should also avoid any activities that may cause financial or other harm to The Provider, such as over-leveraging, over-exposure, making one-sided bets, grid trading, tick scalping, or account rolling.
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
+
+## FundedNext Futures — https://fundednext.com/privacy-policy
+- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: 5.2 Automatically Through Your Use of the Services
+- AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
+- AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
+- AUTO: 6.12 Phone-Based, SMS and Automated Outreach
+- AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
+- AUTO: timing patterns, behavioural indicators and usage signals;
+- AUTO: suspicious, irregular, prohibited or escalated activity signals; and
+- AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
+- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
+- AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
+- AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
+- AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
+
+## FundedNext Futures — https://fundednext.com/terms-of-service
+- AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
+- AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
+- AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
+- AUTO: The Provider may supplement, detail and clarify the Trading Rules through FAQs, guides, manuals, operational notices and communications on the Platform, provided that such supplements do not contradict the contractual core of the purchased product.
+- AUTO: (h) Copy Trading; Mirroring; Signal Following (Without Authorisation).
+- AUTO: Copy trading, mirroring, signal following, trade replication or any substantially similar activity (whether manual or automated) is prohibited unless expressly authorised in writing by the Provider and permitted under the applicable programme rules.
+- AUTO: For the avoidance of doubt, any replication of another person's trading activity, or systematic execution of trades based primarily on external signals, shared instructions, or third-party trade streams, may be treated as prohibited copying/mirroring.
+- AUTO: The User must not sell, assign, lease, sublicense, share credentials, grant remote access, permit use by third parties, or use account management services, unauthorised copy trading, "passing services", or any third-party management arrangement (whether paid or unpaid).
+- AUTO: This includes use of VPNs, proxies, emulators, device spoofing, automation intended to circumvent controls, or any similar method.
+- AUTO: (m) Unauthorised Automation; HFT; Mass-Order Behaviour; Platform Overload.
+- AUTO: The User must not use bots, scripts, algorithms, software, AI agents, or automated methods not expressly authorised by the Provider.
+- AUTO: Even where certain tools may be permitted under programme rules, the User must not use automation, high-frequency execution, mass-order behaviour, or mass data entry intended to manipulate platform behaviour, overload systems, interfere with monitoring, degrade performance, or create an unfair advantage.
+- AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
+- AUTO: The User must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
+- AUTO: In making such determinations, the Provider may take into account, without limitation, trading records, account activity, device and access data, payment records, technical indicators, compliance findings, antifraud signals, account linkage analysis, behavioural patterns and any other information the Provider reasonably considers relevant.
+- AUTO: The mere achievement of numerical targets, performance parameters or positive results in Simulated Trading does not, in itself, create an automatic entitlement to any Performance Reward.
+- AUTO: (c) engaging in scraping, crawling, harvesting, data mining or using robots, scripts or automated systems to access the Website/Services, extract data, circumvent rules, test limits, exploit latencies or manipulate evaluations — except for the use of automation (EAs/algorithms) only when expressly permitted by the Trading Rules and within the authorised platform;
+- AUTO: Such changes shall not create an automatic right to indemnification, refund or compensation for the User, except where mandatory laws provide otherwise.
+- AUTO: (e) application of enforcement measures, automatic blocks, invalidations, restrictions, corrections or adjustments arising from breach of these Terms, the Trading Rules, the Programme Parameters, compliance policies or legal requirements;
+- AUTO: (e) exploitation of technical failures, latency, feed inconsistencies, prohibited automation, prohibited arbitrage or any Prohibited Conduct;
+- AUTO: The Provider may adopt cumulative and progressive measures, including partial suspension, automatic blocks, functional restrictions and permanent termination.
+- AUTO: Termination alone shall not create any automatic right to refund, compensation or Performance Reward payment, unless expressly provided in an applicable specific policy or required by mandatory law.
+- AUTO: The User understands and accepts that the Provider may use automated systems and tools incorporating artificial intelligence to support the operation, monitoring, and technical support of the Services.
+- AUTO: Unless unequivocally proven otherwise, Formal Notices sent by e-mail shall be deemed received on the date and time of sending, according to the sender's electronic records, provided that no automatic permanent delivery failure message ("hard bounce") is generated.
+- COUNTRY: "Restricted Jurisdictions" means any country, territory, jurisdiction, locality or category of persons in respect of which the Provider does not offer or restricts access to one or more Services (including specifically CFDs and/or Futures products), for regulatory, compliance, sanctions, risk mitigation, Third Party requirements (including PSPs), or commercial decision reasons.
 
 ## FundedNext Futures — https://helpfutures.fundednext.com/en/collections/19234504-fundednext-futures-trading-platform-faq
 - AUTO: How to use ATM (Automated Trading Module)?
@@ -4515,6 +4639,26 @@
 ## Seacrest Funded — https://seacrestfunded.com/terms.html
 - AUTO: Automated solutions, including tools, software applications, and online systems used to access the Service including advertising accounts can only be used with permission.
 - AUTO: Notices shall be in the form of an email, system message alerts and/or chat notifications.
+
+## Take Profit Trader — https://www.takeprofittrader.com/
+- AUTO: Withdraw your profits with our automated system.
+- AUTO: You can initiate withdrawals from your PRO account on the first day, and the profits will be paid out either through an automated process via Plaid to US bank accounts or via PayPal or Wise, typically within one business day.
+
+## Take Profit Trader — https://www.takeprofittrader.com/privacy-policy
+- AUTO: Online Activity, Cookies and Information Collected by Other Automatic Means
+- AUTO: We, together with the vendors we use, may collect information about your use of our Services by such automated means, including but not limited to cookies, pixels and other similar technologies.
+- AUTO: Cookies and similar technologies can help us automatically identify you when you return to our website.
+- AUTO: When you use the Services, the information we may collect by automated means, include, for example:
+- AUTO: Because there is not yet a consensus on how companies should respond to browser-based do-not-track (“DNT”) mechanisms, we do not respond to web browser-based DNT signals at this time.
+- AUTO: - To respond to inquiries, comments, an customer support requests, and to provide technical notices, updates, security alerts, and other necessary communications
+- AUTO: From time to time, we may contact you via email for the purpose of providing announcements, promotional offers, alerts, confirmations, surveys, and/or other general communication.
+- AUTO: Even if you opt out of receiving such communications, we will continue sending you non-marketing email communications, such as administrative or transaction alerts, or information about changes to our Privacy Policy, when necessary.
+
+## Take Profit Trader — https://www.takeprofittrader.com/terms
+- AUTO: You specifically agree not to access (or attempt to access) any of our Resources through any automated, unethical or unconventional means.
+- AUTO: We implement ongoing monitoring of transactions, with automated systems and predefined thresholds for suspicious activities triggering further investigation.
+- AUTO: We employ transaction monitoring with automated systems, setting thresholds for suspicious transactions and ensuring prompt investigation.
+- AUTO: VII) Traders are fully responsible for the use of any trade copiers or third-party automation tools connected to their TakeProfit Trader accounts.
 
 ## The Futures Desk — https://thefuturesdesk.com/
 - AUTO: ✅ Microscalping + Algos Allowed
@@ -5795,31 +5939,34 @@
 - AUTO: Our analytics providers may set and read cookies to collect this data and your web browser will automatically send data collected by those cookies to our analytics providers.
 
 ## TradeDay — https://www.tradeday.com/pt/cookie-policy
+- AUTO: Por exemplo, esses cookies podem ser usados para lembrar qual idioma você prefere, em quais páginas você clicou ou qual é seu nome de usuário e senha, para que você possa fazer login automaticamente em sua conta.
 - AUTO: Por exemplo, estes cookies podem ser utilizados para memorizar o idioma que prefere, em que páginas clicou ou qual o seu nome de utilizador e palavra-passe, para que possa iniciar sessão automaticamente na sua conta.
+- AUTO: Este é um serviço que verifica se os dados foram inseridos por um humano ou por um programa automatizado.
 - AUTO: Este é um serviço que verifica se os dados são introduzidos por um ser humano ou por um programa automatizado.
 - AUTO: Proteção contra bots
 
 ## TradeDay — https://www.tradeday.com/pt/privacy-policy
+- AUTO: “Dados de Registro” significa as informações que seu navegador envia sempre que você visita um site; essas informações são registradas automaticamente por nossos servidores.
 - AUTO: “Dados de Registo” significa informações que o seu navegador envia sempre que visita um website; estas informações são registadas automaticamente pelos nossos servidores.
+- AUTO: Você concorda que tais atividades podem ser realizadas automaticamente e que, em nenhuma circunstância, você terá direito a qualquer pagamento ou compensação.
 - AUTO: Concorda que tais atividades podem ser realizadas automaticamente e que, em circunstância alguma, terá direito a qualquer pagamento ou compensação.
-- AUTO: state privacy laws may require us to let you know how we respond to web browser Do Not Track Signals or other mechanisms that provide consumers the ability to exercise choice regarding the automatic collection about your online activities over time.
-- AUTO: states can opt out by broadcasting an Opt-Out Preference Signal, including through the use of the Global Privacy Control (“GPC”), depending on which browsers and/or browser extensions you use that may support such signals.
-- AUTO: To take a look at extensions and browsers supporting the GPC browser signals, please visit here: https://globalprivacycontrol.org/ .
-- AUTO: Note that if you choose to use the GPC signal, you will need to turn it on for each supported browser or browser extension you use.
-- AUTO: not to be subject to a decision based on automated decision-making, including profiling;
-- AUTO: Most browsers automatically accept cookies.
-- AUTO: Our servers also automatically record Log Data which includes information such as your internet service provider, your computer’s internet protocol address, browser type and operating system, referring/exit pages, clickstream data, pages of our Services that you visit (and the time spent on these pages), information you search for on our Services, and other statistics.
-- AUTO: Our analytics providers may set and read cookies to collect this data and your web browser will automatically send data collected by those cookies to our analytics providers.
+- AUTO: não ser submetido a uma decisão baseada em processamento automatizado, incluindo definição de perfil;
+- AUTO: A maioria dos navegadores aceita cookies automaticamente.
+- AUTO: Nossos provedores de análise podem definir e ler cookies para coletar esses dados, e seu navegador da web enviará automaticamente os dados coletados por esses cookies para nossos provedores de análise.
+
+## TradeDay — https://www.tradeday.com/pt/rules-and-fees
+- AUTO: As posições abertas são fechadas automaticamente 2 minutos antes de cada divulgação, e as operações são reabertas 2 minutos depois.
 
 ## TradeDay — https://www.tradeday.com/pt/terms-and-conditions
-- AUTO: However, you can take the evaluation again by either: (1) purchase a retake, known as a “ reset ,” the cost of a reset is $99; or (2) waiting for your next subscription payment to go through, which will result in an automatic reset.
-- AUTO: Using trading bots or Automated Trading Systems (ATS) purchased from a third party.
-- AUTO: Or multiple users using the same trading bots and ATS'.
-- AUTO: Using automated trading systems designed to scalp at an extremely high frequency.
-- AUTO: Performing, alone or in concert with any other persons, including between connected accounts or accounts held with different TradeDay parties, trades, or combinations of trades, the purpose of which is to manipulate, abuse, or give the user an unfair advantage, for example, by engaging in any short-term or high frequency trades or simultaneously entering into opposite positions.
-- AUTO: Please see our scalping policy here.
-- AUTO: Using any manual or automated software, devices, or other processes to “crawl” or “spider” any web pages contained in the Sites or Services;
-- AUTO: If we do waive a default by you, we will only do so in writing, and that will not mean that we will automatically waive any later default by you.
+- AUTO: Uso de robôs de negociação ou Sistemas de Negociação Automatizados (ATS) adquiridos de terceiros.
+- AUTO: Uso de sistemas de negociação automatizados projetados para realizar scalping em frequência extremamente alta.
+- AUTO: Consulte nossa política de scalping aqui.
+- AUTO: Usar qualquer software, dispositivo ou outro processo manual ou automatizado para "rastrear" ou "indexar" quaisquer páginas da web contidas nos Sites ou Serviços;
+- AUTO: Se renunciarmos a uma inadimplência sua, faremos isso apenas por escrito, e isso não significará que renunciaremos automaticamente a qualquer inadimplência futura sua.
+
+## TradeDay — https://www.tradeday.com/rules-and-fees
+- AUTO: Open positions close automatically 2 minutes before each release, and trading reopens 2 minutes after.
+- COUNTRY: Citizens and residents of about 80 restricted countries can't open an account (the full list is in the Help Center ), new traders from Ukraine can't currently join, and traders in Germany or in Canada outside Ontario can trade Funded Sim but not Funded Live.
 
 ## TradeDay — https://www.tradeday.com/terms-and-conditions
 - AUTO: However, you can take the evaluation again by either: (1) purchase a retake, known as a “ reset ,” the cost of a reset is $99; or (2) waiting for your next subscription payment to go through, which will result in an automatic reset.
@@ -5978,9 +6125,6 @@
 - AUTO: For hedging, copy trading, gaming the simulation, duplicate accounts and fraud we name the rule, not how we found it.
 - COUNTRY: We do not serve residents of the countries and regions listed on the rules page (Restricted countries).
 
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/1-phase-wall-street-flash-h7nvrd/
-- AUTO: Can I do Copy trading?
-
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/1-phase-wall-street-rapid-jjcqay/
 - AUTO: Can I do Copy trading?
 
@@ -5993,7 +6137,10 @@
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/how-can-i-request-my-payment-6gpg7o/
 - AUTO: Can I do Copy trading?
 
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/what-is-our-brokers-time-3q2qdh/
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/new-dashboard-update-softbreach-suspensions-and-breach-1fyjt6v/
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/trading-idea-g6pgxx/
 - AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/articles/8717202-can-i-use-eas-cbots-or-indicators
@@ -6144,9 +6291,9 @@
 - COUNTRY: Restricted Countries
 
 ## the5ers-futures (via propfirmmatch) — https://propfirmmatch.com/futures/prop-firms/the5ers-futures
-- AUTO: Copy trading is not permitted.
+- AUTO: Copy Trading: Copy trading is not permitted.
 - AUTO: You must manually close all positions and cancel pending orders at least 10 minutes before the close (by 4:50 PM CET).
-- AUTO: HFT, Hedging and Algo Trading:
+- AUTO: HFT, Hedging and Algo Trading: not allowed
 - COUNTRY: Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 - COUNTRY: Restricted Countries
 

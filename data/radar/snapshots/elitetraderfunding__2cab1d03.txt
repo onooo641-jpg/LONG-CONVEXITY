@@ -1,4 +1,4 @@
-Payouts: Real Money, Earned Through Real Consistency | Elite Trader Funding
+Payouts: Rules, Caps and Payout Proof | Elite Trader Funding
 Plans
 Resources
 Rewards
@@ -6,87 +6,91 @@ Testimonials
 Blog
 About
 Contact
-Payouts
 Payouts at Elite Trader Funding
-We have paid out over $13 million to more than 13,000 funded traders since 2022, and we want you on that list. But here is the honest truth most firms will not tell you: the payout is the proof, not the point. The real prize is becoming a trader who can do it again next month.
-Paid to traders $13M+
-Funded traders 13,000+
-Operating since February 2022
-Those payouts are real, and they keep coming. But the traders who earn them will tell you the money was never the hard part. Learning to trade consistently was. This page is about both: how payouts work, and what it actually takes to keep earning them.
-Sim profit split Up to 100%
-LIVE ELITE split 80% to you
-Minimum withdrawal $250
-Reward approval, LIVE ELITE start 48-hour guarantee
-Paid via Rise (ACH or crypto)
-Sim payout cap $25,000 per trader per SIM round
-Recent payouts, paid to real traders
-This is the same live feed that runs on our homepage: actual withdrawals, paid to actual funded traders around the world. It is not a highlight reel we curated.
-Want to watch them roll in? Traders post their payouts every day in the payout-success channel of our Discord community .
-Payouts are the proof, not the point
-We get messages from traders every week. The surprising part is what they thank us for. It is rarely just the money. It is that they finally learned to trade consistently, or to trade meaningfully better than they did before. More than a few have told us that with ETF they were able to actually reach a payout for the first time in their trading lives.
-That is the outcome we are built for. A payout is evidence that something clicked: you managed your risk, controlled your emotions, and let an edge play out. The number on the withdrawal is just the receipt. What it represents is the skill, and the skill is what lasts.
+Elite Trader Funding has paid out over $13 million since February 2022. See recent payouts, how much you can request and when you get paid.
+Browse evaluations See recent payouts
+paid out $ 13 M+
+paid within 7 days 95 %
+paid more than once 59 %
+Recent payouts
+Traders also share their own payouts in our Discord community .
+Payout times and repeat payouts are for sim-funded accounts, February 2022 to December 2026. The 7-day figure is the share of paid requests and covers the last 12 months of that.
 How payouts work
-Per-cycle minimum $100
+You request payouts from an Elite Sim-Funded account . To request one you need your Active Trading Days, or your qualifying profit days on Fast Track, and a balance above your safety net, which is your max drawdown plus $100 in realized profit. A payout can never take you below it.
+Sim profit split Up to 100%
 Sim payout cap $25,000 per trader per SIM round
+Sim payouts sent Mondays and Wednesdays
 LIVE ELITE split 80% to you
-Once you are Elite Sim-Funded and eligible, you request payouts from your dashboard. Each payout cycle has a $100 minimum and a maximum that scales with your account size and how many cycles you have completed. A $50K account, for instance, can request $100 to $1,250 in its first cycle and grows toward $2,000 in later cycles. You keep up to 100% of your simulated profits. Our 48-hour guarantee covers approval of eligible Elite Sim-Funded Rewards and the start of eligible LIVE ELITE transitions, with exceptions (see the Terms).
-Worked example: a $50K account
-First cycle: request anywhere from $100 up to $1,250 . As you complete more cycles, the per-cycle maximum grows toward $2,000 . The $100 per-cycle request minimum is separate from the $250 LIVE ELITE withdrawal minimum that applies once you transition to real capital.
-Sim payouts are capped at $25,000 per trader per SIM round. Traders qualify for LIVE ELITE consideration after 1 Reward, 5 Active Trade Days, or $1,000 in total Rewards, with promotion at our discretion. On LIVE ELITE you trade real capital on an 80/20 split with uncapped payouts, a withdrawal request every trading day processed on business days, and a $250 minimum. Everything is paid through Rise via ACH or crypto.
-See the full per-cycle amounts by account size in the payout amounts help article , and read why $25K isn't your ceiling in our payout cap explainer .
-Active Trade Days: built to make you consistent
-Every payout cycle requires a set number of Active Trade Days (ATD). On standard Elite plans that is 8 for your first cycle and 10 for each one after; Direct to Funded varies by account size (5, 10, 15, or 20 per cycle). An Active Trade Day is a day you actually trade and meet your plan's criteria. It is not busywork. It is the mechanism, on purpose.
-Plan ATD required
-Standard Elite 8 first cycle, 10 after
-Direct to Funded 5, 10, 15, or 20 by account size
-Our ATD logic was designed to help you improve. Requiring real trading across multiple days means a payout cannot come from a single lucky session. You have to show up, manage risk, and stay disciplined day after day. That is the exact habit that holds up when it is real money on the line. See the ATD criteria for each plan .
-The market will test you, sim or live
-Here is the lesson underneath all of it: the market will test you no matter what. Sim or live, each has its own challenges, and neither lets you off the hook. Trading involves your entire mind and body, and, for some, their soul. It is not a spreadsheet exercise; it is a mirror.
-The sooner you learn these lessons, the sooner you start making better decisions and taking control of your own outcomes. The goal is not to predict the market, because no one can do that every time. The goal is to become the kind of trader who survives being wrong and compounds being right.
-The lessons that actually pay
-These are the things every funded trader eventually learns. Learn them early and they cost you less.
-Feel both sides
-You have to feel the sting of a real loss and the rush of a real win, and learn to do your job through both. The trader who never feels it never learns to manage it.
-Do not celebrate too soon
-A good morning is not a good month. Banking one big trade and then giving it all back is the most common way funded accounts die. Stay level when you are winning.
-Patience is a position
-Being patient and strategic, waiting for your setup instead of forcing one, is itself a skill. So is controlling the impulse to revenge-trade after a loss.
-You are accountable
-Trading shows you who you really are. It is easy to blame the news, the broker, the algo, but the one person responsible for that loss is you. Owning it is where improvement starts.
-Respect the hive mind
-The market is a hive mind no one predicts every time. You might win today, but you are guaranteed to lose tomorrow at some point. That is why you manage risk on every trade, not just the ones you feel unsure about.
-Zoom out
-It is not smart to YOLO, load up max NQ, or wait for a tweet and get wiped. The traders who last zoom out, size sensibly, and let an edge play out over hundreds of trades.
-Practice anywhere, even your own cash account
-We are serious about this: you should learn these lessons wherever you can, and that includes your own cash account. We actually recommend it, because there is no faster teacher than your own money.
-But learn in a safe, well-supported environment like the one we provide. Trade any of the many platforms we support (TradingView, NinjaTrader, Tradovate, Quantower, Sierra Chart, MotiveWave, and many more) and find the setup that fits how you think. See every supported platform .
-We are serious about finding live talent
-None of this is theater. Our mission is to find talented traders and put them under our umbrella in live markets, with our capital behind them. Sim is how we identify that talent, and payouts and Active Trade Days are how we measure it.
-Prove you can stay consistent and protect what you make, and you do not stay in sim. You move up. LIVE ELITE is where that pathway leads: real capital, real markets, and payouts with no cap.
+LIVE ELITE minimum withdrawal $250
+Paid via Rise (ACH or crypto)
+How much you can request
+Minimum request From $100 Per cycle, depending on your plan.
+Sim payout cap $25,000 Per trader per SIM round, across all your accounts.
+Lifetime sim cap $150,000 Per trader, across all SIM rounds.
+Plan First cycle From the fourth
+50K Static or End of Day $100 to $1,250 $100 to $2,000
+50K 1-Step $250 to $1,000 $250 to $1,750
+50K Direct to Funded $1,000 to $2,500 $1,000 to $5,000
+Direct to Funded minimums are $500 on 10K and 100K, and $1,000 on 50K and on existing 25K accounts. See every plan and size , or read how the payout cap works .
+When you get paid
+We review sim payout requests every business day and send approved payouts on Mondays and Wednesdays. In the 12 months to December 2026, 95 % of the requests we paid were paid within 7 days.
+Stop trading while a request is pending
+Stop trading that account until you get the approval email. Trading it, or letting it fail, can get the payout denied.
+Eligible Rewards are also covered by our 48-Hour Reward Guarantee , with exceptions.
+Active Trading Days
+On every plan except Fast Track, each payout needs a set number of Active Trading Days: days that clear a minimum profit and a share of your best day. One lucky session is not enough. See what counts on your plan .
+Most plans, first payout 8 days
+Most plans, each one after 10 days
+Direct to Funded 10K 5 days
+Direct to Funded 25K (existing) 10 days
+Direct to Funded 50K 15 days
+Direct to Funded 100K 20 days
+Fast Track works differently. You need 8 days of $100 or more in profit for your first payout and 10 for each one after, and your best day can be at most 30% of your total profit. On the 10K Live Trailing account, each day needs $200 or more.
+Why a payout gets denied
+Usually for a mistake you can avoid. We would rather you know these before you buy:
+Trading the account while a request is pending, or letting it fail
+Using a bot, algo or trade copier we have not approved
+Hedging against yourself on the same or correlated instruments, even if the other side is at another firm
+Giving back 35% or more of your peak profit once you are up 20%, our loss limit rule
+Chasing losses, such as repeatedly averaging down or sizing up after a loss
+Not finishing KYC and Rise verification, or refusing an interview if we ask for one
+Every rule is public in our Help Center and Terms and Conditions .
+Payouts in LIVE ELITE
+Traders we select move to LIVE ELITE , where they trade our real capital, keep 80% of profits and can request a withdrawal every trading day, with no maximum on normal withdrawals. You are considered after 1 Reward, 5 Active Trading Days, or $1,000 in Rewards, whichever comes first.
+Before you say yes or no to LIVE ELITE
+Your sim balance does not become your live balance. You start with a fixed $1,250 to $2,500.
+You have 3 business days to accept. If you decline, we pay 5% of your eligible earnings up to $12,500 plus 2% above that, close your accounts, and you cannot buy or trade an ETF account for two years.
+Exchange and clearing fees are $197 a month per exchange, plus $197 a month for each extra live account, taken from the live account.
 Frequently asked questions
 How much has Elite Trader Funding paid out?
-We have been operating since February 2022 and have paid out over $13 million to more than 13,000 funded traders worldwide. Payouts are processed through Rise (riseworks.io), which supports ACH bank transfers and cryptocurrency withdrawals. You can also see real payouts shared every day by traders in our Discord payout-success channel.
-How do payouts actually work?
-What are Active Trade Days (ATD)?
-How fast do I get paid?
-Is $25,000 really the ceiling?
+Elite Trader Funding has paid out over $13 million since February 2022. More than 13,000 traders have reached a sim-funded account, and 59% of traders paid from sim-funded accounts have been paid more than once, as of December 2026.
+What are the payout rules at Elite Trader Funding?
+To request a payout you need your Active Trading Days and a balance above your safety net, which is your max drawdown plus $100 in realized profit. Fast Track counts days of $100 or more in profit ($200 on the 10K Live Trailing account) instead, and your best day can be at most 30% of your total profit. A payout can never take you below your safety net. Each cycle has a minimum and a maximum that depend on your plan, size and cycle. A 50K Static or End of Day account can request $100 to $1,250 in its first cycle, rising to $2,000 from the fourth. A 50K 1-Step account can request $250 to $1,000, rising to $1,750. Direct to Funded minimums are $500 or $1,000.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can't earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
+What are Active Trading Days?
+Active Trading Days are days that clear a minimum profit and a share of your best day, as set by your plan. Most plans need 8 for your first payout and 10 for each one after. Direct to Funded needs 5, 10, 15 or 20, depending on account size. Fast Track instead needs 8 days of $100 or more in profit ($200 on the 10K Live Trailing account), then 10, with your best day at most 30% of your total profit.
+How long does Elite Trader Funding take to pay out?
+We review sim payout requests every business day and send approved payouts on Mondays and Wednesdays. In the 12 months to December 2026, 95% of the requests we paid were paid within 7 days. In LIVE ELITE you can request a withdrawal every trading day, processed on business days. You are paid through Rise, by ACH or crypto.
+What is the $25,000 payout cap?
+It is the most you can be paid from sim-funded accounts in one SIM round, counted per trader across all your accounts. There is also a $150,000 lifetime sim cap. In LIVE ELITE, normal withdrawals have no maximum.
+Why would a payout be denied?
+Usually for a mistake you can avoid: trading the account while a request is pending, using a bot, algo or trade copier we have not approved, hedging against yourself, breaking the loss limit rule by giving back 35% or more of your peak profit once you are up 20%, chasing losses, or not finishing KYC and Rise verification.
+Does Elite Trader Funding have a consistency rule for payouts?
+Only on Fast Track, where your best day can be at most 30% of your total profit when you request a payout. No other plan caps your best day. Other plans count Active Trading Days instead.
 Can I see real recent payouts?
-Why does ETF care about consistency, not just profit?
-Should I also practice on my own account?
-Start the climb
-Earn your first payout. Then keep earning.
-Every ETF plan leads to the same place: a funded account, real payouts, and a path to live capital. Pick the evaluation that fits how you trade and start proving you can be consistent.
-Browse evaluations
+Yes. The list on this page comes from the same feed as our homepage, and traders share their own payouts in our Discord community.
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -119,6 +123,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -141,7 +146,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -157,7 +162,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

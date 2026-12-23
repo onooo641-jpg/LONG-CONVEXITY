@@ -1,0 +1,113 @@
+Regras e Taxas da TradeDay | Preços, Pagamentos e Limites da Mesa Proprietária de Futuros
+NOVO
+Sem assinatura - pagamento único
+Promoção prorrogada
+60% de desconto + sem taxa de ativação
+00d
+00h
+00m
+00s
+Use o código
+SALE60
+2027-01-01 6:00
+Sobre nós Como funciona Preços Blog Perguntas Frequentes Contato Entrar Obtenha Financiamento
+English
+Português (Brasil)
+Regras e taxas da TradeDay
+A TradeDay é uma mesa proprietária de futuros fundada em 2020 e sediada em Chicago. Você paga uma taxa única por uma conta de avaliação, passa nela ao atingir a meta de lucro dentro das regras e, em seguida, opera uma conta financiada, mantendo até 90% dos lucros. Esta página lista todas as taxas, regras e termos de saque.
+Última atualização: 22 de dezembro de 2026
+Resumo
+Sem assinatura mensal e sem taxa de ativação. Você paga apenas uma vez por avaliação.
+Dois programas: Quick Pay e Fast Pass.
+Quatro tamanhos de conta: US$ 25 mil, US$ 50 mil, US$ 100 mil e US$ 150 mil. As avaliações começam atualmente em US$ 39.
+Saque mínimo de US$ 250. O Quick Pay oferece saques a partir do primeiro dia e sem período de carência.
+A maioria das solicitações de saque é processada em até 24 horas.
+Até 90/10 de divisão de lucros na conta Funded Live.
+Até 50 micro contratos nas contas Quick Pay de $50 mil, $100 mil e $150 mil.
+Opere até 10 contas simultaneamente, contabilizadas em todos os tipos de conta, com até 5 em Funded Sim e 5 em Funded Live.
+Taxas
+Cada avaliação é uma taxa única. Não há assinatura mensal e nem taxa de ativação ao ser aprovado. O CoPilot, uma ferramenta de negociação opcional na área de membros, é uma assinatura separada de $24 por mês. As comissões de negociação são cobradas por lado na taxa da corretora, sem margem de lucro da TradeDay, por exemplo, $2,88 para ES e $0,95 para MES. Contas reais financiadas pagam taxas de dados de mercado profissional da CME de $156 por bolsa ao mês. Não há taxa de redefinição: para tentar novamente uma avaliação reprovada, você compra uma nova.
+Tamanho da conta Programa Drawdown Preço atual
+US$ 25 mil Pagamento Rápido Trailing intraday $39
+US$ 25 mil Pagamento Rápido Fim do dia $49
+US$ 25 mil Fast Pass Fim do dia $69
+US$ 50 mil Pagamento Rápido Trailing intraday $49
+US$ 50 mil Pagamento Rápido Fim do dia $69
+US$ 50 mil Fast Pass Fim do dia $99
+US$ 100 mil Pagamento Rápido Trailing intraday $99
+US$ 100 mil Pagamento Rápido Fim do dia $119
+US$ 100 mil Fast Pass Fim do dia $199
+US$ 150 mil Pagamento Rápido Trailing intraday $159
+US$ 150 mil Pagamento Rápido Fim do dia $176
+US$ 150 mil Fast Pass Fim do dia $290
+Os preços exibidos estão atualizados conforme a data da última atualização e estão sujeitos a alterações.
+Regras de avaliação
+Você é aprovado na avaliação ao atingir a meta de lucro sem violar o drawdown máximo, cumprindo os dias mínimos de operação e a regra de consistência.
+Regra US$ 25 mil US$ 50 mil US$ 100 mil US$ 150 mil
+Meta de lucro $1.500 $3.000 $6.000 $9.000
+Drawdown máximo (trailing) $1.000 $2.000 $3.000 $4.500
+Dias mínimos de operação: 5 no Quick Pay, 3 no Fast Pass.
+Regra de consistência: na avaliação, nenhum dia isolado pode representar mais de 30% do seu lucro total no Quick Pay, ou 45% no Fast Pass. Um dia com lucro maior não causa reprovação: a meta de lucro aumenta para o lucro daquele dia dividido pela porcentagem. As contas Fast Pass Funded Sim abertas a partir de 26 de julho de 2026 também aplicam o limite de 45% ao lucro bruto antes de cada pagamento.
+Tipo de drawdown: trailing (rastreador), e ele para de subir assim que atinge o seu saldo inicial. Na avaliação, as contas Quick Pay são intraday ou final do dia, dependendo da conta que você comprar, e a Fast Pass é final do dia. Uma vez financiado, as contas Quick Pay Funded Sim usam um drawdown intraday, independentemente do tipo de avaliação, e a Fast Pass permanece como final do dia.
+Limite de perda diária e limite de tempo: nenhum. O drawdown máximo é o único limite de perda, e não há limite de tempo para ser aprovado.
+Notícias e posições noturnas: não é permitido operar durante a divulgação de dados de nível 1: FOMC, CPI dos EUA e Payroll (Non-Farm Payrolls) para todos os produtos, além de estoques de EIA e relatórios de safra para os contratos relacionados. As posições abertas são fechadas automaticamente 2 minutos antes de cada divulgação, e as operações são reabertas 2 minutos depois. Você pode operar durante a noite dentro de uma sessão, mas deve fechar todas as posições 10 minutos antes do fechamento do mercado (15:50 CT para a maioria dos produtos CME), para que nada seja mantido após o fechamento ou durante o fim de semana.
+Taxa de aprovação: 36% das avaliações foram aprovadas de janeiro a setembro de 2026.
+Contas financiadas e pagamentos
+Assim que você for aprovado, você opera uma conta financiada e solicita pagamentos dos seus lucros.
+Prazo Pagamento Rápido Fast Pass
+Divisão de lucros 50/50 até US$ 4.000 de lucro líquido, depois 80/20; 90/10 no Funded Live 80/20 no Funded Sim; 90/10 no Funded Live
+Pagamento mínimo US$ 250 US$ 250
+Tempo para o primeiro pagamento Dia um (mínimo de 1 dia) 5 dias lucrativos, não necessariamente consecutivos, cada um acima de US$ 100 a US$ 250, dependendo do tamanho da conta
+Reserva de pagamento Nenhum Nenhum
+Pagamento máximo por ciclo Sem pagamento máximo US$ 750 (US$ 25 mil), US$ 1.500 (US$ 50 mil), US$ 1.875 (US$ 100 mil), US$ 2.250 (US$ 150 mil)
+Tempo de processamento A maioria das solicitações em até 24 horas A maioria das solicitações em até 24 horas
+A divisão 90/10 começa no Funded Live. Quick Pay: cada conta Funded Sim é revisada quando seu lucro bruto (lucro mais pagamentos realizados) atinge US$ 10.000. As operações são pausadas, o lucro acima de US$ 10.000 é removido e, na maioria dos casos, o trader migra para o Funded Live, o que pode levar até 10 dias úteis. Fast Pass: a TradeDay pode migrar um trader que demonstre consistência para o Funded Live antes da sua 5ª solicitação de pagamento. As contas Funded Live estão sujeitas à taxa de dados de mercado listada em Taxas, e traders na Alemanha ou no Canadá (fora de Ontário) podem operar apenas no Funded Sim.
+Os pagamentos são realizados via Riseworks, por transferência bancária (gratuita nos EUA, US$ 15 internacional) ou criptomoedas (US$ 2,50 mais taxas de rede na L1, gratuito na L2). Traders do Funded Sim solicitam o pagamento pelo painel, e traders do Funded Live enviam um e-mail para fundedtrader@tradeday.com . Solicitações feitas antes das 17h30 (horário central dos EUA) são processadas em até 24 horas em dias úteis. O Fast Pass exige 5 dias lucrativos qualificáveis antes de cada solicitação, e cada solicitação é limitada a 50% do saldo da conta, além dos valores acima. Os níveis Quick Pay 50/50 e 80/20 são calculados por conta.
+Limites de posição
+Os limites são definidos pelo tamanho da conta e pelo programa.
+Tamanho da conta Pagamento Rápido Fast Pass (tamanho inicial)
+US$ 25 mil 2 minis ou 20 micros 1 mini
+US$ 50 mil 5 minis ou 50 micros 2 minis
+US$ 100 mil 10 minis ou 50 micros 3 minis
+US$ 150 mil 15 minis ou 50 micros 4 minis
+As contas Fast Pass adicionam um contrato para cada US$ 2.000 de lucro ao final do dia, até o limite de Quick Pay para aquele tamanho de conta. Os micros contam na proporção de 10 para 1 em relação aos minis, até um máximo de 50 micros em qualquer conta, razão pela qual o limite de micros permanece em 50 nas contas maiores.
+Plataformas de negociação
+As contas da TradeDay conectam-se via Tradovate (dados CQG) ou Rithmic, e você escolhe qual usar no checkout. Na Tradovate, você pode usar o Tradovate e o NinjaTrader 8 gratuitamente, ou o TradingView e o Jigsaw com sua própria licença. Na Rithmic, você pode usar o R|Trader Pro e o ATAS gratuitamente, ou o Bookmap, Quantower, MotiveWave, Sierra Chart, Jigsaw e outros com sua própria licença. O NinjaTrader não é compatível com contas Rithmic, e o Bookmap Lite custa US$ 39 por mês, mais os dados de mercado de nível 2.
+Quem pode operar
+Traders na maioria dos países, incluindo Estados Unidos e Reino Unido, podem operar com a TradeDay. Cidadãos e residentes de cerca de 80 países restritos não podem abrir uma conta (a lista completa está na Central de Ajuda ), novos traders da Ucrânia não podem ingressar no momento, e traders na Alemanha ou no Canadá (fora de Ontário) podem operar no Funded Sim, mas não no Funded Live. Traders financiados passam por verificações de KYC e AML com um documento de identidade oficial e comprovante de residência. A idade mínima é de 18 anos.
+Sobre a TradeDay
+Os traders avaliam a TradeDay com nota 4,6 no Trustpilot, e a TradeDay já pagou mais de US$ 18 milhões a traders financiados. As perguntas frequentes são respondidas na página de FAQ da TradeDay e na Central de Ajuda .
+Suporte
+support@tradeday.com Disponível 24/7
+Endereço
+Tradeday LLC
+2º andar, 412 S. Wells
+Chicago, Illinois 60607
+Jurídico
+›
+Regras e Taxas
+›
+Programa de Afiliados
+›
+Termos e Condições
+›
+Política de Privacidade
+›
+Política de Cookies
+›
+Declaração de Acessibilidade
+Siga-nos
+Excelente
+Com base em milhares de avaliações
+4,6
+4,6
+4,8
+© 2026 TradeDay LLC. Todos os direitos reservados. | Termos de Uso: Ao acessar a TradeDay, você concorda com nossos Termos e Condições.
+Produtos Permitidos: Os clientes só podem negociar os produtos permitidos listados em nosso site. A TradeDay reserva-se o direito de atualizar esta lista a qualquer momento.
+‍
+Divulgação de Risco: A negociação de futuros envolve um risco substancial de perda e não é apropriada para todos os investidores. O desempenho passado não é necessariamente indicativo de resultados futuros. O risco de perda na negociação pode ser substancial e você deve considerar cuidadosamente se tal negociação é adequada para você, tendo em vista sua condição financeira.
+‍
+Isenção de Responsabilidade do Desafio de Avaliação: A taxa de aprovação de traders no programa de avaliação foi de 36% entre janeiro de 2026 e junho de 2026. A avaliação é uma simulação realista de negociação sob condições reais de mercado e é difícil de passar, mesmo para traders experientes. Os depoimentos que aparecem neste site podem não ser representativos de outros clientes e não são uma garantia de desempenho ou sucesso futuro.
+Negociação Simulada – Regra 4.41 da CFTC: Programas de negociação simulada ou hipotética estão sujeitos ao fato de serem projetados com o benefício da retrospectiva. Nenhuma representação está sendo feita de que qualquer conta alcançará lucros ou perdas semelhantes aos mostrados.
+Política de Reembolso: Todas as taxas de assinatura não são reembolsáveis, exceto quando exigido por lei. Por favor, revise nossa Política de Reembolso completa em nosso site.
+A TradeDay LLC não está registrada na SEC ou na CFTC como corretora, consultora de investimentos, corretora de futuros (FCM) ou consultora de negociação de commodities.

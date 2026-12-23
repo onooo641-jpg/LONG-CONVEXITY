@@ -1,4 +1,4 @@
-Elite Sim-Funded Account: Fees, Rules, Payouts | Elite Trader Funding
+Elite Sim-Funded Rules, Fees, Payouts | Elite Trader Funding
 Plans
 Resources
 Rewards
@@ -6,172 +6,162 @@ Testimonials
 Blog
 About
 Contact
-Elite Sim-Funded
 The Elite Sim-Funded Account
-The funded tier you unlock when you pass an evaluation. Trade a simulated funded account, keep up to 100% of your profits, and use this stage to prove you can be consistent, because the goal is LIVE ELITE and real capital, not staying in sim forever.
-Account stage: Funded
-The bridge between passing an evaluation and earning real capital.
-Profit split Up to 100%
-Activation From $47 with 3D
-Next tier LIVE ELITE (real capital)
-Passing an evaluation is the entry ticket. The Elite Sim-Funded account is where the real work starts, and where most traders learn the hardest lesson in this business: trading is hard, and staying profitable is harder than getting profitable.
-Account details
-Clear limits. No buried terms.
-Account stage Funded (post-evaluation)
-Profit split Up to 100%
-Payout cap $25,000 total per trader
+The Elite Sim-Funded account is Elite Trader Funding's simulated funded futures account, unlocked by passing an evaluation or buying Direct to Funded. Keep up to 100% of your sim payouts, up to $25,000 per SIM round.
+Browse evaluations See payouts
+of sim payouts kept Up to 100%
+cap per SIM round $ 25,000
+active accounts max 20
+What an Elite account is
+An Elite Sim-Funded account is what you trade after you pass any evaluation, or from day one with Direct to Funded . The account is simulated and the payouts are real: see how payouts work .
+Account stage Sim-funded
+You keep Up to 100% of sim payouts
+Payout cap $25,000 per SIM round
 Lifetime sim cap $150,000
-Activation $87/mo or one-time
+Activation, most plans $87 a month or one-time
 Max active accounts 20
-Goal: move strong traders from sim payouts into LIVE ELITE, where real capital backs real performance.
-What the Elite stage really is
-An Elite Sim-Funded account is the funded tier you reach after passing any ETF evaluation, or by buying Direct to Funded . You trade a simulated funded account, and ETF pays you real money from those sim gains: up to 100% of profits, capped at $25,000 in total sim payouts per trader (the threshold that moves you to LIVE ELITE), with a $150,000 lifetime cap across re-entries.
-But Elite is not the finish line. It is a proving ground. The moment you pass, the goal quietly changes. You are no longer chasing a pass target. You are being watched to see whether you can do the much harder thing: stay consistent, protect what you have made, and grow an account the way a professional would. The rules on this page are built around that one question.
-Passing changes the psychology
-Almost every trader is surprised by how different the Elite stage feels. In an evaluation you are loose, because there is nothing real on the line yet, so you trade freely. The instant you are funded and a payout is within reach, the pressure flips. You start protecting profit instead of pursuing it, hesitating on good setups, and feeling losses you would have shrugged off a week earlier.
-That shift is the point. The skills that pass an evaluation are not the same skills that hold up in live markets, where it is ETF's real capital at risk. The Elite stage exists to surface that gap while the money is still simulated, so the lesson costs you a sim account, not a live one. Use it that way: treat the sim balance like it is real, because soon it will be.
+Sim payouts are capped because the sim stage exists to find traders for live markets. We honor approved Rewards under our Terms . In LIVE ELITE , you trade our real capital.
 Keep your Elite account active
-Three ways to keep your funded account live. Pick the one that fits how you trade. Even an account you won for free still needs to be activated.
-Best value
-Double Down Deal (3D)
-From $47
-Add the 3D add-on at checkout on the normally $87/mo activation.
-Pay for two months at a discount and three months are covered, a $174 saving.
-Among the lowest activation fees in the industry.
-Learn how 3D works
-Flexible
+Most plans have an activation fee once you pass, even on an account you won for free. Direct to Funded has none.
+Pay monthly
 Monthly activation
-$87 / month
-Available on every Elite Sim-Funded account.
-Keep paying $87 each month to keep the account active.
-Switch to one-time activation any time from your Trader Dashboard.
-Lifetime
+$87 a month
+For 1-Step, Static, End of Day, Diamond Hands and Fast Track.
+Fast Track includes the first funded month, then it is $87 a month.
+Except on Fast Track, you can switch to the one-time fee later.
+Pay once
 One-time activation
 From $177
-Pay once for a fixed lifetime fee and never pay monthly again.
-Price depends on size and plan: 1-Step 50K $177, 100K $247, 100K Diamond Hands $307.
-Fast Track evaluations are not eligible for one-time activation.
-Quick decision guide
-Want the lowest fees and plan a few months ahead? Use the Double Down Deal (3D).
-Want flexibility with no commitment? Pay $87 month to month.
-Want to stop paying monthly for good? Choose one-time activation.
-Pricing changes with promotions. See the full breakdown of Elite account fees for the one-time activation table by size and plan.
-Minimum balance & the safety net
-Two numbers govern when an Elite account breaches. Your minimum balance is the lowest equity allowed before a breach. Your safety net is your drawdown amount + $100 in profit. Reach it and your minimum balance locks at that higher level, with your original drawdown removed for payout eligibility. Hitting the safety net early is the single best thing you can do to make an account durable.
-Rule Minimum balance Safety net
-10K $10,100 $11,100
-25K $25,100 $26,600
+One fee instead of the monthly charge, never both.
+Price depends on plan and size: 1-Step 50K $177, 1-Step 100K $247, 100K Diamond Hands $307.
+Not available on Fast Track.
+Add-on
+Double Down Deal (3D)
+First month from $47
+$47 covers your first month when you add it with your evaluation.
+$174 covers three months when you add it at activation, an $87 saving.
+After that it is $87 a month. Not available on Fast Track.
+How 3D works
+Rithmic adds $45 a month per account, and professional traders pay $128 per exchange. See the full breakdown of Elite account fees .
+Minimum balance and the safety net
+Your minimum balance is the lowest your account can go before it fails. Your safety net is your max drawdown plus $100 in realized profit. You need to be above it to request a payout.
+Account size Minimum balance once locked Safety net
 50K $50,100 $52,100
 100K $100,100 $103,100
-250K $250,100 $256,600
-A representative set of standard sizes is shown above. Static, End of Day, and Diamond Hands variants have their own figures. See the safety net requirements help article for the complete table.
+150K $150,100 $155,100
+These are 1-Step sizes. Other plans have their own figures: see safety net requirements .
 Worked example: reaching the safety net
-Take a 50K account with a $2,000 drawdown. Your minimum balance is $50,100 and your safety net is $52,100. While you build, the drawdown trails behind your equity. The moment your account value touches $52,100, the floor locks at $50,100 and the original drawdown is gone.
-Account value Drawdown floor Safety net Starting balance
-The drawdown style depends on the plan you passed. This example uses a trailing drawdown. The takeaway is the same on every plan: earn the drawdown + $100 and the floor stops moving against you.
-The loss limit rule, and why it exists
-This is the rule that catches the most Elite traders off guard. Until you are up 20%, your normal drawdown applies. Once you cross 20% profit, the loss limit takes over as your primary risk parameter: give back more than 35% of your accumulated profit from that point and ETF can remove the account from the Elite Sim program. It is assessed when you request a payout and during routine risk audits, and triggering it costs you LIVE ELITE eligibility.
-Elite trader funding loss limit
-20% profit threshold
-35% accumulated profit rule
-When it starts 20% profit The rule activates once your account reaches 20% profit.
-What it measures Profit giveback The limit is based on accumulated profit, not your current dashboard balance.
-Trigger point Over 35% Giving back more than 35% of accumulated profit can trigger the rule.
-Simple formula
-Loss-limit floor = account starting balance + 65% of accumulated profit
-That means once the rule is active, you can keep 65% of your earned profit protected while risking up to 35%.
+Take a 50K 1-Step account with a $2,000 drawdown. Your minimum balance starts at $48,000 and trails up as your balance hits new highs, open profit included. Once you have $2,100 in realized profit, a $52,100 balance, it locks at $50,100 and stops trailing.
+Account value Minimum balance Safety net Starting balance
+How it moves depends on your plan. On Static plans the minimum balance never moves.
+The loss limit rule
+Once your account is up 20%, giving back 35% or more of your peak profit, open profit included, breaks the rule. It can happen intraday, in one session or over the life of the account. The account can be removed from the Elite Sim program and you lose LIVE ELITE eligibility.
+When it starts Up 20% Until then, your normal drawdown applies.
+What it measures Peak profit Your highest balance minus your starting balance.
+What breaks it 35% or more Even if you are still inside your drawdown.
 Worked example: $100,000 account
-Grow a $100,000 account to $120,000 and the rule activates (20% profit reached). Push on so accumulated profit reaches $50,000 and your loss-limit floor sits at $132,500. The limit is calculated from your total profit earned (the Payout Adjustment column on your dashboard), not your current cash balance, so payouts do not reset it.
-1 Reach 20% profit $100,000 → $120,000 Loss limit rule activates.
-2 Build accumulated profit $100,000 → $150,000 $50,000 total profit earned.
-3 Protect the floor Floor: $132,500 A drop below this triggers the rule.
-Why it exists
-It is not designed to stop payouts. It exists because LIVE ELITE uses real capital, and profitable traders need to show they can protect gains. Full loss limit details .
-How the Elite account works
-The core rules of the Elite stage in one place. Each one is also a consistency test: they reward the habits ETF wants to see before handing over real capital.
+Step 1
+Reach 20% profit
+$100,000 grows to $120,000. The loss limit rule now applies.
+Step 2
+Set a new peak
+$100,000 grows to $150,000, open profit included. Peak profit is $50,000.
+Step 3
+Stay above $132,500
+Falling to $132,500 or lower gives back 35% of the peak and breaks the rule.
+Payouts do not reset it
+The rule uses the total profit you have earned, shown in the Reward Adjustment column on your dashboard, not your current balance. It exists because LIVE ELITE uses our real capital, and we need to see that you can protect gains. Full loss limit details .
+Elite account rules
+Payouts also need Active Trading Days : on most plans, 8 for your first payout and 10 for each one after.
 Risk rule
 Loss limit rule
-After 20% profit, giving back more than 35% of accumulated profit can remove LIVE ELITE eligibility.
-Checked at payout requests and routine risk audits.
-View loss limit details
+Once you are up 20%, giving back 35% or more of your peak profit, open profit included, breaks the rule. It can cost you the account and LIVE ELITE eligibility.
+Checked at payout requests and in routine risk audits.
+Loss limit details
 Drawdown
-Minimum balance & safety net
-Minimum balance is the lowest equity allowed. Earn your drawdown plus $100 in profit and it locks at that higher level. The safety net is a buffer above it.
-Protect the floor before pushing size.
-View safety net rules
+Minimum balance and safety net
+Your minimum balance is the lowest your account can go. Your safety net is your max drawdown plus $100 in realized profit, and you need to be above it to request a payout.
+A payout can never take you below your safety net.
+Safety net by plan and size
 Positions
 Maximum positions
-1 mini equals 1 position. 10 micros equal 1 position, so 20 micros count as 2 positions.
-Going over the limit can close the account.
-View position limits
+1 mini or 10 micros count as 1 position, so 20 micros count as 2. On Direct to Funded, each micro counts as 1 position.
+Going over the limit forfeits profits and closes the account.
+Position limits
 Activity
-30-day login & weekly trade
-Log in at least every 30 days and place one valid trade per account each calendar week.
-Email support before medical or travel gaps.
-View activity rules
+Log in monthly, trade weekly
+Log in at least every 30 days and place one genuine trade per account each calendar week.
+Cannot trade one week? Request a break with the trading-break form first.
+Activity rules and break form
 Accounts
 Up to 20 active Elite accounts
-Most traders can hold up to 20 active Elite Sim-Funded accounts per trader.
+You can hold up to 20 active Elite Sim-Funded accounts at once.
 At most 5 of the 20 can be Direct to Funded.
-View account limit rules
+Account limits
 Resets
-Resets without re-passing
-Eligible failed accounts can reset up to 3 times before renewal and keep trading toward payout.
-Applies only to eligible account types.
-View reset rules
-Running multiple Elite accounts
-You can hold several Elite Sim-Funded accounts at once, up to 20. That is more than extra capacity. It is a deliberate test of scale: can you stay consistent across an array of accounts at the same time, when each one tugs at your attention and your emotions in a different direction?
-Managing one account well is a skill. Managing several with the same discipline (not over-trading the ones that are down, not getting reckless with the ones that are up) is a different skill entirely, and it is exactly the kind of evenness ETF looks for in a trader who is ready for live markets. Treat extra accounts as a way to prove you scale calmly, not as a way to take on more risk.
+Reset without passing again
+Reset a failed account for a fee and skip the evaluation. There is no limit on the number of resets.
+Reset before your next renewal date.
+Reset rules
 What you'll like, and what to watch out for
 Pros
-Keep up to 100% of your simulated profits, up to $25,000 in total sim payouts per trader
-You are already funded, with no pass-deadline pressure, just trade toward payouts
-Industry-low activation fees, from $47 with the Double Down Deal
-Reset a failed account up to 3 times without re-passing an evaluation
-A clear, monitored path to LIVE ELITE and real capital
+Keep up to 100% of your sim payouts, up to $25,000 per SIM round
+You are already funded: no profit target left to pass
+Choose monthly or one-time activation on most plans
+Unlimited paid resets on a failed account, without another evaluation
+We select LIVE ELITE traders, who trade our real capital, from this stage
 Cons
-An activation fee is required to keep the account active ($87/mo or one-time)
-The loss limit rule kicks in after 20% profit, so protect your gains or lose the account
-Log in every 30 days and trade every calendar week or the account is disabled
-Active Elite Sim-Funded accounts are capped at 20 per trader
-Exceeding position limits forfeits profits and permanently closes the account
+Most plans have an activation fee: $87 a month, or one-time from $177
+Once you are up 20%, giving back 35% or more of your peak profit can cost you the account
+Miss a 30-day login or a week of trading without an approved break and the account can be closed
+Going over the position limit forfeits profits and closes the account
+If we offer you LIVE ELITE and you decline, we pay a small part of your earnings and you cannot buy or trade an ETF account for two years
 Elite Sim-Funded vs LIVE ELITE
-Elite Sim-Funded is the proving ground. LIVE ELITE is the destination: real capital, in real markets, where ETF makes money only when you do.
+You're considered for LIVE ELITE once you reach 1 Reward, 5 Active Trading Days, or $1,000 in Rewards, whichever comes first, counted per trader, not per account. We can also move you at any time.
 Rule Elite Sim-Funded LIVE ELITE
-Capital Simulated funded environment with real payouts from sim gains. Real capital in live markets, traded on the CME.
-Profit split Up to 100% of simulated profits. 80% to you, 20% to ETF.
-Payout cap Up to $25,000 in total sim payouts per trader. That is the cap that moves you to Live. Per-cycle maximums are smaller and depend on plan. $150,000 lifetime sim cap across re-entries. Uncapped.
-Payout timing Per payout cycle once you are eligible. A 48-hour guarantee covers approval of eligible Rewards and the start of eligible LIVE ELITE transitions, with exceptions (see the Terms). Request a withdrawal every trading day; processed on business days.
-Activation fee Yes: $87/mo or a one-time fee. Not applicable.
-How you get there Pass an evaluation, or buy Direct to Funded. Considered at 1 Reward, 5 Active Trading Days, or $1,000 in Rewards, whichever comes first. ETF may also move you at any time.
-ETF monitors traders across every account type to find the ones ready for live markets. You're considered for LIVE ELITE once you reach 1 Reward, 5 Active Trading Days, or $1,000 in Rewards, whichever comes first, counted per trader, not per account. ETF also reserves the right to move you up at any time.
-Don't aim to stay in sim
-The single most important thing to understand about the Elite stage: it is a means, not an end. ETF is not built for traders who want to collect sim payouts forever, because paying real money out of simulated gains is not sustainable for any business, and they say so plainly.
-Use the Elite account the way it is meant to be used. Push yourself to be consistent. Protect your profits. Manage your accounts like a professional under pressure. Do that, and you stop being someone who got lucky in a simulator and become someone ETF wants to back with real money in live markets, which is the entire point.
+Capital Simulated Real
+You keep Up to 100% of sim payouts, up to the sim cap 80% of profits
+Cap $25,000 per SIM round, $150,000 lifetime No maximum on normal withdrawals
+Request Once per payout cycle Every trading day
+Fees $87 a month or one-time on most plans $197 a month per exchange
+How you get in Pass an evaluation, or buy Direct to Funded We select you
+Before you say yes or no to LIVE ELITE
+Your sim balance does not become your live balance. You start with a fixed $1,250 to $2,500.
+You have 3 business days to accept. If you decline, we pay 5% of your eligible earnings up to $12,500 plus 2% above that, close your accounts, and you cannot buy or trade an ETF account for two years.
+Exchange and clearing fees are $197 a month per exchange, plus $197 a month for each extra live account, taken from the live account.
+Read how LIVE ELITE works before you start.
 Frequently asked questions
 What is an Elite Sim-Funded account?
-It is the funded tier you unlock after passing an Elite Trader Funding evaluation (or by buying Direct to Funded). You trade a simulated funded account and earn real payouts from those sim gains, keeping up to 100% of profits, capped at $25,000 in total sim payouts per trader (the threshold that moves you to LIVE ELITE), with a $150,000 lifetime cap across re-entries. It is not an evaluation; it is what comes after you pass.
+It is Elite Trader Funding's simulated funded account, which you unlock by passing an evaluation or buying Direct to Funded. You trade simulated money and can request real payouts, keeping up to 100% of them, up to $25,000 per trader per SIM round and $150,000 lifetime.
+Is Elite Trader Funding sim funded?
+Yes, at first. Evaluations and Elite Sim-Funded accounts are simulated, and payouts from Elite accounts are paid in real money. Traders we select move to LIVE ELITE, where they trade our real capital in live markets and keep 80% of profits.
 How do I get an Elite Sim-Funded account?
-How much does it cost to keep my Elite account active?
+Pass a 1-Step, Static, End of Day, Diamond Hands or Fast Track evaluation and activate the funded account. Or buy Direct to Funded, which skips the evaluation.
+What is the Elite Trader Funding activation fee?
+It is $87 a month, or a one-time fee from $177, on 1-Step, Static, End of Day and Diamond Hands. You pay one or the other, never both. Fast Track includes the first funded month, then it is $87 a month with no one-time option. Direct to Funded has no activation fee. The Double Down Deal add-on covers your first month for $47 when you add it with your evaluation, except on Fast Track. Rithmic adds $45 a month per account, and professional traders pay $128 per exchange.
 What are the minimum balance and the safety net?
+The minimum balance is the lowest your account can go before it fails. The safety net is your max drawdown plus $100 in realized profit. On a 50K 1-Step account with a $2,000 drawdown, the minimum balance starts at $48,000 and trails up. Once you have $2,100 in realized profit, a $52,100 balance, it locks at $50,100 and stops trailing. On Static plans it never moves.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can't earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
 What is the loss limit rule?
+Once your account is up 20%, giving back 35% or more of your peak profit, open profit included, breaks the rule. It can happen intraday, in one session or over the life of the account. The account can be removed from the Elite Sim program and you lose LIVE ELITE eligibility. For example, if a $100,000 account peaks at $150,000, falling to $132,500 or lower triggers it.
 How many Elite accounts can I have at once?
+Up to 20 active Elite Sim-Funded accounts per trader. At most 5 of them can be Direct to Funded.
 Can I reset a failed Elite account?
-Why does ETF want to move me to LIVE ELITE?
-Get funded
-Pass an evaluation. Earn your Elite seat.
-Every ETF plan leads to the same place: a funded Elite Sim-Funded account, and a real shot at LIVE ELITE. Pick the evaluation that fits how you trade and start the climb.
-Browse evaluations
+Yes, as many times as you need, Direct to Funded included. Each reset has a fee and must be done before your next renewal date. You skip the evaluation and start again as sim-funded. Resets are final and non-refundable. Failed accounts from evaluations bought before September 17, 2025 cannot be reset.
+Why would you move me to LIVE ELITE?
+Sim payouts are capped because the sim stage exists to find traders for live markets. We honor approved Rewards under our Terms. In LIVE ELITE you trade our real capital, keep 80% of profits and can request a withdrawal every trading day. We consider you after 1 Reward, 5 Active Trading Days, or $1,000 in Rewards, whichever comes first, and can move you at any time. You have 3 business days to accept. If you decline, we pay 5% of your eligible earnings up to $12,500 plus 2% above that, close your accounts, and you cannot buy or trade an ETF account for two years.
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -204,6 +194,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -226,7 +217,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -242,7 +233,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

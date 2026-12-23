@@ -26,7 +26,7 @@ Payout Information
 Topstep Payout Policy
 Topstep Payout Policy
 You earned it. Here's how to get paid.
-Updated over a month ago
+Updated today
 Table of contents
 Topstep's Payout policy is one of the best in the game — and it's built for Traders who put in the work. Stack 30 winning days in your Live Funded Account® and you unlock daily access to up to 100% of your profits. Put in the reps. The Payouts follow.
 The Basics
@@ -167,6 +167,7 @@ Wire
 International
 5-10 business days
 $30
+Note: ACH payouts are available exclusively to U.S. traders with U.S.-based bank accounts. Non-U.S. traders cannot use ACH even if they have a U.S. bank account. For wire transfers, non-U.S. traders must use a bank account held outside the United States and ensure accurate bank details, including SWIFT/BIC codes, routing numbers, and account numbers.
 * If requested by 12 pm CT
 **Please note: No Topstep fee for Aeropay, but your bank or those services may charge their own fees. Processing times are estimates and exclude weekends and holidays. Internal approval can take 1-3 business days.
 ​ Example (ACH, $500 request): $500 minus $50 (10% split) minus $30 (processing fee) = $420 received
@@ -195,7 +196,7 @@ Payout Policy requirements (outlined above)
 Prohibited Conduct , Terms of Use , and Professional Behavior
 Prohibited Trading Strategies
 What tax forms are required?
-W-9 for US persons, W-8BEN for non-US persons. Submitted as part of the Payout request process.
+W-9 for US persons, W-8BEN for non-US persons. Submitted as part of the Payout request process. Forms must be completed using English characters only. Forms containing non-English characters will be rejected and must be resubmitted. Use the email address associated with your Topstep profile when submitting forms.
 Can my Payout go to a third-party bank account?
 No. Payouts can only be sent to a bank account in your own name.
 Can I get a bank verification letter from Topstep?
@@ -219,6 +220,8 @@ Will I still get my Payout if I hit the MLL after requesting?
 Yes. Once the Payout amount has been deducted from your balance, hitting the MLL won't affect it.
 What happens to copy trading during a Payout?
 Your copy-trading connection is automatically disabled while a Payout processes. Once the deduction is complete and your balance updates, you must manually re-enable it.
+What happens if a payout is returned due to incorrect bank details?
+If a Payout fails due to incorrect bank details, you’ll receive an email and be able to update your banking information from your dashboard.
 How do Payouts work across multiple XFAs?
 Each XFA follows its own Payout Policy independently. Requests from one account don't affect another.
 Does profit from the previous cycle carry over?

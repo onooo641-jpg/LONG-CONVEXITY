@@ -75,7 +75,7 @@ Direct Funding
 Help Center › Choose a Funding Program › Direct Funding
 Direct Funding
 Everything you need to know about the Direct Funding Program
-Created 23 July 2026 · Updated 4 November 2026
+Created 23 July 2026 · Updated 22 December 2026
 The Direct Funding program is a no-evaluation funding program that provides instant access to fully funded capital from day one.
 Key Features:
 Real funding from the start — no simulation or test. (Skip the Challenge Phases).
@@ -83,10 +83,10 @@ Fully Funded from Day One — Bypass the initial scaling phase and start directl
 Example: Starting Balance is $40,000 → Start trading with the full $40,000 immediately at Level 2 → Receive a 70% Profit Share from your first payout.
 🔷 Direct Funding
 Ask about this
-Start directly at Level 2 (Fully Funded) of the Direct Funding Scaling Plans. You have the ability to withdraw payouts on demand without waiting to reach the profit target.
+Start directly at Level 2 (Fully Funded) of the Direct Funding Scaling Plans. You can request your first payout on demand after 5 profitable trading days, without waiting to reach the profit target.
 Direct Funding
 Starting Level From Level 2 (Fully Funded)
-Payout on Demand From Day 1
+First Payout on Demand After 5 profitable trading days
 Profit Share 70% on Level 2,
 80% from Level 3,
 90% on the Bronze Level,
@@ -130,7 +130,7 @@ A Minimum of 2% net profit or $100 (whichever is higher).
 Subsequent payouts
 Ask about this
 Standard Funded Trader:
-Bi-Weekly:
+Twice a month:
 On the 14/15th day of each calendar month.
 On the last 5 days of each calendar month.
 VIP Funded Trader :

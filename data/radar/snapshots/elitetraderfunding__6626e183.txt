@@ -101,26 +101,34 @@ Frequently asked questions
 What is a trailing drawdown?
 A trailing drawdown is a maximum loss limit that moves up as your account grows. Instead of a fixed stop-out number, the floor "trails" a high-water mark a set dollar amount below it. As your account makes new highs, the floor ratchets up with them, but it never moves back down. The two things that vary between plans are what high-water mark the floor trails (your highest intraday equity, or only your realized closing balance) and whether it trails at all.
 How is live trailing different from end-of-day and static drawdown?
+Live trailing drawdown trails your highest unrealized profit, so a spike on an open trade pushes the floor up, and giving that profit back can fail the account before you ever close the position. End-of-day drawdown only moves at session close, on realized profit, so intraday spikes are ignored (EOD adds a hard daily loss limit instead). Static drawdown does not move at all, so the floor is fixed for the life of the account. Switch between the three modes in the calculator above and the same trades produce three completely different floors.
 What is the trailing drawdown on a 100K account at ETF?
+On a 100K 1-Step (Live Trailing) account the maximum drawdown is $3,000, so the account opens with a floor at $97,000 that trails your highest unrealized equity. On a 100K End of Day account the drawdown is $3,500 with a $2,200 daily loss limit, and the floor only moves on realized closing highs. Static drawdown is not offered at 100K. It tops out at the 50K size ($2,000 fixed drawdown). The calculator defaults to the 100K Live Trailing settings.
 Does a trailing drawdown ever move back down?
+No. The floor only ever ratchets up. Once a new high pushes it higher, it stays there even if your balance falls back. That is the single most important thing to understand about trailing drawdowns: a big intraday spike that you give back permanently raises the bar you have to stay above, on a live trailing plan. The calculator shows this with the red floor line, which steps up but never steps down.
 What is the safety net, and when does the floor stop trailing?
+The safety net is your maximum drawdown plus $100 in realized profit. Once you have banked that much, the trailing drawdown locks permanently at your starting balance plus $100 and stops trailing, so the rest of your run can no longer drag the floor higher. Toggle "Lock the floor at the safety net" in the calculator to see the floor go flat at that point. On a static plan, reaching the safety net removes the drawdown entirely for payout eligibility. On a Direct to Funded account this lock is automatic. The moment you clear the safety net the End-of-Day floor freezes, no toggle required.
 How does the calculator handle Direct to Funded (DTF) accounts?
+Direct to Funded skips the evaluation (you start in a funded account) so there is no profit target to pass. The milestone is the safety net: maximum drawdown plus $100 in realized profit. DTF uses an End-of-Day drawdown on the 10K ($1,500) and 50K ($5,000) and a Static drawdown on the 100K ($5,000), and it carries no daily loss limit. Once you clear the safety net, an End-of-Day floor locks permanently at your starting balance plus $100 and you can request payouts up to your cycle cap. Select Direct to Funded in the calculator and the floor behaves differently at each size.
 Why do most traders blow live trailing accounts?
+They treat open profit as free profit. They watch an open position run to +$2,500, the floor climbs to chase it, then the trade gives most of it back, and the floor that climbed does not climb back down. On the next normal pullback they are already below a floor that a temporary spike created. Load the "Spike & give back" scenario in the calculator to see exactly how it happens, and notice that the identical trades survive on End of Day and Static.
 Is this calculator exactly how my account is measured?
+It is an illustrative, day-resolution model built on ETF’s published plan sizes. Real accounts are evaluated tick-by-tick and can involve rules this tool does not model. Use it to build intuition for how each drawdown type behaves, then confirm your account’s exact thresholds in your Trader Dashboard.
 Pick your plan
 Choose the floor that fits how you trade.
 Now that you can see how each drawdown moves, pick the evaluation that matches your style, and trade against a floor you actually understand.
 Browse evaluations
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -153,6 +161,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -175,7 +184,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -191,7 +200,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

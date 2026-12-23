@@ -1,11 +1,11 @@
 Verbotene Handelspraktiken und Handelsbeschränkungen | Audacity Capital
-Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis. Kode: XMAS Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis.
-Kode: XMAS Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis.
-Kode: XMAS Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis.
-Kode: XMAS Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis.
-Kode: XMAS Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis.
-Kode: XMAS Weihnachtsangebot — 20 % RABATT auf alle Programme. Bei ausgewählten Challenges gibt es beim Kauf einer Challenge eine weitere gratis.
-Kode: XMAS
+Wir feiern 14 Jahre, 14% Rabatt Für alle Programme Kode: 14th Wir feiern 14 Jahre, 14% Rabatt Für alle Programme
+Kode: 14th Wir feiern 14 Jahre, 14% Rabatt Für alle Programme
+Kode: 14th Wir feiern 14 Jahre, 14% Rabatt Für alle Programme
+Kode: 14th Wir feiern 14 Jahre, 14% Rabatt Für alle Programme
+Kode: 14th Wir feiern 14 Jahre, 14% Rabatt Für alle Programme
+Kode: 14th Wir feiern 14 Jahre, 14% Rabatt Für alle Programme
+Kode: 14th
 🎓 Treten Sie der Trader University bei
 Über
 Finanzierung
@@ -16,7 +16,7 @@ Ressourcen
 DE English Türkçe Español Français Italiano Português Deutsch Filippino Русский العربية हिन्दी 日本語
 Einloggen
 Vollständiger Leitfaden zu verbotenen Handelspraktiken
-Bei Audacity Capital wird von Händlern erwartet, dass sie unabhängige, fundierte Handelsentscheidungen treffen und verantwortungsbewusst mit Risiken umgehen. Um ein faires und konsistentes Handelsumfeld zu fördern, sind die folgenden Praktiken verboten. In diesem Leitfaden wird jede Einschränkung erklärt, warum sie gilt und wie man gängige Beispiele erkennt.
+Bei AudaCity Capital wird von Händlern erwartet, dass sie unabhängige, fundierte Handelsentscheidungen treffen und verantwortungsbewusst mit Risiken umgehen. Um ein faires und konsistentes Handelsumfeld zu fördern, sind die folgenden Praktiken verboten. In diesem Leitfaden wird jede Einschränkung erklärt, warum sie gilt und wie man gängige Beispiele erkennt.
 Wenn Sie sich nicht sicher sind, ob eine Handelsstrategie oder ein automatisiertes Tool zulässig ist, wenden Sie sich an unser Support-Team, bevor Sie es auf Ihrem Konto verwenden.
 Beschreibung
 Hochfrequenzhandel (HFT)
@@ -78,7 +78,7 @@ Nach einem verlorenen Goldhandel geht ein Händler wiederholt in dieselbe Richtu
 Wichtige Klarstellung Das Verbot betrifft eine durch Verluste verursachte Erhöhung der Exposition. Wenn eine Strategie als „geplant“ bezeichnet wird, ist eine Erhöhung im Martingal-Stil nach einem Verlust nicht ausgeschlossen.
 Einsatz von Expertenberatern (EAs) von Drittanbietern
 Was es ist: Verwenden Sie einen Expert Advisor (EA), einen Handelsbot oder einen automatisierten Handelsalgorithmus, den Sie nicht persönlich entwickelt haben. Dazu gehören kommerziell gekaufte EAs, gemietete EAs, heruntergeladene Bots, gemeinsam genutzte Algorithmen oder automatisierte Handelssysteme, die von einer anderen Person oder einem anderen Unternehmen erstellt wurden.
-Warum es nicht erlaubt ist: Bei Audacity Capital dürfen Händler nur EAs verwenden, die sie persönlich entwickelt haben. Dies stellt sicher, dass Händler die volle Verantwortung und Kontrolle über ihre Handelsstrategien behalten und dass ihre Handelsaktivitäten ihre eigenen Handelsentscheidungen und -methoden widerspiegeln.
+Warum es nicht erlaubt ist: Bei AudaCity Capital dürfen Händler nur EAs verwenden, die sie persönlich entwickelt haben. Dies stellt sicher, dass Händler die volle Verantwortung und Kontrolle über ihre Handelsstrategien behalten und dass ihre Handelsaktivitäten ihre eigenen Handelsentscheidungen und -methoden widerspiegeln.
 Kommerziell verkaufte EAs, von Drittanbietern codierte EAs, signalbasierte Handelsbots oder jegliche automatisierte Handelssoftware, die aus externen Quellen bezogen wurde, sind nicht zulässig, unabhängig davon, ob die Software kostenlos oder kostenpflichtig ist.
 Beispiele für verbotene Aktivitäten:
 Du kaufst einen EA auf einem Online-Marktplatz oder einem Drittanbieter und verwendest ihn für dein Konto.
@@ -88,7 +88,7 @@ Verwendung gemieteter, gemeinsam genutzter oder abonnementbasierter automatisier
 Betrieb eines EA, das Trades auf der Grundlage von Signalen oder Strategien ausführt, die von einem externen Dienst oder Dritten bereitgestellt werden.
 Verwenden Sie einen EA, der von einem anderen Händler, Freund, Entwickler oder einer Handelsgruppe entwickelt wurde, unabhängig davon, ob Sie dafür bezahlt haben.
 Beispiel: Ein Händler kauft einen kommerziell erhältlichen Scalping-EA von einer Website eines Drittanbieters und installiert ihn auf seinem Konto mit Guthaben. Obwohl der Händler die Software persönlich bedient und ihre Einstellungen kontrolliert, wurde der EA nicht von ihm entwickelt. Daher verstößt seine Verwendung gegen diese Regel.
-Was ist erlaubt? Händler können ihre eigenen, persönlich entwickelten EAs verwenden, sofern die EA alle anderen Handelsregeln und verbotenen Handelspraktiken von Audacity Capital einhält. Die Tatsache, dass ein EA persönlich entwickelt wurde, befreit ihn nicht von Beschränkungen in Bezug auf verbotene Strategien oder Handelsverhalten.
+Was ist erlaubt? Händler können ihre eigenen, persönlich entwickelten EAs verwenden, sofern die EA alle anderen Handelsregeln und verbotenen Handelspraktiken von AudaCity Capital einhält. Die Tatsache, dass ein EA persönlich entwickelt wurde, befreit ihn nicht von Beschränkungen in Bezug auf verbotene Strategien oder Handelsverhalten.
 Durchschnittsberechnung der Dollarkosten (DCA)
 Was es ist Eine bestehende Verlustposition wird erhöht, wenn sich der Kurs gegenüber dem ursprünglichen Eintrag weiter bewegt, unabhängig davon, ob die hinzugefügten Positionen dieselben oder unterschiedliche Losgrößen verwenden, in der Hoffnung auf eine Umkehrung.
 Warum ist es nicht erlaubt Das zusätzliche Risiko, eine Position zu verlieren, erhöht das Verlustrisiko, wenn der Markt nicht umkehrt, und kann die Hoffnung auf einen definierten Ausstiegsplan ersetzen.
@@ -171,7 +171,7 @@ Ein Trader legt kurz vor dem Wochenschluss ausstehende Orders fest, um bei Wiede
 Wichtige Klarstellung Eine Position über das Wochenende offen zu halten, wird nicht automatisch als verboten bezeichnet. Die Regel zielt auf die vorsätzliche Ausnutzung von Lücken ab. Nach einer Überprüfung können festgestellte Verstöße zur Entfernung der damit verbundenen Gewinne, zur Ablehnung von Auszahlungen oder zur Kündigung des Kontos führen.
 Single-Directional-Wetten
 Singledirektionale Wetten beziehen sich auf ein Handelsverhalten, bei dem sich ein Händler übermäßig auf eine Marktrichtung oder eine bestimmte Handelsidee verlässt, was zu einem konzentrierten Engagement oder einer Handelsleistung führt, die unverhältnismäßig stark von einer einzelnen Marktbewegung abhängt.
-Audacity Capital ist sich bewusst, dass Händler aufgrund ihrer individuellen Strategien möglicherweise eine Richtungsneigung haben. Handelsentscheidungen müssen jedoch strukturiert und diszipliniert bleiben und durch ein angemessenes Risikomanagement unterstützt werden.
+AudaCity Capital ist sich bewusst, dass Händler aufgrund ihrer individuellen Strategien möglicherweise eine Richtungsneigung haben. Handelsentscheidungen müssen jedoch strukturiert und diszipliniert bleiben und durch ein angemessenes Risikomanagement unterstützt werden.
 Warum wir dieses Verhalten überwachen
 Wenn Sie sich zu sehr auf eine Marktrichtung verlassen, kann dies zu einem konzentrierten Engagement führen und die Gesamtleistung eines Kontos von einer Bewegung auf dem Binnenmarkt abhängig machen.
 Unser Ziel ist es nicht, legitime Handelsstrategien oder richtungsweisende Marktüberzeugungen einzuschränken. Stattdessen wollen wir sicherstellen, dass Händler verantwortungsbewusst Risiken eingehen, strukturierte Handelsentscheidungen treffen und nachhaltige Risikomanagementpraktiken an den Tag legen.
@@ -180,11 +180,11 @@ Während der Phase „Herausforderung“ und „Verifizierung“ erhalten Trader
 Wenn ein Trader beispielsweise nach Erhalt einer Warnung weiterhin mehrere Positionen in dieselbe Richtung aufbaut, kann bei Erreichen der Finanzierungsphase eine maximale Risikobegrenzung von 1% pro Trade gelten. Ein anhaltendes ähnliches Verhalten trotz der Warnung und Beschränkung kann zu weiteren Maßnahmen, einschließlich der Kündigung des Kontos, führen.
 Bei FTP-Konten können Händler, die für Single-Directional-Wetten identifiziert wurden, direkt der strengeren Regel für das Risiko pro Trade von 1% unterliegen.
 Händler können ihren Ansatz verbessern, indem sie ein kontrolliertes Marktrisiko aufrechterhalten, sicherstellen, dass die Positionen durch klare Handelsgrundlagen gestützt werden, und das kombinierte Risiko mehrerer Positionen verwalten, anstatt sich ausschließlich auf einzelne Geschäfte zu konzentrieren.
-Audacity Capital behält sich das Recht vor, die Handelsaktivitäten zu überprüfen und gemäß den geltenden Regeln und Allgemeinen Geschäftsbedingungen geeignete Maßnahmen zu ergreifen.
+AudaCity Capital behält sich das Recht vor, die Handelsaktivitäten zu überprüfen und gemäß den geltenden Regeln und Allgemeinen Geschäftsbedingungen geeignete Maßnahmen zu ergreifen.
 Warum es diese Regeln gibt
 Das gemeinsame Prinzip ist, dass die Handelsleistung unabhängige Analysen, diszipliniertes Risikomanagement und echte Marktbeteiligung widerspiegeln sollte. Praktiken, die technische Schwächen ausnutzen, ausgleichende Ergebnisse erzielen, auf einer unkontrollierten Risikoeskalation beruhen oder Handelsentscheidungen an Dritte delegieren, untergraben diesen Grundsatz.
 Bevor Sie eine neue Strategie anwenden
-Prüfen Sie, wie die Strategie Trades generiert, wie sie mit dem Risiko umgeht, ob sie von einer anderen Person oder der Automatisierung durch Dritte abhängt und ob sie unter mehr als eine Beschränkung fallen könnte. Wenden Sie sich an den Audacity Capital Support, wenn ein Teil des Ansatzes unklar ist.
+Prüfen Sie, wie die Strategie Trades generiert, wie sie mit dem Risiko umgeht, ob sie von einer anderen Person oder der Automatisierung durch Dritte abhängt und ob sie unter mehr als eine Beschränkung fallen könnte. Wenden Sie sich an den AudaCity Capital Support, wenn ein Teil des Ansatzes unklar ist.
 Dies ist ein Entwurf für den Inhalt der Website, der auf den aktuellen FAQs basiert. Die geltenden Kontobedingungen bleiben relevant; die Beispiele dienen lediglich der Erläuterung und stellen keine unabhängigen Ausnahmen oder numerischen Beschränkungen dar.
 Unternehmen
 Nutzungsbedingungen Kontaktiere uns Affiliate-Programm Über uns AML-Richtlinie Verbotene Handelspraktiken Verhaltenskodex
@@ -199,7 +199,7 @@ Abonnieren Sie unseren Newsletter, um über Funktionen und Veröffentlichungen a
 Abonniere
 Mit dem Abonnieren stimmen Sie unseren Datenschutzbestimmungen zu
 und erklären sich damit einverstanden, Updates von unserem Unternehmen zu erhalten.
-© 2012—2026 Audacity Capital. Alle Rechte vorbehalten.
+© 2012—2026 AudaCity Capital. Alle Rechte vorbehalten.
 Datenschutzrichtlinie Allgemeine Geschäftsbedingungen Cookies Settings
 Haftungsausschluss für Recht und Einhaltung von Vorschriften
 AudaCity International FZCO, registriert unter der Lizenz DSO-FZCO 38282 in Dubai Silicon Oasis, DDP, Gebäude A1/A2, Dubai, Vereinigte Arabische Emirate, fungiert ausschließlich als Zahlungsvermittler. Alle Handelsaktivitäten werden über AudaCity Global LTD (Registrierungsnummer: 15850) betrieben, das unter der von der Union der Komoren ausgestellten International Brokerage and Clearing House Licence (L15850/WL) lizenziert ist und seinen Sitz in Hamchako, Mutsamudu, Anjouan, Union of Comoros hat. Wir betreiben auch ein britisches Büro am 25 Cabot Square, Level 11, London, E14 4QZ, und pflegen eine Partnerschaft mit Propmetry Limited (Firmennummer: HE469039) mit Sitz in Limassol, Zypern, das als zusätzlicher Zahlungspartner fungiert.

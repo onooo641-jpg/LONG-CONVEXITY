@@ -46,6 +46,8 @@ Starting December 17, 2026, Traders who are called up get to choose from 3 optio
 ⚠️ Please note: Choosing Option 2 (Final Payout to Brokerage) or Option 3 (Final Payout to Cash Out) forfeits your move to the Live Funded Account® (LFA) for this Call Up.
 ​
 👉 All three options close your Express Funded Account immediately.
+​
+​ Exception: Best Trading Combines do not have a path to Live and therefore those Express Funded Accounts stay open.
 Option
 What It Is
 What You Get

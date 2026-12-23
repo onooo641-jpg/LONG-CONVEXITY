@@ -1,0 +1,87 @@
+What's included with my Evaluation? | ETF Help
+Back to ETF Home
+Still need help?
+Contact our support team
+Toggle Sidebar
+Search documentation ⌘K
+Get your account
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies
+Search documentation ⌘K
+Help Center
+What's included with my Evaluation?
+What's included with my Evaluation?
+When you purchase an evaluation from Elite Trader Funding (ETF), you receive essential market data as part of the package. Here’s what’s included and additional options available for traders.
+Top of Book Level 1 Data
+ETF evaluations include Top of Book Level 1 data*. This data provides basic market information, such as the highest bid and lowest ask prices, which is crucial for making informed trading decisions.
+*NOTE: Accounts that select a Rithmic data feed will incur a fee .
+Depth of Market (Level 2) Data
+If you require Depth of Market (Level 2) data, it is available as an add-on for an additional cost. This add-on provides more detailed market information, including the order book showing multiple levels of bids and asks. This can help you better assess market trends and liquidity.
+How to Purchase: You can buy the Level 2 data add-on directly from your ETF Trader Dashboard .
+Important Note: The market-depth data add-ons are only valid for the month in which they are purchased. To maximize your usage, it’s recommended to purchase them on the first day of the month.
+Professional vs. Non-Professional Market Data
+If you need more information about the difference between Professional and Non-Professional market data, see Professional vs Non-Professional Market Data . This distinction impacts the cost and availability of certain market data features.
+For more information on  Professional vs Non-Professional Market Data
+Share Article
+Previous Professional vs Non-Professional Market Data Next Restrictions on Who Can Join ETF?
+Getting Started!
+Announcements
+LIVE ELITE
+Rewards
+Add-ons
+Trade Competition
+3rd Party Platform Guides
+Tradovate
+TradingView
+Rithmic
+Tickblaze
+General Questions Affiliate Program
+Can I Update My Email Address?
+Troubleshooting: ERR_SSL_PROTOCOL_ERROR
+Refund Policy
+Why We Use SumSub for Customer Verification
+Phone Number Opt-In: Simple & Secure
+Our Bug Bounty Program: Responsible Disclosure Policy
+Routine Maintenance Every Weekday Between 4-5 PM CST
+Forex and Futures Symbol Guide: Currency Pairs, Metals, and Indices
+How to find contract roll-over dates
+Guide on Using Market Depth Level 2
+What instruments can I trade?
+Does the renewal cost start from the date of purchase or from your first trading day?
+Why did I get charged for a failed account?
+Why did I get charged for an account I archived?
+Can I signup as a business entity?
+How do I Contact Support?
+FIX: Not Receiving Password Recovery and Other Email Notifications
+Managing Billing Information and Invoices
+How do I cancel my subscription?
+What are Reward Points?
+Automatic Reset on Subscription Renewal
+Supported Platforms & Data Feed
+Trading Major Economic Releases
+Guide to Our Commissions and Exchanges We Support
+Professional vs Non-Professional Market Data
+What's included with my Evaluation?
+Restrictions on Who Can Join ETF?
+Countries Restricted and Supported
+Is CME Market Depth a One-Time Payment or a Monthly Subscription?
+Plan Information & FAQ
+Evaluation FAQ
+Elite FAQ
+Promotional
+Trader Policies

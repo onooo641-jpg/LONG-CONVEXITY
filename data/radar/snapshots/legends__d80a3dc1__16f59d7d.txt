@@ -3,7 +3,7 @@ Skip to content Legends Trading Funded accounts How to start Review Referral cod
 Home / Hyperliquid funded accounts Hyperliquid
 Hyperliquid funded accounts
 Hyperliquid is one of the busiest on-chain exchanges for perpetual futures, but it doesn't fund traders. Separate firms do. Legend, a trading app built on Hyperliquid, is one of them: its Capital program gives you a funded, simulated balance on the markets Legend lists, and pays you up to 95% of eligible profit in USDC.
-Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 21, 2026. Contains affiliate links .
+Independent guide by LegendsTrading . Facts checked against Legend's documentation on December 22, 2026. Contains affiliate links .
 Your own money vs a funded account
 Legend lets you trade Hyperliquid markets two ways. They suit different people.
 Your own funds on Legend Legend Capital account
@@ -72,5 +72,5 @@ Risk disclosure
 Privacy
 Terms
 Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
-Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 21, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
 © legendstrading.com

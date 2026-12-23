@@ -6,51 +6,22 @@ Testimonials
 Blog
 About
 Contact
-Static Drawdown
 Static Drawdown Funded Accounts
-A fixed loss limit that never trails your profits. It is the closest a funded account gets to trading a real cash account. 10K, 25K, and 50K sizes. No daily loss limit. No consistency rule.
-Trader level: Beginner
-Drawdown Type Static Minimum Balance Never Trails
-Daily Loss Limit None
-Micro Scaling 1 mini = 10 micros
-Designed for beginners and every trader who prefers to trade as close to a personal brokerage account as possible by having a fixed minimum balance that doesn't adjust with profits.
+On Elite Trader Funding's Static plan, your minimum balance is set when you start and never moves, so it suits beginners and anyone who wants one fixed number to manage.
+Browse static evaluations See prices
+drawdown at 50K $ 2,000
+target at 50K $ 4,000
+standard minimum 5 days
+Drawdown Static, never moves
+Daily loss limit None
+Trading days to pass 5, or 1 with an add-on
+Active Trading Days to 1st payout 8
+Profit split 100% in sim, 80% in LIVE ELITE
+Sim payout limit $25,000 per SIM round, $150,000 lifetime
+Max payout per cycle $2,000 (50K, 4th cycle on)
 Trader level Beginner
-Min trading days (eval) 5
-Min trading days (One Day to Pass add-on) 1
-Min qualified days (1st payout) 8
-Profit split Up to 100%
-Max withdrawal / payout cycle Up to $2,000
-What is static drawdown?
-Static drawdown is a maximum loss limit set as a fixed dollar amount that does not move. When you open a static evaluation, the firm calculates your minimum allowed balance once, at the start, and that number stays frozen no matter how much profit you make. If your account ever closes at or below that fixed floor, the evaluation ends.
-Picture a $50,000 static account with a $2,000 drawdown. Your account can never drop below $48,000. That line is drawn on day one and it never moves up, even if you grow the account to $60,000. The only direction the rule cares about is down, and the threshold is the same on your first trade as it is on your hundredth.
-Account size $50,000 Starting balance
-Static drawdown $2,000 Fixed at account creation
-Minimum balance $48,000 The floor that never moves, even at $60,000
-That is why static drawdown is the closest a funded program gets to trading a real cash account. When you trade your own capital, the only thing that limits you is the money in the account, and that limit does not shrink just because you booked a profit.
-Static vs trailing drawdown
-The difference between static and trailing drawdown is the single most important rule to understand before you buy an evaluation, because it changes how you are allowed to trade.
-Rule Static drawdown Trailing drawdown
-Loss limit moves with profits? Never moves. It is fixed at account creation. Trails up as balance grows, eroding cushion.
-Profit becomes real margin for error? Yes. Every dollar of profit is permanent breathing room. No. The floor follows you and the cushion stays the same.
-Best for which trader? Tight risk managers who scale into winners. Traders who want a larger headline cushion at entry.
-How is risk measured? Against a single fixed number that never changes. Against a moving floor, so the math gets harder over time.
-Neither model is automatically better. Trailing drawdowns often come with slightly cheaper entry pricing or larger headline account sizes. Static drawdowns reward consistency and let winners run without the floor chasing them. For most discretionary day traders who scale into winners, static is the less stressful model.
-What you'll like, and what to watch out for
-The same pros and cons we show on the homepage plan picker, in one place.
-Pros
-Peace of mind and less stress
-Predictable risk limit
-Greater room as profits grow
-Ideal for conservative traders
-No daily loss pressure
-Supports strategic trading
-Cons
-Smaller max drawdown
-Contract limits restrict scalability
-Less forgiveness for volatility
-Requires precise trade management
 Static drawdown account sizes
-Three evaluation sizes. Each pairs a fixed-dollar drawdown with a clear profit target. None carry a daily loss limit or a consistency rule.
+Three sizes, each with a fixed-dollar drawdown, one profit target, no daily loss limit and no consistency rule.
 10K Static
 Balance $10,000
 Static drawdown $500
@@ -66,67 +37,121 @@ Balance $50,000
 Static drawdown $2,000
 Profit target $4,000
 Max position 4 minis or 40 micros
-Evaluations are billed monthly. Repeat traders can lower the cost further through the rewards program. Check the live evaluations page for current pricing and active promotions.
 Static drawdown evaluation prices
 Static evaluation prices in USD Account Price Billing Activation fee Reset fee
 10K Static Eval $147 Monthly $87 monthly or $177 once $47
 25K Static Eval $277 Monthly $87 monthly or $177 once $47
 50K Static Eval $497 Monthly $87 monthly or $177 once $47
 List prices in USD. Promotions and coupon codes can lower the price at checkout. The activation fee is charged after you pass, to activate your Elite Sim-Funded account. See funded account fees for how it works.
-How the static plan works
-The rules below apply across all three static account sizes. They are designed to let you trade with the discipline of a real cash account.
+Evaluations renew every 30 days until you activate your funded account or cancel, even after you pass. Compare every plan and price on the evaluations page .
+What is static drawdown?
+Static drawdown is a maximum loss limit set as a fixed dollar amount that does not move. When you open a static evaluation, your minimum balance is calculated once, at the start, and it stays the same no matter how much profit you make. If your balance touches that floor at any time, the account fails.
+Picture a $50,000 static account with a $2,000 drawdown. The account fails if it touches $48,000. That line is drawn on day one and never moves, even if you grow the account to $53,000. It is the same on your first trade as it is on your hundredth.
+Account size $50,000 Starting balance
+Static drawdown $2,000 Fixed when the account starts
+Minimum balance $48,000 The floor, even when you reach $53,000
+Static vs trailing drawdown
+Static and trailing drawdown treat your profit differently, and that changes how you can trade.
+Rule Static drawdown Trailing drawdown
+Does the floor move with profits? Never. It is fixed when the account starts. Yes. It moves up as you make money.
+Does profit add room? Yes. Every dollar of profit adds room above the floor. Only until the floor catches up: live on 1 Step, at the session close on End of Day.
+How do you track risk? Against one number that never changes. Against a floor you have to check as you profit.
+Best for Traders who want one fixed number to manage. Traders who want more contracts or a lower price at 50K.
+Static has a price. At 50K it costs more than our trailing plans, 1 Step and End of Day, has a $4,000 profit target instead of $3,000, and allows 4 minis instead of 8. The $2,000 drawdown is the same on all three. On those trailing plans, the floor stops moving once you are funded and reach the safety net.
+What you'll like, and what to watch out for
+Pros
+Your floor is set once and never moves
+Every dollar of profit adds room above the floor
 No daily loss limit
-You are governed only by the fixed static drawdown. There is no separate per-day cap forcing you to stop trading early.
 No consistency rule
-You are not required to spread profits evenly across days. One strong session does not penalize the next one.
+Starts at a 10K size
+Cons
+Fewer contracts: 4 minis at 50K, against 8 on 1 Step and End of Day
+Higher profit target at 50K: $4,000, against $3,000
+Higher list price at 50K than 1 Step or End of Day
+No overnight or weekend holds
+How the static plan works
+These rules apply to all three static sizes.
+Drawdown
+Fixed drawdown
+Your minimum balance is set when the account starts and stays there, in the evaluation and once you are funded. Touch it at any time and the account fails.
+How the floor works
+Risk
+No daily loss limit
+There is no separate cap on what you can lose in a day. During the evaluation, the static drawdown is your only loss limit.
+Static plan rules
+Timing
 5 trading day minimum
-Pass the evaluation after a minimum of 5 trading days plus reaching the profit target. The One Day to Pass add-on can lift the 5-day requirement.
+Reach the profit target and trade on at least 5 days. There is no deadline to pass. The One Day to Pass add-on, sold at checkout, cuts the minimum to 1 day.
+How to pass
+Targets
+No consistency rule
+Your best day can be any share of your profit. Once you are funded, a bigger best day does raise the bar for an Active Trading Day: a day counts when it makes at least $250 ($125 on 10K and 25K) and at least 30% of your best day.
+How Active Trading Days work
+Resets
 Resets at $47
-If you breach the drawdown, reset from your dashboard for $47 instead of buying a brand-new account. Unlimited resets allowed during the evaluation.
+If you fail, reset from your dashboard for $47 and trade again right away, as many times as you need. Or wait: with an active subscription, a failed evaluation resets for free when it renews. Resetting a funded account costs more.
+What happens if you fail
+Positions
 Maximum position limits
-Hard caps on contracts per account size. 1 mini equals 10 micros for position math. Going over the cap fails the account.
+1 mini at 10K, 2 at 25K and 4 at 50K. 10 micros count as 1 mini. Going over the limit fails the account.
+Maximum positions
+Sessions
 Flatten one minute before close
-All trades must be closed one minute before market close on the instrument you are trading.
-One trade per week to stay active
-At least one placed trade per week is required to keep your funded account in good standing.
+Close every trade one minute before the market closes for the instrument you are trading.
+Session rules
+Activity
+One trade every week
+Place at least one trade per account every calendar week, evaluations included, and log in at least once every 30 days. Miss either one and the account is deactivated and its profits are forfeited.
+Login and trade policy
+Payouts
 Safety net for payouts
-Earn realized profits equal to your max drawdown + $100, and the drawdown is permanently removed for payout eligibility.
-Full rules, including payout cycles, Active Trade Days, position limits, hedging restrictions, and LIVE ELITE transition criteria, are documented in the Static Account Plan help article .
+On your funded account, earn realized profit equal to your max drawdown plus $100, and complete 8 Active Trading Days, before your first payout. Reaching the safety net does not move your floor.
+Safety net amounts
+Funded
+35% give-back rule
+Once your funded account is up 20%, giving back 35% or more of your peak profit can remove it from the sim-funded program and from LIVE ELITE, even if you are still above your floor. We check at payout requests and risk audits.
+Loss limit rule
+Payout cycles, hedging rules and the move to LIVE ELITE are covered in the Static Account Plan help article .
 Worked example: passing a 25K static evaluation
 Your starting balance is $25,000, your fixed drawdown is $1,000, and your profit target is $2,000.
 Account value Static drawdown floor Pass target Starting balance
-Your account can never close at or below $24,000. That floor is set on day one and never moves.
+Your floor is $24,000. Touch it at any time and the account fails.
 You trade for several days and reach $26,500. Your floor is still $24,000, so you now have $2,500 of room beneath you, not $1,000.
-You hit the $2,000 profit target at a $27,000 balance on or after your fifth trading day. The evaluation is passed.
-You activate your funded account, earn payouts on simulated profits, and keep 80% of profits once you reach LIVE ELITE.
-On a trailing model, that same run to $26,500 would have dragged your minimum balance up toward $25,500, leaving you far less margin for the next pullback. The static floor is what lets the winners breathe.
+You reach $27,000 on or after your fifth trading day. The evaluation is passed.
+Allow up to 72 hours for your dashboard to show the pass. You then pay the activation fee and, once approved, trade a sim-funded account that can earn payouts.
+With a $1,000 trailing drawdown, that same run to $26,500 would have moved your floor up to $25,500, leaving $1,000 of room for the next pullback instead of $2,500.
 Is static drawdown right for you?
-Quick decision guide
-Choose static if you manage risk tightly, like to scale into winners, and want a stop-out number that never changes.
-Choose trailing if you prefer a larger headline drawdown cushion at entry and you do not mind the floor following your balance higher.
-Most traders who have blown trailing accounts on a good-day-gone-bad find static accounts far easier to hold. If you want to read the long-form version of this comparison, see the static drawdown prop firms guide on our blog.
+Pick Static if you want a floor that never changes and are fine with fewer contracts.
+Pick End of Day if you want more contracts, let winners pull back during the day, and can stay inside a daily loss limit.
+Pick 1 Step if you take profits quickly and want no daily loss limit.
+Test your own numbers in the drawdown calculator , see recent payouts , or read our static drawdown prop firms guide .
 Frequently asked questions
 What is static drawdown in a prop firm account?
-Static drawdown is a maximum loss limit set as a fixed dollar amount that does not move. The minimum allowed balance is calculated once, at account creation, and stays frozen no matter how much profit you make. If your balance ever closes at or below that floor, the evaluation ends.
+Static drawdown is a maximum loss limit set as a fixed dollar amount that does not move. The minimum balance is calculated once, when the account starts, and stays the same no matter how much profit you make. If your balance touches that floor at any time, the account fails.
 How is static drawdown different from trailing drawdown?
+A trailing drawdown moves your floor up as you make money, either live or at the session close, so the room you gain goes away once the floor catches up. A static drawdown ignores your profit. The floor stays put, so every dollar you make adds room above it.
 What account sizes does Elite Trader Funding offer for static?
+Three sizes: 10K ($500 drawdown, $1,000 target), 25K ($1,000 drawdown, $2,000 target), and 50K ($2,000 drawdown, $4,000 target). None has a daily loss limit or a consistency rule.
 Is there a daily loss limit on static accounts?
+No. During the evaluation, the static drawdown is the only loss limit. Once you are funded and up 20%, a second rule applies: giving back 35% or more of your peak profit can end the account.
 Can I reset a failed static evaluation?
+Yes. A reset costs $47 from your trader dashboard, and you can reset as many times as you need. You can also wait: with an active subscription, a failed evaluation resets for free when it renews. A paid reset does not change your renewal date.
 What is the safety net requirement for payouts?
-Ready to trade
-Trade against a floor that never moves.
-Browse static drawdown evaluations and pick the size that fits your trading style. Most static traders start with the 50K Static.
-Browse static evaluations
+The safety net is realized profit equal to your max drawdown plus $100: $600 on 10K, $1,100 on 25K and $2,100 on 50K. You need it, plus 8 Active Trading Days, before your first payout. It does not change your static floor, and payouts can only come from profit above the safety net.
+Is there a deadline to reach the safety net?
+Yes. You have 45 calendar days from paying your funded account fee, or 25 days plus a one-time 3-day grace period if you paid a one-time fee or bought Direct to Funded. After that, the account can't earn payouts and we can close it. Every open account has ongoing costs for us, so the deadline keeps accounts for people who are trading.
 Account sizes and risk parameters are subject to change.
-Ready to Start Your Trading Journey?
-Trading doesn't have to be complicated. We're here to guide you on every step of your journey. Choose your evaluation and start trading today. Grow your capital. Get paid.
-Join Our Community Get Funded How It Works
+Ready to get funded?
+Pick the plan that fits how you trade. Your first purchase is covered by our 100% Satisfaction Guarantee .
+Get funded How it works
 elitetraderfunding
 Providing traders with an opportunity to earn live funding based on their trading performance in simulated accounts.
 See our reviews on Trustpilot
 Quick Links
 Plans
 Rewards
+Affiliates
 Blog
 Help Center
 About Us
@@ -159,6 +184,7 @@ ATD Calculator
 Consistency Calculator
 Drawdown Calculator
 Position Size Calculator
+Futures Profit Calculator
 Expectancy Calculator
 Risk of Ruin Calculator
 Cost to Get Funded
@@ -181,7 +207,7 @@ Instagram
 Facebook
 YouTube
 TikTok
-© 2026 Elite Trader Funding, LLC.
+© 2026 Elite Trader Funding LLC.
 Light Dark
 Developed by Quick14
 Disclosures: Commodity Futures Trading Commission Futures required disclaimer.
@@ -197,7 +223,7 @@ About
 Contact
 Sign In Sign Up
 Sign Up
-Real Feedback Trusted by Our Traders
+Real feedback Trusted by our traders
 They had good products and great prices. They have easy rules to understand. Paulino Rodriguez
 Solid Firm. Drake Langum
 Good Companyi Olumide Kumapayi

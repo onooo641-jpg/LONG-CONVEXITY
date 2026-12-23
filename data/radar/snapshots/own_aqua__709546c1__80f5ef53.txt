@@ -41,7 +41,7 @@ MT5
 cTrader
 TradeLocker
 Match-Trader
-NinjaTrader
+WealthCharts
 Tradovate
 24/7 support
 Online
@@ -352,7 +352,7 @@ Choose your account size and trading model. You can either complete an evaluatio
 Which markets can I trade?
 AquaFunded offers CFD trading across forex, indices, metals, energies and cryptocurrencies, as well as futures trading across major CME Group markets. Available instruments depend on your chosen trading account and platform.
 Which trading platforms do you offer?
-AquaFunded supports MT5, cTrader, Match-Trader and TradeLocker for CFD trading. For futures, we offer Tradovate, NinjaTrader and DeepCharts. Platform availability depends on your account type.
+AquaFunded supports MT5, cTrader, Match-Trader and TradeLocker for CFD trading. For futures, we offer Tradovate, WealthCharts and DeepCharts. Platform availability depends on your account type.
 How fast can I get funded?
 Bolt can be passed in a single trading day. Flex and Daily take a few days depending on the consistency option you choose. Instant accounts are funded right after checkout.
 How fast are rewards paid?
