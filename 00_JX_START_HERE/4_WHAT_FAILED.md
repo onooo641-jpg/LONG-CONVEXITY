@@ -108,3 +108,9 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | The5ers High Stakes $100K | 23 Dec 2026 | $25K/yr on paper, but its rules ban "repeated concentration of risk in one instrument". Our bot trades US100 every day |
 | City Traders Imperium 2-Step $100K | 23 Dec 2026 | $11K/yr, $9K with spreads 1 point worse: only 1:10 on indices and one payout a month |
 | FundedElite, Amadeux | 23 Dec 2026 | FundedElite: automatic bots not allowed. Amadeux: rules not readable, thin reviews |
+| A second daily trade on gold, Bitcoin or Ethereum | 23 Dec 2026 | Gold loses in all 144 versions (token prices as a stand-in). Bitcoin and Ethereum only looked good before 2024 |
+| Closing futures trades early in the challenge (Z and W) | 23 Dec 2026 | No help at Lucid, Topstep or DayTraders. At Elevate X and TTP it adds about $1K a year with Z at exactly $1,200, but falls apart at $1,000, so not trusted |
+| Bigger size at FTMO (1% instead of 0.75%) | 23 Dec 2026 | Only +8%, and more failed challenges, which is what FTMO watches for |
+| My Flash Funding / SwayFunded | 23 Dec 2026 | Passes on numbers ($25K/yr), but the firm was bought by SwayFunded: loss limits that trail, crypto-only payouts, mixed reviews |
+| PropLynq | 23 Dec 2026 | Good rules on paper (bots allowed, 10% fixed loss limit) but only one or two reviews. Look again in 6 months |
+| OANDA Prop Trader, Lux Trading Firm, Nordic Funder | 23 Dec 2026 | OANDA's closed in March 2026. The other two allow only a 6% loss and their bot rules are unclear |
