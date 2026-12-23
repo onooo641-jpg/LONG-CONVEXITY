@@ -1,0 +1,9 @@
+f0.1 k8 2016-20: Sharpe 0.68, scaled return 9.3%/yr | minimum allocations EUR 966/yr | maximum allocations EUR 17,321/yr
+f0.1 k8 2021-23: Sharpe 0.84, scaled return 11.4%/yr | minimum allocations EUR 1,176/yr | maximum allocations EUR 19,941/yr
+f0.1 k8 2024-26: Sharpe 0.57, scaled return 7.4%/yr | minimum allocations EUR 861/yr | maximum allocations EUR 16,008/yr
+f0.1 k5 2016-20: Sharpe 0.65, scaled return 8.9%/yr | minimum allocations EUR 983/yr | maximum allocations EUR 17,535/yr
+f0.1 k5 2021-23: Sharpe 0.44, scaled return 6.4%/yr | minimum allocations EUR 603/yr | maximum allocations EUR 12,776/yr
+f0.1 k5 2024-26: Sharpe 0.20, scaled return 2.8%/yr | minimum allocations EUR 396/yr | maximum allocations EUR 10,191/yr
+f0.2 k5 2016-20: Sharpe 0.70, scaled return 9.6%/yr | minimum allocations EUR 1,254/yr | maximum allocations EUR 20,917/yr
+f0.2 k5 2021-23: Sharpe 0.14, scaled return 1.7%/yr | minimum allocations EUR 271/yr | maximum allocations EUR 8,634/yr
+f0.2 k5 2024-26: Sharpe 0.37, scaled return 4.6%/yr | minimum allocations EUR 321/yr | maximum allocations EUR 9,253/yr

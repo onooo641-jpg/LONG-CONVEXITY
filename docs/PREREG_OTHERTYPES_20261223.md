@@ -19,3 +19,13 @@ Search, markets (NQ, ES, BTC, ETH, BTC+ETH), choice on 2016/18-2023 and pass bar
 - Darwinex Zero: monthly fee (about EUR 38), no loss limit to buy cheaply, 15% of profit on notional EUR 30,000 allocations (up to 375,000) lasting 3 months; risk normalised to 3.25-6.5% monthly VaR. Estimate: bot's monthly returns 2016-26 scaled to 6.5% VaR, 15% of high-water profit on (i) 3 stacked minimum allocations every month, (ii) EUR 375,000 x 3 as an upper bound. Pass bar $10K/yr on (i); (ii) is context.
 
 Known when: every entry uses the close of the signal bar; allocation size is fixed in advance.
+
+## Results A and B (23 Dec)
+NQ, ES, BTC, ETH, BTC+ETH: 0 of 35 firm x market cells pass C1-C4. Nearest: **Velotrade 2-Step on ETH** (fade the 00:00-01:00 UTC move, stop 0.2 x daily range, target 20 x stop, held at most 1 day): 2024-26 $15,472/yr on $9,228 (1.7x, bar 2x), 2x cost $7,097, top-20 median $14,656; 1-Step $21,470 on $17,200 (1.2x). Darwinex Zero EUR 0.3-1.3K/yr on minimum allocations: FAIL.
+
+## Addendum C (written before running): Velotrade x ETH with the exact rules, separate replay
+Stage 1 already failed the 2x bar, and its 2024-26 numbers have been seen, so this can only confirm or remove a "small candidate", not make a full pass.
+Rules (velotrade.com pages saved 9-16 Dec; bestprops 2 Dec): ETH leverage 6x challenge / 5x funded; 0.03% a side + 1 bp slippage a side assumed; 0.03% of notional at each 00:30 UTC while open; daily loss 5% (2-Step) or 4% (1-Step) under the higher of balance and equity at 00:30 UTC, checked on live equity (bar extremes, stop assumed before target); floor 10% / 7% static on live equity; every phase needs 5 days closing >= 0.8% net; funded: first payout >= 14 days after the first funded trade and 5 such days, then weekly with 5 new days; whole balance paid at 80%, first two payouts capped at 20 x fee; balance resets, floor stays.
+Known at each decision: 01:00 UTC entry uses 00:00-01:00 prices and the previous 20 days' ranges; payout uses the closed balance.
+Choice on 2018-23 only (smaller of 2018-20 and 2021-23, scaled as before): stop 0.1 / 0.2 / 0.35, target 5 / 8 / 20, challenge risk 1 / 1.5 / 2%, funded risk 0.5 / 1 / 1.5%.
+Small candidate = 2024-26 >= $10K/yr, >= 1x cash, positive at 2x cost, both older periods >= 0, and beating a same-entry coin flip at the 95th percentile (200 runs). Otherwise FAIL.

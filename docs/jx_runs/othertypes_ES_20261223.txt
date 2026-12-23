@@ -1,0 +1,8 @@
+CFDOTHER2 ES: 804,195 five-minute bars 2015-06-01..2026-10-27; 9,660 settings x risk cells x 7 programs
+  Velotrade 2-Step 100K      DRIVE0930+15 f0.35 k8 10d risk 1.5%/1.5% pay (14, 0.0, 5) | score 939 | 24-26 -9,535 21-23 5,783 early 5,764 | cash 26,915 ratio -0.4 bought 35 payouts 0 | 2x cost -11,442 | top-20 median -4,440 | fail C1,C3,C4
+  Velotrade 1-Step 100K      DRIVE0930+5 f0.2 k20 10d risk 0.5%/1.0% pay (14, 0.0, 5) | score 992 | 24-26 -7,236 21-23 6,773 early 6,196 | cash 20,425 ratio -0.4 bought 19 payouts 0 | 2x cost -8,567 | top-20 median -8,183 | fail C1,C3,C4
+  Velotrade PRO 200K         DRIVE1800+120 fade f0.35 k8 10d risk 0.5%/1.5% pay (14, 0.0, 5) | score 15 | 24-26 -9,472 21-23 708 early 1,999 | cash 26,736 ratio -0.4 bought 24 payouts 0 | 2x cost -11,445 | top-20 median -789 | fail C1,C3,C4
+  DojiFunded 2-Step 100K     DRIVE0930+5 f0.5 k8 30d risk 0.5%/1.5% pay (0, 0.02, 0) | score 973 | 24-26 -1,426 21-23 3,198 early 2,168 | cash 4,025 ratio -0.4 bought 5 payouts 0 | 2x cost -1,996 | top-20 median -3,981 | fail C1,C3,C4
+  DojiFunded 1-Step 100K     DRIVE0930+5 f0.5 k8 30d risk 0.5%/0.5% pay (0, 0.02, 0) | score 391 | 24-26 -2,548 21-23 2,374 early 1,876 | cash 7,192 ratio -0.4 bought 8 payouts 0 | 2x cost -2,548 | top-20 median -4,357 | fail C1,C3,C4
+  TradoVault 2-Step 100K     DRIVE0930+5 f0.2 k20 10d risk 0.5%/1.5% pay (7, 0.0, 5) | score 3,057 | 24-26 -4,216 21-23 8,517 early 8,012 | cash 11,900 ratio -0.4 bought 17 payouts 0 | 2x cost -3,968 | top-20 median -4,464 | fail C1,C3,C4
+  TradoVault 1-Step 100K     DRIVE0930+30 f0.2 k8 0.27d risk 1.0%/1.0% pay (7, 0.0, 5) | score 957 | 24-26 -678 21-23 6,691 early 5,645 | cash 12,536 ratio -0.1 bought 31 payouts 8 | 2x cost -2,850 | top-20 median -1,489 | fail C1,C3,C4
