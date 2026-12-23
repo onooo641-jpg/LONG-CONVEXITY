@@ -26,6 +26,8 @@ _G = {}
 # Addendum (22 Dec, after the first run): the firms' own max-risk rules, read on official pages, limit the cells
 # (challenge max, funded max). Live floating-loss caps get one step of margin below the cap (slippage/spread).
 CAPS = {
+    **{f"Dolvero 2-Step 100K lev{lv}": (.015, .015) for lv in (4, 8)},           # 2% max risk per trade idea
+    **{f"ForexFundsFlow 2-Step 100K lev{lv}": (.02, .015) for lv in (4, 8)}, **{f"FundedChartstead Elite One-Step 100K lev{lv}": (.02, .015) for lv in (4, 8)},
     "Lark Beta Build 001 100K": (.01, .01),                                      # 1% max risk per trade, all stages
     "Blueberry 1-Step Classic 100K [flag]": (.02, .0125),
     "Blueberry 1-Step Classic 100K official": (.02, .0125),

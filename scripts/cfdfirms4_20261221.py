@@ -482,12 +482,19 @@ BATCH["34"] = {     # CFDSCAN Addendum E
     **{f"Atlas Access 200K lev{lv}": _atlas_access(200000.0, 945.0, lv, .20) for lv in (4, 8)},
 }
 
+BATCH["35"] = {     # CFDSCAN Addendum F
+    **{f"FundedChartstead Elite One-Step 100K lev{lv}": _new4(K, 600.0, (.08,), 1.0, .10, lv=lv) for lv in (4, 8)},
+    **{f"Dolvero 2-Step 100K lev{lv}": (lambda x: ({**x[0], "evals": [ev(t, .05, .10, min_days=5) for t in (.10, .05)]}, *x[1:]))(
+        _new4(K, 549.0, (.10, .05), .05, .10, refund=2, lv=lv)) for lv in (4, 8)},
+    **{f"ForexFundsFlow 2-Step 100K lev{lv}": _new4(K, 550.0, (.10, .05), .04, .12, split=.65, lv=lv) for lv in (4, 8)},
+}
+
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
 
 
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP", "UZO ", "Carrot ", "Atlas 2-Step", "Atlas 1-Step", "Atlas Access")
+F3.RULES_READ = F3.RULES_READ + ("FundedChartstead", "Dolvero", "ForexFundsFlow", "AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP", "UZO ", "Carrot ", "Atlas 2-Step", "Atlas 1-Step", "Atlas Access")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

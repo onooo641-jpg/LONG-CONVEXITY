@@ -74,3 +74,18 @@ Follow-up (23 Dec, search extracts, third party): tradingpilot.com lists 9 banne
 
 Correction (23 Dec, Jx asked): Atlas terms 5.1, saved copy: "Copying trades between an Atlas Funded account and an account at another prop firm, in either direction and by any method, even when both accounts are yours." It bans copying; it does not say whether one EA deciding independently on each account is copying. Reason (2) above ("the same bot cannot run at FXIFY and Atlas") was too strong: it is an unresolved payout risk.
 Same point at the others (official pages, saved): FXIFY allows copying out to other accounts, copying in needs a 30-day statement and approval; Finotive allows the trader's own trades to be copied in from another prop firm (terms 7.10); FundingPips allows copying out, bans copying in; Venus: trade copiers between own accounts only (other firms not mentioned). So run the EA separately on each account and use no trade copier.
+
+## Addendum F (before running, 23 Dec): firms whose loss limit is as big as the target
+Search by the shape that wins. Facts are search extracts of each firm's own site (sites blocked here).
+**Desk outs:** Alpha Trader Firm 1-Step Lite (bots banned at every stage), Top One Trader 2-Step PRO v2 (EAs only during the challenge), Funding Your
+Trades (EAs only in the challenge; 30% best day), AquaFunded 2-Step Elite (Malaysia: instant accounts only, $50K total; no VPS), FunderBlu
+(5 funded days of 0.5%, split cut after 1% floating loss, open loss limit 2%), Orion Funded Nova (autonomous bots banned, 20% best day), TradePath (6% limit).
+Funded Daily: no rules found anywhere.
+**Batch 35:**
+| Program | Rules used | Unread |
+|---|---|---|
+| FundedChartstead Elite One-Step 100K | 8% target, no daily limit, 10% static, 3 days; every 14 days, 80%; EAs allowed | price ($600 assumed; "from $55" for the smallest), index leverage, Malaysia |
+| Dolvero 2-Step 100K | 10% / 5%, 5% daily, 10% static, 5 days a phase; every 14 days, 80%; $549 refunded with payout 2; 2% max risk per trade (cap 1.5%); EAs after a 24-48 h review | index leverage, Malaysia; news ban 30 min each side of red news unless the add-on is bought |
+| Forex Funds Flow 2-Step 100K | 10% / 5%, 4% daily, 12% static, 3 days; every 14 days, 75% (a review says 65% at first: used 65%); EAs with approval; one funded 100K | price ($550 assumed), leverage, news rule |
+Each at sizing 4 (index 1:10) and 8 (1:20). Same steps and bar as Addendum E; verdict cell sizing 4 at +2 points and payouts <= $10K.
+A pass is not adopted before price, leverage, Malaysia and payout record are read.

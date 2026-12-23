@@ -1,0 +1,104 @@
+
+16-23 pool, +1 point, 200 histories: wiped out | 2y profit 5% / median | still down after 1y / 2y | median 1y profit
+  V0 base                          all six  start $3,000:  30% |   -2,899   117,854 |  38%  32% |    26,055
+  V0 base                          all six  start $5,000:  20% |   -4,926   158,445 |  28%  22% |    45,169
+  V1 Venus first                   all six  start $3,000:  22% |   -2,719   133,215 |  28%  24% |    34,991
+  V1 Venus first                   all six  start $5,000:  12% |   -4,858   162,112 |  24%  16% |    48,919
+  V2 FundingPips first             all six  start $3,000:  32% |   -2,898   122,694 |  34%  32% |    22,209
+  V2 FundingPips first             all six  start $5,000:  24% |   -4,840   146,669 |  30%  26% |    36,888
+  V3 one by one                    all six  start $3,000:  24% |   -2,846    87,479 |  30%  28% |     9,632
+  V3 one by one                    all six  start $5,000:  12% |   -4,817   109,053 |  28%  18% |    10,118
+  V4 small sizes                   all six  start $3,000:  20% |   -2,905   127,410 |  34%  24% |    25,214
+  V4 small sizes                   all six  start $5,000:  15% |   -4,793   141,301 |  30%  20% |    39,913
+  V5 one by one, small, FP first   all six  start $3,000:  18% |   -2,825   113,951 |  30%  22% |    18,591
+  V5 one by one, small, FP first   all six  start $5,000:   7% |   -4,734   129,452 |  26%  13% |    20,638
+  V0 base                          no Venus start $3,000:  38% |   -2,981    60,375 |  45%  40% |     3,806
+  V0 base                          no Venus start $5,000:  28% |   -4,987    97,583 |  36%  30% |    22,212
+  V1 Venus first                   no Venus start $3,000:  47% |   -2,782    19,617 |  52%  48% |      -558
+  V1 Venus first                   no Venus start $5,000:  31% |   -4,905    83,583 |  39%  32% |    18,296
+  V2 FundingPips first             no Venus start $3,000:  47% |   -2,782    19,617 |  52%  48% |      -558
+  V2 FundingPips first             no Venus start $5,000:  31% |   -4,905    83,583 |  39%  32% |    18,296
+  V3 one by one                    no Venus start $3,000:  28% |   -2,874    62,400 |  34%  31% |     8,531
+  V3 one by one                    no Venus start $5,000:  14% |   -4,837    77,133 |  30%  20% |     9,676
+  V4 small sizes                   no Venus start $3,000:  34% |   -2,904    42,126 |  48%  42% |       909
+  V4 small sizes                   no Venus start $5,000:  22% |   -4,969    83,258 |  42%  29% |    11,799
+  V5 one by one, small, FP first   no Venus start $3,000:  24% |   -2,910    48,572 |  44%  35% |     2,695
+  V5 one by one, small, FP first   no Venus start $5,000:  16% |   -4,866    73,090 |  39%  28% |     8,069
+
+16-23 pool, +0 point, 200 histories: wiped out | 2y profit 5% / median | still down after 1y / 2y | median 1y profit
+  V0 base                          all six  start $3,000:  19% |   -2,831   220,508 |  21%  19% |    61,049
+  V0 base                          all six  start $5,000:  10% |   -4,768   250,774 |  17%  10% |    85,718
+  V1 Venus first                   all six  start $3,000:   8% |   -2,682   241,603 |  16%  10% |    84,877
+  V1 Venus first                   all six  start $5,000:   3% |   18,978   261,167 |  12%   4% |    94,540
+  V2 FundingPips first             all six  start $3,000:  14% |   -2,898   230,119 |  20%  16% |    72,570
+  V2 FundingPips first             all six  start $5,000:  10% |   -4,840   255,132 |  17%  12% |    86,833
+  V3 one by one                    all six  start $3,000:  13% |   -2,744   189,072 |  20%  14% |    28,284
+  V3 one by one                    all six  start $5,000:   5% |   -4,658   192,589 |  16%   6% |    28,005
+  V4 small sizes                   all six  start $3,000:   8% |   -2,679   233,793 |  17%  10% |    72,523
+  V4 small sizes                   all six  start $5,000:   5% |   -4,354   248,107 |  16%   8% |    84,502
+  V5 one by one, small, FP first   all six  start $3,000:   6% |   -2,793   203,702 |  16%   8% |    41,031
+  V5 one by one, small, FP first   all six  start $5,000:   0% |   11,324   209,456 |  16%   4% |    44,304
+  V0 base                          no Venus start $3,000:  26% |   -2,981   146,832 |  30%  27% |    40,431
+  V0 base                          no Venus start $5,000:  17% |   -4,961   170,157 |  24%  18% |    59,685
+  V1 Venus first                   no Venus start $3,000:  30% |   -2,650   131,283 |  34%  31% |    31,680
+  V1 Venus first                   no Venus start $5,000:  18% |   -4,767   172,761 |  26%  19% |    53,242
+  V2 FundingPips first             no Venus start $3,000:  30% |   -2,650   131,283 |  34%  31% |    31,680
+  V2 FundingPips first             no Venus start $5,000:  18% |   -4,767   172,761 |  26%  19% |    53,242
+  V3 one by one                    no Venus start $3,000:  16% |   -2,744   134,417 |  21%  16% |    21,939
+  V3 one by one                    no Venus start $5,000:   6% |   -4,577   140,683 |  17%   9% |    23,161
+  V4 small sizes                   no Venus start $3,000:  11% |   -2,819   142,248 |  29%  17% |    31,795
+  V4 small sizes                   no Venus start $5,000:  11% |   -4,816   150,424 |  24%  14% |    45,534
+  V5 one by one, small, FP first   no Venus start $3,000:  10% |   -2,824   129,726 |  28%  14% |    20,639
+  V5 one by one, small, FP first   no Venus start $5,000:   7% |   -4,730   137,433 |  24%  12% |    22,991
+
+24-26 pool, +1 point, 200 histories: wiped out | 2y profit 5% / median | still down after 1y / 2y | median 1y profit
+  V0 base                          all six  start $3,000:  24% |   -2,826   211,195 |  28%  24% |    51,244
+  V0 base                          all six  start $5,000:  14% |   -4,905   251,275 |  20%  16% |    83,851
+  V1 Venus first                   all six  start $3,000:  12% |   -2,682   245,742 |  18%  12% |    73,532
+  V1 Venus first                   all six  start $5,000:   6% |   -4,752   255,133 |  12%   7% |    91,387
+  V2 FundingPips first             all six  start $3,000:  18% |   -2,898   233,604 |  23%  18% |    67,067
+  V2 FundingPips first             all six  start $5,000:  14% |   -4,840   234,111 |  20%  16% |    78,809
+  V3 one by one                    all six  start $3,000:  24% |   -2,744   163,059 |  28%  26% |    18,588
+  V3 one by one                    all six  start $5,000:   8% |   -4,802   188,652 |  24%  11% |    25,586
+  V4 small sizes                   all six  start $3,000:   8% |   -2,677   221,631 |  20%  10% |    60,094
+  V4 small sizes                   all six  start $5,000:   8% |   -4,702   235,740 |  18%  10% |    74,507
+  V5 one by one, small, FP first   all six  start $3,000:   5% |   -1,854   210,109 |  17%   8% |    43,450
+  V5 one by one, small, FP first   all six  start $5,000:   1% |   -1,242   214,066 |  19%   6% |    44,726
+  V0 base                          no Venus start $3,000:  32% |   -2,976   138,214 |  36%  33% |    29,355
+  V0 base                          no Venus start $5,000:  22% |   -4,982   165,236 |  29%  23% |    45,019
+  V1 Venus first                   no Venus start $3,000:  31% |   -2,777   142,398 |  34%  32% |    31,833
+  V1 Venus first                   no Venus start $5,000:  22% |   -4,958   169,678 |  28%  22% |    48,534
+  V2 FundingPips first             no Venus start $3,000:  31% |   -2,777   142,398 |  34%  32% |    31,833
+  V2 FundingPips first             no Venus start $5,000:  22% |   -4,958   169,678 |  28%  22% |    48,534
+  V3 one by one                    no Venus start $3,000:  24% |   -2,749   123,878 |  30%  26% |    17,002
+  V3 one by one                    no Venus start $5,000:  10% |   -4,812   142,368 |  24%  13% |    22,106
+  V4 small sizes                   no Venus start $3,000:  21% |   -2,899   136,014 |  36%  23% |    21,584
+  V4 small sizes                   no Venus start $5,000:  12% |   -4,811   160,653 |  25%  16% |    41,957
+  V5 one by one, small, FP first   no Venus start $3,000:  12% |   -2,868   130,170 |  28%  16% |    17,137
+  V5 one by one, small, FP first   no Venus start $5,000:   8% |   -4,788   135,853 |  25%  12% |    23,014
+
+24-26 pool, +0 point, 200 histories: wiped out | 2y profit 5% / median | still down after 1y / 2y | median 1y profit
+  V0 base                          all six  start $3,000:  18% |   -2,826   254,596 |  22%  18% |    77,937
+  V0 base                          all six  start $5,000:   9% |   -4,758   290,132 |  16%  10% |   103,531
+  V1 Venus first                   all six  start $3,000:   7% |   -2,682   284,281 |  12%   8% |    96,991
+  V1 Venus first                   all six  start $5,000:   4% |   10,833   298,730 |  11%   4% |   107,011
+  V2 FundingPips first             all six  start $3,000:  14% |   -2,898   277,155 |  16%  14% |    92,252
+  V2 FundingPips first             all six  start $5,000:   8% |   -4,753   289,163 |  14%   9% |    93,895
+  V3 one by one                    all six  start $3,000:  21% |   -2,744   192,846 |  24%  22% |    32,194
+  V3 one by one                    all six  start $5,000:   4% |   -4,087   216,537 |  19%   7% |    33,544
+  V4 small sizes                   all six  start $3,000:   6% |   -2,672   269,129 |  14%   9% |    80,950
+  V4 small sizes                   all six  start $5,000:   5% |   -3,954   287,081 |  12%   6% |    96,128
+  V5 one by one, small, FP first   all six  start $3,000:   5% |   -1,786   240,640 |  16%   6% |    57,460
+  V5 one by one, small, FP first   all six  start $5,000:   0% |   25,778   246,490 |  15%   3% |    58,935
+  V0 base                          no Venus start $3,000:  26% |   -2,976   166,759 |  30%  26% |    46,025
+  V0 base                          no Venus start $5,000:  16% |   -4,958   189,635 |  23%  17% |    66,236
+  V1 Venus first                   no Venus start $3,000:  26% |   -2,648   171,780 |  28%  26% |    44,742
+  V1 Venus first                   no Venus start $5,000:  14% |   -4,872   194,604 |  19%  16% |    65,728
+  V2 FundingPips first             no Venus start $3,000:  26% |   -2,648   171,780 |  28%  26% |    44,742
+  V2 FundingPips first             no Venus start $5,000:  14% |   -4,872   194,604 |  19%  16% |    65,728
+  V3 one by one                    no Venus start $3,000:  22% |   -2,744   144,471 |  25%  24% |    23,853
+  V3 one by one                    no Venus start $5,000:   6% |   -4,583   166,010 |  18%  10% |    30,322
+  V4 small sizes                   no Venus start $3,000:  16% |   -2,786   159,769 |  25%  18% |    34,893
+  V4 small sizes                   no Venus start $5,000:   9% |   -4,880   187,695 |  22%  12% |    57,938
+  V5 one by one, small, FP first   no Venus start $3,000:   8% |   -2,802   153,651 |  20%  12% |    30,548
+  V5 one by one, small, FP first   no Venus start $5,000:   3% |   -3,958   167,071 |  22%   9% |    32,032
