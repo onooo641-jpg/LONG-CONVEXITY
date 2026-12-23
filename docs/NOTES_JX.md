@@ -2802,3 +2802,5 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-23 CFDVERIFY (Jx: "verify the other cfd firms through any means possible"):** Jx allowed the firms' own sites in the session network, which settled most open points in one evening. WSFunded ready; Blueberry Flex 1-Step found and passed. Lesson: ask for the hosts early instead of relying on search extracts.
 
 - **2026-12-23 Vanta: FAIL.** Opening order book costs about 6 points a round trip at $500K and 8 at $1M; the plan only survived about 4 and 6.
+
+- **2026-12-23 CFDPLUS (Jx: "find more cfd firms and ways to improve profit"):** the gain was at a firm already cleared. Blueberry's Prime 2-Step had been priced months ago with too little size and with news days skipped; on its real rules it makes $40.4K/yr per $100K. Its paid reset of a lost funded account ($1,624) adds about $10K/yr because it saves the months of passing again. Lessons: read every account type's own news page; check that 'profitable days' restart each cycle (my first run let them carry over, +$4K too high).

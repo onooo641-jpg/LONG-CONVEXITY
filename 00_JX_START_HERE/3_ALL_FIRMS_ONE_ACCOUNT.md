@@ -17,7 +17,8 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | **FXIFY Pay Later 1-Step 200K** (23 Dec; $5 entry + $1,029 at pass; $14.4K at $6/lot; $12.5K if every trade closing at news cost the account) | CFD | 25,212 | 4,136 | 6.1x | 107 | 229 | 1,039 | 7,600 | 16% |
 | FXIFY Pay Later 1-Step 100K (22 Dec; $5 entry + $569 at pass) | CFD | 12,384 | 2,296 | 5.4x | 107 | 229 | 579 | 3,800 | 16% |
 | Audacity Ability One 100K (ON HOLD: $10/lot commission; −$1.6K/yr if US100 lot = $1/pt, $13.9K if $10/pt; Malaysia unread) | CFD | 15,694 at $0 | 4,392 | 3.6x | 106 | 198 | 1,647 | 8,927 | 21% |
-| **Blueberry Flex 1-Step** (23 Dec; averages of 200 histories; price $500-900) | CFD | 21,153 | 2,100 | 10x | 138 | 425 | 700 | 2,863 | 0% |
+| **Blueberry Prime 2-Step 100K** (23 Dec; averages of 200 histories; one funded reset; $30.3K without it) | CFD | 40,435 | 7,308 | 5.5x | 95 | 229 | 2,436 | 8,293 | 0% |
+| **Blueberry Flex 1-Step** (23 Dec; averages of 200 histories; $835, one funded reset; $20.9K without it) | CFD | 25,188 | 2,505 | 10x | 124 | 312 | 835 | 2,815 | 0% |
 | Blueberry 1-Step Classic (replaced by Flex; 23 Dec: bot approved, per Jx; news days skipped; $8.7K if spread is 1 point wider) | CFD | 15,030 | 3,630 | 4.1x | 122 | 238 | 1,815 | | 0% |
 | **FTMO 2-Step Swing 100K** (23 Dec; 0.75% risk; average of 200 shuffled histories, not one history; payout columns with spreads 1 point worse) | CFD | 21,098 | 2,376 | 8.9x | 138 | | 1,188 | | |
 | **BrightFunded 2-Step Bright 100K** (23 Dec; 1.5% challenge / 1.25% funded; same basis) | CFD | 28,479 | 6,296 | 4.5x | 107 | | 2,099 | | |

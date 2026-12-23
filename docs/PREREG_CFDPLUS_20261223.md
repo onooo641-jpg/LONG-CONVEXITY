@@ -45,3 +45,11 @@ Prime also gets a second replay written from the rules page without the shared e
 Prime's news page (article 12140938) bans only opening a trade within 2 minutes of a scheduled high-impact release; closing and stops are always allowed. The bot opens at 09:35 New York;
 US high-impact releases are at 08:30, 09:45, 10:00, 14:00. Test: Prime 100K and 200K with no skipped days, resets none / funded, risks re-chosen on 2016-23 (+1), same bar, second replay as before.
 Use daily trading only if it also beats skipping on 2024-26 at +1 and +2.
+
+## Results (23 Dec)
+- **Part A FAIL.** Chosen on 2016-23: stop 0.09, no target. 2016-23 +5.4% at +1 but +3.9% at +2; 2024-26 -2.8% / -2.2%. No change to the bot.
+- **Part B:** Flex with one funded reset $25,188 / $23,154 / $21,019 against $20,882 / $18,734 / $16,749 without: ADOPTED. A challenge reset adds almost nothing.
+- **Part C:** Blueberry Prime 100K PASS (skipping news days, funded reset: $29,246 / $27,077 / $24,425). FTMO 1-Step passes ($17,129 / $13,988) but is below the FTMO Swing already chosen. FTMO Instant FAIL.
+- **Addendum 3 ADOPTED:** Prime every day, funded reset $40,435 / $36,850 / $32,765; 2016-23 $39,062 / $29,380 / $21,261; cash $7,308 (bad case $11,601); first payout 95 days, 3 challenges. Without any reset $30,317 / $27,566 / $23,767.
+- Part B's rule picked "both resets" for Prime by $107; the funded reset alone is used because it is simpler and equal within noise.
+- Not modelled: Blueberry's "risk limit adjustment", which can impose 1% per trade and a 30% best-day rule on a funded account.

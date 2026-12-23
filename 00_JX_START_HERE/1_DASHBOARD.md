@@ -11,12 +11,37 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
+## New: Blueberry Prime $100K makes about $40K/yr on paper (23 Dec, night)
+
+Blueberry is already cleared: your bot is approved, Malaysia is allowed, and US100 has no commission. Its **Prime 2-Step** account is much better than the one I told you to take.
+
+| Blueberry account | Average $/yr | Spreads 1 point worse | Older market (2016-23), 1 point worse | Cash needed (bad case) | First payout (typical) |
+|---|---|---|---|---|---|
+| **Prime $100K** ($812) **with one funded reset** | **40,435** | 36,850 | 29,380 | 7,308 (11,601) | 95 days, 3 challenges |
+| Prime $100K, never using a reset | 30,317 | 27,566 | 19,923 | 8,120 (14,616) | 95 days, 3 challenges |
+| **Prime $50K** ($406): half of the above | about 20,200 | about 18,400 | about 14,700 | about 3,650 (5,800) | same |
+| Flex $100K ($835) with one funded reset | 25,188 | 23,154 | 12,274 | 2,505 (5,010) | 124 days, 1 challenge |
+| Flex $100K, no reset | 20,882 | 18,734 | 8,418 | 2,505 (4,175) | |
+
+- **Why Prime is better:** 8% then 6% to pass, with 10% you may lose. No limit on risk per trade, no best-day rule, and it doesn't ban "one-sided bets". Only *opening* a trade near big news is banned, so the bot can trade every day.
+- **New trick, the funded reset:** if you lose a funded Blueberry account, you can pay double the challenge price **within 7 days** and start again already funded, once per account. That beats passing again, which takes months. Don't bother with the cheaper challenge reset: it adds almost nothing.
+- **Catch:** Blueberry can put a "risk limit adjustment" on a funded account: 1% risk per trade and no day above 30% of profit. If that happens, profit drops and I would re-size the bot. Tell me if you get that email.
+- **Payouts need 3 days of at least 0.5% profit inside each 14 days.** That is already in the numbers.
+- **Which first?** FundingPips $50K is still the first account. Prime $50K is a good early addition; Prime needs more cash than Flex.
+- Ask that your bot approval covers **Prime** (and Flex if you take both).
+- With Prime added and the reset on Flex, **ten account types average about $354K/yr on paper** (was $310K). They all take the same trade, so they win and lose together.
+- A second simulator written separately agrees within 0.5%. Not tested on Blueberry's own prices yet.
+
+**Tried and failed tonight:** a different stop and target for the challenge only (2 to 3% less in 2024-26), and FTMO's new Instant account ($6.5K/yr on $13.4K cash if spreads are 1 point worse). FTMO's 1-Step passes ($17.1K) but the Swing account you already have on the list is better.
+
+---
+
 ## New: rules read on the firms' own websites (23 Dec) → WSFunded ready, better Blueberry account found
 
 | Account | Average $/yr | Spreads 1 point worse | Older market (2016-23), 1 point worse | Cash needed (bad case) | First payout (typical) |
 |---|---|---|---|---|---|
 | **WSFunded Ultra $100K** ($529, less with sale codes) | **32,405** | 29,060 | 23,473 | 4,761 (8,384) | 100 days, 3 challenges |
-| **Blueberry Flex 1-Step $100K** (price not readable; passes at $500, $700 and $900) | **20,752 to 21,555** | 18,592 to 19,466 | 8,235 to 9,362 | 1,500 to 2,700 (4,500) | 138 days, 1 challenge |
+| **Blueberry Flex 1-Step $100K** ($835; see Prime above) | **20,752 to 21,555** | 18,592 to 19,466 | 8,235 to 9,362 | 1,500 to 2,700 (4,500) | 138 days, 1 challenge |
 
 - **WSFunded: nothing left to check.** Its help site (updated 14 Dec) says $0 commission on indices, US100 leverage 1:20 on Ultra, bots allowed, and Malaysia is not on its banned list. One account only.
 - **Blueberry: take the new Flex 1-Step, not the 1-Step Classic.** Target 12% but you may lose 12% (Classic: 10% and 6%). It earns more ($21K vs $17K) and stays good if spreads are wider; Classic doesn't. Half of the starts are paid on the first challenge. The bot sits out big-news days, because three trades opened or closed near big news close the account. Your bot approval should name this account type.
@@ -175,7 +200,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
 **What to buy, and in what order: see "Start here: the buying plan" at the top** (it replaces the old order, which started with FXIFY $200K: its $1,029 activation fee is too much for a small start). WSFunded: checked, no index commission (23 Dec). Don't buy FunderPro (out) or Hola (rules unreadable).
 
 **CFD count (23 Dec, evening): 14 firms pass on numbers** (The5ers not counted: its rules rule the bot out).
-- **8 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry (Flex), FTMO Swing, BrightFunded, **WSFunded**.
+- **8 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry (**Prime** and Flex), FTMO Swing, BrightFunded, **WSFunded**.
 - **3 waiting on one check:** AIFO, Audacity, CMC.
 - **3 not recommended (payout complaints):** Atlas, Hex, Alpha Forex Capital.
 

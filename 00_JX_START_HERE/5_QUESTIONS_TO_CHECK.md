@@ -16,7 +16,7 @@ Optional: **Venus** (passes at every commission tested up to $10/lot; its real q
 
 **WSFunded needs no check:** its help site says $0 on indices, 1:20 on Ultra, Malaysia not banned (23 Dec).
 
-**At Blueberry's checkout:** note the price of the **Flex 1-Step $100K** (passes up to at least $900).
+**Blueberry prices found (23 Dec):** Prime $100K $812 ($50K $406), Flex $100K $835. Make sure the bot approval names **Prime**.
 
 **FXIFY needs no check:** the $200K Pay Later account passes even at $6/lot. If checkout offers the "All-In (Commission Free)" price feed, pick it.
 

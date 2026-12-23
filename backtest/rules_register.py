@@ -1377,7 +1377,8 @@ REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"] = {
 }
 REGISTER["Blueberry Flex 1-Step 100K (CFD bot)"] = {**REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"],   # CFDVERIFY, 23 Dec 2026
     "purchase_limits_availability": ("ok", BBH + "16390472", "On sale since 17 Aug 2026, $5K-$100K."),
-    "fees_price_reset_activation": ("risk", "checkout page refuses automated reading", "Price unread; passes at $500, $700 and $900."),
+    "fees_price_reset_activation": ("modelled", BBH + "15285827", "$835 list; one reset per account within 7 days: challenge $585, "
+        "funded $1,670 (starts funded again). Reset fee not refundable."),
     "eval_target_drawdown": ("modelled", BBH + "16390472", "12% target, 12% static loss limit on equity."),
     "eval_consistency_min_days_time_limit": ("modelled", BBH + "16390472/16387798", "None. If one trade makes over 60% of the target (7.2%), 4 profitable "
         "days before the first payout: impossible at 0.75% risk and 8x target (6%)."),
@@ -1390,6 +1391,18 @@ REGISTER["Blueberry Flex 1-Step 100K (CFD bot)"] = {**REGISTER["Blueberry 1-Step
     "news_rules": ("modelled", BBH + "16390472", "No open/close within 5 min of red news or an unscheduled market-moving event, losers count too; three strikes for "
         "life close the account. The bot sits out red-news days; unscheduled events cannot be modelled."),
     "hold_time_microscalping_hft": ("ok", BBH + "9714626", "Tick scalping = consistently tiny targets; the bot aims for 8x its stop. No minimum hold time."),
+}
+REGISTER["Blueberry Prime 2-Step 100K (CFD bot)"] = {**REGISTER["Blueberry Flex 1-Step 100K (CFD bot)"],   # CFDPLUS, 23 Dec 2026
+    "purchase_limits_availability": ("ok", BBH + "12136509", "$2.5K-$200K, current terms since 17 Aug 2026."),
+    "fees_price_reset_activation": ("modelled", BBH + "15285827", "$812 list (50K $406, 200K $1,462); one reset per account within 7 days: phase 1 $568, phase 2 $812, funded $1,624."),
+    "eval_target_drawdown": ("modelled", BBH + "12136509/12136586", "8% then 6%; 10% static on equity."),
+    "eval_consistency_min_days_time_limit": ("ok", BBH + "12136509/12136639", "No consistency rule, no time limit; the 3 active days apply per reward cycle."),
+    "daily_loss_limit": ("modelled", BBH + "12136586", "4% of the initial balance from the higher of opening balance or equity."),
+    "funded_drawdown_lock": ("modelled", BBH + "12136586", "10% static; does not rise with profit."),
+    "payout_rules": ("modelled", BBH + "12136624/12136639", "Every 14 days, 80%, 3 days of at least 0.5% closed profit inside the cycle (days do not carry over). "
+        "A 'risk limit adjustment' (1% per idea, 30% best day) may be applied to any funded account by email: not modelled."),
+    "scaling_plan_contract_caps": ("modelled", BBH + "12136509/9762548", "Indices 1:10, sizing 8. No risk-per-idea limit, no lot limit. Scaling +25% per 3 months not counted."),
+    "news_rules": ("modelled", BBH + "12140938", "Only OPENING within 2 minutes of a scheduled high-impact release is banned; closing and stops always allowed. The bot opens at 09:35."),
 }
 TTP = "tentrade.com/wp-content/uploads/2026/06/funded-trader-2026.pdf"
 REGISTER["TenTrade TenEdge Instant 100K (CFD bot)"] = {

@@ -42,6 +42,10 @@ FIRMS = {
     # CFDVERIFY (23 Dec): 12% target / 12% loss limit; three news strikes close the account, so no trade on red USD news days
     "blueberry_flex": ("Blueberry Flex 1-Step", 935, 0.75, 0.75, 0, 0, 0.0, 0.125,
                        {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020015),
+    # CFDPLUS (23 Dec): 8% + 6%, 10% static, no per-trade limit; only OPENING near news is banned, so it trades every day
+    "blueberry_prime": ("Blueberry Prime 2-Step", 935, 1.25, 2.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020016),
+    "blueberry_prime50k": ("Blueberry Prime 2-Step 50K", 935, 1.25, 2.0, 0, 0, 0.0, 0.125,
+                           {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 8.0}}, 6020017),
     # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 0.75, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
     "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.25, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
@@ -50,8 +54,9 @@ FIRMS = {
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fxify50k": (5.0, 0),
         "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "brightfunded": (8.0, 3),
-        "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0)}
-PHASE2 = {"wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "brightfunded": (5.0, 3)}
+        "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0),
+        "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
+PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "brightfunded": (5.0, 3)}
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",

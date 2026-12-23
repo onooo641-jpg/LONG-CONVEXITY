@@ -8,7 +8,7 @@ rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 - `InpPassPct` = the firm's profit target in %. The bot closes the trade as soon as the account reaches it, then stops trading until you load the **funded** file.
 - `InpPassMinDays` = profitable days the firm wants first (Finotive and Blueberry 3, others 0).
 - `InpPassCommLot` = commission per lot, round trip, if your account is charged one (0 = none). Check it on the demo.
-- Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry Classic 10, Blueberry Flex 12, WSFunded 10 (phase 2: 5). All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
+- Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry Classic 10, Blueberry Flex 12, Blueberry Prime 8 (phase 2: 6), WSFunded 10 (phase 2: 5). All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
 - These rows replace the `InpEvalRiskPct` shown for those two firms in the table below.
 
 ## New firms (23 Dec): FTMO Swing and BrightFunded, three files each
@@ -46,7 +46,8 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | FXIFY Pay Later 50K (`InpAccountSize` 50000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; file `fxify50k`) | 935 | **1.5** (v1.29) | 0 | about a quarter of the 200K row | about a quarter |
 | Venus 1-Step (challenge and funded 1.0, `InpMaxLev` 20; file `venus`) | 935 | 1.0 | 0 | 50,308 | 1,350 |
 | FundingPips 1-Step Flex (`InpMaxLev` 20 challenge / 5 funded, official leverage; CFDFPLEV) | 935 | 1.5 | 0 | 26,243 (22 Dec audit) | 2,664 |
-| **Blueberry Flex 1-Step** (23 Dec, use this one; `InpRiskPct` 0.75, `InpMaxLev` 8, `InpNewsHold` true + `news_red_2027.csv`, both phases; never above 0.75%: the firm closes at 1% live loss) | 935 | 0.75 | 0 | 20,752-21,555 (average) | 1,500-2,700 |
+| **Blueberry Prime 2-Step 100K** (23 Dec, best at Blueberry; funded `InpRiskPct` 1.25, `InpMaxLev` 8, `InpNewsHold` **false**: trades every day; separate phase 2 file; files `blueberry_prime_*`, and `blueberry_prime50k_*` for the $50K) | 935 | **2.0** | 0 | 40,435 (average, one funded reset) | 7,308 |
+| **Blueberry Flex 1-Step** (23 Dec; `InpRiskPct` 0.75, `InpMaxLev` 8, `InpNewsHold` true + `news_red_2027.csv`, both phases; never above 0.75%: the firm closes at 1% live loss) | 935 | 0.75 | 0 | 20,752-21,555 (average) | 1,500-2,700 |
 | Blueberry 1-Step Classic (funded `InpRiskPct` 0.75, `InpMaxLev` 8, `InpNewsHold` true + `news_red_2027.csv`, both phases) | 935 | 0.75 | 0 | 15,030 (23 Dec, news days skipped) | 3,630 |
 | FXIFY Pay Later 200K (`InpAccountSize` 200000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; trades every day, no news file) | 935 | **1.5** (v1.29) | 0 | 25,212 | 4,136 |
 | Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |
@@ -61,7 +62,7 @@ Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With
 "hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.
 FXIFY Pro 2-Step is out (CFDRULES6: its $4,000 daily profit cap). Rule facts: `docs/NOTES_JX.md` (renders cfd68-cfd72).
 
-**News file for Blueberry:** copy `mt5/news_red_2027.csv` into the terminal's `MQL5/Files`. The bot then sits out every listed day. JOLTS,
+**News file for Blueberry (Flex and Classic only, not Prime):** copy `mt5/news_red_2027.csv` into the terminal's `MQL5/Files`. The bot then sits out every listed day. JOLTS,
 Conference Board and UMich dates are estimates: compare with a calendar's red USD events each week and add any missing line.
 
 ## Gap items closed 2026-12-18 (docs/PREREG_CFDFILLS_20261218.md)

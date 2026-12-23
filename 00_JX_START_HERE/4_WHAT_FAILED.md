@@ -115,3 +115,6 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | My Flash Funding / SwayFunded | 23 Dec 2026 | Passes on numbers ($25K/yr), but the firm was bought by SwayFunded: loss limits that trail, crypto-only payouts, mixed reviews |
 | PropLynq | 23 Dec 2026 | Good rules on paper (bots allowed, 10% fixed loss limit) but only one or two reviews. Look again in 6 months |
 | OANDA Prop Trader, Lux Trading Firm, Nordic Funder | 23 Dec 2026 | OANDA's closed in March 2026. The other two allow only a 6% loss and their bot rules are unclear |
+| Different stop and target only during the challenge | 23 Dec 2026 | Better in 2016-23 (+5%), worse in 2024-26 (-3%), so it is noise |
+| FTMO Instant $100K (no challenge, EUR 2,999) | 23 Dec 2026 | $6.5K/yr on $13.4K cash, loses in the older market |
+| FTMO 1-Step $100K | 23 Dec 2026 | Passes ($17.1K/yr) but needs twice the cash of FTMO Swing for less profit |

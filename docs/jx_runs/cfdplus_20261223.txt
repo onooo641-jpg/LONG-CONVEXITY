@@ -1,0 +1,111 @@
+### stop/target table (mode data)
+setting ('OD', 575) 0.125 8
+adopted setting, average result per trade in stops: ticks/bars mix 0.216 (24-26); bars 0.279
+stop | target | 16-23 and 24-26: average result per day in % of price before costs, share of winning days
+  0.0625 x3   0.0087 28%   0.0026 26%
+  0.0625 x5   0.0111 20%   0.0128 20%
+  0.0625 x8   0.0143 14%   0.0143 14%
+  0.0625 x12  0.0185 12%   0.0149 12%
+  0.0625 x99  0.0258 11%   0.0208 12%
+  0.0900 x3   0.0104 28%   0.0087 27%
+  0.0900 x5   0.0170 21%   0.0113 20%
+  0.0900 x8   0.0199 16%   0.0227 17%
+  0.0900 x12  0.0259 15%   0.0278 15%
+  0.0900 x99  0.0277 14%   0.0301 15%
+  0.1250 x3   0.0141 28%   0.0167 29%
+  0.1250 x5   0.0188 21%   0.0246 23%
+  0.1250 x8   0.0232 19%   0.0336 21%
+  0.1250 x12  0.0252 18%   0.0308 20%
+  0.1250 x99  0.0245 18%   0.0287 20%
+  0.1750 x3   0.0081 28%   0.0171 30%
+  0.1750 x5   0.0145 24%   0.0242 26%
+  0.1750 x8   0.0159 23%   0.0178 24%
+  0.1750 x12  0.0158 23%   0.0206 24%
+  0.1750 x99  0.0158 23%   0.0156 24%
+  0.2500 x3   0.0142 32%   0.0131 33%
+  0.2500 x5   0.0254 31%   0.0137 31%
+  0.2500 x8   0.0252 30%   0.0163 31%
+  0.2500 x12  0.0261 30%   0.0108 31%
+  0.2500 x99  0.0245 30%   0.0108 31%
+  0.3500 x3   0.0302 38%   0.0124 38%
+  0.3500 x5   0.0294 38%   0.0196 38%
+  0.3500 x8   0.0352 38%   0.0196 38%
+  0.3500 x12  0.0335 38%   0.0213 38%
+  0.3500 x99  0.0336 38%   0.0242 38%
+
+
+### Part A
+16-23, +1 point, 60 histories: total over 8 accounts, challenge setting (rows stop, columns target 3/5/8/12/99)
+  0.0625    31,777    58,353    85,780   123,796   146,486
+  0.0900    59,758    96,235   132,707   148,807   159,819
+  0.1250    73,384   119,648   146,058   155,665   156,349
+  0.1750    82,921   120,930   139,280   143,111   143,443
+  0.2500    95,413   127,554   133,381   134,502   133,014
+  0.3500    93,907   107,052   114,428   113,081   113,156
+chosen: (0.09, 99) | best per account: {'Venus': (0.0625, 99), 'Finotive 1-Phase': (0.175, 12), 'FundingPips Flex': (0.09, 99), 'FXIFY Pay Later 200K': (0.25, 12), 'Blueberry Flex': (0.0625, 99), 'FTMO Swing': (0.09, 99), 'BrightFunded': (0.09, 99), 'WSFunded Ultra': (0.125, 99)}
+account | risk now/new | 16-23 +1 now -> new | 24-26 +0, +1, +2 now -> new | cash now -> new (24-26, +1)
+  Venus                  1.00%/1.00% | 38,746 -> 45,152 | 61,704 -> 65,624, 56,874 -> 60,835, 52,057 -> 55,705 | 900 -> 1,350
+  Finotive 1-Phase       2.00%/1.50% | 31,660 -> 29,443 | 48,130 -> 43,432, 44,110 -> 40,141, 40,768 -> 36,948 | 5,669 -> 5,200
+  FundingPips Flex       1.50%/1.50% | 23,492 -> 25,684 | 33,960 -> 35,324, 31,345 -> 32,496, 28,525 -> 30,305 | 1,998 -> 2,271
+  FXIFY Pay Later 200K   1.50%/1.50% | 18,264 -> 17,056 | 33,575 -> 31,391, 29,971 -> 27,442, 26,583 -> 24,421 | 3,107 -> 3,107
+  Blueberry Flex         0.75%/0.75% | 8,418 -> 10,627 | 25,888 -> 28,844, 23,558 -> 26,163, 20,944 -> 24,173 | 1,670 -> 2,505
+  FTMO Swing             0.75%/0.75% | 8,485 -> 11,028 | 24,839 -> 25,540, 21,859 -> 21,822, 18,765 -> 18,896 | 2,376 -> 2,970
+  BrightFunded           1.50%/1.50% | 16,002 -> 16,279 | 37,560 -> 31,932, 33,263 -> 27,140, 29,910 -> 24,087 | 4,722 -> 4,722
+  WSFunded Ultra         2.00%/2.00% | 23,473 -> 22,355 | 41,019 -> 37,912, 36,696 -> 33,848, 32,873 -> 30,260 | 3,832 -> 3,703
+  TOTAL 16-23 +0: 231,851 -> 240,241 (+3.6%)
+  TOTAL 16-23 +1: 168,539 -> 177,624 (+5.4%)
+  TOTAL 16-23 +2: 121,702 -> 126,478 (+3.9%)
+  TOTAL 24-26 +0: 306,677 -> 300,000 (-2.2%)
+  TOTAL 24-26 +1: 277,675 -> 269,886 (-2.8%)
+  TOTAL 24-26 +2: 250,424 -> 244,795 (-2.2%)
+
+
+### Parts B and C (repeat identical)
+program | risk | 24-26 +0/+1/+2 | lose (+1) | cash 50%/90% | 16-23 +0/+1/+2 | verdict
+  Blueberry Flex 100K, reset none            0.75%/0.75% | 20,882 / 18,734 / 16,749 | 1% | 2,505/4,175 | 13,900 / 8,418 / 5,022 | PASS
+  Blueberry Flex 100K, reset challenge       0.75%/0.75% | 21,002 / 18,877 / 16,909 | 1% | 2,255/3,675 | 14,047 / 8,643 / 5,344 | PASS
+  Blueberry Flex 100K, reset funded          0.75%/0.75% | 25,188 / 23,154 / 21,019 | 0% | 2,505/5,010 | 18,086 / 12,274 / 8,202 | PASS
+  Blueberry Flex 100K, reset both            0.75%/0.75% | 24,379 / 22,359 / 20,218 | 0% | 2,505/4,223 | 17,577 / 11,463 / 7,537 | PASS
+  Blueberry Prime 100K s8, reset none        2.00%/1.25% | 24,862 / 22,121 / 19,765 | 3% | 6,496/11,449 | 17,279 / 11,138 / 6,027 | PASS
+  Blueberry Prime 100K s8, reset challenge   2.00%/1.25% | 26,366 / 23,651 / 21,360 | 1% | 5,440/10,068 | 18,545 / 13,032 / 8,048 | PASS
+  Blueberry Prime 100K s8, reset funded      2.00%/1.25% | 29,246 / 27,077 / 24,425 | 2% | 5,684/12,180 | 22,694 / 15,835 / 10,769 | PASS
+  Blueberry Prime 100K s8, reset both        2.00%/1.25% | 29,706 / 26,806 / 24,248 | 1% | 5,440/10,320 | 22,342 / 15,942 / 10,659 | PASS
+  Blueberry Prime 100K s4, reset none        2.00%/1.00% | 9,978 / 8,617 / 7,281 | 14% | 3,248/5,684 | 6,494 / 3,480 / 831 | fail
+  Blueberry Prime 100K s4, reset challenge   2.00%/1.25% | 10,726 / 9,264 / 7,999 | 10% | 2,760/4,952 | 7,574 / 4,412 / 1,710 | fail
+  Blueberry Prime 100K s4, reset funded      1.50%/1.25% | 12,304 / 10,711 / 9,322 | 7% | 3,248/5,684 | 9,506 / 5,603 / 2,688 | PASS
+  Blueberry Prime 100K s4, reset both        1.50%/1.25% | 12,352 / 10,722 / 9,430 | 6% | 2,760/5,440 | 9,437 / 5,702 / 2,965 | PASS
+  Blueberry Prime 200K s8, reset none        2.00%/1.25% | 50,502 / 45,094 / 40,445 | 2% | 11,696/20,614 | 35,533 / 23,464 / 13,498 | PASS
+  Blueberry Prime 200K s8, reset funded      2.00%/1.25% | 59,381 / 55,117 / 49,892 | 1% | 10,234/21,930 | 46,439 / 32,986 / 23,114 | PASS
+  FTMO 1-Step 100K s8                        0.75%/0.75% | 17,129 / 13,988 / 11,216 | 8% | 4,941/9,333 | 13,324 / 7,355 / 2,632 | PASS
+  FTMO Instant 100K s8 buffer 0%             1.00%/0.50% | 8,934 / 6,498 / 4,046 | 20% | 13,408/26,816 | 6,751 / -712 / -7,314 | fail
+  FTMO Instant 100K s8 buffer 5%             1.00%/0.50% | 2,257 / 379 / -1,366 | 49% | 16,760/26,816 | 482 / -5,439 / -10,685 | fail
+  FTMO Instant 100K s8 buffer 10%            1.00%/0.50% | 715 / -1,243 / -3,024 | 60% | 16,441/27,812 | -1,991 / -7,396 / -12,032 | fail
+  FTMO 1-Step 100K s20                       0.75%/0.75% | 17,094 / 13,995 / 11,246 | 8% | 4,941/9,333 | 14,081 / 7,340 / 2,562 | PASS
+  FTMO Instant 100K s20 buffer 0%            1.00%/0.50% | 8,934 / 6,498 / 4,046 | 20% | 13,408/26,816 | 6,955 / -529 / -7,324 | fail
+  FTMO Instant 100K s20 buffer 5%            1.00%/0.50% | 2,257 / 379 / -1,366 | 49% | 16,760/26,816 | 627 / -5,327 / -10,693 | fail
+  FTMO Instant 100K s20 buffer 10%           1.00%/0.50% | 715 / -1,243 / -3,024 | 60% | 16,441/27,812 | -1,994 / -7,433 / -12,044 | fail
+  Blueberry Flex 100K, reset funded      first payout: median 124 days (slow 1 in 10: 312), $2,815, 1 challenges; within 1/2/3/5: 52%/80%/92%/97%; never 0%
+  Blueberry Prime 100K s8, reset funded  first payout: median 145 days (slow 1 in 10: 376), $10,793, 3 challenges; within 1/2/3/5: 20%/41%/58%/77%; never 0%
+  Blueberry Prime 200K s8, reset funded  first payout: median 145 days (slow 1 in 10: 376), $21,585, 3 challenges; within 1/2/3/5: 20%/41%/58%/77%; never 0%
+  second replay, Prime 100K funded reset, 16-23 +0: 22,699 against 22,694 (+0.0%)
+  second replay, Prime 100K funded reset, 16-23 +1: 15,854 against 15,835 (+0.1%)
+  second replay, Prime 100K funded reset, 16-23 +2: 10,752 against 10,769 (-0.2%)
+  second replay, Prime 100K funded reset, 24-26 +0: 29,291 against 29,246 (+0.2%)
+  second replay, Prime 100K funded reset, 24-26 +1: 27,158 against 27,077 (+0.3%)
+  second replay, Prime 100K funded reset, 24-26 +2: 24,483 against 24,425 (+0.2%)
+
+
+### Addendum 3: Prime every day (mode D, repeat identical)
+program | risk | 24-26 +0/+1/+2 | lose (+1) | cash 50%/90% | 16-23 +0/+1/+2 | verdict
+  Blueberry Prime 100K s8, reset none, every day 2.00%/1.25% | 30,317 / 27,566 / 23,767 | 3% | 8,120/14,616 | 29,173 / 19,923 / 13,023 | PASS
+  Blueberry Prime 100K s8, reset funded, every day 2.00%/1.25% | 40,435 / 36,850 / 32,765 | 0% | 7,308/11,601 | 39,062 / 29,380 / 21,261 | PASS
+  Blueberry Prime 200K s8, reset none, every day 2.00%/1.25% | 61,901 / 56,506 / 49,020 | 3% | 14,620/26,316 | 59,710 / 41,473 / 27,999 | PASS
+  Blueberry Prime 200K s8, reset funded, every day 2.00%/1.25% | 82,348 / 75,276 / 67,237 | 0% | 13,158/20,740 | 79,670 / 60,601 / 44,715 | PASS
+  Blueberry Prime 100K s8, reset funded, every day first payout: median 95 days (slow 1 in 10: 229), $8,293, 3 challenges; within 1/2/3/5: 16%/45%/62%/76%; never 0%
+  Blueberry Prime 200K s8, reset funded, every day first payout: median 95 days (slow 1 in 10: 229), $16,586, 3 challenges; within 1/2/3/5: 16%/45%/62%/76%; never 0%
+  second replay, Prime 100K funded reset, 16-23 +0: 39,160 against 39,062 (+0.3%)
+  second replay, Prime 100K funded reset, 16-23 +1: 29,474 against 29,380 (+0.3%)
+  second replay, Prime 100K funded reset, 16-23 +2: 21,307 against 21,261 (+0.2%)
+  second replay, Prime 100K funded reset, 24-26 +0: 40,631 against 40,435 (+0.5%)
+  second replay, Prime 100K funded reset, 24-26 +1: 36,972 against 36,850 (+0.3%)
+  second replay, Prime 100K funded reset, 24-26 +2: 32,889 against 32,765 (+0.4%)
