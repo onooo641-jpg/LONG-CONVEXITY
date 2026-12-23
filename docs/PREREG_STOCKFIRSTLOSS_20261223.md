@@ -20,3 +20,14 @@ paid monthly at 50/70/80/100%. Deposit gone = a new deposit. Cash = the most mon
 ## Choice and pass (as CFDOTHER2)
 Choice = highest min over 2016-20 and 2021-23 of $/yr x min(1, ($/yr / cash) / 2). Pass Stage 1: 2024-26 >= $10K/yr and $/yr / cash >= 2; 2016-20 and 2021-23 >= 0; stress cost > 0 in 2024-26; top-20
 median 2024-26 >= $10K. Kill-only: a survivor needs real fund prices and a rules gate. Signals are known at the entry bar; payouts use only past trades.
+
+## Results (23 Dec): 0 passes
+`docs/jx_runs/stockfirstloss_20261223.txt` (1,260 setups), `docs/jx_runs/stockfirstloss_bot_20261223.txt` (the bot's exact setting, context).
+- **Trade The Pool 100K:** chosen setup $6,351/yr (cash $3,116, 2.0x), but -$94 at double cost and top-20 median $2,785. Bot setting by hand: $5,383 / $1,549 / $1,330, cash $2,725, $1,399 at double
+  cost. 200K: $10,820 chosen (1.1x), $9,691 bot setting (1.3x). FAIL. Close to one Lucid account on paper, but hand-placed daily, thin on cost, and country list, commission and account limit unread.
+- **First-loss / own deposit $10K:** chosen setups make -$5,269 to $3,364/yr. Bot setting: 50% share $3,084, 70% $4,677, 80% $6,787, own broker (100%) $8,834. FAIL everywhere (best 0.9x). Deepest losing
+  stretch 48 R in 2024-26, so 2% risk per trade can empty the deposit. A first-loss firm is always worse than the same trade in an own broker account unless its leverage is needed; this trade needs 13x at 2% risk.
+- **Options (Vanquish):** out on eligibility, US residents only.
+- Per-trade edge of the bot setting on futures bars: +0.10 to +0.15 R after cost, t 1.3-1.4 in each period. Positive in all three, not statistically strong in any one alone.
+- Timing check: the bot enters when the 09:35 bar closes (09:36:00). Tick-replay direction equals the futures direction at 09:36:00 on 99.1% of 704 days (89.1% at 09:35:00). Earlier figures stand.
+- zimtra.com and tradethepool.com did not open from the sandbox today; Zimtra's terms are unread (own deposit at risk, so covered by Test 2's upper bound).
