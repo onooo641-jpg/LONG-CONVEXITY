@@ -1,0 +1,62 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+PERPBOOK: 1260 rules, 14 programs, walk-forward 2021-2026
+  E8 One dd6 100K         24-26   -2,574 cash  11,224 ratio -0.2 bought 57 payouts 2 biggest 12,185 | 21-23   19,912 cash 31,720 | 2x cost -12,620 | train 2/3/4y -12,296/-2,574/-6,642 | fail C1,C3,C4
+      2024: DRIVE0+60 fade f0.35 k5 24h + NQ+60 f0.2 k20 8h | risk 0.4% cap none buf 6% | training score 41,534
+      2025: NQ+60 f0.35 k20 8h | risk 0.7% cap none buf 2% | training score 17,693
+      2026: DRIVE0+60 fade f0.7 k2 24h + BIG0 8h>1.25 f0.2 k20 24h | risk 0.4% cap none buf 6% | training score 12,223
+  E8 One dd10 100K        24-26   -8,183 cash  23,099 ratio -0.4 bought 56 payouts 1 biggest 14,981 | 21-23    3,294 cash 73,440 | 2x cost -13,156 | train 2/3/4y -10,287/-8,183/-9,588 | fail C1,C3,C4
+      2024: DRIVE810+30 fade f0.35 k2 24h + NQ+60 f0.2 k5 8h | risk 0.7% cap none buf 6% | training score 45,634
+      2025: NQ+60 f0.2 k5 8h | risk 0.7% cap none buf 4% | training score 37,210
+      2026: DRIVE0+60 fade f0.35 k5 24h + BIG480 8h>0.75 fade f0.7 k20 24h | risk 0.4% cap none buf 6% | training score 19,462
+  E8 One dd14 100K        24-26      541 cash  16,530 ratio  0.0 bought 38 payouts 2 biggest 23,163 | 21-23    9,887 cash 31,320 | 2x cost -16,643 | train 2/3/4y -20,650/541/-11,403 | fail C1,C3,C4
+      2024: DRIVE0+60 fade f0.2 k20 24h + RANK1 f0.7 k5 72h | risk 0.7% cap none buf 4% | training score 64,177
+      2025: DRIVE0+60 fade f0.35 k5 24h + BIG960 8h>0.75 f0.35 k5 8h | risk 0.4% cap none buf 2% | training score 22,926
+      2026: DRIVE0+60 fade f0.7 k20 24h + BIG960 24h>0.75 f0.35 k5 24h | risk 0.7% cap none buf 6% | training score 34,546
+  E8 Pro 100K             24-26   -1,037 cash   2,928 ratio -0.4 bought 6 payouts 0 biggest 0 | 21-23     -867 cash 2,928 | 2x cost -1,902 | train 2/3/4y -2,031/-1,037/-888 | fail C1,C2,C3,C4
+      2024: DRIVE810+30 fade f0.35 k2 24h | risk 0.1% cap 2% buf 4% | training score 2,672
+      2025: NQ+60 f0.7 k2 8h | risk 0.4% cap none buf 4% | training score 2,154
+      2026: RANK1 f0.35 k20 72h + NQ+60 f0.35 k5 8h | risk 0.1% cap none buf 4% | training score 893
+  E8 Classic 50K          24-26      -87 cash   4,701 ratio -0.0 bought 21 payouts 6 biggest 2,618 | 21-23     -593 cash 14,482 | 2x cost -3,356 | train 2/3/4y -2,803/-87/-664 | fail C1,C2,C3,C4
+      2024: DRIVE0+60 fade f0.35 k5 24h | risk 0.1% cap none buf 6% | training score 12,390
+      2025: NQ+60 f0.2 k5 8h | risk 0.4% cap none buf 2% | training score 11,441
+      2026: DRIVE0+60 fade f0.35 k20 24h | risk 0.1% cap 2% buf 6% | training score 6,487
+  Velotrade 2-Step 100K   24-26   16,127 cash  11,535 ratio  1.4 bought 30 payouts 8 biggest 15,380 | 21-23   33,685 cash 9,228 | 2x cost 2,574 | train 2/3/4y 15,907/16,127/12,414 | fail C1
+      2024: DRIVE0+60 fade f0.7 k2 24h | risk 0.4% cap none buf 4% | training score 45,614
+      2025: DRIVE0+60 fade f0.7 k2 24h | risk 0.4% cap none buf 4% | training score 34,710
+      2026: DRIVE0+60 fade f0.7 k20 24h | risk 0.4% cap none buf 4% | training score 36,164
+  Velotrade 1-Step 100K   24-26   13,996 cash  11,825 ratio  1.2 bought 31 payouts 10 biggest 18,297 | 21-23    6,212 cash 38,630 | 2x cost -4,788 | train 2/3/4y 618/13,996/8,770 | fail C1,C3,C4
+      2024: DRIVE0+60 fade f0.35 k5 24h + BIG960 8h>0.75 f0.35 k5 8h | risk 0.4% cap none buf 4% | training score 53,991
+      2025: DRIVE0+60 fade f0.35 k5 24h + BIG960 8h>0.75 f0.35 k2 24h | risk 0.4% cap none buf 4% | training score 26,735
+      2026: DRIVE0+60 fade f0.7 k20 24h + BIG960 8h>1.25 f0.7 k5 8h | risk 0.4% cap none buf 4% | training score 19,839
+  Propr Classic 100K      24-26    3,036 cash   6,993 ratio  0.4 bought 20 payouts 10 biggest 4,835 | 21-23    7,261 cash 31,089 | 2x cost -7,295 | train 2/3/4y -4,345/3,036/-2,279 | fail C1,C3,C4
+      2024: DRIVE0+60 fade f0.2 k20 24h | risk 0.1% cap none buf 4% | training score 23,488
+      2025: DRIVE0+60 fade f0.7 k5 24h | risk 0.2% cap none buf 2% | training score 11,933
+      2026: DRIVE0+60 fade f0.7 k20 24h | risk 0.2% cap none buf 4% | training score 10,645
+  Propr Pro 100K          24-26    2,319 cash   6,291 ratio  0.4 bought 22 payouts 6 biggest 4,551 | 21-23    3,747 cash 19,377 | 2x cost -3,587 | train 2/3/4y -1,834/2,319/2,562 | fail C1,C3,C4
+      2024: DRIVE0+60 fade f0.7 k5 24h | risk 0.2% cap none buf 4% | training score 20,344
+      2025: DRIVE0+60 fade f0.7 k5 24h | risk 0.2% cap none buf 4% | training score 10,441
+      2026: DRIVE0+60 fade f0.7 k2 24h | risk 0.2% cap none buf 6% | training score 10,364
+  Propr Turbo 100K        24-26   -1,138 cash   5,850 ratio -0.2 bought 23 payouts 3 biggest 2,600 | 21-23     -411 cash 30,150 | 2x cost -4,783 | train 2/3/4y -4,262/-1,138/217 | fail C1,C2,C3,C4
+      2024: BIG480 8h>1.25 f0.2 k5 24h | risk 0.7% cap none buf 4% | training score 10,699
+      2025: DRIVE0+60 fade f0.7 k5 24h + BIG960 8h>0.75 f0.7 k2 8h | risk 0.2% cap none buf 2% | training score 5,436
+      2026: DRIVE0+60 fade f0.7 k2 24h | risk 0.2% cap none buf 6% | training score 6,359
+  CFT 2-Phase 100K        24-26   17,273 cash  11,880 ratio  1.5 bought 36 payouts 5 biggest 23,523 | 21-23  -14,694 cash 71,940 | 2x cost -1,268 | train 2/3/4y 11,632/17,273/12,405 | fail C1,C2,C3
+      2024: DRIVE0+60 fade f0.2 k2 24h | risk 0.4% cap none buf 4% | training score 51,290
+      2025: DRIVE0+60 fade f0.7 k2 24h | risk 0.4% cap none buf 4% | training score 40,766
+      2026: DRIVE0+60 fade f0.7 k2 24h | risk 0.4% cap none buf 4% | training score 37,585
+  CFT 1-Phase Pro 100K    24-26   -4,624 cash  17,706 ratio -0.3 bought 50 payouts 6 biggest 8,529 | 21-23   10,572 cash 20,430 | 2x cost -12,249 | train 2/3/4y -1,955/-4,624/3,970 | fail C1,C3,C4
+      2024: DRIVE0+60 fade f0.35 k20 24h | risk 0.2% cap none buf 4% | training score 22,584
+      2025: NQ+60 f0.35 k5 8h | risk 0.7% cap none buf 4% | training score 14,264
+      2026: NQ+60 f0.35 k2 8h | risk 0.7% cap none buf 4% | training score 14,631
+  HyroTrader 2-Step 200K  24-26   13,343 cash   7,752 ratio  1.7 bought 12 payouts 10 biggest 8,000 | 21-23   -9,120 cash 29,070 | 2x cost -8,925 | train 2/3/4y 2,942/13,343/170 | fail C1,C2,C3,C4
+      2024: DRIVE0+60 fade f0.35 k5 24h + BIG960 8h>0.75 f0.35 k5 8h | risk 0.2% cap none buf 4% | training score 41,202
+      2025: DRIVE0+60 fade f0.7 k2 24h + BIG960 8h>0.75 f0.35 k5 8h | risk 0.4% cap none buf 4% | training score 25,059
+      2026: DRIVE0+60 fade f0.7 k20 24h + BIG480 8h>0.75 fade f0.7 k2 24h | risk 0.7% cap 2% buf 4% | training score 39,897
+  DojiFunded 2-Step 100K  24-26   -2,466 cash  12,075 ratio -0.2 bought 25 payouts 6 biggest 2,444 | 21-23  -12,200 cash 63,366 | 2x cost -10,552 | train 2/3/4y -4,412/-2,466/1,679 | fail C1,C2,C3,C4
+      2024: DRIVE0+60 fade f0.35 k20 24h + BIG960 8h>0.75 f0.35 k5 8h | risk 0.4% cap none buf 6% | training score 35,035
+      2025: DRIVE0+60 fade f0.35 k5 24h + BIG960 8h>0.75 f0.35 k2 24h | risk 0.2% cap none buf 2% | training score 14,363
+      2026: DRIVE0+60 fade f0.7 k2 24h | risk 0.4% cap none buf 6% | training score 18,140
+
+real	1m54.166s
+user	6m46.202s
+sys	0m9.112s

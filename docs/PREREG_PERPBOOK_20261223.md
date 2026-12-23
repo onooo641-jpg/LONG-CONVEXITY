@@ -27,3 +27,14 @@ New account after a breach: open positions are re-entered at cost.
 ## Pass (per program): stage 2 only, nothing is told to Jx as a pass before a separate 5-minute replay
 C1 2024-26 >= $10K/yr and >= 2x cash; C2 2021-23 walk-forward >= 0; C3 2024-26 > 0 at 2x cost; C4 the median of training on 2, 3 and 4 years >= $10K; C5 beats random directions (same signals, 100 runs) at the 95th percentile.
 About 14 programs are tried, so one lone pass is weak evidence.
+
+Details fixed before the first run: the NQ leg risks 3 x a coin's risk (one market against ten coins). Book weights 1 / number of families. The "payout buffer" grid 2 / 4 / 6% is the buffer left in E8 One and the profit level at which on-demand firms are asked. Phase targets, floors and payouts are judged at the end of each UTC day; losses every hour.
+
+## Result, first run (23 Dec): 0 of 14 programs pass C1-C4
+Closest: Velotrade 2-Step $16,127/yr on $11,535 (1.4x; $12-16K whichever of 2/3/4 years it trains on), CFT 2-Phase $17,273 on $11,880 (2021-23 negative), HyroTrader $13,343 on $7,752 (2021-23 negative, training window decides). `docs/jx_runs/perpbook_20261223.txt`.
+
+## Addendum A (written before its run; 2024-26 of the first run has been seen)
+Omission: one risk was used for both stages, while every CFD test chose challenge and funded risk separately, and no daily loss stop was offered. Added for all 14 programs, chosen in the same training years: challenge risk x funded risk (4 x 4), and a daily stop at -1.5% or none (hourly mark, books that end within 24 h). Everything else, including the bar C1-C5, unchanged. This is the last refinement of this search.
+Two checks that cannot create a pass:
+- Bound: the same chosen books with the worst price inside the hour ignored. If a program fails even so, the pessimistic hourly sum is not the reason.
+- Engine check: Velotrade 2-Step on ETH alone with the settings of `scripts/velotrade_eth_20261223.py`, against that 5-minute replay.
