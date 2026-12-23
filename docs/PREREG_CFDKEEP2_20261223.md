@@ -47,3 +47,5 @@ Part F: ticks 2024-26, extra round-trip spread in points, both phases (2024-26 /
 ```
 Bugs found while running (before any figure was used): an imported module rewrites sys.argv (now an env var); pool workers reused already-shifted
 signals (two rows were identical), fixed by keeping the original signal list.
+
+**Superseded for FXIFY (23 Dec):** these figures ignore its news rule. See docs/PREREG_CFDNEWS2_20261223.md ($14,892, fails at $6/lot).

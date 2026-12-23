@@ -2760,3 +2760,6 @@ of the $/yr and $5 turns 2016-20 negative nearly everywhere. Only FundingPips ha
 
 ## CFDKEEP2 (23 Dec 2026)
 Jx: don't skip Blueberry or FXIFY. FXIFY Pay Later at the $200K size passes at $25.2K/yr on ticks and survives 3 points extra spread and $6/lot; replaces the 100K. Blueberry by hand (entry +2 min) fails; the bot itself needs Blueberry's written consent after full disclosure (code written with an AI assistant). See docs/PREREG_CFDKEEP2_20261223.md.
+
+## CFDNEWS2 (23 Dec 2026)
+Jx reports Blueberry approves the bot. Its official news rule (2 min, stops included) is met by skipping red USD days: $15.0K/yr, thin on spread. The same rule cuts FXIFY 200K from $25.2K to $14.9K and makes it fail at $6/lot. Presets added for both.

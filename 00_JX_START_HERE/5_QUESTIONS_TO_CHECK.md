@@ -15,10 +15,11 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 
 Optional: **Venus** (passes at every commission tested up to $10/lot).
 
-**FXIFY needs no check:** the $200K Pay Later account passes even at $6/lot. If checkout offers the "All-In (Commission Free)" price feed, pick it.
+**FXIFY** (one look at checkout, no payment): choose Pay Later, $200K. Does it offer the "All-In (Commission Free)" price feed? With it, $14.9K/yr. Without it, skip: at $6/lot it loses money.
 
-Settled from the firms' own pages (23 Dec): **Finotive** US100 commission is 0%. **Blueberry** charges no index commission, but the bot needs its
-written approval first. Optional, $11.4K/yr at stake: ask in its live chat whether a bot whose code was written with an AI assistant, to your own strategy, is allowed. Say it exactly like that. Don't buy before a yes.
+**Blueberry:** bot approved (you, 23 Dec); no index commission. Keep a screenshot of their reply. Worth a look: the US100 spread around 22:35 Malaysia time on its public test login (help article "Do you offer trial accounts").
+
+Settled from the firm's own page (23 Dec): **Finotive** US100 commission is 0%.
 
 ## B. Only if its website comes back
 

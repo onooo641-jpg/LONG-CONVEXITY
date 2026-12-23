@@ -1459,3 +1459,14 @@ for _c, _st, _tx in (
     ("commission", "modelled", "Passes at 0-3 points extra round-trip spread and at $6/lot (raw feed, third-party figure): CFDKEEP2."),
 ):
     REGISTER[_FX2][_c] = (_st, REGISTER[_FX1][_c][1], _tx)
+
+# CFDNEWS2 (23 Dec): news rules priced by sitting out red USD news days (EA InpNewsHold).
+_BB = "Blueberry 1-Step Classic 100K (CFD bot)"
+REGISTER[_BB]["news_rules"] = ("modelled", BBH + "9715375", "No open, close, stop/target hit or order change within 2 minutes of red news "
+    "(US100: USD news); 3+ in a payout request voids it and resets the account. Bot skips those days; JOLTS/CB/UMich dates are estimates.")
+REGISTER[_BB]["bots_own_strategy"] = ("ok", "Jx, 23 Dec 2026", "Jx reports that Blueberry approves the bot (AI-written code disclosed). Written reply not "
+    "seen by us; rule 9550892 requires consent before the first trade.")
+for _k in (_FX1, _FX2):
+    REGISTER[_k]["news_rules"] = ("modelled", "fxify.com/pass-now-pay-later", "Restricted 2 minutes each side of 'applicable' news; bot skips red USD days.")
+REGISTER[_FX2]["commission"] = ("risk", REGISTER[_FX1]["commission"][1], "With news days skipped it passes only on the All-In (commission-free) feed "
+    "and up to about 1 point of extra spread; fails at $6/lot. Whether Pay Later offers All-In is unread.")

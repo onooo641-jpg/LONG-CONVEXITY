@@ -56,7 +56,8 @@ def run(job):
 
 def main():
     K.setup()
-    jobs = [(K.BB, "N0", 0), (K.BB, "N1", 0), (K.BB, "N2", 0)] + [(K.FX2, x, 0) for x in ("N0", "N1", "N2")] + [(K.FX2, "N2", 6)]
+    jobs = [(K.BB, "N0", 0), (K.BB, "N1", 0), (K.BB, "N2", 0)] + [(K.FX2, x, 0) for x in ("N0", "N1", "N2")] + [(K.FX2, "N2", 6)] \
+        + [(K.FX2, "N2", c) for c in (1, 2, 3)] + [(K.BB, "N2", c) for c in (1, 2)]      # context rows, added after the first run
     print("Ticks 2024-26; $/yr 2024-26 / 2021-23 / 2016-20, cash 2024-26")
     with mp.get_context("fork").Pool(4) as p:
         for (n, cell, c), o, (tot, sk) in p.map(run, jobs, chunksize=1):
