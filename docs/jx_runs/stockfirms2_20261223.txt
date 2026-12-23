@@ -1,4 +1,4 @@
-STOCKFIRMS2: 1,620 setups x 108 risk cells x 9 plans
+STOCKFIRMS2: 1,620 setups x 108 risk cells x 11 plans
   Single Session equities 100K     RTY +120m follow stop 0.75 target 1 cell (0.05, 0.05, 0.25) | 2024-26    -425 2021-23    -200 2016-20    -120 | cash 1,200 ratio -0.4 bought 2 paid 0x | 2x cost -638 | top-20 median -213 | fail C1,C2,C3,C4
   TradeFundrr Stocks 100K          ES +120m follow stop 0.5 target 2 cell (0.1, 0.5, 0.25) | 2024-26   2,319 2021-23   2,974 2016-20   2,215 | cash 4,228 ratio 0.5 bought 7 paid 11x | 2x cost -1,363 | top-20 median -2,461 | fail C1,C3,C4
   TradeFundrr Stocks 100K ($399)   ES +120m follow stop 0.5 target 2 cell (0.1, 0.5, 0.25) | 2024-26   2,808 2021-23   3,500 2016-20   2,530 | cash 3,428 ratio 0.8 bought 7 paid 11x | 2x cost -655 | top-20 median -2,228 | fail C1,C3,C4
@@ -8,12 +8,15 @@ STOCKFIRMS2: 1,620 setups x 108 risk cells x 9 plans
   Strix Options 100K               NQ +5m follow stop 0.3 target 4 cell (0.15, 0.3, 0.25) | 2024-26 -11,005 2021-23   8,563 2016-20   6,262 | cash 31,063 ratio -0.4 bought 54 paid 1x | 2x cost -10,846 | top-20 median -1,209 | fail C1,C3,C4
   OptionsFunding Growth 100K       NQ +120m follow stop 1.0 target 4 cell (0.5, 0.5, 0.25) | 2024-26 -21,316 2021-23  10,916 2016-20   4,509 | cash 60,170 ratio -0.4 bought 112 paid 2x | 2x cost -23,281 | top-20 median -3,747 | fail C1,C3,C4
   OptionsFunding Express 100K      RTY +30m follow stop 1.0 target 0.5 cell (0.3, 0.05, 0.25) | 2024-26  -7,044 2021-23  -2,482 2016-20  -2,517 | cash 19,883 ratio -0.4 bought 33 paid 0x | 2x cost -7,196 | top-20 median -6,591 | fail C1,C2,C3,C4
+  TradeFundrr Express Stocks 100K  RTY +15m follow stop 0.25 target 8 cell (0.05, 0.15, 0.25) | 2024-26  -7,134 2021-23   2,380 2016-20   2,393 | cash 28,352 ratio -0.3 bought 22 paid 10x | 2x cost -12,195 | top-20 median -1,708 | fail C1,C3,C4
+  TradeFundrr Express Options 25K  RTY +30m follow stop 0.5 target 0.5 cell (0.05, 0.15, 0.25) | 2024-26  -4,542 2021-23   2,575 2016-20   1,095 | cash 14,337 ratio -0.3 bought 21 paid 16x | 2x cost -6,535 | top-20 median -4,110 | fail C1,C3,C4
 The bot's nearest setting by hand (NQ +5m follow, stop 0.15, target 8; risk cell chosen 2016-23):
   Single Session equities 100K     2024-26  -1,913 2021-23  -1,001 2016-20  -1,799 | cash 5,400
   TradeFundrr Stocks 100K          2024-26    -353 2021-23  -2,869 2016-20  -3,341 | cash 4,475
   TradeFundrr Stocks 100K ($399)   2024-26     211 2021-23  -2,402 2016-20  -2,702 | cash 3,675
   TradeMakers Challenge 50K        2024-26  -3,351 2021-23  -4,048 2016-20  -3,595 | cash 10,850
   TradeMakers Instant 50K          2024-26     628 2021-23      33 2016-20    -860 | cash 3,000
+  TradeFundrr Express Stocks 100K  2024-26    -993 2021-23  -1,755 2016-20  -2,742 | cash 6,887
   option check ('NQ', 5, 1, '1.0', 4.0): 2876 trades, average -1.2% of premium after cost; before cost +0.3%
   option check ('ES', 30, 1, '0.5', 2.0): 2873 trades, average -5.3% of premium after cost; before cost -3.8%
   option check ('NQ', 60, -1, '0.5', 1.0): 2898 trades, average -7.3% of premium after cost; before cost -5.8%

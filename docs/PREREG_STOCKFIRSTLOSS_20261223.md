@@ -54,3 +54,12 @@ The first pass looked at one firm per type (Jx: "sloppy", correct). Desk list no
 
 ## Addendum B (written before its run): TradeFundrr Express (no evaluation)
 Stocks 100K and Options 25K at $1,499 + $99/month, funded from day one, the $1,499 returned with the first payout, all else as its Growth plan's funded rules. Same grid, choice and pass rules.
+
+## Results, Addenda A and B (23 Dec): 0 of 11 plans pass
+`docs/jx_runs/stockfirms2_20261223.txt`, checks in `docs/jx_runs/stockfirms2_check_20261223.txt`.
+- Best 2024-26: TradeFundrr Stocks 100K $2,319/yr at $599 ($2,808 at $399), cash $4,228; TradeMakers Instant $1,501 on $10,500. All others lose, all three options evaluations heavily.
+- Options with no price markup and a third of the cost: still fail (best Strix $2,319/yr on $12,667; the others lose; every top-20 median negative).
+- Simulator check on a fair coin: 40.7% passes vs 40.0% in theory (static), 25.0% vs 25.1% (trailing, locking).
+- Trade The Pool remains the best of these types ($5.4-6.4K/yr on about $3K), still under the bar.
+- **Limits:** stock plans were tested on index funds, not on single-stock strategies (no single-stock minute data); option prices are modelled, not quotes; TradeFundrr, TradeMakers, Strix and OptionsFunding rules
+  come partly from search summaries of their pages and review sites; Trade The Pool's Max, Swing and Edge plans are not tested (rules or prices unread); Zimtra's terms are unread.

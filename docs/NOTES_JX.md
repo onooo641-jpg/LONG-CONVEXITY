@@ -2778,3 +2778,4 @@ Perp firms ask a 9-12% target with a 3-6% loss limit; the firms that work give a
 CFDHOLD (23 Dec): the 10:30 / 3-day lead from CFDOTHER2 is closed. 10:30 same day only wins in 2024-26; the bot stays at 09:35, flat 15:55.
 
 STOCKFIRSTLOSS (23 Dec): stock, options and first-loss firms now tested, none passes. Correction: Vanquish does allow spreads/selling on its Advanced plan; it is out because it only funds US residents.
+STOCKFIRSTLOSS second pass (after Jx's "sloppy"): 11 more stock/option plans at their own rules, 0 pass; the first pass had only looked at one firm per type.
