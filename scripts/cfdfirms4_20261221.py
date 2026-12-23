@@ -454,6 +454,16 @@ BATCH["32"] = {     # CFDSCAN Addendum B (docs/PREREG_CFDSCAN_20261223.md)
     **{f"FirstFundClub Two Step 100K lev{lv}": _new4(K, 500.0, (.10, .05), .04, .08, split=.75, every=30, lv=lv) for lv in (4, 12)},
 }
 
+def _inst(fee, tg, d, lv):
+    return (dict(size=K, fee=fee, evals=[ev(t, d, .10, min_days=7) for t in tg], funded=fu(d, .10, ("every", 14), split=.7, min_days=5)), lv, .01,
+            "propfirmway.com listing; bot policy and leverage unread")
+
+
+BATCH["33"] = {     # CFDSCAN Addendum D
+    **{f"InstFunding Institutional 2-Step 100K lev{lv}": _inst(420.0, (.10, .08), .04, lv) for lv in (4, 12)},
+    **{f"InstFunding Standard 2-Step 100K lev{lv}": _inst(550.0, (.10, .06), .05, lv) for lv in (4, 12)},
+}
+
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])

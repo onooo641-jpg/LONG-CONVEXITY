@@ -38,3 +38,6 @@ Sizing 4 and 12. Same pass bar. Ticks then the stress S0-S10 of `scripts/cfdpap_
 
 ## Addendum C (written before running): Hex at its real index leverage
 PropFirmMap: Hex indices 1:20 in the challenge, **1:10 funded**, $0 index commission. So sizing 8 (challenge) / 4 (funded). The lev12 rows are void for Hex. Risks: 1.5% challenge; funded 0.5% (as lev4) and 0.75%. Setting: the bot's (OD575 f0.125 k8). Prices $368 and $921; targets 6+4 and 8+4. Stress S0-S10 as before; the decision row is S10 (+2 points and payouts <= 5%).
+
+## Addendum D (written before running): Institutional Funding at its listed terms
+PropFirmWay: 2-Step $420, 10% + 8%, 4% daily / 10% static; Standard 2-Step $550, 10% + 6%, 5% / 10%; 70% split, 7 minimum days per phase, 5 days before a payout. Batch 33, sizing 4 and 12, risk grid, ticks, stress (S7 = 70% is now the base).

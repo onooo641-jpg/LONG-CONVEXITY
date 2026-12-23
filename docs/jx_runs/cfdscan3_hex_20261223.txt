@@ -1,0 +1,90 @@
+== funded risk .005
+  Hex 2-Step Classic 200K lev4             S0 none                  37,695   46,258   27,326  cash  2,208  bought 14 payouts 18 biggest  16,066 (14%)  pass
+  Hex 2-Step Classic 200K lev4             S1 +1 pt                 31,197   43,604   14,846  cash  4,048  bought 21 payouts 16 biggest  15,746 (16%)  pass
+  Hex 2-Step Classic 200K lev4             S2 +2 pt                 27,526   32,678    7,182  cash  4,416  bought 24 payouts 15 biggest  15,426 (18%)  pass
+  Hex 2-Step Classic 200K lev4             S3 $6/lot                14,059   14,917   -2,094  cash  4,784  bought 31 payouts  8 biggest  16,314 (32%)  fail
+  Hex 2-Step Classic 200K lev4             S4 payout <= 10%         37,695   45,522   27,048  cash  2,208  bought 14 payouts 18 biggest  16,066 (14%)  pass
+  Hex 2-Step Classic 200K lev4             S5 payout <= 5%          29,974   38,644   21,448  cash  2,208  bought 14 payouts 18 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4             S6 payout <= $10K        29,974   38,644   21,448  cash  2,208  bought 14 payouts 18 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4             S7 80% split             28,920   35,656   20,899  cash  2,208  bought 14 payouts 18 biggest  12,496 (14%)  pass
+  Hex 2-Step Classic 200K lev4             S8 funded 3% trailing    -7,294   -6,041   -4,077  cash 20,608  bought 56 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev4             S9 one payout only       14,056   18,142   12,108  cash  2,576  bought 32 payouts  9 biggest  14,256 (27%)  pass
+  Hex 2-Step Classic 200K lev4             S10 +2 pt and <= 5%      22,929   30,314    4,555  cash  4,416  bought 24 payouts 15 biggest   9,000 (12%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S0 none                  34,341   45,025   20,425  cash  3,680  bought 18 payouts 19 biggest  14,460 (14%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S1 +1 pt                 27,007   28,593    8,100  cash  3,680  bought 20 payouts 16 biggest  16,957 (20%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S2 +2 pt                 27,083   31,247    4,203  cash  4,048  bought 23 payouts 15 biggest  15,426 (18%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S3 $6/lot                13,857   13,580   -5,689  cash  4,784  bought 31 payouts  7 biggest  16,314 (32%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S4 payout <= 10%         34,341   44,289   20,425  cash  3,680  bought 18 payouts 19 biggest  14,460 (14%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S5 payout <= 5%          29,042   37,411   15,177  cash  3,680  bought 18 payouts 19 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S6 payout <= $10K        29,042   37,411   15,177  cash  3,680  bought 18 payouts 19 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S7 80% split             26,196   34,697   15,355  cash  3,680  bought 18 payouts 19 biggest  11,247 (14%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S8 funded 3% trailing    -1,597   -7,120   -4,860  cash 12,144  bought 51 payouts  1 biggest  14,256 (100%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S9 one payout only        8,256   14,973    9,861  cash  4,416  bought 40 payouts  9 biggest   9,683 (25%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S10 +2 pt and <= 5%      22,486   28,569    1,576  cash  4,048  bought 23 payouts 15 biggest   9,000 (12%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S0 none                  34,997   44,077   24,930  cash  5,526  bought 14 payouts 18 biggest  16,066 (14%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S1 +1 pt                 27,148   40,697   10,708  cash 10,131  bought 21 payouts 16 biggest  15,746 (16%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S2 +2 pt                 22,899   29,589    1,084  cash 11,052  bought 24 payouts 15 biggest  15,426 (18%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S3 $6/lot                 8,083    8,557  -14,587  cash 11,973  bought 31 payouts  8 biggest  16,314 (32%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S4 payout <= 10%         34,997   43,342   24,652  cash  5,526  bought 14 payouts 18 biggest  16,066 (14%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S5 payout <= 5%          27,275   36,463   19,052  cash  5,526  bought 14 payouts 18 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S6 payout <= $10K        27,275   36,463   19,052  cash  5,526  bought 14 payouts 18 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S7 80% split             26,221   33,475   18,504  cash  5,526  bought 14 payouts 18 biggest  12,496 (14%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S8 funded 3% trailing   -18,254  -17,662  -12,479  cash 51,576  bought 56 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S9 one payout only        7,887   10,511    5,792  cash  6,447  bought 32 payouts  9 biggest  14,256 (27%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S10 +2 pt and <= 5%      18,302   27,225   -1,567  cash 11,052  bought 24 payouts 15 biggest   9,000 (12%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S0 none                  30,871   42,845   16,831  cash  9,210  bought 18 payouts 19 biggest  14,460 (14%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S1 +1 pt                 23,151   24,778    3,744  cash  9,210  bought 20 payouts 16 biggest  16,957 (20%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S2 +2 pt                 22,649   27,431   -2,809  cash 10,131  bought 23 payouts 15 biggest  15,426 (18%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S3 $6/lot                 7,881    7,584  -18,845  cash 11,973  bought 31 payouts  7 biggest  16,314 (32%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S4 payout <= 10%         30,871   42,109   16,831  cash  9,210  bought 18 payouts 19 biggest  14,460 (14%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S5 payout <= 5%          25,572   35,231   11,584  cash  9,210  bought 18 payouts 19 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S6 payout <= $10K        25,572   35,231   11,584  cash  9,210  bought 18 payouts 19 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S7 80% split             22,726   32,517   11,761  cash  9,210  bought 18 payouts 19 biggest  11,247 (14%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S8 funded 3% trailing   -11,579  -17,818  -12,267  cash 32,715  bought 51 payouts  1 biggest  14,256 (100%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S9 one payout only          545    7,887    3,545  cash 11,052  bought 40 payouts  9 biggest   9,683 (25%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S10 +2 pt and <= 5%      18,052   24,754   -5,476  cash 10,131  bought 23 payouts 15 biggest   9,000 (12%)  fail
+== funded risk .0075
+  Hex 2-Step Classic 200K lev4             S0 none                  42,266   63,733   25,872  cash  3,680  bought 24 payouts 17 biggest  21,242 (16%)  pass
+  Hex 2-Step Classic 200K lev4             S1 +1 pt                 35,681   56,050   16,330  cash  4,784  bought 27 payouts 13 biggest  16,806 (15%)  pass
+  Hex 2-Step Classic 200K lev4             S2 +2 pt                 30,944   50,004    7,239  cash  5,520  bought 29 payouts 11 biggest  16,462 (17%)  pass
+  Hex 2-Step Classic 200K lev4             S3 $6/lot                13,198   26,111   -5,292  cash  5,888  bought 40 payouts  5 biggest  15,085 (29%)  fail
+  Hex 2-Step Classic 200K lev4             S4 payout <= 10%         41,136   60,995   24,176  cash  3,680  bought 24 payouts 17 biggest  18,000 (14%)  pass
+  Hex 2-Step Classic 200K lev4             S5 payout <= 5%          29,608   46,767   16,835  cash  3,680  bought 24 payouts 17 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4             S6 payout <= $10K        29,608   46,767   16,835  cash  3,680  bought 24 payouts 17 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4             S7 80% split             32,190   49,033   19,575  cash  3,680  bought 24 payouts 17 biggest  16,522 (16%)  pass
+  Hex 2-Step Classic 200K lev4             S8 funded 3% trailing    -7,294   -7,979   -4,441  cash 20,608  bought 56 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev4             S9 one payout only       15,498   14,476   15,838  cash  4,416  bought 38 payouts  9 biggest  14,408 (25%)  pass
+  Hex 2-Step Classic 200K lev4             S10 +2 pt and <= 5%      23,831   34,517    2,440  cash  5,520  bought 29 payouts 11 biggest   9,000 (11%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S0 none                  37,851   46,977   18,011  cash  4,048  bought 24 payouts 15 biggest  20,496 (17%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S1 +1 pt                 30,326   36,453    9,283  cash  4,416  bought 26 payouts 13 biggest  16,806 (17%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S2 +2 pt                 26,846   46,685    6,542  cash  5,888  bought 29 payouts 12 biggest  17,616 (20%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S3 $6/lot                11,816   20,039   -5,292  cash  5,152  bought 37 payouts  5 biggest  11,907 (25%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S4 payout <= 10%         36,981   46,977   17,836  cash  4,048  bought 24 payouts 15 biggest  18,000 (16%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S5 payout <= 5%          26,517   35,813   14,501  cash  4,048  bought 24 payouts 15 biggest   9,000 (11%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S6 payout <= $10K        26,517   35,813   14,501  cash  4,048  bought 24 payouts 15 biggest   9,000 (11%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S7 80% split             28,755   35,893   13,413  cash  4,048  bought 24 payouts 15 biggest  15,941 (17%)  pass
+  Hex 2-Step Classic 200K lev4 8+4         S8 funded 3% trailing    -1,543   -7,120   -5,371  cash 12,144  bought 51 payouts  1 biggest  14,408 (100%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S9 one payout only        9,440   16,291    7,687  cash  4,416  bought 40 payouts  9 biggest  10,415 (25%)  fail
+  Hex 2-Step Classic 200K lev4 8+4         S10 +2 pt and <= 5%      22,706   34,506    1,205  cash  5,888  bought 29 payouts 12 biggest   9,000 (12%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S0 none                  37,640   60,099   22,170  cash  9,210  bought 24 payouts 17 biggest  21,242 (16%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S1 +1 pt                 30,476   51,326   11,212  cash 11,973  bought 27 payouts 13 biggest  16,806 (15%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S2 +2 pt                 25,354   44,735      379  cash 13,815  bought 29 payouts 11 biggest  16,462 (17%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S3 $6/lot                 5,487   19,389  -18,669  cash 17,229  bought 40 payouts  5 biggest  15,085 (29%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S4 payout <= 10%         36,509   57,361   20,474  cash  9,210  bought 24 payouts 17 biggest  18,000 (14%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S5 payout <= 5%          24,981   43,133   13,132  cash  9,210  bought 24 payouts 17 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S6 payout <= $10K        24,981   43,133   13,132  cash  9,210  bought 24 payouts 17 biggest   9,000 (10%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S7 80% split             27,563   45,399   15,873  cash  9,210  bought 24 payouts 17 biggest  16,522 (16%)  pass
+  Hex 2-Step Classic 200K lev4 $921        S8 funded 3% trailing   -18,254  -19,969  -13,285  cash 51,576  bought 56 payouts  0 biggest       0 (0%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S9 one payout only        8,172    6,118    9,304  cash 11,052  bought 38 payouts  9 biggest  14,408 (25%)  fail
+  Hex 2-Step Classic 200K lev4 $921        S10 +2 pt and <= 5%      18,240   29,248   -4,488  cash 13,815  bought 29 payouts 11 biggest   9,000 (11%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S0 none                  33,224   42,616   13,982  cash 10,131  bought 24 payouts 15 biggest  20,496 (17%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S1 +1 pt                 25,314   31,365    4,274  cash 11,052  bought 26 payouts 13 biggest  16,806 (17%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S2 +2 pt                 21,255   41,416     -987  cash 14,736  bought 29 payouts 12 biggest  17,616 (20%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S3 $6/lot                 4,683   13,316  -18,669  cash 12,894  bought 37 payouts  5 biggest  11,907 (25%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S4 payout <= 10%         32,354   42,616   13,807  cash 10,131  bought 24 payouts 15 biggest  18,000 (16%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S5 payout <= 5%          21,891   31,453   10,472  cash 10,131  bought 24 payouts 15 biggest   9,000 (11%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S6 payout <= $10K        21,891   31,453   10,472  cash 10,131  bought 24 payouts 15 biggest   9,000 (11%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S7 80% split             24,129   31,532    9,383  cash 10,131  bought 24 payouts 15 biggest  15,941 (17%)  pass
+  Hex 2-Step Classic 200K lev4 8+4 $921    S8 funded 3% trailing   -11,525  -17,818  -13,441  cash 32,563  bought 51 payouts  1 biggest  14,408 (100%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S9 one payout only        1,729    8,841    1,589  cash 11,052  bought 40 payouts  9 biggest  10,415 (25%)  fail
+  Hex 2-Step Classic 200K lev4 8+4 $921    S10 +2 pt and <= 5%      17,115   29,237   -6,405  cash 14,736  bought 29 payouts 12 biggest   9,000 (12%)  fail
