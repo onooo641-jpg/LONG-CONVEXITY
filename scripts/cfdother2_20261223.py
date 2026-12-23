@@ -34,6 +34,10 @@ if PS:                                          # OTHERTYPES (docs/PREREG_OTHERT
         "Velotrade PRO 200K": (2e5, 1114., (.10,), .03, .03, 0, .8, "ev14"),
         "DojiFunded 2-Step 100K": (1e5, 805., (.10, .05), .08, .05, 0, .8, "od"), "DojiFunded 1-Step 100K": (1e5, 899., (.10,), .06, .03, 0, .8, "od"),
         "TradoVault 2-Step 100K": (1e5, 700., (.08, .05), .08, .05, 0, .7, "ev7"), "TradoVault 1-Step 100K": (1e5, 700., (.10,), .06, .03, 0, .7, "ev7")}
+if PS == "_perp2":                              # OTHERTYPES Addendum D
+    PROG = {
+        "HyroTrader 2-Step 200K": (2e5, 969., (.10, .05), .10, .05, 0, .8, "ev14"),
+        "E8 One perps dd10 100K": (1e5, 488., (.15,), .10, .04, 1, .8, "od"), "E8 One perps dd14 100K": (1e5, 488., (.21,), .14, .04, 1, .8, "od")}
 PAY = {"van": ((7, 0., 0),), "ev14": ((14, 0., 5),), "ev7": ((7, 0., 5),), "od": ((0, .02, 0), (0, .05, 0)), "ev30": ((30, 0., 0),), "ev10": ((10, 0., 7), (30, 0., 0))}
 
 
@@ -42,6 +46,10 @@ def costlev(n, mk):
     if n.startswith(("Velotrade", "DojiFunded", "TradoVault")):
         c = {"V": (4e-4, 6e-4), "D": (5.3e-4, 12e-4), "T": (2.5e-4, 10e-4)}[n[0]]
         return (c[1] if cry else c[0]), (10. if cry else 20.)
+    if n.startswith("Hyro"):
+        return 13e-4, 10.
+    if n.startswith("E8 One"):
+        return (6e-4 if cry else 3.8e-4), (15. if cry else 20.)
     if n.startswith("Vanta"):
         return (7.5e-4 if cry else 2.5e-4), (10. if cry else 8. if idx else 6.)
     if n.startswith("CFT"):

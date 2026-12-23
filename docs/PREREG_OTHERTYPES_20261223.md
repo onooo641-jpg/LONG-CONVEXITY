@@ -32,3 +32,11 @@ Small candidate = 2024-26 >= $10K/yr, >= 1x cash, positive at 2x cost, both olde
 
 ## Result C (23 Dec): FAIL
 2-Step chosen cell 2024-26 $10,270/yr on $9,997 (2x cost -$2,331, coin flip beaten 82%); 1-Step $13,400 on $13,975 (2x cost $760, flip 86%). The Stage 1 cells drop to $1,085 / $3,793 once the 0.8% qualifying days and payout caps are in. 2018-23 was far stronger ($47-54K/yr), so the ETH effect has faded.
+
+## Addendum D (written before running): HyroTrader after its October relaunch, E8 One perps
+- **HyroTrader Two-Step 200K** $969 (fee back with the first payout, not credited), 10% + 5%, 5% daily / 10% static, 80%; own bots allowed; now also on BloFin and its own platform (was out because Bybit-only). Taker 0.055% a side + 1 bp slippage a side = 13 bp. Leverage 10 assumed (not binding).
+  Not modelled, both lower the result: each payout counts at most 5% of the balance; no day may count above 40% of the target in the challenge. Payout every 14 days assumed.
+- **E8 One perps 100K**, drawdown 10% / target 15% and drawdown 14% / target 21%, trailing on closed profit and locked at the start, 4% daily, 80%, on demand; $488 (price of the 4% plan; the wider ones cost more). Taker 0.009% a side + 1 bp slippage a side on the index = 3.8 bp; crypto 6 bp assumed. Best day 40% not modelled. Index leverage 20 assumed, crypto 15.
+Same search, choice windows and pass bar C1-C4; kill-only. HyroTrader has no index, so only BTC, ETH and the pair count for it.
+Also at the desk: MyFundedCapital OUT (own terminal, no trading API, EAs only by agreement); PropW OUT (1:5 leverage, API unread, published complaint of a Malaysian account frozen at $6K profit); Thaurus Guru, Maven, Sure Leverage Pay Later OUT (bots banned); FTUK Flex OUT (earlier read: no bots; terms conflict);
+BrightFunded free $1K: one per person, 10% target on $1,000, so at most about $100 a payout: too small. Free monthly competitions (FundedNext, Goat, FundedFast, OneStopProp): prizes to the top 10-20 of thousands; no edge measured, not a business.

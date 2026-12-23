@@ -464,12 +464,30 @@ BATCH["33"] = {     # CFDSCAN Addendum D
     **{f"InstFunding Standard 2-Step 100K lev{lv}": _inst(550.0, (.10, .06), .05, lv) for lv in (4, 12)},
 }
 
+def _atlas(size, fee, tg, d, m, lv, **k):
+    e = [{**ev(t, d, m, min_days=3), "min_pd": 3, "pd_pct": .005} for t in tg]
+    return (dict(size=size, fee=fee, evals=e, refund_after=3, funded=fu(d, m, ("every", 14), split=.9, first=14, min_pd=5, pd_pct=.005)), lv, .01,
+            "atlasfunded.com pages (Dec); funded Protector 2% open loss; index 1:20 / 1:10")
+
+
+def _atlas_access(size, act, lv, cons):
+    return (dict(size=size, fee=5.0, activation=act, evals=[ev(.03, .05, .10, trail=True)],
+                 funded=fu(.03, .06, ("every", 14), first=28, split=.9, trail=True, cons=cons, min_pd=3, pd_pct=.005)), lv, .01, "help.atlasfunded.com Access")
+
+
+BATCH["34"] = {     # CFDSCAN Addendum E
+    **{f"Atlas 2-Step {z}K {t} lev{lv}": _atlas(z * 1000.0, f, (.08, .05), .05, .10, lv)
+       for z, t, f in ((100, "list", 443.0), (100, "promo", 244.0), (200, "list", 816.0), (200, "promo", 449.0)) for lv in (4, 8)},
+    **{f"Atlas 1-Step 100K lev{lv}": _atlas(K, 443.0, (.10,), .04, .07, lv) for lv in (4, 8)},
+    **{f"Atlas Access 200K lev{lv}": _atlas_access(200000.0, 945.0, lv, .20) for lv in (4, 8)},
+}
+
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
 
 
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP", "UZO ", "Carrot ")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP", "UZO ", "Carrot ", "Atlas 2-Step", "Atlas 1-Step", "Atlas Access")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"

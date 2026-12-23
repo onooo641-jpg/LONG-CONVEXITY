@@ -1,0 +1,45 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+  Atlas 2-Step 100K list lev4              S0 none                  15,741   13,200    4,696  cash    886  bought  4 payouts 13 biggest  13,219 (28%)  pass
+  Atlas 2-Step 100K list lev4              S1 +1 pt                  8,084   15,198      723  cash  1,772  bought  9 payouts  4 biggest  12,360 (45%)  fail
+  Atlas 2-Step 100K list lev4              S2 +2 pt                  7,397    7,586     -106  cash  1,329  bought  7 payouts  6 biggest  10,854 (45%)  fail
+  Atlas 2-Step 100K list lev4              S3 $6/lot                 3,222    2,414   -4,074  cash  1,772  bought  8 payouts  4 biggest   7,186 (56%)  fail
+  Atlas 2-Step 100K list lev4              S4 payout <= 10%         14,270   11,682    4,395  cash    886  bought  4 payouts 13 biggest   9,000 (21%)  pass
+  Atlas 2-Step 100K list lev4              S5 payout <= 5%          11,532    8,176    2,951  cash    886  bought  4 payouts 13 biggest   4,500 (13%)  pass
+  Atlas 2-Step 100K list lev4              S6 payout <= $10K        14,270   11,682    4,395  cash    886  bought  4 payouts 13 biggest   9,000 (21%)  pass
+  Atlas 2-Step 100K list lev4              S7 80% split             13,940   11,652    4,096  cash    886  bought  4 payouts 13 biggest  11,750 (28%)  pass
+  Atlas 2-Step 100K list lev4              S8 funded 3% trailing     2,854   -3,251   -1,683  cash  3,101  bought 10 payouts  1 biggest  12,617 (100%)  fail
+  Atlas 2-Step 100K list lev4              S9 one payout only        4,855    6,444      484  cash  1,772  bought 10 payouts  3 biggest  12,669 (69%)  fail
+  Atlas 2-Step 100K list lev4              S10 +2 pt and <= 5%       3,295    5,463   -1,049  cash  1,329  bought  7 payouts  6 biggest   4,500 (36%)  fail
+  Atlas 2-Step 200K list lev4              S0 none                  31,555   26,515    9,501  cash  1,632  bought  4 payouts 13 biggest  26,438 (28%)  pass
+  Atlas 2-Step 200K list lev4              S1 +1 pt                 16,387   30,580    1,638  cash  3,264  bought  9 payouts  4 biggest  24,720 (45%)  pass
+  Atlas 2-Step 200K list lev4              S2 +2 pt                 14,940   15,333       94  cash  2,448  bought  7 payouts  6 biggest  21,707 (45%)  pass
+  Atlas 2-Step 200K list lev4              S3 $6/lot                 6,615    5,104   -7,504  cash  3,264  bought  8 payouts  4 biggest  14,372 (56%)  fail
+  Atlas 2-Step 200K list lev4              S4 payout <= 10%         28,613   23,478    8,900  cash  1,632  bought  4 payouts 13 biggest  18,000 (21%)  pass
+  Atlas 2-Step 200K list lev4              S5 payout <= 5%          23,136   16,466    6,012  cash  1,632  bought  4 payouts 13 biggest   9,000 (13%)  pass
+  Atlas 2-Step 200K list lev4              S6 payout <= $10K        23,136   16,466    6,012  cash  1,632  bought  4 payouts 13 biggest   9,000 (13%)  pass
+  Atlas 2-Step 200K list lev4              S7 80% split             27,954   23,420    8,303  cash  1,632  bought  4 payouts 13 biggest  23,501 (28%)  pass
+  Atlas 2-Step 200K list lev4              S8 funded 3% trailing     5,952   -5,988   -3,100  cash  5,712  bought 10 payouts  1 biggest  25,235 (100%)  fail
+  Atlas 2-Step 200K list lev4              S9 one payout only        9,954   13,141    1,175  cash  3,264  bought 10 payouts  3 biggest  25,339 (69%)  fail
+  Atlas 2-Step 200K list lev4              S10 +2 pt and <= 5%       6,737   11,088   -1,790  cash  2,448  bought  7 payouts  6 biggest   9,000 (36%)  fail
+  Atlas 2-Step 200K list lev8              S0 none                  25,301   33,318   17,519  cash  5,712  bought 13 payouts  9 biggest  21,163 (25%)  pass
+  Atlas 2-Step 200K list lev8              S1 +1 pt                 22,063   30,553   -3,024  cash  5,712  bought 14 payouts  7 biggest  26,141 (35%)  fail
+  Atlas 2-Step 200K list lev8              S2 +2 pt                 14,172   19,038   -3,334  cash  5,712  bought 16 payouts  6 biggest  25,554 (48%)  fail
+  Atlas 2-Step 200K list lev8              S3 $6/lot                 7,415    8,622  -15,697  cash  8,160  bought 22 payouts  3 biggest  17,721 (45%)  fail
+  Atlas 2-Step 200K list lev8              S4 payout <= 10%         23,656   33,043   14,986  cash  5,712  bought 13 payouts  9 biggest  18,000 (23%)  pass
+  Atlas 2-Step 200K list lev8              S5 payout <= 5%          14,731   24,759   11,006  cash  5,712  bought 13 payouts  9 biggest   9,000 (17%)  pass
+  Atlas 2-Step 200K list lev8              S6 payout <= $10K        14,731   24,759   11,006  cash  5,712  bought 13 payouts  9 biggest   9,000 (17%)  pass
+  Atlas 2-Step 200K list lev8              S7 80% split             22,142   29,378   15,286  cash  5,712  bought 13 payouts  9 biggest  18,812 (25%)  pass
+  Atlas 2-Step 200K list lev8              S8 funded 3% trailing    -8,375  -12,248   -8,646  cash 23,664  bought 29 payouts  0 biggest       0 (0%)  fail
+  Atlas 2-Step 200K list lev8              S9 one payout only        7,250    6,644    4,021  cash  6,528  bought 19 payouts  3 biggest  19,557 (54%)  fail
+  Atlas 2-Step 200K list lev8              S10 +2 pt and <= 5%       5,847   13,701   -3,610  cash  5,712  bought 16 payouts  6 biggest   9,000 (30%)  fail
+  Atlas 1-Step 100K lev4                   S0 none                  13,382   16,742    5,537  cash  1,329  bought  6 payouts 11 biggest  13,227 (32%)  pass
+  Atlas 1-Step 100K lev4                   S1 +1 pt                  9,186   14,484    2,155  cash  2,215  bought 12 payouts  4 biggest  12,896 (41%)  fail
+  Atlas 1-Step 100K lev4                   S2 +2 pt                  7,809   10,663      618  cash  2,215  bought 10 payouts  6 biggest  12,606 (47%)  fail
+  Atlas 1-Step 100K lev4                   S3 $6/lot                 2,887    3,493   -4,977  cash  2,290  bought 12 payouts  5 biggest   7,186 (53%)  fail
+  Atlas 1-Step 100K lev4                   S4 payout <= 10%         11,909   16,659    4,861  cash  1,329  bought  6 payouts 11 biggest   9,000 (24%)  pass
+  Atlas 1-Step 100K lev4                   S5 payout <= 5%           9,557   12,134    3,089  cash  1,329  bought  6 payouts 11 biggest   4,500 (15%)  fail
+  Atlas 1-Step 100K lev4                   S6 payout <= $10K        11,909   16,659    4,861  cash  1,329  bought  6 payouts 11 biggest   9,000 (24%)  pass
+  Atlas 1-Step 100K lev4                   S7 80% split             11,827   14,753    4,825  cash  1,329  bought  6 payouts 11 biggest  11,757 (32%)  pass
+  Atlas 1-Step 100K lev4                   S8 funded 3% trailing    -3,293   -3,251   -2,391  cash  9,303  bought 21 payouts  0 biggest       0 (0%)  fail
+  Atlas 1-Step 100K lev4                   S9 one payout only        3,689    6,089    3,817  cash  1,772  bought 11 payouts  3 biggest   9,727 (63%)  fail
+  Atlas 1-Step 100K lev4                   S10 +2 pt and <= 5%       3,703    8,640     -326  cash  2,215  bought 10 payouts  6 biggest   4,500 (30%)  fail

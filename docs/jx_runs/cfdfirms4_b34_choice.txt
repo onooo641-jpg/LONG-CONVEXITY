@@ -1,0 +1,12 @@
+Atlas 2-Step 100K list lev4|ORB|585|0.2|8
+Atlas 2-Step 100K list lev8|ORB|615|0.15|3
+Atlas 2-Step 100K promo lev4|ORB|585|0.2|8
+Atlas 2-Step 100K promo lev8|ORB|615|0.15|3
+Atlas 2-Step 200K list lev4|ORB|585|0.2|8
+Atlas 2-Step 200K list lev8|ORB|615|0.15|3
+Atlas 2-Step 200K promo lev4|ORB|585|0.2|8
+Atlas 2-Step 200K promo lev8|ORB|615|0.15|3
+Atlas 1-Step 100K lev4|ORB|585|0.15|6
+Atlas 1-Step 100K lev8|OD|575|0.125|6
+Atlas Access 200K lev4|ODF|615|0.15|2
+Atlas Access 200K lev8|ORB|615|0.15|3

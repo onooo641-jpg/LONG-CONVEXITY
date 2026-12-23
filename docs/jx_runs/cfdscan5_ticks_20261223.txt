@@ -1,0 +1,41 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+NOTE: Atlas 2-Step 100K list lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 100K list lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 100K promo lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 100K promo lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K list lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K list lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K promo lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K promo lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 1-Step 100K lev4: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas Access 200K lev4: Stage A choice ODF615 f0.15 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas Access 200K lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  Atlas 2-Step 100K list lev4                                1.50%/0.50%    15,741    13,200     4,696        886
+  Atlas 2-Step 100K list lev8                                2.00%/0.50%    12,516    16,567     8,649      3,101
+  Atlas 2-Step 100K promo lev4                               1.50%/0.50%    15,949    13,527     5,009        488
+  Atlas 2-Step 100K promo lev8                               2.00%/0.50%    13,279    17,090     9,276      1,708
+  Atlas 2-Step 200K list lev4                                1.50%/0.50%    31,555    26,515     9,501      1,632
+  Atlas 2-Step 200K list lev8                                2.00%/0.50%    25,301    33,318    17,519      5,712
+  Atlas 2-Step 200K promo lev4                               1.50%/0.50%    31,939    27,118    10,079        898
+  Atlas 2-Step 200K promo lev8                               2.00%/0.50%    26,709    34,283    18,675      3,143
+  Atlas 1-Step 100K lev4                                     0.75%/0.50%    13,382    16,742     5,537      1,329
+  Atlas 1-Step 100K lev8                                     1.50%/1.25%    34,444    27,955    13,999      5,316
+  Atlas Access 200K lev4                                     1.50%/0.50%    11,417    18,499    11,810      6,650
+  Atlas Access 200K lev8                                     2.00%/0.50%    24,136    28,413    22,354      6,740
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  Atlas 2-Step 100K list lev4                                  195   301     443   2,268    26%
+  Atlas 2-Step 100K list lev8                                  129   260     886   6,742    20%
+  Atlas 2-Step 100K promo lev4                                 195   301     244   2,268    26%
+  Atlas 2-Step 100K promo lev8                                 129   260     488   6,742    20%
+  Atlas 2-Step 200K list lev4                                  195   301     816   4,535    26%
+  Atlas 2-Step 200K list lev8                                  129   260   1,632  13,484    20%
+  Atlas 2-Step 200K promo lev4                                 195   301     449   4,535    26%
+  Atlas 2-Step 200K promo lev8                                 129   260     898  13,484    20%
+  Atlas 1-Step 100K lev4                                       145   266     886   3,461    25%
+  Atlas 1-Step 100K lev8                                       101   208   1,329  11,314    15%
+  Atlas Access 200K lev4                                       183   311   1,900  43,205    59%
+  Atlas Access 200K lev8                                       196   309   1,912  37,542    28%

@@ -1,0 +1,57 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+NOTE: Atlas 2-Step 100K list lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 100K list lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 100K promo lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 100K promo lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K list lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K list lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K promo lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 2-Step 200K promo lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas 1-Step 100K lev4: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas Access 200K lev4: Stage A choice ODF615 f0.15 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Atlas Access 200K lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Part A: 12 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+Atlas 2-Step 100K list lev4                                    1.00% -> 1.50%/0.50% |    4,696   13,200   15,693     443   35.4    8,124   16,600 | SIMILAR (rules read)
+Atlas 2-Step 100K list lev8                                    1.00% -> 2.00%/0.50% |    8,649   16,567   23,910   1,772   13.5   11,296   11,762 | SIMILAR (rules read)
+Atlas 2-Step 100K promo lev4                                   1.00% -> 1.50%/0.50% |    5,009   13,527   15,693     244   64.3    8,451   16,808 | SIMILAR (rules read)
+Atlas 2-Step 100K promo lev8                                   1.00% -> 2.00%/0.50% |    9,276   17,090   24,256     976   24.9   12,211   12,664 | SIMILAR (rules read)
+Atlas 2-Step 200K list lev4                                    1.00% -> 1.50%/0.50% |    9,501   26,515   31,386     816   38.5   16,363   33,272 | SIMILAR (rules read)
+Atlas 2-Step 200K list lev8                                    1.00% -> 2.00%/0.50% |   17,519   33,318   47,941   3,264   14.7   22,913   23,841 | SIMILAR (rules read)
+Atlas 2-Step 200K promo lev4                                   1.00% -> 1.50%/0.50% |   10,079   27,118   31,386     449   69.9   16,966   33,656 | SIMILAR (rules read)
+Atlas 2-Step 200K promo lev8                                   1.00% -> 2.00%/0.50% |   18,675   34,283   48,581   1,796   27.0   24,601   25,504 | SIMILAR (rules read)
+Atlas 1-Step 100K lev4                                         1.00% -> 0.75%/0.50% |    5,537   16,742   19,984     886   22.6    7,982   15,218 | SIMILAR (rules read)
+Atlas 1-Step 100K lev8                                         1.00% -> 1.50%/1.25% |   13,999   27,955   25,012   4,873    5.1   18,239   17,814 | SIMILAR (rules read)
+Atlas Access 200K lev4                                         1.00% -> 1.50%/0.50% |   11,810   18,499   23,735   5,700    4.2    9,726   21,327 | SIMILAR (rules read)
+Atlas Access 200K lev8                                         1.00% -> 2.00%/0.50% |   22,354   28,413   37,371   6,755    5.5    8,189   33,406 | SIMILAR (rules read)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  Atlas 2-Step 100K list lev4                                          380
+  Atlas 2-Step 100K list lev8                                        2,724
+  Atlas 2-Step 100K promo lev4                                         909
+  Atlas 2-Step 100K promo lev8                                       3,508
+  Atlas 2-Step 200K list lev4                                          946
+  Atlas 2-Step 200K list lev8                                        5,864
+  Atlas 2-Step 200K promo lev4                                       1,921
+  Atlas 2-Step 200K promo lev8                                       7,145
+  Atlas 1-Step 100K lev4                                             2,636
+  Atlas 1-Step 100K lev8                                            12,274
+  Atlas Access 200K lev4                                            -4,436
+  Atlas Access 200K lev8                                            -4,874
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  Atlas 2-Step 100K list lev4                                    real   15,693  flip median    4,381  real pctile 98%
+  Atlas 2-Step 100K list lev8                                    real   23,910  flip median    6,353  real pctile 100%
+  Atlas 2-Step 100K promo lev4                                   real   15,693  flip median    5,026  real pctile 98%
+  Atlas 2-Step 100K promo lev8                                   real   24,256  flip median    7,600  real pctile 100%
+  Atlas 2-Step 200K list lev4                                    real   31,386  flip median    9,018  real pctile 98%
+  Atlas 2-Step 200K list lev8                                    real   47,941  flip median   13,171  real pctile 100%
+  Atlas 2-Step 200K promo lev4                                   real   31,386  flip median   10,120  real pctile 98%
+  Atlas 2-Step 200K promo lev8                                   real   48,581  flip median   15,419  real pctile 100%
+  Atlas 1-Step 100K lev4                                         real   19,984  flip median    5,862  real pctile 100%
+  Atlas 1-Step 100K lev8                                         real   25,012  flip median   16,580  real pctile 78%
+  Atlas Access 200K lev4                                         real   23,735  flip median   10,150  real pctile 85%
+  Atlas Access 200K lev8                                         real   37,371  flip median   10,513  real pctile 96%
+
+SUMMARY: SIMILAR Atlas 2-Step 100K list lev4 ER 1.50% RF 0.50% 15,693/yr, SIMILAR Atlas 2-Step 100K list lev8 ER 2.00% RF 0.50% 23,910/yr, SIMILAR Atlas 2-Step 100K promo lev4 ER 1.50% RF 0.50% 15,693/yr, SIMILAR Atlas 2-Step 100K promo lev8 ER 2.00% RF 0.50% 24,256/yr, SIMILAR Atlas 2-Step 200K list lev4 ER 1.50% RF 0.50% 31,386/yr, SIMILAR Atlas 2-Step 200K list lev8 ER 2.00% RF 0.50% 47,941/yr, SIMILAR Atlas 2-Step 200K promo lev4 ER 1.50% RF 0.50% 31,386/yr, SIMILAR Atlas 2-Step 200K promo lev8 ER 2.00% RF 0.50% 48,581/yr, SIMILAR Atlas 1-Step 100K lev4 ER 0.75% RF 0.50% 19,984/yr, SIMILAR Atlas 1-Step 100K lev8 ER 1.50% RF 1.25% 25,012/yr, SIMILAR Atlas Access 200K lev4 ER 1.50% RF 0.50% 23,735/yr, SIMILAR Atlas Access 200K lev8 ER 2.00% RF 0.50% 37,371/yr  (12 programs, 300 cells searched)

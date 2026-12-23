@@ -1,0 +1,12 @@
+Atlas 2-Step 100K list lev4|0.015|0.005
+Atlas 2-Step 100K list lev8|0.02|0.005
+Atlas 2-Step 100K promo lev4|0.015|0.005
+Atlas 2-Step 100K promo lev8|0.02|0.005
+Atlas 2-Step 200K list lev4|0.015|0.005
+Atlas 2-Step 200K list lev8|0.02|0.005
+Atlas 2-Step 200K promo lev4|0.015|0.005
+Atlas 2-Step 200K promo lev8|0.02|0.005
+Atlas 1-Step 100K lev4|0.0075|0.005
+Atlas 1-Step 100K lev8|0.015|0.0125
+Atlas Access 200K lev4|0.015|0.005
+Atlas Access 200K lev8|0.02|0.005
