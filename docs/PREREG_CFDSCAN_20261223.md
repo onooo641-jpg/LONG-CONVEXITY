@@ -48,3 +48,6 @@ PropFirmWay: 2-Step $420, 10% + 8%, 4% daily / 10% static; Standard 2-Step $550,
 - **Eleonex:** Static Flex 100K $10,966 (sizing 4) / $9,033 (12), 2016-20 negative at +1/+2 points; Static Prime 75K $9,778 / $13,559, passes only with 1:30 index leverage and fails at +2 points. **FAIL** (also: bot needs prior approval; cTrader/TradeLocker only).
 - **Institutional Funding** at its listed terms: 2-Step $8,238 / $17,569, Standard 2-Step $7,763 / $22,703 (sizing 4 / 12); fails at +1 point in 2016-20 and needs unread 1:30 leverage and bot policy. **FAIL.**
 - **First Fund Club** Two Step: $6,075 / $12,851 on bars, 2x cash or 2013-15 fail. **FAIL.**
+
+## Desk check of the last unseen names (23 Dec, from web search)
+Out: Bridge Funded (Trustpilot 2.0, non-payment complaints; DXtrade), SFX Funded (best day 15-25%; sources disagree on bots), JoinX Capital (own web platform; funded gain capped at 4% a day). The Upside Funding (8% + 5%, 4-5% daily / 8% static, Match-Trader only): the MT5 bot can't run there, so not priced. Axion Funded, BloomFunded, Traders Launch: no rules found.
