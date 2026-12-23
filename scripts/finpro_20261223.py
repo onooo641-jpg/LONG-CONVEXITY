@@ -36,7 +36,7 @@ def load():
     T2._G["H"] = None
     CI.leg = lambda *a: T2._tick_on(T2.leg_cs, *a)
     c = BO._G["NQ"]
-    fam, f, k = BO.choice(N)
+    fam, f, k = ("OD", 575), 0.125, 8          # the bot setting
     st = c["st"][fam]
 
     def recs(ticks, sign=None):
@@ -44,7 +44,7 @@ def load():
         if ticks:
             A.DR.update(dr4[L.vname(("A1", None))])
         dirs = None if sign is None else {s["day"]: sign * s["drive"] for s in st}
-        r = CI.days(c, (fam, f, k), A.SET[N][0], False, dirs)
+        r = CI.days(c, (fam, f, k), False, False, dirs)
         rows = [(e, ts[g[0]["x"]], S, px, g[0]["pts"], g[0]["mae"], g[0]["mfe"]) for e, S, px, g, ts in r]
         d = pd.DataFrame(rows, columns=["ent", "ex", "S", "px", "pts", "mae", "mfe"])
         d["ent"], d["ex"] = pd.to_datetime(d.ent), pd.to_datetime(d.ex)
@@ -95,7 +95,7 @@ def arr(d):
                 ent=d.ent.to_numpy() if "ent" in d else None)
 
 
-def replay(a, plan, lo, hi, sizing, perks=True, strict=True, extra=0.0, lot=0.0, terms=True):
+def replay(a, plan, lo, hi, sizing, perks=True, strict=True, extra=0.0, lot=0.0, terms=True, events=False):
     """One account at a time. sizing = ('fixed', r) | ('risk', challenge r, funded r). -> $/yr, cash, info."""
     P = PLANS[plan]
     lo, hi = dt.date.fromisoformat(lo), dt.date.fromisoformat(hi)
@@ -223,7 +223,7 @@ def replay(a, plan, lo, hi, sizing, perks=True, strict=True, extra=0.0, lot=0.0,
     c = np.concatenate([[0.0], np.cumsum([v for _, v in ev])])
     dip = max(-float((c - np.maximum.accumulate(np.maximum(c, 0))).min()), 0.0)
     y = c[-1] / ((hi - lo).days / 365.25)
-    return (y * (1 - FX) if y > 0 else y), dip, info
+    return ((y * (1 - FX) if y > 0 else y), dip, info) + ((ev,) if events else ())
 
 
 STARTS = [d.strftime("%Y-%m-%d") for d in pd.date_range("2021-01-01", "2025-12-01", freq="MS")]

@@ -26,3 +26,15 @@ short, the account waits. Compared with "buy all six at once and re-buy always".
 Report: median and 5% profit after 1 and 2 years, chance the starting cash is gone (cannot buy the cheapest account and none is open),
 worst own-cash loss. Decision rule: recommend the smallest start with <= 5% chance of being wiped out within 2 years on BOTH pools at
 +1 point cost. Payouts reach Jx after 5 days (assumed).
+
+## Part 1 result (23 Dec) - `docs/jx_runs/cfdboot_<account>_20261223.txt`
+Reproduction check on the real 2024-26 history: FXIFY, FundingPips, Finotive 1-Phase, Venus and Blueberry all equal the audited
+figures to the dollar. No account meets the adoption gate, so **no setting changes**. Mean of 200 histories, 2024-26 pool, current
+settings: FXIFY $22,994 (cash 90% $5,190), FundingPips $26,689 ($5,056), Finotive Pro $42,688 with perks ($13,326), Venus $48,320
+($2,250), Finotive 1-Phase $27,801 ($8,450). The single-history figures were not lucky draws.
+Venus at 2%/1.5% earns 1.9x on both pools ($91,557 vs $48,320) but its 90% cash is 1.6x ($3,600 vs $2,250): it misses the cash clause.
+
+## Addendum A (before running): Venus size under payout stress - information for Jx, not an adoption
+Venus's current 1%/1% vs 1.5%/1.25% vs 2%/1.5%, both pools, +0 and +1 point, with payouts capped at (a) none, (b) $10K, (c) $5K each (the
+profit above a cap is forfeited), (d) only the first 3 payouts of each account, then the account ends. Purpose: does bigger size still
+pay if a small firm resists big payouts? Its reviews are few, so large payouts are the weakest assumption.
