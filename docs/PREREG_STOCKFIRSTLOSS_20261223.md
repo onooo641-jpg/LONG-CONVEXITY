@@ -31,3 +31,23 @@ median 2024-26 >= $10K. Kill-only: a survivor needs real fund prices and a rules
 - Per-trade edge of the bot setting on futures bars: +0.10 to +0.15 R after cost, t 1.3-1.4 in each period. Positive in all three, not statistically strong in any one alone.
 - Timing check: the bot enters when the 09:35 bar closes (09:36:00). Tick-replay direction equals the futures direction at 09:36:00 on 99.1% of 704 days (89.1% at 09:35:00). Earlier figures stand.
 - zimtra.com and tradethepool.com did not open from the sandbox today; Zimtra's terms are unread (own deposit at risk, so covered by Test 2's upper bound).
+
+## Addendum A (written before its run): the firms missed the first time
+The first pass looked at one firm per type (Jx: "sloppy", correct). Desk list now:
+| Firm / plan | Rules used (source) | Status |
+|---|---|---|
+| Single Session equities 100K: Iceberg, FundedRight, Dojo and other Prop Account LLC brands | $600 list; 10% target; 3% max loss trailing the closed balance, locks at start; 2.5% daily trailing from the day's high (hard); 2.5% daily profit cap in the evaluation; 3 days >= 0.5%; funded best day <= 25%; 80%; 2:1 on S&P 100 stocks; $0.02 a share a side (Iceberg/FundedRight official pages) | test |
+| TradeFundrr Stocks Growth 100K | $599 ($399 on another site) + $99/month + $149 on passing; pass = 5 days >= $250 and best day <= 30% (no other target); $3,000 max loss trailing end of day, locks at start; $1,000 daily pause; payout: 5 days >= $250, >= $1,250 profit, half of profit, first three $1,000; $25,000 lifetime cap; 80%; bots banned, manual only (official via search + review sites). Malaysia is in its sign-up country list | test |
+| TradeFundrr Options 25K | same, up to $25,000 of option premium | test |
+| The TradeMakers Challenge Equities 50K | $350/month + $149; $3,000 target; $2,000 max loss (intraday trailing, end-of-day once funded); $1,000 daily pause; 5 days; best day <= 40%; payouts after 5 days >= $200, balance >= $52,500, max $2,000 (first 4) then $4,000; 80% (official payouts page, search) | test |
+| The TradeMakers Instant Equities 50K | $1,500; $2,000 static; best day <= 20%; same payouts | test |
+| Strix Options 100K | $569 + $149; 12% target, 6% end-of-day trailing; 8 days >= $200; half of profit; caps assumed 2/4/6/10K; 80%; manual only | test |
+| OptionsFunding Growth 100K / Express 100K | $549 / $429 a month until funded + $149; 12% / 10% target; 6% end-of-day / 5% intraday trailing; 8 days >= $200; half of profit; caps 2/3/4.5/6K and 2/4/6/10K; 80%; manual only. Country list unread | test |
+| Vanquish | US residents only | out |
+| Integra Trade / T3 Global (first-loss, 30x) | non-US residents: $50,000 minimum deposit (its FAQ, via search) | out on capital |
+| Zimtra | terms not readable | covered by Test 2 as an upper bound |
+| TradeMakers buying power, single-stock noise | unknown | assumed in the firm's favour (3x index exposure) |
+- **Stock plans** use Test 1's 1,260 setups, hand entry one minute late, 3x index exposure (Single Session: 2:1 on fast stocks taken as 3x with no single-stock noise, in the firm's favour), 2 bp (Single Session 3 bp).
+- **Option plans**: buy a same-day at-the-money call or put on NQ/ES/RTY by the same signals. Price = normal model with the remaining day's expected movement (20-day realised, time-of-day profile), marked up 5%. Cost 1.5% of
+  premium round trip (stress 3%). Exit at -30/-50/-100% or +50/100/200/400% of premium, else 15:49. **No real option quotes: kill-only, a pass would need real quotes.**
+- Risk per trade 5/10/15/20/30/50% of the max loss, challenge and funded separately; kept buffer 25/50/100% of the max loss. Choice and pass rules unchanged.
