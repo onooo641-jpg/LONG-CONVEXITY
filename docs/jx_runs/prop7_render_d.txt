@@ -1,17 +1,5 @@
-r3comm https://help.finotivefunding.com/en/collections/160-starting-to-trade: 200, text 687
-r3comm https://finotivefunding.com/trading-symbols: 200, text 8522
-r3comm https://faq.wsfunded.com/en/collections/7470436-trading-platform: 200, text 418
-r3comm https://help.blueberryfunded.com/en/articles/9715159-trading-commissions: 200, text 13140
-r3comm https://help.blueberryfunded.com/en/articles/17060107-which-trading-symbols-are-available: 200, text 13494
-r3comm https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts: 200, text 11810
-r3comm https://audacity.capital/symbols/: 200, text 8432
-r3comm https://audacity.capital/prop-firm-free-trial/: 200, text 17445
-r3comm https://audacity.capital/knowledge-center/trading-guidelines/: 200, text 7662
-r3comm https://audacity.capital/knowledge-center/general/: 200, text 7725
-r3comm https://cmcmarketsfunded.com/get-started/?plan=direct&size=100k&leverage=10: 200, text 379
-r3comm https://fxify.com/faqs/?s=commission: 404, text 564
-r3comm https://fxify.com/faqs/?s=spread: 404, text 564
-r3comm https://wsfunded.com/en/faq: 200, text 6026
-r3comm https://aifo.com/faq/what-spreads-does-aifo-offer/: 200, text 5784
-r3comm https://aifo.com/faq/?s=commission: 404, text 3453
-wrote prop7_render_r3comm.json.gz: 16 pages
+r3ind https://finotivefunding.com/trading-symbols: 200, text 18691
+r3ind https://audacity.capital/symbols/: 200, text 10123
+r3wsq https://wsfunded.com/en/faq: 200, text 6307
+r3cmcg https://cmcmarketsfunded.com/get-started/?plan=direct&size=100k&leverage=10: 200, text 744
+wrote prop7_render_r3ind_r3wsq_r3cmcg.json.gz: 4 pages
