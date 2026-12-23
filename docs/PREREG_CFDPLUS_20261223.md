@@ -53,3 +53,14 @@ Use daily trading only if it also beats skipping on 2024-26 at +1 and +2.
 - **Addendum 3 ADOPTED:** Prime every day, funded reset $40,435 / $36,850 / $32,765; 2016-23 $39,062 / $29,380 / $21,261; cash $7,308 (bad case $11,601); first payout 95 days, 3 challenges. Without any reset $30,317 / $27,566 / $23,767.
 - Part B's rule picked "both resets" for Prime by $107; the funded reset alone is used because it is simpler and equal within noise.
 - Not modelled: Blueberry's "risk limit adjustment", which can impose 1% per trade and a 30% best-day rule on a funded account.
+
+## Addendum 4 (23 Dec, before running): Eightcap Two Phase and a FundingPips strike check
+Source: www.consistry.com/prop-firm-rules (92 firms, third-party, dated 30 Nov 2026) plus search extracts of Eightcap's own rules PDF (21 Sep 2026). Desk screen of the 92: every other firm with a loss limit
+at least as big as its target is already priced, bans own bots, is crypto only, has no MT5, bans Malaysia, or has heavy payout complaints.
+- **D. Eightcap Challenges Two Phase 100K**, $599: 9% then 5%, 5% daily, 10% static, 3 trading days a phase (5 funded); in the challenge one day counts for at most half of that phase's target
+  (day profit capped at 4.5% / 2.5%); funded: every 14 days, 80%, best day at most 50% of the profit paid (modelled: no payout until the best day is at most half), at most $10,000 a cycle, balance resets after a payout.
+  $5 a lot at opening, at most 20 index lots, indices 1:30. The size of one NDX100 lot is unread, so three cases: free of commission (sizing 12); $10 a point (sizing 12, +0.5 point);
+  $1 a point (sizing 4.5 because of the 20-lot limit, +5 points). Usual bar; PASS only if it holds in every case, "waiting on lot size" if it holds in the first two.
+- **E. FundingPips Flex:** a funded trade idea that loses 1% earns a strike on the On Demand cycle; whether the Bi-Weekly cycle has it is no longer published. Worst case modelled on Bi-Weekly: a strike at a 1% live loss,
+  payout after a strike at 40% instead of 80%, third strike closes the account. Funded risk 1.0 / 0.9 / 0.8 / 0.7%, with and without the strike rule, 1.5% in the challenge.
+  If a lower risk earns more under strikes and costs less than 5% without them (both pools, +1), the funded preset moves to it.

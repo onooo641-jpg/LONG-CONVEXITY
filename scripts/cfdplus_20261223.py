@@ -160,6 +160,12 @@ def programs():
         for b in (0., .05, .10):
             o[f"FTMO Instant 100K s{lev} buffer {b:.0%}"] = (dict(size=1e5, fee=3352., evals=[], funded=fu(.03, .10, ("every", 14), split=.9, trail=True, lock=1e9, basis="balance", cons=.3, buffer=b)),
                                                           lev, [(.01, r) for r in (.005, .0075, .01, .0125)], False)
+    if MODE == "EC":                                           # Addendum 4 D: Eightcap Two Phase
+        def ec(lev):
+            e = [{**ev(t, .05, .10, min_days=3), "day_cap": t / 2} for t in (.09, .05)]
+            f = {**fu(.05, .10, ("every", 14), split=.8, min_days=5, cons=.5, caps=[1e4] * 600), "after": "reset"}
+            return dict(size=1e5, fee=599., evals=e, funded=f), lev, V.WR + [(.01, .0075), (.01, .005)], False
+        return {"Eightcap 2P 100K, no commission": ec(12), "Eightcap 2P 100K, $10/pt lot +0.5pt": ec(12), "Eightcap 2P 100K, $1/pt lot +5pt": ec(4.5)}
     if MODE == "D":                                            # Addendum 3: Prime trading every day (only opening near news is banned)
         o = {n + ", every day": (*v[:3], False) for n, v in o.items() if "Prime" in n and "s8" in n and ("none" in n or "funded" in n)}
     return o
@@ -220,8 +226,31 @@ def jobB(j):
     R, lev, _, skip = copy.deepcopy(PR[n])
     R["tlock"] = True
     sk = G["skip"] if skip else None
-    te, tf = C.frame(R, lev, er, x), C.frame(R, lev, rf, x)
+    y = x + (.5 if "+0.5pt" in n else 5. if "+5pt" in n else 0.)
+    te, tf = C.frame(R, lev, er, y), C.frame(R, lev, rf, y)
     return j, np.array([G["sim"](C.lay(tf, p, sk), R, C.LO, C.HI, te=C.lay(te, p, sk))[:2] for p in G["paths"][q][:nh]])
+
+
+def jobE(j):
+    q, rf, strike, x = j
+    R = C.rules_of("fpips")
+    R["tlock"] = True
+    if strike:
+        R["funded"] = {**R["funded"], "strike": (.01, 3, .4)}
+    te, tf = C.frame(R, 20, .015, x), C.frame(R, 5, rf, x)
+    return j, np.array([G["sim"](C.lay(tf, p), R, C.LO, C.HI, te=C.lay(te, p))[:2] for p in G["paths"][q]]), float(np.mean(tf["fl_usd"] >= .01 * R["size"]))
+
+
+def partE():
+    G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
+    print("FundingPips rules:", C.rules_of("fpips"))
+    J = [(q, rf, st, x) for q in ("16-23", "24-26") for rf in (.01, .009, .008, .007) for st in (False, True) for x in (0., 1.)]
+    with mp.get_context("fork").Pool(4) as p:
+        r = {j: (C.stat(v), h) for j, v, h in p.imap_unordered(jobE, J)}
+    print("funded risk | trades with a live loss of 1% | no strikes: 16-23 +0/+1, 24-26 +0/+1, cash | strikes: same")
+    for rf in (.01, .009, .008, .007):
+        print(f"  {rf:.1%} | {r[('24-26', rf, False, 0.)][1]:.1%} | " + " | ".join(
+            " / ".join(f"{r[(q, rf, st, x)][0][0]:,.0f}" for q in ("16-23", "24-26") for x in (0., 1.)) + f", cash {r[('24-26', rf, st, 1.)][0][3]:,.0f}" for st in (False, True)))
 
 
 def partBC():
@@ -243,8 +272,10 @@ def partBC():
               + " / ".join(f"{v[0]:,.0f}" for v in b) + f" | {'PASS' if ok else 'fail'}")
     V.B.update({n: 0 for n in PR if PR[n][3]})                   # so that tries() skips news days on these
     with mp.get_context("fork").Pool(4) as p:
-        for x in p.imap(V.tries, [(n, *ch[n]) for n in PR if "reset funded" in n and "s4" not in n]):
+        for x in p.imap(V.tries, [(n, *ch[n]) for n in PR if ("reset funded" in n and "s4" not in n) or "Eightcap" in n]):
             print(x)
+        if MODE == "EC":
+            return
         n = "Blueberry Prime 100K s8, reset funded" + (", every day" if MODE == "D" else "")
         for (q, _, _, x, _), v in p.imap(second, [(q, *ch[n], x, 200) for q in ("16-23", "24-26") for x in (0., 1., 2.)]):
             e = r[(n, q, *ch[n], x, 200)][:, 0].mean()
@@ -257,4 +288,4 @@ if __name__ == "__main__":
     else:
         C.setup()
         reset_engine()
-        partA() if MODE == "A" else partBC()
+        {"A": partA, "E": partE}.get(MODE, partBC)()
