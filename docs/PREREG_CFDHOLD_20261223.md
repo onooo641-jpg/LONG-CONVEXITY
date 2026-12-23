@@ -10,3 +10,8 @@ Lead from the CFDOTHER2 control. Stage 1 (kill only, 1-minute bars, same basis f
 - Finotive: 3 profitable days (>= 0.5%) needed to pass.
 **Survives** only if the same variant beats A in $/yr in both 2016-20 and 2021-23, and in 2024-26, at 4 of the 5 firms or more. Otherwise dropped. A survivor goes to ticks and a fresh overnight-rules
 read before any setting changes. 2024-26 was partly seen in the control, so it cannot prove a pass.
+
+## Result (23 Dec): all three variants DROPPED, no setting changes
+`docs/jx_runs/cfdhold_20261223.txt`. None beats the bot in all three periods at any of the 5 firms (needed 4). 10:30 same day is better in 2024-26 at 4 of 5 firms (Finotive Pro 47,132 vs 36,441,
+Finotive 42,412 vs 32,723, Venus 61,590 vs 51,443, CMC 47,506 vs 34,116; FXIFY 22,001 vs 29,879) but worse in 2021-23 and 2016-20 at all 5; its mean net R in 2016-20 is negative (-0.037).
+Holding up to 3 days loses money at Finotive Pro in every period. The CFDOTHER2 lead is closed. Figures are from a simple 1-minute engine: comparison only, not quotable.

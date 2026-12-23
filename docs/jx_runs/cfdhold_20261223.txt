@@ -1,0 +1,29 @@
+A 09:35 same day (bot): 2024-26 726 trades net +0.176 R, 2021-23 772 trades net +0.158 R, 2016-20 1281 trades net +0.051 R
+B 10:30 same day: 2024-26 728 trades net +0.212 R, 2021-23 773 trades net +0.077 R, 2016-20 1284 trades net -0.037 R
+C 09:35 up to 3 days: 2024-26 681 trades net +0.055 R, 2021-23 720 trades net +0.096 R, 2016-20 1204 trades net +0.018 R
+D 10:30 up to 3 days: 2024-26 679 trades net +0.204 R, 2021-23 724 trades net -0.002 R, 2016-20 1212 trades net +0.029 R
+
+  Finotive 1-Phase Pro   A 09:35 same day (bot)   2024-26   36,441 2021-23   42,462 2016-20   21,862 | cash 14,113 ratio   2.6 bought  44 payouts  32
+  Finotive 1-Phase Pro   B 10:30 same day         2024-26   47,132 2021-23   26,578 2016-20   20,474 | cash 13,053 ratio   3.6 bought  47 payouts  30
+  Finotive 1-Phase Pro   C 09:35 up to 3 days     2024-26  -22,757 2021-23  -27,144 2016-20  -10,701 | cash 64,236 ratio  -0.4 bought 109 payouts   7
+  Finotive 1-Phase Pro   D 10:30 up to 3 days     2024-26  -34,999 2021-23  -37,002 2016-20  -17,214 | cash 102,936 ratio  -0.3 bought 139 payouts   3
+  Finotive 1-Phase       A 09:35 same day (bot)   2024-26   32,723 2021-23   27,753 2016-20   20,673 | cash  5,850 ratio   5.6 bought  23 payouts  27
+  Finotive 1-Phase       B 10:30 same day         2024-26   42,412 2021-23   22,180 2016-20   15,898 | cash  5,200 ratio   8.2 bought  21 payouts  29
+  Finotive 1-Phase       C 09:35 up to 3 days     2024-26    2,782 2021-23    3,269 2016-20    7,649 | cash  8,205 ratio   0.3 bought  55 payouts  10
+  Finotive 1-Phase       D 10:30 up to 3 days     2024-26    4,154 2021-23      270 2016-20    4,722 | cash 20,916 ratio   0.2 bought  62 payouts  13
+  Venus 1-Step           A 09:35 same day (bot)   2024-26   51,443 2021-23   47,646 2016-20   40,460 | cash  1,800 ratio  28.6 bought  10 payouts  20
+  Venus 1-Step           B 10:30 same day         2024-26   61,590 2021-23   34,826 2016-20   22,720 | cash  1,228 ratio  50.2 bought   6 payouts  26
+  Venus 1-Step           C 09:35 up to 3 days     2024-26   29,923 2021-23   30,120 2016-20   40,199 | cash  2,250 ratio  13.3 bought  18 payouts  12
+  Venus 1-Step           D 10:30 up to 3 days     2024-26   61,505 2021-23   30,819 2016-20   34,410 | cash  4,950 ratio  12.4 bought  17 payouts  20
+  FXIFY Pay Later 200K   A 09:35 same day (bot)   2024-26   29,879 2021-23   16,819 2016-20   12,935 | cash  3,112 ratio   9.6 bought  19 payouts  19
+  FXIFY Pay Later 200K   B 10:30 same day         2024-26   22,001 2021-23   10,607 2016-20    7,334 | cash  3,122 ratio   7.0 bought  18 payouts  12
+  FXIFY Pay Later 200K   C 09:35 up to 3 days     2024-26   17,203 2021-23   14,316 2016-20   14,709 | cash  3,137 ratio   5.5 bought  33 payouts  12
+  FXIFY Pay Later 200K   D 10:30 up to 3 days     2024-26   25,328 2021-23   16,005 2016-20   16,448 | cash  6,234 ratio   4.1 bought  25 payouts  12
+  CMC Direct             A 09:35 same day (bot)   2024-26   34,116 2021-23   34,358 2016-20   20,883 | cash  4,392 ratio   7.8 bought  36 payouts  32
+  CMC Direct             B 10:30 same day         2024-26   47,506 2021-23   17,583 2016-20   12,476 | cash  6,026 ratio   7.9 bought  32 payouts  53
+  CMC Direct             C 09:35 up to 3 days     2024-26   12,148 2021-23    8,785 2016-20   15,281 | cash  7,686 ratio   1.6 bought  65 payouts  13
+  CMC Direct             D 10:30 up to 3 days     2024-26   28,775 2021-23    2,864 2016-20    8,397 | cash  9,882 ratio   2.9 bought  76 payouts  28
+
+B 10:30 same day: beats the bot in all three periods at 0 of 5 firms (none) -> DROPPED
+C 09:35 up to 3 days: beats the bot in all three periods at 0 of 5 firms (none) -> DROPPED
+D 10:30 up to 3 days: beats the bot in all three periods at 0 of 5 firms (none) -> DROPPED
