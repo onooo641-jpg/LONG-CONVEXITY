@@ -11,3 +11,7 @@ $2,000 end-of-day trailing, 4 minis / 40 micros. **Unknown, priced as follows:**
 **Method.** As FINOTIVE 9 Dec: 5 accounts, Z / W / five session streams x $900 / $1,300, corrected engine, worse of on-time and 1 minute late;
 choose on 2021-23. **PASS:** 2024-26 >= $3,000/yr, 2021-23 >= 0, cash <= $15,000 at the $240 list price and $1.88. Context: $72 price, no cap,
 $1.24, one account. A pass still needs the unknowns read before any money.
+
+## Result (23 Dec): FAIL
+Chosen on 2021-23: W $1,300, 5 accounts, $240, $1.88: 2021-23 -$5,733/yr, 2024-26 -$20,113/yr, cash $62,609. $72 price +$13,663 / +$4,193; $1.24 commission -$15,925 (2024-26);
+closed-P&L limit -$800; coin flips median -$5,129. `uv run python -u -m scripts.finflex_20261223` -> `docs/jx_runs/finflex_20261223.txt`.

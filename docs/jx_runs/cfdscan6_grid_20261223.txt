@@ -1,0 +1,31 @@
+NOTE: Dolvero 2-Step 100K lev4: Stage A choice ORB585 f0.2 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Dolvero 2-Step 100K lev8: Stage A choice ODF615 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForexFundsFlow 2-Step 100K lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForexFundsFlow 2-Step 100K lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Part A: 6 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FundedChartstead Elite One-Step 100K lev4                      1.00% -> 1.50%/1.25% |   11,008   31,679   17,311   1,200   14.4    8,703   15,081 | SIMILAR (rules read)
+FundedChartstead Elite One-Step 100K lev8                      1.00% -> 2.00%/1.25% |   24,181   43,327   37,450   3,600   10.4   21,053   36,499 | SIMILAR (rules read)
+Dolvero 2-Step 100K lev4                                       1.00% -> 0.50%/0.50% |    2,834   10,707   14,067     549   25.6    7,011    9,659 | PASS (rules read)
+Dolvero 2-Step 100K lev8                                       1.00% -> 1.00%/1.50% |    7,497   26,440   22,503   2,196   10.2    9,141   19,475 | SIMILAR (rules read)
+ForexFundsFlow 2-Step 100K lev4                                1.00% -> 0.50%/0.50% |    2,100   11,194   13,221     550   24.0    6,370    8,210 | PASS (rules read)
+ForexFundsFlow 2-Step 100K lev8                                1.00% -> 1.00%/1.50% |    9,160   21,254   19,093   2,750    6.9   13,375   19,194 | SIMILAR (rules read)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  FundedChartstead Elite One-Step 100K lev4                          6,333
+  FundedChartstead Elite One-Step 100K lev8                         17,247
+  Dolvero 2-Step 100K lev4                                          -1,464
+  Dolvero 2-Step 100K lev8                                           2,353
+  ForexFundsFlow 2-Step 100K lev4                                     -915
+  ForexFundsFlow 2-Step 100K lev8                                    2,653
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  FundedChartstead Elite One-Step 100K lev4                      real   17,311  flip median    8,079  real pctile 93%
+  FundedChartstead Elite One-Step 100K lev8                      real   37,450  flip median   24,550  real pctile 88%
+  Dolvero 2-Step 100K lev4                                       real   14,067  flip median    2,739  real pctile 98%
+  Dolvero 2-Step 100K lev8                                       real   22,503  flip median    8,907  real pctile 89%
+  ForexFundsFlow 2-Step 100K lev4                                real   13,221  flip median    2,321  real pctile 100%
+  ForexFundsFlow 2-Step 100K lev8                                real   19,093  flip median    7,711  real pctile 92%
+
+SUMMARY: SIMILAR FundedChartstead Elite One-Step 100K lev4 ER 1.50% RF 1.25% 17,311/yr, SIMILAR FundedChartstead Elite One-Step 100K lev8 ER 2.00% RF 1.25% 37,450/yr, PASS Dolvero 2-Step 100K lev4 ER 0.50% RF 0.50% 14,067/yr, SIMILAR Dolvero 2-Step 100K lev8 ER 1.00% RF 1.50% 22,503/yr, PASS ForexFundsFlow 2-Step 100K lev4 ER 0.50% RF 0.50% 13,221/yr, SIMILAR ForexFundsFlow 2-Step 100K lev8 ER 1.00% RF 1.50% 19,093/yr  (6 programs, 150 cells searched)

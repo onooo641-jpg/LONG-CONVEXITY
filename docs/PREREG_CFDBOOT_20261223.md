@@ -57,3 +57,10 @@ Same replay, start $3K and $5K, +1 point (and +0 as context), 200 histories. Var
   $353, FXIFY 50K $5 + $345), full sizes after; a life scales with size. V5 = V3 + V4 with order V2. Each also without Venus (V0n..V5n).
 Choose by the lowest wipe-out share on the 2016-23 pool at +1 point (mean of $3K and $5K). **Adopt as the buying plan** if on the 2024-26
 pool it also has a lower wipe-out share than V0 (V0n for the no-Venus list) and its 2-year median is >= 0.5x V0's.
+
+## Addendum B result (23 Dec): V5 ADOPTED as the buying plan - `docs/jx_runs/cfdladder_plans_20261223.txt` (repeat identical)
+Mean wipe-out share of $3K/$5K, 2016-23 at +1 point: V0 25%, V1 17%, V2 28%, V3 18%, V4 17.5%, **V5 12.5%**; no Venus: V0 33%, V1/V2 39%, V3 21%, V4 28%, **V5 20%**.
+Confirmation, 2024-26 at +1: V5 3% vs V0 19% (median 2y profit $210-214K vs $211-251K); no Venus 10% vs 27% ($130-136K vs $138-165K). Both lists pass.
+Jx's page uses the no-Venus list (Venus's payout record is unproven). The 5% wipe-out target is met only in the easiest cases ($5K, 2024-26).
+Limits: payouts always honoured, half-size account = half of everything (CFDSIZE: 50K keeps 82-94% of ROI), unlimited re-buys.
+**Blueberry (Part 1):** current kept; mean $15,397 (2024-26), $8,913 (2016-23, 9.5% losing).

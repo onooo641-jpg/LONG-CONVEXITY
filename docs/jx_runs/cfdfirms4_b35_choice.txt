@@ -1,0 +1,6 @@
+FundedChartstead Elite One-Step 100K lev4|OD|575|0.125|8
+FundedChartstead Elite One-Step 100K lev8|OD|575|0.15|6
+Dolvero 2-Step 100K lev4|ORB|585|0.2|6
+Dolvero 2-Step 100K lev8|ODF|615|0.15|6
+ForexFundsFlow 2-Step 100K lev4|ORB|585|0.2|8
+ForexFundsFlow 2-Step 100K lev8|ORB|615|0.15|3

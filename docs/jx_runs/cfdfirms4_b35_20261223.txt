@@ -1,0 +1,32 @@
+CFDFIRMS3: 6 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: FundedChartstead Elite One-Step 100K lev4 (lev 4, risk 1.00%); FundedChartstead Elite One-Step 100K lev8 (lev 8, risk 1.00%); Dolvero 2-Step 100K lev4 (lev 4, risk 1.00%); Dolvero 2-Step 100K lev8 (lev 8, risk 1.00%); ForexFundsFlow 2-Step 100K lev4 (lev 4, risk 1.00%); ForexFundsFlow 2-Step 100K lev8 (lev 8, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+FundedChartstead Elite One-Step 100K lev4                    OD575 f0.125 k8  |   10,424   31,506   17,904   1,200   14.9    8,703   15,038 | SIMILAR (rules read)
+FundedChartstead Elite One-Step 100K lev8                    OD575 f0.15  k6  |   19,206   24,398   32,115   3,600    8.9   17,768   29,357 | SIMILAR (rules read)
+Dolvero 2-Step 100K lev4                                    ORB585 f0.2   k6  |    4,237   19,222    5,683   2,745    2.1   -1,831    4,081 | FAIL C2,C4 (rules read)
+Dolvero 2-Step 100K lev8                                    ODF615 f0.15  k6  |    8,682   22,158   -2,859  14,823   -0.2   18,200   -1,435 | FAIL C3,C4 (rules read)
+ForexFundsFlow 2-Step 100K lev4                             ORB585 f0.2   k8  |    5,393   17,645    5,249   2,200    2.4     -523    3,636 | FAIL C2,C4 (rules read)
+ForexFundsFlow 2-Step 100K lev8                             ORB615 f0.15  k3  |    7,337   11,080    3,899   2,750    1.4    2,264      145 | FAIL C4 (rules read)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  FundedChartstead Elite One-Step 100K lev4                   10.5  -0.6   9.6   8.7  13.6  30.8  44.3  15.4  34.4   5.8   3.1   losing years 1
+  FundedChartstead Elite One-Step 100K lev8                   30.0  15.8  17.9   9.9  16.6  27.0  26.1  18.9  50.4  19.3  -1.2   losing years 1
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  FundedChartstead Elite One-Step 100K lev4                  f0.125 k8 5,897; f0.1 k8 3,867; f0.15 k8 1,467; f0.125 k6 3,738
+  FundedChartstead Elite One-Step 100K lev8                  f0.15 k6 14,095; f0.125 k6 10,867; f0.2 k6 7,511; f0.15 k4 3,301; f0.15 k8 7,970
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  FundedChartstead Elite One-Step 100K lev4                  real   17,904  flip median    7,944  real pctile 96%
+  FundedChartstead Elite One-Step 100K lev8                  real   32,115  flip median   17,403  real pctile 93%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR FundedChartstead Elite One-Step 100K lev8                    32,115 cash  3,600 ratio   8.9 fee   600  rules read
+  SIMILAR FundedChartstead Elite One-Step 100K lev4                    17,904 cash  1,200 ratio  14.9 fee   600  rules read
+  FAIL (4): Dolvero 2-Step 100K lev4 C2,C4; ForexFundsFlow 2-Step 100K lev4 C2,C4; ForexFundsFlow 2-Step 100K lev8 C4; Dolvero 2-Step 100K lev8 C3,C4
+
+Counts: SIMILAR 2, PASS 0, FAIL 4 of 6

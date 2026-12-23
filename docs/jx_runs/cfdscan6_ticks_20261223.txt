@@ -1,0 +1,21 @@
+NOTE: Dolvero 2-Step 100K lev4: Stage A choice ORB585 f0.2 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Dolvero 2-Step 100K lev8: Stage A choice ODF615 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForexFundsFlow 2-Step 100K lev4: Stage A choice ORB585 f0.2 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForexFundsFlow 2-Step 100K lev8: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  FundedChartstead Elite One-Step 100K lev4                  1.50%/1.25%    14,787    31,679    11,008      1,800
+  FundedChartstead Elite One-Step 100K lev8                  2.00%/1.25%    45,645    43,327    24,181      4,200
+  Dolvero 2-Step 100K lev4                                   0.50%/0.50%    10,883    10,707     2,834      1,098
+  Dolvero 2-Step 100K lev8                                   1.00%/1.50%    19,040    26,440     7,497      4,941
+  ForexFundsFlow 2-Step 100K lev4                            0.50%/0.50%    10,229    11,194     2,100      1,100
+  ForexFundsFlow 2-Step 100K lev8                            1.00%/1.50%    12,890    21,254     9,160      3,300
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  FundedChartstead Elite One-Step 100K lev4                     99   225     600   3,181    14%
+  FundedChartstead Elite One-Step 100K lev8                     51   156   1,200   5,456     0%
+  Dolvero 2-Step 100K lev4                                     188   318     549   2,196    26%
+  Dolvero 2-Step 100K lev8                                     129   276   1,098   8,418    21%
+  ForexFundsFlow 2-Step 100K lev4                              181   318     550   1,305    26%
+  ForexFundsFlow 2-Step 100K lev8                              126   251   1,100   6,080    21%

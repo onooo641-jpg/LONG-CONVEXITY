@@ -578,3 +578,6 @@ Not a separate idea, so not numbered.
 | CFDSCAN E (23 Dec) | Atlas Funded 2-Step 200K | Passes on numbers ($31.6K/yr on $1.6K; $14.9K at +2 points), NOT adopted: refused-payout reports, bans copying to other firms, commission and Malaysia unread. docs/PREREG_CFDSCAN_20261223.md |
 | OTHERTYPES D/E (23 Dec) | HyroTrader after relaunch; E8 perps (One, Pro, Classic) | FAIL under exact rules; E8 looked like a pass only with simplified payout rules. docs/PREREG_OTHERTYPES_20261223.md |
 | PERPBOOK (23 Dec) | Second, deeper try at crypto/perp firms: 1,260 rules on ten coins + Nasdaq, yearly re-choice, separate risks, daily caps, 14 programs | FAIL 0 of 14. Nearest Velotrade 2-Step $18.4K/yr on $12.3K, profit only in 2025. docs/PREREG_PERPBOOK_20261223.md |
+| FINPRO / CFDBOOT (23 Dec) | Finotive Pro fixed lots; re-sizing six CFD accounts on 200 histories; buying plan | Sizes: no change. Plan V5 (one account at a time, small sizes, FundingPips first) ADOPTED. docs/PREREG_CFDBOOT_20261223.md, docs/PREREG_FINPRO_20261223.md |
+| FINFLEX (23 Dec) | Finotive Futures Flex 50K | FAIL. docs/PREREG_FINFLEX_20261223.md |
+| CFDSCAN F (23 Dec) | Loss limit as big as target: FundedChartstead, Dolvero, Forex Funds Flow | FundedChartstead passes on numbers, not adopted (no track record); others FAIL. docs/PREREG_CFDSCAN_20261223.md |

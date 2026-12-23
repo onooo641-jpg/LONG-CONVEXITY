@@ -1,0 +1,66 @@
+  FundedChartstead Elite One-Step 100K lev4 S0 none                  14,787   31,679   11,008  cash  1,800  bought 10 payouts 14 biggest   7,622 (16%)  pass
+  FundedChartstead Elite One-Step 100K lev4 S1 +1 pt                  9,369   26,301    5,315  cash  1,800  bought  9 payouts  8 biggest   7,977 (25%)  fail
+  FundedChartstead Elite One-Step 100K lev4 S2 +2 pt                 10,873   27,685    2,699  cash  1,800  bought 10 payouts 12 biggest   7,316 (20%)  pass
+  FundedChartstead Elite One-Step 100K lev4 S3 $6/lot                 4,952    9,024   -3,243  cash  2,400  bought 12 payouts  5 biggest   7,240 (34%)  fail
+  FundedChartstead Elite One-Step 100K lev4 S4 payout <= 10%         14,787   29,152    8,973  cash  1,800  bought 10 payouts 14 biggest   7,622 (16%)  pass
+  FundedChartstead Elite One-Step 100K lev4 S5 payout <= 5%          11,449   20,458    5,672  cash  1,800  bought 10 payouts 14 biggest   4,000 (10%)  pass
+  FundedChartstead Elite One-Step 100K lev4 S6 payout <= $10K        14,787   29,152    8,973  cash  1,800  bought 10 payouts 14 biggest   7,622 (16%)  pass
+  FundedChartstead Elite One-Step 100K lev4 S7 80% split             14,787   31,679   11,008  cash  1,800  bought 10 payouts 14 biggest   7,622 (16%)  pass
+  FundedChartstead Elite One-Step 100K lev4 S8 funded 3% trailing    -4,459   -5,404   -4,438  cash 12,600  bought 21 payouts  0 biggest       0 (0%)  fail
+  FundedChartstead Elite One-Step 100K lev4 S9 one payout only        3,002   15,079    5,402  cash  2,400  bought 15 payouts  7 biggest   4,209 (24%)  fail
+  FundedChartstead Elite One-Step 100K lev4 S10 +2 pt and <= 5%       8,185   15,845      286  cash  1,800  bought 10 payouts 12 biggest   4,000 (14%)  fail
+  FundedChartstead Elite One-Step 100K lev8 S0 none                  35,572   61,435   25,803  cash  3,000  bought 20 payouts 19 biggest  15,245 (13%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S1 +1 pt                 31,901   56,442   15,251  cash  4,200  bought 27 payouts 18 biggest  14,939 (14%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S2 +2 pt                 25,726   54,096   10,555  cash  4,800  bought 28 payouts 16 biggest  14,633 (16%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S3 $6/lot                15,403   38,387   -5,247  cash  6,600  bought 33 payouts  9 biggest  14,480 (23%)  fail
+  FundedChartstead Elite One-Step 100K lev8 S4 payout <= 10%         28,667   46,035   16,707  cash  3,000  bought 20 payouts 19 biggest   8,000 (8%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S5 payout <= 5%          16,063   27,051    9,208  cash  3,000  bought 20 payouts 19 biggest   4,000 (7%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S6 payout <= $10K        28,667   46,035   16,707  cash  3,000  bought 20 payouts 19 biggest   8,000 (8%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S7 80% split             35,572   61,435   25,803  cash  3,000  bought 20 payouts 19 biggest  15,245 (13%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S8 funded 3% trailing   -12,529  -16,611  -10,676  cash 35,400  bought 59 payouts  0 biggest       0 (0%)  fail
+  FundedChartstead Elite One-Step 100K lev8 S9 one payout only       15,005   31,336   13,211  cash  6,079  bought 37 payouts 14 biggest   9,329 (14%)  pass
+  FundedChartstead Elite One-Step 100K lev8 S10 +2 pt and <= 5%      10,120   21,765      377  cash  4,800  bought 28 payouts 16 biggest   4,000 (9%)  pass
+  Dolvero 2-Step 100K lev4                 S0 none                  10,883   10,707    2,834  cash  1,098  bought  4 payouts 13 biggest   5,921 (18%)  pass
+  Dolvero 2-Step 100K lev4                 S1 +1 pt                  5,959    6,793     -878  cash  1,647  bought  6 payouts  9 biggest   7,005 (34%)  fail
+  Dolvero 2-Step 100K lev4                 S2 +2 pt                  5,359    3,540   -1,351  cash  1,647  bought  5 payouts  4 biggest   6,856 (38%)  fail
+  Dolvero 2-Step 100K lev4                 S3 $6/lot                   312   -1,282   -4,280  cash  2,196  bought  8 payouts  3 biggest   2,476 (47%)  fail
+  Dolvero 2-Step 100K lev4                 S4 payout <= 10%         10,883   10,707    2,834  cash  1,098  bought  4 payouts 13 biggest   5,921 (18%)  pass
+  Dolvero 2-Step 100K lev4                 S5 payout <= 5%           9,560   10,163    2,190  cash  1,098  bought  4 payouts 13 biggest   4,000 (14%)  fail
+  Dolvero 2-Step 100K lev4                 S6 payout <= $10K        10,883   10,707    2,834  cash  1,098  bought  4 payouts 13 biggest   5,921 (18%)  pass
+  Dolvero 2-Step 100K lev4                 S7 80% split             10,883   10,707    2,834  cash  1,098  bought  4 payouts 13 biggest   5,921 (18%)  pass
+  Dolvero 2-Step 100K lev4                 S8 funded 3% trailing    -1,360   -1,648   -1,317  cash  3,843  bought  7 payouts  0 biggest       0 (0%)  fail
+  Dolvero 2-Step 100K lev4                 S9 one payout only        1,413    1,673      -99  cash  1,098  bought  5 payouts  3 biggest   5,718 (84%)  fail
+  Dolvero 2-Step 100K lev4                 S10 +2 pt and <= 5%       3,418    3,302   -1,351  cash  1,647  bought  5 payouts  4 biggest   4,000 (32%)  fail
+  Dolvero 2-Step 100K lev8                 S0 none                  19,040   26,440    7,497  cash  4,941  bought 18 payouts 11 biggest  12,401 (19%)  pass
+  Dolvero 2-Step 100K lev8                 S1 +1 pt                 14,463   21,512    1,987  cash  5,490  bought 19 payouts  9 biggest  12,098 (23%)  pass
+  Dolvero 2-Step 100K lev8                 S2 +2 pt                 13,199    6,018    1,405  cash  4,941  bought 20 payouts  8 biggest  11,952 (24%)  pass
+  Dolvero 2-Step 100K lev8                 S3 $6/lot                 6,023    4,993   -8,261  cash  5,490  bought 25 payouts  5 biggest  13,625 (44%)  fail
+  Dolvero 2-Step 100K lev8                 S4 payout <= 10%         14,784   19,261    5,943  cash  4,941  bought 18 payouts 11 biggest   8,000 (15%)  pass
+  Dolvero 2-Step 100K lev8                 S5 payout <= 5%           6,521   11,459    2,591  cash  4,941  bought 18 payouts 11 biggest   4,000 (14%)  fail
+  Dolvero 2-Step 100K lev8                 S6 payout <= $10K        14,784   19,261    5,943  cash  4,941  bought 18 payouts 11 biggest   8,000 (15%)  pass
+  Dolvero 2-Step 100K lev8                 S7 80% split             19,040   26,440    7,497  cash  4,941  bought 18 payouts 11 biggest  12,401 (19%)  pass
+  Dolvero 2-Step 100K lev8                 S8 funded 3% trailing    -5,635   -4,212   -3,951  cash 15,921  bought 29 payouts  0 biggest       0 (0%)  fail
+  Dolvero 2-Step 100K lev8                 S9 one payout only        4,335    8,090    4,428  cash  4,941  bought 21 payouts  3 biggest   9,513 (40%)  fail
+  Dolvero 2-Step 100K lev8                 S10 +2 pt and <= 5%       4,473    1,932   -1,355  cash  4,941  bought 20 payouts  8 biggest   4,000 (17%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S0 none                  10,229   11,194    2,100  cash  1,100  bought  3 payouts  9 biggest   6,206 (20%)  pass
+  ForexFundsFlow 2-Step 100K lev4          S1 +1 pt                  6,660    8,060     -660  cash  1,100  bought  4 payouts  7 biggest   5,562 (26%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S2 +2 pt                  5,634    6,702   -1,429  cash  1,100  bought  4 payouts  9 biggest   6,369 (35%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S3 $6/lot                 2,675     -917   -3,409  cash  1,650  bought  5 payouts  3 biggest   5,233 (50%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S4 payout <= 10%         10,229   11,194    2,100  cash  1,100  bought  3 payouts  9 biggest   6,206 (20%)  pass
+  ForexFundsFlow 2-Step 100K lev4          S5 payout <= 5%           7,774   10,301    1,675  cash  1,100  bought  3 payouts  9 biggest   3,250 (14%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S6 payout <= $10K        10,229   11,194    2,100  cash  1,100  bought  3 payouts  9 biggest   6,206 (20%)  pass
+  ForexFundsFlow 2-Step 100K lev4          S7 80% split             12,722   13,902    2,709  cash  1,100  bought  3 payouts  9 biggest   7,638 (20%)  pass
+  ForexFundsFlow 2-Step 100K lev4          S8 funded 3% trailing      -973   -1,468   -1,100  cash  2,750  bought  5 payouts  0 biggest       0 (0%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S9 one payout only        1,595    1,189       83  cash  1,100  bought  5 payouts  3 biggest   4,646 (63%)  fail
+  ForexFundsFlow 2-Step 100K lev4          S10 +2 pt and <= 5%       4,541    6,664   -1,429  cash  1,100  bought  4 payouts  9 biggest   3,250 (21%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S0 none                  12,890   21,254    9,160  cash  3,300  bought 15 payouts  9 biggest  12,225 (27%)  pass
+  ForexFundsFlow 2-Step 100K lev8          S1 +1 pt                 11,930   13,791    3,964  cash  3,300  bought 16 payouts  9 biggest  12,033 (28%)  pass
+  ForexFundsFlow 2-Step 100K lev8          S2 +2 pt                  8,869   16,709    3,711  cash  3,300  bought 18 payouts  6 biggest  11,840 (34%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S3 $6/lot                 8,059    2,272   -7,034  cash  4,400  bought 21 payouts  5 biggest   8,600 (25%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S4 payout <= 10%          9,748   16,450    7,366  cash  3,300  bought 15 payouts  9 biggest   6,500 (18%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S5 payout <= 5%           4,230    9,681    4,159  cash  3,300  bought 15 payouts  9 biggest   3,250 (16%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S6 payout <= $10K         9,748   16,450    7,366  cash  3,300  bought 15 payouts  9 biggest   6,500 (18%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S7 80% split             16,528   26,659   11,799  cash  3,300  bought 15 payouts  9 biggest  15,047 (27%)  pass
+  ForexFundsFlow 2-Step 100K lev8          S8 funded 3% trailing    -4,282   -4,586   -3,299  cash 12,100  bought 22 payouts  0 biggest       0 (0%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S9 one payout only        3,607    8,196    2,211  cash  3,300  bought 19 payouts  4 biggest   7,757 (37%)  fail
+  ForexFundsFlow 2-Step 100K lev8          S10 +2 pt and <= 5%       2,113    6,205     -247  cash  3,300  bought 18 payouts  6 biggest   3,250 (20%)  fail

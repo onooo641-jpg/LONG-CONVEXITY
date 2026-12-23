@@ -4,7 +4,7 @@ Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.28 (22 Dec, second outside
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
-## Ready-made settings files (new 21 Dec)
+## Ready-made settings files (updated 23 Dec: download them again, Finotive now has its size limit)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
 `wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100
 M1 chart, Inputs tab, **Load**, pick the file. Check the symbol's contract size first (Hola: see the note in the
@@ -20,12 +20,15 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 
 | Account (100K) | InpEntryHHMM | InpEvalRiskPct | InpMinHoldSec | 2024-26 $/yr | Cash |
 |---|---|---|---|---|---|
-| Finotive 1-Phase Pro (**funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 0 | 39,563 (22 Dec audit: US100 trades, 3 profitable days, 2% strike) | 10,054 |
+| Finotive 1-Phase Pro (**`InpMaxLev` 10, added 23 Dec; funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 0 | 39,563 (22 Dec audit: US100 trades, 3 profitable days, 2% strike) | 10,054 |
 | WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 60 | 24,509 (22 Dec: official Ultra rules, 4 days per phase, payouts 15 then every 10 days) | 7,935 |
-| Finotive 1-Phase (`InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 23,599 (22 Dec audit) | 5,850 |
+| Finotive 1-Phase (**`InpMaxLev` 10, added 23 Dec**; `InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 23,599 (22 Dec audit) | 5,850 |
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | **OUT 22 Dec**: $7/lot index commission (official) -> 2,616 | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | ~~30,762~~ don't buy: rules unreadable (22 Dec audit: ~4K/yr if 1:10 funded + 50% best day) | 12,427 |
-| FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,243 (22 Dec audit) | 2,664 |
+| **FundingPips 1-Step Flex 50K: first account of the plan** (`InpAccountSize` 50000, `InpMaxLev` 20 challenge / 5 funded; file `fundingpips50k`) | 935 | 1.5 | 0 | about half the 100K row | about half |
+| FXIFY Pay Later 50K (`InpAccountSize` 50000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; file `fxify50k`) | 935 | 0.75 | 0 | about a quarter of the 200K row | about a quarter |
+| Venus 1-Step (challenge and funded 1.0, `InpMaxLev` 20; file `venus`) | 935 | 1.0 | 0 | 50,308 | 1,350 |
+| FundingPips 1-Step Flex (`InpMaxLev` 20 challenge / 5 funded, official leverage; CFDFPLEV) | 935 | 1.5 | 0 | 26,243 (22 Dec audit) | 2,664 |
 | Blueberry 1-Step Classic (funded `InpRiskPct` 0.75, `InpMaxLev` 8, `InpNewsHold` true + `news_red_2027.csv`, both phases) | 935 | 0.75 | 0 | 15,030 (23 Dec, news days skipped) | 3,630 |
 | FXIFY Pay Later 200K (`InpAccountSize` 200000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; trades every day, no news file) | 935 | 0.75 | 0 | 25,212 | 4,136 |
 | Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |
@@ -149,7 +152,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
 4. Proof of ownership: keep `mt5/OpeningDriveScaled.mq5` and the repo history; FundingPips and Goat may ask for source code.
-5. Only then buy, smallest first (one FundingPips 1 Step Flex 100K), and add accounts only after the first payout.
+5. Only then buy: one FundingPips 1 Step Flex **50K**, then one more account after each payout (plan at the top of the dashboard).
 
 ## Early-close file (v1.23, required)
 Copy `mt5/early_close_2026_27.csv` into the terminal's `MQL5/Files` and set `InpEarlyCloseFile` = `early_close_2026_27.csv`

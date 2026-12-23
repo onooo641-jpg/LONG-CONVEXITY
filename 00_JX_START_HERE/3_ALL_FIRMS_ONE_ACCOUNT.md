@@ -26,6 +26,7 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | Topstep 50K (baseline) | Futures | 2,197 | 4,786 | 0.5x | 112 | 241 | 1,184 | 1,822 | 0% |
 
 Notes
+- **These are single-history figures (what happened in 2024-26).** Averages over 200 shuffled histories, and what to buy first, are at the top of the dashboard.
 - CFD $/yr are quoted fills; the real-tick re-price (CFDFILLS) is running. FundingPips $/yr and cash use the official
   1:20 challenge leverage (CFDFPLEV); its first-payout columns were computed at 1:5 (conservative). FunderPro's $/yr here
   is the CFDAUDIT basis (29,233); with the ISM/FOMC news rule and no Swing (CFDRULES6) it is 32,810.

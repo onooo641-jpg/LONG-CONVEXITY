@@ -1,0 +1,6 @@
+FundedChartstead Elite One-Step 100K lev4|0.015|0.0125
+FundedChartstead Elite One-Step 100K lev8|0.02|0.0125
+Dolvero 2-Step 100K lev4|0.005|0.005
+Dolvero 2-Step 100K lev8|0.01|0.015
+ForexFundsFlow 2-Step 100K lev4|0.005|0.005
+ForexFundsFlow 2-Step 100K lev8|0.01|0.015

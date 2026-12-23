@@ -13,7 +13,7 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 | 3 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100; does sign-up accept Malaysia? | Commission is $10/lot. $13.9K/yr if a lot is $10 per point; loses money at $1 |
 | 4 | **CMC Funded** | cmcmarketsfunded.com, sign up with an email code | Does it accept Malaysia? Symbol Info of US100 (NDAQ100.cmc) | $30.0K/yr at $0; fails at $5/lot |
 
-Optional: **Venus** (passes at every commission tested up to $10/lot).
+Optional: **Venus** (passes at every commission tested up to $10/lot; its real question is whether it pays, see the dashboard).
 
 **FXIFY needs no check:** the $200K Pay Later account passes even at $6/lot. If checkout offers the "All-In (Commission Free)" price feed, pick it.
 
@@ -35,6 +35,7 @@ Settled from the firm's own page (23 Dec): **Finotive** US100 commission is 0%.
 | Hex Funded (hexfunded.com), 2-Step Classic $200K | **$34-38K/yr on real ticks** with $2.2-3.7K cash; about $23K/yr if costs are higher and payouts are capped. About $368 on sale ($921 list). But Trustpilot is 3.1 (39 reviews) with several payouts refused or accounts closed right after the first request, and I couldn't open its site to confirm Malaysia. I would not buy it before FXIFY. If you want it: check at sign-up that Malaysia is accepted, then risk one account and see whether the first payout arrives |
 | Atlas Funded (atlasfunded.com), 2-Step $200K | **$31.6K/yr on real ticks** with $1.6K cash ($14.9K/yr if spreads are 2 points worse; $6.6K/yr and failing if it charges $6 a lot). About $449 on sale ($816 list). But many reviews report refused payouts, and it bans **copying** trades between Atlas and another prop firm, even your own accounts. The rule doesn't say whether the same bot running separately at two firms counts as copying, so holding Atlas next to FXIFY is a payout risk, not a clear ban. I would not buy it before FXIFY. If you want it instead: check at sign-up that Malaysia is accepted (one review site lists 9 banned countries, Malaysia not among them) and what US100 costs per lot (the same site says $0 on indices; Atlas's own blog says $3 a lot without saying for what) |
 | Alpha Forex Capital (alphaforexcapital.com) | **$39.4K/yr on real ticks** at $549 per 100K (its own rules: 10% target, 5% daily, 10% max, weekly payouts, EAs allowed). But Trustpilot removed fake reviews and hides its rating, the newest reviews say payouts unpaid for months, PropFirmMap payout reliability F. I would not buy. If you still want to: in its MT5, US100 → Specification (leverage/margin), and check Malaysia is accepted at sign-up. |
+| FundedChartstead (fundedchartstead.com), Elite One-Step $100K | **$14.8K/yr if its index leverage is 1:10, $35.6K if 1:20.** 8% target, 10% fixed loss limit, no daily limit, bots allowed. But no reviews or company name found, payouts only in USDT and called "discretionary". I would not buy it now. If reviews with real payouts appear, I need: the $100K price, US100 leverage, and whether Malaysia is accepted |
 
 ## Settled (no need to check)
 

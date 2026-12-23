@@ -11,6 +11,50 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
+## Start here: the buying plan (23 Dec)
+
+**Start with $3,000 to $5,000 and open accounts one at a time.** I compared six ways of buying on 200 made-up 2-year histories, each
+shuffled together from real weeks. This one lost the starting money least often:
+
+1. **FundingPips 1-Step Flex $50K** ($353). If it fails, buy it again. Open nothing else until it pays you.
+2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.
+3. Venus ($450) is optional, and only once a payout has covered it. It has the best numbers but the weakest proof (below).
+4. Once you hold **over $10,000**, use the full sizes for new accounts (FundingPips $100K, FXIFY $200K).
+
+| Chance of losing the whole start within 2 years (without Venus) | Buying several at once | **This plan** |
+|---|---|---|
+| Start $3,000, 2024-26 market | 26% | **8%** |
+| Start $3,000, 2016-23 market and spreads 1 point worse | 38% | **24%** |
+| Start $5,000, 2024-26 market | 16% | **3%** |
+| Start $5,000, 2016-23 market and spreads 1 point worse | 28% | **16%** |
+
+- After one year, between 1 in 5 and 2 in 5 starts are still down. It is slower too: the typical first-year profit is about half to two thirds of buying several at once. In the worst case tested ($3,000, older market, wider spreads) it is only about $2,700.
+- Why one at a time: every account takes the same trade, so they all lose together.
+- These numbers assume every payout is paid, and that a $50K account behaves like half a $100K one. A refused payout makes them worse.
+
+**What each account makes on average.** The big table below is one history: what really happened in 2024-26. These are averages of 200 shuffled histories, a fairer guide:
+
+| Account | Average $/yr | Bad to good luck (5% to 95% where shown) | Histories that lost money | Cash needed in a bad case (1 in 10) |
+|---|---|---|---|---|
+| Venus 1-Step $100K ⚠ | 48,320 | bad: 20,565 | 0% | 2,250 |
+| **Finotive 1-Phase Pro $100K** | **42,688** (with its 1% monthly salary and 100% split) | 17,187 to 71,400 | 0% | 13,326 |
+| Finotive 1-Phase $100K | 27,801 | bad: 8,484 | 0% | 8,450 |
+| **FundingPips Flex $100K** | **26,689** | bad: 10,655 | 0% | 5,056 |
+| **FXIFY Pay Later $200K** | **22,994** | bad: 4,671 | 2% | 5,190 |
+| Blueberry $100K (thin) | 15,397 | bad: 1,897 | 1.5% (9.5% on 2016-23) | 6,655 |
+
+- **Bot settings: no change.** I retested sizes on these histories and none was clearly better.
+- **Venus ⚠:** its site names no company, I found no outside proof that it pays, and one May 2026 review says two funded accounts were disabled. Never risk more than one $450 account before its first payout arrives.
+- **Finotive ⚠:** its terms let it refuse "gambling" at its own judgement, and some Nov-Dec 2026 reviews say payouts were cut to 10%.
+- **Bot files fixed 23 Dec:** the Finotive files had no size limit, so in quiet markets the bot could have gone over Finotive's 12.5x limit. They now stop at 10x, as tested. **Use the files in `presets/` from today, not older copies.** New files: FundingPips 50K, FXIFY 50K, Venus.
+
+**New firms searched 23 Dec (by the rule that wins: loss limit as big as the target):** ten more programs read. None added.
+- **FundedChartstead Elite One-Step $100K** passes on numbers: $14.8K/yr at 1:10 index leverage, $35.6K at 1:20. But I found no reviews and no company name, and its price is a guess. Watch only (5_QUESTIONS_TO_CHECK, part C).
+- Dolvero 2-Step ($10.9K/yr at the 10x index cap on its rules page) and Forex Funds Flow ($10.2K) fail once spreads are 1 to 2 points worse.
+- Finotive Futures "Flex" 50K loses money (−$20.1K/yr in 2024-26).
+
+---
+
 ## 1. What works: one account at each firm that passes
 
 **All CFD figures are on tick-replayed fills** ("real fills" below means this): every trade is replayed on real
@@ -53,7 +97,7 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order (23 Dec): 1. FXIFY Pay Later $200K ($5 to start, passes even at $6/lot commission). 2. FundingPips (little cash; $0 US100 commission on its own page). 3. Finotive 1-Phase Pro (needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time). Then Venus (young firm, commission unread but passes at every level tested), Finotive 1-Phase and Blueberry (thin). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).**
+**What to buy, and in what order: see "Start here: the buying plan" at the top** (it replaces the old order, which started with FXIFY $200K: its $1,029 activation fee is too much for a small start). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).
 
 **CFD count (23 Dec): 12 firms pass on numbers.**
 - **5 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry.
@@ -340,7 +384,7 @@ Earlier checks already passed:
 
 ## 3. Waiting on Jx (only he can do these)
 
-1. **Choose the first firm.**
+1. **Buy the first account: FundingPips Flex $50K, $353** (plan at the top of this page; after the demo check). The list below is background.
    - Options after the 22 Dec audit (2024-26, US100 trades as the bot takes them, official rules):
      - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash (US100 commission 0%, confirmed on its own page). Finotive 1-Phase is $23.6K on $5.9K. 65% off with
        HOLIDAY65 until 23 Dec; profitable-day and strike rules now modelled.

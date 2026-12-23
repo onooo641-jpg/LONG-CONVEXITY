@@ -89,3 +89,9 @@ Funded Daily: no rules found anywhere.
 | Forex Funds Flow 2-Step 100K | 10% / 5%, 4% daily, 12% static, 3 days; every 14 days, 75% (a review says 65% at first: used 65%); EAs with approval; one funded 100K | price ($550 assumed), leverage, news rule |
 Each at sizing 4 (index 1:10) and 8 (1:20). Same steps and bar as Addendum E; verdict cell sizing 4 at +2 points and payouts <= $10K.
 A pass is not adopted before price, leverage, Malaysia and payout record are read.
+
+**Addendum F result (23 Dec).** `docs/jx_runs/cfdscan6_{grid,ticks,stress}_20261223.txt` (bot setting OD575 f0.125 k8 in the stress file; the ticks file uses the programme's own Stage A setting for FundedChartstead sizing 8, hence $45,645 there vs $35,572).
+- **FundedChartstead sizing 4:** $14,787/yr on $1,800; S2 $10,873 pass, S6 $14,787 pass, S1 $9,369 just under the bar, $6/lot fails. Sizing 8: $35,572 on $3,000, S2 $25,726, S6 $28,667.
+  Verdict cell passes, **not adopted**: no reviews, company or payout record found; price assumed; leverage and Malaysia unread. No repeat run needed until adoption.
+- **Dolvero sizing 4:** $10,883; S2 $5,359 with 2016-20 negative: FAIL. Its rules page caps indices at 10x while its table says 1:100; at 1:20 it would be $19,040 (S2 $13,199, S6 $14,784). Also bans "coordinated strategies across your own accounts".
+- **Forex Funds Flow sizing 4:** $10,229; S2 $5,634: FAIL; sizing 8 also fails S2 and S6. Reviews report a 19-20 day outage with payouts unpaid (Jul-Aug 2026).
