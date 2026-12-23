@@ -51,3 +51,6 @@ already paid a lot; worth about 3x only if firms go on paying hundreds of thousa
 Venus 1.0% 1.08x / 1.10x / 1.16x; Finotive 1-Phase (challenge 2%) 1.49x / 1.54x / 1.81x; Finotive Pro 2% 1.37x / 1.40x / 1.59x; Blueberry 0.75% 1.12x / 1.13x / 1.32x. Six accounts together: $183.9K -> $224.5K/yr (1.22x).
 The separate simulator agrees: pass rates +2 to +12 points (Blueberry +2, Finotive Pro +12) and faster passes.
 Part B: Venus' published scaling plan adds 1.12-1.16x on top on 2024-26 (not counted: payouts unproven); Blueberry +0-1%; FXIFY +2-3% (eligibility unread). Part D: FAIL.
+
+**Correction found by the MT5 harness (same day).** With one profitable day still missing and the balance a few cents short of the target, the rule took a near-zero profit that did not count as a profitable day, and could
+repeat it for days. Rule now: while a profitable day is missing, the take-profit is at least +0.55%. Affects only firms with a 3-day rule (Finotive both, Blueberry); bot, engine, separate simulator and all runs redone.

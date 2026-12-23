@@ -32,7 +32,7 @@ def engine():
                 if not _pdn:
                     mae, net = mae.copy(), net.copy()
                     mae[i] = 0.0; net[i] = 0.0
-            elif _pdn and st['pd'] + 1 < P.get('min_pd', 0):
+            elif _pdn:
                 _need = max(_need, .0055 * size)
             if _need > 0 and mfe[i] >= _need + (c_e[i] if te is not None else cost[i]):
                 net = net.copy()
@@ -75,7 +75,7 @@ def pro_src():
     s = s.replace(a, """        if tlock and not funded:
             tg0, nd0 = P["ev"][s["ph"]]
             need0 = (tg0 + .0005) * SIZE - s["bal"]
-            if s["pd"] + 1 < nd0 or need0 <= 0:
+            if s["pd"] < nd0 or need0 <= 0:
                 need0 = max(need0, .0055 * SIZE)
             if q * a["mfe"][i] >= need0 + q * (FRAC * a["px"][i] + extra + lot):
                 net = need0

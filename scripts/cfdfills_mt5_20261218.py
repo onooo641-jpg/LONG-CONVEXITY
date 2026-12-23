@@ -238,21 +238,23 @@ def comparepass(ref: str, jp: str) -> None:
     # the EA also trades the bars before T0: start from its first clean account after T0
     txt = Path(jp).read_text(encoding="latin-1").splitlines()
     exits = {ln.split(",")[1][:10].replace(".", "-"): float(ln.split(",")[6]) for ln in txt[1:] if ln.split(",")[3] == "exit"}
+    passed = {ln.split(",")[1][:10].replace(".", "-") for ln in txt[1:] if ln.split(",")[3] == "skip" and ln.split(",")[4].startswith("challenge target")}
     on = False
     for r in rf.itertuples():
         e = ea.loc[r.date] if r.date in ea.index else None
-        if not on:                                              # wait for the day the EA sits out after a pass: the next day is a new account
-            on = e is not None and str(e.ea_kind).startswith("skip:challenge") or (e is not None and pd.isna(e.ea_px) and r.date not in exits)
+        if not on:                                              # the day the EA sits out after a pass: the next day is a new account
+            on = r.date in passed
             continue
-        if sat:
-            sat = False
+        if r.date in passed:
             n += 1
-            if e is not None and r.date in exits:
-                bad.append((r.date, "traded after the pass"))
+            if not sat:
+                bad.append((r.date, f"EA passed, python balance {bal:,.2f}, {good} days"))
+            bal, good, sat = size, 0, False
             continue
+        sat = False                                             # it can also sit out on a day without a trade
         lots = np.floor(min(np.floor(.02 * size / r.S / .01) * .01, np.floor(10 * size / r.px / .01) * .01) / .01 + 1e-6) * .01
         need = size * 1.1005 - bal
-        if good + 1 < 3 or need <= 0:
+        if good < 3 or need <= 0:
             need = max(need, 550.0)
         dist = round(need / lots, 2)
         lock = dist < 8 * r.S and r.best >= dist

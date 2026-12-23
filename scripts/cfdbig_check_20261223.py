@@ -32,7 +32,7 @@ def one(i0, f, risk, lock, extra=1.0):
             gain = 0.0
         if lock:
             want = tg + .0005 - bal
-            if good + 1 < npd or want <= 0:
+            if good < npd or want <= 0:
                 want = max(want, .0055)
             if q * mfe[i] - cost >= want:
                 gain = want

@@ -1,1 +1,1 @@
-run 6: broker stubs for the limit-order calls 2026-12-23T11:22:02Z
+run 7: profitable-day fix 2026-12-23T11:30:19Z

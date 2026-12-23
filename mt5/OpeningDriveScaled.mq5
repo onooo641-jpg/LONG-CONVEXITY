@@ -499,7 +499,7 @@ double PassNeed()
    int missing = InpPassMinDays > 0 ? InpPassMinDays - PassGoodDays() : 0;
    if(bal >= target - 0.005 && missing <= 0) return 0;
    double left = target + 0.0005 * InpAccountSize - bal, day = (InpPassDayPct + 0.05) / 100.0 * InpAccountSize;
-   if(left <= 0 || missing > 1) return MathMax(left, day);     // days still missing: at least one more profitable day
+   if(left <= 0 || missing > 0) return MathMax(left, day);     // days still missing: this trade must also be a profitable day
    return left;
   }
 

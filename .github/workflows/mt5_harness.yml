@@ -168,8 +168,9 @@ jobs:
             echo "run ${{ github.run_id }}"; } > $f
           cat $f
           mkdir -p data/public && cp got/out/journal_us.csv data/public/cfdfills_harness_journal_us.csv 2>/dev/null || true
+          cp got/out/journal_pass.csv data/public/cfdfills_harness_journal_pass.csv 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add $f data/public/cfdfills_harness_journal_us.csv 2>/dev/null || git add $f
+          git add $f data/public/cfdfills_harness_journal_us.csv data/public/cfdfills_harness_journal_pass.csv 2>/dev/null || git add $f
           git commit -m "mt5 harness: run ${{ github.run_id }} [skip ci]" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done
