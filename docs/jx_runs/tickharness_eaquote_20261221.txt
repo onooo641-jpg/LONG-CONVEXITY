@@ -1,4 +1,4 @@
-TICKHARNESS Addendum B1: harness run 51318398028 EA outputs vs the Python replay with the EA quote rule
+TICKHARNESS Addendum B1: harness run 51321350512 EA outputs vs the Python replay with the EA quote rule
 == a1 (Python A1, h2=0): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 0.0% (EA limit 0.0%, Python 100.0%)  -> ok
@@ -314,4 +314,4 @@ VERDICT (original criteria, 7 runs): PASS
     lb60h2   +0.3080 vs +0.3095: -0.0015
   report: limit gain at +1 s, lb60p - a1p: EA +0.0272 R, Python +0.0189 R
 VERDICT (Addendum A): FAIL
-run 51318398028
+run 51321350512
