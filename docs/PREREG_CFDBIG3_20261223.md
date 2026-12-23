@@ -21,3 +21,6 @@ Simulator: the separate simple one of Addendum C, extended; it must first reprod
 ## Part 3 GOLD2: a second, unrelated trade a day on the same CFD account (stage 1, kill only)
 Opening drive as on US100 (direction of the first 5/10/15 minutes, stop = 1/8 or 1/4 of the 20-day median day range, target 4 or 8 stops, flat 5 or 6.5 hours later) on gold (PAXG token bars as a stand-in, 2020-09..2026-10), BTC and ETH,
 starting 03:00, 08:20, 08:30, 09:30, 10:00 New York, 20:00. Costs per round trip: gold 0.03%, BTC/ETH 0.08%. Choose per market on 2020-09..2023; KILL if the chosen cell is < 0.10 R in either period or its correlation of wins with US100 is > 0.5. A survivor needs real gold prices before it counts.
+
+## Addendum A (before pricing): one never-seen CFD firm with the winning shape
+My Flash Funding 2-Step 100K: 6% + 6%, 4% daily, 8% static, 14-day payouts, 80%, $463.90 list ($347.90 on discount); third-party figures. Priced at 4x/8x/20x sizing, 1% risk, same bar as CFDBIG2 Addendum C. If it passes, its rules, Malaysia access and payout record are read before it counts.
