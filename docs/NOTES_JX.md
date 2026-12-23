@@ -2784,3 +2784,5 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-23 CFDSCAN ("go on dont stop"):** compared 294 firm names in saved directories with the repo: 39 never seen, about 7 usable. Hex 2-Step Classic 200K $34-38K/yr at real leverage (stress $22.9K), held back on trust; UZO, Carrot, Eleonex, Institutional Funding, First Fund Club fail. docs/PREREG_CFDSCAN_20261223.md.
 
 - **2026-12-23 OTHERTYPES (Jx: "other types of firms, not cfd or futures"):** Velotrade, DojiFunded, TradoVault searched on five markets, Darwinex Zero estimated, Axi Select ruled out (SC alert list): no pass. docs/PREREG_OTHERTYPES_20261223.md.
+
+- **2026-12-23 "all types of prop firms":** Atlas Funded 2-Step 200K passes on numbers, not adopted. E8 perps passed stage 1 and failed the exact-rule replay (best-day rule, loss level not reset after payouts). HyroTrader fails. Desk outs: MyFundedCapital (no bot connection), PropW, Thaurus Guru, Maven, Sure Leverage Pay Later, FTUK Flex (bots), BrightFunded free $1K (too small), synthetic-index firms (random-number markets, no edge possible).

@@ -57,6 +57,8 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
 
 **New firm scan (23 Dec, "go on dont stop"):** six firms earlier lists missed. **Hex Funded 2-Step $200K** passes on numbers ($34-38K/yr, $2.2-3.7K cash) but is not in the table: several refused payouts in its reviews and Malaysia not confirmed (5_QUESTIONS_TO_CHECK, part C). The other five fail. The buy order does not change.
 
+**All types round (23 Dec):** **Atlas Funded 2-Step $200K** passes on numbers ($31.6K/yr on $1.6K cash; $14.9K if spreads are worse) but is not in the table: many refused-payout reviews, and it bans running the same trades at another firm (5_QUESTIONS_TO_CHECK, part C). E8 perpetuals and HyroTrader fail. The buy order does not change.
+
 **Other types of prop firm (23 Dec):** none added. Stock and first-loss firms were tested and fail: Trade The Pool $5.4K/yr on $2.7K cash (placed by hand, bots banned), first-loss $3-7K/yr with your own $10K at risk. Options (Vanquish): US residents only. 11 more stock and options plans (TradeFundrr, TradeMakers, Iceberg, FundedRight, Dojo, Strix, OptionsFunding) also fail; best $2.3K/yr. Pay-after-you-pass firms: only FXIFY passes (ForRealFunding and FundingRock fail). Crypto-perpetual firms Velotrade (best $10-13K/yr on $10-14K cash), DojiFunded and TradoVault fail, and so do the capital-allocation programmes Darwinex Zero (about EUR 1K/yr) and Axi Select (on the Malaysian regulator's alert list). Of the crypto firms, Propr ($3.6K/yr) and Crypto Fund Trader ($4-7K/yr) are too low.
 I then searched about 68,000 new setups for them on Nasdaq, S&P, Bitcoin, Ethereum and gold (gold only a quick test): still none passes. They want 9-12% profit but close you at a 3-6% loss. Our passing firms allow a loss nearly as big as the target, or bigger.
 **Vanta** is borderline: about $15.5K/yr on $4.9K cash ($549 account, 60% split), but one more point of trading cost turns 2016-20 negative. It also needs a new bot connection. Its spread at the New York open is being measured tonight; don't buy it.
@@ -129,7 +131,7 @@ I then searched about 68,000 new setups for them on Nasdaq, S&P, Bitcoin, Ethere
   open: country list and index commission, both visible in its free trial). PropHelix fails; the rest have no API, ban bots or are not CFD.
 - New CFD firms, round 2 **done**: ~110 firms screened, 38 official sites read, 13 programs priced. **No new firm
   passes with all rules known.** Closest: **Atlas Funded Instant 100K** (no challenge; $635): $30K/yr on $7K cash on
-  paper, but its funded contract has two loss limits it doesn't publish, and it calls repeated "full-limit" losses
+  paper, but at the time its two funded loss limits were unread (read on 23 Dec: see "All types round"), and it calls repeated "full-limit" losses
   gambling. This bot's fixed 1% stop could trigger that. The only way to read them: buy its smallest instant account
   ($34 with today's code) and read the contract (your call). The other 10 priced fail (under $5K/yr, or lose on
   older data). Hydra: no prices shown.

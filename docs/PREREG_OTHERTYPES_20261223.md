@@ -56,3 +56,7 @@ Costs: crypto 0.06% + 2 bp slippage = 8 bp round trip; Nasdaq perp 1 bp + 2 bp =
 Search: DRIVE signals (all anchors and lengths of CFDOTHER2), both directions, stop 0.1 / 0.2 / 0.35 x daily range, targets 3 / 5 / 8 / 20, held to 6.5 h or 1 day; risk 0.5 / 1 / 1.5% per trade each stage (their policy may impose 1%); buffer kept after a payout 2 / 4 / 6%.
 Markets ETH, BTC, BTC+ETH, NQ. Choice on 2018-20 and 2021-23 (NQ 2016-20) by the same score; **pass bar C1-C4 unchanged** plus C5: beats a same-entry coin flip at the 95th percentile (200 runs), plus C6: still >= $10K/yr with risk capped at 1%.
 Known when: entries use closed bars; payout uses the closed balance after a trade. 2024-26 results of related ETH cells were seen in stage 1, so a pass here still needs a forward record.
+
+## Result E (23 Dec): FAIL, 0 of 20 E8 plan x market cells
+Best 2024-26: One dd14 ETH $12,994 on $31,320 (one payout); Classic 50K ETH $9,832 on $5,554, 2x cost -$2,287; Classic 50K NQ $5,410 on $3,251. Stage 1's passes came from ignoring the best-day rule and resetting the loss level after payouts.
+Implementation error found after the first ETH run and fixed before the other markets: the coin-flip context mirrored outcomes (losers became +1R, winners -1R), which gave impossible medians near $40K. It now walks the same signals with random direction. The C1-C4 and C6 figures did not change.

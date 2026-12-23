@@ -24,7 +24,7 @@ BUF = (.02, .04, .06)
 
 
 @njit(cache=True)
-def e8(tr, t, lo, hi, S, fee, tg, dd, dl, kind, er, rf, buf, cm, cost, lev, flip, res):
+def e8(tr, t, lo, hi, S, fee, tg, dd, dl, kind, er, rf, buf, cm, cost, lev, res):
     cash, top, dip, buys, pays, big = -fee, 0.0, fee, 1, 0, 0.0
     fund, bal, floor, day, dbase, dpnl, best, tot = 0, 0.0, -dd * S, -1.0, 0.0, 0.0, 0.0, 0.0
     first = 1
@@ -42,8 +42,6 @@ def e8(tr, t, lo, hi, S, fee, tg, dd, dl, kind, er, rf, buf, cm, cost, lev, flip
         cst = rr / sp * (cost + HOLDC * (t[j] - t[i]) / 1440) * S * cm
         r = tr[x, 2]
         a, v = rr * S * tr[x, 3] + cst, rr * S * r - cst
-        if flip[x] < 0:                                            # coin flip: mirror outcome through the swapped excursions
-            a, v = rr * S * min(1.0, tr[x, 4]) + cst, -rr * S * min(r, 1.0) - cst
         if bal - a <= floor or bal - a <= min(dbase, bal) - dl * S or bal + v <= floor:
             cash -= fee
             buys += 1
@@ -89,14 +87,35 @@ def e8(tr, t, lo, hi, S, fee, tg, dd, dl, kind, er, rf, buf, cm, cost, lev, flip
     res[0], res[1], res[2], res[3], res[4] = cash, dip, buys, pays, big
 
 
-def run(n, tr, cell, w, cm=1.0, flip=None, cap=1.0):
+def run(n, tr, cell, w, cm=1.0, cap=1.0):
     lo, hi = X.WIN[w]
     S, fee, tg, dd, dl, kd = PROG[n]
     er, rf, bf = cell
     o = np.empty(5)
-    e8(tr, X._G["t"], lo, hi, S, fee, tg, dd, dl, kd, min(er, cap), min(rf, cap), bf, cm, COST, 15., np.ones(len(tr)) if flip is None else flip, o)
+    e8(tr, X._G["t"], lo, hi, S, fee, tg, dd, dl, kd, min(er, cap), min(rf, cap), bf, cm, COST, 15., o)
     y = o[0] / ((hi - lo) / 525960)
     return y * (.98 if y > 0 else 1), o[1], int(o[2]), int(o[3]), o[4]
+
+
+def flipped(j):
+    """same signals, random direction, same stop / target / holding rules, walked again on the bars"""
+    a, sd = j
+    rng = np.random.default_rng(sd)
+    G = X._G["pair"] if MK == "PAIR" else [X._G]
+    old = [g["sig"][a[0]] for g in G]
+    n = max(len(o[0]) for o in old)
+    d = rng.choice(np.array([-1, 1], np.int8), n)
+    for g, o in zip(G, old):
+        g["sig"][a[0]] = (o[0], d[:len(o[0])])
+    tr = X.trades(a)
+    for g, o in zip(G, old):
+        g["sig"][a[0]] = o
+    return tr
+
+
+def fjob(j):
+    n, a, ce, sd = j
+    return run(n, flipped((a, sd)), ce, "24-26")[0]
 
 
 def job(a):
@@ -120,6 +139,8 @@ def main():
     job(jobs[0])
     with mp.get_context("fork").Pool(4) as p:
         R = dict(p.imap_unordered(job, jobs, chunksize=8))
+        top = {n: sorted(R, key=lambda a: (-round(R[a][n][0], 4), a))[0] for n in PROG}
+        FL = {n: np.array(p.map(fjob, [(n, top[n], R[top[n]][n][1], sd) for sd in range(200)], chunksize=10)) for n in PROG}
     print(f"E8 perps {MK}: {len(jobs)} settings; cost {COST * 1e4:.0f} bp round trip + 3 bp a day")
     for n in PROG:
         rk = sorted(R, key=lambda a: (-round(R[a][n][0], 4), a))[:20]
@@ -129,7 +150,7 @@ def main():
         y, cash, buys, pays, big = w["24-26"]
         x2, c1 = run(n, tr, ce, "24-26", cm=2.)[0], run(n, tr, ce, "24-26", cap=.01)[0]
         med = float(np.median([R[q][n][2] for q in rk]))
-        fl = np.array([run(n, tr, ce, "24-26", flip=np.random.default_rng(s).choice([-1., 1.], len(tr)))[0] for s in range(200)])
+        fl = FL[n]
         pc = float(np.mean(fl < y))
         ok = [y >= 1e4 and y / cash >= 2, min(w["21-23"][0], w["early"][0]) >= 0, x2 > 0, med >= 1e4, pc >= .95, c1 >= 1e4]
         print(f"  {n:17s} {a[0]}{'' if a[1] > 0 else ' fade'} f{a[2]} k{a[3]:g} {a[4] / 60:g}h risk {ce[0]:.1%}/{ce[1]:.1%} buf {ce[2]:.0%} | early {w['early'][0]:,.0f} 21-23 {w['21-23'][0]:,.0f} 24-26 {y:,.0f} | cash {cash:,.0f} "
