@@ -46,7 +46,7 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 - Futures averages use 120 shuffled histories; their payout columns come from the real 2024-26 history.
 - Also passing: FundedHero with your own session strategies ($7.2K/yr on $4.2K cash, one history), and TradeDay only if you hold 5 accounts.
 - ⚠ Venus: no company name and no outside proof it pays. ⚠ Finotive: some recent reviews say payouts were cut to 10%.
-- All CFD accounts take the same trade each day, so they win and lose together. Don't add up the cash columns as if they were independent.
+- All CFD accounts take the same trade each day, so they win and lose together. If you run several, expect to need the cash for several at the same time.
 - FXIFY is a $200K account; $100K makes about half. A $50K account makes about half of a $100K one.
 
 Source: `scripts/allfirms_20261223.py` -> `docs/jx_runs/allfirms_20261223.txt`; futures `docs/jx_runs/odfut_boot_20261223.txt` and `futfirstpay_20261218.txt`.
