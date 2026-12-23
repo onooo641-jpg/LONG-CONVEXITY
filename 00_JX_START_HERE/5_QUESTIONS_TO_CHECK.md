@@ -1,6 +1,6 @@
 # Questions only Jx can check (updated 22 Dec 2026, after the third outside review)
 
-A screenshot is enough for every item. Each firm is priced the same day. No support emails needed.
+A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
 ## A. Do these first (money at stake)
 
