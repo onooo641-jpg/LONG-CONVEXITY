@@ -27,7 +27,7 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | ~~30,762~~ don't buy: rules unreadable (22 Dec audit: ~4K/yr if 1:10 funded + 50% best day) | 12,427 |
 | FundingPips 1-Step Flex (official leverage: challenge 1:20, funded 1:5; CFDFPLEV) | 935 | 1.5 | 0 | 26,243 (22 Dec audit) | 2,664 |
 | Blueberry 1-Step Classic (funded `InpRiskPct` 0.75, `InpMaxLev` 8, `InpNewsHold` true + `news_red_2027.csv`, both phases) | 935 | 0.75 | 0 | 15,030 (23 Dec, news days skipped) | 3,630 |
-| FXIFY Pay Later 200K (`InpAccountSize` 200000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543, `InpNewsHold` true + `news_red_2027.csv`, both phases) | 935 | 0.75 | 0 | 14,892 (commission-free feed only) | 3,112 |
+| FXIFY Pay Later 200K (`InpAccountSize` 200000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; trades every day, no news file) | 935 | 0.75 | 0 | 25,212 | 4,136 |
 | Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |
 
 **Add-ons at checkout (CFDADDON, 21 Dec):** FunderPro 90/10 split: buy if it costs under $270 per account; WSFunded 90% split: under $235. FundingPips: keep the Bi-Weekly 80% reward cycle (On Demand 100% is worse in weak years). Funded Squad 100% split (official: 20% of the fee, ~$146): worth it if you use Funded Squad at all.
@@ -40,7 +40,7 @@ Journal check: set `RISK` to the risk in force (e.g. 1.5 in the challenge). With
 "hold" row (stop/target placed, seconds held) or a "flat" row "hold end: beyond stop/target" about 60 s after each entry.
 FXIFY Pro 2-Step is out (CFDRULES6: its $4,000 daily profit cap). Rule facts: `docs/NOTES_JX.md` (renders cfd68-cfd72).
 
-**News file for Blueberry and FXIFY:** copy `mt5/news_red_2027.csv` into the terminal's `MQL5/Files`. The bot then sits out every listed day. JOLTS,
+**News file for Blueberry:** copy `mt5/news_red_2027.csv` into the terminal's `MQL5/Files`. The bot then sits out every listed day. JOLTS,
 Conference Board and UMich dates are estimates: compare with a calendar's red USD events each week and add any missing line.
 
 ## Gap items closed 2026-12-18 (docs/PREREG_CFDFILLS_20261218.md)

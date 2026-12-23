@@ -31,3 +31,5 @@ Ticks 2024-26; $/yr 2024-26 / 2021-23 / 2016-20, cash 2024-26
 **Blueberry N2: PASS** ($15,030, 4.1x, 2016-20 $5,267), thin: +1 point gives $8,663. **FXIFY 200K N2: PASS only commission-free** ($14,892, 4.8x, 2016-20 $11,738);
 +1 point $13,532 passes, +2 $3,638 and $6/lot -$674 fail. This replaces CFDKEEP2's "passes at $6/lot", which ignored the news rule.
 The $1-3 rows were added after the first run as context. FXIFY preset flattens at 15:43 (Friday rule); that 12-minute change is not priced.
+
+**FXIFY superseded (CFDNEWS3):** skipping whole days is stricter than its rule. Trading daily: $25,212.

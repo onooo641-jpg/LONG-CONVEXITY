@@ -2763,3 +2763,6 @@ Jx: don't skip Blueberry or FXIFY. FXIFY Pay Later at the $200K size passes at $
 
 ## CFDNEWS2 (23 Dec 2026)
 Jx reports Blueberry approves the bot. Its official news rule (2 min, stops included) is met by skipping red USD days: $15.0K/yr, thin on spread. The same rule cuts FXIFY 200K from $25.2K to $14.9K and makes it fail at $6/lot. Presets added for both.
+
+## CFDNEWS3 (23 Dec 2026)
+Jx was right that the news rule should not cost FXIFY $10K/yr: only ~4 trades a year close in a news window, all losers. FXIFY 200K trades daily, $25.2K/yr. Blueberry keeps the skip list because its page counts stop hits.

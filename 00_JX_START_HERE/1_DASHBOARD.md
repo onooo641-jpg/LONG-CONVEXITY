@@ -37,8 +37,8 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | **CMC Funded Direct 100K** 🆕 (22 Dec, official $549) ⚠ needs a bot port (Trader API) | CFD | **29,971** ($20.9K at $2/lot; $8.4K at $8/lot: fails) | 24,734 | 4,392 | 6.8x | 58 / 188 | 1,647 | 4,500 | 0% |
 | Alpha Forex Capital 1-Phase 🆕 ⛔ payout-risk warning signs, not recommended | CFD | 39,418 | 25,767 | 3,294 | 12x | 69 / 190 | 1,098 | 4,207 | 2% |
 | **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $17.3K at $2/lot, $4.7K at $8/lot; EAs allowed on all its own pages) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
-| **FXIFY Pay Later $200K** 🆕 (23 Dec; $5 to start, $1,029 only if you pass) ⚠ only on the commission-free feed | CFD | **14,892** (loses at $6/lot) | 11,738 | 3,112 | 4.8x | 152 / 305 | 1,039 | not recalculated | 22% |
-| FXIFY Pay Later $100K: replaced by the $200K size (figures before its news rule) | CFD | 12,384 | 5,389 | 2,296 | 5.4x | 107 / 229 | 579 | 3,800 | 16% |
+| **FXIFY Pay Later $200K** 🆕 (23 Dec; **$5 to start**, $1,029 only if you pass) | CFD | **25,212** (14,434 at $6/lot) | 11,144 | 4,136 | 6.1x | 107 / 229 | 1,039 | 7,600 | 16% |
+| FXIFY Pay Later $100K: replaced by the $200K size | CFD | 12,384 | 5,389 | 2,296 | 5.4x | 107 / 229 | 579 | 3,800 | 16% |
 | **Audacity Ability One 100K** 🆕 ⚠ on hold: $10/lot commission (you found) makes it lose money unless its US100 lot is $10 per point | CFD | 15,694 at $0 (**−1,606 at $10 per $1-point lot; 13,923 if the lot is $10/point**) | 13,604 | 4,392 | 3.6x | 106 / 198 | 1,647 | 8,927 | 21% |
 | **Blueberry 1-Step Classic** (bot approved, per you 23 Dec) ⚠ thin: under $10K/yr if the spread is 1 point wider | CFD | **15,030** | 5,267 | 3,630 | 4.1x | 122 / 238 | 1,815 | not recalculated | 0% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
@@ -53,12 +53,12 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order (23 Dec, after reading the firms' own commission pages): FundingPips (least cash) and Finotive 1-Phase Pro (highest profit, needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time), then Finotive 1-Phase. All three have $0 US100 commission on their own pages. After those: Blueberry (thin), and FXIFY $200K only if checkout offers the commission-free feed. WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).**
+**Buy, in order (23 Dec, after reading the firms' own commission pages): FundingPips (least cash) and Finotive 1-Phase Pro (highest profit, needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time), then Finotive 1-Phase. All three have $0 US100 commission on their own pages. Also good now: **FXIFY Pay Later $200K** ($5 to start). After those: Blueberry (thin). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).**
 
-**FXIFY and Blueberry (23 Dec, corrected the same day):** both ban trading within 2 minutes of red news, and that includes a stop being hit. The bot now skips those days (about 3 in 10), and the figures above include it.
-- **Blueberry passes: $15.0K/yr, $3.6K cash.** You reported that they approve the bot; keep their reply. Thin: with 1 point more spread it makes $8.7K. Trading it by hand fails ($3.5K/yr).
-- **FXIFY $200K: $14.9K/yr, not the $25.2K first written here.** Only on the commission-free feed. At $6/lot it loses money. Buy only if checkout shows "All-In (Commission Free)" for Pay Later.
-- News dates for 2027 are partly estimated (JOLTS, Conference Board, UMich). Check the red USD news on a calendar each week and add missing dates to the file.
+**FXIFY and Blueberry (23 Dec, final after your news question):** the news rule only covers trades that open or close within 2 minutes of red news. The bot does that about 4 times a year (12 of 727 trades), and all 12 were losing trades, so there is no profit to take away.
+- **FXIFY $200K: $25.2K/yr, trading every day.** $14.4K at $6/lot. Its page doesn't say what the penalty is. If each of those trades cost the whole account, it would still make $12.5K/yr (at $0 commission). Pick "All-In (Commission Free)" if checkout offers it.
+- **Blueberry: $15.0K/yr, $3.6K cash, sitting out news days.** Its page says a stop hit in the window counts, even if you didn't mean it, so skipping keeps you clean. Trading every day makes $11.4K. Thin: 1 point more spread gives $8.7K. You reported that they approve the bot; keep their reply. By hand it fails.
+- For Blueberry, 2027 news dates are partly estimated (JOLTS, Conference Board, UMich). Compare with a calendar each week.
 
 **What commission does ($/yr 2024-26 on real ticks; $ per lot round trip, where one lot = $1 per index point):**
 
@@ -72,7 +72,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
 | WSFunded | 24,509 | 21,849 | 12,104 ❌ | 2,272 ❌ | 1,313 ❌ | review site says $0 |
 | Finotive 1-Phase | 23,599 | 20,935 | 12,661 | 10,304 ❌ | 6,273 ❌ | **yes, $0 on its own page** |
 | Audacity Ability One | 15,694 | 12,491 | 7,835 ❌ | 60 ❌ | −1,606 ❌ | **yes, $10 on its own page**; lot size unknown |
-| **FXIFY Pay Later $200K** | **14,892** | 3,638 ❌ | not run | loses ❌ (−674 at $6) | not run | $6 raw feed (review site), or a commission-free feed at checkout |
+| **FXIFY Pay Later $200K** | **25,212** | 19,007 | 14,434 (at $6) | not run | not run | $6 raw feed (review site), or a commission-free feed at checkout |
 | FXIFY Pay Later $100K | 12,384 | 9,260 ❌ | 6,203 ❌ | 5,086 ❌ | 479 ❌ | same |
 | Blueberry | 15,030 | 9,619 ❌ | not run | not run | not run | **yes, none on indices** |
 

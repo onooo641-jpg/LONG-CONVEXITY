@@ -566,3 +566,4 @@ Not a separate idea, so not numbered.
 | CFDCOMMFIX (23 Dec) | Commission charged in challenge too; $2-10/lot sensitivity on all 10 CFD firms | Bug fix. FundingPips only official $0; Finotive x2 and WSFunded back to "read US100 spec first". docs/PREREG_CFDCOMMFIX_20261223.md |
 | CFDKEEP2 (23 Dec) | FXIFY Pay Later 200K; Blueberry traded by hand | FXIFY 200K PASS ($25.2K/yr, robust to +3 pt and $6/lot). Blueberry by hand KILLED; only open route is its written consent. docs/PREREG_CFDKEEP2_20261223.md |
 | CFDNEWS2 (23 Dec) | Blueberry and FXIFY 200K, no trade on red USD news days | Blueberry PASS but thin; FXIFY PASS on the commission-free feed only. docs/PREREG_CFDNEWS2_20261223.md |
+| CFDNEWS3 (23 Dec) | News rule applied only to trades closing in the window | FXIFY 200K PASS at $25.2K trading daily; Blueberry keeps skipping news days (its rule counts stops). docs/PREREG_CFDNEWS3_20261223.md |

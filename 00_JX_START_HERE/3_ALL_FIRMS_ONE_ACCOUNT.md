@@ -14,7 +14,7 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $17.5K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
 | CMC Funded Direct 100K (new 22 Dec; needs Trader API bot port; commission unread, fails at $5/lot) | CFD | 29,971 | 4,392 | 6.8x | | | | | |
 | AIFO 2-Step (re-run 22 Dec on audited model; on hold: index commission unread, $4.7K if $8/lot) | CFD | 25,941 | 3,143 | 8.8x | | | | | |
-| **FXIFY Pay Later 1-Step 200K** (23 Dec; $5 entry + $1,029 at pass; news days skipped; commission-free feed only, loses at $6/lot) | CFD | 14,892 | 3,112 | 4.8x | 152 | 305 | 1,039 | | 22% |
+| **FXIFY Pay Later 1-Step 200K** (23 Dec; $5 entry + $1,029 at pass; $14.4K at $6/lot; $12.5K if every trade closing at news cost the account) | CFD | 25,212 | 4,136 | 6.1x | 107 | 229 | 1,039 | 7,600 | 16% |
 | FXIFY Pay Later 1-Step 100K (22 Dec; $5 entry + $569 at pass) | CFD | 12,384 | 2,296 | 5.4x | 107 | 229 | 579 | 3,800 | 16% |
 | Audacity Ability One 100K (ON HOLD: $10/lot commission; −$1.6K/yr if US100 lot = $1/pt, $13.9K if $10/pt; Malaysia unread) | CFD | 15,694 at $0 | 4,392 | 3.6x | 106 | 198 | 1,647 | 8,927 | 21% |
 | Blueberry 1-Step Classic (23 Dec: bot approved, per Jx; news days skipped; $8.7K if spread is 1 point wider) | CFD | 15,030 | 3,630 | 4.1x | 122 | 238 | 1,815 | | 0% |

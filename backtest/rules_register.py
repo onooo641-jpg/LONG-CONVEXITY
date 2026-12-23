@@ -1470,3 +1470,9 @@ for _k in (_FX1, _FX2):
     REGISTER[_k]["news_rules"] = ("modelled", "fxify.com/pass-now-pay-later", "Restricted 2 minutes each side of 'applicable' news; bot skips red USD days.")
 REGISTER[_FX2]["commission"] = ("risk", REGISTER[_FX1]["commission"][1], "With news days skipped it passes only on the All-In (commission-free) feed "
     "and up to about 1 point of extra spread; fails at $6/lot. Whether Pay Later offers All-In is unread.")
+
+# CFDNEWS3 (23 Dec): FXIFY trades every day; only ~4 trades a year close inside a news window, all losers.
+for _k in (_FX1, _FX2):
+    REGISTER[_k]["news_rules"] = ("risk", "fxify.com/pass-now-pay-later", "Restricted 2 minutes each side of 'applicable' news; penalty not stated and not among the "
+        "FAQ's three account-failing rules. 12 of 727 trades (2024-26) exit in a window, all losers. Stress (each one kills the account): 200K $12,452/yr.")
+REGISTER[_FX2]["commission"] = ("modelled", REGISTER[_FX1]["commission"][1], "Passes at 0-3 points extra round-trip spread and at $6/lot (raw feed, third-party figure): CFDNEWS3.")

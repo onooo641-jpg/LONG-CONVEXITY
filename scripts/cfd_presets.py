@@ -24,9 +24,9 @@ FIRMS = {
                   {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),
     "hola": ("Hola Prime 1-Step Fly", 935, 1.5, 2.0, 0, 0, 0.0, 0.125, {}, 6020005),
     "fundingpips": ("FundingPips 1-Step Flex", 935, 1.0, 1.5, 0, 0, 0.0, 0.125, {}, 6020006),
-    # CFDNEWS2 (23 Dec): no trade on red USD news days, both phases ("both"); FXIFY needs positions closed before 15:45 on Fridays
+    # "both" = both phases. Blueberry: no trade on red USD news days (CFDNEWS2); FXIFY trades every day (CFDNEWS3) and needs positions closed before 15:45 on Fridays
     "fxify200k": ("FXIFY Pay Later 200K", 935, 0.5, 0.75, 0, 0, 0.0, 0.125,
-                  {"both": {"InpAccountSize": 200000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020008),
+                  {"both": {"InpAccountSize": 200000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020008),
     "blueberry": ("Blueberry 1-Step Classic", 935, 0.75, 0.75, 0, 0, 0.0, 0.125,
                   {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020009),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
