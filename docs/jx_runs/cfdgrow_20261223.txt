@@ -1,0 +1,22 @@
+
+== FTMO Swing 100K: current 0.75%/0.75%; +1 point
+  16-23 current: +0  16,766 (cash 1,188, lose   0%, 3.5 challenges/yr) | +1   9,820 (cash 1,782, lose   8%, 4.3 challenges/yr)
+  24-26 current: +0  21,136 (cash 1,188, lose   1%, 3.3 challenges/yr) | +1  18,537 (cash 1,188, lose   2%, 3.5 challenges/yr)
+  16-23 grid (challenge/funded): 0.50%/0.50% 5,464; 0.50%/0.75% 6,320; 0.50%/1.00% 6,317; 0.75%/0.50% 8,232; 0.75%/0.75% 9,820; 0.75%/1.00% 10,624; 1.00%/0.50% 9,545; 1.00%/0.75% 11,911; 1.00%/1.00% 12,997
+  24-26 grid (challenge/funded): 0.50%/0.50% 11,649; 0.50%/0.75% 13,596; 0.50%/1.00% 12,814; 0.75%/0.50% 14,937; 0.75%/0.75% 18,537; 0.75%/1.00% 17,883; 1.00%/0.50% 15,958; 1.00%/0.75% 20,132; 1.00%/1.00% 20,114
+  chosen (0.01, 0.01): 16-23  12,997 (cash 1,782, lose   6%, 5.7 challenges/yr) | 24-26  20,114 (cash 1,782, lose   2%, 4.9 challenges/yr) | +0 24-26  23,657 (cash 1,188, lose   0%, 4.5 challenges/yr) -> keep current
+  scaling plan at (0.01, 0.01), 16-23: +0 20,271 -> 20,882 (0.4 scale-ups per history) | +1 12,997 -> 13,204 (0.2 scale-ups per history) | +2 7,834 -> 7,925 (0.1 scale-ups per history)
+  scaling plan at (0.01, 0.01), 24-26: +0 23,657 -> 24,362 (0.5 scale-ups per history) | +1 20,114 -> 20,716 (0.4 scale-ups per history) | +2 17,549 -> 17,990 (0.3 scale-ups per history)
+  scaling plan at (0.0075, 0.0075), 16-23: +0 16,766 -> 17,458 (0.4 scale-ups per history) | +1 9,820 -> 10,035 (0.2 scale-ups per history) | +2 5,402 -> 5,460 (0.1 scale-ups per history)
+  scaling plan at (0.0075, 0.0075), 24-26: +0 21,136 -> 22,176 (0.6 scale-ups per history) | +1 18,537 -> 19,509 (0.5 scale-ups per history) | +2 15,518 -> 16,163 (0.4 scale-ups per history)
+
+== BrightFunded 100K: current 1.00%/1.00%; +1 point
+  16-23 current: +0  20,850 (cash 2,099, lose   2%, 8.4 challenges/yr) | +1  13,696 (cash 2,624, lose   6%, 9.9 challenges/yr)
+  24-26 current: +0  24,209 (cash 2,099, lose   2%, 8.4 challenges/yr) | +1  20,562 (cash 2,099, lose   2%, 9.1 challenges/yr)
+  16-23 grid (challenge/funded): 0.50%/0.50% 4,339; 0.50%/0.75% 4,982; 0.50%/1.00% 5,344; 0.50%/1.25% 5,764; 0.75%/0.50% 7,006; 0.75%/0.75% 8,911; 0.75%/1.00% 9,797; 0.75%/1.25% 10,060; 1.00%/0.50% 8,885; 1.00%/0.75% 11,709; 1.00%/1.00% 13,696; 1.00%/1.25% 13,710; 1.25%/0.50% 9,817; 1.25%/0.75% 12,565; 1.25%/1.00% 14,808; 1.25%/1.25% 15,154; 1.50%/0.50% 10,148; 1.50%/0.75% 13,669; 1.50%/1.00% 15,820; 1.50%/1.25% 16,412
+  24-26 grid (challenge/funded): 0.50%/0.50% 9,261; 0.50%/0.75% 10,352; 0.50%/1.00% 10,876; 0.50%/1.25% 10,960; 0.75%/0.50% 12,875; 0.75%/0.75% 15,602; 0.75%/1.00% 17,109; 0.75%/1.25% 16,861; 1.00%/0.50% 14,386; 1.00%/0.75% 18,450; 1.00%/1.00% 20,562; 1.00%/1.25% 20,813; 1.25%/0.50% 15,763; 1.25%/0.75% 20,647; 1.25%/1.00% 23,866; 1.25%/1.25% 24,425; 1.50%/0.50% 16,093; 1.50%/0.75% 21,549; 1.50%/1.00% 24,738; 1.50%/1.25% 25,482
+  chosen (0.015, 0.0125): 16-23  16,412 (cash 3,148, lose   6%, 13.0 challenges/yr) | 24-26  25,482 (cash 2,609, lose   3%, 11.5 challenges/yr) | +0 24-26  28,939 (cash 2,099, lose   2%, 10.9 challenges/yr) -> ADOPT
+  scaling plan at (0.015, 0.0125), 16-23: +0 25,503 -> 25,561 (0.1 scale-ups per history) | +1 16,412 -> 16,413 (0.0 scale-ups per history) | +2 10,454 -> 10,453 (0.0 scale-ups per history)
+  scaling plan at (0.015, 0.0125), 24-26: +0 28,939 -> 29,083 (0.1 scale-ups per history) | +1 25,482 -> 25,575 (0.1 scale-ups per history) | +2 22,269 -> 22,352 (0.1 scale-ups per history)
+  scaling plan at (0.01, 0.01), 16-23: +0 20,850 -> 20,980 (0.2 scale-ups per history) | +1 13,696 -> 13,697 (0.0 scale-ups per history) | +2 8,247 -> 8,252 (0.0 scale-ups per history)
+  scaling plan at (0.01, 0.01), 24-26: +0 24,209 -> 24,444 (0.2 scale-ups per history) | +1 20,562 -> 20,774 (0.2 scale-ups per history) | +2 17,560 -> 17,692 (0.2 scale-ups per history)

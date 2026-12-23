@@ -41,7 +41,7 @@ FIRMS = {
                   {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020009),
     # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 0.75, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
-    "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
+    "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.25, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)

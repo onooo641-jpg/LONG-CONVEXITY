@@ -1,0 +1,8 @@
+(0.01, 0.01) 16-23 20,736 / 13,104 / 7,767 lose 8% cash 6,296/10,554 | 24-26 23,941 / 20,495 / 17,280 lose 2% cash 5,766/9,445
+(0.0125, 0.01) 16-23 23,658 / 14,426 / 9,592 lose 4% cash 6,821/12,068 | 24-26 26,672 / 23,443 / 20,504 lose 1% cash 5,656/9,035
+(0.0125, 0.0125) 16-23 24,506 / 14,972 / 9,679 lose 6% cash 7,407/12,593 | 24-26 27,469 / 24,164 / 20,728 lose 1% cash 5,772/9,939
+(0.015, 0.0125) 16-23 24,851 / 16,002 / 10,052 lose 6% cash 7,870/13,170 | 24-26 28,479 / 25,026 / 21,840 lose 3% cash 6,296/10,729
+(0.015, 0.015) 16-23 25,539 / 16,317 / 9,931 lose 7% cash 8,395/14,500 | 24-26 27,947 / 24,949 / 21,065 lose 2% cash 6,666/10,498
+(0.02, 0.0125) 16-23 26,590 / 17,650 / 12,077 lose 4% cash 7,819/13,642 | 24-26 28,221 / 24,951 / 21,916 lose 2% cash 6,296/10,905
+  BrightFunded 2-Step Bright 100K        1.00%/1.00% mean  20,495 cash  5,766 | first payout: median 123 days, 4 challenges bought; paid within 1/2/3/5 challenges 18%/36%/48%/66% | challenges bought a year 8.9
+  BrightFunded 2-Step Bright 100K        1.50%/1.25% mean  25,026 cash  6,296 | first payout: median 107 days, 4 challenges bought; paid within 1/2/3/5 challenges 13%/30%/44%/62% | challenges bought a year 11.3

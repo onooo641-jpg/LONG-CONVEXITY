@@ -11,20 +11,22 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## New: two more firms pass, FTMO and BrightFunded (23 Dec) → about +$45K/yr on paper
+## New: two more firms pass, FTMO and BrightFunded (23 Dec) → about +$50K/yr on paper
 
 I re-priced every CFD firm that failed or was skipped before, this time with the bot closing at the pass target. Most old failures still have a closed door (bots banned, bad payout record, no MT5). These two don't:
 
 | Account | Average $/yr | If spreads are 1 point worse | Older market (2016-23), 1 point worse | Cash needed | Typical first payout |
 |---|---|---|---|---|---|
 | **FTMO 2-Step Swing $100K** (€540, refunded with first payout) at 0.75% risk | **21,098** | 18,512 | 9,648 | 2,376 | about 4.5 months, 2 challenges |
-| **BrightFunded 2-Step Bright $100K** ($525) at 1% risk | **23,941** | 20,495 | 13,104 | 4,722 to 5,766 | about 4 months, 4 challenges |
+| **BrightFunded 2-Step Bright $100K** ($525) at 1.5% risk in the challenge, 1.25% funded (raised 23 Dec, was 1%: +22%) | **28,479** | 25,026 | 16,002 | 6,296 (bad case 10,729) | about 3.5 months, 4 challenges |
 
-With these, eight account types average **$269.5K/yr** on paper instead of $224.5K (+20%). They all take the same trade, so they win and lose together.
+With these, eight account types average **$274.1K/yr** on paper instead of $224.5K (+22%). They all take the same trade, so they win and lose together.
 
 - **FTMO has the strongest payout record of any firm here** (since 2015, 4.8 stars from 42,000 reviews). Pick **Swing**, not Standard: on a funded Standard account a stop hit within 2 minutes of big news can end the account.
 - **FTMO ⚠:** it bans "one-sided bets" and "account rolling" (buying challenge after challenge) at its own judgement. One reviewer who bought £53,000 of challenges was refused a payout. So: one account, 0.75% risk, **stop after 3 failed challenges**. About 3 in 4 starts are paid within 3 challenges.
 - **BrightFunded ⚠:** payouts are praised, but some reviewers say their funded account was ended for unexplained "internal risk". One account only until it has paid.
+- **At BrightFunded checkout, tick "90% Payout Split"** if it costs less than about 30% more: it adds roughly $2-3K a year. I could not see its price.
+- **At FTMO, ask for the scaling plan** when you qualify (10% profit in 4 months, 2 payouts): +25% account size and a 90% split, free. Worth about +5% a year on average, because few accounts live long enough.
 - **Where they fit:** FundingPips $50K stays first (cheaper, faster). FTMO Swing is a good second account after the first payout.
 - **Checked and out:** The5ers makes $25K/yr on paper but bans repeatedly concentrating on one instrument, which is what our bot does. City Traders Imperium fails (only 1:10 on indices). FundedElite bans automatic bots.
 - **Futures firms:** I tried this bot at Lucid, Topstep, Elevate X, TTP and DayTraders. One history showed $50K/yr at Lucid with 5 accounts, but on shuffled histories one account makes $6.1K, the same as Z ($5.9K). Not adopted.

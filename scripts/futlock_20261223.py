@@ -9,6 +9,8 @@ import pickle
 import sys
 from pathlib import Path
 
+ARGS = list(sys.argv[1:])                                       # some imports below reset sys.argv
+
 import numpy as np
 import pandas as pd
 
@@ -68,14 +70,21 @@ def patch():
 
 
 def books():
+    bars = None
     if CACHE.exists():
-        return pickle.loads(CACHE.read_bytes())
+        B = pickle.loads(CACHE.read_bytes())
+        for t in B.values():
+            if "safe1000" not in t:
+                bars = FF.C875._bars() if bars is None else bars
+                t["safe1000"] = safe_mfe(t, bars, 1000.)
+        CACHE.write_bytes(pickle.dumps(B))
+        return B
     bars = FF.C875._bars()
     B = {}
     with mp.get_context("fork").Pool(2) as p:
         for (_, s, _), t in p.map(FF.build, [("friend", s, (1300, False)) for s in ("W", "Z")]):
             t = t[t.contracts > 0].drop_duplicates("trading_date").reset_index(drop=True)
-            for L in (None, 1200., 1250.):
+            for L in (None, 1000., 1200., 1250.):
                 t[f"safe{L or 0:.0f}"] = safe_mfe(t, bars, L)
             t["lkcost"] = (t.gross_pnl - t.net_pnl) + 1.0 * t.contracts      # commission and one tick each way
             B[s] = t
@@ -93,8 +102,8 @@ def one(j):
 
 
 def main():
-    who = [x for x in sys.argv[1:] if x in "ZW"] or ["Z", "W"]
-    firms = [f for f in FIRMS if f in sys.argv] or FIRMS
+    who = [x for x in ARGS if x in ("Z", "W")] or ["Z", "W"]
+    firms = [f for f in FIRMS if f in ARGS] or FIRMS
     old = {id(m): m for m in list(sys.modules.values()) if getattr(m, "recycle", None) is RC.recycle and m is not RC}
     patch()
     for m in old.values():

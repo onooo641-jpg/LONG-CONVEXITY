@@ -19,7 +19,7 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | Audacity Ability One 100K (ON HOLD: $10/lot commission; −$1.6K/yr if US100 lot = $1/pt, $13.9K if $10/pt; Malaysia unread) | CFD | 15,694 at $0 | 4,392 | 3.6x | 106 | 198 | 1,647 | 8,927 | 21% |
 | Blueberry 1-Step Classic (23 Dec: bot approved, per Jx; news days skipped; $8.7K if spread is 1 point wider) | CFD | 15,030 | 3,630 | 4.1x | 122 | 238 | 1,815 | | 0% |
 | **FTMO 2-Step Swing 100K** (23 Dec; 0.75% risk; average of 200 shuffled histories, not one history; payout columns with spreads 1 point worse) | CFD | 21,098 | 2,376 | 8.9x | 138 | | 1,188 | | |
-| **BrightFunded 2-Step Bright 100K** (23 Dec; 1% risk; same basis) | CFD | 23,941 | 4,722 | 5.1x | 123 | | 2,099 | | |
+| **BrightFunded 2-Step Bright 100K** (23 Dec; 1.5% challenge / 1.25% funded; same basis) | CFD | 28,479 | 6,296 | 4.5x | 107 | | 2,099 | | |
 | ~~Hola Prime 1-Step Fly~~ OUT (rules unreadable; $4.1K/yr if the audit's rules are right) | CFD | 28,198 | 12,427 | 2.3x | 36 | 125 | 2,394 | 6,611 | 0% |
 | ~~Funded Squad 1-Step Lite~~ OUT (22 Dec re-price) | CFD | 6,418 | 8,019 | 0.8x | 66 | 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | 2,084 | 2.8x | 74 | 175 | 482 | 1,431 | 0% |

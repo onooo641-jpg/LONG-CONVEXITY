@@ -19,7 +19,7 @@ Both have two challenge phases, so load a new file each time you move up:
 
 - FTMO: choose account type **Swing** at checkout. Risk 0.75% in every phase, size limit 6x.
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
-- BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk 1%, size limit 8x, 3 profitable days per phase (the bot waits for them).
+- BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.5% in both challenge phases, 1.25% funded** (raised 23 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
 
 ## Ready-made settings files (updated 23 Dec: download them again for v1.29)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
