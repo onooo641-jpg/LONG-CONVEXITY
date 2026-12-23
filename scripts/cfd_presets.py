@@ -8,6 +8,7 @@ OUT = Path(__file__).resolve().parents[1] / "00_JX_START_HERE" / "presets"
 
 COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, InpAnchorTrigger="true",
               InpSoftStopH=0.0, InpLimitSec=0, InpLimitAtMid="false", InpMinHoldSec=0, InpMaxLev=0.0,
+              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0,
               InpCatStopMult=5.0, InpAccountSize=100000.0, InpFlatHHMM=1555, InpRangeDays=20, InpLateMinutes=3,
               InpMaxSpreadPts=6.0, InpPriceToIndex=1.0, InpServerUsDst="true", InpServerEuDst="false",
               InpServerGmtOffsetMin=-1, InpTradeEnabled="true", InpNewsFile="", InpNewsMinutes=0,
@@ -20,7 +21,7 @@ FIRMS = {
     "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 0, 0.0, 0.125,
                      {"both": {"InpMaxLev": 10.0}}, 6020001),   # limit off (CFDOOS); cap 10x as tested (firm's notional limit 12.5x at 100K)
     "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 0, 0.0, 0.125, {}, 6020002),   # limit off (CFDOOS)
-    "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 1.0, 0, 0, 0.0, 0.125,
+    "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 2.0, 0, 0, 0.0, 0.125,
                         {"both": {"InpMaxLev": 10.0}}, 6020003),   # soft stop off (TICKHARNESS B3)
     "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
                   {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),
@@ -30,18 +31,21 @@ FIRMS = {
     # first accounts of the buying plan (CFDBOOT Part 2, 23 Dec): smaller sizes, same risk
     "fundingpips50k": ("FundingPips 1-Step Flex 50K", 935, 1.0, 1.5, 0, 0, 0.0, 0.125,
                        {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020010),
-    "fxify50k": ("FXIFY Pay Later 50K", 935, 0.5, 0.75, 0, 0, 0.0, 0.125,
+    "fxify50k": ("FXIFY Pay Later 50K", 935, 0.5, 1.5, 0, 0, 0.0, 0.125,
                  {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020011),
     "venus": ("Venus Funded 1-Step", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 20.0}}, 6020012),
     # "both" = both phases. Blueberry: no trade on red USD news days (CFDNEWS2); FXIFY trades every day (CFDNEWS3) and needs positions closed before 15:45 on Fridays
-    "fxify200k": ("FXIFY Pay Later 200K", 935, 0.5, 0.75, 0, 0, 0.0, 0.125,
+    "fxify200k": ("FXIFY Pay Later 200K", 935, 0.5, 1.5, 0, 0, 0.0, 0.125,
                   {"both": {"InpAccountSize": 200000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020008),
     "blueberry": ("Blueberry 1-Step Classic", 935, 0.75, 0.75, 0, 0, 0.0, 0.125,
                   {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020009),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
+# v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
+PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fxify50k": (5.0, 0),
+        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3)}
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
-         "InpEvalRiskPct", "InpIsFunded", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
+         "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
          "InpLateMinutes", "InpMaxSpreadPts", "InpPriceToIndex", "InpServerUsDst", "InpServerEuDst",
          "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
@@ -61,11 +65,13 @@ def preset(key, funded):
     p.update(InpProgram=f"{label} {'funded' if funded else 'challenge'}", InpEntryHHMM=entry, InpF=f,
              InpRiskPct=rf, InpEvalRiskPct=rc, InpIsFunded="true" if funded else "false", InpMinHoldSec=hold,
              InpLimitSec=lim, InpSoftStopH=soft, InpMagic=magic, InpEngineId=f"cfd:{key}1")
+    if key in PASS and not funded:
+        p.update(InpPassPct=PASS[key][0], InpPassMinDays=PASS[key][1])
     p.update(extra.get("both", {}))
     if funded:
         p.update({k: v for k, v in extra.items() if k != "both"})
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
-    head = [f"; OpeningDriveScaled v1.28 preset: {label}, {'funded' if funded else 'challenge'} "
+    head = [f"; OpeningDriveScaled v1.29 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
     return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"

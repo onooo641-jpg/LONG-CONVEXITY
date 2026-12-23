@@ -38,3 +38,8 @@ is already on hold). Part A passes everywhere, A2 fails the cash clause at Venus
 Found while checking: on 1-minute bars (to 2023) the best price of a stopped trade included the whole minute of the stop. Fixed (`cfdbig_mfe`): 113 of 2,990 trades change; 2024-26 uses ticks and
 is unaffected. Final figures for A use the strict best price AND need the price to go 1 point beyond the order. FundingPips: 2% is better on paper, but the firm asks for about 1% per idea, so
 its challenge stays at 1.5% (1.0% shown). A separate simple simulator (`cfdbig_check`) must agree on the pass rate gain on the real 2016-26 history.
+
+**Part C result and Addendum E (written before E).** With one Venus account the copy plan passes its bar (wipe-out 4% vs 3% and 2% vs 0%; 2-year median 2.3x / 2.7x) but that needs one firm to pay
+$0.8-1.1M. If each firm stops paying at $25K or $50K, copies earn LESS than one account each (more fees at firms about to stop) and only win from about $100K per firm. Without Venus the wipe-out is 3 points
+higher on 2016-23. So copies from the start are NOT adopted. E: no Venus; a firm gets copies only after it has already paid at least $10K / $20K in total (known at that moment).
+Adopt if, on both pools at +1 point: wipe-out <= one-each + 1 point; 2.8-year median >= 0.97x one-each when firms stop at $50K; and >= 1.5x when they do not stop.

@@ -1,6 +1,6 @@
 """CFDBIG Part C (docs/PREREG_CFDBIG_20261223.md): start small, one account at a time, then fill each firm's own limit from payouts.
 
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv GROW=base|stress uv run python -u -m scripts.cfdbig_grow_20261223
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv GROW=base|stress|gate uv run python -u -m scripts.cfdbig_grow_20261223
 """
 import datetime as dt
 import multiprocessing as mp
@@ -81,7 +81,7 @@ def grow(lv, cash0, copies, venus=True, stop=None, R=2.0, sync=False):
         want = [k for k in types if cnt[k] == 0]
         if copies and not [k for k in want if fm(k) not in shut]:
             for k in ADD:
-                if cnt[k] < LIMIT[k] and k not in want:
+                if cnt[k] < LIMIT[k] and k not in want and (copies == 1 or paid.get(fm(k), 0.0) >= copies):
                     want.append(k)
         bought = 0
         for k in want:
@@ -117,6 +117,9 @@ BASE = [("today: no lock, one each", 5000.0, 0, 0, True, None), ("lock, one each
         ("lock + copies, no Venus, $3K", 3000.0, 1, 1, False, None)]
 STRESS = [(f"{'copies' if c else 'one each'}, no Venus, each firm stops at ${s / 1e3:.0f}K", 5000.0, 1, c, False, s) for s in (25e3, 50e3, 100e3) for c in (0, 1)]
 
+GATE = [(f"{n}, {'never stops' if not s else f'stops at ${s / 1e3:.0f}K'}", c0, 1, c, False, s) for c0 in (5000.0, 3000.0) for s in (None, 25e3, 50e3, 100e3)
+        for n, c in (("one each", 0), ("copies after $10K", 1e4), ("copies after $20K", 2e4))]
+
 
 def job(j):
     pool, e, h, cases = j
@@ -140,7 +143,7 @@ def setup():
 
 def main():
     setup()
-    cases = BASE if os.environ.get("GROW", "base") == "base" else STRESS
+    cases = {"base": BASE, "stress": STRESS, "gate": GATE}[os.environ.get("GROW", "base")]
     pools = os.environ.get("POOLS", "16-23,24-26").split(",")
     es = [float(x) for x in os.environ.get("EX", "1").split(",")]
     with mp.get_context("fork").Pool(4) as p:
