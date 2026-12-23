@@ -36,3 +36,8 @@ Per program x market: setting + risks with the best mean of the 3 worst choice y
 C1 $/yr >= $10K, $/yr / cash >= 2; C2 all choice years pooled (2016-20, 2021-23) >= 0; C3 still > 0 at double cost; C4 the **median of the 20 best choice-period
 settings** also makes >= $10K/yr in 2024-26 (one lucky cell is not a pass). Context: same-entry coin flip (200 runs).
 A pass here goes to Stage 2: a separately written replay on 1-minute bars, then the rules gate. No program is called PASS to Jx before Stage 2.
+
+## Amendment 1 (after the first NQ run, before any other market)
+The "3 worst fresh calendar years" score is degenerate here: a setting that hardly trades loses only one fee a year and wins the ranking (Propr Classic chose 2 accounts in
+three years, score -$1,000). New score: **the smaller of the two continuous $/yr figures, 2016-20 and 2021-23**. All else unchanged. The degenerate cells' 2024-26 figures were seen;
+the new choice still uses only 2016-23. First run kept: `docs/jx_runs/cfdother2_NQ_20261223_v1.txt`.

@@ -246,7 +246,7 @@ def job(a):
     for n in PROG:
         best = None
         for ce in cells(n):
-            sc = float(np.mean(sorted(run(n, tr, ce, lo, hi)[0] for lo, hi in YRS)[:3]))
+            sc = min(run(n, tr, ce, *WIN["early"])[0], run(n, tr, ce, *WIN["21-23"])[0])
             if best is None or sc > best[0]:
                 best = (sc, ce)
         out[n] = (*best, run(n, tr, best[1], *WIN["24-26"])[:2])
