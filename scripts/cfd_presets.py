@@ -26,10 +26,11 @@ FIRMS = {
     "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
                   {"InpMaxLev": 6.0, "InpNewsHold": "true", "InpNewsFile": "news_funderpro_2027.csv"}, 6020004),
     "hola": ("Hola Prime 1-Step Fly", 935, 1.5, 2.0, 0, 0, 0.0, 0.125, {}, 6020005),
-    "fundingpips": ("FundingPips 1-Step Flex", 935, 1.0, 1.5, 0, 0, 0.0, 0.125,
+    # funded 0.9% (was 1.0%, 23 Dec CFDPLUS E): stays under the 1%-per-idea strike line
+    "fundingpips": ("FundingPips 1-Step Flex", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,
                     {"both": {"InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020006),          # official leverage: challenge 1:20, funded 1:5
     # first accounts of the buying plan (CFDBOOT Part 2, 23 Dec): smaller sizes, same risk
-    "fundingpips50k": ("FundingPips 1-Step Flex 50K", 935, 1.0, 1.5, 0, 0, 0.0, 0.125,
+    "fundingpips50k": ("FundingPips 1-Step Flex 50K", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,
                        {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020010),
     "fxify50k": ("FXIFY Pay Later 50K", 935, 0.5, 1.5, 0, 0, 0.0, 0.125,
                  {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020011),

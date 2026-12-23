@@ -109,3 +109,20 @@ program | risk | 24-26 +0/+1/+2 | lose (+1) | cash 50%/90% | 16-23 +0/+1/+2 | ve
   second replay, Prime 100K funded reset, 24-26 +0: 40,631 against 40,435 (+0.5%)
   second replay, Prime 100K funded reset, 24-26 +1: 36,972 against 36,850 (+0.3%)
   second replay, Prime 100K funded reset, 24-26 +2: 32,889 against 32,765 (+0.4%)
+
+### Addendum 4 D: Eightcap (mode EC)
+program | risk | 24-26 +0/+1/+2 | lose (+1) | cash 50%/90% | 16-23 +0/+1/+2 | verdict
+  Eightcap 2P 100K, no commission            1.00%/0.50% | 2,666 / 793 / -920 | 56% | 10,183/16,173 | 1,059 / -3,081 / -5,211 | fail
+  Eightcap 2P 100K, $10/pt lot +0.5pt        1.00%/0.50% | 1,717 / 211 / -1,509 | 62% | 11,381/16,233 | -1,558 / -4,428 / -6,235 | fail
+  Eightcap 2P 100K, $1/pt lot +5pt           1.00%/0.50% | -793 / -1,485 / -2,180 | 78% | 8,985/11,381 | -5,075 / -5,877 / -6,553 | fail
+  Eightcap 2P 100K, no commission        first payout: median 532 days (slow 1 in 10: 876), $8,000, 16 challenges; within 1/2/3/5: 2%/7%/10%/16%; never 33%
+  Eightcap 2P 100K, $10/pt lot +0.5pt    first payout: median 532 days (slow 1 in 10: 876), $8,000, 16 challenges; within 1/2/3/5: 2%/7%/10%/16%; never 33%
+  Eightcap 2P 100K, $1/pt lot +5pt       first payout: median 444 days (slow 1 in 10: 865), $8,000, 7 challenges; within 1/2/3/5: 8%/19%/28%/42%; never 28%
+
+### Addendum 4 E: FundingPips strikes (mode E, repeat identical)
+FundingPips rules: {'size': 100000, 'fee': 666.0, 'evals': [{'target': 0.12, 'daily': 0.03, 'dd': 0.12, 'trail': False, 'lock': 0.0, 'min_days': 0, 'basis': 'equity'}], 'funded': {'daily': 0.03, 'dd': 0.12, 'trail': False, 'lock': 0.0, 'basis': 'equity', 'mode': ('every', 14), 'split': 0.8}}
+funded risk | trades with a live loss of 1% | no strikes: 16-23 +0/+1, 24-26 +0/+1, cash | strikes: same
+  1.0% | 17.9% | 30,158 / 23,492 / 29,135 / 26,511, cash 2,664 | 11,727 / 7,625 / 16,410 / 14,363, cash 5,328
+  0.9% | 0.3% | 28,446 / 22,431 / 28,593 / 25,962, cash 2,664 | 28,446 / 22,431 / 26,602 / 24,153, cash 2,664
+  0.8% | 0.1% | 27,041 / 21,037 / 27,793 / 25,520, cash 2,664 | 27,041 / 21,037 / 27,399 / 25,125, cash 2,664
+  0.7% | 0.0% | 24,534 / 19,031 / 26,530 / 24,373, cash 2,664 | 24,534 / 19,031 / 26,303 / 24,127, cash 2,664

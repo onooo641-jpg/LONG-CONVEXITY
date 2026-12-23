@@ -118,3 +118,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Different stop and target only during the challenge | 23 Dec 2026 | Better in 2016-23 (+5%), worse in 2024-26 (-3%), so it is noise |
 | FTMO Instant $100K (no challenge, EUR 2,999) | 23 Dec 2026 | $6.5K/yr on $13.4K cash, loses in the older market |
 | FTMO 1-Step $100K | 23 Dec 2026 | Passes ($17.1K/yr) but needs twice the cash of FTMO Swing for less profit |
+| Eightcap Challenges Two Phase $100K ($599) | 23 Dec 2026 | Bots allowed, regulated broker, but one day may be at most half of the target and of each payout: $0.8-2.7K/yr |
+| NYS Markets, OneFunded, FundedX, FunderBlu, Upscale, Hash Hedge, Propanium Boost, The Funded Room (92-firm list) | 23 Dec 2026 | NYS: payout complaints. OneFunded and FunderBlu: no automatic bots. Upscale, Hash Hedge: crypto. Propanium: 3% daily profit cap. Funded Room: no MT5. FundedX: 1% risk cap, loss limit type not published |

@@ -32,6 +32,10 @@ Blueberry is already cleared: your bot is approved, Malaysia is allowed, and US1
 - With Prime added and the reset on Flex, **ten account types average about $354K/yr on paper** (was $310K). They all take the same trade, so they win and lose together.
 - A second simulator written separately agrees within 0.5%. Not tested on Blueberry's own prices yet.
 
+**⚠ FundingPips change: funded risk is now 0.9%, not 1.0%.** A funded FundingPips account can get a strike when one trade loses 1%: first your share is halved, the third strike closes the account. It clearly applies to the "On Demand" payout cycle; for Bi-Weekly the firm no longer says. At 1.0% risk, 18% of trades would touch that line; at 0.9%, 0.3%. It costs about 2% ($28.6K instead of $29.1K a year) and could save half the profit. **Use the new `fundingpips` files, and choose the Bi-Weekly payout cycle, never On Demand.**
+
+**92 more firms checked (list from Consistry, dated 30 Nov):** no new firm passes. Most with good loss limits ban your own bot, are crypto only, or have no MT5. **Eightcap** (big regulated broker, bots allowed) looked best but makes under $3K/yr, because no single day may be over half of a payout. **NYS Markets** has the right rules but many payout complaints.
+
 **Tried and failed tonight:** a different stop and target for the challenge only (2 to 3% less in 2024-26), and FTMO's new Instant account ($6.5K/yr on $13.4K cash if spreads are 1 point worse). FTMO's 1-Step passes ($17.1K) but the Swing account you already have on the list is better.
 
 ---

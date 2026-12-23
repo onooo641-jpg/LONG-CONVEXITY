@@ -64,3 +64,8 @@ at least as big as its target is already priced, bans own bots, is crypto only, 
 - **E. FundingPips Flex:** a funded trade idea that loses 1% earns a strike on the On Demand cycle; whether the Bi-Weekly cycle has it is no longer published. Worst case modelled on Bi-Weekly: a strike at a 1% live loss,
   payout after a strike at 40% instead of 80%, third strike closes the account. Funded risk 1.0 / 0.9 / 0.8 / 0.7%, with and without the strike rule, 1.5% in the challenge.
   If a lower risk earns more under strikes and costs less than 5% without them (both pools, +1), the funded preset moves to it.
+
+## Results of addendum 4 (23 Dec)
+- **D. Eightcap FAIL** in all three lot-size cases ($2,666 / $793 / -$920 free of commission).
+- **E. FundingPips funded risk 0.9% ADOPTED:** without strikes -4.5% (2016-23) and -2.1% (2024-26) at +1; with strikes $24,153 against $14,363. 0.8% costs 10% on 2016-23, over the 5% limit.
+  The strike rule is from a third-party page (consistry.com, 30 Nov 2026); the firm's help centre refuses automated reading.
