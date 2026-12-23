@@ -11,6 +11,23 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
+## New: rules read on the firms' own websites (23 Dec) → WSFunded ready, better Blueberry account found
+
+| Account | Average $/yr | Spreads 1 point worse | Older market (2016-23), 1 point worse | Cash needed (bad case) | First payout (typical) |
+|---|---|---|---|---|---|
+| **WSFunded Ultra $100K** ($529, less with sale codes) | **32,405** | 29,060 | 23,473 | 4,761 (8,384) | 100 days, 3 challenges |
+| **Blueberry Flex 1-Step $100K** (price not readable; passes at $500, $700 and $900) | **20,752 to 21,555** | 18,592 to 19,466 | 8,235 to 9,362 | 1,500 to 2,700 (4,500) | 138 days, 1 challenge |
+
+- **WSFunded: nothing left to check.** Its help site (updated 14 Dec) says $0 commission on indices, US100 leverage 1:20 on Ultra, bots allowed, and Malaysia is not on its banned list. One account only.
+- **Blueberry: take the new Flex 1-Step, not the 1-Step Classic.** Target 12% but you may lose 12% (Classic: 10% and 6%). It earns more ($21K vs $17K) and stays good if spreads are wider; Classic doesn't. Half of the starts are paid on the first challenge. The bot sits out big-news days, because three trades opened or closed near big news close the account. Your bot approval should name this account type.
+- **FXIFY:** its own FAQ says the "All-In" price feed has no index commission, and different IPs and devices are fine. Pick **All-In** at checkout.
+- With WSFunded added and Flex instead of Classic, **nine account types average about $310K/yr on paper** (was $274K for eight). They all take the same trade, so they win and lose together.
+- **Still open, because the firm publishes it nowhere:** AIFO (index commission), Audacity (size of one US100 lot; its live table shows a 2.2-point spread and $5 per side), CMC (index commission, and which countries it bans).
+- **Hyper Funding is out:** its website has been switched off by its host.
+- New bot files: `blueberry_flex_*` and `wsfunded_*` (WSFunded's now close at the target and stop at 8x size, as tested).
+
+---
+
 ## New: two more firms pass, FTMO and BrightFunded (23 Dec) → about +$50K/yr on paper
 
 I re-priced every CFD firm that failed or was skipped before, this time with the bot closing at the pass target. Most old failures still have a closed door (bots banned, bad payout record, no MT5). These two don't:
@@ -142,7 +159,7 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | **FXIFY Pay Later $200K** 🆕 (23 Dec; **$5 to start**, $1,029 only if you pass) | CFD | **25,212** (14,434 at $6/lot) | 11,144 | 4,136 | 6.1x | 107 / 229 | 1,039 | 7,600 | 16% |
 | FXIFY Pay Later $100K: replaced by the $200K size | CFD | 12,384 | 5,389 | 2,296 | 5.4x | 107 / 229 | 579 | 3,800 | 16% |
 | **Audacity Ability One 100K** 🆕 ⚠ on hold: $10/lot commission (you found) makes it lose money unless its US100 lot is $10 per point | CFD | 15,694 at $0 (**−1,606 at $10 per $1-point lot; 13,923 if the lot is $10/point**) | 13,604 | 4,392 | 3.6x | 106 / 198 | 1,647 | 8,927 | 21% |
-| **Blueberry 1-Step Classic** (bot approved, per you 23 Dec) ⚠ thin: under $10K/yr if the spread is 1 point wider | CFD | **15,030** | 5,267 | 3,630 | 4.1x | 122 / 238 | 1,815 | not recalculated | 0% |
+| Blueberry 1-Step Classic: **take the Flex 1-Step instead** (top of this page). ⚠ thin: under $10K/yr if the spread is 1 point wider | CFD | **15,030** | 5,267 | 3,630 | 4.1x | 122 / 238 | 1,815 | not recalculated | 0% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | | 2,084 | 2.8x | 74 / 175 | 482 | 1,431 | 0% |
@@ -155,11 +172,11 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**What to buy, and in what order: see "Start here: the buying plan" at the top** (it replaces the old order, which started with FXIFY $200K: its $1,029 activation fee is too much for a small start). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).
+**What to buy, and in what order: see "Start here: the buying plan" at the top** (it replaces the old order, which started with FXIFY $200K: its $1,029 activation fee is too much for a small start). WSFunded: checked, no index commission (23 Dec). Don't buy FunderPro (out) or Hola (rules unreadable).
 
 **CFD count (23 Dec, evening): 14 firms pass on numbers** (The5ers not counted: its rules rule the bot out).
-- **7 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry, **FTMO Swing, BrightFunded**.
-- **4 waiting on one check:** WSFunded, AIFO, Audacity, CMC.
+- **8 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry (Flex), FTMO Swing, BrightFunded, **WSFunded**.
+- **3 waiting on one check:** AIFO, Audacity, CMC.
 - **3 not recommended (payout complaints):** Atlas, Hex, Alpha Forex Capital.
 
 **New firm scan (23 Dec, "go on dont stop"):** six firms earlier lists missed. **Hex Funded 2-Step $200K** passes on numbers ($34-38K/yr, $2.2-3.7K cash) but is not in the table: several refused payouts in its reviews and Malaysia not confirmed (5_QUESTIONS_TO_CHECK, part C). The other five fail. The buy order does not change.
@@ -184,10 +201,10 @@ I then searched about 68,000 new setups for them on Nasdaq, S&P, Bitcoin, Ethere
 | CMC Direct | 29,971 | 20,943 | 9,021 ❌ | 8,430 ❌ | 7,052 ❌ | no |
 | **FundingPips** | **26,243** | 21,452 | 15,887 | 7,484 ❌ | 3,932 ❌ | **yes, $0 on its own page** |
 | AIFO | 25,941 | 17,292 | 9,565 ❌ | 4,724 ❌ | 4,611 ❌ | no |
-| WSFunded | 24,509 | 21,849 | 12,104 ❌ | 2,272 ❌ | 1,313 ❌ | review site says $0 |
+| WSFunded | 24,509 | 21,849 | 12,104 ❌ | 2,272 ❌ | 1,313 ❌ | **yes, $0 on its own page** |
 | Finotive 1-Phase | 23,599 | 20,935 | 12,661 | 10,304 ❌ | 6,273 ❌ | **yes, $0 on its own page** |
 | Audacity Ability One | 15,694 | 12,491 | 7,835 ❌ | 60 ❌ | −1,606 ❌ | **yes, $10 on its own page**; lot size unknown |
-| **FXIFY Pay Later $200K** | **25,212** | 19,007 | 14,434 (at $6) | not run | not run | $6 raw feed (review site), or a commission-free feed at checkout |
+| **FXIFY Pay Later $200K** | **25,212** | 19,007 | 14,434 (at $6) | not run | not run | **yes, its own FAQ:** $0 on the All-In feed, $6 on Raw |
 | FXIFY Pay Later $100K | 12,384 | 9,260 ❌ | 6,203 ❌ | 5,086 ❌ | 479 ❌ | same |
 | Blueberry | 15,030 | 9,619 ❌ | not run | not run | not run | **yes, none on indices** |
 

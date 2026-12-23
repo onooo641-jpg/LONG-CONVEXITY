@@ -1160,7 +1160,7 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
     "account_caps": ("modelled", "faq.wsfunded.com/en/articles/8717214", "One account."),
     "purchase_limits_availability": ("ok", "wsfunded.com/en/", "On sale; 100K Ultra $529 list (site JS tiers)."),
     "fees_price_reset_activation": ("modelled", "wsfunded.com/en/", "$529 list / promo codes."),
-    "commission": ("risk", "propfirmmatch.com/prop-firms/wsfunded (third-party)", "Indices no commission (third-party only; official page not read)."),
+    "commission": ("ok", "help.wsfunded.com (pages updated 14 Dec 2026)", "'$0 per lot for indices' on MT5, cTrader and MatchTrader; raw spread, no mark-up."),
     "eval_target_drawdown": ("modelled", WU, "Phase 1 10%, phase 2 5%; max DD 10% static incl. floating."),
     "eval_consistency_min_days_time_limit": ("modelled", WU, "4 minimum trading days per phase; no time limit "
         "(CFDAUDIT4 CTX 'wsf'). The plan box on wsfunded.com says 'Minimum profitable days 4': if profitable days, "
@@ -1175,8 +1175,9 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
     "move_to_live_or_callup": ("ok", WU, "None in the Ultra spec."),
     "activity_inactivity": ("ok", WU, "Inactivity period 30 days; bot trades every US day."),
     "trading_hours_flat": ("ok", WSF, "Bot is intraday, flat 15:55 NY."),
-    "news_rules": ("risk", WSF, "'News Trading (for funded accounts only)': answer did not load. Third-party: 4-minute "
-                   "window on funded. Not modelled beyond the 10:00 window."),
+    "news_rules": ("ok", "help.wsfunded.com (pages updated 14 Dec 2026)", "Funded only: no open/close within 4 min of red news (NFP, unemployment, Fed, "
+                   "minutes, GDP, CPI, speeches, oil inventories); profit made in the window may be deducted, holding through is fine. Winning "
+                   "exits 09:55-10:05 are zeroed in the model; other windows are rare."),
     "hold_time_microscalping_hft": ("modelled", "faq.wsfunded.com/en/articles/8772868", "Banned: HFT, trades <60 s, grid, "
         "arbitrage, hedge, latency, reverse, tick scalping, hyperactivity. Bot holds 60 s (InpMinHoldSec 60, v1.27 full 60 s)."),
     "copy_trading_limits": ("modelled", "faq.wsfunded.com/en/articles/8717214", "External copiers banned; bot runs natively."),
@@ -1197,8 +1198,8 @@ REGISTER["AIFO 2-Step 100K (CFD bot)"] = {
     "account_caps": ("modelled", AF + "what-is-the-maximum-allocation-at-aifo/", "One account (above); firm cap $2M."),
     "purchase_limits_availability": ("ok", AF2, "On sale; 100K $449 (2nd account 10% off, not used)."),
     "fees_price_reset_activation": ("modelled", AF2, "$449, no activation fee; add-ons optional (not modelled)."),
-    "commission": ("risk", "aifo.com (no public page states it)", "Index commission unread. $0: $25.9K/yr; $8/lot RT: $4.7K "
-                   "(fails). Read on the free-trial MT5 contract spec before buying."),
+    "commission": ("risk", "aifo.com (FAQ, spreads page, 541 posts searched 23 Dec: no figure anywhere)", "Index commission not published. $0: $25.9K/yr; "
+                   "$8/lot RT: $4.7K (fails). Only the free-trial MT5 shows it."),
     "eval_target_drawdown": ("modelled", AF2, "8% then 5%; max loss 10% static."),
     "eval_consistency_min_days_time_limit": ("modelled", AF2 + " + " + AF + "how-do-consistency-scores-work-at-aifo/",
         "3 minimum trading days; 'Step accounts do not have a Consistency Score requirement'; no time limit."),
@@ -1264,8 +1265,8 @@ REGISTER["Venus Funded 1-Step 100K (CFD bot)"] = {
 
 CMC = "cmcmarketsfunded.com/rules + /terms-conditions + /payout-policy (render c91cmcfunded_n23)"
 REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
-    "malaysia_access": ("risk", CMC, "Restricted Jurisdictions list 'published on the Website' was not captured; data is "
-                        "processed in Malaysia among others. Check the list before buying."),
+    "malaysia_access": ("risk", "cmcmarketsfunded.com, all public pages + sign-up form read 23 Dec", "Terms say the Restricted Jurisdictions list is 'published on the "
+                        "Website', but no page shows one and the sign-up form asks no country. Take a screenshot at checkout."),
     "bots_own_strategy": ("ok", CMC, "'The Trader API, the MCP server, Expert Advisors, bots ... are allowed on every "
                           "account (General Terms 7.10).' Platform is Match-Trader: the bot needs a Trader API port."),
     "coordination_other_people": ("ok", CMC, "Only Jx trades; giving another person the login or API token is banned."),
@@ -1276,8 +1277,8 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
     "purchase_limits_availability": ("ok", CMC, "On sale; Classic $99-$499 shown."),
     "fees_price_reset_activation": ("modelled", CMC + " /articles", "Direct 100K $549 official ($599 used in the run: "
                                     "conservative). Fee refunded at pass (modelled at the 1st payout)."),
-    "commission": ("risk", CMC, "'Commission, a price markup on some symbols and holding costs apply', amounts not "
-                   "published: $0 $29.5K/yr; $8/lot RT $8.4K (ratio under 2)."),
+    "commission": ("risk", "cmcmarketsfunded.com/instruments (checked 19 Dec by the firm)", "'Trading costs for each instrument are in the platform, under Symbol "
+                   "Info' (NDAQ100.cmc). $0 $29.5K/yr; $8/lot RT $8.4K (ratio under 2)."),
     "eval_target_drawdown": ("modelled", CMC, "Direct: 10% target, 6% fixed max loss."),
     "eval_consistency_min_days_time_limit": ("modelled", CMC, "3 minimum trading days; no time limit; no consistency."),
     "daily_loss_limit": ("modelled", CMC, "4% of start-of-day equity, on equity (open loss counts)."),
@@ -1313,8 +1314,8 @@ REGISTER["FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"] = {
     "account_caps": ("ok", FXF + "pass-now-pay-later-plan-what-is-the-max-allocation", "1 account per size, up to 5; book uses one 100K."),
     "purchase_limits_availability": ("ok", "fxify.com/pass-now-pay-later", "On sale: $5 entry, $569 activation at pass (100K)."),
     "fees_price_reset_activation": ("modelled", FXF + "pass-now-pay-later-plan-how-does-this-plan-work", "$5 + $569 on pass."),
-    "commission": ("risk", "trader.fxify.com/purchasechallenge", "Checkout offers an 'All-In (Commission Free)' price feed; its US100 spread, "
-        "and whether Pay Later can use it, are unread."),
+    "commission": ("ok", "fxify.com/faqs/all-faqs/do-you-charge-commissions (23 Dec)", "All-In feed: no commission on indices. Raw feed: $6/lot. Choose All-In at checkout; "
+                   "its spread is wider (amount unread)."),
     "eval_target_drawdown": ("modelled", FXF + "pass-now-pay-later-plan-what-are-the-rules", "5% target; 8% trailing on the "
                              "closed-balance high-water mark, locks at start at +8%."),
     "eval_consistency_min_days_time_limit": ("ok", "fxify.com/pass-now-pay-later", "No minimum days, no time limit, no consistency rule."),
@@ -1334,7 +1335,7 @@ REGISTER["FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"] = {
     "hold_time_microscalping_hft": ("ok", "fxify.com/fxifys-prohibited-strategies", "HFT banned; one trade a day. 12% of "
         "trades stop out within 2 min (2024-26 bars), all losers, 0% of profit."),
     "copy_trading_limits": ("ok", FXF + "is-copy-trading-allowed", "Copying between own FXIFY accounts and out to other accounts allowed."),
-    "device_ip_vps": ("risk", "not read", "Device/IP/VPS policy not read. Run on Jx's own PC."),
+    "device_ip_vps": ("ok", "fxify.com/faqs/all-faqs/what-are-your-ip-rules (23 Dec)", "'You are free to use different IPs and different devices.' Only several users on one IP or computer are checked."),
     "stacking_gambling_rolling": ("ok", "fxify.com/fxifys-prohibited-strategies", "'YOLO'/high-risk gambling banned "
         "(discretionary). Fixed 0.5-0.75% risk, 0.4 x leverage, no size-up after losses."),
 }
@@ -1365,14 +1366,30 @@ REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"] = {
     "move_to_live_or_callup": ("ok", BBH + "12076313", "None stated."),
     "activity_inactivity": ("ok", BBH + "12076313", "30 inactivity days; bot trades daily."),
     "trading_hours_flat": ("ok", BBH + "12076313", "Weekend trading allowed; bot flat 15:55 daily."),
-    "news_rules": ("risk", BBH + "12076313", "1-Step table: 'High Impact News Trading: No' (both phases); window and "
-        "penalty not read. 10:00 releases / FOMC 14:00 can fall inside an open bot trade: not modelled."),
+    "news_rules": ("modelled", BBH + "9715375", "No open/close (stop hits count) within 2 min of red news, both stages; profit removed, 3 in one payout "
+                   "request void it. The bot sits out red-news days, as priced."),
     "hold_time_microscalping_hft": ("risk", BBH + "9714626", "Tick scalping banned (no time given). 12% of trades stop out "
         "within 2 min, all losers, 0% of profit."),
     "copy_trading_limits": ("ok", BBH + "12076313", "Copying between own accounts allowed; third-party copying banned."),
     "device_ip_vps": ("ok", BBH + "9774387", "Static VPN/VPS allowed; one household per IP; run from Jx's PC."),
     "stacking_gambling_rolling": ("ok", BBH + "9714626", "All-in trading, one-sided betting, lot-size limits removed from "
                                   "the prohibited list for accounts bought from 12 Mar 2026."),
+}
+REGISTER["Blueberry Flex 1-Step 100K (CFD bot)"] = {**REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"],   # CFDVERIFY, 23 Dec 2026
+    "purchase_limits_availability": ("ok", BBH + "16390472", "On sale since 17 Aug 2026, $5K-$100K."),
+    "fees_price_reset_activation": ("risk", "checkout page refuses automated reading", "Price unread; passes at $500, $700 and $900."),
+    "eval_target_drawdown": ("modelled", BBH + "16390472", "12% target, 12% static loss limit on equity."),
+    "eval_consistency_min_days_time_limit": ("modelled", BBH + "16390472/16387798", "None. If one trade makes over 60% of the target (7.2%), 4 profitable "
+        "days before the first payout: impossible at 0.75% risk and 8x target (6%)."),
+    "daily_loss_limit": ("modelled", BBH + "16390472", "3% from the higher of opening balance or equity."),
+    "funded_drawdown_lock": ("modelled", BBH + "16390472", "12% static."),
+    "payout_rules": ("modelled", BBH + "16387798", "Every 14 days, 85%, minimum 1% of the account."),
+    "scaling_plan_contract_caps": ("modelled", BBH + "16390472", "Indices 1:10, sizing 8. Live loss of 1% on one idea closes the trade (2nd time closes the account), "
+        "both stages: risk 0.75%, reached on 0.03% of trades."),
+    "trading_hours_flat": ("ok", BBH + "16390472", "No weekend holding; bot flat 15:55 daily."),
+    "news_rules": ("modelled", BBH + "16390472", "No open/close within 5 min of red news or an unscheduled market-moving event, losers count too; three strikes for "
+        "life close the account. The bot sits out red-news days; unscheduled events cannot be modelled."),
+    "hold_time_microscalping_hft": ("ok", BBH + "9714626", "Tick scalping = consistently tiny targets; the bot aims for 8x its stop. No minimum hold time."),
 }
 TTP = "tentrade.com/wp-content/uploads/2026/06/funded-trader-2026.pdf"
 REGISTER["TenTrade TenEdge Instant 100K (CFD bot)"] = {
@@ -1414,8 +1431,7 @@ AUD = "audacity.capital/terms-and-conditions/"
 AUD1 = "audacity.capital/ability-one/"
 AUDKC = "audacity.capital/knowledge-center/trading-guidelines/"
 REGISTER["Audacity Ability One 100K (CFD bot)"] = {
-    "malaysia_access": ("risk", "not read", "T&C reserve the right to limit sales by region; no restricted-country list found on "
-                        "the pages read (Knowledge Center answer collapsed). Priced as allowed."),
+    "malaysia_access": ("ok", "audacity.capital footer (23 Dec)", "Not available in 'Syria, Iran, Venezuela and North Korea' and where local law forbids; US only via DXtrade. Malaysia not named."),
     "bots_own_strategy": ("risk", AUD, "Ability One page: 'EAs Allowed'. T&C ban 'Third-party Expert Advisors: running an EA, "
         "bot or algorithm that you did not personally build'. The EA is Jx's own build (written for him), not bought or shared."),
     "coordination_other_people": ("ok", AUD, "Copy trading and third-party account management banned; only Jx trades."),
@@ -1424,8 +1440,8 @@ REGISTER["Audacity Ability One 100K (CFD bot)"] = {
     "account_caps": ("ok", AUD1, "Funded purchase up to $100,000; book uses one 100K."),
     "purchase_limits_availability": ("ok", AUD1, "On sale: Ability One 100K $549 list ($439 at the current 20% offer)."),
     "fees_price_reset_activation": ("modelled", AUD1, "$549 one-time (list price modelled); a breached account is lost."),
-    "commission": ("risk", "audacity.capital/symbols/ (render r3ind 23 Dec)", "TECH100 $5 per lot per side ($10 round trip), spread 2.4 "
-        "points shown. Contract size unread: at $1 per point it loses money, at $10 per point about $13.9K/yr."),
+    "commission": ("risk", "audacity.capital/trading-assets live table (23 Dec)", "TECH100 $5 per lot per side ($10 round trip), live spread 2.2 points. Contract size "
+                   "still not shown: at $1 per point it loses money, at $10 per point about $13.9K/yr."),
     "eval_target_drawdown": ("modelled", AUD1, "10% target, 6% static maximum drawdown."),
     "eval_consistency_min_days_time_limit": ("modelled", AUD, "No consistency in the evaluation; no minimum days; no time limit."),
     "daily_loss_limit": ("modelled", AUD1, "3% static daily drawdown."),

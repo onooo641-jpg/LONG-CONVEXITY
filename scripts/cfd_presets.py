@@ -20,7 +20,7 @@ COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, In
 FIRMS = {
     "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 0, 0.0, 0.125,
                      {"both": {"InpMaxLev": 10.0}}, 6020001),   # limit off (CFDOOS); cap 10x as tested (firm's notional limit 12.5x at 100K)
-    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 0, 0.0, 0.125, {}, 6020002),   # limit off (CFDOOS)
+    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020002),   # limit off (CFDOOS); cap 8x as tested (indices 1:20)
     "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 2.0, 0, 0, 0.0, 0.125,
                         {"both": {"InpMaxLev": 10.0}}, 6020003),   # soft stop off (TICKHARNESS B3)
     "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
@@ -39,6 +39,9 @@ FIRMS = {
                   {"both": {"InpAccountSize": 200000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020008),
     "blueberry": ("Blueberry 1-Step Classic", 935, 0.75, 0.75, 0, 0, 0.0, 0.125,
                   {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020009),
+    # CFDVERIFY (23 Dec): 12% target / 12% loss limit; three news strikes close the account, so no trade on red USD news days
+    "blueberry_flex": ("Blueberry Flex 1-Step", 935, 0.75, 0.75, 0, 0, 0.0, 0.125,
+                       {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020015),
     # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 0.75, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
     "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.25, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
@@ -46,8 +49,9 @@ FIRMS = {
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fxify50k": (5.0, 0),
-        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "brightfunded": (8.0, 3)}
-PHASE2 = {"ftmo_swing": (5.0, 0), "brightfunded": (5.0, 3)}
+        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "brightfunded": (8.0, 3),
+        "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0)}
+PHASE2 = {"wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "brightfunded": (5.0, 3)}
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",

@@ -2798,3 +2798,5 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
   take-profit, so W/Z profits there are mostly structure.
 
 - **2026-12-23 CFDBIG3 (Jx: "keep finding more ways to improve profit"):** one gain, BrightFunded at 1.5%/1.25% (+22% there, eight account types $274.1K/yr on paper). Reason: at 1.25% and up a single full winner passes a whole phase. Everything else failed. With the strategy, sizes and firm list this worked over, profit now scales mainly with account size at firms that really pay.
+
+- **2026-12-23 CFDVERIFY (Jx: "verify the other cfd firms through any means possible"):** Jx allowed the firms' own sites in the session network, which settled most open points in one evening. WSFunded ready; Blueberry Flex 1-Step found and passed. Lesson: ask for the hosts early instead of relying on search extracts.
