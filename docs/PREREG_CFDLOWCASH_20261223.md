@@ -42,3 +42,8 @@ Known at each decision: cash in hand, open accounts, payouts already received. N
 - A chosen plan is re-run and must repeat identically.
 
 **Limits known now:** all accounts take the same trade; payouts always honoured; fixed list prices; Blueberry resets not used here.
+
+## Amendment 1 (after Part 1 and a 4-history timing run of Part 2, before the real Part 2 run)
+Finotive 1-Phase also has list prices at $110 / $250 / $450 / $650 (10K/25K/50K/100K; `docs/jx_runs/cfdsize_fees.json`, third-party, 18 Dec). They were
+overlooked; they are added to Part 1 and to the B plans. P0 keeps buying Finotive at 100K, as adopted. No rule changes. The timing run showed
+4 histories only and picked a plan by chance; it decides nothing.
