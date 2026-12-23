@@ -11,6 +11,57 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
+## All firms on one basis: one account each (23 Dec, current bot settings)
+
+Every CFD row is the average of 200 shuffled histories with today's bot settings. All of it is on paper: no real account has traded yet.
+
+**CFD: ready (8 firms, 10 account types)**
+
+| Account | Average $/yr | Spreads 1 point worse | Bad luck (1 in 20) | Older market 2016-23, 1 point worse | Cash needed | Cash, bad case | Profit ÷ cash | Days to first payout (typical / slow) | Fees paid before it | First payout |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Finotive 1-Phase Pro 100K ⚠ | **58,588** | 54,227 | 29,551 | 44,541 | 6,986 | 10,998 | 8.4x | 32 / 85 | 1,828 | 3,383 |
+| Venus 1-Step 100K ⚠ | **52,341** | 47,959 | 25,582 | 38,746 | 1,350 | 2,250 | 38.8x | 73 / 185 | 450 | 6,113 |
+| Finotive 1-Phase 100K ⚠ | **41,444** | 38,152 | 20,332 | 31,660 | 5,850 | 10,194 | 7.1x | 47 / 134 | 1,950 | 2,743 |
+| Blueberry Prime 2-Step 100K | **40,435** | 36,850 | 18,406 | 29,380 | 7,308 | 11,601 | 5.5x | 95 / 229 | 2,436 | 8,431 |
+| WSFunded Ultra 100K | **32,405** | 29,060 | 8,423 | 23,473 | 4,761 | 8,384 | 6.8x | 103 / 334 | 1,587 | 5,881 |
+| FundingPips 1-Step Flex 100K | **28,593** | 25,962 | 13,198 | 22,431 | 2,664 | 4,662 | 10.7x | 66 / 165 | 1,332 | 3,543 |
+| BrightFunded Bright 100K | **28,479** | 25,026 | 5,269 | 16,002 | 6,296 | 10,729 | 4.5x | 110 / 305 | 2,099 | 6,400 |
+| FXIFY Pay Later 200K | **25,694** | 23,229 | 7,132 | 18,264 | 4,136 | 6,219 | 6.2x | 113 / 327 | 1,049 | 6,478 |
+| Blueberry Flex 1-Step 100K | **25,188** | 23,154 | 7,387 | 12,274 | 2,505 | 5,010 | 10.1x | 124 / 312 | 835 | 2,909 |
+| FTMO 2-Step Swing 100K | **21,098** | 18,512 | 6,265 | 9,648 | 2,376 | 4,752 | 8.9x | 138 / 414 | 1,188 | 4,059 |
+| **All ten** | **354,265** | 322,131 | | 246,418 | | | | | | |
+
+**CFD: waiting on one check**
+
+| Account | Average $/yr | Spreads 1 point worse | Bad luck (1 in 20) | Older market 2016-23, 1 point worse | Cash needed | Cash, bad case | Profit ÷ cash | Days to first payout (typical / slow) | Fees paid before it | First payout |
+|---|---|---|---|---|---|---|---|---|---|---|
+| AIFO 2-Step 100K | **32,472** | 28,808 | 11,888 | 19,893 | 3,143 | 5,996 | 10.3x | 111 / 345 | 1,347 | 6,366 |
+| CMC Direct 100K | **34,417** | 30,960 | 15,633 | 25,393 | 5,248 | 7,881 | 6.6x | 53 / 132 | 1,647 | 2,767 |
+| Audacity Ability One 100K | **24,062** | 20,953 | 4,115 | 12,753 | 7,686 | 13,176 | 3.1x | 182 / 548 | 3,294 | 14,436 |
+
+- AIFO and CMC: index commission unknown. These figures assume none; at $5 to $8 a lot they drop below $10K. CMC also needs the bot rebuilt for its own platform.
+- Audacity: assumes no commission. It charges $10 a lot, so it loses money if one US100 lot is $1 per point.
+
+**CFD: pass on numbers, not recommended (payout complaints):** Hex 2-Step $200K $37.5K/yr on $2.2K cash, Alpha Forex Capital $43.0K on $2.7K (funded rules partly assumed), Atlas 2-Step $200K $29.9K on $4.1K.
+
+**Futures: Z at $1,300 risk, one 50K account**
+
+| Account | Average $/yr | Losing histories | Older market 2016-23 | Cash needed | Profit ÷ cash | Days to first payout (typical / slow) | Fees paid before it | First payout |
+|---|---|---|---|---|---|---|---|---|
+| Lucid Flex 50K | **5,938** | 2% | 1,513 | 1,762 | 3.4x | 74 / 175 | 482 | 1,431 |
+| Elevate X Standard 50K | **4,017** | 13% | 1,032 | 3,126 | 1.3x | 141 / 281 | 1,121 | 1,776 |
+| TTP Prime 50K | **3,886** | 9% | -165 | 2,091 | 1.9x | 136 / 300 | 851 | 947 |
+| Topstep 50K (baseline) | **3,549** | 17% | -113 | 3,058 | 1.2x | 112 / 241 | 1,184 | 1,822 |
+| **All four** | **17,390** | | | | | | | |
+
+- Futures averages use 120 shuffled histories; their payout columns come from the real 2024-26 history.
+- Also passing: FundedHero with your own session strategies ($7.2K/yr on $4.2K cash, one history), and TradeDay only if you hold 5 accounts.
+- ⚠ Venus: no company name and no outside proof it pays. ⚠ Finotive: some recent reviews say payouts were cut to 10%.
+- All CFD accounts take the same trade each day, so they win and lose together. Don't add up the cash columns as if they were independent.
+- FXIFY is a $200K account; $100K makes about half. A $50K account makes about half of a $100K one.
+
+---
+
 ## New: Blueberry Prime $100K makes about $40K/yr on paper (23 Dec, night)
 
 Blueberry is already cleared: your bot is approved, Malaysia is allowed, and US100 has no commission. Its **Prime 2-Step** account is much better than the one I told you to take.
@@ -159,7 +210,9 @@ shuffled together from real weeks. This one lost the starting money least often:
 
 ---
 
-## 1. What works: one account at each firm that passes
+## 1. Older table: one history only (what really happened in 2024-26)
+
+**Use the table at the top of this page to compare firms.** This one mixes older bot settings and is kept for its notes.
 
 **All CFD figures are on tick-replayed fills** ("real fills" below means this): every trade is replayed on real
 Dukascopy US100 tick prices with the bot's own quote rule. They are not broker statements; only a live MT5 demo shows
