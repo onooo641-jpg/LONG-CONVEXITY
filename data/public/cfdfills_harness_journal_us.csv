@@ -1,5 +1,5 @@
 utc,ny,program,event,a,b,c,d,e,f,g,h,i,j
-2023.10.02 00:00:00,2023.10.01 20:00:00,harness,start,EURUSD,server offset 180 min,entry 935,K 8.00,F 0.125,M 1.00,risk 1.00 funded hold 0,size 100000,mode OD,link off
+2023.10.02 00:00:00,2023.10.01 20:00:00,harness,start,EURUSD,server offset 180 min,entry 935,K 8.00,F 0.125,M 1.00,risk 1.00 funded hold 0,size 100000,mode OD anchor trigger,link off
 2023.10.02 13:36:00,2023.10.02 09:36:00,harness,skip,fewer than 20 previous days,0,,,,,,,,
 2023.10.03 13:36:00,2023.10.03 09:36:00,harness,skip,fewer than 20 previous days,1,,,,,,,,
 2023.10.04 13:36:00,2023.10.04 09:36:00,harness,skip,fewer than 20 previous days,2,,,,,,,,
