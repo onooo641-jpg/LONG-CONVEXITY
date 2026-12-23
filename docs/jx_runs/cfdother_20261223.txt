@@ -1,0 +1,17 @@
+CFDOTHER: 84 cells; choice = best mean of the 3 worst years 2016-23 at base cost; 2024-26 on ticks
+  FXIFY PNPL 1-Step 200K official lev4 buf2      0.75%/0.50% pay 0% +0pt |    25,212    26,849    11,144 | cash   4,136 ratio   6.1 bought  15 payouts   6 | 1st pay 107/229 d, never 16%
+  Propr 1-Step Max 50K                           0.75%/0.75% pay 4% +0pt |     3,611     7,864     1,781 | cash   5,561 ratio   0.6 bought  29 payouts  10 | 1st pay 73/189 d, never 20% | score -1,021
+  Propr 1-Step Max 50K                           0.75%/0.75% pay 4% +2pt |     1,930     5,267    -5,604 | cash   7,069 ratio   0.3 bought  32 payouts   9 | 1st pay 88/223 d, never 27%
+  Propr 1-Step Max 50K                           0.75%/0.75% pay 4% +5pt |      -576    -2,846   -10,668 | cash   9,084 ratio  -0.1 bought  34 payouts   6 | 1st pay 124/253 d, never 29%
+  Vanta Classic 100K 100/0                       1.50%/1.00% pay 0% +0pt |    29,657    48,557    13,576 | cash  19,782 ratio   1.5 bought  56 payouts  21 | 1st pay 66/196 d, never 0% | score 7,620
+  Vanta Classic 100K 100/0                       1.50%/1.00% pay 0% +2pt |    23,582    38,471    -2,036 | cash  23,079 ratio   1.0 bought  59 payouts  21 | 1st pay 68/190 d, never 0%
+  Vanta Classic 100K 100/0                       1.50%/1.00% pay 0% +5pt |     5,532     8,850   -25,550 | cash  36,674 ratio   0.2 bought  73 payouts  13 | 1st pay 128/252 d, never 0%
+  Vanta Classic 100K 60/40                       1.50%/1.00% pay 0% +0pt |    19,949    31,311    10,146 | cash   9,882 ratio   2.0 bought  56 payouts  21 | 1st pay 66/196 d, never 0% | score 6,537
+  Vanta Classic 100K 60/40                       1.50%/1.00% pay 0% +2pt |    16,420    25,404     1,449 | cash  11,529 ratio   1.4 bought  59 payouts  21 | 1st pay 68/190 d, never 0%
+  Vanta Classic 100K 60/40                       1.50%/1.00% pay 0% +5pt |     6,129     8,357   -11,578 | cash  17,257 ratio   0.4 bought  73 payouts  13 | 1st pay 128/252 d, never 0%
+  CFT 1-Phase Pro 100K                           0.50%/0.50% pay 0% +0pt |     6,576      -786    -3,609 | cash   2,756 ratio   2.4 bought  10 payouts   8 | 1st pay 145/267 d, never 26% | score -7,347
+  CFT 1-Phase Pro 100K                           0.50%/0.50% pay 0% +2pt |     1,944    -2,196    -8,851 | cash   4,823 ratio   0.4 bought  14 payouts   4 | 1st pay 123/271 d, never 51%
+  CFT 1-Phase Pro 100K                           0.50%/0.50% pay 0% +5pt |    -1,218    -3,255   -14,876 | cash   6,890 ratio  -0.2 bought  19 payouts   4 | 1st pay 181/313 d, never 44%
+  CFT 2-Phase 100K                               0.50%/0.50% pay 0% +0pt |     4,231     4,075    -2,499 | cash   1,320 ratio   3.2 bought   4 payouts   9 | 1st pay 201/315 d, never 26% | score -4,398
+  CFT 2-Phase 100K                               0.50%/0.50% pay 0% +2pt |     1,806        64    -4,750 | cash   1,980 ratio   0.9 bought   6 payouts   5 | 1st pay 187/310 d, never 58%
+  CFT 2-Phase 100K                               0.50%/0.50% pay 0% +5pt |       539    -1,325    -7,917 | cash   2,640 ratio   0.2 bought   7 payouts   3 | 1st pay 207/324 d, never 62%

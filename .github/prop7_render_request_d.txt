@@ -1,1 +1,1 @@
-firm:bbnews firm:fxnews pause:1 cap:8 wait:dom
+firm:vantapro pause:1 cap:24 wait:dom

@@ -3130,5 +3130,46 @@ def job_r5pdf():
 JOBS["r5pdf"] = job_r5pdf
 
 
+def job_xyzbook():
+    """CFDOTHER: Hyperliquid order-book cost for the Nasdaq-100 perp (xyz:XYZ100): what $300K / $500K / $1M market orders pay vs mid.
+    40 minutes when started 14-15 UTC (around the New York open), else 8 minutes. One row per 10 s."""
+    import datetime
+    end = time.time() + (40 if datetime.datetime.now(datetime.timezone.utc).hour == 14 else 8) * 60
+    rows = []
+    while time.time() < end:
+        t0 = time.time()
+        try:
+            req = urllib.request.Request(HL, data=json.dumps({"type": "l2Book", "coin": "xyz:XYZ100"}).encode(),
+                                         headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                b = json.load(r)
+            bid, ask = ([(float(x["px"]), float(x["sz"])) for x in side] for side in b["levels"])
+            mid = (bid[0][0] + ask[0][0]) / 2
+            row = {"ts": b["time"], "mid": mid, "spread": ask[0][0] - bid[0][0]}
+            for usd in (300_000, 500_000, 1_000_000):
+                for nm, side, sg in (("buy", ask, 1), ("sell", bid, -1)):
+                    need, paid, got = usd, 0.0, 0.0
+                    for px, sz in side:
+                        q = min(sz, need / px)
+                        got += q
+                        paid += q * px
+                        need -= q * px
+                        if need <= 1:
+                            break
+                    row[f"{nm}{usd // 1000}k"] = sg * (paid / got - mid) if need <= 1 else float("nan")
+            row["depth_bid"], row["depth_ask"] = sum(p * z for p, z in bid), sum(p * z for p, z in ask)
+            rows.append(row)
+        except Exception as e:  # noqa: BLE001
+            print("xyzbook", repr(e))
+        time.sleep(max(0.0, 10 - (time.time() - t0)))
+    df = pd.DataFrame(rows)
+    OUT.mkdir(parents=True, exist_ok=True)
+    df.to_parquet(OUT / f"xyzbook_{datetime.datetime.now(datetime.timezone.utc):%Y%m%d_%H%M}.parquet", index=False)
+    print(df.describe().round(2).to_string())
+
+
+JOBS["xyzbook"] = job_xyzbook
+
+
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:]))

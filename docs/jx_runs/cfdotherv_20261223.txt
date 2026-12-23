@@ -1,0 +1,12 @@
+  Vanta Classic 100K 100/0   0.75%/0.50% +0pt |    43,424    52,108    20,996 | cash   7,693 ratio   5.6 bought  20
+  Vanta Classic 100K 100/0   0.75%/0.50% +2pt |    31,603    37,825       773 | cash   7,693 ratio   4.1 bought  20
+  Vanta Classic 100K 100/0   0.75%/0.50% +5pt |    15,104    21,377   -15,512 | cash  24,178 ratio   0.6 bought  33
+  Vanta Classic 100K 100/0   1.50%/1.00% +0pt |    76,447   109,206    39,195 | cash  19,782 ratio   3.9 bought  56
+  Vanta Classic 100K 100/0   1.50%/1.00% +2pt |    66,898    92,197    12,125 | cash  23,079 ratio   2.9 bought  59
+  Vanta Classic 100K 100/0   1.50%/1.00% +5pt |    36,649    29,364   -20,182 | cash  36,674 ratio   1.0 bought  73
+  Vanta Classic 100K 60/40   0.75%/0.50% +0pt |    26,824    31,882    13,380 | cash   3,843 ratio   7.0 bought  20
+  Vanta Classic 100K 60/40   0.75%/0.50% +2pt |    19,731    23,420     1,877 | cash   3,843 ratio   5.1 bought  20
+  Vanta Classic 100K 60/40   0.75%/0.50% +5pt |    10,333    13,842    -6,968 | cash  12,078 ratio   0.9 bought  33
+  Vanta Classic 100K 60/40   1.50%/1.00% +0pt |    48,024    67,700    25,517 | cash   9,882 ratio   4.9 bought  56
+  Vanta Classic 100K 60/40   1.50%/1.00% +2pt |    42,409    57,639     9,927 | cash  11,529 ratio   3.7 bought  59
+  Vanta Classic 100K 60/40   1.50%/1.00% +5pt |    24,799    20,665    -8,357 | cash  17,257 ratio   1.4 bought  73
