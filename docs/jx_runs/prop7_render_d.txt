@@ -1,9 +1,26 @@
-bbnews https://help.blueberryfunded.com/en/articles/9715375-do-you-allow-news-trading: 200, text 5241
-bbnews https://help.blueberryfunded.com/en/articles/14070623-1-step-challenge-complete-guide: 200, text 8989
-bbnews https://help.blueberryfunded.com/en/articles/16387829-how-do-payouts-work-on-a-1-step-account: 200, text 3208
-bbnews https://help.blueberryfunded.com/en/collections/15062035-news-compliance: 200, text 908
-fxnews https://fxify.com/faqs/?s=news: 404, text 564
-fxnews https://fxify.com/faqs/all-faqs/can-i-trade-during-news/: 404, text 564
-fxnews https://fxify.com/faqs/all-faqs/pass-now-pay-later-plan-can-i-trade-news/: 404, text 564
-fxnews https://fxify.com/pass-now-pay-later/: 200, text 6498
-wrote prop7_render_bbnews_fxnews.json.gz: 8 pages
+vantapro https://vantatrading.io/pro: 200, text 4784
+vantapro https://vantatrading.io/pro-accounts: 404, text 168
+vantapro https://vantatrading.io/how-it-works: 200, text 4663
+vantapro https://vantatrading.io/api-trading: 404, text 168
+vantapro https://vantatrading.io/api: 404, text 168
+vantapro https://vantatrading.io/faq: 200, text 3959
+vantapro https://vantatrading.io/rules: 200, text 14742
+vantapro https://vantatrading.io/terms: 404, text 168
+vantapro https://vantatrading.io/terms-of-service: 200, text 112538
+vantapro https://vantatrading.io/transparency: 200, text 11287
+vantapro https://vantatrading.io/million-dollar-accounts: 404, text 168
+vantapro https://www.vantatrading.io/faq: 200, text 3959
+vantapro https://www.vantatrading.io/instant-funded: 200, text 3605
+vantapro https://www.vantatrading.io/pricing: 200, text 3913
+vantapro https://www.vantatrading.io/privacy-policy: 200, text 35367
+vantapro https://www.vantatrading.io/rules: 200, text 14742
+vantapro https://www.vantatrading.io/terms-of-service: 200, text 112538
+vantapro https://app.vantatrading.io/legal/challenge-terms-2026-09-16.pdf: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://app.vantatrading.io/legal/challenge-terms-2026-09-16.pdf", waiting until "domcontentloaded"
+, text 0
+vantapro https://www.vantatrading.io/verify/payouts.csv: error: Error: Page.goto: Download is starting
+Call log:
+  - navigating to "https://www.vantatrading.io/verify/payouts.csv", waiting until "domcontentloaded"
+, text 0
+wrote prop7_render_vantapro.json.gz: 19 pages
