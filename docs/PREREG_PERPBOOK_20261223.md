@@ -38,3 +38,11 @@ Omission: one risk was used for both stages, while every CFD test chose challeng
 Two checks that cannot create a pass:
 - Bound: the same chosen books with the worst price inside the hour ignored. If a program fails even so, the pessimistic hourly sum is not the reason.
 - Engine check: Velotrade 2-Step on ETH alone with the settings of `scripts/velotrade_eth_20261223.py`, against that 5-minute replay.
+
+## Result, Addendum A (23 Dec): 0 of 14 pass
+Separate risks and the daily stop change little (Velotrade 2-Step picks the same book: $16,127 on $11,535). Ignoring the intra-hour worst price does not create a pass either (Velotrade 2-Step $17,134 on $9,997). Engine check on ETH alone: the book engine is GENEROUS, not strict (2024-26 $21,160 against $10,270 in the separate 5-minute replay; 2018-23 close), so failing here is not an engine artefact.
+
+## Addendum B (written before its run): Velotrade 2-Step, ten coins, separate 5-minute replay with its exact rules
+Why: the only program positive in every window. Its settings are frozen from the walk-forward: at 01:00 UTC fade each coin's 00:00-01:00 move, stop 0.7 x 20-day median range, target 2 x stop (2024, 2025) / 20 x (2026), out after 24 h, 0.4% risk per coin in both stages.
+Rules as in OTHERTYPES C (day starts 00:30 UTC, daily limit 5% from the higher of balance and equity, 10% static, 5 days >= 0.8% per phase and payout, 14 days then weekly, first two payouts <= 20 x fee, taker + slippage 4 bp a side, +1 bp a side for coins other than BTC/ETH, funding 3 bp a day). All open coins are valued at their worst price of the same 5-minute bar.
+Verdict at the list fee $769 with C1 (>= $10K, >= 2x cash), C3 (2x cost > 0) and C5 (random directions, 200 runs, 95%). The firm's own 20% code ($615) is reported; if only that passes it is "conditional", not a pass. Settings were chosen without 2024-26 data for 2024, but this firm was singled out after seeing 2024-26.
