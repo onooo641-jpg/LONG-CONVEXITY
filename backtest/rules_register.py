@@ -1067,8 +1067,9 @@ _FIN_COMMON = {
     "account_caps": ("ok", FT + " s3.4/s11", "One profile; allocation limits in s11 (not reached by 2 x 100K)."),
     "purchase_limits_availability": ("risk", "finotivefunding.com", "Fees modelled at HOLIDAY65 promo (ends 23 Dec); list "
                                      "price is ~2.9x. Model's 'cash' figures assume the promo."),
-    "commission": ("ok", "propfirmmatch.com/prop-firms/finotive-funding", "Indices $0 (third-party; s6.4 says commissions "
-                   "can change; terms give no index figure). Modelled: model cost only."),
+    "commission": ("risk", "propfirmmatch.com/prop-firms/finotive-funding; finotivefunding.com/terms-and-conditions s10.4", "Indices $0 is "
+        "third-party only. Terms give no index figure, and s10.4 gives Pro accounts 25% lower execution commission, so some markets are charged. "
+        "Read MT5 US100 Specification (CFDCOMMFIX, 23 Dec)."),
     "daily_loss_limit": ("modelled", FT + " s7.4", "1-Step 4.0% / 1-Step Pro 4.0% of previous day's closing balance, "
                          "floating included, hard breach."),
     "funded_drawdown_lock": ("modelled", FT + " s7.5", "Static max DD from initial balance: 1-Step 7.5%, 1-Step Pro 8.0%; "
@@ -1160,7 +1161,7 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
     "account_caps": ("modelled", "faq.wsfunded.com/en/articles/8717214", "One account."),
     "purchase_limits_availability": ("ok", "wsfunded.com/en/", "On sale; 100K Ultra $529 list (site JS tiers)."),
     "fees_price_reset_activation": ("modelled", "wsfunded.com/en/", "$529 list / promo codes."),
-    "commission": ("ok", "propfirmmatch.com/prop-firms/wsfunded (third-party)", "Indices no commission."),
+    "commission": ("risk", "propfirmmatch.com/prop-firms/wsfunded (third-party)", "Indices no commission (third-party only; official page not read)."),
     "eval_target_drawdown": ("modelled", WU, "Phase 1 10%, phase 2 5%; max DD 10% static incl. floating."),
     "eval_consistency_min_days_time_limit": ("modelled", WU, "4 minimum trading days per phase; no time limit "
         "(CFDAUDIT4 CTX 'wsf'). The plan box on wsfunded.com says 'Minimum profitable days 4': if profitable days, "
@@ -1197,7 +1198,7 @@ REGISTER["AIFO 2-Step 100K (CFD bot)"] = {
     "account_caps": ("modelled", AF + "what-is-the-maximum-allocation-at-aifo/", "One account (above); firm cap $2M."),
     "purchase_limits_availability": ("ok", AF2, "On sale; 100K $449 (2nd account 10% off, not used)."),
     "fees_price_reset_activation": ("modelled", AF2, "$449, no activation fee; add-ons optional (not modelled)."),
-    "commission": ("risk", "aifo.com (no public page states it)", "Index commission unread. $0: $25.9K/yr; $8/lot RT: $8.4K "
+    "commission": ("risk", "aifo.com (no public page states it)", "Index commission unread. $0: $25.9K/yr; $8/lot RT: $4.7K "
                    "(fails). Read on the free-trial MT5 contract spec before buying."),
     "eval_target_drawdown": ("modelled", AF2, "8% then 5%; max loss 10% static."),
     "eval_consistency_min_days_time_limit": ("modelled", AF2 + " + " + AF + "how-do-consistency-scores-work-at-aifo/",
@@ -1240,7 +1241,7 @@ REGISTER["Venus Funded 1-Step 100K (CFD bot)"] = {
     "purchase_limits_availability": ("ok", "venusfunded.com/ (configurator)", "On sale; 100K 1-Step $450 list."),
     "fees_price_reset_activation": ("modelled", "venusfunded.com/ + /offer", "$450 list (15% code not used); fee "
                                     "refund at first scale-up not modelled."),
-    "commission": ("risk", "not on any public page", "$0: $50.3K/yr; $8/lot RT: $26.4K (still above the bar)."),
+    "commission": ("risk", "not on any public page", "$0: $50.3K/yr; $8/lot RT: $17.5K (still above the bar)."),
     "eval_target_drawdown": ("modelled", VF, "8% target; max loss 15% of initial on equity, static."),
     "eval_consistency_min_days_time_limit": ("modelled", VF, "'No, we do not have any consistency rules or hidden rules'; "
                                              "0 minimum days; unlimited time."),
@@ -1277,7 +1278,7 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
     "fees_price_reset_activation": ("modelled", CMC + " /articles", "Direct 100K $549 official ($599 used in the run: "
                                     "conservative). Fee refunded at pass (modelled at the 1st payout)."),
     "commission": ("risk", CMC, "'Commission, a price markup on some symbols and holding costs apply', amounts not "
-                   "published: $0 $29.5K/yr; $8/lot RT $13.6K (ratio under 2)."),
+                   "published: $0 $29.5K/yr; $8/lot RT $8.4K (ratio under 2)."),
     "eval_target_drawdown": ("modelled", CMC, "Direct: 10% target, 6% fixed max loss."),
     "eval_consistency_min_days_time_limit": ("modelled", CMC, "3 minimum trading days; no time limit; no consistency."),
     "daily_loss_limit": ("modelled", CMC, "4% of start-of-day equity, on equity (open loss counts)."),

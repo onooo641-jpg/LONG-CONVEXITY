@@ -1,0 +1,9 @@
+CFDFIRMS4 Stage B: current engine (2024-26 tick replay, bot quote rule, plain entry, risk 1%, cost x1)
+
+  program                                   lev   2024-26   2021-23   2016-20 cash 24-26
+  Venus 1-Step 100K                          20    40,402    39,126    18,625      1,350
+
+First payout (context; starts every 2nd trading day 2024-01..2026-04, as CFDFINAL2): days median / 90%, fees paid by then (median), median 1st payout, share never paid
+  Venus 1-Step 100K                          20    66   185     450   4,419    11%
+
+Reference, same engine (CFDBOOK 2024-26 $/yr): Finotive 1-Phase Pro, Finotive 1-Phase, WSFunded Ultra, FunderPro 29,828, Hola Prime, FundingPips (see docs/jx_runs/cfdbook_20261221.txt)

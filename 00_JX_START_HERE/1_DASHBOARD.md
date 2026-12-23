@@ -33,12 +33,12 @@ Futures figures already use the worse of on-time and 1-minute-late fills.
 | ~~FunderPro Classic~~ ❌ | CFD | 2,616 ($7/lot commission) | -6,034 | 12,397 | 0.2x | | | | |
 | Hola Prime 1-Step Fly ❌⚠ | CFD | 28,198 (4,117 if the audit's rules are right) | 9,047 | 12,427 | 2.3x | 36 / 125 | 2,394 | 6,611 | 0% |
 | **FundingPips 1-Step Flex** | CFD | 26,243 | 18,515 | **2,664** | **9.9x** | 65 / 212 | 1,332 | 3,066 | 0% |
-| **Venus Funded 1-Step** 🆕 (22 Dec) | CFD | **50,308** ($26.4K if $8/lot commission) | 39,670 | **1,350** | **37x** | 65 / 195 | 450 | 5,662 | 2% |
-| **CMC Funded Direct 100K** 🆕 (22 Dec, official $549) ⚠ needs a bot port (Trader API) | CFD | **29,971** ($14.3K if $8/lot commission: fails) | 24,734 | 4,392 | 6.8x | 58 / 188 | 1,647 | 4,500 | 0% |
+| **Venus Funded 1-Step** 🆕 (22 Dec) | CFD | **50,308** ($17.5K if $8/lot commission, still passes) | 39,670 | **1,350** | **37x** | 65 / 195 | 450 | 5,662 | 2% |
+| **CMC Funded Direct 100K** 🆕 (22 Dec, official $549) ⚠ needs a bot port (Trader API) | CFD | **29,971** ($20.9K at $2/lot; $8.4K at $8/lot: fails) | 24,734 | 4,392 | 6.8x | 58 / 188 | 1,647 | 4,500 | 0% |
 | Alpha Forex Capital 1-Phase 🆕 ⛔ payout-risk warning signs, not recommended | CFD | 39,418 | 25,767 | 3,294 | 12x | 69 / 190 | 1,098 | 4,207 | 2% |
-| **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $8.4K if $8/lot; EAs allowed on all its own pages) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
+| **AIFO 2-Step** 🆕 ⚠ on hold (commission unread; $17.3K at $2/lot, $4.7K at $8/lot; EAs allowed on all its own pages) | CFD | 25,941 | 14,485 | 3,143 | 8.8x | 106 / 213 (slow) | 898 | 2,075 | 19% |
 | **FXIFY Pay Later 1-Step** 🆕 (22 Dec; **$5 to start**, $569 only if you pass) | CFD | 12,384 | 5,389 | 2,296 | 5.4x | 107 / 229 | 579 | 3,800 | 16% |
-| **Audacity Ability One 100K** 🆕 ⚠ on hold: $10/lot commission (you found) makes it lose money unless its US100 lot is $10 per point | CFD | 15,694 at $0 (**−164 at $10 per $1-point lot; 13,923 if the lot is $10/point**) | 13,604 | 4,392 | 3.6x | 106 / 198 | 1,647 | 8,927 | 21% |
+| **Audacity Ability One 100K** 🆕 ⚠ on hold: $10/lot commission (you found) makes it lose money unless its US100 lot is $10 per point | CFD | 15,694 at $0 (**−1,606 at $10 per $1-point lot; 13,923 if the lot is $10/point**) | 13,604 | 4,392 | 3.6x | 106 / 198 | 1,647 | 8,927 | 21% |
 | Blueberry 1-Step Classic 🆕 (22 Dec) ⚠ bot must be self-built and approved by its support first | CFD | 11,436 | 10,881 | 5,445 | 2.1x | 114 / 229 | 1,815 | 2,884 | 18% |
 | Finotive 1-Phase ⬇ | CFD | 23,599 | 17,389 | 5,850 | 4.0x | 63 / 179 | 1,300 | 2,285 | 0% |
 | Funded Squad 1-Step Lite ⬇ | CFD | 6,418 | 7,884 | 8,019 | 0.8x | 66 / 174 | 2,187 | 1,900 | 3% |
@@ -52,7 +52,25 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order: Finotive Pro, FundingPips (least cash), Finotive 1-Phase, WSFunded (one account); optional extra: FXIFY Pay Later ($5 per try). Don't buy FunderPro (out) or Hola (rules unreadable; the audit's version makes it ~$4K/yr).**
+**Buy, in order (changed 23 Dec): FundingPips first. It is the only CFD firm whose own page says US100 has no commission. Finotive Pro, Finotive 1-Phase and WSFunded: hold until US100 commission is read in their MT5; their "$0" comes from a review site. Optional extra: FXIFY Pay Later ($5 per try). Don't buy FunderPro (out) or Hola (rules unreadable).**
+
+**What commission does ($/yr 2024-26 on real ticks; $ per lot round trip, where one lot = $1 per index point):**
+
+| Firm | $0 | $2 | $5 | $8 | $10 | Commission known? |
+|---|---|---|---|---|---|---|
+| Venus | 50,308 | 40,402 | 26,183 | 17,497 | 13,341 | no |
+| Finotive 1-Phase Pro | 39,563 | 25,173 ❌ | 16,246 ❌ | 5,645 ❌ | −6,766 ❌ | review site says $0 |
+| CMC Direct | 29,971 | 20,943 | 9,021 ❌ | 8,430 ❌ | 7,052 ❌ | no |
+| **FundingPips** | **26,243** | 21,452 | 15,887 | 7,484 ❌ | 3,932 ❌ | **yes, $0 on its own page** |
+| AIFO | 25,941 | 17,292 | 9,565 ❌ | 4,724 ❌ | 4,611 ❌ | no |
+| WSFunded | 24,509 | 21,849 | 12,104 ❌ | 2,272 ❌ | 1,313 ❌ | review site says $0 |
+| Finotive 1-Phase | 23,599 | 20,935 | 12,661 | 10,304 ❌ | 6,273 ❌ | review site says $0 |
+| Audacity Ability One | 15,694 | 12,491 | 7,835 ❌ | 60 ❌ | −1,606 ❌ | review site says $10 |
+| FXIFY Pay Later | 12,384 | 9,260 ❌ | 6,203 ❌ | 5,086 ❌ | 479 ❌ | no |
+| Blueberry | 11,436 | 9,303 ❌ | 4,038 ❌ | −366 ❌ | −831 ❌ | no |
+
+❌ = under $10K/yr, or under 2x the cash needed. If a lot is $10 per point, divide the commission by 10 first. Weak years are hit harder: at $5 almost every firm loses money in 2016-20.
+**Mistake fixed 23 Dec:** earlier "$8/lot" and "$10/lot" figures forgot commission during the challenge, so they were too high. The $0 figures did not change.
 
 **How to read the columns**
 - **Most cash needed:** the deepest hole between 2021 and 2026.
@@ -80,7 +98,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   1:10 it is $5.8K: out for now. **Model fixes on the way** (both made old figures too high, no dashboard firm used
   them): funded "minimum days" now counts only +0.5% days where a firm says so; 09:50-entry programs traded nothing on
   real ticks (FundingRock really ~$19.7K/yr but cTrader/TradeLocker only: out).
-- **Audacity Ability One: ON HOLD (23 Dec).** With the $10/lot index commission you found, it loses money if a US100 lot is $1 per point; it makes $13.9K/yr if a lot is $10 per point. Check MT5 → US100 → Specification (contract size). Earlier line: **passes at $0 commission (22 Dec, after you confirmed 1:100 index leverage):** $15.7K/yr on real ticks, $4.4K most cash, $549 per account; repeat run identical. Settings: risk 2% in the challenge, 0.5% once funded (that keeps every day under its 50% consistency rule). The Audacity 2-Step still fails (loses money in the 2013-15 check). Still to check on its site: is Malaysia allowed, and US100 commission. Two rule risks: it reviews trades that last 2 minutes or less (about 1 in 8 of the bot's trades stop out that fast), and its own-EA-only rule (the bot is yours, so it should be fine).
+- **Audacity Ability One: ON HOLD (23 Dec).** With the $10/lot index commission you found, it loses money (−$1.6K/yr) if a US100 lot is $1 per point; it makes $13.9K/yr if a lot is $10 per point. Check MT5 → US100 → Specification (contract size). Earlier line: **passes at $0 commission (22 Dec, after you confirmed 1:100 index leverage):** $15.7K/yr on real ticks, $4.4K most cash, $549 per account; repeat run identical. Settings: risk 2% in the challenge, 0.5% once funded (that keeps every day under its 50% consistency rule). The Audacity 2-Step still fails (loses money in the 2013-15 check). Still to check on its site: is Malaysia allowed, and US100 commission. Two rule risks: it reviews trades that last 2 minutes or less (about 1 in 8 of the bot's trades stop out that fast), and its own-EA-only rule (the bot is yours, so it should be fine).
 - **Rescue round 3 (22 Dec, "make the failed firms work"): no new pass** before your leverage answer. Tried (1) a consistency guard: the bot stops taking profit for the day at the share a firm's consistency rule allows. It only helps Audacity Ability One: $13.6K/yr on $3.3K cash IF Audacity's index leverage is 1:20+, $9.3K at 1:10 (just under the bar); see question 5. Foxx, NextGen, Propify, XPIPS and The Prop Trade still fail. (2) Firms on other platforms: Paid To Trade (MT5, but bots need written permission) $7.8K, Gemscend $6.3K, ATS $4.9K, Axiqon fails: their 1:10 index leverage keeps the position too small. Funded Room (bans trading the same market at other firms), AI Prop (hidden Trustpilot) and Match-Trader firms are out. Not worth porting the bot to cTrader for these.
 - New CFD firms, round 5 **done (22 Dec)**: 19 firms never seen before. **No new pass.** Closest: TenTrade Instant 100K ($3,200, no challenge) makes $13.2K/yr but needs $7.8K cash, too much for what it earns; Shark Funded $11.5K only if its index leverage is 1:30 (unpublished; $7.1K at 1:10); The Prop Trade ($9.99 pay-after-pass) $7.3K. Out: EZE (bots banned), Eightcap (rules unreadable), Now Trade (own platform, weak), 3 on consistency rules (see 4_WHAT_FAILED).
 - New CFD firms, round 4 **done (22 Dec)**: 33 firms never seen before. No clean new pass. Alpha Forex Capital prices at
@@ -134,7 +152,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
   WSFunded 40,985 -> **38,572**, Finotive Pro 37,553 -> **32,589**. Six CFD accounts: $185K/yr (2024-26) at the time;
   **superseded 22 Dec by the second audit (four accounts $113.9K)**. The strategy itself held on the unseen years
   (+0.14 R per trade, every year positive).
-- New firm: AIFO 2-Step, re-run on the audited model: $25.9K/yr if indices are commission-free, $8.4K (fail) at $8/lot.
+- New firm: AIFO 2-Step, re-run on the audited model: $25.9K/yr if indices are commission-free, $4.7K (fail) at $8/lot.
   Checked (your check + its pages): no consistency rule, 1:50 leverage (same result as 1:20), one account only, no EA fee,
   Malaysia/VPN fine, 22-point rules check 0 unknown. **Only open fact: US100 commission** (free-trial MT5 → Specification).
 
@@ -304,13 +322,13 @@ Earlier checks already passed:
 
 1. **Choose the first firm.**
    - Options after the 22 Dec audit (2024-26, US100 trades as the bot takes them, official rules):
-     - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash. Finotive 1-Phase is $23.6K on $5.9K. 65% off with
+     - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash **only if US100 has no commission (not confirmed)**. Finotive 1-Phase is $23.6K on $5.9K. 65% off with
        HOLIDAY65 until 23 Dec; profitable-day and strike rules now modelled.
      - **FundingPips Flex:** $26.2K on only $2.7K.
      - **WSFunded Ultra:** $24.5K on $11.1K, one account only (official rules: 4 days per phase, first payout
        after 15 days, then every 10).
      - ~~FunderPro Classic~~: out ($7/lot index commission, official).
-     - **Venus Funded 1-Step 100K (new, 22 Dec):** $50.3K/yr on $1.35K cash ($26.4K if $8/lot), $450. Highest $/yr per
+     - **Venus Funded 1-Step 100K (new, 22 Dec):** $50.3K/yr on $1.35K cash ($17.5K if $8/lot), $450. Highest $/yr per
        dollar of cash, but young firm (2024), jurisdiction undisclosed: one account only to start.
      - **CMC Funded Direct 100K (new, 22 Dec):** $29.5K/yr on $4.8K, first payout ~58 days. Not buyable yet: the bot has
        to be rewritten for its Trader API first. Open: is Malaysia on its country list, and the US 100 (NDAQ100.cmc)
@@ -321,9 +339,9 @@ Earlier checks already passed:
    - **Checks only Jx can do (one batch, 22 Dec), with what each is worth:**
      | Firm | What to look at | Why |
      |---|---|---|
-     | CMC Funded | Free trial / sign-up: is Malaysia in the country list? US100 commission (symbol may be US100cash) | $29.5K/yr if allowed and $0; $13.6K (fails) at $8/lot |
-     | AIFO | Free-trial MT5: Market Watch → US100 → Specification → commission | $25.9K/yr at $0; out at $8/lot |
-     | Venus Funded | Free trial or checkout MT5: US100 commission; any VPS/VPN rule in its terms | $50.3K at $0, $26.4K at $8/lot (passes either way) |
+     | CMC Funded | Free trial / sign-up: is Malaysia in the country list? US100 commission (symbol may be US100cash) | $30.0K/yr if allowed and $0; fails at $5/lot or more |
+     | AIFO | Free-trial MT5: Market Watch → US100 → Specification → commission | $25.9K/yr at $0; out at $5/lot or more |
+     | Venus Funded | Free trial or checkout MT5: US100 commission; any VPS/VPN rule in its terms | $50.3K at $0, $17.5K at $8/lot (passes either way) |
      | Hyper Funding | Only if thehyperfunding.com loads for you (it showed "deployment paused" on 22 Dec): EA rule, 2-Step 100K rules, indices leverage | $25K/yr on paper at $399 (third-party rules) |
      | Trio | 100K price, targets, loss limits | unknown: priced same day |
      Full list: [`5_QUESTIONS_TO_CHECK.md`](5_QUESTIONS_TO_CHECK.md). An outside review of the 26 unreadable firms (22 Dec) settled

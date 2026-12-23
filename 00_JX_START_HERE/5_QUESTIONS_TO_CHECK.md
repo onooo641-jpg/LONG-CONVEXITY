@@ -1,4 +1,4 @@
-# Questions only Jx can check (updated 22 Dec 2026, after the third outside review)
+# Questions only Jx can check (updated 23 Dec 2026)
 
 A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
@@ -6,9 +6,11 @@ A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Au
 
 | # | Firm | Where | What to look at | What it's worth |
 |---|---|---|---|---|
-| 1 | **CMC Funded** (cmcmarketsfunded.com) | Sign-up country list; Match-Trader demo → **US100cash** → instrument info | 1. Is **Malaysia** allowed? 2. US100cash **commission** (per side or round trip) and contract size | $30.0K/yr (official $549 fee) if allowed and $0. Fails at $8/lot ($14.3K). Hint: its privacy policy says it runs support desks in Malaysia. |
-| 2 | **AIFO** (aifo.com) | Free-trial MT5: Market Watch → right-click **US100** → **Specification** | Commission line, contract size | $25.9K/yr at $0. Out at $8/lot. EAs: allowed on its EA page, homepage and rules page (the "automated means" line in its terms is about scraping the website). |
-| 3 | **Venus Funded** (venusfunded.com) | Free trial or MT5 after checkout (same steps) | 1. US100 commission 2. US100 margin/leverage | $50.3K/yr at $0, $26.4K at $8/lot. Passes either way. Run the bot on your own PC there (its rule: one household / one IP per trader). |
+| 0 | **Finotive** (finotivefunding.com), before buying any Finotive account | Cheapest One Step challenge ($2.5K, $14 with HOLIDAY65) → its MT5 → right-click **US100** → **Specification** | US100 commission and contract size | Finotive Pro $39.6K/yr and 1-Phase $23.6K at $0. Pro fails at $2/lot, 1-Phase at $8/lot. The "$0" is from a review site; its own terms mention an execution commission without saying which markets. |
+| 0 | **WSFunded** | MT5 after its cheapest account → same steps | US100 commission | $24.5K/yr at $0; fails at $5/lot. "$0" is from a review site |
+| 1 | **CMC Funded** (cmcmarketsfunded.com) | Sign-up country list; Match-Trader demo → **US100cash** → instrument info | 1. Is **Malaysia** allowed? 2. US100cash **commission** (per side or round trip) and contract size | $30.0K/yr (official $549 fee) if allowed and $0. Fails at $5/lot or more. Hint: its privacy policy says it runs support desks in Malaysia. |
+| 2 | **AIFO** (aifo.com) | Free-trial MT5: Market Watch → right-click **US100** → **Specification** | Commission line, contract size | $25.9K/yr at $0. Out at $5/lot or more. EAs: allowed on its EA page, homepage and rules page (the "automated means" line in its terms is about scraping the website). |
+| 3 | **Venus Funded** (venusfunded.com) | Free trial or MT5 after checkout (same steps) | 1. US100 commission 2. US100 margin/leverage | $50.3K/yr at $0, $17.5K at $8/lot. Passes either way. Run the bot on your own PC there (its rule: one household / one IP per trader). |
 
 | 4 | **FXIFY** Pay Later (fxify.com) | After the $5 sign-up: MT5 → US100 → **Specification** | US100 commission and leverage (we priced 1:10, $0 commission) | $12.4K/yr. Low priority: only $5 to start |
 | 5 | **Audacity** (audacity.capital) | Free trial or MT5 after checkout: Market Watch → right-click **US100** → **Specification**; and the restricted-country list | 1. **Contract size** (how many $ per 1 point per lot) 2. Commission shown there 3. Is Malaysia allowed | Leverage done (1:100). Commission $10/lot (third-party): if a lot is $1/point it loses money; if $10/point, $13.9K/yr. |

@@ -2751,3 +2751,8 @@ ATS $4.9K, Axiqon fail: 1:10 index leverage caps them. No port worth building. D
 - Addendum L (22 Dec): Jx confirmed Audacity indices 1:100. Ability One at sizing 40 passes: $15.7K/yr on ticks, $4.4K cash
   (repeat identical, gate 0 unknown). Open: Malaysia list, US100 commission. 2-Step still fails C2.
 - Addendum M (23 Dec): Audacity indices $10/lot (third-party). At $10 per $1/pt lot Ability One loses money; passes ($13.9K) only if the US100 contract is $10/pt. On hold for the MT5 contract size.
+
+## 2026-12-23 CFDCOMMFIX: commission was missing from the challenge phase
+`frames_lever` charged $/lot only on the funded frame (right for Hola/FunderPro, wrong default for the others). Fixed behind
+`CFDCOMM_EVAL=1`; $0 figures unchanged. Commission is the largest open risk in the CFD book: $2 per $1/pt lot already costs 10-36%
+of the $/yr and $5 turns 2016-20 negative nearly everywhere. Only FundingPips has an official $0. Buy order now FundingPips first.

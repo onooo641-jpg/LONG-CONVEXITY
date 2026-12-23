@@ -1,0 +1,11 @@
+CFDFIRMS4 Stage B: current engine (2024-26 tick replay, bot quote rule, plain entry, risk 1%, cost x1)
+
+  program                                   lev   2024-26   2021-23   2016-20 cash 24-26
+  AIFO 2-Step 100K                           20    17,292    19,531     1,681      4,490
+  AIFO 2-Step 100K                            4     2,429    11,395    -1,975      1,347   (context lev)
+
+First payout (context; starts every 2nd trading day 2024-01..2026-04, as CFDFINAL2): days median / 90%, fees paid by then (median), median 1st payout, share never paid
+  AIFO 2-Step 100K                           20   141   283   1,347   2,793    25%
+  AIFO 2-Step 100K                            4   167   313     898   3,437    28%
+
+Reference, same engine (CFDBOOK 2024-26 $/yr): Finotive 1-Phase Pro, Finotive 1-Phase, WSFunded Ultra, FunderPro 29,828, Hola Prime, FundingPips (see docs/jx_runs/cfdbook_20261221.txt)

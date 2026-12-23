@@ -1,0 +1,24 @@
+NOTE: FXIFY PNPL 1-Step 100K official lev4 buf2: Stage A choice OD600 f0.15 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FXIFY PNPL 1-Step 100K official lev4 buf4: Stage A choice OD600 f0.15 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FXIFY PNPL 1-Step 100K official lev4 buf6: Stage A choice ORB585 f0.2 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FXIFY PNPL 1-Step 100K official lev8 buf4: Stage A choice OD585 f0.1 k8 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: Blueberry 1-Step Classic 100K official lev8 pd: Stage A choice ORB585 f0.15 k6 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  FXIFY PNPL 1-Step 100K official lev4 buf2                  0.75%/0.50%       479     2,264      -310      4,048
+  FXIFY PNPL 1-Step 100K official lev4 buf4                  1.00%/0.50%      -151        90      -897      4,048
+  FXIFY PNPL 1-Step 100K official lev4 buf6                  0.75%/0.50%       217      -919    -1,004      4,043
+  FXIFY PNPL 1-Step 100K official lev8 buf2                  2.00%/0.75%     3,777    10,275    -4,050     11,540
+  FXIFY PNPL 1-Step 100K official lev8 buf4                  1.00%/0.75%     3,752     8,389    -3,011      9,818
+  FXIFY PNPL 1-Step 100K official lev8 buf6                  1.50%/0.75%     4,473      -703    -3,694      8,072
+  Blueberry 1-Step Classic 100K official lev8 pd             0.75%/0.75%      -831    -3,937   -18,960     12,100
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  FXIFY PNPL 1-Step 100K official lev4 buf2                    166   302   1,163   5,124    60%
+  FXIFY PNPL 1-Step 100K official lev4 buf4                    173   304   1,163   3,324    61%
+  FXIFY PNPL 1-Step 100K official lev4 buf6                    175   305   1,163   1,524    62%
+  FXIFY PNPL 1-Step 100K official lev8 buf2                    155   297   1,742   8,592    60%
+  FXIFY PNPL 1-Step 100K official lev8 buf4                    165   297   1,737   6,792    60%
+  FXIFY PNPL 1-Step 100K official lev8 buf6                    145   340   1,727   2,315    16%
+  Blueberry 1-Step Classic 100K official lev8 pd               170   292   3,630   4,298    60%

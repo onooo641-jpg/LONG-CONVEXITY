@@ -1,0 +1,26 @@
+CFDBOOK: six CFD accounts (current settings, 2024-26 tick replay with the bot's quote rule, cost x1) run together; cash = deepest hole of the merged fee/payout stream
+
+2021-26 (dashboard cash window)
+   WSFunded Ultra 2-Phase 100K                          $/yr   -6,866   cash alone  58,034
+   Finotive 1-Phase Pro 100K                            $/yr   -7,322   cash alone  52,271
+   Finotive 1-Phase 100K                                $/yr    4,949   cash alone  13,865
+   FundingPips 1-Step Flex 100K                         $/yr    5,508   cash alone   9,726
+   six accounts                                         $/yr   -3,731   cash: sum of single 133,896, together  95,134   (+ Funded Squad 8,019 if used)
+
+2024-26
+   WSFunded Ultra 2-Phase 100K                          $/yr    1,313   cash alone  26,450
+   Finotive 1-Phase Pro 100K                            $/yr   -6,766   cash alone  39,302
+   Finotive 1-Phase 100K                                $/yr    6,273   cash alone  12,350
+   FundingPips 1-Step Flex 100K                         $/yr    3,932   cash alone   7,326
+   six accounts                                         $/yr    4,751   cash: sum of single  85,428, together  77,730   (+ Funded Squad 8,019 if used)
+
+2016-20
+   WSFunded Ultra 2-Phase 100K                          $/yr  -25,276   cash alone 126,431
+   Finotive 1-Phase Pro 100K                            $/yr  -37,048   cash alone 185,316
+   Finotive 1-Phase 100K                                $/yr  -21,829   cash alone 109,189
+   FundingPips 1-Step Flex 100K                         $/yr  -19,204   cash alone  97,293
+   six accounts                                         $/yr -103,357   cash: sum of single 518,229, together 516,995   (+ Funded Squad 8,019 if used)
+
+All six started together on the 1st of each month 2021-01..2025-12 (60 starts), run to 2026-10-29:
+   cash together: median 77,730, 90th pct 86,636, worst 96,466 (start 2021-06-01)
+   sum of single-account cash: median 85,359, worst 133,896

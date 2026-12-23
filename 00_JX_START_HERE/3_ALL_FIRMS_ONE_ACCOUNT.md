@@ -6,16 +6,16 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 
 | Firm | Type | $/yr 2024-26 | Most cash needed 2021-26 | $/yr ÷ cash | Days to 1st payout (median) | Unlucky (90%) | Fees paid by then (median) | Typical 1st payout | Never paid by Oct-26 |
 |---|---|---|---|---|---|---|---|---|---|
-| Finotive 1-Phase Pro | CFD | 39,806 | 7,243 | 5.5x | 64 | 181 | 1,828 | 3,015 | 0% |
-| WSFunded Ultra (1 account max) | CFD | 37,646 | 5,246 | 7.2x | 73 | 218 | 1,058 | 2,125 | 0% |
-| Finotive 1-Phase | CFD | 36,102 | 5,903 | 6.1x | 62 | 174 | 1,300 | 3,040 | 0% |
-| FundingPips 1-Step Flex | CFD | 31,583 | 1,998 | 15.8x | 106 | 232 | 666 | 1,647 | 17% |
+| Finotive 1-Phase Pro (US100 commission unconfirmed; fails the bar at $2/lot) | CFD | 39,563 | 10,054 | 3.9x | 55 | 167 | 1,828 | 4,541 | 0% |
+| WSFunded Ultra (1 account max; US100 commission unconfirmed) | CFD | 24,509 | 11,109 | 2.2x | 60 | 182 | 1,587 | 2,529 | 0% |
+| Finotive 1-Phase (US100 commission unconfirmed) | CFD | 23,599 | 5,850 | 4.0x | 63 | 179 | 1,300 | 2,285 | 0% |
+| **FundingPips 1-Step Flex** ($0 US100 commission confirmed on its own page) | CFD | 26,243 | 2,664 | 9.9x | 65 | 212 | 1,332 | 3,066 | 0% |
 | FunderPro Classic | CFD | 29,233 | 6,468 | 4.5x | 76 | 203 | 1,078 | 2,028 | 0% |
-| Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $26.4K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
-| CMC Funded Direct 100K (new 22 Dec; needs Trader API bot port; commission unread, $13.6K if $8/lot) | CFD | 29,465 | 4,792 | 6.1x | | | | | |
-| AIFO 2-Step (re-run 22 Dec on audited model; on hold: index commission unread, $8.4K if $8/lot) | CFD | 25,941 | 3,143 | 8.8x | | | | | |
+| Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $17.5K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
+| CMC Funded Direct 100K (new 22 Dec; needs Trader API bot port; commission unread, fails at $5/lot) | CFD | 29,971 | 4,392 | 6.8x | | | | | |
+| AIFO 2-Step (re-run 22 Dec on audited model; on hold: index commission unread, $4.7K if $8/lot) | CFD | 25,941 | 3,143 | 8.8x | | | | | |
 | FXIFY Pay Later 1-Step (new 22 Dec, rescue round 2; $5 entry + $569 at pass; commission unread) | CFD | 12,384 | 2,296 | 5.4x | 107 | 229 | 579 | 3,800 | 16% |
-| Audacity Ability One 100K (ON HOLD: $10/lot commission; −$164/yr if US100 lot = $1/pt, $13.9K if $10/pt; Malaysia unread) | CFD | 15,694 at $0 | 4,392 | 3.6x | 106 | 198 | 1,647 | 8,927 | 21% |
+| Audacity Ability One 100K (ON HOLD: $10/lot commission; −$1.6K/yr if US100 lot = $1/pt, $13.9K if $10/pt; Malaysia unread) | CFD | 15,694 at $0 | 4,392 | 3.6x | 106 | 198 | 1,647 | 8,927 | 21% |
 | Blueberry 1-Step Classic (new 22 Dec, rescue round 2; bot must be self-built + approved) | CFD | 11,436 | 5,445 | 2.1x | 114 | 229 | 1,815 | 2,884 | 18% |
 | Hola Prime 1-Step Fly | CFD | 29,080 | 3,352 | 8.7x | 54 | 170 | 958 | 2,826 | 0% |
 | Funded Squad 1-Step Lite | CFD | 20,220 | 10,935 | 1.8x | 92 | 198 | 2,916 | 9,730 | 3% |
