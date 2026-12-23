@@ -27,11 +27,21 @@ PROG = {
     "Propr Classic 2-Step 100K": (1e5, 749., (.05, .10), .08, .05, 1, .8, "od"),
     "CFT 2-Phase 100K": (1e5, 660., (.08, .05), .10, .05, 0, .8, "ev30"), "CFT 1-Phase Pro 100K": (1e5, 689., (.12,), .05, .03, 0, .8, "ev10")}
 PROG["Vanta 60/40 100K"] = (1e5, 549., (.10,), .05, .03, 0, .6, "van")
-PAY = {"van": ((7, 0., 0),), "od": ((0, .02, 0), (0, .05, 0)), "ev30": ((30, 0., 0),), "ev10": ((10, 0., 7), (30, 0., 0))}
+PS = os.environ.get("PERPSET", "")
+if PS:                                          # OTHERTYPES (docs/PREREG_OTHERTYPES_20261223.md)
+    PROG = {
+        "Velotrade 2-Step 100K": (1e5, 769., (.10, .05), .10, .05, 0, .8, "ev14"), "Velotrade 1-Step 100K": (1e5, 1075., (.10,), .07, .04, 0, .8, "ev14"),
+        "Velotrade PRO 200K": (2e5, 1114., (.10,), .03, .03, 0, .8, "ev14"),
+        "DojiFunded 2-Step 100K": (1e5, 805., (.10, .05), .08, .05, 0, .8, "od"), "DojiFunded 1-Step 100K": (1e5, 899., (.10,), .06, .03, 0, .8, "od"),
+        "TradoVault 2-Step 100K": (1e5, 700., (.08, .05), .08, .05, 0, .7, "ev7"), "TradoVault 1-Step 100K": (1e5, 700., (.10,), .06, .03, 0, .7, "ev7")}
+PAY = {"van": ((7, 0., 0),), "ev14": ((14, 0., 5),), "ev7": ((7, 0., 5),), "od": ((0, .02, 0), (0, .05, 0)), "ev30": ((30, 0., 0),), "ev10": ((10, 0., 7), (30, 0., 0))}
 
 
 def costlev(n, mk):
     idx, cry = mk in ("NQ", "ES"), mk in ("BTC", "ETH", "PAIR")   # gold and PAXG: neither
+    if n.startswith(("Velotrade", "DojiFunded", "TradoVault")):
+        c = {"V": (4e-4, 6e-4), "D": (5.3e-4, 12e-4), "T": (2.5e-4, 10e-4)}[n[0]]
+        return (c[1] if cry else c[0]), (10. if cry else 20.)
     if n.startswith("Vanta"):
         return (7.5e-4 if cry else 2.5e-4), (10. if cry else 8. if idx else 6.)
     if n.startswith("CFT"):
@@ -355,7 +365,7 @@ def main():
     print(f"CFDOTHER2 {MK}: {len(b):,} five-minute bars {b.ts.iloc[0]:%Y-%m-%d}..{b.ts.iloc[-1]:%Y-%m-%d}; {len(jobs):,} settings x risk cells x {len(PROG)} programs", flush=True)
     with mp.get_context("fork").Pool(int(os.environ.get("NPROC", 4))) as p:
         R = dict(p.imap_unordered(job, jobs, chunksize=32))
-    pickle.dump(R, open(f"data/cache/cfdother2_{MK}.pkl", "wb"))
+    pickle.dump(R, open(f"data/cache/cfdother2_{MK}{PS}.pkl", "wb"))
     for n in PROG:
         rk = sorted(R, key=lambda a: (-round(R[a][n][0], 4), a))[:20]
         a, (sc, ce, _) = rk[0], R[rk[0]][n]
