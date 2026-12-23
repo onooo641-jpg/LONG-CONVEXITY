@@ -1,0 +1,4 @@
+CFDOTHER2 NQ: 799,543 five-minute bars 2015-06-01..2026-10-27; 9,660 settings x risk cells x 3 programs
+  HyroTrader 2-Step 200K     DRIVE0930+120 f0.35 k20 10d risk 1.0%/1.0% pay (14, 0.0, 5) | score 2,253 | 24-26 -4,985 21-23 5,529 early 9,536 | cash 15,504 ratio -0.3 bought 19 payouts 1 | 2x cost -8,239 | top-20 median -2,918 | fail C1,C3,C4
+  E8 One perps dd10 100K     LONG f0.2 k5 10d risk 1.5%/1.0% pay (0, 0.02, 0) | score 8,867 | 24-26 3,397 21-23 11,569 early 16,558 | cash 16,322 ratio 0.2 bought 62 payouts 13 | 2x cost -1,509 | top-20 median 4,132 | fail C1,C3,C4
+  E8 One perps dd14 100K     LONG f0.2 k5 10d risk 1.5%/1.0% pay (0, 0.02, 0) | score 10,841 | 24-26 3,916 21-23 10,841 early 14,414 | cash 11,224 ratio 0.3 bought 34 payouts 9 | 2x cost -879 | top-20 median 4,446 | fail C1,C3,C4

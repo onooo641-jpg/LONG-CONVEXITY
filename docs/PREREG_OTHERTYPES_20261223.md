@@ -40,3 +40,19 @@ Small candidate = 2024-26 >= $10K/yr, >= 1x cash, positive at 2x cost, both olde
 Same search, choice windows and pass bar C1-C4; kill-only. HyroTrader has no index, so only BTC, ETH and the pair count for it.
 Also at the desk: MyFundedCapital OUT (own terminal, no trading API, EAs only by agreement); PropW OUT (1:5 leverage, API unread, published complaint of a Malaysian account frozen at $6K profit); Thaurus Guru, Maven, Sure Leverage Pay Later OUT (bots banned); FTUK Flex OUT (earlier read: no bots; terms conflict);
 BrightFunded free $1K: one per person, 10% target on $1,000, so at most about $100 a payout: too small. Free monthly competitions (FundedNext, Goat, FundedFast, OneStopProp): prizes to the top 10-20 of thousands; no edge measured, not a business.
+
+## Result D (23 Dec)
+HyroTrader fails everywhere (best ETH $3,114/yr). **E8 One perps passes stage 1 on ETH (10% drawdown: $18,675 on $3,904) and on BTC+ETH (10%: $14,069 on $3,416; 14%: $19,852 on $2,440)** with assumed price, cost and simplified payout rules. Stage 1 is not a pass.
+
+## Addendum E (written before running): E8 perps, exact rules, second replay
+Read since (E8 help pages saved in data/public, plus search extracts of help.e8markets.com and the configurator): Malaysia is not on the restricted list for Classic + Perpetuals; own EAs allowed ("one strategy per user"); the E8 Terminal gives API keys and an MCP server (third-party reviews); fee 0.03% a side crypto, 0.005% a side indices; BTC, ETH and indices 1:15.
+| Program 100K | Fee (list; 50% promo running) | Target | Drawdown | Daily | Payout |
+|---|---|---|---|---|---|
+| One dd6 | $488 | 9% | 6%, rises with highest closed balance, stops at start | 4% of start below day-start balance | on demand; best day <= 40% of the profit since the last payout; amount > half the daily limit; 80%; **the loss level does not move back after a payout**, so a buffer must stay |
+| One dd10 / dd14 | $680 / $870 (scaled from the $5K price list $48 / $68 / $87) | 15% / 21% | 10% / 14% same type | 6.6% / 9.2% | same |
+| Pro | $488 | 8% | 8% static; to the start after the first payout | 2.5% | only 2% profit per day counts (both stages); half of the profit once >= 1%; 80% |
+| Classic v2 50K | $405 | 8% | 5% static, never moves | 2% | full profit from $100, daily; 80% |
+Costs: crypto 0.06% + 2 bp slippage = 8 bp round trip; Nasdaq perp 1 bp + 2 bp = 3 bp; funding 3 bp of notional per day held, always paid. Worst open loss of a trade is checked against both the day's limit (from the lower of day-start and entry balance) and the loss level. Days = UTC.
+Search: DRIVE signals (all anchors and lengths of CFDOTHER2), both directions, stop 0.1 / 0.2 / 0.35 x daily range, targets 3 / 5 / 8 / 20, held to 6.5 h or 1 day; risk 0.5 / 1 / 1.5% per trade each stage (their policy may impose 1%); buffer kept after a payout 2 / 4 / 6%.
+Markets ETH, BTC, BTC+ETH, NQ. Choice on 2018-20 and 2021-23 (NQ 2016-20) by the same score; **pass bar C1-C4 unchanged** plus C5: beats a same-entry coin flip at the 95th percentile (200 runs), plus C6: still >= $10K/yr with risk capped at 1%.
+Known when: entries use closed bars; payout uses the closed balance after a trade. 2024-26 results of related ETH cells were seen in stage 1, so a pass here still needs a forward record.

@@ -1,0 +1,4 @@
+CFDOTHER2 BTC: 965,641 five-minute bars 2017-08-17..2026-10-27; 14,700 settings x risk cells x 3 programs
+  HyroTrader 2-Step 200K     DRIVE0000u+60 fade f0.35 k20 1d risk 1.5%/1.0% pay (14, 0.0, 5) | score 41,214 | 24-26 2,941 21-23 41,214 early 41,385 | cash 10,659 ratio 0.3 bought 24 payouts 3 | 2x cost -7,684 | top-20 median 70 | fail C1,C3,C4
+  E8 One perps dd10 100K     DRIVE0000u+5 fade f0.2 k5 10d risk 1.5%/1.5% pay (0, 0.02, 0) | score 29,429 | 24-26 -1,762 21-23 31,311 early 29,429 | cash 28,536 ratio -0.1 bought 97 payouts 10 | 2x cost -3,474 | top-20 median 9,757 | fail C1,C3,C4
+  E8 One perps dd14 100K     DRIVE0000u+120 fade f0.1 k8 3d risk 1.5%/1.5% pay (0, 0.02, 0) | score 52,586 | 24-26 18,192 21-23 53,094 early 52,586 | cash 9,272 ratio 2.0 bought 96 payouts 14 | 2x cost 14,037 | top-20 median 14,808 | fail C1

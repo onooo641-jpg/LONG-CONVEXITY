@@ -1,0 +1,4 @@
+CFDOTHER2 ETH: 965,641 five-minute bars 2017-08-17..2026-10-27; 14,700 settings x risk cells x 3 programs
+  HyroTrader 2-Step 200K     DRIVE0000u+60 fade f0.2 k20 1d risk 0.5%/1.5% pay (14, 0.0, 5) | score 65,886 | 24-26 3,114 21-23 65,886 early 88,201 | cash 4,845 ratio 0.6 bought 8 payouts 3 | 2x cost -3,433 | top-20 median 14,039 | fail C1,C3
+  E8 One perps dd10 100K     DRIVE0000u+60 fade f0.35 k5 1d risk 1.5%/1.0% pay (0, 0.02, 0) | score 41,587 | 24-26 18,675 21-23 48,563 early 41,587 | cash 3,904 ratio 4.8 bought 25 payouts 24 | 2x cost 10,409 | top-20 median 19,212 | PASS stage 1
+  E8 One perps dd14 100K     MOM60 fade f0.1 k8 0.27d risk 1.5%/1.5% pay (0, 0.02, 0) | score 55,580 | 24-26 11,389 21-23 55,580 early 55,997 | cash 15,128 ratio 0.8 bought 60 payouts 12 | 2x cost -996 | top-20 median 22,678 | fail C1,C3
