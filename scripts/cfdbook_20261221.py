@@ -66,6 +66,8 @@ def acct(n):
         # ($14 round trip) on a $1-per-point lot.
         BO.COMM["FunderPro Classic 100K"] = 1.0
         BO.COMM_USD["FunderPro Classic 100K"] = float(os.environ.get("FP_USD", 14.0))
+    if os.environ.get("CFDBOOK_COMM"):          # CFDCOMMFIX: commission context, $ per $1/pt lot round trip
+        BO.COMM[n], BO.COMM_USD[n] = 1.0, float(os.environ["CFDBOOK_COMM"])
     if "hola" in CTX4:
         BO.LEV_EF[BO.HOLA] = (20, 10)          # audit claim: funded index leverage 1:10
     e, H = (NOW if "A" in AUD4 else Q.AFTER)[n]

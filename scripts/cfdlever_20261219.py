@@ -287,6 +287,8 @@ def frames_lever(n, er, orb, cm, ticks):
         recs = CI.days(c, (fam, f, k), h2, False)
         tf = BO.comm(frame_mm(recs, rules, lf, rf, cm), recs, rules, lf, rf, cv, BO.COMM_USD.get(n, 8.0))
         te = frame_mm(recs, rules, le, er, cm)
+        if os.environ.get("CFDCOMM_EVAL"):          # CFDCOMMFIX (23 Dec): commission in the challenge phase too
+            te = BO.comm(te, recs, rules, le, er, cv, BO.COMM_USD.get(n, 8.0))
         return tf, te, rules
     T, how = orb.split()
     rs = 1.0 if how == "full" else 0.5
