@@ -26,7 +26,9 @@ P = {
     "TradeFundrr Options 25K": ("o", 599, 99, 1, 149, 1250, 2, 2, 3000, 1000, BIG, BIG, 5, 250, .3, 5, 250, .3, 1250, .5, 7, 1000, 1000, 1000, 2500, 25000, 2.5e4, .015),
     "Strix Options 100K": ("o", 569, 0, 0, 149, 12000, 2, 2, 6000, BIG, BIG, BIG, 0, 0, 1., 8, 200, 1., 4000, .5, 7, 2000, 4000, 6000, 10000, BIG, 1e5, .015),
     "OptionsFunding Growth 100K": ("o", 0, 549, 0, 149, 12000, 2, 2, 6000, BIG, BIG, BIG, 0, 0, 1., 8, 200, 1., 4000, .5, 7, 2000, 3000, 4500, 6000, BIG, 1e5, .015),
-    "OptionsFunding Express 100K": ("o", 0, 429, 0, 149, 10000, 1, 1, 5000, BIG, BIG, BIG, 0, 0, 1., 8, 200, 1., 4000, .5, 7, 2000, 4000, 6000, 10000, BIG, 1e5, .015)}
+    "OptionsFunding Express 100K": ("o", 0, 429, 0, 149, 10000, 1, 1, 5000, BIG, BIG, BIG, 0, 0, 1., 8, 200, 1., 4000, .5, 7, 2000, 4000, 6000, 10000, BIG, 1e5, .015),
+    "TradeFundrr Express Stocks 100K": ("s", 1499, 99, 1, 1499, 0, 2, 2, 3000, 1000, BIG, BIG, 0, 0, 1., 5, 250, .3, 1250, .5, 7, 1000, 1000, 1000, 2500, 25000, 3e5, 2e-4),
+    "TradeFundrr Express Options 25K": ("o", 1499, 99, 1, 1499, 0, 2, 2, 3000, 1000, BIG, BIG, 0, 0, 1., 5, 250, .3, 1250, .5, 7, 1000, 1000, 1000, 2500, 25000, 2.5e4, .015)}
 RK, KEEP = (.05, .1, .15, .2, .3, .5), (.25, .5, 1.)
 OSTOP, OTGT = (.3, .5, 1.), (.5, 1., 2., 4.)
 _G = {}
@@ -97,7 +99,7 @@ def sim(tr, lo, hi, p, er, rf, keep, cm, res):
             cap = c1 if npay == 0 else c2 if npay == 1 else c3 if npay == 2 else c4
             w = min(sh * bal, cap, bal - max(fl, 0.0 if (df > 0 or npay > 0) else -dd) - keep * dd, life - gross)
             if w >= 100:
-                cash += .8 * w
+                cash += .8 * w + (act if tgt == 0 and npay == 0 else 0.0)      # Express: signup fee returned with the first payout
                 gross += w
                 bal -= w
                 npay += 1

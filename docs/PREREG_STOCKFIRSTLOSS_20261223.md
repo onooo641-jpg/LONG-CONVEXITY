@@ -51,3 +51,6 @@ The first pass looked at one firm per type (Jx: "sloppy", correct). Desk list no
 - **Option plans**: buy a same-day at-the-money call or put on NQ/ES/RTY by the same signals. Price = normal model with the remaining day's expected movement (20-day realised, time-of-day profile), marked up 5%. Cost 1.5% of
   premium round trip (stress 3%). Exit at -30/-50/-100% or +50/100/200/400% of premium, else 15:49. **No real option quotes: kill-only, a pass would need real quotes.**
 - Risk per trade 5/10/15/20/30/50% of the max loss, challenge and funded separately; kept buffer 25/50/100% of the max loss. Choice and pass rules unchanged.
+
+## Addendum B (written before its run): TradeFundrr Express (no evaluation)
+Stocks 100K and Options 25K at $1,499 + $99/month, funded from day one, the $1,499 returned with the first payout, all else as its Growth plan's funded rules. Same grid, choice and pass rules.
