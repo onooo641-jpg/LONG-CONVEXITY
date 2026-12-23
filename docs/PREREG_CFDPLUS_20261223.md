@@ -36,3 +36,7 @@ Bars overstate fills against ticks; Part A therefore compares bars with bars. Re
 ## Addendum 1 (23 Dec, after Part B/C's first run, before this one)
 Blueberry Prime 100K at sizing 8 passed with every reset policy; "funded reset" is best on 2016-23 (+1). Added: the same account at $200K ($1,462; resets $1,023 / $1,462 / $2,924), same bar,
 resets none and funded; first-payout statistics (information only) for Prime and Flex with the funded reset. FTMO Instant buffer variants (0/5/10%) were added while coding, before any result.
+
+## Addendum 2 (23 Dec): correction before any verdict on Prime
+The first run let Prime's profitable days carry from one 14-day cycle to the next. The help page says they do not. The count now restarts at every review, paid or not; the first figures for Prime are void.
+Prime also gets a second replay written from the rules page without the shared engine; it must agree within 5%.
