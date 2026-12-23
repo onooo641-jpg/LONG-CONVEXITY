@@ -1,0 +1,8 @@
+CFDOTHER2 NQ: 799,543 five-minute bars 2015-06-01..2026-10-27; 8,820 settings x risk cells x 7 programs
+  Propr Max 50K              DRIVE0930+15 f0.1 k20 0.27d risk 1.5%/1.5% pay (0, 0.05, 0) | score 6,359 | 24-26 -323 21-23 6,359 early 6,520 | cash 14,850 ratio -0.0 bought 135 payouts 18 | 2x cost -12,460 | top-20 median 1,115 | fail C1,C3,C4
+  Propr Classic 1-Step 100K  DRIVE1800+30 f0.5 k20 30d risk 0.5%/1.0% pay (0, 0.02, 0) | score 2,498 | 24-26 -2,123 21-23 2,498 early 4,106 | cash 5,994 ratio -0.4 bought 6 payouts 0 | 2x cost -3,185 | top-20 median -2,130 | fail C1,C3,C4
+  Propr Turbo 100K           DRIVE0930+60 f0.75 k20 10d risk 1.0%/1.0% pay (0, 0.05, 0) | score 867 | 24-26 -2,394 21-23 867 early 2,575 | cash 8,550 ratio -0.3 bought 24 payouts 1 | 2x cost -4,304 | top-20 median -1,937 | fail C1,C3,C4
+  Propr Pro 100K             DRIVE0930+60 f0.75 k8 10d risk 1.0%/1.0% pay (0, 0.05, 0) | score 1,697 | 24-26 -3,467 21-23 2,804 early 1,697 | cash 9,786 ratio -0.4 bought 14 payouts 0 | 2x cost -3,962 | top-20 median -1,981 | fail C1,C3,C4
+  Propr Classic 2-Step 100K  LONG f1.0 k5 10d risk 1.5%/1.5% pay (0, 0.02, 0) | score -241 | 24-26 -4,246 21-23 -141 early -241 | cash 11,984 ratio -0.4 bought 16 payouts 0 | 2x cost -5,307 | top-20 median -531 | fail C1,C2,C3,C4
+  CFT 2-Phase 100K           DRIVE0930+120 f0.1 k8 10d risk 1.5%/1.5% pay (30, 0.0, 0) | score 25,896 | 24-26 6,602 21-23 44,724 early 25,896 | cash 26,400 ratio 0.3 bought 74 payouts 2 | 2x cost 1,618 | top-20 median 2,676 | fail C1,C4
+  CFT 1-Phase Pro 100K       DRIVE0930+60 f0.1 k8 1d risk 1.0%/1.5% pay (10, 0.0, 7) | score 9,072 | 24-26 9,394 21-23 9,072 early 9,331 | cash 24,115 ratio 0.4 bought 68 payouts 5 | 2x cost -7,448 | top-20 median 689 | fail C1,C3,C4

@@ -41,3 +41,11 @@ A pass here goes to Stage 2: a separately written replay on 1-minute bars, then 
 The "3 worst fresh calendar years" score is degenerate here: a setting that hardly trades loses only one fee a year and wins the ranking (Propr Classic chose 2 accounts in
 three years, score -$1,000). New score: **the smaller of the two continuous $/yr figures, 2016-20 and 2021-23**. All else unchanged. The degenerate cells' 2024-26 figures were seen;
 the new choice still uses only 2016-23. First run kept: `docs/jx_runs/cfdother2_NQ_20261223_v1.txt`.
+
+## Amendment 2 (after seeing the first four markets, `docs/jx_runs/cfdother2_{NQ,ES,BTC,ETH}_20261223.txt`)
+All 28 cells failed. The ETH Propr cells earn $32-48K/yr in 2024-26 but at $/yr / cash 0.9-1.3 with ~85 accounts a year: the score ignored cash. Changes:
+- Score = smaller of the two choice windows of $/yr x min(1, ($/yr / cash) / 2), the pass bar itself.
+- Drive anchors 08:00 and 16:00 UTC (perp funding times) for crypto, and a 240-minute drive. New market PAIR: the same drive signal on BTC and ETH together, half risk each,
+  worst losses added, holds up to 3 days. New program: Vanta 60/40 100K (crypto cost 3 bp a side + 1.5 bp spread, leverage 10; Grow model of CFDOTHER, Pro not credited).
+- **Limit on the evidence:** 2024-26 results of related ETH cells have now been seen, so a 2024-26 pass on crypto is weaker proof than planned. A Stage 1 pass must also hold in
+  2024, 2025 and 2026 separately at Stage 2 (each year's $/yr reported, 2 of 3 positive) and on forward days after 28 Oct 2026 (Binance data to 30 Nov) with positive mean net R.

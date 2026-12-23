@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 from numba import njit
 
-MK = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("NQ", "ES", "BTC", "ETH", "XAU") else os.environ.get("MK", "NQ")
+MK = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("NQ", "ES", "BTC", "ETH", "XAU", "PAIR") else os.environ.get("MK", "NQ")
 END = pd.Timestamp("2026-10-28", tz="UTC")
 FS, KS = (.1, .2, .35, .5, .75, 1., 1.5), (1., 2., 3., 5., 8., 20.)
 HOLD = (390, 1440, 4320, 14400, 43200)          # minutes
@@ -26,11 +26,14 @@ PROG = {
     "Propr Turbo 100K": (1e5, 450., (.09,), .03, .03, 0, .8, "od"), "Propr Pro 100K": (1e5, 699., (.12,), .05, .03, 0, .8, "od"),
     "Propr Classic 2-Step 100K": (1e5, 749., (.05, .10), .08, .05, 1, .8, "od"),
     "CFT 2-Phase 100K": (1e5, 660., (.08, .05), .10, .05, 0, .8, "ev30"), "CFT 1-Phase Pro 100K": (1e5, 689., (.12,), .05, .03, 0, .8, "ev10")}
-PAY = {"od": ((0, .02, 0), (0, .05, 0)), "ev30": ((30, 0., 0),), "ev10": ((10, 0., 7), (30, 0., 0))}
+PROG["Vanta 60/40 100K"] = (1e5, 549., (.10,), .05, .03, 0, .6, "van")
+PAY = {"van": ((7, 0., 0),), "od": ((0, .02, 0), (0, .05, 0)), "ev30": ((30, 0., 0),), "ev10": ((10, 0., 7), (30, 0., 0))}
 
 
 def costlev(n, mk):
-    idx, cry = mk in ("NQ", "ES"), mk in ("BTC", "ETH")
+    idx, cry = mk in ("NQ", "ES"), mk in ("BTC", "ETH", "PAIR")
+    if n.startswith("Vanta"):
+        return (7.5e-4 if cry else 2.5e-4), (10. if cry else 8. if idx else 6.)
     if n.startswith("CFT"):
         return (7.5e-4 if cry else 2.5e-4), 20.
     if n.startswith("Propr Max"):
@@ -73,10 +76,10 @@ def signals(b, mk):
     out = {}
     um = (b.ts.dt.hour * 60 + b.ts.dt.minute).to_numpy()
     ud = b.ts.dt.normalize().dt.tz_localize(None).to_numpy().astype("datetime64[D]").astype(int)
-    anchors = [("0930", mn, day, 570), ("0000u", um, ud, 0) if mk in ("BTC", "ETH") else ("1800", mn, day, 1080)]
+    anchors = [("0930", mn, day, 570)] + ([("0000u", um, ud, 0), ("0800u", um, ud, 480), ("1600u", um, ud, 960)] if mk in ("BTC", "ETH") else [("1800", mn, day, 1080)])
     for nm, mm, dd, A in anchors:
         st = np.flatnonzero(mm == A)
-        for T in (5, 15, 30, 60, 120):
+        for T in (5, 15, 30, 60, 120, 240):
             e = st + T // 5 - 1
             ok = e < n
             s, e2 = st[ok], e[ok]
@@ -214,11 +217,58 @@ def acct(tr, t, lo, hi, size, fee, tg, dd, daily, trail, split, every, thr, mind
     res[0], res[1], res[2], res[3] = cash, dip, buys, pays
 
 
+@njit(cache=True)
+def vanta(tr, t, lo, hi, S, fee, split, cost, lev, er, rf, res):
+    """Classic -> Grow (CFDOTHER Addendum A rules; Pro is not credited: conservative). Weekly rewards never reduce equity."""
+    cash, top, dip, buys, pays = -fee, 0.0, fee, 1, 0
+    st, back, bal, paid, hwm, rev = 0, 1, 0.0, 0.0, 0.0, 0.0      # st 0 challenge, 1 Classic, 2 Grow
+    for x in range(len(tr)):
+        i, j = int(tr[x, 0]), int(tr[x, 1])
+        if t[i] < lo:
+            continue
+        if t[i] >= hi:
+            break
+        while st > 0 and rev <= t[i]:
+            if bal > paid:
+                cash += split * (1.3 if st == 2 else 1.0) * (bal - paid)
+                paid = bal
+                pays += 1
+                top = max(top, cash)
+            rev += 10080
+        sp = tr[x, 5]
+        rr = min(rf if st else er, lev * sp)
+        cst = rr / sp * (cost + HOLDCOST * (t[j] - t[i]) / 1440) * S
+        a, v = rr * S * tr[x, 3] + cst, rr * S * tr[x, 2] - cst
+        if (st < 2 and (bal - a <= -.05 * S or a >= .03 * S)) or (st == 2 and (bal - a <= hwm - .08 * S or a >= .05 * S)):
+            cash -= fee
+            buys += 1
+            dip = max(dip, top - cash)
+            back = max(st, 1) if st else back
+            st, bal, paid, hwm = 0, 0.0, 0.0, 0.0
+            continue
+        bal += v
+        hwm = max(hwm, bal)
+        if st == 0 and bal >= .10 * S:
+            st, bal, paid, hwm, rev = back, 0.0, 0.0, 0.0, t[j] + 10080
+        elif st == 1 and bal >= .03 * S:
+            cash += split * (bal - paid)
+            pays += 1
+            top = max(top, cash)
+            st, bal, paid, hwm, rev = 2, 0.0, 0.0, 0.0, t[j] + 10080
+    while st > 0 and rev <= hi:
+        if bal > paid:
+            cash += split * (1.3 if st == 2 else 1.0) * (bal - paid)
+            paid = bal
+            pays += 1
+        rev += 10080
+    res[0], res[1], res[2], res[3] = cash, dip, buys, pays
+
+
 def tmin(s):
     return float(pd.Timestamp(s, tz="UTC").value // 60_000_000_000)
 
 
-Y0 = 2018 if MK in ("BTC", "ETH") else 2016
+Y0 = 2018 if MK in ("BTC", "ETH", "PAIR") else 2016
 YRS = [(tmin(f"{y}-01-01"), tmin(f"{y + 1}-01-01")) for y in range(Y0, 2024)]
 WIN = {"24-26": (tmin("2024-01-01"), tmin("2026-10-28")), "21-23": (tmin("2021-01-01"), tmin("2024-01-01")), "early": (tmin(f"{Y0}-01-01"), tmin("2021-01-01"))}
 _G = {}
@@ -229,7 +279,10 @@ def run(n, tr, cell, lo, hi, cm=1.0):
     er, rf, (every, thr, mind) = cell
     cost, lev = costlev(n, MK)
     res = np.empty(4)
-    acct(tr, _G["t"], lo, hi, size, fee, np.array(tg), dd, daily, trail, split, float(every), thr, mind, cost * cm, lev, er, rf, n.startswith("Propr"), res)
+    if n.startswith("Vanta"):
+        vanta(tr, _G["t"], lo, hi, size, fee, split, cost * cm, lev, er, rf, res)
+    else:
+        acct(tr, _G["t"], lo, hi, size, fee, np.array(tg), dd, daily, trail, split, float(every), thr, mind, cost * cm, lev, er, rf, n.startswith("Propr"), res)
     y = res[0] / ((hi - lo) / 525960)
     return (y * (1 - FXH) if y > 0 else y), res[1], int(res[2]), int(res[3])
 
@@ -238,15 +291,37 @@ def cells(n):
     return [(er, rf, p) for er in RISK for rf in RISK for p in PAY[PROG[n][7]]]
 
 
-def job(a):
+def trades(a):
     nm, sgn, f, k, hd = a
-    s, d = _G["sig"][nm]
-    tr = walk(s, d, sgn, *_G["arr"], _G["t"], _G["M"], f, k, hd)
+    if MK != "PAIR":
+        s, d = _G["sig"][nm]
+        return walk(s, d, sgn, *_G["arr"], _G["t"], _G["M"], f, k, hd)
+    x, y = (walk(*g["sig"][nm], sgn, *g["arr"], _G["t"], g["M"], f, k, hd) for g in _G["pair"])
+    _, i, j = np.intersect1d(x[:, 0], y[:, 0], return_indices=True)
+    x, y = x[i], y[j]                                            # both coins entered on the same bar, half the risk each
+    keep, last = [], -1.0
+    for q in range(len(x)):
+        if x[q, 0] >= last:
+            keep.append(q)
+            last = max(x[q, 1], y[q, 1])
+    x, y = x[keep], y[keep]
+    m = np.empty_like(x)
+    m[:, 0], m[:, 1] = x[:, 0], np.maximum(x[:, 1], y[:, 1])
+    m[:, 2], m[:, 3], m[:, 4] = (x[:, 2] + y[:, 2]) / 2, (x[:, 3] + y[:, 3]) / 2, np.maximum((x[:, 2] + y[:, 2]) / 2, 0)   # worst losses added; no equity-touch credit
+    m[:, 5] = 2 / (1 / x[:, 5] + 1 / y[:, 5])
+    return m
+
+
+def job(a):
+    tr = trades(a)
     out = {}
     for n in PROG:
         best = None
         for ce in cells(n):
-            sc = min(run(n, tr, ce, *WIN["early"])[0], run(n, tr, ce, *WIN["21-23"])[0])
+            sc = 1e9
+            for q in ("early", "21-23"):           # amendment 2: $/yr, scaled down while $/yr / cash is under 2
+                y, cash = run(n, tr, ce, *WIN[q])[:2]
+                sc = min(sc, y * min(1.0, y / cash / 2) if y > 0 else y)
             if best is None or sc > best[0]:
                 best = (sc, ce)
         out[n] = (*best, run(n, tr, best[1], *WIN["24-26"])[:2])
@@ -254,6 +329,18 @@ def job(a):
 
 
 def setup():
+    if MK == "PAIR":
+        bs = [load(m) for m in ("BTC", "ETH")]
+        ts = np.intersect1d(bs[0].ts, bs[1].ts)
+        bs = [b[b.ts.isin(ts)].reset_index(drop=True) for b in bs]
+        _G["pair"] = []
+        for b in bs:
+            sg, M = signals(b, "BTC")
+            _G["pair"].append(dict(arr=tuple(b[x].to_numpy(float) for x in ("open", "high", "low", "close")), sig=sg, M=M))
+        _G["t"] = (bs[0].ts.dt.tz_localize(None).to_numpy().astype("datetime64[m]").astype("int64")).astype(float)
+        a, e = _G["pair"]
+        _G["sig"] = {k: v for k, v in a["sig"].items() if k.startswith("DRIVE")}
+        return bs[0]
     b = load(MK)
     _G["arr"] = tuple(b[x].to_numpy(float) for x in ("open", "high", "low", "close"))
     _G["t"] = (b.ts.dt.tz_localize(None).to_numpy().astype("datetime64[m]").astype("int64")).astype(float)
@@ -263,7 +350,7 @@ def setup():
 
 def main():
     b = setup()
-    jobs = [(s, g, f, k, hd) for s in _G["sig"] for g in (1, -1) for f in FS for k in KS for hd in HOLD]
+    jobs = [(s, g, f, k, hd) for s in _G["sig"] for g in (1, -1) for f in FS for k in KS for hd in (HOLD if MK != "PAIR" else HOLD[:3])]
     job(jobs[0])
     print(f"CFDOTHER2 {MK}: {len(b):,} five-minute bars {b.ts.iloc[0]:%Y-%m-%d}..{b.ts.iloc[-1]:%Y-%m-%d}; {len(jobs):,} settings x risk cells x {len(PROG)} programs", flush=True)
     with mp.get_context("fork").Pool(int(os.environ.get("NPROC", 4))) as p:
@@ -272,8 +359,7 @@ def main():
     for n in PROG:
         rk = sorted(R, key=lambda a: (-round(R[a][n][0], 4), a))[:20]
         a, (sc, ce, _) = rk[0], R[rk[0]][n]
-        s, d = _G["sig"][a[0]]
-        tr = walk(s, d, a[1], *_G["arr"], _G["t"], _G["M"], *a[2:])
+        tr = trades(a)
         w = {x: run(n, tr, ce, *v) for x, v in WIN.items()}
         x2 = run(n, tr, ce, *WIN["24-26"], cm=2.0)[0]
         med = float(np.median([R[q][n][2][0] for q in rk]))
