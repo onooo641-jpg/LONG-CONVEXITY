@@ -7,3 +7,7 @@ base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'b
 base: head 74133536 cycles 28 debtors 18049 cand 330 last_cycle 13540 ms rpc ok/err 367/1
 base: head 74135083 cycles 58 debtors 18050 cand 328 last_cycle 12594 ms rpc ok/err 636/1
 base: head 74136633 cycles 89 debtors 18050 cand 330 last_cycle 7290 ms rpc ok/err 899/1
+base: head 74138161 cycles 119 debtors 18051 cand 330 last_cycle 12727 ms rpc ok/err 1174/1
+base: head 74139687 cycles 149 debtors 18051 cand 330 last_cycle 9249 ms rpc ok/err 1437/1
+base: head 74141192 cycles 179 debtors 18051 cand 330 last_cycle 12627 ms rpc ok/err 1700/1
+base: head 74142695 cycles 209 debtors 18051 cand 330 last_cycle 13112 ms rpc ok/err 1959/1
