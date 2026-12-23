@@ -38,3 +38,22 @@ Venus at 2%/1.5% earns 1.9x on both pools ($91,557 vs $48,320) but its 90% cash 
 Venus's current 1%/1% vs 1.5%/1.25% vs 2%/1.5%, both pools, +0 and +1 point, with payouts capped at (a) none, (b) $10K, (c) $5K each (the
 profit above a cap is forfeited), (d) only the first 3 payouts of each account, then the account ends. Purpose: does bigger size still
 pay if a small firm resists big payouts? Its reviews are few, so large payouts are the weakest assumption.
+
+## Part 2 result (23 Dec) - `docs/jx_runs/cfdladder_grow_20261223.txt`
+**Decision rule not met by any start up to $10K** (<= 5% wiped out within 2 years at +1 point, both pools). Share wiped out at +1 point
+(2016-23 / 2024-26 pools): start $1.5K 51% / 33%; $3K 27% / 20%; $5K 20% / 14%; $10K 16% / 9% (reserve 2x). Without Venus: $3K 51% / 35%,
+$5K 34% / 22%. All six at once with unlimited re-buying is never wiped out but needs up to ~$31K / $24K in the 90% case (median ~$10K).
+Medians after 2 years are large ($100K-$300K), so the outcome is "either the start is lost, or it takes off".
+
+## Addendum A result - `docs/jx_runs/cfdladder_venus_20261223.txt` (first run had a leaked setting between jobs in the "none" rows; fixed)
+2%/1.5% beats 1%/1% in every case on both pools: no cap $91.6K vs $48.3K, payouts <= $10K $59.1K vs $39.7K, <= $5K $33.2K vs $25.1K, account
+ended after 3 payouts $81.3K vs $37.0K; cash 90% about $1.4K-1.8K higher. Stays information: the setting is not changed.
+
+## Addendum B (before running): lower the chance of losing the start
+Same replay, start $3K and $5K, +1 point (and +0 as context), 200 histories. Variants:
+- V0 base order, reserve 2x. V1 order Venus, FundingPips, FXIFY, Finotive 1-Phase, Blueberry, Finotive Pro. V2 FundingPips first, then Venus,
+  FXIFY, rest as V1.
+- V3 "one by one": at most 1 + (number of payouts received so far) accounts open. V4 half/small sizes while cash is under $10K (FundingPips 50K
+  $353, FXIFY 50K $5 + $345), full sizes after; a life scales with size. V5 = V3 + V4 with order V2. Each also without Venus (V0n..V5n).
+Choose by the lowest wipe-out share on the 2016-23 pool at +1 point (mean of $3K and $5K). **Adopt as the buying plan** if on the 2024-26
+pool it also has a lower wipe-out share than V0 (V0n for the no-Venus list) and its 2-year median is >= 0.5x V0's.

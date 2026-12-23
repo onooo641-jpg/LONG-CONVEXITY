@@ -1,0 +1,64 @@
+
+16-23 pool, +0 point, 100 histories of 2 years: own profit in cash after 1y (5% / median), 2y (5% / median), worst own cash used (median / 90%), wiped out, still down after 2y
+  start $1,500, reserve 1x, all                       -1,494    54,104 |    -1,494   205,466 |   1,484   1,494 |   32%   33%
+  start $1,500, reserve 2x, all                       -1,494    51,842 |    -1,494   187,618 |   1,484   1,494 |   32%   32%
+  start $3,000, reserve 1x, all                       -2,888    90,282 |    -2,903   245,448 |   2,340   2,904 |   19%   19%
+  start $3,000, reserve 2x, all                       -2,826    65,083 |    -2,826   233,567 |   2,366   2,826 |   19%   19%
+  start $5,000, reserve 1x, all                       -4,981    96,197 |    -4,976   261,001 |   3,916   4,976 |   15%   15%
+  start $5,000, reserve 2x, all                       -4,783    91,100 |    -4,811   251,893 |   3,421   4,768 |   13%   13%
+  start $10,000, reserve 1x, all                      -9,756   118,726 |    -9,756   290,932 |   7,237   9,700 |   10%   11%
+  start $10,000, reserve 2x, all                      -9,623   112,320 |    -9,650   287,591 |   6,029   9,618 |    9%   10%
+  buy all at once, re-buy always                       3,241   144,590 |    62,576   300,726 |   8,336  16,721 |    0%    0%
+  start $1,500, reserve 1x, no Venus                  -1,269    -1,034 |    -1,305    -1,034 |   1,039   1,353 |   56%   56%
+  start $3,000, reserve 1x, no Venus                  -2,981    37,766 |    -2,981   160,316 |   2,971   2,986 |   27%   29%
+  start $5,000, reserve 1x, no Venus                  -4,952    64,249 |    -4,952   180,537 |   4,276   4,952 |   26%   28%
+  start $1,500, reserve 0x, FXIFY only                -1,044     3,170 |    -1,044     8,412 |   1,034   1,044 |   47%   48%
+  start $3,000, reserve 1x, FXIFY + FundingPips       -2,455    31,214 |    -2,455    70,918 |   2,366   2,742 |   25%   25%
+
+16-23 pool, +1 point, 100 histories of 2 years: own profit in cash after 1y (5% / median), 2y (5% / median), worst own cash used (median / 90%), wiped out, still down after 2y
+  start $1,500, reserve 1x, all                       -1,494    -1,033 |    -1,494    -1,152 |   1,484   1,494 |   54%   55%
+  start $1,500, reserve 2x, all                       -1,494      -784 |    -1,494    -1,128 |   1,484   1,494 |   51%   53%
+  start $3,000, reserve 1x, all                       -2,903    26,870 |    -2,908   104,009 |   2,816   2,946 |   37%   39%
+  start $3,000, reserve 2x, all                       -2,854    35,557 |    -2,864   121,346 |   2,758   2,865 |   27%   30%
+  start $5,000, reserve 1x, all                       -4,929    53,677 |    -4,929   149,635 |   4,393   4,976 |   30%   35%
+  start $5,000, reserve 2x, all                       -4,906    57,569 |    -4,926   164,814 |   3,730   4,926 |   20%   23%
+  start $10,000, reserve 1x, all                      -9,884    66,599 |    -9,916   181,425 |   8,424   9,918 |   19%   22%
+  start $10,000, reserve 2x, all                      -9,827    65,545 |    -9,870   184,210 |   7,298   9,891 |   16%   18%
+  buy all at once, re-buy always                     -19,811   102,874 |     3,880   208,445 |  10,464  31,081 |    0%    5%
+  start $1,500, reserve 1x, no Venus                  -1,467    -1,034 |    -1,467    -1,034 |   1,039   1,455 |   70%   70%
+  start $3,000, reserve 1x, no Venus                  -2,986    -1,180 |    -2,984    -2,589 |   2,971   2,983 |   51%   53%
+  start $5,000, reserve 1x, no Venus                  -4,972    28,236 |    -4,967   103,186 |   4,659   4,953 |   34%   35%
+  start $1,500, reserve 0x, FXIFY only                -1,049    -1,034 |    -1,049    -1,034 |   1,036   1,049 |   58%   59%
+  start $3,000, reserve 1x, FXIFY + FundingPips       -2,734    19,641 |    -2,740    42,947 |   2,371   2,734 |   36%   37%
+
+24-26 pool, +0 point, 100 histories of 2 years: own profit in cash after 1y (5% / median), 2y (5% / median), worst own cash used (median / 90%), wiped out, still down after 2y
+  start $1,500, reserve 1x, all                       -1,489    59,141 |    -1,489   221,217 |   1,484   1,494 |   27%   27%
+  start $1,500, reserve 2x, all                       -1,489    58,973 |    -1,489   215,749 |   1,484   1,494 |   27%   27%
+  start $3,000, reserve 1x, all                       -2,839    92,891 |    -2,887   273,449 |   2,342   2,897 |   20%   20%
+  start $3,000, reserve 2x, all                       -2,821    86,451 |    -2,821   255,127 |   2,366   2,824 |   20%   20%
+  start $5,000, reserve 1x, all                       -4,797   113,478 |    -4,783   288,825 |   3,890   4,854 |   10%   11%
+  start $5,000, reserve 2x, all                       -4,822   108,767 |    -4,770   309,803 |   3,356   4,905 |    8%    9%
+  start $10,000, reserve 1x, all                      -9,822   145,392 |    -9,830   332,014 |   7,450   9,856 |    8%    8%
+  start $10,000, reserve 2x, all                      -9,581   136,484 |    -4,956   339,813 |   6,233   9,202 |    4%    6%
+  buy all at once, re-buy always                       9,137   162,343 |   114,839   344,857 |   8,182  20,522 |    0%    1%
+  start $1,500, reserve 1x, no Venus                  -1,192     8,449 |    -1,347    54,592 |   1,039   1,424 |   47%   47%
+  start $3,000, reserve 1x, no Venus                  -2,981    53,203 |    -2,981   165,914 |   2,747   2,981 |   25%   25%
+  start $5,000, reserve 1x, no Venus                  -4,932    61,625 |    -4,942   195,709 |   4,263   4,948 |   16%   16%
+  start $1,500, reserve 0x, FXIFY only                -1,044     7,830 |    -1,044    22,377 |   1,034   1,049 |   41%   41%
+  start $3,000, reserve 1x, FXIFY + FundingPips       -2,376    28,171 |    -2,376    79,584 |   2,361   2,382 |   23%   23%
+
+24-26 pool, +1 point, 100 histories of 2 years: own profit in cash after 1y (5% / median), 2y (5% / median), worst own cash used (median / 90%), wiped out, still down after 2y
+  start $1,500, reserve 1x, all                       -1,509    40,641 |    -1,509   169,867 |   1,484   1,494 |   34%   35%
+  start $1,500, reserve 2x, all                       -1,604    43,635 |    -1,604   161,965 |   1,484   1,610 |   33%   33%
+  start $3,000, reserve 1x, all                       -2,887    49,219 |    -2,888   215,320 |   2,274   2,904 |   27%   27%
+  start $3,000, reserve 2x, all                       -2,821    55,764 |    -2,821   219,467 |   2,366   2,860 |   20%   20%
+  start $5,000, reserve 1x, all                       -4,788    86,313 |    -4,788   242,537 |   3,950   4,879 |   14%   14%
+  start $5,000, reserve 2x, all                       -4,915    92,808 |    -4,915   254,092 |   3,426   4,910 |   14%   15%
+  start $10,000, reserve 1x, all                      -9,914   113,039 |    -9,916   291,010 |   7,770   9,914 |    8%    9%
+  start $10,000, reserve 2x, all                      -9,656   107,949 |    -9,714   268,404 |   6,539   9,659 |    9%    9%
+  buy all at once, re-buy always                      -4,700   138,666 |    91,812   306,982 |   9,170  23,674 |    0%    1%
+  start $1,500, reserve 1x, no Venus                  -1,700    -1,034 |    -1,700    -1,034 |   1,039   1,700 |   54%   54%
+  start $3,000, reserve 1x, no Venus                  -2,982    28,785 |    -2,994   129,742 |   2,898   2,986 |   35%   35%
+  start $5,000, reserve 1x, no Venus                  -4,942    45,874 |    -4,948   163,701 |   4,658   4,948 |   22%   22%
+  start $1,500, reserve 0x, FXIFY only                -1,044     3,021 |    -1,044    11,054 |   1,034   1,049 |   46%   46%
+  start $3,000, reserve 1x, FXIFY + FundingPips       -2,381    25,567 |    -2,381    71,905 |   2,366   2,734 |   22%   22%
