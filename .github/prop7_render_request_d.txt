@@ -1,1 +1,1 @@
-firm:r3auda pause:3 cap:60 wait:dom
+firm:r3comm pause:1 cap:60 wait:dom
