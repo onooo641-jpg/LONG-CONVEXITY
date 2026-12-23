@@ -1,0 +1,34 @@
+# CFDPLUS (23 Dec 2026): other bot settings in the challenge, paid resets, untried account types
+
+Question: can the ready CFD accounts earn clearly more (A) if the bot uses a different stop/target in the challenge than when funded, (B) by using
+Blueberry's paid reset, and (C) do three account types at cleared firms pass that were never priced on their current rules?
+
+## Data and engine
+US100 trade of the bot (direction of 09:30-09:35 New York, one trade a day, flat 15:55), 2016-2026, 200 resampled histories per pool (2016-23, 2024-26), engine of
+CFDBIG with the target close, costs 0.0075% of price plus 0 / +1 / +2 points. Part A compares settings on 1-minute bars for all years on both sides
+(ticks exist only for the adopted setting); parts B and C use the adopted tick record as in CFDVERIFY.
+
+## Part A: challenge-only setting
+- Grid: stop = f x 20-day median range, f in {0.0625, 0.09, 0.125, 0.175, 0.25, 0.35}; target = k x stop, k in {3, 5, 8, 12, none}. Funded phase keeps f 0.125, k 8 and its present risk.
+- Accounts: Venus, Finotive 1-Phase, FundingPips Flex, FXIFY Pay Later 200K, Blueberry Flex, FTMO Swing (sizing 6), BrightFunded, WSFunded Ultra. Challenge risk in {0.5, 0.75, 1, 1.5, 2%}
+  up to each account's present cap; the baseline gets the same risk choice.
+- Choice: ONE setting for all accounts, the highest total on 2016-23 at +1 point (60 histories). No choice uses 2024-26.
+- Adopt only if at 200 histories the total beats the baseline by at least 5% in both pools at +1 and +2, at least 6 of 8 accounts improve in both pools at +1, and no account's median cash rises by more than half.
+  Then still needs a tick replay and an EA change with its own MT5 check before it is a PASS. Fail otherwise.
+
+## Part B: Blueberry resets (help.blueberryfunded.com article 15285827)
+Flex 1-Step 100K $835: a lost challenge can be reset once at $585; a lost funded account can be reset once at $1,670 and starts funded again. A reset account cannot be reset again. Policies:
+none / challenge reset only / funded reset only / both. The policy is fixed in advance and applied at the loss. Adopt the best on 2016-23 (+1) if it also beats "none" by 5% on 2024-26 at +1 and +2.
+
+## Part C: programs (bar: +1 point 2024-26 mean >= $10K, >= 2x median cash, <= 10% losing histories, 2016-23 >= 0, > 0 at +2). Risks chosen on 2016-23.
+- **Blueberry Prime 2-Step 100K** $812: 8% + 6%, 4% daily, 10% static, no per-trade limit, 80%, every 14 days with 3 days of at least 0.5% per cycle; indices 1:10 (sizing 8 and 4); no trade on big-news days; with and without resets ($568 / $812 / $1,624).
+- **FTMO 1-Step 100K** (EUR 499, modelled $549): 10%, 3% daily, 10% end-of-day trailing, best day at most 50% of total profit at the pass and at each payout, 90%, limits reset at each payout.
+- **FTMO Instant 100K** (EUR 2,999, modelled $3,352, price from third-party pages): 3% daily, 10% trailing on closed balance, best day 30%, 90%, limit does not reset.
+  FTMO programs use sizing 8 and 20 (index leverage on these types unread).
+
+## When each input is known
+Direction and stop: at 09:35 entry (previous 20 sessions and the first five minutes). Size and setting: phase of the account before the entry. Target close: live price against the balance before the trade.
+Reset: after the breach. Payout request: closed balance and best day so far. News days: published calendar. No trade is dropped or merged by a later outcome.
+
+## Costs of being wrong
+Bars overstate fills against ticks; Part A therefore compares bars with bars. Results go to `docs/jx_runs/cfdplus_20261223.txt`.
