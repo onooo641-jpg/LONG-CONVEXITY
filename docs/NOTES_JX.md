@@ -2779,3 +2779,4 @@ CFDHOLD (23 Dec): the 10:30 / 3-day lead from CFDOTHER2 is closed. 10:30 same da
 
 STOCKFIRSTLOSS (23 Dec): stock, options and first-loss firms now tested, none passes. Correction: Vanquish does allow spreads/selling on its Advanced plan; it is out because it only funds US residents.
 STOCKFIRSTLOSS second pass (after Jx's "sloppy"): 11 more stock/option plans at their own rules, 0 pass; the first pass had only looked at one firm per type.
+CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looked like $29-52K/yr but its FAQ says 3% trailing once funded (blog: 6% static) and the income was three huge withdrawals; fails. FundingRock fails too.

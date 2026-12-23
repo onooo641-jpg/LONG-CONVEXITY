@@ -31,3 +31,12 @@ Stress, same settings and ticks, ForReal 200K and 100K, sizing 4 and 12, Funding
   S9 only one payout per funded account, then it is closed; S10 = S2 + S5. Above a cap the rest is forfeited (engine default).
 - Also the number of payouts in 2024-26 and the share of income from the largest one.
 **Verdict cell: sizing 4, S2 and S6 must both pass** (>= $10K/yr, ratio >= 2, all periods >= 0). S5, S8, S9 are reported as risks.
+
+## Results (23 Dec): both FAIL
+`docs/jx_runs/cfdfirms4_b30_20261223.txt`, `cfdpap_grid_20261223.txt`, `cfdpap_ticks_20261223.txt`, `cfdpap_stress_20261223.txt`.
+- **Verdict cells fail.** ForReal 200K sizing 4: S2 $20,106 but 2016-20 -$2,873; S6 $6,240. Sizing 12 passes S2 ($45,335) and fails S6 ($7,140). FundingRock 200K: S2 2016-20 -$3,226; S6 $689.
+- **Rule conflict at ForRealFunding, read after the run (its FAQ via search; a third-party review and a Trustpilot complaint agree):** the funded limit is a 3% TRAILING drawdown with a 6% maximum, not the 6% static in its blog.
+  Under it (S8): $3,851 at sizing 4, -$22,166 at sizing 12. Its FAQ also gives a 75% split, not 90%. FAIL on the stricter official wording.
+- FundingRock: whole 2024-26 income is one payout; no MT5; its Terms 13.4 ban AI-driven systems while its help page allows self-built EAs.
+- Lesson: a best-day rule with a large-target bot makes the first withdrawal 15-30% of the account; always run the payout-cap stress before quoting such a plan. FXIFY's median first payout is $7,600 (3.8%), so it does not depend on this.
+- Pages not opened (sites blocked here): forrealfunding.com, myforexfirms.com. All rule facts come from search extracts and one saved blog page.

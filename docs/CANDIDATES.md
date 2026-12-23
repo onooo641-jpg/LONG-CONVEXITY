@@ -572,3 +572,4 @@ Not a separate idea, so not numbered.
 | CFDHOLD (23 Dec) | 10:30 entry and/or holding up to 3 days on passing CFD firms | DROPPED: beats the bot in all three periods at 0 of 5 firms. docs/PREREG_CFDHOLD_20261223.md |
 | STOCKFIRSTLOSS (23 Dec) | Stock (Trade The Pool, by hand on 3x funds), options (Vanquish), first-loss (own $10K deposit) | FAIL: TTP under the bar and thin on cost; Vanquish US residents only; first-loss under 1x a year. docs/PREREG_STOCKFIRSTLOSS_20261223.md |
 | STOCKFIRSTLOSS A+B (23 Dec) | Iceberg/FundedRight/Dojo equities, TradeFundrr (stocks, options, Express), TradeMakers (2), Strix, OptionsFunding (2) | 0 of 11 plans pass. T3 Global/Integra needs a $50,000 deposit from non-US traders |
+| CFDPAP (23 Dec) | Pay-after-pass firms as a type: ForRealFunding, FundingRock (new); Alpha Funded, For Traders, Instant Funding, AquaFunded, NEOM, TrueFund (desk) | FAIL. FXIFY Pay Later stays the only pass of this type. docs/PREREG_CFDPAP_20261223.md |

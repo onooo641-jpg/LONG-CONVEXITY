@@ -1,0 +1,44 @@
+  ForReal PAP 1-Step 200K lev4             S0 none                  28,866   43,655   16,994  cash  3,900  bought  7 payouts  3 biggest  34,283 (37%)  pass
+  ForReal PAP 1-Step 200K lev4             S1 +1 pt                 31,255   34,910   -2,343  cash  3,910  bought  9 payouts  3 biggest  34,531 (35%)  fail
+  ForReal PAP 1-Step 200K lev4             S2 +2 pt                 20,106   18,795   -2,873  cash  5,200  bought  7 payouts  2 biggest  32,979 (50%)  fail
+  ForReal PAP 1-Step 200K lev4             S3 $6/lot                 5,500    4,713   -1,871  cash  9,110  bought 12 payouts  1 biggest  28,797 (100%)  fail
+  ForReal PAP 1-Step 200K lev4             S4 payout <= 10%         15,653   22,372    8,840  cash  3,900  bought  7 payouts  3 biggest  18,000 (33%)  pass
+  ForReal PAP 1-Step 200K lev4             S5 payout <= 5%           6,240   10,543    3,523  cash  3,900  bought  7 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 200K lev4             S6 payout <= $10K         6,240   10,543    3,523  cash  3,900  bought  7 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 200K lev4             S7 80% split             25,306   38,662   14,906  cash  3,900  bought  7 payouts  3 biggest  30,474 (37%)  pass
+  ForReal PAP 1-Step 200K lev4             S8 funded 3% trailing     3,851   -9,983   -4,172  cash 10,430  bought 20 payouts  1 biggest  31,886 (100%)  fail
+  ForReal PAP 1-Step 200K lev4             S9 one payout only       28,024   40,397   15,297  cash  3,900  bought  9 payouts  3 biggest  31,886 (36%)  pass
+  ForReal PAP 1-Step 200K lev4             S10 +2 pt and <= 5%       3,552    2,924   -2,873  cash  5,200  bought  7 payouts  2 biggest   9,000 (50%)  fail
+  ForReal PAP 1-Step 200K lev12            S0 none                  51,964   76,200   36,598  cash  3,920  bought  7 payouts  3 biggest  53,189 (34%)  pass
+  ForReal PAP 1-Step 200K lev12            S1 +1 pt                 49,773   60,291   13,588  cash  3,920  bought  9 payouts  3 biggest  53,581 (35%)  pass
+  ForReal PAP 1-Step 200K lev12            S2 +2 pt                 45,335   60,794    8,618  cash  7,800  bought 17 payouts  3 biggest  53,245 (36%)  pass
+  ForReal PAP 1-Step 200K lev12            S3 $6/lot                 8,233    7,267  -10,254  cash 10,440  bought 18 payouts  1 biggest  41,857 (100%)  fail
+  ForReal PAP 1-Step 200K lev12            S4 payout <= 10%         16,552   24,855    9,050  cash  3,920  bought  7 payouts  3 biggest  18,000 (33%)  pass
+  ForReal PAP 1-Step 200K lev12            S5 payout <= 5%           7,140   10,070    1,961  cash  3,920  bought  7 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 200K lev12            S6 payout <= $10K         7,140   10,070    1,961  cash  3,920  bought  7 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 200K lev12            S7 80% split             45,938   67,209   31,962  cash  3,920  bought  7 payouts  3 biggest  47,279 (34%)  pass
+  ForReal PAP 1-Step 200K lev12            S8 funded 3% trailing   -22,166  -29,570  -21,135  cash 62,629  bought 71 payouts  0 biggest       0 (0%)  fail
+  ForReal PAP 1-Step 200K lev12            S9 one payout only       49,702   74,058   35,157  cash  5,200  bought 14 payouts  3 biggest  53,189 (34%)  pass
+  ForReal PAP 1-Step 200K lev12            S10 +2 pt and <= 5%       3,507    6,683   -5,018  cash  7,800  bought 17 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 100K lev4             S0 none                  14,306   21,775    8,424  cash  2,106  bought  7 payouts  3 biggest  17,141 (37%)  pass
+  ForReal PAP 1-Step 100K lev4             S1 +1 pt                 15,497   17,385   -1,267  cash  2,116  bought  9 payouts  3 biggest  17,265 (35%)  fail
+  ForReal PAP 1-Step 100K lev4             S2 +2 pt                  9,942    9,278   -1,558  cash  2,808  bought  7 payouts  2 biggest  16,489 (50%)  fail
+  ForReal PAP 1-Step 100K lev4             S3 $6/lot                 2,565    2,165   -1,034  cash  4,924  bought 12 payouts  1 biggest  14,398 (100%)  fail
+  ForReal PAP 1-Step 100K lev4             S4 payout <= 10%          7,700   11,133    4,347  cash  2,106  bought  7 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 100K lev4             S5 payout <= 5%           2,993    5,219    1,689  cash  2,106  bought  7 payouts  3 biggest   4,500 (33%)  fail
+  ForReal PAP 1-Step 100K lev4             S6 payout <= $10K         7,700   11,133    4,347  cash  2,106  bought  7 payouts  3 biggest   9,000 (33%)  fail
+  ForReal PAP 1-Step 100K lev4             S7 80% split             12,526   19,278    7,380  cash  2,106  bought  7 payouts  3 biggest  15,237 (37%)  pass
+  ForReal PAP 1-Step 100K lev4             S8 funded 3% trailing     1,628   -5,396   -2,259  cash  5,646  bought 20 payouts  1 biggest  15,943 (100%)  fail
+  ForReal PAP 1-Step 100K lev4             S9 one payout only       13,882   20,110    7,554  cash  2,106  bought  9 payouts  3 biggest  15,943 (36%)  pass
+  ForReal PAP 1-Step 100K lev4             S10 +2 pt and <= 5%       1,666    1,343   -1,558  cash  2,808  bought  7 payouts  2 biggest   4,500 (50%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S0 none                  12,963   25,880    7,537  cash  3,012  bought  6 payouts  1 biggest  43,208 (100%)  pass
+  FundingRock PAYP 200K lev4 [needs port]  S1 +1 pt                 12,645   25,559   -3,220  cash  4,026  bought 11 payouts  1 biggest  43,321 (100%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S2 +2 pt                 11,637   11,924   -3,226  cash  6,034  bought 13 payouts  1 biggest  42,435 (100%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S3 $6/lot                -2,494   -4,362   -4,068  cash  7,048  bought 11 payouts  0 biggest       0 (0%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S4 payout <= 10%          3,478    7,542    1,171  cash  3,012  bought  6 payouts  1 biggest  16,000 (100%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S5 payout <= 5%             689    2,285     -411  cash  3,012  bought  6 payouts  1 biggest   8,000 (100%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S6 payout <= $10K           689    2,285     -411  cash  3,012  bought  6 payouts  1 biggest   8,000 (100%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S7 80% split             12,963   25,880    7,537  cash  3,012  bought  6 payouts  1 biggest  43,208 (100%)  pass
+  FundingRock PAYP 200K lev4 [needs port]  S8 funded 3% trailing     8,340    3,214   -8,662  cash 11,064  bought 34 payouts  1 biggest  45,074 (100%)  fail
+  FundingRock PAYP 200K lev4 [needs port]  S9 one payout only       12,963   25,880    7,537  cash  3,012  bought  6 payouts  1 biggest  43,208 (100%)  pass
+  FundingRock PAYP 200K lev4 [needs port]  S10 +2 pt and <= 5%        -374      -12   -3,226  cash  6,034  bought 13 payouts  1 biggest   8,000 (100%)  fail
