@@ -1,0 +1,29 @@
+# PERPBOOK: a proper second try at crypto / perpetual prop firms (Jx: "maybe it's because of you doing it sloppily", 23 Dec 2026)
+
+Fair criticism. CFDOTHER2 and OTHERTYPES (1) traded one idea on one or two coins at a time, (2) froze the settings on 2018-23 although the ETH effect then faded, (3) never adapted to best-day rules, (4) used only BTC and ETH.
+
+## Data
+Binance spot 5-minute bars 2017/18..2026-10 (public S3, git-ignored): BTC ETH SOL BNB XRP DOGE ADA LINK AVAX LTC = the largest non-stable coins at the end of 2023 that perp firms list, fixed before the 2024-26 test (choosing them helps the early years, so 2021-23 is weaker evidence).
+Nasdaq (NQ bars) only for firms with an index perp.
+
+## Rules traded (each rule is applied to ALL coins at once, equal risk per coin; signal at a closed bar, entry at its close)
+- DRIVE: move from an anchor (00, 08, 13:30, 16 UTC) over 30 / 60 / 120 / 240 minutes, follow or fade.
+- BIG: at 00, 08, 16 UTC, if the last 8 or 24 h move exceeds 0.75 / 1.25 x the 20-day median daily range, follow or fade.
+- RANK: at 00 UTC rank coins by the last 1 / 3 / 7 / 28 days' return; long the top 3, short the bottom 3, or the reverse.
+- TREND: at 00 UTC sign of close against the close 10 / 20 / 60 days before, follow.
+- NQ: 09:30 drive of 5 / 15 / 60 minutes (follow).
+Stops 0.2 / 0.35 / 0.7 x median daily range, targets 2 / 5 / 20 x stop, exits after 8 h or 24 h (RANK, TREND: 24 h or 72 h).
+
+## Walk-forward (all inputs known when used)
+For each test year 2021..2026: choose on the previous 3 calendar years only, per program: best single rule per family (DRIVE, BIG, RANK, TREND, NQ if available), then the best book among each family alone, all pairs, and all together (equal risk), with total risk per trade slot, daily profit cap and payout buffer from the grid. The account runs continuously through 2024-01..2026-10; the settings change on 1 January.
+Risk per coin trade: 0.1 / 0.2 / 0.4 / 0.7% of the account; daily profit cap none / 1% / 2% (positions closed at the hourly mark, no new profit that day; only books whose trades end within 24 h).
+Score: $/yr x min(1, ratio / 2), as before.
+
+## Programs and exact rules (sources in OTHERTYPES, CFDOTHER, CFDOTHER2)
+E8 One dd6 / dd10 / dd14, E8 Pro, E8 Classic 50K; Velotrade 2-Step and 1-Step (5 days >= 0.8% per phase and payout, first two payouts <= 20 x fee, 14 days then weekly); Propr Classic 1-Step, Pro, Turbo; Crypto Fund Trader 2-Phase and 1-Phase Pro; HyroTrader 2-Step 200K (payout <= 5% per request, one challenge day counts at most 40% of the target); DojiFunded 2-Step.
+Costs per round trip as used there plus 2 bp extra for coins other than BTC and ETH; holding 3 bp of notional a day. Equity marked hourly; the worst price of every open coin inside the hour is summed (pessimistic). Leverage: BTC/ETH per firm, other coins 2x; positions above it are cut.
+New account after a breach: open positions are re-entered at cost.
+
+## Pass (per program): stage 2 only, nothing is told to Jx as a pass before a separate 5-minute replay
+C1 2024-26 >= $10K/yr and >= 2x cash; C2 2021-23 walk-forward >= 0; C3 2024-26 > 0 at 2x cost; C4 the median of training on 2, 3 and 4 years >= $10K; C5 beats random directions (same signals, 100 runs) at the 95th percentile.
+About 14 programs are tried, so one lone pass is weak evidence.
