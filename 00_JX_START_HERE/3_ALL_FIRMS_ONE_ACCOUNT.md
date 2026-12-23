@@ -10,7 +10,7 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | WSFunded Ultra (1 account max; US100 commission unconfirmed) | CFD | 24,509 | 11,109 | 2.2x | 60 | 182 | 1,587 | 2,529 | 0% |
 | Finotive 1-Phase ($0 US100 commission confirmed on its own page) | CFD | 23,599 | 5,850 | 4.0x | 63 | 179 | 1,300 | 2,285 | 0% |
 | **FundingPips 1-Step Flex** ($0 US100 commission confirmed on its own page) | CFD | 26,243 | 2,664 | 9.9x | 65 | 212 | 1,332 | 3,066 | 0% |
-| FunderPro Classic | CFD | 29,233 | 6,468 | 4.5x | 76 | 203 | 1,078 | 2,028 | 0% |
+| ~~FunderPro Classic~~ OUT (22 Dec: $7/lot commission; −$6.0K/yr in 2016-20) | CFD | 2,616 | 12,397 | 0.2x | | | | | |
 | Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $17.5K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
 | CMC Funded Direct 100K (new 22 Dec; needs Trader API bot port; commission unread, fails at $5/lot) | CFD | 29,971 | 4,392 | 6.8x | | | | | |
 | AIFO 2-Step (re-run 22 Dec on audited model; on hold: index commission unread, $4.7K if $8/lot) | CFD | 25,941 | 3,143 | 8.8x | | | | | |
@@ -18,8 +18,8 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 | FXIFY Pay Later 1-Step 100K (22 Dec; $5 entry + $569 at pass) | CFD | 12,384 | 2,296 | 5.4x | 107 | 229 | 579 | 3,800 | 16% |
 | Audacity Ability One 100K (ON HOLD: $10/lot commission; −$1.6K/yr if US100 lot = $1/pt, $13.9K if $10/pt; Malaysia unread) | CFD | 15,694 at $0 | 4,392 | 3.6x | 106 | 198 | 1,647 | 8,927 | 21% |
 | Blueberry 1-Step Classic (23 Dec: bot approved, per Jx; news days skipped; $8.7K if spread is 1 point wider) | CFD | 15,030 | 3,630 | 4.1x | 122 | 238 | 1,815 | | 0% |
-| Hola Prime 1-Step Fly | CFD | 29,080 | 3,352 | 8.7x | 54 | 170 | 958 | 2,826 | 0% |
-| Funded Squad 1-Step Lite | CFD | 20,220 | 10,935 | 1.8x | 92 | 198 | 2,916 | 9,730 | 3% |
+| ~~Hola Prime 1-Step Fly~~ OUT (rules unreadable; $4.1K/yr if the audit's rules are right) | CFD | 28,198 | 12,427 | 2.3x | 36 | 125 | 2,394 | 6,611 | 0% |
+| ~~Funded Squad 1-Step Lite~~ OUT (22 Dec re-price) | CFD | 6,418 | 8,019 | 0.8x | 66 | 174 | 2,187 | 1,900 | 3% |
 | Lucid Flex 50K | Futures | 5,794 | 2,084 | 2.8x | 74 | 175 | 482 | 1,431 | 0% |
 | Elevate X Standard 50K | Futures | 3,877 | 7,551 | 0.5x | 141 | 281 | 1,121 | 1,776 | 0% |
 | TTP Prime 50K | Futures | 3,291 | 5,135 | 0.6x | 136 | 300 | 851 | 947 | 0% |

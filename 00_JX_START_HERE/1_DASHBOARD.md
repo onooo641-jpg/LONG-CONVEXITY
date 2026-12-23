@@ -53,7 +53,12 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order (23 Dec, after reading the firms' own commission pages): FundingPips (least cash) and Finotive 1-Phase Pro (highest profit, needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time), then Finotive 1-Phase. All three have $0 US100 commission on their own pages. Also good now: **FXIFY Pay Later $200K** ($5 to start). After those: Blueberry (thin). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).**
+**Buy, in order (23 Dec): 1. FXIFY Pay Later $200K ($5 to start, passes even at $6/lot commission). 2. FundingPips (little cash; $0 US100 commission on its own page). 3. Finotive 1-Phase Pro (needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time). Then Venus (young firm, commission unread but passes at every level tested), Finotive 1-Phase and Blueberry (thin). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).**
+
+**CFD count (23 Dec): 12 firms pass on numbers.**
+- **5 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry.
+- **4 waiting on one check:** WSFunded, AIFO, Audacity, CMC.
+- **3 not recommended (payout complaints):** Atlas, Hex, Alpha Forex Capital.
 
 **New firm scan (23 Dec, "go on dont stop"):** six firms earlier lists missed. **Hex Funded 2-Step $200K** passes on numbers ($34-38K/yr, $2.2-3.7K cash) but is not in the table: several refused payouts in its reviews and Malaysia not confirmed (5_QUESTIONS_TO_CHECK, part C). The other five fail. The buy order does not change.
 
