@@ -11,6 +11,39 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
+## New: the bot now takes the pass the moment it is there (23 Dec) → about +22% profit
+
+In the challenge, the bot used to let a winning trade run even after the account had already reached the pass target. Often the price came back and the pass was lost.
+**Now it closes the trade at the target.** Averages over 200 shuffled histories, 2024-26 market:
+
+| Account | Before $/yr | **Now $/yr** | Gain | Challenges passed, before → now |
+|---|---|---|---|---|
+| Finotive 1-Phase Pro $100K ⚠ | 42,688 | **58,588** | +37% | 38% → 50% |
+| Venus 1-Step $100K ⚠ | 48,320 | **52,341** | +8% | 69% → 73% |
+| Finotive 1-Phase $100K ⚠ (challenge risk now 2%) | 27,801 | **41,444** | +49% | 41% → 50% |
+| **FundingPips Flex $100K** | 26,689 | **29,135** | +9% | 48% → 56% |
+| **FXIFY Pay Later $200K** (challenge risk now 1.5%) | 22,994 | **25,694** | +12% | 58% → 65% |
+| Blueberry $100K (thin) | 15,397 | **17,279** | +12% | 47% → 49% |
+| All six | 183,889 | **224,481** | **+22%** | |
+
+- It also held on 2016-23 with spreads 1 point worse (+15% to +81%), and a second simulator written separately agrees.
+- Tested in real MT5 with a simulated broker: the bot did the same as the backtest on 726 of 729 days. That test also caught a bug in the new rule (fixed). It is not a broker demo yet.
+- **Use bot v1.29 and the new files in `presets/`.** Older copies don't have this.
+
+**Could you make far more by buying many copies at the same firm?** The limits allow it (FundingPips 4 x $100K; Finotive $600K of each type). But it only pays if the firms keep paying:
+
+| Typical own profit after 2 years, $5,000 start, no Venus, spreads 1 point worse | One account per type | Filled up with copies |
+|---|---|---|
+| Firms never stop paying | $209K | **$621K** |
+| Each firm stops after paying you $100K | $159K | $182K |
+| Each firm stops after paying you $50K | **$113K** | $100K |
+| Each firm stops after paying you $25K | **$57K** | $48K |
+
+So: **don't buy copies at the start.** Think about copies only at a firm that has already paid you a lot. How much each firm really pays is now the limit, not the strategy. The same trade runs on every copy, so they all win or lose together.
+Finotive also says it watches for "stacking correlated trades", so copies there are riskier.
+
+---
+
 ## Start here: the buying plan (23 Dec)
 
 **Start with $3,000 to $5,000 and open accounts one at a time.** I compared six ways of buying on 200 made-up 2-year histories, each
@@ -21,18 +54,18 @@ shuffled together from real weeks. This one lost the starting money least often:
 3. Venus ($450) is optional, and only once a payout has covered it. It has the best numbers but the weakest proof (below).
 4. Once you hold **over $10,000**, use the full sizes for new accounts (FundingPips $100K, FXIFY $200K).
 
-| Chance of losing the whole start within 2 years (without Venus) | Buying several at once | **This plan** |
-|---|---|---|
-| Start $3,000, 2024-26 market | 26% | **8%** |
-| Start $3,000, 2016-23 market and spreads 1 point worse | 38% | **24%** |
-| Start $5,000, 2024-26 market | 16% | **3%** |
-| Start $5,000, 2016-23 market and spreads 1 point worse | 28% | **16%** |
+| Chance of losing the whole start within 2 years (without Venus, spreads 1 point worse) | Buying several at once | This plan, old bot | **This plan, bot v1.29** |
+|---|---|---|---|
+| Start $3,000, 2024-26 market | 32% | 12% | **9%** |
+| Start $3,000, 2016-23 market | 38% | 24% | **18%** |
+| Start $5,000, 2024-26 market | 22% | 8% | **6%** |
+| Start $5,000, 2016-23 market | 28% | 16% | **10%** |
 
 - After one year, between 1 in 5 and 2 in 5 starts are still down. It is slower too: the typical first-year profit is about half to two thirds of buying several at once. In the worst case tested ($3,000, older market, wider spreads) it is only about $2,700.
 - Why one at a time: every account takes the same trade, so they all lose together.
 - These numbers assume every payout is paid, and that a $50K account behaves like half a $100K one. A refused payout makes them worse.
 
-**What each account makes on average.** The big table below is one history: what really happened in 2024-26. These are averages of 200 shuffled histories, a fairer guide:
+**What each account made on average with the old bot (v1.28; new averages are in the first table).** The big table below is one history: what really happened in 2024-26. These are averages of 200 shuffled histories, a fairer guide:
 
 | Account | Average $/yr | Bad to good luck (5% to 95% where shown) | Histories that lost money | Cash needed in a bad case (1 in 10) |
 |---|---|---|---|---|
@@ -43,7 +76,7 @@ shuffled together from real weeks. This one lost the starting money least often:
 | **FXIFY Pay Later $200K** | **22,994** | bad: 4,671 | 2% | 5,190 |
 | Blueberry $100K (thin) | 15,397 | bad: 1,897 | 1.5% (9.5% on 2016-23) | 6,655 |
 
-- **Bot settings: no change.** I retested sizes on these histories and none was clearly better.
+- **Bot settings:** plain size changes did not help. Closing at the target did (first table), and with it the challenge risk goes up at FXIFY (1.5%) and Finotive 1-Phase (2%).
 - **Venus ⚠:** its site names no company, I found no outside proof that it pays, and one May 2026 review says two funded accounts were disabled. Never risk more than one $450 account before its first payout arrives.
 - **Finotive ⚠:** its terms let it refuse "gambling" at its own judgement, and some Nov-Dec 2026 reviews say payouts were cut to 10%.
 - **Bot files fixed 23 Dec:** the Finotive files had no size limit, so in quiet markets the bot could have gone over Finotive's 12.5x limit. They now stop at 10x, as tested. **Use the files in `presets/` from today, not older copies.** New files: FundingPips 50K, FXIFY 50K, Venus.

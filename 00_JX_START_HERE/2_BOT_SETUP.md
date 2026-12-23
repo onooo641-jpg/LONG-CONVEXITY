@@ -1,10 +1,17 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
-## Ready-made settings files (updated 23 Dec: download them again, Finotive now has its size limit)
+## New in v1.29 (23 Dec): closes the challenge at the target
+- `InpPassPct` = the firm's profit target in %. The bot closes the trade as soon as the account reaches it, then stops trading until you load the **funded** file.
+- `InpPassMinDays` = profitable days the firm wants first (Finotive and Blueberry 3, others 0).
+- `InpPassCommLot` = commission per lot, round trip, if your account is charged one (0 = none). Check it on the demo.
+- Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry 10. All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
+- These rows replace the `InpEvalRiskPct` shown for those two firms in the table below.
+
+## Ready-made settings files (updated 23 Dec: download them again for v1.29)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
 `wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100
 M1 chart, Inputs tab, **Load**, pick the file. Check the symbol's contract size first (Hola: see the note in the
@@ -22,15 +29,15 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 |---|---|---|---|---|---|
 | Finotive 1-Phase Pro (**`InpMaxLev` 10, added 23 Dec; funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 0 | 39,563 (22 Dec audit: US100 trades, 3 profitable days, 2% strike) | 10,054 |
 | WSFunded Ultra 2-Phase (ONE account only: copy-trading rule; **funded `InpRiskPct` 1.25**, CFDBOOST; `InpLimitSec` **0**, limit off 21 Dec) | 935 | **2.0** | 60 | 24,509 (22 Dec: official Ultra rules, 4 days per phase, payouts 15 then every 10 days) | 7,935 |
-| Finotive 1-Phase (**`InpMaxLev` 10, added 23 Dec**; `InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | 0 (= 1.0) | 0 | 23,599 (22 Dec audit) | 5,850 |
+| Finotive 1-Phase (**`InpMaxLev` 10, added 23 Dec**; `InpSoftStopH` **0**, soft stop off 21 Dec) | 935 | **2.0** (v1.29) | 0 | 23,599 (22 Dec audit) | 5,850 |
 | FunderPro Classic (no Swing; funded: `InpMaxLev` 6, `InpNewsHold` true + ISM/FOMC news file; **`InpSoftStopH` 1.5**, CFDTICK2; `InpLimitSec` **0**, limit off 21 Dec) | 935 | 1.5 | 0 | **OUT 22 Dec**: $7/lot index commission (official) -> 2,616 | 6,468 |
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | ~~30,762~~ don't buy: rules unreadable (22 Dec audit: ~4K/yr if 1:10 funded + 50% best day) | 12,427 |
 | **FundingPips 1-Step Flex 50K: first account of the plan** (`InpAccountSize` 50000, `InpMaxLev` 20 challenge / 5 funded; file `fundingpips50k`) | 935 | 1.5 | 0 | about half the 100K row | about half |
-| FXIFY Pay Later 50K (`InpAccountSize` 50000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; file `fxify50k`) | 935 | 0.75 | 0 | about a quarter of the 200K row | about a quarter |
+| FXIFY Pay Later 50K (`InpAccountSize` 50000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; file `fxify50k`) | 935 | **1.5** (v1.29) | 0 | about a quarter of the 200K row | about a quarter |
 | Venus 1-Step (challenge and funded 1.0, `InpMaxLev` 20; file `venus`) | 935 | 1.0 | 0 | 50,308 | 1,350 |
 | FundingPips 1-Step Flex (`InpMaxLev` 20 challenge / 5 funded, official leverage; CFDFPLEV) | 935 | 1.5 | 0 | 26,243 (22 Dec audit) | 2,664 |
 | Blueberry 1-Step Classic (funded `InpRiskPct` 0.75, `InpMaxLev` 8, `InpNewsHold` true + `news_red_2027.csv`, both phases) | 935 | 0.75 | 0 | 15,030 (23 Dec, news days skipped) | 3,630 |
-| FXIFY Pay Later 200K (`InpAccountSize` 200000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; trades every day, no news file) | 935 | 0.75 | 0 | 25,212 | 4,136 |
+| FXIFY Pay Later 200K (`InpAccountSize` 200000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; trades every day, no news file) | 935 | **1.5** (v1.29) | 0 | 25,212 | 4,136 |
 | Funded Squad 1-Step Lite (`InpF` 0.15; **funded `InpRiskPct` 0.375** because of its $3,000/day funded profit cap, CFDADDON 21 Dec; last choice) | 950 | **2.5** (CFDLEVER) | 60 | 6,418 (real cost x2, official rules) | 8,019 |
 
 **Add-ons at checkout (CFDADDON, 21 Dec):** FunderPro 90/10 split: buy if it costs under $270 per account; WSFunded 90% split: under $235. FundingPips: keep the Bi-Weekly 80% reward cycle (On Demand 100% is worse in weak years). Funded Squad 100% split (official: 20% of the fee, ~$146): worth it if you use Funded Squad at all.

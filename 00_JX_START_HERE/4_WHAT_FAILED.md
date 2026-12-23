@@ -17,6 +17,9 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | **Funded Squad at $24.5K/yr** (CFDADDON Addendum A, 21 Dec) | Corrected to $6.4K | Its official page (read 21 Dec) shows an 80% split (the model had 90%) and a $3,000/day profit cap on funded accounts: our target days make $8,000 at 1% risk, the rest is deducted. Re-priced on its real rules with funded risk 0.375%: $6.4K/yr ($9.5K with the 100% split add-on). Now the weakest CFD firm. |
 | Funded Squad add-ons other than the 100% split (weekly rewards, rewards on demand, no-hold alone) | Not worth buying | Weekly/on-demand add almost nothing under the $3K cap; removing the hold helps 2024-26 but loses money in 2016-20. |
 | More size after losses ("recover") | **Banned, not used** | It would add 11-29%, but Finotive's terms (§7.26) call "increasing volume after a loss" gambling, FunderPro and WSFunded ban martingale, and FundingPips asks for at most 1% risk per trade idea. |
+| Changing size with the account's balance, worked out exactly (23 Dec) | Dead | The best possible rule adds only 2-8% (Venus aside), so there is nothing left to find in sizing. |
+| Taking small wins to collect "profitable days" faster at FXIFY and Blueberry (23 Dec) | Fail | It cuts the big winners that make the money. |
+| Filling firms up with copies of the same account (23 Dec) | Not used | Triples profit only if firms never stop paying; earns less if each firm stops at $25-50K. |
 | FundingPips 1-Step Labs (CFDLABS) | Fail | A 1% daily loss limit that counts open losses doesn't fit a strategy that loses about 80% of its trades. |
 
 ## Prop firms that are out

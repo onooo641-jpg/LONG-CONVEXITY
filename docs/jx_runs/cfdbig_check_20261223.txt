@@ -2,7 +2,7 @@
 2016-2023, a challenge started on every trading day, +1 point: pass rate | average trading days per try | fees per pass
   FundingPips 100K         1.50%       44%   13d   28 days/pass $1,498  |  1.50% lock  52%   10d   20 days/pass $1,290  |  1.50% lock  52%   10d   20 days/pass $1,290
   FXIFY 200K               0.75%       52%   12d   23 days/pass $   10  |  0.75% lock  60%   10d   17 days/pass $    8  |  1.50% lock  62%    4d    6 days/pass $    8
-  Finotive 1-Phase / Pro   1.00%       39%   15d   39 days/pass $1,683  |  1.00% lock  44%   13d   29 days/pass $1,481  |  2.00% lock  45%    8d   17 days/pass $1,435
+  Finotive 1-Phase / Pro   1.00%       39%   15d   39 days/pass $1,683  |  1.00% lock  44%   13d   29 days/pass $1,479  |  2.00% lock  45%    8d   17 days/pass $1,435
   Finotive Pro (2% both)   2.00%       34%   10d   30 days/pass $2,681  |  2.00% lock  45%    8d   17 days/pass $2,018  |  2.00% lock  45%    8d   17 days/pass $2,018
   Venus 100K               1.00%       62%   23d   37 days/pass $  727  |  1.00% lock  68%   18d   27 days/pass $  666  |  1.00% lock  68%   18d   27 days/pass $  666
   Blueberry 100K           0.75%       32%   28d   88 days/pass $1,876  |  0.75% lock  36%   24d   68 days/pass $1,683  |  0.75% lock  36%   24d   68 days/pass $1,683

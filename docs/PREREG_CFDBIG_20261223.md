@@ -54,3 +54,5 @@ Part B: Venus' published scaling plan adds 1.12-1.16x on top on 2024-26 (not cou
 
 **Correction found by the MT5 harness (same day).** With one profitable day still missing and the balance a few cents short of the target, the rule took a near-zero profit that did not count as a profitable day, and could
 repeat it for days. Rule now: while a profitable day is missing, the take-profit is at least +0.55%. Affects only firms with a 3-day rule (Finotive both, Blueberry); bot, engine, separate simulator and all runs redone.
+After the fix (all runs twice, identical): Finotive 1-Phase $41,444, Pro $58,588, Blueberry $17,279; six accounts $224,481/yr. MT5 harness: target-close account equal to a separate Python account on 726 of 729 days (99.59%, bar
+98%; the 3 misses follow one near-tie on 2026-05-11); the normal modes are unchanged (99.7-99.9%). EA v1.29 compiles with 0 errors and 0 warnings.

@@ -1,16 +1,16 @@
 
 16-23 pool, +1 point, 200 histories. own profit in cash: 1y 5%/median | 2y 5%/median | 2.8y 5%/median | worst own cash median/90% | wiped | below start after 2y | most accounts (median) | most paid by one firm
   one each, no Venus, each firm stops at $25K   -4,633   20,732 |   -4,825   44,608 |   -4,825    46,969 |  2,157  4,760 |  10% |  12% |   5 |   23,977
-  copies, no Venus, each firm stops at $25K    -4,698   13,845 |   -4,857   35,257 |   -4,879    39,016 |  2,800  4,841 |  14% |  20% |  11 |   24,056
-  one each, no Venus, each firm stops at $50K   -4,633   29,775 |   -4,825   79,403 |   -4,825   104,939 |  2,118  4,760 |  10% |  12% |   5 |   48,417
-  copies, no Venus, each firm stops at $50K    -4,698   16,858 |   -4,857   68,912 |   -4,857    86,994 |  2,824  4,781 |  13% |  18% |  17 |   48,721
-  one each, no Venus, each firm stops at $100K   -4,633   31,473 |   -4,825  119,731 |   -4,825   164,242 |  2,157  4,760 |  10% |  12% |   5 |   96,945
-  copies, no Venus, each firm stops at $100K   -4,698   18,740 |   -4,857  135,238 |   -4,857   166,908 |  2,824  4,781 |  13% |  18% |  18 |   98,226
+  copies, no Venus, each firm stops at $25K    -4,698   13,472 |   -4,857   34,961 |   -4,879    39,016 |  2,800  4,841 |  14% |  20% |  11 |   24,040
+  one each, no Venus, each firm stops at $50K   -4,633   29,775 |   -4,825   79,403 |   -4,825   105,189 |  2,118  4,760 |  10% |  12% |   5 |   48,422
+  copies, no Venus, each firm stops at $50K    -4,698   16,858 |   -4,857   68,912 |   -4,857    86,994 |  2,824  4,781 |  13% |  18% |  17 |   48,674
+  one each, no Venus, each firm stops at $100K   -4,633   31,473 |   -4,825  119,731 |   -4,825   164,242 |  2,157  4,760 |  10% |  12% |   5 |   96,914
+  copies, no Venus, each firm stops at $100K   -4,698   18,740 |   -4,857  136,247 |   -4,857   166,908 |  2,824  4,781 |  13% |  18% |  18 |   98,274
 
 24-26 pool, +1 point, 200 histories. own profit in cash: 1y 5%/median | 2y 5%/median | 2.8y 5%/median | worst own cash median/90% | wiped | below start after 2y | most accounts (median) | most paid by one firm
-  one each, no Venus, each firm stops at $25K   -4,140   29,879 |   -4,650   57,481 |   -4,661    58,732 |  1,310  4,632 |   6% |   8% |   5 |   24,019
-  copies, no Venus, each firm stops at $25K    -4,256   24,317 |   -4,700   48,389 |   -4,803    50,608 |  1,412  4,632 |   7% |  10% |  12 |   24,168
-  one each, no Venus, each firm stops at $50K   -4,140   45,890 |   -4,650  113,248 |   -4,661   137,492 |  1,310  4,632 |   6% |   8% |   5 |   48,723
-  copies, no Venus, each firm stops at $50K    -4,256   37,169 |   -4,700  100,419 |   -4,796   117,824 |  1,412  4,632 |   7% |   9% |  17 |   48,938
-  one each, no Venus, each firm stops at $100K   -4,140   51,766 |   -4,650  158,655 |   -4,661   213,990 |  1,310  4,632 |   6% |   8% |   5 |   97,251
-  copies, no Venus, each firm stops at $100K   -4,256   58,551 |   -4,700  181,753 |   -4,796   219,098 |  1,420  4,632 |   7% |   9% |  18 |   98,515
+  one each, no Venus, each firm stops at $25K   -4,280   29,879 |   -4,650   57,481 |   -4,661    58,732 |  1,310  4,632 |   6% |   8% |   5 |   24,016
+  copies, no Venus, each firm stops at $25K    -4,256   24,317 |   -4,700   48,337 |   -4,803    50,608 |  1,412  4,632 |   7% |  10% |  12 |   24,168
+  one each, no Venus, each firm stops at $50K   -4,280   45,890 |   -4,650  113,381 |   -4,661   137,492 |  1,310  4,632 |   6% |   8% |   5 |   48,723
+  copies, no Venus, each firm stops at $50K    -4,256   37,169 |   -4,700  100,419 |   -4,796   117,824 |  1,412  4,632 |   7% |   9% |  17 |   48,884
+  one each, no Venus, each firm stops at $100K   -4,280   51,766 |   -4,650  158,655 |   -4,661   213,990 |  1,310  4,632 |   6% |   8% |   5 |   97,252
+  copies, no Venus, each firm stops at $100K   -4,256   58,551 |   -4,700  181,753 |   -4,796   219,098 |  1,420  4,632 |   7% |   9% |  18 |   98,458
