@@ -67,3 +67,8 @@ CFDVANTA: 36 cells, choice (challenge/Classic/Grow+Pro risk) (0.015, 0.0075, 0.0
 - The chosen cell's worst-years score is negative (-$4,079/yr), so this is a thin candidate even when it passes. No repeat run: not adopted.
 - Off-hours book sample 23 Dec 03:04 UTC (48 snapshots): $500K costs 1.9-2.2 points a side, $1M 2.8-2.9. That is already the +2/+4 case, before the open.
 - Risk noted: Vanta has paid out $1.48M against $0.82M of evaluation sales (its own transparency page), so payouts are not covered by fees.
+
+## Final verdict on Vanta: FAIL (opening book sampled 23 Dec 09:28-10:08 NY, `data/public/xyzbook_20261223_1508.parquet`, 240 snapshots)
+09:33-09:45 NY medians (buy / sell, points from mid): $500K 3.42 / 2.50, $1M 4.50 / 3.41, i.e. 5.9 and 7.9 a round trip (90th percentile 6.2 / 4.1 and 7.4 / 5.0). The engine already has 2, so that is
+about +4 / +6. The pre-registered case that covers it is (5,8): $6,877/yr, 2016-20 -$13,253: FAIL; (3,5) fails too. 09:45-10:10 is no better ($500K 5.2, $1M 7.0). One day only, two days before Christmas, so a
+normal day may be cheaper; the off-hours sample was already at the +2/+4 limit, and the plan was thin and needs a new bot connection. Not re-sampled, not adopted.

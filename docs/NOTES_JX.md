@@ -2800,3 +2800,5 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-23 CFDBIG3 (Jx: "keep finding more ways to improve profit"):** one gain, BrightFunded at 1.5%/1.25% (+22% there, eight account types $274.1K/yr on paper). Reason: at 1.25% and up a single full winner passes a whole phase. Everything else failed. With the strategy, sizes and firm list this worked over, profit now scales mainly with account size at firms that really pay.
 
 - **2026-12-23 CFDVERIFY (Jx: "verify the other cfd firms through any means possible"):** Jx allowed the firms' own sites in the session network, which settled most open points in one evening. WSFunded ready; Blueberry Flex 1-Step found and passed. Lesson: ask for the hosts early instead of relying on search extracts.
+
+- **2026-12-23 Vanta: FAIL.** Opening order book costs about 6 points a round trip at $500K and 8 at $1M; the plan only survived about 4 and 6.
