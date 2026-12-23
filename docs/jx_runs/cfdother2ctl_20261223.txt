@@ -1,0 +1,5 @@
+CONTROL NQ (firms that already pass): 799,543 five-minute bars 2015-06-01..2026-10-27; 9,660 settings x risk cells x 4 programs
+  FundingPips 1-Step Flex 100K DRIVE0930+120 f0.1 k20 10d risk 1.0%/1.0% pay (14, 0.0, 0) | score 24,014 | 24-26 4,258 21-23 28,962 early 24,014 | cash 9,186 ratio 0.5 bought 27 payouts 6 | 2x cost -1,469 | top-20 median 12,310 | fail C1,C3
+  Finotive 1-Phase 100K      DRIVE0930+60 f0.1 k8 3d risk 1.5%/1.5% pay (7, 0.0, 0) | score 45,125 | 24-26 42,925 21-23 57,486 early 45,125 | cash 11,700 ratio 3.7 bought 80 payouts 24 | 2x cost 34,223 | top-20 median 18,233 | PASS stage 1
+  Finotive 1-Phase Pro 100K  DRIVE0930+60 f0.1 k8 3d risk 1.5%/1.5% pay (7, 0.0, 0) | score 38,260 | 24-26 38,684 21-23 59,078 early 38,260 | cash 12,796 ratio 3.0 bought 74 payouts 27 | 2x cost 18,726 | top-20 median 23,838 | PASS stage 1
+  Venus 1-Step 100K          DRIVE0930+120 f0.1 k8 10d risk 1.5%/1.5% pay (14, 0.0, 5) | score 90,252 | 24-26 55,697 21-23 101,178 early 90,252 | cash 4,950 ratio 11.3 bought 38 payouts 12 | 2x cost 46,013 | top-20 median 40,654 | PASS stage 1

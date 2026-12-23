@@ -2770,3 +2770,7 @@ Jx was right that the news rule should not cost FXIFY $10K/yr: only ~4 trades a 
 ## CFDOTHER (23 Dec 2026)
 Jx: try other types of prop firms. The CFD bot had never been priced at crypto/perp firms. Propr Max ($3.6K/yr) and Crypto Fund Trader ($4-7K/yr) fail: a 10-12% target with a 5% floor eats the fees.
 Vanta (Hyperliquid prices) is borderline: $15.5K/yr on the 60/40 plan at the cheapest cost case, negative 2016-20 with 1 more point. Opening-spread sample due 23 Dec 14:20 UTC. See docs/PREREG_CFDOTHER_20261223.md.
+
+## CFDOTHER2 (23 Dec 2026)
+Jx was right that CFDOTHER only ran the old bot. ~68,000 new settings on six markets at Propr (5 plans), Crypto Fund Trader (2) and Vanta: none passes 2024-26. The same search does pass Finotive and Venus.
+Perp firms ask a 9-12% target with a 3-6% loss limit; the firms that work give a loss limit close to or above the target. Lead for the CFD book: 10:30 entry held up to 3 days (untested on the main engine).

@@ -56,6 +56,7 @@ floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are stil
 **Buy, in order (23 Dec, after reading the firms' own commission pages): FundingPips (least cash) and Finotive 1-Phase Pro (highest profit, needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time), then Finotive 1-Phase. All three have $0 US100 commission on their own pages. Also good now: **FXIFY Pay Later $200K** ($5 to start). After those: Blueberry (thin). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).**
 
 **Other types of prop firm (23 Dec):** none added. Stock, options and first-loss firms don't suit the bot. Of the crypto firms, Propr ($3.6K/yr) and Crypto Fund Trader ($4-7K/yr) are too low.
+I then searched about 68,000 new setups for them on Nasdaq, S&P, Bitcoin, Ethereum and gold (gold only a quick test): still none passes. They want 9-12% profit but close you at a 3-6% loss. Our passing firms allow a loss nearly as big as the target, or bigger.
 **Vanta** is borderline: about $15.5K/yr on $4.9K cash ($549 account, 60% split), but one more point of trading cost turns 2016-20 negative. It also needs a new bot connection. Its spread at the New York open is being measured tonight; don't buy it.
 
 **FXIFY and Blueberry (23 Dec, final after your news question):** the news rule only covers trades that open or close within 2 minutes of red news. The bot does that about 4 times a year (12 of 727 trades), and all 12 were losing trades, so there is no profit to take away.

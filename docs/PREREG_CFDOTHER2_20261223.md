@@ -56,3 +56,17 @@ All 28 cells failed. The ETH Propr cells earn $32-48K/yr in 2024-26 but at $/yr 
   pays its own market's cost and leverage cap. Same score, windows (choice 2018-23) and pass rule. Nothing about 2024-26 enters the choice.
 - **Gold pilot**: Dukascopy rate-limits this machine (HTTP 429), so the download was stopped. Pilot on Binance PAXGUSDT (gold token, from 2020-09), kill-only: gold is dropped if no
   program's top-20 median reaches $5K/yr in 2024-26; otherwise real gold bars are fetched and the search is repeated on them.
+
+## Results (23 Dec): no program passes Stage 1 on any market; the control passes
+- About 68,000 market x strategy settings (NQ, ES, BTC, ETH, BTC+ETH pair, PAXG gold pilot, NQ+crypto combos), each with 9-18 risk cells, x 7-8 programs. 0 passes.
+- Best 2024-26 $/yr among chosen settings: ETH at Propr Pro $48,202 (cash $37,047, 1.3x, ~88 accounts a year) and Propr Classic $32,042 (cash $34,965, 0.9x). Fail on cash, and the
+  account count is close to Propr's ban on repeated maximum-risk purchases. Closest on ratio: BTC MOM20 at Propr Pro $13,008 on $7,689 (1.7x), but its top-20 median is -$538 (one lucky cell).
+- Real effect found: fading the first 30-120 minutes after 00:00 UTC on ETH and BTC is positive gross in most years 2018-26 (ETH +60 min: t = 5.9 over 3,333 days, ~0.15 R before cost at
+  a 1.9% stop) but taker fees leave +0.025 R in 2024-26. Not enough for these rules.
+- **Positive control** (`scripts/cfdother2ctl_20261223.py`): the same search on CFD programs passes Finotive 1-Phase ($42,925, 3.7x), 1-Phase Pro ($38,684, 3.0x) and Venus ($55,697, 11.3x);
+  FundingPips' chosen cell fails (C1, C3) though its top-20 median is $12,310. So the search can find passes; the difference is the rule shape: those firms' loss limit is 75-190% of
+  the target, the perp firms' is 33-60% (CFT 2-Phase 77% over two phases, with higher cost and monthly payouts).
+- Gold: pilot only (PAXG). Its best program (Vanta) has a top-20 median of $6,118, above the $5K kill line but under the $10K bar. Real gold bars were not fetched (source rate limit; no
+  workaround), so gold is **not fully tested**.
+- Lead, not a result: in the control, a 10:30 New York entry held up to 3 days beats the current bot's figure at Finotive and Venus on this simpler engine (no ticks, no floating-loss strike).
+  Needs its own pre-registration on the main engine and a check of the firms' overnight rules.
