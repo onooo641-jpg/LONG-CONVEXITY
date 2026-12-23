@@ -416,12 +416,34 @@ BATCH["30"] = {     # CFDPAP (docs/PREREG_CFDPAP_20261223.md)
     **{f"FundingRock PAYP 200K lev{lv}{' guard' if g else ''} [needs port]": _rock(lv, g) for lv in (4, 12) for g in (0, 1)},
 }
 
+_UC = [1500.0, 2200.0, 3000.0] + [4000.0] * 600
+
+
+def _uzo(fee, tg, d, m, tr, flex, lv, g=0):
+    f = (fu(d, m, ("every", 14), split=.8, trail=tr, caps=_UC, min_pay=.03, min_pd=4, pd_pct=.005) if flex else
+         fu(d, m, ("ondemand", 1, 0.0, .01), split=.9, trail=tr, caps=_UC, cons=.20, **({"day_cap": .012} if g else {})))
+    return (dict(size=K, fee=fee, evals=[ev(t, d, m, trail=tr, min_days=5) for t in tg], funded=f), lv, .01, "help.uzo.com CFD compare table; caps and price from review sites")
+
+
+def _carrot(fee, tg):
+    return (dict(size=K, fee=fee, evals=[ev(t, .04, .08) for t in tg], funded=fu(.04, .08, ("ondemand", 1, 0.0, .001), split=.8, trail=True, lock_on_pay=True)), 5, .01,
+            "carrotfunding.io rulebook; own terminal, 5x")
+
+
+BATCH["31"] = {     # CFDSCAN (docs/PREREG_CFDSCAN_20261223.md)
+    **{f"UZO One Step 100K lev{lv}{' guard' if g else ''}": _uzo(200.0, (.06,), .03, .06, True, 0, lv, g) for lv in (4, 24) for g in (0, 1)},
+    **{f"UZO Two Step 100K lev{lv}{' guard' if g else ''}": _uzo(199.0, (.06, .04), .04, .08, False, 0, lv, g) for lv in (4, 24) for g in (0, 1)},
+    **{f"UZO One Step Flex 100K lev{lv}": _uzo(384.0, (.09,), .03, .06, True, 1, lv) for lv in (4, 24)},
+    **{f"UZO Two Step Flex 100K lev{lv}": _uzo(356.0, (.06, .04), .03, .06, True, 1, lv) for lv in (4, 24)},
+    "Carrot 1-Phase 100K [by hand]": _carrot(799.0, (.10,)), "Carrot 2-Phase 100K [by hand]": _carrot(699.0, (.05, .10)),
+}
+
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
 
 
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP", "UZO ", "Carrot ")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
