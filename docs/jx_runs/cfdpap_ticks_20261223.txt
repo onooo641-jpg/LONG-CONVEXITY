@@ -1,0 +1,29 @@
+NOTE: ForReal PAP 1-Step 100K lev4: Stage A choice ORB585 f0.15 k4 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 100K lev4 guard: Stage A choice ODT615 f0.075 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 100K lev12: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 100K lev12 guard: Stage A choice ODT580 f0.125 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 200K lev4: Stage A choice ORB585 f0.15 k4 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 200K lev4 guard: Stage A choice ODT615 f0.075 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 200K lev12: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: ForReal PAP 1-Step 200K lev12 guard: Stage A choice ODT580 f0.125 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FundingRock PAYP 200K lev4 [needs port]: Stage A choice ODF615 f0.15 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FundingRock PAYP 200K lev4 guard [needs port]: Stage A choice ODT600 f0.075 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FundingRock PAYP 200K lev12 [needs port]: Stage A choice ORB615 f0.15 k3 has no tick data; grid at the bot setting OD575 f0.125 k8
+NOTE: FundingRock PAYP 200K lev12 guard [needs port]: Stage A choice ODT615 f0.15 k2 has no tick data; grid at the bot setting OD575 f0.125 k8
+CFDRESCUE Stage B: 2024-26 tick replay (bot quote rule, plain entry, cost x1) at the Part A risks; 2021-23 and 2016-20 on bars
+
+  program                                                           ER/RF   2024-26   2021-23   2016-20 cash 24-26
+  ForReal PAP 1-Step 100K lev4                               0.75%/0.50%    14,306    21,775     8,424      2,106
+  ForReal PAP 1-Step 100K lev12                              2.00%/0.75%    25,888    37,904    18,090      2,126
+  ForReal PAP 1-Step 200K lev4                               0.75%/0.50%    28,866    43,655    16,994      3,900
+  ForReal PAP 1-Step 200K lev12                              2.00%/0.75%    51,964    76,200    36,598      3,920
+  FundingRock PAYP 200K lev4 [needs port]                    0.75%/0.50%    12,963    25,880     7,537      3,012
+  FundingRock PAYP 200K lev12 [needs port]                   2.00%/0.50%    12,893    27,783     7,049      3,292
+
+First payout (context): days median / 90%, fees paid by then, median 1st payout, share never paid
+  ForReal PAP 1-Step 100K lev4                                 205   332     702  16,725    38%
+  ForReal PAP 1-Step 100K lev12                                164   254   1,404  25,852    26%
+  ForReal PAP 1-Step 200K lev4                                 205   332   1,300  33,451    38%
+  ForReal PAP 1-Step 200K lev12                                164   254   2,600  51,704    26%
+  FundingRock PAYP 200K lev4 [needs port]                      203   325   1,009  43,721    60%
+  FundingRock PAYP 200K lev12 [needs port]                     206   342   1,164  42,372    57%

@@ -1,0 +1,12 @@
+ForReal PAP 1-Step 100K lev4|0.0075|0.005
+ForReal PAP 1-Step 100K lev4 guard|0.005|0.005
+ForReal PAP 1-Step 100K lev12|0.02|0.0075
+ForReal PAP 1-Step 100K lev12 guard|0.005|0.005
+ForReal PAP 1-Step 200K lev4|0.0075|0.005
+ForReal PAP 1-Step 200K lev4 guard|0.005|0.005
+ForReal PAP 1-Step 200K lev12|0.02|0.0075
+ForReal PAP 1-Step 200K lev12 guard|0.005|0.005
+FundingRock PAYP 200K lev4 [needs port]|0.0075|0.005
+FundingRock PAYP 200K lev4 guard [needs port]|0.005|0.005
+FundingRock PAYP 200K lev12 [needs port]|0.02|0.005
+FundingRock PAYP 200K lev12 guard [needs port]|0.02|0.005

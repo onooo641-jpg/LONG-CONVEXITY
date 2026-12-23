@@ -1,0 +1,12 @@
+ForReal PAP 1-Step 100K lev4|ORB|585|0.15|4
+ForReal PAP 1-Step 100K lev4 guard|ODT|615|0.075|2
+ForReal PAP 1-Step 100K lev12|ORB|615|0.15|3
+ForReal PAP 1-Step 100K lev12 guard|ODT|580|0.125|2
+ForReal PAP 1-Step 200K lev4|ORB|585|0.15|4
+ForReal PAP 1-Step 200K lev4 guard|ODT|615|0.075|2
+ForReal PAP 1-Step 200K lev12|ORB|615|0.15|3
+ForReal PAP 1-Step 200K lev12 guard|ODT|580|0.125|2
+FundingRock PAYP 200K lev4 [needs port]|ODF|615|0.15|2
+FundingRock PAYP 200K lev4 guard [needs port]|ODT|600|0.075|2
+FundingRock PAYP 200K lev12 [needs port]|ORB|615|0.15|3
+FundingRock PAYP 200K lev12 guard [needs port]|ODT|615|0.15|2

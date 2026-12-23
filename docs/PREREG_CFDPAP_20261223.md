@@ -22,3 +22,12 @@ Why: FXIFY passes because a failed try costs $5. Which other firms sell that? De
 ## Test (same steps as FXIFY; no new choices)
 Stage A setting on 2016-23 (`cfdfirms4`), Part A challenge/funded risk grid chosen on 2016-23 (`cfdrescue`), then 2024-26 real ticks (`cfdrescueb`). Inputs known at 09:35 on the day.
 Pass: 2024-26 ticks >= $10K/yr, $/yr / cash >= 2, 2016-20 and 2021-23 >= 0, and still passing at +1 and +2 points of cost in both phases. Commission and US100 spread unread at both.
+
+## Stage B and Addendum A (written after Stage B, before the stress run)
+Ticks 2024-26: ForReal 200K $28,866 (sizing 4) / $51,964 (sizing 12) on $3.9K; 100K $14,306 / $25,888 on $2.1K; FundingRock 200K $12,963 / $12,893 on $3.0-3.3K.
+**Not a pass yet:** the median first payout is $33-52K from one $200K demo account, so the figure rests on a few very large withdrawals and on rules I could not open (site blocked here).
+Stress, same settings and ticks, ForReal 200K and 100K, sizing 4 and 12, FundingRock 200K (risk cells unchanged):
+- S0 none; S1/S2 +1/+2 points both phases; S3 $6/lot; S4 each payout at most 10% of the account; S5 at most 5%; S6 at most $10,000 (common industry cap); S7 80% split; S8 funded loss limit trailing 3% (a Trustpilot complaint);
+  S9 only one payout per funded account, then it is closed; S10 = S2 + S5. Above a cap the rest is forfeited (engine default).
+- Also the number of payouts in 2024-26 and the share of income from the largest one.
+**Verdict cell: sizing 4, S2 and S6 must both pass** (>= $10K/yr, ratio >= 2, all periods >= 0). S5, S8, S9 are reported as risks.
