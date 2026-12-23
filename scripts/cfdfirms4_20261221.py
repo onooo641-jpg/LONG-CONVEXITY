@@ -399,12 +399,29 @@ BATCH["29"] = {
 
 CONTEXT_LEV = {"AIFO 2-Step 100K": 4}   # if 2-Step funded counts as an "other account type" (1:10 x 0.4)
 
+def _pap(size, act, lv, g):
+    return (dict(size=size, fee=9.99, activation=act, evals=[ev(.04, .08, .15)],
+                 funded=fu(.03, .06, ("every", 14), first=30, split=.9, cons=.25, min_days=5, **({"day_cap": .01} if g else {}))), lv, .01,
+            "forrealfunding.com: $9.99 + fee at pass; 4%/8%/15% static; funded 3%/6% static, 5 days, best day 25%, 30 then 14 days, 90%")
+
+
+def _rock(lv, g):
+    return (dict(size=2 * K, fee=5.0, activation=999.0, evals=[ev(.03, 1.0, .08, trail=True)],
+                 funded=fu(.04, .08, ("ondemand", 1, 0.0, .0005), split=.8, trail=True, cons=.15, lock_on_pay=True, **({"day_cap": .0045} if g else {}))), lv, .01,
+            "$5 + $999 at pass; 3%, no daily, 8% trailing lock; funded 4% daily, best day 15%, on demand, 80%; cTrader/TradeLocker")
+
+
+BATCH["30"] = {     # CFDPAP (docs/PREREG_CFDPAP_20261223.md)
+    **{f"ForReal PAP 1-Step {z}K lev{lv}{' guard' if g else ''}": _pap(z * 1000.0, a, lv, g) for z, a in ((100, 692.0), (200, 1290.0)) for lv in (4, 12) for g in (0, 1)},
+    **{f"FundingRock PAYP 200K lev{lv}{' guard' if g else ''} [needs port]": _rock(lv, g) for lv in (4, 12) for g in (0, 1)},
+}
+
 b = os.environ.get("CFDF4_BATCH", "1")
 F3.P.clear()
 F3.P.update(BATCH[b])
 
 
-F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step")
+F3.RULES_READ = F3.RULES_READ + ("AIFO", "FTM 1-Step", "FTM 2-Step", "Investabl Ultra", "FundedVerse", "Investabl Pro 50K bd40", "Venus", "EverFunded", "Funded Right", "Wilson Blanc", "CMC Funded", "PropHelix", "Lark Beta", "FXIFY Pass Now", "FXC Funded", "Blueberry 1-Step Classic 100K official", "Audacity Ability One 100K official", "Audacity Ability Challenge", "Blueberry 1-Step Classic 100K official lev8", "FXIFY PNPL", "Now Trade", "TenTrade", "Shark Funded", "The Prop Trade", "Paid To Trade", "Gemscend", "Axiqon", "ATS 1-Step", "ForReal PAP", "FundingRock PAYP")
 F3.CURRENT = {}
 F3.OUT = {}
 F3.CHOICE_FILE = f"docs/jx_runs/cfdfirms4_b{b}_choice.txt"
