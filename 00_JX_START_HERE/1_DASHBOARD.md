@@ -91,7 +91,7 @@ In the challenge, the bot used to let a winning trade run even after the account
 | Finotive 1-Phase Pro $100K ⚠ | 42,688 | **58,588** | +37% | 38% → 50% |
 | Venus 1-Step $100K ⚠ | 48,320 | **52,341** | +8% | 69% → 73% |
 | Finotive 1-Phase $100K ⚠ (challenge risk now 2%) | 27,801 | **41,444** | +49% | 41% → 50% |
-| **FundingPips Flex $100K** | 26,689 | **29,135** | +9% | 48% → 56% |
+| **FundingPips Flex $100K** (now 0.9% funded risk: 28,593) | 26,689 | **29,135** | +9% | 48% → 56% |
 | **FXIFY Pay Later $200K** (challenge risk now 1.5%) | 22,994 | **25,694** | +12% | 58% → 65% |
 | Blueberry $100K (thin) | 15,397 | **17,279** | +12% | 47% → 49% |
 | All six | 183,889 | **224,481** | **+22%** | |
