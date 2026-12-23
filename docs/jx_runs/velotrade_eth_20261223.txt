@@ -1,0 +1,4 @@
+Velotrade 2-Step 100K ETH chosen: stop 0.35 target 8 risk 2.0%/1.5% | 2018-20 46,802 2021-23 47,497 2024-26 10,270 | cash 9,997 ratio 1.0 bought 31 payouts 9 | 2x cost -2,331 | coin flip median 2,926, beaten 82% | top-20 median 8,905
+Velotrade 2-Step 100K ETH stage-1 cell: stop 0.2 target 20 risk 1.5%/1.5% | 2018-20 48,552 2021-23 15,609 2024-26 1,085 | cash 12,304 ratio 0.1 bought 32 payouts 4 | 2x cost -10,352 | coin flip median -459, beaten 57% | top-20 median 8,905
+Velotrade 1-Step 100K ETH chosen: stop 0.35 target 5 risk 1.5%/1.5% | 2018-20 50,811 2021-23 53,754 2024-26 13,400 | cash 13,975 ratio 1.0 bought 28 payouts 12 | 2x cost 760 | coin flip median 3,613, beaten 86% | top-20 median 13,602
+Velotrade 1-Step 100K ETH stage-1 cell: stop 0.2 target 20 risk 1.5%/1.5% | 2018-20 71,815 2021-23 20,020 2024-26 3,793 | cash 18,136 ratio 0.2 bought 46 payouts 6 | 2x cost -8,096 | coin flip median 1,365, beaten 57% | top-20 median 13,602

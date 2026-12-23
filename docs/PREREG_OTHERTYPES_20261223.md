@@ -29,3 +29,6 @@ Rules (velotrade.com pages saved 9-16 Dec; bestprops 2 Dec): ETH leverage 6x cha
 Known at each decision: 01:00 UTC entry uses 00:00-01:00 prices and the previous 20 days' ranges; payout uses the closed balance.
 Choice on 2018-23 only (smaller of 2018-20 and 2021-23, scaled as before): stop 0.1 / 0.2 / 0.35, target 5 / 8 / 20, challenge risk 1 / 1.5 / 2%, funded risk 0.5 / 1 / 1.5%.
 Small candidate = 2024-26 >= $10K/yr, >= 1x cash, positive at 2x cost, both older periods >= 0, and beating a same-entry coin flip at the 95th percentile (200 runs). Otherwise FAIL.
+
+## Result C (23 Dec): FAIL
+2-Step chosen cell 2024-26 $10,270/yr on $9,997 (2x cost -$2,331, coin flip beaten 82%); 1-Step $13,400 on $13,975 (2x cost $760, flip 86%). The Stage 1 cells drop to $1,085 / $3,793 once the 0.8% qualifying days and payout caps are in. 2018-23 was far stronger ($47-54K/yr), so the ETH effect has faded.

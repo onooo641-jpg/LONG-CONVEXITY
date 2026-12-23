@@ -2782,3 +2782,5 @@ STOCKFIRSTLOSS second pass (after Jx's "sloppy"): 11 more stock/option plans at 
 CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looked like $29-52K/yr but its FAQ says 3% trailing once funded (blog: 6% static) and the income was three huge withdrawals; fails. FundingRock fails too.
 
 - **2026-12-23 CFDSCAN ("go on dont stop"):** compared 294 firm names in saved directories with the repo: 39 never seen, about 7 usable. Hex 2-Step Classic 200K $34-38K/yr at real leverage (stress $22.9K), held back on trust; UZO, Carrot, Eleonex, Institutional Funding, First Fund Club fail. docs/PREREG_CFDSCAN_20261223.md.
+
+- **2026-12-23 OTHERTYPES (Jx: "other types of firms, not cfd or futures"):** Velotrade, DojiFunded, TradoVault searched on five markets, Darwinex Zero estimated, Axi Select ruled out (SC alert list): no pass. docs/PREREG_OTHERTYPES_20261223.md.
