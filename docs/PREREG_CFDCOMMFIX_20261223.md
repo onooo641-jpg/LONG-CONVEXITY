@@ -38,3 +38,11 @@ Audacity at $1: 13,923 (4,392) [2,539]. Superseded: Venus $8 26,384 -> 17,497; A
 Audacity $10 −164 -> −1,606, $6 7,718 (funded-only) not re-run.
 **Consequence:** FundingPips is the only CFD firm with an official $0 index commission. Finotive (both) and WSFunded move from
 "ready" to "read the US100 spec first": gate status commission -> risk. Finotive Pro misses the 2x cash bar at $2/lot.
+
+## Official commission pages (renders r3comm, r3ind_r3wsq_r3cmcg, 23 Dec)
+- **Finotive** (finotivefunding.com/trading-symbols, Indices tab): US100.spot 0% on Challenge, Instant and Pro; spread shown 0.56 and
+  1.27 points. Status back to ok: both Finotive figures stand.
+- **Audacity** (audacity.capital/symbols/): TECH100 $5 per lot per side = $10 round trip; spread shown 2.4 points. Contract size unread.
+- **Blueberry** (help article 9715159): $7/lot on FX and gold only. Its EA article bans EAs built for you by anyone else and needs prior consent.
+- **FXIFY** checkout: "All-In (Commission Free)" feed or raw spreads + commission; Malaysia is in its country list. Spread unread.
+- **WSFunded** FAQ answer did not open; its homepage publishes a public MT5 demo login. **CMC** needs an email code. **AIFO**: trial only.

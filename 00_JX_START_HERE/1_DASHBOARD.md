@@ -52,22 +52,22 @@ exactly as the bot would take it on US100 (its own direction, stop and fills; be
 futures), (2) market entry everywhere, as the bot settings, and (3) the firms' official rules the model had missed:
 FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 profitable days to pass and its 2%
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
-**Buy, in order (changed 23 Dec): FundingPips first. It is the only CFD firm whose own page says US100 has no commission. Finotive Pro, Finotive 1-Phase and WSFunded: hold until US100 commission is read in their MT5; their "$0" comes from a review site. Optional extra: FXIFY Pay Later ($5 per try). Don't buy FunderPro (out) or Hola (rules unreadable).**
+**Buy, in order (23 Dec, after reading the firms' own commission pages): FundingPips (least cash) and Finotive 1-Phase Pro (highest profit, needs up to $10K cash; 65% off ends 24 Dec 06:59 Malaysia time), then Finotive 1-Phase. All three have $0 US100 commission on their own pages. WSFunded: check its US100 commission first. Optional extra: FXIFY Pay Later ($5 per try). Don't buy FunderPro (out) or Hola (rules unreadable).**
 
 **What commission does ($/yr 2024-26 on real ticks; $ per lot round trip, where one lot = $1 per index point):**
 
 | Firm | $0 | $2 | $5 | $8 | $10 | Commission known? |
 |---|---|---|---|---|---|---|
 | Venus | 50,308 | 40,402 | 26,183 | 17,497 | 13,341 | no |
-| Finotive 1-Phase Pro | 39,563 | 25,173 ❌ | 16,246 ❌ | 5,645 ❌ | −6,766 ❌ | review site says $0 |
+| Finotive 1-Phase Pro | 39,563 | 25,173 ❌ | 16,246 ❌ | 5,645 ❌ | −6,766 ❌ | **yes, $0 on its own page** |
 | CMC Direct | 29,971 | 20,943 | 9,021 ❌ | 8,430 ❌ | 7,052 ❌ | no |
 | **FundingPips** | **26,243** | 21,452 | 15,887 | 7,484 ❌ | 3,932 ❌ | **yes, $0 on its own page** |
 | AIFO | 25,941 | 17,292 | 9,565 ❌ | 4,724 ❌ | 4,611 ❌ | no |
 | WSFunded | 24,509 | 21,849 | 12,104 ❌ | 2,272 ❌ | 1,313 ❌ | review site says $0 |
-| Finotive 1-Phase | 23,599 | 20,935 | 12,661 | 10,304 ❌ | 6,273 ❌ | review site says $0 |
-| Audacity Ability One | 15,694 | 12,491 | 7,835 ❌ | 60 ❌ | −1,606 ❌ | review site says $10 |
-| FXIFY Pay Later | 12,384 | 9,260 ❌ | 6,203 ❌ | 5,086 ❌ | 479 ❌ | no |
-| Blueberry | 11,436 | 9,303 ❌ | 4,038 ❌ | −366 ❌ | −831 ❌ | no |
+| Finotive 1-Phase | 23,599 | 20,935 | 12,661 | 10,304 ❌ | 6,273 ❌ | **yes, $0 on its own page** |
+| Audacity Ability One | 15,694 | 12,491 | 7,835 ❌ | 60 ❌ | −1,606 ❌ | **yes, $10 on its own page**; lot size unknown |
+| FXIFY Pay Later | 12,384 | 9,260 ❌ | 6,203 ❌ | 5,086 ❌ | 479 ❌ | commission-free option at checkout; spread unknown |
+| Blueberry | 11,436 | 9,303 ❌ | 4,038 ❌ | −366 ❌ | −831 ❌ | **yes, none on indices**; but it bans bots someone else built for you |
 
 ❌ = under $10K/yr, or under 2x the cash needed. If a lot is $10 per point, divide the commission by 10 first. Weak years are hit harder: at $5 almost every firm loses money in 2016-20.
 **Mistake fixed 23 Dec:** earlier "$8/lot" and "$10/lot" figures forgot commission during the challenge, so they were too high. The $0 figures did not change.
@@ -322,7 +322,7 @@ Earlier checks already passed:
 
 1. **Choose the first firm.**
    - Options after the 22 Dec audit (2024-26, US100 trades as the bot takes them, official rules):
-     - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash **only if US100 has no commission (not confirmed)**. Finotive 1-Phase is $23.6K on $5.9K. 65% off with
+     - **Finotive 1-Phase Pro:** $39.6K/yr on $10.1K cash (US100 commission 0%, confirmed on its own page). Finotive 1-Phase is $23.6K on $5.9K. 65% off with
        HOLIDAY65 until 23 Dec; profitable-day and strike rules now modelled.
      - **FundingPips Flex:** $26.2K on only $2.7K.
      - **WSFunded Ultra:** $24.5K on $11.1K, one account only (official rules: 4 days per phase, first payout

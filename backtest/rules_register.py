@@ -1067,9 +1067,8 @@ _FIN_COMMON = {
     "account_caps": ("ok", FT + " s3.4/s11", "One profile; allocation limits in s11 (not reached by 2 x 100K)."),
     "purchase_limits_availability": ("risk", "finotivefunding.com", "Fees modelled at HOLIDAY65 promo (ends 23 Dec); list "
                                      "price is ~2.9x. Model's 'cash' figures assume the promo."),
-    "commission": ("risk", "propfirmmatch.com/prop-firms/finotive-funding; finotivefunding.com/terms-and-conditions s10.4", "Indices $0 is "
-        "third-party only. Terms give no index figure, and s10.4 gives Pro accounts 25% lower execution commission, so some markets are charged. "
-        "Read MT5 US100 Specification (CFDCOMMFIX, 23 Dec)."),
+    "commission": ("ok", "finotivefunding.com/trading-symbols (Indices tab, render r3ind 23 Dec)", "US100.spot commission 0% on "
+        "Challenge, Instant and Pro (official). Spread shown 0.56-1.27 points."),
     "daily_loss_limit": ("modelled", FT + " s7.4", "1-Step 4.0% / 1-Step Pro 4.0% of previous day's closing balance, "
                          "floating included, hard breach."),
     "funded_drawdown_lock": ("modelled", FT + " s7.5", "Static max DD from initial balance: 1-Step 7.5%, 1-Step Pro 8.0%; "
@@ -1314,7 +1313,8 @@ REGISTER["FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"] = {
     "account_caps": ("ok", FXF + "pass-now-pay-later-plan-what-is-the-max-allocation", "1 account per size, up to 5; book uses one 100K."),
     "purchase_limits_availability": ("ok", "fxify.com/pass-now-pay-later", "On sale: $5 entry, $569 activation at pass (100K)."),
     "fees_price_reset_activation": ("modelled", FXF + "pass-now-pay-later-plan-how-does-this-plan-work", "$5 + $569 on pass."),
-    "commission": ("risk", "not read", "Index commission not published on the pages read; model cost only. $8/lot would cut it."),
+    "commission": ("risk", "trader.fxify.com/purchasechallenge", "Checkout offers an 'All-In (Commission Free)' price feed; its US100 spread, "
+        "and whether Pay Later can use it, are unread."),
     "eval_target_drawdown": ("modelled", FXF + "pass-now-pay-later-plan-what-are-the-rules", "5% target; 8% trailing on the "
                              "closed-balance high-water mark, locks at start at +8%."),
     "eval_consistency_min_days_time_limit": ("ok", "fxify.com/pass-now-pay-later", "No minimum days, no time limit, no consistency rule."),
@@ -1351,7 +1351,8 @@ REGISTER["Blueberry 1-Step Classic 100K (CFD bot)"] = {
     "purchase_limits_availability": ("risk", "blueberryfunded.com/challenges (404 on 22 Dec)", "Fee $605 from the 17 Dec "
                                      "listing, not re-read."),
     "fees_price_reset_activation": ("modelled", "17 Dec listing", "$605."),
-    "commission": ("risk", "not read", "Index commission not read; model cost only."),
+    "commission": ("ok", "help.blueberryfunded.com/en/articles/9715159-trading-commissions", "$7/lot is charged on FX pairs and gold; "
+        "no index commission listed."),
     "eval_target_drawdown": ("modelled", BBH + "12076313", "10% target, 6% static max."),
     "eval_consistency_min_days_time_limit": ("modelled", BBH + "12076313/12076437", "3 active days >= 0.5% equity profit; no "
                                              "consistency rule; no time limit."),
@@ -1423,7 +1424,8 @@ REGISTER["Audacity Ability One 100K (CFD bot)"] = {
     "account_caps": ("ok", AUD1, "Funded purchase up to $100,000; book uses one 100K."),
     "purchase_limits_availability": ("ok", AUD1, "On sale: Ability One 100K $549 list ($439 at the current 20% offer)."),
     "fees_price_reset_activation": ("modelled", AUD1, "$549 one-time (list price modelled); a breached account is lost."),
-    "commission": ("risk", "not read", "Index commission/spread on Audacity's MT5 not read; model cost only."),
+    "commission": ("risk", "audacity.capital/symbols/ (render r3ind 23 Dec)", "TECH100 $5 per lot per side ($10 round trip), spread 2.4 "
+        "points shown. Contract size unread: at $1 per point it loses money, at $10 per point about $13.9K/yr."),
     "eval_target_drawdown": ("modelled", AUD1, "10% target, 6% static maximum drawdown."),
     "eval_consistency_min_days_time_limit": ("modelled", AUD, "No consistency in the evaluation; no minimum days; no time limit."),
     "daily_loss_limit": ("modelled", AUD1, "3% static daily drawdown."),

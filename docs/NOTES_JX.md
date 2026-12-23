@@ -2756,3 +2756,4 @@ ATS $4.9K, Axiqon fail: 1:10 index leverage caps them. No port worth building. D
 `frames_lever` charged $/lot only on the funded frame (right for Hola/FunderPro, wrong default for the others). Fixed behind
 `CFDCOMM_EVAL=1`; $0 figures unchanged. Commission is the largest open risk in the CFD book: $2 per $1/pt lot already costs 10-36%
 of the $/yr and $5 turns 2016-20 negative nearly everywhere. Only FundingPips has an official $0. Buy order now FundingPips first.
+- 23 Dec: official pages read: Finotive US100 commission 0% (both plans stand), Audacity $10/lot RT, Blueberry none on indices (but bans EAs built by others). Left for Jx: WSFunded, AIFO, Audacity contract size, CMC.

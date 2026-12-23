@@ -6,9 +6,9 @@ account cycle on every 2nd trading day 2024-01..2026-04 and count calendar days 
 
 | Firm | Type | $/yr 2024-26 | Most cash needed 2021-26 | $/yr ÷ cash | Days to 1st payout (median) | Unlucky (90%) | Fees paid by then (median) | Typical 1st payout | Never paid by Oct-26 |
 |---|---|---|---|---|---|---|---|---|---|
-| Finotive 1-Phase Pro (US100 commission unconfirmed; fails the bar at $2/lot) | CFD | 39,563 | 10,054 | 3.9x | 55 | 167 | 1,828 | 4,541 | 0% |
+| Finotive 1-Phase Pro ($0 US100 commission confirmed on its own page) | CFD | 39,563 | 10,054 | 3.9x | 55 | 167 | 1,828 | 4,541 | 0% |
 | WSFunded Ultra (1 account max; US100 commission unconfirmed) | CFD | 24,509 | 11,109 | 2.2x | 60 | 182 | 1,587 | 2,529 | 0% |
-| Finotive 1-Phase (US100 commission unconfirmed) | CFD | 23,599 | 5,850 | 4.0x | 63 | 179 | 1,300 | 2,285 | 0% |
+| Finotive 1-Phase ($0 US100 commission confirmed on its own page) | CFD | 23,599 | 5,850 | 4.0x | 63 | 179 | 1,300 | 2,285 | 0% |
 | **FundingPips 1-Step Flex** ($0 US100 commission confirmed on its own page) | CFD | 26,243 | 2,664 | 9.9x | 65 | 212 | 1,332 | 3,066 | 0% |
 | FunderPro Classic | CFD | 29,233 | 6,468 | 4.5x | 76 | 203 | 1,078 | 2,028 | 0% |
 | Venus Funded 1-Step (new 22 Dec, audited model; young firm, commission unread, $17.5K if $8/lot) | CFD | 50,308 | 1,350 | 37x | | | | | |
