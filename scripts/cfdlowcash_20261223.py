@@ -196,6 +196,11 @@ def main():
     G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     BK = A.book()
     m = os.environ.get("LC", "sizes")
+    if os.environ.get("LC_SEED"):                                         # Part 4: new shuffles of the same weeks
+        old = np.random.default_rng
+        np.random.default_rng = lambda s=None: old(int(os.environ["LC_SEED"]))
+        C.lay_paths()
+        np.random.default_rng = old
     if os.environ.get("LC_CODES"):                                        # information: discount codes on every purchase
         for k, q in (("fpips", .78), ("fxify", .8), ("flex", .7)):
             F[k] = (F[k][0], {z: (c[0] * (q if k != "fxify" else 1), c[1] * q) for z, c in F[k][1].items()}, F[k][2])

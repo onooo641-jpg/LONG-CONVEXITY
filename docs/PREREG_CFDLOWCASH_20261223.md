@@ -63,3 +63,12 @@ FXIFY 50K; Finotive 1-Phase 25K / 50K; BrightFunded 50K. Same data, fees, loss m
   profit is at least 80% of P0's (above P0's where negative). Repeat run identical.
 - **Information only:** P0 with the discount codes seen on 23 Dec (third-party, may end any day: FundingPips 22%, FXIFY 20%, Blueberry Flex 30%; Finotive at list) on every purchase, and
   on the first purchase only... not modelled: the every-purchase case is the upper bound.
+
+## Result Part 3 (`docs/jx_runs/cfdlowcash_first_20261223.txt`)
+- **$500 start: FundingPips 10K first ADOPTED** (big loss 67% -> 46% on 2016-23, 65% -> 31% on 2024-26).
+- $1,000: FundingPips 10K cuts the big loss (52% -> 34%, 40% -> 16%) but is too slow (first year $1.2K against $7.2K on 2024-26): P0 stays by the rule. $1,500 and $3,000: P0 stays.
+- Seen but not part of the choice: at $5,000, FundingPips **100K** first has the same big-loss share as P0 (8% / 4%) and a higher first year ($31.3K against $20.0K; $43.8K against $33.8K).
+
+## Part 4 (written before running): confirm the $5,000 observation on new shuffles
+S(FundingPips 100K) against P0, $5,000 start, 200 histories drawn with seed 2 (same weeks, new order), +1 point, both pools. **Adopt for $5,000 starts** if in both pools the big-loss
+share is at most 1 point above P0's and the median 1-year profit is at least 10% higher. New shuffles test shuffle luck only; the underlying weeks are the same.
