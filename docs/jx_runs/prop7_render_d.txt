@@ -1,85 +1,17 @@
-r3auda https://audacity.capital/knowledge-center/trading-guidelines/: 200, text 5703
-r3auda https://audacity.capital/knowledge-center/: 200, text 5300
-r3auda https://audacity.capital/knowledge-center/general/: 200, text 5766
-r3auda https://audacity.capital/knowledge-center/ability-one/: 200, text 5782
-r3auda https://audacity.capital/knowledge-center/ability-challenge/: 200, text 5951
-r3auda https://audacity.capital/terms-and-conditions/: 200, text 54322
-r3auda https://audacity.capital/ability-one/: 200, text 16477
-r3auda https://audacity.capital/ability-challenge/: 200, text 16542
-r3auda https://audacity.capital/fake-review-policy/: 200, text 8907
-r3auda https://audacity.capital/funded-trader-program/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/funded-trader-program/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/prohibited-trading-practices/: 200, text 22884
-r3auda https://audacity.capital/support/: 200, text 6962
-r3auda https://audacity.capital/trading-platforms/: 200, text 7801
-r3auda https://audacity.capital/trading-platforms/dxtrade/: 200, text 8422
-r3auda https://audacity.capital/trading-platforms/mt5/: 200, text 8398
-r3auda https://audacity.capital/whistleblower-policy/: 200, text 5470
-r3auda https://audacity.capital/ar/knowledge-center/ability-challenge/: 200, text 5426
-r3auda https://audacity.capital/de/knowledge-center/ability-challenge/: 200, text 6961
-r3auda https://audacity.capital/es/knowledge-center/ability-challenge/: 200, text 6998
-r3auda https://audacity.capital/fr/knowledge-center/ability-challenge/: 200, text 7129
-r3auda https://audacity.capital/hi/knowledge-center/ability-challenge/: 200, text 6206
-r3auda https://audacity.capital/it/knowledge-center/ability-challenge/: 200, text 6804
-r3auda https://audacity.capital/ja/knowledge-center/ability-challenge/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/ja/knowledge-center/ability-challenge/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/pt/knowledge-center/ability-challenge/: 200, text 6706
-r3auda https://audacity.capital/ru/knowledge-center/ability-challenge/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/ru/knowledge-center/ability-challenge/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/tl/knowledge-center/ability-challenge/: 200, text 7192
-r3auda https://audacity.capital/tr/knowledge-center/ability-challenge/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/tr/knowledge-center/ability-challenge/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/two-step-prop-firm-ability-challenge/: 200, text 16542
-r3auda https://audacity.capital/ar/terms-and-conditions/: 200, text 49059
-r3auda https://audacity.capital/de/terms-and-conditions/: 200, text 60741
-r3auda https://audacity.capital/es/terms-and-conditions/: 200, text 61102
-r3auda https://audacity.capital/fr/terms-and-conditions/: 200, text 60460
-r3auda https://audacity.capital/hi/terms-and-conditions/: 200, text 54426
-r3auda https://audacity.capital/it/terms-and-conditions/: 200, text 59211
-r3auda https://audacity.capital/ja/terms-and-conditions/: 500, text 21
-r3auda https://audacity.capital/pt/terms-and-conditions/: 200, text 57858
-r3auda https://audacity.capital/ru/terms-and-conditions/: 200, text 55249
-r3auda https://audacity.capital/tl/terms-and-conditions/: 200, text 60992
-r3auda https://audacity.capital/tr/terms-and-conditions/: 200, text 55732
-r3auda https://audacity.capital/success/funded-trader-story/hari-prakash-ramasamy/: 200, text 12298
-r3auda https://audacity.capital/success/funded-trader-story/shahin/: 200, text 29377
-r3auda https://audacity.capital/success/funded-trader-story/wissam/: 200, text 27748
-r3auda https://audacity.capital/ar/two-step-prop-firm-ability-challenge/: 200, text 15160
-r3auda https://audacity.capital/de/two-step-prop-firm-ability-challenge/: 200, text 19912
-r3auda https://audacity.capital/es/two-step-prop-firm-ability-challenge/: 200, text 19813
-r3auda https://audacity.capital/fr/two-step-prop-firm-ability-challenge/: 200, text 20460
-r3auda https://audacity.capital/hi/two-step-prop-firm-ability-challenge/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/hi/two-step-prop-firm-ability-challenge/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/it/two-step-prop-firm-ability-challenge/: 200, text 19504
-r3auda https://audacity.capital/ja/two-step-prop-firm-ability-challenge/: 500, text 21
-r3auda https://audacity.capital/pt/two-step-prop-firm-ability-challenge/: 200, text 19041
-r3auda https://audacity.capital/ru/two-step-prop-firm-ability-challenge/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/ru/two-step-prop-firm-ability-challenge/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/tl/two-step-prop-firm-ability-challenge/: 200, text 20962
-r3auda https://audacity.capital/tr/two-step-prop-firm-ability-challenge/: error: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://audacity.capital/tr/two-step-prop-firm-ability-challenge/", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/Audacity_Capital_Fake_Reviews_Policy_v1.pdf: error: Error: Page.goto: Download is starting
-Call log:
-  - navigating to "https://audacity.capital/Audacity_Capital_Fake_Reviews_Policy_v1.pdf", waiting until "domcontentloaded"
-, text 0
-r3auda https://audacity.capital/ar/fake-review-policy/: 200, text 8390
-r3auda https://audacity.capital/de/fake-review-policy/: 200, text 9829
-r3auda https://audacity.capital/es/fake-review-policy/: 200, text 9871
-r3auda https://audacity.capital/fr/fake-review-policy/: 200, text 9860
-r3auda https://audacity.capital/hi/fake-review-policy/: 200, text 9340
-r3auda https://audacity.capital/it/fake-review-policy/: 200, text 9564
-wrote prop7_render_r3auda.json.gz: 60 pages
+r3comm https://help.finotivefunding.com/en/collections/160-starting-to-trade: 200, text 687
+r3comm https://finotivefunding.com/trading-symbols: 200, text 8522
+r3comm https://faq.wsfunded.com/en/collections/7470436-trading-platform: 200, text 418
+r3comm https://help.blueberryfunded.com/en/articles/9715159-trading-commissions: 200, text 13140
+r3comm https://help.blueberryfunded.com/en/articles/17060107-which-trading-symbols-are-available: 200, text 13494
+r3comm https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts: 200, text 11810
+r3comm https://audacity.capital/symbols/: 200, text 8432
+r3comm https://audacity.capital/prop-firm-free-trial/: 200, text 17445
+r3comm https://audacity.capital/knowledge-center/trading-guidelines/: 200, text 7662
+r3comm https://audacity.capital/knowledge-center/general/: 200, text 7725
+r3comm https://cmcmarketsfunded.com/get-started/?plan=direct&size=100k&leverage=10: 200, text 379
+r3comm https://fxify.com/faqs/?s=commission: 404, text 564
+r3comm https://fxify.com/faqs/?s=spread: 404, text 564
+r3comm https://wsfunded.com/en/faq: 200, text 6026
+r3comm https://aifo.com/faq/what-spreads-does-aifo-offer/: 200, text 5784
+r3comm https://aifo.com/faq/?s=commission: 404, text 3453
+wrote prop7_render_r3comm.json.gz: 16 pages
