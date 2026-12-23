@@ -37,3 +37,9 @@ FTMO 2-Step, BrightFunded 2-Step Bright, City Traders Imperium 2-Step, The5ers H
 - CTI: 10% + 5%, 5% / 10%, 3 profitable days a phase, monthly payout after 10 days, 80%, indices 1:10 (sizing 4x).
 - The5ers: 10% + 5%, 5% / 10%, 3 days of 0.5%, 14 days, 80%; index leverage unread (sizing 8x, stress 4x).
 1% risk in both phases (fixed, no choice). 200 histories per pool. Bars: the CFD bar at +1 point as Part 1. Stress shown: +2 and +3 points, every payout capped at $10,000, no challenge lock, the low leverage. Then the 22-point rules check before any figure goes on Jx's pages.
+
+## Results (23 Dec)
+- Part 1: at 1% risk 100+ of 206 programs clear the numbers; nearly all have a door already closed. Newly open: FTMO, BrightFunded, The5ers, CTI (Addendum C).
+- Addendum C: FTMO, BrightFunded, The5ers PASS on numbers; CTI FAILS (<$10K at +1). The5ers' terms ban repeated concentration in one instrument: OUT. FTMO is quoted at Swing (no news rule, 6x) and 0.75%: chosen AFTER the run, for fewer challenges and less cash, not for more profit; it meets the same bars.
+- Part 2: dead. Part 3 + Addendum B: no firm adopted (Lucid under 1.2x Z; Topstep over the cash limit; the others fail). The tick line first counted dips after a winner's target; corrected in odfut_ticks, same verdicts.
+- Not done: neither firm's own prices tested; index commission at FTMO from its blog; BrightFunded's "profitable day" size assumed 0.5%.

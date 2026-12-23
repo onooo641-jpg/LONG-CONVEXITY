@@ -11,6 +11,16 @@ rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 - Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry 10. All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
 - These rows replace the `InpEvalRiskPct` shown for those two firms in the table below.
 
+## New firms (23 Dec): FTMO Swing and BrightFunded, three files each
+Both have two challenge phases, so load a new file each time you move up:
+1. phase 1: `ftmo_swing_challenge` / `brightfunded_challenge`
+2. phase 2: `ftmo_swing_challenge_phase2` / `brightfunded_challenge_phase2`
+3. funded: `ftmo_swing_funded` / `brightfunded_funded`
+
+- FTMO: choose account type **Swing** at checkout. Risk 0.75% in every phase, size limit 6x.
+- FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
+- BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk 1%, size limit 8x, 3 profitable days per phase (the bot waits for them).
+
 ## Ready-made settings files (updated 23 Dec: download them again for v1.29)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
 `wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100

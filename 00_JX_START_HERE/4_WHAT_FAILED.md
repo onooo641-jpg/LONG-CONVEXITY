@@ -103,3 +103,8 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Fixed small sizes at Finotive Pro, to keep its salary | 23 Dec 2026 | About 19% less than the current setting on 200 histories. The current setting already keeps most of the salary |
 | New risk sizes at the six ready CFD firms | 23 Dec 2026 | None clearly better on 200 shuffled histories. Doubling Venus's size would earn more but needs more cash, so not changed |
 | Firms with a loss limit as big as the target | 23 Dec 2026 | Dolvero and Forex Funds Flow fail when spreads widen. Bots banned, or only allowed before you are funded: Alpha Trader Firm, Orion Nova, Top One Trader, Funding Your Trades. AquaFunded: Malaysians get instant accounts only. FunderBlu: cuts your share after a 1% floating loss. TradePath: 6% limit |
+| A second trade in the same direction after the first is stopped out | 23 Dec 2026 | Makes nothing in 2016-23 (between −0.06 and +0.03 R a trade after costs). It only looked good in 2024-26 |
+| The CFD opening bot at futures firms (Lucid, Topstep, Elevate X, TTP, DayTraders) | 23 Dec 2026 | On shuffled histories no better than Z at Lucid ($6.1K vs $5.9K/yr, one account). Topstep comes closest ($4-6K on real ticks) but needs $4-5K cash. The first run's $50K/yr at Lucid was luck |
+| The5ers High Stakes $100K | 23 Dec 2026 | $25K/yr on paper, but its rules ban "repeated concentration of risk in one instrument". Our bot trades US100 every day |
+| City Traders Imperium 2-Step $100K | 23 Dec 2026 | $11K/yr, $9K with spreads 1 point worse: only 1:10 on indices and one payout a month |
+| FundedElite, Amadeux | 23 Dec 2026 | FundedElite: automatic bots not allowed. Amadeux: rules not readable, thin reviews |

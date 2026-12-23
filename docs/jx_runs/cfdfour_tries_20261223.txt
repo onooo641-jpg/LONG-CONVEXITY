@@ -1,0 +1,13 @@
+200 histories, 2024-26 days, +1 point. 'low leverage' = FTMO Swing (6x, no news rule)
+  FTMO 2-Step 100K                       0.50%/0.50% mean  10,052 cash  1,782 | first payout: median 241 days, 2 challenges bought; paid within 1/2/3/5 challenges 46%/66%/84%/96% | challenges bought a year 1.8
+  FTMO 2-Step 100K                       0.75%/0.75% mean  16,937 cash  2,970 | first payout: median 149 days, 2 challenges bought; paid within 1/2/3/5 challenges 32%/56%/68%/83% | challenges bought a year 3.8
+  FTMO 2-Step 100K                       1.00%/1.00% mean  25,041 cash  4,222 | first payout: median 122 days, 3 challenges bought; paid within 1/2/3/5 challenges 24%/43%/55%/72% | challenges bought a year 6.6
+  FTMO 2-Step 100K low leverage          0.50%/0.50% mean  11,713 cash  1,782 | first payout: median 219 days, 1 challenges bought; paid within 1/2/3/5 challenges 50%/69%/86%/97% | challenges bought a year 1.7
+  FTMO 2-Step 100K low leverage          0.75%/0.75% mean  18,512 cash  2,376 | first payout: median 138 days, 2 challenges bought; paid within 1/2/3/5 challenges 37%/61%/74%/90% | challenges bought a year 3.4
+  FTMO 2-Step 100K low leverage          1.00%/1.00% mean  20,335 cash  3,564 | first payout: median 137 days, 2 challenges bought; paid within 1/2/3/5 challenges 26%/54%/65%/83% | challenges bought a year 4.8
+  BrightFunded 2-Step Bright 100K        0.50%/0.50% mean   9,200 cash  2,099 | first payout: median 225 days, 2 challenges bought; paid within 1/2/3/5 challenges 33%/54%/67%/86% | challenges bought a year 2.7
+  BrightFunded 2-Step Bright 100K        0.75%/0.75% mean  15,328 cash  3,673 | first payout: median 148 days, 3 challenges bought; paid within 1/2/3/5 challenges 24%/42%/57%/72% | challenges bought a year 5.8
+  BrightFunded 2-Step Bright 100K        1.00%/1.00% mean  20,495 cash  5,766 | first payout: median 123 days, 4 challenges bought; paid within 1/2/3/5 challenges 18%/36%/48%/66% | challenges bought a year 8.9
+  The5ers High Stakes 100K               0.50%/0.50% mean   9,613 cash  1,635 | first payout: median 241 days, 2 challenges bought; paid within 1/2/3/5 challenges 45%/66%/83%/95% | challenges bought a year 1.8
+  The5ers High Stakes 100K               0.75%/0.75% mean  15,867 cash  2,725 | first payout: median 163 days, 2 challenges bought; paid within 1/2/3/5 challenges 29%/52%/64%/81% | challenges bought a year 3.8
+  The5ers High Stakes 100K               1.00%/1.00% mean  21,657 cash  3,815 | first payout: median 131 days, 3 challenges bought; paid within 1/2/3/5 challenges 24%/43%/55%/75% | challenges bought a year 6.1

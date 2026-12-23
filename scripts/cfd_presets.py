@@ -39,11 +39,15 @@ FIRMS = {
                   {"both": {"InpAccountSize": 200000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020008),
     "blueberry": ("Blueberry 1-Step Classic", 935, 0.75, 0.75, 0, 0, 0.0, 0.125,
                   {"both": {"InpMaxLev": 8.0, "InpNewsHold": "true", "InpNewsFile": "news_red_2027.csv"}}, 6020009),
+    # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
+    "ftmo_swing": ("FTMO 2-Step Swing", 935, 0.75, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
+    "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fxify50k": (5.0, 0),
-        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3)}
+        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "brightfunded": (8.0, 3)}
+PHASE2 = {"ftmo_swing": (5.0, 0), "brightfunded": (5.0, 3)}
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
@@ -59,7 +63,7 @@ def fmt(v):
     return str(v)
 
 
-def preset(key, funded):
+def preset(key, funded, phase2=False):
     label, entry, rf, rc, hold, lim, soft, f, extra, magic = FIRMS[key]
     p = dict(COMMON)
     p.update(InpProgram=f"{label} {'funded' if funded else 'challenge'}", InpEntryHHMM=entry, InpF=f,
@@ -67,6 +71,8 @@ def preset(key, funded):
              InpLimitSec=lim, InpSoftStopH=soft, InpMagic=magic, InpEngineId=f"cfd:{key}1")
     if key in PASS and not funded:
         p.update(InpPassPct=PASS[key][0], InpPassMinDays=PASS[key][1])
+    if phase2:
+        p.update(InpPassPct=PHASE2[key][0], InpPassMinDays=PHASE2[key][1], InpProgram=f"{label} challenge phase 2")
     p.update(extra.get("both", {}))
     if funded:
         p.update({k: v for k, v in extra.items() if k != "both"})
@@ -83,6 +89,10 @@ def main():
         for funded in (False, True):
             path = OUT / f"{key}_{'funded' if funded else 'challenge'}.set"
             path.write_bytes(b"\xff\xfe" + preset(key, funded).encode("utf-16-le"))
+            print(path.name)
+        if key in PHASE2:
+            path = OUT / f"{key}_challenge_phase2.set"
+            path.write_bytes(b"\xff\xfe" + preset(key, False, True).encode("utf-16-le"))
             print(path.name)
 
 

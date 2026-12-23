@@ -11,6 +11,27 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
+## New: two more firms pass, FTMO and BrightFunded (23 Dec) → about +$45K/yr on paper
+
+I re-priced every CFD firm that failed or was skipped before, this time with the bot closing at the pass target. Most old failures still have a closed door (bots banned, bad payout record, no MT5). These two don't:
+
+| Account | Average $/yr | If spreads are 1 point worse | Older market (2016-23), 1 point worse | Cash needed | Typical first payout |
+|---|---|---|---|---|---|
+| **FTMO 2-Step Swing $100K** (€540, refunded with first payout) at 0.75% risk | **21,098** | 18,512 | 9,648 | 2,376 | about 4.5 months, 2 challenges |
+| **BrightFunded 2-Step Bright $100K** ($525) at 1% risk | **23,941** | 20,495 | 13,104 | 4,722 to 5,766 | about 4 months, 4 challenges |
+
+With these, eight account types average **$269.5K/yr** on paper instead of $224.5K (+20%). They all take the same trade, so they win and lose together.
+
+- **FTMO has the strongest payout record of any firm here** (since 2015, 4.8 stars from 42,000 reviews). Pick **Swing**, not Standard: on a funded Standard account a stop hit within 2 minutes of big news can end the account.
+- **FTMO ⚠:** it bans "one-sided bets" and "account rolling" (buying challenge after challenge) at its own judgement. One reviewer who bought £53,000 of challenges was refused a payout. So: one account, 0.75% risk, **stop after 3 failed challenges**. About 3 in 4 starts are paid within 3 challenges.
+- **BrightFunded ⚠:** payouts are praised, but some reviewers say their funded account was ended for unexplained "internal risk". One account only until it has paid.
+- **Where they fit:** FundingPips $50K stays first (cheaper, faster). FTMO Swing is a good second account after the first payout.
+- **Checked and out:** The5ers makes $25K/yr on paper but bans repeatedly concentrating on one instrument, which is what our bot does. City Traders Imperium fails (only 1:10 on indices). FundedElite bans automatic bots.
+- **Futures firms:** I tried this bot at Lucid, Topstep, Elevate X, TTP and DayTraders. One history showed $50K/yr at Lucid with 5 accounts, but on shuffled histories one account makes $6.1K, the same as Z ($5.9K). Not adopted.
+- Two simulators written separately agree within about 5%. Not tested on either firm's own prices yet; both have MT5 (FTMO has a free 14-day trial).
+
+---
+
 ## New: the bot now takes the pass the moment it is there (23 Dec) → about +22% profit
 
 In the challenge, the bot used to let a winning trade run even after the account had already reached the pass target. Often the price came back and the pass was lost.
@@ -51,6 +72,7 @@ shuffled together from real weeks. This one lost the starting money least often:
 
 1. **FundingPips 1-Step Flex $50K** ($353). If it fails, buy it again. Open nothing else until it pays you.
 2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.
+   **FTMO Swing $100K** (€540) can go second instead of FXIFY: slower, but the firm most likely to really pay.
 3. Venus ($450) is optional, and only once a payout has covered it. It has the best numbers but the weakest proof (below).
 4. Once you hold **over $10,000**, use the full sizes for new accounts (FundingPips $100K, FXIFY $200K).
 
@@ -132,8 +154,8 @@ FunderPro's $7/lot commission and 4 minimum days + 14-day payouts; Finotive's 3 
 floating-loss strike. 2016-20 is on futures bars. Payout-timing columns are still from 19 Dec (before these fixes).
 **What to buy, and in what order: see "Start here: the buying plan" at the top** (it replaces the old order, which started with FXIFY $200K: its $1,029 activation fee is too much for a small start). WSFunded: check its US100 commission first. Don't buy FunderPro (out) or Hola (rules unreadable).
 
-**CFD count (23 Dec): 12 firms pass on numbers.**
-- **5 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry.
+**CFD count (23 Dec, evening): 14 firms pass on numbers** (The5ers not counted: its rules rule the bot out).
+- **7 ready to buy:** FXIFY, FundingPips, Finotive (two account types), Venus, Blueberry, **FTMO Swing, BrightFunded**.
 - **4 waiting on one check:** WSFunded, AIFO, Audacity, CMC.
 - **3 not recommended (payout complaints):** Atlas, Hex, Alpha Forex Capital.
 

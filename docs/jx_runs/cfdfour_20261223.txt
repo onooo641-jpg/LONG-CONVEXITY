@@ -1,0 +1,10 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+all simulated; mean $/yr over 200 histories, 1% risk
+program | 24-26 +0 / +1 / +2 / +3 pt | lose (+1) | cash 50%/90% | 16-23 +0 / +1 / +2 / +3 | payouts capped $10K (+1) | no lock (+1) | verdict
+  FTMO 2-Step 100K                       28,997 / 25,041 / 21,955 / 18,900 | 1% | 4,222/8,096 | 25,651 / 16,342 / 10,110 / 5,475 | 20,260 | 17,877 | PASS
+  FTMO 2-Step 200K                       57,994 / 50,082 / 43,911 / 37,800 | 1% | 8,445/16,193 | 51,301 / 32,684 / 20,220 / 10,950 | 23,984 | 35,755 | PASS
+  FTMO 2-Step 100K low leverage          20,306 / 16,960 / 14,719 / 12,552 | 2% | 4,158/6,567 | 19,097 / 11,968 / 7,093 / 3,442 | 14,919 | 12,772 | PASS
+  BrightFunded 2-Step Bright 100K        23,941 / 20,495 / 17,280 / 14,184 | 2% | 5,766/9,445 | 20,736 / 13,104 / 7,767 / 3,575 | 16,389 | 13,345 | PASS
+  CTI 2-Step 100K                        11,022 / 8,965 / 7,481 / 5,848 | 9% | 2,745/4,392 | 11,687 / 7,015 / 3,719 / 1,085 | 7,815 | 7,383 | fail
+  The5ers High Stakes 100K               25,447 / 21,657 / 18,906 / 15,417 | 2% | 3,815/6,939 | 21,493 / 13,743 / 8,148 / 4,542 | 17,581 | 15,311 | PASS
+  The5ers High Stakes 100K low leverage  11,261 / 9,407 / 7,558 / 6,316 | 6% | 2,180/4,360 | 11,864 / 7,520 / 4,272 / 1,690 | 9,075 | 7,304 | fail

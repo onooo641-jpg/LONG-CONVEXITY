@@ -1,0 +1,7 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+real US100 ticks, 2024-26, 60 histories, one account
+  Lucid              2,598 (lose  20%, cash  2,766) |   4,194 (lose  10%, cash  2,204)
+  Topstep            3,932 (lose  20%, cash  4,877) |   6,052 (lose   0%, cash  4,189)
+  DayTraders $105      807 (lose  43%, cash  3,212) |   2,234 (lose  17%, cash  2,450)
+  Elevate X            699 (lose  43%, cash  6,919) |   2,214 (lose  30%, cash  5,163)
+  TTP Prime           -704 (lose  73%, cash  6,878) |     727 (lose  30%, cash  6,099)

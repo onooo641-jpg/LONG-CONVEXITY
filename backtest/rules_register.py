@@ -1476,3 +1476,54 @@ for _k in (_FX1, _FX2):
     REGISTER[_k]["news_rules"] = ("risk", "fxify.com/pass-now-pay-later", "Restricted 2 minutes each side of 'applicable' news; penalty not stated and not among the "
         "FAQ's three account-failing rules. 12 of 727 trades (2024-26) exit in a window, all losers. Stress (each one kills the account): 200K $12,452/yr.")
 REGISTER[_FX2]["commission"] = ("modelled", REGISTER[_FX1]["commission"][1], "Passes at 0-3 points extra round-trip spread and at $6/lot (raw feed, third-party figure): CFDNEWS3.")
+# CFDBIG2 (23 Dec): two more CFD firms; rules from the firms' own pages through web search of those sites (23 Dec) and the 17 Dec page render.
+_FT, _BF = "ftmo.com/en/", "help.brightfunded.com/en/articles/"
+REGISTER["FTMO 2-Step Swing 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", _FT + "faq/who-can-join-ftmo", "Restricted-country list does not name Malaysia."),
+    "bots_own_strategy": ("ok", _FT + "faq/which-instruments-can-i-trade-and-what-strategies-am-i-allowed-to-use", "'algorithmic trading or EAs' allowed; under 2,000 server requests a day; warning only about third-party EAs."),
+    "coordination_other_people": ("ok", _FT + "forbidden-trading-practices", "Only Jx trades; no third party."),
+    "hedging_cross_account_firm_user": ("risk", _FT + "forbidden-trading-practices", "No opposite positions across accounts or 'other operators/providers'. Bots linked, never opposite."),
+    "account_caps": ("modelled", _FT + "faq/how-many-accounts-can-i-have", "One account priced; $400,000 in total per trader or strategy."),
+    "purchase_limits_availability": ("ok", _FT + "2-step-challenge", "On sale."),
+    "fees_price_reset_activation": ("modelled", _FT + "2-step-challenge", "EUR 540 list ($594) in every figure; EUR 432 on sale now; fee back with the first reward."),
+    "commission": ("modelled", _FT + "blog/zero-commissions-on-indices", "$0 on indices; +1 and +2 points of extra cost shown."),
+    "eval_target_drawdown": ("modelled", _FT + "comparison-table", "10% then 5%; max loss 10%, static."),
+    "eval_consistency_min_days_time_limit": ("modelled", _FT + "trading-objectives", "4 trading days a phase, no time limit; the best-day rule is for other products."),
+    "daily_loss_limit": ("modelled", _FT + "trading-objectives", "5% of the start size from the midnight balance (3% for Swing in selected countries from 17 Dec 2026: one 0.75% trade a day never reaches it)."),
+    "funded_drawdown_lock": ("modelled", _FT + "comparison-table", "10% static."),
+    "payout_rules": ("modelled", _FT + "faq/how-do-i-withdraw-my-profits", "14 days after the first trade, 80%."),
+    "scaling_plan_contract_caps": ("modelled", _FT + "blog/a-few-answers-to-your-questions", "Swing: indices 1:15; sizing capped at 6x. Scaling plan not counted."),
+    "move_to_live_or_callup": ("ok", _FT + "faq/ftmo-account", "Simulated accounts."),
+    "activity_inactivity": ("ok", "FTMO Challenge T&C (12 Oct 2026)", "One trade every 30 days; bot trades daily."),
+    "trading_hours_flat": ("ok", _FT + "faq/what-is-the-swing-account-type-and-how-does-it-work", "Holding allowed; bot flat 15:55 New York."),
+    "news_rules": ("ok", _FT + "faq/can-i-trade-news", "Swing has no news rule. Standard: any fill, stops included, within 2 minutes of news can end a funded account: use Swing."),
+    "hold_time_microscalping_hft": ("ok", _FT + "forbidden-trading-practices", "One trade a day."),
+    "copy_trading_limits": ("ok", _FT + "forbidden-trading-practices", "Bot runs natively on one FTMO account."),
+    "device_ip_vps": ("ok", _FT + "faq/can-i-travel-or-use-vpn-vps", "VPS/VPN generally allowed outside the US."),
+    "stacking_gambling_rolling": ("risk", _FT + "forbidden-trading-practices", "'overleveraging, overexposure, one-sided bets, account rolling' at its own judgement. Reviews: one buyer of many challenges refused at payout, one warned for one-sided betting. "
+                                  "Use 0.75%, one account, stop after three failed challenges."),
+}
+REGISTER["BrightFunded 2-Step Bright 100K (CFD bot)"] = {
+    "malaysia_access": ("ok", _BF + "9286630", "Restricted: Cuba, Iran, North Korea, Syria, Vietnam, Pakistan."),
+    "bots_own_strategy": ("ok", _BF + "18450320", "EAs allowed on MT5 (not on DXtrade); no HFT, tick scalping, grid or arbitrage."),
+    "coordination_other_people": ("ok", _BF + "9436443", "Only the owner may use the account."),
+    "hedging_cross_account_firm_user": ("ok", _BF + "9680850", "No hedge of the same pair across accounts; the bot is never opposite."),
+    "account_caps": ("modelled", _BF + "18450320", "One account priced; total cap not found."),
+    "purchase_limits_availability": ("ok", "brightfunded.com/2-step-bright", "On sale, $5K to $200K."),
+    "fees_price_reset_activation": ("modelled", "price read 17 Dec", "$524.70 for 100K."),
+    "commission": ("modelled", _BF + "9268221", "Indices $0."),
+    "eval_target_drawdown": ("modelled", _BF + "18450320", "8% then 5%; 8% static."),
+    "eval_consistency_min_days_time_limit": ("modelled", _BF + "18450320", "3 profitable days a phase (taken as 0.5% each); no consistency rule."),
+    "daily_loss_limit": ("modelled", _BF + "18450320", "4% of the start size below the higher of balance and equity at the daily reset."),
+    "funded_drawdown_lock": ("modelled", _BF + "18450320", "8% static."),
+    "payout_rules": ("modelled", _BF + "18450320", "14 days after the first funded trade, every 14 days, 80%, no buffer or minimum."),
+    "scaling_plan_contract_caps": ("modelled", _BF + "9268380", "Indices 1:20 in challenge and funded; sizing capped at 8x."),
+    "move_to_live_or_callup": ("ok", _BF + "18450320", "Simulated accounts."),
+    "activity_inactivity": ("ok", _BF + "18450320", "One trade every 30 days."),
+    "trading_hours_flat": ("ok", _BF + "18450320", "Bot flat 15:55 New York."),
+    "news_rules": ("modelled", _BF + "9241694", "Funded: profit of a trade opened or closed within 5 minutes of news is removed (soft breach); wins closed 09:55-10:05 on news days count zero."),
+    "hold_time_microscalping_hft": ("ok", _BF + "18450320", "One trade a day."),
+    "copy_trading_limits": ("ok", _BF + "9241709", "Copying from other people banned; the bot is Jx's own."),
+    "device_ip_vps": ("ok", _BF + "9436443", "VPN/VPS permitted when the owner trades."),
+    "stacking_gambling_rolling": ("risk", "brightfunded.com/terms-and-conditions", "Asks for normal, steady position sizes. Reviews (Prop Firm Match 4.4 from 146) praise fast payouts, but several funded accounts were ended for unexplained 'internal risk'; Trustpilot page flagged for soliciting reviews."),
+}
