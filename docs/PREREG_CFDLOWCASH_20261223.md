@@ -1,0 +1,44 @@
+# PREREG CFDLOWCASH 2026-12-23: low-cash CFD accounts and a better plan for a small start
+
+**Question (Jx: "Find more cfd firms that need low cash / And improve profits").**
+1. What do the ready accounts cost and make at $10K, $25K and $50K size, with the present bot (v1.29)?
+2. Does another way of buying (small sizes at more firms, spending a fixed share of the cash) beat the adopted plan when
+   starting with $500 to $5,000?
+
+**Stage 0, new firms (done, nothing priced).** From propfirmtrader.com, propfirmstats.com, verifiedpropfirm.com and the 92-firm
+list: Tradeify FX (a copy of its help page now lists Malaysia among 65 restricted countries; an older version had 31 without
+Malaysia: OUT), SpiceProp (payouts delayed at its own judgement over consistency, sudden-closure complaints, crypto payouts only: OUT),
+Funding Traders (only risk-management EAs, third-party: OUT). Pay-after-pass firms re-read: Orion, Top One, Goat,
+AquaFunded, For Traders, FundedElite, FundingRock, ForRealFunding: out or already failed.
+
+**Data.** The one-basis engine of `scripts/allfirms_20261223.py` (resampled 4-week blocks, pools 2016-23 and 2024-26, 200 histories,
+quoted fills, +0 / +1 point, adopted risks, close at target).
+
+**Fees (list prices, no codes).** FundingPips Flex 111 / 255 / 353 / 666 (10K/25K/50K/100K), Blueberry Flex 155 / 330 / 490 / 835, Blueberry
+Prime 112 / 206 / 434 / 893 (propfirmtrader; the earlier 812 for 100K stays in the main table), WSFunded Ultra 79 / 193 / 299 / 529 (own page),
+BrightFunded EUR 87 / 187 / 277 / 477 x 1.10, FTMO EUR 89 / 250 / 345 / 540 x 1.10, FXIFY Pay Later 50K $5 + 345 and 200K $5 + 1,029, Finotive
+1-Phase 100K 650. Third-party prices except WSFunded and Finotive; Jx sees the real price at checkout.
+**Minimum payout:** FundingPips max(1%, $500) (bank/Rise), others $100.
+
+**Part 1 (information).** Each size: $/yr, cash typical / bad (1 in 10), $/yr divided by cash, 2024-26 at +0 and +1. "Good low-cash size" = ratio at least 80% of
+the same account's 100K ratio at +1. A size's outcome is the 100K outcome scaled, with its own fee and minimum payout.
+
+**Part 2 (test).** Day by day for 2 years; payouts arrive 5 days later; an account ends at its loss and may be bought again; accounts at one firm never add up
+to more than the size already adopted there. Without Venus (unproven payer) and without Finotive Pro (not in this simulator).
+Known at each decision: cash in hand, open accounts, payouts already received. Nothing else is used.
+- **P0** = the adopted plan: at most 1 + (payouts received) accounts, small sizes while cash < $10K, fee kept inside the 2x reserve,
+  order FundingPips, FXIFY, Finotive 1-Phase, Blueberry Flex. **P0x** = same with Blueberry Prime, WSFunded, FTMO, BrightFunded added.
+- **B(order, f, top-up)**: every day, for each firm in order, buy the largest size whose full cost (fee + activation) is at most the share f of
+  free cash (cash minus activations still owed). If nothing is open or on its way, the cheapest size may take up to all of the free cash.
+  f = 15%, 25%, 40%. Top-up = yes: a firm that already has an open account may get a second, up to the adopted size in total; no: one account a firm.
+  Order "cheap" = FundingPips, Blueberry Flex, FTMO, FXIFY, WSFunded, BrightFunded, Prime, Finotive; order "fast" = FundingPips, Finotive, WSFunded, Prime, Blueberry
+  Flex, BrightFunded, FTMO, FXIFY. 12 plans.
+- **Loss measure:** share of histories that are down more than half of the start after 2 years ("big loss"), because cheap accounts
+  make "cannot buy anything" nearly impossible.
+- **Choice** on 2016-23 at +1 (100 histories), starts $1,000 / $1,500 / $3,000: among plans whose big-loss share is not above P0's at each
+  of the three starts, the highest mean of the median first-year profit.
+- **Adopt** if on 2024-26 at +1 (200 histories) it has, at each of the three starts, a big-loss share not above P0's and a median 1-year and 2-year
+  profit at least 10% above P0's. Otherwise P0 stays. $500 and $5,000 starts are shown as information.
+- A chosen plan is re-run and must repeat identically.
+
+**Limits known now:** all accounts take the same trade; payouts always honoured; fixed list prices; Blueberry resets not used here.
