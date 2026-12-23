@@ -26,6 +26,7 @@ With these, eight account types average **$274.1K/yr** on paper instead of $224.
 - **FTMO ⚠:** it bans "one-sided bets" and "account rolling" (buying challenge after challenge) at its own judgement. One reviewer who bought £53,000 of challenges was refused a payout. So: one account, 0.75% risk, **stop after 3 failed challenges**. About 3 in 4 starts are paid within 3 challenges.
 - **BrightFunded ⚠:** payouts are praised, but some reviewers say their funded account was ended for unexplained "internal risk". One account only until it has paid.
 - **At BrightFunded checkout, tick "90% Payout Split"** if it costs less than about 30% more: it adds roughly $2-3K a year. I could not see its price.
+- **The biggest step left is size at a firm that has paid you.** FTMO Swing **$200K** (€1,080) averages **$42K/yr** on about $4.8K cash, $37K with spreads 1 point worse. FTMO allows $400K in total. Only do this after its first payout: a refusal would hit the bigger account too.
 - **At FTMO, ask for the scaling plan** when you qualify (10% profit in 4 months, 2 payouts): +25% account size and a 90% split, free. Worth about +5% a year on average, because few accounts live long enough.
 - **Where they fit:** FundingPips $50K stays first (cheaper, faster). FTMO Swing is a good second account after the first payout.
 - **Checked and out:** The5ers makes $25K/yr on paper but bans repeatedly concentrating on one instrument, which is what our bot does. City Traders Imperium fails (only 1:10 on indices). FundedElite bans automatic bots.
