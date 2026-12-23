@@ -29,3 +29,11 @@ cannot judge it, (3) with $1,300 risk the model closes losers at exactly the $1,
 So: ONE account per firm; risk at most $1,150 (the bot's stop comes before the firm's daily limit); order prices set from the real fill; 2 ticks of slippage on every market order. Cells: risk {600, 900, 1150} x daily take-profit {750, 1000, 1200, 1500, none},
 target 4 S. Histories: 2016-23 and 2024-26 trading days resampled in 5-day blocks onto the 2024-26 calendar. Chosen per firm on 2016-23 (40 histories), judged on 120 new ones, next to W $1,300 and Z $1,300 (same resampling, only their usual costs).
 ADOPT at a firm: 2024-26 mean >= $3,000/yr and median cash <= $3,000 ($15,000 / 5), 2016-23 mean >= 0, <= 20% losing histories in 2024-26, and mean >= 1.2x the best of W / Z on both pools; plus the 2024-26 pool on real US100 ticks (entry 3 ticks worse) >= $3,000/yr.
+
+## Addendum C (23 Dec, after LOCKSCAN at 1% risk; before this run): the four new open firms on their confirmed rules
+FTMO 2-Step, BrightFunded 2-Step Bright, City Traders Imperium 2-Step, The5ers High Stakes: own bots allowed on official pages, Malaysia not on their restricted lists, MT5. Rules from official pages (web search of the firms' own sites, 23 Dec):
+- FTMO: 10% + 5%, daily 5% of the start size from the midnight balance, max 10% fixed, 4 trading days a phase, 80%, 14 days from the first trade, fee back with the first reward, $0 commission on indices, 2-minute news window when funded. 100K EUR 540 ($594); 200K EUR 1,080 ($1,188). Sizing up to 20x (1:50), stress 6x (1:15).
+- BrightFunded: 8% + 5%, 4% / 8% fixed, 3 profitable days a phase (taken as 0.5%), 14 days, 80%, indices 1:20 (sizing 8x), $0 commission, funded news window 10 minutes.
+- CTI: 10% + 5%, 5% / 10%, 3 profitable days a phase, monthly payout after 10 days, 80%, indices 1:10 (sizing 4x).
+- The5ers: 10% + 5%, 5% / 10%, 3 days of 0.5%, 14 days, 80%; index leverage unread (sizing 8x, stress 4x).
+1% risk in both phases (fixed, no choice). 200 histories per pool. Bars: the CFD bar at +1 point as Part 1. Stress shown: +2 and +3 points, every payout capped at $10,000, no challenge lock, the low leverage. Then the 22-point rules check before any figure goes on Jx's pages.
