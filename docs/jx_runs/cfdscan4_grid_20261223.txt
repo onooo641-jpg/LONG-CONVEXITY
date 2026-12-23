@@ -1,0 +1,20 @@
+CFDRESCUE Part A: 4 FAIL programs x 25 risk cells (challenge ER x funded RF); setting = saved Stage A choice; choice = best mean of 3 worst calendar years 2016-23, ties to the baseline.
+
+program                                                            base->chosen ER/RF |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+InstFunding Institutional 2-Step 100K lev4                     1.00% -> 1.50%/0.50% |    1,219   13,046    7,977     840    9.5    5,120   10,016 | FAIL C4 (flagged)
+InstFunding Institutional 2-Step 100K lev12                    1.00% -> 2.00%/1.00% |   11,986   23,515   26,647   4,200    6.3    6,025   23,587 | SIMILAR (flagged)
+InstFunding Standard 2-Step 100K lev4                          1.00% -> 0.75%/0.50% |    1,507    9,949   11,901     550   21.6    4,821   10,193 | PASS (flagged)
+InstFunding Standard 2-Step 100K lev12                         1.00% -> 2.00%/1.00% |    9,879   24,048   27,508   4,400    6.3    5,644   20,273 | SIMILAR (flagged)
+
+Chosen-cell score (mean of the 3 worst calendar years 2016-23, $/yr):
+  InstFunding Institutional 2-Step 100K lev4                          -603
+  InstFunding Institutional 2-Step 100K lev12                        8,378
+  InstFunding Standard 2-Step 100K lev4                             -1,648
+  InstFunding Standard 2-Step 100K lev12                             7,226
+
+Context: coin flip at the chosen cell (200 runs, seed 1), 2024-26 $/yr
+  InstFunding Institutional 2-Step 100K lev12                    real   26,647  flip median    7,355  real pctile 98%
+  InstFunding Standard 2-Step 100K lev4                          real   11,901  flip median    1,825  real pctile 98%
+  InstFunding Standard 2-Step 100K lev12                         real   27,508  flip median    6,425  real pctile 99%
+
+SUMMARY: SIMILAR InstFunding Institutional 2-Step 100K lev12 ER 2.00% RF 1.00% 26,647/yr, PASS InstFunding Standard 2-Step 100K lev4 ER 0.75% RF 0.50% 11,901/yr, SIMILAR InstFunding Standard 2-Step 100K lev12 ER 2.00% RF 1.00% 27,508/yr  (4 programs, 100 cells searched)

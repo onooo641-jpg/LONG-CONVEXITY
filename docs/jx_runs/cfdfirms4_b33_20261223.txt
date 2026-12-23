@@ -1,0 +1,26 @@
+CFDFIRMS3: 4 programs x 650 settings; choice = best mean of 3 worst calendar years 2016-23.
+Programs: InstFunding Institutional 2-Step 100K lev4 (lev 4, risk 1.00%); InstFunding Institutional 2-Step 100K lev12 (lev 12, risk 1.00%); InstFunding Standard 2-Step 100K lev4 (lev 4, risk 1.00%); InstFunding Standard 2-Step 100K lev12 (lev 12, risk 1.00%)
+OUT before pricing: 
+
+program                                                             setting |    16-20    21-23    24-26    cash  ratio  NQ13-15  2x cost | verdict
+InstFunding Institutional 2-Step 100K lev4                  ORB585 f0.2   k6  |    3,344   15,049    3,054   2,520    1.2   -1,401    2,274 | FAIL C2,C4 (flagged)
+InstFunding Institutional 2-Step 100K lev12                  OD575 f0.125 k8  |    8,290   21,463   23,608   1,680   14.1    9,196   19,078 | SIMILAR (flagged)
+InstFunding Standard 2-Step 100K lev4                       ORB585 f0.15  k8  |    3,386   19,076    4,809   2,750    1.7   -1,651    1,553 | FAIL C2,C4 (flagged)
+InstFunding Standard 2-Step 100K lev12                      ORB615 f0.15  k6  |    8,376   17,912    8,946   2,200    4.1    1,553   10,430 | FAIL C4 (flagged)
+
+Control: current four on this code vs replay engine (cfdmix4, 2024-26 $/yr): FP 20,997, Funded Squad 30,726, Goat 4,661, Finotive 36,271 (replay engine has no Funded Squad float cap)
+
+Context (not gating): calendar years 2016-26 per PASS program (fresh account each year), $/yr
+  InstFunding Institutional 2-Step 100K lev12                  1.0  -2.9  17.9   7.6  13.2  22.5  21.0   8.6  32.5  10.3  -3.6   losing years 2
+
+Context: neighbour cells (adjacent f or k), worst-3 calendar-year mean 2016-23
+  InstFunding Institutional 2-Step 100K lev12                f0.125 k8 1,890; f0.1 k8 1,602; f0.15 k8 -2,008; f0.125 k6 -1,300
+
+Context: coin flip for SIMILAR programs (200 runs, seed 1, one coin per day), 2024-26 $/yr
+  InstFunding Institutional 2-Step 100K lev12                real   23,608  flip median    6,866  real pctile 98%
+
+SUMMARY per account (2024-26 $/yr, cash, ratio, fee); verdict; rule status
+  SIMILAR InstFunding Institutional 2-Step 100K lev12                  23,608 cash  1,680 ratio  14.1 fee   420  flagged
+  FAIL (3): InstFunding Standard 2-Step 100K lev12 C4; InstFunding Standard 2-Step 100K lev4 C2,C4; InstFunding Institutional 2-Step 100K lev4 C2,C4
+
+Counts: SIMILAR 1, PASS 0, FAIL 3 of 4

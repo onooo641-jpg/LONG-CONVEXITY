@@ -1,0 +1,4 @@
+InstFunding Institutional 2-Step 100K lev4|0.015|0.005
+InstFunding Institutional 2-Step 100K lev12|0.02|0.01
+InstFunding Standard 2-Step 100K lev4|0.0075|0.005
+InstFunding Standard 2-Step 100K lev12|0.02|0.01

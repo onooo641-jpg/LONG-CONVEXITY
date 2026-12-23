@@ -32,6 +32,7 @@ Settled from the firm's own page (23 Dec): **Finotive** US100 commission is 0%.
 
 | Firm | Status |
 |---|---|
+| Hex Funded (hexfunded.com), 2-Step Classic $200K | **$34-38K/yr on real ticks** with $2.2-3.7K cash; about $23K/yr if costs are higher and payouts are capped. About $368 on sale ($921 list). But Trustpilot is 3.1 (39 reviews) with several payouts refused or accounts closed right after the first request, and I couldn't open its site to confirm Malaysia. I would not buy it before FXIFY. If you want it: check at sign-up that Malaysia is accepted, then risk one account and see whether the first payout arrives |
 | Alpha Forex Capital (alphaforexcapital.com) | **$39.4K/yr on real ticks** at $549 per 100K (its own rules: 10% target, 5% daily, 10% max, weekly payouts, EAs allowed). But Trustpilot removed fake reviews and hides its rating, the newest reviews say payouts unpaid for months, PropFirmMap payout reliability F. I would not buy. If you still want to: in its MT5, US100 → Specification (leverage/margin), and check Malaysia is accepted at sign-up. |
 
 ## Settled (no need to check)

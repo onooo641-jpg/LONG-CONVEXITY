@@ -41,3 +41,10 @@ PropFirmMap: Hex indices 1:20 in the challenge, **1:10 funded**, $0 index commis
 
 ## Addendum D (written before running): Institutional Funding at its listed terms
 PropFirmWay: 2-Step $420, 10% + 8%, 4% daily / 10% static; Standard 2-Step $550, 10% + 6%, 5% / 10%; 70% split, 7 minimum days per phase, 5 days before a payout. Batch 33, sizing 4 and 12, risk grid, ticks, stress (S7 = 70% is now the base).
+
+## Results B-D (23 Dec)
+- **Hex 2-Step Classic 200K, real leverage (8 challenge / 4 funded), bot setting, 2024-26 ticks:** funded risk 0.5%: $37,695/yr on $2,208 (targets 6+4) or $34,341 on $3,680 (8+4); S10 (+2 pt, payouts <= 5%) $22,929 / $22,486; at the $921 list price $34,997 / $30,871. Risk 0.75%: $42,266 / $37,851. $6/lot fails in 2016-20 (index commission reported as $0). **Passes the numbers; NOT adopted:** rules come from search, Malaysia unconfirmed (its list has 22 countries, 4 seen), Trustpilot 3.1 (39 reviews) with several payouts refused or accounts closed right after the first request, PropFirmMap grade D. If every account closed after one payout (S9: $14,056, 32 accounts x $368, 9 payouts) it still breaks even with about 23% of those payouts honoured.
+- The first grid/tick rows for "Hex ... lev4" ($28,167) used that cell's own entry setting (f0.15 k6); the stress rows use the bot's setting and are the ones quoted.
+- **Eleonex:** Static Flex 100K $10,966 (sizing 4) / $9,033 (12), 2016-20 negative at +1/+2 points; Static Prime 75K $9,778 / $13,559, passes only with 1:30 index leverage and fails at +2 points. **FAIL** (also: bot needs prior approval; cTrader/TradeLocker only).
+- **Institutional Funding** at its listed terms: 2-Step $8,238 / $17,569, Standard 2-Step $7,763 / $22,703 (sizing 4 / 12); fails at +1 point in 2016-20 and needs unread 1:30 leverage and bot policy. **FAIL.**
+- **First Fund Club** Two Step: $6,075 / $12,851 on bars, 2x cash or 2013-15 fail. **FAIL.**

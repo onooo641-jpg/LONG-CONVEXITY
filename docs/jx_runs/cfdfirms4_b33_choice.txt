@@ -1,0 +1,4 @@
+InstFunding Institutional 2-Step 100K lev4|ORB|585|0.2|6
+InstFunding Institutional 2-Step 100K lev12|OD|575|0.125|8
+InstFunding Standard 2-Step 100K lev4|ORB|585|0.15|8
+InstFunding Standard 2-Step 100K lev12|ORB|615|0.15|6
