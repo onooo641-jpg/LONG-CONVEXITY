@@ -1,0 +1,7 @@
+CFDVANTA: 36 cells, choice (challenge/Classic/Grow+Pro risk) (0.015, 0.0075, 0.0075) score -4,079; next: (0.01, 0.01, 0.0075) -4,323; (0.01, 0.01, 0.0035) -4,348; (0.015, 0.01, 0.0035) -4,393; (0.0075, 0.01, 0.0035) -4,453
+  60/40  +2/+4 pt |    15,493    24,353       342 | cash   4,941 ratio   3.1 | bought  43, reached Pro 0 | $/yr from classic 1,136, grow 22,948, pro 0
+  60/40  +3/+5 pt |    13,812    18,461    -4,089 | cash   6,039 ratio   2.3 | bought  47, reached Pro 0 | $/yr from classic 1,007, grow 22,148, pro 0
+  60/40  +5/+8 pt |     6,877    15,712   -13,253 | cash  11,127 ratio   0.6 | bought  52, reached Pro 0 | $/yr from classic 748, grow 16,337, pro 0
+  100/0  +2/+4 pt |    23,063    37,808    -3,174 | cash   9,891 ratio   2.3 | bought  43, reached Pro 0 | $/yr from classic 1,893, grow 38,247, pro 0
+  100/0  +3/+5 pt |    20,005    27,564   -11,339 | cash  12,089 ratio   1.7 | bought  47, reached Pro 0 | $/yr from classic 1,678, grow 36,913, pro 0
+  100/0  +5/+8 pt |     8,126    22,438   -27,938 | cash  24,066 ratio   0.3 | bought  52, reached Pro 0 | $/yr from classic 1,247, grow 27,229, pro 0

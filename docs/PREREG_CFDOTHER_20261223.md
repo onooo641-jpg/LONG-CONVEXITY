@@ -51,3 +51,19 @@ $19,949 on $9,882 (2.0x; 1.4x at +2). `docs/jx_runs/cfdother_20261223.txt`. Vant
   $500K (Classic) and $1M (Grow/Pro)**, sample due 23 Dec 14:20-15:00 UTC.
 - Grid: challenge 0.5/0.75/1/1.5%, Classic 0.5/0.75/1%, Grow/Pro 0.35/0.5/0.75% of that account's size. Choice = best mean of the 3 worst years 2016-23 at (2,4), 60/40 plan.
   60/40 ($549) and 100/0 ($1,099) use the same cell. Pass bar unchanged. A pass still needs the contractor agreement (payout terms), the API route and KYC read.
+
+## Addendum A results (23 Dec): only one cell passes, barely; verdict waits for the measured opening spread
+Never reaches Pro in any window (20% day rule with 1.5% cap, and Calmar), so all money comes from Grow.
+```
+CFDVANTA: 36 cells, choice (challenge/Classic/Grow+Pro risk) (0.015, 0.0075, 0.0075) score -4,079; next: (0.01, 0.01, 0.0075) -4,323; (0.01, 0.01, 0.0035) -4,348; (0.015, 0.01, 0.0035) -4,393; (0.0075, 0.01, 0.0035) -4,453
+  60/40  +2/+4 pt |    15,493    24,353       342 | cash   4,941 ratio   3.1 | bought  43, reached Pro 0 | $/yr from classic 1,136, grow 22,948, pro 0
+  60/40  +3/+5 pt |    13,812    18,461    -4,089 | cash   6,039 ratio   2.3 | bought  47, reached Pro 0 | $/yr from classic 1,007, grow 22,148, pro 0
+  60/40  +5/+8 pt |     6,877    15,712   -13,253 | cash  11,127 ratio   0.6 | bought  52, reached Pro 0 | $/yr from classic 748, grow 16,337, pro 0
+  100/0  +2/+4 pt |    23,063    37,808    -3,174 | cash   9,891 ratio   2.3 | bought  43, reached Pro 0 | $/yr from classic 1,893, grow 38,247, pro 0
+  100/0  +3/+5 pt |    20,005    27,564   -11,339 | cash  12,089 ratio   1.7 | bought  47, reached Pro 0 | $/yr from classic 1,678, grow 36,913, pro 0
+  100/0  +5/+8 pt |     8,126    22,438   -27,938 | cash  24,066 ratio   0.3 | bought  52, reached Pro 0 | $/yr from classic 1,247, grow 27,229, pro 0
+```
+- 60/40 at +2/+4: passes on paper ($15,493, 3.1x, 2016-20 +$342). At +3/+5 it fails (2016-20 -$4,089). 100/0 fails everywhere (2016-20 negative).
+- The chosen cell's worst-years score is negative (-$4,079/yr), so this is a thin candidate even when it passes. No repeat run: not adopted.
+- Off-hours book sample 23 Dec 03:04 UTC (48 snapshots): $500K costs 1.9-2.2 points a side, $1M 2.8-2.9. That is already the +2/+4 case, before the open.
+- Risk noted: Vanta has paid out $1.48M against $0.82M of evaluation sales (its own transparency page), so payouts are not covered by fees.

@@ -2766,3 +2766,7 @@ Jx reports Blueberry approves the bot. Its official news rule (2 min, stops incl
 
 ## CFDNEWS3 (23 Dec 2026)
 Jx was right that the news rule should not cost FXIFY $10K/yr: only ~4 trades a year close in a news window, all losers. FXIFY 200K trades daily, $25.2K/yr. Blueberry keeps the skip list because its page counts stop hits.
+
+## CFDOTHER (23 Dec 2026)
+Jx: try other types of prop firms. The CFD bot had never been priced at crypto/perp firms. Propr Max ($3.6K/yr) and Crypto Fund Trader ($4-7K/yr) fail: a 10-12% target with a 5% floor eats the fees.
+Vanta (Hyperliquid prices) is borderline: $15.5K/yr on the 60/40 plan at the cheapest cost case, negative 2016-20 with 1 more point. Opening-spread sample due 23 Dec 14:20 UTC. See docs/PREREG_CFDOTHER_20261223.md.
