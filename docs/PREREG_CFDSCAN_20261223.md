@@ -51,3 +51,16 @@ PropFirmWay: 2-Step $420, 10% + 8%, 4% daily / 10% static; Standard 2-Step $550,
 
 ## Desk check of the last unseen names (23 Dec, from web search)
 Out: Bridge Funded (Trustpilot 2.0, non-payment complaints; DXtrade), SFX Funded (best day 15-25%; sources disagree on bots), JoinX Capital (own web platform; funded gain capped at 4% a day). The Upside Funding (8% + 5%, 4-5% daily / 8% static, Match-Trader only): the MT5 bot can't run there, so not priced. Axion Funded, BloomFunded, Traders Launch: no rules found.
+
+## Addendum E (written before pricing, 23 Dec): Atlas Funded evaluations, batch 34
+Why now: round 4 (Addendum H of CFDFIRMS4) priced only Atlas Instant, because the 1-Step / 2-Step cards did not render, and stopped on the unpublished "Protector" value. Both are now readable
+(saved atlasfunded.com pages of December, plus search extracts of help.atlasfunded.com): **the Protector closes all trades when net open loss reaches 2% of the start balance on a funded account (split 50% after; second time = breach)**, and it does not apply in the evaluation.
+| Program | Fee (45% code / list) | Targets | Daily / max | Funded |
+|---|---|---|---|---|
+| 2-Step 100K | $244 / $443 | 8% + 5%, 3 days >= 0.5% each | 5% / 10% static | 90%, first payout 14 days after funding then every 14, 5 days >= 0.5% per payout, no best-day rule, no cap found, fee back at 3rd payout |
+| 2-Step 200K | $449 / $816 | same | same | same |
+| 1-Step 100K (price unread: 2-Step price assumed) | $443 | 10%, 3 days | 4% / 7% static | same |
+| Access 200K | $5 + $945 at pass | 3% | 5% / 10% trailing equity | 3% / 6% trailing equity, 100K best day 20%, first 28 days |
+Leverage: indices 1:20 evaluation, 1:10 funded (docs page via search), so sizing 8 and 4; the grid also runs 4 throughout. Protector: funded risk per trade above 1.5% is not allowed in the grid cap (one stop must stay clear of 2%).
+Steps, choices and pass bar as in this file: setting and risk chosen on 2016-23, 2024-26 ticks, then stress S0-S10 with the bot's own setting. **Verdict cell = list price, sizing 4, S2 (+2 points) and S6 (payouts <= $10,000) must both pass.** Known when: all inputs at 09:35 NY.
+Compliance facts (terms, trading rules): EAs allowed with no approval on the rules page, but terms 5.1 says "ask before you rely on one"; copying between an Atlas account and an account at another prop firm is banned **even when both are yours**; profit of trades opened or closed within 5 minutes of red news is removed (funded); trades under 3 minutes lose their profit (funded); country list unread.
