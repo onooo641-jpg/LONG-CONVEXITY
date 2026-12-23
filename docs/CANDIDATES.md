@@ -581,3 +581,4 @@ Not a separate idea, so not numbered.
 | FINPRO / CFDBOOT (23 Dec) | Finotive Pro fixed lots; re-sizing six CFD accounts on 200 histories; buying plan | Sizes: no change. Plan V5 (one account at a time, small sizes, FundingPips first) ADOPTED. docs/PREREG_CFDBOOT_20261223.md, docs/PREREG_FINPRO_20261223.md |
 | FINFLEX (23 Dec) | Finotive Futures Flex 50K | FAIL. docs/PREREG_FINFLEX_20261223.md |
 | CFDSCAN F (23 Dec) | Loss limit as big as target: FundedChartstead, Dolvero, Forex Funds Flow | FundedChartstead passes on numbers, not adopted (no track record); others FAIL. docs/PREREG_CFDSCAN_20261223.md |
+| CFDBIG (23 Dec) | Bigger profit from the same firms: close at the challenge target; size by state; scaling plans; profitable-day finisher; copies up to firm limits | Close at the target ADOPTED (+22% over six accounts, EA v1.29). Size by state, finisher, copies: FAIL / not adopted. docs/PREREG_CFDBIG_20261223.md |

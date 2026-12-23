@@ -43,3 +43,11 @@ its challenge stays at 1.5% (1.0% shown). A separate simple simulator (`cfdbig_c
 $0.8-1.1M. If each firm stops paying at $25K or $50K, copies earn LESS than one account each (more fees at firms about to stop) and only win from about $100K per firm. Without Venus the wipe-out is 3 points
 higher on 2016-23. So copies from the start are NOT adopted. E: no Venus; a firm gets copies only after it has already paid at least $10K / $20K in total (known at that moment).
 Adopt if, on both pools at +1 point: wipe-out <= one-each + 1 point; 2.8-year median >= 0.97x one-each when firms stop at $50K; and >= 1.5x when they do not stop.
+
+**Addendum E result: FAIL.** When firms stop at $50K the 2.8-year median is 0.83-0.86x of one account each (bar 0.97x); wipe-out passes only with the $20K gate. Copies stay a later choice for a firm that has
+already paid a lot; worth about 3x only if firms go on paying hundreds of thousands. How much each firm really pays matters more than the number of accounts.
+
+**Final Part A result (strict best price, 1 point beyond the order; repeat identical; `cfdbig_final`): ADOPTED.** 24-26 +0 / 24-26 +1 / 16-23 +1, vs current: FundingPips 1.5% 1.09x / 1.10x / 1.15x; FXIFY (challenge 1.5%) 1.12x / 1.12x / 1.28x;
+Venus 1.0% 1.08x / 1.10x / 1.16x; Finotive 1-Phase (challenge 2%) 1.49x / 1.54x / 1.81x; Finotive Pro 2% 1.37x / 1.40x / 1.59x; Blueberry 0.75% 1.12x / 1.13x / 1.32x. Six accounts together: $183.9K -> $224.5K/yr (1.22x).
+The separate simulator agrees: pass rates +2 to +12 points (Blueberry +2, Finotive Pro +12) and faster passes.
+Part B: Venus' published scaling plan adds 1.12-1.16x on top on 2024-26 (not counted: payouts unproven); Blueberry +0-1%; FXIFY +2-3% (eligibility unread). Part D: FAIL.
