@@ -112,6 +112,10 @@ public:
    bool   Sell(double v, string s, double p, double sl, double tp, string c) { return H_Open(-1, v, sl, tp); }
    bool   PositionClose(ulong t) { return H_Close(DEAL_REASON_EXPERT, H_px); }
    bool   PositionModify(ulong t, double sl, double tp) { H_sl = sl; H_tp = tp; H_retcode = TRADE_RETCODE_DONE; return true; }
+   bool   BuyLimit(double v, double p, string s, double sl, double tp, ENUM_ORDER_TYPE_TIME tt, datetime e, string c) { H_retcode = 10030; return false; }   // not simulated here (InpLimitSec 0)
+   bool   SellLimit(double v, double p, string s, double sl, double tp, ENUM_ORDER_TYPE_TIME tt, datetime e, string c) { H_retcode = 10030; return false; }
+   bool   OrderDelete(ulong t) { H_retcode = 10030; return false; }
+   ulong  ResultOrder() { return 0; }
    uint   ResultRetcode() { return H_retcode; }
    double ResultPrice() { return H_resultPrice; }
   };
