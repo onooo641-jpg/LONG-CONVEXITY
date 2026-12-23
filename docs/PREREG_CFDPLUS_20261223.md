@@ -40,3 +40,8 @@ resets none and funded; first-payout statistics (information only) for Prime and
 ## Addendum 2 (23 Dec): correction before any verdict on Prime
 The first run let Prime's profitable days carry from one 14-day cycle to the next. The help page says they do not. The count now restarts at every review, paid or not; the first figures for Prime are void.
 Prime also gets a second replay written from the rules page without the shared engine; it must agree within 5%.
+
+## Addendum 3 (23 Dec, before running): Prime trading every day
+Prime's news page (article 12140938) bans only opening a trade within 2 minutes of a scheduled high-impact release; closing and stops are always allowed. The bot opens at 09:35 New York;
+US high-impact releases are at 08:30, 09:45, 10:00, 14:00. Test: Prime 100K and 200K with no skipped days, resets none / funded, risks re-chosen on 2016-23 (+1), same bar, second replay as before.
+Use daily trading only if it also beats skipping on 2024-26 at +1 and +2.

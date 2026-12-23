@@ -119,7 +119,12 @@ def reset_engine():
            + old.replace("            continue\n", "            st['rst'] = False\n            continue\n"))
     b0 = L.L.build_sim if hasattr(L, "L") else C.L.build_sim
 
+    cyc = '            st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")\n'
+
     def bs(s=None):
+        assert s is None or s.count(cyc) == 1
+        if s is not None:                                      # Addendum 2: profitable days do not carry over to the next cycle
+            s = s.replace(cyc, "            if fu.get('min_pd'):\n                st['fpd'] = 0\n" + cyc)
         if s is not None and s.count(old) == 1:
             s = s.replace(old, new)
         return b0(s)
@@ -155,7 +160,59 @@ def programs():
         for b in (0., .05, .10):
             o[f"FTMO Instant 100K s{lev} buffer {b:.0%}"] = (dict(size=1e5, fee=3352., evals=[], funded=fu(.03, .10, ("every", 14), split=.9, trail=True, lock=1e9, basis="balance", cons=.3, buffer=b)),
                                                           lev, [(.01, r) for r in (.005, .0075, .01, .0125)], False)
+    if MODE == "D":                                            # Addendum 3: Prime trading every day (only opening near news is banned)
+        o = {n + ", every day": (*v[:3], False) for n, v in o.items() if "Prime" in n and "s8" in n and ("none" in n or "funded" in n)}
     return o
+
+
+def second(j):
+    """Blueberry Prime 100K, funded reset, written from the help pages without the shared engine. -> $/yr after the same currency cost."""
+    import scripts.cfddeep_firm_20261217 as FM
+    q, er, rf, x, nh = j
+    d, S0 = G["real"], 1e5
+    a = {k: d[k].to_numpy() for k in ("S", "px", "pts", "mae", "mfe")}
+    ent = d.ent.to_numpy()
+    out = []
+    for i, sh in G["paths"][q][:nh]:
+        ph = bal = cash = 0.0
+        cash, used, start, wins = -812.0, False, None, 0       # phase 0 = 8%, 1 = 6%, 2 = funded
+        for t, sft in zip(i, sh):
+            if MODE != "D" and G["skip"][t]:
+                continue
+            now = ent[t] + np.timedelta64(int(sft), "D")
+            if ph == 2:
+                if start is None:
+                    start = now
+                while now >= start + np.timedelta64(14, "D"):
+                    if wins >= 3 and bal > 0:
+                        cash, bal = cash + .8 * bal, 0.0
+                    wins, start = 0, start + np.timedelta64(14, "D")
+            n = min((rf if ph == 2 else er) * S0 / a["S"][t], 8 * S0 / a["px"][t])
+            c = n * (7.5e-5 * a["px"][t] + x)
+            if n * a["mae"][t] >= .04 * S0 or bal - n * a["mae"][t] <= -.10 * S0:
+                if ph == 2 and not used:
+                    cash, used = cash - 1624.0, True
+                else:
+                    cash, used, ph = cash - 812.0, False, 0
+                bal, start, wins = 0.0, None, 0
+                continue
+            pnl = 0.0 if G["nz"][t] and n * a["pts"][t] - c > 0 else n * a["pts"][t] - c
+            if ph < 2:
+                need = (.0805 if ph == 0 else .0605) * S0 - bal
+                bal += need if n * a["mfe"][t] >= need + c else pnl
+                if bal >= (.08 if ph == 0 else .06) * S0:
+                    ph, bal = ph + 1, 0.0
+            else:
+                bal += pnl
+                wins += pnl >= .005 * S0
+        end = np.datetime64(C.HI)
+        while ph == 2 and start is not None and start + np.timedelta64(14, "D") <= end:
+            if wins >= 3 and bal > 0:
+                cash, bal = cash + .8 * bal, 0.0
+            wins, start = 0, start + np.timedelta64(14, "D")
+        y = cash / ((np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25)
+        out.append(y * (1 - FM.FX) if y > 0 else y)
+    return j, float(np.mean(out))
 
 
 def jobB(j):
@@ -188,6 +245,10 @@ def partBC():
     with mp.get_context("fork").Pool(4) as p:
         for x in p.imap(V.tries, [(n, *ch[n]) for n in PR if "reset funded" in n and "s4" not in n]):
             print(x)
+        n = "Blueberry Prime 100K s8, reset funded" + (", every day" if MODE == "D" else "")
+        for (q, _, _, x, _), v in p.imap(second, [(q, *ch[n], x, 200) for q in ("16-23", "24-26") for x in (0., 1., 2.)]):
+            e = r[(n, q, *ch[n], x, 200)][:, 0].mean()
+            print(f"  second replay, Prime 100K funded reset, {q} +{x:.0f}: {v:,.0f} against {e:,.0f} ({v / e - 1:+.1%})")
 
 
 if __name__ == "__main__":
