@@ -21,6 +21,11 @@ void H_Log(string s)
    Print(s);
   }
 
+#ifdef H_PASS
+bool     H_sat = false;
+datetime H_passT = 0;
+#endif
+
 void OnStart()
   {
    FileDelete(InpJournal + ".harness.txt", FILE_COMMON);
@@ -51,6 +56,17 @@ void OnStart()
          H_i = i - 1; H_now = H_bars[i - 1].time + 60; H_px = H_bars[i - 1].close;
          EA_OnTimer();
          H_Flush();
+#ifdef H_PASS                                             // v1.29 test: new account at a loss, or one day after the pass (the EA must sit that day out)
+         if(H_bars[i].time / 86400 != H_bars[i - 1].time / 86400)
+           {
+            if(H_balance <= InpAccountSize * (1 - H_PASS)) { H_balance = InpAccountSize; ArrayResize(H_dT, 0); ArrayResize(H_dP, 0); H_Log("lost " + TimeToString(H_bars[i - 1].time)); }
+            else if(PassNeed() == 0)
+              {
+               if(H_sat && H_bars[i - 1].time - H_passT > 43200) { H_balance = InpAccountSize; ArrayResize(H_dT, 0); ArrayResize(H_dP, 0); H_sat = false; }
+               else if(!H_sat) { H_sat = true; H_passT = H_bars[i - 1].time; H_Log("passed " + TimeToString(H_bars[i - 1].time)); }
+              }
+           }
+#endif
         }
       H_i = i; H_now = H_bars[i].time; H_px = H_bars[i - 1].close;
       EA_OnTimer();

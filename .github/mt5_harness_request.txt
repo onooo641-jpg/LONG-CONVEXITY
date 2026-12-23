@@ -1,1 +1,1 @@
-run 4 (repeat of run 3 for identical output) 2026-12-18T09:05:10Z
+run 5: v1.29 closes at the challenge target (pass tag) 2026-12-23T11:14:36Z

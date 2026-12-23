@@ -22,6 +22,8 @@ long     H_dealReason = 0;
 uint     H_retcode = 0;
 double   H_resultPrice = 0;
 int      H_opens = 0, H_closes = 0;
+long     H_dT[];                                         // v1.29 test: closed deals of the current account
+double   H_dP[];
 
 datetime H_TimeCurrent() { return H_now; }
 datetime H_TimeTradeServer() { return H_now; }
@@ -95,6 +97,7 @@ bool H_Close(long reason, double px)
    if(!H_pos) { H_retcode = 10036; return false; }
    H_dealProfit = (px - H_open) * H_dir * H_lots;
    H_balance += H_dealProfit;
+   int n = ArraySize(H_dT); ArrayResize(H_dT, n + 1, 4096); ArrayResize(H_dP, n + 1, 4096); H_dT[n] = (long)H_now; H_dP[n] = H_dealProfit;
    H_dealPx = px; H_dealReason = reason; H_dealPending = true;
    H_pos = false; H_retcode = TRADE_RETCODE_DONE; H_resultPrice = px; H_closes++;
    return true;
@@ -114,15 +117,20 @@ public:
   };
 
 bool   H_HistoryDealSelect(ulong t) { return true; }
+bool   H_HistorySelect(datetime a, datetime b) { return true; }
+int    H_HistoryDealsTotal() { return ArraySize(H_dT); }
+ulong  H_HistoryDealGetTicket(int i) { return (ulong)(1000000000 + i); }   // tickets above 1e9 = the stored deals
 long   H_HistoryDealGetInteger(ulong t, ENUM_DEAL_PROPERTY_INTEGER p)
   {
    if(p == DEAL_MAGIC) return H_magic;
+   if(p == DEAL_TIME && t >= 1000000000) return H_dT[(int)(t - 1000000000)];
    if(p == DEAL_ENTRY) return DEAL_ENTRY_OUT;
    if(p == DEAL_REASON) return H_dealReason;
    return 0;
   }
 double H_HistoryDealGetDouble(ulong t, ENUM_DEAL_PROPERTY_DOUBLE p)
   {
+   if(p == DEAL_PROFIT && t >= 1000000000) return H_dP[(int)(t - 1000000000)];
    if(p == DEAL_PRICE) return H_dealPx;
    if(p == DEAL_PROFIT) return H_dealProfit;
    return 0;
@@ -145,6 +153,9 @@ void H_Sleep(int ms) {}
 #define PositionGetInteger     H_PositionGetInteger
 #define PositionGetString      H_PositionGetString
 #define HistoryDealSelect      H_HistoryDealSelect
+#define HistorySelect          H_HistorySelect
+#define HistoryDealsTotal      H_HistoryDealsTotal
+#define HistoryDealGetTicket   H_HistoryDealGetTicket
 #define HistoryDealGetInteger  H_HistoryDealGetInteger
 #define HistoryDealGetDouble   H_HistoryDealGetDouble
 #define EventSetTimer          H_EventSetTimer

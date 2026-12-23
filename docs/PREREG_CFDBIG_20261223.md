@@ -23,3 +23,18 @@ copies while cash after the purchase >= 2x the fees of all open accounts, up to 
 $600K, FXIFY Pay Later one of each size). Same trades on all copies, bought on different days. Compared with V5 without copies: median and 5% profit at 1, 2, 3 years,
 wipe-out share. Stress: each firm stops paying and closes everything after it has paid $25K / $50K / $100K in total. Adopt as the growth plan if
 wipe-out is no higher than V5 + 2 points on both pools at +1 point and the 2-year median is >= 1.5x. Copying between own accounts must be allowed on the firm's page.
+
+**Details fixed before running A and B.** A: if the account is past the target but still lacks profitable days (Finotive, Blueberry), that day's take-profit is +0.55% of
+the account. A2: with the lock on, the challenge risk is chosen again from the CFDBOOT grid on 2016-23 at +1 point (60 histories, top 3 on 200); the funded risk stays. Same adoption bar as A.
+B: checked every 90 days from the first funded trade on the profit of that window; limits and trades scale together; a lost account starts again at base size.
+
+**Part D (written before running it; Venus A result seen): profitable-day finisher, funded phase.** FXIFY pays after 7 days of >= +0.5% (and 2.5% profit), Blueberry
+after 3 such days per 14-day cycle. When the funded balance above the start is >= X of the account and profitable days are still missing, that day's take-profit is +0.55%
+of the account (order fixed at entry from the known balance and day count); otherwise the normal trade. X in {0, 1.25%, 2.5%, 4%, 6%} (FXIFY), {0, 1%, 2%} (Blueberry), and finisher
+risk per trade in {the funded risk, 1.5x it within the firm cap}. Chosen on 2016-23 at +1 point (60 histories, top 3 on 200), with A's result switched on if A passes. Adoption bar as A.
+
+**Results so far and correction (before Part C).** Part 0: size-by-state policies are dead at FundingPips, Finotive (both) and Blueberry (ceiling 1.02-1.08x); Venus 1.25x (its own size increase
+is already on hold). Part A passes everywhere, A2 fails the cash clause at Venus (2016-23 $3,600 vs $3,150) and Blueberry. Part D fails at both firms (<= 1.04x choosing pool, < 1.0x confirming pool).
+Found while checking: on 1-minute bars (to 2023) the best price of a stopped trade included the whole minute of the stop. Fixed (`cfdbig_mfe`): 113 of 2,990 trades change; 2024-26 uses ticks and
+is unaffected. Final figures for A use the strict best price AND need the price to go 1 point beyond the order. FundingPips: 2% is better on paper, but the firm asks for about 1% per idea, so
+its challenge stays at 1.5% (1.0% shown). A separate simple simulator (`cfdbig_check`) must agree on the pass rate gain on the real 2016-26 history.

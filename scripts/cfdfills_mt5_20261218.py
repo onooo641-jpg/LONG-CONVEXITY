@@ -70,8 +70,11 @@ def make_csv(outdir: str) -> None:
             continue
         S = FC.F * m
         g = FC.leg(arrs, s["e"], s["last"], s["px"], s["drive"], S, FC.K, False)
+        h, lw = arrs[0], arrs[1]                       # best price before the exit; the stop's own bar is not counted
+        a, z = s["e"] + 1, g["x"] + (g["kind"] != "stop")
+        best = 0.0 if z <= a else float((h[a:z].max() - s["px"]) if s["drive"] > 0 else (s["px"] - lw[a:z].min()))
         rows.append(dict(date=str(day.date()), d=s["drive"], S=round(S, 4), kind=g["kind"], R=round(g["pts"] / S, 4),
-                         px=round(float(s["px"]), 4)))
+                         px=round(float(s["px"]), 4), pts=round(float(g["pts"]), 4), best=round(best, 4)))
     pd.DataFrame(rows).to_csv(out / "ref_trades.csv", index=False)
     rows2 = []                                          # OD590 with the first-minute hold (H2)
     for s in st.get(("OD", 590), []):
@@ -224,6 +227,52 @@ def compare2(ref: str, jus: str, jeu: str, refh2: str = "", jh2: str = "") -> No
             print(f"    {r.date} d={r.d} py {r.kind} R={r.R:.3f} | EA {r.ea_kind} R={r.ea_R:.3f} px {r.px}/{r.ea_px}")
 
 
+def comparepass(ref: str, jp: str) -> None:
+    """CFDBIG: the EA closing at the challenge target vs a separate Python account, day by day (Finotive: 10%, 3 days, 2%, 10x, -7.5%)."""
+    print("\n== Challenge that closes at the target (InpPassPct 10, 3 profitable days, risk 2%, 10x)")
+    if not Path(jp).exists():
+        print("  no journal")
+        return
+    rf, ea = pd.read_csv(ref), journal2(jp).set_index("date")
+    size, bal, good, sat, n, bad, locks, passes, losses = 1e5, 1e5, 0, False, 0, [], 0, 0, 0
+    # the EA also trades the bars before T0: start from its first clean account after T0
+    txt = Path(jp).read_text(encoding="latin-1").splitlines()
+    exits = {ln.split(",")[1][:10].replace(".", "-"): float(ln.split(",")[6]) for ln in txt[1:] if ln.split(",")[3] == "exit"}
+    on = False
+    for r in rf.itertuples():
+        e = ea.loc[r.date] if r.date in ea.index else None
+        if not on:                                              # wait for the day the EA sits out after a pass: the next day is a new account
+            on = e is not None and str(e.ea_kind).startswith("skip:challenge") or (e is not None and pd.isna(e.ea_px) and r.date not in exits)
+            continue
+        if sat:
+            sat = False
+            n += 1
+            if e is not None and r.date in exits:
+                bad.append((r.date, "traded after the pass"))
+            continue
+        lots = np.floor(min(np.floor(.02 * size / r.S / .01) * .01, np.floor(10 * size / r.px / .01) * .01) / .01 + 1e-6) * .01
+        need = size * 1.1005 - bal
+        if good + 1 < 3 or need <= 0:
+            need = max(need, 550.0)
+        dist = round(need / lots, 2)
+        lock = dist < 8 * r.S and r.best >= dist
+        pnl = lots * (dist if lock else r.pts)
+        n += 1
+        bal += pnl
+        locks += lock
+        good += pnl >= 500.0
+        got = exits.get(r.date, np.nan)
+        if not abs(got - pnl) <= max(3.0, .002 * abs(pnl)):
+            bad.append((r.date, f"python {pnl:,.2f} EA {got:,.2f} lock {lock}"))
+        if bal <= size * .925:
+            bal, good, losses = size, 0, losses + 1
+        elif bal >= size * 1.1 - .005 and good >= 3:
+            bal, good, sat, passes = size, 0, True, passes + 1
+    print(f"  days compared {n}, same result {n - len(bad)} = {(n - len(bad)) / max(n, 1):.2%} (bar 98%); target closes {locks}, passes {passes}, losses {losses}")
+    for x in bad[:25]:
+        print("   ", *x)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
@@ -232,3 +281,5 @@ if __name__ == "__main__":
         compare(a[1], a[2], a[3])
     elif a[0] == "--compare2":
         compare2(*a[1:6])
+    elif a[0] == "--comparepass":
+        comparepass(*a[1:3])

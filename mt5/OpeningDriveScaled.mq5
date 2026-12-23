@@ -24,10 +24,13 @@
 //|   for crashes only (0 = none).                                   |
 //| InpEvalRiskPct: risk while in the challenge (InpIsFunded=false); |
 //|   InpRiskPct once funded (CFDIMPROVE part P).                    |
+//| InpPassPct (docs/PREREG_CFDBIG_20261223.md): in the challenge the|
+//|   trade is closed as soon as it brings the account to the pass   |
+//|   target; no more trades after that until InpIsFunded=true.      |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.28"
+#property version   "1.29"
 
 
 #include <Trade/Trade.mqh>
@@ -42,6 +45,10 @@ input double InpM              = 1.0;    // 1.0 for 20-pt programs, 1.5 for Goat
 input double InpRiskPct        = 1.0;    // FUNDED: % of InpAccountSize lost at the stop
 input double InpEvalRiskPct    = 1.5;    // CHALLENGE: % lost at the stop while InpIsFunded=false (0 = same as InpRiskPct)
 input bool   InpIsFunded       = false;  // set true on the funded account
+input double InpPassPct        = 0;      // v1.29 CHALLENGE: pass target in % of InpAccountSize; the trade closes when it is reached. 0 = off
+input int    InpPassMinDays    = 0;      // v1.29 CHALLENGE: profitable days the firm needs before a pass (0 = none)
+input double InpPassDayPct     = 0.5;    // v1.29 CHALLENGE: a profitable day = at least this % of InpAccountSize
+input double InpPassCommLot    = 0;      // v1.29: commission charged per 1.0 lot, round trip (added to the distance)
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
 input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
 input int    InpLimitSec       = 0;      // v1.25: >0 = enter with a limit at the signal-time bid (buy) / ask (sell), market after this many seconds unfilled; 0 = market
@@ -463,6 +470,52 @@ double RiskPctNow() { return (InpIsFunded || InpEvalRiskPct <= 0) ? InpRiskPct :
 
 bool LimitPending();
 
+//---------------------------------------------------------------- v1.29: close at the challenge target
+// Profitable days so far: net result of this bot's deals per server day (a US session never crosses server midnight).
+int PassGoodDays()
+  {
+   if(InpPassMinDays <= 0 || !HistorySelect(0, TimeCurrent() + 86400)) return 0;
+   int good = 0;
+   long day = -1;
+   double sum = 0, need = InpPassDayPct / 100.0 * InpAccountSize;
+   int n = HistoryDealsTotal();
+   for(int i = 0; i < n; i++)
+     {
+      ulong tk = HistoryDealGetTicket(i);
+      if(tk == 0 || HistoryDealGetInteger(tk, DEAL_MAGIC) != InpMagic) continue;
+      long d = HistoryDealGetInteger(tk, DEAL_TIME) / 86400;
+      if(d != day) { if(day >= 0 && sum >= need) good++; day = d; sum = 0; }
+      sum += HistoryDealGetDouble(tk, DEAL_PROFIT) + HistoryDealGetDouble(tk, DEAL_COMMISSION) + HistoryDealGetDouble(tk, DEAL_SWAP);
+     }
+   if(day >= 0 && sum >= need) good++;
+   return good;
+  }
+
+// Money the next trade must make to finish the challenge (0.05% spare). -1 = lock off, 0 = already passed.
+double PassNeed()
+  {
+   if(InpIsFunded || InpPassPct <= 0) return -1;
+   double bal = AccountInfoDouble(ACCOUNT_BALANCE), target = InpAccountSize * (1.0 + InpPassPct / 100.0);
+   int missing = InpPassMinDays > 0 ? InpPassMinDays - PassGoodDays() : 0;
+   if(bal >= target - 0.005 && missing <= 0) return 0;
+   double left = target + 0.0005 * InpAccountSize - bal, day = (InpPassDayPct + 0.05) / 100.0 * InpAccountSize;
+   if(left <= 0 || missing > 1) return MathMax(left, day);     // days still missing: at least one more profitable day
+   return left;
+  }
+
+// The nearer of the normal target and the price where the trade has made PassNeed(). px = expected fill price.
+double PassTp(int dir, double px, double lots, double tp)
+  {
+   double need = PassNeed();
+   if(need <= 0 || lots <= 0) return tp;
+   double perPrice = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE) / SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE);
+   if(perPrice <= 0) return tp;
+   double p = NormalizeDouble(px + dir * (need + InpPassCommLot * lots) / (perPrice * lots), _Digits);
+   if(dir * (tp - p) <= 0) return tp;
+   Journal("pass target", DoubleToString(need, 2), DoubleToString(p, _Digits), DoubleToString(tp, _Digits));
+   return p;
+  }
+
 //---------------------------------------------------------------- first-minute hold (H2)
 // Global variables (survive restarts): HOLD_SL / HOLD_TP = the real stop/target prices, HOLD_ON = 1 while pending.
 string gvHoldOn, gvHoldSl, gvHoldTp, gvSoft, gvHard;
@@ -573,6 +626,7 @@ bool SendMarket(int dir, double lots, double pDist, string why)
    double anchor = InpAnchorTrigger ? (dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK)) : price;
    double sl = NormalizeDouble(anchor - dir * pDist, _Digits);
    double tp = NormalizeDouble(anchor + dir * InpK * pDist, _Digits);
+   tp = PassTp(dir, price, lots, tp);                          // v1.29
    double hard = InpSoftStopH > 0 ? NormalizeDouble(anchor - dir * InpSoftStopH * pDist, _Digits) : sl;
    double sl0 = hard, tp0 = tp;
    if(InpMinHoldSec > 0)
@@ -689,6 +743,7 @@ void TryEntry(datetime nyNow)
            DoubleToString(med, 2), DoubleToString(S, 2), DoubleToString(lots, 2), DoubleToString(spreadPts, 2),
            DoubleToString(perPointPerLot, 4));
    if(lots < vmin) { Journal("skip", "size below minimum lot"); return; }
+   if(PassNeed() == 0) { Journal("skip", "challenge target reached: wait for the funded account"); return; }   // v1.29
    if(!LinkClear(dir)) return;
    if(!InpTradeEnabled) { Journal("paper", "trading disabled"); return; }
 
@@ -703,6 +758,7 @@ void TryEntry(datetime nyNow)
    if(InpAnchorTrigger) anchor = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
    double sl = NormalizeDouble(anchor - dir * pDist, _Digits);
    double tp = NormalizeDouble(anchor + dir * InpK * pDist, _Digits);
+   tp = PassTp(dir, price, lots, tp);                          // v1.29
    double hard = InpSoftStopH > 0 ? NormalizeDouble(anchor - dir * InpSoftStopH * pDist, _Digits) : sl;
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(50);
@@ -779,7 +835,7 @@ int OnInit()
    EventSetTimer(1);
    Journal("start", _Symbol, "server offset " + IntegerToString(ServerOffsetNow() / 60) + " min",
            "entry " + IntegerToString(InpEntryHHMM), "K " + DoubleToString(InpK, 2), "F " + DoubleToString(InpF, 3),
-           "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(RiskPctNow(), 2) + (InpIsFunded ? " funded" : " challenge") + " hold " + IntegerToString(InpMinHoldSec), "size " + DoubleToString(InpAccountSize, 0),
+           "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(RiskPctNow(), 2) + (InpIsFunded ? " funded" : " challenge") + (!InpIsFunded && InpPassPct > 0 ? " closes at +" + DoubleToString(InpPassPct, 2) + "%" : "") + " hold " + IntegerToString(InpMinHoldSec), "size " + DoubleToString(InpAccountSize, 0),
            "mode " + (InpMode == 1 ? "ORB" : "OD") + (InpAnchorTrigger ? " anchor trigger" : " anchor fill") + (InpSoftStopH > 0 ? " soft H " + DoubleToString(InpSoftStopH, 2) : "") + (InpLimitSec > 0 ? " limit " + IntegerToString(InpLimitSec) + " s" + (InpLimitAtMid ? " mid" : "") : ""), InpLinkOn ? "link " + InpEngineId : "link off");
    return INIT_SUCCEEDED;
   }
