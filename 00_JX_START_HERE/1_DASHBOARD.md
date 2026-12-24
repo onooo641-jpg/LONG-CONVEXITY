@@ -63,7 +63,23 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## New: add the other four firms once you hold $20,000 (24 Dec, latest)
+## New: same profit with less money paid in (24 Dec, latest)
+
+**Don't pay in the whole start. Pay one fee at a time.** The plan buys one account and keeps the rest as a backup in case it fails. If the backup stays in your bank until it's needed, the profit is exactly the same.
+
+| Your budget | Really paid in, typical: 2024-26 / older market | Really paid in, 4 out of 5 times at most: 2024-26 / older | Only the first fee is ever needed | Typical profit after 2 years: 2024-26 / older |
+|---|---|---|---|---|
+| $1,000 | **$706** / $766 | $961 / $961 | 33% / 26% | $192,900 / $77,800 |
+| **$1,500** | **$706** / $1,059 | $1,412 / $1,412 | 30% / 23% | $226,100 / $126,900 |
+| **$3,000** | **$756** / $1,077 | $1,783 / $2,471 | 26% / 19% | $246,700 / $162,000 |
+| $5,000 | **$1,332** / $1,998 | $2,664 / $3,753 | 31% / 26% | $260,900 / $176,500 |
+
+- **How to do it:** pay $353 for the first FundingPips $50K. Pay a second fee only if the first account fails. After the first payout, payouts cover most new fees.
+- **A $3,000 budget typically uses about the same money as a $1,500 one**, but it survives bad luck far better (4% instead of 11% lose more than half in 2024-26).
+- **You must really have the backup.** About 1 time in 5 most or all of a small budget is used. If you stop early, these figures don't hold.
+- I also tried 12 other ways to size the first account. None let a smaller budget match a bigger one on everything.
+
+## New: add the other four firms once you hold $20,000 (24 Dec)
 
 **Same starting money, about 60% more profit after two years (2024-26).** The old plan stopped at four CFD accounts, even when you had plenty of cash. The extra fees are paid from profits, not from your pocket.
 

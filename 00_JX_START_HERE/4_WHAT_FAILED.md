@@ -144,3 +144,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Starting below $1,000 with FXIFY ($5), WSFunded or Blueberry Prime instead of FundingPips | 24 Dec 2026 | FundingPips $10K first does better from $350 up. With only $100-200, FXIFY is the only one that works at all, and about half of those starts lose most of the money |
 | Betting bigger or smaller depending on how close the challenge is to its target or limit | 23 Dec 2026 | Even perfect sizing gains only 2-8% at most firms |
 | Adding the other four firms already from $10,000 cash | 24 Dec 2026 | Profit is a bit higher than waiting for $20,000, but it just missed the risk limit |
+| Choosing another size for the first account so a smaller start earns the same as a bigger one | 24 Dec 2026 | 12 rules tested. None matched a bigger start on profit, bad luck and risk at once |
