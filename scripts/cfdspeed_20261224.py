@@ -255,6 +255,93 @@ def five():
             print("  ->", "PASS" if res else "FAIL")
 
 
+EU = 1.1
+FEES = {"fp1": {10: 111, 5: 66}, "fp2pro": {10: 64, 5: 35}, "fp2flex": {10: 64, 5: 35}, "daily": {10: 97 * EU, 5: 49 * EU}, "bright2": {5: 47 * EU},
+        "fin1": {10: 110, 5: 70, 2.5: 40}, "fin2": {10: 100, 5: 55, 2.5: 30}, "wsf": {5: 49, 2.5: 23}, "flex": {5: 105}}
+JE = ([("fp1", (e, .009, .01, .03, .05)) for e in (.015, .02, .025)]                      # (challenge risk, funded risk, m1, m2, pause)
+      + [("fp2pro", (e, f, m, .03, c)) for e in (.005, .0075, .01) for f in (.005, .0075) for m in (.01, .02) for c in (None, .03)]
+      + [("fp2flex", (e, .009, .01, .03, c)) for e in (.0075, .01, .015) for c in (None, .03)]
+      + [("daily", (e, f, m, m, None)) for e in (.005, .0075, .01) for f in (.005, .0075) for m in (.01, .02, .03)]
+      + [("bright2", (.015, .0125, .01, .03, None))]
+      + [("fin1", (e, .01, a, b, None)) for e in (.015, .02) for a in (.01, .02) for b in (.01, .03)]
+      + [("fin2", (e, .01, a, .03, None)) for e in (.01, .015, .02) for a in (.01, .02)]
+      + [("wsf", (.02, .0125, m, max(m, .03), None)) for m in (.02, .04)] + [("flex", (.0075, .0075, .01, .03, None))])
+
+
+def erules(k):
+    import scripts.cfddeep_firms_20261217 as X
+    if k in ("fp1", "bright2", "fin1", "wsf", "flex"):
+        return W.rules({"fp1": "fpips", "bright2": "bright"}.get(k, k), 10)
+    p = lambda e, f: dict(size=1e5, fee=1000., evals=e, funded=f, tlock=True)
+    if k == "fp2pro":
+        return p([X.ev(.06, .03, .06)] * 2, X.fu(.03, .06, ("every", 7))), (20, 5), None, False
+    if k == "fp2flex":
+        return p([X.ev(.10, .04, .12, min_days=1), X.ev(.08, .04, .12, min_days=1)], X.fu(.04, .12, ("every", 14))), (20, 5), None, False
+    if k == "daily":
+        return p([X.ev(.10, .03, .06, trail=True)], X.fu(.03, .06, ("ondemand", 0, 0., .02), trail=True, buffer=.01, after="reset")), (8, 8), None, False
+    q = {"min_pd": 2, "pd_pct": .005}
+    return p([{**X.ev(.075, .045, .09), **q}, {**X.ev(.05, .045, .09), **q}], {**X.fu(.045, .09, ("every", 7), strike=(.02, 5, .1)), "min_pd": 2}), (10, 10), None, False
+
+
+def ejob(j):
+    (k, (er, rf, m1, m2, co)), q = j
+    R, lev, _, skip = erules(k)
+    R = {**R, "fee": 1000.}
+    fu = R["funded"] = dict(R["funded"])
+    if k == "daily":
+        fu["mode"] = ("ondemand", 0, 0., .01 + m1)
+    else:
+        fu.update(sticky=True, m1=m1, min_pay=m2)
+        if k in ("fin1", "fin2"):
+            fu["first"] = 1
+    if co is not None:
+        fu["coast"] = co
+    tf, te = C.frame(R, lev[1], rf, 1.), C.frame(R, lev[0], er, 1.)
+    sk, o = G["skip"] if skip else None, []
+    yrs = (np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25
+    for p in G["paths"][q]:
+        ev = sorted(G["sim"](C.lay(tf, p, sk), R, C.LO, C.HI, te=C.lay(te, p, sk), events=True)[4], key=lambda e: e[0])
+        i = next((i for i, e in enumerate(ev) if e[1] > 0), None)
+        d = np.inf if i is None else (np.datetime64(ev[i][0]) - np.datetime64(ev[0][0])) / np.timedelta64(1, "D")
+        r = []
+        for z in (10, 5, 2.5):
+            f = FEES[k].get(z)
+            if f is None:
+                r.append((np.nan,) * 4)
+                continue
+            a = [-f if e[1] < 0 else net(e[1], z / 100) for e in ev]
+            r.append((d, np.inf if i is None else i * f, 0. if i is None else a[i], sum(a) / yrs))
+        o.append(r)
+    return j, np.array(o, float)
+
+
+def less():
+    ld = lambda q, ss: np.concatenate([np.load(FILE.format("e", q, s)) for s in ss], 1)
+    a = ld("16-23", (1, 2))
+    conf = [("2024-26 seeds 1-2", ld("24-26", (1, 2))), ("2016-23 fresh", ld("16-23", (5, 6))), ("2024-26 fresh", ld("24-26", (5, 6)))]
+    print("reference: FundingPips 1-Step Flex 10K, new request rule")
+    for n, c in [("2016-23 seeds 1-2", a), *conf]:
+        print(f"  {n:18s} {show(row(c[0][:, 0]))}")
+    for k in FEES:
+        ix = [i for i, j in enumerate(JE) if j[0] == k]
+        for zi, z in enumerate((10, 5, 2.5)):
+            if z not in FEES[k]:
+                continue
+            r = {i: row(a[i][:, zi]) for i in ix}
+            top = max(v[5] for v in r.values())
+            i = min((i for i in ix if r[i][5] >= top - .1 * abs(top)), key=lambda i: (r[i][0], r[i][3]))
+            if (k, z) == ("fp1", 10) and i == 0:
+                continue
+            print(f"\n{k} {z}K, chosen {JE[i][1]}\n  2016-23 seeds 1-2  {show(r[i])}")
+            res = True
+            for n, c in conf:
+                v, b = row(c[i][:, zi]), row(c[0][:, 0])
+                ok = v[2] < b[2] and v[3] < b[3] and v[0] <= 1.1 * b[0] and v[5] > 0 and v[6] <= 10.
+                res &= ok
+                print(f"  {n:18s} {show(v)} {'ok' if ok else 'no'}")
+            print("  ->", "PASS" if res else "FAIL")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -274,6 +361,9 @@ def main():
     with mp.get_context("fork").Pool(4) as p:
         if plan:
             r = np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
+        elif os.environ.get("SPEED") == "E":
+            d = dict(p.imap_unordered(ejob, [(j, q) for j in JE]))
+            r = np.array([d[(j, q)] for j in JE])
         elif os.environ.get("SPEED") == "T5":
             d = dict(p.imap_unordered(fjob, [(j, q) for j in J5]))
             r = np.array([d[(j, q)] for j in J5])
@@ -281,9 +371,9 @@ def main():
             d = dict(p.imap_unordered(ajob, [(*j, q) for j in AJ]))
             r = np.array([d[(*j, q)] for j in AJ])
     if n == 200:
-        np.save(FILE.format("p" if plan else "t" + os.environ.get("SPEED_X", "") if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
+        np.save(FILE.format("p" if plan else "e" if os.environ.get("SPEED") == "E" else "t" + os.environ.get("SPEED_X", "") if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
     print("saved", r.shape)
 
 
 if __name__ == "__main__":
-    {"choose": choose, "report": report, "amend": amend, "five": five}.get(os.environ.get("SPEED"), main)()
+    {"choose": choose, "report": report, "amend": amend, "five": five, "less": less}.get(os.environ.get("SPEED"), main)()
