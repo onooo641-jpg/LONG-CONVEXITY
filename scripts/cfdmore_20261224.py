@@ -20,10 +20,10 @@ if os.environ.get("MORE_FRESH"):                                          # adde
     PL = [("T0", 0., None), ("T3", 2000., None), ("T3", 2000., (1e4, True)), ("T3", 2000., (2e4, True)), ("T0", 0., (2e4, True))]
 
 
-def grow(lv, lu, cash0, plan, cap=None, first=None):
+def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False):
     """first = CFDLESS rule for the purchases before the first payout: (n, 100K whenever it fits, FXIFY ticket)."""
     s2, gate, more = plan
-    free = first is not None and first[1]
+    free, low = first is not None and first[1], cash0
     z0, t0 = E.first_size(cash0), dt.date.fromisoformat(C.LO)
     cash, op, due, npay, y1, slots, bill, got = cash0, [], [], 0, None, [], None, {}
 
@@ -127,9 +127,10 @@ def grow(lv, lu, cash0, plan, cap=None, first=None):
                 for k in EXTRA:
                     if cash < more[0] or not want(k, d, more[1]):
                         break
+        low = min(low, cash)
         if y1 is None and (d - t0).days >= 365:
             y1 = cash - cash0
-    return y1, cash - cash0, len(op)
+    return (y1, cash - cash0, cash0 - low) if pocket else (y1, cash - cash0, len(op))
 
 
 def gjob(j):

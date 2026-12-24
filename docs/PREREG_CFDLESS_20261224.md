@@ -9,3 +9,10 @@ Starts $350, 500, 600, 750, 1,000, 1,250, 1,500, 2,000, 2,500, 3,000, 5,000. Kno
 **Choice** on 2016-23, seeds 1 and 2 (mean), for each reference start R = $1,000, 1,500, 3,000, 5,000: the smallest start below R that has a rule with all four profit figures at least 5% better than R's (or simply better where R's is negative) and big loss not above R's. Among rules at that start: highest median two-year profit.
 **Adopted** for R if on 2024-26 seeds 1-2, and on fresh shuffles (seeds 3-4) of both markets, no figure is worse than R's (zero tolerance). Adopted results are repeated once.
 Also shown, information: the best rule at the same start (R's own size), as a possible improvement without less cash.
+
+## Result (24 Dec, `docs/jx_runs/cfdless_20261224.txt`): FAIL at every reference start
+On 2016-23 no smaller start had a rule that was at least as good on every figure. The nearest ($3,000 with n = 3 against $5,000) loses 25% of the first year and half of the unlucky case. The first-account size is not the way to need less cash. 2024-26 was not needed.
+
+## Addendum P (written after that, before running): how much of the start is really used?
+The present plan holds most of the start back as a reserve. **Pay as you go** = the same decisions with the reserve kept in the own bank account and paid in only when a purchase needs it. Profit is then identical by construction; nothing is chosen or optimised.
+Measured per start, both markets, seeds 1-4: out of pocket = the most the plan ever has below its start (start minus the lowest cash): typical, 4 in 5, 19 in 20, and the share of histories in which only the first account's fee is ever paid. The reserve must still exist: the bad cases use it.

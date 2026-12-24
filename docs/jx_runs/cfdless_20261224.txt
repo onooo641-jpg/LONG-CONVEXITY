@@ -1,0 +1,41 @@
+
+reference $1,000 (2016-23): y1  10,157 y2  63,934 unlucky    -961 $25K world  40,257 big loss 34.2%
+  $  350 closest (1.5, True, False): y1     237 y2   3,374 unlucky    -333 $25K world   3,374 big loss 32.8%
+  $  500 closest None: y1     326 y2  14,276 unlucky    -444 $25K world  13,083 big loss 39.0%
+  $  600 closest (2.0, True, False): y1     882 y2  25,738 unlucky    -534 $25K world  20,517 big loss 35.0%
+  $  750 closest (3.0, True, True): y1   1,043 y2  32,967 unlucky    -623 $25K world  22,077 big loss 33.2%
+  $1,000 closest None: y1  10,157 y2  63,934 unlucky    -961 $25K world  40,257 big loss 34.2%
+
+reference $1,500 (2016-23): y1  16,532 y2 112,045 unlucky     609 $25K world  71,618 big loss 22.8%
+  $  350 closest (1.5, True, False): y1     237 y2   3,374 unlucky    -333 $25K world   3,374 big loss 32.8%
+  $  500 closest None: y1     326 y2  14,276 unlucky    -444 $25K world  13,083 big loss 39.0%
+  $  600 closest (2.0, True, False): y1     882 y2  25,738 unlucky    -534 $25K world  20,517 big loss 35.0%
+  $  750 closest None: y1     911 y2  35,021 unlucky    -535 $25K world  25,784 big loss 30.0%
+  $1,000 closest (3.0, False, True): y1   2,438 y2  51,711 unlucky    -804 $25K world  34,466 big loss 26.8%
+  $1,250 closest (2.0, False, True): y1   9,578 y2  77,957 unlucky  -1,023 $25K world  48,971 big loss 22.5%
+  $1,500 closest None: y1  16,532 y2 112,045 unlucky     609 $25K world  71,618 big loss 22.8%
+
+reference $3,000 (2016-23): y1  22,813 y2 163,246 unlucky  26,065 $25K world 102,219 big loss  9.0%
+  $  350 closest (1.5, True, False): y1     237 y2   3,374 unlucky    -333 $25K world   3,374 big loss 32.8%
+  $  500 closest None: y1     326 y2  14,276 unlucky    -444 $25K world  13,083 big loss 39.0%
+  $  600 closest (2.0, True, False): y1     882 y2  25,738 unlucky    -534 $25K world  20,517 big loss 35.0%
+  $  750 closest None: y1     911 y2  35,021 unlucky    -535 $25K world  25,784 big loss 30.0%
+  $1,000 closest (3.0, False, True): y1   2,438 y2  51,711 unlucky    -804 $25K world  34,466 big loss 26.8%
+  $1,250 closest (2.0, False, True): y1   9,578 y2  77,957 unlucky  -1,023 $25K world  48,971 big loss 22.5%
+  $1,500 closest (3.0, True, True): y1  13,024 y2  93,267 unlucky     370 $25K world  55,896 big loss 18.2%
+  $2,000 closest (3.0, False, True): y1  16,850 y2 134,374 unlucky  11,602 $25K world  92,623 big loss 13.0%
+  $2,500 closest (3.0, False, True): y1  20,144 y2 146,178 unlucky  15,339 $25K world  94,326 big loss 10.5%
+  $3,000 closest None: y1  22,813 y2 163,246 unlucky  26,065 $25K world 102,219 big loss  9.0%
+
+reference $5,000 (2016-23): y1  28,981 y2 171,466 unlucky  45,280 $25K world 112,327 big loss  5.8%
+  $  350 closest (1.5, True, False): y1     237 y2   3,374 unlucky    -333 $25K world   3,374 big loss 32.8%
+  $  500 closest None: y1     326 y2  14,276 unlucky    -444 $25K world  13,083 big loss 39.0%
+  $  600 closest (2.0, True, False): y1     882 y2  25,738 unlucky    -534 $25K world  20,517 big loss 35.0%
+  $  750 closest None: y1     911 y2  35,021 unlucky    -535 $25K world  25,784 big loss 30.0%
+  $1,000 closest (3.0, False, True): y1   2,438 y2  51,711 unlucky    -804 $25K world  34,466 big loss 26.8%
+  $1,250 closest (2.0, False, True): y1   9,578 y2  77,957 unlucky  -1,023 $25K world  48,971 big loss 22.5%
+  $1,500 closest (3.0, True, True): y1  13,024 y2  93,267 unlucky     370 $25K world  55,896 big loss 18.2%
+  $2,000 closest (3.0, False, True): y1  16,850 y2 134,374 unlucky  11,602 $25K world  92,623 big loss 13.0%
+  $2,500 closest (3.0, False, True): y1  20,144 y2 146,178 unlucky  15,339 $25K world  94,326 big loss 10.5%
+  $3,000 closest (3.0, True, False): y1  21,642 y2 157,714 unlucky  21,298 $25K world 103,597 big loss  7.8%
+  $5,000 closest (1.5, True, True): y1  30,910 y2 179,119 unlucky  42,981 $25K world 113,682 big loss  4.8%

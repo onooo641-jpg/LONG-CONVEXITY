@@ -23,6 +23,22 @@ def gjob(j):
     return j, [[[M.grow(lv, lu, c, PLAN, cap, f)[:2] for c in STARTS] for cap in M.CAPS] for f in RULES]
 
 
+def pjob(j):
+    q, h = j
+    lv, lu = S.Lives(q, h, 1.), PR.Lucid(G["paths"][q][h])
+    return j, [M.grow(lv, lu, c, PLAN, None, None, True) for c in STARTS]
+
+
+def pocket():
+    print("start | market | most money ever paid in: typical / 4 in 5 / 19 in 20 / worst | only the first fee | at most two fees | typical profit 1 / 2 years")
+    for i, c in enumerate(STARTS):
+        fee = W.F["fpips"][1][E.first_size(c)][0]
+        for q in ("24-26", "16-23"):
+            a = np.concatenate([np.load(f"data/cache/cfdlessP_{q}_{s}.npy")[:, i] for s in (1, 2, 3, 4)])
+            o = a[:, 2]
+            print(f"  ${c:>5,.0f} | {q} | " + " / ".join(f"{np.percentile(o, x):,.0f}" for x in (50, 80, 95, 100)) + f" | {np.mean(o <= fee + 1):.0%} | {np.mean(o <= 2 * fee + 1):.0%} | {np.median(a[:, 0]):,.0f} / {np.median(a[:, 1]):,.0f}")
+
+
 def figs(q, seeds):
     """rule, start -> year 1 median, two-year median, unlucky two years, two-year median in the $25K world, big loss %"""
     o = []
@@ -83,6 +99,11 @@ def main():
     C.lay_paths()
     np.random.default_rng = old
     n, q = int(os.environ.get("LESS_N", "200")), os.environ["LESS_POOL"]
+    if os.environ.get("LESS") == "P":
+        with mp.get_context("fork").Pool(4) as p:
+            for q in q.split(","):
+                np.save(f"data/cache/cfdlessP_{q}_{seed}.npy", np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float))
+        return
     with mp.get_context("fork").Pool(4) as p:
         r = np.array([v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
     if n == 200:
@@ -93,4 +114,4 @@ def main():
 
 
 if __name__ == "__main__":
-    {"choose": choose, "confirm": confirm}.get(os.environ.get("LESS"), main)()
+    {"choose": choose, "confirm": confirm, "pocket": pocket}.get(os.environ.get("LESS"), main)()
