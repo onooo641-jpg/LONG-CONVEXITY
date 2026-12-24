@@ -4,25 +4,27 @@
 
 Money in dollars. Simulated averages for one account each, 2024-26; nothing has traded real money yet. The same table as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
-| Account | Type | Status | Price | Profit per year | Spreads 1 point worse | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of a losing run | All fees per year | ROI on all fees % | Worst losing stretch, typical / bad case | Profit ÷ worst stretch % | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FundingPips 1-Step Flex $100K | CFD | Ready | $666 | 28,593 | 25,962 | 22,431 | 13,198 | 0% | 2,483 | 1,151 | 2,664 / 4,662 | 1,070 | 1,332 / 2,664 / 5,328 | 66 / 165 | 3,543 |
-| FTMO 2-Step Swing $100K | CFD | Ready | $594 | 21,098 | 18,512 | 9,648 | 6,265 | 0.5% | 1,857 | 1,136 | 2,376 / 4,752 | 890 | 1,782 / 3,564 / 5,346 | 138 / 414 | 4,059 |
-| Blueberry Flex 1-Step $100K | CFD | Ready | $835 | 25,188 | 23,154 | 12,274 | 7,387 | 0% | 2,404 | 1,048 | 2,505 / 5,010 | 1,010 | 2,505 / 3,340 / 5,845 | 124 / 312 | 2,909 |
-| Blueberry Prime 2-Step $100K | CFD | Ready | $812 | 40,435 | 36,850 | 29,380 | 18,406 | 0% | 7,519 | 538 | 7,308 / 11,601 | 550 | 3,248 / 5,684 / 9,744 | 95 / 229 | 8,431 |
-| FXIFY Pay Later $200K | CFD | Ready | $5 + $1,029 at the pass | 25,694 | 23,229 | 18,264 | 7,132 | 1.5% | 4,234 | 607 | 4,136 / 6,219 | 620 | 1,054 / 3,107 / 5,185 | 113 / 327 | 6,478 |
-| BrightFunded Bright $100K | CFD | Ready | $525 | 28,479 | 25,026 | 16,002 | 5,269 | 3% | 5,580 | 510 | 6,296 / 10,729 | 450 | 3,148 / 5,772 / 12,068 | 110 / 305 | 6,400 |
-| WSFunded Ultra $100K | CFD | ⚠ day rule | $529 | 32,405 | 29,060 | 23,473 | 8,423 | 1% | 4,346 | 746 | 4,761 / 8,384 | 680 | 1,587 / 4,232 / 7,406 | 103 / 334 | 5,881 |
-| Finotive 1-Phase $100K | CFD | ⚠ payouts | $650 | 41,444 | 38,152 | 31,660 | 20,332 | 0% | 8,998 | 461 | 5,850 / 10,194 | 710 | 1,950 / 3,900 / 7,150 | 47 / 134 | 2,743 |
-| Finotive 1-Phase Pro $100K | CFD | ⚠ payouts | $914 | 58,588 | 54,227 | 44,541 | 29,551 | 0% | 14,549 | 403 | 6,986 / 10,998 | 840 | 2,742 / 4,570 / 8,226 | 32 / 85 | 3,383 |
-| Venus 1-Step $100K | CFD | ⚠ no proof it pays | $450 | 52,341 | 47,959 | 38,746 | 25,582 | 0% | 1,373 | 3,813 | 1,350 / 2,250 | 3,880 | 900 / 1,350 / 2,250 | 73 / 185 | 6,113 |
-| AIFO 2-Step $100K | CFD | Waiting: commission | $449 | 32,472 | 28,808 | 19,893 | 11,888 | 0.5% | 2,854 | 1,138 | 3,143 / 5,996 | 1,030 | 1,796 / 3,592 / 5,837 | 111 / 345 | 6,366 |
-| CMC Direct $100K | CFD | Waiting: commission, bot rebuild | $549 | 34,417 | 30,960 | 25,393 | 15,633 | 0% | 8,438 | 408 | 5,248 / 7,881 | 660 | 1,647 / 3,843 / 6,588 | 53 / 132 | 2,767 |
-| Audacity Ability One $100K | CFD | Waiting: lot size | $549 | 24,062 | 20,953 | 12,753 | 4,115 | 4% | 5,102 | 472 | 7,686 / 13,176 | 310 | 4,392 / 9,333 / 17,568 | 182 / 548 | 14,436 |
-| Lucid Flex 50K | Futures (Z) | Passes | $80 with code ($115 list) | 5,938 | - | 1,513 | 1,430 | 2% | 2,522 | 235 | 1,762 / 3,053 | 340 | 871 / 2,000 / 4,270 | 72 / 242 | 1,615 |
-| Elevate X Standard 50K | Futures (Z) | Passes | $29 a month + $53 at the pass | 4,017 | - | 1,032 | -696 | 13% | 3,182 | 126 | 3,126 / 5,196 | 130 | 1,407 / 3,886 / 7,084 | 128 / 378 | 1,746 |
-| TTP Prime 50K | Futures (Z) | Passes | $99 | 3,886 | - | -165 | -689 | 9% | 2,099 | 185 | 2,091 / 3,531 | 190 | 1,503 / 3,771 / not reached | 95 / 304 | 1,164 |
-| Topstep 50K | Futures (Z) | Passes | $49 a month + $149 at the pass | 3,549 | - | -113 | -1,061 | 17% | 3,320 | 107 | 3,058 / 4,775 | 120 | 1,907 / 3,571 / 5,250 | 109 / 339 | 1,660 |
+**Use the 66% columns.** They are the measured share of the edge that survives (24 Dec). Every other column is still at the full edge, so it looks better than I expect.
+
+| Account | Type | Status | Price | Profit per year at 66% of the edge (use this) | Same, 2016-23 | ROI on all fees at 66% % | Profit per year | Spreads 1 point worse | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of a losing run | All fees per year | ROI on all fees % | Worst losing stretch, typical / bad case | Profit ÷ worst stretch % | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FundingPips 1-Step Flex $100K | CFD | Ready | $666 | **22,856** | 21,772 | 840 | 28,593 | 25,962 | 22,431 | 13,198 | 0% | 2,483 | 1,151 | 2,664 / 4,662 | 1,070 | 1,332 / 2,664 / 5,328 | 66 / 165 | 3,543 |
+| FTMO 2-Step Swing $100K | CFD | Ready | $594 | **15,734** | 10,008 | 794 | 21,098 | 18,512 | 9,648 | 6,265 | 0.5% | 1,857 | 1,136 | 2,376 / 4,752 | 890 | 1,782 / 3,564 / 5,346 | 138 / 414 | 4,059 |
+| Blueberry Flex 1-Step $100K | CFD | Ready | $835 | **20,507** | 12,464 | 815 | 25,188 | 23,154 | 12,274 | 7,387 | 0% | 2,404 | 1,048 | 2,505 / 5,010 | 1,010 | 2,505 / 3,340 / 5,845 | 124 / 312 | 2,909 |
+| Blueberry Prime 2-Step $100K | CFD | Ready | $812 | **31,949** | 29,016 | 400 | 40,435 | 36,850 | 29,380 | 18,406 | 0% | 7,519 | 538 | 7,308 / 11,601 | 550 | 3,248 / 5,684 / 9,744 | 95 / 229 | 8,431 |
+| FXIFY Pay Later $200K | CFD | Ready | $5 + $1,029 at the pass | **19,597** | 17,765 | 475 | 25,694 | 23,229 | 18,264 | 7,132 | 1.5% | 4,234 | 607 | 4,136 / 6,219 | 620 | 1,054 / 3,107 / 5,185 | 113 / 327 | 6,478 |
+| BrightFunded Bright $100K | CFD | Ready | $525 | **22,057** | 16,538 | 382 | 28,479 | 25,026 | 16,002 | 5,269 | 3% | 5,580 | 510 | 6,296 / 10,729 | 450 | 3,148 / 5,772 / 12,068 | 110 / 305 | 6,400 |
+| WSFunded Ultra $100K | CFD | ⚠ day rule | $529 | **25,440** | 23,701 | 571 | 32,405 | 29,060 | 23,473 | 8,423 | 1% | 4,346 | 746 | 4,761 / 8,384 | 680 | 1,587 / 4,232 / 7,406 | 103 / 334 | 5,881 |
+| Finotive 1-Phase $100K | CFD | ⚠ payouts | $650 | **34,392** | 31,334 | 371 | 41,444 | 38,152 | 31,660 | 20,332 | 0% | 8,998 | 461 | 5,850 / 10,194 | 710 | 1,950 / 3,900 / 7,150 | 47 / 134 | 2,743 |
+| Finotive 1-Phase Pro $100K | CFD | ⚠ payouts | $914 | **50,050** | 45,136 | 341 | 58,588 | 54,227 | 44,541 | 29,551 | 0% | 14,549 | 403 | 6,986 / 10,998 | 840 | 2,742 / 4,570 / 8,226 | 32 / 85 | 3,383 |
+| Venus 1-Step $100K | CFD | ⚠ no proof it pays | $450 | **42,491** | 39,170 | 2,894 | 52,341 | 47,959 | 38,746 | 25,582 | 0% | 1,373 | 3,813 | 1,350 / 2,250 | 3,880 | 900 / 1,350 / 2,250 | 73 / 185 | 6,113 |
+| AIFO 2-Step $100K | CFD | Waiting: commission | $449 | **25,540** | 20,656 | 861 | 32,472 | 28,808 | 19,893 | 11,888 | 0.5% | 2,854 | 1,138 | 3,143 / 5,996 | 1,030 | 1,796 / 3,592 / 5,837 | 111 / 345 | 6,366 |
+| CMC Direct $100K | CFD | Waiting: commission, bot rebuild | $549 | **27,825** | 25,249 | 333 | 34,417 | 30,960 | 25,393 | 15,633 | 0% | 8,438 | 408 | 5,248 / 7,881 | 660 | 1,647 / 3,843 / 6,588 | 53 / 132 | 2,767 |
+| Audacity Ability One $100K | CFD | Waiting: lot size | $549 | **17,831** | 13,087 | 329 | 24,062 | 20,953 | 12,753 | 4,115 | 4% | 5,102 | 472 | 7,686 / 13,176 | 310 | 4,392 / 9,333 / 17,568 | 182 / 548 | 14,436 |
+| Lucid Flex 50K | Futures (Z) | Passes | $80 with code ($115 list) | not measured | not measured | not measured | 5,938 | - | 1,513 | 1,430 | 2% | 2,522 | 235 | 1,762 / 3,053 | 340 | 871 / 2,000 / 4,270 | 72 / 242 | 1,615 |
+| Elevate X Standard 50K | Futures (Z) | Passes | $29 a month + $53 at the pass | not measured | not measured | not measured | 4,017 | - | 1,032 | -696 | 13% | 3,182 | 126 | 3,126 / 5,196 | 130 | 1,407 / 3,886 / 7,084 | 128 / 378 | 1,746 |
+| TTP Prime 50K | Futures (Z) | Passes | $99 | not measured | not measured | not measured | 3,886 | - | -165 | -689 | 9% | 2,099 | 185 | 2,091 / 3,531 | 190 | 1,503 / 3,771 / not reached | 95 / 304 | 1,164 |
+| Topstep 50K | Futures (Z) | Passes | $49 a month + $149 at the pass | not measured | not measured | not measured | 3,549 | - | -113 | -1,061 | 17% | 3,320 | 107 | 3,058 / 4,775 | 120 | 1,907 / 3,571 / 5,250 | 109 / 339 | 1,660 |
 
 - **Profit** already has all fees taken off. "Weaker market" is 2016-23 (CFD rows also with spreads 1 point worse). "Losing run" = an account that loses money over the nearly three simulated years.
 - **Worst losing stretch** = the most fees paid between payouts at any time; bad case = 1 in 10. Own money from day one is typically a third to a half of it. **Fees to a first payout** use the worse of the two markets.
@@ -31,6 +33,30 @@ Money in dollars. Simulated averages for one account each, 2024-26; nothing has 
 ## All passing firms at a glance: 11 CFD, 4 futures (24 Dec)
 
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
+**At 66% of the edge (24 Dec, use these).** The table below is at the full edge.
+
+| CFD account | Profit per year at 66%, 2024-26 | 2016-23 | ROI on all fees | Status |
+|---|---|---|---|---|
+| FundingPips 1-Step Flex 100K | **$22,900** | $21,800 | 840% | Ready |
+| FTMO 2-Step Swing 100K | **$15,700** | $10,000 | 790% | Ready |
+| Blueberry Flex 1-Step 100K | **$20,500** | $12,500 | 820% | Ready |
+| Blueberry Prime 2-Step 100K | **$31,900** | $29,000 | 400% | Ready |
+| FXIFY Pay Later 200K | **$19,600** | $17,800 | 480% | Ready |
+| BrightFunded Bright 100K | **$22,100** | $16,500 | 380% | Ready |
+| WSFunded Ultra 100K | **$25,400** | $23,700 | 570% | Ready, ⚠ |
+| Finotive 1-Phase 100K | **$34,400** | $31,300 | 370% | Ready, ⚠ |
+| Finotive 1-Phase Pro 100K | **$50,000** | $45,100 | 340% | Ready, ⚠ |
+| Venus 1-Step 100K | **$42,500** | $39,200 | 2,890% | Ready, ⚠ |
+| AIFO 2-Step 100K | **$25,500** | $20,700 | 860% | Waiting |
+| CMC Direct 100K | **$27,800** | $25,200 | 330% | Waiting |
+| Audacity Ability One 100K | **$17,800** | $13,100 | 330% | Waiting |
+| **6 ready without ⚠, all at once** | **$132,700** | $107,600 | | |
+| **4 ready with ⚠, all at once** | **$152,400** | $139,300 | | |
+| **All 10 ready, all at once** | **$285,100** | $246,900 | | |
+| **3 waiting, all at once** | **$71,200** | $59,000 | | |
+
+- The 66% was measured for the CFD bot. For the 4 futures accounts (Z) it was not, so their figures are still at the full edge.
+
 **Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "÷ worst stretch" = yearly profit ÷ the most fees paid between payouts at any time.
 
 | # | CFD account | Profit per year | All fees per year | ROI on all fees | Worst losing stretch | Profit ÷ worst stretch | Days to first payout | First payout | Status |

@@ -238,6 +238,30 @@ The size with the highest profit ÷ all fees paid. One account, simulated 2024-2
 **Every stat in one table:** [page 3](3_ALL_FIRMS_ONE_ACCOUNT.md) or the spreadsheet [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
+**At 66% of the edge (24 Dec, use these).** The table below is at the full edge.
+
+| CFD account | Profit per year at 66%, 2024-26 | 2016-23 | ROI on all fees | Status |
+|---|---|---|---|---|
+| FundingPips 1-Step Flex 100K | **$22,900** | $21,800 | 840% | Ready |
+| FTMO 2-Step Swing 100K | **$15,700** | $10,000 | 790% | Ready |
+| Blueberry Flex 1-Step 100K | **$20,500** | $12,500 | 820% | Ready |
+| Blueberry Prime 2-Step 100K | **$31,900** | $29,000 | 400% | Ready |
+| FXIFY Pay Later 200K | **$19,600** | $17,800 | 480% | Ready |
+| BrightFunded Bright 100K | **$22,100** | $16,500 | 380% | Ready |
+| WSFunded Ultra 100K | **$25,400** | $23,700 | 570% | Ready, ⚠ |
+| Finotive 1-Phase 100K | **$34,400** | $31,300 | 370% | Ready, ⚠ |
+| Finotive 1-Phase Pro 100K | **$50,000** | $45,100 | 340% | Ready, ⚠ |
+| Venus 1-Step 100K | **$42,500** | $39,200 | 2,890% | Ready, ⚠ |
+| AIFO 2-Step 100K | **$25,500** | $20,700 | 860% | Waiting |
+| CMC Direct 100K | **$27,800** | $25,200 | 330% | Waiting |
+| Audacity Ability One 100K | **$17,800** | $13,100 | 330% | Waiting |
+| **6 ready without ⚠, all at once** | **$132,700** | $107,600 | | |
+| **4 ready with ⚠, all at once** | **$152,400** | $139,300 | | |
+| **All 10 ready, all at once** | **$285,100** | $246,900 | | |
+| **3 waiting, all at once** | **$71,200** | $59,000 | | |
+
+- The 66% was measured for the CFD bot. For the 4 futures accounts (Z) it was not, so their figures are still at the full edge.
+
 **Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "÷ worst stretch" = yearly profit ÷ the most fees paid between payouts at any time.
 
 | # | CFD account | Profit per year | All fees per year | ROI on all fees | Worst losing stretch | Profit ÷ worst stretch | Days to first payout | First payout | Status |
