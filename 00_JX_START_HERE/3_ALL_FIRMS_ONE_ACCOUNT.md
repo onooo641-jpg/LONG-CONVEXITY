@@ -1,6 +1,38 @@
 # Every passing firm, one account each: profit, cash and first payout (updated 24 Dec 2026)
 
-## All firms on one basis: one account each (23 Dec, current bot settings)
+## All passing firms at a glance: 11 CFD, 4 futures (24 Dec, latest)
+
+One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
+**Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "On own cash" = yearly profit ÷ the most of your own money in at once (payouts pay the later fees).
+
+| # | CFD account | Profit per year | All fees per year | ROI on all fees | Own cash needed | ROI on own cash | Days to first payout | First payout | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | FundingPips 1-Step Flex | $28,600 | $2,500 | **1,150%** | $2,700 | 1,070% | 66 | $3,500 | Ready |
+| 2 | FTMO 2-Step Swing | $21,100 | $1,900 | **1,140%** | $2,400 | 890% | 138 | $4,100 | Ready |
+| 3 | Blueberry Flex 1-Step | $25,200 | $2,400 | **1,050%** | $2,500 | 1,010% | 124 | $2,900 | Ready |
+| 3 | Blueberry Prime 2-Step | $40,400 | $7,500 | **540%** | $7,300 | 550% | 95 | $8,400 | Ready |
+| 4 | FXIFY Pay Later $200K | $25,700 | $4,200 | **610%** | $4,100 | 620% | 113 | $6,500 | Ready |
+| 5 | BrightFunded Bright | $28,500 | $5,600 | **510%** | $6,300 | 450% | 110 | $6,400 | Ready |
+| 6 | WSFunded Ultra | $32,400 | $4,300 | **750%** | $4,800 | 680% | 103 | $5,900 | ⚠ $28,500 or less if its "4 days" must be profitable |
+| 7 | Finotive 1-Phase Pro | $58,600 | $14,500 | **400%** | $7,000 | 840% | 32 | $3,400 | ⚠ payouts cut in some reviews |
+| 7 | Finotive 1-Phase | $41,400 | $9,000 | **460%** | $5,900 | 710% | 47 | $2,700 | ⚠ same |
+| 8 | Venus 1-Step | $52,300 | $1,400 | **3,810%** | $1,350 | 3,880% | 73 | $6,100 | ⚠ no company name, no proof it pays, commission unread |
+| 9 | AIFO 2-Step | $32,500 | $2,900 | 1,140% | $3,100 | 1,030% | 111 | $6,400 | Waiting: commission |
+| 10 | CMC Direct | $34,400 | $8,400 | 410% | $5,200 | 660% | 53 | $2,800 | Waiting: commission, bot rebuild |
+| 11 | Audacity Ability One | $24,100 | $5,100 | 470% | $7,700 | 310% | 182 | $14,400 | Waiting: lot size, may lose money |
+
+| # | Futures account (Z) | Profit per year | Own cash needed | ROI on own cash | Days to first payout | First payout |
+|---|---|---|---|---|---|---|
+| 1 | Lucid Flex 50K | $5,900 | $1,800 | 340% | 74 | $1,400 |
+| 2 | Elevate X Standard 50K | $4,000 | $3,100 | 130% | 141 | $1,800 |
+| 3 | TTP Prime 50K | $3,900 | $2,100 | 190% | 136 | $900 |
+| 4 | Topstep 50K | $3,500 | $3,100 | 120% | 112 | $1,800 |
+
+- Small accounts have a much lower ROI than these. A Finotive $2.5K makes about 66% on all fees in a typical year.
+- Profit at quoted spreads; own cash, days and first payout with spreads 1 point worse. All CFD accounts take the same trade, so they win and lose together.
+- Extra: FundedHero (your own session strategies) and TradeDay (5 accounts only). Not recommended: Hex, Alpha Forex Capital, Atlas.
+
+## Details: all firms on one basis: one account each (23 Dec, current bot settings)
 
 Every CFD row is the average of 200 shuffled histories with today's bot settings. All of it is on paper: no real account has traded yet.
 

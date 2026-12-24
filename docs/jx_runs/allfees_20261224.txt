@@ -1,0 +1,14 @@
+account, 2024-26, +0 points | average $/yr | all fees a year | fee events a year | payouts a year | profit / fees
+  Finotive 1-Phase Pro 100K            | 58,588 | 14,549 | 15.9 | 74,029 | 403%
+  Venus 1-Step 100K                    | 52,341 | 1,373 | 3.1 | 54,511 | 3813%
+  Finotive 1-Phase 100K                | 41,444 | 8,998 | 13.8 | 51,074 | 461%
+  Blueberry Prime 2-Step 100K          | 40,435 | 7,519 | 7.2 | 48,570 | 538%
+  WSFunded Ultra 100K                  | 32,405 | 4,346 | 8.2 | 37,244 | 746%
+  FundingPips 1-Step Flex 100K         | 28,593 | 2,483 | 3.7 | 31,511 | 1151%
+  BrightFunded Bright 100K             | 28,479 | 5,580 | 10.6 | 34,493 | 510%
+  FXIFY Pay Later 200K                 | 25,694 | 4,234 | 9.7 | 30,319 | 607%
+  Blueberry Flex 1-Step 100K           | 25,188 | 2,404 | 2.1 | 27,976 | 1048%
+  FTMO 2-Step Swing 100K               | 21,098 | 1,857 | 3.1 | 23,277 | 1136%
+  AIFO 2-Step 100K (waiting)           | 32,472 | 2,854 | 6.4 | 35,820 | 1138%
+  CMC Direct 100K (waiting)            | 34,417 | 8,438 | 15.4 | 43,379 | 408%
+  Audacity Ability One 100K (waiting)  | 24,062 | 5,102 | 9.3 | 29,532 | 472%
