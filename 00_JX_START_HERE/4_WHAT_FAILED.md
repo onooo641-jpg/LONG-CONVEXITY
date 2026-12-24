@@ -149,4 +149,6 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Speeding up the first payout at FXIFY Pay Later | 24 Dec 2026 | It needs 7 profitable days whatever you do |
 | BrightFunded 1-Step Daily (payout any day) | 24 Dec 2026 | Loses money: its loss limit follows your profit up |
 | Taking profit early, or pausing, until the first payout | 24 Dec 2026 | 7 to 32 days faster, but always costs some profit in 2024-26 |
+| Dropping a small FXIFY account to buy a bigger one | 24 Dec 2026 | You lose more than the bigger account brings in |
+| Adding Finotive, Blueberry or WSFunded early in small sizes | 24 Dec 2026 | Fees drain a small budget: typical profit 26 to 34% lower on average |
 | FundingPips 2-Step Pro (weekly payouts) | 24 Dec 2026 | Slower and costs more than the 1-Step, because there are two phases |

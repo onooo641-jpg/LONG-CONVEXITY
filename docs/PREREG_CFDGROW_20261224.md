@@ -18,3 +18,11 @@ SWAP, SIZE and SIZE+W are worse than the reference in 2016-23 (dropping a small 
 
 ## Amendment 1 (written before running): paired test on fresh shuffles, ADD only
 Seeds 9, 10, 11 on both markets (600 histories each), starts as before. **Adopted at a start** if in both markets the mean two-year profit is higher by more than 2 standard errors of the paired difference, the median two-year profit is not lower, and neither the median first year (-2%), the $10,000 share (-1 point) nor big loss (+1 point) is worse than the margin in brackets. No further amendment. Then +3 points (seed 9) and one repeat.
+
+## Result 2 (Amendment 1, seeds 9-11, same file)
+- **ADD PASS, adopted: $750 start.** Two years: median $39.1K -> $43.9K (2016-23), $153.1K -> $178.6K (2024-26); mean gain $6.2K (se 1.4K) and $13.0K (se 2.1K); first year and risk not worse.
+- **$500: FAIL by a small margin, option for Jx.** Median $19.4K -> $21.2K, $130.1K -> $141.0K; mean gain $7.8K (se 1.5K) and $11.1K (se 1.8K); but the median first year in 2024-26 is 3.1% lower (limit 2%). $350 the same (2.6% lower).
+- $1,000 and more: no real difference, FAIL.
+- +3 points (seed 9, one run): no loss of note anywhere, no clear gain at $750 either (mean gain $1.7K, se 2.5K, and $4.2K, se 2.5K).
+- Repeat identical. Q2 (less capital, nothing worse) FAIL.
+- Measurement: own money ever paid in with ADD from a $750 budget: typical $518 (2016-23) / $352 (2024-26), 4 in 5 $702 / $611; $500 budget $378 / $238.

@@ -63,7 +63,29 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## Lowest cash to a first payout: top 5 CFD firms (24 Dec, latest)
+## More profit from $750: keep adding bigger FundingPips accounts (24 Dec, latest)
+
+**The plan stopped at two FundingPips accounts.** Two small ones could block a $100K for months. FundingPips allows $400K in total, so now you may add another one whenever it is bigger than your biggest and its fee is at most a third of your cash. Keep the small ones running.
+
+The money and days to the first payout don't change. Typical profit after 2 years, older market 2016-23 / 2024-26:
+
+| Start with | Before | Now | Verdict |
+|---|---|---|---|
+| **$750** | $39,100 / $153,100 | **$43,900 / $178,600** | **Use it** |
+| $500 | $19,400 / $130,100 | $21,200 / $141,000 | Your choice: in 2024-26 the first year was 3% lower |
+| $1,000 or more | | | No real change |
+
+**You don't pay the whole budget at once.** Keep it in your own bank and pay only when you buy an account:
+
+| Budget | Typically paid in | 4 out of 5 times at most |
+|---|---|---|
+| $500 | $240 to $380 | $440 to $460 |
+| **$750** | **$350 to $520** | **$610 to $700** |
+
+- The rest must still be there: the bad runs use all of it.
+- With spreads 3 points worse, this change neither helps nor hurts clearly at $750.
+
+## Lowest cash to a first payout: top 5 CFD firms (24 Dec)
 
 Smallest account I tested at each firm, one at a time, re-bought after a fail. Average of both markets.
 
@@ -236,7 +258,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 **The plan:**
 1. Buy one FundingPips **$10K** ($111). If it fails, buy it again.
 2. After each payout, add at most one account per payout received, in this order:
-   - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. You may keep one smaller one open next to it. **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
+   - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. Keep the smaller ones open and add a bigger one each time, up to $400K in total (new, 24 Dec). **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.
    - Then Finotive 1-Phase and Blueberry Flex. Always keep twice the fees of your open accounts in cash.
 3. **Lucid only once you hold $2,000.**
