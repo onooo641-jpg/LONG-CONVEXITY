@@ -30,3 +30,15 @@ $588/yr CrossTrade and currency cost; published 5,938 and 1,513. Lucid costs her
 **Known at each decision:** cash, list prices, own accounts' state. **Choice per start** ($500, $1,000, $1,500, $3,000, $5,000) on 2016-23, seed 1, +1: lowest big-loss share among plans whose median first year is not below the present one's.
 Because Z's edge exists only from 2021 (known, #869), a second reading is printed as information: the plan with the lowest big loss on 2024-26. It decides nothing.
 **Adopt for that start** if on 2024-26 seed 1 and both pools with seed 2 the big-loss share is never higher and the median first year never lower, and on average big loss falls at least 3 points or the first year rises at least 10%. Passed plans are re-run.
+
+## Results A and B (24 Dec)
+- **A:** Evercrest passes on numbers at sizing 8 ($29.3K / $29.8K at +1 on about $7.1K cash) and barely at sizing 4 ($10.8K / $10.3K); TopTier Pro fails (10.5% / 29% losing). **Evercrest is not added:** sources disagree on bots and on whether it offers indices at all,
+  the binding agreement is unpublished, and traders report refused payouts of $50,417 and about $107,000 (third-party reports, not verified). Payouts are praised in most Trustpilot reviews.
+- **B: not adopted at any start.** Chosen on 2016-23 seed 1: L4 at $1,000, L3 at $1,500 and $3,000, present at $500 and $5,000. On 2016-23 seed 2 big loss rises: 34 -> 36%, 26 -> 30%, 8 -> 11%.
+  On 2024-26 L3 helps on both seeds: $1,000 32 -> 28% and 30 -> 28%, first year 13.3K -> 25.0K and 13.2K -> 25.6K; $1,500 20 -> 16% and 16 -> 15%, 23.0K -> 31.8K and 23.3K -> 35.7K; $3,000 8 -> 4% and 8 -> 8%, 31.5K -> 36.5K and 29.7K -> 38.8K.
+  Starting with Lucid (L2) is far worse at every start below $5,000; Lucid from day one (L1) is worse at $500 and $1,000.
+
+## Part C (written before running): is "one new account per payout" too slow?
+A Lucid payout also unlocks the next CFD account, so part of L3's gain may be the faster unlocking. The unlock limit itself was never varied (CFDLEAN C varied order, reserve and full-size cash).
+**Plans** (no Lucid, reserve 2x open fees and everything else as adopted): U2 = two new accounts per payout received; U9 = after the first payout no limit except the reserve.
+Same choice and adoption rule as Part B, for every start. Also printed as information: L3 with Lucid's payouts not counted for unlocking (L3n).

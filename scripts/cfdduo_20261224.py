@@ -112,12 +112,12 @@ def grow(lv, lu, cash0, v):
             break
         for e in [e for e in due if e[0] <= d]:
             cash += e[1]
-            npay += e[1] > 0
+            npay += e[1] > 0 and len(e) == 2
             due.remove(e)
         while slot and slot[0][0] <= d:
             t, a = slot.pop(0)
             if a > 0:
-                due.append((t + dt.timedelta(5), a * (1 - E.FM.FX)))
+                due.append((t + dt.timedelta(5), a * (1 - E.FM.FX)) + (("lucid",) if v == "L3n" else ()))
             elif cash + a < 0:
                 slot = None
             else:
@@ -141,12 +141,12 @@ def grow(lv, lu, cash0, v):
             if not tried and (v == "L1" and cash >= 160 or v == "L1r" and cash >= 160 + W.F["fpips"][1][z0][0]):
                 lucid(d)
         else:
-            if not tried and v in ("L1", "L1r", "L3") and cash - FIRST - CROSS >= 2 * sum(a[4] for a in op):
+            if not tried and v in ("L1", "L1r", "L3", "L3n") and cash - FIRST - CROSS >= 2 * sum(a[4] for a in op):
                 lucid(d)
             for k in E.ORD["a"]:
                 if any(a[0] == k for a in op):
                     continue
-                if len(op) >= 1 + npay:
+                if len(op) >= 1 + npay * {"U2": 2, "U9": 9}.get(v, 1):
                     break
                 z = (z0 if k == "fpips" else W.FULL[k] if k in ("fin1", "flex") else 50) if cash < 1e4 else W.FULL[k]
                 fee, act = W.F[k][1][z]
@@ -160,7 +160,7 @@ def grow(lv, lu, cash0, v):
     return y1, cash - cash0, low
 
 
-FIRST, VAR = 80., (None, "L1", "L1r", "L2", "L3", "L4")
+FIRST, VAR = 80., (None, "L1", "L1r", "L2", "L3", "L4") if os.environ.get("DUO") != "C" else (None, "U2", "U9", "L3n")
 
 
 def gjob(j):
@@ -232,7 +232,7 @@ def main():
         C.lay_paths()
         np.random.default_rng = old
     with mp.get_context("fork").Pool(4) as p:
-        {"check": check, "A": part_a, "B": part_b}[os.environ.get("DUO", "check")](p)
+        {"check": check, "A": part_a, "B": part_b, "C": part_b}[os.environ.get("DUO", "check")](p)
 
 
 if __name__ == "__main__":
