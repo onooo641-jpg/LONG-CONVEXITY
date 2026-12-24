@@ -20,3 +20,10 @@ A pass would need an EA setting (a first-payout-only pause and close), tested be
 The rule chose the fastest setting; Jx's condition is no lost profit. New choice from the same 2016-23 table: **highest $/yr among settings at least 10% faster** that meet the other conditions: **FTMO BANK 2%** and **WSFunded STOP 2%** (Blueberry gives the same setting as before, so it stays FAIL).
 Confirmation on settings not yet looked at in 2024-26 and on fresh seeds 9-10, pooled per market to cut noise: 2016-23 seeds 7-10, 2024-26 seeds 1-2 and 7-10.
 **Pass** if in both markets: typical days at least 10% fewer, 4-in-5 days not more, money paid in (typical, 4 in 5) not more, $/yr not lower, losing share at most +1 point. Then the same check at +3 points and one repeat run.
+
+## Result 2: FAIL (`docs/jx_runs/cfdbank1_20261224.txt`)
+- **Correction:** the first WSFunded runs counted paused days as trading days; WSFunded needs 4 trading days before a payout. Fixed (the pause only starts once they are done) and every WSFunded run repeated; Result 1's WSFunded line above is superseded. The other four accounts have no such rule. With the fix the rule chooses "close at 5%": 12-16% faster, $/yr +0% / -1% / -1%: FAIL.
+- **Amendment 1:** FTMO close at 2%: 131 -> 108 and 120 -> 103 days, $/yr +41 (2016-23) but -79 (2024-26): FAIL. WSFunded stop at 2%: 95 -> 79 and 94 -> 80 days, $/yr +28 but -104: FAIL.
+- Repeat of one run identical. No further amendment.
+- **Trade-off (information, both markets):** FundingPips 10K, pause at 1.05% until the first payout: 52 -> 45 days, first payout $232 instead of $341, $2,303 instead of $2,337/yr (-1.5%). Possible with the present EA: `InpPausePct` 1.05 until the first payout, then back to 5. WSFunded pause at 2% (only after 4 trading days): 95 -> 80 days, -1.5%.
+- Closing the trade early (BANK) is not in the EA and is not being built.

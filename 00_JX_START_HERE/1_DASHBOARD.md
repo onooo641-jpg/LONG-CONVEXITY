@@ -63,7 +63,19 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## Even less money: the smallest accounts (24 Dec, latest)
+## Faster first payout, second try (24 Dec, latest)
+
+**No free speed left at the five cheapest $10K accounts.** I tried taking profit early, or pausing, only until the first payout. It is faster, but it always costs some profit in 2024-26.
+
+| Account | Typical days now | Faster version | Profit per year |
+|---|---|---|---|
+| FundingPips 1-Step Flex $10K | 52 | **45**, pause at 1% | $2,340 to $2,300 |
+| WSFunded Ultra $10K | 95 | 80, pause at 2% | $2,420 to $2,390 |
+
+- **Optional, FundingPips only:** set `InpPausePct` to 1.05 when the account is funded, and back to 5 after the first payout. The first payout is also smaller, about $230 instead of $340.
+- **The settings files are unchanged.**
+
+## Even less money: the smallest accounts (24 Dec)
 
 Same test as below: one account at a time, average of both markets and four test runs.
 

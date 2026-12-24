@@ -23,10 +23,9 @@ FILE = "data/cache/cfdspeed_{}_{}_{}.npy"
 
 BANK = """        if funded and fu.get("bank1") and st["npay"] == 0:
             _l, _close = fu["bank1"]
-            if st["bal"] >= _l * size - 1e-6:
-                st["days"] += 1
+            if st["bal"] >= _l * size - 1e-6 and st["days"] >= fu.get("min_days", 0):      # a paused day is not a trading day
                 continue
-            if _close and mfe[i] >= _l * size - st["bal"] + cost[i]:
+            if _close and st["bal"] < _l * size - 1e-6 and mfe[i] >= _l * size - st["bal"] + cost[i]:
                 net = net.copy()
                 net[i] = _l * size - st["bal"]
         if funded and fu.get("day1") is not None and st["npay"] == 0 and st["qd"] < fu["mode"][1] and st["bal"] >= fu["day1"] * size:
@@ -460,8 +459,10 @@ def main():
         if plan:
             r = np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
         elif os.environ.get("SPEED") == "B":
-            d = dict(p.imap_unordered(bjob, [(j, q) for j in JB]))
-            r = np.array([d[(j, q)] for j in JB])
+            only = os.environ.get("SPEED_ONLY")
+            d = dict(p.imap_unordered(bjob, [(j, q) for j in JB if only in (None, j[0])]))
+            have = np.load(FILE.format("b" + os.environ.get("SPEED_X", ""), q, seed)) if only else None
+            r = np.array([d[(j, q)] if (j, q) in d else have[i] for i, j in enumerate(JB)])
         elif os.environ.get("SPEED") == "E":
             only = os.environ.get("SPEED_ONLY")                       # re-run one account and splice it into the saved file
             d = dict(p.imap_unordered(ejob, [(j, q) for j in JE if only in (None, j[0])]))
