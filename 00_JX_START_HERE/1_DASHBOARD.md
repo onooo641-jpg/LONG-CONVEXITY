@@ -79,7 +79,7 @@ I tested five ideas. One is adopted, and it only matters if you start with about
 
 **Your choice, not adopted: add a $5 FXIFY Pay Later challenge from day one** (biggest size whose activation is at most a third of your spare cash; you pay it only if you pass).
 - Starting with $3,000: first-year profit about $38,000 to $41,000 instead of $30,000 to $31,000 in 2024-26, but the chance of losing more than half rises from about 8% to 10%. That failed my rule.
-- With $500 it is worse. With $1,000 to $1,500 it earns a little more or the same, but loses the start more often.
+- With $500 it is worse. With $1,000 to $1,500 the profit goes either way, and it loses the start more often.
 
 **Tested, no gain:** a different risk on the first account, another buying order, and BrightFunded's paid extras (they raise the cash needed as fast as the profit).
 

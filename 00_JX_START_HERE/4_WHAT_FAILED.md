@@ -128,4 +128,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | A different buying order after the first payout, or full sizes sooner | 24 Dec 2026 | 19 other plans. All other orders lose the start more often. Full sizes from $5,000 cash instead of $10,000: only 7% more in the first year |
 | Bigger or smaller risk on the first account | 24 Dec 2026 | 11 settings. The best one in 2016-23 made 7% more in 2024-26 and was no safer |
 | FXIFY's $5 challenge from day one | 24 Dec 2026 | Earns more from a $3,000 start, but loses the start slightly more often. Your choice, see the dashboard |
-| BrightFunded paid extras (90% split, weekly payouts, no minimum days, fee refund) | 24 Dec 2026 | Up to 17% more profit, but 18-94% more cash needed |
+| BrightFunded paid extras (90% split, weekly payouts, no minimum days, fee refund) | 24 Dec 2026 | Up to 17% more profit, but 12-95% more cash needed |
