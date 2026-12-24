@@ -21,6 +21,21 @@ MEXP = '(fu["m1"] if fu.get("m1") is not None and st["npay"] == 0 else fu.get("m
 FILE = "data/cache/cfdspeed_{}_{}_{}.npy"
 
 
+BANK = """        if funded and fu.get("bank1") and st["npay"] == 0:
+            _l, _close = fu["bank1"]
+            if st["bal"] >= _l * size - 1e-6:
+                st["days"] += 1
+                continue
+            if _close and mfe[i] >= _l * size - st["bal"] + cost[i]:
+                net = net.copy()
+                net[i] = _l * size - st["bal"]
+        if funded and fu.get("day1") is not None and st["npay"] == 0 and st["qd"] < fu["mode"][1] and st["bal"] >= fu["day1"] * size:
+            if mfe[i] >= .0055 * size + cost[i]:
+                net = net.copy()
+                net[i] = .0055 * size
+"""
+
+
 def engine():
     b0 = C.L.build_sim
 
@@ -30,6 +45,10 @@ def engine():
             old = "            if fu.get('min_pd'):\n                st['fpd'] = 0\n"
             assert s.count(old) <= 1
             s = s.replace(old, "            if fu.get('min_pd') and (ok or not fu.get('sticky')):\n                st['fpd'] = 0\n")
+            # CFDBANK1: rules that hold only until the first payout of a funded account (opt-in)
+            z = "        lost = st[\"bal\"] - mae[i] <= f or mae[i] >= P[\"daily\"] * size\n"
+            assert s.count(z) == 1
+            s = s.replace(z, BANK + z)
             for a, b in (('max(fu.get("min_pay", 0.0) * size, 1e-9)', f"max({MEXP} * size, 1e-9)"),
                          ('                pay(st["rev"])\n', '                pay(now if fu.get("sticky") else st["rev"])\n'),
                          ('            st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")\n',
@@ -346,6 +365,65 @@ def less():
             print("  ->", "PASS" if res else "FAIL")
 
 
+JB = [(k, v) for k in ("fpips", "ftmo", "flex", "wsf") for v in [None] + [(L, c) for c in (True, False) for L in (.0105, .02, .03, .05)]]
+JB += [("fxify", v) for v in (None, -1., 0., .01, .02)]
+
+
+def bjob(j):
+    (k, v), q = j
+    R, lev, risk, skip = W.rules(k, 10)
+    fu = R["funded"]
+    if k == "fxify":
+        if v is not None:
+            fu["day1"] = v
+    else:
+        fu.update(sticky=True, m1=.01, min_pay=.03)
+        if k in ("fpips", "ftmo"):
+            fu["coast"] = {"fpips": .05, "ftmo": .03}[k]
+        if k == "ftmo":
+            risk = (.01, risk[1])
+        if v:
+            fu["bank1"] = v
+    tf, te = W.frames(k, R, lev, risk, float(os.environ.get("SPEED_X", "1")))
+    sk, u, o = G["skip"] if skip else None, 10 / W.FULL[k], []
+    yrs = (np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25
+    for p in G["paths"][q]:
+        ev = sorted(G["sim"](C.lay(tf, p, sk), R, C.LO, C.HI, te=C.lay(te, p, sk), events=True)[4], key=lambda e: e[0])
+        i = next((i for i, e in enumerate(ev) if e[1] > 0), None)
+        d = np.inf if i is None else (np.datetime64(ev[i][0]) - np.datetime64(ev[0][0])) / np.timedelta64(1, "D")
+        last = np.nan if i is None else (np.datetime64(ev[i][0]) - np.datetime64(ev[i - 1][0])) / np.timedelta64(1, "D")
+        o.append((d, np.inf if i is None else -sum(e[1] for e in ev[:i]) * u, 0. if i is None else net(ev[i][1], u), sum(net(e[1], u) for e in ev) / yrs, last))
+    return j, np.array(o, float)
+
+
+def bank():
+    TX = "b" + os.environ.get("SPEED_X", "")
+    ld = lambda q, ss: np.concatenate([np.load(FILE.format(TX, q, s)) for s in ss], 1)
+    a = ld("16-23", (1, 2))
+    conf = [("2024-26 seeds 1-2", ld("24-26", (1, 2))), ("2016-23 fresh", ld("16-23", (7, 8))), ("2024-26 fresh", ld("24-26", (7, 8)))]
+    for k in ("fxify", "fpips", "ftmo", "flex", "wsf"):
+        ix = [i for i, j in enumerate(JB) if j[0] == k]
+        b, ok = row(a[ix[0]]), []
+        print(f"\n{k}  base   2016-23 {show(b)} | last account alone {np.nanmedian(a[ix[0]][:, 4]):.0f} days")
+        for i in ix[1:]:
+            r = row(a[i])
+            good = r[5] >= b[5] and r[6] <= b[6] + 1e-9 and r[2] <= b[2] + 1e-9 and r[3] <= b[3] + 1e-9
+            print(f"  {str(JB[i][1]):16s} {show(r)} {'*' if good else ''}")
+            if good:
+                ok.append((r[0], -r[5], i))
+        if not ok:
+            print("  nothing qualifies -> FAIL")
+            continue
+        i, res = min(ok)[2], True
+        print("  CHOSEN", JB[i][1])
+        for name, c in conf:
+            p, n = row(c[ix[0]]), row(c[i])
+            good = n[0] <= .9 * p[0] and n[1] <= p[1] and n[2] <= p[2] + 1e-9 and n[3] <= p[3] + 1e-9 and n[5] >= p[5] and n[6] <= p[6] + 1.
+            res &= good
+            print(f"    {name:18s} {show(p)}\n{'':>20s}-> {show(n)} {'ok' if good else 'NOT ok'}")
+        print("  ->", "PASS" if res else "FAIL")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -365,6 +443,9 @@ def main():
     with mp.get_context("fork").Pool(4) as p:
         if plan:
             r = np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
+        elif os.environ.get("SPEED") == "B":
+            d = dict(p.imap_unordered(bjob, [(j, q) for j in JB]))
+            r = np.array([d[(j, q)] for j in JB])
         elif os.environ.get("SPEED") == "E":
             only = os.environ.get("SPEED_ONLY")                       # re-run one account and splice it into the saved file
             d = dict(p.imap_unordered(ejob, [(j, q) for j in JE if only in (None, j[0])]))
@@ -377,9 +458,9 @@ def main():
             d = dict(p.imap_unordered(ajob, [(*j, q) for j in AJ]))
             r = np.array([d[(*j, q)] for j in AJ])
     if n == 200:
-        np.save(FILE.format("p" if plan else "e" if os.environ.get("SPEED") == "E" else "t" + os.environ.get("SPEED_X", "") if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
+        np.save(FILE.format("p" if plan else "b" + os.environ.get("SPEED_X", "") if os.environ.get("SPEED") == "B" else "e" if os.environ.get("SPEED") == "E" else "t" + os.environ.get("SPEED_X", "") if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
     print("saved", r.shape)
 
 
 if __name__ == "__main__":
-    {"choose": choose, "report": report, "amend": amend, "five": five, "less": less}.get(os.environ.get("SPEED"), main)()
+    {"choose": choose, "report": report, "amend": amend, "five": five, "less": less, "bank": bank}.get(os.environ.get("SPEED"), main)()
