@@ -32,3 +32,15 @@ the present plan's at each start. **Adopt** if on 2024-26 big loss is at most 2 
 
 **Known at each decision:** cash in hand, open accounts, payouts received, list prices. **Check:** the new replay must reproduce CFDLOWCASH's adopted plan exactly. Passes are re-run once.
 **Limits:** all accounts take the same trade; payouts always honoured; WSFunded assumes trading days (see CFDSWAP); if it is in the winning order the plan is also priced without it.
+
+## Results A and B, and an amendment (written before running C and D)
+- **A: no add-on** (`docs/jx_runs/cfdlean_A_20261224.txt`). Every add-on raises the fee, and so the cash, by 12-40% on 2016-23. The reward that is already included adds about $1.2K/yr (28.5K -> 29.7K at +0). (First run counted the fee refund
+  as growth in the refund rows; fixed, same choice.)
+- **B: keep the present risk.** 2016-23 picked 2.0% / 0.9%; on 2024-26 its big loss is 1 point higher and the first year 1.00x.
+- **The check failed at the $1,000 start:** the new replay bought a smaller FundingPips account when the cash no longer covered the $50K one (rule S of CFDLOWCASH); the adopted plan leaves that cash unused. A
+  flag "leftover" now separates the two; NOW = no leftover rule at $50K starts, so the check must pass at every start. B is re-run with it; C uses it for the baseline and all plans.
+
+## Part D (new; seen by accident in B on seed 1, so tested on other shuffles)
+**Leftover rule:** until the first payout, if the cash no longer covers the planned FundingPips size, buy the largest FundingPips size it does cover ($255 for 25K, $111 for 10K).
+Compared with the present plan on seeds 2 and 3, both pools, +1 point, starts $1,000 / $1,500 / $3,000. **Adopt per start** if in all four runs the big-loss share is not higher and the median first year not lower, and big loss is at
+least 3 points lower on average. New shuffles remove shuffle luck only; the weeks are the same. Extra shown: average money lost in the losing histories (the rule spends the last few hundred dollars).
