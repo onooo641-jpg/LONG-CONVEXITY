@@ -11,7 +11,24 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Can more of the edge survive? (24 Dec, latest)
+## How much of OUR setting's edge survives: 66% (24 Dec, latest)
+
+The 53% was for any setting picked on 7 years. Measured for settings that rank as well as ours, with the method fixed before the run:
+
+| Method | Edge that survives |
+|---|---|
+| **Settings like ours, picked on 7 years, checked on the other 7** | **66%** (used: the lower one) |
+| Taking out the luck statistically, over all 14 years | 85% (80-85% when any one year is left out) |
+
+| Six ready accounts without a ⚠, a year | 2016-23 | 2024-26 |
+|---|---|---|
+| Full edge | $162,000 | $183,000 |
+| **66% of the edge (use this)** | **$130,000** | **$144,000** |
+| Half the edge (bad case) | $115,000 | $121,000 |
+
+- Past data from one market. It can't show whether the market changes, or whether the firms pay.
+
+## Can more of the edge survive? (24 Dec)
 
 **No better setting found. The bot stays as it is.** Picking a setting whose neighbours also do well survives better (77% instead of 53%), but it earns less per trade than our setting (+0.15 against +0.175). Spreading accounts over 5 to 20 settings earns less too. Good sign: judged together with its neighbours, our setting ranks 4th of 210, so it is not a lonely lucky one.
 
@@ -34,7 +51,7 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 | Does the bot fill as in the backtest at FundingPips? | **Open: Jx's free trial** | About 20 trades show the spread and slippage |
 | Does the firm pay? | **Open: one real payout** | About 2 months in the typical run, $111 a try |
 
-- So "half the edge" is now a measured figure, not a guess: six accounts about $115,000-121,000 a year. The 70% guess is dropped.
+- 53% is for any picked setting. For settings like ours it is 66% (see "How much of OUR setting's edge survives" above).
 - More trades alone prove the edge slowly: about 1,150 trades (4-5 years) at the full edge. Fills and payouts can be proven in months.
 - Limit: this project tried more kinds of strategies than these 210, so luck can't be ruled out fully.
 
@@ -87,7 +104,7 @@ The bot's rule rebuilt from scratch on raw 1-minute prices. Average trade as a s
 | 2026 is flat | **True, but not unusual** | +0.01 a trade. A year this weak happens about 1 time in 5 even with the full edge |
 | 2016-23 looks better than it should | **Mostly wrong: 2024-26 is the doubtful one** | The setting ranks 11th of 60 in 2016-23, but 1st of 60 in 2024-26. It also worked in 2010-15 (+0.19) |
 
-- **Plan with half the edge.** Other US indices show only +0.02 to +0.08 a trade, and picking the setting only from past years gave about zero in 2024-26.
+- **Later measured: 66% of the edge survives for settings like ours (above); half is the bad case.** Other US indices show only +0.02 to +0.08 a trade, and picking the setting only from past years gave about zero in 2024-26.
 - With half the edge, the 6 accounts above make about **$115,000-121,000 a year** instead of $162,000-183,000. With no edge about $73,000.
 
 ## Is the profit just luck? (24 Dec)

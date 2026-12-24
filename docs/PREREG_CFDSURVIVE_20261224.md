@@ -8,3 +8,8 @@ Jx: verify "53% may be too harsh for us". Data, 210 settings and 3,432 splits as
 - **Then price it:** the six ready accounts (200 histories per market, engine of CFDLUCK) with winners shrunk so that the average trade keeps the headline share.
 - **Reading:** "53% too harsh" is confirmed if the headline is at least 60%; not confirmed if below.
 - Limits: the ranks 7 and 4 were seen before this was written; all of it is past data from one market; other kinds of strategies tried in the project are not counted.
+
+## Result (24 Dec, repeat run identical): confirmed, 53% was too harsh
+- Method 1: +0.218 -> +0.144, **66%** (1.5 settings a split). Method 2: slope 0.68 on 7 years, 0.81 on 14; true average +0.149 = 85% (80-85% leaving out a year). Headline = the lower, 66%.
+- Context: 2010-15 / 2016-23 = 117%, but the range is 4% to 340%, so it says little.
+- Six accounts at 66%: 129,958 (2016-23) / 144,442 (2024-26) a year; full edge 162,067 / 182,733; half 115,398 / 121,500.
