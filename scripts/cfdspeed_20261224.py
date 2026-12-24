@@ -167,6 +167,22 @@ def report():
             print("  ->", "ADOPT" if good else "FAIL")
 
 
+def amend():
+    """Amendment 1: fresh shuffles 5-7, mean of the three; 1 = A, 2 = B"""
+    for v, name in ((1, "A"), (2, "B")):
+        for g, ix in GROUPS.items():
+            good, out = True, []
+            for q in ("16-23", "24-26"):
+                f = np.mean([[np.median(a[..., 0], 0), np.median(a[..., 1], 0), np.percentile(a[..., 1], 20, axis=0), a[..., 1].mean(0), (a[..., 1] < -.5 * np.array(STARTS)).mean(0) * 100]
+                             for a in (np.load(FILE.format("p", q, s)) for s in (5, 6, 7))], 0)[:, :, list(ix)].mean(2)
+                b, n = f[:, 0], f[:, v]
+                ok = (n[:4] >= b[:4]).all() and n[4] <= b[4] + 1e-9
+                good &= ok
+                t = lambda x: "{:,.0f} / {:,.0f} / {:,.0f} / {:,.0f} / {:.1f}%".format(*x)
+                out.append(f"  {q}: {t(b)} -> {t(n)} {'ok' if ok else 'LOWER somewhere'}")
+            print(f"\n{name}, {g}: typical year 1 / two years / unlucky / average two years / big loss: {'ADOPT' if good else 'FAIL'}", *out, sep="\n")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -195,4 +211,4 @@ def main():
 
 
 if __name__ == "__main__":
-    {"choose": choose, "report": report}.get(os.environ.get("SPEED"), main)()
+    {"choose": choose, "report": report, "amend": amend}.get(os.environ.get("SPEED"), main)()

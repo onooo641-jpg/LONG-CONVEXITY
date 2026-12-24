@@ -1,0 +1,78 @@
+
+10K  chosen (0.01, 0.03), with the bank minimum None
+  None           2016-23 days   82 /  156 | paid in   222 /   444 | first payout   527 |   2,043/yr | losing  0.2%   || 2024-26 days   78 /  145 | paid in   222 /   333 | first payout   508 |   2,374/yr | losing  0.0%
+  (0.01, 0.01)   2016-23 days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,138/yr | losing  0.2% * || 2024-26 days   53 /   96 | paid in   222 /   333 | first payout   286 |   2,412/yr | losing  0.2%
+  (0.01, 0.02)   2016-23 days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,146/yr | losing  0.2% * || 2024-26 days   53 /   96 | paid in   222 /   333 | first payout   286 |   2,413/yr | losing  0.2%
+  (0.01, 0.03)   2016-23 days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,170/yr | losing  0.2% * || 2024-26 days   53 /   96 | paid in   222 /   333 | first payout   286 |   2,438/yr | losing  0.2%
+  (0.01, 0.05)   2016-23 days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,141/yr | losing  0.2% * || 2024-26 days   53 /   96 | paid in   222 /   333 | first payout   286 |   2,415/yr | losing  0.2%
+  (0.02, 0.01)   2016-23 days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,150/yr | losing  0.2% * || 2024-26 days   58 /  102 | paid in   222 /   333 | first payout   361 |   2,419/yr | losing  0.0%
+  (0.02, 0.02)   2016-23 days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,152/yr | losing  0.2% * || 2024-26 days   58 /  102 | paid in   222 /   333 | first payout   361 |   2,429/yr | losing  0.0%
+  (0.02, 0.03)   2016-23 days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,169/yr | losing  0.2% * || 2024-26 days   58 /  102 | paid in   222 /   333 | first payout   361 |   2,445/yr | losing  0.0%
+  (0.02, 0.05)   2016-23 days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,145/yr | losing  0.2% * || 2024-26 days   58 /  102 | paid in   222 /   333 | first payout   361 |   2,417/yr | losing  0.0%
+  (0.03, 0.01)   2016-23 days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,146/yr | losing  0.2% * || 2024-26 days   61 /  107 | paid in   222 /   333 | first payout   420 |   2,419/yr | losing  0.0%
+  (0.03, 0.02)   2016-23 days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,146/yr | losing  0.2% * || 2024-26 days   61 /  107 | paid in   222 /   333 | first payout   420 |   2,434/yr | losing  0.0%
+  (0.03, 0.03)   2016-23 days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,166/yr | losing  0.2% * || 2024-26 days   61 /  107 | paid in   222 /   333 | first payout   420 |   2,443/yr | losing  0.0%
+  (0.03, 0.05)   2016-23 days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,156/yr | losing  0.2% * || 2024-26 days   61 /  107 | paid in   222 /   333 | first payout   420 |   2,424/yr | losing  0.2%
+  (0.05, 0.01)   2016-23 days   75 /  156 | paid in   222 /   444 | first payout   527 |   2,136/yr | losing  0.5%   || 2024-26 days   72 /  142 | paid in   222 /   333 | first payout   508 |   2,397/yr | losing  0.2%
+  (0.05, 0.02)   2016-23 days   75 /  156 | paid in   222 /   444 | first payout   527 |   2,144/yr | losing  0.5%   || 2024-26 days   72 /  142 | paid in   222 /   333 | first payout   508 |   2,403/yr | losing  0.2%
+  (0.05, 0.03)   2016-23 days   75 /  156 | paid in   222 /   444 | first payout   527 |   2,166/yr | losing  0.2% * || 2024-26 days   72 /  142 | paid in   222 /   333 | first payout   508 |   2,429/yr | losing  0.0%
+  (0.05, 0.05)   2016-23 days   75 /  156 | paid in   222 /   444 | first payout   527 |   2,147/yr | losing  0.5%   || 2024-26 days   72 /  142 | paid in   222 /   333 | first payout   508 |   2,415/yr | losing  0.2%
+
+25K  chosen (0.01, 0.05), with the bank minimum (0.02, 0.05)
+  None           2016-23 days   64 /  121 | paid in   510 / 1,020 | first payout   866 |   5,423/yr | losing  0.2%   || 2024-26 days   59 /  101 | paid in   510 /   765 | first payout   842 |   6,320/yr | losing  0.0%
+  (0.01, 0.01)   2016-23 days   54 /  108 | paid in   510 / 1,020 | first payout   738 |   5,402/yr | losing  0.0%   || 2024-26 days   51 /   93 | paid in   510 /   765 | first payout   777 |   6,278/yr | losing  0.0%
+  (0.01, 0.02)   2016-23 days   54 /  108 | paid in   510 / 1,020 | first payout   738 |   5,442/yr | losing  0.0% * || 2024-26 days   51 /   93 | paid in   510 /   765 | first payout   777 |   6,334/yr | losing  0.0%
+  (0.01, 0.03)   2016-23 days   54 /  108 | paid in   510 / 1,020 | first payout   738 |   5,466/yr | losing  0.0% * || 2024-26 days   51 /   93 | paid in   510 /   765 | first payout   777 |   6,306/yr | losing  0.0%
+  (0.01, 0.05)   2016-23 days   54 /  108 | paid in   510 / 1,020 | first payout   738 |   5,541/yr | losing  0.2% * || 2024-26 days   51 /   93 | paid in   510 /   765 | first payout   777 |   6,352/yr | losing  0.0%
+  (0.02, 0.01)   2016-23 days   59 /  114 | paid in   510 / 1,020 | first payout   836 |   5,428/yr | losing  0.0% * || 2024-26 days   53 /   95 | paid in   510 /   765 | first payout   794 |   6,266/yr | losing  0.0%
+  (0.02, 0.02)   2016-23 days   59 /  114 | paid in   510 / 1,020 | first payout   836 |   5,466/yr | losing  0.0% * || 2024-26 days   53 /   95 | paid in   510 /   765 | first payout   794 |   6,321/yr | losing  0.0%
+  (0.02, 0.03)   2016-23 days   59 /  114 | paid in   510 / 1,020 | first payout   836 |   5,474/yr | losing  0.0% * || 2024-26 days   53 /   95 | paid in   510 /   765 | first payout   794 |   6,314/yr | losing  0.0%
+  (0.02, 0.05)   2016-23 days   59 /  114 | paid in   510 / 1,020 | first payout   836 |   5,526/yr | losing  0.2% * || 2024-26 days   53 /   95 | paid in   510 /   765 | first payout   794 |   6,329/yr | losing  0.0%
+  (0.03, 0.01)   2016-23 days   61 /  120 | paid in   510 / 1,020 | first payout   877 |   5,432/yr | losing  0.2% * || 2024-26 days   57 /  100 | paid in   510 /   765 | first payout   852 |   6,275/yr | losing  0.0%
+  (0.03, 0.02)   2016-23 days   61 /  120 | paid in   510 / 1,020 | first payout   877 |   5,448/yr | losing  0.2% * || 2024-26 days   57 /  100 | paid in   510 /   765 | first payout   852 |   6,309/yr | losing  0.0%
+  (0.03, 0.03)   2016-23 days   61 /  120 | paid in   510 / 1,020 | first payout   877 |   5,463/yr | losing  0.2% * || 2024-26 days   57 /  100 | paid in   510 /   765 | first payout   852 |   6,319/yr | losing  0.0%
+  (0.03, 0.05)   2016-23 days   61 /  120 | paid in   510 / 1,020 | first payout   877 |   5,541/yr | losing  0.2% * || 2024-26 days   57 /  100 | paid in   510 /   765 | first payout   852 |   6,351/yr | losing  0.0%
+  (0.05, 0.01)   2016-23 days   75 /  156 | paid in   510 / 1,020 | first payout 1,319 |   5,437/yr | losing  0.2% * || 2024-26 days   72 /  142 | paid in   510 /   765 | first payout 1,271 |   6,046/yr | losing  0.0%
+  (0.05, 0.02)   2016-23 days   75 /  156 | paid in   510 / 1,020 | first payout 1,319 |   5,459/yr | losing  0.2% * || 2024-26 days   72 /  142 | paid in   510 /   765 | first payout 1,271 |   6,137/yr | losing  0.0%
+  (0.05, 0.03)   2016-23 days   75 /  156 | paid in   510 / 1,020 | first payout 1,319 |   5,500/yr | losing  0.0% * || 2024-26 days   72 /  142 | paid in   510 /   765 | first payout 1,271 |   6,140/yr | losing  0.0%
+  (0.05, 0.05)   2016-23 days   75 /  156 | paid in   510 / 1,020 | first payout 1,319 |   5,568/yr | losing  0.5%   || 2024-26 days   72 /  142 | paid in   510 /   765 | first payout 1,271 |   6,217/yr | losing  0.2%
+
+50K  chosen (0.01, 0.05), with the bank minimum (0.01, 0.05)
+  None           2016-23 days   61 /  117 | paid in   706 / 1,412 | first payout 1,710 |  11,734/yr | losing  0.0%   || 2024-26 days   59 /  101 | paid in   706 / 1,059 | first payout 1,658 |  13,287/yr | losing  0.0%
+  (0.01, 0.01)   2016-23 days   54 /  108 | paid in   706 / 1,412 | first payout 1,476 |  11,674/yr | losing  0.0%   || 2024-26 days   51 /   93 | paid in   706 / 1,059 | first payout 1,554 |  13,257/yr | losing  0.0%
+  (0.01, 0.02)   2016-23 days   54 /  108 | paid in   706 / 1,412 | first payout 1,476 |  11,743/yr | losing  0.0% * || 2024-26 days   51 /   93 | paid in   706 / 1,059 | first payout 1,554 |  13,345/yr | losing  0.0%
+  (0.01, 0.03)   2016-23 days   54 /  108 | paid in   706 / 1,412 | first payout 1,476 |  11,780/yr | losing  0.0% * || 2024-26 days   51 /   93 | paid in   706 / 1,059 | first payout 1,554 |  13,277/yr | losing  0.0%
+  (0.01, 0.05)   2016-23 days   54 /  108 | paid in   706 / 1,412 | first payout 1,476 |  11,934/yr | losing  0.0% * || 2024-26 days   51 /   93 | paid in   706 / 1,059 | first payout 1,554 |  13,374/yr | losing  0.0%
+  (0.02, 0.01)   2016-23 days   59 /  114 | paid in   706 / 1,412 | first payout 1,671 |  11,721/yr | losing  0.0%   || 2024-26 days   53 /   95 | paid in   706 / 1,059 | first payout 1,588 |  13,227/yr | losing  0.0%
+  (0.02, 0.02)   2016-23 days   59 /  114 | paid in   706 / 1,412 | first payout 1,671 |  11,786/yr | losing  0.0% * || 2024-26 days   53 /   95 | paid in   706 / 1,059 | first payout 1,588 |  13,314/yr | losing  0.0%
+  (0.02, 0.03)   2016-23 days   59 /  114 | paid in   706 / 1,412 | first payout 1,671 |  11,793/yr | losing  0.0% * || 2024-26 days   53 /   95 | paid in   706 / 1,059 | first payout 1,588 |  13,287/yr | losing  0.0%
+  (0.02, 0.05)   2016-23 days   59 /  114 | paid in   706 / 1,412 | first payout 1,671 |  11,900/yr | losing  0.0% * || 2024-26 days   53 /   95 | paid in   706 / 1,059 | first payout 1,588 |  13,323/yr | losing  0.0%
+  (0.03, 0.01)   2016-23 days   61 /  120 | paid in   706 / 1,412 | first payout 1,754 |  11,722/yr | losing  0.0%   || 2024-26 days   57 /  100 | paid in   706 / 1,059 | first payout 1,705 |  13,239/yr | losing  0.0%
+  (0.03, 0.02)   2016-23 days   61 /  120 | paid in   706 / 1,412 | first payout 1,754 |  11,744/yr | losing  0.0% * || 2024-26 days   57 /  100 | paid in   706 / 1,059 | first payout 1,705 |  13,287/yr | losing  0.0%
+  (0.03, 0.03)   2016-23 days   61 /  120 | paid in   706 / 1,412 | first payout 1,754 |  11,766/yr | losing  0.0% * || 2024-26 days   57 /  100 | paid in   706 / 1,059 | first payout 1,705 |  13,291/yr | losing  0.0%
+  (0.03, 0.05)   2016-23 days   61 /  120 | paid in   706 / 1,412 | first payout 1,754 |  11,924/yr | losing  0.0% * || 2024-26 days   57 /  100 | paid in   706 / 1,059 | first payout 1,705 |  13,361/yr | losing  0.0%
+  (0.05, 0.01)   2016-23 days   75 /  156 | paid in   706 / 1,412 | first payout 2,637 |  11,729/yr | losing  0.0%   || 2024-26 days   72 /  142 | paid in   706 / 1,059 | first payout 2,542 |  12,779/yr | losing  0.0%
+  (0.05, 0.02)   2016-23 days   75 /  156 | paid in   706 / 1,412 | first payout 2,637 |  11,765/yr | losing  0.0% * || 2024-26 days   72 /  142 | paid in   706 / 1,059 | first payout 2,542 |  12,939/yr | losing  0.0%
+  (0.05, 0.03)   2016-23 days   75 /  156 | paid in   706 / 1,412 | first payout 2,637 |  11,836/yr | losing  0.0% * || 2024-26 days   72 /  142 | paid in   706 / 1,059 | first payout 2,542 |  12,934/yr | losing  0.0%
+  (0.05, 0.05)   2016-23 days   75 /  156 | paid in   706 / 1,412 | first payout 2,637 |  11,978/yr | losing  0.0% * || 2024-26 days   72 /  142 | paid in   706 / 1,059 | first payout 2,542 |  13,089/yr | losing  0.0%
+
+100K  chosen (0.01, 0.02), with the bank minimum (0.01, 0.02)
+  None           2016-23 days   68 /  128 | paid in 1,332 / 2,664 | first payout 3,773 |  23,488/yr | losing  0.0%   || 2024-26 days   68 /  123 | paid in 1,332 / 1,998 | first payout 3,971 |  25,556/yr | losing  0.0%
+  (0.01, 0.01)   2016-23 days   59 /  113 | paid in 1,332 / 2,664 | first payout 2,813 |  24,256/yr | losing  0.0% * || 2024-26 days   54 /  100 | paid in 1,332 / 1,998 | first payout 2,358 |  26,615/yr | losing  0.0%
+  (0.01, 0.02)   2016-23 days   59 /  113 | paid in 1,332 / 2,664 | first payout 2,813 |  24,395/yr | losing  0.0% * || 2024-26 days   54 /  100 | paid in 1,332 / 1,998 | first payout 2,358 |  26,601/yr | losing  0.0%
+  (0.01, 0.03)   2016-23 days   59 /  113 | paid in 1,332 / 2,664 | first payout 2,813 |  24,273/yr | losing  0.0% * || 2024-26 days   54 /  100 | paid in 1,332 / 1,998 | first payout 2,358 |  26,595/yr | losing  0.0%
+  (0.01, 0.05)   2016-23 days   59 /  113 | paid in 1,332 / 2,664 | first payout 2,813 |  23,801/yr | losing  0.0% * || 2024-26 days   54 /  100 | paid in 1,332 / 1,998 | first payout 2,358 |  26,078/yr | losing  0.0%
+  (0.02, 0.01)   2016-23 days   65 /  120 | paid in 1,332 / 2,664 | first payout 3,543 |  24,352/yr | losing  0.0% * || 2024-26 days   60 /  106 | paid in 1,332 / 1,998 | first payout 3,320 |  26,613/yr | losing  0.0%
+  (0.02, 0.02)   2016-23 days   65 /  120 | paid in 1,332 / 2,664 | first payout 3,543 |  24,505/yr | losing  0.0% * || 2024-26 days   60 /  106 | paid in 1,332 / 1,998 | first payout 3,320 |  26,669/yr | losing  0.0%
+  (0.02, 0.03)   2016-23 days   65 /  120 | paid in 1,332 / 2,664 | first payout 3,543 |  24,441/yr | losing  0.0% * || 2024-26 days   60 /  106 | paid in 1,332 / 1,998 | first payout 3,320 |  26,624/yr | losing  0.0%
+  (0.02, 0.05)   2016-23 days   65 /  120 | paid in 1,332 / 2,664 | first payout 3,543 |  23,882/yr | losing  0.0% * || 2024-26 days   60 /  106 | paid in 1,332 / 1,998 | first payout 3,320 |  26,102/yr | losing  0.0%
+  (0.03, 0.01)   2016-23 days   71 /  128 | paid in 1,332 / 2,664 | first payout 4,103 |  24,229/yr | losing  0.0% * || 2024-26 days   66 /  114 | paid in 1,332 / 1,998 | first payout 3,962 |  26,649/yr | losing  0.0%
+  (0.03, 0.02)   2016-23 days   71 /  128 | paid in 1,332 / 2,664 | first payout 4,103 |  24,498/yr | losing  0.0% * || 2024-26 days   66 /  114 | paid in 1,332 / 1,998 | first payout 3,962 |  26,778/yr | losing  0.0%
+  (0.03, 0.03)   2016-23 days   71 /  128 | paid in 1,332 / 2,664 | first payout 4,103 |  24,375/yr | losing  0.0% * || 2024-26 days   66 /  114 | paid in 1,332 / 1,998 | first payout 3,962 |  26,697/yr | losing  0.0%
+  (0.03, 0.05)   2016-23 days   71 /  128 | paid in 1,332 / 2,664 | first payout 4,103 |  23,855/yr | losing  0.0% * || 2024-26 days   66 /  114 | paid in 1,332 / 1,998 | first payout 3,962 |  26,107/yr | losing  0.0%
+  (0.05, 0.01)   2016-23 days   85 /  170 | paid in 1,332 / 3,330 | first payout 5,594 |  23,972/yr | losing  0.2%   || 2024-26 days   75 /  151 | paid in 1,332 / 2,664 | first payout 5,213 |  26,260/yr | losing  0.2%
+  (0.05, 0.02)   2016-23 days   85 /  170 | paid in 1,332 / 3,330 | first payout 5,594 |  24,080/yr | losing  0.2%   || 2024-26 days   75 /  151 | paid in 1,332 / 2,664 | first payout 5,213 |  26,408/yr | losing  0.2%
+  (0.05, 0.03)   2016-23 days   85 /  170 | paid in 1,332 / 3,330 | first payout 5,594 |  23,993/yr | losing  0.2%   || 2024-26 days   75 /  151 | paid in 1,332 / 2,664 | first payout 5,213 |  26,459/yr | losing  0.2%
+  (0.05, 0.05)   2016-23 days   85 /  170 | paid in 1,332 / 3,330 | first payout 5,594 |  23,590/yr | losing  0.2%   || 2024-26 days   75 /  151 | paid in 1,332 / 2,664 | first payout 5,213 |  25,884/yr | losing  0.2%
+FTMO 100K present | 2016-23 days  206 /  388 | paid in 1,782 / 3,564 | first payout 3,245 |  10,910/yr | losing  7.5% || 2024-26 days  155 /  312 | paid in 1,188 / 2,376 | first payout 3,932 |  17,597/yr | losing  1.2%
+FTMO 100K any day after 14 | 2016-23 days  186 /  353 | paid in 1,782 / 3,564 | first payout 2,120 |  11,006/yr | losing  6.5% || 2024-26 days  142 /  288 | paid in 1,188 / 2,376 | first payout 2,545 |  17,684/yr | losing  1.5%

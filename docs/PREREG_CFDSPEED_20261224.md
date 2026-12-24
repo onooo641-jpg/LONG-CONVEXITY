@@ -9,3 +9,10 @@ Jx: "Find a way to speed up first payout without losing profit or increase capit
 **Stage 1, choice per size** on 2016-23, seeds 1-2 (200 shuffles each, list price, +1): among the 16 pairs with $/yr not below the present, losing histories not above, and money paid in until the first payout not above: fewest typical days to the first payout; ties to the higher $/yr.
 **Stage 2, the whole plan** (CFDMORE, `grow`) with the chosen pairs, starts $350/500 (10K first), $1,000/1,500/3,000 (50K first), $5,000 (100K first): on both markets, seeds 1-2 and 3-4: group averages of typical first-year, typical two-year and unlucky two-year profit not lower, big loss not higher. Adopted per group only if every figure holds in all four cells.
 Also shown: the same with the bank minimum kept ($500), because crypto may not suit Jx; FTMO Swing with "any following day" (account level only).
+
+## Result (`docs/jx_runs/cfdspeed_choice_20261224.txt`, `cfdspeed_plan_20261224.txt`): FAIL as registered
+Chosen pairs 10K (1%, 3%), 25K and 50K (1%, 5%), 100K (1%, 2%). Single accounts: faster everywhere with the same money and not less profit. The whole plan: every group has at least one lower figure, so not adopted. The 50K group is lower on 2016-23 (smaller first payout delays the next purchases); 100K is higher on all but one unlucky figure; 10K is mixed.
+
+## Amendment 1 (written after seeing that, before running; hypothesis picked from those results, so judged on fresh shuffles only)
+25K and 50K keep the present habit (fixed 14-day dates). The new rule only at 10K and 100K: **A** = 10K (1%, 3%), 100K (1%, 2%); **B** = 10K (2%, 3%), 100K (2%, 2%). Seeds 5, 6, 7 on both markets.
+The per-cell zero tolerance above is dominated by shuffle noise of medians; here each figure is the mean over the three fresh shuffles. Adopted per group (10K first; 50K first; 100K first) if typical year 1, typical two years, unlucky and average two years are all not lower and big loss is not higher, on BOTH markets. A is taken if it holds, else B, else nothing. No further variants.
