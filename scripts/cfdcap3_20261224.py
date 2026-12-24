@@ -41,7 +41,7 @@ def main():
     G["real"], G["nz"] = h, nz
     A.NZ = nz
     A.Q.reset_engine()
-    A.BK, S.CD = {k: v for k, v in A.book().items() if v}, S.cands()
+    A.BK, S.CD = {k: v for k, v in A.book(8).items() if v}, S.cands()
     js = [(n, q, v, .02, .0125, x) for n, vs in ((N1, (8, 12, 16)), (N2, (4, 8))) for v in vs for q in ("16-23", "24-26") for x in (0., 1., 2., 3.)]
     with mp.get_context("fork").Pool(4) as p:
         e = {j[:6]: C.stat(v) for j, v in p.imap_unordered(K.job, [(*j, 200) for j in js])}

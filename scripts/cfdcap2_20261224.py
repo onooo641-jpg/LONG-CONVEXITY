@@ -77,7 +77,7 @@ def main():
     A.NZ = G["nz"]
     A.Q.reset_engine()
     G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
-    A.BK, S.CD = {k: v for k, v in A.book().items() if v}, S.cands()
+    A.BK, S.CD = {k: v for k, v in A.book(8).items() if v}, S.cands()
     js = [(n, q, v, .02, .0125, x) for n, vs in (("WSFunded Ultra 100K", (8, 12, 16)), ("WSFunded Stellar", (8,))) for v in vs for q in ("16-23", "24-26") for x in (0., 1., 2.)]
     with mp.get_context("fork").Pool(4) as p:
         o = {j: r for j, *r in p.imap_unordered(own, js)}

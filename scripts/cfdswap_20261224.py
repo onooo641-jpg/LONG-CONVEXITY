@@ -64,7 +64,7 @@ def main():
     Q.reset_engine()
     G["pro"] = B.pro_engine()
     G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
-    A.BK, CD = A.book(), cands()
+    A.BK, CD = A.book(8), cands()
     with mp.get_context("fork").Pool(4) as p:
         g = dict(p.imap_unordered(job, [(n, "16-23", e, f, 1., 60) for n, c in CD.items() for e in c[3] for f in c[4]]))
         pick = {n: max(((e, f) for e in c[3] for f in c[4]), key=lambda k: g[(n, "16-23", *k, 1., 60)][:, 0].mean()) for n, c in CD.items()}

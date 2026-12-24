@@ -15,14 +15,14 @@ import scripts.cfdfirms4_20261221 as F4
 C, G, X, V, B = Q.C, Q.G, Q.X, Q.V, Q.L.B
 
 
-def book():
-    """name: rules, (challenge, funded) sizing, (challenge, funded) risk, skip news days."""
+def book(wsf=12):
+    """name: rules, (challenge, funded) sizing, (challenge, funded) risk, skip news days. wsf = WSFunded position cap (8 until CFDSWAP Part 2, 24 Dec)."""
     f, a = X.table(), Q.accounts()
     b = {n: v for d in F4.BATCH.values() for n, v in d.items()}
     prime = dict(size=1e5, fee=812., evals=[X.ev(.08, .04, .10), X.ev(.06, .04, .10)], funded={**X.fu(.04, .10, ("every", 14), split=.8), "min_pd": 3}, reset={"fund": 1624.})
     row = lambda k, er, rf: (a[k][0], a[k][1], (er, rf), a[k][4])
     o = {"Finotive 1-Phase Pro 100K": None, "Venus 1-Step 100K": row("Venus", .01, .01), "Finotive 1-Phase 100K": row("Finotive 1-Phase", .02, .01),
-         "Blueberry Prime 2-Step 100K": (prime, (8, 8), (.02, .0125), False), "WSFunded Ultra 100K": row("WSFunded Ultra", .02, .0125),
+         "Blueberry Prime 2-Step 100K": (prime, (8, 8), (.02, .0125), False), "WSFunded Ultra 100K": (a["WSFunded Ultra"][0], (wsf, wsf), (.02, .0125), False),
          "FundingPips 1-Step Flex 100K": row("FundingPips Flex", .015, .009), "BrightFunded Bright 100K": row("BrightFunded", .015, .0125),
          "FXIFY Pay Later 200K": row("FXIFY Pay Later 200K", .015, .005),
          "Blueberry Flex 1-Step 100K": ({**a["Blueberry Flex"][0], "reset": {"fund": 1670.}}, (8, 8), (.0075, .0075), True),

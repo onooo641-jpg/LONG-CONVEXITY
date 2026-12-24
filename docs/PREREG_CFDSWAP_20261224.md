@@ -62,3 +62,9 @@ Corrected to that: all 24 cells within 0.5% (`docs/jx_runs/cfdcap2_20261224.txt`
 WSFunded bans trades under 60 seconds, so the bot acts on no stop or target in the first minute. That was never in this engine, and a first-minute move beyond the stop costs more at a bigger cap.
 Test: the same WSFunded cells with the hold (2024-26: tick rows with h2 = 1; 2016-23: 1-minute bars, exit at the first bar's close if it is beyond the stop or target), caps 8, 12, 16 (Ultra) and 4, 8 (Stellar), risks 2% / 1.25%.
 Adopt the bigger Ultra cap only if, all with the hold, it is at least 10% above 8x in both pools at +1 and on 2024-26 at +2, not below at +3, cash at most 1.5x. **If both 12x and 16x pass, 12x is adopted** although 16x earns more: it uses 60% of the margin instead of 80%.
+
+**Hold result (`docs/jx_runs/cfdcap3_20261224.txt`, repeat identical):** 12x 47,540 / 43,657 / 37,789 / 34,120 (+0 to +3), 1.45x / 1.46x / 1.49x of 8x, 2016-23 1.20x, cash 1.17x; 16x 1.58x. Both pass; second replay within 0.5%.
+
+## Check before adopting (24 Dec, written before running): "minimum profitable days: 4"
+The home page's plan box says 4 minimum *profitable* days; the help pages say 4 trading days per phase. Price the worse readings with the hold: (a) 4 days of at least 0.5% profit in each challenge phase, (b) the same plus 4 such days for every payout.
+Under each, 12x must still be at least 10% above 8x at +1 in both pools, or the cap stays at 8x.

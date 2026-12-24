@@ -1,0 +1,8 @@
+setting ('OD', 575) 0.125 8
+days changed by the hold: 171 of 2990; loss beyond 1.5x the stop: 25 (without the hold 1); average result in stops 0.1800 against 0.1820
+with the hold: account, cap | 2024-26 +0 / +1 / +2 / +3 | losing | cash typical/bad (+1) | 2016-23 +0 / +1 / +2 / +3 | against Ultra 8x (+1 new, +2 new, +1 old, +3 new; cash) | second replay +1 new / old
+  WSFunded Ultra 100K   8x | 33,943 / 30,160 / 25,873 / 22,881 | 1.5% | 4,761/7,935 | 31,948 / 24,028 / 17,804 / 12,649 | 1.00x 1.00x 1.00x 1.00x cash 1.00x - | +0.1% / +0.3%
+  WSFunded Ultra 100K  12x | 47,540 / 43,657 / 37,789 / 34,120 | 0.0% | 5,562/9,522 | 39,222 / 28,720 / 21,391 / 14,528 | 1.45x 1.46x 1.20x 1.49x cash 1.17x BETTER | +0.5% / +0.2%
+  WSFunded Ultra 100K  16x | 51,619 / 47,668 / 42,498 / 36,611 | 0.0% | 5,819/9,188 | 42,219 / 31,389 / 22,737 / 15,339 | 1.58x 1.64x 1.31x 1.60x cash 1.22x BETTER | +0.5% / +0.3%
+  WSFunded Stellar      4x | 14,081 / 11,936 / 9,954 / 8,182 | 5.5% | 2,636/3,954 | 16,448 / 11,031 / 7,034 / 3,758 | 0.40x 0.38x 0.46x 0.36x cash 0.55x - | +0.4% / +0.1%
+  WSFunded Stellar      8x | 38,168 / 33,875 / 30,189 / 26,616 | 0.5% | 4,613/7,908 | 35,496 / 25,792 / 18,559 / 12,839 | 1.12x 1.17x 1.07x 1.16x cash 0.97x - | +0.4% / +0.1%
