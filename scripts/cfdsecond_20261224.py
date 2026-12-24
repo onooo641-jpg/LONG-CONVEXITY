@@ -18,6 +18,8 @@ VAR = {"base": (B, None, True), "F2": (("fpips", *B), None, True), "F3": (("fpip
        "F2late": (("fpips", "fxify", "fpips", "fin1", "flex"), None, True), "F2only": (("fpips", "fpips", "fin1", "flex"), None, True),
        "Venus pays": (("fpips", "venus", *B[1:]), None, True), "Venus refuses": (("fpips", "venus", *B[1:]), None, False)}
 VAR |= {n + " cap25": (VAR[n][0], 25000., True) for n in ("base", "F2", "F3", "F2late", "F2only")}
+if os.environ.get("SECOND") == "CAPS":                                    # addendum F2
+    VAR = {n + (f" cap{c}" if c else ""): (VAR[n][0], c * 1000. if c else None, True) for c in (0, 10, 25, 50, 100) for n in ("base", "F2")}
 
 
 class Lives(E.Lives):
@@ -146,7 +148,7 @@ def main():
     with mp.get_context("fork").Pool(4) as p:
         for q in os.environ.get("SECOND_POOL", "16-23,24-26").split(","):
             a = np.array([v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])], float)
-            np.save(f"data/cache/cfdsecond_{q}_{seed or 1}.npy", a)
+            np.save(f"data/cache/cfdsecond{os.environ.get('SECOND', '')}_{q}_{seed or 1}.npy", a)
             b, y, z = np.mean(a[:, :, :, 1] < -.5 * np.array(E.STARTS), axis=0), np.median(a[:, :, :, 0], axis=0), np.median(a[:, :, :, 1], axis=0)
             E.show(f"{q}, +1, seed {seed or 1}", list(VAR), (b, y, z))
 
