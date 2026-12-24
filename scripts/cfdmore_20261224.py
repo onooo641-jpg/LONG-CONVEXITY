@@ -20,7 +20,7 @@ if os.environ.get("MORE_FRESH"):                                          # adde
     PL = [("T0", 0., None), ("T3", 2000., None), ("T3", 2000., (1e4, True)), ("T3", 2000., (2e4, True)), ("T0", 0., (2e4, True))]
 
 
-def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False):
+def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
     """first = CFDLESS rule for the purchases before the first payout: (n, 100K whenever it fits, FXIFY ticket)."""
     s2, gate, more = plan
     by = first if callable(first) else None                                # CFDFIVE: cash -> first size
@@ -34,7 +34,7 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False):
 
     def buy(k, z, d):
         nonlocal cash
-        fee, act = W.F[k][1][z]
+        fee, act = W.F[k][1].get(z) or (retry[1][z], 0)
         ev, lost = lv.get(k, z, d)
         cash -= fee
         paid = dt.date(2000, 1, 1)
@@ -54,6 +54,11 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False):
         if s2 in T.STEP and cash < 1e4:
             if k == "fpips":
                 z = T.size(k, cash / T.STEP[s2], 100 if cash >= 5000 or free else 50)
+                if z is None and retry and not (op if retry[0] == "none" else own):      # CFDRETRY: never sit on cash with nothing open
+                    z = next((y for y, c in retry[1].items() if c <= cash - owed()), None)     # {size: price}, dearest first
+                    if z:
+                        buy(k, z, d)
+                        return True
             elif k == "fxify":
                 z = max([y for y, c in T.ACT.items() if c <= (cash - 5) / 3], default=None)
         if z is None or own and not (s2 in T.STEP and k == "fpips" and len(own) == 1 and z > own[0]):

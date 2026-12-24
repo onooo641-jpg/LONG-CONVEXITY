@@ -9,3 +9,8 @@ Known at each purchase: own cash, open accounts, payouts received.
 **Q1, better at the same start.** Choice on 2016-23 seeds 1-2 per start: among rules with big loss not above the reference and the $10,000 share not below, the highest $10,000 share (ties: lower big loss). Pass in each of three confirmation cells (2024-26 seeds 1-2; fresh seeds 5-6 on both markets): $10,000 share, both medians not lower, big loss not higher.
 **Q2, less capital.** The chosen rule at start S against the reference at the next higher start (150 to 250, 200 to 250, 250 to 350, 350 to 500, 500 to 750): pass if in all three cells the $10,000 share and both medians are not lower, and the big loss (share AND in dollars, because half of a smaller start is less) not higher.
 A pass is checked with the 5K at $75 (the price is unverified), at +3 points, and repeated once.
+
+## Result (`docs/jx_runs/cfdfive_20261224.txt`)
+- **Q1 PASS at $150 and $200 starts** (5K first): $10,000 share 21 / 28 / 20 / 33% -> 21 / 36 / 22 / 38% ($150), 21 / 29 / 20 / 35% -> 30 / 44 / 32 / 43% ($200); big loss about halved or better. $250 and $750 FAIL on a tie or a small miss; $350 and $500: nothing qualifies (stay with the 10K).
+- **Q2 (less capital, nothing worse) FAIL** everywhere.
+- Side finding: after a first payout the cash / 3 step refuses every account while cash is below $333, also when nothing is open. 21-28% of histories from $250-750 end with nothing open and $111 or more in hand (median about $210). Tested next: docs/PREREG_CFDRETRY_20261224.md.

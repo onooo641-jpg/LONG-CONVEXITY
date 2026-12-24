@@ -1,0 +1,85 @@
+
+$150
+  2016-23 10K first    $10K+  21% | big loss 62.5% | year 1    -111 | two years     -111 | mean   33,463 | unlucky    -111
+  2016-23 always 5K    $10K+  21% | big loss 41.5% | year 1       7 | two years        0 | mean   31,616 | unlucky    -132
+  2016-23 5K < $222    $10K+  21% | big loss 41.5% | year 1       7 | two years        0 | mean   31,616 | unlucky    -132
+  2016-23 5K < $333    $10K+  21% | big loss 41.5% | year 1       7 | two years        0 | mean   31,616 | unlucky    -132
+  2016-23 5K < $444    $10K+  21% | big loss 41.5% | year 1       7 | two years        0 | mean   31,616 | unlucky    -132
+  CHOSEN 1000000000.0
+    2024-26 seeds 1-2  10K $10K+  28% | big loss 57.8% | year 1    -111 | two years     -111 | mean   54,778 | unlucky    -111
+                       new $10K+  36% | big loss 29.0% | year 1      26 | two years       23 | mean   61,419 | unlucky    -132 ok
+                 ref $250 $10K+  50% | big loss 30.2% | year 1     166 | two years    5,663 | mean   95,700 | unlucky    -222 NOT ok
+    2016-23 fresh      10K $10K+  20% | big loss 61.5% | year 1    -111 | two years     -111 | mean   33,185 | unlucky    -111
+                       new $10K+  22% | big loss 38.2% | year 1       8 | two years        7 | mean   37,268 | unlucky    -132 ok
+                 ref $250 $10K+  32% | big loss 40.2% | year 1     -25 | two years      -32 | mean   57,887 | unlucky    -222 NOT ok
+    2024-26 fresh      10K $10K+  33% | big loss 54.5% | year 1    -111 | two years     -111 | mean   70,593 | unlucky    -111
+                       new $10K+  38% | big loss 28.0% | year 1      32 | two years       31 | mean   71,008 | unlucky    -132 ok
+                 ref $250 $10K+  53% | big loss 29.2% | year 1     446 | two years   17,101 | mean  104,417 | unlucky    -222 NOT ok
+  -> Q1 PASS, Q2 ($150 instead of $250) FAIL
+
+$200
+  2016-23 10K first    $10K+  21% | big loss 62.7% | year 1    -111 | two years     -111 | mean   31,999 | unlucky    -111
+  2016-23 always 5K    $10K+  30% | big loss 25.2% | year 1     -17 | two years      -25 | mean   44,368 | unlucky    -198
+  2016-23 5K < $222    $10K+  30% | big loss 25.2% | year 1     -17 | two years      -25 | mean   44,368 | unlucky    -198
+  2016-23 5K < $333    $10K+  30% | big loss 25.2% | year 1     -17 | two years      -25 | mean   44,368 | unlucky    -198
+  2016-23 5K < $444    $10K+  30% | big loss 25.2% | year 1     -17 | two years      -25 | mean   44,368 | unlucky    -198
+  CHOSEN 1000000000.0
+    2024-26 seeds 1-2  10K $10K+  29% | big loss 57.5% | year 1    -111 | two years     -111 | mean   56,002 | unlucky    -111
+                       new $10K+  44% | big loss 17.8% | year 1      72 | two years       46 | mean   72,703 | unlucky     -67 ok
+                 ref $250 $10K+  50% | big loss 30.2% | year 1     166 | two years    5,663 | mean   95,700 | unlucky    -222 NOT ok
+    2016-23 fresh      10K $10K+  20% | big loss 61.5% | year 1    -111 | two years     -111 | mean   35,211 | unlucky    -111
+                       new $10K+  32% | big loss 22.8% | year 1     -12 | two years      -19 | mean   52,371 | unlucky    -174 ok
+                 ref $250 $10K+  32% | big loss 40.2% | year 1     -25 | two years      -32 | mean   57,887 | unlucky    -222 ok
+    2024-26 fresh      10K $10K+  35% | big loss 54.8% | year 1    -111 | two years     -111 | mean   74,087 | unlucky    -111
+                       new $10K+  43% | big loss 17.0% | year 1     110 | two years       -3 | mean   82,078 | unlucky     -68 ok
+                 ref $250 $10K+  53% | big loss 29.2% | year 1     446 | two years   17,101 | mean  104,417 | unlucky    -222 NOT ok
+  -> Q1 PASS, Q2 ($200 instead of $250) FAIL
+
+$250
+  2016-23 10K first    $10K+  34% | big loss 42.8% | year 1     -43 | two years      -56 | mean   51,092 | unlucky    -222
+  2016-23 always 5K    $10K+  34% | big loss 25.2% | year 1     -62 | two years      -71 | mean   49,475 | unlucky    -198
+  2016-23 5K < $222    $10K+  38% | big loss 27.8% | year 1     -60 | two years      -71 | mean   55,726 | unlucky    -243
+  2016-23 5K < $333    $10K+  34% | big loss 25.2% | year 1     -62 | two years      -71 | mean   49,475 | unlucky    -198
+  2016-23 5K < $444    $10K+  34% | big loss 25.2% | year 1     -62 | two years      -71 | mean   49,475 | unlucky    -198
+  CHOSEN 222.0
+    2024-26 seeds 1-2  10K $10K+  50% | big loss 30.2% | year 1     166 | two years    5,663 | mean   95,700 | unlucky    -222
+                       new $10K+  54% | big loss 19.2% | year 1     296 | two years   19,132 | mean   93,618 | unlucky    -119 ok
+                 ref $350 $10K+  63% | big loss 19.0% | year 1   1,192 | two years   45,821 | mean  124,243 | unlucky    -163 NOT ok
+    2016-23 fresh      10K $10K+  32% | big loss 40.2% | year 1     -25 | two years      -32 | mean   57,887 | unlucky    -222
+                       new $10K+  38% | big loss 24.8% | year 1       7 | two years      -56 | mean   65,347 | unlucky    -227 NOT ok
+                 ref $350 $10K+  48% | big loss 27.0% | year 1     272 | two years    2,394 | mean   86,923 | unlucky    -333 NOT ok
+    2024-26 fresh      10K $10K+  53% | big loss 29.2% | year 1     446 | two years   17,101 | mean  104,417 | unlucky    -222
+                       new $10K+  53% | big loss 18.2% | year 1     409 | two years   18,472 | mean  104,380 | unlucky    -115 NOT ok
+                 ref $350 $10K+  63% | big loss 18.8% | year 1   1,222 | two years   58,218 | mean  126,520 | unlucky    -162 NOT ok
+  -> Q1 FAIL, Q2 ($250 instead of $350) FAIL
+
+$350
+  2016-23 10K first    $10K+  44% | big loss 30.0% | year 1     166 | two years      414 | mean   71,251 | unlucky    -333
+  2016-23 always 5K    $10K+  39% | big loss 35.8% | year 1     -11 | two years     -155 | mean   56,692 | unlucky    -192
+  2016-23 5K < $222    $10K+  44% | big loss 39.2% | year 1      94 | two years      438 | mean   68,677 | unlucky    -288
+  2016-23 5K < $333    $10K+  43% | big loss 37.5% | year 1      79 | two years       23 | mean   64,808 | unlucky    -214
+  2016-23 5K < $444    $10K+  39% | big loss 35.8% | year 1     -11 | two years     -155 | mean   56,692 | unlucky    -192
+  nothing qualifies
+
+$500
+  2016-23 10K first    $10K+  52% | big loss 39.0% | year 1     369 | two years   11,632 | mean   80,121 | unlucky    -331
+  2016-23 always 5K    $10K+  50% | big loss 41.2% | year 1     101 | two years   13,157 | mean   73,444 | unlucky    -338
+  2016-23 5K < $222    $10K+  52% | big loss 39.2% | year 1     326 | two years   13,328 | mean   80,539 | unlucky    -345
+  2016-23 5K < $333    $10K+  51% | big loss 39.5% | year 1     308 | two years   13,328 | mean   79,468 | unlucky    -337
+  2016-23 5K < $444    $10K+  51% | big loss 39.8% | year 1     171 | two years   13,173 | mean   76,542 | unlucky    -335
+  nothing qualifies
+
+$750
+  2016-23 10K first    $10K+  61% | big loss 32.0% | year 1     782 | two years   28,489 | mean   98,278 | unlucky    -534
+  2016-23 always 5K    $10K+  55% | big loss 33.2% | year 1     336 | two years   17,276 | mean   85,245 | unlucky    -578
+  2016-23 5K < $222    $10K+  61% | big loss 30.0% | year 1     776 | two years   28,489 | mean   96,689 | unlucky    -579
+  2016-23 5K < $333    $10K+  61% | big loss 29.5% | year 1     860 | two years   27,752 | mean   96,869 | unlucky    -578
+  2016-23 5K < $444    $10K+  60% | big loss 31.0% | year 1     676 | two years   25,839 | mean   95,250 | unlucky    -578
+  CHOSEN 333.0
+    2024-26 seeds 1-2  10K $10K+  77% | big loss 18.2% | year 1   6,451 | two years  111,042 | mean  164,254 | unlucky     521
+                       new $10K+  77% | big loss 17.5% | year 1   6,935 | two years  116,052 | mean  164,948 | unlucky   2,295 NOT ok
+    2016-23 fresh      10K $10K+  63% | big loss 28.2% | year 1   1,963 | two years   36,406 | mean  113,887 | unlucky    -526
+                       new $10K+  65% | big loss 24.2% | year 1   1,617 | two years   37,667 | mean  116,682 | unlucky    -565 NOT ok
+    2024-26 fresh      10K $10K+  79% | big loss 15.0% | year 1   9,818 | two years  122,861 | mean  166,517 | unlucky   5,579
+                       new $10K+  81% | big loss 12.5% | year 1  10,102 | two years  122,224 | mean  165,712 | unlucky  14,132 NOT ok
+  -> Q1 FAIL

@@ -81,6 +81,54 @@ def report():
         print(f"  -> Q1 {'PASS' if q1 else 'FAIL'}" + (f", Q2 (${c:.0f} instead of ${UP[c]:.0f}) {'PASS' if q2 else 'FAIL'}" if c in UP else ""))
 
 
+RST = (150., 200., 250., 350., 500., 750., 1000., 1500., 3000.)
+RTR = (None, *((w, {z: S5[z][0] for z in zs}) for w in ("none", "fp") for zs in ((10,), (10, 5))))
+
+
+def rjob(j):
+    """CFDRETRY: buy again when the cash / 3 step has left nothing open"""
+    q, h = j
+    book(True)
+    lv, lu = X.Lives(q, h, XP, {5: (.01, .03), 10: (.01, .03)}), PR.Lucid(G["paths"][q][h])
+    lv.get("fpips", 5, lv.days[0])                                        # rules of the 5K are read while the book holds it
+    o = []
+    for v in RTR:
+        o.append([])
+        for c in RST:
+            low = c < 222
+            book(low)                                                     # elsewhere the 5K exists only as a retry, never in the cash / 3 step
+            o[-1].append(M.grow(lv, lu, c, PLAN, None, by(1e9) if low else None, True, v))
+    return j, o
+
+
+def retry():
+    ld = lambda q, ss: np.concatenate([np.load(FILE.format("R" + TAG, q, s)) for s in ss if os.path.exists(FILE.format("R" + TAG, q, s))])
+
+    def fg(a):
+        y1, y2 = a[..., 0], a[..., 1]
+        return np.array([(y2 >= 1e4).mean(0) * 100, (y2 < -.5 * np.array(RST)).mean(0) * 100, np.median(y1, 0), np.median(y2, 0), y2.mean(0), np.percentile(y2, 20, axis=0)])
+    f = fg(ld("16-23", (1, 2)))
+    for v, x in enumerate(RTR):
+        print(f"{str(x):22s} 2016-23 $10K+ share by start " + " ".join(f"{a:3.0f}" for a in f[0, v]) + " | big loss " + " ".join(f"{a:3.0f}" for a in f[1, v]) + f" | mean share $200-750 {f[0, v, 1:6].mean():.1f}")
+    r = int(np.argmax(f[0, :, 1:6].mean(1)))
+    r = int(os.environ.get("FIVE_RULE", r))
+    print("CHOSEN", RTR[r])
+    cells = [("2016-23", fg(ld("16-23", (5, 6, 7, 8)))), ("2024-26", fg(ld("24-26", (1, 2, 5, 6, 7, 8))))]
+    for i, c in enumerate(RST):
+        ok = ok2 = True
+        print(f"\n${c:,.0f}")
+        for n, g in cells:
+            a, b = g[:, 0, i], g[:, r, i]
+            k = (b[[0, 2, 3, 4]] >= a[[0, 2, 3, 4]] - 1e-9).all() and b[1] <= a[1] + 1.
+            ok &= k
+            print(f"  {n} now {fmt(a)}\n          new {fmt(b)} {'ok' if k else 'NOT ok'}")
+            if c in UP:
+                u = g[:, 0, RST.index(UP[c])]
+                k = (b[[0, 2, 3]] >= u[[0, 2, 3]] - 1e-9).all() and b[1] <= u[1] + 1e-9
+                ok2 &= k
+        print("  ->", "PASS" if ok else "FAIL", f"| in place of ${UP[c]:.0f}: {'PASS' if ok2 else 'FAIL'}" if c in UP else "")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -95,11 +143,11 @@ def main():
     np.random.default_rng = old
     n = int(os.environ.get("FIVE_N", "200"))
     with mp.get_context("fork").Pool(4) as p:
-        r = np.array([v for _, v in sorted(p.imap_unordered(job, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
+        r = np.array([v for _, v in sorted(p.imap_unordered(rjob if os.environ.get("FIVE") == "R" else job, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
     if n == 200:
-        np.save(FILE.format(TAG, q, seed), r)
+        np.save(FILE.format(("R" if os.environ.get("FIVE") == "R" else "") + TAG, q, seed), r)
     print("saved", r.shape)
 
 
 if __name__ == "__main__":
-    {"report": report}.get(os.environ.get("FIVE"), main)()
+    {"report": report, "retry": retry}.get(os.environ.get("FIVE"), main)()
