@@ -1,0 +1,19 @@
+base: v2 start, head 74447881
+base: loaded 64837 cached positions
+base: recalibrated 965 cached positions
+base: positions ready: 64837 users, 18075 with debt
+base: reopened 283 recorded unhealthy episodes
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74448603, head 74448318'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449183, head 74449175'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449260, head 74449191'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449390, head 74449361'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449390, head 74449361'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449390, head 74449370'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449390, head 74449376'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449468, head 74449391'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449419, head 74449415'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449547, head 74449504'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74449593, head 74449504'}
+base: head 74449821 cycles 38 debtors 18075 cand 328 last_cycle 14100 ms rpc ok/err 434/26
+base: head 74451361 cycles 81 debtors 18076 cand 327 last_cycle 22979 ms rpc ok/err 781/50
+base: head 74452951 cycles 124 debtors 18076 cand 327 last_cycle 4164 ms rpc ok/err 1124/71
