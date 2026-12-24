@@ -23,6 +23,8 @@ if os.environ.get("MORE_FRESH"):                                          # adde
 def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False):
     """first = CFDLESS rule for the purchases before the first payout: (n, 100K whenever it fits, FXIFY ticket)."""
     s2, gate, more = plan
+    by = first if callable(first) else None                                # CFDFIVE: cash -> first size
+    first = None if by else first
     free, low = first is not None and first[1], cash0
     z0, t0 = E.first_size(cash0), dt.date.fromisoformat(C.LO)
     cash, op, due, npay, y1, slots, bill, got = cash0, [], [], 0, None, [], None, {}
@@ -104,6 +106,8 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False):
         if not npay:
             if not any(a[0] == "fpips" for a in op):
                 z = T.size("fpips", cash - owed(), z0)
+                if by:
+                    z = by(cash - owed())
                 if first and z:
                     z = T.size("fpips", (cash - owed()) / first[0], 100 if cash >= 5000 or free else 50) or 10
                 if z:

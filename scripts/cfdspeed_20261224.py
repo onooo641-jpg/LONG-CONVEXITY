@@ -64,7 +64,7 @@ def engine():
 
 def setrule(R, k, z, v):
     if k == "fpips" and z < 100:
-        R["funded"]["coast"] = .05 if z == 10 else .03
+        R["funded"]["coast"] = .05 if z <= 10 else .03
     if v is not None:
         R["funded"].update(sticky=True, m1=v[0], min_pay=v[1])
     return R

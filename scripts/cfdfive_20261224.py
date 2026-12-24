@@ -1,0 +1,105 @@
+"""CFDFIVE (docs/PREREG_CFDFIVE_20261224.md): a FundingPips 5K as the first step of the whole plan.
+
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv LEAN_SEED=1 FIVE_POOL=16-23 uv run python -u -m scripts.cfdfive_20261224   (then FIVE=report)
+FIVE_FEE = other price of the 5K; FIVE_X = spread points
+"""
+import multiprocessing as mp
+import os
+
+import numpy as np
+
+import scripts.cfdspeed_20261224 as X
+
+M, W, C, G, A, PR = X.M, X.W, X.C, X.G, X.A, X.PR
+STARTS = (150., 200., 250., 350., 500., 750.)
+PLAN = ("T3", 2000., (2e4, True))
+RULES = (None, 1e9, 222., 333., 444.)                                      # 5K while cash is below this; None = reference
+UP = {150.: 250., 200.: 250., 250.: 350., 350.: 500., 500.: 750.}
+FEE, XP = float(os.environ.get("FIVE_FEE", "66")), float(os.environ.get("FIVE_X", "1"))
+TAG = ("" if FEE == 66 else f"f{FEE:.0f}") + ("" if XP == 1 else f"x{XP:.0f}")
+FILE = "data/cache/cfdfive{}_{}_{}.npy"
+S10 = dict(W.F["fpips"][1])
+S5 = {5: (FEE, 0), **S10}
+
+
+def book(five):
+    W.F["fpips"] = (W.F["fpips"][0], S5 if five else S10, W.F["fpips"][2])
+
+
+def by(x):
+    return lambda c: 5 if FEE <= c < x or FEE <= c < S10[10][0] else 10 if c >= S10[10][0] else None
+
+
+def job(j):
+    q, h = j
+    book(True)
+    lv, lu = X.Lives(q, h, XP, {5: (.01, .03), 10: (.01, .03)}), PR.Lucid(G["paths"][q][h])
+    o = []
+    for x in RULES:
+        book(x is not None)
+        o.append([M.grow(lv, lu, c, PLAN, None, None if x is None else by(x), True) for c in STARTS])
+    return j, o
+
+
+def figs(q, seeds, tag=TAG):
+    """rule, start -> $10K share, big loss share, median year 1, median two years, mean two years, unlucky two years"""
+    a = np.concatenate([np.load(FILE.format(tag, q, s)) for s in seeds])
+    y1, y2 = a[..., 0], a[..., 1]
+    return np.array([(y2 >= 1e4).mean(0) * 100, (y2 < -.5 * np.array(STARTS)).mean(0) * 100, np.median(y1, 0), np.median(y2, 0), y2.mean(0), np.percentile(y2, 20, axis=0)])
+
+
+def fmt(v):
+    return "$10K+ {:3.0f}% | big loss {:4.1f}% | year 1 {:>7,.0f} | two years {:>8,.0f} | mean {:>8,.0f} | unlucky {:>7,.0f}".format(*v)
+
+
+def report():
+    f = figs("16-23", (1, 2))
+    cells = [("2024-26 seeds 1-2", "24-26", (1, 2)), ("2016-23 fresh", "16-23", (5, 6)), ("2024-26 fresh", "24-26", (5, 6))]
+    cells = [c for c in cells if all(os.path.exists(FILE.format(TAG, c[1], s)) for s in c[2])]
+    for i, c in enumerate(STARTS):
+        print(f"\n${c:,.0f}")
+        for r, x in enumerate(RULES):
+            print(f"  2016-23 {'10K first' if x is None else 'always 5K' if x > 1e6 else f'5K < ${x:.0f}':12s} {fmt(f[:, r, i])}")
+        ok = [r for r in range(1, len(RULES)) if f[1, r, i] <= f[1, 0, i] + 1e-9 and f[0, r, i] >= f[0, 0, i] - 1e-9]
+        if not ok:
+            print("  nothing qualifies")
+            continue
+        r = max(ok, key=lambda r: (f[0, r, i], -f[1, r, i]))
+        print("  CHOSEN", RULES[r])
+        q1 = q2 = True
+        for n, q, ss in cells:
+            g = figs(q, ss)
+            a, b = g[:, 0, i], g[:, r, i]
+            k1 = (b[[0, 2, 3]] >= a[[0, 2, 3]] - 1e-9).all() and b[1] <= a[1] + 1e-9
+            q1 &= k1
+            print(f"    {n:18s} 10K {fmt(a)}\n{'':>23s}new {fmt(b)} {'ok' if k1 else 'NOT ok'}")
+            if c in UP:
+                u = g[:, 0, STARTS.index(UP[c])]
+                k2 = (b[[0, 2, 3]] >= u[[0, 2, 3]] - 1e-9).all() and b[1] <= u[1] + 1e-9
+                q2 &= k2
+                print(f"{'':>17s}ref ${UP[c]:.0f} {fmt(u)} {'ok' if k2 else 'NOT ok'}")
+        print(f"  -> Q1 {'PASS' if q1 else 'FAIL'}" + (f", Q2 (${c:.0f} instead of ${UP[c]:.0f}) {'PASS' if q2 else 'FAIL'}" if c in UP else ""))
+
+
+def main():
+    C.setup()
+    W.NZ = A.NZ = G["nz"]
+    X.engine()
+    G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
+    W.BK = A.book()
+    PR.zbook()
+    seed, q = int(os.environ["LEAN_SEED"]), os.environ["FIVE_POOL"]
+    old = np.random.default_rng
+    np.random.default_rng = lambda s=None: old(seed)
+    C.lay_paths()
+    np.random.default_rng = old
+    n = int(os.environ.get("FIVE_N", "200"))
+    with mp.get_context("fork").Pool(4) as p:
+        r = np.array([v for _, v in sorted(p.imap_unordered(job, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
+    if n == 200:
+        np.save(FILE.format(TAG, q, seed), r)
+    print("saved", r.shape)
+
+
+if __name__ == "__main__":
+    {"report": report}.get(os.environ.get("FIVE"), main)()
