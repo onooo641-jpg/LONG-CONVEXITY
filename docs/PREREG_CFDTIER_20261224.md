@@ -17,3 +17,13 @@ Known in time: price, stop width and account size, all before the entry.
 - **Two stresses, which must not turn the gain into a loss (new arm at least equal to today's under the same stress, average of both markets):** (a) the 1% strike rule applied to our Bi-Weekly accounts as well (split 80% -> 40% -> 20% -> closed; written only for On Demand, unclear for Bi-Weekly); (b) 1% of stops lose 2.5 times the stop.
 - Other sizes are adopted one by one on the same rule.
 - Still open after a pass: the lot step and the tier margin in the live terminal (visible in the trial / first funded account). If the broker allows less, the bot's own margin check trades smaller, so today's figures are the floor.
+
+## Result of the first run (seeds 1, 5, 6): FAIL on the strict rule
+$10K, 66% edge, 2016-23 / 2024-26. Today 5x: $1,930 / $1,783. Tiers at 0.9%: +41% / +52%, but only -1% / +15% if strikes apply. Tiers at 0.8%: +22% / +33%; strikes +39% / +51%; bad stops +26% / +58%. The 0.8% arm fails two checks in 2016-23 only: fees to a payout in 95% $539 -> $616, paid within $750 98.5% -> 98.2%. $25K and $50K fail the same kind of check; $100K gains under 10%.
+
+## Addendum B (written after seeing the above, before running): bigger only after the first payout
+A hand-picked follow-up, so it is judged on **fresh shuffles only (seeds 7, 8, 9, 10)**.
+- **Rule:** every funded trade before the first payout ever received uses today's setting (0.9%, 5x). Every funded trade entered after that payout uses 0.8% with the tiered cap. The switch is known at the time: the payout has arrived.
+- Up to the first payout the account is identical trade by trade, so days, fees before it and its size cannot change (the script asserts this).
+- **PASS per size (5K, 10K, 25K, 50K), both markets:** profit a year at least 10% higher at the 66% edge and higher at the full edge; typical out-of-pocket not higher; typical first year not lower; share in the red after year one not higher; both stresses (average of the two markets) at least today's.
+- Shown for context, no verdict: 0.8% from the first funded day.
