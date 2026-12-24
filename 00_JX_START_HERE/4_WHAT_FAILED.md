@@ -137,4 +137,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Later accounts trading at 09:45 instead of 09:35 New York | 24 Dec 2026 | Best in 2016-23, but halves the first-year profit in 2024-26 |
 | PipFarm Pay with Profits $100K as the first account | 24 Dec 2026 | Cheap to enter, but about 160 days to the first payout. Loses a $1,000 start in 48% of histories instead of 32% |
 | Goat Pay Later $100K | 24 Dec 2026 | $9,000-10,200/yr on $5,000 cash. Too little for the cash |
-| WSFunded at half price as the first account, starting with $1,500 or more | 24 Dec 2026 | No better: 1-14% less first-year profit in 2024-26. It only helps smaller starts |
+| WSFunded at half price as the first account, starting with $1,500 or more | 24 Dec 2026 | No better: 4-18% less first-year profit in 2024-26 at $1,500 to $5,000. It only helps smaller starts |
