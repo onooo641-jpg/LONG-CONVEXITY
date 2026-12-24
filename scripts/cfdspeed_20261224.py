@@ -210,7 +210,7 @@ def fjob(j):
             risk = (x, risk[1])
         if k == "wsf":
             lev = (x, x)
-    tf, te = W.frames(k, R, lev, risk, 1.)
+    tf, te = W.frames(k, R, lev, risk, float(os.environ.get("SPEED_X", "1")))
     sk, u, o = G["skip"] if skip else None, 10 / W.FULL[k], []
     yrs = (np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25
     for p in G["paths"][q]:
@@ -222,9 +222,10 @@ def fjob(j):
 
 
 def five():
-    ld = lambda q, ss: np.concatenate([np.load(FILE.format("t", q, s)) for s in ss], 1)
+    TX = "t" + os.environ.get("SPEED_X", "")
+    ld = lambda q, ss: np.concatenate([np.load(FILE.format(TX, q, s)) for s in ss], 1)
     a, conf = ld("16-23", (1, 2)), None
-    if os.path.exists(FILE.format("t", "24-26", 6)):
+    if os.path.exists(FILE.format(TX, "24-26", 6)):
         conf = [("2024-26 seeds 1-2", ld("24-26", (1, 2))), ("2016-23 fresh", ld("16-23", (5, 6))), ("2024-26 fresh", ld("24-26", (5, 6)))]
     for k in T5:
         ix = [i for i, j in enumerate(J5) if j[0] == k]
@@ -280,7 +281,7 @@ def main():
             d = dict(p.imap_unordered(ajob, [(*j, q) for j in AJ]))
             r = np.array([d[(*j, q)] for j in AJ])
     if n == 200:
-        np.save(FILE.format("p" if plan else "t" if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
+        np.save(FILE.format("p" if plan else "t" + os.environ.get("SPEED_X", "") if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
     print("saved", r.shape)
 
 

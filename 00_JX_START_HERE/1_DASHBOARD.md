@@ -63,7 +63,25 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## Can the first payout come sooner? (24 Dec, latest)
+## Faster first payout at the five cheapest $10K accounts (24 Dec, latest)
+
+Judged one account at a time, average of both markets and four test runs, spreads 1 point worse.
+
+| Account | Typical days now | New | Profit per year, one account | Money paid in, typical | First payout | Verdict |
+|---|---|---|---|---|---|---|
+| **FundingPips 1-Step Flex** | 76 | **53** | $2,230 to $2,320 | same ($222) | $520 to $340 | **Passes** |
+| **FTMO 2-Step Swing** | 188 | **130** | $1,270 to $1,450 | same ($245) | $390 to $310 | **Passes** |
+| Blueberry Flex 1-Step | 171 | 154 | $1,190 to $1,220 | same ($233) | $330 to $250 | Small gain, nothing worse |
+| WSFunded Ultra ⚠ | 102 | 95 | about the same | same or less | $580 to $470 | Small gain |
+| FXIFY Pay Later | 115 | 111 | about the same | same | $360 to $440 | Can't be sped up: it needs 7 profitable days |
+
+**What to do**
+- **All except FXIFY:** once the waiting time is over (14 days; WSFunded 15), request the first day you're at least 1% up. Later payouts: from 3% up.
+- **FTMO only:** load the new `ftmo10k` files. They use slightly more risk in the challenge (1.0% instead of 0.75%, same size limit) and pause the funded account at +3% until you're paid.
+- **WSFunded:** if its dashboard counts trading days, the 12x size setting brings it to about 78 days and about a third more profit, but can need more fees in bad runs.
+- **To check on each firm's payout page:** that the request button stays open after the waiting time (confirmed only at FTMO), and FTMO's smallest payout.
+
+## Can the first payout come sooner? (24 Dec)
 
 **Yes, at FundingPips, for the same money paid in.** Request a payout on the first day after day 14 that you have at least 1% profit, instead of only on fixed 14-day dates. No bot change is needed.
 

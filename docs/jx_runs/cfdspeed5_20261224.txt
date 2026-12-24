@@ -1,0 +1,126 @@
+
+fxify  present      2016-23 days  123 /  234 | paid in   168 /   257 | first payout   372 |     799/yr | losing  2.8%
+  (None, None, 0.015, None)    days  122 /  226 | paid in   168 /   257 | first payout   397 |     825/yr | losing  2.8% *
+  (None, None, 0.01, None)     days  120 /  222 | paid in   168 /   257 | first payout   439 |     838/yr | losing  2.0% *
+  CHOSEN (None, None, 0.01, None)
+    2024-26 seeds 1-2  days  109 /  220 | paid in    94 /   257 | first payout   326 |     977/yr | losing  4.8%
+                    -> days  107 /  212 | paid in    94 /   252 | first payout   409 |     947/yr | losing  3.5% NOT ok
+    2016-23 fresh      days  121 /  235 | paid in   168 /   262 | first payout   386 |     815/yr | losing  5.8%
+                    -> days  114 /  226 | paid in   168 /   257 | first payout   467 |     858/yr | losing  4.8% NOT ok
+    2024-26 fresh      days  108 /  198 | paid in    94 /   252 | first payout   351 |     985/yr | losing  2.2%
+                    -> days  102 /  191 | paid in    89 /   193 | first payout   428 |     979/yr | losing  2.0% NOT ok
+  -> FAIL
+
+fpips  present      2016-23 days   82 /  156 | paid in   222 /   444 | first payout   527 |   2,043/yr | losing  0.2%
+  (0.01, 0.01, None, 0.05)     days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,138/yr | losing  0.2% *
+  (0.01, 0.03, None, 0.05)     days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,170/yr | losing  0.2% *
+  (0.01, 0.05, None, 0.05)     days   58 /  113 | paid in   222 /   444 | first payout   357 |   2,141/yr | losing  0.2% *
+  (0.02, 0.01, None, 0.05)     days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,150/yr | losing  0.2% *
+  (0.02, 0.03, None, 0.05)     days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,169/yr | losing  0.2% *
+  (0.02, 0.05, None, 0.05)     days   64 /  120 | paid in   222 /   444 | first payout   401 |   2,145/yr | losing  0.2% *
+  (0.03, 0.01, None, 0.05)     days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,146/yr | losing  0.2% *
+  (0.03, 0.03, None, 0.05)     days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,166/yr | losing  0.2% *
+  (0.03, 0.05, None, 0.05)     days   67 /  124 | paid in   222 /   444 | first payout   441 |   2,156/yr | losing  0.2% *
+  CHOSEN (0.01, 0.03, None, 0.05)
+    2024-26 seeds 1-2  days   78 /  145 | paid in   222 /   333 | first payout   508 |   2,374/yr | losing  0.0%
+                    -> days   53 /   96 | paid in   222 /   333 | first payout   286 |   2,438/yr | losing  0.2% ok
+    2016-23 fresh      days   75 /  143 | paid in   222 /   444 | first payout   524 |   2,090/yr | losing  0.8%
+                    -> days   52 /  103 | paid in   222 /   333 | first payout   393 |   2,208/yr | losing  0.2% ok
+    2024-26 fresh      days   68 /  144 | paid in   222 /   333 | first payout   513 |   2,412/yr | losing  0.0%
+                    -> days   47 /  100 | paid in   222 /   333 | first payout   312 |   2,468/yr | losing  0.0% ok
+  -> PASS
+
+ftmo  present      2016-23 days  212 /  411 | paid in   294 /   587 | first payout   380 |     919/yr | losing 13.0%
+  (0.01, 0.01, 0.0075, None)   days  194 /  368 | paid in   294 /   587 | first payout   260 |     930/yr | losing 11.0% *
+  (0.01, 0.01, 0.0075, 0.03)   days  186 /  353 | paid in   294 /   490 | first payout   297 |     906/yr | losing  9.5% 
+  (0.01, 0.01, 0.01, None)     days  148 /  304 | paid in   294 /   587 | first payout   263 |   1,120/yr | losing  7.8% *
+  (0.01, 0.01, 0.01, 0.03)     days  144 /  290 | paid in   294 /   490 | first payout   297 |   1,094/yr | losing  7.2% *
+  (0.01, 0.03, 0.0075, None)   days  194 /  368 | paid in   294 /   587 | first payout   260 |     942/yr | losing 11.8% *
+  (0.01, 0.03, 0.0075, 0.03)   days  186 /  353 | paid in   294 /   490 | first payout   297 |     925/yr | losing  9.5% *
+  (0.01, 0.03, 0.01, None)     days  148 /  304 | paid in   294 /   587 | first payout   263 |   1,142/yr | losing  7.5% *
+  (0.01, 0.03, 0.01, 0.03)     days  144 /  290 | paid in   294 /   490 | first payout   297 |   1,117/yr | losing  6.8% *
+  (0.02, 0.01, 0.0075, None)   days  200 /  386 | paid in   294 /   587 | first payout   317 |     925/yr | losing 11.2% *
+  (0.02, 0.01, 0.0075, 0.03)   days  187 /  358 | paid in   294 /   490 | first payout   317 |     903/yr | losing  9.0% 
+  (0.02, 0.01, 0.01, None)     days  152 /  309 | paid in   294 /   587 | first payout   322 |   1,123/yr | losing  7.2% *
+  (0.02, 0.01, 0.01, 0.03)     days  150 /  304 | paid in   294 /   490 | first payout   330 |   1,104/yr | losing  6.5% *
+  (0.02, 0.03, 0.0075, None)   days  200 /  386 | paid in   294 /   587 | first payout   317 |     946/yr | losing 10.8% *
+  (0.02, 0.03, 0.0075, 0.03)   days  187 /  358 | paid in   294 /   490 | first payout   317 |     918/yr | losing  9.8% 
+  (0.02, 0.03, 0.01, None)     days  152 /  309 | paid in   294 /   587 | first payout   322 |   1,143/yr | losing  7.8% *
+  (0.02, 0.03, 0.01, 0.03)     days  150 /  304 | paid in   294 /   490 | first payout   330 |   1,121/yr | losing  7.0% *
+  (0.03, 0.01, 0.0075, None)   days  207 /  395 | paid in   294 /   587 | first payout   387 |     918/yr | losing 11.8% 
+  (0.03, 0.01, 0.0075, 0.03)   days  199 /  368 | paid in   294 /   587 | first payout   350 |     895/yr | losing  9.5% 
+  (0.03, 0.01, 0.01, None)     days  158 /  320 | paid in   294 /   587 | first payout   391 |   1,131/yr | losing  7.5% *
+  (0.03, 0.01, 0.01, 0.03)     days  152 /  306 | paid in   294 /   490 | first payout   351 |   1,103/yr | losing  6.5% *
+  (0.03, 0.03, 0.0075, None)   days  207 /  395 | paid in   294 /   587 | first payout   387 |     945/yr | losing 11.0% *
+  (0.03, 0.03, 0.0075, 0.03)   days  199 /  368 | paid in   294 /   587 | first payout   350 |     912/yr | losing  9.8% 
+  (0.03, 0.03, 0.01, None)     days  158 /  320 | paid in   294 /   587 | first payout   391 |   1,152/yr | losing  7.2% *
+  (0.03, 0.03, 0.01, 0.03)     days  152 /  306 | paid in   294 /   490 | first payout   351 |   1,120/yr | losing  6.5% *
+  CHOSEN (0.01, 0.03, 0.01, 0.03)
+    2024-26 seeds 1-2  days  165 /  341 | paid in   196 /   490 | first payout   420 |   1,612/yr | losing  4.2%
+                    -> days  122 /  243 | paid in   196 /   392 | first payout   313 |   1,768/yr | losing  1.8% ok
+    2016-23 fresh      days  213 /  495 | paid in   294 /   587 | first payout   369 |     973/yr | losing 12.8%
+                    -> days  136 /  263 | paid in   294 /   490 | first payout   309 |   1,181/yr | losing  5.5% ok
+    2024-26 fresh      days  163 /  338 | paid in   196 /   392 | first payout   399 |   1,579/yr | losing  1.5%
+                    -> days  116 /  226 | paid in   196 /   392 | first payout   313 |   1,712/yr | losing  1.5% ok
+  -> PASS
+
+flex  present      2016-23 days  208 /  458 | paid in   310 /   620 | first payout   337 |     719/yr | losing 18.2%
+  (0.01, 0.01, None, None)     days  183 /  395 | paid in   310 /   620 | first payout   250 |     718/yr | losing 17.2% 
+  (0.01, 0.01, None, 0.03)     days  180 /  382 | paid in   310 /   620 | first payout   285 |     702/yr | losing 16.2% 
+  (0.01, 0.03, None, None)     days  183 /  395 | paid in   310 /   620 | first payout   250 |     734/yr | losing 17.5% *
+  (0.01, 0.03, None, 0.03)     days  180 /  382 | paid in   310 /   620 | first payout   285 |     716/yr | losing 16.5% 
+  (0.02, 0.01, None, None)     days  191 /  437 | paid in   310 /   620 | first payout   325 |     720/yr | losing 18.0% *
+  (0.02, 0.01, None, 0.03)     days  190 /  435 | paid in   310 /   620 | first payout   317 |     708/yr | losing 15.8% 
+  (0.02, 0.03, None, None)     days  191 /  437 | paid in   310 /   620 | first payout   325 |     736/yr | losing 17.0% *
+  (0.02, 0.03, None, 0.03)     days  190 /  435 | paid in   310 /   620 | first payout   317 |     709/yr | losing 16.5% 
+  (0.03, 0.01, None, None)     days  206 /  466 | paid in   310 /   620 | first payout   423 |     724/yr | losing 17.2% *
+  (0.03, 0.01, None, 0.03)     days  204 /  456 | paid in   310 /   620 | first payout   375 |     706/yr | losing 15.8% 
+  (0.03, 0.03, None, None)     days  206 /  466 | paid in   310 /   620 | first payout   423 |     737/yr | losing 17.0% *
+  (0.03, 0.03, None, 0.03)     days  204 /  456 | paid in   310 /   620 | first payout   375 |     708/yr | losing 16.5% 
+  CHOSEN (0.01, 0.03, None, None)
+    2024-26 seeds 1-2  days  138 /  291 | paid in   155 /   465 | first payout   311 |   1,619/yr | losing  4.5%
+                    -> days  123 /  269 | paid in   155 /   465 | first payout   229 |   1,650/yr | losing  3.2% ok
+    2016-23 fresh      days  193 /  401 | paid in   310 /   620 | first payout   358 |     786/yr | losing 18.2%
+                    -> days  179 /  372 | paid in   310 /   620 | first payout   285 |     809/yr | losing 16.8% NOT ok
+    2024-26 fresh      days  143 /  281 | paid in   155 /   465 | first payout   314 |   1,647/yr | losing  3.5%
+                    -> days  129 /  262 | paid in   155 /   465 | first payout   225 |   1,683/yr | losing  2.8% NOT ok
+  -> FAIL
+
+wsf  present      2016-23 days  105 /  187 | paid in   237 /   553 | first payout   572 |   2,180/yr | losing  4.0%
+  (0.01, 0.01, 8, None)        days   99 /  178 | paid in   237 /   553 | first payout   447 |   2,174/yr | losing  3.0% 
+  (0.01, 0.03, 8, None)        days   99 /  178 | paid in   237 /   553 | first payout   447 |   2,182/yr | losing  3.0% *
+  (0.02, 0.01, 8, None)        days  101 /  180 | paid in   237 /   553 | first payout   527 |   2,184/yr | losing  3.2% *
+  (0.02, 0.03, 8, None)        days  101 /  180 | paid in   237 /   553 | first payout   527 |   2,182/yr | losing  3.2% *
+  (0.03, 0.01, 8, None)        days  102 /  193 | paid in   237 /   553 | first payout   562 |   2,200/yr | losing  2.8% *
+  (0.03, 0.03, 8, None)        days  102 /  193 | paid in   237 /   553 | first payout   562 |   2,198/yr | losing  3.2% *
+  (0.01, 0.01, 12, None)       days   87 /  170 | paid in   316 /   632 | first payout   523 |   2,624/yr | losing  2.8%  (information)
+  (0.01, 0.03, 12, None)       days   87 /  170 | paid in   316 /   632 | first payout   523 |   2,616/yr | losing  3.5%  (information)
+  (0.02, 0.01, 12, None)       days   89 /  176 | paid in   316 /   632 | first payout   585 |   2,637/yr | losing  3.0%  (information)
+  (0.02, 0.03, 12, None)       days   89 /  176 | paid in   316 /   632 | first payout   585 |   2,624/yr | losing  3.8%  (information)
+  (0.03, 0.01, 12, None)       days   93 /  179 | paid in   316 /   711 | first payout   630 |   2,641/yr | losing  3.0%  (information)
+  (0.03, 0.03, 12, None)       days   93 /  179 | paid in   316 /   711 | first payout   630 |   2,618/yr | losing  3.5%  (information)
+  ('base', None, 12, None)     days   97 /  183 | paid in   316 /   711 | first payout   645 |   2,624/yr | losing  3.0%  (information)
+  CHOSEN (0.01, 0.03, 8, None)
+    2024-26 seeds 1-2  days  102 /  216 | paid in   237 /   553 | first payout   588 |   2,586/yr | losing  2.0%
+                    -> days   99 /  192 | paid in   237 /   474 | first payout   521 |   2,608/yr | losing  1.8% NOT ok
+                    12x base: days   80 /  159 | paid in   316 /   632 | first payout   713 |   3,708/yr | losing  0.2%
+                    12x 0.01: days   73 /  142 | paid in   237 /   553 | first payout   601 |   3,742/yr | losing  0.2%
+    2016-23 fresh      days  100 /  205 | paid in   316 /   553 | first payout   595 |   2,220/yr | losing  2.8%
+                    -> days   88 /  183 | paid in   237 /   553 | first payout   418 |   2,271/yr | losing  3.0% ok
+                    12x base: days   89 /  167 | paid in   316 /   632 | first payout   676 |   2,799/yr | losing  3.0%
+                    12x 0.01: days   80 /  150 | paid in   316 /   632 | first payout   528 |   2,842/yr | losing  2.5%
+    2024-26 fresh      days  101 /  194 | paid in   237 /   553 | first payout   574 |   2,551/yr | losing  1.0%
+                    -> days   95 /  183 | paid in   237 /   474 | first payout   482 |   2,568/yr | losing  1.2% NOT ok
+                    12x base: days   75 /  159 | paid in   237 /   632 | first payout   647 |   3,759/yr | losing  0.2%
+                    12x 0.01: days   73 /  150 | paid in   237 /   553 | first payout   559 |   3,746/yr | losing  0.8%
+  -> FAIL
+
+Spreads 3 points worse, one shuffle set per market
++3 points fpips 16-23_1 days  107 /  221 | paid in   333 /   888 | first payout   523 |     927/yr | losing 14.5% 
+      -> days   81 /  145 | paid in   333 /   777 | first payout   386 |   1,024/yr | losing 12.5%
++3 points fpips 24-26_5 days   82 /  169 | paid in   222 /   444 | first payout   524 |   1,910/yr | losing  0.0% 
+      -> days   59 /  122 | paid in   222 /   444 | first payout   313 |   1,992/yr | losing  0.0%
++3 points ftmo 16-23_1 days  381 /  856 | paid in   685 / 1,468 | first payout   289 |     -10/yr | losing 53.5% 
+      -> days  211 /  439 | paid in   490 / 1,077 | first payout   289 |     191/yr | losing 43.5%
++3 points ftmo 24-26_5 days  198 /  428 | paid in   294 /   587 | first payout   384 |     999/yr | losing  9.5% 
+      -> days  127 /  263 | paid in   196 /   490 | first payout   301 |   1,143/yr | losing  4.0%

@@ -13,3 +13,11 @@ Bigger size caps are not on the grid: CFDSWAP showed FXIFY and FTMO then need 1.
 **Choice** per account on 2016-23, seeds 1-2 pooled: $/yr not below the present, losing histories not above, money paid in until the first payout (typical and 4 in 5) not above; among those the fewest typical days; ties to $/yr.
 **Pass** if in each of three confirmation cells (2024-26 seeds 1-2; fresh seeds 5-6 on 2016-23 and on 2024-26) typical days are at least 10% fewer, 4-in-5 days not more, money paid in not more, $/yr not lower, and losing histories at most 1 point more.
 A pass is an option for how Jx requests payouts at that account; it does not change the whole plan (CFDSPEED showed the plan does not keep every figure).
+
+## Result (`docs/jx_runs/cfdspeed5_20261224.txt`; two of the eight runs repeated: identical)
+- **FTMO 2-Step Swing 10K: PASS** (1%, 3%), challenge risk 1.0% (size cap stays 6x), funded pause 3%. Typical days 212 -> 144, 165 -> 122, 213 -> 136, 163 -> 116; $/yr +8 to +22%; money paid in not more; also better at +3 points in both markets.
+- **FundingPips 1-Step Flex 10K: PASS** (1%, 3%). 82 -> 58, 78 -> 53, 75 -> 52, 68 -> 47; $/yr +2 to +6%; also better at +3. The whole-plan result (CFDSPEED) is unchanged: there it is an option.
+- Blueberry Flex: FAIL by the 10% bar (7% and 10% faster on the fresh shuffles), but no figure was worse in any cell: (1%, 3%) 171 -> 154 days on average, $/yr +2%.
+- WSFunded at 8x: FAIL, 3-12% faster. FXIFY: FAIL, nothing speeds it up (7 profitable days are required).
+- Information: WSFunded at 12x with (1%, 3%) 73-87 days and $/yr +20-47%; only if its dashboard counts trading days (CFDSWAP), money paid in up to 14-33% more in some cells.
+Unverified: FTMO's smallest reward; the open request date at FundingPips, Blueberry and WSFunded.

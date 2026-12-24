@@ -31,6 +31,7 @@ Both have two challenge phases, so load a new file each time you move up:
 3. funded: `ftmo_swing_funded` / `brightfunded_funded`
 
 - FTMO: choose account type **Swing** at checkout. Risk 0.75% in every phase, size limit 6x.
+- **FTMO $10K (new, 24 Dec):** use `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded`. Challenge risk is 1.0%, and the funded bot pauses at +3% until you've been paid. It starts again by itself after the payout. Set `InpAccountSize` to 10000 if the file doesn't already.
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
 - BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.5% in both challenge phases, 1.25% funded** (raised 23 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
 

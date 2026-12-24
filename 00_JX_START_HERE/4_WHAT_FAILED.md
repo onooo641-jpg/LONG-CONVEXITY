@@ -146,3 +146,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Adding the other four firms already from $10,000 cash | 24 Dec 2026 | Profit is a bit higher than waiting for $20,000, but it just missed the risk limit |
 | Choosing another size for the first account so a smaller start earns the same as a bigger one | 24 Dec 2026 | 12 rules tested. None matched a bigger start on profit, bad luck and risk at once |
 | Taking FundingPips payouts as early and small as possible in the whole plan | 24 Dec 2026 | The first payout comes sooner, but not every profit and risk figure stays as good. Kept as an option for a $10K or $100K first account |
+| Speeding up the first payout at FXIFY Pay Later | 24 Dec 2026 | It needs 7 profitable days whatever you do |
