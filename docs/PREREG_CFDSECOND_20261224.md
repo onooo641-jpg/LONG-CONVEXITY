@@ -20,3 +20,9 @@ Two worlds: Venus pays as promised; Venus refuses the first payout (then never b
 ## Addendum F2 (written after the results above, so F2 is a hand-picked idea; before running it)
 Fresh shuffles (seeds 3 and 4), orders base and F2, FundingPips paying at most 10K / 25K / 50K / 100K / everything, both pools. F2 becomes an **option for Jx** (not the default plan) if the average first year (starts $1,000 to $5,000) is
 not lower than base minus one error margin at 25K, higher by more than two at 50K, and big loss (same average) is not higher, on both pools. Otherwise it is dropped.
+
+**Addendum F2 result: PASSES as an option** (`docs/jx_runs/cfdsecond_caps_20261224.txt`, re-run identical). Average first year against base, mean of the two fresh shuffles:
+everything paid +7.2K (2016-23) / +9.0K (2024-26); cap $50K +4.5K / +6.5K; cap $25K -0.2K / +0.5K; cap $10K -3.6K / -3.9K. Big loss (starts $1,000-5,000) 18.1 against 18.8% and 8.9 against 9.9%.
+Weak points: at the $5,000 start alone big loss is higher (9.0 against 7.5%, 3.8 against 2.2%); at a $25K cap the two-year profit is 2.5-2.9K lower; both accounts depend on one firm, take the same trade and fail together.
+FundingPips asks for about 1% risk per trade idea as a guideline; the page does not say whether two accounts are counted together (2 x 0.9%).
+Side finding (not a registered comparison): the base with the pause in every cycle, as the bot does it, against pausing only until the first payout (CFDCOAST J, same seeds) gives at $1,000 21.5% / 32.5K against 24.5% / 27.9K on 2024-26 and 35% / 12.9K against 38% / 9.4K on 2016-23. Leave the pause on.

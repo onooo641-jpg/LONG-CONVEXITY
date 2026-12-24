@@ -9,6 +9,8 @@ rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 - New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.
 - Set to **3** in `fundingpips25k_funded` and `fundingpips50k_funded`, **5** in `fundingpips10k_funded`, and 0 (off) everywhere else.
 - **Request the payout on the pay day.** The bot stays paused until the money has left the account.
+- **Leave the pause on after the first payout.** It also helped in later payout periods.
+- **Two FundingPips accounts:** run the same file on each, in its own MetaTrader 5 window. No trade copier.
 - Checked with MetaTrader's own compiler (0 errors) and on 2023-26 prices: 38 payouts, 114 paused days, no mistakes.
 
 ## New in v1.29 (23 Dec): closes the challenge at the target

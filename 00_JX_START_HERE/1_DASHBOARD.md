@@ -63,7 +63,33 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## New: stop trading once the first payout is safe, then add one Lucid (24 Dec, latest)
+## New: your choice for the second account (24 Dec, latest)
+
+**After your first payout, a second FundingPips 50K ($353) can go before FXIFY.** It costs about the same as FXIFY 50K ($350) and earns more. Full prices, spreads 1 point worse, 4 test runs, bot pause on and one Lucid included ($500 is shown for completeness; leave Lucid out there):
+
+| Start with | Chance of losing more than half, 2024-26: normal → second FundingPips | Typical first year, 2024-26 | Older market 2016-23: chance | Older market: first year |
+|---|---|---|---|---|
+| $1,000 | 21% → **19%** | $34,400 → **$42,800** | 36% → 34% | $14,400 → $16,500 |
+| $1,500 | 12% → **10%** | $42,400 → **$48,100** | 24% → 23% | $23,300 → $24,800 |
+| $3,000 | 4% → **2%** | $46,800 → **$53,700** | 8% → 7% | $30,400 → $35,200 |
+| $5,000 | 2% → 4% | $53,900 → **$65,500** | 8% → 8% | $38,800 → $47,700 |
+
+**It depends on FundingPips continuing to pay.** Average first-year difference against the normal plan:
+
+| FundingPips pays you in total | 2024-26 | 2016-23 |
+|---|---|---|
+| everything | +$9,000 | +$7,200 |
+| at most $50,000 | +$6,500 | +$4,500 |
+| at most $25,000 | +$500 | -$200 |
+| at most $10,000 | -$3,900 | -$3,600 |
+
+- This is an option, not the default. Both accounts take the same trade, so they win and lose together.
+- FundingPips allows several own accounts ($400K in total). Its guideline is about 1% risk per trade idea; the page doesn't say if two accounts are counted together.
+- **Not three:** three FundingPips accounts lose against the normal plan if it stops paying at $25,000.
+- **Venus ($450) after the first payout:** worth it only if you believe there is more than about a 1 in 4 chance that it really pays. If it pays, the average first year is about $16,000-30,000 higher. If it refuses, about $4,000-6,000 lower. Venus names no company and pays in crypto only.
+- **Leave the bot's pause on after the first payout too.** The figures above do that, which is why the normal plan looks better here than in the next section.
+
+## New: stop trading once the first payout is safe, then add one Lucid (24 Dec)
 
 **Two permanent changes, no discount needed.** Full prices, spreads 1 point worse, average of 2 test runs:
 
@@ -346,6 +372,7 @@ shuffled together from real weeks. This one lost the starting money least often:
 
 1. **FundingPips 1-Step Flex $50K** ($353; **with $5,000 or more buy the $100K, $666**). If it fails, buy it again; if the cash no longer covers it, buy the biggest FundingPips size it does cover. Open nothing else until it pays you.
 2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.
+   **Your choice (24 Dec):** a second FundingPips **$50K** before FXIFY. More profit, but more depends on one firm (see the section on the second account at the top).
    **FTMO Swing $100K** (€540) can go second instead of FXIFY: slower, but the firm most likely to really pay.
 3. Venus ($450) is optional, and only once a payout has covered it. It has the best numbers but the weakest proof (below).
 4. Once you hold **over $10,000**, use the full sizes for new accounts (FundingPips $100K, FXIFY $200K).

@@ -140,3 +140,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | WSFunded at half price as the first account, starting with $1,500 or more | 24 Dec 2026 | No better: 4-18% less first-year profit in 2024-26 at $1,500 to $5,000. It only helps smaller starts |
 | Opening Lucid already when the first challenge passes, with less than $5,000 | 24 Dec 2026 | As good or worse than waiting for the first payout. From $5,000 it helps a little |
 | Pausing after profit on every account, every payout cycle | 24 Dec 2026 | Changes profit by only -1% to +6%. It is used only on the first FundingPips account |
+| Three FundingPips accounts before any other firm | 24 Dec 2026 | Best on paper, but loses money against the normal plan if FundingPips stops paying at $25,000 |
