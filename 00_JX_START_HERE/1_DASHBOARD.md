@@ -11,7 +11,23 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Every stat for a $10K account (24 Dec, latest)
+## Is the profit just luck? (24 Dec, latest)
+
+Six ready CFD accounts without a ⚠ together, average profit per year after all fees. Same firms, same rules, 200 shuffled histories.
+
+| Who trades | 2016-23 | 2024-26 | Share of the bot's 2024-26 profit |
+|---|---|---|---|
+| A bot with **no edge at all** (average trade earns exactly $0) | $74,600 | $72,400 | 40% |
+| **A coin** picks up or down every day | $111,600 | $105,300 | 58% |
+| **Our bot** | $162,100 | $182,700 | 100% |
+
+- **Inherent (about 40%):** the account rules. A failed account costs only the fee; a good one can pay many times that. This stays as long as the firms pay and keep their rules.
+- **Trade shape (about 18%):** small stop, big target, one trade a day.
+- **Direction (about 42%):** following the first five minutes. A coin did as well in only 0.7% (2016-23) and 0.3% (2024-26) of 10,000 tries. The opposite direction loses money.
+- **Not fully proven:** on real 2024-26 prices the average trade is +0.16 of the risk, but that is 1.6 standard errors from zero (2 is the usual bar). 2026 so far is about zero (+0.01). Without its 20 best trades, 2024-26 is slightly negative.
+- 2016-23 flatters the bot, because its settings were chosen on those years.
+
+## Every stat for a $10K account (24 Dec)
 
 One account each, simulated. Profit is after all fees. Finotive Pro and Venus: no $10K price found.
 
