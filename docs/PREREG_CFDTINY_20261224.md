@@ -11,3 +11,10 @@ Known at each decision: own cash, open accounts, payouts received, list prices. 
 **Adopted** at $500, $750, $1,000 if on 2024-26 success is at least 3 points higher on both seeds and big loss, mean of both, is not higher. Below $500 there is no present plan: the chosen one is shown as information.
 
 **Note before any result:** the first run stopped at its own check against CFDSECOND: the old code does not reserve the FXIFY activation on the day of purchase if the challenge passes that same day. The new code reserves it (stricter, right). The check now runs with the old rule, the test with the strict one, for the present plan too.
+
+## Result of the first run (24 Dec, `docs/jx_runs/cfdtiny_20261224.txt`): nothing adopted at $500, $750, $1,000
+At $500 and $750 the rule keeps the present plan, at $1,000 it chose FXIFY first with step-up and Lucid from $2,000 cash, which fails on 2024-26 (77 against 78%). Stepping up came close at $750 (success 53 -> 62% on 2016-23, 67 -> 75% on 2024-26, big loss 33.8 -> 34% and 21 -> 22%), helps at $350 (42 -> 46%, 56 -> 58%) and is too risky at $500 (big loss 39 -> 45%).
+
+## Addendum G: a gentler step (written after the above, before running)
+After the first payout the next FundingPips fee may be at most **1/2, 1/3 or 1/4** of the cash (rest as T1), Lucid never or from $2,000 cash; first account FP as now. Starts $350, $500, $750.
+Choice per start on 2016-23, seeds 1 and 2: highest success with big loss at most 1 point above the present plan. **Adopted** per start if on the fresh shuffles (seeds 3 and 4), on 2016-23 and on 2024-26 each, mean success is at least 3 points higher and mean big loss at most 1 point higher.

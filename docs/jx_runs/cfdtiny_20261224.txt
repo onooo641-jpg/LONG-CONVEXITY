@@ -1,0 +1,48 @@
+
+$100 start
+  present  ('FP', 'T0', None)     16-23: success 0.0% (0.0/0.0), big loss 0.0% (0.0/0.0), year 1 median 0 average 0, 2 years median 0, first payout day nan
+  present  ('FP', 'T0', None)     24-26: success 0.0% (0.0/0.0), big loss 0.0% (0.0/0.0), year 1 median 0 average 0, 2 years median 0, first payout day nan
+  chosen   ('X', 'T0', None)      16-23: success 16.2% (15.0/17.5), big loss 59.2% (57.5/61.0), year 1 median -84 average 3,484, 2 years median -84, first payout day 78
+  chosen   ('X', 'T0', None)      24-26: success 28.5% (28.0/29.0), big loss 55.0% (55.0/55.0), year 1 median -80 average 6,484, 2 years median -81, first payout day 74
+  -> information
+  best of each first account on 2016-23 (2024-26 in brackets), success / big loss: FP T0 None: 0/0 (0/0); FPmax T0 None: 0/0 (0/0); X T0 None: 16/59 (28/55); XF T0 None: 0/0 (0/0); W T1 None: 12/78 (13/80); P T0 None: 0/0 (0/0)
+
+$200 start
+  present  ('FP', 'T0', None)     16-23: success 21.5% (20.5/22.5), big loss 72.8% (72.5/73.0), year 1 median -111 average 5,480, 2 years median -111, first payout day 40
+  present  ('FP', 'T0', None)     24-26: success 23.8% (24.5/23.0), big loss 67.5% (68.5/66.5), year 1 median -111 average 6,772, 2 years median -111, first payout day 46
+  chosen   ('X', 'T1', None)      16-23: success 26.2% (27.5/25.0), big loss 50.2% (46.0/54.5), year 1 median -131 average 9,630, 2 years median -132, first payout day 78
+  chosen   ('X', 'T1', None)      24-26: success 37.5% (37.0/38.0), big loss 47.0% (48.0/46.0), year 1 median -54 average 15,338, 2 years median -53, first payout day 76
+  -> information
+  best of each first account on 2016-23 (2024-26 in brackets), success / big loss: FP T1 2000.0: 22/68 (26/64); FPmax T1 2000.0: 22/68 (26/64); X T1 None: 26/50 (38/47); XF T1 1000.0: 24/63 (30/59); W T1 1000.0: 16/81 (16/83); P T1 2000.0: 12/82 (12/85)
+
+$350 start
+  present  ('FP', 'T0', None)     16-23: success 41.8% (39.0/44.5), big loss 44.2% (45.0/43.5), year 1 median 120 average 11,466, 2 years median 659, first payout day 62
+  present  ('FP', 'T0', None)     24-26: success 56.5% (59.0/54.0), big loss 33.0% (35.0/31.0), year 1 median 444 average 15,447, 2 years median 25,255, first payout day 68
+  chosen   ('FP', 'T1', None)     16-23: success 46.5% (45.5/47.5), big loss 39.8% (40.5/39.0), year 1 median 70 average 13,684, 2 years median 81, first payout day 62
+  chosen   ('FP', 'T1', None)     24-26: success 57.7% (57.5/58.0), big loss 30.8% (31.5/30.0), year 1 median 1,693 average 21,590, 2 years median 51,272, first payout day 68
+  -> information
+  best of each first account on 2016-23 (2024-26 in brackets), success / big loss: FP T1 None: 46/40 (58/31); FPmax T1 None: 30/65 (36/61); X T1 2000.0: 33/58 (44/50); XF T1 2000.0: 37/54 (50/45); W T1 2000.0: 18/80 (18/81); P T1 None: 22/72 (28/69)
+
+$500 start
+  present  ('FP', 'T0', None)     16-23: success 48.0% (44.5/51.5), big loss 38.8% (42.0/35.5), year 1 median 100 average 12,297, 2 years median 6,555, first payout day 68
+  present  ('FP', 'T0', None)     24-26: success 63.0% (66.0/60.0), big loss 23.8% (22.5/25.0), year 1 median 846 average 17,472, 2 years median 45,020, first payout day 74
+  chosen   ('FP', 'T0', None)     16-23: success 48.0% (44.5/51.5), big loss 38.8% (42.0/35.5), year 1 median 100 average 12,297, 2 years median 6,555, first payout day 68
+  chosen   ('FP', 'T0', None)     24-26: success 63.0% (66.0/60.0), big loss 23.8% (22.5/25.0), year 1 median 846 average 17,472, 2 years median 45,020, first payout day 74
+  -> keep present
+  best of each first account on 2016-23 (2024-26 in brackets), success / big loss: FP T1 None: 50/45 (66/30); FPmax T1 None: 42/54 (57/40); X T1 2000.0: 43/54 (54/44); XF T1 2000.0: 42/55 (53/46); W T1 2000.0: 30/70 (35/64); P T1 0.0: 17/83 (16/84)
+
+$750 start
+  present  ('FP', 'T0', None)     16-23: success 53.2% (48.0/58.5), big loss 33.8% (37.0/30.5), year 1 median 237 average 14,538, 2 years median 22,151, first payout day 78
+  present  ('FP', 'T0', None)     24-26: success 67.0% (69.0/65.0), big loss 21.0% (21.0/21.0), year 1 median 1,470 average 19,784, 2 years median 52,711, first payout day 80
+  chosen   ('FP', 'T0', None)     16-23: success 53.2% (48.0/58.5), big loss 33.8% (37.0/30.5), year 1 median 237 average 14,538, 2 years median 22,151, first payout day 78
+  chosen   ('FP', 'T0', None)     24-26: success 67.0% (69.0/65.0), big loss 21.0% (21.0/21.0), year 1 median 1,470 average 19,784, 2 years median 52,711, first payout day 80
+  -> keep present
+  best of each first account on 2016-23 (2024-26 in brackets), success / big loss: FP T1 None: 62/34 (75/22); FPmax T1 None: 51/47 (65/33); X T1 2000.0: 55/41 (63/36); XF T1 2000.0: 57/39 (71/28); W T1 None: 40/57 (49/50); P T1 None: 26/72 (30/69)
+
+$1,000 start
+  present  ('FP', 'T0', 0.0)      16-23: success 63.5% (60.0/67.0), big loss 35.2% (38.5/32.0), year 1 median 12,829 average 28,386, 2 years median 74,210, first payout day 54
+  present  ('FP', 'T0', 0.0)      24-26: success 78.0% (78.5/77.5), big loss 21.5% (20.5/22.5), year 1 median 32,016 average 45,138, 2 years median 127,756, first payout day 56
+  chosen   ('X', 'T1', 2000.0)    16-23: success 68.2% (65.0/71.5), big loss 28.2% (31.0/25.5), year 1 median 3,034 average 22,328, 2 years median 71,471, first payout day 122
+  chosen   ('X', 'T1', 2000.0)    24-26: success 77.2% (76.5/78.0), big loss 20.2% (20.5/20.0), year 1 median 13,947 average 35,291, 2 years median 108,417, first payout day 108
+  -> keep present
+  best of each first account on 2016-23 (2024-26 in brackets), success / big loss: FP T0 None: 66/32 (76/23); FPmax T0 None: 66/32 (76/23); X T1 2000.0: 68/28 (77/20); XF T1 2000.0: 65/30 (78/22); W T1 None: 50/47 (60/38); P T1 2000.0: 36/63 (43/56)

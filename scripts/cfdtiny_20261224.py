@@ -1,12 +1,11 @@
 """CFDTINY (docs/PREREG_CFDTINY_20261224.md): starts of $100 to $1,000: first account, stepping up after the first payout, when to add Lucid.
 
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv LEAN_SEED=1 uv run python -u -m scripts.cfdtiny_20261224   (then: ... scripts.cfdtiny_20261224 report)
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv LEAN_SEED=1 uv run python -u -m scripts.cfdtiny_20261224   (seed 2 too; then TINY=report)
 """
 import datetime as dt
 import itertools
 import multiprocessing as mp
 import os
-import sys
 
 import numpy as np
 
@@ -15,6 +14,10 @@ import scripts.cfdsecond_20261224 as S
 K, PR, E, W, C, G, A = S.K, S.PR, S.E, S.W, S.C, S.G, S.A
 STARTS = (100., 200., 350., 500., 750., 1000.)
 PL = list(itertools.product(("FP", "FPmax", "X", "XF", "W", "P"), ("T0", "T1"), (None, 0., 1000., 2000.)))
+STEP = {"T1": 2, "T3": 3, "T4": 4}
+if os.environ.get("TINY_G"):                                              # addendum G
+    STARTS, PL = (350., 500., 750.), [("FP", "T0", None)] + list(itertools.product(("FP",), STEP, (None, 2000.)))
+TAG = "G" if os.environ.get("TINY_G") else ""
 ACT = {z: E.FX[z] for z in (10, 25, 50)}
 
 
@@ -98,12 +101,12 @@ def grow(lv, lu, cash0, plan, old=False):
             for k in E.ORD["a"]:
                 own = [a[1] for a in op if a[0] == k]
                 z = (z0 if k == "fpips" else W.FULL[k] if k in ("fin1", "flex") else 50) if cash < 1e4 else W.FULL[k]
-                if s2 == "T1" and cash < 1e4:
+                if s2 in STEP and cash < 1e4:
                     if k == "fpips":
-                        z = size(k, cash / 2, 100 if cash >= 5000 else 50)
+                        z = size(k, cash / STEP[s2], 100 if cash >= 5000 else 50)
                     elif k == "fxify":
                         z = max([y for y, c in ACT.items() if c <= (cash - 5) / 3], default=None)
-                if z is None or own and not (s2 == "T1" and k == "fpips" and len(own) == 1 and z > own[0]):
+                if z is None or own and not (s2 in STEP and k == "fpips" and len(own) == 1 and z > own[0]):
                     continue
                 if len(op) >= 1 + npay:
                     break
@@ -118,13 +121,13 @@ def grow(lv, lu, cash0, plan, old=False):
 def gjob(j):
     q, h = j
     lv, lu = S.Lives(q, h, 1.), PR.Lucid(G["paths"][q][h])
-    if h < 3:
+    if h < 3 and not TAG:
         assert np.allclose(grow(lv, lu, 1000., ("FP", "T0", 0.), True)[:2], S.grow(lv, lu, 1000., "base")), (q, h)
     return j, [[grow(lv, lu, c, v) for c in STARTS] for v in PL]
 
 
 def report():
-    a = {q: [np.load(f"data/cache/cfdtiny_{q}_{s}.npy") for s in (1, 2)] for q in ("16-23", "24-26")}   # history, plan, start, (year 1, two years, first payout day)
+    a = {q: [np.load(f"data/cache/cfdtiny{TAG}_{q}_{s}.npy") for s in (1, 2)] for q in ("16-23", "24-26")}   # history, plan, start, (year 1, two years, first payout day)
     st = {}
     for q, x in a.items():
         big = np.array([(y[:, :, :, 1] < -.5 * np.array(STARTS)).mean(0) for y in x]) * 100
@@ -147,6 +150,19 @@ def report():
             for k in [max((i for i in range(len(PL)) if PL[i][0] == n), key=lambda i: (win[i], -big[i]))]))
 
 
+def report_g():
+    a = {(q, s): np.load(f"data/cache/cfdtinyG_{q}_{s}.npy") for q in ("16-23", "24-26") for s in (1, 2, 3, 4)}
+    t = lambda q, ss, i, s: [np.mean([f(a[q, k][:, i, s]) for k in ss]) for f in (lambda y: (y[:, 1] >= 1e4).mean() * 100, lambda y: (y[:, 1] < -.5 * STARTS[s]).mean() * 100, lambda y: np.median(y[:, 0]), lambda y: y[:, 0].mean(), lambda y: np.median(y[:, 1]))]
+    for s, c in enumerate(STARTS):
+        print(f"\n${c:,.0f} start: success / big loss / year 1 median / average / 2 years median; 2016-23 seeds 1+2 | 3+4 | 2024-26 seeds 1+2 | 3+4")
+        for i, p in enumerate(PL):
+            print(f"  {p[1]} {p[2]!s:7s}", " | ".join("{:.1f}/{:.1f}/{:,.0f}/{:,.0f}/{:,.0f}".format(*t(q, ss, i, s)) for q in ("16-23", "24-26") for ss in ((1, 2), (3, 4))))
+        u = [t("16-23", (1, 2), i, s) for i in range(len(PL))]
+        i = max((i for i in range(len(PL)) if u[i][1] <= u[0][1] + 1 + 1e-9), key=lambda i: (u[i][0], -u[i][1]))
+        ok = all(t(q, (3, 4), i, s)[0] >= t(q, (3, 4), 0, s)[0] + 3 - 1e-9 and t(q, (3, 4), i, s)[1] <= t(q, (3, 4), 0, s)[1] + 1 + 1e-9 for q in ("16-23", "24-26"))
+        print("  chosen", PL[i], "->", "ADOPT" if i and ok else "keep present")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -161,8 +177,11 @@ def main():
     np.random.default_rng = old
     with mp.get_context("fork").Pool(4) as p:
         for q in os.environ.get("TINY_POOL", "16-23,24-26").split(","):
-            np.save(f"data/cache/cfdtiny_{q}_{seed}.npy", np.array([v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])], float))
+            np.save(f"data/cache/cfdtiny{TAG}_{q}_{seed}.npy", np.array([v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])], float))
 
 
 if __name__ == "__main__":
-    report() if sys.argv[1:] == ["report"] else main()
+    if os.environ.get("TINY") == "report":
+        report_g() if TAG else report()
+    else:
+        main()
