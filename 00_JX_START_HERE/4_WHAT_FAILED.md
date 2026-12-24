@@ -141,3 +141,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Opening Lucid already when the first challenge passes, with less than $5,000 | 24 Dec 2026 | As good or worse than waiting for the first payout. From $5,000 it helps a little |
 | Pausing after profit on every account, every payout cycle | 24 Dec 2026 | Changes profit by only -1% to +6%. It is used only on the first FundingPips account |
 | Three FundingPips accounts before any other firm | 24 Dec 2026 | Best on paper, but loses money against the normal plan if FundingPips stops paying at $25,000 |
+| Starting below $1,000 with FXIFY ($5), WSFunded or Blueberry Prime instead of FundingPips | 24 Dec 2026 | FundingPips $10K first does better from $350 up. With only $100-200, FXIFY is the only one that works at all, and about half of those starts lose most of the money |

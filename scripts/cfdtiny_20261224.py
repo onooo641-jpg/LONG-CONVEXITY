@@ -18,6 +18,8 @@ STEP = {"T1": 2, "T3": 3, "T4": 4}
 if os.environ.get("TINY_G"):                                              # addendum G
     STARTS, PL = (350., 500., 750.), [("FP", "T0", None)] + list(itertools.product(("FP",), STEP, (None, 2000.)))
 TAG = "G" if os.environ.get("TINY_G") else ""
+if os.environ.get("TINY_G") == "H":                                       # repeat of the pass, plus $250 and $1,000 as information
+    TAG, STARTS, PL = "H", (250., 350., 500., 750., 1000.), [("FP", "T0", None), ("FP", "T0", 0.), ("FP", "T3", None), ("FP", "T3", 0.), ("FP", "T3", 2000.)]
 ACT = {z: E.FX[z] for z in (10, 25, 50)}
 
 
@@ -163,6 +165,17 @@ def report_g():
         print("  chosen", PL[i], "->", "ADOPT" if i and ok else "keep present")
 
 
+def report_h():
+    for q in ("16-23", "24-26"):
+        x = [np.load(f"data/cache/cfdtinyH_{q}_{s}.npy") for s in (3, 4)]
+        g = [np.load(f"data/cache/cfdtinyG_{q}_{s}.npy") for s in (3, 4)]
+        print(f"\n{q}, seeds 3+4; repeat identical:", all(np.array_equal(a[:, i][:, 1:4], b[:, j], equal_nan=True) for a, b in zip(x, g) for i, j in ((0, 0), (2, 3), (4, 4))))
+        for s, c in enumerate(STARTS):
+            for i, p in enumerate(PL):
+                m = lambda f: np.mean([f(a[:, i, s]) for a in x])
+                print(f"  ${c:5,.0f} {p[1]} {p[2]!s:6s} success {m(lambda y: (y[:, 1] >= 1e4).mean()):.1%} big loss {m(lambda y: (y[:, 1] < -.5 * c).mean()):.1%} in profit after 1 year {m(lambda y: (y[:, 0] > 0).mean()):.1%} year 1 median {m(lambda y: np.median(y[:, 0])):,.0f} average {m(lambda y: y[:, 0].mean()):,.0f} | 2 years median {m(lambda y: np.median(y[:, 1])):,.0f} | first payout day {m(lambda y: np.nanmedian(y[:, 2])):.0f}, never {m(lambda y: np.isnan(y[:, 2]).mean()):.1%}")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -182,6 +195,6 @@ def main():
 
 if __name__ == "__main__":
     if os.environ.get("TINY") == "report":
-        report_g() if TAG else report()
+        {"": report, "G": report_g, "H": report_h}[TAG]()
     else:
         main()

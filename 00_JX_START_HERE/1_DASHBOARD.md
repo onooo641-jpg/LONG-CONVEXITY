@@ -63,7 +63,35 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## New: your choice for the second account (24 Dec, latest)
+## New: start with less, $350 to $750 (24 Dec, latest)
+
+**$750 now has about the same chance of reaching $10,000 profit as $1,000 had, with less risk. It just gets there slower.** The old plan kept buying the same small account until you had $10,000, and spent your first payout on a $350 one. Now the next account's size follows your cash.
+
+Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
+
+| Start with | $10,000+ profit after 2 years, 2024-26: old plan → new | Down more than half, 2024-26 | Typical profit after 1 year, 2024-26 | Typical profit after 2 years, 2024-26 | Older market 2016-23: $10,000+ / down more than half |
+|---|---|---|---|---|---|
+| $250 | 50% → 53% | 42% → 34% | $300 → $700 | $9,100 → $25,400 | 38% / 46% |
+| **$350** | 60% → **66%** | 29% → **21%** | $600 → **$2,600** | $43,500 → **$73,700** | 50% / 33% |
+| **$500** | 63% → **71%** | 26% → **25%** | $1,300 → **$4,400** | $56,800 → **$86,900** | 54% / 37% |
+| **$750** | 71% → **81%** | 22% → **15%** | $3,300 → **$10,300** | $72,000 → **$106,100** | 66% / 28% |
+| $1,000 (old plan) | 79% | 20% | $36,500 | $136,300 | 63% / 36% |
+
+**The plan:**
+1. Buy one FundingPips **$10K** ($111). If it fails, buy it again.
+2. After each payout, add at most one account per payout received, in this order:
+   - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. You may keep one smaller one open next to it.
+   - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.
+   - Then Finotive 1-Phase and Blueberry Flex. Always keep twice the fees of your open accounts in cash.
+3. **Lucid only once you hold $2,000.**
+
+- **Less cash means slower.** With $750 or less most of the profit comes in the second year. $1,000 earns much more in the first year, because it starts with the $50K account.
+- **$350 is the lowest I'd use.** It pays for three tries. With $250, a third to almost half of the starts lose more than half.
+- At $750 my test rule picked a slightly different version, which failed. The version above was better in every run, but it wasn't the one picked, so trust it a little less.
+- The 2-year figures assume every payout is paid. They are paper results, not a forecast.
+- New bot files: `fxify10k` and `fxify25k`.
+
+## New: your choice for the second account (24 Dec)
 
 **After your first payout, a second FundingPips 50K ($353) can go before FXIFY.** It costs about the same as FXIFY 50K ($350) and earns more. Full prices, spreads 1 point worse, 4 test runs, bot pause on and one Lucid included ($500 is shown for completeness; leave Lucid out there):
 
@@ -369,6 +397,8 @@ $50K sizes keep most of the profit per dollar of the big accounts; $10K and $25K
 
 **Start with $3,000 to $5,000 and open accounts one at a time.** I compared six ways of buying on 200 made-up 2-year histories, each
 shuffled together from real weeks. This one lost the starting money least often:
+
+(This is the plan for $1,000 or more. With $350 to $750, use the plan at the top.)
 
 1. **FundingPips 1-Step Flex $50K** ($353; **with $5,000 or more buy the $100K, $666**). If it fails, buy it again; if the cash no longer covers it, buy the biggest FundingPips size it does cover. Open nothing else until it pays you.
 2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.

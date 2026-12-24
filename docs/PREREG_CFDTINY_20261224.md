@@ -18,3 +18,8 @@ At $500 and $750 the rule keeps the present plan, at $1,000 it chose FXIFY first
 ## Addendum G: a gentler step (written after the above, before running)
 After the first payout the next FundingPips fee may be at most **1/2, 1/3 or 1/4** of the cash (rest as T1), Lucid never or from $2,000 cash; first account FP as now. Starts $350, $500, $750.
 Choice per start on 2016-23, seeds 1 and 2: highest success with big loss at most 1 point above the present plan. **Adopted** per start if on the fresh shuffles (seeds 3 and 4), on 2016-23 and on 2024-26 each, mean success is at least 3 points higher and mean big loss at most 1 point higher.
+
+**Addendum G result (`docs/jx_runs/cfdtiny_G_20261224.txt`): the 1/3 step with Lucid from $2,000 cash is ADOPTED at $350 and $500.** Fresh shuffles, success / big loss: $350 41 / 47% -> 50 / 33% (2016-23), 60 / 29% -> 66 / 21% (2024-26); $500 50 / 36.5% -> 54 / 37%, 63 / 26% -> 71 / 24.5%.
+At **$750** the rule chose the 1/2 step, which fails by 0.3 points of big loss (31.8 against 30.5% on 2016-23), so formally nothing is adopted there. The 1/3 step with Lucid from $2,000, not chosen by the rule, is better on all four cells (fresh: 58 / 30.5% -> 66 / 27.5% and 71 / 21.5% -> 81 / 15%); Jx may use the same rule there.
+**Repeat (`docs/jx_runs/cfdtiny_H_20261224.txt`): identical.** Information: $250 with the new rule 38 / 45.5% and 53 / 34%; $1,000 with the new rule 64 / 34% (present 63 / 36%) and 82 / 17% (present 79 / 20%), not tested by a rule.
+Limits: every payout is paid; FundingPips and FXIFY sell the small sizes at the list prices used; most of the profit at $350 to $750 comes in the second year.

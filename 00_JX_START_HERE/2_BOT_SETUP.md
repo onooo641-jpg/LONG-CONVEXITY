@@ -57,6 +57,7 @@ guard, `InpCatStopMult`), and at 60 s it closes if price is past the stop or tar
 | Hola Prime 1-Step Fly (**funded `InpRiskPct` 1.5**, CFDBOOST; $8/lot commission) | 935 | **2.0** | 0 | ~~30,762~~ don't buy: rules unreadable (22 Dec audit: ~4K/yr if 1:10 funded + 50% best day) | 12,427 |
 | **FundingPips 1-Step Flex 50K: first account of the plan** (`InpAccountSize` 50000, `InpMaxLev` 20 challenge / 5 funded, **funded `InpRiskPct` 0.9** since 23 Dec, Bi-Weekly payout cycle only; file `fundingpips50k`) | 935 | 1.5 | 0 | about half the 100K row | about half |
 | FXIFY Pay Later 50K (`InpAccountSize` 50000, funded `InpRiskPct` 0.5, `InpMaxLev` 4, `InpFlatHHMM` 1543; file `fxify50k`) | 935 | **1.5** (v1.29) | 0 | about a quarter of the 200K row | about a quarter |
+| FXIFY Pay Later 25K and 10K, for starts below $1,000 (`InpAccountSize` 25000 / 10000, rest as the 50K; files `fxify25k`, `fxify10k`) | 935 | **1.5** | 0 | about half / a fifth of the 50K row | about half / a fifth |
 | Venus 1-Step (challenge and funded 1.0, `InpMaxLev` 20; file `venus`) | 935 | 1.0 | 0 | 50,308 | 1,350 |
 | FundingPips 1-Step Flex (`InpMaxLev` 20 challenge / 5 funded, **funded `InpRiskPct` 0.9** since 23 Dec, Bi-Weekly payout cycle only, official leverage; CFDFPLEV) | 935 | 1.5 | 0 | 26,243 (22 Dec audit) | 2,664 |
 | **Blueberry Prime 2-Step 100K** (23 Dec, best at Blueberry; funded `InpRiskPct` 1.25, `InpMaxLev` 8, `InpNewsHold` **false**: trades every day; separate phase 2 file; files `blueberry_prime_*`, and `blueberry_prime50k_*` for the $50K) | 935 | **2.0** | 0 | 40,435 (average, one funded reset) | 7,308 |
@@ -184,7 +185,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
 4. Proof of ownership: keep `mt5/OpeningDriveScaled.mq5` and the repo history; FundingPips and Goat may ask for source code.
-5. Only then buy: one FundingPips 1 Step Flex **50K** (100K if you start with $5,000; 10K if you start with $500, file `fundingpips10k`; if a 50K fails and you can only afford a 25K, file `fundingpips25k`), then one more account after each payout (plan at the top of the dashboard).
+5. Only then buy: one FundingPips 1 Step Flex **50K** (100K if you start with $5,000; 10K if you start with less than $1,000, file `fundingpips10k`; if a 50K fails and you can only afford a 25K, file `fundingpips25k`), then one more account after each payout (plan at the top of the dashboard).
 
 ## Early-close file (v1.23, required)
 Copy `mt5/early_close_2026_27.csv` into the terminal's `MQL5/Files` and set `InpEarlyCloseFile` = `early_close_2026_27.csv`

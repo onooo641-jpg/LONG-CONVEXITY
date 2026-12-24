@@ -1,0 +1,54 @@
+
+16-23, seeds 3+4; repeat identical: True
+  $  250 T0 None   success 35.0% big loss 57.2% in profit after 1 year 45.0% year 1 median -143 average 8,758 | 2 years median -194 | first payout day 49, never 42.5%
+  $  250 T0 0.0    success 30.2% big loss 64.0% in profit after 1 year 36.5% year 1 median -222 average 7,789 | 2 years median -222 | first payout day 49, never 42.5%
+  $  250 T3 None   success 36.5% big loss 42.5% in profit after 1 year 46.0% year 1 median -23 average 9,654 | 2 years median -33 | first payout day 49, never 42.5%
+  $  250 T3 0.0    success 32.8% big loss 60.0% in profit after 1 year 37.0% year 1 median -219 average 11,125 | 2 years median -221 | first payout day 49, never 42.5%
+  $  250 T3 2000.0 success 37.8% big loss 45.5% in profit after 1 year 45.0% year 1 median -30 average 9,941 | 2 years median -56 | first payout day 49, never 42.5%
+  $  350 T0 None   success 41.2% big loss 47.2% in profit after 1 year 49.5% year 1 median 20 average 10,354 | 2 years median 69 | first payout day 56, never 27.2%
+  $  350 T0 0.0    success 37.2% big loss 53.5% in profit after 1 year 45.5% year 1 median -174 average 10,328 | 2 years median -274 | first payout day 56, never 27.2%
+  $  350 T3 None   success 47.5% big loss 29.5% in profit after 1 year 55.2% year 1 median 251 average 12,116 | 2 years median 3,783 | first payout day 56, never 27.2%
+  $  350 T3 0.0    success 41.8% big loss 49.8% in profit after 1 year 45.2% year 1 median -141 average 12,862 | 2 years median -184 | first payout day 56, never 27.2%
+  $  350 T3 2000.0 success 49.5% big loss 33.2% in profit after 1 year 53.2% year 1 median 236 average 12,394 | 2 years median 7,733 | first payout day 56, never 27.2%
+  $  500 T0 None   success 50.0% big loss 36.5% in profit after 1 year 54.5% year 1 median 156 average 11,873 | 2 years median 11,085 | first payout day 64, never 16.8%
+  $  500 T0 0.0    success 45.8% big loss 47.5% in profit after 1 year 50.0% year 1 median -13 average 12,137 | 2 years median 1,084 | first payout day 64, never 16.8%
+  $  500 T3 None   success 53.8% big loss 34.2% in profit after 1 year 61.5% year 1 median 478 average 13,804 | 2 years median 23,207 | first payout day 64, never 16.8%
+  $  500 T3 0.0    success 48.5% big loss 46.5% in profit after 1 year 52.5% year 1 median 121 average 14,654 | 2 years median 3,444 | first payout day 64, never 16.8%
+  $  500 T3 2000.0 success 54.2% big loss 36.8% in profit after 1 year 60.5% year 1 median 447 average 14,198 | 2 years median 28,273 | first payout day 64, never 16.8%
+  $  750 T0 None   success 57.7% big loss 30.5% in profit after 1 year 55.2% year 1 median 449 average 15,734 | 2 years median 26,965 | first payout day 72, never 7.0%
+  $  750 T0 0.0    success 53.5% big loss 39.5% in profit after 1 year 52.0% year 1 median 95 average 15,289 | 2 years median 24,425 | first payout day 72, never 7.0%
+  $  750 T3 None   success 63.7% big loss 26.2% in profit after 1 year 63.0% year 1 median 1,978 average 17,921 | 2 years median 44,366 | first payout day 72, never 7.0%
+  $  750 T3 0.0    success 58.7% big loss 35.8% in profit after 1 year 58.0% year 1 median 1,635 average 17,888 | 2 years median 44,670 | first payout day 72, never 7.0%
+  $  750 T3 2000.0 success 66.3% big loss 27.5% in profit after 1 year 63.3% year 1 median 1,893 average 18,220 | 2 years median 48,884 | first payout day 72, never 7.0%
+  $1,000 T0 None   success 64.0% big loss 34.0% in profit after 1 year 64.0% year 1 median 12,742 average 29,269 | 2 years median 71,673 | first payout day 49, never 23.2%
+  $1,000 T0 0.0    success 63.3% big loss 36.2% in profit after 1 year 64.0% year 1 median 15,294 average 31,165 | 2 years median 78,904 | first payout day 49, never 23.2%
+  $1,000 T3 None   success 65.5% big loss 31.2% in profit after 1 year 63.7% year 1 median 9,650 average 32,787 | 2 years median 74,382 | first payout day 49, never 23.2%
+  $1,000 T3 0.0    success 61.7% big loss 35.8% in profit after 1 year 62.3% year 1 median 13,406 average 34,086 | 2 years median 78,156 | first payout day 49, never 23.2%
+  $1,000 T3 2000.0 success 64.0% big loss 34.2% in profit after 1 year 62.5% year 1 median 15,294 average 33,648 | 2 years median 77,455 | first payout day 49, never 23.2%
+
+24-26, seeds 3+4; repeat identical: True
+  $  250 T0 None   success 50.2% big loss 41.5% in profit after 1 year 59.5% year 1 median 271 average 15,053 | 2 years median 9,097 | first payout day 60, never 31.8%
+  $  250 T0 0.0    success 45.8% big loss 50.5% in profit after 1 year 50.2% year 1 median 39 average 17,983 | 2 years median -157 | first payout day 60, never 31.8%
+  $  250 T3 None   success 52.2% big loss 31.8% in profit after 1 year 60.5% year 1 median 668 average 16,642 | 2 years median 20,326 | first payout day 60, never 31.8%
+  $  250 T3 0.0    success 46.5% big loss 47.5% in profit after 1 year 49.8% year 1 median 22 average 20,154 | 2 years median 154 | first payout day 60, never 31.8%
+  $  250 T3 2000.0 success 52.8% big loss 33.8% in profit after 1 year 60.2% year 1 median 699 average 17,796 | 2 years median 25,370 | first payout day 60, never 31.8%
+  $  350 T0 None   success 60.2% big loss 28.7% in profit after 1 year 65.3% year 1 median 642 average 17,629 | 2 years median 43,549 | first payout day 67, never 16.5%
+  $  350 T0 0.0    success 56.5% big loss 37.2% in profit after 1 year 61.0% year 1 median 1,666 average 22,732 | 2 years median 50,156 | first payout day 67, never 16.5%
+  $  350 T3 None   success 63.3% big loss 17.8% in profit after 1 year 69.8% year 1 median 2,261 average 20,020 | 2 years median 59,260 | first payout day 67, never 16.5%
+  $  350 T3 0.0    success 59.5% big loss 34.5% in profit after 1 year 62.3% year 1 median 2,431 average 25,210 | 2 years median 70,749 | first payout day 67, never 16.5%
+  $  350 T3 2000.0 success 65.5% big loss 21.0% in profit after 1 year 69.5% year 1 median 2,571 average 21,837 | 2 years median 73,735 | first payout day 67, never 16.5%
+  $  500 T0 None   success 63.3% big loss 26.0% in profit after 1 year 65.0% year 1 median 1,272 average 19,472 | 2 years median 56,843 | first payout day 71, never 10.2%
+  $  500 T0 0.0    success 62.0% big loss 32.0% in profit after 1 year 64.0% year 1 median 4,476 average 24,313 | 2 years median 68,690 | first payout day 71, never 10.2%
+  $  500 T3 None   success 67.8% big loss 22.7% in profit after 1 year 73.2% year 1 median 2,852 average 21,088 | 2 years median 77,403 | first payout day 71, never 10.2%
+  $  500 T3 0.0    success 66.3% big loss 31.2% in profit after 1 year 67.3% year 1 median 3,668 average 27,312 | 2 years median 81,698 | first payout day 71, never 10.2%
+  $  500 T3 2000.0 success 71.2% big loss 24.5% in profit after 1 year 73.0% year 1 median 4,369 average 23,063 | 2 years median 86,896 | first payout day 71, never 10.2%
+  $  750 T0 None   success 71.0% big loss 21.5% in profit after 1 year 65.8% year 1 median 3,294 average 22,732 | 2 years median 72,014 | first payout day 74, never 3.8%
+  $  750 T0 0.0    success 69.0% big loss 26.5% in profit after 1 year 67.5% year 1 median 7,633 average 26,593 | 2 years median 86,865 | first payout day 74, never 3.8%
+  $  750 T3 None   success 77.0% big loss 13.8% in profit after 1 year 76.8% year 1 median 6,728 average 26,030 | 2 years median 92,076 | first payout day 74, never 3.8%
+  $  750 T3 0.0    success 73.8% big loss 22.5% in profit after 1 year 71.8% year 1 median 12,568 average 30,827 | 2 years median 108,927 | first payout day 74, never 3.8%
+  $  750 T3 2000.0 success 80.8% big loss 14.8% in profit after 1 year 75.2% year 1 median 10,291 average 28,227 | 2 years median 106,075 | first payout day 74, never 3.8%
+  $1,000 T0 None   success 78.0% big loss 20.5% in profit after 1 year 78.2% year 1 median 31,349 average 41,800 | 2 years median 122,935 | first payout day 52, never 12.8%
+  $1,000 T0 0.0    success 79.2% big loss 20.2% in profit after 1 year 79.2% year 1 median 36,488 average 46,790 | 2 years median 136,251 | first payout day 52, never 12.8%
+  $1,000 T3 None   success 79.8% big loss 15.8% in profit after 1 year 79.0% year 1 median 32,065 average 47,079 | 2 years median 133,424 | first payout day 52, never 12.8%
+  $1,000 T3 0.0    success 79.5% big loss 19.8% in profit after 1 year 79.2% year 1 median 37,694 average 52,713 | 2 years median 146,859 | first payout day 52, never 12.8%
+  $1,000 T3 2000.0 success 82.2% big loss 17.0% in profit after 1 year 80.0% year 1 median 38,171 average 51,775 | 2 years median 142,853 | first payout day 52, never 12.8%
