@@ -12,3 +12,6 @@ Expected before running: the payout is max(profit, 0), so waiting has value and 
 ## Part B: one Lucid Flex 50K with Z when the first challenge passes
 Costs about $80 plus $49 a month, far less than a second CFD account, and trades differently. **Bk:** the trading day after the first FundingPips account is funded, open one Lucid if cash after it still covers k new first challenges (k = 0.5, 1, 2); if not, at the first payout as in CFDPAIR (N = 1). Everything else as N = 1.
 Compared with the plan and with N = 1. Same choice and adoption rule as A2, but against N = 1 (Jx has the N = 1 option already). Information for Jx, as Lucid itself is his choice. Known then: the pass, cash and fees.
+
+## Addendum J (written after A and B, before running): both together, information only
+C3 (the value used in the bot's 25K and 50K settings files) with N = 1 (one Lucid at the first payout), against the plan, C3 alone and N = 1 alone; both pools, seeds 1 and 2. No new choice is made from it.

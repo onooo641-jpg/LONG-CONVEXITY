@@ -1,4 +1,4 @@
-"""CFDCOAST (docs/PREREG_CFDCOAST_20261224.md): COAST=A1 every cycle per account, A2 first payout of a small start, B Lucid at the first pass.
+"""CFDCOAST (docs/PREREG_CFDCOAST_20261224.md): COAST=A1 every cycle per account, A2 first payout of a small start, B Lucid at the first pass, J both together.
 
 CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv COAST=A1 uv run python -u -m scripts.cfdcoast_20261224
 """
@@ -16,7 +16,7 @@ E, W, C, G, A = PR.E, PR.W, PR.C, PR.G, PR.A
 PART = os.environ.get("COAST", "A1")
 YS = (None, .01, .02, .03, .05)
 CTRL = 99.                                                                # control: same split life, never coasts
-VAR = {"A2": [None] + [("K", y) for y in YS[1:] + (CTRL,)], "B": [None, ("N", 1), ("B", .5), ("B", 1.), ("B", 2.)]}.get(PART, [])
+VAR = {"A2": [None] + [("K", y) for y in YS[1:] + (CTRL,)], "B": [None, ("N", 1), ("B", .5), ("B", 1.), ("B", 2.)], "J": [None, ("K", .03), ("N", 1), ("NK", .03)]}.get(PART, [])
 ANCHOR = '        if P.get("basis", "equity") == "equity":\n'
 COAST = """        if (funded and fu.get("coast") is not None and fu["mode"][0] == "every" and st["bal"] >= max(fu["coast"], fu.get("min_pay", 0.0)) * size
                 and st.get("fpd", 0) >= fu.get("min_pd", 0) and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"])):
@@ -96,8 +96,8 @@ class Lives(E.Lives):
 def grow(lv, lu, cash0, v):
     z0, t0 = E.first_size(cash0), dt.date.fromisoformat(C.LO)
     cash, op, due, npay, y1, slots, bill, on1 = cash0, [], [], 0, None, [], None, None
-    y = v[1] if v and v[0] == "K" else None
-    luc = bool(v) and v[0] in "NB"
+    y = v[1] if v and v[0] in ("K", "NK") else None
+    luc = bool(v) and v[0] in ("N", "B", "NK")
     kb = v[1] if v and v[0] == "B" else None
 
     def buy(k, z, d):
@@ -177,11 +177,11 @@ def grow(lv, lu, cash0, v):
 
 def gjob(j):
     q, h = j
-    lv, lu = Lives(q, h, 1.), PR.Lucid(G["paths"][q][h]) if PART == "B" else None
+    lv, lu = Lives(q, h, 1.), PR.Lucid(G["paths"][q][h]) if PART in "BJ" else None
     if h < 3:
         for c in E.STARTS:
             assert np.allclose(grow(lv, lu, c, None), E.grow(lv, c, E.NOW[:4] + (True,))[:2]), (q, h, c)
-            if PART == "B":
+            if PART in "BJ":
                 assert np.allclose(grow(lv, lu, c, ("N", 1)), PR.grow(lv, lu, c, ("N", 1, 0))[:2]), (q, h, c)
     return j, [[grow(lv, lu, c, v) for c in E.STARTS] for v in VAR]
 
@@ -192,7 +192,7 @@ def main():
     engine()
     G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     W.BK = A.book()
-    if PART == "B":
+    if PART in "BJ":
         PR.zbook()
     if os.environ.get("LEAN_SEED"):
         old = np.random.default_rng
