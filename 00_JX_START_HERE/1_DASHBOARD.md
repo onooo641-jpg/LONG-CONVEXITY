@@ -55,6 +55,27 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 - Profit at quoted spreads; own cash, days and first payout with spreads 1 point worse. All CFD accounts take the same trade, so they win and lose together.
 - Extra: FundedHero (your own session strategies) and TradeDay (5 accounts only). Not recommended: Hex, Alpha Forex Capital, Atlas.
 
+## Fees needed to reach the first payout (24 Dec)
+
+Not the same as fees per year. This is how much you may spend on re-buying before the first payout arrives. It includes funded accounts lost before paying. The worse of the two markets, spreads 1 point worse. **Never 100% certain.**
+
+| Account | 50% chance | 80% | 95% | 99% |
+|---|---|---|---|---|
+| **FundingPips $10K** | $222 | $444 | **$666** | $999 |
+| FXIFY $10K | $168 | $257 | $430 | $613 |
+| FTMO $10K | $294 | $490 | $979 | $1,468 |
+| Blueberry Flex $10K | $310 | $620 | $1,085 | over 1% never paid |
+| FundingPips $100K | $1,332 | $2,664 | $5,328 | $7,326 |
+| FTMO $100K | $1,782 | $3,564 | $5,346 | 2% never paid |
+| FXIFY $200K | $1,054 | $3,107 | $5,185 | $7,253 |
+| Blueberry Flex $100K | $2,505 | $3,340 | $5,845 | $8,350 |
+| Blueberry Prime $100K | $3,248 | $5,684 | $9,744 | $13,804 |
+| BrightFunded $100K | $3,148 | $5,772 | $12,068 | $16,266 |
+| WSFunded $100K ⚠ | $1,587 | $4,232 | $7,406 | $12,167 |
+| Finotive 1-Phase $100K ⚠ | $1,950 | $3,900 | $7,150 | $10,400 |
+| Finotive Pro $100K ⚠ | $2,742 | $4,570 | $8,226 | $10,968 |
+| Venus $100K ⚠ | $900 | $1,350 | $2,250 | $3,150 |
+
 ## Details: all firms on one basis: one account each (23 Dec, current bot settings)
 
 Every CFD row is the average of 200 shuffled histories with today's bot settings. All of it is on paper: no real account has traded yet.
