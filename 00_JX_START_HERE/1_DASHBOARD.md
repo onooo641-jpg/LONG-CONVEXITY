@@ -74,13 +74,13 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 | $1,000 | **+ pause + one Lucid** | **25%** | **$27,900** | 38% / $9,400 |
 | $1,500 | plan before today → **+ pause + one Lucid** | 18% → **14%** | $23,100 → **$35,700** | 29% → 27% / $13,200 → $18,200 |
 | $3,000 | plan before today → **+ pause + one Lucid** | 8% → **6%** | $30,600 → **$43,900** | 12% → 13% / $21,400 → $24,000 |
-| $5,000 | plan before today → **+ pause + one Lucid** | 4% → **2%** | $45,300 → **$55,800** | 7% → 6% / $34,800 → $36,100 |
+| $5,000 | plan before today → **+ one Lucid, no pause** | 4% → **3%** | $45,300 → **$52,300** | 7% → 8% / $34,800 → $35,300 |
 
 1. **Pause:** once your first funded FundingPips account is up 3%, the bot stops until the payout is paid. Bot **v1.30** does this by itself with the new settings files (10K, 25K and 50K).
-2. **One Lucid Flex 50K with Z** after your first CFD payout. With $5,000 or more you can open it as soon as the first challenge passes. With $500, leave Lucid out.
+2. **One Lucid Flex 50K with Z** after your first CFD payout. With $5,000 or more you can open it as soon as the first challenge passes (first year $55,200 instead of $52,300). With $500, leave Lucid out.
 
 - **How much is the pause really worth?** On average about $2,000-3,000 in the first year in 2024-26, and about nothing in 2016-23. It costs nothing. The typical figures in the table jump around more than that.
-- The pause did not pass my own rule at $1,500 and $5,000. At $1,500 it is still on, because it lowered the risk in every run. The $100K file has it off, although the $5,000 row above includes it.
+- The pause did not pass my own rule at $1,500 and $5,000. At $1,500 it is still on, because it lowered the risk in every run. With $5,000 (the $100K file) it is off.
 - Lucid costs about $80 plus $49 a month for CrossTrade; both are in the figures. Not included: a NinjaTrader licence.
 
 ## New: use a discount code every time you buy (24 Dec, late night)
