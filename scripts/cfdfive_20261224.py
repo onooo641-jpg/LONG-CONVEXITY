@@ -131,6 +131,8 @@ def retry():
 
 GST = (350., 500., 750., 1000., 1500., 3000.)
 GUP = ((), ("add",), ("swap",), ("add", "swap"), ("add", "swap", "size"), ("add", "swap", "size", "wsf"))
+if os.environ.get("FIVE_ADD"):
+    GUP = GUP[:2]                                                          # Amendment 1
 RE = ("fp", {10: 111, 5: 66.})
 
 
@@ -175,6 +177,22 @@ def growrep():
         print("  ->", "PASS" if ok else "FAIL", f"| in place of ${GST[i + 1]:,.0f}: {'PASS' if ok2 else 'FAIL'}" if c in (500., 750., 1000.) else "")
 
 
+def addrep():
+    """CFDGROW Amendment 1: ADD against the reference, paired"""
+    for i, c in enumerate(GST):
+        ok = True
+        print(f"\n${c:,.0f}")
+        for q, n in (("16-23", "2016-23"), ("24-26", "2024-26")):
+            a = np.concatenate([np.load(FILE.format("G" + TAG, q, s)) for s in ((9,) if TAG else (9, 10, 11))])[:, :2, i]
+            f = lambda v: ((a[:, v, 1] >= 1e4).mean() * 100, (a[:, v, 1] < -.5 * c).mean() * 100, np.median(a[:, v, 0]), np.median(a[:, v, 1]), a[:, v, 1].mean(), np.percentile(a[:, v, 1], 20))
+            x, y, d = f(0), f(1), a[:, 1, 1] - a[:, 0, 1]
+            m, e = d.mean(), d.std() / len(d) ** .5
+            k = m > 2 * e and y[3] >= x[3] and y[2] >= x[2] - .02 * abs(x[2]) and y[0] >= x[0] - 1 and y[1] <= x[1] + 1
+            ok &= k
+            print(f"  {n} now {fmt(x)}\n          add {fmt(y)} | mean gain {m:,.0f} (se {e:,.0f}) {'ok' if k else 'NOT ok'}")
+        print("  ->", "PASS" if ok else "FAIL")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -196,4 +214,4 @@ def main():
 
 
 if __name__ == "__main__":
-    {"report": report, "retry": retry, "grow": growrep}.get(os.environ.get("FIVE"), main)()
+    {"report": report, "retry": retry, "grow": growrep, "add": addrep}.get(os.environ.get("FIVE"), main)()

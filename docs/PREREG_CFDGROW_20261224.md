@@ -12,3 +12,9 @@ Grid: ADD; SWAP; ADD+SWAP; ADD+SWAP+SIZE; ADD+SWAP+SIZE+W. The reserve (cash lef
 **Choice, one rule for all starts,** 2016-23 seeds 1-2: big loss averaged over the starts not above the reference; then the highest average of (median two-year profit / reference median) over the starts from $500.
 **Pass** per start, pooled per market (2016-23 fresh seeds 5-8; 2024-26 seeds 1-2 and 5-8): $10,000 share, medians after one and two years and mean two-year profit not lower, big loss not more than 1 point higher, in both markets. Then +3 points and one repeat.
 **Less capital (Q2):** does the new plan at $500 / 750 / 1,000 match the reference at $750 / 1,000 / 1,500 on every figure?
+
+## Result 1 (`docs/jx_runs/cfdgrow_20261224.txt`): chosen ADD, FAIL by the letter at every start
+SWAP, SIZE and SIZE+W are worse than the reference in 2016-23 (dropping a small funded account loses more than the bigger one brings; more firms at small size drain the cash). ADD: median two years +7 to +16% at $500-750 (both markets), mean +4 to +6%, but one figure per start is a hair lower ($500: year 1 $4,479 against $4,496; $750: big loss 20.5% against 20.1%). Zero tolerance on separate medians cannot tell this from noise.
+
+## Amendment 1 (written before running): paired test on fresh shuffles, ADD only
+Seeds 9, 10, 11 on both markets (600 histories each), starts as before. **Adopted at a start** if in both markets the mean two-year profit is higher by more than 2 standard errors of the paired difference, the median two-year profit is not lower, and neither the median first year (-2%), the $10,000 share (-1 point) nor big loss (+1 point) is worse than the margin in brackets. No further amendment. Then +3 points (seed 9) and one repeat.

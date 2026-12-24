@@ -1,0 +1,49 @@
+reference            2016-23 two years    7,876   17,757   39,325   75,970  107,633  154,665 | big loss 39.5 32.2 22.8 31.8 22.0  8.5 (mean 26.1) | gain 1.000
+add                  2016-23 two years   10,824   21,025   46,109   74,346  112,294  157,359 | big loss 38.8 32.0 22.2 32.2 21.8  8.5 (mean 25.9) | gain 1.079
+swap                 2016-23 two years    7,164   14,743   31,298   73,344  112,826  153,443 | big loss 40.0 33.0 23.8 32.5 22.5  8.8 (mean 26.8) | gain 0.926
+add+swap             2016-23 two years    4,407   17,887   44,992   75,102  113,349  155,594 | big loss 41.5 31.8 22.2 33.0 22.0  9.2 (mean 26.6) | gain 1.040
+add+swap+size        2016-23 two years      753   10,631   22,500   54,565   91,540  147,431 | big loss 45.8 37.0 27.5 34.2 23.0 10.2 (mean 29.6) | gain 0.739
+add+swap+size+wsf    2016-23 two years      174    4,118   16,621   65,114   94,506  142,778 | big loss 46.8 40.0 29.8 34.0 23.8 10.8 (mean 30.8) | gain 0.663
+CHOSEN ('add',)
+
+$350
+  2016-23 now $10K+  53% | big loss 37.1% | year 1     490 | two years   14,548 | mean   87,458 | unlucky    -333
+          new $10K+  54% | big loss 36.0% | year 1     571 | two years   16,378 | mean   92,579 | unlucky    -333 ok
+  2024-26 now $10K+  68% | big loss 24.8% | year 1   2,020 | two years   73,318 | mean  134,893 | unlucky    -318
+          new $10K+  68% | big loss 25.2% | year 1   2,124 | two years   78,416 | mean  141,249 | unlucky    -317 NOT ok
+  -> FAIL 
+
+$500
+  2016-23 now $10K+  60% | big loss 30.2% | year 1   1,002 | two years   27,359 | mean   99,523 | unlucky    -444
+          new $10K+  60% | big loss 28.9% | year 1   1,144 | two years   30,871 | mean  104,374 | unlucky    -444 ok
+  2024-26 now $10K+  75% | big loss 16.8% | year 1   4,496 | two years   98,287 | mean  150,303 | unlucky   1,073
+          new $10K+  76% | big loss 16.4% | year 1   4,479 | two years  105,412 | mean  158,848 | unlucky   1,907 NOT ok
+  -> FAIL | in place of $750: FAIL
+
+$750
+  2016-23 now $10K+  69% | big loss 20.1% | year 1   2,105 | two years   47,729 | mean  117,498 | unlucky    -391
+          new $10K+  69% | big loss 20.5% | year 1   2,195 | two years   55,475 | mean  122,437 | unlucky    -448 NOT ok
+  2024-26 now $10K+  82% | big loss 11.1% | year 1  10,723 | two years  129,053 | mean  171,782 | unlucky  14,400
+          new $10K+  83% | big loss 10.1% | year 1  11,171 | two years  139,154 | mean  181,674 | unlucky  16,155 ok
+  -> FAIL | in place of $1,000: FAIL
+
+$1,000
+  2016-23 now $10K+  66% | big loss 29.2% | year 1  12,463 | two years   80,932 | mean  141,611 | unlucky    -961
+          new $10K+  65% | big loss 29.4% | year 1  12,128 | two years   79,887 | mean  142,495 | unlucky    -961 NOT ok
+  2024-26 now $10K+  79% | big loss 18.8% | year 1  25,649 | two years  187,619 | mean  218,777 | unlucky   6,598
+          new $10K+  79% | big loss 18.7% | year 1  25,775 | two years  189,037 | mean  219,733 | unlucky   3,180 NOT ok
+  -> FAIL | in place of $1,500: FAIL
+
+$1,500
+  2016-23 now $10K+  74% | big loss 21.0% | year 1  18,026 | two years  115,289 | mean  163,706 | unlucky  -1,412
+          new $10K+  74% | big loss 21.1% | year 1  18,297 | two years  115,674 | mean  163,933 | unlucky  -1,412 NOT ok
+  2024-26 now $10K+  89% | big loss  9.1% | year 1  37,870 | two years  223,517 | mean  247,929 | unlucky  71,188
+          new $10K+  89% | big loss  9.0% | year 1  38,277 | two years  224,055 | mean  248,671 | unlucky  72,405 ok
+  -> FAIL 
+
+$3,000
+  2016-23 now $10K+  87% | big loss  8.4% | year 1  25,804 | two years  161,202 | mean  192,471 | unlucky  29,685
+          new $10K+  87% | big loss  8.6% | year 1  26,178 | two years  161,202 | mean  192,798 | unlucky  30,772 NOT ok
+  2024-26 now $10K+  96% | big loss  2.3% | year 1  45,884 | two years  243,523 | mean  269,784 | unlucky 102,061
+          new $10K+  96% | big loss  2.2% | year 1  46,056 | two years  244,511 | mean  269,925 | unlucky 101,166 ok
+  -> FAIL 
