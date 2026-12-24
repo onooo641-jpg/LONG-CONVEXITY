@@ -23,7 +23,7 @@ def size(k, room, top=50):
     return max(z) if z else None
 
 
-def grow(lv, lu, cash0, plan):
+def grow(lv, lu, cash0, plan, old=False):
     s1, s2, gate = plan
     z0, t0 = E.first_size(cash0), dt.date.fromisoformat(C.LO)
     cash, op, due, npay, y1, slots, bill, first = cash0, [], [], 0, None, [], None, None
@@ -74,7 +74,7 @@ def grow(lv, lu, cash0, plan):
                 else:
                     op.remove(a)
         has = lambda k: any(a[0] == k for a in op)
-        owed = lambda: sum(a[5] for a in op)
+        owed = lambda: sum(a[5] for a in op if not old or a[3] is None or a[3] > d)   # old: a challenge that passes on the day it is bought is not reserved for (CFDSECOND)
         if not npay:
             if s1 in ("X", "XF") and not has("fxify"):
                 z = size("fxify", cash - (111 if s1 == "XF" else 0))
@@ -119,7 +119,7 @@ def gjob(j):
     q, h = j
     lv, lu = S.Lives(q, h, 1.), PR.Lucid(G["paths"][q][h])
     if h < 3:
-        assert np.allclose(grow(lv, lu, 1000., ("FP", "T0", 0.))[:2], S.grow(lv, lu, 1000., "base")), (q, h)
+        assert np.allclose(grow(lv, lu, 1000., ("FP", "T0", 0.), True)[:2], S.grow(lv, lu, 1000., "base")), (q, h)
     return j, [[grow(lv, lu, c, v) for c in STARTS] for v in PL]
 
 
@@ -159,8 +159,8 @@ def main():
     np.random.default_rng = lambda s=None: old(int(seed))
     C.lay_paths()
     np.random.default_rng = old
-    with mp.get_context("fork").Pool(2) as p:
-        for q in ("16-23", "24-26"):
+    with mp.get_context("fork").Pool(4) as p:
+        for q in os.environ.get("TINY_POOL", "16-23,24-26").split(","):
             np.save(f"data/cache/cfdtiny_{q}_{seed}.npy", np.array([v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])], float))
 
 

@@ -9,3 +9,5 @@ Known at each decision: own cash, open accounts, payouts received, list prices. 
 **Present plan:** FP, T0, no Lucid below $1,000; FP, T0, Lucid at once at $1,000.
 **Success** = own profit of at least $10,000 after two years. **Choice per start:** highest success on 2016-23 (mean of seeds 1 and 2), big loss (down more than half) at most the present plan's.
 **Adopted** at $500, $750, $1,000 if on 2024-26 success is at least 3 points higher on both seeds and big loss, mean of both, is not higher. Below $500 there is no present plan: the chosen one is shown as information.
+
+**Note before any result:** the first run stopped at its own check against CFDSECOND: the old code does not reserve the FXIFY activation on the day of purchase if the challenge passes that same day. The new code reserves it (stricter, right). The check now runs with the old rule, the test with the strict one, for the present plan too.
