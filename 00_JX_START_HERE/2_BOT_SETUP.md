@@ -4,6 +4,26 @@ Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.30 (24 Dec): can pause onc
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
+
+## The PC wakes and sleeps by itself (24 Dec)
+
+FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be asleep: the PC wakes itself, the bot trades, and the PC goes back to sleep.
+
+**Set up once** (files in [`auto_pc`](auto_pc)):
+1. Download the repo (green **Code** button > Download ZIP) and unpack it somewhere permanent, such as `Documents`.
+2. Put the bot on its chart in MT5 first (steps below).
+3. Double-click `auto_pc/1_INSTALL.bat`.
+4. Double-click `auto_pc/2_TEST_WAKE.bat`. The PC sleeps and should wake by itself after about 4 minutes. `night_log.txt` then says "TEST OK".
+
+**Every evening:** leave MT5 open, plug the PC in, leave a laptop's lid open, and put the PC to **sleep, not shut down**.
+
+**What it does:** wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday. It stays awake while a trade is open and sleeps about 3 minutes after it closes. It never trades itself. If you are using the PC, it doesn't put it to sleep.
+- On for about 2 hours on an average night, until about 5am on about 1 night in 8.
+- `night_log.txt` shows each night, with PROBLEM or WARNING if something was wrong.
+- After a Windows update restarts the PC, log in and open MT5 again.
+- Tested on a Windows server: reading the bot's log, the timetable and the script. **Not tested: whether your own PC wakes up.** That is what step 4 is for.
+- To remove it: `3_REMOVE.bat`.
+
 ## New in v1.30 (24 Dec): pauses once your first payout is safe
 
 - New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.

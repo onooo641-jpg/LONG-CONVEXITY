@@ -11,7 +11,13 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Last checks before the free trial (24 Dec, latest)
+## Running FundingPips while you sleep (24 Dec, latest)
+
+**Your PC can wake, trade and go back to sleep by itself.** Setup: [bot setup page](2_BOT_SETUP.md), first section. It is on for about 2 hours on an average night. FundingPips bans VPS and VPN, so your own PC stays the only way to run the bot there.
+
+**Placing the trade by phone failed.** Entering 2 minutes late by hand kept 46% of the bot's profit in 2016-23 and 84% in 2024-26 (needed: 80% in both).
+
+## Last checks before the free trial (24 Dec)
 
 All at 66% of the edge, with fills 1 point worse than the backtest and the bad stop fills seen on real ticks.
 

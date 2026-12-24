@@ -615,3 +615,4 @@ Not a separate idea, so not numbered.
 | CFDSURVIVE | How much of the present setting's edge survives | `docs/PREREG_CFDSURVIVE_20261224.md` | 66% (lower of two methods, 85% the other); six accounts $108-133K a year (corrected) |
 | CFDLAST | FundingPips $10K with the 2% daily limit, missed days, lot steps, $750 plan at 66% | `docs/PREREG_CFDLAST_20261224.md` | 2% limit adopted for $5K/$10K only (fragile to bad stops); $750 plan loses over half in 11-27% |
 | CFD10K66 | The $10K table at 66% of the edge | `docs/PREREG_CFD10K66_20261224.md` | FundingPips still best on fees; CMC loses in 2016-23 |
+| CFDPHONE | FundingPips by hand from a phone, no PC | `docs/PREREG_CFDPHONE_20261224.md` | FAIL; replaced by the auto-wake script |

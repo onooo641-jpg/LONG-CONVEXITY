@@ -10,3 +10,8 @@ Jx: find a way to run FundingPips without the PC on. VPN and VPS are banned ther
 - **Data:** NQ 1-minute bars for every arm, also the bot's, 2016-23 and 2024-26; FundingPips $10K, 2% limit, $77, 200 histories.
 - **Rule, fixed now:** main arm SLEEP with L = 2. It is offered to Jx if, in both markets, it keeps at least 80% of the bot's profit a year **and** a payout within $750 of fees in at least 95% of histories. L = 1 and 3, ALARM and MIDNIGHT are reported, not chosen between.
 - Known in time: direction and stop distance at 09:35; exits are clock times, stops and targets are orders at the broker.
+
+## Result (24 Dec): FAIL
+- SLEEP, 2 minutes late: 829 / 1,414 a year against the bot's 1,809 / 1,682 (46% / 84%), payout within $750 89% / 97.5%. 1 minute late keeps 84% / 99% but only 94.5% within $750 in 2016-23; 3 min 61 / 81%, 5 min 81 / 86%; the jumps between minutes show how noisy this is. ALARM 53 / 85%, MIDNIGHT 31 / 61%.
+- Not chosen after the fact: the 1- and 5-minute arms are not offered. Jx is also asleep at that hour.
+- Instead: `00_JX_START_HERE/auto_pc` (Windows wake timer, no trading logic), tested by `.github/workflows/auto_pc.yml`. The wake-up itself can only be tested on Jx's PC.
