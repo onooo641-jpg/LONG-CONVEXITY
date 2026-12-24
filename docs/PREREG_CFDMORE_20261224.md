@@ -8,3 +8,10 @@ Known at each purchase: own cash, open accounts, payouts received.
 **Two worlds:** every payout is paid; each firm (Lucid too) stops after it has paid $25,000 in total and is not bought again.
 **Choice** (one plan for all four starts) on 2016-23, mean of seeds 1 and 2: highest mean of the four median two-year profits, with big loss (mean of the four) at most 0.5 points above the present plan and a median two-year profit in the $25K world not below the present plan's.
 **Adopted** if on 2024-26, on both seeds: median two-year profit (mean of the four) at least 10% higher, average gain above two error margins, big loss not higher on the mean of the seeds, and in the $25K world the median two-year profit is not lower. A pass is repeated on fresh shuffles (seeds 3 and 4, both pools) and must hold there too.
+
+## Result (24 Dec, `docs/jx_runs/cfdmore_20261224.txt`): FAIL, narrowly
+Chosen: T3, Lucid from $2,000, four more firms from $10,000 cash. On 2024-26 the median two-year profit is 1.65x and 1.60x, 1.78x and 1.73x if each firm stops at $25K, but big loss is 9.81% against 9.75%: the rule says not higher, so it fails.
+
+## Addendum M (written after that result, before running): the calmer gate on fresh shuffles
+**One plan, picked by hand from the first result: T3, Lucid from $2,000, four more firms from $20,000 cash (one new account per payout).** Seeds 3 and 4, both pools. **Adopted** if on each pool it meets the adoption rule above unchanged (median two-year profit at least 10% higher and average gain above two error margins on both seeds,
+$25K world not lower on both seeds, big loss not higher on the mean). The $10,000 gate is shown next to it as information. Fresh shuffles remove shuffle luck, not the luck of the weeks themselves.

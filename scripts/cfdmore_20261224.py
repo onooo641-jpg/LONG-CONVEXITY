@@ -16,6 +16,8 @@ STARTS = (500., 1000., 1500., 3000., 5000.)
 EXTRA = ("prime", "wsf", "bright", "ftmo")
 PL = list(itertools.product(("T0", "T3"), (0., 2000.), (None, (1e4, True), (2e4, True), (4e4, True), (1e4, False), (2e4, False), (4e4, False))))
 CAPS = (None, 25000.)
+if os.environ.get("MORE_FRESH"):                                          # addendum M
+    PL = [("T0", 0., None), ("T3", 2000., None), ("T3", 2000., (1e4, True)), ("T3", 2000., (2e4, True)), ("T0", 0., (2e4, True))]
 
 
 def grow(lv, lu, cash0, plan, cap=None):
@@ -144,7 +146,7 @@ def report():
             print(f"  {p[0]} {p[1]:5.0f} {p[2]!s:17s} | {f('big', i, 0)} | {f('med', i, 0)} | {f('y1', i, 0)} | {f('low', i, 0)} || {f('big', i, 1)} | {f('med', i, 1)}")
     m = lambda q, k, w: st[q][k][:, :, w, 1:].mean((0, 2))
     if os.environ.get("MORE_FRESH"):
-        i = PL.index(eval(os.environ["MORE_PLAN"], {}))
+        i = int(os.environ.get("MORE_PLAN", "3"))
     else:
         ok = [i for i in range(len(PL)) if m("16-23", "big", 0)[i] <= m("16-23", "big", 0)[0] + .5 and m("16-23", "med", 1)[i] >= m("16-23", "med", 1)[0]]
         i = max(ok, key=lambda i: m("16-23", "med", 0)[i])
