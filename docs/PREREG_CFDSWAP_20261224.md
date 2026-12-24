@@ -1,0 +1,40 @@
+# CFDSWAP (24 Dec 2026): does a cleared firm sell a better plan than the one we picked?
+
+Jx: "Find more cfd firms and ways to improve profit". Copies at one firm and new small firms failed; swapping the PLAN at a firm that is already cleared adds no new firm risk.
+One account per plan slot: a winner REPLACES the present plan (WSFunded bans copying between funded accounts; copies at one firm failed CFDBIG Addendum E).
+
+## Desk check before this test
+- WSFunded Instant Pro ($55K/yr, "rules incomplete"): OUT. Official FAQ (24 Dec): "EAs or cBots cannot be used on Instant plans (Standard / Pro)"; 15% best day.
+- Velaris Markets Instant (Dec 2026: 4% static loss, no target, $2,200 for $50K): OUT on arithmetic and trust. The fee exceeds the $2,000 loss room; unregulated; index leverage unread.
+- Instant Funding IF Evolve: 40% best-day rule and 1:5 funded indices (third party): OUT. Alpha Direct: EAs disabled: OUT. Maven, MyFundedCapital, Upside Funding: best-day or bot rules: OUT (as before).
+- E8 Zero: no MT5: OUT. No other new launch found in seven searches; the three comparison sites list no name the repo lacks.
+
+## Candidates ($100K; source)
+| Candidate | Fee | Challenge | Funded | Sizing | Replaces |
+|---|---|---|---|---|---|
+| WSFunded Stellar (official FAQ + new-traders page + blog) | 659 (list; 629 shown) | 8% then 5%, 4 days each, 4% daily, 12% static | 4% / 12%, first review 30 days, then 15, 80% | 4 (indices 1:10) | Ultra |
+| WSFunded Rapid (official FAQ) | 529 | 10%, 4 days, 4% / 6% static | same, first 30 then 10 days, 80% | 4 (1:10) | Ultra |
+| WSFunded Power (official FAQ) | 9.99 + 540 on passing | 6%, 4 days, 3% / 6% static | 3%, 6% trailing on balance (no lock), 14 days, 20% best day, 3 days of 0.5%, 80% | 4 (1:10) | Ultra |
+| FundingPips 2-Step Standard (third party) | 652 | 8% then 5%, 3 days each, 5% / 10% static | same, 14 days, 80% | 20 / 5 as the present plan | 1-Step Flex |
+| FundingPips 2-Step Flex (third party) | 555 | 10% then 8%, 1 day, 4% / 12% static | same, 14 days, 80% | 20 / 5 | 1-Step Flex |
+| Finotive 2-Step (third party) | 595 | 7.5% then 5%, 2 days of 0.5% each, 4.5% / 9% static | same, 7 days, 2 days of 0.5%, 80%, strikes as 1-Phase | 10 | 1-Phase |
+| Finotive 2-Step Pro (Terms, third party) | 744 | 7.5% then 5%, 5% / 10% static | Pro engine of FINPRO | 10 | 1-Phase Pro |
+| FXIFY Two Phase Classic (third party) | 549 | 5% then 10%, 4 days, 4% / 10% static, daily on balance | same, 14 days, 25% best day, 80% | 4 | Pay Later 200K |
+| Blueberry Instant Elite (official guide; price third party) | 2,800 | none | no daily, 10% trailing on equity to the start, 14 days, 5 days of 0.5%, 80%; skip news days | 4 (1:10) and 8 | Flex 1-Step |
+
+Stellar's page shows 4% daily in the table and the blog but "5%" in one sentence: 4% is used. The new-traders page may be older than the home page, which does not list Stellar: **on sale = to be checked**.
+
+## Rule, data, costs
+Bot unchanged (OD575 f0.125 k8, one US100 trade a day, flat 15:55, closes at the challenge target). Engine and basis of `allfirms_20261223` (200 resampled histories, 2016-23 and 2024-26, cost 0.0075% + 0/+1/+2 points).
+Risk grid: challenge 1 / 1.5 / 2%, funded 0.5 / 0.75 / 1 / 1.25%. Caps: WSFunded Power 1% (1% per idea) ; WSFunded others 2%; FundingPips funded 0.9% replaces 1 and 1.25 (strike trigger 1%); Blueberry 1.25% (1.5% hard limit).
+Trailing plans keep part of the profit in the account at each payout, otherwise the floor sits on the balance: Elite 5% of size, Power 3% (fixed now, not tuned).
+Choice: highest mean on 2016-23 at +1 point (60 histories). 2024-26 is never used to choose.
+
+## Verdict
+PASS as an account: the usual CFD bar at +1 (2024-26 mean >= $10K, >= 2x median cash, <= 10% losing histories, 2016-23 >= 0, > 0 at +2).
+SWAP only if it passes AND beats the present plan (same basis, adopted settings) by at least 10% in both pools at +1 and on 2024-26 at +2, with median cash at most 1.5x.
+A swap also needs a second replay written without the shared engine (within 5%), an identical re-run, the 22-point rules gate, and presets.
+
+## When each input is known
+Direction, stop: at 09:35 (previous 20 sessions, first five minutes). Size: phase of the account before the entry. Target close: live price against the balance before the trade. Payout: closed balance, days and best day so far.
+News days: published calendar. No trade dropped or merged by a later outcome.
