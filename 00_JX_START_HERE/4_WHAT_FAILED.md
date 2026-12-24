@@ -129,3 +129,7 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Bigger or smaller risk on the first account | 24 Dec 2026 | 11 settings. The best one in 2016-23 made 7% more in 2024-26 and was no safer |
 | FXIFY's $5 challenge from day one | 24 Dec 2026 | Earns more from a $3,000 start, but loses the start slightly more often. Your choice, see the dashboard |
 | BrightFunded paid extras (90% split, weekly payouts, no minimum days, fee refund) | 24 Dec 2026 | Up to 17% more profit, but 12-95% more cash needed |
+| Evercrest, TopTier (TX3), Evertrader, Alpha Funded, Lark 1-Step Max, Fintokei StartTrader (CFD) | 24 Dec 2026 | Evercrest: passes on paper, but reports of refused payouts and contradicting rules. TopTier: too many losing histories. Evertrader, Alpha Funded: bots banned. Lark: no MT5. Fintokei: no Malaysia |
+| Starting with Lucid, or with Lucid and FundingPips on day one (small start) | 24 Dec 2026 | Loses a $500 or $1,000 start more often. Lucid as the second account is better, see the dashboard |
+| Opening two or more new accounts per payout | 24 Dec 2026 | Earns a bit more, but loses the start more often. Keep one new account per payout |
+| Free prop-firm trading competitions | 24 Dec 2026 | Those checked ban bots or have no MT5; winners are up 200-300% |

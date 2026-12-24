@@ -2811,3 +2811,6 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 
 - **2026-12-24 CFDLEAN (Jx: "Keep finding more ways to improve profit with less capital"):** the adopted plan left cash unused after a failed first $50K; buying the largest FundingPips size it still covers cuts the big-loss share at $1,000 by about 10 points. Found because the new replay had to match the old one and did not. The present
   buying order wins because its second account costs $5 up front. Buying that $5 challenge from day one earns more at $3,000+ but loses the start slightly more often (all accounts take the same trade). BrightFunded pays 15% of the evaluation profit after 10% funded growth: overlooked until now, about $1.2K/yr.
+
+- **2026-12-24 CFDDUO (Jx: "Find more cfd firms and ways to improve profit with less capital"):** a plan-level screen (consistry.com rule tables, robots.txt open) replaces firm-name searches: 502 plans, no new pass. First joint replay of Z and the CFD bot on the same weeks: Z at one Lucid account lifts a small start's first year by 20-90% in 2024-26 when added right after the first
+  payout, and hurts when it comes first (small, slow payouts). Fails my both-eras rule because Z has no edge before 2021.

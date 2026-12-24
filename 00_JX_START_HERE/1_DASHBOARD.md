@@ -63,6 +63,34 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
+## New: when to add Lucid, and 502 more plans checked (24 Dec, evening)
+
+**If you run Lucid anyway, add it right after your first CFD payout, not before.** One Lucid Flex 50K with Z, as the second account. Spreads 1 point worse, average of 2 test runs, 2-year histories:
+
+| Start with | Market | Chance of losing more than half: now → with Lucid second | Typical first-year profit: now → with Lucid second |
+|---|---|---|---|
+| $1,000 | 2024-26 | 31% → 28% | $13,200 → $25,300 |
+| $1,000 | older, 2016-23 | 37% → 41% | $6,200 → $7,100 |
+| $1,500 | 2024-26 | 18% → 16% | $23,100 → $33,800 |
+| $1,500 | older, 2016-23 | 29% → 31% | $13,200 → $15,700 |
+| $3,000 | 2024-26 | 8% → 6% | $30,600 → $37,600 |
+| $3,000 | older, 2016-23 | 12% → 13% | $21,400 → $24,200 |
+
+- **Why it helps:** Z trades differently from the CFD bot, so they don't always lose together.
+- **Not adopted as the standard plan:** in the older market the chance of losing went up a little, because Z only started working in 2021. It is your choice.
+- **Don't start with Lucid.** Lucid first loses the start far more often (at $1,000: 47% instead of 31% in 2024-26). With $500, leave Lucid out.
+- Included: Lucid's fees and $49 a month for CrossTrade. Not included: a NinjaTrader licence, if you need to buy one.
+
+**New firms: none added.** I compared the rules of 502 plans at 92 firms, plus every firm name on a second site.
+- **Evercrest $100K** passes on paper ($29,000/yr on $7,100 cash) but is out: traders report refused payouts of $50,417 and about $107,000, and its rules contradict each other on bots.
+- **TopTier (TX3)** loses in too many histories. The other new names ban bots, have no MT5 or don't take Malaysia.
+
+**Free extra at BrightFunded:** its Trade2Earn tokens are paid for trading volume, win or lose. My estimate is roughly one free challenge a year. The exact price only shows in its dashboard.
+
+**Free trading competitions:** no use to us. The ones I could check ban bots, or run on platforms our bot can't use.
+
+---
+
 ## New: more profit from less capital (24 Dec)
 
 I tested five ideas. One is adopted, and it only matters if you start with about $1,000.

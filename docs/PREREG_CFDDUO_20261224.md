@@ -42,3 +42,7 @@ Because Z's edge exists only from 2021 (known, #869), a second reading is printe
 A Lucid payout also unlocks the next CFD account, so part of L3's gain may be the faster unlocking. The unlock limit itself was never varied (CFDLEAN C varied order, reserve and full-size cash).
 **Plans** (no Lucid, reserve 2x open fees and everything else as adopted): U2 = two new accounts per payout received; U9 = after the first payout no limit except the reserve.
 Same choice and adoption rule as Part B, for every start. Also printed as information: L3 with Lucid's payouts not counted for unlocking (L3n).
+
+## Result C (24 Dec, `docs/jx_runs/cfdduo_C_20261224.txt`): NOT adopted
+2016-23 seed 1 chose the present plan at every start (among present, U2, U9). U2 / U9 raise big loss at $1,000 by 1-6 points and at $5,000 by 0-4 points for 10-30% more first-year profit from $3,000 up.
+L3n (Lucid's payouts not counted) keeps most of L3's gain on 2024-26 (first year 20.7K / 22.3K at $1,000 against 25.0K / 25.6K, big loss the same 28%), so the gain is mainly the second signal, not faster unlocking.
