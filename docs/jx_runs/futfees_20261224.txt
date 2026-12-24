@@ -1,0 +1,5 @@
+firm, Z, 2024-26 | average $/yr | cash typical | all fees a year (of which platform) | payouts a year | profit / fees
+  Lucid      | 5,938 | 1,762 | 2,522 (588) | 8,560 | 235%
+  Topstep    | 3,549 | 3,058 | 3,320 (174) | 6,932 | 107%
+  Elevate X  | 4,017 | 3,126 | 3,182 (588) | 7,274 | 126%
+  TTP Prime  | 3,886 | 2,091 | 2,099 (588) | 6,058 | 185%

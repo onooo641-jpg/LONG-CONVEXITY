@@ -32,12 +32,24 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | 10 | CMC Direct | $34,400 | $8,400 | 410% | $5,200 | 660% | 53 | $2,800 | Waiting: commission, bot rebuild |
 | 11 | Audacity Ability One | $24,100 | $5,100 | 470% | $7,700 | 310% | 182 | $14,400 | Waiting: lot size, may lose money |
 
-| # | Futures account (Z) | Profit per year | Own cash needed | ROI on own cash | Days to first payout | First payout |
-|---|---|---|---|---|---|---|
-| 1 | Lucid Flex 50K | $5,900 | $1,800 | 340% | 74 | $1,400 |
-| 2 | Elevate X Standard 50K | $4,000 | $3,100 | 130% | 141 | $1,800 |
-| 3 | TTP Prime 50K | $3,900 | $2,100 | 190% | 136 | $900 |
-| 4 | Topstep 50K | $3,500 | $3,100 | 120% | 112 | $1,800 |
+| # | Futures account (Z) | Profit per year | All fees per year | ROI on all fees | Own cash needed | ROI on own cash | Days to first payout | First payout |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Lucid Flex 50K | $5,900 | $2,500 | **240%** | $1,800 | 340% | 74 | $1,400 |
+| 2 | Elevate X Standard 50K | $4,000 | $3,200 | **130%** | $3,100 | 130% | 141 | $1,800 |
+| 3 | TTP Prime 50K | $3,900 | $2,100 | **190%** | $2,100 | 190% | 136 | $900 |
+| 4 | Topstep 50K | $3,500 | $3,300 | **110%** | $3,100 | 120% | 112 | $1,800 |
+
+**Totals if every account in the group runs at once**
+
+| Group | Profit per year (fees already taken off) | All fees per year | ROI on all fees | Own cash needed |
+|---|---|---|---|---|
+| **6 ready CFD accounts without ⚠** | **$169,500** | **$24,100** | 700% | $25,300 |
+| 4 ready CFD accounts with ⚠ | $184,800 | $29,300 | 630% | $18,900 |
+| All 10 ready CFD accounts | $354,300 | $53,300 | 660% | $44,200 |
+| 3 waiting CFD accounts | $91,000 | $16,400 | 550% | $16,100 |
+| 4 futures accounts | $17,400 | $11,100 | 160% | $10,000 |
+
+- Payouts pay most of the yearly fees, so your own cash is less than all fees. In a bad case the 10 ready CFD accounts need about $75,000 of your own cash.
 
 - Small accounts have a much lower ROI than these. A Finotive $2.5K makes about 66% on all fees in a typical year.
 - Profit at quoted spreads; own cash, days and first payout with spreads 1 point worse. All CFD accounts take the same trade, so they win and lose together.
