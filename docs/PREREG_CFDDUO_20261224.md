@@ -1,0 +1,32 @@
+# CFDDUO (24 Dec 2026): more CFD firms, and more profit with less capital (Jx)
+
+## Search first
+- Every plan rule table on consistry.com (502 plans, 92 firms) and every firm name on propfirmstats.com was compared with this repo (`docs/jx_runs/cfdplans_20261224.txt`). Plans with a loss limit at least as big as the
+  target that were not priced before: **out at Stage 0** Lark 1-Step Max (no MT5; one trade losing over 1% is a breach), Alpha Funded 1-Step Lite and Evertrader (bots banned), Fintokei StartTrader (Malaysia not accepted), Propanium
+  Boost (3% daily profit cap), FunderBlu and OneFunded (bots banned), TopTier Flex (2% daily profit cap), Funded Friday (bots banned), SGB (Iran).
+- **Free competitions** (never tested before): Audacity, FundingPips and OneStopProp ban bots in them, FundedFast runs on its own app and ranks by consistency, Pipster has no MT5. Audacity's current leader is up 325% on $100K: out of reach at our risk. KILL at Stage 0.
+- **BrightFunded Trade2Earn** (official page): 0.2 tokens per $100,000 traded on indices, win or lose, challenge and funded. Prices only in the dashboard. Program totals: 175,000 tokens earned, 250 free evaluations redeemed, so at most about
+  700 tokens each on average. The bot trades about $0.8M one way a day: 400-800 tokens a year. A free bonus of perhaps one evaluation a year; nothing to test.
+
+## Part A: two firms never priced (rules from review sites; own sites not reachable here, so never better than "waiting")
+| Plan (100K) | Fee | Target | Daily / max | Funded |
+|---|---|---|---|---|
+| Evercrest 1-Step Standard | $479 (35% code exists) | 10%, 3 days | 4% / 6% static | every 14 days, 80%, min 1%, fee back after 4 payouts |
+| Evercrest 2-Step Plus | $779 | 8% + 5%, 3 days | 4% / 10% static | same |
+| TopTier (TX3) Pro Challenge | $499 assumed | 10% + 5%, 3 days | 5% / 10% static | on demand (weekly here), 80%, min 2%, best day <= 30%, no trades around news |
+Index leverage not published: sizing 4 and 8. Setting search and pass bar exactly as `cfdswap_20261224` (risk on 2016-23 at +1; pass = 2024-26 at +1 >= $10K, >= 2x cash, losing <= 10%, 2016-23 >= 0, still positive at +2).
+Known problem at Evercrest: sources disagree on whether bots are allowed, and one review found its terms, price page and help pages contradict each other with the binding agreement unpublished.
+
+## Part B: one Lucid Flex 50K with Z next to the small CFD start
+Why: all CFD accounts take the same trade; Z is another signal at another kind of firm, with small fees (about $80 a try). Jx plans to run Lucid anyway.
+**Data:** Z's trades (Lucid's rules, $1,300 risk, as the published figure) taken from the **same source weeks** as each CFD history, moved by the same days. Check first: one Lucid account gives $6,367/yr (2024-26) and $2,205 (2016-23) before
+$588/yr CrossTrade and currency cost; published 5,938 and 1,513. Lucid costs here: $49 a month while the slot is open, 2% currency cost as everywhere (repo's FX), first fee paid at purchase. The slot re-buys itself; it closes for good if cash cannot pay a fee.
+**Plans** (base = adopted plan with the leftover rule; a Lucid payout counts as a payout):
+- L1: Lucid from day one if at least $160 is left after the FundingPips purchase; otherwise after the first payout.
+- L1r: the same, but only if the cash left also covers one more FundingPips account of the start size.
+- L2: Lucid alone until its first payout (or its slot closes); then the present plan.
+- L3: Lucid as the second account, right after the first payout.
+- L4: Lucid last, after the four CFD accounts are open.
+**Known at each decision:** cash, list prices, own accounts' state. **Choice per start** ($500, $1,000, $1,500, $3,000, $5,000) on 2016-23, seed 1, +1: lowest big-loss share among plans whose median first year is not below the present one's.
+Because Z's edge exists only from 2021 (known, #869), a second reading is printed as information: the plan with the lowest big loss on 2024-26. It decides nothing.
+**Adopt for that start** if on 2024-26 seed 1 and both pools with seed 2 the big-loss share is never higher and the median first year never lower, and on average big loss falls at least 3 points or the first year rises at least 10%. Passed plans are re-run.

@@ -1,0 +1,503 @@
+consistry.com plan rule tables, read 24 Dec 2026: firm | plan | (target, daily, max, type) per phase
+acidfirm | AcidFirm AcidEasy One-Step | 6%/None/4%/Intraday trailing
+acidfirm | AcidFirm AcidInstant Instant Funding | no percentage table
+alpha-capital | Alpha Capital Pro 8% | 8%/4%/8%/Static; 5%/4%/8%/Static
+alpha-capital | Alpha Capital Pro 6% | 6%/3%/6%/Static; 6%/3%/6%/Static
+alpha-capital | Alpha Capital One 10% | 10%/4%/6%/Intraday trailing
+alpha-capital | Alpha Capital Alpha 99 | 5%/1%/3%/End-of-day trailing
+alpha-capital | Alpha Capital Swing | 10%/5%/10%/Static
+alpha-capital | Alpha Capital Direct | None/3%/5%/Intraday trailing
+alpha-funded | Alpha Funded 1 Step Lite | 10%/3%/10%/Static
+alpha-funded | Alpha Funded 1 Step PRO | 8%/3%/6%/Not stated by the firm
+alpha-funded | Alpha Funded 2 Step Classic | 10%/5%/10%/Static
+alpha-funded | Alpha Funded 2 Step Standard | 8%/5%/10%/Static
+alpha-funded | Alpha Funded Instant Funding | None/3%/5%/Intraday trailing
+alpha-funded | Alpha Funded Instant Funding PRO | None/3%/5%/Intraday trailing
+alpha-futures | Alpha Futures Zero | no percentage table
+alpha-futures | Alpha Futures Standard | no percentage table
+alpha-futures | Alpha Futures Advanced | no percentage table
+alpha-futures | Alpha Futures Alpha Daily | no percentage table
+alpha-futures | Alpha Futures Direct | no percentage table
+apex | Apex Evaluation (intraday trail) | no percentage table
+apex | Apex Evaluation (end-of-day trail) | no percentage table
+apex | Apex Performance Account (intraday trail) | no percentage table
+apex | Apex Performance Account (end-of-day trail) | no percentage table
+apex | Apex Performance Account (Legacy, bought before 1 Mar 2026) | no percentage table
+aquafunded-futures | AquaFunded Futures Flex Daily Loss | no percentage table
+aquafunded-futures | AquaFunded Futures Flex No Daily Loss | no percentage table
+aquafunded-futures | AquaFunded Futures Bolt | no percentage table
+aquafunded-futures | AquaFunded Futures Daily (intraday drawdown) | no percentage table
+aquafunded-futures | AquaFunded Futures Daily (end-of-day drawdown) | no percentage table
+aquafunded-futures | AquaFunded Futures Instant | no percentage table
+aquafunded | AquaFunded Instant | None/3%/5%/Intraday trailing
+aquafunded | AquaFunded 1-Step | 9%/3%/6%/Intraday trailing
+aquafunded | AquaFunded Pay After Pass | 3%/None/5%/Intraday trailing
+aquafunded | AquaFunded 2-Step Elite | 8%/4%/12%/Static; 5%/4%/12%/Static
+aquafunded | AquaFunded 2-Step Pro | 10%/5%/10%/Intraday trailing
+aquafunded | AquaFunded 2-Step Standard | 8%/4%/8%/Static; 5%/4%/8%/Static
+atlas-funded | Atlas Funded 2 Step | 8%/5%/10%/Static
+atlas-funded | Atlas Funded 2 Step Pro | 7%/4%/8%/Static
+atlas-funded | Atlas Funded 1 Step | 10%/4%/7%/Static
+atlas-funded | Atlas Funded 1 Step Pro | 8%/4%/6%/Static
+atlas-funded | Atlas Funded Instant | None/3%/5%/End-of-day trailing
+atlas-funded | Atlas Funded Instant Zero | no percentage table
+atlas-funded | Atlas Funded Access (Pay Later) | 3%/5%/10%/Intraday trailing
+atlas-funded | Atlas Funded Futures Standard | no percentage table
+atlas-funded | Atlas Funded Futures Apex | no percentage table
+atlas-funded | Atlas Funded Futures Daily | no percentage table
+atlas-funded | Atlas Funded Futures Direct | no percentage table
+atmos-funded | Atmos Funded 2-Step Standard | 10%/5%/10%/Static
+atmos-funded | Atmos Funded Instant Funding | None/3%/5%/Intraday trailing
+atmos-funded | Atmos Funded Nova (1-Step) | 5%/4%/8%/Intraday trailing
+audacity-capital | Audacity Capital Ability Challenge | 10%/7.5%/15%/Static
+audacity-capital | Audacity Capital Ability One | 10%/3%/6%/Static
+audacity-capital | Audacity Capital FTP Instant Funding | None/5%/10%/Static
+bem-funding | BEM One | 9%/3%/6%/Intraday trailing
+bem-funding | BEM One Only | 6%/3%/6%/Intraday trailing
+bem-funding | BEM Classic | 9%/4.5%/9%/Static
+bem-funding | BEM Classic Swing | 9%/4.5%/9%/Static
+bloom-funded | Bloom Funded 1-Step | 10%/4%/8%/Intraday trailing
+bloom-funded | Bloom Funded 2-Step | 8%/4%/6%/Static; 5%/4%/6%/Static
+bloom-funded | Bloom Funded Instant | None/3%/6%/Intraday trailing
+blue-guardian | Blue Guardian 2 Step Standard | 8%/4%/8%/Static
+blue-guardian | Blue Guardian 1 Step Standard | 9%/4%/6%/Intraday trailing
+blue-guardian | Blue Guardian 1 Step Nano | 10%/4%/6%/Intraday trailing
+blue-guardian | Blue Guardian 2 Step Nano | 8%/3%/10%/Static; 5%/3%/10%/Static
+blue-guardian | Blue Guardian Instant Standard | None/3%/6%/Intraday trailing
+blue-guardian | Blue Guardian Instant Starter | None/3%/5%/Intraday trailing
+blue-guardian | Blue Guardian Futures Elite | no percentage table
+blue-guardian | Blue Guardian Futures Reserve | no percentage table
+blue-guardian | Blue Guardian Futures Zero (end-of-day drawdown) | no percentage table
+blue-guardian | Blue Guardian Futures Zero (intraday drawdown) | no percentage table
+blue-guardian | Blue Guardian Futures Direct | no percentage table
+blueberry-funded | Blueberry Funded 1-Step | 10%/4%/6%/Static
+blueberry-funded | Blueberry Funded Flex 1-Step | 12%/3%/12%/Static
+blueberry-funded | Blueberry Funded Prime 2-Step | 8%/4%/10%/Static; 6%/4%/10%/Static
+blueberry-funded | Blueberry Funded Instant Lite | None/2%/4%/Intraday trailing
+blueberry-funded | Blueberry Funded Instant Elite | no percentage table
+blueberry-futures | Blueberry Futures Ascent | no percentage table
+blueberry-futures | Blueberry Futures Accelerated | no percentage table
+breakout | Breakout 1-Step Classic | 10%/3%/6%/Static
+breakout | Breakout 1-Step Pro | 12%/3%/5%/Static
+breakout | Breakout 1-Step Turbo | no percentage table
+brightfunded | BrightFunded 2-Step Classic | 10%/5%/10%/Static
+brightfunded | BrightFunded 2-Step Bright | 8%/4%/8%/Static; 5%/4%/8%/Static
+brightfunded | BrightFunded 1-Step | 10%/3%/6%/Intraday trailing
+brightfunded | BrightFunded 1-Step Daily | 10%/3%/6%/Intraday trailing
+brightfunded | BrightFunded Instant | None/3%/5%/Intraday trailing
+brightfunded | BrightFunded Free $1K Challenge (F1KC) | 10%/3%/6%/Intraday trailing
+brightfunded | BrightFunded Futures BrightPlus | no percentage table
+brightfunded | BrightFunded Futures BrightCore | no percentage table
+bulenox | Bulenox Qualification (EOD drawdown) | no percentage table
+city-traders-imperium | City Traders Imperium 2-Step Challenge | 10%/5%/10%/Static
+city-traders-imperium | City Traders Imperium 1-Step Challenge | 8%/None/5%/Intraday trailing
+city-traders-imperium | City Traders Imperium Instant Funding | no percentage table
+city-traders-imperium | City Traders Imperium Direct Funding | no percentage table
+crypto-fund-trader | Crypto Fund Trader 2 Phases | 8%/5%/10%/Static
+crypto-fund-trader | Crypto Fund Trader 1-Phase Classic (ex 1-Step) | 10%/3%/6%/Static
+crypto-fund-trader | Crypto Fund Trader 1-Phase Pro (ex 1-Step) | 12%/3%/5%/Static
+crypto-fund-trader | Crypto Fund Trader 1-Phase Turbo (ex 1-Step) | no percentage table
+crypto-fund-trader | Crypto Fund Trader former 1 Phase (trailing) | 10%/4%/6%/Intraday trailing
+crypto-fund-trader | Crypto Fund Trader Instant | None/4%/6%/Static
+daytraders | DayTraders Trail | no percentage table
+daytraders | DayTraders Static | no percentage table
+daytraders | DayTraders EOD | no percentage table
+daytraders | DayTraders S2F (Instant) | no percentage table
+daytraders | DayTraders S2L (Live) evaluation | no percentage table
+e8-futures | E8 Futures Zero Starter | no percentage table
+e8-futures | E8 Futures Zero MAX | no percentage table
+e8-markets | E8 One | 9%/4%/6%/Intraday trailing
+e8-markets | E8 Pro | 6%/2.5%/6%/Static
+e8-markets | E8 Pro 8% | 8%/2.5%/8%/Static
+e8-markets | E8 Pro 10% | 10%/2.5%/10%/Static
+e8-markets | E8 Classic | 8%/2%/4%/Static
+e8-markets | E8 Signature | 6%/None/4%/End-of-day trailing
+earn2trade | Earn2Trade Gauntlet Mini | no percentage table
+earn2trade | Earn2Trade Trader Career Path | no percentage table
+eightcap-challenges | Eightcap Challenges One Phase | 10%/4%/8%/Static
+eightcap-challenges | Eightcap Challenges Two Phase | 9%/5%/10%/Static
+equity-edge | Equity Edge 1-Step Legacy | 10%/4%/6%/Intraday trailing
+equity-edge | Equity Edge 1-Step Swift | 8%/3%/5%/Intraday trailing
+equity-edge | Equity Edge 1-Step Flagship | 10%/4%/6%/Intraday trailing
+equity-edge | Equity Edge 2-Step Legacy | 10%/5%/10%/Static
+equity-edge | Equity Edge 2-Step Swift | 8%/4%/8%/Static; 5%/4%/8%/Static
+equity-edge | Equity Edge 2-Step Flagship | 8%/4%/10%/Static; 5%/4%/10%/Static
+equity-edge | Equity Edge Instant | None/3%/5%/Intraday trailing
+eze-funded | EZE Funded 1 Step | 12%/4%/8%/Static
+eze-funded | EZE Funded 1 Step Pro | 12%/3%/6%/Static
+eze-funded | EZE Funded 2 Step | 10%/5%/10%/Static
+eze-funded | EZE Funded 2 Step Prime | 10%/5%/10%/Static
+eze-funded | EZE Funded 2 Step Pro | 8%/5%/8%/Static
+eze-funded | EZE Funded 3 Step | 4%/3%/8%/Static; 5%/3%/8%/Static; 8%/3%/8%/Static
+eze-funded | EZE Funded Exclusive (2 Step) | 4%/3%/8%/Static; 8%/3%/8%/Static
+eze-funded | EZE Funded EZE One (1 Step) | 6%/2%/4%/Static
+eze-funded | EZE Funded EZE Duo (2 Step) | 5%/2%/6%/Static; 5%/2%/6%/Static
+eze-funded | EZE Funded EZE Direct | no percentage table
+finotive-funding | Finotive Funding Two-Step | 7.5%/4.5%/9%/Static; 5%/4.5%/9%/Static
+finotive-funding | Finotive Funding One-Step | 10%/4%/7.5%/Static
+finotive-funding | Finotive Funding Two-Step Solo FX | 10%/5%/10%/Static
+finotive-funding | Finotive Funding Instant Standard | None/3.5%/7%/Static
+finotive-funding | Finotive Funding Instant Lite | None/3%/6%/Static
+finotive-funding | Finotive Funding Pro One-Step | 10%/4%/8%/Static
+finotive-funding | Finotive Funding Pro Two-Step | 7.5%/5%/10%/Static
+finotive-futures | Finotive Futures 1-Step Challenge | no percentage table
+finotive-futures | Finotive Futures Instant Account | no percentage table
+finotive-futures | Finotive Futures Flex Challenge | no percentage table
+fintokei | Fintokei ProTrader | 8%/5%/10%/Static; 6%/5%/10%/Static
+fintokei | Fintokei ProTrader Swing | 8%/5%/10%/Static; 6%/5%/10%/Static
+fintokei | Fintokei SwiftTrader | 6%/2%/3%/Static
+fintokei | Fintokei StartTrader | 3%/2%/8%/Static
+for-traders | Classic (2-Step) | 8%/4%/8%/Static; 5%/4%/8%/Static
+for-traders | Fast (1-Step, trailing) | 9%/3%/6%/Trailing
+for-traders | Fast Static (1-Step, static) | 10%/3%/6%/Static
+for-traders | Pay After Pass (1-Step) | 2%/3%/6%/Trailing
+for-traders | Instant Funding | None/3%/5%/Trailing
+for-traders | Instant Pro | no percentage table
+ftmo-futures | FTMO Futures Growth | no percentage table
+ftmo-futures | FTMO Futures Pro | no percentage table
+ftmo | FTMO 2-Step | 10%/5%/10%/Static
+ftmo | FTMO 2-Step Swing | 10%/5%/10%/Static
+ftmo | FTMO 1-Step | 10%/3%/10%/End-of-day trailing
+ftmo | FTMO 1-Step Swing | 10%/3%/10%/End-of-day trailing
+ftmo | FTMO Instant Account | None/3%/10%/Intraday trailing
+funded-elite | FundedElite 1-Step + Free Retry | 12%/3%/8%/Static
+funded-elite | FundedElite 2-Step + Free Retry | 8%/5%/8%/Static
+funded-elite | FundedElite LITE 1-Step | 12%/3%/6%/Static
+funded-elite | FundedElite LITE 2-Step | 10%/4%/8%/Static; 5%/4%/8%/Static
+funded-elite | FundedElite Instant | None/3%/6%/Intraday trailing
+funded-elite | FundedElite Instant Elite | None/3%/6%/Intraday trailing
+funded-elite | FundedElite Catalyst | 8%/3%/6%/Intraday trailing
+funded-elite | FundedElite Flash Activation | 6%/3%/6%/Static
+funded-elite | FundedElite ATOM 1-Step | 8%/4%/6%/Intraday trailing
+funded-elite | FundedElite ATOM 2-Step | 8%/3%/10%/Static; 5%/3%/10%/Static
+funded-friday | Funded Friday One Step | 10%/3%/6%/Intraday trailing
+funded-friday | Funded Friday Two Step | 10%/5%/8%/Intraday trailing; 8%/5%/8%/Intraday trailing
+funded-friday | Funded Friday Instant Fund | None/3%/5%/Intraday trailing
+funded-futures-family | Funded Futures Family Prime | no percentage table
+funded-futures-family | Funded Futures Family Premier+ (end-of-day) | no percentage table
+funded-futures-family | Funded Futures Family Premier+ (intraday) | no percentage table
+funded-futures-family | Funded Futures Family Velocity | no percentage table
+funded-futures-family | Funded Futures Family Straight to Funded | no percentage table
+funded-futures-family | Funded Futures Family S2F Payday | no percentage table
+funded-futures-family | Funded Futures Family Choice | no percentage table
+funded-futures-family | Funded Futures Family Sniper 25K | no percentage table
+funded-trader-markets | Funded Trader Markets 1 Step Nitro | 10%/4%/6%/Intraday trailing
+funded-trader-markets | Funded Trader Markets 2 Step Plus | 8%/4%/10%/Static; 5%/4%/10%/Static
+funded-trader-markets | Funded Trader Markets Instant Standard | None/3%/5%/Intraday trailing
+funded-trader-markets | Funded Trader Markets Instant Pro | no percentage table
+funded-trader-markets | Funded Trader Markets Instant Plus | None/3%/6%/Intraday trailing
+funded-trading-plus | Funded Trading Plus 1-Step Express | 10%/4%/6%/Intraday trailing
+funded-trading-plus | Funded Trading Plus Instant Funding | no percentage table
+funded-trading-plus | Funded Trading Plus 2-Step Classic | 7%/4%/8%/Static; 7%/4%/8%/Static
+fundednext-futures | FundedNext Futures Flex | no percentage table
+fundednext-futures | FundedNext Futures Rapid Pro | no percentage table
+fundednext-futures | FundedNext Futures Rapid Daily | no percentage table
+fundednext-futures | FundedNext Futures Direct Account | no percentage table
+fundednext | FundedNext Stellar 2-Step | 8%/5%/10%/Static
+fundednext | FundedNext Stellar 1-Step | 10%/3%/6%/Static
+fundednext | FundedNext Stellar Lite | 8%/4%/8%/Static
+fundedx | FundedX 1-Phase | 10%/4%/7%/Not stated by the firm
+fundedx | FundedX 2-Phase | 8%/5%/10%/Not stated by the firm
+fundedx | FundedX Turbo | 5%/3%/4%/Not stated by the firm
+fundedx | FundedX Instant | None/3%/5%/Not stated by the firm
+funderblu | FunderBlu 1-Step Standard (Flex) | 9%/3%/9%/Intraday trailing
+funderblu | FunderBlu 2-Step Standard (Flex) | 6%/5%/10%/Static; 6%/5%/10%/Static
+funderblu | FunderBlu Instant Standard (Flex) | None/3%/6%/Static
+funderblu | FunderBlu Gen Z 1-Step | 12%/3%/12%/Static
+funderblu | FunderBlu Gen Z 2-Step | 8%/5%/12%/Static; 6%/5%/12%/Static
+funderblu | FunderBlu Gen Z Instant | None/3%/6%/Intraday trailing
+funderblu | FunderBlu Instant Live | None/3%/8%/Static
+fundingpips | FundingPips 2 Step Standard | 8%/5%/10%/Static
+fundingpips | FundingPips 2 Step Standard, 3% daily | 8%/3%/10%/Static; 5%/3%/10%/Static
+fundingpips | FundingPips 2 Step Pro | 6%/3%/6%/Static; 6%/3%/6%/Static
+fundingpips | FundingPips 1 Step Flex | 12%/3%/12%/Static
+fundingpips | FundingPips 1 Step Flex, 2% daily | 12%/2%/12%/Static
+fundingpips | FundingPips 2 Step Flex | 10%/4%/12%/Static; 8%/4%/12%/Static
+fxify | FXIFY One Phase | 10%/3%/6%/Intraday trailing
+fxify | FXIFY Two Phase Classic | 5%/4%/10%/Static; 10%/4%/10%/Static
+fxify | FXIFY Two Phase Standard | 10%/4%/10%/Intraday trailing; 5%/4%/10%/Intraday trailing
+fxify | FXIFY Two Phase Pro | 8%/4%/8%/Static
+fxify | FXIFY Three Phase | no percentage table
+fxify | FXIFY Lightning | 5%/3%/4%/Intraday trailing
+fxify | FXIFY Instant Funding Standard | no percentage table
+fxify | FXIFY Instant Funding Lite | None/3%/4%/Intraday trailing
+goat-funded-futures | Goat Funded Futures EOD Challenge | no percentage table
+goat-funded-futures | Goat Funded Futures 1-Day-Pass-Plan | no percentage table
+goat-funded-futures | Goat Funded Futures Flex Challenge | no percentage table
+goat-funded-futures | Goat Funded Futures GOAT Daily (Daily Payouts) | no percentage table
+goat-funded-futures | Goat Funded Futures Instant | no percentage table
+goat-funded-trader | Goat Funded Trader 1 Step | 10%/3%/6%/Static
+goat-funded-trader | Goat Funded Trader 1 Step, 2% daily | 10%/2%/6%/Static
+goat-funded-trader | Goat Funded Trader 2-Step | 10%/5%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step GOAT | 8%/4%/10%/Static; 6%/4%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step GOAT 1% Floating | 8%/4%/10%/Static; 6%/4%/10%/Static
+goat-funded-trader | Goat Funded Trader Instant GOAT | None/3%/6%/Intraday trailing
+goat-funded-trader | Goat Funded Trader Instant HERO | None/3%/5%/Intraday trailing
+goat-funded-trader | Goat Funded Trader Instant Premium | None/3%/6%/Intraday trailing
+goat-funded-trader | Goat Funded Trader Instant Daily | no percentage table
+goat-funded-trader | Goat Funded Trader Instant Daily Static | no percentage table
+goat-funded-trader | Goat Funded Trader 2 Step Promo $100K | 10%/3%/8%/Static; 5%/3%/8%/Static
+goat-funded-trader | Goat Funded Trader 2-Step Premium (Step 2 5%, 4% daily) | 10%/4%/10%/Static; 5%/4%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step Premium (Step 2 6%, 4% daily) | 10%/4%/10%/Static; 6%/4%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step Premium (Step 2 5%, 3% daily) | 10%/3%/10%/Static; 5%/3%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step Premium (Step 2 6%, 3% daily) | 10%/3%/10%/Static; 6%/3%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step Premium (Step 2 5%, 5% daily) | 10%/5%/10%/Static
+goat-funded-trader | Goat Funded Trader 2-Step Premium (Step 2 6%, 5% daily) | 10%/5%/10%/Static; 6%/5%/10%/Static
+goat-funded-trader | Goat Funded Trader Pay Later | 3%/None/8%/Intraday trailing
+goat-funded-trader | Goat Funded Trader Goat Stride | None/3%/5%/Intraday trailing
+hash-hedge | Hash Hedge Two-stage Challenge | 6%/5%/8%/Static
+hash-hedge | Hash Hedge One-stage Challenge | 10%/3%/6%/Static
+holaprime | Hola Prime 2-Step Pro | 8%/5%/10%/Static
+holaprime | Hola Prime 2-Step Pro 200K | 8%/4%/8%/Static; 5%/4%/8%/Static
+holaprime | Hola Prime 1-Step Prime | 10%/3%/6%/Static
+holaprime | Hola Prime 2-Step Prime | 8%/5%/10%/Static
+holaprime | Hola Prime 2-Step Prime 200K | 8%/4%/8%/Static; 5%/4%/8%/Static
+holaprime | Hola Prime 2-Step Prime X | 10%/5%/10%/Static
+holaprime | Hola Prime 2-Step Lite | 8%/3%/8%/Static; 4%/3%/8%/Static
+holaprime | Hola Prime Direct | None/3%/7%/End-of-day trailing
+iq-capital | IQ Capital CFD/Crypto Core | 8%/None/6%/Intraday trailing
+iq-capital | IQ Capital CFD/Crypto Rapid | 6%/None/3%/Intraday trailing
+iq-capital | IQ Capital CFD/Crypto Instant Funding | no percentage table
+iq-capital | IQ Capital Futures Core | no percentage table
+iq-capital | IQ Capital Futures Core-DLL | no percentage table
+iq-capital | IQ Capital Futures Rapid | no percentage table
+iq-capital | IQ Capital Futures Instant Funding | no percentage table
+iq-capital | IQ Capital Futures Instant Funding DLL | no percentage table
+iq-capital | IQ Capital Futures Flex | no percentage table
+iq-capital | IQ Capital Futures Flex No-DLL | no percentage table
+kraken-prop | Kraken Prop Starter | 10%/3%/6%/Static
+kraken-prop | Kraken Prop Intermediate | 12%/3%/5%/Static
+kraken-prop | Kraken Prop Advanced | no percentage table
+lark-funding | Lark Funding 1-Step Career | 10%/5%/7%/Static
+lark-funding | Lark Funding 1-Step Max | 12%/5%/12%/Static
+lark-funding | Lark Funding 3-Step Evaluation | 5%/None/5%/Static; 4%/None/5%/Static; 3%/None/5%/Static
+lark-funding | Lark Funding Instant | None/5%/8%/Intraday trailing
+lark-funding | Lark Funding 1-Step Beta (Build 001) | 9%/None/4%/Static
+leveraged | Leveraged ONE (1-Step) | 6%/3%/6%/Intraday trailing
+leveraged | Leveraged Sprint (1-Step) | no percentage table
+leveraged | Leveraged Instant | None/3%/6%/Intraday trailing
+leveraged | Leveraged Nitro | None/3%/6%/Intraday trailing
+leveraged | Leveraged Executive (3-Step) | 6%/3%/6%/Static; 8%/3%/6%/Static; 10%/3%/6%/Static
+lucid | LucidDirect (straight to funded) | no percentage table
+lucid | LucidPro Evaluation | no percentage table
+lucid | LucidFlex Evaluation | no percentage table
+lucid | LucidDaily Evaluation (end-of-day drawdown) | no percentage table
+lucid | LucidDaily Evaluation (intraday drawdown) | no percentage table
+maven-trading | Maven Trading 1-Step | 8%/3%/5%/Intraday trailing
+maven-trading | Maven Trading Static 1-Step | 10%/3%/5%/Static
+maven-trading | Maven Trading 2-Step | 8%/4%/8%/Static; 5%/4%/8%/Static
+maven-trading | Maven Trading 3-Step | 3%/2%/3%/Static; 3%/2%/3%/Static; 3%/2%/3%/Static
+maven-trading | Maven Trading Omo 2-Step | 6%/4%/8%/Static; 8%/4%/8%/Static
+maven-trading | Maven Trading Instant | None/2%/3%/Intraday trailing
+ment-funding | Ment Funding Forex 1-Step | 10%/5%/6%/Static
+ment-funding | Ment Funding Futures 1-Step | no percentage table
+moneta-funded | Moneta Funded 1-Step Daily | 3%/1%/2%/Static
+moneta-funded | Moneta Funded 2-Step (5% / 10%) | 10%/5%/10%/Static
+moneta-funded | Moneta Funded 2-Step (4% / 8%) | 5%/4%/8%/Static; 10%/4%/8%/Static
+moneta-funded | Moneta Funded Instant Funding | None/3%/5%/Intraday trailing
+moneta-funded | Moneta Funded Instant Funding Pro | None/4%/8%/Intraday trailing
+moneta-funded | Moneta Funded Phoenix Scaling Program | None/3%/6%/Static
+myfundedfutures | MyFundedFutures Rapid | no percentage table
+myfundedfutures | MyFundedFutures Rapid 50K with DLL | no percentage table
+myfundedfutures | MyFundedFutures Rapid EOD | no percentage table
+myfundedfutures | MyFundedFutures Pro | no percentage table
+myfundedfutures | MyFundedFutures Builder | no percentage table
+myfundedfutures | MyFundedFutures Signature | no percentage table
+myfundedperps | MyFundedPerps 1-Step Select | no percentage table
+myfundedperps | MyFundedPerps 1-Step Prime | 12%/3%/5%/Static
+myfundedperps | MyFundedPerps 1-Step Signature | 10%/3%/6%/Static
+myfundedperps | MyFundedPerps Elite (3% DLL) | 10%/3%/5%/Static
+myfundedperps | MyFundedPerps Elite (No DLL) | 10%/None/5%/Static
+myfundedperps | MyFundedPerps Direct | no percentage table
+nys-markets | NYS Markets Two Step | 8%/3%/10%/Static; 5%/3%/10%/Static
+nys-markets | NYS Markets One Rule One Step | 8%/None/4%/Intraday trailing
+nys-markets | NYS Markets One Rule Instant | no percentage table
+onefunded | OneFunded Flash (1-Step) | 10%/4%/8%/Static
+onefunded | OneFunded Flash (1-Step) 100K | 10%/4%/8%/Static
+onefunded | OneFunded Core (2-Step) | 8%/5%/10%/Static
+onefunded | OneFunded Core (2-Step) 100K | 8%/5%/10%/Static
+onefunded | OneFunded Value (2-Step) | 8%/4%/8%/Static; 6%/4%/8%/Static
+onefunded | OneFunded Value (2-Step) 100K | 8%/4%/8%/Static; 6%/4%/8%/Static
+onefunded | OneFunded Instant | None/3%/6%/Static
+orion-funded | Orion Funded Standard 2-Step | 6%/3%/6%/Static; 6%/3%/6%/Static
+orion-funded | Orion Funded Swing 2-Step | 8%/5%/8%/Static
+orion-funded | Orion Funded Select 3-Step | no percentage table
+orion-funded | Orion Funded Nova 1-Step | no percentage table
+orion-funded | Orion Funded Zero (Instant) | None/3%/6%/Intraday trailing
+pinex-capital | PineX Capital 1-Step | 9%/3%/6%/Static
+pinex-capital | PineX Capital 2-Step | 8%/4%/10%/Static; 5%/4%/10%/Static
+pinex-capital | PineX Capital Instant Funding | None/3%/8%/Intraday trailing
+pinex-capital | PineX Capital Instant Funding Elite | None/3%/6%/Intraday trailing
+pinex-capital | PineX Capital Direct Funding | None/4%/10%/Intraday trailing
+pipfarm | PipFarm Classic 2-Stage | 9%/3%/9%/Static; 6%/3%/9%/Static
+pipfarm | PipFarm Classic 1-Stage Static | 12%/3%/6%/Static
+pipfarm | PipFarm Classic 1-Stage Trailing | 12%/3%/8%/Intraday trailing
+pipfarm | PipFarm Endurance 2-Stage | 8%/3%/8%/Static; 5%/3%/8%/Static
+pipfarm | PipFarm Endurance 1-Stage Static | 10%/3%/6%/Static
+pipfarm | PipFarm Endurance 1-Stage Trailing | 10%/3%/8%/Intraday trailing
+pipfarm | PipFarm Consistency 2-Stage | 6%/3%/8%/Static; 6%/3%/8%/Static
+pipfarm | PipFarm Consistency 1-Stage Static | 9%/3%/6%/Static
+pipfarm | PipFarm Consistency 1-Stage Trailing | 9%/3%/8%/Intraday trailing
+pipfarm | PipFarm One Step Light | 6%/3%/4%/End-of-day trailing
+pipfarm | PipFarm Swing 2-Stage | 8%/None/8%/Static; 8%/None/8%/Static
+pipfarm | PipFarm Pay with Profits Consistency 2-Stage | 6%/5%/10%/Static; 6%/5%/10%/Static
+pipfarm | PipFarm Pay with Profits Endurance 2-Stage | 8%/5%/10%/Static
+pipfarm | PipFarm Pay with Profits Consistency 1-Stage | 12%/5%/10%/Static
+pipfarm | PipFarm Pay with Profits Endurance 1-Stage | 12%/5%/10%/Static
+pipfarm | PipFarm Pay with Profits Classic 2-Stage | 9%/5%/10%/Static; 6%/5%/10%/Static
+pipfarm | PipFarm Pay with Profits Classic 1-Stage | 12%/5%/10%/Static
+pipfarm | PipFarm Instant Equity Trailing | no percentage table
+pipfarm | PipFarm Instant EOD Trailing | no percentage table
+pipfarm | PipFarm Instant Payout Trailing | no percentage table
+primetime-funding | Blaze Funded Classic 2-Step Challenge | 10%/4%/8%/Static; 5%/4%/8%/Static
+primetime-funding | Blaze Funded Classic 1-Step Challenge | 10%/5%/6%/Intraday trailing
+primetime-funding | Blaze Funded Instant Funding | None/5%/8%/Intraday trailing
+propanium | Propanium One-Step | 9%/4%/7%/Not stated by the firm
+propanium | Propanium Two-Step | 5%/4%/7%/Not stated by the firm; 5%/4%/7%/Not stated by the firm
+propanium | Propanium Flash | no percentage table
+propanium | Propanium Boost | 5%/3%/10%/Not stated by the firm
+propanium | Propanium Instant | None/3%/8%/Not stated by the firm
+propanium | Propanium Instant Classic | None/3%/8%/Static
+propr | Propr Classic 1-Step | 10%/3%/6%/Static
+propr | Propr Turbo 1-Step | no percentage table
+propr | Propr Pro 1-Step | 12%/3%/5%/Static
+propr | Propr 1-Step Max | 10%/3%/5%/Static
+propr | Propr Classic 2-Step | 10%/5%/8%/Intraday trailing
+rebels-funding | Rebels Funding Copper | no percentage table
+rebels-funding | Rebels Funding Bronze | no percentage table
+rebels-funding | Rebels Funding Silver | 8%/5%/10%/Static
+rebels-funding | Rebels Funding Gold | 10%/None/6%/Static
+rebels-funding | Rebels Funding Diamond | 10%/None/6%/Static
+rzr-funded | RZR Funded Express (1-Step) | 10%/5%/6%/Intraday trailing
+rzr-funded | RZR Funded Enhanced (2-Step) | 10%/5%/10%/Static
+rzr-funded | RZR Funded EnhancedX (2-Step) | 8%/4%/8%/Static
+rzr-funded | RZR Funded Endurance (3-Step) | 6%/4%/8%/Static; 6%/4%/8%/Static; 6%/4%/8%/Static
+rzr-funded | RZR Funded Instant Funding | no percentage table
+rzr-funded | RZR Funded Instant Lite | None/3%/5%/Intraday trailing
+sgb | SGB Plan A | 8%/5%/12%/Static; 4%/5%/12%/Static
+sgb | SGB Plan B | 10%/5%/12%/Static
+sharkfunded | SharkFunded Lite 1-Step | 9%/3%/6%/Static
+sharkfunded | SharkFunded Lite 2-Step | 6%/3%/6%/Static; 6%/3%/6%/Static
+sharkfunded | SharkFunded Prime Daily 2-Step | 9%/4%/10%/Static; 6%/4%/10%/Static
+sharkfunded | SharkFunded Prime Instant | None/4%/7%/Static
+sharkfunded | SharkFunded Lite Instant | no percentage table
+sharkfunded | SharkFunded Bolt Instant | None/3%/4%/Static
+sharkfunded | SharkFunded Bolt On Steroids (BOS) Instant | no percentage table
+sharkfunded | SharkFunded Strike 1-Step | 8%/None/3%/Static
+sure-leverage-funding | Sure Leverage Funding 1 Step Challenge | 10%/3%/10%/End-of-day trailing
+sure-leverage-funding | Sure Leverage Funding 2 Step (Premium) | 8%/4%/8%/Static; 5%/4%/8%/Static
+sure-leverage-funding | Sure Leverage Funding EA Challenge | 6%/4%/8%/Intraday trailing
+sure-leverage-funding | Sure Leverage Funding Instant Funding Static | None/4%/8%/Static
+sure-leverage-funding | Sure Leverage Funding Instant Funding Static Mini | None/2%/4%/Static
+sure-leverage-funding | Sure Leverage Funding Instant Funding Zero (Trailing) | None/2%/4%/Intraday trailing
+sure-leverage-funding | Sure Leverage Funding Instant Funding Zero (Static) | None/2%/4%/Static
+take-profit-trader | Take Profit Trader Test (Legacy, bought before 23 Nov 2026) | no percentage table
+take-profit-trader | Take Profit Trader Classic (Test) | no percentage table
+take-profit-trader | Take Profit Trader EOD (Test) | no percentage table
+take-profit-trader | Take Profit Trader Intraday (Test) | no percentage table
+the-funded-room | The Funded Room Two-Step | 8%/5%/10%/Static
+the-funded-room | The Funded Room One-Step | 10%/3%/6%/Static
+the-funded-room | The Funded Room Instant Funding | None/3%/6%/Static
+the-funded-way | The Funded Way Starter Way (2-Step) | 6%/3%/6%/Static; 6%/3%/6%/Static
+the-funded-way | The Funded Way Straight Way (2-Step) | 8%/5%/10%/Static
+the-funded-way | The Funded Way Pro Way (2-Step) | 10%/5%/10%/Static
+the-funded-way | The Funded Way Swift Way (1-Step) | 8%/3%/6%/Static
+the-funded-way | The Funded Way Swift PRO Way (1-Step) | 9%/3%/6%/Static
+the-funded-way | The Funded Way Rapid Way (Instant) | None/3%/6%/Intraday trailing
+the-funded-way | The Funded Way Rapid PRO Way (Instant) | None/3%/6%/Intraday trailing
+the-funded-way | The Funded Way Prime Way (Instant) | None/2%/5%/Static
+the-trading-pit | The Trading Pit CFD Prime 1-Phase ($5K to $50K) | 10%/3%/6%/Static
+the-trading-pit | The Trading Pit CFD Prime 1-Phase ($100K / $200K) | 10%/3%/10%/End-of-day trailing
+the-trading-pit | The Trading Pit CFD Prime 2-Phase | 10%/5%/10%/Static
+the-trading-pit | The Trading Pit CFD Instant | no percentage table
+the-trading-pit | The Trading Pit Futures Prime | no percentage table
+the-trading-pit | The Trading Pit Futures Instant | no percentage table
+the5ers-futures | The5ers Futures Day Trade | no percentage table
+the5ers-futures | The5ers Futures Swing | no percentage table
+the5ers | The5ers 1-Step Growth (Pro) | 10%/3%/6%/Static
+the5ers | The5ers Hyper Growth | 10%/3%/6%/Static
+the5ers | The5ers 3-Step Bootcamp | 6%/None/5%/Static; 6%/None/5%/Static; 6%/None/5%/Static
+the5ers | The5ers High Stakes (New) | 10%/5%/10%/Static
+the5ers | The5ers High Stakes (Classic) | 8%/5%/10%/Static
+the5ers | The5ers High Stakes $50K–$100K (New) | 10%/4%/8%/Static; 5%/4%/8%/Static
+the5ers | The5ers High Stakes $50K–$100K (Classic) | 8%/4%/8%/Static; 5%/4%/8%/Static
+the5ers | The5ers Summer Plan 2-Step (10/5) | 10%/3%/10%/Static; 5%/3%/10%/Static
+the5ers | The5ers Summer Plan 2-Step (8/5) | 8%/3%/10%/Static; 5%/3%/10%/Static
+the5ers | The5ers Summer Plan 1-Step | 10%/3%/6%/Static
+the5ers | The5ers Winter Plan 2-Step (10/5) | 10%/3%/10%/Static; 5%/3%/10%/Static
+thinkcapital | ThinkCapital Lightning (1-Step) | 10%/3%/6%/Intraday trailing
+thinkcapital | ThinkCapital Dual Step Intraday | 9%/4%/7%/Static; 5%/4%/7%/Static
+thinkcapital | ThinkCapital Dual Step Swing | 9%/4%/7%/Static; 5%/4%/7%/Static
+thinkcapital | ThinkCapital Nexus (3-Step) | 7%/4%/8%/Static; 6%/4%/8%/Static; 5%/4%/8%/Static
+thinkcapital | ThinkCapital Bolt (Instant) | None/3%/6%/Intraday trailing
+thinkcapital | ThinkCapital Bolt Flex (Instant) | None/3%/7%/Intraday trailing
+top-one-futures | Top One Futures Elite Daily | no percentage table
+top-one-futures | Top One Futures Elite Access | no percentage table
+top-one-futures | Top One Futures Elite Access Intraday | no percentage table
+top-one-futures | Top One Futures Elite Access Static | no percentage table
+top-one-futures | Top One Futures Instant Sim Funded | no percentage table
+top-one-futures | Top One Futures Ignite Instant Funding | no percentage table
+top-one-trader | Top One Trader NOVA | 5%/None/6%/Intraday trailing
+top-one-trader | Top One Trader 1-Step FLASH | 10%/4%/7%/Intraday trailing
+top-one-trader | Top One Trader 2-Step PRO v2 | 8%/4%/9%/Static; 5%/4%/9%/Static
+top-one-trader | Top One Trader 2-Step PLUS | 10%/4%/8%/Static; 5%/4%/8%/Static
+top-one-trader | Top One Trader Instant Funding | None/3%/6%/Intraday trailing
+top-one-trader | Top One Trader Instant PRIME | None/2.5%/5%/Intraday trailing
+topstep | Topstep Trading Combine | no percentage table
+topstep | Topstep Static Trading Combine (Labs) | no percentage table
+topstep | Topstep $250K Freedom Trading Combine (Labs) | no percentage table
+tradeday | TradeDay Quick Pay Intraday | no percentage table
+tradeday | TradeDay Quick Pay End of Day | no percentage table
+tradeday | TradeDay Fast Pass (End of Day) | no percentage table
+tradeify-fx | Tradeify FX 1-Step Daily | 10%/None/4%/Static
+tradeify-fx | Tradeify FX 2-Step Classic | 5%/3%/10%/Static; 10%/3%/10%/Static
+tradeify-fx | Tradeify FX 2-Step Lite | 8%/None/4%/Static; 5%/None/4%/Static
+tradeify-fx | Tradeify FX Direct | None/3%/6%/Intraday trailing
+tradeify | Tradeify Growth Evaluation (Legacy, bought before 21 Dec 2026) | no percentage table
+tradeify | Tradeify Select Evaluation | no percentage table
+tradeify | Tradeify Growth Gauntlet | no percentage table
+tradeify | Tradeify Miami Plan V3 | no percentage table
+tradeify | Tradeify Lightning Funded | no percentage table
+traders-launch | Traders Launch Premium Futures | no percentage table
+traders-launch | Traders Launch Static | no percentage table
+traders-launch | Traders Launch Rapid | no percentage table
+traderscale | Traderscale Instant Funding | None/3%/6%/Intraday trailing
+traderscale | Traderscale Speedy (1-Step) | 10%/4%/8%/Intraday trailing
+traderscale | Traderscale Pro 2-Step (Pro 2.0) | 8%/5%/10%/Static
+upcomers | Upcomers Thunderbolt (1-Step) | 5%/3%/6%/Intraday trailing
+upcomers | Upcomers Thunderbolt Turbo | 4%/3%/6%/Intraday trailing
+upcomers | Upcomers Ash (Half Step) | 2%/3%/6%/Intraday trailing
+upcomers | Upcomers Ash Turbo | 2%/3%/6%/Intraday trailing
+upcomers | Upcomers Horizon (1-Step, no consistency) | 9%/3%/6%/Intraday trailing
+upcomers | Upcomers Horizon Static (1-Step, no consistency) | 9%/3%/6%/Static
+upcomers | Upcomers Phoenix (2-Step, static) | 5%/4%/6%/Static; 5%/4%/6%/Static
+upcomers | Upcomers Phoenix Legacy (2-Step) | no percentage table
+upcomers | Upcomers Odyssey (2-Step, no consistency) | 6%/4%/10%/Static; 6%/4%/10%/Static
+upcomers | Upcomers Vanguard (Instant) | None/4%/8%/Intraday trailing
+upcomers | Upcomers Oracle (Instant) | None/4%/5%/Intraday trailing
+upcomers | Upcomers Apex (Instant, no consistency) | None/2%/3%/Intraday trailing
+upcomers | Upcomers Apex 4% (Instant, no consistency) | None/3%/4%/Intraday trailing
+upcomers | Upcomers Ember (Instant, no daily) | no percentage table
+upcomers | Upcomers Futures Thunderbolt Classic | no percentage table
+upcomers | Upcomers Futures Horizon | no percentage table
+upcomers | Upcomers Futures Thunderbolt Legacy (no daily limit) | no percentage table
+upcomers | Upcomers Futures Horizon Legacy (no daily limit) | no percentage table
+upcomers | Upcomers Futures Vanguard (Instant) | no percentage table
+upcomers | Upcomers Futures Apex (Instant, no consistency) | no percentage table
+upscale | Upscale Basic | 8%/5%/10%/Static
+upscale | Upscale Basic $200K | 8%/5%/8%/Static
+upscale | Upscale Accelerated | 10%/3%/6%/Static
+upscale | Upscale Turbo | no percentage table
+vest-markets | Vest Capital 1-Step | 10%/None/6%/Static
+vest-markets | Vest Capital Instant Account | no percentage table
+wemastertrade | WeMasterTrade 1-Phase | 10%/3%/6%/Static
+wemastertrade | WeMasterTrade Instant 51010 | None/5%/10%/Static
+wemastertrade | WeMasterTrade Instant 510Zero | None/5%/10%/Static
+wemastertrade | WeMasterTrade Instant NoPC | None/2%/4%/Static
+wencrypto | WenCrypto Single Pass | 9%/3%/5%/Not stated by the firm
+wencrypto | WenCrypto Double Pass | 10%/5%/8%/Static; 6%/5%/8%/Static
+ylos-trading | Ylos Trading Standard | no percentage table
+ylos-trading | Ylos Trading No Activation Fee | no percentage table
+ylos-trading | Ylos Trading Static Prime | no percentage table
+ylos-trading | Ylos Trading Freedom 2.0 | no percentage table
+ylos-trading | Ylos Trading Instant Funding | no percentage table
