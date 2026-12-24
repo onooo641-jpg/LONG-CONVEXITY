@@ -243,7 +243,7 @@ def gjob(j):
 
 
 def replay(p):
-    for q in ("16-23", "24-26"):
+    for q in os.environ.get("PAIR_POOL", "16-23,24-26").split(","):
         r = [v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])]
         a = np.array(r, float)
         b, y, z = np.mean(a[:, :, :, 1] < -.5 * np.array(E.STARTS), axis=0), np.median(a[:, :, :, 0], axis=0), np.median(a[:, :, :, 1], axis=0)
