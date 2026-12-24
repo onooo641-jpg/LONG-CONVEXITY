@@ -27,3 +27,10 @@ A hand-picked follow-up, so it is judged on **fresh shuffles only (seeds 7, 8, 9
 - Up to the first payout the account is identical trade by trade, so days, fees before it and its size cannot change (the script asserts this).
 - **PASS per size (5K, 10K, 25K, 50K), both markets:** profit a year at least 10% higher at the 66% edge and higher at the full edge; typical out-of-pocket not higher; typical first year not lower; share in the red after year one not higher; both stresses (average of the two markets) at least today's.
 - Shown for context, no verdict: 0.8% from the first funded day.
+
+## Result of Addendum B (seeds 7-10): PASS at 10K, 25K, 50K; FAIL at 5K
+Profit a year 2016-23 / 2024-26 at the 66% edge: 10K +21% / +29%, 25K +18% / +27%, 50K +13% / +22%. All other checks hold. The 5K fails on days (one day) and on the share in the red (0.1 point); it keeps today's setting.
+
+## Addendum C (before running): with the bot's pause switched on
+The live funded files pause at +5% (10K) or +3% (25K, 50K) until the payout; Addendum B had no pause in either arm. Fresh seeds 11, 12, 13, 14, 66% edge, three arms: today's size with the pause (the real present setup), bigger after payout 1 with the pause kept, bigger after payout 1 with the pause only until payout 1.
+**The gain stands per size if the better of the two new arms (chosen on 2016-23, the same choice for all sizes) earns at least 10% more than today's setup in both markets, with days, 95% fees, paid within $750 and typical out-of-pocket no worse.** That arm's pause value goes into the settings file.
