@@ -266,7 +266,7 @@ def replay(p):
         r = [v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])]
         a = np.array(r, float)
         b, y, z = np.mean(a[:, :, :, 1] < -.5 * np.array(E.STARTS), axis=0), np.median(a[:, :, :, 0], axis=0), np.median(a[:, :, :, 1], axis=0)
-        E.show(f"{q}, +1, seed {os.environ.get('LEAN_SEED', 1)}", [v or "present" for v in VAR], (b, y, z))
+        E.show(f"{q}, +1, seed {os.environ.get('LEAN_SEED', '1')}", [v or "present" for v in VAR], (b, y, z))
         for i, c in enumerate(E.STARTS):
             ok = [k for k in range(len(VAR)) if y[k, i] >= y[0, i]]
             k = min(ok, key=lambda k: (b[k, i], -y[k, i]))

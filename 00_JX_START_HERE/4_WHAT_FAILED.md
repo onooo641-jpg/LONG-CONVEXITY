@@ -133,3 +133,7 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Starting with Lucid, or with Lucid and FundingPips on day one (small start) | 24 Dec 2026 | Loses a $500 or $1,000 start more often. Lucid as the second account is better, see the dashboard |
 | Opening two or more new accounts per payout | 24 Dec 2026 | Earns a bit more, but loses the start more often. Keep one new account per payout |
 | Free prop-firm trading competitions | 24 Dec 2026 | Those checked ban bots or have no MT5; winners are up 200-300% |
+| Buying the next first challenge before the old one is dead (small start) | 24 Dec 2026 | Spends the small pot faster. Loses the start more often in most cases |
+| Later accounts trading at 09:45 instead of 09:35 New York | 24 Dec 2026 | Best in 2016-23, but halves the first-year profit in 2024-26 |
+| PipFarm Pay with Profits $100K as the first account | 24 Dec 2026 | Cheap to enter, but about 160 days to the first payout. Loses a $1,000 start in 48% of histories instead of 32% |
+| Goat Pay Later $100K | 24 Dec 2026 | $9,000-10,200/yr on $5,000 cash. Too little for the cash |

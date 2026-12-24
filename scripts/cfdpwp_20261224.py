@@ -75,7 +75,7 @@ def job(j):
     fee, o = PLANS[plan][4 if dear else 3], []
     for p in G["paths"][q][:nh]:
         T = trades(p, er, 8, x), trades(p, .01, 8, x)
-        cash, i, first = [], 0, None
+        cash, i = [], 0
         while i is not None and i < len(T[0][0]):
             cash.append((T[0][0][i], -fee))
             ev, lost = life(T, plan, i, ft, rf, er)

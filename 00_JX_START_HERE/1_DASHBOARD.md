@@ -63,6 +63,32 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
+## New: how many Lucid accounts, and one new firm on the waiting list (24 Dec, night)
+
+**Start with one Lucid account, not five.** This is Lucid Flex 50K with Z, added after your first CFD payout. 2024-26, spreads 1 point worse, average of 2 test runs:
+
+| Start with | Lucid accounts | Chance of losing more than half | Typical first-year profit |
+|---|---|---|---|
+| $1,000 | none | 31% | $13,200 |
+| $1,000 | **1** | **28%** | **$25,300** |
+| $1,000 | 5 at once | 43% | $10,100 |
+| $3,000 | none | 8% | $30,600 |
+| $3,000 | **1** | **6%** | **$37,600** |
+| $3,000 | 5 at once | 17% | $49,300 |
+| $5,000 | none | 4% | $45,300 |
+| $5,000 | **1** | **3%** | **$52,300** |
+| $5,000 | 1, then 4 more once cash is $5,000 | 6% | $70,000 |
+
+- **More than one:** wait until you have about $5,000 in cash. It earns more, with more risk.
+- In the older market (2016-23) each extra Lucid account raised the chance of losing. At $3,000: none 12%, one 13%, five 23%.
+
+**PipFarm "Pay with Profits" $100K: passes on paper, don't buy yet.** You pay about $99-259 up front, and the rest comes out of your first payout.
+- About **$16,000/yr on $1,000-2,300 cash** (may be up to 10% too high). The first payout takes about 160 days, so it is an extra account, not a first one.
+- Missing: it only runs on cTrader, so the bot needs a new version. I couldn't confirm the exact fee or Malaysia. Traders report late and refused payouts, and Trustpilot suspended its rating.
+- It is **not** in the totals below.
+
+**Tried and not kept:** retrying the first challenge early, later accounts trading at 09:45, PipFarm as the first account, Goat Pay Later.
+
 ## New: when to add Lucid, and 502 more plans checked (24 Dec, evening)
 
 **If you run Lucid anyway, add it right after your first CFD payout, not before.** One Lucid Flex 50K with Z, as the second account. Spreads 1 point worse, average of 2 test runs, 2-year histories:

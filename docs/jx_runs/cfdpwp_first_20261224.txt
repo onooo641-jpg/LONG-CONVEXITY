@@ -1,0 +1,20 @@
+
+16-23, +1, seed 1: big loss at $500/1,000/1,500/3,000/5,000 | median year 1 | median 2 years
+  present                            46%/40%/32%/16%/8% | -90 / 5,332 / 12,689 / 18,145 / 31,328 | -43 / 46,554 / 65,232 / 95,602 / 108,832
+  ('P', 1)                           78%/59%/42%/22%/16% | -447 / -894 / 166 / 1,203 / 1,411 | -447 / -894 / 32,352 / 62,333 / 73,595
+  ('P', 2)                           65%/52%/40%/20%/12% | -409 / -723 / 6,357 / 20,819 / 31,198 | -409 / -729 / 44,566 / 88,233 / 109,919
+  lowest big loss at $500: present
+  lowest big loss at $1,000: present
+  lowest big loss at $1,500: present
+  lowest big loss at $3,000: present
+  lowest big loss at $5,000: present
+
+24-26, +1, seed 1: big loss at $500/1,000/1,500/3,000/5,000 | median year 1 | median 2 years
+  present                            31%/32%/20%/8%/4% | 210 / 13,291 / 22,956 / 31,481 / 43,844 | 38,519 / 109,192 / 125,106 / 136,059 / 154,760
+  ('P', 1)                           64%/48%/31%/12%/8% | -447 / -248 / 6,079 / 8,518 / 10,224 | -447 / 27,848 / 95,302 / 116,514 / 127,114
+  ('P', 2)                           55%/40%/30%/14%/8% | -409 / 4,145 / 21,214 / 30,739 / 46,566 | -409 / 77,559 / 120,214 / 142,696 / 164,838
+  lowest big loss at $500: present
+  lowest big loss at $1,000: present
+  lowest big loss at $1,500: present
+  lowest big loss at $3,000: present
+  lowest big loss at $5,000: present
