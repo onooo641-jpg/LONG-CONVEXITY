@@ -183,6 +183,77 @@ def amend():
             print(f"\n{name}, {g}: typical year 1 / two years / unlucky / average two years / big loss: {'ADOPT' if good else 'FAIL'}", *out, sep="\n")
 
 
+T5 = {"fxify": [(None, None, .015, None), (None, None, .01, None)],                       # cushion
+      "fpips": [(a, b, None, .05) for a in (.01, .02, .03) for b in (.01, .03, .05)],     # (m1, m2, extra, pause); extra = cushion / challenge risk / size cap
+      "ftmo": [(a, b, r, c) for a in (.01, .02, .03) for b in (.01, .03) for r in (.0075, .01) for c in (None, .03)],
+      "flex": [(a, b, None, c) for a in (.01, .02, .03) for b in (.01, .03) for c in (None, .03)],
+      "wsf": [(a, b, x, None) for x in (8, 12) for a in (.01, .02, .03) for b in (.01, .03)] + [("base", None, 12, None)]}
+J5 = [(k, v) for k in T5 for v in [None, *T5[k]]]
+
+
+def fjob(j):
+    """CFDSPEED5: one $10K account under a request rule"""
+    (k, v), q = j
+    R, lev, risk, skip = W.rules(k, 10)
+    fu = R["funded"]
+    if k == "fpips":
+        fu["coast"] = .05
+    if v:
+        a, b, x, c = v
+        if k == "fxify":
+            fu.update(buffer=x, mode=(*fu["mode"][:3], x + .005))
+        elif a != "base":
+            fu.update(sticky=True, m1=a, min_pay=b)
+        if c is not None:
+            fu["coast"] = c
+        if k == "ftmo":
+            risk = (x, risk[1])
+        if k == "wsf":
+            lev = (x, x)
+    tf, te = W.frames(k, R, lev, risk, 1.)
+    sk, u, o = G["skip"] if skip else None, 10 / W.FULL[k], []
+    yrs = (np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25
+    for p in G["paths"][q]:
+        ev = sorted(G["sim"](C.lay(tf, p, sk), R, C.LO, C.HI, te=C.lay(te, p, sk), events=True)[4], key=lambda e: e[0])
+        i = next((i for i, e in enumerate(ev) if e[1] > 0), None)
+        d = np.inf if i is None else (np.datetime64(ev[i][0]) - np.datetime64(ev[0][0])) / np.timedelta64(1, "D")
+        o.append((d, np.inf if i is None else -sum(e[1] for e in ev[:i]) * u, 0. if i is None else net(ev[i][1], u), sum(net(e[1], u) for e in ev) / yrs))
+    return j, np.array(o, float)
+
+
+def five():
+    ld = lambda q, ss: np.concatenate([np.load(FILE.format("t", q, s)) for s in ss], 1)
+    a, conf = ld("16-23", (1, 2)), None
+    if os.path.exists(FILE.format("t", "24-26", 6)):
+        conf = [("2024-26 seeds 1-2", ld("24-26", (1, 2))), ("2016-23 fresh", ld("16-23", (5, 6))), ("2024-26 fresh", ld("24-26", (5, 6)))]
+    for k in T5:
+        ix = [i for i, j in enumerate(J5) if j[0] == k]
+        b, ok = row(a[ix[0]]), []
+        print(f"\n{k}  present      2016-23 {show(b)}")
+        for i in ix[1:]:
+            r, v = row(a[i]), J5[i][1]
+            good = r[5] >= b[5] and r[6] <= b[6] + 1e-9 and r[2] <= b[2] + 1e-9 and r[3] <= b[3] + 1e-9
+            info = k == "wsf" and v[2] == 12
+            print(f"  {str(v):28s} {show(r)} {'*' if good else ''}{' (information)' if info else ''}")
+            if good and not info:
+                ok.append((r[0], -r[5], i))
+        if not ok:
+            print("  nothing qualifies")
+            continue
+        i, res = min(ok)[2], True
+        print("  CHOSEN", J5[i][1])
+        for name, c in conf or []:
+            p, n = row(c[ix[0]]), row(c[i])
+            good = n[0] <= .9 * p[0] and n[1] <= p[1] and n[2] <= p[2] + 1e-9 and n[3] <= p[3] + 1e-9 and n[5] >= p[5] and n[6] <= p[6] + 1.
+            res &= good
+            print(f"    {name:18s} {show(p)}\n{'':>20s}-> {show(n)} {'ok' if good else 'NOT ok'}")
+            if k == "wsf":
+                for t in (("base", None, 12, None), (*J5[i][1][:2], 12, None)):
+                    print(f"{'':>20s}12x {t[0]}: {show(row(c[J5.index((k, t))]))}")
+        if conf:
+            print("  ->", "PASS" if res else "FAIL")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -202,13 +273,16 @@ def main():
     with mp.get_context("fork").Pool(4) as p:
         if plan:
             r = np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
+        elif os.environ.get("SPEED") == "T5":
+            d = dict(p.imap_unordered(fjob, [(j, q) for j in J5]))
+            r = np.array([d[(j, q)] for j in J5])
         else:
             d = dict(p.imap_unordered(ajob, [(*j, q) for j in AJ]))
             r = np.array([d[(*j, q)] for j in AJ])
     if n == 200:
-        np.save(FILE.format("p" if plan else "a", q, seed), r)
+        np.save(FILE.format("p" if plan else "t" if os.environ.get("SPEED") == "T5" else "a", q, seed), r)
     print("saved", r.shape)
 
 
 if __name__ == "__main__":
-    {"choose": choose, "report": report, "amend": amend}.get(os.environ.get("SPEED"), main)()
+    {"choose": choose, "report": report, "amend": amend, "five": five}.get(os.environ.get("SPEED"), main)()
