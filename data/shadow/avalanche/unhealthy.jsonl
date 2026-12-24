@@ -7836,3 +7836,5 @@
 {"block_seen": 103932704, "chain": "avalanche", "healed": true, "user": "0xfdc9658cf46f60502d3f4bf4fe2bf354a3c38645", "ver": 2, "wall": 1798074634.3188632}
 {"block_seen": 103932704, "chain": "avalanche", "healed": true, "user": "0x19ffb0ebe91181bc53a84abaf13a51d558088402", "ver": 2, "wall": 1798074634.3190303}
 {"block_seen": 103932839, "chain": "avalanche", "healed": true, "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6", "ver": 2, "wall": 1798074767.458972}
+{"block_seen": 103933270, "chain": "avalanche", "detect_ms": 38054, "hf": 0.9998899246488564, "n_ready": 103933309, "sim": {"coll": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7", "debt": "0x5c49b268c9841aff1cc3b0a418ff5c3442ee3f3b", "ok": false, "reason": "no_quote", "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6"}, "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6", "ver": 2, "wall": 1798075278.6491601}
+{"block_seen": 103933390, "chain": "avalanche", "healed": true, "user": "0x1cd14602425efead850db5b2ecb6f6fb9059e7b6", "ver": 2, "wall": 1798075362.158416}
