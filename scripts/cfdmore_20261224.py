@@ -20,7 +20,7 @@ if os.environ.get("MORE_FRESH"):                                          # adde
     PL = [("T0", 0., None), ("T3", 2000., None), ("T3", 2000., (1e4, True)), ("T3", 2000., (2e4, True)), ("T0", 0., (2e4, True))]
 
 
-def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
+def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None, ups=()):
     """first = CFDLESS rule for the purchases before the first payout: (n, 100K whenever it fits, FXIFY ticket)."""
     s2, gate, more = plan
     by = first if callable(first) else None                                # CFDFIVE: cash -> first size
@@ -31,6 +31,12 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
 
     def owed():
         return sum(a[5] for a in op)
+
+    def retire(k, d):
+        """CFDGROW: stop trading firm k's accounts; payouts already requested still arrive."""
+        for a in [a for a in op if a[0] == k]:
+            op.remove(a)
+            due[:] = [e for e in due if len(e) < 4 or e[3] is not a[6] or e[0] <= d + dt.timedelta(5)]
 
     def buy(k, z, d):
         nonlocal cash
@@ -43,7 +49,7 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
             ev = ev[1:] if paid else []
         op.append([k, z, lost, paid, fee, act, ev])
         if not act:
-            due.extend((t + dt.timedelta(5), a * z / W.FULL[k] * (1 - E.FM.FX), k) for t, a in ev)
+            due.extend((t + dt.timedelta(5), a * z / W.FULL[k] * (1 - E.FM.FX), k, ev) for t, a in ev)
 
     def want(k, d, limit):
         """Buys k if the plan allows it; False = stop looking today."""
@@ -61,12 +67,18 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
                         return True
             elif k == "fxify":
                 z = max([y for y, c in T.ACT.items() if c <= (cash - 5) / 3], default=None)
-        if z is None or own and not (s2 in T.STEP and k == "fpips" and len(own) == 1 and z > own[0]):
+            elif "size" in ups and k in ("fin1", "flex", "wsf"):
+                z = T.size(k, cash / T.STEP[s2], 100 if cash >= 5000 else 50)
+        swap = "swap" in ups and k in ("fxify", "fin1", "flex", "wsf") and own and z is not None and z >= 2 * max(own)
+        add = "add" in ups and k == "fpips" and own and z is not None and z > max(own) and sum(own) + z <= 400
+        if z is None or own and not swap and not add and not (s2 in T.STEP and k == "fpips" and len(own) == 1 and z > own[0]):
             return True
-        if limit and len(op) >= 1 + npay:
+        if limit and len(op) - (len(own) if swap else 0) >= 1 + npay:
             return False
         fee, act = W.F[k][1][z]
-        if cash - fee - act - owed() >= 2 * sum(a[4] for a in op):
+        if cash - fee - act - sum(a[5] for a in op if not (swap and a[0] == k)) >= 2 * sum(a[4] for a in op if not (swap and a[0] == k)):
+            if swap:
+                retire(k, d)
             buy(k, z, d)
         return True
 
@@ -104,7 +116,7 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
             if a[5] and a[3] is not None and a[3] <= d:
                 if cash >= a[5]:
                     cash -= a[5]
-                    due += [(t + dt.timedelta(5), v * a[1] / W.FULL[a[0]] * (1 - E.FM.FX), a[0]) for t, v in a[6]]
+                    due += [(t + dt.timedelta(5), v * a[1] / W.FULL[a[0]] * (1 - E.FM.FX), a[0], a[6]) for t, v in a[6]]
                     a[3], a[5] = dt.date(2000, 1, 1), 0
                 else:
                     op.remove(a)
@@ -129,7 +141,7 @@ def grow(lv, lu, cash0, plan, cap=None, first=None, pocket=False, retry=None):
                 if f:
                     f[0] = (f[0][0], f[0][1] + PR.FIRST)
                 slots.append(f)
-            for k in E.ORD["a"]:
+            for k in (*E.ORD["a"][:2], "wsf", *E.ORD["a"][2:]) if "wsf" in ups else E.ORD["a"]:
                 if not want(k, d, True):
                     break
             if more:
