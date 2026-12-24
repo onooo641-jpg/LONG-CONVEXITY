@@ -68,3 +68,8 @@ Adopt the bigger Ultra cap only if, all with the hold, it is at least 10% above 
 ## Check before adopting (24 Dec, written before running): "minimum profitable days: 4"
 The home page's plan box says 4 minimum *profitable* days; the help pages say 4 trading days per phase. Price the worse readings with the hold: (a) 4 days of at least 0.5% profit in each challenge phase, (b) the same plus 4 such days for every payout.
 Under each, 12x must still be at least 10% above 8x at +1 in both pools, or the cap stays at 8x.
+
+**Result (`docs/jx_runs/cfdcap4_20261224.txt`): FAIL by this rule, the cap stays at 8x.** 12x against 8x at +1 (2024-26 / 2016-23): trading days 1.45x / 1.20x; (a) 1.42x / 1.09x; (b) 1.38x / 0.98x.
+Level at +0 / +1, 2024-26, 8x: 33,943 / 30,160 as modelled, (a) 28,520 / 24,120, (b) 19,278 / 15,903. So the wording also decides the present figure.
+Evidence for trading days: the Ultra help article, the FAQ's Ultra spec and the help site's challenge list; the 0.5% profitable-day rule is spelled out only for Instant and one-phase funded accounts. Against: the shop's plan box.
+Conditional: 12x if the account's own dashboard counts trading days. The preset and the table were changed to 12x before this check and changed back.

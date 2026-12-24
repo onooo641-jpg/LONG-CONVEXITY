@@ -1,4 +1,4 @@
-# Questions only Jx can check (updated 23 Dec 2026)
+# Questions only Jx can check (updated 24 Dec 2026)
 
 A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
@@ -14,7 +14,7 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 
 Optional: **Venus** (passes at every commission tested up to $10/lot; its real question is whether it pays, see the dashboard).
 
-**WSFunded needs no check:** its help site says $0 on indices, 1:20 on Ultra, Malaysia not banned (23 Dec).
+**WSFunded, only if you buy it (24 Dec):** does its dashboard count 4 *trading* days or 4 *profitable* days per phase? Trading days: set `InpMaxLev` to 12, worth about $14K/yr more. Profitable days: leave it at 8 and tell me. Everything else there is settled ($0 on indices, 1:20 on Ultra, Malaysia not banned).
 
 **Blueberry prices found (23 Dec):** Prime $100K $812 ($50K $406), Flex $100K $835. Make sure the bot approval names **Prime**.
 

@@ -15,8 +15,8 @@ import scripts.cfdfirms4_20261221 as F4
 C, G, X, V, B = Q.C, Q.G, Q.X, Q.V, Q.L.B
 
 
-def book(wsf=12):
-    """name: rules, (challenge, funded) sizing, (challenge, funded) risk, skip news days. wsf = WSFunded position cap (8 until CFDSWAP Part 2, 24 Dec)."""
+def book(wsf=8):
+    """name: rules, (challenge, funded) sizing, (challenge, funded) risk, skip news days. wsf = WSFunded position cap (12 only if 4 plain trading days count: CFDSWAP, 24 Dec)."""
     f, a = X.table(), Q.accounts()
     b = {n: v for d in F4.BATCH.values() for n, v in d.items()}
     prime = dict(size=1e5, fee=812., evals=[X.ev(.08, .04, .10), X.ev(.06, .04, .10)], funded={**X.fu(.04, .10, ("every", 14), split=.8), "min_pd": 3}, reset={"fund": 1624.})

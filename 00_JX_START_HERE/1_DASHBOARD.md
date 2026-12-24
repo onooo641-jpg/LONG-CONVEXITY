@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 2026-12-23)
+# DASHBOARD: start here (updated 2026-12-24)
 
 This is the one page to open first. It shows what works, the numbers, what still has to be checked before real money,
 and what is waiting on Jx. Everything else in the repo is supporting detail or history.
@@ -58,7 +58,28 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 - Also passing: FundedHero with your own session strategies ($7.2K/yr on $4.2K cash, one history), and TradeDay only if you hold 5 accounts.
 - ⚠ Venus: no company name and no outside proof it pays. ⚠ Finotive: some recent reviews say payouts were cut to 10%.
 - All CFD accounts take the same trade each day, so they win and lose together. If you run several, expect to need the cash for several at the same time.
+- ⚠ WSFunded: assumes 4 trading days per phase, as its rules pages say. Its shop says 4 profitable days; see the next section.
 - FXIFY is a $200K account; $100K makes about half. A $50K account makes about half of a $100K one.
+
+---
+
+## New: more CFD firms and more profit (24 Dec)
+
+**One real upgrade found, at WSFunded, but don't switch it on yet.** The bot limits its position to 8 times the account. At 12 times, still inside WSFunded's limits (70 index lots per trade idea on $100K, 1:20 leverage), with the same 2% / 1.25% risk per trade:
+
+| WSFunded Ultra $100K | Average $/yr | Spreads 1 point worse | Older market 2016-23, 1 point worse | Cash needed (bad case) |
+|---|---|---|---|---|
+| Now (8x) | 33,900 | 30,200 | 24,000 | 4,761 (7,935) |
+| **Bigger size (12x)** | **47,500** | 43,700 | 28,700 | 5,562 (9,522) |
+
+- **Why not yet:** WSFunded's rules pages say you need 4 *trading* days per phase, but the box in its shop says 4 *profitable* days. If the box is right, 12x is no better than 8x in the older market, so it failed my own rule.
+- **What decides it:** the day counter on your WSFunded dashboard after you buy. If it counts every trading day, change `InpMaxLev` from 8 to 12. If it counts only profitable days, leave it at 8.
+- **⚠ This also touches today's figure.** If profitable days are needed, the present 8x setting makes about $28,500 (or $19,300 if every payout needs them too), not $32,400.
+- These rows include WSFunded's 60-second rule, so they differ slightly from the table above. Checked with a second simulator (within 0.5%) and a repeat run.
+
+**No new CFD firm passes.** Checked: Velaris, WSFunded Instant, Instant Funding Evolve and Alpha Direct, plus nine other account types at firms already cleared. None beats what you have.
+
+**The same idea at other firms** (they forbid too big a size but publish no number, so nothing is changed): BrightFunded about $8,000/yr more at 12x. FXIFY and FTMO also earn more, but need over 1.5 times the cash.
 
 ---
 
@@ -98,7 +119,7 @@ Blueberry is already cleared: your bot is approved, Malaysia is allowed, and US1
 | **WSFunded Ultra $100K** ($529, less with sale codes) | **32,405** | 29,060 | 23,473 | 4,761 (8,384) | 100 days, 3 challenges |
 | **Blueberry Flex 1-Step $100K** ($835; see Prime above) | **20,752 to 21,555** | 18,592 to 19,466 | 8,235 to 9,362 | 1,500 to 2,700 (4,500) | 138 days, 1 challenge |
 
-- **WSFunded: nothing left to check.** Its help site (updated 14 Dec) says $0 commission on indices, US100 leverage 1:20 on Ultra, bots allowed, and Malaysia is not on its banned list. One account only.
+- **WSFunded: one point open since 24 Dec (trading or profitable days, see above).** Its help site (updated 14 Dec) says $0 commission on indices, US100 leverage 1:20 on Ultra, bots allowed, and Malaysia is not on its banned list. One account only.
 - **Blueberry: take the new Flex 1-Step, not the 1-Step Classic.** Target 12% but you may lose 12% (Classic: 10% and 6%). It earns more ($21K vs $17K) and stays good if spreads are wider; Classic doesn't. Half of the starts are paid on the first challenge. The bot sits out big-news days, because three trades opened or closed near big news close the account. Your bot approval should name this account type.
 - **FXIFY:** its own FAQ says the "All-In" price feed has no index commission, and different IPs and devices are fine. Pick **All-In** at checkout.
 - With WSFunded added and Flex instead of Classic, **nine account types average about $310K/yr on paper** (was $274K for eight). They all take the same trade, so they win and lose together.

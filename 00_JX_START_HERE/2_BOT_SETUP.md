@@ -11,6 +11,10 @@ rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 - Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry Classic 10, Blueberry Flex 12, Blueberry Prime 8 (phase 2: 6), WSFunded 10 (phase 2: 5). All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
 - These rows replace the `InpEvalRiskPct` shown for those two firms in the table below.
 
+## WSFunded: two things (24 Dec)
+- It wants 4 trading days per phase. If the bot reaches the target sooner, it stops: open one tiny trade by hand on each missing day, **with a stop loss, and hold it for more than 60 seconds** (shorter trades are banned).
+- Keep `InpMaxLev` at 8. Change it to 12 (challenge, phase 2 and funded files) only if the WSFunded dashboard counts every trading day, not just profitable ones. The dashboard page explains why.
+
 ## New firms (23 Dec): FTMO Swing and BrightFunded, three files each
 Both have two challenge phases, so load a new file each time you move up:
 1. phase 1: `ftmo_swing_challenge` / `brightfunded_challenge`

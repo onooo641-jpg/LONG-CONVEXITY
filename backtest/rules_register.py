@@ -1162,15 +1162,15 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
     "fees_price_reset_activation": ("modelled", "wsfunded.com/en/", "$529 list / promo codes."),
     "commission": ("ok", "help.wsfunded.com (pages updated 14 Dec 2026)", "'$0 per lot for indices' on MT5, cTrader and MatchTrader; raw spread, no mark-up."),
     "eval_target_drawdown": ("modelled", WU, "Phase 1 10%, phase 2 5%; max DD 10% static incl. floating."),
-    "eval_consistency_min_days_time_limit": ("modelled", WU, "4 minimum trading days per phase; no time limit "
-        "(CFDAUDIT4 CTX 'wsf'). The plan box on wsfunded.com says 'Minimum profitable days 4': if profitable days, "
-        "slightly worse."),
+    "eval_consistency_min_days_time_limit": ("risk", WU, "4 minimum trading days per phase; no time limit "
+        "(CFDAUDIT4 CTX 'wsf'; help page, FAQ and challenge list all say trading days). Only the shop's plan box says 'Minimum "
+        "profitable days 4': priced 24 Dec (CFDSWAP): 28.5K if >= 0.5% days per phase, 19.3K if also per payout, against 33.9K."),
     "daily_loss_limit": ("modelled", WU, "5% of floating equity with a trade open, else start-of-day closed balance."),
     "funded_drawdown_lock": ("modelled", WU, "10% static."),
     "payout_rules": ("modelled", WU, "First payout after 15 days, then every 10 days; 80%; min $100; account read-only "
                      "until paid (close trades first). Model: first 15, every 10, 4 days per payout (CTX 'wsf')."),
     "scaling_plan_contract_caps": ("modelled", "intercom.help/wsfunded/en/articles/8717472 + " + WU, "Ultra indices "
-        "1:20. Max risk per trading idea 50% of daily DD (2.5%): bot risk 2.0% challenge / 1.25% funded, measured on the "
+        "1:20. At most 70 index lots per idea on $100K (funded; FAQ). Max risk per trading idea 50% of daily DD (2.5%): bot risk 2.0% challenge / 1.25% funded, measured on the "
         "stop. SL required within 2 min of opening: bot places stop/target at the 60 s hold end."),
     "move_to_live_or_callup": ("ok", WU, "None in the Ultra spec."),
     "activity_inactivity": ("ok", WU, "Inactivity period 30 days; bot trades every US day."),

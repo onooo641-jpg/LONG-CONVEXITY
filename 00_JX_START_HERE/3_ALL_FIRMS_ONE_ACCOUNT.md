@@ -1,4 +1,4 @@
-# Every passing firm, one account each: profit, cash and first payout (updated 23 Dec 2026)
+# Every passing firm, one account each: profit, cash and first payout (updated 24 Dec 2026)
 
 ## All firms on one basis: one account each (23 Dec, current bot settings)
 
@@ -12,7 +12,7 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 | Venus 1-Step 100K ⚠ | **52,341** | 47,959 | 25,582 | 38,746 | 1,350 | 2,250 | 38.8x | 73 / 185 | 450 | 6,113 |
 | Finotive 1-Phase 100K ⚠ | **41,444** | 38,152 | 20,332 | 31,660 | 5,850 | 10,194 | 7.1x | 47 / 134 | 1,950 | 2,743 |
 | Blueberry Prime 2-Step 100K | **40,435** | 36,850 | 18,406 | 29,380 | 7,308 | 11,601 | 5.5x | 95 / 229 | 2,436 | 8,431 |
-| WSFunded Ultra 100K | **32,405** | 29,060 | 8,423 | 23,473 | 4,761 | 8,384 | 6.8x | 103 / 334 | 1,587 | 5,881 |
+| WSFunded Ultra 100K (⚠ $28.5K or less if its "4 days" must be profitable days) | **32,405** | 29,060 | 8,423 | 23,473 | 4,761 | 8,384 | 6.8x | 103 / 334 | 1,587 | 5,881 |
 | FundingPips 1-Step Flex 100K | **28,593** | 25,962 | 13,198 | 22,431 | 2,664 | 4,662 | 10.7x | 66 / 165 | 1,332 | 3,543 |
 | BrightFunded Bright 100K | **28,479** | 25,026 | 5,269 | 16,002 | 6,296 | 10,729 | 4.5x | 110 / 305 | 2,099 | 6,400 |
 | FXIFY Pay Later 200K | **25,694** | 23,229 | 7,132 | 18,264 | 4,136 | 6,219 | 6.2x | 113 / 327 | 1,049 | 6,478 |

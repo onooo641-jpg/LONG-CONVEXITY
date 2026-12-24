@@ -31,7 +31,7 @@ def main():
             A.BK[(v, m)] = (R, (v, v), r, sk)
     js = [(k, q, x) for k in A.BK for q in ("24-26", "16-23") for x in (0., 1.)]
     with mp.get_context("fork").Pool(4) as p:
-        e = {j[:3]: C.stat(v) for j, v in p.imap_unordered(A.job, js)}
+        e = {j[:3]: C.stat(v) for j, v, _ in p.imap_unordered(A.job, js)}
     for m, t in (("0", "4 trading days (as modelled)"), ("a", "4 profitable days per phase"), ("b", "4 profitable days per phase and per payout")):
         print(t)
         for v in (8, 12, 16):
