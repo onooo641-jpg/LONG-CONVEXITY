@@ -15,3 +15,8 @@ Chosen: T3, Lucid from $2,000, four more firms from $10,000 cash. On 2024-26 the
 ## Addendum M (written after that result, before running): the calmer gate on fresh shuffles
 **One plan, picked by hand from the first result: T3, Lucid from $2,000, four more firms from $20,000 cash (one new account per payout).** Seeds 3 and 4, both pools. **Adopted** if on each pool it meets the adoption rule above unchanged (median two-year profit at least 10% higher and average gain above two error margins on both seeds,
 $25K world not lower on both seeds, big loss not higher on the mean). The $10,000 gate is shown next to it as information. Fresh shuffles remove shuffle luck, not the luck of the weeks themselves.
+
+**Addendum M result (`docs/jx_runs/cfdmore_fresh_20261224.txt`): ADOPTED, repeat identical on all four runs.** Fresh shuffles: median two years 1.36x / 1.46x (2016-23) and 1.59x / 1.57x (2024-26), $25K world 1.41x / 1.55x and 1.70x / 1.69x, big loss 18.9 -> 18.6% and 9.9 -> 8.9%.
+(The $10,000 gate fails again on 2016-23, by less than 0.1 point.)
+**What it costs:** a lower first year (four-shuffle median at $1,500 42.4K -> 37.6K on 2024-26, 23.3K -> 17.4K on 2016-23), because the new fees go out first; and on 2016-23 a lower unlucky case (1 in 5, $3,000 start: 47.3K -> 32.0K). At $1,000 on 2016-23 the typical two years do not improve (76.6K -> 77.4K).
+Typically eight accounts are open after two years instead of four. All take the same trade. Own accounts: Blueberry allows copying between own accounts (help 12076313), so Flex and Prime may run side by side; WSFunded one account only; no firm sees an opposite position.

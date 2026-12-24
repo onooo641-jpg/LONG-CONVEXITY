@@ -63,7 +63,32 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## New: start with less, $350 to $750 (24 Dec, latest)
+## New: add the other four firms once you hold $20,000 (24 Dec, latest)
+
+**Same starting money, about 60% more profit after two years (2024-26).** The old plan stopped at four CFD accounts, even when you had plenty of cash. The extra fees are paid from profits, not from your pocket.
+
+Typical profit after 2 years, full prices, spreads 1 point worse, 4 test runs:
+
+| Start with | 2024-26: before → new | Older market 2016-23: before → new | If every firm stops paying you at $25,000 (2024-26) | Chance of losing more than half (2024-26) |
+|---|---|---|---|---|
+| $1,000 | $132,000 → **$191,800** | $76,600 → $77,400 | $80,500 → **$127,100** | 21% → 19% |
+| $1,500 | $142,800 → **$226,100** | $92,000 → **$125,300** | $84,100 → **$143,200** | 12% → 11% |
+| $3,000 | $152,300 → **$249,500** | $111,500 → **$167,300** | $86,700 → **$150,600** | 4% → 4% |
+| $5,000 | $164,100 → **$260,800** | $123,500 → **$179,100** | $86,700 → **$154,500** | 3% → 3% |
+
+**The full plan now:**
+1. **First account:** FundingPips $10K below $1,000, $50K from $1,000, $100K from $5,000. If it fails, buy the biggest one up to that size you can afford.
+2. **After each payout, one more account**, sized by your cash (see the next section): FundingPips, FXIFY, Finotive 1-Phase, Blueberry Flex. Always keep twice the fees of your open accounts in cash.
+3. **Lucid** once you hold $2,000. From $10,000, use the full sizes.
+4. **From $20,000 cash, add one after each payout:** Blueberry **Prime** $100K ($893), WSFunded Ultra $100K ($529), BrightFunded $100K (about $525), FTMO Swing $100K (about $594).
+
+- **The first year is a little lower,** because the new fees go out first. Example, $1,500 start: $42,400 → $37,600.
+- **It isn't better in every case.** In the older market an unlucky run (1 in 5) with $3,000 ends at $32,000 instead of $47,300.
+- You typically end up running about eight CFD accounts, all taking the same trade. They win and lose together.
+- With $500 it changes little ($80,600 → $83,700): most starts reach $20,000 too late.
+- These are paper figures. The $25,000 column is the more careful one to plan with.
+
+## New: start with less, $350 to $750 (24 Dec)
 
 **$750 now has about the same chance of reaching $10,000 profit as $1,000 had, with less risk. It just gets there slower.** The old plan kept buying the same small account until you had $10,000, and spent your first payout on a $350 one. Now the next account's size follows your cash.
 
@@ -398,7 +423,7 @@ $50K sizes keep most of the profit per dollar of the big accounts; $10K and $25K
 **Start with $3,000 to $5,000 and open accounts one at a time.** I compared six ways of buying on 200 made-up 2-year histories, each
 shuffled together from real weeks. This one lost the starting money least often:
 
-(This is the plan for $1,000 or more. With $350 to $750, use the plan at the top.)
+(Replaced on 24 Dec by the full plan at the top. Kept for its background figures.)
 
 1. **FundingPips 1-Step Flex $50K** ($353; **with $5,000 or more buy the $100K, $666**). If it fails, buy it again; if the cash no longer covers it, buy the biggest FundingPips size it does cover. Open nothing else until it pays you.
 2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.
