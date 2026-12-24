@@ -1,0 +1,24 @@
+
+A, 10K first ($350, 500): typical year 1 / two years / unlucky / average two years / big loss: FAIL
+  16-23: 369 / 7,459 / -371 / 86,016 / 34.8% -> 439 / 11,907 / -314 / 90,482 / 32.3% ok
+  24-26: 4,360 / 75,472 / -264 / 142,289 / 22.8% -> 3,185 / 75,533 / -230 / 139,539 / 22.2% LOWER somewhere
+
+A, 50K first ($1,000-3,000): typical year 1 / two years / unlucky / average two years / big loss: FAIL
+  16-23: 18,239 / 116,966 / 8,518 / 166,610 / 20.9% -> 18,981 / 118,315 / 7,980 / 168,064 / 21.1% LOWER somewhere
+  24-26: 36,856 / 222,708 / 62,792 / 249,987 / 10.6% -> 37,595 / 224,527 / 65,859 / 252,440 / 10.4% ok
+
+A, 100K first ($5,000): typical year 1 / two years / unlucky / average two years / big loss: FAIL
+  16-23: 32,279 / 182,660 / 48,725 / 212,482 / 6.0% -> 36,638 / 193,314 / 58,634 / 219,991 / 5.5% ok
+  24-26: 50,878 / 258,594 / 122,711 / 283,347 / 0.5% -> 56,138 / 262,662 / 134,271 / 293,109 / 1.0% LOWER somewhere
+
+B, 10K first ($350, 500): typical year 1 / two years / unlucky / average two years / big loss: FAIL
+  16-23: 369 / 7,459 / -371 / 86,016 / 34.8% -> 461 / 13,027 / -347 / 90,128 / 31.8% ok
+  24-26: 4,360 / 75,472 / -264 / 142,289 / 22.8% -> 3,340 / 81,577 / -244 / 141,419 / 21.9% LOWER somewhere
+
+B, 50K first ($1,000-3,000): typical year 1 / two years / unlucky / average two years / big loss: FAIL
+  16-23: 18,239 / 116,966 / 8,518 / 166,610 / 20.9% -> 18,726 / 118,891 / 8,374 / 168,140 / 21.1% LOWER somewhere
+  24-26: 36,856 / 222,708 / 62,792 / 249,987 / 10.6% -> 37,832 / 224,556 / 66,308 / 252,412 / 10.3% ok
+
+B, 100K first ($5,000): typical year 1 / two years / unlucky / average two years / big loss: FAIL
+  16-23: 32,279 / 182,660 / 48,725 / 212,482 / 6.0% -> 37,771 / 188,417 / 55,858 / 218,552 / 5.8% ok
+  24-26: 50,878 / 258,594 / 122,711 / 283,347 / 0.5% -> 55,748 / 258,223 / 133,362 / 290,478 / 0.7% LOWER somewhere

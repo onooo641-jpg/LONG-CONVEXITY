@@ -145,3 +145,4 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Betting bigger or smaller depending on how close the challenge is to its target or limit | 23 Dec 2026 | Even perfect sizing gains only 2-8% at most firms |
 | Adding the other four firms already from $10,000 cash | 24 Dec 2026 | Profit is a bit higher than waiting for $20,000, but it just missed the risk limit |
 | Choosing another size for the first account so a smaller start earns the same as a bigger one | 24 Dec 2026 | 12 rules tested. None matched a bigger start on profit, bad luck and risk at once |
+| Taking FundingPips payouts as early and small as possible in the whole plan | 24 Dec 2026 | The first payout comes sooner, but not every profit and risk figure stays as good. Kept as an option for a $10K or $100K first account |

@@ -63,7 +63,24 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## Which CFD account needs the least money to reach its first payout? (24 Dec, latest)
+## Can the first payout come sooner? (24 Dec, latest)
+
+**Yes, at FundingPips, for the same money paid in.** Request a payout on the first day after day 14 that you have at least 1% profit, instead of only on fixed 14-day dates. No bot change is needed.
+
+| First account | Days to first payout now, typical | New | Money paid in | First payout now | New |
+|---|---|---|---|---|---|
+| $10K | 80 | **55** | same ($222) | $520 | $320 |
+| $50K | 60 | 53 | same ($706) | $1,680 | $1,520 |
+| $100K | 68 | **57** | same ($1,332) | $3,870 | $2,590 |
+
+- **It's an option, not a new rule.** The first payout is smaller. Over the whole plan it didn't keep every figure as good, so the plan's figures stay as they were.
+- **$100K first:** worth doing. Typical first-year profit was 10-14% higher in the last check.
+- **$10K first:** better in the older market, but the typical first year was lower in 2024-26 ($4,400 to $3,200).
+- **$50K first:** not worth it. Only about a week faster, and the plan did slightly worse in the older market.
+- **On a $10K account it needs a crypto or card payout.** Bank and Rise have a $500 minimum.
+- **Not confirmed:** FundingPips says on two sibling accounts that a due request stays open until you use it. The page for our account doesn't repeat that. Look at the Rewards page once you're funded.
+
+## Which CFD account needs the least money to reach its first payout? (24 Dec)
 
 $10K accounts, full prices, spreads 1 point worse, average of both markets and 2 test runs. "Paid in" = all fees until the first payout, failed tries included.
 
