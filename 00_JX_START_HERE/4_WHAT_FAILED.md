@@ -125,3 +125,7 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | WSFunded Instant, Velaris Instant, Instant Funding Evolve, Alpha Direct | 24 Dec 2026 | WSFunded and Alpha ban bots on these accounts. Velaris: the fee is bigger than the loss you may make, no regulator. Evolve: best day at most 40%, bots restricted |
 | Swapping to another account type at a firm already cleared | 24 Dec 2026 | WSFunded Stellar, Rapid and Power; FundingPips 2-Step Standard and Flex; Finotive 2-Step and 2-Step Pro; FXIFY Two Phase; Blueberry Instant Elite. None is at least 10% better: the closest are 0.96x to 1.01x of what you have, the rest far less or a loss |
 | Bigger position limit at FXIFY and FTMO | 24 Dec 2026 | Earns more, but needs over 1.5 times the cash, and both ban "too much leverage" without giving a number |
+| A different buying order after the first payout, or full sizes sooner | 24 Dec 2026 | 19 other plans. All other orders lose the start more often. Full sizes from $5,000 cash instead of $10,000: only 7% more in the first year |
+| Bigger or smaller risk on the first account | 24 Dec 2026 | 11 settings. The best one in 2016-23 made 7% more in 2024-26 and was no safer |
+| FXIFY's $5 challenge from day one | 24 Dec 2026 | Earns more from a $3,000 start, but loses the start slightly more often. Your choice, see the dashboard |
+| BrightFunded paid extras (90% split, weekly payouts, no minimum days, fee refund) | 24 Dec 2026 | Up to 17% more profit, but 18-94% more cash needed |

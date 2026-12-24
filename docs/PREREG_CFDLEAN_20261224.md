@@ -63,3 +63,7 @@ At most one FXIFY account at a time, at most $200K, as adopted. Known at each de
 **Choice per start ($500, $1,000, $1,500, $3,000, $5,000)** on 2016-23, seed 1, +1: lowest big-loss share among variants whose median first-year profit is not below the present plan's.
 **Adopt for that start** if on 2024-26 seed 1 and on both pools with seed 2 the big-loss share is never higher and the median first year never lower, and on average of these three big loss falls at least 3 points or the first year rises at
 least 10%. A passed variant is re-run, and also shown with FXIFY's real activation costing 25% more.
+
+## Result E (`docs/jx_runs/cfdlean_E_20261224.txt`): NOT adopted at any start
+2016-23 seed 1 chose E1s at $3,000 and the present plan elsewhere. E1s at $3,000: big loss 8% -> 10% (2024-26 seed 1), 8% -> 14% and 8% -> 10% (seed 2); first year +20%, +13%, +38%. Big loss is higher in all three, so it fails.
+Information for Jx only. Part D was re-run on both seeds: identical.

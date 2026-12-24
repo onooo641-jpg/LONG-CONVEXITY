@@ -34,6 +34,8 @@ FIRMS = {
                        {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020010),
     "fundingpips10k": ("FundingPips 1-Step Flex 10K", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,      # CFDLOWCASH: first account of a $500 start
                        {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020030),
+    "fundingpips25k": ("FundingPips 1-Step Flex 25K", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,      # CFDLEAN D: leftover cash after a failed 50K
+                       {"both": {"InpAccountSize": 25000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020031),
     "fxify50k": ("FXIFY Pay Later 50K", 935, 0.5, 1.5, 0, 0, 0.0, 0.125,
                  {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 4.0, "InpFlatHHMM": 1543}}, 6020011),
     "venus": ("Venus Funded 1-Step", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 20.0}}, 6020012),
@@ -55,7 +57,7 @@ FIRMS = {
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
-PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fundingpips10k": (12.0, 0), "fxify50k": (5.0, 0),
+PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fundingpips10k": (12.0, 0), "fundingpips25k": (12.0, 0), "fxify50k": (5.0, 0),
         "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "brightfunded": (8.0, 3),
         "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}

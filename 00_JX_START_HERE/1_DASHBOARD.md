@@ -63,6 +63,32 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
+## New: more profit from less capital (24 Dec)
+
+I tested five ideas. One is adopted, and it only matters if you start with about $1,000.
+
+**Adopted: don't leave leftover cash idle.** If the first FundingPips $50K fails and you can't afford another one, buy the biggest FundingPips size you can still afford ($25K costs $255, $10K costs $111).
+
+| Start with $1,000 (average of 4 test runs, spreads 1 point worse) | Old plan | **With the leftover rule** |
+|---|---|---|
+| Chance of losing more than half after 2 years | 43% | **33%** |
+| Typical first-year profit | $3,600 | **$12,300** |
+
+- Catch: when it still goes wrong, you lose about $180 more, because the last cash is spent too.
+- With $1,500 or more it changes nothing. New bot file: `fundingpips25k`.
+
+**Your choice, not adopted: add a $5 FXIFY Pay Later challenge from day one** (biggest size whose activation is at most a third of your spare cash; you pay it only if you pass).
+- Starting with $3,000: first-year profit about $38,000 to $41,000 instead of $30,000 to $31,000 in 2024-26, but the chance of losing more than half rises from about 8% to 10%. That failed my rule.
+- With $500 it is worse. With $1,000 to $1,500 it earns a little more or the same, but loses the start more often.
+
+**Tested, no gain:** a different risk on the first account, another buying order, and BrightFunded's paid extras (they raise the cash needed as fast as the profit).
+
+**Free money at BrightFunded:** after 10% growth on a funded account and its payout, you can claim 15% of your challenge profit ($1,950 on $100K, your share about $1,560). You have to ask support for it. Worth about $1,200 a year; not yet in the table above.
+
+**Discounts on the firms' own pages (24 Dec, may end any day):** WSFunded 50% off for new users (`WSFNEW`); BrightFunded 35% off plus a free account after your first payout (`XMAS35`, reported to end 27 Dec); Finotive 15% off when paying by crypto (`FINCRYPTO`). Half the fee means about half the cash needed, but only on purchases where the code works. Not in any figure here.
+
+---
+
 ## New: more CFD firms and more profit (24 Dec)
 
 **One real upgrade found, at WSFunded, but don't switch it on yet.** The bot limits its position to 8 times the account. At 12 times, still inside WSFunded's limits (70 index lots per trade idea on $100K, 1:20 leverage), with the same 2% / 1.25% risk per trade:
@@ -191,16 +217,16 @@ Finotive also says it watches for "stacking correlated trades", so copies there 
 | You start with | First account | Chance of losing more than half after 2 years (2024-26 / 2016-23 market) | Typical first-year profit (2024-26 / 2016-23) |
 |---|---|---|---|
 | $500 | FundingPips $10K ($111) **new** | 31% / 46% | $200 / -$90 |
-| $1,000 | FundingPips $50K ($353) | 40% / 52% | $7,200 / -$700 |
+| $1,000 | FundingPips $50K ($353), then the biggest size you can still afford **new** | 32% / 40% | $13,300 / $5,300 |
 | $1,500 | FundingPips $50K | 20% / 32% | $23,000 / $12,700 |
 | **$3,000** | FundingPips $50K | **8% / 16%** | $31,500 / $18,100 |
 | **$5,000** | FundingPips **$100K** ($666) **new** | **4% / 8%** | $43,800 / $31,300 |
 
 - Then one more account after each payout, as in the plan below. Paper results, spreads 1 point worse, every payout paid, without Venus and Finotive Pro.
-- **$1,500 is the least I would start with; $3,000 is much safer.** With $1,000 you can start on the $10K account instead: the chance of losing drops to 16% / 34%, but the first year makes only about $1,200 / $0.
+- **$1,500 is the least I would start with; $3,000 is much safer.** With $1,000 you can start on the $10K account instead: the chance of losing more than half drops to 16% / 34%, but the first year makes only about $1,200 / $0.
 - With $5,000, starting on $100K makes about 40% more in the first year than starting on $50K, at the same risk.
 - **Don't spread a small start over many cheap accounts.** All of them take the same trade and fail together.
-- **A discount code matters most when you start small.** With $1,000 and codes on every purchase, the chance of losing drops from 40% to 26% (2016-23: 52% to 36%). Codes seen on propfirmtrader.com on 23 Dec (not the firms' own pages, may end any day): FundingPips `PFT` 22%, FXIFY `PFT` 20%, Blueberry Flex `PFT30` 30%.
+- **A discount code matters most when you start small.** With $1,000 and codes on every purchase (tested before the leftover rule), the chance of losing drops from 40% to 26% (2016-23: 52% to 36%). Codes seen on propfirmtrader.com on 23 Dec (not the firms' own pages, may end any day): FundingPips `PFT` 22%, FXIFY `PFT` 20%, Blueberry Flex `PFT30` 30%.
 
 **Cheapest accounts, one at a time (list prices, 2024-26 average, spreads as quoted):**
 
@@ -224,7 +250,7 @@ $50K sizes keep most of the profit per dollar of the big accounts; $10K and $25K
 **Start with $3,000 to $5,000 and open accounts one at a time.** I compared six ways of buying on 200 made-up 2-year histories, each
 shuffled together from real weeks. This one lost the starting money least often:
 
-1. **FundingPips 1-Step Flex $50K** ($353; **with $5,000 or more buy the $100K, $666**). If it fails, buy it again. Open nothing else until it pays you.
+1. **FundingPips 1-Step Flex $50K** ($353; **with $5,000 or more buy the $100K, $666**). If it fails, buy it again; if the cash no longer covers it, buy the biggest FundingPips size it does cover. Open nothing else until it pays you.
 2. After **each payout** that arrives, add **one** account: FXIFY Pay Later **$50K** ($5, then about $345 if you pass), then Finotive 1-Phase, Blueberry, Finotive Pro.
    **FTMO Swing $100K** (€540) can go second instead of FXIFY: slower, but the firm most likely to really pay.
 3. Venus ($450) is optional, and only once a payout has covered it. It has the best numbers but the weakest proof (below).
