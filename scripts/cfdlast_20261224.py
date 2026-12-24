@@ -38,6 +38,14 @@ def slip(t, yr):
     return h
 
 
+def news(t):
+    """winners closed 09:55-10:05 New York count for nothing at firms with that news rule (read before G["real"] is replaced)"""
+    m = dict(zip(G["real"].day, G["nz"]))
+    v = np.array([bool(m[d]) for d in t.day])
+    print(f"news rule: {v.sum()} of {len(v)} trades")
+    return v
+
+
 def limit(R, day):
     """daily loss limit in the challenge and on the funded account (the engine reads it per phase)"""
     for x in (*R["evals"], R["funded"]):
@@ -49,7 +57,7 @@ def job(j):
     arm, q = j
     trades, day, miss, step = ARMS[arm]
     G["real"] = TR[trades]
-    G["nz"] = A.NZ = np.zeros(len(G["real"]), bool)
+    G["nz"] = A.NZ = NEWS
     g = np.random.default_rng(11)
     G["paths"] = {q: PATHS[q] if not miss else [(i[k], s[k]) for i, s in PATHS[q] for k in [g.random(len(i)) >= miss]]}
 
@@ -77,13 +85,14 @@ def job(j):
 
 
 def main():
-    global ARMS, TR, PATHS, BK
+    global ARMS, TR, PATHS, BK, NEWS
     t = K.trades()[0]
     yr = np.array([str(d)[:4] for d in t.day])
     px0 = float(t.px.iloc[-1])
     C.setup()
     Q.reset_engine()
     BK = A.book()
+    NEWS = news(t)
     print("rules:", {k: v for k, v in BK[N][0].items() if k in ("fee", "evals", "funded")}, "sizing", BK[N][1:])
     G["skip"], G["real"] = np.zeros(len(t), bool), t
     C.lay_paths()

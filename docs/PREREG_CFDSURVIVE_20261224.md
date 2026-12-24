@@ -13,3 +13,5 @@ Jx: verify "53% may be too harsh for us". Data, 210 settings and 3,432 splits as
 - Method 1: +0.218 -> +0.144, **66%** (1.5 settings a split). Method 2: slope 0.68 on 7 years, 0.81 on 14; true average +0.149 = 85% (80-85% leaving out a year). Headline = the lower, 66%.
 - Context: 2010-15 / 2016-23 = 117%, but the range is 4% to 340%, so it says little.
 - Six accounts at 66%: 129,958 (2016-23) / 144,442 (2024-26) a year; full edge 162,067 / 182,733; half 115,398 / 121,500.
+
+**Correction (24 Dec, later):** the account totals above are too high; use CFD10K66 (107,564 / 132,701 at 66%). The 66% itself is unaffected.

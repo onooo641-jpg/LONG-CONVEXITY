@@ -612,5 +612,6 @@ Not a separate idea, so not numbered.
 | CFDFILL3 | How much worse may real fills be | `docs/PREREG_CFDFILL3_20261224.md` | Between safe and fragile: 77% of profit kept at +3 points; FundingPips' own fills need the free trial |
 | CFDPROOF | Edge measured without assumptions | `docs/PREREG_CFDPROOF_20261224.md` | Real beyond picking (1.6%); 53% of a picked edge survives |
 | CFDSTEADYPICK | Pick settings so more of the edge survives | `docs/PREREG_CFDSTEADYPICK_20261224.md` | FAIL: survives better, earns less than the present setting |
-| CFDSURVIVE | How much of the present setting's edge survives | `docs/PREREG_CFDSURVIVE_20261224.md` | 66% (lower of two methods, 85% the other); six accounts $130-144K a year |
+| CFDSURVIVE | How much of the present setting's edge survives | `docs/PREREG_CFDSURVIVE_20261224.md` | 66% (lower of two methods, 85% the other); six accounts $108-133K a year (corrected) |
 | CFDLAST | FundingPips $10K with the 2% daily limit, missed days, lot steps, $750 plan at 66% | `docs/PREREG_CFDLAST_20261224.md` | 2% limit adopted for $5K/$10K only (fragile to bad stops); $750 plan loses over half in 11-27% |
+| CFD10K66 | The $10K table at 66% of the edge | `docs/PREREG_CFD10K66_20261224.md` | FundingPips still best on fees; CMC loses in 2016-23 |

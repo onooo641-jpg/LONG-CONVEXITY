@@ -15,14 +15,16 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 All at 66% of the edge, with fills 1 point worse than the backtest and the bad stop fills seen on real ticks.
 
+*Corrected later on 24 Dec: parts 1, 3 and 4 had left out FundingPips' news rule, so profits were 7-11% too high. The $750 plan (part 2) was right.*
+
 **1. Buy the first FundingPips $10K with the 2% daily limit ($77), not the 3% one ($111).** The bot risks 1.5% on one trade a day, so it normally stays inside 2%.
 
 | FundingPips $10K | Profit a year, 2016-23 / 2024-26 | Paid within $750 of fees |
 |---|---|---|
-| 3% limit, $111 | $1,930 / $2,120 | 92.5% / 97.5% |
-| **2% limit, $77** | **$2,120 / $2,220** | **98.5% / 99%** |
+| 3% limit, $111 | $1,770 / $1,880 | 91.5% / 97.5% |
+| **2% limit, $77** | **$1,960 / $1,980** | **98% / 98.5%** |
 
-- **For $25K and bigger, take the 3% limit.** The 2% one earned $150-740 a year more, but if 1 stop in 100 lost 2.5 times the planned amount, it would earn up to $3,400 a year less on a $100K (2024-26). In the ticks that happened on 1 day of 727.
+- **For $25K and bigger, take the 3% limit.** The 2% one earned $150-770 a year more, but if 1 stop in 100 lost 2.5 times the planned amount, it would earn up to $2,800 a year less on a $100K (2024-26). In the ticks that happened on 1 day of 727.
 - $77 and $111 come from comparison sites (checked 18 Dec), not from the FundingPips checkout.
 
 **2. The $750 plan is riskier than the older tables say.** Those used the full edge.
@@ -36,9 +38,9 @@ All at 66% of the edge, with fills 1 point worse than the backtest and the bad s
 - First year typical: $770 / $2,300. Unlucky (1 in 5) in 2016-23: about -$690, almost everything.
 - Starting with a $50K account from $1,000 is worse for safety: 42% / 31% lost more than half. Start with the $10K even if you have $1,000.
 
-**3. Missed nights cost about what you'd expect.** PC off on 10% / 20% / 40% of nights keeps about 90% / 80% / 60-65% of the profit.
+**3. Missed nights cost about what you'd expect.** PC off on 10% / 20% / 40% of nights keeps about 90% / 80% / 60-70% of the profit.
 
-**4. Check the US100 lot size in the trial.** If the smallest step is $1 per point, a $10K account keeps only 68-81% of its profit; at $0.10 per point it keeps 96-99%.
+**4. Check the US100 lot size in the trial.** If the smallest step is $1 per point, a $10K account keeps only 68-79% of its profit; at $0.10 per point it keeps 96-98%.
 
 ## How much of OUR setting's edge survives: 66% (24 Dec)
 
@@ -51,9 +53,20 @@ The 53% was for any setting picked on 7 years. Measured for settings that rank a
 
 | Six ready accounts without a ⚠, a year | 2016-23 | 2024-26 |
 |---|---|---|
-| Full edge | $162,000 | $183,000 |
-| **66% of the edge (use this)** | **$130,000** | **$144,000** |
-| Half the edge (bad case) | $115,000 | $121,000 |
+| Full edge | $153,000 | $169,000 |
+| **66% of the edge (use this)** | **$108,000** | **$133,000** |
+| Half the edge (bad case) | $99,000 | $116,000 |
+
+*Corrected later on 24 Dec ($130,000 / $144,000 before): that run had left out FundingPips' news rule, a haircut on open profit and the extra loss on stop fills.*
+
+| 66% of the edge, one account | 2016-23 | 2024-26 |
+|---|---|---|
+| Blueberry Prime 100K | $29,000 | $31,900 |
+| FundingPips 100K | $21,800 | $22,900 |
+| BrightFunded 100K | $16,500 | $22,100 |
+| Blueberry Flex 100K | $12,500 | $20,500 |
+| FXIFY 200K | $17,800 | $19,600 |
+| FTMO Swing 100K | $10,000 | $15,700 |
 
 - Past data from one market. It can't show whether the market changes, or whether the firms pay.
 
@@ -152,7 +165,29 @@ Six ready CFD accounts without a ⚠ together, average profit per year after all
 - **Not fully proven:** on real 2024-26 prices the average trade is +0.16 of the risk, but that is 1.6 standard errors from zero (2 is the usual bar). 2026 so far is about zero (+0.01). Without its 20 best trades, 2024-26 is slightly negative.
 - Corrected by the check above: 2016-23 is hardly flattered; 2024-26 is the period that looks too good.
 
-## Every stat for a $10K account (24 Dec)
+## Every stat for a $10K account, at 66% of the edge (24 Dec, corrected)
+
+**Use this table.** It replaces the one at the full edge, kept below for comparison. FundingPips is still the best first account.
+
+| Account | Price | Profit per year | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of losing | All fees per year | ROI on all fees | Out of pocket, typical / bad | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **FundingPips Flex, 2% limit** | $77 | $2,120 | $1,520 | $850 | 0% | $340 | 620% | $150 / $460 | $150 / $380 / $770 | 74 / 176 | $320 |
+| FundingPips Flex, 3% limit | $111 | $2,030 | $1,300 | $690 | 0.5% | $450 | 450% | $220 / $700 | $220 / $560 / $1,110 | 74 / 191 | $320 |
+| FTMO Swing | $98 | $1,380 | $310 | $0 | 5% | $330 | 420% | $290 / $820 | $390 / $980 / $1,570 | 174 / 505 | $310 |
+| Blueberry Flex | $155 | $1,760 | $440 | $240 | 3% | $470 | 380% | $310 / $780 | $460 / $780 / $1,400 | 136 / 416 | $290 |
+| Blueberry Prime | $112 | $2,880 | $1,570 | $870 | 2.5% | $1,100 | 260% | $560 / $1,570 | $560 / $1,010 / $2,130 | 101 / 269 | $760 |
+| FXIFY Pay Later | $5 + $79 at the pass | $820 | $440 | $10 | 5% | $340 | 240% | $170 / $430 | $170 / $280 / $530 | 134 / 359 | $270 |
+| BrightFunded Bright | $96 | $1,700 | $380 | -$290 | 9% | $1,050 | 160% | $730 / $2,110 | $670 / $1,440 / $2,680 | 112 / 374 | $580 |
+| WSFunded Ultra ⚠ | $79 | $2,250 | $1,330 | $260 | 3% | $670 | 340% | $380 / $1,110 | $400 / $710 / $1,340 | 119 / 362 | $550 |
+| Finotive 1-Phase ⚠ | $110 | $2,690 | $1,460 | $420 | 2% | $1,570 | 170% | $440 / $1,520 | $440 / $770 / $1,430 | 52 / 127 | $230 |
+| AIFO (waiting) | $79 | $2,290 | $970 | $430 | 2.5% | $520 | 440% | $320 / $900 | $320 / $790 / $1,180 | 125 / 351 | $560 |
+| CMC Direct (waiting) | $149 | $1,180 | -$90 | -$530 | 13.5% | $2,270 | 50% | $1,010 / $2,570 | $600 / $1,190 / $2,090 | 53 / 132 | $220 |
+| Audacity (waiting) | $79 | $1,550 | $300 | -$240 | 8% | $780 | 200% | $630 / $1,900 | $870 / $2,050 / not reached | 241 / 645 | $1,360 |
+
+- Profit, bad luck, chance of losing and fees: 2024-26 with normal fills. The other columns: fills 1 point worse. In 2016-23 one point was a much bigger cost than today, so "weaker market" is strict.
+- 200 runs per firm. "Not reached": fewer than 95% of runs got a payout.
+
+### The old table, at the full edge
 
 One account each, simulated. Profit is after all fees. Finotive Pro and Venus: no $10K price found.
 

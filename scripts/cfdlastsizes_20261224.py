@@ -13,7 +13,7 @@ PRICE = {5: (52, 66), 10: (77, 111), 25: (192, 255), 50: (269, 353), 100: (529, 
 
 def job(j):
     e, day, q = j
-    G["real"], G["nz"] = T.TR[e], np.zeros(len(T.TR[e]), bool)
+    G["real"], G["nz"] = T.TR[e], T.NEWS
     A.NZ, A.BK = G["nz"], copy.deepcopy(T.BK)
     T.limit(A.BK[N][0], day)
     ev = A.job((N, q, 0.))[2]
@@ -27,6 +27,7 @@ def main():
     C.setup()
     Q.reset_engine()
     T.BK = A.book()
+    T.NEWS = T.news(t)
     G["skip"], G["real"] = np.zeros(len(t), bool), t
     C.lay_paths()
     s = T.slip(t, yr)

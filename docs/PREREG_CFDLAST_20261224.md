@@ -20,3 +20,6 @@ Jx: "anything else you wanna verify, do it all at once". FundingPips 1-Step Flex
 - T2: 10 / 20 / 40% missed days keep 89-91% / 79-83% / 60-67%.
 - T3: steps of $0.1 / $0.5 / $1 keep 96-99% / 84-92% / 68-81% -> check the contract in the trial.
 - T4, $750, two years median 2016-23 / 2024-26 (share losing over half): full 54,541 / 140,712 (23% / 9%); 66% 6,344 / 58,979 (39% / 17%); 66% with 2% on small sizes 14,613 / 65,567 (27% / 11%).
+
+## Second correction (24 Dec, later)
+- T1-T3 and the size check had switched off the news-minute rule (copied from CFDLUCK; winners closed 09:55-10:05 count for nothing at FundingPips, 10 of 2,990 trades). Re-run with it: 66% edge 2% limit 1,964 / 1,980, 3% limit 1,774 / 1,879; full 2,287 / 2,558 and 2,105 / 2,462; within $750 98 / 98.5% against 91.5 / 97.5%. T1 still PASS. T2 90 / 78-84 / 60-68%; T3 96-98 / 82-92 / 68-79%. T4 had the rule on: unchanged.
