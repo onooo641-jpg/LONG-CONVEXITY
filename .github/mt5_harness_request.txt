@@ -1,1 +1,1 @@
-run 7: profitable-day fix 2026-12-23T11:30:19Z
+run 8: v1.30 payout pause 2026-12-24T04:12:51Z

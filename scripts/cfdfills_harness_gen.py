@@ -25,8 +25,10 @@ RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"j
                    InpMinHoldSec="60"),
         # v1.29: challenge that closes at the target (Finotive: 10%, 3 profitable days, 2% risk, 10x)
         "pass": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_pass.csv"', InpIsFunded="false",
-                     InpEvalRiskPct="2.0", InpPassPct="10.0", InpPassMinDays="3", InpMaxLev="10")}
-BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us"}
+                     InpEvalRiskPct="2.0", InpPassPct="10.0", InpPassMinDays="3", InpMaxLev="10"),
+        # v1.30: funded account that pauses at +3% until the payout
+        "pause": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_pause.csv"', InpRiskPct="0.9", InpPausePct="3.0", InpMaxLev="5")}
+BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us"}
 
 
 def main(outdir: str) -> None:
@@ -44,7 +46,7 @@ def main(outdir: str) -> None:
             assert n == 1, (name, n)
         (out / f"EaUnderTest_{tag}.mqh").write_text(s, encoding="utf-8")
         (out / f"EaHarness_{tag}.mq5").write_text(
-            ("#define H_PASS 0.075\n" if tag == "pass" else "") + f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
+            {"pass": "#define H_PASS 0.075\n", "pause": "#define H_PAUSE\n"}.get(tag, "") + f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
             f'#include "SimBroker.mqh"\n#include "EaUnderTest_{tag}.mqh"\n#include "HarnessMain.mqh"\n',
             encoding="utf-8")
         print(f"wrote EaHarness_{tag}.mq5 + EaUnderTest_{tag}.mqh")

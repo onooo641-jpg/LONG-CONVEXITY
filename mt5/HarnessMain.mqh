@@ -21,6 +21,9 @@ void H_Log(string s)
    Print(s);
   }
 
+#ifdef H_PAUSE
+int      H_wait = 0;
+#endif
 #ifdef H_PASS
 bool     H_sat = false;
 datetime H_passT = 0;
@@ -56,6 +59,13 @@ void OnStart()
          H_i = i - 1; H_now = H_bars[i - 1].time + 60; H_px = H_bars[i - 1].close;
          EA_OnTimer();
          H_Flush();
+#ifdef H_PAUSE                                            // v1.30 test: the payout comes 4 bar days after the profit is there; new account at -12%
+         if(H_bars[i].time / 86400 != H_bars[i - 1].time / 86400)
+           {
+            if(H_balance <= InpAccountSize * 0.88) { H_balance = InpAccountSize; H_Log("lost " + TimeToString(H_bars[i - 1].time)); }
+            else if(H_balance >= InpAccountSize * (1 + InpPausePct / 100.0) && ++H_wait >= 4) { H_balance = InpAccountSize; H_wait = 0; H_Log("paid " + TimeToString(H_bars[i - 1].time)); }
+           }
+#endif
 #ifdef H_PASS                                             // v1.29 test: new account at a loss, or one day after the pass (the EA must sit that day out)
          if(H_bars[i].time / 86400 != H_bars[i - 1].time / 86400)
            {

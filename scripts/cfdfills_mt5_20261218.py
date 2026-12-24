@@ -275,6 +275,35 @@ def comparepass(ref: str, jp: str) -> None:
         print("   ", *x)
 
 
+def comparepause(jp: str) -> None:
+    """v1.30: the EA must not trade while its closed profit is at least 3%, and must trade again once it is paid (balance reset by the harness)."""
+    print("\n== Funded account that pauses at +3% until the payout (InpPausePct 3)")
+    if not Path(jp).exists():
+        print("  no journal")
+        return
+    size, bal, waiting, trades, pauses, paid, bad = 1e5, 1e5, False, 0, 0, 0, []
+    for ln in Path(jp).read_text(encoding="latin-1").splitlines()[1:]:
+        f = ln.split(",")
+        if len(f) > 4 and f[3] == "skip" and f[4].startswith("payout secured"):
+            pauses += 1
+            waiting = True
+            if bal < size * 1.03 - .01:
+                bad.append(f"{f[1]} paused at {bal:,.2f}")
+        elif len(f) > 4 and f[3] == "entry" and f[4] == "ok":
+            if waiting:                                         # paid in between
+                bal, waiting, paid = size, False, paid + 1
+            if bal >= size * 1.03:
+                bad.append(f"{f[1]} traded at {bal:,.2f}")
+            trades += 1
+        elif len(f) > 6 and f[3] == "exit":
+            bal += float(f[6])
+            if bal <= size * .88:
+                bal = size
+    print(f"  trades {trades}, days paused {pauses}, payouts {paid}, mistakes {len(bad)} (bar 0)")
+    for x in bad[:20]:
+        print("   ", x)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
@@ -285,3 +314,5 @@ if __name__ == "__main__":
         compare2(*a[1:6])
     elif a[0] == "--comparepass":
         comparepass(*a[1:3])
+    elif a[0] == "--comparepause":
+        comparepause(a[1])

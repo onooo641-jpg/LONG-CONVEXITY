@@ -113,7 +113,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path "$mql5\Files" | Out-Null
           Copy-Item "$env:GITHUB_WORKSPACE\bars\early_close_test.csv" "$mql5\Files\" -Force
           New-Item -ItemType Directory -Force -Path "$env:GITHUB_WORKSPACE\out" | Out-Null
-          foreach ($tag in @("us", "eu", "h2", "pass")) {
+          foreach ($tag in @("us", "eu", "h2", "pass", "pause")) {
             $f = "$mql5\Scripts\EaHarness_$tag.mq5"
             Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$f`" /log:`"$env:RUNNER_TEMP\c_$tag.log`"" -Wait
             $ok = Test-Path ($f -replace '\.mq5$', '.ex5')
@@ -165,6 +165,7 @@ jobs:
           { echo "== harness log"; cat got/mt5_harness_log.txt 2>/dev/null | tail -120; echo; echo "== comparison";
             uv run python -u -m scripts.cfdfills_mt5_20261218 --compare2 bars/ref_trades.csv got/out/journal_us.csv got/out/journal_eu.csv bars/ref_trades_h2.csv got/out/journal_h2.csv 2>&1 | grep -v '^warning:';
             uv run python -u -m scripts.cfdfills_mt5_20261218 --comparepass bars/ref_trades.csv got/out/journal_pass.csv 2>&1 | grep -v '^warning:';
+            uv run python -u -m scripts.cfdfills_mt5_20261218 --comparepause got/out/journal_pause.csv 2>&1 | grep -v '^warning:';
             echo "run ${{ github.run_id }}"; } > $f
           cat $f
           mkdir -p data/public && cp got/out/journal_us.csv data/public/cfdfills_harness_journal_us.csv 2>/dev/null || true

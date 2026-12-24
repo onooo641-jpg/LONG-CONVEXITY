@@ -8,7 +8,7 @@ OUT = Path(__file__).resolve().parents[1] / "00_JX_START_HERE" / "presets"
 
 COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, InpAnchorTrigger="true",
               InpSoftStopH=0.0, InpLimitSec=0, InpLimitAtMid="false", InpMinHoldSec=0, InpMaxLev=0.0,
-              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0,
+              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0, InpPausePct=0.0,
               InpCatStopMult=5.0, InpAccountSize=100000.0, InpFlatHHMM=1555, InpRangeDays=20, InpLateMinutes=3,
               InpMaxSpreadPts=6.0, InpPriceToIndex=1.0, InpServerUsDst="true", InpServerEuDst="false",
               InpServerGmtOffsetMin=-1, InpTradeEnabled="true", InpNewsFile="", InpNewsMinutes=0,
@@ -62,8 +62,10 @@ PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": 
         "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "brightfunded": (5.0, 3)}
+# v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured (10K: its $500 minimum is 5%)
+PAUSE = {"fundingpips10k": 5.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
-         "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
+         "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
          "InpLateMinutes", "InpMaxSpreadPts", "InpPriceToIndex", "InpServerUsDst", "InpServerEuDst",
          "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
@@ -90,8 +92,10 @@ def preset(key, funded, phase2=False):
     p.update(extra.get("both", {}))
     if funded:
         p.update({k: v for k, v in extra.items() if k != "both"})
+    if funded and key in PAUSE:
+        p.update(InpPausePct=PAUSE[key])
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
-    head = [f"; OpeningDriveScaled v1.29 preset: {label}, {'funded' if funded else 'challenge'} "
+    head = [f"; OpeningDriveScaled v1.30 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
     return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"

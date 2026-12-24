@@ -15,7 +15,8 @@ import scripts.cfdsale_20261224 as SA
 E, W, C, G, A = PR.E, PR.W, PR.C, PR.G, PR.A
 PART = os.environ.get("COAST", "A1")
 YS = (None, .01, .02, .03, .05)
-VAR = {"A2": [None] + [("K", y) for y in YS[1:]], "B": [None, ("N", 1), ("B", .5), ("B", 1.), ("B", 2.)]}.get(PART, [])
+CTRL = 99.                                                                # control: same split life, never coasts
+VAR = {"A2": [None] + [("K", y) for y in YS[1:] + (CTRL,)], "B": [None, ("N", 1), ("B", .5), ("B", 1.), ("B", 2.)]}.get(PART, [])
 ANCHOR = '        if P.get("basis", "equity") == "equity":\n'
 COAST = """        if (funded and fu.get("coast") is not None and fu["mode"][0] == "every" and st["bal"] >= max(fu["coast"], fu.get("min_pay", 0.0)) * size
                 and st.get("fpd", 0) >= fu.get("min_pd", 0) and (fu.get("cons") is None or st["best"] <= fu["cons"] * st["bal"])):
@@ -94,7 +95,7 @@ class Lives(E.Lives):
 
 def grow(lv, lu, cash0, v):
     z0, t0 = E.first_size(cash0), dt.date.fromisoformat(C.LO)
-    cash, op, due, npay, y1, slots, bill, on1, seen = cash0, [], [], 0, None, [], None, None, set()
+    cash, op, due, npay, y1, slots, bill, on1 = cash0, [], [], 0, None, [], None, None
     y = v[1] if v and v[0] == "K" else None
     luc = bool(v) and v[0] in "NB"
     kb = v[1] if v and v[0] == "B" else None
@@ -205,6 +206,11 @@ def main():
             a = np.array([v for _, v in sorted(p.imap_unordered(gjob, [(q, h) for h in range(200)], chunksize=2), key=lambda t: t[0][1])], float)
             b, y, z = np.mean(a[:, :, :, 1] < -.5 * np.array(E.STARTS), axis=0), np.median(a[:, :, :, 0], axis=0), np.median(a[:, :, :, 1], axis=0)
             E.show(f"{q}, +1, seed {os.environ.get('LEAN_SEED', '1')}", [v or "present" for v in VAR], (b, y, z))
+            for t, i in (("first year", 0), ("two years", 1)):
+                print(f"  average {t}, difference to the present plan (error margin)")
+                for k in range(1, len(VAR)):
+                    d = a[:, k, :, i] - a[:, 0, :, i]
+                    print(f"    {str(VAR[k]):16s} " + " / ".join(f"{m:+,.0f} ({e:,.0f})" for m, e in zip(d.mean(0), d.std(0) / len(d) ** .5)))
     return None
 
 

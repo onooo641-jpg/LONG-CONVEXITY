@@ -27,10 +27,13 @@
 //| InpPassPct (docs/PREREG_CFDBIG_20261223.md): in the challenge the|
 //|   trade is closed as soon as it brings the account to the pass   |
 //|   target; no more trades after that until InpIsFunded=true.      |
+//| InpPausePct (docs/PREREG_CFDCOAST_20261224.md): on the funded    |
+//|   account no new trade while the closed profit is at least this  |
+//|   % of the account; goes on by itself once the payout is taken.  |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.29"
+#property version   "1.30"
 
 
 #include <Trade/Trade.mqh>
@@ -49,6 +52,7 @@ input double InpPassPct        = 0;      // v1.29 CHALLENGE: pass target in % of
 input int    InpPassMinDays    = 0;      // v1.29 CHALLENGE: profitable days the firm needs before a pass (0 = none)
 input double InpPassDayPct     = 0.5;    // v1.29 CHALLENGE: a profitable day = at least this % of InpAccountSize
 input double InpPassCommLot    = 0;      // v1.29: commission charged per 1.0 lot, round trip (added to the distance)
+input double InpPausePct       = 0;      // v1.30 FUNDED: no new trades while closed profit >= this % of InpAccountSize (wait for the payout). 0 = off
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
 input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
 input int    InpLimitSec       = 0;      // v1.25: >0 = enter with a limit at the signal-time bid (buy) / ask (sell), market after this many seconds unfilled; 0 = market
@@ -744,6 +748,8 @@ void TryEntry(datetime nyNow)
            DoubleToString(perPointPerLot, 4));
    if(lots < vmin) { Journal("skip", "size below minimum lot"); return; }
    if(PassNeed() == 0) { Journal("skip", "challenge target reached: wait for the funded account"); return; }   // v1.29
+   if(InpIsFunded && InpPausePct > 0 && AccountInfoDouble(ACCOUNT_BALANCE) >= InpAccountSize * (1.0 + InpPausePct / 100.0) - 0.005)   // v1.30
+     { Journal("skip", "payout secured: paused until it is paid", DoubleToString(AccountInfoDouble(ACCOUNT_BALANCE), 2)); return; }
    if(!LinkClear(dir)) return;
    if(!InpTradeEnabled) { Journal("paper", "trading disabled"); return; }
 
