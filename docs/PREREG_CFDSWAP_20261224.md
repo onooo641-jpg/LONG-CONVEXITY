@@ -38,3 +38,18 @@ A swap also needs a second replay written without the shared engine (within 5%),
 ## When each input is known
 Direction, stop: at 09:35 (previous 20 sessions, first five minutes). Size: phase of the account before the entry. Target close: live price against the balance before the trade. Payout: closed balance, days and best day so far.
 News days: published calendar. No trade dropped or merged by a later outcome.
+
+## Result of the plan test (24 Dec, `docs/jx_runs/cfdswap_20261224.txt`)
+No swap. WSFunded Stellar passes as an account but earns 0.40x of Ultra (indices 1:10 hold the size back); Rapid 0.35x; Power fails. FundingPips 2-Step Standard / Flex earn 1.01x / 0.96x of the present plan with more cash. Finotive 2-Step and 2-Step Pro 0.96x.
+FXIFY Two Phase Classic and Blueberry Instant Elite fail. The plans in use stay.
+
+# Part 2, SIZE CAP (written before running, 24 Dec)
+The bot caps a position at 0.4 x index leverage. That factor comes from AIFO's rule (more than 40% of margin in one instrument is gambling) and was used at every firm; Blueberry already runs at 0.8 (CFDRESCUE2).
+Question: what does a cap of 0.6 or 0.8 x leverage earn at the other firms where the cap binds?
+- Accounts and caps: WSFunded Ultra (1:20) 12, 16; Stellar (1:10) 6, 8; Rapid 6, 8; BrightFunded (1:20) 12, 16; FXIFY Pay Later 200K (1:10) 6, 8; FTMO Swing (1:15) 9, 12. FundingPips, Finotive (published 12.5x notional limit), Venus: not binding or already at the limit.
+- Risk grid per cap: challenge 1 / 1.5 / 2% (FXIFY, BrightFunded up to 1.5%; FTMO 0.75 / 1%), funded 0.5 / 0.75 / 1 / 1.25% (FXIFY up to 0.75%, FTMO 0.75 / 1%). Choice: highest mean on 2016-23 at +1 (60 histories), cap included. 2024-26 never chooses.
+- Bigger positions suffer more from bad fills, so the comparison also runs at +3 points.
+- **Better** = at least 10% above the account's present setting in both pools at +1 and on 2024-26 at +2, not below it at +3 (2024-26), median cash at most 1.5x, and the usual CFD bar.
+- **Adopted only where the firm publishes a number and we stay under it.** WSFunded: at most 70 index lots per idea on $100K (official FAQ) and 2% risk per idea; at 16x and an index of 25,000 that is 64 lots of contract size 1.
+  FXIFY, FTMO and BrightFunded ban "overleveraging" without a number: their results are information for Jx, not a setting.
+- A setting that is adopted needs a re-run, a second replay without the shared engine (within 5%), and a preset change (InpMaxLev only).
