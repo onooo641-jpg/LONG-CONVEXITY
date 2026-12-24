@@ -11,7 +11,21 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Is the profit just luck? (24 Dec, latest)
+## Luck check verified with new code (24 Dec, latest)
+
+The bot's rule rebuilt from scratch on raw 1-minute prices. Average trade as a share of the money risked.
+
+| Claim | Verdict | Evidence |
+|---|---|---|
+| The 2024-26 edge is likely, not certain | **True** | 2.3% of 10,000 re-drawn histories make nothing or lose. About 1,150 trades are needed for the usual proof; there are 727 |
+| A few big winners carry it | **True, and it is built that way** | 16 of 727 trades carry the whole 2024-26 profit. Half of the quarters are positive. A coin bot without its best trades is far worse (-0.21) |
+| 2026 is flat | **True, but not unusual** | +0.01 a trade. A year this weak happens about 1 time in 5 even with the full edge |
+| 2016-23 looks better than it should | **Mostly wrong: 2024-26 is the doubtful one** | The setting ranks 11th of 60 in 2016-23, but 1st of 60 in 2024-26. It also worked in 2010-15 (+0.19) |
+
+- **Plan with half the edge.** Other US indices show only +0.02 to +0.08 a trade, and picking the setting only from past years gave about zero in 2024-26.
+- With half the edge, the 6 accounts above make about **$115,000-121,000 a year** instead of $162,000-183,000. With no edge about $73,000.
+
+## Is the profit just luck? (24 Dec)
 
 Six ready CFD accounts without a ⚠ together, average profit per year after all fees. Same firms, same rules, 200 shuffled histories.
 
@@ -25,7 +39,7 @@ Six ready CFD accounts without a ⚠ together, average profit per year after all
 - **Trade shape (about 18%):** small stop, big target, one trade a day.
 - **Direction (about 42%):** following the first five minutes. A coin did as well in only 0.7% (2016-23) and 0.3% (2024-26) of 10,000 tries. The opposite direction loses money.
 - **Not fully proven:** on real 2024-26 prices the average trade is +0.16 of the risk, but that is 1.6 standard errors from zero (2 is the usual bar). 2026 so far is about zero (+0.01). Without its 20 best trades, 2024-26 is slightly negative.
-- 2016-23 flatters the bot, because its settings were chosen on those years.
+- Corrected by the check above: 2016-23 is hardly flattered; 2024-26 is the period that looks too good.
 
 ## Every stat for a $10K account (24 Dec)
 

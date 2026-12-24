@@ -65,19 +65,20 @@ def main():
     nz = lambda d: np.zeros(len(d), bool)                      # no news-minute zeroing in any arm, so the arms differ only in the trades
     global ARMS
     ARMS = {}
-    for arm in ("real", "coin", "zero", "bot"):
+    for arm in ("real", "coin", "zero", "bot", "half"):
         if arm == "coin":
             d = pd.concat([b, o], ignore_index=True)
-        elif arm == "zero":
+        elif arm in ("zero", "half"):
             d = b.copy()
             for q, (lo, hi) in POOL.items():
                 m = (yr >= lo) & (yr < hi)
                 g, c, S = d.pts[m].to_numpy(), FP.FRAC * d.px[m].to_numpy(), d.S[m].to_numpy()
                 w = g > 0
-                f = ((c / S).sum() - (g[~w] / S[~w]).sum()) / (g[w] / S[w]).sum()
+                goal = 0. if arm == "zero" else R["bot"][m].sum() / 2
+                f = (goal + (c / S).sum() - (g[~w] / S[~w]).sum()) / (g[w] / S[w]).sum()
                 d.loc[m, "pts"] = np.where(w, g * f, g)
                 d.loc[m, "mfe"] = np.where(w, np.maximum(d.mfe[m] * f, g * f), d.mfe[m])
-                print(f"   zero edge {q}: winners x {f:.3f}, average after costs {rr(d)[m].mean():+.4f}")
+                print(f"   {arm} edge {q}: winners x {f:.3f}, average after costs {rr(d)[m].mean():+.4f}")
         else:
             d = {"real": b, "bot": t}[arm].copy()
         G["real"], G["nz"], G["skip"] = d, nz(d), np.concatenate([skip] * (len(d) // len(t)))
@@ -92,10 +93,10 @@ def main():
         r = dict(p.imap_unordered(job, [(n, q, a) for n in ACC for q in POOL for a in ARMS]))
     print("\nB. The accounts: average $/yr (share of histories that lose money), quoted spreads")
     for q in POOL:
-        print(f" {q} | zero edge | coin decides direction | bot (bars) | bot (as published, ticks from 2024)")
-        s = np.zeros(4)
+        print(f" {q} | zero edge | coin decides direction | bot (bars) | bot (as published, ticks from 2024) | half the bot's edge")
+        s = np.zeros(5)
         for n in ACC:
-            v = [r[(n, q, a)][:, 0] for a in ("zero", "coin", "real", "bot")]
+            v = [r[(n, q, a)][:, 0] for a in ("zero", "coin", "real", "bot", "half")]
             s += [a.mean() for a in v]
             print(f"  {n:30s} | " + " | ".join(f"{a.mean():>7,.0f} ({np.mean(a < 0):.0%})" for a in v))
         print(f"  {'total':30s} | " + " | ".join(f"{a:,.0f}" for a in s))

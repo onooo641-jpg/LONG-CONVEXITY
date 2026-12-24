@@ -1,4 +1,3 @@
-setting ('OD', 575) 0.125 8
 2990 days with a trade in all three lists, 2015-02-16 to 2026-10-28
 
 A. The trades alone, result / risk after costs
@@ -16,21 +15,23 @@ A. The trades alone, result / risk after costs
    by year, coin (middle of both directions): 2016 +0.10  2017 +0.00  2018 -0.13  2019 +0.08  2020 -0.06  2021 +0.21  2022 +0.07  2023 +0.03  2024 +0.18  2025 -0.04  2026 -0.09
    zero edge 16-23: winners x 0.855, average after costs -0.0000
    zero edge 24-26: winners x 0.787, average after costs -0.0000
+   half edge 16-23: winners x 0.927, average after costs +0.0730
+   half edge 24-26: winners x 0.864, average after costs +0.0821
 
 B. The accounts: average $/yr (share of histories that lose money), quoted spreads
- 16-23 | zero edge | coin decides direction | bot (bars) | bot (as published, ticks from 2024)
-  FundingPips 1-Step Flex 100K   |  15,910 (0%) |  22,542 (0%) |  30,402 (0%) |  30,402 (0%)
-  FTMO 2-Step Swing 100K         |   5,482 (20%) |  10,407 (5%) |  17,300 (2%) |  17,300 (2%)
-  Blueberry Flex 1-Step 100K     |   7,295 (12%) |  12,877 (4%) |  18,149 (0%) |  18,149 (0%)
-  Blueberry Prime 2-Step 100K    |  21,237 (1%) |  29,276 (0%) |  41,918 (0%) |  41,918 (0%)
-  FXIFY Pay Later 200K           |  11,864 (4%) |  18,521 (2%) |  27,117 (0%) |  27,117 (0%)
-  BrightFunded Bright 100K       |  12,845 (8%) |  17,953 (4%) |  27,181 (0%) |  27,181 (0%)
-  total                          | 74,633 | 111,576 | 162,067 | 162,067
- 24-26 | zero edge | coin decides direction | bot (bars) | bot (as published, ticks from 2024)
-  FundingPips 1-Step Flex 100K   |  13,475 (3%) |  21,667 (0%) |  36,553 (0%) |  31,224 (0%)
-  FTMO 2-Step Swing 100K         |   6,225 (18%) |  10,613 (12%) |  27,344 (0%) |  21,105 (2%)
-  Blueberry Flex 1-Step 100K     |  10,538 (6%) |   9,979 (8%) |  30,384 (0%) |  25,187 (0%)
-  Blueberry Prime 2-Step 100K    |  17,693 (4%) |  27,049 (2%) |  53,393 (0%) |  44,439 (0%)
-  FXIFY Pay Later 200K           |  10,917 (4%) |  18,061 (5%) |  36,193 (0%) |  28,820 (0%)
-  BrightFunded Bright 100K       |  13,599 (6%) |  17,962 (8%) |  40,639 (0%) |  31,958 (0%)
-  total                          | 72,448 | 105,332 | 224,504 | 182,733
+ 16-23 | zero edge | coin decides direction | bot (bars) | bot (as published, ticks from 2024) | half the bot's edge
+  FundingPips 1-Step Flex 100K   |  15,910 (0%) |  22,542 (0%) |  30,402 (0%) |  30,402 (0%) |  22,958 (0%)
+  FTMO 2-Step Swing 100K         |   5,482 (20%) |  10,407 (5%) |  17,300 (2%) |  17,300 (2%) |  10,488 (8%)
+  Blueberry Flex 1-Step 100K     |   7,295 (12%) |  12,877 (4%) |  18,149 (0%) |  18,149 (0%) |  12,317 (4%)
+  Blueberry Prime 2-Step 100K    |  21,237 (1%) |  29,276 (0%) |  41,918 (0%) |  41,918 (0%) |  31,127 (0%)
+  FXIFY Pay Later 200K           |  11,864 (4%) |  18,521 (2%) |  27,117 (0%) |  27,117 (0%) |  19,144 (0%)
+  BrightFunded Bright 100K       |  12,845 (8%) |  17,953 (4%) |  27,181 (0%) |  27,181 (0%) |  19,364 (4%)
+  total                          | 74,633 | 111,576 | 162,067 | 162,067 | 115,398
+ 24-26 | zero edge | coin decides direction | bot (bars) | bot (as published, ticks from 2024) | half the bot's edge
+  FundingPips 1-Step Flex 100K   |  13,475 (3%) |  21,667 (0%) |  36,553 (0%) |  31,224 (0%) |  21,162 (0%)
+  FTMO 2-Step Swing 100K         |   6,225 (18%) |  10,613 (12%) |  27,344 (0%) |  21,105 (2%) |  12,782 (5%)
+  Blueberry Flex 1-Step 100K     |  10,538 (6%) |   9,979 (8%) |  30,384 (0%) |  25,187 (0%) |  17,111 (2%)
+  Blueberry Prime 2-Step 100K    |  17,693 (4%) |  27,049 (2%) |  53,393 (0%) |  44,439 (0%) |  29,294 (2%)
+  FXIFY Pay Later 200K           |  10,917 (4%) |  18,061 (5%) |  36,193 (0%) |  28,820 (0%) |  18,538 (2%)
+  BrightFunded Bright 100K       |  13,599 (6%) |  17,962 (8%) |  40,639 (0%) |  31,958 (0%) |  22,613 (2%)
+  total                          | 72,448 | 105,332 | 224,504 | 182,733 | 121,500

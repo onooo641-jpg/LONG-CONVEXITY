@@ -608,3 +608,4 @@ Not a separate idea, so not numbered.
 | CFDGROW (24 Dec) | plan flaw: small early accounts block bigger ones | ADD at FundingPips ADOPTED at $750 (two years +12 / +17%), option at $500; swapping small FXIFY accounts for bigger ones and buying Finotive / Blueberry / WSFunded in small sizes are worse. docs/PREREG_CFDGROW_20261224.md |
 | CFDBESTSIZE | Best account size by ROI at each CFD firm | `docs/PREREG_CFDBESTSIZE_20261224.md` | Descriptive: 100K or 200K best everywhere; buying plan unchanged |
 | CFDLUCK | Is the CFD profit luck: coin and zero-edge bots at the current settings | `docs/PREREG_CFDLUCK_20261224.md` | Diagnostic: ~40% account rules, ~18% trade shape, ~42% direction; trade edge t 1.6 in 2024-26 on ticks |
+| CFDLUCK2 | Four luck points verified from raw prices | `docs/PREREG_CFDLUCK2_20261224.md` | Three confirmed, one corrected (2024-26 is the flattering period); plan with half the edge |
