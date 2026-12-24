@@ -25,3 +25,4 @@ data/journal_*.jsonl
 data/crosstrade_*.log
 data/hedge.json
 data/roundtrip_proof_*.json
+00_JX_START_HERE/auto_pc/night_log.txt

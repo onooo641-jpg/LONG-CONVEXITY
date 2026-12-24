@@ -1,0 +1,19 @@
+name: auto_pc
+on:
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: ['00_JX_START_HERE/auto_pc/**', 'tests/ps/**', '.github/workflows/auto_pc.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            00_JX_START_HERE/auto_pc
+            tests/ps
+      - shell: powershell
+        run: ./tests/ps/auto_pc.ps1
