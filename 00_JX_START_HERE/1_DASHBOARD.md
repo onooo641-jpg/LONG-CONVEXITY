@@ -63,7 +63,23 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## New: same profit with less money paid in (24 Dec, latest)
+## Which CFD account needs the least money to reach its first payout? (24 Dec, latest)
+
+$10K accounts, full prices, spreads 1 point worse, average of both markets and 2 test runs. "Paid in" = all fees until the first payout, failed tries included.
+
+| Rank | Account | First fee | Paid in, typical | Paid in, 4 out of 5 times at most | Days, typical / slow | First payout |
+|---|---|---|---|---|---|---|
+| 1 | **FXIFY Pay Later** | $5, then $79 if you pass | **$115** | **$256** | 117 / 224 | $360 |
+| 2 | **FundingPips 1-Step Flex** | $111 | **$222** | **$416** | **80 / 152** | $520 |
+| 3 | FTMO 2-Step Swing | $98 | $245 | $514 | 189 / 372 | $410 |
+| 4 | Blueberry Flex 1-Step | $155 | $232 | $542 | 177 / 372 | $340 |
+| 5 | WSFunded Ultra ⚠ | $79 | $237 | $553 | 104 / 202 | $580 |
+
+- Ranked by the "4 out of 5" column. Places 3 to 5 are nearly equal.
+- Fastest: Finotive 1-Phase ⚠, about 47 days, but $330 typical and $605 in 4 out of 5 cases.
+- **Best to start with is still FundingPips.** FXIFY is cheaper but slower, and starting with it earned less over two years from a $350 budget up.
+
+## New: same profit with less money paid in (24 Dec)
 
 **Don't pay in the whole start. Pay one fee at a time.** The plan buys one account and keeps the rest as a backup in case it fails. If the backup stays in your bank until it's needed, the profit is exactly the same.
 
