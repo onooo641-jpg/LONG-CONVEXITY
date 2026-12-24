@@ -424,6 +424,22 @@ def bank():
         print("  ->", "PASS" if res else "FAIL")
 
 
+def bank2():
+    """CFDBANK1 Amendment 1: two settings, pooled per market"""
+    TX = "b" + os.environ.get("SPEED_X", "")
+    for k, v in (("ftmo", (.02, True)), ("wsf", (.02, False))):
+        res = True
+        for q, ss in (("2016-23", (7, 8, 9, 10)), ("2024-26", (1, 2, 7, 8, 9, 10))):
+            ss = [x for x in ss if os.path.exists(FILE.format(TX, q[2:], x))]
+            a = np.concatenate([np.load(FILE.format(TX, q[2:], x)) for x in ss], 1)
+            b, c = a[JB.index((k, None))], a[JB.index((k, v))]
+            p, n, d = row(b), row(c), c[:, 3] - b[:, 3]
+            good = n[0] <= .9 * p[0] and n[1] <= p[1] and n[2] <= p[2] + 1e-9 and n[3] <= p[3] + 1e-9 and n[5] >= p[5] and n[6] <= p[6] + 1.
+            res &= good
+            print(f"{k} {v} {q} seeds {ss}\n     {show(p)}\n  -> {show(n)} | $/yr change {d.mean():+.0f} (se {d.std() / len(d) ** .5:.0f}) {'ok' if good else 'NOT ok'}")
+        print("  ->", "PASS" if res else "FAIL")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -463,4 +479,4 @@ def main():
 
 
 if __name__ == "__main__":
-    {"choose": choose, "report": report, "amend": amend, "five": five, "less": less, "bank": bank}.get(os.environ.get("SPEED"), main)()
+    {"choose": choose, "report": report, "amend": amend, "five": five, "less": less, "bank": bank, "bank2": bank2}.get(os.environ.get("SPEED"), main)()

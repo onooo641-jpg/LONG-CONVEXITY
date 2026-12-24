@@ -12,3 +12,11 @@ Base = the adopted rules (request any day once due, first from 1%, later from 3%
 **Pass** in each of three confirmation cells (2024-26 seeds 1-2; fresh seeds 7-8 on both markets): at least 10% fewer typical days, 4-in-5 days not more, money paid in not more, $/yr not lower, losing share at most +1 point.
 Also printed for information: how the days split between challenge attempts, the funded wait and lost funded accounts.
 A pass would need an EA setting (a first-payout-only pause and close), tested before use.
+
+## Result 1 (`docs/jx_runs/cfdbank1_20261224.txt`): FAIL at all five as registered
+- FTMO (close at 1.05%): 19-23% faster, but $/yr -6% / +0% / -4%. WSFunded (stop at 1.05%): 18-22% faster, $/yr +0% / -1% / -2%. Blueberry Flex (close at 3%): 6-13% faster, $/yr -0 to -1%. FundingPips: every faster setting earns 2-10% less. FXIFY: 15-30% faster but 29-56% less profit.
+
+## Amendment 1 (written after Result 1, before looking at any other setting on 2024-26)
+The rule chose the fastest setting; Jx's condition is no lost profit. New choice from the same 2016-23 table: **highest $/yr among settings at least 10% faster** that meet the other conditions: **FTMO BANK 2%** and **WSFunded STOP 2%** (Blueberry gives the same setting as before, so it stays FAIL).
+Confirmation on settings not yet looked at in 2024-26 and on fresh seeds 9-10, pooled per market to cut noise: 2016-23 seeds 7-10, 2024-26 seeds 1-2 and 7-10.
+**Pass** if in both markets: typical days at least 10% fewer, 4-in-5 days not more, money paid in (typical, 4 in 5) not more, $/yr not lower, losing share at most +1 point. Then the same check at +3 points and one repeat run.
