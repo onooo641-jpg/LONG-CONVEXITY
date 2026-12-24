@@ -8,3 +8,11 @@ Question (Jx): "Real trades filling at worse prices than in the backtest. Verify
 - **C. Accounts:** the six ready accounts, 100 shuffled histories, x = 0, 1, 2, 3, 5, 10 points in both markets; one in ten full-target winners missed (bot or PC down); half the edge with x = 0, 3, 5 in 2024-26.
 - **Reading, fixed now:** safe if the six accounts keep at least 80% of their profit at x = 3 (about twice the measured spread); fragile if they keep less than 60%.
 - **Not verified by this:** the spread, slippage and minimum stop distance on FundingPips' own server. Only the free trial shows those.
+
+## Result (24 Dec)
+- **Between safe and fragile.** Six accounts keep 76% / 77% at +3 points (2016-23 / 2024-26); +5: 63% / 64%; +10: 35%. Average trade earns 0 at +6.0 / +7.0 points. FundingPips alone keeps 84% / 82% at +3.
+- Measured (ticks, 730 trades): spread 1.38 (99%: 1.57, worst 7.5); entry slip +0.71 on average; stop filled 0.88 beyond on average (99%: 6.2, worst 84.6). The model takes 2.24 more points at today's price.
+- 1 minute late: +0.120 / +0.220 against +0.159 / +0.209 on bars. One in ten full-target winners missed (losers kept): 64% / 61% of the profit left. A random day off misses losers too, so it costs far less than that.
+- Third-party spread snapshot (Prop Firm Match, `prop7_render_cfd79`, Dec 2026): FundingPips 2.4, Finotive 2.0, Blueberry 1.4, BrightFunded 0.9. FTMO, FXIFY, WSFunded, Venus not listed. Time of day unknown.
+- Half the edge: 73% at +3, 56% at +5 (2024-26).
+- Open: FundingPips' own server (free trial).

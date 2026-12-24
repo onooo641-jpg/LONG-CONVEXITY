@@ -609,3 +609,4 @@ Not a separate idea, so not numbered.
 | CFDBESTSIZE | Best account size by ROI at each CFD firm | `docs/PREREG_CFDBESTSIZE_20261224.md` | Descriptive: 100K or 200K best everywhere; buying plan unchanged |
 | CFDLUCK | Is the CFD profit luck: coin and zero-edge bots at the current settings | `docs/PREREG_CFDLUCK_20261224.md` | Diagnostic: ~40% account rules, ~18% trade shape, ~42% direction; trade edge t 1.6 in 2024-26 on ticks |
 | CFDLUCK2 | Four luck points verified from raw prices | `docs/PREREG_CFDLUCK2_20261224.md` | Three confirmed, one corrected (2024-26 is the flattering period); plan with half the edge |
+| CFDFILL3 | How much worse may real fills be | `docs/PREREG_CFDFILL3_20261224.md` | Between safe and fragile: 77% of profit kept at +3 points; FundingPips' own fills need the free trial |

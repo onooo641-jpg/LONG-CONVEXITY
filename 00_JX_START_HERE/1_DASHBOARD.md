@@ -11,7 +11,31 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Luck check verified with new code (24 Dec, latest)
+## Can real fills be worse than the backtest? (24 Dec, latest)
+
+The 2024-26 backtest already uses real US100 ticks: 1 second order delay, the real spread, stops filled late. It then takes another 2.2 points off every trade.
+
+| US100 spread | Points |
+|---|---|
+| In our tick data at the entry | 1.4 typical, 1.6 in 99 of 100 |
+| **What the backtest charges in all** | **about 3.6** |
+| BrightFunded / Blueberry / Finotive / FundingPips (Prop Firm Match, one snapshot in Dec) | 0.9 / 1.4 / 2.0 / 2.4 |
+| FTMO, FXIFY, WSFunded, Venus | not listed |
+
+| If every trade costs this much more | 6 ready accounts, profit kept 2024-26 | With half the edge |
+|---|---|---|
+| +1 point | 93% | - |
+| +2 points | 86% | - |
+| **+3 points** | **77% ($142,000)** | 73% ($92,000) |
+| +5 points | 64% | 56% |
+| +10 points | 35% | - |
+
+- **Verdict: some room, not unlimited.** It missed my "safe" mark (80% kept at +3 points) by a little and is far from "fragile" (under 60%). The trades alone earn nothing from about +6 to +7 points.
+- Being late barely matters: entering a full minute late gives about the same result.
+- **Missing big winners matters most:** without 1 in 10 of the full-target trades, 39% of the profit is gone. Never close a winning trade by hand.
+- **Still open:** FundingPips' own spread at 09:35 New York, its slippage and its minimum stop distance. Only the free trial shows them. **Fine up to a 4-point spread at the entry; above 6, stop and ask me.**
+
+## Luck check verified with new code (24 Dec)
 
 The bot's rule rebuilt from scratch on raw 1-minute prices. Average trade as a share of the money risked.
 
