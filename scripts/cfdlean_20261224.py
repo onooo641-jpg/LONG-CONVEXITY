@@ -96,13 +96,25 @@ def first_size(c0):
 
 def grow(lv, cash0, plan):
     """plan = (order, reserve, cash for full sizes, risk before the first payout or None, spend leftovers on a smaller first account)."""
-    o, res, sw, rk, left = plan
+    o, res, sw, rk, left, *fx = plan
+    fx = fx[0] if fx else None                                            # Part E variant
     z0 = first_size(cash0)
     small = {k: (W.FULL[k] if o == "a" and k in ("fin1", "flex") else 50) for k in ORD[o]}
     small["fpips"] = z0
     t0 = dt.date.fromisoformat(C.LO)
     cash = low = cash0
-    op, due, npay, y1 = [], [], 0, None
+    op, due, npay, y1, wait = [], [], 0, None, []
+
+    def early(d):
+        """FXIFY's $5 challenge before the first payout: the largest size whose activation the cash covers."""
+        nonlocal cash
+        room = (cash - 5) / (3. if fx == "E1s" else 1.)
+        z = [z for z, c in FX.items() if c <= room]
+        if z:
+            z = max(z)
+            ev, lost = lv.get("fxify", z, d)
+            cash -= 5
+            wait.append([z, lost, ev[0][0] if ev and ev[0][1] < 0 else None, ev[1:]])
 
     def buy(k, z, d, r=None):
         nonlocal cash
@@ -126,15 +138,27 @@ def grow(lv, cash0, plan):
             npay += e[1] > 0
             due.remove(e)
         op = [a for a in op if a[2] is None or a[2] >= d]
+        for w in wait[:]:                                                 # [size, lost on, passed on, payouts]
+            if w[2] is not None and w[2] <= d:                            # passed: pay today or lose the pass
+                wait.remove(w)
+                if cash >= FX[w[0]]:
+                    cash -= FX[w[0]]
+                    due += [(t + dt.timedelta(5), a * w[0] / 200 * (1 - FM.FX)) for t, a in w[3]]
+                    op.append(["fxify", w[0], w[1], dt.date(2000, 1, 1), 5, FX[w[0]]])
+            elif w[1] is not None and w[1] < d:
+                wait.remove(w)
         owed = lambda: sum(a[5] for a in op if a[3] > d)
         if not npay:
-            if not op:
-                z = [z for z, c in W.F["fpips"][1].items() if (z == z0 or z < z0 and (left or z0 != 50)) and sum(c) <= cash]
+            if fx != "E3" and not any(a[0] == "fpips" for a in op):
+                keep = FX[wait[0][0]] if fx == "E2" and wait else 0
+                z = [z for z, c in W.F["fpips"][1].items() if (z == z0 or z < z0 and (left or z0 != 50)) and sum(c) + keep <= cash]
                 if z:
                     buy("fpips", max(z), d, rk)
+            if fx and not wait and not any(a[0] == "fxify" for a in op):
+                early(d)
         else:
             for k in ORD[o]:
-                if any(a[0] == k for a in op):
+                if any(a[0] == k for a in op) or k == "fxify" and wait:
                     continue
                 if len(op) >= 1 + npay:
                     break
@@ -166,6 +190,9 @@ def show(t, plans, r):
         print(f"  {str(pl):34s} " + "/".join(f"{v:.0%}" for v in r[0][i]) + " | " + " / ".join(f"{v:,.0f}" for v in r[1][i]) + " | " + " / ".join(f"{v:,.0f}" for v in r[2][i]))
 
 
+UP = float(os.environ.get("LEAN_ACT", 1))
+FX = {10: 79 * UP, 25: 184 * UP, 50: 345 * UP, 100: 569 * UP, 200: 1029 * UP}
+W.F["fxify"] = (W.F["fxify"][0], {z: (5, c / UP if z in (50, 200) else c) for z, c in FX.items()}, W.F["fxify"][2])
 NOW = ("a", 2., 1e4, None, False)
 
 
@@ -228,6 +255,19 @@ def part_d(p):
             print(f"  ${c:,.0f}: big loss {m[0]:.1%} -> {n[0]:.1%} | year 1 {m[1]:,.0f} -> {n[1]:,.0f} | 2 years {m[2]:,.0f} -> {n[2]:,.0f} | average loss when losing {m[3]:,.0f} -> {n[3]:,.0f} | {'ok' if n[0] <= m[0] and n[1] >= m[1] else 'worse'}")
 
 
+def part_e(p):
+    base = NOW[:4] + (True,)
+    pl = [base] + [base + (v,) for v in ("E1", "E1s", "E2", "E3")]
+    for q in ("16-23", "24-26"):
+        r = run(p, q, 1., pl)
+        show(f"{q}, +1, seed {os.environ.get('LEAN_SEED', 1)}, activation x{UP}", pl, r)
+        if q == "16-23" and "LEAN_SEED" not in os.environ:
+            for i, c in enumerate(STARTS):
+                ok = [k for k in range(len(pl)) if r[1][k, i] >= r[1][0, i]]
+                k = min(ok, key=lambda k: (r[0][k, i], -r[1][k, i]))
+                print(f"  chosen at ${c:,.0f}: {pl[k][5] if k else 'present'}")
+
+
 def main():
     C.setup()
     W.NZ = A.NZ = G["nz"]
@@ -243,7 +283,7 @@ def main():
     if m != "A":
         check()
     with mp.get_context("fork").Pool(4) as p:
-        {"A": part_a, "B": part_b, "C": part_c, "D": part_d}[m](p)
+        {"A": part_a, "B": part_b, "C": part_c, "D": part_d, "E": part_e}[m](p)
 
 
 if __name__ == "__main__":

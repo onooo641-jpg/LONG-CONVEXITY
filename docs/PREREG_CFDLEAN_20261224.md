@@ -44,3 +44,22 @@ the present plan's at each start. **Adopt** if on 2024-26 big loss is at most 2 
 **Leftover rule:** until the first payout, if the cash no longer covers the planned FundingPips size, buy the largest FundingPips size it does cover ($255 for 25K, $111 for 10K).
 Compared with the present plan on seeds 2 and 3, both pools, +1 point, starts $1,000 / $1,500 / $3,000. **Adopt per start** if in all four runs the big-loss share is not higher and the median first year not lower, and big loss is at
 least 3 points lower on average. New shuffles remove shuffle luck only; the weeks are the same. Extra shown: average money lost in the losing histories (the rule spends the last few hundred dollars).
+
+## Results B (re-run), C, D
+- **B: keep the present risk** (chosen 2.0% / 0.7%: big loss 0.0 points, first year 1.07x on 2024-26). **C: keep the present order** (full sizes from $5K cash: year 1 1.07x, 2 years 1.02x, needed 1.10x).
+  Every other order lost more starts: the present one does well because its second account (FXIFY Pay Later) costs $5 up front.
+- **D: ADOPTED for the $1,000 start.** Big loss 47.5% -> 34.0%, 38.0% -> 30.5% (seed 2), 48.5% -> 39.5%, 39.5% -> 28.5% (seed 3); first year $0.3K -> $7.1K, $5.0K -> $13.2K, $1.2K -> $7.2K, $7.9K -> $21.8K.
+  Price: histories that lose, lose about $170-190 more. No effect at $1,500 and $3,000. From here the present plan includes it.
+
+## Part E (written before running): FXIFY's $5 challenge from day one
+**Facts (fxify.com price list and FAQ, saved 23 Dec):** Pass Now, Pay Later costs $5 at every size; activation only after passing: $79 / $184 / $345 / $569 / $1,029 for 10K / 25K / 50K / 100K / 200K. One account per size.
+**Not published:** how long the activation may wait. Strict assumption: without the cash on the day of passing, the pass is lost.
+**Variants, only until the first payout; afterwards the present plan** (an activated FXIFY account keeps its size and fills FXIFY's place):
+- E1: present first account (FundingPips) plus one FXIFY challenge, always the largest size whose activation the cash left after the purchase covers. Rebuy after a failure. FundingPips is re-bought as now.
+- E1s: as E1, but the activation may be at most one third of the cash left.
+- E2: as E1, but FundingPips is re-bought only if the open FXIFY challenge's activation stays covered.
+- E3: FXIFY alone (largest covered size); FundingPips only after the first payout.
+At most one FXIFY account at a time, at most $200K, as adopted. Known at each decision: cash in hand, list prices, own account's pass or loss.
+**Choice per start ($500, $1,000, $1,500, $3,000, $5,000)** on 2016-23, seed 1, +1: lowest big-loss share among variants whose median first-year profit is not below the present plan's.
+**Adopt for that start** if on 2024-26 seed 1 and on both pools with seed 2 the big-loss share is never higher and the median first year never lower, and on average of these three big loss falls at least 3 points or the first year rises at
+least 10%. A passed variant is re-run, and also shown with FXIFY's real activation costing 25% more.

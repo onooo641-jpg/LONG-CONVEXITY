@@ -1,0 +1,26 @@
+  check $500: old 17,677 / 63,356, new 17,677 / 63,356 same
+  check $1,000: old -706 / -706, new -706 / -706 same
+  check $1,500: old 57,192 / 131,533, new 57,192 / 131,533 same
+  check $3,000: old 57,192 / 131,533, new 57,192 / 131,533 same
+  check $5,000: old 74,311 / 154,744, new 74,311 / 154,744 same
+16-23, +1, seed 2: present -> leftover rule
+  $1,000: big loss 47.5% -> 34.0% | year 1 320 -> 7,100 | 2 years 3,071 -> 63,230 | average loss when losing -732 -> -923 | ok
+  $1,500: big loss 25.5% -> 25.5% | year 1 13,634 -> 13,634 | 2 years 79,236 -> 79,236 | average loss when losing -1,353 -> -1,353 | ok
+  $3,000: big loss 8.5% -> 8.5% | year 1 24,647 -> 24,647 | 2 years 100,018 -> 100,018 | average loss when losing -2,658 -> -2,670 | ok
+24-26, +1, seed 2: present -> leftover rule
+  $1,000: big loss 38.0% -> 30.5% | year 1 4,971 -> 13,157 | 2 years 69,249 -> 86,500 | average loss when losing -728 -> -896 | ok
+  $1,500: big loss 15.5% -> 15.5% | year 1 23,286 -> 23,286 | 2 years 104,783 -> 104,783 | average loss when losing -1,345 -> -1,345 | ok
+  $3,000: big loss 8.5% -> 8.5% | year 1 29,748 -> 29,748 | 2 years 123,852 -> 123,852 | average loss when losing -2,490 -> -2,507 | ok
+  check $500: old 9,254 / 99,252, new 9,254 / 99,252 same
+  check $1,000: old 97,283 / 207,055, new 97,283 / 207,055 same
+  check $1,500: old 97,283 / 207,055, new 97,283 / 207,055 same
+  check $3,000: old 96,599 / 206,371, new 96,599 / 206,371 same
+  check $5,000: old 113,619 / 223,391, new 113,619 / 223,391 same
+16-23, +1, seed 3: present -> leftover rule
+  $1,000: big loss 48.5% -> 39.5% | year 1 1,208 -> 7,191 | 2 years 13,013 -> 56,674 | average loss when losing -724 -> -918 | ok
+  $1,500: big loss 27.0% -> 27.0% | year 1 16,342 -> 16,342 | 2 years 77,020 -> 77,020 | average loss when losing -1,359 -> -1,359 | ok
+  $3,000: big loss 14.5% -> 14.0% | year 1 25,582 -> 25,582 | 2 years 97,181 -> 97,181 | average loss when losing -2,669 -> -2,675 | ok
+24-26, +1, seed 3: present -> leftover rule
+  $1,000: big loss 39.5% -> 28.5% | year 1 7,873 -> 21,786 | 2 years 77,737 -> 114,158 | average loss when losing -727 -> -893 | ok
+  $1,500: big loss 15.5% -> 15.5% | year 1 29,082 -> 29,082 | 2 years 121,753 -> 121,753 | average loss when losing -1,329 -> -1,329 | ok
+  $3,000: big loss 6.5% -> 6.5% | year 1 33,478 -> 33,478 | 2 years 123,368 -> 123,368 | average loss when losing -2,840 -> -2,858 | ok
