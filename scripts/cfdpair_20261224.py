@@ -82,14 +82,15 @@ def grow(lv, lu, cash0, v):
     x = v[1] if v and v[0] == "O" else None
     n1, n2 = v[1:] if v and v[0] == "N" else (0, 0)
 
+    pip = v[1] if v and v[0] == "P" else 0                                # CFDPWP step 2: 1 PipFarm first, 2 together with FundingPips
     alt = v[1] if v and v[0] == "V" else {}                               # Part C2: which trades each later account takes
 
     def buy(k, z, d):
         nonlocal cash, hit
-        fee, act = W.F[k][1][z]
-        ev, lost = (lv.alt[alt[k]] if k in alt else lv).get(k, z, d)
+        fee, act = (149., 0.) if k == "pip" else W.F[k][1][z]
+        ev, lost = lu.get(d) if k == "pip" else (lv.alt[alt[k]] if k in alt else lv).get(k, z, d)
         cash -= fee
-        u, on = z / W.FULL[k], dt.date(2100, 1, 1)
+        u, on = z / W.FULL.get(k, z), dt.date(2100, 1, 1)
         for t, a in ev:
             if a < 0:
                 on = t
@@ -137,7 +138,9 @@ def grow(lv, lu, cash0, v):
         op = [a for a in op if a[2] is None or a[2] >= d]
         owed = lambda: sum(a[5] for a in op if a[3] > d)
         if not npay:
-            fp = sum(a[0] == "fpips" for a in op)
+            if pip and cash >= 149 and not any(a[0] == "pip" for a in op):
+                buy("pip", 100, d)
+            fp = sum(a[0] == "fpips" for a in op) + (pip == 1)
             if not fp or x and hit and hit < d and fp < 3:
                 z = [z for z, c in W.F["fpips"][1].items() if z <= z0 and sum(c) <= cash]
                 if z:
@@ -167,7 +170,7 @@ def grow(lv, lu, cash0, v):
 
 FIRST = 80.
 PART = os.environ.get("PAIR", "A")
-VAR = {"A": (None, ("O", .04), ("O", .06), ("O", .08)), "C2": (None, ("V", {"fxify": 575, "fin1": 575, "flex": 575}), ("V", {"fxify": 585, "fin1": 585, "flex": 585}), ("V", {"fxify": 585, "fin1": 575, "flex": 585})),
+VAR = {"P": (None, ("P", 1), ("P", 2)), "A": (None, ("O", .04), ("O", .06), ("O", .08)), "C2": (None, ("V", {"fxify": 575, "fin1": 575, "flex": 575}), ("V", {"fxify": 585, "fin1": 585, "flex": 585}), ("V", {"fxify": 585, "fin1": 575, "flex": 585})),
        "B": (None, ("N", 1, 0), ("N", 2, 0), ("N", 3, 0), ("N", 5, 0), ("N", 1, 4))}.get(PART, ())
 
 
@@ -194,6 +197,22 @@ class BarLives(E.Lives):
         G.update(keep)
         W.NZ = nz
         return o
+
+
+class Pip:
+    """PipFarm Endurance 2-stage 100K (docs/PREREG_CFDPWP_20261224.md) bought on a given day."""
+
+    def __init__(self, q, h):
+        import scripts.cfdpwp_20261224 as P
+        self.P, p = P, G["paths"][q][h]
+        self.T = P.trades(p, .02, 8, 1.), P.trades(p, .01, 8, 1.)
+        self.d, self.c = np.array(self.T[0][0], "M8[D]"), {}
+
+    def get(self, d):
+        if d not in self.c:
+            ev, lost = self.P.life(self.T, "Endurance 2-stage", int(np.searchsorted(self.d, np.datetime64(d))), 0, .01, .02)
+            self.c[d] = ev, None if lost is None else self.T[0][0][lost]
+        return self.c[d]
 
 
 TR = {}
@@ -233,7 +252,7 @@ def bar_trades():
 
 def gjob(j):
     q, h = j
-    lv, lu = E.Lives(q, h, 1.), Lucid(G["paths"][q][h]) if PART == "B" else None
+    lv, lu = E.Lives(q, h, 1.), Lucid(G["paths"][q][h]) if PART == "B" else Pip(q, h) if PART == "P" else None
     if PART == "C2":
         lv.alt = {T: BarLives(T, q, h, 1.) for T in TR}
     if h < 3:
