@@ -1,0 +1,10 @@
+WSFunded 5 K first/later payout from (0.02, 0.03) days   99 /  192 | paid in   147 /   331 | first payout   252 |   1,068/yr | losing  3.5%
+WSFunded 2.5 K first/later payout from (0.02, 0.03) days   99 /  192 | paid in    69 /   155 | first payout   119 |     507/yr | losing  3.7%
+WSFunded 5 K first/later payout from (0.04, 0.04) days  105 /  207 | paid in   172 /   343 | first payout   303 |   1,070/yr | losing  3.6%
+WSFunded 2.5 K first/later payout from (0.04, 0.04) days  105 /  207 | paid in    80 /   161 | first payout   144 |     512/yr | losing  3.5%
+Finotive 1P 2.5K days   37 /   77 | paid in   100 /   210 | first payout    63 |     374/yr | losing 12.0%
+FundingPips 5K   days   52 /  103 | paid in   132 /   214 | first payout   161 |   1,041/yr | losing  0.6%
+Blueberry Flex 5K days  153 /  324 | paid in   158 /   368 | first payout   116 |     506/yr | losing 16.3%
+Bright 2-Step 5K days  104 /  206 | paid in   220 /   452 | first payout   211 |     707/yr | losing 14.2%
+FXIFY 10K days  115 /  222 | paid in   131 /   257 | first payout   359 |     894/yr | losing  3.9%
+FTMO 10K days  129 /  255 | paid in   245 /   441 | first payout   308 |   1,444/yr | losing  3.9%

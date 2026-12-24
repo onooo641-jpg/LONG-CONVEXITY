@@ -63,7 +63,22 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## More profit from a small start: never stop with money left (24 Dec, latest)
+## Lowest cash to a first payout: top 5 CFD firms (24 Dec, latest)
+
+Smallest account I tested at each firm, one at a time, re-bought after a fail. Average of both markets.
+
+| Rank | Firm and account | Price | Typically paid in | 4 out of 5 times at most | Typical days | First payout |
+|---|---|---|---|---|---|---|
+| 1 | WSFunded Ultra $2.5K ⚠ | $23 | $80 | $161 | 105 | $145 |
+| 2 | Finotive 1-Phase $2.5K ⚠ | $40 (from sale prices) | $100 | $210 | 37 | $60 |
+| 3 | FXIFY Pay Later $10K | $5, then $79 if you pass | $131 | $257 | 115 | $360 |
+| 4 | **FundingPips 1-Step Flex $5K** (my pick) | about $66 (estimate) | $132 | $214 | 52 | $160 |
+| 5 | Blueberry Flex $5K | $105 | $158 | $368 | 153 | $115 |
+
+- ⚠ WSFunded: its pages disagree on trading days or profitable days. Finotive: some reviews say payouts were cut.
+- Corrected: the WSFunded $2.5K row below first ignored its $100 minimum payout.
+
+## More profit from a small start: never stop with money left (24 Dec)
 
 **I found a flaw in the plan.** After a first payout it only bought accounts costing at most a third of your cash. So if the account then failed with $111 to $332 left, it bought nothing ever again. That stopped about 1 in 4 runs that started with $250 to $750.
 
@@ -104,7 +119,7 @@ Same test as below: one account at a time, average of both markets and four test
 |---|---|---|---|---|---|---|
 | **FundingPips 1-Step Flex $5K** | about $66 (estimate) | **$132** | **$215** | **53** | $160 | $1,040 |
 | FundingPips 1-Step Flex $10K | $111 | $222 | $361 | 53 | $340 | **$2,320** |
-| WSFunded Ultra $2.5K ⚠ | $23 | $69 | $155 | 99 | $120 | $510 |
+| WSFunded Ultra $2.5K ⚠ | $23 | $80 | $161 | 105 | $145 | $510 |
 | Finotive 1-Phase $2.5K ⚠ | $40 | $100 | $210 | 37 | $60 | $370 (12% lose) |
 
 - **Best for the least money: FundingPips $5K.** Just as fast as the $10K for about 40% less money, but it earns less than half as much. Move up to the $10K with the first payout.

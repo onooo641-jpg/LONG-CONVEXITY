@@ -27,3 +27,4 @@ A winner is quoted only with a complete rules-gate entry.
 - FAIL: FundingPips 2-Step Pro (weekly payouts, but slower and dearer), 2-Step Flex, BrightFunded 1-Step Daily (loses money: 6% trailing limit), 2-Step Bright 5K, Finotive 1-Phase 5K / 2.5K (37 days, but 4 in 5 money or losing share too high), Finotive 2-Phase, WSFunded 5K / 2.5K (cheapest: 69 typical, 138-161 for 4 in 5, but about 99 days), Blueberry Flex 5K.
 - Bug found and fixed on the way: with open requests the profitable-day count was reset every day; it only affected the Finotive 2-Phase row (re-run; a control row was identical).
 - Not tested: a 5K as the first account inside the whole plan.
+- **Correction (24 Dec, later):** the WSFunded 2.5K figures used a first payout from 2% ($50) although its minimum payout is $100 (4%). At 4%: 105 days, $80 typical / $161 for 4 in 5, first payout $144, $512/yr (`docs/jx_runs/cfdlowest5_20261224.txt`). Still a FAIL; the 5K row was right.
