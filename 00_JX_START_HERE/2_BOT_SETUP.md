@@ -24,6 +24,17 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - Tested on a Windows server: reading the bot's log, the timetable and the script. **Not tested: whether your own PC wakes up.** That is what step 4 is for.
 - To remove it: `3_REMOVE.bat`.
 
+## FundingPips $10K and $25K: change the file after the first payout (24 Dec)
+
+1. Challenge: `fundingpips10k_challenge`.
+2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
+3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
+
+- For a $25K, use the files with `25k`. The $5K, $50K and $100K keep their one funded file.
+- Only two trading settings differ: `InpRiskPct` 0.8 (was 0.9) and `InpMaxLev` 15 on the $10K, 10 on the $25K (was 5).
+- If a later account fails, use file 3 from the first funded day of the next one.
+- In the trial, check US100 -> Specification: contract size 20 and volume step 0.01.
+
 ## New in v1.30 (24 Dec): pauses once your first payout is safe
 
 - New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.

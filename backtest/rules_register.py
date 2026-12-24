@@ -1129,7 +1129,9 @@ REGISTER["FundingPips 1-Step Flex 100K (CFD bot)"] = {
     "funded_drawdown_lock": ("modelled", FPH + "34501697434385", "Same 12% static on Master."),
     "payout_rules": ("modelled", FPH + "34501697434385", "Bi-Weekly 80%, min 1% ($1,000). On Demand 100% (35% consistency, "
                      "7 profitable days, 1% strike) not used. Whether Bi-Weekly also strikes at a 1% loss is unpublished (consistry.com, 30 Nov 2026): funded risk 0.9%."),
-    "scaling_plan_contract_caps": ("modelled", "CFDFPLEV", "Leverage challenge 1:20, Master dynamic down to 1:5 (modelled 5)."),
+    "scaling_plan_contract_caps": ("modelled", "CFDFPLEV", "Leverage challenge 1:20. Master index leverage is tiered by lots, cumulative: 1:50 to 0.05, 1:30 to 0.10, 1:25 to 0.15, "
+                                   "1:20 to 0.25, 1:10 to 0.50, 1:5 above; NDX100 contract 20 (articles 34501697434385, 54054359324945). About 5x at 100K, "
+                                   "10-15x at 25K / 10K (CFDTIER). Labelled temporary."),
     "move_to_live_or_callup": ("ok", FPH + "34501697434385", "None stated for Flex."),
     "activity_inactivity": ("ok", FPH + "34501697434385", "30 days without a closed trade breaches; bot trades daily."),
     "trading_hours_flat": ("ok", FPH + "34501697434385", "Master auto-close 20:45-21:00 UTC (summer) / 21:45-22:00 "

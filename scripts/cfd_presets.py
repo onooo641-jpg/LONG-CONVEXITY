@@ -70,6 +70,9 @@ PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": 
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured (10K: its $500 minimum is 5%)
 PAUSE = {"ftmo10k": 3.0, "fundingpips10k": 5.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
+# CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
+# The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
+STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
@@ -99,7 +102,7 @@ def fmt(v):
     return str(v)
 
 
-def preset(key, funded, phase2=False):
+def preset(key, funded, phase2=False, stage2=False):
     label, entry, rf, rc, hold, lim, soft, f, extra, magic = FIRMS[key]
     p = dict(COMMON)
     p.update(InpProgram=f"{label} {'funded' if funded else 'challenge'}", InpEntryHHMM=entry, InpF=f,
@@ -114,6 +117,8 @@ def preset(key, funded, phase2=False):
         p.update({k: v for k, v in extra.items() if k != "both"})
     if funded and key in PAUSE:
         p.update(InpPausePct=PAUSE[key])
+    if stage2:
+        p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=0.8, InpMaxLev=STAGE2[key])
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
@@ -134,6 +139,10 @@ def main():
         if key in PHASE2:
             path = OUT / f"{key}_challenge_phase2.set"
             path.write_bytes(b"\xff\xfe" + preset(key, False, True).encode("utf-16-le"))
+            print(path.name)
+        if key in STAGE2:
+            path = OUT / f"{key}_funded_after_first_payout.set"
+            path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True).encode("utf-16-le"))
             print(path.name)
 
 

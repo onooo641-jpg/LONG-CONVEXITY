@@ -11,7 +11,29 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Running FundingPips while you sleep (24 Dec, latest)
+## +18% to +34% profit on the FundingPips $10K, same cost, same payout time (24 Dec, latest)
+
+**After your first payout, load a different settings file. That is the whole change.**
+
+The bot was limiting your funded size to 5 times the account. That limit is right for a $100K account but wrong for a small one: FundingPips gives small positions much more leverage. A $10K account trades about 0.1 lots, which needs about $1,800 of margin.
+
+| At 66% of the edge, a year | Today, 2016-23 / 2024-26 | New | Gain |
+|---|---|---|---|
+| **FundingPips $10K** | $2,060 / $1,870 | **$2,420 / $2,510** | **+18% / +34%** |
+| **FundingPips $25K** | $5,160 / $4,970 | **$5,830 / $6,190** | **+13% / +24%** |
+| FundingPips $50K (not changed) | $11,240 / $10,850 | $12,150 / $13,180 | +8% / +21%, under my 10% bar |
+
+- **Before the first payout nothing changes:** same fees, same days (about 60-67), same first payout. That is why the switch comes after it.
+- **The first year is better too:** typical $1,910 to $2,290 (2016-23) and $1,760 to $2,240 (2024-26) on the $10K.
+- **The planned loss per losing trade is 0.8% of the account**, about $80 on a $10K. It was about 0.7% on average, because the limit kept cutting it.
+- **It also held up in two bad cases without the pause:** a harsher FundingPips penalty for 1% losses, and 1 stop in 100 losing 2.5 times the plan.
+- **How to do it:** once the first payout is in your hands, load `fundingpips10k_funded_after_first_payout` (or the `25k` one). Use it for every later FundingPips funded account of that size too.
+- **Still to see live:** the smallest lot step and the margin MetaTrader shows. If MetaTrader allows less, the bot trades smaller by itself. FundingPips calls these leverage steps temporary, so they can change.
+- Other tables on this page still use the old, smaller size.
+
+**Tried and failed the same day:** a different stop size for the challenge and the funded account (+45% in 2016-23, but +1% in 2024-26), and FundingPips 1 Step Lite (no longer sold, 1% daily limit).
+
+## Running FundingPips while you sleep (24 Dec)
 
 **Your PC can wake, trade and go back to sleep by itself.** Setup: [bot setup page](2_BOT_SETUP.md), first section. It is on for about 2 hours on an average night. FundingPips bans VPS and VPN, so your own PC stays the only way to run the bot there.
 
@@ -46,7 +68,7 @@ All at 66% of the edge, with fills 1 point worse than the backtest and the bad s
 
 **3. Missed nights cost about what you'd expect.** PC off on 10% / 20% / 40% of nights keeps about 90% / 80% / 60-70% of the profit.
 
-**4. Check the US100 lot size in the trial.** If the smallest step is $1 per point, a $10K account keeps only 68-79% of its profit; at $0.10 per point it keeps 96-98%.
+**4. US100 lot size: mostly answered.** FundingPips' own page says 1 lot is $20 per point, so a 0.01 lot step would be $0.20 per point, small enough for a $10K account. Check in the trial that the step really is 0.01.
 
 ## How much of OUR setting's edge survives: 66% (24 Dec)
 
@@ -576,7 +598,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 | $1,000 (old plan) | 79% | 20% | $36,500 | $136,300 | 63% / 36% |
 
 **The plan:**
-1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. The table above uses the full edge; see "Last checks before the free trial" for 66%.
+1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
 2. After each payout, add at most one account per payout received, in this order:
    - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. Keep the smaller ones open and add a bigger one each time, up to $400K in total (new, 24 Dec). **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.

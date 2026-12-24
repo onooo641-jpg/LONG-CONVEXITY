@@ -11,3 +11,6 @@ Jx: at least 10% more profit, no more capital, no slower payout.
 - **Choice on 2016-23, shuffle seed 1 only:** highest profit a year among arms whose median days to payout, 95% fees to a payout and share paid within $750 are not worse than today's bot.
 - **Confirmation (the chosen arm only):** 2016-23 with fresh shuffles (seeds 5, 6) and 2024-26 (seeds 1, 5, 6). **PASS if in both markets:** profit a year at least 10% higher; median days to payout not longer; fees to a payout in 95% not higher; typical out-of-pocket not higher; and at the full edge profit also higher.
 - Known in time: phase, stop width and clock times are known before the entry. If it passes it still needs a tick check and an EA change before use.
+
+## Result: FAIL
+Chosen: funded target 1.5 x range with the target held off 09:55-10:05, challenge stop 0.075. 2016-23 fresh shuffles +45%, 2024-26 +1%. The wider target lost in 2024-26 at every stop width. No setting changed.

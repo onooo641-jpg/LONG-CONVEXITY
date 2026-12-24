@@ -9,9 +9,24 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_phase2", "funded"):
+            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
             assert float(t["InpAccountSize"]) == (int(m[1]) * 1000 if m else 100_000), f.name
             assert magic.setdefault(t["InpMagic"], key) == key, f.name
+
+
+def test_after_payout_files():
+    """CFDTIER: the second funded file differs from the first only in name, risk and size cap, and stays inside the margin tiers."""
+    from scripts.cfd_presets import STAGE2
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    for key, lev in STAGE2.items():
+        a, b = read(OUT / f"{key}_funded.set"), read(OUT / f"{key}_funded_after_first_payout.set")
+        assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpRiskPct", "InpMaxLev"}, key
+        assert float(b["InpRiskPct"]) == .8 and float(b["InpMaxLev"]) == lev
+        size, lots, margin, lo = float(b["InpAccountSize"]), lev * float(b["InpAccountSize"]) / (20 * 29919), 0., 0.
+        for hi, v in ((.05, 50), (.10, 30), (.15, 25), (.25, 20), (.50, 10), (1e9, 5)):
+            margin += max(0., min(lots, hi) - lo) * 20 * 29919 / v
+            lo = hi
+        assert margin <= size * 2 / 3, (key, margin)

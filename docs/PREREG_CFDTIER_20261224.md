@@ -34,3 +34,8 @@ Profit a year 2016-23 / 2024-26 at the 66% edge: 10K +21% / +29%, 25K +18% / +27
 ## Addendum C (before running): with the bot's pause switched on
 The live funded files pause at +5% (10K) or +3% (25K, 50K) until the payout; Addendum B had no pause in either arm. Fresh seeds 11, 12, 13, 14, 66% edge, three arms: today's size with the pause (the real present setup), bigger after payout 1 with the pause kept, bigger after payout 1 with the pause only until payout 1.
 **The gain stands per size if the better of the two new arms (chosen on 2016-23, the same choice for all sizes) earns at least 10% more than today's setup in both markets, with days, 95% fees, paid within $750 and typical out-of-pocket no worse.** That arm's pause value goes into the settings file.
+
+## Result of Addendum C (seeds 11-14, repeated identically): PASS at 10K and 25K
+Chosen on 2016-23: bigger after payout 1 with the pause kept. 10K $2,062 -> $2,424 (+18%) / $1,874 -> $2,505 (+34%); 25K +13% / +24%; 50K +8% / +21%, FAIL on the 10% bar. Days, fees and out-of-pocket the same or better everywhere.
+**Adopted for 10K and 25K** (`*_funded_after_first_payout.set`). 5K, 50K and 100K keep their setting.
+The engine is a trade-by-trade replay: the size of a trade depends only on whether a payout has already arrived. Not verified live: the lot step and the margin the terminal charges.

@@ -55,6 +55,8 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | **All 10 ready, all at once** | **$285,100** | $246,900 | | |
 | **3 waiting, all at once** | **$71,200** | $59,000 | | |
 
+- **FundingPips $10K and $25K (24 Dec):** a second settings file after the first payout adds 18-34% and 13-24% a year. The $100K row does not change. Details at the top of the [dashboard](1_DASHBOARD.md).
+
 - The 66% was measured for the CFD bot. For the 4 futures accounts (Z) it was not, so their figures are still at the full edge.
 
 **Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "÷ worst stretch" = yearly profit ÷ the most fees paid between payouts at any time.
