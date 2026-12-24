@@ -53,3 +53,12 @@ Question: what does a cap of 0.6 or 0.8 x leverage earn at the other firms where
 - **Adopted only where the firm publishes a number and we stay under it.** WSFunded: at most 70 index lots per idea on $100K (official FAQ) and 2% risk per idea; at 16x and an index of 25,000 that is 64 lots of contract size 1.
   FXIFY, FTMO and BrightFunded ban "overleveraging" without a number: their results are information for Jx, not a setting.
 - A setting that is adopted needs a re-run, a second replay without the shared engine (within 5%), and a preset change (InpMaxLev only).
+
+**Part 2 first run (24 Dec, `docs/jx_runs/cfdcap_20261224.txt`, repeat identical).** Better by the rule: WSFunded Ultra 12x (1.43x) and 16x (1.59x), Stellar 8x (1.14x), BrightFunded 12x (1.33x). FXIFY 6x / 8x (1.74x / 2.07x) and FTMO 9x / 12x (1.5x) earn more but need 1.5-1.75x the cash.
+The second replay first differed by 8-31%: it kept trading full size after the target until the 4 minimum days were done. The bot stops at the target and the missing days are filled with one tiny trade each (2_BOT_SETUP, as at FTMO).
+Corrected to that: all 24 cells within 0.5% (`docs/jx_runs/cfdcap2_20261224.txt`).
+
+## Addendum (24 Dec, before running): WSFunded's 60-second rule at the bigger cap
+WSFunded bans trades under 60 seconds, so the bot acts on no stop or target in the first minute. That was never in this engine, and a first-minute move beyond the stop costs more at a bigger cap.
+Test: the same WSFunded cells with the hold (2024-26: tick rows with h2 = 1; 2016-23: 1-minute bars, exit at the first bar's close if it is beyond the stop or target), caps 8, 12, 16 (Ultra) and 4, 8 (Stellar), risks 2% / 1.25%.
+Adopt the bigger Ultra cap only if, all with the hold, it is at least 10% above 8x in both pools at +1 and on 2024-26 at +2, not below at +3, cash at most 1.5x. **If both 12x and 16x pass, 12x is adopted** although 16x earns more: it uses 60% of the margin instead of 80%.

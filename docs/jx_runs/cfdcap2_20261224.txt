@@ -1,0 +1,28 @@
+account, cap, years, extra points | second replay $/yr | shared engine | difference | cash typical own / engine | challenges bought per funded account
+  WSFunded Ultra 100K   8x 16-23 +0 | 31,845 | 31,738 | +0.3% | 4,384 / 4,384 | 2.3
+  WSFunded Ultra 100K   8x 16-23 +1 | 23,559 | 23,473 | +0.4% | 5,290 / 5,290 | 2.6
+  WSFunded Ultra 100K   8x 16-23 +2 | 17,438 | 17,442 | -0.0% | 6,877 / 6,877 | 2.9
+  WSFunded Ultra 100K   8x 24-26 +0 | 32,463 | 32,405 | +0.2% | 4,232 / 4,232 | 2.1
+  WSFunded Ultra 100K   8x 24-26 +1 | 29,067 | 29,060 | +0.0% | 4,761 / 4,761 | 2.2
+  WSFunded Ultra 100K   8x 24-26 +2 | 25,037 | 25,008 | +0.1% | 5,290 / 5,290 | 2.3
+  WSFunded Ultra 100K  12x 16-23 +0 | 39,359 | 39,292 | +0.2% | 5,290 / 5,290 | 2.5
+  WSFunded Ultra 100K  12x 16-23 +1 | 28,676 | 28,638 | +0.1% | 6,517 / 6,517 | 2.8
+  WSFunded Ultra 100K  12x 16-23 +2 | 21,290 | 21,216 | +0.3% | 8,549 / 8,549 | 3.2
+  WSFunded Ultra 100K  12x 24-26 +0 | 46,779 | 46,590 | +0.4% | 4,761 / 4,761 | 2.2
+  WSFunded Ultra 100K  12x 24-26 +1 | 41,620 | 41,434 | +0.4% | 5,560 / 5,322 | 2.3
+  WSFunded Ultra 100K  12x 24-26 +2 | 36,537 | 36,379 | +0.4% | 6,263 / 6,157 | 2.5
+  WSFunded Ultra 100K  16x 16-23 +0 | 42,801 | 42,763 | +0.1% | 5,819 / 5,819 | 2.5
+  WSFunded Ultra 100K  16x 16-23 +1 | 31,073 | 31,005 | +0.2% | 6,877 / 6,877 | 2.9
+  WSFunded Ultra 100K  16x 16-23 +2 | 22,538 | 22,514 | +0.1% | 9,522 / 9,522 | 3.3
+  WSFunded Ultra 100K  16x 24-26 +0 | 51,066 | 50,815 | +0.5% | 4,761 / 4,761 | 2.2
+  WSFunded Ultra 100K  16x 24-26 +1 | 46,341 | 46,162 | +0.4% | 5,819 / 5,819 | 2.4
+  WSFunded Ultra 100K  16x 24-26 +2 | 41,969 | 41,783 | +0.4% | 6,348 / 6,348 | 2.6
+  WSFunded Stellar      8x 16-23 +0 | 35,746 | 35,716 | +0.1% | 3,954 / 3,954 | 1.9
+  WSFunded Stellar      8x 16-23 +1 | 25,948 | 25,927 | +0.1% | 5,272 / 5,272 | 2.1
+  WSFunded Stellar      8x 16-23 +2 | 18,042 | 17,954 | +0.5% | 6,590 / 6,590 | 2.4
+  WSFunded Stellar      8x 24-26 +0 | 36,897 | 36,862 | +0.1% | 3,954 / 3,954 | 1.7
+  WSFunded Stellar      8x 24-26 +1 | 33,121 | 32,997 | +0.4% | 3,954 / 3,954 | 1.8
+  WSFunded Stellar      8x 24-26 +2 | 29,403 | 29,307 | +0.3% | 5,272 / 5,272 | 1.9
+  cap 8x: challenge position in contracts of $1 a point, typical 36, biggest 49; at index 30,000 at most 27 (firm limit 70 lots)
+  cap 12x: challenge position in contracts of $1 a point, typical 51, biggest 73; at index 30,000 at most 40 (firm limit 70 lots)
+  cap 16x: challenge position in contracts of $1 a point, typical 61, biggest 97; at index 30,000 at most 53 (firm limit 70 lots)
