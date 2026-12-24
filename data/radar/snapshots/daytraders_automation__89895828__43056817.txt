@@ -52,7 +52,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Onyx Connect to Onyx: Step-by-Step Setup Connect to Onyx: Step-by-Step Setup
 A step-by-step guide to connecting and setting up Onyx with real-time data.
-Updated this week
+Updated over a week ago
 Copy for LLM
 Getting started with Onyx is simple and takes only a few minutes. Follow the steps below to connect your account to Onyx and start trading.
 Before accessing the trading platform, you must first create an Onyx profile and connect your Rithmic credentials.
@@ -96,9 +96,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
+Troubleshooting Issues with Onyx
 Onyx Platform FAQ (Rithmic-Powered)
 How to Log In to Onyx v3
-Connecting VolFix to Rithmic
 On this page
 Step 1: Create Your Onyx Profile
 Step 2: Add Your Rithmic Connection

@@ -10,7 +10,7 @@ Reset Pricing for Earn2Trade Accounts
 Reset Pricing for Earn2Trade Accounts
 Learn about Earn2Trade’s new flexible reset pricing structure
 Written by Orianna F.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Table of contents
 Earn2Trade aligns reset pricing with each account’s size and program so resetting an active evaluation is always more affordable than purchasing a new subscription.
 1. Dynamic Reset Pricing ($25K–$50K)
@@ -57,9 +57,9 @@ What is Earn2Trade Access?
 Related Articles
 How Do I Reset My Evaluation?
 What is the Cost of your Packages?
-How to Connect Rithmic to Jigsaw Trading?
 Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 What Is the Difference Between TCP25, TCP50, and TCP100 (and the TCP Growth Plan)?
+How to Connect Rithmic to MultiCharts?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The Trader Career Path

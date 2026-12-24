@@ -18,8 +18,8 @@ No daily profit cap
 Full contract limits from day one, with no scaling plan
 $0 activation fee
 Two things to understand before you buy
-GOAT Daily is not a faster version of Flex. Two rules are stricter, and both catch traders out:
-Your funded account uses intraday trailing drawdown, not end of day. The limit moves in real time with your highest equity, including open positions. The evaluation runs end of day trailing.
+GOAT Daily is not a faster version of Flex. You make two choices at checkout that decide how strict your account is:
+The drawdown type on your funded account. Choose intraday trailing or end of day trailing. With intraday trailing, the limit moves in real time with your highest equity, including open positions. With end of day trailing, it moves once a day, from your end of day balance. End of day trailing costs more. The evaluation is end of day trailing with both.
 The daily loss limit is optional. You choose at checkout whether to trade with it or without it, and the choice carries into your funded account. If you choose it, hitting it closes the account on the first hit.
 Both are explained in full below.
 Pricing and targets
@@ -28,7 +28,7 @@ Activation fee $0 $0 $0 $0
 Profit target $1,500 (6%) $3,000 (6%) $6,000 (6%) $9,000 (6%)
 Time limit None None None None
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
-Two resets are available per evaluation. A reset keeps the options you originally bought, and the reset fee depends on those options. Funded accounts cannot be reset. If a funded account is breached, you need to buy a new evaluation.
+Two resets are available per evaluation. A reset keeps the options you originally bought, including the funded drawdown type, and the reset fee depends on those options. Funded accounts cannot be reset. If a funded account is breached, you need to buy a new evaluation.
 How to pass
 Reach the profit target of 6% of your starting balance.
 Satisfy the consistency rule you chose at checkout (40% or 50%). With 40%, your profit needs to be spread across at least three trading days.
@@ -37,14 +37,17 @@ There is no time limit. Once you pass, your evaluation period is reviewed and yo
 Maximum trailing drawdown
 Your maximum drawdown is the level your balance or equity cannot fall below. How it trails depends on the phase:
 Evaluation. End of day trailing. The limit moves up with your profits at the end of each trading day.
-Funded. Intraday trailing. The limit moves in real time with your highest equity, including open positions, rather than waiting for the end of the day.
-In both phases the limit stops trailing permanently once it reaches your starting balance plus $100. Breaching it is a hard breach and closes the account immediately.
+Funded, with intraday trailing. The limit moves in real time with your highest equity, including open positions, rather than waiting for the end of the day.
+Funded, with end of day trailing. The limit works as it did in the evaluation and moves up at the end of each trading day.
+You choose the funded drawdown type at checkout and can't change it after purchase. Accounts bought before the end of day option was added use intraday trailing.
+In both phases, and with both types, the limit stops trailing permanently once it reaches your starting balance plus $100. If your balance or equity reaches the limit at any point during the day, it is a hard breach and closes the account immediately.
 Account size Max drawdown Evaluation Funded Lock point
-25K $1,000 (4%) End of day trailing Intraday trailing Starting balance + $100
-50K $2,000 (4%) End of day trailing Intraday trailing Starting balance + $100
-100K $3,000 (3%) End of day trailing Intraday trailing Starting balance + $100
-150K $4,500 (3%) End of day trailing Intraday trailing Starting balance + $100
-Example on a funded GOAT Daily 50K: Your equity reaches $51,400 during the session. Your drawdown limit immediately moves to $49,400 and does not move back down, even if the position reverses later. Once your equity reaches $52,100 the limit locks at $50,100 for the life of the account.
+25K $1,000 (4%) End of day trailing Intraday or end of day trailing, chosen at checkout Starting balance + $100
+50K $2,000 (4%) End of day trailing Intraday or end of day trailing, chosen at checkout Starting balance + $100
+100K $3,000 (3%) End of day trailing Intraday or end of day trailing, chosen at checkout Starting balance + $100
+150K $4,500 (3%) End of day trailing Intraday or end of day trailing, chosen at checkout Starting balance + $100
+Example on a funded GOAT Daily 50K with intraday trailing: Your equity reaches $51,400 during the session. Your drawdown limit immediately moves to $49,400 and does not move back down, even if the position reverses later. Once your equity reaches $52,100 the limit locks at $50,100 for the life of the account.
+The same day with end of day trailing: the $51,400 peak does not move your limit. If you end the day at $50,600, the limit moves to $48,600. It locks at $50,100 once your end of day balance reaches $52,100.
 Requesting a payout does not move or lock your drawdown limit.
 Daily loss limit
 If you chose the daily loss limit at checkout, it applies in both the evaluation and the funded phase. It is the most you may lose in a single trading day. Accounts bought without it have no daily loss limit.
@@ -111,5 +114,5 @@ KYC verification must be completed before your first payout. On a plan built aro
 Path to Live
 GOAT Daily funded traders are eligible for GFF's Path to Live programme. Selection is at the discretion of the risk team. See the Path to Live articles for how the transition works and for the live account specifications.
 Please keep an eye on our website and Discord for announcements about trading parameters, updates or system changes.
-Updated 10 December 2026
+Updated 23 December 2026
 Back to top

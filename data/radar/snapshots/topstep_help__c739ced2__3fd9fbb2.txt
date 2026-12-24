@@ -25,7 +25,7 @@ Getting Started
 How Identity Verification Works
 How Identity Verification Works
 One-time. Required. Fast.
-Updated this week
+Updated over a week ago
 Table of contents
 Topstep works with third party verification software to verify all Topstep Traders. It's required before your first or second purchase, depending on location, and takes only minutes to complete. Your information is stored on an encrypted server with Topstep's verification partner. Additionally, identity verification is also required for requesting Payouts, ensuring compliance with Topstep’s policies.
 When Is Identity Verification Required?
@@ -70,6 +70,5 @@ Am I Eligible to Trade with Topstep?
 Prohibited Conduct
 Getting Started with the Topstep Dashboard
 Topstep Pricing and Payment Questions
-Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

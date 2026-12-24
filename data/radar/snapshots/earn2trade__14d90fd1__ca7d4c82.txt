@@ -10,7 +10,7 @@ How is My Daily Loss Calculated?
 How is My Daily Loss Calculated?
 How Daily Loss Limit is calculated (5 PM–5 PM CT, open + closed P&L and commissions) for TCP & Gauntlet Mini™ — plus no DLL on Access.
 Written by Orianna F.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Table of contents
 Program Scope: The Daily Loss Limit applies to Trader Career Path® and Gauntlet Mini™ accounts. Earn2Trade Access evaluations and Access LiveSim® accounts have no Daily Loss Limit (see Access Evaluation Rules ).
 Daily loss is based on your Profit & Loss, including both open (real-time/unrealized), closed trades and commissions. It’s calculated daily from 5:00 pm to 5:00 pm (Central Time).
@@ -39,9 +39,9 @@ What Are Access Evaluation Rules?
 Related Articles
 What Is “Mark to Market”?
 What is the "Maintain Consistency" Rule?
+How Does "End of Day Drawdown" Work?
 Differences Between Trader Career Path®, Gauntlet Mini™, Earn2Trade Access, and LiveSim®/Live Accounts
 What Are the Evaluation Rules?
-How Many Contracts Can I Trade on my Evaluation or LiveSim/Live Account?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 The Trader Career Path

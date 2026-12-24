@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Sierra Charts Connecting Sierra Chart to Rithmic Connecting Sierra Chart to Rithmic
 Learn how to connect Sierra Chart to Rithmic with this easy guide.
-Updated this week
+Updated over a week ago
 Copy for LLM
 For updated instructions on how to connect Sierra Chart to Rithmic, please visit their connection guide .
 Sierra Chart offers full support for the Rithmic trading platform, allowing access to the exchanges that Rithmic provides.
@@ -112,7 +112,7 @@ Ensure you’ve signed all necessary agreements with Rithmic by logging into the
 Disclaimer: Sierra Chart is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from Sierra Chart. For setup, feature or billing questions, please contact Sierra Chart's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connect BookMap to Rithmic
+Connecting Finamark to Rithmic
 Connecting to Rithmic Services
 Connecting Quantower to Rithmic
 Connecting ATAS to Rithmic

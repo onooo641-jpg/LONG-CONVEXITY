@@ -25,7 +25,7 @@ Getting Started
 Getting Started with the Topstep Dashboard
 Getting Started with the Topstep Dashboard
 Your command center for tracking progress, managing accounts, and handling Payouts and Resets — all in real time
-September 23, 2026
+Updated today
 Table of contents
 The Basics
 One place. Everything in real time. The Dashboard is where you track progress, manage accounts, and handle Payouts and Resets — the moment you need to. To get started, sign up here .
@@ -52,7 +52,7 @@ Changing Your Email Address
 To update your email, contact Trader Support with:
 Your Topstep username
 Last 4 digits of the card on file
-This verifies your identity so we can process the request quickly. Review our Single Profile Policy below before reaching out.
+This verifies your identity so we can process the request quickly. Review our Single Profile Policy below before reaching out. If you are in a Live Funded Account, your email address cannot be changed.
 Please note: this process covers email address updates only; it does not apply to converting a Google/social login to an email login, which is not currently supported.
 Changing Your Name
 Minor typos or errors in your legal name? Trader Support can correct those.
@@ -92,11 +92,10 @@ It stays as is. You can hide or delete it any time, regardless of account status
 Go through Training Camp
 Training Camp is a guided practice mode inside your Topstep Dashboard that teaches Trading fundamentals and builds confidence. You have access to this before you even buy a Trading Combine!
 Related Articles
-Topstep Learning
-Topstep® Refund Policies
+Am I Eligible to Trade with Topstep?
 New to Topstep? Start here.
+Topstep Pricing and Payment Questions
 Topstep Labs
 Topstep Challenges
-Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

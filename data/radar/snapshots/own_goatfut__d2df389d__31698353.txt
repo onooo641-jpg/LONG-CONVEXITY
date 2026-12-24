@@ -106,15 +106,15 @@ Highest-profit day ÷ total profit for the cycle × 100
 Your highest-profit day must not be more than the consistency threshold for your account type. Landing exactly on the threshold is allowed.
 Consistency thresholds by account type
 Account type Evaluation Funded
-EOD Challenge 50% or none (your checkout choice) 30%
+EOD Challenge 35%, 50% or none, chosen at checkout 30%
 1-Day-Pass (archived) No consistency rule 35%
 Instant Not applicable 15% or 20%, chosen at checkout and fixed on every reward
 Instant Classic (bought before 18 November 2026) Not applicable 20%
 Flex Challenge 40% or 50%, chosen at checkout No consistency percentage
-GOAT Daily 40% No consistency rule
+GOAT Daily 40% or 50%, chosen at checkout No consistency rule
 Static No consistency rule No consistency rule
 Can I trade the EOD evaluation without a consistency rule?
-Yes. At checkout, choose None under Consistency. It costs extra, and your evaluation then has no consistency rule. Once you are funded, the 30% funded consistency rule applies, the same as with the 50% option.
+Yes. At checkout, choose None under Consistency. It costs extra, and your evaluation then has no consistency rule. Once you are funded, the 30% funded consistency rule applies, the same as with the 35% and 50% options.
 Worked example
 You have $3,000 in total profit during the current payout cycle on an EOD funded account. Your highest-profit day is $1,200.
 $1,200 ÷ $3,000 × 100 = 40%
@@ -129,8 +129,8 @@ The consistency rule is checked when you request a payout, not continuously whil
 Does Flex have a funded consistency rule?
 Flex funded accounts do not have a numerical consistency percentage. However, all trading must still comply with GFF trading rules and must reflect genuine trading activity. Having no funded consistency percentage does not override prohibited-strategy or anti-gaming rules.
 Does GOAT Daily have a funded consistency rule?
-No. GOAT Daily has no consistency rule on the funded account, so it places no limit on your payouts. The 40% consistency rule applies during the evaluation only, and in practice it means spreading your profit across at least three trading days.
-Updated 21 December 2026
+No. GOAT Daily has no consistency rule on the funded account, so it places no limit on your payouts. The 40% or 50% consistency rule you chose at checkout applies during the evaluation only. With 40%, your profit has to be spread across at least three trading days.
+Updated 23 December 2026
 What is the daily progression rule on GOAT Daily?
 On GOAT Daily, at least 50% of every payout request must be profit generated since your last approved payout.
 Turn that around and it is easier to use: you can request up to twice the profit you have made since your last payout. The minimum of $500 and the maximum for your account size still apply on top.
@@ -293,11 +293,12 @@ The same KYC covers crypto payouts, so you don't need to verify again to be paid
 How long does payout processing take?
 GFF processes payout requests within two business days after the request is submitted.
 Weekends and public holidays are not business days. This timeframe covers GFF processing. After that, the payment goes to your Rise account or your crypto wallet.
+If we take longer than 2 business days to process your reward request, we add $500 to that reward. This does not apply while your KYC is incomplete, while the request or account is under review, if your payout details are wrong, if the request is refused, or to delays by Rise, a bank, a blockchain or another third party. One payment per request.
 What should I do if my payout is taking longer?
 If more than two business days have passed and you have not received an update, contact GFF Support and provide your account details and payout-request information so the team can investigate.
 Processing fee for payouts
 A 3% fee is applied to all payouts, Rise and crypto, to cover payment processing and transaction costs. As a result, the final amount that arrives in your account may be slightly lower than the total shown on your payout certificate.
-Updated 14 December 2026
+Updated 23 December 2026
 How the 24 hour payout cycle works on GOAT Daily
 GOAT Daily is the only GFF plan where payout requests are not tied to a monthly window or to a winning day count. Here is how the cycle actually works.
 Your first request

@@ -75,24 +75,24 @@ Direct Funding
 Help Center › Essential Rules & Guidelines › Prohibited Trading Methods
 Prohibited Trading Methods
 Learn about prohibited trading practices that are not allowed on CTI Funding Programs.
-Created 19 November 2025 · Updated 10 November 2026
+Created 19 November 2025 · Updated 23 December 2026
 We look for skilled, independent traders who bring their own ideas and strategies to the table. We support and reward genuine trading talent.
 These guidelines help ensure that all traders succeed based on real skills and responsible strategies, not by exploiting system loopholes or unfair tactics.
 By following them, you help build a stronger, safer trading community for yourself and your fellow traders.
 The following prohibited trading methods are not allowed:
 🔷 Certain EA Types
 Ask about this
-EAs that exploit price feed or price feed errors, HTF, etc., on all programs.
-​ Click here for more info on the prohibited use of EAs.
+EAs that exploit price feed or price feed errors, HFT, etc., on all programs.
+​See our EA trading rules for the prohibited use of EAs.
 3rd party EAs on the 2-Step Challenge, Instant Funding, & Direct Funding.
-​ Click here for more info on the use of EA trading.
+​See our EA trading rules for more on using EAs.
 🔷 Group Hedging / Hedging / Group Trading / Copy Trading
 Ask about this
 Group Trading or Coordinating trades with other traders.
 Opening opposite positions on the same or correlated symbols or across multiple accounts.
-​ Click here for more info on Hedging.
-Utilising signal services or copy trading to replicate the trades of other traders.
-​ Click here for more info on authorised copy trading.
+​See our hedging rules .
+Utilizing signal services or copy trading to replicate the trades of other traders.
+​See our copy trading policy for authorized copy trading.
 🔷 Account Sharing / Reselling of Account / Account Management
 Ask about this
 Sharing account or dashboard access with 3rd parties.
@@ -101,23 +101,23 @@ Using a funded account pass service to trade on your behalf in exchange for a pr
 🔷 One-Sided Bets
 Ask about this
 When a trader repeatedly places trades in only one direction without proper analysis or consideration of market conditions.
-​ Click here  for more info on what’s considered a one-sided bet.
-🔷 Gamble Behaviour / Over-Leveraging
+​See what counts as a one-sided bet .
+🔷 Gambling Behavior / Over-Leveraging
 Ask about this
 Using excessive risk on one trade idea, risking the entire drawdown limit in one go, or overleveraging.
-​ Click here for more info on what’s considered Gamble Behaviour & Overleveraging
+​See what counts as gambling behavior & Overleveraging
 ​
 🔷 Bracketing Strategies
 Ask about this
-Placing both Buy-Stop and Sell-Stop orders above and below the market price, triggering one of the trades, while the other is cancelled or quickly closed.
+Placing both Buy-Stop and Sell-Stop orders above and below the market price, triggering one of the trades, while the other is canceled or quickly closed.
 🔷 Martingale Trading Style (Excluding the 1-Step Challenge)
 Ask about this
 Adding more positions to losing positions as the market moves against the original trade.
-​ Click here for more info on using Martin Gale strategies.
+​See our Martingale rules .
 🔷Grid Trading
 Ask about this
 Grid trading is a strategy where traders place multiple buy and sell orders at set price levels above and below the current market price, creating a “grid” of trades.
-Click here for more info on using Grid Trading strategies.
+See our grid trading rules .
 If any prohibited methods are detected, we’ll do our best to guide you back on track and resolve the issue together.
 However, misuse can result in losing your funded account, being permanently banned from our programs, or being denied future access.
 We truly want every trader to succeed responsibly and enjoy long-term opportunities with CTI.
@@ -142,7 +142,7 @@ Certain EA Types
 Group Hedging / Hedging / Group Trading / Copy Trading
 Account Sharing / Reselling of Account / Account Management
 One-Sided Bets
-Gamble Behaviour / Over-Leveraging
+Gambling Behavior / Over-Leveraging
 Bracketing Strategies
 Martingale Trading Style (Excluding the 1-Step Challenge)
 Grid Trading

@@ -88,8 +88,8 @@ Showing the version of each rule.
 08 Does CTI Allow Hedging?
 09 Does CTI Allow EA Trading?
 10 What Is Considered One-Sided Bets
-11 Gambling Behaviour
-12 Martin Gale & Grid Trading Rules
+11 Gambling Behavior
+12 Martingale & Grid Trading Rules
 Still stuck?
 Our support team usually replies in under an hour.
 Chat with us

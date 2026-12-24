@@ -7,7 +7,6 @@ Affiliate
 About
 Blog
 Futures
-Perps
 TruTik
 Log in
 Get funded
@@ -19,7 +18,6 @@ About
 Blog
 Log in
 Futures
-Perps
 TruTik
 Velocity on TruTik. 90% off your first 5, plus buy 1, get 1 free on every platform. Get funded. Get paid.
 $33M+ paid to traders as of Dec 2026. Plans currently from $17.90 a month on TruTik with code FFONE.
@@ -154,7 +152,7 @@ Subscribe
 Navigation
 About Our plans How it works Affiliate FAQs Blog Help Center
 Funded Family One
-Futures Perps TruTik
+Futures TruTik
 Legal
 Privacy policy Terms and conditions Refund policy Contact us
 Contact

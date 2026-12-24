@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-23)
+# Prop-firm automation / country sentences (2026-12-24)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1528,7 +1528,7 @@
 - AUTO: Copy Trading Policy IP, VPS, VPN, & Max Number of Devices Allowed to Use Prohibited Trading Methods Other Things You Should Know
 
 ## City Traders Imperium — https://citytradersimperium.com/helpcenter/articles/12879311-ip-vps-vpn-max-number-of-devices-allowed-to-use/
-- AUTO: We want to keep CTI a safe, fair, and secure trading environment while still giving traders the flexibility they need — whether you’re at home, travelling, or using trading tools like EAs, VPNs, or VPS systems.
+- AUTO: We want to keep CTI a safe, fair, and secure trading environment while still giving traders the flexibility they need — whether you’re at home, traveling, or using trading tools like EAs, VPNs, or VPS systems.
 - AUTO: You may use a VPS to run an Expert Advisor (EA), provided the EA fully complies with our EA Rules ; or
 - AUTO: You may use a VPS for copy-trading between accounts, provided it complies with our Copy Trading Policy .
 - AUTO: Manual trading from a VPS is not permitted unless explicitly approved by CTI.
@@ -1536,13 +1536,13 @@
 - AUTO: Stop Loss Rule Copy Trading Policy Prohibited Trading Methods Other Things You Should Know
 
 ## City Traders Imperium — https://citytradersimperium.com/helpcenter/articles/12879492-prohibited-trading-methods/
-- AUTO: EAs that exploit price feed or price feed errors, HTF, etc., on all programs.
-- AUTO: ​ Click here for more info on the prohibited use of EAs.
+- AUTO: EAs that exploit price feed or price feed errors, HFT, etc., on all programs.
+- AUTO: ​See our EA trading rules for the prohibited use of EAs.
 - AUTO: 3rd party EAs on the 2-Step Challenge, Instant Funding, & Direct Funding.
-- AUTO: ​ Click here for more info on the use of EA trading.
+- AUTO: ​See our EA trading rules for more on using EAs.
 - AUTO: 🔷 Group Hedging / Hedging / Group Trading / Copy Trading
-- AUTO: Utilising signal services or copy trading to replicate the trades of other traders.
-- AUTO: ​ Click here for more info on authorised copy trading.
+- AUTO: Utilizing signal services or copy trading to replicate the trades of other traders.
+- AUTO: ​See our copy trading policy for authorized copy trading.
 - AUTO: Stop Loss Rule Copy Trading Policy IP, VPS, VPN, & Max Number of Devices Allowed to Use Other Things You Should Know
 - AUTO: Group Hedging / Hedging / Group Trading / Copy Trading
 
@@ -1630,48 +1630,6 @@
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
 
-## Crypto Fund Trader — https://cryptofundtrader.com/faq
-- AUTO: high-frequency trading, tick scalping, latency arbitrage, or any strategy that does not reflect real market
-- AUTO: may be manually closed.
-- AUTO: Disconnecting or modifying the API
-- AUTO: Disconnecting, modifying, altering, or interfering with the assigned API connection is strictly prohibited.
-- AUTO: Any attempt to disconnect or modify the API connection may result in immediate account suspension.
-- AUTO: High-Frequency Trading
-- AUTO: High-frequency trading is not allowed.
-- AUTO: This includes using programs, algorithms, bots, or automated systems
-- AUTO: Tick scalping is not allowed.
-- AUTO: Tick scalping is prohibited whether performed manually or through an Expert Advisor, bot, script, or
-- AUTO: This includes the use of bots, Expert Advisors, or automated systems
-- AUTO: Prohibited strategies include, but are not limited to, news scalping EAs, arbitrage EAs, multi-account
-- AUTO: reverse trading EAs, or any similar system designed to exploit the platform or data feed.
-- AUTO: How to create an account and connect the API key
-- AUTO: API Key must be generated and connected to the Crypto Fund Trader dashboard.
-- AUTO: The API Key must remain active and unchanged throughout the entire evaluation period.
-- AUTO: Important information about API keys
-- AUTO: Once an API Key and sub-account are connected to the evaluation, they must not be edited, deleted, or
-- AUTO: Doing so will result in the automatic invalidation of the evaluation account.
-- AUTO: If any trades remain open, they may be manually closed.
-- AUTO: activity will be manually reviewed by our team.
-- AUTO: may be manually closed.
-- AUTO: Is copy trading allowed in Break accounts?
-- AUTO: Copy trading between different traders, third parties, groups, or unrelated accounts is prohibited.
-- AUTO: Copy trading or coordinated activity is not allowed in the Final Stage.
-- AUTO: Is copy trading allowed in Ascend accounts?
-- AUTO: Copy trading between Ascend accounts is prohibited.
-- AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
-- AUTO: may be manually closed.
-
-## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
-- AUTO: Automatically collected information.
-- AUTO: will automatically retain and store such information.
-- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
-
-## Crypto Fund Trader — https://cryptofundtrader.com/refund-policy/
-- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
-
-## Crypto Fund Trader — https://cryptofundtrader.com/terms-and-conditions/
-- AUTO: �G�9oM#� ��|��@ yȳ�ó��ǿ�G+��S%�1����9�S[��q���xt�b�ٺ�ea��U�A���8F=�1;w�1*dЦ�z��{�W�+6�EqTv����?f�� p4��\*k�;��)1�D�C�H!
-
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -1756,6 +1714,22 @@
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 
+## DayTraders — https://daytraders.com/help/articles/17703978-onyx-platform-faq-rithmic-powered
+- AUTO: Access will restore automatically once maintenance is complete.
+- AUTO: When your connection is unstable, your browser struggles to send command signals to the Rithmic servers.
+- AUTO: Manual Trade Management: If a refresh doesn't resolve the visual lag, we recommend closing the trade manually via the positions tab to avoid unintended losses due to price discrepancies.
+
+## DayTraders — https://daytraders.com/help/articles/17703981-trade-copier-onyx
+- AUTO: The Trade Copier in Onyx allows you to place trades once and replicate them automatically across multiple accounts using a Lead and Follower model.
+- AUTO: This feature helps maintain consistency across accounts and removes the need for manual trade replication.
+- AUTO: Trade Copier allows a single Lead Account to send orders to one or more Children Accounts automatically.
+- AUTO: Click on the Copy Trader section on the menu on the left.
+- AUTO: Once active, all orders placed on the Lead are automatically transmitted to Followers.
+- AUTO: You cannot manually trade from Follower accounts.
+- AUTO: Eliminating manual duplication
+- AUTO: No High-Frequency Trading
+- AUTO: Automation, AI and Trade Copiers
+
 ## DayTraders — https://daytraders.com/help/articles/17703991-rtrader-pro-copier
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 - AUTO: Learn how to use the rTrader Pro Copier provided by Rithmic to efficiently copy trades across multiple accounts while avoiding potential issues.
@@ -1777,6 +1751,12 @@
 
 ## DayTraders — https://daytraders.com/help/articles/17704030-rtrader-pro-mobile-app
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
+
+## DayTraders — https://daytraders.com/help/articles/17704037-ninjatrader-trade-copier-complete-setup-guide
+- AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
+- AUTO: Change limit, stop, or quantity — followers update automatically
+- AUTO: Select a leader account — the leader is automatically excluded from the follower list.
+- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
@@ -1951,6 +1931,18 @@
 ## DayTraders — https://daytraders.com/why-traders-fail-prop-firm-evaluations
 - AUTO: Best Firms for Scalpers
 - AUTO: A trader starts the evaluation scalping ES.
+
+## DayTraders — https://help.daytraders.com/help/articles/17703921-connecting-sierra-chart-to-rithmic
+- AUTO: If the symbol you need is missing from the list, you can manually enter it by looking it up in the Rithmic R|Trader software.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
+- AUTO: The download will begin automatically.
+- AUTO: This is critical in case you need to manually exit a position.
+
+## DayTraders — https://help.daytraders.com/help/articles/17704014-connecting-atas-to-rithmic
+- AUTO: Auto-Connect : Enable this if you want the connection to automatically occur when the platform starts.
+- AUTO: Connect/Disconnect : To manually connect or disconnect.
+- AUTO: Order Confirmation After Alerts :
 
 ## E8 Futures — https://help.e8markets.com/en/articles/11769446-daily-drawdown
 - AUTO: Coach Play: Never let your manual risk reach the 4% limit.
@@ -3368,22 +3360,6 @@
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
 
-## FundedNext Futures — https://fundednext.com/privacy-policy
-- AUTO: Automated Processing, Profiling and Significant Decisions
-- AUTO: 5.2 Automatically Through Your Use of the Services
-- AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
-- AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
-- AUTO: 6.12 Phone-Based, SMS and Automated Outreach
-- AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
-- AUTO: timing patterns, behavioural indicators and usage signals;
-- AUTO: suspicious, irregular, prohibited or escalated activity signals; and
-- AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
-- AUTO: Automated Processing, Profiling and Significant Decisions
-- AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
-- AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
-- AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
-- AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
-
 ## FundedNext Futures — https://fundednext.com/terms-of-service
 - AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
 - AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
@@ -3693,20 +3669,35 @@
 - AUTO: GOAT Daily and Instant Lite are manual trading products.
 - AUTO: Bots, Expert Advisors and automated strategies are not permitted on either, and neither are grid, martingale or high frequency strategies.
 
+## Goat Funded Trader — https://goatfundedtrader.com/
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
+## Goat Funded Trader — https://goatfundedtrader.com/legal/complaints-policy
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
+## Goat Funded Trader — https://goatfundedtrader.com/legal/funded-account-disclaimer
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
 ## Goat Funded Trader — https://goatfundedtrader.com/legal/privacy-policy
 - AUTO: Information Automatically Collected
 - AUTO: During your visit, usage, or navigation of the Services, certain information is automatically collected.
 - AUTO: This refers to information related to service, diagnostics, usage, and performance, which our servers automatically gather when you access or utilize our Services.
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
+## Goat Funded Trader — https://goatfundedtrader.com/legal/refund-policy
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Trader — https://goatfundedtrader.com/legal/terms-and-conditions
 - AUTO: – Use of EAs with high-frequency trading (HFT) strategies, Gold Arbitrage EA any any usage involving Prohibited Practices.
 - AUTO: – Utilize one strategy to pass an assessment and then utilizing a different strategy in a funded account, refers only to the use of EAs in assestment and manual trading in Funded stage and viceversa, as determined by GoatFundedTrader in its sole discretion
 - AUTO: 12.4 The Company may request documentation or source code to review trading algorithms or API connections used to trade the Simulated Account.
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Trader — https://goatfundedtrader.com/privacy-policy/
 - AUTO: Information Automatically Collected
 - AUTO: During your visit, usage, or navigation of the Services, certain information is automatically collected.
 - AUTO: This refers to information related to service, diagnostics, usage, and performance, which our servers automatically gather when you access or utilize our Services.
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Trader — https://help.goatfundedtrader.com/rewards.html
 - AUTO: This schedule is automatically applied to all Instant Funding Standard Accounts and cannot be changed.
@@ -4112,178 +4103,6 @@
 - AUTO: In the evaluation demo account, you are only allowed to trade a system or strategy, either traded manually or automated, which will also work on real money live accounts, and is accepted by our A-book broker and their liquidity providers.
 - AUTO: High-Frequency Trading (generating more than 2,500 server messages per 24 hours), or the use of full automatic EAs, robots, or automated systems in general, that generate excessive trades, at either Lux’s or the broker’s discretion, is forbidden, and will result in the termination of your account.
 
-## Maven Trading — https://maventrading.com/
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/aml-policy
-- AUTO: Risk-Based Approach: A dedicated risk management unit will manually review client profiles and conduct due diligence
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/buy-now-pay-later
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/challenges/1-step
-- AUTO: Once you reach the profit target, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: The Red Folder news restrictions in the General FAQ apply to this Challenge and Simulated Funded Account, including pending orders, stop-losses, take-profits and automatic profit-target closures.
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/challenges/2-step
-- AUTO: After you complete the final phase and satisfy all requirements, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: The Red Folder news restrictions in the General FAQ apply to this Challenge and Simulated Funded Account, including pending orders, stop-losses, take-profits and automatic profit-target closures.
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/challenges/instant
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/day-trading-rules
-- AUTO: Exploiting demo environment inefficiencies such as High-Frequency Trading , Toxic Trading Order Flow , Long/Short arbitrage , reverse arbitrage , tick scalping , or server execution manipulation is strictly prohibited.
-- AUTO: Many malicious EA hedging bots attempt to exploit the demo environment, making it impossible to mirror trades accurately on a live server.
-- AUTO: If we detect exclusive hedging, we may request your EA details (if applicable).
-- AUTO: Automated Trading (EA)
-- AUTO: Expert Advisors (EAs) are not permitted on any Maven Trading platform.
-- AUTO: Using an EA will prevent you from passing your challenge, and repeated use may lead to account suspension.
-- AUTO: Using Automated Trading Software (EA)
-- AUTO: EAs are not permitted at Maven Trading.
-- AUTO: The use of an EA will result in you not passing your challenge, and repeated use could result in account suspension.
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/es/aml-policy
-- AUTO: Enfoque basado en riesgo: Un equipo de gestión de riesgos revisará manualmente los perfiles de los clientes y realizará diligencia debida según su nivel de riesgo.
-
-## Maven Trading — https://maventrading.com/es/day-trading-rules
-- AUTO: Explotar ineficiencias del entorno de demostración, como el trading de alta frecuencia , flujo de órdenes tóxico , arbitraje largo/corto , arbitraje inverso , scalping de ticks o la manipulación de ejecución del servidor , está estrictamente prohibido.
-- AUTO: Muchos bots de cobertura EA maliciosos intentan explotar el entorno de demostración, lo que impide replicar operaciones de forma precisa en un servidor real.
-- AUTO: Si detectamos cobertura exclusiva, podemos solicitarte los detalles del EA (si corresponde).
-- AUTO: Trading Automatizado (EA)
-- AUTO: Los Expert Advisors (EAs) no están permitidos en ninguna plataforma de Maven Trading.
-- AUTO: Usar un EA impedirá que apruebes tu desafío, y su uso repetido puede llevar a la suspensión de la cuenta.
-- AUTO: Uso de Software de Trading Automatizado (EA)
-- AUTO: No se permiten los EAs en Maven Trading.
-- AUTO: El uso de un EA resultará en la no aprobación del desafío, y su uso repetido puede causar la suspensión de la cuenta.
-
-## Maven Trading — https://maventrading.com/es/faqs
-- AUTO: ¿Está permitido el copy trading?
-- AUTO: El copy trading está permitido solo cuando copias tus propias operaciones entre tus cuentas.
-- AUTO: Está prohibido usar un EA para copy trading .
-- AUTO: Las operaciones deben copiarse manualmente .
-- AUTO: ¿Qué es el scalping excesivo?
-- AUTO: El scalping excesivo consiste en mantener más del 50% de tus operaciones por menos de 60 segundos (1 minuto) .
-- AUTO: Ejemplo de scalping excesivo:
-- AUTO: Esto se considera scalping excesivo y no está permitido.
-- AUTO: Trading de alta frecuencia (HFT): Explotar ineficiencias del trader demo mediante estrategias de alta frecuencia.
-- AUTO: Scalping de ticks: Explotar pequeños movimientos de precio a nivel de tick.
-- AUTO: Copy trading: Copiar operaciones de otra persona.
-- AUTO: Expert Advisors (EAs): Los EAs y el trading automatizado están prohibidos en todas las plataformas de Maven.
-- AUTO: Todas las operaciones deben ejecutarse manualmente.
-- AUTO: Sin uso de EAs ni scripts
-
-## Maven Trading — https://maventrading.com/es/terms-and-conditions
-- AUTO: 4.1 Opere de forma manual e independiente.
-- AUTO: Se prohíben los EA, bots, scripts y el trading automatizado, incluida la copia automatizada.
-- AUTO: Puede copiar manualmente sus propias operaciones entre sus propias cuentas cuando el producto lo permita.
-- AUTO: Las conductas prohibidas incluyen el arbitraje de latencia, long/short o inverso, el tick scalping, el trading de alta frecuencia abusivo, el flujo de órdenes tóxico, la saturación del servidor, las estrategias grid/gap, la cobertura exclusiva y la cobertura inversa o en grupo entre cuentas o empresas.
-- AUTO: La prohibición general de scalping excesivo se aplica por separado.
-- AUTO: Esto incluye la apertura o el cierre manual, la ejecución de órdenes pendientes, la ejecución de stop-loss y take-profit y el cierre automático por objetivo de ganancia.
-- AUTO: Se prohíben la cobertura inversa (reverse hedging), la copia de operaciones entre cuentas (account mirroring), los EA y los scripts.
-- AUTO: El trading debe ser manual e independiente.
-
-## Maven Trading — https://maventrading.com/faqs
-- AUTO: The window also covers pending orders, stop-loss and take-profit execution, and automatic closure on reaching the challenge profit target.
-- AUTO: Is copy trading allowed?
-- AUTO: Copy trading is allowed only when copying your own trades between your accounts.
-- AUTO: Using an EA for copy trading is prohibited .
-- AUTO: Trades must be copied manually .
-- AUTO: Using another person's ID, email address, or payment card may result in automatic KYC rejection.
-- AUTO: What is excessive scalping?
-- AUTO: Excessive scalping means holding more than 50% of your trades for less than 60 seconds (1 minute) .
-- AUTO: Example of Excessive Scalping:
-- AUTO: This is considered excessive scalping and is not allowed.
-- AUTO: High-Frequency Trading (HFT): Exploiting demo-trader inefficiencies through high-frequency strategies.
-- AUTO: Tick Scalping: Exploiting small tick-level price movements.
-- AUTO: Copy Trading: Copying trades from another individual.
-- AUTO: Expert Advisors (EAs): EAs and automated trading are prohibited across all Maven platforms.
-- AUTO: All trades must be executed manually.
-- AUTO: Once you reach the profit target, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: The Red Folder news restrictions in the General FAQ apply to this Challenge and Simulated Funded Account, including pending orders, stop-losses, take-profits and automatic profit-target closures.
-- AUTO: The Red Folder news restrictions in the General FAQ apply to this Challenge and Simulated Funded Account, including pending orders, stop-losses, take-profits and automatic profit-target closures.
-- AUTO: After you complete the final phase and satisfy all requirements, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: The Red Folder news restrictions in the General FAQ apply to this Challenge and Simulated Funded Account, including pending orders, stop-losses, take-profits and automatic profit-target closures.
-- AUTO: Once you reach the profit targets, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: The Red Folder news restrictions in the General FAQ apply to this Challenge and Simulated Funded Account, including pending orders, stop-losses, take-profits and automatic profit-target closures.
-- AUTO: After you complete the final phase and satisfy all requirements, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: Once you reach the profit targets, your trades will automatically close, and your account will be disabled and placed under review.
-- AUTO: No use of EAs or scripts
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/pricing
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/privacy-policy
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
-## Maven Trading — https://maventrading.com/pt/aml-policy
-- AUTO: Abordagem baseada em risco: Uma equipe dedicada de gerenciamento de risco revisará manualmente os perfis dos clientes e realizará a devida diligência conforme o nível de risco.
-
-## Maven Trading — https://maventrading.com/pt/day-trading-rules
-- AUTO: Explorar ineficiências do ambiente de demonstração, como negociação de alta frequência , fluxo de ordens tóxico , arbitragem longa/curta , arbitragem reversa , scalping de ticks ou manipulação de execução de servidor , é estritamente proibido.
-- AUTO: Muitos bots de hedging EA maliciosos tentam explorar o ambiente de demonstração, tornando impossível replicar as negociações de forma precisa em um servidor real.
-- AUTO: Se detectarmos hedging exclusivo, podemos solicitar detalhes do seu EA (se aplicável).
-- AUTO: Negociação Automatizada (EA)
-- AUTO: Os Expert Advisors (EAs) não são permitidos em nenhuma plataforma da Maven Trading.
-- AUTO: O uso de um EA impedirá que você conclua seu desafio e o uso repetido pode levar à suspensão da conta.
-- AUTO: Uso de Software de Negociação Automatizada (EA)
-- AUTO: Os EAs não são permitidos na Maven Trading.
-- AUTO: O uso de um EA resultará em reprovação no desafio, e o uso repetido pode causar suspensão da conta.
-
-## Maven Trading — https://maventrading.com/pt/faqs
-- AUTO: É permitido fazer copy trading?
-- AUTO: O copy trading é permitido apenas quando você copia seus próprios trades entre suas contas.
-- AUTO: É proibido usar um EA para copy trading .
-- AUTO: Os trades devem ser copiados manualmente .
-- AUTO: O que é scalping excessivo?
-- AUTO: Scalping excessivo significa manter mais de 50% dos seus trades por menos de 60 segundos (1 minuto) .
-- AUTO: Exemplo de scalping excessivo:
-- AUTO: Isso é considerado scalping excessivo e não é permitido.
-- AUTO: Trading de alta frequência (HFT): Explorar ineficiências do trader demo por meio de estratégias de alta frequência.
-- AUTO: Scalping de ticks: Explorar pequenos movimentos de preço no nível de tick.
-- AUTO: Copy trading: Copiar trades de outra pessoa.
-- AUTO: Expert Advisors (EAs): EAs e trading automatizado são proibidos em todas as plataformas da Maven.
-- AUTO: Todos os trades devem ser executados manualmente.
-- AUTO: Quando você atingir o objetivo de lucro, seus trades serão fechados automaticamente e sua conta será desativada e colocada em revisão.
-- AUTO: Depois que você concluir a fase final e cumprir todos os requisitos, seus trades serão fechados automaticamente e sua conta será desativada e colocada em revisão.
-- AUTO: Quando você atingir os objetivos de lucro, seus trades serão fechados automaticamente e sua conta será desativada e colocada em revisão.
-- AUTO: Depois que você concluir a fase final e cumprir todos os requisitos, seus trades serão fechados automaticamente e sua conta será desativada e colocada em revisão.
-- AUTO: Quando você atingir os objetivos de lucro, seus trades serão fechados automaticamente e sua conta será desativada e colocada em revisão.
-- AUTO: Sem uso de EAs ou scripts
-
-## Maven Trading — https://maventrading.com/pt/terms-and-conditions
-- AUTO: O trading legalmente permitido antes da etapa prevista de KYC não é automaticamente inválido pelo simples fato de essa etapa ainda não ter ocorrido.
-- AUTO: 4.1 Opere de forma manual e independente.
-- AUTO: São proibidos EAs, bots, scripts e trading automatizado, incluindo a cópia automatizada.
-- AUTO: Você pode copiar manualmente suas próprias operações entre suas próprias contas quando o produto permitir.
-- AUTO: As condutas proibidas incluem arbitragem de latência, long/short ou reversa, tick scalping, trading de alta frequência abusivo, fluxo de ordens tóxico, sobrecarga do servidor, estratégias grid/gap, hedge exclusivo e hedge reverso ou em grupo entre contas ou empresas.
-- AUTO: A proibição geral de scalping excessivo se aplica separadamente.
-- AUTO: Condutas proibidas podem resultar no encerramento da conta; as consequências específicas de remoção de lucros e do Account Saver são regidas por suas regras específicas e não são tratadas automaticamente como encerramento por conduta proibida.
-- AUTO: Eventos fora do controle razoável estão sujeitos à cláusula 11, sem extinguir automaticamente as obrigações já constituídas.
-- AUTO: Isso inclui a abertura ou o fechamento manual, a execução de ordens pendentes, a execução de stop-loss e take-profit e o fechamento automático por meta de lucro.
-- AUTO: São proibidos o hedge reverso (reverse hedging), o espelhamento de contas (account mirroring), EAs e scripts.
-- AUTO: O trading deve ser manual e independente.
-
-## Maven Trading — https://maventrading.com/terms-and-conditions
-- AUTO: Lawfully permitted trading before the scheduled KYC stage is not automatically invalid merely because that scheduled stage has not yet occurred.
-- AUTO: 4.1 Trade manually and independently.
-- AUTO: EAs, bots, scripts and automated trading, including automated copying, are prohibited.
-- AUTO: You may manually copy your own trades between your own accounts where the product permits it.
-- AUTO: Prohibited conduct includes latency, long/short or reverse arbitrage, tick scalping, exploitative high-frequency trading, toxic order flow, server flooding, grid/gap strategies, exclusive hedging and reverse or group hedging across accounts or firms.
-- AUTO: The general excessive-scalping prohibition applies separately.
-- AUTO: Prohibited conduct may result in account termination; the specified profit-removal and Account Saver consequences are governed by their specific rules rather than automatically treated as prohibited-style termination.
-- AUTO: Events outside reasonable control are subject to clause 11, without extinguishing accrued obligations automatically.
-- AUTO: Standard 1 Step, 2 Step and 3 Step Any trade execution on affected instruments from two minutes before through two minutes after the applicable Red Folder release is prohibited, including pending orders, stop-losses, take-profits and automatic target closures.
-- AUTO: This includes manual opening or closure, pending-order execution, stop-loss and take-profit execution, and automatic profit-target closure.
-- AUTO: Reverse hedging, account mirroring, EAs and scripts are prohibited.
-- AUTO: Trading must be manual and independent.
-- COUNTRY: Restricted Countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela, and the Crimea (including Sevastopol), Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
-
 ## MyFundedFutures — https://help.myfundedfutures.com
 - COUNTRY: Restricted Countries Policy
 
@@ -4615,7 +4434,24 @@
 - AUTO: Our risk system monitors trading automatically.
 
 ## QT Funded — https://qtfunded.com/faq.html
-- AUTO: Our risk management system automatically monitors trading activity and informs traders of any rule breaches.
+- AUTO: This includes account management services, "passing services" and copy trading arrangements.
+- AUTO: A new link is not created automatically.
+- AUTO: Can I use expert advisors (EAs) or trading bots?
+- AUTO: High-frequency and latency-exploiting algorithms are never approved.
+- AUTO: If the margin supporting an open position falls below what Arca Trader needs to keep it open, the platform closes it automatically.
+- AUTO: Can I use bots or the API on Arca Trader?
+- AUTO: Bots and API trading are not allowed on QT Perps at present.
+- AUTO: Tick scalping Opening and closing positions within 120 seconds of execution.
+- AUTO: This includes manually executed trades, automated trading, partial closures and repeated short duration transactions, whether the trade makes a profit or loss.
+- AUTO: High-frequency trading Trading at a speed or volume not possible in real markets, order spamming, server flooding Hundreds of orders a minute from a script
+- AUTO: Group or coordinated trading Trading in coordination with others, or placing the same trades as another trader at the same time, including signal services, copy trading and shared EAs A Telegram group all entering the same trade at once
+- AUTO: Liquidation Automatic closure of a QT Perps position when its margin runs out QT Perps
+- COUNTRY: 2.2 Eligibility and restricted countries
+- COUNTRY: are not a resident or citizen of a restricted country, and are not accessing the services from one;
+- COUNTRY: Which countries are restricted?
+- COUNTRY: I am a citizen of a restricted country but live elsewhere.
+- COUNTRY: The restriction covers citizens as well as residents, and anyone accessing the services from a restricted country.
+- COUNTRY: What happens if I move to a restricted country, or log in from one while travelling?
 
 ## QT Funded — https://qtfunded.com/index.html
 - AUTO: Our risk system monitors trading automatically.
@@ -4632,9 +4468,20 @@
 - AUTO: If your browser sends a Global Privacy Control (GPC) signal, we treat it as an opt-out.
 
 ## QT Funded — https://qtfunded.com/terms-of-service.html
-- AUTO: (5) you will not access the Services through automated means;
-- AUTO: Engage in any automated use of the system
-- AUTO: If no stop loss has been placed, or if the current floating loss exceeds the predefined stop-loss risk, exposure will automatically be calculated using the current floating loss.
+- AUTO: “ Liquidation ” means the automatic closure of a simulated QT Perps position by the Arca Trader platform when the margin supporting that position falls below the level required to keep it open, as described in clause 43.
+- AUTO: You must not share, sell, transfer or allow any other person to access or trade your Account or any Trading Account, including through account management services or copy trading arrangements.
+- AUTO: If a verification attempt is declined or expires, contact support@qtfunded.com ; a new verification request is not created automatically.
+- AUTO: 14.9 Expert advisors.
+- AUTO: Expert advisors and other automated trading tools may be used only with the prior written approval of the Risk Team.
+- AUTO: High-frequency and latency-exploiting algorithms will not be approved.
+- AUTO: Tick Scalping and Short-Duration Trading : opening and closing positions within 120 seconds of execution is prohibited.
+- AUTO: This includes manually executed trades, automated trading, partial closures and repeated short-duration transactions, irrespective of whether such transactions result in a profit or loss.
+- AUTO: High-frequency trading : opening and closing positions at a speed or volume that is not achievable in real market conditions, including order spamming or server flooding.
+- AUTO: Group or coordinated trading : trading in coordination with another person, or placing materially identical trades to another trader at the same time, including through signal services, copy trading or shared expert advisors.
+- AUTO: 18.6 You are solely responsible for losses and rule breaches arising from your own internet connection, devices, VPS, software, expert advisors, order entry errors and trading decisions.
+- AUTO: use automated means (bots, scrapers, scripts) to access the Website or Dashboard, except approved expert advisors on Trading Accounts;
+- AUTO: 43.1 If the margin supporting an open QT Perps position falls below the level the Arca Trader platform requires to keep it open, the platform may close that position automatically (a Liquidation)
+- COUNTRY: “ Restricted Jurisdiction ” means a country or territory listed in Schedule 3.
 
 ## Seacrest Funded — https://seacrestfunded.com/terms.html
 - AUTO: Automated solutions, including tools, software applications, and online systems used to access the Service including advertising accounts can only be used with permission.
@@ -5430,6 +5277,7 @@
 - AUTO: Copy Trade 10 Accounts
 - AUTO: Algorithmic trading insights
 - AUTO: Copy trade up to 20 accounts
+- AUTO: Copy trade up to 20 accounts
 
 ## Top One Futures — https://www.toponefutures.com/privacy-policy
 - AUTO: Automatically Collected Information
@@ -6017,7 +5865,7 @@
 - AUTO: Super fast automated payouts
 
 ## Tradeify — https://tradeify.co/post/instant-funding-vs-evaluation-prop-firm-challenges
-- AUTO: Strategic Note: The Growth account favors aggressive strategies during the evaluation , such as news trading or high-frequency scalping.
+- AUTO: Strategic Note: The Growth Gauntlet account favors aggressive strategies during the evaluation , such as news trading or high-frequency scalping.
 - AUTO: The Cash Flow Scalper Scenario
 - AUTO: High win rate, high frequency.
 - AUTO: The lack of consistency rules in the funded stage matches a scalper who might have massive volume days and needs to withdraw immediately.
@@ -6128,6 +5976,9 @@
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/1-phase-wall-street-rapid-jjcqay/
 - AUTO: Can I do Copy trading?
 
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/2-phases-wall-street-ultra-u4z2jt/
+- AUTO: Can I do Copy trading?
+
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/at-what-time-does-the-daily-drawdown-balance-reset-1i9lkys/
 - AUTO: Can I do Copy trading?
 
@@ -6135,9 +5986,6 @@
 - AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/how-can-i-request-my-payment-6gpg7o/
-- AUTO: Can I do Copy trading?
-
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/new-dashboard-update-softbreach-suspensions-and-breach-1fyjt6v/
 - AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/trading-idea-g6pgxx/

@@ -8,7 +8,7 @@ What is the difference between our plans?
 GOAT Daily or Flex Challenge: which should I choose?
 Can I upgrade or switch from one plan to another?
 What plans do you offer?
-1. EOD Challenge. One-phase evaluation with end of day trailing drawdown. Best for traders who want the most forgiving drawdown and room to manage intraday swings. 50K / 100K / 150K.
+1. EOD Challenge. One-phase evaluation with end of day trailing drawdown. Best for traders who want the most forgiving drawdown and room to manage intraday swings. Choose 35%, 50% or no consistency rule for the evaluation at checkout. 50K / 100K / 150K.
 2. 1-Day-Pass (archived). One-phase evaluation with end of day trailing drawdown. An optional daily loss limit, chosen at checkout, applies in both phases and closes the account if hit, the split is 80/20 with an optional 90/10 add-on, and payouts open after 5 winning days. 25K / 50K / 100K.
 3. Instant. No evaluation. Start trading a funded account immediately. Choose 15% or 20% consistency, with or without a daily loss limit. 25K / 50K / 100K / 150K.
 4. Flex Challenge. One-phase evaluation built for flexibility. 50K / 100K / 150K.
@@ -23,29 +23,29 @@ Request a payout every 24 hours once funded, with no fixed windows and no winnin
 Up to 90% profit split: 80/20 by default, with an optional 90/10 add-on for 20% of the challenge price
 Full contract limits from day one, no scaling plan
 An optional daily loss limit, chosen at checkout, applies in both phases and closes the account if hit
-End of day trailing drawdown during the evaluation, intraday trailing on the funded account
+End of day trailing drawdown during the evaluation, then intraday or end of day trailing on the funded account (your choice at checkout)
 40% or 50% consistency rule during the evaluation (your choice at checkout), none once funded
 See the GOAT Daily specifications for the full rules.
 6. Static. One-phase evaluation with a static drawdown that does not trail your profit. 5K / 10K / 25K.
 10% profit target with at least 1 trading day, no time limit and no consistency rule
-Daily loss limit is a soft breach. The account pauses until the next trading day and is not closed. On the 25K it can be removed at checkout for 15% more
+Daily loss limit is a soft breach. The account pauses until the next trading day and is not closed. It can be removed at checkout on every size, at a higher price
 Micro contracts only: 5 / 10 / 20
 Daily payouts once funded, after at least 1 profitable trading day. 90% profit split from the first payout, $100 minimum
 See the Static specifications for the full rules.
 All six are a one-time fee. There is no monthly subscription on any GFF product.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules.
-Updated 21 December 2026
+Updated 23 December 2026
 What is the difference between our plans?
 We offer several paths to funding, each with different rules and trading mechanics.
 Here is a comparison at a glance based on the 50K account. Static comes in 5K, 10K and 25K only, so it has its own notes below the table.
 EOD Challenge 1-Day-Pass (archived) Instant Flex Challenge GOAT Daily
 Drawdown type, evaluation Trailing EOD Trailing EOD N/A Trailing EOD Trailing EOD
-Drawdown type, funded Trailing EOD Trailing EOD Trailing EOD Trailing EOD Trailing intraday
+Drawdown type, funded Trailing EOD Trailing EOD Trailing EOD Trailing EOD Trailing intraday or trailing EOD (your choice)
 Max drawdown $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%) $2,000 (4%)
 Drawdown lock point Starting balance Starting balance Starting balance + $100 Starting balance Starting balance + $100
 Daily loss limit, evaluation None Optional $1,000 at checkout, closes the account if hit N/A Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit
 Daily loss limit, funded $1,250 Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit Optional $1,000 at checkout, closes the account if hit
-Consistency, evaluation 50% None N/A 40% or 50% 40% or 50%
+Consistency, evaluation 35%, 50% or none (your choice) None N/A 40% or 50% (your choice) 40% or 50% (your choice)
 Consistency, funded 30% 35% 15% or 20% (your choice) None None
 Profit split 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20, 90/10 add-on 80/20. 90/10 add-on only with the daily drawdown on Up to 90%: 80/20, 90/10 add-on
 Winning days to payout 7 5 None. First reward at 6%, then 5% per cycle 5 None
@@ -71,7 +71,7 @@ Full rules in the GOAT Daily specifications
 Static notes
 One-phase evaluation in 5K, 10K and 25K. 10% profit target, at least 1 trading day, no time limit, no consistency rule
 Static drawdown, set from your starting balance and not trailing: $250 (5%) on the 5K, $500 (5%) on the 10K, $1,000 (4%) on the 25K
-Daily loss limit as a soft breach: 3% on the 5K and 10K. On the 25K, 2.5% in the evaluation and 2% funded, and it can be removed at checkout for 15% more
+Daily loss limit as a soft breach: 3% on the 5K and 10K. On the 25K, 2.5% in the evaluation and 2% funded. It can be removed at checkout on every size, at a higher price
 Micro contracts only: 5 / 10 / 20
 90% profit split from the first payout. Daily payouts after at least 1 profitable trading day, $100 minimum
 Full rules in the Static specifications
@@ -81,7 +81,7 @@ News trading is unrestricted during the evaluation phase on EOD, 1-Day-Pass (arc
 One holding time rule on every plan: the 1 minute rule, checked when you pass an evaluation and at each payout request: at least 70% of your closed trades and at least 70% of your net profit must come from trades held longer than 1 minute.
 No time limit to pass the evaluation on EOD, 1-Day-Pass (archived), Flex, GOAT Daily and Static.
 Instant Classic and Instant Lite are no longer on sale. Accounts bought before 18 November 2026 keep their original rules: see the Instant Classic and Instant Lite articles.
-Updated 21 December 2026
+Updated 23 December 2026
 GOAT Daily or Flex Challenge: which should I choose?
 Both are one-phase evaluations with a 6% profit target, no time limit and the same drawdown percentages. They are built for different things.
 Flex is the freedom plan. An optional daily drawdown chosen at checkout, no news restriction during the evaluation, and larger payouts when they come.
@@ -91,7 +91,7 @@ GOAT Daily 50K Flex 50K
 Profit target $3,000 (6%) $3,000 (6%)
 Max drawdown $2,000 (4%) $2,000 (4%)
 Drawdown, evaluation End of day trailing End of day trailing
-Drawdown, funded Intraday trailing End of day trailing
+Drawdown, funded Intraday or end of day trailing, chosen at checkout End of day trailing
 Drawdown lock point Starting balance + $100 Starting balance
 Daily loss limit Optional $1,000 at checkout, one hit closes the account Optional $1,000 at checkout, one hit closes the account
 Consistency, evaluation 40% or 50% 40% or 50%
@@ -110,18 +110,18 @@ Choose GOAT Daily if
 You want to take money out regularly rather than in larger amounts twice a month
 You are already trading profitably and want the cash flow, not the challenge
 You trade manually and can work inside a daily loss limit
-You are comfortable watching peak equity, because your funded drawdown trails intraday
+You are comfortable watching peak equity if you take intraday trailing on the funded account, or you are happy to pay more for end of day trailing
 Choose Flex if
 You want no daily loss limit at all
 You want to trade news freely during the evaluation
 You prefer fewer, larger payouts
-You want your funded drawdown to trail end of day rather than in real time
+You want end of day trailing on the funded account without paying extra for it
 Can I hold both?
 Yes. Both count toward the 5 funded accounts you can hold in total across all plans.
-Updated 21 December 2026
+Updated 23 December 2026
 Can I upgrade or switch from one plan to another?
 Plans cannot be converted or upgraded after purchase. Each account type is a separate product with its own rules and drawdown mechanics. If you'd like to try a different plan, you would need to purchase a new account.
-The same goes for the options you choose at checkout, such as the consistency rule and the daily loss limit on Flex. They can't be changed afterwards.
+The same goes for the options you choose at checkout, including the evaluation consistency rule, the daily loss limit and, on GOAT Daily, the funded drawdown type. They can't be changed afterwards.
 This includes moving between Flex and GOAT Daily. You can hold both at the same time, within the 5 funded accounts you can hold in total across all plans. If you are weighing the two up, see GOAT Daily or Flex Challenge: which should I choose?
 What are the specifications of each Type and Account Size?
 Prices change with our promotions. For the current price and reset fee, see the pricing page or ask us in chat.
@@ -133,7 +133,7 @@ Profit Target: 6%
 Drawdown Type: End of Day Trailing (locks at starting balance)
 Daily Drawdown (Challenge Phase): None
 Daily Drawdown (Funded Phase): 2.5% (Soft Breach)
-Consistency Rule (Challenge): 50%
+Consistency Rule (Challenge): 35%, 50% or none, chosen at checkout
 Consistency Rule (Funded): 30%
 Profit Split: 80/20 by default, with an optional 90/10 add-on
 Activation Fee: None
@@ -229,7 +229,7 @@ Rules (All Sizes)
 Challenge Type: One Evaluation Phase
 Profit Target: 6%
 Drawdown Type (Evaluation): End of Day Trailing
-Drawdown Type (Funded): Intraday Trailing on Highest Equity
+Drawdown Type (Funded): Intraday Trailing on Highest Equity or End of Day Trailing, chosen at checkout. Accounts bought before the end of day option was added stay on intraday
 Drawdown Lock Point: Starting balance + $100
 Daily Loss Limit: optional at checkout. If chosen, it applies in both phases and closes the account on the first hit (accounts bought before 18 November 2026: three hits in a rolling 30 day period is a hard breach)
 Consistency Rule (Evaluation): 40% or 50%, chosen at checkout
@@ -263,7 +263,7 @@ Challenge Type: One Evaluation Phase
 Profit Target: 10%
 Minimum Trading Days: 1
 Drawdown Type: Static, set from your starting balance, does not trail
-Daily Loss Limit: soft breach, the account is paused until the next trading day. 3% on 5K and 10K. On 25K, 2.5% in the evaluation and 2% funded, and it can be removed at checkout for 15% more on the price
+Daily Loss Limit: soft breach, the account is paused until the next trading day. 3% on 5K and 10K. On 25K, 2.5% in the evaluation and 2% funded. It can be removed at checkout on every size, at a higher price
 Consistency Rule: None
 Contracts: micros only
 Profit Split: 90% from the first payout
@@ -298,7 +298,7 @@ Funded phase: restricted on all plans. 2 minute buffer before and after high imp
 Platforms
 NinjaTrader, Tradovate, TradingView (via Tradovate), TickBlaze, DeepCharts, ATAS, Quantower, TradeSea.
 TradeSea costs an extra $15 per account on every plan, because the platform costs more to run. It's added to your total at checkout when you select TradeSea.
-Updated 21 December 2026
+Updated 23 December 2026
 What are the profit targets for each plan?
 EOD Challenge
 Account Size Profit Target
@@ -334,6 +334,6 @@ Account Size Profit Target
 5K $500 (10%)
 10K $1,000 (10%)
 25K $2,500 (10%)
-There is no time limit on reaching the target. On GOAT Daily and Flex the consistency rule during the evaluation is 40% or 50%, chosen at checkout. With 40%, your profit needs to be spread across at least three trading days.
-Updated 21 December 2026
+There is no time limit on reaching the target. During the evaluation you also need to meet the consistency rule you chose at checkout: 40% or 50% on GOAT Daily and Flex, and 35%, 50% or none on EOD. With 35% or 40%, your profit needs to be spread across at least three trading days.
+Updated 23 December 2026
 Back to top

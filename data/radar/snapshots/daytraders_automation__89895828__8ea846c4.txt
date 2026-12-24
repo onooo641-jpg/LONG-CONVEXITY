@@ -59,7 +59,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader How to Sign into ArcTrader How to Sign into ArcTrader
 ArcTrader can be accessed directly through the ArcTrader platform link using your Rithmic login credentials from your DayTraders member dashboard.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Copy for LLM
 Before You Start
 Make sure you have:
@@ -122,7 +122,7 @@ Related Articles
 Connecting to Rithmic Services
 Can't Login, Rithmic
 ArcTrader Crypto Demo Account
-Connecting VolFix to Rithmic
+Supported Platforms
 Logging In and Credentials
 On this page
 Before You Start

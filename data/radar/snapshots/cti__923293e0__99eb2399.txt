@@ -75,11 +75,11 @@ Direct Funding
 Help Center › Getting Funded › How Do I Request a Payout?
 How Do I Request a Payout?
 What to do when requesting a Payout or Withdrawal.
-Created 19 November 2025 · Updated 22 December 2026
+Created 19 November 2025 · Updated 23 December 2026
 Quick answer
 Move your profits from your trading account to your Wallet first (up to 2 business days while our risk team reviews it), then withdraw from your Wallet to your bank or crypto: processed within 1 business day, minimum $100.
 Your Dashboard Wallet is where you collect all your payouts, rewards, affiliate commissions, bonuses, and giveaways. It’s your personal payout hub!
-Each trader is provided with their own unique Wallet, ensuring that their transactions are neatly organised and easily accessible for withdrawal.
+Each trader is provided with their own unique Wallet, ensuring that their transactions are neatly organized and easily accessible for withdrawal.
 Trading account
 Up to 2 business days Risk team review
 Your Wallet

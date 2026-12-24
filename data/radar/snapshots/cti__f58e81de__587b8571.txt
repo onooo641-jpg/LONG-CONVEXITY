@@ -92,7 +92,7 @@ Equity-Based Drawdown
 Absolute Drawdown (Aka Static or Fixed Drawdown)
 Trailing Drawdown (Aka Relative or Smart Drawdown)
 Max Daily Drawdown or Daily Loss
-Why City Traders Imperium Stands Out in 2025?
+Why City Traders Imperium Stands Out
 Why does it matter?
 Strategies to Stay Within Your Drawdown Limit
 Frequently Asked Questions
@@ -206,7 +206,7 @@ If your start-of-day balance is $106,000, your maximum loss for that day is stil
 This means your stop-out level for the day would be:
 $106,000 − $5,000 = $101,000
 If your balance or equity drops below $101,000 that day, you would violate the daily drawdown rule.
-Why City Traders Imperium Stands Out in 2025?
+Why City Traders Imperium Stands Out
 Since 2018, City Traders Imperium has used a Balance-Based drawdown on all its funding programs. This lets you focus on your long-term success with CTI.
 So, we’ve got you covered with funding programs tailored to different drawdown types:
 On the 2-Step Challenge : we use an Absolute Drawdown of 10% and a Daily Drawdown of 5%.
@@ -277,7 +277,7 @@ Equity-Based Drawdown
 Absolute Drawdown (Aka Static or Fixed Drawdown)
 Trailing Drawdown (Aka Relative or Smart Drawdown)
 Max Daily Drawdown or Daily Loss
-Why City Traders Imperium Stands Out in 2025?
+Why City Traders Imperium Stands Out
 Why does it matter?
 Strategies to Stay Within Your Drawdown Limit
 Frequently Asked Questions

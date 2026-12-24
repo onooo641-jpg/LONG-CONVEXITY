@@ -75,8 +75,8 @@ Direct Funding
 Help Center › Essential Rules & Guidelines › IP, VPS, VPN, & Max Number of Devices Allowed to Use
 IP, VPS, VPN, & Max Number of Devices Allowed to Use
 Learn everything about usage of IP, VPS, VPN, and max number of devices allowed to trade on CTI Accounts.
-Created 19 November 2025 · Updated 5 June 2026
-We want to keep CTI a safe, fair, and secure trading environment while still giving traders the flexibility they need — whether you’re at home, travelling, or using trading tools like EAs, VPNs, or VPS systems.
+Created 19 November 2025 · Updated 23 December 2026
+We want to keep CTI a safe, fair, and secure trading environment while still giving traders the flexibility they need — whether you’re at home, traveling, or using trading tools like EAs, VPNs, or VPS systems.
 This policy explains how IP tracking, device usage, and VPN/VPS rules work at CTI, and what you must do to stay compliant.
 🔷 IP Address Rules
 Ask about this
@@ -89,14 +89,14 @@ What You MUST Know About IP Usage
 Only one account per household may use a single IP address.
 If multiple people in the same home/office want to trade with CTI, only one may register and trade — no exceptions.
 No IP masking or trade masking allowed.
-Using tech to disguise the real device, region, or trade source is strictly prohibited. Examples of prohibited behaviour:
+Using tech to disguise the real device, region, or trade source is strictly prohibited. Examples of prohibited behavior:
 Using tools that make VPS trades appear as mobile trades.
 Routing trades through software designed to hide the real trading source.
 IP changes that occur in ways that are geographically impossible.
 ​
-🔷 Travelling & International IP Changes
+🔷 Traveling & International IP Changes
 Ask about this
-Trading while travelling is allowed — just keep CTI informed.
+Trading while traveling is allowed — just keep CTI informed.
 If you trade from a different country than the one you signed up with:
 You must email CTI about your travel for validation with the following details:
 Your travel dates.
@@ -127,14 +127,14 @@ Any VPS usage outside these conditions, or any attempt to obscure the true tradi
 ✅ VPS Pre-Approval
 If you wish to use a VPS, you must request pre-approval before trading. Please email support@citytradersimperium.com for more info for approval.
 Trading from an unapproved VPS may result in account review or breach.
-✅ Acceptable Behaviours
+✅ Acceptable Behaviors
 Ask about this
 Normal IP changes from switching networks as long as the device remains the same.
-Trading while travelling (with prior notification).
+Trading while traveling (with prior notification).
 Using a VPS with a static IP for running your EA or local copy trader.
 Using 1 PC + 1 mobile device.
 The same device is used across all phases of the same challenge/instant funding.
-❌ Prohibited Behaviours
+❌ Prohibited Behaviors
 Ask about this
 Multiple traders using CTI accounts from the same IP.
 Using the same device by multiple traders.
@@ -142,11 +142,11 @@ IP masking, device masking, or trade-source masking.
 Rapid IP jumps between different countries without travel notification.
 Trading from more than 2 devices on the same accounts or a sequence of accounts of the same program. E.g. using a device for Phase 1, and then changing devices for Phase 2 or when funded.
 Using a VPN.
-Trading from different countries while travelling without proof of travel.
+Trading from different countries while traveling without proof of travel.
 🔷 Consequences of Non-Compliance
 Ask about this
 Failing to follow CTI’s IP and device security rules may trigger an account review, temporary suspension, or— in more serious cases—account closure.
-This includes behaviour such as unexplained or fraudulent IP changes, sudden location switches that do not match your travel history, sharing VPS access with others, or attempts to bypass CTI’s security framework.
+This includes behavior such as unexplained or fraudulent IP changes, sudden location switches that do not match your travel history, sharing VPS access with others, or attempts to bypass CTI’s security framework.
 These measures protect all traders and maintain a fair trading environment.
 If you plan to travel internationally, please notify us before you begin trading from a new country by emailing your travel itinerary to support@citytradersimperium.com .
 This helps our risk team verify your IP changes smoothly and prevents any disruption to your account.
@@ -168,13 +168,13 @@ On this page
 Overview
 IP Address Rules
 What You MUST Know About IP Usage
-Travelling & International IP Changes
+Traveling & International IP Changes
 Device Limits: Max 2 Devices Per Trader
 Can I use a VPN or VPS?
 VPN
 VPS
-Acceptable Behaviours
-Prohibited Behaviours
+Acceptable Behaviors
+Prohibited Behaviors
 Consequences of Non-Compliance
 Related articles
 Still need help?

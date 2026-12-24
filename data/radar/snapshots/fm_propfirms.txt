@@ -74,7 +74,7 @@ Will Blockchain Technology Mark a Turning Point in Fraud
 Education Center
 7 Things We Wish Someone Had Told Us Before We Started Trading
 Education Center
-FM Academy Unveils Its Spring 2027 Training Calendar
+ArcaTrader Supports Five Perpetuals Prop Firm Launches Over
 Thought Leadership
 Europe's Economic Crossroads: Recession Fears and S&P Global's
 Education Center
@@ -82,11 +82,18 @@ Will Blockchain Technology Mark a Turning Point in Fraud
 Education Center
 7 Things We Wish Someone Had Told Us Before We Started Trading
 Education Center
-FM Academy Unveils Its Spring 2027 Training Calendar
+ArcaTrader Supports Five Perpetuals Prop Firm Launches Over
 Thought Leadership
 ADVERTISEMENT
 prop firms
 Search for a tag
+Retail FX
+CME’s $557 Data Fee May Spare Traders on Simulated Prop Accounts
+2026-12-23T18:59:09.249+02:00
+Moving to a funded account does not necessarily mean a trader will have to pay professional rates for CME market data.
+Prop challenges offering a path to payouts or live funding still require CME’s written approval to use its market data.
+W e d n e s d a y , 2 3 / 1 2 / 2 0 2 6 | 1 6 : 5 9 G M T by
+Tanya Chepkova
 Retail FX
 The Prop Tech Supplier Behind 300 Firms Wants the Financial Commission's Stamp
 2026-12-09T11:31:00.000+02:00
@@ -108,6 +115,7 @@ Twenty masterclasses by 22 traders stream live on YouTube in English, Spanish, P
 A live draw on Friday hands 50 participants prop accounts from a $4 million pool, before the contest opens November 30.
 T u e s d a y , 1 7 / 1 1 / 2 0 2 6 | 0 9 : 2 2 G M T by
 Damian Chmiel
+ADVERTISEMENT
 Retail FX
 The $49 Challenge Problem: Are Futures Prop Margins Meeting the Exit Door?
 2026-11-13T09:00:00.000+02:00
@@ -116,7 +124,6 @@ Payout ratios of 70-80% sit on top of per-user platform and data fees. FundingTi
 This is the second part of a two-part series on prop futures business models.
 F r i d a y , 1 3 / 1 1 / 2 0 2 6 | 0 7 : 0 0 G M T by
 Arnab Shome
-ADVERTISEMENT
 Retail FX
 Prop Firm Tradeify Expands Beyond Futures with Inter Miami CF Deal
 2026-11-12T18:03:10.533+02:00
@@ -139,6 +146,7 @@ The launch comes as Prop Firm Match faces affiliate allegations, with Apex, Trad
 The company targets a December launch with firm comparisons, verified reviews and weekly rulebook checks.
 M o n d a y , 0 2 / 1 1 / 2 0 2 6 | 1 6 : 3 6 G M T by
 Tareq Sikder
+ADVERTISEMENT
 Retail FX
 Prop Firm Goat Funded Trader Says It Paid $26 Million to 22,279 of 1.2 Million Traders
 2026-10-21T10:11:00.000+02:00
@@ -146,7 +154,6 @@ Its new dashboard also shows 28,859 accounts live and 594,997 people who bought 
 FundedNext and Hola Prime have turned to Deloitte, while most prop payout totals remain self-reported.
 W e d n e s d a y , 2 1 / 1 0 / 2 0 2 6 | 0 8 : 1 1 G M T by
 Damian Chmiel
-ADVERTISEMENT
 Retail FX
 FFN Perps Brings 24/7 Stock and Crypto Perpetuals to Prop Trading
 2026-10-20T10:27:40.325+02:00
@@ -168,6 +175,7 @@ The prop firm's own tally has more than tripled since April, while the average p
 A Deloitte review earlier this year checked how fast payouts cleared through mid-March, not the running total.
 T u e s d a y , 0 6 / 1 0 / 2 0 2 6 | 1 4 : 5 1 G M T by
 Damian Chmiel
+ADVERTISEMENT
 Retail FX
 The5ers Brings Trading Accounts to ChatGPT and Claude Through MCP
 2026-09-29T15:02:16.019+02:00
@@ -175,7 +183,6 @@ The AI assistants cannot place or modify orders, submit payouts or change accoun
 The firm calls its account monitoring feature "Real-Time Performance Audits”.
 T u e s d a y , 2 9 / 0 9 / 2 0 2 6 | 1 3 : 0 2 G M T by
 Tareq Sikder
-ADVERTISEMENT
 Retail FX
 The Broker-Backed Prop Firm: Why Vertical Integration, Not Capital, Is the Real Advantage
 2026-09-29T07:03:31.671+02:00
@@ -197,6 +204,7 @@ Prop firms using FPFX will be able to offer Tickblaze without replacing the acco
 The companies say the setup will keep account rules and trading access aligned, but they did not disclose service-level or launch details.
 W e d n e s d a y , 1 6 / 0 9 / 2 0 2 6 | 2 1 : 5 7 G M T by
 Tanya Chepkova
+ADVERTISEMENT
 Retail FX
 The Prop Trading Challenge Pass Means Little Once Real Execution Starts
 2026-09-16T14:12:34.013+02:00
@@ -204,7 +212,6 @@ Shervin Arian, CEO of OmegaRatio Advisors, highlights the gap between simulated 
 Prop firms that use different execution models for challenges and funded accounts may underestimate future payout risk.
 W e d n e s d a y , 1 6 / 0 9 / 2 0 2 6 | 1 2 : 1 2 G M T by
 Shervin Arian
-ADVERTISEMENT
 Retail FX
 Match-Trade Lets Influencers and IBs Launch Prop Firms in Seven Days
 2026-09-15T12:27:03.378+02:00
@@ -226,6 +233,7 @@ Meanwhile, on-chain tracker Capital Critic has verified $225.9 million, covering
 The company reports a four-hour average processing time across its CFD and futures businesses.
 T u e s d a y , 0 1 / 0 9 / 2 0 2 6 | 0 8 : 4 6 G M T by
 Damian Chmiel
+ADVERTISEMENT
 Retail FX
 FTMO Launches Futures Prop Trading
 2026-08-31T16:37:42.097+02:00
@@ -233,7 +241,6 @@ The Prague-based prop firm launches a futures beta with challenges offering up t
 The futures beta includes Growth and Pro account structures with different withdrawal rules.
 M o n d a y , 3 1 / 0 8 / 2 0 2 6 | 1 4 : 3 7 G M T by
 Tareq Sikder
-ADVERTISEMENT
 Analysis
 Prediction Markets Follow Prop Firms Into the US Introducing Broker Model
 2026-08-27T13:46:00.000+02:00
@@ -255,20 +262,13 @@ Rev One closed after failing to secure a platform that could support growth.
 Angelo Ciaramello says he is leaving prop firms for prediction markets.
 F r i d a y , 2 1 / 0 8 / 2 0 2 6 | 1 9 : 4 3 G M T by
 Tanya Chepkova
+ADVERTISEMENT
 Retail FX
 FundedNext Tests 12% Loss Limit but Restores Daily Cap in Second Labs Challenge
 2026-08-04T14:05:54.329+02:00
 The wider drawdown gives traders an additional $500 in overall loss allowance, while news trading remains prohibited.
 The advertised “three-day payout” requires three separate days with at least $250 in closed profit.
 T u e s d a y , 0 4 / 0 8 / 2 0 2 6 | 1 2 : 0 5 G M T by
-Damian Chmiel
-ADVERTISEMENT
-Retail FX
-Eightcap and TTTMarkets Executives Question Prop Consistency Rules Their Firms Use
-2026-08-03T22:20:00.000+02:00
-Adam Bock said he would remove “profit consistency” from the prop trading industry.
-Archie Cade commented that some rival rules catch traders out but defended the version used by TTTMarkets.
-M o n d a y , 0 3 / 0 8 / 2 0 2 6 | 2 0 : 2 0 G M T by
 Damian Chmiel
 Next
 ADVERTISEMENT

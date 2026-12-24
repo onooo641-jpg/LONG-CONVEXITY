@@ -25,7 +25,7 @@ Topstep FAQs
 When and What Products Can I Trade?
 When and What Products Can I Trade?
 Every tradeable CME Group product, with permitted hours for the Trading Combine and Funded Accounts.
-Updated yesterday
+Updated this week
 Table of contents
 Know what you can trade and when. Topstep is a day trading program. All positions must be closed before 3:10 PM CT every weekday. You can resume trading at 5:00 PM CT. No swing trading. No Forex.
 Trading Hours
@@ -128,11 +128,10 @@ No. All positions must be closed before 3:10 PM CT each weekday. Topstep does no
 Can I trade Forex?
 No. Topstep is a Futures-only program. If you have a Forex background, check out FX Futures as an alternative.
 Related Articles
-Topstep Learning
+Can I trade Forex with You?
 Trading Combine® Parameters
 TopstepX™ — Commissions and Fees
 Risk Adjustments: High Risk/High Volatility
 Starter Challenge
-Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

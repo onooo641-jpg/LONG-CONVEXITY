@@ -85,6 +85,90 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 23, 2026
+Ravikiran V***
+$2,000
+2 Hours
+50k Static ArcTrader
+IN-AP, India
+Dec 23, 2026
+Guangchi L***
+$750
+29 Mins
+50k Trail Rithmic
+BC, Canada
+Dec 23, 2026
+Minh B***
+$1,000
+38 Mins
+25k Trail ArcTrader
+ON, Canada
+Dec 23, 2026
+Isaac M***
+$2,000
+47 Mins
+50K EOD Rithmic
+GB-WYK, United Kingdom
+Dec 23, 2026
+Anibal E***
+$2,000
+49 Mins
+50k Trail Rithmic
+BR-AL, Brazil
+Dec 23, 2026
+Vincent Z***
+$5,000
+2 Mins
+Live Account
+NY, USA
+Dec 23, 2026
+Jionggang T***
+$500
+2 Mins
+Live Account
+ON, Canada
+Dec 23, 2026
+Jose R***
+$1,000
+52 Mins
+25k Static ArcTrader
+CR-HE, Costa Rica
+Dec 23, 2026
+Chiaen W***
+$500
+26 Mins
+Live Account
+TX, USA
+Dec 23, 2026
+Patrick C***
+$600
+3 Hours
+25k Trail Rithmic
+TX, USA
+Dec 23, 2026
+Hyeonwoo K***
+$500
+4 Mins
+Live Account
+KR-41, South Korea
+Dec 22, 2026
+Hieu N***
+$1,000
+18 Hours
+25k Trail ArcTrader
+IA, USA
+Dec 22, 2026
+Luis G***
+$3,000
+19 Hours
+300k Trail Rithmic
+MX-SON, Mexico
+Dec 22, 2026
+Louise A***
+$1,000
+19 Hours
+25k Static Rithmic
+PH-NCR, Philippines
 Dec 22, 2026
 Jonathan W***
 $900
@@ -151,90 +235,6 @@ $2,000
 18 Hours
 50k Trail ArcTrader
 OR, USA
-Dec 21, 2026
-Hyeonwoo K***
-$500
-19 Mins
-Live Account
-KR-41, South Korea
-Dec 21, 2026
-Julien G***
-$1,800
-19 Hours
-50k Trail Rithmic
-FR-N31, France
-Dec 21, 2026
-Jason L***
-$1,000
-16 Mins
-25k Static ArcTrader
-ON, Canada
-Dec 21, 2026
-Daniel W***
-$3,500
-46 Mins
-150k Static Rithmic
-AU-NSW, Australia
-Dec 21, 2026
-Jay M***
-$2,000
-2 Hours
-50k Trail Rithmic
-CA, USA
-Dec 21, 2026
-Jay M***
-$2,000
-2 Hours
-50k Trail Rithmic
-CA, USA
-Dec 18, 2026
-Yasser V***
-$2,000
-23 Hours
-50k Static ArcTrader
-ES-IB, Spain
-Dec 18, 2026
-Jalpen P***
-$2,000
-1 Days
-50k Static Rithmic
-PA, USA
-Dec 18, 2026
-Jalpen P***
-$2,000
-1 Days
-50k Static Rithmic
-PA, USA
-Dec 18, 2026
-Jalpen P***
-$2,000
-1 Days
-50k Static Rithmic
-PA, USA
-Dec 18, 2026
-Jalpen P***
-$2,000
-1 Days
-50k Static Rithmic
-PA, USA
-Dec 18, 2026
-Jalpen P***
-$2,000
-1 Days
-50k Static Rithmic
-PA, USA
-Dec 18, 2026
-Jonathan W***
-$500
-2 Days
-Live Account
-CA, USA
-Dec 18, 2026
-Serigne K***
-$2,000
-2 Days
-50k Static ArcTrader
-NY, USA
 1
 2
 3

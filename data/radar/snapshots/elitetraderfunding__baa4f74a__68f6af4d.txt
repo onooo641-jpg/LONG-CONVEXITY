@@ -141,7 +141,7 @@ No hedging against yourself with the same/correlated instruments across one or m
 Position limits apply by account type/size; exceeding limits may cause failure, profit forfeiture, and closure.
 Same-household restriction : only one trader per household may participate.
 No trading for others (same household or remote).
-Weekly trading requirement: at least one trade per week to keep the account active; use the trading-break form if needed. Missing a week will result in account closure and void rewards.
+Weekly trading requirement: at least one trade per week to keep the account active. If you can't trade during a week, email Customer Service at support@elitetraderfunding.com before that week starts to request a trading break. Missing a week will result in account closure and void rewards.
 Loss limit after +20% profit: if you subsequently lose 35% or more of total profits, ETF will remove the account from Elite Sim; this overrides the initial max drawdown and disqualifies you from LIVE Elite. This assessment occurs during audits or reward requests, where accounts are checked for stability.
 Reward Steps
 Meet Requirements: Ensure you’ve met the safety net and ATDs. Once you have, your Request Reward button becomes available.

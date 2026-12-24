@@ -117,7 +117,7 @@ En Finotive Funding, priorizamos ofrecer a nuestros traders
 una experiencia de pagos confiable y eficiente.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,658,359.41'
+$refs.odometer.textContent = '24,660,761.22'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24658359.41)
+odometer.update(24660761.22)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,38 @@ $
 Pagos totales
 actualizados diariamente
 Verificado por
+$1,577.87
+Ogaga A.
+🇳🇬
+25k Instant Funding
+$1,138.93
+koubihir R.
+🇩🇿
+10k Challenge
+$2,183.81
+HARGUN A.
+🇮🇳
+100k Instant Funding
+$1,323.60
+YEE MENG L.
+🇲🇾
+100k Instant Funding
+$1,292.35
+Ogaga A.
+🇳🇬
+25k Instant Funding
+$1,005.50
+Anthony C.
+🇮🇹
+100k Instant Funding
+$2,478.84
+Balram K.
+🇮🇳
+100k Finotive Pro
+$1,072.61
+omar e.
+🇩🇪
+100k Instant Funding
 $1,027.73
 Andrew G.
 🇬🇧
@@ -220,38 +252,6 @@ MOHAMMAD A H A A.
 $2,809.80
 Dennis K.
 🇨🇦
-100k Instant Funding
-$1,090.63
-İLYAS BARAN T.
-🇹🇷
-100k Instant Funding
-$1,920.21
-Ahmed A.
-🇮🇶
-50k Instant Funding
-$1,019.27
-Julio Cesar S.
-🇧🇴
-100k Instant Funding
-$2,817.54
-Majed M.
-🇩🇪
-100k Instant Funding
-$7,861.50
-Ali N.
-🇳🇴
-100k Instant Funding
-$7,765.00
-Ali N.
-🇳🇴
-100k Instant Funding
-$1,065.03
-Sohail A.
-🇬🇧
-100k Challenge
-$2,507.41
-Terae E.
-🇬🇧
 100k Instant Funding
 Crece con nosotros
 Proceso de pagos

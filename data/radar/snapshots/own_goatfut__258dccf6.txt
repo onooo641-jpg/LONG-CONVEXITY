@@ -1,4 +1,5 @@
 Daily Payout Futures Prop Firm
+GOAT WRAPPED IS HERE: 5   LIMITED OFFERS FROM $1 See it now ×
 Forex Futures Perps Predictions
 CHRISTMAS PROMO 🎄
 60% OFF ON ALL PLANS CODE: XMAS60
@@ -13,6 +14,7 @@ About
 FAQs
 Log In
 Get Funded
+GOAT WRAPPED IS HERE: 5   LIMITED OFFERS FROM $1 See it now ×
 Forex Futures Perps Predictions
 CHRISTMAS PROMO 🎄
 60% OFF ON ALL PLANS CODE: XMAS60
@@ -26,6 +28,7 @@ Affiliate
 About
 FAQs
 Log In
+GOAT WRAPPED IS HERE: 5   LIMITED OFFERS FROM $1 See it now ×
 Forex Futures Perps Predictions
 CHRISTMAS PROMO 🎄
 60% OFF ON ALL PLANS CODE: XMAS60
@@ -262,9 +265,9 @@ Move into the funded stage: Once the evaluation is passed, the account is review
 Request your first reward after 24 hours: Your first request becomes available 24 hours after your first funded trade. From there, another reward can be requested every 24 hours, with processing completed within two business days.
 Pass the evaluation, get funded, and start accessing eligible profits without waiting weeks for the next reward window.
 Drawdown: Read This Before You Buy
-The GOAT Daily account uses two different drawdown methods depending on the phase, so understanding the difference before purchase is important.
+On GOAT Daily, the drawdown method can differ between the evaluation and the funded account, so understanding the difference before purchase is important.
 During the evaluation , drawdown trails at the end of the day. The limit only adjusts after the trading session closes. Intraday equity highs do not move the threshold while trades are still open.
-On the funded account , drawdown trails intraday. The limit follows your highest equity in real time, including unrealized profit from open positions. If equity reaches a new high during the session, the drawdown threshold moves with it immediately.
+On the funded account , you choose the drawdown type at checkout. With the EOD option, drawdown keeps trailing at the end of the day, exactly as in the evaluation. With the standard option, drawdown trails intraday: the limit follows your highest equity in real time, including unrealized profit from open positions, and moves with it as soon as equity reaches a new high during the session.
 In both phases, the trailing mechanism stops permanently once the drawdown reaches your starting balance plus $100.
 Account Size
 Max Drawdown
@@ -274,22 +277,22 @@ Lock point
 25K
 $1,000 (4%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 50K
 $2,000 (4%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 100K
 $3,000 (3%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 150K
 $4,500 (3%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 Account Size
 Max Drawdown
@@ -299,22 +302,22 @@ Lock point
 25K
 $1,000 (4%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 50K
 $2,000 (4%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 100K
 $3,000 (3%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 150K
 $4,500 (3%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 Account Size
 Max Drawdown
@@ -324,25 +327,25 @@ Lock point
 25K
 $1,000 (4%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 50K
 $2,000 (4%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 100K
 $3,000 (3%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 150K
 $4,500 (3%)
 EOD trailing
-Intraday trailing
+EOD (option) or intraday
 Start + $100
 Worked example: GOAT Daily 50K funded account.
-Suppose your equity climbs to $51,400 during an open trade. Since the funded drawdown trails intraday, the threshold immediately moves to $49,400. If the position later reverses, the drawdown level does not move back down.
+Suppose your equity climbs to $51,400 during an open trade. With intraday trailing, the threshold immediately moves to $49,400 and does not move back down if the position later reverses. With the EOD option, the threshold only moves after the session closes, based on your end-of-day balance.
 Once equity reaches $52,100, the threshold reaches $50,100 and locks there permanently for the life of the account.
 Reward requests do not change the drawdown threshold or trigger the lock point.
 Daily Loss Limit
@@ -561,7 +564,7 @@ Who GOAT Daily Is Built For
 Good fit if you are
 Trading futures manually with a repeatable intraday approach.
 Wanting profit converted to cash on a short cycle.
-Comfortable with intraday trailing drawdown on the funded account.
+Clear on which funded drawdown suits you: end-of-day or intraday trailing.
 Happy to trade within a daily loss limit.
 Building profit across several sessions in a week.
 Probably not the right fit if you are
@@ -576,7 +579,7 @@ Market access covers futures across the CME Group, while the pricing model remov
 The 90/10 split also applies from the first eligible reward, giving funded traders a straightforward way to access profits without waiting for fixed reward dates.
 Is GOAT Daily Worth It?
 A daily payout futures prop firm account makes the most sense for traders who already have a consistent process and want faster access to funded profits.
-The shorter reward cycle comes with clear account rules. Funded drawdown trails intraday, a daily loss limit applies, and the progression rule determines how much can be requested after each reward.
+The shorter reward cycle comes with clear account rules. Funded drawdown trails at the end of the day with the EOD option, or intraday with the standard one; a daily loss limit applies; and the progression rule determines how much can be requested after each reward.
 For traders who build profit across several sessions and value regular access to cash flow, GOAT Daily offers the stronger fit. Traders who prefer more flexibility around reward timing and do not mind waiting longer between requests may find Flex more suitable.
 Frequently Asked Questions
 Can I hold several GOAT Daily accounts?

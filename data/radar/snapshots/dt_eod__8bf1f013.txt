@@ -24,7 +24,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account EOD Pro Account EOD Pro Account
 EOD Pro Account at a glance: drawdown, contracts, payout rules and how to activate.
-Updated today
+Updated yesterday
 Copy for LLM
 An EOD Pro Account is the simulated funded account you unlock by passing an EOD evaluation. It keeps the evaluation's drawdown type and contract limits.
 At a glance

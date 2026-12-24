@@ -173,13 +173,13 @@ What happens if I go inactive?
 Live Funded Accounts with no trading activity for more than 30 days may be closed. Live Funded Accounts can't be put on hold.
 Can I have Trading Combines while I have a Live Funded Account?
 Yes. You can have Trading Combines while actively trading a Live Funded Account. The restriction is only on activation — a passed Trading Combine cannot be activated into an Express Funded Account while your Live Funded Account is active. That option becomes available again if the Live Funded Account is lost.
-Tip: You can duplicate trades across multiple accounts using a trade copier. Learn more here .
+Can I change the email address tied to my profile while in a Live Funded Account?
+No, we're not able to update your email address once you're transferred to a Live Funded Account. If your Live Funded Account closes, we can update your email address at that time.
 Related Articles
-Trading Combine® Parameters
+What is the Maximum Loss Limit?
 Express Funded Account™ Parameters
 Topstep Payout Policy
 Live Funded Account Call Up and Call Down Process
 What is a Pro Account?
-Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Your Privacy Choices

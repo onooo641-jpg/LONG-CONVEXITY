@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms VolFix Connecting VolFix to Rithmic Connecting VolFix to Rithmic
 Learn how to connect VolFix to Rithmic with this easy guide.
-Updated this week
+Updated over a week ago
 Copy for LLM
 For updated instructions on how to connect VolFix to Rithmic, please visit their connection guide .
 The platform offers full functionality for sending orders through Rithmic. Follow these steps to set up the connection.

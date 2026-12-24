@@ -44,7 +44,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Rithmic & R | Trader Pro Can't Login, Rithmic Can't Login, Rithmic
 Learn how to troubleshoot the most common Rithmic login errors for smooth setup.
-Updated today
+Updated yesterday
 Copy for LLM
 Step 1: Get your username & password and sign your Rithmic agreements. Congratulations you have just bought your first account with DayTraders.com!The first thing we need to do is head to our member's area by logging in.
 Once you are in the member's area you can see your " Platform Login Details " and a quickstart menu . We will use the platform login details as our username and password to log in to our various trading platforms including Rithmic.

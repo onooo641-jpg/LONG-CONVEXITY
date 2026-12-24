@@ -24,7 +24,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections EOD Trail Account EOD Drawdown EOD Drawdown
 How the EOD trailing drawdown works and where it stops, by size.
-Updated yesterday
+Updated this week
 Copy for LLM
 EOD accounts use an end-of-day trailing drawdown : the level only moves after each trading day closes, based on your closing balance. Your balance must stay above it at all times, including intraday.
 How it works

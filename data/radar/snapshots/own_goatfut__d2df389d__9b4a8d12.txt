@@ -43,7 +43,7 @@ Two tradeoffs worth knowing before you choose:
 1-Day-Pass (archived) has an optional daily loss limit which, if chosen, also applies during the evaluation. EOD has none in the evaluation.
 1-Day-Pass (archived) tops out at 100K. EOD goes to 150K.
 Maximum drawdown (end of day trailing)
-Your maximum drawdown is the level your account balance cannot fall below. It is calculated from your highest end of day balance , not your intraday equity, and it only updates after the trading day closes.
+Your maximum drawdown is the level your balance or equity cannot fall below. It is calculated from your highest end of day balance, and it only updates after the trading day closes. A breach is checked in real time: if your equity reaches the floor at any point during the day, the account is breached, even if it recovers before the close.
 Breaching it is a hard breach, which closes the account immediately. This applies in both the evaluation and funded phases.
 Account size Max drawdown
 25K $1,000 (4%)
@@ -98,5 +98,5 @@ Tick scalping , meaning opening and closing positions within seconds to capture 
 Inactivity
 Place at least one trade every 14 days. If no trades are placed for 14 consecutive days the account is breached and closed, and the fee is not refunded. This 14-day rule applies from 7 November 2026. There is no time limit on passing the evaluation, but the account does need to stay active. If you are going to be away, tell support in advance.
 Please monitor our website and Discord for announcements about trading parameters, updates, or system changes.
-Updated 10 December 2026
+Updated 23 December 2026
 Back to top

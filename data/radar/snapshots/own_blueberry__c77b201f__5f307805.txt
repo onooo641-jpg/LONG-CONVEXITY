@@ -9,10 +9,10 @@ Evaluation Accounts (The Challenge)
 Account Specs & Comparison (Start Here)
 Drawdown Types: EOD vs. Trailing Explained
 Drawdown Types: EOD vs. Trailing Explained
-November 24, 2025
+Updated today
 Table of contents
 Understanding how your maximum loss limit is calculated is the single most important rule for passing your challenge. Blueberry Futures offers two distinct drawdown models to suit different trading styles: End-of-Day (EOD) Drawdown and Real-Time Trailing Drawdown .
-Accelerated Challenge : Trailing Drawdown
+Accelerated Challenge/Funded : Trailing Drawdown
 The Trailing Drawdown is a dynamic loss limit that tracks your account's peak value in real-time throughout the trading day.
 How it Works:
 Dynamic Limit
@@ -41,7 +41,7 @@ New Drawdown Limit
 $49,000 (Locked in at $51,000 - $2,000)$
 Account Fails If...
 Equity drops below $49,000
-Ascent Challenge: End-of-Day (EOD) Drawdown
+Ascent Challenge/Funded: End-of-Day (EOD) Drawdown
 The EOD Drawdown is a loss limit that only updates when the trading session is officially closed. This gives traders more room to manage intra-day volatility.
 ​
 How it Works:

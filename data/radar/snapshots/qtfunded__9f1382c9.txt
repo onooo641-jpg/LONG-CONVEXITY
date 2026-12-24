@@ -1,4 +1,4 @@
-FAQs and plan rules · QT Funded
+FAQs · QT Funded
 Skip to content
 QT FUNDED
 Products
@@ -48,86 +48,741 @@ Company
 Get funded
 FAQs
 Questions, answered plainly.
-How QT Funded works, and the rule sheet for each plan, in one place.
+How QT Funded and QT Perps work, and the rules for each programme, in one place.
 General
-QT One rules
-QT Two rules
-All funded accounts
-More help
-General
-How do I get started with QT Funded? Choose the plan and account size that fit how you trade on the plans page , pay the one-time fee, and your account is delivered straight after checkout.
-How quickly can I pass a challenge? With QT One you can pass in just one day, and potentially in just one trade.
-Our other evaluation types have a minimum number of required trading days. These are shown on your dashboard, so you can track your progress and see exactly where you are.
-What rules do you enforce? We want trading at QT Funded to be as clear and transparent as possible. Our risk management system automatically monitors trading activity and informs traders of any rule breaches.
-If a violation occurs, we aim to let you know immediately and will email you to explain what happened and how you can avoid it in the future. If anything isn't clear, you can open a support ticket for clarification.
-The rules for each plan are in the comparison table and in the rule sheets below.
-I've passed. What's next? Once you've completed all the requirements to pass, complete the identity check on your dashboard and keep an eye on your emails.
-Once our team has verified your results, you'll receive a contract to sign. As soon as that's completed, your account is released and you're ready to go.
-The whole process shouldn't take longer than 2 business days, and most clients receive their account within 24 hours.
-How do payouts work? Once your trading cycle is complete and you've met the requirements to withdraw, head to your dashboard and click Request Payout. Enter your preferred crypto wallet details and submit your request. We aim to approve payouts within 1 business day.
-As long as you've met the requirements, you can request a withdrawal every 4 trading days with QT One, while QT Two and QT Instant allow withdrawals once every 14 days.
-QT One rules
-How QT One works QT One is a single evaluation phase with no recurring subscription.
-Purchase your evaluation and begin trading immediately.
-Trade and pass. Reach the 6% profit target while complying with the trading objectives and rules.
-Risk review. Once you pass, your account is reviewed by our Risk Team to make sure it complies with all trading rules.
-Get funded. After a successful review your funded account is issued.
-Evaluation objectives 6% profit target
-Daily drawdown limit of 3%
-Maximum drawdown limit of 6%
-No minimum trading days: you can pass in a single day
-No consistency score requirement
-How the daily drawdown is calculated The daily drawdown is 3% of your starting account balance. It is recalculated at the start of each trading day from the higher of your previous day's closing balance or closing equity.
-So the amount you can lose in a day stays fixed at 3% of the starting account size, but the threshold moves up whenever your previous day's closing balance or equity increases. The threshold is then fixed for the rest of that trading day.
-Previous day's higher of closing balance or equity Daily loss limit Threshold
-$10,000 $300 $9,700
-$11,000 $300 $10,700
-$11,500 $300 $11,200
-Example for a $10,000 account.
-Funded account: the floating loss rule The total floating loss on your funded account must not exceed 1% at any time. It is calculated from the combined unrealised loss across all open positions. Exceeding the limit is a hard breach of your account.
-This rule applies to funded accounts only.
-Payouts on QT One Profit split: 70%
-Trading cycle: 4 trading days
-Minimum trading days: 4
-No consistency score requirement
-Once all payout requirements have been met, you may request a payout after completing each 4-day trading cycle.
-Inactivity rule All QT One accounts are subject to a 7-day inactivity rule. If no trades have been placed, the period starts from the date the account is created. Once trading has started, it is counted from the date of your most recent closed trade.
-If there is no trading activity within the 7-day period, the account is considered inactive, which is a hard breach.
-QT Two rules
-How QT Two works Purchase your evaluation and begin trading immediately.
-Complete Phase 1. Achieve the 8% profit target while complying with the trading objectives and rules.
-Complete Phase 2. Achieve the 5% profit target while continuing to meet all trading rules.
-Risk review. Your account is reviewed by our Risk Team to make sure it complies with all trading rules.
-Get funded. After a successful review your funded account is issued.
-Evaluation objectives Phase 1 profit target: 8%
-Phase 2 profit target: 5%
-Minimum trading days: 4 in each phase
-Daily drawdown limit: 4%
-Maximum drawdown limit: 8% (static)
-How the daily drawdown is calculated The daily drawdown is fixed at 4% of your starting account balance and does not increase as your account grows. The daily loss threshold is your previous day's closing balance minus that fixed amount.
-Previous day's closing balance Daily loss limit Threshold
-$10,000 $400 $9,600
-$11,000 $400 $10,600
-$11,500 $400 $11,100
-Example for a $10,000 account.
-Evaluation: the exposure rule Your total risk exposure must not exceed 75% of your daily drawdown limit at any time during the evaluation. High-risk or “all-or-nothing” trading behaviour is strictly prohibited.
-If your total risk exposure reaches or exceeds 75% of your daily drawdown limit, the Risk Team may deny funding or reset your account back to Phase 1.
-Funded account: the floating loss rule Your total floating loss must not exceed 1% of your account balance at any time. It is calculated from the combined unrealised loss across all open positions.
-A first breach is a soft breach. A second breach is a hard breach. This rule applies to funded accounts only.
-Funded account: the stop loss rule Every position opened on a funded account must have a stop loss applied within 60 seconds. Failure to comply is a hard breach of the account. This rule applies to funded accounts only.
-Payouts on QT Two Profit split: 80%
-Trading cycle: 14 days
-Minimum trading days: 4 days at 0.5% profit
-QT Two accounts have a 5% profit cap per cycle. Any additional profit is withdrawn from the account before your next cycle.
-All funded accounts
-Prohibited strategies To keep the trading environment fair, all traders must comply with our Prohibited Strategies Policy. The full rule article is in the help centre , and the governing terms are in our Terms of Service .
-Maximum capital allocation The Maximum Capital Allocation Rule applies across all funded accounts. The full rule article is in the help centre .
-Where are the rules for QT Instant and QT Power? The headline terms for both are on the plans page , and QT Instant is in the comparison table . For anything not covered there, ask support before you buy.
-More help
-The help centre has the full rule articles, and support is open 24/7. Go to the help centre .
+Your QT Profile
+QT Funded
+Programmes at a glance
+Evaluation stage
+Loss limits and drawdown
+Trading rules
+Platform, instruments, leverage and costs
+Funded stage and Trader Agreement
+Performance fees (payouts)
+Account limits and inactivity
+QT Perps
+What QT Perps is
+The QT ONE PERPS programme
+Markets, prices and trading hours
+Leverage, margin and liquidation
+Trading fees and funding payments
+Maximum drawdown, explained with examples
+Evaluation stage
+Funded stage and payouts
+Perps-specific prohibited practices
+Payments, refunds and chargebacks
+Rules, breaches, reviews and support
+Glossary
+1. General
+1.1 About QT
+What is the QT Group?
+The QT Group is a group of companies that run 2 proprietary trading brands: QT Funded, which offers simulated CFD programmes on MetaTrader 5, and QT Perps, also called QT Perpetuals, which offers simulated perpetual futures programmes on the Arca Trader platform. You pay a fee, trade a simulated account under set rules, and if you qualify, can be paid a share of your simulated profit.
+Terms ref: cl. 1.1 , 9.1
+Which company am I dealing with?
+Three group companies each do one job. Your contract is with all three, but each is responsible only for its own role.
+Company Where What it does for you
+Quant Tekel LLC ("QT SVG") St Vincent and the Grenadines Owns and runs the QT Funded and QT Perps programmes. Signs your trader agreement at the funded stage.
+QT Treasury Limited (HE 487624) Cyprus Receives your programme fee, runs identity checks (KYC) and pays your performance fees.
+Quant Tekel (Pty) Ltd (FSP 53227) South Africa Holds the MetaTrader 5 license used for QT Funded. Has no role in QT Perps.
+Terms ref: cl. 1.1 , 1.2 , Schedule 1
+Is QT regulated?
+No. The programmes are not a regulated financial service and are not supervised by the FSCA or any other regulator. Quant Tekel (Pty) Ltd holds an FSCA licence for its own separate brokerage business. That licence does not cover QT Funded or QT Perps, and buying a programme does not make you a client of that company.
+Terms ref: Important notices cl. 1.4
+Who is Paysagi, and why does that name appear when I pay?
+Paysagi (Odeonpay ALE S.R.L.) is the payment service provider that processes card and other payments for both brands. It acts as Merchant of Record only to settle the payment. It does not supply the programme, and the fee is received by QT Treasury.
+Terms ref: cl. 1.6
+1.2 How the programmes work
+How does a QT programme work, step by step?
+Create your QT Account and buy a programme.
+Trade the evaluation account until you reach the profit target without breaking a rule. QT INSTANT skips this step.
+Complete identity verification (KYC)
+Sign the trader agreement with QT SVG, sent by DigiSigner.
+Receive your funded account and trade it under the funded rules.
+Request a performance fee when you meet the payout conditions. QT reviews the account and pays you.
+Terms ref: cl. 11 , 12 , 13
+Is the money real?
+No. Every account, at both evaluation stage and the funded stage, is a demonstration account with simulated funds. No real money is placed at risk for you, and your trades are not executed in any real market. The performance fee QT pays you is real money, paid by QT Treasury.
+Terms ref: important notices , cl. 9.1 , 13.4
+If the funded account is simulated, where does my payout come from?
+QT pays it from its own funds as a fee for your trading performance. It is calculated as your profit split applied to the simulated profit on your funded account. QT may copy or hedge simulated trades in real markets for its own risk management, but that is for QT’s own account and gives you no extra rights.
+Terms ref: cl. 2.1 “Performance Fee”, cl. 9.3
+Is the programme fee a deposit or an investment?
+No. It is a fee for access to an evaluation and a simulated trading service. It is not a deposit, not client money, is not invested for you and is not trading margin.
+Terms ref: Important notices , cl. 39.4
+Am I an employee of QT?
+No. You are an independent trader. The programme does not create employment, partnership or agency. You are responsible for your own tax on any performance fee you receive.
+Terms ref: cl. 9.2 , 13.7
+Does QT give trading advice?
+No. Nothing QT provides, including tools, calculators, education or support replies, is investment, financial, tax or legal advice.
+Terms ref: Important notices , cl. 27.3 , 30.2
+1.3 QT Funded or QT Perps: which is for me?
+What is the difference between QT Funded and QT Perps?
+QT Funded QT Perps
+What you trade CFDs on forex, metals, indices and crypto Simulated perpetual futures on crypto, stocks, indices and commodities
+Platform MetaTrader 5 Arca Trader (web)
+Data from A third party liquidity provider Hyperliquid market data
+Programmes QT ONE, QT TWO, QT POWER, QT INSTANT QT ONE PERPS
+Daily loss limit Yes, varies by programme None
+Maximum Loss 6% to 8% 3% trailing
+Weekend trading Positions may be held Most markets open 24/7
+Payouts paid in Cryptocurrency Cryptocurrency
+US residents Not available Accepted, subject to checks
+Support support@qtfunded.com support@qtperpetuals.com
+Terms ref: cl. 10 , 18.1 , Schedules 2 to 4
+Can I trade both brands?
+Yes. One QT Account gives you access to both through a single sign-on dashboard. Each programme opens only once you have bought it, and buying under one brand gives you nothing under the other.
+Terms ref: cl. 5.1
+2. Your QT Profile
+2.1 Creating and using your profile
+What is a QT Profile?
+Your QT Profile is your identity as a trader with QT. You use it to sign in to the dashboard, buy programmes and take part in them, for both QT Funded and QT Perps. Every programme you buy gives you its own trading account, and all of your trading accounts sit under your one profile. Depending on how far you get in a programme, you may be asked to complete identity verification (KYC).
+Terms ref: cl. 5.1 , 6.2
+Do I need a separate account for QT Funded and QT Perps?
+No. You register one QT Account, and it works for both brands. From the dashboard you move between QT Funded and QT Perps by single sign-on, without registering again.
+Terms ref: cl. 5.1
+Can I open more than one QT Account?
+No. One person may hold one QT Account. Creating a second account, or registering with false details, is a breach of the Terms. You can hold several trading accounts inside your one QT Account.
+Terms ref: cl. 5.1 , 26.1
+Can someone else trade my account, or can I trade for someone else?
+No. You must not share, sell or transfer your account, or let anyone else log in or trade it. This includes account management services, "passing services" and copy trading arrangements. It is a prohibited practice and can close every linked account.
+Logging in or trading from the same IP address as another trader may also be treated as an indication of account sharing, and QT may review the accounts.
+Terms ref: cl. 4.1 , 5.2 , 15.1
+How do I keep my account secure?
+Keep your login details private. You are responsible for all activity on your account. If you think someone else has accessed it, email support straight away: support@qtfunded.com , or support@qtperpetuals.com for QT Perps.
+Terms ref: cl. 5.2 , 5.3
+Can I change the name on my account?
+The name on your account must match your identity document, your payment method and your payout details. Contact support before you buy if your details need correcting.
+Terms ref: cl. 5.1 , 6.5
+How do I close my account?
+Email support@qtfunded.com (or support@qtperpetuals.com for QT Perps) and ask for closure. Closing your account does not entitle you to a refund. If you feel your trading is becoming harmful to you, tell support and we will close your account on request.
+Terms ref: cl. 20.2 , 29.1
+2.2 Eligibility and restricted countries
+Who can join?
+You can join if you:
+are at least 18, or the age of majority where you live if that is higher;
+have full legal capacity to agree to the Terms;
+are not a resident or citizen of a restricted country, and are not accessing the services from one;
+are not subject to UN, EU, UK, US or other relevant sanctions; and
+trade only for yourself.
+You are responsible for making sure taking part is legal where you live.
+Terms ref: cl. 4.1 , 4.2
+Which countries are restricted?
+One list applies to both brands (QT Funded and QT Perps): Belarus, Egypt, Iran, Iraq, Myanmar, North Korea, South Korea, Russia and Syria . The services are also unavailable anywhere the offer would break local law.
+Platform restrictions apply on top of it, and countries not on the list are open unless local law prevents it:
+Where you live QT Funded QT Perps
+United States Not available Available
+Canada Not available Available
+Terms ref: cl. 4.3 , Schedule 3
+I am a citizen of a restricted country but live elsewhere. Can I join?
+No. The restriction covers citizens as well as residents, and anyone accessing the services from a restricted country.
+Terms ref: cl. 4.1 , Schedule 3
+What happens if I move to a restricted country, or log in from one while travelling?
+QT may suspend or close your account. Accessing the services from a restricted country breaks the eligibility rule even if you live elsewhere. Tell support before you travel if you are unsure.
+Terms ref: cl. 4.1 , 29.2
+Can I use a VPN?
+You must not use a VPN or VPS while completing KYC. You must not use a VPN to hide that you are in a restricted country. A VPN or VPS is allowed for normal trading. However, using one to mask or hide your identity or location may be treated as an indication of account management, which is a prohibited activity (see “What is prohibited?” in section 6). Ultimately you remain responsible for your own VPS.
+Terms ref: cl. 6.3A , 18.3
+2.3 Identity verification (KYC)
+When do I have to complete KYC?
+You pay first and verify later. KYC is required before your funded account is activated, before you sign the Trader Agreement and before any payout. The verification link is emailed to you at these points:
+Programme When the KYC link is sent
+QT INSTANT About 24 hours after payment
+QT ONE, QT TWO, QT POWER After you pass the final evaluation phase
+QT ONE PERPS After you pass the evaluation. Passes are checked daily at about 09:00 London time.
+These times are a guide, not a guarantee. QT may also ask you to verify, or verify again, at any other time.
+Terms ref: cl. 6.2
+Who carries out KYC?
+QT Treasury Limited carries out the KYC for the whole group using Didit, an identity verification provider. You complete it through a private, QT branded link sent to your registered email.
+Terms ref: cl. 6.1
+What documents do I need?
+A valid, original, unexpired government photo ID, such as a passport, driving licence or national ID card (as offered in the flow).
+The whole document must be visible. Screenshots, photocopies and photos of screens are rejected.
+A selfie or liveness check if the flow asks for one.
+The name must match your QT Account name.
+QT may also ask for proof of address, source of funds, and confirmation of your country of residence and citizenship.
+Terms ref: cl. 6.3
+What will make my KYC fail?
+The name on your ID does not match your account, payment method or payout details.
+The document is expired, partly hidden, a copy or a screenshot.
+Someone else completes the check for you, or you share the private link.
+You use a VPN or VPS during the check.
+You are resident in, a citizen of, or accessing from a restricted country, or you are on a sanctions list.
+Suspicious behaviour is detected during the KYC process. This may lead to further review or failure.
+Terms ref: cl. 4.1 , 6.3 , 6.3A , 6.5
+My verification was declined or the link expired. What now?
+Email support ( support@qtfunded.com or support@qtperpetuals.com ). A new link is not created automatically. Do not send ID documents or selfies by support ticket, email or Discord: only upload them through the private verification link.
+Terms ref: cl. 6.3A , 6.3B
+My KYC is approved. Why is my funded account not active yet?
+Approval is one of two steps. You must also sign the Trader Agreement, which is sent by email from DigiSigner. Your funded account is issued only once both are done.
+Terms ref: cl. 6.3B , 12.1 , 12.2
+What if I never complete KYC?
+You will not be offered a Trader Agreement, you will not receive a funded account and no performance fee will be paid. Any simulated profit made before KYC and the Trader Agreement are complete is not eligible for a payout.
+Terms ref: cl. 6.4 , 12.2
+If I fail KYC on one brand, does it affect the other?
+Yes, it can. KYC is done once per person for the whole group, and QT may treat your QT Funded and QT Perps accounts as linked for KYC and termination.
+Terms ref: cl. 49.1
+How is my personal data used?
+QT Treasury controls your payment data. QT SVG controls your trading data and other personal information. The two sets are held separately. Your data may be shared within the group and with service providers such as Didit and Arca Trader, and may be transferred to Cyprus, St Vincent and the Grenadines, South Africa, the United States and other countries.
+Terms ref: cl. 28
+3. QT Funded
+QT Funded offers simulated CFD programmes on MetaTrader 5. Where a programme's figures differ from the general rules, the programme table (Schedule 2 of the Terms) wins over anything on the website or in help articles.
+3.1 Programmes at a glance
+Which QT Funded programmes can I buy?
+Four: QT ONE (one-step evaluation), QT TWO (two-step), QT POWER (two-step) and QT INSTANT (no evaluation, straight to funded).
+Terms ref: cl. 10.1
+What are the rules for each programme?
+Rule QT ONE QT TWO QT POWER QT INSTANT
+Evaluation phases 1 2 2 None
+Profit Target 6% 8% then 5% 6% then 6% Not applicable
+Daily loss limit 3% static 4% static 4% static 3% static
+Maximum loss 6% trailing 8% static 8% static 6% trailing, locked at the starting balance after a payout.
+Minimum trading days, evaluation None 4 per phase 4 per phase None
+Minimum trading days, funded 4 4 at 0.5% profit 4 4 at 1%
+Consistency requirement None None 35%, eval and funded 30%
+Buffer needed on withdrawal None None None + 3%
+Floating loss and exposure 1% maximum total floating loss at any time 1% maximum floating loss Using 75% of the daily drawdown is a hard breach 1% maximum per symbol
+Stop loss within 60 seconds No Yes No Yes
+News trading No restriction Restricted; profit forfeited No restriction No restriction
+Profit split 70% 80% 80% 100%
+Payout cycle 4 days 14 days 14 days 14 days
+Minimum performance fee request 3% None None 5% on top of the 3% buffer, so the first payout needs 8%
+Profit cap per cycle None 5% of the initial balance per cycle None None
+Inactivity limit 7 days 14 days 14 days 14 days
+Account sizes USD 5K to 100K USD 10K to 200K USD 5K to 100K USD 5K to 100K
+Platform MT5 MT5 MT5 MT5
+Leverage FX 1:30; metals and indices 1:15; crypto 1:1 FX 1:30; metals and indices 1:15; crypto 1:1 FX 1:30; metals and indices 1:15; crypto 1:1 FX 1:30; metals and indices 1:15; crypto 1:1
+Terms ref: Schedule 2
+How much does each programme cost?
+Prices are all shown in US dollars which can be found within our checkout and also on our product pages.
+Terms ref: cl. 7.3
+Is there a time limit to pass?
+It depends on the brand. QT Funded (CFD) has no time limit on any evaluation. QT Perps (QT ONE PERPS) has a 21-day time limit. On QT Funded the only limit is inactivity: if you place no trade for the programme's inactivity period, the account closes. See 3.8.
+Terms ref: cl. 11.2 , 16.1
+3.2 Evaluation stage
+How do I pass an evaluation?
+Reach the profit target for each phase, trade at least the minimum number of trading days (if your programme has one), and break no rule. For two-step programmes, you pass phase 1 and then trade a new phase 2 account.
+Terms ref: cl. 11.1 , Schedule 2
+What counts as a trading day?
+A calendar day on which you open or close at least one position. A day on which you only hold a position open, without opening or closing anything, does not count.
+Terms ref: cl. 2.1 “Trading Day”
+Is the profit target measured on balance or equity?
+The profit target is based on the starting balance of your account. Example $50,000 with a 8% target is $54,000.
+I hit the target. What happens next?
+You get an email and a dashboard notice. QT may review your trading before it issues the next phase or the Trader Agreement. For two-step programmes you receive your phase 2 account. After the final phase you receive the KYC link, then the Trader Agreement.
+Terms ref: cl. 6.2 , 11.3 , 12.1
+Can I fail an evaluation even after hitting the target?
+Yes. If the review finds high margin usage or a prohibited practice, the account fails. QT may offer a retry at its discretion.
+Terms ref: cl. 11.4
+3.3 Loss limits and drawdown
+What is the difference between the daily loss limit and the maximum loss?
+The daily loss limit caps how much you can lose in one day. The maximum loss caps how much your account can fall in total. Breaking either is a hard breach: the account fails at once and permanently.
+Terms ref: cl. 2.1 “Hard Breach”, 14.1
+Do open trades, commission and swaps count towards the limits?
+Yes. Loss limits are measured on equity, which includes floating profit and loss on open trades, commission and swaps. A trade that is open and in loss can breach the limit even if you never close it.
+Terms ref: cl. 14.1
+What does "static" mean?
+A static limit is a fixed amount based on your initial balance. On a USD 10,000 QT POWER account, the 8% static maximum loss means equity must never fall to USD 9,200 or below, however much profit you make first.
+Terms ref: Schedule 2
+What happens to my QT INSTANT maximum loss after a payout?
+After a payout on a QT INSTANT account, your maximum loss limit stops trailing and is locked at your starting balance. For example, on a USD 10,000 account the limit becomes USD 10,000 and stays there. If your equity falls to or below USD 10,000, the account fails.
+Terms ref: Schedule 2 , cl. 14.1A
+How is the daily loss limit calculated?
+The amount you can lose in a day is fixed, but the level it is measured from moves with your account.
+On QT ONE , the daily limit is 3% of your initial balance: USD 300 on a USD 10,000 account. At the start of each trading day, QT takes the higher of your previous day's closing balance or closing equity and subtracts USD 300. That gives your daily threshold , which stays fixed for the rest of the day. If your equity touches the threshold at any moment during the day, the account fails.
+Previous days higher of closing balance or closing equity (USD) Daily loss limit (USD) Daily threshold (USD)
+10,000 300 9,700
+11,000 300 10,700
+11,500 300 11,200
+Terms ref: cl. 14.1 , Schedule 2
+What does "trailing" maximum loss mean on QT ONE and QT INSTANT?
+A trailing maximum loss follows your account up as it grows. The floor starts 6% below your initial balance and rises as your account makes new highs.
+Terms ref: Schedule 2
+What is the floating loss limit?
+It caps the combined loss on your open trades at any moment, separately from the daily and maximum loss limits. The breach happens the instant the limit is exceeded, even if the trades recover afterwards. This applies to both evaluation and funded stage.
+Programme Floating loss rule Consequence
+QT ONE 1% total floating loss across all open trades Hard breach
+QT TWO 1% total floating loss Hard Breach
+QT POWER Exposure must stay below 75% of the daily loss limit (Exposure rule) Hard breach
+QT INSTANT 1% floating loss per symbol Hard breach
+Example: on a USD 10,000 QT ONE evaluation account, the 1% limit is USD 100. If you hold EURUSD at minus USD 60 and gold at minus USD 45 at the same moment, your floating loss is USD 105, and the account breaches, even if both trades close in profit later.
+Terms ref: cl. 14.3 , Schedule 2
+What is "Exposure", and what is the 75% rule?
+Exposure is, for each open trade, the larger of (a) the loss if its stop loss is hit and (b) its current floating loss, added up across all open trades. Without a stop loss, the floating loss is used. On every programme, running Exposure above 75% of your daily loss limit counts as all-or-nothing trading, which is prohibited.
+Example: QT TWO USD 10,000 account, daily limit 4% = USD 400, so 75% = USD 300. You open two trades with stops that would lose USD 180 and USD 150. Exposure is USD 330, which is above USD 300, so it is a breach.
+Terms ref: cl. 14.2 , 15.1
+3.4 Trading rules
+Do I have to use a stop loss?
+On QT TWO and QT INSTANT, yes: every position needs a stop loss within 60 seconds of opening. On QT ONE and QT POWER it is not required, but it is strongly advised, because Exposure without a stop is measured on floating loss.
+Terms ref: cl. 14.4 , Schedule 2
+Can I trade the news?
+On QT ONE, QT POWER and QT INSTANT, yes. On QT TWO, you must not open or close a position from 5 minutes before to 5 minutes after a restricted high-impact news release shown in the dashboard economic calendar. Profit from trades in that window is forfeited. A stop loss or take profit that was placed before the window and is hit inside it does not break the rule.
+Terms ref: cl. 14.5 , Schedule 2
+Is there a limit on margin use?
+Yes. Margin use is measured against your initial balance: the margin held for all your open positions, as a percentage of the initial balance of the account (USD 5,000 on a USD 10,000 account is 50%). Using 50% or more of the initial balance as margin at any time can lead to a hard breach or to restrictions, such as a longer payout cycle or extra trading days.
+Terms ref: cl. 11.4 , 14.6
+Can QT apply restrictions after I pass my evaluation?
+Yes. QT may, at its discretion, apply additional conditions to your next phase or funded account, based on the trading activity and risk identified during the review. These conditions may include a longer payout cycle, additional minimum trading days or a margin restriction. If any restrictions apply to your account, QT will email you the details.
+Terms ref: cl. 11.3 , 14.6 , 19.1
+How does the consistency rule work?
+On QT POWER (35%) and QT INSTANT (30%), your best single trading day must not make up more than that share of your total profit for the cycle when you request a payout. Missing it does not fail the account: you keep trading until the share drops.
+Example, QT POWER: you have made USD 1,000 in the cycle and your best day was USD 420. That is 42%, above 35%. You keep trading. Once total profit reaches USD 1,200 with the same best day, the share is 35% and you can request.
+Terms ref: cl. 14.7 , Schedule 2
+Can I hold trades overnight and over the weekend?
+Yes, unless the programme says otherwise. QT is not responsible for price gaps when markets reopen, and a gap that takes you through a loss limit is a breach.
+Terms ref: cl. 14.8 , 18.6
+Can I use expert advisors (EAs) or trading bots?
+Only with the Risk Team's written approval in advance. High-frequency and latency-exploiting algorithms are never approved. To apply, contact support at support@qtfunded.com . We do not state a time limit for how long approval takes.
+Terms ref: cl. 14.9
+Can I copy my own trades between my own accounts?
+Yes, however copying other traders is strictly prohibited. However, when at max allocation, which is $300K on a QT funded account, $300K on a QT Perps, or $100K on a QT Instant, you cannot trade the same instruments at max allocation.
+Terms ref: cl. 15.1
+Can I hedge?
+Holding opposite positions on the same or a closely related instrument across two or more accounts, at QT or anywhere else is prohibited. This includes a QT Funded account against a QT Perps account.
+Terms ref: cl. 15.1
+3.5 Platform, instruments, leverage and costs
+Which platform does QT Funded use?
+MetaTrader 5 (MT5), provided under the licence held by Quant Tekel (Pty) Ltd. MT5 is not available to residents of the United States, Canada or Russia.
+Terms ref: cl. 18.1 , Schedule 2 , Schedule 3
+Where does the QT Funded data feed come from?
+From a third-party liquidity provider. Prices are simulated to reflect real market conditions, including spreads, slippage and gaps. Slippage, wider spreads and gaps are part of those conditions and are not treated as errors.
+Terms ref: cl. 18.2 , 18.6
+What leverage do I get?
+The same on all four programmes:
+Asset Class Maximum Leverage
+FX 1:30
+Metal and indices 1:15
+Crypto 1:1
+Terms ref: Schedule 2
+Which instruments can I trade?
+Forex, metals, indices and crypto CFDs, as listed in your MT5 Market Watch.
+What are the trading costs?
+Commission is USD 6 per standard lot, round turn (open and close together). You also pay the spread and any overnight swap. Commission and swaps count towards your loss limits.
+Terms ref: cl. 14.1 , 14.11
+What if there is a pricing or platform error?
+If a trade is affected by a pricing error, platform fault or admin error on QT's side, QT may correct it, including by adjusting your balance or removing the affected trades. Losses from your own internet, device, VPS, software or order-entry mistakes are your responsibility. Report a suspected error to support with the account number and ticket numbers as soon as you can.
+Terms ref: cl. 18.4 , 18.6
+Which clock decides cut-offs and trading days?
+The dashboard and the trading server. These times override your device or any other clock.
+Terms ref: cl. 17.1 , 17.2
+3.6 Funded stage and Trader Agreement
+What do I need to do to get my funded account?
+Two things: pass KYC, and sign the Trader Agreement with QT SVG, which is emailed for e-signature through DigiSigner. Your funded account is issued once both are done.
+Terms ref: cl. 12.1 , 12.2
+What is the Trader Agreement?
+Your contract with Quant Tekel LLC (QT SVG) for the funded stage. It includes these Terms. If the two ever conflict, the Trader Agreement wins for the funded stage.
+Terms ref: cl. 1.3
+I traded on my account before signing. Does that profit count?
+No. Simulated profit made before KYC and the Trader Agreement are both complete is not eligible for a performance fee.
+Terms ref: cl. 6.4 , 12.2
+Is the funded account real money?
+No. It is a simulated account, like the evaluation. QT may reset the balance to the starting balance after each performance fee payment.
+Terms ref: cl. 12.3
+How does QT INSTANT work?
+There is no evaluation. About 24 hours after payment, you receive your KYC link. Once KYC is approved and the Trader Agreement is signed, your funded account is issued. QT INSTANT pays a 100% profit split, but you must build a 3% buffer before your first payout. See 3.7.
+Terms ref: cl. 6.2 , 10.1 , Schedule 2
+3.7 Performance fees (payouts)
+When can I request my first payout?
+When your payout cycle has passed and you meet your programme's minimum requirements:
+Programme Payout cycle Minimum trading days in the cycle Minimum request Profit split
+QT ONE 4 days 4 3% of initial balance 70%
+QT TWO 14 days 4 days of at least +0.5% None 80%
+QT POWER 14 days 4 None 80%
+QT INSTANT 14 days 4 days of at least +1% 5%, after a 3% buffer 100%
+Terms ref: cl. 13.1 , Schedule 2
+How is my payout calculated?
+Your profit split multiplied by the closed simulated profit on the funded account at the time of the request, less any deductions the Terms allow.
+Example, QT ONE USD 10,000: closed profit is USD 500 (5%), above the 3% minimum. Payout = 70% × USD 500 = USD 350.
+Terms ref: cl. 13.2
+How does the QT INSTANT buffer work?
+Before your first payout, you need 8% profit: 5% you can withdraw, plus a 3% buffer that stays in the account.
+Example, USD 10,000 QT INSTANT: your balance reaches USD 10,800. You request USD 500 (5%) at 100% split.
+Terms ref: Schedule 2
+Do I need to close my trades before requesting?
+The payout is based on closed profit, so open trades are not included.
+Terms ref: cl. 13.2
+How long does review and payment take?
+QT reviews every funded account before approving a payout. Once approved, payment is normally sent within 1 business day. Requests made outside business hours are treated as made at the start of the next business day. These times are targets, not guarantees.
+Terms ref: cl. 13.3 , 13.4 , 19.1
+How am I paid?
+By QT Treasury, on behalf of QT SVG, in cryptocurrency.
+Terms ref: cl. 13.4
+When can I request again?
+After the next payout cycle has passed and you again meet the minimum requirements.
+Terms ref: cl. 13.5
+Can my payout be denied?
+Only where the Risk Team reasonably finds that your trading broke the Terms or the programme rules. If a request is denied, in whole or in part, QT will tell you in writing which rule was broken and which trades are affected.
+Terms ref: cl. 13.6 , 15.3
+Will I need a risk interview before I am paid?
+Possibly. The Risk Team may ask you to join a video call, explain your strategy or send more information. QT aims to schedule any interview within one calendar month. If you do not reply within 10 business days, the review may be finished on the information available.
+Terms ref: cl. 19.2 , 19.3
+Do I pay tax on payouts?
+You are responsible for your own tax and for reporting payouts where you live. QT does not withhold tax.
+Terms ref: cl. 13.7
+3.8 Account limits and inactivity
+How many accounts can I hold?
+Any number of evaluation accounts. Funded accounts across all QT Funded programmes can total up to USD 300,000 in starting balance, of which no more than USD 100,000 may be QT INSTANT. This limit is separate from the QT Perps limit.
+Example: you hold a USD 100K QT TWO and a USD 100K QT POWER funded account. You can add up to USD 100K more, for example a USD 100K QT INSTANT.
+Terms ref: cl. 14.10
+Can I trade the same instrument on more than one funded account?
+Not at the maximum allocation limits, on either brand. You are not permitted to trade the same instrument across multiple funded accounts at the same time when you are at the USD 300,000 QT Funded allocation limit, at the USD 100,000 QT INSTANT allocation limit, or at the USD 300,000 QT Perps allocation limit. The limits are counted separately for each brand, so funded accounts at QT Funded and QT Perps are not added together. Below those limits, this restriction does not apply, but the rules on group and coordinated trading still do.
+What happens if I stop trading for a while?
+If no trade is placed on an account for the programme's inactivity period, the account closes as a hard breach.
+Programme Inactivity limit
+QT ONE 7 consecutive calendar days
+QT TWO, QT POWER, QT INSTANT 14 consecutive calendar days
+Terms ref: cl. 16.1 , Schedule 2
+4. QT Perps
+QT Perps (QT Perpetuals) offers a simulated perpetual futures programme on the Arca Trader platform, priced from Hyperliquid market data. Part F and Schedule 4 of the Terms apply only to QT Perps and win over the general rules where they differ.
+4.1 What QT Perps is
+What is QT Perps in one sentence?
+You pay a fee, trade a simulated perpetual futures account on Arca Trader at prices taken from Hyperliquid, and if you pass and keep to the rules, QT pays you 80% of your simulated profit in crypto.
+Terms ref: cl. 39 , 47
+Are my orders sent to Hyperliquid?
+No. Every order is filled inside Arca Trader's simulated environment. Nothing is sent to Hyperliquid or any other exchange, blockchain or venue, and nothing is settled on-chain for you. Hyperliquid is only the source of prices.
+Terms ref: Important notices , cl. 39.2 , 40.2
+Do I need a crypto wallet or to deposit crypto?
+No. You do not deposit anything and QT does not hold money or crypto for you. No wallet is created for you. You only need your own wallet address when you request a payout.
+Terms ref: cl. 39.4 , 47.6
+Do I own the coins or shares I trade?
+No. Every instrument is a simulated perpetual. You have no right to any crypto asset, share, index or commodity behind it.
+Terms ref: cl. 2.1 "Perpetual", 39.3
+What is a perpetual future?
+A futures contract with no expiry date. Its price is kept close to the underlying market by funding payments exchanged between longs and shorts every hour. See 4.5.
+Terms ref: cl. 2.1 , 44.2
+Is QT Perps a crypto exchange or broker?
+No. QT Perps is not a broker, exchange, custodian or crypto-asset service provider, and it does not give you access to live perpetual futures trading. The FSCA licence held by Quant Tekel (Pty) Ltd does not cover QT Perps.
+Terms ref: Important notices , cl. 1.1
+Who is Arca Trader?
+Arca Trader is the third-party web trading platform that hosts QT Perps accounts. Neither Arca Trader nor Hyperliquid is a QT company or a party to your contract.
+Terms ref: cl. 2.1 , 27.4
+4.2 The QT ONE PERPS programme
+What are the QT ONE PERPS rules?
+Rule QT ONE PERPS
+Evaluation phases 1
+Profit target 8% of initial balance
+Daily loss limit None
+Maximum drawdown 3% of initial balance, trailing your highest equity in real time; stops rising at the initial balance; locks at the initial balance on your first payout request
+Minimum trading days, evaluation 3
+Trading days before each payout request 3
+Consistency rule (funded) Best day no more than 40% of total profit
+Profit split 80%
+Minimum payout request 1% of initial balance
+Maximum payout request 5% of initial balance
+Payout processing Same day, within GMT business hours
+Paid in Cryptocurrency
+Trading fee 0.05% of notional to open, 0.05% to close
+Funding payments Every hour, at the Hyperliquid rate
+Inactivity limit 7 days
+Platform Arca Trader
+Account Sizes USD 5K to 150K
+Time limit 21 Days
+Terms ref: cl. 10.3 , Schedule 4
+Is "no daily loss limit" really true?
+Yes, there is no separate daily limit. But the single 3% maximum drawdown applies at every moment, so one bad day can still end the account. On QT Perps, the 3% maximum drawdown is the rule that matters most.
+Terms ref: cl. 45.1
+Can I hold more than one QT Perps account?
+Yes. You can hold any number of evaluation accounts. Funded QT Perps accounts can total up to USD 300,000 in starting balance, separate from your QT Funded limit. At that limit you are not permitted to trade the same instrument across multiple funded QT Perps accounts at the same time.
+Terms ref: cl. 14.10 , 46.3
+4.3 Markets, prices and trading hours
+Which markets can I trade?
+Simulated perpetuals on crypto, stocks, indices and commodities, as listed on the Arca Trader platform. QT may add or remove markets on notice.
+Where do prices come from?
+From Hyperliquid market data. QT may also use other data sources to check it. The mark price, which values your open positions and is used for drawdown and liquidation, is derived from Hyperliquid data.
+Terms ref: cl. 2.1 "Mark Price", 40.1
+Who sets the prices on stock, index and commodity markets?
+Many of these Hyperliquid markets are created and priced by third parties, not by Hyperliquid. Those third parties can set their own reference prices, and can pause, halt or settle a market. If that happens, QT may suspend the matching QT Perps market and close open positions at the last available price or the settlement price.
+Terms ref: cl. 40.4
+When can I trade?
+Most markets are open 24 hours a day, 7 days a week, including weekends. Some stock, index and commodity markets follow their own schedule and can pause. QT may also pause trading for maintenance. A QT Perps day runs from 00:00:00 to 23:59:59 GMT, every day including weekends.
+Terms ref: cl. 2.1 "Trading Day", 41
+What happens to my positions over a weekend or market pause?
+They stay open and keep paying or receiving funding. QT is not responsible for price moves, gaps or breaches that happen while you hold through a pause, a weekend or thin liquidity.
+Terms ref: cl. 41.3, 48.1
+Does my fill price always match the screen?
+Not always. Fills are simulated from Hyperliquid data. If a fill could not realistically have been achieved in Hyperliquid's real order book, because of its size, the liquidity at the time or the speed, QT may void the trade and its profit.
+Terms ref: cl. 40.5
+4.4 Leverage, margin and liquidation
+What leverage can I use?
+It varies by market and is shown on the Arca Trader platform. The leverage shown when you open a position is the one that applies to it. QT may change maximum leverage on notice, and in extreme conditions may cut it at once, including on open positions.
+Terms ref: cl. 42.1, 42.2
+How much can the market move before my drawdown is gone?
+Not much. Your drawdown is 3% of the initial balance. If you use your whole balance at a given leverage, the adverse price move that uses up all 3% is roughly 3% divided by the leverage, before fees and funding:
+Leverage used on full balance Price move that uses the full 3% drawdown
+1x 3.00%
+3x 1.00%
+5x 0.60%
+10x 0.30%
+12x 0.25%
+Size your positions so that a normal move against you cannot reach the floor.
+Terms ref: Important notices, cl. 42.3
+What is a liquidation?
+If the margin supporting an open position falls below what Arca Trader needs to keep it open, the platform closes it automatically. The loss, and any fee on it, counts towards your profit and loss and the drawdown.
+Terms ref: cl. 43.1 , 43.2
+Does a liquidation fail my account?
+Not on its own. The account fails only if your equity reaches the drawdown floor. In practice, a large liquidation often takes equity through the floor.
+Terms ref: cl. 43.3
+4.5 Trading fees and funding payments
+What does it cost to trade?
+A trading fee of 0.05% of the position's notional value when you open, and again when you close, including closes by stop loss, take profit or liquidation
+Example: you open a USD 50,000 notional BTC position (USD 10,000 account at 5x). Opening costs USD 25 and closing costs USD 25, so the round trip costs USD 50, which is 0.5% of the account.
+Terms ref: cl. 44.1
+What are funding payments?
+An amount paid or received every hour on each open position, at the funding rate of the matching Hyperliquid market. When the rate is positive, longs pay and shorts receive. When it is negative, shorts pay and longs receive. Hyperliquid sets the rate, and it changes every hour and differs by market.
+Terms ref: cl. 44.2
+Is funding a fee charged by QT?
+No. It is the market's funding rate, which can be a cost or a credit depending on your side. QT does not set it.
+Terms ref: cl. 44.2
+Do fees and funding count towards my target and drawdown?
+Yes. Both count towards profit and loss, the profit target and the maximum drawdown.
+Terms ref: cl. 44.3
+4.6 Maximum drawdown, explained with examples
+How does the QT Perps drawdown work?
+Your account has a floor . If your equity touches the floor at any moment, the account fails. The floor works like this:
+It starts 3% of the initial balance below the initial balance. On USD 10,000, it starts at USD 9,700.
+It follows your highest equity in real time. Equity is your balance plus unrealised profit or loss on open positions, after fees and funding.
+Each time equity makes a new high, the floor moves up straight away, so it stays 3% of the initial balance below that high. It does not wait for the end of the day.
+It never moves down . If you give profit back, the floor stays where it got to.
+It stops rising at the initial balance . Once it reaches USD 10,000 on a USD 10,000 account, it stays there.
+When you make your first payout request, the floor is set at the initial balance, if it is not there already, and stays there for the life of the account.
+Terms ref: cl. 45.1 to 45.5
+Can you show me the floor moving, step by step?
+USD 10,000 account, drawdown USD 300:
+Moment What happens Equity (USD) Highest equity so far (USD) Floor (USD)
+Start Account issued 10,000 10,000 9,700
+Day 1, 10:00 GMT BTC long is up, position still open 10,220 10,220 9,920
+Day 1, 14:00 GMT Price falls back, still open 10,050 10,220 9,920 (does not move down)
+Day 1, 23:59 GMT Day ends 10,050 10,220 9,920 (nothing changes at day end)
+Day 2, 09:00 GMT New high on an ETH short 10,300 10,300 10,000 (has reached the initial balance)
+Day 3 Equity rises further 10,650 10,650 10,000 (stops rising)
+Day 4 Losing trade takes equity to 10,000 10,000 10,650 10,000: hard breach, account fails
+Terms ref: cl. 45.2 , 45.3 , 45.5
+Does unrealised profit move my floor up?
+Yes. The floor follows equity, not closed balance. If an open trade shows a profit, the floor rises with it, even if you never close the trade. If that profit then disappears, the floor stays at its higher level. This is the most common reason traders are surprised by a breach.
+Terms ref: cl. 45.2
+Is the 3% based on my initial balance or current balance?
+Your initial balance. On USD 10,000 the gap between your highest equity and the floor is always USD 300, however large the account grows, until the floor reaches the initial balance.
+Terms ref: cl. 45.1 , 45.2
+Where can I see my floor?
+All challenge and funded data can be found within the QT Perp Dashboard.
+4.7 Evaluation stage
+How do I pass the QT Perps evaluation?
+Reach 8% profit on the initial balance (USD 800 on USD 10,000), trade on at least 3 trading days, and keep your equity above the floor throughout. There is one phase.
+Terms ref: cl. 46.1
+Is there a consistency rule in the evaluation?
+No. The 40% rule applies only to payout requests at the funded stage.
+Terms ref: cl. 47.2 , Schedule 4
+Is there a time limit?
+Yes. There is a 21 day time limit. Also, if you place no trade for 7 consecutive calendar days, the account closes as a hard breach.
+Terms ref: cl. 16.1 , 46.2
+I passed. What happens next?
+Passes are checked daily at about 09:00 London time, and some are confirmed by staff. You then receive a KYC link by email. After KYC is approved, you sign the Trader Agreement through DigiSigner and receive your funded account.
+Terms ref: cl. 6.2 , 12.1
+4.8 Funded stage and payouts
+When can I request a payout?
+When all three conditions are met:
+You have traded on at least 3 trading days since the account started or since your last request.
+Your simulated profit is at least 1% of the initial balance (USD 100 on USD 10,000).
+Your best trading day is no more than 40% of your total simulated profit at the time of the request.
+Terms ref: cl. 47.2
+How does the 40% consistency rule work?
+Divide your best day's profit by your total profit. If the result is above 40%, you cannot request yet, but the account does not fail. Keep trading until the share falls.
+Example: your total profit is USD 400 and your best day was USD 220. That is 55%. You keep trading. Once total profit reaches USD 550 with the same best day, the share is exactly 40% and you can request.
+Terms ref: cl. 47.2 (c), 47.3
+How much can I withdraw?
+Between 1% and 5% of the initial balance per request. You receive 80% of the profit requested.
+Terms ref: cl. 47.1 , 47.4
+What is the payout lock?
+When you make your first payout request, your floor is fixed at the initial balance for the rest of the account's life. From then on, your equity must stay above the initial balance at all times. Any loss, fee, funding payment or payout deduction that takes equity to or below the initial balance fails the account.
+Terms ref: cl. 45.4
+Why do I need to leave profit in the account when I request a payout?
+Because the amount you request is deducted from your balance, and the floor is locked at the initial balance. If the deduction leaves equity at or below the floor, the account fails immediately. Choosing an amount that leaves room for your next trades is your responsibility.
+USD 10,000 funded account, balance USD 10,500, no open positions Request Balance after Room above the USD 10,000 floor Result
+Option A USD 500 (the maximum) 10,000 USD 0 Hard breach, account fails
+Option B USD 300 10,200 USD 200 Account continues
+Option C USD 100 (the minimum) 10,400 USD 400 Account continues with more room
+Terms ref: cl. 45.4 , 47.5
+How fast are payouts?
+Review and payment happen the same day, within GMT business hours. A request made outside those hours is treated as made at the start of the next business day.
+Terms ref: cl. 13.3 , Schedule 4
+How am I paid?
+In cryptocurrency, to a wallet address you own and control. You must give the correct address on the correct network. Blockchain transfers cannot be reversed, and QT is not responsible for a payment sent to an address or network you gave in error. Network fees are yours.
+Terms ref: cl. 47.6
+Does my account reset after a payout?
+No. On QT Perps the payout is deducted from your balance and the floor stays locked at the initial balance, as shown above.
+Terms ref: cl. 45.4 , 47.5
+4.9 Perps-specific prohibited practices
+What is not allowed on QT Perps?
+All the practices in section 6.1 apply. These are specific to QT Perps:
+Opening or holding positions mainly to collect funding payments.
+Trading on stale, halted or paused market data.
+Trading around the halt, settlement or oracle update of a Hyperliquid market.
+Opening positions too large to have been filled at the displayed price in Hyperliquid's real order book.
+Arbitrage between a QT Perps account and Hyperliquid or any other venue.
+Arbitrage or opposite positions between a QT Perps account and a QT Funded account.
+Terms ref: cl. 15.1 , 40.5
+Can I use bots or the API on Arca Trader?
+No. Bots and API trading are not allowed on QT Perps at present. This may change in future, and any change will be published here.
+Terms ref: cl. 14.9
+Are my QT Funded and QT Perps accounts linked?
+Yes, for KYC, account limits, prohibited practices, risk reviews and termination. A serious breach on one brand can close your accounts on the other.
+Terms ref: cl. 49.1
+5. Payments, refunds and chargebacks
+These rules are the same for QT Funded and QT Perps.
+5.1 Paying for a programme
+How can I pay?
+The methods shown at checkout. Currently these are Visa, Mastercard, American Express, PayPal, cryptocurrency and local payment methods in some regions. QT may add or remove methods at any time.
+Terms ref: cl. 7.2
+Who receives my payment?
+QT Treasury Limited (Cyprus). Card and other payments are processed by Paysagi (Odeonpay ALE S.R.L.), which settles the payment as Merchant of Record. Paysagi's own terms of use are shown during payment.
+Terms ref: cl. 1.6 , 7.1
+Which currency am I charged in?
+US dollars. Your bank or card provider may add a currency conversion fee if your card is in another currency.
+Terms ref: cl. 7.3
+Do I pay before or after KYC?
+Before. You pay at checkout. KYC and the Trader Agreement come later, at the funded stage.
+Terms ref: Important notices , cl. 7.1
+Can I pay with a card in someone else's name?
+No. The name on your account, your ID, your payment method and your payout details must all belong to the same person. A mismatch will stop you from getting a funded account or a payout.
+Terms ref: cl. 6.5
+How do discount codes work?
+Each code has its own terms. Codes cannot be combined unless stated and have no cash value.
+Terms ref: cl. 7.3 , 22.1
+5.2 Refunds
+Can I get a refund?
+No. All payments are final. The service starts as soon as you buy, so programme fees are not refundable. This does not remove any refund right you have under mandatory consumer law in your country.
+Terms ref: cl. 8.1 , 8.2 , 8.5
+I failed my evaluation, broke a rule or had internet problems. Can I get a refund?
+No. Failing an evaluation, breaking a rule, or technical problems on your side do not make the fee refundable.
+Terms ref: cl. 8.3
+I closed my QT Account. Do I get money back?
+No. Closing your account does not entitle you to a refund.
+Terms ref: cl. 29.1
+What happens if I raise a chargeback or payment dispute?
+A chargeback or payment dispute on a programme fee ends your current and future services with QT. You lose your trading accounts, any simulated profit and any pending payout, and QT may refuse to serve you again. Contact support first: most payment issues can be solved directly.
+Terms ref: cl. 8.4
+Does a chargeback on one brand affect the other?
+Yes. You have one QT Account for both brands, and QT may treat your accounts as linked for termination.
+Terms ref: cl. 5.1 , 49.1
+6. Rules, breaches, reviews and support
+6.1 Prohibited trading practices (both brands)
+Why are some strategies banned?
+QT's programmes look for traders whose results could be repeated in real markets. Any strategy that profits from the account being simulated, or that could not work in real conditions, is banned at every stage of every programme.
+Terms ref: cl. 15.1
+What exactly is prohibited?
+Practice What it means Example
+Latency exploitation Profiting from delays or errors in price feeds, including stale or off-market prices Buying on a price that has already moved elsewhere
+Tick scalping Opening and closing positions within 120 seconds of execution. This includes manually executed trades, automated trading, partial closures and repeated short duration transactions, whether the trade makes a profit or loss. Opening a position and closing it 90 seconds later, then repeating this several times in a row.
+Trading without stop loss Repeatedly leaving trades open without an active stop loss order, including by removing a stop loss while a trade is still open and leaving it unprotected. A pattern of trading without stop loss protection may result in an account breach. A trader closes most of their trades without ever placing a stop loss order on them
+Arbitrage Latency, swap or cross-account arbitrage, including QT Funded against QT Perps, or QT Perps against Hyperliquid Long BTC on a QT Funded account, short BTC on a QT Perps account
+High-frequency trading Trading at a speed or volume not possible in real markets, order spamming, server flooding Hundreds of orders a minute from a script
+Reverse or cross-account hedging Opposite positions on the same or a closely related instrument across two or more accounts, at QT or elsewhere, for more than 2 minutes or on more than 3 occasions. This includes QT perps against QT funded. Long gold on one account, short gold on another for 10 minutes
+Group or coordinated trading Trading in coordination with others, or placing the same trades as another trader at the same time, including signal services, copy trading and shared EAs A Telegram group all entering the same trade at once
+All-or-nothing trading Risking all or most of the loss limit on one position or idea, trading through big events without risk controls, or Exposure above 75% of the daily loss limit Putting the whole drawdown on one news trade
+One-sided betting and position stacking Repeatedly piling risk in one direction on the same or related instruments, to build exposure bigger than the rules allow in a single position Opening three same-direction trades on correlated indices
+Account sharing or third-party management Someone else trading your account, or you trading someone else's Paying a "passing service"
+Sharing an IP address Logging in or trading from the same IP address as another trader's profile or trading account may be treated as an indication of account sharing, third-party management or coordinated trading. QT may review the accounts and treat the activity as a prohibited practice, which can be a hard breach. If you share a network with someone else, for example in the same household or workplace, tell support in advance. Two traders with separate profiles logging in and placing similar trades from the same IP address.
+Exploiting errors Taking advantage of any pricing, platform or admin error Holding a trade opened on a wrong price spike
+Exploiting perpetuals mechanics (QT Perps) Funding farming, trading stale or paused data, trading around halts or oracle updates, or fills too large for Hyperliquid's real book Holding a large position only to collect funding
+Terms ref: cl. 15.1
+What happens if QT finds a prohibited practice?
+QT may remove the affected trades and their profit from your payout, close the account as a hard breach, close all linked accounts, and refuse further service. QT will tell you in writing which practice it found and which trades are affected.
+Terms ref: cl. 15.2
+6.2 Hard and soft breaches
+What is the difference between a hard breach and a soft breach?
+A hard breach fails the account immediately and permanently. A soft breach has a stated consequence, such as closing the offending trades, but the account keeps running.
+Terms ref: cl. 2.1
+Which breaches are hard and which are soft?
+Breach Type
+Daily loss limit (QT Funded) Hard
+Maximum loss or drawdown (both brands) Hard
+Floating loss limit Hard
+Exposure above 75% of daily limit Hard
+Margin use of 50% or more of the initial balance Hard breach or restrictions
+Inactivity Hard
+Payout deduction to or below the locked floor (QT Perps) Hard
+Prohibited practice Can be hard, at QT's assessment
+News window trade (QT TWO) Profit forfeited
+Stop loss not set within 60 seconds (QT TWO, QT INSTANT) Hard Breach
+Consistency rule not met Not a breach: keep trading
+Exceeding time limit of challenge Hard Breach
+Terms ref: cl. 14 , 15.2 , 16.1 , 45 , 47.5 , Schedule 2
+My account failed. How do I find out why?
+You are told by email and on your dashboard.
+6.3 Risk reviews and interviews
+When does QT review my account?
+The Risk Team can review any account at any time, and reviews every funded account before approving a payout.
+Terms ref: cl. 19.1
+What happens in a risk interview?
+The Risk Team may ask you to join a video call, explain your strategy or send more information. QT aims to schedule any interview within one calendar month. Calls may be recorded, and you will be told at the start.
+Terms ref: cl. 19.2 , 19.3 , 35.3
+What if I miss the interview request?
+If you do not respond within 10 business days, QT may finish the review using the information it has. Check your email, including spam, regularly.
+Terms ref: cl. 19.2 , 35.2
+6.4 Rule changes
+Can QT change the rules after I buy?
+Yes. From time to time, to respond to changes in market conditions or to combat abuse, QT may change the Terms and programme rules at its discretion, and changes may apply to accounts you already hold. Refunds are not applicable to rule changes. QT Perps markets, trading fees and trading hours can change on notice on the website or dashboard.
+Terms ref: cl. 3.2 , 3.3 , 50.1
+6.5 Support and complaints
+How do I contact support?
+Brand Email
+QT Funded support@qtfunded.com
+QT Perps support@qtperpetuals.com
+Terms ref: cl. 37
+What are the community rules on Discord and social channels?
+No abuse, threats, harassment, discrimination, spamming behaviour or impersonation, towards traders or staff. You must also not engage in public disparagement of QT, conduct intended to cause harm to the business, provocative or inflammatory language, or similar behaviour.
+Terms ref: cl. 24.1
+6.6 Promotions, giveaways and reward accounts
+What are giveaway accounts and reward accounts?
+A giveaway account is a free account won in a QT competition or giveaway. A reward account is earned by collecting points for completing tasks. Both follow all normal rules, plus two extra conditions:
+Post at least three public social media posts tagging QT in phase 1, three in phase 2 and three after becoming funded. Each post must stay public for at least 30 days.
+A 30-day payout cycle. No payout is made until the posting condition for that phase is met.
+Terms ref: cl. 22.2 , 22.3
+6.7 Affiliates
+How do I become a QT affiliate?
+Log in to your dashboard and create an affiliate code or link. Commission is paid only after you complete KYC, only on purchases QT has verified, and at the rate QT confirms to you. Figures on the dashboard are estimates.
+Terms ref: cl. 23.1 to 23.3
+Does a trading breach affect my affiliate commission?
+No, a normal breach (such as hitting a drawdown limit) affects only that trading account. But a serious breach (group trading, account sharing, hedging against QT, chargebacks, copyright infringement, false disparagement, or any prohibited practice) can lead to a ban, and any unpaid commission is then forfeited.
+Terms ref: cl. 23.5 , 23.6
+6.8 QT Capital
+What is QT Capital?
+An invitation-only programme run by QT SVG for selected traders, under a separate agreement. All QT Capital accounts are simulated. Pay, tiers and progression are set by QT and are not guaranteed. Joining means closing your existing QT Funded accounts, and you cannot buy more QT Funded programmes while you are in it.
+Terms ref: cl. 21
+7. Glossary
+Term Meaning Brand
+Arca Trader The third-party web platform that hosts QT Perps accounts QT Perps
+Balance Account value from closed trades only Both
+Consistency rule Your best day may not exceed a set share of total profit when you request a payout (QT POWER 35%, QT INSTANT 30%, QT Perps 40%) Both
+Daily loss limit The most you can lose in one day before the account fails QT Funded
+Drawdown floor The equity level at which a QT Perps account fails QT Perps
+Equity Balance plus unrealised profit or loss on open positions, after fees, commission, swaps and funding Both
+Evaluation The stage where you must hit the profit target without breaking a rule Both
+Exposure For each open trade, the larger of the loss at its stop loss or its current floating loss, added up QT Funded
+Floating loss Unrealised loss on open trades Both
+Funded account A simulated account issued after KYC and the Trader Agreement, on which payouts can be earned Both
+Funding payment The hourly amount paid or received on an open perpetual position, at the Hyperliquid funding rate QT Perps
+Hard breach A rule break that fails the account immediately and permanently Both
+Hyperliquid The perpetual futures exchange used only as QT Perps' price source; your orders are not sent there QT Perps
+Initial balance The starting balance of the account you bought, such as USD 10,000 Both
+KYC Identity verification and checks, done by QT Treasury through Didit Both
+Leverage Position size relative to account balance; it magnifies gains and losses Both
+Liquidation Automatic closure of a QT Perps position when its margin runs out QT Perps
+Mark price The Hyperliquid-derived price used to value positions, drawdown and liquidation QT Perps
+Maximum loss / maximum drawdown The total loss limit for the account Both
+Notional The full value of a position: size multiplied by price Both
+Payout cycle The time that must pass between payout requests Both
+Payout lock On QT Perps, the floor fixed at the initial balance from your first payout request onwards QT Perps
+Performance fee The real-money payout QT pays you, as your profit split of simulated profit Both
+Profit split The share of simulated profit paid to you Both
+Soft breach A rule break with a stated consequence that does not fail the account Both
+Static A limit fixed from the initial balance QT Funded
+Trader Agreement Your contract with QT SVG for the funded stage, signed through DigiSigner Both
+Trading day A day on which you open or close at least one position Both
+Trailing A limit that moves up as your account makes new highs Both
+Terms ref: cl. 2.1
 $17,000,000+ paid to traders so far.
 Get funded
-Read the FAQs
+Read the terms
 QT FUNDED
 All accounts use simulated capital.
 Trustpilot Discord YouTube Instagram X

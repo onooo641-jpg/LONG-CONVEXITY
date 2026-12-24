@@ -1,4 +1,4 @@
-Terms of Service · QT Funded
+Terms and Conditions · QT Funded
 Skip to content
 QT FUNDED
 Products
@@ -47,431 +47,400 @@ FAQs
 Company
 Get funded
 Legal
-Terms of Service.
-Last Updated February 19, 2026
-Part I: Agreement & General Terms
-Agreements to Our Legal Terms
-We are Quant Tekel LLC Limited (“Company”, “we”, “us”, or “our”), a company registered in St. Vincent & the Grenadines at EuroHouse, Richmond Hill Road.
-We operate the website / (the “Site”), as well as any other related products and services that refer or link to these legal terms (the “Legal Terms”) (collectively, the “Services”).
-You can contact us by phone at (+27) 012 881 0816, by email at support@qtfunded.com , or by mail to EuroHouse, Richmond Hill Road, Kingstown – St. Vincent & the Grenadines.
-NOTICE
-Please be aware that all accounts offered to our clients are demo accounts with simulated funds, and all trading activities occur within a simulated environment.
-IMPORTANT INVESTMENT DISCLAIMER
-None of the Services provided to you by the Provider can be considered investment services in accordance with applicable laws. The Provider does not give or provide to you any guidance, instructions, or information about how or in which manner you should perform transactions when using the Services or otherwise, or any other similar information about the investment tools traded, nor does the Provider accept any such guidance, instructions, or information from you. None of the Services constitute investment advice or recommendations. No employees, staff, or representatives of the Provider are authorized to provide investment advice or recommendations.
-ALL PAYMENTS ARE FINAL AND FOR EVALUATION PURPOSES ONLY
-The registration fees are paid to allow you to access the Quant Tekel platform, models and services. The Customer is not entitled to a refund of the registration fees as the service is directly delivered after purchase. No refund applies to the service that Quant Tekel offers.
-Our Services
-These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity (“you”), and the Company, concerning your access to and use of the Services.
-You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms.
-The Services are only intended for persons over the age of 18 residing in the country for which the Services are available. By registering on the Website, you confirm that you are over 18 years of age.
-Any new features or tools which are added to the current store (under provided accounts section) shall also be subject to the Terms of Service. We reserve the right to update, change or replace any part of these Terms of Service by posting updates and/or changes to our website.
-Intellectual Property Rights
-We are the owner or the licensee of all intellectual property rights in our Services, including all source code, databases, functionality, software, website designs, audio, video, text, photographs, and graphics in the Services (collectively, the “Content”), as well as the trademarks, service marks, and logos contained therein (the “Marks”).
-Your Use of Our Services
-Subject to your compliance with these Legal Terms, including the “PROHIBITED ACTIVITIES” section below, we grant you a non-exclusive, non-transferable, revocable licence to access the Services and download or print a copy of any portion of the Content to which you have properly gained access solely for your personal, non-commercial use.
-Client Account Activity and KYC Verification Policy
-Upon request by the Company, you may be required to complete our onboarding process, which includes due diligence and client verification procedures. This process involves collecting identification documents, including non-public personal information for you (if applicable).
-You acknowledge that the Company shall accept you as a User only after you satisfactorily clear all the verifications required by us, including any required under the anti-money laundering and combatting financing of terrorism (“AML/CFT”) laws, conducted by the Company’s third-party AML/KYC service providers.
-Any client of the Company who has not completed the most recent and up-to-date Know Your Customer (KYC) verification shall not be deemed to possess an active account with the Company. Consequently, any trades executed or profits accrued by such a client shall be considered invalid and unenforceable.
-The Company may, at any time, refuse, restrict or limit the service made available to a User or decide to terminate this Agreement and close an Account, if a User is found to have provided incorrect, incomplete, inaccurate, or false information.
-Your Submissions
-By directly sending us any question, comment, suggestion, idea, feedback, or other information about the Services (“Submissions”), you agree to assign to us all intellectual property rights in such Submission.
-User Representations
-By using the Services, you represent and warrant that:
-(1) all registration information you submit will be true, accurate, current, and complete;
-(2) you will maintain the accuracy of such information;
-(3) you have the legal capacity and agree to comply with these Legal Terms;
-(4) you are not under the age of 18;
-(5) you will not access the Services through automated means;
-(6) you will not use the Services for any illegal or unauthorised purpose.
-User Registration
-You may be required to register to use the Services. You agree to keep your password confidential and will be responsible for all use of your account and password. One registration per person is permitted.
-Purchase and Payment
-We accept the following forms of payment: Visa, Mastercard, American Express, PayPal, and Cryptocurrency.
-You agree to provide current, complete, and accurate purchase and account information for all purchases made via the Services.
-Cancellation
-All purchases are non-refundable. You can cancel your subscription at any time by logging into your account. Your cancellation will take effect at the end of the current paid term.
-Prohibited Activities
-As a user of the Services, you agree not to:
-Systematically retrieve data or other content from the Services
-Trick, defraud, or mislead us and other users
-Circumvent security-related features of the Services
-Use any information obtained from the Services to harass, abuse, or harm another person
-Upload or transmit viruses or other malicious material
-Engage in any automated use of the system
-Traders associated with proprietary trading firms, including their owners and employees, are strictly prohibited from engaging in trading activities with Quant Tekel LLC
-Registering with multiple e-mail addresses
-User Generated Contributions
-The Services does not offer users to submit or post content.
-Contribution Licence
-You and Services agree that we may access, store, process, and use any information and personal data that you provide following the terms of the Privacy Policy.
-Services Management
-We reserve the right to monitor the Services for violations of these Legal Terms and take appropriate legal action against anyone who violates the law or these Legal Terms.
-Privacy Policy
-We care about data privacy and security. By using the Services, you agree to be bound by our Privacy Policy.
-Part II: General Trading Rules
-The following rules apply to all QT | FUNDED programmes unless otherwise stated. By participating in any evaluation or funded programme, you agree to comply with these Terms at all times.
-1.1 Exposure
-Definition
-Exposure represents the maximum potential loss across all open positions at any given time.
-Exposure is calculated using the greater of:
-The maximum potential loss to the position’s stop-loss level; or
-The current floating (unrealised) loss.
-Your total account exposure is the combined exposure across all open positions.
-Exposure Calculation
-Exposure Per Trade — The greater of:
-Maximum Stop-Loss Risk; or
-Current Floating Loss.
-Total Exposure — The sum of the exposure across all open positions.
-IMPORTANT INFORMATION
-If no stop loss has been placed, or if the current floating loss exceeds the predefined stop-loss risk, exposure will automatically be calculated using the current floating loss. Failure to implement appropriate stop-loss protection may also constitute a breach of the All-or-Nothing Trading Rule.
-1.2 High-Impact News Trading
-High-impact economic announcements may create exceptional market volatility, widened spreads, increased slippage and unpredictable market conditions.
-To encourage disciplined trading and effective risk management, trading activity is restricted during designated high-impact news events.
-Restricted Trading Window
-Trading is prohibited during the following period:
-Five (5) minutes before a restricted news event.
-Five (5) minutes after a restricted news event.
-This creates a total restricted trading window of ten (10) minutes surrounding the scheduled announcement.
-During the Restricted Window
-The following actions are not permitted:
-Opening new market positions.
-Closing existing market positions.
-The following actions remain permitted:
-Modifying stop-loss orders.
-Modifying take-profit orders.
-Cancelling pending orders.
-1.3 Floating Loss Rule
-The Floating Loss Rule is designed to ensure traders maintain disciplined risk management whilst positions remain open.
-HARD LIMIT
-At no time may your combined floating loss exceed 2% of your account balance. This limit is monitored continuously while trades remain open.
-Exceeding the maximum permitted floating loss constitutes a breach of these Terms, regardless of whether the position subsequently recovers or is eventually closed in profit.
-Definition
-Floating Loss (also referred to as Unrealised Profit & Loss) is the current loss displayed on open positions based on live market prices before those positions have been closed.
-As market prices fluctuate, your floating loss will increase or decrease accordingly.
-Example
-Account Balance: $100,000
-Maximum Floating Loss: 2% ($2,000)
-Open Positions:
-Trade 1: -$800
-Trade 2: -$700
-Trade 3: -$600
-Total Floating Loss: -$2,100
-As the combined floating loss exceeds the permitted limit of $2,000, this would constitute a breach of the Floating Loss Rule.
-1.4 All-or-Nothing Trading
-QT | FUNDED is designed to identify disciplined traders who demonstrate responsible and consistent risk management.
-Trading behaviour that exposes an account to excessive or unsustainable levels of risk is strictly prohibited.
-Examples of prohibited behaviour include, but are not limited to:
-Trading without appropriate stop-loss protection.
-Holding positions through major economic news events without suitable risk controls.
-Risking more than 75% of the permitted daily drawdown limit across open positions.
-Using an excessive portion of the available margin.
-Demonstrating reckless, inconsistent or otherwise irresponsible risk management practices.
-Such behaviour significantly increases the probability of substantial losses and is inconsistent with the objectives of QT | FUNDED’s evaluation process.
-1.5 Reverse Trading
-Reverse Trading refers to holding opposing positions on the same financial instrument across multiple trading accounts.
-This practice may be used to artificially hedge exposure or circumvent programme rules and is therefore prohibited.
-The Rule
-Traders must not hold opposing positions on the same financial instrument across separate accounts where:
-Opposing positions remain open for longer than two (2) minutes; or
-Opposing positions occur more than three (3) individual times, regardless of how long each position remains open.
-Example
-Opening a Buy position on one account whilst simultaneously opening a Sell position on another account in the same financial instrument may constitute Reverse Trading where it exceeds the limits outlined above.
-Any activity designed to artificially offset risk, manipulate account performance or circumvent the rules of any QT | FUNDED programme is strictly prohibited.
-Part II: Programme Rules
-2. BNPL 1-Step Programme
-Programme Overview
-The BNPL 1-Step programme provides traders with a streamlined route to funding through a single evaluation phase.
-The programme consists of the following stages:
-Pay the evaluation fee and receive your evaluation account.
-Achieve the required profit target.
-Complete a Risk Review conducted by the QT | FUNDED Risk Team.
-Pay the activation fee.
-Receive your funded account.
-Subject to successful completion of the Risk Review and activation payment, funded accounts are typically issued on the same business day.
-Evaluation Objectives
-Profit Target: 6%
-Daily Trailing Drawdown: 3%
-Maximum Trailing Drawdown: 6%
-No minimum trading days.
-The profit target may be achieved in a single trading day.
-No consistency score requirement.
-Evaluation Rules
-In addition to satisfying the evaluation objectives, traders must comply with all General Trading Rules contained within these Terms.
-The following programme-specific rules also apply:
-Floating Loss must not exceed 2% of the account balance at any time.
-News trading is permitted.
-3. QT 2-Step Elite
-Programme Overview
-QT 2-Step Elite has been designed to assess a trader’s ability to generate consistent returns whilst maintaining disciplined risk management.
-Unlike capped evaluation models, there is no profit cap, allowing traders to maximise performance throughout the evaluation process.
-Evaluation Objectives
-Phase One — Profit Target: 7%
-Phase Two — Profit Target: 5%
-Risk Parameters
-Daily Drawdown: 4% (Static)
-Maximum Drawdown: 10% (Static)
-Both drawdown limits are calculated using the original account balance.
-Evaluation Rules
-Throughout the evaluation, traders are expected to demonstrate disciplined and sustainable risk management. Accordingly:
-Total account exposure must not exceed 75% of the Daily Drawdown limit.
-All-or-Nothing Trading is strictly prohibited.
-4. QT 2-Step
-Evaluation Objectives
-Phase One — Profit Target: 7%
-Phase Two — Profit Target: 5%
-Risk Parameters
-Daily Drawdown: 4% (Static)
-Maximum Drawdown: 10% (Static)
-Both drawdown limits are calculated using the original account balance.
-Evaluation Rules
-Throughout the evaluation, traders are expected to demonstrate disciplined and consistent risk management. Accordingly:
-Total account exposure must not exceed 75% of the Daily Drawdown limit.
-All-or-Nothing Trading is strictly prohibited.
-Risk Review
-Where a trader’s exposure reaches or exceeds 75% of the Daily Drawdown limit, the Risk Team reserves the right to:
-Decline progression to a funded account.
-Reset the evaluation back to Phase One.
-The evaluation is designed to identify traders who consistently manage risk responsibly rather than those relying upon excessive risk to achieve the required objectives.
-5. QT Power
-Programme Overview
-QT Power has been developed for traders who can consistently demonstrate disciplined risk management while achieving defined performance objectives over multiple evaluation phases.
-Progression through each phase is dependent upon achieving the required profit target whilst remaining fully compliant with all Trading Rules.
-Evaluation Objectives
-Each evaluation phase requires the trader to achieve a profit target of 6%.
-Risk Parameters
-Daily Drawdown
-The Daily Drawdown is fixed at 4% of the original account balance.
-This limit remains fixed and does not increase following profitable trading or decrease following losses.
-Maximum Drawdown
-The Maximum Drawdown is fixed at 8% of the original account balance.
-This limit also remains static throughout the evaluation.
-Minimum Trading Days
-A minimum of four (4) trading days must be completed during each evaluation phase before progression.
-6. Instant Funded Accounts
-Programme Overview
-Instant Funded Accounts provide immediate access to a funded trading environment without the requirement to complete a traditional evaluation.
-All traders are expected to demonstrate responsible risk management and comply with all General Trading Rules.
-Minimum Trading Requirement
-A minimum of five (5) separate trading days must be completed before a withdrawal request may be submitted.
-Daily Drawdown
-The Daily Drawdown is fixed at 3% of the original account balance.
-This limit does not increase following profitable trading and does not decrease following losses.
-Maximum Drawdown
-The Maximum Drawdown is calculated using a 6% Trailing Drawdown.
-The trailing drawdown follows the highest recorded account balance or floating equity until the account reaches the original starting balance.
-Following an approved withdrawal, the trailing drawdown becomes fixed at the original starting balance and will no longer trail future profits.
-Consistency Requirement
-No individual trading day may account for more than 25% of the trader’s total accumulated profit at the time a withdrawal request is submitted.
-Part II: Operational Terms
-7. Account Management
-Account Responsibility
-The registered account holder is solely responsible for all activity conducted on their trading account. This includes responsibility for:
-All trading decisions.
-Risk management.
-Account security.
-Compliance with these Terms.
-Protection of login credentials.
-QT | FUNDED accepts no responsibility for activity resulting from unauthorised access caused by the account holder’s failure to adequately secure their account.
-Device Usage
-Trading accounts must only be accessed using devices owned and controlled by the registered account holder.
-The use of public computers, shared devices or devices controlled by third parties is strongly discouraged and may result in additional security verification or account restrictions.
-Account Sharing
-Trading accounts are personal to the registered trader.
-Sharing login credentials, allowing another individual to trade on your behalf or otherwise providing account access to a third party is strictly prohibited.
-Any breach of this requirement may result in immediate account termination.
-8. Communications
-Email Responsibility
-Traders are responsible for ensuring they receive and review all communications issued by QT | FUNDED. This includes, but is not limited to:
-Operational updates.
-Risk notifications.
-Payout communications.
-Funding documentation.
-Platform announcements.
-Compliance requests.
-Traders should whitelist all QT | FUNDED email addresses and regularly check spam and junk folders.
-Failure to receive communications due to personal email settings remains the sole responsibility of the trader.
-DigiSigner
-Funded Trader Agreements are issued electronically via Mail@digisigner.com .
-Traders are responsible for ensuring emails from this address are not blocked or filtered.
-Failure to execute the required agreements within the specified timeframe may delay or prevent account activation.
-9. Simulated Trading
-All QT | FUNDED programmes operate using simulated funds.
-Participation in any programme does not constitute employment, investment management or the provision of client capital.
-Although trading takes place within a simulated environment, traders are expected to demonstrate the same level of professionalism, discipline and risk management that would be expected when managing live capital.
-10. Payout Requests
-Following an approved withdrawal, traders must complete the next applicable payout cycle before becoming eligible to submit another payout request.
-Where operational adjustments are required, traders should contact the Risk Team prior to submitting a new payout request.
-QT | FUNDED reserves the right to request additional verification before processing any withdrawal.
-11. Exposure Responsibility
-Traders remain solely responsible for ensuring their trading activity complies with all applicable exposure limits throughout the duration of their programme.
-Exposure calculations include trading commissions where applicable.
-Failure to comply with exposure limits may result in evaluation failure, funded account termination or any other action considered appropriate under these Terms.
-12. Dashboard Timings
-All programme timings, including drawdown resets, payout windows and trading restrictions, are determined exclusively by the official QT | FUNDED Dashboard.
-Dashboard times shall prevail in the event of any discrepancy between local device time, platform time or any third-party source.
-13. Limitation of Liability
-QT | FUNDED shall not be liable for any loss, interruption or damage arising directly or indirectly from:
-Internet connectivity failures.
-VPS failures.
-Platform outages.
-Liquidity interruptions.
-Delayed order execution.
-Slippage.
-Widened spreads.
-Market closures.
-Exchange outages.
-User error.
-Compromised devices or email accounts.
-Third-party software failures.
-Acts or omissions of external service providers.
-Extraordinary market conditions.
-Black Swan Events.
-Participation in any QT | FUNDED programme is undertaken entirely at the trader’s own risk.
-14. Black Swan Events
-Financial markets may occasionally experience periods of exceptional volatility resulting from unforeseen economic, political, technological or geopolitical events. Examples include, but are not limited to:
-Central bank interventions.
-Significant geopolitical developments.
-Exchange outages.
-Flash crashes.
-Market-wide liquidity failures.
-Extreme price gaps.
-Unexpected macroeconomic announcements.
-Such events may result in:
-Significant slippage.
-Widened spreads.
-Reduced liquidity.
-Delayed execution.
-Market gaps.
-Temporary pricing irregularities.
-QT | FUNDED shall not be held responsible for any losses, rule breaches or trading outcomes arising directly or indirectly from market conditions associated with Black Swan Events or other extraordinary circumstances beyond its reasonable control.
-15. Acceptance of Terms
-By purchasing, accessing or participating in any QT | FUNDED programme, you acknowledge that you have read, understood and agree to be bound by these Terms of Service.
-Failure to comply with these Terms may result in action including, but not limited to:
-Evaluation failure.
-Funded account suspension.
-Funded account termination.
-Withdrawal refusal where permitted under these Terms.
-Permanent removal from QT | FUNDED programmes.
-QT | FUNDED reserves the right to amend these Terms of Service from time to time.
-Any amendments shall become effective upon publication on the official QT | FUNDED website unless otherwise stated.
-Part III: Additional Policies
-Administrative and Technical Errors
-All challenge stages and stated performance targets must be completed in full in accordance with the applicable program rules. Failure to complete any stage, for any reason, will render the challenge incomplete and no entitlement to a simulated funded account will arise.
-Quant Tekel SVG accepts no liability for any administration or technical error, whether caused by platform outages, data feed disruptions, third-party system failures, connectivity issues, or any other technical circumstance, that results in a participant being unable to complete any stage of a challenge. By participating in any Quant Tekel SVG evaluation program, the client expressly acknowledges and agrees that such events do not constitute grounds for a claim, refund, compensation, or any other remedy against Quant Tekel SVG or any entity within the Quant Tekel corporate group.
-All evaluation programs are provided on an “as is” basis. Quant Tekel SVG makes no warranty, express or implied, regarding uninterrupted access to or availability of its platforms during any evaluation period.
-Optional Tools
-We may provide you with access to third-party tools over which we neither monitor nor have any control. You acknowledge and agree that we provide access to such tools on an “as is” and “as available” basis without any warranties.
-Third-Party Services
-(a) Third-Party Links — Certain content, products and services available via our Service may include materials from third-parties. We are not responsible for examining or evaluating the content or accuracy of third-party materials.
-(b) Third-Party Provider Compliance — Our platform integrates with various third-party providers. You must comply with the terms and conditions set forth by these third-party providers in addition to our own terms and conditions.
-(c) Blocking Due to Compliance Reasons — If a third-party provider blocks or restricts you for any compliance-related reasons, we reserve the right to mirror such restrictions on our platform.
-Risk Management and Compliance
-Any trading activities that are used to take advantage of trading platform inefficiencies are prohibited. We may carry out risk assessment interviews to ensure there are no prohibited or suspicious activities on the account.
-Users are required to participate in mandatory risk assessment interviews by providing us with answers to common questions about their trading strategies and behaviors.
-Term and Termination
-These Legal Terms shall remain in full force and effect while you use the Services. We reserve the right to terminate your use or participation in the services at any time, without warning, at our sole discretion.
-Modifications and Interruptions
-We reserve the right to change, modify, or remove the contents of the Services at any time or for any reason at our sole discretion without notice.
-Governing Law
-These Legal Terms are governed by and interpreted following the laws of South Africa. The Company and yourself both agree to submit to the exclusive jurisdiction of the courts of South Africa.
-Complaints
-In order to resolve a complaint regarding the Services, please contact us by email.
-Dispute Resolution
-To expedite resolution and control the cost of any dispute, the Parties agree to first attempt to negotiate any Dispute informally for at least thirty (30) days before initiating arbitration.
-PAYMENT DISPUTE POLICY
-Once you dispute an order payment it has an adverse impact on the company, financially, and causes damage to our company profile. Hence, according to our policy, we will be banning accounts of traders who dispute their payments and moving forward we will not entertain any requests to unban the accounts.
-Corrections
-There may be information on the Services that contains typographical errors, inaccuracies, or omissions. We reserve the right to correct any errors, inaccuracies, or omissions and to change or update the information on the Services at any time, without prior notice.
-Disclaimer
-The services are provided on an as-is and as-available basis. To the fullest extent permitted by law, we disclaim all warranties, express or implied, in connection with the services and your use thereof.
-Limitations of Liability
-In no event will we or our directors, employees, or agents be liable to you or any third party for any direct, indirect, consequential, exemplary, incidental, special, or punitive damages arising from your use of the services.
-Indemnification
-You agree to defend, indemnify, and hold us harmless from and against any loss, damage, liability, claim, or demand made by any third party due to or arising out of your use of the Services or breach of these Legal Terms.
-User Data
-We will maintain certain data that you transmit to the Services for the purpose of managing the performance of the Services. You are solely responsible for all data that you transmit.
-Electronic Communications, Transactions, and Signatures
-Visiting the Services, sending us emails, and completing online forms constitute electronic communications. You consent to receive electronic communications.
-California Users and Residents
-If any complaint with us is not satisfactorily resolved, you can contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs.
-Miscellaneous
-These Legal Terms constitute the entire agreement and understanding between you and us. Our failure to exercise or enforce any right or provision shall not operate as a waiver of such right or provision.
-Service Interruption
-Quant Tekel LLC will not be held liable for any termination of services provided by third parties with whom it chooses to partner. Quant Tekel LLC reserves the right to suspend services for any client at any time during migration or while internalizing services.
-Confidentiality of Communications
-All communications between Quant Tekel LLC and you, the user of our services, are strictly confidential. This includes, but is not limited to, emails, messages through our website, phone calls, and any other form of communication.
-By using our site and engaging in our Service, you agree that you will not disclose, share, publish, or otherwise make public any part of these communications without the prior written consent of Quant Tekel LLC.
-Community Standards, Abuse and Defamatory Conduct
-QT | FUNDED is committed to maintaining a professional and respectful environment for its traders, employees and community.
-Users must not engage in conduct that includes, but is not limited to:
-Abusive, threatening or harassing language directed towards QT | FUNDED staff, contractors or other members of the community;
-Repeated or excessive communications intended to harass, intimidate or disrupt our operations (“spamming”);
-Knowingly publishing false, misleading or defamatory statements concerning QT | FUNDED, its employees, officers or affiliates;
-Encouraging or coordinating harassment campaigns against QT | FUNDED or its personnel.
-QT | FUNDED welcomes genuine feedback and legitimate criticism. However, behaviour that is abusive, harassing, defamatory or intended to damage the business through the publication of information known to be false may result in immediate suspension or permanent termination of your account, removal from all QT | FUNDED programmes, and, where appropriate, further legal action.
-Nothing in this clause restricts your right to express honest opinions, provide truthful reviews, or exercise any rights available to you under applicable law.
-Confidentiality of Communications (Account & Programme)
-All non-public communications between QT | FUNDED (operated by Quant Tekel LLC) and the trader are confidential. This includes, but is not limited to:
-Email correspondence;
-Support tickets;
-Live chat conversations;
-Telephone or video calls;
-Internal case reviews;
-Risk review communications; and
-Any other private communications relating to your account or participation in a QT | FUNDED programme.
-Except where required by law or with the prior written consent of QT | FUNDED, you agree not to publish, disclose or distribute confidential communications or confidential business information obtained through your participation in our programmes.
-This clause does not prevent you from exercising any legal rights you may have or from making disclosures where required by applicable law.
-Contact Us
-In order to resolve a complaint regarding the Services or to receive further information regarding use of the Services, please contact us at:
-Quant Tekel LLC
-EuroHouse, Richmond Hill Road, Kingstown, St. Vincent & the Grenadines
-Phone: (+27) 012 881 0816
-Responsible Trading Policy
-At Quant Tekel LLC, we are committed to providing a secure and reliable environment that fosters responsible trading practices. All trading activities conducted on your simulated accounts must be legitimate and accompanied by common sense.
-Responsibilities
-When trading with our accounts, you must adhere to legitimate trading practices and refrain from any type of toxic trading flow, news trading, and unprofessional trading behaviors that are unsustainable in the long term.
-Best Practices
-Having clear trading plans and realistic goals
-Avoid gambling behavior
-Choose your trading assets and get to know them
-Stay connected to the world and market developments
-Take regular breaks from trading
-Consequences of Non-Compliance
-Account suspension or closure
-Restrictions and limitations on your account
-Denied performance fees to discourage toxic trading practices
-Review and Revision — Quant Tekel LLC retains the right to review and revise these terms and conditions at any time, subject to modification without prior notice.
-Charge Backs
-Any attempted chargeback would nullify current and/or future services with the firm, resulting in a forfeit of any accounts and/or accrued simulated profits.
-Recurring Payments / Subscriptions
-We operate on a one-time payment model only. We do not offer, facilitate, or enroll customers in recurring billing or subscription services.
-Giveaway Account Winner Obligations
-Winners of promotional or giveaway evaluation accounts are subject to the following additional requirements to qualify for payout upon achieving funded status:
-Minimum Content Posting Requirement
-Giveaway account winners must publish a minimum number of social media posts promoting Quant Tekel to be eligible for payout. The required number of posts is calculated as one (1) post per $1,000 USD of the evaluation account value (e.g., a $50,000 evaluation account requires a minimum of 50 posts).
-Post Specifications
-Posts must:
-Be published on the winner’s personal social media account(s)
-Tag Quant Tekel’s official account(s)
-Contain original content related to their trading journey or experience with Quant Tekel
-Remain published for a minimum of 30 days
-Verification
-Winners must submit proof of completed posts prior to payout processing. Quant Tekel reserves the right to verify post authenticity and engagement.
-Non-Compliance
-Failure to meet posting requirements will result in payout being withheld until obligations are fulfilled.
-Payment Processing by Odeonpay ALE S.R.L (“Paysagi”)
-The Supplier is Quant Tekel LTD. Payments are settled via Odeonpay ALE S.R.L. (“Paysagi”), acting solely as Merchant of Record for transaction settlement purposes. Paysagi is not the supplier of the goods or services. Payment settlement is subject to Paysagi’s Terms of Use, available at https://paysagi.com/terms-of-use/ , which are presented to customers during the payment process.
-— The Quant Tekel Legal Team
-QT CAPITAL PROGRAMME
-1. Nature of the Programme. QT Capital is the simulated capital allocation arm of the QT ecosystem. Participation is by invitation only and is extended at the sole and absolute discretion of QT Capital management to traders whose QT Funded performance is deemed to warrant it. No user has any right, expectation, or entitlement to be invited into the QT Capital programme.
-2. Simulated Environment. All accounts, balances, allocations, and performance figures within QT Capital are simulated. No actual capital is deployed on behalf of any trader, and no real trading profits or losses accrue to any trader. Remuneration and profit shares are contingent payments made in consideration of services provided, and do not represent the return of, or a return on, real invested funds.
-3. Mandatory Acceptance of Terms. Entry into QT Capital is conditional upon the trader accepting and executing the QT Capital Trader Agreement and associated onboarding documentation in full. Continued participation is conditional upon ongoing compliance with those terms, these Terms of Service, and any rules, risk parameters, or guidelines communicated by QT Capital management from time to time.
-4. Forfeiture of QT Funded Accounts. As a condition of entry into QT Capital, and with effect from the trader’s QT Capital effective date, the trader irrevocably forfeits any and all simulated funded account(s) held under QT Funded, together with any accrued or pending simulated profit and loss share arising thereunder. The trader shall have no further claim to, or entitlement in respect of, any such account or share.
-5. Restriction on Concurrent Participation. While an active QT Capital trader, the user may not hold, operate, open, or purchase any QT Funded evaluation or funded account. Any active or pending QT Funded purchases, subscriptions, or participations are suspended for the duration of the trader’s participation in QT Capital. No refund or credit is payable in respect of any suspended purchase by reason of this restriction alone, save as required by applicable law.
-6. Discretionary Allowances. QT Capital management may, at its sole and absolute discretion, grant a limited exception to Clauses 4 and 5 (including a one-cycle continuation of a specified QT Funded account). Any such allowance must be made expressly and in writing, is non-renewable, and confers no right, expectation, or entitlement to any further exception, cycle, or continuation. No allowance shall be implied from conduct, silence, or prior dealings.
-7. Discretion over Remuneration and Allocation. All remuneration, profit splits, account sizing, tier assignment, and progression are determined at the discretion of QT Capital management in accordance with the QT Capital Trader Agreement. No figure, tier, or benefit described in any onboarding, marketing, or promotional material constitutes a guarantee or binding commitment.
-8. Amendment and Termination. QT Capital management reserves the right to amend, adjust, reset, suspend, or terminate any aspect of the QT Capital programme, including any simulated account or applicable condition, at any time and without prior notice. The forfeiture and suspension provisions of this clause survive termination of a trader’s participation.
+Terms and Conditions.
+For QT Funded and QT Perps.
+Important notices
+Part A: Preliminary
+Part B: Accounts, KYC and payment
+Part C: The programmes
+Part D: QT Capital, promotions and community
+Part E: General terms
+Part F: QT Perps
+Schedule 1: QT Group entity disclosure
+Schedule 2: QT Funded programme parameters
+Schedule 3: Restricted jurisdictions
+Schedule 4: QT Perps programme parameters
+These Terms and Conditions replace in full the “Terms and Conditions” and the “Terms of Service” previously published on the QT Funded website (each last updated 19 February 2026). These terms also apply to the simulated perpetuals programmes offered under the QT Perps brand at qtperpetuals.com. Part F and Schedule 4 contain the terms that apply only to QT Perps.
+IMPORTANT NOTICES
+Please read these Terms carefully before purchasing any Programme. By purchasing a Programme, creating an Account or using the Services, you agree to be bound by these Terms.
+Simulated trading only. All Programme accounts, in both the Evaluation Stage and the Funded Stage, are demonstration accounts that use simulated funds. No real money is deposited, traded or placed at risk on your behalf, and no trade you place is executed in any real market on your behalf. For QT Perps, all orders are filled inside the simulated environment of the Arca Trader platform using market data from Hyperliquid. No order is sent to Hyperliquid or to any other exchange, blockchain or trading venue.
+Not a regulated financial service. The Programmes are not financial, investment, brokerage or deposit-taking services. They are not authorised, licensed or supervised by the Financial Sector Conduct Authority of South Africa (FSCA) or by any other financial regulator. The FSCA authorisation held by Quant Tekel (Pty) Limited (FSP No. 53227) relates only to that company’s own regulated brokerage business and does not extend to the Programmes. QT Perps is not a broker, cryptocurrency exchange, custodian or crypto-asset service provider. It does not take deposits, hold digital assets for you or give you access to live perpetual futures trading.
+Fees are for a service, not an investment. Programme Fees are paid for access to an evaluation and a simulated trading service. They are not deposits, are not client money, are not invested on your behalf and do not give you any ownership in any account, fund or company.
+No investment advice . Nothing provided through the Services is investment, financial, tax or legal advice, or a recommendation to buy or sell any financial instrument.
+Payment comes first . The Programme Fee is paid at checkout, before any KYC is completed and before any Trader Agreement is signed. Buying a Programme binds you to these Terms and to the terms of each Group Company named in clause 1. Identity verification (KYC) and the signing of the Trader Agreement happen later, at the Funded Stage, and are conditions of receiving a Funded Account and any Performance Fee (see clauses 6 and 12).
+Perpetual risk. QT Perps Trading Accounts reference perpetual futures on crypto assets, stocks, indices and commodities. These markets can move sharply at any time, including at weekends and outside normal market hours, and leverage magnifies simulated gains and losses. At the maximum leverage offered, a price move of well under 1% can use up the whole QT Perps drawdown limit. After your first QT Perps payout request, your drawdown floor locks at your starting balance, and any loss or payout that takes your equity to or below the starting balance fails the account. Please read Part F before you buy a QT Perps Programme.
+PART A: PRELIMINARY
+1. The QT Group and who you agree with
+1.1 QT Funded and QT Perps (also referred to as “QT Perpetuals”) are brands of the QT group of companies (the “QT Group”), each a “Brand”. The Services are provided by the following three companies (each a “Group Company”), each acting in the role described below:
+Group Company Jurisdiction Role in relation to the services
+Quant Tekel LLC - 3984 LLC 2025 registered office at EuroHouse, Richmond Hill Road, Kingstown, St Vincent and the Grenadines (“QT SVG”) St Vincent and the Grenadines Owner and operator of the QT Funded and QT Perps proprietary trading programmes. Contracting party under the Trader Agreement at the Funded Stage for both Brands. Responsible for the prop programmes of both Brands.
+QT Treasury Limited (company number HE 487624), registered office at 10 Savva Kouti, Ineia, 8704 Paphos, Cyprus (“QT Treasury”) Republic of Cyprus Receives programme fees for QT Funded and QT Perps and other payments due under these terms. Performs identity verification and customer due diligence on behalf of the QT Group for both Brands.
+Quant Tekel (Pty) Limited (registration number 2021/321922/07), registered office at 1 Edgmere Road, Elfindale, Cape Town, Western Cape, 7945, South Africa, an authorised financial services provider regulated by the FSCA (FSP No. 53227) (“QT Pty”) Republic of South Africa Holder of the MetaTrader 5 license under which the MT5 trading platform is made available for the programmes. QT Pty does not provide any regulated financial service to you in connection with the programmes. QT Pty has no role in QT Perps. QT Perps does not use MetaTrader 5, and the FSCA authorisation held by QT Pty does not extend to QT Perps.
+1.2 Acceptance binds you to each Group Company. By purchasing a Programme you enter into these Terms with each Group Company. Each Group Company’s rights and obligations under these Terms relate only to its own role as set out in clause 1.1. The obligations of the Group Companies are several and not joint, and no Group Company is liable for the performance of another Group Company’s role.
+1.3 The Funded Stage contract is with QT SVG. On successful completion of an Evaluation, or on purchase of an Instant Programme, you will be invited to sign a separate Trader Agreement with QT SVG. The Trader Agreement governs the Funded Stage and incorporates these Terms. If there is a conflict between the Trader Agreement and these Terms, the Trader Agreement prevails for the Funded Stage. The service agreement will relate to the specific product purchase.
+1.4 You are not a client of QT Pty. Purchasing or participating in a Programme does not make you a client of QT Pty for the purposes of the Financial Advisory and Intermediary Services Act, 2002 or any other financial services law, and does not give you access to the FSCA’s complaints procedures or to the FAIS Ombud in respect of the Programmes. If you wish to open a live trading account with QT Pty, you must do so separately under QT Pty’s own client agreement.
+1.5 Other QT Group names . References on the Website or in any communication to “Quant Tekel”, “QT”, “QT Funded”, “QT Perps”, “QT Perpetuals” or “the Company” mean the relevant Group Company acting in the role described in clause 1.1. No other name or entity is a contracting party to these Terms.
+1.6 Payment service provider. Card and other payments may be processed by Odeonpay ALE S.R.L. (“Paysagi”), a payment service provider, which acts as Merchant of Record solely for the purpose of settling the transaction. Paysagi is not the supplier of the Services and is not a party to these Terms. The Services are supplied by the Group Companies as set out in clause 1.1, and Programme Fees are ultimately received by QT Treasury. Settlement of your payment is subject to Paysagi’s Terms of Use at https://paysagi.com/terms-of-use/ , which are presented to you during the payment process. This applies to programme fees for both brands.
+2. Definitions and interpretation
+2.1 In these Terms:
+“ Account ” means your registered user account on the Dashboard.
+“ Arca Trader ” means the third-party web trading platform on which QT Perps Trading Accounts are provided. The provider of Arca Trader is not a Group Company
+“ Brand ” means QT Funded or QT Perps, as the context requires.
+“ Dashboard ” means the client area of the relevant Brand through which you purchase Programmes, view Trading Accounts, submit KYC documents and request Performance Fees.
+“ Evaluation ” or “ Evaluation Stage ” means the stage of a Programme in which you must meet the Programme Rules and profit targets on a simulated account before qualifying for the Funded Stage.
+“ Funded Stage ” means the stage in which you trade a simulated Funded Account under a signed Trader Agreement and may become eligible for Performance Fees.
+“ Funded Account ” means a simulated Trading Account allocated to you at the Funded Stage.
+“ Funding Payment ” means the amount periodically credited to or debited from an open QT Perps position to reflect the funding rate of the referenced Hyperliquid market, as described in clause 44.
+“ Hard Breach” means a breach of a rule which results in immediate and permanent failure of the relevant Trading Account.
+“ Hyperliquid ” means the Hyperliquid perpetual futures exchange and its related blockchain, used by the QT Group only as a source of market data for QT Perps. Hyperliquid is not a Group Company, is not a party to these Terms and does not receive your orders.
+“ KYC ” means the identity verification, customer due diligence, sanctions screening and anti-money laundering and counter-terrorist financing checks described in clause 6.
+“ Liquidation ” means the automatic closure of a simulated QT Perps position by the Arca Trader platform when the margin supporting that position falls below the level required to keep it open, as described in clause 43.
+“ Mark Price ” means the reference price used by the Arca Trader platform to value open QT Perps positions and to measure drawdown and Liquidation, derived from Hyperliquid market data.
+“ Performance Fee ” means the amount that QT Treasury may pay you, calculated as the Profit Split of the simulated profit on a Funded Account, in accordance with these Terms and the Trader Agreement.
+“ Perpetual ” means a simulated perpetual futures instrument with no expiry date that references the price of a crypto asset, stock, index or commodity. You do not own, and have no right to, the referenced asset.
+“ Profit Split ” means the percentage of simulated profit applicable to your Programme, as stated in Schedule 2 (QT Funded) or Schedule 4 (QT Perps).
+“ Programme ” means any of the simulated trading programmes offered under either Brand and listed in Schedule 2 (QT Funded) or Schedule 4 (QT Perps), as amended from time to time.
+“ Programme Fee ” means the fee paid to purchase a Programme, together with any activation fee, reset fee or add-on fee.
+“ Programme Rules ” means the trading parameters for each Programme set out in Schedule 2 or Schedule 4, together with the general trading rules in Part C and, for QT Perps, Part F.
+“ QT Perps ” or “ QT Perpetuals ” means the Brand under which QT SVG offers simulated perpetuals Programmes at qtperpetuals.com.
+“ QT Funded ” means the Brand under which QT SVG offers simulated CFD Programmes at qtfunded.com.
+“ Restricted Jurisdiction ” means a country or territory listed in Schedule 3.
+“ Risk Team ” means the risk management function of QT SVG.
+“ Services ” means the Programmes, the Dashboard, the Website and all related services provided by the QT Group under either brand.
+“ Soft Breach ” means a breach of a rule which results in the consequences stated for that rule (such as closure of the offending positions) without failure of the Trading Account.
+“ Trader Agreement ” means the agreement between you and QT SVG governing the Funded Stage, issued for electronic signature after you qualify.
+“ Trading Account ” means any simulated account, whether at the Evaluation Stage or the Funded Stage, made available to you under a Programme.
+“ Trading Day ” means a calendar day on which you open or close at least one position on the relevant Trading Account. “Business Day” means a day other than a Saturday or Sunday. For QT Perps, each day runs from 00:00:00 to 23:59:59 GMT, every day of the week including Saturdays and Sundays, and the end of that period is the “End of Day” used in clause 45.
+“ Website ” means qtfunded.com, qtfunded.quanttekel.com, support.qtfunded.com, qtperpetuals.com and any other website operated by the QT Group under either Brand.
+“ you ” means the individual who purchases or participates in a Programme.
+2.2 Headings are for convenience only. “Including” means “including without limitation”.
+3. Acceptance and changes to these Terms
+3.1 These Terms, the Programme Rules, the Privacy Policy and (at the Funded Stage) the Trader Agreement form the entire agreement between you and the QT Group in respect of the Services.
+3.2 Changes . The QT Group may amend these Terms from time to time. Amended Terms are published on the Website with a new effective date and version number.
+3.3 Notice. We will give you at least 14 days' notice by email of any material change. Your continued use of the Services after the effective date means you accept the amended Terms. If you do not accept a material change, you may stop using the Services before it takes effect.
+4. Eligibility
+4.1 To use the Services you must:
+be at least 18 years of age, or the age of majority in your country of residence if higher;
+have full legal capacity to enter into these Terms;
+not be resident in, or a citizen of, a Restricted Jurisdiction, and not access the Services from a Restricted Jurisdiction;
+not be a person subject to sanctions administered by the United Nations, the European Union, the United Kingdom, the United States or any other relevant authority;
+use the Services only for your own account and not on behalf of any other person.
+4.2 You are responsible for ensuring that your participation in the Services is lawful where you live. The QT Group may refuse or terminate access where it reasonably believes that participation is unlawful in your jurisdiction.
+4.3 The Restricted Jurisdictions listed in Schedule 3 apply to both Brands. Schedule 3 also sets out the restrictions that apply to a particular platform, and the position for United States residents under QT Perps. You must not use the Services if you are resident in, a citizen of, or accessing the Services from a Restricted Jurisdiction, or if a platform restriction in Schedule 3 applies to you for the Programme you want to use.
+PART B: ACCOUNTS, KYC AND PAYMENT
+5. Registration and account security
+5.1 You must register an Account to purchase a Programme. You may register only one Account, and the same Account is used for every Brand. You must provide accurate, current and complete information and keep it up to date. Your Account gives you single sign-on access to the Dashboard, from which you can move between the Brands and purchase Programmes of either Brand without registering again. These Terms apply to every Programme you purchase under either Brand, and by purchasing a Programme under either Brand you accept them. You may use a Programme, and see and trade its Trading Accounts, only once you have purchased it. Purchasing a Programme under one Brand does not give you any Programme, Trading Account or Performance Fee under the other Brand.
+5.2 You are responsible for keeping your login credentials confidential and for all activity on your Account and Trading Accounts. You must not share, sell, transfer or allow any other person to access or trade your Account or any Trading Account, including through account management services or copy trading arrangements. Logging in or trading from the same IP address as another trader's Account or Trading Account may be treated as an indication of account sharing, third-party management or group trading, and the QT Group may review the accounts concerned (see clause 15.1). If you share a network with another person, for example in the same household or workplace, you should tell support in advance.
+5.3 You must notify support@qtfunded.com immediately if you suspect unauthorised access to your Account. Alternatively support@qtperpetuals.com for QT Perps.
+6. KYC and identity verification
+6.1 Who performs KYC . KYC is performed by QT Treasury on behalf of the QT Group, using Didit as its identity verification provider. Didit’s verification is carried out through a private link sent to your registered email address and presented in a QT-branded verification flow.
+6.2 When KYC is required. You must complete KYC before a Funded Account can be activated, before you sign the Trader Agreement and before any Performance Fee is paid. A verification link is sent to your registered email address: for QT INSTANT, approximately 24 hours after payment; for other Programmes, after you pass the final phase of the Evaluation; for QT Perps, after you pass the evaluation (checked daily, at approximately 09:00 London time, and in some cases after confirmation by our staff). Delivery times are indicative and not guaranteed. The QT Group may also require KYC, or refreshed KYC, at any other time.
+6.3 What we may ask for. You must provide a valid, original, unexpired government-issued photo identity document (such as a passport, driving licence or national identity card, as offered in the verification flow), fully visible and not a screenshot or copy, and complete any camera, liveness or selfie steps requested. The name on the document must match the name on your Account. We may also request proof of address, source of funds information and confirmation of your country of residence and citizenship.
+6.3A Personal and genuine verification. KYC must be completed personally by the account holder, from the private link sent to you, which you must not share. You must not use a VPN or VPS while completing KYC, and must not upload identity documents or selfies to support tickets or public channels. Any attempt to delegate or bypass KYC is a breach of these Terms.
+6.3B Approval is separate. An approved verification result does not by itself activate a Funded Account. Activation also requires the other steps in clause 12. If a verification attempt is declined or expires, contact support@qtfunded.com ; a new verification request is not created automatically. Alternatively support@qtperpetuals.com .
+6.4 Consequences of failed or incomplete KYC . If you do not complete KYC to the QT Group’s reasonable satisfaction, or if your details do not match the details on your Account or payment method:
+you will not be offered a Trader Agreement;
+no Performance Fee will be paid; and
+any simulated profit generated on a Trading Account before successful KYC and execution of the Trader Agreement is not eligible for a Performance Fee.
+6.5 The name on your Account, your KYC documents, your payment method and your Performance Fee payment details must all belong to the same individual.
+6.6 The QT Group may refuse service, suspend or close any Account where information provided is false, incomplete or misleading, or where it is required to do so by law.
+7. Purchase and payment
+7.1 Who you pay, and when. Programme Fees for both Brands are payable to, and received by, QT Treasury. Payment is taken at checkout, before KYC and before any Trader Agreement is signed. (See clause 1.6 for the role of any payment service provider.)
+7.2 Payment methods. Accepted payment methods are those shown at checkout, currently Visa, Mastercard, American Express, PayPal, Cryptocurrency and local payment methods applicable to your region. The QT Group may add or withdraw payment methods at any time.
+7.3 Prices . Prices are shown in USD at checkout and include any discount applied. Promotional codes are subject to their own terms, may not be combined unless stated, and have no cash value.
+8. Refunds, cancellation and chargebacks
+8.1 No refunds . ALL PAYMENTS ARE FINAL AND FOR EVALUATION PURPOSES ONLY. The Programme Fee is paid to allow you to access the Quant Tekel platform, models and services. Because the service is delivered directly after purchase, you are not entitled to a refund of the Programme Fee, and no refund applies to the services offered by the QT Group.
+8.2 Nothing in these Terms excludes any right to a refund that you have under mandatory consumer protection law in your country of residence.
+8.3 A Programme Fee is not refundable because you fail an Evaluation, breach a rule, or experience platform, connectivity or technical issues on your side.
+8.4 Chargebacks. Any attempted chargeback or payment dispute in respect of a Programme Fee will nullify your current and future services with the QT Group, resulting in the forfeit of any Trading Accounts and any accrued simulated profits, including any pending Performance Fee. The QT Group may refuse to provide further Services to you.
+8.5 Clauses 8.1 to 8.4 apply in the same way to QT Perps Programme Fees.
+PART C: THE PROGRAMMES
+9. Nature of the Programmes
+9.1 Each Programme is a skills evaluation and simulated trading service. All Trading Accounts are demonstration accounts. Displayed balances, equity, profits and losses are simulated and have no cash value.
+9.2 Participation does not create an employment, partnership, agency, fiduciary or investment management relationship between you and any Group Company. You are not trading on behalf of the QT Group and the QT Group is not managing money on your behalf.
+9.3 The QT Group may, at its discretion and for its own risk management, replicate or hedge any simulated trading activity in live markets, including on Hyperliquid or any other venue. Any such activity is for the QT Group’s own account. You have no interest in, or entitlement arising from, any such activity.
+10. Current Programmes
+10.1 The only QT Funded Programmes currently offered for purchase are:
+QT ONE: one-step Evaluation;
+QT TWO: two-step Evaluation;
+QT POWER: two-step Evaluation;
+QT INSTANT: no Evaluation; direct entry to the Funded Stage.
+10.2 The parameters of each Programme are set out in Schedule 2. Schedule 2 prevails over any summary on the Website, in marketing materials or in help centre articles.
+10.3 The only QT Perps Programme currently offered for purchase is QT ONE PERPS: a one-step Evaluation. Its parameters are set out in Schedule 4, which prevails over any summary on the Website, in marketing materials or in help centre articles.
+11. Evaluation Stage
+11.1 To pass an Evaluation you must reach the profit target for each phase, meet the minimum number of Trading Days (if any) and not breach any Programme Rule, as set out in Schedule 2.
+11.2 There is no time limit to complete an Evaluation on QT Funded, subject to clause 16 (Inactivity). However, there is a 21 day time limit on QT Perps.
+11.3 On passing an Evaluation, you will receive notice by email and on the Dashboard. The QT Group may conduct a review of your trading under clause 19 before issuing a Trader Agreement.
+11.3A Conditions after review . Following the review under clause 11.3 or clause 19, the Risk Team may, at its discretion, apply additional conditions to your next phase or Funded Account, based on the trading activity and risk identified during the review. These conditions may include a longer payout cycle, additional minimum Trading Days and a margin restriction. If any additional conditions apply to your Trading Account, the QT Group will notify you by email of the details.
+11.4 High margin usage, prohibited trading practice as described in clause 14 and 15 will lead to failure of this account. A retry may be offered at QT sole discretion
+12. Funded Stage and the Trader Agreement
+12.1 To enter the Funded Stage you must (a) complete KYC under clause 6 and (b) sign the Trader Agreement with QT SVG. The Trader Agreement is issued for electronic signature by email from DigiSigner.
+12.2 Your Funded Account is issued only once both steps are complete. Simulated profit generated before then is not eligible for a Performance Fee.
+12.3 The Funded Account is a simulated account. The QT Group may reset the balance of the Funded Account to its starting balance after each Performance Fee payment.
+13. Performance Fees
+13.1 Eligibility . You may request a Performance Fee once you have completed the payout cycle and any minimum requirements for your Programme set out in Schedule 2.
+13.2 Calculation . The Performance Fee equals the Profit Split applied to the simulated closed profit on the Funded Account at the time of the request, less any amounts permitted to be deducted under these Terms, subject to any profit per-cycle cap in Schedule 2.
+13.3 Review and approval. The QT Group aims to complete its review within the time stated for your Programme in Schedule 2 or Schedule 4. A request made outside the hours stated in the relevant Schedule is treated as made at the start of the next Business Day. Review and payment times are targets and are not guaranteed.
+13.4 Payment . Approved Performance Fees are paid by QT Treasury on behalf of QT SVG: to a payment method in your own name, by cryptocurrency. Network, bank and intermediary fees are borne by you. Payment is normally sent within 1 business day of approval.
+13.5 Next request. A further Performance Fee may be requested only after the next payout cycle has elapsed.
+13.6 Denial . A request may be denied, in whole or in part, only where the Risk Team reasonably determines that the trading on the Funded Account breached these Terms or the Programme Rules. Where a request is denied, the QT Group will tell you in writing which rule was breached and identify the trades concerned.
+13.7 Tax . You are not an employee, worker, agent or partner of the QT Group. You are responsible for your own tax affairs and for reporting any Performance Fee as required in your country.
+14. General trading rules (all Programmes)
+The following rules apply to every Programme unless Schedule 2 or Schedule 4 states otherwise for that Programme. For QT Perps, Part F also applies and prevails over this clause 14 where they differ.
+14.1 Loss limits. You must not breach the daily loss limit or the maximum loss limit for your Programme, calculated as set out in Schedule 2. Breach of a loss limit is a Hard Breach. Loss limits are measured on equity, including open (floating) profit and loss, commissions and swaps.
+14.1A QT INSTANT maximum loss lock . On QT INSTANT, once a Performance Fee has been paid on a Funded Account, the maximum loss limit for that Funded Account is locked at its starting balance and no longer trails. From then on, any loss, fee or Performance Fee deduction that takes your equity to or below the starting balance is a Hard Breach.
+14.2 Exposure . “Exposure” means, for each open position, the greater of (a) the loss that would arise if the stop loss were hit and (b) the current floating loss, summed across all open positions on the Trading Account. Where no stop loss is set, the floating loss is used.
+14.3 Floating loss limit. Your combined floating loss across all open positions must not at any time exceed the floating loss limit for your Programme set out in Schedule 2. A breach occurs at the moment the limit is exceeded, even if the positions later recover. This is a hard breach. This is applied for both the evaluation and funded stage.
+14.4 Stop losses. Where Schedule 2 requires it, a stop loss must be placed on each position within 60 seconds of opening.
+14.5 High-impact news. Where Schedule 2 restricts news trading for your Programme, you must not open or close any position from 5 minutes before to 5 minutes after the release of a restricted high-impact news event, as listed on the Dashboard economic calendar. Positions closed by a stop loss or take profit placed before the window began do not breach this rule.
+14.6 Excessive Margin Use. Margin use is calculated as the margin held for all open positions on the Trading Account as a percentage of the initial balance of that Trading Account. Use of 50% or more of the initial balance as margin at any time may lead to a hard breach or trading restrictions being added including - an extended trading cycle or extra trading days.
+14.7 Consistency . Where Schedule 2 sets a consistency requirement, the simulated profit from any single Trading Day must not exceed the stated percentage of total simulated profit for the payout cycle at the time of the Performance Fee request. Failing the consistency requirement does not fail the account; you may continue trading until the requirement is met.
+14.8 Weekends and holidays. Positions may be held over weekends and market closures unless Schedule 2 states otherwise. The QT Group is not responsible for price gaps on reopening.
+14.9 Expert advisors. Expert advisors and other automated trading tools may be used only with the prior written approval of the Risk Team. High-frequency and latency-exploiting algorithms will not be approved.
+14.10 Account limits. You may hold any number of Evaluation accounts. The total simulated starting balance of all your Funded Accounts is limited as follows:
+(a) QT Funded: the total across all QT Funded Programmes must not exceed USD 300,000, of which no more than USD 100,000 may be QT INSTANT.
+(b) QT Perps: the total across all QT Perps Programmes must not exceed USD 300,000.
+The limits in (a) and (b) apply separately. Funded Accounts under one Brand do not count towards the limit for the other.
+(c) Same instrument restriction. You are not permitted to trade the same instrument across multiple Funded Accounts at the same time when your Funded Accounts under a Brand are at that Brand's limit in (a) or (b), namely the USD 300,000 QT Funded limit, the USD 100,000 QT INSTANT limit within it, or the USD 300,000 QT Perps limit. The restriction applies separately to each Brand, and Funded Accounts under one Brand are not added to those under the other.
+14.11 Leverage and instruments. For QT Funded Programmes, commission is charged at USD 6 per standard lot, round turn, and counts towards loss limits. Trading fees and Funding Payments for QT Perps are set out in clause 44.
+15. Prohibited trading practices
+15.1 The Programmes exist to identify traders who can trade in a way that could be replicated in real markets. You must not use any strategy or practice that exploits the simulated nature of the Trading Account, or that could not be replicated in real market conditions. The following are prohibited at all stages of every Programme:
+Latency exploitation: exploiting delays or errors in price feeds, including trading on stale or off-market prices.
+Tick Scalping and Short-Duration Trading : opening and closing positions within 120 seconds of execution is prohibited. This includes manually executed trades, automated trading, partial closures and repeated short-duration transactions, irrespective of whether such transactions result in a profit or loss.
+Arbitrage : including latency arbitrage, swap arbitrage and arbitrage between the Trading Account and any other account, including between a QT Funded Trading Account and a QT Perps Trading Account, and between a QT Perps Trading Account and Hyperliquid or any other venue
+Trading without stop-loss protection : repeatedly leaving trades open without an active stop-loss order, including by removing a stop loss while a trade is still open and leaving it unprotected. A pattern of trading without stop-loss protection may result in an account breach.
+High-frequency trading : opening and closing positions at a speed or volume that is not achievable in real market conditions, including order spamming or server flooding.
+Reverse or cross-account hedging: holding opposite positions on the same or a highly correlated instrument across two or more accounts (whether at the QT Group or elsewhere). Includes a QT Perp account against a QT Funded account.
+Group or coordinated trading : trading in coordination with another person, or placing materially identical trades to another trader at the same time, including through signal services, copy trading or shared expert advisors.
+All-or-nothing trading: risking all or most of the available loss limit on a single position or idea, including trading without suitable risk controls through high-impact events, or using Exposure above 75% of the daily loss limit.
+One-sided betting and position stacking : repeatedly or deliberately concentrating risk in a single direction on the same or highly correlated instruments, including by opening multiple positions in the same direction to build a larger combined exposure than the Programme Rules would permit as a single position, in a way that disregards sound risk management and is not consistent with a genuine, diversified trading approach.
+Account sharing or third-party management: allowing another person to trade your account, or trading another person’s account.
+Sharing an IP address : logging in or trading from the same IP address as another trader's Account or Trading Account may be treated as an indication of account sharing, third-party management or group trading. The QT Group may review the accounts concerned and treat the activity as a prohibited practice, which may be a Hard Breach. If you share a network with another person, for example in the same household or workplace, you should tell support in advance.
+Exploiting errors : taking advantage of any pricing, platform or administrative error.
+Exploiting perpetuals mechanics : on QT Perps, opening or holding positions mainly to collect Funding Payments; trading on stale, halted or paused market data; trading around the halt, settlement or oracle update of a Hyperliquid market; or opening positions of a size that could not have been filled at the displayed price in Hyperliquid's real order book.
+15.2 Consequences . If the Risk Team reasonably determines that you have engaged in a prohibited practice, the QT Group may (a) remove the affected trades and their profit from the calculation of any Performance Fee, (b) close the Trading Account as a Hard Breach, (c) close all linked Trading Accounts, and (d) refuse further Services. The QT Group will tell you in writing which practice it has identified and which trades are affected.
+15.3 Any practice not listed in clause 15.1 may be treated as prohibited only if the QT Group has published it, with a description and any threshold, on the Website before the trades concerned were placed.
+16. Inactivity
+16.1 If no trade is placed on a Trading Account for 14 consecutive calendar days (or 7 days for QT ONE Evaluation and Funded Accounts), the Trading Account will be closed as a Hard Breach. For QT Perps, the inactivity period is 7 days consecutive calendar days.
+17. Dashboard timings and records
+17.1 All times, cycles, cut-offs and records are determined by the time and data displayed on the Dashboard and trading server (for QT Perps, the Arca Trader platform), which prevail over any device, platform or third-party clock.
+17.2 The QT Group’s records of your trading activity are conclusive in the absence of manifest error.
+18. Platforms, pricing and technical matters
+18.1 QT Funded Trading Accounts are provided on MetaTrader 5 under the licence held by QT Pty. QT Perps Trading Accounts are provided on the Arca Trader web platform under a licence from its third-party provider. MetaTrader 5 is not available to residents of the United States.
+18.2 For QT Funded, simulated prices are derived from a third party LP in which QT Group is not liable for and are intended to reflect real market conditions, including spreads, slippage and gaps. For QT Perps, simulated prices are derived from Hyperliquid market data as set out in clause 40.
+18.3 The QT Group does not guarantee uninterrupted or error-free access to any platform. You are responsible for your own internet connection, devices, VPS and software.
+18.4 Errors . If a Trading Account is affected by a pricing error, platform malfunction or administrative error, the QT Group may correct the error, including by adjusting the balance or removing affected trades.
+18.5 Extraordinary market events. The QT Group is not responsible for losses or rule breaches caused by extraordinary market events, including sudden extreme price movements, market closures or loss of liquidity, and, for QT Perps, the halt, pause, delisting or settlement of a Hyperliquid market, an error or delay in Hyperliquid market data or oracle prices, and an outage of the Hyperliquid blockchain or of the Arca Trader platform. Trades executed at prices that are clearly off-market during such events may be adjusted or voided.
+18.6 You are solely responsible for losses and rule breaches arising from your own internet connection, devices, VPS, software, expert advisors, order entry errors and trading decisions. Prices on the Trading Account are simulated to reflect real market conditions, and slippage, spread widening and gaps are part of those conditions. They are not an error, and the QT Group is not responsible for any loss or rule breach caused by them. This clause does not apply to a fault in the QT Group’s own platform or price feed, which is dealt with under clause 18.4.
+19. Risk review and risk interviews
+19.1 The Risk Team may review any Trading Account at any time, and will review every Funded Account before approving a Performance Fee.
+19.2 As part of a review, the Risk Team may require you to attend a video interview, explain your strategy, or provide further information. If you do not respond within 10 Business Days of a request, the review may be concluded on the information available.
+19.3 The QT Group aims to schedule any required interview within one calendar month of the request.
+20. Responsible trading
+20.1 You must trade in a manner consistent with sound risk management, including having a defined trading plan, using appropriate position sizes and not trading in a way that disregards the risk limits of your Programme.
+20.2 If you believe your trading is becoming harmful, contact support@qtfunded.com and we will close your Account on request.
+PART D: QT CAPITAL, PROMOTIONS AND COMMUNITY
+21. QT Capital Programme
+21.1 QT Capital is an invitation-only programme operated by QT SVG. Participation is subject to a separate agreement issued with the invitation.
+21.2 All QT Capital accounts are simulated. Remuneration, tiers and progression are determined by the QT Group at its discretion and are set out in the QT Capital agreement. No level of remuneration is guaranteed.
+21.3 Joining QT Capital requires you to close your existing QT Funded Trading Accounts. While you participate in QT Capital you may not purchase further QT Funded Programmes.
+21.4 The QT Group may amend, suspend or end the QT Capital programme on 30 days’ notice.
+22. Promotions, competitions and giveaway accounts
+22.1 Promotions, discount codes and competitions are subject to the specific terms published with them, which prevail over these Terms for that promotion.
+22.2 Giveaway Accounts. Giveaway Accounts are provided free of charge to winners of a QT competition or giveaway. As a condition of holding a Giveaway Account, the winner must publish at least three public social media posts in Phase 1, three in Phase 2, and three after becoming funded, tagging QT. All Giveaway Accounts are subject to a 30-day payout cycle. A payout on a Giveaway Account will not be made until the posting condition for the relevant phase has been met. All other provisions of these Terms apply to Giveaway Accounts in the same way as to paid Accounts. Each post must remain public for at least 30 days.
+22.3 Reward Accounts. Reward Accounts are provided to clients who complete tasks to earn points. A client receives a Reward Account once they have earned enough points. As a condition of holding a Reward Account, the client must publish at least three public social media posts in Phase 1, three in Phase 2, and three after becoming funded, tagging QT. All Reward Accounts are subject to a 30-day payout cycle. A payout on a Reward Account will not be made until the posting condition for the relevant phase has been met. All other provisions of these Terms apply to Reward Accounts in the same way as to paid Accounts. Each post must remain public for at least 30 days.
+23. Affiliates
+23.1 Joining. Any client may take part in the QT affiliate programme by logging in to their Dashboard and creating an affiliate code or link. Taking part does not entitle an affiliate to any particular rate, tier, salary or benefit.
+23.2 KYC. No commission is paid unless the affiliate has completed KYC under clause 6.
+23.3 Commission and other benefits. Commission is paid only where, and in the amount, that the QT Group confirms to the affiliate, and only on qualifying purchases that the QT Group has verified. The QT Group decides at its sole discretion whether to pay commission, the basis and the amount, and may offer different arrangements to different affiliates, including payment for content that depends on their performance, and free accounts. Nothing in these Terms, on the Website or on the Dashboard is a promise of any rate, tier, minimum payment or benefit. The figures shown on the Dashboard are an estimate and are not a promise of payment. An arrangement with one affiliate does not give any other affiliate the same terms.
+23.4 Free accounts. Free accounts offered to affiliates are Reward Accounts and are subject to clause 22.3.
+23.5 Trading rules. An affiliate who also trades must follow the trading rules and the code of conduct in these Terms. A normal breach of the trading rules, such as exceeding a drawdown limit or a payout being denied on a trading account, affects only the trading account concerned. It does not affect commission that the affiliate has earned.
+23.6 Hard Breaches. A "Hard Breach" is any of the following: group trading, account sharing, or hedging against the QT Group, chargebacks, copyright infringement, disparagement of the QT Group by false or misleading statements, or abuse of a trading offer through any other prohibited trading practice listed in clause 15.1. If an affiliate commits a Hard Breach and is banned from the Services, all commission that is pending and has not yet been paid is forfeited, and the affiliate is not entitled to any further commission.
+23.7 Other terms and changes. If the QT Group agrees specific terms with an affiliate in writing, those terms apply to that affiliate instead of any conflicting part of this clause. The QT Group may change or end any affiliate arrangement, or the programme, with prior notice. A change does not affect commission already earned and verified before the notice.
+23.8 Other terms. Separate affiliate terms published on the Website may add to this clause. If they conflict with it, this clause applies, unless a written agreement with the affiliate says otherwise.
+24. Community standards and reviews
+24.1 You must not post or send abusive, threatening, harassing or discriminatory content in any QT Group community channel (including Discord) or to any member of staff, and must not spam or impersonate others.
+24.2 You must not make statements about the QT Group that you know to be false.
+24.3 Your right to review. Nothing in these Terms restricts you from publishing an honest review, opinion or account of your experience with the QT Group, including on review platforms and social media.
+24.4 Confidential information. You must not publish personal data of QT Group staff, or the content of the risk review materials the QT Group provides to you, without consent.
+PART E: GENERAL TERMS
+25. Intellectual property
+25.1 The Website, Dashboard, software, content, trade marks and logos (“Content and Marks”) are owned by or licensed to the QT Group.
+25.2 The QT Group grants you a limited, personal, non-exclusive, non-transferable and revocable licence to access and use the Services for your own non-commercial use in accordance with these Terms. You must not copy, reproduce, scrape, distribute, sell or create derivative works from any Content and Marks.
+25.3 Any feedback or suggestion you give the QT Group may be used by it without restriction or payment.
+26. Acceptable use of the Website and Dashboard
+26.1 You must not:
+use automated means (bots, scrapers, scripts) to access the Website or Dashboard, except approved expert advisors on Trading Accounts;
+attempt to circumvent, disable or interfere with any security feature;
+upload viruses or malicious code;
+create more than one Account or register using false details;
+use the Services for any fraudulent or unlawful purpose; or
+use the Services to compete with the QT Group or to develop a competing product.
+26.2 The QT Group may monitor the use of the Services, including trading activity, for breaches of these Terms and the Programme Rules. Where it reasonably believes that you have breached these Terms, it may take any step permitted by them, including those in clauses 15.2 and 29.2, may report unlawful activity to the relevant authorities, and may take legal action to protect its rights.
+27. Third-party services
+27.1 The Services rely on third-party providers, including platform, KYC and payment providers. You must comply with the terms of any third-party provider that apply to you. Where a provider restricts or blocks your access for compliance reasons, the QT Group may apply the same restriction.
+27.2 Links to third-party websites are provided for convenience. The QT Group is not responsible for third-party content.
+27.3 The Services may offer optional tools, dashboards, calculators or analytics, including tools provided by third parties. These are provided for convenience only, “as is” and “as available”, without warranty of any kind. You use them at your own risk, and nothing produced by an optional tool is investment advice or a guarantee of any result.
+27.4 Hyperliquid and Arca Trader. Neither Hyperliquid (including any third party that deploys a market on it) nor the provider of the Arca Trader platform is a party to these Terms or owes you any obligation under them. You have no account with, and no claim against, either of them through the Services.
+28. Privacy and data protection
+28.1 The QT Group processes your personal data in accordance with its Privacy Policy. The data controllers are as follows:
+(a) Payment information. QT Treasury Limited is the data controller for payment information, meaning the information needed to take payment for a Programme and to process refunds, chargebacks and payouts.
+(b) Trading data. Quant Tekel SVG is the data controller for trading data, meaning the information about your Trading Accounts, trades and performance.
+(c) Personal client information. Quant Tekel SVG holds all other personal information about you, because your contract is with it.
+(d) Segregation. Payment information and trading data are held separately. QT Treasury Limited does not access trading data, and Quant Tekel SVG does not access payment information.
+28.2 By using the Services you acknowledge that your personal data, will be shared between the Group Companies and with their service providers (including the provider of the Arca Trader platform for QT Perps) for the purposes described in the Privacy Policy, and may be transferred to Cyprus, St Vincent and the Grenadines, South Africa, the United States and other jurisdictions subject to appropriate safeguards where required by law.
+28.3 The QT Group retains trading and performance data, which may be used in anonymised form for analysis and product improvement.
+29. Suspension and termination
+29.1 You may close your Account at any time by contacting support@qtfunded.com . Closure does not entitle you to a refund explained under clause 8.
+29.2 The QT Group may suspend or terminate your Account or any Trading Account with immediate effect if:
+you breach these Terms or the Programme Rules;
+you fail KYC or provide false information;
+the QT Group is required to do so by law or by a regulatory, payment or platform provider; or
+you become resident in, or access the Services from, a Restricted Jurisdiction.
+29.3 On termination, clauses that by their nature are intended to survive (including clauses 8, 15, 25, 28, 30 to 34) remain in force.
+30. Disclaimer
+30.1 To the fullest extent permitted by law, the Services are provided “as is” and “as available”, and the QT Group excludes all warranties, conditions and representations, express or implied, including as to merchantability, fitness for a particular purpose and uninterrupted availability.
+30.2 Past simulated performance is not indicative of future results. Any educational content is for information only.
+31. Limitation of liability
+31.1 In no event will we or our directors, employees or agents be liable to you or any third party for any direct, indirect, consequential, exemplary, incidental, special, or punitive damages arising from your use of the services.
+32. Indemnity
+32.1 You agree to indemnify each Group Company against any loss, liability, claim or expense (including reasonable legal fees) arising from your breach of these Terms, your misuse of the Services or your violation of any law or third-party right.
+33. Complaints
+33.1 Complaints should be sent to support@qtfunded.com with the subject line “Complaint”, your Account email and the Trading Account number concerned. Alternatively, support@qtperpetuals.com in relation to QT Perps.
+34. Governing law and dispute resolution
+34.1 Governing law. These Terms, the Trader Agreement and any dispute or claim arising out of or in connection with them (including non-contractual disputes) are governed by the laws of Saint Vincent and the Grenadines.
+34.2 Negotiation first . Before starting any formal proceedings, a party must notify the other in writing of the dispute, and the parties must attempt in good faith to resolve it for at least 30 days.
+35. Electronic communications
+35.1 You consent to receive communications from the QT Group electronically, by email, on the Dashboard and on the Website, and agree that electronic communications, agreements and signatures satisfy any requirement that they be in writing.
+35.2 You are responsible for monitoring the email address on your Account, including spam and junk folders.
+35.3 Calls, video interviews and chat conversations with the QT Group may be recorded for training, quality, compliance and dispute resolution purposes, and you consent to this which we will tell you at the start of a call or interview.
+36. Miscellaneous
+36.1 Assignment . You may not assign or transfer your rights under these Terms. Any Group Company may assign or transfer its rights and obligations to another member of the QT Group or to a successor to its business on notice to you.
+36.2 Severability . If any provision of these Terms is found invalid or unenforceable, the remaining provisions continue in full force.
+36.3 No waiver. A failure or delay in enforcing any provision is not a waiver of it.
+36.4 Force majeure. No Group Company is liable for any failure or delay caused by events beyond its reasonable control, including failure of third-party platforms, payment providers, liquidity providers, market data providers (including Hyperliquid), blockchain networks or internet services.
+36.5 Language . These Terms are made in English. Any translation is for convenience only, and the English version prevails.
+36.6 The QT Group may migrate the Services, or any Trading Account, to a different platform, server, data provider or service provider. During a migration it may suspend trading or access for the period reasonably needed and will give you at least 7 days notice where practicable. Trading Accounts, balances and objectives will be carried over on equivalent terms. The QT Group is not liable for the termination or suspension of any third-party service, except as provided in clause 18.4.
+37. Contact
+QT Funded Support Email : support@qtfunded.com
+QT Perps Support Email: support@qtperpetuals.com
+Quant Tekel LLC Limited (operator of the QT Funded and QT Perps programmes): EuroHouse, Richmond Hill Road, Kingstown, St Vincent and the Grenadines QT Treasury Limited (payments and KYC): 10 Savva Kouti, Ineia, 8704 Paphos, Cyprus Quant Tekel (Pty) Ltd (platform licence holder): 1 Edgmere Road, Elfindale, Cape Town, Western Cape, 7945, South Africa
+PART F: QT PERPS
+38. Application of this Part
+38.1 Part F applies only to QT Perps Programmes and QT Perps Trading Accounts. Where this Part F or Schedule 4 conflicts with Parts A to E, this Part F and Schedule 4 prevail for QT Perps.
+39. Nature of QT Perps
+39.1 QT Perps is a simulated proprietary trading evaluation. All QT Perps Trading Accounts, at the Evaluation Stage and the Funded Stage, use virtual funds only.
+39.2 Your orders are filled inside the simulated environment of the Arca Trader platform. No order is sent to Hyperliquid or to any other exchange, blockchain or trading venue, and no trade is settled on any blockchain on your behalf.
+39.3 Every instrument offered on QT Perps is a Perpetual. Stock, index and commodity markets are simulated perpetual instruments that reference those markets. You do not own, and have no right to, any crypto asset, share, index, commodity or other underlying asset.
+39.4 You do not deposit, and the QT Group does not hold any money or digital assets for you. No wallet is created for you. The Programme Fee is a service fee and is not margin, a deposit or trading capital.
+40. Market data and pricing
+40.1 Prices and markets for QT Perps are taken from Hyperliquid market data. The QT Group may also use other market data sources to check or support that data.
+40.2 The use of Hyperliquid market data does not give you direct access to Hyperliquid or any other live trading venue.
+40.3 Simulated fills are provided directly from Hyperliquid. QT Perps has no involvement in, and is not responsible for, the accuracy, timing or price of any fill you receive.
+40.4 Some Hyperliquid markets, including many stock, index and commodity markets, are deployed and priced by third parties and not by Hyperliquid itself. Those third parties may set their own reference prices and may halt, pause or settle a market. If a referenced market is halted, paused, delisted or settled, the QT Group may suspend trading in the matching QT Perps instrument and may close any open simulated position at the last available price or the settlement price.
+40.5 Simulated fills are provided by Hyperliquid, and the QT Group does not adjust them. If you open or close a position at a fill that could not reasonably have been achieved in Hyperliquid's real order book at the time, because of its size, the liquidity available or the speed of execution, the QT Group may treat this as a breach of clause 15.1 (Exploiting errors) and take action under clause 18.4. That may include voiding the trade and any profit made from it.
+41. Trading hours
+41.1 QT Perps instruments are generally available 24 hours a day, 7 days a week, including weekends.
+41.2 Some stock, index and commodity instruments follow their own schedule and can pause. Trading hours differ by instrument and data provider. The QT Group may also suspend trading for platform maintenance.
+41.3 The QT Group is not responsible for price movements, gaps or rule breaches that happen while you hold a position through a pause, a weekend or a period of low liquidity.
+42. Leverage and margin
+42.1 The maximum leverage for each QT Perps instrument is set by the QT Group and is shown on the Arca Trader platform. Maximum leverage differs by instrument and may be different for instruments added later. The setting shown on the platform when you open a position is the one that applies to that position.
+42.2 The QT Group may add, change or remove the maximum leverage for any instrument at any time, including when it adds a new instrument, on notice on the Website, the Dashboard or the platform. In extraordinary market conditions it may reduce leverage, including for open positions, with immediate effect.
+42.3 Leverage magnifies simulated gains and losses. At maximum leverage, a small adverse price move can breach the maximum drawdown in clause 45. You are responsible for checking the leverage on each instrument before you trade it and for managing your position size.
+43. Liquidation
+43.1 If the margin supporting an open QT Perps position falls below the level the Arca Trader platform requires to keep it open, the platform may close that position automatically (a Liquidation)
+43.2 A Liquidation is simulated. The resulting loss, and any fee charged on it, counts towards your profit and loss and the maximum drawdown.
+43.3 A Liquidation does not by itself fail the Trading Account. The account fails only if the maximum drawdown in clause 45 is breached.
+44. Trading fees and Funding Payments
+44.1 A trading fee of 0.05% of the notional value of the position is charged when you open a position and again when you close it, including a closure by stop loss, take profit or Liquidation.
+44.2 Open positions are subject to Funding Payments every hour, based on the funding rate of the referenced Hyperliquid market at that time. When the funding rate is positive, long positions pay and short positions receive; when it is negative, short positions pay and long positions receive. Funding rates change every hour, differ by instrument and are set by Hyperliquid, not by the QT Group.
+44.3 Trading fees and Funding Payments count towards your profit and loss, the profit target and the maximum drawdown.
+45. Maximum drawdown
+45.1 Each QT Perps Trading Account has a maximum drawdown of 3% of its initial balance. There is no daily loss limit.
+45.2 The drawdown floor starts at the initial balance less 3%. The floor trails your highest equity in real time. Your equity is your balance plus any unrealised profit or loss on open positions, as shown on the Arca Trader platform. Whenever your equity reaches a new high, the floor moves up immediately, so that it is 3% of the initial balance below that high. The floor does not wait for the End of Day, and it never moves down. Unrealised profit therefore raises your floor even if you have not closed the position, and if you give that profit back, the floor stays at its highest level. For example, on a USD 10,000 account the floor starts at USD 9,700. If your equity reaches USD 10,220 during the day, the floor moves to USD 9,920 straight away. If your equity then falls back to USD 10,050, the floor stays at USD 9,920.
+45.3 The floor stops rising once it reaches the initial balance. It never rises above the initial balance.
+45.4 Payout lock. When you make your first Performance Fee request on a Funded Account, the floor is set at the initial balance, if it is not there already, and stays there for the life of that account. From then on you must keep your equity above the initial balance at all times. Any loss, fee, Funding Payment or Performance Fee deduction that takes your equity to or below the initial balance is a Hard Breach (see clause 47.5).
+45.5 If your equity, including open profit and loss, trading fees and Funding Payments, falls to or below the floor at any time, it is a Hard Breach
+46. Evaluation
+46.1 The QT Perps Evaluation has one phase. To pass, you must reach the profit target of 8% of the initial balance, trade on at least 3 Trading Days and not breach the maximum drawdown or any other Programme Rule.
+46.2 There is a 21 day time limit to complete the Evaluation.
+46.3 You may hold any number of QT Perps Evaluation accounts.
+47. Funded Stage and Performance Fees
+47.1 The Profit Split for QT Perps is 80%.
+47.2 You may request a Performance Fee when all of the following are met:
+(a) you have traded on at least 3 Trading Days since the start of the Funded Account or since your last request;
+(b) your simulated profit is at least 1% of the initial balance; and
+(c) your best Trading Day accounts for no more than 40% of your total simulated profit at the time of the request.
+47.3 Not meeting the 40% rule does not fail the account. You may continue trading until the rule is met.
+47.4 The maximum in a single request is 5% of the initial balance
+47.5 Payouts reduce your balance. The amount of each Performance Fee request is deducted from the simulated balance of the Funded Account. If that deduction leaves your equity at or below the floor set under clause 45.4, it is a Hard Breach and the account fails. It is your responsibility to request an amount that leaves enough room above the floor for your next trades. Example: a USD 10,000 Funded Account has a balance of USD 10,500 and no open positions, so the floor is USD 10,000. A request for the maximum USD 500 would leave USD 10,000, which is at the floor, and is a Hard Breach. A request for USD 300 leaves USD 10,200, so the account keeps USD 200 of room above the floor.
+47.6 Performance Fees are paid in cryptocurrency to a wallet address that you provide and control. You must give a correct address on the correct network. Blockchain transfers cannot be reversed, and the QT Group is not responsible for a payment sent to an address or network that you gave in error. Network fees are borne by you.
+48. Crypto and perpetuals risk
+48.1 Crypto assets and perpetual futures are highly volatile. Prices can move sharply within seconds, at any hour and at weekends, including through flash crashes, Liquidation cascades, oracle errors and actions by market deployers.
+48.2 Simulated trading results may differ materially from results in live markets because of liquidity, spreads, funding rates, slippage, execution and Liquidation conditions.
+48.3 Except as stated in clause 18.4, the QT Group is not responsible for simulated losses or rule breaches caused by market movements, Funding Payments, Liquidations or the events in clause 18.5.
+49. Linked accounts across Brands
+49.1 The QT Group may treat your QT Funded and QT Perps Accounts and Trading Accounts as linked for the purposes of KYC, account limits, prohibited trading practices (clause 15), risk review (clause 19) and termination (clause 29).
+50. Changes to QT Perps
+50.1 The QT Group may add or remove QT Perps instruments, and change trading fees or trading hours, on notice on the Website or Dashboard. Any other change to the Programme Rules or Schedule 4 is made under clause 3 and may apply to Trading Accounts you already hold.
+SCHEDULE 1: QT GROUP ENTITY DISCLOSURE
+This Schedule summarises, in one place, the QT Group companies referred to in clause 1 and their roles. It forms part of these Terms:
+QT Funded programmes are operated by Quant Tekel LLC Limited, St Vincent and the Grenadines. Programme fees are received by QT Treasury Limited (HE 487624), Cyprus, which also performs identity verification. All QT Funded accounts are simulated and use no real funds. QT Funded programmes are not regulated financial services and are not covered by any FSCA authorisation. Quant Tekel (Pty) Ltd is a separate authorised financial services provider regulated by the Financial Sector Conduct Authority (FSP No. 53227), and holds the MetaTrader 5 licence used for the programmes. Nothing on this website is investment advice. Programmes are not available in restricted jurisdictions.
+QT Perps (QT Perpetuals) programmes are also operated by Quant Tekel LLC (3984 LLC 2025), St Vincent and the Grenadines, and fees for them are received by QT Treasury Limited (HE 487624), Cyprus. QT Perps accounts are simulated and use no real funds. Orders are filled in a simulated environment on the Arca Trader platform using market data from Hyperliquid, and are not sent to Hyperliquid or any other live market. QT Perps is not a broker, cryptocurrency exchange or custodian, and the FSCA authorisation held by Quant Tekel (Pty) Ltd does not extend to it.
+SCHEDULE 2: QT FUNDED PROGRAMME PARAMETERS
+Parameter QT One QT Two QT Power QT Instant
+Evaluation phases 1 2 2 None
+Profit target 6% 8%/5% 6%/6% n/a
+Daily loss limit 3% Static 4% Static 4% Static 3% Static
+Maximum Loss 6% Trailing 8% Static 8% Static 6% Trailing. After payout the maximum loss is locked at the starting balance.
+Minimum Trading Days (Eval) None 4 Per Phase 4 Per Phase None
+Minimum Trading Days (Funded) 4 4 at +0.5% 4 per phase 4 at 1%
+Consistency Requirement None None 35% Eval & Funded 30%
+Drawdown needed on withdrawal None None None +3% Buffer Requirement
+Floating loss / Risk Exposure 1% maximum total floating loss at any time. 1% maximum floating loss. Usage of 75% of daily drawdown is a hard breach 1% maximum per symbol
+Stop Loss within 60 seconds None Yes None Yes
+News Trading No restriction Restricted; profit forfeited No restriction No restriction
+Profit Split 70% 80% 80% 100%
+Payout Cycle 4 Days 14 Days 14 Days 14 Days
+Minimum Performance Fee request 3% None None 5% before the minimum buffer requirement of 3%. Therefore, the first payout requires 8%.
+Profit cap per cycle None 5% of the initial balance per payout cycle. Any additional profit will be withdrawn before your next cycle. None None
+Inactivity Limit 7 Days 14 Days 14 Days 14 Days
+Account Sizes USD 5K to 100K USD 10K to 200k USD 5K to 100k USD 5K to 100K
+Platforms MT5 MT5 MT5 MT5
+Leverage FX 1:30
+Metal/Indices: 1:15
+Crypto: 1:1 FX 1:30
+Metal/Indices: 1:15
+Crypto: 1:1 FX 1:30
+Metal/Indices: 1:15
+Crypto: 1:1 FX 1:30
+Metal/Indices: 1:15
+Crypto: 1:1
+SCHEDULE 3: RESTRICTED JURISDICTIONS
+The Services, under both the QT Funded and QT Perps Brands, are not available to residents or citizens of, or persons accessing the Services from, any of the following: Belarus, Egypt, Iran, Iraq, Myanmar, North Korea, South Korea, Russia and Syria. They are also not available in any other jurisdiction where the offering would be contrary to local laws or regulations.
+Platform restrictions (QT Funded). MetaTrader 5 is not available to residents of the United States or Canada, or of Russia.
+QT Perps. QT Perps accepts eligible clients from the United States, subject to applicable laws, regulations, identity verification and Programme eligibility requirements.
+SCHEDULE 4: QT PERPS PROGRAMME PARAMETERS
+Programme: QT ONE PERPS
+Parameter QT One Perps
+Evaluation Phases 1
+Profit Target 8% of initial balances
+Daily Loss Limit None
+Maximum Drawdown 3% trailing; stops at the initial balance; locks at the initial balance on the first Performance Fee request (clause 45). After that, equity must stay above the initial balance at all times: a loss or a payout deduction that leaves equity at or below it is a Hard Breach (clauses 45.4 and 47.5)
+Minimum Trading Days (Evaluation) 3
+Trading Days before each performance fee request 3
+Consistency Requirement 40%
+Profit Split 80%
+Min Performance Fee Request 1%
+Max Performance Fee Request 5%
+Payout Processing Review and payment on the same day within GMT business hours
+Paid In Cryptocurrency
+Trading Fee 0.05% of notional to open and 0.05% to close
+Inactivity Limit 7 days
+Platform Arca Trader
+Market Data Hyperliquid
+Account Sizes USD 5K to 150k
+Evaluation Time Limit 21 Days
 QT FUNDED
 All accounts use simulated capital.
 Trustpilot Discord YouTube Instagram X

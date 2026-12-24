@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Finamark Connecting Finamark to Rithmic Connecting Finamark to Rithmic
 Learn how to connect Finamark to Rithmic and ensure smooth trading.
-Updated this week
+Updated over a week ago
 Copy for LLM
 Complete the following steps to complete your connection to Rithmic so that your platform will have access to Rithmic data and trading:
 The first field specific to RIthmic is System Name. Click here for a dropdown box to select which Rithmic system: DayTraders.com .

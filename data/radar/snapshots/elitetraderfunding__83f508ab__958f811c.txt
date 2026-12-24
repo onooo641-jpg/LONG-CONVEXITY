@@ -88,7 +88,7 @@ Trading for another user, whether within the same household or remotely, is stri
 Q: Am I allowed to hold trades overnight? No. All trades must be closed one minute before market close. Times vary by instrument. Check CME Market Hours for details.
 Example: ES traders must close all positions before 3:59 p.m. CST on a normal trading day. New trades may be opened at 5:00 p.m. CST. Holiday hours vary.
 7. Weekly Trading Requirement
-Traders must execute at least one trade per week to keep their account active. If you cannot trade, notify ETF via the self‑serve form . Missing a week will result in account closure and void rewards. Applies to all account types.
+Traders must execute at least one trade per week to keep their account active. If you can't trade during a week, email Customer Service at support@elitetraderfunding.com before that week starts to request a trading break. Missing a week will result in account closure and void rewards. Applies to all account types.
 8. Loss Limit Rule
 Once a trader earns 20% profit on their Elite Sim‑Funded account, a new loss limit applies. If you lose 35% or more of your total profit from that point, ETF may remove your account from the Elite Sim program. This overrides the initial max drawdown and disqualifies you from the Live Elite program. This rule promotes risk management and capital protection.
 This assessment occurs during audits or reward requests, where accounts are checked for stability.

@@ -7,7 +7,7 @@ Trading rules
 News trading
 News trading
 Tier-1 news in the Evaluation and Elite Account stages.
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 Evaluation: Tier-1 news trading is allowed.
 Elite Account: a profitable simulated trade placed in a restricted news window is voided, not a breach. A losing trade is not voided. The account stays active and the voided trade doesn't count.

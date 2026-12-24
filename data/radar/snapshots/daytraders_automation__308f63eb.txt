@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms NinjaTrader NinjaTrader Trade Copier – Complete Setup Guide NinjaTrader Trade Copier – Complete Setup Guide
 Version 2.1.3.2 · Free for all NinjaTrader 8 traders · No license. No subscription. No limits.
-Updated this week
+Updated over a week ago
 Copy for LLM
 What Is Trade Copier?
 Trade Copier is a free, professional-grade order replication tool for NinjaTrader 8. Place a trade on one account and it instantly copies to as many accounts as you want.
@@ -171,10 +171,10 @@ What you expected vs. what happened
 Account names (leader and followers)
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-ArcTrader Platform Overview
 Trade Copier – Onyx
 Connect to Onyx: Step-by-Step Setup
 rTrader Pro Copier
+Supported Platforms
 Automation, AI and Trade Copiers
 On this page
 What Is Trade Copier?

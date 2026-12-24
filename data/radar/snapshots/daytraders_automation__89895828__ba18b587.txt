@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ATAS Connecting ATAS to Rithmic Connecting ATAS to Rithmic
 Learn how to connect ATAS to Rithmic for seamless trading.
-Updated this week
+Updated over a week ago
 Copy for LLM
 For updated instructions on how to connect ATAS to Rithmic, please visit their connection guide .
 There are two ways to connect your Rithmic account to ATAS:
@@ -113,9 +113,9 @@ When you receive such messages, ATAS will require confirmation for any new order
 Disclaimer: ATAS is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from ATAS. For setup, feature or billing questions, please contact ATAS's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
-Can't Login, Rithmic
 Connecting Quantower to Rithmic
 Supported Platforms
 On this page
