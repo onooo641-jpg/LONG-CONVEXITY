@@ -606,3 +606,4 @@ Not a separate idea, so not numbered.
 | CFDFIVE (24 Dec) | FundingPips 5K as the first step of the whole plan | PASS only at $150 and $200 starts; from $250 the 10K stays. docs/PREREG_CFDFIVE_20261224.md |
 | CFDRETRY (24 Dec) | plan flaw: after a first payout nothing is bought while cash is $111-332, even with nothing open | Fix ADOPTED at $500 and $750 (better on every figure); option at $350 (more profit, more often loses the start). docs/PREREG_CFDRETRY_20261224.md |
 | CFDGROW (24 Dec) | plan flaw: small early accounts block bigger ones | ADD at FundingPips ADOPTED at $750 (two years +12 / +17%), option at $500; swapping small FXIFY accounts for bigger ones and buying Finotive / Blueberry / WSFunded in small sizes are worse. docs/PREREG_CFDGROW_20261224.md |
+| CFDBESTSIZE | Best account size by ROI at each CFD firm | `docs/PREREG_CFDBESTSIZE_20261224.md` | Descriptive: 100K or 200K best everywhere; buying plan unchanged |

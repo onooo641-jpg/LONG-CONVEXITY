@@ -1,0 +1,92 @@
+account: size | price | profit/yr | all fees/yr | profit / all fees | out of pocket from day one, typical / bad (+1 point) | profit / out of pocket    (2024-26, 200 histories)
+Finotive 1-Phase Pro 100K: published average 58,588, cash 6,986; fee amounts [914]
+  check, published cash = worst losing stretch: 6,986 / 10,998 against 6,986 / 10,998
+     50K |    514 |   28,274 |   8,182 |   346% |  1,382 /  3,637 |  2046%
+    100K |    914 |   58,588 |  14,549 |   403% |  2,342 /  5,951 |  2502%  (published size)
+    200K |  1,799 |  117,620 |  28,636 |   411% |  4,597 / 11,556 |  2559%  <- best
+Venus 1-Step 100K: published average 52,341, cash 1,350; fee amounts [450]
+  check, published cash = worst losing stretch: 1,350 / 2,250 against 1,350 / 2,250
+    100K |    450 |   52,341 |   1,373 |  3813% |    450 /  1,560 | 11631%  <- best  (published size)
+Finotive 1-Phase 100K: published average 41,444, cash 5,850; fee amounts [650]
+  check, published cash = worst losing stretch: 5,850 / 10,194 against 5,850 / 10,194
+    2.5K |     40 |      534 |     554 |    96% |    200 /    635 |   267%
+      5K |     70 |    1,394 |     969 |   144% |    280 /    982 |   498%
+     10K |    110 |    3,411 |   1,523 |   224% |    440 /  1,344 |   775%
+     25K |    250 |    9,123 |   3,461 |   264% |  1,000 /  2,896 |   912%
+     50K |    450 |   18,999 |   6,230 |   305% |  1,780 /  4,861 |  1067%
+    100K |    650 |   41,444 |   8,998 |   461% |  2,014 /  5,914 |  2058%  (published size)
+    200K |  1,160 |   84,795 |  16,059 |   528% |  3,480 / 10,344 |  2437%  <- best
+Blueberry Prime 2-Step 100K: published average 40,435, cash 7,308; fee amounts [812, 1624]
+  check, published cash = worst losing stretch: 7,308 / 11,601 against 7,308 / 11,601
+    2.5K |     37 |      787 |     343 |   230% |    148 /    410 |   532%
+      5K |     69 |    1,718 |     639 |   269% |    276 /    759 |   623%
+     10K |    112 |    3,747 |   1,037 |   361% |    448 /  1,133 |   836%
+     25K |    206 |   10,078 |   1,908 |   528% |    824 /  2,060 |  1223%
+     50K |    406 |   20,216 |   3,760 |   538% |  1,624 /  4,060 |  1245%
+    100K |    812 |   40,435 |   7,519 |   538% |  3,248 /  8,120 |  1245%  (published size)
+    200K |  1,462 |   82,348 |  13,539 |   608% |  5,848 / 14,620 |  1408%  <- best
+WSFunded Ultra 100K: published average 32,405, cash 4,761; fee amounts [529]
+  check, published cash = worst losing stretch: 4,761 / 8,464 against 4,761 / 8,384
+    2.5K |     23 |      526 |     189 |   278% |     92 /    345 |   572%
+      5K |     49 |    1,286 |     403 |   320% |    196 /    677 |   656%
+     10K |     79 |    2,939 |     649 |   453% |    265 /    956 |  1110%
+     25K |    189 |    7,601 |   1,553 |   490% |    567 /  2,268 |  1341%
+     50K |    299 |   15,903 |   2,456 |   647% |    897 /  3,588 |  1773%
+    100K |    529 |   32,401 |   4,346 |   746% |  1,587 /  6,348 |  2042%  <- best  (published size)
+FundingPips 1-Step Flex 100K: published average 28,593, cash 2,664; fee amounts [666]
+  check, published cash = worst losing stretch: 2,664 / 4,662 against 2,664 / 4,662
+      5K |     66 |    1,194 |     246 |   485% |    132 /    396 |   905%
+     10K |    111 |    2,612 |     414 |   631% |    222 /    576 |  1177%
+     25K |    255 |    6,780 |     951 |   713% |    510 /  1,275 |  1329%
+     50K |    353 |   14,198 |   1,316 |  1079% |    706 /  1,765 |  2011%
+    100K |    666 |   28,593 |   2,483 |  1151% |  1,332 /  3,330 |  2147%  <- best  (published size)
+BrightFunded Bright 100K: published average 28,479, cash 6,296; fee amounts [525]
+  check, published cash = worst losing stretch: 6,296 / 10,729 against 6,296 / 10,729
+      5K |     52 |    1,093 |     550 |   199% |    310 /  1,011 |   352%
+     10K |     96 |    2,359 |   1,018 |   232% |    517 /  1,770 |   456%
+     25K |    206 |    6,319 |   2,188 |   289% |  1,056 /  3,472 |   599%
+     50K |    305 |   13,787 |   3,241 |   425% |  1,524 /  5,004 |   905%
+    100K |    525 |   28,479 |   5,580 |   510% |  2,624 /  7,928 |  1086%  <- best  (published size)
+    200K |  1,042 |   57,036 |  11,079 |   515% |  5,208 / 15,739 |  1095%
+FXIFY Pay Later 200K: published average 25,694, cash 4,136; fee amounts [5, 1029]
+  check, published cash = worst losing stretch: 4,136 / 6,219 against 4,136 / 6,219
+     10K |     79 |    1,124 |     351 |   320% |    168 /    366 |   669%
+     25K |    184 |    2,955 |     780 |   379% |    378 /    771 |   782%
+     50K |    345 |    6,046 |   1,438 |   420% |    700 /  1,415 |   864%
+    100K |    569 |   12,613 |   2,354 |   536% |  1,148 /  2,311 |  1099%
+    200K |  1,029 |   25,694 |   4,234 |   607% |  2,068 /  4,151 |  1242%  <- best  (published size)
+Blueberry Flex 1-Step 100K: published average 25,188, cash 2,505; fee amounts [835, 1670]
+  check, published cash = worst losing stretch: 2,505 / 5,010 against 2,505 / 5,010
+      5K |    105 |      974 |     302 |   322% |    210 /    525 |   464%
+     10K |    155 |    2,236 |     446 |   501% |    310 /    657 |   721%
+     25K |    330 |    5,911 |     950 |   622% |    657 /  1,321 |   899%
+     50K |    490 |   12,368 |   1,411 |   877% |    727 /  1,960 |  1702%
+    100K |    835 |   25,188 |   2,404 |  1048% |  1,024 /  3,340 |  2461%  <- best  (published size)
+FTMO 2-Step Swing 100K: published average 21,098, cash 2,376; fee amounts [594]
+  check, published cash = worst losing stretch: 2,376 / 4,752 against 2,376 / 4,752
+     10K |     98 |    1,919 |     306 |   627% |    196 /    589 |   980%
+     25K |    275 |    4,840 |     860 |   563% |    550 /  1,659 |   880%
+     50K |    380 |   10,261 |   1,187 |   865% |    759 /  2,277 |  1352%
+    100K |    594 |   21,098 |   1,857 |  1136% |  1,188 /  3,437 |  1776%  <- best  (published size)
+    200K |  1,188 |   42,193 |   3,715 |  1136% |  2,376 /  6,875 |  1776%
+AIFO 2-Step 100K (waiting): published average 32,472, cash 3,143; fee amounts [449]
+  check, published cash = worst losing stretch: 3,143 / 5,996 against 3,143 / 5,996
+     10K |     79 |    2,990 |     502 |   596% |    237 /    801 |  1262%
+     25K |    169 |    7,738 |   1,074 |   720% |    507 /  1,690 |  1526%
+     50K |    259 |   16,008 |   1,646 |   972% |    777 /  2,483 |  2060%
+    100K |    449 |   32,472 |   2,854 |  1138% |  1,347 /  4,148 |  2411%  (published size)
+    200K |    849 |   65,247 |   5,397 |  1209% |  2,547 /  7,763 |  2562%  <- best
+CMC Direct 100K (waiting): published average 34,417, cash 5,248; fee amounts [549]
+  check, published cash = worst losing stretch: 5,248 / 7,881 against 5,248 / 7,881
+     10K |    149 |    1,803 |   2,290 |    79% |    745 /  2,245 |   242%
+     25K |    249 |    6,802 |   3,827 |   178% |    996 /  2,500 |   683%
+     50K |    349 |   15,990 |   5,364 |   298% |  1,047 /  2,807 |  1527%
+    100K |    549 |   34,417 |   8,438 |   408% |  1,647 /  4,392 |  2090%  <- best  (published size)
+Audacity Ability One 100K (waiting): published average 24,062, cash 7,686; fee amounts [549]
+  check, published cash = worst losing stretch: 7,686 / 13,176 against 7,686 / 13,176
+      5K |     49 |    1,006 |     455 |   221% |    294 /    980 |   342%
+     10K |     79 |    2,186 |     734 |   298% |    474 /  1,509 |   461%
+     25K |    195 |    5,487 |   1,812 |   303% |  1,170 /  3,724 |   469%
+     50K |    329 |   11,532 |   3,058 |   377% |  1,974 /  6,284 |   584%
+    100K |    549 |   24,063 |   5,102 |   472% |  3,294 / 10,486 |   731%  (published size)
+    200K |  1,049 |   48,574 |   9,749 |   498% |  6,294 / 19,972 |   772%  <- best

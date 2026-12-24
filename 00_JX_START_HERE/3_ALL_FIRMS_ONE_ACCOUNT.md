@@ -4,7 +4,7 @@
 
 Money in dollars. Simulated averages for one account each, 2024-26; nothing has traded real money yet. The same table as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
-| Account | Type | Status | Price | Profit per year | Spreads 1 point worse | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of a losing run | All fees per year | ROI on all fees % | Own cash, typical / bad case | ROI on own cash % | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
+| Account | Type | Status | Price | Profit per year | Spreads 1 point worse | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of a losing run | All fees per year | ROI on all fees % | Worst losing stretch, typical / bad case | Profit ÷ worst stretch % | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | FundingPips 1-Step Flex $100K | CFD | Ready | $666 | 28,593 | 25,962 | 22,431 | 13,198 | 0% | 2,483 | 1,151 | 2,664 / 4,662 | 1,070 | 1,332 / 2,664 / 5,328 | 66 / 165 | 3,543 |
 | FTMO 2-Step Swing $100K | CFD | Ready | $594 | 21,098 | 18,512 | 9,648 | 6,265 | 0.5% | 1,857 | 1,136 | 2,376 / 4,752 | 890 | 1,782 / 3,564 / 5,346 | 138 / 414 | 4,059 |
@@ -25,15 +25,15 @@ Money in dollars. Simulated averages for one account each, 2024-26; nothing has 
 | Topstep 50K | Futures (Z) | Passes | $49 a month + $149 at the pass | 3,549 | - | -113 | -1,061 | 17% | 3,320 | 107 | 3,058 / 4,775 | 120 | 1,907 / 3,571 / 5,250 | 109 / 339 | 1,660 |
 
 - **Profit** already has all fees taken off. "Weaker market" is 2016-23 (CFD rows also with spreads 1 point worse). "Losing run" = an account that loses money over the nearly three simulated years.
-- **Own cash** = the most of your own money in at once; bad case = 1 in 10. **Fees to a first payout** use the worse of the two markets.
-- CFD cash, days and payouts have spreads 1 point worse. AIFO, CMC and Audacity assume no commission. Elevate's price is per account in a 5-pack.
+- **Worst losing stretch** = the most fees paid between payouts at any time; bad case = 1 in 10. Own money from day one is typically a third to a half of it. **Fees to a first payout** use the worse of the two markets.
+- CFD worst stretch, days and payouts have spreads 1 point worse. AIFO, CMC and Audacity assume no commission. Elevate's price is per account in a 5-pack.
 
 ## All passing firms at a glance: 11 CFD, 4 futures (24 Dec)
 
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
-**Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "On own cash" = yearly profit ÷ the most of your own money in at once (payouts pay the later fees).
+**Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "÷ worst stretch" = yearly profit ÷ the most fees paid between payouts at any time.
 
-| # | CFD account | Profit per year | All fees per year | ROI on all fees | Own cash needed | ROI on own cash | Days to first payout | First payout | Status |
+| # | CFD account | Profit per year | All fees per year | ROI on all fees | Worst losing stretch | Profit ÷ worst stretch | Days to first payout | First payout | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | FundingPips 1-Step Flex | $28,600 | $2,500 | **1,150%** | $2,700 | 1,070% | 66 | $3,500 | Ready |
 | 2 | FTMO 2-Step Swing | $21,100 | $1,900 | **1,140%** | $2,400 | 890% | 138 | $4,100 | Ready |
@@ -49,7 +49,7 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | 10 | CMC Direct | $34,400 | $8,400 | 410% | $5,200 | 660% | 53 | $2,800 | Waiting: commission, bot rebuild |
 | 11 | Audacity Ability One | $24,100 | $5,100 | 470% | $7,700 | 310% | 182 | $14,400 | Waiting: lot size, may lose money |
 
-| # | Futures account (Z) | Profit per year | All fees per year | ROI on all fees | Own cash needed | ROI on own cash | Days to first payout | First payout |
+| # | Futures account (Z) | Profit per year | All fees per year | ROI on all fees | Worst losing stretch | Profit ÷ worst stretch | Days to first payout | First payout |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Lucid Flex 50K | $5,900 | $2,500 | **240%** | $1,800 | 340% | 72 | $1,600 |
 | 2 | Elevate X Standard 50K | $4,000 | $3,200 | **130%** | $3,100 | 130% | 128 | $1,700 |
@@ -58,7 +58,7 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 
 **Totals if every account in the group runs at once**
 
-| Group | Profit per year (fees already taken off) | All fees per year | ROI on all fees | Own cash needed |
+| Group | Profit per year (fees already taken off) | All fees per year | ROI on all fees | Worst losing stretch |
 |---|---|---|---|---|
 | **6 ready CFD accounts without ⚠** | **$169,500** | **$24,100** | 700% | $25,300 |
 | 4 ready CFD accounts with ⚠ | $184,800 | $29,300 | 630% | $18,900 |
@@ -66,10 +66,10 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | 3 waiting CFD accounts | $91,000 | $16,400 | 550% | $16,100 |
 | 4 futures accounts | $17,400 | $11,100 | 160% | $10,000 |
 
-- Payouts pay most of the yearly fees, so your own cash is less than all fees. In a bad case the 10 ready CFD accounts need about $75,000 of your own cash.
+- The worst stretch can come after payouts, so it is not all your own money. From day one the 10 ready CFD accounts need about $18,000 of your own money (bad case about $50,000, all added up).
 
 - Small accounts have a much lower ROI than these. A Finotive $2.5K makes about 66% on all fees in a typical year.
-- Profit at quoted spreads; own cash, days and first payout with spreads 1 point worse. All CFD accounts take the same trade, so they win and lose together.
+- Profit at quoted spreads; worst stretch, days and first payout with spreads 1 point worse. All CFD accounts take the same trade, so they win and lose together.
 - Extra: FundedHero (your own session strategies) and TradeDay (5 accounts only). Not recommended: Hex, Alpha Forex Capital, Atlas.
 
 ## Details: all firms on one basis: one account each (23 Dec, current bot settings)

@@ -1,4 +1,4 @@
-Account,Type,Status,Price,Profit per year,Spreads 1 point worse,Weaker market 2016-23,Bad luck (1 in 20),Chance of a losing run,All fees per year,ROI on all fees %,"Own cash, typical / bad case",ROI on own cash %,Fees to a first payout: 50 / 80 / 95% chance,"Days to first payout, typical / slow",First payout
+Account,Type,Status,Price,Profit per year,Spreads 1 point worse,Weaker market 2016-23,Bad luck (1 in 20),Chance of a losing run,All fees per year,ROI on all fees %,"Worst losing stretch, typical / bad case",Profit ÷ worst stretch %,Fees to a first payout: 50 / 80 / 95% chance,"Days to first payout, typical / slow",First payout
 FundingPips 1-Step Flex $100K,CFD,Ready,$666,"28,593","25,962","22,431","13,198",0%,"2,483","1,151","2,664 / 4,662","1,070","1,332 / 2,664 / 5,328",66 / 165,"3,543"
 FTMO 2-Step Swing $100K,CFD,Ready,$594,"21,098","18,512","9,648","6,265",0.5%,"1,857","1,136","2,376 / 4,752",890,"1,782 / 3,564 / 5,346",138 / 414,"4,059"
 Blueberry Flex 1-Step $100K,CFD,Ready,$835,"25,188","23,154","12,274","7,387",0%,"2,404","1,048","2,505 / 5,010","1,010","2,505 / 3,340 / 5,845",124 / 312,"2,909"
