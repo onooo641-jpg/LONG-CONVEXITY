@@ -11,7 +11,28 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Best size at each CFD firm (24 Dec, latest)
+## Every stat for a $10K account (24 Dec, latest)
+
+One account each, simulated. Profit is after all fees. Finotive Pro and Venus: no $10K price found.
+
+| Account | Price | Profit per year | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of losing | All fees per year | ROI on all fees | Out of pocket, typical / bad | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **FundingPips Flex** | $111 | $2,610 | $1,940 | $1,040 | 0% | $410 | **630%** | $220 / $580 | $222 / $444 / $666 | 66 / 165 | $340 |
+| FTMO Swing | $98 | $1,920 | $760 | $420 | 3% | $310 | 630% | $200 / $590 | $294 / $490 / $979 | 138 / 414 | $390 |
+| Blueberry Flex | $155 | $2,240 | $910 | $460 | 1% | $450 | 500% | $310 / $660 | $310 / $620 / $1,085 | 124 / 312 | $280 |
+| Blueberry Prime | $112 | $3,750 | $2,570 | $1,510 | 0% | $1,040 | 360% | $450 / $1,130 | $448 / $784 / $1,344 | 95 / 229 | $840 |
+| FXIFY Pay Later | $5 + $79 at the pass | $1,120 | $750 | $190 | 2.5% | $350 | 320% | $170 / $370 | $168 / $257 / $430 | 113 / 327 | $310 |
+| BrightFunded Bright | $96 | $2,360 | $1,030 | -$10 | 5.5% | $1,020 | 230% | $520 / $1,770 | $574 / $1,053 / $2,201 | 110 / 305 | $640 |
+| WSFunded Ultra ⚠ | $79 | $2,940 | $2,010 | $550 | 2% | $650 | 450% | $270 / $960 | $237 / $632 / $1,106 | 103 / 334 | $590 |
+| Finotive 1-Phase ⚠ | $110 | $3,410 | $2,340 | $1,270 | 0.5% | $1,520 | 220% | $440 / $1,340 | $330 / $660 / $1,210 | 47 / 134 | $260 |
+| AIFO (waiting) | $79 | $2,990 | $1,660 | $930 | 0.5% | $500 | 600% | $240 / $800 | $316 / $632 / $1,027 | 111 / 345 | $640 |
+| CMC Direct (waiting) | $149 | $1,800 | $630 | -$40 | 6% | $2,290 | 80% | $750 / $2,250 | $447 / $1,043 / $1,788 | 53 / 132 | $260 |
+| Audacity (waiting) | $79 | $2,190 | $1,020 | $190 | 2.5% | $730 | 300% | $470 / $1,510 | $632 / $1,343 / $2,528 | 182 / 548 | $1,440 |
+
+- Payouts under $500 have $15 taken off (assumed transfer cost). Fees to a first payout use the worse of the two markets; out of pocket, days and first payout have spreads 1 point worse; "weaker market" too.
+- FundingPips, FTMO, Blueberry Flex and FXIFY: fees to a first payout from 800 runs with the bot's payout-request rule; the others 200 runs.
+
+## Best size at each CFD firm (24 Dec)
 
 The size with the highest profit ÷ all fees paid. One account, simulated 2024-26. "Out of pocket" = your own money from day one, before payouts carry it (spreads 1 point worse).
 

@@ -1,0 +1,12 @@
+$10K account | price | profit/yr | +1 point | 2016-23 +1 point | bad luck (5%) | losing | fees/yr | profit / fees | out of pocket typical / bad | first payout | fees before it, worse market 50 / 80 / 95%
+  Finotive 1-Phase 100K                | 110 | 3,411 | 3,062 | 2,335 | 1,274 | 0.5% | 1,523 | 224% | 440 / 1,344 | 259 | 330 / 660 / 1,210   (check: published size 2016-23 31,660 against 31,660)
+  Blueberry Prime 2-Step 100K          | 112 | 3,747 | 3,370 | 2,572 | 1,506 | 0.0% | 1,037 | 361% | 448 / 1,133 | 843 | 448 / 784 / 1,344   (check: published size 2016-23 29,381 against 29,380)
+  WSFunded Ultra 100K                  | 79 | 2,939 | 2,601 | 2,009 | 546 | 2.0% | 649 | 453% | 265 / 956 | 588 | 237 / 632 / 1,106   (check: published size 2016-23 23,470 against 23,473)
+  FundingPips 1-Step Flex 100K         | 111 | 2,612 | 2,338 | 1,936 | 1,042 | 0.0% | 414 | 631% | 222 / 576 | 339 | 222 / 444 / 888   (check: published size 2016-23 22,431 against 22,431)
+  BrightFunded Bright 100K             | 96 | 2,359 | 1,990 | 1,034 | -13 | 5.5% | 1,018 | 232% | 517 / 1,770 | 640 | 574 / 1,053 / 2,201   (check: published size 2016-23 16,004 against 16,002)
+  FXIFY Pay Later 200K                 | 79 | 1,124 | 999 | 752 | 193 | 2.5% | 351 | 320% | 168 / 366 | 309 | 104 / 257 / 435   (check: published size 2016-23 18,264 against 18,264)
+  Blueberry Flex 1-Step 100K           | 155 | 2,236 | 2,018 | 910 | 456 | 1.0% | 446 | 501% | 310 / 657 | 276 | 465 / 620 / 1,085   (check: published size 2016-23 12,275 against 12,274)
+  FTMO 2-Step Swing 100K               | 98 | 1,919 | 1,656 | 759 | 421 | 3.0% | 306 | 627% | 196 / 589 | 391 | 294 / 587 / 881   (check: published size 2016-23 9,650 against 9,648)
+  AIFO 2-Step 100K (waiting)           | 79 | 2,990 | 2,612 | 1,663 | 934 | 0.5% | 502 | 596% | 237 / 801 | 637 | 316 / 632 / 1,027   (check: published size 2016-23 19,893 against 19,893)
+  CMC Direct 100K (waiting)            | 149 | 1,803 | 1,438 | 631 | -36 | 6.0% | 2,290 | 79% | 745 / 2,245 | 262 | 447 / 1,043 / 1,788   (check: published size 2016-23 25,393 against 25,393)
+  Audacity Ability One 100K (waiting)  | 79 | 2,186 | 1,862 | 1,015 | 185 | 2.5% | 734 | 298% | 474 / 1,509 | 1,444 | 632 / 1,343 / 2,528   (check: published size 2016-23 12,758 against 12,753)
