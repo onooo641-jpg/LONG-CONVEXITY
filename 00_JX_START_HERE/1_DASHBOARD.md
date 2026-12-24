@@ -99,6 +99,7 @@ Smallest account I tested at each firm, one at a time, re-bought after a fail. A
 
 - ⚠ WSFunded: its pages disagree on trading days or profitable days. Finotive: some reviews say payouts were cut.
 - Corrected: the WSFunded $2.5K row below first ignored its $100 minimum payout.
+- **Finotive over a whole year, buying again after each fail** (older market / 2024-26): the $2.5K typically makes $140 / $340 and loses money in 36% / 30% of first years. The $10K ($110) makes $1,870 / $2,730 and loses in 18% / 10%.
 
 ## More profit from a small start: never stop with money left (24 Dec)
 

@@ -1,0 +1,21 @@
+rules {'size': 100000, 'fee': 1000.0, 'evals': [{'target': 0.1, 'daily': 0.04, 'dd': 0.075, 'trail': False, 'lock': 0.0, 'min_days': 0, 'basis': 'equity', 'min_pd': 3, 'pd_pct': 0.005}], 'funded': {'daily': 0.04, 'dd': 0.075, 'trail': False, 'lock': 0.0, 'basis': 'equity', 'mode': ('every', 7), 'split': 0.8, 'strike': (0.02, 5, 0.1), 'min_pay': 0.01, 'sticky': True, 'm1': 0.01, 'first': 1}, 'tlock': True} (10, 10)
+
+2016-23 $2.5K: first year net median 137, 20% -288, 80% 587, losing 36%; fees median 680; payouts median 9; one payout median 72
+  month: average net       -48     27     16     17     25     24     21     36     25     19      7     29
+  share with a payout      44%    52%    54%    55%    56%    59%    56%    62%    54%    55%    50%    56%
+  typical history (median year, #53): day 0: -40; day 7: -40; day 24: +26; day 42: +22; day 52: +126; day 60: -40; day 77: -40; day 81: -40; day 99: +99; day 107: -40; day 133: +36; day 147: -40; day 171: +95; day 179: -40; day 198: +27; day 218: -40; day 235: -40; day 249: -40; day 256: -40; day 266: -40; day 274: -40; day 287: +82; day 301: -40; day 317: +32; day 329: +56; day 344: +91; day 354: +47
+
+2016-23 $10K: first year net median 1,865, 20% 170, 80% 3,742, losing 18%; fees median 1,870; payouts median 9; one payout median 332
+  month: average net       -38    222    167    172    207    210    198    250    203    193    124    226
+  share with a payout      44%    52%    54%    55%    56%    59%    56%    62%    54%    55%    50%    56%
+  typical history (median year, #53): day 0: -110; day 7: -110; day 24: +151; day 42: +135; day 52: +566; day 60: -110; day 77: -110; day 81: -110; day 99: +442; day 107: -110; day 133: +189; day 147: -110; day 171: +427; day 179: -110; day 198: +151; day 218: -110; day 235: -110; day 249: -110; day 256: -110; day 266: -110; day 274: -110; day 287: +373; day 301: -110; day 317: +173; day 329: +270; day 344: +410; day 354: +232
+
+2024-26 $2.5K: first year net median 344, 20% -124, 80% 802, losing 30%; fees median 640; payouts median 11; one payout median 68
+  month: average net       -56     39     47     37     43     47     19     39     35     32     40     48
+  share with a payout      40%    58%    58%    62%    66%    60%    58%    58%    54%    56%    56%    62%
+  typical history (median year, #37): day 0: -40; day 3: -40; day 23: +18; day 35: +76; day 46: +18; day 57: +112; day 67: +80; day 79: +53; day 92: -40; day 109: -40; day 126: -40; day 142: +14; day 150: -40; day 170: -40; day 196: -40; day 213: -40; day 228: +81; day 238: +31; day 248: +166; day 259: +96; day 280: -40; day 301: -40; day 310: -40; day 332: +119; day 340: -40
+
+2024-26 $10K: first year net median 2,734, 20% 688, 80% 4,549, losing 10%; fees median 1,760; payouts median 11; one payout median 316
+  month: average net       -84    270    299    258    284    298    186    261    244    237    267    307
+  share with a payout      40%    58%    58%    62%    66%    60%    58%    58%    54%    56%    56%    62%
+  typical history (median year, #129): day 0: -110; day 11: -110; day 18: +464; day 31: +168; day 39: -110; day 63: -110; day 74: +228; day 84: +149; day 94: +861; day 105: +450; day 115: +1,413; day 126: +878; day 148: -110; day 164: -110; day 184: +118; day 192: -110; day 224: -110; day 232: -110; day 240: -110; day 247: -110; day 260: -110; day 266: -110; day 270: -110; day 276: -110; day 284: -110; day 308: -110; day 338: -110
