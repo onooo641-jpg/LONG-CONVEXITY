@@ -63,6 +63,26 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
+## New: use a discount code every time you buy (24 Dec, late night)
+
+**A 22% code on FundingPips is worth more to a small start than anything else I tested today.** 2024-26, spreads 1 point worse, average of 2 test runs:
+
+| Start with | How you buy | Chance of losing more than half | Typical first-year profit |
+|---|---|---|---|
+| $1,000 | full price | 31% | $13,200 |
+| $1,000 | 22% off the first purchase only | 29% | $15,000 |
+| $1,000 | one half-price WSFunded Ultra $50K first, then FundingPips (22% off the first one) | 25% | $16,900 |
+| $1,000 | **22% off every FundingPips purchase until the first payout** | **21%** | **$18,800** |
+| $1,500 | full price → 22% off every time | 18% → 14% | $23,100 → $27,100 |
+| $3,000 | full price → 22% off every time | 8% → 7% | $30,600 → $31,300 |
+
+- **Codes seen on 24 Dec:** FundingPips `XMAS22`, 22% off (its X post; I found no end date). WSFunded `WSFNEW`, 50% off (its own page). Test a code at checkout before paying.
+- **Not confirmed:** whether the FundingPips code still works on a second purchase. One coupon site says its own code drops to 5% for returning buyers.
+- **WSFunded first** only helps below $1,500, and only if the FundingPips code works once. The account would cost about $150. Some traders report refused payouts there, so treat it as an extra try.
+- **Don't skip the free trial to catch a sale.** Codes of about 20% come back often.
+
+**Your choice from $3,000: open the second account when the first challenge passes**, instead of waiting for its first payout. First-year profit goes from $30,600 to $36,100, with about the same risk (8.3% → 8.5%). In 2016-23: $21,400 → $24,200 at 12% both ways. It missed my pass rule by one history in 400, so the standard plan stays as it is. With $1,500 or less, don't do it.
+
 ## New: how many Lucid accounts, and one new firm on the waiting list (24 Dec, night)
 
 **Start with one Lucid account, not five.** This is Lucid Flex 50K with Z, added after your first CFD payout. 2024-26, spreads 1 point worse, average of 2 test runs:
