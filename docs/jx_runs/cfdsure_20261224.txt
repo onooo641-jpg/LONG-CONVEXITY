@@ -1,0 +1,5 @@
+FundingPips $10K, every payout paid | market | first try pays | payout within $750 of fees | in the red after 1 year / at the end | year 1 bad / typical / good | end bad / typical / good
+  full edge            | 16-23 | 47% | 96.5% | 6.5% / 0.0% | -93 / 2,446 / 5,482 | 3,503 / 7,981 / 12,438
+  full edge            | 24-26 | 48% | 99.0% | 6.5% / 0.0% | -95 / 2,557 / 5,577 | 3,911 / 8,262 / 12,536
+  half edge, +1 point  | 16-23 | 42% | 96.0% | 12.5% / 1.0% | -553 / 1,504 / 4,432 | 1,407 / 5,214 / 9,645
+  half edge, +1 point  | 24-26 | 36% | 95.0% | 12.5% / 1.5% | -493 / 1,425 / 3,959 | 1,488 / 5,277 / 8,906

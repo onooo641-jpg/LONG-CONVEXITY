@@ -11,7 +11,21 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Can real fills be worse than the backtest? (24 Dec, latest)
+## If the firm always pays, is profit guaranteed? (24 Dec, latest)
+
+No, but close over time. FundingPips $10K, bought again after each failure, 400 simulated histories. Cautious = half the edge and 1 point worse fills.
+
+| | Full edge | Cautious |
+|---|---|---|
+| First account reaches a payout | 47-48% | 36-42% |
+| A payout before $750 of fees is spent | 96-99% | 95-96% |
+| **Losing money after 1 year** | 6.5% | **12.5% (1 in 8)** |
+| **Losing money after nearly 3 years** | 0% | **1-1.5%** |
+| First year: bad (1 in 20) / typical | -$95 / $2,500 | -$550 / $1,400-1,500 |
+
+- Only for a market like 2016-26. If the edge disappears completely, or the firm changes its rules, these chances don't hold.
+
+## Can real fills be worse than the backtest? (24 Dec)
 
 The 2024-26 backtest already uses real US100 ticks: 1 second order delay, the real spread, stops filled late. It then takes another 2.2 points off every trade.
 

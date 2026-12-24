@@ -19,3 +19,5 @@ Question (Jx): "Real trades filling at worse prices than in the backtest. Verify
 
 ## Addendum 2 (24 Dec, before running): is it guaranteed if the firm pays?
 Jx asked. FundingPips 1-Step Flex $10K alone, re-bought after each failure, every payout paid. 200 shuffled histories per market; full edge, and the cautious case (half the edge, +1 point). Reported: chance of a first payout within $750 of fees; share of histories in the red after 1 year and at the end (nearly 3 years); typical and bad (1 in 20) result. Descriptive.
+
+**Result, addendum 2:** full edge: first try pays 47-48%, payout within $750 96.5-99%, in the red after 1 year 6.5%, at the end 0%. Half edge +1 point: 36-42%, 95-96%, 12.5%, 1.0-1.5%; first year -553 / 1,504 (2016-23), -493 / 1,425 (2024-26) at 5% / typical.
