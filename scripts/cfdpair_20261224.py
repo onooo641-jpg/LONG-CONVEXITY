@@ -82,10 +82,12 @@ def grow(lv, lu, cash0, v):
     x = v[1] if v and v[0] == "O" else None
     n1, n2 = v[1:] if v and v[0] == "N" else (0, 0)
 
+    alt = v[1] if v and v[0] == "V" else {}                               # Part C2: which trades each later account takes
+
     def buy(k, z, d):
         nonlocal cash, hit
         fee, act = W.F[k][1][z]
-        ev, lost = lv.get(k, z, d)
+        ev, lost = (lv.alt[alt[k]] if k in alt else lv).get(k, z, d)
         cash -= fee
         u, on = z / W.FULL[k], dt.date(2100, 1, 1)
         for t, a in ev:
@@ -165,12 +167,75 @@ def grow(lv, lu, cash0, v):
 
 FIRST = 80.
 PART = os.environ.get("PAIR", "A")
-VAR = {"A": (None, ("O", .04), ("O", .06), ("O", .08)), "B": (None, ("N", 1, 0), ("N", 2, 0), ("N", 3, 0), ("N", 5, 0), ("N", 1, 4))}.get(PART, ())
+VAR = {"A": (None, ("O", .04), ("O", .06), ("O", .08)), "C2": (None, ("V", {"fxify": 575, "fin1": 575, "flex": 575}), ("V", {"fxify": 585, "fin1": 585, "flex": 585}), ("V", {"fxify": 585, "fin1": 575, "flex": 585})),
+       "B": (None, ("N", 1, 0), ("N", 2, 0), ("N", 3, 0), ("N", 5, 0), ("N", 1, 4))}.get(PART, ())
+
+
+class BarLives(E.Lives):
+    """Accounts whose trades come from the 1-minute bars at another entry time; days without a trade are skipped."""
+
+    def __init__(self, T, *a):
+        super().__init__(*a)
+        self.T = T
+
+    def get(self, k, z, d, rk=None):
+        keep = {n: G[n] for n in ("real", "nz", "skip")}
+        nz = W.NZ
+        G.update(TR[self.T])
+        W.NZ = G["nz"]
+        if k != "flex":                                                   # only Blueberry Flex skips news days; the others skip days without a trade
+            G["skip"] = G["none"] = TR[self.T]["miss"]
+        m = (k, z if W.F[k][2] / (z * 1000.) > .01 else W.FULL[k], rk)
+        if m not in self.f:
+            R, lev, risk, _ = W.rules(*m[:2])
+            tf, te = W.frames(k, R, lev, rk or risk, self.x)
+            self.f[m] = R, C.lay(tf, self.p, G["skip"]), C.lay(te, self.p, G["skip"])
+        o = super().get(k, z, d, rk)
+        G.update(keep)
+        W.NZ = nz
+        return o
+
+
+TR = {}
+
+
+def bar_trades():
+    """The bot's day table rebuilt from 1-minute bars for 09:35 and 09:45 (same rows as G["real"], so the same shuffles apply)."""
+    import scripts.cfdbest_20261217 as BB
+    import scripts.cfdscale_20261217 as SC
+    st, arrs, M = BB.family_setups(BB.bars("NQ", "2015-11-01", "2026-10-29"))
+    base = {s["day"]: s["drive"] for s in st[("OD", 575)]}
+    real = G["real"]
+    pos = {np.datetime64(d, "D"): i for i, d in enumerate(real.day)}
+    for T in (575, 585):
+        x = real.copy()
+        ok = np.zeros(len(x), bool)
+        cols = {c: x[c].to_numpy().copy() for c in ("S", "px", "pts", "mae", "mfe", "ent", "ex")}
+        for s in st[("OD", T)]:
+            m = M.get(pd.Timestamp(s["day"]), np.nan)
+            i = pos.get(np.datetime64(s["day"], "D"))
+            if i is None or base.get(s["day"]) != s["drive"] or not np.isfinite(m) or m <= 0:
+                continue
+            (t, S), = BB.walk([s], arrs, M, .125, 8)
+            pts = t["pts"]
+            row = dict(S=S, px=t["px"], pts=pts, mae=t["mae"], mfe=max(t["mfe"] - 1., pts), ent=t["ent"], ex=t["ex"])
+            for c, v in row.items():
+                cols[c][i] = v
+            ok[i] = True
+        x = x.assign(**cols)
+        e = pd.to_datetime(x.ex).dt.tz_localize("UTC").dt.tz_convert("America/New_York")
+        mi = e.dt.hour * 60 + e.dt.minute
+        nz = (mi.between(595, 605) & (x.pts > 0) & np.array([d in SC.NEWS_DAYS if SC.NEWS else False for d in x.day])).to_numpy()
+        TR[T] = dict(real=x, nz=nz, skip=G["skip"] | ~ok, miss=~ok)
+        a = (x.pts / x.S)[ok]
+        print(f"bars {T // 60:02d}:{T % 60:02d}: {ok.sum()} of {len(x)} days, mean {a.mean():+.3f} stops before cost; the plan's own trades {(real.pts / real.S).mean():+.3f}, daily correlation {np.corrcoef(a, (real.pts / real.S)[ok])[0, 1]:.2f}")
 
 
 def gjob(j):
     q, h = j
     lv, lu = E.Lives(q, h, 1.), Lucid(G["paths"][q][h]) if PART == "B" else None
+    if PART == "C2":
+        lv.alt = {T: BarLives(T, q, h, 1.) for T in TR}
     if h < 3:
         for c in E.STARTS:
             assert np.allclose(grow(lv, lu, c, None)[:2], E.grow(lv, c, E.NOW[:4] + (True,))[:2]), (q, h, c)
@@ -220,6 +285,8 @@ def main():
     W.BK = A.book()
     if PART == "B":
         zbook()
+    if PART == "C2":
+        bar_trades()
     if os.environ.get("LEAN_SEED"):
         old = np.random.default_rng
         np.random.default_rng = lambda s=None: old(int(os.environ["LEAN_SEED"]))
