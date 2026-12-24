@@ -11,7 +11,19 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## What is verified, and what can still verify the rest (24 Dec, latest)
+## Can more of the edge survive? (24 Dec, latest)
+
+**No better setting found. The bot stays as it is.** Picking a setting whose neighbours also do well survives better (77% instead of 53%), but it earns less per trade than our setting (+0.15 against +0.175). Spreading accounts over 5 to 20 settings earns less too. Good sign: judged together with its neighbours, our setting ranks 4th of 210, so it is not a lonely lucky one.
+
+**Half the edge is not half the profit.** The account rules carry part of it (six accounts without a ⚠, a year):
+
+| Edge | 2016-23 | 2024-26 | Profit kept |
+|---|---|---|---|
+| Full | $162,000 | $183,000 | 100% |
+| **Half** | **$115,000** | **$121,000** | **66-71%** |
+| None | $75,000 | $72,000 | 40-46% |
+
+## What is verified, and what can still verify the rest (24 Dec)
 
 | Question | Status | Proof |
 |---|---|---|

@@ -611,3 +611,4 @@ Not a separate idea, so not numbered.
 | CFDLUCK2 | Four luck points verified from raw prices | `docs/PREREG_CFDLUCK2_20261224.md` | Three confirmed, one corrected (2024-26 is the flattering period); plan with half the edge |
 | CFDFILL3 | How much worse may real fills be | `docs/PREREG_CFDFILL3_20261224.md` | Between safe and fragile: 77% of profit kept at +3 points; FundingPips' own fills need the free trial |
 | CFDPROOF | Edge measured without assumptions | `docs/PREREG_CFDPROOF_20261224.md` | Real beyond picking (1.6%); 53% of a picked edge survives |
+| CFDSTEADYPICK | Pick settings so more of the edge survives | `docs/PREREG_CFDSTEADYPICK_20261224.md` | FAIL: survives better, earns less than the present setting |
