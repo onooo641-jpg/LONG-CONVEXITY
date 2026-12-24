@@ -63,6 +63,26 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
+## New: stop trading once the first payout is safe, then add one Lucid (24 Dec, latest)
+
+**Two permanent changes, no discount needed.** Full prices, spreads 1 point worse, average of 2 test runs:
+
+| Start with | Plan | 2024-26: chance of losing more than half | 2024-26: typical first year | Older market 2016-23: chance / first year |
+|---|---|---|---|---|
+| $1,000 | plan before today | 31% | $13,200 | 37% / $6,200 |
+| $1,000 | + pause | 27% | $18,100 | 37% / $6,200 |
+| $1,000 | **+ pause + one Lucid** | **25%** | **$27,900** | 38% / $9,400 |
+| $1,500 | plan before today → **+ pause + one Lucid** | 18% → **14%** | $23,100 → **$35,700** | 29% → 27% / $13,200 → $18,200 |
+| $3,000 | plan before today → **+ pause + one Lucid** | 8% → **6%** | $30,600 → **$43,900** | 12% → 13% / $21,400 → $24,000 |
+| $5,000 | plan before today → **+ pause + one Lucid** | 4% → **2%** | $45,300 → **$55,800** | 7% → 6% / $34,800 → $36,100 |
+
+1. **Pause:** once your first funded FundingPips account is up 3%, the bot stops until the payout is paid. Bot **v1.30** does this by itself with the new settings files (10K, 25K and 50K).
+2. **One Lucid Flex 50K with Z** after your first CFD payout. With $5,000 or more you can open it as soon as the first challenge passes. With $500, leave Lucid out.
+
+- **How much is the pause really worth?** On average about $2,000-3,000 in the first year in 2024-26, and about nothing in 2016-23. It costs nothing. The typical figures in the table jump around more than that.
+- The pause did not pass my own rule at $1,500 and $5,000. At $1,500 it is still on, because it lowered the risk in every run. The $100K file has it off, although the $5,000 row above includes it.
+- Lucid costs about $80 plus $49 a month for CrossTrade; both are in the figures. Not included: a NinjaTrader licence.
+
 ## New: use a discount code every time you buy (24 Dec, late night)
 
 **With $1,000, a 22% code on every FundingPips purchase cuts the risk more than anything else I tested today.** 2024-26, spreads 1 point worse, average of 2 test runs:
@@ -270,7 +290,7 @@ In the challenge, the bot used to let a winning trade run even after the account
 
 - It also held on 2016-23 with spreads 1 point worse (+15% to +81%), and a second simulator written separately agrees.
 - Tested in real MT5 with a simulated broker: the bot did the same as the backtest on 726 of 729 days. That test also caught a bug in the new rule (fixed). It is not a broker demo yet.
-- **Use bot v1.29 and the new files in `presets/`.** Older copies don't have this.
+- **Use bot v1.29 or newer (now v1.30) and the new files in `presets/`.** Older copies don't have this.
 
 **Could you make far more by buying many copies at the same firm?** The limits allow it (FundingPips 4 x $100K; Finotive $600K of each type). But it only pays if the firms keep paying:
 

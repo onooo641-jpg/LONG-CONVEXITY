@@ -138,3 +138,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | PipFarm Pay with Profits $100K as the first account | 24 Dec 2026 | Cheap to enter, but about 160 days to the first payout. Loses a $1,000 start in 48% of histories instead of 32% |
 | Goat Pay Later $100K | 24 Dec 2026 | $9,000-10,200/yr on $5,000 cash. Too little for the cash |
 | WSFunded at half price as the first account, starting with $1,500 or more | 24 Dec 2026 | No better: 4-18% less first-year profit in 2024-26 at $1,500 to $5,000. It only helps smaller starts |
+| Opening Lucid already when the first challenge passes, with less than $5,000 | 24 Dec 2026 | As good or worse than waiting for the first payout. From $5,000 it helps a little |
+| Pausing after profit on every account, every payout cycle | 24 Dec 2026 | Changes profit by only -1% to +6%. It is used only on the first FundingPips account |

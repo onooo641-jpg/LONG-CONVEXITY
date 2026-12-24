@@ -1,8 +1,15 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
+
+## New in v1.30 (24 Dec): pauses once your first payout is safe
+
+- New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.
+- Set to **3** in `fundingpips25k_funded` and `fundingpips50k_funded`, **5** in `fundingpips10k_funded`, and 0 (off) everywhere else.
+- **Request the payout on the pay day.** The bot stays paused until the money has left the account.
+- Checked with MetaTrader's own compiler (0 errors) and on 2023-26 prices: 38 payouts, 114 paused days, no mistakes.
 
 ## New in v1.29 (23 Dec): closes the challenge at the target
 - `InpPassPct` = the firm's profit target in %. The bot closes the trade as soon as the account reaches it, then stops trading until you load the **funded** file.
@@ -25,7 +32,7 @@ Both have two challenge phases, so load a new file each time you move up:
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
 - BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.5% in both challenge phases, 1.25% funded** (raised 23 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
 
-## Ready-made settings files (updated 23 Dec: download them again for v1.29)
+## Ready-made settings files (updated 24 Dec: download them again for v1.30)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
 `wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100
 M1 chart, Inputs tab, **Load**, pick the file. Check the symbol's contract size first (Hola: see the note in the
