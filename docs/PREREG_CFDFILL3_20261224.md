@@ -16,3 +16,6 @@ Question (Jx): "Real trades filling at worse prices than in the backtest. Verify
 - Third-party spread snapshot (Prop Firm Match, `prop7_render_cfd79`, Dec 2026): FundingPips 2.4, Finotive 2.0, Blueberry 1.4, BrightFunded 0.9. FTMO, FXIFY, WSFunded, Venus not listed. Time of day unknown.
 - Half the edge: 73% at +3, 56% at +5 (2024-26).
 - Open: FundingPips' own server (free trial).
+
+## Addendum 2 (24 Dec, before running): is it guaranteed if the firm pays?
+Jx asked. FundingPips 1-Step Flex $10K alone, re-bought after each failure, every payout paid. 200 shuffled histories per market; full edge, and the cautious case (half the edge, +1 point). Reported: chance of a first payout within $750 of fees; share of histories in the red after 1 year and at the end (nearly 3 years); typical and bad (1 in 20) result. Descriptive.
