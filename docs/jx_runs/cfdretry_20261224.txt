@@ -1,0 +1,90 @@
+None                   2016-23 $10K+ share by start  21  30  34  44  52  61  62  72  86 | big loss  42  25  43  30  39  32  33  23   9 | mean share $200-750 44.2
+('none', {10: 111})    2016-23 $10K+ share by start  25  34  38  48  54  64  63  73  86 | big loss  60  51  55  42  32  25  31  22   8 | mean share $200-750 47.6
+('none', {10: 111, 5: 66.0}) 2016-23 $10K+ share by start  26  36  38  48  55  64  63  73  86 | big loss  62  50  55  40  30  23  31  22   8 | mean share $200-750 48.4
+('fp', {10: 111})      2016-23 $10K+ share by start  25  34  37  48  55  64  63  73  86 | big loss  60  51  56  40  34  24  32  22   9 | mean share $200-750 47.8
+('fp', {10: 111, 5: 66.0}) 2016-23 $10K+ share by start  26  36  38  48  56  65  63  73  86 | big loss  62  49  54  40  32  23  32  22   8 | mean share $200-750 48.6
+CHOSEN ('fp', {10: 111, 5: 66.0})
+
+$150
+  2016-23 now $10K+  23% | big loss 39.6% | year 1       9 | two years        6 | mean   37,367 | unlucky    -132
+          new $10K+  30% | big loss 59.2% | year 1     -94 | two years     -103 | mean   44,569 | unlucky    -132 NOT ok
+  2024-26 now $10K+  36% | big loss 29.7% | year 1      27 | two years       24 | mean   65,915 | unlucky    -132
+          new $10K+  46% | big loss 44.0% | year 1     183 | two years    1,587 | mean   76,255 | unlucky    -132 NOT ok
+  -> FAIL | in place of $250: FAIL
+
+$200
+  2016-23 now $10K+  32% | big loss 24.5% | year 1     -15 | two years      -22 | mean   48,599 | unlucky    -198
+          new $10K+  39% | big loss 48.0% | year 1      86 | two years      126 | mean   55,872 | unlucky    -198 NOT ok
+  2024-26 now $10K+  44% | big loss 17.8% | year 1      91 | two years      237 | mean   80,601 | unlucky     -68
+          new $10K+  54% | big loss 34.2% | year 1     364 | two years   17,152 | mean   92,216 | unlucky    -177 NOT ok
+  -> FAIL | in place of $250: FAIL
+
+$250
+  2016-23 now $10K+  36% | big loss 40.5% | year 1     -22 | two years      -30 | mean   60,876 | unlucky    -222
+          new $10K+  40% | big loss 50.1% | year 1      32 | two years     -185 | mean   66,438 | unlucky    -222 NOT ok
+  2024-26 now $10K+  51% | big loss 30.2% | year 1     276 | two years   11,619 | mean  101,832 | unlucky    -222
+          new $10K+  57% | big loss 37.2% | year 1     601 | two years   27,620 | mean  110,240 | unlucky    -222 NOT ok
+  -> FAIL | in place of $350: FAIL
+
+$350
+  2016-23 now $10K+  48% | big loss 29.5% | year 1     261 | two years    2,653 | mean   81,500 | unlucky    -333
+          new $10K+  53% | big loss 37.1% | year 1     490 | two years   14,548 | mean   87,458 | unlucky    -333 NOT ok
+  2024-26 now $10K+  63% | big loss 19.2% | year 1   1,305 | two years   56,067 | mean  127,611 | unlucky    -167
+          new $10K+  68% | big loss 24.8% | year 1   2,020 | two years   73,318 | mean  134,893 | unlucky    -318 NOT ok
+  -> FAIL | in place of $500: FAIL
+
+$500
+  2016-23 now $10K+  55% | big loss 36.4% | year 1     615 | two years   19,334 | mean   94,181 | unlucky    -330
+          new $10K+  60% | big loss 30.2% | year 1   1,002 | two years   27,359 | mean   99,523 | unlucky    -444 ok
+  2024-26 now $10K+  70% | big loss 24.2% | year 1   4,264 | two years   87,312 | mean  145,816 | unlucky    -267
+          new $10K+  75% | big loss 16.8% | year 1   4,496 | two years   98,287 | mean  150,303 | unlucky   1,073 ok
+  -> PASS | in place of $750: FAIL
+
+$750
+  2016-23 now $10K+  64% | big loss 26.9% | year 1   1,814 | two years   39,820 | mean  112,684 | unlucky    -524
+          new $10K+  69% | big loss 20.1% | year 1   2,105 | two years   47,729 | mean  117,498 | unlucky    -391 ok
+  2024-26 now $10K+  79% | big loss 16.2% | year 1  10,462 | two years  123,087 | mean  168,482 | unlucky   6,172
+          new $10K+  82% | big loss 11.1% | year 1  10,723 | two years  129,053 | mean  171,782 | unlucky  14,400 ok
+  -> PASS 
+
+$1,000
+  2016-23 now $10K+  64% | big loss 32.0% | year 1  12,365 | two years   78,103 | mean  140,620 | unlucky    -961
+          new $10K+  66% | big loss 29.2% | year 1  12,463 | two years   80,932 | mean  141,611 | unlucky    -961 ok
+  2024-26 now $10K+  79% | big loss 19.7% | year 1  25,842 | two years  187,642 | mean  219,057 | unlucky     379
+          new $10K+  79% | big loss 18.8% | year 1  25,649 | two years  187,619 | mean  218,777 | unlucky   6,598 NOT ok
+  -> FAIL 
+
+$1,500
+  2016-23 now $10K+  74% | big loss 22.9% | year 1  18,067 | two years  115,011 | mean  163,176 | unlucky  -1,412
+          new $10K+  74% | big loss 21.0% | year 1  18,026 | two years  115,289 | mean  163,706 | unlucky  -1,412 NOT ok
+  2024-26 now $10K+  89% | big loss  9.8% | year 1  37,870 | two years  223,784 | mean  247,418 | unlucky  68,872
+          new $10K+  89% | big loss  9.1% | year 1  37,870 | two years  223,517 | mean  247,929 | unlucky  71,188 NOT ok
+  -> FAIL 
+
+$3,000
+  2016-23 now $10K+  88% | big loss  9.1% | year 1  25,804 | two years  161,202 | mean  192,576 | unlucky  30,772
+          new $10K+  87% | big loss  8.4% | year 1  25,804 | two years  161,202 | mean  192,471 | unlucky  29,685 NOT ok
+  2024-26 now $10K+  96% | big loss  2.3% | year 1  45,884 | two years  243,523 | mean  269,821 | unlucky 102,365
+          new $10K+  96% | big loss  2.3% | year 1  45,884 | two years  243,523 | mean  269,784 | unlucky 102,061 NOT ok
+  -> FAIL 
+
+== checks (seed 5) ==
+repeat identical: True
+seed 5, $66, +1  16-23 $350: now $10K+ 49% big loss 32% year 1 336 two years 8,501 | retry 10K $10K+ 51% big loss 40% year 1 610 two years 11,731 | retry 10K/5K $10K+ 52% big loss 38% year 1 682 two years 12,444
+seed 5, $66, +1  16-23 $500: now $10K+ 52% big loss 38% year 1 495 two years 16,482 | retry 10K $10K+ 56% big loss 33% year 1 976 two years 23,989 | retry 10K/5K $10K+ 56% big loss 32% year 1 976 two years 23,989
+seed 5, $66, +1  16-23 $750: now $10K+ 63% big loss 26% year 1 3,171 two years 43,899 | retry 10K $10K+ 70% big loss 20% year 1 3,448 two years 63,674 | retry 10K/5K $10K+ 70% big loss 19% year 1 3,448 two years 63,674
+seed 5, $66, +1  24-26 $350: now $10K+ 64% big loss 18% year 1 1,901 two years 53,969 | retry 10K $10K+ 71% big loss 24% year 1 2,618 two years 75,067 | retry 10K/5K $10K+ 71% big loss 22% year 1 2,618 two years 75,067
+seed 5, $66, +1  24-26 $500: now $10K+ 68% big loss 26% year 1 3,792 two years 67,031 | retry 10K $10K+ 75% big loss 18% year 1 3,792 two years 80,365 | retry 10K/5K $10K+ 76% big loss 15% year 1 3,792 two years 82,744
+seed 5, $66, +1  24-26 $750: now $10K+ 76% big loss 16% year 1 7,118 two years 111,381 | retry 10K $10K+ 81% big loss 14% year 1 8,260 two years 118,178 | retry 10K/5K $10K+ 82% big loss 12% year 1 8,260 two years 118,178
+5K at $75        16-23 $350: now $10K+ 49% big loss 32% year 1 336 two years 8,501 | retry 10K $10K+ 51% big loss 40% year 1 610 two years 11,731 | retry 10K/5K $10K+ 52% big loss 38% year 1 682 two years 12,444
+5K at $75        16-23 $500: now $10K+ 52% big loss 38% year 1 495 two years 16,482 | retry 10K $10K+ 56% big loss 33% year 1 976 two years 23,989 | retry 10K/5K $10K+ 56% big loss 32% year 1 976 two years 23,989
+5K at $75        16-23 $750: now $10K+ 63% big loss 26% year 1 3,171 two years 43,899 | retry 10K $10K+ 70% big loss 20% year 1 3,448 two years 63,674 | retry 10K/5K $10K+ 70% big loss 20% year 1 3,448 two years 63,674
+5K at $75        24-26 $350: now $10K+ 64% big loss 18% year 1 1,901 two years 53,969 | retry 10K $10K+ 71% big loss 24% year 1 2,618 two years 75,067 | retry 10K/5K $10K+ 71% big loss 22% year 1 2,618 two years 75,067
+5K at $75        24-26 $500: now $10K+ 68% big loss 26% year 1 3,792 two years 67,031 | retry 10K $10K+ 75% big loss 18% year 1 3,792 two years 80,365 | retry 10K/5K $10K+ 76% big loss 15% year 1 3,792 two years 82,744
+5K at $75        24-26 $750: now $10K+ 76% big loss 16% year 1 7,118 two years 111,381 | retry 10K $10K+ 81% big loss 14% year 1 8,260 two years 118,178 | retry 10K/5K $10K+ 82% big loss 12% year 1 8,260 two years 118,178
++3 points        16-23 $350: now $10K+ 10% big loss 56% year 1 -188 two years -228 | retry 10K $10K+ 14% big loss 78% year 1 -326 two years -333 | retry 10K/5K $10K+ 14% big loss 78% year 1 -333 two years -333
++3 points        16-23 $500: now $10K+ 16% big loss 78% year 1 -278 two years -311 | retry 10K $10K+ 17% big loss 72% year 1 -408 two years -444 | retry 10K/5K $10K+ 18% big loss 69% year 1 -438 two years -444
++3 points        16-23 $750: now $10K+ 21% big loss 68% year 1 -513 two years -538 | retry 10K $10K+ 26% big loss 61% year 1 -476 two years -666 | retry 10K/5K $10K+ 26% big loss 60% year 1 -468 two years -666
++3 points        24-26 $350: now $10K+ 46% big loss 32% year 1 163 two years 2,162 | retry 10K $10K+ 52% big loss 42% year 1 368 two years 15,606 | retry 10K/5K $10K+ 52% big loss 41% year 1 368 two years 15,606
++3 points        24-26 $500: now $10K+ 53% big loss 38% year 1 492 two years 19,042 | retry 10K $10K+ 56% big loss 33% year 1 557 two years 27,199 | retry 10K/5K $10K+ 56% big loss 31% year 1 557 two years 27,199
++3 points        24-26 $750: now $10K+ 63% big loss 30% year 1 1,145 two years 43,477 | retry 10K $10K+ 68% big loss 24% year 1 1,179 two years 51,781 | retry 10K/5K $10K+ 68% big loss 22% year 1 1,179 two years 51,781

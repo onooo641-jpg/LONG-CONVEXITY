@@ -63,7 +63,28 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## Faster first payout, second try (24 Dec, latest)
+## More profit from a small start: never stop with money left (24 Dec, latest)
+
+**I found a flaw in the plan.** After a first payout it only bought accounts costing at most a third of your cash. So if the account then failed with $111 to $332 left, it bought nothing ever again. That stopped about 1 in 4 runs that started with $250 to $750.
+
+**New rule: if you have no FundingPips account open, buy the $10K ($111). If you have less than that, buy the $5K (about $66, my estimate).**
+
+First figure = older market 2016-23, second = 2024-26. Full prices, spreads 1 point worse:
+
+| Start with | $10,000+ profit after 2 years | Lose more than half | Typical profit after 2 years |
+|---|---|---|---|
+| $200, $5K account first (was $10K) | 20% → **32%** / 35% → **43%** | 62% → **23%** / 55% → **17%** | about $0 (was -$111) |
+| $350 (your choice) | 48% → 53% / 63% → 68% | 30% → **37%** / 19% → **25%** (worse) | $2,700 → $14,500 / $56,100 → $73,300 |
+| **$500, new rule** | 55% → **60%** / 70% → **75%** | 36% → **30%** / 24% → **17%** | $19,300 → **$27,400** / $87,300 → **$98,300** |
+| **$750, new rule** | 64% → **69%** / 79% → **82%** | 27% → **20%** / 16% → **11%** | $39,800 → **$47,700** / $123,100 → **$129,100** |
+
+- **$500 and $750: use the new rule.** It is better on every figure in both markets.
+- **$350:** it earns more, but you lose most of the $350 more often, because it spends the last $200 as well.
+- **$200:** possible now, but the typical result is only break-even. The $200 row doesn't use the new rule.
+- **$1,000 and more:** no real change.
+- **Big warning:** if real spreads are 3 points worse and the market is like 2016-23, most small starts lose their money, with or without this rule. The free trial shows the real spreads.
+
+## Faster first payout, second try (24 Dec)
 
 **No free speed left at the five cheapest $10K accounts.** I tried taking profit early, or pausing, only until the first payout. It is faster, but it always costs some profit in 2024-26.
 
@@ -200,7 +221,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 **The plan:**
 1. Buy one FundingPips **$10K** ($111). If it fails, buy it again.
 2. After each payout, add at most one account per payout received, in this order:
-   - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. You may keep one smaller one open next to it.
+   - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. You may keep one smaller one open next to it. **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.
    - Then Finotive 1-Phase and Blueberry Flex. Always keep twice the fees of your open accounts in cash.
 3. **Lucid only once you hold $2,000.**
