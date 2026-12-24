@@ -613,3 +613,4 @@ Not a separate idea, so not numbered.
 | CFDPROOF | Edge measured without assumptions | `docs/PREREG_CFDPROOF_20261224.md` | Real beyond picking (1.6%); 53% of a picked edge survives |
 | CFDSTEADYPICK | Pick settings so more of the edge survives | `docs/PREREG_CFDSTEADYPICK_20261224.md` | FAIL: survives better, earns less than the present setting |
 | CFDSURVIVE | How much of the present setting's edge survives | `docs/PREREG_CFDSURVIVE_20261224.md` | 66% (lower of two methods, 85% the other); six accounts $130-144K a year |
+| CFDLAST | FundingPips $10K with the 2% daily limit, missed days, lot steps, $750 plan at 66% | `docs/PREREG_CFDLAST_20261224.md` | 2% limit adopted for $5K/$10K only (fragile to bad stops); $750 plan loses over half in 11-27% |

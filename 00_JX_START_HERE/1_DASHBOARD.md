@@ -11,7 +11,36 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## How much of OUR setting's edge survives: 66% (24 Dec, latest)
+## Last checks before the free trial (24 Dec, latest)
+
+All at 66% of the edge, with fills 1 point worse than the backtest and the bad stop fills seen on real ticks.
+
+**1. Buy the first FundingPips $10K with the 2% daily limit ($77), not the 3% one ($111).** The bot risks 1.5% on one trade a day, so it normally stays inside 2%.
+
+| FundingPips $10K | Profit a year, 2016-23 / 2024-26 | Paid within $750 of fees |
+|---|---|---|
+| 3% limit, $111 | $1,930 / $2,120 | 92.5% / 97.5% |
+| **2% limit, $77** | **$2,120 / $2,220** | **98.5% / 99%** |
+
+- **For $25K and bigger, take the 3% limit.** The 2% one earned $150-740 a year more, but if 1 stop in 100 lost 2.5 times the planned amount, it would earn up to $3,400 a year less on a $100K (2024-26). In the ticks that happened on 1 day of 727.
+- $77 and $111 come from comparison sites (checked 18 Dec), not from the FundingPips checkout.
+
+**2. The $750 plan is riskier than the older tables say.** Those used the full edge.
+
+| Start with $750 | Two years typical, 2016-23 / 2024-26 | Lost more than half of the $750 |
+|---|---|---|
+| Full edge, 3% limit | $54,500 / $140,700 | 23% / 9% |
+| 66% edge, 3% limit | $6,300 / $59,000 | 39% / 17% |
+| **66% edge, 2% limit on the $10K** | **$14,600 / $65,600** | **27% / 11%** |
+
+- First year typical: $770 / $2,300. Unlucky (1 in 5) in 2016-23: about -$690, almost everything.
+- Starting with a $50K account from $1,000 is worse for safety: 42% / 31% lost more than half. Start with the $10K even if you have $1,000.
+
+**3. Missed nights cost about what you'd expect.** PC off on 10% / 20% / 40% of nights keeps about 90% / 80% / 60-65% of the profit.
+
+**4. Check the US100 lot size in the trial.** If the smallest step is $1 per point, a $10K account keeps only 68-81% of its profit; at $0.10 per point it keeps 96-99%.
+
+## How much of OUR setting's edge survives: 66% (24 Dec)
 
 The 53% was for any setting picked on 7 years. Measured for settings that rank as well as ours, with the method fixed before the run:
 
@@ -482,7 +511,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 | $1,000 (old plan) | 79% | 20% | $36,500 | $136,300 | 63% / 36% |
 
 **The plan:**
-1. Buy one FundingPips **$10K** ($111). If it fails, buy it again.
+1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. The table above uses the full edge; see "Last checks before the free trial" for 66%.
 2. After each payout, add at most one account per payout received, in this order:
    - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. Keep the smaller ones open and add a bigger one each time, up to $400K in total (new, 24 Dec). **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.
