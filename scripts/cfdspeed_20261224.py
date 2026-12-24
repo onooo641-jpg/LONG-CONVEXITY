@@ -26,6 +26,10 @@ def engine():
 
     def bs(s=None):
         if s is not None:
+            # the profitable-day count of a cycle must survive the daily checks of an open request
+            old = "            if fu.get('min_pd'):\n                st['fpd'] = 0\n"
+            assert s.count(old) <= 1
+            s = s.replace(old, "            if fu.get('min_pd') and (ok or not fu.get('sticky')):\n                st['fpd'] = 0\n")
             for a, b in (('max(fu.get("min_pay", 0.0) * size, 1e-9)', f"max({MEXP} * size, 1e-9)"),
                          ('                pay(st["rev"])\n', '                pay(now if fu.get("sticky") else st["rev"])\n'),
                          ('            st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")\n',
@@ -362,8 +366,10 @@ def main():
         if plan:
             r = np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
         elif os.environ.get("SPEED") == "E":
-            d = dict(p.imap_unordered(ejob, [(j, q) for j in JE]))
-            r = np.array([d[(j, q)] for j in JE])
+            only = os.environ.get("SPEED_ONLY")                       # re-run one account and splice it into the saved file
+            d = dict(p.imap_unordered(ejob, [(j, q) for j in JE if only in (None, j[0])]))
+            have = np.load(FILE.format("e", q, seed)) if only else None
+            r = np.array([d[(j, q)] if (j, q) in d else have[i] for i, j in enumerate(JE)])
         elif os.environ.get("SPEED") == "T5":
             d = dict(p.imap_unordered(fjob, [(j, q) for j in J5]))
             r = np.array([d[(j, q)] for j in J5])

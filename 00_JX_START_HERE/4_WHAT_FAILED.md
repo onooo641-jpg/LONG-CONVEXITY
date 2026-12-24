@@ -147,3 +147,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Choosing another size for the first account so a smaller start earns the same as a bigger one | 24 Dec 2026 | 12 rules tested. None matched a bigger start on profit, bad luck and risk at once |
 | Taking FundingPips payouts as early and small as possible in the whole plan | 24 Dec 2026 | The first payout comes sooner, but not every profit and risk figure stays as good. Kept as an option for a $10K or $100K first account |
 | Speeding up the first payout at FXIFY Pay Later | 24 Dec 2026 | It needs 7 profitable days whatever you do |
+| BrightFunded 1-Step Daily (payout any day) | 24 Dec 2026 | Loses money: its loss limit follows your profit up |
+| FundingPips 2-Step Pro (weekly payouts) | 24 Dec 2026 | Slower and costs more than the 1-Step, because there are two phases |

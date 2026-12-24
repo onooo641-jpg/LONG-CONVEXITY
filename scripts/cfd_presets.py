@@ -79,16 +79,17 @@ ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "Inp
          "InpZWaitSec"]
 
 
-def _small(src, key, label, magic):
-    """The same settings on a $10K account."""
+def _small(src, key, label, magic, size=10000.0):
+    """The same settings on a smaller account."""
     x = FIRMS[src]
-    FIRMS[key] = (label, *x[1:8], {**x[8], "both": {**x[8].get("both", {}), "InpAccountSize": 10000.0}}, magic)
+    FIRMS[key] = (label, *x[1:8], {**x[8], "both": {**x[8].get("both", {}), "InpAccountSize": size}}, magic)
     for d in (PASS, PHASE2, PAUSE):
         if src in d:
             d[key] = d[src]
 
 
 _small("wsfunded", "wsfunded10k", "WSFunded Ultra 10K", 6020035)
+_small("fundingpips10k", "fundingpips5k", "FundingPips 1-Step Flex 5K", 6020037, 5000.0)      # CFDEVENLESS
 _small("blueberry_flex", "blueberry_flex10k", "Blueberry Flex 1-Step 10K", 6020036)
 
 

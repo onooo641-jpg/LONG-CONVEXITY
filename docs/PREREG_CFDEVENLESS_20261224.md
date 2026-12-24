@@ -19,3 +19,11 @@ Risk grids: 2-Step Pro challenge 0.5 / 0.75 / 1%, funded 0.5 / 0.75%, pause none
 **"Even less" = passes** if in all three confirmation cells (2024-26 seeds 1-2; fresh seeds 5-6 on both markets) money paid in is lower than FundingPips 10K's with the new rule, typical AND 4 in 5, typical days are not more than 10% above its days, $/yr is positive and at most 10% of histories lose.
 Reported with it, because a smaller account earns less: $/yr. "No less profit" can therefore only hold for a 10K; a smaller one is a cheaper first step, not a replacement.
 A winner is quoted only with a complete rules-gate entry.
+
+## Result (`docs/jx_runs/cfdevenless_20261224.txt`)
+- **FundingPips 1-Step Flex 5K: PASS.** The rule chose 2.5% challenge risk (37 days). **That risk is not adopted:** FundingPips' Responsible Trading Policy warns of "excessive leverage causing overexposure or full margin", and 2.5% on this stop is about 18x of the 20x leverage. (Amendment after the result, stricter than the rule.)
+  At the present 1.5%: the same days as the 10K (58 / 53 / 52 / 47), money paid in 132 typical and 198-264 for 4 in 5 against 222 and 333-444; $/yr about 1,042 against 2,321. It meets every pass condition in all three confirmation cells. Its $66 fee is an estimate.
+- FundingPips 10K at 2.5% (38 days, +10% $/yr) and 2.0% (43 days) are faster for the same money, but not adopted for the same policy reason (about 90% and 71% of the margin).
+- FAIL: FundingPips 2-Step Pro (weekly payouts, but slower and dearer), 2-Step Flex, BrightFunded 1-Step Daily (loses money: 6% trailing limit), 2-Step Bright 5K, Finotive 1-Phase 5K / 2.5K (37 days, but 4 in 5 money or losing share too high), Finotive 2-Phase, WSFunded 5K / 2.5K (cheapest: 69 typical, 138-161 for 4 in 5, but about 99 days), Blueberry Flex 5K.
+- Bug found and fixed on the way: with open requests the profitable-day count was reset every day; it only affected the Finotive 2-Phase row (re-run; a control row was identical).
+- Not tested: a 5K as the first account inside the whole plan.

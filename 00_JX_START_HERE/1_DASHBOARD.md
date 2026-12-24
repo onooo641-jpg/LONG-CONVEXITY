@@ -63,7 +63,22 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 
 ---
 
-## Faster first payout at the five cheapest $10K accounts (24 Dec, latest)
+## Even less money: the smallest accounts (24 Dec, latest)
+
+Same test as below: one account at a time, average of both markets and four test runs.
+
+| Account | Price | Paid in, typical | Paid in, 4 out of 5 times at most | Typical days | First payout | Profit per year |
+|---|---|---|---|---|---|---|
+| **FundingPips 1-Step Flex $5K** | about $66 (estimate) | **$132** | **$215** | **53** | $160 | $1,040 |
+| FundingPips 1-Step Flex $10K | $111 | $222 | $361 | 53 | $340 | **$2,320** |
+| WSFunded Ultra $2.5K ⚠ | $23 | $69 | $155 | 99 | $120 | $510 |
+| Finotive 1-Phase $2.5K ⚠ | $40 | $100 | $210 | 37 | $60 | $370 (12% lose) |
+
+- **Best for the least money: FundingPips $5K.** Just as fast as the $10K for about 40% less money, but it earns less than half as much. Move up to the $10K with the first payout.
+- **Settings file:** `fundingpips5k`. Payouts this small need crypto or card.
+- **Faster is possible, but I'm not using it.** More risk in the challenge cuts the wait to about 37 days, but uses about 90% of the margin. FundingPips' policy warns against "full margin".
+
+## Faster first payout at the five cheapest $10K accounts (24 Dec)
 
 Judged one account at a time, average of both markets and four test runs, spreads 1 point worse.
 
