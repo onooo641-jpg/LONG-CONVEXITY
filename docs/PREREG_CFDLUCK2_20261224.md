@@ -10,3 +10,6 @@ Jx asked to verify four statements from CFDLUCK. New code from scratch on raw 1-
 - **3. 2026 is flat.** Trades and average per month; chance of a 2026 this weak or weaker if the true average is the 2016-25 average (10,000 draws from those trades); how often a run of that many trades was this weak before.
 - **4. 2016-23 flatters.** Grid: entry 09:35 / 09:45 / 10:00, stop 0.05-0.15, target 4 / 6 / 8 / 10 x (60 settings, NQ). The chosen setting against the grid's average in 2016-23 and in 2024-26 (rank in both); walk-forward: each year uses the setting that was best in all years before it (from 2013), 2016-26.
 - **Reading, fixed now:** each statement is "confirmed", "too harsh" or "too kind" by its numbers. 1: certain only if ≤ 1% of re-drawn 2024-26 histories are ≤ 0. 3: "nothing unusual" if the chance is above 10%. 4: the flattering is the chosen setting's drop from 2016-23 to 2024-26 beyond the grid's own change, and the walk-forward average.
+
+## Addendum (24 Dec, after the first run, before pricing)
+The chosen setting ranks 1st of 60 in 2024-26 and other markets show less than half the average. So the six accounts of CFDLUCK are also priced with **half the edge**: winners shrunk until the average trade is half the bot's own average in that period. Descriptive; nothing is chosen.
