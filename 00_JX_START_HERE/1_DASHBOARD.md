@@ -11,7 +11,22 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## If the firm always pays, is profit guaranteed? (24 Dec, latest)
+## What is verified, and what can still verify the rest (24 Dec, latest)
+
+| Question | Status | Proof |
+|---|---|---|
+| Is the edge just lucky picking? | **Verified: very unlikely** | I tried 210 settings. The best of 210 settings with no edge looks as good as the bot in only 1.6% of 5,000 tries |
+| How much of a picked edge survives? | **Measured: 53%** | Picked on 7 years, checked on the other 7, all 3,432 ways. It still made money in 98% of them |
+| Does the bot's own setting hold up? | **Verified on past data** | Positive in every one of the 3,432 halves of 2013-2026, and in 12 of 14 years |
+| Does it keep working from now on? | **Running** | Paper log, one trade a day, settings frozen: 10 trades since 10 Dec, +16.7 times the risk before costs. Far too few to prove anything |
+| Does the bot fill as in the backtest at FundingPips? | **Open: Jx's free trial** | About 20 trades show the spread and slippage |
+| Does the firm pay? | **Open: one real payout** | About 2 months in the typical run, $111 a try |
+
+- So "half the edge" is now a measured figure, not a guess: six accounts about $115,000-121,000 a year. The 70% guess is dropped.
+- More trades alone prove the edge slowly: about 1,150 trades (4-5 years) at the full edge. Fills and payouts can be proven in months.
+- Limit: this project tried more kinds of strategies than these 210, so luck can't be ruled out fully.
+
+## If the firm always pays, is profit guaranteed? (24 Dec)
 
 No, but close over time. FundingPips $10K, bought again after each failure, 400 simulated histories. Cautious = half the edge and 1 point worse fills.
 

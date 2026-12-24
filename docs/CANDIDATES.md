@@ -610,3 +610,4 @@ Not a separate idea, so not numbered.
 | CFDLUCK | Is the CFD profit luck: coin and zero-edge bots at the current settings | `docs/PREREG_CFDLUCK_20261224.md` | Diagnostic: ~40% account rules, ~18% trade shape, ~42% direction; trade edge t 1.6 in 2024-26 on ticks |
 | CFDLUCK2 | Four luck points verified from raw prices | `docs/PREREG_CFDLUCK2_20261224.md` | Three confirmed, one corrected (2024-26 is the flattering period); plan with half the edge |
 | CFDFILL3 | How much worse may real fills be | `docs/PREREG_CFDFILL3_20261224.md` | Between safe and fragile: 77% of profit kept at +3 points; FundingPips' own fills need the free trial |
+| CFDPROOF | Edge measured without assumptions | `docs/PREREG_CFDPROOF_20261224.md` | Real beyond picking (1.6%); 53% of a picked edge survives |
