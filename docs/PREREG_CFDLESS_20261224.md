@@ -1,0 +1,11 @@
+# CFDLESS (24 Dec 2026): less starting cash, nothing lower
+
+Jx: "find a way to decrease capital but same profit or higher never lower or reduced". A smaller start replaces a bigger one only if no figure is worse.
+**Present plan** (reference) = CFDMORE: first account FundingPips 10K below $1,000, 50K from $1,000, 100K from $5,000 (smaller if the cash does not cover it), then the 1/3 size step, Lucid from $2,000, four more firms from $20,000 cash. List prices, +1 point.
+**New first-stage rule** (every purchase before the first payout): FundingPips at the largest size whose fee is at most **cash / n**, n = 1.5 / 2 / 3 (the 10K if the cash covers only that); **top**: 100K only from $5,000 cash as now, or whenever its fee fits (also in the later 1/3 step);
+**ticket**: none, or additionally one FXIFY $5 challenge whose activation is at most a third of the cash. 12 rules.
+Starts $350, 500, 600, 750, 1,000, 1,250, 1,500, 2,000, 2,500, 3,000, 5,000. Known at each purchase: own cash, open accounts, payouts received.
+**Figures compared, per market:** median profit after one year and after two years, the unlucky two-year profit (1 in 5), the median two-year profit if every firm stops at $25,000, and big loss (down more than half of the own start).
+**Choice** on 2016-23, seeds 1 and 2 (mean), for each reference start R = $1,000, 1,500, 3,000, 5,000: the smallest start below R that has a rule with all four profit figures at least 5% better than R's (or simply better where R's is negative) and big loss not above R's. Among rules at that start: highest median two-year profit.
+**Adopted** for R if on 2024-26 seeds 1-2, and on fresh shuffles (seeds 3-4) of both markets, no figure is worse than R's (zero tolerance). Adopted results are repeated once.
+Also shown, information: the best rule at the same start (R's own size), as a possible improvement without less cash.

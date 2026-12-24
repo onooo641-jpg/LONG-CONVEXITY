@@ -20,8 +20,10 @@ if os.environ.get("MORE_FRESH"):                                          # adde
     PL = [("T0", 0., None), ("T3", 2000., None), ("T3", 2000., (1e4, True)), ("T3", 2000., (2e4, True)), ("T0", 0., (2e4, True))]
 
 
-def grow(lv, lu, cash0, plan, cap=None):
+def grow(lv, lu, cash0, plan, cap=None, first=None):
+    """first = CFDLESS rule for the purchases before the first payout: (n, 100K whenever it fits, FXIFY ticket)."""
     s2, gate, more = plan
+    free = first is not None and first[1]
     z0, t0 = E.first_size(cash0), dt.date.fromisoformat(C.LO)
     cash, op, due, npay, y1, slots, bill, got = cash0, [], [], 0, None, [], None, {}
 
@@ -49,7 +51,7 @@ def grow(lv, lu, cash0, plan, cap=None):
         z = (z0 if k == "fpips" else W.FULL[k] if k in ("fin1", "flex", *EXTRA) else 50) if cash < 1e4 else W.FULL[k]
         if s2 in T.STEP and cash < 1e4:
             if k == "fpips":
-                z = T.size(k, cash / T.STEP[s2], 100 if cash >= 5000 else 50)
+                z = T.size(k, cash / T.STEP[s2], 100 if cash >= 5000 or free else 50)
             elif k == "fxify":
                 z = max([y for y, c in T.ACT.items() if c <= (cash - 5) / 3], default=None)
         if z is None or own and not (s2 in T.STEP and k == "fpips" and len(own) == 1 and z > own[0]):
@@ -102,8 +104,14 @@ def grow(lv, lu, cash0, plan, cap=None):
         if not npay:
             if not any(a[0] == "fpips" for a in op):
                 z = T.size("fpips", cash - owed(), z0)
+                if first and z:
+                    z = T.size("fpips", (cash - owed()) / first[0], 100 if cash >= 5000 or free else 50) or 10
                 if z:
                     buy("fpips", z, d)
+            if first and first[2] and not any(a[0] == "fxify" for a in op):
+                z = max([y for y, c in T.ACT.items() if c <= (cash - 5) / 3], default=None)
+                if z:
+                    buy("fxify", z, d)
         else:
             if bill is None and cash >= gate and cash - PR.FIRST - PR.CROSS - owed() >= 2 * sum(a[4] for a in op):
                 f = list(lu.flows(d, 1))
