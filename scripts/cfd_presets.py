@@ -2,6 +2,7 @@
 
 uv run python -m scripts.cfd_presets  -> 00_JX_START_HERE/presets/<firm>_<challenge|funded>.set (UTF-16LE, as MT5 saves them)
 """
+import re
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "00_JX_START_HERE" / "presets"
@@ -56,7 +57,7 @@ FIRMS = {
     "blueberry_prime50k": ("Blueberry Prime 2-Step 50K", 935, 1.25, 2.0, 0, 0, 0.0, 0.125,
                            {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 8.0}}, 6020017),
     # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
-    "ftmo10k": ("FTMO 2-Step Swing 10K", 935, 0.75, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020034),      # CFDSPEED5: faster first payout
+    "ftmo10k": ("FTMO 2-Step Swing 10K", 935, 0.75, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 6.0}}, 6020034),      # CFDSPEED5: faster first payout
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 0.75, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
     "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.25, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
@@ -76,6 +77,19 @@ ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "Inp
          "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
          "InpNewsHold", "InpMagic", "InpJournal", "InpLinkOn", "InpLinkFolder", "InpEngineId", "InpClaimWaitSec",
          "InpZWaitSec"]
+
+
+def _small(src, key, label, magic):
+    """The same settings on a $10K account."""
+    x = FIRMS[src]
+    FIRMS[key] = (label, *x[1:8], {**x[8], "both": {**x[8].get("both", {}), "InpAccountSize": 10000.0}}, magic)
+    for d in (PASS, PHASE2, PAUSE):
+        if src in d:
+            d[key] = d[src]
+
+
+_small("wsfunded", "wsfunded10k", "WSFunded Ultra 10K", 6020035)
+_small("blueberry_flex", "blueberry_flex10k", "Blueberry Flex 1-Step 10K", 6020036)
 
 
 def fmt(v):
@@ -100,6 +114,9 @@ def preset(key, funded, phase2=False):
     if funded and key in PAUSE:
         p.update(InpPausePct=PAUSE[key])
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
+    named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
+    assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
+    assert len({v[-1] for v in FIRMS.values()}) == len(FIRMS), "magic numbers must be unique"
     head = [f"; OpeningDriveScaled v1.30 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]

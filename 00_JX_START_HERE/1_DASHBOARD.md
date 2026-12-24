@@ -79,6 +79,7 @@ Judged one account at a time, average of both markets and four test runs, spread
 - **All except FXIFY:** once the waiting time is over (14 days; WSFunded 15), request the first day you're at least 1% up. Later payouts: from 3% up.
 - **FTMO only:** load the new `ftmo10k` files. They use slightly more risk in the challenge (1.0% instead of 0.75%, same size limit) and pause the funded account at +3% until you're paid.
 - **WSFunded:** if its dashboard counts trading days, the 12x size setting brings it to about 78 days and about a third more profit, but can need more fees in bad runs.
+- **Settings files:** use the ones with `10k` in the name. The files without a size are for $100K accounts.
 - **To check on each firm's payout page:** that the request button stays open after the waiting time (confirmed only at FTMO), and FTMO's smallest payout.
 
 ## Can the first payout come sooner? (24 Dec)
