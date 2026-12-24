@@ -1,0 +1,11 @@
+# CFDSPEED (24 Dec 2026): a faster first payout without less profit or more capital
+
+Jx: "Find a way to speed up first payout without losing profit or increase capital?"
+**Two modelling points found on FundingPips' own pages (saved renders):**
+1. The model asks for a payout only on fixed 14-day dates; short on that day = 14 more days. The pages of its sibling models say "Once the cycle is complete, it stays available until you request. The cycle resets only after a Reward is processed." The 1-Step Flex page says "Requests can be made every 14 calendar days after the first executed trade" and does not repeat that line (assumed the same dashboard: **risk**, to be seen on the dashboard's Rewards page). FTMO: "on the 14th or any following day" (verified).
+2. The $500 minimum applies to bank transfer and Rise. Crypto (USDT/USDC) and card: 1% of the account (card: "selected regions"). The model uses $500 = 5% of a 10K.
+
+**Rule tested, FundingPips 10K / 25K / 50K / 100K:** request on the first trading day after day 14 on which closed profit is at least m1 (first payout) or m2 (later ones), m1 and m2 in 1, 2, 3, 5%; the next cycle starts 3 days after the request (processing), so 17 days between requests. Payout shares under $500 cost $15 (network/exchange, assumption). Pause, risk and everything else unchanged. Known at the request: closed profit up to yesterday, days since the first funded trade.
+**Stage 1, choice per size** on 2016-23, seeds 1-2 (200 shuffles each, list price, +1): among the 16 pairs with $/yr not below the present, losing histories not above, and money paid in until the first payout not above: fewest typical days to the first payout; ties to the higher $/yr.
+**Stage 2, the whole plan** (CFDMORE, `grow`) with the chosen pairs, starts $350/500 (10K first), $1,000/1,500/3,000 (50K first), $5,000 (100K first): on both markets, seeds 1-2 and 3-4: group averages of typical first-year, typical two-year and unlucky two-year profit not lower, big loss not higher. Adopted per group only if every figure holds in all four cells.
+Also shown: the same with the bank minimum kept ($500), because crypto may not suit Jx; FTMO Swing with "any following day" (account level only).

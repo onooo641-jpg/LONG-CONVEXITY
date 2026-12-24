@@ -1,0 +1,198 @@
+"""CFDSPEED (docs/PREREG_CFDSPEED_20261224.md): request the payout on any day after day 14, small minimum by crypto/card.
+
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv LEAN_SEED=1 SPEED_POOL=16-23 uv run python -u -m scripts.cfdspeed_20261224   (SPEED=choose; SPEED=plan; SPEED=report)
+"""
+import datetime as dt
+import multiprocessing as mp
+import os
+
+import numpy as np
+
+import scripts.cfdmore_20261224 as M
+
+T, S, K, PR, E, W, C, G, A = M.T, M.S, M.K, M.PR, M.E, M.W, M.C, M.G, M.A
+PLAN = ("T3", 2000., (2e4, True))
+MS = (.01, .02, .03, .05)
+VAR = [None] + [(a, b) for a in MS for b in MS]                       # (m1, m2)
+SIZES = (10, 25, 50, 100)
+STARTS = (350., 500., 1000., 1500., 3000., 5000.)
+GROUPS = {"10K first ($350, 500)": (0, 1), "50K first ($1,000-3,000)": (2, 3, 4), "100K first ($5,000)": (5,)}
+MEXP = '(fu["m1"] if fu.get("m1") is not None and st["npay"] == 0 else fu.get("min_pay", 0.0))'
+FILE = "data/cache/cfdspeed_{}_{}_{}.npy"
+
+
+def engine():
+    b0 = C.L.build_sim
+
+    def bs(s=None):
+        if s is not None:
+            for a, b in (('max(fu.get("min_pay", 0.0) * size, 1e-9)', f"max({MEXP} * size, 1e-9)"),
+                         ('                pay(st["rev"])\n', '                pay(now if fu.get("sticky") else st["rev"])\n'),
+                         ('            st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")\n',
+                          '            if fu.get("sticky"):\n                if not ok:\n                    break\n                st["rev"] = now + np.timedelta64(int(fu["mode"][1]) + 3, "D")\n'
+                          '                continue\n            st["rev"] = st["rev"] + np.timedelta64(int(fu["mode"][1]), "D")\n')):
+                assert s.count(a) == 1, (s.count(a), a)
+                s = s.replace(a, b)
+        return b0(s)
+    C.L.build_sim = bs
+    K.COAST = K.COAST.replace('fu.get("min_pay", 0.0)', MEXP)
+    K.engine()
+    C.L.build_sim = b0
+
+
+def setrule(R, k, z, v):
+    if k == "fpips" and z < 100:
+        R["funded"]["coast"] = .05 if z == 10 else .03
+    if v is not None:
+        R["funded"].update(sticky=True, m1=v[0], min_pay=v[1])
+    return R
+
+
+def net(a, u):
+    """$ received on a payout or paid as a fee; small payouts cost $15"""
+    return a * u - (15. if 0 < a * u < 500 else 0.)
+
+
+def ajob(j):
+    k, z, v, q = j
+    R, lev, risk, skip = W.rules(k, z)
+    setrule(R, k, z, v)
+    if v is not None and k == "ftmo":
+        R["funded"].update(m1=None, min_pay=W.rules(k, z)[0]["funded"]["min_pay"])
+    tf, te = W.frames(k, R, lev, risk, 1.)
+    sk, u, o = G["skip"] if skip else None, z / W.FULL[k], []
+    yrs = (np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25
+    for p in G["paths"][q]:
+        ev = sorted(G["sim"](C.lay(tf, p, sk), R, C.LO, C.HI, te=C.lay(te, p, sk), events=True)[4], key=lambda e: e[0])
+        i = next((i for i, e in enumerate(ev) if e[1] > 0), None)
+        d = np.inf if i is None else (ev[i][0] - ev[0][0]) / np.timedelta64(1, "D") if not isinstance(ev[i][0] - ev[0][0], dt.timedelta) else (ev[i][0] - ev[0][0]).days
+        o.append((d, np.inf if i is None else -sum(e[1] for e in ev[:i]) * u, 0. if i is None else net(ev[i][1], u), sum(net(e[1], u) for e in ev) / yrs))
+    return j, np.array(o, float)
+
+
+AJ = [("fpips", z, v) for z in SIZES for v in VAR] + [("ftmo", 100, None), ("ftmo", 100, (0, 0))]
+
+
+class Lives(S.Lives):
+    """FundingPips lives under the rule v[size]; None = present"""
+
+    def __init__(self, q, h, x, pick):
+        super().__init__(q, h, x)
+        self.pick = pick
+
+    def get(self, k, z, d, rk=None):
+        v = self.pick.get(z) if k == "fpips" else None
+        if v is None:
+            return super().get(k, z, d, rk)
+        m = (k, z, "speed")
+        if m not in self.f:
+            R, lev, risk, _ = W.rules(k, z)
+            setrule(R, k, z, v)
+            tf, te = W.frames(k, R, lev, risk, self.x)
+            self.f[m] = R, C.lay(tf, self.p, None), C.lay(te, self.p, None)
+        if (m, d) not in self.c:
+            R, tf, te = self.f[m]
+            u, ev = z / W.FULL[k], G["life"](tf, R, d.isoformat(), C.HI, te=te)
+            ev, lost = ev
+            day = lambda t: np.datetime64(t, "D").astype(object)
+            self.c[(m, d)] = [(day(t), net(a, u) / u) for t, a in ev[1:]], None if lost is None else day(lost)
+        return self.c[(m, d)]
+
+
+def picks():
+    """SPEED_PICK='10:.01:.03,25:...' ; SPEED_BANK the same with the bank minimum"""
+    f = lambda e: {int(a): (float(b), float(c)) for a, b, c in (x.split(":") for x in os.environ[e].split(","))}
+    return [{}, f("SPEED_PICK"), f("SPEED_BANK")]
+
+
+def pjob(j):
+    q, h = j
+    lu = PR.Lucid(G["paths"][q][h])
+    return j, [run(q, h, p, lu) for p in picks()]
+
+
+def run(q, h, p, lu):
+    lv = Lives(q, h, 1., p)
+    return [M.grow(lv, lu, c, PLAN)[:2] for c in STARTS]
+
+
+def aload(q, seeds):
+    return np.concatenate([np.load(FILE.format("a", q, s)) for s in seeds], 1)
+
+
+def row(a):
+    s = lambda v, x: np.sort(v)[int(np.ceil(x * len(v))) - 1]
+    return s(a[:, 0], .5), s(a[:, 0], .8), s(a[:, 1], .5), s(a[:, 1], .8), np.median(a[:, 2]), a[:, 3].mean(), (a[:, 3] < 0).mean() * 100
+
+
+def show(r):
+    return "days {:4.0f} / {:4.0f} | paid in {:5,.0f} / {:5,.0f} | first payout {:5,.0f} | {:7,.0f}/yr | losing {:4.1f}%".format(*r)
+
+
+def choose():
+    bank = {10: .05, 25: .02, 50: .01, 100: .01}
+    a = {q: aload(q, (1, 2)) for q in ("16-23", "24-26")}
+    for z in SIZES:
+        ix = [i for i, j in enumerate(AJ) if j[:2] == ("fpips", z)]
+        base = row(a["16-23"][ix[0]])
+        good = lambda i: (lambda r: r[5] >= base[5] and r[6] <= base[6] + 1e-9 and r[2] <= base[2] + 1e-9 and r[3] <= base[3] + 1e-9)(row(a["16-23"][i]))
+        key = lambda i: (row(a["16-23"][i])[0], -row(a["16-23"][i])[5])
+        ok = [i for i in ix[1:] if good(i)]
+        okb = [i for i in ok if min(AJ[i][2]) >= bank[z]]
+        print(f"\n{z}K  chosen {AJ[min(ok, key=key)][2] if ok else None}, with the bank minimum {AJ[min(okb, key=key)][2] if okb else None}")
+        for i in ix:
+            print(f"  {str(AJ[i][2]):14s} 2016-23 {show(row(a['16-23'][i]))} {'*' if i in ok else ' '} || 2024-26 {show(row(a['24-26'][i]))}")
+    for i, j in enumerate(AJ):
+        if j[0] == "ftmo":
+            print("FTMO 100K", "any day after 14" if j[2] else "present", "| 2016-23", show(row(a["16-23"][i])), "|| 2024-26", show(row(a["24-26"][i])))
+
+
+def report():
+    def fig(q, ss):
+        o = []
+        for s in ss:
+            a = np.load(FILE.format("p", q, s))
+            o.append([np.median(a[..., 0], 0), np.median(a[..., 1], 0), np.percentile(a[..., 1], 20, axis=0), (a[..., 1] < -.5 * np.array(STARTS)).mean(0) * 100])
+        return np.mean(o, 0)
+    for v, name in ((1, "chosen"), (2, "with the bank minimum")):
+        for g, ix in GROUPS.items():
+            print(f"\n{name}, {g}: year 1 / two years / unlucky / big loss %, present -> new")
+            good = True
+            for q, ss in (("16-23", (1, 2)), ("16-23", (3, 4)), ("24-26", (1, 2)), ("24-26", (3, 4))):
+                f = fig(q, ss)[:, :, list(ix)].mean(2)
+                b, n = f[:, 0], f[:, v]
+                ok = (n[:3] >= b[:3]).all() and n[3] <= b[3] + 1e-9
+                good &= ok
+                print(f"  {q} seeds {ss}: {b[0]:,.0f} / {b[1]:,.0f} / {b[2]:,.0f} / {b[3]:.1f} -> {n[0]:,.0f} / {n[1]:,.0f} / {n[2]:,.0f} / {n[3]:.1f} {'ok' if ok else 'LOWER somewhere'}")
+            print("  ->", "ADOPT" if good else "FAIL")
+
+
+def main():
+    C.setup()
+    W.NZ = A.NZ = G["nz"]
+    engine()
+    G["real"] = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
+    W.BK = A.book()
+    PR.zbook()
+    seed, q = int(os.environ["LEAN_SEED"]), os.environ["SPEED_POOL"]
+    old = np.random.default_rng
+    np.random.default_rng = lambda s=None: old(seed)
+    C.lay_paths()
+    np.random.default_rng = old
+    plan = os.environ.get("SPEED") == "plan"
+    n = int(os.environ.get("SPEED_N", "200"))
+    if n < 200:
+        G["paths"][q] = G["paths"][q][:n]
+    with mp.get_context("fork").Pool(4) as p:
+        if plan:
+            r = np.array([v for _, v in sorted(p.imap_unordered(pjob, [(q, h) for h in range(n)], chunksize=2), key=lambda t: t[0][1])], float)
+        else:
+            d = dict(p.imap_unordered(ajob, [(*j, q) for j in AJ]))
+            r = np.array([d[(*j, q)] for j in AJ])
+    if n == 200:
+        np.save(FILE.format("p" if plan else "a", q, seed), r)
+    print("saved", r.shape)
+
+
+if __name__ == "__main__":
+    {"choose": choose, "report": report}.get(os.environ.get("SPEED"), main)()
