@@ -13,6 +13,8 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ## All passing firms at a glance: 11 CFD, 4 futures (24 Dec, latest)
 
+**Every stat in one table:** [page 3](3_ALL_FIRMS_ONE_ACCOUNT.md) or the spreadsheet [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
+
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
 **Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "On own cash" = yearly profit ÷ the most of your own money in at once (payouts pay the later fees).
 
@@ -34,10 +36,10 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 
 | # | Futures account (Z) | Profit per year | All fees per year | ROI on all fees | Own cash needed | ROI on own cash | Days to first payout | First payout |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Lucid Flex 50K | $5,900 | $2,500 | **240%** | $1,800 | 340% | 74 | $1,400 |
-| 2 | Elevate X Standard 50K | $4,000 | $3,200 | **130%** | $3,100 | 130% | 141 | $1,800 |
-| 3 | TTP Prime 50K | $3,900 | $2,100 | **190%** | $2,100 | 190% | 136 | $900 |
-| 4 | Topstep 50K | $3,500 | $3,300 | **110%** | $3,100 | 120% | 112 | $1,800 |
+| 1 | Lucid Flex 50K | $5,900 | $2,500 | **240%** | $1,800 | 340% | 72 | $1,600 |
+| 2 | Elevate X Standard 50K | $4,000 | $3,200 | **130%** | $3,100 | 130% | 128 | $1,700 |
+| 3 | TTP Prime 50K | $3,900 | $2,100 | **190%** | $2,100 | 190% | 95 | $1,200 |
+| 4 | Topstep 50K | $3,500 | $3,300 | **110%** | $3,100 | 120% | 109 | $1,700 |
 
 **Totals if every account in the group runs at once**
 
