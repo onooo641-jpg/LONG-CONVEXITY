@@ -1,0 +1,17 @@
+# CFDMORE (25 Dec 2026): more profit on one FundingPips $10K, same own cash, payout not later
+
+**Asked by Jx:** more profit on the $10K account without more capital, and a payout that is not later (sooner if possible).
+**Search gate:** same firm, access, payer and data as CFDRULES2; free; replay is day by day (`scripts/fp10k_20261225.py`, all official rules, news wait). Out at the desk: On Demand 100% (7 days of 0.5% per payout, 35% consistency, 1% strikes), Weekly 60%.
+
+**Baseline** = adopted plan: challenge 1.7% (15.8x), funded 0.9% (5x) until the first payout, 0.8%, 1.4% once 4 fees ahead, 3% version for re-buys once 8 fees ahead, pause 3%, requests from 1%, news wait. Date open, slow end.
+
+**Arms (each knowable at the decision: closed balance after the day, cash already received):**
+- pause after the first payout (files 3, 4): 3, 5, 8, 12%; pause on the 3% version: 3, 5, 8, 12%; later requests from 1, 3, 5% (never above the pause);
+- 1.4% file once 1, 2 or 4 fees ahead; its risk 1.4 or 1.7%; 3% version for re-buys once 4, 6 or 8 fees ahead; its funded risk 2.2 or 2.5%, challenge 2.0 or 2.4%;
+- NEW, drop a losing account: when the closed balance is at or below -6 / -8 / -10% (challenge, funded, or both), stop using it and buy a new one the same evening; only with at least 2, 4 or 8 fees ahead, or (challenge only) always;
+- challenge risk 1.7, 1.8, 1.9%.
+
+**Stage 1:** 2016-23, 57% edge. A: each change alone, seeds 401-403. B: 200 random combinations of the values that did not lower profit alone (numpy seed 1), seeds 401-403; the best 12 passing the checks again on seeds 404-409 with bad stops. Choose the highest profit among those that pass. Kill if the gain is below +10%.
+**Stage 2:** the chosen arm only, both markets, fresh seeds 411-422, slow and quick, date open and lost, edge 57 / full / half / 1% bad stops.
+**PASS:** at 57%, both markets: profit at least +10%; first-year typical not lower; first money day not higher; own cash typical and 95% not higher; red after year 1 at most +1 point; and profit not lower at full, half and bad stops. If it misses only by a gain of 5-10% it is reported as a small option.
+**Not hidden:** more accounts bought a year = more "churning" in the firm's eyes: fees a year are reported.

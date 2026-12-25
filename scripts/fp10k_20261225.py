@@ -43,6 +43,14 @@ class Arm:
     news: int = 2                                                           # 1 = harsh (every day), 2 = calendar (Amendment 1)
 
     nwait: bool = False                                                     # Amendment 2: no target exit 09:40-09:50 and 09:55-10:05 on the funded account
+    # CFDMORE (docs/PREREG_CFDMORE_20261225.md); the defaults change nothing
+    p2: float = 0.                                                          # pause after the first payout (0 = pause)
+    p3: float = 0.                                                          # pause on the 3% version (0 = pause)
+    n1: float = 4.                                                          # fees ahead for rf1
+    n3: float = 8.                                                          # fees ahead for the 3% version
+    qc: float = -9.                                                         # drop a challenge at or below this balance
+    qf: float = -9.                                                         # drop a funded account at or below this balance
+    qg: float = 4.                                                          # only with this many fees ahead
 
 
 OLD = dict(wait=0, proc=0, arrive=0, daybal=False, open=False, news=0)
@@ -154,7 +162,7 @@ def run(path, a, edge="66"):
         else:
             ev.append((w, v))
             pot += v
-            big = min(big, w) if pot >= 4 * FEE2 else big
+            big = min(big, w) if pot >= a.n1 * FEE2 else big
         ev.append((w, v)) if a.arrive and w < hi else None
 
     for i, sh in path:
@@ -165,7 +173,7 @@ def run(path, a, edge="66"):
         while coming and coming[0][0] <= t0:
             w, v = coming.pop(0)
             pot += v
-            big = min(big, w) if pot >= 4 * FEE2 else big
+            big = min(big, w) if pot >= a.n1 * FEE2 else big
         if funded:
             if day < start_day:
                 continue
@@ -181,7 +189,7 @@ def run(path, a, edge="66"):
                     continue
             if due is None:
                 due = t0 + 14 * DAY
-            if bal >= a.pause * K and not (a.open and t0 >= due):
+            if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
         # today's position
         rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
@@ -202,12 +210,13 @@ def run(path, a, edge="66"):
                 net = need
         limit = (.03 if three else .02) * (K + bal if a.daybal else K)
         t1 = ex[i] + sh * DAY
-        if bal - mae <= -.12 * K or mae >= limit:                           # breach: buy again at once
-            if pot >= 8 * FEE2 and a.v3:
+        dead = bal - mae <= -.12 * K or mae >= limit
+        if dead or (bal + net <= (a.qf if funded else a.qc) * K and pot >= a.qg * FEE2):    # breach (or dropped): buy again at once
+            if pot >= a.n3 * FEE2 and a.v3:
                 first_chain, three = False, True
             elif not first_chain or three:
                 three = False
-            locked = None if first_chain else (a.rf1 if pot >= 4 * FEE2 else a.rf0)
+            locked = None if first_chain else (a.rf1 if pot >= a.n1 * FEE2 else a.rf0)
             fee = FEE3 if three else FEE2
             ev.append((t1, -fee))
             pot -= fee
