@@ -101,3 +101,50 @@ RESULT 10K 1.4%, pause kept: FAIL: 24-26 bad out of pocket
   25K | strikes | 24-26 | 0.8%, pause kept |   5,462 |  60 | 1,530 |  67.1% |   510 |   4,845 /    -133 | 1,196 |   744 |  5.8% | bad case out of pocket 1,530 | +0%
   25K | strikes | 24-26 | 1.4%, pause kept |    -252 |  60 | 1,530 |  67.0% | 2,800 |    -360 /  -3,271 | 3,945 |   744 | 57.4% | bad case out of pocket 7,500 | -105%
 RESULT 25K 1.4%, pause kept: FAIL: 24-26 bad out of pocket
+
+=== FRISK=A (Addendum A)
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 2, seeds 41-46
+  10K | 57%     | 16-23 | 0.8%, pause kept |   2,313 |  59 |   539 |  98.9% |   154 |   2,042 /      -1 |   473 |   415 |  5.0% | bad case out of pocket 564 | +0%
+  10K | 57%     | 16-23 | 0.8%, then 1.4% once two fees ahead |   3,886 |  59 |   539 |  98.9% |   154 |   3,263 /     -27 |   740 |   415 |  5.2% | bad case out of pocket 616 | +68%
+  10K | 57%     | 24-26 | 0.8%, pause kept |   2,339 |  71 |   462 |  98.8% |   154 |   2,049 /     -64 |   381 |   397 |  5.8% | bad case out of pocket 539 | +0%
+  10K | 57%     | 24-26 | 0.8%, then 1.4% once two fees ahead |   3,898 |  71 |   462 |  98.8% |   154 |   3,165 /    -160 |   636 |   397 |  6.4% | bad case out of pocket 552 | +67%
+  10K | full    | 16-23 | 0.8%, pause kept |   2,713 |  57 |   462 |  99.0% |   154 |   2,411 /     231 |   450 |   435 |  3.2% | bad case out of pocket 489 | +0%
+  10K | full    | 16-23 | 0.8%, then 1.4% once two fees ahead |   4,469 |  57 |   462 |  99.0% |   154 |   3,889 /     288 |   727 |   435 |  3.3% | bad case out of pocket 535 | +65%
+  10K | full    | 24-26 | 0.8%, pause kept |   2,983 |  61 |   385 |  99.2% |   154 |   2,731 /     382 |   340 |   409 |  2.3% | bad case out of pocket 462 | +0%
+  10K | full    | 24-26 | 0.8%, then 1.4% once two fees ahead |   4,880 |  61 |   385 |  99.2% |   154 |   4,234 /     389 |   616 |   409 |  2.3% | bad case out of pocket 462 | +64%
+  10K | half    | 16-23 | 0.8%, pause kept |   2,236 |  60 |   539 |  98.8% |   154 |   1,938 /    -136 |   478 |   419 |  6.4% | bad case out of pocket 616 | +0%
+  10K | half    | 16-23 | 0.8%, then 1.4% once two fees ahead |   3,770 |  60 |   539 |  98.8% |   154 |   3,143 /    -201 |   741 |   419 |  6.6% | bad case out of pocket 616 | +69%
+  10K | half    | 24-26 | 0.8%, pause kept |   2,217 |  73 |   539 |  98.8% |   154 |   1,881 /     -92 |   390 |   397 |  7.1% | bad case out of pocket 550 | +0%
+  10K | half    | 24-26 | 0.8%, then 1.4% once two fees ahead |   3,737 |  73 |   539 |  98.8% |   154 |   3,042 /    -128 |   639 |   397 |  7.0% | bad case out of pocket 616 | +69%
+  10K | bad     | 16-23 | 0.8%, pause kept |   2,256 |  59 |   539 |  98.5% |   154 |   2,000 /    -141 |   508 |   416 |  6.2% | bad case out of pocket 616 | +0%
+  10K | bad     | 16-23 | 0.8%, then 1.4% once two fees ahead |   3,767 |  59 |   539 |  98.5% |   154 |   3,111 /    -156 |   809 |   416 |  6.2% | bad case out of pocket 690 | +67%
+  10K | bad     | 24-26 | 0.8%, pause kept |   2,197 |  71 |   616 |  97.8% |   210 |   1,839 /    -241 |   458 |   408 |  8.4% | bad case out of pocket 693 | +0%
+  10K | bad     | 24-26 | 0.8%, then 1.4% once two fees ahead |   3,537 |  71 |   616 |  97.8% |   231 |   2,787 /    -314 |   772 |   408 |  9.0% | bad case out of pocket 694 | +61%
+  10K | strikes | 16-23 | 0.8%, pause kept |   2,084 |  59 |   539 |  98.8% |   154 |   1,813 /     -30 |   475 |   414 |  5.4% | bad case out of pocket 616 | +0%
+  10K | strikes | 16-23 | 0.8%, then 1.4% once two fees ahead |     189 |  59 |   539 |  98.8% |   554 |     289 /    -797 | 1,294 |   414 | 35.2% | bad case out of pocket 2,014 | -91%
+  10K | strikes | 24-26 | 0.8%, pause kept |   2,326 |  71 |   462 |  98.8% |   154 |   1,986 /     -98 |   381 |   391 |  6.2% | bad case out of pocket 539 | +0%
+  10K | strikes | 24-26 | 0.8%, then 1.4% once two fees ahead |     315 |  71 |   462 |  98.8% |   420 |     299 /    -621 | 1,165 |   391 | 33.8% | bad case out of pocket 1,863 | -86%
+RESULT 10K 0.8%, then 1.4% once two fees ahead: FAIL: 16-23 bad out of pocket; 24-26 bad out of pocket
+  25K | 57%     | 16-23 | 0.8%, pause kept |   5,705 |  54 | 1,530 |  64.9% |   510 |   5,071 /    -213 | 1,542 |   815 |  5.8% | bad case out of pocket 1,787 | +0%
+  25K | 57%     | 16-23 | 0.8%, then 1.4% once two fees ahead |   8,616 |  54 | 1,530 |  64.9% |   510 |   7,087 /    -148 | 2,207 |   815 |  5.8% | bad case out of pocket 1,837 | +51%
+  25K | 57%     | 24-26 | 0.8%, pause kept |   5,828 |  59 | 1,530 |  66.8% |   510 |   5,301 /     -81 | 1,210 |   768 |  5.6% | bad case out of pocket 1,785 | +0%
+  25K | 57%     | 24-26 | 0.8%, then 1.4% once two fees ahead |   8,667 |  59 | 1,530 |  66.8% |   510 |   7,227 /    -178 | 1,987 |   768 |  6.2% | bad case out of pocket 1,785 | +49%
+  25K | full    | 16-23 | 0.8%, pause kept |   6,534 |  52 | 1,530 |  67.7% |   510 |   5,790 /     230 | 1,473 |   831 |  3.9% | bad case out of pocket 1,594 | +0%
+  25K | full    | 16-23 | 0.8%, then 1.4% once two fees ahead |   9,857 |  52 | 1,530 |  67.7% |   510 |   8,356 /     682 | 2,162 |   831 |  3.8% | bad case out of pocket 1,785 | +51%
+  25K | full    | 24-26 | 0.8%, pause kept |   7,407 |  53 | 1,275 |  72.0% |   510 |   6,832 /   1,202 | 1,070 |   817 |  1.8% | bad case out of pocket 1,275 | +0%
+  25K | full    | 24-26 | 0.8%, then 1.4% once two fees ahead |  11,068 |  53 | 1,275 |  72.0% |   510 |   9,848 /   1,368 | 1,911 |   817 |  2.4% | bad case out of pocket 1,279 | +49%
+  25K | half    | 16-23 | 0.8%, pause kept |   5,526 |  55 | 1,785 |  64.2% |   510 |   4,790 /    -276 | 1,562 |   816 |  6.0% | bad case out of pocket 1,826 | +0%
+  25K | half    | 16-23 | 0.8%, then 1.4% once two fees ahead |   8,387 |  55 | 1,785 |  64.2% |   510 |   6,865 /    -262 | 2,222 |   816 |  5.8% | bad case out of pocket 1,930 | +52%
+  25K | half    | 24-26 | 0.8%, pause kept |   5,634 |  64 | 1,530 |  65.8% |   510 |   5,136 /    -140 | 1,231 |   759 |  5.7% | bad case out of pocket 1,785 | +0%
+  25K | half    | 24-26 | 0.8%, then 1.4% once two fees ahead |   8,315 |  64 | 1,530 |  65.8% |   510 |   6,903 /    -290 | 2,004 |   759 |  6.5% | bad case out of pocket 1,785 | +48%
+  25K | bad     | 16-23 | 0.8%, pause kept |   5,548 |  54 | 1,785 |  63.4% |   510 |   4,963 /    -535 | 1,641 |   814 |  7.0% | bad case out of pocket 2,040 | +0%
+  25K | bad     | 16-23 | 0.8%, then 1.4% once two fees ahead |   8,330 |  54 | 1,785 |  63.4% |   510 |   6,640 /    -403 | 2,394 |   814 |  6.8% | bad case out of pocket 2,040 | +50%
+  25K | bad     | 24-26 | 0.8%, pause kept |   5,420 |  62 | 1,785 |  60.1% |   510 |   4,835 /    -544 | 1,430 |   768 |  7.8% | bad case out of pocket 2,040 | +0%
+  25K | bad     | 24-26 | 0.8%, then 1.4% once two fees ahead |   7,457 |  62 | 1,785 |  60.1% |   510 |   6,119 /    -750 | 2,406 |   768 |  8.8% | bad case out of pocket 2,050 | +38%
+  25K | strikes | 16-23 | 0.8%, pause kept |   5,335 |  54 | 1,785 |  64.8% |   510 |   4,643 /    -409 | 1,543 |   780 |  6.8% | bad case out of pocket 1,884 | +0%
+  25K | strikes | 16-23 | 0.8%, then 1.4% once two fees ahead |     310 |  54 | 1,785 |  64.8% | 1,789 |     647 /  -2,401 | 3,962 |   780 | 39.1% | bad case out of pocket 6,435 | -94%
+  25K | strikes | 24-26 | 0.8%, pause kept |   5,366 |  59 | 1,530 |  66.7% |   510 |   4,880 /    -214 | 1,214 |   754 |  6.6% | bad case out of pocket 1,785 | +0%
+  25K | strikes | 24-26 | 0.8%, then 1.4% once two fees ahead |      52 |  59 | 1,530 |  66.7% | 2,010 |     409 /  -2,245 | 3,794 |   754 | 42.1% | bad case out of pocket 6,732 | -99%
+RESULT 25K 0.8%, then 1.4% once two fees ahead: FAIL: 16-23 bad out of pocket

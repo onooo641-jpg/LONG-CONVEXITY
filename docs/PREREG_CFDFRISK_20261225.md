@@ -21,3 +21,10 @@ Chosen: 1.4%, pause kept. $10K at 57%: $2,285 -> $3,915 (+71%) and $2,373 -> $4,
 Cause: right after payout 1 a failed account can still cost own money, and bigger trades fail a little sooner.
 - **Rule:** until payout 1 today's setting; after it 0.8% with the tiers (CFDTIER); **1.4% only once payouts received minus all fees paid is at least two challenge fees** ($154 on the $10K, $510 on the $25K). The switch stays on. Known in time: both are money already moved.
 - Hand-picked after a result, so judged on **fresh seeds 41-46 only**, same checks and same pass bar as stage 2, against the same baseline. No other arm is run.
+
+## Result of Addendum A (seeds 41-46): FAIL, again only on bad-case own cash
+Profit $10K +68% / +67%, $25K +51% / +49%; typical own cash, days and first year fine. Bad-case own cash $564 -> $616 and $539 -> $552 ($10K), $1,787 -> $1,837 / same ($25K).
+
+## Addendum B (before running, the last version of this idea): a four-fee cushion
+- **Rule:** as Addendum A, but 1.4% starts only once payouts received minus all fees paid is at least **four** challenge fees (**$308** on the $10K, **$1,020** on the $25K). Reason: from there about six failures in a row are needed before own cash goes deeper than it already did. One-way switch, known in time.
+- **Fresh seeds 51-56 only**, same checks, same bar, same baseline. If a size fails, it keeps the 0.8% file; no further thresholds are tried.

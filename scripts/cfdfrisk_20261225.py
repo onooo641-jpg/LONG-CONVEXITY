@@ -1,5 +1,5 @@
 """CFDFRISK (docs/PREREG_CFDFRISK_20261225.md): FundingPips funded risk per trade after the first payout, with the real lot tiers.
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdfrisk_20261225   (FRISK=A: Addendum A, 1.4% only once two fees ahead)"""
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdfrisk_20261225   (FRISK=A / B: Addendum A / B, 1.4% only once 2 / 4 fees ahead)"""
 import multiprocessing as mp
 import os
 
@@ -8,6 +8,7 @@ import numpy as np
 import scripts.cfdtier_20261224 as R
 
 T, F, K, A, C, G = R.T, R.F, R.K, R.A, R.C, R.G
+AHEAD = {"B": 4}.get(os.environ.get("FRISK"), 2)                          # fees ahead before the big size
 PZ = {10: .05, 25: .03}
 Q = ("16-23", "24-26")
 
@@ -22,7 +23,7 @@ def run(p, ks):
 
 
 def job(j):
-    """an 11th field = big risk: from the first moment payouts minus fees reach two fees, scale the 0.8% funded trades up to it"""
+    """an 11th field = big risk: from the first moment payouts minus fees reach AHEAD fees, scale the 0.8% funded trades up to it"""
     if len(j) == 10:
         return R.job(j)
     *k0, big = j
@@ -47,7 +48,7 @@ def job(j):
             c, t0 = 0., None
             for w, v in sorted(r[4], key=lambda e: e[0]):
                 c += -fee if v < 0 else v * k / 100 - (15 if v * k / 100 < 500 else 0)
-                if v > 0 and c >= 2 * fee:
+                if v > 0 and c >= AHEAD * fee:
                     t0 = np.datetime64(w, "ns")
                     break
             if t0 is None:
@@ -93,9 +94,9 @@ def main():
     CAP = {k: R.cap(k, px0) for k in PZ}
     base = (.008, 0)
     arms = [(rk, off) for rk in (.010, .012, .014) for off in (0, 1)]
-    nm = lambda a: f"0.8%, then {a[2]:.1%} once two fees ahead" if len(a) > 2 else f"{a[0]:.1%}, pause {'only until payout 1' if a[1] else 'kept'}"
-    if os.environ.get("FRISK") == "A":
-        return stage2(base, (.008, 0, .014), nm, range(41, 47))
+    nm = lambda a: f"0.8%, then {a[2]:.1%} once {AHEAD} fees ahead" if len(a) > 2 else f"{a[0]:.1%}, pause {'only until payout 1' if a[1] else 'kept'}"
+    if os.environ.get("FRISK"):
+        return stage2(base, (.008, 0, .014), nm, {"A": range(41, 47), "B": range(51, 57)}[os.environ["FRISK"]])
     with mp.get_context("fork").Pool(4) as p:
         r = run(p, [key(a, k, e, q, x) for a in [base] + arms for k in PZ for e in ("66", "bad") for q in Q for x in (31, 32)])
         z = lambda a, k, e, q, ss: np.concatenate([r[key(a, k, e, q, x)] for x in ss])
