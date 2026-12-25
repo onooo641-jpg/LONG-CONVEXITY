@@ -94,7 +94,7 @@ One backtest history, not a promise.
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$5,338 / $5,783** | 57 / 51 | 144 / 109 | $443 / $501 | $145 / $145 | $579 / $434 | $4,005 / $4,530 | 1.8 / 0.6 | $859 / $677 | 621 / 854 |
-| Blueberry Prime 2-Step $10K | Ready | $112 | **$3,618 / $3,547** | 80 / 80 | 198 / 189 | $534 / $492 | $336 / $336 | $1,344 / $1,080 | $2,975 / $2,911 | 8.8 / 6.5 | $873 / $644 | 414 / 551 |
+| Blueberry Prime 2-Step $10K | Ready | $112 | **$3,724 / $3,554** | 78 / 79 | 177 / 193 | $427 / $380 | $336 / $336 | $1,232 / $1,008 | $3,020 / $2,829 | 9.2 / 5.2 | $906 / $639 | 411 / 556 |
 | BrightFunded Bright $10K | Ready | $96 | **$2,001 / $1,978** | 98 / 94 | 254 / 240 | $354 / $356 | $384 / $384 | $1,728 / $1,344 | $1,492 / $1,495 | 22.9 / 18.5 | $963 / $774 | 208 / 256 |
 | FTMO 2-Step Swing $10K | Ready | $98 | **$1,855 / $2,019** | 114 / 120 | 301 / 273 | $256 / $245 | $196 / $196 | $858 / $588 | $1,449 / $1,576 | 13.8 / 10.8 | $397 / $262 | 467 / 771 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
@@ -103,7 +103,7 @@ One backtest history, not a promise.
 | Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,537 / $3,906** | 44 / 42 | 112 / 115 | $292 / $264 | $330 / $330 | $1,320 / $990 | $3,162 / $3,366 | 6.2 / 3.6 | $1,507 / $1,269 | 235 / 308 |
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,856 / $3,248** | 37 / 38 | 105 / 102 | $251 / $168 | $550 / $447 | $2,089 / $1,370 | $2,660 / $2,854 | 12.5 / 7.0 | $2,490 / $1,917 | 115 / 169 |
-| Audacity Ability One $10K | Waiting: lot size | $79 | **$1,689 / $2,337** | 205 / 168 | 589 / 508 | $1,281 / $1,231 | $553 / $395 | $2,133 / $1,659 | $785 / $1,520 | 26.8 / 21.2 | $656 / $517 | 257 / 452 |
+| Audacity Ability One $10K | Waiting: lot size | $79 | **$2,088 / $2,713** | 177 / 155 | 469 / 388 | $1,718 / $1,474 | $395 / $237 | $1,580 / $1,027 | $1,338 / $2,147 | 19.6 / 14.2 | $722 / $511 | 289 / 531 |
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit, least own cash. Only Finotive and CMC pay faster, and both need more cash.
@@ -122,6 +122,7 @@ One backtest history, not a promise.
 | **Blueberry Prime** (new) | After a failed phase 2, pay the reset (normal price): you stay in phase 2. 2 to 5 days faster, +1% to +4%, typical own cash $448 to $336 at $10K in 2016-23 |
 | FundingPips, Blueberry (both), WSFunded, Finotive, FXIFY, BrightFunded, Audacity $10K (new) | Same idea tried: less own cash always cost days or profit, or failed on new histories, so not used |
 | All eleven $10K accounts (new) | Smaller funded trades below the start until the first payout: at most 7% less own cash, with less profit, so not used |
+| **All ten other $10K accounts tuned as widely as FundingPips** (new, you asked) | About 200 joint settings each. **Audacity:** $1,689 / $2,337 to $2,088 / $2,713 a year, typical own cash $553 / $395 to $395 / $237, 13 to 28 days faster. **Blueberry Prime:** $3,618 / $3,547 to $3,724 / $3,554, bad-case own cash $1,344 / $1,080 to $1,232 / $1,008. **Finotive** gained 2% to 3% at best, some versions 3 to 6 days later; **CMC, FTMO, AIFO, WSFunded, BrightFunded, FXIFY** nothing that held up; Blueberry Flex better in 2016-23 but worse in 2024-26 |
 | **AIFO $10K** (new, your decision 25 Dec) | 1.5 times the funded size once $1,264 ahead: +18% to +23% a year. It missed my strict rule by $4 of typical own cash in one test; you accepted that. The same idea failed at CMC and FTMO |
 | **AIFO $10K commission** (new) | Their US100 commission isn't published. AIFO still passes up to **$5 a lot** ($2,934 / $3,655 a year at contract size 1). At $8 it makes $2,347 / $2,933, but 1 in 5 first years lose |
 | Blueberry Flex, FXIFY $200K | Not used: poorer in 2024-26, or more losing first years |

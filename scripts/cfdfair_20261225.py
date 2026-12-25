@@ -28,7 +28,7 @@ def make(n, a, c, f, g, z, m, e):
 
 def runner():
     many, _ = C.runner()
-    now = R.setup()
+    now = R.setup(fair=False)
     return many, {n: now[n] for n in ACC}
 
 

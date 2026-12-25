@@ -18,7 +18,7 @@ F = "docs/jx_runs/cfdfund_{}_20261225.txt"
 
 def runner():
     many, now = C.runner()                                                  # C.runner sets today's arms without CFDSTATE
-    new = R.setup(ahead=False)
+    new = R.setup(ahead=False, fair=False)
     return many, {n: now[n] if n == FP else new[n] for n in CAP}
 
 

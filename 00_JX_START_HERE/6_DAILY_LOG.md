@@ -21,6 +21,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | The same rule at Finotive, Blueberry Prime, CMC, Audacity, FXIFY $10K and FundingPips $100K, only after the first payout | 25 Dec | +8% to +66% a year, first payout on the same day | In bot v1.33 and the files |
 | FundingPips: first trade on the day the account opens, payout request on days without a trade, reset price counted | 25 Dec | +3% / +7% a year, 1 to 4 days faster, typical own cash $154 to $145 | Do it by hand, see bot setup v1.34 |
 | FTMO, AIFO, CMC $10K: challenge size by balance and clean mornings | 25 Dec | Average own cash 13% to 25% lower, +8% to +16% a year, 2 to 15 days faster | FTMO in bot v1.35 and the files |
+| Audacity and Blueberry Prime $10K: full re-tune like FundingPips | 25 Dec | Audacity +15% to +25% a year with 21% to 39% less average own cash; Blueberry Prime +0.4% to +3% with 4% to 12% less | Blueberry in the files; Audacity waits on its lot size |
 | Blueberry Prime: pay the phase 2 reset | 25 Dec | +1% to +4% a year, 2 to 5 days faster, less own cash | Use it if phase 2 fails |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 

@@ -173,7 +173,7 @@ def firms(stage):
     import scripts.firms_rules_20261225 as R
     N = R.N
     R.load()
-    now = R.setup(True, late=False)
+    now = R.setup(True, late=False, fair=False)
     names = [n for n in now if not n.endswith(" 10K")]
     small = lambda n: n + " 10K" if n + " 10K" in now else n
     al = lambda r, n, a, e, q, SS: np.concatenate([r[(n, a, e, q, s)] for s in SS])
@@ -275,7 +275,7 @@ def placebo():
 
     import scripts.firms_rules_20261225 as R
     p = R.load()
-    now = R.setup(True, late=False)
+    now = R.setup(True, late=False, fair=False)
     SS, real = (841, 842), np.array(p["eff"])
     y = np.array([str(x) >= "2024" for x in p["real"].day])
     A = {n: replace(now[n], cf=0., rf=1., cf2=.5, rf2=x, rf0=f, st=1) for n, x, f in (("Finotive 1-Phase 10K", 1.5, 1.), ("Blueberry Prime 10K", 1.5, 1.), ("FXIFY Pay Later 200K 10K", 1.5, 1.), ("CMC Direct 10K", 1.25, .75), ("FundingPips Flex", 1.5, 1.))}

@@ -639,3 +639,4 @@ Not a separate idea, so not numbered.
 | CFDTRY | Safer challenges only after failed tries, FundingPips $10K | `docs/PREREG_CFDTRY_20261225.md` | **FAIL** (always less profit and a longer slow case) |
 | CFDMAX | Bigger clean-morning funded trades once payouts cover G fees, $10K accounts | `docs/PREREG_CFDMAX_20261225.md` | **FAIL** (AIFO near miss, +18 to +23%; CMC and FTMO gain nothing in 2024-26) |
 | AIFOCOST | AIFO 2-Step $10K against its unpublished commission | `docs/PREREG_AIFOCOST_20261225.md` | **Passes up to $5 a lot** (contract 1); commission still to be read on the free trial |
+| CFDFAIR | Joint re-tune of the ten other $10K accounts (about 200 settings each) | `docs/PREREG_CFDFAIR_20261225.md` | **PASS** Audacity, Blueberry Prime; FAIL Blueberry Flex; nothing at Finotive, CMC, FTMO, AIFO, WSFunded, BrightFunded, FXIFY |

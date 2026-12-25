@@ -2849,3 +2849,4 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-25 CFDTRY:** safer challenges after the 2nd to 4th failed try at FundingPips $10K cut the bad-case cash by up to 24%, but cost profit and days. Not used.
 - **2026-12-25 CFDMAX:** the best possible funded policy is simple (clean mornings, one bigger size, little pause). Switched on only when far ahead it costs no cash, but the gain fails in 2024-26 at CMC and FTMO; AIFO is a near miss (+18 to +23%).
 - **2026-12-25 AIFO $10K:** Jx accepted the bigger size once 16 fees ahead. 4,178 / 4,875 a year at no commission; passes up to $5 a lot. Files `aifo10k_*` made.
+- **2026-12-25 CFDFAIR:** Jx suspected FundingPips only leads because it was tuned more. Same width of tuning at the other ten: Audacity and Blueberry Prime improve, Finotive and CMC were already near their best. FundingPips still leads.

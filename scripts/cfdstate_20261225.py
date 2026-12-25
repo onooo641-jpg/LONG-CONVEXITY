@@ -81,7 +81,7 @@ def solve(g, M, w, pol, ph):
 def fit():
     R.load()
     global ST
-    ST = R.setup(state=False), sample()
+    ST = R.setup(state=False, fair=False), sample()
     with R.mp.get_context("fork").Pool(4) as pool:
         for t in pool.imap(fit1, CAP, chunksize=1):
             print("\n".join(t), flush=True)
@@ -136,7 +136,7 @@ def runner():
     """-> run(list of (account, arm, end, edge, pool, seed)), today's arm per account"""
     import scripts.cfdagree_20261225 as A
     R.load()
-    now = R.setup(state=False)
+    now = R.setup(state=False, fair=False)
     A.rules()
     base = replace(A.BASE, st=1, ask=True, now=True, rs=2, **A.VER["A"])
 
@@ -237,7 +237,7 @@ def pj(j):
 
 def placebo():
     R.load()
-    now = R.setup(state=False)
+    now = R.setup(state=False, fair=False)
     arms = {**picks(now, "s1"), **picks(now, "s3")}
     js = [(n, arms[n], q, k) for n in PLACE if n in arms for q in N.POOLS for k in range(-1, 20)]
     with R.mp.get_context("fork").Pool(4) as pool:

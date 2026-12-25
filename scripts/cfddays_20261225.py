@@ -43,7 +43,7 @@ def part_a(quick):
 def firms():
     import scripts.firms_rules_20261225 as R
     R.load()
-    now = R.setup(days=False)
+    now = R.setup(days=False, fair=False)
     N, SS = R.N, range(851, 855)
     ns = [n for n, a in now.items() if (a.cf or a.cf2) and (n.endswith(" 10K") or n + " 10K" not in now)]
     f = lambda n, z, k: replace(now[n], end=z, ask=k)
@@ -97,7 +97,7 @@ def part_b():
 def part_c(stage):
     import scripts.firms_rules_20261225 as R
     R.load()
-    now, N = R.setup(days=False), R.N
+    now, N = R.setup(days=False, fair=False), R.N
     if stage == 1:
         pol = {"Blueberry Prime 10K": ("2", "2f", "12", "12f"), "Blueberry Flex 10K": ("1", "1f")}
         SS, Z, E, Q = range(861, 865), (0,), ("66",), ("16-23",)
@@ -150,7 +150,7 @@ def fpreset():
 def phases(stage):
     import scripts.firms_rules_20261225 as R
     R.load()
-    now, N = R.setup(days=False), R.N
+    now, N = R.setup(days=False, fair=False), R.N
     now["Blueberry Prime 10K"] = replace(now["Blueberry Prime 10K"], rs="2")
     ns = ["Blueberry Prime 10K", "WSFunded Ultra 10K", "AIFO 2-Step 10K", "FTMO Swing 10K"]
     if stage == 1:
@@ -195,7 +195,7 @@ def strict():
     import scripts.firms_rules_20261225 as R
     N, SS = A.N, range(871, 877)
     R.load()
-    now = R.setup(days=False)
+    now = R.setup(days=False, fair=False)
     lab = {0: "today's figures", 1: "strict clock, bot v1.34", 2: "strict clock, bot v1.33"}
     ns = [n for n in now if not n.startswith(("FXIFY", "CMC")) and (n.endswith(" 10K") or n + " 10K" not in now or n == "BrightFunded")]
     r = R.many([(n, replace(now[n], cyc=c), "66", q, s) for n in ns for c in lab for q in N.POOLS for s in SS])

@@ -397,7 +397,7 @@ CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO 
 LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
-def setup(clean=True, late=True, days=True, state=True, ahead=True):
+def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -432,6 +432,11 @@ def setup(clean=True, late=True, days=True, state=True, ahead=True):
                 now[n] = replace(now[n], tab=tuple(map(tuple, json.loads(t))))
         if state and ahead:
             now["AIFO 2-Step 10K"] = replace(now["AIFO 2-Step 10K"], g2=(16, 1.5, 9.))     # CFDMAX: accepted by Jx (missed the strict rule by $4 of own cash in one cell)
+            if fair:                                                        # CFDFAIR: Audacity challenge 1.3%, funded 1.5% (1.875% after the first payout), pause 5%, requests from 2%, clean mornings only
+                a = now["Audacity Ability One 10K"]
+                now["Audacity Ability One 10K"] = replace(a, er=1.3, rf=1.5, rf0=1., rf2=1.25, pause=.05, m=.02, cf=.5, cf2=.5)
+                a = now["Blueberry Prime 10K"]
+                now["Blueberry Prime 10K"] = replace(a, er=1.2, rf0=.75, rf2=a.rf2 * 1.25)
     return now
 
 

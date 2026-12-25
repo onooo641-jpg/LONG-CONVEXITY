@@ -49,7 +49,8 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 |---|---|---|
 | Finotive 1-Phase ($100K, and new `finotive10k` files) | 1.0% | 1.5% |
 | Finotive 1-Phase Pro $100K | 1.25% | 1.25% |
-| Blueberry Prime ($100K, $50K, and new `blueberry_prime10k` files) | 1.25% | 1.875% |
+| Blueberry Prime ($100K, $50K) | 1.25% | 1.875% |
+| Blueberry Prime $10K (`blueberry_prime10k` files, changed 25 Dec: challenge 2.4%; download them again) | 0.94% | 2.34% |
 | FXIFY Pay Later $10K | 0.5% | 0.75% |
 | FundingPips $100K | 0.9% | 1.35% |
 

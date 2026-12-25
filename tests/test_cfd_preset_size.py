@@ -127,5 +127,7 @@ def test_clean_mornings_only():
     assert [x["InpRiskPct"] for x in a] == ["1.4", "1.1", "1.4"] and {x["InpMaxLev"] for x in a} == {"15.0"}
     c = [read(OUT / f"aifo10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_1264_ahead")]
     assert [x["InpRiskPct"] for x in c] == ["1.125", "1.5", "2.25"] and {x["InpMaxLev"] for x in c} == {"20.0"} and {x["InpAccountSize"] for x in c} == {"10000.0"}
+    p = [read(OUT / f"blueberry_prime10k_{x}.set") for x in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout")]      # CFDFAIR; Blueberry's daily limit is 4%
+    assert [float(p[i][k]) for i, k in enumerate(("InpEvalRiskPct", "InpEvalRiskPct", "InpRiskPct", "InpRiskPct"))] == [2.4, 2.4, .9375, 2.34375] and {x["InpMaxLev"] for x in p} == {"8.0"}
     b = read(OUT / "fundingpips5k_funded.set")
     assert (b["InpRiskPct"], b["InpMaxLev"], b["InpMinClean"]) == ("0.9", "5.0", "0.0")

@@ -85,7 +85,7 @@ RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after 
 AHEAD = {"fundingpips10k": 1.4, "aifo10k": 2.25}
 AT = {"fundingpips10k": 300, "aifo10k": 1264}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
 # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
-AFTER = {"aifo10k": 1.5, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 1.875, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
+AFTER = {"aifo10k": 1.5, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
 CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k")
@@ -110,6 +110,8 @@ def _small(src, key, label, magic, size=10000.0):
 _small("wsfunded", "wsfunded10k", "WSFunded Ultra 10K", 6020035)
 _small("finotive_1phase", "finotive10k", "Finotive 1-Phase 10K", 6020039)
 _small("blueberry_prime", "blueberry_prime10k", "Blueberry Prime 2-Step 10K", 6020040)
+xp = FIRMS["blueberry_prime10k"]
+FIRMS["blueberry_prime10k"] = (*xp[:2], 0.9375, 2.4, *xp[4:])      # CFDFAIR 25 Dec: 2.4% challenge, 0.94% funded, 2.34% after the first payout
 _small("fundingpips10k", "fundingpips5k", "FundingPips 1-Step Flex 5K", 6020037, 5000.0)      # CFDEVENLESS
 x5 = FIRMS["fundingpips5k"]
 FIRMS["fundingpips5k"] = (*x5[:2], 0.9, 1.5, *x5[4:8], {**x5[8], "InpMaxLev": 5.0}, x5[9])      # the 5K was tested with 1.5% / 0.9% at 5x and a pause at 5% only

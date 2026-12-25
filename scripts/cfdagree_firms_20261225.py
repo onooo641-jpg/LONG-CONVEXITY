@@ -13,7 +13,7 @@ if __name__ == "__main__":
     from scripts.cfdagree_20261225 import rules
     R.load()
     rules()
-    now = R.setup(False)
+    now = R.setup(False, fair=False)
     names = [n for n in now if not n.endswith(" 10K") and n != "FundingPips Flex"]
     lim = lambda n: min(R.FIRMS[n].daily, R.FIRMS[n].strike[0] if R.FIRMS[n].strike else 1) / 1.2
     arms = {n: [replace(now[n], cf=.5, rf=x) for x in (1., 1.25, 1.5) if R.FIRMS[n].risk[1] * max(1, now[n].rf0) * x < lim(n)] for n in names}

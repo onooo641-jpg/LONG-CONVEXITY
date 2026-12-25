@@ -15,6 +15,8 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **FundingPips $10K, safer challenges only after failed tries (25 Dec):** from the third try on, the bad-case cash falls from $579 to $477, but profit is 1.5% lower and the slowest histories take 44 days longer.
 
+**Tuning the other $10K firms as widely as FundingPips (25 Dec, about 200 settings each):** Finotive +2% to +3% at best and some versions slower; CMC, FTMO, AIFO, WSFunded, BrightFunded and FXIFY nothing that held up on new histories; Blueberry Flex +22% in 2016-23 but -9% in 2024-26. Audacity and Blueberry Prime passed.
+
 **Bigger funded trades only once payouts are far ahead of fees (25 Dec):** FTMO (+5% in 2016-23, -1% in 2024-26) and CMC (+19%, then only +1% to +3%) fail. FundingPips gains 3% to 4%, under the 5% I require. **AIFO** gains 18% to 23% but missed my rule by $4 of own cash in one test; Jx accepted it, so it is used.
 
 **FundingPips $10K, faster first payout (25 Dec):** closing the trade as soon as a small payout (1.3% to 4%) is secured, at 0.8% to 1.7% risk. With slow payouts the first money comes 6 to 10 days sooner with 1% to 3% more profit. With quick payouts in 2024-26 it loses about 2% if the edge is fully intact, or needs more bad-case cash at the bigger sizes. Doing the same for later payouts lowers profit.

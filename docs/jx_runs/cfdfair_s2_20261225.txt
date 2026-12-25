@@ -1,0 +1,30 @@
+Blueberry Prime 10K {"c": 1.3, "f": 0.75, "g": 1.25, "z": 9.0, "m": null, "e": null}
+  slow  16-23 today  3,554/yr, day  80 (slow 192), own cash  336 / 1,232, mean   488, year 1  2,806, red  9.2%, fees/yr   864
+             new    3,671/yr, day  78 (slow 183), own cash  336 / 1,196, mean   468, year 1  2,829, red  9.4%, fees/yr   897 | profit +3.3%, mean cash -4.1%
+  slow  24-26 today  3,586/yr, day  80 (slow 191), own cash  336 / 1,120, mean   428, year 1  2,979, red  6.1%, fees/yr   644
+             new    3,605/yr, day  78 (slow 179), own cash  336 /   896, mean   376, year 1  3,035, red  4.6%, fees/yr   633 | profit +0.5%, mean cash -12.3%
+  quick 16-23 today  3,650/yr, day  72 (slow 177), own cash  336 / 1,232, mean   493, year 1  2,900, red  8.3%, fees/yr   895
+             new    3,751/yr, day  71 (slow 170), own cash  336 / 1,232, mean   474, year 1  2,971, red  8.8%, fees/yr   933 | profit +2.8%, mean cash -3.8%
+  quick 24-26 today  3,603/yr, day  72 (slow 184), own cash  336 / 1,120, mean   449, year 1  3,079, red  5.6%, fees/yr   668
+             new    3,616/yr, day  72 (slow 171), own cash  336 / 1,008, mean   404, year 1  3,061, red  4.6%, fees/yr   658 | profit +0.4%, mean cash -10.1%
+RESULT Blueberry Prime 10K: PASS
+Blueberry Flex 10K {"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+  slow  16-23 today    934/yr, day 184 (slow 485), own cash  465 / 1,245, mean   522, year 1    393, red 38.2%, fees/yr   584
+             new    1,138/yr, day 184 (slow 485), own cash  380 / 1,085, mean   461, year 1    571, red 33.7%, fees/yr   378 | profit +21.8%, mean cash -11.6%
+  slow  24-26 today  1,467/yr, day 148 (slow 381), own cash  310 /   930, mean   374, year 1    937, red 24.3%, fees/yr   485
+             new    1,336/yr, day 148 (slow 381), own cash  310 /   802, mean   351, year 1    851, red 22.5%, fees/yr   307 | profit -9.0%, mean cash -6.0%
+  quick 16-23 today    933/yr, day 179 (slow 483), own cash  465 / 1,260, mean   526, year 1    425, red 37.3%, fees/yr   589
+             new    1,147/yr, day 179 (slow 483), own cash  411 / 1,099, mean   466, year 1    560, red 33.0%, fees/yr   380 | profit +23.0%, mean cash -11.4%
+  quick 24-26 today  1,470/yr, day 142 (slow 378), own cash  310 /   930, mean   375, year 1    979, red 24.1%, fees/yr   488
+             new    1,345/yr, day 142 (slow 378), own cash  310 /   830, mean   353, year 1    906, red 21.6%, fees/yr   308 | profit -8.5%, mean cash -6.0%
+RESULT Blueberry Flex 10K: FAIL: slow 24-26 year 1; slow 24-26 full profit -15.8%; slow 24-26 bad profit -5.3%; quick 24-26 year 1; quick 24-26 full profit -16.2%; quick 24-26 bad profit -5.3%; gain too small (average +6.9%, lowest -9.0%, cash -8.7%)
+Audacity Ability One 10K {"c": 1.3, "f": 1.5, "g": 1.5, "z": 0.05, "m": 0.02, "e": 0}
+  slow  16-23 today  1,695/yr, day 200 (slow 591), own cash  553 / 2,054, mean   734, year 1    709, red 28.1%, fees/yr   658
+             new    2,113/yr, day 190 (slow 492), own cash  395 / 1,659, mean   580, year 1  1,266, red 22.2%, fees/yr   709 | profit +24.7%, mean cash -21.0%
+  slow  24-26 today  2,372/yr, day 168 (slow 491), own cash  395 / 1,738, mean   581, year 1  1,829, red 19.0%, fees/yr   521
+             new    2,727/yr, day 148 (slow 350), own cash  237 /   961, mean   360, year 1  2,253, red  9.7%, fees/yr   516 | profit +15.0%, mean cash -38.1%
+  quick 16-23 today  1,833/yr, day 193 (slow 585), own cash  553 / 2,133, mean   746, year 1    773, red 27.9%, fees/yr   667
+             new    2,276/yr, day 182 (slow 484), own cash  395 / 1,738, mean   592, year 1  1,361, red 21.1%, fees/yr   724 | profit +24.1%, mean cash -20.6%
+  quick 24-26 today  2,342/yr, day 165 (slow 490), own cash  395 / 1,738, mean   607, year 1  1,755, red 19.8%, fees/yr   548
+             new    2,744/yr, day 142 (slow 346), own cash  237 / 1,027, mean   373, year 1  2,337, red  9.3%, fees/yr   553 | profit +17.2%, mean cash -38.6%
+RESULT Audacity Ability One 10K: PASS
