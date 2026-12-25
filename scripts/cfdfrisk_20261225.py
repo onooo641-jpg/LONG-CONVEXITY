@@ -74,7 +74,7 @@ def show(name, o, base):
     print(f"  {name} | {R.fmt(v)} | bad case out of pocket {np.percentile(o[:, 3], 95):,.0f} | {v[0] / b[0] - 1:+.0%}")
 
 
-def main():
+def setup():
     global CAP
     t = K.trades()[0]
     yr = np.array([str(d)[:4] for d in t.day])
@@ -92,6 +92,10 @@ def main():
     b["mae"] = np.maximum(b.mae, -b.pts)
     R.TR["bad"] = b
     CAP = {k: R.cap(k, px0) for k in PZ}
+
+
+def main():
+    setup()
     base = (.008, 0)
     arms = [(rk, off) for rk in (.010, .012, .014) for off in (0, 1)]
     nm = lambda a: f"0.8%, then {a[2]:.1%} once {AHEAD} fees ahead" if len(a) > 2 else f"{a[0]:.1%}, pause {'only until payout 1' if a[1] else 'kept'}"

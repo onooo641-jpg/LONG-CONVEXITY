@@ -13,3 +13,6 @@ Jx: at least 10% more profit, no more capital, no slower payout, not only Fundin
 - **Stage 2 (fresh seeds 63-66, chosen m only), PASS per firm and size if in BOTH markets:** profit at least +10%; typical and bad-case (95%) own cash not higher; first-year typical not lower; share in the red after a year at most 1 point higher; full edge higher; half edge not lower; bad-stops stress not lower (average of both markets).
 - Eighteen firm-size cells are judged, so a pass by a hair is weak evidence; the size of the gain is reported.
 - Discretionary clauses stay a risk: FTMO "overleveraging", BrightFunded "steady position sizes", Audacity "lot-size abuse". No size-up after losses anywhere: the switch follows payouts only.
+
+## Result (seeds 61-66): PASS only at Venus
+Venus $100K x2: $38,199 -> $62,320 (+63%) and $37,231 -> $61,710 (+66%), same days and own cash. No proof that Venus pays, so this is not counted as the answer. WSFunded (+9%) and BrightFunded (+7%) stopped at stage 1. Finotive +18% to +25% but more own cash; Blueberry Prime 0% in 2024-26; FTMO, AIFO, CMC, Audacity lower first year or more own cash: FAIL.
