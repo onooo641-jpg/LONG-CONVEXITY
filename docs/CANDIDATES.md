@@ -636,3 +636,4 @@ Not a separate idea, so not numbered.
 | CFDDAYS | Waiting days in the payout chain; resets; size per challenge phase; other sessions | `docs/PREREG_CFDDAYS_20261225.md` | **PASS** FundingPips $10K day-one trade + request without a trade; Blueberry Prime phase 2 reset; FTMO $10K 1.3% / 1.0% (after a disclosed larger sample). FAIL: other sessions, Blueberry phase 1 reset and Flex, AIFO sizes |
 | CFDSTATE | Challenge risk by balance band and cleanness, $10K accounts | `docs/PREREG_CFDSTATE_20261225.md` | **PASS** FTMO, AIFO, CMC (less own cash, faster, more profit). FAIL Audacity, BrightFunded; no arm at the other six |
 | CFDFUND | Funded size by balance until the first payout, $10K accounts | `docs/PREREG_CFDFUND_20261225.md` | **FAIL** (no arm at ten; Audacity slower in 2024-26) |
+| CFDTRY | Safer challenges only after failed tries, FundingPips $10K | `docs/PREREG_CFDTRY_20261225.md` | **FAIL** (always less profit and a longer slow case) |

@@ -27,7 +27,7 @@ On the same random histories: **+3% / +7% profit, 1 to 4 days faster, typical ow
 
 About 24 days go into passing, then 18 to 20 days are fixed by FundingPips' own rules, so little waiting is left to cut.
 
-**Own cash here is close to the lowest possible:** $145 is two challenge fees ($77 + $68). In 33% / 41% of histories the first $77 is enough, in 55% / 70% two fees are. 54 more setting combinations found nothing cheaper without losing days or profit.
+**Own cash here is close to the lowest possible:** $145 is two challenge fees ($77 + $68). In 33% / 41% of histories the first $77 is enough, in 55% / 70% two fees are. More than 100 other settings, including safer challenges after failed tries, found nothing cheaper without losing days or profit.
 
 ### Before that: skip messy mornings on the funded account
 The bot looks at how the price moved in the first six minutes. If the move covers at least half of the range of those minutes, the morning is "clean". If the price went up and down a lot, it is "messy".

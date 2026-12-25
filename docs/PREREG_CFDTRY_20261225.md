@@ -8,3 +8,5 @@
 
 **Stage 1** (2016-23, slow, seeds 981-986): nothing worse (typical and slow-case days, profit, year 1, red, typical own cash) and bad-case own cash at least 10% lower; pick the lowest bad case, then the lowest mean. None = FAIL.
 **Stage 2** (seeds 987-998, both markets, slow and quick; full and bad edge for profit -1%): nothing worse in any cell and the bad case lower in every cell = PASS. No follow-up on a failure; near misses are reported as a trade-off.
+
+**Stage 1: FAIL, no arm.** Every arm lowered profit (0.1 to 2.0%) and lengthened the slow case (4 to 66 days). Trade-off, not adopted: safer challenges from the 3rd try (price 0.015) cut the bad case from $579 to $477 for -1.5% profit, 1 day more typically and 44 days more in the slow case. Closed.
