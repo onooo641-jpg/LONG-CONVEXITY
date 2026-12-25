@@ -1,0 +1,310 @@
+"""CFDRULES3 (docs/PREREG_CFDRULES3_20261225.md): one account at a time at the 12 other CFD firms, written from the firms' official rules.
+Shares only the trade table and the shuffled weeks with the old engine. Needs data/cache/fp2_prep.pkl (scripts/fp10k_20261225.py prep).
+uv run python -u -m scripts.firms_rules_20261225 rules | stage1 | stage2      (check against the old engine: scripts/firms_check_20261225.py)"""
+import itertools
+import json
+import math
+import multiprocessing as mp
+import sys
+from dataclasses import dataclass, replace
+
+import numpy as np
+
+import scripts.fp10k_20261225 as N
+
+DAY = 1440
+
+
+@dataclass(frozen=True)
+class Firm:
+    fee: float
+    evals: tuple                                                            # (target, daily, max loss, min trading days, min profitable days)
+    daily: float
+    dd: float
+    split: float
+    risk: tuple                                                             # challenge, funded
+    lev: tuple
+    every: int
+    first: int = -1                                                         # days to the first request; -1 = every
+    size: float = 1e5
+    days: int = 0                                                           # trading days per payout
+    pdays: int = 0                                                          # profitable days (0.5%) per payout
+    cons: float = 0.
+    strike: tuple = ()
+    trail: bool = False                                                     # FXIFY: trailing on closed balance, stops at the start
+    qdays: int = 0                                                          # FXIFY: on demand after this many 0.5% days
+    buffer: float = 0.
+    thr: float = 0.
+    act: float = 0.
+    refund: bool = False
+    reset: float = 0.                                                       # Blueberry: paid reset of a lost funded account, once
+    skip: bool = False
+    # official rules: (slow, quick)
+    wait: tuple = (2, 1)
+    pwait: tuple = (1, 0)
+    proc: tuple = (0, 0)
+    arrive: tuple = (5, 2)
+    news: str = ""                                                          # "" nothing deducted, "5", "2", "fomc"
+    minpay: float = .001
+    daybal: bool = False
+
+
+E1 = lambda t, d, m, days=0, pd=0: (t, d, m, days, pd)
+FIRMS = {
+    "Finotive 1-Phase": Firm(650, (E1(.10, .04, .075, 0, 3),), .04, .075, .8, (.02, .01), (10, 10), 7, first=0, strike=(.02, 5, .1), arrive=(5, 1), minpay=.01, daybal=True),
+    "Finotive 1-Phase Pro": Firm(914, (E1(.10, .04, .08, 0, 3),), .04, .08, .8, (.02, .0125), (10, 10), 7, first=0, strike=(.02, 5, .1), arrive=(5, 1), minpay=.01, daybal=True),
+    "Venus 1-Step": Firm(450, (E1(.08, .06, .15),), .06, .15, .95, (.01, .01), (20, 20), 14, days=5, proc=(2, 1), arrive=(4, 2), minpay=100 / .95 / 1e5),
+    "Blueberry Prime": Firm(812, (E1(.08, .04, .10), E1(.06, .04, .10)), .04, .10, .8, (.02, .0125), (8, 8), 14, pdays=3, reset=1624.),
+    "Blueberry Flex": Firm(835, (E1(.12, .03, .12),), .03, .12, .85, (.0075, .0075), (8, 8), 14, reset=1670., skip=True, minpay=.01),
+    "WSFunded Ultra": Firm(529, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.02, .0125), (8, 8), 10, first=15, days=4, proc=(2, 1), arrive=(2, 1), news="5", daybal=True),
+    "BrightFunded": Firm(524.7, (E1(.08, .04, .08, 0, 3), E1(.05, .04, .08, 0, 3)), .04, .08, .8, (.015, .0125), (8, 8), 14, wait=(3, 1), proc=(1, 0), arrive=(3, 1), news="5"),
+    "FXIFY Pay Later 200K": Firm(5, (E1(.05, .04, .08),), .04, .08, .9, (.015, .005), (4, 4), 0, first=0, size=2e5, trail=True, qdays=7, buffer=.02, thr=.005, act=1029., wait=(3, 1), proc=(3, 1), news="2",
+                                minpay=.00025, daybal=True),
+    "FTMO Swing": Firm(594, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.0075, .0075), (6, 6), 14, refund=True, pwait=(2, 1), proc=(2, 1), arrive=(4, 2), minpay=.0005),
+    "AIFO 2-Step": Firm(449, (E1(.08, .05, .10, 3), E1(.05, .05, .10, 3)), .05, .10, .8, (.01, .01), (20, 20), 14, wait=(1, 1), proc=(3, 1), arrive=(6, 2), news="fomc", daybal=True),
+    "CMC Direct": Firm(549, (E1(.10, .04, .06, 3),), .04, .06, .8, (.01, .01), (20, 20), 1, first=0, refund=True, wait=(2, 2), proc=(1, 1), arrive=(3, 1), minpay=.0005, daybal=True),
+    "Audacity Ability One": Firm(549, (E1(.10, .03, .06),), .03, .06, .75, (.01, .01), (8, 8), 14, cons=.5, proc=(3, 1)),
+}
+REG = {"Finotive 1-Phase Pro": "Finotive 1-Phase Pro 100K", "Venus 1-Step": "Venus 1-Step 100K", "Finotive 1-Phase": "Finotive 1-Phase 100K", "Blueberry Prime": "Blueberry Prime 2-Step 100K",
+       "WSFunded Ultra": "WSFunded Ultra 100K", "BrightFunded": "BrightFunded Bright 100K", "FXIFY Pay Later 200K": "FXIFY Pay Later 200K", "Blueberry Flex": "Blueberry Flex 1-Step 100K",
+       "FTMO Swing": "FTMO 2-Step Swing 100K", "AIFO 2-Step": "AIFO 2-Step 100K (waiting)", "CMC Direct": "CMC Direct 100K (waiting)", "Audacity Ability One": "Audacity Ability One 100K (waiting)"}
+
+
+@dataclass(frozen=True)
+class Arm:
+    end: int = 0                                                            # 0 = slow, 1 = quick, -1 = old engine's rules
+    er: float = 1.                                                          # x the adopted challenge risk
+    rf0: float = 1.                                                         # x the adopted funded risk until the first payout
+    m: float = 0.                                                           # smallest request, share of the account (at least the firm's minimum)
+    pause: float = 9.
+    nwait: bool = False
+    on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
+
+
+def load():
+    p = N.load()
+    if "cal2" in p:
+        return p
+    import pandas as pd
+
+    import scripts.cfdnews2_20261223 as N2
+    r = p["real"]
+    ny = r.ex.dt.tz_localize("UTC").dt.tz_convert("America/New_York")
+    m = (ny.dt.hour * 60 + ny.dt.minute).to_numpy()
+    fed = N._fomc()
+    early = ny.dt.date.map(lambda x: x in fed).to_numpy(bool)
+    near = ((m >= 598) & (m <= 602)) | ((m >= 583) & (m <= 587)) | ((m >= 838) & (m <= 842))
+    p["cal2"] = p["cal"] & near
+    p["fomc"] = early & (m >= 835) & (m <= 845)
+    off = N2.calendar_days() | N2.ism() | N2.fomc()
+    p["skip"] = np.array([d in off for d in r.day])
+    p["NEW"] = {"": np.zeros(len(r), bool), "5": p["cal"], "2": p["cal2"], "fomc": p["fomc"]}
+    return p
+
+
+def run(path, F, a, edge="66"):
+    p = N._P
+    T, ent, ex = p["t"][edge], p["ent"], p["ex"]
+    S, PX, PTS, MAE, MFE = (T[c] for c in ("S", "px", "pts", "mae", "mfe"))
+    frac, K = p["FRAC"], F.size
+    lo, hi = (int(np.datetime64(x, "m").astype("int64")) for x in (p["LO"], p["HI"]))
+    on = a.on if a.end >= 0 else ()
+    e = max(a.end, 0)
+    wait, pwait, proc, arrive = ((v[e] if k in on else 0) for k, v in (("wait", F.wait), ("wait", F.pwait), ("proc", F.proc), ("arrive", F.arrive)))
+    daybal, opn = F.daybal and "daybal" in on, "open" in on
+    nz = p["NEW"][F.news] if "news" in on else (p["NEWS"] if F.refund is False or F.pwait == (1, 0) else p["NEW"][""])
+    least = max(a.m, F.minpay if "minpay" in on else 0.) * K
+    first = (F.every if F.first < 0 else F.first) if opn or F.first != 0 else F.every
+    nw = p["nw"] if a.nwait and F.news in ("5", "2") else {}
+    risk = (F.risk[0] * a.er, F.risk[1], F.risk[1] * a.rf0)
+    ev, reqs = [(lo, -F.fee)], []
+    ph, last, used = 0, len(F.evals), False
+    bal = peak = best = 0.
+    days = pd = strikes = npay = 0
+    struck, due, start = False, None, -1
+
+    def fresh():
+        nonlocal bal, peak, best, days, pd, strikes, struck, due, npay
+        bal = peak = best = 0.
+        days = pd = strikes = npay = 0
+        struck, due = False, None
+
+    def ready():
+        if F.qdays:
+            return pd >= F.qdays and bal - F.buffer * K >= max(least, F.thr * K)
+        return bal >= max(least, 1e-9) and days >= F.days and pd >= F.pdays and (not F.cons or best <= F.cons * bal)
+
+    def pay(t):
+        nonlocal bal, best, days, pd, struck, npay, peak
+        w = t if not arrive else N.wd_add(t // DAY, arrive) * DAY + 720
+        v = (F.strike[2] if struck else F.split) * (bal - F.buffer * K)
+        reqs.append(t)
+        npay += 1
+        if w < hi or not arrive:
+            ev.append((w, v))
+            if F.refund and npay == 1:
+                ev.append((w, F.fee))
+        bal = F.buffer * K
+        if F.trail:
+            peak = max(peak, F.dd * K)                                      # the floor locks at the start
+        best, days, pd, struck = 0., 0, 0, False
+
+    for i, sh in path:
+        if F.skip and p["skip"][i]:
+            continue
+        t0, t1 = ent[i] + sh * DAY, ex[i] + sh * DAY
+        if t0 < lo or t0 >= hi:
+            continue
+        day = t0 // DAY
+        if day < start:
+            continue
+        funded = ph == last
+        if funded and not F.qdays:
+            if not opn:
+                while due is not None and due <= t0:
+                    if ready():
+                        pay(due)
+                    if F.pdays:
+                        pd = 0
+                    due += F.every * DAY
+            if due is None:
+                due = t0 + first * DAY
+        if funded and bal - F.buffer * K >= a.pause * K and not ready():
+            days += 0                                                       # the bot waits for the date
+            if not (opn and not F.qdays and t0 >= due):
+                continue
+        rk = risk[0] if not funded else risk[1] if npay else risk[2]
+        q = min(rk * K / S[i], F.lev[funded] * K / PX[i])
+        cost = q * frac * PX[i]
+        net, mae, mfe = q * PTS[i] - cost, q * MAE[i], q * MFE[i]
+        if funded and i in nw and net > 0:
+            net = q * PTS[i] * (1 + nw[i]) - cost
+        elif net > 0 and nz[i] and (funded or "news" not in on):
+            net = 0.
+        if not funded:
+            tg, daily, dd, md, mpd = F.evals[ph]
+            need = (tg + .0005) * K - bal
+            if need <= 0:
+                need = .0055 * K if pd < mpd else 0.
+                if not need:
+                    net = mae = 0.
+            elif pd < mpd:
+                need = max(need, .0055 * K)
+            if need > 0 and mfe >= need + cost:
+                net = need
+        else:
+            daily, dd = F.daily, F.dd
+        base = K + bal if daybal else K
+        floor = -dd * K if not F.trail else min(0., max(-dd * K, peak - dd * K))
+        lost = bal - mae <= floor or mae >= daily * base
+        if funded and F.strike and not lost and mae >= F.strike[0] * K:
+            strikes += 1
+            struck = True
+            lost = strikes >= F.strike[1]
+        if lost:
+            if funded and F.reset and not used:
+                ev.append((t1, -F.reset))
+                used = True
+                fresh()
+                start = N.wd_add(day, wait) + 1 if wait else -1
+            else:
+                ev.append((t1, -F.fee))
+                used, ph, start = False, 0, -1
+                fresh()
+            continue
+        bal += net
+        if F.trail:
+            peak = max(peak, bal)
+        days += 1
+        best = max(best, net)
+        pd += net >= .005 * K
+        if not funded:
+            if bal >= tg * K and days >= md and pd >= mpd:
+                ph += 1
+                fresh()
+                n = wait if ph == last else pwait
+                start = N.wd_add(day, n) + 1 if n else -1
+                if F.act and ph == last:
+                    ev.append((t1, -F.act))
+            continue
+        if F.qdays:
+            if ready():
+                pay(t1)
+                start = N.wd_add(day, proc) + 1 if proc else -1
+        elif opn and t1 >= due and ready():
+            pay(t1)
+            done = N.wd_add(day, proc)
+            start = done + 1 if proc else -1
+            due = (done + F.every) * DAY + t0 % DAY
+    if ph == last and not opn and not F.qdays:
+        while due is not None and due <= hi:
+            if ready():
+                pay(due)
+            if F.pdays:
+                pd = 0
+            due += F.every * DAY
+    ev.sort(key=lambda x: x[0])
+    return ev, reqs, lo
+
+
+def job(j):
+    n, a, e, q, s = j
+    return j, np.array([N.stats(run(p, FIRMS[n], a, e)) for p in N.paths(q, s)])
+
+
+def many(jobs):
+    with mp.get_context("fork").Pool(4) as p:
+        return dict(p.imap_unordered(job, sorted(set(jobs), key=str), chunksize=2))
+
+
+def rules():
+    old = Arm(end=-1)
+    steps = [("old rules", old)] + [("only " + k, replace(Arm(), on=(k,))) for k in Arm().on] + [("ALL, slow", Arm()), ("ALL, quick", Arm(end=1))]
+    r = many([(n, a, "66", q, s) for n in FIRMS for _, a in steps for q in N.POOLS for s in (301, 302)])
+    print("profit/yr (typical day the first money arrives); 2016-23 / 2024-26, 57% edge, 400 histories each")
+    for n in FIRMS:
+        print(n)
+        for k, a in steps:
+            o = [np.concatenate([r[(n, a, "66", q, s)] for s in (301, 302)]) for q in N.POOLS]
+            print(f"  {k:12s} " + " / ".join(f"{x[:, 0].mean():7,.0f} ({N.med(x[:, 2]):.0f})" for x in o))
+
+
+def grid(n):
+    F = FIRMS[n]
+    ms = [m for m in (0., .01, .02, .03, .05) if m == 0 or m > F.minpay]
+    return [Arm(m=m, er=er, rf0=rf0, pause=z, nwait=w) for m, er, rf0, z, w in
+            itertools.product(ms, (.8, 1., 1.15, 1.3), (.75, 1., 1.25), (9., .02, .03, .05), (False, True) if F.news in ("5", "2") else (False,)) if z >= m]
+
+
+def key(o):
+    """profit/yr, typical first money day, own cash typical / 95%, year 1 typical, red after year 1"""
+    return o[:, 0].mean(), N.med(o[:, 2]), N.med(o[:, 3]), N.med(o[:, 3], .95), np.median(o[:, 4]), np.mean(o[:, 4] < 0)
+
+
+show = lambda k: f"{k[0]:7,.0f}/yr, day {k[1]:3.0f}, own cash {k[2]:5,.0f} / {k[3]:6,.0f}, year 1 {k[4]:7,.0f}, red {k[5]:5.1%}"
+
+
+def stage1():
+    seeds, best = (301, 302), {}
+    for n in (MODE[1:] or list(FIRMS)):
+        g = grid(n)
+        r = many([(n, a, "66", "16-23", s) for a in g for s in seeds])
+        k = {a: key(np.concatenate([r[(n, a, "66", "16-23", s)] for s in seeds])) for a in g}
+        b = k[Arm()]
+        ok = [a for a in g if k[a][0] >= b[0] and k[a][4] >= b[4] and k[a][2] <= b[2] and k[a][3] <= b[3] and k[a][5] <= b[5] + .01]
+        d = min(k[a][1] for a in ok)
+        c = max((a for a in ok if k[a][1] <= d + 2), key=lambda a: k[a][0])
+        if not (k[c][1] <= b[1] - 5 or k[c][0] >= 1.05 * b[0]):
+            c = Arm()
+        best[n] = c
+        print(f"{n}: {len(ok)} of {len(g)} arms pass\n   today  {show(b)}\n   chosen {show(k[c])} | smallest request {max(c.m, FIRMS[n].minpay):.2%}, challenge risk {FIRMS[n].risk[0] * c.er:.3%}, first funded risk {FIRMS[n].risk[1] * c.rf0:.3%}, pause {c.pause}, news wait {c.nwait}", flush=True)
+        w = [a for a in g if replace(a, nwait=False) == Arm() and a.nwait]
+        if w:
+            print(f"   news wait alone {show(k[w[0]])}")
+        print("   ARM", n, "|", json.dumps({x: getattr(c, x) for x in ("m", "er", "rf0", "pause", "nwait")}), flush=True)
+
+
+if __name__ == "__main__":
+    MODE = sys.argv[1:]                                                     # read before the imports in load(), which change sys.argv
+    load()
+    {"rules": rules, "stage1": stage1}[MODE[0]]()

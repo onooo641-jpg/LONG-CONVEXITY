@@ -332,7 +332,7 @@ def comparewait(ref: str, jus: str, jp: str) -> None:
             moved += 1
             gain += float(rb) - float(ra)
             print(f"    {d}: target {ta} {float(ra):,.0f} -> {wb} {tb} {float(rb):,.0f}")
-            if tb < ("09:51" if ta <= "09:50" else "10:06"):
+            if tb != ("09:51" if ta <= "09:50" else "10:06") and wb != "stop":    # reached inside the window: closed in the first minute after it
                 bad.append((d, f"left at {tb}"))
         elif abs(float(ra) - float(rb)) > .02 or ta != tb:
             bad.append((d, f"{wa} {ta} {ra} against {wb} {tb} {rb}"))

@@ -33,7 +33,7 @@
 //| InpNewsWait (docs/PREREG_CFDRULES2_20261225.md): on the funded    |
 //|   account the target is not taken 09:39-09:50 and 09:54-10:05    |
 //|   New York (news windows); the stop stays. Right after a window  |
-//|   the trade closes if the price is beyond the target, otherwise  |
+//|   the trade closes if the target was reached inside it, otherwise|
 //|   the target is put back.                                        |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
@@ -528,7 +528,7 @@ double PassTp(int dir, double px, double lots, double tp)
 
 //---------------------------------------------------------------- first-minute hold (H2)
 // Global variables (survive restarts): HOLD_SL / HOLD_TP = the real stop/target prices, HOLD_ON = 1 while pending.
-string gvHoldOn, gvHoldSl, gvHoldTp, gvSoft, gvHard, gvWaitTp;
+string gvHoldOn, gvHoldSl, gvHoldTp, gvSoft, gvHard, gvWaitTp, gvWaitHit;
 string gvLimT, gvLimUntil, gvLimDir, gvLimLots, gvLimDist, gvLimSoft;   // v1.25 limit entry (survive restarts)
 
 void HoldCheck()
@@ -566,7 +566,8 @@ void HoldCheck()
   }
 
 //---------------------------------------------------------------- news wait, v1.31
-// gvWaitTp = the target taken off for the window (0 = none; survives restarts). Checked every second, m = New York minutes.
+// gvWaitTp = the target taken off for the window (0 = none), gvWaitHit = 1 once the price reached it; both survive restarts.
+// Checked every second, m = New York minutes.
 bool InNewsWindow(int m) { return (m >= 579 && m <= 590) || (m >= 594 && m <= 605); }
 
 void NewsWaitCheck(int m)
@@ -582,6 +583,9 @@ void NewsWaitCheck(int m)
       if(!PositionSelectByTicket(t) || PositionGetInteger(POSITION_MAGIC) != InpMagic || PositionGetString(POSITION_SYMBOL) != _Symbol)
          continue;
       double sl = PositionGetDouble(POSITION_SL), tp = PositionGetDouble(POSITION_TP);
+      int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
+      double px = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
+      if(saved > 0 && dir * (px - saved) >= 0) GlobalVariableSet(gvWaitHit, 1);
       if(in)
         {
          left = true;
@@ -591,13 +595,11 @@ void NewsWaitCheck(int m)
          Journal("newswait", "target off", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(tp, _Digits));
          continue;
         }
-      int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
-      double px = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
       bool done;
-      if(dir * (px - saved) >= 0)
+      if(GlobalVariableCheck(gvWaitHit) && GlobalVariableGet(gvWaitHit) > 0.5)
         {
          done = TradeDone(trade.PositionClose(t));
-         Journal("flat", "news window over: beyond target", done ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(px, _Digits));
+         Journal("flat", "news window over: target was reached", done ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(px, _Digits));
         }
       else
         {
@@ -606,7 +608,7 @@ void NewsWaitCheck(int m)
         }
       if(!done) left = true;                                   // try again next second
      }
-   if(!left) GlobalVariableSet(gvWaitTp, 0);
+   if(!left) { GlobalVariableSet(gvWaitTp, 0); GlobalVariableSet(gvWaitHit, 0); }
   }
 
 //---------------------------------------------------------------- close-based (soft) stop, v1.24
@@ -875,7 +877,7 @@ int OnInit()
   {
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
    gvHoldOn = gvDay + "_HOLD_ON"; gvHoldSl = gvDay + "_HOLD_SL"; gvHoldTp = gvDay + "_HOLD_TP";
-   gvSoft = gvDay + "_SOFT"; gvHard = gvDay + "_HARD"; gvWaitTp = gvDay + "_WAIT_TP";
+   gvSoft = gvDay + "_SOFT"; gvHard = gvDay + "_HARD"; gvWaitTp = gvDay + "_WAIT_TP"; gvWaitHit = gvDay + "_WAIT_HIT";
    gvLimT = gvDay + "_LIM_T"; gvLimUntil = gvDay + "_LIM_UNTIL"; gvLimDir = gvDay + "_LIM_DIR";
    gvLimLots = gvDay + "_LIM_LOTS"; gvLimDist = gvDay + "_LIM_DIST"; gvLimSoft = gvDay + "_LIM_SOFT";
    trade.SetExpertMagicNumber(InpMagic);                      // v1.26: set before any order, also after a restart

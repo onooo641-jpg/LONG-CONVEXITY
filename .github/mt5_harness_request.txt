@@ -1,1 +1,1 @@
-run 9: v1.31 news wait 2026-12-25T08:04:28Z
+run 10: v1.31 news wait closes once the target was reached 2026-12-25T08:16:02Z
