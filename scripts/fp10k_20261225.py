@@ -69,6 +69,7 @@ class Arm:
     rs: int = 0                                                             # CFDDAYS C: reset price after a failure (12% / 7% off): 1 = always, 2 = not for an account that is itself a reset
     tab: tuple = ()                                                         # CFDSTATE: challenge risks on the 2% version by balance band, clean then messy
     tk: float = 0.                                                          # CFDTRY: `tab` only while more than this many fees are out of pocket (0 = always)
+    g2: tuple = ()                                                          # CFDMAX: (fees ahead, funded risk, pause) on the 2% version while at least that many fees ahead
     fb: tuple = ()                                                          # CFDFUND: x rf00 by balance until the first payout: below the start, to +2%, above
     cyc: bool = False                                                       # CFDDAYS: later cycles count from the first trade after the payout
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
@@ -287,7 +288,7 @@ def run(path, a, edge="66"):
                 start_day = done + 1
                 due = None if a.cyc else (done + 14) * DAY + t0 % DAY
                 continue
-            if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
+            if bal >= (a.g2[2] if a.g2 and not three and t0 > paid and pot >= a.g2[0] * FEE2 else (a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
         if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):
             if funded and a.ask and a.open and t0 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
@@ -309,6 +310,8 @@ def run(path, a, edge="66"):
         lev = cap if funded else (40 / 3 if three else a.levc)
         if funded and first_chain and t0 <= paid:
             rk, lev = a.rf00 * (a.fb[0 if bal < -1e-6 else 1 if bal < .02 * K else 2] if a.fb else 1.), a.lv00
+        if funded and not three and a.g2 and t0 > paid and pot >= a.g2[0] * FEE2:
+            rk = a.g2[1]
         if not funded and a.mc != 1 and p["eff"][i] < .5:
             rk *= a.mc
         elif funded and a.c2:

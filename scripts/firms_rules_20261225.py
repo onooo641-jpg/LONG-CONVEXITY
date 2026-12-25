@@ -88,6 +88,7 @@ class Arm:
     ph2: float = 1.                                                         # CFDDAYS amendment 3: x the challenge risk in phase 2
     cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     tab: tuple = ()                                                         # CFDSTATE: per phase 8 challenge risks: clean mornings in four balance bands, then messy ones (0 = no trade)
+    g2: tuple = ()                                                          # CFDMAX: (fees ahead, x the funded risk, pause) while payouts received minus fees paid is at least that much
     fb: tuple = ()                                                          # CFDFUND: x the funded risk until the account's first payout: below the start, to +2%, above
     rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
     rf2: float = 1.                                                         # x the funded risk from then on
@@ -186,7 +187,8 @@ def run(path, F, a, edge="66"):
             if due is None:
                 due = t0 + (F.every if npay else first) * DAY
                 tiny = tiny and not (npay and a.cyc == 2)
-        if funded and bal - F.buffer * K >= a.pause * K and not ready():
+        ahead = bool(a.g2) and funded and ever and sum(v for w, v in ev if w <= t0) >= a.g2[0] * F.fee
+        if funded and bal - F.buffer * K >= (a.g2[2] if ahead else a.pause) * K and not ready():
             days += 0                                                       # the bot waits for the date
             if not (opn and not F.qdays and t0 >= due):
                 continue
@@ -210,6 +212,8 @@ def run(path, F, a, edge="66"):
         rk = risk[0] * (a.ph2 if ph else 1.) if not funded else risk[1] if npay or ever and a.cf2 else risk[2]
         if funded and ever:
             rk *= a.rf2
+        if ahead:
+            rk *= a.g2[1]
         if funded and a.fb and not npay:
             rk *= a.fb[0 if bal < -1e-6 else 1 if bal < .02 * K else 2]
         if not funded and a.tab:
