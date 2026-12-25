@@ -14,3 +14,5 @@
 **Stage 1 result: no account passed.** AIFO +37 to +39%, CMC +35 to +38%, FXIFY +8%, FTMO +7% missed by single dollars or tenths of a percent on own cash, year 1 or red; FundingPips (+3.4%), WSFunded, Blueberry Prime (+4%), Audacity stay under +5%; BrightFunded and Blueberry Flex nothing.
 
 **Amendment 2 (a follow-up after seeing stage 1, disclosed as such; the only one).** The misses come from histories that fall back after the switch. Later switch: G = 16 / 24 / 32 fees, size x1.5 / x2 / cap, no pause; AIFO, CMC, FTMO, FXIFY. **Stage 1c:** fresh seeds 1041-1048, 2016-23, slow, same rule (nothing worse, profit at least +5%), highest profit. **Stage 2:** fresh seeds 1049-1060, all cells, the strict rule above unchanged (nothing worse in any cell, profit at least +3% in every 57% cell). Whatever stage 2 says is final.
+
+**Stage 1c picks:** AIFO 16 fees x1.5; CMC 32 fees x2.5; FTMO 24 fees x2; FXIFY none.

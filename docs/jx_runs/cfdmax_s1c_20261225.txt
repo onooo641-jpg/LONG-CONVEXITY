@@ -1,0 +1,48 @@
+AIFO 2-Step 10K
+   today               3,548/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,916, red  7.4%, fees/yr   606
+   16 x1.5 9.00    4,205/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  3,009, red  7.4%, fees/yr   745 | +18.5% ok
+   16 x2 9.00    4,565/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,915, red  7.4%, fees/yr   822 | +28.7% ['year 1']
+   16 x2.2 9.00    4,685/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,835, red  7.4%, fees/yr   843 | +32.0% ['year 1']
+   24 x1.5 9.00    4,143/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,894, red  7.4%, fees/yr   735 | +16.8% ['year 1']
+   24 x2 9.00    4,490/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,771, red  7.4%, fees/yr   806 | +26.5% ['year 1']
+   24 x2.2 9.00    4,592/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,778, red  7.4%, fees/yr   825 | +29.4% ['year 1']
+   32 x1.5 9.00    4,102/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,810, red  7.4%, fees/yr   725 | +15.6% ['year 1']
+   32 x2 9.00    4,413/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,742, red  7.4%, fees/yr   790 | +24.4% ['year 1']
+   32 x2.2 9.00    4,502/yr, day  72 (slow 179), own cash  237 /   711, mean   276, year 1  2,722, red  7.4%, fees/yr   808 | +26.9% ['year 1']
+   PICK|AIFO 2-Step 10K|[16, 1.5, 9.0]
+CMC Direct 10K
+   today               2,879/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,492, red 13.8%, fees/yr 2,479
+   16 x1.5 9.00    3,271/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,350, red 13.8%, fees/yr 2,867 | +13.6% ['year 1']
+   16 x2 9.00    3,480/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,305, red 13.8%, fees/yr 2,967 | +20.9% ['year 1']
+   16 x2.5 9.00    3,733/yr, day  38 (slow 102), own cash  596 / 2,235, mean   794, year 1  2,250, red 13.8%, fees/yr 3,087 | +29.7% ['year 1']
+   24 x1.5 9.00    3,220/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,484, red 13.8%, fees/yr 2,794 | +11.9% ['year 1']
+   24 x2 9.00    3,363/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,481, red 13.8%, fees/yr 2,875 | +16.8% ['year 1']
+   24 x2.5 9.00    3,595/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,475, red 13.8%, fees/yr 2,977 | +24.9% ['year 1']
+   32 x1.5 9.00    3,140/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,492, red 13.8%, fees/yr 2,728 | +9.1% ok
+   32 x2 9.00    3,259/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,492, red 13.8%, fees/yr 2,792 | +13.2% ok
+   32 x2.5 9.00    3,429/yr, day  38 (slow 102), own cash  596 / 2,235, mean   793, year 1  2,492, red 13.8%, fees/yr 2,871 | +19.1% ok
+   PICK|CMC Direct 10K|[32, 2.5, 9.0]
+FTMO Swing 10K
+   today               1,888/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   383
+   16 x1.5 9.00    1,997/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,368, red 15.7%, fees/yr   414 | +5.8% ['year 1']
+   16 x2 9.00    2,008/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,365, red 15.7%, fees/yr   420 | +6.3% ['year 1']
+   16 x2.5 9.00    2,005/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,365, red 15.7%, fees/yr   421 | +6.2% ['year 1']
+   24 x1.5 9.00    1,975/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   407 | +4.6% ok
+   24 x2 9.00    1,985/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   411 | +5.1% ok
+   24 x2.5 9.00    1,982/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   412 | +5.0% ok
+   32 x1.5 9.00    1,953/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   402 | +3.4% ok
+   32 x2 9.00    1,958/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   405 | +3.7% ok
+   32 x2.5 9.00    1,956/yr, day 114 (slow 298), own cash  196 /   784, mean   312, year 1  1,370, red 15.7%, fees/yr   406 | +3.6% ok
+   PICK|FTMO Swing 10K|[24, 2.0, 9.0]
+FXIFY Pay Later 200K 10K
+   today               1,095/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    568, red 28.4%, fees/yr   250
+   16 x1.5 9.00    1,189/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    525, red 28.7%, fees/yr   268 | +8.6% ['year 1', 'red']
+   16 x2 9.00    1,201/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    524, red 28.7%, fees/yr   271 | +9.7% ['year 1', 'red']
+   16 x2.5 9.00    1,202/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    520, red 28.9%, fees/yr   272 | +9.8% ['year 1', 'red']
+   24 x1.5 9.00    1,188/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    522, red 28.5%, fees/yr   267 | +8.6% ['year 1', 'red']
+   24 x2 9.00    1,200/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    521, red 28.5%, fees/yr   270 | +9.6% ['year 1', 'red']
+   24 x2.5 9.00    1,201/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    521, red 28.5%, fees/yr   271 | +9.8% ['year 1', 'red']
+   32 x1.5 9.00    1,187/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    530, red 28.4%, fees/yr   267 | +8.5% ['year 1', 'red']
+   32 x2 9.00    1,198/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    524, red 28.4%, fees/yr   270 | +9.4% ['year 1', 'red']
+   32 x2.5 9.00    1,199/yr, day 136 (slow 350), own cash  168 /   477, mean   198, year 1    524, red 28.4%, fees/yr   271 | +9.6% ['year 1', 'red']
+   no arm
