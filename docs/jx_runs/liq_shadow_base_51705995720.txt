@@ -7,3 +7,13 @@ base: head 74872249 cycles 38 debtors 18187 cand 329 last_cycle 9996 ms rpc ok/e
 base: head 74873771 cycles 78 debtors 18187 cand 329 last_cycle 18716 ms rpc ok/err 764/17
 base: head 74875290 cycles 115 debtors 18187 cand 329 last_cycle 16667 ms rpc ok/err 1087/23
 base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74875482, head 74875462'}
+base: head 74876871 cycles 154 debtors 18187 cand 329 last_cycle 6839 ms rpc ok/err 1411/31
+base: head 74878402 cycles 192 debtors 18188 cand 329 last_cycle 5433 ms rpc ok/err 1734/40
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74879420, head 74879390'}
+base: head 74879883 cycles 228 debtors 18189 cand 329 last_cycle 9719 ms rpc ok/err 2047/49
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74880585, head 74880467'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74880718, head 74880546'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74880738, head 74880560'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74880759, head 74880566'}
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 74880778, head 74880566'}
+base: head 74881424 cycles 264 debtors 18190 cand 329 last_cycle 4899 ms rpc ok/err 2349/59
