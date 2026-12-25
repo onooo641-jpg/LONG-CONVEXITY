@@ -15,3 +15,7 @@ Jx: "How do I know it isn't a miscalculation bug or failure on figure or halluci
 5. **Real calendar order**, no shuffling: buy on the first trading day of every month, follow one year; share of starts in profit.
 
 Any failed check is reported to Jx as such and the figures are put on hold.
+
+## First run and correction (25 Dec, written before the second run)
+First run (side from 09:30 to 09:35, entry 09:35): $2,092 / $2,138 a year, inside 15%; **check 1 FAILED**: same side on only 89% of days. Traced: `InpEntryHHMM=935` means the bot's signal is the **close of the 09:35 bar**, so bot, engine and paper log all decide and enter at **09:36**. This specification was one minute early; the engine was not wrong. (Old code for bar tests, `cfdluck2.trade`, given the same early minute and the same data, matches the new code on 100% of 2,697 days.)
+Second run: the same program and the same checks with the signal at the 09:35 bar's close and entry at the 09:36 open. The first run stays in the record as "one minute earlier".
