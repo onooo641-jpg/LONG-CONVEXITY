@@ -1,0 +1,10 @@
+slow | funded 1.4% | 16-23 | today  4,076/yr | first money day   63 (10/25/75/90%: 31/42/106/161), requested day  56 | first payout  262 | own cash 154 /  616 | year 1 2,453 /  -135 | red  7.1% | fees/yr 1,214
+                            new    4,189/yr | first money day   52 (10/25/75/90%: 30/37/81/119), requested day  45 | first payout  305 | own cash 154 /  616 | year 1 2,841 /    27 | red  4.8% | fees/yr 1,243 | profit +2.8%, full edge +1.2% | needs more than $616: 4.4% -> 4.2%, average own cash 241 -> 229
+slow | funded 1.4% | 24-26 | today  4,629/yr | first money day   59 (10/25/75/90%: 32/39/100/155), requested day  52 | first payout  250 | own cash 154 /  462 | year 1 2,881 /    89 | red  4.0% | fees/yr 1,107
+                            new    4,747/yr | first money day   50 (10/25/75/90%: 31/36/74/108), requested day  43 | first payout  305 | own cash 154 /  462 | year 1 3,369 /   299 | red  2.2% | fees/yr 1,128 | profit +2.6%, full edge +0.3% | needs more than $462: 4.8% -> 4.0%, average own cash 197 -> 189
+RESULT slow 1.4%: HOLDS
+slow | funded 1.2% | 16-23 | today  4,076/yr | first money day   63 (10/25/75/90%: 31/42/106/161), requested day  56 | first payout  262 | own cash 154 /  616 | year 1 2,453 /  -135 | red  7.1% | fees/yr 1,214
+                            new    4,192/yr | first money day   52 (10/25/75/90%: 30/37/81/121), requested day  45 | first payout  305 | own cash 154 /  616 | year 1 2,805 /    32 | red  4.6% | fees/yr 1,241 | profit +2.9%, full edge +1.0% | needs more than $616: 4.4% -> 3.9%, average own cash 241 -> 227
+slow | funded 1.2% | 24-26 | today  4,629/yr | first money day   59 (10/25/75/90%: 32/39/100/155), requested day  52 | first payout  250 | own cash 154 /  462 | year 1 2,881 /    89 | red  4.0% | fees/yr 1,107
+                            new    4,723/yr | first money day   50 (10/25/75/90%: 31/36/77/112), requested day  43 | first payout  305 | own cash 154 /  462 | year 1 3,293 /   287 | red  2.4% | fees/yr 1,124 | profit +2.0%, full edge -0.2% | needs more than $462: 4.8% -> 3.9%, average own cash 197 -> 187
+RESULT slow 1.2%: HOLDS

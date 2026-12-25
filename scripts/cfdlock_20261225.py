@@ -1,4 +1,4 @@
-"""CFDLOCK (docs/PREREG_CFDLOCK_20261225.md). uv run python -u -m scripts.cfdlock_20261225 check | stage1 | stage2 ARM [quick] | follow slow/quick"""
+"""CFDLOCK (docs/PREREG_CFDLOCK_20261225.md). uv run python -u -m scripts.cfdlock_20261225 check | stage1 | stage2 ARM [quick] | follow slow/quick [last]"""
 import sys
 from dataclasses import replace
 from itertools import product
@@ -83,9 +83,9 @@ def stage2(a, quick, SS=range(511, 523)):
         print(f"RESULT {'quick' if quick else 'slow'} {'open' if o else 'lost'}:", "PASS" if not bad else "FAIL: " + "; ".join(bad))
 
 
-def follow(t, SS=range(531, 555)):
+def follow(t, arms=((.04, .014), (.04, .012)), SS=range(531, 555)):
     T = N.QUICK if t == "quick" else {}
-    B, *A = (replace(BASE, **k, **T) for k in ({}, dict(L1=.04, rf00=.014, lv00=15.84, rq=True), dict(L1=.04, rf00=.012, lv00=15.84, rq=True)))
+    B, *A = (replace(BASE, **k, **T) for k in ({}, *(dict(L1=l, rf00=f, lv00=15.84, rq=True) for l, f in arms)))
     r = N.many([(a, e, q, s) for a in (B, *A) for e in ("66", "full") for q in N.POOLS for s in SS])
     for a in A:
         bad = []
@@ -94,11 +94,11 @@ def follow(t, SS=range(531, 555)):
             f = ALL(r, a, "full", q, SS)[:, 0].mean() / ALL(r, B, "full", q, SS)[:, 0].mean() - 1
             c = N.med(b[:, 3], .95)
             over = [np.mean(o[:, 3] > c + .5) for o in (b, x)]
-            print(f"{t} | funded {a.rf00:.1%} | {q} | today {N.line(b)}\n{'':>28s}new   {N.line(x)} | profit {x[:, 0].mean() / b[:, 0].mean() - 1:+.1%}, full edge {f:+.1%} | needs more than ${c:.0f}: {over[0]:.1%} -> {over[1]:.1%}, average own cash {b[:, 3].mean():.0f} -> {x[:, 3].mean():.0f}")
+            print(f"{t} | funded {a.rf00:.1%}, lock {a.L1:.0%} | {q} | today {N.line(b)}\n{'':>28s}new   {N.line(x)} | profit {x[:, 0].mean() / b[:, 0].mean() - 1:+.1%}, full edge {f:+.1%} | needs more than ${c:.0f}: {over[0]:.1%} -> {over[1]:.1%}, average own cash {b[:, 3].mean():.0f} -> {x[:, 3].mean():.0f}")
             k = lambda n, v: bad.append(f"{q} {n}") if v else None
             k("days", N.med(x[:, 2]) >= N.med(b[:, 2])), k("profit", x[:, 0].mean() < b[:, 0].mean()), k("year 1", np.median(x[:, 4]) < np.median(b[:, 4]))
             k("own cash", N.med(x[:, 3]) > N.med(b[:, 3]) + .5), k("bad-case cash", over[1] > .055), k("red", np.mean(x[:, 4] < 0) > np.mean(b[:, 4] < 0) + .01), k("full edge", f < -.01)
-        print(f"RESULT {t} {a.rf00:.1%}:", "HOLDS" if not bad else "FAILS: " + "; ".join(bad))
+        print(f"RESULT {t} {a.rf00:.1%}, lock {a.L1:.0%}:", "HOLDS" if not bad else "FAILS: " + "; ".join(bad))
 
 
 if __name__ == "__main__":
@@ -109,6 +109,6 @@ if __name__ == "__main__":
     elif MODE == "stage1":
         stage1()
     elif MODE == "follow":
-        follow(REST[0])
+        follow(REST[0], *(((tuple((l, f) for l in (.03, .04) for f in (.008, .009, .010, .011))), range(561, 585)) if len(REST) > 1 else ()))
     else:
         stage2(replace(BASE, **eval("dict(" + REST[0] + ")")), len(REST) > 1)
