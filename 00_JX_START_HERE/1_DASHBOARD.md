@@ -8,15 +8,15 @@
 
 | | Now | Old settings, same rules | What I told you before |
 |---|---|---|---|
-| Days from the first purchase to money in hand, typical | **60 / 57** | 85 / 91 | 66 / 79 |
-| Slow case (1 in 10 take longer) | **162 / 148** | 238 / 242 | 206 / 225 |
-| Profit a year | **$4,170 / $4,810** | $3,570 / $3,600 | $4,860 / $4,810 |
-| First year, typical | **$2,600 / $3,190** | $2,410 / $2,250 | $3,540 / $3,470 |
+| Days from the first purchase to money in hand, typical | **63 / 58** | 85 / 91 | 66 / 79 |
+| Slow case (1 in 10 take longer) | **156 / 142** | 238 / 242 | 206 / 225 |
+| Profit a year | **$4,170 / $4,760** | $3,570 / $3,600 | $4,860 / $4,810 |
+| First year, typical | **$2,600 / $3,160** | $2,410 / $2,250 | $3,540 / $3,470 |
 | Own cash, typical | **$154** | $154 | $154 |
 | Own cash, bad case (1 in 20) | **$616 / $462** | $647 / $602 | $616 / $539 |
-| Down after year 1 | **6.1% / 3.5%** | 9.7% / 10.2% | 7.6% / 7.1% |
+| Down after year 1 | **6.8% / 4.0%** | 9.7% / 10.2% | 7.6% / 7.1% |
 
-If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 52 days and at least $4,600 a year.
+If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 52 days and about $4,750 to $5,390 a year.
 
 **First payout, in your pocket:** typically **about $250 to $260**. One in ten is under about $110, one in ten over about $540. It covers all fees paid until then in about 7 of 10 cases. It is smaller than the $425 I said before because you now ask as soon as $100 is there. The profit isn't lost: it comes in the next payouts.
 
@@ -36,18 +36,18 @@ The account maths was right: a second simulator, written from zero, gives the sa
 3. **The bot stops at 3% profit** until the payout date (was 5%), so the first payout isn't gambled away.
 4. **Ask for every payout as soon as it is allowed,** from $100.
 
-**Then +13% / +14% more profit, same own cash and days (latest):** once you are $616 ahead and re-buy the 3% daily-limit version, that account now risks 2.6% in the challenge (was 2.0%), 2.5% funded (was 2.2%), and only pauses at 12% profit (was 3%). Nothing changes before that point, so the first year is only slightly better; the gain comes after it. These trades are bigger, about $250 at the stop, so FundingPips may look harder at them. Go back to the smaller files after any warning.
+**Then +14% more profit, same own cash and days (latest):** once you are $616 ahead and re-buy the 3% daily-limit version, that account now risks 2.4% in the challenge (was 2.0%) and funded (was 2.2%), and only pauses at 12% profit (was 3%). Nothing changes before that point, so the first year is only slightly better; the gain comes after it. These trades are bigger, about $240 at the stop, so FundingPips may look harder at them. Go back to the smaller files after any warning.
 
 Both changes passed on 2,400 new random histories per market, at the slow and the quick payout times. The files are ready: [bot setup](2_BOT_SETUP.md).
 
-**Not certain:** FundingPips' 1-Step page doesn't say whether a missed payout date stays open (its other pages do). If not, it is 70 / 65 days and $4,320 / $4,780 a year, and the latest change adds only 8% in 2024-26 (first year $50 lower). You will know long before you need those files. News days come from a calendar I built, and speeches are an assumption (2% of days).
+**Not certain:** FundingPips' 1-Step page doesn't say whether a missed payout date stays open (its other pages do). If not, it is 70 / 65 days and $4,250 / $4,730 a year, and the latest change adds only 8% to 10%. You will know long before you need those files. News days come from a calendar I built, and speeches are an assumption (2% of days).
 
 ## All CFD firms at $10K, same rules for everyone
 
 <!-- table 10K -->
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FundingPips 1-Step Flex $10K | Ready | $77 | **$4,171 / $4,809** | 60 / 57 | 162 / 148 | $263 / $254 | $154 / $154 | $616 / $462 | $2,597 / $3,185 | 6.1 / 3.5 | $1,289 / $1,152 | 324 / 417 |
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$4,167 / $4,755** | 63 / 58 | 156 / 142 | $267 / $251 | $154 / $154 | $616 / $462 | $2,604 / $3,161 | 6.8 / 4.0 | $1,218 / $1,113 | 342 / 427 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$2,805 / $2,810** | 84 / 85 | 198 / 197 | $544 / $504 | $448 / $448 | $1,525 / $1,344 | $2,349 / $2,160 | 14.0 / 13.8 | $1,316 / $1,201 | 213 / 234 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
 | BrightFunded Bright $10K | Ready | $96 | **$898 / $1,282** | 105 / 116 | 310 / 310 | $357 / $392 | $668 / $519 | $2,465 / $1,850 | $419 / $686 | 37.9 / 32.2 | $1,163 / $1,009 | 77 / 127 |

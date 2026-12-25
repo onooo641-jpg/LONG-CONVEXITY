@@ -35,8 +35,8 @@ FIRMS = {
                        {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020010),
     "fundingpips10k": ("FundingPips 1-Step Flex 10K", 935, 0.9, 1.7, 0, 0, 0.0, 0.125,      # CFDLOWCASH: first account of a $500 start
                        {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 15.8}, "InpMaxLev": 5.0}, 6020030),
-    # CFDMORE (25 Dec): challenge 2.6% (was 2.0), funded 2.5% (2.2), pause 12% (3). CFDONE (25 Dec): the 3% daily-limit version, only bought after a failure once payouts minus fees are $616; margin at most 2/3
-    "fundingpips3pct10k": ("FundingPips 1-Step Flex 10K, 3% limit", 935, 2.5, 2.6, 0, 0, 0.0, 0.125,
+    # CFDMORE (25 Dec): challenge 2.4% (was 2.0), funded 2.4% (2.2), pause 12% (3); 2.5% and more could break the 3% daily limit on a bad stop. CFDONE (25 Dec): the 3% daily-limit version, only bought after a failure once payouts minus fees are $616; margin at most 2/3
+    "fundingpips3pct10k": ("FundingPips 1-Step Flex 10K, 3% limit", 935, 2.4, 2.4, 0, 0, 0.0, 0.125,
                            {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 13.3}, "InpMaxLev": 15.0}, 6020038),
     "fundingpips25k": ("FundingPips 1-Step Flex 25K", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,      # CFDLEAN D: leftover cash after a failed 50K
                        {"both": {"InpAccountSize": 25000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020031),

@@ -1,0 +1,15 @@
+  0% of losses fill 20% worse | today 2.0 / 2.2  | 3,599 / 4,185 a year | year 1 2,467 / 3,089
+  0% of losses fill 20% worse | 2.4 / 2.4        | 4,107 / 4,785 a year | year 1 2,405 / 3,148
+  0% of losses fill 20% worse | 2.6 / 2.5        | 4,150 / 4,800 a year | year 1 2,521 / 3,153
+  2% of losses fill 20% worse | today 2.0 / 2.2  | 3,585 / 4,176 a year | year 1 2,446 / 3,014
+  2% of losses fill 20% worse | 2.4 / 2.4        | 3,965 / 4,777 a year | year 1 2,405 / 3,207
+  2% of losses fill 20% worse | 2.6 / 2.5        | 3,969 / 4,777 a year | year 1 2,487 / 3,211
+  5% of losses fill 20% worse | today 2.0 / 2.2  | 3,496 / 4,077 a year | year 1 2,384 / 2,811
+  5% of losses fill 20% worse | 2.4 / 2.4        | 3,889 / 4,485 a year | year 1 2,320 / 2,911
+  5% of losses fill 20% worse | 2.6 / 2.5        | 3,855 / 4,361 a year | year 1 2,313 / 2,846
+ 10% of losses fill 20% worse | today 2.0 / 2.2  | 3,436 / 3,893 a year | year 1 2,237 / 2,605
+ 10% of losses fill 20% worse | 2.4 / 2.4        | 3,653 / 4,340 a year | year 1 2,142 / 2,695
+ 10% of losses fill 20% worse | 2.6 / 2.5        | 3,596 / 4,107 a year | year 1 2,102 / 2,583
+ 20% of losses fill 20% worse | today 2.0 / 2.2  | 3,294 / 3,603 a year | year 1 1,986 / 2,242
+ 20% of losses fill 20% worse | 2.4 / 2.4        | 3,226 / 3,516 a year | year 1 1,739 / 2,134
+ 20% of losses fill 20% worse | 2.6 / 2.5        | 3,044 / 3,087 a year | year 1 1,687 / 1,915

@@ -43,12 +43,12 @@ def test_ahead_file():
 
 
 def test_three_percent_files():
-    """CFDONE: the 3%-limit $10K files: tested risks, and one stop with bad slippage (1.2x) stays inside the 3% daily limit."""
+    """CFDONE, CFDMORE: the 3%-limit $10K files: tested risks, and one stop with bad slippage (1.2x) stays inside the 3% daily limit."""
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     c, f = (read(OUT / f"fundingpips3pct10k_{x}.set") for x in ("challenge", "funded"))
-    assert (c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"], c["InpIsFunded"]) == ("2.0", "13.3", "12.0", "false")
-    assert (f["InpRiskPct"], f["InpMaxLev"], f["InpPausePct"], f["InpIsFunded"]) == ("2.2", "15.0", "3.0", "true")
-    assert 1.2 * float(f["InpRiskPct"]) < 3
+    assert (c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"], c["InpIsFunded"]) == ("2.4", "13.3", "12.0", "false")
+    assert (f["InpRiskPct"], f["InpMaxLev"], f["InpPausePct"], f["InpIsFunded"]) == ("2.4", "15.0", "12.0", "true")
+    assert 1.2 * float(f["InpRiskPct"]) < 3 and 1.2 * float(c["InpEvalRiskPct"]) < 3
 
 
 def test_fundingpips_10k_speed_and_news_wait():
