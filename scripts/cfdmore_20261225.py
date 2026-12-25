@@ -1,4 +1,4 @@
-"""CFDMORE (docs/PREREG_CFDMORE_20261225.md). uv run python -u -m scripts.cfdmore_20261225 a | b | stage2 ARM [quick]"""
+"""CFDMORE (docs/PREREG_CFDMORE_20261225.md). uv run python -u -m scripts.cfdmore_20261225 a | b | c | stage2 ARM [quick]"""
 import sys
 from dataclasses import replace
 
@@ -19,7 +19,7 @@ def fix(a):
 
 
 def show(a):
-    return ", ".join(f"{k}={getattr(a, k):g}" for k in (*V, "qc", "qf", "qg") if getattr(a, k) != getattr(BASE, k)) or "today"
+    return ", ".join(f"{k}={getattr(a, k):g}" for k in (*V, "m3", "qc", "qf", "qg") if getattr(a, k) != getattr(BASE, k)) or "today"
 
 
 def row(a, o, b, c):
@@ -37,13 +37,19 @@ def part_a():
         print(row(a, o, b, checks(o, b, None, None)))
 
 
-def part_b(good, drops):
-    g, G = np.random.default_rng(1), {}
+def part_c():
+    """Amendment 1: only what acts once 8 fees ahead"""
+    from itertools import product
+    G = [replace(BASE, p3=p, m3=m, rf3=r, er3=e, **d) for p, m, r, e, d in product((.03, .08, .12), (.01, .03, .05), (.022, .025, .027), (.02, .024, .026), ({}, dict(qc=-.1, qg=8.))) if m <= p]
+    part_b(None, None, G, (431, 432, 433), range(434, 440))
+
+
+def part_b(good, drops, G=None, SS=(401, 402, 403), S2=range(404, 410)):
+    g, G = np.random.default_rng(1), G or {}
     while len(G) < 200:
         k = {x: float(g.choice((getattr(BASE, x), *vs))) for x, vs in good.items()}
         k.update(drops[g.integers(len(drops))])
         G[fix(replace(BASE, **k))] = 1
-    SS, S2 = (401, 402, 403), range(404, 410)
     r = N.many([(a, "66", Q, s) for a in [BASE, *G] for s in SS])
     b = ALL(r, BASE, "66", Q, SS)
     P = lambda a: ALL(r, a, "66", Q, SS)
@@ -81,6 +87,8 @@ if __name__ == "__main__":
     N.load()
     if MODE == "a":
         part_a()
+    elif MODE == "c":
+        part_c()
     elif MODE == "b":
         part_b(*eval(REST[0]))
     else:

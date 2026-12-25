@@ -46,6 +46,7 @@ class Arm:
     # CFDMORE (docs/PREREG_CFDMORE_20261225.md); the defaults change nothing
     p2: float = 0.                                                          # pause after the first payout (0 = pause)
     p3: float = 0.                                                          # pause on the 3% version (0 = pause)
+    m3: float = 0.                                                          # smallest later request on the 3% version (0 = m2)
     n1: float = 4.                                                          # fees ahead for rf1
     n3: float = 8.                                                          # fees ahead for the 3% version
     qc: float = -9.                                                         # drop a challenge at or below this balance
@@ -179,7 +180,7 @@ def run(path, a, edge="66"):
                 continue
             if not a.open:
                 while due is not None and due <= t0:
-                    if bal >= max((a.m1 if not req_n else a.m2) * K, 1e-9) - 0.:
+                    if bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9) - 0.:
                         pay(due, due)
                         req_n += 1
                         if a.proc:
@@ -229,7 +230,7 @@ def run(path, a, edge="66"):
                 funded, bal, due, req_n = True, 0., None, 0
                 start_day = wd_add(day, a.wait) + 1 if a.wait else -1
             continue
-        if a.open and t1 >= due and bal >= max((a.m1 if not req_n else a.m2) * K, 1e-9):    # request after today's close
+        if a.open and t1 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):    # request after today's close
             pay(t1, t1)
             req_n += 1
             done = wd_add(day, a.proc)
@@ -237,7 +238,7 @@ def run(path, a, edge="66"):
             due = (done + 14) * DAY + t0 % DAY
     if funded and not a.open:
         while due is not None and due <= hi:
-            if bal >= max((a.m1 if not req_n else a.m2) * K, 1e-9):
+            if bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
                 pay(due, due)
                 req_n += 1
             due += 14 * DAY

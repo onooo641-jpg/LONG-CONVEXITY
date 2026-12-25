@@ -15,3 +15,7 @@
 **Stage 2:** the chosen arm only, both markets, fresh seeds 411-422, slow and quick, date open and lost, edge 57 / full / half / 1% bad stops.
 **PASS:** at 57%, both markets: profit at least +10%; first-year typical not lower; first money day not higher; own cash typical and 95% not higher; red after year 1 at most +1 point; and profit not lower at full, half and bad stops. If it misses only by a gain of 5-10% it is reported as a small option.
 **Not hidden:** more accounts bought a year = more "churning" in the firm's eyes: fees a year are reported.
+
+**Stage 1 result (`cfdmore_a`, `cfdmore_b`):** dropping a losing account loses money except a challenge at -10% (+2%); challenge risk above 1.7% costs own cash. Best combinations +11% to +18% on new shuffles, but all 12 raise own cash slightly (typical 159 -> 166-212, 95% 639 -> 656-693): FAIL as written.
+
+**Amendment 1 (after seeing stage 1, before running):** the own-cash failures come from settings that act before the account is well ahead (later requests from 3%, 1.4% file sooner). So change only what acts once 8 fees ($616) are banked, i.e. the 3% version and the drop rule at 8 fees: pause 3 / 8 / 12%, requests from 1 / 3 / 5% (new field m3, 3% version only), funded risk 2.2 / 2.5 / 2.7%, challenge 2.0 / 2.4 / 2.6%, drop a challenge at -10% no / yes. 162 arms, 2016-23, seeds 431-433; best 12 passing again on 434-439 with bad stops; highest profit among those that pass. Stage 2 and PASS unchanged (seeds 411-422, still unused).
