@@ -1,0 +1,32 @@
+
+16-23: 800 histories; share by tries before the first payout: 1: 39%, 2: 21%, 3: 15%, 4: 9%, 5: 6%
+  two tries (168): first payout day 54 (half of them 44 to 66), $441 (half 293 to 705); first year profit 4294 (half 2343 to 5859; 1 in 10 under 1064), all fees 709, payouts 8, down after year 1 0.6%
+  example: first payout day 50, $434, year 3263, fees 641, payouts 7
+    month  1: fees   -154  payouts       0  total    -154
+    month  2: fees      0  payouts     434  total     280
+    month  3: fees    -77  payouts     248  total     451
+    month  4: fees      0  payouts       0  total     451
+    month  5: fees      0  payouts       0  total     451
+    month  6: fees    -77  payouts       0  total     374
+    month  7: fees      0  payouts    1432  total    1806
+    month  8: fees   -111  payouts       0  total    1695
+    month  9: fees      0  payouts       0  total    1695
+    month 10: fees      0  payouts    1496  total    3191
+    month 11: fees   -111  payouts     294  total    3374
+    month 12: fees   -111  payouts       0  total    3263
+
+24-26: 800 histories; share by tries before the first payout: 1: 43%, 2: 29%, 3: 14%, 4: 7%, 5: 3%
+  two tries (229): first payout day 50 (half of them 44 to 66), $414 (half 291 to 666); first year profit 4500 (half 3038 to 6289; 1 in 10 under 2161), all fees 564, payouts 9, down after year 1 0.0%
+  example: first payout day 50, $522, year 4968, fees 487, payouts 9
+    month  1: fees   -154  payouts       0  total    -154
+    month  2: fees      0  payouts     522  total     368
+    month  3: fees      0  payouts     630  total     999
+    month  4: fees      0  payouts    1389  total    2388
+    month  5: fees      0  payouts    1445  total    3833
+    month  6: fees      0  payouts     338  total    4171
+    month  7: fees      0  payouts     421  total    4591
+    month  8: fees   -111  payouts       0  total    4480
+    month  9: fees   -111  payouts       0  total    4369
+    month 10: fees      0  payouts       0  total    4369
+    month 11: fees   -111  payouts       0  total    4258
+    month 12: fees      0  payouts     710  total    4968

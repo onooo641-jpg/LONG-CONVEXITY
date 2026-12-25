@@ -67,6 +67,27 @@ All of this passed on 2,400 new random histories per market, at the slow and the
 
 **Not certain:** FundingPips' 1-Step page doesn't say whether a missed payout date stays open (its other pages do). If not, it is about 60 / 57 days and $5,070 / $5,760 a year. News days come from a calendar I built, and speeches are an assumption (2% of days).
 
+## Example: FundingPips $10K when the second try pays ($154)
+
+Typical (2016-23 / 2024-26): first payout after 54 / 50 days, $441 / $414; first-year profit $4,294 / $4,500 after all fees.
+
+| Month (2024-26 example) | Fees | Payouts | Running total |
+|---|---|---|---|
+| 1 | $154 | $0 | -$154 |
+| 2 | $0 | $522 | $368 |
+| 3 | $0 | $630 | $999 |
+| 4 | $0 | $1,389 | $2,388 |
+| 5 | $0 | $1,445 | $3,833 |
+| 6 | $0 | $338 | $4,171 |
+| 7 | $0 | $421 | $4,591 |
+| 8 | $111 | $0 | $4,480 |
+| 9 | $111 | $0 | $4,369 |
+| 10 | $0 | $0 | $4,369 |
+| 11 | $111 | $0 | $4,258 |
+| 12 | $0 | $710 | $4,968 |
+
+One backtest history, not a promise.
+
 ## All CFD firms at $10K, same rules for everyone
 
 <!-- table 10K -->
