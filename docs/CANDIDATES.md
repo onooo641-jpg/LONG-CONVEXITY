@@ -624,3 +624,4 @@ Not a separate idea, so not numbered.
 | CFDSPLIT | Several FundingPips $10K instead of one bigger account | `docs/PREREG_CFDSPLIT_20261225.md` | PASS: eight $10K with file 4 for one $100K (+43% / +58%, less cash, faster); conditional on the strike answer. $25K and $50K swaps FAIL on days |
 | CFDAHEAD2 / CFDP2 | Later size-up; separate phase 2 size | `docs/PREREG_CFDAHEAD2_20261225.md` | FAIL everywhere (Finotive +12-14%, BrightFunded +14-16%, both on own cash) |
 | CFDHOUSE | Challenges bigger once the firm has paid you | `docs/PREREG_CFDHOUSE_20261225.md` | PASS at CMC Direct $100K (+81% / +99%), a waiting firm; FTMO, AIFO and Venus near misses |
+| CFDLADDER | FundingPips $10K: payouts buy up to three more; bigger challenge once ahead | `docs/PREREG_CFDLADDER_20261225.md` | PASS with 8 fees left in the pot (+211% / +217%, same own cash and days; third version tried, confirmed on fresh seeds); smaller pots and 2% challenge risk FAIL |

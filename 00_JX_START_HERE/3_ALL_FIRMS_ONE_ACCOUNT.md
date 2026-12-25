@@ -55,6 +55,7 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | **All 10 ready, all at once** | **$267,300** | $237,600 | | |
 | **3 waiting, all at once** | **$65,700** | $56,100 | | |
 
+- **FundingPips $10K, growing to four accounts from payouts (25 Dec):** about $7,100 to $7,500 a year instead of $2,300 to $2,400, with the same own cash. The table shows one account only.
 - **FundingPips $10K and $25K (24 Dec):** a second settings file after the first payout adds 18-35% and 13-26% a year. On the $10K a third file, once $308 ahead, adds about 67% more. The $100K row does not change, but eight $10K accounts ($616) with that third file make about 43-58% more than one $100K ($666). Details at the top of the [dashboard](1_DASHBOARD.md).
 
 - The 57% was measured for the CFD bot. For the 4 futures accounts (Z) it was not, so their figures are still at the full edge.

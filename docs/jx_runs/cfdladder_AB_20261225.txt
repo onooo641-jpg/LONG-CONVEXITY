@@ -1,0 +1,39 @@
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+chosen (False, 4, 8, None)
+PASS CHECK, files 1-3 | (False, 4, 8, None) | 57% | 16-23 |  2,300 ->   7,143 (+211%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 2,044 -> 3,216, bad 57 -> 40 | red 4.8% -> 4.8% | fees/yr 479 -> 1,523
+PASS CHECK, files 1-3 | (False, 4, 8, None) | 57% | 24-26 |  2,384 ->   7,546 (+217%) | days 73 -> 73 | own cash 154 -> 154, bad 602 -> 602 | year 1 1,966 -> 2,847, bad -134 -> -134 | red 6.8% -> 6.9% | fees/yr 380 -> 1,191
+PASS CHECK, files 1-3 | (False, 4, 8, None) | full | 16-23 |  2,690 ->   8,700 (+223%) | days 57 -> 57 | own cash 154 -> 154, bad 539 -> 539 | year 1 2,460 -> 4,723, bad 131 -> 98 | red 3.8% -> 3.9% | fees/yr 454 -> 1,491
+PASS CHECK, files 1-3 | (False, 4, 8, None) | full | 24-26 |  3,036 ->  10,184 (+235%) | days 61 -> 61 | own cash 154 -> 154, bad 462 -> 462 | year 1 2,657 -> 5,384, bad 308 -> 282 | red 2.7% -> 2.8% | fees/yr 336 -> 1,125
+PASS CHECK, files 1-3 | (False, 4, 8, None) | half | 16-23 |  2,239 ->   6,886 (+208%) | days 65 -> 65 | own cash 154 -> 154, bad 611 -> 611 | year 1 2,026 -> 2,853, bad 23 -> -9 | red 5.0% -> 5.2% | fees/yr 484 -> 1,528
+PASS CHECK, files 1-3 | (False, 4, 8, None) | half | 24-26 |  2,267 ->   7,103 (+213%) | days 74 -> 74 | own cash 154 -> 154, bad 616 -> 616 | year 1 1,876 -> 2,490, bad -209 -> -209 | red 7.2% -> 7.3% | fees/yr 386 -> 1,197
+PASS CHECK, files 1-3 | (False, 4, 8, None) | bad | 16-23 |  2,268 ->   6,952 (+206%) | days 64 -> 64 | own cash 154 -> 154, bad 635 -> 647 | year 1 2,024 -> 2,831, bad -58 -> -61 | red 5.4% -> 5.6% | fees/yr 512 -> 1,604
+PASS CHECK, files 1-3 | (False, 4, 8, None) | bad | 24-26 |  2,252 ->   6,846 (+204%) | days 73 -> 73 | own cash 231 -> 231, bad 693 -> 693 | year 1 1,854 -> 1,915, bad -300 -> -300 | red 7.9% -> 8.2% | fees/yr 455 -> 1,391
+RESULT (False, 4, 8, None): PASS
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+chosen (False, 4, 8, None)
+PASS CHECK, with file 4 | (True, 4, 8, None) | 57% | 16-23 |  3,857 ->  12,878 (+234%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 3,231 -> 6,830, bad -23 -> -67 | red 5.2% -> 5.6% | fees/yr 735 -> 2,455
+PASS CHECK, with file 4 | (True, 4, 8, None) | 57% | 24-26 |  3,966 ->  13,116 (+231%) | days 73 -> 73 | own cash 154 -> 154, bad 616 -> 616 | year 1 3,103 -> 6,172, bad -147 -> -147 | red 7.3% -> 7.5% | fees/yr 625 -> 2,110
+PASS CHECK, with file 4 | (True, 4, 8, None) | full | 16-23 |  4,444 ->  15,139 (+241%) | days 57 -> 57 | own cash 154 -> 154, bad 539 -> 539 | year 1 3,843 -> 9,095, bad 130 -> 91 | red 3.8% -> 4.1% | fees/yr 725 -> 2,465
+PASS CHECK, with file 4 | (True, 4, 8, None) | full | 24-26 |  4,974 ->  17,177 (+245%) | days 61 -> 61 | own cash 154 -> 154, bad 462 -> 462 | year 1 4,118 -> 10,439, bad 241 -> 213 | red 3.3% -> 3.3% | fees/yr 605 -> 2,121
+PASS CHECK, with file 4 | (True, 4, 8, None) | half | 16-23 |  3,760 ->  12,462 (+231%) | days 65 -> 65 | own cash 154 -> 154, bad 611 -> 611 | year 1 3,125 -> 6,400, bad -79 -> -112 | red 5.8% -> 6.2% | fees/yr 739 -> 2,449
+PASS CHECK, with file 4 | (True, 4, 8, None) | half | 24-26 |  3,795 ->  12,488 (+229%) | days 74 -> 74 | own cash 154 -> 154, bad 616 -> 616 | year 1 2,970 -> 5,466, bad -224 -> -224 | red 8.2% -> 8.4% | fees/yr 625 -> 2,094
+PASS CHECK, with file 4 | (True, 4, 8, None) | bad | 16-23 |  3,763 ->  12,390 (+229%) | days 64 -> 64 | own cash 154 -> 154, bad 651 -> 653 | year 1 3,117 -> 6,273, bad -125 -> -165 | red 6.2% -> 6.4% | fees/yr 800 -> 2,626
+PASS CHECK, with file 4 | (True, 4, 8, None) | bad | 24-26 |  3,610 ->  11,293 (+213%) | days 73 -> 73 | own cash 231 -> 231, bad 693 -> 697 | year 1 2,790 -> 4,397, bad -305 -> -308 | red 8.7% -> 9.4% | fees/yr 761 -> 2,529
+RESULT (True, 4, 8, None): PASS
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+chosen (False, 4, 8, None)
+information | (False, 2, 8, None) | 57% | 16-23 |  2,300 ->   4,026 (+75%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 2,044 -> 2,739, bad 57 -> 51 | red 4.8% -> 4.8% | fees/yr 479 -> 852
+information | (False, 2, 8, None) | 57% | 24-26 |  2,384 ->   4,217 (+77%) | days 73 -> 73 | own cash 154 -> 154, bad 602 -> 602 | year 1 1,966 -> 2,507, bad -134 -> -134 | red 6.8% -> 6.9% | fees/yr 380 -> 665
+information | (False, 3, 8, None) | 57% | 16-23 |  2,300 ->   5,637 (+145%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 2,044 -> 3,139, bad 57 -> 51 | red 4.8% -> 4.8% | fees/yr 479 -> 1,198
+information | (False, 3, 8, None) | 57% | 24-26 |  2,384 ->   5,950 (+150%) | days 73 -> 73 | own cash 154 -> 154, bad 602 -> 602 | year 1 1,966 -> 2,815, bad -134 -> -134 | red 6.8% -> 6.9% | fees/yr 380 -> 935
+information | (False, 8, 8, None) | 57% | 16-23 |  2,300 ->  12,364 (+438%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 581 | year 1 2,044 -> 2,146, bad 57 -> 39 | red 4.8% -> 4.9% | fees/yr 479 -> 2,684
+information | (False, 8, 8, None) | 57% | 24-26 |  2,384 ->  13,217 (+454%) | days 73 -> 73 | own cash 154 -> 154, bad 602 -> 602 | year 1 1,966 -> 1,732, bad -134 -> -134 | red 6.8% -> 6.9% | fees/yr 380 -> 2,123
+information | (True, 2, 8, None) | 57% | 16-23 |  3,857 ->   7,016 (+82%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 3,231 -> 4,555, bad -23 -> -66 | red 5.2% -> 5.4% | fees/yr 735 -> 1,330
+information | (True, 2, 8, None) | 57% | 24-26 |  3,966 ->   7,141 (+80%) | days 73 -> 73 | own cash 154 -> 154, bad 616 -> 616 | year 1 3,103 -> 4,406, bad -147 -> -147 | red 7.3% -> 7.3% | fees/yr 625 -> 1,141
+information | (True, 3, 8, None) | 57% | 16-23 |  3,857 ->  10,030 (+160%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 3,231 -> 5,856, bad -23 -> -66 | red 5.2% -> 5.6% | fees/yr 735 -> 1,904
+information | (True, 3, 8, None) | 57% | 24-26 |  3,966 ->  10,185 (+157%) | days 73 -> 73 | own cash 154 -> 154, bad 616 -> 616 | year 1 3,103 -> 5,549, bad -147 -> -147 | red 7.3% -> 7.3% | fees/yr 625 -> 1,637
+information | (True, 8, 8, None) | 57% | 16-23 |  3,857 ->  23,102 (+499%) | days 64 -> 64 | own cash 154 -> 154, bad 571 -> 571 | year 1 3,231 -> 8,069, bad -23 -> -67 | red 5.2% -> 5.7% | fees/yr 735 -> 4,432
+information | (True, 8, 8, None) | 57% | 24-26 |  3,966 ->  23,721 (+498%) | days 73 -> 73 | own cash 154 -> 154, bad 616 -> 616 | year 1 3,103 -> 7,329, bad -147 -> -147 | red 7.3% -> 7.7% | fees/yr 625 -> 3,833

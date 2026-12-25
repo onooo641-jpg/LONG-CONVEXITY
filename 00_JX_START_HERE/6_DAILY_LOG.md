@@ -12,6 +12,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Buying the $10K version with the 2% limit ($77) | 24 Dec | Cheaper retries | Check at checkout |
 | Bigger funded size after the first payout (file 3) | 24 Dec | +18% / +35% a year | Ready |
 | 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Needs the strike answer |
+| Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Ready, no strike answer needed |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
 Two figures mean 2016-23 / 2024-26.
@@ -20,6 +21,7 @@ Two figures mean 2016-23 / 2024-26.
 
 ## 25 December
 **Worked**
+- **One FundingPips $10K, then up to three more bought by payouts:** +211% / +217% a year, same own cash and same days. Works with the files you have now.
 - **FundingPips $10K, 1.4% risk once $308 ahead:** +68% / +67%, same cash and same days. Needs FundingPips' answer on the 1% strike rule.
 - **Eight FundingPips $10K instead of one $100K:** +43% / +58% for $616 instead of $666. Needs the same answer.
 - **CMC Direct $100K, bigger challenges once it has paid you:** +81% / +99%, same cash. Not usable until Malaysia, commission and a bot rebuild are settled.
@@ -28,7 +30,7 @@ Two figures mean 2016-23 / 2024-26.
 - Rebuilt the bot's profit from raw prices with new code: no calculation bug.
 - Found one mistake in some 24 December checks (entry one minute early). The share of the edge that survives went from 66% to **57%**, and the pages were corrected.
 
-**Failed or just missed:** the same "trade bigger once ahead" idea at Finotive, FTMO, BrightFunded, Blueberry, WSFunded, AIFO and Audacity; a separate size for phase 2.
+**Failed or just missed:** the same "trade bigger once ahead" idea at Finotive, FTMO, BrightFunded, Blueberry, WSFunded, AIFO and Audacity; a separate size for phase 2; bigger FundingPips challenges once ahead (-25%).
 
 ## 24 December
 **Worked**

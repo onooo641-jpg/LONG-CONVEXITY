@@ -30,3 +30,6 @@ N = 6, 8 or 12 fees left after each purchase ($462, $616, $924). Fresh seeds: st
 
 ## Addendum B (before running, the last one): N = 8, nothing left to choose
 Eight fees ($616) left in the pot after each purchase; it had +0.2 points of red share at stage 1. No stage 1. Fresh seeds 141-146, both versions (files 1-3; with file 4) at M = 4 with all checks; M = 2, 3, 8 information. If it fails, no further version is tried.
+
+## Result of Addendum B: PASS, both versions
+Files 1-3: $2,300 -> $7,143 / $2,384 -> $7,546 a year; days, typical and 95% own cash unchanged; first year $2,044 -> $3,216 / $1,966 -> $2,847; red 4.8% -> 4.8% / 6.8% -> 6.9%; higher at full and half edge and in the bad-stops stress. With file 4: $3,857 -> $12,878 / $3,966 -> $13,116. N = 8 was the third version tried; it was fixed before these seeds were run.

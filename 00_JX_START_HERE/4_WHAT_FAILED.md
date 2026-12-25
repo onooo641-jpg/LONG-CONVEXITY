@@ -159,6 +159,8 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Bigger funded trades once four fees ahead at Finotive, Blueberry Prime, WSFunded, BrightFunded, FTMO, AIFO, CMC and Audacity | 25 Dec 2026 | More own cash, a worse first year, or a gain under 10%. Venus passed, but has no proof of paying |
 | Three $10K instead of one $25K, or four $10K instead of one $50K, at FundingPips | 25 Dec 2026 | Mostly more profit and less cash, but the first payout comes 1 to 5 days later |
 | Eight $10K instead of one $100K without the 1.4% file | 25 Dec 2026 | 5 to 12% less profit |
+| Buying extra FundingPips $10K accounts with less than $616 left in the pot | 25 Dec 2026 | Three times the profit too, but bad-case cash rose $19 to $110, or slightly more losing first years. $616 passed |
+| 2% challenge risk at the FundingPips $10K once ahead | 25 Dec 2026 | 25% less profit: one losing trade hits the 2% daily limit |
 | Waiting 8 to 20 fees before trading bigger at Finotive, FTMO, AIFO, CMC, Audacity | 25 Dec 2026 | Finotive +12 to 14% but slightly more own cash; the rest under 10%, a worse first year, or losing in 2024-26 |
 | A different size for phase 2 of the challenge | 25 Dec 2026 | BrightFunded +14 to 16% but up to $494 more bad-case cash; no use at the others |
 | Bigger challenges and funded trades after payouts at FTMO, BrightFunded, AIFO, Audacity | 25 Dec 2026 | FTMO and AIFO are near misses (see dashboard); BrightFunded and Audacity need more cash. CMC $100K passed |

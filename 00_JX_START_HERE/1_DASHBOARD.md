@@ -12,7 +12,33 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## CMC Direct can make about twice as much, same cash (25 Dec, latest, not FundingPips)
+## Start with one $10K, let payouts buy three more: about 3 times the profit, same money from you (25 Dec, latest)
+
+**The rule:** start with one FundingPips $10K ($77), as planned. Once FundingPips has paid you **$693 more than all the fees you paid it**, buy one more $10K. That leaves $616 in the pot. Do it again each time you are $693 ahead, up to **four accounts open**. If the pot is lower, wait.
+
+**This works with the files you already have (1 to 3). It doesn't need the strike answer.**
+
+| FundingPips $10K, at 57% of the edge | One account | Up to four, bought by payouts | Change |
+|---|---|---|---|
+| Profit a year over several years, 2016-23 / 2024-26 | $2,300 / $2,380 | **$7,140 / $7,550** | **+211% / +217%** |
+| First year, typical | $2,040 / $1,970 | $3,220 / $2,850 | +57% / +45% |
+| First year, bad case (1 in 20) | $57 / -$134 | $40 / -$134 | about the same |
+| Days to first payout, typical | 64 / 73 | 64 / 73 | same |
+| Own cash, typical | $154 | $154 | same |
+| Own cash, bad case (1 in 20) | $571 / $602 | $571 / $602 | same |
+| Down after year 1 | 4.8% / 6.8% | 4.8% / 6.9% | same |
+| **With file 4** (needs the strike answer), profit a year | $3,860 / $3,970 | $12,880 / $13,120 | +234% / +231% |
+
+- **How many accounts:** two make about $4,000 to $4,200 a year, three about $5,600 to $6,000, four about $7,100 to $7,500.
+- **Why not eight:** it makes about $12,400 to $13,200 a year later on, but the first year in 2024-26 is $230 lower than with one account.
+- **It is slower in the first year,** because the first payouts have to build the pot. The full gain comes later.
+- **It is more accounts, not a better bot.** All four take the same trade, so they win and lose together, and all the money depends on FundingPips continuing to pay.
+- **Your own money can't go up because of the extra accounts in the test, except in the "1% very bad stops" stress case,** where the bad case rose from $635 to $647 in 2016-23.
+- **Four is the limit I use** because FundingPips' own Copy Trader links up to four accounts. Same direction on all of them, always.
+- Tested first with less left in the pot ($0 to $462): those versions failed my checks by a little. $616 passed on new random histories, and the repeat run was identical.
+- **2% risk in the challenge once ahead: no.** It loses 25%, because one losing trade hits the $10K's 2% daily limit.
+
+## CMC Direct can make about twice as much, same cash (25 Dec, not FundingPips)
 
 **The rule:** trade exactly as now until CMC has paid you more than you paid it, by two fees ($1,098). From then on, run its **challenges** at 2% risk instead of 1%. Funded accounts stay at 1%. If the lead ever drops below $1,098, go back to 1%.
 
@@ -45,7 +71,7 @@ These are near misses. I keep the strict rule, so none of them changes a setting
 
 ## Eight $10K accounts instead of one $100K: about 43% to 58% more, less cash (25 Dec)
 
-**When you grow at FundingPips, buy more $10K accounts, not a $100K.** Same firm, less money, more profit. This needs file 4, so it depends on the strike question below.
+**When you grow at FundingPips, buy more $10K accounts, not a $100K.** Same firm, less money, more profit. The figures below need file 4, so they depend on the strike question. Growing to four accounts from payouts works without it (section at the top).
 
 | FundingPips, at 57% of the edge | One $100K | Eight $10K with file 4 | Change |
 |---|---|---|---|
