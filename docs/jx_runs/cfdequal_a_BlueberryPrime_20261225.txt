@@ -1,0 +1,18 @@
+Blueberry Prime 10K: 358 settings, 62 not slower and no more cash
+   today  3,662/yr, day  80 (slow 183), own cash  336 / 1,232, mean   476, year 1  2,942, red 11.0%, fees/yr   895
+    +1.0%  3,699/yr, day  80 (slow 183), own cash  336 / 1,232, mean   474, year 1  2,907, red 11.2%, fees/yr   899
+   GO|Blueberry Prime 10K|{"Lc": 1, "Lf": 0, "c": 1.0, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.25, "z": 9.0, "m": null, "e": 1, "G": [4, 1.25], "ask": 0}
+    +0.8%  3,691/yr, day  80 (slow 183), own cash  336 / 1,232, mean   474, year 1  2,917, red 11.2%, fees/yr   905
+   GO|Blueberry Prime 10K|{"Lc": 1, "Lf": 0, "c": 1.0, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.25, "z": 9.0, "m": null, "e": 1, "G": [4, 1.25], "ask": 1}
+    +0.4%  3,679/yr, day  80 (slow 183), own cash  336 / 1,175, mean   469, year 1  2,839, red  9.8%, fees/yr   900
+   GO|Blueberry Prime 10K|{"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 0.8, "z": 9.0, "m": null, "e": null, "G": [4, 1.5], "ask": 1}
+    +0.2%  3,668/yr, day  80 (slow 189), own cash  336 / 1,220, mean   471, year 1  2,886, red 13.2%, fees/yr   894
+   GO|Blueberry Prime 10K|{"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.25, "z": 9.0, "m": null, "e": null, "G": [4, 1.25], "ask": 0}
+    +0.1%  3,666/yr, day  80 (slow 183), own cash  336 / 1,175, mean   469, year 1  2,839, red  9.5%, fees/yr   897
+   GO|Blueberry Prime 10K|{"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 0.8, "z": 9.0, "m": null, "e": null, "G": [8, 1.5], "ask": 1}
+    -0.0%  3,662/yr, day  80 (slow 189), own cash  336 / 1,220, mean   471, year 1  2,851, red 13.2%, fees/yr   893
+   GO|Blueberry Prime 10K|{"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 9.0, "m": null, "e": null, "G": [4, 1.25], "ask": 0}
+    -0.1%  3,660/yr, day  80 (slow 189), own cash  336 / 1,220, mean   470, year 1  2,886, red 13.0%, fees/yr   900
+   GO|Blueberry Prime 10K|{"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.25, "z": 9.0, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+    -0.1%  3,659/yr, day  80 (slow 178), own cash  336 / 1,232, mean   468, year 1  2,862, red 10.8%, fees/yr   901
+   GO|Blueberry Prime 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.25, "z": 9.0, "m": null, "e": 1, "G": [4, 1.25], "ask": 1}

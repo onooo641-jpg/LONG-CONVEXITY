@@ -1,0 +1,18 @@
+Audacity Ability One 10K: 436 settings, 167 not slower and no more cash
+   today  2,102/yr, day 184 (slow 476), own cash  395 / 1,659, mean   564, year 1  1,416, red 19.8%, fees/yr   722
+   +69.0%  3,553/yr, day 158 (slow 410), own cash  395 / 1,659, mean   560, year 1  2,804, red 13.0%, fees/yr   964
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.25, "z": 0.05, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+   +68.6%  3,544/yr, day 161 (slow 400), own cash  395 / 1,580, mean   543, year 1  2,541, red 12.0%, fees/yr   963
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": 0.02, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+   +68.5%  3,543/yr, day 158 (slow 410), own cash  395 / 1,659, mean   560, year 1  2,526, red 13.0%, fees/yr   965
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": 0.05, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+   +68.5%  3,543/yr, day 158 (slow 410), own cash  395 / 1,659, mean   560, year 1  2,526, red 13.0%, fees/yr   965
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": 0.05, "m": 0.03, "e": null, "G": [4, 1.25], "ask": 1}
+   +68.5%  3,543/yr, day 158 (slow 410), own cash  395 / 1,659, mean   560, year 1  2,526, red 13.0%, fees/yr   965
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": 0.05, "m": null, "e": null, "G": [4, 1.25], "ask": 0}
+   +68.5%  3,542/yr, day 158 (slow 393), own cash  395 / 1,501, mean   538, year 1  1,963, red 11.8%, fees/yr   965
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": 0.03, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+   +67.0%  3,512/yr, day 158 (slow 410), own cash  395 / 1,659, mean   554, year 1  2,906, red 12.8%, fees/yr   958
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+   +65.8%  3,485/yr, day 151 (slow 358), own cash  339 / 1,422, mean   501, year 1  2,908, red 13.8%, fees/yr   947
+   GO|Audacity Ability One 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 0.75, "g": 1.25, "z": 0.05, "m": null, "e": null, "G": [4, 1.25], "ask": 1}

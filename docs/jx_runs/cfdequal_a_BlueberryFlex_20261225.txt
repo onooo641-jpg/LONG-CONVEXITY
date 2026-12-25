@@ -1,0 +1,18 @@
+Blueberry Flex 10K: 331 settings, 49 not slower and no more cash
+   today    987/yr, day 168 (slow 469), own cash  465 / 1,240, mean   499, year 1    387, red 38.8%, fees/yr   576
+   +19.3%  1,178/yr, day 164 (slow 444), own cash  310 / 1,068, mean   394, year 1    698, red 30.0%, fees/yr   360
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": 0.05, "m": null, "e": 0, "G": null, "ask": 1}
+   +19.3%  1,178/yr, day 164 (slow 444), own cash  310 / 1,068, mean   394, year 1    698, red 30.0%, fees/yr   360
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+   +19.3%  1,178/yr, day 164 (slow 444), own cash  310 / 1,068, mean   394, year 1    698, red 30.0%, fees/yr   360
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": 0.02, "m": null, "e": 0, "G": null, "ask": 1}
+   +19.3%  1,178/yr, day 164 (slow 444), own cash  310 / 1,068, mean   394, year 1    698, red 30.0%, fees/yr   360
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": 0.03, "m": null, "e": 0, "G": null, "ask": 1}
+   +18.0%  1,165/yr, day 168 (slow 469), own cash  310 / 1,085, mean   446, year 1    708, red 31.5%, fees/yr   374
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": 0.05, "m": null, "e": null, "G": null, "ask": 1}
+   +18.0%  1,165/yr, day 168 (slow 469), own cash  310 / 1,085, mean   446, year 1    708, red 31.5%, fees/yr   374
+   GO|Blueberry Flex 10K|{"Lc": 0, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": 0.03, "m": null, "e": 1, "G": [8, 1.5], "ask": 1}
+   +18.0%  1,165/yr, day 168 (slow 469), own cash  310 / 1,085, mean   446, year 1    708, red 31.5%, fees/yr   374
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 0, "c": 1.0, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.0, "z": 9.0, "m": null, "e": 1, "G": [4, 1.25], "ask": 1}
+   +18.0%  1,165/yr, day 168 (slow 469), own cash  310 / 1,085, mean   446, year 1    708, red 31.5%, fees/yr   374
+   GO|Blueberry Flex 10K|{"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": 0.02, "m": null, "e": null, "G": null, "ask": 1}

@@ -1,0 +1,18 @@
+FXIFY Pay Later 200K 10K: 413 settings, 117 not slower and no more cash
+   today  1,064/yr, day 148 (slow 371), own cash  168 /   512, mean   205, year 1    571, red 25.8%, fees/yr   253
+   +59.1%  1,693/yr, day 148 (slow 339), own cash  168 /   457, mean   190, year 1  1,313, red 14.2%, fees/yr   316
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 0.7, "f": 1.5, "g": 1.5, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+   +55.9%  1,658/yr, day 141 (slow 317), own cash  154 /   420, mean   172, year 1  1,209, red 17.2%, fees/yr   311
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 0.7, "f": 1.25, "g": 1.5, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+   +51.9%  1,615/yr, day 143 (slow 317), own cash  117 /   425, mean   172, year 1  1,161, red 17.2%, fees/yr   303
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.0, "ms": 1.0, "bl": 0.7, "f": 1.25, "g": 1.25, "z": 9.0, "m": null, "e": 0, "G": [8, 1.5], "ask": 0}
+   +50.5%  1,601/yr, day 148 (slow 317), own cash  131 /   426, mean   174, year 1  1,158, red 17.2%, fees/yr   299
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.5, "bl": 0.7, "f": 1.25, "g": 1.25, "z": 9.0, "m": null, "e": 0, "G": [8, 1.5], "ask": 0}
+   +50.5%  1,601/yr, day 148 (slow 317), own cash  131 /   426, mean   174, year 1  1,158, red 17.2%, fees/yr   299
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.5, "bl": 0.7, "f": 1.25, "g": 1.5, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+   +50.5%  1,601/yr, day 136 (slow 301), own cash   94 /   433, mean   164, year 1  1,060, red 19.2%, fees/yr   307
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.0, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.25, "z": 9.0, "m": null, "e": 0, "G": [8, 1.5], "ask": 0}
+   +50.1%  1,596/yr, day 136 (slow 301), own cash   94 /   407, mean   163, year 1  1,084, red 19.0%, fees/yr   307
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+   +49.6%  1,591/yr, day 140 (slow 326), own cash   94 /   361, mean   150, year 1  1,073, red 16.2%, fees/yr   304
+   GO|FXIFY Pay Later 200K 10K|{"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 0.7, "f": 1.0, "g": 1.5, "z": null, "m": 0.02, "e": 0, "G": null, "ask": 1}
