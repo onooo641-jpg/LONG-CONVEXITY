@@ -1,1 +1,1 @@
-run 12: v1.32 clean opening moves only 2026-12-25T09:52:17Z
+run 13: v1.33 smallest trade on a messy first morning 2026-12-25T10:56:09Z

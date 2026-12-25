@@ -8,6 +8,7 @@ import numpy as np
 import pandas as pd
 
 COST = 1 / 44.
+ARGS = sys.argv[1:]                                                        # the imports below change sys.argv
 
 
 def days(mk):
@@ -212,19 +213,23 @@ def firms(stage):
     pick["Blueberry Flex"]["rf2"] = 1.
     for n in ("Blueberry Prime", "FXIFY Pay Later 200K", "FundingPips Flex"):
         pick[n]["rf2"] = 1.5
-    if len(sys.argv) > 2:
-        pick = {n: v for n, v in pick.items() if n in sys.argv[2].split(",")}
     pick["FTMO Swing"].pop("pause")                                         # 3% is its $10K file only; there it is in use already
+    if ARGS[0] == "clockfirms":                                             # amendment 3: the filter with a start trade against no filter
+        pick = {n: {} for n in R.CLEAN}
+    if len(ARGS) > 1:
+        pick = {n: v for n, v in pick.items() if n in ARGS[1].split(",")}
+    new = lambda m, v: replace(now[m], st=1, **v)
+    old = {m: replace(a, cf=0., rf=1., st=0) if ARGS[0] == "clockfirms" else replace(a, st=1) for m, a in now.items()}
     S2, E = range(831, 837), ("66", "full", "bad")
     for n, v in pick.items():
         ms = sorted({n, small(n)})
-        r = R.many([(m, replace(a, end=z), e, q, s) for m in ms for a in (now[m], replace(now[m], **v)) for z in (0, 1) for e in E for q in N.POOLS for s in S2])
+        r = R.many([(m, replace(a, end=z), e, q, s) for m in ms for a in (old[m], new(m, v)) for z in (0, 1) for e in E for q in N.POOLS for s in S2])
         for m in ms:
             fail = []
             for z, t in enumerate(("slow", "quick")):
                 for e in E:
                     for q in N.POOLS:
-                        b, o = (al(r, m, replace(x, end=z), e, q, S2) for x in (now[m], replace(now[m], **v)))
+                        b, o = (al(r, m, replace(x, end=z), e, q, S2) for x in (old[m], new(m, v)))
                         g = o[:, 0].mean() / b[:, 0].mean() - 1
                         if e == "66":
                             print(f"  {t:5s} {q} today {R.show(R.key(b))}\n{'':>12s} new   {R.show(R.key(o))} | {g:+.0%}")
@@ -261,5 +266,5 @@ def clock(quick):
 
 
 if __name__ == "__main__":
-    SEE = "see" in sys.argv
-    {"raw": raw, "account": account, "funding": funding, "clock": lambda: clock("quick" in sys.argv), "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
+    SEE = "see" in ARGS
+    {"raw": raw, "account": account, "funding": funding, "clock": lambda: clock("quick" in ARGS), "firms1": lambda: firms(1), "firms2": lambda: firms(2), "clockfirms": lambda: firms(2)}[ARGS[0]]()

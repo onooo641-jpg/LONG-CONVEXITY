@@ -39,10 +39,13 @@
 //|   account no trade when the opening move is messy: the distance   |
 //|   from the 09:30 open to the signal close, divided by the        |
 //|   high-low range of those minutes, is below this number.         |
+//| InpClockLots (docs/PREREG_CFDCLEAN2_20261225.md): a messy morning |
+//|   is traded once with this size when the funded account has no   |
+//|   trade yet, because the payout clock starts at the first trade. |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.32"
+#property version   "1.33"
 
 
 #include <Trade/Trade.mqh>
@@ -64,6 +67,7 @@ input double InpPassCommLot    = 0;      // v1.29: commission charged per 1.0 lo
 input double InpPausePct       = 0;      // v1.30 FUNDED: no new trades while closed profit >= this % of InpAccountSize (wait for the payout). 0 = off
 input bool   InpNewsWait       = false;  // v1.31 FUNDED: no target exit 09:39-09:50 and 09:54-10:05 New York (profits closed in a news window are deducted)
 input double InpMinClean       = 0;      // v1.32 FUNDED: least share of the opening range the move must cover (0.5 = half). 0 = take every trade
+input double InpClockLots      = 0;      // v1.33 FUNDED: lots for a messy first morning, so that the payout clock starts (0 = skip it too)
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
 input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
 input int    InpLimitSec       = 0;      // v1.25: >0 = enter with a limit at the signal-time bid (buy) / ask (sell), market after this many seconds unfilled; 0 = market
@@ -501,6 +505,18 @@ int OrbSignal(datetime nyNow, int &barMin, double &rHi, double &rLo)
    return now > last + 1 ? 9 : 0;
   }
 
+// v1.33: has this bot ever traded on this account? A failed look-up counts as yes (then nothing extra is traded).
+bool HasTraded()
+  {
+   if(!HistorySelect(0, TimeCurrent() + 86400)) return true;
+   for(int i = HistoryDealsTotal() - 1; i >= 0; i--)
+     {
+      ulong tk = HistoryDealGetTicket(i);
+      if(tk != 0 && HistoryDealGetInteger(tk, DEAL_MAGIC) == InpMagic) return true;
+     }
+   return false;
+  }
+
 double RiskPctNow() { return (InpIsFunded || InpEvalRiskPct <= 0) ? InpRiskPct : InpEvalRiskPct; }
 
 bool LimitPending();
@@ -831,7 +847,12 @@ void TryEntry(datetime nyNow)
      {
       double clean = OpeningClean(o930, sClose, sigMin);
       Journal("clean", DoubleToString(clean, 4), DoubleToString(InpMinClean, 2));
-      if(clean < InpMinClean) { Journal("skip", "messy opening move", DoubleToString(clean, 4)); return; }
+      if(clean < InpMinClean)
+        {
+         if(InpClockLots <= 0 || clean < 0 || HasTraded()) { Journal("skip", "messy opening move", DoubleToString(clean, 4)); return; }
+         lots = MathMin(lots, MathMax(vmin, MathFloor(InpClockLots / step + 1e-9) * step));      // v1.33
+         Journal("info", "messy first morning: smallest trade, starts the payout clock", DoubleToString(lots, 2));
+        }
      }
    if(!LinkClear(dir)) return;
    if(!InpTradeEnabled) { Journal("paper", "trading disabled"); return; }

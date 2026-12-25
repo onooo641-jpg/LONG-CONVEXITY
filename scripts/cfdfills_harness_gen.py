@@ -31,8 +31,10 @@ RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"j
         # v1.31: no target exit inside the two news windows
         "nwait": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_nwait.csv"', InpNewsWait="true"),
         # v1.32: only clean opening moves
-        "clean": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clean.csv"', InpMinClean="0.5")}
-BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us"}
+        "clean": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clean.csv"', InpMinClean="0.5"),
+        # v1.33: nothing counts as clean, so only the first morning is traded, with the smallest size
+        "clock": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clock.csv"', InpMinClean="1.01", InpClockLots="0.01")}
+BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us", "clock": "us"}
 
 
 def main(outdir: str) -> None:

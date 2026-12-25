@@ -389,6 +389,19 @@ def compareclean(ref: str, jus: str, jp: str) -> None:
     print(f"  stops a trade: US100 label clean {g(x.clean >= .5)}, messy {g(x.clean < .5)}; futures label clean {g(x.fut >= .5)}, messy {g(x.fut < .5)}")
 
 
+def compareclock(jus: str, jp: str) -> None:
+    """v1.33: with no morning clean enough the bot trades once, on the first one, with 0.01 lot, and never again."""
+    print("\n== Smallest trade on a messy first morning (InpClockLots 0.01, nothing clean)")
+    if not Path(jp).exists():
+        print("  no journal")
+        return
+    ev = lambda p, k: [f for f in (x.split(",") for x in Path(p).read_text(encoding="latin-1").splitlines()[1:]) if len(f) > 4 and f[3] == k]
+    e, x, sk = ev(jp, "entry"), ev(jp, "exit"), [f for f in ev(jp, "skip") if "messy" in f[4]]
+    first = {f[1][:10]: f[4:6] for f in ev(jus, "exit")}
+    same = bool(x) and x[0][4:6] == first.get(x[0][1][:10])
+    print(f"  trades {len(e)} (must be 1), lots {e[0][9] if e else '-'}, day {e[0][1][:10] if e else '-'} (first day of the plain run {min(first, default='-')}), exit as in the plain run {same}, mornings skipped after it {len(sk)}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
@@ -403,5 +416,7 @@ if __name__ == "__main__":
         comparepause(a[1])
     elif a[0] == "--comparewait":
         comparewait(*a[1:4])
+    elif a[0] == "--compareclock":
+        compareclock(*a[1:3])
     elif a[0] == "--compareclean":
         compareclean(*a[1:4])

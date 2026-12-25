@@ -1,0 +1,30 @@
+slow 16-23 | before  4,048/yr | first money day   64 (10/25/75/90%: 31/43/106/164), requested day  57 | first payout  258 | own cash 154 /  637 | year 1 2,500 /  -202 | red  7.5% | fees/yr 1,217
+          new     5,135/yr | first money day   59 (10/25/75/90%: 32/42/94/143), requested day  52 | first payout  440 | own cash 154 /  545 | year 1 3,718 /   308 | red  2.5% | fees/yr   871 | +26.8%
+slow 24-26 | before  4,615/yr | first money day   60 (10/25/75/90%: 32/39/100/150), requested day  53 | first payout  245 | own cash 154 /  462 | year 1 3,031 /   120 | red  3.6% | fees/yr 1,108
+          new     5,423/yr | first money day   52 (10/25/75/90%: 32/38/79/119), requested day  45 | first payout  425 | own cash 154 /  462 | year 1 4,183 /   997 | red  0.6% | fees/yr   688 | +17.5%
+RESULT slow as published (clock without a trade): PASS
+slow 16-23 | before  4,048/yr | first money day   64 (10/25/75/90%: 31/43/106/164), requested day  57 | first payout  258 | own cash 154 /  637 | year 1 2,500 /  -202 | red  7.5% | fees/yr 1,217
+          new     5,131/yr | first money day   60 (10/25/75/90%: 35/43/95/144), requested day  53 | first payout  443 | own cash 154 /  539 | year 1 3,729 /   375 | red  2.4% | fees/yr   865 | +26.7%
+slow 24-26 | before  4,615/yr | first money day   60 (10/25/75/90%: 32/39/100/150), requested day  53 | first payout  245 | own cash 154 /  462 | year 1 3,031 /   120 | red  3.6% | fees/yr 1,108
+          new     5,429/yr | first money day   53 (10/25/75/90%: 35/42/81/120), requested day  46 | first payout  434 | own cash 154 /  462 | year 1 4,185 /   947 | red  0.6% | fees/yr   681 | +17.6%
+RESULT slow clock waits for a clean morning: PASS
+slow 16-23 | before  4,048/yr | first money day   64 (10/25/75/90%: 31/43/106/164), requested day  57 | first payout  258 | own cash 154 /  637 | year 1 2,500 /  -202 | red  7.5% | fees/yr 1,217
+          new     5,132/yr | first money day   59 (10/25/75/90%: 32/42/94/143), requested day  52 | first payout  438 | own cash 154 /  542 | year 1 3,730 /   294 | red  2.5% | fees/yr   871 | +26.8%
+slow 24-26 | before  4,615/yr | first money day   60 (10/25/75/90%: 32/39/100/150), requested day  53 | first payout  245 | own cash 154 /  462 | year 1 3,031 /   120 | red  3.6% | fees/yr 1,108
+          new     5,415/yr | first money day   52 (10/25/75/90%: 32/38/80/120), requested day  45 | first payout  425 | own cash 154 /  462 | year 1 4,185 /   972 | red  0.6% | fees/yr   688 | +17.3%
+RESULT slow smallest trade on the first morning: PASS
+quick 16-23 | before  4,620/yr | first money day   56 (10/25/75/90%: 24/35/98/155), requested day  52 | first payout  249 | own cash 154 /  693 | year 1 3,054 /  -116 | red  6.2% | fees/yr 1,381
+          new     5,777/yr | first money day   52 (10/25/75/90%: 24/35/86/130), requested day  50 | first payout  428 | own cash 154 /  539 | year 1 4,380 /   508 | red  1.7% | fees/yr   965 | +25.0%
+quick 24-26 | before  5,181/yr | first money day   57 (10/25/75/90%: 25/35/99/150), requested day  53 | first payout  226 | own cash 154 /  527 | year 1 3,405 /   138 | red  3.6% | fees/yr 1,254
+          new     6,004/yr | first money day   46 (10/25/75/90%: 25/32/74/114), requested day  44 | first payout  408 | own cash 154 /  462 | year 1 4,759 / 1,069 | red  0.6% | fees/yr   769 | +15.9%
+RESULT quick as published (clock without a trade): PASS
+quick 16-23 | before  4,620/yr | first money day   56 (10/25/75/90%: 24/35/98/155), requested day  52 | first payout  249 | own cash 154 /  693 | year 1 3,054 /  -116 | red  6.2% | fees/yr 1,381
+          new     5,706/yr | first money day   52 (10/25/75/90%: 25/35/87/134), requested day  50 | first payout  428 | own cash 154 /  539 | year 1 4,313 /   535 | red  1.9% | fees/yr   960 | +23.5%
+quick 24-26 | before  5,181/yr | first money day   57 (10/25/75/90%: 25/35/99/150), requested day  53 | first payout  226 | own cash 154 /  527 | year 1 3,405 /   138 | red  3.6% | fees/yr 1,254
+          new     6,012/yr | first money day   49 (10/25/75/90%: 28/35/77/114), requested day  45 | first payout  410 | own cash 154 /  462 | year 1 4,759 / 1,071 | red  0.6% | fees/yr   764 | +16.1%
+RESULT quick clock waits for a clean morning: PASS
+quick 16-23 | before  4,620/yr | first money day   56 (10/25/75/90%: 24/35/98/155), requested day  52 | first payout  249 | own cash 154 /  693 | year 1 3,054 /  -116 | red  6.2% | fees/yr 1,381
+          new     5,773/yr | first money day   52 (10/25/75/90%: 24/35/86/133), requested day  50 | first payout  426 | own cash 154 /  539 | year 1 4,375 /   501 | red  1.7% | fees/yr   965 | +24.9%
+quick 24-26 | before  5,181/yr | first money day   57 (10/25/75/90%: 25/35/99/150), requested day  53 | first payout  226 | own cash 154 /  527 | year 1 3,405 /   138 | red  3.6% | fees/yr 1,254
+          new     5,995/yr | first money day   46 (10/25/75/90%: 25/32/74/114), requested day  44 | first payout  407 | own cash 154 /  462 | year 1 4,760 / 1,084 | red  0.6% | fees/yr   769 | +15.7%
+RESULT quick smallest trade on the first morning: PASS
