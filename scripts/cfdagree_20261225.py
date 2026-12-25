@@ -1,5 +1,5 @@
 """CFDAGREE (docs/PREREG_CFDAGREE_20261225.md): take the opening trade only when something else confirms it.
-uv run python -u -m scripts.cfdagree_20261225 stage1 | p | w | stage2 RULE [quick]"""
+uv run python -u -m scripts.cfdagree_20261225 stage1 | p | w | stage2 [quick] | raw"""
 import glob
 import multiprocessing as mp
 import sys
@@ -160,17 +160,73 @@ def part_w():
               ", ".join(f"{(c + 1) // 60:02d}:{(c + 1) % 60:02d} {np.mean([v[0] == c for v in w.values()]):.0%} {np.mean([v[5] / v[3] for v in w.values() if v[0] == c]):+.2f}" for c in (577, 590, 605, 615, 630)))
 
 
-def stage2(n, quick, SS=range(711, 723)):
+VER = {"A": dict(cf=.5, rf00=.014, lv00=15.84, rf0=.011, rf1=.014), "B": dict(cf=.5)}
+
+
+def stage2(quick, SS=range(711, 723)):
     rules()
-    n = next(x for x in M if x.startswith(n))
-    a = replace(BASE, **(N.QUICK if quick else {}))
-    r = many([(k, a, e, q, s) for k in (None, n) for e in ("66", "full", "bad") for q in N.POOLS for s in SS])
-    for e in ("66", "full", "bad"):
-        for q in N.POOLS:
-            b, w = (np.concatenate([r[(k, a, e, q, s)] for s in SS]) for k in (None, n))
-            print(f"{'quick' if quick else 'slow'} | {e:4s} | {q} | today {N.line(b)}\n{n:>28s} {N.line(w)} | profit {w[:, 0].mean() / b[:, 0].mean() - 1:+.1%} | {checks(w, b, None, None) or 'ok'}")
+    t = "quick" if quick else "slow"
+    B = replace(BASE, **(N.QUICK if quick else {}))
+    X = [("66", 0.), ("full", 0.), ("bad", 0.)] + ([] if quick else [("66", .05)])
+    r = many([(None, replace(a, slip=z), e, q, s) for a in (B, *(replace(B, **v) for v in VER.values())) for e, z in X for q in N.POOLS for s in SS])
+    for n, v in VER.items():
+        fail = []
+        for e, z in X:
+            for q in N.POOLS:
+                b, w = (np.concatenate([r[(None, replace(a, slip=z), e, q, s)] for s in SS]) for a in (B, replace(B, **v)))
+                g = w[:, 0].mean() / b[:, 0].mean() - 1
+                bad = checks(w, b, None, None) + (["days"] if N.med(w[:, 2]) > N.med(b[:, 2]) else [])
+                bad = bad + (["+5%"] if g < (.0 if quick else .05) else []) if e == "66" and not z else ["profit"] if g < -.01 else []
+                fail += [f"{e}{' slip' if z else ''} {q} {x}" for x in bad]
+                print(f"{t} {n} | {e:4s}{' slip' if z else ''} | {q} | today {N.line(b)}\n{'new':>28s} {N.line(w)} | profit {g:+.1%}")
+        print(f"RESULT {t} {n}:", "PASS" if not fail else "FAIL: " + "; ".join(fail))
+
+
+def split(name, R, clean):
+    a, b = R[clean], R[~clean]
+    print(f"{name:14s} trades {len(R):5d} | clean {len(a) / len(R):.0%} {a.mean():+.3f} | messy {b.mean():+.3f} | t of the difference {(a.mean() - b.mean()) / np.hypot(a.std() / len(a) ** .5, b.std() / len(b) ** .5):+.1f}")
+
+
+def raw():
+    """clean against messy, stops; the trade table by period, then futures where the threshold was not found"""
+    from ict import data as D
+    p, _ = rules()
+    r, y = p["real"], np.array([str(x)[:4] for x in p["real"].day])
+    R, c = (r.pts / r.S).to_numpy(), np.array(p["eff"]) >= .5
+    for n, m in (("2016-23", (y >= "2016") & (y < "2024")), ("2024-26", y >= "2024"), *((k, y == k) for k in sorted(set(y)))):
+        split(n, R[m], c[m])
+    for mk in ("NQ", "ES", "YM", "RTY"):
+        b = D.load("1m", False) if mk == "NQ" else pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(f"data/raw/{mk}_v_0_1m_*.parquet"))]).drop_duplicates("ts").sort_values("ts")
+        t = b.ts.dt.tz_convert("America/New_York")
+        mn = (t.dt.hour * 60 + t.dt.minute).to_numpy()
+        k = (mn >= 570) & (mn < 955)
+        x = pd.DataFrame({c: b[c].to_numpy(float)[k] for c in ("open", "high", "low", "close")})
+        x["m"], x["day"] = mn[k], t.dt.date.to_numpy()[k]
+        g = x.groupby("day").agg(h=("high", "max"), l=("low", "min"), n=("m", "size"))
+        g = g[g.n >= 200]
+        med = (g.h - g.l).rolling(20).median().shift(1)
+        out = []
+        for day, z in x.groupby("day"):
+            M_ = med.get(day, np.nan)
+            m = z.m.to_numpy()
+            j = np.searchsorted(m, 576)
+            if not np.isfinite(M_) or m[0] != 570 or j >= len(m):
+                continue
+            O, H, L, C = (z[c].to_numpy() for c in ("open", "high", "low", "close"))
+            mv, S = C[j - 1] - O[0], .125 * M_
+            if not mv:
+                continue
+            d, e = np.sign(mv), O[j]
+            up, dn = (H[j:] - e, e - L[j:]) if d > 0 else (e - L[j:], H[j:] - e)
+            a, q = (np.argmax(v) if v.any() else 10**6 for v in (dn >= S, up >= 8 * S))
+            out.append((day.year, abs(mv) / (H[:j].max() - L[:j].min()), -1. if a <= q and a < 10**6 else 8. if q < 10**6 else d * (C[-1] - e) / S))
+        o = np.array(out)
+        for lo, hi in (((2010, 2015),) if mk == "NQ" else ((2010, 2015), (2016, 2023), (2024, 2026))):
+            m = (o[:, 0] >= lo) & (o[:, 0] <= hi)
+            if m.sum() > 100:
+                split(f"{mk} {lo}-{hi}", o[m, 2], o[m, 1] >= .5)
 
 
 if __name__ == "__main__":
     A = sys.argv[1:]
-    {"stage1": stage1, "p": part_p, "w": part_w}[A[0]]() if A[0] != "stage2" else stage2(A[1], "quick" in A)
+    {"stage1": stage1, "p": part_p, "w": part_w, "raw": raw}[A[0]]() if A[0] != "stage2" else stage2("quick" in A)

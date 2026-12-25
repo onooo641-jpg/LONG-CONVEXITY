@@ -1,0 +1,23 @@
+2016-23        trades  2053 | clean 51% +0.391 | messy +0.007 | t of the difference +3.2
+2024-26        trades   727 | clean 47% +0.532 | messy -0.066 | t of the difference +2.9
+2015           trades   210 | clean 50% +0.073 | messy -0.316 | t of the difference +1.2
+2016           trades   254 | clean 53% +0.647 | messy -0.320 | t of the difference +2.9
+2017           trades   256 | clean 50% -0.025 | messy +0.503 | t of the difference -1.5
+2018           trades   256 | clean 49% +0.404 | messy -0.208 | t of the difference +1.8
+2019           trades   256 | clean 52% +0.720 | messy -0.148 | t of the difference +2.5
+2020           trades   259 | clean 49% +0.308 | messy -0.194 | t of the difference +1.6
+2021           trades   257 | clean 51% +0.626 | messy +0.061 | t of the difference +1.6
+2022           trades   258 | clean 50% +0.312 | messy +0.195 | t of the difference +0.3
+2023           trades   257 | clean 49% +0.103 | messy +0.146 | t of the difference -0.1
+2024           trades   257 | clean 47% +0.553 | messy +0.236 | t of the difference +0.8
+2025           trades   257 | clean 48% +0.523 | messy -0.149 | t of the difference +2.0
+2026           trades   213 | clean 46% +0.517 | messy -0.326 | t of the difference +2.4
+NQ 2010-2015   trades   819 | clean 52% +0.322 | messy -0.090 | t of the difference +2.2
+ES 2010-2015   trades  1321 | clean 53% +0.148 | messy -0.193 | t of the difference +2.5
+ES 2016-2023   trades  2013 | clean 51% +0.133 | messy +0.077 | t of the difference +0.5
+ES 2024-2026   trades   718 | clean 47% +0.187 | messy -0.060 | t of the difference +1.3
+YM 2010-2015   trades  1362 | clean 51% +0.124 | messy -0.003 | t of the difference +0.9
+YM 2016-2023   trades  2043 | clean 50% +0.078 | messy +0.039 | t of the difference +0.3
+YM 2024-2026   trades   727 | clean 49% -0.089 | messy +0.196 | t of the difference -1.5
+RTY 2016-2023  trades  1636 | clean 50% +0.243 | messy +0.208 | t of the difference +0.3
+RTY 2024-2026  trades   725 | clean 47% -0.066 | messy +0.060 | t of the difference -0.7

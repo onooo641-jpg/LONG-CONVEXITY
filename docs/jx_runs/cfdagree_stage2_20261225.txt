@@ -1,0 +1,34 @@
+slow A | 66   | 16-23 | today  4,048/yr | first money day   64 (10/25/75/90%: 31/43/106/164), requested day  57 | first payout  258 | own cash 154 /  637 | year 1 2,500 /  -202 | red  7.5% | fees/yr 1,217
+                         new  5,135/yr | first money day   59 (10/25/75/90%: 32/42/94/143), requested day  52 | first payout  440 | own cash 154 /  545 | year 1 3,718 /   308 | red  2.5% | fees/yr   871 | profit +26.8%
+slow A | 66   | 24-26 | today  4,615/yr | first money day   60 (10/25/75/90%: 32/39/100/150), requested day  53 | first payout  245 | own cash 154 /  462 | year 1 3,031 /   120 | red  3.6% | fees/yr 1,108
+                         new  5,423/yr | first money day   52 (10/25/75/90%: 32/38/79/119), requested day  45 | first payout  425 | own cash 154 /  462 | year 1 4,183 /   997 | red  0.6% | fees/yr   688 | profit +17.5%
+slow A | full | 16-23 | today  4,663/yr | first money day   59 (10/25/75/90%: 31/42/98/148), requested day  52 | first payout  270 | own cash 154 /  539 | year 1 3,091 /     2 | red  5.0% | fees/yr 1,219
+                         new  5,716/yr | first money day   57 (10/25/75/90%: 31/39/88/134), requested day  50 | first payout  460 | own cash 154 /  539 | year 1 4,238 /   591 | red  1.3% | fees/yr   860 | profit +22.6%
+slow A | full | 24-26 | today  5,735/yr | first money day   56 (10/25/75/90%: 32/38/88/135), requested day  49 | first payout  245 | own cash 154 /  409 | year 1 3,968 /   396 | red  1.7% | fees/yr 1,093
+                         new  6,413/yr | first money day   51 (10/25/75/90%: 31/38/74/108), requested day  44 | first payout  471 | own cash 154 /  385 | year 1 4,998 / 1,436 | red  0.1% | fees/yr   667 | profit +11.8%
+slow A | bad  | 16-23 | today  3,855/yr | first money day   64 (10/25/75/90%: 31/43/105/162), requested day  57 | first payout  256 | own cash 231 /  770 | year 1 2,360 /  -337 | red  9.4% | fees/yr 1,294
+                         new  4,937/yr | first money day   59 (10/25/75/90%: 32/42/95/143), requested day  52 | first payout  443 | own cash 161 /  625 | year 1 3,530 /   267 | red  3.2% | fees/yr   949 | profit +28.1%
+slow A | bad  | 24-26 | today  4,063/yr | first money day   63 (10/25/75/90%: 32/42/102/156), requested day  56 | first payout  252 | own cash 178 /  633 | year 1 2,542 /   -54 | red  5.8% | fees/yr 1,228
+                         new  5,298/yr | first money day   52 (10/25/75/90%: 32/39/80/119), requested day  45 | first payout  427 | own cash 154 /  539 | year 1 4,134 /   791 | red  1.1% | fees/yr   752 | profit +30.4%
+slow A | 66   slip | 16-23 | today  3,909/yr | first money day   63 (10/25/75/90%: 31/42/102/161), requested day  56 | first payout  261 | own cash 231 /  770 | year 1 2,374 /  -261 | red  8.5% | fees/yr 1,318
+                         new  4,943/yr | first money day   59 (10/25/75/90%: 32/42/94/142), requested day  52 | first payout  438 | own cash 205 /  693 | year 1 3,622 /   271 | red  3.2% | fees/yr   959 | profit +26.5%
+slow A | 66   slip | 24-26 | today  4,310/yr | first money day   60 (10/25/75/90%: 32/39/100/154), requested day  53 | first payout  249 | own cash 231 /  618 | year 1 2,754 /   -46 | red  5.7% | fees/yr 1,159
+                         new  5,279/yr | first money day   51 (10/25/75/90%: 32/38/79/115), requested day  44 | first payout  421 | own cash 154 /  539 | year 1 4,099 /   828 | red  0.8% | fees/yr   742 | profit +22.5%
+RESULT slow A: PASS
+slow B | 66   | 16-23 | today  4,048/yr | first money day   64 (10/25/75/90%: 31/43/106/164), requested day  57 | first payout  258 | own cash 154 /  637 | year 1 2,500 /  -202 | red  7.5% | fees/yr 1,217
+                         new  4,833/yr | first money day   64 (10/25/75/90%: 32/44/101/162), requested day  57 | first payout  249 | own cash 154 /  499 | year 1 3,009 /   101 | red  3.9% | fees/yr   823 | profit +19.4%
+slow B | 66   | 24-26 | today  4,615/yr | first money day   60 (10/25/75/90%: 32/39/100/150), requested day  53 | first payout  245 | own cash 154 /  462 | year 1 3,031 /   120 | red  3.6% | fees/yr 1,108
+                         new  5,144/yr | first money day   56 (10/25/75/90%: 35/42/86/136), requested day  49 | first payout  223 | own cash 154 /  385 | year 1 3,488 /   482 | red  1.5% | fees/yr   647 | profit +11.5%
+slow B | full | 16-23 | today  4,663/yr | first money day   59 (10/25/75/90%: 31/42/98/148), requested day  52 | first payout  270 | own cash 154 /  539 | year 1 3,091 /     2 | red  5.0% | fees/yr 1,219
+                         new  5,428/yr | first money day   59 (10/25/75/90%: 32/42/95/149), requested day  52 | first payout  256 | own cash 154 /  462 | year 1 3,540 /   272 | red  2.3% | fees/yr   817 | profit +16.4%
+slow B | full | 24-26 | today  5,735/yr | first money day   56 (10/25/75/90%: 32/38/88/135), requested day  49 | first payout  245 | own cash 154 /  409 | year 1 3,968 /   396 | red  1.7% | fees/yr 1,093
+                         new  6,137/yr | first money day   52 (10/25/75/90%: 32/39/78/121), requested day  45 | first payout  241 | own cash  77 /  308 | year 1 4,339 /   859 | red  0.8% | fees/yr   632 | profit +7.0%
+slow B | bad  | 16-23 | today  3,855/yr | first money day   64 (10/25/75/90%: 31/43/105/162), requested day  57 | first payout  256 | own cash 231 /  770 | year 1 2,360 /  -337 | red  9.4% | fees/yr 1,294
+                         new  4,653/yr | first money day   64 (10/25/75/90%: 32/43/101/163), requested day  57 | first payout  246 | own cash 154 /  611 | year 1 2,783 /    -4 | red  5.1% | fees/yr   893 | profit +20.7%
+slow B | bad  | 24-26 | today  4,063/yr | first money day   63 (10/25/75/90%: 32/42/102/156), requested day  56 | first payout  252 | own cash 178 /  633 | year 1 2,542 /   -54 | red  5.8% | fees/yr 1,228
+                         new  4,994/yr | first money day   56 (10/25/75/90%: 35/42/86/140), requested day  49 | first payout  223 | own cash 154 /  462 | year 1 3,375 /   360 | red  2.0% | fees/yr   705 | profit +22.9%
+slow B | 66   slip | 16-23 | today  3,909/yr | first money day   63 (10/25/75/90%: 31/42/102/161), requested day  56 | first payout  261 | own cash 231 /  770 | year 1 2,374 /  -261 | red  8.5% | fees/yr 1,318
+                         new  4,644/yr | first money day   63 (10/25/75/90%: 32/43/101/163), requested day  56 | first payout  249 | own cash 154 /  616 | year 1 2,956 /    34 | red  4.8% | fees/yr   900 | profit +18.8%
+slow B | 66   slip | 24-26 | today  4,310/yr | first money day   60 (10/25/75/90%: 32/39/100/154), requested day  53 | first payout  249 | own cash 231 /  618 | year 1 2,754 /   -46 | red  5.7% | fees/yr 1,159
+                         new  4,995/yr | first money day   56 (10/25/75/90%: 35/39/86/136), requested day  49 | first payout  224 | own cash 154 /  462 | year 1 3,399 /   387 | red  2.0% | fees/yr   696 | profit +15.9%
+RESULT slow B: PASS

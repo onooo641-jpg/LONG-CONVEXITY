@@ -33,3 +33,12 @@ Two versions, both: every trade in challenges; on funded accounts only when the 
 - **A:** funded sizes 1.4% (15.84x) until the first payout, 1.1%, 1.4%. (The 1.7% third file earned a little more but 1.2 x 1.7% is over the 2% daily limit, so it is not used.)
 - **B:** today's sizes, 0.9% (5x), 0.8%, 1.4%.
 Checks as registered (seeds 711-722; 57% / full / bad stops; slow and quick; both markets), plus days not higher. Extra: (1) clean minus messy raw result positive in 2024-26; (2) for information, the same split where the threshold was not found: NQ 2010-15 and ES, YM, RTY 2016-26, same entry, stop and target from futures bars; (3) stress: 5% of stops fill 20% worse. If A and B both pass, A is used if it earns at least 3% more than B in both markets, otherwise B.
+
+## Stage 2 result (first look at 2024-26)
+- **Raw split:** 2024-26 clean +0.532, messy -0.066 stops (t 2.9; 727 trades). NQ 2010-15 +0.322 / -0.090 (t 2.2). ES has the same sign in all three periods (t 2.5, 0.5, 1.3). YM and RTY mixed, 2024-26 the wrong way (t -1.5, -0.7): the effect is an NQ/ES one, not a law of every index. By year it fails in 2017 and 2023.
+- **Account:** **A PASSES** slow and quick: +26.8 / +17.5% (slow), days 64 -> 59 / 60 -> 52, own cash not higher. B passes slow, misses quick by one day. A earns 6% / 5% more than B, so **A**.
+
+## Amendment 2 (written before running)
+**Placebo:** A with the clean/messy label shuffled across days (20 shuffles, same share skipped, same sizes). A must beat at least 19 of 20 in both markets, otherwise the gain comes from the sizes or from trading less, and A is not adopted.
+**The other CFD firms** (settings in use, $10K and the size on the page): on funded accounts only clean mornings, funded risk x1, x1.25 or x1.5 (never above the daily limit / 1.2, or Finotive's 2% strike / 1.2; size caps unchanged). Stage 1 on 2016-23, $10K where it exists, seeds 721-722: the best profit among versions with days, own cash (typical and bad case), first year not worse, red at most +1 point, profit +5%. Stage 2 seeds 731-736, both sizes, both markets, slow and quick, 57%: the same checks (profit +5% at slow in both markets, not lower at quick; bad-case cash at most 2% higher); full edge and bad stops not lower than -1%.
+**Bot v1.32:** `InpMinClean` (funded only). The MT5 replay must show the same decision as the rule on every day, and US100 bars must agree with the futures label on at least 85% of days with the clean-messy gap still positive.
