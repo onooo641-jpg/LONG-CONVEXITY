@@ -11,3 +11,6 @@ Jx: "the previous one is increasing capital for increasing profit". So: one acco
 
 ## Result: PASS (V, funded 2.2%)
 $3,855 -> $4,870 (+26%) / $3,948 -> $4,934 (+25%); days 66 / 66, own cash $154 typical and $568 / $539 bad unchanged; first year $3,072 -> $3,513 / $3,032 -> $3,354; red 5.2% -> 5.3% / 5.8% -> 5.8%; higher at full and half edge and under bad stops. Fees a year $738 -> $1,298 / $628 -> $1,212. 2.2% was the top of the grid; no higher risk is tried (one bad stop must stay inside the 3% daily limit, and margin is already at the two-thirds cap on about half the days).
+
+## Correction (25 Dec, after Jx asked for the first payout): the 1% minimum request was missing
+FundingPips pays only from 1% of the account ($100 on a $10K). `A.book()` never carried it, so 16% of simulated payouts were too small. Fixed in `cfdfrisk.setup` (`MINPAY=0` gives the old runs). Same seeds, same rules, re-run for CFDONE and CFDLADDER Addendum B; the verdicts below replace the earlier ones if they differ.

@@ -82,6 +82,8 @@ def setup():
     C.setup()
     R.engine()
     R.BK, R.SIM0, R.NEWS = A.book(), G["sim"], T.news(t)
+    if os.environ.get("MINPAY", "1") == "1":                                  # 25 Dec fix: official 1% minimum reward request (MINPAY=0 = the runs before the fix)
+        R.BK[R.N][0]["funded"]["min_pay"] = .01
     G["skip"] = np.zeros(len(t), bool)
     s = T.slip(t, yr)
     R.TR = {"full": F.worse(s, 1, px0), "66": F.worse(T.shrink(s, yr, T.SHARE), 1, px0), "half": F.worse(T.shrink(s, yr, .5), 1, px0)}
