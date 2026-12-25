@@ -24,3 +24,12 @@
 
 **Follow-up result:** both versions hold at the slow times and FAIL at the quick times in 2024-26 only (share needing more than the 95% own cash 5.0% -> 6.5% / 5.8%, bar 5.5%). Neither is used.
 **Last amendment (written before running):** the miss comes from losing the funded account before the first payout, so smaller sizes there: 0.8, 0.9, 1.0, 1.1% (15.84x cap), lock 3 or 4%, request before trading; same bars as the follow-up, fresh seeds 561-584, quick and slow. Use the version that holds everywhere with the fewest typical days (average of the four cells), ties within 1 day to the higher profit. No further tries after this one.
+
+**Last-amendment result:** all 8 versions hold at the slow times, none at the quick times (2024-26: full-edge profit -1.6 to -2.4%, bar -1%). **CFDLOCK FAILS and is not used.** No further tries.
+
+## Re-check after the news-wait fix (written before running)
+Repeating the old confirmations with the fix, same seeds: CFDMORE 2.4% still PASSES (slow open, quick open); WSFunded PASSES twice; BrightFunded now misses one cell (bad stops, quick, 24-26: 95% own cash $11,321 against $11,019); the earlier FundingPips step (CFDRULES2, capped) misses slow open by 0.5-0.7% profit in the full and bad 16-23 cells.
+One larger fresh sample decides (`scripts/newsfix_20261225.py`, seeds 601-612, 2,400 histories a cell; 57%, both markets, slow and quick, date open), for FundingPips $10K, WSFunded and BrightFunded:
+- **A = settings in use, B = the same without the news wait (news profits deducted), C = the settings before CFDRULES2/3.**
+- Settings stay if in all four cells against C: fewer days, profit not lower, typical own cash not higher, 95% own cash at most 2% higher. Otherwise that firm goes back to C.
+- The news wait stays unless B earns over 2% more than A on average over the four cells (it also takes away the dependence on how a firm counts news profits).
