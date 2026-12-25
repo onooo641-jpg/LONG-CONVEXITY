@@ -112,7 +112,7 @@ def s2():
     for l in open(F.format("b")):
         if "PICK|" in l:
             n, d = l.strip().split("|")[1:]
-            pick[n] = arm(n, now[n], d), d
+            pick[n] = arm(n, now[n], {**json.loads(d), "levc": 15.8} if n == FP else d), d        # correction: never the full margin
     r = many([(n, x, z, e, q, s) for n, (c, _) in pick.items() for x in (now[n], c) for z in (0, 1) for e in ("66", "full", "bad") for q in N.POOLS for s in SS])
     for n, (c, d) in pick.items():
         fail, G = [], []
