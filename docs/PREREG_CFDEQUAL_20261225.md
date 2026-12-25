@@ -11,3 +11,11 @@ Stage 1a (2016-23, slow, seeds 1201-1202): 220 random arms per account (random s
 Stage 1b (seeds 1203-1210): "not worse" as fixed in CFDFAIR, and profit +3% or mean own cash -5% with profit not lower. Highest profit is picked.
 Stage 2 (seeds 1211-1222, both markets, slow and quick, 57%): "not worse" in every cell, profit higher in every cell and +3% on average (or the own-cash route of CFDFAIR); full and bad edge not below -1%. WSFunded also under the strict reading of its rules (four days of 0.5% per phase and per payout): profit and days not worse than today's setting under the same reading. PASS = all. Repeated identically before use. Final.
 **FundingPips, for information:** its challenge capped at two-thirds of the margin too (13.3x), same seeds.
+
+## Result, stage 2
+PASS: Finotive (+13% to +17%, less own cash), FTMO (+14% to +25%). FAIL: WSFunded (+21% to +30%, but up to 1.4 points more losing first years), Audacity (+45% to +65%, but up to 8% more mean own cash and one fee more typical cash at quick times), FXIFY (+52% to +75% with 10% to 29% less cash, but 7 to 9 days later in 2016-23), Blueberry Flex (worse in 2024-26). No arm: AIFO, Blueberry Prime, BrightFunded.
+**FundingPips at 13.3x in the challenge:** -0.8% / -0.3% profit, 1 to 2 days later: its lead does not come from the bigger size.
+
+## Addendum (written before running): one safer second try for FXIFY and WSFunded
+This is a second look and is reported as such. The pick took the highest profit and sat at the edge of the limits. New pick, from the stage 1b output only (2016-23): among its arms with a profit gain of at least 3%, those with typical days, slow case, typical, bad-case and mean own cash not above today's, first year not below, and losing first years at least 0.3 points fewer; the highest profit of these. Audacity has no such arm and stays failed.
+Test: seeds 1231-1246 (16 instead of 12), stage 2 rules unchanged, WSFunded with its strict reading. No third try.

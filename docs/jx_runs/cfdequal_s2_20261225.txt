@@ -1,0 +1,68 @@
+Finotive 1-Phase 10K {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": 0.02, "e": 0, "G": [8, 1.5], "ask": 0}
+  slow  16-23 today  3,536/yr, day  45 (slow 119), own cash  330 / 1,274, mean   483, year 1  2,960, red  7.6%, fees/yr 1,503
+             new    3,999/yr, day  44 (slow 114), own cash  330 / 1,219, mean   448, year 1  3,467, red  6.4%, fees/yr 1,795 | profit +13.1%, mean cash -7.3%
+  slow  24-26 today  3,918/yr, day  42 (slow 109), own cash  330 /   990, mean   385, year 1  3,480, red  3.3%, fees/yr 1,260
+             new    4,505/yr, day  43 (slow 102), own cash  220 /   899, mean   347, year 1  4,029, red  2.9%, fees/yr 1,543 | profit +15.0%, mean cash -9.9%
+  quick 16-23 today  3,631/yr, day  38 (slow 108), own cash  334 / 1,292, mean   487, year 1  3,134, red  6.4%, fees/yr 1,545
+             new    4,087/yr, day  37 (slow 102), own cash  330 / 1,212, mean   452, year 1  3,604, red  5.6%, fees/yr 1,854 | profit +12.6%, mean cash -7.3%
+  quick 24-26 today  3,851/yr, day  39 (slow 114), own cash  330 / 1,100, mean   418, year 1  3,474, red  4.2%, fees/yr 1,290
+             new    4,498/yr, day  37 (slow  99), own cash  297 /   889, mean   355, year 1  4,157, red  2.5%, fees/yr 1,580 | profit +16.8%, mean cash -15.0%
+RESULT Finotive 1-Phase 10K: PASS
+WSFunded Ultra 10K {"Lc": 0, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 0.6, "g": 1.0, "z": 0.03, "m": 0.02, "e": null, "G": [16, 1.5], "ask": 1}
+  slow  16-23 today  2,742/yr, day  93 (slow 241), own cash  237 /   937, mean   337, year 1  2,220, red 10.3%, fees/yr   584
+             new    3,307/yr, day  94 (slow 242), own cash  237 /   948, mean   341, year 1  2,419, red 11.3%, fees/yr   734 | profit +20.6%, mean cash +1.2%
+  slow  24-26 today  2,773/yr, day  87 (slow 211), own cash  158 /   632, mean   251, year 1  2,360, red  7.0%, fees/yr   425
+             new    3,574/yr, day  87 (slow 207), own cash  158 /   632, mean   247, year 1  2,859, red  7.8%, fees/yr   578 | profit +28.9%, mean cash -1.3%
+  slow  16-23 strict today  2,373/yr, day 155 (slow 382), own cash  316 / 1,185, mean   416, year 1  1,650, red 18.5%, fees/yr   506
+                    new    2,817/yr, day 154 (slow 381), own cash  316 / 1,185, mean   420, year 1  1,617, red 21.6%, fees/yr   614 | profit +18.7%
+  slow  24-26 strict today  2,634/yr, day 141 (slow 325), own cash  237 /   790, mean   301, year 1  2,001, red 12.5%, fees/yr   363
+                    new    3,347/yr, day 137 (slow 318), own cash  237 /   790, mean   300, year 1  2,217, red 14.5%, fees/yr   477 | profit +27.1%
+  quick 16-23 today  2,924/yr, day  86 (slow 225), own cash  237 /   878, mean   327, year 1  2,417, red  8.6%, fees/yr   612
+             new    3,555/yr, day  85 (slow 227), own cash  237 /   917, mean   331, year 1  2,635, red 10.0%, fees/yr   772 | profit +21.6%, mean cash +1.4%
+  quick 24-26 today  2,783/yr, day  81 (slow 205), own cash  158 /   696, mean   253, year 1  2,426, red  6.5%, fees/yr   444
+             new    3,604/yr, day  81 (slow 200), own cash  158 /   632, mean   250, year 1  2,913, red  6.8%, fees/yr   612 | profit +29.5%, mean cash -1.4%
+  quick 16-23 strict today  2,485/yr, day 149 (slow 364), own cash  316 / 1,122, mean   417, year 1  1,811, red 17.3%, fees/yr   522
+                    new    3,041/yr, day 147 (slow 364), own cash  316 / 1,185, mean   425, year 1  1,794, red 20.6%, fees/yr   633 | profit +22.4%
+  quick 24-26 strict today  2,603/yr, day 133 (slow 317), own cash  237 /   869, mean   307, year 1  2,019, red 11.4%, fees/yr   384
+                    new    3,223/yr, day 129 (slow 315), own cash  237 /   869, mean   306, year 1  2,234, red 14.4%, fees/yr   514 | profit +23.8%
+RESULT WSFunded Ultra 10K: FAIL: slow 16-23 mean cash; slow 16-23 red; slow 24-26 red; quick 16-23 bad-case cash; quick 16-23 mean cash; quick 16-23 red
+FTMO Swing 10K {"Lc": 0, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 0.8, "z": 9.0, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+  slow  16-23 today  1,853/yr, day 119 (slow 296), own cash  196 /   836, mean   311, year 1  1,364, red 15.2%, fees/yr   391
+             new    2,155/yr, day 116 (slow 291), own cash  196 /   848, mean   309, year 1  1,527, red 14.8%, fees/yr   456 | profit +16.4%, mean cash -0.5%
+  slow  24-26 today  2,053/yr, day 113 (slow 274), own cash  196 /   588, mean   224, year 1  1,607, red  8.8%, fees/yr   254
+             new    2,566/yr, day 113 (slow 269), own cash  196 /   493, mean   218, year 1  1,940, red  8.5%, fees/yr   315 | profit +25.0%, mean cash -2.5%
+  quick 16-23 today  1,955/yr, day 116 (slow 291), own cash  218 /   882, mean   319, year 1  1,465, red 14.7%, fees/yr   409
+             new    2,226/yr, day 113 (slow 287), own cash  196 /   834, mean   317, year 1  1,543, red 15.1%, fees/yr   477 | profit +13.9%, mean cash -0.9%
+  quick 24-26 today  2,113/yr, day 108 (slow 269), own cash  196 /   588, mean   225, year 1  1,672, red  9.2%, fees/yr   266
+             new    2,619/yr, day 107 (slow 260), own cash  196 /   492, mean   218, year 1  1,998, red  8.5%, fees/yr   329 | profit +23.9%, mean cash -3.1%
+RESULT FTMO Swing 10K: PASS
+Audacity Ability One 10K {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 0.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": 0.03, "m": null, "e": null, "G": [4, 1.25], "ask": 1}
+  slow  16-23 today  2,125/yr, day 192 (slow 479), own cash  395 / 1,659, mean   580, year 1  1,267, red 20.8%, fees/yr   717
+             new    3,496/yr, day 161 (slow 435), own cash  395 / 1,659, mean   587, year 1  1,449, red 15.5%, fees/yr   978 | profit +64.5%, mean cash +1.3%
+  slow  24-26 today  2,745/yr, day 155 (slow 364), own cash  237 / 1,027, mean   366, year 1  2,202, red 11.3%, fees/yr   511
+             new    3,986/yr, day 142 (slow 330), own cash  237 / 1,027, mean   375, year 1  3,554, red  7.8%, fees/yr   837 | profit +45.2%, mean cash +2.4%
+  quick 16-23 today  2,274/yr, day 183 (slow 472), own cash  395 / 1,659, mean   584, year 1  1,414, red 20.0%, fees/yr   729
+             new    3,613/yr, day 154 (slow 436), own cash  474 / 1,738, mean   621, year 1  1,723, red 15.5%, fees/yr 1,016 | profit +58.9%, mean cash +6.5%
+  quick 24-26 today  2,754/yr, day 149 (slow 357), own cash  316 / 1,027, mean   372, year 1  2,259, red 10.4%, fees/yr   545
+             new    3,984/yr, day 135 (slow 329), own cash  316 / 1,185, mean   401, year 1  3,618, red  7.8%, fees/yr   900 | profit +44.7%, mean cash +7.7%
+RESULT Audacity Ability One 10K: FAIL: slow 16-23 mean cash; slow 24-26 mean cash; quick 16-23 own cash; quick 16-23 bad-case cash; quick 16-23 mean cash; quick 24-26 bad-case cash; quick 24-26 mean cash
+FXIFY Pay Later 200K 10K {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 0.7, "f": 1.25, "g": 1.5, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+  slow  16-23 today  1,101/yr, day 135 (slow 338), own cash  168 /   455, mean   197, year 1    594, red 24.8%, fees/yr   252
+             new    1,668/yr, day 144 (slow 340), own cash  168 /   435, mean   176, year 1  1,177, red 14.3%, fees/yr   311 | profit +51.6%, mean cash -10.2%
+  slow  24-26 today  1,154/yr, day 127 (slow 330), own cash  168 /   420, mean   175, year 1    699, red 21.0%, fees/yr   216
+             new    1,927/yr, day 119 (slow 246), own cash   89 /   265, mean   128, year 1  1,517, red  7.6%, fees/yr   282 | profit +66.9%, mean cash -26.6%
+  quick 16-23 today  1,172/yr, day 130 (slow 333), own cash  168 /   455, mean   198, year 1    676, red 24.2%, fees/yr   260
+             new    1,790/yr, day 137 (slow 324), own cash  168 /   435, mean   177, year 1  1,295, red 13.4%, fees/yr   321 | profit +52.7%, mean cash -10.7%
+  quick 24-26 today  1,162/yr, day 122 (slow 325), own cash  168 /   430, mean   182, year 1    732, red 22.0%, fees/yr   225
+             new    2,031/yr, day 112 (slow 241), own cash   89 /   267, mean   130, year 1  1,590, red  6.8%, fees/yr   290 | profit +74.8%, mean cash -28.6%
+RESULT FXIFY Pay Later 200K 10K: FAIL: slow 16-23 days; quick 16-23 days
+Blueberry Flex 10K {"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 1.5, "g": 1.25, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+  slow  16-23 today    953/yr, day 172 (slow 478), own cash  465 / 1,316, mean   517, year 1    439, red 36.5%, fees/yr   586
+             new    1,190/yr, day 177 (slow 458), own cash  310 /   934, mean   394, year 1    665, red 29.7%, fees/yr   360 | profit +24.9%, mean cash -23.9%
+  slow  24-26 today  1,491/yr, day 147 (slow 366), own cash  310 /   930, mean   364, year 1  1,024, red 23.0%, fees/yr   486
+             new    1,340/yr, day 163 (slow 375), own cash  170 /   775, mean   316, year 1    854, red 21.7%, fees/yr   297 | profit -10.1%, mean cash -13.3%
+  quick 16-23 today    962/yr, day 168 (slow 478), own cash  465 / 1,349, mean   522, year 1    461, red 35.8%, fees/yr   590
+             new    1,203/yr, day 170 (slow 455), own cash  310 /   949, mean   396, year 1    716, red 28.7%, fees/yr   362 | profit +25.1%, mean cash -24.0%
+  quick 24-26 today  1,496/yr, day 141 (slow 364), own cash  310 /   930, mean   368, year 1  1,031, red 23.2%, fees/yr   489
+             new    1,348/yr, day 158 (slow 366), own cash  190 /   775, mean   318, year 1    881, red 21.2%, fees/yr   298 | profit -9.9%, mean cash -13.5%
+RESULT Blueberry Flex 10K: FAIL: slow 16-23 days; slow 24-26 days; slow 24-26 year 1; slow 24-26 full profit -18.1%; slow 24-26 bad profit -6.6%; quick 16-23 days; quick 24-26 days; quick 24-26 year 1; quick 24-26 full profit -18.0%; quick 24-26 bad profit -5.9%; gain too small (average +7.5%, lowest -10.1%, cash -18.7%)

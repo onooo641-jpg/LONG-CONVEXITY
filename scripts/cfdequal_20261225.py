@@ -96,10 +96,32 @@ def b():
         print(f"   PICK|{n}|{max(ok)[1]}" if ok else "   no arm", flush=True)
 
 
-def s2():
+def safer():
+    """addendum: the second pick, from the stage 1b histories"""
     many, now = runner()
-    SS, pick, W = range(1211, 1223), {}, "WSFunded Ultra 10K"
-    for l in open(F.format("b")):
+    SS, go = range(1203, 1211), {"FXIFY Pay Later 200K 10K": [], "WSFunded Ultra 10K": []}
+    for n in go:
+        for l in open(F.format("a_" + n.split()[0] + n.split()[1])):
+            if "GO|" in l:
+                d = l.strip().split("|")[2]
+                go[n].append((make(n, now[n], json.loads(d)), d))
+    r = many([(n, x, 0, "66", "16-23", s) for n in go for x in (now[n], *(k for k, _ in go[n])) for s in SS])
+    m, red = N.med, lambda w: np.mean(w[:, 4] < 0)
+    for n in go:
+        o, ok = r(n, now[n], 0, "66", "16-23", SS), []
+        for x, d in go[n]:
+            w = r(n, x, 0, "66", "16-23", SS)
+            p = X.gain(o, w)[0]
+            if p >= .03 and not C.worse(o, w) and w[:, 3].mean() <= o[:, 3].mean() and red(w) <= red(o) - .003:
+                ok.append((p, d))
+                print(f"   {p:+6.1%} {C.show(w)} {d}")
+        print(f"   PICK|{n}|{max(ok)[1]}" if ok else f"   {n}: no arm", flush=True)
+
+
+def s2(src="b", SS=range(1211, 1223)):
+    many, now = runner()
+    pick, W = {}, "WSFunded Ultra 10K"
+    for l in open(F.format(src)):
         if "PICK|" in l:
             n, d = l.strip().split("|")[1:]
             pick[n] = make(n, now[n], json.loads(d)), d
@@ -143,4 +165,4 @@ def fp():
 
 
 if __name__ == "__main__":
-    {"a": lambda: a(MODE[1]), "b": b, "s2": s2, "fp": fp}[MODE[0]]()
+    {"a": lambda: a(MODE[1]), "b": b, "s2": s2, "safer": safer, "s3": lambda: s2("safer", range(1231, 1247)), "fp": fp}[MODE[0]]()
