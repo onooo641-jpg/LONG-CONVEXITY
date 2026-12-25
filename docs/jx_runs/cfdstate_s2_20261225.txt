@@ -1,0 +1,40 @@
+FTMO Swing 10K ((0.0225, 0.0225, 0.0225, 0.0225, 0.02, 0.02, 0.02, 0.024), (0.02, 0.02, 0.0225, 0.0225, 0.0, 0.0, 0.0, 0.02))
+  slow  16-23 today  1,652/yr, day 130 (slow 352), own cash  294 /   980, mean   371, year 1  1,162, red 20.5%, fees/yr   423
+             new    1,855/yr, day 115 (slow 288), own cash  196 /   836, mean   311, year 1  1,403, red 15.5%, fees/yr   392 | profit +12.3%, mean cash -16%
+  slow  24-26 today  1,857/yr, day 134 (slow 340), own cash  196 /   784, mean   303, year 1  1,340, red 15.5%, fees/yr   310
+             new    2,051/yr, day 119 (slow 281), own cash  196 /   588, mean   228, year 1  1,573, red 10.0%, fees/yr   259 | profit +10.4%, mean cash -25%
+  quick 16-23 today  1,739/yr, day 128 (slow 338), own cash  294 /   983, mean   376, year 1  1,198, red 20.3%, fees/yr   441
+             new    1,936/yr, day 112 (slow 288), own cash  196 /   872, mean   319, year 1  1,455, red 15.4%, fees/yr   412 | profit +11.3%, mean cash -15%
+  quick 24-26 today  1,958/yr, day 123 (slow 308), own cash  196 /   748, mean   291, year 1  1,485, red 13.6%, fees/yr   315
+             new    2,109/yr, day 114 (slow 273), own cash  196 /   588, mean   231, year 1  1,632, red  9.2%, fees/yr   268 | profit +7.7%, mean cash -21%
+RESULT FTMO Swing 10K: PASS
+AIFO 2-Step 10K ((0.024, 0.024, 0.024, 0.024, 0.0, 0.0, 0.0125, 0.0125), (0.0175, 0.0175, 0.024, 0.024, 0.0, 0.0, 0.01, 0.01))
+  slow  16-23 today  3,240/yr, day  80 (slow 198), own cash  237 /   869, mean   313, year 1  2,585, red  9.9%, fees/yr   649
+             new    3,492/yr, day  71 (slow 172), own cash  162 /   711, mean   265, year 1  2,920, red  6.9%, fees/yr   607 | profit +7.8%, mean cash -15%
+  slow  24-26 today  3,572/yr, day  73 (slow 177), own cash  158 /   632, mean   247, year 1  2,958, red  4.8%, fees/yr   495
+             new    4,020/yr, day  64 (slow 147), own cash  158 /   474, mean   194, year 1  3,495, red  1.8%, fees/yr   438 | profit +12.6%, mean cash -21%
+  quick 16-23 today  3,565/yr, day  73 (slow 190), own cash  237 /   869, mean   322, year 1  3,004, red  8.0%, fees/yr   693
+             new    3,839/yr, day  65 (slow 170), own cash  237 /   790, mean   281, year 1  3,322, red  6.5%, fees/yr   657 | profit +7.7%, mean cash -13%
+  quick 24-26 today  4,137/yr, day  66 (slow 161), own cash  158 /   623, mean   235, year 1  3,511, red  2.7%, fees/yr   513
+             new    4,535/yr, day  58 (slow 137), own cash  158 /   474, mean   197, year 1  3,940, red  1.7%, fees/yr   472 | profit +9.6%, mean cash -16%
+RESULT AIFO 2-Step 10K: PASS
+CMC Direct 10K ((0.02, 0.02, 0.02, 0.02, 0.0, 0.0, 0.0, 0.015),)
+  slow  16-23 today  2,474/yr, day  39 (slow 109), own cash  690 / 2,706, mean   944, year 1  2,046, red 18.5%, fees/yr 2,673
+             new    2,861/yr, day  37 (slow 101), own cash  596 / 2,169, mean   775, year 1  2,520, red 13.8%, fees/yr 2,490 | profit +15.6%, mean cash -18%
+  slow  24-26 today  2,941/yr, day  39 (slow 115), own cash  447 / 1,788, mean   672, year 1  2,537, red 11.1%, fees/yr 2,055
+             new    3,263/yr, day  37 (slow  98), own cash  447 / 1,415, mean   554, year 1  2,884, red  6.7%, fees/yr 1,914 | profit +11.0%, mean cash -18%
+  quick 16-23 today  2,486/yr, day  37 (slow 107), own cash  690 / 2,706, mean   944, year 1  2,086, red 18.2%, fees/yr 2,673
+             new    2,873/yr, day  35 (slow  99), own cash  596 / 2,169, mean   775, year 1  2,578, red 13.6%, fees/yr 2,490 | profit +15.6%, mean cash -18%
+  quick 24-26 today  2,948/yr, day  37 (slow 113), own cash  447 / 1,788, mean   672, year 1  2,576, red 10.6%, fees/yr 2,055
+             new    3,271/yr, day  35 (slow  94), own cash  447 / 1,415, mean   554, year 1  2,913, red  6.4%, fees/yr 1,914 | profit +10.9%, mean cash -18%
+RESULT CMC Direct 10K: PASS
+Audacity Ability One 10K ((0.0175, 0.0175, 0.0175, 0.0175, 0.0, 0.0, 0.0, 0.0175),)
+  slow  16-23 today  1,672/yr, day 205 (slow 610), own cash  553 / 2,133, mean   748, year 1    709, red 29.5%, fees/yr   661
+             new    1,820/yr, day 199 (slow 561), own cash  474 / 1,738, mean   611, year 1    861, red 24.9%, fees/yr   577 | profit +8.8%, mean cash -18%
+  slow  24-26 today  2,389/yr, day 168 (slow 472), own cash  395 / 1,580, mean   576, year 1  1,720, red 19.8%, fees/yr   514
+             new    2,439/yr, day 184 (slow 511), own cash  395 / 1,343, mean   506, year 1  1,743, red 20.1%, fees/yr   424 | profit +2.1%, mean cash -12%
+  quick 16-23 today  1,794/yr, day 196 (slow 585), own cash  553 / 2,133, mean   747, year 1    764, red 28.0%, fees/yr   667
+             new    1,936/yr, day 198 (slow 564), own cash  474 / 1,817, mean   632, year 1    907, red 24.4%, fees/yr   585 | profit +7.9%, mean cash -15%
+  quick 24-26 today  2,342/yr, day 169 (slow 478), own cash  474 / 1,659, mean   608, year 1  1,654, red 21.7%, fees/yr   542
+             new    2,374/yr, day 184 (slow 508), own cash  395 / 1,444, mean   536, year 1  1,639, red 21.3%, fees/yr   450 | profit +1.4%, mean cash -12%
+RESULT Audacity Ability One 10K: FAIL: slow 66 24-26 days; slow 66 24-26 slow case; slow 66 24-26 red; slow full 24-26 profit; quick 66 16-23 days; quick 66 24-26 days; quick 66 24-26 slow case; quick 66 24-26 year 1; quick full 24-26 profit

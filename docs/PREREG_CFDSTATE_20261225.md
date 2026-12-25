@@ -9,3 +9,8 @@ Known at the decision: closed balance, the six opening minutes.
 **Stage 2** (seeds 925-936, both markets, slow and quick; 57%, and full / bad stops for profit -1%): PASS = nothing worse as above (typical and 95% own cash, zero tolerance; days not higher; profit not lower), and mean own cash lower in every cell. No follow-up on a failure.
 
 **Fit (2016-23 only, `cfdstate_fit`), noted before stage 1:** little room at FundingPips (its 2% daily limit already binds), clear room at AIFO, CMC, Audacity, FTMO (fewer fees and fewer mornings), some at the two-phase firms (mostly: no messy mornings in phase 2). The fit is repeated with ten day prices (0.01 to 0.08) to give stage 1 enough arms. WSFunded is held at 2.4% as today. BrightFunded's terms ask for "normal, steady position sizes": arms there are marked **risk**.
+
+**Stage 1:** picks at FTMO, AIFO, CMC, Audacity; no arm at the other seven. **Stage 2:** FTMO, AIFO and CMC **PASS** every cell (profit +8 to +16%, mean own cash -13 to -25%, 2 to 15 days faster); Audacity **FAIL** (slower in 2024-26).
+
+## Amendment 1 (written before running): the seven accounts without an arm
+At WSFunded, BrightFunded and FundingPips some arms lowered the own cash but took 1 to 7 days longer. Second dial that can win days back: the funded risk until the first payout. **Grid:** the ten fitted tables plus no table x first funded risk 0.85 / 1 / 1.2 / 1.4 of today's (FundingPips 1.0 / 1.1 / 1.18, i.e. 1.4 / 1.54 / 1.65%, pause 3% or 2.5%). Limits: a 20% worse stop must stay inside the daily limit; Finotive under 1.65% (2% strike); Blueberry Flex 0.75%; WSFunded 2.4%. Stage 1 as above (seeds 941-944, 2016-23, slow; at least 5% lower mean own cash), then stage 2 as above (seeds 945-956). No further follow-up.
