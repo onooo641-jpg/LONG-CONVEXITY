@@ -5,7 +5,7 @@ Search for articles...
 All Collections
 General FAQ
 General FAQ
-61 articles
+63 articles
 Can Someone Else Pay for My Account by Card?
 Trading Platforms
 What details should I provide during FundedNext Dashboard registration?
@@ -46,6 +46,8 @@ Daily Loss Limit vs. Maximum Loss Limit
 What is “no minimum trading days” in FundedNext?
 What are FundedNext's KYC Compliance and Identity Integrity rules?
 Can Multiple Traders Use the Same Wallet Address?
+How much is the Reward Share in FundedNext?
+How often will I receive my Performance Reward?
 General Trades Query
 How does FundedNext ensure Fairness & Transparency in trading?
 Is there any Age Restriction to joining FundedNext?

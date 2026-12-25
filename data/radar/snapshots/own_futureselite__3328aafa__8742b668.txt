@@ -17,6 +17,7 @@ Identity verification is reviewed every time an account is upgraded. If two or m
 If Veriff can't accept your document, the upgrade waits until you provide one it supports.
 Related Articles
 How FuturesElite works
+Elite checkout options
 Scalping rules
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

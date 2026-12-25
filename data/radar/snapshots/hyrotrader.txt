@@ -29,6 +29,7 @@ Trading rules Trade with confidence
 Scaling plan Discretionary account and split increases
 Trading platforms Supported crypto platforms
 Evaluation How to become funded
+Trading agents Get funded with your AI agent
 Results
 Support Our discord
 Trade with Freedom
@@ -127,7 +128,7 @@ Interview with Trader Joran Funded trader
 Interview with Trader Dan Cheung Funded trader
 35K+ Community Members & Traders
 800+ USDT Perpetual Pairs
-$9M+ Paid to Funded Traders
+$10M+ Paid to Funded Traders
 1.7K+ Funded Traders
 Start Trading with a
 Crypto Prop Trading Firm
@@ -209,18 +210,6 @@ Live
 Trader payouts secured by
 Trade Where You Already Trade
 Use your own Bybit or BloFin demo account, or trade on Hyro with nothing to set up. Live market prices either way.
-No API setup
-HyroTrader's own trading platform, with no exchange account needed. Live Bybit market data with realistic fees and slippage, official TradingView charts, 700+ pairs and leverage up to 100x+, depending on the pair. Your challenge starts instantly.
-Connected By API
-Connect your own Bybit demo account and trade your challenge directly on Bybit. 700+ USDT perpetual pairs, leverage up to 150x on BTC and ETH, lower on most pairs.
-Available on:
-Connected By API
-Connect your own BloFin demo account and trade your challenge directly on BloFin. 80+ USDT-M futures pairs, leverage up to 150x on BTC and ETH.
-Connected By API
-A professional trading terminal running on Bybit market data. We create your API keys for you. Just paste them into Tealstreet and start trading.
-Available on:
-Connected By API
-Trade your challenge in the Tiger.com terminal, running on Bybit market data. We create your API keys for you. Just paste them in and start trading.
 No API setup HyroTrader's own trading platform, with no exchange account needed. Live Bybit market data with realistic fees and slippage, official TradingView charts, 700+ pairs and leverage up to 100x+, depending on the pair. Your challenge starts instantly.
 Connected By API Connect your own Bybit demo account and trade your challenge directly on Bybit. 700+ USDT perpetual pairs, leverage up to 150x on BTC and ETH, lower on most pairs.
 Available on:
@@ -328,7 +317,7 @@ All systems operational
 Company
 Free Instant Demo Account About Hyrotrader Partners Contact Crypto Prop Firm Infrastructure
 Evaluation
-Hyrotrader evaluation Trading platforms Crypto trading rules
+Hyrotrader evaluation Trading platforms Crypto trading rules Prop firm for trading agents
 Documentation
 Blog FAQ Privacy policy Terms and conditions Affiliate terms and conditions Knowledge Base
 All trading on HyroTrader takes place on simulated (demo) accounts that run on real exchange market data. There is no real-capital stage at any point. HyroTrader is not a broker, does not accept deposits for trading, and does not provide investment services, investment advice or portfolio management. Where you connect your own Bybit or BloFin demo account, that account is yours; the simulated balance HyroTrader allocates to a challenge or funded account is not, and a payout is a contractual share of simulated trading performance. Where you trade through a third-party exchange or terminal, you must meet that provider's own terms and eligibility rules and comply with the law of your country. The Tealstreet and Tiger terminals are not available to traders in the United States or in countries where Bybit is restricted, and you must not use a VPN or any other means to get around that. The evaluation is a genuine test of risk management, and many traders do not pass. HyroTrader's revenue comes from challenge fees. Trading financial markets carries high risk. Nothing on this site is a recommendation to trade, and it is not directed at residents of any jurisdiction where that would be contrary to local law. HyroTrader is operated by HYRO TECHNOLOGIES FZ-LLC, Company No. FDBC5283, RAKEZ, Ras Al Khaimah, United Arab Emirates. Funded accounts are provided by HYROTRADER TECHNOLOGIES LTD, Company No. 2166693, Intershore Chambers, Road Town, Tortola, British Virgin Islands. For customers in the European Economic Area and the United Kingdom, card payments are handled by Hyro Finance, j. s. a., IČO 55072275, Bratislava, Slovak Republic.

@@ -1,0 +1,276 @@
+Prop Firm for Trading Agents | Trade with Claude | HyroTrader
+Crypto Stocks Commodities Indices Join Discord Sign in
+Get Funded
+Support Our discord
+How to start Learn the process
+Start Challenge Begin evaluation
+Free trial Try risk-free
+Trading rules Trade with confidence
+Scaling plan Discretionary account and split increases
+Trading platforms Supported crypto platforms
+Evaluation How to become funded
+Trading agents Get funded with your AI agent
+Results
+Support Our discord
+Trade with Freedom
+Get Started
+Testimonials Trader success stories
+Transparency Payouts you can verify
+Academy
+Academy Master crypto trading
+Discord Join our community
+Partners FAQ Blog About
+About Us Our mission & vision
+Support Get instant help
+Free trial Get Funded
+Results
+Academy
+Partners FAQ Blog About
+Join Discord Sign in
+New Claude Code integration
+The Prop Firm for Trading Agents
+One token connects Claude Code to your HyroTrader challenge. Claude reads the rules, tracks your drawdown, and executes your instructions live.
+Start a challenge
+Connect Claude
+9:41
+50K challenge check-in
+How much room do I have left today on my 50K challenge?
+Checking your Hyro account…
+Hyro › get_stage_metrics Running
+Today on your 50K challenge
+Daily loss 612 / 2,500 USDT
+Max drawdown 1,840 / 5,000 USDT
+Profit target 2,950 / 4,000 USDT
+You have 1,888 USDT of daily loss left and no violations. At 0.5% risk per trade (250 USDT), that's about seven full stop-outs before you'd hit today's limit.
+Long BTC, risk 0.5%, stop under 94,200, target 98,400.
+Sizing the position…
+Hyro › preview_order Running
+Hyro › place_order Running
+Buy 0.12 BTCUSDT Market TP 98,400 SL 94,200 Risk 250 USDT
+Filled. Your stop is in place, and this trade risks about 13% of today's remaining loss budget.
+Hyro
+Illustrative session · example values
+17 tools Read, trade and market data over MCP
+800+ markets USDT perpetuals, incl. tokenized stocks and metals
+30 to 365 days Token expiry you choose
+Same rules Claude's trades count like your own
+What Is a Prop Firm for Trading Agents?
+A prop firm for trading agents lets an AI agent work on your funded-trader challenge for you. You set the strategy and the limits. The agent reads your account, sizes positions inside your rules and places the orders.
+HyroTrader connects your challenge on the Hyro platform to Claude through the Model Context Protocol (MCP), the open standard Claude uses to talk to external tools. Create an agent token in your account, paste it into Claude Code or Claude Desktop, and Claude can see your challenge the way you do.
+Our rules allow trading bots and AI agents, as long as the strategy is your own. Nothing about the evaluation changes: trades Claude places count against your rules exactly like trades you place yourself, so passing still means proving a profitable, disciplined strategy.
+Your challenge inside Claude Code
+Everything you check in the dashboard and do in the terminal, available to Claude in plain language.
+Run Your Strategy
+Market or limit orders with take-profit and stop-loss. Claude previews the fill, slippage and fees first, then places the order.
+preview_order
+place_order
+IF 1h closes above 96,000 Signal · get_klines
+% Risk 1% of balance Size · 0.42 BTC
+↗︎ Long, stop below swing Order · preview_order → place_order
+Know Your Rule Budget
+Daily loss used, drawdown used and profit-target progress, so Claude can size each order inside the room you have left today.
+get_stage_metrics
+6h 12m to reset
+Daily budget left 1,840   USDT Refills to 2,500   USDT at 00:00 UTC.
+Read Your Challenge
+List your challenges, see the current stage, balance, rules and status. Ask "where do I stand?" and get a straight answer.
+list_challenges
+get_challenge
+Challenge · 10k 9,640 USDT
+Verification · 50k 52,950 USDT
+Funded · 100k 104,210 USDT
+Manage Open Risk
+See open positions, move stops, close a position, cancel one order or all of them. Ask "move my BTC stop to breakeven" and it is done.
+list_positions
+set_trading_stop
+close_position
+cancel_all_orders
+94,200 SL 94,200 SL → BE 96,100 > Move my BTC stop to breakeven
+Read The Market
+Candles, tickers and instrument specs from live Bybit market data, the same feed the Hyro platform prices your orders on.
+get_klines
+get_tickers
+get_instruments
+SAMPLE BTCUSDT · 1h 96,412 +2.84%
+Review Every Trade
+Pull your closed trades and let Claude find the pattern: which setups pay, which sessions cost you, where the stops were too tight.
+get_stage_trades
+Pays Costs you
+Bring your strategy, Claude runs it
+Describe your entry, size and exit rules once. Claude checks your remaining daily-loss budget, previews the fill, places the order with TP/SL and reports back. Every step is shown in chat.
+Check The Budget
+Claude reads daily loss, drawdown and target progress with get_stage_metrics. The Hyro tools tell it to do this before sizing any order.
+get_stage_metrics
+get_stage_metrics before every order
+{
+"daily_loss_left" : 1840 ,
+"drawdown_used" : 1120 ,
+"target_progress" : 0.62 ,
+"trading_days" : [4, 10],
+"can_trade" : true
+}
+Size Inside The Rules
+Position size comes from your risk per trade and the room left today, never from a guess.
+Daily loss room 1,840   USDT
+Risk per trade 500   USDT
+Stop distance 1.75%
+0.42 BTC sized
+Preview The Order
+Estimated fill, slippage, fees and margin come back with preview_order so you see the cost first.
+preview_order
+preview_order Not sent
+0.42 BTC Market buy
+Est. fill 68,241   USDT
+Slippage 0.02%
+Fees 15.76   USDT
+Margin · 10× 2,866   USDT
+You see the cost before anything reaches the market
+Place With Protection
+TP and SL attached. Stops stay on after you close the chat.
+preview_order
+Chat closed
+BTCUSDT · Long +84   USDT
+Take profit 70,629 Active
+Stop loss 67,047 Active
+Report Back
+What filled and how much of today's budget it uses.
+Filled 0.42 BTC Avg 68,244   USDT · fees 15.76   USDT · TP/SL on
+now
+Budget updated 500   USDT at risk · 1,340   USDT left if stopped
+now
+Fill, fees, and what's left, in two lines.
+Connect Claude in 3 steps
+No code to write. One token from your account is all Claude needs.
+Agent token Shown once
+h y r o _ p a t _ 7 K q 2 • • • • v X 9 m
+Read Trade Withdraw
+Create an agent token
+Settings, Agent tokens. Turn on Trade if Claude should place orders. Confirm with password and 2FA
+Claude
+Hyro MCP
+Connected · 17 tools
+Add Hyro to Claude
+Claude Code: Run one command in your terminal. Claude Desktop: Paste into Settings, Developer, Edit Config. Needs Node.js installed.
+Claude read 2 challenges
+Claude checked open positions
+Claude proposed a change
+Close 50% · ETHUSDT +$286 Waiting for your approval
+Ask Claude
+Restart Claude completely and start with a question.
+Built So an Agent Plays by Your Rules
+You decide what Claude can touch and for how long, and you can cut it off in one click.
+Read by default, Trade by choice
+Placing orders needs the Trader’s permission, which you switch on yourself.
+Trade enabled Switched on by you · just now
+Password and 2FA to create one
+And we email you whenever a new token is created.
+New agent token created Not you? Revoke it.
+Expires on schedule
+30, 90, 180 or 365 days. An expired token stops working on its own
+Token Today Off 0 30d 90d
+Revoke instantly
+Any agent using it loses access immediately. Your Hyro Terminal session is not affected.
+Agent token hyro_pat_••••7f2a REVOKED
+Same rules as you
+Rules are enforced on our servers, not by the agent.
+You
+Daily loss 2,500   USDT Drawdown 5,000   USDT Leverage 100×
+= Claude
+Daily loss 2,500   USDT Drawdown 5,000   USDT Leverage 100×
+No access to money or identity
+No payouts, purchases or settings changes. Never sees name, email or KYC.
+Hidden from agents
+Email
+KYC
+Wallet
+What Claude receives: null
+The future of agentic trading
+The next funded trader writes the strategy and lets an agent hold the discipline.
+Discipline becomes a setting
+An agent told to check the drawdown budget before every order does not get tilted, tired or hopeful.
+Rules become the interface
+For an agent, prop firm rules are live numbers it can query, so the strategy adapts to the room left today.
+The trader becomes the strategist
+Your edge is still yours. Claude handles the checking, sizing and order entry.
+Who is it for
+AI Trading For Every Kind Of Trader
+Systematic traders
+Write your rules once and let Claude apply them the same way every time.
+Applied the same way 2 trades
+Long Mon
+0.5% SL swing low
+Long Tue
+0.5% SL swing low
+Long Tue
+0.5% SL swing low
+Discretionary traders
+Keep the calls yourself and hand Claude the sizing, stops and daily limit.
+You direct, Claude implements
+Developers
+Claude Code puts your challenge next to you code and your backtests.
+backtest.py
+def entry (bar):
+if bar.close > ema(200):
+return long(risk= 0.005 )
+trades = run( "BTCUSDT" , "4h" )
+Frequently Asked Questions
+Everything traders ask before they connect an AI agent to a challenge.
+Rules and eligibility
+What is a prop firm for trading agents?
+A prop firm for trading agents lets an AI agent work on your funded-trader challenge for you. At HyroTrader you connect Claude to your challenge with a personal agent token. Claude can read your rules and results, run your strategy and manage open risk, and its trades are evaluated by the same rules as trades you place yourself.
+Are AI agents and trading bots allowed on HyroTrader challenges?
+Yes, as long as the strategy is your own. You can automate it with a bot, a script or an AI agent, and we issue agent tokens for exactly that.
+What is not allowed is running someone else's strategy: ready-made or purchased systems, copy trading, account mirroring and third-party signal services. Mass or ultra-high-speed order entry that exploits the simulation is also prohibited. Automation does not relax any other rule.
+Who is responsible for the trades Claude places?
+You are. Every order placed with your token counts as your order, including the consequences of a mistake or malfunction. Trades Claude places count against your daily drawdown, maximum loss and every other rule exactly like trades you place yourself.
+Which challenges can I connect to Claude?
+Trading through Claude works on challenges on the Hyro platform, in both the evaluation and the funded stage. Challenges on Bybit, BloFin or other trading terminals cannot be traded through Claude.
+What happens if my challenge is halted?
+Claude can still reduce risk: close positions, cancel orders and tighten stops. It cannot open new exposure on a halted challenge.
+Setup
+Which AI apps can I connect?
+Claude Code and Claude Desktop, plus other AI apps that support MCP (Model Context Protocol) servers with an authorization header, such as Cursor. Claude on the web and the Claude mobile apps are not supported yet.
+Do I need a paid Claude plan?
+Claude Code requires a paid Claude plan (Pro, Max, Team or Enterprise) or an Anthropic Console account. Your Claude plan is billed by Anthropic, not by HyroTrader.
+How do I create an agent token?
+Turn on two-factor authentication in your HyroTrader account first. Then go to Settings, Agent tokens and select Create token. Give it a name, choose an expiry, turn on Trade if you want Claude to place orders, and confirm with your password and 2FA code.
+The token is shown only once, so copy it straight away. Copy Claude config gives you a ready-made setup to paste into Claude.
+Do I need to know how to code?
+No. You talk to Claude in plain language. Setup is one command in Claude Code, or one config paste in Claude Desktop, which also needs Node.js installed.
+Does one token work for all my challenges?
+Yes. A token belongs to your account and can see all of your challenges. You can also create separate tokens for different apps, so each one can be revoked on its own.
+Security and access
+What is the difference between Read and Trade access?
+Every token has Read access: it can view your challenges, rules, progress and closed trades. Trade access is optional and lets Claude place and manage orders, see open positions and read market data. You choose when you create the token.
+What can Claude see about me?
+Only your challenges and trading data. A token never sees your name, email address, KYC documents or payout details.
+Can Claude withdraw money or buy challenges?
+No. Agent tokens cannot request payouts, make purchases or change account settings, even with Trade access turned on.
+How do I revoke access, and how long does a token last?
+Open Settings, Agent tokens and revoke the token. Any agent using it loses access immediately, while your own Hyro Terminal session keeps working. Tokens also expire on their own after the 30, 90, 180 or 365 days you chose.
+Keep your token private: anyone who has it can access your challenge. If you think it has leaked, revoke it and create a new one.
+Trading with Claude
+Can Claude trade without me asking?
+HyroTrader never trades on its own. Claude uses the Hyro tools only when your Claude session calls them, and Claude Code asks for your permission before using a tool unless you have allowed it. Orders, take-profits and stop-losses you have already placed stay active on your account after you close the chat.
+Is real money at risk when Claude trades?
+No. Challenge accounts are demo accounts. On the Hyro platform your orders are filled by our simulation engine, priced from live Bybit market data with realistic fees and slippage. The trading is simulated; the payouts are real.
+What can Claude trade?
+Everything available on the Hyro platform: 800+ USDT perpetual pairs priced with live Bybit market data, including tokenized stocks and metals. Claude can place market and limit orders with take-profit and stop-loss.
+Will I see Claude's trades in Hyro Terminal?
+Yes. Claude trades the same challenge account you see in Hyro Terminal and your dashboard, so its orders and positions show up there live.
+Are there usage limits?
+Yes. Agent requests are rate-limited per token to keep the platform stable for everyone. If a limit is reached, wait a moment and ask Claude to try again.
+Give Your Strategy an Agent
+Start a crypto prop firm challenge, create your token and let Claude trade it by your rules.
+Start a Challenge Connect Claude
+Backed by the community
+All systems operational
+Company
+Free Instant Demo Account About Hyrotrader Partners Contact Crypto Prop Firm Infrastructure
+Evaluation
+Hyrotrader evaluation Trading platforms Crypto trading rules Prop firm for trading agents
+Documentation
+Blog FAQ Privacy policy Terms and conditions Affiliate terms and conditions Knowledge Base
+All trading on HyroTrader takes place on simulated (demo) accounts that run on real exchange market data. There is no real-capital stage at any point. HyroTrader is not a broker, does not accept deposits for trading, and does not provide investment services, investment advice or portfolio management. Where you connect your own Bybit or BloFin demo account, that account is yours; the simulated balance HyroTrader allocates to a challenge or funded account is not, and a payout is a contractual share of simulated trading performance. Where you trade through a third-party exchange or terminal, you must meet that provider's own terms and eligibility rules and comply with the law of your country. The Tealstreet and Tiger terminals are not available to traders in the United States or in countries where Bybit is restricted, and you must not use a VPN or any other means to get around that. The evaluation is a genuine test of risk management, and many traders do not pass. HyroTrader's revenue comes from challenge fees. Trading financial markets carries high risk. Nothing on this site is a recommendation to trade, and it is not directed at residents of any jurisdiction where that would be contrary to local law. HyroTrader is operated by HYRO TECHNOLOGIES FZ-LLC, Company No. FDBC5283, RAKEZ, Ras Al Khaimah, United Arab Emirates. Funded accounts are provided by HYROTRADER TECHNOLOGIES LTD, Company No. 2166693, Intershore Chambers, Road Town, Tortola, British Virgin Islands. For customers in the European Economic Area and the United Kingdom, card payments are handled by Hyro Finance, j. s. a., IČO 55072275, Bratislava, Slovak Republic.
+HYRO TECHNOLOGIES FZ-LLC © 2026
+Cookie settings

@@ -7,7 +7,7 @@ General Rules
 Path to Trading Live
 Path to Trading Live
 How you move from a sim funded account to Pre-Live and Live trading: the transition, live account parameters, scaling, payout policy, and FAQ.
-October 1, 2026
+Updated today
 Table of contents
 The following outlines your path to becoming a live trader at Top One Futures without any need to risk your own personal funds: a clear path to live , daily payouts , no maximum withdrawal limits , the consistency rule removed , and the ability to scale up to 5 live accounts .
 Transitioning to Pre-Live / Live
@@ -162,38 +162,48 @@ Scaling
 Up to 5 accounts
 Breach policy
 Should the trader breach their Pre-Live or Live account, there is a mandatory 3-week cooling off period before new sim accounts are available to be purchased, and the trader may purchase and trade one sim funded account at a time.
-Frequently asked questions
-How many payouts do I need before I can go live?
-For most accounts, you need 3 successful payouts. Elite Daily accounts are the exception and require 5 successful payouts. In some cases a trader may be transitioned to a Live Account sooner, but the numbers above are the standard requirement.
-If I get selected to move to live, can I choose to stay in Sim Funding?
-No. If you are selected to move to live, your options are to begin trading live or to close your Sim Funded account. You may not voluntarily close your live account and move back to Sim. Sim trading should be seen as a gateway to trading live, having your consistency rule removed, receiving unlimited payouts, and scaling your capital. Any attempts to intentionally breach accounts to remain in Sim is strictly prohibited and may result in having trading privileges revoked.
-What are the benefits of trading a Live account versus Sim?
-If you are selected to move to trading live, you have the ability to earn an unlimited income with no withdrawal limits as a professional trader. Not only will your consistency rule be removed, you will have the ability to withdraw profits every 24 hours.
-How long does it take to receive my live account?
-Once you have been approved to move to live, your live account will be set up with the broker in 2 to 3 weeks.
+FAQ: Moving to Pre-Live / Live
+How many payouts do I need before I can move to Pre-Live / Live?
+For most accounts, you need 3 successful payouts. Elite Daily accounts are the exception and require 5 successful payouts. Most traders move to Pre-Live first. In some cases a trader may be moved sooner, but the numbers above are the standard requirement.
+How long does the review take?
+Once you are selected, our risk team reviews your account before you move to Pre-Live. This usually takes a few days. During the review, trading on your sim funded accounts is paused.
+If I'm selected for Pre-Live or Live, can I stay in Sim Funding?
+No. If you're selected, your options are to move to Pre-Live / Live or to close your Sim Funded account. You can't voluntarily close your Pre-Live or Live account and move back to Sim. Sim trading should be seen as a gateway to Pre-Live and Live, with the consistency rule removed, daily payouts and the chance to scale your capital. Any attempt to intentionally breach accounts to stay in Sim is strictly prohibited and may result in having trading privileges revoked.
+What will happen to my Sim Funded accounts when I move to Pre-Live or Live?
+If you have an active Sim Funded account when you move to Pre-Live or Live, that account will be closed.
+When I finish Pre-Live, do I have to go live?
+No. At the end of Pre-Live you choose:
+Go Live with our broker partner, or
+Take a one-off cash payment instead : $500 for a $25K, $1,000 for a $50K, $1,500 for a $100K, $2,000 for a $150K account.
+If you take the cash, your Pre-Live account closes and there's a 3-week break. After that you can trade one sim funded account. Once you get a payout on it, you move to Pre-Live again and can earn your way back to Live, with the same choice.
+FAQ: Pre-Live and Live accounts
+What are the benefits of Pre-Live and Live versus Sim?
+From Pre-Live, the consistency rule is removed and you can request a payout every 24 hours. Once you're fully Live, there are no withdrawal limits.
 What is the minimum withdrawal?
-The minimum withdrawal amount is $200.
+The minimum withdrawal on Pre-Live and Live accounts is $200.
 Can I withdraw from my starting balance?
 No. Withdrawals are available from profits created on top of your starting balance. Example: on a live account, you will start with a $0 balance. You must have a positive balance in order to withdraw.
-Can I purchase or continue to trade an Evaluation account or Sim Funded account if I am trading in a live account?
+Can I buy or trade an Evaluation or Sim Funded account while I am in Pre-Live / Live?
 No, once you are trading live, you may not purchase additional accounts unless you are in the Pre-Live stage. If you are in the Pre-Live stage, you may purchase and trade on one Evaluation account. However, you will not be eligible for payouts on that Evaluation account, and you will not be able to upgrade to a SIM Funded account while in Pre-Live.
-What will happen to my Sim Funded accounts when I am in a live account?
-If you have an active account when you transition to a Live Account, that account will be closed.
-What if I lose my live account?
+What if I lose my Pre-Live or Live account?
 Should you lose your Live Account, the risk management team will determine the appropriate next steps for the trader, based on their trading activities across all accounts associated with their profile.
+FAQ: Live accounts only
+These answers apply to real Live accounts with our broker partner, not to Pre-Live.
+How long does it take to open a Live account?
+Up to 14 working days from the day we have all your documents.
 What are the costs in the Live account?
-There are no account or platform costs in live, but as a live trader, you are responsible for the professional market data. You will need to subscribe to receive Professional Data Subscription(s). Top One Futures does not make a profit on these data fees. Our trading platform charges us these fees that are passed along to you as the trader.
-Exchange
-Monthly fee
-CME Exchange
-$140/mo
-NYMEX Exchange
-$140/mo
-COMEX Exchange
-$140/mo
-CBOT Exchange
-$140/mo
-Most traders choose one exchange, but you may subscribe to multiple. Note: this is only available for Live Accounts, we do not offer professional or Level 2 data on SIM Accounts.
+There are no account or platform costs in Live. You only pay for the market data. Top One Futures does not make a profit on these data fees.
+CME with Level 2 is required and costs $175 a month. We pay the first month, so your account starts at $0. We take that $175 back once, from your share of your first payout on that account. If the account closes before a payout, you don't owe it.
+From the second month, the $175 is taken from your account balance on the last business day of the month before.
+COMEX, NYMEX and CBOT are optional and cost $150 a month each, taken from your balance from the first month.
+Fees taken from your balance count towards your drawdown. Fees are for full months, even if your account opens or closes partway through.
+Level 2 data is only available on Live accounts, not on sim accounts.
+Which platforms can I use?
+New Live accounts run on Rithmic. You can use any platform on Rithmic's supported list ( rithmic.com/platforms ), except NinjaTrader. If you already have a Live account on NinjaTrader, nothing changes for now. We'll contact you before any move.
+How does the drawdown work on a Live account?
+The End of Day trailing drawdown still applies to your Live account, just like on your funded account. Your drawdown level moves up as your balance grows, until it locks at your starting balance + $100. Always leave more than that level in the account. Once your level has locked at +$100, that means more than $100 must stay in.
+Can I open a Live account from any country?
+Our broker partner can't open accounts for people living in some countries. We check this before your account is opened and will tell you if it affects you.
 Am I trading real capital once I go live? Yes, Top One Futures does provide access to real capital, but most traders will first be placed in a pre-live trading environment that mirrors their Sim Funded account conditions. This stage is designed to validate consistent, disciplined performance.
 Related articles
 Top One Futures Account Comparison: Elite vs. Instant vs. S2F Sim Pro vs. Ignite
@@ -203,9 +213,9 @@ What is the Maximum Number of Accounts I Can Trade?
 Related Articles
 Maximum Payout Until Live Explained
 Overview of the Instant Sim Funded Program
-🏆 Elite Sim Funded Account: Payout Requirements
 📈 Instant Sim Funded Account: Payout Requirements
-Elite ACCESS Static - Payout Requirements
+Top One Futures Account Comparison: Elite vs. Instant vs. Ignite accounts
+Elite ACCESS Static Accounts - Overview
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 We run on Intercom

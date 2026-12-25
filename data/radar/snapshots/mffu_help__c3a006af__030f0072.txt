@@ -7,7 +7,7 @@ Live Accounts
 Comprehensive FAQ - Live Accounts at MyFunded Futures
 Comprehensive FAQ - Live Accounts at MyFunded Futures
 A comprehensive FAQ covering all aspects of managing and understanding traders' live accounts.
-Updated this week
+Updated over 3 weeks ago
 Table of contents
 FAQ Document
 Microscalping Rule
@@ -125,9 +125,9 @@ Q. What if my dashboard is not updating and I need a payout?
 You can request manual payouts by contacting support if your dashboard is not updating or you encounter issues.
 Related Articles
 Understanding Live Funded Account at MyFunded Futures
-Legacy Pro Plan Sim-Funded and Live Account Highlights
-Builder Plan 50k - A Comprehensive Guide
 Flex Plan - $50,000 / A Comprehensive Guide
 Rapid EOD with DLL - A Detailed Look
+Blue Row Desk - Comprehensive FAQ
+Eval to Live (2StepLive and 1StepLive) - Comprehensive FAQ
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

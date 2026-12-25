@@ -1,4 +1,4 @@
-Traders Launch Prop Firm | Prop Firm Match
+Traders Launch Prop Firm | 30% OFF | Prop Firm Match
 LIVE
 LIVE Futures Trading
 New York Session
@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Tr
 Traders Launch
-3628
+3643
 CEO
 Max Thomas
 Country
@@ -67,7 +67,7 @@ Years in Operation
 4
 Tr
 Traders Launch
-3628
+3643
 United States
 Set as Favorite
 CEO
@@ -91,7 +91,25 @@ total reviews
 0
 1
 0
-Overview Challenges 27 Reviews 75 Offers 0 Announcements 2 Payouts New Discussions 0
+Tr
+Traders Launch
+4.8 75
+MATCH
+New Offer
+30% OFF
+Tr
+Traders Launch
+4.8 75
+30% off all evaluations
+CODE MATCH Copied to clipboard
+Tr
+Traders Launch
+4.8 75
+New Offer
+30% OFF
+30% off all evaluations
+CODE MATCH Copied to clipboard
+Overview Challenges 27 Reviews 75 Offers 1 Announcements 2 Payouts New Discussions 0
 Traders Launch - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 Traders Launch Firm AI Summary
@@ -187,13 +205,20 @@ Challenges
 Traders Launch - Rapid - 80% Profit Split - 1-Step 25K $111.25
 Traders Launch - Rapid 25K - 90% Split - 1-Step 25K $136.25
 Traders Launch - Rapid 25K - 60% Split - 1-Step 25K $73.75
-Traders Launch - TL Drop #2 - 90% Profit Split - 1-Step 25K $119.00
-Traders Launch - TL Drop #2 - 80% Profit Split - 1-Step 25K $99.00
-Traders Launch - TL Drop #2 - 60% Profit Split - 1-Step 25K $79.00
-Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 100K $679.00
-Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 50K $339.00
-Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 25K $169.00
-Traders Launch - Futures Evaluation - Static - 80% Profit Split - 1-Step 100K $599.00
+Traders Launch - TL Drop #2 - 90% Profit Split - 1-Step 25K $83.30
+$119.00
+Traders Launch - TL Drop #2 - 80% Profit Split - 1-Step 25K $69.30
+$99.00
+Traders Launch - TL Drop #2 - 60% Profit Split - 1-Step 25K $55.30
+$79.00
+Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 100K $475.30
+$679.00
+Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 50K $237.30
+$339.00
+Traders Launch - Futures Evaluation - Static - 90% Profit Split - 1-Step 25K $118.30
+$169.00
+Traders Launch - Futures Evaluation - Static - 80% Profit Split - 1-Step 100K $419.30
+$599.00
 Payout Policy
 Premium EOD and Legacy NYC:
 After passing, complete the buffer stage, KYC and contract signing, then trade a payout-eligible SimFunded account.

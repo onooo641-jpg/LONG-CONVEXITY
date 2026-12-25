@@ -169,7 +169,7 @@ This same structure applies to each Reward Cycle.
 Example: On a 50K Static account, the Reward Cycle 1 maximum is $1,250. You can withdraw from $100 up to $1,250. If you qualify for Reward Cycle 2 after withdrawing $1,000, the remaining $250 is forfeited. In Reward Cycle 2, your new reward maximum applies with the same rules.
 LIVE ELITE Transition
 ETF may transition traders from their Elite Sim-Funded account to a LIVE ELITE account at our discretion — this can happen before, during, or after a reward request.
-For full details on eligibility, transition criteria, starting balances, onboarding, withdrawals, risk parameters, market data fees, contract limits, supported platforms, and the 34 CME Rules requirement, see LIVE ELITE Program Information .
+For full details on eligibility, transition criteria, starting balances, onboarding, withdrawals, risk parameters, market data fees, contract limits, supported platforms, and the CME Group course requirement, see LIVE ELITE Program Information .
 Static Accounts bought before September 17, 2025, will continue under the previous reward/LIVE ELITE policies.
 Legacy Static Reward Structure
 Funding Amount

@@ -89,7 +89,7 @@ The $500 drawdown is the loss limit on the evaluation. Open losses count, so tou
 View Fast Track details
 Resets
 No resets
-A failed Fast Track evaluation cannot be reset. To try again, you buy a new one. Reward points can go toward it.
+A failed Fast Track evaluation cannot be reset. To try again, you buy a new one.
 Funded accounts can be reset for a fee.
 View Fast Track details
 Activation
@@ -145,7 +145,7 @@ Yes. You have 45 calendar days from activating your funded account. After that, 
 Is there a daily loss limit on Fast Track?
 No. The $500 drawdown is the loss limit on the evaluation, and open losses count toward it.
 Can I reset a failed Fast Track evaluation?
-No. If you fail, you buy a new evaluation. Reward points can go toward it. Once you are funded, a Fast Track account can be reset for a fee.
+No. If you fail, you buy a new evaluation. Fast Track evaluations can't be reset, but your Elite Sim-Funded account can be reset for a fee.
 Ready to trade
 Pay once. Pass within 10 days.
 Pick End of Day or Static. You pay once, and both include your first funded month.

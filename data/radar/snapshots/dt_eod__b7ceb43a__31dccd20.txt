@@ -59,6 +59,6 @@ Understanding Account Colors in rTrader Pro
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
 Supported Platforms
-How to Request a Payout
+Spark Payouts
 On this page
 When can I start trading?

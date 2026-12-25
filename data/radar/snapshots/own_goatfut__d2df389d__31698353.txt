@@ -196,7 +196,7 @@ Account size Profit buffer Maximum per payout
 Static
 You keep 90% of your profits from your first payout. There is no add-on to buy.
 Payouts are daily, after at least 1 profitable trading day.
-Your first payout is capped by account size, and no request can be more than $5,000. See the Static specifications .
+Every payout is capped by account size, and the most you can withdraw from one Static account in total is $5,000. See the Static specifications .
 What the 90/10 add-on costs
 The add-on costs an extra 20% of the challenge price. The checkout shows the exact amount for your account.
 How the withdrawal allowance works
@@ -204,7 +204,7 @@ Flex and EOD accounts follow a 50% withdrawal allowance structure. Traders may r
 1-Day-Pass (archived) accounts use a 50% payout structure. For each request, 50% of your available profit is paid out and the remaining 50% stays in your account as a profit buffer.
 Instant Classic accounts do not use the 50% withdrawal allowance. Traders should maintain sufficient account balance to remain above their maximum drawdown requirements.
 GOAT Daily accounts do not use the 50% withdrawal allowance. A profit buffer stays in the account and each request is capped by account size, with at least half of every request needing to be profit made since the last payout.
-Updated 14 December 2026
+Updated 24 December 2026
 What are the payout caps and minimum payout amounts?
 A payout cap is the maximum amount you can request during one payout cycle. The cap depends on your account type, account size and, for some plans, how many approved payouts you have already received.
 Minimum payout amount
@@ -257,8 +257,8 @@ At least 50% of the amount requested must be profit made since your last approve
 At least 70% of your closed trades and at least 70% of your net profit since your last payout must come from trades held longer than 1 minute.
 Profit above the maximum stays in the account and supports your equity going into the next request. Requesting a payout does not move or lock your drawdown limit. See how the 24 hour payout cycle works .
 Static funded accounts
-Your first payout is capped by account size, and no single request can be more than $5,000. The minimum request is $100.
-Account size First payout cap Maximum per request
+Every payout is capped by account size, and the most you can withdraw from one Static account in total is $5,000. The minimum request is $100.
+Account size Maximum per payout Maximum total payouts per account
 5K $2,000 $5,000
 10K $2,500 $5,000
 25K $3,500 $5,000
@@ -269,7 +269,7 @@ If your eligible payout exceeds the cap, the maximum you may request is the appl
 You must also meet any winning day, consistency, recurring-payout and KYC requirements that apply to your account type. GOAT Daily has no winning day requirement and no consistency rule on the funded account.
 Processing fee for payouts
 A 3% fee is applied to all payouts to cover payment processing and transaction costs. As a result, the final amount that arrives in your account may be slightly lower than the total shown on your payout certificate.
-Updated 14 December 2026
+Updated 24 December 2026
 In this tab
 How are payouts sent and how long do they take?
 How the 24 hour payout cycle works on GOAT Daily

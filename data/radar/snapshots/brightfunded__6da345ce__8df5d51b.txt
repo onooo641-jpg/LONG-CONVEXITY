@@ -11,7 +11,7 @@ Instant
 How do payouts work on Instant?
 How do payouts work on Instant?
 Five requirements to meet at the same time, with no payout cycle.
-Updated over 3 weeks ago
+Updated today
 Table of contents
 On Instant there is no fixed payout schedule and no payout cycle. You can request a payout whenever you meet all of the requirements below at the same time.
 Payout requirements
@@ -22,13 +22,14 @@ Profit buffer
 Minimum payout
 1% of account size ($1,000 on a $100K account)
 Consistency
-No single day above 15% of your total profit in the cycle. It resets when you request a payout
+No single day above 15% of your total net profit since the account started. It does not reset after a payout
 Profitable days
-5 days with a profit of at least 0.5%
+5 days with a profit of at least 0.5%. Cumulative over the life of the account; they do not reset after a payout
 Win and loss
-Your biggest losing trade is not larger than your biggest winning trade
-Consistency example. If your total profit in the cycle is $5,000, no single day can be more than $750 (15%). When you request a payout, the rule starts again for the next cycle.
-Profitable days example. On a $100K account, a profitable day is a day with a profit of at least $500 (0.5%). You need 5 of them.
+Your biggest losing trade is not larger than your biggest winning trade. Resets after each payout
+Consistency example. The 15% consistency rule is calculated over the lifetime of the account. It counts all net profit made since the account started, including the 3% buffer and any earlier payouts, and does not reset after a payout. For example, if your total net profit since the account started is $10,000, no single day can be more than $1,500 (15%).
+Profitable days example. On a $100K account, a profitable day is a day with a profit of at least $500 (0.5%). You need 5 of them. Profitable days are cumulative over the life of the account and do not reset after a payout.
+Win and loss. Your biggest losing trade cannot be larger than your biggest winning trade. This is checked on closed trades, net of commission and swap, per payout cycle. It resets after each payout, so only trades from the current cycle count.
 Profit split
 Profit split
 Who gets it
@@ -39,6 +40,9 @@ With the 100% Payout Split add-on
 How much do I get?
 Each payout takes everything in your closed balance above the 3% buffer, times your profit split. There is no payout cap and no partial payouts. After the payout, your balance goes back to 103% of your starting balance.
 Example on $100K. Closed balance $110,000, so $7,000 is above the $103,000 buffer. You receive $6,300 at 90% ($7,000 at 100%), and your balance becomes $103,000.
+Max loss after a payout
+The max loss is 5% trailing. It follows the highest closed balance you reach and locks at your starting balance once your highest closed balance reaches 5% above it. Payouts never change the max loss level.
+Example on $100K. The max loss starts at $95,000. If you request your first payout at $104,000 without ever reaching $105,000, the max loss floor stays at $99,000. Once your highest closed balance reaches $105,000, the floor locks permanently at $100,000 and stays there after every payout. For full details, see Instant: account rules .
 How do I request it?
 Make sure you meet all the requirements.
 Close all your open trades and pending orders.
@@ -47,10 +51,10 @@ Choose your payment method and send the request.
 You can be paid in USDC (ERC-20) or by bank transfer in euros. Our finance team processes the payment in a maximum of 1 day. It can take a little longer to show in your wallet or bank.
 GET FUNDED!
 Related Articles
+What is 1-Step Daily?
 How do payouts work on 1-Step Daily?
 What is 2-Step Bright?
 What is Instant?
 Instant: account rules
-How can I request my payout?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

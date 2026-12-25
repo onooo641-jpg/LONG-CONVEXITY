@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-24)
+# Prop-firm automation / country sentences (2026-12-25)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1630,6 +1630,9 @@
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
 
+## Crypto Fund Trader — https://cryptofundtrader.com/
+- AUTO: �a�TÃ�1Hi�6)�?dE@��J��K*��d��������θ�_��Cf8m�`����$��?���Vu�� � t� 4|�J�^�L�#V��j�\���h��^2���``�^#?�b��qЖ�g�Wx�@��R��6��{P�cki$��[Q��a��1{������K~� �%�z�:rz��RO���9U?8�dav��ۉI��pg�v�ժe��d��ƽXg�Eac~�,��ヒr�óD�
+
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -1713,11 +1716,6 @@
 
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
-
-## DayTraders — https://daytraders.com/help/articles/17703978-onyx-platform-faq-rithmic-powered
-- AUTO: Access will restore automatically once maintenance is complete.
-- AUTO: When your connection is unstable, your browser struggles to send command signals to the Rithmic servers.
-- AUTO: Manual Trade Management: If a refresh doesn't resolve the visual lag, we recommend closing the trade manually via the positions tab to avoid unintended losses due to price discrepancies.
 
 ## DayTraders — https://daytraders.com/help/articles/17703981-trade-copier-onyx
 - AUTO: The Trade Copier in Onyx allows you to place trades once and replicate them automatically across multiple accounts using a Lead and Follower model.
@@ -1932,18 +1930,6 @@
 - AUTO: Best Firms for Scalpers
 - AUTO: A trader starts the evaluation scalping ES.
 
-## DayTraders — https://help.daytraders.com/help/articles/17703921-connecting-sierra-chart-to-rithmic
-- AUTO: If the symbol you need is missing from the list, you can manually enter it by looking it up in the Rithmic R|Trader software.
-
-## DayTraders — https://help.daytraders.com/help/articles/17704006-connecting-quantower-to-rithmic
-- AUTO: The download will begin automatically.
-- AUTO: This is critical in case you need to manually exit a position.
-
-## DayTraders — https://help.daytraders.com/help/articles/17704014-connecting-atas-to-rithmic
-- AUTO: Auto-Connect : Enable this if you want the connection to automatically occur when the platform starts.
-- AUTO: Connect/Disconnect : To manually connect or disconnect.
-- AUTO: Order Confirmation After Alerts :
-
 ## E8 Futures — https://help.e8markets.com/en/articles/11769446-daily-drawdown
 - AUTO: Coach Play: Never let your manual risk reach the 4% limit.
 - AUTO: Bear in mind that after the account breaches your loss level, the system will enforce closing the position automatically, which might take a while.
@@ -2141,12 +2127,12 @@
 - AUTO: * These rules are monitored automatically by the system and do not cause account failure.
 
 ## Earn2Trade — https://www.earn2trade.com/terms-and-conditions
-- AUTO: your membership will automatically cancel.
+- AUTO: and your membership will automatically cancel.
 - AUTO: The Gauntlet Mini™ and Trader Career Path® subscriptions automatically
 - AUTO: To prevent automatic renewal, your subscription must be canceled before your renewal date.
 - AUTO: There are no recurring charges or automatic renewals.
 - AUTO: Copy trading is prohibited on Earn2Trade® Evaluations, LiveSim® accounts, and Live accounts.
-- AUTO: Unless expressly agreed otherwise in writing by Earn2Trade®, Complimentary Accounts do not confer any automatic entitlement to funding, compensation, withdrawals or other financial benefits.
+- AUTO: Unless expressly agreed otherwise in writing by E2T, Complimentary Accounts do not confer any automatic entitlement to funding, compensation, withdrawals or other financial benefits.
 
 ## Elite Trader Funding — https://elitetraderfunding.com/
 - AUTO: Bots and algos need our written approval first.
@@ -2206,7 +2192,6 @@
 - COUNTRY: Countries Restricted and Supported
 
 ## Elite Trader Funding — https://elitetraderfunding.com/help/countries-restricted-and-supported
-- AUTO: This section is refreshed automatically every week.
 - AUTO: Automatic Reset on Subscription Renewal
 - COUNTRY: Countries Restricted and Supported | ETF Help
 - COUNTRY: Countries Restricted and Supported
@@ -3300,11 +3285,6 @@
 - AUTO: Is tick scalping legal?
 - COUNTRY: Are any countries restricted on FundedNext CFDs?
 
-## FundedNext Futures — https://fundednext.com/aml-policy
-- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
-- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
-- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
-
 ## FundedNext Futures — https://fundednext.com/cfd-challenge-terms
 - AUTO: Risk Controls; Automatic Restrictions; Platform Integrity
 - AUTO: The Customer acknowledges that risk controls and enforcement measures may be applied automatically, including restricting trading and/or disabling functions when loss limits are reached.
@@ -3570,11 +3550,21 @@
 - AUTO: All available for you EOD: Daily drawdown for scalpers & intraday
 - AUTO: Every trade is journaled automatically.
 - AUTO: Every trade is journaled automatically.
+- AUTO: Every trade is journaled automatically.
 - COUNTRY: Not available in some countries.
 - COUNTRY: Not available in some countries.
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
+## Goat Funded Futures — https://goatfundedfutures.com/blog/futures-prop-firm-rules
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Futures — https://goatfundedfutures.com/blog/prop-futures-trading-explained-how-traders-get-funded
 - AUTO: A high advertised profit split doesn’t automatically mean a better deal.
+- AUTO: However, each firm has its own rules regarding account ownership, copy trading, and account management.
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
+## Goat Funded Futures — https://goatfundedfutures.com/complaints-policy
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Futures — https://goatfundedfutures.com/daily-payout-futures-prop-firm
 - AUTO: Open positions are closed automatically at 15:55 CT.
@@ -3585,8 +3575,7 @@
 - AUTO: Trading futures manually with a repeatable intraday approach.
 - AUTO: Running bots, Expert Advisors, or automated strategies.
 - AUTO: Copy trading between your own accounts is permitted, but copying trades to or from another trader’s account is not allowed.
-- AUTO: Copy trading between your own accounts is permitted, but copying trades to or from another trader’s account is not allowed.
-- AUTO: Copy trading between your own accounts is permitted, but copying trades to or from another trader’s account is not allowed.
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Futures — https://goatfundedfutures.com/privacy-policy
 - AUTO: Device and usage data IP address, approximate location, device and browser identifiers, login history, pages visited, cookie data Collected automatically
@@ -3595,9 +3584,14 @@
 - AUTO: request human review of an automated decision (Section 4).
 - AUTO: We honour Global Privacy Control signals.
 - COUNTRY: Verifying identity, preventing fraud, multi-accounting and abuse, and enforcing restricted-country rules Legal obligation and our legitimate interest in protecting the Services
+- COUNTRY: Other restricted countries are listed in our FAQ.
+
+## Goat Funded Futures — https://goatfundedfutures.com/refund-policy
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Futures — https://goatfundedfutures.com/terms-and-condition
 - AUTO: You agree that these activities may be performed automatically without any further consent, consultation, or approval on your part, and that you are not entitled to any remuneration or revenue associated with the use of the Data by GFF.
+- COUNTRY: Other restricted countries are listed in our FAQ.
 
 ## Goat Funded Futures — https://help.goatfundedfutures.com/1-day-pass.html
 - AUTO: If you bought the 90/10 Profit Share Add-On with your challenge, it carries over automatically.
@@ -3737,8 +3731,6 @@
 - AUTO: You may copy trades between your own Goat Funded Trader accounts, including between evaluation and funded accounts, by hand or with the GOAT Trade Copier in the Trader Dashboard.
 
 ## HyroTrader — https://hyrotrader.com/
-- AUTO: We create your API keys for you.
-- AUTO: We create your API keys for you.
 - AUTO: No API setup HyroTrader's own trading platform, with no exchange account needed.
 - AUTO: Connected By API Connect your own Bybit demo account and trade your challenge directly on Bybit.
 - AUTO: Connected By API Connect your own BloFin demo account and trade your challenge directly on BloFin.
@@ -3872,6 +3864,15 @@
 - AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
 - AUTO: The rules engine that operates the Service evaluates your challenge, and any funded account including a Hyro Instant account, automatically against the parameters published in the Trading Rules for the programme you entered and, for a funded account, in the Funded Trader Agreement.
 - AUTO: A breach of a loss limit, a second breach of the maximum loss per closed trade on a Hyro Instant account, or a breach of another published parameter can therefore end your challenge or funded account automatically, at the moment it occurs and without a person reviewing the decision first.
+- COUNTRY: The Tealstreet and Tiger terminals are not available to traders in the United States or in countries where Bybit is restricted, and you must not use a VPN or any other means to get around that.
+
+## HyroTrader — https://hyrotrader.com/prop-firm-for-trading-agents/
+- AUTO: Our rules allow trading bots and AI agents, as long as the strategy is your own.
+- AUTO: IF 1h closes above 96,000 Signal · get_klines
+- AUTO: Are AI agents and trading bots allowed on HyroTrader challenges?
+- AUTO: You can automate it with a bot, a script or an AI agent, and we issue agent tokens for exactly that.
+- AUTO: What is not allowed is running someone else's strategy: ready-made or purchased systems, copy trading, account mirroring and third-party signal services.
+- AUTO: Automation does not relax any other rule.
 - COUNTRY: The Tealstreet and Tiger terminals are not available to traders in the United States or in countries where Bybit is restricted, and you must not use a VPN or any other means to get around that.
 
 ## HyroTrader — https://hyrotrader.com/pt/evaluations/
@@ -4487,26 +4488,6 @@
 - AUTO: Automated solutions, including tools, software applications, and online systems used to access the Service including advertising accounts can only be used with permission.
 - AUTO: Notices shall be in the form of an email, system message alerts and/or chat notifications.
 
-## Take Profit Trader — https://www.takeprofittrader.com/
-- AUTO: Withdraw your profits with our automated system.
-- AUTO: You can initiate withdrawals from your PRO account on the first day, and the profits will be paid out either through an automated process via Plaid to US bank accounts or via PayPal or Wise, typically within one business day.
-
-## Take Profit Trader — https://www.takeprofittrader.com/privacy-policy
-- AUTO: Online Activity, Cookies and Information Collected by Other Automatic Means
-- AUTO: We, together with the vendors we use, may collect information about your use of our Services by such automated means, including but not limited to cookies, pixels and other similar technologies.
-- AUTO: Cookies and similar technologies can help us automatically identify you when you return to our website.
-- AUTO: When you use the Services, the information we may collect by automated means, include, for example:
-- AUTO: Because there is not yet a consensus on how companies should respond to browser-based do-not-track (“DNT”) mechanisms, we do not respond to web browser-based DNT signals at this time.
-- AUTO: - To respond to inquiries, comments, an customer support requests, and to provide technical notices, updates, security alerts, and other necessary communications
-- AUTO: From time to time, we may contact you via email for the purpose of providing announcements, promotional offers, alerts, confirmations, surveys, and/or other general communication.
-- AUTO: Even if you opt out of receiving such communications, we will continue sending you non-marketing email communications, such as administrative or transaction alerts, or information about changes to our Privacy Policy, when necessary.
-
-## Take Profit Trader — https://www.takeprofittrader.com/terms
-- AUTO: You specifically agree not to access (or attempt to access) any of our Resources through any automated, unethical or unconventional means.
-- AUTO: We implement ongoing monitoring of transactions, with automated systems and predefined thresholds for suspicious activities triggering further investigation.
-- AUTO: We employ transaction monitoring with automated systems, setting thresholds for suspicious transactions and ensuring prompt investigation.
-- AUTO: VII) Traders are fully responsible for the use of any trade copiers or third-party automation tools connected to their TakeProfit Trader accounts.
-
 ## The Futures Desk — https://thefuturesdesk.com/
 - AUTO: ✅ Microscalping + Algos Allowed
 - AUTO: ✅ Microscalping + Algos Allowed
@@ -4556,6 +4537,10 @@
 - AUTO: ·       Using manual or automated software, devices, or processes to "crawl" or "spider" any web pages within the Sites or Services.
 
 ## The Trading Pit — https://support.thetradingpit.com/en/
+- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
+
+## The Trading Pit — https://support.thetradingpit.com/en/articles/835070-trading-device-ip-network-policy
+- AUTO: We may assess it on its own or alongside other signals — such as trading behaviour, execution patterns and account-linkage indicators — when deciding whether a breach has occurred.
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
 ## The Trading Pit — https://support.thetradingpit.com/en/articles/835071-gambling-policy
@@ -4970,10 +4955,6 @@
 
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/835067-refunds-breaches-account-changes
 - AUTO: If an automated or Risk-Team decision affected your account — for example a breach — you can ask for a human to review it.
-- COUNTRY: For a full list of restricted countries for our services please see our FAQs.
-
-## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/835070-trading-device-ip-network-policy
-- AUTO: We may assess it on its own or alongside other signals — such as trading behaviour, execution patterns and account-linkage indicators — when deciding whether a breach has occurred.
 - COUNTRY: For a full list of restricted countries for our services please see our FAQs.
 
 ## The Trading Pit Futures — https://support.thetradingpit.com/en/articles/835083-cfd-prime-swing-how-it-works
@@ -5409,6 +5390,11 @@
 - AUTO: Are Practice Accounts included in Hedging Alerts?
 - AUTO: If a hedging violation is not resolved within the warning window, positions will be automatically liquidated, and accounts flagged.
 
+## Topstep — https://help.topstep.com/en/articles/13747178-live-account-call-up-call-down-process
+- AUTO: Moving to the Live Funded Account® (LFA) isn't automatic — it's earned.
+- AUTO: Moving to the Live Funded Account® (LFA) isn't automatic.
+- AUTO: It is never automatic.
+
 ## Topstep — https://help.topstep.com/en/articles/13747178-live-funded-account-call-up-and-call-down-process
 - AUTO: Moving to the Live Funded Account® (LFA) isn't automatic — it's earned.
 - AUTO: Moving to the Live Funded Account® (LFA) isn't automatic.
@@ -5543,6 +5529,9 @@
 - AUTO: When your Trading Combine is marked as Passed, the subscription for that account is automatically canceled.
 
 ## Topstep — https://help.topstep.com/en/articles/8284128-what-is-a-reset
+- AUTO: Eligible credits show automatically.
+
+## Topstep — https://help.topstep.com/en/articles/8284128-what-is-the-reset
 - AUTO: Eligible credits show automatically.
 
 ## Topstep — https://help.topstep.com/en/articles/8284136-general-platform-troubleshooting
@@ -5770,6 +5759,16 @@
 - AUTO: Our servers also automatically record Log Data which includes information such as your internet service provider, your computer’s internet protocol address, browser type and operating system, referring/exit pages, clickstream data, pages of our Services that you visit (and the time spent on these pages), information you search for on our Services, and other statistics.
 - AUTO: Our analytics providers may set and read cookies to collect this data and your web browser will automatically send data collected by those cookies to our analytics providers.
 
+## TradeDay — https://tradeday.com/terms-conditions/
+- AUTO: However, you can take the evaluation again by either: (1) purchase a retake, known as a “ reset ,” the cost of a reset is $99; or (2) waiting for your next subscription payment to go through, which will result in an automatic reset.
+- AUTO: Using trading bots or Automated Trading Systems (ATS) purchased from a third party.
+- AUTO: Or multiple users using the same trading bots and ATS'.
+- AUTO: Using automated trading systems designed to scalp at an extremely high frequency.
+- AUTO: Performing, alone or in concert with any other persons, including between connected accounts or accounts held with different TradeDay parties, trades, or combinations of trades, the purpose of which is to manipulate, abuse, or give the user an unfair advantage, for example, by engaging in any short-term or high frequency trades or simultaneously entering into opposite positions.
+- AUTO: Please see our scalping policy here.
+- AUTO: Using any manual or automated software, devices, or other processes to “crawl” or “spider” any web pages contained in the Sites or Services;
+- AUTO: If we do waive a default by you, we will only do so in writing, and that will not mean that we will automatically waive any later default by you.
+
 ## TradeDay — https://www.tradeday.com/cookie-policy
 - AUTO: For example, these cookies may be used for remembering what language you prefer, which pages you clicked on, or what your username and password are so that you can automatically log in to your account.
 - AUTO: This is a service that checks whether data is entered by a human or by an automated program.
@@ -5976,9 +5975,6 @@
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/1-phase-wall-street-rapid-jjcqay/
 - AUTO: Can I do Copy trading?
 
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/2-phases-wall-street-ultra-u4z2jt/
-- AUTO: Can I do Copy trading?
-
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/at-what-time-does-the-daily-drawdown-balance-reset-1i9lkys/
 - AUTO: Can I do Copy trading?
 
@@ -5986,6 +5982,9 @@
 - AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/how-can-i-request-my-payment-6gpg7o/
+- AUTO: Can I do Copy trading?
+
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/instant-pro-1b4y4zk/
 - AUTO: Can I do Copy trading?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/trading-idea-g6pgxx/

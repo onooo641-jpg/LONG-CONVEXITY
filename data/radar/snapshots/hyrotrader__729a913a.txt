@@ -12,6 +12,7 @@ Trading rules Trade with confidence
 Scaling plan Discretionary account and split increases
 Trading platforms Supported crypto platforms
 Evaluation How to become funded
+Trading agents Get funded with your AI agent
 Results
 Support Our discord
 Trade with Freedom
@@ -36,10 +37,10 @@ Sign in
 Payout Transparency
 We send USDT payouts on Tron or Solana and USDC payouts on Solana or Arbitrum. The ones we publish for verification are the Solana payouts, with public transaction links you can check yourself. Traders can hide their name and transaction id in the user account.
 Total Paid to Traders
-$10,232,300
+$10,236,014
 Profit-split payouts to funded traders since 2023.
 On-Chain Payouts
-$2,021,071
+$2,023,793
 View on Solscan
 On-chain payouts launched on the Solana network in April 2026.
 Largest Payout, Last 90 Days
@@ -47,13 +48,13 @@ $7,551
 View on Solscan
 Biggest single payout in the last 90 days.
 Average Payout
-$1,467
+$1,464
 Average amount received per payout across all funded traders.
 Paid in the Last 30 Days
-$528,891
+$518,227
 Sent to funded traders in the last 30 days.
 Avg. Payout Processing Time
-15h 42m
+15h 43m
 From request to on-chain confirmation.
 Payout Requests Approved
 99.8%
@@ -66,21 +67,21 @@ Cumulative Daily
 7d 30d 90d All
 Payouts to funded traders over time.
 Total Paid
-$10,232,300
+$10,236,014
 Verify Payouts
 Payouts sent on Solana carry a public transaction id.
 Time Network TXID Amount Verify
-11 hours ago Solana 4p5YJ4…riAyZF $319.99 Solscan
-11 hours ago Solana 4266Cd…iQfTAW $881.00 Solscan
-11 hours ago Solana 3TQDxV…DAFv8w $1,287.23 Solscan
-11 hours ago Solana 3fURtf…wGGqsr $1,011.60 Solscan
-11 hours ago Solana 5q8xLK…wVxVrX $690.40 Solscan
-20 hours ago Solana 2ySK8V…mcaCe7 $378.10 Solscan
-20 hours ago Solana 4Wggr3…8uaEia $996.68 Solscan
-20 hours ago Solana 58uGDE…AF58S4 $34.18 Solscan
-20 hours ago Solana 3b8gLP…iBhmSh $6.64 Solscan
-20 hours ago Solana 5ATuxQ…3svmtZ $26.33 Solscan
-Page 1 of 271 Previous Next
+19 hours ago Solana 65LCr7…NDffZZ $8.09 Solscan
+19 hours ago Solana 3siTme…ckscm8 $180.26 Solscan
+19 hours ago Solana 3cCw26…AxAmPd $200.00 Solscan
+19 hours ago Solana M1qhBG…1hkfdP $85.94 Solscan
+19 hours ago Solana 3ta5Ph…CkyNit $265.80 Solscan
+19 hours ago Solana 2ph89b…KrhC7A $414.98 Solscan
+19 hours ago Solana 3jutYK…3bXAcB $1,100.00 Solscan
+20 hours ago Solana 5VkpvF…okHpfT $34.00 Solscan
+20 hours ago Solana 2HWSXZ…fEzdzM $28.13 Solscan
+20 hours ago Solana CfMJjX…DAWaUg $378.00 Solscan
+Page 1 of 272 Previous Next
 On-Chain Wallets
 Wallet
 Payout Wallet (Solana)
@@ -97,7 +98,7 @@ All systems operational
 Company
 Free Instant Demo Account About Hyrotrader Partners Contact Crypto Prop Firm Infrastructure
 Evaluation
-Hyrotrader evaluation Trading platforms Crypto trading rules
+Hyrotrader evaluation Trading platforms Crypto trading rules Prop firm for trading agents
 Documentation
 Blog FAQ Privacy policy Terms and conditions Affiliate terms and conditions Knowledge Base
 All trading on HyroTrader takes place on simulated (demo) accounts that run on real exchange market data. There is no real-capital stage at any point. HyroTrader is not a broker, does not accept deposits for trading, and does not provide investment services, investment advice or portfolio management. Where you connect your own Bybit or BloFin demo account, that account is yours; the simulated balance HyroTrader allocates to a challenge or funded account is not, and a payout is a contractual share of simulated trading performance. Where you trade through a third-party exchange or terminal, you must meet that provider's own terms and eligibility rules and comply with the law of your country. The Tealstreet and Tiger terminals are not available to traders in the United States or in countries where Bybit is restricted, and you must not use a VPN or any other means to get around that. The evaluation is a genuine test of risk management, and many traders do not pass. HyroTrader's revenue comes from challenge fees. Trading financial markets carries high risk. Nothing on this site is a recommendation to trade, and it is not directed at residents of any jurisdiction where that would be contrary to local law. HyroTrader is operated by HYRO TECHNOLOGIES FZ-LLC, Company No. FDBC5283, RAKEZ, Ras Al Khaimah, United Arab Emirates. Funded accounts are provided by HYROTRADER TECHNOLOGIES LTD, Company No. 2166693, Intershore Chambers, Road Town, Tortola, British Virgin Islands. For customers in the European Economic Area and the United Kingdom, card payments are handled by Hyro Finance, j. s. a., IČO 55072275, Bratislava, Slovak Republic.

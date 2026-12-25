@@ -37,7 +37,7 @@ Countries Supported by Our Payment Processor: See the current list of supported 
 Countries Restricted by Live Broker but Supported by Rise and Our Payment Processor:  Since we cannot transition you to LIVE Elite through our live broker, you will receive a partial refund for your Elite Sim-Funded accounts.
 Note: As the user/trader, you are responsible for understanding and adhering to the laws of your country.
 Country Status by Payment Provider (auto-updated)
-Last verified against Rise and our payment processor on 2026-11-16. This section is refreshed automatically every week.
+Last verified on 2026-11-16.
 Countries restricted by Rise (payout provider):
 Afghanistan, Central African Republic, Congo (Brazzaville), Cuba, Democratic Republic of the Congo, Guam, Guinea, Haiti, Iran, Iraq, Libya, Mali, Myanmar (Burma), North Korea, Puerto Rico, Russian Federation, Somalia, South Sudan, Sudan, Syria, Ukraine, United States Virgin Islands, Venezuela, Yemen.
 US states currently not supported by Rise:
@@ -47,6 +47,7 @@ Australia, Austria, Belgium, Brazil, Bulgaria, Croatia, Cyprus, Czech Republic, 
 Available through our payment processor with limitations (extended network / preview): Canada, Ghana, India, Kenya, Nigeria, South Africa.
 If your country appears on Rise's restricted list, or is not serviceable by our payment partners, you cannot purchase, obtain funding, or receive payouts through Elite Trader Funding.
 Share Article
+Previous Restrictions on Who Can Join ETF? Next Is CME Market Depth a One-Time Payment or a Monthly Subscription?
 Getting Started!
 Announcements
 LIVE ELITE
@@ -93,4 +94,3 @@ Evaluation FAQ
 Elite FAQ
 Promotional
 Trader Policies
-Previous Restrictions on Who Can Join ETF? Next Is CME Market Depth a One-Time Payment or a Monthly Subscription?
