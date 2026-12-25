@@ -347,7 +347,7 @@ def table():
                     print(f"{n:26s} | {q} | {t:5s} | {lab:6s} | {N.line(np.concatenate([r[(n, replace(a, end=z), '66', q, s)] for s in SS]))}")
 
 
-CLEAN = {}                                                                  # CFDAGREE: accounts that pass -> x the funded risk
+CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO Swing": 1.5, "AIFO 2-Step": 1.5, "Audacity Ability One": 1.25, "Finotive 1-Phase Pro": 1.}                                                                  # CFDAGREE: accounts that pass -> x the funded risk
 
 
 def setup(clean=True):
@@ -363,6 +363,10 @@ def setup(clean=True):
         F = FIRMS[n]
         FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 50. / 1e4 if "FXIFY" in n or "FTMO" in n or "CMC" in n else .01))
         now[n + " 10K"] = now[n]
+    if clean:
+        from scripts.cfdagree_20261225 import rules
+        rules()                                                             # loads the cleanness per day
+        now["FTMO Swing 10K"] = replace(now["FTMO Swing"], er=4 / 3, pause=.03)    # as its settings file
     return now
 
 

@@ -50,3 +50,10 @@ Checks as registered (seeds 711-722; 57% / full / bad stops; slow and quick; bot
 
 ## Amendment 3 (written before running), last one
 For the four near misses, the same filter with **today's funded size (x1)**; for **FundingPips $100K** x1; and for the FTMO $10K settings file as it is (challenge 1.0%, pause 3%) with the filter and x1.5. Fresh seeds 761-772, stage-2 checks unchanged (days not higher, no tolerance). No further tries.
+
+## Results of amendment 3 (`cfdagree_firms_follow`)
+- **PASS:** Finotive 1-Phase Pro x1 (33,094 -> 38,503 / 35,695 -> 42,034, days 45 / 43) and the FTMO $10K file x1.5 (934 -> 1,518 / 1,165 -> 1,775, days 162 -> 147 / 157 -> 144).
+- **FAIL:** Finotive 1-Phase at both sizes (one day later in 2024-26, slow), Blueberry Flex, CMC Direct, FundingPips $100K (only the full-edge profit in slow 2024-26). They keep their settings. No further tries.
+
+## Bot v1.32 on MT5 (run 51766057996)
+730 days, 346 traded, 0 mistakes, largest difference in cleanness 0.0006. US100 against futures: same label on 97.9% of 726 days (bar 85%); with the US100 label clean +0.658, messy -0.064 stops. **Both bars met: adopted.** Settings files, `CLEAN` in `scripts/firms_rules_20261225.py` and Jx's pages updated. The daily paper log (`scripts/forward_cfd.py`) records the clean value from now on; it equals the reference on 727 of 727 days since 2024.

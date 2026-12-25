@@ -19,12 +19,12 @@ def test_size_and_magic():
 
 def test_after_payout_files():
     """CFDTIER: the second funded file differs from the first only in name, risk and size cap, and stays inside the margin tiers."""
-    from scripts.cfd_presets import STAGE2
+    from scripts.cfd_presets import RISK2, STAGE2
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for key, lev in STAGE2.items():
         a, b = read(OUT / f"{key}_funded.set"), read(OUT / f"{key}_funded_after_first_payout.set")
-        assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpRiskPct", "InpMaxLev"}, key
-        assert float(b["InpRiskPct"]) == .8 and float(b["InpMaxLev"]) == lev
+        assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpRiskPct"} | ({"InpMaxLev"} if a["InpMaxLev"] != b["InpMaxLev"] else set()), key
+        assert float(b["InpRiskPct"]) == RISK2[key] and float(b["InpMaxLev"]) == lev
         size, lots, margin, lo = float(b["InpAccountSize"]), lev * float(b["InpAccountSize"]) / (20 * 29919), 0., 0.
         for hi, v in ((.05, 50), (.10, 30), (.15, 25), (.25, 20), (.50, 10), (1e9, 5)):
             margin += max(0., min(lots, hi) - lo) * 20 * 29919 / v
@@ -71,6 +71,30 @@ def test_firms_changed_by_cfdrules3():
         assert read(f"{k}_funded.set")["InpPausePct"] == "5.0"
     a, b = read("brightfunded_funded.set"), read("brightfunded_funded_after_first_payout.set")
     assert {x for x in a if a[x] != b[x]} == {"InpProgram", "InpRiskPct"}
-    assert (a["InpRiskPct"], b["InpRiskPct"], read("brightfunded_challenge.set")["InpEvalRiskPct"]) == ("0.9375", "1.25", "1.95")
+    assert (a["InpRiskPct"], b["InpRiskPct"], read("brightfunded_challenge.set")["InpEvalRiskPct"]) == ("1.40625", "1.875", "1.95")
     c = read("fundingpips5k_challenge.set")
     assert (c["InpEvalRiskPct"], read("fundingpips5k_funded.set")["InpPausePct"]) == ("1.5", "5.0")
+
+
+def test_clean_mornings_only():
+    """CFDAGREE: the filter is on in the funded files that passed and nowhere else, with the funded risks tested; a 20% worse stop stays inside every daily limit."""
+    from scripts.cfd_presets import CLEAN
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5), "finotive_pro": ("1.25", 2)}
+    assert set(want) == set(CLEAN)
+    for key in FIRMS:
+        for f in OUT.glob(f"{key}_*.set"):
+            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead"):
+                continue
+            t = read(f)
+            on = key in CLEAN and t["InpIsFunded"] == "true"
+            assert float(t["InpMinClean"]) == (.5 if on else 0), f.name
+            if on:
+                assert 1.2 * float(t["InpRiskPct"]) < want[key][1], f.name
+                if f.stem.endswith("_funded"):
+                    assert t["InpRiskPct"] == want[key][0], f.name
+    a = [read(OUT / f"fundingpips10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_300_ahead")]
+    assert [x["InpRiskPct"] for x in a] == ["1.4", "1.1", "1.4"] and {x["InpMaxLev"] for x in a} == {"15.0"}
+    b = read(OUT / "fundingpips5k_funded.set")
+    assert (b["InpRiskPct"], b["InpMaxLev"], b["InpMinClean"]) == ("0.9", "5.0", "0.0")

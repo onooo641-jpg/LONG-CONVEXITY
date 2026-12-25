@@ -1,0 +1,83 @@
+
+STAGE 2: {'Finotive 1-Phase': 1.0, 'Finotive 1-Phase Pro': 1.0, 'Blueberry Flex': 1.0, 'CMC Direct': 1.0, 'FundingPips Flex': 1.0, 'FTMO Swing 10K': 1.5}
+  slow  16-23 today  31,595/yr, day  45, own cash 1,950 /  7,150, year 1  28,488, red  4.1%
+             new    34,413/yr, day  45, own cash 1,300 /  5,200, year 1  31,179, red  1.1% | +9%
+  slow  24-26 today  34,005/yr, day  42, own cash 1,950 /  5,923, year 1  30,104, red  3.0%
+             new    38,433/yr, day  43, own cash 1,300 /  3,900, year 1  35,696, red  0.8% | +13%
+  quick 16-23 today  32,867/yr, day  38, own cash 1,950 /  7,150, year 1  30,336, red  3.0%
+             new    35,006/yr, day  38, own cash 1,300 /  5,200, year 1  32,121, red  1.4% | +7%
+  quick 24-26 today  33,649/yr, day  42, own cash 1,950 /  6,500, year 1  29,792, red  2.9%
+             new    38,514/yr, day  37, own cash 1,300 /  3,980, year 1  35,860, red  0.8% | +14%
+RESULT Finotive 1-Phase (x1): FAIL: slow 24-26 days
+  slow  16-23 today   2,308/yr, day  45, own cash   440 /  1,540, year 1   1,944, red 14.2%
+             new     2,867/yr, day  45, own cash   330 /    990, year 1   2,505, red  7.0% | +24%
+  slow  24-26 today   2,625/yr, day  42, own cash   330 /  1,280, year 1   2,177, red 10.6%
+             new     3,349/yr, day  43, own cash   220 /    770, year 1   3,015, red  3.1% | +28%
+  quick 16-23 today   2,406/yr, day  38, own cash   440 /  1,557, year 1   2,128, red 13.0%
+             new     2,916/yr, day  38, own cash   330 /  1,012, year 1   2,581, red  6.8% | +21%
+  quick 24-26 today   2,566/yr, day  42, own cash   356 /  1,420, year 1   2,155, red 11.3%
+             new     3,350/yr, day  37, own cash   220 /    770, year 1   3,041, red  3.2% | +31%
+RESULT Finotive 1-Phase 10K (x1): FAIL: slow 24-26 days
+  slow  16-23 today  33,094/yr, day  45, own cash 2,742 / 10,219, year 1  29,198, red  6.2%
+             new    38,503/yr, day  45, own cash 1,828 /  7,312, year 1  35,135, red  2.4% | +16%
+  slow  24-26 today  35,695/yr, day  44, own cash 2,742 /  9,878, year 1  30,980, red  5.3%
+             new    42,034/yr, day  43, own cash 1,828 /  6,398, year 1  38,308, red  1.5% | +18%
+  quick 16-23 today  34,592/yr, day  38, own cash 2,742 / 10,968, year 1  31,731, red  5.2%
+             new    39,090/yr, day  37, own cash 1,828 /  7,312, year 1  36,074, red  2.6% | +13%
+  quick 24-26 today  34,961/yr, day  39, own cash 2,742 / 10,479, year 1  31,560, red  6.0%
+             new    42,005/yr, day  38, own cash 1,828 /  6,398, year 1  38,633, red  1.3% | +20%
+RESULT Finotive 1-Phase Pro (x1): PASS
+  slow  16-23 today  12,299/yr, day 175, own cash 1,793 /  5,866, year 1   7,905, red 27.1%
+             new    13,885/yr, day 176, own cash 1,670 /  5,010, year 1   8,537, red 23.7% | +13%
+  slow  24-26 today  17,430/yr, day 156, own cash 1,670 /  5,010, year 1  11,747, red 18.5%
+             new    15,072/yr, day 168, own cash   835 /  4,175, year 1   9,625, red 18.3% | -14%
+  quick 16-23 today  12,432/yr, day 168, own cash 1,982 /  6,346, year 1   7,925, red 26.4%
+             new    14,020/yr, day 170, own cash 1,670 /  5,010, year 1   8,745, red 23.1% | +13%
+  quick 24-26 today  17,398/yr, day 151, own cash 1,670 /  5,010, year 1  11,954, red 18.4%
+             new    15,118/yr, day 163, own cash   886 /  4,175, year 1   9,888, red 17.9% | -13%
+RESULT Blueberry Flex (x1): FAIL: slow 16-23 days; slow 24-26 profit; slow 24-26 days; slow 24-26 year 1; slow 24-26 full profit; slow 24-26 bad profit; quick 16-23 days; quick 24-26 profit; quick 24-26 days; quick 24-26 year 1; quick 24-26 full profit; quick 24-26 bad profit
+  slow  16-23 today     912/yr, day 175, own cash   465 /  1,256, year 1     426, red 37.0%
+             new     1,166/yr, day 176, own cash   310 /    930, year 1     587, red 31.6% | +28%
+  slow  24-26 today   1,448/yr, day 156, own cash   310 /    953, year 1     838, red 26.9%
+             new     1,303/yr, day 168, own cash   310 /    790, year 1     739, red 24.8% | -10%
+  quick 16-23 today     922/yr, day 168, own cash   465 /  1,307, year 1     426, red 37.2%
+             new     1,178/yr, day 170, own cash   310 /    930, year 1     613, red 30.4% | +28%
+  quick 24-26 today   1,443/yr, day 151, own cash   310 /  1,009, year 1     846, red 26.5%
+             new     1,307/yr, day 163, own cash   310 /    798, year 1     757, red 24.6% | -9%
+RESULT Blueberry Flex 10K (x1): FAIL: slow 16-23 days; slow 24-26 profit; slow 24-26 days; slow 24-26 year 1; slow 24-26 full profit; slow 24-26 bad profit; quick 16-23 days; quick 24-26 profit; quick 24-26 days; quick 24-26 year 1; quick 24-26 full profit; quick 24-26 bad profit
+  slow  16-23 today  29,746/yr, day  39, own cash 1,647 /  6,297, year 1  27,727, red  3.0%
+             new    33,315/yr, day  42, own cash 1,647 /  5,285, year 1  30,628, red  1.9% | +12%
+  slow  24-26 today  34,710/yr, day  37, own cash 1,647 /  5,490, year 1  31,724, red  2.2%
+             new    32,678/yr, day  38, own cash 1,098 /  3,843, year 1  30,387, red  0.8% | -6%
+  quick 16-23 today  29,882/yr, day  37, own cash 1,647 /  6,297, year 1  28,130, red  2.9%
+             new    33,428/yr, day  38, own cash 1,647 /  5,285, year 1  30,903, red  1.9% | +12%
+  quick 24-26 today  34,817/yr, day  35, own cash 1,647 /  5,490, year 1  32,179, red  2.1%
+             new    32,754/yr, day  36, own cash 1,098 /  3,843, year 1  30,719, red  0.8% | -6%
+RESULT CMC Direct (x1): FAIL: slow 16-23 days; slow 24-26 profit; slow 24-26 days; slow 24-26 year 1; slow 24-26 full profit; slow 24-26 bad profit; quick 16-23 days; quick 24-26 profit; quick 24-26 days; quick 24-26 year 1; quick 24-26 full profit; quick 24-26 bad profit
+  slow  16-23 today   1,459/yr, day  42, own cash   745 /  2,920, year 1   1,211, red 25.6%
+             new     2,315/yr, day  43, own cash   555 /  1,864, year 1   1,998, red 14.8% | +59%
+  slow  24-26 today   2,080/yr, day  42, own cash   596 /  2,206, year 1   1,746, red 19.4%
+             new     2,514/yr, day  39, own cash   406 /  1,341, year 1   2,210, red  9.3% | +21%
+  quick 16-23 today   1,474/yr, day  38, own cash   745 /  2,920, year 1   1,269, red 25.1%
+             new     2,327/yr, day  39, own cash   555 /  1,864, year 1   2,043, red 14.2% | +58%
+  quick 24-26 today   2,091/yr, day  38, own cash   596 /  2,206, year 1   1,787, red 18.9%
+             new     2,523/yr, day  37, own cash   406 /  1,341, year 1   2,271, red  9.1% | +21%
+RESULT CMC Direct 10K (x1): FAIL: slow 16-23 days; quick 16-23 days
+  slow  16-23 today  17,457/yr, day  71, own cash 1,332 /  4,662, year 1  14,816, red  6.6%
+             new    19,164/yr, day  65, own cash 1,332 /  3,330, year 1  16,687, red  2.8% | +10%
+  slow  24-26 today  19,405/yr, day  70, own cash 1,332 /  3,996, year 1  16,576, red  4.3%
+             new    20,566/yr, day  63, own cash   666 /  2,664, year 1  18,191, red  0.9% | +6%
+  quick 16-23 today  18,787/yr, day  64, own cash 1,332 /  4,662, year 1  16,745, red  5.8%
+             new    21,450/yr, day  59, own cash 1,332 /  3,330, year 1  18,622, red  2.9% | +14%
+  quick 24-26 today  19,501/yr, day  65, own cash 1,332 /  3,996, year 1  16,959, red  4.6%
+             new    21,472/yr, day  58, own cash   666 /  2,664, year 1  19,230, red  1.5% | +10%
+RESULT FundingPips Flex (x1): FAIL: slow 24-26 full profit
+  slow  16-23 today     934/yr, day 162, own cash   294 /  1,176, year 1     509, red 33.2%
+             new     1,518/yr, day 147, own cash   294 /    980, year 1     948, red 23.2% | +63%
+  slow  24-26 today   1,165/yr, day 157, own cash   294 /    980, year 1     726, red 28.4%
+             new     1,775/yr, day 144, own cash   196 /    784, year 1   1,230, red 18.7% | +52%
+  quick 16-23 today     956/yr, day 154, own cash   294 /  1,242, year 1     596, red 31.4%
+             new     1,608/yr, day 137, own cash   294 /    980, year 1   1,047, red 22.5% | +68%
+  quick 24-26 today   1,188/yr, day 149, own cash   294 /    978, year 1     758, red 27.6%
+             new     1,867/yr, day 135, own cash   196 /    784, year 1   1,324, red 17.0% | +57%
+RESULT FTMO Swing 10K (x1.5): PASS

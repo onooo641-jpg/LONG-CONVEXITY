@@ -32,7 +32,7 @@ LOG = Path(__file__).resolve().parent.parent / "data" / "forward" / "cfd_log.csv
 RULES = (("OD", 575, False), ("OD", 575, True), ("OD", 590, True))
 F, K = 0.125, 8
 COLS = ["date", "rule", "hold", "side", "entry", "stop_pts", "stop", "target", "exit_kind", "exit_ts_ny", "pts", "R",
-        "med20", "range_days"]
+        "med20", "range_days", "clean"]
 
 
 def yahoo(iv: str, rg: str, sym: str = "NQ=F") -> pd.DataFrame:
@@ -80,7 +80,8 @@ def od_setups(b):
             e = a + cand[0]
             d = int(np.sign(c[e] - o[first]))
             if e < last and d != 0:
-                out.setdefault(("OD", T), []).append(dict(e=e, last=last, px=c[e], drive=d, ent=ts[e], day=td[first]))
+                out.setdefault(("OD", T), []).append(dict(e=e, last=last, px=c[e], drive=d, ent=ts[e], day=td[first],
+                                                       clean=abs(c[e] - o[first]) / max(h[first:e + 1].max() - l[first:e + 1].min(), 1e-9)))    # CFDAGREE: funded accounts trade at 0.5 or more
     return out, (h, l, c, ts)
 
 
@@ -127,7 +128,7 @@ def trades(b1: pd.DataFrame, M: dict, days: set) -> list[dict]:
                              side="buy" if d > 0 else "sell", entry=round(s["px"], 2), stop_pts=round(S, 2),
                              stop=round(s["px"] - d * S, 2), target=round(s["px"] + d * K * S, 2), exit_kind=g["kind"],
                              exit_ts_ny=ex.strftime("%H:%M"), pts=round(g["pts"], 2), R=round(g["pts"] / S, 3),
-                             med20=round(m, 2), range_days=20))
+                             med20=round(m, 2), range_days=20, clean=round(s["clean"], 3)))
     return rows
 
 
