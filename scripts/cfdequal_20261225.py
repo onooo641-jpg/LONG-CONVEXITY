@@ -118,13 +118,15 @@ def safer():
         print(f"   PICK|{n}|{max(ok)[1]}" if ok else f"   {n}: no arm", flush=True)
 
 
-def s2(src="b", SS=range(1211, 1223)):
+def s2(src="b", SS=range(1211, 1223), fixed=None):
     many, now = runner()
     pick, W = {}, "WSFunded Ultra 10K"
     for l in open(F.format(src)):
         if "PICK|" in l:
             n, d = l.strip().split("|")[1:]
             pick[n] = make(n, now[n], json.loads(d)), d
+    if fixed:
+        pick = {n: (make(n, now[n], {**json.loads(pick[n][1]), **c}), str(c)) for n, c in fixed.items() if n in pick}
     q = R.FIRMS[W]
     R.FIRMS[W + " strict"] = replace(q, evals=tuple((t, dl, m, md, 4) for t, dl, m, md, _ in q.evals), pdays=4)
     cells = [(n, n, e) for n in pick for e in ("66", "full", "bad")] + ([(W, W + " strict", "66")] if W in pick else [])
@@ -165,4 +167,4 @@ def fp():
 
 
 if __name__ == "__main__":
-    {"a": lambda: a(MODE[1]), "b": b, "s2": s2, "safer": safer, "s3": lambda: s2("safer", range(1231, 1247)), "fp": fp}[MODE[0]]()
+    {"a": lambda: a(MODE[1]), "b": b, "s2": s2, "safer": safer, "s3": lambda: s2("safer", range(1231, 1247)), "fx": lambda: s2("safer", range(1231, 1247), {"FXIFY Pay Later 200K 10K": dict(c=1.)}), "fin": lambda: s2("b", range(1231, 1247), {"Finotive 1-Phase 10K": dict(G=None)}), "fp": fp}[MODE[0]]()

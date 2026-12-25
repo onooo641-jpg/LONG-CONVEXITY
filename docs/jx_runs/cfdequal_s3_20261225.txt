@@ -1,0 +1,28 @@
+FXIFY Pay Later 200K 10K {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 1.0, "g": 1.5, "z": null, "m": null, "e": 0, "G": null, "ask": 1}
+  slow  16-23 today  1,105/yr, day 137 (slow 361), own cash  168 /   504, mean   201, year 1    589, red 27.3%, fees/yr   250
+             new    1,650/yr, day 133 (slow 317), own cash   94 /   397, mean   161, year 1  1,013, red 18.7%, fees/yr   307 | profit +49.3%, mean cash -20.0%
+  slow  24-26 today  1,167/yr, day 127 (slow 324), own cash  128 /   425, mean   170, year 1    723, red 21.2%, fees/yr   215
+             new    1,861/yr, day 119 (slow 242), own cash   89 /   257, mean   120, year 1  1,322, red 10.4%, fees/yr   277 | profit +59.5%, mean cash -29.3%
+  quick 16-23 today  1,165/yr, day 130 (slow 346), own cash  168 /   509, mean   206, year 1    661, red 25.4%, fees/yr   260
+             new    1,774/yr, day 123 (slow 303), own cash   94 /   376, mean   160, year 1  1,163, red 16.2%, fees/yr   317 | profit +52.2%, mean cash -22.3%
+  quick 24-26 today  1,168/yr, day 121 (slow 323), own cash  168 /   430, mean   178, year 1    701, red 21.8%, fees/yr   225
+             new    1,985/yr, day 112 (slow 234), own cash   89 /   257, mean   120, year 1  1,421, red  9.5%, fees/yr   285 | profit +70.0%, mean cash -32.8%
+RESULT FXIFY Pay Later 200K 10K: PASS
+WSFunded Ultra 10K {"Lc": 0, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 0.6, "g": 0.8, "z": null, "m": 0.02, "e": null, "G": [8, 1.5], "ask": 1}
+  slow  16-23 today  2,706/yr, day  92 (slow 239), own cash  237 /   948, mean   335, year 1  2,163, red 10.4%, fees/yr   585
+             new    3,250/yr, day  92 (slow 240), own cash  237 /   887, mean   326, year 1  2,427, red 11.7%, fees/yr   715 | profit +20.1%, mean cash -2.5%
+  slow  24-26 today  2,801/yr, day  88 (slow 206), own cash  158 /   632, mean   247, year 1  2,383, red  7.1%, fees/yr   421
+             new    3,608/yr, day  87 (slow 207), own cash  158 /   632, mean   241, year 1  2,828, red  7.0%, fees/yr   570 | profit +28.8%, mean cash -2.3%
+  slow  16-23 strict today  2,374/yr, day 156 (slow 387), own cash  316 / 1,185, mean   422, year 1  1,670, red 19.7%, fees/yr   505
+                    new    2,825/yr, day 154 (slow 388), own cash  316 / 1,185, mean   414, year 1  1,648, red 20.4%, fees/yr   600 | profit +19.0%
+  slow  24-26 strict today  2,670/yr, day 136 (slow 319), own cash  237 /   790, mean   301, year 1  2,052, red 12.3%, fees/yr   363
+                    new    3,366/yr, day 135 (slow 310), own cash  237 /   790, mean   290, year 1  2,211, red 13.1%, fees/yr   473 | profit +26.1%
+  quick 16-23 today  2,891/yr, day  85 (slow 226), own cash  237 /   948, mean   329, year 1  2,337, red  9.7%, fees/yr   613
+             new    3,502/yr, day  87 (slow 232), own cash  237 /   918, mean   328, year 1  2,624, red 10.9%, fees/yr   752 | profit +21.1%, mean cash -0.2%
+  quick 24-26 today  2,803/yr, day  85 (slow 204), own cash  158 /   632, mean   254, year 1  2,398, red  6.0%, fees/yr   442
+             new    3,631/yr, day  84 (slow 210), own cash  158 /   632, mean   248, year 1  2,886, red  7.0%, fees/yr   605 | profit +29.5%, mean cash -2.5%
+  quick 16-23 strict today  2,492/yr, day 150 (slow 367), own cash  316 / 1,185, mean   422, year 1  1,733, red 18.6%, fees/yr   522
+                    new    2,977/yr, day 148 (slow 359), own cash  316 / 1,106, mean   410, year 1  1,713, red 19.6%, fees/yr   622 | profit +19.5%
+  quick 24-26 strict today  2,625/yr, day 133 (slow 323), own cash  237 /   869, mean   313, year 1  2,056, red 12.3%, fees/yr   381
+                    new    3,309/yr, day 129 (slow 305), own cash  237 /   790, mean   301, year 1  2,284, red 12.8%, fees/yr   506 | profit +26.1%
+RESULT WSFunded Ultra 10K: FAIL: slow 16-23 red; quick 16-23 days; quick 16-23 red; quick 24-26 red
