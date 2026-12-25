@@ -1,11 +1,4 @@
 == harness log
-   paid 2024.07.05 23:14
-   paid 2024.07.23 23:14
-   paid 2024.07.29 23:14
-   paid 2024.08.08 23:14
-   paid 2024.08.16 23:14
-   paid 2024.08.27 23:14
-   paid 2024.09.02 19:58
    paid 2024.09.06 23:14
    paid 2024.11.12 23:14
    paid 2024.11.25 23:14
@@ -37,88 +30,95 @@
    done: opens 661, closes 661, balance 95258.30
    journal 248974 bytes
 compile nwait -> True
-  Result: 0 errors, 0 warnings, 1311 ms elapsed, cpu='X64 Regular'
-== run nwait start 2026-12-25T08:32:08.9902900+00:00
-   end 2026-12-25T08:32:21.2510927+00:00
+  Result: 0 errors, 0 warnings, 998 ms elapsed, cpu='X64 Regular'
+== run nwait start 2026-12-25T09:57:44.1307321+00:00
+   end 2026-12-25T09:57:52.0176620+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
    done: opens 775, closes 775, balance 344416.93
    journal 421803 bytes
+compile clean -> True
+  Result: 0 errors, 0 warnings, 1009 ms elapsed, cpu='X64 Regular'
+== run clean start 2026-12-25T09:57:53.4088247+00:00
+   end 2026-12-25T09:58:01.2824063+00:00
+   bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+   done: opens 364, closes 364, balance 331779.98
+   journal 268059 bytes
 == terminal log (tail)
-  PQ	0	08:31:53.946	Terminal	shutdown with 47
-  FQ	0	08:31:56.871	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_pause.ini"
-  CQ	0	08:31:56.900	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
-  DN	0	08:31:56.901	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V74 80-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
-  ML	0	08:31:56.901	Terminal	C:\Program Files\MetaTrader 5
-  LI	0	08:31:56.901	Terminal	launched with C:\Program Files\MetaTrader 5\harness_pause.ini
-  RN	0	08:31:56.902	MCP	started on 127.0.0.1:22346
-  IH	0	08:31:57.980	Scripts	script EaHarness_pause (EURUSD,H1) loaded successfully
-  CP	0	08:32:06.502	Scripts	script EaHarness_pause (EURUSD,H1) closes terminal with code 47
-  DR	0	08:32:06.502	Scripts	script EaHarness_pause (EURUSD,H1) removed
-  IK	0	08:32:06.594	Terminal	exit with code 47
-  RN	0	08:32:06.992	Terminal	stopped with 0
-  FM	0	08:32:07.106	Terminal	shutdown with 47
-  ND	0	08:32:09.976	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_nwait.ini"
-  LE	0	08:32:10.001	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
-  LR	0	08:32:10.001	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V74 80-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
-  EP	0	08:32:10.001	Terminal	C:\Program Files\MetaTrader 5
-  ID	0	08:32:10.001	Terminal	launched with C:\Program Files\MetaTrader 5\harness_nwait.ini
-  JJ	0	08:32:10.002	MCP	started on 127.0.0.1:22346
-  RM	0	08:32:11.086	Scripts	script EaHarness_nwait (EURUSD,H1) loaded successfully
-  JE	0	08:32:20.021	Scripts	script EaHarness_nwait (EURUSD,H1) closes terminal with code 47
-  IO	0	08:32:20.021	Scripts	script EaHarness_nwait (EURUSD,H1) removed
-  RG	0	08:32:20.115	Terminal	exit with code 47
-  QR	0	08:32:21.125	Terminal	stopped with 0
-  CI	0	08:32:21.231	Terminal	shutdown with 47
-  0	2026.12.25 08:30:32.919	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\Examples\SymbolInfo\SymbolInfoSample.mq5 - 0 errors, 0 warnings, 515 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:30:32.925	Compiler	compiled SymbolInfoSample.mq5
+  GR	0	09:57:42.700	Terminal	shutdown with 47
+  GQ	0	09:57:44.796	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_nwait.ini"
+  ER	0	09:57:44.814	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
+  JO	0	09:57:44.814	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V45 96-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
+  DL	0	09:57:44.814	Terminal	C:\Program Files\MetaTrader 5
+  PI	0	09:57:44.814	Terminal	launched with C:\Program Files\MetaTrader 5\harness_nwait.ini
+  IM	0	09:57:44.815	MCP	started on 127.0.0.1:22346
+  CF	0	09:57:45.611	Scripts	script EaHarness_nwait (EURUSD,H1) loaded successfully
+  EQ	0	09:57:51.529	Scripts	script EaHarness_nwait (EURUSD,H1) closes terminal with code 47
+  NP	0	09:57:51.529	Scripts	script EaHarness_nwait (EURUSD,H1) removed
+  KK	0	09:57:51.596	Terminal	exit with code 47
+  NI	0	09:57:51.893	Terminal	stopped with 0
+  KN	0	09:57:51.999	Terminal	shutdown with 47
+  FE	0	09:57:54.068	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_clean.ini"
+  DF	0	09:57:54.087	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
+  GS	0	09:57:54.087	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V45 96-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
+  EP	0	09:57:54.087	Terminal	C:\Program Files\MetaTrader 5
+  QE	0	09:57:54.087	Terminal	launched with C:\Program Files\MetaTrader 5\harness_clean.ini
+  NI	0	09:57:54.088	MCP	started on 127.0.0.1:22346
+  RJ	0	09:57:54.876	Scripts	script EaHarness_clean (EURUSD,H1) loaded successfully
+  KE	0	09:58:00.528	Scripts	script EaHarness_clean (EURUSD,H1) closes terminal with code 47
+  DL	0	09:58:00.528	Scripts	script EaHarness_clean (EURUSD,H1) removed
+  DG	0	09:58:00.594	Terminal	exit with code 47
+  RM	0	09:58:01.158	Terminal	stopped with 0
+  NJ	0	09:58:01.264	Terminal	shutdown with 47
   
-  0	2026.12.25 08:30:53.926	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_us.mq5 - 0 errors, 0 warnings, 1327 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 09:56:59.356	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_clean.mq5 - 0 errors, 0 warnings, 813 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 09:56:59.362	Compiler	compiled EaHarness_clean.mq5
+  0	2026.12.25 09:57:00.050	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 681 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 09:57:00.055	Compiler	compiled EaHarness_eu.mq5
+  0	2026.12.25 09:57:00.752	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 690 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 09:57:00.757	Compiler	compiled EaHarness_h2.mq5
+  0	2026.12.25 09:57:01.450	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 685 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 09:57:01.454	Compiler	compiled EaHarness_nwait.mq5
+  0	2026.12.25 09:57:02.160	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 698 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 09:57:02.164	Compiler	compiled EaHarness_pass.mq5
+  0	2026.12.25 09:57:02.858	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 685 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 09:57:02.862	Compiler	compiled EaHarness_pause.mq5
   
-  0	2026.12.25 08:30:56.545	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 1046 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:30:56.550	Compiler	compiled EaHarness_eu.mq5
-  0	2026.12.25 08:30:57.437	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 876 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:30:57.446	Compiler	compiled EaHarness_h2.mq5
-  0	2026.12.25 08:30:58.321	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 865 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:30:58.329	Compiler	compiled EaHarness_nwait.mq5
-  0	2026.12.25 08:30:59.216	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 875 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:30:59.223	Compiler	compiled EaHarness_pass.mq5
-  0	2026.12.25 08:31:00.139	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 903 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:31:00.146	Compiler	compiled EaHarness_pause.mq5
+  0	2026.12.25 09:57:06.793	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 1014 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:31:08.298	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 1393 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 09:57:16.114	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 1019 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:31:28.498	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 1332 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 09:57:25.405	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 1021 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:31:42.654	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 1298 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 09:57:34.824	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 1009 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:31:55.791	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 1297 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 09:57:44.107	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 998 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:32:08.955	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 1311 ms elapsed, cpu='X64 Regular'
-  PF	0	08:32:01.962	EaHarness_pause (EURUSD,H1)	paid 2025.01.02 23:14
-  QH	0	08:32:02.129	EaHarness_pause (EURUSD,H1)	lost 2025.01.29 23:14
-  IQ	0	08:32:02.249	EaHarness_pause (EURUSD,H1)	paid 2025.02.17 19:58
-  HH	0	08:32:02.313	EaHarness_pause (EURUSD,H1)	paid 2025.02.26 23:14
-  JP	0	08:32:02.445	EaHarness_pause (EURUSD,H1)	paid 2025.03.18 23:14
-  KJ	0	08:32:02.811	EaHarness_pause (EURUSD,H1)	lost 2025.05.12 23:14
-  FR	0	08:32:02.849	EaHarness_pause (EURUSD,H1)	paid 2025.05.16 23:14
-  KJ	0	08:32:02.887	EaHarness_pause (EURUSD,H1)	paid 2025.05.22 23:14
-  QM	0	08:32:03.445	EaHarness_pause (EURUSD,H1)	paid 2025.08.13 23:14
-  PD	0	08:32:03.522	EaHarness_pause (EURUSD,H1)	paid 2025.08.25 23:14
-  EL	0	08:32:03.588	EaHarness_pause (EURUSD,H1)	paid 2025.09.03 23:14
-  IG	0	08:32:03.787	EaHarness_pause (EURUSD,H1)	paid 2025.09.26 23:14
-  HO	0	08:32:04.000	EaHarness_pause (EURUSD,H1)	paid 2025.10.28 23:14
-  RF	0	08:32:04.057	EaHarness_pause (EURUSD,H1)	paid 2025.11.05 23:14
-  II	0	08:32:04.106	EaHarness_pause (EURUSD,H1)	paid 2025.11.12 23:14
-  CQ	0	08:32:04.183	EaHarness_pause (EURUSD,H1)	paid 2025.11.24 23:14
-  EH	0	08:32:04.555	EaHarness_pause (EURUSD,H1)	paid 2026.01.21 23:14
-  CS	0	08:32:04.637	EaHarness_pause (EURUSD,H1)	paid 2026.02.03 23:14
-  QJ	0	08:32:04.965	EaHarness_pause (EURUSD,H1)	lost 2026.03.24 23:14
-  IR	0	08:32:05.032	EaHarness_pause (EURUSD,H1)	paid 2026.04.02 23:13
-  HJ	0	08:32:05.359	EaHarness_pause (EURUSD,H1)	paid 2026.05.21 23:14
-  DM	0	08:32:05.895	EaHarness_pause (EURUSD,H1)	paid 2026.08.07 23:14
-  ED	0	08:32:06.500	EaHarness_pause (EURUSD,H1)	done: opens 661, closes 661, balance 95258.30
-  OI	0	08:32:12.091	EaHarness_nwait (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-  MO	0	08:32:20.019	EaHarness_nwait (EURUSD,H1)	done: opens 775, closes 775, balance 344416.93
+  0	2026.12.25 09:57:53.385	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_clean.mq5 - 0 errors, 0 warnings, 1009 ms elapsed, cpu='X64 Regular'
+  FQ	0	09:57:39.167	EaHarness_pause (EURUSD,H1)	paid 2025.02.17 19:58
+  HH	0	09:57:39.209	EaHarness_pause (EURUSD,H1)	paid 2025.02.26 23:14
+  HP	0	09:57:39.296	EaHarness_pause (EURUSD,H1)	paid 2025.03.18 23:14
+  KJ	0	09:57:39.534	EaHarness_pause (EURUSD,H1)	lost 2025.05.12 23:14
+  HR	0	09:57:39.559	EaHarness_pause (EURUSD,H1)	paid 2025.05.16 23:14
+  NJ	0	09:57:39.583	EaHarness_pause (EURUSD,H1)	paid 2025.05.22 23:14
+  HM	0	09:57:39.948	EaHarness_pause (EURUSD,H1)	paid 2025.08.13 23:14
+  ND	0	09:57:39.998	EaHarness_pause (EURUSD,H1)	paid 2025.08.25 23:14
+  GL	0	09:57:40.042	EaHarness_pause (EURUSD,H1)	paid 2025.09.03 23:14
+  KG	0	09:57:40.164	EaHarness_pause (EURUSD,H1)	paid 2025.09.26 23:14
+  HO	0	09:57:40.301	EaHarness_pause (EURUSD,H1)	paid 2025.10.28 23:14
+  IF	0	09:57:40.339	EaHarness_pause (EURUSD,H1)	paid 2025.11.05 23:14
+  II	0	09:57:40.371	EaHarness_pause (EURUSD,H1)	paid 2025.11.12 23:14
+  OQ	0	09:57:40.422	EaHarness_pause (EURUSD,H1)	paid 2025.11.24 23:14
+  CH	0	09:57:40.665	EaHarness_pause (EURUSD,H1)	paid 2026.01.21 23:14
+  QS	0	09:57:40.718	EaHarness_pause (EURUSD,H1)	paid 2026.02.03 23:14
+  RJ	0	09:57:40.933	EaHarness_pause (EURUSD,H1)	lost 2026.03.24 23:14
+  PR	0	09:57:40.977	EaHarness_pause (EURUSD,H1)	paid 2026.04.02 23:13
+  JJ	0	09:57:41.186	EaHarness_pause (EURUSD,H1)	paid 2026.05.21 23:14
+  JM	0	09:57:41.550	EaHarness_pause (EURUSD,H1)	paid 2026.08.07 23:14
+  MD	0	09:57:41.927	EaHarness_pause (EURUSD,H1)	done: opens 661, closes 661, balance 95258.30
+  GI	0	09:57:46.355	EaHarness_nwait (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+  IO	0	09:57:51.527	EaHarness_nwait (EURUSD,H1)	done: opens 775, closes 775, balance 344416.93
+  GQ	0	09:57:55.645	EaHarness_clean (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+  OG	0	09:58:00.527	EaHarness_clean (EURUSD,H1)	done: opens 364, closes 364, balance 331779.98
 
 == comparison
 
@@ -176,4 +176,9 @@ compile nwait -> True
     2026.02.03: target 10:00 7,998 -> flat/other 10:06 7,251
     2026.06.25: target 09:46 7,999 -> flat/other 09:51 7,748
   days 775, targets moved out of a window 6 (together +1,862 $ on 100K at 1%), mistakes 0 (bar 0)
-run 51755028611
+
+== Funded account that skips messy opening moves (InpMinClean 0.5)
+  days 730, traded 346, largest difference in cleanness 0.0006, mistakes 0 (bar 0)
+  US100 against futures: 726 days, same label 97.9% (bar 85%), median difference 0.016
+  stops a trade: US100 label clean +0.658 (344), messy -0.064 (382); futures label clean +0.590 (343), messy -0.003 (383)
+run 51766057996
