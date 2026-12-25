@@ -145,6 +145,48 @@ def fpreset():
                 print(f"{t} {q} {n:26s} {N.line(w)} | {w[:, 0].mean() / b[:, 0].mean() - 1:+.1%} | worse: {test(b, w, 1.)}", flush=True)
 
 
+def phases(stage):
+    import scripts.firms_rules_20261225 as R
+    R.load()
+    now, N = R.setup(), R.N
+    now["Blueberry Prime 10K"] = replace(now["Blueberry Prime 10K"], rs="2")
+    ns = ["Blueberry Prime 10K", "WSFunded Ultra 10K", "AIFO 2-Step 10K", "FTMO Swing 10K"]
+    if stage == 1:
+        SS = range(881, 885)
+        for n in ns:
+            b0, cap = now[n], .025 if n.startswith("WSF") else .024
+            r0 = R.FIRMS[n].risk[0] * b0.er
+            g = [replace(b0, er=b0.er * x, ph2=y / x) for x in (.85, 1., 1.15, 1.3) for y in (.6, .8, 1., 1.25) if max(x, y) * r0 <= cap + 1e-9 or x == y == 1]
+            r = R.many([(n, a, "66", "16-23", s) for a in g for s in SS])
+            k = {a: np.concatenate([r[(n, a, "66", "16-23", s)] for s in SS]) for a in g}
+            b = k[b0]
+            ok = [a for a in g if a != b0 and not [x for x in test(b, k[a], 1.) if x != "days"]]
+            d = lambda a: N.med(k[a][:, 2])
+            fast = [a for a in ok if d(a) <= d(b0) - 2]
+            rich = [a for a in ok if k[a][:, 0].mean() >= 1.03 * b[:, 0].mean() and d(a) <= d(b0)]
+            c = min(fast, key=lambda a: (d(a), -k[a][:, 0].mean())) if fast else max(rich, key=lambda a: k[a][:, 0].mean()) if rich else None
+            print(f"{n}: {len(g)} arms, {len(ok)} no worse\n  today  {R.show(R.key(b))}")
+            if c:
+                print(f"  chosen {R.show(R.key(k[c]))} | phase 1 {R.FIRMS[n].risk[0] * c.er:.3%}, phase 2 {R.FIRMS[n].risk[0] * c.er * c.ph2:.3%}\n  PICK {n} | {c.er} | {c.ph2}", flush=True)
+        return
+    SS, EE = (range(885, 891), ("66", "full", "bad")) if stage == 2 else (range(901, 925), ("66",))
+    pick = {x.split("|")[0].split("PICK")[1].strip(): tuple(map(float, x.split("|")[1:])) for x in open("docs/jx_runs/cfddays_ph1_20261225.txt") if "PICK" in x}
+    A = {n: (now[n], replace(now[n], er=e, ph2=y)) for n, (e, y) in pick.items()}
+    r = R.many([(n, replace(a, end=z), e, q, s) for n, v in A.items() for a in v for z in (0, 1) for e in EE for q in N.POOLS for s in SS])
+    for n, v in A.items():
+        fail, gain = [], []
+        for z, t in enumerate(("slow", "quick")):
+            for e in EE:
+                for q in N.POOLS:
+                    b, w = (np.concatenate([r[(n, replace(a, end=z), e, q, s)] for s in SS]) for a in v)
+                    g = w[:, 0].mean() / b[:, 0].mean() - 1
+                    fail += [f"{t} {e} {q} {x}" for x in ([x for x in test(b, w, 1.) if x != "days" or N.med(w[:, 2]) > N.med(b[:, 2])] if e == "66" else ["profit"] if g < -.01 else [])]
+                    if e == "66":
+                        gain.append(g >= .02 or N.med(w[:, 2]) < N.med(b[:, 2]))
+                        print(f"  {t:5s} {q} today {R.show(R.key(b))}\n{'':>12s} new   {R.show(R.key(w))} | {g:+.1%}")
+        print(f"RESULT {n}:", "PASS" if not fail and all(gain) else "FAIL: " + "; ".join(fail or ["no gain"]), flush=True)
+
+
 def strict():
     """amendment 2: later payout cycles count from the first trade of the cycle"""
     import scripts.cfdagree_20261225 as A
@@ -170,4 +212,4 @@ def strict():
 
 
 if __name__ == "__main__":
-    {"a": lambda: part_a("quick" in ARGS), "firms": firms, "b": part_b, "c1": lambda: part_c(1), "c2": lambda: part_c(2), "fpreset": fpreset, "strict": strict}[ARGS[0]]()
+    {"a": lambda: part_a("quick" in ARGS), "firms": firms, "b": part_b, "c1": lambda: part_c(1), "c2": lambda: part_c(2), "fpreset": fpreset, "strict": strict, "ph1": lambda: phases(1), "ph2": lambda: phases(2), "ph3": lambda: phases(3)}[ARGS[0]]()

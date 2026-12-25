@@ -85,6 +85,7 @@ class Arm:
     cf2: float = 0.                                                         # CFDCLEAN2: least cleanness on funded accounts once a payout has ever been made
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits, 1 = a trade at 0.1% risk
+    ph2: float = 1.                                                         # CFDDAYS amendment 3: x the challenge risk in phase 2
     cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
     rf2: float = 1.                                                         # x the funded risk from then on
@@ -204,7 +205,7 @@ def run(path, F, a, edge="66"):
                 continue
         else:
             tiny = False
-        rk = risk[0] if not funded else risk[1] if npay or ever and a.cf2 else risk[2]
+        rk = risk[0] * (a.ph2 if ph else 1.) if not funded else risk[1] if npay or ever and a.cf2 else risk[2]
         if funded and ever:
             rk *= a.rf2
         if tiny:

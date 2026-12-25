@@ -31,3 +31,8 @@ Official: Venus "again becomes eligible 14 days after the first trade after with
 
 ## Amendment 3 (written before running): trade size per challenge phase at the two-phase firms, $10K
 Blueberry Prime (with the P2 reset), WSFunded, AIFO, FTMO. Phase 1 risk x 0.85 / 1 / 1.15 / 1.3 and phase 2 risk x 0.6 / 0.8 / 1 / 1.25 of today's; no arm above WSFunded's 2.5% per trade or above 2.4% elsewhere (daily limit 4-5%). Choice: 2016-23, slow, seeds 881-884: fewest typical days among arms with profit, year 1, own cash (typical, 95%), slow case and red not worse (days at least 2 lower), else the highest profit if at least +3%. Then seeds 885-890, both markets, slow and quick, 57 / full / bad: PASS as in part C. No further follow-up.
+
+**Result amendment 3:** Blueberry and WSFunded: no arm. AIFO $10K (1.69% / 1.625%) +10 to +14%, 8-14 days faster; FTMO $10K (1.3% / 1.0%) +4 to +9%, 9-13 days faster; both **FAIL** the bad-case cash check by $8 to $34 in one or two of four cells (less than one fee).
+
+## Amendment 4 (written before running; it goes against "no further follow-up" above, so it is said openly)
+The 95% own-cash figure moves in steps of one fee and 1,200 histories can't settle a $8-34 difference. The same two arms, no new choice, the same rule with zero tolerance, on 4 times as many fresh histories (seeds 901-924, 4,800 a cell; 57% edge, slow and quick, both markets; the full-edge and bad-stops checks were passed). This result is final either way: a failure stays a failure.

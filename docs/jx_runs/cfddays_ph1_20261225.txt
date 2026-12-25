@@ -1,0 +1,12 @@
+Blueberry Prime 10K: 9 arms, 0 no worse
+  today    3,498/yr, day  85, own cash   336 /  1,238, year 1   2,918, red  9.0%
+WSFunded Ultra 10K: 6 arms, 0 no worse
+  today    2,665/yr, day  94, own cash   237 /    885, year 1   2,270, red 10.6%
+AIFO 2-Step 10K: 16 arms, 5 no worse
+  today    3,250/yr, day  84, own cash   237 /    948, year 1   2,812, red  9.1%
+  chosen   3,588/yr, day  67, own cash   237 /    929, year 1   3,130, red  6.5% | phase 1 1.690%, phase 2 1.625%
+  PICK AIFO 2-Step 10K | 1.6900000000000002 | 0.9615384615384615
+FTMO Swing 10K: 16 arms, 3 no worse
+  today    1,520/yr, day 150, own cash   294 /    980, year 1   1,069, red 21.9%
+  chosen   1,629/yr, day 137, own cash   294 /    980, year 1   1,196, red 21.4% | phase 1 1.300%, phase 2 1.000%
+  PICK FTMO Swing 10K | 1.7333333333333334 | 0.7692307692307692
