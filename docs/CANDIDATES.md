@@ -618,3 +618,5 @@ Not a separate idea, so not numbered.
 | CFDPHONE | FundingPips by hand from a phone, no PC | `docs/PREREG_CFDPHONE_20261224.md` | FAIL; replaced by the auto-wake script |
 | CFDTIER | FundingPips' real funded leverage at small sizes (lot tiers, contract 20) | `docs/PREREG_CFDTIER_20261224.md` | PASS at $10K (+18% / +34%) and $25K (+13% / +24%), after the first payout only; first run from day one FAILED on fees |
 | CFDPHASE | Separate stop and target for challenge and funded | `docs/PREREG_CFDPHASE_20261224.md` | FAIL: gain only in 2016-23 |
+| CFDZERO | Is the CFD profit a bug? Rebuild from raw prices | `docs/PREREG_CFDZERO_20261225.md` | No engine bug (within 3%); found a one-minute-early entry in later checks: surviving share 57%, not 66% |
+| CFDFRISK | FundingPips funded risk above 1% now the 5x cap is gone | `docs/PREREG_CFDFRISK_20261225.md` | PASS at $10K once $308 ahead (+68% / +67%); $25K FAIL on bad-case cash by $1-4 |

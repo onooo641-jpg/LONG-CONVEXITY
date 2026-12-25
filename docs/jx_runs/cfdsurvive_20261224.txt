@@ -1,7 +1,7 @@
-Method 1, settings like ours: picking half +0.218, other half +0.144, 1.5 settings a split -> 66% survives
-Method 2, regression: middle +0.035, slope on 7 years 0.68, on 14 years 0.81; ours +0.175 -> true +0.149 = 85% survives; leaving out one year 80% to 85%
-Context: chosen on 2016-23 +0.159, on 2010-15 +0.187 = 117% (range 4% to 340%)
-Headline (the lower): 66%
+Method 1, settings like ours: picking half +0.150, other half +0.086, 1.4 settings a split -> 57% survives
+Method 2, regression: middle +0.005, slope on 7 years 0.71, on 14 years 0.83; ours +0.154 -> true +0.129 = 84% survives; leaving out one year 78% to 84%
+Context: chosen on 2016-23 +0.156, on 2010-15 +0.034 = 22% (range -99% to 172%)
+Headline (the lower): 57%
 Accounts at that share, average $/yr (losing histories)
-  16-23: total 129,958 | FundingPips 25,387 (0%) | FTMO 12,545 (4%) | Blueberry Flex 14,053 (2%) | Blueberry Prime 34,271 (0%) | FXIFY Pay Later 21,893 (0%) | BrightFunded Bright 21,808 (3%)
-  24-26: total 144,442 | FundingPips 25,352 (0%) | FTMO 15,704 (3%) | Blueberry Flex 20,521 (0%) | Blueberry Prime 35,390 (1%) | FXIFY Pay Later 21,915 (1%) | BrightFunded Bright 25,560 (2%)
+  16-23: total 122,040 | FundingPips 24,006 (0%) | FTMO 11,328 (4%) | Blueberry Flex 13,174 (3%) | Blueberry Prime 32,669 (0%) | FXIFY Pay Later 20,415 (0%) | BrightFunded Bright 20,448 (2%)
+  24-26: total 134,118 | FundingPips 23,595 (0%) | FTMO 14,266 (4%) | Blueberry Flex 19,071 (0%) | Blueberry Prime 33,225 (2%) | FXIFY Pay Later 20,308 (1%) | BrightFunded Bright 23,654 (2%)

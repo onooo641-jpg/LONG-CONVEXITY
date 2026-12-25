@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 2026-12-24)
+# DASHBOARD: start here (updated 2026-12-25)
 
 This is the one page to open first. It shows what works, the numbers, what still has to be checked before real money,
 and what is waiting on Jx. Everything else in the repo is supporting detail or history.
@@ -11,20 +11,56 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## +18% to +34% profit on the FundingPips $10K, same cost, same payout time (24 Dec, latest)
+## The $10K now makes about 67% more, same cash, same payout time (25 Dec, latest)
+
+**Once FundingPips has paid you $308 more than your fees, load a third settings file that risks 1.4% a trade instead of 0.8%.**
+
+| FundingPips $10K, at 57% of the edge | 0.8% (file 3) | 1.4% once $308 ahead (file 4) | Gain |
+|---|---|---|---|
+| Profit a year, 2016-23 / 2024-26 | $2,300 / $2,420 | **$3,850 / $4,030** | **+68% / +67%** |
+| First year, typical | $2,010 / $2,050 | $3,200 / $3,260 | |
+| Days to first payout, typical | 61 / 67 | 61 / 67 | same |
+| Own cash used, typical | $154 | $154 | same |
+| Own cash used, bad case (1 in 20) | $585 / $539 | $563 / $539 | not higher |
+
+- **Why it works:** a failed account still costs $77, but each winning trade pays more. The old 5x size limit was hiding this. By then you are using their money, not yours.
+- **The one real risk: FundingPips' 1% strike rule.** Their page lists it only under the "On Demand" payout option, and we use Bi-Weekly. If they applied it to us anyway, almost all the profit would go (-84% to -88%). So at the first warning, go back to file 3 the same day.
+- **It took three tries.** Going to 1.4% straight after the first payout, and once $154 ahead, both raised the bad-case cash by $11 to $52, so they failed. This version passed on fresh random histories and gave the same result when repeated.
+- **$25K: not changed.** It gained 49%, but missed the cash check by $1 to $4.
+- Files and steps: [bot setup page](2_BOT_SETUP.md).
+
+## Is the profit a bug or made up? (25 Dec)
+
+**I rebuilt the bot from zero with new code, reading only the raw price files.** Nothing from the old programs was reused.
+
+| Check, FundingPips $10K | Result |
+|---|---|
+| Same buy or sell as the old program | 100% of 2,804 days |
+| Same buy or sell on real US100 prices from another source | 99.4% of 702 days |
+| Profit a year at the full edge, new / old program | $2,190 / $2,250 (2016-23), $2,250 / $2,310 (2024-26) |
+| 40 coin-flip bots | Lose per trade, yet average $1,400 / $970 a year. The bot beat 100% / 98% of them |
+| Always trading the opposite way | $440 / -$190 a year |
+| Started on the first day of each month since 2016, after one year | 97% of 118 starts in profit, typical $1,730, worst -$230 |
+
+- **The profit is not a calculation bug.** Two separate programs agree within 3%.
+- **It did find one real mistake.** Some checks from 24 Dec entered one minute early. The bot and the account profits were right, but the share of the edge that survives is 57%, not 66%. All tables here are corrected (about 3-10% lower).
+- **The signal alone is not proven.** Coin flips earn about half as much, so roughly half the profit comes from the account rules: a loss costs only the fee. One check was unclear: trading yesterday's direction did nearly as well in 2016-23, though not in 2024-26. In 2010-15 the signal made almost nothing.
+- **No backtest can show** your real fills, whether FundingPips pays, or the future. The free trial and the first payout do.
+
+## +18% to +35% profit on the FundingPips $10K, same cost, same payout time (24 Dec, re-run 25 Dec)
 
 **After your first payout, load a different settings file. That is the whole change.**
 
 The bot was limiting your funded size to 5 times the account. That limit is right for a $100K account but wrong for a small one: FundingPips gives small positions much more leverage. A $10K account trades about 0.1 lots, which needs about $1,800 of margin.
 
-| At 66% of the edge, a year | Today, 2016-23 / 2024-26 | New | Gain |
+| At 57% of the edge, a year | Today, 2016-23 / 2024-26 | New | Gain |
 |---|---|---|---|
-| **FundingPips $10K** | $2,060 / $1,870 | **$2,420 / $2,510** | **+18% / +34%** |
-| **FundingPips $25K** | $5,160 / $4,970 | **$5,830 / $6,190** | **+13% / +24%** |
-| FundingPips $50K (not changed) | $11,240 / $10,850 | $12,150 / $13,180 | +8% / +21%, under my 10% bar |
+| **FundingPips $10K** | $1,990 / $1,750 | **$2,340 / $2,360** | **+18% / +35%** |
+| **FundingPips $25K** | $5,000 / $4,670 | **$5,670 / $5,900** | **+13% / +26%** |
+| FundingPips $50K (not changed) | $10,860 / $10,300 | $11,850 / $12,520 | +9% / +22%, under my 10% bar |
 
 - **Before the first payout nothing changes:** same fees, same days (about 60-67), same first payout. That is why the switch comes after it.
-- **The first year is better too:** typical $1,910 to $2,290 (2016-23) and $1,760 to $2,240 (2024-26) on the $10K.
+- **The first year is better too:** typical $1,820 to $2,190 (2016-23) and $1,650 to $2,100 (2024-26) on the $10K.
 - **The planned loss per losing trade is 0.8% of the account**, about $80 on a $10K. It was about 0.7% on average, because the limit kept cutting it.
 - **It also held up in two bad cases without the pause:** a harsher FundingPips penalty for 1% losses, and 1 stop in 100 losing 2.5 times the plan.
 - **How to do it:** once the first payout is in your hands, load `fundingpips10k_funded_after_first_payout` (or the `25k` one). Use it for every later FundingPips funded account of that size too.
@@ -41,7 +77,7 @@ The bot was limiting your funded size to 5 times the account. That limit is righ
 
 ## Last checks before the free trial (24 Dec)
 
-All at 66% of the edge, with fills 1 point worse than the backtest and the bad stop fills seen on real ticks.
+All at 57% of the edge (re-run 25 Dec), with fills 1 point worse than the backtest and the bad stop fills seen on real ticks.
 
 *Corrected later on 24 Dec: parts 1, 3 and 4 had left out FundingPips' news rule, so profits were 7-11% too high. The $750 plan (part 2) was right.*
 
@@ -49,10 +85,10 @@ All at 66% of the edge, with fills 1 point worse than the backtest and the bad s
 
 | FundingPips $10K | Profit a year, 2016-23 / 2024-26 | Paid within $750 of fees |
 |---|---|---|
-| 3% limit, $111 | $1,770 / $1,880 | 91.5% / 97.5% |
-| **2% limit, $77** | **$1,960 / $1,980** | **98% / 98.5%** |
+| 3% limit, $111 | $1,700 / $1,720 | 89.5% / 96.5% |
+| **2% limit, $77** | **$1,890 / $1,840** | **98% / 99%** |
 
-- **For $25K and bigger, take the 3% limit.** The 2% one earned $150-770 a year more, but if 1 stop in 100 lost 2.5 times the planned amount, it would earn up to $2,800 a year less on a $100K (2024-26). In the ticks that happened on 1 day of 727.
+- **For $25K and bigger, take the 3% limit.** The 2% one earned $200-780 a year more, but if 1 stop in 100 lost 2.5 times the planned amount, it would earn up to $2,600 a year less on a $100K (2024-26). In the ticks that happened on 1 day of 727.
 - $77 and $111 come from comparison sites (checked 18 Dec), not from the FundingPips checkout.
 
 **2. The $750 plan is riskier than the older tables say.** Those used the full edge.
@@ -60,47 +96,37 @@ All at 66% of the edge, with fills 1 point worse than the backtest and the bad s
 | Start with $750 | Two years typical, 2016-23 / 2024-26 | Lost more than half of the $750 |
 |---|---|---|
 | Full edge, 3% limit | $54,500 / $140,700 | 23% / 9% |
-| 66% edge, 3% limit | $6,300 / $59,000 | 39% / 17% |
-| **66% edge, 2% limit on the $10K** | **$14,600 / $65,600** | **27% / 11%** |
+| 57% edge, 3% limit | $2,800 / $42,700 | 42% / 20% |
+| **57% edge, 2% limit on the $10K** | **$11,100 / $52,300** | **32% / 11%** |
 
-- First year typical: $770 / $2,300. Unlucky (1 in 5) in 2016-23: about -$690, almost everything.
-- Starting with a $50K account from $1,000 is worse for safety: 42% / 31% lost more than half. Start with the $10K even if you have $1,000.
+- First year typical: $350 / $1,860. Unlucky (1 in 5) in 2016-23: about -$700, almost everything.
+- Starting with a $50K account from $1,000 is worse for safety: 43% / 31% lost more than half. Start with the $10K even if you have $1,000.
 
 **3. Missed nights cost about what you'd expect.** PC off on 10% / 20% / 40% of nights keeps about 90% / 80% / 60-70% of the profit.
 
 **4. US100 lot size: mostly answered.** FundingPips' own page says 1 lot is $20 per point, so a 0.01 lot step would be $0.20 per point, small enough for a $10K account. Check in the trial that the step really is 0.01.
 
-## How much of OUR setting's edge survives: 66% (24 Dec)
+## How much of OUR setting's edge survives: 57% (corrected 25 Dec, was 66%)
 
-The 53% was for any setting picked on 7 years. Measured for settings that rank as well as ours, with the method fixed before the run:
+**The 66% was measured with the entry one minute too early** (09:35 instead of 09:36 New York). Found while rebuilding the bot from zero. The bot and the account backtests always used 09:36.
 
 | Method | Edge that survives |
 |---|---|
-| **Settings like ours, picked on 7 years, checked on the other 7** | **66%** (used: the lower one) |
-| Taking out the luck statistically, over all 14 years | 85% (80-85% when any one year is left out) |
+| **Settings like ours, picked on 7 years, checked on the other 7** | **57%** (used: the lower one) |
+| Taking out the luck statistically, over all 14 years | 84% (78-84% when any one year is left out) |
 
 | Six ready accounts without a ⚠, a year | 2016-23 | 2024-26 |
 |---|---|---|
 | Full edge | $153,000 | $169,000 |
-| **66% of the edge (use this)** | **$108,000** | **$133,000** |
+| **57% of the edge (use this)** | **$103,000** | **$123,000** |
 | Half the edge (bad case) | $99,000 | $116,000 |
 
-*Corrected later on 24 Dec ($130,000 / $144,000 before): that run had left out FundingPips' news rule, a haircut on open profit and the extra loss on stop fills.*
-
-| 66% of the edge, one account | 2016-23 | 2024-26 |
-|---|---|---|
-| Blueberry Prime 100K | $29,000 | $31,900 |
-| FundingPips 100K | $21,800 | $22,900 |
-| BrightFunded 100K | $16,500 | $22,100 |
-| Blueberry Flex 100K | $12,500 | $20,500 |
-| FXIFY 200K | $17,800 | $19,600 |
-| FTMO Swing 100K | $10,000 | $15,700 |
-
+- One account each: see "All passing firms at a glance" below.
 - Past data from one market. It can't show whether the market changes, or whether the firms pay.
 
-## Can more of the edge survive? (24 Dec)
+## Can more of the edge survive? (24 Dec, re-run 25 Dec)
 
-**No better setting found. The bot stays as it is.** Picking a setting whose neighbours also do well survives better (77% instead of 53%), but it earns less per trade than our setting (+0.15 against +0.175). Spreading accounts over 5 to 20 settings earns less too. Good sign: judged together with its neighbours, our setting ranks 4th of 210, so it is not a lonely lucky one.
+**No better setting found. The bot stays as it is.** Settings whose neighbours also do well survive a little better (64% instead of 50%), but earn half as much per trade. Judged together with its neighbours, our setting ranks 12th of 210.
 
 **Half the edge is not half the profit.** The account rules carry part of it (six accounts without a ⚠, a year):
 
@@ -114,14 +140,14 @@ The 53% was for any setting picked on 7 years. Measured for settings that rank a
 
 | Question | Status | Proof |
 |---|---|---|
-| Is the edge just lucky picking? | **Verified: very unlikely** | I tried 210 settings. The best of 210 settings with no edge looks as good as the bot in only 1.6% of 5,000 tries |
-| How much of a picked edge survives? | **Measured: 53%** | Picked on 7 years, checked on the other 7, all 3,432 ways. It still made money in 98% of them |
+| Is the edge just lucky picking? | **Verified: very unlikely** | I tried 210 settings. The best of 210 settings with no edge looks as good as the bot in only 4% of 5,000 tries (1.6% before the one-minute correction) |
+| How much of a picked edge survives? | **Measured: 50%** | Picked on 7 years, checked on the other 7, all 3,432 ways. It still made money in 90% of them |
 | Does the bot's own setting hold up? | **Verified on past data** | Positive in every one of the 3,432 halves of 2013-2026, and in 12 of 14 years |
 | Does it keep working from now on? | **Running** | Paper log, one trade a day, settings frozen: 10 trades since 10 Dec, +16.7 times the risk before costs. Far too few to prove anything |
 | Does the bot fill as in the backtest at FundingPips? | **Open: Jx's free trial** | About 20 trades show the spread and slippage |
 | Does the firm pay? | **Open: one real payout** | About 2 months in the typical run, $111 a try |
 
-- 53% is for any picked setting. For settings like ours it is 66% (see "How much of OUR setting's edge survives" above).
+- 50% is for any picked setting. For settings like ours it is 57% (see "How much of OUR setting's edge survives" above).
 - More trades alone prove the edge slowly: about 1,150 trades (4-5 years) at the full edge. Fills and payouts can be proven in months.
 - Limit: this project tried more kinds of strategies than these 210, so luck can't be ruled out fully.
 
@@ -159,9 +185,9 @@ The 2024-26 backtest already uses real US100 ticks: 1 second order delay, the re
 | +10 points | 35% | - |
 
 - **Verdict: some room, not unlimited.** It missed my "safe" mark (80% kept at +3 points) by a little and is far from "fragile" (under 60%). The trades alone earn nothing from about +6 to +7 points.
-- Being late barely matters: entering a full minute late gives about the same result.
+- **Corrected 25 Dec: being late does matter.** One minute late keeps only 44% of the trade edge in 2016-23 and 58% in 2024-26. Keep the PC clock on automatic time and the auto-wake installed.
 - **Missing big winners matters most:** without 1 in 10 of the full-target trades, 39% of the profit is gone. Never close a winning trade by hand.
-- **Still open:** FundingPips' own spread at 09:35 New York, its slippage and its minimum stop distance. Only the free trial shows them. **Fine up to a 4-point spread at the entry; above 6, stop and ask me.**
+- **Still open:** FundingPips' own spread at 09:36 New York, its slippage and its minimum stop distance. Only the free trial shows them. **Fine up to a 4-point spread at the entry; above 6, stop and ask me.**
 
 ## Luck check verified with new code (24 Dec)
 
@@ -172,9 +198,9 @@ The bot's rule rebuilt from scratch on raw 1-minute prices. Average trade as a s
 | The 2024-26 edge is likely, not certain | **True** | 2.3% of 10,000 re-drawn histories make nothing or lose. About 1,150 trades are needed for the usual proof; there are 727 |
 | A few big winners carry it | **True, and it is built that way** | 16 of 727 trades carry the whole 2024-26 profit. Half of the quarters are positive. A coin bot without its best trades is far worse (-0.21) |
 | 2026 is flat | **True, but not unusual** | +0.01 a trade. A year this weak happens about 1 time in 5 even with the full edge |
-| 2016-23 looks better than it should | **Mostly wrong: 2024-26 is the doubtful one** | The setting ranks 11th of 60 in 2016-23, but 1st of 60 in 2024-26. It also worked in 2010-15 (+0.19) |
+| 2016-23 looks better than it should | **Mostly wrong: 2024-26 is the doubtful one** | The setting ranks 11th of 60 in 2016-23, but 1st of 60 in 2024-26. In 2010-15 it made almost nothing (+0.03; corrected 25 Dec, I had +0.19) |
 
-- **Later measured: 66% of the edge survives for settings like ours (above); half is the bad case.** Other US indices show only +0.02 to +0.08 a trade, and picking the setting only from past years gave about zero in 2024-26.
+- **Later measured: 57% of the edge survives for settings like ours (above); half is the bad case.** Other US indices are weak: small caps +0.12 a trade, S&P 500 and Dow (2010-15) slightly negative, all together +0.03 (corrected 25 Dec), and picking the setting only from past years gave about zero in 2024-26.
 - With half the edge, the 6 accounts above make about **$115,000-121,000 a year** instead of $162,000-183,000. With no edge about $73,000.
 
 ## Is the profit just luck? (24 Dec)
@@ -189,28 +215,28 @@ Six ready CFD accounts without a ⚠ together, average profit per year after all
 
 - **Inherent (about 40%):** the account rules. A failed account costs only the fee; a good one can pay many times that. This stays as long as the firms pay and keep their rules.
 - **Trade shape (about 18%):** small stop, big target, one trade a day.
-- **Direction (about 42%):** following the first five minutes. A coin did as well in only 0.7% (2016-23) and 0.3% (2024-26) of 10,000 tries. The opposite direction loses money.
+- **Direction (about 42%):** following the first six minutes. A coin did as well in only 0.7% (2016-23) and 0.3% (2024-26) of 10,000 tries. The opposite direction loses money.
 - **Not fully proven:** on real 2024-26 prices the average trade is +0.16 of the risk, but that is 1.6 standard errors from zero (2 is the usual bar). 2026 so far is about zero (+0.01). Without its 20 best trades, 2024-26 is slightly negative.
 - Corrected by the check above: 2016-23 is hardly flattered; 2024-26 is the period that looks too good.
 
-## Every stat for a $10K account, at 66% of the edge (24 Dec, corrected)
+## Every stat for a $10K account, at 57% of the edge (corrected 25 Dec)
 
 **Use this table.** It replaces the one at the full edge, kept below for comparison. FundingPips is still the best first account.
 
 | Account | Price | Profit per year | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of losing | All fees per year | ROI on all fees | Out of pocket, typical / bad | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **FundingPips Flex, 2% limit** | $77 | $2,120 | $1,520 | $850 | 0% | $340 | 620% | $150 / $460 | $150 / $380 / $770 | 74 / 176 | $320 |
-| FundingPips Flex, 3% limit | $111 | $2,030 | $1,300 | $690 | 0.5% | $450 | 450% | $220 / $700 | $220 / $560 / $1,110 | 74 / 191 | $320 |
-| FTMO Swing | $98 | $1,380 | $310 | $0 | 5% | $330 | 420% | $290 / $820 | $390 / $980 / $1,570 | 174 / 505 | $310 |
-| Blueberry Flex | $155 | $1,760 | $440 | $240 | 3% | $470 | 380% | $310 / $780 | $460 / $780 / $1,400 | 136 / 416 | $290 |
-| Blueberry Prime | $112 | $2,880 | $1,570 | $870 | 2.5% | $1,100 | 260% | $560 / $1,570 | $560 / $1,010 / $2,130 | 101 / 269 | $760 |
-| FXIFY Pay Later | $5 + $79 at the pass | $820 | $440 | $10 | 5% | $340 | 240% | $170 / $430 | $170 / $280 / $530 | 134 / 359 | $270 |
-| BrightFunded Bright | $96 | $1,700 | $380 | -$290 | 9% | $1,050 | 160% | $730 / $2,110 | $670 / $1,440 / $2,680 | 112 / 374 | $580 |
-| WSFunded Ultra ⚠ | $79 | $2,250 | $1,330 | $260 | 3% | $670 | 340% | $380 / $1,110 | $400 / $710 / $1,340 | 119 / 362 | $550 |
-| Finotive 1-Phase ⚠ | $110 | $2,690 | $1,460 | $420 | 2% | $1,570 | 170% | $440 / $1,520 | $440 / $770 / $1,430 | 52 / 127 | $230 |
-| AIFO (waiting) | $79 | $2,290 | $970 | $430 | 2.5% | $520 | 440% | $320 / $900 | $320 / $790 / $1,180 | 125 / 351 | $560 |
-| CMC Direct (waiting) | $149 | $1,180 | -$90 | -$530 | 13.5% | $2,270 | 50% | $1,010 / $2,570 | $600 / $1,190 / $2,090 | 53 / 132 | $220 |
-| Audacity (waiting) | $79 | $1,550 | $300 | -$240 | 8% | $780 | 200% | $630 / $1,900 | $870 / $2,050 / not reached | 241 / 645 | $1,360 |
+| **FundingPips Flex, 2% limit** | $77 | $1,970 | $1,440 | $580 | 0% | $350 | 560% | $150 / $490 | $230 / $380 / $770 | 76 / 221 | $320 |
+| FundingPips Flex, 3% limit | $111 | $1,880 | $1,210 | $420 | 1% | $460 | 410% | $220 / $770 | $330 / $560 / $1,110 | 76 / 221 | $320 |
+| FTMO Swing | $98 | $1,230 | $280 | -$80 | 8% | $330 | 370% | $290 / $790 | $390 / $980 / not reached | 178 / 533 | $300 |
+| Blueberry Flex | $155 | $1,610 | $380 | $60 | 4% | $470 | 340% | $310 / $840 | $460 / $780 / $1,400 | 144 / 459 | $310 |
+| Blueberry Prime | $112 | $2,670 | $1,480 | $680 | 3% | $1,110 | 240% | $560 / $1,620 | $560 / $1,010 / $2,130 | 106 / 269 | $710 |
+| FXIFY Pay Later | $5 + $79 at the pass | $750 | $410 | -$20 | 6% | $340 | 220% | $170 / $450 | $170 / $340 / $620 | 136 / 359 | $260 |
+| BrightFunded Bright | $96 | $1,540 | $320 | -$200 | 10.5% | $1,070 | 140% | $760 / $2,180 | $670 / $1,440 / $2,680 | 116 / 394 | $540 |
+| WSFunded Ultra ⚠ | $79 | $2,090 | $1,240 | $360 | 3.5% | $670 | 310% | $400 / $1,190 | $400 / $710 / $1,340 | 125 / 363 | $560 |
+| Finotive 1-Phase ⚠ | $110 | $2,510 | $1,380 | $470 | 2% | $1,560 | 160% | $540 / $1,610 | $440 / $770 / $1,540 | 54 / 135 | $220 |
+| AIFO (waiting) | $79 | $2,050 | $890 | $240 | 3% | $520 | 390% | $320 / $950 | $320 / $870 / $1,420 | 122 / 355 | $520 |
+| CMC Direct (waiting) | $149 | $1,020 | -$160 | -$580 | 16.5% | $2,260 | 40% | $1,040 / $2,760 | $600 / $1,190 / $2,090 | 54 / 132 | $210 |
+| Audacity (waiting) | $79 | $1,400 | $220 | -$480 | 10% | $790 | 180% | $710 / $1,980 | $870 / $2,290 / not reached | 241 / 682 | $1,320 |
 
 - Profit, bad luck, chance of losing and fees: 2024-26 with normal fills. The other columns: fills 1 point worse. In 2016-23 one point was a much bigger cost than today, so "weaker market" is strict.
 - 200 runs per firm. "Not reached": fewer than 95% of runs got a payout.
@@ -222,20 +248,19 @@ One account each, simulated. Profit is after all fees. Finotive Pro and Venus: n
 | Account | Price | Profit per year | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of losing | All fees per year | ROI on all fees | Out of pocket, typical / bad | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **FundingPips Flex** | $111 | $2,610 | $1,940 | $1,040 | 0% | $410 | **630%** | $220 / $580 | $222 / $444 / $666 | 66 / 165 | $340 |
-| FTMO Swing | $98 | $1,920 | $760 | $420 | 3% | $310 | 630% | $200 / $590 | $294 / $490 / $979 | 138 / 414 | $390 |
-| Blueberry Flex | $155 | $2,240 | $910 | $460 | 1% | $450 | 500% | $310 / $660 | $310 / $620 / $1,085 | 124 / 312 | $280 |
-| Blueberry Prime | $112 | $3,750 | $2,570 | $1,510 | 0% | $1,040 | 360% | $450 / $1,130 | $448 / $784 / $1,344 | 95 / 229 | $840 |
-| FXIFY Pay Later | $5 + $79 at the pass | $1,120 | $750 | $190 | 2.5% | $350 | 320% | $170 / $370 | $168 / $257 / $430 | 113 / 327 | $310 |
-| BrightFunded Bright | $96 | $2,360 | $1,030 | -$10 | 5.5% | $1,020 | 230% | $520 / $1,770 | $574 / $1,053 / $2,201 | 110 / 305 | $640 |
-| WSFunded Ultra ⚠ | $79 | $2,940 | $2,010 | $550 | 2% | $650 | 450% | $270 / $960 | $237 / $632 / $1,106 | 103 / 334 | $590 |
-| Finotive 1-Phase ⚠ | $110 | $3,410 | $2,340 | $1,270 | 0.5% | $1,520 | 220% | $440 / $1,340 | $330 / $660 / $1,210 | 47 / 134 | $260 |
-| AIFO (waiting) | $79 | $2,990 | $1,660 | $930 | 0.5% | $500 | 600% | $240 / $800 | $316 / $632 / $1,027 | 111 / 345 | $640 |
-| CMC Direct (waiting) | $149 | $1,800 | $630 | -$40 | 6% | $2,290 | 80% | $750 / $2,250 | $447 / $1,043 / $1,788 | 53 / 132 | $260 |
-| Audacity (waiting) | $79 | $2,190 | $1,020 | $190 | 2.5% | $730 | 300% | $470 / $1,510 | $632 / $1,343 / $2,528 | 182 / 548 | $1,440 |
+| FTMO Swing | $98 | $1,230 | $280 | -$80 | 8% | $330 | 370% | $290 / $790 | $390 / $980 / not reached | 178 / 533 | $300 |
+| Blueberry Flex | $155 | $1,610 | $380 | $60 | 4% | $470 | 340% | $310 / $840 | $460 / $780 / $1,400 | 144 / 459 | $310 |
+| Blueberry Prime | $112 | $2,670 | $1,480 | $680 | 3% | $1,110 | 240% | $560 / $1,620 | $560 / $1,010 / $2,130 | 106 / 269 | $710 |
+| FXIFY Pay Later | $5 + $79 at the pass | $750 | $410 | -$20 | 6% | $340 | 220% | $170 / $450 | $170 / $340 / $620 | 136 / 359 | $260 |
+| BrightFunded Bright | $96 | $1,540 | $320 | -$200 | 10.5% | $1,070 | 140% | $760 / $2,180 | $670 / $1,440 / $2,680 | 116 / 394 | $540 |
+| WSFunded Ultra ⚠ | $79 | $2,090 | $1,240 | $360 | 3.5% | $670 | 310% | $400 / $1,190 | $400 / $710 / $1,340 | 125 / 363 | $560 |
+| Finotive 1-Phase ⚠ | $110 | $2,510 | $1,380 | $470 | 2% | $1,560 | 160% | $540 / $1,610 | $440 / $770 / $1,540 | 54 / 135 | $220 |
+| AIFO (waiting) | $79 | $2,050 | $890 | $240 | 3% | $520 | 390% | $320 / $950 | $320 / $870 / $1,420 | 122 / 355 | $520 |
+| CMC Direct (waiting) | $149 | $1,020 | -$160 | -$580 | 16.5% | $2,260 | 40% | $1,040 / $2,760 | $600 / $1,190 / $2,090 | 54 / 132 | $210 |
+| Audacity (waiting) | $79 | $1,400 | $220 | -$480 | 10% | $790 | 180% | $710 / $1,980 | $870 / $2,290 / not reached | 241 / 682 | $1,320 |
 
 - Payouts under $500 have $15 taken off (assumed transfer cost). Fees to a first payout use the worse of the two markets; out of pocket, days and first payout have spreads 1 point worse; "weaker market" too.
 - FundingPips, FTMO, Blueberry Flex and FXIFY: fees to a first payout from 800 runs with the bot's payout-request rule; the others 200 runs.
-
 ## Best size at each CFD firm (24 Dec)
 
 The size with the highest profit ÷ all fees paid. One account, simulated 2024-26. "Out of pocket" = your own money from day one, before payouts carry it (spreads 1 point worse).
@@ -266,29 +291,29 @@ The size with the highest profit ÷ all fees paid. One account, simulated 2024-2
 **Every stat in one table:** [page 3](3_ALL_FIRMS_ONE_ACCOUNT.md) or the spreadsheet [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
-**At 66% of the edge (24 Dec, use these).** The table below is at the full edge.
+**At 57% of the edge (corrected 25 Dec, was 66%; use these).** The table below is at the full edge.
 
-| CFD account | Profit per year at 66%, 2024-26 | 2016-23 | ROI on all fees | Status |
+| CFD account | Profit per year at 57%, 2024-26 | 2016-23 | ROI on all fees | Status |
 |---|---|---|---|---|
-| FundingPips 1-Step Flex 100K | **$22,900** | $21,800 | 840% | Ready |
-| FTMO 2-Step Swing 100K | **$15,700** | $10,000 | 790% | Ready |
-| Blueberry Flex 1-Step 100K | **$20,500** | $12,500 | 820% | Ready |
-| Blueberry Prime 2-Step 100K | **$31,900** | $29,000 | 400% | Ready |
-| FXIFY Pay Later 200K | **$19,600** | $17,800 | 480% | Ready |
-| BrightFunded Bright 100K | **$22,100** | $16,500 | 380% | Ready |
-| WSFunded Ultra 100K | **$25,400** | $23,700 | 570% | Ready, ⚠ |
-| Finotive 1-Phase 100K | **$34,400** | $31,300 | 370% | Ready, ⚠ |
-| Finotive 1-Phase Pro 100K | **$50,000** | $45,100 | 340% | Ready, ⚠ |
-| Venus 1-Step 100K | **$42,500** | $39,200 | 2,890% | Ready, ⚠ |
-| AIFO 2-Step 100K | **$25,500** | $20,700 | 860% | Waiting |
-| CMC Direct 100K | **$27,800** | $25,200 | 330% | Waiting |
-| Audacity Ability One 100K | **$17,800** | $13,100 | 330% | Waiting |
-| **6 ready without ⚠, all at once** | **$132,700** | $107,600 | | |
-| **4 ready with ⚠, all at once** | **$152,400** | $139,300 | | |
-| **All 10 ready, all at once** | **$285,100** | $246,900 | | |
-| **3 waiting, all at once** | **$71,200** | $59,000 | | |
+| FundingPips 1-Step Flex 100K | **$21,400** | $21,000 | 770% | Ready |
+| FTMO 2-Step Swing 100K | **$14,200** | $9,600 | 710% | Ready |
+| Blueberry Flex 1-Step 100K | **$19,000** | $11,800 | 750% | Ready |
+| Blueberry Prime 2-Step 100K | **$29,900** | $27,900 | 370% | Ready |
+| FXIFY Pay Later 200K | **$18,200** | $16,800 | 450% | Ready |
+| BrightFunded Bright 100K | **$20,400** | $15,800 | 350% | Ready |
+| WSFunded Ultra 100K | **$23,900** | $22,400 | 530% | Ready, ⚠ |
+| Finotive 1-Phase 100K | **$32,600** | $30,400 | 350% | Ready, ⚠ |
+| Finotive 1-Phase Pro 100K | **$47,800** | $44,000 | 320% | Ready, ⚠ |
+| Venus 1-Step 100K | **$39,900** | $38,000 | 2,680% | Ready, ⚠ |
+| AIFO 2-Step 100K | **$23,200** | $19,900 | 780% | Waiting |
+| CMC Direct 100K | **$26,200** | $24,400 | 320% | Waiting |
+| Audacity Ability One 100K | **$16,300** | $11,800 | 300% | Waiting |
+| **6 ready without ⚠, all at once** | **$123,100** | $102,900 | | |
+| **4 ready with ⚠, all at once** | **$144,200** | $134,800 | | |
+| **All 10 ready, all at once** | **$267,300** | $237,600 | | |
+| **3 waiting, all at once** | **$65,700** | $56,100 | | |
 
-- The 66% was measured for the CFD bot. For the 4 futures accounts (Z) it was not, so their figures are still at the full edge.
+- The 57% was measured for the CFD bot. For the 4 futures accounts (Z) it was not, so their figures are still at the full edge.
 
 **Two ROIs:** "on all fees" = yearly profit ÷ every fee paid in the year. "÷ worst stretch" = yearly profit ÷ the most fees paid between payouts at any time.
 
@@ -598,7 +623,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 | $1,000 (old plan) | 79% | 20% | $36,500 | $136,300 | 63% / 36% |
 
 **The plan:**
-1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
+1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`; once $308 ahead, `fundingpips10k_funded_once_300_ahead`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
 2. After each payout, add at most one account per payout received, in this order:
    - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. Keep the smaller ones open and add a bigger one each time, up to $400K in total (new, 24 Dec). **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.

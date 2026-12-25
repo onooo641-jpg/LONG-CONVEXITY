@@ -24,14 +24,18 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - Tested on a Windows server: reading the bot's log, the timetable and the script. **Not tested: whether your own PC wakes up.** That is what step 4 is for.
 - To remove it: `3_REMOVE.bat`.
 
-## FundingPips $10K and $25K: change the file after the first payout (24 Dec)
+## FundingPips $10K and $25K: which file, when (25 Dec)
 
 1. Challenge: `fundingpips10k_challenge`.
 2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
 3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
 
-- For a $25K, use the files with `25k`. The $5K, $50K and $100K keep their one funded file.
-- Only two trading settings differ: `InpRiskPct` 0.8 (was 0.9) and `InpMaxLev` 15 on the $10K, 10 on the $25K (was 5).
+4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** Load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on.
+
+- **Go back to file 3 the same day if FundingPips ever shows a warning or strike for a loss above 1%.** File 4 risks 1.4% a trade ($140 on a $10K), above that line. FundingPips' page lists the strike rule only under the "On Demand" payout option.
+- **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
+- For a $25K, use the files with `25k`; it has no file 4. The $5K, $50K and $100K keep their one funded file.
+- Between files 2 and 3 only two trading settings differ: `InpRiskPct` 0.8 (was 0.9) and `InpMaxLev` 15 on the $10K, 10 on the $25K (was 5).
 - If a later account fails, use file 3 from the first funded day of the next one.
 - In the trial, check US100 -> Specification: contract size 20 and volume step 0.01.
 
@@ -122,7 +126,7 @@ Conference Board and UMich dates are estimates: compare with a calendar's red US
   shows the server offset; it must be 120 in winter and 180 in summer.
 - **FundingPips bot permission:** own EA allowed only with proof of ownership. Accepted proof: the uncompiled .mq5,
   version-control history, development evidence, or explaining the logic on a call. Keep this repo's history; Jx must be
-  able to explain the rule (one trade a day at 09:36 New York in the direction of the first 5 minutes, stop 1/8 of the
+  able to explain the rule (one trade a day at 09:36 New York in the direction of the first 6 minutes (09:30 to 09:36), stop 1/8 of the
   usual daily range, target 8x, flat 15:55). Copying between your own FundingPips accounts is allowed; copying from
   outside sources, hedging, opposite-account trading, HFT and the Monthly Competition (no EAs) are not.
 - **FundingPips leverage:** challenge indices 1:20; Master (funded) dynamic 1:50 down to 1:5 at 0.50 lots and above

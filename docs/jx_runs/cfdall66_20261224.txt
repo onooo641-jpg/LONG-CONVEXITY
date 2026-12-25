@@ -1,15 +1,15 @@
 stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
-account | full edge 2024-26 (check) | 66%: 2024-26 | 2016-23 | bad luck 2024-26 | losing | fees a year
-Finotive 1-Phase Pro 100K | 58,588 | 50,050 | 45,136 | 23,879 | 0.0% | 14,664
-Venus 1-Step 100K | 52,341 | 42,491 | 39,170 | 17,488 | 0.0% | 1,468
-Finotive 1-Phase 100K | 41,444 | 34,392 | 31,334 | 12,670 | 0.0% | 9,260
-Blueberry Prime 2-Step 100K | 40,435 | 31,949 | 29,016 | 12,219 | 2.0% | 7,982
-WSFunded Ultra 100K | 32,401 | 25,440 | 23,701 | 5,268 | 1.0% | 4,459
-FundingPips 1-Step Flex 100K | 28,593 | 22,856 | 21,772 | 9,595 | 0.0% | 2,721
-BrightFunded Bright 100K | 28,479 | 22,057 | 16,538 | 2,770 | 4.0% | 5,777
-FXIFY Pay Later 200K | 25,694 | 19,597 | 17,765 | 2,832 | 1.0% | 4,126
-Blueberry Flex 1-Step 100K | 25,188 | 20,507 | 12,464 | 6,330 | 0.0% | 2,515
-FTMO 2-Step Swing 100K | 21,098 | 15,734 | 10,008 | 1,881 | 3.0% | 1,982
-AIFO 2-Step 100K (waiting) | 32,472 | 25,540 | 20,656 | 7,225 | 0.5% | 2,965
-CMC Direct 100K (waiting) | 34,417 | 27,825 | 25,249 | 11,179 | 0.0% | 8,364
-Audacity Ability One 100K (waiting) | 24,063 | 17,831 | 13,087 | 277 | 4.5% | 5,422
+account | full edge 2024-26 (check) | 57%: 2024-26 | 2016-23 | bad luck 2024-26 | losing | fees a year
+Finotive 1-Phase Pro 100K | 58,588 | 47,770 | 43,993 | 22,566 | 0.0% | 14,683
+Venus 1-Step 100K | 52,341 | 39,907 | 37,964 | 16,740 | 0.5% | 1,492
+Finotive 1-Phase 100K | 41,444 | 32,634 | 30,372 | 12,098 | 0.0% | 9,247
+Blueberry Prime 2-Step 100K | 40,435 | 29,881 | 27,929 | 10,652 | 2.0% | 8,064
+WSFunded Ultra 100K | 32,401 | 23,863 | 22,443 | 6,352 | 2.5% | 4,478
+FundingPips 1-Step Flex 100K | 28,593 | 21,370 | 21,009 | 7,384 | 0.0% | 2,773
+BrightFunded Bright 100K | 28,479 | 20,424 | 15,785 | 3,146 | 3.5% | 5,855
+FXIFY Pay Later 200K | 25,694 | 18,210 | 16,755 | 2,414 | 2.0% | 4,078
+Blueberry Flex 1-Step 100K | 25,188 | 18,971 | 11,833 | 3,750 | 0.0% | 2,521
+FTMO 2-Step Swing 100K | 21,098 | 14,236 | 9,557 | 877 | 4.0% | 2,017
+AIFO 2-Step 100K (waiting) | 32,472 | 23,169 | 19,890 | 5,249 | 0.5% | 2,984
+CMC Direct 100K (waiting) | 34,417 | 26,206 | 24,419 | 10,277 | 0.0% | 8,326
+Audacity Ability One 100K (waiting) | 24,063 | 16,320 | 11,820 | -1,881 | 7.5% | 5,474

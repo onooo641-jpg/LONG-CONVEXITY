@@ -8,8 +8,8 @@ A. Real US100 ticks 2024-26, 730 trades; last price 29,919, last stop distance 4
 B. Average trade (result / risk) with x points more cost at today's price
   16-23: +0: +0.146  +1: +0.121  +2: +0.097  +3: +0.072  +5: +0.023  +10: -0.099   earns 0 at +6.0 points
   24-26: +0: +0.164  +1: +0.141  +2: +0.118  +3: +0.094  +5: +0.048  +10: -0.069   earns 0 at +7.0 points
-  bars, on time       : 2016-23 +0.159   2024-26 +0.209
-  bars, 1 minute late : 2016-23 +0.120   2024-26 +0.220
+  bars, on time       : 2016-23 +0.156   2024-26 +0.228
+  bars, 1 minute late : 2016-23 +0.069   2024-26 +0.132
 
 C. Accounts, average $/yr (losing histories); per cent = share of the x = 0 total kept
   16-23 x0     | total  157,022 (100%) | 29,864 (0%) | 16,233 (3%) | 17,343 (1%) | 40,857 (0%) | 26,240 (0%) | 26,485 (1%)

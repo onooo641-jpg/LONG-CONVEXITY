@@ -9,7 +9,7 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout"):
+            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
@@ -30,3 +30,13 @@ def test_after_payout_files():
             margin += max(0., min(lots, hi) - lo) * 20 * 29919 / v
             lo = hi
         assert margin <= size * 2 / 3, (key, margin)
+
+
+def test_ahead_file():
+    """CFDFRISK: the $300-ahead file differs from the after-first-payout file only in name and risk."""
+    from scripts.cfd_presets import AHEAD
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    for key, risk in AHEAD.items():
+        a, b = read(OUT / f"{key}_funded_after_first_payout.set"), read(OUT / f"{key}_funded_once_300_ahead.set")
+        assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpRiskPct"}, key
+        assert float(b["InpRiskPct"]) == risk

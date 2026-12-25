@@ -73,6 +73,7 @@ PAUSE = {"ftmo10k": 3.0, "fundingpips10k": 5.0, "fundingpips25k": 3.0, "fundingp
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
+AHEAD = {"fundingpips10k": 1.4}                             # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
@@ -102,7 +103,7 @@ def fmt(v):
     return str(v)
 
 
-def preset(key, funded, phase2=False, stage2=False):
+def preset(key, funded, phase2=False, stage2=False, ahead=False):
     label, entry, rf, rc, hold, lim, soft, f, extra, magic = FIRMS[key]
     p = dict(COMMON)
     p.update(InpProgram=f"{label} {'funded' if funded else 'challenge'}", InpEntryHHMM=entry, InpF=f,
@@ -119,6 +120,8 @@ def preset(key, funded, phase2=False, stage2=False):
         p.update(InpPausePct=PAUSE[key])
     if stage2:
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=0.8, InpMaxLev=STAGE2[key])
+    if ahead:
+        p.update(InpProgram=f"{label} funded, $300 ahead", InpRiskPct=AHEAD[key])
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
@@ -143,6 +146,10 @@ def main():
         if key in STAGE2:
             path = OUT / f"{key}_funded_after_first_payout.set"
             path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True).encode("utf-16-le"))
+            print(path.name)
+        if key in AHEAD:
+            path = OUT / f"{key}_funded_once_300_ahead.set"
+            path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True, ahead=True).encode("utf-16-le"))
             print(path.name)
 
 

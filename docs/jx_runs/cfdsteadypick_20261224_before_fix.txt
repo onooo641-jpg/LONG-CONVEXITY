@@ -1,0 +1,18 @@
+all 210 settings: SMOOTH on all 14 years picks (575, 0.125, 10) (average +0.190); the bot's setting ranks 4 of 210 there
+all 210 settings: way to pick | picking half | other half | survives | other half <= 0
+  TOP1     | +0.233 | +0.123 | 53% | 2.0%
+  TOP5     | +0.211 | +0.125 | 59% | 0.7%
+  TOP10    | +0.191 | +0.122 | 64% | 0.3%
+  TOP20    | +0.164 | +0.110 | 67% | 0.1%
+  SMOOTH   | +0.189 | +0.145 | 77% | 2.9%
+  ALL0935  | +0.123 | +0.123 | 100% | 0.0%
+  BOT      | +0.175 | +0.175 | 100% | 0.0%
+stops of at least 0.10 (140 settings): SMOOTH on all 14 years picks (575, 0.1, 10) (average +0.211); the bot's setting ranks 4 of 140 there
+stops of at least 0.10 (140 settings): way to pick | picking half | other half | survives | other half <= 0
+  TOP1     | +0.203 | +0.123 | 61% | 2.2%
+  TOP5     | +0.175 | +0.109 | 62% | 0.7%
+  TOP10    | +0.158 | +0.100 | 63% | 0.3%
+  TOP20    | +0.139 | +0.093 | 67% | 0.0%
+  SMOOTH   | +0.194 | +0.149 | 77% | 2.8%
+  ALL0935  | +0.114 | +0.114 | 100% | 0.0%
+  BOT      | +0.175 | +0.175 | 100% | 0.0%

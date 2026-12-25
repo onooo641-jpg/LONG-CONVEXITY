@@ -1146,7 +1146,7 @@ REGISTER["FundingPips 1-Step Flex 100K (CFD bot)"] = {
     "copy_trading_limits": ("ok", FPH + "34505029138449", "Copying between own FundingPips accounts allowed; inbound copy "
                             "banned (bot runs natively, not copied)."),
     "device_ip_vps": ("risk", FPH + "34505029138449", "VPN and VPS banned; IP region must stay consistent. Run on Jx's PC."),
-    "stacking_gambling_rolling": ("ok", FPH + "47328410434065", "Responsible Trading Policy: discretionary review; fixed "
+    "stacking_gambling_rolling": ("risk", FPH + "47328410434065", "$10K file at 1.4% once $308 ahead (CFDFRISK): about $140 a trade, about 31% of the account as margin, below the challenge risk of 1.5%; the 1% strike rule is written only under On Demand, so go back to 0.8% at any warning. Responsible Trading Policy: discretionary review; fixed "
                                   "1-1.5% risk, no size-up after losses."),
 }
 WU = "wsfunded.com/en/faq (Wall Street ULTRA section; render cfd56a raw, 2026-12-17)"

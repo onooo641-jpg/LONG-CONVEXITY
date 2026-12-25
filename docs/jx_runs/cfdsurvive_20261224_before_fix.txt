@@ -1,0 +1,7 @@
+Method 1, settings like ours: picking half +0.218, other half +0.144, 1.5 settings a split -> 66% survives
+Method 2, regression: middle +0.035, slope on 7 years 0.68, on 14 years 0.81; ours +0.175 -> true +0.149 = 85% survives; leaving out one year 80% to 85%
+Context: chosen on 2016-23 +0.159, on 2010-15 +0.187 = 117% (range 4% to 340%)
+Headline (the lower): 66%
+Accounts at that share, average $/yr (losing histories)
+  16-23: total 129,958 | FundingPips 25,387 (0%) | FTMO 12,545 (4%) | Blueberry Flex 14,053 (2%) | Blueberry Prime 34,271 (0%) | FXIFY Pay Later 21,893 (0%) | BrightFunded Bright 21,808 (3%)
+  24-26: total 144,442 | FundingPips 25,352 (0%) | FTMO 15,704 (3%) | Blueberry Flex 20,521 (0%) | Blueberry Prime 35,390 (1%) | FXIFY Pay Later 21,915 (1%) | BrightFunded Bright 25,560 (2%)

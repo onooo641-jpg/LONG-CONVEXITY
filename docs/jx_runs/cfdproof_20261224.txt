@@ -1,13 +1,13 @@
-outside the window, NQ 2010-12: 181 trades, average +0.178
-outside the window, NQ 29 Oct - 1 Dec 2026: 22 trades, average +0.338
+outside the window, NQ 2010-12: 179 trades, average -0.078
+outside the window, NQ 29 Oct - 1 Dec 2026: 22 trades, average +0.739
 
-1. 210 settings, 3300 trades for the bot's setting, 2013 - Oct 2026
-  bot (575, 0.125, 8): average +0.175, t 3.61, rank 7; best (575, 0.075, 8): +0.212, t 3.92; settings above 0: 72%; middle setting +0.037
-  best of 210 worthless settings reaches the bot's t in 1.6% of histories, the best setting's t in 0.5%; the bot's setting alone (no picking) 0.00%
+1. 210 settings, 3312 trades for the bot's setting, 2013 - Oct 2026
+  bot (575, 0.125, 8): average +0.154, t 3.22, rank 1; best (575, 0.125, 8): +0.154, t 3.22; settings above 0: 62%; middle setting +0.023
+  best of 210 worthless settings reaches the bot's t in 4.0% of histories, the best setting's t in 4.0%; the bot's setting alone (no picking) 0.02%
 
 2. Pick on 7 years, measure on the other 7 (3432 splits)
-  picked half +0.233, other half +0.123 -> share that survives 53%; other half at or below 0 in 2.0%; below the middle setting in 6.0%
-  picked most: (575, 0.05, 8) 20%, (575, 0.075, 8) 15%, (575, 0.125, 10) 9%, (575, 0.1, 10) 9%
+  picked half +0.182, other half +0.090 -> share that survives 50%; other half at or below 0 in 10.5%; below the middle setting in 17.3%
+  picked most: (575, 0.125, 10) 26%, (575, 0.1, 10) 24%, (575, 0.125, 8) 13%, (585, 0.125, 10) 6%
 
-3. Bot's setting in 3432 halves of the years: average +0.175, worst half +0.064, above 0 in 100.0%
-  by year: 2013 +0.17  2014 +0.51  2015 -0.09  2016 +0.19  2017 +0.17  2018 -0.04  2019 +0.26  2020 +0.19  2021 +0.27  2022 +0.22  2023 +0.01  2024 +0.28  2025 +0.27  2026 +0.05
+3. Bot's setting in 3432 halves of the years: average +0.154, worst half +0.019, above 0 in 100.0%
+  by year: 2013 -0.06  2014 +0.46  2015 -0.18  2016 +0.16  2017 +0.10  2018 +0.03  2019 +0.28  2020 +0.03  2021 +0.31  2022 +0.22  2023 +0.12  2024 +0.42  2025 +0.17  2026 +0.07

@@ -154,3 +154,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Dropping a small FXIFY account to buy a bigger one | 24 Dec 2026 | You lose more than the bigger account brings in |
 | Adding Finotive, Blueberry or WSFunded early in small sizes | 24 Dec 2026 | Fees drain a small budget: typical profit 26 to 34% lower on average |
 | FundingPips 2-Step Pro (weekly payouts) | 24 Dec 2026 | Slower and costs more than the 1-Step, because there are two phases |
+| 1.4% risk on the funded FundingPips $25K once four fees ahead | 25 Dec 2026 | +49% profit, but the bad-case cash rose by $1 to $4. The $10K version passed |
+| 1.4% risk on the funded $10K straight after the first payout, or once $154 ahead | 25 Dec 2026 | Same gain, but the bad-case cash rose by $11 to $52. Waiting until $308 ahead fixed it |

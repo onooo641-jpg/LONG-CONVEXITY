@@ -1,46 +1,46 @@
 1. IS THE EDGE CERTAIN? result / stop distance after costs, new code
-  NQ 2016-23 (settings chosen here)   1973 trades | average +0.159 | t +2.56 | winners 19% | re-drawn histories <= 0: 0.4% | range +0.06 to +0.26
-  NQ 2024 - 28 Oct 2026                702 trades | average +0.209 | t +1.98 | winners 20% | re-drawn histories <= 0: 0.8% | range +0.06 to +0.37
-  NQ 2010-15                           806 trades | average +0.187 | t +1.85 | winners 18% | re-drawn histories <= 0: 4.4% | range +0.01 to +0.38
-  NQ 29 Oct - 1 Dec 2026                22 trades | average +0.338 | t +0.50 | winners 18% | re-drawn histories <= 0: 25.3% | range -1.03 to +0.74
+  NQ 2016-23 (settings chosen here)   1987 trades | average +0.156 | t +2.51 | winners 19% | re-drawn histories <= 0: 0.5% | range +0.06 to +0.26
+  NQ 2024 - 28 Oct 2026                701 trades | average +0.228 | t +2.16 | winners 20% | re-drawn histories <= 0: 0.0% | range +0.10 to +0.36
+  NQ 2010-15                           803 trades | average +0.034 | t +0.36 | winners 17% | re-drawn histories <= 0: 36.2% | range -0.12 to +0.19
+  NQ 29 Oct - 1 Dec 2026                22 trades | average +0.739 | t +0.98 | winners 23% | re-drawn histories <= 0: 25.3% | range -1.03 to +1.26
   US100 ticks 2024-26 (audited list)   727 trades | average +0.164 | t +1.59 | winners 21% | re-drawn histories <= 0: 2.3% | range +0.03 to +0.30
      trades needed for t = 2 at that average: 1,144 (about 250 a year)
-     same days, new code on bars against the audited ticks: 87% of trades within 0.25; averages +0.206 / +0.172
-  ES 2010-2015                        1293 trades | average +0.059 | t +0.79 | winners 17% | re-drawn histories <= 0: 21.5% | range -0.07 to +0.18
-  YM 2010-2015                        1333 trades | average +0.020 | t +0.28 | winners 18% | re-drawn histories <= 0: 39.7% | range -0.10 to +0.14
-  RTY 2017-2026                       2274 trades | average +0.076 | t +1.36 | winners 18% | re-drawn histories <= 0: 9.8% | range -0.02 to +0.17
-  all unused sets together            5706 trades | average +0.075 | t +2.10 | winners 18% | re-drawn histories <= 0: 4.3% | range +0.00 to +0.15
+     same days, new code on bars against the audited ticks: 98% of trades within 0.25; averages +0.228 / +0.170
+  ES 2010-2015                        1303 trades | average -0.072 | t -1.04 | winners 16% | re-drawn histories <= 0: 84.6% | range -0.19 to +0.05
+  YM 2010-2015                        1344 trades | average -0.016 | t -0.23 | winners 17% | re-drawn histories <= 0: 59.7% | range -0.13 to +0.11
+  RTY 2017-2026                       2283 trades | average +0.119 | t +2.13 | winners 19% | re-drawn histories <= 0: 2.1% | range +0.02 to +0.21
+  all unused sets together            5733 trades | average +0.032 | t +0.92 | winners 18% | re-drawn histories <= 0: 22.4% | range -0.04 to +0.10
 
 2. DO A FEW WINNERS CARRY IT?
-  2016-23       : 1973 trades, 8% hit the full target (162); 40 best trades (2.0%) carry the whole profit; without 20 best +0.079; without 20 best and 20 worst +0.091; months above 0: 57%, quarters 72%
-  2024-26 bars  : 702 trades, 8% hit the full target (59); 19 best trades (2.7%) carry the whole profit; without 20 best -0.018; without 20 best and 20 worst +0.014; months above 0: 56%, quarters 75%
+  2016-23       : 1987 trades, 8% hit the full target (165); 39 best trades (2.0%) carry the whole profit; without 20 best +0.076; without 20 best and 20 worst +0.089; months above 0: 50%, quarters 72%
+  2024-26 bars  : 701 trades, 9% hit the full target (60); 21 best trades (3.0%) carry the whole profit; without 20 best +0.001; without 20 best and 20 worst +0.034; months above 0: 68%, quarters 67%
   2024-26 ticks : 727 trades, 8% hit the full target (60); 16 best trades (2.2%) carry the whole profit; without 20 best -0.055; without 20 best and 20 worst -0.019; months above 0: 65%, quarters 50%
-  coin bot 2024-26 (both directions): without its best 2.8% of trades -0.207 (with them +0.026)
+  coin bot 2024-26 (both directions): without its best 2.9% of trades -0.229 (with them +0.005)
 
 3. IS 2026 FLAT, AND IS THAT UNUSUAL?
-  bars: 206 trades, average +0.049; 2016-25 average +0.182; chance of a year this weak with that edge 25%; past stretches of 206 trades this weak or weaker: 19%
-     by month, total result in units of risk: 01 +7.7  02 +14.3  03 -8.8  04 -11.0  05 +11.4  06 +0.7  07 -12.3  08 +1.0  09 +13.0  10 -6.0
+  bars: 207 trades, average +0.067; 2016-25 average +0.184; chance of a year this weak with that edge 28%; past stretches of 207 trades this weak or weaker: 19%
+     by month, total result in units of risk: 01 +7.0  02 +12.1  03 -8.9  04 -11.4  05 +10.3  06 -0.4  07 -5.3  08 +8.9  09 +3.9  10 -2.4
   ticks: 213 trades, average +0.012; 2016-25 average +0.162; chance of a year this weak with that edge 21%; past stretches of 213 trades this weak or weaker: 7%
      by month, total result in units of risk: 01 +4.9  02 +11.9  03 -9.8  04 -11.7  05 +6.8  06 -1.4  07 -6.3  08 +8.3  09 +3.3  10 -3.3
-  bars including 29 Oct - 1 Dec: average +0.077
+  bars including 29 Oct - 1 Dec: average +0.132
 
 4. DOES 2016-23 FLATTER? 60 settings on NQ
-  2010-15: chosen +0.187 (rank 3 of 60) | average of all settings +0.041 | best +0.224 | settings above 0: 70%
-  2016-23: chosen +0.159 (rank 11 of 60) | average of all settings +0.065 | best +0.289 | settings above 0: 75%
-  2024-26: chosen +0.209 (rank 1 of 60) | average of all settings +0.053 | best +0.209 | settings above 0: 72%
-     entry 09:35: 2010-15 +0.140 / 2016-23 +0.166 / 2024-26 +0.070
-     entry 09:45: 2010-15 -0.040 / 2016-23 +0.014 / 2024-26 +0.089
-     entry 10:00: 2010-15 +0.023 / 2016-23 +0.016 / 2024-26 +0.000
-     2016: best before it 09:35, stop 0.05, target 10x -> +0.763   (bot's fixed setting +0.188)
-     2017: best before it 09:35, stop 0.05, target 10x -> +0.156   (bot's fixed setting +0.165)
-     2018: best before it 09:35, stop 0.05, target 10x -> +0.272   (bot's fixed setting -0.045)
-     2019: best before it 09:35, stop 0.05, target 10x -> +0.403   (bot's fixed setting +0.257)
-     2020: best before it 09:35, stop 0.05, target 10x -> +0.405   (bot's fixed setting +0.193)
-     2021: best before it 09:35, stop 0.05, target 10x -> +0.308   (bot's fixed setting +0.274)
-     2022: best before it 09:35, stop 0.05, target 10x -> -0.013   (bot's fixed setting +0.223)
-     2023: best before it 09:35, stop 0.05, target 10x -> +0.021   (bot's fixed setting +0.013)
-     2024: best before it 09:35, stop 0.05, target 10x -> -0.342   (bot's fixed setting +0.279)
-     2025: best before it 09:35, stop 0.05, target 10x -> +0.257   (bot's fixed setting +0.272)
-     2026: best before it 09:35, stop 0.05, target 10x -> +0.039   (bot's fixed setting +0.049)
-  walk-forward 2016-26                2675 trades | average +0.208 | t +3.01 | winners 13% | re-drawn histories <= 0: 0.1% | range +0.10 to +0.32
-  bot's fixed setting 2016-26         2675 trades | average +0.172 | t +3.21 | winners 19% | re-drawn histories <= 0: 0.1% | range +0.09 to +0.26
+  2010-15: chosen +0.034 (rank 9 of 60) | average of all settings -0.057 | best +0.086 | settings above 0: 27%
+  2016-23: chosen +0.156 (rank 6 of 60) | average of all settings +0.054 | best +0.179 | settings above 0: 78%
+  2024-26: chosen +0.228 (rank 2 of 60) | average of all settings +0.048 | best +0.272 | settings above 0: 62%
+     entry 09:35: 2010-15 -0.045 / 2016-23 +0.110 / 2024-26 +0.134
+     entry 09:45: 2010-15 -0.010 / 2016-23 +0.044 / 2024-26 +0.062
+     entry 10:00: 2010-15 -0.114 / 2016-23 +0.008 / 2024-26 -0.053
+     2016: best before it 09:35, stop 0.125, target 10x -> +0.167   (bot's fixed setting +0.158)
+     2017: best before it 09:35, stop 0.075, target 10x -> +0.241   (bot's fixed setting +0.095)
+     2018: best before it 09:35, stop 0.075, target 10x -> -0.047   (bot's fixed setting +0.028)
+     2019: best before it 09:35, stop 0.075, target 10x -> +0.387   (bot's fixed setting +0.276)
+     2020: best before it 09:35, stop 0.075, target 10x -> -0.090   (bot's fixed setting +0.027)
+     2021: best before it 09:35, stop 0.1, target 10x -> +0.141   (bot's fixed setting +0.314)
+     2022: best before it 09:35, stop 0.125, target 10x -> +0.233   (bot's fixed setting +0.222)
+     2023: best before it 09:35, stop 0.125, target 10x -> +0.090   (bot's fixed setting +0.123)
+     2024: best before it 09:35, stop 0.125, target 10x -> +0.424   (bot's fixed setting +0.420)
+     2025: best before it 09:35, stop 0.125, target 10x -> +0.010   (bot's fixed setting +0.172)
+     2026: best before it 09:35, stop 0.1, target 10x -> +0.031   (bot's fixed setting +0.067)
+  walk-forward 2016-26                2688 trades | average +0.146 | t +2.48 | winners 16% | re-drawn histories <= 0: 0.2% | range +0.06 to +0.23
+  bot's fixed setting 2016-26         2688 trades | average +0.175 | t +3.27 | winners 19% | re-drawn histories <= 0: 0.0% | range +0.09 to +0.26

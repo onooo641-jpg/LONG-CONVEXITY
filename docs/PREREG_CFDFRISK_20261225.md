@@ -28,3 +28,8 @@ Profit $10K +68% / +67%, $25K +51% / +49%; typical own cash, days and first year
 ## Addendum B (before running, the last version of this idea): a four-fee cushion
 - **Rule:** as Addendum A, but 1.4% starts only once payouts received minus all fees paid is at least **four** challenge fees (**$308** on the $10K, **$1,020** on the $25K). Reason: from there about six failures in a row are needed before own cash goes deeper than it already did. One-way switch, known in time.
 - **Fresh seeds 51-56 only**, same checks, same bar, same baseline. If a size fails, it keeps the 0.8% file; no further thresholds are tried.
+
+## Result of Addendum B (seeds 51-56): PASS at $10K, FAIL at $25K
+$10K at 57%: $2,298 -> $3,851 (+68%) and $2,416 -> $4,025 (+67%); days 61 / 67 and typical own cash $154 unchanged; bad-case own cash $585 -> $563 and $539 -> $539; first year typical $2,006 -> $3,199 and $2,046 -> $3,261. $25K +49% / +49% but bad-case own cash +$1 / +$4: keeps the 0.8% file. **Adopted for $10K only** (`fundingpips10k_funded_once_300_ahead.set`).
+Third threshold tried on this idea; the profit gain was +64% to +71% in every version, only the cash check moved. If FundingPips applied strikes to Bi-Weekly accounts the profit falls 84-88%, so the instruction is to go back to 0.8% at the first warning.
+Not verified live: the lot step, the terminal's margin, and that no strike appears on a Bi-Weekly account.
