@@ -1,0 +1,8 @@
+20:00 Tokyo      all   trades  1968, stop 5 points | 2016-23 -0.508 (t -8.5) | halves -0.705 -0.324 | 2010-15 -1.849 | fail
+20:00 Tokyo      clean trades   962, stop 5 points | 2016-23 -0.554 (t -6.4) | halves -0.795 -0.272 | 2010-15 -1.844 | fail
+02:00 Frankfurt  all   trades  1995, stop 8 points | 2016-23 -0.292 (t -4.9) | halves -0.523 -0.069 | 2010-15 -0.981 | fail
+02:00 Frankfurt  clean trades   967, stop 8 points | 2016-23 -0.297 (t -3.4) | halves -0.517 -0.051 | 2010-15 -0.931 | fail
+03:00 London     all   trades  2001, stop 8 points | 2016-23 -0.400 (t -7.1) | halves -0.689 -0.117 | 2010-15 -1.049 | fail
+03:00 London     clean trades   969, stop 8 points | 2016-23 -0.384 (t -4.7) | halves -0.601 -0.144 | 2010-15 -1.063 | fail
+08:30 US data    all   trades  2019, stop 3 points | 2016-23 -0.951 (t -16.5) | halves -1.572 -0.341 | 2010-15 -2.477 | fail
+08:30 US data    clean trades   999, stop 3 points | 2016-23 -0.969 (t -11.6) | halves -1.630 -0.297 | 2010-15 -2.528 | fail

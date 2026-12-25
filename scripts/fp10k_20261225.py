@@ -66,6 +66,9 @@ class Arm:
     c2: float = 0.                                                          # funded: from this cleanness the size is x xh, below it x xl (0 = off)
     xl: float = 1.
     xh: float = 1.
+    rs: int = 0                                                             # CFDDAYS C: reset price after a failure (12% / 7% off): 1 = always, 2 = not for an account that is itself a reset
+    ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
+    now: bool = False                                                       # CFDDAYS A2: the clock starts with a smallest trade on the day the account opens
     st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits for a trade, 1 = smallest trade
 
 
@@ -225,6 +228,7 @@ def run(path, a, edge="66"):
     cap, frac, old_news = p["cap"], p["FRAC"], p["NEWS"]
     lo, hi = (int(np.datetime64(x, "m").astype("int64")) for x in (p["LO"], p["HI"]))
     three = a.first3 > 0
+    isreset = False
     ev = [(lo, -(FEE3 if three else FEE2))]
     req, coming, pot, paid = [], [], ev[0][1], math.inf
     first_chain, locked, big = True, None, math.inf                            # locked: funded risk fixed at the purchase (old engine, after the first re-buy beyond 8 fees)
@@ -282,6 +286,13 @@ def run(path, a, edge="66"):
             if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
         if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):
+            if funded and a.ask and a.open and t0 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
+                pay(t0, t0)
+                req_n += 1
+                done = wd_add(day, a.proc)
+                start_day = done + 1
+                due = (done + 14) * DAY + t0 % DAY
+                continue
             if not funded or not a.st or not tiny:
                 continue                                                    # messy opening move: no trade
             if a.st < 0:
@@ -323,12 +334,18 @@ def run(path, a, edge="66"):
         t1 = ex[i] + sh * DAY
         dead = bal - mae <= -.12 * K or mae >= limit
         if dead or (bal + net <= (a.qf if funded else a.qc) * K and pot >= a.qg * FEE2):    # breach (or dropped): buy again at once
+            three0 = three
             if pot >= a.n3 * FEE2 and a.v3:
                 first_chain, three = False, True
             elif not first_chain or three:
                 three = False
             locked = None if first_chain else (a.rf1 if pot >= a.n1 * FEE2 else a.rf0)
             fee = FEE3 if three else FEE2
+            if a.rs and three == three0 and not (a.rs == 2 and isreset):      # same product again: the dashboard's reset
+                fee *= .93 if funded else .88
+                isreset = True
+            else:
+                isreset = False
             ev.append((t1, -fee))
             pot -= fee
             er = a.er3 if three else a.er
@@ -339,6 +356,9 @@ def run(path, a, edge="66"):
             if bal >= .12 * K:
                 funded, bal, due, req_n = True, 0., None, 0
                 start_day = wd_add(day, a.wait) + 1 if a.wait else -1
+                if a.now and a.wait:
+                    due = (start_day - 1 + 14) * DAY
+                    bal -= 1.
             continue
         if a.open and t1 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):    # request after today's close
             pay(t1, t1)

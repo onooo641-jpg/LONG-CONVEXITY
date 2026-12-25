@@ -82,7 +82,9 @@ class Arm:
     cf: float = 0.                                                          # CFDAGREE: least cleanness of the opening move on funded accounts
     rf: float = 1.                                                          # x the funded risk (before and after the first payout)
     cf2: float = 0.                                                         # CFDCLEAN2: least cleanness on funded accounts once a payout has ever been made
+    ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits, 1 = a trade at 0.1% risk
+    rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
     rf2: float = 1.                                                         # x the funded risk from then on
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
 
@@ -183,6 +185,12 @@ def run(path, F, a, edge="66"):
                 continue
         tiny = funded and not F.qdays and tiny
         if funded and (a.cf and p["eff"][i] < a.cf or ever and a.cf2 and p["eff"][i] < a.cf2):
+            if a.ask and opn and not F.qdays and t0 >= due and ready():
+                pay(t0)
+                done = N.wd_add(day, proc)
+                start = done + 1 if proc else -1
+                due = (done + F.every) * DAY + t0 % DAY
+                continue
             if not a.st or not tiny:
                 continue                                                    # messy opening move: no trade
             if a.st < 0:
@@ -223,8 +231,8 @@ def run(path, F, a, edge="66"):
             struck = True
             lost = strikes >= F.strike[1]
         if lost:
-            if funded and F.reset and not used:
-                ev.append((t1, -F.reset))
+            if F.reset and not used and (funded or str(ph + 1) in a.rs and not ("f" in a.rs and ever)):
+                ev.append((t1, -(F.reset if funded else (.7 if ph == 0 else 1.) * F.fee)))
                 used = True
                 fresh()
                 start = N.wd_add(day, wait) + 1 if wait else -1

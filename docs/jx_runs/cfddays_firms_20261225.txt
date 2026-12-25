@@ -1,0 +1,108 @@
+  slow  16-23 today  38,732/yr, day  43, own cash 2,742 /  8,226, year 1  35,378, red  3.5%
+             new    38,856/yr, day  43, own cash 2,742 /  8,226, year 1  35,303, red  3.2% | +0.3%
+  slow  24-26 today  40,799/yr, day  42, own cash 1,828 /  7,901, year 1  38,805, red  2.1%
+             new    40,902/yr, day  42, own cash 1,828 /  7,901, year 1  39,149, red  2.1% | +0.3%
+  quick 16-23 today  39,563/yr, day  37, own cash 2,742 /  9,140, year 1  36,368, red  3.6%
+             new    39,646/yr, day  37, own cash 2,742 /  9,140, year 1  36,288, red  3.5% | +0.2%
+  quick 24-26 today  40,758/yr, day  36, own cash 1,828 /  8,226, year 1  39,771, red  1.6%
+             new    40,953/yr, day  36, own cash 1,828 /  8,226, year 1  40,177, red  1.5% | +0.5%
+RESULT Finotive 1-Phase Pro: PASS
+  slow  16-23 today  56,403/yr, day  63, own cash   450 /  1,800, year 1  49,076, red  1.0%
+             new    56,473/yr, day  60, own cash   450 /  1,800, year 1  48,113, red  1.0% | +0.1%
+  slow  24-26 today  58,315/yr, day  60, own cash   450 /  1,350, year 1  54,287, red  0.5%
+             new    58,493/yr, day  59, own cash   450 /  1,350, year 1  54,529, red  0.5% | +0.3%
+  quick 16-23 today  59,674/yr, day  58, own cash   450 /  1,800, year 1  52,971, red  1.0%
+             new    59,591/yr, day  57, own cash   450 /  1,800, year 1  53,032, red  1.0% | -0.1%
+  quick 24-26 today  61,293/yr, day  59, own cash   450 /  1,800, year 1  57,802, red  0.6%
+             new    60,903/yr, day  58, own cash   450 /  1,634, year 1  56,834, red  0.6% | -0.6%
+RESULT Venus 1-Step: FAIL: slow 66 16-23 year 1; quick 66 16-23 profit; quick 66 24-26 profit; quick 66 24-26 year 1
+  slow  16-23 today  22,328/yr, day  66, own cash 1,332 /  4,662, year 1  19,281, red  4.6%
+             new    22,464/yr, day  66, own cash 1,332 /  4,662, year 1  19,675, red  4.4% | +0.6%
+  slow  24-26 today  20,774/yr, day  64, own cash 1,332 /  3,996, year 1  19,606, red  2.4%
+             new    21,401/yr, day  64, own cash 1,332 /  3,996, year 1  20,139, red  2.2% | +3.0%
+  quick 16-23 today  24,877/yr, day  60, own cash 1,332 /  4,662, year 1  20,608, red  3.0%
+             new    24,920/yr, day  60, own cash 1,332 /  4,662, year 1  20,741, red  3.1% | +0.2%
+  quick 24-26 today  21,694/yr, day  59, own cash 1,332 /  3,996, year 1  20,293, red  2.2%
+             new    21,729/yr, day  59, own cash 1,332 /  3,996, year 1  20,563, red  2.1% | +0.2%
+RESULT FundingPips Flex: PASS
+  slow  16-23 today   3,579/yr, day  44, own cash   330 /  1,293, year 1   3,078, red  7.2%
+             new     3,608/yr, day  44, own cash   330 /  1,268, year 1   3,129, red  7.2% | +0.8%
+  slow  24-26 today   3,772/yr, day  39, own cash   282 /    990, year 1   3,532, red  4.6%
+             new     3,784/yr, day  39, own cash   282 /    990, year 1   3,562, red  4.8% | +0.3%
+  quick 16-23 today   3,673/yr, day  37, own cash   330 /  1,320, year 1   3,234, red  7.4%
+             new     3,693/yr, day  37, own cash   330 /  1,320, year 1   3,268, red  7.2% | +0.5%
+  quick 24-26 today   3,732/yr, day  37, own cash   330 /  1,100, year 1   3,529, red  4.5%
+             new     3,753/yr, day  37, own cash   330 /  1,100, year 1   3,520, red  4.6% | +0.6%
+RESULT Finotive 1-Phase 10K: PASS
+  slow  16-23 today   3,531/yr, day  81, own cash   336 /  1,456, year 1   2,772, red 10.4%
+             new     3,533/yr, day  81, own cash   336 /  1,456, year 1   2,774, red 10.2% | +0.1%
+  slow  24-26 today   3,464/yr, day  80, own cash   336 /  1,120, year 1   3,065, red  6.0%
+             new     3,471/yr, day  80, own cash   336 /  1,120, year 1   3,077, red  6.0% | +0.2%
+  quick 16-23 today   3,544/yr, day  74, own cash   361 /  1,456, year 1   2,931, red 10.1%
+             new     3,536/yr, day  74, own cash   361 /  1,456, year 1   2,931, red 10.1% | -0.2%
+  quick 24-26 today   3,396/yr, day  77, own cash   336 /  1,312, year 1   2,991, red  8.9%
+             new     3,400/yr, day  77, own cash   336 /  1,312, year 1   3,011, red  8.9% | +0.1%
+RESULT Blueberry Prime 10K: FAIL: quick 66 16-23 profit
+  slow  16-23 today   2,714/yr, day  88, own cash   237 /    869, year 1   2,195, red  8.8%
+             new     2,689/yr, day  88, own cash   237 /    869, year 1   2,164, red  8.8% | -0.9%
+  slow  24-26 today   2,689/yr, day  86, own cash   158 /    632, year 1   2,402, red  6.9%
+             new     2,699/yr, day  85, own cash   158 /    632, year 1   2,404, red  6.8% | +0.4%
+  quick 16-23 today   2,936/yr, day  80, own cash   237 /    948, year 1   2,492, red  9.5%
+             new     2,921/yr, day  80, own cash   237 /    948, year 1   2,478, red  9.6% | -0.5%
+  quick 24-26 today   2,691/yr, day  80, own cash   158 /    632, year 1   2,449, red  5.6%
+             new     2,705/yr, day  80, own cash   158 /    632, year 1   2,454, red  5.8% | +0.5%
+RESULT WSFunded Ultra 10K: FAIL: slow 66 16-23 profit; slow 66 16-23 year 1; slow bad 16-23 profit; quick 66 16-23 profit
+  slow  16-23 today   2,030/yr, day  93, own cash   384 /  1,562, year 1   1,398, red 20.4%
+             new     1,972/yr, day  92, own cash   384 /  1,632, year 1   1,347, red 20.9% | -2.9%
+  slow  24-26 today   1,967/yr, day  93, own cash   288 /  1,440, year 1   1,663, red 18.4%
+             new     1,959/yr, day  88, own cash   288 /  1,428, year 1   1,647, red 16.8% | -0.4%
+  quick 16-23 today   2,218/yr, day  84, own cash   384 /  1,632, year 1   1,710, red 19.8%
+             new     2,186/yr, day  80, own cash   384 /  1,632, year 1   1,758, red 19.2% | -1.4%
+  quick 24-26 today   2,097/yr, day  85, own cash   288 /  1,315, year 1   1,858, red 15.1%
+             new     2,105/yr, day  84, own cash   288 /  1,300, year 1   1,886, red 15.1% | +0.4%
+RESULT BrightFunded 10K: FAIL: slow 66 16-23 profit; slow 66 16-23 year 1; slow 66 16-23 bad-case cash; slow 66 24-26 profit; slow full 16-23 profit; slow bad 16-23 profit; quick 66 16-23 profit; quick full 16-23 profit; quick bad 16-23 profit
+  slow  16-23 today   1,099/yr, day 128, own cash   168 /    466, year 1     577, red 25.9%
+             new     1,099/yr, day 128, own cash   168 /    466, year 1     577, red 25.9% | +0.0%
+  slow  24-26 today   1,104/yr, day 126, own cash   102 /    394, year 1     780, red 20.9%
+             new     1,104/yr, day 126, own cash   102 /    394, year 1     780, red 20.9% | +0.0%
+  quick 16-23 today   1,167/yr, day 121, own cash   168 /    455, year 1     644, red 23.8%
+             new     1,167/yr, day 121, own cash   168 /    455, year 1     644, red 23.8% | +0.0%
+  quick 24-26 today   1,112/yr, day 121, own cash   119 /    440, year 1     691, red 19.8%
+             new     1,112/yr, day 121, own cash   119 /    440, year 1     691, red 19.8% | +0.0%
+RESULT FXIFY Pay Later 200K 10K: PASS
+  slow  16-23 today   1,581/yr, day 149, own cash   294 /    882, year 1   1,056, red 22.0%
+             new     1,571/yr, day 148, own cash   294 /    882, year 1   1,046, red 21.5% | -0.6%
+  slow  24-26 today   1,711/yr, day 136, own cash   196 /    831, year 1   1,355, red 16.8%
+             new     1,760/yr, day 135, own cash   196 /    784, year 1   1,447, red 16.0% | +2.8%
+  quick 16-23 today   1,660/yr, day 143, own cash   294 /    882, year 1   1,139, red 20.4%
+             new     1,632/yr, day 140, own cash   294 /    882, year 1   1,107, red 20.8% | -1.7%
+  quick 24-26 today   1,826/yr, day 126, own cash   196 /    784, year 1   1,527, red 14.0%
+             new     1,806/yr, day 126, own cash   196 /    784, year 1   1,470, red 13.6% | -1.1%
+RESULT FTMO Swing 10K: FAIL: slow 66 16-23 profit; quick 66 16-23 profit; quick 66 16-23 year 1; quick 66 24-26 profit; quick 66 24-26 year 1; quick full 16-23 profit; quick bad 24-26 profit
+  slow  16-23 today   3,310/yr, day  77, own cash   237 /    869, year 1   2,710, red  8.0%
+             new     3,346/yr, day  74, own cash   237 /    869, year 1   2,750, red  8.1% | +1.1%
+  slow  24-26 today   3,514/yr, day  72, own cash   158 /    632, year 1   3,003, red  4.4%
+             new     3,680/yr, day  72, own cash   158 /    632, year 1   3,274, red  4.8% | +4.7%
+  quick 16-23 today   3,688/yr, day  66, own cash   237 /    869, year 1   3,030, red  8.0%
+             new     3,677/yr, day  65, own cash   237 /    869, year 1   2,989, red  8.0% | -0.3%
+  quick 24-26 today   4,033/yr, day  64, own cash   158 /    601, year 1   3,665, red  3.6%
+             new     3,979/yr, day  63, own cash   158 /    591, year 1   3,591, red  3.5% | -1.3%
+RESULT AIFO 2-Step 10K: FAIL: quick 66 16-23 profit; quick 66 16-23 year 1; quick 66 24-26 profit; quick 66 24-26 year 1; quick full 24-26 profit; quick bad 24-26 profit
+  slow  16-23 today   2,600/yr, day  38, own cash   634 /  2,658, year 1   2,157, red 18.1%
+             new     2,599/yr, day  38, own cash   634 /  2,658, year 1   2,157, red 18.1% | -0.0%
+  slow  24-26 today   2,782/yr, day  39, own cash   447 /  1,937, year 1   2,603, red 10.5%
+             new     2,780/yr, day  39, own cash   447 /  1,937, year 1   2,603, red 10.5% | -0.1%
+  quick 16-23 today   2,613/yr, day  36, own cash   634 /  2,658, year 1   2,174, red 17.5%
+             new     2,612/yr, day  36, own cash   634 /  2,658, year 1   2,174, red 17.5% | -0.0%
+  quick 24-26 today   2,793/yr, day  37, own cash   447 /  1,937, year 1   2,616, red 10.1%
+             new     2,791/yr, day  37, own cash   447 /  1,937, year 1   2,616, red 10.1% | -0.1%
+RESULT CMC Direct 10K: FAIL: slow 66 16-23 profit; slow 66 24-26 profit; quick 66 16-23 profit; quick 66 24-26 profit
+  slow  16-23 today   1,671/yr, day 203, own cash   553 /  2,054, year 1     693, red 27.3%
+             new     1,669/yr, day 203, own cash   553 /  2,054, year 1     693, red 27.3% | -0.1%
+  slow  24-26 today   2,309/yr, day 157, own cash   395 /  1,580, year 1   1,919, red 16.8%
+             new     2,315/yr, day 157, own cash   395 /  1,580, year 1   1,919, red 16.8% | +0.3%
+  quick 16-23 today   1,820/yr, day 211, own cash   553 /  2,133, year 1     687, red 27.1%
+             new     1,817/yr, day 211, own cash   553 /  2,133, year 1     687, red 27.1% | -0.1%
+  quick 24-26 today   2,263/yr, day 157, own cash   395 /  1,738, year 1   1,852, red 18.5%
+             new     2,266/yr, day 157, own cash   395 /  1,738, year 1   1,852, red 18.5% | +0.1%
+RESULT Audacity Ability One 10K: FAIL: slow 66 16-23 profit; quick 66 16-23 profit
