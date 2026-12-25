@@ -1,0 +1,39 @@
+FundingPips 10K: 54 arms
+   today   5,289/yr, day  56 (slow 141), own cash  145 /   515, mean   209, year 1  4,103, red  1.9%, fees/yr   862
+   near    5,247/yr, day  60 (slow 151), own cash  145 /   511, mean   196, year 1  3,911, red  1.6%, fees/yr   850 | ['days', 'slow case', 'profit', 'year 1']
+   near    5,261/yr, day  58 (slow 140), own cash  145 /   511, mean   197, year 1  4,058, red  2.0%, fees/yr   853 | ['days', 'profit', 'year 1', 'red']
+   near    5,254/yr, day  60 (slow 154), own cash  145 /   511, mean   197, year 1  3,864, red  1.6%, fees/yr   850 | ['days', 'slow case', 'profit', 'year 1']
+   no arm
+WSFunded Ultra 10K: 21 arms
+   today   2,704/yr, day  98 (slow 234), own cash  237 /   869, mean   343, year 1  2,308, red  9.5%, fees/yr   586
+   near    2,634/yr, day  94 (slow 221), own cash  237 /   790, mean   292, year 1  2,357, red  9.5%, fees/yr   521 | ['profit']
+   near    2,646/yr, day  94 (slow 221), own cash  237 /   790, mean   292, year 1  2,370, red  9.5%, fees/yr   521 | ['profit']
+   near    2,643/yr, day  98 (slow 233), own cash  237 /   790, mean   290, year 1  2,332, red  9.6%, fees/yr   507 | ['profit', 'red']
+   no arm
+Blueberry Flex 10K: 8 arms
+   today     964/yr, day 175 (slow 464), own cash  465 / 1,237, mean   505, year 1    461, red 36.6%, fees/yr   578
+   near      887/yr, day 227 (slow 576), own cash  310 /   930, mean   376, year 1    252, red 42.1%, fees/yr   434 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   near      922/yr, day 224 (slow 604), own cash  310 /   930, mean   390, year 1    285, red 42.2%, fees/yr   451 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   no arm
+Blueberry Prime 10K: 36 arms
+   today   3,568/yr, day  80 (slow 190), own cash  369 / 1,232, mean   494, year 1  2,933, red  8.0%, fees/yr   872
+   near    3,050/yr, day 108 (slow 263), own cash  336 / 1,008, mean   403, year 1  2,429, red 13.5%, fees/yr   672 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   near    3,118/yr, day 106 (slow 245), own cash  336 / 1,008, mean   409, year 1  2,491, red 13.2%, fees/yr   695 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   near    3,197/yr, day 101 (slow 239), own cash  336 / 1,008, mean   411, year 1  2,489, red 11.1%, fees/yr   711 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   no arm
+Finotive 1-Phase 10K: 24 arms
+   today   3,506/yr, day  46 (slow 113), own cash  330 / 1,289, mean   473, year 1  2,984, red  6.9%, fees/yr 1,491
+   near    2,792/yr, day  64 (slow 169), own cash  295 / 1,068, mean   382, year 1  2,306, red 10.8%, fees/yr   968 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   near    2,784/yr, day  64 (slow 171), own cash  298 / 1,026, mean   383, year 1  2,275, red 11.4%, fees/yr   965 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   near    2,802/yr, day  66 (slow 177), own cash  316 / 1,017, mean   387, year 1  2,333, red 10.5%, fees/yr   971 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   no arm
+BrightFunded 10K: 36 arms
+   today   1,961/yr, day 101 (slow 259), own cash  480 / 1,728, mean   621, year 1  1,567, red 22.9%, fees/yr   954
+   near    2,026/yr, day 100 (slow 259), own cash  384 / 1,306, mean   494, year 1  1,574, red 18.9%, fees/yr   808 | ok
+   near    2,044/yr, day  95 (slow 252), own cash  384 / 1,440, mean   509, year 1  1,696, red 19.8%, fees/yr   837 | ok
+   near    2,044/yr, day  95 (slow 252), own cash  384 / 1,454, mean   510, year 1  1,697, red 19.6%, fees/yr   839 | ok
+   PICK|BrightFunded 10K|{"tab": [[0.024, 0.024, 0.024, 0.024, 0.0225, 0.0225, 0.024, 0.024], [0.019, 0.019, 0.019, 0.0225, 0.0, 0.0, 0.0, 0.0075]], "rf0": 0.6375}
+FXIFY Pay Later 200K 10K: 20 arms
+   today   1,086/yr, day 130 (slow 324), own cash  168 /   509, mean   199, year 1    662, red 25.4%, fees/yr   251
+   near      953/yr, day 148 (slow 399), own cash  161 /   439, mean   181, year 1    385, red 32.9%, fees/yr   219 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   no arm

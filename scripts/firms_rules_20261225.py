@@ -210,7 +210,7 @@ def run(path, F, a, edge="66"):
         if funded and ever:
             rk *= a.rf2
         if not funded and a.tab:
-            rk = a.tab[ph][N.band(bal / K, F.evals[ph][0], F.evals[ph][2]) + (0 if p["eff"][i] >= .5 else 4)]
+            rk = a.tab[ph][N.band(bal / K, F.evals[ph][0], F.evals[ph][2]) + (0 if p.get("eff2", p["eff"])[i] >= .5 else 4)]
             if not rk:
                 continue
         if tiny:

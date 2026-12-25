@@ -176,14 +176,91 @@ def s1():
             print("   no arm", flush=True)
 
 
-def s2():
+def s3():
+    """amendment 1: tables x first funded risk at the accounts without an arm"""
     many, now = runner()
-    SS = range(925, 937)
-    pick = {l.split("|")[1]: replace(now[l.split("|")[1]], tab=tuple(map(tuple, json.loads(l.split("|")[2])))) for l in open("docs/jx_runs/cfdstate_s1_20261225.txt") if "PICK|" in l}
+    SS, arms = range(941, 945), {}
+    todo = [n for n in CAP if n not in ("FTMO Swing 10K", "AIFO 2-Step 10K", "CMC Direct 10K", "Audacity Ability One 10K")]
+    top = {"Finotive 1-Phase 10K": .0165, "Blueberry Flex 10K": .0075, "WSFunded Ultra 10K": .024, "BrightFunded 10K": .033, "Blueberry Prime 10K": .033, "FXIFY Pay Later 200K 10K": .033}
+    tabs = {n: {()} for n in todo}
+    for l in open(OUT):
+        if "FIT|" in l and l.split("|")[1] in tabs:
+            tabs[l.split("|")[1]].add(tuple(map(tuple, json.loads(l.strip().split("|")[3]))))
+    for n in todo:
+        if n == FP:
+            arms[n] = [replace(now[n], tab=t, rf00=.014 * x, pause=z) for t in tabs[n] for x in (1., 1.1, 1.18) for z in (.03, .025)]
+        else:
+            r0 = R.FIRMS[n].risk[1] * now[n].rf
+            arms[n] = [replace(now[n], tab=t, rf0=now[n].rf0 * x) for t in tabs[n] for x in (.85, 1., 1.2, 1.4) if x <= 1 or r0 * now[n].rf0 * x <= top[n] + 1e-9]
+    r = many([(n, a, 0, "66", "16-23", s) for n in todo for a in {now[n], *arms[n]} for s in SS])
+    for n in todo:
+        b, ok = r(n, now[n], 0, "66", "16-23", SS), {}
+        print(f"{n}: {len(arms[n])} arms\n   today  {show(b)}")
+        near = []
+        for a in arms[n]:
+            w = r(n, a, 0, "66", "16-23", SS)
+            x = worse(b, w)
+            if w[:, 3].mean() <= .95 * b[:, 3].mean():
+                near.append((len(x), w[:, 3].mean(), x, show(w)))
+                if not x:
+                    ok[a] = w[:, 3].mean()
+        for k in sorted(near, key=lambda k: k[:2])[:3]:
+            print(f"   near   {k[3]} | {k[2] or 'ok'}")
+        if ok:
+            c = min(ok, key=ok.get)
+            print("   PICK|" + n + "|" + json.dumps(dict(tab=c.tab, **(dict(rf00=c.rf00, pause=c.pause) if n == FP else dict(rf0=c.rf0)))), flush=True)
+        else:
+            print("   no arm", flush=True)
+
+
+PLACE = ("FTMO Swing 10K", "AIFO 2-Step 10K", "CMC Direct 10K", "BrightFunded 10K")
+
+
+def picks(now, src):
+    pick = {}
+    for l in open(f"docs/jx_runs/cfdstate_{src}_20261225.txt"):
+        if "PICK|" in l:
+            _, n, t = l.strip().split("|")
+            t = json.loads(t)
+            t = t if isinstance(t, dict) else dict(tab=t)
+            pick[n] = replace(now[n], **{**t, "tab": tuple(map(tuple, t["tab"]))})
+    return pick
+
+
+def pj(j):
+    n, a, q, k = j
+    p = N._P
+    e = np.asarray(p["eff"])
+    p["eff2"] = e if k < 0 else np.random.default_rng(700 + k).permutation(e)
+    return j, np.mean([N.stats(R.run(x, R.FIRMS[n], a, "66"))[3] for s in (841, 842) for x in N.paths(q, s)])
+
+
+def placebo():
+    R.load()
+    now = R.setup()
+    arms = {**picks(now, "s1"), **picks(now, "s3")}
+    js = [(n, arms[n], q, k) for n in PLACE if n in arms for q in N.POOLS for k in range(-1, 20)]
+    with R.mp.get_context("fork").Pool(4) as pool:
+        r = dict(pool.imap_unordered(pj, js, chunksize=2))
+    for n in PLACE:
+        for q in N.POOLS:
+            x, y = r[(n, arms[n], q, -1)], [r[(n, arms[n], q, k)] for k in range(20)]
+            print(f"{n:18s} {q}: mean own cash real {x:5,.0f}, shuffled average {np.mean(y):5,.0f}, best {min(y):5,.0f}; beaten {sum(x < v for v in y)} of 20", flush=True)
+
+
+def s2(src="s1", SS=range(925, 937)):
+    many, now = runner()
+    pick = {}
+    for l in open(f"docs/jx_runs/cfdstate_{src}_20261225.txt"):
+        if "PICK|" in l:
+            _, n, t = l.strip().split("|")
+            t = json.loads(t)
+            t = t if isinstance(t, dict) else dict(tab=t)
+            pick[n] = replace(now[n], **{**t, "tab": tuple(map(tuple, t["tab"]))})
     r = many([(n, a, z, e, q, s) for n, c in pick.items() for a in (now[n], c) for z in (0, 1) for e in ("66", "full", "bad") for q in N.POOLS for s in SS])
     for n, c in pick.items():
         fail = []
-        print(n, c.tab)
+        print(n, c.tab, "" if src == "s1" else f"first funded risk {c.rf00 if n == FP else R.FIRMS[n].risk[1] * c.rf * c.rf0:.3%}, pause {c.pause}")
         for z, t in enumerate(("slow", "quick")):
             for e in ("66", "full", "bad"):
                 for q in N.POOLS:
@@ -197,4 +274,4 @@ def s2():
 
 
 if __name__ == "__main__":
-    {"fit": fit, "s1": s1, "s2": s2}[ARGS[0]]()
+    {"fit": fit, "s1": s1, "s2": s2, "s3": s3, "placebo": placebo, "s4": lambda: s2("s3", range(945, 957))}[ARGS[0]]()

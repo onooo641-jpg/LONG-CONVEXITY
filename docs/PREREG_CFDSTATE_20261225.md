@@ -14,3 +14,6 @@ Known at the decision: closed balance, the six opening minutes.
 
 ## Amendment 1 (written before running): the seven accounts without an arm
 At WSFunded, BrightFunded and FundingPips some arms lowered the own cash but took 1 to 7 days longer. Second dial that can win days back: the funded risk until the first payout. **Grid:** the ten fitted tables plus no table x first funded risk 0.85 / 1 / 1.2 / 1.4 of today's (FundingPips 1.0 / 1.1 / 1.18, i.e. 1.4 / 1.54 / 1.65%, pause 3% or 2.5%). Limits: a 20% worse stop must stay inside the daily limit; Finotive under 1.65% (2% strike); Blueberry Flex 0.75%; WSFunded 2.4%. Stage 1 as above (seeds 941-944, 2016-23, slow; at least 5% lower mean own cash), then stage 2 as above (seeds 945-956). No further follow-up.
+
+**Amendment 1, stage 1:** one pick, BrightFunded (mean own cash -20%, funded risk before the first payout x0.6375 of the base; its "steady position sizes" clause = risk). FundingPips, WSFunded, both Blueberry, Finotive, FXIFY: no arm; closed.
+**Placebo (written before running), for every account that passes stage 2:** 20 random shuffles of the clean labels over the days, the funded rule and today's plan keep the real labels, only the challenge table reads the shuffled ones; seeds 841-842, slow. The real label must have a lower mean own cash than at least 19 of 20 in both markets.
