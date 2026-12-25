@@ -1,4 +1,6 @@
-new list 2814, old list 2990, shared days 2783; days only in the old list since 2016: 113, only in the new one to 30 Oct 2026: 10
-  2016-23: 1967 days; stop distance within 1%: 100.0%; same winner/loser 92.7%; average per trade before costs +0.220 (new) +0.211 (old); correlation 0.775
-  2024-26: 700 days; stop distance within 1%: 100.0%; same winner/loser 93.0%; average per trade before costs +0.263 (new) +0.224 (old); correlation 0.786
-  against real US100 ticks 2024-26: 703 days, same side 89.2%
+new list 2826, old list 2990, shared days 2804; days only in the old list since 2016: 92, only in the new one to 30 Oct 2026: 2
+  2016-23: 1987 days; stop distance within 1%: 100.0%; same winner/loser 99.6%; average per trade before costs +0.212 (new) +0.206 (old); correlation 0.997
+  2024-26: 701 days; stop distance within 1%: 100.0%; same winner/loser 98.7%; average per trade before costs +0.282 (new) +0.222 (old); correlation 0.974
+  against the real US100 ticks 2024-26 (another price source): 702 days, same side 99.4%
+  against the engine's own sides: 2804 days, same side 100.00%
+  entry price, new minus old: average -0.0000 stops, largest 0.15

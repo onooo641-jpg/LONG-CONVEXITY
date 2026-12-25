@@ -14,7 +14,7 @@ CONTRACT, STEP = 20., .01
 TIERS = [(.05, 50), (.10, 30), (.15, 25), (.25, 20), (.50, 10), (1e9, 5)]
 SIZES = {5: (.02, 52.), 10: (.02, 77.), 25: (.03, 255.), 50: (.03, 353.), 100: (.03, 666.)}
 PART = os.environ.get('TIER', 'A')
-SEEDS = {'A': (1, 5, 6), 'B': (7, 8, 9, 10), 'C': (11, 12, 13, 14)}[PART]
+SEEDS = {'A': (1, 5, 6), 'B': (7, 8, 9, 10), 'C': (11, 12, 13, 14)}.get(PART, ())
 COL = ('mae_usd', 'mfe_usd', 'gross_pnl', 'net_pnl', 'fl_usd')
 ANCHOR = '        if P.get("basis", "equity") == "equity":\n'
 PAUSE = """        if (funded and fu.get("coast") is not None and st["bal"] >= max(fu["coast"], fu.get("min_pay", 0.0)) * size
@@ -139,7 +139,7 @@ def main():
     NEWS = T.news(t)
     G["skip"] = np.zeros(len(t), bool)
     s = T.slip(t, yr)
-    TR = {"full": F.worse(s, 1, px0), "66": F.worse(T.shrink(s, yr, .66), 1, px0)}
+    TR = {"full": F.worse(s, 1, px0), "66": F.worse(T.shrink(s, yr, T.SHARE), 1, px0)}
     so = np.flatnonzero(s.pts <= -.98 * s.S)
     b = TR["66"].copy()
     i = b.index[np.random.default_rng(7).choice(so, int(len(so) * .01), replace=False)]
@@ -162,7 +162,7 @@ def main():
     with mp.get_context("fork").Pool(4) as p:
         r = dict(p.imap_unordered(job, J))
     print("account | case | market | arm |", HEAD, "| change")
-    case = {("66", False): "66% edge", ("full", False): "full edge", ("66", True): "66%, strikes apply", ("bad", False): "66%, 1% bad stops"}
+    case = {("66", False): f"{T.LAB} edge", ("full", False): "full edge", ("66", True): f"{T.LAB}, strikes apply", ("bad", False): f"{T.LAB}, 1% bad stops"}
     for k in SIZES:
         z = {}
         for e, w in case.items():
@@ -183,7 +183,7 @@ def main():
 
 
 def part_b(c):
-    case = {("66", False): "66% edge", ("full", False): "full edge", ("66", True): "66%, strikes apply", ("bad", False): "66%, 1% bad stops"}
+    case = {("66", False): f"{T.LAB} edge", ("full", False): "full edge", ("66", True): f"{T.LAB}, strikes apply", ("bad", False): f"{T.LAB}, 1% bad stops"}
     arms = {"today 5x": lambda k: ((5., .009), ()), "0.8% after payout 1": lambda k: ((c[k], .008), (1,)), "0.8% from day one": lambda k: ((c[k], .008), ())}
     key = lambda n, k, e, q, s: (k, *arms[n](k)[0], *e, q, s, *arms[n](k)[1])
     ks = (5, 10, 25, 50)

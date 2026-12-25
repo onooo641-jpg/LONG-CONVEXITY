@@ -2,6 +2,7 @@
 CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdlast_20261224"""
 import copy
 import multiprocessing as mp
+import os
 
 import numpy as np
 
@@ -10,6 +11,8 @@ import scripts.cfdfill3_20261224 as F
 K, A, C, G, Q, FP = F.K, F.A, F.C, F.G, F.Q, F.FP
 N = "FundingPips 1-Step Flex 100K"
 YRS = (np.datetime64(C.HI) - np.datetime64(C.LO)) / np.timedelta64(1, "D") / 365.25
+SHARE = float(os.environ.get("SHARE", ".57"))                              # surviving share of the edge (CFDZERO 25 Dec; SHARE=.66 gives the 24 Dec runs)
+LAB = f"{SHARE:.0%}"
 A.first = lambda ev: [(e[0], e[1]) for e in sorted(ev, key=lambda e: e[0])]
 FRAME = C.frame
 
@@ -98,10 +101,10 @@ def main():
     C.lay_paths()
     PATHS = G["paths"]
     s = slip(t, yr)
-    TR = {"full": F.worse(s, 1, px0), "66": F.worse(shrink(s, yr, .66), 1, px0)}
-    ARMS = {"3% limit, full edge": ("full", .03, 0, 0), "2% limit, full edge": ("full", .02, 0, 0), "3% limit, 66% edge": ("66", .03, 0, 0), "2% limit, 66% edge": ("66", .02, 0, 0)}
-    ARMS.update({f"66%, {int(m * 100)}% of days missed": ("66", .03, m, 0) for m in (.1, .2, .4)})
-    ARMS.update({f"66%, lots in ${x}/point steps": ("66", .03, 0, x) for x in (.1, .5, 1.)})
+    TR = {"full": F.worse(s, 1, px0), "66": F.worse(shrink(s, yr, SHARE), 1, px0)}
+    ARMS = {"3% limit, full edge": ("full", .03, 0, 0), "2% limit, full edge": ("full", .02, 0, 0), f"3% limit, {LAB} edge": ("66", .03, 0, 0), f"2% limit, {LAB} edge": ("66", .02, 0, 0)}
+    ARMS.update({f"{LAB}, {int(m * 100)}% of days missed": ("66", .03, m, 0) for m in (.1, .2, .4)})
+    ARMS.update({f"{LAB}, lots in ${x}/point steps": ("66", .03, 0, x) for x in (.1, .5, 1.)})
     for e, h in TR.items():
         x = h.mae / h.S
         for d, k in ((.02, .015), (.02, .009), (.03, .015), (.03, .009)):
@@ -117,7 +120,7 @@ def main():
         b.loc[i, "pts"] = -2.5 * b.S[i]
         b["mae"] = np.maximum(b.mae, -b.pts)
         TR[f"s{c}"] = b
-        ARMS.update({f"{d}% limit, 66%, {c}% bad stops": (f"s{c}", d / 100, 0, 0) for d in (3, 2)})
+        ARMS.update({f"{d}% limit, {LAB}, {c}% bad stops": (f"s{c}", d / 100, 0, 0) for d in (3, 2)})
     with mp.get_context("fork").Pool(4) as p:
         r = {j: (o, v) for j, o, v in p.imap_unordered(job, [(a, q) for a in ARMS for q in K.POOL])}
     print("FundingPips $10K | market | profit/yr | fees/yr | payout within $750 | fees to a payout in 95% | year 1 bad / typical | red after year 1 | days to payout")
@@ -127,7 +130,7 @@ def main():
             k = np.sort(o[:, 2])[int(np.ceil(.95 * len(o))) - 1]
             print(f"  {a:32s} | {q} | {o[:, 0].mean():,.0f} | {o[:, 1].mean():,.0f} | {np.mean(o[:, 2] <= 750):.1%} | {k:,.0f} | {np.percentile(o[:, 3], 5):,.0f} / {np.median(o[:, 3]):,.0f} | {np.mean(o[:, 3] < 0):.1%} | {np.median(o[:, 4]):.0f}")
     x = lambda a, q: r[(a, q)][0]
-    ok = all(x(f"2% limit, {e}", q)[:, 0].mean() >= x(f"3% limit, {e}", q)[:, 0].mean() and np.mean(x(f"2% limit, {e}", q)[:, 2] <= 750) >= np.mean(x(f"3% limit, {e}", q)[:, 2] <= 750) for e in ("full edge", "66% edge") for q in K.POOL)
+    ok = all(x(f"2% limit, {e}", q)[:, 0].mean() >= x(f"3% limit, {e}", q)[:, 0].mean() and np.mean(x(f"2% limit, {e}", q)[:, 2] <= 750) >= np.mean(x(f"3% limit, {e}", q)[:, 2] <= 750) for e in ("full edge", f"{LAB} edge") for q in K.POOL)
     print("T1:", "PASS" if ok else "FAIL")
 
 

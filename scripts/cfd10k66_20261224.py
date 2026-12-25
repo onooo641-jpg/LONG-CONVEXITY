@@ -37,7 +37,7 @@ def main():
     Q.reset_engine()
     t = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     yr = np.array([str(d)[:4] for d in t.day])
-    TR = {"full": t, "66": T.shrink(T.slip(t, yr), yr, .66), "half": T.shrink(T.slip(t, yr), yr, .5)}
+    TR = {"full": t, "66": T.shrink(T.slip(t, yr), yr, T.SHARE), "half": T.shrink(T.slip(t, yr), yr, .5)}
     BK = {n: v for n, v in A.book().items() if n in O.N}
     S.P[F2] = {10: 77., 100: 666.}                                    # the events carry the $666 fee; money() scales it to $77
     k = lambda a, x: np.sort(a)[int(np.ceil(x * len(a))) - 1]

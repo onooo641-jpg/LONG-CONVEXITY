@@ -26,11 +26,11 @@ def main():
     G["pro"] = S.B.pro_engine()
     t = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     yr = np.array([str(d)[:4] for d in t.day])
-    TR = {"full": t, "66": T.shrink(T.slip(t, yr), yr, .66)}
+    TR = {"full": t, "66": T.shrink(T.slip(t, yr), yr, T.SHARE)}
     A.BK = {n: v for n, v in A.book().items() if n in S.P}
     with mp.get_context("fork").Pool(4) as p:
         r = dict(p.imap_unordered(job, [(e, n, q) for e in TR for n in A.BK for q in ("16-23", "24-26")]))
-    print("account | full edge 2024-26 (check) | 66%: 2024-26 | 2016-23 | bad luck 2024-26 | losing | fees a year")
+    print(f"account | full edge 2024-26 (check) | {T.LAB}: 2024-26 | 2016-23 | bad luck 2024-26 | losing | fees a year")
     for n in A.BK:
         a, b, c = r[("full", n, "24-26")], r[("66", n, "24-26")], r[("66", n, "16-23")]
         print(f"{n} | {a[0]:,.0f} | {b[0]:,.0f} | {c[0]:,.0f} | {b[1]:,.0f} | {b[2]:.1%} | {b[3]:,.0f}")

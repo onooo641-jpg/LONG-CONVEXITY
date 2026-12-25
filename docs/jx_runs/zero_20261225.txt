@@ -1,3 +1,19 @@
+2958 days read, 2826 trades, 2015-06-29 to 2026-12-01
+market | rule | trades | wins | average result per trade, in stops, after costs (t) | $10K account a year, average of 200 shuffles | losing
+  2016-23 | the bot          | 1987 | 19% | +0.079 (+1.3) | 2,188 | 0%
+  2016-23 | opposite side    | 1987 | 15% | -0.173 (-3.1) | 438 | 22%
+  2016-23 | yesterday's side | 1995 | 18% | +0.038 (+0.6) | 2,037 | 0%
+  2016-23 | the bot, new file after payout 1 | | | | 2,525 (+15%)
+  2016-23 | 40 coin flips: per trade average -0.039, best +0.051; account average 1,395, 95% 1,849, best 2,116; bot beats 100%
+  2024-26 | the bot          | 703 | 20% | +0.150 (+1.4) | 2,245 | 0%
+  2024-26 | opposite side    | 703 | 13% | -0.301 (-3.4) | -187 | 66%
+  2024-26 | yesterday's side | 705 | 17% | -0.023 (-0.2) | 1,634 | 2%
+  2024-26 | the bot, new file after payout 1 | | | | 2,790 (+24%)
+  2024-26 | 40 coin flips: per trade average -0.074, best +0.101; account average 968, 95% 1,996, best 2,327; bot beats 98%
+real calendar, start every month, one year: 118 starts, in profit 97%, typical 1,727, worst -231, best 5,016
+  by start year, typical: 2016 865 (92%), 2017 385 (83%), 2018 1,133 (92%), 2019 808 (100%), 2020 2,375 (100%), 2021 3,629 (100%), 2022 1,982 (100%), 2023 2,387 (100%), 2024 4,465 (100%), 2025 894 (100%)
+
+=== ZERO_EARLY=1 (the first run, one minute early)
 2958 days read, 2814 trades, 2015-06-29 to 2026-12-01
 market | rule | trades | wins | average result per trade, in stops, after costs (t) | $10K account a year, average of 200 shuffles | losing
   2016-23 | the bot          | 1973 | 19% | +0.084 (+1.3) | 2,092 | 0%

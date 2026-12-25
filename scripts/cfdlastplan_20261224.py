@@ -10,7 +10,7 @@ import scripts.cfdlast_20261224 as T
 
 X, M, W, C, G, A, PR = V.X, V.M, V.W, V.C, V.G, V.A, V.PR
 START = (500., 750., 1000.)
-FILE = "data/cache/cfdlastplan_{}_{}_{}.npy"
+FILE = "data/cache/cfdlastplan" + ("" if T.SHARE == .66 else f"{T.SHARE:g}") + "_{}_{}_{}.npy"
 P2 = {5: 52., 10: 77., 25: 192., 50: 269., 100: 529.}
 
 
@@ -47,7 +47,7 @@ def run():
     t = G["real"].assign(mfe=np.maximum(np.load("data/cache/cfdbig_mfe.npy") - 1.0, G["real"].pts))
     yr = np.array([str(d)[:4] for d in t.day])
     if arm != "full":
-        t = T.shrink(T.slip(t, yr), yr, .66)
+        t = T.shrink(T.slip(t, yr), yr, T.SHARE)
     G["real"] = t
     W.BK = A.book()
     PR.zbook()
@@ -64,7 +64,7 @@ def run():
 def report():
     print("start | edge, limit | market | year 1 typical | two years typical | two years unlucky (1 in 5) | $10K+ after two years | lost more than half the start")
     for i, c in enumerate(START):
-        for arm, n in (("full", "full, 3%"), ("3", "66%, 3%"), ("2", "66%, 2%"), ("small", "66%, 2% to $10K, then 3%")):
+        for arm, n in (("full", "full, 3%"), ("3", f"{T.LAB}, 3%"), ("2", f"{T.LAB}, 2%"), ("small", f"{T.LAB}, 2% to $10K, then 3%")):
             for q in ("16-23", "24-26"):
                 a = np.concatenate([np.load(FILE.format(arm, q, s)) for s in (21, 22)])[:, i]
                 print(f"${c:,.0f} | {n} | {q} | {np.median(a[:, 0]):,.0f} | {np.median(a[:, 1]):,.0f} | {np.percentile(a[:, 1], 20):,.0f} | {(a[:, 1] >= 1e4).mean():.0%} | {(a[:, 1] < -.5 * c).mean():.1%}")

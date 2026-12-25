@@ -31,7 +31,7 @@ def main():
     G["skip"], G["real"] = np.zeros(len(t), bool), t
     C.lay_paths()
     s = T.slip(t, yr)
-    T.TR = {"full": F.worse(s, 1, px0), "66": F.worse(T.shrink(s, yr, .66), 1, px0)}
+    T.TR = {"full": F.worse(s, 1, px0), "66": F.worse(T.shrink(s, yr, T.SHARE), 1, px0)}
     b, so = T.TR["66"].copy(), np.flatnonzero(s.pts <= -.98 * s.S)              # the 1% stress of cfdlast
     i = b.index[np.random.default_rng(7).choice(so, int(len(so) / 100), replace=False)]
     b.loc[i, "pts"] = -2.5 * b.S[i]

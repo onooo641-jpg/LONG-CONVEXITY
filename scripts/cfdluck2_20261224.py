@@ -1,5 +1,6 @@
 """CFDLUCK2 (docs/PREREG_CFDLUCK2_20261224.md): the four luck points, from raw 1-minute bars with new code.
 uv run python -u -m scripts.cfdluck2_20261224   (needs data/cache/cfdluck_trades.pkl from cfdluck_20261224 for the tick rows)"""
+import os
 import itertools
 import multiprocessing as mp
 import pickle
@@ -28,7 +29,7 @@ def tables(mk):
 def trade(days, a, t0, f, k, side=1):
     """One trade a day -> (day, result / stop distance after costs)."""
     o, h, l, c = a
-    e = t0 - 570
+    e = t0 - 570 + (0 if os.environ.get("CFD_EARLY") else 1)       # signal = close of the t0 bar, entry = next open, as the bot (25 Dec; was one minute early)
     rng = pd.Series(np.nanmax(h, 1) - np.nanmin(l, 1)).rolling(20, min_periods=20).median().shift(1).to_numpy()
     out = []
     for i in range(len(days)):
