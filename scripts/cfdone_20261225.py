@@ -1,7 +1,8 @@
 """CFDONE (docs/PREREG_CFDONE_20261225.md): one FundingPips $10K at a time; funded risk above 1.4% once ahead, or the 3% version for re-buys.
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdone_20261225"""
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdone_20261225   (CONFIRM=1: V 2.2% on seeds 181-186, no stage 1)"""
 import copy
 import multiprocessing as mp
+import os
 
 import numpy as np
 
@@ -90,9 +91,22 @@ def job(j):
     return j, {k: np.array(v) for k, v in out.items()}
 
 
+def verdict(f, Q):
+    for e in ("66", "full", "half", "bad"):
+        for q in Q:
+            print(f"PASS CHECK | {T.LAB if e == '66' else e} | {q} | {L.row(f(e, q), f(e, q, BASE))}")
+    bad = [b for b in L.failed(lambda e, q: (f(e, q), f(e, q, BASE))) if "profit" not in b]
+    bad += [f"{q} profit < +5%" for q in Q if f("66", q)[:, 0].mean() < 1.05 * f("66", q, BASE)[:, 0].mean()]
+    print("RESULT:", "PASS" if not bad else "FAIL: " + "; ".join(bad))
+
+
 def main():
     X.setup()
     S1, S2, Q = (171, 172), range(173, 179), L.Q
+    if os.environ.get("CONFIRM"):
+        with mp.get_context("fork").Pool(4) as p:
+            r = dict(p.imap_unordered(job, [(e, q, s, a) for a in (BASE, ("V", .022)) for e in ("66", "full", "half", "bad") for q in Q for s in range(181, 187)]))
+        return verdict(lambda e, q, a=("V", .022), k=0.: np.concatenate([r[(e, q, s, a)][k] for s in range(181, 187)]), Q)
     with mp.get_context("fork").Pool(4) as p:
         r = dict(p.imap_unordered(job, [(e, Q[0], s, a) for a in (BASE, *ARMS) for e in ("66", "bad") for s in S1]))
         g = lambda a, e="66": np.concatenate([r[(e, Q[0], s, a)][0.] for s in S1])
@@ -109,12 +123,7 @@ def main():
             print(f"information, reset {k:.0%} off, reference | {q} | {L.row(f('66', q, BASE, k), f('66', q, BASE))}")
     if best is None:
         return print("RESULT: FAIL at stage 1")
-    for e in ("66", "full", "half", "bad"):
-        for q in Q:
-            print(f"PASS CHECK | {T.LAB if e == '66' else e} | {q} | {L.row(f(e, q), f(e, q, BASE))}")
-    bad = [b for b in L.failed(lambda e, q: (f(e, q), f(e, q, BASE))) if "profit" not in b]
-    bad += [f"{q} profit < +5%" for q in Q if f("66", q)[:, 0].mean() < 1.05 * f("66", q, BASE)[:, 0].mean()]
-    print("RESULT:", "PASS" if not bad else "FAIL: " + "; ".join(bad))
+    verdict(f, Q)
 
 
 if __name__ == "__main__":

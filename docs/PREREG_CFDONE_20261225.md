@@ -14,3 +14,6 @@ $3,855 -> $4,870 (+26%) / $3,948 -> $4,934 (+25%); days 66 / 66, own cash $154 t
 
 ## Correction (25 Dec, after Jx asked for the first payout): the 1% minimum request was missing
 FundingPips pays only from 1% of the account ($100 on a $10K). `A.book()` never carried it, so 16% of simulated payouts were too small. Fixed in `cfdfrisk.setup` (`MINPAY=0` gives the old runs). Same seeds, same rules, re-run for CFDONE and CFDLADDER Addendum B; the verdicts below replace the earlier ones if they differ.
+
+**Re-run with the fix (`docs/jx_runs/cfdone_minpay_20261225.txt`):** stage 1 now drops V 2.2% (95% own cash $616 -> $621 on 400 histories) and picks 1.6% on the $77 version, which passes (+7% / +9%). V 2.2% on the stage 2 seeds with the fix: +26% / +25%, own cash and days unchanged.
+**Confirmation, written before running:** V 2.2% only, fix in, fresh seeds 181-186 (1,200 histories per market), all PASS checks. PASS = it stays adopted. FAIL = it is withdrawn and 1.6% on the $77 version takes its place. Final either way.
