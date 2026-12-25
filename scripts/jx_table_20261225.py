@@ -35,6 +35,8 @@ def table(size):
         if not price:
             continue
         a, b = r[(key, "16-23")], r[(key, "24-26")]
+        if key == "AIFO 2-Step 10K":
+            st = "⚠ check the commission first: up to $5 a lot is fine"      # AIFOCOST
         lab = f"{name} ${'200' if '200K' in k and size == 100 else size}K"
         two = lambda i: f"{n(a[i]):,.0f} / {n(b[i]):,.0f}"
         roi = lambda x: f"{100 * n(x[0]) / n(x[9]):,.0f}"

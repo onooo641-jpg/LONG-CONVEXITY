@@ -638,3 +638,4 @@ Not a separate idea, so not numbered.
 | CFDFUND | Funded size by balance until the first payout, $10K accounts | `docs/PREREG_CFDFUND_20261225.md` | **FAIL** (no arm at ten; Audacity slower in 2024-26) |
 | CFDTRY | Safer challenges only after failed tries, FundingPips $10K | `docs/PREREG_CFDTRY_20261225.md` | **FAIL** (always less profit and a longer slow case) |
 | CFDMAX | Bigger clean-morning funded trades once payouts cover G fees, $10K accounts | `docs/PREREG_CFDMAX_20261225.md` | **FAIL** (AIFO near miss, +18 to +23%; CMC and FTMO gain nothing in 2024-26) |
+| AIFOCOST | AIFO 2-Step $10K against its unpublished commission | `docs/PREREG_AIFOCOST_20261225.md` | **Passes up to $5 a lot** (contract 1); commission still to be read on the free trial |

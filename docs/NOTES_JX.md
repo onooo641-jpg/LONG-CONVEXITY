@@ -2848,3 +2848,4 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-25 CFDFUND:** funded size by balance before the first payout saves almost no own cash (at most 7% before losing profit or days). Closed.
 - **2026-12-25 CFDTRY:** safer challenges after the 2nd to 4th failed try at FundingPips $10K cut the bad-case cash by up to 24%, but cost profit and days. Not used.
 - **2026-12-25 CFDMAX:** the best possible funded policy is simple (clean mornings, one bigger size, little pause). Switched on only when far ahead it costs no cash, but the gain fails in 2024-26 at CMC and FTMO; AIFO is a near miss (+18 to +23%).
+- **2026-12-25 AIFO $10K:** Jx accepted the bigger size once 16 fees ahead. 4,178 / 4,875 a year at no commission; passes up to $5 a lot. Files `aifo10k_*` made.

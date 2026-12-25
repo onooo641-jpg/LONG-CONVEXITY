@@ -99,9 +99,9 @@ One backtest history, not a promise.
 | FTMO 2-Step Swing $10K | Ready | $98 | **$1,855 / $2,019** | 114 / 120 | 301 / 273 | $256 / $245 | $196 / $196 | $858 / $588 | $1,449 / $1,576 | 13.8 / 10.8 | $397 / $262 | 467 / 771 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,122 / $1,121** | 126 / 129 | 329 / 331 | $316 / $283 | $168 / $135 | $437 / $430 | $664 / $634 | 23.1 / 21.8 | $250 / $217 | 449 / 517 |
+| AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,178 / $4,875** | 67 / 65 | 171 / 141 | $371 / $339 | $160 / $158 | $711 / $474 | $3,224 / $3,617 | 6.0 / 2.1 | $747 / $593 | 559 / 822 |
 | Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,537 / $3,906** | 44 / 42 | 112 / 115 | $292 / $264 | $330 / $330 | $1,320 / $990 | $3,162 / $3,366 | 6.2 / 3.6 | $1,507 / $1,269 | 235 / 308 |
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
-| AIFO 2-Step $10K | Waiting: commission | $79 | **$3,521 / $3,989** | 67 / 65 | 171 / 141 | $371 / $339 | $160 / $158 | $711 / $474 | $3,090 / $3,319 | 6.0 / 2.1 | $612 / $437 | 575 / 913 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,856 / $3,248** | 37 / 38 | 105 / 102 | $251 / $168 | $550 / $447 | $2,089 / $1,370 | $2,660 / $2,854 | 12.5 / 7.0 | $2,490 / $1,917 | 115 / 169 |
 | Audacity Ability One $10K | Waiting: lot size | $79 | **$1,689 / $2,337** | 205 / 168 | 589 / 508 | $1,281 / $1,231 | $553 / $395 | $2,133 / $1,659 | $785 / $1,520 | 26.8 / 21.2 | $656 / $517 | 257 / 452 |
 <!-- end table 10K -->
@@ -122,7 +122,8 @@ One backtest history, not a promise.
 | **Blueberry Prime** (new) | After a failed phase 2, pay the reset (normal price): you stay in phase 2. 2 to 5 days faster, +1% to +4%, typical own cash $448 to $336 at $10K in 2016-23 |
 | FundingPips, Blueberry (both), WSFunded, Finotive, FXIFY, BrightFunded, Audacity $10K (new) | Same idea tried: less own cash always cost days or profit, or failed on new histories, so not used |
 | All eleven $10K accounts (new) | Smaller funded trades below the start until the first payout: at most 7% less own cash, with less profit, so not used |
-| AIFO $10K (new) | Near miss: 1.5 times the funded size once $1,264 ahead gives +18% to +23% a year, but one test needed $4 more own cash. Not used, not in the figures. The same idea failed at CMC and FTMO |
+| **AIFO $10K** (new, your decision 25 Dec) | 1.5 times the funded size once $1,264 ahead: +18% to +23% a year. It missed my strict rule by $4 of typical own cash in one test; you accepted that. The same idea failed at CMC and FTMO |
+| **AIFO $10K commission** (new) | Their US100 commission isn't published. AIFO still passes up to **$5 a lot** ($2,934 / $3,655 a year at contract size 1). At $8 it makes $2,347 / $2,933, but 1 in 5 first years lose |
 | Blueberry Flex, FXIFY $200K | Not used: poorer in 2024-26, or more losing first years |
 | **CMC, AIFO, WSFunded, BrightFunded** (earlier today) | New settings passed: 9 to 31 days faster and +5% to +33% profit, no extra cash |
 | Venus, FTMO (earlier today) | Better on average too (+4% to +21%, 14 to 33 days faster), but one own-cash check failed, so not used |

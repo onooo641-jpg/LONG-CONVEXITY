@@ -18,3 +18,5 @@
 **Stage 1c picks:** AIFO 16 fees x1.5; CMC 32 fees x2.5; FTMO 24 fees x2; FXIFY none.
 
 **Stage 2: FAIL at all three (final).** AIFO +18 to +23% in all twelve cells, same days, losing years and bad case, but one cell had typical own cash 218 -> 222 and year 1 2,892 -> 2,876: near miss, not adopted, kept as an option for when AIFO can be used. CMC +19% in 2016-23 but only +1.4 to +2.5% in 2024-26. FTMO +5% in 2016-23, -1% in 2024-26.
+
+**25 Dec, later:** Jx accepted the AIFO setting despite the failed strict rule ("Let the AIFO pass"). Used in the tables and in `aifo10k_funded_once_1264_ahead`; the formal result stays FAIL.

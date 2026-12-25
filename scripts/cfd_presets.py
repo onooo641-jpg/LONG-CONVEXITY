@@ -61,30 +61,34 @@ FIRMS = {
                            {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 8.0}}, 6020017),
     # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
     "ftmo10k": ("FTMO 2-Step Swing 10K", 935, 1.125, 1.3, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 6.0}}, 6020034),      # CFDSPEED5: faster first payout
+    "aifo10k": ("AIFO 2-Step 10K", 935, 1.125, 2.4, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020041),    # CFDSTATE + CFDMAX (accepted by Jx 25 Dec); 20x = 40% margin at 1:50, AIFO's limit
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 1.125, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
     "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.40625, 1.95, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fundingpips10k": (12.0, 0), "fundingpips3pct10k": (12.0, 0), "fundingpips25k": (12.0, 0), "fxify50k": (5.0, 0), "fxify25k": (5.0, 0), "fxify10k": (5.0, 0),
-        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "ftmo10k": (10.0, 0), "brightfunded": (8.0, 3),
+        "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "aifo10k": (8.0, 0), "ftmo10k": (10.0, 0), "brightfunded": (8.0, 3),
         "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
-PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
+PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "aifo10k": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
 # CFDSTATE: challenge risk by balance band (clean, messy), phase 1 and phase 2; InpEvalRiskPct is then not used
-BANDS = {"ftmo10k": (("2.25/2.25/2.25/2.25", "2/2/2/2.4"), ("2/2/2.25/2.25", "0/0/0/2"))}
+BANDS = {"ftmo10k": (("2.25/2.25/2.25/2.25", "2/2/2/2.4"), ("2/2/2.25/2.25", "0/0/0/2")),
+         "aifo10k": (("2.4/2.4/2.4/2.4", "0/0/1.25/1.25"), ("1.75/1.75/2.4/2.4", "0/0/1/1"))}
 RISKP2 = {"ftmo10k": 1.0}                                   # CFDDAYS: challenge risk in phase 2 where it differs from phase 1
 PAUSE = {"wsfunded": 5.0, "ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after the first payout (10K: CFDAGREE, was 0.8)
-AHEAD = {"fundingpips10k": 1.4}                             # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
-AFTER = {"brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 1.875, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
+AHEAD = {"fundingpips10k": 1.4, "aifo10k": 2.25}
+AT = {"fundingpips10k": 300, "aifo10k": 1264}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
+# CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
+AFTER = {"aifo10k": 1.5, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 1.875, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
-CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k")
+CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k")
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpChalClean", "InpChalMessy", "InpChalLossPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
@@ -147,7 +151,7 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
         p.update(InpMinClean=0.5, InpClockLots=0.01)
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=AFTER[key])
     if ahead:
-        p.update(InpProgram=f"{label} funded, $300 ahead", InpRiskPct=AHEAD[key])
+        p.update(InpProgram=f"{label} funded, ${AT[key]} ahead", InpRiskPct=AHEAD[key])
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
@@ -178,8 +182,8 @@ def main():
             path.write_bytes(b"\xff\xfe" + preset(key, True, after=True).encode("utf-16-le"))
             print(path.name)
         if key in AHEAD:
-            path = OUT / f"{key}_funded_once_300_ahead.set"
-            path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True, ahead=True).encode("utf-16-le"))
+            path = OUT / f"{key}_funded_once_{AT[key]}_ahead.set"
+            path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=key in STAGE2, ahead=True).encode("utf-16-le"))
             print(path.name)
 
 

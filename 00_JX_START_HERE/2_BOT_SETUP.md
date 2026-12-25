@@ -29,7 +29,9 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - New inputs `InpChalClean` and `InpChalMessy`: four challenge risks for four balance bands: far below the start, a bit below it, above it, and past half of the target. The size never goes up after a loss.
 - **FTMO $10K:** `ftmo10k_challenge` uses 2.25% on clean mornings and 2% to 2.4% on messy ones; `ftmo10k_challenge_phase2` uses 2% to 2.25% on clean mornings and skips messy ones until half of the target is reached. The 6x size limit stays, so the real loss at the stop is usually about 1.3%.
 - FTMO still wants 4 trading days per phase: open and close one tiny trade by hand on each missing day.
-- **AIFO $10K and CMC $10K:** numbers are ready; the files come when those accounts can be used.
+- **AIFO $10K (files added 25 Dec), in this order:** `aifo10k_challenge`, `aifo10k_challenge_phase2`, `aifo10k_funded`, `aifo10k_funded_after_first_payout`, and `aifo10k_funded_once_1264_ahead` once payouts are $1,264 more than all fees. Go back one file if you drop below $1,264. **Before buying:** open their free trial and send the US100 Specification screenshot (commission, contract size). Up to $5 a lot at contract size 1 is fine.
+- AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
+- **CMC $10K:** numbers are ready; the files come when that account can be used.
 - All other files behave as before.
 
 ## New in v1.34 (25 Dec): less waiting. Download the bot and all settings files again
@@ -68,7 +70,6 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - **FundingPips challenge risk is now 1.7%** and the funded pause is **3%** on the $10K files.
 - **WSFunded:** challenge risk 2.4% (its limit is 2.5% per trade idea), funded pause 5%.
 - **BrightFunded:** challenge risk 1.95%, funded risk 1.41% until the first payout, then load `brightfunded_funded_after_first_payout` (1.875%).
-- **AIFO and CMC** have new settings too (challenge 1.3%, funded 0.75% until the first payout, then 1%), but no files yet because both still wait on their commission.
 
 ## FundingPips $10K and $25K: which file, when (25 Dec)
 

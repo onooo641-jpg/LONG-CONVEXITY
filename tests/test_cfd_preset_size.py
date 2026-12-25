@@ -9,7 +9,7 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead"):
+            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
@@ -34,10 +34,10 @@ def test_after_payout_files():
 
 def test_ahead_file():
     """CFDFRISK: the $300-ahead file differs from the after-first-payout file only in name and risk."""
-    from scripts.cfd_presets import AHEAD
+    from scripts.cfd_presets import AHEAD, AT
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for key, risk in AHEAD.items():
-        a, b = read(OUT / f"{key}_funded_after_first_payout.set"), read(OUT / f"{key}_funded_once_300_ahead.set")
+        a, b = read(OUT / f"{key}_funded_after_first_payout.set"), read(OUT / f"{key}_funded_once_{AT[key]}_ahead.set")
         assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpRiskPct"}, key
         assert float(b["InpRiskPct"]) == risk
 
@@ -84,19 +84,21 @@ def test_ftmo10k_phase_sizes():
 
 
 def test_challenge_risk_by_band():
-    """CFDSTATE: on in the FTMO $10K challenge files only, as tested; never more risk in a lower band; a 20% worse stop stays inside the 5% daily limit."""
+    """CFDSTATE: on in the FTMO and AIFO $10K challenge files only, as tested; never more risk in a lower band; a 20% worse stop stays inside the 5% daily limit."""
     import json
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for f in OUT.glob("*.set"):
         t = read(f)
-        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith("ftmo10k_challenge"), f.name
-    pick = next(x for x in (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines() if "PICK|FTMO" in x)
-    for tab, f in zip(json.loads(pick.split("|")[2]), ("ftmo10k_challenge.set", "ftmo10k_challenge_phase2.set")):
+        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge")), f.name
+    lines = (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines()
+    todo = [(tab, k + e, lev) for firm, k, lev in (("FTMO", "ftmo10k_challenge", "6.0"), ("AIFO", "aifo10k_challenge", "20.0"))
+            for tab, e in zip(json.loads(next(x for x in lines if "PICK|" + firm in x).split("|")[2]), (".set", "_phase2.set"))]
+    for tab, f, lev in todo:
         t = read(OUT / f)
         got = [float(x) for k in ("InpChalClean", "InpChalMessy") for x in t[k].split("/")]
         assert [round(x * 100, 6) for x in tab] == got, f
         assert got[:4] == sorted(got[:4]) and got[4:] == sorted(got[4:]) and 1.2 * max(got) < 5
-        assert (t["InpChalLossPct"], t["InpMaxLev"]) == ("10.0", "6.0")
+        assert (t["InpChalLossPct"], t["InpMaxLev"]) == ("10.0", lev)
 
 
 def test_clean_mornings_only():
@@ -104,14 +106,14 @@ def test_clean_mornings_only():
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
-            "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5)}
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5), "aifo10k": ("1.125", 5)}
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
     late = {"finotive_1phase": 2, "finotive10k": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fxify10k": 4, "fundingpips": 3}
     assert set(late) == set(AFTER) - set(CLEAN)
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
-            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead"):
+            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead"):
                 continue
             t = read(f)
             on = t["InpIsFunded"] == "true" and (key in CLEAN or key in AFTER and f.stem.endswith("_after_first_payout"))
@@ -123,5 +125,7 @@ def test_clean_mornings_only():
                     assert t["InpRiskPct"] == want[key][0], f.name
     a = [read(OUT / f"fundingpips10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_300_ahead")]
     assert [x["InpRiskPct"] for x in a] == ["1.4", "1.1", "1.4"] and {x["InpMaxLev"] for x in a} == {"15.0"}
+    c = [read(OUT / f"aifo10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_1264_ahead")]
+    assert [x["InpRiskPct"] for x in c] == ["1.125", "1.5", "2.25"] and {x["InpMaxLev"] for x in c} == {"20.0"} and {x["InpAccountSize"] for x in c} == {"10000.0"}
     b = read(OUT / "fundingpips5k_funded.set")
     assert (b["InpRiskPct"], b["InpMaxLev"], b["InpMinClean"]) == ("0.9", "5.0", "0.0")
