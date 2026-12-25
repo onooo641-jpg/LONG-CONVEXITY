@@ -15,14 +15,25 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Optional: this is more accounts |
 | Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +27% / +22% a year, one account | Ready, two new files |
 | Reset button after a failure: 12% or 7% cheaper | 25 Dec | Bad-case own cash about $40 to $85 lower | Use it |
+| Missing firm rules added, bot waits out news minutes, challenge 1.7%, pause at 3% | 25 Dec | First payout 25 to 31 days sooner, +2% / +16% a year | In the bot and files |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
-Two figures mean 2016-23 / 2024-26.
+Two figures mean 2016-23 / 2024-26. All gains except the new last-but-one row were measured before the missing rules were added.
 
 ---
 
 ## 25 December
+**Mistake found, the biggest so far:** the simulator left out rules on the firms' own pages: days waiting for the funded account, no trading while a payout is processed, and most news deductions. The FundingPips $10K makes about $3,600 a year on the old settings, not $4,850, and the first money takes about 85 to 91 days, not 66 to 79. The account maths itself was right to the cent.
+
 **Worked**
+- **New FundingPips $10K settings under all rules:** first money in about 60 days (1 in 10 takes over about 150, was 240), $3,650 / $4,190 a year, same typical own cash.
+- **Same check at the other firms:** new settings at CMC, AIFO, WSFunded and BrightFunded, 9 to 31 days faster and +10% to +33%.
+- **Bot v1.31** waits out news minutes. **Dashboard rewritten** as one short page; the old one is [older results](7_OLDER_RESULTS.md).
+
+**Failed:** faster settings at Venus, FTMO, Blueberry Flex and Audacity (each missed one check); nothing better at Finotive, Blueberry Prime and FXIFY.
+
+**Earlier the same day** (figures before the missing rules were added)
+
 - **One $10K, no extra accounts: re-buy the 3% daily-limit version once $616 ahead:** +27% / +22% on top of file 4, same own cash and same days.
 - **Strike question answered** from FundingPips' own page.
 - **One FundingPips $10K, then up to three more bought by payouts:** +211% / +217% a year, same own cash and same days. Works with the files you have now.

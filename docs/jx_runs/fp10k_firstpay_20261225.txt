@@ -1,0 +1,4 @@
+16-23 slow: paid at all 100.0% | size 10/25/50/75/90% 112 / 178 / 260 / 380 / 539 | day 31 / 42 / 60 / 100 / 154 | fees before 77 / 77 / 154 / 308 / 462 | covers the fees so far 68% | in profit after year 1 93.1%
+16-23 quick: paid at all 100.0% | size 10/25/50/75/90% 107 / 178 / 255 / 349 / 479 | day 24 / 35 / 52 / 91 / 144 | fees before 77 / 77 / 154 / 308 / 462 | covers the fees so far 68% | in profit after year 1 94.1%
+24-26 slow: paid at all 100.0% | size 10/25/50/75/90% 106 / 167 / 250 / 350 / 573 | day 32 / 39 / 60 / 93 / 142 | fees before 77 / 77 / 154 / 231 / 308 | covers the fees so far 72% | in profit after year 1 96.8%
+24-26 quick: paid at all 100.0% | size 10/25/50/75/90% 107 / 164 / 228 / 350 / 520 | day 24 / 32 / 53 / 88 / 140 | fees before 77 / 77 / 154 / 231 / 385 | covers the fees so far 71% | in profit after year 1 96.5%

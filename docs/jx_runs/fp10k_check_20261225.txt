@@ -1,0 +1,8 @@
+CHECK ('R', 0.014) 66 16-23 seed 191: 91.5% of 200 histories identical | profit 3,745.20 vs 3,745.20 | first differing [19, 40, 41, 45, 71]
+CHECK ('R', 0.014) 66 24-26 seed 191: 95.0% of 200 histories identical | profit 4,164.94 vs 4,164.94 | first differing [35, 87, 127, 129, 148]
+CHECK ('R', 0.014) bad 16-23 seed 191: 91.5% of 200 histories identical | profit 3,682.73 vs 3,682.73 | first differing [19, 29, 30, 40, 58]
+CHECK ('R', 0.014) bad 24-26 seed 191: 95.5% of 200 histories identical | profit 3,814.95 vs 3,814.95 | first differing [1, 35, 46, 80, 87]
+CHECK ('V', 0.022) 66 16-23 seed 191: 92.0% of 200 histories identical | profit 4,809.75 vs 4,809.75 | first differing [20, 45, 72, 85, 102]
+CHECK ('V', 0.022) 66 24-26 seed 191: 93.0% of 200 histories identical | profit 5,041.55 vs 5,041.55 | first differing [5, 10, 52, 87, 89]
+CHECK ('V', 0.022) bad 16-23 seed 191: 92.0% of 200 histories identical | profit 4,665.18 vs 4,665.18 | first differing [4, 15, 20, 25, 30]
+CHECK ('V', 0.022) bad 24-26 seed 191: 95.5% of 200 histories identical | profit 4,749.35 vs 4,749.35 | first differing [1, 10, 46, 71, 87]

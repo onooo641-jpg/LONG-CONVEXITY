@@ -44,3 +44,7 @@ The grid broke its own limit at WSFunded: its maximum risk per trade idea is 50%
 
 ## Part 3 result: futures firms
 Lucid Flex: funded account "within 5-30 minutes", no fixed window, money within 2 business days, no trading stop found. Topstep: activation up to 30 minutes, no trading stop found. TTP Prime: agreement to sign, no time stated. Elevate X: funded account 24-48 business hours after KYC and the agreement: 1-2 trading days lost per pass, at most about 2% of its profit (estimate, not simulated). First money comes about 2 working days later than shown at all four. No figure changes.
+
+**WSFunded correction result (`firms_wsf_20261225.txt`, seeds 321-324, repeated identically):** PASS at 2.4%: 18,419 -> 20,944 / 19,549 -> 22,868 a year, first money day 100 -> 92 / 106 -> 98. Files changed.
+
+**Table on Jx's pages:** `firms_table_20261225.txt` (slow end, 57%, 1 point worse), written by `scripts/jx_table_20261225.py`. FundingPips $100K was added to it with its present one-file plan plus the news wait.

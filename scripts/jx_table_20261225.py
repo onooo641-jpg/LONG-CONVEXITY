@@ -1,0 +1,78 @@
+"""Jx's firm tables (page 1, page 3 and ALL_15_FIRMS.csv) from the official-rules runs. uv run python -m scripts.jx_table_20261225"""
+import csv
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+J, RUN = ROOT / "00_JX_START_HERE", ROOT / "docs/jx_runs"
+INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"), "Venus 1-Step": ("Venus 1-Step", "⚠ no proof it pays", "$450", ""), "Finotive 1-Phase Pro": ("Finotive 1-Phase Pro", "⚠ payouts cut in some reviews", "$914", ""),
+        "Finotive 1-Phase": ("Finotive 1-Phase", "⚠ payouts cut in some reviews", "$650", "$110"), "Blueberry Prime": ("Blueberry Prime 2-Step", "Ready", "$812", "$112"), "WSFunded Ultra": ("WSFunded Ultra", "⚠ \"4 days\" rule unclear", "$529", "$79"),
+        "FXIFY Pay Later 200K": ("FXIFY Pay Later", "Ready", "$5 + $1,029 at the pass", "$5 + $79 at the pass"), "BrightFunded": ("BrightFunded Bright", "Ready", "$525", "$96"), "Blueberry Flex": ("Blueberry Flex 1-Step", "Ready", "$835", "$155"),
+        "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Waiting: commission, bot rebuild", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
+        "Audacity Ability One": ("Audacity Ability One", "Waiting: lot size", "$549", "$79")}
+FUT = [("Lucid Flex 50K", "$80 with code ($115 list)", "5,938", "1,513", "74 / 244", "1,615", "1,762 / 3,053", "2,522"), ("Elevate X Standard 50K", "$29 a month + $53 at the pass", "4,017", "1,032", "131 / 381", "1,746", "3,126 / 5,196", "3,182"),
+       ("TTP Prime 50K", "$99", "3,886", "-165", "97 / 306", "1,164", "2,091 / 3,531", "2,099"), ("Topstep 50K", "$49 a month + $149 at the pass", "3,549", "-113", "111 / 341", "1,660", "3,058 / 4,775", "3,320")]
+PAT = re.compile(r"([\d,-]+)/yr \| first money day\s+(\d+) \(10/25/75/90%: (\d+)/\d+/\d+/(\d+)\).*first payout\s+(\d+) \| own cash\s+(\d+) /\s+(\d+) \| year 1\s+([\d,-]+) /.*red\s+([\d.]+)% \| fees/yr\s+([\d,]+)")
+
+
+def rows():
+    o = {}
+    for l in (RUN / "firms_table_20261225.txt").read_text().splitlines():
+        x = [y.strip() for y in l.split("|", 4)]
+        if len(x) == 5 and x[2] == "slow" and x[3] == "now":
+            o[(x[0], x[1])] = PAT.search(x[4]).groups()
+    f = (RUN / "fp10k_stage2_capped_20261225.txt").read_text().splitlines()
+    for i, l in enumerate(f):
+        if l.startswith("date stays open | 66"):
+            o[("FundingPips Flex 10K", l.split("|")[2].strip())] = PAT.search(f[i + 1]).groups()
+    return o
+
+
+def table(size):
+    r, out = rows(), []
+    n = lambda s: float(s.replace(",", ""))
+    for k, (name, st, big, small) in INFO.items():
+        key, price = (k, big) if size == 100 else (k + " 10K", small)
+        if not price:
+            continue
+        a, b = r[(key, "16-23")], r[(key, "24-26")]
+        lab = f"{name} ${'200' if '200K' in k and size == 100 else size}K"
+        two = lambda i: f"{n(a[i]):,.0f} / {n(b[i]):,.0f}"
+        roi = lambda x: f"{100 * n(x[0]) / n(x[9]):,.0f}"
+        out.append([lab, st, price, two(0), two(1), two(3), two(4), two(5), two(6), two(7), f"{a[8]} / {b[8]}", two(9), f"{roi(a)} / {roi(b)}"])
+    return sorted(out, key=lambda x: (x[1].startswith("Waiting"), x[1] != "Ready", -sum(n(y) for y in x[3].split(" / "))))
+
+
+HEAD = ["Account", "Status", "Price", "Profit a year", "Days to first money, typical", "Slow case (1 in 10)", "First payout", "Own cash, typical", "Own cash, bad case (1 in 20)", "First year, typical", "Down after year 1, %", "All fees a year", "Profit ÷ fees, %"]
+
+
+def md(t):
+    usd = lambda c: " / ".join(("-$" + y[1:]) if y.startswith("-") else "$" + y for y in c.split(" / "))
+    f = lambda x: [x[0], x[1], x[2], "**" + usd(x[3]) + "**", *x[4:6], *map(usd, x[6:10]), x[10], usd(x[11]), x[12]]
+    return "\n".join(["| " + " | ".join(HEAD) + " |", "|" + "---|" * len(HEAD)] + ["| " + " | ".join(f(x)) + " |" for x in t])
+
+
+def put(page, tag, text):
+    p = J / page
+    s = p.read_text()
+    a, b = f"<!-- {tag} -->\n", f"<!-- end {tag} -->"
+    assert s.count(a) == 1 and s.count(b) == 1, (page, tag)
+    p.write_text(s[:s.index(a) + len(a)] + text + "\n" + s[s.index(b):])
+
+
+def main():
+    t10, t100 = table(10), table(100)
+    with open(J / "ALL_15_FIRMS.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["Type"] + [h + (", 2016-23 / 2024-26" if i > 2 else "") for i, h in enumerate(HEAD)])
+        w.writerows([["CFD"] + x for x in t10 + t100])
+        w.writerows([["Futures (Z), full edge", n, "Passes", pr, f"{b} / {a}", "- / " + d.split(" / ")[0], "- / " + d.split(" / ")[1], "- / " + fp, "- / " + c.split(" / ")[0], "- / " + c.split(" / ")[1], "-", "-", "- / " + fee, f"- / {100 * float(a.replace(',', '')) / float(fee.replace(',', '')):.0f}"]
+                     for n, pr, a, b, d, fp, c, fee in FUT])
+    put("1_DASHBOARD.md", "table 10K", md(t10))
+    put("3_ALL_FIRMS_ONE_ACCOUNT.md", "table 10K", md(t10))
+    put("3_ALL_FIRMS_ONE_ACCOUNT.md", "table 100K", md(t100))
+    print(md(t10), "\n\n" + md(t100))
+
+
+if __name__ == "__main__":
+    main()

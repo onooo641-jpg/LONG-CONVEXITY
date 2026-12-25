@@ -3,6 +3,8 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Latest (25 Dec), faster first payout under all rules:** Venus and FTMO were 14 to 33 days faster and made more, but typical or bad-case own cash was one fee higher in one market. Audacity was faster but made 1% less in 2024-26. Blueberry Flex was faster with no more profit. Nothing better was found at Finotive (both), Blueberry Prime and FXIFY.
+
 ## Strategies
 
 | What | Result | Why |

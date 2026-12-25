@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.31 (25 Dec): waits out news minutes on funded accounts**; **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -24,11 +24,22 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - Tested on a Windows server: reading the bot's log, the timetable and the script. **Not tested: whether your own PC wakes up.** That is what step 4 is for.
 - To remove it: `3_REMOVE.bat`.
 
+## New in v1.31 (25 Dec): waits out news minutes. Download the bot and all settings files again
+
+- New input **`InpNewsWait`**: on a funded account the bot doesn't take the target 09:39 to 09:50 and 09:54 to 10:05 New York time, because these firms deduct a profit closed close to big news. The stop loss always stays on. Right after the window the bot closes the trade if the target was reached, or puts the target back if it wasn't.
+- It is on in the funded files of **FundingPips, WSFunded and BrightFunded**, and off everywhere else.
+- **FundingPips challenge risk is now 1.7%** and the funded pause is **3%** on the $10K files.
+- **WSFunded:** challenge risk 2.4% (its limit is 2.5% per trade idea), funded pause 5%.
+- **BrightFunded:** challenge risk 1.95%, funded risk 0.94% until the first payout, then load `brightfunded_funded_after_first_payout` (1.25%).
+- **AIFO and CMC** have new settings too (challenge 1.3%, funded 0.75% until the first payout, then 1%), but no files yet because both still wait on their commission.
+
 ## FundingPips $10K and $25K: which file, when (25 Dec)
 
 1. Challenge: `fundingpips10k_challenge`.
 2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
 3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
+
+**Every payout:** request it on the first day the dashboard allows it, as soon as at least $100 is there. FundingPips switches trading off itself while it processes the payout (1 to 3 working days), so leave the bot on: it skips those days.
 
 4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** Load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on. No question needed: FundingPips' page says the strike rule applies to On Demand only, and we use Bi-Weekly.
 5. **If an account fails while you are at least $616 ahead:** buy the **3% daily-limit** $10K ($111). Challenge file `fundingpips3pct10k_challenge`, funded file `fundingpips3pct10k_funded` from the first funded day. Never use these two files on the $77 account: its 2% daily limit would close it.
@@ -37,7 +48,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - **The reminder (25 Dec):** Claude can't see your FundingPips account. Tell Claude in the chat each time you pay a fee or receive a payout, for example "paid $77" or "payout $320". Claude keeps the count in `fundingpips_money.csv`, tells you which file to load, and says so when you are far enough ahead.
 - **Go back to file 3 the same day if FundingPips ever shows a warning or strike for a loss above 1%.** File 4 risks 1.4% a trade ($140 on a $10K), above that line. FundingPips' page lists the strike rule only under the "On Demand" payout option.
 - **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
-- **When to buy the next $10K (25 Dec):** when FundingPips has paid you **$693 more than all fees you paid it**, and fewer than four accounts are open. Claude tells you when you report your payouts.
+- **When to buy the next $10K (optional):** when FundingPips has paid you **$693 more than all fees you paid it**, and fewer than four accounts are open. Claude tells you when you report your payouts.
 - **Growing later: buy more $10K accounts, not a $100K** (this is the "more accounts" way; for one account only, use steps 1 to 6). Each account gets its own MetaTrader 5 window and its own file, and each one counts its own $308. Same direction on all of them, always.
 - For a $25K, use the files with `25k`; it has no file 4. The $5K, $50K and $100K keep their one funded file.
 - Between files 2 and 3 only two trading settings differ: `InpRiskPct` 0.8 (was 0.9) and `InpMaxLev` 15 on the $10K, 10 on the $25K (was 5).
@@ -47,7 +58,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 ## New in v1.30 (24 Dec): pauses once your first payout is safe
 
 - New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.
-- Set to **3** in `fundingpips25k_funded` and `fundingpips50k_funded`, **5** in `fundingpips10k_funded`, and 0 (off) everywhere else.
+- Set to **3** in the funded files of FundingPips $10K, $25K, $50K and FTMO $10K, **5** in FundingPips $5K and WSFunded, and 0 (off) everywhere else.
 - **Request the payout on the pay day.** The bot stays paused until the money has left the account.
 - **Leave the pause on after the first payout.** It also helped in later payout periods.
 - **Two FundingPips accounts:** run the same file on each, in its own MetaTrader 5 window. No trade copier.
@@ -74,16 +85,16 @@ Both have two challenge phases, so load a new file each time you move up:
 - **FTMO $10K (new, 24 Dec):** use `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded`. Challenge risk is 1.0%, and the funded bot pauses at +3% until you've been paid. It starts again by itself after the payout.
 - **Buying a $10K account? Use a file with `10k` in its name:** `fundingpips10k`, `ftmo10k`, `wsfunded10k`, `blueberry_flex10k`, `fxify10k`. For a FundingPips $5K, use `fundingpips5k`. The files without a size are for $100K accounts and would trade 10 times too big. Always check that `InpAccountSize` matches your account.
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
-- BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.5% in both challenge phases, 1.25% funded** (raised 23 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
+- BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.95% in both challenge phases, 0.94% funded until the first payout, then 1.25%** (changed 25 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
 
-## Ready-made settings files (updated 24 Dec: download them again for v1.30)
+## Ready-made settings files (updated 25 Dec: download them again for v1.31)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
 `wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100
 M1 chart, Inputs tab, **Load**, pick the file. Check the symbol's contract size first (Hola: see the note in the
 dashboard). If Z or another CFD bot runs on the same PC, set `InpLinkOn` = true. Regenerate with
 `uv run python -m scripts.cfd_presets` after any setting change.
 
-## Settings after CFDIMPROVE (2026-12-17, newest; supersedes the table below for these programs)
+## Settings after CFDIMPROVE (2026-12-17; the settings files above are newer and win where they differ)
 Source: `docs/PREREG_CFDIMPROVE_20261217.md` (run + Addendum A, both re-run identical); program settings from
 `docs/jx_runs/cfdfirms3_choice.txt`. All OD mode, `InpF` 0.125 (Funded Squad 0.15), `InpK` 8, `InpM` 1, funded risk `InpRiskPct` 1.0 except where the table says otherwise (CFDBOOST, 18 Dec). **All accounts: `InpAnchorTrigger` true** (v1.24 default); `InpSoftStopH` 0 except FunderPro 1.5 (CFDTICK2; Finotive 1-Phase's 1.25 switched off 21 Dec). `InpLimitSec` 0 (market entry) at every firm (FunderPro's 30 switched off 21 Dec; WSFunded's and Finotive Pro's 60 switched off 21 Dec after losing on unseen 2021-23 ticks); `InpLimitAtMid` false. **21 Dec tick harness:** the bot's own code on real ticks takes the same trades, fills and exits as the backtest once the backtest uses the bot's quote rule (last tick at or before each second); the $/yr below are on that rule.
 Set `InpIsFunded` = false on the challenge, true once funded. `InpMinHoldSec` = 60 only where the firm bans trades closed

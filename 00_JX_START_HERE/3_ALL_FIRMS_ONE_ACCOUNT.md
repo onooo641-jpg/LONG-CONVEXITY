@@ -1,10 +1,67 @@
-# Every passing firm, one account each: profit, cash and first payout (updated 24 Dec 2026)
+# Every passing firm, one account each (updated 25 December 2026)
+
+All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest official waiting and payout times, news deductions only where the firm has them. Two figures mean 2016-23 / 2024-26. Days count from the first purchase to money received, failed tries included. Same as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
+
+## $10K accounts
+<!-- table 10K -->
+| Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$3,646 / $4,191** | 60 / 60 | 154 / 142 | $260 / $250 | $154 / $154 | $616 / $462 | $2,617 / $2,845 | 6.9 / 3.2 | $1,054 / $958 | 346 / 437 |
+| Blueberry Prime 2-Step $10K | Ready | $112 | **$2,805 / $2,810** | 84 / 85 | 198 / 197 | $544 / $504 | $448 / $448 | $1,525 / $1,344 | $2,349 / $2,160 | 14.0 / 13.8 | $1,316 / $1,201 | 213 / 234 |
+| Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
+| BrightFunded Bright $10K | Ready | $96 | **$898 / $1,282** | 105 / 116 | 310 / 310 | $357 / $392 | $668 / $519 | $2,465 / $1,850 | $419 / $686 | 37.9 / 32.2 | $1,163 / $1,009 | 77 / 127 |
+| FTMO 2-Step Swing $10K | Ready | $98 | **$767 / $1,058** | 197 / 193 | 595 / 555 | $221 / $259 | $294 / $294 | $1,123 / $882 | $318 / $508 | 37.9 / 36.1 | $398 / $347 | 193 / 305 |
+| FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$714 / $760** | 126 / 129 | 329 / 331 | $316 / $283 | $168 / $168 | $509 / $486 | $464 / $488 | 26.6 / 26.4 | $332 / $317 | 215 / 240 |
+| Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$2,337 / $2,650** | 44 / 42 | 112 / 115 | $292 / $264 | $357 / $330 | $1,568 / $1,239 | $2,037 / $2,264 | 12.0 / 12.1 | $1,780 / $1,540 | 131 / 172 |
+| WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$1,779 / $2,060** | 98 / 107 | 277 / 276 | $394 / $394 | $316 / $237 | $1,185 / $916 | $1,340 / $1,523 | 18.4 / 15.9 | $746 / $617 | 238 / 334 |
+| AIFO 2-Step $10K | Waiting: commission | $79 | **$1,976 / $2,142** | 84 / 84 | 206 / 204 | $279 / $272 | $237 / $237 | $1,041 / $843 | $1,468 / $1,615 | 15.0 / 14.2 | $707 / $589 | 279 / 364 |
+| CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$1,527 / $2,106** | 39 / 43 | 107 / 115 | $200 / $212 | $745 / $596 | $2,763 / $2,365 | $1,347 / $1,689 | 23.6 / 20.6 | $2,967 / $2,509 | 51 / 84 |
+| Audacity Ability One $10K | Waiting: lot size | $79 | **$1,089 / $1,560** | 205 / 168 | 589 / 508 | $1,281 / $1,231 | $553 / $474 | $2,143 / $1,746 | $547 / $1,101 | 28.9 / 23.9 | $870 / $819 | 125 / 190 |
+<!-- end table 10K -->
+
+## $100K accounts (FXIFY $200K)
+<!-- table 100K -->
+| Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Blueberry Prime 2-Step $100K | Ready | $812 | **$31,887 / $31,763** | 81 / 81 | 192 / 191 | $5,163 / $4,647 | $2,906 / $2,436 | $10,052 / $9,452 | $27,874 / $25,934 | 8.8 / 9.2 | $9,501 / $8,622 | 336 / 368 |
+| FundingPips 1-Step Flex $100K | Ready | $666 | **$17,875 / $20,601** | 71 / 67 | 168 / 170 | $2,660 / $2,520 | $1,332 / $1,332 | $4,662 / $3,996 | $15,537 / $17,946 | 7.0 / 5.4 | $3,374 / $2,732 | 530 / 754 |
+| FXIFY Pay Later $200K | Ready | $5 + $1,029 at the pass | **$17,314 / $18,129** | 126 / 129 | 329 / 331 | $6,627 / $5,965 | $2,068 / $1,681 | $5,185 / $5,180 | $12,717 / $12,972 | 15.6 / 18.1 | $3,949 / $3,801 | 438 / 477 |
+| BrightFunded Bright $100K | Ready | $525 | **$14,603 / $17,728** | 100 / 108 | 290 / 282 | $3,302 / $3,493 | $2,624 / $2,099 | $10,555 / $8,446 | $10,435 / $11,944 | 23.0 / 20.2 | $6,326 / $5,479 | 231 / 324 |
+| Blueberry Flex 1-Step $100K | Ready | $835 | **$12,618 / $17,865** | 177 / 155 | 465 / 416 | $3,000 / $2,634 | $1,670 / $1,670 | $6,099 / $5,010 | $7,998 / $12,402 | 27.4 / 18.5 | $3,180 / $2,682 | 397 / 666 |
+| FTMO 2-Step Swing $100K | Ready | $594 | **$9,261 / $11,866** | 193 / 191 | 563 / 536 | $2,169 / $2,556 | $1,782 / $1,782 | $6,534 / $4,752 | $4,778 / $6,244 | 32.9 / 30.5 | $2,406 / $2,085 | 385 / 569 |
+| Venus 1-Step $100K | ⚠ no proof it pays | $450 | **$37,206 / $38,002** | 71 / 72 | 183 / 192 | $3,767 / $3,945 | $517 / $450 | $2,250 / $1,800 | $33,433 / $31,468 | 2.4 / 2.2 | $1,876 / $1,489 | 1,983 / 2,552 |
+| Finotive 1-Phase Pro $100K | ⚠ payouts cut in some reviews | $914 | **$33,860 / $36,252** | 43 / 45 | 120 / 119 | $3,664 / $3,338 | $2,742 / $2,742 | $10,344 / $9,919 | $30,775 / $31,050 | 5.4 / 4.8 | $15,211 / $14,064 | 223 / 258 |
+| Finotive 1-Phase $100K | ⚠ payouts cut in some reviews | $650 | **$31,888 / $34,245** | 44 / 42 | 112 / 115 | $3,066 / $2,792 | $1,950 / $1,950 | $6,989 / $5,850 | $29,537 / $30,548 | 4.0 / 3.9 | $10,518 / $9,101 | 303 / 376 |
+| WSFunded Ultra $100K | ⚠ "4 days" rule unclear | $529 | **$20,514 / $23,104** | 94 / 106 | 266 / 269 | $3,763 / $3,966 | $2,018 / $1,587 | $7,406 / $5,819 | $16,569 / $18,109 | 13.5 / 11.9 | $4,963 / $4,089 | 413 / 565 |
+| CMC Direct $100K | Waiting: commission, bot rebuild | $549 | **$30,360 / $34,933** | 38 / 38 | 100 / 102 | $1,905 / $1,784 | $1,647 / $1,647 | $6,799 / $5,490 | $28,403 / $31,636 | 3.2 / 1.9 | $10,963 / $9,271 | 277 / 377 |
+| AIFO 2-Step $100K | Waiting: commission | $449 | **$23,319 / $24,550** | 84 / 84 | 206 / 204 | $2,931 / $2,867 | $1,347 / $1,347 | $4,939 / $4,090 | $18,617 / $19,407 | 8.0 / 6.6 | $4,020 / $3,345 | 580 / 734 |
+| Audacity Ability One $100K | Waiting: lot size | $549 | **$13,506 / $18,058** | 205 / 168 | 589 / 508 | $12,806 / $12,309 | $3,843 / $2,745 | $14,823 / $11,529 | $7,958 / $14,078 | 24.2 / 19.2 | $6,047 / $5,690 | 223 / 317 |
+<!-- end table 100K -->
+
+- **FundingPips $100K uses one funded file.** The $10K does better for its price, because FundingPips gives small positions more leverage.
+- AIFO, CMC and Audacity assume no commission. Venus, Finotive and WSFunded have the ⚠ point shown.
+- Payouts under $500 have $15 taken off (assumed transfer cost). At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
+- Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.
+
+## The 4 futures accounts (strategy Z)
+These are at the **full** edge, because the 57% was only measured for the CFD bot. Compare them with care.
+
+| Account | Price | Profit a year, 2024-26 | 2016-23 | Days to first money, typical / slow | First payout | Worst losing stretch, typical / bad | All fees a year |
+|---|---|---|---|---|---|---|---|
+| Lucid Flex 50K | $80 with code ($115 list) | **$5,938** | $1,513 | 74 / 244 | $1,615 | $1,762 / $3,053 | $2,522 |
+| Elevate X Standard 50K | $29 a month + $53 at the pass | **$4,017** | $1,032 | 131 / 381 | $1,746 | $3,126 / $5,196 | $3,182 |
+| TTP Prime 50K | $99 | **$3,886** | -$165 | 97 / 306 | $1,164 | $2,091 / $3,531 | $2,099 |
+| Topstep 50K | $49 a month + $149 at the pass | **$3,549** | -$113 | 111 / 341 | $1,660 | $3,058 / $4,775 | $3,320 |
+
+---
+
+# Older tables (before the missing rules were added: don't plan with these)
 
 ## Everything in one table: all 15 firms, 17 accounts (24 Dec, latest)
 
 Money in dollars. Simulated averages for one account each, 2024-26; nothing has traded real money yet. The same table as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
-**Use the 57% columns.** They are the measured share of the edge that survives (corrected 25 Dec; it was 66%, measured with an entry one minute too early). Every other column is still at the full edge, so it looks better than I expect.
+**Old figures.** They are the measured share of the edge that survives (corrected 25 Dec; it was 66%, measured with an entry one minute too early). Every other column is still at the full edge, so it looks better than I expect.
 
 | Account | Type | Status | Price | Profit per year at 57% of the edge (use this) | Same, 2016-23 | ROI on all fees at 57% % | Profit per year | Spreads 1 point worse | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of a losing run | All fees per year | ROI on all fees % | Worst losing stretch, typical / bad case | Profit ÷ worst stretch % | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

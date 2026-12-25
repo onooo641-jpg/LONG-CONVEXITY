@@ -8,6 +8,7 @@
 | [Bot setup](00_JX_START_HERE/2_BOT_SETUP.md) | Installing the CFD bot in MT5 |
 | [All firms, one account each](00_JX_START_HERE/3_ALL_FIRMS_ONE_ACCOUNT.md) | Profit, cash and first payout per firm |
 | [What failed](00_JX_START_HERE/4_WHAT_FAILED.md) | Tested ideas that didn't work |
+| [Daily log](00_JX_START_HERE/6_DAILY_LOG.md) | What was done each day |
 | [Repo map](00_JX_START_HERE/5_REPO_MAP.md) | What the other folders are |
 
 Every other folder is working space for Claude and the GitHub bots: tests, simulations, data and logs.
