@@ -12,11 +12,39 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Start with one $10K, let payouts buy three more: about 3 times the profit, same money from you (25 Dec, latest)
+## One $10K account, no extra accounts: about double the profit of file 3 (25 Dec, latest)
+
+**1. The strike question is answered: file 4 is allowed.** FundingPips' own 1 Step Flex page says in the Bi-Weekly box: "Consistency Score and Striking System apply to On Demand only." You will use Bi-Weekly, so no question to FundingPips is needed.
+
+**2. New: once you are $616 ahead, re-buy the 3% daily-limit version.** If an account fails while FundingPips has paid you at least $616 more than all fees, buy the $10K with the **3%** daily limit ($111) instead of the 2% one ($77), and use the two `fundingpips3pct10k` files. Below $616, buy the $77 one as before.
+
+| One FundingPips $10K at a time, 57% of the edge, 2016-23 / 2024-26 | File 3 only | File 4 once $308 ahead | Plus the 3% re-buy |
+|---|---|---|---|
+| Profit a year | $2,300 / $2,420 | $3,860 / $3,950 | **$4,870 / $4,930** |
+| First year, typical | $2,010 / $2,050 | $3,070 / $3,030 | $3,510 / $3,350 |
+| Days to first payout, typical | 61 / 67 | 66 / 66 | 66 / 66 |
+| Own cash, typical | $154 | $154 | $154 |
+| Own cash, bad case (1 in 20) | $585 / $539 | $568 / $539 | $568 / $539 |
+| Down after year 1 | | 5.2% / 5.8% | 5.3% / 5.8% |
+
+The first column comes from an earlier run with other random histories, so small differences there are chance.
+
+- **The new step adds 26% / 25%.** It passed on fresh random histories, and the repeat run was identical.
+- **What it costs:** fees go from about $630-740 to $1,210-1,300 a year. FundingPips' payouts pay for that, not you.
+- **Main risk: bigger trades.** About $205 at the stop on a $10K, using about two thirds of the margin. FundingPips warns against "full margin" and against "churning and burning accounts", so its review could still object. Go back to file 3 after any warning.
+- **If FundingPips changes the strike rule or the leverage,** these figures change. The leverage tiers are marked "temporary" on its page.
+
+**3. Use the reset button, it's cheaper.** After a failure, the dashboard shows a reset for 7 days: **12% off** if the challenge failed, **7% off** if the funded account failed. It needs no code. In the test it lowers the bad-case own cash from $568 / $539 to about $484-507 / $471-501, and the profit goes up 1-2%. These savings are not in the table. For the switch to the 3% version you need a new purchase, not a reset.
+
+**Tried and not used:** 1.5% to 1.7% risk with the $77 version, only +3% to +8%.
+
+## Start with one $10K, let payouts buy three more: about 3 times the profit, but it is more accounts (25 Dec)
+
+**This is the "more accounts" way.** The extra fees come out of payouts, but it is still more money at work. If you want only one account, use the section above.
 
 **The rule:** start with one FundingPips $10K ($77), as planned. Once FundingPips has paid you **$693 more than all the fees you paid it**, buy one more $10K. That leaves $616 in the pot. Do it again each time you are $693 ahead, up to **four accounts open**. If the pot is lower, wait.
 
-**This works with the files you already have (1 to 3). It doesn't need the strike answer.**
+**This works with files 1 to 3.** With file 4 it makes more, and file 4 is now allowed. The 3% re-buy above was not tested together with several accounts.
 
 | FundingPips $10K, at 57% of the edge | One account | Up to four, bought by payouts | Change |
 |---|---|---|---|
@@ -27,7 +55,7 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 | Own cash, typical | $154 | $154 | same |
 | Own cash, bad case (1 in 20) | $571 / $602 | $571 / $602 | same |
 | Down after year 1 | 4.8% / 6.8% | 4.8% / 6.9% | same |
-| **With file 4** (needs the strike answer), profit a year | $3,860 / $3,970 | $12,880 / $13,120 | +234% / +231% |
+| **With file 4** (allowed on Bi-Weekly), profit a year | $3,860 / $3,970 | $12,880 / $13,120 | +234% / +231% |
 
 - **How many accounts:** two make about $4,000 to $4,200 a year, three about $5,600 to $6,000, four about $7,100 to $7,500.
 - **Why not eight:** it makes about $12,400 to $13,200 a year later on, but the first year in 2024-26 is $230 lower than with one account.
@@ -88,7 +116,7 @@ These are near misses. I keep the strict rule, so none of them changes a setting
 
 ## Eight $10K accounts instead of one $100K: about 43% to 58% more, less cash (25 Dec)
 
-**When you grow at FundingPips, buy more $10K accounts, not a $100K.** Same firm, less money, more profit. The figures below need file 4, so they depend on the strike question. Growing to four accounts from payouts works without it (section at the top).
+**When you grow at FundingPips, buy more $10K accounts, not a $100K.** Same firm, less money, more profit. The figures below use file 4, which is allowed on Bi-Weekly (section at the top). Growing to four accounts from payouts works without it (section at the top).
 
 | FundingPips, at 57% of the edge | One $100K | Eight $10K with file 4 | Change |
 |---|---|---|---|
@@ -101,7 +129,7 @@ These are near misses. I keep the strict rule, so none of them changes a setting
 | Down after year 1 | 6.9% / 6.0% | 4.4% / 4.2% | lower |
 
 - **Why it works:** FundingPips gives small positions more leverage. One $100K is stuck at about 5 times its size. Each $10K can go to about 15 times, so the 1.4% risk fits.
-- **Without file 4 it does not work:** eight $10K on file 3 make 5% to 12% less than one $100K. So get the answer on the 1% strike rule first.
+- **Without file 4 it does not work:** eight $10K on file 3 make 5% to 12% less than one $100K. File 4 is allowed on Bi-Weekly (official page, checked 25 Dec).
 - **It is allowed on their pages:** up to $400K in total, and the same strategy on your own accounts is fine.
 - **All eight win and lose together.** This is not extra safety. Running eight MetaTrader windows on one PC is not tested yet.
 - **Start with one $10K as planned.** This is for later, when you add money.
@@ -129,7 +157,7 @@ These are near misses. I keep the strict rule, so none of them changes a setting
 | Own cash used, bad case (1 in 20) | $585 / $539 | $563 / $539 | not higher |
 
 - **Why it works:** a failed account still costs $77, but each winning trade pays more. The old 5x size limit was hiding this. By then you are using their money, not yours.
-- **The one real risk: FundingPips' 1% strike rule.** Their page (15 Dec) lists it only under the "On Demand" payout option, and we use Bi-Weekly. But its example mentions an 80% split, which is the Bi-Weekly one, and a comparison site says it is unpublished for Bi-Weekly. If they applied it to us, almost all the profit would go (-84% to -88%). **So confirm it with FundingPips before you load file 4.** Until then file 3 is the safe one.
+- **The 1% strike rule does not apply to us (checked 25 Dec).** FundingPips' page says: "Consistency Score and Striking System apply to On Demand only." We use Bi-Weekly. If they ever changed that, almost all the profit would go (-84% to -88%), so go back to file 3 the same day if a strike ever shows up.
 - **It took three tries.** Going to 1.4% straight after the first payout, and once $154 ahead, both raised the bad-case cash by $11 to $52, so they failed. This version passed on fresh random histories and gave the same result when repeated.
 - **$25K: not changed.** It gained 49%, but missed the cash check by $1 to $4.
 - Files and steps: [bot setup page](2_BOT_SETUP.md).
@@ -333,7 +361,7 @@ Six ready CFD accounts without a ⚠ together, average profit per year after all
 | FundingPips $10K, 2% limit, $77 | Profit a year | Own cash, typical | Own cash, bad case | Days to first payout |
 |---|---|---|---|---|
 | Change to file 3 after the first payout | **$2,340 / $2,360** | $154 | $585 / $539 | about 61 / 67 |
-| Then file 4 once $308 ahead (only if the strike rule doesn't apply) | **$3,850 / $4,030** | $154 | $563 / $539 | 61 / 67 |
+| Then file 4 once $308 ahead (allowed on Bi-Weekly) | **$3,850 / $4,030** | $154 | $563 / $539 | 61 / 67 |
 
 | Account | Price | Profit per year | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of losing | All fees per year | ROI on all fees | Out of pocket, typical / bad | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -735,7 +763,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 | $1,000 (old plan) | 79% | 20% | $36,500 | $136,300 | 63% / 36% |
 
 **The plan:**
-1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`; once $308 ahead and the strike rule is confirmed, `fundingpips10k_funded_once_300_ahead`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
+1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`; once $308 ahead, `fundingpips10k_funded_once_300_ahead`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
 2. After each payout, add at most one account per payout received, in this order:
    - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. Keep the smaller ones open and add a bigger one each time, up to $400K in total (new, 24 Dec). **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.

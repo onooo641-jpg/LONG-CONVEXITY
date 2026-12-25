@@ -40,3 +40,12 @@ def test_ahead_file():
         a, b = read(OUT / f"{key}_funded_after_first_payout.set"), read(OUT / f"{key}_funded_once_300_ahead.set")
         assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpRiskPct"}, key
         assert float(b["InpRiskPct"]) == risk
+
+
+def test_three_percent_files():
+    """CFDONE: the 3%-limit $10K files: tested risks, and one stop with bad slippage (1.2x) stays inside the 3% daily limit."""
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    c, f = (read(OUT / f"fundingpips3pct10k_{x}.set") for x in ("challenge", "funded"))
+    assert (c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"], c["InpIsFunded"]) == ("2.0", "13.3", "12.0", "false")
+    assert (f["InpRiskPct"], f["InpMaxLev"], f["InpPausePct"], f["InpIsFunded"]) == ("2.2", "15.0", "5.0", "true")
+    assert 1.2 * float(f["InpRiskPct"]) < 3

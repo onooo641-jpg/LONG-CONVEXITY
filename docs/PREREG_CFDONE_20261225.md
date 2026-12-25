@@ -8,3 +8,6 @@ Jx: "the previous one is increasing capital for increasing profit". So: one acco
 - One account open at any time in every arm. Known in time: payouts and fees so far, the failure, price, stop width.
 **Stage 1 (2016-23, seeds 171, 172, 57% share and bad stops):** highest profit among the six arms with own cash (typical, 95%) not above the reference and bad-stops profit not lower. **Stage 2 (seeds 173-178):** PASS as CFDLADDER, but profit at least +5% (one account, no new money). One repeat if it passes.
 **Information, no verdict: account reset.** Official: within 7 days of a breach a reset costs 12% less (challenge) or 7% less (funded) than the purchase price, always available, no code. Shown for the reference at 7% and 12% off every fee after the first (the truth lies between).
+
+## Result: PASS (V, funded 2.2%)
+$3,855 -> $4,870 (+26%) / $3,948 -> $4,934 (+25%); days 66 / 66, own cash $154 typical and $568 / $539 bad unchanged; first year $3,072 -> $3,513 / $3,032 -> $3,354; red 5.2% -> 5.3% / 5.8% -> 5.8%; higher at full and half edge and under bad stops. Fees a year $738 -> $1,298 / $628 -> $1,212. 2.2% was the top of the grid; no higher risk is tried (one bad stop must stay inside the 3% daily limit, and margin is already at the two-thirds cap on about half the days).

@@ -30,13 +30,15 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
 3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
 
-4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** First confirm with FundingPips: "On 1 Step Flex with the Bi-Weekly 80% cycle, does the 1% striking system apply?" Only if the answer is no, load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on.
+4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** Load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on. No question needed: FundingPips' page says the strike rule applies to On Demand only, and we use Bi-Weekly.
+5. **If an account fails while you are at least $616 ahead:** buy the **3% daily-limit** $10K ($111). Challenge file `fundingpips3pct10k_challenge`, funded file `fundingpips3pct10k_funded` from the first funded day. Never use these two files on the $77 account: its 2% daily limit would close it.
+6. **If an account fails while you are less than $616 ahead:** press **reset** on the dashboard within 7 days (12% off after a failed challenge, 7% off after a failed funded account). It starts again at step 1 with the same 2% limit. Use file 3 for the funded part, or file 4 if you are still $308 ahead.
 
 - **The reminder (25 Dec):** Claude can't see your FundingPips account. Tell Claude in the chat each time you pay a fee or receive a payout, for example "paid $77" or "payout $320". Claude keeps the count in `fundingpips_money.csv`, tells you which file to load, and says so when you are far enough ahead.
 - **Go back to file 3 the same day if FundingPips ever shows a warning or strike for a loss above 1%.** File 4 risks 1.4% a trade ($140 on a $10K), above that line. FundingPips' page lists the strike rule only under the "On Demand" payout option.
 - **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
-- **When to buy the next $10K (25 Dec):** when FundingPips has paid you **$693 more than all fees you paid it**, and fewer than four accounts are open. This needs no strike answer. Claude tells you when you report your payouts.
-- **Growing later: buy more $10K accounts, not a $100K** (more than four only if the strike answer is "no"). Each account gets its own MetaTrader 5 window and its own file, and each one counts its own $308. Same direction on all of them, always.
+- **When to buy the next $10K (25 Dec):** when FundingPips has paid you **$693 more than all fees you paid it**, and fewer than four accounts are open. Claude tells you when you report your payouts.
+- **Growing later: buy more $10K accounts, not a $100K** (this is the "more accounts" way; for one account only, use steps 1 to 6). Each account gets its own MetaTrader 5 window and its own file, and each one counts its own $308. Same direction on all of them, always.
 - For a $25K, use the files with `25k`; it has no file 4. The $5K, $50K and $100K keep their one funded file.
 - Between files 2 and 3 only two trading settings differ: `InpRiskPct` 0.8 (was 0.9) and `InpMaxLev` 15 on the $10K, 10 on the $25K (was 5).
 - If a later account fails, use file 3 from the first funded day of the next one.

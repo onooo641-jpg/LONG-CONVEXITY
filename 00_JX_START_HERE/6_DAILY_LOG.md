@@ -11,8 +11,10 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Bot stops trading when a payout is secured, until it is paid | 24 Dec | Safer first year in 2024-26, no gain in 2016-23 | In the bot and files |
 | Buying the $10K version with the 2% limit ($77) | 24 Dec | Cheaper retries | Check at checkout |
 | Bigger funded size after the first payout (file 3) | 24 Dec | +18% / +35% a year | Ready |
-| 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Needs the strike answer |
-| Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Ready, no strike answer needed |
+| 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Ready (strike rule is On Demand only) |
+| Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Optional: this is more accounts |
+| Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +26% / +25% a year, one account | Ready, two new files |
+| Reset button after a failure: 12% or 7% cheaper | 25 Dec | Bad-case own cash about $40 to $85 lower | Use it |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
 Two figures mean 2016-23 / 2024-26.
@@ -21,9 +23,11 @@ Two figures mean 2016-23 / 2024-26.
 
 ## 25 December
 **Worked**
+- **One $10K, no extra accounts: re-buy the 3% daily-limit version once $616 ahead:** +26% / +25% on top of file 4, same own cash and same days.
+- **Strike question answered** from FundingPips' own page.
 - **One FundingPips $10K, then up to three more bought by payouts:** +211% / +217% a year, same own cash and same days. Works with the files you have now.
-- **FundingPips $10K, 1.4% risk once $308 ahead:** +68% / +67%, same cash and same days. Needs FundingPips' answer on the 1% strike rule.
-- **Eight FundingPips $10K instead of one $100K:** +43% / +58% for $616 instead of $666. Needs the same answer.
+- **FundingPips $10K, 1.4% risk once $308 ahead:** +68% / +67%, same cash and same days. The strike rule turned out to be for On Demand only, so it is allowed.
+- **Eight FundingPips $10K instead of one $100K:** +43% / +58% for $616 instead of $666.
 - **CMC Direct $100K, bigger challenges once it has paid you:** +81% / +99%, same cash. Not usable until Malaysia, commission and a bot rebuild are settled.
 
 **Checked**

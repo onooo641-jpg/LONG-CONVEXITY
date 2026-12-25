@@ -1,6 +1,7 @@
 """When may the FundingPips $10K use the 1.4% file? Reads the money log Claude keeps from what Jx reports (type = fee or payout).
 Rule: docs/PREREG_CFDFRISK_20261225.md, Addendum B: payouts minus fees at least four challenge fees ($308 at $77).
 Extra $10K accounts (docs/PREREG_CFDLADDER_20261225.md, Addendum B): buy one when eight fees stay in the pot after paying for it, up to four open.
+Re-buys (docs/PREREG_CFDONE_20261225.md): the 3% version while at least eight $77 fees ($616) ahead.
 uv run python -m scripts.fundingpips_money"""
 import csv
 from pathlib import Path
@@ -19,10 +20,11 @@ def status(rows):
         return f"BEFORE FIRST PAYOUT: {len(fee)} fee(s), ${sum(fee):,.0f} paid. Files: challenge, then funded"
     if net >= 9 * max(fee):
         return (f"REMIND JX NOW: ${net:,.0f} ahead. Buy one more $10K if fewer than four are open (rule: at least ${9 * max(fee):,.0f} before buying). "
-                "Also: funded_once_300_ahead if FundingPips said the 1% strike rule does not apply on Bi-Weekly")
+                "Running account: funded_once_300_ahead. If it fails, re-buy the 3% daily-limit version ($111) and use the fundingpips3pct10k files")
     if net < need:
         return f"AFTER FIRST PAYOUT: ${net:,.0f} ahead, ${need - net:,.0f} to go to ${need:,.0f}. File: funded_after_first_payout"
-    return f"REMIND JX NOW: ${net:,.0f} ahead (needed ${need:,.0f}). Ask FundingPips about the 1% strike rule on Bi-Weekly; if no, load funded_once_300_ahead"
+    return (f"REMIND JX NOW: ${net:,.0f} ahead (needed ${need:,.0f}). Load funded_once_300_ahead (Bi-Weekly: no 1% strike rule, official page)"
+            + (". If the account fails, re-buy the 3% daily-limit version ($111) and use the fundingpips3pct10k files" if net >= 8 * min(fee) else ""))
 
 
 if __name__ == "__main__":

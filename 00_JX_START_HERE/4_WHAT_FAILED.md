@@ -161,6 +161,7 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Eight $10K instead of one $100K without the 1.4% file | 25 Dec 2026 | 5 to 12% less profit |
 | Buying extra FundingPips $10K accounts with less than $616 left in the pot | 25 Dec 2026 | Three times the profit too, but bad-case cash rose $19 to $110, or slightly more losing first years. $616 passed |
 | 2% challenge risk at the FundingPips $10K once ahead | 25 Dec 2026 | 25% less profit: one losing trade hits the 2% daily limit |
+| 1.5% to 1.7% funded risk instead of 1.4% on the $77 FundingPips $10K | 25 Dec 2026 | Only +3% to +8%, with a slightly worse bad first year. The 3% daily-limit version does much better |
 | Payouts buying $10K accounts at Blueberry Prime, FTMO and Finotive after four FundingPips accounts | 25 Dec 2026 | +12 to 36% later on, but a lower first year. Waiting until $3,800 ahead: +88 / +91% together with FundingPips accounts 5 to 8, first year still $107 to $188 lower. Kept as an option |
 | Waiting 8 to 20 fees before trading bigger at Finotive, FTMO, AIFO, CMC, Audacity | 25 Dec 2026 | Finotive +12 to 14% but slightly more own cash; the rest under 10%, a worse first year, or losing in 2024-26 |
 | A different size for phase 2 of the challenge | 25 Dec 2026 | BrightFunded +14 to 16% but up to $494 more bad-case cash; no use at the others |

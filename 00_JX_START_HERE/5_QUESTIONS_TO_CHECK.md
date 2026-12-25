@@ -2,9 +2,9 @@
 
 A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
-## FundingPips: one question, only once you are $308 ahead (25 Dec)
+## FundingPips: answered, nothing to ask (25 Dec)
 
-"On 1 Step Flex with the Bi-Weekly 80% reward cycle, does the 1% striking system apply?" Worth about $1,600 a year on one $10K, and about $9,000 to $11,000 a year later if you run eight $10K instead of one $100K. If the answer is no, load `fundingpips10k_funded_once_300_ahead`. If it is yes or unclear, stay on `fundingpips10k_funded_after_first_payout`. Nothing to do before that.
+The 1% strike rule does not apply to Bi-Weekly rewards. FundingPips' own 1 Step Flex page: "Consistency Score and Striking System apply to On Demand only." Choose **Bi-Weekly 80%** when the funded account opens, never On Demand.
 
 ## A. Three checks left (23 Dec, after reading the firms' own websites)
 
