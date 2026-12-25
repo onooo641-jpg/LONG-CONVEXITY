@@ -78,20 +78,24 @@ def test_firms_changed_by_cfdrules3():
 
 def test_clean_mornings_only():
     """CFDAGREE: the filter is on in the funded files that passed and nowhere else, with the funded risks tested; a 20% worse stop stays inside every daily limit."""
-    from scripts.cfd_presets import CLEAN
+    from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
             "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5), "finotive_pro": ("1.25", 2)}
     assert set(want) == set(CLEAN)
+    # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
+    late = {"finotive_1phase": 2, "finotive10k": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fxify10k": 4, "fundingpips": 3}
+    assert set(late) == set(AFTER) - set(CLEAN)
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead"):
                 continue
             t = read(f)
-            on = key in CLEAN and t["InpIsFunded"] == "true"
+            on = t["InpIsFunded"] == "true" and (key in CLEAN or key in AFTER and f.stem.endswith("_after_first_payout"))
+            assert float(t["InpClockLots"]) == (.01 if on else 0), f.name
             assert float(t["InpMinClean"]) == (.5 if on else 0), f.name
             if on:
-                assert 1.2 * float(t["InpRiskPct"]) < want[key][1], f.name
+                assert 1.2 * float(t["InpRiskPct"]) < want.get(key, (0, late.get(key)))[1], f.name
                 if f.stem.endswith("_funded"):
                     assert t["InpRiskPct"] == want[key][0], f.name
     a = [read(OUT / f"fundingpips10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_300_ahead")]

@@ -78,7 +78,7 @@ PAUSE = {"wsfunded": 5.0, "ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pc
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after the first payout (10K: CFDAGREE, was 0.8)
 AHEAD = {"fundingpips10k": 1.4}                             # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
-AFTER = {"brightfunded": 1.875}                              # CFDRULES3: funded risk after the first payout
+AFTER = {"brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 1.875, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
 CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "finotive_pro")
@@ -101,6 +101,8 @@ def _small(src, key, label, magic, size=10000.0):
 
 
 _small("wsfunded", "wsfunded10k", "WSFunded Ultra 10K", 6020035)
+_small("finotive_1phase", "finotive10k", "Finotive 1-Phase 10K", 6020039)
+_small("blueberry_prime", "blueberry_prime10k", "Blueberry Prime 2-Step 10K", 6020040)
 _small("fundingpips10k", "fundingpips5k", "FundingPips 1-Step Flex 5K", 6020037, 5000.0)      # CFDEVENLESS
 x5 = FIRMS["fundingpips5k"]
 FIRMS["fundingpips5k"] = (*x5[:2], 0.9, 1.5, *x5[4:8], {**x5[8], "InpMaxLev": 5.0}, x5[9])      # the 5K was tested with 1.5% / 0.9% at 5x and a pause at 5% only
@@ -135,7 +137,8 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
         p.update(InpMinClean=0.5, InpClockLots=0.01)
     if stage2:
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=RISK2[key], InpMaxLev=STAGE2[key])
-    if after:
+    if after:                                                # CFDCLEAN2: at the firms not in CLEAN the filter starts only here
+        p.update(InpMinClean=0.5, InpClockLots=0.01)
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=AFTER[key])
     if ahead:
         p.update(InpProgram=f"{label} funded, $300 ahead", InpRiskPct=AHEAD[key])

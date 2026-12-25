@@ -1,0 +1,27 @@
+  slow  16-23 today  37,389/yr, day  70, own cash   900 /  2,250, year 1  33,403, red  1.8%
+             new    55,037/yr, day  65, own cash   450 /  2,250, year 1  50,344, red  1.3% | +47%
+  slow  24-26 today  38,245/yr, day  70, own cash   450 /  1,800, year 1  34,362, red  1.7%
+             new    59,681/yr, day  65, own cash   450 /  1,350, year 1  52,285, red  0.5% | +56%
+  quick 16-23 today  39,605/yr, day  65, own cash   900 /  2,250, year 1  36,345, red  2.0%
+             new    57,626/yr, day  63, own cash   450 /  1,800, year 1  52,942, red  1.5% | +46%
+  quick 24-26 today  38,441/yr, day  65, own cash   450 /  1,800, year 1  34,219, red  1.7%
+             new    62,584/yr, day  63, own cash   450 /  1,800, year 1  55,361, red  0.7% | +63%
+RESULT Venus 1-Step {}: PASS
+  slow  16-23 today  19,664/yr, day  99, own cash 2,116 /  7,349, year 1  15,929, red 13.6%
+             new    28,746/yr, day  91, own cash 1,587 /  5,819, year 1  23,915, red  7.2% | +46%
+  slow  24-26 today  22,578/yr, day 100, own cash 1,587 /  6,077, year 1  18,823, red 10.5%
+             new    29,865/yr, day  85, own cash 1,058 /  4,232, year 1  25,005, red  5.0% | +32%
+  quick 16-23 today  21,699/yr, day  87, own cash 1,587 /  6,877, year 1  18,312, red 10.2%
+             new    30,841/yr, day  80, own cash 1,587 /  5,290, year 1  27,042, red  5.5% | +42%
+  quick 24-26 today  21,799/yr, day  99, own cash 1,587 /  6,348, year 1  18,640, red 11.2%
+             new    29,803/yr, day  80, own cash 1,058 /  4,232, year 1  24,975, red  4.2% | +37%
+RESULT WSFunded Ultra {}: PASS
+  slow  16-23 today   1,696/yr, day 102, own cash   316 /  1,185, year 1   1,277, red 20.3%
+             new     2,630/yr, day  93, own cash   237 /    938, year 1   2,165, red 10.6% | +55%
+  slow  24-26 today   2,018/yr, day 102, own cash   237 /    948, year 1   1,619, red 15.7%
+             new     2,801/yr, day  86, own cash   158 /    698, year 1   2,280, red  7.6% | +39%
+  quick 16-23 today   1,877/yr, day  91, own cash   316 /  1,106, year 1   1,551, red 15.7%
+             new     2,832/yr, day  85, own cash   237 /    869, year 1   2,412, red  9.1% | +51%
+  quick 24-26 today   1,905/yr, day 100, own cash   237 /  1,027, year 1   1,593, red 15.6%
+             new     2,759/yr, day  84, own cash   158 /    685, year 1   2,210, red  6.4% | +45%
+RESULT WSFunded Ultra 10K {}: PASS

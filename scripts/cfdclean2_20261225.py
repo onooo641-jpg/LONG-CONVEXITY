@@ -265,6 +265,34 @@ def clock(quick):
         print(f"RESULT {'quick' if quick else 'slow'} {n}:", "PASS" if not fail else "FAIL: " + "; ".join(fail))
 
 
+def placebo():
+    """the clean label shuffled over the days, for the accounts that use it only after the first payout ($10K, FundingPips $100K)"""
+    from dataclasses import replace
+
+    import scripts.firms_rules_20261225 as R
+    p = R.load()
+    now = R.setup(True)
+    SS, real = (841, 842), np.array(p["eff"])
+    y = np.array([str(x) >= "2024" for x in p["real"].day])
+    A = {n: replace(now[n], cf=0., rf=1., cf2=.5, rf2=x, rf0=f, st=1) for n, x, f in (("Finotive 1-Phase 10K", 1.5, 1.), ("Blueberry Prime 10K", 1.5, 1.), ("FXIFY Pay Later 200K 10K", 1.5, 1.), ("CMC Direct 10K", 1.25, .75), ("FundingPips Flex", 1.5, 1.))}
+    out = {}
+    for k in range(21):
+        e = real.copy()
+        if k:
+            g = np.random.default_rng(1000 + k)
+            for m in (y, ~y):
+                e[m] = g.permutation(e[m])
+        p["eff"] = e.tolist()
+        r = R.many([(n, a, "66", q, s) for n, a in A.items() for q in R.N.POOLS for s in SS])
+        for n, a in A.items():
+            for q in R.N.POOLS:
+                out[k, n, q] = np.mean([r[(n, a, "66", q, s)][:, 0].mean() for s in SS])
+    for n in A:
+        for q in R.N.POOLS:
+            v = [out[k, n, q] for k in range(1, 21)]
+            print(f"{n:26s} {q}: real {out[0, n, q]:8,.0f}, shuffled average {np.mean(v):8,.0f}, best {max(v):8,.0f}; beaten {sum(x < out[0, n, q] for x in v)} of 20")
+
+
 if __name__ == "__main__":
     SEE = "see" in ARGS
-    {"raw": raw, "account": account, "funding": funding, "clock": lambda: clock("quick" in ARGS), "firms1": lambda: firms(1), "firms2": lambda: firms(2), "clockfirms": lambda: firms(2)}[ARGS[0]]()
+    {"raw": raw, "account": account, "funding": funding, "placebo": placebo, "clock": lambda: clock("quick" in ARGS), "firms1": lambda: firms(1), "firms2": lambda: firms(2), "clockfirms": lambda: firms(2)}[ARGS[0]]()

@@ -1,13 +1,144 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 203, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/user/LONG-CONVEXITY/scripts/cfdclean2_20261225.py", line 239, in <module>
-    {"raw": raw, "account": account, "funding": funding, "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/user/LONG-CONVEXITY/scripts/cfdclean2_20261225.py", line 239, in <lambda>
-    {"raw": raw, "account": account, "funding": funding, "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
-                                                                                                       ~~~~~^^^
-  File "/home/user/LONG-CONVEXITY/scripts/cfdclean2_20261225.py", line 217, in firms
-    pick["FTMO Swing"].pop("pause")                                         # 3% is its $10K file only; there it is in use already
-    ~~~~^^^^^^^^^^^^^^
-KeyError: 'FTMO Swing'
+  slow  16-23 today  31,515/yr, day  44, own cash 1,950 /  6,906, year 1  28,798, red  3.9%
+             new    41,813/yr, day  44, own cash 1,950 /  6,743, year 1  38,036, red  1.9% | +33%
+  slow  24-26 today  34,511/yr, day  42, own cash 1,662 /  5,850, year 1  32,268, red  2.8%
+             new    45,207/yr, day  42, own cash 1,300 /  5,200, year 1  40,656, red  1.3% | +31%
+  quick 16-23 today  32,987/yr, day  37, own cash 1,950 /  6,903, year 1  30,225, red  2.3%
+             new    42,718/yr, day  37, own cash 1,950 /  6,500, year 1  38,565, red  1.4% | +29%
+  quick 24-26 today  34,158/yr, day  42, own cash 1,950 /  6,500, year 1  32,307, red  2.6%
+             new    44,611/yr, day  42, own cash 1,950 /  5,850, year 1  41,026, red  1.8% | +31%
+RESULT Finotive 1-Phase {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: PASS
+  slow  16-23 today   2,300/yr, day  44, own cash   440 /  1,501, year 1   2,014, red 14.5%
+             new     3,487/yr, day  44, own cash   330 /  1,320, year 1   3,077, red  7.0% | +52%
+  slow  24-26 today   2,678/yr, day  42, own cash   330 /  1,183, year 1   2,390, red  7.7%
+             new     3,910/yr, day  42, own cash   330 /    990, year 1   3,420, red  4.2% | +46%
+  quick 16-23 today   2,419/yr, day  37, own cash   440 /  1,499, year 1   2,079, red 12.9%
+             new     3,555/yr, day  37, own cash   330 /  1,316, year 1   3,147, red  5.9% | +47%
+  quick 24-26 today   2,621/yr, day  42, own cash   330 /  1,347, year 1   2,391, red  9.5%
+             new     3,837/yr, day  42, own cash   330 /  1,100, year 1   3,425, red  4.4% | +46%
+RESULT Finotive 1-Phase 10K {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: PASS
+  slow  16-23 today  31,282/yr, day  80, own cash 3,248 /  9,744, year 1  27,581, red  9.0%
+             new    36,690/yr, day  80, own cash 2,436 /  9,002, year 1  30,244, red  6.8% | +17%
+  slow  24-26 today  32,214/yr, day  81, own cash 2,436 /  8,120, year 1  27,464, red  6.5%
+             new    38,015/yr, day  81, own cash 2,436 /  7,308, year 1  31,374, red  4.2% | +18%
+  quick 16-23 today  31,802/yr, day  73, own cash 3,248 /  9,744, year 1  27,936, red  8.2%
+             new    37,127/yr, day  73, own cash 3,191 /  9,204, year 1  31,122, red  6.6% | +17%
+  quick 24-26 today  31,879/yr, day  78, own cash 3,230 /  9,467, year 1  28,335, red  7.7%
+             new    37,595/yr, day  78, own cash 2,436 /  8,120, year 1  31,922, red  4.7% | +18%
+RESULT Blueberry Prime {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: PASS
+  slow  16-23 today   2,752/yr, day  84, own cash   448 /  1,456, year 1   2,343, red 14.2%
+             new     3,405/yr, day  84, own cash   448 /  1,344, year 1   2,753, red 10.2% | +24%
+  slow  24-26 today   2,869/yr, day  85, own cash   435 /  1,232, year 1   2,424, red 10.5%
+             new     3,590/yr, day  85, own cash   336 /  1,045, year 1   2,878, red  6.4% | +25%
+  quick 16-23 today   2,784/yr, day  74, own cash   448 /  1,476, year 1   2,426, red 13.8%
+             new     3,438/yr, day  74, own cash   448 /  1,344, year 1   2,824, red 10.0% | +24%
+  quick 24-26 today   2,808/yr, day  79, own cash   448 /  1,398, year 1   2,447, red 11.3%
+             new     3,540/yr, day  79, own cash   336 /  1,120, year 1   2,925, red  7.2% | +26%
+RESULT Blueberry Prime 10K {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: PASS
+  slow  16-23 today  12,513/yr, day 177, own cash 1,670 /  6,680, year 1   8,322, red 25.2%
+             new    13,680/yr, day 177, own cash 1,670 /  5,845, year 1   9,028, red 23.6% | +9%
+  slow  24-26 today  17,884/yr, day 147, own cash 1,670 /  4,788, year 1  13,028, red 15.8%
+             new    15,466/yr, day 147, own cash 1,670 /  4,175, year 1  10,759, red 14.2% | -14%
+  quick 16-23 today  12,618/yr, day 169, own cash 1,670 /  5,845, year 1   8,329, red 25.0%
+             new    13,794/yr, day 169, own cash 1,670 /  5,845, year 1   9,270, red 23.2% | +9%
+  quick 24-26 today  18,010/yr, day 144, own cash 1,670 /  4,175, year 1  13,329, red 14.8%
+             new    15,533/yr, day 144, own cash 1,670 /  4,175, year 1  11,019, red 13.7% | -14%
+RESULT Blueberry Flex {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.0}: FAIL: slow 24-26 profit; slow 24-26 year 1; slow 24-26 full profit; slow 24-26 bad profit; quick 24-26 profit; quick 24-26 year 1; quick 24-26 full profit; quick 24-26 bad profit
+  slow  16-23 today     934/yr, day 177, own cash   465 /  1,281, year 1     454, red 36.6%
+             new     1,139/yr, day 177, own cash   310 /  1,240, year 1     617, red 30.8% | +22%
+  slow  24-26 today   1,494/yr, day 147, own cash   310 /    930, year 1     988, red 23.3%
+             new     1,336/yr, day 147, own cash   310 /    796, year 1     838, red 21.6% | -11%
+  quick 16-23 today     941/yr, day 169, own cash   465 /  1,240, year 1     461, red 35.6%
+             new     1,149/yr, day 169, own cash   329 /  1,125, year 1     650, red 30.2% | +22%
+  quick 24-26 today   1,505/yr, day 144, own cash   310 /    930, year 1   1,003, red 23.0%
+             new     1,342/yr, day 144, own cash   310 /    775, year 1     844, red 21.4% | -11%
+RESULT Blueberry Flex 10K {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.0}: FAIL: slow 24-26 profit; slow 24-26 year 1; slow 24-26 full profit; slow 24-26 bad profit; quick 24-26 profit; quick 24-26 year 1; quick 24-26 full profit; quick 24-26 bad profit
+  slow  16-23 today  16,731/yr, day 135, own cash 2,068 /  5,276, year 1  12,873, red 17.8%
+             new    23,467/yr, day 135, own cash 2,068 /  5,190, year 1  14,041, red 19.1% | +40%
+  slow  24-26 today  18,167/yr, day 127, own cash 2,068 /  5,170, year 1  14,190, red 14.8%
+             new    25,711/yr, day 127, own cash 1,311 /  4,161, year 1  17,417, red 13.0% | +42%
+  quick 16-23 today  17,218/yr, day 128, own cash 2,068 /  5,190, year 1  13,212, red 15.8%
+             new    24,647/yr, day 128, own cash 2,068 /  5,185, year 1  15,323, red 17.2% | +43%
+  quick 24-26 today  18,060/yr, day 122, own cash 2,068 /  5,185, year 1  14,103, red 13.7%
+             new    25,754/yr, day 122, own cash 2,068 /  5,175, year 1  17,740, red 13.4% | +43%
+RESULT FXIFY Pay Later 200K {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: FAIL: slow 16-23 red; quick 16-23 red
+  slow  16-23 today     683/yr, day 135, own cash   173 /    543, year 1     475, red 27.4%
+             new     1,062/yr, day 135, own cash   168 /    498, year 1     576, red 25.9% | +55%
+  slow  24-26 today     761/yr, day 127, own cash   168 /    450, year 1     535, red 22.3%
+             new     1,187/yr, day 127, own cash   168 /    397, year 1     746, red 18.9% | +56%
+  quick 16-23 today     702/yr, day 128, own cash   173 /    524, year 1     501, red 24.2%
+             new     1,118/yr, day 128, own cash   168 /    468, year 1     636, red 24.7% | +59%
+  quick 24-26 today     750/yr, day 122, own cash   168 /    514, year 1     546, red 22.6%
+             new     1,185/yr, day 122, own cash   168 /    425, year 1     750, red 19.1% | +58%
+RESULT FXIFY Pay Later 200K 10K {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: PASS
+  slow  16-23 today  29,896/yr, day  38, own cash 1,647 /  6,310, year 1  28,183, red  2.6%
+             new    38,405/yr, day  38, own cash 1,647 /  6,039, year 1  35,540, red  1.6% | +28%
+  slow  24-26 today  34,868/yr, day  38, own cash 1,647 /  5,490, year 1  32,446, red  1.8%
+             new    39,332/yr, day  38, own cash 1,647 /  5,122, year 1  36,694, red  1.2% | +13%
+  quick 16-23 today  30,024/yr, day  36, own cash 1,647 /  6,310, year 1  28,445, red  2.6%
+             new    38,530/yr, day  36, own cash 1,647 /  6,039, year 1  35,842, red  1.6% | +28%
+  quick 24-26 today  34,964/yr, day  36, own cash 1,647 /  5,490, year 1  32,603, red  1.8%
+             new    39,393/yr, day  36, own cash 1,647 /  5,122, year 1  36,904, red  1.2% | +13%
+RESULT CMC Direct {'rf': 1.0, 'rf0': 0.75, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.25}: PASS
+  slow  16-23 today   1,483/yr, day  39, own cash   745 /  2,966, year 1   1,265, red 25.1%
+             new     2,469/yr, day  39, own cash   603 /  2,514, year 1   2,120, red 18.8% | +66%
+  slow  24-26 today   2,105/yr, day  42, own cash   596 /  2,004, year 1   1,777, red 17.6%
+             new     2,942/yr, day  42, own cash   479 /  1,806, year 1   2,581, red 10.7% | +40%
+  quick 16-23 today   1,496/yr, day  37, own cash   745 /  2,966, year 1   1,283, red 24.8%
+             new     2,482/yr, day  37, own cash   603 /  2,514, year 1   2,184, red 18.3% | +66%
+  quick 24-26 today   2,115/yr, day  38, own cash   596 /  2,004, year 1   1,815, red 16.9%
+             new     2,949/yr, day  38, own cash   479 /  1,806, year 1   2,601, red 10.4% | +39%
+RESULT CMC Direct 10K {'rf': 1.0, 'rf0': 0.75, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.25}: PASS
+  slow  16-23 today  17,630/yr, day  71, own cash 1,332 /  5,003, year 1  15,095, red  5.2%
+             new    21,840/yr, day  71, own cash 1,332 /  4,662, year 1  19,418, red  3.2% | +24%
+  slow  24-26 today  19,660/yr, day  66, own cash 1,332 /  3,996, year 1  17,468, red  3.9%
+             new    21,275/yr, day  66, own cash 1,332 /  3,330, year 1  18,964, red  1.7% | +8%
+  quick 16-23 today  18,789/yr, day  63, own cash 1,332 /  5,204, year 1  16,291, red  5.7%
+             new    24,158/yr, day  63, own cash 1,332 /  4,662, year 1  20,854, red  3.2% | +29%
+  quick 24-26 today  19,886/yr, day  63, own cash 1,332 /  3,732, year 1  17,722, red  3.8%
+             new    22,226/yr, day  63, own cash 1,332 /  3,330, year 1  19,603, red  1.9% | +12%
+RESULT FundingPips Flex {'rf': 1.0, 'rf0': 1.0, 'pause': 9.0, 'cf2': 0.5, 'rf2': 1.5}: PASS
+  slow  16-23 today  55,037/yr, day  65, own cash   450 /  2,250, year 1  50,344, red  1.3%
+             new    65,067/yr, day  65, own cash   450 /  2,250, year 1  58,090, red  1.4% | +18%
+  slow  24-26 today  59,681/yr, day  65, own cash   450 /  1,350, year 1  52,285, red  0.5%
+             new    70,960/yr, day  65, own cash   450 /  1,435, year 1  60,966, red  0.7% | +19%
+  quick 16-23 today  57,626/yr, day  63, own cash   450 /  1,800, year 1  52,942, red  1.5%
+             new    68,335/yr, day  63, own cash   450 /  2,071, year 1  61,478, red  1.2% | +19%
+  quick 24-26 today  62,584/yr, day  63, own cash   450 /  1,800, year 1  55,361, red  0.7%
+             new    74,930/yr, day  63, own cash   450 /  1,800, year 1  63,615, red  0.7% | +20%
+RESULT Venus 1-Step {'rf': 2.0, 'rf0': 0.75, 'pause': 9.0, 'cf2': 0.0, 'rf2': 1.0}: FAIL: slow 24-26 bad-case cash; quick 16-23 bad-case cash
+  slow  16-23 today  14,148/yr, day 178, own cash 1,188 /  5,346, year 1   8,342, red 24.3%
+             new    14,483/yr, day 178, own cash 1,188 /  5,346, year 1   8,439, red 24.5% | +2%
+  slow  24-26 today  17,417/yr, day 163, own cash 1,188 /  4,158, year 1  11,847, red 17.8%
+             new    17,233/yr, day 163, own cash 1,188 /  4,158, year 1  11,767, red 17.9% | -1%
+  quick 16-23 today  14,858/yr, day 175, own cash 1,188 /  5,346, year 1   9,244, red 23.7%
+             new    15,279/yr, day 175, own cash 1,188 /  5,346, year 1   9,083, red 24.2% | +3%
+  quick 24-26 today  17,605/yr, day 168, own cash 1,188 /  4,158, year 1  12,043, red 17.2%
+             new    17,379/yr, day 168, own cash 1,188 /  4,158, year 1  11,429, red 17.5% | -1%
+RESULT FTMO Swing {'rf': 2.0, 'rf0': 0.75, 'cf2': 0.0, 'rf2': 1.0}: FAIL: slow 16-23 profit; slow 24-26 profit; slow 24-26 bad profit; quick 16-23 year 1; quick 24-26 profit; quick 24-26 year 1; quick 24-26 full profit; quick 24-26 bad profit
+  slow  16-23 today   1,501/yr, day 143, own cash   294 /    980, year 1   1,045, red 23.0%
+             new     1,533/yr, day 143, own cash   294 /    967, year 1   1,045, red 22.8% | +2%
+  slow  24-26 today   1,827/yr, day 137, own cash   196 /    759, year 1   1,315, red 16.6%
+             new     1,810/yr, day 137, own cash   196 /    784, year 1   1,305, red 16.9% | -1%
+  quick 16-23 today   1,565/yr, day 143, own cash   294 /    980, year 1   1,062, red 21.4%
+             new     1,612/yr, day 143, own cash   294 /    980, year 1   1,070, red 21.8% | +3%
+  quick 24-26 today   1,906/yr, day 127, own cash   196 /    686, year 1   1,408, red 15.7%
+             new     1,894/yr, day 127, own cash   196 /    686, year 1   1,401, red 15.4% | -1%
+RESULT FTMO Swing 10K {'rf': 2.0, 'rf0': 0.75, 'cf2': 0.0, 'rf2': 1.0}: FAIL: slow 16-23 profit; slow 24-26 profit; slow 24-26 bad-case cash; quick 24-26 profit
+  slow  16-23 today  35,154/yr, day  80, own cash 1,347 /  4,041, year 1  29,101, red  3.8%
+             new    36,751/yr, day  85, own cash 1,347 /  4,490, year 1  30,817, red  3.6% | +5%
+  slow  24-26 today  38,459/yr, day  73, own cash   898 /  3,171, year 1  33,384, red  2.3%
+             new    40,075/yr, day  74, own cash   898 /  3,592, year 1  35,089, red  2.0% | +4%
+  quick 16-23 today  38,718/yr, day  72, own cash 1,347 /  4,490, year 1  32,385, red  3.1%
+             new    40,116/yr, day  74, own cash 1,347 /  4,939, year 1  34,690, red  3.4% | +4%
+  quick 24-26 today  44,491/yr, day  64, own cash   898 /  3,143, year 1  38,298, red  1.8%
+             new    46,169/yr, day  66, own cash   898 /  3,592, year 1  40,633, red  2.1% | +4%
+RESULT AIFO 2-Step {'rf': 1.5, 'rf0': 0.9375, 'pause': 0.03, 'cf2': 0.0, 'rf2': 1.0}: FAIL: slow 16-23 profit; slow 16-23 days; slow 16-23 bad-case cash; slow 24-26 profit; slow 24-26 days; slow 24-26 bad-case cash; quick 16-23 days; quick 16-23 bad-case cash; quick 24-26 days; quick 24-26 bad-case cash
+  slow  16-23 today   3,188/yr, day  80, own cash   237 /    790, year 1   2,553, red  8.2%
+             new     3,337/yr, day  84, own cash   237 /    869, year 1   2,700, red  8.3% | +5%
+  slow  24-26 today   3,574/yr, day  73, own cash   158 /    632, year 1   3,034, red  5.1%
+             new     3,728/yr, day  74, own cash   158 /    661, year 1   3,210, red  5.4% | +4%
+  quick 16-23 today   3,522/yr, day  72, own cash   237 /    855, year 1   2,840, red  5.9%
+             new     3,644/yr, day  74, own cash   237 /    948, year 1   3,069, red  6.7% | +3%
+  quick 24-26 today   4,162/yr, day  65, own cash   158 /    553, year 1   3,510, red  3.3%
+             new     4,317/yr, day  66, own cash   158 /    642, year 1   3,700, red  3.7% | +4%
+RESULT AIFO 2-Step 10K {'rf': 1.5, 'rf0': 0.9375, 'pause': 0.03, 'cf2': 0.0, 'rf2': 1.0}: FAIL: slow 16-23 profit; slow 16-23 days; slow 16-23 bad-case cash; slow 24-26 profit; slow 24-26 days; slow 24-26 bad-case cash; quick 16-23 days; quick 16-23 bad-case cash; quick 24-26 days; quick 24-26 bad-case cash
