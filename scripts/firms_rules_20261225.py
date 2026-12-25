@@ -138,6 +138,7 @@ def run(path, F, a, edge="66"):
         nonlocal bal, best, days, pd, struck, npay, peak
         w = t if not arrive else N.wd_add(t // DAY, arrive) * DAY + 720
         v = (F.strike[2] if struck else F.split) * (bal - F.buffer * K)
+        v -= 15. if K < 5e4 and v < 500 else 0.                             # transfer cost on small payouts (assumption)
         reqs.append(t)
         npay += 1
         if w < hi or not arrive:
@@ -304,7 +305,53 @@ def stage1():
         print("   ARM", n, "|", json.dumps({x: getattr(c, x) for x in ("m", "er", "rf0", "pause", "nwait")}), flush=True)
 
 
+def stage2():
+    """the arms stage 1 printed, on fresh histories"""
+    fix = MODE[1:] == ["wsf"]                                               # the correction: 2.4% on fresh seeds
+    SS, E = range(321, 325) if fix else range(311, 315), ("66", "full", "bad")
+    arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
+    arms = {"WSFunded Ultra": replace(arms["WSFunded Ultra"], er=1.2)} if fix else {n: a for n, a in arms.items() if a != Arm()}
+    r = many([(n, replace(a, end=z), e, q, s) for n, c in arms.items() for a in (Arm(), c) for z in (0, 1) for e in E for q in N.POOLS for s in SS])
+    for n, c in arms.items():
+        print(n, c)
+        bad, less, gain = [], [], []
+        for z, t in enumerate(("slow", "quick")):
+            for e in E:
+                for q in N.POOLS:
+                    b, k = (key(np.concatenate([r[(n, replace(a, end=z), e, q, s)] for s in SS])) for a in (Arm(), c))
+                    print(f"  {t} {e:4s} {q} today {show(b)}\n{'':>20s}new   {show(k)} | profit {k[0] / b[0] - 1:+.0%}")
+                    w = f"{t} {e} {q}"
+                    bad += [w + " " + x for x, no in (("days", k[1] > b[1]), ("profit", k[0] < .99 * b[0]), ("year 1", k[4] < b[4] - .01 * abs(b[4])), ("own cash", k[2] > b[2] or k[3] > b[3]), ("red", k[5] > b[5] + .01)) if no]
+                    if e == "66":
+                        less.append(k[1] < b[1])
+                        gain.append(k[0] >= 1.05 * b[0])
+        ok = not bad and (any(less) or all(gain))
+        print("  RESULT", n, "PASS" if ok else "FAIL: " + "; ".join(bad or ["no gain"]), flush=True)
+
+
+P10 = {"Finotive 1-Phase": 110, "Blueberry Prime": 112, "Blueberry Flex": 155, "WSFunded Ultra": 79, "BrightFunded": 96, "FXIFY Pay Later 200K": 5, "FTMO Swing": 98, "AIFO 2-Step": 79, "CMC Direct": 149, "Audacity Ability One": 79}
+
+
+def table():
+    """every account with the settings now in use, both ends of the official times, $100K (FXIFY $200K) and $10K; and the new against the old settings at $10K"""
+    SS = range(311, 315)
+    txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
+    arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
+    arms["WSFunded Ultra"] = replace(arms["WSFunded Ultra"], er=1.2)        # the correction in the pre-registration
+    now = {n: arms[n] if f"RESULT {n} PASS" in txt else Arm() for n in FIRMS}
+    for n, f in P10.items():
+        F = FIRMS[n]
+        FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 50. / 1e4 if "FXIFY" in n or "FTMO" in n or "CMC" in n else .01))
+        now[n + " 10K"] = now[n]
+    r = many([(n, replace(a, end=z), "66", q, s) for n in now for a in {now[n], Arm()} for z in (0, 1) for q in N.POOLS for s in SS])
+    for n in now:
+        for q in N.POOLS:
+            for z, t in enumerate(("slow", "quick")):
+                for lab, a in (("now", now[n]),) + ((("before", Arm()),) if now[n] != Arm() else ()):
+                    print(f"{n:26s} | {q} | {t:5s} | {lab:6s} | {N.line(np.concatenate([r[(n, replace(a, end=z), '66', q, s)] for s in SS]))}")
+
+
 if __name__ == "__main__":
     MODE = sys.argv[1:]                                                     # read before the imports in load(), which change sys.argv
     load()
-    {"rules": rules, "stage1": stage1}[MODE[0]]()
+    {"rules": rules, "stage1": stage1, "stage2": stage2, "table": table}[MODE[0]]()

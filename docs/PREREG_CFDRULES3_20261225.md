@@ -33,3 +33,14 @@ No follow-up set. All decisions use the clock, the closed balance and the price 
 
 ## Part 3: futures firms (Lucid Flex, Elevate X, TTP Prime, Topstep; strategy Z)
 Desk check of the saved official pages for account opening waits, trading while a payout is processed and money arrival; the effect is priced if a rule was left out. No setting change.
+
+**Check 1:** 11 of 12 accounts equal the old engine to the cent in all 200 histories in both markets. Finotive Pro equals it in 43% / 66% and differs by 0.1% of profit on average, because its old replay counts the 7 days between payouts by date and the new one by the clock.
+**Check 2 (`firms_rules_20261225.txt`):** the waits cost 0-9%; the news rule had been charged to firms that deduct nothing (Finotive, Venus, Prime, AIFO except Fed days, CMC, Audacity), which gives 5-20% back. Net change between the old and the official rules, 2016-23 / 2024-26, slow end: Finotive 1-Phase +4 / +17%, Pro +3 / +16%, Venus -2 / +4%, Prime +12 / +19%, Flex 0 / +2%, WSFunded -21 / -4%, BrightFunded -21 / -11%, FXIFY 0 / +16%, FTMO -6 / -3%, AIFO -3 / +3%, CMC -8 / +15%, Audacity +10 / +34%.
+**Also found:** the published 57% column for these firms was at normal fills, while the FundingPips $10K figures are at 1 point worse fills. All tables now use 57% AND 1 point worse.
+**Stage 1 and 2 (`firms_stage1_20261225.txt`, `firms_stage2_20261225.txt`):** PASS WSFunded, BrightFunded, AIFO, CMC. FAIL Venus (+21 / +19%, 13-21 days faster, but typical own cash one fee higher), FTMO (own cash), Flex (own cash), Audacity (profit). No arm at Finotive (both), Prime, FXIFY.
+
+## Correction (written before the re-run)
+The grid broke its own limit at WSFunded: its maximum risk per trade idea is 50% of the daily limit = 2.5% of the account, and the chosen arm risks 2.6%. Re-run for WSFunded only with 2.4% (x1.2), everything else as chosen, on seeds 321-324, same checks. If it fails, WSFunded keeps today's settings plus nothing.
+
+## Part 3 result: futures firms
+Lucid Flex: funded account "within 5-30 minutes", no fixed window, money within 2 business days, no trading stop found. Topstep: activation up to 30 minutes, no trading stop found. TTP Prime: agreement to sign, no time stated. Elevate X: funded account 24-48 business hours after KYC and the agreement: 1-2 trading days lost per pass, at most about 2% of its profit (estimate, not simulated). First money comes about 2 working days later than shown at all four. No figure changes.

@@ -1,0 +1,51 @@
+Finotive 1-Phase: 4 of 156 arms pass
+   today   31,700/yr, day  45, own cash 1,950 /  6,368, year 1  29,363, red  3.2%
+   chosen  31,700/yr, day  45, own cash 1,950 /  6,368, year 1  29,363, red  3.2% | smallest request 1.00%, challenge risk 2.000%, first funded risk 1.000%, pause 9.0, news wait False
+   ARM Finotive 1-Phase | {"m": 0.0, "er": 1.0, "rf0": 1.0, "pause": 9.0, "nwait": false}
+Finotive 1-Phase Pro: 15 of 156 arms pass
+   today   33,239/yr, day  44, own cash 2,742 / 10,874, year 1  30,362, red  5.8%
+   chosen  33,239/yr, day  44, own cash 2,742 / 10,874, year 1  30,362, red  5.8% | smallest request 1.00%, challenge risk 2.000%, first funded risk 1.250%, pause 9.0, news wait False
+   ARM Finotive 1-Phase Pro | {"m": 0.0, "er": 1.0, "rf0": 1.0, "pause": 9.0, "nwait": false}
+Venus 1-Step: 94 of 204 arms pass
+   today   37,020/yr, day  72, own cash   900 /  2,250, year 1  33,281, red  1.2%
+   chosen  44,388/yr, day  52, own cash   900 /  2,250, year 1  42,326, red  0.5% | smallest request 0.11%, challenge risk 1.300%, first funded risk 1.250%, pause 0.05, news wait False
+   ARM Venus 1-Step | {"m": 0.0, "er": 1.3, "rf0": 1.25, "pause": 0.05, "nwait": false}
+Blueberry Prime: 2 of 204 arms pass
+   today   30,716/yr, day  79, own cash 3,248 /  9,744, year 1  27,579, red 10.8%
+   chosen  30,716/yr, day  79, own cash 3,248 /  9,744, year 1  27,579, red 10.8% | smallest request 0.10%, challenge risk 2.000%, first funded risk 1.250%, pause 9.0, news wait False
+   ARM Blueberry Prime | {"m": 0.0, "er": 1.0, "rf0": 1.0, "pause": 9.0, "nwait": false}
+Blueberry Flex: 8 of 156 arms pass
+   today   12,568/yr, day 170, own cash 1,670 /  6,435, year 1   8,814, red 25.0%
+   chosen  12,706/yr, day 165, own cash 1,670 /  5,845, year 1   8,816, red 23.8% | smallest request 1.00%, challenge risk 0.862%, first funded risk 0.562%, pause 9.0, news wait False
+   ARM Blueberry Flex | {"m": 0.0, "er": 1.15, "rf0": 0.75, "pause": 9.0, "nwait": false}
+WSFunded Ultra: 314 of 408 arms pass
+   today   18,182/yr, day 100, own cash 2,116 /  7,935, year 1  13,843, red 16.8%
+   chosen  20,502/yr, day  88, own cash 1,587 /  6,877, year 1  18,040, red 11.5% | smallest request 0.10%, challenge risk 2.600%, first funded risk 1.250%, pause 0.05, news wait True
+   news wait alone  19,064/yr, day  99, own cash 2,116 /  7,742, year 1  15,182, red 15.8%
+   ARM WSFunded Ultra | {"m": 0.0, "er": 1.3, "rf0": 1.0, "pause": 0.05, "nwait": true}
+BrightFunded: 133 of 408 arms pass
+   today   13,033/yr, day 121, own cash 3,148 / 11,685, year 1   8,751, red 26.5%
+   chosen  14,377/yr, day 100, own cash 2,624 / 10,992, year 1   9,555, red 24.2% | smallest request 0.10%, challenge risk 1.950%, first funded risk 0.938%, pause 9.0, news wait True
+   news wait alone  13,708/yr, day 121, own cash 3,035 / 11,230, year 1   9,374, red 24.8%
+   ARM BrightFunded | {"m": 0.0, "er": 1.3, "rf0": 0.75, "pause": 9.0, "nwait": true}
+FXIFY Pay Later 200K: 18 of 408 arms pass
+   today   17,182/yr, day 130, own cash 2,068 /  5,794, year 1  11,844, red 17.8%
+   chosen  17,182/yr, day 130, own cash 2,068 /  5,794, year 1  11,844, red 17.8% | smallest request 0.03%, challenge risk 1.500%, first funded risk 0.500%, pause 9.0, news wait False
+   news wait alone  17,785/yr, day 127, own cash 2,068 /  5,185, year 1  13,118, red 17.8%
+   ARM FXIFY Pay Later 200K | {"m": 0.0, "er": 1.0, "rf0": 1.0, "pause": 9.0, "nwait": false}
+FTMO Swing: 23 of 204 arms pass
+   today    8,896/yr, day 199, own cash 1,782 /  5,940, year 1   4,874, red 31.0%
+   chosen   9,641/yr, day 163, own cash 1,782 /  5,940, year 1   5,985, red 28.0% | smallest request 0.05%, challenge risk 0.862%, first funded risk 0.562%, pause 9.0, news wait False
+   ARM FTMO Swing | {"m": 0.0, "er": 1.15, "rf0": 0.75, "pause": 9.0, "nwait": false}
+AIFO 2-Step: 58 of 204 arms pass
+   today   19,624/yr, day 109, own cash 1,347 /  5,677, year 1  16,414, red 14.2%
+   chosen  22,804/yr, day  85, own cash 1,347 /  5,388, year 1  20,193, red  8.8% | smallest request 1.00%, challenge risk 1.300%, first funded risk 0.750%, pause 9.0, news wait False
+   ARM AIFO 2-Step | {"m": 0.01, "er": 1.3, "rf0": 0.75, "pause": 9.0, "nwait": false}
+CMC Direct: 43 of 204 arms pass
+   today   22,605/yr, day  63, own cash 1,988 /  7,137, year 1  19,431, red  6.5%
+   chosen  29,476/yr, day  39, own cash 1,647 /  6,027, year 1  26,797, red  3.0% | smallest request 0.05%, challenge risk 1.300%, first funded risk 0.750%, pause 9.0, news wait False
+   ARM CMC Direct | {"m": 0.0, "er": 1.3, "rf0": 0.75, "pause": 9.0, "nwait": false}
+Audacity Ability One: 62 of 204 arms pass
+   today   12,830/yr, day 191, own cash 3,843 / 14,823, year 1   7,821, red 26.2%
+   chosen  13,807/yr, day 156, own cash 3,294 / 12,078, year 1  12,071, red 16.0% | smallest request 0.10%, challenge risk 1.300%, first funded risk 0.750%, pause 0.05, news wait False
+   ARM Audacity Ability One | {"m": 0.0, "er": 1.3, "rf0": 0.75, "pause": 0.05, "nwait": false}
