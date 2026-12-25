@@ -67,6 +67,7 @@ class Arm:
     xl: float = 1.
     xh: float = 1.
     rs: int = 0                                                             # CFDDAYS C: reset price after a failure (12% / 7% off): 1 = always, 2 = not for an account that is itself a reset
+    tab: tuple = ()                                                         # CFDSTATE: challenge risks on the 2% version by balance band, clean then messy
     cyc: bool = False                                                       # CFDDAYS: later cycles count from the first trade after the payout
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     now: bool = False                                                       # CFDDAYS A2: the clock starts with a smallest trade on the day the account opens
@@ -310,6 +311,10 @@ def run(path, a, edge="66"):
             rk *= a.mc
         elif funded and a.c2:
             rk = min(rk * (a.xh if p["eff"][i] >= a.c2 else a.xl), .024 if three else .0165)
+        if not funded and not three and a.tab:
+            rk = a.tab[0][band(bal / K, .12, .12) + (0 if p["eff"][i] >= .5 else 4)]
+            if not rk:
+                continue
         u = math.floor(min(rk * K / S[i], lev * K / PX[i]) / UNIT + 1e-9) * UNIT
         if tiny:
             u = UNIT
@@ -375,6 +380,11 @@ def run(path, a, edge="66"):
             due += 14 * DAY
     ev.sort(key=lambda x: x[0])
     return ev, req, lo
+
+
+def band(b, target, loss):
+    """balance band of a challenge: 0 below -1/3 of the loss limit, 1 below the start, 2 to half the target, 3 above"""
+    return 0 if b <= -loss / 3 else 1 if b < -1e-9 else 2 if b < target / 2 - 1e-9 else 3
 
 
 def stats(r):

@@ -1,0 +1,101 @@
+FundingPips 10K
+   today       5,135/yr, day  59 (slow 143), own cash  145 /   583, mean   220, year 1  3,913, red  2.1%, fees/yr   866
+   price 0.01  4,899/yr, day  81 (slow 227), own cash  145 /   438, mean   176, year 1  3,284, red  4.6%, fees/yr   806 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 4,908/yr, day  80 (slow 227), own cash  145 /   438, mean   175, year 1  3,320, red  4.6%, fees/yr   807 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.025 4,964/yr, day  77 (slow 206), own cash  145 /   442, mean   182, year 1  3,403, red  4.0%, fees/yr   821 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.03  5,093/yr, day  64 (slow 155), own cash  145 /   579, mean   206, year 1  3,758, red  2.5%, fees/yr   856 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.035 5,131/yr, day  60 (slow 144), own cash  145 /   515, mean   202, year 1  3,928, red  1.6%, fees/yr   862 | ['days', 'slow case', 'profit']
+   price 0.05  5,136/yr, day  59 (slow 147), own cash  145 /   579, mean   207, year 1  3,900, red  1.9%, fees/yr   863 | ['slow case', 'year 1']
+   price 0.065 5,124/yr, day  59 (slow 141), own cash  145 /   579, mean   211, year 1  3,913, red  2.0%, fees/yr   864 | ['profit']
+   price 0.08  5,135/yr, day  59 (slow 143), own cash  145 /   583, mean   220, year 1  3,913, red  2.1%, fees/yr   866 | ok
+   no arm
+WSFunded Ultra 10K
+   today       2,570/yr, day  92 (slow 253), own cash  237 /   948, mean   353, year 1  2,110, red 11.9%, fees/yr   598
+   price 0.01  2,197/yr, day 130 (slow 353), own cash  158 /   711, mean   267, year 1  1,631, red 17.9%, fees/yr   381 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 2,231/yr, day 128 (slow 358), own cash  160 /   711, mean   279, year 1  1,628, red 17.5%, fees/yr   394 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02  2,312/yr, day 122 (slow 323), own cash  213 /   711, mean   274, year 1  1,723, red 16.6%, fees/yr   406 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.03  2,614/yr, day  95 (slow 249), own cash  237 /   790, mean   310, year 1  2,153, red 10.5%, fees/yr   524 | ['days']
+   price 0.035 2,562/yr, day  95 (slow 248), own cash  237 /   869, mean   315, year 1  2,124, red 10.8%, fees/yr   541 | ['days', 'profit']
+   price 0.042 2,572/yr, day  95 (slow 248), own cash  237 /   869, mean   315, year 1  2,122, red 10.6%, fees/yr   541 | ['days']
+   no arm
+Blueberry Flex 10K
+   today         908/yr, day 177 (slow 497), own cash  465 / 1,395, mean   545, year 1    330, red 39.4%, fees/yr   589
+   price 0.01    885/yr, day 218 (slow 591), own cash  310 /   944, mean   405, year 1    215, red 43.0%, fees/yr   454 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015   907/yr, day 178 (slow 518), own cash  465 / 1,394, mean   536, year 1    298, red 40.4%, fees/yr   580 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02    908/yr, day 177 (slow 497), own cash  465 / 1,395, mean   545, year 1    330, red 39.4%, fees/yr   589 | ok
+   no arm
+Blueberry Prime 10K
+   today       3,498/yr, day  78 (slow 190), own cash  336 / 1,344, mean   488, year 1  2,920, red 10.4%, fees/yr   873
+   price 0.01  3,009/yr, day 113 (slow 260), own cash  336 / 1,120, mean   426, year 1  2,275, red 14.6%, fees/yr   678 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 3,042/yr, day 106 (slow 255), own cash  336 / 1,120, mean   435, year 1  2,361, red 14.9%, fees/yr   706 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02  3,077/yr, day 105 (slow 247), own cash  336 / 1,120, mean   436, year 1  2,346, red 14.0%, fees/yr   712 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.025 3,114/yr, day 102 (slow 240), own cash  336 / 1,120, mean   443, year 1  2,390, red 14.1%, fees/yr   721 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.03  3,344/yr, day  88 (slow 227), own cash  336 / 1,232, mean   476, year 1  2,714, red 11.4%, fees/yr   812 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.042 3,380/yr, day  85 (slow 218), own cash  336 / 1,299, mean   481, year 1  2,777, red 11.8%, fees/yr   828 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.065 3,390/yr, day  85 (slow 218), own cash  336 / 1,256, mean   480, year 1  2,774, red 11.5%, fees/yr   826 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.08  3,509/yr, day  78 (slow 189), own cash  336 / 1,344, mean   483, year 1  2,951, red 10.0%, fees/yr   878 | ok
+   no arm
+Finotive 1-Phase 10K
+   today       3,397/yr, day  45 (slow 123), own cash  330 / 1,320, mean   482, year 1  3,016, red  7.1%, fees/yr 1,507
+   price 0.01  2,653/yr, day  63 (slow 179), own cash  294 / 1,161, mean   399, year 1  2,241, red 11.5%, fees/yr   973 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 3,005/yr, day  56 (slow 161), own cash  330 / 1,100, mean   400, year 1  2,632, red  9.2%, fees/yr 1,114 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02  2,996/yr, day  57 (slow 158), own cash  330 / 1,100, mean   404, year 1  2,632, red  9.1%, fees/yr 1,120 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.025 3,032/yr, day  53 (slow 149), own cash  330 / 1,100, mean   406, year 1  2,600, red  9.0%, fees/yr 1,133 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.042 3,457/yr, day  45 (slow 115), own cash  330 / 1,260, mean   483, year 1  3,117, red  6.4%, fees/yr 1,528 | ok
+   no arm
+BrightFunded 10K
+   today       1,905/yr, day  98 (slow 273), own cash  480 / 1,824, mean   621, year 1  1,465, red 24.1%, fees/yr   967
+   price 0.01  1,663/yr, day 137 (slow 339), own cash  288 / 1,152, mean   417, year 1  1,016, red 25.0%, fees/yr   574 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 1,687/yr, day 133 (slow 329), own cash  288 / 1,152, mean   430, year 1  1,071, red 25.2%, fees/yr   608 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02  1,745/yr, day 126 (slow 340), own cash  288 / 1,194, mean   433, year 1  1,211, red 25.4%, fees/yr   617 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.025 1,755/yr, day 126 (slow 339), own cash  298 / 1,152, mean   441, year 1  1,217, red 25.8%, fees/yr   630 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.03  1,782/yr, day 123 (slow 336), own cash  288 / 1,164, mean   441, year 1  1,232, red 25.4%, fees/yr   634 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.035 1,956/yr, day 105 (slow 268), own cash  384 / 1,536, mean   526, year 1  1,394, red 20.4%, fees/yr   847 | ['days', 'year 1']
+   price 0.05  1,991/yr, day 100 (slow 267), own cash  384 / 1,617, mean   533, year 1  1,548, red 21.6%, fees/yr   874 | ['days']
+   price 0.065 1,992/yr, day 100 (slow 267), own cash  384 / 1,632, mean   534, year 1  1,533, red 21.6%, fees/yr   874 | ['days']
+   no arm
+FTMO Swing 10K
+   today       1,630/yr, day 127 (slow 340), own cash  294 /   980, mean   366, year 1  1,129, red 20.5%, fees/yr   424
+   price 0.01  1,555/yr, day 163 (slow 441), own cash  196 /   686, mean   256, year 1  1,065, red 21.9%, fees/yr   283 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 1,614/yr, day 156 (slow 389), own cash  196 /   686, mean   258, year 1  1,173, red 20.5%, fees/yr   298 | ['days', 'slow case', 'profit']
+   price 0.025 1,806/yr, day 122 (slow 305), own cash  196 /   882, mean   328, year 1  1,356, red 18.2%, fees/yr   395 | ok
+   price 0.03  1,822/yr, day 116 (slow 295), own cash  196 /   882, mean   322, year 1  1,392, red 18.0%, fees/yr   394 | ok
+   price 0.05  1,778/yr, day 119 (slow 318), own cash  214 /   882, mean   336, year 1  1,358, red 19.4%, fees/yr   403 | ok
+   PICK|FTMO Swing 10K|[[0.0225, 0.0225, 0.0225, 0.0225, 0.02, 0.02, 0.02, 0.024], [0.02, 0.02, 0.0225, 0.0225, 0.0, 0.0, 0.0, 0.02]]
+AIFO 2-Step 10K
+   today       3,129/yr, day  79 (slow 205), own cash  237 /   937, mean   333, year 1  2,553, red 10.2%, fees/yr   661
+   price 0.01  2,761/yr, day 101 (slow 276), own cash  158 /   711, mean   257, year 1  2,048, red 12.6%, fees/yr   450 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 2,770/yr, day 101 (slow 276), own cash  158 /   711, mean   257, year 1  2,052, red 12.2%, fees/yr   450 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02  3,132/yr, day  84 (slow 224), own cash  158 /   790, mean   271, year 1  2,539, red 10.0%, fees/yr   548 | ['days', 'slow case', 'year 1']
+   price 0.025 3,194/yr, day  78 (slow 218), own cash  158 /   790, mean   272, year 1  2,575, red  9.4%, fees/yr   564 | ['slow case']
+   price 0.03  3,243/yr, day  77 (slow 213), own cash  186 /   790, mean   277, year 1  2,705, red  8.9%, fees/yr   572 | ['slow case']
+   price 0.035 3,350/yr, day  71 (slow 196), own cash  211 /   840, mean   287, year 1  2,811, red  8.1%, fees/yr   618 | ok
+   price 0.042 3,345/yr, day  71 (slow 190), own cash  237 /   869, mean   297, year 1  2,771, red  7.6%, fees/yr   642 | ok
+   price 0.065 3,643/yr, day  60 (slow 162), own cash  237 /   948, mean   320, year 1  3,152, red  5.2%, fees/yr   754 | ['bad-case cash']
+   price 0.08  3,680/yr, day  59 (slow 157), own cash  237 /   940, mean   315, year 1  3,235, red  5.1%, fees/yr   759 | ['bad-case cash']
+   PICK|AIFO 2-Step 10K|[[0.024, 0.024, 0.024, 0.024, 0.0, 0.0, 0.0125, 0.0125], [0.0175, 0.0175, 0.024, 0.024, 0.0, 0.0, 0.01, 0.01]]
+CMC Direct 10K
+   today       2,381/yr, day  42 (slow 112), own cash  730 / 2,703, mean   953, year 1  2,061, red 18.9%, fees/yr 2,691
+   price 0.01  2,151/yr, day  52 (slow 155), own cash  463 / 1,955, mean   696, year 1  1,823, red 17.8%, fees/yr 1,776 | ['days', 'slow case', 'profit', 'year 1']
+   price 0.015 2,175/yr, day  51 (slow 156), own cash  451 / 2,033, mean   699, year 1  1,848, red 18.2%, fees/yr 1,803 | ['days', 'slow case', 'profit', 'year 1']
+   price 0.02  2,489/yr, day  45 (slow 130), own cash  491 / 2,182, mean   739, year 1  2,257, red 17.8%, fees/yr 2,069 | ['days', 'slow case']
+   price 0.03  2,739/yr, day  37 (slow 100), own cash  554 / 2,323, mean   797, year 1  2,387, red 15.1%, fees/yr 2,500 | ok
+   price 0.035 2,743/yr, day  37 (slow 100), own cash  554 / 2,320, mean   795, year 1  2,382, red 15.4%, fees/yr 2,504 | ok
+   price 0.065 2,726/yr, day  37 (slow  93), own cash  596 / 2,448, mean   871, year 1  2,526, red 14.8%, fees/yr 2,740 | ok
+   price 0.08  2,940/yr, day  30 (slow  72), own cash  600 / 2,690, mean   928, year 1  2,650, red 13.0%, fees/yr 3,263 | ok
+   PICK|CMC Direct 10K|[[0.02, 0.02, 0.02, 0.02, 0.0, 0.0, 0.0, 0.015]]
+Audacity Ability One 10K
+   today       1,621/yr, day 205 (slow 597), own cash  553 / 2,133, mean   746, year 1    694, red 29.2%, fees/yr   664
+   price 0.01  1,491/yr, day 249 (slow 735), own cash  474 / 1,659, mean   607, year 1    689, red 34.1%, fees/yr   495 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.015 1,691/yr, day 213 (slow 602), own cash  474 / 1,738, mean   620, year 1    756, red 27.9%, fees/yr   560 | ['days', 'slow case']
+   price 0.02  1,692/yr, day 212 (slow 591), own cash  474 / 1,738, mean   622, year 1    729, red 27.8%, fees/yr   560 | ['days']
+   price 0.025 1,720/yr, day 204 (slow 584), own cash  474 / 1,896, mean   642, year 1    774, red 26.8%, fees/yr   585 | ok
+   price 0.05  1,977/yr, day 155 (slow 430), own cash  553 / 2,212, mean   751, year 1  1,530, red 24.0%, fees/yr   776 | ['bad-case cash']
+   PICK|Audacity Ability One 10K|[[0.0175, 0.0175, 0.0175, 0.0175, 0.0, 0.0, 0.0, 0.0175]]
+FXIFY Pay Later 200K 10K
+   today       1,059/yr, day 136 (slow 393), own cash  168 /   519, mean   203, year 1    556, red 27.8%, fees/yr   252
+   price 0.01    940/yr, day 163 (slow 436), own cash  168 /   514, mean   195, year 1    440, red 31.5%, fees/yr   224 | ['days', 'slow case', 'profit', 'year 1', 'red']
+   price 0.02  1,060/yr, day 136 (slow 393), own cash  168 /   514, mean   203, year 1    548, red 28.0%, fees/yr   252 | ['year 1', 'red']
+   price 0.03  1,060/yr, day 136 (slow 393), own cash  168 /   519, mean   203, year 1    555, red 27.8%, fees/yr   252 | ['year 1']
+   price 0.042 1,061/yr, day 136 (slow 388), own cash  168 /   519, mean   203, year 1    555, red 27.5%, fees/yr   252 | ['year 1']
+   no arm
