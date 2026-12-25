@@ -204,6 +204,31 @@ def placebo():
         print(f"{q}: real label {out[0, q]:,.0f}/yr; shuffled labels average {np.mean(v):,.0f}, best {v[-1]:,.0f}, worst {v[0]:,.0f}; beaten {sum(x < out[0, q] for x in v)} of 20")
 
 
+def stress():
+    """information only: other thresholds, and how much of the clean-messy gap may be luck (a share of the days gets a random label)"""
+    p, _ = rules()
+    SS, real = (751, 752, 753), np.array(p["eff"])
+    A = replace(BASE, **VER["A"])
+    y = np.array([str(x) >= "2024" for x in p["real"].day])
+    arms = [("today", BASE)] + [(f"clean {c}", replace(A, cf=c)) for c in (.3, .4, .45, .5, .55, .6, .7)]
+    r = many([(None, a, "66", q, s) for _, a in arms for q in N.POOLS for s in SS])
+    al = lambda r, a, q: np.concatenate([r[(None, a, "66", q, s)] for s in SS])
+    for n, a in arms:
+        print(f"{n:12s} " + " / ".join(f"{al(r, a, q)[:, 0].mean():6,.0f} a year, day {N.med(al(r, a, q)[:, 2]):.0f}" for q in N.POOLS))
+    for share in (.25, .5, .75):
+        out = {q: [] for q in N.POOLS}
+        for k in range(8):
+            g, e = np.random.default_rng(50 + k), real.copy()
+            for m in (y, ~y):
+                j = np.flatnonzero(m)
+                j = j[g.random(len(j)) < share]
+                e[j] = g.permutation(e[j])
+            p["eff"] = e.tolist()
+            r = many([(None, A, "66", q, s) for q in N.POOLS for s in SS])
+            [out[q].append(al(r, A, q)[:, 0].mean()) for q in N.POOLS]
+        print(f"{share:.0%} of the labels random: " + " / ".join(f"{np.mean(v):6,.0f} a year" for v in out.values()))
+
+
 def label():
     """the futures label per day (a derived number), for the comparison with US100 bars on GitHub"""
     p, _ = rules()
@@ -257,4 +282,4 @@ def raw():
 
 if __name__ == "__main__":
     A = sys.argv[1:]
-    {"stage1": stage1, "p": part_p, "w": part_w, "raw": raw, "placebo": placebo, "label": label}[A[0]]() if A[0] != "stage2" else stage2("quick" in A)
+    {"stage1": stage1, "p": part_p, "w": part_w, "raw": raw, "placebo": placebo, "label": label, "stress": stress}[A[0]]() if A[0] != "stage2" else stage2("quick" in A)

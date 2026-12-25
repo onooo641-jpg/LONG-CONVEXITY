@@ -347,7 +347,10 @@ def table():
                     print(f"{n:26s} | {q} | {t:5s} | {lab:6s} | {N.line(np.concatenate([r[(n, replace(a, end=z), '66', q, s)] for s in SS]))}")
 
 
-def setup():
+CLEAN = {}                                                                  # CFDAGREE: accounts that pass -> x the funded risk
+
+
+def setup(clean=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -355,6 +358,7 @@ def setup():
     now = {n: arms[n] if f"RESULT {n} PASS" in txt or n == "BrightFunded" else Arm() for n in FIRMS}   # BrightFunded: kept by newsfix_20261225 (larger sample)
     FIRMS["FundingPips Flex"] = Firm(666, (E1(.12, .03, .12),), .03, .12, .8, (.015, .009), (20, 5), 14, wait=(4, 2), proc=(3, 1), arrive=(5, 2), news="5", minpay=.01, daybal=True)
     now["FundingPips Flex"] = Arm(nwait=True)
+    now = {n: replace(a, cf=.5, rf=CLEAN[n]) if clean and n in CLEAN else a for n, a in now.items()}
     for n, f in P10.items():
         F = FIRMS[n]
         FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 50. / 1e4 if "FXIFY" in n or "FTMO" in n or "CMC" in n else .01))

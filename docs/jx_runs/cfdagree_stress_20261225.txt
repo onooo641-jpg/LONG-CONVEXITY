@@ -1,0 +1,11 @@
+today         4,069 a year, day 65 /  4,655 a year, day 57
+clean 0.3     4,538 a year, day 64 /  5,681 a year, day 52
+clean 0.4     5,002 a year, day 63 /  5,977 a year, day 51
+clean 0.45    4,968 a year, day 63 /  5,546 a year, day 52
+clean 0.5     5,060 a year, day 59 /  5,351 a year, day 52
+clean 0.55    4,645 a year, day 59 /  5,936 a year, day 52
+clean 0.6     4,132 a year, day 64 /  4,878 a year, day 56
+clean 0.7     4,094 a year, day 71 /  4,123 a year, day 60
+25% of the labels random:  4,491 a year /  5,187 a year
+50% of the labels random:  4,071 a year /  4,313 a year
+75% of the labels random:  3,685 a year /  3,990 a year
