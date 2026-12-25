@@ -81,10 +81,10 @@ def test_clean_mornings_only():
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
-            "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5), "finotive_pro": ("1.25", 2)}
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5)}
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
-    late = {"finotive_1phase": 2, "finotive10k": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fxify10k": 4, "fundingpips": 3}
+    late = {"finotive_1phase": 2, "finotive10k": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fxify10k": 4, "fundingpips": 3}
     assert set(late) == set(AFTER) - set(CLEAN)
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):

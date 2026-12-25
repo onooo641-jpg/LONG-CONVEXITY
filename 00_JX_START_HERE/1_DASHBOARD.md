@@ -30,6 +30,7 @@ The bot looks at how the price moved in the first six minutes. If the move cover
 
 - **Funded account:** trades only clean mornings, about half of them, with a bit more size (1.4%, then 1.1%, then 1.4%). Fewer funded accounts are lost, so fees fall by about a third.
 - **Challenge:** still trades every morning, because skipping there is slower.
+- **First morning:** FundingPips starts the 14 days to your payout at the first trade. If the first funded morning is messy, the bot makes one smallest-size trade (0.01 lot, about $9 at the stop) just to start the clock.
 - **Checks:** 20 copies with random "clean" labels all did worse. The bot's own replay made 0 mistakes in 730 days.
 - **It can still be partly luck.** I tried 14 ideas to find it. It didn't help in 2017 and 2023, and in 2024-26 it doesn't work on the Dow or the Russell. If only half of the difference is real, the extra profit is gone, and you are back near the "before" figures or slightly below.
 
@@ -71,21 +72,22 @@ All of this passed on 2,400 new random histories per market, at the slow and the
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
 | AIFO 2-Step $10K | Waiting: commission | $79 | **$3,231 / $3,532** | 78 / 78 | 193 / 165 | $352 / $348 | $237 / $158 | $878 / $632 | $2,609 / $2,997 | 9.2 / 4.6 | $651 / $495 | 496 / 714 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,460 / $2,890** | 39 / 43 | 107 / 115 | $200 / $212 | $600 / $489 | $2,677 / $1,758 | $2,197 / $2,449 | 17.0 / 10.0 | $2,679 / $2,059 | 92 / 140 |
-| Audacity Ability One $10K | Waiting: lot size | $79 | **$1,858 / $2,558** | 189 / 157 | 487 / 401 | $1,539 / $1,418 | $395 / $237 | $1,422 / $1,027 | $1,285 / $2,065 | 21.6 / 14.8 | $595 / $448 | 312 / 571 |
+| Audacity Ability One $10K | Waiting: lot size | $79 | **$1,689 / $2,337** | 205 / 168 | 589 / 508 | $1,281 / $1,231 | $553 / $395 | $2,133 / $1,659 | $785 / $1,520 | 26.8 / 21.2 | $656 / $517 | 257 / 452 |
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit, least own cash. Only Finotive and CMC pay faster, and both need more cash.
 - Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md).
 - FundingPips uses four settings files as you get ahead; the others use one or two, so their profit has had less work put into it.
+- The gains at the other firms come from the same trades as at FundingPips. They are not extra proof that the rule works.
 
 **Tried last and not used:** closing the trade as soon as a small payout is secured. With slow payouts the first money comes 6 to 10 days sooner and the slow case about 30 to 40 days sooner. With quick payouts it earns about 2% less in 2024-26 if the edge is fully intact. My rule was no loss anywhere, so the bot stays as it is.
 
 ### What the same check found at the other firms
 | Firm | Result |
 |---|---|
-| **Venus, WSFunded, BrightFunded, FTMO, AIFO, Audacity, Finotive Pro** | Skipping messy mornings passed too: +13% to +75% at $100K, and up to +133% at $10K, where fees weigh more. Same trades as at FundingPips, so this isn't extra proof |
-| Finotive 1-Phase | +7% to +54%, but one day slower in one market, so not used |
-| Blueberry (both), FXIFY, CMC | Slower with it, so not used |
+| **Venus, WSFunded, BrightFunded, FTMO, AIFO** | Skipping messy mornings from the first funded day passed: +33% to +75% at $100K, up to +133% at $10K, where fees weigh more |
+| **Finotive (both), Blueberry Prime, CMC, Audacity, FXIFY $10K, FundingPips $100K** (new) | Skipping them **only after the first payout** passed: +8% to +44% at $100K, +24% to +66% at $10K. The first payout comes on the same day as before |
+| Blueberry Flex, FXIFY $200K | Not used: poorer in 2024-26, or more losing first years |
 | **CMC, AIFO, WSFunded, BrightFunded** (earlier today) | New settings passed: 9 to 31 days faster and +5% to +33% profit, no extra cash |
 | Venus, FTMO (earlier today) | Better on average too (+4% to +21%, 14 to 33 days faster), but one own-cash check failed, so not used |
 | Audacity, Blueberry Flex (earlier today) | Faster, but no more profit, so not used |

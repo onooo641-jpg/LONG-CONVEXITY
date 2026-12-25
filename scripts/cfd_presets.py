@@ -78,10 +78,10 @@ PAUSE = {"wsfunded": 5.0, "ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pc
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after the first payout (10K: CFDAGREE, was 0.8)
 AHEAD = {"fundingpips10k": 1.4}                             # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
-AFTER = {"brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 1.875, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
+AFTER = {"brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 1.875, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
-CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "finotive_pro")
+CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k")
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",

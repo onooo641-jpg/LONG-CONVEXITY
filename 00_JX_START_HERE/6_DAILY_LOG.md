@@ -18,9 +18,10 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Missing firm rules added, bot waits out news minutes, challenge 1.7%, pause at 3% | 25 Dec | First payout 25 to 31 days sooner, +1% / +12% a year | In the bot and files |
 | Bigger sizes on the 3% version, used once $616 ahead | 25 Dec | +14% a year, same own cash and days | In the files |
 | Skip messy mornings on the funded account, a bit more size on clean ones | 25 Dec | +27% / +18% a year, 5 to 8 days faster, bad-case cash not higher | In bot v1.32 and the files |
+| The same rule at Finotive, Blueberry Prime, CMC, Audacity, FXIFY $10K and FundingPips $100K, only after the first payout | 25 Dec | +8% to +66% a year, first payout on the same day | In bot v1.33 and the files |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
-Two figures mean 2016-23 / 2024-26. All gains except the three rows above the last one were measured before the missing rules were added.
+Two figures mean 2016-23 / 2024-26. All gains except the four rows above the last one were measured before the missing rules were added.
 
 ---
 
@@ -33,7 +34,10 @@ Two figures mean 2016-23 / 2024-26. All gains except the three rows above the la
 - **Same check at the other firms:** new settings at CMC, AIFO, WSFunded and BrightFunded, 9 to 31 days faster and +5% to +33%.
 - **Bot v1.31** waits out news minutes. **Dashboard rewritten** as one short page; the old one is [older results](7_OLDER_RESULTS.md).
 
-- **Best find of the day: skip messy mornings on the funded account (bot v1.32).** FundingPips $10K goes from $4,080 / $4,600 to $5,140 / $5,420 a year, first money in 59 / 52 days instead of 63 / 58, same own cash. Found on 2016-23, then confirmed on 2024-26 and on 2010-15, which I had not looked at. It also passed at Venus, WSFunded, BrightFunded, FTMO, AIFO, Audacity and Finotive Pro.
+- **Best find of the day: skip messy mornings on the funded account (bot v1.32).** FundingPips $10K goes from $4,080 / $4,600 to $5,140 / $5,420 a year, first money in 59 / 52 days instead of 63 / 58, same own cash. Found on 2016-23, then confirmed on 2024-26 and on 2010-15, which I had not looked at. It also passed at Venus, WSFunded, BrightFunded, FTMO and AIFO.
+- **The same rule at seven more accounts, switched on only after the first payout (bot v1.33):** Finotive 1-Phase and Pro, Blueberry Prime, CMC, Audacity, FXIFY $10K and FundingPips $100K.
+
+**Third mistake found and fixed the same day:** FundingPips starts the 14 days at the first trade, but my simulator started them even when the bot skipped the first morning. That made the clean-morning figures one day too fast. The bot now makes one 0.01-lot trade on a messy first morning, which brings the figures back. Audacity and Finotive Pro had passed only because of this mistake, so they now use the rule only after the first payout.
 
 **Second, smaller mistake found and fixed:** the profit after a news wait was counted from a slightly too good price. It cost 2% to 4% at FundingPips and WSFunded and 3% to 5% at BrightFunded. It now matches the bot's replay on real prices. All settings were checked again on new random histories and stay.
 

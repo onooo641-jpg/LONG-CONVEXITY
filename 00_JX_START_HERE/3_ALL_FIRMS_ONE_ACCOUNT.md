@@ -16,7 +16,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
 | AIFO 2-Step $10K | Waiting: commission | $79 | **$3,231 / $3,532** | 78 / 78 | 193 / 165 | $352 / $348 | $237 / $158 | $878 / $632 | $2,609 / $2,997 | 9.2 / 4.6 | $651 / $495 | 496 / 714 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,460 / $2,890** | 39 / 43 | 107 / 115 | $200 / $212 | $600 / $489 | $2,677 / $1,758 | $2,197 / $2,449 | 17.0 / 10.0 | $2,679 / $2,059 | 92 / 140 |
-| Audacity Ability One $10K | Waiting: lot size | $79 | **$1,858 / $2,558** | 189 / 157 | 487 / 401 | $1,539 / $1,418 | $395 / $237 | $1,422 / $1,027 | $1,285 / $2,065 | 21.6 / 14.8 | $595 / $448 | 312 / 571 |
+| Audacity Ability One $10K | Waiting: lot size | $79 | **$1,689 / $2,337** | 205 / 168 | 589 / 508 | $1,281 / $1,231 | $553 / $395 | $2,133 / $1,659 | $785 / $1,520 | 26.8 / 21.2 | $656 / $517 | 257 / 452 |
 <!-- end table 10K -->
 
 ## $100K accounts (FXIFY $200K)
@@ -31,14 +31,14 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | Blueberry Flex 1-Step $100K | Ready | $835 | **$12,618 / $17,865** | 177 / 155 | 465 / 416 | $3,000 / $2,634 | $1,670 / $1,670 | $6,099 / $5,010 | $7,998 / $12,402 | 27.4 / 18.5 | $3,180 / $2,682 | 397 / 666 |
 | Venus 1-Step $100K | ⚠ no proof it pays | $450 | **$55,525 / $59,526** | 67 / 66 | 177 / 164 | $4,368 / $5,121 | $450 / $450 | $2,250 / $1,350 | $52,398 / $52,131 | 1.5 / 0.4 | $1,664 / $1,134 | 3,337 / 5,249 |
 | Finotive 1-Phase $100K | ⚠ payouts cut in some reviews | $650 | **$42,324 / $45,014** | 44 / 42 | 112 / 115 | $3,066 / $2,792 | $1,950 / $1,516 | $6,500 / $5,200 | $38,975 / $39,785 | 2.2 / 1.0 | $8,856 / $7,410 | 478 / 607 |
-| Finotive 1-Phase Pro $100K | ⚠ payouts cut in some reviews | $914 | **$38,303 / $41,857** | 43 / 44 | 109 / 100 | $3,651 / $3,606 | $1,828 / $1,828 | $8,111 / $5,677 | $36,218 / $38,200 | 3.4 / 1.2 | $9,859 / $8,328 | 389 / 503 |
+| Finotive 1-Phase Pro $100K | ⚠ payouts cut in some reviews | $914 | **$38,114 / $41,569** | 43 / 45 | 120 / 119 | $3,664 / $3,338 | $2,742 / $2,742 | $9,140 / $7,768 | $34,984 / $37,002 | 3.9 / 1.2 | $9,992 / $8,502 | 381 / 489 |
 | WSFunded Ultra $100K | ⚠ "4 days" rule unclear | $529 | **$29,043 / $29,261** | 88 / 91 | 221 / 212 | $4,142 / $3,744 | $1,587 / $1,587 | $6,004 / $4,232 | $24,899 / $24,465 | 6.1 / 6.0 | $3,932 / $2,859 | 739 / 1,023 |
 | CMC Direct $100K | Waiting: commission, bot rebuild | $549 | **$38,452 / $38,821** | 38 / 38 | 100 / 102 | $1,905 / $1,784 | $1,647 / $1,647 | $6,677 / $4,941 | $36,391 / $35,646 | 2.0 / 0.8 | $9,817 / $7,558 | 392 / 514 |
 | AIFO 2-Step $100K | Waiting: commission | $449 | **$35,579 / $38,057** | 78 / 78 | 193 / 165 | $3,674 / $3,637 | $1,347 / $898 | $4,538 / $3,143 | $29,684 / $32,884 | 4.5 / 2.4 | $3,700 / $2,813 | 962 / 1,353 |
-| Audacity Ability One $100K | Waiting: lot size | $549 | **$20,369 / $26,927** | 189 / 157 | 487 / 401 | $15,387 / $14,178 | $2,745 / $1,647 | $9,882 / $7,137 | $14,345 / $22,496 | 20.6 / 13.9 | $4,132 / $3,114 | 493 / 865 |
+| Audacity Ability One $100K | Waiting: lot size | $549 | **$18,865 / $24,926** | 205 / 168 | 589 / 508 | $12,806 / $12,309 | $3,843 / $2,745 | $14,823 / $11,529 | $9,606 / $17,865 | 23.9 / 18.8 | $4,560 / $3,591 | 414 / 694 |
 <!-- end table 100K -->
 
-- **FundingPips $100K uses one funded file.** The $10K does better for its price, because FundingPips gives small positions more leverage.
+- **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
 - AIFO, CMC and Audacity assume no commission. Venus, Finotive and WSFunded have the ⚠ point shown.
 - Payouts under $500 have $15 taken off (assumed transfer cost). At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.

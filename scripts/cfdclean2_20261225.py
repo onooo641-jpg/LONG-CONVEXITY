@@ -215,7 +215,9 @@ def firms(stage):
         pick[n]["rf2"] = 1.5
     pick["FTMO Swing"].pop("pause")                                         # 3% is its $10K file only; there it is in use already
     if ARGS[0] == "clockfirms":                                             # amendment 3: the filter with a start trade against no filter
-        pick = {n: {} for n in R.CLEAN}
+        pick = {n: {} for n in (*R.CLEAN, "Audacity Ability One", "Finotive 1-Phase Pro")}
+        for n, x in (("Audacity Ability One", 1.25), ("Finotive 1-Phase Pro", 1.)):
+            pick[n] = dict(cf=.5, rf=x)
     if ARGS[0] == "late2":                                                  # amendment 4
         pick = {"Audacity Ability One": dict(cf=0., rf=1., cf2=.5, rf2=1.25), "Finotive 1-Phase Pro": dict(cf=0., rf=1., cf2=.5, rf2=1.)}
     if len(ARGS) > 1:

@@ -65,3 +65,5 @@ Runs: FundingPips $10K, seeds 711-722 (the ones used for the figures on Jx's pag
 
 ## Amendment 4 (written before running)
 Audacity (x1.25) and Finotive Pro (x1) with the filter only after the first payout ever, seeds 871-876, stage-2 checks against no filter. If one fails, it goes back to its settings without the filter.
+
+**Result of amendment 4:** both PASS (Audacity +37 / +44%, 10K +52 / +57%; Finotive Pro +14 / +16%), days unchanged. **Placebo** (20 shuffles, seeds 841-842, the five accounts of part 3): the real label beats 20 of 20 in both markets everywhere. Adopted: files `*_funded_after_first_payout`, `LATE` in `scripts/firms_rules_20261225.py`.

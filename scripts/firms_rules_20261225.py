@@ -363,10 +363,10 @@ def table():
                     print(f"{n:26s} | {q} | {t:5s} | {lab:6s} | {N.line(np.concatenate([r[(n, replace(a, end=z), '66', q, s)] for s in SS]))}")
 
 
-CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO Swing": 1.5, "AIFO 2-Step": 1.5, "Audacity Ability One": 1.25, "Finotive 1-Phase Pro": 1.}                                                                  # CFDAGREE: accounts that pass -> x the funded risk
+CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO Swing": 1.5, "AIFO 2-Step": 1.5}                                                                  # CFDAGREE: accounts that pass -> x the funded risk
 
 # CFDCLEAN2: the filter only once a payout has ever been made; -> (x funded risk from then on, x first funded risk)
-LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.)}
+LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
 def setup(clean=True, late=True):

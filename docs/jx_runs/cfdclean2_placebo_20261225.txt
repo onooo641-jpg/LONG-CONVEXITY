@@ -1,0 +1,10 @@
+Finotive 1-Phase 10K       16-23: real    3,450, shuffled average    2,239, best    2,867; beaten 20 of 20
+Finotive 1-Phase 10K       24-26: real    3,870, shuffled average    2,439, best    3,546; beaten 20 of 20
+Blueberry Prime 10K        16-23: real    3,398, shuffled average    2,114, best    2,842; beaten 20 of 20
+Blueberry Prime 10K        24-26: real    3,561, shuffled average    2,028, best    3,021; beaten 20 of 20
+FXIFY Pay Later 200K 10K   16-23: real    1,092, shuffled average      596, best      839; beaten 20 of 20
+FXIFY Pay Later 200K 10K   24-26: real    1,156, shuffled average      564, best      966; beaten 20 of 20
+CMC Direct 10K             16-23: real    2,506, shuffled average    1,419, best    1,856; beaten 20 of 20
+CMC Direct 10K             24-26: real    2,851, shuffled average    1,681, best    2,781; beaten 20 of 20
+FundingPips Flex           16-23: real   21,997, shuffled average   14,268, best   17,145; beaten 20 of 20
+FundingPips Flex           24-26: real   21,356, shuffled average   14,095, best   19,970; beaten 20 of 20

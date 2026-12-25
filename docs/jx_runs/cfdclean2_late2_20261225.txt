@@ -1,0 +1,27 @@
+  slow  16-23 today  13,724/yr, day 214, own cash 3,843 / 14,274, year 1   7,417, red 26.4%
+             new    18,820/yr, day 214, own cash 3,843 / 14,274, year 1   8,799, red 26.3% | +37%
+  slow  24-26 today  17,538/yr, day 172, own cash 3,294 / 11,529, year 1  14,744, red 18.8%
+             new    25,217/yr, day 172, own cash 2,745 / 11,529, year 1  19,402, red 18.8% | +44%
+  quick 16-23 today  13,884/yr, day 205, own cash 3,843 / 14,274, year 1   7,624, red 25.8%
+             new    20,079/yr, day 205, own cash 3,843 / 14,274, year 1   9,762, red 25.9% | +45%
+  quick 24-26 today  17,049/yr, day 169, own cash 3,294 / 12,078, year 1  12,897, red 18.7%
+             new    24,618/yr, day 169, own cash 3,294 / 12,078, year 1  18,925, red 18.4% | +44%
+RESULT Audacity Ability One {'cf': 0.0, 'rf': 1.0, 'cf2': 0.5, 'rf2': 1.25}: PASS
+  slow  16-23 today   1,110/yr, day 214, own cash   553 /  2,054, year 1     491, red 31.3%
+             new     1,684/yr, day 214, own cash   553 /  2,054, year 1     687, red 28.6% | +52%
+  slow  24-26 today   1,510/yr, day 172, own cash   474 /  1,738, year 1   1,137, red 22.3%
+             new     2,365/yr, day 172, own cash   395 /  1,659, year 1   1,694, red 20.5% | +57%
+  quick 16-23 today   1,118/yr, day 205, own cash   632 /  2,133, year 1     488, red 31.0%
+             new     1,807/yr, day 205, own cash   553 /  2,054, year 1     795, red 29.2% | +62%
+  quick 24-26 today   1,450/yr, day 169, own cash   474 /  1,817, year 1     990, red 23.5%
+             new     2,297/yr, day 169, own cash   474 /  1,738, year 1   1,629, red 20.2% | +58%
+RESULT Audacity Ability One 10K {'cf': 0.0, 'rf': 1.0, 'cf2': 0.5, 'rf2': 1.25}: PASS
+  slow  16-23 today  33,615/yr, day  46, own cash 2,742 / 10,968, year 1  29,475, red  6.9%
+             new    38,263/yr, day  46, own cash 2,742 /  9,140, year 1  34,064, red  3.2% | +14%
+  slow  24-26 today  35,651/yr, day  45, own cash 2,742 /  9,604, year 1  30,600, red  5.6%
+             new    41,413/yr, day  45, own cash 2,405 /  8,226, year 1  36,873, red  2.2% | +16%
+  quick 16-23 today  35,339/yr, day  38, own cash 2,742 / 11,129, year 1  31,837, red  6.1%
+             new    38,891/yr, day  38, own cash 2,742 / 10,054, year 1  35,954, red  3.3% | +10%
+  quick 24-26 today  34,831/yr, day  44, own cash 2,742 / 10,955, year 1  30,287, red  5.9%
+             new    41,241/yr, day  44, own cash 2,742 /  9,140, year 1  37,879, red  2.8% | +18%
+RESULT Finotive 1-Phase Pro {'cf': 0.0, 'rf': 1.0, 'cf2': 0.5, 'rf2': 1.0}: PASS
