@@ -102,13 +102,14 @@ One backtest history, not a promise.
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,178 / $4,875** | 67 / 65 | 171 / 141 | $371 / $339 | $160 / $158 | $711 / $474 | $3,224 / $3,617 | 6.0 / 2.1 | $747 / $593 | 559 / 822 |
 | Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,943 / $4,543** | 43 / 43 | 113 / 98 | $359 / $333 | $330 / $220 | $1,292 / $852 | $3,599 / $3,948 | 6.8 / 1.9 | $1,738 / $1,431 | 227 / 317 |
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
+| Audacity Ability One $10K | Waiting: lot size | $79 | **$3,585 / $4,192** | 134 / 121 | 350 / 282 | $1,353 / $1,309 | $395 / $237 | $1,659 / $948 | $2,327 / $2,892 | 18.5 / 10.6 | $1,183 / $1,034 | 303 / 405 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,856 / $3,248** | 37 / 38 | 105 / 102 | $251 / $168 | $550 / $447 | $2,089 / $1,370 | $2,660 / $2,854 | 12.5 / 7.0 | $2,490 / $1,917 | 115 / 169 |
-| Audacity Ability One $10K | Waiting: lot size | $79 | **$2,088 / $2,713** | 177 / 155 | 469 / 388 | $1,718 / $1,474 | $395 / $237 | $1,580 / $1,027 | $1,338 / $2,147 | 19.6 / 14.2 | $722 / $511 | 289 / 531 |
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit for very little own cash. Only Finotive and CMC pay faster, and both need more cash. Only FXIFY needs less cash, and it earns about a third as much.
 - Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md).
-- Since 25 Dec every firm here is tuned with the same size rule and the same depth as FundingPips.
+- Since 25 Dec every firm here is tuned with the same size rule and the same depth, FundingPips included.
+- **Newest change: Audacity $10K** went from $2,088 / $2,713 to **$3,585 / $4,192** a year and pays about 35 to 45 days sooner, with about the same own cash. Its commission is $10 a lot; if one lot is $10 or $20 a point it still makes about $3,200 to $3,900. At $1 a point it is not worth buying.
 - The gains at the other firms come from the same trades as at FundingPips. They are not extra proof that the rule works.
 
 **Tried last and not used:** closing the trade as soon as a small payout is secured. With slow payouts the first money comes 6 to 10 days sooner and the slow case about 30 to 40 days sooner. With quick payouts it earns about 2% less in 2024-26 if the edge is fully intact. My rule was no loss anywhere, so the bot stays as it is.
@@ -124,7 +125,11 @@ One backtest history, not a promise.
 | All eleven $10K accounts (new) | Smaller funded trades below the start until the first payout: at most 7% less own cash, with less profit, so not used |
 | **All ten other $10K accounts tuned as widely as FundingPips** (new, you asked) | About 200 joint settings each. **Audacity:** $1,689 / $2,337 to $2,088 / $2,713 a year, typical own cash $553 / $395 to $395 / $237, 13 to 28 days faster. **Blueberry Prime:** $3,618 / $3,547 to $3,724 / $3,554, bad-case own cash $1,344 / $1,080 to $1,232 / $1,008. **Finotive** gained 2% to 3% at best, some versions 3 to 6 days later; **CMC, FTMO, AIFO, WSFunded, BrightFunded, FXIFY** nothing that held up; Blueberry Flex better in 2016-23 but worse in 2024-26 |
 | **Same trade-size rule for every firm** (new, you spotted it) | The others were held to smaller trades than FundingPips (4 to 10 times the account, against 15 to 20). Now all may use up to two-thirds of the margin, under each firm's written limits, with about 330 to 455 settings each. **Finotive** $3,537 / $3,906 to **$3,943 / $4,543**, **FTMO** $1,855 / $2,019 to **$2,138 / $2,486**, **FXIFY** $1,122 / $1,121 to **$1,622 / $1,838**, all with the same or less typical own cash |
-| WSFunded, Audacity, CMC, same test (new) | Not used. CMC earns 11% to 16% more in 2016-23, but with more losing first years or a weaker first year. WSFunded earns 20% to 30% more, but about 1 more first year in 100 loses. Audacity earns 45% to 65% more, but needs up to 8% more own cash on average |
+| WSFunded, CMC, same test (new) | Not used. CMC earns 11% to 16% more in 2016-23, but with more losing first years or a weaker first year. WSFunded earns 20% to 30% more, but about 1 more first year in 100 loses |
+| **Audacity $10K, second and last try** (new) | **Passed:** +54% to +82% a year, 24 to 55 days sooner, own cash not higher, 1 to 4 fewer losing first years in 100. The first payout is smaller ($1,353 / $1,309 instead of $1,718 / $1,474) because it comes sooner. Real risk a trade: 1.5% in the challenge, then 1.05%, 1.5%, and 2.25% once $632 ahead |
+| FundingPips $10K, searched as deeply as the others (new) | 436 settings; the best adds 2.7%, under my 3% bar. It is close to its best already |
+| Leaving 1% to 5% profit in the account as a cushion, all eleven (new) | Not used: profit falls 3% to 16% at FundingPips and never rises on new histories elsewhere |
+| BrightFunded, CMC, second and last try (new) | BrightFunded needs 7% to 13% less own cash and is up to 12 days sooner, but earns 2% less in one test. CMC: nothing better. Neither is used |
 | BrightFunded, Blueberry (both), AIFO, same test (new) | Not used: more losing first years, worse in 2024-26, or no gain |
 | **AIFO $10K** (new, your decision 25 Dec) | 1.5 times the funded size once $1,264 ahead: +18% to +23% a year. It missed my strict rule by $4 of typical own cash in one test; you accepted that. The same idea failed at CMC and FTMO |
 | **AIFO $10K commission** (new) | Their US100 commission isn't published. AIFO still passes up to **$5 a lot** ($2,934 / $3,655 a year at contract size 1). At $8 it makes $2,347 / $2,933, but 1 in 5 first years lose |

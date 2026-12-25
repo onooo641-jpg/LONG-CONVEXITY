@@ -17,7 +17,13 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **Tuning the other $10K firms as widely as FundingPips (25 Dec, about 200 settings each):** Finotive +2% to +3% at best and some versions slower; CMC, FTMO, AIFO, WSFunded, BrightFunded and FXIFY nothing that held up on new histories; Blueberry Flex +22% in 2016-23 but -9% in 2024-26. Audacity and Blueberry Prime passed.
 
-**The same test with the trade-size limit raised (25 Dec):** WSFunded twice (+20% to +30%, but about 1 more losing first year in 100), Audacity (+45% to +65%, but up to 8% more own cash), CMC (+11% to +16%, but more losing first years or a weaker first year), BrightFunded (+18%, but more losing first years), Blueberry Flex (worse in 2024-26), Blueberry Prime and AIFO (little or no gain). Finotive, FTMO and FXIFY passed. That replaces the line above for those three.
+**The same test with the trade-size limit raised (25 Dec):** WSFunded twice (+20% to +30%, but about 1 more losing first year in 100), Audacity (+45% to +65%, but up to 8% more own cash), CMC (+11% to +16%, but more losing first years or a weaker first year), BrightFunded (+18%, but more losing first years), Blueberry Flex (worse in 2024-26), Blueberry Prime and AIFO (little or no gain). Finotive, FTMO and FXIFY passed, and Audacity passed on its second and last try. That replaces the line above for those four.
+
+**Leaving part of the profit in the funded account as a cushion (25 Dec):** 1%, 2%, 3% or 5%, from the first payout or once 4 or 8 fees ahead, at all eleven $10K accounts. FundingPips earns 3% to 16% less. AIFO and CMC looked up to 3% better at first; AIFO was level on new histories, and CMC's first year was worse. Money left in the account is lost when the account fails.
+
+**A deeper search at FundingPips $10K (25 Dec):** 436 settings. The best (1.65% instead of 1.4% once ahead, later requests from 2%) adds 2.2% to 3.3%, under my 3% average bar. Some better-looking ones used the full margin, which FundingPips forbids.
+
+**Second and last try at BrightFunded and CMC (25 Dec):** BrightFunded with smaller trades on messy challenge mornings needs 7% to 13% less own cash and is up to 12 days sooner, but earns 2% less with quick payouts in 2016-23. CMC: nothing better.
 
 **Bigger funded trades only once payouts are far ahead of fees (25 Dec):** FTMO (+5% in 2016-23, -1% in 2024-26) and CMC (+19%, then only +1% to +3%) fail. FundingPips gains 3% to 4%, under the 5% I require. **AIFO** gains 18% to 23% but missed my rule by $4 of own cash in one test; Jx accepted it, so it is used.
 

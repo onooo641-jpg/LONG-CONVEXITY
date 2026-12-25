@@ -1,0 +1,16 @@
+no commission  16-23 before  2,070/yr, day 197 (slow 487), own cash  474 / 1,659, mean   592, year 1  1,193, red 21.2%, fees/yr   719
+no commission  16-23 new     3,475/yr, day 140 (slow 345), own cash  408 / 1,659, mean   594, year 1  1,979, red 20.0%, fees/yr 1,184
+no commission  24-26 before  2,714/yr, day 149 (slow 357), own cash  237 / 1,027, mean   364, year 1  2,172, red 10.4%, fees/yr   517
+no commission  24-26 new     4,118/yr, day 116 (slow 275), own cash  237 /   948, mean   358, year 1  3,011, red  8.2%, fees/yr 1,041
+$20 a point    16-23 before  1,983/yr, day 199 (slow 497), own cash  474 / 1,738, mean   621, year 1  1,126, red 22.7%, fees/yr   735
+$20 a point    16-23 new     3,335/yr, day 142 (slow 360), own cash  474 / 1,738, mean   619, year 1  1,885, red 22.1%, fees/yr 1,203
+$20 a point    24-26 before  2,625/yr, day 151 (slow 368), own cash  237 / 1,027, mean   370, year 1  2,088, red 11.6%, fees/yr   527
+$20 a point    24-26 new     3,856/yr, day 120 (slow 284), own cash  237 / 1,027, mean   381, year 1  2,685, red  9.6%, fees/yr 1,081
+$10 a point    16-23 before  1,906/yr, day 199 (slow 497), own cash  474 / 1,798, mean   641, year 1  1,135, red 22.8%, fees/yr   755
+$10 a point    16-23 new     3,201/yr, day 144 (slow 372), own cash  474 / 1,817, mean   651, year 1  1,766, red 23.4%, fees/yr 1,221
+$10 a point    24-26 before  2,528/yr, day 156 (slow 371), own cash  316 / 1,027, mean   385, year 1  2,040, red 11.8%, fees/yr   540
+$10 a point    24-26 new     3,733/yr, day 121 (slow 287), own cash  316 / 1,106, mean   401, year 1  2,558, red 10.2%, fees/yr 1,092
+$1 a point     16-23 before    592/yr, day 269 (slow 764), own cash 1,106 / 3,239, mean 1,336, year 1    202, red 45.3%, fees/yr 1,111
+$1 a point     16-23 new     1,055/yr, day 196 (slow 542), own cash 1,185 / 3,771, mean 1,487, year 1    -18, red 50.7%, fees/yr 1,643
+$1 a point     24-26 before    968/yr, day 226 (slow 638), own cash  632 / 2,449, mean   888, year 1    543, red 36.8%, fees/yr   879
+$1 a point     24-26 new     1,359/yr, day 171 (slow 451), own cash  790 / 2,765, mean   995, year 1    332, red 39.8%, fees/yr 1,459

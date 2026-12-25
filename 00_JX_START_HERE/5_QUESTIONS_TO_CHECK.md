@@ -13,7 +13,7 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 | # | Firm | How to get in | What I need | What it's worth |
 |---|---|---|---|---|
 | 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Specification screenshot | $10K account: $4,178 / $4,875 a year at $0, $2,934 / $3,655 at $5 a lot (contract size 1). Passes up to $5 |
-| 2 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100 only (Malaysia is not on its banned list) | Commission is $10/lot. $13.9K/yr if a lot is $10 per point; loses money at $1 |
+| 2 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100 only (Malaysia is not on its banned list) | Commission is $10/lot. $10K account: $3,201 / $3,733 a year if a lot is $10 per point, $3,335 / $3,856 at $20. At $1 it isn't worth buying ($1,055 / $1,359, and about half of first years lose) |
 | 3 | **CMC Funded** | cmcmarketsfunded.com, sign up with an email code | Symbol Info of US100 (NDAQ100.cmc). Is Malaysia accepted? Its terms promise a country list, but no page shows one | **About $43-47K/yr at $0, $30K at $5/lot, $24K at $8/lot** with the new rule (25 Dec). Now worth the most of the three |
 
 Optional: **Venus** (passes at every commission tested up to $10/lot; its real question is whether it pays, see the dashboard).

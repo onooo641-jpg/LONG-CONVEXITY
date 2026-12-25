@@ -22,11 +22,12 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | FundingPips: first trade on the day the account opens, payout request on days without a trade, reset price counted | 25 Dec | +3% / +7% a year, 1 to 4 days faster, typical own cash $154 to $145 | Do it by hand, see bot setup v1.34 |
 | FTMO, AIFO, CMC $10K: challenge size by balance and clean mornings | 25 Dec | Average own cash 13% to 25% lower, +8% to +16% a year, 2 to 15 days faster | FTMO in bot v1.35 and the files |
 | Finotive, FTMO, FXIFY $10K: same trade-size rule and tuning depth as FundingPips | 25 Dec | Finotive +13% to +19%, FTMO +14% to +25%, FXIFY +49% to +70% a year; own cash the same or lower | In the files |
+| Audacity $10K: bigger size cap, second try | 25 Dec | +54% to +82% a year, 24 to 55 days faster, own cash not higher | Waits on its lot size |
 | Audacity and Blueberry Prime $10K: full re-tune like FundingPips | 25 Dec | Audacity +15% to +25% a year with 21% to 39% less average own cash; Blueberry Prime +0.4% to +3% with 4% to 12% less | Blueberry in the files; Audacity waits on its lot size |
 | Blueberry Prime: pay the phase 2 reset | 25 Dec | +1% to +4% a year, 2 to 5 days faster, less own cash | Use it if phase 2 fails |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
-Two figures mean 2016-23 / 2024-26. All gains except the seven rows above the last one were measured before the missing rules were added.
+Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the last one were measured before the missing rules were added.
 
 ---
 
@@ -46,6 +47,8 @@ Two figures mean 2016-23 / 2024-26. All gains except the seven rows above the la
 - **Small correction:** Venus and BrightFunded restart the payout clock at the first trade after each payout. It changes profit by 2% at most.
 
 - **Less own cash (bot v1.35):** the challenge size depends on the balance and on whether the morning is clean. Tried at all eleven $10K accounts; it works at FTMO, AIFO and CMC. At the other eight, less cash cost days or profit. MetaTrader check: 625 trades, 0 mistakes. A second idea, smaller funded trades below the start until the first payout, failed. A third, safer FundingPips challenges after failed tries, cuts the bad case from $579 to $477 but costs profit and days, so not used. A fourth, bigger funded trades once payouts are far ahead of fees, failed at CMC and FTMO; AIFO missed by $4 of own cash (+18% to +23%) and is used by Jx's decision. AIFO $10K also passes with a commission up to $5 a lot; its files are ready.
+
+- **Same search depth everywhere, last round:** Audacity $10K passes on its second try ($3,585 / $4,192 a year, first money in 134 / 121 days instead of 177 / 155). FundingPips was searched just as deeply and gains only 2.7%, so it stays. Leaving a cushion in the account fails everywhere. BrightFunded and CMC: nothing used.
 
 **Third mistake found and fixed the same day:** FundingPips starts the 14 days at the first trade, but my simulator started them even when the bot skipped the first morning. That made the clean-morning figures one day too fast. The bot now makes one 0.01-lot trade on a messy first morning, which brings the figures back. Audacity and Finotive Pro had passed only because of this mistake, so they now use the rule only after the first payout.
 

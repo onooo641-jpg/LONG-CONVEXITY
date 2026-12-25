@@ -409,7 +409,7 @@ CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO 
 LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
-def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True, equal=True):
+def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True, equal=True, last=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -449,6 +449,8 @@ def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True, e
                 now["Audacity Ability One 10K"] = replace(a, er=1.3, rf=1.5, rf0=1., rf2=1.25, pause=.05, m=.02, cf=.5, cf2=.5)
                 a = now["Blueberry Prime 10K"]
                 now["Blueberry Prime 10K"] = replace(a, er=1.2, rf0=.75, rf2=a.rf2 * 1.25)
+            if fair and equal and last:                                     # CFDKEEP10 part S: Audacity at a 20x size cap (1:100), challenge 1.5%, funded 1.05 / 1.5%, 2.25% once 8 fees ahead
+                now["Audacity Ability One 10K"] = replace(now["Audacity Ability One 10K"], er=1.3 * 1.15, rf0=.7, rf2=1., g2=(8, 1.5, .05), lv=(20., 20.), ask=True)
             if fair and equal:                                              # CFDEQUAL: size caps at two-thirds of the margin (Finotive 12x), re-tuned
                 a = now["Finotive 1-Phase 10K"]
                 now["Finotive 1-Phase 10K"] = replace(a, er=1.2, m=.02, pause=.05, cf=.5, lv=(12., 12.))

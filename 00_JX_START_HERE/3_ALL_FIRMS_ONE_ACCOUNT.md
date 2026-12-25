@@ -15,8 +15,8 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,178 / $4,875** | 67 / 65 | 171 / 141 | $371 / $339 | $160 / $158 | $711 / $474 | $3,224 / $3,617 | 6.0 / 2.1 | $747 / $593 | 559 / 822 |
 | Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,943 / $4,543** | 43 / 43 | 113 / 98 | $359 / $333 | $330 / $220 | $1,292 / $852 | $3,599 / $3,948 | 6.8 / 1.9 | $1,738 / $1,431 | 227 / 317 |
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
+| Audacity Ability One $10K | Waiting: lot size | $79 | **$3,585 / $4,192** | 134 / 121 | 350 / 282 | $1,353 / $1,309 | $395 / $237 | $1,659 / $948 | $2,327 / $2,892 | 18.5 / 10.6 | $1,183 / $1,034 | 303 / 405 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,856 / $3,248** | 37 / 38 | 105 / 102 | $251 / $168 | $550 / $447 | $2,089 / $1,370 | $2,660 / $2,854 | 12.5 / 7.0 | $2,490 / $1,917 | 115 / 169 |
-| Audacity Ability One $10K | Waiting: lot size | $79 | **$2,088 / $2,713** | 177 / 155 | 469 / 388 | $1,718 / $1,474 | $395 / $237 | $1,580 / $1,027 | $1,338 / $2,147 | 19.6 / 14.2 | $722 / $511 | 289 / 531 |
 <!-- end table 10K -->
 
 ## $100K accounts (FXIFY $200K)
@@ -39,7 +39,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 <!-- end table 100K -->
 
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
-- AIFO, CMC and Audacity assume no commission. AIFO $10K at $5 a lot: $2,934 / $3,655. Venus, Finotive and WSFunded have the ⚠ point shown.
+- AIFO, CMC and Audacity assume no commission. AIFO $10K at $5 a lot: $2,934 / $3,655. Audacity $10K at its $10 a lot: $3,201 / $3,733 if a lot is $10 a point, $3,335 / $3,856 at $20, only $1,055 / $1,359 at $1. Venus, Finotive and WSFunded have the ⚠ point shown.
 - Payouts under $500 have $15 taken off (assumed transfer cost). At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.
 
