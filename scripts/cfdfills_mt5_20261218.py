@@ -75,6 +75,11 @@ def make_csv(outdir: str) -> None:
         best = 0.0 if z <= a else float((h[a:z].max() - s["px"]) if s["drive"] > 0 else (s["px"] - lw[a:z].min()))
         rows.append(dict(date=str(day.date()), d=s["drive"], S=round(S, 4), kind=g["kind"], R=round(g["pts"] / S, 4),
                          px=round(float(s["px"]), 4), pts=round(float(g["pts"]), 4), best=round(best, 4)))
+    m6 = b.assign(day=ny.dt.date.astype(str), m=ny.dt.hour * 60 + ny.dt.minute)       # v1.32: cleanness of 09:30-09:36
+    m6 = m6[(m6.m >= 570) & (m6.m <= 575)].groupby("day").agg(o=("open", "first"), c=("close", "last"), h=("high", "max"), l=("low", "min"))
+    eff = ((m6.c - m6.o).abs() / (m6.h - m6.l)).to_dict()
+    for r in rows:
+        r["clean"] = round(float(eff.get(r["date"], np.nan)), 5)
     pd.DataFrame(rows).to_csv(out / "ref_trades.csv", index=False)
     rows2 = []                                          # OD590 with the first-minute hold (H2)
     for s in st.get(("OD", 590), []):
@@ -341,6 +346,49 @@ def comparewait(ref: str, jus: str, jp: str) -> None:
         print("   ", *x)
 
 
+def compareclean(ref: str, jus: str, jp: str) -> None:
+    """v1.32: trades exactly the days with cleanness >= 0.5, each like the plain run; and US100 against the futures label the backtest used."""
+    print("\n== Funded account that skips messy opening moves (InpMinClean 0.5)")
+    if not Path(jp).exists():
+        print("  no journal")
+        return
+    rf = pd.read_csv(ref).set_index("date")
+
+    def days(p):
+        o = {}
+        for ln in Path(p).read_text(encoding="latin-1").splitlines()[1:]:
+            f = ln.split(",")
+            if len(f) > 4 and f[3] in ("clean", "exit"):
+                o.setdefault(f[1][:10].replace(".", "-"), {})[f[3]] = f[4:]
+        return o
+    a, b, bad, n, off = days(jus), days(jp), [], 0, []
+    for d in rf.index:
+        if d not in a or "exit" not in a[d]:
+            continue
+        n += 1
+        c, got = rf.clean[d], b.get(d, {})
+        if "clean" not in got:
+            bad.append((d, "no cleanness in the journal"))
+            continue
+        e = float(got["clean"][0])
+        off.append(abs(e - c))
+        if abs(e - c) > .002:
+            bad.append((d, f"cleanness {e} against {c}"))
+        if ("exit" in got) != (e >= .5):
+            bad.append((d, f"traded {'exit' in got} at {e}"))
+        elif "exit" in got and got["exit"][:3] != a[d]["exit"][:3]:
+            bad.append((d, f"exit {got['exit'][:3]} against {a[d]['exit'][:3]}"))
+    print(f"  days {n}, traded {sum('exit' in b.get(d, {}) for d in rf.index)}, largest difference in cleanness {max(off, default=0):.4f}, mistakes {len(bad)} (bar 0)")
+    for x in bad[:20]:
+        print("   ", *x)
+    fu = pd.read_csv("data/public/cfdagree_clean.csv").set_index("day").clean
+    x = rf.join(fu.rename("fut"), how="inner").dropna(subset=["clean", "fut"])
+    same = (x.clean >= .5) == (x.fut >= .5)
+    g = lambda m: f"{x.R[m].mean():+.3f} ({m.sum()})"
+    print(f"  US100 against futures: {len(x)} days, same label {same.mean():.1%} (bar 85%), median difference {(x.clean - x.fut).abs().median():.3f}")
+    print(f"  stops a trade: US100 label clean {g(x.clean >= .5)}, messy {g(x.clean < .5)}; futures label clean {g(x.fut >= .5)}, messy {g(x.fut < .5)}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
@@ -355,3 +403,5 @@ if __name__ == "__main__":
         comparepause(a[1])
     elif a[0] == "--comparewait":
         comparewait(*a[1:4])
+    elif a[0] == "--compareclean":
+        compareclean(*a[1:4])

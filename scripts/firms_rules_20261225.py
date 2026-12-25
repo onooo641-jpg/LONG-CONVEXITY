@@ -79,6 +79,8 @@ class Arm:
     m: float = 0.                                                           # smallest request, share of the account (at least the firm's minimum)
     pause: float = 9.
     nwait: bool = False
+    cf: float = 0.                                                          # CFDAGREE: least cleanness of the opening move on funded accounts
+    rf: float = 1.                                                          # x the funded risk (before and after the first payout)
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
 
 
@@ -116,7 +118,7 @@ def run(path, F, a, edge="66"):
     least = max(a.m, F.minpay if "minpay" in on else 0.) * K
     first = (F.every if F.first < 0 else F.first) if opn or F.first != 0 else F.every
     nw = p["nw"] if a.nwait and F.news in ("5", "2") else {}
-    risk = (F.risk[0] * a.er, F.risk[1], F.risk[1] * a.rf0)
+    risk = (F.risk[0] * a.er, F.risk[1] * a.rf, F.risk[1] * a.rf0 * a.rf)
     ev, reqs = [(lo, -F.fee)], []
     ph, last, used = 0, len(F.evals), False
     bal = peak = best = 0.
@@ -174,6 +176,8 @@ def run(path, F, a, edge="66"):
             days += 0                                                       # the bot waits for the date
             if not (opn and not F.qdays and t0 >= due):
                 continue
+        if funded and a.cf and p["eff"][i] < a.cf:
+            continue                                                        # messy opening move: no trade
         rk = risk[0] if not funded else risk[1] if npay else risk[2]
         q = min(rk * K / S[i], F.lev[funded] * K / PX[i])
         cost = q * frac * PX[i]
@@ -334,7 +338,17 @@ P10 = {"Finotive 1-Phase": 110, "Blueberry Prime": 112, "Blueberry Flex": 155, "
 
 def table():
     """every account with the settings now in use, both ends of the official times, $100K (FXIFY $200K) and $10K; and the new against the old settings at $10K"""
-    SS = range(311, 315)
+    SS, now = range(311, 315), setup()
+    r = many([(n, replace(a, end=z), "66", q, s) for n in now for a in {now[n], Arm()} for z in (0, 1) for q in N.POOLS for s in SS])
+    for n in now:
+        for q in N.POOLS:
+            for z, t in enumerate(("slow", "quick")):
+                for lab, a in (("now", now[n]),) + ((("before", Arm()),) if now[n] != Arm() else ()):
+                    print(f"{n:26s} | {q} | {t:5s} | {lab:6s} | {N.line(np.concatenate([r[(n, replace(a, end=z), '66', q, s)] for s in SS]))}")
+
+
+def setup():
+    """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
     arms["WSFunded Ultra"] = replace(arms["WSFunded Ultra"], er=1.2)        # the correction in the pre-registration
@@ -345,12 +359,7 @@ def table():
         F = FIRMS[n]
         FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 50. / 1e4 if "FXIFY" in n or "FTMO" in n or "CMC" in n else .01))
         now[n + " 10K"] = now[n]
-    r = many([(n, replace(a, end=z), "66", q, s) for n in now for a in {now[n], Arm()} for z in (0, 1) for q in N.POOLS for s in SS])
-    for n in now:
-        for q in N.POOLS:
-            for z, t in enumerate(("slow", "quick")):
-                for lab, a in (("now", now[n]),) + ((("before", Arm()),) if now[n] != Arm() else ()):
-                    print(f"{n:26s} | {q} | {t:5s} | {lab:6s} | {N.line(np.concatenate([r[(n, replace(a, end=z), '66', q, s)] for s in SS]))}")
+    return now
 
 
 if __name__ == "__main__":

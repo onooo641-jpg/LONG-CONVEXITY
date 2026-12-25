@@ -1,0 +1,2 @@
+16-23: real label 5,020/yr; shuffled labels average 3,278, best 4,016, worst 2,447; beaten 20 of 20
+24-26: real label 5,538/yr; shuffled labels average 3,786, best 5,240, worst 3,013; beaten 20 of 20

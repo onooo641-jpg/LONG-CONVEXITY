@@ -1,1 +1,1 @@
-run 11: v1.31 news wait, prices inside the minute 2026-12-25T08:25:58Z
+run 12: v1.32 clean opening moves only 2026-12-25T09:52:17Z

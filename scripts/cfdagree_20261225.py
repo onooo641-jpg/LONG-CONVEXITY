@@ -1,5 +1,5 @@
 """CFDAGREE (docs/PREREG_CFDAGREE_20261225.md): take the opening trade only when something else confirms it.
-uv run python -u -m scripts.cfdagree_20261225 stage1 | p | w | stage2 [quick] | raw"""
+uv run python -u -m scripts.cfdagree_20261225 stage1 | p | w | stage2 [quick] | raw | placebo"""
 import glob
 import multiprocessing as mp
 import sys
@@ -182,6 +182,34 @@ def stage2(quick, SS=range(711, 723)):
         print(f"RESULT {t} {n}:", "PASS" if not fail else "FAIL: " + "; ".join(fail))
 
 
+def placebo():
+    """the clean label shuffled over the days"""
+    p, _ = rules()
+    SS, real = (741, 742, 743), list(p["eff"])
+    A = replace(BASE, **VER["A"])
+    out = {}
+    for k in range(21):
+        if k:
+            g = np.random.default_rng(1000 + k)
+            y = np.array([str(x) >= "2024" for x in p["real"].day])
+            e = np.array(real)
+            for m in (y, ~y):
+                e[m] = g.permutation(e[m])
+            p["eff"] = e.tolist()
+        r = many([(None, A, "66", q, s) for q in N.POOLS for s in SS])
+        for q in N.POOLS:
+            out[k, q] = np.concatenate([r[(None, A, "66", q, s)] for s in SS])[:, 0].mean()
+    for q in N.POOLS:
+        v = sorted(out[k, q] for k in range(1, 21))
+        print(f"{q}: real label {out[0, q]:,.0f}/yr; shuffled labels average {np.mean(v):,.0f}, best {v[-1]:,.0f}, worst {v[0]:,.0f}; beaten {sum(x < out[0, q] for x in v)} of 20")
+
+
+def label():
+    """the futures label per day (a derived number), for the comparison with US100 bars on GitHub"""
+    p, _ = rules()
+    pd.DataFrame(dict(day=[str(x) for x in p["real"].day], clean=np.round(p["eff"], 4))).query("day >= '2023-10-01'").to_csv("data/public/cfdagree_clean.csv", index=False)
+
+
 def split(name, R, clean):
     a, b = R[clean], R[~clean]
     print(f"{name:14s} trades {len(R):5d} | clean {len(a) / len(R):.0%} {a.mean():+.3f} | messy {b.mean():+.3f} | t of the difference {(a.mean() - b.mean()) / np.hypot(a.std() / len(a) ** .5, b.std() / len(b) ** .5):+.1f}")
@@ -229,4 +257,4 @@ def raw():
 
 if __name__ == "__main__":
     A = sys.argv[1:]
-    {"stage1": stage1, "p": part_p, "w": part_w, "raw": raw}[A[0]]() if A[0] != "stage2" else stage2("quick" in A)
+    {"stage1": stage1, "p": part_p, "w": part_w, "raw": raw, "placebo": placebo, "label": label}[A[0]]() if A[0] != "stage2" else stage2("quick" in A)

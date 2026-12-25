@@ -29,8 +29,10 @@ RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"j
         # v1.30: funded account that pauses at +3% until the payout
         "pause": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_pause.csv"', InpRiskPct="0.9", InpPausePct="3.0", InpMaxLev="5"),
         # v1.31: no target exit inside the two news windows
-        "nwait": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_nwait.csv"', InpNewsWait="true")}
-BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us"}
+        "nwait": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_nwait.csv"', InpNewsWait="true"),
+        # v1.32: only clean opening moves
+        "clean": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clean.csv"', InpMinClean="0.5")}
+BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us"}
 
 
 def main(outdir: str) -> None:

@@ -35,10 +35,14 @@
 //|   New York (news windows); the stop stays. Right after a window  |
 //|   the trade closes if the target was reached inside it, otherwise|
 //|   the target is put back.                                        |
+//| InpMinClean (docs/PREREG_CFDAGREE_20261225.md): on the funded     |
+//|   account no trade when the opening move is messy: the distance   |
+//|   from the 09:30 open to the signal close, divided by the        |
+//|   high-low range of those minutes, is below this number.         |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.31"
+#property version   "1.32"
 
 
 #include <Trade/Trade.mqh>
@@ -59,6 +63,7 @@ input double InpPassDayPct     = 0.5;    // v1.29 CHALLENGE: a profitable day = 
 input double InpPassCommLot    = 0;      // v1.29: commission charged per 1.0 lot, round trip (added to the distance)
 input double InpPausePct       = 0;      // v1.30 FUNDED: no new trades while closed profit >= this % of InpAccountSize (wait for the payout). 0 = off
 input bool   InpNewsWait       = false;  // v1.31 FUNDED: no target exit 09:39-09:50 and 09:54-10:05 New York (profits closed in a news window are deducted)
+input double InpMinClean       = 0;      // v1.32 FUNDED: least share of the opening range the move must cover (0.5 = half). 0 = take every trade
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
 input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
 input int    InpLimitSec       = 0;      // v1.25: >0 = enter with a limit at the signal-time bid (buy) / ask (sell), market after this many seconds unfilled; 0 = market
@@ -229,6 +234,26 @@ int RthRanges(int lookbackDays, string &days[], double &ranges[], double &open93
      { ArrayResize(days, k + 1); ArrayResize(ranges, k + 1); ArrayResize(open930, k + 1); ArrayResize(sigClose, k + 1);
        days[k] = cur; ranges[k] = (hi - lo) * InpPriceToIndex; open930[k] = op; sigClose[k] = haveSig ? sc : 0; k++; }
    return k;
+  }
+
+// v1.32: |signal close - 09:30 open| / (high - low) of today's bars from 09:30 to the signal bar. -1 = bars missing.
+double OpeningClean(double o930, double sClose, int sigMin)
+  {
+   MqlRates r[];
+   datetime to = FixedOffset() ? TimeCurrent() : TimeTradeServer();
+   int n = CopyRates(_Symbol, PERIOD_M1, to - (datetime)7200, to, r);
+   string today = NyDay(UtcToNy(NowUtc()));
+   double hi = 0, lo = 0; int k = 0;
+   for(int i = 0; i < n; i++)
+     {
+      datetime ny = UtcToNy(BarUtc(r[i].time));
+      int m = NyMinutes(ny);
+      if(m < 570 || m > sigMin || NyDay(ny) != today) continue;      // the bar still forming is not used
+      hi = (k == 0) ? r[i].high : MathMax(hi, r[i].high);
+      lo = (k == 0) ? r[i].low : MathMin(lo, r[i].low);
+      k++;
+     }
+   return (k == 0 || hi <= lo) ? -1 : MathAbs(sClose - o930) / (hi - lo);
   }
 
 double Median(double &v[])
@@ -802,6 +827,12 @@ void TryEntry(datetime nyNow)
    if(PassNeed() == 0) { Journal("skip", "challenge target reached: wait for the funded account"); return; }   // v1.29
    if(InpIsFunded && InpPausePct > 0 && AccountInfoDouble(ACCOUNT_BALANCE) >= InpAccountSize * (1.0 + InpPausePct / 100.0) - 0.005)   // v1.30
      { Journal("skip", "payout secured: paused until it is paid", DoubleToString(AccountInfoDouble(ACCOUNT_BALANCE), 2)); return; }
+   if(InpMinClean > 0 && InpIsFunded && InpMode == 0)         // v1.32
+     {
+      double clean = OpeningClean(o930, sClose, sigMin);
+      Journal("clean", DoubleToString(clean, 4), DoubleToString(InpMinClean, 2));
+      if(clean < InpMinClean) { Journal("skip", "messy opening move", DoubleToString(clean, 4)); return; }
+     }
    if(!LinkClear(dir)) return;
    if(!InpTradeEnabled) { Journal("paper", "trading disabled"); return; }
 
