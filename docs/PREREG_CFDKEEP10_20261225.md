@@ -11,3 +11,11 @@ Related, not the same: PAYS (Lucid, failed: that firm's payout caps), CFDBIG par
 
 **Stage 1 result:** the cushion fails: -3% to -16% at FundingPips, below today's everywhere on fresh histories (AIFO, Audacity about level). FundingPips' deep search: at most +3.7%; the pick is 1.65% once ahead, later requests from 2%, challenge size cap 20x.
 **Correction before stage 2:** 20x at 1:20 is the full margin that FundingPips' policy names as a violation, so it should never have been in the grid. The pick is judged at today's 15.8x, on stage 2's seeds and rules. (CFDEQUAL's note called today's cap 20x; the model and the bot file have 15.8x.)
+
+**Stage 2 result, FundingPips: FAIL.** +2.2% to +3.3%, average +2.7%, under the 3% bar (cash, days and losing years level). Not adopted. FundingPips stays as it is; the cushion fails everywhere.
+
+## Part S (written before running): the second and last look for Audacity, BrightFunded and CMC
+CFDEQUAL gave FXIFY and WSFunded a second, safer pick ("no third try" stands for both). Audacity (+45% to +65%), BrightFunded (+18%) and CMC (+12% to +16%) had one look only and failed narrowly on own cash, losing first years or year 1. This is a second look on the same market years and is reported as such; none of them gets a third.
+Same settings and caps as CFDEQUAL (`make`), finer steps where they failed: challenge risk x.85 / 1 / 1.15 / 1.3; messy mornings x1 / .5 / 0; below the start x1 / .85 / .7; funded before the first payout x.6 / .7 / .8 / .9 / 1; after it x.8 / 1 / 1.25 / 1.5; smallest request today's / 2 / 3%; clean mornings today's / from day one / after the first payout; once ahead: today's, 4 or 8 fees x1.25, 8 fees x1.5; pause today's / 2 / 5% / none; size cap today's or the standard; ask on a due day.
+1a (2016-23, slow, seeds 1331-1334): 160 random (seed 4), two rounds around the best five. "Best" = most profit with typical days, mean own cash and losing first years not above today's and year 1 not below. Top eight go on.
+1b (seeds 1335-1342) and stage 2 (seeds 1343-1358): rules of part F above, unchanged. Repeated identically before use.

@@ -1,5 +1,5 @@
 """CFDKEEP10 (docs/PREREG_CFDKEEP10_20261225.md): a cushion left in the funded account; the deep search for FundingPips.
-uv run python -u -m scripts.cfdkeep10_20261225 f | k | b | s2"""
+uv run python -u -m scripts.cfdkeep10_20261225 f | k | b | s2 | s "<account>" | sb | ss2"""
 import json
 import sys
 from dataclasses import replace
@@ -33,6 +33,9 @@ def runner():
 
 def arm(n, a, d):
     d = json.loads(d) if isinstance(d, str) else d
+    if "Lc" in d:
+        import scripts.cfdequal_20261225 as Q
+        return Q.make(n, a, d)
     return make(a, d) if n == FP else replace(a, kp=tuple(d["kp"]))
 
 
@@ -84,10 +87,44 @@ def k():
                 print(f"   GO|{n}|{json.dumps(dict(kp=q))}", flush=True)
 
 
-def b():
+ACC3 = ("Audacity Ability One 10K", "BrightFunded 10K", "CMC Direct 10K")
+FINE = dict(Lc=(0, 1), Lf=(0, 1), c=(1., .85, 1.15, 1.3), ms=(1., .5, 0.), bl=(1., .85, .7), f=(1., .6, .7, .8, .9), g=(1., .8, 1.25, 1.5), z=(None, .02, .05, 9.), m=(None, .02, .03), e=(None, 0, 1),
+            G=(None, (4, 1.25), (8, 1.25), (8, 1.5)), ask=(0, 1))
+
+
+def s(n):
+    import scripts.cfdequal_20261225 as Q
     many, now = runner()
-    SS, go = range(1303, 1311), {}
-    for x in "fk":
+    SS, rng, o = range(1331, 1335), np.random.default_rng(4), now[n]
+    seen, res = {}, {}
+
+    def go(ds):
+        new = {}
+        for d in ds:
+            x = Q.make(n, o, d)
+            if x is not None and x != o and x not in seen:
+                seen[x] = new[x] = d
+        r = many([(n, x, 0, "66", "16-23", q) for x in (o, *new) for q in SS])
+        t = r(n, o, 0, "66", "16-23", SS)
+        for x in new:
+            w = r(n, x, 0, "66", "16-23", SS)
+            if good(t, w) and np.mean(w[:, 4] < 0) <= np.mean(t[:, 4] < 0) and np.median(w[:, 4]) >= np.median(t[:, 4]):
+                res[x] = (w[:, 0].mean(), json.dumps(new[x]), C.show(w))
+        return t
+    t = go([{k: v[rng.integers(len(v))] for k, v in FINE.items()} for _ in range(160)])
+    for _ in range(2):
+        best = sorted(res.values(), key=lambda z: -z[0])[:5]
+        near = [{**json.loads(z[1]), k: v} for z in best for k in FINE for v in FINE[k]] if best else [{k: v} for k in FINE for v in FINE[k]]
+        go([{**d, "G": tuple(d["G"]) if d.get("G") else None} for d in near])
+    print(f"{n}: {len(seen)} settings, {len(res)} at least as safe\n   today {C.show(t)}")
+    for p, d, w in sorted(res.values(), key=lambda z: -z[0])[:8]:
+        print(f"   {p / t[:, 0].mean() - 1:+6.1%} {w}\n   GO|{n}|{d}", flush=True)
+
+
+def b(src="fk", SS=range(1303, 1311)):
+    many, now = runner()
+    go = {}
+    for x in src:
         for l in open(F.format(x)):
             if "GO|" in l:
                 n, d = l.strip().split("|")[1:]
@@ -106,10 +143,10 @@ def b():
         print(f"   PICK|{n}|{max(ok)[1]}" if ok else "   no arm", flush=True)
 
 
-def s2():
+def s2(src="b", SS=range(1311, 1327)):
     many, now = runner()
-    SS, pick = range(1311, 1327), {}
-    for l in open(F.format("b")):
+    pick = {}
+    for l in open(F.format(src)):
         if "PICK|" in l:
             n, d = l.strip().split("|")[1:]
             pick[n] = arm(n, now[n], {**json.loads(d), "levc": 15.8} if n == FP else d), d        # correction: never the full margin
@@ -135,4 +172,4 @@ def s2():
 
 
 if __name__ == "__main__":
-    {"f": f, "k": k, "b": b, "s2": s2}[MODE[0]]()
+    {"f": f, "k": k, "b": b, "s2": s2, "s": lambda: s(MODE[1]), "sb": lambda: b(["s_" + n.split()[0] for n in ACC3], range(1335, 1343)), "ss2": lambda: s2("sb", range(1343, 1359))}[MODE[0]]()
